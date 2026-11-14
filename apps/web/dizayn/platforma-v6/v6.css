@@ -37,6 +37,7 @@ body{font-size:16px}
 /* modallar */
 .ov .md{max-width:560px}
 .md h3{font-family:Caslon,Georgia,serif;font-weight:400;font-size:clamp(30px,3vw,40px);margin-bottom:6px}
+.md>h3{padding-right:44px}   /* sarlavha yopish (×) tugmasi ostiga kirmasin — telefonda ustma-ust tushardi */
 .fm{display:grid;gap:12px;margin:16px 0}
 .fm label{display:grid;gap:6px;font-size:14px;font-weight:800;color:var(--tx2)}
 .fm input,.fm select{height:48px;padding:0 14px;border-radius:12px;background:var(--s2);color:var(--tx);box-shadow:inset 0 0 0 1px var(--glb);border:0;font:inherit;font-size:15.5px;outline:0}
