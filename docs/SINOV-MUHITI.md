@@ -1,6 +1,6 @@
 # Sinov muhiti va deploy (3-bosqich)
 
-Holat (14.11): skriptlar tayyor va quruq sinovdan o'tgan. **Sinov muhiti hali yaratilmagan, prod hali eski repodan chiqariladi.**
+Holat (14.11 kech): **sinov muhiti ishlayapti** — `https://sinov.doyse.uz` (Cloudflare Access qulfi ostida: ilova `sinov`, qoida «Faqat egasi», Zero Trust Free). Baza `doyse-sinov`, ombor `doyse-video-sinov`, server `doyse-api-sinov`. **Prod hali eski repodan chiqariladi.**
 
 ## Deploy tartibi (yangi)
 
