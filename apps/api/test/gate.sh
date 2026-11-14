@@ -1,7 +1,7 @@
 #!/bin/sh
 # Deploy darvozasi (11.11): bittasi yiqilsa — 1 bilan chiqadi va deploy.sh to'xtaydi. Yurgizish: sh test/gate.sh
 # 1) serversiz testlar (Payme routeri, ustoz ulushi, Swiss hisobi)
-# 2) sayt e2e (kirish, rollar, admin faqat SAYT_ADMINS, to'lov yo'llari) — o'z workeri (8847) va ALOHIDA bazasi
+# 2) sayt e2e (kirish, rollar, admin faqat SAYT_ADMINS, to'lov yo'llari) — o'z workeri (8847 yoki keyingi bo'sh port) va ALOHIDA bazasi
 #    (.wrangler/gate): ishlab turgan lokal worker bazasiga tegmaydi, SQLITE_BUSY bo'lmaydi.
 # Sanaga bog'liq yiqilayotgan to'plamlar (premium, v21, grow, v22) hozircha kirmaydi — tuzatilgach GATE_EXTRA ga qo'shiladi.
 cd "$(dirname "$0")/.."
@@ -22,25 +22,26 @@ run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/
 [ -z "$GATE_UNIT" ] || { [ "$bad" = 0 ] && echo "✅ Serversiz testlar o'tdi."; exit $bad; }
 
 up() { for i in $(seq 1 60); do curl -s -o /dev/null "$1" && return 0; sleep 1; done; return 1; }
-# 8847 band bo'lsa — begona (yoki oldingi yurgizishdan qolgan) worker: uning kodi va bazasi boshqa, natija yolg'on bo'ladi
-port() { { lsof -ti tcp:8847 -sTCP:LISTEN; lsof -ti tcp:9289 -sTCP:LISTEN; } 2>/dev/null | sort -u; }   # 9289 — inspektor porti: u band bo'lsa ham worker ko'tarilmaydi
-[ -z "$(port)" ] || { echo "❌ 8847 yoki 9289-port band (pid $(port | tr '\n' ' ')) — avval to'xtating: kill -9 <pid>"; exit 1; }
-M=""; curl -s -o /dev/null http://127.0.0.1:8829/ || { node test/aplus_mock.mjs > test/_gate_mock.log 2>&1 & M=$!; }
-wrangler dev --local --test-scheduled --persist-to .wrangler/gate --var MUTE:1 --var TG_SECRET:loctest --var APLUS_URL:http://127.0.0.1:8829 --var APLUS_SSO_SECRET:lokal-sinov-kaliti-0123456789abcdef0123 --var AI_ON:1 --var AI_MOCK:1 --var BOT_TOKEN:123456:lokal-sinov --var BOT_USERNAME:doyse_uz_bot --var TG_API:http://127.0.0.1:9 --var ADM_DEV:1 --var DEV_ROLES:1 --var SAYT_ADMINS:9103,3 --var APP_URL:http://localhost:8828 --port 8847 --inspector-port 9289 > test/_gate_worker.log 2>&1 &
+# Port band bo'lsa — begona worker (boshqa sessiya darvozasi yoki qoldiq): unga tegmaymiz, keyingi bo'sh juftni olamiz (8847/9289, 8857/9299, ...)
+port() { { lsof -ti tcp:$GP -sTCP:LISTEN; lsof -ti tcp:$GI -sTCP:LISTEN; } 2>/dev/null | sort -u; }   # GI — inspektor porti: u band bo'lsa ham worker ko'tarilmaydi
+for GP in ${GATE_PORT:-8847 8857 8867 8877}; do GI=$((GP + 442)); MP=$((GP - 18)); [ -z "$(port)" ] && break; done
+[ -z "$(port)" ] || { echo "❌ $GP yoki $GI-port band (pid $(port | tr '\n' ' ')) — boshqa darvozalar tugashini kuting"; exit 1; }
+M=""; curl -s -o /dev/null http://127.0.0.1:$MP/ || { PORT=$MP node test/aplus_mock.mjs > test/_gate_mock.log 2>&1 & M=$!; }
+wrangler dev --local --test-scheduled --persist-to .wrangler/gate --var MUTE:1 --var TG_SECRET:loctest --var APLUS_URL:http://127.0.0.1:$MP --var APLUS_SSO_SECRET:lokal-sinov-kaliti-0123456789abcdef0123 --var AI_ON:1 --var AI_MOCK:1 --var BOT_TOKEN:123456:lokal-sinov --var BOT_USERNAME:doyse_uz_bot --var TG_API:http://127.0.0.1:9 --var ADM_DEV:1 --var DEV_ROLES:1 --var SAYT_ADMINS:9103,3 --var APP_URL:http://localhost:8828 --port $GP --inspector-port $GI > test/_gate_worker.log 2>&1 &
 W=$!
 # kill $W faqat o'ramni o'ldiradi: wrangler'ning asl node jarayoni yetim qolib, workerd'ni qayta-qayta ko'taradi — nomi bo'yicha ham to'xtatamiz
-stop() { kill $W $M 2>/dev/null; pkill -f 'persist-to .wrangler/gate' 2>/dev/null; sleep 1; kill -9 $(port) 2>/dev/null; }   # $(port): wrangler o'lganda workerd bolasi yetim qolib, portni ushlab turardi
-if up http://127.0.0.1:8847/; then
-  curl -s -o /dev/null -X POST -d '{"a":"init"}' http://127.0.0.1:8847/api   # D1 fayli yaratilsin
+stop() { kill $W $M 2>/dev/null; pkill -f "persist-to .wrangler/gate.*--port $GP " 2>/dev/null; sleep 1; kill -9 $(port) 2>/dev/null; }   # $(port): wrangler o'lganda workerd bolasi yetim qolib, portni ushlab turardi
+if up http://127.0.0.1:$GP/; then
+  curl -s -o /dev/null -X POST -d '{"a":"init"}' http://127.0.0.1:$GP/api   # D1 fayli yaratilsin
   DB=$(ls .wrangler/gate/v3/d1/miniflare-D1DatabaseObject/*.sqlite 2>/dev/null | grep -v metadata | head -1)
   if [ -z "$DB" ]; then bad=1; echo "== sayt e2e: YIQILDI (lokal baza topilmadi)"; else
     if ! sqlite3 "$DB" "select 1 from kv limit 1" > /dev/null 2>&1; then
       sqlite3 "$DB" < schema.sql
       for m in migrate_v9.sql migrate_v10.sql migrate_v10b.sql migrate_v11.sql migrate_v12.sql migrate_v13.sql migrate_v20.sql migrate_v31.sql migrate_v34_tgmsg.sql; do sqlite3 "$DB" < "$m" 2>/dev/null; done
     fi
-    DB="$DB" W=http://127.0.0.1:8847 run "sayt e2e" sh test/sayt_e2e.sh
+    DB="$DB" W=http://127.0.0.1:$GP run "sayt e2e" sh test/sayt_e2e.sh
   fi
-else bad=1; echo "== sayt e2e: YIQILDI (worker 8847 ko'tarilmadi)"; tail -20 test/_gate_worker.log; fi
+else bad=1; echo "== sayt e2e: YIQILDI (worker $GP ko'tarilmadi)"; tail -20 test/_gate_worker.log; fi
 stop
 [ "$bad" = 0 ] && echo "✅ Darvoza o'tdi." || echo "❌ Darvoza yiqildi."
 exit $bad
