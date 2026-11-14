@@ -59,7 +59,7 @@ const fans = await A({ a: 'web.fans', token: S1 }); ok(fans.ok && fans.my?.some(
 // 251–252: ro'yxatsiz kirish — Telegram sessiyasi + bir bosishda fan (web.join)
 { const SN = await login(9106, 'Yangi');
   { const f = await A({ a: 'web.fans', token: SN }); ok(!f.noreg && !f.ob && f.my?.some(m => m.fan === 'jh'), 'yangi foydalanuvchi: fan tanlash so‘ralmaydi — o‘zi yoziladi; A+ da yo‘q — rol berilmaydi', f); }
-  { const SP = await login(9188, 'nik77'), f = await A({ a: 'web.fans', token: SP }); ok(!f.noreg && f.my?.length === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi, fanga o‘zi yozilgan', f);
+  { const SP = await login(9188, 'nik77'), f = await A({ a: 'web.fans', token: SP }); ok(!f.noreg && f.my?.length === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1 && f.vip === 0, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi, fanga o‘zi yozilgan', f);
     // 14.11 (8-poll): Premium — arizasiz ustoz studiyasi; Premiumsiz — yo'q
     ok((await A({ a: 'web.ust.prem', token: SN })).err === 'prem', 'Premiumsiz: studiya arizasiz ochilmaydi');
     const p = await A({ a: 'web.ust.prem', token: SP }), m = await A({ a: 'web.ust.me', token: SP });
@@ -434,6 +434,10 @@ ok((await A({ a: 'web.ug.ai', token: ST, type: 'quiz', src: 'bank', topic: 'yoq-
   const mv = await A({ a: 'web.ak.me', token: SV }), mo = await A({ a: 'web.ak.me', token: SO });
   ok(mv.vip === 1 && mv.kurslar?.e2ekurs?.vip === 1 && mv.me?.id === 9151, 'VIP: ak.me kursni ochiq deb beradi', mv);
   ok(mo.vip === 0 && !mo.kurslar?.e2ekurs, 'oddiy: ak.me — kurs yopiq', mo);
+  // 14.11 kirish qoidasi (qoida.js): sayt web.fans dagi prem/vip bo'yicha harakatni ochadi yoki tarif oynasini ko'rsatadi
+  { const fv = await A({ a: 'web.fans', token: SV }), fo = await A({ a: 'web.fans', token: SO });
+    ok(fv.vip === 1 && fv.prem === 1, 'qoida: VIP — web.fans vip=1 va prem=1 (VIP Premiumni ham ochadi)', fv);
+    ok(fo.vip === 0 && fo.prem === 0, 'qoida: bepul — web.fans vip=0, prem=0 (Premium/VIP elementi tarif oynasini ochadi)', fo); }
   ok((await A({ a: 'web.ak.dars', token: SV, kod: 'e2ekurs', dars: 'e2d2' })).dars?.id === 'e2d2', 'VIP: 2-modul darsi ochiq');
   ok((await A({ a: 'web.ak.dars', token: SO, kod: 'e2ekurs', dars: 'e2d2' })).err === 'lock', 'oddiy: 2-modul darsi yopiq');
   ok((await A({ a: 'web.ak.dars', token: SO, kod: 'e2ekurs', dars: 'e2d1' })).dars?.id === 'e2d1', 'oddiy: 1-modul bepul');

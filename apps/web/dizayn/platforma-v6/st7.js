@@ -90,7 +90,7 @@ mem7=(id,tab='a')=>{const c=(US7?.cls||[]).find(x=>x.id===id);if(!c)return page4
  return page4(esc(c.nom),[],`<section class="sb4x"><nav class="bc3"><a href="#/ustoz">Ustoz</a><span>/</span><b>${esc(c.nom)}</b></nav>${tabs7(id,tab)}${body}</section>`)};
 const _ust7b=V.ustoz;V.ustoz=a=>a?.[1]==='sinf'&&a[2]&&US7?.ust?mem7(a[2],a[3]||'a'):_ust7b(a);
 
-V.sc=a=>{const id=String(a?.[1]||'');if(guest)return '<div class="v3 kz3"><button class="bn3 bp3" data-login>Kirish</button></div>';
+V.sc=a=>{const id=String(a?.[1]||'');if(guest)return `<div class="v3 kz3"><h1>Sinfga taklif</h1><p class="nt3">Ustoz sizni sinfiga taklif qildi: vazifa, test va natijalar shu sinfda yuritiladi.</p><button class="bn3 bp3" data-login>Sinfga qo‘shilamiz</button></div>`;
  if(!CV7[id]){CV7[id]={ld:1};api({a:'web.cls.view',token:SES,id}).then(r=>{CV7[id]=r;route()})}const C=CV7[id];
  if(C.ld)return '<div class="v3 kz3"><p class="nt3">Yuklanmoqda…</p></div>';
  if(!C.ok)return page4('Sinf',[],'<section class="sb4x"><p>Sinf topilmadi yoki siz a’zo emassiz.</p></section>');

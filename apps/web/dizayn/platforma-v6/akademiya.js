@@ -63,7 +63,7 @@ function akCard(c, P) {
 }
 function akList() {
   const x = akGet(); if (!x || x.err === 'net') return akWait(x);
-  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p>Kurslar tayyorlanmoqda. Tez orada shu yerda ochiladi.</p><a class="pill" href="#/dars">Darsga o‘tish</a></div>';   // ro‘yxat yo‘q — «Topilmadi» emas
+  if (!x.ok || !x.kurslar?.length) return '<div class="ld9">' + akXd('oylayapti', 96) + '<p><b>Tez kunda.</b> Kurslar ro‘yxati shu yerda ochiladi.</p><a class="pill" href="#/dars">Darsga o‘tish</a></div>';   // ro‘yxat yo‘q — «Topilmadi» emas
   // 12.11 28-poll: kurslarga obuna yo'q — «Ma’ruzalar obunasi» ro'yxatda ko'rsatilmaydi, yo'nalish nomi «Bepul»
   const L = x.kurslar.filter(c => c.kod !== 'maruzalar-obunasi').map(c => (c.yonalish === 'Bepul va obuna' ? { ...c, yonalish: 'Bepul' } : c)), Y = [...new Set(L.map(c => c.yonalish))], P = akP();
   const hero = '<section class="ak-hero gl"><div><span class="ak-kick">DOYSE Akademiya</span><h1 class="cap">Universitetda o‘qitilmaydigan <em>amaliy kurslar.</em></h1><p>Amaliyotchi yuristlar tuzgan dastur, O‘zbekiston qonunchiligi, har darsda namuna va test. Kurs oxirida — sud o‘yini va sertifikat.</p></div><div class="ak-xd">' + akXd('salom', 132, 1) + '</div></section>';

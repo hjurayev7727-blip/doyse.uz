@@ -112,9 +112,9 @@ function res1m(R){const n=R.qs.length,p=Math.round(R.ok*100/n),d=R.dg;
 /* ---------- sahifalar: mehmon — tavsif + kirish; kirgan — holat + Boshlash yoki ijrochi ---------- */
 function intro1m(k){const [,,s]=T1m[k];
  return `<section class="in1m gs8"><span class="dy1m">${XD('salom',96,null,1)}</span><div><p class="ld1m">${s}</p><ul>${D1m[k].map(x=>`<li>${ic2(I3.ok,16)}${x}</li>`).join('')}</ul>`+
-  `${guest?'':stat1m(k)}${guest?'':`<div class="ct3"><button class="bn3 bp3" data-m1s="${k}">Boshlaymiz${ic2(I3.go,16)}</button>${k==='s'?'<button class="bn3 bg3" data-m1s="x">Xato kitobi</button><button class="bn3 bg3" data-m1s="w">Zaif mavzular</button>':''}</div>`}</div></section>`}
+  `${guest?'':stat1m(k)}${`<div class="ct3"><button class="bn3 bp3" data-m1s="${k}">Boshlaymiz${ic2(I3.go,16)}</button>${k==='s'?'<button class="bn3 bg3" data-m1s="x">Xato kitobi</button><button class="bn3 bg3" data-m1s="w">Zaif mavzular</button>':''}</div>`}</div></section>`}
 function mode1m(k){if(!guest)mh1m();const run=R1m&&pg1m(R1m.k)===k;setTimeout(()=>{if(run&&R1m)paint1m()},0);
- const body=run?'<div id="mn1r"></div>':intro1m(k)+(guest?needIn9:'')+(k==='d'||k==='s'?diagCard1m():'');
+ const body=run?'<div id="mn1r"></div>':intro1m(k)+(k==='d'||k==='s'?diagCard1m():'');
  return page9('mn1','Mashq',T1m[k][1],others1m(k)+body)}
 for(const k of 'sbd')V[T1m[k][0]]=()=>mode1m(k);
 // eski manzillar bitta funksiyaga olib boradi (havolalar va xatcho'plar buzilmasin)

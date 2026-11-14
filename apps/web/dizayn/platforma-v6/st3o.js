@@ -13,8 +13,8 @@ function obPage(){const ok=[!!OB.d.b,true,!!OB.d.m][OB.s];
  return `<div class="v3 kz3 ob3"><div class="op3">${[0,1,2].map(i=>`<i class="${i<=OB.s?'on':''}"></i>`).join('')}</div><span class="k3">${OB.s+1} / 3 qadam</span>${obStep()}`+
   `<div class="ct3">${OB.s?'<button class="bn3 bg3" data-obg="-1">‹ Orqaga</button>':''}<button class="bn3 bp3" data-obg="1"${ok?'':' disabled'}>${OB.s<2?'Davom etish':'Tayyor'}${ic2(I3.go,16)}</button></div>`+
   `<p class="nt3"><button class="lk3b" data-obx>Keyinroq to‘ldiraman</button> · Javoblar profilingizga saqlanadi: Telegram ilovasi va saytda bir xil.</p></div>`}
-V.boshlash=()=>{if(ME.ob&&!OB.d.b)OB.d={...ME.ob};return guest?`<div class="v3 kz3"><p>Avval kiring.</p><button class="bn3 bp3" data-login>Kirish</button></div>`:obPage()}
-function obSave(){api({a:'web.ob.set',token:SES,ob:OB.d}).then(r=>{if(r.ok){ME.ob=r.ob;if(location.hash==='#/'||!location.hash)route();else location.hash='#/'}else toast?.('Saqlab bo‘lmadi. Qayta urinib ko‘ring.')})}
+V.boshlash=()=>{if(ME.ob&&!OB.d.b)OB.d={...ME.ob};return obPage()}   // 14.11 (3-poll): mehmon ham ko'radi; saqlash — kirish oynasi (obSave)
+function obSave(){if(guest||!SES){login(true);return}api({a:'web.ob.set',token:SES,ob:OB.d}).then(r=>{if(r.ok){ME.ob=r.ob;if(location.hash==='#/'||!location.hash)route();else location.hash='#/'}else toast?.('Saqlab bo‘lmadi. Qayta urinib ko‘ring.')})}
 document.addEventListener('click',e=>{const t=e.target.closest('[data-obb],[data-obk],[data-obm],[data-obg],[data-obx]');if(!t)return;const d=t.dataset;
  if(d.obb){OB.d.b=d.obb;OB.d.m='';OB.s=1;rolSet(d.obb)}else if(d.obk)OB.d.kurs=+d.obk;else if(d.obm)OB.d.m=d.obm;else if(t.hasAttribute('data-obx')){try{sessionStorage.setItem('dy_obskip',1)}catch{/* yopiq */}if(location.hash==='#/')route();else location.hash='#/';return}
  else if(d.obg){if(+d.obg>0&&OB.s===2){obSave();return}OB.s=Math.max(0,Math.min(2,OB.s+ +d.obg))}route()});
