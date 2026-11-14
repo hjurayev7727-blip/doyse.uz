@@ -1,7 +1,7 @@
 /*
   Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client 'unsafe-inline' https://telegram.org https://static.cloudflareinsights.com https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://accounts.google.com/gsi/ https://cloudflareinsights.com https://doyse.uz wss://doyse.uz wss://www.doyse.uz; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://accounts.google.com/gsi/ https://oauth.telegram.org https://www.youtube-nocookie.com https://www.youtube.com; frame-ancestors 'self' https://web.telegram.org https://*.telegram.org https://t.me; object-src 'none'; base-uri 'none'; form-action 'none'
   X-Content-Type-Options: nosniff
-  Referrer-Policy: no-referrer
+  Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
   Cross-Origin-Opener-Policy: same-origin-allow-popups
   Strict-Transport-Security: max-age=31536000; includeSubDomains

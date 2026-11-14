@@ -53,7 +53,8 @@ ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sess
 const fans = await A({ a: 'web.fans', token: S1 }); ok(fans.ok && fans.my?.some(m => m.fan === 'jh'), 'web.fans', fans);
 // 251–252: ro'yxatsiz kirish — Telegram sessiyasi + bir bosishda fan (web.join)
 { const SN = await login(9106, 'Yangi');
-  ok((await A({ a: 'web.fans', token: SN })).noreg === 1, 'ro‘yxatsiz: noreg');
+  { const f = await A({ a: 'web.fans', token: SN }); ok(f.noreg === 1 && !f.ob, 'ro‘yxatsiz: noreg, A+ da yo‘q — rol berilmaydi', f); }
+  { const f = await A({ a: 'web.fans', token: await login(9188, 'nik77') }); ok(f.noreg === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi', f); }
   // 13.11: kunlik mukofot fansiz akkauntga ham — hamyon Telegram akkauntida, fanga yozilganda tanga saqlanadi
   const kg = await A({ a: 'web.kb.get', token: SN }); ok(kg.ok && kg.n === 1 && !kg.got && kg.bal === 50, 'kunlik mukofot: fansiz — 1-kun, 50 tanga', kg);
   const ko = await A({ a: 'web.kb.olish', token: SN }); ok(ko.ok && ko.add === 1 && ko.bal === 51, 'kunlik mukofot: olindi (+1)', ko);

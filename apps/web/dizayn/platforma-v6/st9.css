@@ -98,3 +98,6 @@ html:not([data-theme=light]){--c-muted:#C9C3B8;--c-subtle:#B2ACA2}
 @media(max-width:560px){:root body #vw{padding-left:0!important;padding-right:0!important}
  :root body .g9{grid-template-columns:1fr 1fr}
  :root body .rp4 .rh4 h1{font-size:32px;line-height:36px}}
+/* 14.11: ism-familiya lentasi va Google→Telegram ulash oynasi (kirish.js) */
+:root body .fio14{margin:0 0 14px}:root body #vw .fio14+.h12>.pm3{margin-top:0}.fio14 span{display:flex;gap:8px;flex:1;min-width:240px}.fio14 input{flex:1;min-width:0;height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--c-line-2);background:var(--c-surface);color:inherit;font:15px var(--sans)}
+.gl14{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}

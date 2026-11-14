@@ -29,9 +29,9 @@ const _auto4=auto3;auto3=()=>{const h=_auto4(),s=ME.ob?.sana;if(!h||!s)return h;
 /* kirish oynasi: Telegram asosiy; Google va email kod — kalitlar ulangach (4-poll) */
 // 14.11 (24-poll 4/23): Google bilan kirish — Client ID serverda bo'lsa tugma chiqadi; aks holda Google qatori umuman ko'rinmaydi
 let GGID3=null;
-const ggDone3=x=>{if(!x?.token){const e=document.getElementById('ggs3');if(e)e.textContent='Google bilan kirib bo‘lmadi. Qayta urinib ko‘ring.';return}SES=x.token;sset('dy_web',x.token);closeAll();boot(true)};
+const ggDone3=x=>{if(!x?.token){const e=document.getElementById('ggs3');if(e)e.textContent='Google bilan kirib bo‘lmadi. Qayta urinib ko‘ring.';return}SES=x.token;sset('dy_web',x.token);closeAll();boot(true);if(x.web)setTimeout(ggAsk3,700);else glSet(null)};
 const ggBtn3=()=>{const box=document.getElementById('ggb3');if(!box||!window.google?.accounts?.id)return;
- google.accounts.id.initialize({client_id:GGID3,callback:r=>api({a:'web.login.google',cred:r.credential}).then(ggDone3)});
+ google.accounts.id.initialize({client_id:GGID3,callback:r=>{glSet(r.credential);api({a:'web.login.google',cred:r.credential}).then(ggDone3)}});
  google.accounts.id.renderButton(box,{theme:'outline',size:'large',shape:'pill',text:'signin_with',locale:'uz',width:Math.min(320,box.clientWidth||320)})};
 const ggLoad3=()=>{if(window.google?.accounts?.id)return ggBtn3();if(document.getElementById('ggjs3'))return;const s=document.createElement('script');s.id='ggjs3';s.src='https://accounts.google.com/gsi/client';s.async=1;s.onload=ggBtn3;document.head.appendChild(s)};
 const _fl4=fLogin;fLogin=()=>{_fl4();const n=document.querySelector('#mdl .note');

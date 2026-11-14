@@ -12,7 +12,8 @@ import { now } from './util.mjs';
 import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
 import { rl } from './sayt4.mjs';
 import { obGet } from './onboard.mjs';
-import { fioUsed } from './fio.mjs';
+import { fioUsed, nameOfTg } from './fio.mjs';
+import { aplusAdopt } from './apbor.mjs';
 import { stokGet } from './stok.mjs';
 import { APLUS_ACTIONS, APLUS_FORWARD_KEYS } from '@doyse/api/actions';
 
@@ -129,7 +130,10 @@ export const PUBLIC_SAYT = {
     const u = await getUser(S, s.tg);
     const pro = { prem: (await ugPremium(S, s.tg)) ? 1 : 0, ob: (await obGet(S, s.tg)) || null, fio: (await fioUsed(S, s.tg)) ? 1 : 0 };   // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
     if (u && u.r !== 's') return { ok: 1, staff: 1, ...pro, r: u.r, name: (u.name !== 'Shtab' && u.name) || s.name, my: learner(u) ? (await enrollments(S, u.tg)).map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' })) : [] };   // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
-    if (!u || u.st !== 'ok') return { ok: 1, noreg: 1, ...pro, name: s.name };   // saytda bir bosishda fan (web.join), botga yuborilmaydi   // 09.11: o'qituvchi/admin — profil ochiladi (talaba statistikasisiz)
+    if (!u || u.st !== 'ok') {
+      if (!pro.ob && (pro.ob = await aplusAdopt(S, s.tg))) pro.prem = (await ugPremium(S, s.tg)) ? 1 : 0;   // 14.11: A+ foydalanuvchisi — so'roqsiz Abituriyent
+      return { ok: 1, noreg: 1, ...pro, name: await nameOfTg(S, s.tg, s.name) };
+    }   // saytda bir bosishda fan (web.join), botga yuborilmaydi   // 09.11: o'qituvchi/admin — profil ochiladi (talaba statistikasisiz)
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
     const my = (await enrollments(S, u.tg)).map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
