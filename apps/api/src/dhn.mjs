@@ -178,7 +178,7 @@ export const ADMIN_DHN = {
     if (b._au && !b._au.admin) return { err: 'role' };
     const A = arenaOfFan(b.fan); if (!A || A.id === 'dhn') return { err: 'fan' }; if ((b.on || b.test) && !A.Q.length) return { err: 'empty' };
     const st = b.test ? 'test' : b.on ? 'open' : 'soon';   // test — «faqat menga» (guruh bor, talabaga ko'rinmaydi)
-    const o = (await S.get('fanlar')) || {}; o[A.id] = { ...(o[A.id] || {}), st }; await S.set('fanlar', o);
+    const o = (await S.get('fanlar')) || {}; o[A.id] = { ...(o[A.id] || {}), st }; await S.set('fanlar', o); await S.set('fanv', now());   // stats keshi versiyasi (index.mjs)
     globalThis['__ar_' + A.id] = 0; await arenaAutoSetup(S);
     const bell = st === 'open' ? await fanBellSend(S, A.id) : 0;   // v30: «🔔 Xabar ber» bosganlarga
     return { ok: 1, fan: A.id, st: o[A.id].st, groups: GROUPS.slice(), bell };

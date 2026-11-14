@@ -188,6 +188,13 @@ const ac = await A({ a: 'web.admtok', token: SA }); ok(!!ac.tok && !ac.need, 'ad
 ok((await A({ a: 'web.hub', token: 'yoq' })).err === 'auth', 'web.hub: tokensiz rad');
 { const hb = await A({ a: 'web.hub', token: ST }); ok(hb.ok && 'hub' in hb, 'web.hub: javob (dev da hub null)', hb); }
 const ak = ac.tok;
+// 15.11: admin fan ochsa — fanlar ro'yxati (stats) keshi darhol yangilanadi (kalitda `fanv` versiyasi); brauzer keshi 1 daqiqa
+{ const g = async () => { const r = await fetch(W + '/api?action=stats'); return { cc: r.headers.get('cache-control') || '', j: await r.json() }; };
+  const s0 = await g(), st0 = s0.j.fans.find(f => f.id === 'mul')?.st;
+  ok(/max-age=60\b/.test(s0.cc) && /s-maxage=3600/.test(s0.cc), 'stats: brauzer 1 daqiqa, edge 1 soat', s0.cc);
+  const o = await A({ a: 'fan.open', tok: ak, fan: 'mul', on: st0 === 'open' ? 0 : 1 }), s1 = await g(), st1 = s1.j.fans.find(f => f.id === 'mul')?.st;
+  ok(o.ok && st1 !== st0 && st1 === o.st, 'stats: fan holati o‘zgarsa keshdan eski javob qaytmaydi', [st0, o.st, st1]);
+  await A({ a: 'fan.open', tok: ak, fan: 'mul', on: st0 === 'open' ? 1 : 0 }); }
 // 10.11: shtab (tg.alogin) ham faqat SAYT_ADMINS ga to'liq token beradi
 { const own = await A({ a: 'tg.alogin', init: await initData(9103) }); ok(!!own.tok && own.role === 'a' && (await A({ a: 'tch.list', tok: own.tok })).ok, 'tg.alogin: ro‘yxatdagi admin — to‘liq token', own.err);
   const hlp = await A({ a: 'tg.alogin', init: await initData(9107) }); ok(hlp.err === 'noadmin' && !hlp.tok, 'tg.alogin: ro‘yxatda yo‘q r=t — noadmin', hlp);

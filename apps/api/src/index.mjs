@@ -189,10 +189,12 @@ const app = {
       return r;
     }
     if (req.method === 'GET' && u.searchParams.get('action') === 'stats') {   // sayt v2: edge keshi 1 soat — D1 ga har tashrifda bormaydi
-      const key = new Request(u.origin + '/api?action=stats&k=2'), hit = await caches.default.match(key);
+      // 15.11: kesh har markazda alohida (Cache API) — tozalash o'rniga versiya: fan holati o'zgarsa `fanv` oshadi, kalit yangilanadi
+      const key = new Request(u.origin + '/api?action=stats&k=2&v=' + ((await S.get('fanv')) || 0)), hit = await caches.default.match(key);
       if (hit) return hit;
       let body; try { body = await pubStats(S); } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'stats', e)); return reply(req, { err: 'srv' }); }
-      const r = new Response(JSON.stringify(body), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Content-Type-Options': 'nosniff' } });
+      // brauzer 1 daqiqa, edge 1 soat (s-maxage) — yangi holat foydalanuvchiga ko'pi bilan 1 daqiqada yetadi
+      const r = new Response(JSON.stringify(body), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=60, s-maxage=3600', 'X-Content-Type-Options': 'nosniff' } });
       ctx.waitUntil(caches.default.put(key, r.clone()));
       return r;
     }

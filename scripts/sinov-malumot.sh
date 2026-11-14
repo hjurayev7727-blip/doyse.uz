@@ -60,6 +60,8 @@ ACC="$ACC" DB="$MAQSAD" node -e '
     console.log(`katta qatorlar yozildi: ${rows.length}`);
   })();' "$K.json"
 rm -f "$L" "$K" "$K.sql" "$K.json"; [ -n "$U" ] && rm -f "$U"
+# fanlar ro'yxati keshi (index.mjs: stats, kalitda `fanv`) — yangi ma'lumot darhol ko'rinsin
+wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --command "INSERT INTO kv (k, v) VALUES ('fanv', '$(date +%s)000') ON CONFLICT(k) DO UPDATE SET v = excluded.v" > /dev/null 2>&1
 N=$(wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json --command "select count(*) n from kv" 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s)[0].results[0].n))')
 [ "${N:-0}" -gt 1000 ] 2>/dev/null || { echo "❌ Import tugallanmadi: kv da ${N:-?} ta yozuv (kutilgan: minglab)."; exit 1; }
 echo "✅ Sinov bazasi prod nusxasi bilan yangilandi: kv da $N ta yozuv."
