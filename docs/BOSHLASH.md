@@ -21,6 +21,8 @@ npx turbo run build test
 
 `build` saytni yig'adi (`python3 dizayn/platforma-v6/build_site.py`), `test` serversiz testlarni yurgizadi. To'liq darvoza (e2e bilan, lokal port kerak): `npm run test:gate -w @huquq/doyse`.
 
+**Lokal test fayli.** To'liq darvoza `apps/doyse/.dev.vars` ga tayanadi (faqat lokal sinov qiymatlari, gitga kirmaydi). Yangi nusxada u bo'lmasa, Payme testlaridan 2 tasi yolg'on yiqiladi — eski repodan ko'chiring: `cp "…/DOYSE/AKTIV/_doyse_prod19/.dev.vars" apps/doyse/`.
+
 ## Qoidalar
 
 1. **Yig'ilgan fayllar gitga kirmaydi.** `site/platforma.js`, `platforma.css`, `index.html`, `doysecha.js`, `oyin3core.js`, `oyin3.css`, `platforma.js.map`, `site/fan/` — `.gitignore` da. Ularni qo'lda tahrir qilmang: manba `dizayn/platforma-v6/*.js`, keyin build.
