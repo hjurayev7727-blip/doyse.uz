@@ -1,0 +1,691 @@
+[
+ {
+  "m": "m01",
+  "kind": "duel",
+  "i": 5,
+  "text": "JK prinsiplarining to‘liq ro‘yxati qaysi moddada berilgan?",
+  "options": [
+   "3-modda",
+   "2-modda",
+   "4-modda",
+   "10-modda"
+  ],
+  "correct": "3-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m01",
+  "kind": "duel",
+  "i": 13,
+  "text": "Odillik prinsipi qaysi moddada ochib berilgan?",
+  "options": [
+   "8-modda",
+   "7-modda",
+   "9-modda",
+   "10-modda"
+  ],
+  "correct": "8-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m01",
+  "kind": "juft",
+  "i": 0,
+  "text": "Prinsip ↔ modda",
+  "pairs": [
+   [
+    "Qonuniylik",
+    "4-modda"
+   ],
+   [
+    "Demokratizm",
+    "6-modda"
+   ],
+   [
+    "Insonparvarlik",
+    "7-modda"
+   ],
+   [
+    "Javobgarlikning muqarrarligi",
+    "10-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m01",
+  "kind": "juft",
+  "i": 2,
+  "text": "Modda ↔ nomi",
+  "pairs": [
+   [
+    "1-modda",
+    "Jinoyat to‘g‘risidagi qonunchilik"
+   ],
+   [
+    "2-modda",
+    "Kodeksning vazifalari"
+   ],
+   [
+    "5-modda",
+    "Qonun oldida tenglik prinsipi"
+   ],
+   [
+    "9-modda",
+    "Ayb uchun javobgarlik prinsipi"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m02",
+  "kind": "duel",
+  "i": 3,
+  "text": "Maxsus huquqiy rejimli hududlarga oid 11-moddaning yangi qismi qachon kuchga kirgan?",
+  "options": [
+   "2026-yil 25-iyulda",
+   "2026-yil 13-iyulda",
+   "2026-yil 1-sentabrda",
+   "2025-yil 25-iyulda"
+  ],
+  "correct": "2026-yil 25-iyulda",
+  "reason": "Javob — norma/Kodeks tahriri yoki qabul sanasini yodlash",
+  "cat": "1-tahrir yili/sana"
+ },
+ {
+  "m": "m02",
+  "kind": "juft",
+  "i": 0,
+  "text": "Holat ↔ band (11-m. 2-q.)",
+  "pairs": [
+   [
+    "Qilmish chet elda, oqibat O‘zbekistonda",
+    "«b» band"
+   ],
+   [
+    "Qilmish O‘zbekistonda, oqibat chet elda",
+    "«v» band"
+   ],
+   [
+    "Bir necha qilmishning bir qismi O‘zbekistonda",
+    "«g» band"
+   ],
+   [
+    "Qilmish O‘zbekistonda to‘xtatilgan",
+    "«a» band"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m02",
+  "kind": "juft",
+  "i": 1,
+  "text": "Modda ↔ nomi",
+  "pairs": [
+   [
+    "11-modda",
+    "Hududda jinoyat qilganlarga amal qilishi"
+   ],
+   [
+    "12-modda",
+    "Hududdan tashqarida jinoyat qilganlarga amal qilishi"
+   ],
+   [
+    "13-modda",
+    "Qonunning vaqt bo‘yicha amal qilishi"
+   ],
+   [
+    "10-modda",
+    "Javobgarlikning muqarrarligi prinsipi"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m02",
+  "kind": "juft",
+  "i": 2,
+  "text": "Holat ↔ 11-moddaning qismi",
+  "pairs": [
+   [
+    "Bayroq ostidagi kema ochiq dengizda",
+    "3-qism"
+   ],
+   [
+    "Daxlsizlikka ega chet el diplomati",
+    "4-qism"
+   ],
+   [
+    "Maxsus huquqiy rejimli hudud",
+    "5-qism"
+   ],
+   [
+    "Oqibat O‘zbekistonda yuz bergan qilmish",
+    "2-qism"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m03",
+  "kind": "juft",
+  "i": 0,
+  "text": "15-moddaning qismi ↔ toifa",
+  "pairs": [
+   [
+    "2-qism",
+    "Ijtimoiy xavfi katta bo‘lmagan"
+   ],
+   [
+    "3-qism",
+    "Uncha og‘ir bo‘lmagan"
+   ],
+   [
+    "4-qism",
+    "Og‘ir"
+   ],
+   [
+    "5-qism",
+    "O‘ta og‘ir"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m03",
+  "kind": "juft",
+  "i": 1,
+  "text": "Mavzu ↔ modda",
+  "pairs": [
+   [
+    "Jinoyat tushunchasi",
+    "14-modda"
+   ],
+   [
+    "Jinoyatlarni tasniflash",
+    "15-modda"
+   ],
+   [
+    "Javobgarlik va uning asoslari",
+    "16-modda"
+   ],
+   [
+    "Qonunning vaqt bo‘yicha amal qilishi",
+    "13-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m04",
+  "kind": "juft",
+  "i": 1,
+  "text": "Maxsus qism bo‘limi ↔ qo‘riqlanadigan obyekt",
+  "pairs": [
+   [
+    "Birinchi bo‘lim",
+    "Shaxs"
+   ],
+   [
+    "Ikkinchi bo‘lim",
+    "Tinchlik va xavfsizlik"
+   ],
+   [
+    "To‘rtinchi bo‘lim",
+    "Ekologiya (atrof tabiiy muhit)"
+   ],
+   [
+    "Yettinchi bo‘lim",
+    "Harbiy xizmatni o‘tash tartibi"
+   ]
+  ],
+  "reason": "Juft to‘plami: Maxsus qism bo‘limi tartib raqami ↔ obyekt — Kodeks tuzilishi",
+  "cat": "4-Kodeks tuzilishi (bob/bo‘lim)"
+ },
+ {
+  "m": "m04",
+  "kind": "juft",
+  "i": 2,
+  "text": "Norma ↔ JK moddasi",
+  "pairs": [
+   [
+    "Kodeksning vazifalari",
+    "2-modda"
+   ],
+   [
+    "Jinoyat tushunchasi",
+    "14-modda"
+   ],
+   [
+    "Javobgarlik va uning asoslari",
+    "16-modda"
+   ],
+   [
+    "Kam ahamiyatli qilmishlar",
+    "36-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m05",
+  "kind": "juft",
+  "i": 1,
+  "text": "Norma ↔ JK moddasi",
+  "pairs": [
+   [
+    "Aybning shakllari",
+    "20-modda"
+   ],
+   [
+    "Qasddan sodir etilgan jinoyat",
+    "21-modda"
+   ],
+   [
+    "Ehtiyotsizlik orqasida sodir etilgan jinoyat",
+    "22-modda"
+   ],
+   [
+    "Aybsiz holda zarar yetkazish",
+    "24-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m06",
+  "kind": "juft",
+  "i": 0,
+  "text": "Qoida ↔ JK moddasi",
+  "pairs": [
+   [
+    "Javobgarlik yoshi",
+    "17-modda"
+   ],
+   [
+    "Aqli rasolik",
+    "18-modda"
+   ],
+   [
+    "Aqli rasolikni istisno etmaydigan ruhiy buzilish",
+    "18¹-modda"
+   ],
+   [
+    "Mastlik holatida sodir etilgan jinoyat",
+    "19-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m07",
+  "kind": "duel",
+  "i": 12,
+  "text": "Tamom bo‘lmagan jinoyat uchun umrbod ozodlikdan mahrum qilish tayinlanmasligi JK’ning qaysi moddasida?",
+  "options": [
+   "58-modda",
+   "57-modda",
+   "59-modda",
+   "25-modda"
+  ],
+  "correct": "58-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m07",
+  "kind": "duel",
+  "i": 13,
+  "text": "Jinoyatdan qaytgan shaxs amalda bajargan boshqa jinoyat uchun javob berishi JK’ning qaysi moddasida?",
+  "options": [
+   "26-modda",
+   "25-modda",
+   "27-modda",
+   "30-modda"
+  ],
+  "correct": "26-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m07",
+  "kind": "juft",
+  "i": 0,
+  "text": "Qoida ↔ JK normasi",
+  "pairs": [
+   [
+    "Sharoit yaratilib, jinoyat boshlanmay to‘xtagan",
+    "JK 25-m. 1-q."
+   ],
+   [
+    "Jinoyat boshlanib, oxiriga yetkazilmagan",
+    "JK 25-m. 2-q."
+   ],
+   [
+    "Javob tamom jinoyat moddasi bo‘yicha hal qilinadi",
+    "JK 25-m. 3-q."
+   ],
+   [
+    "O‘z xohishi bilan to‘xtagan shaxs javob bermaydi",
+    "JK 26-m. 2-q."
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m07",
+  "kind": "juft",
+  "i": 2,
+  "text": "JK normasi ↔ mazmuni",
+  "pairs": [
+   [
+    "JK 58-m. 1-q.",
+    "Jinoiy niyat amalga oshish darajasi hisobga olinadi"
+   ],
+   [
+    "JK 58-m. 2-q.",
+    "Jazo eng ko‘p jazoning 3/4 qismidan oshmaydi"
+   ],
+   [
+    "JK 58-m. 3-q.",
+    "Umrbod ozodlikdan mahrum qilish tayinlanmaydi"
+   ],
+   [
+    "JK 26-m. 3-q.",
+    "Amalda bajarilgan boshqa jinoyat uchun javob"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m08",
+  "kind": "duel",
+  "i": 8,
+  "text": "Ishtirokchilik tushunchasi JK’ning qaysi moddasida berilgan?",
+  "options": [
+   "27-modda",
+   "28-modda",
+   "29-modda",
+   "30-modda"
+  ],
+  "correct": "27-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m08",
+  "kind": "duel",
+  "i": 9,
+  "text": "Gumon qilinuvchining yaqin qarindoshlari uni oldindan va’dasiz yashirganlik uchun javob bermasligi qaysi moddada?",
+  "options": [
+   "31-modda",
+   "30-modda",
+   "28-modda",
+   "241-modda"
+  ],
+  "correct": "31-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m08",
+  "kind": "juft",
+  "i": 0,
+  "text": "Javobgarlik qoidasi ↔ JK 30-moddasi qismi",
+  "pairs": [
+   [
+    "Tashkilotchi bajaruvchining moddasi bo‘yicha javob beradi",
+    "JK 30-m. 1-q."
+   ],
+   [
+    "Guruh a’zosi o‘zi qatnashgan jinoyatlar uchun javob beradi",
+    "JK 30-m. 2-q."
+   ],
+   [
+    "Uyushma rahbari niyati qamragan barcha jinoyatlar uchun javobgar",
+    "JK 30-m. 3-q."
+   ],
+   [
+    "Boshqalar niyati qamramagan qilmish uchun bajargan javob beradi",
+    "JK 30-m. 4-q."
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m08",
+  "kind": "juft",
+  "i": 2,
+  "text": "Qoida ↔ JK normasi",
+  "pairs": [
+   [
+    "Va’dasiz yashirgan yaqin qarindosh javobgar emas",
+    "JK 31-m. 3-q."
+   ],
+   [
+    "Og‘ir jinoyatni va’dasiz yashirganlik uchun javobgarlik",
+    "JK 241-m. 2-q."
+   ],
+   [
+    "Barcha choralarni o‘z vaqtida ko‘rib qaytgan dalolatchi",
+    "JK 30-m. 5-q."
+   ],
+   [
+    "Har bir ishtirokchining hissasi jazoda hisobga olinadi",
+    "JK 58-m. 4-q."
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m09",
+  "kind": "duel",
+  "i": 7,
+  "text": "Zaruriy mudofaa JK’ning qaysi moddasida tartibga solingan?",
+  "options": [
+   "37-modda",
+   "38-modda",
+   "39-modda",
+   "36-modda"
+  ],
+  "correct": "37-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m09",
+  "kind": "duel",
+  "i": 8,
+  "text": "Xavfning haqiqatda mavjudligi va yuz berish vaqtining yaqinligi qonuniylikni baholashda hisobga olinishi qaysi moddada?",
+  "options": [
+   "38-modda",
+   "37-modda",
+   "39-modda",
+   "41-modda"
+  ],
+  "correct": "38-modda",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m09",
+  "kind": "duel",
+  "i": 14,
+  "text": "Qilmishning jinoiyligini istisno qiluvchi holatlar JK’ning qaysi moddalarida alohida tartibga solingan?",
+  "options": [
+   "36–41¹-moddalarda",
+   "27–31-moddalarda",
+   "25–26-moddalarda",
+   "42–47-moddalarda"
+  ],
+  "correct": "36–41¹-moddalarda",
+  "reason": "Javob — qaysi moddalar oralig‘ida (Kodeks tuzilishi/raqamlar)",
+  "cat": "4-Kodeks tuzilishi (bob/bo‘lim)"
+ },
+ {
+  "m": "m09",
+  "kind": "juft",
+  "i": 0,
+  "text": "Holat ↔ JK moddasi",
+  "pairs": [
+   [
+    "Arzimasligi sababli ijtimoiy xavfli bo‘lmagan qilmish",
+    "JK 36-m."
+   ],
+   [
+    "Hujumchiga zarar yetkazib o‘zini himoya qilish",
+    "JK 37-m."
+   ],
+   [
+    "Qonuniy buyruqni bajarishda zarar yetkazish",
+    "JK 40-m."
+   ],
+   [
+    "Majburlash tufayli harakatini boshqara olmaslik",
+    "JK 41¹-m."
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m12",
+  "kind": "juft",
+  "i": 1,
+  "text": "Qoida ↔ JK moddasi",
+  "pairs": [
+   [
+    "Sanksiyadagi eng kam jazodan ham kamroq jazo",
+    "57-modda"
+   ],
+   [
+    "Aybini bo‘yniga olib, zararni qoplaganga 2/3 chegara",
+    "57¹-modda"
+   ],
+   [
+    "Tayyorgarlik va suiqasd uchun 3/4 chegara",
+    "58-modda"
+   ],
+   [
+    "Jazo o‘talmay turib yangi jinoyat qilinganda",
+    "60-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m13",
+  "kind": "duel",
+  "i": 13,
+  "text": "Maxsus qism moddasida alohida ko‘rsatilganda pushaymon bo‘lgan shaxsni javobgarlikdan ozod qilish SHARTligi qayerda?",
+  "options": [
+   "66-moddaning 2-qismida",
+   "66-moddaning 1-qismida",
+   "66¹-moddaning 1-qismida",
+   "71-moddaning 3-qismida"
+  ],
+  "correct": "66-moddaning 2-qismida",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m13",
+  "kind": "juft",
+  "i": 2,
+  "text": "Ozod qilish asosi ↔ JK moddasi",
+  "pairs": [
+   [
+    "Sharoit o‘zgarib, qilmish xavfliligini yo‘qotdi",
+    "65-modda"
+   ],
+   [
+    "Jabrlanuvchi bilan murosa, iqror, zarar qoplandi",
+    "66¹-modda"
+   ],
+   [
+    "Hukmgacha ruhiy holat buzildi",
+    "67-modda"
+   ],
+   [
+    "Hukmgacha amnistiya akti qo‘llandi",
+    "68-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m14",
+  "kind": "duel",
+  "i": 11,
+  "text": "Jazo davomida pensiya yoshiga yetgan mahkumni axloq tuzatish ishlaridan ozod qilish qaysi moddada?",
+  "options": [
+   "75-moddada",
+   "74-moddada",
+   "73-moddada",
+   "70-moddada"
+  ],
+  "correct": "75-moddada",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m14",
+  "kind": "juft",
+  "i": 2,
+  "text": "Holat ↔ JK moddasi",
+  "pairs": [
+   [
+    "Hukm ijro etilmay belgilangan muddat o‘tdi",
+    "69-modda"
+   ],
+   [
+    "Tasdiqlangan kitoblarni o‘qigani uchun muddat qisqardi",
+    "74¹-modda"
+   ],
+   [
+    "Hukmdan keyin jazoga to‘sqinlik qiluvchi og‘ir kasallik",
+    "75-modda"
+   ],
+   [
+    "Afv etish asosida jazodan ozod qilish",
+    "76-modda"
+   ]
+  ],
+  "reason": "Juft to‘plami: bir tomoni modda/qism/band raqami (yoki modda nomi) — raqam yodlash",
+  "cat": "2-modda/qism/band raqami"
+ },
+ {
+  "m": "m15",
+  "kind": "duel",
+  "i": 14,
+  "text": "Voyaga yetmaganlarga ozodlikni cheklash muddati qaysi moddada belgilangan?",
+  "options": [
+   "84¹-moddada",
+   "83-moddada",
+   "85-moddada",
+   "82¹-moddada"
+  ],
+  "correct": "84¹-moddada",
+  "reason": "Javob — modda/qism/band raqamini yodlash",
+  "cat": "2-modda/qism/band raqami"
+ }
+]

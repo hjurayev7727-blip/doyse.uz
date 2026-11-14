@@ -1,0 +1,93 @@
+/* Akademiya: katalog, kurs, dars (akademiya.js). Ranglar — mavzu o'zgaruvchilari (kun/tun). */
+.ak-hero{display:flex;gap:24px;align-items:center;justify-content:space-between;padding:28px;margin-bottom:18px;border-radius:22px}
+.ak-hero h1{margin:6px 0 10px;font-size:clamp(28px,4.4vw,46px);line-height:1.08}
+.ak-hero h1 em{color:var(--gold);font-style:normal}
+.ak-hero p{color:var(--t2);max-width:640px;line-height:1.55}
+.ak-xd{flex:0 0 auto}
+.ak-kick{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.ak-alt{font-size:14px;margin-top:-2px}
+.ak-kp{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.ak-kp span{display:grid;padding:10px 14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--ln);font-size:12px;color:var(--t2);min-width:92px}
+.ak-kp b{font-size:20px;color:var(--t1)}
+.ak-fc{margin-bottom:14px;flex-wrap:wrap}
+.ak-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ak-card{display:grid;gap:8px;align-content:start;padding:18px;border-radius:18px;color:inherit;text-decoration:none;min-height:170px;transition:transform .15s}
+.ak-card:hover{transform:translateY(-2px)}
+.ak-card.on{box-shadow:inset 0 0 0 2px var(--gold)!important}
+.ak-card b{font-size:17px;line-height:1.3}
+.ak-card small{color:var(--t2)}
+.ak-tag{font-size:11px;color:var(--t2);text-transform:uppercase;letter-spacing:.06em}
+.ak-st{justify-self:start;margin-top:auto;font-size:12px;padding:4px 10px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--ln);color:var(--t2)}
+.ak-st.on{background:var(--gold);color:#0B1B3A;box-shadow:none;font-weight:700}
+.ak-tfs{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:6px}
+.ak-tfs>div{padding:14px;border-radius:16px;display:grid;gap:4px}
+.ak-tfs small{color:var(--t2);line-height:1.4}
+.ak-mods{display:grid;gap:10px}
+.ak-mod{border-radius:18px;padding:0 16px}
+.ak-mod summary{display:flex;gap:14px;align-items:center;padding:16px 0;cursor:pointer;list-style:none}
+.ak-mod summary::-webkit-details-marker{display:none}
+.ak-mod summary>div{flex:1;display:grid;gap:3px}
+.ak-mod summary small{color:var(--t2)}
+.ak-mn{font:700 22px/1 Georgia,serif;color:var(--gold);min-width:34px}
+.ak-tf{font-size:11px;padding:4px 9px;border-radius:99px;box-shadow:inset 0 0 0 1px var(--ln);color:var(--t2);white-space:nowrap}
+.ak-tf.ek{background:#0B1B3A;color:#F5B400;box-shadow:none}
+.ak-drs{display:grid;gap:4px;padding-bottom:12px}
+.ak-dr{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;padding:10px 12px;border-radius:12px;color:inherit;text-decoration:none}
+a.ak-dr:hover{background:var(--k2)}
+.ak-dr.off{opacity:.75}
+.ak-dr small{color:var(--t2)}
+.ak-n{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;box-shadow:inset 0 0 0 1px var(--ln)}
+.ak-box,.ak-mat{padding:14px 16px;margin:0 0 14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--ln);line-height:1.55}
+.ak-box p,.ak-mat li{color:var(--t2)}
+.ak-mat ul{margin:6px 0 0 18px}
+.ak-rb{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.ak-rb span{font-size:12px;padding:5px 10px;border-radius:10px;background:var(--k2)}
+.ak-rb em{font-style:normal;color:var(--gold);margin-left:6px;font-weight:700}
+.ak-lh{margin:4px 0 16px}
+.ak-lh h1{font-size:clamp(26px,4vw,40px);line-height:1.1;margin:6px 0 10px}
+.ak-img{margin:0 0 18px;border-radius:20px;overflow:hidden;padding:0}
+.ak-img img{display:block;width:100%;height:auto;background:#FFF7EA}
+.ak-scene{position:relative;padding:18px 20px 18px 22px;margin-bottom:18px;border-left:4px solid var(--gold);background:var(--k2);border-radius:0 16px 16px 0;font-style:italic;line-height:1.6}
+.ak-scene>span{display:block;font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:6px}
+.ak-art{max-width:760px;line-height:1.7;font-size:17px}
+.ak-art h2{font-size:22px;margin:26px 0 8px}
+.ak-art p{margin:0 0 12px}
+.ak-nm{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ak-nm>div{padding:14px;border-radius:16px;display:grid;gap:8px;align-content:start}
+.ak-nm small{font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase}
+.ak-old small{color:#E0705E}
+.ak-new small{color:#2BD4A4}
+.ak-new{box-shadow:inset 0 0 0 2px #2BD4A4!important}
+.ak-nm pre{white-space:pre-wrap;word-break:break-word;font:14px/1.55 ui-monospace,Menlo,monospace;margin:0;color:var(--t1)}
+.ak-nm button{justify-self:start}
+.ak-iz{color:var(--t2);margin:10px 0 0;line-height:1.55}
+.ak-trap{margin:18px 0;padding:16px 18px;border-radius:16px;box-shadow:inset 0 0 0 2px #E0705E!important;line-height:1.55}
+.ak-trap b{color:#E0705E}
+.ak-dx{display:flex;gap:14px;align-items:center;padding:12px 16px;border-radius:18px;margin:14px 0}
+.ak-dx p{margin:0;line-height:1.5}
+.ak-eq{display:grid;gap:8px;list-style:none;padding:0;margin:0}
+.ak-eq li{padding:12px 16px;border-radius:14px;border-left:4px solid var(--gold)}
+.ak-test{display:grid;gap:12px}
+.ak-q{padding:16px;border-radius:18px}
+.ak-q>b{display:flex;gap:10px;line-height:1.45}
+.ak-q>b span{flex:0 0 26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--gold);color:#0B1B3A;font-size:13px}
+.ak-os{display:grid;gap:8px;margin-top:12px}
+.ak-o{text-align:left;padding:11px 14px;border-radius:12px;border:0;box-shadow:inset 0 0 0 1px var(--ln);background:transparent;color:inherit;font:inherit;cursor:pointer;line-height:1.4}
+.ak-o:hover:not(:disabled){box-shadow:inset 0 0 0 2px var(--gold)}
+.ak-o.ok{box-shadow:inset 0 0 0 2px #2BD4A4;background:rgba(43,212,164,.12)}
+.ak-o.no{box-shadow:inset 0 0 0 2px #E0705E;background:rgba(224,112,94,.12)}
+.ak-o.dim{opacity:.5}
+.ak-e{margin:10px 0 0;color:#E0705E;line-height:1.5}
+.ak-e.ok{color:#2BD4A4}
+.ak-res{display:flex;gap:14px;align-items:center;padding:16px;border-radius:18px}
+.ak-res>div{flex:1;display:grid}
+.ak-res b{font-size:26px}
+.ak-nav{display:flex;justify-content:space-between;gap:10px;margin:28px 0 10px;flex-wrap:wrap}
+@media (max-width:700px){
+ .ak-hero{flex-direction:column-reverse;align-items:flex-start;padding:20px}
+ .ak-xd svg{width:84px;height:84px}
+ .ak-tfs,.ak-nm{grid-template-columns:1fr}
+ .ak-art{font-size:16px}
+ .ak-dr{grid-template-columns:26px 1fr}
+ .ak-dr small{display:none}
+}

@@ -1,0 +1,90 @@
+[
+ {
+  "t": "f07",
+  "k": "mc",
+  "q": "Fuqarolik qonunchiligida umumiy da’vo muddati qancha?",
+  "o": [
+   "Uch yil",
+   "Bir yil",
+   "Ikki yil",
+   "O‘n yil"
+  ],
+  "c": 0,
+  "e": "Umumiy da’vo muddati uch yil; ayrim talablar uchun qonunchilikda qisqartirilgan yoki uzaytirilgan maxsus muddatlar belgilanishi mumkin.",
+  "s": "FK 150-m.",
+  "l": 1
+ },
+ {
+  "t": "f07",
+  "k": "mc",
+  "q": "Umumiy qoidaga ko‘ra da’vo muddati qaysi kundan o‘ta boshlaydi?",
+  "o": [
+   "Huquq buzilganini bilgan yoki bilishi lozim bo‘lgan kundan",
+   "Huquqbuzarning shaxsi aniq belgilangan kundan boshlab",
+   "Nizoli majburiyat yuzaga kelgan shartnoma tuzilgan kundan",
+   "Da’vogar sudga ariza topshirgan kundan boshlab"
+  ],
+  "c": 0,
+  "e": "Da’vo muddati shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan o‘ta boshlaydi; muayyan ijro muddatli majburiyatlarda — shu muddat tugagach.",
+  "s": "FK 154-m. 1-q.",
+  "l": 1
+ },
+ {
+  "t": "f07",
+  "k": "mc",
+  "q": "Sud da’vo muddatini qanday tartibda qo‘llaydi?",
+  "o": [
+   "Nizodagi tarafning qaror chiqarilgunga qadar bergan arizasiga ko‘ra",
+   "Har bir ishda o‘z tashabbusi bilan, taraflar arizasidan qat’i nazar",
+   "Faqat prokurorning taqdimnomasi asosida, istisno hollarda",
+   "Da’vo arizasini qabul qilish bosqichida arizani qaytarish orqali"
+  ],
+  "c": 0,
+  "e": "Da’vo muddati o‘tgan bo‘lsa ham da’vo ko‘rib chiqishga qabul qilinadi; sud muddatni faqat nizodagi tarafning qaror chiqarilgunga qadar bergan arizasi bilan qo‘llaydi va bu da’voni rad etish uchun asos bo‘ladi.",
+  "s": "FK 153-m.",
+  "l": 2
+ },
+ {
+  "t": "f07",
+  "k": "mc",
+  "q": "Quyidagi talablardan qaysi biriga da’vo muddati joriy qilinmaydi?",
+  "o": [
+   "Jinoyat tufayli yetkazilgan zararni to‘lash haqidagi talab",
+   "Qarz shartnomasi bo‘yicha qarzni qaytarish haqidagi talab",
+   "Shartnomaviy neustoykani undirish haqidagi talab",
+   "Oldi-sotdi bo‘yicha tovar narxini to‘lash haqidagi talab"
+  ],
+  "c": 0,
+  "e": "Da’vo muddati jinoyat tufayli yetkazilgan zarar, shaxsiy nomulkiy huquqlarni himoya qilish, omonatlarni qaytarish, negator talablar va boshqa qonunda ko‘rsatilgan talablarga joriy qilinmaydi.",
+  "s": "FK 163-m.",
+  "l": 2
+ },
+ {
+  "t": "f07",
+  "k": "mc",
+  "q": "Oylar bilan hisoblanadigan muddatning tugashi tegishli raqam bo‘lmagan oyga to‘g‘ri kelsa, muddat qachon tugaydi?",
+  "o": [
+   "Shu oyning oxirgi kunida",
+   "Keyingi oyning birinchi kunida",
+   "Oldingi oyning oxirgi kunida",
+   "Shu oyning o‘n beshinchi kunida"
+  ],
+  "c": 0,
+  "e": "Masalan, 31-yanvardan bir oylik muddat fevralda 31-sana bo‘lmagani uchun fevralning oxirgi kunida tugaydi.",
+  "s": "FK 147-m. 6-q.",
+  "l": 2
+ },
+ {
+  "t": "f07",
+  "k": "tn",
+  "q": "Taraflar o‘zaro kelishuv bilan da’vo muddatini uzaytirishi yoki qisqartirishi mumkin.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 1,
+  "e": "Noto‘g‘ri. Da’vo muddatlari va ularni hisoblash tartibi taraflarning kelishuvi bilan o‘zgartirilishi mumkin emas; bunday bitim haqiqiy sanalmaydi.",
+  "s": "FK 152-m. 1-q.",
+  "l": 1
+ }
+]

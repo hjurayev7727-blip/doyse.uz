@@ -1,0 +1,887 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda SI birinchi navbatda qaysi konstitutsiyaviy qadriyatga xavf solmoqda?",
+    "cats": [
+     "Shaxsiy hayot va ma’lumotlar daxlsizligi",
+     "Tenglik va kamsitmaslik",
+     "So‘z va axborot erkinligi",
+     "Algoritmik shaffoflik va inson nazorati"
+    ],
+    "cards": [
+     {
+      "t": "S. ko‘chadagi aqlli kameralar uning yuzini tanib, kun bo‘yi qayerlarga borganini roziligisiz qayd etib borganini bilib qoldi.",
+      "c": 0,
+      "e": "Yuzni tanish va geo-kuzatuv shaxsning harakatini uzluksiz qayd etib, shaxsiy hayot daxlsizligini buzadi va yalpi nazorat xavfini tug‘diradi.",
+      "s": "Konstitutsiya 31-m."
+     },
+     {
+      "t": "Xususiy kompaniya L. va yana yuz minglab odamlarning ijtimoiy tarmoqdagi suratlarini ruxsatsiz yig‘ib, yuz ma’lumotlari bazasini tuzdi.",
+      "c": 0,
+      "e": "Biometrik ma’lumotlarni egasining roziligisiz yig‘ish raqamli daxlsizlikka tajovuz; Clearview AI holati shunga misol sifatida keltiriladi.",
+      "s": "Konstitutsiya 31-m."
+     },
+     {
+      "t": "Ishga qabul tizimi o‘tmishdagi kadrlar ma’lumotlari asosida o‘qitilgani sababli ayol nomzod Z.ni va unga o‘xshashlarni muntazam past baholadi.",
+      "c": 1,
+      "e": "Tarixiy ma’lumotlardagi stereotip algoritm orqali avtomatik takrorlanadi — bu algoritmik diskriminatsiya, tenglik tamoyiliga zid.",
+      "s": ""
+     },
+     {
+      "t": "Retsidiv xavfini baholovchi dastur qora tanli N.ga xuddi shunday sharoitdagi oq tanli sudlanuvchiga qaraganda ancha yuqori xavf bahosi berdi.",
+      "c": 1,
+      "e": "Bir xil sharoitda irqiga ko‘ra turlicha baho berilishi kamsitishdir; AQShdagi COMPAS algoritmi holati aynan shunday baholangan.",
+      "s": ""
+     },
+     {
+      "t": "Ijtimoiy tarmoq algoritmi K.ga faqat uning qarashlariga mos postlarni ko‘rsatib, muqobil fikrlarni lentadan butunlay chiqarib tashladi.",
+      "c": 2,
+      "e": "«Filtr pufakchasi» foydalanuvchining axborot doirasini toraytiradi va axborotni erkin izlash hamda olish huquqiga tahdid soladi.",
+      "s": "Konstitutsiya 33-m."
+     },
+     {
+      "t": "Davlat portalidagi algoritm R.ning subsidiya arizasini avtomatik rad etdi; qaror mezonlari sir tutildi, e’tiroz bildirish yo‘li ko‘rsatilmadi.",
+      "c": 3,
+      "e": "SI qarori qanday chiqqani tushuntirilmagan va e’tiroz imkoni yo‘q — shaffoflik hamda inson nazorati talablari buzilgan.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Xorijiy tajriba: SI bilan bog‘liq misol ↔ davlat",
+    "pairs": [
+     [
+      "Retsidiv xavfini baholashda COMPAS algoritmi qo‘llangan",
+      "AQSh"
+     ],
+     [
+      "Sud qarorlarining bir qismi SI orqali chiqarilmoqda",
+      "Estoniya"
+     ],
+     [
+      "«Raqamli maxfiylik» huquqi konstitutsiyaviy darajada himoyalangan",
+      "Germaniya"
+     ],
+     [
+      "«Ijtimoiy kredit tizimi» shaxsiy hayotga kuchli aralashuv tug‘dirgan",
+      "Xitoy"
+     ]
+    ],
+    "e": "AQSh — algoritmik xavf tahlili va COMPAS, Estoniya — sud qarorlarida SI, Germaniya — raqamli maxfiylikning konstitutsiyaviy himoyasi, Xitoy — ijtimoiy kredit tizimi salbiy misoli.",
+    "s": ""
+   },
+   {
+    "title": "Raqamli huquq atamalari: ta’rif ↔ atama",
+    "pairs": [
+     [
+      "Tarixiy ma’lumotlardagi stereotiplarning tizim orqali avtomatik takrorlanishi",
+      "Algoritmik diskriminatsiya"
+     ],
+     [
+      "SI qarori qanday chiqqanini tushuntirish va unga e’tiroz bildirish imkoni",
+      "Algoritmik shaffoflik"
+     ],
+     [
+      "Raqamli makonda shaxsiy ma’lumotlar ustidan nazorat va hayot himoyasi",
+      "Raqamli daxlsizlik"
+     ],
+     [
+      "Shaxs joylashuvini uzluksiz kuzatib boruvchi SI funksiyasi",
+      "Geo-kuzatuv (geo-tracking)"
+     ]
+    ],
+    "e": "Atamalar SIning inson huquqlariga ta’sirini ifodalaydi: kamsitish xavfi, qarorlar ochiqligi, shaxsiy ma’lumotlar himoyasi va yalpi kuzatuv xavfi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "YUNESKO «Sun’iy intellekt etikasi bo‘yicha tavsiyanoma»ni qaysi yili qabul qilgan?",
+    "o": [
+     "2021-yil",
+     "2019-yil",
+     "2023-yil",
+     "2018-yil"
+    ],
+    "c": 0,
+    "e": "YUNESKO 2021-yilda Recommendation on the Ethics of Artificial Intelligence hujjatini qabul qilib, inson huquqlariga asoslangan yondashuvni talab qilgan.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaga ko‘ra yozishmalar, telefon so‘zlashuvlari va elektron xabarlar sirining daxlsizligi qaysi moddada kafolatlangan?",
+    "o": [
+     "31-modda",
+     "33-modda",
+     "29-modda",
+     "40-modda"
+    ],
+    "c": 0,
+    "e": "31-modda shaxsiy hayot daxlsizligi va yozishmalar sirini kafolatlaydi; SI asosidagi kuzatuv aynan shu huquqqa tahdid soladi.",
+    "s": ""
+   },
+   {
+    "q": "«Predictive policing» funksiyasi nimani anglatadi?",
+    "o": [
+     "Xulqni prognoz qilish",
+     "Yuzni tanish",
+     "Joylashuvni kuzatish",
+     "Kontentni filtrlash"
+    ],
+    "c": 0,
+    "e": "Predictive policing — shaxs xulqini, ehtimoliy huquqbuzarlikni oldindan bashorat qilish; yuzni tanish va geo-kuzatuv bilan birga yalpi nazorat xavfini oshiradi.",
+    "s": ""
+   },
+   {
+    "q": "AQShdagi Clearview AI holati SIning qaysi xavfiga misol bo‘ladi?",
+    "o": [
+     "Yuz ma’lumotlarini ruxsatsiz yig‘ish",
+     "Retsidiv xavfini noto‘g‘ri baholash",
+     "Sud qarorlarini avtomatik chiqarish",
+     "Kontentni qat’iy filtrlash"
+    ],
+    "c": 0,
+    "e": "Kompaniya yuz minglab fuqarolarning yuz ma’lumotlarini ruxsatsiz yig‘gani jamoatchilik e’tiroziga sabab bo‘lgan — bu shaxsiy daxlsizlikka tajovuz.",
+    "s": ""
+   },
+   {
+    "q": "Algoritmik diskriminatsiyaning asosiy manbai nima?",
+    "o": [
+     "Tarixiy ma’lumotlardagi stereotiplar",
+     "Dasturchining ataylab bergan buyrug‘i",
+     "Serverlar quvvatining yetishmasligi",
+     "Foydalanuvchilarning haddan ko‘pligi"
+    ],
+    "c": 0,
+    "e": "SI insonlar taqdim etgan katta ma’lumotlar asosida ishlaydi; ulardagi stereotiplar algoritm tomonidan avtomatik takrorlanadi va qonuniylashadi.",
+    "s": ""
+   },
+   {
+    "q": "Estoniyada SI qaysi sohada qo‘llanayotgani misol sifatida keltiriladi?",
+    "o": [
+     "Sud qarorlarining bir qismini chiqarish",
+     "Saylov natijalarini hisoblash",
+     "Soliq stavkalarini belgilash",
+     "Qonun loyihalarini yozish"
+    ],
+    "c": 0,
+    "e": "Estoniyada sud qarorlarining bir qismi SI orqali chiqarilmoqda; bunda ham inson nazorati, shaffoflik va taraflar tengligi saqlanishi lozim.",
+    "s": ""
+   },
+   {
+    "q": "Ko‘plab an’anaviy konstitutsiyalarda qaysi tushunchalar mavjud emasligi qayd etiladi?",
+    "o": [
+     "«Raqamli shaxs», «algoritmik javobgarlik»",
+     "«Shaxsiy hayot», «yozishmalar siri»",
+     "«So‘z erkinligi», «fikr erkinligi»",
+     "«Tenglik», «kamsitmaslik»"
+    ],
+    "c": 0,
+    "e": "An’anaviy konstitutsiyalar SIning murakkab, transchegaraviy xususiyatini qamrab ololmaydi: ularda raqamli shaxs, raqamli daxlsizlik, algoritmik javobgarlik yo‘q.",
+    "s": ""
+   },
+   {
+    "q": "SI qarorlari bilan bog‘liq qaysi talab har qanday holatda saqlanishi lozim?",
+    "o": [
+     "Inson nazorati va shaffoflik",
+     "Qarorlarning to‘liq avtomatlashuvi",
+     "Algoritm kodining tijorat siri",
+     "Faqat davlat tizimida qo‘llash"
+    ],
+    "c": 0,
+    "e": "SI qayerda qo‘llanmasin, qarorlar inson tomonidan nazorat qilinishi, shaffoflik va taraflar tengligi ta’minlanishi shart.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Qaysi davlatda «raqamli maxfiylik» huquqi konstitutsiyaviy darajada himoyalangani qayd etiladi?",
+    "o": [
+     "Germaniya",
+     "Estoniya",
+     "Kanada",
+     "Niderlandiya"
+    ],
+    "e": "Germaniyada raqamli maxfiylik konstitutsiyaviy darajada himoyalangan. Bu SI davrida shaxsiy hayotni himoya qilishning ijobiy namunasi hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Shaxsiy hayotga kuchli aralashuvga olib kelgan «ijtimoiy kredit tizimi» qaysi davlatda joriy etilgan?",
+    "o": [
+     "Xitoy",
+     "AQSh",
+     "Germaniya",
+     "Estoniya"
+    ],
+    "e": "Xitoydagi «ijtimoiy kredit tizimi» SI yordamida fuqarolar xulqini kuzatish va baholash orqali shaxsiy hayotga aralashuvning salbiy misoli sifatida keltiriladi.",
+    "s": ""
+   },
+   {
+    "q": "AQSh sud tizimida qo‘llangan COMPAS algoritmi nimani baholagan?",
+    "o": [
+     "Qayta jinoyat sodir etish xavfini",
+     "Sudyalarning ish yuklamasini",
+     "Jinoyat ishlari navbatini",
+     "Guvohlar ko‘rsatuvini"
+    ],
+    "e": "COMPAS retsidiv xavfini baholagan. Bir xil sharoitda qora tanli fuqarolarga asossiz yuqori xavf bahosi bergani aniqlangan.",
+    "s": ""
+   },
+   {
+    "q": "Fikr va so‘z erkinligi, axborotni izlash, olish va tarqatish huquqi Konstitutsiyaning qaysi moddasida?",
+    "o": [
+     "33-modda",
+     "31-modda",
+     "38-modda",
+     "40-modda"
+    ],
+    "e": "33-modda fikr va so‘z erkinligini hamda axborotni izlash, olish va tarqatish huquqini kafolatlaydi. 31-modda shaxsiy hayot daxlsizligiga bag‘ishlangan.",
+    "s": ""
+   },
+   {
+    "q": "Geo-tracking funksiyasi nimani anglatadi?",
+    "o": [
+     "Joylashuvni uzluksiz kuzatish",
+     "Yuz tasviridan shaxsni aniqlash",
+     "Xulq-atvorni oldindan bashorat qilish",
+     "Ovozdan shaxsni tanish"
+    ],
+    "e": "Geo-tracking — shaxs joylashuvini to‘xtovsiz kuzatib borish. U yuzni tanish va xulqni prognozlash bilan birga yalpi nazorat xavfini oshiradi.",
+    "s": ""
+   },
+   {
+    "q": "«Recommendation on the Ethics of Artificial Intelligence» hujjatini qaysi tashkilot qabul qilgan?",
+    "o": [
+     "YUNESKO",
+     "Yevropa Kengashi",
+     "BMT OHCHR",
+     "Yevropa Ittifoqi"
+    ],
+    "e": "YUNESKO 2021-yilda SI etikasi bo‘yicha tavsiyanoma qabul qilgan. Unda SI xavflariga qarshi inson huquqlariga asoslangan yondashuv talab etiladi.",
+    "s": ""
+   },
+   {
+    "q": "Muallif taklifiga ko‘ra SI haqidagi yangi norma 33-moddaga nechanchi qism sifatida qo‘shilishi kerak?",
+    "o": [
+     "Beshinchi qism",
+     "Birinchi qism",
+     "Uchinchi qism",
+     "Ikkinchi qism"
+    ],
+    "e": "33-moddani beshinchi qism bilan to‘ldirish taklif etiladi. Bu amaldagi norma emas, balki mualliflik taklifi.",
+    "s": ""
+   },
+   {
+    "q": "SI tizimlari o‘rganadigan ulkan hajmdagi ma’lumotlar qanday ataladi?",
+    "o": [
+     "Big data",
+     "Blockchain",
+     "Cloud storage",
+     "Open source"
+    ],
+    "e": "SI insonlar taqdim etgan big data asosida ishlaydi. Shu sababli ma’lumotdagi stereotiplar algoritm qarorlariga ko‘chib o‘tishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "SI normalari bilan «Axborotlashtirish to‘g‘risida»gi Qonundan tashqari yana qaysi qonunni to‘ldirish taklif etiladi?",
+    "o": [
+     "«Elektron hukumat to‘g‘risida»gi",
+     "«Xalqaro shartnomalar to‘g‘risida»gi",
+     "«Referendum to‘g‘risida»gi",
+     "«Fuqarolik to‘g‘risida»gi"
+    ],
+    "e": "Fuqarolarni algoritmik o‘zboshimchalikdan himoya qilish uchun ikkala qonunni — axborotlashtirish va elektron hukumat haqidagi qonunlarni SI normalari bilan to‘ldirish taklif qilinadi.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaga ko‘ra elektron xabarlar sirini saqlash huquqini cheklashga qanday asosda yo‘l qo‘yiladi?",
+    "o": [
+     "Qonunga muvofiq va sud qarori bilan",
+     "Prokuror ruxsati bilan",
+     "Provayder qarori bilan",
+     "Ichki ishlar organi buyrug‘i bilan"
+    ],
+    "e": "Yozishmalar va elektron xabarlar sirini cheklash faqat qonunga muvofiq va sud qarori asosida mumkin. Bu kiberxavfsizlik choralarining konstitutsiyaviy chegarasidir.",
+    "s": "Konstitutsiya 31-m."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoida ↔ hujjat",
+    "pairs": [
+     [
+      "Avtomatik qarorlar ustidan inson aralashuvi talabi",
+      "YeI GDPR"
+     ],
+     [
+      "SI etikasiga inson huquqlari asosidagi yondashuv",
+      "YUNESKO tavsiyanomasi (2021)"
+     ],
+     [
+      "Shaxsiy hayot va yozishmalar siri daxlsizligi",
+      "Konstitutsiya 31-moddasi"
+     ]
+    ]
+   },
+   {
+    "title": "SI funksiyasi ↔ inglizcha nomi",
+    "pairs": [
+     [
+      "Kamera orqali shaxsni yuzidan aniqlash",
+      "Facial recognition"
+     ],
+     [
+      "Huquqbuzarlik ehtimolini oldindan bashorat qilish",
+      "Predictive policing"
+     ],
+     [
+      "Telefon joylashuvini to‘xtovsiz kuzatib borish",
+      "Geo-tracking"
+     ]
+    ]
+   },
+   {
+    "title": "Tahdid ↔ zarar ko‘radigan huquq",
+    "pairs": [
+     [
+      "Ijtimoiy tarmoq faqat bir xil qarashlarni ko‘rsatadi",
+      "Axborot erkinligi"
+     ],
+     [
+      "Algoritm bir guruhga asossiz yuqori xavf bahosi beradi",
+      "Tenglik (kamsitilmaslik)"
+     ],
+     [
+      "Yuz tasvirlarini ruxsatsiz bazaga yig‘ish",
+      "Shaxsiy hayot daxlsizligi"
+     ]
+    ]
+   },
+   {
+    "title": "O‘zbekiston uchun taklif ↔ yo‘nalish",
+    "pairs": [
+     [
+      "SI ishtirokchilari maqomi va javobgarligini belgilash",
+      "Maxsus qonun"
+     ],
+     [
+      "SI qarori bo‘yicha e’tiroz va inson aralashuvi huquqi",
+      "33-moddaga yangi qism"
+     ],
+     [
+      "Aqlli kameralar ustidan deputatlar kuzatuvi",
+      "Parlament nazorati"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Raqamli daxlsizlik",
+    "b": "Onlayn makonda shaxsiy hayot va ma’lumotlar ustidan nazorat",
+    "s": ""
+   },
+   {
+    "a": "Algoritmik shaffoflik",
+    "b": "SI qarori qanday chiqqanini tushuntirish va e’tiroz imkoni",
+    "s": ""
+   },
+   {
+    "a": "Algoritmik diskriminatsiya",
+    "b": "Eski ma’lumotdagi stereotiplarni SI tomonidan takrorlash",
+    "s": ""
+   },
+   {
+    "a": "Big data",
+    "b": "SI o‘rganadigan ulkan hajmdagi axborot to‘plami",
+    "s": ""
+   },
+   {
+    "a": "Inson aralashuvi",
+    "b": "Avtomatik qarorni odam tomonidan mazmunan qayta ko‘rish",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda qaysi huquqiy kafolat yetishmayapti?",
+    "cats": [
+     "Inson aralashuvi",
+     "Algoritmik shaffoflik",
+     "Sud qarori bilan cheklash",
+     "Ta’sirni oldindan baholash"
+    ],
+    "cards": [
+     {
+      "t": "Talaba K.ning grant arizasini tizim avtomatik rad etdi, komissiya esa natijani qayta ko‘rmasdan imzoladi.",
+      "c": 0,
+      "e": "Huquqiy oqibat tug‘diruvchi avtomatik qaror odam tomonidan mazmunan qayta ko‘rilishi kerak; rasmiy imzo nazorat o‘rnini bosa olmaydi.",
+      "s": ""
+     },
+     {
+      "t": "Fuqaro M.ga tizim soliq jarimasi hisobladi, ammo qaysi mezonlar sabab bo‘lganini hech bir xodim aytib bera olmadi.",
+      "c": 1,
+      "e": "Fuqaro SI qarori qanday qabul qilinganini bilishi va unga asosli e’tiroz bildira olishi lozim; sababsiz qaror shaffoflik talabini buzadi.",
+      "s": ""
+     },
+     {
+      "t": "Tergovchi fuqaro T.ning messenjer yozishmalarini operator orqali faqat o‘z xati bilan olib qo‘ydi.",
+      "c": 2,
+      "e": "Yozishmalar va elektron xabarlar sirini cheklash faqat qonunga muvofiq va sud qarori asosida mumkin; tergovchining xati yetarli emas.",
+      "s": "Konstitutsiya 31-m."
+     },
+     {
+      "t": "Shahar hokimligi yuzni taniydigan kameralarni ishga tushirishdan oldin ularning fuqarolar huquqlariga xavfini o‘rganmadi.",
+      "c": 3,
+      "e": "Yalpi kuzatuv xavfi yuqori tizimlar joriy etilishidan oldin ijtimoiy ta’sir darajasiga ko‘ra tahlil qilinishi kerak (Kanada va Niderlandiya tajribasi).",
+      "s": ""
+     },
+     {
+      "t": "Bemor L.ga SI tashxisi asosida operatsiya buyurildi, shifokor esa natijani tekshirmay tasdiqladi.",
+      "c": 0,
+      "e": "SI faqat yordamchi vosita bo‘lishi kerak: inson taqdiriga oid yakuniy qaror mutaxassisning mustaqil tekshiruvidan o‘tishi lozim.",
+      "s": ""
+     },
+     {
+      "t": "Ish izlovchi S.ning rezyumesini algoritm chetlatdi; kompaniya saralash mezonlarini «tijorat siri» deb oshkor qilmadi.",
+      "c": 1,
+      "e": "Mezonlar yashirilsa, kamsitish bor-yo‘qligini aniqlash va unga e’tiroz bildirish imkonsiz bo‘ladi; shaxsga qaror sabablari tushuntirilishi kerak.",
+      "s": ""
+     },
+     {
+      "t": "Xizmat SI yordamida fuqaro U.ning elektron pochtasini kuzatmoqchi, bunga esa faqat idora rahbari ruxsat bergan.",
+      "c": 2,
+      "e": "Kiberxavfsizlik maqsadi ham xabarlar sirini cheklash tartibini bekor qilmaydi: idora rahbari ruxsati o‘rniga sud qarori talab etiladi.",
+      "s": "Konstitutsiya 31-m."
+     },
+     {
+      "t": "Vazirlik pensiya tayinlovchi algoritmni sinovsiz va ijtimoiy oqibatlarini tahlil qilmay butun respublikaga joriy etdi.",
+      "c": 3,
+      "e": "Ommaviy ijtimoiy ta’sirga ega SI tizimlari xavf darajasiga ko‘ra tasniflanib, joriy etilishidan oldin maxsus tekshiruvdan o‘tkazilishi kerak.",
+      "s": ""
+     },
+     {
+      "t": "Sug‘urta kompaniyasi mijoz V.ga polis narxi nega oshganini faqat «dastur hisobladi» deb izohladi.",
+      "c": 1,
+      "e": "«Dastur hisobladi» degan javob izoh emas: mijoz narxga qaysi omillar ta’sir qilganini bilishi va natijaga e’tiroz bildira olishi lozim.",
+      "s": ""
+     },
+     {
+      "t": "Avtomatik tizim haydovchi Y.ga jarima yozdi; uning shikoyatini ham boshqa algoritm ko‘rib, rad etdi.",
+      "c": 0,
+      "e": "Shikoyatni yana mashina ko‘rib chiqsa, haqiqiy nazorat bo‘lmaydi; e’tiroz bosqichida qarorni inson ko‘rib chiqishi ta’minlanishi kerak.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "SI tizimlarining «geo-tracking» funksiyasi nimani anglatadi?",
+   "o": [
+    "Yuz tasvirini bazadagi suratlar bilan solishtirish",
+    "Kelajakdagi huquqbuzarlikni oldindan prognozlash",
+    "Shaxs joylashuvini uzluksiz kuzatib borish",
+    "Foydalanuvchiga mos kontentni saralab berish"
+   ],
+   "c": 2,
+   "e": "Geo-tracking — joylashuvni uzluksiz kuzatish. Yuzni tanish va xulqni prognozlash bilan birga u fuqarolarni yalpi nazorat ostiga olish xavfini oshiradi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Shaxsiy ma’lumotlar ustidan nazorat va raqamli makonda shaxsiy hayot himoyasi qaysi tushuncha bilan ifodalanadi?",
+   "o": [
+    "Algoritmik shaffoflik",
+    "Raqamli daxlsizlik",
+    "Filtr pufakchasi",
+    "Algoritmik javobgarlik"
+   ],
+   "c": 1,
+   "e": "Raqamli daxlsizlik shaxsning o‘z ma’lumotlari ustidan nazoratini va raqamli muhitda shaxsiy hayot himoyasini anglatadi; ko‘p an’anaviy konstitutsiyalarda bu tushuncha yo‘q.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Xitoyda joriy etilgan «ijtimoiy kredit tizimi» SI bilan bog‘liq qanday muammoga misol sifatida keltiriladi?",
+   "o": [
+    "Bank kreditlarini avtomatik rasmiylashtirish",
+    "Sud qarorlarini SI orqali chiqarish",
+    "Ommaviy axborot vositalarini davlatlashtirish",
+    "Shaxsiy hayotga kuchli aralashuv"
+   ],
+   "c": 3,
+   "e": "Ijtimoiy kredit tizimi shaxsiy hayotga kuchli aralashuv holatlarini yuzaga keltirgan salbiy misol sifatida GDPR yondashuviga qarama-qarshi qo‘yiladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "AQSh sud tizimida qo‘llangan COMPAS algoritmi aynan nimani baholash uchun ishlatilgan?",
+   "o": [
+    "Qayta jinoyat sodir etish xavfini",
+    "Sudyalarning ish yuklamasini",
+    "Dalillarning haqiqiyligini",
+    "Advokat xizmati narxini"
+   ],
+   "c": 0,
+   "e": "COMPAS retsidiv xavfini baholagan va bir xil sharoitda qora tanli fuqarolarga asossiz yuqoriroq xavf bahosi bergani aniqlangan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "YUNESKOning 2021-yilgi «Sun’iy intellekt etikasi bo‘yicha tavsiyanoma»si SI xavflariga qarshi qanday yondashuvni talab qiladi?",
+   "o": [
+    "Texnologik neytrallik yondashuvini",
+    "Bozorning o‘zini o‘zi tartibga solishini",
+    "Inson huquqlariga asoslangan yondashuvni",
+    "SI ishlab chiqishni to‘liq taqiqlashni"
+   ],
+   "c": 2,
+   "e": "Tavsiyanoma SI xavf-xatarlariga qarshi barqaror, inson huquqlariga asoslangan yondashuv ishlab chiqilishi lozimligini ko‘rsatadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Konstitutsiyada fikr va so‘z erkinligi bilan bir qatorda mustahkamlangan qaysi huquqqa algoritmik filtrlash bevosita tahdid soladi?",
+   "o": [
+    "Davlat xizmatiga teng kirish huquqi",
+    "Axborotni izlash, olish va tarqatish huquqi",
+    "Davlat organlariga murojaat qilish huquqi",
+    "Mitinglar va namoyishlar o‘tkazish huquqi"
+   ],
+   "c": 1,
+   "e": "Filtr pufakchalari va kontentning qat’iy filtrlanishi shaxsning axborotni erkin izlash, olish va tarqatish huquqini toraytiradi.",
+   "s": "Konstitutsiya 33-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "O‘zbekistonda xavfsizlik kameralarini aqlli monitoringga o‘tkazish loyihalari bo‘yicha qaysi kamchilik qayd etiladi?",
+   "o": [
+    "Kameralar uchun texnik standartlar yo‘qligi",
+    "Loyihalarni moliyalash manbai aniq emasligi",
+    "Yig‘ilgan ma’lumotlar faqat xorijda saqlanishi",
+    "Parlament va jamoatchilik nazorati yo‘qligi"
+   ],
+   "c": 3,
+   "e": "Aqlli kuzatuv tizimlari ustidan parlament nazorati yoki fuqarolik jamiyati monitoringi mexanizmlari hali shakllanmagan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "SI faoliyatini tartibga soluvchi maxsus qonun, taklifga ko‘ra, avvalo nimani belgilashi lozim?",
+   "o": [
+    "SI ishtirokchilarining huquqiy maqomi va javobgarligini",
+    "SI dasturlari savdosiga soliq imtiyozlari tartibini",
+    "SI mahsulotlarini xorijga eksport qilish kvotalarini",
+    "Davlat organlarida SI mutaxassislari shtat sonini"
+   ],
+   "c": 0,
+   "e": "Taklif etilayotgan maxsus qonunchilik bazasi SI faoliyatini tartibga solib, uning ishtirokchilarining huquqiy maqomi va javobgarligini belgilashi kerak.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolarni «algoritmik diktatura»dan himoya qilish uchun qaysi qonunlarni SI normalari bilan to‘ldirish taklif etiladi?",
+   "o": [
+    "«Murojaatlar to‘g‘risida» va «Davlat fuqarolik xizmati to‘g‘risida»",
+    "«Telekommunikatsiyalar to‘g‘risida» va «Reklama to‘g‘risida»",
+    "«Axborotlashtirish to‘g‘risida» va «Elektron hukumat to‘g‘risida»",
+    "«Referendum to‘g‘risida» va «Xalqaro shartnomalar to‘g‘risida»"
+   ],
+   "c": 2,
+   "e": "Konstitutsiyaga raqamli daxlsizlik normasini kiritish bilan birga «Axborotlashtirish to‘g‘risida»gi va «Elektron hukumat to‘g‘risida»gi qonunlarni to‘ldirish taklif qilinadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "To‘g‘ri qo‘llanganda SI texnologiyalari fuqarolarning axborotga erkin kirish huquqini qo‘llab-quvvatlashi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "SI ma’lumotlarni tezkor qidirib topish orqali axborotga erkin kirishni qo‘llab-quvvatlaydi; xavf faqat noto‘g‘ri foydalanilganda — filtrlash va manipulyatsiyada yuzaga keladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Germaniyada «raqamli maxfiylik» huquqi konstitutsiyaviy darajada emas, faqat oddiy qonun darajasida himoyalangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Germaniya ijobiy misol sifatida keltiriladi: u yerda «raqamli maxfiylik» huquqi aynan konstitutsiyaviy darajada himoyalangan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "O‘zbekiston Konstitutsiyasining amaldagi tahririda SI asosidagi qarorlar bo‘yicha insoniy aralashuvni talab qilish huquqi alohida norma sifatida mustahkamlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bunday norma amaldagi Konstitutsiyada yo‘q; uni so‘z erkinligi moddasiga yangi qism sifatida qo‘shish faqat ilmiy taklif sifatida ilgari surilmoqda.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Yozishmalar, telefon so‘zlashuvlari va elektron xabarlar sir saqlanishi huquqini cheklashga faqat qonunga muvofiq va sud qarori bilan yo‘l qo‘yiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya bu huquqni cheklashni ikki shart — qonunga muvofiqlik va sud qarori bilan bog‘laydi; SI yordamidagi kuzatuv ham shu talabga bo‘ysunadi.",
+   "s": "Konstitutsiya 31-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Tergovchi sud qarorisiz «aqlli tahlil» dasturi yordamida fuqaro F.ning messenjerdagi yozishmalarini yig‘dirib, SI orqali tahlil qildirdi. Natijada F. «shubhali shaxslar» ro‘yxatiga kiritildi. Bundan xabar topgan F. huquqi buzilganini da’vo qildi. Tergovchining harakatiga qanday baho beriladi?",
+   "o": [
+    "Jinoyatning oldini olish maqsadida bo‘lgani uchun qonuniy",
+    "Yozishmalar sirini sud qarorisiz cheklash — Konstitutsiyaga zid",
+    "Tahlilni inson emas, SI bajargani uchun huquq buzilmagan",
+    "Faqat F. xorijiy fuqaro bo‘lsagina huquq buzilgan bo‘ladi"
+   ],
+   "c": 1,
+   "e": "Elektron xabarlar sirini cheklash faqat qonunga muvofiq va sud qarori bilan mumkin. Tahlilni SI bajargani yoki maqsad xavfsizlik ekani bu kafolatni bekor qilmaydi.",
+   "s": "Konstitutsiya 31-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Shahar politsiyasi o‘tgan yillardagi hibslar statistikasi asosida o‘qitilgan prognozlash dasturini joriy etdi. Dastur bir mahalla aholisini, ular huquqbuzarlik qilmagan bo‘lsa ham, «yuqori xavf» toifasiga kiritdi. Natijada shu mahalla yoshlari boshqalarga qaraganda bir necha baravar ko‘p tekshiruvga uchramoqda. Bu holat qanday hodisaga misol bo‘ladi?",
+   "o": [
+    "Filtr pufakchasi",
+    "Raqamli daxlsizlik",
+    "Algoritmik shaffoflik",
+    "Algoritmik diskriminatsiya"
+   ],
+   "c": 3,
+   "e": "Tarixiy ma’lumotlardagi stereotiplar SI tomonidan avtomatik takrorlanib, muayyan guruhni asossiz kamsitmoqda — bu algoritmik diskriminatsiyaning tipik ko‘rinishi.",
+   "s": "",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Asosiy qonun izidan",
+  "chars": [
+   {
+    "kod": "D.S.",
+    "ism": "Dilnoza Saidova",
+    "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+   },
+   {
+    "kod": "A.R.",
+    "ism": "Asror Rahimov",
+    "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+   },
+   {
+    "kod": "M.Q.",
+    "ism": "Malika Qodirova",
+    "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Botir To‘rayev",
+    "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+   },
+   {
+    "kod": "N.X.",
+    "ism": "Nodir Xolmatov",
+    "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+   }
+  ],
+  "nom": "12-bob. «Ziyrak ko‘z» hukmi",
+  "intro": "Notarius idorasi yopilgan ertasi kuni mahalla ko‘chalariga «Yashil vodiy» homiyligida «Ziyrak ko‘z» deb atalgan aqlli kameralar o‘rnatildi. B.T. hokimlikka yozgan arizasiga bir daqiqada «“Ko‘zgu” tizimi tomonidan asossiz deb topildi» degan javob oldi, ijtimoiy tarmoqdagi Chinor bog‘i haqidagi postlari esa hech kimga ko‘rinmay qoldi. A.R. kameralarda yuzni tanish va harakatni kuzatish funksiyasi borligini aniqladi, M.Q. esa N.X.ning kompaniyasi to‘plagan ma’lumotlar qayerda saqlanayotganini surishtira boshladi. D.S. klinika doskasiga bitta savol yozib qo‘ydi: «Mashina hukm chiqarsa, javobni kim beradi?»",
+  "outro": "Kechqurun A.R. «Ziyrak ko‘z» serveri jurnalidan bitta yozuvni topdi: B.T.ning yuz tasviri notarius idorasi yopilgan kechasi idora eshigi oldida qayd etilgan — vaholanki o‘sha soatda B.T. klinikada D.S. bilan o‘tirgan edi.",
+  "qs": [
+   {
+    "q": "«Ziyrak ko‘z» kameralari mahalla aholisining yuzini ularning roziligisiz yozib, bazaga joylamoqda. B.T. birinchi navbatda qaysi huquqi buzilganini so‘radi?",
+    "o": [
+     "Shaxsiy hayot daxlsizligi huquqi",
+     "Mulkka egalik qilish huquqi",
+     "Davlat xizmatiga kirish huquqi",
+     "Dam olish huquqi"
+    ],
+    "e": "Yuzni tanish orqali roziliksiz ma’lumot yig‘ish shaxsiy hayot daxlsizligi va shaxsga doir ma’lumotlar himoyasiga bevosita aralashuvdir.",
+    "s": "Konstitutsiya 31-m."
+   },
+   {
+    "q": "Hokimlik xodimi: «Arizangizni “Ko‘zgu” tizimi rad etgan, biz aralasha olmaymiz», dedi. D.S. qaysi qoidaga tayanib e’tiroz bildirdi?",
+    "o": [
+     "SI qarori inson nazoratida bo‘lishi shart",
+     "Tizim qarori sud qaroriga tenglashadi",
+     "Algoritm qarori ustidan shikoyat qilinmaydi",
+     "Xodim faqat texnik nosozlikni tuzatadi"
+    ],
+    "e": "Har qanday holatda SI qarorlari inson tomonidan nazorat qilinishi, shaffoflik va taraflar tengligi ta’minlanishi lozim; mas’uliyat tizimga yuklab qo‘yilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "B.T.ning Chinor bog‘i haqidagi postlari tarmoqda boshqalarga ko‘rinmay qoldi, lenta esa faqat «Yashil vodiy» reklamalari bilan to‘ldi. Bu avvalo qaysi huquqqa tahdid?",
+    "o": [
+     "Axborotni izlash, olish va tarqatish huquqi",
+     "Turar joy daxlsizligi huquqi",
+     "Mehnat qilish huquqi",
+     "Ijtimoiy ta’minot huquqi"
+    ],
+    "e": "Algoritmik filtrlash va kontentni yashirish fikr va so‘z erkinligi hamda axborot olish va tarqatish huquqini toraytiradi.",
+    "s": "Konstitutsiya 33-m."
+   },
+   {
+    "q": "M.Q. aniqladi: «Ko‘zgu» hokimlikning o‘n yillik arxivida o‘qitilgan, u yerda chekka mahallalar arizalari ko‘pincha rad etilgan. Endi tizim ham ularni avtomatik rad etmoqda. Bu hodisa nima?",
+    "o": [
+     "Algoritmik diskriminatsiya",
+     "Filtr pufakchasi",
+     "Raqamli daxlsizlik",
+     "Algoritmik shaffoflik"
+    ],
+    "e": "Tarixiy ma’lumotlardagi kamsitish va stereotiplar SI tomonidan avtomatik takrorlanib, qonuniy tus oladi — bu algoritmik diskriminatsiyadir.",
+    "s": ""
+   },
+   {
+    "q": "N.X.: «Kameralar xavfsizlik uchun, ular ustidan hech kim hisob so‘ramaydi», dedi. Uning gapi amaldagi tizimdagi qaysi bo‘shliqqa tayanadi?",
+    "o": [
+     "Kuzatuv tizimlari ustidan parlament nazorati yo‘qligi",
+     "Kameralar o‘rnatishga mutlaq taqiq borligi",
+     "Kuzatuvga faqat xalqaro organ ruxsat berishi",
+     "Kameralar egasi har doim davlat bo‘lishi"
+    ],
+    "e": "Kameralarni aqlli monitoringga o‘tkazish loyihalari bor, biroq ular ustidan parlament va fuqarolik jamiyati nazorati mexanizmlari hali shakllanmagan.",
+    "s": ""
+   },
+   {
+    "q": "Tizim B.T.ni «xavfli faol» deb belgiladi va IIB xodimi uning telefon so‘zlashuvlarini eshitishni taklif qildi. Bunday cheklovga qanday asosda yo‘l qo‘yiladi?",
+    "o": [
+     "Qonunga muvofiq va sud qarori asosida",
+     "Hokimning yozma farmoyishi asosida",
+     "Algoritm bergan xavf bahosi asosida",
+     "Mahalla raisining roziligi bilan"
+    ],
+    "e": "Telefon so‘zlashuvlari va elektron xabarlar sirini cheklashga faqat qonunga muvofiq va sud qarori asosida yo‘l qo‘yiladi; algoritm belgisi asos bo‘lmaydi.",
+    "s": "Konstitutsiya 31-m."
+   },
+   {
+    "q": "«Ziyrak ko‘z» bazasida B.T. haqida noto‘g‘ri yozuv va roziliksiz olingan yuz tasvirlari topildi. U nimani talab qilishga haqli?",
+    "o": [
+     "Tuzattirish va noqonuniy yig‘ilganini yo‘q qildirish",
+     "Faqat ma’naviy zarar uchun tovon undirish",
+     "Bazani boshqa kompaniyaga topshirish",
+     "Kameralarni qo‘shni ko‘chaga ko‘chirish"
+    ],
+    "e": "Har kim shaxsga doir ma’lumotlarini himoya qilish, noto‘g‘risini tuzattirish va qonunga xilof to‘planganini yo‘q qildirish huquqiga ega.",
+    "s": "Konstitutsiya 31-m."
+   },
+   {
+    "q": "M.Q. klinikada xorijiy tajribani so‘zladi. Qaysi davlatda «raqamli maxfiylik» huquqi konstitutsiyaviy darajada himoyalangan deb keltiriladi?",
+    "o": [
+     "Germaniya",
+     "Xitoy",
+     "AQSh",
+     "Estoniya"
+    ],
+    "e": "Germaniyada «raqamli maxfiylik» huquqi konstitutsiyaviy darajada himoyalangan; Xitoy va AQShdagi holatlar esa salbiy misol sifatida keltiriladi.",
+    "s": ""
+   },
+   {
+    "q": "N.X. tizimini fuqarolarga «ishonchlilik balli» beruvchi xorij modeli asosida qurganini aytdi. D.S. bu model qaysi davlatdagi salbiy misol ekanini eslatdi?",
+    "o": [
+     "Xitoy",
+     "Germaniya",
+     "Kanada",
+     "Niderlandiya"
+    ],
+    "e": "Xitoyda joriy etilgan «ijtimoiy kredit tizimi» shaxsiy hayotga kuchli aralashuv holatlarini yuzaga keltirgan misol sifatida tilga olinadi.",
+    "s": ""
+   },
+   {
+    "q": "M.Q. «Ko‘zgu»ni xalqaro standart bilan solishtirish uchun SI etikasi bo‘yicha 2021-yilgi tavsiyanomani oldi. Bu hujjat qaysi tashkilotniki?",
+    "o": [
+     "YUNESKO",
+     "YeXHT",
+     "BMT Xavfsizlik Kengashi",
+     "Jahon savdo tashkiloti"
+    ],
+    "e": "YUNESKO SI etikasi bo‘yicha tavsiyanomada xavflarga qarshi inson huquqlariga asoslangan barqaror yondashuv ishlab chiqilishini talab qilgan.",
+    "s": ""
+   },
+   {
+    "q": "A.R. deputatga yuboriladigan takliflar ro‘yxatini tuzmoqda. Qonunchilik darajasida qaysi chora ilgari suriladi?",
+    "o": [
+     "SI to‘g‘risida maxsus qonun qabul qilish",
+     "SI qo‘llashni butunlay taqiqlash",
+     "Masalani hokim qarorlari bilan hal etish",
+     "Faqat kompaniyalar ichki qoidasiga tayanish"
+    ],
+    "e": "Taklif: SI faoliyatini tartibga soluvchi, ishtirokchilarning huquqiy maqomi va javobgarligini belgilovchi maxsus qonunchilik bazasini yaratish.",
+    "s": ""
+   },
+   {
+    "q": "«Ko‘zgu» elektron davlat xizmati sifatida ishlaydi. Amaldagi qaysi qonunlarni SI normalari bilan to‘ldirish taklif etiladi?",
+    "o": [
+     "«Axborotlashtirish to‘g‘risida» va «Elektron hukumat to‘g‘risida»",
+     "«Murojaatlar to‘g‘risida» va «Referendum to‘g‘risida»",
+     "«Fuqarolik to‘g‘risida» va «Xalqaro shartnomalar to‘g‘risida»",
+     "«Davlat fuqarolik xizmati to‘g‘risida» va «Konstitutsiyaviy sud to‘g‘risida»"
+    ],
+    "e": "Raqamli daxlsizlikni kafolatlash uchun «Axborotlashtirish to‘g‘risida»gi va «Elektron hukumat to‘g‘risida»gi qonunlarni SI normalari bilan to‘ldirish taklif qilinadi.",
+    "s": ""
+   },
+   {
+    "q": "N.X. «SI qarorlariga e’tiroz bildirish huquqi Konstitutsiyada allaqachon yozilgan, ariza bilan sudga boravering» deb kinoya qildi. D.S. qanday aniqlik kiritdi?",
+    "o": [
+     "Bu hozircha amaldagi norma emas, taklif",
+     "Bu norma 2023-yilgi tahrirda kiritilgan",
+     "Bu norma faqat sudyalarga taalluqli",
+     "Bu huquq faqat chet elliklarga berilgan"
+    ],
+    "e": "SI qarorlari bo‘yicha shaffof axborot, e’tiroz va inson aralashuvi huquqini Konstitutsiyaga kiritish — muallif taklifi, amaldagi norma emas.",
+    "s": ""
+   },
+   {
+    "q": "«Ko‘zgu» B.T.ning ijtimoiy yordam olishini ham avtomatik to‘xtatdi. D.S. bu nega konstitutsiyaviy muammo ekanini tushuntirdi. To‘g‘ri izoh qaysi?",
+    "o": [
+     "Tizim huquqiy oqibat tug‘diruvchi qaror chiqarmoqda",
+     "Tizim faqat ma’lumot qidirishga yordam bermoqda",
+     "Tizimning dasturi xorijda yozilgan",
+     "Tizimdan foydalanish pullik qilingan"
+    ],
+    "e": "SI yordamchi vositadan inson taqdirini belgilovchi, huquqiy oqibatli qaror qabul qiluvchiga aylangani huquqiy tizimni yangilashni talab qiladi.",
+    "s": ""
+   },
+   {
+    "q": "Hokimlik: «Kiberxavfsizlik va jamoat tartibi uchun barcha yuz tasvirlarini muddatsiz saqlaymiz», dedi. Konstitutsiyaviy yondashuvga qaysi javob mos?",
+    "o": [
+     "Xavfsizlik huquqlarni cheksiz cheklashga asos emas",
+     "Xavfsizlik uchun har qanday cheklov joizdir",
+     "Kamera egasi rozilik olsa, muddat cheklanmaydi",
+     "Davlat bazasidagi ma’lumot shaxsga tegishli emas"
+    ],
+    "e": "Kiberxavfsizlik va huquqlar muvozanatda bo‘lishi kerak: cheklov qonunga asoslanishi, zarur doiradan oshmasligi va inson qadriga zid kelmasligi lozim.",
+    "s": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DOYSE — Diplom</title>
+<style>
+:root{--navy:#0d1b3d;--navy2:#1b2d5c;--gold:#c99a2e;--gold2:#e8c56a;--ink:#1a1f2e;--dim:#5b6478;--paper:#fffdf6}
+*{box-sizing:border-box}
+html,body{margin:0;background:#e9ecf3;color:var(--ink);font-family:Georgia,'Times New Roman',serif}
+.bar{display:flex;gap:8px;justify-content:center;align-items:center;flex-wrap:wrap;padding:12px 16px;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.bar button,.bar select{font:600 14px system-ui,sans-serif;border:0;border-radius:10px;padding:10px 16px;background:var(--navy);color:#fff;cursor:pointer}
+.bar select{background:#fff;color:var(--navy);border:1px solid #c7cddc}
+.wrap{padding:0 16px 24px;display:flex;justify-content:center}
+.dip{position:relative;width:100%;max-width:1060px;aspect-ratio:297/210;background:var(--paper);box-shadow:0 10px 40px rgba(13,27,61,.18);padding:3.2%;overflow:hidden}
+.dip::before{content:"";position:absolute;inset:1.6%;border:3px solid var(--gold);pointer-events:none}
+.dip::after{content:"";position:absolute;inset:2.6%;border:1px solid var(--navy2);pointer-events:none}
+.in{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:space-between;text-align:center;padding:2% 6%}
+.brand{font:700 clamp(11px,1.5vw,16px) system-ui,sans-serif;letter-spacing:.32em;color:var(--navy2)}
+.brand b{color:var(--gold)}
+h1{margin:.2em 0 0;font-size:clamp(34px,7.4vw,80px);letter-spacing:.14em;color:var(--navy);font-weight:700}
+.kind{font-size:clamp(14px,2.2vw,24px);color:var(--gold);font-style:italic;margin-top:.1em}
+.lead{font-size:clamp(12px,1.6vw,17px);color:var(--dim);margin-top:.6em}
+.name{font-size:clamp(24px,5vw,54px);color:var(--ink);font-weight:700;margin:.15em 0 .1em;line-height:1.1;word-break:break-word}
+.line{width:60%;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:.3em auto}
+.what{font-size:clamp(13px,1.9vw,20px);color:var(--ink);max-width:46em;line-height:1.45}
+.members{font-size:clamp(11px,1.35vw,15px);color:var(--dim);max-width:60em;line-height:1.5;margin-top:.5em}
+.foot{width:100%;display:flex;justify-content:space-between;align-items:flex-end;gap:16px;font-size:clamp(10px,1.3vw,14px);color:var(--dim)}
+.sig{min-width:28%;border-top:1px solid var(--ink);padding-top:.4em}
+.seal{width:clamp(56px,10vw,110px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,var(--gold2),var(--gold) 60%,#8f6a17);display:flex;align-items:center;justify-content:center;color:#fff;font:800 clamp(10px,1.4vw,15px) system-ui,sans-serif;letter-spacing:.12em;box-shadow:inset 0 0 0 4px rgba(255,255,255,.35)}
+.msg{font:16px system-ui,sans-serif;color:var(--dim);padding:48px 16px;text-align:center}
+@media print{
+  @page{size:A4 landscape;margin:0}
+  html,body{background:#fff}
+  .bar{display:none}
+  .wrap{padding:0}
+  .dip{max-width:none;width:297mm;height:210mm;aspect-ratio:auto;box-shadow:none}
+  .dip,.dip *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="bar"><button id="pr" type="button">🖨 Chop etish / PDF</button><select id="lg" aria-label="Til"><option value="uz">O‘zbekcha</option><option value="ru">Русский</option><option value="en">English</option></select></div>
+<div class="wrap"><div id="root" class="msg">Yuklanmoqda…</div></div>
+<script>
+(function(){
+var API=(/(^|\.)doyse\.uz$|^(localhost|127\.0\.0\.1)$/.test(location.hostname)?'':'https://doyse.uz')+'/api';
+var P=new URLSearchParams(location.search),id=(P.get('d')||'').replace(/[^A-Za-z0-9]/g,'').slice(0,16);
+var T={
+ uz:{title:'DIPLOM',team:'Oyning eng yaxshi jamoasi',stud:'Oyning eng yaxshi talabasi',lead:'Ushbu diplom bilan taqdirlanadi',
+   wTeam:'«{g}» guruhida {m} oyi yakunlari bo‘yicha jamoa ligasida birinchi o‘rinni egallagani ({s} ball) uchun.',
+   wStud:'«{g}» guruhida {m} oyi yakunlari bo‘yicha shaxsiy ligada birinchi o‘rinni egallagani ({s} ball) uchun.',
+   mem:'Jamoa a’zolari: ',teamOf:'Jamoa: ',sig:'O‘qituvchi',course:'Jinoyat huquqi',none:'Diplom topilmadi.',err:'Tarmoq xatosi. Qayta urinib ko‘ring.',print:'🖨 Chop etish / PDF',
+   cTitle:'SERTIFIKAT',cKind:'DOYSE sertifikati',cLead:'Ushbu sertifikat beriladi',wCert:'«{f}» fanidan DOYSE platformasida muntazam mashg‘ulotlar orqali «{r}» unvoniga erishgani ({s} XP) uchun.',cSig:'DOYSE platformasi',rk:{}},
+ ru:{title:'ДИПЛОМ',team:'Лучшая команда месяца',stud:'Лучший студент месяца',lead:'Настоящим дипломом награждается',
+   wTeam:'за первое место в командной лиге группы «{g}» по итогам месяца: {m} ({s} баллов).',
+   wStud:'за первое место в личной лиге группы «{g}» по итогам месяца: {m} ({s} баллов).',
+   mem:'Состав команды: ',teamOf:'Команда: ',sig:'Преподаватель',course:'Уголовное право',none:'Диплом не найден.',err:'Ошибка сети. Попробуйте ещё раз.',print:'🖨 Печать / PDF',
+   cTitle:'СЕРТИФИКАТ',cKind:'Сертификат DOYSE',cLead:'Настоящий сертификат выдан',wCert:'за достижение звания «{r}» по дисциплине «{f}» на платформе DOYSE благодаря регулярным занятиям ({s} XP).',cSig:'Платформа DOYSE',rk:{Bronza:'Бронза',Kumush:'Серебро',Oltin:'Золото',Olmos:'Алмаз'}},
+ en:{title:'DIPLOMA',team:'Best team of the month',stud:'Best student of the month',lead:'This diploma is awarded to',
+   wTeam:'for first place in the team league of group «{g}» for {m} ({s} points).',
+   wStud:'for first place in the personal league of group «{g}» for {m} ({s} points).',
+   mem:'Team members: ',teamOf:'Team: ',sig:'Teacher',course:'Criminal Law',none:'Diploma not found.',err:'Network error. Please try again.',print:'🖨 Print / PDF',
+   cTitle:'CERTIFICATE',cKind:'DOYSE certificate',cLead:'This certificate is presented to',wCert:'for reaching the «{r}» rank in «{f}» on the DOYSE platform through regular practice ({s} XP).',cSig:'DOYSE platform',rk:{Bronza:'Bronze',Kumush:'Silver',Oltin:'Gold',Olmos:'Diamond'}}
+};
+var L=P.get('l');if(!T[L]){var n=(navigator.language||'uz').slice(0,2);L=T[n]?n:'uz';}
+var D=null,root=document.getElementById('root'),lg=document.getElementById('lg');lg.value=L;
+function e(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function f(s,v){return s.replace(/\{(\w+)\}/g,function(_,k){return e(v[k]);});}
+function draw(){
+  var t=T[L];document.getElementById('pr').textContent=t.print;document.documentElement.lang=L;
+  if(!D)return;
+  var m=(D.monName&&D.monName[L])||D.mon,v={g:D.gr,m:m,s:D.score};
+  var team=D.kind==='team',cert=D.kind==='cert',dt=new Date(D.ts||Date.now()).toLocaleDateString('ru-RU');
+  document.title='DOYSE — '+(cert?t.cTitle:t.title)+' — '+D.name;
+  root.className='dip';
+  root.innerHTML='<div class="in">'+
+    '<div class="brand"><b>DOYSE</b> · '+e(cert?D.fan:t.course)+'</div>'+
+    '<div><h1>'+(cert?t.cTitle:t.title)+'</h1><div class="kind">'+(cert?t.cKind:team?t.team:t.stud)+'</div></div>'+
+    '<div style="width:100%"><div class="lead">'+(cert?t.cLead:t.lead)+'</div><div class="name">'+(team?'«'+e(D.name)+'»':e(D.name))+'</div><div class="line"></div>'+
+    '<div class="what">'+(cert?f(t.wCert,{f:D.fan,r:t.rk[D.rank]||D.rank,s:D.score}):f(team?t.wTeam:t.wStud,v))+'</div>'+
+    (team&&D.members&&D.members.length?'<div class="members">'+t.mem+D.members.map(e).join(', ')+'</div>':'')+
+    (!team&&D.team?'<div class="members">'+t.teamOf+e(D.team)+'</div>':'')+'</div>'+
+    '<div class="foot"><div class="sig">'+(cert?t.cSig:t.sig)+'</div><div class="seal">'+e(D.mon.replace('-','·'))+'</div><div class="sig">'+(cert?e(dt):e(D.gr)+' · '+e(m))+'</div></div>'+
+  '</div>';
+}
+lg.onchange=function(){L=lg.value;try{var u=new URL(location.href);u.searchParams.set('l',L);history.replaceState(null,'',u);}catch(_){}draw();};
+document.getElementById('pr').onclick=function(){window.print();};
+if(!id){root.textContent=T[L].none;return;}
+fetch(API,{method:'POST',headers:{'Content-Type':'text/plain'},body:JSON.stringify({a:'dip.get',d:id})}).then(function(r){return r.json();}).then(function(j){
+  if(!j||!j.ok){root.textContent=T[L].none;return;}D=j.dip;draw();
+}).catch(function(){root.textContent=T[L].err;});
+draw();
+})();
+</script>
+</body>
+</html>

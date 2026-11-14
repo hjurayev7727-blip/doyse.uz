@@ -1,0 +1,202 @@
+{
+ "mission": "m14",
+ "items": [
+  {
+   "id": "m14c_4",
+   "verdict": "ok",
+   "basis": "JK 69-m. 1-q. «a»: «uch yildan ortiq bo‘lmagan muddatga ozodlikdan mahrum qilingan yoki ozodlikdan mahrum qilish bilan bog‘liq bo‘lmagan jazoga hukm qilinganda — uch yil»; «b» — 5 yil; «v» — 10 yil; «g» — 15 yil; 48¹-m. 1-q. (ozodlikni cheklash — uy-joyni tark etishni taqiqlash/cheklash, yashash joyida o‘taladi)",
+   "why": "Ozodlikni cheklash (48¹-m.) mahkum yashash joyida o‘taydigan jazo, ozodlikdan mahrum qilish (50-m.) emas — shuning uchun «bog‘liq bo‘lmagan jazo» sifatida «a» bandiga tushadi. Bundan tashqari, 3 yillik muddat har qanday o‘qishda ham 3 yil beradi («a» bandida 3 yilgacha OM ham 3 yil). F.T. 7→10, R.X. 4→5, P.O. 12→15 (10 emas). Kalit [0,2,3] to‘g‘ri."
+  },
+  {
+   "id": "m14z_1",
+   "verdict": "ok",
+   "basis": "JK 72-m. 1-q. (ozodlikni cheklash ro‘yxatda yo‘q); 73-m. 1-q. («…ozodlikni cheklash…»); 74-m. 1-q. («…ozodligi cheklangan…»); 69-m. 1-q. «a» — 3 yil",
+   "why": "Kalit [0,1,3] to‘g‘ri; [2] (5 yil) noto‘g‘ri — «b» bandi faqat 5 yilgacha ozodlikdan mahrum qilishga tegishli. Ozodlikni cheklash bo‘yicha izoh m14c_4 dagi kabi."
+  },
+  {
+   "id": "m14a_0",
+   "verdict": "ok",
+   "basis": "JK 72-m. 1-q.",
+   "why": "Ozodlikni cheklash 72-m. ro‘yxatida yo‘q. Mos."
+  },
+  {
+   "id": "m14b_0",
+   "verdict": "ok",
+   "basis": "JK 72-m. 1-q., 7-q.",
+   "why": "Kalit [1] mos."
+  },
+  {
+   "id": "m14c_2",
+   "verdict": "ok",
+   "basis": "JK 73-m. 1-q.",
+   "why": "Ozodlikni cheklash, AT, OM — ro‘yxatda; jarima va MJI — yo‘q. Mos."
+  },
+  {
+   "id": "m14a_9",
+   "verdict": "ok",
+   "basis": "JK 74-m. 4-q.: «…axloq tuzatish ishlari … ozodlikni cheklash jazosining o‘talmagan qismi muddatiga tayinlanadi»",
+   "why": "Xato bo‘lak «yarmiga» to‘g‘ri aniqlangan."
+  },
+  {
+   "id": "m14d_7",
+   "verdict": "ok",
+   "basis": "JK 73-m. 1-q., 3-q. «a»",
+   "why": "Mos."
+  },
+  {
+   "id": "m14a_7",
+   "verdict": "ok",
+   "basis": "JK 69-m. 1-q. «v», 2-q. («ikki baravar … yigirma besh yildan oshmasligi kerak»)",
+   "why": "Xato bo‘lak «uch baravar» to‘g‘ri."
+  },
+  {
+   "id": "m14b_5",
+   "verdict": "ok",
+   "basis": "JK 75-m. 3-q.; 69-m. 1-q. «g» (15 yil), 4-q. (25 yil chegarasi)",
+   "why": "15.01.2027 + 15 = 15.01.2042; mos."
+  },
+  {
+   "id": "m14c_7",
+   "verdict": "ok",
+   "basis": "JK 69-m. 3-q.: «…muddatlarning o‘tishi uziladi … yangi jinoyat sodir etilgan paytdan qaytadan boshlanadi»",
+   "why": "Mos."
+  },
+  {
+   "id": "m14z_2",
+   "verdict": "ok",
+   "basis": "JK 69-m. 1-q. «v», 2-q.",
+   "why": "10 × 2 = 20 (25 dan oshmaydi); mos."
+  },
+  {
+   "id": "m14z_3",
+   "verdict": "fixed",
+   "note": "2026-10-03: c 3→2 (73-m. 2-q., iz bilan mos)",
+   "uz": {
+    "c": 2
+   }
+  },
+  {
+   "id": "m14a_1",
+   "uz": {
+    "t": "Shartli hukmda sinov muddati [[bir yildan]] [[besh yilgacha]] belgilanib, [[hukm chiqarilgan kundan]] boshlab hisoblanadi; shartli hukm, qoida tariqasida, [[o‘ta og‘ir]] jinoyati uchun hukm qilinganlarga qo‘llanmaydi."
+   },
+   "ru": {
+    "t": "При условном осуждении испытательный срок устанавливается [[от одного года]] [[до пяти лет]] и исчисляется [[со дня вынесения приговора]]; как правило, условное осуждение не применяется к осуждённым за [[особо тяжкое]] преступление."
+   },
+   "en": {
+    "t": "With a suspended sentence the probation period is set [[from one year]] [[to five years]] and runs [[from the day the judgment is delivered]]; as a rule, a suspended sentence does not apply to persons convicted of an [[especially grave]] crime."
+   },
+   "verdict": "fixed",
+   "basis": "JK 72-m. 2-q.; 7-q. (2022 tahriri): «…ўн саккиз ёшга тўлмаган шахслар, … аёллар, … олтмиш ёшдан ошганлар бундан мустасно»",
+   "why": "«O‘ta og‘ir jinoyat uchun qo‘llanmaydi» bo‘lagi mutlaq qilib yozilgan edi, ammo 7-q. da istisnolar bor — talaba bu bo‘lakni ham xato deb bahslashishi mumkin edi. Istisno eslatildi; xato bo‘lak va kalit (c=1) o‘zgarmadi. | Manba qarori: «72-m. 7-q. dagi istisnolardan tashqari» havolasi o‘rniga tabiiy «qoida tariqasida»"
+  },
+  {
+   "id": "m14a_2",
+   "uz": {
+    "t": "R.X. o‘g‘rilik uchun xavfli retsidiv bilan 4 yilga hukm qilingan. 73-m. 4-q. uni muddatidan ilgari shartli ozod qilishdan chiqarmaydi, chunki retsidivistlardan u faqat o‘ta xavfli retsidivistni sanaydi."
+   },
+   "ru": {
+    "t": "R.X. осуждён за кражу к 4 годам при опасном рецидиве. Ст. 73 ч. 4 не исключает его из условно-досрочного освобождения, так как из рецидивистов она называет только особо опасного."
+   },
+   "en": {
+    "t": "R.X. was sentenced for theft to 4 years with dangerous recidivism. Art. 73(4) does not exclude him from parole, because among recidivists it names only an especially dangerous recidivist."
+   },
+   "verdict": "fixed",
+   "basis": "JK 73-m. 4-q. «b»: «ўта хавфли рецидивистга»; 4-q. «g» dagi «хавфли рецидивист» faqat poraxo‘rlik jinoyatlariga oid; 169-m. 3-q.",
+   "why": "«Bu taqiq faqat o‘ta xavfli retsidivistga tegishli» — noaniq: 73-m. 4-q. da boshqa istisnolar ham bor, «g» bandda esa xavfli retsidivist (poraxo‘rlikda) tilga olinadi. Asos aniq «b» bandga bog‘landi va R.X. ning moddasi (169-m. 3-q.) ko‘rsatildi; kalit (To‘g‘ri) o‘zgarmadi. | Manba qarori: Bugun qo‘shilgan «169-m. 3-q.» va ««b» band» olib tashlandi; fakt (o‘g‘rilik) va aniqlik saqlandi"
+  },
+  {
+   "id": "m14a_6",
+   "uz": {
+    "t": "m14e4 dagi amnistiya akti F.T. ning 243-m. dagi qilmishiga tatbiq etilmaydi, chunki bu qilmish og‘ir jinoyat."
+   },
+   "ru": {
+    "t": "Акт амнистии из m14e4 не распространяется на деяние F.T. по ст. 243, так как это деяние — тяжкое преступление."
+   },
+   "en": {
+    "t": "The amnesty act in m14e4 does not apply to F.T.'s act under Art. 243, since that act is a grave crime."
+   },
+   "verdict": "fixed",
+   "basis": "Kazus sharti m14e4 («og‘ir va o‘ta og‘ir jinoyatlarga taalluqli emas»); JK 76-m. 1-q. («тўлиқ ёки қисман озод қилиниши»); 15-m. 4-q.; 243-m. sanksiyasi 5–10 yil",
+   "why": "Avval «majmuida og‘ir jinoyat bor — akt F.T. ga umuman tatbiq etilmaydi» deyilgan; 76-m. 1-q. qisman ozod qilishga yo‘l qo‘ygani uchun 278⁹-m. qismi bo‘yicha bahs ochiq edi. Savol 243-m. dagi qilmishga toraytirildi — javob bir ma’noli (To‘g‘ri). | Manba qarori: «kazus sharti» izohi olib tashlandi; qilmish bo‘yicha aniqlik saqlandi"
+  },
+  {
+   "id": "m14b_4",
+   "uz": {
+    "t": "m14e4: amnistiya akti ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan jinoyatlar uchun birinchi marta sudlanganlarni jazodan ozod qiladi. Faraz: D.R. 278¹-m. 2-q. bo‘yicha 1 yil axloq tuzatish ishlariga hukm qilingan. Akt kimning qilmishiga qo‘llanadi?",
+    "o": [
+     "R.X. — 111-m. 1-q. qismi ijtimoiy xavfi katta bo‘lmagan",
+     "D.R. — ijtimoiy xavfi katta bo‘lmagan jinoyat, birinchi marta",
+     "F.T. — 243-m. qilmishi, chunki u ilgari hech qachon sudlanmagan",
+     "P.O. — ozodlikdan mahrum qilish 15 yildan kam tayinlangan"
+    ]
+   },
+   "ru": {
+    "t": "m14e4: акт амнистии освобождает от наказания впервые осуждённых за преступления, не представляющие большой общественной опасности, и менее тяжкие. Допустим: D.R. осуждена по ст. 278¹ ч. 2 к 1 году исправительных работ. К чьему деянию применяется акт?",
+    "o": [
+     "R.X. — ст. 111 ч. 1 не представляет большой общественной опасности",
+     "D.R. — преступление, не представляющее большой общественной опасности, впервые",
+     "F.T. — деяние по ст. 243, так как ранее он никогда не был судим",
+     "P.O. — лишение свободы назначено менее чем на 15 лет"
+    ]
+   },
+   "en": {
+    "t": "m14e4: the amnesty act releases from punishment first-time offenders convicted of crimes not posing a great public danger and less grave crimes. Suppose: D.R. was sentenced under Art. 278¹(2) to 1 year of correctional labour. To whose act does the amnesty apply?",
+    "o": [
+     "R.X. — Art. 111(1) does not pose a great public danger",
+     "D.R. — a crime not posing a great public danger, first time",
+     "F.T. — the Art. 243 act, since he had never been convicted before",
+     "P.O. — imprisonment of less than 15 years was imposed"
+    ]
+   },
+   "verdict": "fixed",
+   "basis": "Kazus sharti m14e4 (ikki mezon: kichik/uncha og‘ir jinoyat + birinchi marta sudlanganlik); JK 76-m. 1-q.; 15-m. 2-q., 4-q.",
+   "why": "«Aktga kim tushadi?» va F.T. ning 278⁹-m. 2-q. qismi haqidagi variant bahsli edi: 76-m. 1-q. qisman ozod qilishga yo‘l qo‘yadi, ya’ni F.T. 278⁹-m. qismi bo‘yicha aktga tushadi degan talqin mumkin. Savol «qaysi qilmish bo‘yicha» deb aniqlashtirildi, F.T. varianti 243-m. ga bog‘landi (og‘ir — aniq rad). Kalit (D.R.) o‘zgarmadi. | Manba qarori: «kazus sharti» izohi olib tashlandi; akt mazmuni fakt sifatida qoldi"
+  },
+  {
+   "id": "m14d_4",
+   "uz": {
+    "iz": "O‘ta og‘ir jinoyat — kamida to‘rtdan uch (JK 73-m. 3-q. «v», 2024-yil tahriri)."
+   },
+   "ru": {
+    "iz": "Особо тяжкое преступление — не менее трёх четвертей (ст. 73 ч. 3 п. «в» УК в ред. 2024 г.)."
+   },
+   "en": {
+    "iz": "Especially grave crime — at least three quarters (CC Art. 73(3)(c), 2024 version)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 73-m. 3-q. «v» (2024-yil 7-avgustdagi O‘RQ-938 tahriri): o‘ta og‘ir jinoyat — kamida to‘rtdan uch",
+   "why": "Kalit to‘g‘ri; asos norma 2024 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi."
+  },
+  {
+   "id": "m14d_6",
+   "uz": {
+    "iz": "Bunday shaxsga qayta shartli ozod qilish qo‘llanmaydi (JK 73-m. 4-q. «d», 2024-yil tahriri)."
+   },
+   "ru": {
+    "iz": "К такому лицу повторное условно-досрочное освобождение не применяется (ст. 73 ч. 4 п. «д» УК в ред. 2024 г.)."
+   },
+   "en": {
+    "iz": "Repeated parole does not apply to such a person (CC Art. 73(4)(e), added in 2024)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 73-m. 4-q. «d» (2024-yil 7-avgustdagi O‘RQ-938 bilan qo‘shilgan)",
+   "why": "Kalit to‘g‘ri; «d» band 2024 yilda qo‘shilgan — iz ga tahrir belgisi qo‘shildi."
+  },
+  {
+   "id": "m14c_3",
+   "uz": {
+    "t": "Qaysi dalil F.T. 73-m. 2-q. talablarini bajarganiga ishora qiladi?"
+   },
+   "ru": {
+    "t": "Какая улика указывает на то, что F.T. выполнил требования ст. 73 ч. 2?"
+   },
+   "en": {
+    "t": "Which piece of evidence indicates that F.T. met the requirements of Art. 73(2)?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: Savolda 73-m. 2-q. talablari sanab berilgan (dalil so‘zlariga mos) — olib tashlandi"
+  }
+ ],
+ "ev": []
+}

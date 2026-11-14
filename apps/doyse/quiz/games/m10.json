@@ -1,0 +1,351 @@
+{
+ "t": "m10",
+ "tasnif": [
+  {
+   "title": "Ko‘plik shakli",
+   "cats": [
+    "Takroran jinoyat",
+    "Jinoyatlar majmui",
+    "Bitta jinoyat"
+   ],
+   "cards": [
+    {
+     "t": "A. yanvarda va mayda ikki marta firibgarlik qildi; ikkalasi bir modda, bir qismida. Hech biri uchun sudlanmagan.",
+     "c": 0,
+     "e": "JK 32-m. 1-q.: ayni bir modda va qismdagi jinoyatlar turli vaqtda sodir etilib, birortasi uchun sudlanmagan bo‘lsa — takroran jinoyat.",
+     "s": "32;33"
+    },
+    {
+     "t": "A. bir moddaning 1-qismidagi jinoyatni, bir oydan so‘ng shu moddaning 2-qismidagi jinoyatni alohida sodir etdi; sudlanmagan.",
+     "c": 1,
+     "e": "JK 33-m. 1-q.: bitta moddaning turli qismlaridagi ikki jinoyat ham majmui; takrorlik uchun ayni bir qism kerak (32-m.).",
+     "s": "32;33"
+    },
+    {
+     "t": "A. turli kunlarda avval bezorilik, keyin o‘g‘rilik qildi; hech biri uchun sudlanmagan.",
+     "c": 1,
+     "e": "JK 33-m. 1-q.: Maxsus qismning turli moddalaridagi jinoyatlar, birortasi uchun sudlanmagan bo‘lsa — majmui.",
+     "s": "32;33"
+    },
+    {
+     "t": "A. do‘kon kassasidan ma’lum summani olishni rejalab, uni bir hafta davomida har kuni oz-ozdan oldi.",
+     "c": 2,
+     "e": "JK 32-m. 3-q.: umumiy qasd bilan qamralgan, yagona maqsadli o‘xshash qilmishlar — bitta davomli jinoyat, takroriylik emas.",
+     "s": "32;33"
+    },
+    {
+     "t": "Sud hukmi bilan bolasiga ta’minot puli to‘lashi kerak bo‘lgan A. bir yildan ortiq bir so‘m ham to‘lamadi.",
+     "c": 2,
+     "e": "JK 32-m. 4-q.: vazifani uzoq vaqt bajarmaslikdan iborat uzluksiz tarkib — bitta uzoqqa cho‘zilgan jinoyat.",
+     "s": "32;33"
+    },
+    {
+     "t": "A.ning bitta qilmishida bir moddaning ham 1-qismi, ham og‘irroq jazoli 3-qismi belgilari bor.",
+     "c": 2,
+     "e": "JK 33-m. 2-q.: bitta qilmishda ayni moddaning turli qismlari belgilari bo‘lsa — og‘irroq jazoli qism bo‘yicha javobgarlik, majmui emas.",
+     "s": "32;33"
+    }
+   ]
+  },
+  {
+   "title": "Retsidiv bormi?",
+   "cats": [
+    "Retsidiv",
+    "Xavfli retsidiv",
+    "O‘ta xavfli retsidiv",
+    "Retsidiv yo‘q"
+   ],
+   "cards": [
+    {
+     "t": "A. soliq to‘lashdan qasddan bo‘yin tovlagani uchun jarimaga hukm qilingan; sudlanganligi bor holda qasddan bezorilik qildi.",
+     "c": 0,
+     "e": "JK 34-m. 1-q.: qasddan jinoyat uchun sudlangandan keyin qasddan yangi jinoyat — retsidiv; jinoyatlar o‘xshash emas.",
+     "s": "34"
+    },
+    {
+     "t": "A. qasddan badanga yengil shikast yetkazgani uchun sudlangan; sudlanganligi bor holda firibgarlik qildi.",
+     "c": 0,
+     "e": "JK 34-m. 1-q.: qasddan jinoyat uchun sudlangan shaxsning qasddan yangi (o‘xshash bo‘lmagan) jinoyati — retsidiv.",
+     "s": "34"
+    },
+    {
+     "t": "A. firibgarlik uchun hukm qilingan; sudlanganligi bor holda yana bir kishini aldab, uning pulini qo‘lga kiritdi.",
+     "c": 1,
+     "e": "JK 34-m. 2-q.: ilgari hukm qilingan jinoyatiga o‘xshash qasddan yangi jinoyat — xavfli retsidiv.",
+     "s": "34"
+    },
+    {
+     "t": "A. voyaga yetgach, o‘ta og‘ir jinoyati uchun 10 yil ozodlikdan mahrum qilingan; sudlanganligi bor holda boshqa turdagi o‘ta og‘ir jinoyat qildi.",
+     "c": 2,
+     "e": "JK 34-m. 3-q. «a»: o‘ta og‘ir jinoyati uchun kamida 5 yil ozodlikdan mahrum qilingan shaxsning yangi o‘ta og‘ir jinoyati — o‘ta xavfli retsidiv.",
+     "s": "34"
+    },
+    {
+     "t": "A. ehtiyotsizlik orqasida sodir etgan jinoyati uchun sudlangan; sudlanganligi bor holda qasddan o‘g‘rilik qildi.",
+     "c": 3,
+     "e": "JK 34-m. 1-q.: retsidiv uchun avvalgi sudlanganlik ham qasddan jinoyat uchun bo‘lishi kerak.",
+     "s": "34"
+    },
+    {
+     "t": "A. o‘g‘rilik qildi, u uchun hali sudlanmay turib, yana bezorilik qildi.",
+     "c": 3,
+     "e": "JK 34-m. 1-q.: retsidiv sudlangandan keyingi yangi jinoyat; sudlanmagan bo‘lsa — majmui (33-m.).",
+     "s": "34"
+    }
+   ]
+  }
+ ],
+ "juft": [
+  {
+   "title": "Vaziyat ↔ ko‘plik shakli",
+   "pairs": [
+    [
+     "Ayni modda va qismdagi ikki o‘g‘rilik, sudlanmagan",
+     "Takroran jinoyat"
+    ],
+    [
+     "Bir moddaning 1- va 2-qismidagi ikki qilmish, sudlanmagan",
+     "Jinoyatlar majmui"
+    ],
+    [
+     "Bitta reja bilan omborni besh kechada qismlab talash",
+     "Davomli jinoyat"
+    ],
+    [
+     "Yuklangan vazifani yil bo‘yi uzluksiz bajarmaslik",
+     "Uzoqqa cho‘zilgan jinoyat"
+    ]
+   ],
+   "e": "JK 32-m. 1-, 3-, 4-q.: takrorlik — ayni modda va qism; davomli va uzoqqa cho‘zilgan — bitta jinoyat. 33-m. 1-q.: turli qismlar — majmui.",
+   "s": "32;33"
+  },
+  {
+   "title": "Retsidiv turi ↔ belgisi",
+   "pairs": [
+    [
+     "Qasddan jinoyat uchun sudlangan, boshqa turdagi qasddan jinoyat",
+     "Retsidiv"
+    ],
+    [
+     "Sudlangan jinoyatiga o‘xshash qasddan yangi jinoyat",
+     "Xavfli retsidiv"
+    ],
+    [
+     "O‘ta og‘iri uchun 5+ yil ozodlikdan mahrum, yana o‘ta og‘ir",
+     "O‘ta xavfli retsidiv"
+    ],
+    [
+     "Qasddan jinoyat uchun sudlangan, yangisi ehtiyotsizlikdan",
+     "Retsidiv yo‘q"
+    ]
+   ],
+   "e": "JK 34-m. 1-q.: ikkala jinoyat qasddan; 2-q.: o‘xshash jinoyat — xavfli; 3-q. «a»: o‘ta og‘iri uchun kamida 5 yil — o‘ta xavfli.",
+   "s": "34"
+  },
+  {
+   "title": "O‘ta xavfli retsidivist: holat ↔ qoida",
+   "pairs": [
+    [
+     "Chet davlat sudi hukmi bo‘yicha sudlanganlik",
+     "Hisobga olinishi mumkin"
+    ],
+    [
+     "18 yoshga to‘lmasdan qilingan jinoyat uchun sudlanganlik",
+     "Inobatga olinmaydi"
+    ],
+    [
+     "Shaxsni o‘ta xavfli retsidivist deb topish shakli",
+     "Sud hukmi bilan"
+    ],
+    [
+     "Maxsus qismdagi shu belgining qo‘llanishi sharti",
+     "Jinoyatdan oldin topilgan bo‘lsa"
+    ]
+   ],
+   "e": "JK 34-m. 4-q.: sud hukmi bilan topiladi; 5-q.: chet el hukmi hisobga olinishi mumkin; 6-q.: 18 yoshgacha — inobatga olinmaydi; 7-q.: oldin topilgan bo‘lsa.",
+   "s": "34"
+  }
+ ],
+ "duel": [
+  {
+   "q": "Qaysi holat takroran jinoyat bo‘ladi?",
+   "o": [
+    "Ayni modda va qismdagi ikki jinoyat, sudlanmagan",
+    "Turli moddalardagi ikki jinoyat, sudlanmagan",
+    "Bitta qilmishda ikki qism belgilari bor",
+    "Sudlangandan keyin yangi qasddan jinoyat"
+   ],
+   "c": 0,
+   "e": "JK 32-m. 1-q.: ayni bir modda, qismdagi jinoyatlar, birortasi uchun sudlanmagan. Turli moddalar — majmui (33-m.), sudlangandan keyin — retsidiv (34-m.).",
+   "s": "32:1"
+  },
+  {
+   "q": "A. avvalgi o‘g‘riligi uchun javobgarlikdan ozod qilingan, so‘ng yana xuddi shunday o‘g‘rilik qildi. Ikkinchi qilmish qanday baholanadi?",
+   "o": [
+    "Takroriylik belgisisiz",
+    "Takroran sodir etilgan",
+    "Xavfli retsidiv sifatida",
+    "Oddiy retsidiv sifatida"
+   ],
+   "c": 0,
+   "e": "JK 32-m. 2-q.: avvalgi qilmishi uchun javobgarlikdan yoki jazodan ozod qilingan bo‘lsa, takroriylik yo‘q; sudlanmagani uchun retsidiv ham emas.",
+   "s": "32"
+  },
+  {
+   "q": "A. firibgarlikka suiqasd qildi, bir oydan so‘ng ayni modda va qism bo‘yicha firibgarlikni oxiriga yetkazdi; sudlanmagan. Bu qanday?",
+   "o": [
+    "Takroran jinoyat",
+    "Jinoyatlar majmui",
+    "Davomli jinoyat",
+    "Ko‘plik yo‘q"
+   ],
+   "c": 0,
+   "e": "JK 32-m. 1-q.: suiqasd va jazoga sazovor tayyorgarlik ham takroran jinoyat hosil qiladi.",
+   "s": "32"
+  },
+  {
+   "q": "Qaysi biri takroran jinoyat deb topilMAYDI?",
+   "o": [
+    "Uzoqqa cho‘zilgan jinoyat",
+    "Suiqasd bosqichidagi jinoyat",
+    "Ishtirokchilikda qilingan jinoyat",
+    "Jazoga sazovor tayyorgarlik"
+   ],
+   "c": 0,
+   "e": "JK 32-m. 4-q.: uzoqqa cho‘zilgan jinoyat takroran deb topilmaydi; 1-q.: suiqasd, jazoga sazovor tayyorgarlik, ishtirokchilik — takroran bo‘ladi.",
+   "s": "32"
+  },
+  {
+   "q": "A. do‘kondan pul o‘g‘irlashni rejalab, uni besh kun davomida oz-ozdan oldi. Qilmish qanday baholanadi?",
+   "o": [
+    "Bitta davomli jinoyat",
+    "Takroran jinoyat",
+    "Jinoyatlar majmui",
+    "Beshta alohida jinoyat"
+   ],
+   "c": 0,
+   "e": "JK 32-m. 3-q.: umumiy qasd bilan qamralgan, yagona maqsadli o‘xshash qilmishlar — davomli jinoyat, takroriylik yo‘q.",
+   "s": "32"
+  },
+  {
+   "q": "A. bir moddaning 1-qismidagi jinoyatni, keyinroq shu moddaning 2-qismidagi jinoyatni qildi; sudlanmagan. Bu qanday?",
+   "o": [
+    "Jinoyatlar majmui",
+    "Takroran jinoyat",
+    "Davomli jinoyat",
+    "Faqat 2-qism bo‘yicha"
+   ],
+   "c": 0,
+   "e": "JK 33-m. 1-q.: bitta moddaning turli qismlaridagi ikki qilmish — majmui. Takrorlik uchun ayni modda va qism kerak (32-m. 1-q.).",
+   "s": ""
+  },
+  {
+   "q": "A.ning bitta qilmishida bir moddaning 1- va og‘irroq jazoli 2-qismi belgilari bor. U qanday javobgar bo‘ladi?",
+   "o": [
+    "Faqat 2-qism bo‘yicha",
+    "Faqat 1-qism bo‘yicha",
+    "1- va 2-qism majmui bo‘yicha",
+    "Sud tanlagan qism bo‘yicha"
+   ],
+   "c": 0,
+   "e": "JK 33-m. 2-q.: bitta qilmishda ayni moddaning turli qismlari belgilari bo‘lsa, og‘irroq jazo belgilangan qism bo‘yicha javobgarlik.",
+   "s": "33:2"
+  },
+  {
+   "q": "A. o‘g‘rilik uchun sudlanib, jazoni o‘tayotganda qasddan bezorilik qildi. Bu qanday ko‘plik?",
+   "o": [
+    "Retsidiv",
+    "Jinoyatlar majmui",
+    "Takroran jinoyat",
+    "Davomli jinoyat"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 1-q.: qasddan jinoyat uchun sudlangandan keyin qasddan yangi jinoyat — retsidiv. Majmui va takrorlik sudlanmaganlikni talab qiladi.",
+   "s": ""
+  },
+  {
+   "q": "A. qasddan jinoyati uchun sudlangan; sudlanganligi bor holda yangi jinoyat qildi. Qaysi holatda retsidiv YO‘Q?",
+   "o": [
+    "Yangi jinoyat ehtiyotsizlikdan qilingan",
+    "Yangi jinoyat avvalgisiga o‘xshash",
+    "Avvalgi jazo jarima bo‘lgan",
+    "Avvalgi jinoyat uncha og‘ir bo‘lmagan"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 1-q.: retsidiv — qasddan jinoyat uchun sudlangandan keyin QASDDAN yangi jinoyat. Jazo turi va toifa ahamiyatsiz.",
+   "s": "34:1"
+  },
+  {
+   "q": "A. bosqinchilik uchun sudlangan; sudlanganligi bor holda yana bosqinchilik qildi (o‘ta xavfli retsidiv shartlari yo‘q). Bu qanday?",
+   "o": [
+    "Xavfli retsidiv",
+    "Oddiy retsidiv",
+    "Takroran jinoyat",
+    "Jinoyatlar majmui"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 2-q.: ilgari hukm qilingan jinoyatiga o‘xshash qasddan yangi jinoyat — xavfli retsidiv.",
+   "s": "34"
+  },
+  {
+   "q": "O‘ta xavfli retsidivda yangi qasddan jinoyat uchun qanday jazo nazarda tutilgan bo‘lishi kerak?",
+   "o": [
+    "Kamida 5 yil ozodlikdan mahrum qilish",
+    "Kamida 3 yil ozodlikdan mahrum qilish",
+    "Kamida 7 yil ozodlikdan mahrum qilish",
+    "Kamida 10 yil ozodlikdan mahrum qilish"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 3-q.: kamida 5 yil ozodlikdan mahrum qilish tayinlanishi mumkin bo‘lgan qasddan yangi jinoyat.",
+   "s": "34:3"
+  },
+  {
+   "q": "Shaxsni o‘ta xavfli retsidivist deb kim topadi?",
+   "o": [
+    "Sud — hukm bilan",
+    "Prokuror — qaror bilan",
+    "Tergovchi — qaror bilan",
+    "Koloniya ma’muriyati"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 4-q.: shaxs sudning hukmi bilan o‘ta xavfli retsidivist deb topilishi mumkin.",
+   "s": "34:4"
+  },
+  {
+   "q": "O‘ta xavfli retsidivistlik masalasida chet davlat sudi hukmi bo‘yicha sudlanganlik qanday hisoblanadi?",
+   "o": [
+    "Hisobga olinishi mumkin",
+    "Hech qachon olinmaydi",
+    "Faqat MDH hukmlari olinadi",
+    "Faqat og‘ir jinoyatda olinadi"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 5-q.: o‘ta xavfli retsidivist deb topishda boshqa davlatlar sudlari hukmlari bo‘yicha sudlanganlik ham hisobga olinishi mumkin.",
+   "s": "34:5"
+  },
+  {
+   "q": "O‘ta xavfli retsidivist deb topishda qaysi sudlanganlik inobatga olinMAYDI?",
+   "o": [
+    "17 yoshda qilingan jinoyat uchun",
+    "Chet davlat sudi hukmi bo‘yicha",
+    "Og‘ir jinoyat uchun 6 yillik",
+    "O‘ta og‘ir jinoyat uchun 8 yillik"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 6-q.: 18 yoshga to‘lgunga qadar sodir etilgan jinoyat uchun, muddati o‘tgan yoki olib tashlangan sudlanganlik inobatga olinmaydi.",
+   "s": "34:6"
+  },
+  {
+   "q": "Maxsus qismdagi «o‘ta xavfli retsidivist tomonidan» belgisi qachon qo‘llanadi?",
+   "o": [
+    "Jinoyatdan oldin hukm bilan topilgan bo‘lsa",
+    "Shu ish bo‘yicha hukmda topilsa",
+    "Tergovchi qarorida ko‘rsatilsa",
+    "Uch marta sudlangan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "JK 34-m. 7-q.: bu moddalar shaxs jinoyatni sodir etgunga qadar qonunda belgilangan tartibda o‘ta xavfli retsidivist deb topilgan bo‘lsagina qo‘llanadi.",
+   "s": "34:7"
+  }
+ ]
+}

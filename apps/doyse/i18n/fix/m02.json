@@ -1,0 +1,384 @@
+{
+ "mission": "m02",
+ "items": [
+  {
+   "id": "m02z_1",
+   "verdict": "ok",
+   "basis": "JK 43-m.: «b¹) majburiy jamoat ishlari; v) axloq tuzatish ishlari» (ro‘yxat yengildan og‘irga); JK 13-m. 2-q.: jazoni yengillashtiradigan yoki shaxsning ahvolini boshqacha tarzda yaxshilaydigan qonun orqaga qaytish kuchiga ega; JK 107-m. amaldagi sanksiyasi: jarima, majburiy jamoat ishlari yoxud axloq tuzatish ishlari",
+   "why": "43-m. ro‘yxatida axloq tuzatish ishlari («v») majburiy jamoat ishlaridan («b¹») keyin turadi — izohdagi «og‘irroq» tavsifi to‘g‘ri. Og‘irroq jazo turini chiqarish ahvolni yaxshilaydi, 13-m. 2-q. bo‘yicha yangi tahrir qo‘llanadi; kalit 0 to‘g‘ri."
+  },
+  {
+   "id": "m02a_8",
+   "uz": {
+    "t": "Faraz: 03.02.2026 dan keyin kuchga kirgan qonun 169-m. 4-q. sanksiyasini og‘irlashtirdi. P.O. ga hukm shu qonundan keyin chiqsa ham, uning o‘sha kechadagi qilmishiga yangi sanksiya qo‘llanmaydi.",
+    "iz": "To‘g‘ri. JK 13-m. 1-q.: jazoga sazovorlik qilmish sodir etilgan vaqtdagi qonun bilan belgilanadi; 13-m. 3-q.: jazoni kuchaytiradigan qonun orqaga qaytish kuchiga ega emas. Hukm sanasi bu qoidani o‘zgartirmaydi."
+   },
+   "ru": {
+    "t": "Допустим: закон, вступивший в силу после 03.02.2026, ужесточил санкцию ст. 169 ч. 4. Даже если приговор P.O. будет вынесен после этого закона, к его деянию той ночи новая санкция не применяется.",
+    "iz": "Верно. Ст. 13 ч. 1 УК: наказуемость определяется законом, действовавшим во время совершения деяния; ст. 13 ч. 3 УК: закон, усиливающий наказание, обратной силы не имеет. Дата приговора этого правила не меняет."
+   },
+   "en": {
+    "t": "Suppose a law that entered into force after 03.02.2026 made the sanction of Art. 169(4) harsher. Even if P.O. is sentenced after that law, the new sanction is not applied to his act of that night.",
+    "iz": "True. CC Art. 13(1): punishability is determined by the law in force at the time of the act; CC Art. 13(3): a law increasing punishment has no retroactive effect. The date of the judgment does not change this rule."
+   },
+   "verdict": "fixed",
+   "basis": "JK 13-m. 1-q.; JK 13-m. 3-q.: «…jazoni kuchaytiradigan … qonun orqaga qaytish kuchiga ega emas»",
+   "why": "Edi: birinchi yarmi 13-m. 3-q. ning so‘zma-so‘z matni, ikkinchi yarmi undan «demak» bilan chiqarilgan — javob savolda. Qilindi: faqat qo‘llash vaziyati (hukm keyin chiqsa ham); kalit «To‘g‘ri»."
+  },
+  {
+   "id": "m02b_1",
+   "uz": {
+    "t": "B.S. O‘zbekiston fuqarosi, 03.02.2026 da Almatiga ketgan va qidiruvda. Qozog‘iston uni Almatida sodir etgan deb gumon qilayotgan qilmish uchun «o‘z sudida sudlash» maqsadida ushlab berishni so‘ramoqda. Xalqaro shartnomada boshqacha qoida yo‘q deb hisoblang. To‘g‘ri javob qaysi?",
+    "o": [
+     "Ushlab beriladi: qidiruv paytida u Qozog‘iston hududida turibdi",
+     "Ushlab beriladi, agar Qozog‘iston sudi hukmni birinchi chiqarsa",
+     "Ushlab berilmaydi: fuqaro sifatida u JK 12-m. 2-q. bilan himoyalangan",
+     "Ushlab berilmaydi, lekin faqat qilmish og‘ir yoki o‘ta og‘ir bo‘lsa"
+    ],
+    "iz": "JK 12-m. 2-q.: O‘zbekiston fuqarosi chet el davlati hududida sodir etgan jinoyati uchun, agar xalqaro shartnomalar yoki bitimlarda boshqacha hol nazarda tutilmagan bo‘lsa, ushlab berilishi mumkin emas. Turgan joy, xorijiy hukm yoki jinoyat toifasi bu taqiqni o‘zgartirmaydi."
+   },
+   "ru": {
+    "t": "B.S. — гражданин Узбекистана, 03.02.2026 уехал в Алматы и находится в розыске. Казахстан просит выдать его, чтобы «судить своим судом» за деяние, которое, по его подозрению, B.S. совершил в Алматы. Считайте, что международный договор не предусматривает иного. Какой ответ правильный?",
+    "o": [
+     "Выдаётся: во время розыска он находится на территории Казахстана",
+     "Выдаётся, если суд Казахстана первым вынесет приговор",
+     "Не выдаётся: как гражданин он защищён ст. 12 ч. 2 УК",
+     "Не выдаётся, но лишь если деяние тяжкое или особо тяжкое"
+    ],
+    "iz": "Ст. 12 ч. 2 УК: гражданин Узбекистана за преступление, совершённое на территории иностранного государства, не может быть выдан, если иное не предусмотрено международными договорами или соглашениями. Местонахождение, иностранный приговор или категория преступления этот запрет не меняют."
+   },
+   "en": {
+    "t": "B.S. is a citizen of Uzbekistan; on 03.02.2026 he left for Almaty and is wanted. Kazakhstan requests his extradition in order to \"try him in its own court\" for an act it suspects he committed in Almaty. Assume the international treaty provides no other rule. Which answer is correct?",
+    "o": [
+     "Extradited: while wanted, he is on the territory of Kazakhstan",
+     "Extradited if the court of Kazakhstan delivers its judgment first",
+     "Not extradited: as a citizen he is protected by CC Art. 12(2)",
+     "Not extradited, but only if the act is grave or especially grave"
+    ],
+    "iz": "CC Art. 12(2): a citizen of Uzbekistan may not be extradited for a crime committed on the territory of a foreign state unless otherwise provided by international treaties or agreements. Whereabouts, a foreign judgment or the category of the crime do not change this ban."
+   },
+   "verdict": "fixed",
+   "basis": "JK 12-m. 2-q.: «O‘zbekiston fuqarosi chet el davlati hududida sodir etgan jinoyati uchun … ushlab berilishi mumkin emas»",
+   "why": "Edi: qaysi qilmish uchun ushlab berish so‘ralayotgani noaniq — B.S. ning ma’lum qilmishi O‘zbekistonda, 12-m. 2-q. esa «chet el davlati hududida sodir etgan jinoyati» haqida (izoh buni a fortiori bilan tushuntirgan — bahsli). D variant grammatik buzuq. Qilindi: so‘rov Almatidagi gumon qilinayotgan qilmish uchun ekani aniqlashtirildi, C/D tenglashtirildi; kalit C."
+  },
+  {
+   "id": "m02b_2",
+   "uz": {
+    "o": [
+     "Ha: fuqaro har qanday holatda JK bo‘yicha javob beradi (12-m. 1-q.)",
+     "Yo‘q: o‘sha davlat sudi hukmi bilan jazolangan (JK 12-m. 1-q.)",
+     "Ha: qilmish O‘zbekiston manfaatlariga qarshi bo‘lsa (12-m. 3-q.)",
+     "Yo‘q: lekin faqat Qozog‘iston bilan shartnoma bo‘lsa (12-m. 2-q.)"
+    ],
+    "iz": "JK 12-m. 1-q.: O‘zbekiston fuqarolari boshqa davlat hududida sodir etgan jinoyat uchun, «basharti o‘sha davlat sudining hukmi bilan jazolangan bo‘lmasalar», JK bo‘yicha javobgarlikka tortiladi. B.S. jazolangan — tortilmaydi. 12-m. 3-q. chet el fuqarolariga, 12-m. 2-q. ushlab berishga oid."
+   },
+   "ru": {
+    "o": [
+     "Да: гражданин в любом случае отвечает по УК (ст. 12 ч. 1)",
+     "Нет: он наказан приговором суда того государства (ст. 12 ч. 1 УК)",
+     "Да: если деяние направлено против интересов Узбекистана (ст. 12 ч. 3)",
+     "Нет: но лишь при наличии договора с Казахстаном (ст. 12 ч. 2)"
+    ],
+    "iz": "Ст. 12 ч. 1 УК: граждане Узбекистана за преступление, совершённое на территории другого государства, отвечают по УК, «если они не были наказаны приговором суда этого государства». B.S. наказан — не привлекается. Ст. 12 ч. 3 касается иностранцев, ст. 12 ч. 2 — выдачи."
+   },
+   "en": {
+    "o": [
+     "Yes: a citizen is liable under the CC in any case (Art. 12(1))",
+     "No: he was punished by that state's court judgment (CC Art. 12(1))",
+     "Yes: if the act is directed against Uzbekistan's interests (Art. 12(3))",
+     "No: but only if there is a treaty with Kazakhstan (Art. 12(2))"
+    ],
+    "iz": "CC Art. 12(1): citizens of Uzbekistan are liable under the CC for a crime committed on another state's territory \"unless they have been punished by a judgment of a court of that state\". B.S. was punished — he is not held liable. Art. 12(3) concerns foreigners; Art. 12(2) concerns extradition."
+   },
+   "verdict": "fixed",
+   "basis": "JK 12-m. 1-q.: «…basharti … o‘sha davlat sudining hukmi bilan jazolangan bo‘lmasalar…»",
+   "why": "Edi: A («har doim») va D («Yo‘q, faqat … bo‘lsa») shakl jihatdan darhol rad etiladi, B yagona izchil variant. Qilindi: to‘rt variant «Ha/Yo‘q + asos (modda)» shaklida, teng uzunlikda; kalit B."
+  },
+  {
+   "id": "m02b_3",
+   "uz": {
+    "o": [
+     "Fuqarolik ahamiyatsiz: O‘zbekiston hududidagi jinoyat uchun JK qo‘llanadi",
+     "Himoyachi haq: chet el fuqarosi faqat shartnoma bo‘yicha javob beradi",
+     "Himoyachi haq, chunki P.O. O‘zbekistonda doimiy yashamaydi (12-m. 1-q.)",
+     "Masala JK bilan emas, xalqaro huquq normalari bilan hal etiladi (11-m. 4-q.)"
+    ]
+   },
+   "ru": {
+    "o": [
+     "Гражданство значения не имеет: за преступление на территории Узбекистана применяется УК",
+     "Защитник прав: иностранец отвечает только по договору",
+     "Защитник прав, так как P.O. постоянно не проживает в Узбекистане (ст. 12 ч. 1)",
+     "Вопрос решается не по УК, а по нормам международного права (ст. 11 ч. 4)"
+    ]
+   },
+   "en": {
+    "o": [
+     "Citizenship is irrelevant: the CC applies to a crime on the territory of Uzbekistan",
+     "Counsel is right: a foreigner is liable only under a treaty",
+     "Counsel is right, because P.O. does not permanently reside in Uzbekistan (Art. 12(1))",
+     "The issue is resolved not under the CC but under international law (Art. 11(4))"
+    ]
+   },
+   "verdict": "fixed",
+   "basis": "JK 11-m. 1-q.; 11-m. 2-q. «b»; 11-m. 4-q.",
+   "why": "Edi: D variant «har doim faqat» mutlaq so‘zlari bilan darhol rad etiladi (zaif chalg‘ituvchi). Qilindi: D — 11-m. 4-q. ga havola qilingan ishonarli noto‘g‘ri variant; kalit A."
+  },
+  {
+   "id": "m02b_4",
+   "uz": {
+    "o": [
+     "Ha: u O‘zbekiston hududida ushlangani uchun (JK 11-m. 1-q.)",
+     "Ha: agar Qozog‘iston sudi uni jazolamagan bo‘lsa (JK 12-m. 1-q.)",
+     "Yo‘q: chet el fuqarosiga JK umuman qo‘llanmaydi (JK 12-m. 2-q.)",
+     "Faqat xalqaro shartnomada nazarda tutilgan bo‘lsa (JK 12-m. 3-q.)"
+    ]
+   },
+   "ru": {
+    "o": [
+     "Да: потому что задержан на территории Узбекистана (ст. 11 ч. 1 УК)",
+     "Да: если суд Казахстана его не наказал (ст. 12 ч. 1 УК)",
+     "Нет: к иностранцу УК вообще не применяется (ст. 12 ч. 2 УК)",
+     "Только если это предусмотрено международным договором (ст. 12 ч. 3 УК)"
+    ]
+   },
+   "en": {
+    "o": [
+     "Yes: because he was apprehended in Uzbekistan (CC Art. 11(1))",
+     "Yes: if the court of Kazakhstan did not punish him (CC Art. 12(1))",
+     "No: the CC never applies to a foreign citizen (CC Art. 12(2))",
+     "Only if provided for by an international treaty (CC Art. 12(3))"
+    ]
+   },
+   "verdict": "fixed",
+   "basis": "JK 12-m. 3-q.: «Chet el fuqarolari … O‘zbekiston hududidan tashqarida sodir etgan jinoyatlari uchun faqat xalqaro shartnomalar yoki bitimlarda nazarda tutilgan hollardagina…»",
+   "why": "Edi: A va C «har qanday holda», «hech qanday holatda» mutlaq so‘zlari bilan rad etiladi, to‘g‘ri D yagona moddasiz va boshqa shakldagi variant. Qilindi: to‘rt variant bir xil «javob: asos (modda)» shaklida, teng uzunlikda; kalit D."
+  },
+  {
+   "id": "m02c_1",
+   "uz": {
+    "t": "B.S. — O‘zbekiston fuqarosi, 03.02.2026 da Almatiga ketgan; P.O. — Rossiya fuqarosi, 2019 yildan Almatida yashaydi. Qozog‘iston B.S. ni Almatida sodir etgan deb gumon qilayotgan qilmish uchun ushlab berishni so‘ramoqda (shartnomada boshqacha qoida yo‘q). Qaysi fikrlar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)"
+   },
+   "ru": {
+    "t": "B.S. — гражданин Узбекистана, 03.02.2026 уехал в Алматы; P.O. — гражданин России, с 2019 года живёт в Алматы. Казахстан просит выдать B.S. за деяние, которое, по его подозрению, тот совершил в Алматы (договор не предусматривает иного). Какие утверждения верны? (отметьте 2 или 3 правильных ответа)"
+   },
+   "en": {
+    "t": "B.S. is a citizen of Uzbekistan who left for Almaty on 03.02.2026; P.O. is a Russian citizen who has lived in Almaty since 2019. Kazakhstan requests the extradition of B.S. for an act it suspects he committed in Almaty (the treaty provides no other rule). Which statements are correct? (mark 2 or 3 correct answers)"
+   },
+   "verdict": "fixed",
+   "basis": "JK 12-m. 2-q.; JK 11-m. 1-q.; JK 12-m. 1-q.",
+   "why": "Edi: Qozog‘iston B.S. ni qaysi qilmish uchun so‘rayotgani ko‘rsatilmagan; 12-m. 2-q. faqat chet el hududidagi jinoyatga oid — A variant bahsli bo‘lib qolardi. Qilindi: so‘rov Almatidagi gumon qilinayotgan qilmish uchun ekani qo‘shildi; variantlar va kalit (A, C, E) o‘zgarmagan."
+  },
+  {
+   "id": "m02c_2",
+   "uz": {
+    "o": [
+     "Oqibat bilan tamom bo‘ladigan jinoyatda vaqt — oqibat yuz bergan payt",
+     "Harakat bilan tamom bo‘ladigan jinoyatda — qilmish bajarilgan payt",
+     "Harakat bilan tamom bo‘ladigan jinoyatda — oqibat yuz bergan payt (04:57:03)",
+     "Oqibat bilan tamom bo‘ladiganda — birinchi buyruq payti (23:58:41)",
+     "Har qanday jinoyatda vaqt — jinoyat ishi qo‘zg‘atilgan kun deb topiladi"
+    ],
+    "iz": "JK 13-m. 1-q.: harakat (harakatsizlik) bilan tamom bo‘ladigan jinoyatda ijtimoiy xavfli qilmish bajarilgan payt, jinoiy oqibat bilan tamom bo‘ladigan jinoyatda esa oqibat yuz bergan payt jinoyat sodir etish vaqti hisoblanadi. Mezonlarni almashtirish yoki ish qo‘zg‘atilgan sanani olish noto‘g‘ri.",
+    "t": "Bank ko‘chirmasi: birinchi o‘tkazma buyrug‘i 02.02.2026 23:58:41 da (sinov, 1 so‘m), asosiy o‘tkazmalar 03.02.2026 01:12–04:55, oxirgi o‘tkazma kartaga 04:57:03 da tushgan. Jinoyat sodir etish vaqti haqida qaysi fikrlar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)"
+   },
+   "ru": {
+    "o": [
+     "В преступлении, оконченном с наступлением последствий, время — момент наступления последствий",
+     "В преступлении, оконченном с совершением действия, — момент совершения деяния",
+     "В преступлении, оконченном с совершением действия, — момент последствий (04:57:03)",
+     "В преступлении, оконченном с наступлением последствий, — момент первого поручения (23:58:41)",
+     "В любом преступлении временем считается день возбуждения уголовного дела"
+    ],
+    "iz": "Ст. 13 ч. 1 УК: в преступлении, оконченном с совершением действия (бездействия), временем совершения преступления считается момент совершения общественно опасного деяния, а в преступлении, оконченном с наступлением преступных последствий, — момент наступления последствий. Смешивать критерии или брать дату возбуждения дела нельзя.",
+    "t": "Банковская выписка: первое платёжное поручение — 02.02.2026 в 23:58:41 (тестовое, 1 сум), основные переводы — 03.02.2026 01:12–04:55, последний перевод поступил на карту в 04:57:03. Какие утверждения о времени совершения преступления верны? (отметьте 2 или 3 правильных ответа)"
+   },
+   "en": {
+    "o": [
+     "For a crime completed by consequences, the time is the moment the consequences occurred",
+     "For a crime completed by the action — the moment the act was performed",
+     "For a crime completed by the action — the moment of consequences (04:57:03)",
+     "For a crime completed by consequences — the moment of the first order (23:58:41)",
+     "For any crime, the time is deemed the day the criminal case was opened"
+    ],
+    "iz": "CC Art. 13(1): for a crime completed by an action (omission), the time of the crime is the moment the socially dangerous act was performed, and for a crime completed by criminal consequences, the moment the consequences occurred. Swapping the criteria or taking the date the case was opened is wrong.",
+    "t": "Bank statement: the first transfer order at 23:58:41 on 02.02.2026 (test, 1 UZS), main transfers 03.02.2026 01:12–04:55, the last transfer reached the card at 04:57:03. Which statements about the time of the crime are correct? (mark 2 or 3 correct answers)"
+   },
+   "verdict": "fixed",
+   "basis": "JK 13-m. 1-q.",
+   "why": "Edi: C, D, E (birinchi harakat «har doim», ariza payti, sudga yuborilgan kun) norma bilan aloqasiz va darhol rad etiladi; D dagi 09:05 dalillarda yo‘q. Qilindi: chalg‘ituvchilar mezonlarni almashtiradigan ishonarli variantlar (harakat ↔ oqibat), raqamlar dalildan; to‘g‘rilar A, B. | Manba qarori: «JK 13-m. 1-q. ga mos» — modda/qism stemda"
+  },
+  {
+   "id": "m02d_2",
+   "uz": {
+    "t": "Qozog‘iston O‘zbekiston fuqarosi B.S. ni Almatida sodir etgan deb gumon qilayotgan qilmish uchun ushlab berishni so‘ramoqda, xalqaro shartnomada boshqacha qoida yo‘q"
+   },
+   "ru": {
+    "t": "Казахстан просит выдать гражданина Узбекистана B.S. за деяние, которое, по его подозрению, тот совершил в Алматы; международный договор не предусматривает иного"
+   },
+   "en": {
+    "t": "Kazakhstan requests the extradition of B.S., a citizen of Uzbekistan, for an act it suspects he committed in Almaty; the international treaty provides no other rule"
+   },
+   "verdict": "fixed",
+   "basis": "JK 12-m. 2-q.",
+   "why": "Edi: ushlab berish qaysi qilmish uchun so‘ralayotgani ko‘rsatilmagan; B.S. ning NurPay qilmishi O‘zbekistonda (11-m., d_1 bilan bir xil) — toifa 11-m. yoki 12-m. deb bahsli edi. Qilindi: «Almatida sodir etgan deb gumon qilinayotgan qilmish uchun» qo‘shildi; kalit JK 12-m."
+  },
+  {
+   "id": "m02z_2",
+   "uz": {
+    "t": "Barcha dalillar: P.O. (RF fuqarosi) Almatidan kirib, pulni O‘zbekiston kartalariga o‘tkazgan; B.S. (O‘zbekiston fuqarosi) Almatiga ketgan, Qozog‘iston uni Almatida sodir etgan deb gumon qilayotgan qilmish uchun ushlab berishni so‘ramoqda; kazus sharti bo‘yicha 01.05.2026 dan 169-m. 4-q. quyi chegarasi oshirilgan, 107-m. dan axloq tuzatish ishlari chiqarilgan; hukm sentyabrda. Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)"
+   },
+   "ru": {
+    "t": "Все улики: P.O. (гражданин РФ) вошёл из Алматы и перевёл деньги на карты Узбекистана; B.S. (гражданин Узбекистана) уехал в Алматы, Казахстан просит выдать его за деяние, которое, по его подозрению, тот совершил в Алматы; по условию казуса с 01.05.2026 нижний предел ст. 169 ч. 4 повышен, из ст. 107 исключены исправительные работы; приговор — в сентябре. Какие выводы верны? (отметьте 2 или 3 правильных ответа)"
+   },
+   "en": {
+    "t": "All evidence: P.O. (Russian citizen) logged in from Almaty and transferred the money to Uzbek cards; B.S. (citizen of Uzbekistan) left for Almaty, and Kazakhstan requests his extradition for an act it suspects he committed in Almaty; under the case condition, from 01.05.2026 the lower limit of Art. 169(4) was raised and correctional labour was removed from Art. 107; the judgment is in September. Which conclusions are correct? (mark 2 or 3 correct answers)"
+   },
+   "verdict": "fixed",
+   "basis": "JK 11-m. 2-q. «b»; JK 13-m. 2-q., 3-q.; JK 12-m. 2-q., 3-q.",
+   "why": "Edi: Qozog‘iston B.S. ni qaysi qilmish uchun so‘rayotgani ko‘rsatilmagan — D variantni 12-m. 2-q. bilan bir ma’noli rad etib bo‘lmasdi. Qilindi: «Almatida gumon qilinayotgan qilmish uchun» qo‘shildi; variantlar va kalit (A, C) o‘zgarmagan."
+  },
+  {
+   "id": "m02z_3",
+   "uz": {
+    "o": [
+     "Yo‘q: hukm qonun kuchga kirgunga qadar chiqqan va kuchga kirgan",
+     "Yo‘q: yangi qonun faqat 01.05.2026 dan keyingi qilmishlarga qo‘llanadi",
+     "Ha, lekin faqat jazo to‘liq o‘talib, sudlanganlik tugagandan keyin",
+     "Ha: yengillashtiruvchi qonun ijrodagi hukm bo‘yicha ham qo‘llanadi"
+    ]
+   },
+   "ru": {
+    "o": [
+     "Нет: приговор вынесен и вступил в силу до вступления закона в силу",
+     "Нет: новый закон применяется только к деяниям после 01.05.2026",
+     "Да, но только после полного отбытия наказания и погашения судимости",
+     "Да: смягчающий закон применяется и при исполняемом приговоре"
+    ]
+   },
+   "en": {
+    "o": [
+     "No: the judgment was delivered and entered into force before the law took effect",
+     "No: the new law applies only to acts after 01.05.2026",
+     "Yes, but only after the sentence is fully served and the record has expired",
+     "Yes: a mitigating law applies even to a judgment under execution"
+    ]
+   },
+   "verdict": "fixed",
+   "basis": "JK 13-m. 2-q.: «…shu jumladan jazoni o‘tayotgan yoki o‘tab bo‘lgan shaxslarga nisbatan, agar ular hali sudlangan hisoblansalar…»",
+   "why": "Edi: savolda «jazoni o‘tamoqda», to‘g‘ri D da «jazoni o‘tayotgan shaxslarga ham» — bir xil o‘zak, javob savoldan bilinadi. Qilindi: D boshqacha ifodalandi («ijrodagi hukm»), uzunlik tenglashtirildi; kalit D."
+  },
+  {
+   "id": "m02c_5",
+   "uz": {
+    "t": "Qaysi dalil P.O. qilmishining jinoiy oqibati O‘zbekiston hududida yuz berganini isbotlaydi?"
+   },
+   "ru": {
+    "t": "Какая улика доказывает, что преступные последствия деяния P.O. наступили на территории Узбекистана?"
+   },
+   "en": {
+    "t": "Which evidence proves that the criminal consequences of P.O.'s act occurred on the territory of Uzbekistan?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: Qavs ichidagi «(JK 11-m. 2-q. «b»)» havolasi olib tashlandi"
+  },
+  {
+   "id": "m02c_6",
+   "uz": {
+    "t": "Qaysi dalilda B.S. ni Qozog‘istonga ushlab berish masalasini hal qilish uchun zarur fakt qayd etilgan?"
+   },
+   "ru": {
+    "t": "В какой улике зафиксирован факт, необходимый для решения вопроса о выдаче B.S. Казахстану?"
+   },
+   "en": {
+    "t": "Which evidence records the fact needed to decide the extradition of B.S. to Kazakhstan?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 12-m. 2-q. bo‘yicha» va javobni ochuvchi «fuqaroligi» ishorasi olib tashlandi"
+  },
+  {
+   "id": "m02a_0",
+   "uz": {
+    "t": "P.O. Almatidagi IP-manzildan kirib, Qarshidagi NurPay serverlaridan O‘zbekiston banklarida ochilgan 212 ta kartaga pul o‘tkazgan. Bu qilmish O‘zbekiston hududida sodir etilgan deb topiladi."
+   },
+   "ru": {
+    "t": "P.O. вошёл с IP-адреса в Алматы и с серверов NurPay в Карши перевёл деньги на 212 карт, открытых в банках Узбекистана. Это деяние признаётся совершённым на территории Узбекистана."
+   },
+   "en": {
+    "t": "P.O. logged in from an IP address in Almaty and, from the NurPay servers in Karshi, transferred money to 212 cards opened in Uzbek banks. This act is deemed committed on the territory of Uzbekistan."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 11-m. ga ko‘ra» — huquqiy asos stemda"
+  },
+  {
+   "id": "m02a_2",
+   "uz": {
+    "t": "P.O. Rossiya fuqarosi va O‘zbekistonda doimiy yashamaydi, shuning uchun NurPay tizimidagi o‘tkazmalar uchun u faqat xalqaro shartnoma nazarda tutgan hollarda javob beradi."
+   },
+   "ru": {
+    "t": "P.O. — гражданин России и постоянно не проживает в Узбекистане, поэтому за переводы в системе NurPay он отвечает лишь в случаях, предусмотренных международным договором."
+   },
+   "en": {
+    "t": "P.O. is a Russian citizen and does not permanently reside in Uzbekistan; therefore he is liable for the transfers in the NurPay system only in cases provided for by an international treaty."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 12-m. 3-q. ga ko‘ra» — modda/qism stemda"
+  },
+  {
+   "id": "m02a_4",
+   "uz": {
+    "t": "NurPay ishidagi qilmish O‘zbekiston hududida sodir etilgan deb topilishi uchun u shu yerda boshlangan, tamomlangan yoki to‘xtatilgan bo‘lishi kifoya — uchala holat birga talab qilinmaydi."
+   },
+   "ru": {
+    "t": "Чтобы деяние по делу NurPay было признано совершённым на территории Узбекистана, достаточно, чтобы оно было здесь начато, окончено или пресечено — все три обстоятельства вместе не требуются."
+   },
+   "en": {
+    "t": "For the act in the NurPay case to be deemed committed on the territory of Uzbekistan, it is enough that it was begun, completed or interrupted here — all three circumstances are not required together."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 11-m. ga ko‘ra» — huquqiy asos stemda"
+  },
+  {
+   "id": "m02a_6",
+   "uz": {
+    "t": "P.O. o‘tkazmalari ishida ham shunday qoida amal qiladi: agar Kodeks moddasida jinoiy oqibat yuz berishi bilan jinoyat tamom bo‘lgan deb hisoblansa, jinoyat sodir etish vaqti — harakat boshlangan payt."
+   },
+   "ru": {
+    "t": "В деле о переводах P.O. также действует правило: если по статье Кодекса преступление считается оконченным с наступлением преступных последствий, временем совершения преступления является момент начала действия."
+   },
+   "en": {
+    "t": "In the case of P.O.'s transfers, the following rule also applies: if under an article of the Code the crime is deemed completed upon the occurrence of criminal consequences, the time of the crime is the moment the action began."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 13-m. 1-q. qoidasi» — modda/qism stemda"
+  },
+  {
+   "id": "m02b_7",
+   "uz": {
+    "t": "P.O. himoyachisi: «Ish sudda qaysi paytda ko‘rilsa, o‘sha paytdagi qonun qo‘llanadi». P.O. qilmishining jinoiyligi va jazoga sazovorligi qaysi qonun bilan belgilanadi?"
+   },
+   "ru": {
+    "t": "Защитник P.O.: «Применяется закон, действующий в момент рассмотрения дела в суде». Каким законом определяются преступность и наказуемость деяния P.O.?"
+   },
+   "en": {
+    "t": "P.O.'s defence counsel: \"The law in force at the time the case is heard in court applies.\" Which law determines the criminality and punishability of P.O.'s act?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 13-m. 1-q. ga ko‘ra» — modda/qism stemda"
+  },
+  {
+   "id": "m02c_4",
+   "uz": {
+    "t": "B.S. 20.01.2010 da tug‘ilgan. U «NurLoader» dasturini 12.01.2026 da yozib bergan. Agar bu qilmish harakat sodir etilishi bilan tamom bo‘ladigan tarkib bo‘lsa, jinoyat sodir etish vaqtida B.S. necha to‘liq yoshda bo‘lgan? (faqat son)"
+   },
+   "ru": {
+    "t": "B.S. родился 20.01.2010. Программу «NurLoader» он написал 12.01.2026. Если это деяние — состав, оконченный с совершением действия, сколько полных лет было B.S. во время совершения преступления? (только число)"
+   },
+   "en": {
+    "t": "B.S. was born on 20.01.2010. He wrote the \"NurLoader\" program on 12.01.2026. If this act is an offence completed upon commission of the action, how many full years old was B.S. at the time of the crime? (number only)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 13-m. 1-q. bo‘yicha» — modda/qism stemda"
+  }
+ ]
+}

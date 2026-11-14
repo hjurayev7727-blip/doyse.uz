@@ -1,0 +1,612 @@
+{
+ "questions": [
+  {
+   "q": "Quyidagilardan qaysi biri ishtirokchilikning obyektiv belgisi hisoblanadi?",
+   "o": [
+    "Ishtirokchi harakatlari bilan bajaruvchi jinoyati o‘rtasida sababiy bog‘liqlik",
+    "Har bir ishtirokchining umumiy natijaga erishishga intilishi",
+    "Ishtirokchilar harakatlarining o‘zaro muvofiqlashganligini anglash",
+    "Birgalikda jinoyat sodir etish haqida o‘zaro xabardorlik"
+   ],
+   "e": "Obyektiv belgilar: ikki va undan ortiq shaxs ishtiroki, birgalikdagi harakat, sababiy bog‘liqlik. Qolgan uchtasi subyektiv belgilardir.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "har bir ishtirokchi harakatlari bilan bajaruvchi sodir etgan jinoyat oʻrtasida sababiy bogʻliqlik mavjudligi",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "A. va B. qasddan birga jinoyat sodir etdi; B. aqli norasoligi sababli javobgarlikka tortilmaydi. A.ning qilmishida ishtirokchilik bormi?",
+   "o": [
+    "Yo‘q, B. jinoyat subyekti alomatlariga ega emas",
+    "Ha, A. bajaruvchi, B. yordamchi hisoblanadi",
+    "Ha, qasddan birgalikda qatnashish yetarli",
+    "Yo‘q, qasd birgalikda bo‘lmagan"
+   ],
+   "e": "Ishtirokchilikda har bir shaxs aqli raso va javobgarlik yoshiga yetgan bo‘lishi shart. Aqli noraso B. ishtirokchi emas, A. yakka bajaruvchi.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "ishtirokchilardan har biri jinoyat subyekti alomatlariga ega boʻlishi zarur, yaʼni aqli raso hamda tegishli muayyan jinoyat uchun jinoiy javobgarlik yoshi boshlanishiga yetgan boʻlishi darkor",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Qaysi biri ishtirokchilikning subyektiv belgisi emas?",
+   "o": [
+    "Bir jinoyatda ikki va undan ortiq shaxsning ishtiroki",
+    "Umumiy natijaga erishishga intilish",
+    "Birgalikda sodir etish haqida o‘zaro xabardorlik",
+    "Ishtirokchilar harakatlarining muvofiqlashganligi"
+   ],
+   "e": "Ikki va undan ortiq shaxsning ishtiroki — obyektiv belgi. Umumiy natijaga intilish, o‘zaro xabardorlik va muvofiqlashganlik subyektiv belgilardir.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "jinoyatni birgalikda amalga oshirish haqidagi oʻzaro xabardorlik va ishtirokchilar harakatlarining muvofiqlashganligi",
+   "l": 2,
+   "k": "emas"
+  },
+  {
+   "q": "A. B.ning o‘g‘irlik qilayotganini bilmagan holda tasodifan omborning eshigini ochiq qoldirdi; B. shundan foydalanib o‘g‘irlik qildi. A.da ishtirokchilikning qaysi belgisi yo‘q?",
+   "o": [
+    "Birgalikdagi qasdni o‘zaro anglash",
+    "Jinoyat subyekti alomatlari",
+    "Jinoiy oqibatning yuz berishi",
+    "Bajaruvchining jinoyatni tugallashi"
+   ],
+   "e": "Har bir ishtirokchi boshqalar bilan birga bitta jinoyat sodir etayotganini anglashi shart. A. B.ning jinoyatidan bexabar, o‘zaro xabardorlik yo‘q.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Birgalikda jinoyat sodir etish haqida oʻzaro xabardorlik ishtirokchilardan har biri boshqalar bilan birgalikda bitta jinoyat sodir etishda qatnashayotganini anglashini nazarda tutadi",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Qaysi shaxsning yo‘qligi jinoyatda ishtirokchilikni istisno etadi?",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Dalolatchi",
+    "Yordamchi"
+   ],
+   "e": "Bajaruvchi ishtirokchilikdagi jinoyatning markaziy siymosi; uning yo‘qligi ishtirokchilikni istisno etadi. Boshqa rollar bajaruvchisiz mavjud bo‘lmaydi.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Bajaruvchi yoʻqligi jinoyatda ishtirokchilikni istisno etadi. Uning xatti-harakati jinoyatning boshqa ishtirokchilari qilmishini yuridik baholashga ham taʼsir koʻrsatadi",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "Javobgarlik yoshiga yetmagan B.ni jinoyat sodir etishga undagan A.ning voyaga yetmaganga nisbatan harakatlari qo‘shimcha qaysi moddada nazarda tutilgan jinoyat sifatida kvalifikatsiya qilinadi?",
+   "o": [
+    "127-modda 3-qism",
+    "127-modda 1-qism",
+    "126-modda 3-qism",
+    "128-modda 3-qism"
+   ],
+   "e": "A. bajaruvchi hisoblanadi, uning voyaga yetmaganga nisbatan harakatlari esa qo‘shimcha ravishda JK 127-m. 3-q. bo‘yicha jalb qilish sifatida baholanadi.",
+   "a": "127",
+   "jk": "",
+   "par": "2",
+   "iq": "uni jinoyat sodir etishga ogʻdirgan shaxs mazkur jinoyat bajaruvchisi hisoblanadi, uning voyaga yetmaganga nisbatan harakatlari esa qoʻshimcha tarzda JK 127-moddasi 3-qismi boʻyicha",
+   "l": 2,
+   "k": "modda"
+  },
+  {
+   "q": "Jinoyatni sodir etishda bajaruvchi foydalanadigan «o‘zga vositalar» deganda nima nazarda tutiladi?",
+   "o": [
+    "Jinoyat quroli bo‘lishi mumkin yuqori xavflilik manbai",
+    "Bajaruvchining shaxsiy mol-mulki va transporti",
+    "Jinoyat izlarini yashirish uchun narsalar",
+    "Jabrlanuvchini aldash uchun hujjatlar"
+   ],
+   "e": "JK 28-m. 2-q.dagi «o‘zga vositalar» — jinoyat quroli yoki vositasi sifatida foydalanish mumkin bo‘lgan yuqori xavflilik manbai.",
+   "a": "28",
+   "jk": "28-m. 2-q.",
+   "par": "2",
+   "iq": "Mazkur holatda gap, jinoyat quroli yoki vositasi sifatida foydalanish mumkin boʻlgan, yuqori xavflilik manbai haqida boradi",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "A. bajaruvchining iltimosiga ko‘ra unga qotillik qurolini topib berdi, S. esa bajaruvchi tez g‘oyib bo‘lishi uchun transport topib berdi. A. va S. ishtirokining xarakteri hamda darajasi haqida qaysi fikr to‘g‘ri?",
+   "o": [
+    "Xarakteri bir xil, darajasi turlicha",
+    "Xarakteri ham, darajasi ham bir xil",
+    "Xarakteri turlicha, darajasi bir xil",
+    "Xarakteri ham, darajasi ham turlicha"
+   ],
+   "e": "Ikkala holatda funksional rol (ishtirok xarakteri) bir xil, ammo ishtirok darajasi, ya’ni hissasi turlicha bo‘ladi.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Har ikki holatda ham yordamchining funksional roli (yaʼni, ishtiroki xarakteri) bir xil, ammo ishtirok darajasi turlichadir",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Tashkilotchilik faoliyatining nechta turi ajratiladi?",
+   "o": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "e": "JK 28-m. 3-q. qoidalaridan ikki tur kelib chiqadi: jinoyatga tayyorgarlik ko‘rishga rahbarlik qilish va jinoyatni sodir etishga rahbarlik qilish.",
+   "a": "28",
+   "jk": "28-m. 3-q.",
+   "par": "2",
+   "iq": "JK 28-moddasi 3-qismidagi qoidalardan kelib chiqqan holda tashkilotchilik faoliyatining ikki turini ajratish mumkin",
+   "l": 1,
+   "k": "raq"
+  },
+  {
+   "q": "Rahbar A. unga xizmat bo‘yicha bo‘ysunmaydigan B.ga o‘g‘irlik qilishni buyurdi. Buyruq dalolatchilik vositasi bo‘la oladimi?",
+   "o": [
+    "Yo‘q, bo‘ysunish munosabati mavjud emas",
+    "Ha, buyruq har qanday shaxsga nisbatan mumkin",
+    "Ha, buyruq ishontirish bilan tenglashadi",
+    "Yo‘q, dalolatchilik faqat iltimos orqali bo‘ladi"
+   ],
+   "e": "Buyruq berish dalolatchilik vositasi sifatida faqat dalolatchiga xizmat bo‘yicha bo‘ysunadigan shaxslarga nisbatan ishlatilishi mumkin.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Buyruq berish dalolatchilik vositasi sifatida faqatgina dalolatchiga xizmat boʻyicha boʻysunadigan shaxslarga nisbatan ishlatilishi mumkin",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Qo‘llaniladigan vosita va usullardan kelib chiqib, yordamchilikning nechta turi ajratiladi?",
+   "o": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "e": "Yordamchilik ikki turga bo‘linadi: intellektual (aqliy) va jismoniy.",
+   "a": "28",
+   "jk": "28-m. 5-q.",
+   "par": "2",
+   "iq": "Qoʻllaniladigan vosita va usullardan kelib chiqib yordamchilikning ikki turini — intellektual (aqliy) va jismoniy turlarini ajratib koʻrsatish mumkin",
+   "l": 2,
+   "k": "raq"
+  },
+  {
+   "q": "B. o‘g‘rilik qilishni avvaldan niyat qilgan edi; A. unga qulay vaqt haqida tavsiya berib, shu qarorini mustahkamladi. A. kim hisoblanadi?",
+   "o": [
+    "Yordamchi",
+    "Dalolatchi",
+    "Tashkilotchi",
+    "Bajaruvchi"
+   ],
+   "e": "Jinoyat istagi oldindan mavjud bo‘lib, maslahat uni mustahkamlasa, bu dalolatchilik emas, yordamchilik vositasidir.",
+   "a": "28",
+   "jk": "28-m. 5-q.",
+   "par": "2",
+   "iq": "Agar, jinoyat sodir etish xohish-istagi oldindan mavjud boʻlib, maslahat va koʻrsatmalar ushbu istakni mustahkamlashga yoʻnaltirilgan taqdirda",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "A. B. omborga kirishi uchun signalizatsiyani uzib qo‘ydi. A.ning bu harakati yordamchilikning qaysi turiga kiradi?",
+   "o": [
+    "Jismoniy yordamchilik",
+    "Intellektual yordamchilik",
+    "Moddiy dalolatchilik",
+    "Tashkiliy yordamchilik"
+   ],
+   "e": "To‘siqlarni bartaraf qilish (signalizatsiyani uzish, qo‘riqchi diqqatini chalg‘itish) jismoniy yordamchilik hisoblanadi.",
+   "a": "28",
+   "jk": "28-m. 5-q.",
+   "par": "2",
+   "iq": "Toʻsiqlarni bartaraf qilish, masalan qoʻriqchilar yoki jinoyat guvohlarining diqqatini chalgʻitish, signalizatsiyani uzib qoʻyish va hokazo kabi harakatlardan iborat boʻlishi mumkin",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Jinoyatdagi ishtirokchilik JK bo‘yicha nechta shaklda namoyon bo‘ladi?",
+   "o": [
+    "4 ta",
+    "3 ta",
+    "5 ta",
+    "6 ta"
+   ],
+   "e": "Shakllar: oddiy ishtirokchilik, murakkab ishtirokchilik, uyushgan guruh va jinoiy uyushma — jami to‘rtta.",
+   "a": "29",
+   "jk": "29-m.",
+   "par": "3",
+   "iq": "Oʻzbekiston Respublikasi JK 29-moddasiga koʻra jinoyatdagi ishtirokchilik quyidagi shakllarda namoyon boʻladi",
+   "l": 1,
+   "k": "raq"
+  },
+  {
+   "q": "A. va B. bir kun oldin o‘g‘irlik qilishga kelishib, ertasi kuni uni birgalikda sodir etdi. Ishtirokchilikning qaysi shakli?",
+   "o": [
+    "Murakkab ishtirokchilik",
+    "Oddiy ishtirokchilik",
+    "Uyushgan guruh",
+    "Jinoiy uyushma"
+   ],
+   "e": "Oldindan til biriktirib jinoyat sodir etilishida ishtirok qilish murakkab ishtirokchilik. Oddiy shaklda til biriktirish yo‘q; guruhda barqarorlik talab etiladi.",
+   "a": "29",
+   "jk": "29-m. 3-q.",
+   "par": "3",
+   "iq": "Ikki yoki undan ortiq shaxsning oldindan til biriktirib jinoyat sodir etilishida ishtirok qilishi murakkab ishtirokchilik deb topiladi",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Ishtirokchilikni obyektiv mezon bo‘yicha tasniflashda nima asos bo‘ladi?",
+   "o": [
+    "Ishtirokchilar o‘rtasida rollarning taqsimlanishi",
+    "Ishtirokchilar o‘rtasidagi oldindan kelishuv darajasi",
+    "Ishtirokchilar soni va yoshi",
+    "Jinoyatning og‘irlik toifasi"
+   ],
+   "e": "Obyektiv mezon rollar taqsimoti va o‘zaro aloqadorlikni ifodalaydi (oddiy va murakkab). Kelishuv darajasi esa subyektiv mezon.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Obyektiv mezon jinoyat sodir etish jarayonida ishtirokchilar oʻrtasida rollarning taqsimlanishi va ularning jinoiy harakatdagi oʻzaro aloqadorligini ifodalaydi",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "A. va B. oldindan shartlashdi: A. qo‘lini ko‘targanda B. o‘g‘irlikni boshlaydi. Ular o‘rtasida oldindan kelishuv mavjud deb hisoblanadimi?",
+   "o": [
+    "Ha, kelishuv imo-ishora orqali ham ifodalanadi",
+    "Yo‘q, kelishuv faqat og‘zaki bo‘lishi mumkin",
+    "Yo‘q, kelishuv faqat yozma bo‘lishi mumkin",
+    "Yo‘q, kelishuv faqat yozma yoki og‘zaki bo‘ladi"
+   ],
+   "e": "Oldindan kelishuv og‘zaki, yozma, imo-ishora yoki shartli belgilar orqali ifodalanishi mumkin.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Kelishuv: ogʻzaki, yozma, imo-ishora, shartli belgilar orqali ifodalanishi mumkin",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Murakkab ishtirokchilikda til biriktirish qaysi paytgacha amalga oshirilgan bo‘lishi kerak?",
+   "o": [
+    "Maxsus qismdagi qilmishni sodir etish boshlangunga qadar",
+    "Jinoiy oqibat yuz bergunga qadar",
+    "Jinoyat tugallangunga qadar",
+    "Jinoyatga tayyorgarlik boshlangunga qadar"
+   ],
+   "e": "Til biriktirish Maxsus qismda ko‘rsatilgan qilmish (jinoiy faoliyat emas) hech bo‘lmaganda bir kishi tomonidan sodir etilishi boshlanguncha bo‘lishi kerak.",
+   "a": "29",
+   "jk": "29-m. 3-q.",
+   "par": "3",
+   "iq": "JK Maxsus qismida koʻrsatilgan jinoiy qilmishning (jinoiy faoliyatning emas) hech boʻlmaganda bir kishi tomonidan sodir etish boshlanguncha til biriktirilganligi",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Qaysi belgi uyushgan guruhni oddiy oldindan til biriktirgan guruhdan farqlaydi?",
+   "o": [
+    "Faoliyatning barqarorligi va davomiyligi",
+    "Jinoyatning birgalikda sodir etilishi",
+    "Ishtirokchilar sonining kamida ikkita bo‘lishi",
+    "Oldindan til biriktirilganlik"
+   ],
+   "e": "Uyushgan guruh faoliyati tizimli: bir necha marta jinoyat sodir etish, davomiylik. Oddiy til biriktirgan guruh bunday barqarorlikka ega emas.",
+   "a": "29",
+   "jk": "29-m. 4-q.",
+   "par": "3",
+   "iq": "Uyushgan guruh faoliyati maʼlum darajada bir necha marotaba jinoyat sodir etishga, oʻz faoliyatini muayyan vaqt oraligʻidagi davomiylikka qaratadi",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Barcha ishtirokchilar jinoiy javobgarlikka qanday asos bo‘yicha tortiladi?",
+   "o": [
+    "Yagona asos bo‘yicha",
+    "Ishtirok darajasiga qarab turlicha asoslar bo‘yicha",
+    "Faqat bajaruvchi uchun belgilangan asos bo‘yicha",
+    "Har bir rolga alohida qo‘shimcha asos bo‘yicha"
+   ],
+   "e": "Ishtirokchilik javobgarlikning qo‘shimcha asoslarini vujudga keltirmaydi: barcha ishtirokchilar yagona asos — tarkib alomatlari bo‘yicha javob beradi.",
+   "a": "16",
+   "jk": "16-m. 2-q.",
+   "par": "4",
+   "iq": "Barcha ishtirokchilar jinoiy javobgarlikka yagona asos boʻyicha tortiladi, yaʼni ularning qilmishi, qoida tariqasida, JK Maxsus qismining bir moddasi boʻyicha kvalifikatsiya qilinadi",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Tashkilotchi A. va bajaruvchi B. S.ning mulkini o‘g‘irladi. A. qaysi norma bo‘yicha javobgarlikka tortiladi?",
+   "o": [
+    "Bajaruvchi javobgar bo‘ladigan Maxsus qism moddasi bo‘yicha",
+    "Faqat Umumiy qismdagi 28-modda bo‘yicha",
+    "Yengilroq alohida Maxsus qism moddasi bo‘yicha",
+    "Jinoyatga daxldorlik moddasi bo‘yicha"
+   ],
+   "e": "JK 30-m. 1-q.: tashkilotchi, dalolatchi va yordamchi ham bajaruvchini javobgarlikka tortish belgilangan Maxsus qism moddasi bo‘yicha javob beradi.",
+   "a": "30",
+   "jk": "30-m. 1-q.",
+   "par": "4",
+   "iq": "tashkilotchi, dalolatchi va yordamchilar ham JK Maxsus qismining bajaruvchini javobgarlikka tortish belgilangan moddasi boʻyicha javobgarlikka tortiladilar",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "A. uyushgan guruh tashkilotchisi. Guruh a’zolari uning jinoiy niyati bilan qamrab olinmagan jinoyat sodir etdi. A. shu jinoyat uchun javobgarmi?",
+   "o": [
+    "Yo‘q, jinoyat uning niyati bilan qamrab olinmagan",
+    "Ha, guruh sodir etgan har qanday jinoyat uchun",
+    "Ha, tashkilotchi bo‘lgani uchun",
+    "Yo‘q, tashkilotchi faqat o‘zi bajargan jinoyat uchun"
+   ],
+   "e": "Guruh tashkilotchisi guruh sodir etgan jinoyatlar uchun faqat ular uning jinoiy niyati bilan qamrab olingan bo‘lsa javob beradi.",
+   "a": "30",
+   "jk": "",
+   "par": "4",
+   "iq": "uyushgan guruh yoki jinoiy uyushma tashkil etgan yoki ularga rahbarlik qilgan shaxslar shu guruh yoki uyushma sodir etgan barcha jinoyatlar uchun",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "A. va B. S.ga o‘rtacha og‘ir tan jarohati yetkazishga kelishdi; B. S.ga og‘ir tan jarohati yetkazdi. B.ning harakati bajaruvchi eksessining qaysi turiga kiradi?",
+   "o": [
+    "Miqdor ko‘rsatkichli",
+    "Sifat ko‘rsatkichli",
+    "Aralash ko‘rsatkichli",
+    "Shaxsiy ko‘rsatkichli"
+   ],
+   "e": "Kelishilgan jinoyat sodir etilgan, lekin oqibati ogirroq (o‘rtacha og‘ir o‘rniga og‘ir jarohat) — miqdor ko‘rsatkichli eksess. Sifat turida yangi jinoyat qo‘shiladi.",
+   "a": "30",
+   "jk": "30-m. 4-q.",
+   "par": "5",
+   "iq": "Miqdor koʻrsatkichli eksessda bajaruvchi boshqa ishtirokchilarning jinoiy niyati bilan qamrab olingan jinoyatni sodir qiladi, lekin uning oqibati boshqa ishtirokchilar oʻylaganidan koʻra ogʻirroq boʻladi",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "A. va B. talonchilik qilishga kelishdi; B. bosqinchilik sodir etdi. A. nima uchun javob beradi?",
+   "o": [
+    "Talonchilik uchun",
+    "Bosqinchilik uchun",
+    "Talonchilik va bosqinchilik uchun",
+    "Hech qanday jinoyat uchun"
+   ],
+   "e": "Miqdor ko‘rsatkichli eksessda boshqa ishtirokchilar faqat o‘z niyati bilan qamrab olingan jinoyat uchun javob beradi; A.ning niyati talonchilik edi.",
+   "a": "30",
+   "jk": "30-m. 4-q.",
+   "par": "5",
+   "iq": "Bajaruvchi eksessining mazkur turida boshqa ishtirokchilar oʻzlarining niyati bilan qamrab olingan tugallangan jinoyat uchun yoki tugallanmagan jinoyat",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Dalolatchi bajaruvchini ko‘ndirib qaytarmoqchi bo‘lgan moddiy tarkibli jinoyatda ishtirokchilik javobgarligi istisno bo‘lishi uchun nimaga erishishi zarur?",
+   "o": [
+    "Jinoiy natijaning oldini olishga",
+    "Bajaruvchining tayyorgarligini kechiktirishga",
+    "Faqat o‘z ishtirokini to‘xtatishga",
+    "Zararni jabrlanuvchiga qoplashga"
+   ],
+   "e": "Ko‘ndirish orqali ixtiyoriy qaytish moddiy tarkibda jinoiy natijaning, formal tarkibda butun obyektiv tomon bajarilishining oldini olgandagina javobgarlikni istisno etadi.",
+   "a": "30",
+   "jk": "30-m. 5-q.",
+   "par": "5",
+   "iq": "moddiy tarkibli jinoyatda jinoiy natijaning oldini olish, formal tarkibli jinoyatlarda esa, butun obyektiv tomonning amalga oshirilishining oldini olishi lozimligi",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Bajaruvchi B. jinoyatni boshlagach, huquqni muhofaza qiluvchi organlar uni to‘xtatdi. Jinoyatni tayyorlashga rahbarlik qilgan A.ning harakatlari qaysi normalar bo‘yicha kvalifikatsiya qilinadi?",
+   "o": [
+    "25–28-moddalar va Maxsus qism moddasi bo‘yicha",
+    "Faqat Maxsus qism moddasi bo‘yicha",
+    "30-modda va 31-modda bo‘yicha",
+    "28-modda va 241-modda bo‘yicha"
+   ],
+   "e": "Bajaruvchiga bog‘liq bo‘lmagan sabab bilan to‘xtatilsa, bajaruvchi 25-modda bo‘yicha, boshqa ishtirokchilar JK 25–28-moddalari va Maxsus qism moddasi bo‘yicha baholanadi.",
+   "a": "25;28",
+   "jk": "",
+   "par": "5",
+   "iq": "boshqa barcha ishtirokchilarning harakatlari esa JK 25–28-moddalari va JK Maxsus qismi tegishli moddasi boʻyicha kvalifikatsiya qilinadi",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Oldindan va’da bermagan holda og‘ir jinoyat haqida xabar bermaslik JK qaysi moddasi 1-qismida daxldorlik shakli sifatida nazarda tutilgan?",
+   "o": [
+    "31-modda",
+    "30-modda",
+    "32-modda",
+    "33-modda"
+   ],
+   "e": "JK 31-m. 1-q. jinoyatga daxldorlikning shakli sifatida oldindan va’da bermay jinoyat haqida xabar bermaslikni nazarda tutadi.",
+   "a": "31",
+   "jk": "",
+   "par": "6",
+   "iq": "Oʻzbekiston Respublikasi Jinoyat kodeksining 31-moddasi 1-qismi jinoyatga daxldorlikning muhim shakllaridan biri sifatida oldindan vaʼda bermagan holda jinoyat haqida xabar bermaslikni nazarda tutadi",
+   "l": 1,
+   "k": "modda"
+  },
+  {
+   "q": "Jinoyatni yashirish qaysi paytdan tugallangan hisoblanadi?",
+   "o": [
+    "Yashirishga qaratilgan harakatlardan biri sodir etilgan paytdan",
+    "Jinoyatchi javobgarlikdan qutulgan paytdan",
+    "Jinoyat ochilishiga to‘sqinlik natijasi yuz bergan paytdan",
+    "Jinoyatchi aniqlanmagan paytdan"
+   ],
+   "e": "Yashirish tarkibi formal: yashirishga qaratilgan harakatlardan biri sodir etilgan paytdan jinoyat tugallangan hisoblanadi, oqibat shart emas.",
+   "a": "31",
+   "jk": "31-m. 2-q.",
+   "par": "6",
+   "iq": "Yaʼni yashirishga qaratilgan harakatlardan biri sodir etilgan paytdan boshlab jinoyat tugallangan deb hisoblanadi",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Qaysi biri jinoyatga yo‘l qo‘yib berish mustaqil jinoyat sifatida nazarda tutilgan hollar qatorida yo‘q?",
+   "o": [
+    "Qasddan odam o‘ldirish",
+    "Xavf ostida qoldirish",
+    "Hokimiyat harakatsizligi",
+    "Mulkni qo‘riqlashga vijdonsiz munosabatda bo‘lish"
+   ],
+   "e": "Yo‘l qo‘yib berish alohida moddalar bilan jinoyat: xavf ostida qoldirish, mulkni qo‘riqlashga vijdonsiz munosabat, hokimiyat harakatsizligi va boshqalar. Odam o‘ldirish bu qatorda emas.",
+   "a": "",
+   "jk": "",
+   "par": "6",
+   "iq": "Jinoyatga yoʻl qoʻyib berish ayrim hollarda Jinoyat kodeksining alohida moddalari bilan mustaqil jinoyat sifatida nazarda tutilgan",
+   "l": 2,
+   "k": "emas"
+  },
+  {
+   "q": "Jinoyat haqida xabar berish uchun nazarda tutilgan organlar qatorida qaysi biri yo‘q?",
+   "o": [
+    "Mahalla fuqarolar yig‘ini",
+    "Surishtiruv organlari",
+    "Dastlabki tergov organlari",
+    "Prokuratura organlari"
+   ],
+   "e": "Xabar surishtiruv, dastlabki tergov, prokuratura yoki sud organlariga beriladi; mahalla fuqarolar yig‘ini ro‘yxatda yo‘q.",
+   "a": "",
+   "jk": "",
+   "par": "6",
+   "iq": "Jinoyat haqida xabar berish quyidagi organlarga amalga oshirilishi mumkin",
+   "l": 1,
+   "k": "emas"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Ishtirokchilikda sodir etilgan jinoyatning yuqoriroq ijtimoiy xavfliligi nimada?",
+   "b": "Bir necha shaxs harakatini birlashtirish yagona jinoiy natijaga erishishni yengillashtiradi; shu sababli ishtirokchilikdagi jinoyatlar o‘z huquqiy xususiyatlariga ega bo‘lib, alohida institut sifatida ajratiladi.",
+   "jk": "",
+   "par": "1",
+   "iq": "Bir necha shaxslar harakatini birlashtirish yagona jinoiy natijaga erishishni yengillashtirish zaruriyati bois yuzaga kelgan boʻladi"
+  },
+  {
+   "f": "Ishtirokchilikning obyektiv va subyektiv belgilari nimalardan iborat?",
+   "b": "Obyektiv: bir jinoyatda ikki va undan ortiq shaxs ishtiroki, birgalikdagi harakat, har bir ishtirokchi harakati bilan bajaruvchi jinoyati o‘rtasida sababiy bog‘liqlik. Subyektiv: umumiy natijaga intilish, o‘zaro xabardorlik va harakatlar muvofiqlashganligi.",
+   "jk": "",
+   "par": "1",
+   "iq": "har bir ishtirokchi harakatlari bilan bajaruvchi sodir etgan jinoyat oʻrtasida sababiy bogʻliqlik mavjudligi"
+  },
+  {
+   "f": "Jinoyat ishtirokchilarining qanday turlari mavjud?",
+   "b": "Bajaruvchi bilan bir qatorda tashkilotchi, dalolatchi va yordamchi ham jinoyat ishtirokchilari deb tan olinadi.",
+   "jk": "28-m. 1-q.",
+   "par": "2",
+   "iq": "bajaruvchilar bilan bir qatorda tashkilotchilar, dalolatchilar va yordamchilar ham jinoyat ishtirokchilari deb tan olinadi"
+  },
+  {
+   "f": "Boshqa shaxsning jinoyatni sodir etish maqsadini qo‘llab-quvvatlagan shaxs dalolatchi deb topiladimi?",
+   "b": "Yo‘q. Dalolatchi jinoyat sodir etishga qat’iyat uyg‘otadi. Jinoyat istagi oldindan mavjud bo‘lib, maslahat yoki ko‘rsatma uni mustahkamlasa, bu yordamchilik vositasi hisoblanadi.",
+   "jk": "28-m. 5-q.",
+   "par": "2",
+   "iq": "Agar, jinoyat sodir etish xohish-istagi oldindan mavjud boʻlib, maslahat va koʻrsatmalar ushbu istakni mustahkamlashga yoʻnaltirilgan taqdirda"
+  },
+  {
+   "f": "Dalolatchilik intellektual yordamchilikdan nima bilan farqlanadi?",
+   "b": "Dalolatchi boshqa shaxsda jinoyat sodir etishga qat’iyat uyg‘otadi (ko‘ndirish, iltimos, buyruq, majburlash va h.k.). Intellektual yordamchi esa maslahat, ko‘rsatma yoki oldindan va’da bilan mavjud istakni mustahkamlaydi.",
+   "jk": "28-m. 4-q.",
+   "par": "2",
+   "iq": "Jinoyat sodir etishga qiziqtirgan, yaʼni qasddan boshqa shaxsda qonun bilan taqiqlangan muayyan ijtimoiy xavfli qilmish sodir etishga qatʼiyat uygʻotgan shaxs dalolatchi deb topiladi"
+  },
+  {
+   "f": "Ishtirokchilikning qanday turlari va shakllari ajratiladi? Amaldagi qonunchilikka muvofiq ishtirokchilikni shakllarga tasniflashning qanday mezonlari bor?",
+   "b": "Turlari: bajaruvchi, tashkilotchi, dalolatchi, yordamchi. Shakllari: oddiy, murakkab, uyushgan guruh, jinoiy uyushma. Mezonlari: obyektiv (rollar taqsimoti) va subyektiv (oldindan kelishuv darajasi).",
+   "jk": "29-m.",
+   "par": "3",
+   "iq": "Ishtirokchilik shakli deganda, bir necha shaxslarning jinoyat sodir etilishi jarayonida birgalikdagi faoliyati xarakteri tushuniladi"
+  },
+  {
+   "f": "Birgalikdagi bajaruvchilik nima? Rollar taqsimoti bilan ishtirokchilik nima?",
+   "b": "Birgalikdagi bajaruvchilik — bajaruvchining jinoyatni bevosita boshqa bajaruvchilar bilan birga sodir etishi. Rollar taqsimoti bilan ishtirokchilik (murakkab) — bir necha shaxs jinoyat sodir etadi va ular o‘rtasida aniq rollar taqsimlanadi.",
+   "jk": "",
+   "par": "3",
+   "iq": "Murakkab ishtirokchilikda jinoyat bir necha shaxs tomonidan sodir etiladi, biroq ular oʻrtasida aniq rollar taqsimlanadi"
+  },
+  {
+   "f": "Jinoyat sodir etishda oddiy ishtirokchilik deganda nima tushuniladi? Bunda kvalifikatsiya qilishning qoidalari qanday?",
+   "b": "Ikki yoki undan ortiq shaxsning oldindan til biriktirmay, birgalikda, rollarni alohida taqsimlamasdan jinoyat sodir etishda qatnashishi (masalan, birgalikda bezorilik yoki do‘pposlash).",
+   "jk": "29-m. 2-q.",
+   "par": "3",
+   "iq": "Ikki yoki undan ortiq shaxsning oldindan til biriktirmay jinoyat sodir etishda qatnashishi oddiy ishtirokchilik deb topiladi"
+  },
+  {
+   "f": "Murakkab ishtirokchilik nima? Uning jinoyat-huquqiy ahamiyati nimada?",
+   "b": "Ikki yoki undan ortiq shaxsning oldindan til biriktirib jinoyat sodir etilishida ishtirok qilishi. Til biriktirish jinoyat sodir etish boshlangunga qadar bo‘lishi kerak; bu shakl keng tarqalgan va xavfli.",
+   "jk": "29-m. 3-q.",
+   "par": "3",
+   "iq": "Ikki yoki undan ortiq shaxsning oldindan til biriktirib jinoyat sodir etilishida ishtirok qilishi murakkab ishtirokchilik deb topiladi"
+  },
+  {
+   "f": "Uyushgan guruh deganda nima tushuniladi?",
+   "b": "Ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borish uchun oldindan bir guruhga birlashishi. Belgilari: oldindan til biriktirish, barqarorlik, vazifalar taqsimoti, bir necha jinoyat sodir etish maqsadi.",
+   "jk": "29-m. 4-q.",
+   "par": "3",
+   "iq": "Ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borishi uchun oldindan bir guruhga birlashishi uyushgan guruh deb topiladi"
+  },
+  {
+   "f": "Jinoiy uyushma deganda nima tushuniladi?",
+   "b": "Ikki yoki undan ortiq uyushgan guruhning jinoiy faoliyat bilan shug‘ullanish uchun oldindan birlashishi; ishtirokchilikning eng xavfli shakli.",
+   "jk": "29-m. 5-q.",
+   "par": "3",
+   "iq": "Ikki yoki undan ortiq uyushgan guruhning jinoiy faoliyat bilan shugʻullanish uchun oldindan birlashishi jinoiy uyushma deb topiladi"
+  },
+  {
+   "f": "Bir guruh shaxslar deganda nima tushuniladi? Agar ikkinchi jinoyat ishtirokchisi aqli noraso shaxs bo‘lgan bo‘lsa, guruh mavjud bo‘ladimi?",
+   "b": "Bir guruh shaxslar — oldindan til biriktirib jinoyat sodir etgan ikki yoki undan ortiq shaxs. Har bir ishtirokchi aqli raso va javobgarlik yoshiga yetgan bo‘lishi shart, shuning uchun aqli noraso ikkinchi shaxs bilan guruh mavjud bo‘lmaydi.",
+   "jk": "",
+   "par": "1",
+   "iq": "ishtirokchilardan har biri jinoyat subyekti alomatlariga ega boʻlishi zarur, yaʼni aqli raso hamda tegishli muayyan jinoyat uchun jinoiy javobgarlik yoshi boshlanishiga yetgan boʻlishi darkor"
+  },
+  {
+   "f": "Uyushgan guruh va jinoiy uyushma o‘rtasidagi hamda uyushgan guruh va oldindan til biriktirgan bir guruh shaxslar o‘rtasidagi farq nimadan iborat?",
+   "b": "Jinoiy uyushma kamida ikkita uyushgan guruhdan iborat. Uyushgan guruhni oldindan til biriktirgan guruhdan barqarorlik va jinoiy faoliyat (bir necha marta, davomiy, tizimli) farqlaydi.",
+   "jk": "29-m. 5-q.",
+   "par": "3",
+   "iq": "Jinoiy uyushma asosiy belgilaridan biri uning tarkibiy boʻgʻinining ikki yoki undan ortiq uyushgan guruhlardan iborat boʻlishidir"
+  },
+  {
+   "f": "Jinoyat ishtirokchilarining javobgarligi asoslari va doirasini ta’riflab bering.",
+   "b": "Asos — JK 16-m. 2-q.: tarkibning barcha alomatlari. Ishtirokchilik qo‘shimcha asos bermaydi. Tashkilotchi, dalolatchi, yordamchi ham bajaruvchi moddasi bo‘yicha javob beradi; doira ishtirok xarakteri va darajasi bilan belgilanadi.",
+   "jk": "16-m. 2-q.",
+   "par": "4",
+   "iq": "Barcha ishtirokchilar jinoiy javobgarlikka yagona asos boʻyicha tortiladi, yaʼni ularning qilmishi, qoida tariqasida, JK Maxsus qismining bir moddasi boʻyicha kvalifikatsiya qilinadi"
+  },
+  {
+   "f": "Bajaruvchi eksessi nima, uning qanday turlari mavjud?",
+   "b": "Bajaruvchining boshqa ishtirokchilarning jinoiy niyati bilan qamrab olinmagan qilmish sodir etishi; u shu uchun o‘zi javob beradi. Turlari: sifat ko‘rsatkichli (yangi jinoyat qo‘shiladi) va miqdor ko‘rsatkichli (oqibat og‘irroq yoki kvalifikatsiyali tur).",
+   "jk": "30-m. 4-q.",
+   "par": "5",
+   "iq": "Eksess bajaruvchi sifat va miqdor belgilariga koʻra, bajaruvchi harakatlari umumiy jinoiy niyatdan qanchalik chetga chiqishi xarakteriga bogʻliqdir"
+  },
+  {
+   "f": "Jinoyat ishtirokchilari jinoyatdan ixtiyoriy ravishda qaytishining o‘ziga xos xususiyatlarini aytib bering.",
+   "b": "Tashkilotchi, dalolatchi yoki yordamchining qaytishi faol bo‘lishi va jinoyat bartaraf etilishini ta’minlovchi harakatlarda ifodalanishi shart (xabar berish, bajaruvchini ko‘ndirish, ogohlantirish). Aks holda javob beradi, harakati esa yengillashtiruvchi holat bo‘lishi mumkin.",
+   "jk": "30-m. 5-q.",
+   "par": "5",
+   "iq": "tashkilotchining, dalolatchining yoki yordamchining ixtiyoriy rad etishi faqat faol boʻlishi, yaʼni tayyorlanayotgan jinoyatning bartaraf etilishini taʼminlovchi harakatlarda ifodalanishi darkor"
+  },
+  {
+   "f": "Maxsus subyektli jinoyatlarda ishtirokchilik uchun javobgarlikning o‘ziga xos xususiyatlari nimadan iborat?",
+   "b": "Darslik bu masalani alohida yoritmaydi. Umumiy qoida: tashkilotchi, dalolatchi va yordamchi ham bajaruvchi javobgar bo‘ladigan Maxsus qism moddasi bo‘yicha javob beradi.",
+   "jk": "30-m. 1-q.",
+   "par": "4",
+   "iq": "tashkilotchi, dalolatchi va yordamchilar ham JK Maxsus qismining bajaruvchini javobgarlikka tortish belgilangan moddasi boʻyicha javobgarlikka tortiladilar"
+  },
+  {
+   "f": "Jinoyatga daxldorlik nima? Jinoyatga daxldorlik va ishtirokchilik o‘rtasidagi farq nimada?",
+   "b": "Daxldorlik — bajaruvchi qilmishi bilan sababiy bog‘lanmagan shakl: oldindan va’da bermay xabar qilmaslik, yashirish, yo‘l qo‘yib berish. Daxldor shaxs jinoyat sodir etishda ishtirok etmaydi, ishtirokchi esa birgalikda qatnashadi.",
+   "jk": "31-m.",
+   "par": "6",
+   "iq": "jinoyatga daxldor shaxslar jinoyat sodir etilishida ishtirok etmaydi, lekin u bilan bogʻliq ayrim harakat yoki harakatsizlik orqali"
+  }
+ ]
+}

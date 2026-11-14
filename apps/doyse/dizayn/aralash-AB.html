@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE Arena + Tungi Dosye</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E1320;--s1:#171E2E;--s2:#212A3F;--ln:#263048;--tx:#EEF1F7;--dim:#8A94AB;--am:#F5B83D;--amd:#B9861F;--vi:#7C5CFF;--vid:#5638D6;--ok:#58CC02;--okd:#46A302;--bad:#FF4B4B;--badd:#C93636;--blue:#1CB0F6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#07090f;color:#e8eaf0;font-family:Nunito,system-ui,sans-serif;padding:28px 16px 60px}
+h1{font:900 27px Nunito;text-align:center}
+.sub{text-align:center;color:#8A94AB;margin:6px 0 26px;font-size:14px;font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:30px;justify-content:center}
+.col{display:flex;flex-direction:column;align-items:center;gap:10px;width:330px}
+.lab{font:900 15px Nunito;text-align:center}.lab small{display:block;font-weight:700;color:#8A94AB;font-size:12.5px;margin-top:3px;line-height:1.4}
+.phone{width:330px;height:690px;border-radius:44px;padding:9px;background:#000;box-shadow:0 30px 60px rgba(0,0,0,.5),0 0 0 1px #222}
+.scr{width:100%;height:100%;border-radius:36px;overflow:hidden;position:relative;display:flex;flex-direction:column;background:var(--bg);color:var(--tx)}
+.tg{height:40px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:700 13px Nunito;color:var(--dim);flex-shrink:0}
+.tg b{color:var(--tx);font:900 15px Nunito;letter-spacing:2px}
+.body{flex:1;overflow:hidden;padding:2px 15px 0;display:flex;flex-direction:column;gap:11px;min-height:0}.body>*{flex-shrink:0}
+.tabs{display:flex;justify-content:space-around;padding:8px 6px 16px;border-top:2px solid var(--s2);flex-shrink:0;background:#0c111c}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:800;width:60px;color:#5d6680}
+.tabs i{font-style:normal;font-size:21px;line-height:1.1}.tabs .on{color:var(--am)}
+.tabs .on i{background:rgba(245,184,61,.14);border-radius:12px;padding:2px 12px;border:2px solid rgba(245,184,61,.5)}
+.mono{font-family:'IBM Plex Mono',monospace}
+.stats{display:flex;justify-content:space-between}
+.st{display:flex;gap:5px;align-items:center;font:900 16px Nunito}
+.card{background:var(--s1);border:2px solid var(--ln);border-radius:20px;padding:13px;box-shadow:0 4px 0 #0a0e18}
+.unit{background:var(--vi);border-radius:18px;padding:12px 14px;box-shadow:0 5px 0 var(--vid);display:flex;justify-content:space-between;align-items:center}
+.unit small{font:900 11.5px Nunito;letter-spacing:1px;opacity:.8}.unit b{font:900 17px Nunito;display:block}
+.unit .bk{width:42px;height:42px;border-radius:12px;border:2px solid rgba(255,255,255,.35);display:grid;place-items:center;font-size:20px}
+.case{position:relative;overflow:hidden;background:linear-gradient(135deg,#1e2843,#171E2E)}
+.stamp{position:absolute;right:10px;top:12px;transform:rotate(12deg);border:2px solid rgba(255,75,75,.65);color:rgba(255,75,75,.8);font:900 11px Nunito;padding:1px 9px;border-radius:5px;letter-spacing:2.5px}
+.tag{display:inline-block;background:rgba(245,184,61,.14);color:var(--am);border-radius:8px;padding:2px 8px;font:600 10.5px 'IBM Plex Mono';letter-spacing:.6px}
+.path{display:flex;flex-direction:column;align-items:center;gap:12px;padding:4px 0}
+.nd{width:66px;height:60px;border-radius:50%;display:grid;place-items:center;font-size:25px;font-weight:900;color:#fff}
+.nd.ok{background:var(--ok);box-shadow:0 6px 0 var(--okd)}
+.nd.cur{background:var(--am);color:#2a1d00;box-shadow:0 6px 0 var(--amd),0 0 0 9px rgba(245,184,61,.16);width:76px;height:70px;font-size:28px}
+.nd.lk{background:var(--s2);color:#56607a;box-shadow:0 6px 0 #161c2b}
+.bubble{background:#fff;color:#1B1F3B;font:900 12px Nunito;padding:5px 11px;border-radius:10px;letter-spacing:.5px;position:relative;margin-bottom:-4px}
+.bubble:after{content:'';position:absolute;left:50%;bottom:-6px;margin-left:-6px;border:6px solid transparent;border-top-color:#fff;border-bottom:0}
+.btn{border-radius:16px;height:52px;display:grid;place-items:center;font:900 16px Nunito;letter-spacing:1px;text-transform:uppercase}
+.btn.am{background:var(--am);color:#2a1d00;box-shadow:0 5px 0 var(--amd)}
+.btn.ok{background:var(--ok);color:#fff;box-shadow:0 5px 0 var(--okd)}
+.btn.bad{background:var(--bad);color:#fff;box-shadow:0 5px 0 var(--badd)}
+.bar{height:16px;background:var(--s2);border-radius:10px;overflow:hidden;flex:1}.bar b{display:block;height:100%;background:var(--ok);border-radius:10px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.15),inset 0 4px 0 rgba(255,255,255,.25)}
+.q{font:800 19px/1.35 Nunito}
+.opt{background:var(--s1);border:2px solid var(--ln);border-radius:16px;padding:13px 14px;font-size:15px;font-weight:800;box-shadow:0 4px 0 var(--ln)}
+.opt.sel{border-color:var(--blue);box-shadow:0 4px 0 #1489c0;background:rgba(28,176,246,.1);color:#8fd8ff}
+.sheet{margin-top:auto;padding:15px 15px 20px;display:flex;flex-direction:column;gap:8px}
+.sheet.ok{background:#1f3a12}.sheet.bad{background:#3d1517}
+.sheet .t{font:900 21px Nunito;display:flex;gap:8px;align-items:center}
+.sheet p{font-size:14px;font-weight:700;line-height:1.4}.src{font:600 12px 'IBM Plex Mono'}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tl{border-radius:18px;height:104px;padding:11px;display:flex;flex-direction:column;justify-content:space-between;font:800 14px/1.25 Nunito;color:#fff}
+.tl i{font-style:normal;font-size:22px}
+.pod{display:flex;align-items:flex-end;justify-content:center;gap:8px;margin-top:4px}
+.pc{display:flex;flex-direction:column;align-items:center;gap:5px;width:88px}
+.pc .b{width:100%;border-radius:14px 14px 0 0;display:grid;place-items:center;font:900 28px Nunito;color:#2a1d00}
+.pc .n{font:900 13px Nunito}.pc .s{font:600 12px 'IBM Plex Mono';color:var(--dim)}
+.conf{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.conf i{position:absolute;width:7px;height:12px;border-radius:2px;animation:fall 3.2s linear infinite}
+@keyframes fall{from{transform:translateY(-30px) rotate(0)}to{transform:translateY(720px) rotate(540deg)}}
+.note{max-width:1100px;margin:32px auto 0;font-size:14px;line-height:1.65;background:#121827;border-radius:16px;padding:18px 22px;color:#cfd4e0;font-weight:600}
+.note b{color:#F5B83D}
+</style></head><body>
+<h1>Arena + Tungi Dosye</h1>
+<p class="sub">Tungi Dosye: to‘q ko‘k fon, amber, detektiv ish · Arena: Nunito shrifti, qalin 3D tugmalar, mavzular yo‘li, 🔥⚡❤ paneli, yashil/qizil pastki oyna, Kahoot plitalari</p>
+<div class="row">
+
+<div class="col"><div class="lab">1 · Bosh sahifa</div>
+<div class="phone"><div class="scr">
+ <div class="tg"><span>✕ Yopish</span><b>DOYSE</b><span>⋯</span></div>
+ <div class="body">
+  <div class="stats"><span class="st" style="color:#FF9600">🔥 12</span><span class="st" style="color:var(--am)">⚡ 340</span><span class="st" style="color:var(--blue)">🎖 Stajyor</span><span class="st" style="color:var(--bad)">❤ 5</span></div>
+  <div class="card case"><span class="stamp">MAXFIY</span><span class="tag">ISH №0427</span>
+   <div style="font:900 17px Nunito;margin:7px 0 2px">Kunning ishi: «Tungi do‘kon»</div>
+   <div style="color:var(--dim);font-size:12.5px;font-weight:700">3 dalil · 2 gumonlanuvchi · <span class="mono" style="color:var(--am)">04:12:33</span></div></div>
+  <div class="unit"><div><small>3-MAVZU</small><b>Jinoyat tushunchasi va tasnifi</b></div><div class="bk">📖</div></div>
+  <div class="path">
+   <div class="nd ok" style="margin-right:80px">✓</div>
+   <div class="nd ok" style="margin-right:30px">✓</div>
+   <div class="bubble" style="margin-left:40px">BOSHLASH</div>
+   <div class="nd cur" style="margin-left:40px">★</div>
+   <div class="nd lk" style="margin-left:70px">🔒</div>
+  </div>
+ </div>
+ <div class="tabs"><div class="on"><i>⌂</i>Yo‘l</div><div><i>⚖</i>Jonli</div><div><i>🗂</i>Dalillar</div><div><i>↻</i>Xatolar</div><div><i>▤</i>Natijam</div></div>
+</div></div></div>
+
+<div class="col"><div class="lab">2 · Mashq: javob to‘g‘ri</div>
+<div class="phone"><div class="scr">
+ <div class="tg"><span>✕</span><b>DOYSE</b><span>⋯</span></div>
+ <div class="body">
+  <div style="display:flex;gap:10px;align-items:center"><span style="font-size:20px;color:#56607a">✕</span><div class="bar"><b style="width:45%"></b></div><span class="st" style="color:var(--bad);font-size:15px">❤ 5</span></div>
+  <span class="tag" style="align-self:flex-start">6-MAVZU · JINOYAT SUBYEKTI</span>
+  <div class="q">15 yoshli A. do‘kondan telefon o‘g‘irladi. U jinoiy javobgarlikka tortiladimi?</div>
+  <div class="opt" style="border-color:var(--ok);box-shadow:0 4px 0 var(--okd);background:rgba(88,204,2,.12);color:#9be35a">Ha — o‘g‘irlik uchun 14 yoshdan javobgarlik</div>
+  <div class="opt">Yo‘q — javobgarlik 16 yoshdan</div>
+  <div class="opt">Faqat ma’muriy javobgarlik</div>
+ </div>
+ <div class="sheet ok"><div class="t" style="color:#7ee03a">✓ Zo‘r! To‘g‘ri <span class="mono" style="margin-left:auto;font-size:14px">+10 ⚡</span></div>
+  <p style="color:#c5e8ad">Umumiy yosh — 16, ammo o‘g‘irlik uchun javobgarlik 14 yoshdan.</p>
+  <div class="src" style="color:#9cc77d">📚 Manba: JK 17-m. 2-q.</div>
+  <div class="btn ok">Davom etish</div></div>
+</div></div></div>
+
+<div class="col"><div class="lab">3 · Seminar o‘yini<small>Rang/shakl joylashuvga bog‘liq, variantlar har talabada aralash, harf yo‘q</small></div>
+<div class="phone"><div class="scr">
+ <div class="tg"><span>✕</span><b>DOYSE</b><span>⋯</span></div>
+ <div class="body">
+  <div style="display:flex;justify-content:space-between;align-items:center"><span class="tag">BLITS · 4/10</span><span class="st" style="color:var(--vi);font-size:14px">🛡 LOGOS 62</span></div>
+  <div class="card" style="text-align:center"><div class="mono" style="font-size:36px;color:var(--am);font-weight:600">0:07</div>
+   <div class="q" style="font-size:16.5px;margin-top:2px">Qaysi holat zaruriy mudofaa hisoblanadi?</div></div>
+  <div class="tiles">
+   <div class="tl" style="background:var(--bad);box-shadow:0 5px 0 var(--badd)"><i>▲</i>Hujum tugagach urish</div>
+   <div class="tl" style="background:var(--blue);box-shadow:0 5px 0 #1489c0"><i>◆</i>Davom etayotgan hujumni qaytarish</div>
+   <div class="tl" style="background:var(--am);box-shadow:0 5px 0 var(--amd);color:#2a1d00"><i>●</i>Qasos olish</div>
+   <div class="tl" style="background:var(--ok);box-shadow:0 5px 0 var(--okd)"><i>■</i>Tahdid gumoni</div>
+  </div>
+  <div class="card" style="margin-top:auto;margin-bottom:12px;display:flex;justify-content:space-between;font-weight:800"><span>👥 Javob berdi</span><b class="mono">17 / 23</b></div>
+ </div>
+ <div class="tabs"><div><i>⌂</i>Yo‘l</div><div class="on"><i>⚖</i>Jonli</div><div><i>🗂</i>Dalillar</div><div><i>↻</i>Xatolar</div><div><i>▤</i>Natijam</div></div>
+</div></div></div>
+
+<div class="col"><div class="lab">4 · Seminar yakuni</div>
+<div class="phone"><div class="scr">
+ <div class="conf" id="conf"></div>
+ <div class="tg"><span>✕</span><b>DOYSE</b><span>⋯</span></div>
+ <div class="body" style="text-align:center">
+  <span class="tag" style="align-self:center">ISH №0427 · 105-GURUH</span>
+  <div style="font:900 26px Nunito">Ish yopildi! 🎉</div>
+  <div style="align-self:center;transform:rotate(-6deg);border:2px solid var(--ok);color:#7ee03a;font:900 12px Nunito;letter-spacing:3px;padding:2px 12px;border-radius:5px">SOYA FOSH ETILDI</div>
+  <div class="pod">
+   <div class="pc"><div style="font-size:24px">🛡</div><div class="n">LOGOS</div><div class="s">78</div><div class="b" style="height:84px;background:#C0C7D6;box-shadow:inset 0 -6px 0 rgba(0,0,0,.15)">2</div></div>
+   <div class="pc"><div style="font-size:30px">👑</div><div class="n" style="color:var(--am)">SIGMA</div><div class="s">91</div><div class="b" style="height:118px;background:var(--am);box-shadow:inset 0 -6px 0 rgba(0,0,0,.15)">1</div></div>
+   <div class="pc"><div style="font-size:24px">⚔</div><div class="n">BAYT</div><div class="s">64</div><div class="b" style="height:62px;background:#C98A5B;box-shadow:inset 0 -6px 0 rgba(0,0,0,.15)">3</div></div>
+  </div>
+  <div class="card" style="text-align:left;display:flex;gap:12px;align-items:center"><div style="font-size:26px">⭐</div><div><div style="color:var(--dim);font-size:12px;font-weight:800">MVP</div><div style="font-weight:900">Obloqulov Sherozi · 9/10</div></div></div>
+  <div style="margin-top:auto;padding-bottom:12px"><div class="btn am">Xatolarni ko‘rish</div></div>
+ </div>
+</div></div></div>
+</div>
+<div class="note"><b>Farqi:</b> oldingi urinishda Arena qismi deyarli tushib qolgan edi. Bu safar Arena’dan: yumaloq Nunito shrift, qalin 3D tugmalar (KATTA HARF), zigzag mavzular yo‘li va «BOSHLASH» pufagi, binafsha mavzu kartasi, 🔥⚡🎖❤ paneli, qalin yashil progress chizig‘i, javobdan keyin to‘liq yashil/qizil pastki oyna. Tungi Dosye’dan: to‘q ko‘k fon, amber, «Kunning ishi» + MAXFIY muhr, detektiv yakun. Pastki menyu — hozirgi 5 bo‘lim saqlanadi.</div>
+<script>
+const c=document.getElementById('conf'),cl=['#F5B83D','#58CC02','#1CB0F6','#FF4B4B','#7C5CFF'];
+for(let i=0;i<34;i++){const e=document.createElement('i');e.style.left=Math.random()*100+'%';e.style.background=cl[i%5];e.style.animationDelay=(-Math.random()*3.2)+'s';e.style.animationDuration=(2.6+Math.random()*1.6)+'s';c.appendChild(e)}
+</script>
+</body></html>

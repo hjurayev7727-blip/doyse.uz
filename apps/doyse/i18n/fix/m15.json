@@ -1,0 +1,198 @@
+{
+ "mission": "m15",
+ "items": [
+  {
+   "id": "m15b_5",
+   "verdict": "fixed",
+   "basis": "JK 87-m. 1-q. (2023 tahriri): «…иш болалар масалалари бўйича комиссияда кўришга топширилиши мумкин»; 87-m. 2-q.",
+   "why": "ru/en da eskirgan nom («комиссия по делам несовершеннолетних», «commission on juvenile affairs») — amaldagi nom «Bolalar masalalari bo‘yicha komissiya». Uz variantida ham nom to‘liq emas edi. To‘g‘ri variant eng uzun edi (71 vs 61) — variantlar tenglashtirildi. Kalit (c=3) o‘zgarmadi.",
+   "uz": {
+    "iz": "Ijtimoiy xavfi katta bo‘lmagan jinoyatni birinchi marta sodir etgan voyaga yetmagan — 87-m. 1-q.; 87-m. 2-q. esa uncha og‘ir jinoyat birinchi marta yoki ijtimoiy xavfi katta bo‘lmagan jinoyat takroran sodir etilganda qo‘llanadi. 278⁴-m. 66¹-m. ro‘yxatida yo‘q (JK 87-m. 1–2-q.).",
+    "o": [
+     "87-m. 2-q.: sud jazodan ozod qilish va majburlov masalasini ko‘rishi shart",
+     "66¹-m.: NurPay bilan yarashgani uchun jinoiy javobgarlikdan ozod qilish",
+     "88-m. «v»: maxsus o‘quv-tarbiya muassasasiga majburan joylashtirish",
+     "87-m. 1-q.: javobgarlikdan ozod etib, ish bolalar masalalari bo‘yicha komissiyaga"
+    ]
+   },
+   "ru": {
+    "iz": "Несовершеннолетний, впервые совершивший преступление, не представляющее большой общественной опасности, — ст. 87 ч. 1. Ст. 87 ч. 2 — при менее тяжком преступлении (впервые) или повторном совершении преступления, не представляющего большой общественной опасности. Ст. 278⁴ нет в перечне ст. 66¹ (ст. 87 ч. 1–2 УК).",
+    "o": [
+     "ст. 87 ч. 2: суд обязан обсудить освобождение от наказания и принудительную меру",
+     "ст. 66¹: освобождение от ответственности в связи с примирением с NurPay",
+     "ст. 88 п. «в»: принудительное помещение в специальное учебно-воспитательное учреждение",
+     "ст. 87 ч. 1: освобождение от ответственности, материалы — в комиссию по вопросам детей"
+    ]
+   },
+   "en": {
+    "iz": "A minor who commits a crime not posing a great public danger for the first time: Art. 87(1). Art. 87(2) applies to a less grave crime (first time) or a repeated crime not posing a great public danger. Art. 278⁴ is not on the Art. 66¹ list (CC Art. 87(1–2)).",
+    "o": [
+     "Art. 87(2): the court must consider release from punishment and a compulsory measure",
+     "Art. 66¹: release from liability due to reconciliation with NurPay",
+     "Art. 88(c): compulsory placement in a special educational institution",
+     "Art. 87(1): release from liability with referral to the Commission on Children's Affairs"
+    ]
+   }
+  },
+  {
+   "id": "m15c_0",
+   "verdict": "fixed",
+   "note": "2026-10-03: 84¹-m. (O‘RQ-1092) — 1 oy–2 yil",
+   "uz": {
+    "o": [
+     "muayyan huquqdan mahrum qilish (dasturchilik)",
+     "jarima (BHMning muayyan baravari miqdorida)",
+     "ozodlikni cheklash (sud belgilagan muddatga)",
+     "intizomiy qismga jo‘natish (harbiy qism)",
+     "majburiy jamoat ishlari (sud belgilagan soat)"
+    ]
+   },
+   "ru": {
+    "o": [
+     "лишение определённого права (программирование)",
+     "штраф (в кратном размере БРВ)",
+     "ограничение свободы (на срок, установленный судом)",
+     "направление в дисциплинарную часть (воинская часть)",
+     "обязательные общественные работы (часы, установленные судом)"
+    ]
+   },
+   "en": {
+    "o": [
+     "deprivation of a certain right (programming)",
+     "fine (a multiple of the BCA)",
+     "restriction of liberty (for a term set by the court)",
+     "assignment to a disciplinary unit (military unit)",
+     "compulsory community service (hours set by the court)"
+    ]
+   },
+   "basis": "JK 81-m. 1–2-q.; 82-m. 1-q.; 84¹-m. (2025 tahriri)",
+   "why": "Variantlar boshqa savollarning javobini ochib qo‘ygan: «BHMning 2–20 baravari» — m15a_5 xato bo‘lagining to‘g‘ri qiymati, «1 oydan 2 yilgacha» — m15c_1 javobi (1 oy). Qavs ichidagi raqamlar neytral tavsif bilan almashtirildi; variantlar soni, kalit [1,2,4] o‘zgarmadi."
+  },
+  {
+   "id": "m15c_1",
+   "verdict": "fixed",
+   "note": "2026-10-03: 84¹-m. yangi tahriri — eng kami 1 oy",
+   "uz": {
+    "c": 1,
+    "iz": "Voyaga yetmaganlarga ozodlikni cheklash bir oydan ikki yilgacha tayinlanadi (JK 84¹-m., 2025-yil 23-oktabrdagi O‘RQ-1092 tahriri). Avval olti oydan edi — eski darsliklarda shunday yozilgan."
+   },
+   "ru": {
+    "iz": "Несовершеннолетним ограничение свободы назначается на срок от одного месяца до двух лет (ст. 84¹ УК в ред. закона ЗРУ-1092 от 23 октября 2025 г.). Раньше — от шести месяцев, так указано в старых учебниках."
+   },
+   "en": {
+    "iz": "For minors, restriction of liberty is imposed for one month to two years (CC Art. 84¹ as amended by Law ZRU-1092 of 23 October 2025). It used to be six months — older textbooks still say so."
+   }
+  },
+  {
+   "id": "m15d_6",
+   "verdict": "fixed",
+   "note": "2026-10-03: 84¹-m. — 1 oy–2 yil",
+   "uz": {
+    "iz": "Ozodlikni cheklash o‘talgach — 2 yil (JK 78-m. «g»).",
+    "t": "F.T. (faraz) — faqat yashirin mayning uchun 1 yil ozodlikni cheklash o‘talgan"
+   },
+   "ru": {
+    "iz": "Ограничение свободы — 2 года после отбытия (ст. 78 п. «г» УК).",
+    "t": "F.T. (допустим) — отбыт 1 год ограничения свободы только за скрытый майнинг"
+   },
+   "en": {
+    "iz": "Restriction of liberty: 2 years after it is served (CC Art. 78(d)).",
+    "t": "F.T. (hypothetical) — 1 year of restriction of liberty served, only for covert mining"
+   },
+   "basis": "JK 77-m. 6-q. (2025-yil 23-oktabrdagi O‘RQ-1092 bilan qo‘shilgan): «Ўн саккиз ёшга тўлгунига қадар содир этган жинояти учун тайинланган жазони ўтаб бўлган шахс судланмаган ҳисобланади…»; 78-m. «g»; 278⁹-m. 2-q. sanksiyasi",
+   "why": "Asos 77-m. 6-q. bilan zid edi: B.S. 278⁴-m. 1-q. (o‘ta og‘ir emas) qilmishini 16 yoshda sodir etgan — jazoni o‘tagach u sudlanmagan hisoblanadi, demak «sudlanganlik tugallanish muddati» toifasi umuman yo‘q. Shaxs kattaga (F.T., 278⁹-m. 2-q. — sanksiyada ikki yilgacha ozodlikni cheklash bor) almashtirildi; tur, variantlar va kalit (c=1, 2 yil) saqlandi. | Manba qarori: Bugun qo‘shilgan modda raqami o‘rniga tabiiy fakt (yashirin mayning); shaxs tuzatishi (F.T.) saqlandi"
+  },
+  {
+   "id": "m15b_7",
+   "uz": {
+    "o": [
+     "ha: ayblov hukmi kuchga kirgan kundan bir yil davomida",
+     "ha: sudlanganlik 78-m. «v» bo‘yicha bir yildan so‘ng tugaydi",
+     "yo‘q: sudlanganlik faqat ozodlikdan mahrum qilishda vujudga keladi",
+     "yo‘q: unga jazo tayinlanmagani uchun u sudlanmagan hisoblanadi"
+    ],
+    "iz": "Sud tomonidan jazodan ozod qilingan shaxs sudlanmagan deb hisoblanadi (JK 77-m. 2-q.). Sudlanganlik har qanday jazo tayinlangan ayblov hukmidan kelib chiqadi, faqat ozodlikdan mahrum qilishdan emas."
+   },
+   "ru": {
+    "o": [
+     "да: судима в течение одного года со дня вступления обвинительного приговора в силу",
+     "да: судимость погашается через один год по ст. 78 п. «в»",
+     "нет: судимость возникает только при осуждении к лишению свободы",
+     "нет: наказание ей не назначено, поэтому она считается несудимой"
+    ],
+    "iz": "Лицо, освобождённое судом от наказания, считается несудимым (ст. 77 ч. 2 УК). Судимость порождает обвинительный приговор с назначением любого наказания, а не только лишения свободы."
+   },
+   "en": {
+    "o": [
+     "yes: she has a record for one year from the day the guilty verdict takes effect",
+     "yes: the record expires after one year under Art. 78(c)",
+     "no: a criminal record arises only from a sentence of imprisonment",
+     "no: no punishment was imposed on her, so she is deemed to have no record"
+    ],
+    "iz": "A person released from punishment by a court is deemed to have no criminal record (CC Art. 77(2)). A criminal record arises from a guilty verdict imposing any punishment, not only imprisonment."
+   },
+   "verdict": "fixed",
+   "basis": "JK 77-m. 2-q.: «Суд томонидан жазодан озод қилинган шахс судланмаган деб ҳисобланади»; 77-m. 1–2-q. (har qanday jazo tayinlangan ayblov hukmi)",
+   "why": "Variant shaklidan javob bilinardi: uchta «ha» va yagona «yo‘q», u ham savoldagi «jazodan ozod qildi» iborasini takrorlagan. Ikki «ha» / ikki «yo‘q» qilindi, to‘g‘ri variant boshqacha ifodalandi, yangi C distraktori 77-m. 2-q. bilan rad etiladi. en dagi «he» (D.R. — ayol) xatosi tuzatildi, ru da «судима». Kalit (c=3) o‘zgarmadi."
+  },
+  {
+   "id": "m15d_7",
+   "uz": {
+    "iz": "6 yil — 5 yildan ortiq, 10 yilgacha: 7 yil (JK 78-m. «e»). Jinoyat o‘ta og‘ir — 77-m. 6-q. (2025-yil tahriri) imtiyozi qo‘llanmaydi."
+   },
+   "ru": {
+    "iz": "6 лет — свыше 5 до 10 лет: 7 лет (ст. 78 п. «е» УК). Преступление особо тяжкое — льгота ст. 77 ч. 6 УК (ред. 2025 г.) не применяется."
+   },
+   "en": {
+    "iz": "6 years is more than 5 and up to 10 years: 7 years (CC Art. 78(f)). The crime is especially grave, so the Art. 77(6) privilege (2025 version) does not apply."
+   },
+   "verdict": "fixed",
+   "basis": "JK 78-m. «e»; 77-m. 6-q. (2025-yil tahriri) — o‘ta og‘ir jinoyatlar istisnosi",
+   "why": "Kalit to‘g‘ri, ammo qisqa iz 77-m. 6-q. (voyaga yetmaganlar sudlanmagan hisoblanadi) ni eslatmagan — m15d_6 bilan birga talaba bahslashishi mumkin. Iz ga istisno (o‘ta og‘ir jinoyat) va tahrir belgisi qo‘shildi."
+  },
+  {
+   "id": "m15z_3",
+   "uz": {
+    "t": "Faraz: B.S. ilgari ham ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etgan; endi sud 278⁴-m. 1-q. dagi qilmishi uchun uni jazodan ozod qilib, majburlov choralari qo‘llamoqda. Loglar o‘chirilishidan NurPay ga yetgan zarar BHMning o‘n baravaridan ancha ko‘p. Qaysi xulosa to‘g‘ri?"
+   },
+   "ru": {
+    "t": "Допустим: B.S. ранее уже совершал преступление, не представляющее большой общественной опасности; теперь суд за деяние по ст. 278⁴ ч. 1 освобождает его от наказания и применяет принудительные меры. Ущерб, причинённый NurPay удалением логов, значительно превышает десятикратный размер БРВ. Какой вывод верен?"
+   },
+   "en": {
+    "t": "Suppose: B.S. had previously committed a crime not posing a great public danger; now, for the act under Art. 278⁴(1), the court releases him from punishment and applies compulsory measures. The damage to NurPay from the deletion of the logs far exceeds ten times the BCA. Which conclusion is correct?"
+   },
+   "verdict": "fixed",
+   "basis": "JK 87-m. 1-q. (birinchi marta kichik jinoyat — javobgarlikdan ozod qilish, komissiya), 87-m. 2-q. (sud jazodan ozod qilib majburlov qo‘llashi — uncha og‘ir birinchi marta yoki kichik jinoyat takroran); 88-m. 1-q. «b»",
+   "why": "Faraz ichki zid edi: «birinchi marta, faqat 278⁴-m. 1-q.» bo‘lsa 87-m. 1-q. (javobgarlikdan ozod qilib, komissiyaga) qo‘llanadi — m15b_5 ham shuni o‘rgatadi; sud «jazodan ozod qilib majburlov qo‘llashi» esa 87-m. 2-q. holati. Faraz 87-m. 2-q. ga moslashtirildi (kichik jinoyat takroran). Savolning o‘zagi (88-m. «b», zarar > 10 BHM) va kalit o‘zgarmadi. | Manba qarori: «87-m. 2-q. asosida» huquqiy asos olib tashlandi; fakt tuzatishi (ilgari ham jinoyat) saqlandi"
+  },
+  {
+   "id": "m15b_6",
+   "uz": {
+    "t": "Faraz: B.S. ga 169-m. 4-q. (o‘ta og‘ir) uchun 6 yil ozodlikdan mahrum qilish tayinlandi. U tartibni bajarmoqda, o‘qishga halol munosabatda. Muddatidan ilgari shartli ozod qilish uchun kamida qancha o‘tashi kerak?"
+   },
+   "ru": {
+    "t": "Допустим: B.S. назначено 6 лет лишения свободы по ст. 169 ч. 4 (особо тяжкое). Он соблюдает режим, добросовестно относится к учёбе. Какую часть срока как минимум он должен отбыть для условно-досрочного освобождения?"
+   },
+   "en": {
+    "t": "Suppose: B.S. is sentenced to 6 years' imprisonment under Art. 169(4) (especially grave). He complies with the regime and is diligent in his studies. What is the minimum he must serve to be eligible for parole?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: Stemdagi «89-m. bo‘yicha» — savolning o‘zagi (voyaga yetmaganlar qoidasi 89-m. va kattalar 73-m. farqi) ni ochib beruvchi huquqiy asos; manba «89:3» uni baribir savol tagida ko‘rsatadi. Olib tashlash; javob 1 o‘zgarmaydi."
+  },
+  {
+   "id": "m15z_2",
+   "uz": {
+    "t": "Faraz: B.S. ga 169-m. 4-q. (o‘ta og‘ir) uchun 5 yil ozodlikdan mahrum qilish tayinlandi. U tartibni bajarmoqda va o‘qishga halol munosabatda. Jazoning o‘talmagan qismini yengilroq jazo bilan almashtirish uchun kamida necha oy o‘tashi kerak? (faqat son)"
+   },
+   "ru": {
+    "t": "Допустим: B.S. назначено 5 лет лишения свободы по ст. 169 ч. 4 (особо тяжкое). Он соблюдает режим и добросовестно относится к учёбе. Сколько месяцев как минимум он должен отбыть для замены неотбытой части наказания более мягким наказанием? (только число)"
+   },
+   "en": {
+    "t": "Suppose: B.S. is sentenced to 5 years' imprisonment under Art. 169(4) (especially grave). He complies with the regime and is diligent in his studies. What is the minimum number of months he must serve before the unserved part can be commuted to a milder punishment? (number only)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: Stemdagi «90-m. bo‘yicha» — voyaga yetmaganlar uchun maxsus norma (kattalar 74-m. bilan farq — savol o‘zagi) ni ochadi; manba «90:3» tagida ko‘rsatiladi. Olib tashlash; javob 20 o‘zgarmaydi."
+  }
+ ],
+ "ev": []
+}

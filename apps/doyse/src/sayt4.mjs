@@ -1,0 +1,214 @@
+// doyse.uz — admin bo'limi (#/admin) va AI bilan o'yin yaratish (QARORLAR-SAYT-v2 128–137).
+// kv: ugrep_<id> — shikoyatlar; aib_<YYYY-MM> — AI xarajati {usd, n}; aibn_<YYYY-MM> — byudjet tugagani haqida xabar yuborildi;
+//     aiq_<tg>_<kun> — foydalanuvchining kunlik AI so'rovlari.
+import Anthropic from '@anthropic-ai/sdk';
+import { who, oyinGet, oyinList } from './sayt.mjs';
+import { getUser } from './tg.mjs';
+import { issueToken, siteAdmin } from './auth.mjs';
+import { enqueue } from './outbox.mjs';
+import { JK } from './jk_data.mjs';
+import { UTYPES, ugValid, ugTeacher, ugPremium, ustOpen } from './sayt3.mjs';
+import { LIM } from './sinf.mjs';
+import { now, rateOk, sha } from './util.mjs';
+import { hubResolve } from './people.mjs';
+
+const DAY = 864e5;
+const parse = s => { try { return JSON.parse(s); } catch { return null; } };
+const kvRange = async (S, pre) => (await S.db.prepare('SELECT k, v FROM kv WHERE k >= ? AND k < ?').bind(pre, pre + '￿').all()).results;
+const str = (v, n) => String(v ?? '').replace(/[\u0000-\u001f]/g, ' ').trim().slice(0, n);
+export const month = () => new Date().toISOString().slice(0, 7);
+const week = () => Math.floor((now() + 3 * DAY) / (7 * DAY));
+const msg = (chat, text) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true } });
+const esc = s => String(s).replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+// Bazada saqlanadigan cheklov (barcha Worker nusxalari uchun umumiy): key bo'yicha win soniyada limit marta. Kunlik cron rl_ ni tozalaydi.
+export async function rl(S, key, limit, win) {   // atomik: parallel so'rovlar ham bitta hisoblagichni oshiradi
+  const k = 'rl_' + key + '_' + Math.floor(now() / (win * 1000));
+  const r = await S.db.prepare("INSERT INTO kv (k, v) VALUES (?, '1') ON CONFLICT(k) DO UPDATE SET v = CAST(kv.v AS INTEGER) + 1 RETURNING v").bind(k).first();
+  S.cache?.delete?.(k); return Number(r?.v || 0) <= limit;
+}
+export const LEX_JK = 'https://lex.uz/docs/111457';   // O'zbekiston Respublikasi Jinoyat kodeksi (lex.uz)
+
+/* ---------- AI: Claude Sonnet 5.5 (133), oylik byudjet (134, 137), Lex.uz tekshiruvi (135, 136) ---------- */
+const MODEL = 'claude-sonnet-5-5', PRICE_IN = 2 / 1e6, PRICE_OUT = 10 / 1e6;   // $ / token (Sonnet 5.5: $2 / $10 per MTok)
+const KIND = { quiz: 'q', bosh: 'q', gildirak: 'q', millioner: 'q', katak: 'q', quti: 'q', bahs: 'q', norma: 'nrm', omad: 'ord', tasnif: 'cat', guruh: 'cat', tf: 'tf', tartib: 'ord', anagram: 'word', kross: 'word', soz: 'word', xotira: 'pair', juft: 'pair' };
+const S_ = (props, req) => ({ type: 'object', additionalProperties: false, properties: props, required: req || Object.keys(props) });
+const STR = { type: 'string' }, INT = { type: 'integer' };
+const ITEM = {   // m — JK modda raqami ('' — modda yo'q)
+  q: S_({ q: STR, o: { type: 'array', items: STR }, c: INT, e: STR, m: STR }),
+  cat: S_({ t: STR, c: INT, m: STR }),
+  tf: S_({ t: STR, c: INT, e: STR, m: STR }),
+  ord: S_({ t: STR }),
+  nrm: S_({ q: STR, o: { type: 'array', items: STR }, e: STR, m: STR }),
+  word: S_({ w: STR, h: STR, m: STR }),
+  pair: S_({ a: STR, b: STR, m: STR })
+};
+const schemaOf = k => S_({ title: STR, cats: { type: 'array', items: STR }, items: { type: 'array', items: ITEM[k] } });
+const RULES = {
+  quiz: 'Viktorina: har savolda 4 ta javob (o), c — to‘g‘ri javob indeksi (0–3), e — qisqa izoh.',
+  bosh: 'Bo‘sh joyni to‘ldir: q — gap, to‘ldiriladigan so‘z o‘rnida ___ (uchta pastki chiziq); o[0] — to‘g‘ri so‘z, qolgan 3 tasi chalg‘ituvchi; c=0.',
+  gildirak: 'G‘ildirak: viktorina formatida (4 javob, c, e).',
+  norma: 'Normani to‘ldir: q — modda matni (aynan, qisqartirmasdan), bo‘sh joy bo‘ladigan 2–4 kalit so‘z [kvadrat qavs] ichida (muddat, summa, ayb shakli, sub’ekt); o — 2–3 chalg‘ituvchi so‘z; m — modda raqami.',
+  katak: '12 katak: viktorina formatida 10 ta savol (4 javob, c, e), og‘zaki ham javob berish mumkin bo‘lgan qisqa savollar.',
+  quti: 'Sirli quti: 12 ta mini-kazus — q: 2–3 gapli holat va savol, 4 javob, c, e (modda bilan).',
+  omad: 'Omad g‘ildiragi: items — mavzu yoki bob nomlari (t), 6–12 ta, qisqa.',
+  bahs: 'So‘rovnoma → bahs: q — munozarali huquqiy holat (bir xil javobi aniq bo‘lmagan), o — 2–4 pozitsiya, c — qonun/sud amaliyotiga mos pozitsiya, e — izoh (modda, plenum qarori).',
+  millioner: 'Huquq millioneri: viktorina formatida (4 javob, c, e), 15 ta savol OSONDAN QIYINGA qat’iy tartibda; oxirgi 5 tasi chuqur bilim talab qilsin.',
+  tasnif: 'Tasnif: cats — 2–4 toifa; har karta t va toifa indeksi c.', guruh: 'Guruhlash: cats — 2–4 guruh; har karta t va guruh indeksi c.',
+  tf: 'To‘g‘ri/Noto‘g‘ri: t — tasdiq, c=1 to‘g‘ri, c=0 noto‘g‘ri (taxminan yarmi noto‘g‘ri), e — izoh.',
+  tartib: 'Ketma-ketlik: items — jarayon bosqichlari TO‘G‘RI tartibda (3–10 ta), t — bosqich.',
+  anagram: 'Anagramma: w — bitta so‘z (bo‘shliqsiz, 3–12 harf), h — savol/ta’rif.',
+  kross: 'Krossvord: w — bitta so‘z (bo‘shliqsiz, 3–12 harf), h — savol/ta’rif; so‘zlarda umumiy harflar bo‘lsin.',
+  soz: 'So‘z izlash: w — bitta so‘z (bo‘shliqsiz, 3–10 harf), h — qisqa izoh.',
+  xotira: 'Xotira: a — atama, b — uning ta’rifi (qisqa).', juft: 'Juftlash: a — atama yoki modda, b — mos ta’rif.'
+};
+function material(src, b) {
+  if (src === 'text') return 'MATN (faqat shu matndan foydalaning):\n' + str(b.text, 12000);
+  if (src === 'bank') {
+    const k = String(b.topic || ''), L = oyinList().filter(x => x.fan + '-' + x.t === k); if (!L.length) return null;
+    const g = oyinGet(L.find(x => x.type === 'quiz')?.id || L[0].id); if (!g) return null;
+    const lines = (g.items || []).map(x => (x.q ? x.q + ' — ' + (x.o ? x.o[x.c] : '') : x.t) + (x.e ? '. ' + x.e : '') + (x.s ? ' [' + x.s + ']' : ''));
+    return 'MAVZU: ' + g.title + '\nDOYSE BANKIDAN MATERIAL (asosan shundan foydalaning):\n' + lines.join('\n');
+  }
+  return 'MAVZU: ' + str(b.topic, 200) + '\nO‘zbekiston Respublikasining amaldagi qonunchiligiga tayaning; ishonchingiz komil bo‘lmagan modda raqamini yozmang (m = "").';
+}
+const jkText = m => { const a = JK[String(m).replace(/[^0-9⁰¹²³⁴⁵⁶⁷⁸⁹]/g, '')]; return a ? a[0] + ': ' + a[1] : null; };
+function client(env) { return new Anthropic({ apiKey: env.ANTHROPIC_API_KEY }); }
+export async function ask(env, system, user, schema) {
+  if (env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz') return mockAnswer(user, schema);   // faqat lokal sinov (launch.json)
+  const r = await client(env).beta.messages.create({
+    model: MODEL, max_tokens: 16000, betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default',   // xavfsizlik rad etsa — server boshqa modelda qayta ishlaydi
+    output_config: { effort: 'medium', format: { type: 'json_schema', schema } },
+    system, messages: [{ role: 'user', content: user }]
+  });
+  if (r.stop_reason === 'refusal') throw new Error('refusal');
+  const t = r.content.find(x => x.type === 'text')?.text || '';
+  return { data: parse(t), usage: r.usage };
+}
+function mockAnswer(user, schema) {   // lokal: haqiqiy chaqiruvsiz, sxemaga mos namuna
+  if (schema.properties.parts) return { data: { parts: ['masala', 'qoida', 'qollash', 'xulosa'].map((k, i) => ({ k, ball: 15 + i * 2, izoh: 'Namuna izoh: asosiy fikr bor, modda raqami aniqlashtirilsin.' })), umumiy: 'Lokal sinov bahosi (AI chaqirilmadi).' }, usage: { input_tokens: 2500, output_tokens: 500 } };
+  const verify = !!schema.properties.checks;
+  const data = verify ? { checks: [{ i: 0, ok: 1, why: 'JK 1-moddasiga mos.' }, { i: 1, ok: 0, why: 'Modda matnida bunday norma yo‘q.' }] }
+    : { title: 'AI namuna', cats: ['To‘g‘ri', 'Noto‘g‘ri'], items: [0, 1, 2, 3].map(i => ({ q: 'AI savol ' + (i + 1) + (user.includes('___') ? '' : ' ___'), o: ['To‘g‘ri', 'B', 'C', 'D'], c: 0, e: 'Izoh', m: i < 2 ? String(i + 1) : '', t: 'AI karta ' + i, w: ['jinoyat', 'jazo', 'sud', 'aybdor'][i], h: 'Ta’rif ' + i, a: 'Atama ' + i, b: 'Ta’rif ' + i })) };
+  return { data, usage: { input_tokens: 3000, output_tokens: verify ? 600 : 2500 } };
+}
+export const cost = u => (u?.input_tokens || 0) * PRICE_IN + (u?.output_tokens || 0) * PRICE_OUT;
+function toEditor(type, d) {   // AI javobi → muharrir (ugValid) formati
+  const k = KIND[type], it = (d.items || []).slice(0, 20);
+  if (k === 'q') return { items: it.map(x => ({ q: x.q, o: (x.o || []).slice(0, 4), c: Math.max(0, Math.min(3, x.c | 0)), e: x.e || '', m: x.m || '' })) };
+  if (k === 'cat') return { cats: (d.cats || []).slice(0, 4), items: it.map(x => ({ t: x.t, c: x.c | 0, m: x.m || '' })) };
+  if (k === 'tf') return { items: it.map(x => ({ t: x.t, c: x.c ? 1 : 0, e: x.e || '', m: x.m || '' })) };
+  if (k === 'ord') return { items: it.map(x => ({ t: x.t })) };
+  if (k === 'nrm') return { items: it.map(x => ({ q: x.q, o: (x.o || []).slice(0, 4), c: 0, e: x.e || '', m: x.m || '' })) };
+  if (k === 'word') return { items: it.map(x => ({ w: String(x.w || '').replace(/\s+/g, ''), h: x.h || '', m: x.m || '' })) };
+  return { pairs: it.map(x => [x.a, x.b]), pm: it.map(x => x.m || '') };
+}
+
+export const PUBLIC_SAYT4 = {
+  // 129: admin — faqat admin Telegram akkaunti (tg_user r='t') bilan kirgan sayt sessiyasi
+  // xavfsizlik: sayt sessiyasi yetarli emas — har kirishda botga 6 xonali kod (5 daqiqa, 5 urinish), token 12 soat (TOKEN_TTL)
+  // 09.11 kech (259–261): kod so'ralmaydi — admin faqat SAYT_ADMINS dagi Telegram ID; sayt sessiyasi botdagi raqam tasdig'i bilan olinadi
+  // Yagona tizim saytda: Profil ID + «Mening loyihalarim» (Mini App dagi hub.me ning token bilan varianti). Hub yo'q / xato — hub: null
+  async 'web.hub'(S, b) {
+    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+    const u = await getUser(S, s.tg); if (u?.st !== 'ok' || S.dev) return { ok: 1, hub: null };
+    const r = await hubResolve(S.env, u.tg, u.name, '');
+    return { ok: 1, hub: r ? { profile_no: r.profile_no ?? null, apps: Array.isArray(r.projects) ? r.projects : [] } : null };
+  },
+  async 'web.admtok'(S, b) {
+    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+    const u = await getUser(S, s.tg); if (!siteAdmin(S, s.tg, u)) return { err: 'noadmin' };
+    return issueToken(S);
+  },
+  // lokal sinov rol almashtirgichi: tokenlar bundle'da emas, faqat DEV_ROLES=1 bo'lgan lokal Worker beradi (prodda yo'q)
+  async 'dev.roles'(S) {
+    if (S.env?.DEV_ROLES !== '1' || !/^http:\/\/(localhost|127\.0\.0\.1)(:|$)/.test(S.env?.APP_URL || '')) return { err: 'off' };   // faqat lokal manzilda: staging'da DEV_ROLES qolib ketsa ham token bermaydi
+    const pick = async tg => (await S.db.prepare("SELECT k FROM kv WHERE k >= 'ws_' AND k < 'ws_\uffff' AND json_extract(v,'$.tg') = ? AND json_extract(v,'$.exp') > ? LIMIT 1").bind(tg, now()).first())?.k?.slice(3) || '';
+    return { ok: 1, roles: [['Mehmon', ''], ['Talaba', await pick(1)], ['Creator', await pick(5)], ['Admin', await pick(3)]].filter(r => r[0] === 'Mehmon' || r[1]) };
+  },
+  async 'ug.report'(S, b) {
+    const id = String(b.id || '').replace(/^u-/, '').replace(/[^a-z0-9]/g, '').slice(0, 12), g = await S.get('ug_' + id); if (!g) return { err: 'id' };
+    if (!rateOk('ugrep:' + id, 20) || !(await rl(S, 'rep:' + id, 30, 3600))) return { err: 'slow' };
+    const k = 'ugrep_' + id, R = (await S.get(k)) || { n: 0, L: [] }; R.n++; R.L.unshift({ why: str(b.why, 300), t: now() }); R.L = R.L.slice(0, 20); await S.set(k, R);
+    return { ok: 1 };
+  },
+  // 111/133–136: AI bilan o'yin. Creator yoki Premium; oylik byudjet; JK moddalari lex.uz matni bilan tekshiriladi
+  async 'web.ug.ai'(S, b) {
+    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+    const env = S.env || {};
+    if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz'))) return { err: 'off' };
+    const ust = (await ugTeacher(S, s.tg)) ? null : await ustOpen(S, s.tg);
+    if (!ust && !(await ugTeacher(S, s.tg)) && !(await ugPremium(S, s.tg))) return { err: 'prem' };
+    const uk = 'aiu_' + month() + '_' + s.tg;   // ochiq ustoz: oyiga LIM.ai ta (VIP — cheksiz); universitet ustozi va Premium — avvalgidek
+    if (ust && !ust.vip && ((await S.get(uk)) || 0) >= LIM.ai) return { err: 'month', lim: LIM.ai };
+    const type = String(b.type || ''); if (!UTYPES.includes(type)) return { err: 'type' };
+    const src = ['text', 'bank', 'free'].includes(b.src) ? b.src : 'free', mat = material(src, b); if (!mat || mat.length < 20) return { err: 'src' };
+    const mk = 'aib_' + month(), B = (await S.get(mk)) || { usd: 0, n: 0 }, lim = Number(env.AI_BUDGET_USD) || 10;
+    if (B.usd >= lim) {
+      if (!(await S.get('aibn_' + month()))) { await S.set('aibn_' + month(), 1); for (const r of (await S.db.prepare("SELECT tg FROM tg_user WHERE r = 't' AND st = 'ok' AND blocked = 0").all()).results) enqueue(S, [msg(r.tg, '⚠️ DOYSE: AI bilan o‘yin yaratish uchun oylik byudjet ($' + lim + ') tugadi. Tugma keyingi oygacha o‘chiq.')]); }
+      return { err: 'budget' };
+    }
+    if (!(await rl(S, 'aib:' + s.tg, 1, 20)) || !(await rl(S, 'aid:' + s.tg, 10, 86400))) return { err: 'limit' };   // atomik: 20 s da 1 ta, kuniga 10 ta
+    const n = Math.max(3, Math.min(Number(b.n) || 8, 15)), k = KIND[type];
+    const sys = 'Siz O‘zbekistonda huquq fanidan dars beradigan tajribali o‘qituvchisiz. Talabalar uchun o‘quv o‘yini materialini o‘zbek tilida (lotin yozuvi, o‘ g‘ ‘ belgilari bilan) tuzasiz. Faqat qonunchilikka to‘g‘ri keladigan, aniq va bir ma’noli fakt yozing. Har elementda m maydoniga, agar fakt O‘zbekiston Respublikasi Jinoyat kodeksining aniq moddasiga tayansa, shu modda raqamini yozing (masalan "56"), aks holda "" qoldiring.';
+    const user = mat + '\n\nVAZIFA: ' + RULES[type] + ' Jami ' + n + ' ta element' + (k === 'cat' ? ' va cats' : '') + '. title — o‘yin nomi (qisqa).';
+    let gen; try { gen = await ask(env, sys, user, schemaOf(k)); } catch (e) { return { err: String(e.message) === 'refusal' ? 'refusal' : 'ai' }; }
+    if (!gen.data) return { err: 'ai' };
+    if (ust && !ust.vip) await S.set(uk, ((await S.get(uk)) || 0) + 1);
+    let usd = cost(gen.usage);
+    // Lex.uz tekshiruvi (136): JK moddasi ko'rsatilgan elementlar rasmiy matn (lex.uz dan olingan jk_data) bilan qayta tekshiriladi
+    const ed = toEditor(type, gen.data), refs = (ed.items || []).map((x, i) => ({ i, m: x.m || (ed.pm || [])[i] || '' })).filter(r => r.m);
+    const pm = ed.pm || []; if (ed.pairs) ed.pairs.forEach((p, i) => { if (pm[i]) refs.push({ i, m: pm[i] }); });
+    const checks = {};
+    const withText = refs.map(r => ({ ...r, txt: jkText(r.m) })).filter(r => r.txt);
+    for (const r of refs) if (!jkText(r.m)) checks[r.i] = { ok: null, m: r.m, why: 'Bu modda bazada topilmadi — lex.uz da tekshiring.' };
+    if (withText.length) {
+      const it = ed.items || ed.pairs.map((p, i) => ({ a: p[0], b: p[1] }));
+      const vu = 'Har element uchun: ko‘rsatilgan JK moddasining rasmiy matniga zid emasmi? ok=1 mos, ok=0 zid yoki noaniq; why — bir gap.\n\n' +
+        withText.map(r => '#' + r.i + ' ELEMENT: ' + JSON.stringify(it[r.i]) + '\nJK ' + r.m + '-modda (lex.uz): ' + r.txt).join('\n\n');
+      try {
+        const v = await ask(env, 'Siz huquqiy matn tekshiruvchisiz. Faqat berilgan modda matniga tayaning.', vu, S_({ checks: { type: 'array', items: S_({ i: INT, ok: INT, why: STR }) } }));
+        usd += cost(v.usage);
+        for (const c of v.data?.checks || []) { const r = withText.find(x => x.i === c.i); if (r) checks[c.i] = { ok: c.ok ? 1 : 0, m: r.m, why: str(c.why, 200) }; }
+      } catch { for (const r of withText) checks[r.i] = { ok: null, m: r.m, why: 'Avtomatik tekshiruv bajarilmadi.' }; }
+    }
+    B.usd = Math.round((B.usd + usd) * 1e4) / 1e4; B.n++; await S.set(mk, B);
+    return { ok: 1, title: str(gen.data.title, 80), ...ed, checks, lex: LEX_JK, usd: Math.round(usd * 1e4) / 1e4 };
+  }
+};
+
+/* ---------- admin amallari (ADMIN — authOf tokeni; ustoz tokeni scope.mjs da rad etiladi) ---------- */
+export async function ugNotify(S, g, ok, why) {
+  const t = ok ? '✅ «' + esc(g.title) + '» o‘yiningiz DOYSE Hamjamiyat katalogiga chiqdi.\n\nUlashing: https://t.me/' + (S.env?.BOT_USERNAME || 'doyse_uz_bot') + '?startapp=u_' + g.id
+    : '✏️ «' + esc(g.title) + '» o‘yiningiz katalogga qabul qilinmadi.\nSabab: ' + esc(why || '—') + '\n\nTuzatib, studiyadan qayta yuboring: https://doyse.uz/#/creator';
+  enqueue(S, [msg(g.tg, t)]);
+}
+export { siteAdmin };   // sayt3.mjs shu yerdan oladi
+export const ADMIN_SAYT4 = {
+  async 'sayt.stats'(S) {
+    const G = (await kvRange(S, 'ug_')).map(r => parse(r.v)).filter(Boolean), d0 = now() - DAY, F = (await S.get('feed')) || [];
+    const by = {}; for (const g of G) by[g.type] = (by[g.type] || 0) + 1;
+    let cp = 0; for (const r of await kvRange(S, 'op_')) cp += parse(r.v)?.p || 0;
+    const W = (await S.get('cw_' + week())) || {};
+    return { ok: 1, games: G.length, pub: G.filter(g => g.st === 'ok').length, wait: G.filter(g => g.st === 'wait').length, newDay: G.filter(g => g.c > d0).length,
+      ugPlays: G.reduce((a, g) => a + (g.p || 0), 0), catPlays: cp, feedDay: F.filter(x => x.t > d0).length, byType: by,
+      creators: Object.values(W).sort((a, b) => b.p - a.p).slice(0, 10), ai: (await S.get('aib_' + month())) || { usd: 0, n: 0 }, aiLim: Number(S.env?.AI_BUDGET_USD) || 10, aiOn: S.env?.AI_ON === '1' ? 1 : 0,
+      reports: (await kvRange(S, 'ugrep_')).length };
+  },
+  async 'ug.cat'(S) {   // katalog boshqaruvi: tasdiqlangan o'yinlar + shikoyatlar
+    const L = ((await S.get('ugpub')) || []).slice(0, 300); await S.load(L.map(id => 'ug_' + id));
+    const rep = {}; for (const r of await kvRange(S, 'ugrep_')) rep[r.k.slice(6)] = parse(r.v);
+    const out = []; for (const id of L) { const g = await S.get('ug_' + id); if (g) out.push({ id, title: g.title, type: g.type, by: g.by, p: g.p || 0, feat: g.feat ? 1 : 0, rep: rep[id] || null }); }
+    const extra = Object.keys(rep).filter(id => !L.includes(id));   // katalogda bo'lmagan, lekin shikoyat qilingan
+    for (const id of extra) { const g = await S.get('ug_' + id); if (g) out.push({ id, title: g.title, type: g.type, by: g.by, p: g.p || 0, feat: 0, rep: rep[id], off: 1 }); }
+    return { ok: 1, list: out };
+  },
+  async 'ug.feat'(S, b) { const g = await S.get('ug_' + String(b.id || '')); if (!g) return { err: 'id' }; g.feat = b.on ? 1 : 0; await S.set('ug_' + g.id, g); return { ok: 1 }; },
+  async 'ug.hide'(S, b) {   // katalogdan yashirish (muallifga sabab bilan xabar)
+    const g = await S.get('ug_' + String(b.id || '')); if (!g) return { err: 'id' };
+    g.st = 'no'; g.why = str(b.why, 200) || 'Shikoyat asosida katalogdan olindi'; g.feat = 0; await S.set('ug_' + g.id, g);
+    await S.set('ugpub', ((await S.get('ugpub')) || []).filter(x => x !== g.id)); ugNotify(S, g, false, g.why);
+    return { ok: 1 };
+  },
+  async 'ug.repclear'(S, b) { await S.del('ugrep_' + String(b.id || '')); return { ok: 1 }; },
+  async 'ug.full'(S, b) { const g = await S.get('ug_' + String(b.id || '')); if (!g) return { err: 'id' }; const { tg, ...x } = g; return { ok: 1, g: x }; }
+};

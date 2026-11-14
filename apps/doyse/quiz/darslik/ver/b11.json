@@ -1,0 +1,405 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Kalit darslikka mos, iqtibos aynan matndan olingan, eski bankda takror yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Darslikdagi epizodlar qoidasiga mos, variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "fix",
+   "why": "To‘g‘ri variant boshqalaridan uzunroq edi; variant uzunliklari tenglashtirildi.",
+   "fix": {
+    "q": "Zimmadagi majburiyatni uzoq vaqt bajarmaslikdan iborat jinoyat qaysi paytdan boshlab tamom hisoblanadi?",
+    "o": [
+     "Bajarmaslik tugagan paytdan",
+     "Majburiyat yuklangan paytdan",
+     "Hukm chiqarilgan paytdan",
+     "Jinoyat aniqlangan paytdan"
+    ],
+    "e": "Bunday jinoyat majburiyatni bajarmaslik tugagan paytdan tugallangan hisoblanadi: harakatsizlik butun davr davomida yagona qasd bilan davom etadi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Bunday jinoyat majburiyatni bajarmaslik tugagan paytdan boshlab tugallangan deb hisoblanadi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Bezorilik elementlari ro‘yxati darslikda aniq berilgan, talon-toroj ro‘yxatda yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Tarkibli jinoyat qoidasi to‘g‘ri qo‘llangan.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "«Qaysi moddada» turi, jk bo‘sh, kalit JK 248-moddaga mos.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Uch shakl darslikda aniq ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Javobgarlik bekor qilingani takroriylikni istisno qiladi; darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Vaqt oralig‘i haqidagi qoida darslikda aniq bayon qilingan.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "fix",
+   "why": "Inkor so‘zlari bu bank qoidasiga ko‘ra oddiy harf bilan yozilishi kerak.",
+   "fix": {
+    "q": "Takroriylik tan olinmaydigan holatlar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Birinchi jinoyat suiqasd bosqichida to‘xtagan bo‘lsa",
+     "Birinchi jinoyat uchun sudlanganlik tugallangan bo‘lsa",
+     "Birinchi jinoyat uchun javobgarlik muddati o‘tgan bo‘lsa",
+     "Shaxs 70-moddaga ko‘ra jazodan ozod qilingan bo‘lsa"
+    ],
+    "e": "JK 32-m. 1-q.: tamom bo‘lmagan jinoyat (tayyorgarlik, suiqasd) ham takroriylikni hosil qiladi; qolgan holatlarda takroriylik tan olinmaydi.",
+    "a": "32",
+    "jk": "32-m. 1-q.",
+    "par": "2",
+    "iq": "Tamom boʻlgan jinoyat ham, jazoga sazovor boʻlgan jinoyatga tayyorgarlik koʻrish yoki jinoyat sodir etishga suiqasd qilish ham",
+    "l": 3,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 10,
+   "v": "fix",
+   "why": "Savol JK 32-moddaga tayanadi, a=32 berilgan; jk qatori qo‘shildi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "A. turli vaqtlarda nomusga tegish va zo‘rlik bilan g‘ayritabiiy usulda jinsiy ehtiyojni qondirishni sodir etdi; hech biri uchun sudlanmagan. Bu qanday holat?",
+    "o": [
+     "Takroran jinoyat sodir etish",
+     "Retsidiv jinoyat sodir etish",
+     "Davomli jinoyat sodir etish",
+     "Murakkab jinoyat sodir etish"
+    ],
+    "e": "Bir turdagi jinoyatlarni turli vaqtlarda, sudlanmasdan sodir etish takroriylik sifatida baholanadi. Retsidiv uchun esa avvalgi sudlanganlik shart.",
+    "a": "32",
+    "jk": "32-m. 1-q.",
+    "par": "2",
+    "iq": "Agar shaxs bu jinoyatlarni sodir etgan boʻlsa va ular uchun sudlanmagan boʻlsa, bu takroriylik sifatida baholanadi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "«Qaysi moddada» turi, qo‘shni moddalar berilgan, jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "Darslikdagi bir turdagi jinoyatlar ta’rifiga mos.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "fix",
+   "why": "Javob real majmuaning vaqt belgisi edi — bu 18-savol fakti bilan takrorlanardi; inkor bosh harflari ham bekor. Boshqa belgi tanlandi.",
+   "fix": {
+    "q": "Jinoyatlar majmuining zarur belgilari qatorida qaysi biri yo‘q?",
+    "o": [
+     "Jinoyatlarning bir obyektga qaratilganligi",
+     "Kamida ikkita jinoyat sodir etilishi",
+     "Birortasi uchun ham sudlanmaganlik",
+     "Turli moddalar yoki qismlar bilan kvalifikatsiya"
+    ],
+    "e": "Majmuiga kamida ikki jinoyat, turli modda yoki qism va sudlanmaganlik kerak. Obyekt bir xil bo‘lishi shart emas: o‘g‘rilik va odam o‘ldirish ham majmui hosil qiladi.",
+    "a": "33",
+    "jk": "33-m. 1-q.",
+    "par": "3",
+    "iq": "Masalan, oʻgʻrilik (JK 169-moddasi) va odam oʻldirish (JK 97-moddasi)da jinoyatlar majmui mavjud.",
+    "l": 3,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 14,
+   "v": "fix",
+   "why": "Savolda «maxsus norma yo‘q» deyilgani va to‘g‘ri javobning yagona «Faqat»siz variant bo‘lgani javobni ochardi.",
+   "fix": {
+    "q": "A. qo‘shnisining uyiga qasddan o‘t qo‘ydi: uy yonib ketdi, qo‘shni og‘ir tan jarohati oldi. Qilmish qanday kvalifikatsiya qilinadi?",
+    "o": [
+     "Ikki modda bo‘yicha majmui sifatida",
+     "Faqat og‘irroq jazoli modda bo‘yicha",
+     "Faqat mulkni yo‘q qilish moddasi bo‘yicha",
+     "Faqat tan jarohati moddasi bo‘yicha"
+    ],
+    "e": "Ideal majmuada maxsus norma bo‘lmasa, bitta qilmish bir nechta modda bo‘yicha kvalifikatsiya qilinadi: mulkni yo‘q qilish (173-m.) va tan jarohati (104-m.).",
+    "a": "173;104",
+    "jk": "",
+    "par": "3",
+    "iq": "Agar qonunda bunday holat maxsus norma bilan qamrab olinmagan boʻlsa, qilmish bir nechta modda boʻyicha kvalifikatsiya qilinadi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 15,
+   "v": "fix",
+   "why": "«Faqat jarohat yetkazish moddasi» varianti ham to‘g‘ri edi (104-m.); savol matni javobni ochardi; jk manbada javobni ko‘rsatardi.",
+   "fix": {
+    "q": "A. B.ga qasddan og‘ir tan jarohati yetkazdi; B. shu jarohat oqibatida vafot etdi. A.ning qilmishi qanday kvalifikatsiya qilinadi?",
+    "o": [
+     "104-moddaning 3-qismi bo‘yicha",
+     "104 va 97-moddalar majmui bo‘yicha",
+     "104 va 102-moddalar majmui bo‘yicha",
+     "97-moddaning 1-qismi bo‘yicha"
+    ],
+    "e": "O‘limga olib kelgan og‘ir shikast maxsus normada nazarda tutilgan (104-m. 3-q. «d»). Shuning uchun qilmish faqat shu norma bilan kvalifikatsiya qilinadi, majmui bo‘lmaydi.",
+    "a": "104",
+    "jk": "",
+    "par": "3",
+    "iq": "Agar qonun chiqaruvchi bunday holatni maxsus normada koʻzda tutgan boʻlsa, qilmish faqat shu norma bilan kvalifikatsiya qilinadi.",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 16,
+   "v": "fix",
+   "why": "a maydonida faqat hal qiluvchi modda (229¹) bo‘lishi kerak. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "A. yer uchastkasini o‘zboshimchalik bilan egallab oldi. Qilmish umumiy o‘zboshimchalik normasiga ham, yer egallash normasiga ham mos keladi. Qaysi norma qo‘llanadi?",
+    "o": [
+     "Yerni egallab olish moddasi",
+     "O‘zboshimchalik moddasi",
+     "Ikkala modda birgalikda",
+     "Ikkala moddaning yengilrog‘i"
+    ],
+    "e": "Umumiy va maxsus norma raqobatida maxsus norma qo‘llanadi. Yer uchastkasini egallash (229¹-m.) o‘zboshimchalikka (229-m.) nisbatan maxsus normadir.",
+    "a": "229-1",
+    "jk": "",
+    "par": "3",
+    "iq": "Bu yerda 229¹-modda maxsus norma hisoblanadi va aynan shu norma qoʻllanadi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "Darslikdagi affekt va o‘ta shafqatsizlik misoliga mos, JK 98-modda.",
+   "fix": null
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "Real majmuaning asosiy belgisi darslikda aniq ko‘rsatilgan; 13-savol tuzatilgach takror yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "Normalar raqobati qoidasi darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "Darslikda aniq bayon qilingan fakt.",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "ok",
+   "why": "Darslikka va JK 34-moddaga mos; eski bankda bu burchak yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 22,
+   "v": "ok",
+   "why": "JK 34-m. 4-q. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 23,
+   "v": "ok",
+   "why": "Doktrinal raqam darslikda aniq berilgan.",
+   "fix": null
+  },
+  {
+   "i": 24,
+   "v": "ok",
+   "why": "Darslikdagi umumiy retsidiv misoliga mos.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "Penitentsiar retsidiv ta’rifiga mos vaziyat.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "fix",
+   "why": "jk «164-m. 3-q.» manba qatorida javobni ochardi; jk olib tashlandi.",
+   "fix": {
+    "q": "Bosqinchilik uchun javobgarlikni og‘irlashtiruvchi xavfli retsidiv belgisi moddaning nechanchi qismida nazarda tutilgan?",
+    "o": [
+     "3-qismida",
+     "2-qismida",
+     "4-qismida",
+     "1-qismida"
+    ],
+    "e": "Xavfli retsidiv Maxsus qism moddalarida baholanadigan belgi. Bosqinchilikda u 164-m. 3-q. «a» bandida; 4-qismda o‘ta xavfli retsidivist belgisi bor.",
+    "a": "164",
+    "jk": "",
+    "par": "4",
+    "iq": "Masalan, JK 97-moddasi 2-qismi «r» bandi, 104-moddasi 3-qismi «b» bandi, 164-moddasi 3-qismi «a» bandi va boshqalar.",
+    "l": 3,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 27,
+   "v": "drop",
+   "why": "Bahsli: odatda maxsus retsidiv umumiy retsidivdan xavfliroq deb hisoblanadi. Darslikdagi jumla (murakkab — umumiyga nisbatan) mantiqan noaniq, variantlar ziddiyatli.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "Darslikdagi maxsus retsidiv misoliga mos.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "fix",
+   "why": "Inkor so‘zi oddiy harf bilan yozilishi kerak.",
+   "fix": {
+    "q": "Doktrinada ajratiladigan retsidiv turlari qatorida qaysi biri yo‘q?",
+    "o": [
+     "Ideal retsidiv",
+     "Oddiy retsidiv",
+     "Umumiy retsidiv",
+     "Penitentsiar retsidiv"
+    ],
+    "e": "Doktrinada oddiy va murakkab, umumiy va maxsus, penitentsiar va o‘ta xavfli retsidiv ajratiladi. «Ideal» esa majmua turi, retsidiv turi emas.",
+    "a": "",
+    "jk": "",
+    "par": "4",
+    "iq": "oddiy va murakkab, umumiy va maxsus, penitentsiar va oʻta xavfli retsidiv jinoyatlar turlari ajratiladi.",
+    "l": 1,
+    "k": "emas"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Ta’rif darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Belgilar darslikdagi ro‘yxatga mos.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Uch murakkab jinoyat turi to‘g‘ri bayon qilingan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Uch shakl to‘g‘ri ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "JK 32-moddaga va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "JK 33-moddaga va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Farq to‘g‘ri ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Real va ideal majmua to‘g‘ri farqlangan.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Normalar raqobati qoidasi to‘g‘ri bayon qilingan.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "JK 34-m. 1-q. va darslikdagi belgilar to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "Qonuniy va doktrinal turlar to‘g‘ri ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Sudlanganlik mezoni bo‘yicha farq to‘g‘ri ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "fix",
+   "why": "O‘ta xavfli retsidivist asoslari noaniq bayon qilingan edi; JK 34-m. 3–4-q. bo‘yicha aniqlashtirildi.",
+   "fix": {
+    "f": "Xavfli retsidiv oddiy retsidivdan qanday farqlanadi? Qay holatda shaxs o‘ta xavfli retsidivist deb tan olinadi?",
+    "b": "Xavfli retsidivda shaxs ilgari hukm qilingan jinoyatiga o‘xshash (alohida hollarda boshqa moddadagi) jinoyatni qasddan sodir etadi. O‘ta xavfli: kamida 5 yil ozodlikdan mahrum qilish mumkin bo‘lgan qasddan yangi og‘ir/o‘ta og‘ir jinoyat; avval o‘ta og‘ir yoki ikki og‘ir jinoyat uchun har biriga ≥5 yil tayinlangan; faqat sud topadi.",
+    "jk": "34-m. 2-q.",
+    "par": "4",
+    "iq": "Ilgari hukm qilingan jinoyatiga oʻxshash jinoyat sodir etgan, JKda alohida koʻrsatilgan hollarda esa, maxsus qismning boshqa moddalari bilan ham hukm qilingan shaxsning"
+   }
+  }
+ ]
+}

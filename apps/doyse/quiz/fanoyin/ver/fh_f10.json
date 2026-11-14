@@ -1,0 +1,895 @@
+{
+ "ok": false,
+ "why": "games: 1) Tasnif, 6-karta: o‘g‘irlangan ko‘zani bozordan insofli sotib olish vaziyati mavjud «Saidov–Karimova» kazusini va duel 2-savolni takrorlardi. U yo‘qolgan telefonni topib olib ishlatayotgan shaxs vaziyatiga almashtirildi. Toifa (vindikatsiya) saqlandi, izoh va manba FK 228-m.ga moslandi. 2) Duel 2-savol: «Ashyo garovga qo‘yuvchi sotgan» varianti chalg‘ituvchi edi, chunki garovga qo‘yuvchi odatda mulkdorning o‘zi bo‘ladi va bu variant mantiqan noaniq. U «Ashyo ishonchli boshqaruvchi sotgan» varianti bilan almashtirildi: bu ham mulkdor irodasi bilan topshirilgan mol-mulk holatidir. Qolgan kalitlar, moddalar (FK 11, 150, 228–231), uzunlik va son talablari tekshirildi va mos keladi.\noyin: 1) boron[3]: izoh 160 belgidan oshgan — qisqartirildi. 2) boron[6]: juft 3-to‘plamdagi yaxshilanish qoidasini takrorlardi — FK 229-m. bo‘yicha tekin olingan mol-mulkni talab qilish savoli bilan almashtirildi. 3) boron[9]: savoldagi «Mulk huquqi» to‘g‘ri javobni ochib qo‘yardi — stem qayta yozildi. 4) juft[0]: 3-juftning chap tomoni imlo va uslub jihatidan tuzatildi. 5) juft[1]: oyin.tasnif toifalarini aynan takrorlardi — moddalar bilan moslash (FK 228, 231, 232-m.) to‘plamiga almashtirildi. 6) juft[2]: «Butun egalik davri uchun» jufti mavjud savolni (insofsiz egallovchidan daromad) takrorlardi; «Mulkdor qoplab beradi» va «Qiymat oshgan qadar qoplanadi» ikki ma’noli edi — to‘plam qayta tuzildi. 7) juft[3]: «Omonatchi» atamasi xato (ashyoni saqlaydigan — saqlovchi) — tuzatildi. 8) mos[3]: ta’rif 60 belgidan oshgan — qisqartirildi. 9) tasnif kartasi 6: insoflilikning ikkinchi sharti (bilishi lozim emasligi) qo‘shildi.\nquiz: 1) 7-savol (pul va taqdim etuvchiga qimmatli qog‘ozlar insofli oluvchidan talab qilinmasligi) mavjud «Insofli egallovchidan quyidagilardan qaysi birini talab qilib olish mumkin emas?» savolini mazmunan takrorlaydi. U o‘sha l=2 darajada mulk huquqini bekor qiluvchi qonun qabul qilinganda zararni davlat qoplashi haqidagi yangi savol bilan almashtirildi (FK 233-m.). 2) 6-savolda to‘g‘ri variant boshqalaridan sezilarli uzun bo‘lib ajralib turardi. Variantlar uzunligi tenglashtirildi. Qolgan savollar tekshirildi: tarkib 9 mc, 4 tn, 2 kz; qiyinlik 4/6/5; kalitlar, moddalar va imlo to‘g‘ri.\nsyujet: 1) 1-savol mavjud «Saidovning noutbuki…» savolini mazmunan takrorlagan (o‘g‘irlangan ashyo, haq to‘lagan insofli oluvchi). U pulni insofli oluvchidan talab qilib bo‘lmasligi haqidagi savolga almashtirildi (FK 229-m.). 2) 5-savol mavjud «insofsiz egallovchidan daromadlarning qaysi qismi…» savolini takrorlagan. U FK 230-m. bo‘yicha insofsiz egallovchining zarur xarajatlari haqidagi savolga almashtirildi. 3) 8-savol: yo‘l N.Q.ning o‘z uchastkasida ekani aniqlashtirildi. Aks holda vaziyat negator talab doirasiga kirmay qolishi mumkin edi. 4) 15-savol: «Vindikatsion da’vo» va «Ashyoni qaytarish da’vosi» bir xil tushuncha bo‘lib, takror variant edi. Ulardan biri «Zararni undirish da’vosi»ga almashtirildi. Izohdagi «nizolashilayotgan» so‘zi «nizo qilinayotgan» deb tuzatildi. Qolgan savollar, intro, outro va chars normaga mos, o‘zgarishsiz qoldirildi.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Mulkdor o‘z huquqini qaysi usulda himoya qiladi?",
+     "cats": [
+      "Vindikatsion da’vo",
+      "Negator da’vo",
+      "Shartnomaviy talab",
+      "Mulk huquqini tan olish da’vosi"
+     ],
+     "cards": [
+      {
+       "t": "A.ning velosipedini B. o‘g‘irlab ketgan va uni o‘z hovlisida saqlamoqda. A. velosipedni qaytarib olmoqchi.",
+       "c": 0,
+       "e": "Ashyo mulkdorning egaligidan chiqib, o‘zganing qonunsiz egaligida turibdi. Egalik qilmayotgan mulkdor uni egalik qiluvchi nomulkdordan talab qiladi.",
+       "s": "FK 228-m."
+      },
+      {
+       "t": "Qo‘shni B. A.ning yer uchastkasiga kiraverishda temir panjara o‘rnatib, A.ning hovlisiga o‘tish yo‘lini to‘sib qo‘ydi.",
+       "c": 1,
+       "e": "Uchastka A.ning egaligida qolgan, ammo undan foydalanishga to‘siq qo‘yilgan. Egalikdan mahrum qilmaydigan buzilishni bartaraf etish talab qilinadi.",
+       "s": "FK 231-m."
+      },
+      {
+       "t": "A. avtomobilini B.ga bir yilga ijaraga bergan edi. Muddat tugadi, B. esa mashinani qaytarishdan bosh tortmoqda.",
+       "c": 2,
+       "e": "Taraflar ijara shartnomasi bilan bog‘langan. Mulkni qaytarish majburiyati shartnomadan kelib chiqadi, shu sababli himoya majburiyat-huquqiy talab orqali amalga oshadi.",
+       "s": ""
+      },
+      {
+       "t": "Uyda A. yashab, unga egalik qilmoqda, biroq B. uy unga merosdan o‘tgan deb, A.ning mulk huquqini rasman nizolamoqda.",
+       "c": 3,
+       "e": "Egalik buzilmagan, lekin huquqning o‘zi shubha ostiga olingan. Mulkdor sud orqali o‘z mulk huquqini tasdiqlatishni so‘raydi.",
+       "s": "FK 11-m."
+      },
+      {
+       "t": "B. A.ning uyi devoriga taqab ruxsatsiz ustaxona ochdi; tunda dastgoh shovqini A. oilasining yashashiga xalaqit bermoqda.",
+       "c": 1,
+       "e": "Uy A.ning egaligida, ammo undan erkin foydalanishga to‘sqinlik qilinmoqda. Talab — huquqbuzarlikni to‘xtatish va oqibatlarini bartaraf etish.",
+       "s": "FK 231-m."
+      },
+      {
+       "t": "A. telefonini kafeda unutib qoldirdi; uni topgan B. egasini izlamay, o‘zi ishlatib yuribdi. A. telefonni qaytarmoqchi.",
+       "c": 0,
+       "e": "Ashyo A.ning egaligidan chiqib, B.ning qonunsiz egaligida turibdi. Egalik qilmayotgan mulkdor uni natura holida egalik qiluvchi nomulkdordan talab qiladi.",
+       "s": "FK 228-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qoidani Fuqarolik kodeksi moddasi bilan moslang",
+     "pairs": [
+      [
+       "Mulkni o‘zganing qonunsiz egaligidan talab qilib olish",
+       "FK 228-m."
+      ],
+      [
+       "Mulkni insofli egallovchidan talab qilib olish",
+       "FK 229-m."
+      ],
+      [
+       "Qaytarishda daromad va xarajatlar bo‘yicha hisob-kitob",
+       "FK 230-m."
+      ],
+      [
+       "Egalikdan mahrum qilmaydigan buzilishlardan himoya",
+       "FK 231-m."
+      ]
+     ],
+     "e": "Mulk huquqini himoya qilish qoidalari ketma-ket moddalarda berilgan: vindikatsiya, uning insofli egallovchiga nisbatan cheklovlari, hisob-kitoblar va negator himoya.",
+     "s": ""
+    },
+    {
+     "title": "Ta’rifni atama bilan moslang",
+     "pairs": [
+      [
+       "Egalik qilmayotgan mulkdorning egalik qiluvchi nomulkdorga talabi",
+       "Vindikatsion da’vo"
+      ],
+      [
+       "Egalikni saqlagan mulkdorning to‘siqni bartaraf etish talabi",
+       "Negator da’vo"
+      ],
+      [
+       "Sotuvchining begonalashtirishga haqi yo‘qligini bilmagan oluvchi",
+       "Insofli egallovchi"
+      ],
+      [
+       "Egaligi qonunsizligini bilgan yoki bilishi lozim bo‘lgan shaxs",
+       "Insofsiz egallovchi"
+      ]
+     ],
+     "e": "Vindikatsiya ashyoni qaytarishga, negator da’vo esa foydalanishdagi to‘siqni bartaraf etishga qaratilgan. Egallovchining insofliligi qaytarish va hisob-kitob shartlarini belgilaydi.",
+     "s": "FK 228-m.; FK 231-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Insofli oluvchi ashyoni huquqsiz shaxsdan bepul olgan bo‘lsa, mulkdor uni talab qila oladimi?",
+     "o": [
+      "Har qanday holatda talab qila oladi",
+      "Faqat ashyo o‘g‘irlangan bo‘lsa",
+      "Faqat bir yil ichida talab qiladi",
+      "Talab qila olmaydi"
+     ],
+     "c": 0,
+     "e": "Bepul olingan mol-mulk insofli oluvchidan barcha hollarda talab qilib olinadi: oluvchi hech narsa yo‘qotmaydi, shu sababli mulkdor manfaati ustun turadi.",
+     "s": "FK 229-m."
+    },
+    {
+     "q": "Haq to‘lagan insofli oluvchidan ashyoni qaytarib olishga qaysi holat asos bo‘ladi?",
+     "o": [
+      "Ashyo mulkdordan o‘g‘irlangan",
+      "Ashyo ijarachi tomonidan sotilgan",
+      "Ashyo omonatchi tomonidan sotilgan",
+      "Ashyo ishonchli boshqaruvchi sotgan"
+     ],
+     "c": 0,
+     "e": "Haq evaziga olgan insofli oluvchidan ashyo faqat u mulkdor irodasiga zid ravishda (yo‘qolgan, o‘g‘irlangan) chiqib ketgan bo‘lsa talab qilinadi.",
+     "s": "FK 229-m."
+    },
+    {
+     "q": "Insofli egallovchi ashyodan olgan daromadlarni qaysi paytdan boshlab qaytaradi?",
+     "o": [
+      "Egalik qonunsizligini bilgan paytdan",
+      "Ashyoni qo‘lga olgan kundan",
+      "Sud qarori ijro etilgan kundan",
+      "Daromadni umuman qaytarmaydi"
+     ],
+     "c": 0,
+     "e": "Insofli egallovchi daromadlarni egalik qonunsizligini bilgan yoki bilishi lozim bo‘lgan, yoki da’vo bo‘yicha chaqiruv olgan paytdan boshlab qaytaradi.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "Insofli egallovchi ashyoga qo‘shgan, zararsiz ajratiladigan yaxshilanishlar qanday hal etiladi?",
+     "o": [
+      "Ularni ajratib, o‘zida qoldiradi",
+      "Bepul ravishda mulkdorga o‘tadi",
+      "Davlat daromadiga o‘tkaziladi",
+      "Sud qarori bilan musodara qilinadi"
+     ],
+     "c": 0,
+     "e": "Mol-mulkka zarar yetkazmasdan ajratish mumkin bo‘lgan yaxshilanishlarni insofli egallovchi o‘zida qoldirishga haqli.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "Insofsiz egallovchi mulkni saqlashga qilgan zarur xarajatlarni mulkdordan talab qila oladimi?",
+     "o": [
+      "Ha, daromad mulkdorga tegishli davr uchun",
+      "Yo‘q, insofsizligi sababli talab qilolmaydi",
+      "Faqat ashyo ko‘chmas mulk bo‘lsa",
+      "Faqat mulkdorning o‘zi rozi bo‘lsa"
+     ],
+     "c": 0,
+     "e": "Insofli ham, insofsiz egallovchi ham zarur xarajatlarni mulkdorga daromad tegishli bo‘lgan vaqtdan boshlab qoplashni talab qilishi mumkin.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "Ashyoni o‘zganing qonunsiz egaligidan talab qilishga qanday da’vo muddati qo‘llanadi?",
+     "o": [
+      "Uch yillik umumiy muddat",
+      "Bir yillik qisqartirilgan muddat",
+      "O‘n yillik maxsus muddat",
+      "Da’vo muddati qo‘llanmaydi"
+     ],
+     "c": 0,
+     "e": "Vindikatsion da’vo uchun maxsus muddat belgilanmagan, shu sababli unga uch yillik umumiy da’vo muddati tatbiq etiladi.",
+     "s": "FK 150-m."
+    },
+    {
+     "q": "Vindikatsion da’vo bilan qanday ashyoni talab qilib olish mumkin?",
+     "o": [
+      "Individual belgilangan, saqlanib qolgan ashyo",
+      "Turdagi belgilar bilan aniqlangan ashyo",
+      "Iste’mol qilib bo‘lingan ashyo",
+      "Faqat davlat ro‘yxatidagi ko‘chmas mulk"
+     ],
+     "c": 0,
+     "e": "Vindikatsiya natura holida mavjud, aniq belgilangan ashyoni qaytarishga qaratilgan. Ashyo yo‘q bo‘lsa, mulkdor zararni undirish yo‘lini tanlaydi.",
+     "s": ""
+    },
+    {
+     "q": "Negator da’voda da’vogar sifatida kim chiqadi?",
+     "o": [
+      "Ashyoga egalik qilib turgan mulkdor",
+      "Egalikdan mahrum bo‘lgan mulkdor",
+      "Ashyoni insofli olgan xaridor",
+      "Huquqni buzayotgan qo‘shni"
+     ],
+     "c": 0,
+     "e": "Negator da’vo egalikni saqlab qolgan mulkdorning huquqlari egalikdan mahrum qilish bilan bog‘liq bo‘lmagan holda buzilganda beriladi.",
+     "s": "FK 231-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Vindikatsion da’voda javobgar sifatida kim chiqadi?",
+     "o": [
+      "Ashyoni qonunsiz egallab turgan shaxs",
+      "Ashyoni dastlab o‘g‘irlagan shaxs",
+      "Ashyoni sotgan vositachi tashkilot",
+      "Ashyo yo‘qolgan hududdagi hokimlik"
+     ],
+     "e": "Javobgar — da’vo vaqtida ashyo haqiqatda qonunsiz egaligida turgan shaxs. U o‘g‘ri yoki vositachi bo‘lishi shart emas.",
+     "s": "FK 228-m."
+    },
+    {
+     "q": "Negator talabga qanday da’vo muddati qo‘llanadi?",
+     "o": [
+      "Da’vo muddati tatbiq etilmaydi",
+      "Umumiy uch yillik muddat",
+      "Bir yillik qisqartirilgan muddat",
+      "O‘n yillik maxsus muddat"
+     ],
+     "e": "Buzilish davom etayotgan ekan, egalikdan mahrum qilish bilan bog‘liq bo‘lmagan buzilishni bartaraf etish talabiga da’vo muddati tatbiq etilmaydi.",
+     "s": "FK 163-m."
+    },
+    {
+     "q": "Insofli egallovchi zararsiz ajratib bo‘lmaydigan yaxshilanish uchun qanday qoplash oladi?",
+     "o": [
+      "Xarajat, qiymat oshgan miqdorgacha",
+      "Xarajatning ikki baravari miqdorida",
+      "Hech qanday qoplash olmaydi",
+      "Ashyoning to‘liq bozor qiymati"
+     ],
+     "e": "Bunday yaxshilanish xarajati qoplanadi, ammo mol-mulk qiymatining oshgan miqdoridan ortiq bo‘lmaydi.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "Qaysi egallovchi qonunda insofli deb hisoblanadi?",
+     "o": [
+      "Haqsizlikni bilmagan va bilolmagan",
+      "Ashyoga haq to‘lagan har qanday shaxs",
+      "Ashyoni notarial shartnoma bilan olgan",
+      "Ashyoni uch yildan ortiq ushlab turgan"
+     ],
+     "e": "Insofli egallovchi ashyoni begonalashtirishga haqsiz shaxsdan olganini bilmagan va bilishi lozim bo‘lmagan. Haq to‘lash buni o‘zi hal qilmaydi.",
+     "s": "FK 229-m."
+    },
+    {
+     "q": "Negator da’vo qanday buzilishni bartaraf etishga qaratilgan?",
+     "o": [
+      "Egalikdan mahrum etmaydigan buzilishni",
+      "Ashyoni o‘zga egaligiga o‘tkazishni",
+      "Shartnoma majburiyatini buzishni",
+      "Mulkdorga yetkazilgan ma’naviy zararni"
+     ],
+     "e": "Negator da’vo mulkdor ashyoga egalik qilib turgan, ammo undan foydalanish yoki tasarruf etishiga to‘sqinlik qilinayotgan holatda qo‘llanadi.",
+     "s": "FK 231-m."
+    },
+    {
+     "q": "Ijara muddati tugamay mulkdor uyni ijarachidan tortib oldi. Ijarachi egaligini kimga qarshi himoya qila oladi?",
+     "o": [
+      "Mulkdorning o‘ziga qarshi ham",
+      "Faqat uchinchi shaxslarga qarshi",
+      "Faqat davlat organlariga qarshi",
+      "Hech kimga qarshi"
+     ],
+     "e": "Qonun yoki shartnoma asosida egalik qiluvchi nomulkdor o‘z egaligini har qanday shaxsdan, shu jumladan mulkdorning o‘zidan ham himoya qiladi.",
+     "s": "FK 232-m."
+    },
+    {
+     "q": "Mulkdor bo‘lmagan shaxsdan ashyoni tekinga olgan insofli oluvchidan mulkdor uni talab qila oladimi?",
+     "o": [
+      "Ha, barcha hollarda",
+      "Yo‘q, oluvchi insofli bo‘lgani uchun",
+      "Faqat ashyo o‘g‘irlangan bo‘lsa",
+      "Faqat ashyo yo‘qotilgan bo‘lsa"
+     ],
+     "e": "Mol-mulk begonalashtirishga haqsiz shaxsdan tekinga olingan bo‘lsa, mulkdor uni insofli oluvchidan ham barcha hollarda talab qilib olishga haqli.",
+     "s": "FK 229-m."
+    },
+    {
+     "q": "Talab qilinayotgan ashyo egallovchi aybi bilan yo‘q qilingan bo‘lsa, mulkdor qanday da’vo qo‘zg‘atadi?",
+     "o": [
+      "Zararni qoplash to‘g‘risidagi da’vo",
+      "Vindikatsion da’vo",
+      "Negator da’vo",
+      "Huquqni tan olish to‘g‘risidagi da’vo"
+     ],
+     "e": "Vindikatsiya faqat asl holida mavjud ashyoga nisbatan mumkin. Ashyo yo‘q bo‘lsa, mulkdor yetkazilgan zararni qoplashni talab qiladi.",
+     "s": "FK 14-m."
+    },
+    {
+     "q": "Ijarachi ijaradagi ashyoni o‘zboshimcha sotdi. Haq to‘lagan insofli oluvchidan uni talab qilish mumkinmi?",
+     "o": [
+      "Yo‘q, mulkdor uni o‘zi topshirgan",
+      "Ha, sotuvchi mulkdor bo‘lmagani uchun",
+      "Ha, ijara muddati tugamagani uchun",
+      "Ha, faqat bir yil ichida"
+     ],
+     "e": "Ashyo mulkdor xohishi bilan ijarachiga berilgan. Haq to‘lab olgan insofli oluvchidan u talab qilinmaydi; mulkdor zararni ijarachidan undiradi.",
+     "s": "FK 229-m."
+    },
+    {
+     "q": "Egalik buzilmay, faqat kimning mulkdorligi nizoli bo‘lsa, mulkdor sudga qanday talab qo‘yadi?",
+     "o": [
+      "Mulk huquqini tan olish",
+      "Ashyoni qaytarib berish",
+      "Penya undirish",
+      "Shartnomani bekor qilish"
+     ],
+     "e": "Huquqning o‘zi nizolashilganda mulkdor sudda mulk huquqini tan olishni talab qiladi — bu fuqarolik huquqlarini himoya qilish usullaridan biri.",
+     "s": "FK 11-m."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vaziyatni da’vo turi bilan moslang",
+     "pairs": [
+      [
+       "Qo‘shni yo‘lakni to‘sib, uyga kirishga xalal bermoqda",
+       "Negator da’vo"
+      ],
+      [
+       "O‘g‘irlangan velosiped boshqa shaxs qo‘lida turibdi",
+       "Vindikatsion da’vo"
+      ],
+      [
+       "Ikki shaxs uyning egasi kimligini nizolashmoqda",
+       "Huquqni tan olish da’vosi"
+      ]
+     ]
+    },
+    {
+     "title": "Himoya qoidasini moddasi bilan moslang",
+     "pairs": [
+      [
+       "Mulkni o‘zganing qonunsiz egaligidan talab qilib olish",
+       "FK 228-m."
+      ],
+      [
+       "Egalikdan mahrum etmaydigan buzilishni bartaraf etish",
+       "FK 231-m."
+      ],
+      [
+       "Ijarachi egaligini mulkdorning o‘zidan ham himoya qilish",
+       "FK 232-m."
+      ]
+     ]
+    },
+    {
+     "title": "Hisob-kitob qoidasini natija bilan moslang",
+     "pairs": [
+      [
+       "Insofli egallovchi daromadni qaytaradigan davr boshlanishi",
+       "Qonunsizlikni bilgan paytdan"
+      ],
+      [
+       "Egallovchining ashyoni saqlashga qilgan zarur xarajati",
+       "Mulkdordan undiriladi"
+      ],
+      [
+       "Insofli egallovchining zararsiz ajratiladigan yaxshilanishi",
+       "O‘zida qoldirishga haqli"
+      ]
+     ]
+    },
+    {
+     "title": "Vaziyatni ashyoning mulkdordan chiqish usuli bilan moslang",
+     "pairs": [
+      [
+       "Saqlovchi omonatdagi ashyoni o‘zboshimcha sotib yubordi",
+       "Mulkdor ixtiyori bilan chiqqan"
+      ],
+      [
+       "Mulkdor ashyoni avtobusda unutib qoldirdi",
+       "Yo‘qotilgan"
+      ],
+      [
+       "Ashyo tunda kvartiradan yashirincha olib ketildi",
+       "O‘g‘irlangan"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Negator da’vo",
+     "b": "Egalikni saqlagan mulkdorning to‘siqni bartaraf etish talabi",
+     "s": "FK 231-m."
+    },
+    {
+     "a": "Insofsiz egallovchi",
+     "b": "Ashyoga haqsizligini bilgan yoki bilishi lozim bo‘lgan shaxs",
+     "s": "FK 230-m."
+    },
+    {
+     "a": "Zarur xarajatlar",
+     "b": "Ashyoni saqlash va asrash uchun qilingan sarf",
+     "s": "FK 230-m."
+    },
+    {
+     "a": "Ajratiladigan yaxshilanish",
+     "b": "Ashyoga zarar yetkazmay olib qo‘yiladigan qo‘shimcha",
+     "s": "FK 230-m."
+    },
+    {
+     "a": "Qonuniy egalik qiluvchi",
+     "b": "Ijara, omonat kabi asosda ashyoni ushlab turgan nomulkdor",
+     "s": "FK 232-m."
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Ashyoni ushlab turgan shaxs qaysi maqomda?",
+     "cats": [
+      "Insofli egallovchi",
+      "Insofsiz egallovchi",
+      "Qonuniy egalik qiluvchi"
+     ],
+     "cards": [
+      {
+       "t": "A. telefonni rasmiy do‘kondan, chek bilan, odatdagi narxda sotib oldi; keyin u o‘g‘irlangani ma’lum bo‘ldi.",
+       "c": 0,
+       "e": "Xaridor sotuvchining huquqsizligini bilmagan va vaziyat shubha uyg‘otmagan — u insofli egallovchi.",
+       "s": "FK 229-m."
+      },
+      {
+       "t": "A. ashyoni sotuvchi uni o‘g‘irlab kelganini o‘z og‘zidan eshitgan holda sotib oldi.",
+       "c": 1,
+       "e": "Ashyoning kelib chiqishini bila turib olgan shaxs insofsiz egallovchi hisoblanadi.",
+       "s": "FK 230-m."
+      },
+      {
+       "t": "A. ashyoni do‘stidan bir oyga bepul foydalanish uchun oldi va hozir undan foydalanmoqda.",
+       "c": 2,
+       "e": "Tekin foydalanish shartnomasi asosida egalik qilish qonuniy; bunday shaxs o‘z egaligini himoya qilish huquqiga ega.",
+       "s": "FK 232-m."
+      },
+      {
+       "t": "A. avtomobilni bozor narxidan uch baravar arzonga, hujjatlarsiz, tunda garaj oldida sotib oldi.",
+       "c": 1,
+       "e": "Vaziyat shubhali edi: A. sotuvchining huquqsizligini bilishi lozim edi. Shu bois u insofsiz egallovchi.",
+       "s": "FK 230-m."
+      },
+      {
+       "t": "A. qishloq uyini ijara shartnomasi asosida besh yilga olib, unda yashamoqda.",
+       "c": 2,
+       "e": "Ijarachi shartnoma asosida egalik qiluvchi nomulkdor; uning egaligi mulkdorga nisbatan ham himoyalanadi.",
+       "s": "FK 232-m."
+      },
+      {
+       "t": "A. merosga tushgan deb hisoblagan uyda yashamoqda; sud vasiyatnoma qalbaki ekanini aniqladi, A. buni bilmagan va bilishi mumkin emas edi.",
+       "c": 0,
+       "e": "Egalik asossiz bo‘lsa-da, A. buni bilmagan va bilishi lozim bo‘lmagan — u insofli egallovchi.",
+       "s": "FK 230-m."
+      },
+      {
+       "t": "A. qo‘shnisining adashib hovlisiga kirib qolgan qo‘yini bila turib o‘z podasiga qo‘shib oldi.",
+       "c": 1,
+       "e": "Ashyo o‘zganiki ekanini bilgan holda egallash insofsiz egalik hisoblanadi.",
+       "s": "FK 230-m."
+      },
+      {
+       "t": "A. omborga yukni saqlash shartnomasi asosida qabul qilib, uni qo‘riqlamoqda.",
+       "c": 2,
+       "e": "Saqlovchi ashyoni shartnoma asosida ushlab turadi; u mulkdor bo‘lmasa-da, egaligi qonuniy.",
+       "s": "FK 232-m."
+      },
+      {
+       "t": "A. kartinani kim oshdi savdosida, sotuvchi hujjatlarini tekshirib xarid qildi; keyin u muzeydan yo‘qolgani aniqlandi.",
+       "c": 0,
+       "e": "Xaridor oqilona ehtiyotkorlik ko‘rsatgan va huquqsizlikni bilolmagan — u insofli egallovchi.",
+       "s": "FK 229-m."
+      },
+      {
+       "t": "A. ko‘chada topgan hamyonni egasi kimligi ma’lum bo‘lsa-da, qaytarmay o‘zlashtirib oldi.",
+       "c": 1,
+       "e": "Egasi ma’lum ashyoni bila turib o‘zlashtirgan shaxs egalikka haqsizligini biladi — u insofsiz egallovchi.",
+       "s": "FK 230-m."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Mulk huquqini ashyoviy-huquqiy himoya qilishning ikki asosiy da’vosi qaysi?",
+    "o": [
+     "Regress va subrogatsiya da’volari",
+     "Vindikatsion va negator da’volar",
+     "Kondiksion va delikt da’volari",
+     "Bekor qilish va o‘zgartirish da’volari"
+    ],
+    "c": 1,
+    "e": "Vindikatsion da’vo ashyoni qonunsiz egallovchidan qaytarishga qaratilgan. Negator da’vo esa egalikdan mahrum etmaydigan buzishlarni bartaraf etishga qaratilgan.",
+    "s": "FK 228-m.; FK 231-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Negator da’vo qanday maqsadda qo‘zg‘atiladi?",
+    "o": [
+     "Ashyoni o‘zganing qonunsiz egaligidan qaytarish",
+     "Egalikdan mahrum etmaydigan buzishlarni bartaraf etish",
+     "Shartnoma buzilishidan yetgan zararni undirish",
+     "Ashyoga mulk huquqini davlat ro‘yxatidan o‘tkazish"
+    ],
+    "c": 1,
+    "e": "Negator da’vo mulkdor ashyoga egalik qilib turgan holatda qo‘llanadi. Bunda uning huquqlari egalikdan mahrum etish bilan bog‘liq bo‘lmagan tarzda buzilgan bo‘ladi.",
+    "s": "FK 231-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Buzilgan huquqni buzilishdan oldingi holatga keltirish fuqarolik huquqlarini himoya qilish usullaridan biridir.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Huquq buzilishidan oldingi holatni tiklash va buzuvchi harakatlarni to‘xtatish qonunda nazarda tutilgan himoya usullari qatoriga kiradi.",
+    "s": "FK 11-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Vindikatsion da’voda javobgar sifatida kim ishtirok etadi?",
+    "o": [
+     "Ashyoni ilgari sotib yuborgan shaxs",
+     "Mulkdorga ashyoni ijaraga bergan shaxs",
+     "Ashyoni hozir qonunsiz egallab turgan shaxs",
+     "Ashyoni hisobga olgan davlat organi"
+    ],
+    "c": 2,
+    "e": "Vindikatsiya ashyoning o‘zini qaytarishga qaratilgan. Shu sababli javobgar — ashyo ayni paytda qo‘lida turgan qonunsiz egallovchi.",
+    "s": "FK 228-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Vindikatsion da’vo mulkdor ashyoga o‘zi egalik qilib turgan paytda qo‘zg‘atiladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Vindikatsiya ashyo mulkdor egaligidan chiqib, o‘zganing qonunsiz egaligida bo‘lganda qo‘llanadi. Ashyo mulkdorning o‘zida bo‘lsa, negator da’vo qo‘llanadi.",
+    "s": "FK 228-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Fuqarolik huquqida ashyoni insofli oluvchi deb kim tan olinadi?",
+    "o": [
+     "Ashyo uchun bozor narxini to‘liq va o‘z vaqtida to‘lagan oluvchi",
+     "Ashyoni notarial tasdiqlangan shartnoma asosida olgan oluvchi",
+     "Ashyoni olgach, uni belgilangan tartibda ro‘yxatdan o‘tkazgan",
+     "Sotuvchining huquqsizligini bilmagan va bilishi mumkin bo‘lmagan"
+    ],
+    "c": 3,
+    "e": "Insof oluvchining sub’ektiv holati bilan belgilanadi: u begonalashtiruvchida huquq yo‘qligini bilmagan va bilishi lozim ham bo‘lmagan. Narx yoki shakl hal qiluvchi emas.",
+    "s": "FK 229-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Qonun qabul qilinib, mulkdorning mulk huquqi bekor qilindi va unga zarar yetdi. Bu zararni kim to‘laydi?",
+    "o": [
+     "Davlat",
+     "Mol-mulk joylashgan hududdagi hokimlik",
+     "Qonun loyihasini kiritgan organ",
+     "Mol-mulkni olgan yangi egallovchi"
+    ],
+    "c": 0,
+    "e": "Mulk huquqini bekor qiluvchi qonun qabul qilinganda mulkdorga yetkazilgan zararlarni, shu jumladan mol-mulk qiymatini davlat to‘laydi. Bunday nizolarni sud hal qiladi.",
+    "s": "FK 233-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Davlat organining qonunga zid hujjati mulkdorning huquqlarini buzdi. Mulkdor qaysi usulda himoyalanadi?",
+    "o": [
+     "Hujjatni sud tartibida haqiqiy emas deb topish",
+     "Hujjatni chiqargan xodimga negator da’vo",
+     "Hujjatni chiqargan organga vindikatsion da’vo",
+     "Hujjatni bajarmaslik haqida ariza berish"
+    ],
+    "c": 0,
+    "e": "Qonunga zid va mulkdor huquqini buzuvchi davlat organi hujjati sud tomonidan haqiqiy emas deb topiladi. Bunda yetkazilgan zarar ham qoplanishi mumkin.",
+    "s": "FK 12-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Insofsiz egallovchi talab qilinayotgan ashyoni yo‘q qilib yubordi. Mulkdor endi qanday talab qo‘yadi?",
+    "o": [
+     "Vindikatsion da’vo",
+     "Negator da’vo",
+     "Mulk huquqini tan olish da’vosi",
+     "Zararni qoplash talabi"
+    ],
+    "c": 3,
+    "e": "Vindikatsiya faqat mavjud, individual belgilangan ashyoga nisbatan mumkin. Ashyo yo‘q bo‘lsa, mulkdor yetkazilgan zararni qoplashni talab qiladi.",
+    "s": "FK 14-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Lola Hasanova otasidan meros qolgan uyda yashab, unga egalik qilmoqda. Ukasi notarius va bankka «uy menga tegishli» deb arizalar yozib, uyni garovga qo‘yishga urinmoqda. Biroq u Hasanovaning uydan foydalanishiga to‘sqinlik qilmayapti. Nizoni tugal hal qilish uchun Hasanovaga qaysi da’vo eng maqbul?",
+    "o": [
+     "Uyni qaytarish haqidagi vindikatsion da’vo",
+     "Ma’naviy zararni undirish haqidagi da’vo",
+     "Garov shartnomasini bekor qilish da’vosi",
+     "Mulk huquqini tan olish to‘g‘risidagi da’vo"
+    ],
+    "c": 3,
+    "e": "Bu yerda egalik buzilmagan, ammo huquqning o‘zi nizolashilmoqda. Tan olish da’vosi mulk huquqini qat’iy tasdiqlaydi. Vindikatsiya uchun esa ashyo o‘zganing qo‘lida bo‘lishi kerak.",
+    "s": "FK 11-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Vindikatsion da’voda da’vogar nimalarni isbotlashi lozim?",
+    "o": [
+     "Javobgarning insofsizligini va ashyodan foydalanganini",
+     "Ashyoni o‘zi yaratganini va unga soliq to‘laganini",
+     "Ashyoga mulk huquqini va ashyo javobgarda ekanini",
+     "Ashyo qiymatini va javobgarning to‘lov qobiliyatini"
+    ],
+    "c": 2,
+    "e": "Da’vogar ashyoga o‘z huquqini va aynan shu individual belgilangan ashyo javobgarning qonunsiz egaligida ekanini isbotlaydi. Insof masalasi esa oqibatlarga ta’sir qiladi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Insofli egallovchi ashyoga ajratib bo‘lmaydigan yaxshilanishlar kiritgan. Bu xarajat qanday hal etiladi?",
+    "o": [
+     "Qoplanmaydi va ashyo bilan birga mulkdorga bepul o‘tadi",
+     "Ashyo qiymati oshgan miqdor doirasida qoplanadi",
+     "Barcha xarajat foizlari bilan birga to‘liq hajmda qoplanadi",
+     "Egallovchi qoplangunga qadar ashyoni o‘zida ushlab qoladi"
+    ],
+    "c": 1,
+    "e": "Insofli egallovchi ajratib bo‘lmaydigan yaxshilanishlar xarajatini qoplashni talab qila oladi. Biroq bu summa ashyo qiymatining oshgan miqdoridan ortiq bo‘lmaydi.",
+    "s": "FK 230-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Ashyo vindikatsiya qilingach, insofli oluvchi to‘lagan pulini mulkdordan undirib olishga haqli.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Mulkdor oluvchi bilan shartnoma munosabatida bo‘lmagan. Oluvchi o‘z zararini ashyoni unga huquqsiz begonalashtirgan sotuvchidan undiradi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Insofsiz egallovchi ham ashyoga kiritgan, zararsiz ajratiladigan yaxshilanishlarni o‘zida qoldirishga haqli.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Ajratiladigan yaxshilanishlarni o‘zida qoldirish huquqi qonunda faqat insofli egallovchiga berilgan.",
+    "s": "FK 230-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Aziz Nazarov o‘z traktorini fermer Botirovga bir yilga ijaraga berdi. Botirov traktorni o‘ziniki deb, Qodirovga bozor narxida sotdi. Qodirov sotuvchining mulkdor emasligini bilmagan va bilishi mumkin ham emasdi. Nazarov traktorni Qodirovdan talab qilmoqda — sud qanday hal qiladi?",
+    "o": [
+     "Qanoatlantiradi: Nazarov traktorning mulkdori bo‘lib qolgan",
+     "Rad etadi: traktor Nazarovning xohishi bilan uning egaligidan chiqqan",
+     "Qanoatlantiradi, ammo Qodirovga narxini Nazarov qaytaradi",
+     "Rad etadi: Qodirov traktorni ijaraga berish huquqiga ega"
+    ],
+    "c": 1,
+    "e": "Haq to‘lagan insofli oluvchidan ashyo faqat mulkdorning xohishiga qarshi chiqqan bo‘lsa talab qilinadi. Ijaraga berish — ixtiyoriy topshirish, shuning uchun Nazarov zararni Botirovdan undiradi.",
+    "s": "FK 229-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "10-bob. Qaytarilishi shart bo‘lgan ko‘za",
+   "intro": "S.O. arxivdan topilgan shartnomadagi imzo o‘ziniki ekanini tan oldi va hokimlik nomidan ombor binosini qaytarishga yordam berishini aytdi. J.K.ning efiridan so‘ng kolleksioner qadimiy ko‘zani muzeyga topshirishdan bosh tortib, «men uni pulga, halol sotib olganman» degan bayonot tarqatdi. N.Q. esa omborda qolib ketgan xumdon uskunasi va ustaxonasiga olib boruvchi to‘silgan yo‘l uchun M.R.dan yordam so‘radi. B.T. shogirdiga qisqa maslahat berdi: «Har bir ashyo uchun to‘g‘ri da’voni tanla — noto‘g‘ri tanlangan da’vo haqli ishni ham yutqazadi».",
+   "outro": "Sud zalidan chiqishda D.A. M.R.ga yaqinlashib: «Ko‘zani qaytarasiz, lekin u muzeyga birinchi marta kim tomonidan topshirilganini bilasizmi?» — deb pichirladi.",
+   "qs": [
+    {
+     "q": "Tergovda D.A. N.Q. kassasidan olingan naqd pul bilan yetkazib beruvchiga haq to‘lagani ma’lum bo‘ldi; u pulning kelib chiqishini bilmagan. N.Q. o‘sha banknotlarni undan talab qila oladimi?",
+     "o": [
+      "Yo‘q, pul insofli oluvchidan talab qilinmaydi",
+      "Ha, o‘g‘irlangan pul barcha hollarda qaytadi",
+      "Ha, agar banknot raqamlari qayd etilgan bo‘lsa",
+      "Faqat D.A. zararni to‘lay olmasa"
+     ],
+     "e": "Pul insofli oluvchidan talab qilib olinmaydi; N.Q. zararni D.A.dan undirishi mumkin.",
+     "s": "FK 229-m. 4-q."
+    },
+    {
+     "q": "Ko‘za davlat mulki bo‘lib, muzeyga operativ boshqarish huquqida biriktirilgan. Ashyoni qaytarish haqidagi da’voni muzey o‘z nomidan qo‘zg‘ata oladimi?",
+     "o": [
+      "Ha, mulkdor bo‘lmagan egalik qiluvchi sifatida",
+      "Yo‘q, da’voni faqat davlat qo‘zg‘atadi",
+      "Faqat vazirlik ishonchnomasi bilan",
+      "Yo‘q, operativ boshqaruv himoya qilinmaydi"
+     ],
+     "e": "Qonun yoki shartnoma asosida mulkka egalik qilayotgan shaxs, jumladan operativ boshqaruv sub’ekti, o‘z egaligini mulkdor kabi himoya qiladi.",
+     "s": "FK 232-m."
+    },
+    {
+     "q": "Ma’lum bo‘ldiki, D.A. N.Q. ustaxonasidan olingan naqshli ko‘zani J.K.ga sovg‘a qilgan, J.K. esa uning kelib chiqishini bilmagan. N.Q.ning talabi qanday hal bo‘ladi?",
+     "o": [
+      "Ko‘za J.K.dan barcha hollarda qaytariladi",
+      "J.K. insofli bo‘lgani uchun ko‘za unda qoladi",
+      "N.Q. faqat D.A.dan pul undira oladi",
+      "Ko‘za J.K. roziligi bo‘lsagina qaytadi"
+     ],
+     "e": "Mol-mulk uni begonalashtirishga haqqi bo‘lmagan shaxsdan bepul olingan bo‘lsa, mulkdor uni insofli oluvchidan ham barcha hollarda talab qilib olishga haqli.",
+     "s": "FK 229-m."
+    },
+    {
+     "q": "Sotib olishda ko‘za kelib chiqishini bilmagan kolleksioner uni pullik ko‘rgazmada namoyish qilgan. J.K. efiri va muzey talabnomasidan avvalgi tushumni u qaytaradimi?",
+     "o": [
+      "Yo‘q, u faqat keyingi daromadni qaytaradi",
+      "Ha, butun egalik davridagi tushumni",
+      "Ha, lekin faqat tushumning yarmini",
+      "Tushum to‘liq davlat byudjetiga o‘tadi"
+     ],
+     "e": "Insofli egallovchi daromadlarni egalik qonunsiz ekanini bilgan yoki bilishi lozim bo‘lgan yoxud mulkdor da’vosi bo‘yicha chaqiruv olgan paytdan qaytaradi.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "D.A. N.Q.ning xumdon uskunasi begona ekanini bilib turib, uni omborda ushlagan va ishdan chiqmasligi uchun zarur ta’mir qildirgan. Uskuna qaytarilsa, bu xarajat qoplanadimi?",
+     "o": [
+      "Ha, zarur xarajatni insofsiz ham talab qiladi",
+      "Yo‘q, insofsiz egallovchiga hech narsa qoplanmaydi",
+      "Faqat ta’mir N.Q. roziligi bilan qilingan bo‘lsa",
+      "Ha, lekin faqat xarajatning yarmi qoplanadi"
+     ],
+     "e": "Insofli ham, insofsiz egallovchi ham mulkdordan zarur xarajatlarni, mulkdorga daromadlar tegishli bo‘lgan vaqtdan boshlab, qoplashni talab qila oladi.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "Kolleksioner J.K. efirini ko‘rib, ko‘za muzeydan o‘g‘irlanganini bildi, ammo uni ko‘rgazmada saqlashda davom etdi. Uning egallovchi sifatidagi maqomi qanday o‘zgaradi?",
+     "o": [
+      "Shundan e’tiboran insofsiz bo‘ladi",
+      "Sud qarorigacha insofli bo‘lib qolaveradi",
+      "Haq to‘lagani uchun mulkdor bo‘lib qoladi",
+      "Egallovchi emas, saqlovchi hisoblanadi"
+     ],
+     "e": "Insoflilik egallovchining bilishiga bog‘liq: ashyo begona ekanini bilgan yoki bilishi lozim bo‘lgan paytdan u insofsiz egallovchi deb baholanadi.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "N.Q. ko‘zalarini «Bozorchi»ga komissiya shartnomasi bo‘yicha sotish uchun bergan, platforma esa sotilmaganlarini qaytarmayapti. Qaysi yo‘l to‘g‘ri?",
+     "o": [
+      "Shartnomaviy talab bilan murojaat qilish",
+      "Faqat vindikatsion da’vo qo‘zg‘atish",
+      "Negator da’vo qo‘zg‘atish",
+      "Jinoiy ish ochilishini kutish"
+     ],
+     "e": "Ashyo shartnoma asosida berilgan bo‘lsa, taraflar majburiyat bilan bog‘langan va qaytarish shartnomaviy talab orqali hal qilinadi; vindikatsiya shartnomasiz egalikka qaratiladi.",
+     "s": ""
+    },
+    {
+     "q": "D.A.ning kompaniyasi to‘rt yil oldin N.Q. uchastkasidagi ustaxonaga kiriladigan yo‘lni temir to‘siq bilan to‘sib qo‘ygan. D.A. «da’vo muddati o‘tgan» deydi. Bu e’tiroz qanday baholanadi?",
+     "o": [
+      "Asossiz: bu talabga muddat qo‘llanmaydi",
+      "Asosli: umumiy uch yillik muddat o‘tgan",
+      "Asosli: bir yillik maxsus muddat o‘tgan",
+      "Faqat muddat tiklansa da’vo ko‘riladi"
+     ],
+     "e": "Egalikdan mahrum etish bilan bog‘liq bo‘lmagan buzilishni bartaraf etish talabiga da’vo muddati tatbiq etilmaydi, chunki buzilish davom etmoqda.",
+     "s": "FK 163-m."
+    },
+    {
+     "q": "N.Q. bozordagi do‘konni hokimlikdan ijaraga olgan. Muddat tugamay turib S.O. qulfni almashtirib, uni ichkariga kiritmay qo‘ydi. N.Q. o‘z egaligini himoya qila oladimi?",
+     "o": [
+      "Ha, hatto mulkdor hokimlikka qarshi ham",
+      "Yo‘q, ijarachi mulkdorga qarshi chiqolmaydi",
+      "Faqat ijara haqini qaytarib olishi mumkin",
+      "Faqat hokim roziligi bilan himoya qiladi"
+     ],
+     "e": "Qonun yoki shartnoma asosida mulkka egalik qilayotgan mulkdor bo‘lmagan shaxs o‘z egaligini begona shaxslardan, shuningdek mulkdorning o‘zidan ham himoya qiladi.",
+     "s": "FK 232-m."
+    },
+    {
+     "q": "«Bozorchi» ombor binosi hokimlik qarorisiz olinganini bilib turib, unga ajratib bo‘lmaydigan shamollatish tizimini o‘rnatgan. Bino qaytarilsa, tizim qiymati qoplanadimi?",
+     "o": [
+      "Yo‘q, bu insofli egallovchi huquqi",
+      "Ha, bino qiymati oshgani uchun to‘liq",
+      "Ha, lekin xarajatning yarmi qoplanadi",
+      "Ha, agar hokimlik bunga rozi bo‘lsa"
+     ],
+     "e": "Ajratib bo‘lmaydigan yaxshilanishlar xarajatini, mulk qiymati oshgan doirada, faqat insofli egallovchi talab qiladi; insofsiz egallovchiga bu huquq berilmagan.",
+     "s": "FK 230-m."
+    },
+    {
+     "q": "Tugatilish arafasida «Bozorchi Logistika» xumdonni «Saroy Kulol» MChJga o‘tkazib yuborgan, uskuna hozir o‘sha korxonada turibdi. Vindikatsion da’vo kimga qaratiladi?",
+     "o": [
+      "Hozirgi egallovchi «Saroy Kulol»ga",
+      "Tugatilayotgan «Bozorchi Logistika»ga",
+      "Shaxsan D.A.ga, asoschi sifatida",
+      "Uskunani tashigan haydovchiga"
+     ],
+     "e": "Vindikatsiya ashyoni amalda qonunsiz egallab turgan shaxsga qarshi qo‘zg‘atiladi; ashyoni avval egallagan shaxsdan esa faqat zarar undirilishi mumkin.",
+     "s": "FK 228-m."
+    },
+    {
+     "q": "S.O. tayyorlagan hokimlik qarori bilan N.Q. ustaxonasi hovlisi «avtoturargoh uchun» olib qo‘yilmoqchi. Mulkdor huquqini buzuvchi bunday hujjatga qarshi qanday himoya bor?",
+     "o": [
+      "Sudda hujjatni haqiqiy emas deb topish",
+      "Faqat hokimga shikoyat yozib kutish",
+      "Vindikatsion da’vo bilan hovlini talab qilish",
+      "Hech qanday, qaror majburiy hisoblanadi"
+     ],
+     "e": "Mulkdor huquqlarini buzuvchi davlat organi hujjati da’vo bo‘yicha sud tomonidan haqiqiy emas deb topiladi, bunday hujjat bilan yetkazilgan zarar esa qoplanadi.",
+     "s": "FK 12-m.; FK 15-m."
+    },
+    {
+     "q": "Omborda N.Q.ning yuzta oddiy, belgisiz ko‘zasi boshqa ustalarning xuddi shunday ko‘zalari bilan aralashib ketgan. Vindikatsiya yo‘li bilan ularni qaytarish mumkinmi?",
+     "o": [
+      "Yo‘q, ular individual alomatlarga ega emas",
+      "Ha, istalgan yuzta ko‘zani tanlab oladi",
+      "Ha, agar soni hujjatda ko‘rsatilgan bo‘lsa",
+      "Faqat ombor egasi bunga rozi bo‘lsa"
+     ],
+     "e": "Vindikatsiya faqat individual belgilangan, asl holida saqlangan ashyoga qo‘llanadi; turga xos ashyolar uchun zararni yoki asossiz boylikni undirish talab qilinadi.",
+     "s": ""
+    },
+    {
+     "q": "Kolleksioner sudda «ko‘za muzeyniki ekanini isbotlang» deb talab qildi. Ashyoni qaytarish haqidagi da’voda ashyoga huquqni isbotlash yuki kimda?",
+     "o": [
+      "Da’vogar — muzeyda",
+      "Javobgar — kolleksionerda",
+      "Bojxona organida",
+      "Sud o‘z tashabbusi bilan aniqlaydi"
+     ],
+     "e": "Da’vogar ashyoga huquqini, ashyo javobgarda ekanini va uning egaligi qonunsizligini isbotlaydi; ko‘za tubidagi inventar raqami shunday dalillardan biridir.",
+     "s": ""
+    },
+    {
+     "q": "Erkin Sobirov soxta vasiyatnomaga tayanib, N.Q. uyida turgan bobosidan qolgan ko‘zaga «egasi menman» deb nizo qilmoqda. N.Q. qaysi usulda himoyalanadi?",
+     "o": [
+      "Huquqni tan olish da’vosi",
+      "Vindikatsion da’vo",
+      "Negator da’vo",
+      "Zararni undirish da’vosi"
+     ],
+     "e": "Ashyo mulkdorning o‘zida bo‘lib, faqat uning huquqi bo‘yicha nizo qilinayotgan bo‘lsa, huquqni tan olish da’vosi qo‘llanadi; vindikatsiya egalikdan mahrum bo‘lganda kerak.",
+     "s": "FK 11-m."
+    }
+   ]
+  }
+ }
+}

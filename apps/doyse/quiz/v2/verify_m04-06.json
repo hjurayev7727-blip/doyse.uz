@@ -1,0 +1,512 @@
+[
+ {
+  "i": 0,
+  "verdict": "ok",
+  "reason": "13-m. 1-q. 3-gap: oqibat bilan tamomlanadigan jinoyatda vaqt — oqibat payti; boshqa sanalar aniq rad etiladi."
+ },
+ {
+  "i": 1,
+  "verdict": "ok",
+  "reason": "13-m. 1-q. 2-gap: harakat payti; to‘g‘ri."
+ },
+ {
+  "i": 2,
+  "verdict": "ok",
+  "reason": "14-m. 2-q.: real xavf ham yetarli; javob aniq."
+ },
+ {
+  "i": 3,
+  "verdict": "fix",
+  "reason": "Javob variantlar orasida eng qisqasi (22 vs 36–38) — ko‘rinishidan bilinadi; distraktorlar tenglashtirildi. Mazmun 36-m. bo‘yicha to‘g‘ri.",
+  "fix": {
+   "q": "A.ning harakatida JK Maxsus qismidagi modda alomatlari bor, biroq u arzimasligi sababli jamiyat uchun xavf tug‘dirmaydi. Huquqiy oqibat?",
+   "o": [
+    "Jinoyat deb topilmaydi",
+    "Jinoyat deb topiladi",
+    "Jinoyat, jazo yengillashadi",
+    "Jinoyat, jazodan ozod qilinadi"
+   ],
+   "e": "JK 36-m.: alomatlari bo‘lsa-da, kam ahamiyatliligi tufayli ijtimoiy xavfli bo‘lmagan harakat yoki harakatsizlik jinoyat deb topilmaydi."
+  }
+ },
+ {
+  "i": 4,
+  "verdict": "fix",
+  "reason": "«Qurol sotib oldi» — o‘q otar qurolni qonunga xilof egallash o‘zi tamom bo‘lgan jinoyat (247–248-m.) bo‘lishi mumkin; «Tamom bo‘lgan jinoyat» distraktori bahsli bo‘ladi. Qonuniy buyum bilan almashtirildi.",
+  "fix": {
+   "q": "A. qasddan jinoyat sodir etish uchun oshxona pichog‘ini sotib oldi, ammo jinoyatni boshlashidan oldin ichki ishlar xodimlari uni ushlab olishdi. Qilmish qanday baholanadi?",
+   "o": [
+    "Jinoyatga tayyorgarlik",
+    "Jinoyat sodir etishga suiqasd",
+    "Jinoyatdan ixtiyoriy qaytish",
+    "Tamom bo‘lgan jinoyat"
+   ],
+   "e": "JK 25-m. 1-q.: qasddan jinoyat uchun shart-sharoit yaratuvchi qilmish o‘ziga bog‘liq bo‘lmagan holatlarga ko‘ra boshlanguncha to‘xtatilgan — tayyorgarlik."
+  }
+ },
+ {
+  "i": 5,
+  "verdict": "ok",
+  "reason": "25-m. 1-q. «yoki yashirish uchun» — tayyorgarlik; kislota qonuniy narsa, boshqa tarkib yo‘q."
+ },
+ {
+  "i": 6,
+  "verdict": "ok",
+  "reason": "VIII bo‘lim «Harakatsizlik»: shart qilingan harakatni ongli, sust bajarmaslik; yagona javob."
+ },
+ {
+  "i": 7,
+  "verdict": "ok",
+  "reason": "VIII bo‘lim «Tamom bo‘lmagan jinoyat» ixtiyoriy qaytishni ham qamraydi; suiqasd 25-m. 2-q. bo‘yicha o‘zga sabab talab qiladi."
+ },
+ {
+  "i": 8,
+  "verdict": "ok",
+  "reason": "16-m. 2-q.: barcha alomatlar bo‘lishi shart."
+ },
+ {
+  "i": 9,
+  "verdict": "ok",
+  "reason": "14-m. 1-q.: faqat shu Kodeks bilan taqiqlangan qilmish."
+ },
+ {
+  "i": 10,
+  "verdict": "ok",
+  "reason": "VIII bo‘lim «Ko‘pchilik uchun xavfli usul»: o‘t qo‘yish ro‘yxatda; miqdor/til biriktirish/niyat faktlarda yo‘q."
+ },
+ {
+  "i": 11,
+  "verdict": "ok",
+  "reason": "VIII: 300–500 BHM — ko‘p miqdordagi zarar; 320 chegarada emas."
+ },
+ {
+  "i": 12,
+  "verdict": "ok",
+  "reason": "VIII: 30–100 BHM; to‘g‘ri."
+ },
+ {
+  "i": 13,
+  "verdict": "ok",
+  "reason": "VIII: 500 va undan ortiq; to‘g‘ri."
+ },
+ {
+  "i": 14,
+  "verdict": "ok",
+  "reason": "VIII: ancha miqdor 100–300; to‘g‘ri."
+ },
+ {
+  "i": 15,
+  "verdict": "ok",
+  "reason": "VIII: 150 — 100–300 oralig‘ida, chegarada emas."
+ },
+ {
+  "i": 16,
+  "verdict": "ok",
+  "reason": "14-m. 2-q. — ijtimoiy xavfli qilmish; modda 2 qismdan iborat. (Eslatma: #2 izohi ham «14-m. 2-q.» deb keltiradi.)"
+ },
+ {
+  "i": 17,
+  "verdict": "ok",
+  "reason": "VIII: ko‘p miqdor 300–500; to‘g‘ri (#11 dan boshqa atama — «miqdor»)."
+ },
+ {
+  "i": 18,
+  "verdict": "ok",
+  "reason": "21-m. 1-q.; to‘g‘ri."
+ },
+ {
+  "i": 19,
+  "verdict": "ok",
+  "reason": "14-m. 1-q. belgilari: taqiqlanganlik, aybli, ijtimoiy xavfli, jazo tahdidi; oqibat yo‘q."
+ },
+ {
+  "i": 20,
+  "verdict": "ok",
+  "reason": "13-m. 1-q.: aniqlangan payt asos emas."
+ },
+ {
+  "i": 21,
+  "verdict": "ok",
+  "reason": "VIII «Harakatsizlik»: sust; «faol» — harakat belgisi."
+ },
+ {
+  "i": 22,
+  "verdict": "ok",
+  "reason": "25-m. 1-q. o‘zga sabablar talab; o‘z xohishi bilan to‘xtatish 26-m.; qolgan uchtasi A.ga bog‘liq emas."
+ },
+ {
+  "i": 23,
+  "verdict": "ok",
+  "reason": "36-m.: zararni qoplash sharti yo‘q."
+ },
+ {
+  "i": 24,
+  "verdict": "ok",
+  "reason": "16-m. 1-q.: hukm, jazo, boshqa huquqiy ta’sir chorasi; ma’muriy jarima emas."
+ },
+ {
+  "i": 25,
+  "verdict": "ok",
+  "reason": "36-m. «Kam ahamiyatli qilmishlar»; stemda sinonim, qo‘shni moddalar."
+ },
+ {
+  "i": 26,
+  "verdict": "ok",
+  "reason": "16-m.; stem nomni qisman parafraz qiladi, lekin javob raqam — maqbul."
+ },
+ {
+  "i": 27,
+  "verdict": "ok",
+  "reason": "13-m.; to‘g‘ri."
+ },
+ {
+  "i": 28,
+  "verdict": "ok",
+  "reason": "25-m. (tayyorgarlik va suiqasd); to‘g‘ri."
+ },
+ {
+  "i": 29,
+  "verdict": "ok",
+  "reason": "Ta’riflar JK Sakkizinchi bo‘limida (Maxsus qismdan keyin); boshqa bo‘limlarda ta’rif yo‘q."
+ },
+ {
+  "i": 30,
+  "verdict": "ok",
+  "reason": "21-m. 3-q.: o‘ldirish maqsadi — istash; to‘g‘ri qasd."
+ },
+ {
+  "i": 31,
+  "verdict": "ok",
+  "reason": "21-m. 4-q.: bilgan, istamagan, befarq — ongli yo‘l qo‘yish; umid yo‘q."
+ },
+ {
+  "i": 32,
+  "verdict": "ok",
+  "reason": "22-m. 2-q.: ko‘zi yetgan, mahoratiga asossiz umid — o‘z-o‘ziga ishonish. Javob uzunligi atama tabiatidan."
+ },
+ {
+  "i": 33,
+  "verdict": "ok",
+  "reason": "22-m. 3-q.: ko‘zi yetmagan, lekin lozim va mumkin (dam olish maskani yonida)."
+ },
+ {
+  "i": 34,
+  "verdict": "ok",
+  "reason": "24-m. 2-variant: ko‘zi yetmagan, yetishi mumkin va lozim emas."
+ },
+ {
+  "i": 35,
+  "verdict": "fix",
+  "reason": "Javob atamasi o‘zagi («qasddan») savolda; JK atamasi «badanga og‘ir shikast yetkazish» («tan jarohati» emas).",
+  "fix": {
+   "q": "A. B.ning badaniga og‘ir shikast yetkazishni istab, uni urdi; B.ning o‘limini istamagan, ammo uni oldindan ko‘ra bilishi lozim va mumkin edi. B. vafot etdi (104-m. 3-q. «d»). Jinoyat qanday topiladi?",
+   "o": [
+    "Qasddan sodir etilgan deb",
+    "Ehtiyotsizlikda sodir etilgan deb",
+    "Ikki alohida jinoyat deb",
+    "Aybsiz sodir etilgan deb"
+   ],
+   "e": "JK 23-m.: qasddan jinoyatdan ehtiyotsizlikda og‘irroq oqibat kelib, qonun uni qattiqroq javobgarlik bilan bog‘lasa — jinoyat qasddan sodir etilgan."
+  }
+ },
+ {
+  "i": 36,
+  "verdict": "fix",
+  "reason": "«Murakkab aybli jinoyat bo‘lmaydi» bahsli: ruhiy munosabat baribir qasd+ehtiyotsizlik, 23-m. faqat baholash qoidasini beradi; savol esa qanday baholanishini so‘rab, javob buni aytmaydi. 23-m. qo‘llanilishiga qayta qaratildi.",
+  "fix": {
+   "q": "A.ning qasddan qilmishidan ehtiyotsizlik orqasida qo‘shimcha zararli natija kelib chiqdi, ammo tegishli modda bu natija uchun javobgarlikni kuchaytirmagan. JK 23-moddasi qoidasi:",
+   "o": [
+    "Bu holatga qo‘llanilmaydi",
+    "Bu holatga qo‘llaniladi",
+    "Sud ixtiyori bilan qo‘llanadi",
+    "Faqat og‘ir jinoyatda qo‘llanadi"
+   ],
+   "e": "JK 23-m.: qoida faqat qonun ehtiyotsizlikda kelgan oqibatli qilmishni qattiqroq javobgarlik bilan bog‘lagan bo‘lsa qo‘llanadi; bu yerda shart yo‘q."
+  }
+ },
+ {
+  "i": 37,
+  "verdict": "ok",
+  "reason": "24-m. 1-variant: anglamagan, anglashi mumkin va lozim emas."
+ },
+ {
+  "i": 38,
+  "verdict": "ok",
+  "reason": "22-m. 2-q.: signalga asossiz umid, ehtiyot chorasiga (ko‘zgu) ongli rioya qilmaslik."
+ },
+ {
+  "i": 39,
+  "verdict": "ok",
+  "reason": "21-m. 4-q.: baribir — ongli yo‘l qo‘yish; asossiz umid yo‘q."
+ },
+ {
+  "i": 40,
+  "verdict": "ok",
+  "reason": "20-m.: qasd yoki ehtiyotsizlik bo‘lmasa aybdor emas."
+ },
+ {
+  "i": 41,
+  "verdict": "ok",
+  "reason": "22-m. 3-q.: o‘ylamagan (ko‘zi yetmagan), ammo ko‘rib turgani uchun lozim va mumkin edi."
+ },
+ {
+  "i": 42,
+  "verdict": "ok",
+  "reason": "21-m. 4-q.; to‘g‘ri. Eslatma: izoh «3-q. — to‘g‘ri qasd» deb #43 javobini aytadi; egri qasd fakti 4 savolda (#31,#39,#42,#49)."
+ },
+ {
+  "i": 43,
+  "verdict": "ok",
+  "reason": "21-m. 3-q.; to‘g‘ri (#42 bilan oyna-juft)."
+ },
+ {
+  "i": 44,
+  "verdict": "ok",
+  "reason": "21-m. 2-q.; to‘g‘ri."
+ },
+ {
+  "i": 45,
+  "verdict": "ok",
+  "reason": "22-m. 3-q.; to‘g‘ri. Eslatma: izoh #46 javobini (2-q.) aytadi."
+ },
+ {
+  "i": 46,
+  "verdict": "ok",
+  "reason": "22-m. 2-q.; to‘g‘ri (#45 bilan oyna-juft)."
+ },
+ {
+  "i": 47,
+  "verdict": "ok",
+  "reason": "20-m.: qasd yoki ehtiyotsizlik — ikki shakl."
+ },
+ {
+  "i": 48,
+  "verdict": "ok",
+  "reason": "24-m.: «yoki» bilan ikki muqobil holat."
+ },
+ {
+  "i": 49,
+  "verdict": "ok",
+  "reason": "21-m. 4-q.: istash — to‘g‘ri qasd belgisi (3-q.)."
+ },
+ {
+  "i": 50,
+  "verdict": "ok",
+  "reason": "22-m. 2-q.: umid ASOSSIZ bo‘lishi kerak."
+ },
+ {
+  "i": 51,
+  "verdict": "ok",
+  "reason": "24-m.: aybsiz zarar — ayb shakli emas; qolganlari 21–22-m."
+ },
+ {
+  "i": 52,
+  "verdict": "ok",
+  "reason": "23-m.: qo‘shimcha oqibatga ehtiyotsizlik; istash emas."
+ },
+ {
+  "i": 53,
+  "verdict": "ok",
+  "reason": "VIII «G‘arazgo‘ylik niyatlari»: moddiy/mulkiy foyda yoki xarajatdan qutilish; qasos yo‘q. («a»:«20» o‘rniga VIII bo‘limga ishora to‘g‘riroq.)"
+ },
+ {
+  "i": 54,
+  "verdict": "ok",
+  "reason": "22-m. 3-q.: beparvolikda ko‘zi yetmaydi; boshqalarida ko‘zi yetish bor."
+ },
+ {
+  "i": 55,
+  "verdict": "ok",
+  "reason": "20-m. «Aybning shakllari»; to‘g‘ri."
+ },
+ {
+  "i": 56,
+  "verdict": "ok",
+  "reason": "21-m.; to‘g‘ri."
+ },
+ {
+  "i": 57,
+  "verdict": "ok",
+  "reason": "22-m.; to‘g‘ri."
+ },
+ {
+  "i": 58,
+  "verdict": "ok",
+  "reason": "23-m.; stemda nomsiz tavsif."
+ },
+ {
+  "i": 59,
+  "verdict": "ok",
+  "reason": "24-m.; to‘g‘ri."
+ },
+ {
+  "i": 60,
+  "verdict": "ok",
+  "reason": "17-m. 2-q. (2023-yil tahriri): 164-m. — 14 yosh; A. to‘lmagan."
+ },
+ {
+  "i": 61,
+  "verdict": "ok",
+  "reason": "17-m. 2-q.: 169-m. butunlay 14 yosh ro‘yxatida."
+ },
+ {
+  "i": 62,
+  "verdict": "ok",
+  "reason": "168-m. 2- va 3-q. ro‘yxatlarida yo‘q — 16 yosh (1-q.)."
+ },
+ {
+  "i": 63,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri (126¹-m. 3-q. ikkala ro‘yxatda yo‘q — 16 yosh). Terminologiya: «tan jarohati» o‘rniga JK atamasi «badanga yengil shikast yetkazish».",
+  "fix": {
+   "q": "15 yoshli A. bir ro‘zg‘orda birga yashaydigan akasiga qasddan badanga yengil shikast yetkazdi; qilmish faqat 126¹-m. 3-q.ga mos. A.:",
+   "o": [
+    "Javobgarlikka tortilmaydi",
+    "Javobgarlikka tortiladi",
+    "Jazosi yarmiga kamaytiriladi",
+    "Faqat 18 yoshdan keyin tortiladi"
+   ],
+   "e": "JK 17-m.: 126¹-m. 4–8-q. — 14 yosh (2-q.), 1–2-q. — 18 yosh (3-q.); 3-q. hech birida yo‘q — 16 yosh (1-q.)."
+  }
+ },
+ {
+  "i": 64,
+  "verdict": "ok",
+  "reason": "17-m. 3-q. (2026-yil tahriri): 127¹-m. — 18 yosh."
+ },
+ {
+  "i": 65,
+  "verdict": "ok",
+  "reason": "18-m. 2-q.: «anglay olmagan YOKI boshqara olmagan» — boshqara olmaslik yetarli; 18¹ emas, chunki to‘liq boshqara olmagan."
+ },
+ {
+  "i": 66,
+  "verdict": "ok",
+  "reason": "18¹-m. 1-q.; ekspertiza aqli raso deb topgan."
+ },
+ {
+  "i": 67,
+  "verdict": "ok",
+  "reason": "18¹-m. 2-q.: jazo bilan birga tibbiy majburlov."
+ },
+ {
+  "i": 68,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri (19-m. 2026-yil tahriri). Terminologiya: JK atamasi «badanga og‘ir shikast yetkazish».",
+  "fix": {
+   "q": "A. giyohvandlik vositasi ta’sirida bo‘lib, B.ning badaniga qasddan og‘ir shikast yetkazdi. A.ning bu holati:",
+   "o": [
+    "Javobgarlikdan ozod qilmaydi",
+    "Javobgarlikdan ozod qiladi",
+    "Javobgarlikni yengillashtiradi",
+    "Faqat tibbiy chora qo‘llashga asos"
+   ],
+   "e": "JK 19-m. (2026-yil tahriri): mastlik, giyohvandlik vositalari, psixotrop moddalar va h.k. ta’sirida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi."
+  }
+ },
+ {
+  "i": 69,
+  "verdict": "ok",
+  "reason": "19-m. (2026-yil tahriri): «aql-irodaga ta’sir etuvchi boshqa moddalar» qo‘shilgan; aqli norasolikka asos emas."
+ },
+ {
+  "i": 70,
+  "verdict": "ok",
+  "reason": "18-m. 2–3-q.: aqli noraso — tibbiy majburlov choralari, jazo emas."
+ },
+ {
+  "i": 71,
+  "verdict": "ok",
+  "reason": "17-m. 4-q.: umumiy qoidalar + Umumiy qism oltinchi bo‘limi xususiyatlari."
+ },
+ {
+  "i": 72,
+  "verdict": "ok",
+  "reason": "17-m. 1-q.: 16 yosh."
+ },
+ {
+  "i": 73,
+  "verdict": "ok",
+  "reason": "17-m. 3-q. (2026): 205–210 → 209 — 18 yosh."
+ },
+ {
+  "i": 74,
+  "verdict": "ok",
+  "reason": "17-m. 2-q.: 137 — 14 yosh."
+ },
+ {
+  "i": 75,
+  "verdict": "ok",
+  "reason": "17-m. 2-q.: 277-m. 2- va 3-q."
+ },
+ {
+  "i": 76,
+  "verdict": "ok",
+  "reason": "17-m. 2-q.: 126¹-m. 4–8-q.; 1–2-q. 18 yosh (3-q.)."
+ },
+ {
+  "i": 77,
+  "verdict": "ok",
+  "reason": "167-m. hech bir ro‘yxatda yo‘q — 16 yosh."
+ },
+ {
+  "i": 78,
+  "verdict": "ok",
+  "reason": "17-m. 3-q. (2026): 276¹⁰ — 18 yosh."
+ },
+ {
+  "i": 79,
+  "verdict": "ok",
+  "reason": "17-m. 3-q.: 279–302 — 18 yosh."
+ },
+ {
+  "i": 80,
+  "verdict": "ok",
+  "reason": "139-m. 2-q. ro‘yxatida yo‘q; 164–166 bor."
+ },
+ {
+  "i": 81,
+  "verdict": "ok",
+  "reason": "222-m. 2-q. (14 yosh); 225, 226, 235 — 3-q. (18 yosh)."
+ },
+ {
+  "i": 82,
+  "verdict": "ok",
+  "reason": "18-m. 2-q. sabablari ro‘yxatida mastlik yo‘q; 19-m."
+ },
+ {
+  "i": 83,
+  "verdict": "ok",
+  "reason": "19-m. (2026) ro‘yxati; kuchli ruhiy hayajonlanish yo‘q."
+ },
+ {
+  "i": 84,
+  "verdict": "ok",
+  "reason": "173-m. faqat 2–3-q. 14 yoshdan; 1-q. — 16 yosh. 277-m. 3-q., 267-m. ro‘yxatda."
+ },
+ {
+  "i": 85,
+  "verdict": "ok",
+  "reason": "17-m. 1-q.: fuqarolik talab qilinmaydi."
+ },
+ {
+  "i": 86,
+  "verdict": "ok",
+  "reason": "17-m.; to‘g‘ri."
+ },
+ {
+  "i": 87,
+  "verdict": "ok",
+  "reason": "18-m. 1-q. aqli rasolik ta’rifi."
+ },
+ {
+  "i": 88,
+  "verdict": "ok",
+  "reason": "18¹-m. (2019-yil kiritilgan); stem modda nomiga yaqin parafraz, lekin javob raqam — maqbul."
+ },
+ {
+  "i": 89,
+  "verdict": "ok",
+  "reason": "Umumiy qism Oltinchi bo‘limi — voyaga yetmaganlar; Yettinchi — tibbiy majburlov."
+ }
+]

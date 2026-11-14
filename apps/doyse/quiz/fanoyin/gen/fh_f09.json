@@ -1,0 +1,887 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Mol-mulk qaysi mulk turiga yoki shakliga mansub?",
+    "cats": [
+     "Xususiy mulk",
+     "Respublika mulki",
+     "Munitsipal mulk",
+     "Birgalikdagi umumiy mulk"
+    ],
+    "cards": [
+     {
+      "t": "A. otasidan meros qolgan hovli joyga yolg‘iz o‘zi egalik qiladi va uni ijaraga bermoqchi.",
+      "c": 0,
+      "e": "Fuqaro o‘ziga qarashli mol-mulkka o‘z xohishicha egalik qiladi, undan foydalanadi va uni tasarruf etadi. Bu fuqaroning xususiy mulki.",
+      "s": ""
+     },
+     {
+      "t": "«Naqsh» MChJ o‘z foydasi hisobidan qurdirgan kulolchilik sexi binosi jamiyat balansida turibdi.",
+      "c": 0,
+      "e": "Yuridik shaxs o‘z mablag‘iga yaratgan yoki olgan mol-mulk uning mulki hisoblanadi. Nodavlat yuridik shaxsning mol-mulki xususiy mulkdir.",
+      "s": ""
+     },
+     {
+      "t": "Tog‘ etagida geologlar yangi oltin konini aniqladi; tuman hokimligi uni «bizniki» deb da’vo qilmoqda.",
+      "c": 1,
+      "e": "Yer osti boyliklari qonunga ko‘ra respublika mulkiga kiradi. Mahalliy hokimlik konni o‘z mulki deb hisoblay olmaydi.",
+      "s": "FK 214-m."
+     },
+     {
+      "t": "Vazirlikka markaziy budjetdan magistral yo‘l qurilishi uchun ajratilgan mablag‘lar uning hisobida turibdi.",
+      "c": 1,
+      "e": "Respublika budjeti mablag‘lari respublika mulki hisoblanadi. Vazirlik ularni mulkdor sifatida emas, belgilangan maqsadda sarflaydi.",
+      "s": "FK 214-m."
+     },
+     {
+      "t": "Tuman kengashi tasdiqlagan mahalliy budjetdan ko‘chalarni yoritish uchun pul ajratildi.",
+      "c": 2,
+      "e": "Mahalliy budjet mablag‘lari ma’muriy-hududiy tuzilmaning mulki, ya’ni munitsipal mulk hisoblanadi.",
+      "s": "FK 215-m."
+     },
+     {
+      "t": "Er-xotin nikohda bo‘lgan davrda maoshlaridan yig‘ib avtomobil sotib olishdi, nikoh shartnomasi tuzilmagan.",
+      "c": 3,
+      "e": "Nikoh davomida orttirilgan mol-mulk, shartnomada boshqacha belgilanmagan bo‘lsa, er-xotinning ulushlari ajratilmagan birgalikdagi mulki bo‘ladi.",
+      "s": "Oila kodeksi 23-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Mulk turini uning tarkibiga moslang",
+    "pairs": [
+     [
+      "Fuqaro yoki nodavlat yuridik shaxsga qarashli mol-mulk",
+      "Xususiy mulk"
+     ],
+     [
+      "Yer, yer osti boyliklari, suvlar, respublika budjeti",
+      "Respublika mulki"
+     ],
+     [
+      "Mahalliy budjet mablag‘lari, kommunal uy-joy fondi",
+      "Munitsipal mulk"
+     ],
+     [
+      "Har bir ishtirokchining hissasi aniqlangan umumiy mulk",
+      "Ulushli mulk"
+     ]
+    ],
+    "e": "Ommaviy mulk respublika va munitsipal mulkdan iborat; xususiy mulk fuqaro va nodavlat yuridik shaxslarga tegishli; umumiy mulk ulushli yoki birgalikda bo‘ladi.",
+    "s": "FK 214-m.; FK 215-m."
+   },
+   {
+    "title": "Mulkiy vakolatni uning mazmuniga moslang",
+    "pairs": [
+     [
+      "Ashyoni amalda o‘z xo‘jaligida saqlab turish",
+      "Egalik qilish"
+     ],
+     [
+      "Ashyodan foydali xususiyatlarini olish",
+      "Foydalanish"
+     ],
+     [
+      "Ashyoning yuridik taqdirini belgilash: sotish, hadya",
+      "Tasarruf etish"
+     ],
+     [
+      "Muassasa mulkdor topshirig‘i doirasida mulkni boshqaradi",
+      "Operativ boshqarish"
+     ]
+    ],
+    "e": "Mulkdorga egalik qilish, foydalanish va tasarruf etish vakolatlari tegishli. Operativ boshqarish — mulkdor bo‘lmagan muassasaning cheklangan ashyoviy huquqi.",
+    "s": "FK 164-m."
+   }
+  ],
+  "duel": [
+   {
+    "q": "Mulk huquqi mulkdorga qaysi uchta vakolatni beradi?",
+    "o": [
+     "Egalik, foydalanish, tasarruf",
+     "Egalik, saqlash va himoya qilish",
+     "Foydalanish, ijaraga berish, garov",
+     "Tasarruf, meros qilish, hadya"
+    ],
+    "c": 0,
+    "e": "Mulk huquqi — shaxsning o‘z mol-mulkiga o‘z xohishicha egalik qilish, undan foydalanish va uni tasarruf etish huquqidir.",
+    "s": "FK 164-m."
+   },
+   {
+    "q": "Ishtirokchilarning hissalari belgilanmagan umumiy mulk qanday ataladi?",
+    "o": [
+     "Birgalikdagi mulk",
+     "Ulushli mulk",
+     "Munitsipal mulk",
+     "Ishonchli boshqaruvdagi mulk"
+    ],
+    "c": 0,
+    "e": "Umumiy mulk ulushli yoki birgalikdagi bo‘ladi. Ulushlar ajratilmagan holat birgalikdagi mulkni anglatadi.",
+    "s": ""
+   },
+   {
+    "q": "Nikoh shartnomasi yo‘q er-xotinning nikoh davomida orttirgan mol-mulki qanday mulk hisoblanadi?",
+    "o": [
+     "Birgalikdagi umumiy mulk",
+     "Faqat erning xususiy mulki",
+     "Ulushli mulk, 70 ga 30 nisbatda",
+     "Mol-mulkni kim to‘lagan bo‘lsa, o‘shaniki"
+    ],
+    "c": 0,
+    "e": "Er-xotinning nikoh davomida orttirgan mol-mulki, nikoh shartnomasida boshqacha belgilanmagan bo‘lsa, ularning birgalikdagi umumiy mulkidir.",
+    "s": "Oila kodeksi 23-m."
+   },
+   {
+    "q": "Ma’muriy-hududiy tuzilma hisobidagi kommunal uy-joy fondi qaysi mulk turiga kiradi?",
+    "o": [
+     "Munitsipal mulk",
+     "Respublika mulki",
+     "Xususiy mulk",
+     "Ulushli umumiy mulk"
+    ],
+    "c": 0,
+    "e": "Mahalliy budjet mablag‘lari, kommunal uy-joy fondi va mahalliy ahamiyatdagi boshqa obyektlar munitsipal mulk tarkibiga kiradi.",
+    "s": "FK 215-m."
+   },
+   {
+    "q": "Xususiy mulk huquqining subyekti kim bo‘la oladi?",
+    "o": [
+     "Fuqarolar va yuridik shaxslar",
+     "Faqat O‘zbekiston fuqarolari",
+     "Faqat davlat organlari",
+     "Faqat yakka tartibdagi tadbirkorlar"
+    ],
+    "c": 0,
+    "e": "Xususiy mulk huquqi fuqarolarga ham, nodavlat yuridik shaxslarga ham tegishli bo‘lishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Ommaviy mulk obyektini fuqaro yoki nodavlat yuridik shaxs mulkiga o‘tkazish jarayoni nima deyiladi?",
+    "o": [
+     "Xususiylashtirish",
+     "Natsionalizatsiya",
+     "Rekvizitsiya",
+     "Musodara"
+    ],
+    "c": 0,
+    "e": "Xususiylashtirishda ommaviy mulk obyekti qonunda belgilangan tartibda xususiy mulkka o‘tadi; natsionalizatsiya buning aksi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolar va yuridik shaxslar mulkini qonun asosida davlat mulkiga aylantirish nima deyiladi?",
+    "o": [
+     "Natsionalizatsiya",
+     "Xususiylashtirish",
+     "Ijaraga olish",
+     "Ishonchli boshqaruv"
+    ],
+    "c": 0,
+    "e": "Natsionalizatsiya faqat qonun asosida, mol-mulk qiymati va boshqa zararlar mulkdorga qoplangan holda amalga oshiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, mol-mulkning tasodifan nobud bo‘lish xavfi kimning zimmasida?",
+    "o": [
+     "Mulkdorning",
+     "Mol-mulkni saqlovchining",
+     "Davlatning",
+     "Sug‘urta tashkilotining"
+    ],
+    "c": 0,
+    "e": "Mol-mulkni saqlash yuki va uning tasodifan nobud bo‘lish yoki shikastlanish xavfi, boshqacha belgilanmagan bo‘lsa, mulkdor zimmasida bo‘ladi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Mahalliy byudjet mablag‘lari qaysi mulk turiga kiradi?",
+    "o": [
+     "Munitsipal mulk",
+     "Respublika mulki",
+     "Xususiy mulk",
+     "Ulushli mulk"
+    ],
+    "e": "Mahalliy byudjet mablag‘lari ma’muriy-hududiy tuzilmalarga tegishli. Shu sababli ular munitsipal mulk tarkibiga kiradi.",
+    "s": "FK 215-m."
+   },
+   {
+    "q": "Davlat muzey fondidagi tarixiy-madaniy boyliklar qaysi mulk turiga kiradi?",
+    "o": [
+     "Respublika mulki",
+     "Munitsipal mulk",
+     "Muzey xodimlarining mulki",
+     "Xususiy mulk"
+    ],
+    "e": "Madaniy va tarixiy boyliklar qonunda respublika mulki tarkibida sanab o‘tilgan.",
+    "s": "FK 214-m."
+   },
+   {
+    "q": "Respublika davlat boshqaruvi organlarining mol-mulki qaysi mulk turiga kiradi?",
+    "o": [
+     "Respublika mulki",
+     "Munitsipal mulk",
+     "Ulushli mulk",
+     "Xususiy mulk"
+    ],
+    "e": "Davlat hokimiyati va boshqaruvi organlarining mol-mulki respublika mulki tarkibiga kiradi.",
+    "s": "FK 214-m."
+   },
+   {
+    "q": "Davlat ulushisiz tuzilgan MChJning mol-mulki qaysi mulk shakliga kiradi?",
+    "o": [
+     "Xususiy mulk",
+     "Ommaviy mulk",
+     "Munitsipal mulk"
+    ],
+    "e": "Nodavlat yuridik shaxsning mol-mulki xususiy mulk hisoblanadi. Uning mulkdori jamiyatning o‘zi.",
+    "s": ""
+   },
+   {
+    "q": "Qonunda boshqacha nazarda tutilmagan bo‘lsa, umumiy mulk qaysi turda bo‘ladi?",
+    "o": [
+     "Ulushli mulk",
+     "Birgalikdagi mulk",
+     "Munitsipal mulk"
+    ],
+    "e": "Birgalikdagi mulk faqat qonunda nazarda tutilgan hollarda vujudga keladi. Qolgan holatlarda umumiy mulk ulushli hisoblanadi.",
+    "s": "FK 216-m."
+   },
+   {
+    "q": "Umumiy mulk huquqi necha mulkdor bo‘lganda vujudga keladi?",
+    "o": [
+     "Ikki va undan ortiq",
+     "Faqat uch va undan ortiq",
+     "Faqat besh va undan ortiq",
+     "Faqat ikki"
+    ],
+    "e": "Ikki yoki undan ortiq shaxsga tegishli mol-mulk ularga umumiy mulk huquqi asosida tegishli bo‘ladi.",
+    "s": "FK 216-m."
+   },
+   {
+    "q": "Nikohgacha turmush o‘rtoqlardan biri orttirgan mol-mulk kimning mulki?",
+    "o": [
+     "Orttirgan turmush o‘rtog‘ining",
+     "Er-xotinning umumiy mulki",
+     "Oilaning ulushli mulki",
+     "Ikkala tomon ota-onasining"
+    ],
+    "e": "Nikohgacha har biriga tegishli bo‘lgan mol-mulk shu turmush o‘rtog‘ining alohida mulki bo‘lib qoladi.",
+    "s": ""
+   },
+   {
+    "q": "Nikoh davrida turmush o‘rtog‘iga meros bo‘lib o‘tgan mol-mulk kimniki?",
+    "o": [
+     "Meros olgan o‘rtoqning",
+     "Er-xotinning umumiy mulki",
+     "Oila a’zolarining ulushli mulki"
+    ],
+    "e": "Nikoh davrida meros yoki hadya tariqasida olingan mol-mulk uni olgan turmush o‘rtog‘ining alohida mulki hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Munitsipal mulk kimga tegishli bo‘ladi?",
+    "o": [
+     "Ma’muriy-hududiy tuzilmaga",
+     "Mahalla fuqarolar yig‘iniga",
+     "Hokimning shaxsan o‘ziga",
+     "Davlat unitar korxonasiga"
+    ],
+    "e": "Munitsipal mulk viloyat, tuman, shahar kabi ma’muriy-hududiy tuzilmalarning mulkidir.",
+    "s": "FK 215-m."
+   },
+   {
+    "q": "Mulk huquqi fuqarolik huquqlarining qaysi turiga kiradi?",
+    "o": [
+     "Ashyoviy huquq",
+     "Majburiyatga oid huquq",
+     "Shaxsiy nomulkiy huquq"
+    ],
+    "e": "Mulk huquqi asosiy ashyoviy huquqdir. Mulkdor ashyoga bevosita hukmronlik qiladi va uni har qanday shaxsdan himoya qiladi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Mulk subyektini mulk turiga moslang",
+    "pairs": [
+     [
+      "Mulkdor — O‘zbekiston Respublikasi",
+      "Respublika mulki"
+     ],
+     [
+      "Mulkdor — viloyat, tuman yoki shahar",
+      "Munitsipal mulk"
+     ],
+     [
+      "Mulkdor — fuqaro yoki nodavlat yuridik shaxs",
+      "Xususiy mulk"
+     ]
+    ]
+   },
+   {
+    "title": "Davlat mol-mulkini egallash asosini moslang",
+    "pairs": [
+     [
+      "Unitar korxona davlat mulkini mustaqil yuritadi",
+      "Xo‘jalik yuritish huquqi"
+     ],
+     [
+      "Muassasa davlat mulkini smeta doirasida ishlatadi",
+      "Operativ boshqarish huquqi"
+     ],
+     [
+      "Tadbirkor davlat binosini haq evaziga vaqtincha oladi",
+      "Ijara shartnomasi"
+     ]
+    ]
+   },
+   {
+    "title": "Umumiy mulkka oid qoidani atamaga moslang",
+    "pairs": [
+     [
+      "Ulush sotilganda qolgan mulkdorlarning ustunligi",
+      "Imtiyozli sotib olish huquqi"
+     ],
+     [
+      "Bir ishtirokchi hissasini natura holida ajratib chiqadi",
+      "Ulushni ajratish"
+     ],
+     [
+      "Umumiy mulk ishtirokchilar o‘rtasida taqsimlanib tugaydi",
+      "Umumiy mulkni bo‘lish"
+     ]
+    ]
+   },
+   {
+    "title": "Mulk shaklini o‘zgartiruvchi holatni atamaga moslang",
+    "pairs": [
+     [
+      "Davlat korxonasi aksiyadorlik jamiyatiga aylantirildi",
+      "Davlat tasarrufidan chiqarish"
+     ],
+     [
+      "Favqulodda holatda mulk qiymati to‘lanib olib qo‘yildi",
+      "Rekvizitsiya"
+     ],
+     [
+      "Sud qarori bilan mulk tekinga davlatga o‘tkazildi",
+      "Musodara"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Ulushli mulk",
+    "b": "Har bir egasining hissasi aniq belgilangan umumiy egalik",
+    "s": "FK 216-m."
+   },
+   {
+    "a": "Birgalikdagi mulk",
+    "b": "Egalarining hissalari oldindan belgilanmagan umumiy egalik",
+    "s": "FK 216-m."
+   },
+   {
+    "a": "Mulkdor",
+    "b": "Ashyoga egalik, foydalanish va tasarruf vakolatlari sohibi",
+    "s": "FK 164-m."
+   },
+   {
+    "a": "Munitsipal mulk",
+    "b": "Viloyat, tuman yoki shaharga qarashli boyliklar",
+    "s": "FK 215-m."
+   },
+   {
+    "a": "Xususiy mulk",
+    "b": "Fuqaro yoki nodavlat yuridik shaxsga tegishli boylik",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Mol-mulk qaysi mulk rejimiga bo‘ysunadi?",
+    "cats": [
+     "Ulushli mulk",
+     "Birgalikdagi mulk",
+     "Bir mulkdorning alohida mulki"
+    ],
+    "cards": [
+     {
+      "t": "A. Ikki aka-uka otasidan qolgan uyni meros sifatida teng hissalarda qabul qilib oldi.",
+      "c": 0,
+      "e": "Merosni bir necha merosxo‘r qabul qilganda mol-mulk ularning umumiy mulkiga o‘tadi. Bunda har birining hissasi aniqlangan bo‘ladi.",
+      "s": "FK 216-m."
+     },
+     {
+      "t": "A. Uch tadbirkor mablag‘ qo‘shib yuk mashinasi oldi va hissalarni 50, 30, 20 foiz deb shartnomaga yozdi.",
+      "c": 0,
+      "e": "Hissalar kelishuvda aniq belgilangan. Bu ulushli mulkning bevosita belgisidir.",
+      "s": "FK 216-m."
+     },
+     {
+      "t": "A. Ikki qo‘shni hamkorlikda generator sotib oldi, ammo kimga qancha hissa tegishini kelishmadi.",
+      "c": 0,
+      "e": "Qonunda boshqacha nazarda tutilmagan bo‘lsa, umumiy mulk ulushli hisoblanadi. Hissalar aniqlanmagan bo‘lsa, ular teng deb olinadi.",
+      "s": "FK 216-m."
+     },
+     {
+      "t": "A. Er-xotin nikoh davrida ish haqlari hisobiga kvartira oldi, nikoh shartnomasi tuzilmagan.",
+      "c": 1,
+      "e": "Nikoh davrida orttirilgan mol-mulk er-xotinning umumiy mulki hisoblanadi. Nikoh shartnomasi bu rejimni o‘zgartirmagan.",
+      "s": "Oila kodeksi 23-m."
+     },
+     {
+      "t": "A. Xotin nikoh davrida tadbirkorlikdan topgan daromadini bank omonatiga qo‘ydi.",
+      "c": 1,
+      "e": "Nikoh davrida har birining tadbirkorlikdan olgan daromadi ham er-xotinning umumiy mulki tarkibiga kiradi.",
+      "s": "Oila kodeksi 23-m."
+     },
+     {
+      "t": "A. Er-xotin nikoh davrida umumiy pulga avtomobil olib, uni faqat er nomiga rasmiylashtirdi.",
+      "c": 1,
+      "e": "Umumiy mablag‘ga olingan mol-mulk kimning nomiga rasmiylashtirilganidan qat’i nazar er-xotinning umumiy mulki bo‘ladi.",
+      "s": "Oila kodeksi 23-m."
+     },
+     {
+      "t": "A. Ayol turmushga chiqishidan ikki yil oldin o‘z mablag‘iga uy sotib olgan edi.",
+      "c": 2,
+      "e": "Nikohgacha orttirilgan mol-mulk shu turmush o‘rtog‘ining alohida mulki bo‘lib qoladi.",
+      "s": ""
+     },
+     {
+      "t": "A. Er nikoh davrida otasidan hadya sifatida avtomobil oldi.",
+      "c": 2,
+      "e": "Nikoh davrida hadya tariqasida olingan mol-mulk uni olgan turmush o‘rtog‘ining alohida mulki hisoblanadi.",
+      "s": ""
+     },
+     {
+      "t": "A. Xotin nikoh davrida bobosidan meros qolgan kitoblar to‘plamini qabul qildi.",
+      "c": 2,
+      "e": "Meros tariqasida olingan mol-mulk nikoh davrida olingan bo‘lsa ham merosxo‘r turmush o‘rtog‘ining alohida mulki bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "A. Turmush qurmagan fuqaro hech kim bilan sheriklik qilmay, o‘z mablag‘iga ustaxona qurdi.",
+      "c": 2,
+      "e": "Mulkdor bitta shaxs bo‘lgani uchun umumiy mulk vujudga kelmaydi. Ustaxona shu fuqaroning alohida mulki hisoblanadi.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Umumiy mulk qaysi turlarga bo‘linadi?",
+   "o": [
+    "Xususiy va ommaviy mulk",
+    "Respublika va munitsipal mulk",
+    "Ulushli va birgalikdagi mulk",
+    "Shaxsiy va jamoa mulki"
+   ],
+   "c": 2,
+   "e": "Mol-mulk ikki yoki bir necha shaxs mulkida bo‘lsa, umumiy mulk vujudga keladi. Ishtirokchilarning ulushlari belgilangan bo‘lsa — ulushli, belgilanmagan bo‘lsa — birgalikdagi mulk.",
+   "s": "FK 216-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulk ishtirokchilari umumiy uydan foydalanish tartibi bo‘yicha kelisha olmadi. Bu tartib qanday belgilanadi?",
+   "o": [
+    "Eng katta ulush egasining qarori bilan",
+    "Sud belgilaydigan tartibda",
+    "Notarius belgilaydigan tartibda",
+    "Mahalla fuqarolar yig‘inining qarori bilan"
+   ],
+   "c": 1,
+   "e": "Ulushli mulkka egalik qilish va undan foydalanish barcha ishtirokchilar kelishuvi bilan, kelishuvga erishilmasa — sud belgilaydigan tartibda amalga oshiriladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Mulkdor o‘z mol-mulkiga nisbatan qonunga zid bo‘lgan va boshqa shaxslarning huquqlarini buzadigan harakatlarni ham amalga oshirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Mulkdor o‘z mol-mulkiga nisbatan o‘z xohishiga ko‘ra har qanday harakatni qila oladi, biroq bu harakatlar qonunga zid bo‘lmasligi va boshqa shaxslarning huquq va manfaatlarini buzmasligi lozim.",
+   "s": "FK 164-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulkdagi binoni saqlash va soliq to‘lash xarajatlarini, kelishuvda boshqacha belgilanmagan bo‘lsa, ishtirokchilar qanday ko‘taradi?",
+   "o": [
+    "Teng miqdorda, ulushdan qat’i nazar",
+    "Faqat binodan amalda foydalanuvchi",
+    "Eng katta ulush egasi to‘liq",
+    "O‘z ulushiga mutanosib ravishda"
+   ],
+   "c": 3,
+   "e": "Har bir ishtirokchi umumiy mol-mulkka oid soliq, yig‘im va boshqa to‘lovlarni, shuningdek uni saqlash xarajatlarini o‘z ulushiga mutanosib ravishda to‘laydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "A. va B. aka-uka ota-onasidan meros qolgan uyga teng ulushlarda egalik qiladi. A. ukasi B.ning roziligini olmasdan butun uyni qo‘shnisi V.ga sotib, pulni o‘zi oldi. B. bundan xabar topib, advokatga murojaat qildi. Vaziyatni to‘g‘ri baholang.",
+   "o": [
+    "Butun uyni sotish uchun B.ning ham roziligi zarur edi",
+    "A. katta aka bo‘lgani uchun uyni yolg‘iz sotishga haqli edi",
+    "Bitim haqiqiy, B. faqat V.dan ijara haqi talab qila oladi",
+    "Meros uyni ishtirokchilar umuman sota olmaydi"
+   ],
+   "c": 0,
+   "e": "Ulushli mulkdagi mol-mulk barcha ishtirokchilarning kelishuvi bilan tasarruf etiladi; har bir ishtirokchi esa faqat o‘z ulushini, imtiyozli sotib olish huquqiga rioya qilib, tasarruf eta oladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulkdagi bog‘dan olingan hosil, kelishuvda boshqacha belgilanmagan bo‘lsa, qanday taqsimlanadi?",
+   "o": [
+    "Ishtirokchilar ulushiga mutanosib ravishda",
+    "Hosilni yig‘ib olgan ishtirokchiga to‘liq",
+    "Ishtirokchilar soniga qarab teng",
+    "Bog‘ni parvarish qilgan ishtirokchiga to‘liq"
+   ],
+   "c": 0,
+   "e": "Umumiy mol-mulkdan foydalanishdan olingan hosil, mahsulot va daromadlar umumiy mulk tarkibiga kiradi va ishtirokchilar o‘rtasida ulushiga mutanosib taqsimlanadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Birgalikdagi mulk ishtirokchilari, kelishuvda boshqacha nazarda tutilmagan bo‘lsa, umumiy mol-mulkka birgalikda egalik qiladi va undan birgalikda foydalanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Birgalikdagi mulkda ulushlar oldindan belgilanmaydi, shu bois egalik va foydalanish ishtirokchilar tomonidan birgalikda amalga oshiriladi, agar kelishuvda boshqacha tartib bo‘lmasa.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulk ishtirokchisi boshqalarning roziligi bilan va o‘z hisobidan umumiy uyni ajratib bo‘lmaydigan tarzda yaxshiladi. U qanday huquqqa ega bo‘ladi?",
+   "o": [
+    "Faqat sarflangan mablag‘ni foizi bilan qaytarishni talab qilish",
+    "Yaxshilangan qismni o‘z xususiy mulki sifatida ro‘yxatdan o‘tkazish",
+    "Umumiy mulkdagi ulushini mos ravishda ko‘paytirishni talab qilish",
+    "Boshqa ishtirokchilarni mulkdan chiqarib yuborishni talab qilish"
+   ],
+   "c": 2,
+   "e": "Belgilangan tartibda, o‘z hisobidan amalga oshirilgan ajratib bo‘lmaydigan yaxshilanishlar ishtirokchiga umumiy mulkdagi ulushini mos ravishda oshirish huquqini beradi.",
+   "s": "FK 217-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Fuqaro mas’uliyati cheklangan jamiyatning ustav fondiga hissa sifatida avtomobil berdi. Avtomobilga nisbatan mulk huquqi kimga tegishli bo‘ladi?",
+   "o": [
+    "Jamiyatning o‘ziga",
+    "Hissani bergan fuqaroga",
+    "Jamiyat ishtirokchilarining umumiy mulkiga",
+    "Jamiyat direktoriga"
+   ],
+   "c": 0,
+   "e": "Xo‘jalik jamiyatiga ishtirokchilar hissa sifatida bergan mol-mulk yuridik shaxsning mulki bo‘ladi; ishtirokchilar esa jamiyatga nisbatan majburiyat huquqlariga ega bo‘ladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Er-xotindan biri nikoh davomida ota-onasidan hadya sifatida olgan mol-mulk ularning birgalikdagi umumiy mulkiga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Nikohgacha bo‘lgan, shuningdek nikoh davomida hadya yoki meros tariqasida olingan mol-mulk er-xotinning har birining shaxsiy mulki hisoblanadi.",
+   "s": "Oila kodeksi 24-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Nikoh shartnomasi tuzilmagan er-xotinning umumiy mol-mulki bo‘linayotganda, qoida tariqasida, ularning ulushlari qanday e’tirof etiladi?",
+   "o": [
+    "Erning ulushi ko‘proq",
+    "Daromadi ko‘p tomonning ulushi ko‘proq",
+    "Bolalar qolgan tomonning ulushi ko‘proq",
+    "Teng"
+   ],
+   "c": 3,
+   "e": "Er-xotinning umumiy mol-mulkini bo‘lishda, shartnomada boshqacha belgilanmagan bo‘lsa, ulushlar teng deb e’tirof etiladi; sud alohida hollarda bundan chetga chiqishi mumkin.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulk ishtirokchisi ulushini natura holida ajratib berishni talab qildi, ammo bu umumiy mol-mulkka nomutanosib zarar yetkazadi. U nima talab qilishga haqli?",
+   "o": [
+    "Mol-mulkni majburan kim oshdi savdosiga qo‘yishni",
+    "Ulushi qiymatini boshqa ishtirokchilar to‘lashini",
+    "Boshqa ishtirokchilarning ulushlarini tekin olishni",
+    "Hech narsa: ajratish talabi butunlay rad etiladi"
+   ],
+   "c": 1,
+   "e": "Ulushni natura holida ajratish qonunga ko‘ra yo‘l qo‘yilmasa yoki mol-mulkka nomutanosib zarar yetkazsa, ajralib chiquvchi ishtirokchi ulushi qiymatini to‘lashni talab qilishga haqli.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Ulushli mulkdagi ulush ochiq kim oshdi savdosida sotilganda ham qolgan ishtirokchilarning imtiyozli sotib olish huquqi qo‘llaniladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Imtiyozli sotib olish huquqi ulush begona shaxsga sotilganda amal qiladi, biroq ochiq kim oshdi savdosida sotish hollari bundan mustasno.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "K. va L. kvartiraga teng ulushlarda egalik qiladi. K. o‘z ulushini L.ga xabar bermasdan begona shaxs Z.ga sotdi. L. bundan bir hafta o‘tib xabar topdi va ulushni o‘zi sotib olmoqchi. L.ning to‘g‘ri huquqiy imkoniyati qaysi?",
+   "o": [
+    "Bitimni o‘z-o‘zidan haqiqiy emas deb, Z.ni chiqarib yuborish",
+    "K.dan faqat ma’naviy zararni undirish, boshqa yo‘l yo‘q",
+    "Sud orqali xaridor huquq va majburiyatlarini o‘ziga o‘tkazish",
+    "Z.ning ulushini bozor narxidan arzonga majburan olish"
+   ],
+   "c": 2,
+   "e": "Imtiyozli sotib olish huquqi buzilsa, boshqa ishtirokchi uch oy ichida sud tartibida xaridorning huquq va majburiyatlarini o‘ziga o‘tkazishni talab qilishi mumkin.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Davlat muassasasi mulkdor tomonidan unga biriktirilgan mol-mulkka nisbatan qanday ashyoviy huquqqa ega?",
+   "o": [
+    "Xo‘jalik yuritish huquqi",
+    "Operativ boshqarish huquqi",
+    "Mulk huquqi",
+    "Umrbod meros qilib egalik qilish huquqi"
+   ],
+   "c": 1,
+   "e": "Muassasa biriktirilgan mol-mulkka qonun, faoliyat maqsadlari, mulkdor topshiriqlari va mol-mulk vazifasi doirasida operativ boshqarish huquqi asosida egalik qiladi va foydalanadi.",
+   "s": "",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "9-bob. Deklaratsiyadagi «xususiy mulk»",
+  "intro": "Ertalab M.R. va B.T. J.K. efirida ko‘rsatilgan bojxona deklaratsiyasi nusxasini stolga yoyishdi: qadimiy ko‘za «xususiy mulk» deb rasmiylashtirilgan, sotuvchi grafasida esa D.A.ning imzosi turardi. Shu payt S.O. hokimlik arxividan «Bozorchi» ombori aslida tumanga qarashli bino ekanini ko‘rsatuvchi ijara shartnomasini olib keldi. Ko‘p o‘tmay N.Q. qo‘ng‘iroq qilib, ukasi bobodan qolgan ustaxonani undan bexabar kimgadir ijaraga bermoqchi ekanini xavotir bilan aytdi. B.T. qalamni qo‘yib: «Avval har bir buyum kimniki — davlatnikimi, tumannikimi, xususiymi yoki umumiy — shuni aniqlaymiz», dedi.",
+  "outro": "Kechqurun S.O. arxivdan yana bir qog‘oz topdi: ombor binosi uch yil oldin hokimlikning hech qanday qarorisiz «Bozorchi»ga sotilgan, xarid shartnomasida esa uning o‘z imzosi turardi.",
+  "qs": [
+   {
+    "q": "Ko‘za tubida davlat muzeyi inventar raqami bor. B.T. M.R.dan so‘radi: muzey fondidagi tarixiy qadriyat qaysi mulk turiga kiradi?",
+    "o": [
+     "Respublika mulki",
+     "Munitsipal mulk",
+     "Xususiy mulk",
+     "Ulushli umumiy mulk"
+    ],
+    "e": "Davlat tarixiy va madaniy qadriyatlari qonunga ko‘ra respublika mulki hisoblanadi; deklaratsiyadagi yozuvdan qat’i nazar, ular D.A.ning xususiy mulki bo‘la olmaydi.",
+    "s": "FK 214-m."
+   },
+   {
+    "q": "D.A.ning vakili: «Ko‘zaning egasi muzey direktori, u bilan kelishib olamiz», dedi. Respublika mulki bo‘yicha mulkdor aslida kim?",
+    "o": [
+     "O‘zbekiston Respublikasi",
+     "Muzey direktori shaxsan",
+     "Muzey jamoasi a’zolari",
+     "Tuman hokimligi"
+    ],
+    "e": "Respublika mulkining subyekti — davlatning o‘zi. Direktor faqat mansabdor shaxs, muzey esa mulkka cheklangan ashyoviy huquq asosida egalik qiladi.",
+    "s": "FK 214-m."
+   },
+   {
+    "q": "Muzey davlat muassasasi ekani aniqlandi. B.T. so‘radi: muzey o‘z fondidagi ko‘zaga qanday ashyoviy huquq asosida egalik qilgan?",
+    "o": [
+     "Operativ boshqarish huquqi",
+     "Xususiy mulk huquqi",
+     "Ulushli mulk huquqi",
+     "Servitut huquqi"
+    ],
+    "e": "Davlat muassasasi mulkdor biriktirgan mol-mulkka operativ boshqarish huquqi asosida egalik qiladi; mulkdor esa davlat bo‘lib qolaveradi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. deklaratsiyani ko‘rsatib: «Davlat organi ko‘zani xususiy mulk deb rasmiylashtirgan», dedi. Bu yozuv ko‘zaning mulk turini o‘zgartiradimi?",
+    "o": [
+     "Yo‘q, deklaratsiya mulkni o‘tkazmaydi",
+     "Ha, bojxona hujjati mulkni o‘tkazadi",
+     "Ha, agar bojxona to‘lovi to‘langan bo‘lsa",
+     "Ha, agar ko‘za chegaradan o‘tgan bo‘lsa"
+    ],
+    "e": "Deklaratsiya tovarni bojxonaga ma’lum qilish hujjati, mulk huquqini vujudga keltiruvchi asos emas. Respublika mulki faqat qonunda belgilangan tartibda boshqa shaxsga o‘tadi.",
+    "s": ""
+   },
+   {
+    "q": "D.A.: «Ko‘za mening omborimda turgan edi, demak uni sotishga haqim bor», dedi. Mol-mulkni tasarruf etish vakolati kimga tegishli?",
+    "o": [
+     "Mulkdorga",
+     "Mol-mulkni saqlovchiga",
+     "Mol-mulkni tashuvchiga",
+     "Mol-mulk turgan joy egasiga"
+    ],
+    "e": "Mulk huquqi mulkdorga egalik qilish, foydalanish va tasarruf etish vakolatlarini beradi; ombor egasi yoki saqlovchi bo‘lish ko‘zani sotish huquqini bermaydi.",
+    "s": "FK 164-m."
+   },
+   {
+    "q": "Kolleksioner ko‘zani uning muzeydan o‘g‘irlanganini bilmay D.A.dan sotib olgan. Davlat ko‘zani undan talab qilib ola oladimi?",
+    "o": [
+     "Ha, u egasi xohishidan tashqari chiqqan",
+     "Yo‘q, insofli oluvchidan talab qilinmaydi",
+     "Faqat kolleksioner rozi bo‘lsa",
+     "Faqat ko‘za chet elga chiqmagan bo‘lsa"
+    ],
+    "e": "Mol-mulk egasining irodasiga zid ravishda, masalan o‘g‘irlash yo‘li bilan egalikdan chiqqan bo‘lsa, uni hatto insofli egallovchidan ham talab qilib olish mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Ombordagi naqshli lagan va kosalarni «Bozorchi» MChJ o‘z mablag‘iga qonuniy sotib olgan. Ular qaysi mulk shakliga kiradi?",
+    "o": [
+     "Xususiy mulk",
+     "Ommaviy mulk",
+     "Munitsipal mulk",
+     "Birgalikdagi mulk"
+    ],
+    "e": "Nodavlat yuridik shaxs o‘z mablag‘iga qonuniy orttirgan mol-mulk xususiy mulk hisoblanadi; xususiy mulk subyekti fuqaro ham, yuridik shaxs ham bo‘la oladi.",
+    "s": "FK 207-m."
+   },
+   {
+    "q": "S.O. aniqladi: D.A. ombor ijarasi uchun pulni tuman budjetiga to‘lagan. Mahalliy budjet mablag‘lari qaysi mulk turiga mansub?",
+    "o": [
+     "Munitsipal mulkka",
+     "Respublika mulkiga",
+     "Hokimlik xodimlari mulkiga",
+     "Ijarachining mulkiga"
+    ],
+    "e": "Mahalliy budjet mablag‘lari ma’muriy-hududiy tuzilmalar mulki, ya’ni munitsipal mulk tarkibiga kiradi; ular xodimlarning shaxsiy mulki emas.",
+    "s": "FK 215-m."
+   },
+   {
+    "q": "Ombor binosi tumanning munitsipal mulki ekan. Uni «Bozorchi»ga ijaraga berish to‘g‘risidagi qarorni mulkdor nomidan kim qabul qilishi kerak edi?",
+    "o": [
+     "Mahalliy hokimiyat organi",
+     "Respublika hukumati",
+     "Ombor mudiri",
+     "Tuman sudi"
+    ],
+    "e": "Munitsipal mulkka nisbatan mulkdor vakolatlarini tegishli mahalliy davlat hokimiyati organlari amalga oshiradi; sud nizoni hal qiladi, mulkni tasarruf etmaydi.",
+    "s": "FK 215-m."
+   },
+   {
+    "q": "S.O. ombor yonidagi daryo tuman hududida oqqani uchun uning suvi tumanning munitsipal mulki, deb hisobladi. Qonunga ko‘ra suv qaysi mulkka kiradi?",
+    "o": [
+     "Respublika mulkiga",
+     "Munitsipal mulkka",
+     "Qirg‘oqdagi yer egalari mulkiga",
+     "Ombor egasining mulkiga"
+    ],
+    "e": "Yer, yer osti boyliklari, suvlar va boshqa tabiiy zaxiralar respublika mulki hisoblanadi; ular joylashgan hudud ularni munitsipal mulkka aylantirmaydi.",
+    "s": "FK 214-m."
+   },
+   {
+    "q": "N.Q. va ukasi bobodan qolgan ustaxonani vasiyatga ko‘ra teng yarmidan meros qilib olgan. Ustaxona ularga qanday mulk huquqi asosida tegishli?",
+    "o": [
+     "Ulushli umumiy mulk",
+     "Birgalikdagi umumiy mulk",
+     "Munitsipal mulk",
+     "Har birining alohida mulki"
+    ],
+    "e": "Ishtirokchilarning ulushlari belgilangan umumiy mulk ulushli mulk hisoblanadi; bu holda ulushlar vasiyat bilan teng belgilangan.",
+    "s": "FK 216-m."
+   },
+   {
+    "q": "Ukasi: «Ustaxona umumiy, demak ulush yo‘q, hammasi birgalikda», dedi. Qonunga ko‘ra umumiy mulk qachon birgalikdagi mulk bo‘ladi?",
+    "o": [
+     "Qonunda nazarda tutilgan hollarda",
+     "Ishtirokchilar qarindosh bo‘lsa",
+     "Mol-mulk ko‘chmas bo‘lsa",
+     "Ishtirokchilar ikkitadan ko‘p bo‘lsa"
+    ],
+    "e": "Umumiy mulk, qoida tariqasida, ulushli bo‘ladi; birgalikdagi mulk faqat qonunda nazarda tutilgan hollarda, masalan er-xotin mulkida vujudga keladi.",
+    "s": "FK 216-m."
+   },
+   {
+    "q": "Ukasi ustaxonani opasidan bexabar «Bozorchi»ga omborxona sifatida ijaraga bermoqchi. Ulushli mulkni tasarruf etish qanday amalga oshiriladi?",
+    "o": [
+     "Barcha ishtirokchilar kelishuvi bilan",
+     "Katta ulush egasining qarori bilan",
+     "Ishtirokchilardan istalganining xohishi bilan",
+     "Hokimlik ruxsati bilan"
+    ],
+    "e": "Ulushli mulkdagi mol-mulkni tasarruf etish barcha ishtirokchilar kelishuvi bilan amalga oshiriladi; bir ishtirokchi butun ustaxonani o‘zicha ijaraga bera olmaydi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. va qo‘shni kulol birgalikda bitta katta pech sotib olishdi; pechni qismlarga ajratib bo‘lmaydi. Unga nisbatan qanday huquq vujudga keladi?",
+    "o": [
+     "Umumiy mulk huquqi",
+     "Birinchi to‘laganning mulki",
+     "Ko‘proq to‘laganning mulki",
+     "Munitsipal mulk huquqi"
+    ],
+    "e": "Bo‘linmaydigan mol-mulk ikki yoki bir necha shaxs mulkiga tushganda umumiy mulk vujudga keladi; har birining hissasi ulushni aniqlashda hisobga olinadi.",
+    "s": "FK 216-m."
+   },
+   {
+    "q": "J.K. efirda: «Davlat mulki doim ustun, xususiy mulk esa ikkinchi darajali himoyada», dedi. B.T. buni rad etdi. Nega?",
+    "o": [
+     "Mulk shakllari baravar muhofaza qilinadi",
+     "Davlat mulki umuman himoya qilinmaydi",
+     "Xususiy mulk davlat mulkidan ustun turadi",
+     "Munitsipal mulk hammasidan ustun turadi"
+    ],
+    "e": "Davlat barcha mulk shakllarining teng huquqliligini va huquqiy jihatdan baravar muhofaza qilinishini kafolatlaydi; xususiy mulk ham daxlsiz va davlat himoyasida.",
+    "s": ""
+   }
+  ]
+ }
+}

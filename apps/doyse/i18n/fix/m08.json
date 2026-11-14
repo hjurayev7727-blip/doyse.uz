@@ -1,0 +1,181 @@
+{
+ "mission": "m08",
+ "items": [
+  {
+   "id": "m08c_4",
+   "verdict": "fixed",
+   "basis": "JK 58-m. 2-q.: suiqasd uchun jazo eng ko‘p jazoning to‘rtdan uch qismidan oshmasligi kerak; «Mazkur qoida: a) o‘ta xavfli retsidivistlarga, uyushgan guruh yoki jinoiy uyushma a’zolariga nisbatan … qo‘llanilmaydi»; 169-m. 4-q.: 8–15 yil (lex.uz, amaldagi tahrir)",
+   "why": "Da’vo to‘g‘ri: uyushgan guruh a’zosiga ¾ cheklovi qo‘llanilmaydi, shuning uchun eng ko‘pi 15 yil. | Manba qarori: «JK 58-m. 2-q. ni hisobga olib» — modda/qism stemda (javob shu norma istisnosiga bog‘liq)",
+   "uz": {
+    "t": "P.O. ikkinchi to‘lqin (05:10, 1 200 000 000 so‘m) uchun JK 169-m. 4-q. bo‘yicha suiqasdda ayblanmoqda va SOYA_Ops uyushgan guruhi a’zosi deb topilgan. Unga shu suiqasd uchun ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)"
+   },
+   "ru": {
+    "t": "P.O. обвиняется в покушении по УК ст. 169 ч. 4 за вторую волну (05:10, 1 200 000 000 сум) и признан членом организованной группы SOYA_Ops. Каков максимальный срок лишения свободы за это покушение, в годах? (только число)"
+   },
+   "en": {
+    "t": "P.O. is charged with attempt under CC Art. 169(4) for the second wave (05:10, 1 200 000 000 UZS) and has been found a member of the SOYA_Ops organized group. What is the maximum term of imprisonment, in years, for this attempt? (number only)"
+   }
+  },
+  {
+   "id": "m08z_3",
+   "verdict": "fixed",
+   "note": "2026-10-03: c 1→0 (oldindan va’da yo‘q — ishtirokchi emas, iz bilan mos)",
+   "uz": {
+    "c": 0
+   },
+   "ru": {},
+   "en": {},
+   "basis": "JK 28-m. 5-q.: «…vositalar berish yoki to‘siqlarni yo‘qotish bilan ko‘maklashgan, shuningdek … jinoiy yo‘l bilan qo‘lga kiritilgan narsalarni yashirishga, shuningdek bunday narsalarni olish va o‘tkazish to‘g‘risida oldindan va’da bergan shaxs yordamchi»; JK 31-m. 2-q.; 241-m.; 243-m.",
+   "why": "Savol va kalit (A) to‘g‘ri; faqat kengaytirilgan izoh boshqa savollardagi formatdan chetga chiqqan edi («Qonun bo‘yicha tahlil … Demak, A varianti…»). iz2 standart formatga keltirildi («To‘g‘ri — A.» + har bir noto‘g‘ri variant)."
+  },
+  {
+   "id": "m08b_4",
+   "uz": {
+    "o": [
+     "Murakkab ishtirokchilik — JK 29-m. 3-q.",
+     "Uyushgan guruh — JK 29-m. 4-q.",
+     "Jinoiy uyushma — JK 29-m. 5-q.",
+     "Oddiy ishtirokchilik — JK 29-m. 2-q."
+    ]
+   },
+   "ru": {
+    "o": [
+     "Сложное соучастие — УК ст. 29 ч. 3",
+     "Организованная группа — УК ст. 29 ч. 4",
+     "Преступное сообщество — УК ст. 29 ч. 5",
+     "Простое соучастие — УК ст. 29 ч. 2"
+    ]
+   },
+   "en": {
+    "o": [
+     "Complex complicity: CC Art. 29(3)",
+     "Organized group: CC Art. 29(4)",
+     "Criminal association: CC Art. 29(5)",
+     "Simple complicity: CC Art. 29(2)"
+    ]
+   },
+   "verdict": "fixed",
+   "basis": "JK 29-m. 2–5-q. (oddiy / murakkab ishtirokchilik, uyushgan guruh, jinoiy uyushma)",
+   "why": "Variantlarda «JK» qisqartmasi faqat ikki variantda (shu jumladan to‘g‘ri javobda) bor edi — shakl bo‘yicha farq. Barcha variantlar bir xil shaklga keltirildi (uz/ru/en). Kalit (B) o‘zgarmaydi."
+  },
+  {
+   "id": "m08b_5",
+   "uz": {
+    "t": "R.X.: «Menga faqat disklarni olib chiqib yoqib yuborish buyurilgan». Ombor videosida R.X. 02:31:10 da quvur bilan J.E. boshiga zarba bermoqchi bo‘lgan. Tergov aniqladi: buyruq beruvchi qorovulga hujumni rejalashtirmagan va bunga kelishmagan. Hujum uchun kim javob beradi?",
+    "o": [
+     "R.X. va buyruq beruvchi — JK 30-m. 1-q.",
+     "Faqat buyruq beruvchi — JK 28-m. 3-q.",
+     "R.X. va buyruq beruvchi — JK 30-m. 3-q.",
+     "Faqat R.X. ning o‘zi — JK 30-m. 4-q."
+    ]
+   },
+   "ru": {
+    "t": "R.X.: «Мне было приказано только вынести диски и сжечь их». На видео со склада R.X. в 02:31:10 пытался ударить J.E. трубой по голове. Следствие установило: отдавший приказ нападения на сторожа не планировал и на него не соглашался. Кто отвечает за нападение?",
+    "o": [
+     "R.X. и отдавший приказ — УК ст. 30 ч. 1",
+     "Только отдавший приказ — УК ст. 28 ч. 3",
+     "R.X. и отдавший приказ — УК ст. 30 ч. 3",
+     "Только сам R.X. — УК ст. 30 ч. 4"
+    ]
+   },
+   "en": {
+    "t": "R.X.: \"I was only ordered to carry out the disks and burn them.\" In the warehouse video at 02:31:10, R.X. tried to strike J.E. on the head with a pipe. The investigation established that the person who gave the order neither planned nor agreed to an attack on the guard. Who is liable for the attack?",
+    "o": [
+     "R.X. and the person giving the order: CC Art. 30(1)",
+     "Only the person giving the order: CC Art. 28(3)",
+     "R.X. and the person giving the order: CC Art. 30(3)",
+     "Only R.X. himself: CC Art. 30(4)"
+    ]
+   },
+   "verdict": "fixed",
+   "basis": "JK 30-m. 4-q.: «Boshqa ishtirokchilarning jinoiy niyati bilan qamrab olinmagan qilmish uchun uni sodir etgan shaxs javobgar bo‘ladi»; 30-m. 1-q., 3-q.",
+   "why": "Savolda 30-m. 4-q. formulasi («niyati bilan qamrab olinmagan bo‘lsa») so‘zma-so‘z berilgan va «JK» faqat to‘g‘ri variantda edi — javob ikki yo‘l bilan ochiq. Shart fakt bilan berildi (buyruq beruvchi hujumni rejalashtirmagan va unga kelishmagan), variantlar bir xil shaklga keltirildi. Kalit (D) o‘zgarmaydi. | Tekshiruvchi: uz/ru tuzatish to‘g‘ri (shart fakt bilan berilgan, «JK/УК» barcha variantlarda). Ammo en D variantiga «, no one else» qo‘shilgan — u endi eng uzun va uz «Faqat R.X. ning o‘zi» / ru «Только сам R.X.» dan ortiq (QOIDALAR 2: to‘g‘ri javob eng uzun bo‘lmasin). en D qisqartirildi; qolgan maydonlar fix2 dagidek."
+  },
+  {
+   "id": "m08b_7",
+   "uz": {
+    "t": "P.O. o‘g‘rilikning bajaruvchisi sifatida 169-m. 4-q. bo‘yicha javob beradi. SOYA va F.T. tizimga kirmagan, pulni o‘zlari o‘tkazmagan, lekin o‘g‘rilikda ishtirok etgan. O‘g‘rilikdagi ishtiroki uchun ular qaysi modda bo‘yicha javobgarlikka tortiladi?"
+   },
+   "ru": {
+    "t": "P.O. как исполнитель кражи отвечает по ст. 169 ч. 4. SOYA и F.T. в систему не входили и сами деньги не переводили, но участвовали в краже. По какой статье они привлекаются к ответственности за участие в краже?"
+   },
+   "en": {
+    "t": "P.O., as perpetrator of the theft, is liable under Art. 169(4). SOYA and F.T. did not log into the system or transfer the money themselves, but took part in the theft. Under which article are they held liable for their part in the theft?"
+   },
+   "verdict": "fixed",
+   "basis": "JK 30-m. 1-q.: «Tashkilotchi, dalolatchi va yordamchilar ham … bajaruvchini javobgarlikka tortish belgilangan moddasi bo‘yicha javobgarlikka tortiladilar»",
+   "why": "Savol matni boshqa savollarning javobini aytardi («F.T. — yordamchi, SOYA — tashkilotchi deb topildi» — m08b_1, m08a_6, m08d_1, m08d_2 kalitlari). Rollar nomlanmasdan «bajaruvchi bo‘lmagan ishtirokchi» deb berildi. Kalit (C) o‘zgarmaydi. | Manba qarori: «bajaruvchi bo‘lmagan ishtirokchi sifatida» va «JK 30-m. 1-q. ga ko‘ra» huquqiy bayoni olib tashlandi; faktlar va boshqa savollarning javobini aytmaslik saqlandi."
+  },
+  {
+   "id": "m08a_4",
+   "uz": {
+    "t": "SOYA_Ops guruhi 05.12.2025 da rollar taqsimlanib tuzilgan va «katta ish»dan oldin 3 ta sinov o‘tkazgan. Guruhda atigi to‘rt kishi bo‘lgani sababli bu oddiy ishtirokchilik hisoblanadi."
+   },
+   "ru": {
+    "t": "Группа SOYA_Ops создана 05.12.2025 с распределением ролей и перед «большим делом» провела 3 пробы. Поскольку в группе всего четыре человека, это простое соучастие."
+   },
+   "en": {
+    "t": "The SOYA_Ops group was formed on 05.12.2025 with roles assigned and ran 3 test runs before the \"big job\". Since the group had only four people, this is simple complicity."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 29-m. bo‘yicha» — huquqiy asos stemda"
+  },
+  {
+   "id": "m08c_0",
+   "uz": {
+    "t": "03.02.2026 dagi o‘g‘rilik bo‘yicha qaysi shaxslar ishtirokchi hisoblanadi? (2 yoki 3 ta to‘g‘ri javobni belgilang)"
+   },
+   "ru": {
+    "t": "Какие лица являются соучастниками кражи 03.02.2026? (отметьте 2 или 3 правильных ответа)"
+   },
+   "en": {
+    "t": "Which persons are participants in the theft of 03.02.2026? (select 2 or 3 correct answers)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 27–28-m. ma’nosida» — huquqiy asos stemda"
+  },
+  {
+   "id": "m08c_2",
+   "uz": {
+    "t": "SOYA_Ops ni uyushgan guruh deb topish uchun qonundagi qaysi belgilar ish faktlarida mavjud? (2 yoki 3 ta to‘g‘ri javobni belgilang)"
+   },
+   "ru": {
+    "t": "Какие признаки из закона, необходимые для признания SOYA_Ops организованной группой, присутствуют в фактах дела? (отметьте 2 или 3 правильных ответа)"
+   },
+   "en": {
+    "t": "Which statutory features required to find SOYA_Ops an organized group are present in the facts of the case? (select 2 or 3 correct answers)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «(JK 29-m. 4-q.)» — modda/qism stemda"
+  },
+  {
+   "id": "m08c_6",
+   "uz": {
+    "t": "Qaysi dalil benzin idishi va ombor sxemasini yashirgan shaxs yaqin qarindosh ekanini va oldindan hech narsa va’da qilmaganini ko‘rsatadi?"
+   },
+   "ru": {
+    "t": "Какая улика показывает, что лицо, укрывшее канистру с бензином и схему склада, является близким родственником и ничего заранее не обещало?"
+   },
+   "en": {
+    "t": "Which evidence shows that the person who concealed the petrol canister and warehouse plan is a close relative and promised nothing in advance?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «(JK 31-m. 3-q. ni qo‘llash uchun)» — modda/qism stemda"
+  },
+  {
+   "id": "m08c_7",
+   "uz": {
+    "t": "Faraz qiling: Sh.A. 25.01.2026 da yig‘gan kartalarni SOYA ga topshirib, «men chiqaman» deb guruhdan chiqib ketgan, lekin kartalarni qaytarib olmagan va hech kimga xabar bermagan; o‘g‘rilik 03.02 da shu kartalar orqali sodir etilgan. Ishtirokchilik uchun uning javobgarligi istisno qilinadimi?"
+   },
+   "ru": {
+    "t": "Допустим: 25.01.2026 Sh.A. передал собранные карты SOYA и вышел из группы со словами «я выхожу», но карты не забрал и никому не сообщил; кража 03.02 была совершена через эти карты. Исключается ли его ответственность за соучастие?"
+   },
+   "en": {
+    "t": "Suppose: on 25.01.2026 Sh.A. handed the collected cards to SOYA and left the group saying \"I'm out\", but did not take the cards back or tell anyone; the theft on 03.02 was committed using those cards. Is his liability for complicity excluded?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 30-m. 5-q. bo‘yicha» — modda/qism stemda"
+  }
+ ],
+ "ev": []
+}

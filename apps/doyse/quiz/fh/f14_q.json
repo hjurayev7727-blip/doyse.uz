@@ -1,0 +1,90 @@
+[
+ {
+  "t": "f14",
+  "k": "mc",
+  "q": "Qaysi holatda kreditor muddatni kechiktirib yuborgan hisoblanadi?",
+  "o": [
+   "Qarzdor taklif qilgan lozim ijroni qabul qilishdan bosh tortsa",
+   "Qarzdor ijroni belgilangan muddatdan kech taklif qilsa",
+   "Kreditor neustoyka undirish talabini kech taqdim etsa",
+   "Kreditor shartnomani o‘zgartirish taklifini yuborsa"
+  ],
+  "c": 0,
+  "e": "Kreditor qarzdor taklif qilgan lozim darajadagi ijroni qabul qilishdan bosh tortsa yoki o‘zi qilishi kerak bo‘lgan, ijro ularga bog‘liq bo‘lgan harakatlarni qilmasa, kechiktirgan hisoblanadi.",
+  "s": "FK 337-m. 3-q.",
+  "l": 2
+ },
+ {
+  "t": "f14",
+  "k": "mc",
+  "q": "Qarzdor ijroni kechiktirgani tufayli ijro kreditor uchun ahamiyatini yo‘qotgan bo‘lsa, kreditor qanday huquqqa ega?",
+  "o": [
+   "Ijroni qabul qilmay, zararni to‘lashni talab qila oladi",
+   "Ijroni baribir qabul qilishi va faqat penya talab qilishi kerak",
+   "Qarzdordan zakalatni ikki baravar qaytarishni talab qiladi",
+   "Faqat notarius orqali shartnomani bekor qila oladi"
+  ],
+  "c": 0,
+  "e": "Kechiktirish oqibatida ahamiyatini yo‘qotgan ijroni kreditor qabul qilmasligi va zararni to‘lashni talab qilishi mumkin.",
+  "s": "FK 337-m. 2-q.",
+  "l": 2
+ },
+ {
+  "t": "f14",
+  "k": "mc",
+  "q": "Qarzdor ijroni kechiktirgan davrda tasodifiy hodisa tufayli majburiyatni bajarish imkonsiz bo‘lib qoldi. Qarzdor kreditor oldida javob beradimi?",
+  "o": [
+   "Ha, kechiktirgan qarzdor buning uchun ham javob beradi",
+   "Yo‘q, tasodif har qanday holatda javobgarlikni istisno qiladi",
+   "Yo‘q, bunday holatda xavf avtomatik kreditorga o‘tadi",
+   "Faqat kreditor aybdor bo‘lgan taqdirdagina javob beradi"
+  ],
+  "c": 0,
+  "e": "Ijroni kechiktirgan qarzdor kechiktirish tufayli yetkazilgan zarar uchun ham, kechiktirish davrida tasodifan yuzaga kelgan ijro imkonsizligi uchun ham javob beradi.",
+  "s": "FK 337-m. 1-q.",
+  "l": 3
+ },
+ {
+  "t": "f14",
+  "k": "mc",
+  "q": "Pul majburiyati bo‘yicha kreditor ijroni kechiktirgan vaqt uchun qarzdor foiz to‘laydimi?",
+  "o": [
+   "Yo‘q, bu davr uchun foiz to‘lashga majbur emas",
+   "Ha, foiz umumiy tartibda to‘liq to‘lanadi",
+   "Ha, foiz ikki baravar miqdorda to‘lanadi",
+   "Faqat sud qarori bo‘lsa, yarmi to‘lanadi"
+  ],
+  "c": 0,
+  "e": "Pul majburiyati bo‘yicha kreditor ijroni kechiktirib yuborgan vaqt uchun qarzdor foiz to‘lashga majbur emas.",
+  "s": "FK 338-m. 2-q.",
+  "l": 2
+ },
+ {
+  "t": "f14",
+  "k": "mc",
+  "q": "Kreditor ijroni qabul qilishni kechiktirgach, majburiyatni bajarish imkonsiz bo‘lib qoldi. Qarzdor qaysi holatda baribir javobgar bo‘ladi?",
+  "o": [
+   "Qasddan yoki qo‘pol ehtiyotsizlik qilgan bo‘lsa",
+   "Har qanday, hatto yengil ehtiyotsizlikda ham",
+   "Kreditor buni yozma ravishda talab qilgan bo‘lsa",
+   "Barcha hollarda, ayb shaklidan qat’i nazar"
+  ],
+  "c": 0,
+  "e": "Kreditor kechiktirgach ijro imkonsiz bo‘lsa, qarzdor javobgarlikdan ozod bo‘ladi; faqat qarzdorning qasddan ish tutishi yoki qo‘pol ehtiyotsizligi hollari bundan mustasno.",
+  "s": "FK 338-m. 1-q.",
+  "l": 3
+ },
+ {
+  "t": "f14",
+  "k": "tn",
+  "q": "Kreditor ijroni kechiktirib yuborgan taqdirda qarzdor kechiktirish tufayli o‘ziga yetkazilgan zararni undirib ololmaydi.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 1,
+  "e": "Noto‘g‘ri. Kreditorning kechiktirishi qarzdorga kechiktirish tufayli yetkazilgan zararni undirib olish huquqini beradi.",
+  "s": "FK 338-m. 1-q.",
+  "l": 1
+ }
+]

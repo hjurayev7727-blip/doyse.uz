@@ -1,0 +1,891 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif: «Munosib mehnat huquqi» toifasi «Mehnat sohasidagi huquqlar» deb o‘zgartirildi. Sababi: shu toifadagi majburiy mehnat kartasi 42-moddaga emas, 44-moddaga tayanadi. 2) tasnif, 4-karta: izohda avval Konstitutsiyaning 48-moddasi mazmuni (malakali tibbiy xizmat huquqi) keltirildi. Shoshilinch yordamning bepulligi uning amaldagi ko‘rinishi sifatida berildi, shunda manba qatori izohga mos keladi. 3) juft, 2-to‘plam: 1-juftdagi «kechiktirmay» so‘zi ma’ruzadagi alohida tur — «kechiktirib bo‘lmaydigan tibbiy yordam» bilan chalkashmasligi uchun «tez aralashuvni talab qiluvchi» deb tuzatildi. 4-juftdagi «toza … haqqoniy ma’lumot» Konstitutsiya atamalariga moslab «qulay … ishonchli axborot» deb o‘zgartirildi. 4) duel, 4-savol: shaharsozlik loyihalarining jamoatchilik muhokamasi haqidagi fakt tasnifning 6-kartasini takrorlardi. U 43-modda bo‘yicha bandlik, ishsizlik va kambag‘allikni qisqartirish haqidagi savolga almashtirildi. 5) duel, 2-savol izohidan manbada yo‘q doktrinal qo‘shimcha («qobiliyatga ko‘ra ta’lim olish prinsipi») olib tashlandi. Qolgan kalitlar, manba qatorlari, sonlar va uzunliklar talabga mos.\noyin: 1) oyin.juft 3-to‘plam («Kafolat — huquqlar guruhi») oyin.tasnif kartalarini takrorlardi: bank siri, meros, shaharsozlik nazorati va intellektual mulk. U «Huquq — Konstitutsiya moddasi» to‘plamiga almashtirildi (44-, 46-, 50-moddalar). 2) oyin.juft 4-to‘plamdagi ikki juft olib tashlandi. «Shoshilinch yordam — fuqaroligidan qat’i nazar» jufti mavjud savolni takrorlardi. «Akademik erkinlik — oliy ta’lim tashkilotlari» jufti boron 5-savolini takrorlardi. Ular o‘rniga «Mulkdor bo‘lish huquqi — Har kim» va «Haq to‘lanadigan dam olish — Yollanib ishlovchi shaxslar» (41-, 45-m.) qo‘yildi. 3) oyin.juft 1-to‘plamda «Rim kommyunikesi (2020)» yozuvidan yil olib tashlandi, chunki u boron 6-savolining javobini ochib qo‘yardi. 4) mos «Akademik erkinlik»: ta’rif doktrinal (Rim kommyunikesi/YUNESKO), Konstitutsiyada bunday ta’rif yo‘q, shuning uchun s \"\" qilindi.\nsyujet: 1) 10-savol: 41-moddada meros huquqi «qonun bilan kafolatlanadi». Kalitdagi «davlat tomonidan» degan so‘z o‘rniga «qonun bilan» yozildi, izoh ham shunga moslandi. 2) 1-savol: to‘g‘ri variant boshqalaridan sezilarli uzun edi va ajralib turardi. U qisqartirildi: «Ekologik axborot olish huquqi». Qolgan qismlar (qahramonlar, intro, outro, 15 savol, manbalar) talablarga mos, o‘zgarishsiz qoldirildi.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda qaysi konstitutsiyaviy huquq buzilgan?",
+     "cats": [
+      "Mulk huquqi",
+      "Mehnat sohasidagi huquqlar",
+      "Sog‘liqni saqlash va tibbiy yordam huquqi",
+      "Ekologik huquq"
+     ],
+     "cards": [
+      {
+       "t": "A. Bank marhumning omonatini qonuniy merosxo‘riga berishdan hech qanday asossiz bosh tortdi.",
+       "c": 0,
+       "e": "Meros huquqi davlat tomonidan kafolatlanadi va mulk huquqi bilan bir normada mustahkamlangan; merosxo‘rga mulkni asossiz bermaslik shu huquqni buzadi.",
+       "s": "Konstitutsiya 41-m."
+      },
+      {
+       "t": "A. Bir xil ishni bajargan ikki xodimdan biriga faqat millati sababli kamroq haq to‘landi.",
+       "c": 1,
+       "e": "Har kim mehnati uchun hech qanday kamsitishlarsiz, eng kam miqdordan kam bo‘lmagan adolatli haq olish huquqiga ega.",
+       "s": "Konstitutsiya 42-m."
+      },
+      {
+       "t": "A. Fermer xo‘jaligi rahbari xodimlarni haq to‘lamasdan va roziligisiz dala ishlariga chiqishga majburladi.",
+       "c": 1,
+       "e": "Sud hukmi bilan tayinlangan jazo ijrosi va qonunda nazarda tutilgan boshqa hollardan tashqari majburiy mehnat taqiqlanadi.",
+       "s": "Konstitutsiya 44-m."
+      },
+      {
+       "t": "A. Yo‘l hodisasida jarohatlangan chet ellik sayyohga yordam ko‘rsatishdan oldin undan to‘lov talab qilindi.",
+       "c": 2,
+       "e": "Har kim malakali tibbiy xizmatdan foydalanish huquqiga ega; shoshilinch tibbiy yordam fuqaroligidan qat’i nazar bepul ko‘rsatiladi, to‘lov talab qilish bunga zid.",
+       "s": "Konstitutsiya 48-m."
+      },
+      {
+       "t": "A. Aholi zavod yonidagi havo sifati o‘lchovlari natijalarini so‘radi, ammo idora ularni yashirdi.",
+       "c": 3,
+       "e": "Har kim qulay atrof-muhitga va uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega.",
+       "s": "Konstitutsiya 49-m."
+      },
+      {
+       "t": "A. Shahar bog‘ini kesib, o‘rniga savdo markazi qurish loyihasi jamoatchilik muhokamasisiz tasdiqlandi.",
+       "c": 3,
+       "e": "Shaharsozlik hujjatlarining loyihalari qonunda belgilangan tartibda jamoatchilik muhokamasidan o‘tkazilishi shart; bu ekologik huquqlar kafolatidir.",
+       "s": "Konstitutsiya 49-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Kafolat — Konstitutsiya moddasi",
+     "pairs": [
+      [
+       "Bank siri va meros huquqining kafolati",
+       "41-modda"
+      ],
+      [
+       "Majburiy mehnat va bolalarning zararli mehnati taqiqi",
+       "44-modda"
+      ],
+      [
+       "Orolbo‘yi mintaqasi ekotizimini tiklash majburiyati",
+       "49-modda"
+      ],
+      [
+       "O‘qituvchilarning sha’ni va farovonligi haqida g‘amxo‘rlik",
+       "52-modda"
+      ]
+     ],
+     "e": "IX bobda mulk (41), majburiy mehnat taqiqi (44), ekologik huquqlar va Orolbo‘yi (49), o‘qituvchilarning ijtimoiy himoyasi (52) alohida moddalarda mustahkamlangan.",
+     "s": ""
+    },
+    {
+     "title": "Ta’rif — atama",
+     "pairs": [
+      [
+       "Jarohat yoki zaharlanishda tez aralashuvni talab qiluvchi yordam",
+       "Shoshilinch tibbiy yordam"
+      ],
+      [
+       "Adolatli haq, yetarli sharoit va ishonchli ijtimoiy himoya",
+       "Munosib mehnat"
+      ],
+      [
+       "O‘qitish, tadqiq qilish va nashr etishda tashqi aralashuvsizlik",
+       "Akademik erkinlik"
+      ],
+      [
+       "Qulay atrof-muhit va uning holati haqida ishonchli axborot olish",
+       "Ekologik huquqlar"
+      ]
+     ],
+     "e": "Har bir atama IX bobdagi kafolatlarning mazmunini ochadi: tibbiy yordam, mehnat, oliy ta’lim va atrof-muhitga oid huquqlar.",
+     "s": "Konstitutsiya 42-m.; Konstitutsiya 49-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Konstitutsiyaga ko‘ra pensiya va nafaqalar miqdori qaysi ko‘rsatkichdan kam bo‘lishi mumkin emas?",
+     "o": [
+      "Eng kam iste’mol xarajatlari",
+      "Respublikadagi o‘rtacha ish haqi",
+      "Bazaviy hisoblash miqdori",
+      "Oxirgi ish joyidagi maosh"
+     ],
+     "c": 0,
+     "e": "Pensiyalar, nafaqalar va ijtimoiy yordamning boshqa turlari miqdori rasman belgilangan eng kam iste’mol xarajatlaridan kam bo‘lishi mumkin emas.",
+     "s": "Konstitutsiya 46-m."
+    },
+    {
+     "q": "Davlat ta’lim muassasalarida oliy ta’lim qanday asosda bepul olinadi?",
+     "o": [
+      "Tanlov asosida",
+      "Navbat tartibida",
+      "Yashash joyiga ko‘ra",
+      "Hech qanday shartsiz"
+     ],
+     "c": 0,
+     "e": "Oliy ta’lim davlat ta’lim muassasalarida tanlov asosida bepul olinadi.",
+     "s": "Konstitutsiya 51-m."
+    },
+    {
+     "q": "Yangi tahrirdagi Konstitutsiyaning qaysi bobi iqtisodiy, ijtimoiy, madaniy va ekologik huquqlarga bag‘ishlangan?",
+     "o": [
+      "IX bob",
+      "VII bob",
+      "XI bob",
+      "VIII bob"
+     ],
+     "c": 0,
+     "e": "Bu huquqlar alohida IX bobda jamlangan: mulk, mehnat, ijtimoiy ta’minot, uy-joy, sog‘liq, ekologiya, ta’lim va ijod erkinligi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra davlat bandlikni ta’minlash bilan birga nimani qisqartirish choralarini ko‘radi?",
+     "o": [
+      "Kambag‘allikni",
+      "Soliq yukini",
+      "Davlat xizmatchilari sonini",
+      "Import hajmini"
+     ],
+     "c": 0,
+     "e": "Davlat fuqarolarning bandligini ta’minlash, ularni ishsizlikdan himoya qilish, shuningdek kambag‘allikni qisqartirish choralarini ko‘radi.",
+     "s": "Konstitutsiya 43-m. 1-q."
+    },
+    {
+     "q": "Jamiyatning madaniy hayotida erkin ishtirok etish huquqi Inson huquqlari umumjahon deklaratsiyasining qaysi moddasida?",
+     "o": [
+      "27-modda",
+      "19-modda",
+      "23-modda",
+      "25-modda"
+     ],
+     "c": 0,
+     "e": "Deklaratsiyaning 27-moddasi madaniy hayotda ishtirok etish, san’atdan bahramand bo‘lish va ilmiy taraqqiyot samaralaridan foydalanishni kafolatlaydi.",
+     "s": ""
+    },
+    {
+     "q": "Iqtisodiy, ijtimoiy va madaniy huquqlar to‘g‘risidagi xalqaro paktning qaysi moddasi jismoniy va ruhiy salomatlik huquqini e’tirof etadi?",
+     "o": [
+      "12-modda",
+      "15-modda",
+      "6-modda",
+      "9-modda"
+     ],
+     "c": 0,
+     "e": "Paktning 12-moddasi har bir kishining jismoniy va ruhiy salomatligi huquqini e’tirof etib, davlatlarga bolalar o‘limini qisqartirish kabi choralarni yuklaydi.",
+     "s": ""
+    },
+    {
+     "q": "Mehnat xavfsizligi va gigiyenasiga ko‘maklashish asoslari to‘g‘risidagi konvensiyani 2006-yilda qaysi tashkilot qabul qilgan?",
+     "o": [
+      "Xalqaro mehnat tashkiloti",
+      "Jahon sog‘liqni saqlash tashkiloti",
+      "YUNESKO",
+      "BMT Bosh Assambleyasi"
+     ],
+     "c": 0,
+     "e": "Konvensiya Xalqaro mehnat tashkiloti tomonidan qabul qilingan; xavfsiz va gigiyenik mehnat sharoiti munosib mehnatning tarkibiy qismidir.",
+     "s": ""
+    },
+    {
+     "q": "Jahon sog‘liqni saqlash tashkiloti Ustavi ta’rifiga ko‘ra sog‘liq nima?",
+     "o": [
+      "Jismoniy, aqliy va ijtimoiy farovonlik",
+      "Faqat kasallik va nuqsonlarning yo‘qligi",
+      "Tibbiy xizmatdan bepul foydalanish holati",
+      "Mehnatga to‘liq layoqatli bo‘lish holati"
+     ],
+     "c": 0,
+     "e": "Ustavga ko‘ra sog‘liq nafaqat kasallik va jismoniy nuqsonlarning yo‘qligi, balki jismoniy, aqliy va ijtimoiy farovonlik holatidir.",
+     "s": ""
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Konstitutsiyaga ko‘ra bank qo‘yilmalari siri bilan bir qatorda qaysi huquq qonun bilan kafolatlanadi?",
+     "o": [
+      "Meros huquqi",
+      "Dam olish huquqi",
+      "Ijod erkinligi",
+      "Murojaat huquqi"
+     ],
+     "e": "Mulk huquqiga oid moddada bank qo‘yilmalari siri va meros huquqi qonun bilan kafolatlanishi belgilangan.",
+     "s": "Konstitutsiya 41-m."
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra mehnat uchun adolatli haq qaysi ko‘rsatkichdan kam bo‘lmasligi kerak?",
+     "o": [
+      "Eng kam mehnat haqi miqdori",
+      "Yashash minimumi",
+      "Iste’mol savatining o‘rtacha qiymati",
+      "Bazaviy hisoblash miqdori"
+     ],
+     "e": "Har kim kamsitishsiz, mehnatga haq to‘lashning belgilangan eng kam miqdoridan kam bo‘lmagan adolatli haq olish huquqiga ega.",
+     "s": "Konstitutsiya 42-m."
+    },
+    {
+     "q": "Majburiy mehnat bilan birga Konstitutsiya bolalarning qanday mehnatini taqiqlaydi?",
+     "o": [
+      "Sog‘lig‘iga zararli mehnatini",
+      "Har qanday haq to‘lanadigan mehnatini",
+      "Oilaviy tadbirkorlikdagi mehnatini",
+      "Ta’tildagi mavsumiy mehnatini"
+     ],
+     "e": "Majburiy mehnat hamda bolalarning sog‘lig‘i, xavfsizligi va rivojlanishiga zarar yetkazuvchi mehnati taqiqlanadi.",
+     "s": "Konstitutsiya 44-m."
+    },
+    {
+     "q": "Hayotga xavfning aniq belgilarisiz to‘satdan kuchli kasallikda qaysi tibbiy yordam ko‘rsatiladi?",
+     "o": [
+      "Kechiktirib bo‘lmaydigan yordam",
+      "Shoshilinch tibbiy yordam",
+      "Rejali yuqori texnologik yordam",
+      "Reabilitatsiya yordami"
+     ],
+     "e": "Kechiktirib bo‘lmaydigan yordam hayotga xavf belgisi yo‘q to‘satdan holatlarda, shoshilinch yordam esa tez aralashuv talab etiladigan holatlarda ko‘rsatiladi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyada akademik erkinlik qaysi ta’lim bilan bog‘liq holda kafolatlangan?",
+     "o": [
+      "Oliy ta’lim",
+      "Maktabgacha ta’lim",
+      "Umumiy o‘rta ta’lim",
+      "Boshlang‘ich professional ta’lim"
+     ],
+     "e": "Oliy ta’lim tashkilotlariga qonunga muvofiq akademik erkinlik, o‘zini o‘zi boshqarish, tadqiqot va o‘qitish erkinligi huquqi beriladi.",
+     "s": "Konstitutsiya 51-m."
+    },
+    {
+     "q": "Akademik erkinlik ta’rifini bergan Yevropa ta’lim vazirlarining Rim kommyunikesi qaysi yili qabul qilingan?",
+     "o": [
+      "2020-yil",
+      "2015-yil",
+      "2018-yil",
+      "2023-yil"
+     ],
+     "e": "Rim kommyunikesi 2020-yil 19-noyabrda qabul qilingan; unda professor-o‘qituvchi va talabalarning tashqi aralashuvsiz faoliyat erkinligi qayd etilgan.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyada qaysi kasb egasining mehnati jamiyat taraqqiyotining asosi sifatida e’tirof etilgan?",
+     "o": [
+      "O‘qituvchi",
+      "Shifokor",
+      "Muhandis",
+      "Fermer"
+     ],
+     "e": "Davlat o‘qituvchilarning sha’ni, qadr-qimmati, ijtimoiy va moddiy farovonligi haqida g‘amxo‘rlik qiladi.",
+     "s": "Konstitutsiya 52-m."
+    },
+    {
+     "q": "Ilmiy, texnikaviy va badiiy ijod erkinligi huquqlarning qaysi guruhiga kiradi?",
+     "o": [
+      "Madaniy huquqlar",
+      "Ekologik huquqlar",
+      "Siyosiy huquqlar",
+      "Shaxsiy huquqlar"
+     ],
+     "e": "Ijod erkinligi va intellektual mulkning qonun bilan muhofaza qilinishi madaniy huquqlar sifatida mustahkamlangan.",
+     "s": "Konstitutsiya 53-m."
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra O‘zbekiston qanday davlat sifatida e’lon qilingan?",
+     "o": [
+      "Ijtimoiy davlat",
+      "Federativ davlat",
+      "Teokratik davlat",
+      "Konfederativ davlat"
+     ],
+     "e": "O‘zbekiston — suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat; ijtimoiy davlat g‘oyasi iqtisodiy va ijtimoiy huquqlar kafolatiga asos bo‘ladi.",
+     "s": "Konstitutsiya 1-m."
+    },
+    {
+     "q": "Aholining ijtimoiy ehtiyojmand toifalarini uy-joy bilan ta’minlash tartibi nima bilan belgilanadi?",
+     "o": [
+      "Qonun bilan",
+      "Hokim qarori bilan",
+      "Vazirlik buyrug‘i bilan",
+      "Mahalla yig‘ini qarori bilan"
+     ],
+     "e": "Davlat uy-joy qurilishini rag‘batlantiradi; ehtiyojmand toifalarni uy-joy bilan ta’minlash tartibi qonun bilan belgilanadi.",
+     "s": "Konstitutsiya 47-m."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qoida — xalqaro hujjat",
+     "pairs": [
+      [
+       "Sog‘liq — jismoniy, aqliy va ijtimoiy farovonlik holati",
+       "JSST Ustavi"
+      ],
+      [
+       "Akademik erkinlikning Yevropa vazirlari bergan ta’rifi",
+       "Rim kommyunikesi"
+      ],
+      [
+       "Mehnat xavfsizligi va gigiyenasiga ko‘maklashish asoslari",
+       "XMT konvensiyasi (2006)"
+      ]
+     ]
+    },
+    {
+     "title": "Davlat majburiyati — huquq",
+     "pairs": [
+      [
+       "Uy-joy qurilishini rag‘batlantirish",
+       "Uy-joyli bo‘lish huquqi"
+      ],
+      [
+       "Ishsizlik va kambag‘allikni qisqartirish choralari",
+       "Mehnat va bandlik huquqi"
+      ],
+      [
+       "Sanitariya-epidemiologik osoyishtalikni ta’minlash",
+       "Sog‘liqni saqlash huquqi"
+      ]
+     ]
+    },
+    {
+     "title": "Huquq — Konstitutsiya moddasi",
+     "pairs": [
+      [
+       "Majburiy mehnatning taqiqlanishi",
+       "44-modda"
+      ],
+      [
+       "Ijtimoiy ta’minot huquqi",
+       "46-modda"
+      ],
+      [
+       "Ta’lim olish huquqi",
+       "50-modda"
+      ]
+     ]
+    },
+    {
+     "title": "Kafolat — kimga tegishli",
+     "pairs": [
+      [
+       "Mulkdor bo‘lish huquqi",
+       "Har kim"
+      ],
+      [
+       "Haq to‘lanadigan dam olish",
+       "Yollanib ishlovchi shaxslar"
+      ],
+      [
+       "Tibbiy yordamning kafolatlangan hajmi davlat hisobidan",
+       "O‘zbekiston fuqarolari"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Akademik erkinlik",
+     "b": "Tashqi aralashuvsiz o‘qitish, tadqiq va nashr qilish imkoni",
+     "s": ""
+    },
+    {
+     "a": "Munosib mehnat",
+     "b": "Adolatli haq, yetarli sharoit va ishonchli ijtimoiy himoya",
+     "s": "Konstitutsiya 42-m."
+    },
+    {
+     "a": "Ekologik huquqlar",
+     "b": "Qulay atrof-muhit va uning holati haqida ishonchli axborot",
+     "s": "Konstitutsiya 49-m."
+    },
+    {
+     "a": "Shoshilinch tibbiy yordam",
+     "b": "Baxtsiz hodisa, jarohat, zaharlanishda tez aralashuv",
+     "s": ""
+    },
+    {
+     "a": "Madaniy huquqlar",
+     "b": "Ilm va san’atda shaxs kamolotini ta’minlovchi kafolatlar",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatdagi kafolat huquqlarning qaysi guruhiga mansub?",
+     "cats": [
+      "Iqtisodiy huquqlar",
+      "Ijtimoiy huquqlar",
+      "Madaniy huquqlar",
+      "Ekologik huquqlar"
+     ],
+     "cards": [
+      {
+       "t": "R. bankdagi omonati haqida qo‘shnisi ma’lumot so‘radi, bank uni oshkor qilishdan bosh tortdi.",
+       "c": 0,
+       "e": "Bank qo‘yilmalari siri mulk huquqi bilan bog‘liq iqtisodiy kafolat sifatida qonun bilan ta’minlanadi.",
+       "s": "Konstitutsiya 41-m."
+      },
+      {
+       "t": "T. otasidan qolgan do‘konni qonuniy merosxo‘r sifatida o‘z nomiga rasmiylashtirdi.",
+       "c": 0,
+       "e": "Meros huquqi mulk huquqining davomi bo‘lib, qonun bilan kafolatlanadi va iqtisodiy huquqlar qatoriga kiradi.",
+       "s": "Konstitutsiya 41-m."
+      },
+      {
+       "t": "L. o‘z mablag‘iga sotib olgan tikuv sexini xususiy mulk sifatida ro‘yxatdan o‘tkazdi.",
+       "c": 0,
+       "e": "Har kim mulkdor bo‘lishga haqli; mulk huquqi iqtisodiy huquqlarning asosi hisoblanadi.",
+       "s": "Konstitutsiya 41-m."
+      },
+      {
+       "t": "Z. boquvchisini yo‘qotgach, voyaga yetmagan farzandlari uchun davlatdan nafaqa tayinlashni so‘radi.",
+       "c": 1,
+       "e": "Boquvchisini yo‘qotganda ijtimoiy ta’minot olish huquqi kafolatlanadi — bu shaxsni ijtimoiy himoya qilishga qaratilgan huquq.",
+       "s": "Konstitutsiya 46-m."
+      },
+      {
+       "t": "Kam ta’minlangan U.ning oilasi qonunda belgilangan tartibda davlat hisobidan uy-joy bilan ta’minlandi.",
+       "c": 1,
+       "e": "Uy-joyli bo‘lish huquqi munosib turmush darajasini ta’minlashga xizmat qiladi va ijtimoiy huquqlar tarkibiga kiradi.",
+       "s": "Konstitutsiya 47-m."
+      },
+      {
+       "t": "O‘zbekiston fuqarosi F. poliklinikada tibbiy yordamning kafolatlangan hajmini davlat hisobidan oldi.",
+       "c": 1,
+       "e": "Sog‘liqni saqlash va malakali tibbiy xizmatdan foydalanish huquqi ijtimoiy huquqlar qatoriga kiradi.",
+       "s": "Konstitutsiya 48-m."
+      },
+      {
+       "t": "Rassom G. yangi asarlarini hech qanday oldindan ruxsatsiz ko‘rgazmaga qo‘ydi.",
+       "c": 2,
+       "e": "Badiiy ijod erkinligi madaniy va ilmiy sohada shaxs rivojlanishini ta’minlovchi huquqdir.",
+       "s": "Konstitutsiya 53-m."
+      },
+      {
+       "t": "Ixtirochi H. yaratgan qurilmasi patent bilan muhofaza qilinib, uni ruxsatsiz ishlab chiqarish to‘xtatildi.",
+       "c": 2,
+       "e": "Intellektual mulk qonun bilan muhofaza qilinadi; bu ilmiy va texnikaviy ijod erkinligining kafolatidir.",
+       "s": "Konstitutsiya 53-m."
+      },
+      {
+       "t": "Mahalla aholisi tumandagi suv havzasi ifloslangani haqida hokimlikdan ishonchli ma’lumot talab qildi.",
+       "c": 3,
+       "e": "Har kim atrof-muhit holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega.",
+       "s": "Konstitutsiya 49-m."
+      },
+      {
+       "t": "Yangi mavze bosh rejasi loyihasi tasdiqlanishidan oldin aholi muhokamasiga qo‘yildi.",
+       "c": 3,
+       "e": "Shaharsozlik hujjatlari loyihalari jamoatchilik muhokamasidan o‘tkaziladi — bu atrof-muhitni zararli ta’sirdan himoya qilish kafolati.",
+       "s": "Konstitutsiya 49-m."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Konstitutsiyada mulkdor bo‘lish huquqi bilan bir moddada yana qaysi kafolat mustahkamlangan?",
+    "o": [
+     "Soliqdan ozod bo‘lish huquqi",
+     "Bank siri kafolati",
+     "Davlatdan foizsiz kredit olish",
+     "Yer uchastkasini tekin olish"
+    ],
+    "c": 1,
+    "e": "Mulk huquqi to‘g‘risidagi moddada har kimning mulkdor bo‘lish huquqi bilan birga bank sirining kafolatlanishi ham mustahkamlangan.",
+    "s": "Konstitutsiya 41-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Ayolni homiladorligi yoki bolasi borligi sababli ishga qabul qilmaslik Konstitutsiyaga ko‘ra qanday baholanadi?",
+    "o": [
+     "Ish beruvchining ixtiyoriy huquqi",
+     "Faqat davlat organlarida taqiqlangan",
+     "Taqiqlanadi",
+     "Kasaba uyushmasi roziligi bilan mumkin"
+    ],
+    "c": 2,
+    "e": "Konstitutsiya ayollarni homiladorligi yoki bolasi borligi sababli ishga olishni rad etishni taqiqlaydi; bu taqiq barcha ish beruvchilarga tegishli.",
+    "s": "Konstitutsiya 42-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Ish vaqti va haq to‘lanadigan mehnat ta’tilining muddati qanday hujjat bilan belgilanadi?",
+    "o": [
+     "Ish beruvchining buyrug‘i",
+     "Jamoa shartnomasi",
+     "Hokim qarori",
+     "Qonun"
+    ],
+    "c": 3,
+    "e": "Konstitutsiya dam olish huquqini ish vaqti va har yilgi haq to‘lanadigan ta’tilni belgilash orqali ta’minlaydi; ularning muddati qonunda (Mehnat kodeksida) belgilanadi.",
+    "s": "Konstitutsiya 45-m. 2-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra davlat qaysi ta’lim turlarini bepul olishni kafolatlaydi?",
+    "o": [
+     "Umumiy o‘rta va boshlang‘ich professional ta’lim",
+     "Har qanday shakl va bosqichdagi oliy hamda o‘rta ta’lim",
+     "Faqat maktabgacha ta’lim va tarbiya",
+     "Magistratura va doktorantura ta’limi"
+    ],
+    "c": 0,
+    "e": "Davlat bepul umumiy o‘rta ta’lim va boshlang‘ich professional ta’lim olishni kafolatlaydi; umumiy o‘rta ta’lim bundan tashqari majburiydir.",
+    "s": "Konstitutsiya 50-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyada qaysi huquq madaniy huquqlar guruhiga kiritilgan?",
+    "o": [
+     "Malakali tibbiy xizmatdan foydalanish huquqi",
+     "Ijtimoiy ta’minot olish huquqi",
+     "Ilmiy va badiiy ijod erkinligi",
+     "Uy-joyli bo‘lish huquqi"
+    ],
+    "c": 2,
+    "e": "Ilmiy, texnikaviy va badiiy ijod erkinligi hamda intellektual mulk madaniy huquqlar sirasiga kiradi; qolganlari ijtimoiy huquqlardir.",
+    "s": "Konstitutsiya 53-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Ta’lim olish huquqini bir vaqtning o‘zida ham madaniy, ham ijtimoiy huquqlar qatoriga kiritgan olim kim?",
+    "o": [
+     "O. Kutafin",
+     "Manfred Novak",
+     "Z.M. Islomov",
+     "Sh. Asadov"
+    ],
+    "c": 3,
+    "e": "Sh. Asadov ta’lim huquqini ikki guruhga ham kiritadi; O. Kutafin uni ijtimoiy huquq deb biladi, M. Novak oliy ta’limni odatda madaniy huquq sifatida qayd etadi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Bemor hayotiga xavf soluvchi aniq belgilarsiz to‘satdan kuchli kasallikda yoki surunkali kasallik kuchayganda ko‘rsatiladigan yordam qanday ataladi?",
+    "o": [
+     "Shoshilinch tibbiy yordam",
+     "Kechiktirib bo‘lmaydigan tibbiy yordam",
+     "Yuqori texnologik ixtisoslashgan yordam",
+     "Palliativ tibbiy yordam"
+    ],
+    "c": 1,
+    "e": "Kechiktirib bo‘lmaydigan yordamda hayotga xavfning aniq belgilari bo‘lmaydi; shoshilinch yordam esa jarohat, zaharlanish kabi tez aralashuv talab qiladigan holatlarda ko‘rsatiladi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Akademik erkinlikni tashqi aralashuv va ta’qiblardan xavotirsiz tadqiqot, o‘qitish va muloqot erkinligi deb ta’riflagan Rim kommyunikesi qayerda qabul qilingan?",
+    "o": [
+     "YUNESKO Bosh konferensiyasida",
+     "BMT Inson huquqlari kengashida",
+     "Yevropa ta’lim vazirlari konferensiyasida",
+     "Yevropa Kengashi Parlament assambleyasida"
+    ],
+    "c": 2,
+    "e": "Rim kommyunikesi 2020-yil 19-noyabrda Yevropa ta’lim vazirlari konferensiyasida qabul qilingan va akademik erkinlikning zamonaviy ta’rifini bergan.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra davlat bandlikni ta’minlash bilan bir qatorda nimani qisqartirish choralarini ko‘radi?",
+    "o": [
+     "Kambag‘allikni",
+     "Davlat xizmatchilari sonini",
+     "Xususiy tadbirkorlar sonini",
+     "Mehnat migratsiyasini to‘liq"
+    ],
+    "c": 0,
+    "e": "Davlat fuqarolarning bandligini ta’minlash, ularni ishsizlikdan himoya qilish, shuningdek kambag‘allikni qisqartirish choralarini ko‘radi.",
+    "s": "Konstitutsiya 43-m. 1-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Konstitutsiyaga ko‘ra meros huquqi davlat tomonidan himoya qilinadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Mulk huquqiga bag‘ishlangan moddada meros huquqining davlat himoyasida ekani alohida mustahkamlangan.",
+    "s": "Konstitutsiya 41-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Tibbiy yordamning kafolatlangan hajmini davlat hisobidan olish huquqi Konstitutsiyada fuqaroligidan qat’i nazar har bir shaxsga berilgan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Kafolatlangan hajmdagi tibbiy yordamni qonunda belgilangan tartibda davlat hisobidan olish huquqi O‘zbekiston fuqarolariga berilgan; fuqarolikdan qat’i nazar bepul — shoshilinch yordam.",
+    "s": "Konstitutsiya 48-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Aholining ijtimoiy jihatdan ehtiyojmand toifalarini uy-joy bilan ta’minlash tartibi Konstitutsiyaga ko‘ra Vazirlar Mahkamasi qarori bilan belgilanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Ehtiyojmand toifalarni uy-joy bilan ta’minlash tartibi qonun bilan belgilanadi; davlat esa uy-joy qurilishini rag‘batlantiradi.",
+    "s": "Konstitutsiya 47-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Konstitutsiyaga ko‘ra oliy ta’lim tashkilotlariga qonunga muvofiq akademik erkinlik va o‘zini o‘zi boshqarish huquqi beriladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Oliy ta’lim tashkilotlariga akademik erkinlik, o‘zini o‘zi boshqarish, tadqiqotlar o‘tkazish va o‘qitish erkinligi huquqi beriladi.",
+    "s": "Konstitutsiya 51-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "«Bog‘bon» MChJ direktori xodimlarga dam olish kunlari ish haqisiz hosil yig‘imiga chiqishni buyurdi. Rad etganlar ishdan bo‘shatish bilan ogohlantirildi. Hududda favqulodda holat e’lon qilinmagan, sud qarori ham yo‘q. Vaziyatga qanday baho beriladi?",
+    "o": [
+     "Direktor intizomiy vakolati doirasida harakat qilgan",
+     "Majburiy mehnat taqiqi buzilgan",
+     "Faqat ish haqi bo‘yicha fuqarolik nizosi yuzaga kelgan",
+     "Mavsumiy ishlar bo‘lgani uchun buyruq qonuniy"
+    ],
+    "c": 1,
+    "e": "Sud hukmi bilan tayinlangan jazo ijrosi yoki qonunda ko‘rsatilgan boshqa hollardan tashqari majburiy mehnat taqiqlanadi; bo‘shatish tahdidi ostida haqsiz ish shunday mehnatdir.",
+    "s": "Konstitutsiya 44-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Kimyo zavodi yonidagi mahalla aholisi havoda zararli moddalar ko‘payganidan xavotirlanib, monitoring natijalarini so‘radi. Tuman ekologiya bo‘limi ma’lumotni «idora ichki hujjati» deb berishni rad etdi. Aholi huquq klinikasiga murojaat qildi. Qaysi konstitutsiyaviy huquq bevosita cheklangan?",
+    "o": [
+     "Malakali tibbiy xizmatdan bepul foydalanish huquqi",
+     "Mulkni erkin egalik qilish va tasarruf etish huquqi",
+     "Ekologik holat haqida ishonchli axborot olish huquqi",
+     "Shaxsiy hayot daxlsizligi huquqi"
+    ],
+    "c": 2,
+    "e": "Har kim qulay atrof-muhitga va uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega; monitoring natijalarini yashirish shu huquqni cheklaydi.",
+    "s": "Konstitutsiya 49-m.",
+    "l": 2
+   }
+  ],
+  "syujet": {
+   "title": "Asosiy qonun izidan",
+   "chars": [
+    {
+     "kod": "D.S.",
+     "ism": "Dilnoza Saidova",
+     "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+    },
+    {
+     "kod": "A.R.",
+     "ism": "Asror Rahimov",
+     "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+    },
+    {
+     "kod": "M.Q.",
+     "ism": "Malika Qodirova",
+     "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Botir To‘rayev",
+     "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+    },
+    {
+     "kod": "N.X.",
+     "ism": "Nodir Xolmatov",
+     "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+    }
+   ],
+   "nom": "10-bob. Chang bosgan mahalla",
+   "intro": "Imzosiz xatni o‘qib chiqqan D.S. ertasi kuni ertalab klinika jamoasini Chinor bog‘i yoniga olib bordi: keksa daraxtlar o‘rnida endi chang ko‘tarilgan qurilish maydoni turardi. B.T. mahalla quduqlaridagi suv loyqalanib qolganini, bolalar esa tunlari yo‘talayotganini aytdi. A.R. iskalalar orasida dars vaqtida sement tashiyotgan o‘smirlarni ko‘rib qoldi, M.Q. esa bog‘ yerining egasi haqidagi meros hujjatlarini izlashga kirishdi. Uzoqdan ularni kuzatib turgan N.X. qo‘riqchilariga past ovozda nimadir deb buyruq berdi.",
+   "outro": "Yarim tunda M.Q. arxiv papkasidan R.Y. qarindoshi nomiga yozilgan vasiyatnomani topdi — biroq uning sanasi vasiyat qiluvchi vafotidan bir oy keyin qo‘yilgan edi.",
+   "qs": [
+    {
+     "q": "Qurilish changidan xavotirga tushgan B.T. hokimlikdan mahalla quduqlaridagi suv tahlili natijalarini so‘radi, ammo «ichki hujjat» degan javob oldi. Bu yerda qaysi huquq daxldor?",
+     "o": [
+      "Ekologik axborot olish huquqi",
+      "Malakali tibbiy xizmatdan foydalanish huquqi",
+      "Ijtimoiy ta’minot olish huquqi",
+      "Mulkdor bo‘lish va merosga ega bo‘lish huquqi"
+     ],
+     "e": "Konstitutsiya har kimga qulay atrof-muhitga va uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqini kafolatlaydi; suv sifati ma’lumoti aynan shunday axborotdir.",
+     "s": "Konstitutsiya 49-m."
+    },
+    {
+     "q": "N.X. bog‘ o‘rnidagi qurilish loyihasini mahalla bilan maslahatlashmay tasdiqlatmoqchi. D.S. davlatning shaharsozlik sohasidagi qaysi konstitutsiyaviy majburiyatini eslatdi?",
+     "o": [
+      "Jamoatchilik nazorati uchun shart-sharoit yaratish",
+      "Har bir loyihani faqat referendumda tasdiqlash",
+      "Qurilishda faqat davlatning buyurtmachi bo‘lishi",
+      "Har bir loyihani Senat tomonidan ko‘rib chiqish"
+     ],
+     "e": "Davlat ekologik huquqlarni ta’minlash va atrof-muhitga zararli ta’sirga yo‘l qo‘ymaslik uchun shaharsozlikda jamoatchilik nazorati shart-sharoitlarini yaratadi.",
+     "s": "Konstitutsiya 49-m."
+    },
+    {
+     "q": "A.R. qurilish maydonida dars vaqtida sement tashiyotgan o‘smirlarni ko‘rdi. Pudratchi «ular o‘z xohishi bilan pul topyapti» deb javob berdi. Bu holatga qanday baho beriladi?",
+     "o": [
+      "Ta’limga to‘sqinlik qiluvchi bolalar mehnati taqiqlangan",
+      "Ota-ona roziligi bo‘lsa, bunday mehnat qonuniy",
+      "Haq to‘lansa, bu holat hech qanday buzilish emas",
+      "Faqat mehnat shartnomasi yo‘qligi uchun xato"
+     ],
+     "e": "Konstitutsiya bolalarning sog‘lig‘i, xavfsizligi va rivojlanishiga xavf soluvchi, jumladan ta’lim olishiga to‘sqinlik qiluvchi mehnatini taqiqlaydi; ixtiyoriylik bunga asos emas.",
+     "s": "Konstitutsiya 44-m."
+    },
+    {
+     "q": "Qurilish ishchilari B.T.ga shikoyat qildi: N.X. ularga mehnatga haq to‘lashning belgilangan eng kam miqdoridan kam haq to‘lab, buni «o‘zaro kelishuv» deb atamoqda. To‘g‘ri xulosa qaysi?",
+     "o": [
+      "Haq eng kam miqdordan kam bo‘lishi mumkin emas",
+      "Taraflar kelishgan bo‘lsa, istalgan miqdor qonuniy",
+      "Eng kam miqdor faqat davlat xizmatchilariga oid",
+      "Ishchi rozilik bergani uchun da’vo qilolmaydi"
+     ],
+     "e": "Har kim mehnati uchun kamsitishlarsiz va mehnatga haq to‘lashning belgilangan eng kam miqdoridan kam bo‘lmagan adolatli haq olish huquqiga ega; kelishuv bu kafolatni bekor qilmaydi.",
+     "s": "Konstitutsiya 42-m."
+    },
+    {
+     "q": "«Yashil vodiy» MChJ geodezisti homiladorligini ma’lum qilgach, unga «loyiha tugaguncha ish haqingiz yarmiga tushadi» deyildi. Bu qaror qanday baholanadi?",
+     "o": [
+      "Homiladorlik sababli ish haqini kamaytirish taqiqlanadi",
+      "Ish beruvchi ish haqini erkin kamaytirishi mumkin",
+      "Faqat ishdan bo‘shatish taqiqlangan, kamaytirish emas",
+      "Ayolning yozma roziligi bo‘lsa, bu qonuniy"
+     ],
+     "e": "Konstitutsiya ayollarni homiladorligi yoki bolasi borligi sababli ishga olishni rad etish, ishdan bo‘shatish va ularning ish haqini kamaytirishni taqiqlaydi.",
+     "s": "Konstitutsiya 42-m."
+    },
+    {
+     "q": "Muddatni quvgan N.X. ishchilarni bir oy davomida dam olish kunisiz ishlatdi, mehnat ta’tilini esa «loyiha tugagach» deb qoldirdi. Avvalo qaysi huquq poymol bo‘lgan?",
+     "o": [
+      "Dam olish huquqi",
+      "Ijod erkinligi",
+      "Uy-joyli bo‘lish huquqi",
+      "Ta’lim olish huquqi"
+     ],
+     "e": "Har kim dam olish huquqiga ega; yollanib ishlovchilarga u ish vaqti davomiyligi, dam olish kunlari va haq to‘lanadigan har yilgi mehnat ta’tilini belgilash orqali ta’minlanadi.",
+     "s": "Konstitutsiya 45-m."
+    },
+    {
+     "q": "Iskaladan yiqilgan ishchi kaskasiz va himoya kamarisiz ishlagani ma’lum bo‘ldi. Ish beruvchi mehnat sohasidagi qaysi konstitutsiyaviy kafolatni buzgan?",
+     "o": [
+      "Xavfsizlik va gigiyena talablariga mos sharoit",
+      "Kasb va faoliyat turini erkin tanlash kafolati",
+      "Ishsizlikdan himoyalanish kafolati",
+      "Haq to‘lanadigan ta’til kafolati"
+     ],
+     "e": "Har kim xavfsizlik va gigiyena talablariga javob beradigan qulay mehnat sharoitlarida ishlash huquqiga ega; himoya vositalarisiz ishlatish shu kafolatni buzadi.",
+     "s": "Konstitutsiya 42-m."
+    },
+    {
+     "q": "Buzilish xavfi ostidagi uylardan birida yashovchi kam ta’minlangan ko‘p bolali oila boshqa uy-joy so‘radi. Ijtimoiy jihatdan ehtiyojmand toifalarni uy-joy bilan ta’minlash tartibi nima bilan belgilanadi?",
+     "o": [
+      "Qonun bilan",
+      "Hokim qarori bilan",
+      "Mahalla yig‘ini qarori bilan",
+      "Vazirlik buyrug‘i bilan"
+     ],
+     "e": "Konstitutsiyaga ko‘ra aholining ijtimoiy jihatdan ehtiyojmand toifalarini uy-joy bilan ta’minlash tartibi qonun bilan belgilanadi; davlat uy-joy qurilishini rag‘batlantiradi.",
+     "s": "Konstitutsiya 47-m."
+    },
+    {
+     "q": "M.Q. R.Y. qarindoshining bank hisobvarag‘i ko‘chirmasini bankdan so‘radi, ammo rad javobi oldi. Bankning rad etishi qaysi konstitutsiyaviy kafolatga tayanadi?",
+     "o": [
+      "Bank siri kafolati",
+      "Mulk shakllarining tengligi",
+      "Tadbirkorlik erkinligi",
+      "Meros huquqi kafolati"
+     ],
+     "e": "Konstitutsiya mulk huquqi bilan bir qatorda bank sirini ham kafolatlaydi; hisobvaraq ma’lumotlari begona shaxsga qonuniy asos va tartibsiz berilmaydi.",
+     "s": "Konstitutsiya 41-m."
+    },
+    {
+     "q": "Imzosiz xatda bog‘ yeri R.Y.ning qarindoshiga «otasidan meros» bo‘lib o‘tgani yozilgan. D.S. merosga oid qaysi konstitutsiyaviy qoidani eslatdi?",
+     "o": [
+      "Meros huquqi qonun bilan kafolatlanadi",
+      "Meros faqat hokim roziligi bilan o‘tadi",
+      "Meros huquqi faqat davlat mulkiga taalluqli",
+      "Merosni faqat Oliy sud tasdiqlaydi"
+     ],
+     "e": "Konstitutsiya mulkdor bo‘lish huquqi bilan birga meros huquqini ham qonun bilan kafolatlaydi; biroq merosning haqiqiyligi qonuniy hujjatlar bilan isbotlanishi lozim.",
+     "s": "Konstitutsiya 41-m."
+    },
+    {
+     "q": "Qurilish yonidagi maktab o‘qituvchisi yig‘inda chang haqida gapirgani uchun N.X. qo‘riqchilari uni jamoa oldida haqoratladi. Davlatning o‘qituvchilarga nisbatan qanday majburiyati bor?",
+     "o": [
+      "Ularning sha’ni va qadr-qimmatini himoya qilish",
+      "Ularni faqat davlat maktablarida ishlatish",
+      "Ularga jamoat ishlarida qatnashishni taqiqlash",
+      "Ularni majburiy ravishda yig‘inlarga jalb etish"
+     ],
+     "e": "Konstitutsiya o‘qituvchi mehnatini jamiyat taraqqiyoti asosi sifatida e’tirof etadi; davlat o‘qituvchilarning sha’ni, qadr-qimmati va farovonligi haqida g‘amxo‘rlik qiladi.",
+     "s": "Konstitutsiya 52-m."
+    },
+    {
+     "q": "A.R.ning kursdoshi bog‘ atrofidagi havo tarkibini tadqiq qildi. Fakultet rahbari esa «hokimlik norozi bo‘ladi» deb natijalarni chop etishni taqiqladi. Bu nimaga zid?",
+     "o": [
+      "Akademik erkinlik kafolatiga",
+      "Bank siri kafolatiga",
+      "Meros huquqi kafolatiga",
+      "Dam olish huquqi kafolatiga"
+     ],
+     "e": "Akademik erkinlik tadqiq qilish, nashr etish va fikr bildirishni tashqi aralashuvsiz amalga oshirishni anglatadi; tashqi bosim sababli nashrni taqiqlash unga zid.",
+     "s": "Konstitutsiya 51-m."
+    },
+    {
+     "q": "Mahalla rassomining Chinor bog‘i haqidagi suratlari «Yashil vodiy» reklama bannerlarida muallif ruxsatisiz ishlatildi. Rassom qaysi konstitutsiyaviy qoidaga tayanadi?",
+     "o": [
+      "Intellektual mulk qonun bilan muhofaza qilinadi",
+      "Mulk huquqi faqat ko‘chmas mulkka taalluqli",
+      "Badiiy asar yaratilgach jamoat mulkiga aylanadi",
+      "Reklama erkinligi muallif huquqidan ustun"
+     ],
+     "e": "Konstitutsiya ilmiy, texnikaviy va badiiy ijod erkinligini kafolatlaydi, intellektual mulk esa qonun bilan muhofaza qilinadi; asardan ruxsatsiz foydalanish bu himoyani buzadi.",
+     "s": "Konstitutsiya 53-m."
+    },
+    {
+     "q": "Klinikadagi bahsda M.Q. ta’lim olish huquqining huquqlar tizimidagi o‘rni haqida olimlar fikrini keltirdi. Sh. Asadov bu huquqni qaysi guruhga kiritadi?",
+     "o": [
+      "Ham madaniy, ham ijtimoiy huquqlarga",
+      "Faqat siyosiy huquqlarga",
+      "Faqat shaxsiy huquqlarga",
+      "Faqat iqtisodiy huquqlarga"
+     ],
+     "e": "A. Bezuglov, L. Belomastnix va O. Kutafin ta’limni ijtimoiy huquq deb hisoblaydi, Sh. Asadov esa uni ham madaniy, ham ijtimoiy huquqlar qatoriga kiritadi.",
+     "s": ""
+    },
+    {
+     "q": "Changdan nafas yo‘llari kasalligiga chalingan B.T.dan tuman poliklinikasi ko‘rik uchun haq talab qildi. Fuqaro sifatida u qanday tibbiy yordamni davlat hisobidan olishga haqli?",
+     "o": [
+      "Qonunda belgilangan kafolatlangan hajmdagi yordamni",
+      "Xususiy klinikadagi har qanday yordamni",
+      "Faqat nogironlik belgilangach ko‘rsatiladigan yordamni",
+      "Faqat sud qarori bilan tayinlangan yordamni"
+     ],
+     "e": "Konstitutsiyaga ko‘ra fuqarolar qonunda belgilangan tartibda tibbiy yordamning kafolatlangan hajmini davlat hisobidan olishga haqli.",
+     "s": "Konstitutsiya 48-m."
+    }
+   ]
+  }
+ }
+}

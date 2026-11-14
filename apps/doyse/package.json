@@ -1,0 +1,26 @@
+{
+  "name": "@huquq/doyse",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "lint": "biome lint",
+    "lint:yangi": "biome lint --changed --no-errors-on-unmatched --diagnostic-level=warn",
+    "build": "python3 dizayn/platforma-v6/build_site.py",
+    "test": "GATE_UNIT=1 sh test/gate.sh",
+    "test:gate": "sh test/gate.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@biomejs/biome": "2.6.6",
+    "esbuild": "^0.28.2",
+    "wrangler": "^4.136.2"
+  },
+  "private": true,
+  "dependencies": {
+    "@anthropic-ai/sdk": "0.133.0",
+    "@huquq/api": "*"
+  }
+}

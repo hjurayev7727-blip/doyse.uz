@@ -1,0 +1,360 @@
+{
+ "mission": "m07",
+ "q": {
+  "m07a_0": {
+   "t": "At 05:12 P.O. wrote in the chat: \"The bank has blocked it, there's no way. I'm out\" and did not continue the second wave started at 05:10 - this is voluntary renunciation of the crime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. In voluntary renunciation the person stops while aware that the act can be completed (CC Art. 26(1)). P.O. believed there was \"no way\", and the transfers were stopped at 05:10:04 by the bank's anti-fraud system - a circumstance beyond his control, i.e. an attempt (CC Art. 25(2))."
+  },
+  "m07a_1": {
+   "t": "SIM cards and fake IDs in F.T.'s office: an act creating conditions for committing or [[concealing]] an intentional crime, if stopped due to circumstances [[beyond the person's control]] [[after the completion]] of the crime, is deemed [[preparation]].",
+   "iz": "Wrong fragment - \"after the completion\". Under CC Art. 25(1) the act must be stopped \"before the commencement\" of the crime. The \"NurPay-3\" plan was stopped by the search on 25.02 before it began, so this is preparation."
+  },
+  "m07a_2": {
+   "t": "Preparation for a crime is criminal only in respect of a grave or especially grave crime; therefore F.T.'s collecting of SIM cards is first checked against the crime category.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Art. 25(1) of the CC of Uzbekistan does not limit preparation by category: creating conditions for committing or concealing any \"intentional crime\" is preparation. The grave/especially grave restriction is a typical confusion with the codes of other states."
+  },
+  "m07a_3": {
+   "t": "If an intentional crime has [[begun]] but, due to circumstances [[within]] the person's control, was [[not completed]], it is deemed an [[attempt]] to commit the crime - such is P.O.'s wave at 05:10.",
+   "iz": "Wrong fragment - \"within\". Under CC Art. 25(2) the crime must remain uncompleted due to circumstances \"beyond\" the person's control. P.O.'s wave was stopped by the bank's anti-fraud system - a circumstance outside P.O.'s will."
+  },
+  "m07a_4": {
+   "t": "Case condition: the money on the 12 cards has not yet been withdrawn, and withdrawing it in cash is deemed the act that completes the theft. At 07:10 at the ATM, Sh.A. saw there was neither a camera nor a guard, yet withdrew no money from the 12 cards and at 08:30 handed the cards over to the bank — this is voluntary renunciation of a crime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. Under the case condition, withdrawal is the act that completes the theft. CC Art. 26(1): stopping while aware that the act can be completed is voluntary renunciation. Seeing there was neither a camera nor a guard, Sh.A. was aware of the opportunity (m07e2); he stopped by his own decision."
+  },
+  "m07a_5": {
+   "t": "Voluntary renunciation of a crime [[excludes liability]]; however, if the act actually committed by the person contains the elements of [[another]] crime with [[all]] their features, the person [[is released from punishment]] for that act - in Sh.A.'s case this aspect is examined separately.",
+   "iz": "Wrong fragment - \"is released from punishment\". CC Art. 26(3): if the act actually committed contains all the features of the elements of another crime, the person \"is liable under this Code\". Voluntary renunciation excludes liability only for the crime renounced (Art. 26(2))."
+  },
+  "m07a_6": {
+   "t": "R.X. put the disks in a bag and reached the exit door, but because of J.E.'s blow could not take them out of the warehouse - this is the stage of preparation for theft.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Putting the disks in the bag is the start of performing the actus reus of theft, i.e. the crime has begun. It was not completed due to a circumstance beyond R.X.'s control (J.E.'s blow) - this is an attempt (CC Art. 25(2)), not preparation (Art. 25(1))."
+  },
+  "m07a_7": {
+   "t": "When sentencing R.X.: for preparation and attempt, of the [[maximum]] penalty under the Special Part article no more than [[two thirds]] may be imposed, and for an [[inchoate]] crime [[life]] imprisonment may not be imposed.",
+   "iz": "Wrong fragment - \"two thirds\". Under CC Art. 58(2) the limit is \"three quarters\" of the maximum penalty. The ban on imposing life imprisonment for an inchoate crime is in CC Art. 58(3)."
+  },
+  "m07a_8": {
+   "t": "Liability for an inchoate crime is determined not under a separate \"attempt article\" but under the Special Part article establishing liability for the completed crime - P.O. is liable for the second wave under Art. 169.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 25(3): liability for preparation and attempt is determined under the Special Part article establishing liability for the completed crime (with a reference to Article 25). The Special Part has no separate \"attempt\" article."
+  },
+  "m07a_9": {
+   "t": "In voluntary renunciation the person stops while aware of the [[impossibility]] of completing the act: Sh.A. did not withdraw the [[216 000 000]] UZS on 12 cards, handed the cards to the bank at [[08:30]] and [[told everything]].",
+   "iz": "Wrong fragment - \"impossibility\". Under CC Art. 26(1) the person must stop while aware of the \"possibility\" of completing the act. Stopping because it is impossible (as with P.O.) is an attempt. The remaining facts match evidence m07e2."
+  },
+  "m07b_0": {
+   "t": "On 03.02.2026 at 05:10 P.O. sent 1 200 000 000 UZS to 60 cards; at 05:10:04 the bank's anti-fraud system stopped all transfers, and the money did not leave the account. How is the second wave assessed?",
+   "o": [
+    "Attempt: the crime began but was not completed for a reason beyond his control",
+    "Preparation: the money did not reach the cards, so the crime had not yet begun",
+    "Voluntary renunciation: at 05:12 P.O. himself said \"I'm out\" and stopped his actions",
+    "Completed theft: the act was completed by sending the transfer order"
+   ],
+   "iz": "Sending the transfers is the start of performing the theft; the money did not leave the account because of the bank's anti-fraud system. This is an attempt under CC Art. 25(2). Preparation (Art. 25(1)) occurs before the crime begins; and \"I'm out\" came from having no opportunity - the requirement of Art. 26(1) is absent."
+  },
+  "m07b_1": {
+   "t": "On 25.02.2026 F.T.'s office was found to contain 30 SIM cards, 25 copies of fake IDs and a \"NurPay-3\" spreadsheet (taking 5 billion UZS from another organization in March, date, executors). The plan was not carried out. How is the act assessed?",
+   "o": [
+    "Attempt: setting the date and executors in the spreadsheet is the start of the crime",
+    "Not criminal: the plan is mere intent, no external action was taken",
+    "Preparation: means and a plan were prepared, stopped before the crime began",
+    "Voluntary renunciation: F.T. himself dropped the plan before March came"
+   ],
+   "iz": "Collecting SIM cards and fake IDs is creating conditions for a crime; it was stopped before the crime began by the search (a circumstance beyond F.T.'s control) - CC Art. 25(1). This is not bare intent (there are means), nor voluntary renunciation (Art. 26(1): the stopping was not his own decision)."
+  },
+  "m07b_2": {
+   "t": "At 07:10 Sh.A. left without withdrawing money from 12 cards: \"There was neither a camera nor a guard - I could easily have withdrawn it. But I remembered my mother's face.\" Which decisive feature makes the renunciation voluntary?",
+   "o": [
+    "That, remembering his mother, he sincerely repented of his act",
+    "Stopping the act while aware that it could be completed",
+    "That he handed the cards to the bank at 08:30 and told everything",
+    "That there really was no camera or guard at all near the ATM"
+   ],
+   "iz": "CC Art. 26(1) gives a clear criterion of voluntariness: the person stops the act \"while aware of the possibility\" of completing it. Motive (repentance) is not required by law; handing over the cards and the objective safety of the situation do not in themselves establish voluntariness."
+  },
+  "m07b_3": {
+   "t": "Suppose the investigation found P.O. to be a member of an organized group. How does the \"three quarters of the maximum penalty\" limit apply to P.O. when sentencing for the second wave (attempt)?",
+   "o": [
+    "It applies: the limit is mandatory for any inchoate crime whatsoever",
+    "It does not apply: the exception arises from the especially large amount, Art. 169(4)",
+    "It applies: the exception in para. (a) covers only especially dangerous recidivists",
+    "It does not apply: the exception in Art. 58(2)(a) also extends to P.O."
+   ],
+   "iz": "CC Art. 58(2)(a): the three-quarters rule does not apply to especially dangerous recidivists or members of an organized group or criminal association, and P.O. is a member of an organized group. Para. (a) is not limited to recidivists; an especially large amount is not among the exceptions of Art. 58(2)."
+  },
+  "m07b_4": {
+   "t": "Which of the episodes of 03.02.2026 is a completed crime (not preparation or attempt)?",
+   "o": [
+    "P.O. at 05:10 sent 1 200 000 000 UZS to 60 cards, and the bank stopped it",
+    "R.X. put the disks in a bag and was stopped at the exit by J.E.'s blow",
+    "P.O. at 01:12-04:55 transferred 3 840 000 000 UZS to 212 cards, money withdrawn",
+    "F.T. collected 30 SIM cards and 25 fake IDs for \"NurPay-3\""
+   ],
+   "iz": "In the first wave the money reached 212 cards and 1 740 000 000 UZS was withdrawn in cash (m04e4) - the crime was completed. The 05:10 wave and R.X.'s disks are attempts (CC Art. 25(2)), \"NurPay-3\" is preparation (CC Art. 25(1))."
+  },
+  "m07b_5": {
+   "t": "The court is sentencing P.O. for the second wave (attempt). What, apart from the general principles, MUST the court take into account for an inchoate crime?",
+   "o": [
+    "The degree to which the intent was realized and the reasons the crime was not completed",
+    "The harm that could have occurred had the crime been completed, and P.O.'s income",
+    "The duration of the attempt and the technical capabilities of the bank's anti-fraud system",
+    "The time the criminal intent arose and the number of persons involved in the crime"
+   ],
+   "iz": "CC Art. 58(1): when sentencing for an inchoate crime the court takes into account the gravity of the crime, the degree to which the criminal intent was realized and the reasons why the crime was not completed. The other factors are not listed in this part."
+  },
+  "m07b_6": {
+   "t": "Suppose: P.O. sent the transfers at 05:10 and the bank did not stop them; at 05:11, knowing the money would certainly reach the cards, P.O. himself cancelled all the transfers and the money did not leave the account. How is this assessed?",
+   "o": [
+    "Attempt: once the transfer was sent the act was over, renunciation is impossible",
+    "Active repentance: release from liability possible under Art. 66",
+    "Preparation: the money did not leave the account, so the crime had not begun",
+    "Voluntary renunciation: aware the consequence was possible, he prevented it"
+   ],
+   "iz": "CC Art. 26(1), second form: preventing the criminal consequence while aware that it may occur is also voluntary renunciation; it excludes liability (Art. 26(2)). Art. 66 concerns repentance after a completed crime, whereas here the crime was not completed."
+  },
+  "m07b_7": {
+   "t": "Based on R.X.'s additional statement of 26.02.2026 and the expert finding (m07e4), and on the items seized at the warehouse (m04e2): which fact is the basis for assessing R.X.'s act as an inchoate crime rather than a completed theft?",
+   "o": [
+    "That his bag held a container of petrol for burning the disks",
+    "That the disks were not taken out of the warehouse and could not be disposed of",
+    "That he secretly entered the warehouse with a duplicate key without the guard knowing",
+    "That, due to a 2024 contusion, he could not fully control his actions"
+   ],
+   "iz": "Theft is completed when the property is taken and an opportunity to dispose of it arises. The disks were not taken out of the warehouse - the crime was not completed: CC Art. 25(2) (attempt). The petrol and the duplicate key do not change the stage of the crime; the Art. 18¹ situation (m06e2) is a matter concerning the subject."
+  },
+  "m07c_0": {
+   "t": "Which of the episodes of 03.02.2026 and later are inchoate crimes (preparation or attempt)? (select 2 or 3 correct answers)",
+   "o": [
+    "P.O.'s second wave of 1 200 000 000 UZS at 05:10",
+    "Sh.A. leaving at 07:10 without withdrawing money from 12 cards",
+    "The \"NurPay-3\" plan and SIM cards found in F.T.'s office",
+    "F.T. converting the money into USDT at 06:00-08:00",
+    "R.X. putting the disks in the bag but failing to get out"
+   ],
+   "iz": "The second wave and R.X.'s disks are attempts (CC Art. 25(2)), \"NurPay-3\" is preparation (CC Art. 25(1)). Sh.A. is voluntary renunciation (CC Art. 26(1)) and is not punished as an inchoate crime; F.T.'s conversion is a completed act."
+  },
+  "m07c_1": {
+   "t": "Which conditions are required for Sh.A.'s renunciation to be deemed voluntary? (select 2 or 3 correct answers)",
+   "o": [
+    "Coming to the authorities himself and reporting the crime",
+    "Being aware of the possibility of completing the act",
+    "The only reason for renouncing being sincere repentance",
+    "Stopping the act or preventing the criminal consequence",
+    "Having fully compensated or remedied the damage caused"
+   ],
+   "iz": "CC Art. 26(1) requires only two things: awareness of the possibility of completion and stopping the act (or preventing the consequence). Reporting, a motive of repentance and compensation of damage are features of Art. 66 (active repentance), not conditions of voluntary renunciation."
+  },
+  "m07c_2": {
+   "t": "The investigation is assessing the position of the persons in the case. In which cases does the \"three quarters of the maximum penalty\" limit for inchoate crimes NOT APPLY? (select 2 or 3 correct answers)",
+   "o": [
+    "When the person who attempted the crime is found to be an especially dangerous recidivist",
+    "When the person who attempted the crime has one previous conviction",
+    "When the person is a member of an organized group or criminal association",
+    "When the crime is aimed at property in an especially large amount",
+    "In an inchoate crime against peace and security"
+   ],
+   "iz": "CC Art. 58(2)(a) - especially dangerous recidivists, members of an organized group or criminal association; point (b) - inchoate crimes against peace and security. An ordinary criminal record (R.X. was convicted in 2022) or an especially large amount is not listed as an exception."
+  },
+  "m07c_3": {
+   "t": "Assume R.X.'s attempted theft of the disks is qualified under CC Art. 169(3). R.X. is neither a member of an organized group nor an especially dangerous recidivist. What is the maximum term of imprisonment, in years, that may be imposed on him for this attempt? (number only)",
+   "iz": "Sanction of CC Art. 169(3): imprisonment from five to eight years, the maximum being 8 years. CC Art. 58(2): the penalty for an attempt may not exceed three quarters of the maximum penalty: 8 × 3/4 = 6 years. The exceptions of point (a) (especially dangerous recidivist, member of an organized group) do not apply to R.X.",
+   "u": "years"
+  },
+  "m07c_4": {
+   "t": "Assume the \"NurPay-3\" plan (5 billion UZS) is qualified as preparation for theft under CC Art. 169(4), and F.T. has been found by the investigation to be a member of an organized group. What is the maximum term of imprisonment, in years, that may be imposed on F.T. for this preparation? (number only)",
+   "iz": "CC Art. 169(4): from eight to fifteen years. Normally the 3/4 limit (11.25 years) applies to preparation, but under CC Art. 58(2)(a) it does not apply to members of an organized group - so the maximum is 15 years.",
+   "u": "years"
+  },
+  "m07c_5": {
+   "t": "Which evidence directly shows that P.O. believed the second wave could not be completed, i.e. that his stopping was not voluntary renunciation?",
+   "iz": "m07e1 contains P.O.'s message at 05:12: \"The bank has blocked it, there's no way\". Stopping while aware that completion is impossible does not meet the requirement of CC Art. 26(1) — this is an attempt (CC Art. 25(2)). m04e4 only says that the bank stopped the transfers; m07e2 and m07e4 concern Sh.A. and R.X."
+  },
+  "m07c_6": {
+   "t": "Which evidence proves that Sh.A. was aware he could withdraw the money from 12 cards (the criterion of voluntariness)?",
+   "iz": "m07e2: \"There was neither a camera nor a guard — I could easily have withdrawn it\", after which he handed the cards to the bank. This confirms the criterion of CC Art. 26(1), \"while aware of the possibility of completion\". m07e1 — P.O. was aware that completion was impossible, m03e4 — a student sold his card."
+  },
+  "m07c_7": {
+   "t": "B.S. was born on 20.01.2010. Suppose: in December 2025 B.S. bought employees' passwords to steal money from NurPay, but on 10.01.2026 he was apprehended before the theft began. Can he be held liable for preparation under Art. 169?",
+   "o": [
+    "No: B.S. was not yet 16 at the time, the age in Art. 17(1) is not reached",
+    "No: preparation is punishable only for grave and especially grave crimes",
+    "Yes, but not under Art. 169, only under Art. 278⁴",
+    "Yes: liability under Art. 169 starts at 14, and preparation is criminal"
+   ],
+   "iz": "In December 2025 B.S. was 15. Under CC Art. 17(2), liability under Art. 169 starts at 14. CC Art. 25(1) does not limit preparation by crime category; under Art. 25(3) liability is determined according to Art. 169. 16 is the general threshold (Art. 17(1)) and does not apply here."
+  },
+  "m07d_0": {
+   "t": "P.O. at 01:12-04:55 transferred 3 840 000 000 UZS to 212 cards, the money was withdrawn from the cards",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "The money reached the cards and 1 740 000 000 UZS was withdrawn - the theft was completed; liability under CC Art. 169, without a reference to Article 25.",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_1": {
+   "t": "P.O. at 05:10 sent 1 200 000 000 UZS to 60 cards, at 05:10:04 the bank's anti-fraud system stopped it",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "The crime began but was not completed for a reason beyond P.O.'s control - CC Art. 25(2) (attempt).",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_2": {
+   "t": "30 SIM cards, 25 fake IDs and the \"NurPay-3\" plan found in F.T.'s office, the plan stopped by the search",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "Conditions were created, and it was stopped by the search before the crime began - CC Art. 25(1) (preparation).",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_3": {
+   "t": "Case condition: withdrawing the money from the card is the act that completes the theft. Sh.A. at 07:10, though there was no camera or guard, took no money from 12 cards and handed the cards to the bank",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "Under the case condition the crime is not completed; stopping while aware that the act could be completed — CC Art. 26(1); liability is excluded (Art. 26(2)).",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_4": {
+   "t": "R.X. put the disks in a bag and reached the exit, the disks were not taken out because of J.E.'s blow",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "The theft began but was not completed because of an external obstacle (J.E.) - CC Art. 25(2) (attempt), not preparation.",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_5": {
+   "t": "F.T. at 06:00-08:00 converted 2 100 000 000 UZS into USDT and transferred it to wallet \"0x7a…e41\"",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "The acts of exchanging and transferring the property were fully performed - the act under CC Art. 243 is completed; Art. 25 does not apply.",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_6": {
+   "t": "Hypothetical: on 02.02 P.O. set up a login script but was apprehended before entering the system",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "A means was prepared, performance of the theft had not begun and was stopped for a reason beyond P.O.'s control - CC Art. 25(1).",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07d_7": {
+   "t": "Hypothetical: seeing that nobody was around, R.X. put the disks back and left empty-handed",
+   "o": [
+    "Preparation",
+    "Attempt",
+    "Completed crime",
+    "Voluntary renunciation"
+   ],
+   "iz": "He stopped while aware that completion was possible - CC Art. 26(1); liability for theft is excluded (Art. 26(2)).",
+   "ttl": "Sort by stage of the crime"
+  },
+  "m07z_0": {
+   "t": "Suppose (case condition: withdrawing the money from the card in cash is the act that completes the theft): at 07:10 Sh.A. inserted the first card into the ATM and entered the PIN. At that moment a guard came up, said the hall was closing and led him away from the ATM; no money was withdrawn. At 07:40 the same day Sh.A. was detained with the cards. How is Sh.A.'s act regarding the 12 cards assessed?",
+   "o": [
+    "Attempt: the withdrawal had begun, the guard is a circumstance beyond his control",
+    "Voluntary renunciation: although he could withdraw the money, he left of his own accord",
+    "Preparation: no money was withdrawn, so the crime had not yet begun",
+    "Not criminal: the money stayed on the card, so no harm was caused"
+   ],
+   "iz": "Under the case condition, withdrawal is the completing act. Inserting the card and entering the PIN is the start of performing the withdrawal. The reason for stopping was that the guard led him away, i.e. a circumstance beyond Sh.A.'s control: CC Art. 25(2) (attempt). Art. 26(1) requires the person to stop on his own while aware that completion is possible."
+  },
+  "m07z_1": {
+   "t": "On 03.02.2026 at 02:30 R.X. entered the warehouse with a duplicate key, put 4 backup server disks in a bag and reached the exit door; his bag held a container of petrol for burning the disks. At that moment he was stopped by J.E.'s blow, and the disks were not taken out. Which conclusions are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "Stealing the disks is an inchoate crime, i.e. an attempt",
+    "Because petrol was brought, the theft is deemed completed",
+    "J.E.'s blow is a circumstance beyond his control - no voluntary renunciation",
+    "Under Art. 58(2) the penalty must not exceed half of the maximum",
+    "Liability is determined under Art. 169 with a reference to Article 25"
+   ],
+   "iz": "The disks were not taken out - attempt (CC Art. 25(2)); he stopped because of J.E.'s blow - the requirement of Art. 26(1) is absent; liability under CC Art. 25(3) is determined according to Art. 169. The limit in CC Art. 58(2) is \"three quarters\", not half; the petrol does not complete the crime."
+  },
+  "m07z_2": {
+   "t": "Suppose the investigation qualified R.X.'s attempt at 02:31:10 to strike J.E. on the head with a pipe (J.E. dodged) as an attempted intentional infliction of grave bodily harm under CC Art. 104(2)(k) (with an object used as a cold weapon). R.X. is neither an especially dangerous recidivist nor a member of an organized group. What is the maximum term of imprisonment, in years, that may be imposed on him? (number only)",
+   "iz": "Sanction of CC Art. 104(2): imprisonment from five to eight years, the maximum being 8 years. CC Art. 58(2): for an attempt, three quarters of the maximum penalty - 8 × 3/4 = 6 years. The exceptions (points (a), (b)) do not apply to R.X.",
+   "u": "years"
+  },
+  "m07z_3": {
+   "t": "On 12.01.2026 B.S. wrote the \"NurLoader\" program and gave it to SOYA. Suppose events went differently: in order to delete the logs, on 02.02.2026 B.S. installed a remote access program at his home, but on the night of 03.02 the power went out and the deletion did not happen. How is this act assessed?",
+   "o": [
+    "Attempt to conceal the crime, since it began with installing the program",
+    "Voluntary renunciation of the crime, since B.S. himself did not delete the logs",
+    "Creating conditions for concealing the crime, stopped before it began",
+    "Non-criminal act, since the CC covers only preparation for committing a crime"
+   ],
+   "iz": "CC Art. 25(1) includes in preparation the creation of conditions \"for committing or concealing\" a crime. Installing the program is not the start of deletion but the creation of conditions; the reason for stopping was the power cut, beyond B.S.'s control, so Art. 26(1) does not apply."
+  }
+ },
+ "ev": {
+  "m07e1": {
+   "tur": "Bank statement",
+   "sarlavha": "Details of the second wave",
+   "matn": "05:10 - 1 200 000 000 UZS sent to 60 cards.\n05:10:04 - the bank's anti-fraud system stopped all transfers.\nP.O. (in the chat, 05:12): \"The bank has blocked it, there's no way. I'm out.\""
+  },
+  "m07e2": {
+   "tur": "Statement",
+   "sarlavha": "Sh.A.'s statement",
+   "matn": "\"At 07:10 I stood at the ATM with 12 cards, each had money on it. There was neither a camera nor a guard - I could easily have withdrawn it. But I remembered my mother's face. I didn't withdraw the money, at 08:30 I handed the cards to the bank and told everything.\" Bank: 216 000 000 UZS on the 12 cards was preserved."
+  },
+  "m07e3": {
+   "tur": "Search record",
+   "sarlavha": "F.T.'s office",
+   "matn": "Found: 30 new SIM cards, 25 copies of fake ID cards, a spreadsheet named \"NurPay-3\" - a plan to take another 5 billion UZS from another organization in March (date, executors). The plan was not carried out: the search took place on 25.02."
+  },
+  "m07e4": {
+   "tur": "Statement",
+   "sarlavha": "R.X.'s additional statement",
+   "matn": "\"I put the disks in the bag and reached the exit door. At that moment J.E. hit me. The disks were not taken out.\" Expert examination: R.X. intended to burn the disks; for this his bag held a container of petrol."
+  }
+ },
+ "case": {
+  "oldin": [
+   "B.S. wrote the program at 15 and deleted the logs at 16.",
+   "R.X. is sane, but an Art. 18¹ situation.",
+   "U.Q. was insane at the time of the act."
+  ],
+  "vazifa": "Which crime was completed, which remained at the stage of preparation or attempt, and who voluntarily renounced (Art. 25-26)?"
+ }
+}

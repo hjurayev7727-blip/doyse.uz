@@ -1,0 +1,355 @@
+{
+ "mission": "m12",
+ "q": {
+  "m12a_0": {
+   "t": "Under Art. 58(2), R.X.'s punishment for attempted theft under Art. 169(3) must not exceed six years, since the maximum punishment under Part 3 is eight years.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: punishment for an attempt may not exceed three quarters of the maximum punishment — 8 × 3/4 = 6 years (CC Art. 58(2)). R.X. is neither an especially dangerous recidivist nor a member of an organized group."
+  },
+  "m12a_1": {
+   "t": "Under Art. 61, one day of imprisonment corresponds to [[three]] days of correctional labour, [[two]] days of restriction of liberty and [[four]] hours of compulsory community service — this is how R.X.'s [[1 year]] of CL is converted.",
+   "iz": "Wrong fragment — \"two\": one day of imprisonment corresponds to ONE day of restriction of liberty or of committal to a disciplinary unit (CC Art. 61(a))."
+  },
+  "m12a_2": {
+   "t": "If P.O. is punished for the second wave (attempt) under Art. 169(4), the three-quarters limit of Art. 58(2) applies to him even if he is a member of an organized group.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: the three-quarters rule does not apply to especially dangerous recidivists or members of an organized group or criminal association (CC Art. 58(2)(a))."
+  },
+  "m12a_3": {
+   "t": "If D.R. has the circumstances of points [[(a)]] and [[(b)]] of Art. 55 and none of those of Art. 56, then under Art. 57¹ the punishment does not exceed [[three quarters]] of the maximum punishment: for 2 years of CL that is [[16]] months.",
+   "iz": "Wrong fragment — \"three quarters\": Art. 57¹ provides two thirds (24 × 2/3 = 16 months). Three quarters is the Art. 58(2) rule for inchoate crimes. CC Art. 57¹."
+  },
+  "m12a_4": {
+   "t": "The time R.X. spent in custody (2 months) and under house arrest (4 months) is credited in the judgment as a total of 6 months of imprisonment.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: each day of detention, custody or house arrest counts as one day of imprisonment (CC Art. 62(a)): 2 + 4 = 6 months."
+  },
+  "m12a_5": {
+   "t": "From the prosecutor's list for P.O., [[\"especially large amount\"]] is not taken into account as an element of the crime, while [[\"choosing a woman\"]] and [[\"not admitting guilt\"]] are not taken into account as absent from the Art. 56 list on the basis of [[Art. 56(2)]].",
+   "iz": "Wrong fragment — \"Art. 56(2)\": it is CC Art. 56(3) that prohibits deeming a circumstance not on the list aggravating; Part 2 gives the court the right not to recognize a listed circumstance. Element of the crime — last part of Art. 56."
+  },
+  "m12a_6": {
+   "t": "The prosecutor asks that P.O.'s \"not admitting guilt in court\" be deemed an aggravating circumstance — the court may deem it aggravating on the basis of Art. 56(2).",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: the court may not deem aggravating any circumstances not provided for in Art. 56 (CC Art. 56(3)); not admitting guilt is not on the list."
+  },
+  "m12a_7": {
+   "t": "Under Art. 58, [[life]] imprisonment is not imposed for an attempt, and the punishment does not exceed [[three quarters]] of the maximum punishment; this limit does not apply to [[especially dangerous recidivists]] and members of [[a group of persons]].",
+   "iz": "Wrong fragment — \"a group of persons\": the exception concerns members of an organized group or criminal association (CC Art. 58(2)(a)); a group by prior conspiracy is not covered. Life imprisonment — Art. 58(3)."
+  },
+  "m12a_8": {
+   "t": "Since the especially large amount is a mandatory element in qualifying P.O.'s act under Art. 169(4)(a), it is not separately taken into account as an aggravating circumstance in sentencing.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: if a circumstance is provided for in a Special Part article as a mandatory element of the crime, it is not taken into account in sentencing (CC Art. 56, last part)."
+  },
+  "m12a_9": {
+   "t": "R.X.'s 2 months of custody and 4 months of house arrest are, under [[Art. 61]], equated to [[6]] months of imprisonment or [[18]] months of correctional labour, since one day equals [[three]] days of CL.",
+   "iz": "Wrong fragment — \"Art. 61\": crediting time of detention, custody and house arrest is governed by CC Art. 62 (1 day = 1 day of imprisonment = 3 days of CL); Art. 61 is the rule for adding different punishments."
+  },
+  "m12b_0": {
+   "t": "R.X. is being sentenced under Art. 169(3) (5–8 years of imprisonment) for attempted theft of the disks. He is a dangerous recidivist, but not an especially dangerous recidivist and not a member of an organized group. What is the maximum punishment that may be imposed on him?",
+   "o": [
+    "8 years — an attempt is punished like a completed crime",
+    "6 years — three quarters of 8 years (Art. 58(2))",
+    "5 years 4 months — two thirds of 8 years (Art. 57¹)",
+    "4 years — half of 8 years, even with recidivism"
+   ],
+   "iz": "CC Art. 58(2): punishment for an attempt does not exceed three quarters of the maximum punishment: 8 × 3/4 = 6 years. The exceptions (especially dangerous recidivist, organized group) do not apply to R.X.; two thirds is the Art. 57¹ rule."
+  },
+  "m12b_1": {
+   "t": "In the second wave P.O. tried to transfer UZS 1.2 billion; the bank stopped it (Art. 169(4), attempt). The court found SOYA_Ops to be an organized group and P.O. its member. What is the maximum term of imprisonment for this attempt?",
+   "o": [
+    "11 years 3 months — three quarters of 15 years (Art. 58(2))",
+    "10 years — two thirds of 15 years (Art. 57¹)",
+    "20 years — the general limit of imprisonment",
+    "15 years — no Art. 58 limit for a member of an organized group"
+   ],
+   "iz": "CC Art. 58(2)(a): the three-quarters rule does not apply to members of an organized group, so the upper limit of the sanction is 15 years (Art. 169(4)). 20 years is the general limit in Art. 50; it cannot exceed the sanction."
+  },
+  "m12b_2": {
+   "t": "D.R. surrendered and confessed and voluntarily compensated the damage; there are no aggravating circumstances. The court is imposing CL on her under Art. 278¹(2) (fine or 1–2 years of CL). What is the maximum term?",
+   "o": [
+    "16 months — two thirds of 24 months (Art. 57¹)",
+    "18 months — three quarters of 24 months (Art. 58)",
+    "12 months — the minimum limit of the sanction (Art. 57)",
+    "24 months — Art. 57¹ applies only to imprisonment"
+   ],
+   "iz": "CC Art. 57¹: points (a) and (b) of Art. 55 are present and there are no Art. 56 circumstances — punishment does not exceed two thirds of the maximum punishment: 24 × 2/3 = 16 months. The rule refers to \"the term or amount of punishment\", not only to imprisonment."
+  },
+  "m12b_3": {
+   "t": "The prosecutor listed aggravating circumstances for P.O.: 1) especially large amount; 2) as part of an organized group; 3) mercenary motive; 4) choosing a woman (D.R.) as the victim; 5) not admitting guilt in court. In which pair are BOTH circumstances absent from the Art. 56 list?",
+   "o": [
+    "3) mercenary motive and 4) choosing a woman as the victim",
+    "2) organized group and 5) not admitting guilt in court",
+    "4) choosing a woman as the victim and 5) not admitting guilt",
+    "2) as part of an organized group and 3) acting out of mercenary motive"
+   ],
+   "iz": "CC Art. 56 includes \"organized group\" (point (l)) and \"mercenary motive\" (point (j)); a woman victim only if her pregnancy was evident (point (a)); not admitting guilt is absent. An especially large amount is not on the list either, but it is an element under Art. 169(4)(a). Anything outside the list cannot be deemed aggravating (Art. 56(3))."
+  },
+  "m12b_4": {
+   "t": "F.T. received separate punishments under Art. 243 (5–10 years, grave crime) and Art. 278⁹(2) (covert mining, not posing a great public danger). By what method is the final punishment for the aggregate of crimes imposed?",
+   "o": [
+    "Full or partial addition — absorption does not apply (Art. 59(3))",
+    "Absorption or addition, but not above the 10 years of Art. 243 (Art. 59(2))",
+    "Absorption only — the milder punishment is absorbed by the more severe one (Art. 59(1))",
+    "Addition — the unserved part of the first judgment is added (Art. 60(1))"
+   ],
+   "iz": "CC Art. 59(3): if at least one of the crimes in the aggregate is grave or especially grave, punishment is imposed only by full or partial addition, within the limits of the General Part. Art. 59(2) applies only to an aggregate of crimes not posing a great public danger and less grave crimes; Art. 60 — several judgments."
+  },
+  "m12b_5": {
+   "t": "R.X. received 3 years of imprisonment under Art. 169(3) (attempt) and 1 year of correctional labour under Art. 111(1). The court added the punishments in full. Disregarding pre-trial custody, what is the final punishment?",
+   "o": [
+    "4 years — one year of CL equals one year of imprisonment",
+    "3 years 6 months — two days of CL equal one day of imprisonment",
+    "3 years — CL is executed separately and not added",
+    "3 years 4 months — three days of CL equal one day of imprisonment"
+   ],
+   "iz": "CC Art. 61(b): one day of imprisonment corresponds to three days of CL: 12 months of CL = 4 months of imprisonment; 36 + 4 = 40 months = 3 years 4 months. Separate execution applies only to a fine and deprivation of a certain right (Art. 61(2))."
+  },
+  "m12b_6": {
+   "t": "Defence counsel asks for Art. 57¹ to be applied to Sh.A.: Sh.A. surrendered and confessed, actively assisted in solving the crime, and acted under threat. What condition does the law require for Art. 57¹ to apply?",
+   "o": [
+    "Presence of any two mitigating circumstances from Art. 55",
+    "Points (a) and (b) of Art. 55 present and no circumstances of Art. 56(1)",
+    "One of points (a) or (b) of Art. 55 and no previous conviction",
+    "Points (a) and (d) of Art. 55 — admitting guilt and coercion"
+   ],
+   "iz": "CC Art. 57¹: the circumstances of points (a) and (b) of Art. 55(1) (surrender and confession/active assistance and voluntary reparation of damage) must be present and the aggravating circumstances of Art. 56(1) absent. Threat (point (d)) is not part of this condition."
+  },
+  "m12b_7": {
+   "t": "Suppose: R.X. received only 1 year of correctional labour under Art. 111(1). He spent 2 months in custody and 4 months under house arrest. After crediting these periods, how much CL remains to be served?",
+   "o": [
+    "6 months of CL remain — custody and house arrest equal 6 months of CL",
+    "8 months of CL remain — house arrest not credited, custody counted 1:2",
+    "The punishment is deemed fully served — 6 months equal 18 months of CL",
+    "10 months of CL remain — only the 2 months of custody count 1:1"
+   ],
+   "iz": "CC Art. 62(b): one day of detention, custody or house arrest equals three days of CL: 6 months × 3 = 18 months of CL, more than 12 months — the punishment is fully served. House arrest is credited too."
+  },
+  "m12c_0": {
+   "t": "R.X. is receiving 3 years of imprisonment under Art. 169(3) (attempt) and 1 year of CL under Art. 111(1); he was in custody 03.02–03.04.2026 and under house arrest 03.04–03.08.2026. Which calculations are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "The 6 months of custody and house arrest equal 6 months of imprisonment",
+    "1 year of CL corresponds to 4 months of imprisonment when adding punishments",
+    "Two days of house arrest count as one day of imprisonment",
+    "Full addition gives 3 years 4 months; after crediting, 2 years 10 months remain",
+    "The maximum punishment for the attempt under Art. 58 is 5 years 4 months"
+   ],
+   "iz": "CC Art. 62(a): each day 1:1 (house arrest too); CC Art. 61(b): 1 day of imprisonment = 3 days of CL → 12 months of CL = 4 months; 36 + 4 − 6 = 34 months = 2 years 10 months. Art. 58(2): 8 × 3/4 = 6 years."
+  },
+  "m12c_1": {
+   "t": "At the court hearing the following was established about Sh.A. (m12e1). Which of these are mitigating circumstances as a specific item of Art. 55(1)? (select 2 or 3 correct answers)",
+   "o": [
+    "Surrendered and confessed, actively assisted in solving the crime (point (a))",
+    "Acted under threat — as a result of coercion (point (d))",
+    "His mother is disabled (group 1) and he is the sole breadwinner — a separate item of Art. 55",
+    "He is the nephew of the deputy district hokim — positive character (point (c))",
+    "He is 23 years old — crime committed by a minor (point (g))"
+   ],
+   "iz": "CC Art. 55(1)(a) — surrender and confession, active assistance; (d) — as a result of coercion. Family circumstances are not a separate item (the court may consider them under Art. 55(2)); kinship is not mitigating; at 23 he is an adult."
+  },
+  "m12c_2": {
+   "t": "To which of the following persons does the \"three quarters\" rule of Art. 58(2) NOT APPLY when sentencing for an inchoate crime? (select 2 or 3 correct answers)",
+   "o": [
+    "P.O., found by the court to be a member of an organized group (second wave)",
+    "A person previously found to be an especially dangerous recidivist (case)",
+    "Dangerous recidivist R.X. (attempted theft of the disks)",
+    "Minor B.S. (attempted deletion of logs, case)",
+    "A participant in a group by prior conspiracy (case condition)"
+   ],
+   "iz": "CC Art. 58(2)(a): the rule does not apply to especially dangerous recidivists or members of an organized group or criminal association. A dangerous recidivist, a minor and a participant in a group by prior conspiracy are not covered by the exception."
+  },
+  "m12c_3": {
+   "t": "The 1 year of correctional labour imposed on R.X. under Art. 111(1) is being added in full to the imprisonment imposed under Art. 169(3). How many months of imprisonment does this CL equal? (1 year = 12 months; number only)",
+   "iz": "CC Art. 61(b): one day of imprisonment corresponds to three days of correctional labour: 12 : 3 = 4 months.",
+   "u": "months"
+  },
+  "m12c_4": {
+   "t": "Suppose: the person liable for the second-wave attempt (Art. 169(4), 8–15 years) is not a member of an organized group and not an especially dangerous recidivist. What is the maximum number of months of imprisonment that may be imposed on him? (number only)",
+   "iz": "CC Art. 58(2): three quarters of the maximum punishment: 15 years = 180 months; 180 × 3/4 = 135 months (11 years 3 months). This limit does not apply to a member of an organized group.",
+   "u": "months"
+  },
+  "m12c_5": {
+   "t": "Which piece of evidence shows R.X.'s periods of detention, custody and house arrest to be credited under Art. 62 in sentencing?",
+   "iz": "m12e2: 03.02–03.04.2026 detention and custody (2 months), 03.04–03.08.2026 house arrest (4 months) — under CC Art. 62 a total of 6 months of imprisonment. m10e1 is the 2022 criminal record."
+  },
+  "m12c_6": {
+   "t": "Which piece of evidence shows that P.O. is a member of a stable, pre-formed group, i.e. the factual basis for not applying the \"three quarters\" limit of Art. 58(2) to him?",
+   "iz": "m08e1: the \"SOYA_Ops\" group with roles assigned on 05.12.2025, a \"big job\" after three trials — an organized group (CC Art. 29(4)); the Art. 58(2) rule does not apply to its members. m07e1 shows only the attempt, m12e3 the rule."
+  },
+  "m12c_7": {
+   "t": "Suppose: F.T. surrendered and confessed and voluntarily compensated the damage, and there are no aggravating circumstances. What is the maximum term that may be imposed on him under Art. 243 (5–10 years)?",
+   "o": [
+    "7 years 6 months — three quarters of the maximum punishment",
+    "5 years — half of the maximum punishment, the minimum limit",
+    "10 years — Art. 57¹ lowers only the minimum limit",
+    "6 years 8 months — two thirds of the maximum punishment"
+   ],
+   "iz": "CC Art. 57¹: punishment does not exceed two thirds of the maximum punishment: 120 months × 2/3 = 80 months = 6 years 8 months. Three quarters is the Art. 58(2) rule (inchoate crime)."
+  },
+  "m12d_0": {
+   "t": "Sh.A. surrendered and confessed and actively assisted in solving the crime",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "Surrender and confession and active assistance in solving the crime — CC Art. 55(1)(a).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_1": {
+   "t": "Sh.A. collected the cards under coercion, following SOYA's threat \"I'll spread your uncle's video\"",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "Committing a crime as a result of coercion — CC Art. 55(1)(d) (even if under Art. 41¹ it does not exclude criminality).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_2": {
+   "t": "J.E. committed the act under Art. 107 while intoxicated, with 1.4 per mille of alcohol in his blood",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "Committing a crime while intoxicated — CC Art. 56(1)(n) (2026 wording); it is not an element of the Art. 107 crime.",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_3": {
+   "t": "R.X. committed the attempt before his conviction for theft had expired; the act was qualified under Art. 169(3)(a)",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "Since dangerous recidivism is a qualifying element, it is not counted again as Art. 56(m) (CC Art. 56, last part).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_4": {
+   "t": "Prosecutor: P.O. committed the theft as part of an organized group (an aggravating circumstance under Art. 56(1)), and the act was also qualified under Art. 169(4)(c)",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "An organized group is listed in Art. 56(1), but in Art. 169(4)(c) it is a qualifying element — it is not counted again in sentencing (CC Art. 56, last part).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_5": {
+   "t": "J.E. committed the act under Art. 107 while exceeding the limits of necessary defence",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "The circumstance of Art. 55(f) is a mandatory element of the Art. 107 crime — not taken into account (CC Art. 55, last part).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_6": {
+   "t": "Prosecutor: P.O. did not admit guilt in court, so the punishment should be harsher",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "Not on the Art. 56 list — cannot be deemed aggravating (CC Art. 56(3)).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12d_7": {
+   "t": "Prosecutor: P.O. chose a female employee who was not pregnant (D.R.) as the victim",
+   "o": [
+    "Mitigating (Art. 55)",
+    "Aggravating (Art. 56)",
+    "Not taken into account: mandatory element of the crime",
+    "Cannot be deemed aggravating (Art. 56(3))"
+   ],
+   "iz": "Art. 56(a) applies only to a woman whose pregnancy is evident; any other case is not on the list (CC Art. 56(3)).",
+   "ttl": "Sort the circumstances by their significance in sentencing"
+  },
+  "m12z_0": {
+   "t": "R.X. received 3 years of imprisonment under Art. 169(3) (attempt) and 1 year of correctional labour under Art. 111(1); the court added the punishments in full. He spent 2 months in custody and 4 months under house arrest. After crediting these periods, how many months of imprisonment remain to be served? (1 year = 12 months; number only)",
+   "iz": "CC Art. 61(b): 12 months of CL = 4 months of imprisonment; 36 + 4 = 40 months. CC Art. 62(a): custody and house arrest 1:1 — 6 months. 40 − 6 = 34 months (2 years 10 months).",
+   "u": "months"
+  },
+  "m12z_1": {
+   "t": "Suppose: F.T. received 6 years of imprisonment under Art. 243 and 1 year of restriction of liberty under Art. 278⁹(2). The court decided to add the punishments in full. What will the final punishment be?",
+   "o": [
+    "7 years of imprisonment — one day of restriction of liberty equals one day of imprisonment",
+    "6 years of imprisonment and 1 year of restriction of liberty — each executed separately",
+    "6 years 4 months of imprisonment — three days of restriction of liberty equal one day of imprisonment",
+    "6 years of imprisonment — the milder punishment is absorbed by the more severe one"
+   ],
+   "iz": "CC Art. 61(a): one day of imprisonment equals one day of restriction of liberty; full addition: 6 + 1 = 7 years (Art. 59, sixth part — the more severe type). Separate execution applies only to a fine and deprivation of a certain right (Art. 61(2)); Art. 59(3) has no absorption."
+  },
+  "m12z_2": {
+   "t": "Judgment is being passed on R.X.: Art. 169(3)(a) (attempted theft by a dangerous recidivist, sanction 5–8 years) and Art. 111(1) (negligent infliction of moderately serious bodily injury); he is not a member of an organized group and spent 2 months in custody and 4 months under house arrest. Which conclusions are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "The punishment for the attempt must not exceed 6 years (Art. 58(2))",
+    "Recidivism will be a separate aggravating circumstance under Art. 56(m)",
+    "The aggregate punishment under Art. 59(3) is by addition only",
+    "Two days of house arrest count as one day of imprisonment",
+    "Life imprisonment is not possible for an attempt"
+   ],
+   "iz": "CC Art. 58(2): 8 × 3/4 = 6 years; Art. 58(3): no life imprisonment for an inchoate crime; Art. 59(3): Art. 169(3) is grave — addition. Recidivism is a qualifying element (Art. 56, last part); house arrest 1:1 (Art. 62(a))."
+  },
+  "m12z_3": {
+   "t": "Suppose: J.E. was detained and held in custody for 12 days from 03.02.2026. The court imposed on him a fine of 80 times the BCA under Art. 107 and credited the custody period. How many times the BCA must J.E. pay? (number only)",
+   "iz": "CC Art. 62(2): when a fine is imposed, one day of detention or custody equals one half of the BCA: 12 × 0.5 = 6 BCA; 80 − 6 = 74.",
+   "u": "× BCA"
+  }
+ },
+ "ev": {
+  "m12e1": {
+   "tur": "Court hearing record",
+   "sarlavha": "Sh.A.'s circumstances",
+   "matn": "Sh.A. surrendered and confessed, actively assisted in solving the crime, and saved UZS 216 million. He acted under threat. His mother is disabled (group 1); he is the sole breadwinner."
+  },
+  "m12e2": {
+   "tur": "Calculation sheet",
+   "sarlavha": "R.X.'s custody period",
+   "matn": "R.X. was detained and taken into custody from 03.02.2026 to 03.04.2026 (2 months), then was under house arrest from 03.04.2026 to 03.08.2026 (4 months).\nPunishments to be imposed on R.X.: Art. 169(3) (disks, attempt) — the court, applying Art. 57, imposes 3 years of imprisonment; Art. 111(1) (T.R., by negligence) — 1 year of correctional labour."
+  },
+  "m12e3": {
+   "tur": "Extract from the law",
+   "sarlavha": "Rule of Article 58",
+   "matn": "The term or amount of punishment for preparation and attempt must not exceed three quarters of the maximum punishment provided for in the Special Part article. This rule does not apply to especially dangerous recidivists or members of an organized group or criminal association (Art. 58(2))."
+  },
+  "m12e4": {
+   "tur": "Prosecutor's speech",
+   "sarlavha": "List of aggravating circumstances",
+   "matn": "Aggravating for P.O.: 1) especially large amount; 2) as part of an organized group; 3) mercenary motive; 4) choosing a woman as the victim (D.R.); 5) not admitting guilt in court."
+  }
+ },
+ "case": {
+  "oldin": [
+   "Most of the 6 proposals in the prosecutor's draft are contrary to law.",
+   "Punishments applicable to military servicemen do not apply to civilians.",
+   "The extract of sanctions is at hand."
+  ],
+  "vazifa": "Impose the punishment precisely: mitigating and aggravating circumstances, calculations under Arts. 57, 58, 59, 61, 62."
+ }
+}

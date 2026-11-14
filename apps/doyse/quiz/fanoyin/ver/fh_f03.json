@@ -1,0 +1,895 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif: kartalarda «A.» vaziyat qatnashchisi emas, ma’nosiz belgi bo‘lib turgan edi. Barcha 6 karta «A.» harakatlanuvchi shaxs bo‘ladigan qilib qayta yozildi; mazmun va kalitlar o‘zgarmadi. 2) juft[1]: «Tashkilot faoliyat tartibini belgilovchi, ta’sischilar tasdiqlagan hujjat» 73 belgi edi, ruxsat 70. Qisqartirildi. 3) duel[4]: to‘g‘ri variantda faqat «qonun» qolib, ta’sis hujjatlari tushib qolgan edi; bu FK 48-m.ga va izohga zid. Variant «Kodeks yoki ta’sis hujjati» deb tuzatildi. To‘g‘ri variant ajralib turmasligi uchun chalg‘ituvchilar uzaytirildi, izoh normaga moslandi. 4) duel[3]: unitar korxona mol-mulkining bo‘linmasligi FK 40-m.da emas, unitar korxona haqidagi alohida moddada. Modda raqami aniq tasdiqlanmagani uchun s bo‘sh qoldirildi.\noyin: 1) juft 2-to‘plam (to‘liq shirkat, AJ, QMJ javobgarligi) boron 3, 5, 6 savollarini takrorlardi. U «Qayta tashkil etish shaklini toping» to‘plamiga almashtirildi. 2) mos «Vakolatxona» boron 10 ni takrorlardi, uning o‘rniga «Firma nomi» qo‘yildi. 3) mos «Universal vorislik» va «Ustav fondi» ta’riflari 60 belgidan oshgan edi, ular qisqartirildi. 4) boron 3, 4, 6 va 10 da to‘g‘ri variant eng uzun bo‘lib ajralib turardi. Chalg‘ituvchi variantlar uzunlik bo‘yicha tenglashtirildi. Boron 3 izohidagi «birgalikda subsidiar» iborasi «solidar subsidiar»ga, boron 4 dagi «tijorat tashkiloti» FK atamasi bo‘yicha «tijoratchi tashkilot»ga tuzatildi. 5) juft 4-to‘plamda chap matndagi «birlashadi» so‘zi «Jamoat birlashmasi» javobini ochib qo‘yardi, matn qayta yozildi. 6) tasnif 5- va 6-kartalar operativ boshqaruvdan aniq farqlanmasdi: binoni ijaraga berish ham, mulkdor roziligi talabi ham ikkala huquqqa xos. Kartalar xo‘jalik yuritishning o‘ziga xos belgisiga keltirildi: ko‘char mulkni mustaqil tasarruf etish va ko‘chmas mulk uchun rozilik. 5-karta izohi ham tuzatildi. 7) s maydonlari bo‘sh qoldirildi. FK modda raqamlarini ishonchli tekshirish imkoni bo‘lmadi, noto‘g‘ri raqam yozishdan ko‘ra bo‘sh qoldirish ma’qul.\nquiz: 1) 3-mc: to‘g‘ri variant boshqalardan ancha uzun edi. Chalg‘ituvchi variantlar uzunligi tenglashtirildi, kalit o‘zgarmadi (c=3). 2) 7-mc: to‘g‘ri variant 60 belgidan oshib, eng uzun bo‘lib ajralib turardi. U qisqartirildi, chalg‘ituvchilar kengaytirildi (c=3). 3) 1-kz: to‘g‘ri variant eng uzun edi. Chalg‘ituvchilar uzunligi tenglashtirildi, «MChJ ga» imlosi «MChJga» deb tuzatildi (c=1). 4) 2-kz: to‘g‘ri variant eng uzun edi. U «Muddatidan oldin bajarish va zararni to‘lashni» deb qisqartirildi (c=3). Qolgan kalitlar, izohlar, manba qatorlari (FK 39, 41, 42, 44, 46, 47, 49, 50, 51, 79-m.) va 4/6/5 qiyinlik taqsimoti to‘g‘ri, takror yo‘q.\nsyujet: 1) 7-savol: «to‘g‘ridan to‘g‘ri» → «to‘g‘ridan-to‘g‘ri». Imlo xatosi tuzatildi. 2) 12-savol: to‘g‘ri variant boshqalaridan sezilarli uzun edi. U «Asosli: direktor ishonchnomasiz ish ko‘radi» deb qisqartirildi. 3) 15-savol: asosiy jamiyatning solidar javobgarligi sho‘ba jamiyat ko‘rsatma bo‘yicha tuzgan bitimning kontragentiga nisbatan bo‘ladi. Shu sababli savolga «xaridor oldida» aniqligi kiritildi, aks holda kalit noaniq edi. Qolgan savollar tekshirildi: kalitlar va manba qatorlari FK 39–47, 990-moddalarga mos, uzunlik va format qoidalari bajarilgan.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda tuzilgan tashkilot qaysi tashkiliy-huquqiy guruhga mansub?",
+     "cats": [
+      "Xo‘jalik jamiyati",
+      "Xo‘jalik shirkati",
+      "Ishlab chiqarish kooperativi",
+      "Notijorat tashkilot"
+     ],
+     "cards": [
+      {
+       "t": "A. va B. ustav fondini ulushlarga bo‘lib tashkilot tuzdi; ular tashkilot qarzlari uchun faqat qo‘shgan hissalari doirasida tavakkal qiladi.",
+       "c": 0,
+       "e": "Ustav fondi ulushlarga bo‘lingan va ishtirokchilar shaxsan javob bermaydigan tijoratchi tashkilot — mas’uliyati cheklangan jamiyat, ya’ni xo‘jalik jamiyati.",
+       "s": "FK 62-m."
+      },
+      {
+       "t": "A., B. va D. shartnoma tuzib, tashkilot nomidan tadbirkorlik qilishga va uning qarzlari uchun o‘z mol-mulki bilan birgalikda javob berishga kelishdi.",
+       "c": 1,
+       "e": "Ishtirokchilar tashkilot majburiyatlari bo‘yicha shaxsiy mol-mulki bilan javob beradigan tuzilma — to‘liq shirkat, ya’ni xo‘jalik shirkati.",
+       "s": "FK 60-m."
+      },
+      {
+       "t": "A. va o‘n nafar hunarmand shaxsiy mehnat bilan ishtirok etish va pay badallarini birlashtirish asosida a’zolik tashkiloti tuzdi.",
+       "c": 2,
+       "e": "Shaxsiy mehnat ishtiroki va pay badallarini birlashtirishga asoslangan a’zolik birlashmasi — ishlab chiqarish kooperativi, tijoratchi tashkilot.",
+       "s": "FK 69-m."
+      },
+      {
+       "t": "A. va boshqa fuqarolar foyda ko‘zlamay, ixtiyoriy mulkiy badallar hisobidan kam ta’minlangan bolalarga yordam beruvchi tashkilot tuzdi.",
+       "c": 3,
+       "e": "Asosiy maqsad foyda olish emas, balki ijtimoiy-xayriya maqsadi; ixtiyoriy badallar asosidagi tuzilma — jamg‘arma, ya’ni notijorat tashkilot.",
+       "s": "FK 75-m."
+      },
+      {
+       "t": "A. kapitali teng qiymatli qimmatli qog‘ozlarga bo‘lingan tashkilot tuzdi; qog‘oz egalari faqat ularning qiymati doirasida zarar ko‘radi.",
+       "c": 0,
+       "e": "Ustav fondi aksiyalarga bo‘lingan, aksiyadorlar jamiyat majburiyatlari bo‘yicha javob bermaydi — aksiyadorlik jamiyati xo‘jalik jamiyati turidir.",
+       "s": "FK 64-m."
+      },
+      {
+       "t": "A. va B. barcha mol-mulki bilan javob beradigan tashkilotga investor D. faqat o‘z hissasi doirasida tavakkal qilgan holda qo‘shildi.",
+       "c": 1,
+       "e": "To‘liq sheriklar bilan birga hissa qo‘shuvchi ham ishtirok etadigan tuzilma — kommandit shirkat, xo‘jalik shirkatining bir turi.",
+       "s": "FK 61-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qayta tashkil etish shaklini aniqlang",
+     "pairs": [
+      [
+       "A va B jamiyatlar tugab, ular o‘rnida bitta yangi C tuzildi",
+       "Qo‘shib yuborish"
+      ],
+      [
+       "A jamiyat B tarkibiga kirdi, B faoliyatini davom ettirdi",
+       "Qo‘shib olish"
+      ],
+      [
+       "A jamiyat tugab, uning negizida B va C jamiyatlar tuzildi",
+       "Bo‘lish"
+      ],
+      [
+       "A saqlanib qoldi, uning bir qismi negizida B tuzildi",
+       "Ajratib chiqarish"
+      ]
+     ],
+     "e": "Qo‘shib yuborishda barcha eski tashkilotlar tugaydi, qo‘shib olishda qabul qiluvchi saqlanadi; bo‘lishda asosiy tashkilot tugaydi, ajratib chiqarishda esa saqlanib qoladi.",
+     "s": "FK 49-m."
+    },
+    {
+     "title": "Yuridik shaxs tuzilmasi va hujjatlari",
+     "pairs": [
+      [
+       "Boshqa joyda barcha yoki bir qism vazifalarni bajaruvchi bo‘linma",
+       "Filial"
+      ],
+      [
+       "Faqat manfaatlarni ifodalash va himoya qilish uchun bo‘linma",
+       "Vakolatxona"
+      ],
+      [
+       "Ta’sischilar tasdiqlagan, faoliyat tartibini belgilovchi hujjat",
+       "Ustav"
+      ],
+      [
+       "Ta’sischilarning tashkilot tuzish va hissa qo‘shish haqidagi kelishuvi",
+       "Ta’sis shartnomasi"
+      ]
+     ],
+     "e": "Filial va vakolatxona yuridik shaxs emas, uning alohida bo‘linmalaridir; ustav va ta’sis shartnomasi esa yuridik shaxsning ta’sis hujjatlari hisoblanadi.",
+     "s": "FK 43-m.; FK 47-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Tijoratchi tashkilotni notijorat tashkilotdan ajratib turuvchi asosiy mezon nima?",
+     "o": [
+      "Foyda olish asosiy maqsad ekani",
+      "Mol-mulkining umumiy hajmi",
+      "Xodimlarining umumiy soni",
+      "Ta’sischilarining soni va tarkibi"
+     ],
+     "c": 0,
+     "e": "Tijoratchi tashkilot foyda olishni asosiy maqsad qiladi, notijorat tashkilot esa olingan foydani ishtirokchilar o‘rtasida taqsimlamaydi.",
+     "s": "FK 40-m."
+    },
+    {
+     "q": "Davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarda qanday asosda ishtirok etadi?",
+     "o": [
+      "Boshqa ishtirokchilar bilan teng asosda",
+      "Ustun huquqli subyekt sifatida",
+      "Faqat o‘z yuridik shaxslari orqali",
+      "Faqat ma’muriy buyruq tartibida"
+     ],
+     "c": 0,
+     "e": "Fuqarolik munosabatlarida davlat hokimiyat egasi sifatida emas, balki fuqarolar va yuridik shaxslar bilan teng asoslarda qatnashadi.",
+     "s": "FK 79-m. 1-q."
+    },
+    {
+     "q": "Davlat o‘z fuqarolik majburiyatlari bo‘yicha, qoida tariqasida, qaysi mol-mulk bilan javob beradi?",
+     "o": [
+      "Yuridik shaxslarga biriktirilmagan mol-mulki",
+      "Davlat korxonalariga biriktirilgan mol-mulki",
+      "Hududdagi barcha mulkdorlarning mol-mulki",
+      "Faqat budjetdan tashqari jamg‘armalari"
+     ],
+     "c": 0,
+     "e": "Davlat o‘z majburiyatlari bo‘yicha o‘z mulki bo‘lgan mablag‘lar bilan javob beradi; o‘zi tuzgan yuridik shaxslarning mol-mulki bilan javob bermaydi.",
+     "s": "FK 79-m. 3-q.; FK 80-m."
+    },
+    {
+     "q": "Muassasa o‘ziga biriktirilgan mol-mulkni boshqa shaxsga berishga haqlimi?",
+     "o": [
+      "Yo‘q, bunga haqli emas",
+      "Ha, istalgan shaxsga erkin beradi",
+      "Ha, faqat direktor qarori bilan",
+      "Ha, faqat ijaraga bera oladi"
+     ],
+     "c": 0,
+     "e": "Muassasa o‘ziga biriktirilgan va smeta bo‘yicha ajratilgan mablag‘ga olingan mol-mulkni boshqa shaxsga berishga yoki o‘zgacha tasarruf etishga haqli emas.",
+     "s": "FK 180-m. 1-q."
+    },
+    {
+     "q": "Ta’sischi o‘zi tuzgan yuridik shaxsning majburiyatlari bo‘yicha javob beradimi?",
+     "o": [
+      "Yo‘q, Kodeks yoki ta’sis hujjatidagi hollardan tashqari",
+      "Ha, barcha shaxsiy mol-mulki bilan to‘liq hajmda",
+      "Ha, har doim yuridik shaxs bilan solidar tartibda",
+      "Faqat qo‘shgan ulushining ikki baravari miqdorida"
+     ],
+     "c": 0,
+     "e": "Yuridik shaxs o‘z majburiyatlari bo‘yicha o‘z mol-mulki bilan javob beradi; ta’sischi faqat Kodeks yoki ta’sis hujjatlarida nazarda tutilgan hollarda javob beradi.",
+     "s": "FK 48-m."
+    },
+    {
+     "q": "Yuridik shaxs filialining rahbari qaysi hujjat asosida harakat qiladi?",
+     "o": [
+      "Yuridik shaxs bergan ishonchnoma",
+      "Filialning o‘z ustavi va muhri",
+      "Hokimlik bergan tayinlash orderi",
+      "Filial xodimlari majlisi qarori"
+     ],
+     "c": 0,
+     "e": "Filial rahbarini yuridik shaxs tayinlaydi va u yuridik shaxs bergan ishonchnoma asosida ish yuritadi; filial mustaqil yuridik shaxs emas.",
+     "s": "FK 47-m."
+    },
+    {
+     "q": "Notijorat tashkilot tadbirkorlik faoliyati bilan shug‘ullana oladimi?",
+     "o": [
+      "Ha, ustav maqsadlariga xizmat qilsa",
+      "Yo‘q, bu mutlaqo taqiqlangan",
+      "Ha, cheklovsiz istalgan turi bilan",
+      "Faqat chet el sherigi bo‘lsagina"
+     ],
+     "c": 0,
+     "e": "Notijorat tashkilot tadbirkorlikni faqat o‘zi tuzilgan maqsadlarga erishishga xizmat qiladigan va shu maqsadlarga mos keladigan darajada yuritishi mumkin.",
+     "s": "FK 40-m."
+    },
+    {
+     "q": "Qonunni qo‘pol buzgan yuridik shaxs majburiy tartibda qaysi organ qarori bilan tugatiladi?",
+     "o": [
+      "Sud",
+      "Prokuratura",
+      "Hokimlik",
+      "Soliq organi"
+     ],
+     "c": 0,
+     "e": "Ixtiyoriy tugatish ta’sischilar qarori bilan, litsenziyasiz yoki qonunda taqiqlangan faoliyat uchun majburiy tugatish esa sud qarori bilan bo‘ladi.",
+     "s": "FK 53-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Qo‘shib olish shaklida qayta tashkil etishda huquq va majburiyatlar qaysi hujjat asosida o‘tadi?",
+     "o": [
+      "Topshirish dalolatnomasi",
+      "Taqsimlash balansi",
+      "Tugatish balansi",
+      "Ta’sis shartnomasi"
+     ],
+     "e": "Qo‘shilish va qo‘shib olishda huquqlar topshirish dalolatnomasiga, bo‘linish va ajralib chiqishda esa taqsimlash balansiga muvofiq o‘tadi.",
+     "s": "FK 50-m."
+    },
+    {
+     "q": "Yagona ta’sischi tuzgan yuridik shaxs qaysi ta’sis hujjati asosida faoliyat yuritadi?",
+     "o": [
+      "Faqat ustav",
+      "Faqat ta’sis shartnomasi",
+      "Ustav va ta’sis shartnomasi",
+      "Davlat ro‘yxati guvohnomasi"
+     ],
+     "e": "Bir shaxs tuzgan yuridik shaxs u tasdiqlagan ustav asosida ish ko‘radi; ta’sis shartnomasi ta’sischilar bir nechta bo‘lganda tuziladi.",
+     "s": "FK 43-m. 3-q."
+    },
+    {
+     "q": "To‘liq shirkat ishtirokchilari shirkat majburiyatlari bo‘yicha qanday javob beradi?",
+     "o": [
+      "Butun mol-mulki bilan solidar subsidiar",
+      "Faqat qo‘shgan hissasi qiymati doirasida",
+      "Hissasiga karrali summada subsidiar",
+      "Faqat olgan foyda ulushi miqdorida"
+     ],
+     "e": "To‘liq shirkat ishtirokchilari shirkat majburiyatlari bo‘yicha o‘zlariga tegishli butun mol-mulk bilan solidar subsidiar javobgar bo‘ladi.",
+     "s": "FK 60-m. 1-q."
+    },
+    {
+     "q": "To‘liq shirkat ishtirokchisi kim bo‘lishi mumkin?",
+     "o": [
+      "Yakka tadbirkor, tijoratchi tashkilot",
+      "Istalgan muomalaga layoqatli fuqaro",
+      "Jamoat birlashmasi yoki jamg‘arma",
+      "Davlat organi yoki davlat muassasasi"
+     ],
+     "e": "To‘liq shirkat ishtirokchilari faqat yakka tadbirkorlar va (yoki) tijoratchi tashkilotlar bo‘lishi mumkin.",
+     "s": "FK 58-m. 3-q."
+    },
+    {
+     "q": "Aksiyadorlik jamiyatining ustav fondi nimalarga bo‘lingan bo‘ladi?",
+     "o": [
+      "Ma’lum miqdordagi aksiyalarga",
+      "Ishtirokchilar ulushlariga",
+      "A’zolarning pay badallariga",
+      "Obligatsiyalarga"
+     ],
+     "e": "AJ ustav fondi muayyan sondagi aksiyalarga bo‘linadi; aksiyadorlar zarar xavfini faqat o‘z aksiyalari qiymati doirasida ko‘taradi.",
+     "s": "FK 64-m. 1-q."
+    },
+    {
+     "q": "Hissasini to‘la qo‘shmagan MChJ ishtirokchisi jamiyat qarzlari bo‘yicha qanday javob beradi?",
+     "o": [
+      "To‘lanmagan qism doirasida solidar",
+      "Jamiyat qarzi uchun javob bermaydi",
+      "Butun mol-mulki bilan cheksiz",
+      "Hissasining ikki baravari miqdorida"
+     ],
+     "e": "Hissasini to‘la qo‘shmagan ishtirokchilar jamiyat majburiyatlari bo‘yicha hissaning to‘lanmagan qismi qiymati doirasida solidar javob beradi.",
+     "s": "FK 62-m. 2-q."
+    },
+    {
+     "q": "Litsenziya talab qilinadigan faoliyat bilan shug‘ullanish huquqi qachon vujudga keladi?",
+     "o": [
+      "Litsenziya olingan paytdan",
+      "Davlat ro‘yxatidan o‘tgan kundan",
+      "Ustav tasdiqlangan kundan",
+      "Ariza topshirilgan kundan"
+     ],
+     "e": "Litsenziya zarur bo‘lgan faoliyatga yuridik shaxsning huquqi litsenziya olingan paytdan yoki unda ko‘rsatilgan muddatdan vujudga keladi.",
+     "s": "FK 41-m. 4-q."
+    },
+    {
+     "q": "Yuridik shaxs qaysi paytdan boshlab tugatilgan hisoblanadi?",
+     "o": [
+      "Davlat reestridan chiqarilgach",
+      "Tugatish komissiyasi tuzilgach",
+      "Kreditorlarga e’lon berilgach",
+      "Oraliq balans tuzilgach"
+     ],
+     "e": "Tugatish yuridik shaxs davlat reestridan chiqarilgani haqida yozuv kiritilgach tugallangan, yuridik shaxs esa faoliyatini to‘xtatgan hisoblanadi.",
+     "s": "FK 55-m. 12-q."
+    },
+    {
+     "q": "Fuqarolik munosabatlarida davlat nomidan kim ish ko‘radi?",
+     "o": [
+      "Vakolati doirasidagi davlat organlari",
+      "Istalgan davlat xizmatchisi shaxsan",
+      "Faqat davlat unitar korxonalari",
+      "Faqat sud organlari"
+     ],
+     "e": "Davlat nomidan o‘z vakolatlari doirasida davlat hokimiyati va boshqaruv organlari o‘z harakatlari bilan huquqlar oladi va majburiyatlar zimmasiga oladi.",
+     "s": "FK 79-m. 2-q."
+    },
+    {
+     "q": "Yuridik shaxs vakolatxonasining asosiy vazifasi nima?",
+     "o": [
+      "Manfaatini ifodalaydi va himoya qiladi",
+      "Barcha funksiyalarini to‘liq bajaradi",
+      "Mustaqil ravishda tadbirkorlik qiladi",
+      "Ta’sischilar yig‘ilishini chaqiradi"
+     ],
+     "e": "Vakolatxona yuridik shaxs joylashgan yerdan tashqarida uning manfaatlarini ifoda etadi va himoya qiladi; funksiyalarni bajarish filialga xos.",
+     "s": "FK 47-m. 1-q."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Yuridik shaxs belgisini aniqlang",
+     "pairs": [
+      [
+       "Mol-mulki mustaqil balans yoki smetada hisobga olinadi",
+       "Mulkiy alohidalik"
+      ],
+      [
+       "Qarzlari bo‘yicha o‘z mol-mulki bilan javob beradi",
+       "Mustaqil mulkiy javobgarlik"
+      ],
+      [
+       "Ichki tuzilmasi va boshqaruv organlari mavjud",
+       "Tashkiliy birlik"
+      ]
+     ]
+    },
+    {
+     "title": "Qayta tashkil etish shaklini toping",
+     "pairs": [
+      [
+       "Ikki jamiyat o‘rnida bitta yangi jamiyat paydo bo‘ladi",
+       "Qo‘shilish"
+      ],
+      [
+       "Jamiyat tugab, uning o‘rnida ikki yangi jamiyat tuziladi",
+       "Bo‘linish"
+      ],
+      [
+       "Jamiyat saqlanib qoladi, tarkibidan yangi jamiyat tuziladi",
+       "Ajralib chiqish"
+      ]
+     ]
+    },
+    {
+     "title": "Majburiyat bo‘yicha javobgar subyektni toping",
+     "pairs": [
+      [
+       "Davlat tuzgan jamiyatning yetkazib beruvchiga qarzi",
+       "Jamiyatning o‘zi"
+      ],
+      [
+       "Filial direktori imzolagan shartnoma bo‘yicha qarz",
+       "Filialni tuzgan yuridik shaxs"
+      ],
+      [
+       "Vazirlik respublika nomidan olgan kredit bo‘yicha qarz",
+       "O‘zbekiston Respublikasi"
+      ]
+     ]
+    },
+    {
+     "title": "Notijorat tashkilot shaklini toping",
+     "pairs": [
+      [
+       "A’zoligi yo‘q, ixtiyoriy mulkiy badal asosida tuziladi",
+       "Jamg‘arma"
+      ],
+      [
+       "Mulkdor tuzib, to‘liq yoki qisman moliyalashtiradi",
+       "Muassasa"
+      ],
+      [
+       "Fuqarolar umumiy maqsad yo‘lida a’zolik asosida uyushadi",
+       "Jamoat birlashmasi"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Ta’sischi",
+     "b": "Tashkilotni tuzgan va unga mulk ajratgan shaxs",
+     "s": ""
+    },
+    {
+     "a": "Firma nomi",
+     "b": "Tijoratchi tashkilotning muomaladagi rasmiy atalishi",
+     "s": ""
+    },
+    {
+     "a": "Universal vorislik",
+     "b": "Barcha huquq va burchlarning boshqa shaxsga yaxlit o‘tishi",
+     "s": ""
+    },
+    {
+     "a": "Tugatish komissiyasi",
+     "b": "Yakunlash davrida tashkilotni boshqaradigan maxsus organ",
+     "s": ""
+    },
+    {
+     "a": "Ustav fondi",
+     "b": "Kreditor manfaatini kafolatlovchi eng kam mol-mulk miqdori",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Tashkilot mol-mulkka qaysi ashyoviy huquq asosida egalik qiladi?",
+     "cats": [
+      "Mulk huquqi",
+      "Muassasaning mustaqil tasarrufi",
+      "Operativ boshqarish huquqi"
+     ],
+     "cards": [
+      {
+       "t": "A. «Sharq» MChJ ishtirokchilar hissa sifatida bergan yuk mashinasidan foydalanmoqda va uni sotishga qaror qildi.",
+       "c": 0,
+       "e": "Ta’sischilar hissa sifatida bergan mol-mulk xo‘jalik jamiyatining o‘ziga tegishli bo‘ladi; ishtirokchilar faqat ulush bilan bog‘liq huquqlarni saqlaydi.",
+       "s": "FK 58-m. 1-q."
+      },
+      {
+       "t": "A. Ishlab chiqarish kooperativi a’zolarning pay badallari hisobiga sex jihozlarini sotib oldi.",
+       "c": 0,
+       "e": "Kooperativ a’zolar badallari va faoliyatdan olingan mol-mulkning egasi hisoblanadi.",
+       "s": ""
+      },
+      {
+       "t": "A. Jamoat birlashmasi a’zolik badallariga ofis jihozlarini xarid qildi; chiqib ketgan a’zo badalini qaytarishni talab qilmoqda.",
+       "c": 0,
+       "e": "Jamoat birlashmasi a’zolar bergan mol-mulkka egalik qiladi; a’zolar unga bo‘lgan huquqlarini yo‘qotadi.",
+       "s": "FK 74-m. 3-q."
+      },
+      {
+       "t": "A. Davlat shifoxonasi smeta mablag‘iga olingan eskirgan stanoklarni mulkdordan ruxsat so‘ramay sotmoqchi.",
+       "c": 2,
+       "e": "Muassasa biriktirilgan va smeta bo‘yicha olingan mol-mulkni boshqa shaxsga berishga yoki o‘zgacha tasarruf etishga haqli emas.",
+       "s": "FK 180-m. 1-q."
+      },
+      {
+       "t": "A. «Nur» AJ o‘z faoliyatidan olgan foydaga yangi ishlab chiqarish liniyasini sotib olib, uni ijaraga berdi.",
+       "c": 0,
+       "e": "Xo‘jalik jamiyati faoliyati jarayonida sotib olgan mol-mulk mulk huquqi asosida jamiyatning o‘ziga tegishli bo‘ladi.",
+       "s": "FK 58-m. 1-q."
+      },
+      {
+       "t": "A. Fuqarolar badallari bilan tuzilgan xayriya fondi o‘ziga o‘tkazilgan binoni ijaraga berib, daromadni ustav maqsadiga sarflamoqda.",
+       "c": 0,
+       "e": "Muassislar jamoat fondiga o‘tkazgan mol-mulk fondning o‘z mulki hisoblanadi; fond undan ustavdagi maqsadlarda foydalanadi.",
+       "s": "FK 75-m. 2-q."
+      },
+      {
+       "t": "A. Davlat maktabi ustavda nazarda tutilgan pullik to‘garaklardan olgan daromadiga sport anjomlari xarid qildi va ularni o‘zi tasarruf etmoqda.",
+       "c": 1,
+       "e": "Ta’sis hujjatida ruxsat etilgan daromadli faoliyatdan olingan daromad va unga sotib olingan mol-mulk muassasaning mustaqil tasarrufiga o‘tadi.",
+       "s": "FK 180-m. 2-q."
+      },
+      {
+       "t": "A. Davlat muzeyi ustavda ruxsat etilgan pullik ekskursiyalardan tushgan daromadga yangi vitrinalar sotib oldi; ular alohida balansda hisobga olinadi.",
+       "c": 1,
+       "e": "Ruxsat etilgan daromadli faoliyatdan olingan daromad va shu hisobga olingan mol-mulk muassasaning mustaqil tasarrufida bo‘lib, alohida balansda hisobga olinadi.",
+       "s": "FK 180-m. 2-q."
+      },
+      {
+       "t": "A. Vazirlik foydalanilmayotgan rentgen apparatini o‘zi tuzgan shifoxonadan olib, boshqa muassasaga berdi.",
+       "c": 2,
+       "e": "Mulkdor ortiqcha, foydalanilmayotgan yoki maqsadsiz ishlatilayotgan mol-mulkni muassasadan olib qo‘yib, o‘z xohishicha tasarruf etishi mumkin.",
+       "s": "FK 178-m. 2-q."
+      },
+      {
+       "t": "A. Fuqaro xususiy ta’lim muassasasi tuzib, unga bino biriktirdi; muassasa binodan faqat ustav maqsadida foydalanadi.",
+       "c": 2,
+       "e": "Muassasa mulkdor tuzgan va moliyalaydigan tashkilot bo‘lib, biriktirilgan mol-mulk egasi ta’sischi bo‘lib qoladi.",
+       "s": "FK 76-m. 2-q."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Yuridik shaxs belgilaridan biri sifatida u qanday moliyaviy hujjatga ega bo‘lishi kerak?",
+    "o": [
+     "Notarial tasdiqlangan ishonchnomaga",
+     "Davlat kafolat xatiga",
+     "Mustaqil balans yoki smetaga",
+     "Soliq imtiyozi guvohnomasiga"
+    ],
+    "c": 2,
+    "e": "Yuridik shaxs mustaqil balans yoki smetaga ega bo‘lishi lozim; bu uning mol-mulki alohidaligini ifodalaydi.",
+    "s": "FK 39-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Yuridik shaxs joylashgan yerdan tashqarida bo‘lib, faqat uning manfaatlarini ifoda etadigan va himoya qiladigan alohida bo‘linma qanday ataladi?",
+    "o": [
+     "Vakolatxona",
+     "Filial",
+     "Sho‘ba korxona",
+     "Tobe jamiyat"
+    ],
+    "c": 0,
+    "e": "Vakolatxona manfaatlarni ifoda etadi va himoya qiladi; filial esa yuridik shaxs funksiyalarining barchasini yoki bir qismini bajaradi.",
+    "s": "FK 47-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Fuqarolik huquqiy munosabatlarida davlat nomidan kim ishtirok etadi?",
+    "o": [
+     "Faqat Vazirlar Mahkamasi raisi",
+     "Davlat unitar korxonalari o‘z nomidan",
+     "Har qanday davlat xizmatchisi shaxsan",
+     "Davlat organlari o‘z vakolatlari doirasida"
+    ],
+    "c": 3,
+    "e": "Davlat nomidan uning hokimiyat va boshqaruv organlari o‘z vakolatlari doirasida o‘z harakatlari bilan mulkiy va shaxsiy nomulkiy huquqlarni oladi va amalga oshiradi.",
+    "s": "FK 79-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Yuridik shaxsning litsenziya talab qilinadigan faoliyat bilan shug‘ullanish huquqi qachondan vujudga keladi?",
+    "o": [
+     "Davlat ro‘yxatidan o‘tgan kundan",
+     "Litsenziya olingan paytdan",
+     "Ustav tasdiqlangan kundan",
+     "Birinchi bitim tuzilgan paytdan"
+    ],
+    "c": 1,
+    "e": "Litsenziya talab etiladigan faoliyat bo‘yicha huquq layoqati shunday litsenziya olingan paytdan vujudga keladi va uning amal qilish muddati tugashi bilan tugaydi.",
+    "s": "FK 41-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Yuridik shaxs bo‘linish yo‘li bilan qayta tashkil etilganda uning huquq va majburiyatlari yangi shaxslarga qaysi hujjatga muvofiq o‘tadi?",
+    "o": [
+     "Topshirish dalolatnomasiga",
+     "Ta’sis shartnomasiga",
+     "Taqsimlash balansiga",
+     "Sud ijro varaqasiga"
+    ],
+    "c": 2,
+    "e": "Bo‘linish va ajratib chiqarishda huquq va majburiyatlar taqsimlash balansi bo‘yicha o‘tadi; qo‘shib yuborish, qo‘shib olish va o‘zgartirishda — topshirish dalolatnomasi bo‘yicha.",
+    "s": "FK 50-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Bitta ta’sischi tomonidan tuzilgan tijoratchi tashkilot qaysi ta’sis hujjati asosida faoliyat yuritadi?",
+    "o": [
+     "Ustav asosida",
+     "Faqat ta’sis shartnomasi asosida",
+     "Hokimlik qarori asosida",
+     "Ishonchnoma asosida"
+    ],
+    "c": 0,
+    "e": "Bir ta’sischi tuzgan yuridik shaxs shu ta’sischi tasdiqlagan ustav asosida ish yuritadi; ta’sis shartnomasi kamida ikki ta’sischi bo‘lganda tuziladi.",
+    "s": "FK 43-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Boshqa yuridik shaxsni qo‘shib olish shaklida qayta tashkil etilgan yuridik shaxs qaysi paytdan qayta tashkil etilgan hisoblanadi?",
+    "o": [
+     "Ishtirokchilar umumiy yig‘ilishi qaror qabul qilgan kundan",
+     "Tomonlar topshirish dalolatnomasini imzolagan kundan",
+     "Barcha kreditorlar yozma xabardor qilingan kundan",
+     "Qo‘shib olingan shaxs tugagani reyestrga yozilgan paytdan"
+    ],
+    "c": 3,
+    "e": "Qo‘shib olish shaklida qayta tashkil etishda yuridik shaxs qo‘shib olingan yuridik shaxs faoliyati tugatilgani haqida davlat reyestriga yozuv kiritilgan paytdan qayta tashkil etilgan hisoblanadi.",
+    "s": "FK 49-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Yuridik shaxsning bankrotligi ta’sischining majburiy ko‘rsatmalari tufayli yuz bergan va uning mol-mulki yetmasa, ta’sischi qanday javob beradi?",
+    "o": [
+     "Hech qanday javob bermaydi",
+     "Yetishmagan qism bo‘yicha subsidiar javob beradi",
+     "Faqat ma’muriy javobgar bo‘ladi",
+     "Hissasining ikki baravari miqdorida javob beradi"
+    ],
+    "c": 1,
+    "e": "Bankrotlik ko‘rsatma berish huquqiga ega shaxslar aybi bilan yuz bersa, yuridik shaxs mol-mulki yetmagan hollarda ularga subsidiar javobgarlik yuklatilishi mumkin.",
+    "s": "FK 48-m. 4-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Ta’sis hujjatlarida boshqacha belgilanmagan bo‘lsa, yuridik shaxsning joylashgan yeri nima bilan belgilanadi?",
+    "o": [
+     "Ta’sischining yashash joyi bilan",
+     "Asosiy omborining manzili bilan",
+     "Davlat ro‘yxatidan o‘tkazilgan joy bilan",
+     "Eng yirik filiali joylashgan yer bilan"
+    ],
+    "c": 2,
+    "e": "Yuridik shaxs joylashgan yer, ta’sis hujjatlarida boshqacha belgilanmagan bo‘lsa, u davlat ro‘yxatidan o‘tkazilgan joy bilan belgilanadi.",
+    "s": "FK 46-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Tijoratchi tashkilot firma nomiga ega bo‘lishi shart.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Tijoratchi tashkilot bo‘lgan yuridik shaxs o‘z firma nomiga ega bo‘lishi lozim va undan foydalanishda mutlaq huquqqa ega.",
+    "s": "FK 46-m. 6-q.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Tijoratchi tashkilotlar, qonunda boshqacha belgilanmagan bo‘lsa, qonun bilan taqiqlanmagan har qanday faoliyat turi bilan shug‘ullanishi mumkin.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Tadbirkorlik subyektlari qonunchilikda taqiqlanmagan har qanday faoliyatni amalga oshirishga haqli; ro‘yxatdagi ayrim turlar bilan esa faqat litsenziya asosida shug‘ullanadi (FK 41-m. 4-q.).",
+    "s": "«Tadbirkorlik faoliyati erkinligining kafolatlari to‘g‘risida»gi Qonun 8-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Yuridik shaxsning huquq layoqati uni tugatish to‘g‘risida qaror qabul qilingan paytda tugaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Huquq layoqati tugatish tugallangan, ya’ni yuridik shaxs davlat reyestridan chiqarilgan paytda tugaydi; qaror qabul qilingandan keyin ham u tugatish jarayonida ishtirok etadi.",
+    "s": "FK 41-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Yuridik shaxs o‘zgartirish shaklida qayta tashkil etilganda yangi yuridik shaxs vujudga kelmaydi, faqat ustavga o‘zgartirish kiritiladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Tashkiliy-huquqiy shakl o‘zgartirilganda yangi yuridik shaxs vujudga keladi va unga huquq va majburiyatlar topshirish dalolatnomasi bo‘yicha o‘tadi.",
+    "s": "FK 49-m.; FK 50-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "«Vodiy Sopol» AJ dan «Naqsh» MChJ ajratib chiqarildi. Taqsimlash balansida «Loy» MChJ oldidagi qarz kimga o‘tgani aniq ko‘rsatilmagan. «Loy» qarzni undirmoqchi. Kimga talab qo‘yishi mumkin?",
+    "o": [
+     "Faqat «Naqsh» MChJga, yangi shaxs sifatida",
+     "«Vodiy Sopol» va «Naqsh»ga solidar tarzda",
+     "AJ aksiyadorlariga hissalari doirasida",
+     "Hech kimga, chunki qarz bekor bo‘ladi"
+    ],
+    "c": 1,
+    "e": "Taqsimlash balansi huquqiy vorisni aniqlash imkonini bermasa, qayta tashkil etilgan va yangi vujudga kelgan yuridik shaxslar kreditor oldida solidar javob beradi.",
+    "s": "FK 52-m. 3-q.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "«Ko‘za» MChJ qo‘shib yuborish yo‘li bilan qayta tashkil etish haqida qaror qabul qildi, ammo yetkazib beruvchi «Tuproq» MChJ ni yozma xabardor qilmadi. Shartnoma bo‘yicha to‘lov muddati hali kelmagan. «Tuproq» bundan xabar topdi. U qanday talab qo‘yishga haqli?",
+    "o": [
+     "Qayta tashkil etishni haqiqiy emas deb topishni",
+     "Ishtirokchilardan qarzni solidar undirishni",
+     "Faqat muddat kelgach to‘lovni talab qilishni",
+     "Muddatidan oldin bajarish va zararni to‘lashni"
+    ],
+    "c": 3,
+    "e": "Qayta tashkil etilayotgan yuridik shaxs kreditori majburiyatni bekor qilishni yoki muddatidan ilgari bajarishni va zararni to‘lashni talab qilishga haqli.",
+    "s": "FK 52-m. 2-q.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "3-bob. Ombordagi ikki muhr",
+   "intro": "Ombor qorovuli M.R. va B.T.ga Rustamni oxirgi marta darvoza oldida, qo‘lida ikki xil muhr bosilgan hujjatlar bilan ko‘rganini aytdi. Ma’lum bo‘lishicha, ombor «Bozorchi» MChJga emas, D.A. yaqinda tuzgan «Bozorchi Logistika» jamiyatiga tegishli ekan. N.Q.ning yuzlab ko‘zalari shu omborda qolib ketgan, ombor turgan yer esa tuman hokimligi tuzgan davlat unitar korxonasidan ijaraga olingan. S.O. hokimlik arxividan bir quchoq qog‘oz olib kelganida, B.T. stolga qalam qo‘yib: «Avval kim kimligini aniqlaymiz — shaxsni emas, yuridik shaxsni», dedi.",
+   "outro": "Kechasi J.K. jonli efirda «Bozorchi Logistika» ertaga tugatilishini e’lon qildi — va o‘sha zahoti ombordan yuk mashinalari birin-ketin chiqa boshladi.",
+   "qs": [
+    {
+     "q": "N.Q. ko‘zalarni sotish shartnomasini platformada «Bozorchi» MChJ bilan tuzgan. D.A. «men shaxsan hech narsa va’da qilmaganman», deydi. Shartnoma bo‘yicha taraf kim?",
+     "o": [
+      "«Bozorchi» MChJning o‘zi",
+      "D.A. shaxsan, asoschi sifatida",
+      "D.A. va jamiyat birgalikda",
+      "Platformani ro‘yxatga olgan organ"
+     ],
+     "e": "Yuridik shaxs o‘z nomidan huquq va majburiyatlarni oladi, sudda da’vogar va javobgar bo‘ladi. Ta’sischi jamiyat tuzgan bitimlarda taraf hisoblanmaydi.",
+     "s": "FK 39-m."
+    },
+    {
+     "q": "Rustam vodiydagi filial rahbari sifatida N.Q. bilan ko‘zalarni saqlash shartnomasini tuzgan. Ko‘zalar qaytarilmasa, N.Q. da’voni kimga qo‘yishi kerak?",
+     "o": [
+      "Filialni tuzgan yuridik shaxsga",
+      "Filialning o‘ziga, mustaqil javobgar sifatida",
+      "Faqat Rustamning o‘ziga shaxsan",
+      "Filial joylashgan tuman hokimligiga"
+     ],
+     "e": "Filial yuridik shaxs emas, u tuzgan yuridik shaxs nomidan ish ko‘radi. Filial faoliyati bo‘yicha javobgarlik uni tuzgan yuridik shaxs zimmasida bo‘ladi.",
+     "s": "FK 47-m. 3-q."
+    },
+    {
+     "q": "S.O. topgan hujjatga ko‘ra, «Bozorchi»ning viloyatdagi bo‘linmasi savdo qilmaydi, faqat jamiyat manfaatlarini ifodalaydi va himoya qiladi. Bu qanday bo‘linma?",
+     "o": [
+      "Vakolatxona",
+      "Filial",
+      "Sho‘ba jamiyat",
+      "Qaram jamiyat"
+     ],
+     "e": "Joylashgan yeridan tashqarida faqat manfaatlarni ifodalovchi va himoya qiluvchi bo‘linma — vakolatxona; vazifalarning hammasini yoki bir qismini bajaruvchisi — filial.",
+     "s": "FK 47-m. 1-q."
+    },
+    {
+     "q": "Ombor ijarasi shartnomasi «Bozorchi Logistika» nomidan 3-martda imzolangan, jamiyat esa 10-martda davlat ro‘yxatidan o‘tgan. 3-mart holatida jamiyatning maqomi qanday edi?",
+     "o": [
+      "U hali yuridik shaxs sifatida mavjud emasdi",
+      "U to‘liq huquq layoqatiga ega edi",
+      "U ta’sis qarori bilan tuzilgan hisoblanardi",
+      "U filial maqomida faoliyat yuritgan"
+     ],
+     "e": "Yuridik shaxs davlat ro‘yxatidan o‘tkazilgan paytdan e’tiboran tashkil etilgan hisoblanadi va huquq layoqati ham shu paytdan vujudga keladi.",
+     "s": "FK 44-m. 4-q.; FK 41-m. 2-q."
+    },
+    {
+     "q": "«Bozorchi Logistika» omborida litsenziya talab qilinadigan faoliyatni ham boshlab yuborgan, ammo litsenziya olmagan. Jamiyatda bu faoliyatga huquq qachondan paydo bo‘ladi?",
+     "o": [
+      "Litsenziya olingan paytdan",
+      "Davlat ro‘yxatidan o‘tgan paytdan",
+      "Ustavga kiritilgan paytdan",
+      "Faoliyat amalda boshlangan paytdan"
+     ],
+     "e": "Litsenziya talab qilinadigan faoliyat bilan shug‘ullanish huquqi yuridik shaxsda shunday litsenziya olingan paytdan vujudga keladi.",
+     "s": "FK 41-m. 4-q."
+    },
+    {
+     "q": "N.Q. vodiy kulollari bilan notijorat uyushma tuzmoqchi. U ko‘rgazmadan foyda tushsa, uni a’zolarga bo‘lib berish mumkinmi, deb so‘raydi. To‘g‘ri javob qaysi?",
+     "o": [
+      "Yo‘q, foyda a’zolar o‘rtasida taqsimlanmaydi",
+      "Ha, a’zolik badaliga mutanosib bo‘linadi",
+      "Ha, umumiy yig‘ilish qaroriga ko‘ra bo‘linadi",
+      "Faqat soliq to‘langanidan keyin bo‘linadi"
+     ],
+     "e": "Notijorat tashkilot daromad olishni asosiy maqsad qilmaydi va olingan foydani ishtirokchilari o‘rtasida taqsimlamaydi; u ustaviy maqsadlarga yo‘naltiriladi.",
+     "s": "FK 40-m."
+    },
+    {
+     "q": "N.Q. rasta uchun avans to‘lagan, hokimlik aksiyador bo‘lgan AJ pulni qaytarmay qo‘ydi. N.Q. qarzni hokimlikdan undirmoqchi. Asos bormi?",
+     "o": [
+      "Qoida tariqasida yo‘q, jamiyat o‘zi javob beradi",
+      "Ha, aksiyador sifatida doim javob beradi",
+      "Ha, lekin faqat sud qarori bilan undiriladi",
+      "Ha, hokimlik va jamiyat solidar javob beradi"
+     ],
+     "e": "Ishtirokchi (aksiyador) yuridik shaxs majburiyatlari bo‘yicha javob bermaydi; davlat ham o‘zi tuzgan yuridik shaxs qarzi uchun, kafillik bermagan bo‘lsa, javob bermaydi.",
+     "s": "FK 48-m. 3-q.; FK 80-m."
+    },
+    {
+     "q": "S.O. bilib qoldi: N.Q. rastasini yopish haqidagi hokim qarori sud tomonidan qonunga xilof deb topilgan. Ustaxonaga yetkazilgan zarar kim hisobidan qoplanadi?",
+     "o": [
+      "Davlat (hokimlik organi) hisobidan",
+      "Faqat qarorni tayyorlagan xodim hisobidan",
+      "«Bozorchi» MChJ hisobidan, manfaatdor sifatida",
+      "Qoplanmaydi, qaror rasmiy hujjat bo‘lgan"
+     ],
+     "e": "Davlat organi yoki uning mansabdor shaxsining g‘ayriqonuniy qarori bilan yetkazilgan zarar davlat yoki tegishli organ hisobidan qoplanadi; aybdor xodimga regress mumkin.",
+     "s": "FK 990-m."
+    },
+    {
+     "q": "Hokimlik vakili sudda: «Yer ijarasi bo‘yicha kelishuvni davlat nomidan tuman hokimligi tuzgan», dedi. Fuqarolik munosabatlarida davlat nomidan kim ish ko‘radi?",
+     "o": [
+      "Vakolat doirasidagi davlat organlari",
+      "Har qanday davlat xizmatchisi",
+      "Faqat Vazirlar Mahkamasi",
+      "Davlat korxonalarining rahbarlari"
+     ],
+     "e": "Davlat nomidan o‘z vakolatlari doirasida davlat hokimiyati va boshqaruv organlari harakat qilib, mulkiy va shaxsiy nomulkiy huquqlarni egallaydi va majburiyatlar oladi.",
+     "s": "FK 79-m. 2-q."
+    },
+    {
+     "q": "Ma’lum bo‘ldiki, D.A.ning yozma ko‘rsatmasi bilan «Bozorchi Logistika» mablag‘lari boshqa hisobga o‘tkazilib, jamiyat nochor holga tushirilgan. Kreditorlar oldida D.A. qanday javob beradi?",
+     "o": [
+      "Mol-mulk yetmagan qism bo‘yicha subsidiar",
+      "Ta’sischi sifatida javobgarlik yo‘q",
+      "Faqat ustav fondidagi hissasi doirasida",
+      "Faqat ma’muriy jarima tartibida"
+     ],
+     "e": "Nochorlik muassis yoki ko‘rsatma berishga haqli shaxs harakatlari tufayli yuzaga kelsa, yuridik shaxs mol-mulki yetmaganda unga subsidiar javobgarlik yuklatilishi mumkin.",
+     "s": "FK 48-m. 4-q."
+    },
+    {
+     "q": "J.K. aniqladi: D.A. ochmoqchi bo‘lgan yangi jamiyat hujjatlarda shunchaki «Bozorchi Plus» deb atalgan. Ro‘yxatdan o‘tkazuvchi organ qanday kamchilikni ko‘rsatadi?",
+     "o": [
+      "Nomda tashkiliy-huquqiy shakl yo‘q",
+      "Nomda chet tilidagi so‘z bor",
+      "Nomda ta’sischi familiyasi yo‘q",
+      "Nomda faoliyat hududi ko‘rsatilmagan"
+     ],
+     "e": "Yuridik shaxs o‘z nomiga ega bo‘lib, unda tashkiliy-huquqiy shakli ko‘rsatiladi; tijoratchi tashkilot esa firma nomiga ega bo‘lishi kerak.",
+     "s": "FK 46-m. 1-q."
+    },
+    {
+     "q": "Rustam ombor qorovuliga: «Men jamiyat direktoriman, menga ishonchnoma shart emas», degan. Agar u haqiqatan direktor bo‘lsa, bu gap qanchalik asosli?",
+     "o": [
+      "Asosli: direktor ishonchnomasiz ish ko‘radi",
+      "Asossiz: direktorga ham ishonchnoma kerak",
+      "Asossiz: buni faqat ta’sischi qila oladi",
+      "Asosli, lekin notarius tasdig‘i bilan"
+     ],
+     "e": "Yuridik shaxs o‘z organlari orqali huquq va majburiyatlarni oladi; ijroiya organ qonun va ta’sis hujjatlari doirasida yuridik shaxs nomidan ishonchnomasiz harakat qiladi.",
+     "s": "FK 45-m. 1-q."
+    },
+    {
+     "q": "S.O. topgan hujjatda ombor «Bozorchi» MChJ balansida emas, «Bozorchi Logistika»ning mustaqil balansida turibdi. B.T. bu holatning huquqiy ahamiyatini qanday izohlaydi?",
+     "o": [
+      "Alohida mol-mulk yuridik shaxs belgisidir",
+      "Bu faqat soliq hisobi uchun ahamiyatli",
+      "Balans ta’sischining mulkini aks ettiradi",
+      "Balans filial mavjudligini bildiradi"
+     ],
+     "e": "Yuridik shaxs alohida mol-mulkka, mustaqil balans yoki smetaga ega bo‘lishi kerak va majburiyatlari bo‘yicha aynan shu mol-mulk bilan javob beradi.",
+     "s": "FK 39-m."
+    },
+    {
+     "q": "D.A. jamiyatni tugatish niyatini bildirib: «Logistika tugaydi — da’vo ham tugaydi», dedi. «Bozorchi Logistika»ning huquq layoqati qachon bekor bo‘ladi?",
+     "o": [
+      "Tugatish tugallangan paytda",
+      "Tugatish qarori qabul qilingan kuni",
+      "Tugatish komissiyasi tuzilgan kuni",
+      "Oxirgi xodim bo‘shatilgan kuni"
+     ],
+     "e": "Yuridik shaxsning huquq layoqati tashkil etilgan paytda vujudga keladi va tugatish tugallangan paytda bekor bo‘ladi; ungacha kreditorlar talab qo‘ya oladi.",
+     "s": "FK 41-m."
+    },
+    {
+     "q": "Sho‘ba «Bozorchi Logistika» asosiy «Bozorchi» MChJ aybi bilan to‘lovga qobiliyatsiz bo‘ldi. Asosiy jamiyat qanday javob beradi?",
+     "o": [
+      "Sho‘ba qarzlari bo‘yicha subsidiar",
+      "Bu qarzlar bo‘yicha javob bermaydi",
+      "Faqat sho‘ba bilan teng ulushda",
+      "Faqat ma’naviy zarar bo‘yicha"
+     ],
+     "e": "Asosiy jamiyat aybi bilan sho‘ba jamiyat to‘lovga qobiliyatsiz bo‘lib qolsa, asosiy jamiyat uning qarzlari bo‘yicha subsidiar javobgar bo‘ladi.",
+     "s": "FK 67-m. 5-q."
+    }
+   ]
+  }
+ }
+}

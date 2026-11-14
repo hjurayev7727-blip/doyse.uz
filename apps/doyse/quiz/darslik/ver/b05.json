@@ -1,0 +1,399 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "fix",
+   "why": "Savolda obyekt ta’rifi deyarli so‘zma-so‘z keltirilgan va javob ochilib qolgan. Vaziyat aniq predmet va munosabatni ajratadigan qilib qayta yozildi.",
+   "fix": {
+    "q": "A. qo‘shnisining uyidan televizorni o‘g‘irlab ketdi. Bunda televizor emas, balki zarar ko‘rgan mulkchilik munosabatining o‘zi jinoyatning qaysi elementi hisoblanadi?",
+    "o": [
+     "Jinoyat obyekti",
+     "Jinoyat predmeti",
+     "Jinoyat subyekti",
+     "Jinoyat oqibati"
+    ],
+    "e": "Tajovuz qaratilgan, qonun qo‘riqlaydigan ijtimoiy munosabat — obyekt. Televizor esa aybdor bevosita ta’sir etgan moddiy narsa, ya’ni predmet.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "jinoiy tajovuz qaratilgan va ana shu tajovuz orqali unga zarar yetkazilishi mumkin boʻlgan",
+    "l": 1,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Kalit, iqtibos va paragraf to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Darslik va JK 2-m. bilan mos; jk bo‘sh qoldirilgan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Maxsus qismda 9-bo‘lim yo‘q, shuning uchun bu variant bahsli. U 5-bo‘lim bilan almashtirildi.",
+   "fix": {
+    "q": "JK Maxsus qismining qaysi bo‘limi nomlanishida jinoyat obyekti ifodalanmagan?",
+    "o": [
+     "8-bo‘lim",
+     "7-bo‘lim",
+     "6-bo‘lim",
+     "5-bo‘lim"
+    ],
+    "e": "Obyektlar Maxsus qism bo‘lim va boblari nomlarida ifodalangan, 8-bo‘lim bundan mustasno. Qolgan bo‘limlar nomi obyektni aks ettiradi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "JK Maxsus qismi boʻlim (8-boʻlimdan tashqari) va boblari nomlanishida ifodalangan",
+    "l": 3,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 4,
+   "v": "fix",
+   "why": "To‘g‘ri javob eng uzun variant edi; variantlar uzunligi tenglashtirildi.",
+   "fix": {
+    "q": "Jinoyat obyektining belgilari qatorida qaysi biri yo‘q?",
+    "o": [
+     "Sodir etilgan joyga bog‘liq bo‘lishi",
+     "Jinoyat qonuni bilan qo‘riqlanishi",
+     "Ijtimoiy munosabat sifatida bo‘lishi",
+     "Unga zarar yetkazilishi mumkinligi"
+    ],
+    "e": "Obyekt — qonun qo‘riqlaydigan, tajovuz orqali zarar yetkazilishi mumkin bo‘lgan ijtimoiy munosabat. Sodir etilgan joy obyekt belgisi emas.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "hamda jinoyat obyekti jinoyat qonuni bilan qoʻriqlanadigan ijtimoiy munosabatdir",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "Savolda uchta mezon sanalib, javob «2 xil» deyilgan — bu chalg‘itadi va bahsli. Savol shartli ikki tasnifga (vertikal va gorizontal) qaratildi.",
+   "fix": {
+    "q": "Jinoyat huquqi nazariyasida jinoyat obyekti shartli ravishda necha xil yo‘nalishda tasniflanadi?",
+    "o": [
+     "2 xil",
+     "3 xil",
+     "4 xil",
+     "5 xil"
+    ],
+    "e": "Obyekt shartli ravishda ikki xil tasniflanadi: vertikalligiga (umumiy, maxsus, turdosh, bevosita) va gorizontalligiga (asosiy, qo‘shimcha, fakultativ) ko‘ra.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Shartli ravishda ularni vertikalligiga koʻra va gorizontalligiga koʻra tasniflash deb atash mumkin",
+    "l": 1,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "To‘g‘ri; variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "To‘g‘ri; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "fix",
+   "why": "Savol matni 2-savol javobini (2-modda) ochib qo‘ygan. To‘g‘ri javob ham bahsli edi: «va boshqalar» deyilgan ro‘yxatda shaxs huquqlari himoya qilinadi. Endi to‘g‘ri javob — vazifa (jinoyatning oldini olish), u qadriyat emas.",
+   "fix": {
+    "q": "Umumiy obyekt majmuasini tashkil etuvchi, jinoiy tajovuzdan qo‘riqlanadigan qadriyatlar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Jinoyatlarning oldini olish",
+     "Jamiyat va davlat manfaatlari",
+     "Shaxsning huquq va erkinliklari",
+     "Tinchlik va insoniyat xavfsizligi"
+    ],
+    "e": "Umumiy obyekt: shaxs, uning huquq va erkinliklari, jamiyat va davlat manfaatlari, mulkchilik, tabiiy muhit, tinchlik va insoniyat xavfsizligi. Jinoyatlarning oldini olish — qadriyat emas, Kodeks vazifasi.",
+    "a": "2",
+    "jk": "2-m. 1-q.",
+    "par": "2",
+    "iq": "shaxs, uning huquq va erkinliklari, jamiyat va davlat manfaatlari, mulkchilik, tabiiy muhit, tinchlik va insoniyat xavfsizligi va boshqalardir",
+    "l": 3,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "To‘g‘ri; vaziyat qoidani qo‘llashga qaratilgan.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "fix",
+   "why": "Savoldagi «Maxsus qism» so‘zi javobni (Maxsus obyekt) ochib qo‘ygan. Uning o‘rniga aniq bo‘lim misoli berildi.",
+   "fix": {
+    "q": "«Shaxsga qarshi jinoyatlar» bo‘limidagi moddalar qo‘riqlaydigan, tabiatan bir turdagi ijtimoiy munosabatlar majmui obyektning qaysi turiga kiradi?",
+    "o": [
+     "Maxsus obyekt",
+     "Umumiy obyekt",
+     "Turdosh obyekt",
+     "Bevosita obyekt"
+    ],
+    "e": "Maxsus obyekt — bir bo‘limdagi moddalar qo‘riqlaydigan bir turdagi munosabatlar. Turdosh obyekt uning bir elementi; umumiy obyekt barcha munosabatlarni qamraydi.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "JK Maxsus qismining bir boʻlimiga kiritilgan moddalarda nazarda tutilgan, jinoyat tajovuz qiladigan, oʻz tabiatiga koʻra bir turdagi ijtimoiy munosabatlardir",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "To‘g‘ri; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "To‘g‘ri; savolda atama so‘zi yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 14,
+   "v": "ok",
+   "why": "To‘g‘ri; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "To‘g‘ri; darslik misoli asosida tuzilgan.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "ok",
+   "why": "To‘g‘ri; vaziyat ta’rifni tavsif bilan beradi.",
+   "fix": null
+  },
+  {
+   "i": 17,
+   "v": "fix",
+   "why": "Savoldagi «yana bir» so‘zi «qo‘shimcha» atamasiga ishora qilib, javobni ochib qo‘ygan. Matn qayta yozildi.",
+   "fix": {
+    "q": "A.ning qilmishi moddada maxsus himoyalangan munosabatga tajovuz qildi va shu tajovuz tufayli boshqa ijtimoiy munosabat ham xavf ostida qoldi. Bu boshqa munosabat qaysi obyekt?",
+    "o": [
+     "Qo‘shimcha obyekt",
+     "Fakultativ obyekt",
+     "Turdosh obyekt",
+     "Umumiy obyekt"
+    ],
+    "e": "Asosiy obyektga tajovuz natijasida xavf ostida qoladigan munosabat — qo‘shimcha obyekt. Fakultativ obyektga esa zarar yetishi ham, yetmasligi ham mumkin.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "JK Maxsus qismi tegishli moddalari bilan qoʻriqlanadigan asosiy obyektga tajovuz qilish natijasida xavf ostida qoladigan ijtimoiy munosabat turi",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "JK 104-m. 3-q. «d» b. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "fix",
+   "why": "Savolda kontekst yo‘q: «shu qism va band» nimani anglatishi noma’lum. Tarkib nomi kiritildi, variantlar tenglashtirildi.",
+   "fix": {
+    "q": "Jabrlanuvchi o‘limiga sabab bo‘lgan qasddan badanga og‘ir shikast yetkazish tarkibida sog‘liq va hayotga tajovuz bo‘lmasligi nimaga olib keladi?",
+    "o": [
+     "Shu band bo‘yicha tarkibni istisno qiladi",
+     "Tarkibni saqlab, jazoni yengillashtiradi",
+     "Jazoni kamaytirish uchun asos bo‘ladi",
+     "Kvalifikatsiyaga hech ta’sir ko‘rsatmaydi"
+    ],
+    "e": "Bu ikki obyektga tajovuz bo‘lmasa, moddaning aynan shu qismi va bandidagi tarkib istisno qilinadi; gap jazo miqdorida emas, tarkib yo‘qligida.",
+    "a": "104",
+    "jk": "104-m. 3-q. «d» b.",
+    "par": "2",
+    "iq": "Bu obyektlarga nisbatan tajovuzning boʻlmasligi moddaning aynan shu qismi va shu bandidagi jinoyat tarkibini istisno qiladi",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 20,
+   "v": "fix",
+   "why": "To‘g‘ri javob eng uzun variant edi; variantlar tenglashtirildi.",
+   "fix": {
+    "q": "Jabrlanuvchining o‘limi qo‘shimcha obyekt bo‘lish bilan birga, yana nima hisoblanadi?",
+    "o": [
+     "Jinoyat oqibati",
+     "Jinoyat predmeti",
+     "Jinoyat usuli",
+     "Jinoyat motivi"
+    ],
+    "e": "O‘lim bir tomondan qo‘shimcha obyekt, ikkinchi tomondan aybdorning ijtimoiy xavfli qilmishi oqibati hisoblanadi; u predmet ham, motiv ham emas.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Jabrlanuvchining oʻlimi bir tomondan qoʻshimcha obyekt, ikkinchi tomondan aybdorning ijtimoiy xavfli qilmishi oqibati hisoblanadi",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 21,
+   "v": "ok",
+   "why": "To‘g‘ri; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 22,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 23,
+   "v": "ok",
+   "why": "To‘g‘ri; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 24,
+   "v": "ok",
+   "why": "To‘g‘ri, oson daraja.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "ok",
+   "why": "To‘g‘ri; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 27,
+   "v": "fix",
+   "why": "Savol grammatik jihatdan noqulay tuzilgan edi; matn soddalashtirildi.",
+   "fix": {
+    "q": "Jinoyat predmeti javobgarlik bilan bevosita bog‘liq bo‘lgan kontrabanda uchun javobgarlik JKning qaysi moddasida belgilangan?",
+    "o": [
+     "246-modda",
+     "245-modda",
+     "247-modda",
+     "248-modda"
+    ],
+    "e": "Kontrabanda uchun javobgarlik JK 246-moddasida belgilangan; unda predmet (qurol, giyohvandlik vositalari va h.k.) tarkibning zaruriy belgisi.",
+    "a": "246",
+    "jk": "",
+    "par": "3",
+    "iq": "Masalan, kontrabanda (JK 246-moddasi), transport vositasini olib qochish (JK 267-moddasi) kabi",
+    "l": 3,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "To‘g‘ri; JK 267-m. bilan mos.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "fix",
+   "why": "Bank qoidasiga ko‘ra inkor so‘zi oddiy harf bilan yoziladi.",
+   "fix": {
+    "q": "Qaysi biri jinoyat predmetining belgisi emas?",
+    "o": [
+     "Ijtimoiy munosabat bo‘lishi",
+     "Obyektiv olamda mavjud bo‘lishi",
+     "Moddiy narsa bo‘lishi",
+     "Aybdor bevosita ta’sir etishi"
+    ],
+    "e": "Predmet — aybdor bevosita ta’sir etadigan, obyektiv olamdagi jonli yoki jonsiz moddiy narsa. Ijtimoiy munosabat esa predmet emas, jinoyat obyektidir.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "aybdor shaxs toʻgʻridan-toʻgʻri taʼsir etadigan, u tufayli yoki uning uchun jinoyat sodir qilingan obyektiv olamdagi jonli yoki jonsiz moddiy narsalar",
+    "l": 2,
+    "k": "emas"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "fix",
+   "why": "Javobda obyekt ahamiyati yoritilmagan edi; darslikdagi mazmun qo‘shildi.",
+   "fix": {
+    "f": "Jinoyat obyekti nima? Uning ahamiyati nimadan iborat?",
+    "b": "Jinoyat obyekti — jinoiy tajovuz qaratilgan, zarar yetkazilishi mumkin bo‘lgan, jinoyat qonuni qo‘riqlaydigan ijtimoiy munosabat. Jinoyat natijasida unga zarar yetadi yoki zarar xavfi tug‘iladi. U JK 2-moddasida va Maxsus qism bo‘lim va boblari nomlarida ifodalangan.",
+    "jk": "",
+    "par": "1",
+    "iq": "jinoiy tajovuz qaratilgan va ana shu tajovuz orqali unga zarar yetkazilishi mumkin boʻlgan"
+   }
+  },
+  {
+   "i": 1,
+   "v": "fix",
+   "why": "«Ikki xil» deyilib, uchta mezon sanalgan — javob chalg‘itardi. Mezonlar va shartli ikki tasnif aniq ajratildi.",
+   "fix": {
+    "f": "Jinoyat obyektlarini tasniflash asosiga qanday mezonlar qo‘yilgan?",
+    "b": "Obyekt hajmiga, tarkibidagi elementlarning o‘xshashligiga va funksional xususiyatlariga ko‘ra tasniflanadi. Shartli ravishda bu ikki xil tasnif — vertikalligiga va gorizontalligiga ko‘ra tasnif deb ataladi.",
+    "jk": "",
+    "par": "2",
+    "iq": "Jinoyat huquqi nazariyasida jinoyat obyektini ikki xil tasniflash mumkin: hajmiga koʻra, tarkibidagi elementlarning oʻxshashligiga koʻra"
+   }
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "To‘g‘ri va qisqa.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Ta’rif darslikka mos; darslikda alohida misol keltirilmagan.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Obyekt va predmet nisbati to‘g‘ri ko‘rsatilgan.",
+   "fix": null
+  }
+ ]
+}

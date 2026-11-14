@@ -1,0 +1,456 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "fix",
+   "why": "Kalit to‘g‘ri: darslikdagi to‘rt belgi orasida qasd yo‘q. iq so‘zma-so‘z, eski bankda takrori yo‘q. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Qilmish jinoyat-huquqiy ahamiyatga ega bo‘lishi uchun zarur belgilar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Qasd mavjudligi",
+     "Huquqqa xiloflik",
+     "Ijtimoiy xavflilik",
+     "Ixtiyoriylik"
+    ],
+    "e": "Faqat to‘rt belgili qilmish ahamiyatga ega: huquqqa xiloflik, ijtimoiy xavflilik, onglilik, ixtiyoriylik. Qasddan sodir etilganlik bu to‘rtlikka kirmaydi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Faqatgina jinoyat tarkibi obyektiv tomonining belgilarini koʻrsatuvchi va toʻrtta quyidagi qismdan iborat qilmish jinoyat-huquqiy ahamiyatga ega",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Darslikda uyqudagi harakat ongsiz deb ko‘rsatilgan. Kalit va iq to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Mastlikdagi qilmish ongli deb baholanadi; iq aniq. Eski bankdagi q52rulu va qia5esu boshqa burchakdan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Qilmishning ikki shakli darslikda aniq berilgan. Variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Ixtiyoriylik ta’rifi va majburlash holati darslikka mos keladi.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "Tuzilish bo‘yicha tasnif darslikda aniq berilgan; l=1 mos. | 3-tekshiruv: 'Majburiy va tanlov belgilari' zaruriy va fakultativ belgilarning sinonimi bo'lib, ikkinchi to'g'ri javobga aylanadi.",
+   "fix": {
+    "q": "Obyektiv tomon belgilari tuzilishi jihatidan qaysi ikki guruhga bo‘linadi?",
+    "o": [
+     "Zaruriy va fakultativ belgilar",
+     "Asosiy va qo‘shimcha belgilar",
+     "Umumiy va maxsus belgilar",
+     "Moddiy va formal belgilar"
+    ],
+    "e": "Tuzilishi jihatidan obyektiv tomonning zaruriy va fakultativ belgilari mavjud; ular moddiy va formal tarkibli jinoyatlar bilan bog‘liq.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Tuzilishi jihatidan obyektiv tomonning zaruriy va fakultativ belgilari mavjud.",
+    "l": 1,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 6,
+   "v": "fix",
+   "why": "«mol-mulkini kamaytirdi» iborasi «Mulkiy» javobini ochib qo‘yardi; savol matni tuzatildi.",
+   "fix": {
+    "q": "A. do‘kondan tovar o‘g‘irlab ketdi. Bu qilmish qanday zarar keltirib chiqardi?",
+    "o": [
+     "Mulkiy zarar",
+     "Jismoniy zarar",
+     "Siyosiy zarar",
+     "Ma’naviy zarar"
+    ],
+    "e": "Moddiy oqibat ikki turda bo‘ladi: jismoniy (o‘lim, sog‘liqqa zarar) va mulkiy (mol-mulk kamayishi, masalan o‘g‘irlik). Siyosiy va ma’naviy zarar nomoddiy oqibatga kiradi.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Mulkiy zarar — mol-mulkning kamayishi yoki yoʻqolishi (masalan, oʻgʻirlik).",
+    "l": 1,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 7,
+   "v": "fix",
+   "why": "Variantlar turli darajadagi tushunchalardan aralash olingan edi; tasnif mezoni savolda aniqlashtirildi.",
+   "fix": {
+    "q": "A. B. haqida omma oldida tuhmat tarqatdi. Zarar xususiyatiga ko‘ra bu qilmish oqibati qaysi guruhga kiradi?",
+    "o": [
+     "Nomoddiy oqibat",
+     "Moddiy oqibat",
+     "Baholanuvchi oqibat",
+     "Majburiy oqibat"
+    ],
+    "e": "Zarar xususiyatiga ko‘ra oqibat moddiy va nomoddiy bo‘ladi. Tuhmat sha’n va qadr-qimmatga zarar, ya’ni nomoddiy oqibat. Baholanuvchi va majburiy oqibat boshqa mezonlarga oid.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "haqorat yoki tuhmat — shaxs shaʼni va qadr-qimmatiga zarar, urushni targʻib qilish — siyosiy zarar",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "To‘rt mezon darslikda sanab o‘tilgan; raqamli variantlar yaqin.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Darslikda «2 guruhga» deb aniq yozilgan.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "fix",
+   "why": "Bir necha yo‘lovchining halok bo‘lishi 266-m. 3-q. «a» b. ga to‘g‘ri keladi, jk tuzatildi. 266-m. subyekti haydovchi bo‘lgani uchun savolda bu ko‘rsatildi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Haydovchi A. harakat xavfsizligi qoidalarini buzib, bir necha yo‘lovchining halok bo‘lishiga sabab bo‘ldi. Odamlar o‘limi tarkibda qaysi sifatda nazarda tutilgan?",
+    "o": [
+     "Og‘irlashtiruvchi belgi",
+     "Asosiy tarkib belgisi",
+     "Fakultativ tarkib belgisi",
+     "Yengillashtiruvchi holat"
+    ],
+    "e": "JK 266-m. 1-q.da o‘rtacha og‘ir yoki og‘ir shikast asosiy tarkib belgisi. 2–3-qismlardagi o‘lim va boshqa og‘ir oqibatlar og‘irlashtiruvchi belgi hisoblanadi.",
+    "a": "266",
+    "jk": "266-m. 3-q. «a» b.",
+    "par": "2",
+    "iq": "JK 266-moddasi 2 va 3-qismida javobgarlik odamlar oʻlimi, halokat va boshqa ogʻir oqibatlar kelib chiqqanda yuzaga keladi",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Baholanuvchi oqibat darslikda aynan shu ibora misolida berilgan.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "fix",
+   "why": "Savolda modda nomi so‘zma-so‘z keltirilgan edi; qisqa vaziyat shakliga o‘tkazildi.",
+   "fix": {
+    "q": "A. ov paytida ehtiyotsizlik tufayli B.ni otib o‘ldirdi. Qilmish JKning qaysi moddasida nazarda tutilgan?",
+    "o": [
+     "102-modda",
+     "99-modda",
+     "101-modda",
+     "104-modda"
+    ],
+    "e": "JK 102-m. 1-q.: ehtiyotsizlik orqasida odam o‘ldirish, oqibat dispozitsiyada aniq belgilangan. 99, 101 va 104-moddalar boshqa jinoyatlarga oid.",
+    "a": "102",
+    "jk": "",
+    "par": "2",
+    "iq": "JK 102-moddasi 1-qismi — ehtiyotsizlik orqasida odam oʻldirish yoki JK 173-moddasi 1-qismi — mulkni qasddan nobud qilish",
+    "l": 1,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 13,
+   "v": "fix",
+   "why": "Hal qiluvchi modda faqat 164-modda; 104-modda qo‘shimcha kvalifikatsiya qilinmaydi, shuning uchun a tuzatildi.",
+   "fix": {
+    "q": "A. bosqinchilik chog‘ida qasddan jabrlanuvchining badaniga og‘ir shikast yetkazdi. Qilmish qanday kvalifikatsiya qilinadi?",
+    "o": [
+     "Faqat bosqinchilik moddasi bo‘yicha",
+     "Bosqinchilik va og‘ir shikast moddalari bo‘yicha",
+     "Faqat og‘ir shikast moddasi bo‘yicha",
+     "Bosqinchilik va o‘ldirish moddalari bo‘yicha"
+    ],
+    "e": "JK 164-m. 3-q. «g» b. qasddan og‘ir shikast oqibatini qamrab oladi. Shu sababli 104-modda bilan qo‘shimcha kvalifikatsiya talab qilinmaydi.",
+    "a": "164",
+    "jk": "164-m. 3-q. «g» b.",
+    "par": "2",
+    "iq": "JK 104-moddasida nazarda tutilgan qasddan badanga ogʻir shikast yetkazishning oqibatlari JK 164-moddasi 3-qismi «g» bandi bilan qamrab olinadi",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 14,
+   "v": "fix",
+   "why": "Savolda modda nomi so‘zma-so‘z keltirilgan edi; vaziyat shakliga o‘tkazildi.",
+   "fix": {
+    "q": "A. homilador ayolni tahdid bilan abort qildirishga majburladi va homila sun’iy tushirildi. Qilmish JKning qaysi moddasida nazarda tutilgan?",
+    "o": [
+     "115-modda",
+     "114-modda",
+     "116-modda",
+     "113-modda"
+    ],
+    "e": "JK 115-m. homila sun’iy tushirilgan bo‘lsagina qo‘llanadi, ya’ni oqibat kvalifikatsiya uchun majburiy. Qo‘shni moddalar boshqa jinoyatlarga oid.",
+    "a": "115",
+    "jk": "",
+    "par": "2",
+    "iq": "majburiy, yaʼni bunday oqibatlarning boʻlishi shart, masalan, ayolni oʻz homilasini sunʼiy ravishda tushirishga majburlash (JK 115-moddasi)",
+    "l": 2,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "Sababiy bog‘lanish moddiy tarkibning zaruriy belgisi ekani darslikda aniq aytilgan.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "fix",
+   "why": "Savol ta’rifni keltirib javobni ochib qo‘yardi («subyekt munosabatidan holi» → obyektiv).",
+   "fix": {
+    "q": "Sababiy bog‘lanishning birinchi belgisiga ko‘ra sababiylik qanday kategoriya hisoblanadi?",
+    "o": [
+     "Obyektiv kategoriya",
+     "Subyektiv kategoriya",
+     "Aralash kategoriya",
+     "Yuridik kategoriya"
+    ],
+    "e": "Birinchi belgi: sababiylik obyektiv kategoriya. U shaxsning qilmish va oqibatga bo‘lgan subyektiv munosabatidan holi o‘rganiladi.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "sababiylik — obyektiv kategoriya va shaxsning qilmishga va oqibatga boʻlgan subyekt munosabatidan holi ravishda oʻrganilishi kerak",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 17,
+   "v": "fix",
+   "why": "Vaziyat oson, qiyinlik 3 dan 2 ga tushirildi.",
+   "fix": {
+    "q": "B. soat 10:00 da vafot etgan. A. B.ga soat 11:00 da zarba berdi. A.ning zarbasi B. o‘limining sababi bo‘ladimi?",
+    "o": [
+     "Yo‘q, zarba oqibatdan keyin sodir etilgan",
+     "Ha, zarba o‘limga olib kelgan",
+     "Ha, A.da qasd bo‘lgani uchun",
+     "Yo‘q, zarba yengil bo‘lgani uchun"
+    ],
+    "e": "Sabab doim oqibatdan oldin kelishi kerak. Oqibatdan keyin sodir etilgan qilmish uning sababi bo‘la olmaydi; qasd yoki zarba kuchi bu yerda ahamiyatsiz.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Oqibatdan keyin sodir etilgan qilmish ushbu oqibatning sababi boʻla olmaydi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "Zaruriy sabab belgisi darslikda aniq berilgan.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "Sababiy bog‘lanish ta’rifi darslikka mos keladi; variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "Fakultativ belgilar ro‘yxatiga shaxs yoshi kirmaydi.",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "ok",
+   "why": "Qonunda ko‘rsatilgan fakultativ belgi zaruriy bo‘ladi — darslikda aniq aytilgan.",
+   "fix": null
+  },
+  {
+   "i": 22,
+   "v": "ok",
+   "why": "291-m. bo‘yicha jinoyat faqat xizmat o‘talayotgan vaqtda sodir etiladi — darslik va JK mos.",
+   "fix": null
+  },
+  {
+   "i": 23,
+   "v": "fix",
+   "why": "Savolda modda nomi deyarli so‘zma-so‘z keltirilgan edi; vaziyatga o‘tkazildi.",
+   "fix": {
+    "q": "Ona chaqalog‘ini tug‘ilishi hamon qasddan hayotdan mahrum qildi. Qilmish JKning qaysi moddasida nazarda tutilgan?",
+    "o": [
+     "99-modda",
+     "97-modda",
+     "98-modda",
+     "100-modda"
+    ],
+    "e": "JK 99-m.da onaning chaqalog‘ini tug‘ish vaqtida yoki tug‘ilishi hamon qasddan o‘ldirishi nazarda tutilgan, vaqt maxsus belgilangan. 97-modda umumiy qasddan o‘ldirish.",
+    "a": "99",
+    "jk": "",
+    "par": "4",
+    "iq": "Jinoyat kodeksi 99-moddasi onaning oʻz chaqalogʻini tugʻish vaqtida yoki tugʻilishi hamon qasddan oʻldirishini nazarda tutadi",
+    "l": 2,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 24,
+   "v": "fix",
+   "why": "Amaldagi JK 146-m. (2024-yil tahriri) dispozitsiyasida «saylovni tashkil qilish, o‘tkazish vaqtida» deb vaqt aniq yozilgan; «aniq ko‘rsatilmagan» degan kalit endi noto‘g‘ri. Savol javobgarlik vaqtiga qaratildi.",
+   "fix": {
+    "q": "Ovozlarni bila turib noto‘g‘ri sanash uchun javobgarlik qilmish qaysi davrda sodir etilganda yuzaga keladi?",
+    "o": [
+     "Saylovni tashkil qilish va o‘tkazish vaqtida",
+     "Saylov natijalari e’lon qilingach bir yilda",
+     "Vaqtidan qat’i nazar istalgan paytda",
+     "Faqat saylovoldi tashviqoti davomida"
+    ],
+    "e": "JK 146-m. (2024-yil tahriri): qilmish saylov yoki referendumni tashkil qilish, o‘tkazish vaqtida sodir etilgandagina jinoyat bo‘ladi.",
+    "a": "146",
+    "jk": "146-m.",
+    "par": "4",
+    "iq": "Masalan, saylov natijalarida ovozlarni notoʻgʻri hisoblash jinoyati uchun javobgarlik faqat saylov vaqtida yuzaga keladi (JK 146-moddasi).",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "Usul yaqin jinoyatlarni farqlash mezoni ekani darslikda aniq berilgan.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "fix",
+   "why": "«ovni yengillashtirdi» iborasi vosita ta’rifini aytib, javobni ochib qo‘yardi; olib tashlandi.",
+   "fix": {
+    "q": "A. hayvonlarni ov qilishda yerda va suvda yura oladigan mexanizatsiyalashtirilgan transportdan foydalandi. Transport jinoyat sodir qilishning nimasi?",
+    "o": [
+     "Vositasi",
+     "Quroli",
+     "Usuli",
+     "Holati"
+    ],
+    "e": "JK 202-m. 3-q. «v» b.: bunday transport ovni yengillashtiradi, ammo zarar yetkazishga ixtisoslashmagan. Shuning uchun u qurol emas, vosita.",
+    "a": "202",
+    "jk": "202-m. 3-q. «v» b.",
+    "par": "4",
+    "iq": "yerda, suvda va havoda harakatlana oladigan mexanizatsiyalashtirilgan transport vositalari hayvonot olami vakillarini ov qilish imkoniyatini yengillashtirgani",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 27,
+   "v": "ok",
+   "why": "Darslik ketmonni jinoyat quroliga misol qiladi.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "Vosita zarar yetkazishga ixtisoslashmagan; qolgan uch xususiyat darslikda vositaga xos deb ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "fix",
+   "why": "Amaldagi JK 295-m. harbiy mulkni qasddan buzish emas, uni beh uda sarflash yoki yo‘qotish haqida; vaziyat JKga moslashtirildi. | 3-tekshiruv: Kazus (qurolni saqlash qoidalarini buzib yo'qotish) izohdagi JK 295-m. 3-q. (harbiy mulkni qasddan buzish yoki shikastlash) bilan mos emas.",
+   "fix": {
+    "q": "Askar A. jangovar vaziyatda o‘ziga topshirilgan qurolni saqlash qoidalarini buzib, uni yo‘qotdi va og‘irroq javobgarlikka tortildi. Jangovar vaziyat obyektiv tomonning qaysi belgisi?",
+    "o": [
+     "Jinoyat sodir qilish holati",
+     "Jinoyat sodir qilish joyi",
+     "Jinoyat sodir qilish vaqti",
+     "Jinoyat sodir qilish usuli"
+    ],
+    "e": "JK 295-m. 3-q.: harbiy texnikani jangovar vaziyatda qasddan shikastlash og‘irroq jazolanadi. Jangovar vaziyat jinoyat sodir etish holati hisoblanadi.",
+    "a": "295",
+    "jk": "295-m. 3-q.",
+    "par": "4",
+    "iq": "Xususan, agar harbiy jinoyat jangovar sharoitda sodir qilinsa, jinoiy javobgarlik va jazo ogʻirroq boʻladi.",
+    "l": 3,
+    "k": "vaz"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Ta’rif darslikka mos, iq so‘zma-so‘z.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Javob darslikdagi tasnif va qoidaga mos.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Jinoiy harakat ta’rifi aniq berilgan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Savolning obyektiv va subyektiv mezonlarga oid qismiga aniq javob qo‘shildi.",
+   "fix": {
+    "f": "Harakatsizlikda jinoiy javobgarlikning o‘ziga xos xususiyatlarini aniqlang. Harakatsizlikning obyektiv va subyektiv mezonlari nimadan iborat?",
+    "b": "Jinoiy harakatsizlik — shaxsning bajarishi shart va mumkin bo‘lgan harakatni bajarmaslikda ifodalanadigan passiv xulq-atvori. Obyektiv mezon — harakatni bajarish majburiyati, subyektiv mezon — uni bajarish imkoniyati.",
+    "jk": "",
+    "par": "1",
+    "iq": "Jinoiy harakatsizlik — shaxsning bajarishi shart va mumkin boʻlgan harakatni bajarmaslikda ifodalanadigan passiv xulq-atvoridir."
+   }
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Darslikdagi majburlash haqidagi yagona aniq jumla asosida javob berilgan.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Jinoiy oqibat ta’rifi aniq berilgan.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Fakultativ belgilar ro‘yxati va ahamiyati to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Joy va holat ta’riflari darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Qurol va vosita farqi darslikdagi jumla asosida aniq berilgan.",
+   "fix": null
+  }
+ ]
+}

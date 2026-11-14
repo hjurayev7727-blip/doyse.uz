@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DOYSE — O‘ynab o‘rganing</title>
+<meta name="description" content="Huquq fanlari bo‘yicha o‘yinlar: viktorina, tasnif, xotira va boshqa turlar. Har savol kodeks moddasi yoki darslik bobi bilan. Saytda yoki Telegramda.">
+<meta name="theme-color" content="#041512">
+<link rel="canonical" href="https://doyse.uz">
+<link rel="icon" href="/favicon.svg?v=1" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/icon-192.png?v=2">
+<link rel="preload" href="/fonts/caslon-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/oyin.css?v=3">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://doyse.uz">
+<meta property="og:title" content="DOYSE — O‘ynab o‘rganing">
+<meta property="og:description" content="Huquq fanlari bo‘yicha o‘yinlar platformasi: viktorina, tasnif, xotira va yana o‘nlab tur.">
+<meta property="og:image" content="https://doyse.uz/sayt/r-hero.jpg">
+<meta property="og:locale" content="uz_UZ">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs><linearGradient id="gg" x1="0" x2="1"><stop offset="0" stop-color="#E3BE6B"/><stop offset="1" stop-color="#2BD4A4"/></linearGradient></defs>
+ <symbol id="i-play" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="currentColor"/></symbol>
+ <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 6 6.5.8-4.8 4.5 1.2 6.5L12 17.2l-5.8 3.2 1.2-6.5L2.6 9.4l6.5-.8z" fill="currentColor"/></symbol>
+ <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.5 4.3 18.4 19c-.2 1-.9 1.3-1.8.8l-4.7-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.8 8.8-7.9c.4-.3-.1-.5-.6-.2L6.2 13 1.6 11.6c-1-.3-1-1 .2-1.5L20.2 3c.8-.3 1.6.2 1.3 1.3z" fill="currentColor"/></symbol>
+ <symbol id="i-snd" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-mute" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9zM17 9l5 6M22 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="i-s" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+ <symbol id="logo" viewBox="0 0 32 32"><rect x="2" y="5" width="28" height="23" rx="5" fill="#E3BE6B"/><path d="M2 10a5 5 0 0 1 5-5h7l3 3h8a5 5 0 0 1 5 5" fill="#C99A3C"/><path d="M11 13h5.5a5 5 0 0 1 0 10H11z" fill="none" stroke="#241A06" stroke-width="2.4"/></symbol>
+</svg>
+
+<header class="nav"><div class="w">
+ <a class="brand" href="#"><svg><use href="#logo"/></svg>DOYSE</a>
+ <ul><li><a href="#oyinlar">O‘yinlar</a></li><li><a href="/ustozlar">Ustozlar</a></li><li><a href="/fanlar">Fanlar</a></li><li><a href="/savollar">Yordam</a></li></ul>
+ <button class="pill" type="button" data-login>Kirish</button>
+ <button class="me" type="button" id="me"><span id="mename"></span><i id="meini"></i></button>
+</div></header>
+
+<main>
+<section class="hero"><div class="w">
+ <div class="hg">
+  <div>
+   <span class="eyebrow"><b>Yangi</b>Huquq bo‘yicha o‘yinlar platformasi</span>
+   <h1>O<span class="q">‘</span>ynab <em>o<span class="q">‘</span>rganing.</em></h1>
+   <p class="lead">Viktorina, tasnif, xotira va yana o‘nlab o‘yin. Har savol kodeks moddasi yoki darslik bobi bilan. Saytda ham, Telegramda ham.</p>
+   <label class="srch"><svg><use href="#i-s"/></svg><input id="q" type="search" placeholder="Mavzu, fan yoki o‘yin turi" autocomplete="off"><a class="pill" href="#oyinlar">O‘ynash</a></label>
+   <div class="hstat"><div><b id="h-g">—</b>tayyor o‘yin</div><div><b>10</b>o‘yin turi</div><div><b id="h-f">—</b>ochiq fan</div></div>
+  </div>
+  <div></div>
+ </div>
+ <div class="rail" id="rail" role="group" aria-label="O‘yin turi"></div>
+</div></section>
+
+<section class="sec feat-s"><div class="w">
+ <div class="sh"><h2>Bugun <span class="gold">o‘ynang.</span></h2><p class="lead" style="max-width:26em">Uch tur hozir ochiq. Har biri bankdan yangi savollar bilan boshlanadi.</p></div>
+ <div class="feat" id="feat"></div>
+</div></section>
+
+<section class="sec" id="oyinlar"><div class="w">
+ <div class="sh"><h2>O‘yinlar.</h2><div class="fans" id="fans" role="group" aria-label="Fan"></div></div>
+ <div class="grid" id="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div>
+ <div style="text-align:center;margin-top:26px"><button class="ghost" type="button" id="more" hidden>Yana ko‘rsatish</button></div>
+</div></section>
+
+<section class="sec" id="ustoz" style="padding-top:0"><div class="w">
+ <div class="sh"><h2>Ustoz uchun.</h2></div>
+ <div class="uz">
+  <div class="panel">
+   <h3>O‘z o‘yiningizni <span class="gold">yarating.</span></h3>
+   <p>Shablonni tanlang, savollarni yozing yoki fan bankidan oling. O‘yin havola bilan ulashiladi yoki doskada jonli o‘ynaladi.</p>
+   <div class="steps"><div class="stp"><em>1</em><b>Shablon</b><span>10 dan ortiq tur</span></div><div class="stp"><em>2</em><b>Savollar</b><span>O‘zingiz yoki bankdan</span></div><div class="stp"><em>3</em><b>Ulashish</b><span>Havola, QR yoki doska</span></div></div>
+   <div class="tpls" id="tpls"></div>
+   <button class="pill" type="button" data-soon="O‘yin yaratish keyingi bosqichda ochiladi">Yaratishni boshlash</button>
+  </div>
+  <div class="panel" style="background:linear-gradient(160deg,#1A2E1F,#0A1D17)">
+   <span class="live">Jonli xona</span>
+   <h3 style="margin-top:12px">Doskada <span class="gold">bellashuv.</span></h3>
+   <p>Ustoz panelida seminar ochasiz, ekranda DOYSE doskasi va xona kodi chiqadi. Talabalar telefonidan kod bilan kiradi.</p>
+   <div class="code" aria-label="Xona kodi (namuna)"><span>4</span><span>7</span><span>2</span><span>9</span></div>
+   <a class="ghost" href="/panel">Ustoz paneli</a>
+  </div>
+ </div>
+</div></section>
+</main>
+<footer><div class="w"><a href="#oyinlar">O‘yinlar</a><a href="/ustozlar">Ustozlar</a><a href="/talabalar">Talabalar</a><a href="/fanlar">Fanlar</a><a href="/savollar">Yordam</a><a href="https://t.me/doyse_uz_bot">Bot</a><a href="https://t.me/huquq_juraev">Kanal</a><span>© 2026 Sulton Juraev</span></div></footer>
+
+<!-- kirish -->
+<div class="ov" id="login" role="dialog" aria-modal="true" aria-labelledby="lgt"><div class="md">
+ <button class="x" type="button" data-close aria-label="Yopish">×</button>
+ <h3 id="lgt">Bitta profil.</h3>
+ <p>Natijalar, seriya va coin saytda ham, Telegram ilovasida ham bitta profilda.</p>
+ <div class="lg">
+  <div class="opt"><h4>Bot orqali, bir bosishda</h4><p>Telefonda QR ni skanerlang yoki tugmani bosing. Botda «Tasdiqlash» deysiz, sayt o‘zi kiradi.</p><div class="qr wait" id="qr"></div><a class="pill" style="width:100%" id="tglink" href="https://t.me/doyse_uz_bot" target="_blank" rel="noopener">Telegramda ochish</a><p class="note" id="lgst" aria-live="polite"></p></div>
+  <div class="opt"><h4>Telegram Login</h4><p>Telegramning rasmiy kirish oynasi. Bir marta ruxsat berasiz.</p><div class="tgw" id="tgw"></div></div>
+ </div>
+ <p class="note">Telefon raqamingiz va shaxsiy ma’lumotingiz saytda ko‘rsatilmaydi.</p>
+</div></div>
+
+<div class="ov" id="prof" role="dialog" aria-modal="true" aria-labelledby="pft"><div class="md">
+ <button class="x" type="button" data-close aria-label="Yopish">×</button>
+ <h3 id="pft">Natijalarim.</h3>
+ <p id="pfn"></p>
+ <ul class="lst" id="pfl"></ul>
+ <div class="acts" style="justify-content:flex-start;margin-top:20px"><a class="pill" href="https://t.me/doyse_uz_bot/app">Ilovani ochish</a><button class="ghost" type="button" id="logout">Chiqish</button></div>
+</div></div>
+
+<!-- o'yin -->
+<div class="pl" id="pl" role="dialog" aria-modal="true" aria-label="O‘yin">
+ <div class="pt"><button class="x" type="button" id="plx" aria-label="Chiqish">×</button><div class="sp"><small id="ptype"></small><b id="ptitle"></b></div><div class="score">Ball <b id="psc">0</b></div><button class="snd" type="button" id="snd" aria-label="Ovoz"><svg><use href="#i-snd"/></svg></button></div>
+ <div class="prog"><i id="pbar"></i></div>
+ <div class="stage"><div class="inner" id="pin"></div></div>
+</div>
+<canvas id="cf"></canvas>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="/lib/qrcode.min.js?v=10" defer></script>
+<script src="/oyin.js?v=3" defer></script>
+</body>
+</html>

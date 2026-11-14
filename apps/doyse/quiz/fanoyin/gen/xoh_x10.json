@@ -1,0 +1,886 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Kiberoperatsiyani xalqaro-huquqiy jihatdan baholang",
+    "cats": [
+     "Qurolli hujum darajasidagi kuch ishlatish",
+     "Ichki ishlarga g‘ayriqonuniy aralashuv",
+     "Due diligence majburiyatining buzilishi",
+     "Davlatga nisbatlanmaydigan kiberjinoyat"
+    ],
+    "cards": [
+     {
+      "t": "A. X davlati harbiy bo‘linmasi Y dagi kimyo zavodining boshqaruv tizimini buzdi; portlash oqibatida o‘nlab ishchi halok bo‘ldi.",
+      "c": 0,
+      "e": "Davlat organi sodir etgan, jismoniy talofat va vayronagarchilikka olib kelgan operatsiya miqyos va oqibati bo‘yicha an’anaviy kuch ishlatishga teng.",
+      "s": "BMT Ustavi 2-m. 4-b.; BMT Ustavi 51-m."
+     },
+     {
+      "t": "A. X davlati maxsus xizmati Y parlamentining mudofaa doktrinasi bo‘yicha ovozidan oldin deputatlarning yozishmalarini o‘g‘irlab, ularni shantaj qildi.",
+      "c": 1,
+      "e": "Jismoniy zarar yo‘q, ammo xavfsizlik siyosati davlatning rezerv kompetensiyasiga kiradi; unga majburiy ta’sir ko‘rsatish taqiqlangan.",
+      "s": ""
+     },
+     {
+      "t": "A. Y fuqarosi bo‘lgan yolg‘iz xaker shaxsiy foyda uchun X dagi onlayn-do‘kon mijozlarining karta ma’lumotlarini o‘g‘irladi.",
+      "c": 3,
+      "e": "Davlat bilan bog‘liqlik yo‘q; bu kompyuter firibgarligi bo‘lib, ichki jinoyat huquqi hamda MLA va ekstraditsiya kabi hamkorlik vositalari orqali hal etiladi.",
+      "s": "Budapesht konvensiyasi 8-m."
+     },
+     {
+      "t": "A. Y hukumati o‘z hududidagi ma’lumot markazidan X banklariga yirik DDoS yuborilayotgani haqida rasmiy xabar olib ham, hech narsa qilmadi.",
+      "c": 2,
+      "e": "Hujumchi davlat organi bo‘lmasa ham, Y o‘z hududidan sezilarli zarar yetkazilayotganini bilgan va oqilona choralar ko‘rmagan.",
+      "s": ""
+     },
+     {
+      "t": "A. X davlati razvedkasi Y poytaxtining energotizimini bir necha kunga o‘chirdi; shifoxonalarda apparatlar to‘xtab, bemorlar vafot etdi.",
+      "c": 0,
+      "e": "Kritik infratuzilmaga kiberzarar o‘lim va jiddiy talofatga olib kelsa, oqibati qurolli hujumga tenglashadi va o‘zini o‘zi mudofaa masalasi ko‘tariladi.",
+      "s": "BMT Ustavi 51-m."
+     },
+     {
+      "t": "A. Xususiy jinoiy guruh X dagi logistika kompaniyasining serverlarini shifrlab, to‘lov talab qildi; hech bir davlat ishtiroki aniqlanmadi.",
+      "c": 3,
+      "e": "Shifrlovchi tovlamachilik ma’lumotlarga g‘ayriqonuniy ta’sir hisoblanadi; davlat yo‘naltirmagan bo‘lsa, u kiberjinoyat sifatida tergov qilinadi.",
+      "s": "Budapesht konvensiyasi 4-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Budapesht konvensiyasi: protsessual vakolat ↔ modda",
+    "pairs": [
+     [
+      "Kompyuter ma’lumotlarini yo‘qolmasligi uchun vaqtincha muzlatish",
+      "16–17-moddalar"
+     ],
+     [
+      "Xizmat ko‘rsatuvchidan ma’lumotni taqdim etishni talab qilish",
+      "18-modda"
+     ],
+     [
+      "Qurilma va saqlanayotgan ma’lumotni izlash hamda olib qo‘yish",
+      "19-modda"
+     ],
+     [
+      "Trafik va kontentni real vaqtda yig‘ish, interseptsiya qilish",
+      "20–21-moddalar"
+     ]
+    ],
+    "e": "Protsessual vakolatlar 14–21-moddalarda jamlangan; 14–15-moddalar ularga zarurat, mutanosiblik va sud nazorati kabi umumiy kafolatlarni qo‘yadi.",
+    "s": ""
+   },
+   {
+    "title": "Kiberhuquq atamalari: ta’rif ↔ atama",
+    "pairs": [
+     [
+      "Kiberoperatsiyani ishonchli dalillar bilan muayyan davlatga bog‘lash",
+      "Attribution (nisbatlash)"
+     ],
+     [
+      "Hududdan boshqa davlatga zarar ketayotganini bilib, chora ko‘rish burchi",
+      "Due diligence"
+     ],
+     [
+      "Operatsiyani oqibati an’anaviy kuchga tengligi bo‘yicha baholash",
+      "Effects-based yondashuv"
+     ],
+     [
+      "Davlatning hududidagi kiberinfratuzilma va ma’lumotlar ustidan hokimiyati",
+      "Raqamli suverenitet"
+     ]
+    ],
+    "e": "Nisbatlash javob choralarining qonuniyligi uchun markaziy shart; due diligence hududiy nazorat bilan, effects-based yondashuv esa kuch ishlatish taqiqi bilan bog‘liq.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Kiberhujumga javoban o‘zini o‘zi mudofaa qilgan davlat ko‘rilgan choralar haqida qaysi organga darhol xabar berishi shart?",
+    "o": [
+     "BMT Xavfsizlik Kengashiga",
+     "BMT Bosh Assambleyasiga",
+     "Xalqaro Sudga",
+     "BMT Inson huquqlari kengashiga"
+    ],
+    "c": 0,
+    "e": "O‘zini o‘zi mudofaa qilish choralari haqida Xavfsizlik Kengashiga darhol xabar beriladi; bu majburiyat kiberkontekstda ham saqlanadi.",
+    "s": "BMT Ustavi 51-m."
+   },
+   {
+    "q": "Budapesht konvensiyasining 2-Qo‘shimcha protokoli (CETS 224) qachon imzo uchun ochilgan?",
+    "o": [
+     "2022-yil 12-mayda",
+     "2001-yil 23-noyabrda",
+     "2024-yil 22-sentabrda",
+     "2019-yil 17-yanvarda"
+    ],
+    "c": 0,
+    "e": "Protokol provayderlarga bevosita so‘rov, favqulodda oshkor qilish va qo‘shma tergov mexanizmlarini kiritadi; 2001-yil sanasi asosiy konvensiyaga tegishli.",
+    "s": ""
+   },
+   {
+    "q": "BMT Ustavining qaysi normasi oqibati an’anaviy kuchga teng kiberoperatsiyalarni ham taqiqlaydi?",
+    "o": [
+     "2-modda 4-band",
+     "51-modda",
+     "2-modda 7-band",
+     "39-modda"
+    ],
+    "c": 0,
+    "e": "Kuch ishlatish yoki kuch bilan tahdid qilish taqiqi effects-based talqinda kiberoperatsiyalarga ham tatbiq etiladi; 51-modda esa mudofaa huquqi haqida.",
+    "s": ""
+   },
+   {
+    "q": "Budapesht konvensiyasidagi kunu tun ishlaydigan 24/7 aloqa tarmog‘i konvensiyaning qaysi qismiga kiradi?",
+    "o": [
+     "Xalqaro hamkorlik",
+     "Jinoyat tarkiblari",
+     "Ichki protsessual vakolatlar",
+     "Yakuniy qoidalar"
+    ],
+    "c": 0,
+    "e": "24/7 tarmoq ekstraditsiya va o‘zaro yordam bilan birga xalqaro hamkorlik mexanizmlari qatoriga kiradi va tezkor yordamni ta’minlaydi.",
+    "s": "Budapesht konvensiyasi 35-m."
+   },
+   {
+    "q": "Internetda so‘z erkinligi va maxfiylik huquqini cheklashda davlat qaysi mezonlarga mos kelishi shart?",
+    "o": [
+     "Zarurat va mutanosiblik",
+     "Tezkorlik va maxfiylik",
+     "Iqtisodiy samaradorlik",
+     "Hududiylik va fuqarolik"
+    ],
+    "c": 0,
+    "e": "Inson huquqlari onlayn va oflayn bir xil amal qiladi; har qanday cheklov qonuniy maqsad uchun zarur va unga mutanosib bo‘lishi kerak.",
+    "s": "Fuqarolik va siyosiy huquqlar to‘g‘risidagi xalqaro pakt 19-m."
+   },
+   {
+    "q": "Chet elda chet ellik sodir etgan, davlatning hayotiy manfaatiga tahdid soluvchi kiberharakat uchun qaysi yurisdiksiya asos bo‘ladi?",
+    "o": [
+     "Himoya yurisdiksiyasi",
+     "Shaxsiy yurisdiksiya",
+     "Hududiy yurisdiksiya",
+     "Universal yurisdiksiya"
+    ],
+    "c": 0,
+    "e": "Himoya yurisdiksiyasi davlatning hayotiy manfaatlarini, masalan markaziy bank to‘lov tizimini, chet eldagi harakatlardan himoya qilishga xizmat qiladi.",
+    "s": ""
+   },
+   {
+    "q": "Qurolli mojaroda fuqarolik telekom tarmog‘i harbiy maqsadda ham ishlatilsa, u qanday obyekt sifatida baholanadi?",
+    "o": [
+     "Ikki tomonlama (dual-use) obyekt",
+     "Mutlaq himoyalangan fuqarolik obyekti",
+     "Neytral davlatga tegishli obyekt",
+     "Diplomatik immunitetli obyekt"
+    ],
+    "c": 0,
+    "e": "Dual-use obyektlarda harbiy foyda va fuqarolarga qo‘shimcha zarar ehtiyotkorlik bilan solishtiriladi; farqlash va mutanosiblik to‘liq amal qiladi.",
+    "s": ""
+   },
+   {
+    "q": "Kvant hisoblashlar RSA va ECC algoritmlariga tug‘dirayotgan xavfga javoban qanday chora tavsiya etiladi?",
+    "o": [
+     "Post-kvant kriptografiyaga o‘tish",
+     "RSA kalitlarini qisqartirish",
+     "Shifrlashdan butunlay voz kechish",
+     "Faqat ECC algoritmlarini qo‘llash"
+    ],
+    "c": 0,
+    "e": "Bosqichma-bosqich post-kvant kriptografiyaga migratsiya, kalitlar boshqaruvi va sertifikat arxitekturasini NIST/ISO standartlari bilan uyg‘un yangilash zarur.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Budapesht konvensiyasida saqlanayotgan kompyuter ma’lumotlarini qidirish va olib qo‘yish qaysi moddada?",
+    "o": [
+     "19-modda",
+     "18-modda",
+     "16-modda",
+     "21-modda"
+    ],
+    "e": "19-modda qurilma va ma’lumotni izlash hamda olishni belgilaydi; 18-modda — taqdim etish buyrug‘i, 16-modda — tezkor saqlash, 21-modda — interseptsiya.",
+    "s": ""
+   },
+   {
+    "q": "«Kelajak uchun pakt» (A/RES/79/1) qaysi sanada qabul qilingan?",
+    "o": [
+     "2024-yil 22-sentabr",
+     "2023-yil 22-sentabr",
+     "2024-yil 24-oktabr",
+     "2022-yil 12-may"
+    ],
+    "e": "Pakt BMT Bosh Assambleyasi tomonidan 2024-yil 22-sentabrda qabul qilingan; 2022-yil 12-may — 2-Qo‘shimcha protokol imzo uchun ochilgan sana.",
+    "s": "BMT BA A/RES/79/1"
+   },
+   {
+    "q": "Kiberjinoyatchilik to‘g‘risidagi Budapesht konvensiyasi (ETS 185) qaysi yilda qabul qilingan?",
+    "o": [
+     "2001-yil",
+     "1999-yil",
+     "2004-yil",
+     "2011-yil"
+    ],
+    "e": "Konvensiya 2001-yil 23-noyabrda Budapeshtda imzo uchun ochilgan va kiberjinoyatlar bo‘yicha asosiy xalqaro shartnoma hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Qurolli hujum darajasidagi kiberhujumga javoban o‘zini o‘zi mudofaa qilish huquqi BMT Ustavining qaysi moddasida?",
+    "o": [
+     "51-modda",
+     "39-modda",
+     "42-modda",
+     "103-modda"
+    ],
+    "e": "51-modda qurolli hujum sodir bo‘lganda o‘zini o‘zi mudofaa qilish huquqini va Xavfsizlik Kengashiga darhol xabar berish majburiyatini belgilaydi.",
+    "s": ""
+   },
+   {
+    "q": "Kiberoperatsiyani ishonchli dalillar asosida muayyan davlatga nisbat berish qanday ataladi?",
+    "o": [
+     "Attribution",
+     "Due diligence",
+     "Countermeasures",
+     "Preservation"
+    ],
+    "e": "Attribution (nisbatlash) — javob choralarining qonuniyligi uchun markaziy shart; usiz zarar qoplash yoki qarshi choralar asossiz bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Budapesht konvensiyasidagi tezkor saqlash (preservation) vakolati ma’lumotga nisbatan nima qiladi?",
+    "o": [
+     "Vaqtincha muzlatadi",
+     "Butunlay o‘chiradi",
+     "Ommaga oshkor qiladi",
+     "Sudga avtomatik yuboradi"
+    ],
+    "e": "Tezkor saqlash kompyuter va trafik ma’lumotlarini o‘chib ketmasligi uchun vaqtincha muzlatadi; keyin ular tegishli tartibda olinadi.",
+    "s": "Budapesht konvensiyasi 16-m.; 17-m."
+   },
+   {
+    "q": "Raqamli suverenitetning qaysi modeli ma’lumot lokalizatsiyasi va ichki nazoratga tayanadi?",
+    "o": [
+     "Xitoy modeli",
+     "YeI modeli",
+     "AQSh modeli"
+    ],
+    "e": "Xitoy «cyber sovereignty» konsepsiyasiga tayanadi; YeI ma’lumot himoyasini, AQSh esa bozor erkinligiga asoslangan sektoral tartibga solishni ustuvor qo‘yadi.",
+    "s": ""
+   },
+   {
+    "q": "Tallinn qo‘llanmasi 2.0 qaysi yilda nashr etilgan?",
+    "o": [
+     "2017-yil",
+     "2013-yil",
+     "2015-yil",
+     "2021-yil"
+    ],
+    "e": "Tallinn qo‘llanmasi 2.0 2017-yilda nashr etilgan; u kiberoperatsiyalarga qo‘llaniladigan xalqaro huquq talqinlarini tizimlashtirgan doktrinal hujjat.",
+    "s": ""
+   },
+   {
+    "q": "Davlat o‘z fuqarolari va kompaniyalarining kiberharakatlarini qaysi yurisdiksiya asosida ta’qib qiladi?",
+    "o": [
+     "Shaxsiy",
+     "Hududiy",
+     "Himoya",
+     "Universal"
+    ],
+    "e": "Shaxsiy yurisdiksiya shaxsning fuqaroligi yoki kompaniyaning mansubligiga asoslanadi, harakat qayerda sodir etilganidan qat’i nazar.",
+    "s": ""
+   },
+   {
+    "q": "A/RES/79/1 «Kelajak uchun pakt» qaysi BMT tadbiri yakunida qabul qilingan?",
+    "o": [
+     "Kelajak sammiti",
+     "Mingyillik sammiti",
+     "Jahon axborot jamiyati sammiti",
+     "Barqaror rivojlanish sammiti"
+    ],
+    "e": "Pakt va uning I ilovasi — Global raqamli kompakt Kelajak sammiti (Summit of the Future) yakunida qabul qilingan.",
+    "s": "BMT BA A/RES/79/1"
+   }
+  ],
+  "juft": [
+   {
+    "title": "Yurisdiksiya: vaziyat ↔ asos",
+    "pairs": [
+     [
+      "Mahalliy SCADA tizimiga hujum, zarar shu davlatda",
+      "Hududiy yurisdiksiya"
+     ],
+     [
+      "Fuqaro mahalliy ISP orqali DDoS uyushtirgan",
+      "Shaxsiy yurisdiksiya"
+     ],
+     [
+      "Chet eldan markaziy bank to‘lov tizimiga tahdid",
+      "Himoya yurisdiksiyasi"
+     ]
+    ]
+   },
+   {
+    "title": "Qurolli mojaroda kiberoperatsiya: qoida ↔ prinsip",
+    "pairs": [
+     [
+      "Kasalxona tarmog‘i kiberoperatsiya nishoni bo‘lmaydi",
+      "Farqlash prinsipi"
+     ],
+     [
+      "Qo‘shimcha zarar kutilgan harbiy foydadan oshmasin",
+      "Mutanosiblik prinsipi"
+     ],
+     [
+      "Hujum oldidan nishon va fuqarolarga ta’sirni tekshirish",
+      "Ehtiyot choralari prinsipi"
+     ]
+    ]
+   },
+   {
+    "title": "Kibermakon hujjatlari: mazmun ↔ hujjat",
+    "pairs": [
+     [
+      "Provayderlarga bevosita so‘rov, qo‘shma tergov",
+      "2-Qo‘shimcha protokol"
+     ],
+     [
+      "Pakt ilovasi: AI boshqaruvi va ma’lumot xavfsizligi",
+      "Global raqamli kompakt"
+     ],
+     [
+      "2017-yilgi doktrinal yo‘riqnoma, kiberoperatsiyalar talqini",
+      "Tallinn qo‘llanmasi 2.0"
+     ]
+    ]
+   },
+   {
+    "title": "Davlat javobgarligi: vaziyat ↔ tushuncha",
+    "pairs": [
+     [
+      "Hududdan zarar yetkazilayotganini bilib, chora ko‘rmaslik",
+      "Due diligence buzilishi"
+     ],
+     [
+      "Nisbatlangan buzilishga javoban o‘z majburiyatini to‘xtatish",
+      "Qarshi choralar"
+     ],
+     [
+      "Boshqa davlat saylov tizimiga majburiy kiber ta’sir",
+      "G‘ayriqonuniy aralashuv"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "E-dalillar",
+    "b": "Elektron shakldagi, transchegaraviy almashiladigan isbotlar",
+    "s": ""
+   },
+   {
+    "a": "Effects-based yondashuv",
+    "b": "Kiberoperatsiyani miqyosi va oqibatiga ko‘ra baholash",
+    "s": "BMT Ustavi 2-m. 4-b."
+   },
+   {
+    "a": "Interseptsiya",
+    "b": "Aloqa mazmunini real vaqtda ushlab olish",
+    "s": "Budapesht konvensiyasi 21-m."
+   },
+   {
+    "a": "Chain of custody",
+    "b": "Hash, vaqt tamg‘asi va loglar orqali isbot yaxlitligini kuzatish",
+    "s": ""
+   },
+   {
+    "a": "Ishonchni mustahkamlash choralari (CBM)",
+    "b": "Hotline va shaffoflik orqali keskinlikni pasaytirish",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Kiberhodisaga asosan qaysi xalqaro-huquqiy rejim qo‘llanadi?",
+    "cats": [
+     "Kuch ishlatish va o‘zini o‘zi mudofaa",
+     "Xalqaro gumanitar huquq",
+     "Kiberjinoyatlar bo‘yicha hamkorlik",
+     "Inson huquqlari onlayn"
+    ],
+    "cards": [
+     {
+      "t": "Tinchlik davrida Beta davlati kiberhujum bilan Alfa elektr tarmog‘ini o‘chirdi, shifoxonalarda odamlar halok bo‘ldi.",
+      "c": 0,
+      "e": "Oqibati an’anaviy kuch ishlatishga teng operatsiya taqiqlangan kuch ishlatish va qurolli hujum sifatida baholanishi mumkin.",
+      "s": "BMT Ustavi 2-m. 4-b.; 51-m."
+     },
+     {
+      "t": "Alfa kiberzarbaga javoban mudofaa choralarini ko‘rdi va bu haqda Xavfsizlik Kengashiga darhol ma’lum qildi.",
+      "c": 0,
+      "e": "O‘zini o‘zi mudofaa qilgan davlat ko‘rilgan choralar haqida Xavfsizlik Kengashiga darhol xabar berishi shart.",
+      "s": "BMT Ustavi 51-m."
+     },
+     {
+      "t": "Beta Alfaga to‘g‘on boshqaruv tizimini kiber yo‘l bilan buzib, shaharni suv bosishi bilan tahdid qilib ultimatum yubordi.",
+      "c": 0,
+      "e": "Faqat kuch ishlatish emas, kuch bilan tahdid qilish ham taqiqlangan; oqibati vayronagarchilik bo‘ladigan tahdid shu doiraga kiradi.",
+      "s": "BMT Ustavi 2-m. 4-b."
+     },
+     {
+      "t": "Ikki davlat o‘rtasidagi urush paytida Alfa armiyasi Beta shifoxonasining tarmog‘ini ishdan chiqarishni rejalashtirmoqda.",
+      "c": 1,
+      "e": "Qurolli mojaroda kiberoperatsiyalarga farqlash prinsipi to‘liq tatbiq etiladi; fuqarolik obyektlari, ayniqsa shifoxonalar, nishon bo‘lmaydi.",
+      "s": ""
+     },
+     {
+      "t": "Qurolli mojaroda Alfa harbiylar va fuqarolar birga foydalanadigan telekom tarmog‘iga zarbadan oldin qo‘shimcha zararni baholamoqda.",
+      "c": 1,
+      "e": "Dual-use obyektda harbiy foyda va fuqarolarga qo‘shimcha zarar mutanosiblik va ehtiyot choralari asosida tortiladi.",
+      "s": ""
+     },
+     {
+      "t": "Alfa tergovchisi fishing guruhi ishlatgan Beta dagi serverdagi loglar o‘chib ketmasligi uchun zudlik bilan so‘rov yubordi.",
+      "c": 2,
+      "e": "Xalqaro hamkorlik doirasida saqlanayotgan ma’lumotlarni tezkor saqlash so‘rovi yuboriladi; bu keyingi o‘zaro yordamga zamin yaratadi.",
+      "s": "Budapesht konvensiyasi 29-m."
+     },
+     {
+      "t": "To‘lov dasturi bilan bank tizimini buzgan xaker Betaga qochib ketdi; Alfa uni topshirishni so‘ramoqda.",
+      "c": 2,
+      "e": "Kiberjinoyat sodir etgan shaxsni topshirish ekstraditsiya tartibida, konvensiyaning xalqaro hamkorlik normalari asosida hal etiladi.",
+      "s": "Budapesht konvensiyasi 24-m."
+     },
+     {
+      "t": "Alfa prokurori Beta dagi provayderdan firibgar akkauntining abonent ma’lumotlarini rasmiy yordam so‘rovi orqali olmoqchi.",
+      "c": 2,
+      "e": "Chet eldagi e-dalillarni olish o‘zaro yuridik yordam (MLA) kanali orqali amalga oshiriladi.",
+      "s": "Budapesht konvensiyasi 25-m."
+     },
+     {
+      "t": "Alfa hukumati norozilik namoyishlari paytida butun mamlakatda internetni muddatsiz o‘chirib qo‘ydi.",
+      "c": 3,
+      "e": "So‘z erkinligi va axborotga kirish onlayn ham himoyalanadi; umumiy va muddatsiz uzish zarurat va mutanosiblik mezonlariga mos kelmaydi.",
+      "s": "Fuqarolik va siyosiy huquqlar pakti 19-m."
+     },
+     {
+      "t": "Alfa davlati sud qarorisiz barcha fuqarolarning shaxsiy yozishmalarini ommaviy kuzatishni yo‘lga qo‘ydi.",
+      "c": 3,
+      "e": "Maxfiylik huquqi internetda ham amal qiladi; sud nazoratisiz ommaviy kuzatuv zarurat va mutanosiblik talablariga zid.",
+      "s": "Fuqarolik va siyosiy huquqlar pakti 17-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Kiberoperatsiyani ishonchli dalillar zanjiri asosida muayyan davlatga bog‘lash jarayoni qanday ataladi?",
+   "o": [
+    "Lokalizatsiya",
+    "Notifikatsiya",
+    "Nisbatlash (attribution)",
+    "Retorsiya"
+   ],
+   "c": 2,
+   "e": "Nisbatlash — xatti-harakatni ishonchli dalillar asosida davlatga nisbat berish. Zarar qoplash, qarshi choralar kabi javob opsiyalari shundan keyin ochiladi.",
+   "s": "Davlatlar javobgarligi to‘g‘risidagi moddalar 2-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Kibermakon davlat suvereniteti qamrovidan tashqaridagi umumiy makon bo‘lib, davlat undagi infratuzilma ustidan hokimiyatga ega emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Kibermakon ham suverenitet bilan qamrab olinadi. Davlat o‘z hududidagi kiberinfratuzilma, ma’lumotlar va aktorlar ustidan hokimiyatga ega.",
+   "s": "BMT Ustavi 2-m. 1-b.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "2024-yil 22-sentabrda «Kelajak uchun pakt» qaysi BMT organi tomonidan qabul qilingan?",
+   "o": [
+    "Bosh Assambleya",
+    "Xavfsizlik Kengashi",
+    "Iqtisodiy va Ijtimoiy Kengash",
+    "Inson huquqlari kengashi"
+   ],
+   "c": 0,
+   "e": "«Kelajak uchun pakt»ni BMT Bosh Assambleyasi Kelajak sammiti yakunida qabul qilgan. Uning I ilovasi — Global raqamli kompakt.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Kibermakonda «due diligence» majburiyati davlat zimmasiga qachon tushadi?",
+   "o": [
+    "Har qanday kiberhodisa uchun avtomatik ravishda",
+    "Hududidan boshqa davlatga sezilarli zarar yetkazilayotganini bilsa",
+    "Faqat kiberoperatsiyani davlatning o‘z organlari o‘tkazgan bo‘lsa",
+    "Faqat Xavfsizlik Kengashi tegishli rezolyutsiya qabul qilgan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Due diligence — davlat o‘z hududi yoki nazoratidagi infratuzilmadan boshqa davlatga sezilarli zarar keltirilayotganini bilganda oqilona choralar ko‘rish majburiyati.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Tallinn qo‘llanmasi 2.0 davlatlar uchun yuridik majburiy xalqaro shartnoma hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tallinn qo‘llanmasi 2.0 (2017) ekspertlar tayyorlagan doktrinal hujjat. U mavjud normalar talqinini tizimlashtiradi, lekin shartnoma emas.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "A davlati fuqarosi xorijda turib uchinchi davlat saytlariga DDoS-hujum uyushtirdi. A qaysi asosda unga nisbatan yurisdiksiyani amalga oshirishi mumkin?",
+   "o": [
+    "Hududiy yurisdiksiya",
+    "Himoya yurisdiksiyasi",
+    "Universal yurisdiksiya",
+    "Shaxsiy yurisdiksiya"
+   ],
+   "c": 3,
+   "e": "Shaxsiy yurisdiksiya davlatning o‘z fuqarolari va kompaniyalari xatti-harakatlariga tatbiq etiladi. Bunda harakat qayerda sodir etilgani ahamiyatga ega emas.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Raqamli suverenitetning AQSh modeli asosan nimaga tayanadi?",
+   "o": [
+    "Ma’lumotlarni qat’iy lokalizatsiya qilish va ichki nazoratga",
+    "Transchegaraviy oqimlarga GDPR uslubidagi qat’iy talablarga",
+    "Innovatsiya va bozor erkinligiga, sektoral tartibga solishga",
+    "Yagona xalqaro regulyator qarorlariga bo‘ysunishga"
+   ],
+   "c": 2,
+   "e": "AQSh modeli sektoral tartibga solish va bozor erkinligiga tayanadi. Lokalizatsiya va ichki nazorat Xitoyga, qat’iy ma’lumot himoyasi esa YeI yondashuviga xos.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "«Kelajak uchun pakt» BMTning Kelajak sammiti yakunida qabul qilingan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "A/RES/79/1 2024-yil 22-sentabrda Kelajak sammiti (Summit of the Future) yakunida BMT Bosh Assambleyasi tomonidan qabul qilingan.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Tergovchi provayderdan o‘chib ketish xavfi bor trafik ma’lumotlarini rasmiy so‘rov tayyorlanguncha vaqtincha «muzlatib» turishni talab qildi. Bu qanday vosita?",
+   "o": [
+    "Ma’lumot taqdim etish buyrug‘i",
+    "Tezkor saqlash (preservation)",
+    "Kontentni real vaqtda interseptsiya",
+    "Qidiruv va olib qo‘yish"
+   ],
+   "c": 1,
+   "e": "Tezkor saqlash ma’lumotlarni, shu jumladan trafik ma’lumotlarini, keyingi protsessual harakatlargacha vaqtincha saqlab qolishni ta’minlaydi.",
+   "s": "Budapesht konvensiyasi 16-m.; Budapesht konvensiyasi 17-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Energetika tizimi yoki shifoxonaga yetkazilgan kiberzarar hech qanday holatda qurolli hujum darajasiga yeta olmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "«Miqyos va oqibat» mezoniga ko‘ra, kritik infratuzilmaga yetkazilgan kiberzarar jismoniy talofat va vayronagarchilikka olib kelsa, qurolli hujum darajasiga yetishi mumkin.",
+   "s": "BMT Ustavi 51-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Qurolli mojaro paytida A davlati B davlatidagi podstansiyani kiberoperatsiya bilan o‘chirishni rejalashtirmoqda. Bu podstansiya B ning harbiy shtabini ham, shahar shifoxonasini ham elektr bilan ta’minlaydi. Shifoxonada reanimatsiya bo‘limi ishlaydi, zaxira generatorlar holati esa noma’lum. A qanday talablarga rioya qilishi shart?",
+   "o": [
+    "Kiberoperatsiya an’anaviy qurol hisoblanmagani sababli gumanitar huquq cheklovlarisiz harakat qilishi",
+    "Podstansiyani nishonga olishdan oldin B ga faqat diplomatik nota yuborishi kifoya",
+    "Mutanosiblikni baholashi va fuqarolik zararini kamaytirish uchun ehtiyot choralarini ko‘rishi",
+    "Obyektga faqat Xavfsizlik Kengashining alohida ruxsati bilan zarba berishi mumkin"
+   ],
+   "c": 2,
+   "e": "Dual-use obyektga qarshi kiberoperatsiyada farqlash, mutanosiblik va ehtiyot choralari to‘liq amal qiladi. Kutilgan fuqarolik zarari harbiy ustunlikdan ortiq bo‘lmasligi kerak.",
+   "s": "Jeneva konvensiyalariga I Qo‘shimcha protokol 57-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Budapesht konvensiyasida trafik ma’lumotlarini real vaqtda yig‘ishdan tashqari, aloqa mazmunini uzatilish paytida qo‘lga kiritish qanday vakolat sifatida belgilangan?",
+   "o": [
+    "Tezkor saqlash",
+    "Ma’lumot taqdim etish buyrug‘i",
+    "Qidiruv va musodara",
+    "Kontentni interseptsiya qilish"
+   ],
+   "c": 3,
+   "e": "20-modda trafik ma’lumotlarini real vaqtda yig‘ishni, 21-modda esa kontent ma’lumotlarini interseptsiya qilishni nazarda tutadi.",
+   "s": "Budapesht konvensiyasi 21-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Boshqa davlat saylov jarayoniga yo‘naltirilgan kiberamalni g‘ayriqonuniy aralashuvga aylantiruvchi asosiy belgi qaysi?",
+   "o": [
+    "Davlatning rezerv vakolatiga majburlovchi ta’sir",
+    "Operatsiyaning jismoniy vayronagarchilikka olib kelishi",
+    "Operatsiyaning xorijdagi serverdan o‘tkazilishi",
+    "Operatsiyani xususiy shaxslar amalga oshirgani"
+   ],
+   "c": 0,
+   "e": "Aralashmaslik qoidasi saylov, xavfsizlik siyosati kabi davlatning ichki vakolat sohasiga majburlovchi ta’sir ko‘rsatishni taqiqlaydi. Bunda jismoniy zarar yetkazilishi shart emas.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Budapesht konvensiyasida protsessual vakolatlarni qo‘llash zarurat, mutanosiblik va sud nazorati kabi kafolatlarga bo‘ysunishi qaysi moddalarda belgilangan?",
+   "o": [
+    "16–17-moddalar",
+    "18–19-moddalar",
+    "14–15-moddalar",
+    "23–25-moddalar"
+   ],
+   "c": 2,
+   "e": "14–15-moddalar protsessual vakolatlarning doirasi, shartlari va kafolatlarini belgilaydi. 16–21-moddalar esa aniq vakolatlarni sanab o‘tadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "A davlati o‘z to‘lov tizimiga qarshi to‘lov talab qiluvchi dastur bilan uyushtirilgan hujumni tergov qilmoqda. Hujumchi akkauntlari ma’lumotlari B davlatidagi provayder serverida saqlanadi va bir necha kunda avtomatik o‘chiriladi. A ham, B ham Budapesht konvensiyasi ishtirokchisi. A ning tergov organlari qonuniy ravishda qanday yo‘l tutishi kerak?",
+   "o": [
+    "B dagi provayder serveriga masofadan kirib, ma’lumotlarni o‘zlari nusxalab olishi",
+    "Hujumni B ga nisbat berib, 51-modda asosida javob choralarini ko‘rishi",
+    "Ma’lumotlarni olish uchun to‘g‘ridan to‘g‘ri Xalqaro Sudga ariza berishi",
+    "B dan ma’lumotni tezkor saqlashni so‘rab, so‘ng o‘zaro yordam tartibida olishi"
+   ],
+   "c": 3,
+   "e": "Konvensiya avval ma’lumotni tezkor saqlash so‘rovini, so‘ng o‘zaro yuridik yordam orqali uni olishni nazarda tutadi. Serverga ruxsatsiz kirish B suverenitetini buzadi.",
+   "s": "Budapesht konvensiyasi 29-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "10-bob. Tirkon serverlaridagi iz",
+  "intro": "Tahririyat serveri buzilgan tongda D.M. vazirlikka, K.H. huzuriga yugurib keladi: flesh-kartadagi yozuv butun dunyoga tarqalgan, xakerlik izlari esa Tirkondagi serverlarga olib borgan. Parlamentda A.S. buni «Sardoriyaga qarshi qurolli hujum» deb e’lon qilib, zudlik bilan javob zarbasi berishni talab qiladi. R.T. K.H. ga kriminalistlar bilan birga dalillarni yig‘ish va har bir qadamni xalqaro huquq tarozisida tortishni topshiradi. Kechga yaqin Belvardan L.V. qisqa xabar yo‘llaydi: hujumchilar ishlatgan domen Belvardagi registratorda ro‘yxatdan o‘tgan ekan.",
+  "outro": "Yarim tunda kriminalistlar K.H. ga xabar beradi: Zarin GESi tizimidagi «orqa eshik» parol bilan ochilgan — bu parol esa faqat Sardoriya Tashqi ishlar vazirligidagi uch kishiga ma’lum edi.",
+  "qs": [
+   {
+    "q": "D.M. tahririyati serveri buzilib, yozuv tarqaldi; jismoniy zarar yoki qurbon yo‘q. A.S. buni «qurolli hujum» deb, Tirkonga harbiy zarba berishni talab qilmoqda. K.H. buni qanday baholaydi?",
+    "o": [
+     "Qurolli hujum darajasiga yetmagan, 51-modda qo‘llanmaydi",
+     "Har qanday kiberhujum qurolli hujumga tenglashadi",
+     "Davlat serveri bo‘lmasa ham, zarba darhol oqlanadi",
+     "Jurnalist serveri bo‘lgani uchun 51-modda qo‘llanadi"
+    ],
+    "e": "Qurolli hujum jismoniy talofat va jiddiy vayronagarchilik bilan tavsiflanadi; server buzilishi va ma’lumot sizishi bu darajaga yetmaydi, 51-modda bo‘yicha mudofaa huquqi ochilmaydi.",
+    "s": "BMT Ustavi 51-m."
+   },
+   {
+    "q": "Majlisda R.T. kiberhujumni qurolli hujumdan ajratishda xalqaro amaliyotda qo‘llanadigan asosiy mezonni eslatadi. Bu qaysi mezon?",
+    "o": [
+     "Miqyos va oqibat mezoni",
+     "Hujum vositasining turi",
+     "Hujumchining fuqaroligi",
+     "Hujumning davomiyligi"
+    ],
+    "e": "Kiberoperatsiya miqyosi va oqibatlari an’anaviy kuch ishlatishga tenglashgandagina qurolli hujum sifatida baholanishi mumkin; vosita turi emas, natija hal qiluvchi.",
+    "s": ""
+   },
+   {
+    "q": "Kriminalistlar hujum izlarini Tirkondagi serverlargacha kuzatdi, ammo ularni kim boshqarayotgani noma’lum. Tirkonga javob choralaridan oldin Sardoriya nimani asoslashi kerak?",
+    "o": [
+     "Operatsiyani ishonchli dalillar bilan Tirkonga nisbatlashni",
+     "Serverlar Tirkon hududida joylashganini, xolos",
+     "Zararning pul miqdorini mustaqil auditda",
+     "Tirkonning Budapesht konvensiyasiga a’zoligini"
+    ],
+    "e": "Javob choralari qonuniy bo‘lishi uchun xatti-harakat davlatga ishonchli dalillar bilan nisbat berilishi shart; serverning hududda joylashgani yolg‘iz o‘zi davlat aybini isbotlamaydi.",
+    "s": "Davlat javobgarligi moddalari 2-m."
+   },
+   {
+    "q": "Tergovchilar hujumchilar foydalangan, konvensiya ishtirokchisi Belvardagi xosting provayderida loglar bir necha kunda avtomatik o‘chishini aniqladi. Avvalo qaysi vosita so‘raladi?",
+    "o": [
+     "Ma’lumotlarni tezkor saqlash",
+     "Kontentni real vaqtda interseptsiya qilish",
+     "Gumonlanuvchini ekstraditsiya qilish",
+     "Provayder litsenziyasini bekor qilish"
+    ],
+    "e": "Tezkor saqlash ma’lumotni vaqtincha «muzlatadi»: o‘zaro yuridik yordam so‘rovi rasmiylashguncha loglar, jumladan trafik ma’lumotlari yo‘qolmaydi.",
+    "s": "Budapesht konvensiyasi 16-m.; Budapesht konvensiyasi 29-m."
+   },
+   {
+    "q": "Ekspertlar tahririyat serverining to‘liq nusxasini olishda har bir faylning xesh-qiymati va vaqt belgisini qayd etdi. K.H. nega buni muhim deb hisoblaydi?",
+    "o": [
+     "E-dalil yaxlitligi va saqlash zanjirini isbotlash uchun",
+     "Serverning ishlash tezligini oshirish uchun",
+     "Ma’lumotni shifrlab, suddan yashirish uchun",
+     "Provayderni javobgarlikdan ozod qilish uchun"
+    ],
+    "e": "Xesh, vaqt belgisi va loglar dalil o‘zgartirilmaganini ko‘rsatadi; transchegaraviy almashuvda e-dalilning ishonchliligi aynan shunga bog‘liq.",
+    "s": "Budapesht konvensiyasi 19-m."
+   },
+   {
+    "q": "A.S. parlamentda butun mamlakat internet-trafigini sud qarorisiz real vaqtda kuzatishni taklif qiladi. K.H. qaysi talabga tayanib e’tiroz bildiradi?",
+    "o": [
+     "Vakolatlar sud nazorati va mutanosiblik shartiga bog‘liq",
+     "Interseptsiya faqat XK qarori bilan amalga oshiriladi",
+     "Trafik kuzatuvi faqat chet elliklarga tatbiq etiladi",
+     "Real vaqtda kuzatuv konvensiyada nazarda tutilmagan"
+    ],
+    "e": "Konvensiya real vaqtda yig‘ish va interseptsiyani nazarda tutadi, biroq barcha vakolatlar shartlar va kafolatlarga — zarurat, mutanosiblik, mustaqil nazoratga bo‘ysunadi.",
+    "s": "Budapesht konvensiyasi 15-m."
+   },
+   {
+    "q": "Hujumda ishlatilgan domen Belvardagi registratorda ro‘yxatdan o‘tgan. Sardoriya tergovchisi ro‘yxat ma’lumotini registratordan bevosita so‘ramoqchi. Bunday kanalni qaysi hujjat nazarda tutadi?",
+    "o": [
+     "Budapesht konvensiyasining 2-Qo‘shimcha protokoli",
+     "Diplomatik munosabatlar to‘g‘risidagi Vena konvensiyasi",
+     "BMT Ustavining VII bobi",
+     "Xalqaro Sud Statuti"
+    ],
+    "e": "2-Qo‘shimcha protokol registrator va provayderlardan domen hamda abonent ma’lumotini bevosita so‘rash mexanizmini ma’lumot himoyasi kafolatlari bilan kiritadi.",
+    "s": ""
+   },
+   {
+    "q": "R.T. Tirkonga nota yuborib, uning hududidagi serverlardan Sardoriyaga sezilarli zarar yetkazilayotganini ma’lum qiladi. Tirkon «bular xususiy xakerlar, bizga aloqasi yo‘q» deb javob beradi. Bu javob qanday baholanadi?",
+    "o": [
+     "Yetarli emas: bilgan davlat oqilona choralar ko‘rishi shart",
+     "Yetarli: xususiy shaxslar harakati davlatga taalluqli emas",
+     "Yetarli: Tirkon faqat sud qarori bo‘lsa harakat qiladi",
+     "Yetarli emas: Tirkon serverlarni Sardoriyaga berishi shart"
+    ],
+    "e": "Due diligence davlatdan o‘z hududidan boshqa davlatga sezilarli zarar yetkazilayotganini bilgach, oqilona choralar ko‘rishni talab qiladi; bu xususiy aktorlar faoliyatiga ham taalluqli.",
+    "s": ""
+   },
+   {
+    "q": "Nisbatlash tasdiqlangach, A.S. Tirkonga nisbatan qarshi choralar ko‘rishni taklif qiladi. Hujum qurolli hujum darajasiga yetmagan bo‘lsa, qarshi choralar qanday bo‘lishi kerak?",
+    "o": [
+     "Kuch ishlatmaydigan, mutanosib, bajarishga undovchi",
+     "Harbiy, lekin faqat kiberqo‘shinlar vositasida",
+     "Jazolovchi, zarardan bir necha barobar ortiq",
+     "Tirkon fuqarolarining asosiy huquqlarini cheklovchi"
+    ],
+    "e": "Qarshi choralar huquqbuzar davlatni majburiyatini bajarishga undashga qaratiladi, zararga mutanosib bo‘ladi va kuch ishlatish taqiqiga hamda asosiy inson huquqlariga daxl qilmaydi.",
+    "s": "Davlat javobgarligi moddalari 49-m.; Davlat javobgarligi moddalari 50-m."
+   },
+   {
+    "q": "A.S. yozuvni e’lon qilgan D.M. gazetasining saytini butunlay bloklashni talab qiladi. K.H. unga qaysi qoidani eslatadi?",
+    "o": [
+     "Cheklov qonuniy, zarur va mutanosib bo‘lishi shart",
+     "Internetdagi nashrlar so‘z erkinligi bilan himoyalanmaydi",
+     "Davlat xavfsizligi masalasida cheklov mezoni yo‘q",
+     "Bloklash faqat chet el saytlariga nisbatan taqiqlangan"
+    ],
+    "e": "Inson huquqlari onlayn va oflayn bir xil amal qiladi; so‘z erkinligini cheklash qonunda belgilangan, zarur va mutanosib bo‘lishi kerak, butun nashrni bloklash bunga mos kelmasligi mumkin.",
+    "s": "Fuqarolik va siyosiy huquqlar to‘g‘risidagi pakt 19-m."
+   },
+   {
+    "q": "D.M. aniqlaydi: sizdirish Tirkon razvedkasi tomonidan parlament Zarin shartnomasini ratifikatsiya qilishi arafasida deputatlarni qo‘rqitib, ovozni o‘zgartirish uchun uyushtirilgan. Bu qanday baholanadi?",
+    "o": [
+     "Ichki ishlarga g‘ayriqonuniy aralashuv",
+     "Odatiy diplomatik ta’sir ko‘rsatish",
+     "Xalqaro jihati yo‘q milliy jinoyat",
+     "BMT Ustavi 51-moddasidagi qurolli hujum"
+    ],
+    "e": "Davlatning ichki vakolatidagi masalalar — ratifikatsiya, saylov, xavfsizlik siyosati — bo‘yicha qaroriga majburiy ta’sir qiluvchi kiberamallar aralashmaslik prinsipini buzadi.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon TIV bayonot beradi: yozuvni sun’iy intellekt soxtalashtirgan, hujumni ham avtonom AI-dastur o‘zi bajargan, demak javobgar yo‘q. K.H. qanday raddiya beradi?",
+    "o": [
+     "AI huquqiy shaxs emas; javob ishlab chiquvchi va operatorda",
+     "AI xatti-harakati uchun faqat AI o‘zi javob beradi",
+     "Avtonom tizimlar xalqaro huquqdan tashqarida turadi",
+     "AI ishlatilgan bo‘lsa, nisbatlash talab qilinmaydi"
+    ],
+    "e": "Sun’iy intellekt huquqiy shaxs emas; javobgarlik ishlab chiquvchi, operator, buyurtmachi va nazorat organlari o‘rtasida taqsimlanadi, davlat organi ishlatgan bo‘lsa — davlatga nisbatlanadi.",
+    "s": ""
+   },
+   {
+    "q": "Bir oydan so‘ng Zarin GESining SCADA tizimi buzilib, to‘g‘on darvozalari ochiladi: qishloqlar suv ostida qoladi, odamlar halok bo‘ladi. Operatsiya Tirkon harbiy bo‘linmasiga nisbatlansa, u qanday baholanishi mumkin?",
+    "o": [
+     "Qurolli hujum darajasidagi kuch ishlatish",
+     "Oddiy xizmat uzilishi",
+     "Faqat ichki ishlarga aralashuv",
+     "Xususiy shaxslarning kiberjinoyati"
+    ],
+    "e": "Kritik infratuzilmaga kiberzarar o‘lim va vayronagarchilik keltirsa, oqibati an’anaviy hujumga teng bo‘ladi: bu 2(4)-moddani buzadi va 51-modda bo‘yicha javob huquqini ochishi mumkin.",
+    "s": "BMT Ustavi 2-m. 4-b.; BMT Ustavi 51-m."
+   },
+   {
+    "q": "Sardoriya hukumati javob sifatida hujumni o‘tkazgan Tirkon harbiy kibermarkazini zararsizlantirishga qaror qiladi. O‘zini o‘zi mudofaa qilishda qaysi prinsiplarga rioya qilinishi shart?",
+    "o": [
+     "Zarurat va mutanosiblik",
+     "O‘zaro qasos va tenglik",
+     "Kollektiv jazo va oldini olish",
+     "Hududiy daxlsizlik va betaraflik"
+    ],
+    "e": "O‘zini o‘zi mudofaa hujumni qaytarish uchun zarur va unga mutanosib bo‘lishi kerak; ko‘rilgan choralar haqida Xavfsizlik Kengashiga darhol xabar beriladi.",
+    "s": "BMT Ustavi 51-m."
+   },
+   {
+    "q": "Mojaro qurolli tusga kirgach, A.S. Tirkon poytaxtining suv ta’minoti tizimini kiberoperatsiya bilan ishdan chiqarishni taklif qiladi. K.H. qaysi prinsip asosida qarshi chiqadi?",
+    "o": [
+     "Farqlash: fuqarolik obyekti nishon bo‘lmaydi",
+     "Neytralitet: uchinchi davlatlar manfaati",
+     "Suveren tenglik: davlatlar teng huquqli",
+     "Ne bis in idem: ikki marta jazo taqiqi"
+    ],
+    "e": "Qurolli mojaroda kiberoperatsiyalarga XGH to‘liq tatbiq etiladi; farqlash prinsipiga ko‘ra aholi hayoti uchun zarur suv tizimlari fuqarolik obyekti sifatida nishon bo‘lmaydi.",
+    "s": "I Qo‘shimcha protokol 48-m.; I Qo‘shimcha protokol 54-m."
+   }
+  ]
+ }
+}

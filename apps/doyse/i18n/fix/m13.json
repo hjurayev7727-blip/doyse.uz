@@ -1,0 +1,318 @@
+{
+ "mission": "m13",
+ "items": [
+  {
+   "id": "m13a_1",
+   "verdict": "ok",
+   "basis": "JK 64-m. 1-q. «b»: «унча оғир бўлмаган жиноят … — тўрт йил»; «в»: «оғир жиноят … — саккиз йил»; 15-m. 4-q.; 243-m.: «беш йилдан ўн йилгача озодликдан маҳрум қилиш»",
+   "why": "Kalit [[o‘n yil]] (c=3) to‘g‘ri: og‘ir jinoyat uchun muddat 8 yil. To‘rt yil (uncha og‘ir bo‘lmagan) to‘g‘ri; 243-m. sanksiyasi 5–10 yil — og‘ir. Amaldagi matndagi 2/4/8/14 raqamlari savoldagi bilan mos."
+  },
+  {
+   "id": "m13a_2",
+   "verdict": "ok",
+   "basis": "JK 64-m. 1-q. «a»: «ижтимоий хавфи катта бўлмаган жиноят … — икки йил»; 3-q. (to‘xtatish faqat yashirinishda); 228-m. 1-q. sanksiyasida ozodlikdan mahrum qilish yo‘q",
+   "why": "228-m. 1-q. — jarima/majburiy jamoat ishlari/AT (3 yilgacha) — ijtimoiy xavfi katta bo‘lmagan (15-m. 2-q.); 15.04.2017 + 2 yil = 15.04.2019. «Ozod qilinadi» — imperativ, iz to‘g‘ri."
+  },
+  {
+   "id": "m13a_6",
+   "verdict": "ok",
+   "basis": "JK 77-m. 4-q.: «Судланганлик муддатининг ўтиб кетганлиги ёки судланганликнинг олиб ташланиши муносабати билан унинг барча ҳуқуқий оқибатлари бекор бўлади»; 66¹-m. 2-q.",
+   "why": "77-m. 4-q. aynan tugallangan sudlanganlikning barcha oqibatlari bekor bo‘lishi haqida — havola to‘g‘ri. 78-m. «d» esa tugallanish sanasini belgilaydi (m13c_5); ikkalasi bir-birini to‘ldiradi, ziddiyat yo‘q."
+  },
+  {
+   "id": "m13b_0",
+   "verdict": "ok",
+   "basis": "JK 64-m. 1-q. «a» (ikki yil); 3-q.; 5-q.: «ижтимоий хавфи катта бўлмаган ёки унча оғир бўлмаган жиноят … ўн йил … ўтган бўлса, шахс жавобгарликка тортилиши мумкин эмас»",
+   "why": "Kalit [0] to‘g‘ri. 5-q. dagi o‘n yil amaldagi matnga mos (katta xavfli bo‘lmagan/uncha og‘ir — 10 yil, og‘ir/o‘ta og‘ir — 25 yil). Iz dagi «muddat to‘xtatilgan holatlar uchun mutlaq chegara» — doktrinal izoh, qonun matnida bunday cheklov yozilmagan, lekin savol javobiga ta’sir qilmaydi."
+  },
+  {
+   "id": "m13b_4",
+   "verdict": "ok",
+   "basis": "JK 67-m. 3-q.: muddatlar «суд томонидан тиббий йўсиндаги мажбурлов чораси қўлланилган кундан бошлаб» hisoblanadi; 64-m. 1-q. «g»: «ўта оғир жиноят … — ўн тўрт йил»; 169-m. 4-q.: 8–15 yil",
+   "why": "169-m. 4-q. (8–15 yil) — o‘ta og‘ir; 01.10.2026 + 14 = 01.10.2040. [3] dagi 25 yil — 64-m. 5-q. mutlaq chegarasi (og‘ir/o‘ta og‘ir uchun 25 yil), distraktor sifatida to‘g‘ri tuzilgan."
+  },
+  {
+   "id": "m13b_6",
+   "verdict": "fixed",
+   "basis": "JK 64-m. 1-q. «a», 2-q.; 107-m. sanksiyasi: jarima, majburiy jamoat ishlari yoki ikki yilgacha axloq tuzatish ishlari (ozodlikdan mahrum qilish yo‘q)",
+   "why": "[3] variant buzilgan edi («muddat 107-m. uncha og‘ir deb to‘rt yil») — faqat so‘z tartibi tuzatildi, distraktor ma’nosi (107-m. ni xato ravishda uncha og‘ir deb, muddatni to‘rt yil deb olish) saqlandi; ru/en allaqachon shu ma’noda. Kalit c=3 va qolgan maydonlar JK ga mos (03.02.2026 + 2 yil = 03.02.2028 < 15.02.2028).",
+   "uz": {
+    "o": [
+     "ozod qilinmaydi: muddat hukm chiqarilgan kun bilan tugaydi",
+     "ozod qilinmaydi: 2018 yilgi sudlanganlik muddatni uzadi",
+     "ozod qilinmaydi: 107-m. uncha og‘ir, muddat to‘rt yil",
+     "ozod qilinadi: muddat 03.02.2028 da, kuchga kirishdan oldin o‘tgan"
+    ]
+   },
+   "ru": {
+    "o": [
+     "не освобождается: срок заканчивается в день вынесения приговора",
+     "не освобождается: судимость 2018 года прерывает срок",
+     "не освобождается: ст. 107 — менее тяжкое, срок четыре года",
+     "освобождается: срок истёк 03.02.2028, до вступления в силу"
+    ]
+   },
+   "en": {
+    "o": [
+     "not released: the period ends on the day the judgment is delivered",
+     "not released: the 2018 criminal record interrupts the period",
+     "not released: Art. 107 is less grave, so the period is four years",
+     "released: the period expired on 03.02.2028, before entry into force"
+    ]
+   }
+  },
+  {
+   "id": "m13c_1",
+   "verdict": "ok",
+   "basis": "JK 169-m. 3-q.: «беш йилдан саккиз йилгача озодликдан маҳрум қилиш»; 15-m. 4-q.; 64-m. 1-q. «v»: «оғир жиноят … — саккиз йил»",
+   "why": "Javob 8 to‘g‘ri; toifa sanksiya bo‘yicha belgilanadi, suiqasd bosqichi toifani o‘zgartirmaydi."
+  },
+  {
+   "id": "m13c_3",
+   "verdict": "ok",
+   "basis": "JK 64-m. 4-q.: og‘ir/o‘ta og‘ir jinoyat sodir etgan shaxs muddat o‘tmasdan qasddan yangi jinoyat sodir etsa, «муддатнинг ўтиши узилади … янги жиноят содир этилган кундан бошлаб ҳисобланади»; 1-q. «v» — 8 yil",
+   "why": "01.06.2030 + 8 = 2038; 5-q. dagi 25 yillik mutlaq chegara (2051) bunga to‘sqinlik qilmaydi."
+  },
+  {
+   "id": "m13c_5",
+   "verdict": "fixed",
+   "basis": "JK 78-m. «d»: «беш йилдан кўп бўлмаган муддатга озодликдан маҳрум қилиш жазоси ўталганидан кейин — тўрт йил ўтгач»; 66¹-m. 2-q.",
+   "why": "169-m. 2-q. bo‘yicha 3 yil, 10.06.2020 da shartli ozod — 4 yildan so‘ng 10.06.2024 da tugallangan: 78-m. «d» to‘g‘ri banddir (en da «(e)» — beshinchi band, izchil). 77-m. 4-q. bilan ziddiyat yo‘q: biri sanani, ikkinchisi oqibatni belgilaydi. | Manba qarori: Qavs ichidagi izoh («sudlanganlik tugallangan») javobga ishora — olib tashlandi",
+   "uz": {
+    "t": "Qaysi dalil J.E. ning oldingi sudlanganligi 66¹-m. 2-q. dagi to‘siqni yaratmasligini isbotlaydi?"
+   },
+   "ru": {
+    "t": "Какая улика доказывает, что прежняя судимость J.E. не создаёт препятствия по ст. 66¹ ч. 2?"
+   },
+   "en": {
+    "t": "Which piece of evidence proves that J.E.'s previous criminal record does not create the bar under Art. 66¹(2)?"
+   }
+  },
+  {
+   "id": "m13z_0",
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim).",
+   "uz": {
+    "iz": "Uch shart bajarilgan (JK 66¹-m. 1-q., 2026-yil tahriri), lekin ozod qilish — sud ixtiyori («mumkin»). 2-q. faqat og‘ir/o‘ta og‘ir jinoyat uchun tugallanmagan sudlanganlikni to‘siq qiladi; J.E. niki 10.06.2024 da tugallangan (JK 66¹-m. 2-q., 77-m. 4-q.). Qolaversa, 169-m. 2-q. (3–5 yil) uncha og‘ir jinoyat — 66¹-m. 2-q. to‘sig‘i umuman taalluqli emas (JK 15-m. 3-q.)."
+   },
+   "ru": {
+    "iz": "Три условия выполнены (ст. 66¹ ч. 1 УК в ред. 2026 г.), но освобождение — на усмотрение суда («может»). Ч. 2 делает препятствием только непогашенную судимость за тяжкое/особо тяжкое преступление; у J.E. она погашена 10.06.2024 (ст. 66¹ ч. 2, ст. 77 ч. 4 УК). Кроме того, ст. 169 ч. 2 (3–5 лет) — менее тяжкое преступление, и препятствие ст. 66¹ ч. 2 здесь вообще неприменимо (ст. 15 ч. 3 УК)."
+   },
+   "en": {
+    "iz": "The three conditions are met (CC Art. 66¹(1), 2026 version), but release is at the court's discretion (\"may\"). Part 2 makes only an unexpunged record for a grave/especially grave crime a bar; J.E.'s was expunged on 10.06.2024 (CC Art. 66¹(2), Art. 77(4)). Moreover, Art. 169(2) (3–5 years) is a less grave crime, so the bar of Art. 66¹(2) does not apply at all (CC Art. 15(3))."
+   }
+  },
+  {
+   "id": "m13z_1",
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim).",
+   "uz": {
+    "iz": "JK 64-m. 1-q. «a»; 67-m. 3-q. va 64-m. 1-q. «g»; 66¹-m. 2-q. D.R. — 278¹-m. ro‘yxatda yo‘q; 169-m. dan ro‘yxatda faqat 1-q. bor (JK 66¹-m. 1-q., 2026-yil tahriri)."
+   },
+   "ru": {
+    "iz": "Ст. 64 ч. 1 п. «а» УК; ст. 67 ч. 3 и ст. 64 ч. 1 п. «г»; ст. 66¹ ч. 2. D.R. — ст. 278¹ нет в перечне; из ст. 169 в перечне только ч. 1 (ст. 66¹ ч. 1 УК в ред. 2026 г.)."
+   },
+   "en": {
+    "iz": "CC Art. 64(1)(a); Art. 67(3) and Art. 64(1)(d); Art. 66¹(2). D.R.: Art. 278¹ is not on the list; of Art. 169 only part 1 is on the list (CC Art. 66¹(1), 2026 version)."
+   }
+  },
+  {
+   "id": "m13z_2",
+   "verdict": "ok",
+   "basis": "JK 64-m. 4-q.; 1-q. «v» — 8 yil",
+   "why": "169-m. 3-q. (5–8 yil) — og‘ir; 10.03.2029 da qasddan yangi jinoyat — muddat uziladi: 10.03.2029 + 8 = 2037."
+  },
+  {
+   "id": "m13a_7",
+   "verdict": "ok",
+   "basis": "JK 64-m. 3-q. («муддатнинг ўтиши тўхтатилади»), 4-q. («узилади»)",
+   "why": "Kalit [[uziladi]] to‘g‘ri — yashirinishda muddat to‘xtatiladi, uzilmaydi."
+  },
+  {
+   "id": "m13b_2",
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim).",
+   "uz": {
+    "iz": "D.R.: qilmish ijtimoiy xavfi katta bo‘lmagan, birinchi marta, arz, faol yordam, zarar bartaraf — JK 66-m. 1-q. («mumkin»). 278¹-m. 66¹-m. 1-q. (2026-yil tahriri) ro‘yxatida yo‘q; 2026 yilda ikki yil o‘tmagan (JK 64-m. 1-q. «a»)."
+   },
+   "ru": {
+    "iz": "D.R.: деяние не представляет большой общественной опасности, впервые, явка с повинной, активное способствование, ущерб возмещён — ст. 66 ч. 1 УК («может»). Ст. 278¹ нет в перечне ст. 66¹ ч. 1 (ред. 2026 г.); в 2026 году два года не истекли (ст. 64 ч. 1 п. «а» УК)."
+   },
+   "en": {
+    "iz": "D.R.: the act does not pose a great public danger, first time, confession, active assistance, damage made good — CC Art. 66(1) (\"may\"). Art. 278¹ is not on the Art. 66¹(1) list (2026 version); in 2026 two years have not yet passed (CC Art. 64(1)(a))."
+   }
+  },
+  {
+   "id": "m13b_7",
+   "verdict": "ok",
+   "basis": "JK 64-m. 4-q.: «Қолган ҳолларда … бу муддатлар ҳар бир жиноят учун алоҳида ҳисобланади»; 5-q.",
+   "why": "Kalit [1] to‘g‘ri: uzilish faqat og‘ir/o‘ta og‘ir jinoyatga taalluqli."
+  },
+  {
+   "id": "m13c_7",
+   "verdict": "ok",
+   "basis": "JK 15-m. 2-q.; 64-m. 1-q. «a»; 107-m., 278⁴-m. 1-q. (2 yilgacha), 278¹-m. 2-q., 169-m. 3-q. (5–8), 243-m. (5–10)",
+   "why": "Sanksiyalar amaldagi matnga mos; kalit [1,3,4] to‘g‘ri."
+  },
+  {
+   "id": "m13d_7",
+   "verdict": "ok",
+   "basis": "JK 64-m. 1-q. «a», 2-q.",
+   "why": "107-m. — ikki yil, hukm kuchga kirgunga qadar hisoblanadi; to‘g‘ri."
+  },
+  {
+   "id": "m13z_3",
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim).",
+   "uz": {
+    "c": 1,
+    "iz": "111-m. 66¹-m. 1-q. (2026-yil tahriri) ro‘yxatida; 169-m. 2-q. (3–5 yil) uncha og‘ir — 2-q. to‘sig‘i yo‘q (JK 66¹-m. 1–2-q., 15-m. 3-q.). 169-m. 3-q. ro‘yxatda yo‘q. 66-m. 1-q. «birinchi marta»ni talab qiladi — R.X. ga mos emas."
+   },
+   "ru": {
+    "iz": "Ст. 111 в перечне ст. 66¹ ч. 1 (ред. 2026 г.); ст. 169 ч. 2 (3–5 лет) — менее тяжкое, препятствия ч. 2 нет (ст. 66¹ ч. 1–2, ст. 15 ч. 3 УК). Ст. 169 ч. 3 в перечне нет. Ст. 66 ч. 1 требует «впервые» — к R.X. не подходит."
+   },
+   "en": {
+    "iz": "Art. 111 is on the Art. 66¹(1) list (2026 version); Art. 169(2) (3–5 years) is less grave — no bar under part 2 (CC Art. 66¹(1–2), Art. 15(3)). Art. 169(3) is not on the list. Art. 66(1) requires \"first time\" — this does not fit R.X."
+   }
+  },
+  {
+   "id": "m13a_0",
+   "uz": {
+    "iz": "Noto‘g‘ri. 66¹-m. faqat unda sanab o‘tilgan moddalarga qo‘llanadi; 278¹-m. bu ro‘yxatda yo‘q. D.R. uchun to‘g‘ri yo‘l — amalda pushaymonlik (JK 66-m. 1-q.), yarashuv emas (JK 66¹-m. 1-q., 2026-yil tahriri)."
+   },
+   "ru": {
+    "iz": "Неверно. Ст. 66¹ применяется только к перечисленным в ней статьям; ст. 278¹ в этом перечне нет. Правильный путь для D.R. — деятельное раскаяние (ст. 66 ч. 1 УК), а не примирение (ст. 66¹ ч. 1 УК в ред. 2026 г.)."
+   },
+   "en": {
+    "iz": "False. Art. 66¹ applies only to the articles listed in it; Art. 278¹ is not on that list. The correct route for D.R. is active repentance (CC Art. 66(1)), not reconciliation (CC Art. 66¹(1), 2026 version)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13a_8",
+   "uz": {
+    "iz": "Noto‘g‘ri. 169-m. 2-q. sanksiyasi 3–5 yil — uncha og‘ir bo‘lmagan jinoyat (JK 15-m. 3-q.). 66¹-m. 2-q. faqat og‘ir yoki o‘ta og‘ir jinoyat uchun sudlanganlikni to‘siq qiladi; 111-m. esa 66¹-m. 1-q. (2026-yil tahriri) ro‘yxatida bor."
+   },
+   "ru": {
+    "iz": "Неверно. Санкция ст. 169 ч. 2 — 3–5 лет, менее тяжкое преступление (ст. 15 ч. 3 УК). Ст. 66¹ ч. 2 делает препятствием только судимость за тяжкое или особо тяжкое преступление; ст. 111 же есть в перечне ст. 66¹ ч. 1 (ред. 2026 г.)."
+   },
+   "en": {
+    "iz": "False. The sanction of Art. 169(2) is 3–5 years — a less grave crime (CC Art. 15(3)). Art. 66¹(2) makes only a record for a grave or especially grave crime a bar; Art. 111, moreover, is on the list in Art. 66¹(1) (2026 version)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13a_9",
+   "uz": {
+    "iz": "66¹-m. 1-q. «birinchi marta» shartini qo‘ymaydi — bu 66-m. 1-q. shartidir. Yarashuvda: iqror, yarashish, zararni bartaraf etish (JK 66¹-m. 1-q., 2026-yil tahriri); to‘siq faqat 2-q. dagi sudlanganlik."
+   },
+   "ru": {
+    "iz": "Ст. 66¹ ч. 1 не ставит условия «впервые» — это условие ст. 66 ч. 1. При примирении: признание вины, примирение, заглаживание вреда (ст. 66¹ ч. 1 УК в ред. 2026 г.); препятствие — только судимость, указанная в ч. 2."
+   },
+   "en": {
+    "iz": "Art. 66¹(1) does not set the \"first time\" condition — that is a condition of Art. 66(1). For reconciliation: admission of guilt, reconciliation, making good the damage (CC Art. 66¹(1), 2026 version); the only bar is the criminal record under part 2."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13b_1",
+   "uz": {
+    "iz": "66¹-m. 1-q. uch shart: aybiga iqror, yarashish, zararni bartaraf etish. Arizada yarashuv va xarajat to‘lovi bor, iqror yo‘q. «Birinchi marta» — 66¹-m. sharti emas (JK 66¹-m. 1-q., 2026-yil tahriri)."
+   },
+   "ru": {
+    "iz": "Ст. 66¹ ч. 1 — три условия: признание вины, примирение, заглаживание вреда. В заявлении есть примирение и оплата расходов, признания нет. «Впервые» — не условие ст. 66¹ (ст. 66¹ ч. 1 УК в ред. 2026 г.)."
+   },
+   "en": {
+    "iz": "Art. 66¹(1) sets three conditions: admission of guilt, reconciliation, making good the damage. The application shows reconciliation and payment of costs, but no admission. \"First time\" is not a condition of Art. 66¹ (CC Art. 66¹(1), 2026 version)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13c_0",
+   "uz": {
+    "iz": "66¹-m. 1-q. ro‘yxatida 107-m. va 111-m. bor; 169-m. dan faqat 1-q. kiradi; 278¹ va 278⁴-m. ro‘yxatda yo‘q (JK 66¹-m. 1-q., 2026-yil tahriri). R.X. ning 2022 yilgi sudlanganligi uncha og‘ir jinoyat uchun — 2-q. to‘sig‘i yo‘q."
+   },
+   "ru": {
+    "iz": "В перечне ст. 66¹ ч. 1 есть ст. 107 и ст. 111; из ст. 169 входит только ч. 1; ст. 278¹ и 278⁴ в перечне нет (ст. 66¹ ч. 1 УК в ред. 2026 г.). Судимость R.X. 2022 года — за менее тяжкое преступление, препятствия ч. 2 нет."
+   },
+   "en": {
+    "iz": "The Art. 66¹(1) list includes Art. 107 and Art. 111; of Art. 169 only part 1 is included; Art. 278¹ and 278⁴ are not on the list (CC Art. 66¹(1), 2026 version). R.X.'s 2022 record is for a less grave crime — the bar of part 2 does not apply."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13d_1",
+   "uz": {
+    "iz": "Ijtimoiy xavfi katta bo‘lmagan jinoyat, barcha shartlar bor; 278¹-m. 66¹-m. 1-q. ning 2026-yil tahriridagi ro‘yxatida yo‘q (JK 66-m. 1-q.)."
+   },
+   "ru": {
+    "iz": "Преступление, не представляющее большой общественной опасности, все условия выполнены; ст. 278¹ нет в перечне ст. 66¹ ч. 1 в ред. 2026 г. (ст. 66 ч. 1 УК)."
+   },
+   "en": {
+    "iz": "A crime not posing a great public danger, all conditions met; Art. 278¹ is not on the 2026 version of the Art. 66¹(1) list (CC Art. 66(1))."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13d_2",
+   "uz": {
+    "iz": "107-m. 66¹-m. ro‘yxatida; iqror, yarashuv, zarar bartaraf — to‘liq (JK 66¹-m. 1-q., 2026-yil tahriri)."
+   },
+   "ru": {
+    "iz": "Ст. 107 в перечне ст. 66¹; признание, примирение, заглаживание вреда — в полном объёме (ст. 66¹ ч. 1 УК в ред. 2026 г.)."
+   },
+   "en": {
+    "iz": "Art. 107 is on the Art. 66¹ list; admission, reconciliation, damage made good — all present (CC Art. 66¹(1), 2026 version)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13d_4",
+   "uz": {
+    "iz": "111-m. 66¹-m. 1-q. (2026-yil tahriri) ro‘yxatida; R.X. ning 2022 yilgi sudlanganligi uncha og‘ir jinoyat uchun — to‘siq emas (JK 66¹-m. 2-q.)."
+   },
+   "ru": {
+    "iz": "Ст. 111 в перечне ст. 66¹ ч. 1 (ред. 2026 г.); судимость R.X. 2022 года — за менее тяжкое преступление, это не препятствие (ст. 66¹ ч. 2 УК)."
+   },
+   "en": {
+    "iz": "Art. 111 is on the Art. 66¹(1) list (2026 version); R.X.'s 2022 record is for a less grave crime — not a bar (CC Art. 66¹(2))."
+   },
+   "verdict": "fixed",
+   "basis": "JK 66¹-m. 1-q. (2026-yil 11-iyundagi O‘RQ-1151 tahriri) — yarashuv qo‘llanadigan moddalar ro‘yxati",
+   "why": "Kalit va matn to‘g‘ri; javob 66¹-m. 1-q. ro‘yxatiga tayanadi, u 2026 yilda yangi tahrirda — iz ga tahrir belgisi qo‘shildi (QOIDALAR 1-bo‘lim)."
+  },
+  {
+   "id": "m13c_4",
+   "uz": {
+    "t": "Qaysi dalil D.R. 66-m. 1-q. shartlarini bajarganini tasdiqlaydi?"
+   },
+   "ru": {
+    "t": "Какая улика подтверждает выполнение D.R. условий ст. 66 ч. 1?"
+   },
+   "en": {
+    "t": "Which piece of evidence confirms that D.R. met the conditions of Art. 66(1)?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: Savolda 66-m. 1-q. shartlari sanab berilgan — olib tashlandi"
+  }
+ ],
+ "ev": []
+}

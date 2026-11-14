@@ -1,0 +1,805 @@
+[
+ {
+  "idx": 44,
+  "kind": "card",
+  "t": "d05",
+  "problem": [
+   "fakt"
+  ],
+  "severity": "uslub",
+  "why": "Germaniyada prezidentni parlament emas, Federal majlis (maxsus kengash) saylaydi; darslik «parlament yoki maxsus kengash» deydi, kartochka buni soddalashtirib noto‘g‘ri bergan.",
+  "fix": {
+   "t": "d05",
+   "f": "Respublika turlari",
+   "b": "Prezidentlik — hukumat prezident oldida javobgar (AQSh); parlamentar — hukumat parlament oldida javobgar, prezidentni parlament yoki maxsus kengash saylaydi (Germaniya, Italiya); aralash — hukumat prezident va parlament oldida mas’ul (Fransiya).",
+   "s": "Darslik, 5-bob, 5.3"
+  }
+ },
+ {
+  "idx": 109,
+  "kind": "card",
+  "t": "d11",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "Darslikda shaxs, guruh, jamiyat — subyektlar bo‘yicha turlari; darajalar (saviya) esa odatdagi, kasbiy va nazariy. Kartada ular aralashtirilgan.",
+  "fix": {
+   "t": "d11",
+   "f": "Huquqiy madaniyat",
+   "b": "Jamiyatda erishilgan huquqiy taraqqiyot darajasi: huquqiy ong sifati, huquqqa muvofiq xulqning keng tarqalganligi, qonunchilik va institutlarning mukammalligi birligi. Subyektlari: shaxs, guruh, jamiyat; saviyasi: odatdagi, kasbiy, nazariy.",
+   "s": "Darslik, 11-bob, 11.6"
+  }
+ },
+ {
+  "idx": 149,
+  "kind": "card",
+  "t": "d15",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Fiksiyaga misol sifatida bahsli holat (bedarak yo‘qolganni vafot etgan deb e’lon qilish — ko‘p manbalarda prezumpsiya) keltirilgan; misol olib tashlandi.",
+  "fix": {
+   "t": "d15",
+   "f": "Yuridik tarkib, prezumpsiya va fiksiya",
+   "b": "Yuridik tarkib — munosabatni vujudga keltiruvchi faktlar majmui. Prezumpsiya — aksi isbotlanmaguncha to‘g‘ri deb hisoblanadigan taxmin (masalan, aybsizlik). Fiksiya — amalda mavjud bo‘lmagan, lekin qonun mavjud deb tan olgan holat.",
+   "s": "Darslik, 15-bob, 15.6"
+  }
+ },
+ {
+  "idx": 4,
+  "kind": "q",
+  "t": "d01",
+  "problem": [
+   "bahsli",
+   "uzunlik"
+  ],
+  "severity": "muhokamali",
+  "why": "Savol fan tabiatiga oid tavsifni aynan qaysi muallif qo‘shganini so‘raydi — boshqa darsliklarda bunday taqsimot yo‘q; to‘g‘ri variant (29) eng uzun.",
+  "fix": {
+   "t": "d01",
+   "k": "mc",
+   "q": "Davlat va huquq nazariyasi nima sababdan siyosiy fan sifatida ham tavsiflanadi?",
+   "o": [
+    "Siyosatni davlat yaratadi va u huquq yordamida amalga oshadi",
+    "Fan siyosiy partiyalarning ichki nizomlarini tasdiqlaydi",
+    "Fan faqat saylov kampaniyalari texnologiyasini o‘rganadi",
+    "Fan davlat xizmatchilarining kasbiy etikasini belgilaydi"
+   ],
+   "c": 0,
+   "e": "Fan siyosiy fan hamdir, chunki siyosatni davlat yaratadi va u huquq yordamida amalga oshiriladi.",
+   "s": "Darslik, 1-bob, 1.1",
+   "l": 2,
+   "id": "hh2nmtu"
+  }
+ },
+ {
+  "idx": 10,
+  "kind": "q",
+  "t": "d01",
+  "problem": [
+   "uzunlik"
+  ],
+  "severity": "uslub",
+  "why": "Variantlar bir xil shaklda emas: ikkitasida «guruhi» so‘zi bor, ikkitasida yo‘q.",
+  "fix": {
+   "t": "d01",
+   "k": "mc",
+   "q": "Sh.A. Saydullayevning to‘rt guruhli tasnifida formal-yuridik usul qaysi guruhga joylashtirilgan?",
+   "o": [
+    "Xususiy-huquqiy metodlar",
+    "Umumilmiy metodlar",
+    "Xususiy metodlar",
+    "Eng umumiy metodlar"
+   ],
+   "c": 0,
+   "e": "Saydullayev formal-yuridik, qiyosiy-huquqiy va huquqiy modellashtirishni alohida xususiy-huquqiy guruhga ajratadi.",
+   "s": "Darslik, 1-bob, 1.3",
+   "l": 2,
+   "id": "hoh7yta"
+  }
+ },
+ {
+  "idx": 14,
+  "kind": "q",
+  "t": "d01",
+  "problem": [
+   "imlo"
+  ],
+  "severity": "uslub",
+  "why": "«Qoraqalpog‘iston va Xorazm viloyatida» — Qoraqalpog‘iston viloyat emas, respublika; distraktor noto‘g‘ri tuzilgan.",
+  "fix": {
+   "t": "d01",
+   "k": "mc",
+   "q": "2013-yilda davlat organlari faoliyatining ochiqligi to‘g‘risidagi qonun loyihasi qabul qilinishidan avval qaysi hududlarda sinovdan o‘tkazilgan?",
+   "o": [
+    "Samarqand va Buxoro viloyatlarida",
+    "Toshkent shahri va Toshkent viloyatida",
+    "Farg‘ona va Andijon viloyatlarida",
+    "Xorazm va Navoiy viloyatlarida"
+   ],
+   "c": 0,
+   "e": "Bu huquqiy eksperiment metodining O‘zbekistondagi misoli: loyiha Samarqand va Buxoro viloyatlarida sinab ko‘rilgan.",
+   "s": "Darslik, 1-bob, 1.3",
+   "l": 3,
+   "id": "h1t3g75n"
+  }
+ },
+ {
+  "idx": 21,
+  "kind": "q",
+  "t": "d01",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "«Muallif N ta funksiyani ajratadi» turidagi savol: funksiyalar soni darsliklarda turlicha beriladi; savol tushunchaga qaratilishi kerak.",
+  "fix": {
+   "t": "d01",
+   "k": "tn",
+   "q": "Davlat va huquq istiqbolini ilmiy bashorat qilish fanning prognozlash funksiyasi hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Prognozlash funksiyasi davlat va huquq rivoji istiqbolini ilmiy bashorat qilish, masalan, qonunlar oqibatlarini oldindan baholashdir.",
+   "s": "Darslik, 1-bob, 1.5",
+   "l": 1,
+   "id": "h180jevg"
+  }
+ },
+ {
+  "idx": 41,
+  "kind": "q",
+  "t": "d02",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "Izohda «ma’ruzada to‘rtinchi bosqich» deyilgan, darslikda bunday ma’lumot yo‘q; izoh darslik matniga moslanishi kerak.",
+  "fix": {
+   "t": "d02",
+   "k": "mc",
+   "q": "Uchta yirik ijtimoiy mehnat taqsimoti qatoriga qaysi biri KIRMAYDI?",
+   "o": [
+    "Boshqaruv apparatining shakllanishi",
+    "Chorvachilikning ajralib chiqishi",
+    "Hunarmandchilikning ajralib chiqishi",
+    "Savdogarlar qatlamining paydo bo‘lishi"
+   ],
+   "c": 0,
+   "e": "Uchta yirik taqsimot: chorvachilik, hunarmandchilik va savdogarlar qatlamining ajralib chiqishi; maxsus boshqaruv apparati esa davlat bilan birga shakllangan.",
+   "s": "Darslik, 2-bob, 2.4",
+   "l": 2,
+   "id": "h1pwc6ay"
+  }
+ },
+ {
+  "idx": 72,
+  "kind": "q",
+  "t": "d03",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Savol bitta muallifning (Z.M. Islomov) shaxsiy ro‘yxatini so‘raydi — boshqa darsliklarda belgilar boshqacha sanaladi; tushunchaga qaratilgan savol kerak.",
+  "fix": {
+   "t": "d03",
+   "k": "mc",
+   "q": "Davlatni jamiyat siyosiy tizimining boshqa tashkilotlaridan ajratib turuvchi asosiy belgi qaysi?",
+   "o": [
+    "Suveren ommaviy hokimiyatga ega bo‘lish",
+    "O‘z nizomi va ramzlariga ega bo‘lish",
+    "A’zolik badallarini muntazam yig‘ish",
+    "Saylovlarda o‘z nomzodini ko‘rsatish"
+   ],
+   "c": 0,
+   "e": "Suveren ommaviy hokimiyat faqat davlatga xos; nizom, ramz, badal va nomzod ko‘rsatish partiya va jamoat birlashmalarida ham bor.",
+   "s": "Darslik, 3-bob, 3.3",
+   "l": 2,
+   "id": "h9bns4z"
+  }
+ },
+ {
+  "idx": 87,
+  "kind": "q",
+  "t": "d03",
+  "problem": [
+   "ochiq_javob"
+  ],
+  "severity": "uslub",
+  "why": "Faqat to‘g‘ri variant «Davlat emas» bilan boshlanadi, qolgan uchtasi «Davlat:» — javob shakldan topiladi.",
+  "fix": {
+   "t": "d03",
+   "k": "kz",
+   "q": "Bir guruh xalqaro suvlardagi sun’iy platformada «respublika» e’lon qilib, konstitutsiya, bayroq va madhiya qabul qildi, onlayn «fuqarolik» sotmoqda. Doimiy aholi yo‘q, hech bir davlat uni tan olmagan. Nazariy baho qanday?",
+   "o": [
+    "Davlat emas: doimiy aholi va samarali hokimiyat yo‘q",
+    "Davlat: konstitutsiya va ramzlar yetarli asos bo‘ladi",
+    "Davlat emas: hududi juda kichik bo‘lgani sababli",
+    "Davlat: onlayn fuqarolik doimiy aholi o‘rnini bosadi"
+   ],
+   "c": 0,
+   "e": "Ramzlar belgi emas, atribut; doimiy aholi, suveren hudud va samarali ommaviy hokimiyat yo‘q, onlayn «fuqarolik» barqaror huquqiy aloqa emas.",
+   "s": "Darslik, 3-bob, 3.3",
+   "l": 2,
+   "id": "h3sqfjz"
+  }
+ },
+ {
+  "idx": 88,
+  "kind": "q",
+  "t": "d03",
+  "problem": [
+   "format"
+  ],
+  "severity": "uslub",
+  "why": "Manba «Ma’ruza M03» — sxema talab qilgan «Darslik, N-bob, N.M» shaklida emas; mazmun 3.3 ga tayanadi.",
+  "fix": {
+   "t": "d03",
+   "k": "kz",
+   "q": "N tumanidagi bozorda tadbirkorlar tuzgan «tartib guruhi» shubhali shaxslarni ushlab, buyumlarini tekshirmoqda va rastalardan «tartib uchun» oylik yig‘im undirmoqda. Guruh davlatning qaysi belgilariga tajovuz qilmoqda?",
+   "o": [
+    "Majburlov va majburiy to‘lov monopoliyasi",
+    "Hududiy oliylik va fuqarolik instituti",
+    "Davlat ramzlari va davlat tili maqomi",
+    "Tashqi suverenitet va diplomatik maqom"
+   ],
+   "c": 0,
+   "e": "Ushlash va tintuv faqat vakolatli organlar ishi, majburiy to‘lovni faqat davlat qonun asosida joriy etadi; guruh harakati huquqbuzarlikdir.",
+   "s": "Darslik, 3-bob, 3.3",
+   "l": 3,
+   "id": "h2lfwmc"
+  }
+ },
+ {
+  "idx": 139,
+  "kind": "q",
+  "t": "d05",
+  "problem": [
+   "bahsli",
+   "kop_javob"
+  ],
+  "severity": "muhokamali",
+  "why": "YeI maqomi munozarali: Odilqoriyev uni konfederatsiya deydi, darslik sui generis deb biladi; «Klassik konfederatsiya» varianti ham himoya qilinishi mumkin. Savol muallif bahsidan YeIni konfederatsiyadan farqlovchi faktik belgilarga ko‘chirildi.",
+  "fix": {
+   "t": "d05",
+   "k": "mc",
+   "q": "Darslikka ko‘ra Yevropa Ittifoqini klassik konfederatsiyadan qaysi belgilar farqlaydi?",
+   "o": [
+    "Yagona valyuta, bevosita amal qiluvchi normalar va umumiy sud",
+    "A’zolarning erkin chiqish huquqi va shartnomaviy asos",
+    "Yagona armiya, yagona soliq tizimi va yagona hudud",
+    "Umumiy organlarning ramziyligi va qarorlarni qo‘llamaslik huquqi"
+   ],
+   "c": 0,
+   "e": "YeI yagona valyuta, to‘g‘ridan to‘g‘ri amal qiluvchi normalar va umumiy sudga ega; shu bois darslik uni sui generis integratsion birlashma deb biladi.",
+   "s": "Darslik, 5-bob, 5.4",
+   "l": 3,
+   "id": "hqjcxbk"
+  }
+ },
+ {
+  "idx": 145,
+  "kind": "q",
+  "t": "d05",
+  "problem": [
+   "konst",
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "106-modda «surunkasiga ikki muddatdan ortiq Prezident bo‘lishi mumkin emas» deydi, izohdagi «saylanishi mumkin emas» normani aniq aks ettirmaydi.",
+  "fix": {
+   "t": "d05",
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti necha yil muddatga saylanadi?",
+   "o": [
+    "Yetti yil",
+    "Besh yil",
+    "To‘rt yil",
+    "Olti yil"
+   ],
+   "c": 0,
+   "e": "Prezident yetti yil muddatga saylanadi; bir shaxs surunkasiga ikki muddatdan ortiq Prezident bo‘lishi mumkin emas (106-modda).",
+   "s": "Darslik, 5-bob, 5.6",
+   "l": 1,
+   "id": "h1h3fapx"
+  }
+ },
+ {
+  "idx": 146,
+  "kind": "q",
+  "t": "d05",
+  "problem": [
+   "konst",
+   "kop_javob"
+  ],
+  "severity": "muhokamali",
+  "why": "118-moddaga ko‘ra uch marta rad etilganda Prezident Bosh vazirni tayinlaydi VA Qonunchilik palatasini tarqatib yuborishga haqli; «Qonunchilik palatasi tarqatib yuboriladi» varianti qisman to‘g‘ri deb himoya qilinishi mumkin, izohda ham tarqatish huquqi tushib qolgan.",
+  "fix": {
+   "t": "d05",
+   "k": "mc",
+   "q": "2023-yilgi Konstitutsiyaga ko‘ra Bosh vazir nomzodi Qonunchilik palatasi tomonidan uch marta rad etilsa, nima bo‘ladi?",
+   "o": [
+    "Prezident Bosh vazirni tayinlaydi",
+    "Senat nomzodni yakuniy tasdiqlaydi",
+    "Masala referendumga qo‘yiladi",
+    "Konstitutsiyaviy sud nomzodni tasdiqlaydi"
+   ],
+   "c": 0,
+   "e": "118-moddaga ko‘ra nomzod uch marta rad etilsa, Prezident Bosh vazirni tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli.",
+   "s": "Konstitutsiya, 118-modda",
+   "l": 3,
+   "id": "h1gphywu"
+  }
+ },
+ {
+  "idx": 176,
+  "kind": "q",
+  "t": "d06",
+  "problem": [
+   "kop_javob"
+  ],
+  "severity": "muhokamali",
+  "why": "Kelzen 1931-yilgi «Konstitutsiya qo‘riqchisi kim bo‘lishi kerak?» asarida aynan konstitutsiyaviy sudni Konstitutsiya qo‘riqchisi deb asoslagan; «Konstitutsiya qo‘riqchisi» distraktori himoya qilinadi.",
+  "fix": {
+   "t": "d06",
+   "k": "mc",
+   "q": "G. Kelzen konstitutsiyaviy sudni qanday atagan?",
+   "o": [
+    "«Salbiy qonun chiqaruvchi»",
+    "«Sudyalar hukumati»",
+    "«Hokimiyatlar hakami»",
+    "«To‘rtinchi hokimiyat»"
+   ],
+   "c": 0,
+   "e": "Kelzen fikricha bu sud qonun yaratmaydi, balki Konstitutsiyaga zid qonunni huquq tizimidan chiqaradi.",
+   "s": "Darslik, 6-bob, 6.6",
+   "l": 1,
+   "id": "h17rl7qq"
+  }
+ },
+ {
+  "idx": 206,
+  "kind": "q",
+  "t": "d07",
+  "problem": [
+   "bahsli",
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "Darslik (23.2) «qonun bilan taqiqlanmagan hamma narsaga ruxsat» prinsipini fuqarolarga nisbatan qo‘llaydi; NNT (notijorat tashkilot) esa maxsus huquq layoqatiga ega, faqat ustav maqsadlari doirasida ish ko‘radi — «birlashma» uchun gap bahsli. Manba ham bob materialiga tegishli emas.",
+  "fix": {
+   "t": "d07",
+   "k": "tn",
+   "q": "Davlat organi va mansabdor shaxs uchun «qonunda belgilangan narsalargagina ruxsat etiladi», fuqarolar uchun esa «qonun bilan taqiqlanmagan hamma narsaga ruxsat etiladi» prinsipi amal qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "X.T. Odilqoriyev qonunchilikni shu ikki prinsip asosida qayta ko‘rib chiqishni taklif etadi: shaxs erkinligi — qoida, davlat vakolati — istisno.",
+   "s": "Darslik, 23-bob, 23.2",
+   "l": 3,
+   "id": "hsewhgd"
+  }
+ },
+ {
+  "idx": 250,
+  "kind": "q",
+  "t": "d09",
+  "problem": [
+   "ochiq_javob"
+  ],
+  "severity": "uslub",
+  "why": "Stemda «huquq va qonunni aynanlashtiruvchi» deyilgan, javobda esa «(lex)» — lotincha «qonun» — turibdi; yurist talaba uchun javobni ochib qo‘yadi.",
+  "fix": {
+   "t": "d09",
+   "k": "mc",
+   "q": "V.S. Nersesyans tipologiyasida huquq va qonunni aynanlashtiruvchi huquqni tushunish tipi qanday ataladi?",
+   "o": [
+    "Legistik tip",
+    "Yuridik tip",
+    "Integrativ tip",
+    "Libertar-yuridik tip"
+   ],
+   "c": 0,
+   "e": "Legistik tip huquqni qonun bilan aynanlashtiradi; yuridik (ius) tip esa ularni farqlaydi. Ular o‘rtasida ko‘plab oraliq shakllar bor.",
+   "s": "Darslik, 9-bob, 9.4",
+   "l": 1,
+   "id": "htf66st"
+  }
+ },
+ {
+  "idx": 258,
+  "kind": "q",
+  "t": "d09",
+  "problem": [
+   "ochiq_javob"
+  ],
+  "severity": "uslub",
+  "why": "Stemda «rasman qonun hisoblanadigan» deyilgan, «qonun» so‘zi esa faqat to‘g‘ri variantda bor (qolganlari hujjat, odat, akt) — javob o‘zagi bo‘yicha ochilib qolgan.",
+  "fix": {
+   "t": "d09",
+   "k": "mc",
+   "q": "Belgilangan tartibda qabul qilingan, rasman qonun hisoblanadigan, biroq mazmunan inson huquqlari, tenglik va adolatga zid normativ hujjat qanday ataladi?",
+   "o": [
+    "Nohuquqiy qonun",
+    "Muvaqqat qonun",
+    "Konstitutsiyaviy qonun",
+    "Qonunosti hujjat"
+   ],
+   "c": 0,
+   "e": "Nohuquqiy qonun shaklan rasmiy talablarga mos, mazmunan esa huquqiy sifatga ega emas; muammo Konstitutsiya ustunligi va konstitutsiyaviy nazorat orqali hal etiladi.",
+   "s": "Darslik, 9-bob, 9.6",
+   "l": 1,
+   "id": "h17ulp3v"
+  }
+ },
+ {
+  "idx": 260,
+  "kind": "q",
+  "t": "d09",
+  "problem": [
+   "noaniq",
+   "konst"
+  ],
+  "severity": "uslub",
+  "why": "Konstitutsiyaning 56-moddasi ombudsmanni nomma-nom sanamaydi; uni milliy institutlar qatoriga darslik kiritadi. Stem «56-moddaga ko‘ra … kim kiradi» deb moddaga nisbat bergan.",
+  "fix": {
+   "t": "d09",
+   "k": "mc",
+   "q": "Darslikka ko‘ra, Konstitutsiyaning 56-moddasida nazarda tutilgan inson huquqlari bo‘yicha milliy institutlar qatoriga quyidagilardan qaysi biri kiradi?",
+   "o": [
+    "Oliy Majlisning Inson huquqlari bo‘yicha vakili",
+    "Adliya vazirligining hududiy boshqarmalari tizimi",
+    "Prezident huzuridagi jamoatchilik kengashi",
+    "Mahalla fuqarolar yig‘ini raisi"
+   ],
+   "c": 0,
+   "e": "56-moddaga ko‘ra milliy institutlar himoyaning mavjud shakl va vositalarini to‘ldiradi; darslik ular jumlasiga Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman)ni kiritadi.",
+   "s": "Darslik, 9-bob, 9.6",
+   "l": 2,
+   "id": "h2ln19u"
+  }
+ },
+ {
+  "idx": 268,
+  "kind": "q",
+  "t": "d09",
+  "problem": [
+   "ochiq_javob"
+  ],
+  "severity": "uslub",
+  "why": "Keysda «qabul qilingan qonun… Bu qonun» deyiladi, «qonun» so‘zi faqat to‘g‘ri variantda bor; 258-savol bilan bir xil distraktorlar.",
+  "fix": {
+   "t": "d09",
+   "k": "kz",
+   "q": "N davlatida belgilangan tartibda qabul qilingan qonun bolalarni irqiga qarab alohida maktablarga ajratdi. Keyinroq Oliy sud uni qonun bilan teng himoya kafolatiga zid deb topdi. Bu qonun nazariyada qanday baholanadi?",
+   "o": [
+    "Nohuquqiy qonun",
+    "Muvaqqat qonun",
+    "Favqulodda qonun",
+    "Qonunosti hujjat"
+   ],
+   "c": 0,
+   "e": "Hujjat shaklan qonun, mazmunan tenglik g‘oyasiga zid — nohuquqiy qonun; muammo konstitutsiyaviy (sud) nazorati orqali hal etildi.",
+   "s": "Darslik, 9-bob, 9.6",
+   "l": 3,
+   "id": "h335eac"
+  }
+ },
+ {
+  "idx": 275,
+  "kind": "q",
+  "t": "d10",
+  "problem": [
+   "takror"
+  ],
+  "severity": "uslub",
+  "why": "226-savol (d08) bilan deyarli bir xil: ikkalasi FK bo‘yicha qonun analogiyasi bo‘lmaganda vijdonlilik, oqilonalik, adolatlilik talabini so‘raydi. Bu savol boshqa burchakka — usul nomiga ko‘chirildi.",
+  "fix": {
+   "t": "d10",
+   "k": "mc",
+   "q": "Qonun analogiyasi ham qo‘llab bo‘lmaganda ishni qonunchilikning umumiy negizlari va adolat talablariga tayanib hal etish usuli qanday ataladi?",
+   "o": [
+    "Huquq analogiyasi",
+    "Kengaytiruvchi sharh",
+    "Subsidiar qo‘llash",
+    "Kazual talqin"
+   ],
+   "c": 0,
+   "e": "FK bo‘yicha qonun analogiyasi imkonsiz bo‘lsa, umumiy negizlar hamda vijdonlilik, oqilonalik va adolatlilik talablari qo‘llanadi — bu huquq analogiyasi.",
+   "s": "Darslik, 10-bob, 10.1",
+   "l": 2,
+   "id": "h11if3w4"
+  }
+ },
+ {
+  "idx": 288,
+  "kind": "q",
+  "t": "d10",
+  "problem": [
+   "fakt"
+  ],
+  "severity": "uslub",
+  "why": "Izohda R. fon Mol faoliyati «XIX asr o‘rtalari»ga qo‘yilgan, darslikda (28.2) esa uning Rechtsstaat konsepsiyasi 1830-yillarda tizimlashtirilgani aytiladi. Savol 10-bob mavzusidan tashqarida (huquqiy davlat), lekin kalit to‘g‘ri.",
+  "fix": {
+   "t": "d10",
+   "k": "mc",
+   "q": "«Huquqiy davlat» (Rechtsstaat) atamasini politsiya davlatiga qarama-qarshi qo‘yib, keng ilmiy muomalaga kiritgan olim kim?",
+   "o": [
+    "Robert fon Mol",
+    "Immanuil Kant",
+    "G.V.F. Gegel",
+    "Anselm fon Feyerbax"
+   ],
+   "c": 0,
+   "e": "R. fon Mol 1830-yillarda Rechtsstaat konsepsiyasini tizimlashtirgan: davlat o‘z qonunlari bilan bog‘langan, fuqaro erkinligiga faqat qonun asosida aralashadi.",
+   "s": "Ma’ruza M10",
+   "l": 2,
+   "id": "hut92gw"
+  }
+ },
+ {
+  "idx": 291,
+  "kind": "q",
+  "t": "d10",
+  "problem": [
+   "takror"
+  ],
+  "severity": "uslub",
+  "why": "«Doktrinal prinsip matnda yozilmaydi, talqin orqali chiqariladi» fakti 272, 291 va 297-savollarda uch marta tekshiriladi. 291-savolni prinsip-normaning darslikdagi namunasiga o‘tkazish takrorni yo‘qotadi.",
+  "fix": {
+   "t": "d10",
+   "k": "tn",
+   "q": "Jinoyat kodeksida qonuniylik, insonparvarlik va odillik prinsiplarining bevosita mustahkamlanishi doktrinal prinsipga misol bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu prinsip-normaning yaqqol namunasi: prinsip qonun matnida bevosita yozilgan va bevosita qo‘llanadi. Doktrinal prinsip esa talqin yo‘li bilan chiqariladi.",
+   "s": "Darslik, 10-bob, 10.1",
+   "l": 1,
+   "id": "hwtblyr"
+  }
+ },
+ {
+  "idx": 317,
+  "kind": "q",
+  "t": "d11",
+  "problem": [
+   "fakt",
+   "bahsli"
+  ],
+  "severity": "xato",
+  "why": "Kreber va Klakxonning 1952-yilgi asarida «madaniyat»ning 164 ta ta’rifi keltirilgan; 257 raqami noto‘g‘ri (darslik 11.6 matnini ham tuzatish kerak). Bundan tashqari, raqam-trivia — savol tushunchaga ko‘chirildi.",
+  "fix": {
+   "t": "d11",
+   "k": "mc",
+   "q": "X.T. Odilqoriyev huquqiy madaniyatni nimaning mahsuli deb biladi?",
+   "o": [
+    "Huquqiy ong va huquqiy tarbiyaning",
+    "Huquq ijodkorligi va qo‘llashning",
+    "Davlat majburlovi va nazoratining",
+    "Sud amaliyoti va doktrinaning"
+   ],
+   "c": 0,
+   "e": "Muallifga ko‘ra huquqiy madaniyat huquqiy ong va huquqiy tarbiyaning mahsuli; ong, tarbiya va madaniyat uzviy zanjir hosil qiladi.",
+   "s": "Darslik, 11-bob, 11.6",
+   "l": 2,
+   "id": "hfny3ya"
+  }
+ },
+ {
+  "idx": 320,
+  "kind": "q",
+  "t": "d11",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "Izohda «rasmiy nigilizm» atamasi ishlatilgan, to‘g‘ri javob esa «Mansabdorlik nigilizmi»; atama bir xil bo‘lishi kerak.",
+  "fix": {
+   "t": "d11",
+   "k": "mc",
+   "q": "Ma’ruzaga ko‘ra huquqiy nigilizmning qaysi shakli huquqqa ishonchni tizimli yemirgani uchun eng xavfli hisoblanadi?",
+   "o": [
+    "Mansabdorlik nigilizmi",
+    "Passiv (beparvo) nigilizm",
+    "Nazariy (doktrinal) nigilizm",
+    "Huquqni chetlab o‘tish"
+   ],
+   "c": 0,
+   "e": "Mansabdorlik nigilizmida davlat xodimi vakolatini qonundan ustun qo‘yadi, murojaatlarni asossiz rad etadi — jamiyatda «rasmiy yo‘l ishlamaydi» ishonchi tug‘iladi.",
+   "s": "Ma’ruza M11",
+   "l": 2,
+   "id": "h9y2wox"
+  }
+ },
+ {
+  "idx": 358,
+  "kind": "q",
+  "t": "d12",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "Izoh va 4-variant «narx oshishi»ga tayanadi, savol shartida esa narx haqida hech narsa yo‘q; variant va izoh shartga mos emas.",
+  "fix": {
+   "t": "d12",
+   "k": "kz",
+   "q": "N davlatida pudratchi A. va buyurtmachi B. to‘lovni ishlar tugagach qilishni kelishdi. A. «shartnomada boshqacha nazarda tutilmagan bo‘lsa» deb boshlanuvchi bosqichli to‘lov qoidasiga tayandi. Qaysi qoida qo‘llanadi?",
+   "o": [
+    "Shartnomadagi kelishilgan shart",
+    "Qonundagi bosqichli to‘lov qoidasi",
+    "Pudratchi o‘zi tanlagan qoida",
+    "Sud o‘z ixtiyori bilan belgilagan qoida"
+   ],
+   "c": 0,
+   "e": "Qonundagi qoida dispozitiv: tomonlar boshqacha kelishgan bo‘lsa, u shartnoma shartiga o‘rin bo‘shatadi va faqat kelishuv bo‘lmaganda qo‘llanadi.",
+   "s": "Ma’ruza M12",
+   "l": 3,
+   "id": "h1wou802"
+  }
+ },
+ {
+  "idx": 359,
+  "kind": "q",
+  "t": "d12",
+  "problem": [
+   "kop_javob",
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Darslikdagi 12.2-jadvalda «zararni undirish» javobgarlik choralari qatorida berilgan, savol esa zararni qoplashni «huquqni tiklash» deb hisoblaydi; talaba «Jazo» variantini darslik bilan himoya qila oladi.",
+  "fix": {
+   "t": "d12",
+   "k": "kz",
+   "q": "N davlatida A. qo‘shnisining yer uchastkasini o‘zboshimchalik bilan egallab, devor qurdi. Sud devorni A. hisobidan buzib, uchastkani egasiga qaytarishni buyurdi. Bu chora ta’sir xarakteriga ko‘ra qaysi sanksiyaga kiradi?",
+   "o": [
+    "Huquqni tiklash",
+    "Jazo (shtraf)",
+    "Bekor qilish",
+    "Ogohlantirish chorasi"
+   ],
+   "c": 0,
+   "e": "Chora buzilgan holatni asliga qaytaradi va huquqbuzarga qo‘shimcha mahrumlik yuklamaydi — bu huquqni tiklash (muhofaza) sanksiyasi.",
+   "s": "Ma’ruza M12",
+   "l": 2,
+   "id": "hfcvtvq"
+  }
+ },
+ {
+  "idx": 381,
+  "kind": "q",
+  "t": "d13",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Farmonni «konstitutsiyaviy darajadagi akt» deb atash — darslikning o‘zi bahsli deb ko‘rsatgan muallif fikri; amaldagi O‘RQ-682 iyerarxiyasi farmonni qonundan keyin qo‘yadi. Savol tushunchaga qayta yozildi.",
+  "fix": {
+   "t": "d13",
+   "k": "mc",
+   "q": "Amaldagi O‘RQ-682 iyerarxiyasida Prezident farmoni qonunga nisbatan qanday o‘rin egallaydi?",
+   "o": [
+    "Qonundan keyin turadi va unga muvofiq bo‘ladi",
+    "Qonundan yuqori, Konstitutsiyadan keyin turadi",
+    "Qonun bilan teng yuridik kuchga ega bo‘ladi",
+    "Vazirlar Mahkamasi qarorlaridan keyin turadi"
+   ],
+   "c": 0,
+   "e": "O‘RQ-682 iyerarxiyasi farmonni qonundan keyin qo‘yadi; ziddiyatda qonun ustuvor, kompetensiya chegarasini Konstitutsiyaviy sud nazorat qiladi.",
+   "s": "Darslik, 13-bob, 13.4",
+   "l": 3,
+   "id": "htu3y99"
+  }
+ },
+ {
+  "idx": 396,
+  "kind": "q",
+  "t": "d14",
+  "problem": [
+   "konst"
+  ],
+  "severity": "muhokamali",
+  "why": "2023-yilgi Konstitutsiyaning 9-moddasida referendum qarorining oliy kuchi va faqat referendum bilan o‘zgartirilishi haqida norma yo‘q; bu «Referendum to‘g‘risida»gi Qonun normasi. Konstitutsiyaga o‘zgartirish esa 154-moddaga ko‘ra konstitutsiyaviy qonun bilan ham kiritiladi, shu bois stem konstitutsiyaviy bo‘lmagan masala bilan aniqlashtirildi.",
+  "fix": {
+   "t": "d14",
+   "k": "kz",
+   "q": "O‘zbekistonda referendumda muayyan (Konstitutsiyaga oid bo‘lmagan) masala bo‘yicha qaror qabul qilindi. Bir yildan so‘ng deputat A. uni oddiy qonun qabul qilish yo‘li bilan o‘zgartirishni taklif qildi. Bu mumkinmi?",
+   "o": [
+    "Yo‘q, faqat yangi referendum orqali mumkin",
+    "Ha, Qonunchilik palatasi qabul qilsa yetarli",
+    "Ha, Senat ma’qullab, Prezident imzolasa",
+    "Ha, Konstitutsiyaviy sud roziligi olinsa"
+   ],
+   "c": 0,
+   "e": "«Referendum to‘g‘risida»gi Qonunga ko‘ra referendum qarorlari oliy yuridik kuchga ega va faqat referendum o‘tkazish yo‘li bilan bekor qilinadi yoki o‘zgartiriladi.",
+   "s": "Darslik, 14-bob, 14.1",
+   "l": 2,
+   "id": "hx0yzdg"
+  }
+ },
+ {
+  "idx": 406,
+  "kind": "q",
+  "t": "d14",
+  "problem": [
+   "konst",
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "Konstitutsiyaning 98-moddasi yuz ming fuqaro takliflarni aynan «qonunchilik tashabbusi tartibida» kiritishini aytadi; «tashabbus tartibida loyiha kiritadi» degan gap bilimli talaba uchun bahsli. Konstitutsiya matniga mos aniq gapga almashtirildi.",
+  "fix": {
+   "t": "d14",
+   "k": "tn",
+   "q": "Konstitutsiyaning 98-moddasiga ko‘ra saylov huquqiga ega kamida yuz ming fuqaro Qonunchilik palatasiga qonunchilik takliflarini kiritishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "98-moddaga ko‘ra yuz ming fuqaro, Senat, ombudsman va MSK qonunchilik takliflarini kiritadi; tashabbus huquqi esa loyiha kiritish orqali amalga oshiriladi.",
+   "s": "Konstitutsiya, 98-modda",
+   "l": 2,
+   "id": "h1ndldp8"
+  }
+ },
+ {
+  "idx": 416,
+  "kind": "q",
+  "t": "d14",
+  "problem": [
+   "kop_javob",
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "To‘g‘ri javob «yig‘im kuchga kirgan sanadan olinadi» deb qonunosti hujjati bilan joriy etilgan yig‘imni qonuniy deb ko‘rsatadi, holbuki Konstitutsiyaning 63-moddasiga ko‘ra yig‘imlar qonun bilan belgilanadi. Javob faqat orqaga qaytish masalasiga aniqlashtirildi.",
+  "fix": {
+   "t": "d14",
+   "k": "kz",
+   "q": "A. kompaniyasi 2025-yil martda shartnoma tuzdi. 2026-yil fevralda kuchga kirgan qonunosti hujjati qo‘shimcha yig‘im joriy etdi, organ esa uni 2025-yil martdan hisoblab undirdi. Qaror qanday baholanadi?",
+   "o": [
+    "Noqonuniy: hujjat orqaga qaytish kuchiga ega emas",
+    "Qonuniy: shartnoma sanasidan hisoblash mumkin",
+    "Qonuniy: bunday hujjat orqaga qaytish kuchiga ega",
+    "Qonuniy, agar yig‘im miqdori kichik bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Yig‘im ahvolni yomonlashtiradi, orqaga qaytish haqida ko‘rsatma yo‘q — lex retro non agit amal qiladi; bundan tashqari yig‘imlar qonun bilan belgilanadi.",
+   "s": "Darslik, 14-bob, 14.5",
+   "l": 2,
+   "id": "h70as3m"
+  }
+ },
+ {
+  "idx": 448,
+  "kind": "q",
+  "t": "d15",
+  "problem": [
+   "bahsli",
+   "kop_javob"
+  ],
+  "severity": "muhokamali",
+  "why": "Bedarak yo‘qolganni vafot etgan deb e’lon qilish ko‘p darsliklarda prezumpsiya (shaxs qaytib kelsa qaror bekor qilinadi), darslikda esa fiksiya deyiladi — bahsli misol. TN ta’riflar farqiga qayta yozildi.",
+  "fix": {
+   "t": "d15",
+   "k": "tn",
+   "q": "Aksi isbotlanmaguncha to‘g‘ri deb hisoblanadigan, qonun tan olgan taxmin huquqiy fiksiya deyiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bu prezumpsiya ta’rifi (masalan, aybsizlik prezumpsiyasi). Fiksiya — amalda mavjud bo‘lmagan, lekin qonun mavjud deb tan olgan holat.",
+   "s": "Darslik, 15-bob, 15.6",
+   "l": 2,
+   "id": "hmgmdeg"
+  }
+ }
+]

@@ -1,0 +1,81 @@
+{
+  "t": "m09",
+  "tasnif": [
+    {
+      "title": "Qaysi holat jinoiylikni istisno qiladi?",
+      "cats": ["Zaruriy mudofaa", "Oxirgi zarurat", "Ushlashda zarar yetkazish", "Asosli tavakkalchilik"],
+      "cards": [
+        {"t": "Ko‘chada A.ni ikki bezori kaltaklay boshladi; A. ulardan birini itarib yiqitdi, u yengil tan jarohati oldi.", "c": 0, "e": "JK 37-m. 1-q.: qonunga xilof tajovuzdan tajovuzchiga zarar yetkazib himoyalanish, chegaradan chiqilmagan — zaruriy mudofaa.", "s": "35:2"},
+        {"t": "Yong‘in uyiga o‘tmasligi uchun A., boshqa iloji bo‘lmay, qo‘shnisining yog‘och saroyini buzib tashladi.", "c": 1, "e": "JK 38-m. 1-q.: xavfni boshqa chora bilan qaytarib bo‘lmagan, yetkazilgan zarar oldi olingan zarardan kam — oxirgi zarurat.", "s": "35:2"},
+        {"t": "Piyodani urib yuborib, qochmoqchi bo‘lgan haydovchi B.ni A. politsiyaga topshirish uchun kuch bilan ushlab turdi; B.ning qo‘li lat yedi.", "c": 2, "e": "JK 39-m. 1-q.: ijtimoiy xavfli qilmish sodir etgan shaxsni hokimiyat organlariga topshirish uchun ushlashda zarar, chegaradan chiqilmagan.", "s": "35:2"},
+        {"t": "Shifokor A. boshqa yo‘l bilan davolab bo‘lmaydigan bemorga ehtiyot choralarini ko‘rib, ilmiy asoslangan yangi operatsiya qildi; bemorning ahvoli og‘irlashdi.", "c": 3, "e": "JK 41-m. 1–3-q.: fan va tajribaga mos, boshqa yo‘l bilan erishib bo‘lmaydigan, zarar oldini olish choralari ko‘rilgan — asosli tavakkalchilik.", "s": "35:2"},
+        {"t": "Tunda uyga bostirib kirib, A.ga pichoq o‘qtalgan B.ni A. kursi bilan urib, hushidan ketkazdi.", "c": 0, "e": "JK 37-m. 1-q.: hayotga xavfli tajovuzni tajovuzchiga zarar yetkazib qaytarish — zaruriy mudofaa.", "s": "35:2"},
+        {"t": "Tog‘da adashgan A. sovuqdan o‘lmaslik uchun, boshqa boshpana topolmay, begona dala hovlisining eshigini buzib, ichida tunadi.", "c": 1, "e": "JK 38-m. 1-q.: hayotga xavfni boshqa chora bilan qaytarib bo‘lmagan, mulkka yetgan zarar kamroq — oxirgi zarurat.", "s": "35:2"},
+        {"t": "Muhandis A. ko‘prikni avariyadan saqlab qolish uchun ehtiyot choralarini ko‘rib, ilmiy asoslangan yangi usulni qo‘lladi; qimmat uskuna buzildi.", "c": 3, "e": "JK 41-m. 1–2-q.: ijtimoiy foydali maqsadda, fan va tajribaga mos, ehtiyot choralari bilan qilingan harakat — asosli tavakkalchilik.", "s": "35:2"},
+        {"t": "Kecha qo‘shnisining uyini o‘margan B.ni bozorda tanib qolgan A. uni politsiyaga olib borish uchun qo‘lini qayirib ushladi.", "c": 2, "e": "JK 39-m. 1-q.: qilmish sodir etgan shaxsni organlarga topshirish maqsadida ushlashda zarar; JK 39-m. 4-q.: oddiy fuqaro ham ushlashga haqli.", "s": "35:2"}
+      ]
+    },
+    {
+      "title": "Qilmish qanday baholanadi?",
+      "cats": ["Jinoyat emas", "Jinoiy javobgarlik bor", "Oxirgi zarurat qoidalari bilan hal etiladi"],
+      "cards": [
+        {"t": "Qo‘riqchi A. rahbarning jinoiyligi ochiq-oydin bo‘lgan buyrug‘i bilan tashrifchini xonaga qamab qo‘ydi.", "c": 1, "e": "JK 40-m. 2-q.: jinoiyligi oldindan aniq bo‘lgan buyruqni bajarib jinoyat sodir etgan shaxs umumiy asoslarda javob beradi.", "s": "40"},
+        {"t": "B. A.ni kaltaklash bilan qo‘rqitdi; A. o‘z harakatini boshqara olgan holda B.ga ishxona omboridan mol chiqarib berdi.", "c": 2, "e": "JK 41¹-m. 2-q.: majburlash ostida harakatini boshqarish imkonini saqlagan shaxs javobgarligi JK 38-m. qoidalari inobatga olinib hal etiladi.", "s": "41¹"},
+        {"t": "B. A.ni yengilgina itarib yubordi; A. javoban B.ni pichoq bilan og‘ir yaraladi.", "c": 1, "e": "JK 37-m. 2-q.: tajovuz xususiyati va xavfiga butunlay mos kelmaydigan mudofaa — chegaradan chiqish; himoya jinoiylikni istisno qilmaydi.", "s": "37"},
+        {"t": "A. ishxonadan uyiga bitta oddiy qalamni olib ketdi.", "c": 0, "e": "JK 36-m.: kam ahamiyatliligi tufayli ijtimoiy xavfli bo‘lmagan harakat jinoyat deb topilmaydi.", "s": ""}
+      ]
+    }
+  ],
+  "juft": [
+    {
+      "title": "Holat ↔ JK moddasi",
+      "pairs": [
+        ["Arzimasligi sababli ijtimoiy xavfli bo‘lmagan qilmish", "JK 36-m."],
+        ["Hujumchiga zarar yetkazib o‘zini himoya qilish", "JK 37-m."],
+        ["Qonuniy buyruqni bajarishda zarar yetkazish", "JK 40-m."],
+        ["Majburlash tufayli harakatini boshqara olmaslik", "JK 41¹-m."]
+      ],
+      "e": "JK 36-m. kam ahamiyatli qilmish; 37-m. zaruriy mudofaa; 40-m. buyruq ijrosi; 41¹-m. jismoniy yoki ruhiy majburlash.",
+      "s": "35:2"
+    },
+    {
+      "title": "Holat ↔ uni qonunga xilof qiladigan omil",
+      "pairs": [
+        ["Zaruriy mudofaa", "Mudofaa tajovuz xavfiga butunlay mos emas"],
+        ["Oxirgi zarurat", "Yetkazilgan zarar oldi olinganidan oshib ketdi"],
+        ["Ushlashda zarar", "Ushlash zarurati talab qilmagan qasddan zarar"],
+        ["Tavakkalchilik", "Odamlar halok bo‘lishi xavfi bila turib qilindi"]
+      ],
+      "e": "JK 37-m. 2-q.; 38-m. 3-q.; 39-m. 2-q.; 41-m. 4-q.: chegaradan chiqish va asossiz tavakkalchilik mezonlari.",
+      "s": ""
+    },
+    {
+      "title": "Vaziyat ↔ jinoiylikni istisno qiluvchi holat",
+      "pairs": [
+        ["Qonuniy buyruq bilan yo‘l yopilib, yuk egasiga zarar yetdi", "Buyruq yoki vazifani ijro etish"],
+        ["Bog‘lab qo‘yilgan qorovul o‘tni o‘chira olmay, ombor yondi", "Jismoniy yoki ruhiy majburlash"],
+        ["Ishxonadan arzimas qog‘oz qisqich olib ketildi", "Kam ahamiyatli qilmish"],
+        ["Ehtiyot choralari bilan yangi texnologiya sinovida uskuna buzildi", "Asosli tavakkalchilik"]
+      ],
+      "e": "JK 40-m. 1-q.; 41¹-m. 1-q. (harakatsizlik ham); 36-m.; 41-m. 1–2-q.: jinoiylikni istisno qiluvchi holatlar.",
+      "s": "35:2"
+    }
+  ],
+  "duel": [
+    {"q": "B. ko‘chada S.ga pichoq bilan hujum qildi; o‘tkinchi A. B.ning qo‘lini qayirib, pichoqni tushirdi. A.ning harakati qaysi holat?", "o": ["Zaruriy mudofaa", "Oxirgi zarurat", "Ushlashda zarar yetkazish", "Asosli tavakkalchilik"], "c": 0, "e": "JK 37-m. 1-q.: boshqa kishining shaxsini qonunga xilof tajovuzdan tajovuzchiga zarar yetkazib himoya qilish ham zaruriy mudofaa.", "s": "", "lvl": 1},
+    {"q": "B. mushtini o‘qtalib A.ga yaqinlashdi; A. unga o‘qotar quroldan o‘q uzib, uni o‘ldirdi. Qilmish qanday baholanadi?", "o": ["Zaruriy mudofaa chegarasidan chiqish", "Qonuniy zaruriy mudofaa", "Oxirgi zarurat holati", "Ushlash choralari chegarasidan chiqish"], "c": 0, "e": "JK 37-m. 2-q.: tajovuz xususiyati va xavfliligiga butunlay mos kelmaydigan mudofaa — chegaradan chiqish.", "s": "37", "lvl": 2},
+    {"q": "Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash huquqi kimga tegishli?", "o": ["Vakolatli shaxs, jabrlanuvchi va fuqaroga", "Faqat huquq-tartibot xodimlariga", "Vakolatli shaxs va jabrlanuvchigagina", "Faqat jabrlanuvchi va qarindoshlariga"], "c": 0, "e": "JK 39-m. 4-q.: maxsus vakolatli shaxslar bilan bir qatorda jabrlanuvchi va boshqa fuqarolar ham ushlash huquqiga ega.", "s": "39:4", "lvl": 1},
+    {"q": "A. uyini o‘margan B.ni tutib oldi, lekin politsiyaga topshirmay, o‘zi «jazolash» uchun kaltakladi. A. qanday baholanadi?", "o": ["Umumiy asoslarda javob beradi", "Ushlashda zarar — jinoyat emas", "Zaruriy mudofaa — jinoyat emas", "Oxirgi zarurat — jinoyat emas"], "c": 0, "e": "JK 39-m. 1-q.: zarar faqat hokimiyat organlariga topshirish maqsadida ushlashda yetkazilsa jinoyat emas; jazolash maqsadi bu holatni istisno qiladi.", "s": "39:1", "lvl": 2},
+    {"q": "Sud ijrochisi A. sud qarori asosida, belgilangan tartibda B.ning mol-mulkini xatlab olib qo‘ydi. A.ning harakati qanday baholanadi?", "o": ["Jinoyat emas — vazifani bajargan", "Mansab vakolatini suiiste’mol qilish", "Oxirgi zarurat chegarasidan chiqish", "O‘zboshimchalik — jinoyat"], "c": 0, "e": "JK 40-m. 1-q.: buyruq, farmoyish yoki mansab vazifasini qonunan bajarish tufayli yetkazilgan zarar jinoyat deb topilmaydi.", "s": "", "lvl": 2},
+    {"q": "Muhandis A. yangi portlatish usulini sinadi; yaqindagi odamlar halok bo‘lishi mumkinligini bila turib, ularni chiqarmadi. Baho?", "o": ["Tavakkalchilik asosli deb topilmaydi", "Asosli tavakkalchilik — jinoyat emas", "Oxirgi zarurat — jinoyat emas", "Buyruq ijrosi — jinoyat emas"], "c": 0, "e": "JK 41-m. 4-q.: odamlar halok bo‘lishi xavfini bila turib qilingan tavakkalchilik asosli deb topilmaydi.", "s": "41", "lvl": 2},
+    {"q": "A. 5 mln so‘mlik mulkini saqlab qolish uchun, boshqa iloji bo‘lmay, B.ning 7 mln so‘mlik mulkiga zarar yetkazdi. Baho?", "o": ["Oxirgi zarurat chegarasidan chiqish", "Qonuniy oxirgi zarurat holati", "Qonuniy zaruriy mudofaa holati", "Asosli tavakkalchilik holati"], "c": 0, "e": "JK 38-m. 3-q.: yetkazilgan zarar (7 mln) oldi olingan zarardan (5 mln) oshib ketsa — oxirgi zarurat chegarasidan chiqish.", "s": "38", "lvl": 2},
+    {"q": "Zaruriy mudofaa JK’ning qaysi moddasida tartibga solingan?", "o": ["37-modda", "38-modda", "39-modda", "36-modda"], "c": 0, "e": "JK 37-m.: zaruriy mudofaa; 36-m. kam ahamiyatli qilmish, 38-m. oxirgi zarurat, 39-m. ushlashda zarar.", "s": "", "lvl": 1},
+    {"q": "Xavfning haqiqatda mavjudligi va yuz berish vaqtining yaqinligi qonuniylikni baholashda hisobga olinishi qaysi moddada?", "o": ["38-modda", "37-modda", "39-modda", "41-modda"], "c": 0, "e": "JK 38-m. 4-q.: oxirgi zarurat qonuniyligini baholashda xavfning haqiqatda mavjudligi va yaqinligi hisobga olinadi.", "s": "", "lvl": 2},
+    {"q": "Zaruriy mudofaa haqidagi qaysi gap NOTO‘G‘RI?", "o": ["Avval politsiyaga murojaat qilish shart", "Boshqa shaxsni ham himoya qilish mumkin", "Davlat manfaatini ham himoya qilish mumkin", "Tajovuzchiga zarar yetkazish mumkin"], "c": 0, "e": "JK 37-m. 3-q.: mudofaa huquqi boshqalarga yoki organlarga murojaat qilish imkoniyatidan qat’i nazar shaxsga tegishli.", "s": "37", "lvl": 1},
+    {"q": "Buyruq ijrosi haqidagi qaysi gap NOTO‘G‘RI?", "o": ["Jinoiy buyruqni bajargan javobgar emas", "Qonuniy buyruq ijrosidagi zarar jinoyat emas", "G‘ayriqonuniy buyruqni bajarmaslik jazolanmaydi", "Mansab vazifasini qonunan bajarish jinoyat emas"], "c": 0, "e": "JK 40-m. 2-q.: jinoiyligi oldindan aniq bo‘lgan buyruqni bajarib jinoyat sodir etgan shaxs umumiy asoslarda javob beradi.", "s": "40", "lvl": 2},
+    {"q": "A. qo‘shnisining daraxtidan bitta olma uzib yedi. Bu qilmish qanday baholanadi?", "o": ["Kam ahamiyatli — jinoyat emas", "O‘g‘rilik — jinoyat", "Oxirgi zarurat — jinoyat emas", "Talonchilik — jinoyat"], "c": 0, "e": "JK 36-m.: jinoyat alomatlari bo‘lsa-da, kam ahamiyatliligi tufayli ijtimoiy xavfli bo‘lmagan harakat jinoyat emas.", "s": "", "lvl": 1},
+    {"q": "B. «pul o‘tkazmasang, bolangni o‘g‘irlayman» dedi; A. harakatini boshqara olsa-da, firma pulini B.ga o‘tkazdi. A.ning javobgarligi?", "o": ["Oxirgi zarurat qoidalari bilan hal etiladi", "Zaruriy mudofaa qoidalari bilan hal etiladi", "Buyruq ijrosi qoidalari bilan hal etiladi", "Tavakkalchilik qoidalari bilan hal etiladi"], "c": 0, "e": "JK 41¹-m. 2-q.: harakatini boshqarish imkonini saqlagan shaxsning javobgarligi JK 38-m. (oxirgi zarurat) qoidalari inobatga olinib hal etiladi.", "s": "41¹", "lvl": 2},
+    {"q": "Oxirgi zarurat holati uchun qaysi shart talab qilinMAYDI?", "o": ["Xavfni boshqa shaxs yuzaga keltirgani", "Xavfni boshqa chora bilan qaytarib bo‘lmasligi", "Yetkazilgan zarar oldi olinganidan kamligi", "Shaxs, jamiyat yoki davlatga xavf borligi"], "c": 0, "e": "JK 38-m. 1-q.: xavf manbai ahamiyatsiz; talab — xavfni boshqa chora bilan qaytarib bo‘lmaslik va kamroq zarar yetkazish.", "s": "38:1", "lvl": 2},
+    {"q": "Qilmishning jinoiyligini istisno qiluvchi holatlar JK’ning qaysi moddalarida alohida tartibga solingan?", "o": ["36–41¹-moddalarda", "27–31-moddalarda", "25–26-moddalarda", "42–47-moddalarda"], "c": 0, "e": "JK 35-m. 2-q.: yetti holat sanalgan, ular JK 36–41¹-moddalarida alohida tartibga solingan.", "s": "", "lvl": 1}
+  ]
+}

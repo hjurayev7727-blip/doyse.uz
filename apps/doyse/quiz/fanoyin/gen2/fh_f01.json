@@ -1,0 +1,725 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Sud munosabatni hal qilishda qaysi qoidaga tayangan?",
+    "cats": [
+     "Ish muomalasi odati",
+     "Qonun o‘xshashligi",
+     "Huquq o‘xshashligi",
+     "Qonunning orqaga qaytish kuchi yo‘qligi"
+    ],
+    "cards": [
+     {
+      "t": "A. Yuk tashish shartnomasida tushirish tartibi yozilmagan, qonunda ham yo‘q; sud portda yillar davomida barqaror amal qilib kelgan qoidani qo‘lladi.",
+      "c": 0,
+      "e": "Qonun va shartnomada nazarda tutilmagan, tadbirkorlikda keng qo‘llanadigan barqaror xulq qoidasi qonun yoki shartnomaga zid bo‘lmasa qo‘llanadi.",
+      "s": "FK 6-m."
+     },
+     {
+      "t": "A. Paxta ulgurji savdosida tolaning namligi soha savdogarlari azaldan rioya qiladigan, hech qayerda yozilmagan me’yor bo‘yicha baholandi.",
+      "c": 0,
+      "e": "Odat biror hujjatda qayd etilgan-etilmaganidan qat’i nazar qo‘llanadi; muhimi — u barqaror va keng tarqalgan bo‘lishi.",
+      "s": "FK 6-m."
+     },
+     {
+      "t": "A. Qonun, kelishuv va odat bilan tartibga solinmagan munosabatga sud mazmunan unga eng yaqin munosabatlarni tartibga soluvchi normani tatbiq etdi.",
+      "c": 1,
+      "e": "Bo‘shliqda avvalo o‘xshash munosabatni tartibga soluvchi qonun qo‘llanadi; bu usul huquq o‘xshashligidan oldin turadi.",
+      "s": "FK 5-m."
+     },
+     {
+      "t": "A. Na qonunda, na yaqin munosabatlar normalarida yechim topilmadi; sud nizoni qonunchilikning umumiy negizlari, insof va adolat talablari asosida hal qildi.",
+      "c": 2,
+      "e": "O‘xshash norma ham bo‘lmasa, huquq va burchlar qonunchilikning umumiy negizlari va mazmuni, insof, oqilonalik va adolat talablaridan kelib chiqib belgilanadi.",
+      "s": "FK 5-m."
+     },
+     {
+      "t": "A. 2023-yilda tuzilgan ijara bo‘yicha da’vogar 2025-yilda kuchga kirgan qonunning qat’iyroq talabini o‘tgan davrga ham qo‘llashni so‘radi; sud rad etdi.",
+      "c": 3,
+      "e": "Qonunchilik hujjati, qonunda boshqacha nazarda tutilmagan bo‘lsa, kuchga kirgunga qadar vujudga kelgan munosabatlarga tatbiq etilmaydi.",
+      "s": "FK 4-m."
+     },
+     {
+      "t": "A. Yangi qonun kompensatsiya miqdorini oshirdi; sud uni qonun kuchga kirishidan oldin yetkazilgan zararga tatbiq etmadi.",
+      "c": 3,
+      "e": "Zarar yetkazilgan paytda amalda bo‘lgan norma qo‘llanadi; yangi hujjat avvalgi munosabatlarga faqat qonunda bevosita nazarda tutilganda tatbiq etiladi.",
+      "s": "FK 4-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoida ↔ FK moddasi",
+    "pairs": [
+     [
+      "Yangi qonun avval vujudga kelgan munosabatga tatbiq etilmaydi",
+      "FK 4-m."
+     ],
+     [
+      "Bo‘shliqda yaqin munosabat normasi yoki umumiy negizlar qo‘llanadi",
+      "FK 5-m."
+     ],
+     [
+      "Hujjatda qayd etilmagan barqaror tadbirkorlik amaliyoti qo‘llanadi",
+      "FK 6-m."
+     ],
+     [
+      "Huquq va burchlar shartnoma, zarar yetkazish kabi asoslardan tug‘iladi",
+      "FK 8-m."
+     ]
+    ],
+    "e": "FK ning dastlabki moddalari qonunchilikning vaqt bo‘yicha amalini, bo‘shliqlarni to‘ldirish usullarini, odatlarni va huquq-burchlarning vujudga kelish asoslarini belgilaydi.",
+    "s": ""
+   },
+   {
+    "title": "Fuqarolik munosabatlarini tartibga soluvchi hujjat ↔ uning o‘rni",
+    "pairs": [
+     [
+      "Fuqarolik qonunchiligining asosiy kodifikatsiyalangan akti",
+      "Fuqarolik kodeksi"
+     ],
+     [
+      "Qonunchilikdan boshqacha qoida belgilasa, ustun qo‘llanadi",
+      "Xalqaro shartnoma"
+     ],
+     [
+      "Kodeks va qonunlarga zid bo‘lmasligi shart bo‘lgan hukumat hujjati",
+      "Vazirlar Mahkamasi qarori"
+     ],
+     [
+      "Mulk daxlsizligi va tadbirkorlik erkinligini oliy darajada kafolatlaydi",
+      "Konstitutsiya"
+     ]
+    ],
+    "e": "Fuqarolik qonunchiligi FK va boshqa qonunlardan iborat; qonunosti hujjatlar ularga zid bo‘lmasligi, xalqaro shartnoma esa ichki qonunchilikdan ustun qo‘llanishi lozim.",
+    "s": "FK 3-m."
+   }
+  ],
+  "duel": [
+   {
+    "q": "Fuqarolik huquqi predmetiga kiruvchi mulkiy munosabatlarga, qoida tariqasida, qanday xususiyat xos?",
+    "o": [
+     "Tovar-pul, haq evaziga ayirboshlash xususiyati",
+     "Hokimiyat va bo‘ysunishga asoslanish xususiyati",
+     "Jinoiy jazo qo‘llash bilan bog‘liqlik",
+     "Faqat tekin va beg‘araz o‘tkazish xususiyati"
+    ],
+    "c": 0,
+    "e": "Fuqarolik huquqi asosan teng subyektlar o‘rtasidagi tovar-pul munosabatlarini tartibga soladi; ularda qiymatlar odatda ekvivalent tarzda almashinadi.",
+    "s": ""
+   },
+   {
+    "q": "Ish muomalasi odati qaysi holda qo‘llanilmaydi?",
+    "o": [
+     "Qonunchilik yoki shartnomaga zid bo‘lsa",
+     "Hech bir hujjatda qayd etilmagan bo‘lsa",
+     "Faqat bitta tarmoqda amal qilsa",
+     "Taraflardan biri chet el shaxsi bo‘lsa"
+    ],
+    "c": 0,
+    "e": "Odat qonunchilikning majburiy qoidalari yoki shartnomaga zid kelsa, qo‘llanmaydi; soha doirasi va taraflar fuqaroligi bunga ta’sir qilmaydi.",
+    "s": "FK 6-m."
+   },
+   {
+    "q": "Ish muomalasi odati biror hujjatda qayd etilgan bo‘lishi shartmi?",
+    "o": [
+     "Yo‘q, yozilmagan bo‘lsa ham qo‘llanadi",
+     "Ha, notarial tasdiqlanishi shart",
+     "Ha, sud qarorida qayd etilishi shart",
+     "Ha, vazirlik reyestriga kiritilishi shart"
+    ],
+    "c": 0,
+    "e": "Odat — keng qo‘llanadigan barqaror xulq qoidasi; u biror hujjatda qayd etilgan yoki etilmaganidan qat’i nazar qo‘llanadi.",
+    "s": "FK 6-m."
+   },
+   {
+    "q": "Sud qonun o‘xshashligini qo‘llashi uchun munosabat qanday holatda bo‘lishi kerak?",
+    "o": [
+     "Qonun, kelishuv va odat bilan tartibga solinmagan",
+     "Imperativ norma bilan to‘liq tartibga solingan",
+     "Faqat taraflar kelishuvi bilan tartibga solingan",
+     "Ma’muriy bo‘ysunish asosida tartibga solingan"
+    ],
+    "c": 0,
+    "e": "Qonun o‘xshashligi bo‘shliq bo‘lganda — munosabat qonunchilik, taraflar kelishuvi va ish muomalasi odati bilan tartibga solinmagan holda qo‘llanadi.",
+    "s": "FK 5-m."
+   },
+   {
+    "q": "Fuqarolik qonunchiligi hujjati kuchga kirgunga qadar vujudga kelgan munosabatlarga qachon tatbiq etiladi?",
+    "o": [
+     "Qonunda bevosita nazarda tutilgan hollarda",
+     "Taraflardan biri buni talab qilgan hollarda",
+     "Sud buni adolatli deb topgan hollarda",
+     "Hujjat fuqaroga qulay bo‘lgan hollarda"
+    ],
+    "c": 0,
+    "e": "Hujjat orqaga qaytish kuchiga ega emas; avval vujudga kelgan munosabatlarga u faqat qonunda bevosita nazarda tutilgan hollarda tatbiq etiladi.",
+    "s": "FK 4-m."
+   },
+   {
+    "q": "Tabiiy resurslardan foydalanish bo‘yicha mulkiy munosabatlarga fuqarolik qonunchiligi qachon qo‘llanadi?",
+    "o": [
+     "Maxsus qonunchilikda tartibga solinmagan bo‘lsa",
+     "Har doim, maxsus qonunlardan ustun holda",
+     "Faqat hokimlik ruxsat bergan hollarda",
+     "Faqat ikki taraf ham yuridik shaxs bo‘lganda"
+    ],
+    "c": 0,
+    "e": "Oila, mehnat, tabiiy resurslar va atrof-muhit munosabatlariga FK ularning o‘z qonunchiligi bilan tartibga solinmagan hollardagina qo‘llanadi.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "Fuqarolik huquqini umumiy va maxsus qismlarga ajratish qaysi tizimlashtirish an’anasiga asoslanadi?",
+    "o": [
+     "Pandekt tizimi",
+     "Institutsiya tizimi",
+     "Prezumpsiya tizimi",
+     "Kazuistik tizim"
+    ],
+    "c": 0,
+    "e": "Pandekt tizimida barcha institutlar uchun umumiy qoidalar alohida umumiy qismga chiqariladi; FK tuzilishi ham shu an’anaga tayanadi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolik huquqi tizimida bir turdagi munosabatlarni tartibga soluvchi, kichik tarmoqdan quyi turuvchi normalar guruhi qanday ataladi?",
+    "o": [
+     "Huquq instituti",
+     "Huquq tarmog‘i",
+     "Huquqiy munosabat",
+     "Huquq manbai"
+    ],
+    "c": 0,
+    "e": "Institut — bir turdagi munosabatni tartibga soluvchi normalar guruhi (masalan, da’vo muddati); institutlar kichik tarmoqlarga, ular esa tarmoqqa birlashadi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Huquqni ommaviy va xususiy huquqqa ajratish qaysi Rim huquqshunosi nomi bilan bog‘lanadi?",
+    "o": [
+     "Ulpian",
+     "Gay",
+     "Papinian",
+     "Modestin"
+    ],
+    "e": "Ulpian ommaviy huquqni Rim davlati holatiga, xususiy huquqni alohida shaxslar manfaatiga taalluqli deb ta’riflagan. Fuqarolik huquqi xususiy huquqning negizidir.",
+    "s": ""
+   },
+   {
+    "q": "O‘zbekiston fuqarolik huquqi qaysi huquqiy oilaga mansub?",
+    "o": [
+     "Romano-german",
+     "Anglo-sakson",
+     "Diniy huquq",
+     "Odat huquqi"
+    ],
+    "e": "O‘zbekiston huquqi kodifikatsiyalangan qonunni asosiy manba deb biladi. Bu romano-german (kontinental) huquqiy oilaga xos belgidir.",
+    "s": ""
+   },
+   {
+    "q": "O‘zbekiston Fuqarolik kodeksining ikkinchi qismi qachon qabul qilingan?",
+    "o": [
+     "1996-yil 29-avgust",
+     "1995-yil 21-dekabr",
+     "1997-yil 1-mart",
+     "1998-yil 30-aprel"
+    ],
+    "e": "FK ikkinchi qismi 1996-yil 29-avgustda qabul qilingan. Birinchi qismi esa 1995-yil 21-dekabrda qabul qilingan edi.",
+    "s": ""
+   },
+   {
+    "q": "O‘zbekiston Fuqarolik kodeksi nechta qismdan iborat?",
+    "o": [
+     "Ikki",
+     "Uch",
+     "To‘rt",
+     "Bitta"
+    ],
+    "e": "FK ikki qismdan iborat. Birinchisida umumiy qoidalar, ashyoviy huquq va majburiyatlarning umumiy qismi, ikkinchisida ayrim majburiyatlar, meros va boshqalar joylashgan.",
+    "s": ""
+   },
+   {
+    "q": "Intellektual mulk normalari fuqarolik huquqi tizimining qaysi qismida o‘rganiladi?",
+    "o": [
+     "Maxsus qismda",
+     "Umumiy qismda",
+     "Fuqarolik protsessida",
+     "Ma’muriy huquqda"
+    ],
+    "e": "Intellektual faoliyat natijalariga huquqlar alohida kichik tarmoqdir. U ashyoviy, majburiyat va meros huquqi bilan birga maxsus qismga kiradi.",
+    "s": ""
+   },
+   {
+    "q": "Quyidagilardan qaysi biri nomoddiy ne’mat hisoblanadi?",
+    "o": [
+     "Ishchanlik obro‘si",
+     "Korxona aksiyasi",
+     "Bank omonati",
+     "Ustav fondidagi ulush"
+    ],
+    "e": "Ishchanlik obro‘si pul bilan o‘lchanmaydigan, egasidan ajralmas ne’matdir. Aksiya, omonat va ulush esa mulkiy huquq obyektlaridir.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolik huquqida qaysi turdagi normalar ustunlik qiladi?",
+    "o": [
+     "Dispozitiv normalar",
+     "Imperativ normalar",
+     "Jazo belgilovchi normalar"
+    ],
+    "e": "Taraflar tengligi va iroda erkinligi sababli fuqarolik huquqi normalarining ko‘pchiligi kelishuv bilan boshqacha qoida belgilashga imkon beradi.",
+    "s": ""
+   },
+   {
+    "q": "Gay «Institutsiyalar»ida huquq normalarini qaysi uch guruhga ajratgan?",
+    "o": [
+     "Shaxslar, ashyolar, da’volar",
+     "Shaxslar, oila, meros",
+     "Ashyolar, shartnomalar, delikt",
+     "Davlat, jamiyat, shaxs"
+    ],
+    "e": "Gay tizimi «institutsion» deb ataladi va shaxslar, ashyolar hamda da’volardan iborat. U keyinchalik kontinental kodekslar tuzilishiga ta’sir qilgan.",
+    "s": ""
+   },
+   {
+    "q": "Shaxsiy nomulkiy huquqlarga xos asosiy belgi qaysi?",
+    "o": [
+     "Begonalashtirilmasligi",
+     "Pul bilan to‘liq baholanishi",
+     "Garovga qo‘yilishi",
+     "Sotib olinishi"
+    ],
+    "e": "Sha’n, qadr-qimmat, ism kabi huquqlar egasidan ajralmaydi. Ular boshqa shaxsga berilmaydi va pul bilan o‘lchanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolik huquqini mustaqil huquq tarmog‘i sifatida ajratib turadigan mezon qaysi?",
+    "o": [
+     "O‘z predmeti va metodi",
+     "Faqat manbalar soni",
+     "Faqat subyektlar doirasi",
+     "Javobgarlik og‘irligi"
+    ],
+    "e": "Huquq tarmog‘i o‘ziga xos predmet (mulkiy va shaxsiy nomulkiy munosabatlar) hamda metod (taraflar tengligi) orqali ajratiladi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Norma mazmuni ↔ norma turi",
+    "pairs": [
+     [
+      "Mulkdor ashyosini sotish yoki hadya qilishga haqli",
+      "Vakolat beruvchi norma"
+     ],
+     [
+      "Sotuvchi tovarni kelishilgan muddatda topshirishi shart",
+      "Majburlovchi norma"
+     ],
+     [
+      "Huquqni suiiste’mol qilishga yo‘l qo‘yilmaydi",
+      "Taqiqlovchi norma"
+     ]
+    ]
+   },
+   {
+    "title": "Ma’no ↔ atama",
+    "pairs": [
+     [
+      "Davlat o‘rnatgan fuqarolik normalari majmui",
+      "Obyektiv huquq"
+     ],
+     [
+      "Kreditorning qarzni qaytarishni talab qilish imkoni",
+      "Subyektiv huquq"
+     ],
+     [
+      "Fuqarolik normalarini o‘rganuvchi bilimlar tizimi",
+      "Yuridik fan"
+     ]
+    ]
+   },
+   {
+    "title": "Belgi ↔ huquq tarmog‘i",
+    "pairs": [
+     [
+      "Davlat organi buyrug‘i bilan fuqaroga jarima solish",
+      "Ma’muriy huquq"
+     ],
+     [
+      "Bolani farzandlikka olish va uni tarbiyalash",
+      "Oila huquqi"
+     ],
+     [
+      "Qarz shartnomasi bo‘yicha foiz undirish",
+      "Fuqarolik huquqi"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyat ↔ himoya usuli",
+    "pairs": [
+     [
+      "Sud A.ni uyning qonuniy mulkdori deb e’tirof etdi",
+      "Huquqni tan olish"
+     ],
+     [
+      "Qo‘shni o‘zboshimcha qurgan devorni buzish talab qilindi",
+      "Avvalgi holatni tiklash"
+     ],
+     [
+      "Yetkazilmagan tovar tufayli ko‘rilgan zarar undirildi",
+      "Zararni undirish"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Qonun o‘xshashligi",
+    "b": "Norma bo‘lmasa, yaqin munosabat normasini qo‘llash",
+    "s": ""
+   },
+   {
+    "a": "Irodaning muxtorligi",
+    "b": "Munosabatga kirish-kirmaslikni shaxs o‘zi erkin hal qilishi",
+    "s": ""
+   },
+   {
+    "a": "Mulkiy mustaqillik",
+    "b": "O‘z boyligiga ega bo‘lib, u bilan javob bera olish",
+    "s": ""
+   },
+   {
+    "a": "Kichik tarmoq",
+    "b": "Bir necha yaqin institutni qamrab oluvchi normalar majmui",
+    "s": ""
+   },
+   {
+    "a": "Kodifikatsiya",
+    "b": "Normalarni yagona yaxlit qonunga tizimli birlashtirish",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyat fuqarolik huquqi tizimining qaysi qismi yoki kichik tarmog‘i normalari bilan hal etiladi?",
+    "cats": [
+     "Umumiy qism",
+     "Ashyoviy huquq",
+     "Majburiyat huquqi",
+     "Meros huquqi"
+    ],
+    "cards": [
+     {
+      "t": "A. uch yildan beri xabarsiz ketgan akasini sud orqali bedarak yo‘qolgan deb topishni so‘radi.",
+      "c": 0,
+      "e": "Fuqaroni bedarak yo‘qolgan deb topish shaxslar haqidagi qoidalarga kiradi. Fuqarolik huquqi subyektlari masalasi umumiy qismda o‘rganiladi.",
+      "s": ""
+     },
+     {
+      "t": "A. o‘g‘irlangan velosipedini bozordan sotib olgan shaxsdan uni qaytarib berishni talab qildi.",
+      "c": 1,
+      "e": "Mulkdorning ashyoni birovning noqonuniy egaligidan talab qilishi (vindikatsiya) ashyoviy huquqni himoya qilish usulidir.",
+      "s": ""
+     },
+     {
+      "t": "A. bilan kelishilgan ta’mirni pudratchi muddatida tugatmadi; A. kechiktirilgan har kun uchun penya talab qildi.",
+      "c": 2,
+      "e": "Pudrat shartnomasi va penya undirish shartnomaviy munosabatdir. U majburiyat huquqi normalari bilan hal etiladi.",
+      "s": ""
+     },
+     {
+      "t": "A. vasiyatnomada barcha mol-mulkini jiyaniga qoldirdi; uning mehnatga layoqatsiz turmush o‘rtog‘i majburiy ulush so‘radi.",
+      "c": 3,
+      "e": "Majburiy ulush vasiyat erkinligini cheklovchi meros huquqi institutidir. U mehnatga layoqatsiz yaqin qarindoshlarni himoya qiladi.",
+      "s": ""
+     },
+     {
+      "t": "A. ishonchnoma muddati tugaganini bilmay, vakil sifatida harakat qilishda davom etdi; uning vakolati bahslandi.",
+      "c": 0,
+      "e": "Vakillik va ishonchnoma qoidalari barcha bitim turlariga birdek tatbiq etiladi. Shu bois ular umumiy qismda joylashgan.",
+      "s": ""
+     },
+     {
+      "t": "A. va singlisi teng ulushda egalik qiladigan uyni natura holida bo‘lib, alohida kirish joyi qilishni so‘radi.",
+      "c": 1,
+      "e": "Umumiy ulushli mulkni bo‘lish mulk huquqi va boshqa ashyoviy huquqlar doirasidagi masaladir.",
+      "s": ""
+     },
+     {
+      "t": "Haydovchi ehtiyotsizlik bilan A.ning do‘koni vitrinasini sindirdi; A. ta’mir xarajatini undirishni talab qildi.",
+      "c": 2,
+      "e": "Zarar yetkazishdan kelib chiqadigan (delikt) munosabat shartnomadan tashqari majburiyat sifatida tartibga solinadi.",
+      "s": ""
+     },
+     {
+      "t": "A. vafotidan so‘ng uning qizi belgilangan olti oy ichida notariusga qolgan mol-mulkni qabul qilish haqida ariza berdi.",
+      "c": 3,
+      "e": "Merosni qabul qilish usuli va muddati meros huquqi normalarida belgilangan.",
+      "s": ""
+     },
+     {
+      "t": "A. qarzni to‘rt yil o‘tib talab qildi; qarzdor muddat o‘tganini aytib, da’voni rad etishni so‘radi.",
+      "c": 0,
+      "e": "Da’vo muddati instituti barcha turdagi talablarga taalluqli umumiy qoidadir. Shu sababli u umumiy qismga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "A. qo‘shni yer uchastkasi orqali o‘z hovlisiga piyoda o‘tish uchun cheklangan foydalanish huquqini o‘rnatishni so‘radi.",
+      "c": 1,
+      "e": "Begona uchastkadan cheklangan foydalanish huquqi servitut deb ataladi. U ashyoga nisbatan amal qiluvchi ashyoviy huquqdir.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Fuqarolik huquqining buzilgan huquqni tiklash va yetkazilgan zararni qoplash orqali namoyon bo‘ladigan funksiyasi qanday ataladi?",
+   "o": [
+    "Tarbiyaviy funksiya",
+    "Regulyativ funksiya",
+    "Himoya funksiyasi",
+    "Iqtisodiy funksiya"
+   ],
+   "c": 2,
+   "e": "Doktrinada fuqarolik huquqining regulyativ (tartibga soluvchi) va himoya (qo‘riqlash) funksiyalari ajratiladi. Buzilgan huquqni tiklash himoya funksiyasiga xos.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagilardan qaysi biri faqat fuqarolik huquqiga xos bo‘lmagan, umumhuquqiy prinsip hisoblanadi?",
+   "o": [
+    "Qonuniylik",
+    "Shartnoma erkinligi",
+    "Mulk daxlsizligi",
+    "Xususiy ishlarga aralashmaslik"
+   ],
+   "c": 0,
+   "e": "Qonuniylik barcha huquq tarmoqlariga xos. Shartnoma erkinligi, mulk daxlsizligi va xususiy ishlarga aralashmaslik esa fuqarolik qonunchiligining tarmoq negizlaridir.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Doktrinada fuqarolik huquqi tartibga soladigan mulkiy munosabatlar qanday ikki guruhga ajratiladi?",
+   "o": [
+    "Moliyaviy-budjet va soliq munosabatlari",
+    "Davlat mulki va xususiy mulk munosabatlari",
+    "Ichki va tashqi iqtisodiy aloqa munosabatlari",
+    "Egalik va tovar almashuvi munosabatlari"
+   ],
+   "c": 3,
+   "e": "Mulkiy munosabatlar statik (ashyolarga egalik, ashyoviy huquqlar) va dinamik (tovar almashuvi, majburiyatlar) guruhlarga bo‘linadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagi munosabatlardan qaysi biri fuqarolik huquqi bilan tartibga solinadi?",
+   "o": [
+    "Tuman hokimligining firmaga savdo ruxsatnomasi berishi",
+    "Tuman hokimligining firmadan mebel sotib olishi",
+    "Soliq organining firmaga moliyaviy sanksiya qo‘llashi",
+    "Yong‘in xavfsizligi xizmatining firmani tekshirishi"
+   ],
+   "c": 1,
+   "e": "Mebel xaridida hokimlik firma bilan teng taraf sifatida shartnoma tuzadi. Ruxsatnoma berish, sanksiya qo‘llash va tekshiruv esa hokimiyat va bo‘ysunuvga asoslangan munosabatlardir.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Oldi-sotdi shartnomasini tartibga soluvchi normalar majmui fuqarolik huquqi tizimida qaysi darajani tashkil etadi?",
+   "o": [
+    "Umumiy qism",
+    "Huquq kichik tarmog‘i",
+    "Alohida huquq tarmog‘i",
+    "Huquq instituti"
+   ],
+   "c": 3,
+   "e": "Oldi-sotdi normalari bir turdagi munosabatlarni tartibga soluvchi institutdir. U majburiyat huquqi kichik tarmog‘i doirasida joylashgan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Shartnoma erkinligi negizi quyidagi imkoniyatlardan qaysi birini o‘z ichiga olmaydi?",
+   "o": [
+    "Kontragentni o‘zi tanlash",
+    "Imperativ normaga zid shart belgilash",
+    "Shartnoma tuzish-tuzmaslikni hal qilish",
+    "Qonunda nazarda tutilmagan shartnoma tuzish"
+   ],
+   "c": 1,
+   "e": "Shartnoma erkinligi qonun doirasida amal qiladi. Shartnoma shartlari amalda bo‘lgan imperativ normalarga muvofiq bo‘lishi kerak.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolik huquqida fuqarolarning xatti-harakatiga nisbatan, qoida tariqasida, qaysi tamoyil amal qiladi?",
+   "o": [
+    "Faqat qonunda ruxsat etilgan narsa mumkin",
+    "Har bir harakat davlat roziligini talab qiladi",
+    "Qonunda taqiqlanmagan narsaning bari mumkin",
+    "Faqat ish muomalasi odati bilan belgilangan narsa mumkin"
+   ],
+   "c": 2,
+   "e": "Fuqarolik huquqi umumiy ruxsat beruvchi tamoyilga tayanadi: subyektlar qonunga zid bo‘lmagan har qanday harakatni amalga oshira oladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "O‘zbekiston Respublikasi Fuqarolik kodeksining birinchi va ikkinchi qismlari qaysi sanadan amalga kiritilgan?",
+   "o": [
+    "1997-yil 1-mart",
+    "1995-yil 21-dekabr",
+    "1996-yil 29-avgust",
+    "1998-yil 1-yanvar"
+   ],
+   "c": 0,
+   "e": "Birinchi qism 1995-yil 21-dekabrda, ikkinchi qism 1996-yil 29-avgustda qabul qilingan. Ikkala qism ham 1997-yil 1-martdan amalga kiritilgan.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolik huquqi himoya qiladigan nomoddiy ne’matlar, qoida tariqasida, qanday xususiyatga ega?",
+   "o": [
+    "Sotilishi va hadya qilinishi mumkin",
+    "Faqat yuridik shaxslarga tegishli bo‘ladi",
+    "Davlat ro‘yxatidan o‘tkazilgandan keyingina vujudga keladi",
+    "Begonalashtirilmaydi va boshqa usulda o‘tkazilmaydi"
+   ],
+   "c": 3,
+   "e": "Hayot, sog‘liq, sha’n, qadr-qimmat va ism kabi ne’matlar shaxsdan ajralmas. Ular begonalashtirilmaydi va boshqa shaxsga o‘tkazilmaydi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Fuqarolik huquqi normalarining katta qismi dispozitiv xususiyatga ega bo‘lib, taraflarga o‘z munosabatlarini kelishuv asosida belgilash imkonini beradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Dispozitivlik fuqarolik-huquqiy tartibga solishning o‘ziga xos belgisidir: ko‘p normalar taraflar boshqacha kelishmagan hollardagina qo‘llanadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Fuqarolik huquqlarini amalga oshirishda boshqa shaxslarning huquqlari va qonun bilan qo‘riqlanadigan manfaatlari buzilmasligi lozim.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Huquqni amalga oshirish erkinligi cheksiz emas. U boshqa shaxslarning huquq va manfaatlari bilan chegaralanadi, huquqni suiiste’mol qilishga yo‘l qo‘yilmaydi.",
+   "s": "FK 9-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "«Fuqarolik huquqi tizimi» va «fuqarolik qonunchiligi tizimi» bir xil ma’noni anglatuvchi tushunchalardir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Huquq tizimi normalar, institutlar va kichik tarmoqlarning ichki tuzilishidir. Qonunchilik tizimi esa normativ-huquqiy hujjatlar majmui va ularning ierarxiyasidir.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Mulk daxlsizligi negizi qonunda belgilangan asoslarda ham mulkni egasidan olib qo‘yishni butunlay istisno etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Daxlsizlik o‘zboshimchalik bilan mahrum qilishni taqiqlaydi. Qonunda nazarda tutilgan asoslarda va tartibda (masalan, rekvizitsiya, musodara) olib qo‘yish mumkin.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Fuqaro L. avtomobilni ishonchnoma asosida sotayotgan shaxsdan sotib oldi. Keyinchalik sobiq egasi K. sudda L.ni insofsiz xaridor deb atadi va u bitim paytida sotuvchining huquqi yo‘qligini bilganini da’vo qildi, ammo dalil keltirmadi. Bu turdagi nizoda qonun himoyani xaridorning insofliligiga bog‘lagan. Sud L.ning insofliligi masalasiga qanday yondashishi kerak?",
+   "o": [
+    "L. o‘z insofliligini hujjat bilan isbotlashi shart",
+    "L.ning insofliligi taxmin qilinadi, aksini K. isbotlaydi",
+    "Insoflilik masalasi sud tomonidan ko‘rilmaydi",
+    "Ishonchnoma bo‘lgani uchun L. avtomatik insofsiz hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Qonun himoyani insof va oqilonalikka bog‘lagan hollarda ishtirokchilarning insofliligi taxmin qilinadi. Uni rad etish uchun isbot yuki da’vogar zimmasida bo‘ladi.",
+   "s": "FK 9-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "«Suvsoz» davlat unitar korxonasi xususiy firma bilan quvur yetkazib berish shartnomasi tuzdi va to‘lovni olti oy kechiktirdi. Firma shartnomada belgilangan penyani talab qilganda korxona: «Biz davlat korxonasimiz, xususiy firma oldida penya to‘lamaymiz», deb javob berdi. Korxonaning bu pozitsiyasiga qanday baho beriladi?",
+   "o": [
+    "Asosli: davlat korxonasi xususiy firma oldida imtiyozga ega",
+    "Asosli: penya faqat jismoniy shaxslarga nisbatan qo‘llanadi",
+    "Asossiz: taraflar teng, javobgarlik umumiy asosda",
+    "Asossiz, chunki penya masalasini faqat hokimlik hal qiladi"
+   ],
+   "c": 2,
+   "e": "Fuqarolik munosabatida davlat korxonasi ham boshqa ishtirokchilar bilan teng. Shartnomada kelishilgan penya undan umumiy tartibda undiriladi.",
+   "s": "",
+   "l": 2
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "1-bob. «Biz teng emasmiz», degan platforma (davomi)",
+  "intro": "Ertasi kuni M.R.ning pochtasiga imzosiz konvert keldi: ichida «Bozorchi» serverlaridan ko‘chirilgan, N.Q.ning barcha sotuvlari aks etgan maxfiy jadval bor edi. Raqamlar sovuq haqiqatni ochdi: platforma ko‘zalarni xaridorga bir narxda sotib, N.Q.ga ancha kam pul o‘tkazgan, farqni esa «texnik yig‘im» deb yashirgan. B.T. jadvalni uzoq varaqladi-da: «Endi gap faqat tenglik haqida emas — zarar, himoya usullari va har bir huquqning asosi haqida», dedi. Shu payt S.O. hokimlikning yozma qarorini olib keldi, J.K. esa N.Q. haqida yangi video tayyorlayotganini e’lon qildi.",
+  "outro": "Kechqurun M.R.ga noma’lum raqamdan qo‘ng‘iroq bo‘ldi: «Jadvalni kim yuborganini bilaman — ertaga «Bozorchi» omborida kutaman».",
+  "qs": []
+ }
+}

@@ -1,0 +1,360 @@
+{
+ "mission": "m02",
+ "q": {
+  "m02a_0": {
+   "t": "P.O. logged in from an IP address in Almaty and, from the NurPay servers in Karshi, transferred money to 212 cards opened in Uzbek banks. This act is deemed committed on the territory of Uzbekistan.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 11(2)(b): if an act is committed outside the territory of Uzbekistan and its criminal consequences occur on the territory of Uzbekistan, it is deemed a crime committed on the territory of Uzbekistan. The money reached cards in Uzbek banks."
+  },
+  "m02a_1": {
+   "t": "P.O.'s act falls under point [[(b)]] of CC Art. 11(2): the act was committed [[outside]] the territory of Uzbekistan, and its criminal [[consequences]] occurred on the territory of [[Kazakhstan]].",
+   "iz": "Wrong fragment — \"Kazakhstan\". CC Art. 11(2)(b): if the criminal consequences of an act committed outside occurred \"on the territory of Uzbekistan\". P.O. acted from Almaty; the consequences arose on cards in Uzbek banks."
+  },
+  "m02a_2": {
+   "t": "P.O. is a Russian citizen and does not permanently reside in Uzbekistan; therefore he is liable for the transfers in the NurPay system only in cases provided for by an international treaty.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. CC Art. 12(3) concerns crimes committed by foreign citizens outside the territory of Uzbekistan. Under CC Art. 11(2)(b), P.O.'s act is deemed committed on the territory of Uzbekistan; citizenship is irrelevant (CC Art. 11(1))."
+  },
+  "m02a_3": {
+   "t": "For a crime committed aboard an aircraft registered at a [[port]] of Uzbekistan (as on the Tashkent–Istanbul flight), outside Uzbekistan and in a place that is not the territory of a [[foreign state]], liability is determined under [[international law]] (CC Art. 11, [[Part 3]]).",
+   "iz": "Wrong fragment — \"international law\". CC Art. 11(3): for a crime committed aboard an air, sea or river vessel flying the flag of Uzbekistan or registered at a port of Uzbekistan, in a place that is not the territory of a foreign state, a person is held liable \"under this Code\"."
+  },
+  "m02a_4": {
+   "t": "For the act in the NurPay case to be deemed committed on the territory of Uzbekistan, it is enough that it was begun, completed or interrupted here — all three circumstances are not required together.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 11(2)(a): if the act was \"begun, completed or interrupted\" on the territory of Uzbekistan — the circumstances are joined by \"or\", one is enough."
+  },
+  "m02a_5": {
+   "t": "On the night of 03.02, P.O. made numerous transfers to 212 cards. If an act consists of [[several]] acts and [[part]] of it occurred in Uzbekistan, then under point [[(c)]] of CC Art. 11(2) it is deemed committed [[on the territory of Uzbekistan]].",
+   "iz": "Wrong fragment — (c). This situation is covered by CC Art. 11(2)(d): the act consists of several acts or is committed together with other acts, and part of it occurred in Uzbekistan. Point (c) is where the act is committed in Uzbekistan and its consequences occur abroad."
+  },
+  "m02a_6": {
+   "t": "In the case of P.O.'s transfers, the following rule also applies: if under an article of the Code the crime is deemed completed upon the occurrence of criminal consequences, the time of the crime is the moment the action began.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. CC Art. 13(1): for a crime completed upon the occurrence of criminal consequences, \"the moment the criminal consequences occurred\" is deemed the time of the crime. The moment of the action applies to offences completed by the action itself (formal elements)."
+  },
+  "m02a_7": {
+   "t": "In P.O.'s case: for a crime completed by consequences, the time of the crime is the moment [[the judgment was delivered]], and for one completed by the action — the moment [[the act was performed]] (CC [[Art. 13]], [[Part 1]]).",
+   "iz": "Wrong fragment — \"the judgment was delivered\". CC Art. 13(1): for a crime completed upon the occurrence of criminal consequences, \"the moment the criminal consequences occurred\" is deemed the time of the crime. The time of the judgment does not determine the applicable law."
+  },
+  "m02a_8": {
+   "t": "Suppose a law that entered into force after 03.02.2026 made the sanction of Art. 169(4) harsher. Even if P.O. is sentenced after that law, the new sanction is not applied to his act of that night.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 13(1): punishability is determined by the law in force at the time of the act; CC Art. 13(3): a law increasing punishment has no retroactive effect. The date of the judgment does not change this rule."
+  },
+  "m02a_9": {
+   "t": "A rule relevant to every person in the NurPay case: a law [[mitigating]] punishment has [[retroactive]] effect and applies even to persons who have [[already served]] their sentence, if they are still deemed to have [[no criminal record]].",
+   "iz": "Wrong fragment — \"no criminal record\". CC Art. 13(2): a mitigating law also applies to persons serving or having served a sentence \"if they still have a criminal record\"."
+  },
+  "m02b_0": {
+   "t": "IP analysis: P.O. logged in on 03.02.2026 at 01:12 from Almaty, the NurPay servers are in Karshi, and the money reached 212 cards opened in Uzbek banks. What is the correct basis for holding P.O. liable under the CC?",
+   "o": [
+    "CC Art. 11(2)(b): committed outside, consequences in Uzbekistan",
+    "CC Art. 11(2)(c): committed in Uzbekistan, consequences outside",
+    "CC Art. 12(3): foreigner outside — only under a treaty",
+    "CC Art. 12(1): outside, not punished by a foreign court judgment"
+   ],
+   "iz": "CC Art. 11(2)(b): the act was committed outside the territory of Uzbekistan (Almaty) and its criminal consequences occurred on the territory of Uzbekistan — this is a crime committed in Uzbekistan. CC Art. 12 applies only to crimes committed outside the territory."
+  },
+  "m02b_1": {
+   "t": "B.S. is a citizen of Uzbekistan; on 03.02.2026 he left for Almaty and is wanted. Kazakhstan requests his extradition in order to \"try him in its own court\" for an act it suspects he committed in Almaty. Assume the international treaty provides no other rule. Which answer is correct?",
+   "o": [
+    "Extradited: while wanted, he is on the territory of Kazakhstan",
+    "Extradited if the court of Kazakhstan delivers its judgment first",
+    "Not extradited: as a citizen he is protected by CC Art. 12(2)",
+    "Not extradited, but only if the act is grave or especially grave"
+   ],
+   "iz": "CC Art. 12(2): a citizen of Uzbekistan may not be extradited for a crime committed on the territory of a foreign state unless otherwise provided by international treaties or agreements. Whereabouts, a foreign judgment or the category of the crime do not change this ban."
+  },
+  "m02b_2": {
+   "t": "Suppose: while in Almaty, B.S. committed a separate crime on the territory of Kazakhstan and was punished by a judgment of a Kazakh court. After returning to Uzbekistan, will he be held liable under the CC for that very act?",
+   "o": [
+    "Yes: a citizen is liable under the CC in any case (Art. 12(1))",
+    "No: he was punished by that state's court judgment (CC Art. 12(1))",
+    "Yes: if the act is directed against Uzbekistan's interests (Art. 12(3))",
+    "No: but only if there is a treaty with Kazakhstan (Art. 12(2))"
+   ],
+   "iz": "CC Art. 12(1): citizens of Uzbekistan are liable under the CC for a crime committed on another state's territory \"unless they have been punished by a judgment of a court of that state\". B.S. was punished — he is not held liable. Art. 12(3) concerns foreigners; Art. 12(2) concerns extradition."
+  },
+  "m02b_3": {
+   "t": "P.O.'s defence counsel: \"My client is a Russian citizen, has lived in Almaty since 2019 and has not come to Uzbekistan — a court of Uzbekistan cannot try him.\" Taking the IP and bank data into account, which conclusion is correct?",
+   "o": [
+    "Citizenship is irrelevant: the CC applies to a crime on the territory of Uzbekistan",
+    "Counsel is right: a foreigner is liable only under a treaty",
+    "Counsel is right, because P.O. does not permanently reside in Uzbekistan (Art. 12(1))",
+    "The issue is resolved not under the CC but under international law (Art. 11(4))"
+   ],
+   "iz": "CC Art. 11(1): a person who commits a crime on the territory of Uzbekistan is held liable under this Code; since the consequences occurred in Uzbekistan, the act was committed on this territory (Art. 11(2)(b)). International law applies only in the cases of Art. 11(4) (for example, immunity)."
+  },
+  "m02b_4": {
+   "t": "Suppose: in Almaty, P.O. stole money only from a Kazakh bank, and the act has no connection whatsoever with Uzbekistan. Later he came to Tashkent. Is he liable under the CC for this act?",
+   "o": [
+    "Yes: because he was apprehended in Uzbekistan (CC Art. 11(1))",
+    "Yes: if the court of Kazakhstan did not punish him (CC Art. 12(1))",
+    "No: the CC never applies to a foreign citizen (CC Art. 12(2))",
+    "Only if provided for by an international treaty (CC Art. 12(3))"
+   ],
+   "iz": "CC Art. 12(3): foreign citizens are held liable under the CC for crimes committed outside the territory of Uzbekistan only in cases provided for by international treaties or agreements. Art. 12(1) (\"if not punished\") concerns citizens and permanently resident stateless persons."
+  },
+  "m02b_5": {
+   "t": "Suppose: P.O. is a stateless person who permanently resides in Uzbekistan and committed in Almaty a crime unconnected with Uzbekistan. How is his liability under the CC decided?",
+   "o": [
+    "Art. 12(3): only in cases provided for by an international treaty",
+    "Art. 11: always, since his permanent residence is in Uzbekistan",
+    "Art. 12(1): if not punished by a judgment of a court of that state",
+    "Art. 12(2): as a non-citizen he is necessarily extradited"
+   ],
+   "iz": "CC Art. 12(1): stateless persons permanently residing in Uzbekistan are equated with citizens: for a crime committed on the territory of another state they are liable under the CC if not punished by a judgment of a court of that state. Art. 12(3) is for stateless persons not permanently residing and for foreign citizens."
+  },
+  "m02b_6": {
+   "t": "B.S. deleted the server logs on 03.02.2026 at 03:40 from his home, before leaving for Almaty. The defence: \"He is now in Kazakhstan; the law applicable to him is not the law of Uzbekistan but the law of the place where he stays.\" Which conclusion is correct?",
+   "o": [
+    "Correct: only Art. 12(1) applies to a citizen staying abroad",
+    "Incorrect: the act was committed in Uzbekistan, Art. 11(1) applies",
+    "Correct: the law of the state of stay applies to a wanted person",
+    "Incorrect, but only if Kazakhstan has not delivered a judgment (Art. 12)"
+   ],
+   "iz": "CC Art. 11(1): a person who commits a crime on the territory of Uzbekistan is liable under the CC. Leaving abroad after committing the act does not change the applicable law; CC Art. 12 concerns only crimes committed outside the territory."
+  },
+  "m02b_7": {
+   "t": "P.O.'s defence counsel: \"The law in force at the time the case is heard in court applies.\" Which law determines the criminality and punishability of P.O.'s act?",
+   "o": [
+    "The law in force when the judgment is delivered",
+    "The law in force when the criminal case was opened",
+    "The law in force at the time the act was committed",
+    "The law in force in the state where the person was apprehended"
+   ],
+   "iz": "CC Art. 13(1): the criminality and punishability of an act are determined by the law in force at the time the act was committed. A departure from this is possible only through the retroactive effect of a mitigating law (CC Art. 13(2))."
+  },
+  "m02c_0": {
+   "t": "Technical report: login from an IP address in Almaty, user — P. Orlov (Russian passport), NurPay servers in Karshi, money reached 212 cards in Uzbek banks. Which statements about P.O.'s liability are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "The criminal consequences occurred on Uzbek cards — CC Art. 11(2)(b)",
+    "P.O. not permanently residing in Uzbekistan excludes the CC (Art. 12(3))",
+    "Citizenship is irrelevant: a crime on the territory of Uzbekistan — CC Art. 11(1)",
+    "Act in Uzbekistan, consequences outside — CC Art. 11(2)(c)",
+    "Since the IP address is in Almaty, the case is decided only under Kazakh law"
+   ],
+   "iz": "CC Art. 11(1) (any person who commits a crime on the territory of Uzbekistan is liable under the CC) and Art. 11(2)(b) (action outside, consequences in Uzbekistan). Point (c) is the reverse situation; Art. 12(3) concerns crimes outside the territory."
+  },
+  "m02c_1": {
+   "t": "B.S. is a citizen of Uzbekistan who left for Almaty on 03.02.2026; P.O. is a Russian citizen who has lived in Almaty since 2019. Kazakhstan requests the extradition of B.S. for an act it suspects he committed in Almaty (the treaty provides no other rule). Which statements are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "As a citizen of Uzbekistan, B.S. is not extradited to Kazakhstan",
+    "Since B.S. is now in Almaty, CC Art. 12(3) applies to him",
+    "P.O.'s residence in Almaty does not exclude liability in this case",
+    "P.O. can be held liable under the CC only with Russia's consent",
+    "If B.S. committed a crime abroad and was punished there, the CC does not apply"
+   ],
+   "iz": "CC Art. 12(2): a citizen is not extradited unless the treaty provides otherwise. CC Art. 11: a foreign citizen is also liable for a crime committed in Uzbekistan. CC Art. 12(1): the CC does not apply to a citizen punished by a judgment of that state for a crime committed abroad. Art. 12(3) concerns foreign citizens."
+  },
+  "m02c_2": {
+   "t": "Bank statement: the first transfer order at 23:58:41 on 02.02.2026 (test, 1 UZS), main transfers 03.02.2026 01:12–04:55, the last transfer reached the card at 04:57:03. Which statements about the time of the crime are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "For a crime completed by consequences, the time is the moment the consequences occurred",
+    "For a crime completed by the action — the moment the act was performed",
+    "For a crime completed by the action — the moment of consequences (04:57:03)",
+    "For a crime completed by consequences — the moment of the first order (23:58:41)",
+    "For any crime, the time is deemed the day the criminal case was opened"
+   ],
+   "iz": "CC Art. 13(1): for a crime completed by an action (omission), the time of the crime is the moment the socially dangerous act was performed, and for a crime completed by criminal consequences, the moment the consequences occurred. Swapping the criteria or taking the date the case was opened is wrong."
+  },
+  "m02c_3": {
+   "t": "P.O.'s defence counsel: \"Even if the punishment for theft is increased in the future, this will not apply to my client.\" In which part of CC Art. 13 is it established that a law increasing punishment has no retroactive effect? (number only)",
+   "iz": "CC Art. 13(3): a law that criminalises an act, increases punishment or otherwise worsens the position of a person has no retroactive effect. Part 1 — the law at the time of the act; Part 2 — retroactive effect of a mitigating law.",
+   "u": "part"
+  },
+  "m02c_4": {
+   "t": "B.S. was born on 20.01.2010. He wrote the \"NurLoader\" program on 12.01.2026. If this act is an offence completed upon commission of the action, how many full years old was B.S. at the time of the crime? (number only)",
+   "iz": "CC Art. 13(1): for an offence completed by the action, the moment the socially dangerous act was performed (12.01.2026) is the time of the crime. B.S., born on 20.01.2010, turned 16 on 20.01.2026, so on 12.01.2026 he was 15 (age threshold — CC Art. 17).",
+   "u": "years old"
+  },
+  "m02c_5": {
+   "t": "Which evidence proves that the criminal consequences of P.O.'s act occurred on the territory of Uzbekistan?",
+   "iz": "m02e1 — IP analysis: the login was from Almaty, but the money reached 212 cards \"opened in Uzbek banks\" and the servers are in Karshi — this is the decisive fact for CC Art. 11(2)(b). m01e1 only says that money was transferred to 212 cards, without indicating where the cards are; m02e3 gives only the times."
+  },
+  "m02c_6": {
+   "t": "Which evidence records the fact needed to decide the extradition of B.S. to Kazakhstan?",
+   "iz": "m02e2 — citizenship certificate: B.S. is a citizen of Uzbekistan; Kazakhstan requests his extradition. CC Art. 12(2): a citizen of Uzbekistan is not extradited unless the treaty provides otherwise."
+  },
+  "m02c_7": {
+   "t": "In the NurPay case, B.S. wrote the program in Uzbekistan, P.O. logged into the system from Almaty, the money reached Uzbek cards, and the logs were deleted in Uzbekistan. Which point of CC Art. 11(2) covers the situation where an act consists of several acts or is committed together with other acts, and part of it occurred in Uzbekistan?",
+   "o": [
+    "CC Art. 11(2)(a)",
+    "CC Art. 11(2)(b)",
+    "CC Art. 11(2)(c)",
+    "CC Art. 11(2)(d)"
+   ],
+   "iz": "CC Art. 11(2)(d): if an act consists of several acts or is committed together with other acts, and part of it occurred on the territory of Uzbekistan, it is deemed a crime committed on the territory of Uzbekistan. (a) — begun, completed or interrupted in Uzbekistan; (b) — committed outside, consequences in Uzbekistan; (c) — committed in Uzbekistan, consequences outside."
+  },
+  "m02d_0": {
+   "t": "P.O. logged in from Almaty, and the money reached 212 cards in Uzbek banks — which state's law applies?",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 11(2)(b): the act outside, the criminal consequences occurred in Uzbekistan — a crime committed on the territory of Uzbekistan.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_1": {
+   "t": "B.S. deleted the logs on 03.02.2026 at 03:40 from home and then left for Almaty — which law applies?",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 11(1): a person who commits a crime on the territory of Uzbekistan is liable under the CC; leaving abroad afterwards does not change this.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_2": {
+   "t": "Kazakhstan requests the extradition of B.S., a citizen of Uzbekistan, for an act it suspects he committed in Almaty; the international treaty provides no other rule",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 12(2): a citizen of Uzbekistan may not be extradited unless otherwise provided by an international treaty.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_3": {
+   "t": "Assumption: B.S. committed a separate crime in Almaty and was not punished by a judgment of a Kazakh court",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 12(1): a citizen of Uzbekistan is liable under the CC for a crime on the territory of another state if not punished by a judgment of a court of that state.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_4": {
+   "t": "From 01.05.2026, correctional labour was removed from the sanction of Art. 107; J.E.'s act is assessed under Art. 107",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 13(2): a law mitigating punishment has retroactive effect — the new wording applies to J.E.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_5": {
+   "t": "Assumption: J.E. was sentenced under Art. 107 and has served the sentence, but still has a criminal record",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 13(2): a mitigating law also applies to persons serving or having served a sentence if they still have a criminal record.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_6": {
+   "t": "From 01.05.2026, the lower limit of the sanction of Art. 169(4) was raised from 8 to 10 years; P.O.'s judgment is in September",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 13(3): a law increasing punishment is not retroactive — the 8–15-year sanction in force at the time of the act applies to P.O.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02d_7": {
+   "t": "Assumption: from 01.05.2026, a new offence of cryptocurrency exchange was introduced — as applied to F.T.'s act of 03.02.2026",
+   "o": [
+    "CC Art. 11 — on the territory of Uzbekistan",
+    "CC Art. 12 — outside the territory",
+    "CC Art. 13(2) — retroactive",
+    "CC Art. 13(3) — not retroactive"
+   ],
+   "iz": "CC Art. 13(3): a law criminalising an act has no retroactive effect; F.T.'s act is assessed only under the CC in force on 03.02.2026.",
+   "ttl": "Sort each situation by the decisive rule (with the m02e4 case condition)"
+  },
+  "m02z_0": {
+   "t": "Case condition: from 01.05.2026, the sanction of Art. 169(4) was changed from \"eight to fifteen years\" to \"ten to fifteen years\". On the night of 03.02.2026, P.O. transferred 3 840 000 000 UZS to 212 cards; the act is assessed under Art. 169(4)(a), and the judgment will be delivered in September 2026. What is the lower limit of the sanction the court will apply, in years? (number only)",
+   "iz": "CC Art. 13(1): punishability is determined by the law in force at the time of the act; CC Art. 13(3): a law increasing punishment is not retroactive. Raising the lower limit from 8 to 10 years is an increase, so even though the judgment is in September, the 8–15-year sanction applies.",
+   "u": "years"
+  },
+  "m02z_1": {
+   "t": "Case condition: from 01.05.2026, correctional labour was removed from the sanction of Art. 107, leaving the fine and compulsory community service. J.E.'s act of 03.02.2026 is assessed under Art. 107; the judgment is in September 2026. Which of these punishments may the court impose on J.E.?",
+   "o": [
+    "Only a fine or compulsory community service — the new law is retroactive",
+    "Fine, compulsory community service or correctional labour — the law at the time of the act",
+    "Correctional labour, because it was known to J.E. at the time of the act",
+    "Under the wording J.E. chooses — both laws apply equally"
+   ],
+   "iz": "CC Art. 13(2): a law that mitigates punishment or otherwise improves the position of a person has retroactive effect. Removing a harsher type of punishment (correctional labour) from the sanction improves J.E.'s position, so the new wording applies to him. The law at the time of the act (Art. 13(1)) here gives way to the milder law. In the system of punishments in CC Art. 43, correctional labour is listed after compulsory community service as a harsher punishment."
+  },
+  "m02z_2": {
+   "t": "All evidence: P.O. (Russian citizen) logged in from Almaty and transferred the money to Uzbek cards; B.S. (citizen of Uzbekistan) left for Almaty, and Kazakhstan requests his extradition for an act it suspects he committed in Almaty; under the case condition, from 01.05.2026 the lower limit of Art. 169(4) was raised and correctional labour was removed from Art. 107; the judgment is in September. Which conclusions are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "P.O. is liable under the CC: consequences in Uzbekistan — Art. 11(2)(b)",
+    "The new wording of Art. 169(4) applies to P.O., since the judgment is in September",
+    "The new wording of Art. 107 applies to J.E.; correctional labour is not imposed",
+    "B.S. is extradited to Kazakhstan, since he is now wanted in Almaty",
+    "P.O. is liable under the CC only if there is a treaty with Russia"
+   ],
+   "iz": "P.O. — CC Art. 11(2)(b); the new harsher wording does not apply to him (CC Art. 13(3)). J.E. — the mitigating law is retroactive (CC Art. 13(2)). B.S., as a citizen, is not extradited (CC Art. 12(2)); the treaty requirement (Art. 12(3)) concerns only crimes outside the territory."
+  },
+  "m02z_3": {
+   "t": "Assumption different from the case condition: J.E. was sentenced under Art. 107 in April 2026 to two years of correctional labour and is serving the sentence. From 01.05.2026, correctional labour was removed from the sanction of Art. 107. Does the new law apply to J.E.?",
+   "o": [
+    "No: the judgment was delivered and entered into force before the law took effect",
+    "No: the new law applies only to acts after 01.05.2026",
+    "Yes, but only after the sentence is fully served and the record has expired",
+    "Yes: a mitigating law applies even to a judgment under execution"
+   ],
+   "iz": "CC Art. 13(2): a law mitigating punishment extends to persons who committed the relevant acts before its entry into force, \"including persons serving or having served a sentence, if they still have a criminal record\". The judgment's entry into force does not prevent this."
+  }
+ },
+ "ev": {
+  "m02e1": {
+   "tur": "Technical report",
+   "sarlavha": "IP address analysis",
+   "matn": "The login was made on 03.02.2026 at 01:12 (Tashkent time) from IP address 185.44.xx.xx in Almaty, Kazakhstan. The NurPay servers are in Karshi. The money reached 212 cards opened in Uzbek banks. User: P. Orlov (Russian passport)."
+  },
+  "m02e2": {
+   "tur": "Certificate",
+   "sarlavha": "Citizenship of the persons",
+   "matn": "Pavel Orlov — citizen of the Russian Federation, has lived in Almaty since 2019, does not permanently reside in Uzbekistan.\nBotir Sodiqov — citizen of Uzbekistan, left for Almaty on 03.02.2026, wanted.\nThe Kazakh side requests the extradition of B.S. to \"try him in its own court\"."
+  },
+  "m02e3": {
+   "tur": "Bank statement",
+   "sarlavha": "First and last transfer",
+   "matn": "First transfer order: entered into the system on 02.02.2026 at 23:58:41 (test, 1 UZS).\nMain transfers: 03.02.2026 01:12–04:55.\nLast transfer reached the card at: 03.02.2026 04:57:03."
+  },
+  "m02e4": {
+   "tur": "Training condition",
+   "sarlavha": "Change in the law (case condition)",
+   "matn": "CASE CONDITION (hypothetical): by a law in force from 01.05.2026, the sanction of Part four of Article 169 was changed from \"eight to fifteen years\" to \"ten to fifteen years\". The same law removed correctional labour from the sanction of Article 107 (the fine and compulsory community service remain). The judgment in the case will be delivered in September 2026. This condition applies only to the cases of seminar 02; in later seminars the current text of the CC applies."
+  }
+ },
+ "case": {
+  "oldin": [
+   "The money was transferred to 212 cards; A.K. was publicly accused.",
+   "The deputy hokim asked to have his nephew removed from the case.",
+   "The prosecutor's 4 proposals turned out to contradict the principles."
+  ],
+  "vazifa": "Who committed the crime, where and when? Which state's law, and the law of which time, applies (Arts. 11–13)?"
+ }
+}

@@ -1,0 +1,403 @@
+{
+ "mission": "m04",
+ "q": {
+  "m04a_0": {
+   "typ": "tf",
+   "t": "O‘tkazmalarni bajarishda P.O. NurPay xodimlarining hech biriga murojaat qilmagan: tizimga kirib, pulni avtomatik skript bilan ular bilmagan holda o‘tkazgan. Bu usul 168-m. dagi emas, 169-m. dagi talon-toroj shakliga mos keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. JK 169-m. 1-q.: o‘g‘rilik — o‘zganing mol-mulkini yashirin ravishda talon-toroj qilish. JK 168-m. 1-q.: firibgarlikda mulk aldash yoki ishonchni suiiste’mol qilish yo‘li bilan qo‘lga kiritiladi — mulkni aldangan shaxs o‘zi topshiradi. m04e1: mulk egasi va xodimlar o‘tkazmaga rozilik bermagan va uni ko‘rmagan."
+  },
+  "m04a_1": {
+   "typ": "err",
+   "t": "O‘g‘rilik — o‘zganing mol-mulkini [[yashirin]] ravishda talon-toroj qilish; P.O. NurPay tizimiga [[ruxsatsiz]] kirgani uchun uning qilmishida 169-m. [[3-q.]] [[«g»]] bandi belgisi ham mavjud.",
+   "iz": "Xato bo‘lak — «g». Qonunga xilof ravishda (ruxsatsiz) axborot tizimiga kirib yoki undan foydalanib o‘g‘rilik — JK 169-m. 3-q. «b» bandi. 3-q. «g» — neft va gaz quvurlarida sodir etilgan o‘g‘rilik.",
+   "c": 3
+  },
+  "m04a_2": {
+   "typ": "tf",
+   "t": "D.R. fishing xatiga aldanib login-parolini bergani sababli, P.O. qilmishi 168-m. 3-q. «v» bo‘yicha axborot tizimidan foydalanib firibgarlik deb baholanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Aldash mulkni topshirishga emas, faqat tizimga kirish vositasini (login-parol) qo‘lga kiritishga qaratilgan; pulni hech kim ixtiyoriy topshirmagan, u yashirin olingan. Shu sabab JK 168-m. 3-q. «v» (2026-yil tahriri) emas, JK 169-m. 3-q. «b» (ruxsatsiz axborot tizimiga kirib) belgisi mavjud."
+  },
+  "m04a_3": {
+   "typ": "err",
+   "t": "[[Juda ko‘p miqdordagi]] firibgarlik 168-m. [[4-q.]] bo‘yicha sakkiz yildan [[o‘n besh]] yilgacha ozodlikdan mahrum qilish bilan, xuddi shunday o‘g‘rilik esa 169-m. [[4-q.]] bo‘yicha jazolanadi.",
+   "iz": "Xato bo‘lak — «o‘n besh». JK 168-m. 4-q. (2026-yil tahriri): juda ko‘p miqdordagi firibgarlik uchun sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish (yoki BHMning 400–600 baravari jarima). Sakkiz yildan o‘n besh yilgacha — JK 169-m. 4-q. sanksiyasi.",
+   "c": 2
+  },
+  "m04a_4": {
+   "typ": "tf",
+   "t": "U.Q. 03.02.2026 02:05 da «qizil» signalni ko‘rib, lavozim yo‘riqnomasida shart qilingan xabarni bermagan — uning xulq-atvori qilmishning harakatsizlik shakliga kiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. JK 14-m. 1-q.: qilmish — harakat yoki harakatsizlik. JK «Atamalarning huquqiy ma’nosi»: harakatsizlik — bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va sust xulq-atvor (m03e3: xabar berish majburiyati yo‘riqnomada yozilgan)."
+  },
+  "m04a_5": {
+   "typ": "err",
+   "t": "Ancha miqdor — BHMning [[ellik]] baravaridan [[uch yuz]] baravarigacha, ko‘p miqdor — uch yuz baravaridan [[besh yuz]] baravarigacha, juda ko‘p miqdor esa [[besh yuz]] baravari va undan ortiq miqdor.",
+   "iz": "Xato bo‘lak — «ellik». JK «Atamalarning huquqiy ma’nosi»: ancha miqdor — BHMning yuz baravaridan uch yuz baravarigacha. Bu chegaralar JK 169-m. 2-q. «b», 3-q. «v», 4-q. «a» bandlarini ajratadi.",
+   "c": 0
+  },
+  "m04a_6": {
+   "typ": "tf",
+   "t": "3 840 000 000 so‘m zarar yetkazilgani uchun P.O. qilmishi zarar miqdori bo‘yicha 169-m. 3-q. «v» (ko‘p miqdorda) bandi bilan malakalanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Ko‘p miqdor — BHMning 300 baravaridan 500 baravarigacha; 500 baravari va undan ortig‘i — juda ko‘p miqdor (JK «Atamalarning huquqiy ma’nosi»). m04e1 zararni juda ko‘p miqdor deb belgilaydi — JK 169-m. 4-q. «a»."
+  },
+  "m04a_7": {
+   "typ": "err",
+   "t": "P.O. qilmishida 212 kartaga o‘tkazilgan [[pul mablag‘lari]] — jinoyat [[obyekti]], D.R. login-paroli va A.K. [[apparat tokeni]] esa jinoyat [[vositasi]] hisoblanadi.",
+   "iz": "Xato bo‘lak — «obyekti». Pul mablag‘lari — tajovuz predmeti (JK 169-m. 1-q.dagi «o‘zganing mol-mulki»); obyekt — X bob (O‘zgalar mulkini talon-toroj qilish) qo‘riqlaydigan mulkiy munosabatlar. Login-parol va token — tizimga kirish uchun ishlatilgan vosita.",
+   "c": 1
+  },
+  "m04a_8": {
+   "typ": "tf",
+   "t": "Agar P.O. yetkazilgan zararni to‘liq qoplasa, 168-m. dagi kabi 169-m. ham ozodlikdan mahrum qilish va ozodlikni cheklash qo‘llanilmasligini nazarda tutadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Zarar qoplanganda ozodlikni cheklash va ozodlikdan mahrum qilish qo‘llanilmasligi haqidagi qoida JK 168-m. oxirgi qismida bor, JK 169-m. da esa bunday qism yo‘q. Shuning uchun 168/169 ni to‘g‘ri ajratish jazo uchun hal qiluvchi."
+  },
+  "m04a_9": {
+   "typ": "err",
+   "t": "Harakatsizlik — shaxsning [[normativ hujjatlarda]] bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va [[faol]] xulq-atvori; [[qilmish]] harakat yoki [[harakatsizlik]] shaklida bo‘ladi.",
+   "iz": "Xato bo‘lak — «faol». JK «Atamalarning huquqiy ma’nosi»: harakatsizlik — ongli va SUST xulq-atvor; ongli va faol xulq-atvor — harakat. JK 14-m. 1-q.: qilmish harakat yoki harakatsizlik shaklida bo‘ladi.",
+   "c": 1
+  },
+  "m04b_0": {
+   "typ": "mc",
+   "t": "P.O. D.R. login-paroli va A.K. tokeni bilan NurPay tizimiga kirib, hech kim ko‘rmagan va rozilik bermagan holda skript orqali 3 840 000 000 so‘mni 212 kartaga o‘tkazdi (BHM — 412 000 so‘m). Qilmish eng og‘ir belgisiga ko‘ra qaysi norma bilan malakalanadi?",
+   "o": [
+    "169-m. 4-q. «a» — juda ko‘p miqdordagi o‘g‘rilik",
+    "168-m. 4-q. «a» — juda ko‘p miqdordagi firibgarlik",
+    "169-m. 3-q. «b» — axborot tizimiga ruxsatsiz kirib o‘g‘rilik",
+    "167-m. 3-q. «g» — kompyuter texnikasi vositalaridan foydalanib o‘zlashtirish"
+   ],
+   "iz": "Usul — yashirin olish (JK 169-m. 1-q.); 3 840 000 000 : 412 000 ≈ 9 320 BHM — juda ko‘p miqdor: eng og‘ir belgi JK 169-m. 4-q. «a». 169-m. 3-q. «b» belgisi ham bor, lekin u yengilroq qism; 168-m. — aldash bilan qo‘lga kiritish; 167-m. — aybdorga ishonib topshirilgan mulk, P.O. ga pul topshirilmagan."
+  },
+  "m04b_1": {
+   "typ": "mc",
+   "t": "Tergovchi: «D.R. fishing xatiga aldangan, demak P.O. qilmishi firibgarlik». Quyidagilardan qaysi biri bu fikrni rad etadi?",
+   "o": [
+    "Firibgarlikda jabrlanuvchi faqat jismoniy shaxs bo‘ladi, NurPay esa tashkilot",
+    "Aldash mulkni topshirishga emas, tizimga kirish vositasini olishga qaratilgan",
+    "D.R. login-parolni ixtiyoriy bergani uchun mulk egasi rozi deb hisoblanadi",
+    "Aldov 28.01 da, pul esa 03.02 da olingan, shu sabab ular bog‘lanmagan"
+   ],
+   "iz": "Firibgarlikda aldangan shaxs mulkni o‘zi topshiradi (JK 168-m. 1-q.). m04e1: mulk egasi va xodimlar o‘tkazmani ko‘rmagan, rozilik bermagan — pul yashirin olingan (JK 169-m. 1-q.). Login-parolni berish mulkni topshirish emas; JKda jabrlanuvchini jismoniy shaxs bilan cheklovchi qoida yo‘q."
+  },
+  "m04b_2": {
+   "typ": "mc",
+   "t": "m04e2 bo‘yicha R.X. sumkasidan 4 ta zaxira server diski (ombordan olib chiqilmagan), cho‘ntagidan omborga kirish uchun ishlatilgan kalit nusxasi topildi. Tarkib elementlari to‘g‘ri ajratilgan qatorni tanlang.",
+   "o": [
+    "Disklar — tajovuz obyekti, kalit nusxasi — tajovuz predmeti",
+    "Kalit nusxasi — tajovuz predmeti, disklar — jinoyat vositasi",
+    "Disklar — tajovuz predmeti, kalit nusxasi — jinoyat vositasi",
+    "Disklar — tajovuz predmeti, kalit nusxasi — tajovuz obyekti"
+   ],
+   "iz": "Predmet — tajovuz bevosita qaratilgan moddiy narsa (disklar); vosita — jinoyatni sodir etishni osonlashtiruvchi narsa (kalit nusxasi — kirish uchun). Obyekt — narsa emas, qonun qo‘riqlaydigan ijtimoiy munosabat (JK 14-m. 2-q.: qo‘riqlanadigan obyektlar)."
+  },
+  "m04b_3": {
+   "typ": "mc",
+   "t": "R.X. qo‘lida 60 sm metall quvur bo‘lgan (m04e2). Faraz qiling: R.X. shu quvur bilan J.E. ga qasddan badanga o‘rtacha og‘ir shikast yetkazgan bo‘lsa, qurol ishlatish belgisi qaysi bandda nazarda tutilgan?",
+   "o": [
+    "104-m. 2-q. «l» — qurol sifatida ashyo ishlatib",
+    "109-m. 2-q. «v» — qurol sifatida ashyo ishlatib",
+    "105-m. 2-q. «l» — qurol sifatida ashyo ishlatib",
+    "105-m. 2-q. «m» — qurol sifatida ashyo ishlatib"
+   ],
+   "iz": "O‘rtacha og‘ir shikast — JK 105-m.; «qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni ishlatib» — JK 105-m. 2-q. «m». 105-m. 2-q. «l» — o‘ta xavfli retsidivist tomonidan; 104-m. 2-q. «l» — og‘ir shikast uchun, 109-m. 2-q. «v» — yengil shikast uchun."
+  },
+  "m04b_4": {
+   "typ": "mc",
+   "t": "B.S. 03.02.2026 03:40 da uyidan NurPay server loglarini o‘chirdi. Uni 278⁴-m. 1-q. bo‘yicha javobgarlikka tortish uchun obyektiv tomonning qaysi belgisi albatta aniqlanishi shart?",
+   "o": [
+    "Ko‘p miqdorda zarar yoki jiddiy ziyon va unga sababiy bog‘lanish",
+    "Logni o‘chirishning o‘zi yetarli, oqibat aniqlanishi talab etilmaydi",
+    "Faqat juda ko‘p miqdorda zarar — aks holda qilmish jinoyat emas",
+    "Loglarni o‘chirish uchun maxsus virus dasturi ishlatilgan bo‘lishi"
+   ],
+   "iz": "JK 278⁴-m. 1-q.: axborotni o‘chirish «ko‘p miqdorda zarar yoxud jiddiy ziyon yetkazilishiga sabab bo‘lsa» jinoyat — oqibat va sababiy bog‘lanish zaruriy belgi. Juda ko‘p zarar — 2-q. «a» (og‘irlashtiruvchi); virus dasturi — 278⁶-m. belgisi."
+  },
+  "m04b_5": {
+   "typ": "mc",
+   "t": "Faraz qiling: R.X. kunduzi, omborda qonuniy turgan paytda, J.E. ko‘rib turganini anglagan holda zo‘rlik ishlatmay disklarni olib qochgan, ularning qiymati ancha miqdordan kam. Usulga ko‘ra qilmish qaysi normaga kiradi?",
+   "o": [
+    "169-m. 1-q. — o‘zganing mulkini yashirin talon-toroj qilish",
+    "164-m. 1-q. — hujum qilib xavfli zo‘rlik bilan bosqinchilik",
+    "166-m. 1-q. — o‘zganing mulkini ochiqdan-ochiq talon-toroj",
+    "166-m. 2-q. «a» — xavfli bo‘lmagan zo‘rlik bilan talonchilik"
+   ],
+   "iz": "Mulk egasi yoki qo‘riqchi ko‘z oldida, aybdor buni anglagan holda olish — ochiq usul: JK 166-m. 1-q. (talonchilik). Yashirinlik yo‘q — 169-m. emas; zo‘rlik yo‘q — 164-m. va 166-m. 2-q. «a» ham emas."
+  },
+  "m04b_6": {
+   "typ": "mc",
+   "t": "Sud P.O. qilmishini 169-m. 4-q. «a» o‘rniga xato ravishda 168-m. 4-q. «a» bo‘yicha malakalasa, ozodlikdan mahrum qilishning yuqori chegarasi qanday o‘zgaradi?",
+   "o": [
+    "O‘zgarmaydi — ikkala qismda ham o‘n besh yilgacha",
+    "O‘n yildan o‘n besh yilga ko‘tarilib ketadi",
+    "O‘n besh yildan o‘n yilga pasayib ketadi",
+    "Sakkiz yildan besh yilga pasayib ketadi"
+   ],
+   "iz": "JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha; JK 168-m. 4-q. (2026-yil tahriri): sakkiz yildan o‘n yilgacha (yoki 400–600 BHM jarima). Xato malakalash yuqori chegarani 15 yildan 10 yilga tushiradi; quyi chegara — ikkalasida 8 yil."
+  },
+  "m04b_7": {
+   "typ": "mc",
+   "t": "P.O. pulni o‘g‘irlagan (169-m.), B.S. esa server loglarini o‘chirgan (278⁴-m.). Maxsus qism tuzilishiga ko‘ra 278⁴-m. qaysi bobda joylashgan va shu bilan qaysi turdosh obyektni qo‘riqlaydi?",
+   "o": [
+    "X bob — o‘zgalar mulkini talon-toroj qilish",
+    "XI bob — talon-torojga bog‘liq bo‘lmagan mulkiy jinoyatlar",
+    "XVII bob — jamoat xavfsizligiga qarshi jinoyatlar",
+    "XX¹ bob — axborot texnologiyalari sohasidagi jinoyatlar"
+   ],
+   "iz": "JK 278⁴-m. «XX¹ bob. Axborot texnologiyalari sohasidagi jinoyatlar»da; JK 169-m. esa X bobda (o‘zgalar mulkini talon-toroj qilish). Obyektlar turli — shuning uchun ikkala qilmish alohida baholanadi."
+  },
+  "m04c_0": {
+   "typ": "multi",
+   "t": "P.O. D.R. login-paroli va A.K. tokeni bilan NurPay tizimiga kirib, 3 840 000 000 so‘mni hech kimga bildirmay o‘tkazdi (BHM — 412 000 so‘m). Uning qilmishida 169-m. ning qaysi belgilari bor? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "3-q. «v» — ko‘p miqdorda sodir etilgan o‘g‘rilik",
+    "3-q. «b» — ruxsatsiz axborot tizimiga kirib o‘g‘rilik",
+    "2-q. «g» — omborxona yoki xonaga kirib o‘g‘rilik",
+    "4-q. «a» — juda ko‘p miqdorda sodir etilgan o‘g‘rilik",
+    "2-q. «a» — qo‘l yukidagi ashyoga nisbatan o‘g‘rilik"
+   ],
+   "iz": "JK 169-m. 3-q. «b»: begona login-parol va token bilan kirish — qonunga xilof (ruxsatsiz) axborot tizimiga kirish; 4-q. «a»: 3 840 000 000 : 412 000 ≈ 9 320 BHM — juda ko‘p miqdor (500 baravar va undan ortiq). «Ko‘p miqdor» 300–500 BHM bilan chegaralangan; binoga jismoniy kirish va kissavurlik yo‘q."
+  },
+  "m04c_1": {
+   "typ": "multi",
+   "t": "Tez yordam kartasi: chaqiruv 02:48, brigada 03:35 da (47 daqiqa kechikish); R.X. da bosh suyagi yorilishi, hayot uchun xavfli shikast; «jarohat J.E. ning 2-zarbasidan, kechikish natijaga ta’sir qilmagan». Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta)",
+   "o": [
+    "Og‘ir shikast J.E. ning 2-zarbasi bilan sababiy bog‘lanishda",
+    "Kechikish sabab brigada ham oqibat uchun sababchi hisoblanadi",
+    "47 daqiqalik kechikish oqibatning sababi deb topilmaydi",
+    "Shikast o‘rtacha og‘ir, chunki R.X. hayotda qolgan",
+    "Yo‘l ta’miri oqibatning asosiy sababi deb topiladi"
+   ],
+   "iz": "Oqibat (og‘ir shikast) J.E. ning 2-zarbasidan kelib chiqqan; kechikish natijaga ta’sir qilmagan — sababiy bog‘lanish zanjiriga kirmaydi. Hayot uchun xavfli shikast — og‘ir (JK 104-m. 1-q.); jabrlanuvchining tirik qolishi og‘irlik darajasini o‘zgartirmaydi."
+  },
+  "m04c_2": {
+   "typ": "multi",
+   "t": "P.O. qilmishini firibgarlikdan (168-m.) ajratib, o‘g‘rilik (169-m.) deb baholashga qaysi holatlar asos bo‘ladi? (2 yoki 3 ta)",
+   "o": [
+    "D.R. xatni Soliq qo‘mitasidan kelgan deb ishongan",
+    "Zarar miqdori juda ko‘p miqdorni tashkil etgan",
+    "Mulk egasi va xodimlar o‘tkazmani ko‘rmagan",
+    "Tizimga axborot texnologiyalari orqali kirilgan",
+    "Pul hech kim ishtirokisiz skript bilan o‘tkazilgan"
+   ],
+   "iz": "Yashirinlik — o‘g‘rilik belgisi (JK 169-m. 1-q.): hech kim o‘tkazmani ko‘rmagan va pulni ixtiyoriy topshirmagan (m04e1). Juda ko‘p miqdor va axborot texnologiyalaridan foydalanish ikkala moddada ham bor (JK 168-m. 3-q. «v» — 2026-yil tahriri, 4-q. «a»; 169-m. 3-q. «b», 4-q. «a»), shuning uchun farqlamaydi."
+  },
+  "m04c_3": {
+   "typ": "num",
+   "t": "BHM — 412 000 so‘m. P.O. qilmishi 169-m. 4-q. «a» (juda ko‘p miqdor) bo‘yicha malakalanishi uchun zarar kamida necha million so‘m bo‘lishi kerak? (faqat son)",
+   "iz": "JK «Atamalarning huquqiy ma’nosi»: juda ko‘p miqdor — BHMning besh yuz baravari va undan ortiq. 500 × 412 000 = 206 000 000 so‘m. 3 840 000 000 so‘m bundan ancha yuqori — JK 169-m. 4-q. «a».",
+   "u": "mln so‘m"
+  },
+  "m04c_4": {
+   "typ": "num",
+   "t": "Faraz qiling: P.O. yakka o‘zi, xuddi shu usulda (tizimga ruxsatsiz kirib) 150 000 000 so‘m o‘g‘irlagan; guruh, retsidiv va boshqa malakalovchi belgilar yo‘q, BHM 412 000 so‘m. Tegishli qism bo‘yicha ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)",
+   "iz": "150 000 000 : 412 000 ≈ 364 BHM — ko‘p miqdor (300–500). Ruxsatsiz kirish ham, ko‘p miqdor ham JK 169-m. 3-q. («b», «v») — besh yildan sakkiz yilgacha ozodlikdan mahrum qilish. Eng ko‘pi — 8 yil.",
+   "u": "yil"
+  },
+  "m04c_5": {
+   "typ": "ev",
+   "t": "Qaysi dalil pul mulk egasining xabarisiz va roziligisiz, yashirin olinganini bevosita isbotlaydi?",
+   "iz": "m04e1: o‘tkazmalar operatorlarsiz skript orqali bajarilgan, mulk egasi yoki xodimlar rozilik bermagan va ko‘rmagan — yashirinlik (JK 169-m. 1-q.). m03e2 — D.R. aldanganini ko‘rsatadi, lekin mulk topshirilganini emas; m02e1 — faqat kirish joyi."
+  },
+  "m04c_6": {
+   "typ": "ev",
+   "t": "Qaysi dalil R.X. shikasti aynan kimning qaysi harakatidan kelib chiqqanini va tez yordam kechikishi natijaga ta’sir qilgan-qilmaganini aniqlashga xizmat qiladi?",
+   "iz": "m04e3: shifokor xulosasi — «jarohat J.E. ning 2-zarbasidan; kechikish natijaga ta’sir qilmagan»; shikast hayot uchun xavfli (JK 104-m. 1-q.). m04e2 — faqat ashyolar ro‘yxati, m01e1 — to‘qnashuv haqida umumiy ariza."
+  },
+  "m04c_7": {
+   "typ": "mc",
+   "t": "R.X. ning bosh suyagi yorilishi og‘ir shikast deb baholandi. Quyidagi mezonlardan qaysi biri bunga asos bo‘ladi?",
+   "o": [
+    "Sog‘liqning 21 kundan 4 oygacha bo‘lgan muddatga yomonlashuvi",
+    "Sodir etilayotgan paytda hayot uchun xavfli bo‘lganligi",
+    "Mehnat qobiliyatining 10–33 foizgacha yo‘qolganligi",
+    "Sog‘liqning 6 kundan 21 kungacha yomonlashuvi"
+   ],
+   "iz": "JK 104-m. 1-q.: «sodir etilayotgan paytda hayot uchun xavfli bo‘lgan» shikast — og‘ir. 21 kun–4 oy va 10–33% — o‘rtacha og‘ir (JK 105-m. 1-q.), 6–21 kun — yengil (JK 109-m. 1-q.)."
+  },
+  "m04d_0": {
+   "typ": "sort",
+   "t": "NurPay kompaniyasining o‘z mol-mulkiga egalik qilish bo‘yicha mulkiy munosabatlari (P.O. qilmishi)",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Obyekt — qonun qo‘riqlaydigan ijtimoiy munosabat; talon-toroj X bob (O‘zgalar mulkini talon-toroj qilish) bilan qo‘riqlanadigan mulkiy munosabatlarga tajovuz qiladi (JK 169-m., JK 14-m. 2-q.).",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_1": {
+   "typ": "sort",
+   "t": "Axborot texnologiyalari sohasidagi ijtimoiy munosabatlar (B.S. NurPay loglarini o‘chirishi)",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "JK 278⁴-m. XX¹ bobda — «Axborot texnologiyalari sohasidagi jinoyatlar»; bob nomi turdosh obyektni ko‘rsatadi.",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_2": {
+   "typ": "sort",
+   "t": "212 kartaga o‘tkazilgan NurPay pul mablag‘lari — o‘zganing mol-mulki sifatida",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Pul mablag‘lari — o‘g‘rilik predmeti: «o‘zganing mol-mulki» (JK 169-m. 1-q.).",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_3": {
+   "typ": "sort",
+   "t": "R.X. sumkasidan topilgan, ombordan olib chiqilmagan 4 ta zaxira server diski",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Disklar — tajovuz bevosita qaratilgan moddiy narsa, ya’ni predmet (m04e2; JK 169-m. 1-q. ma’nosidagi mol-mulk).",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_4": {
+   "typ": "sort",
+   "t": "R.X. cho‘ntagidan topilgan, arxiv omboriga kirish uchun ishlatilgan kalit nusxasi",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Kalit nusxasi — jinoyatni sodir etishni osonlashtirgan vosita; u tajovuz predmeti emas (m04e2; qiyoslang: JK 169-m. 2-q. «g» — xonaga kirish usuli).",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_5": {
+   "typ": "sort",
+   "t": "NurPay tizimiga kirish uchun ishlatilgan A.K. apparat tokeni va D.R. login-paroli",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Token va login-parol — ruxsatsiz kirish vositasi (m04e1); usul — JK 169-m. 3-q. «b».",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_6": {
+   "typ": "sort",
+   "t": "212 kartadan 1 740 000 000 so‘m naqd yechilib, 2 100 000 000 so‘m kriptoga aylantirilishi bilan NurPay ko‘rgan mulkiy zarar",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Oqibat — tajovuz natijasida obyektga yetkazilgan zarar; jami 3 840 000 000 so‘m — juda ko‘p miqdor (JK 169-m. 4-q. «a»).",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04d_7": {
+   "typ": "sort",
+   "t": "R.X. da bosh suyagining yorilishi — sodir etilgan paytda hayot uchun xavfli og‘ir shikast",
+   "o": [
+    "Tajovuz obyekti",
+    "Tajovuz predmeti",
+    "Jinoyat quroli yoki vositasi",
+    "Ijtimoiy xavfli oqibat"
+   ],
+   "iz": "Hayot uchun xavfli shikast — og‘ir tan jarohati oqibati (JK 104-m. 1-q.); m04e3 bo‘yicha J.E. ning 2-zarbasi bilan sababiy bog‘langan.",
+   "ttl": "NurPay ishidagi tarkib elementlarini saralang"
+  },
+  "m04z_0": {
+   "typ": "mc",
+   "t": "03.02.2026 05:10 da 1 200 000 000 so‘mlik ikkinchi o‘tkazmalar to‘plami yuborildi, lekin bank antifrodi uni avtomatik to‘xtatdi va pul hisobvaraqdan chiqmadi. Guruh o‘tkazmani o‘zi to‘xtatmagan. Ikkinchi to‘lqin obyektiv tomon va oqibat nuqtai nazaridan qanday baholanadi?",
+   "o": [
+    "Tamom bo‘lgan o‘g‘rilik — o‘tkazma buyrug‘i yuborilgan paytdan",
+    "Jinoyatga tayyorgarlik — 25-m. 1-q., qilmish boshlanmagan",
+    "Ixtiyoriy qaytish — 26-m., javobgarlikni istisno qiladi",
+    "Suiqasd — 25-m. 2-q., oqibat shaxsga bog‘liq bo‘lmay kelmagan"
+   ],
+   "iz": "O‘g‘rilik boshlangan (o‘tkazmalar yuborilgan), lekin mulk hisobvaraqdan chiqmagan — oqibat bankka, ya’ni shaxsga bog‘liq bo‘lmagan holat tufayli kelmagan: JK 25-m. 2-q. (suiqasd). Tayyorgarlik emas — ijro boshlangan; ixtiyoriy qaytish emas — to‘xtatgan bank (JK 26-m. 1-q.)."
+  },
+  "m04z_1": {
+   "typ": "num",
+   "t": "m04e4: 03.02.2026 da 212 kartadan 1 740 000 000 so‘m naqd yechildi, 2 100 000 000 so‘m kriptoga aylantirildi; 05:10 dagi 1 200 000 000 so‘mlik ikkinchi to‘lqin bank tomonidan to‘xtatilib, hisobvaraqdan chiqmadi. Tamom bo‘lgan o‘g‘rilik bo‘yicha amalda yetkazilgan zarar necha million so‘m? (faqat son)",
+   "iz": "Oqibat — amalda olib qo‘yilgan mulk: 1 740 + 2 100 = 3 840 mln so‘m (ariza m01e1 dagi summa bilan mos). To‘xtatilgan 1 200 mln so‘m tamom bo‘lgan zarar emas — u JK 25-m. 2-q. bo‘yicha suiqasd sifatida alohida baholanadi.",
+   "u": "mln so‘m"
+  },
+  "m04z_2": {
+   "typ": "multi",
+   "t": "Barcha dalillarni (m04e1–m04e4) umumlashtiring: P.O. qilmishi, R.X. dan topilgan ashyolar, R.X. shikastining sababi va ikkinchi to‘lqin taqdiri. Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta)",
+   "o": [
+    "P.O. — 169-m. 4-q. «a»: usul yashirin, kirish ruxsatsiz",
+    "Disklar — tajovuz predmeti, kalit nusxasi — vosita",
+    "Ikkinchi to‘lqin ham zararga qo‘shilib, 5 040 mln bo‘ladi",
+    "D.R. aldangani sabab qilmish 168-m. 4-q. «a» ga o‘tadi",
+    "Tez yordam kechikishi shikast bilan sababiy bog‘lanmagan"
+   ],
+   "iz": "P.O. — JK 169-m. 4-q. «a» (3-q. «b» belgisi ham bor); disklar predmet, kalit vosita; kechikish natijaga ta’sir qilmagan (m04e3). Ikkinchi to‘lqin mulk chiqmagani uchun zarar emas (JK 25-m. 2-q.); aldash faqat login olishga qaratilgan — JK 168-m. emas."
+  },
+  "m04z_3": {
+   "typ": "mc",
+   "t": "Hukm 2026 yil sentyabrida chiqariladi va amaldagi JK matni qo‘llanadi (02-seminardagi faraziy qonun o‘zgarishi endi hisobga olinmaydi). P.O. qilmishi 169-m. 4-q. «a» bo‘yicha malakalangan. Sanksiyadagi ozodlikdan mahrum qilish muddati oralig‘i qanday?",
+   "o": [
+    "Sakkiz yildan o‘n besh yilgacha",
+    "O‘n yildan o‘n besh yilgacha",
+    "Besh yildan sakkiz yilgacha",
+    "Sakkiz yildan o‘n yilgacha"
+   ],
+   "iz": "Amaldagi JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha ozodlikdan mahrum qilish. «O‘n yildan» — faqat m02e4 dagi faraziy shart; 5–8 yil — JK 169-m. 3-q.; 8–10 yil — JK 168-m. 4-q. (2026-yil tahriri, firibgarlik)."
+  }
+ },
+ "ev": {
+  "m04e1": {
+   "tur": "Ekspertiza",
+   "sarlavha": "Pul o‘tkazish usuli",
+   "matn": "O‘tkazmalar NurPay tizimiga D.R. login-paroli va A.K. apparat tokeni bilan kirib, operatorlar ishtirokisiz, avtomatik skript orqali bajarilgan. Mulk egasi yoki uning xodimlari hech biri o‘tkazmaga rozilik bermagan va uni ko‘rmagan. Zarar miqdori — juda ko‘p miqdor."
+  },
+  "m04e2": {
+   "tur": "Ashyoviy dalil",
+   "sarlavha": "Ombordan olingan ashyolar",
+   "matn": "1) 60 sm uzunlikdagi metall quvur (R.X. qo‘lida bo‘lgan).\n2) Rezina tayoq (J.E. ning xizmat anjomi).\n3) 4 ta zaxira server diski (R.X. sumkasida, ombordan olib chiqilmagan).\n4) Kalit nusxasi (R.X. cho‘ntagida)."
+  },
+  "m04e3": {
+   "tur": "Tibbiy hujjat",
+   "sarlavha": "Tez yordam kartasi",
+   "matn": "02:48 — chaqiruv qabul qilindi. 03:35 — brigada yetib keldi (yo‘l ta’mirlangani sabab kechikish 47 daqiqa).\nR.X.: bosh suyagi yorilishi, hayot uchun xavfli og‘ir shikast. Shifokor xulosasi: «jarohat J.E. ning 2-zarbasidan; kechikish natijaga ta’sir qilmagan»."
+  },
+  "m04e4": {
+   "tur": "Ma’lumotnoma",
+   "sarlavha": "Ikkinchi to‘lqin",
+   "matn": "03.02.2026 05:10 da 1 200 000 000 so‘mlik ikkinchi o‘tkazmalar to‘plami yuborilgan. Bank antifrodi uni avtomatik to‘xtatgan: pul hisobvaraqdan chiqmagan. Ayni paytda 212 kartadan 1 740 000 000 so‘m naqd yechib olingan, 2 100 000 000 so‘m kriptoga aylantirilgan."
+  }
+ },
+ "case": {
+  "oldin": [
+   "P.O. qilmishi — o‘ta og‘ir, F.T. — og‘ir toifada.",
+   "D.R. «xato qildim» demoqda; U.Q. signalni ko‘rib jim turgan.",
+   "40 ta karta sotgan talabalar tekshirilmoqda."
+  ],
+  "vazifa": "Nimaga tajovuz qilingan va qanday usulda? Obyekt, predmet, oqibat va sababiy bog‘lanishni aniqlang."
+ }
+}

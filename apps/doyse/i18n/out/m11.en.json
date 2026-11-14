@@ -1,0 +1,360 @@
+{
+ "mission": "m11",
+ "q": {
+  "m11a_0": {
+   "t": "The prosecutor proposed life imprisonment for P.O.; under Art. 169(4) this punishment cannot be imposed, as it is provided only for Art. 97(2) and Art. 155(3).",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: life imprisonment is provided only for intentional murder with aggravating circumstances and for terrorism (CC Art. 51(2)); the sanction of Art. 169(4) is 8–15 years."
+  },
+  "m11a_1": {
+   "t": "If D.R. evades paying the fine, the court may replace it with [[correctional labour]]: each month is equated to [[sixteen]] BCA, the term does not exceed [[five]] years, and for compulsory community service [[two and a half]] hours equal one BCA.",
+   "iz": "Wrong fragment — \"five\": substituted correctional labour, restriction in military service, restriction of liberty or imprisonment is imposed for a term of not more than three years (CC Art. 44(3))."
+  },
+  "m11a_2": {
+   "t": "Since F.T. is a reserve lieutenant, he may, as the prosecutor proposed, be sentenced to assignment to a disciplinary unit for 1 year.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: assignment to a disciplinary unit applies only to conscript military servicemen (CC Art. 49(1), Art. 43(3)); F.T. is not a serviceman (m11e2)."
+  },
+  "m11a_3": {
+   "t": "Compulsory community service is imposed from [[one hundred twenty]] to [[three hundred sixty]] hours and does not apply [[to foreign citizens]] — therefore it cannot be imposed [[on P.O.]].",
+   "iz": "Wrong fragment — \"three hundred sixty\": the general limit is 120 to 480 hours (CC Art. 45¹(3)); 360 hours is the figure from the sanction of Art. 169(1). It does not apply to foreign citizens (Art. 45¹(4))."
+  },
+  "m11a_4": {
+   "t": "If D.R. is sentenced to correctional labour under Art. 278¹(2), ten to thirty percent of her wages will be withheld to the state revenue.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: correctional labour is compulsory involvement in work with 10–30 percent of wages withheld to the state revenue (CC Art. 46(1))."
+  },
+  "m11a_5": {
+   "t": "J.E. cannot be sentenced under Art. 107 to [[restriction of liberty]], since it is absent from the article's [[sanction]]; the sanction provides compulsory community service of up to [[three hundred]] hours and correctional labour of up to [[three]] years.",
+   "iz": "Wrong fragment — \"three\": the sanction of CC Art. 107 provides correctional labour of up to two years. Restriction of liberty is not in the sanction; punishment is imposed within the sanction (CC Art. 54(1))."
+  },
+  "m11a_6": {
+   "t": "B.S. is 16 at the time of judgment: together with the principal punishment, deprivation of the right to work in an accounting position may be imposed on him as an additional punishment.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: additional punishments cannot be imposed on persons who committed a crime before reaching eighteen (CC Art. 81(2))."
+  },
+  "m11a_7": {
+   "t": "As a general rule, imprisonment for P.O. is set from [[one month]] to [[fifteen]] years; a long term of up to twenty-five years is possible only for [[Art. 97(2)]] and [[Art. 155(3)]].",
+   "iz": "Wrong fragment — \"fifteen\": the general limit is one month to twenty years (CC Art. 50(2)); 15 years is the upper limit of the sanction of Art. 169(4). Long term — Art. 50(3)."
+  },
+  "m11a_8": {
+   "t": "P.O. is a Russian citizen and does not permanently reside in Uzbekistan, so he cannot be sentenced to restriction of liberty even if Art. 57 is applied.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: restriction of liberty is not imposed on foreign citizens or persons without a permanent place of residence in Uzbekistan (CC Art. 48¹, last part)."
+  },
+  "m11a_9": {
+   "t": "A person holding a military rank may be stripped of it when convicted of a [[grave]] or [[especially grave]] crime, so reserve lieutenant F.T. may be stripped of his rank under [[Art. 243]] as a [[principal]] punishment.",
+   "iz": "Wrong fragment — \"principal\": deprivation of a military or special rank is only an additional punishment (CC Art. 43(2), Art. 52(1)). Art. 243 (5–10 years) is a grave crime (Art. 15)."
+  },
+  "m11b_0": {
+   "t": "The prosecutor proposed \"1 year of assignment to a disciplinary unit\" for F.T. According to the certificate, F.T. is a reserve lieutenant, not a serviceman. For what reason is the proposal unlawful?",
+   "o": [
+    "A disciplinary unit is imposed only for 3 to 6 months; 1 year is excessive",
+    "Only restriction in military service may be applied to a reserve officer",
+    "It applies only to conscript military servicemen",
+    "Art. 243 is a grave crime — a disciplinary unit can only be an additional punishment"
+   ],
+   "iz": "CC Art. 49(1): assignment to a disciplinary unit applies to conscript servicemen; Art. 43(3): to military personnel only. Term from 3 months to 1 year (Art. 49(2)); restriction in military service likewise only for contract servicemen (Art. 47)."
+  },
+  "m11b_1": {
+   "t": "D.R. is charged under Art. 278¹(2) (sanction: a fine of 50–100 BCA or 1–2 years of correctional labour). She is not pregnant and has a monthly salary. Which of the following punishments is lawful?",
+   "o": [
+    "1 year 6 months of correctional labour, withholding 20 percent of wages",
+    "1 year of restriction in military service, withholding 20 percent of salary",
+    "2 years 6 months of correctional labour, withholding 20 percent of wages",
+    "1 year of correctional labour, withholding 40 percent of wages"
+   ],
+   "iz": "The term is within the sanction's 1–2 years, withholding 10–30 percent (CC Art. 46(1)). Restriction in military service applies only to contract servicemen (Art. 47(1)); 2 years 6 months exceeds the sanction (Art. 54(1))."
+  },
+  "m11b_2": {
+   "t": "The prosecutor requested 400 hours of compulsory community service for Sh.A. Sh.A. is a 23-year-old man, a citizen of Uzbekistan, unemployed, has no disability and is not a serviceman. Judging only by the requirements of Art. 45¹ (disregarding the sanction), which assessment of this proposal is correct?",
+   "o": [
+    "The term must not exceed 360 hours, so 400 hours contradicts Art. 45¹",
+    "Community service does not apply to the unemployed — only to those working or studying",
+    "Community service is served 8 hours a day, 400 hours end in 50 days — the term is correct",
+    "The term is within 120–480 hours; Sh.A. is not in any excluded category"
+   ],
+   "iz": "CC Art. 45¹: 120–480 hours, no more than 4 hours a day; excluded categories — persons of pensionable age, persons under 16, pregnant women, those with children under 3, group I–II disabled persons, military personnel, foreigners and persons not permanently resident in Uzbekistan. Unemployment is not an exclusion."
+  },
+  "m11b_3": {
+   "t": "The prosecutor requested 3 years of restriction of liberty for J.E. under Art. 107 (sanction: a fine of 50–100 BCA, community service up to 300 hours or correctional labour up to 2 years). J.E. is 42 and healthy. Is this proposal lawful?",
+   "o": [
+    "Yes: Art. 48¹ sets restriction of liberty from one month to five years",
+    "No: the sanction of Art. 107 does not provide for restriction of liberty",
+    "No: restriction of liberty is not imposed for more than two years (Art. 48¹)",
+    "Yes: J.E. is 42 and healthy, and falls under none of the exceptions in Art. 48¹"
+   ],
+   "iz": "CC Art. 54(1): punishment is imposed within the article of the Special Part. Art. 107 has no restriction of liberty; since it is harsher than the punishments in the sanction, it cannot be imposed via Art. 57 (a milder punishment) either. The 1 month–5 years in Art. 48¹ is only the general limit."
+  },
+  "m11b_4": {
+   "t": "Imposing 1 year of correctional labour on D.R. under Art. 278¹(2) is being considered. According to the certificate, she is not pregnant and has a monthly salary. Which additional circumstance, if established, would make correctional labour impossible altogether?",
+   "o": [
+    "If she has been dismissed and has no permanent place of work",
+    "If she has an only child who has reached five years of age",
+    "If she has a child who has not yet reached three years of age",
+    "If she has a prior conviction that has not expired"
+   ],
+   "iz": "CC Art. 46(3): correctional labour does not apply to persons of pensionable age, persons unable to work, pregnant women, women with children under three, and military personnel. If there is no place of work, the sentence is served at a place determined by the supervising body (Art. 46(1))."
+  },
+  "m11b_5": {
+   "t": "D.R.'s defence counsel: \"1) the fine is withheld from salary, so it is the same as correctional labour; 2) if the fine is not paid, it cannot be replaced with imprisonment\". Which assessment of these claims is correct?",
+   "o": [
+    "Claim 1 is correct, claim 2 is wrong: replacement only with compulsory community service",
+    "Claim 1 is wrong, claim 2 is correct: a fine is recovered only from property",
+    "Both claims are correct: a fine and correctional labour are the same type of property punishment",
+    "Both claims are wrong: a fine is a monetary penalty; replacement also includes imprisonment"
+   ],
+   "iz": "CC Art. 44(1): a fine is a monetary penalty paid to the state revenue; correctional labour is compulsory work with deductions from wages (Art. 46); Art. 43 lists them as separate types. CC Art. 44(3): an unpaid fine is replaced with community service, correctional labour, restriction of liberty or imprisonment."
+  },
+  "m11b_6": {
+   "t": "F.T. is a reserve lieutenant (not a serviceman). He is charged under Art. 243 (5–10 years of imprisonment). May the court strip him of his military rank?",
+   "o": [
+    "Yes: Art. 243 is a grave crime, and deprivation of rank is an additional punishment",
+    "No: deprivation of rank is possible only for especially grave crimes",
+    "No: a rank can only be taken from an active serviceman",
+    "Yes: but only as a principal punishment, instead of imprisonment"
+   ],
+   "iz": "CC Art. 52(1): a person holding a military or special rank may be stripped of it when convicted of a grave or especially grave crime; this is an additional punishment (Art. 43(2)). Art. 243 is grave (Art. 15(4))."
+  },
+  "m11b_7": {
+   "t": "The court is considering imposing on F.T. a milder punishment not provided in the sanction of Art. 243 — a fine. Which of the following fine amounts is within the lawful limits?",
+   "o": [
+    "Eight hundred times the base calculation amount",
+    "Six hundred times the base calculation amount",
+    "One thousand times the base calculation amount",
+    "Three times the base calculation amount"
+   ],
+   "iz": "CC Art. 44(2): a fine ranges from five to six hundred times the BCA. 3 times is below the lower limit; 800 and 1000 exceed the upper limit. Art. 57 permits a milder punishment not in the sanction."
+  },
+  "m11c_0": {
+   "t": "The prosecutor's draft and alternative proposals are under review. Which of the following are CONTRARY to the law? (mark 2 or 3 correct answers)",
+   "o": [
+    "P.O. — life imprisonment under Art. 169(4)",
+    "J.E. — 240 hours of compulsory community service under Art. 107",
+    "D.R. — 1 year of restriction in military service under Art. 278¹(2)",
+    "D.R. — a fine of 80 BCA under Art. 278¹(2)",
+    "J.E. — 3 years of restriction of liberty under Art. 107"
+   ],
+   "iz": "Life imprisonment — only Art. 97(2) and Art. 155(3) (CC Art. 51(2)); restriction in military service — only for contract servicemen (Art. 47); restriction of liberty is absent from the sanction of Art. 107 (Art. 54). 240 hours (≤300) and 80 BCA (50–100) are within the sanction."
+  },
+  "m11c_1": {
+   "t": "P.O. is a Russian citizen, does not permanently reside in Uzbekistan, a 36-year-old man with no prior convictions; he is being sentenced under Art. 169(4) (8–15 years of imprisonment). Which punishments may NOT be imposed on him? (mark 2 or 3 correct answers)",
+   "o": [
+    "Imprisonment from eight to fifteen years",
+    "Life imprisonment in a special-regime colony",
+    "Restriction of liberty, even if Art. 57 is applied",
+    "Compulsory community service, even if Art. 57 is applied",
+    "Imprisonment of less than eight years under Art. 57"
+   ],
+   "iz": "Life imprisonment — CC Art. 51(2); restriction of liberty is not imposed on foreign citizens and non-permanent residents (Art. 48¹); community service does not apply to them either (Art. 45¹(4)). 8–15 years is the sanction; a sentence below the minimum is possible under Art. 57."
+  },
+  "m11c_2": {
+   "t": "D.R. may be fined under Art. 278¹(2). If she evades paying the fine, which rules apply? (mark 2 or 3 correct answers)",
+   "o": [
+    "An unpaid fine may also be replaced with imprisonment",
+    "One month of correctional labour is equated to sixteen BCA",
+    "Substituted correctional labour may be imposed for up to five years",
+    "The fine is withheld from salary, so it is the same punishment as correctional labour",
+    "Two and a half hours of community service equal one BCA, not exceeding 480 hours in total"
+   ],
+   "iz": "CC Art. 44(3): replaced with community service, correctional labour, restriction in military service, restriction of liberty or imprisonment; 2.5 hours of community service = 1 BCA (up to 480 hours), one month = 16 BCA (up to three years). A fine is a monetary penalty (Art. 44(1))."
+  },
+  "m11c_3": {
+   "t": "Suppose: D.R. was fined 96 times the BCA, did not pay the fine at all, and the court replaced the unpaid sum with correctional labour. How many months of correctional labour will it be? (number only)",
+   "iz": "CC Art. 44(3): each month of correctional labour is equated to sixteen times the BCA: 96 : 16 = 6 months (also consistent with the six-month lower limit of correctional labour in Art. 46(2)).",
+   "u": "months"
+  },
+  "m11c_4": {
+   "t": "Suppose: D.R. was fined 100 times the BCA, did not pay the fine at all, and the court replaced the unpaid sum with compulsory community service. How many hours of community service will it be? (number only)",
+   "iz": "CC Art. 44(3): two and a half hours of compulsory community service equal one BCA: 100 × 2.5 = 250 hours (not exceeding the 480-hour limit).",
+   "u": "hours"
+  },
+  "m11c_5": {
+   "t": "Which piece of evidence provides the factual basis for why assignment to a disciplinary unit cannot be applied to F.T. — showing that he is not a serviceman?",
+   "iz": "m11e2: \"F.T. — reserve lieutenant, not a serviceman\". A disciplinary unit applies only to conscript servicemen (CC Art. 49(1), Art. 43(3)). m11e1 is the erroneous proposal itself."
+  },
+  "m11c_6": {
+   "t": "Which piece of evidence confirms that P.O. does not permanently reside in Uzbekistan and serves as the basis for not imposing restriction of liberty on him?",
+   "iz": "m02e2: P.O. is a Russian citizen, has lived in Almaty since 2019, and does not permanently reside in Uzbekistan — CC Art. 48¹, last part. m02e1 only shows the login IP address."
+  },
+  "m11c_7": {
+   "t": "The court intends to impose on D.R., together with correctional labour as the principal punishment, \"deprivation of the right to hold the position of chief accountant\" as an additional punishment. Which option is lawful?",
+   "o": [
+    "As an additional punishment for a term of one to three years",
+    "As an additional punishment for a term of one to five years",
+    "Only as a principal punishment, since it is not specified in the sanction",
+    "As an additional punishment for a term of six months to three years"
+   ],
+   "iz": "CC Art. 45(2): as a principal punishment 1–5 years, as an additional one 1–3 years; Art. 45(3): it may be imposed in addition to any principal punishment even if not in the sanction."
+  },
+  "m11d_0": {
+   "t": "F.T. (reserve lieutenant, not a serviceman) — the court, applying Art. 57, assigns him to a disciplinary unit for 1 year as a milder type of punishment instead of imprisonment under Art. 243",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "Only for a conscript serviceman (CC Art. 49(1), Art. 43(3)); Art. 57 removes the sanction obstacle but not the requirement as to the subject.",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_1": {
+   "t": "D.R. (chief accountant, not a servicewoman) — relying on Art. 47(2), the court imposes 1 year of restriction in military service instead of correctional labour",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "Restriction in military service applies only to a contract serviceman (CC Art. 47(1), Art. 43(3)); the substitution under Art. 47(2) is likewise available only for such a subject.",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_2": {
+   "t": "J.E. (accused under Art. 107) — 3 years of restriction of liberty",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "Restriction of liberty is absent from the sanction of Art. 107 (CC Art. 54(1)).",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_3": {
+   "t": "P.O. (under Art. 169(4)) — life imprisonment",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "Life imprisonment only for Art. 97(2) and Art. 155(3) (CC Art. 51(2)).",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_4": {
+   "t": "P.O. (Russian citizen, non-permanent resident) — restriction of liberty under Art. 57",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "Not imposed on foreign citizens and non-permanent residents (CC Art. 48¹, last part).",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_5": {
+   "t": "B.S. (16 at the time of judgment) — deprivation of the right to work in an accounting position as an additional punishment",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "No additional punishment for those who committed a crime under 18 (CC Art. 81(2)).",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_6": {
+   "t": "D.R. (under Art. 278¹(2)) — a fine of 80 times the BCA",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "Sanction 50–100 BCA, general limit 5–600 BCA (CC Art. 44(2)).",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11d_7": {
+   "t": "J.E. (under Art. 107, aged 42, healthy) — 240 hours of compulsory community service",
+   "o": [
+    "Lawful — may be imposed",
+    "Not allowed: military personnel only",
+    "Not allowed: outside the sanction or Art. 51",
+    "Not allowed: due to citizenship or age"
+   ],
+   "iz": "The sanction allows up to 300 hours; he falls under none of the Art. 45¹ exceptions (CC Art. 45¹).",
+   "ttl": "Sort the prosecutor's and court's proposals by the system of punishments"
+  },
+  "m11z_0": {
+   "t": "P.O. (Russian citizen, 36, never previously convicted) is being sentenced for an especially grave crime under Art. 169(4). The prosecutor requested life imprisonment. What lawful punishment and place of serving it may the court impose?",
+   "o": [
+    "12 years of imprisonment in a strict-regime colony",
+    "Life imprisonment in a special-regime colony",
+    "12 years of imprisonment, served in a colony-settlement",
+    "12 years of imprisonment in a general-regime colony"
+   ],
+   "iz": "Life imprisonment contradicts CC Art. 51(2). CC Art. 50 (men, point (b)): those sentenced to imprisonment for the first time for an especially grave crime — general-regime colony; strict regime (point (c)) is for those who previously served imprisonment for an intentional crime, colony-settlement for less grave crimes."
+  },
+  "m11z_1": {
+   "t": "On 12.01.2026 (aged 15) B.S. was an accessory under Art. 169(4), and on 03.02.2026 (aged 16) he deleted logs under Art. 278⁴(1); at the time of judgment he is 16. The prosecutor requests a fine and deprivation of the right to work in an accounting position. Which statements are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "No additional punishment whatsoever may be imposed on him",
+    "The fine ranges from two to twenty times the BCA",
+    "The fine ranges from five to six hundred times the BCA",
+    "Correctional labour is imposed from six months to three years",
+    "Compulsory community service is imposed from 60 to 240 hours"
+   ],
+   "iz": "For minors: no additional punishment (CC Art. 81(2)), fine of 2–20 BCA (Art. 82), community service of 60–240 hours (Art. 82¹), correctional labour from one month to one year (Art. 83). 5–600 BCA and 6 months–3 years apply to adults (Art. 44, Art. 46)."
+  },
+  "m11z_2": {
+   "t": "Suppose: J.E. was sentenced under Art. 107 to 1 year 6 months of correctional labour, with 20 percent of wages withheld to the state revenue. His monthly wage throughout the whole term is 5 000 000 UZS. How many UZS in total will be withheld over the term? (number only)",
+   "iz": "CC Art. 46(1): 10–30 percent of wages is withheld (20 percent is within range); the term does not exceed the 2 years of Art. 107. 5 000 000 × 0.2 × 18 months = 18 000 000 UZS.",
+   "u": "UZS"
+  },
+  "m11z_3": {
+   "t": "In 2022, R.X. fully served 2 years of imprisonment for an intentional theft (Art. 169(2)). Now he is being sentenced to imprisonment under Art. 169(3) for attempted theft; he has not been declared an especially dangerous recidivist. Where will he serve the sentence?",
+   "o": [
+    "General-regime colony — he is being sentenced for a grave crime",
+    "Colony-settlement — the crime is not completed, it is at the attempt stage",
+    "Strict-regime colony — previously served imprisonment, again an intentional crime",
+    "Special-regime colony — qualified as dangerous recidivism"
+   ],
+   "iz": "CC Art. 50 (men, point (c)): those who previously served imprisonment for an intentional crime and are being sentenced for a new intentional crime — strict-regime colony. Special regime is for especially dangerous recidivists (point (d))."
+  }
+ },
+ "ev": {
+  "m11e1": {
+   "tur": "Prosecutor's draft",
+   "sarlavha": "Sentencing proposals (contain errors)",
+   "matn": "P.O. — life imprisonment.\nF.T. — assignment to a disciplinary unit, 1 year.\nD.R. — restriction in military service, 1 year.\nSh.A. — compulsory community service, 400 hours.\nJ.E. — 3 years of restriction of liberty.\nB.S. — a fine and deprivation of the right to work in an accounting position."
+  },
+  "m11e2": {
+   "tur": "Certificate",
+   "sarlavha": "Status of the persons",
+   "matn": "D.R. — not pregnant, has a monthly salary.\nSh.A. — citizen of Uzbekistan, unemployed, has no disability, not a serviceman.\nF.T. — reserve lieutenant, not a serviceman.\nJ.E. — aged 42, healthy."
+  },
+  "m11e3": {
+   "tur": "Statutory extract",
+   "sarlavha": "Sanctions (current CC)",
+   "matn": "Art. 169(4): 8–15 years of imprisonment.\nArt. 243: 5–10 years of imprisonment.\nArt. 278¹(2): a fine of 50–100 BCA or 1–2 years of correctional labour.\nArt. 107: a fine of 50–100 BCA, or compulsory community service of up to 300 hours, or correctional labour of up to 2 years."
+  },
+  "m11e4": {
+   "tur": "Defence counsel's motion",
+   "sarlavha": "D.R.'s defence counsel",
+   "matn": "\"If D.R. is fined, it must be withheld from her salary — this is the same as correctional labour. Moreover, if the fine is not paid, it cannot automatically be replaced with imprisonment.\""
+  }
+ },
+ "case": {
+  "oldin": [
+   "R.X. — previously convicted of theft, now attempted theft again: dangerous recidivism.",
+   "J.E.'s criminal record expired in 2024.",
+   "P.O. — the 212 transfers in one night form a continued crime; together with the test transfers — repetition."
+  ],
+  "vazifa": "Which punishment can be applied to whom? Types of punishment, principal and additional punishments (Art. 42–52)."
+ }
+}

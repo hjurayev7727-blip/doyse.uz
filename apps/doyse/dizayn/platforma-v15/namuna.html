@@ -1,0 +1,86 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DOYSE v15 namuna</title>
+<style>
+:root{--f:-apple-system,BlinkMacSystemFont,"SF Pro Display",system-ui,sans-serif;--bg:#050505;--ink:#F6F2EA;--mut:#B9B2A6;--gold:#E8C36F;--gold2:#FFE6A8;--line:rgba(255,228,170,.14);--glass:rgba(16,14,11,.55);--img:url(hero-qora.webp)}
+html[data-v=y]{--bg:#03100C;--glass:rgba(6,24,19,.55);--img:url(hero-yashil.webp)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--f);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* hero */
+.hero{position:relative;min-height:100vh;isolation:isolate;overflow:hidden;display:flex;flex-direction:column}
+.art{position:absolute;inset:-3%;z-index:-3;background:var(--img) 72% 50%/cover no-repeat;animation:kb 26s ease-in-out infinite alternate;transform:translate(var(--px,0),var(--py,0)) scale(1.04)}
+@keyframes kb{to{background-position:68% 46%;scale:1.06}}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,var(--bg) 0%,color-mix(in srgb,var(--bg) 88%,transparent) 32%,transparent 62%),linear-gradient(0deg,var(--bg) 0%,transparent 30%)}
+.rays{position:absolute;z-index:-1;left:58%;top:-10%;width:40%;height:90%;pointer-events:none;mix-blend-mode:screen;opacity:.55;
+ background:conic-gradient(from 168deg at 50% 0%,transparent 0deg,rgba(255,230,168,.35) 8deg,transparent 14deg,rgba(255,230,168,.22) 20deg,transparent 28deg);filter:blur(10px);animation:ray 7s ease-in-out infinite alternate}
+@keyframes ray{to{opacity:.25;transform:rotate(2deg)}}
+nav{position:relative;z-index:5;display:flex;align-items:center;gap:30px;margin:18px auto 0;padding:8px 8px 8px 18px;border-radius:999px;background:var(--glass);
+ -webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);box-shadow:inset 0 0 0 1px var(--line)}
+.lg{display:flex;align-items:center;gap:9px;font:700 16px var(--f);letter-spacing:-.03em}
+.lg i{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font:800 13px var(--f);font-style:normal;color:#1A1307;background:linear-gradient(180deg,var(--gold2),var(--gold))}
+.nl{display:flex;gap:24px;font:500 14px var(--f);color:var(--mut)}.nl b{color:var(--ink);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:999px;font:600 15px var(--f);text-decoration:none;color:#1A1307;background:linear-gradient(180deg,var(--gold2),var(--gold));
+ box-shadow:0 10px 30px -10px rgba(232,195,111,.55);transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.g{background:var(--glass);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px)}
+.tx{position:relative;max-width:1240px;width:100%;margin:auto;padding:0 48px 6vh}
+.kick{display:inline-flex;align-items:center;gap:10px;font:600 12px ui-monospace,SFMono-Regular,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.kick::before{content:"";width:28px;height:1px;background:var(--gold)}
+h1{font:750 clamp(52px,7vw,112px)/.94 var(--f);letter-spacing:-.055em;margin:22px 0 22px;max-width:9.5ch;
+ background:linear-gradient(180deg,#FFFFFF 35%,#CFC6B5);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 em{font-style:normal;background:linear-gradient(100deg,#B8893E,var(--gold2) 40%,var(--gold) 60%,#B8893E);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-220% 0}}
+.sub{max-width:470px;font-size:19px;line-height:1.5;color:var(--mut)}
+.acts{display:flex;gap:10px;margin-top:32px;flex-wrap:wrap}.acts .btn{height:52px;padding:0 26px;font-size:16px}
+.fans{display:flex;gap:8px;flex-wrap:wrap;margin-top:44px}
+.fans span{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 13px;border-radius:999px;font:500 13.5px var(--f);color:var(--mut);background:var(--glass);box-shadow:inset 0 0 0 1px var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.fans i{width:7px;height:7px;border-radius:50%;background:var(--gold)}.fans span.s{opacity:.55}
+/* 2-bo'lim */
+.sec{max-width:1240px;margin:0 auto;padding:110px 48px}
+.sec h2{font:720 clamp(34px,4vw,56px)/1 var(--f);letter-spacing:-.045em;max-width:16ch}.sec h2 em{font-style:normal;color:var(--gold)}
+.bento{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px;margin-top:44px}
+.bc{position:relative;min-height:260px;padding:26px;border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.04),rgba(255,255,255,.015));box-shadow:inset 0 0 0 1px var(--line);overflow:hidden;transition:transform .3s}
+.bc:hover{transform:translateY(-3px)}
+.bc small{font:600 11px ui-monospace,monospace;letter-spacing:.16em;color:var(--gold)}
+.bc h3{font:700 26px/1.1 var(--f);letter-spacing:-.035em;margin:12px 0 8px}.bc p{color:var(--mut);font-size:15.5px;line-height:1.5;max-width:30ch}
+.bc img{position:absolute;right:-10%;bottom:-18%;width:70%;border-radius:14px;box-shadow:0 0 0 1px var(--line),0 30px 60px -20px #000}
+.bc.big{grid-row:span 2;min-height:540px}
+.bc.big img{width:120%;right:-30%;bottom:-6%}
+[data-enter]>*{opacity:0;transform:translateY(18px);filter:blur(8px);animation:in .9s cubic-bezier(.2,.8,.2,1) forwards}
+[data-enter]>*:nth-child(2){animation-delay:.12s}[data-enter]>*:nth-child(3){animation-delay:.24s}[data-enter]>*:nth-child(4){animation-delay:.36s}[data-enter]>*:nth-child(5){animation-delay:.5s}
+@keyframes in{to{opacity:1;transform:none;filter:none}}
+.lab{position:fixed;left:14px;bottom:14px;z-index:20;font:600 12px ui-monospace,monospace;padding:7px 10px;border-radius:8px;background:var(--ink);color:var(--bg)}
+@media (max-width:820px){.nl{display:none}nav{gap:14px}.tx{padding:0 20px 5vh;margin-top:auto}
+ .art{background-position:62% 30%;background-size:auto 70%;inset:0;background-color:var(--bg)}
+ .hero::before{background:linear-gradient(0deg,var(--bg) 42%,color-mix(in srgb,var(--bg) 40%,transparent) 62%,transparent 80%)}
+ .rays{left:30%;width:70%;height:55%}
+ h1{font-size:clamp(44px,13vw,60px)}.sub{font-size:16.5px}.acts{flex-direction:column}.acts .btn{justify-content:center}
+ .sec{padding:80px 20px}.bento{grid-template-columns:1fr}.bc.big{min-height:380px}}
+@media (prefers-reduced-motion:reduce){.art,.rays,h1 em{animation:none}[data-enter]>*{animation:none;opacity:1;transform:none;filter:none}}
+</style></head><body>
+<section class="hero">
+ <div class="art" id="art"></div><div class="rays"></div>
+ <nav><span class="lg"><i>D</i>DOYSE</span><span class="nl"><b>Bosh</b><span>Doyselar</span><span>A+</span><span>Reyting</span><span>Profil</span></span><a class="btn" href="#">Kirish</a></nav>
+ <div class="tx" data-enter>
+  <span class="kick">Huquqiy ta’lim platformasi</span>
+  <h1>Huquqni yodlamang. <em>Doyse</em> bilan tushuning.</h1>
+  <p class="sub">Har mavzu bitta doyseda: qisqa notes, 12 xil mashq va natija. Ma’ruzada eshitganingiz 10 daqiqada mustahkam bilimga aylanadi.</p>
+  <div class="acts"><a class="btn" href="#">Doyseni ochish →</a><a class="btn g" href="#">Telegram bilan kirish</a></div>
+  <div class="fans"><span><i></i>Jinoyat huquqi</span><span><i></i>Davlat va huquq nazariyasi</span><span class="s"><i></i>Konstitutsiyaviy huquq · tez kunda</span><span><i></i>A+ milliy sertifikat</span></div>
+ </div>
+</section>
+<section class="sec">
+ <span class="kick">Bitta doyse ichida</span>
+ <h2>Mavzudan imtihongacha — <em>bitta joyda</em>.</h2>
+ <div class="bento">
+  <div class="bc big"><small>01 · NOTES</small><h3>Mavzuning yuragi</h3><p>Har bir nuqta modda bilan. O‘qish 3 daqiqa.</p><img src="ui.jpg" alt=""></div>
+  <div class="bc"><small>02 · MASHQ</small><h3>12 xil mashq</h3><p>Viktorina, kazus, juftlash, tasnif — bir mavzuda.</p></div>
+  <div class="bc"><small>03 · NATIJA</small><h3>Seriya va reyting</h3><p>Har kuni o‘sasiz, guruhdagi o‘rningiz ko‘rinadi.</p></div>
+  <div class="bc"><small>04 · A+</small><h3>Milliy sertifikat</h3><p>Variantlar, Blits va natija tahlili.</p></div>
+  <div class="bc"><small>05 · SEMINAR</small><h3>Jonli seminar</h3><p>Ustoz doskada, talaba telefonda.</p></div>
+ </div>
+</section>
+<span class="lab" id="lab"></span>
+<script>
+var v=new URLSearchParams(location.search).get('v')||'q';document.documentElement.dataset.v=v;document.getElementById('lab').textContent=v=='y'?'Y · asl yashil':'Q · qora';
+var a=document.getElementById('art');addEventListener('pointermove',function(e){if(e.pointerType!='mouse')return;a.style.setProperty('--px',((e.clientX/innerWidth-.5)*-14)+'px');a.style.setProperty('--py',((e.clientY/innerHeight-.5)*-10)+'px')},{passive:true});
+</script>
+</body></html>

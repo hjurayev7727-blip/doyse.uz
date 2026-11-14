@@ -1,0 +1,732 @@
+[
+ {
+  "i": 0,
+  "verdict": "ok",
+  "reason": "JK 25-m. 1-q.: qurol sotib olish — shart-sharoit yaratish, boshlanmay to‘xtatilgan; yagona javob."
+ },
+ {
+  "i": 1,
+  "verdict": "ok",
+  "reason": "JK 25-m. 2-q.: suiqasd; distraktorlar aniq noto‘g‘ri."
+ },
+ {
+  "i": 2,
+  "verdict": "ok",
+  "reason": "JK 26-m. 1–2-q.: ixtiyoriy qaytish javobgarlikni istisno qiladi."
+ },
+ {
+  "i": 3,
+  "verdict": "ok",
+  "reason": "JK 26-m. 1-q. oxirgi jumla: oqibatning oldini olish ham ixtiyoriy qaytish."
+ },
+ {
+  "i": 4,
+  "verdict": "fix",
+  "reason": "JK 109-m. 1-q. 2024-yil (O‘RQ-972) chiqarilgan; 109-m. endi sog‘liq 6 kundan ortiq yomonlashuvini talab qiladi — «yengil shikast» jinoyat bo‘lmasligi mumkin, javob bahsli. O‘rtacha og‘ir shikast (105-m.) bilan aniqlashtirildi.",
+  "fix": {
+   "q": "A. B.ni o‘ldirish niyatida pichoq bilan bir marta urib, o‘rtacha og‘ir shikast yetkazdi; davom ettirish imkoni bo‘la turib, o‘zi to‘xtadi. A. nima uchun javob beradi?",
+   "o": [
+    "Yetkazilgan o‘rtacha og‘ir shikast uchun",
+    "Odam o‘ldirishga suiqasd uchun",
+    "Odam o‘ldirishga tayyorgarlik uchun",
+    "Hech narsa uchun javob bermaydi"
+   ],
+   "e": "JK 26-m. 1–3-q.: o‘ldirishdan ixtiyoriy qaytish uning uchun javobgarlikni istisno qiladi, ammo amalda sodir etilgan qilmish (105-m., o‘rtacha og‘ir shikast) uchun javob beradi."
+  }
+ },
+ {
+  "i": 5,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri (JK 26-m. 1-q.), lekin stemdagi «JK 26-m.» 26-savol (qaysi modda?) javobini ochib beradi.",
+  "fix": {
+   "q": "A. omborga kirish uchun qulfni buzayotganda qo‘riqchi kelib qoldi va A. qochib ketdi. A.ning harakatlari jinoyatdan ixtiyoriy qaytish bo‘ladimi?",
+   "o": [
+    "Yo‘q, to‘xtash A.ga bog‘liq bo‘lmagan",
+    "Ha, jinoyat oxiriga yetkazilmay qolgan",
+    "Ha, mulkka hech qanday zarar yetmagan",
+    "Ha, A. voqea joyini o‘zi tark etgan"
+   ],
+   "e": "JK 26-m. 1-q.: faqat oxiriga yetkazish mumkinligini anglab to‘xtatish qaytish bo‘ladi; tashqi sabab bilan to‘xtash — 25-m. bo‘yicha tamom bo‘lmagan jinoyat."
+  }
+ },
+ {
+  "i": 6,
+  "verdict": "ok",
+  "reason": "JK 25-m. 3-q.: javobgarlik tamom bo‘lgan jinoyat uchun Maxsus qism moddasi bo‘yicha."
+ },
+ {
+  "i": 7,
+  "verdict": "ok",
+  "reason": "JK 58-m. 2-q. «a»: uyushgan guruh a’zosiga 3/4 cheklovi qo‘llanmaydi."
+ },
+ {
+  "i": 8,
+  "verdict": "fix",
+  "reason": "Huquqiy jihatdan to‘g‘ri (58-m. 2-q. «b», 3-q.), lekin variantlardagi «3/4 cheklovi» 12-savol (3/4) javobini ochadi.",
+  "fix": {
+   "q": "A. javobgarlikni og‘irlashtiruvchi holatlarda qasddan odam o‘ldirishga suiqasd qildi. JK 58-m. 2-q.dagi jazo chegarasi cheklovi va umrbod jazo bo‘yicha qaysi qoida to‘g‘ri?",
+   "o": [
+    "Cheklov qo‘llanmaydi, umrbod tayinlanmaydi",
+    "Cheklov qo‘llanadi, umrbod tayinlanmaydi",
+    "Cheklov qo‘llanmaydi, umrbod tayinlanishi mumkin",
+    "Cheklov qo‘llanadi, umrbod tayinlanishi mumkin"
+   ],
+   "e": "JK 58-m. 2-q. «b» (2023-yil tahriri): bu holatga 3/4 qo‘llanmaydi; 3-q.: tamom bo‘lmagan jinoyat uchun umrbod ozodlikdan mahrum qilish tayinlanmaydi."
+  }
+ },
+ {
+  "i": 9,
+  "verdict": "ok",
+  "reason": "JK 26-m. 2–3-q.: faqat alohida jinoyat tarkibiga ega qilmish uchun javob."
+ },
+ {
+  "i": 10,
+  "verdict": "ok",
+  "reason": "JK 58-m. 2-q. «b»: radioaktiv materiallar kontrabandasi — 3/4 qo‘llanmaydi."
+ },
+ {
+  "i": 11,
+  "verdict": "fix",
+  "reason": "To‘g‘ri javob «Suiqasd ham, tayyorgarlik ham emas» — «hech biri» turidagi variant (QOIDALAR 2); stemdagi «JK 25-m.» 27-savol javobini ochadi.",
+  "fix": {
+   "q": "A. avtomobilni tez haydab, ehtiyotsizlik tufayli piyodani urib yuborishiga oz qoldi; piyoda chetga sakrab qoldi. Tamom bo‘lmagan jinoyat qoidalari bo‘yicha bu qanday baholanadi?",
+   "o": [
+    "Tamom bo‘lmagan jinoyat deb baholanmaydi",
+    "Odam o‘ldirishga suiqasd deb baholanadi",
+    "Odam o‘ldirishga tayyorgarlik deb baholanadi",
+    "Shikast yetkazishga suiqasd deb baholanadi"
+   ],
+   "e": "JK 25-m. 1–2-q.: tayyorgarlik ham, suiqasd ham faqat qasddan sodir etiladigan jinoyatga nisbatan bo‘ladi; ehtiyotsizlikda tamom bo‘lmagan jinoyat yo‘q."
+  }
+ },
+ {
+  "i": 12,
+  "verdict": "ok",
+  "reason": "JK 58-m. 2-q.: 3/4."
+ },
+ {
+  "i": 13,
+  "verdict": "ok",
+  "reason": "JK 58-m. 2-q.: 12×3/4=9."
+ },
+ {
+  "i": 14,
+  "verdict": "fix",
+  "reason": "Fakt to‘g‘ri (58-m. 2-q. «b»), lekin «3/4 cheklovi» iborasi 12-savol javobini ochadi.",
+  "fix": {
+   "q": "JK 58-m. 2-q. «b» bandiga ko‘ra nomusga tegishga suiqasdda jabrlanuvchi necha yoshga to‘lmagan bo‘lsa, jazo chegarasi cheklovi qo‘llanmaydi?",
+   "o": [
+    "18 yosh",
+    "16 yosh",
+    "14 yosh",
+    "21 yosh"
+   ],
+   "e": "JK 58-m. 2-q. «b» (2023-yil tahriri): o‘n sakkiz yoshga to‘lmagan jabrlanuvchining nomusiga tegish bilan bog‘liq jinoyatlar."
+  }
+ },
+ {
+  "i": 15,
+  "verdict": "fix",
+  "reason": "Stemda modda ko‘rsatilmagan («b» bandiga ko‘ra — qaysi modda?); «3/4 cheklovi» 12-savolni ochadi.",
+  "fix": {
+   "q": "JK 58-m. 2-q. «b» bandiga ko‘ra jinsiy aloqa qilish bilan bog‘liq tamom bo‘lmagan jinoyatda shaxs necha yoshga to‘lmagan bo‘lsa, jazo chegarasi cheklovi qo‘llanmaydi?",
+   "o": [
+    "16 yosh",
+    "18 yosh",
+    "14 yosh",
+    "15 yosh"
+   ],
+   "e": "JK 58-m. 2-q. «b» (2023-yil tahriri): o‘n olti yoshga to‘lmagan shaxs bilan jinsiy aloqa qilish yoki jinsiy ehtiyojni g‘ayritabiiy qondirish."
+  }
+ },
+ {
+  "i": 16,
+  "verdict": "drop",
+  "reason": "Javob (2023) 8, 10, 14, 15, 21-savollar izohidagi «(2023-yil tahriri)» belgisidan ochiq; faqat sana-trivia."
+ },
+ {
+  "i": 17,
+  "verdict": "drop",
+  "reason": "Javob (2 ta) 0, 1, 6, 12, 19, 24-savollarda doim «tayyorgarlik va suiqasd» juftligi bilan ochiq; trivia."
+ },
+ {
+  "i": 18,
+  "verdict": "drop",
+  "reason": "22-savol variantlari 58-m. 1-q.dagi uchala holatni sanab beradi — javob (3 ta) ochiq."
+ },
+ {
+  "i": 19,
+  "verdict": "fix",
+  "reason": "Fakt to‘g‘ri (58-m. izohi: 2007-y. O‘RQ-99 bilan 2-q. qo‘shilgan), lekin «3/4 bilan cheklovchi» 12-savol javobini ochadi.",
+  "fix": {
+   "q": "Tayyorgarlik va suiqasd uchun jazo muddatining yuqori chegarasini belgilovchi JK 58-m. 2-qismi Kodeksga qaysi yili qo‘shilgan?",
+   "o": [
+    "2007-yil",
+    "2001-yil",
+    "2012-yil",
+    "2018-yil"
+   ],
+   "e": "JK 58-m. 2-q. — 2007-yil 11-iyuldagi O‘RQ-99-son Qonun bilan qo‘shilgan; «b» bandi 2023-yilda qayta tahrirlangan."
+  }
+ },
+ {
+  "i": 20,
+  "verdict": "fix",
+  "reason": "Fakt to‘g‘ri (58-m. 2-q. «a»), «3/4 cheklovi» 12-savolni ochadi.",
+  "fix": {
+   "q": "JK 58-m. 2-q. «a» bandida jazo chegarasi cheklovi qo‘llanmaydigan shaxslar qatorida kim YO‘Q?",
+   "o": [
+    "Xavfli retsidivist",
+    "O‘ta xavfli retsidivist",
+    "Uyushgan guruh a’zosi",
+    "Jinoiy uyushma a’zosi"
+   ],
+   "e": "JK 58-m. 2-q. «a»: o‘ta xavfli retsidivistlar, uyushgan guruh va jinoiy uyushma a’zolari; «xavfli retsidivist» sanalmagan."
+  }
+ },
+ {
+  "i": 21,
+  "verdict": "ok",
+  "reason": "JK 58-m. 2-q. «b»: qo‘shmachilik, fohishaxona, pornografiya bor; jinoyatga jalb qilish yo‘q."
+ },
+ {
+  "i": 22,
+  "verdict": "ok",
+  "reason": "JK 58-m. 1-q.: uch holat; «sarflangan vaqt» yo‘q."
+ },
+ {
+  "i": 23,
+  "verdict": "ok",
+  "reason": "JK 58-m. 3-q."
+ },
+ {
+  "i": 24,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri, lekin stemdagi «JK 25-m. 1-q.» 27-savol (qaysi modda?) javobini ochadi.",
+  "fix": {
+   "q": "Qaysi biri JK bo‘yicha jinoyatga tayyorgarlik ko‘rishning belgisi EMAS?",
+   "o": [
+    "Jinoyat bajarilishi boshlangan bo‘lishi",
+    "Qasddan jinoyatga qaratilganligi",
+    "Shart-sharoit yaratilganligi",
+    "Shaxsga bog‘liq bo‘lmagan to‘xtatilish"
+   ],
+   "e": "JK 25-m. 1-q.: tayyorgarlik jinoyat boshlangunga qadar to‘xtatiladi; boshlangan jinoyatning oxiriga yetmasligi — suiqasd (2-q.)."
+  }
+ },
+ {
+  "i": 25,
+  "verdict": "fix",
+  "reason": "Distraktorlar «Tayyorgarlik/Suiqasd bosqichida harakatni to‘xtatish» ixtiyoriylik shartisiz — majburan to‘xtatish qaytish emas, bahsli; 1 va 3 variantlar deyarli bir xil; stemdagi «26-m.» 26-savolni ochadi.",
+  "fix": {
+   "q": "Quyidagilardan qaysi biri JK bo‘yicha jinoyat sodir etishdan ixtiyoriy qaytish shakli sifatida nazarda tutilMAGAN?",
+   "o": [
+    "Tamom jinoyatdan so‘ng zararni ixtiyoriy qoplash",
+    "Tayyorgarlikni ixtiyoriy to‘xtatish",
+    "Bevosita qaratilgan harakatni ixtiyoriy to‘xtatish",
+    "Jinoiy oqibatning oldini ixtiyoriy olish"
+   ],
+   "e": "JK 26-m. 1-q.: tayyorgarlik yoki bevosita qaratilgan harakatni to‘xtatish, jinoiy oqibatning oldini olish; tamom jinoyatdan keyin zararni qoplash — qaytish emas."
+  }
+ },
+ {
+  "i": 26,
+  "verdict": "ok",
+  "reason": "JK 26-m.; stem-leak boshqa savollarda tuzatildi (5, 25)."
+ },
+ {
+  "i": 27,
+  "verdict": "ok",
+  "reason": "JK 25-m. 1-q.; stem-leak boshqa savollarda tuzatildi (11, 24)."
+ },
+ {
+  "i": 28,
+  "verdict": "drop",
+  "reason": "19-savol stemi «3/4 bilan cheklovchi 58-m. 2-qismi» deb javobni aytadi; 3/4 fakti 12, 13-savollarda ham (2 tadan ortiq)."
+ },
+ {
+  "i": 29,
+  "verdict": "drop",
+  "reason": "14, 15, 16, 20, 21-savollar stemi «58-m. 2-q. «b»/«a»» cheklov istisnolarini 58-m.da deb ochiq aytadi."
+ },
+ {
+  "i": 30,
+  "verdict": "ok",
+  "reason": "JK 28-m. 5-q.: vosita berish — yordamchi."
+ },
+ {
+  "i": 31,
+  "verdict": "ok",
+  "reason": "JK 28-m. 4-q.: qiziqtirish — dalolatchi."
+ },
+ {
+  "i": 32,
+  "verdict": "ok",
+  "reason": "JK 28-m. 2-q.; 17-m.: o‘g‘rilik (169) uchun 14 yosh — 12 yoshli javob bermaydi."
+ },
+ {
+  "i": 33,
+  "verdict": "ok",
+  "reason": "JK 28-m. 3-q.: rahbarlik — tashkilotchi."
+ },
+ {
+  "i": 34,
+  "verdict": "ok",
+  "reason": "JK 28-m. 5-q.: oldindan va’da — yordamchi."
+ },
+ {
+  "i": 35,
+  "verdict": "ok",
+  "reason": "JK 29-m. 2-q."
+ },
+ {
+  "i": 36,
+  "verdict": "ok",
+  "reason": "JK 29-m. 4-q.: birgalikda jinoiy faoliyat uchun oldindan birlashish."
+ },
+ {
+  "i": 37,
+  "verdict": "ok",
+  "reason": "JK 31-m. 1-q., 241-m. 1-q.; 97-m. 1-q. (10–15 yil) — 15-m. bo‘yicha o‘ta og‘ir."
+ },
+ {
+  "i": 38,
+  "verdict": "ok",
+  "reason": "JK 30-m. 4-q.: eksstess — faqat bajaruvchi javob beradi."
+ },
+ {
+  "i": 39,
+  "verdict": "fix",
+  "reason": "Huquqiy jihatdan to‘g‘ri (30-m. 5-q.), lekin distraktor «Jazosi 3/4 bilan cheklanadi» 12-savol javobini ochadi.",
+  "fix": {
+   "q": "A. B.ni S.ning uyiga o‘t qo‘yishga ko‘ndirdi. Keyin niyatidan voz kechib, o‘z vaqtida ichki ishlar organlariga xabar berdi va yong‘inning oldi olindi. A. qanday javob beradi?",
+   "o": [
+    "Javobgarlikka tortilmaydi",
+    "Dalolatchi sifatida javob beradi",
+    "Tayyorgarlik uchun javob beradi",
+    "Jazo yengillashtirilib javob beradi"
+   ],
+   "e": "JK 30-m. 5-q.: dalolatchi jinoyatning oldini olish uchun o‘ziga bog‘liq barcha choralarni o‘z vaqtida ko‘rsa, ishtirokchilik uchun javobgarlik istisno qilinadi."
+  }
+ },
+ {
+  "i": 40,
+  "verdict": "ok",
+  "reason": "JK 30-m. 5-q.: barcha choralar ko‘rilmagan — dalolatchi (28-m. 4-q.)."
+ },
+ {
+  "i": 41,
+  "verdict": "ok",
+  "reason": "JK 31-m. 3-q.: yaqin qarindosh javobgar emas."
+ },
+ {
+  "i": 42,
+  "verdict": "ok",
+  "reason": "JK 27-m.: ikki yoki undan ortiq; 53-savoldagi leak tuzatildi."
+ },
+ {
+  "i": 43,
+  "verdict": "fix",
+  "reason": "Fakt to‘g‘ri; stemdagi «JK 29-m.» 56-savol (qaysi modda?) javobini ochadi. (Yumshoq leak: 35/36-savol variantlari 4 shaklni sanaydi.)",
+  "fix": {
+   "q": "JK bo‘yicha jinoyatda ishtirokchilik nechta shaklda bo‘ladi?",
+   "o": [
+    "4 ta",
+    "3 ta",
+    "5 ta",
+    "2 ta"
+   ],
+   "e": "JK 29-m. 1-q.: oddiy ishtirokchilik, murakkab ishtirokchilik, uyushgan guruh, jinoiy uyushma."
+  }
+ },
+ {
+  "i": 44,
+  "verdict": "fix",
+  "reason": "Fakt to‘g‘ri; stemdagi «JK 28-m.» 55-savol javobini ochadi.",
+  "fix": {
+   "q": "JK bo‘yicha bajaruvchini ham qo‘shib hisoblaganda jinoyat ishtirokchilarining nechta turi bor?",
+   "o": [
+    "4 ta",
+    "3 ta",
+    "5 ta",
+    "2 ta"
+   ],
+   "e": "JK 28-m. 1-q.: bajaruvchi bilan bir qatorda tashkilotchi, dalolatchi va yordamchi."
+  }
+ },
+ {
+  "i": 45,
+  "verdict": "ok",
+  "reason": "JK 29-m. 5-q."
+ },
+ {
+  "i": 46,
+  "verdict": "ok",
+  "reason": "JK 31-m. 1-q."
+ },
+ {
+  "i": 47,
+  "verdict": "ok",
+  "reason": "JK 31-m. 1-q. izohi: 2016-y. 25-apreldagi O‘RQ-405."
+ },
+ {
+  "i": 48,
+  "verdict": "ok",
+  "reason": "VII bob: 27–31-moddalar (VIII bob 32-m.dan)."
+ },
+ {
+  "i": 49,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; stemdagi «JK 28-m.» 55-savol javobini ochadi.",
+  "fix": {
+   "q": "Qaysi biri JK bo‘yicha jinoyat ishtirokchisi turi EMAS?",
+   "o": [
+    "Daxldor shaxs",
+    "Dalolatchi",
+    "Tashkilotchi",
+    "Yordamchi"
+   ],
+   "e": "JK 28-m. 1-q.: bajaruvchi, tashkilotchi, dalolatchi, yordamchi; jinoyatga daxldorlik — alohida institut (31-m.)."
+  }
+ },
+ {
+  "i": 50,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; stemdagi «JK 29-m.» 56-savol javobini ochadi.",
+  "fix": {
+   "q": "Qaysi biri JK bo‘yicha jinoyatda ishtirokchilik shakli EMAS?",
+   "o": [
+    "Jinoyatlar majmui",
+    "Oddiy ishtirokchilik",
+    "Uyushgan guruh",
+    "Jinoiy uyushma"
+   ],
+   "e": "JK 29-m. 1-q.: oddiy, murakkab ishtirokchilik, uyushgan guruh, jinoiy uyushma; jinoyatlar majmui — bir qancha jinoyat instituti (VIII bob)."
+  }
+ },
+ {
+  "i": 51,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; stemdagi «JK 28-m. 5-q.» 55-savol javobini ochadi.",
+  "fix": {
+   "q": "Qaysi harakat JK bo‘yicha yordamchilik EMAS?",
+   "o": [
+    "Jinoyatga boshqani ko‘ndirish",
+    "Maslahat berib ko‘maklashish",
+    "Ko‘rsatma berib ko‘maklashish",
+    "To‘siqlarni yo‘qotib ko‘maklashish"
+   ],
+   "e": "JK 28-m. 5-q.: maslahat, ko‘rsatma, vosita berish, to‘siqlarni yo‘qotish, oldindan va’da; jinoyatga qiziqtirish — dalolatchilik (4-q.)."
+  }
+ },
+ {
+  "i": 52,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri (31-m. 2-q., 241-m. 2-q.); stemdagi «31-m. 2-q.» 58-savol javobini ochadi.",
+  "fix": {
+   "q": "Oldindan va’da bermagan shaxsning qaysi qilmishi JK 241-m. bo‘yicha javobgarlikka sabab bo‘lMAYDI?",
+   "o": [
+    "Uncha og‘ir bo‘lmagan jinoyat izini yashirish",
+    "Og‘ir jinoyat sodir etgan shaxsni yashirish",
+    "O‘ta og‘ir jinoyat sodir etgan shaxsni yashirish",
+    "O‘ta og‘ir jinoyat izlarini yashirish"
+   ],
+   "e": "JK 31-m. 2-q.: va’dasiz yashirish faqat 241-m.da nazarda tutilgan hollarda; 241-m. 2-q. faqat og‘ir yoki o‘ta og‘ir jinoyatlarni yashirishni nazarda tutadi."
+  }
+ },
+ {
+  "i": 53,
+  "verdict": "fix",
+  "reason": "Variant «Kamida ikki shaxs qatnashuvi» 42-savol javobini (2 ta) ochadi.",
+  "fix": {
+   "q": "Qaysi biri JK 27-m. bo‘yicha ishtirokchilikning zaruriy belgisi EMAS?",
+   "o": [
+    "Oldindan til biriktirilganlik",
+    "Bir nechta shaxs qatnashuvi",
+    "Jinoyatning qasddan sodir etilishi",
+    "Birgalashib qatnashish"
+   ],
+   "e": "JK 27-m.: ikki yoki undan ortiq shaxs, qasddan jinoyat, birgalashib qatnashish; til biriktirmagan holda ham ishtirokchilik bor (29-m. 2-q.)."
+  }
+ },
+ {
+  "i": 54,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; stemdagi «JK 28-m. 2-q.» 55-savol javobini ochadi.",
+  "fix": {
+   "q": "Qaysi biri JK bo‘yicha shaxsni jinoyatni bajaruvchi deb topish asosi EMAS?",
+   "o": [
+    "Jinoyatga rahbarlik qilganlik",
+    "Jinoyatni bevosita to‘la sodir etganlik",
+    "Jinoyatni bevosita qisman sodir etganlik",
+    "Boshqa vositalardan foydalanib sodir etganlik"
+   ],
+   "e": "JK 28-m. 2-q.: bevosita to‘la yoki qisman, yoxud boshqa shaxs/vositalardan foydalanib sodir etgan — bajaruvchi; rahbarlik — tashkilotchi (3-q.)."
+  }
+ },
+ {
+  "i": 55,
+  "verdict": "fix",
+  "reason": "Stem to‘rt turni sanab, 44-savol javobini (4 ta) ochadi.",
+  "fix": {
+   "q": "Jinoyat ishtirokchilarining turlari va har birining ta’rifi JK’ning qaysi moddasida berilgan?",
+   "o": [
+    "28-modda",
+    "27-modda",
+    "29-modda",
+    "30-modda"
+   ],
+   "e": "JK 28-m.: jinoyat ishtirokchilarining turlari va ta’riflari."
+  }
+ },
+ {
+  "i": 56,
+  "verdict": "ok",
+  "reason": "JK 29-m. 4–5-q.; leak 43, 50-savollarda tuzatildi."
+ },
+ {
+  "i": 57,
+  "verdict": "ok",
+  "reason": "JK 30-m. 1-q."
+ },
+ {
+  "i": 58,
+  "verdict": "ok",
+  "reason": "JK 31-m. 2-q.; leak 52-savolda tuzatildi."
+ },
+ {
+  "i": 59,
+  "verdict": "ok",
+  "reason": "JK 58-m. 4-q."
+ },
+ {
+  "i": 60,
+  "verdict": "ok",
+  "reason": "JK 37-m. 1-q."
+ },
+ {
+  "i": 61,
+  "verdict": "ok",
+  "reason": "JK 37-m. 3-q."
+ },
+ {
+  "i": 62,
+  "verdict": "fix",
+  "reason": "Stem 37-m. 4-q. ta’rifini deyarli so‘zma-so‘z beradi («zarar yetkazish maqsadida ... hujum qilishga undadi») — QOIDALAR 2.",
+  "fix": {
+   "q": "A. B.ni kaltaklash uchun bahona izlab, uni ataylab haqoratladi; B. g‘azablanib A.ga tashlangach, A. uni kaltakladi. A.ning harakati qanday baholanadi?",
+   "o": [
+    "Zaruriy mudofaa deb topilmaydi",
+    "Zaruriy mudofaa deb topiladi",
+    "Mudofaa chegarasidan chiqish",
+    "Oxirgi zarurat deb topiladi"
+   ],
+   "e": "JK 37-m. 4-q.: zarar yetkazish maqsadida qasddan hujum qilish istagini qo‘zg‘atish zaruriy mudofaa deb topilmaydi."
+  }
+ },
+ {
+  "i": 63,
+  "verdict": "ok",
+  "reason": "JK 37-m. 1-q. (zarar tajovuzchiga), 38-m. 1-q."
+ },
+ {
+  "i": 64,
+  "verdict": "ok",
+  "reason": "JK 38-m. 1-q."
+ },
+ {
+  "i": 65,
+  "verdict": "ok",
+  "reason": "JK 38-m. 3-q."
+ },
+ {
+  "i": 66,
+  "verdict": "ok",
+  "reason": "JK 39-m. 1, 4-q."
+ },
+ {
+  "i": 67,
+  "verdict": "fix",
+  "reason": "B. qarshilikni to‘xtatib yotgach tepish — ushlash tugagan, bu ushlash chegarasidan chiqishmi yoki oddiy qasddan shikastmi — bahsli (39-m. 1-q. «ushlash vaqtida»). Fakt ushlash jarayoniga ko‘chirildi.",
+  "fix": {
+   "q": "B. talonchilik qilib qochdi. A. uni politsiyaga topshirish uchun quvdi; B.ni qo‘l bilan ushlash mumkin bo‘lsa-da, A. ataylab temir bilan boshiga urib, og‘ir jarohat yetkazdi. Bu qanday baholanadi?",
+   "o": [
+    "Ushlash choralari chegarasidan chiqish",
+    "Zaruriy mudofaa chegarasidan chiqish",
+    "Oxirgi zarurat chegarasidan chiqish",
+    "Qonuniy ushlash, jinoyat emas"
+   ],
+   "e": "JK 39-m. 2-q.: ushlash zarurati taqozo etmagan, vosita va usulga mos kelmaydigan qasddan zarar — ushlash choralari chegarasidan chiqish."
+  }
+ },
+ {
+  "i": 68,
+  "verdict": "ok",
+  "reason": "JK 40-m. 2-q."
+ },
+ {
+  "i": 69,
+  "verdict": "ok",
+  "reason": "JK 40-m. 3-q."
+ },
+ {
+  "i": 70,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri (41-m. 2–3-q.); stem «A.?» bilan tugaydi — noaniq so‘roq.",
+  "fix": {
+   "q": "Rahbar A. ilmiy bilimlarga mos, tavakkalsiz erishib bo‘lmaydigan foydali loyihani zarar oldini olish choralari bilan amalga oshirdi; natija chiqmadi, zarar kutilgan foydadan oshdi. A. javob beradimi?",
+   "o": [
+    "Javobgarlik kelib chiqmaydi",
+    "Ehtiyotsizlik uchun javob beradi",
+    "Zarar farqi uchun javob beradi",
+    "Tavakkalchilik asossiz deb topiladi"
+   ],
+   "e": "JK 41-m. 2–3-q.: shartlar bajarilgan; foydali natijaga erishilmasa va zarar kutilgan foydadan ko‘p bo‘lsa ham, zarar javobgarlikka sabab bo‘lmaydi."
+  }
+ },
+ {
+  "i": 71,
+  "verdict": "fix",
+  "reason": "Distraktor «38-m. qoidalari bilan baholanadi» 87-savol javobini (38-m.) ochadi.",
+  "fix": {
+   "q": "B. kassir A.ning qo‘lini kuch bilan ushlab, uning qo‘li bilan pul o‘tkazish hujjatiga imzo qo‘ydirdi; A. o‘z harakatini boshqara olmadi. A.ning qilmishi qanday baholanadi?",
+   "o": [
+    "Jinoyat hisoblanmaydi",
+    "Zaruriy mudofaa deb baholanadi",
+    "Umumiy asoslarda javob beradi",
+    "Jazo yengillashtirilib javob beradi"
+   ],
+   "e": "JK 41¹-m. 1-q.: majburlash oqibatida shaxs o‘z harakatini boshqara olmagan bo‘lsa — jinoyat hisoblanmaydi."
+  }
+ },
+ {
+  "i": 72,
+  "verdict": "fix",
+  "reason": "Fakt to‘g‘ri (7 ta); izohdagi «(2018-yil tahriri)» 74-savol javobini (2018) ochadi, 2024–26 tahriri emas — belgi shart emas.",
+  "fix": {
+   "q": "JK 35-m. 2-q.da qilmishning jinoiyligini istisno qiluvchi nechta holat sanab o‘tilgan?",
+   "o": [
+    "7 ta",
+    "6 ta",
+    "8 ta",
+    "5 ta"
+   ],
+   "e": "JK 35-m. 2-q.: kam ahamiyatlilik, zaruriy mudofaa, oxirgi zarurat, ushlash, buyruq, asosli tavakkalchilik, majburlash yoki qo‘rqitish."
+  }
+ },
+ {
+  "i": 73,
+  "verdict": "drop",
+  "reason": "80-savol variantlari 41-m. 2-q.dagi uchala shartni sanab beradi — javob (3 ta) ochiq."
+ },
+ {
+  "i": 74,
+  "verdict": "ok",
+  "reason": "41¹-m. izohi: 2018-y. 9-yanvar O‘RQ-459; 72, 79-savol izohidagi leak tuzatildi."
+ },
+ {
+  "i": 75,
+  "verdict": "drop",
+  "reason": "O‘z kuchini yo‘qotgan 38-m. 5-q.ga tayanadi (QOIDALAR 1: repealed qismlar ishlatilmaydi); trivia."
+ },
+ {
+  "i": 76,
+  "verdict": "ok",
+  "reason": "41-m. izohi: 2012-y. 29-dekabr O‘RQ-345; 89-savol izohidagi leak tuzatildi."
+ },
+ {
+  "i": 77,
+  "verdict": "ok",
+  "reason": "JK 38-m. 1-q.: kamroq zarar — faqat 9 mln."
+ },
+ {
+  "i": 78,
+  "verdict": "ok",
+  "reason": "JK 41-m. 4-q.: halok bo‘lish xavfi, ekologiya halokati, boshqacha og‘ir oqibatlar."
+ },
+ {
+  "i": 79,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; izohdagi «(2018-yil tahriri)» 74-savolni ochadi.",
+  "fix": {
+   "q": "Qaysi biri JK 35-m. 2-q.dagi jinoiylikni istisno qiluvchi holatlar qatorida YO‘Q?",
+   "o": [
+    "Jabrlanuvchining roziligi",
+    "Asosli tavakkalchilik",
+    "Buyruq yoki vazifani bajarish",
+    "Ruhiy majburlash yoki qo‘rqitish"
+   ],
+   "e": "JK 35-m. 2-q.: yetti holat sanalgan; jabrlanuvchining roziligi ular qatorida yo‘q."
+  }
+ },
+ {
+  "i": 80,
+  "verdict": "ok",
+  "reason": "JK 41-m. 2-q."
+ },
+ {
+  "i": 81,
+  "verdict": "ok",
+  "reason": "JK 38-m. 4-q."
+ },
+ {
+  "i": 82,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; stemdagi «JK 39-m. 3-q. ushlashda» 86-savol javobini ochadi.",
+  "fix": {
+   "q": "JK ushlashda yetkazilgan zarar qonuniyligini baholashda nomma-nom sanagan holatlar qatorida qaysi biri YO‘Q?",
+   "o": [
+    "Ushlanuvchining moddiy ahvoli",
+    "Ushlanuvchining qochishga urinishi",
+    "Ushlovchining kuchi va imkoniyatlari",
+    "Ushlovchining ruhiy holati"
+   ],
+   "e": "JK 39-m. 3-q.: ushlanuvchining qochish uchun harakatlari, ushlovchining kuchi va imkoniyatlari, ruhiy holati va boshqa holatlar; moddiy ahvol sanalmagan."
+  }
+ },
+ {
+  "i": 83,
+  "verdict": "ok",
+  "reason": "JK 35-m. 1-q."
+ },
+ {
+  "i": 84,
+  "verdict": "ok",
+  "reason": "JK 41¹-m. 1-q."
+ },
+ {
+  "i": 85,
+  "verdict": "ok",
+  "reason": "JK 40-m. 2-q."
+ },
+ {
+  "i": 86,
+  "verdict": "ok",
+  "reason": "JK 39-m.; leak 82-savolda tuzatildi."
+ },
+ {
+  "i": 87,
+  "verdict": "ok",
+  "reason": "JK 41¹-m. 2-q. → 38-m.; leak 71-savolda tuzatildi."
+ },
+ {
+  "i": 88,
+  "verdict": "ok",
+  "reason": "JK 36-m."
+ },
+ {
+  "i": 89,
+  "verdict": "fix",
+  "reason": "Mazmun to‘g‘ri; izohdagi «(2012-yil qo‘shilgan)» 76-savol javobini ochadi (2024–26 tahriri emas).",
+  "fix": {
+   "q": "Tadbirkorning kredit majburiyatini bajarmagani bank xodimini jinoiy javobgarlikka tortishga asos bo‘lmasligi qaysi moddada?",
+   "o": [
+    "41-modda",
+    "40-modda",
+    "41¹-modda",
+    "38-modda"
+   ],
+   "e": "JK 41-m. 5-q.: tadbirkorlik va tijorat tavakkalchiligi bilan bog‘liq kredit majburiyati bajarilmasligi bank xodimini javobgarlikka tortishga asos emas."
+  }
+ }
+]

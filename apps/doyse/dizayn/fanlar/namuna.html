@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE · Fanlar namunasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--txt:#1B1F3B;--dim:#6B7090;--line:#E3E5EF;--ok:#16A34A;--bad:#E5484D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--txt);background:#F4F5FA;min-height:100vh}
+h1,h2,h3,.ex{font-family:'Exo 2',Inter,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin-bottom:14px}.head h1{font-size:26px}.head .dim{color:var(--dim);font-size:14px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.steps button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font:800 13px Inter;cursor:pointer;color:var(--txt)}
+.steps button.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}
+.stage{display:grid;grid-template-columns:390px 1fr;gap:22px;align-items:start}@media(max-width:900px){.stage{grid-template-columns:1fr}}
+.phone{width:375px;height:760px;border-radius:44px;background:#111;padding:12px;box-shadow:0 20px 50px rgba(20,24,60,.25);margin:0 auto}
+.scr{width:100%;height:100%;border-radius:34px;overflow:auto;position:relative;background:linear-gradient(180deg,#EEE9FF,#E6F4FF)}
+.note{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px 20px;line-height:1.6;font-size:15px}
+.note h2{font-size:20px;margin-bottom:6px}.note b{color:#1B1F3B}.note .tag{display:inline-block;background:#EEF0FF;color:#3B5BDB;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:800;margin:2px 4px 2px 0}
+.note ul{margin:6px 0 0 18px}
+/* telefon ichidagi elementlar */
+.tb{display:flex;align-items:center;justify-content:space-between;padding:16px 18px 6px}.logo{font:900 18px 'Exo 2';letter-spacing:4px}
+.pad{padding:8px 16px 90px}
+.h2{font:900 24px 'Exo 2';margin:6px 0 4px}.dim{color:var(--dim)}
+.fan{border-radius:22px;padding:18px;color:#fff;margin:12px 0;cursor:pointer;position:relative;overflow:hidden;box-shadow:0 6px 0 rgba(0,0,0,.18);transition:.15s}
+.fan:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.18)}
+.fan .ic{font-size:34px}.fan .nm{font:900 21px 'Exo 2';margin:4px 0 2px}.fan .sub{font-size:13px;opacity:.9}.fan .st{position:absolute;right:16px;top:16px;font-size:12px;font-weight:800;background:rgba(255,255,255,.22);padding:4px 10px;border-radius:99px}
+.fan.soon{background:#E7E8F0!important;color:#8A8FA8;box-shadow:0 4px 0 #D6D8E3;cursor:default}.fan.soon .st{background:#fff;color:#8A8FA8}
+.fan.join{background:#fff!important;color:var(--txt);border:2px dashed #C9CDE0;box-shadow:none}.fan.join .st{background:#EEF0FF;color:#3B5BDB}
+.sec{font-size:12px;letter-spacing:2px;font-weight:800;color:var(--dim);margin:18px 2px 0}
+.card{background:#fff;border:2px solid var(--line);border-radius:18px;padding:14px;margin:10px 0;box-shadow:0 4px 0 var(--line)}
+.btn{display:block;width:100%;border:0;border-radius:16px;padding:15px;font:900 16px 'Exo 2';color:#2a1d00;background:#F5B83D;box-shadow:0 4px 0 #C98A0B;cursor:pointer;margin-top:10px;text-align:center}
+.btn.g{background:#fff;color:var(--txt);border:2px solid var(--line);box-shadow:0 4px 0 var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:10px 0}.grid3 div{border-radius:14px;color:#fff;font-weight:800;font-size:12px;text-align:center;padding:12px 4px}.grid3 span{display:block;font-size:22px}
+.tp{display:flex;gap:10px;align-items:center;padding:10px 12px}.tp .n{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:13px;flex:none}
+.bar{height:5px;border-radius:5px;background:#E6EAF2;margin-top:5px}.bar b{display:block;height:5px;border-radius:5px}
+.nav{position:sticky;bottom:0;display:flex;background:rgba(255,255,255,.95);border-top:2px solid var(--line);padding:8px 0 14px}.nav div{flex:1;text-align:center;font-size:11px;font-weight:800;color:#9AA0B8}.nav div b{display:block;font-size:20px}.nav .on{color:#1B1F3B}
+.chat{background:#DCE6F0;min-height:100%;padding:14px 12px 120px}.bub{background:#fff;border-radius:16px 16px 16px 4px;padding:10px 12px;font-size:14px;max-width:85%;margin:8px 0;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.kb{position:absolute;left:0;right:0;bottom:0;background:#F1F3F6;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:6px}.kb div{background:#fff;border-radius:10px;padding:11px 6px;text-align:center;font-size:13.5px;font-weight:700;box-shadow:0 1px 1px rgba(0,0,0,.1)}.kb .w{grid-column:span 2;background:#3390EC;color:#fff;cursor:pointer;animation:pl 1.6s infinite}
+@keyframes pl{0%,100%{box-shadow:0 0 0 0 rgba(51,144,236,.6)}50%{box-shadow:0 0 0 8px rgba(51,144,236,0)}}
+.pill{display:inline-block;border:2px solid var(--line);background:#fff;border-radius:99px;padding:8px 14px;font-weight:800;font-size:14px;margin:4px 4px 0 0;cursor:pointer}.pill.on{color:#fff;border-color:transparent}
+input{width:100%;font:inherit;font-size:16px;padding:13px;border-radius:14px;border:2px solid var(--line);margin-top:8px}
+.qr{width:150px;height:150px;margin:8px auto;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/22px 22px;border:8px solid #fff;outline:3px solid #0E9F9A;border-radius:10px}
+/* shtab */
+.desk{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(20,24,60,.12)}
+.dtop{display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:2px solid var(--line);flex-wrap:wrap}.dtop .logo{font-size:16px;letter-spacing:4px}
+.fsw{display:flex;gap:6px;flex-wrap:wrap}.fsw span{border-radius:12px;padding:8px 12px;font-weight:900;font-size:13px;cursor:pointer;border:2px solid var(--line);background:#fff}.fsw span.on{color:#fff;border-color:transparent}.fsw span.soon{color:#A3A7BD;cursor:default}
+.tabs{display:flex;gap:6px;padding:10px 16px;background:#FAFAFD;border-bottom:2px solid var(--line);flex-wrap:wrap}.tabs span{padding:7px 12px;border-radius:99px;font-weight:800;font-size:13px;background:#fff;border:2px solid var(--line)}.tabs span.on{background:#F5B83D;border-color:#F5B83D}
+.dbody{padding:16px;display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:700px){.dbody{grid-template-columns:1fr}}
+.arrow{font-size:13px;color:#3B5BDB;font-weight:800}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="head"><h1>DOYSE · ko‘p fanli platforma — namuna</h1><div class="dim">Bosib ko‘ring: tepadagi qadamlar yoki telefon ichidagi tugmalar. Talaba: <b>Karimova Dilnoza</b> — JH (103) va DHN (DHN-1) fanlarida.</div></div>
+ <div class="steps" id="steps"></div>
+ <div class="stage"><div id="left"></div><div id="right"></div></div>
+</div>
+<script>
+const F={
+ jh:{n:'Jinoyat huquqi',ic:'⚖',c1:'#F5B83D',c2:'#C98300',g:'103',my:1,lvl:'🔥 12 · 840 XP'},
+ dhn:{n:'Davlat va huquq nazariyasi',ic:'🏛',c1:'#0E9F9A',c2:'#0369A1',g:'DHN-1',my:1,lvl:'🔥 3 · 210 XP'},
+ fh:{n:'Fuqarolik huquqi',ic:'📜',c1:'#3B82F6',c2:'#1D4ED8',soon:1},
+ kh:{n:'Konstitutsiyaviy huquq',ic:'🇺🇿',c1:'#A855F7',c2:'#BE185D',soon:1},
+ mh:{n:'Mehnat huquqi',ic:'👷',c1:'#F97316',c2:'#C2410C',soon:1}};
+let FH_READY=0,CUR='dhn',STEP=0;
+const gr=f=>'linear-gradient(135deg,'+F[f].c1+','+F[f].c2+')';
+const S=[
+ ['1. Bot → «DOYSE»',bot,'<h2>1. Botdan kirish</h2>Talaba botda pastdagi <b>DOYSE</b> tugmasini bosadi — ilova ochiladi va <b>har safar</b> rangli «Fanni tanlang» chiqadi (poll #4).<div class="arrow mt">▶ Telefonda «DOYSE» tugmasini bosing</div>'],
+ ['2. Fanni tanlang',pick,'<h2>2. Fanni tanlang</h2><ul><li><b>O‘z fanlari</b> yuqorida — katta rangli kartalar, oxirgi kirgan fan birinchi (#3, #4).</li><li>Har kartada <b>shu fandagi</b> seriya va XP — har fanda alohida (#8).</li><li>Tayyor bo‘lmagan fanlar — <b>«Tez kunda»</b> kulrang (#15).</li><li>Tayyor, lekin yozilmagan fan — <b>«Qo‘shilish»</b> (#16) — 6-qadamda.</li></ul>'],
+ ['3. DHN uyi',home,'<h2>3. Fan uyi (shablon)</h2>Har yangi fan bir xil shablonda, o‘z rangida (#18): ⚡ Blits, mashq tugmalari, 15 mavzu, TOP-10 — <b>faqat shu fan bo‘yicha</b> (#6, #8). Pastki menyu: Bosh · Mashq · Seminar · Profil.<br><span class="tag">JH uyi hozirgidek qoladi</span>'],
+ ['4. Profil → fanni o‘zgartirish',prof,'<h2>4. Fanni almashtirish — Profildan</h2>Siz tanlaganingizdek (#19): Profil → <b>«🔄 Fanni o‘zgartirish»</b> → yana rangli tanlash ekrani. Profilda har fan bo‘yicha alohida seriya, XP va o‘rin; bildirishnomalarni fan bo‘yicha o‘chirish (#11).'],
+ ['5. QR → seminar',qr,'<h2>5. QR kod — to‘g‘ri seminarga</h2>Proyektordagi QR skanerlanadi → Telegram → <b>tanlash ekranisiz</b> to‘g‘ri <b>o‘sha fan seminariga</b> (#5). Birinchi marta kelgan talaba faqat <b>familiya-ism</b> yozadi — fan va guruh QR dan olinadi (#16).'],
+ ['6. Yangi fanga qo‘shilish',joinF,'<h2>6. Yangi fan tayyor bo‘lganda</h2>Masalan ertaga Fuqarolik huquqi qo‘shilsa: kartasi <b>«Qo‘shilish»</b> bo‘ladi → talaba guruhini tanlaydi (FH-101/FH-102) → fan uning ro‘yxatiga qo‘shiladi. Yoki birinchi seminar QR i orqali avtomatik (#16).'],
+ ['7. Shtab — fan almashtirgich',desk,'<h2>7. Ustoz shtabi</h2>Tepada <b>rangli fan almashtirgich</b> (#9): Sessiya, Guruhlar, Jurnal, Faollik, Liga — hammasi tanlangan fan bo‘yicha. Ustoz faqat <b>o‘z fanlarini</b> ko‘radi, admin — hammasini (#10). Guruhlar: JH — 101–105 (o‘zgarmaydi), DHN — DHN-1 (#17).'],
+ ['8. Yangi fan qo‘shish',addDesk,'<h2>8. Yangi fan qanday qo‘shiladi</h2>Siz darslik/ma’ruzalarni berasiz → men 15 mavzu × 30 savol + 150 kartochka tayyorlayman (ikkinchi agent darslik bilan tekshiradi) → fan «Tez kunda» dan <b>ochiq</b> holatga o‘tadi, rang va belgisi bilan (#12, #13). Premium — bitta obuna barcha fanlarga (#7).']];
+function steps(){$('steps').innerHTML=S.map((s,i)=>'<button class="'+(i===STEP?'on':'')+'" onclick="go('+i+')">'+s[0]+'</button>').join('')}
+function $(i){return document.getElementById(i)}
+function go(i){STEP=i;steps();const s=S[i];$('right').innerHTML='<div class="note">'+s[2]+'</div>';
+ if(i===6||i===7){$('left').innerHTML='';$('right').innerHTML='<div class="note" style="margin-bottom:14px">'+s[2]+'</div>'+(i===6?desk():addDesk());return}
+ $('left').innerHTML='<div class="phone"><div class="scr" id="scr"></div></div>';$('scr').innerHTML=s[1]()}
+function bot(){return '<div class="chat"><div style="text-align:center;font-weight:800;margin-bottom:8px">DOYSE 🤖</div><div class="bub">Assalomu alaykum, Dilnoza! 👋<br>Fanni tanlash uchun pastdagi <b>DOYSE</b> tugmasini bosing.</div><div class="bub">🏛 DHN · 2-mavzu bo‘yicha seminar ertaga 10:00 da.</div></div><div class="kb"><div class="w" onclick="go(1)">🚀 DOYSE</div><div>📊 Natijam</div><div>⭐ Premium</div><div>⚙️ Sozlamalar</div><div>❓ Yordam</div></div>'}
+function fanCard(k,st){const f=F[k],soon=f.soon&&!(k==='fh'&&FH_READY),join=k==='fh'&&FH_READY&&!f.my;
+ return '<div class="fan'+(soon?' soon':join?' join':'')+'" style="background:'+(soon||join?'':gr(k))+'" onclick="'+(soon?'':join?'go(5)':"CUR='"+k+"';go(2)")+'"><span class="st">'+(soon?'⏳ Tez kunda':join?'＋ Qo‘shilish':f.g+'-guruh')+'</span><div class="ic">'+f.ic+'</div><div class="nm">'+f.n+'</div><div class="sub">'+(soon?'Materiallar tayyorlanmoqda':join?'Guruhingizni tanlab qo‘shiling':f.lvl)+'</div></div>'}
+function pick(){return '<div class="tb"><span class="logo">DOYSE</span><span class="dim" style="font-size:13px">Dilnoza</span></div><div class="pad"><div class="h2">Fanni tanlang</div><div class="dim" style="font-size:14px">Bugun qaysi fan bilan ishlaymiz?</div>'+
+ '<div class="sec">MENING FANLARIM</div>'+fanCard('dhn')+fanCard('jh')+'<div class="sec">BOSHQA FANLAR</div>'+['fh','kh','mh'].map(k=>fanCard(k)).join('')+'</div>'}
+function home(){const f=F[CUR];if(CUR==='jh')return '<div class="tb"><span class="logo">DOYSE</span><span>🔥 12</span></div><div class="pad"><div class="card" style="text-align:center;padding:30px 14px"><div style="font-size:44px">⚖</div><div class="h2">Jinoyat huquqi</div><div class="dim">Hozirgi JH bosh sahifasi <b>o‘zgarmaydi</b>: Kunning ishi, kunlik maqsad, detektiv, dalillar…</div></div><button class="btn g" onclick="go(1)">← Fanni tanlang</button></div>';
+ return '<div class="tb"><span class="logo">DOYSE</span><span style="background:'+gr(CUR)+';color:#fff;border-radius:99px;padding:5px 12px;font-weight:800;font-size:12.5px">'+f.ic+' DHN · 🔥 3</span></div><div class="pad">'+
+ '<div class="dim" style="font-size:13px">DHN-1 · Davlat va huquq nazariyasi</div><div class="h2">Salom, Dilnoza</div>'+
+ '<div class="fan" style="background:'+gr(CUR)+'"><span class="st">⚡ BLITS · BUGUNGI</span><div class="nm" style="margin-top:22px">10 savol · har biriga 20 s</div><div class="sub">Haftalik TOP-10 · faqat DHN</div><div class="btn" style="background:#fff;color:'+f.c2+';box-shadow:0 4px 0 rgba(0,0,0,.15)">BLITSNI BOSHLASH</div></div>'+
+ '<div class="grid3"><div style="background:#7C5CFF"><span>🧭</span>Diagnostika</div><div style="background:#E5484D"><span>🔁</span>Xatolar</div><div style="background:#F59E0B"><span>🃏</span>Kartochka</div></div>'+
+ '<div class="sec">15 MAVZU</div>'+['Davlat va huquq nazariyasiga kirish','Davlat va huquqning kelib chiqishi','Davlat tushunchasi, belgilari, mohiyati'].map((t,i)=>'<div class="card tp"><div class="n" style="background:#E6F7F6;color:'+f.c2+'">'+(i+1)+'</div><div style="flex:1;font-weight:800;font-size:13.5px">'+t+'<div class="bar"><b style="width:'+[80,55,20][i]+'%;background:'+f.c1+'"></b></div></div><span class="dim" style="font-size:12px">'+[80,55,20][i]+'%</span></div>').join('')+'</div>'+
+ '<div class="nav"><div class="on"><b>🏠</b>Bosh</div><div><b>✏️</b>Mashq</div><div><b>📡</b>Seminar</div><div onclick="go(3)" style="cursor:pointer"><b>👤</b>Profil</div></div>'}
+function prof(){return '<div class="tb"><span class="logo">DOYSE</span></div><div class="pad"><div class="h2">Profil</div><div class="card"><b style="font-size:18px">Karimova Dilnoza</b><div class="dim" style="font-size:13px">Telegram orqali · Premium ✓ (barcha fanlar)</div></div>'+
+ '<div class="sec">FANLARIM</div>'+['dhn','jh'].map(k=>'<div class="card" style="border-left:6px solid '+F[k].c1+'"><b>'+F[k].ic+' '+F[k].n+'</b><div class="dim" style="font-size:13px;margin-top:3px">'+F[k].g+'-guruh · '+F[k].lvl+' · haftada '+(k==='dhn'?'4':'11')+'-o‘rin</div><div style="font-size:12.5px;margin-top:6px">🔔 Bildirishnomalar: <b>yoqilgan</b></div></div>').join('')+
+ '<button class="btn" onclick="go(1)" style="background:linear-gradient(135deg,#7C5CFF,#3B82F6);color:#fff;box-shadow:0 4px 0 #4B32C3">🔄 Fanni o‘zgartirish</button><button class="btn g">🌐 Til · 🔊 Ovoz</button></div>'}
+function qr(){return '<div class="tb"><span class="logo">DOYSE</span><span class="dim" style="font-size:12px">📷 → Telegram</span></div><div class="pad"><div class="card" style="text-align:center"><div class="dim" style="font-size:12px;letter-spacing:2px;font-weight:800">PROYEKTORDAGI QR</div><div class="qr"></div><div style="font-weight:800">t.me/doyse_uz_bot?startapp=r_HPW98</div></div>'+
+ '<div style="text-align:center;font-size:22px">⬇</div><div class="card"><div class="dim" style="font-size:12px;letter-spacing:2px;font-weight:800">BIRINCHI MARTA KELGAN TALABA</div><div style="font-weight:900;font-size:18px;margin:6px 0">🏛 DHN-1 seminari</div><div class="dim" style="font-size:13px">Fan va guruh QR dan olindi — faqat ism:</div><input value="Karimov Aziz"><div class="btn" style="background:'+gr('dhn')+';color:#fff;box-shadow:0 4px 0 #075E6B">Seminarga kirish ▶</div></div>'+
+ '<div style="text-align:center;font-size:22px">⬇</div><div class="card" style="text-align:center"><div style="font-size:12px;letter-spacing:2px;color:#0E9F9A;font-weight:900">🏛 DHN · JONLI SEMINAR</div><div style="font-weight:900;font-size:18px;margin:6px 0">1, 2, 3-mavzular</div><div class="dim">O‘qituvchi Blitsni boshlaydi…</div><div style="color:var(--ok);font-weight:800;margin-top:6px">✓ Karimov Aziz</div></div></div>'}
+function joinF(){FH_READY=1;F.fh.my=0;return '<div class="tb"><span class="logo">DOYSE</span></div><div class="pad"><div class="h2">Fanni tanlang</div><div class="sec">MENING FANLARIM</div>'+fanCard('dhn')+fanCard('jh')+'<div class="sec">BOSHQA FANLAR</div>'+fanCard('fh')+fanCard('kh')+
+ '<div class="card" style="border:2px solid #3B82F6"><b>📜 Fuqarolik huquqi — guruhingiz?</b><div style="margin-top:6px"><span class="pill on" style="background:#3B82F6">FH-101</span><span class="pill">FH-102</span><span class="pill">FH-103</span></div><div class="btn" style="background:'+gr('fh')+';color:#fff;box-shadow:0 4px 0 #1E3A8A">Qo‘shilish ▶</div></div></div>'}
+function desk(){const sw=Object.keys(F).map(k=>'<span class="'+(k===CUR?'on':'')+(F[k].soon&&!(k==='fh'&&FH_READY)?' soon':'')+'" style="'+(k===CUR?'background:'+gr(k):'')+'" onclick="'+(F[k].soon&&!(k==='fh'&&FH_READY)?'':"CUR='"+k+"';go(6)")+'">'+F[k].ic+' '+(k==='jh'?'JH':k.toUpperCase())+(F[k].soon&&!(k==='fh'&&FH_READY)?' · tez kunda':'')+'</span>').join('');
+ const f=F[CUR],grs=CUR==='jh'?['101','102','103','104','105','MEHMON']:CUR==='dhn'?['DHN-1']:['FH-101','FH-102'];
+ return '<div class="desk"><div class="dtop"><span class="logo">DOYSE</span><span class="dim" style="font-size:12px;font-weight:800">SHTAB</span><span style="flex:1"></span><div class="fsw">'+sw+'</div></div>'+
+ '<div class="tabs"><span class="on">Sessiya</span><span>Liga</span><span>Guruhlar</span><span>Arxiv</span><span>🗂 Jurnal</span><span>📊 Faollik</span><span>📣 Xabar</span></div>'+
+ '<div class="dbody"><div class="card"><h3>Yangi seminar · '+f.ic+' '+f.n+'</h3><div class="dim" style="font-size:13px;margin-top:6px">Guruh (faqat shu fan)</div><div>'+grs.map((g,i)=>'<span class="pill'+(i===0?' on':'')+'" style="'+(i===0?'background:'+gr(CUR):'')+'">'+g+'</span>').join('')+'</div>'+
+ '<div class="dim" style="font-size:13px;margin-top:10px">Mavzular</div><div>'+(CUR==='jh'?['1 · Prinsiplar','2 · Amal qilish','3 · Jinoyat tushunchasi']:['1 · Kirish','2 · Kelib chiqishi','3 · Davlat tushunchasi','4 · Funksiyalar']).map((t,i)=>'<span class="pill'+(i<3?' on':'')+'" style="'+(i<3?'background:'+f.c1:'')+'">'+t+'</span>').join('')+'</div><div class="btn">Lobbini ochish ▶</div></div>'+
+ '<div class="card"><h3>Ustoz huquqi</h3><div class="dim" style="font-size:14px;line-height:1.6;margin-top:6px">👑 <b>Admin (siz)</b> — barcha fanlar.<br>🧑‍🏫 <b>Fan ustozi</b> — faqat o‘z fani: masalan Fuqarolik ustozi almashtirgichda faqat 📜 FH ni ko‘radi.<br><br>Arxiv, Jurnal (davomat), Faollik, Liga, Xabar — <b>tanlangan fan bo‘yicha</b>.</div></div></div></div>'}
+function addDesk(){return '<div class="desk"><div class="dtop"><span class="logo">DOYSE</span><span class="dim" style="font-size:12px;font-weight:800">SHTAB · FANLAR</span></div><div class="dbody">'+
+ Object.keys(F).map(k=>'<div class="fan'+(F[k].soon?' soon':'')+'" style="background:'+(F[k].soon?'':gr(k))+';margin:0"><span class="st">'+(F[k].soon?'⏳ tayyorlanmoqda':'✓ ochiq')+'</span><div class="ic">'+F[k].ic+'</div><div class="nm">'+F[k].n+'</div><div class="sub">'+(F[k].soon?'Darslik kutilmoqda → 450 savol + 150 karta':k==='jh'?'570 savol · seminar syujeti':'450 savol · 150 karta')+'</div></div>').join('')+'</div></div>'}
+steps();go(0);
+</script>
+</body>
+</html>

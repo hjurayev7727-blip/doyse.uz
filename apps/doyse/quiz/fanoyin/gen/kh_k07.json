@@ -1,0 +1,891 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda A.ning O‘zbekiston fuqaroligi taqdiri qanday hal bo‘ladi?",
+    "cats": [
+     "Qonun bo‘yicha yo‘qotiladi",
+     "Ixtiyoriy chiqish tartibi",
+     "O‘zgarishsiz saqlanadi"
+    ],
+    "cards": [
+     {
+      "t": "A. xorijda yashab, o‘sha davlat mudofaa vazirligi bilan shartnoma tuzdi va uning harbiy xizmatiga kirdi.",
+      "c": 0,
+      "e": "Chet davlatning harbiy xizmatiga, xavfsizlik yoki hokimiyat organlariga xizmatga kirish fuqarolikni yo‘qotish asoslaridan biridir.",
+      "s": ""
+     },
+     {
+      "t": "A. xorijda doimiy yashaydi va to‘qqiz yil davomida hech qanday uzrli sababsiz konsullik hisobiga turmadi.",
+      "c": 0,
+      "e": "Xorijda doimiy yashovchi shaxs yetti yil mobaynida uzrsiz konsullik hisobida turmasa, fuqarolik yo‘qotiladi; to‘qqiz yil bu muddatdan oshgan.",
+      "s": ""
+     },
+     {
+      "t": "A. Prezident nomiga yozilgan iltimosnomani doimiy yashash joyidagi ichki ishlar organiga o‘zi shaxsan olib bordi.",
+      "c": 1,
+      "e": "Respublikada yashovchi shaxs fuqarolikdan chiqish haqidagi iltimosnomani Prezident nomiga yozib, yashash joyidagi ichki ishlar organiga shaxsan beradi.",
+      "s": ""
+     },
+     {
+      "t": "A. xorijda yashaydi; u O‘zbekiston fuqaroligidan voz kechish haqidagi arizasini konsullik muassasasiga shaxsan topshirdi.",
+      "c": 1,
+      "e": "Xorijda yashovchi shaxs fuqarolikdan chiqish iltimosnomasini Prezident nomiga yozib, konsullik muassasasiga shaxsan beradi.",
+      "s": ""
+     },
+     {
+      "t": "A. chet el fuqarosiga turmushga chiqdi, biroq boshqa davlat fuqaroligini olish uchun hech qanday harakat qilmadi.",
+      "c": 2,
+      "e": "O‘zbekiston fuqarosining chet el fuqarosi bilan nikoh tuzishi uning fuqaroligi o‘zgarishiga sabab bo‘lmaydi.",
+      "s": ""
+     },
+     {
+      "t": "A.ning eri soxta hujjatlar orqali fuqarolik olgani fosh etildi. A. va ularning bolalari hech qanday ariza bermagan.",
+      "c": 2,
+      "e": "Shaxsning fuqarolikni yo‘qotishi uning eri (xotini) va bolalarining fuqaroligi o‘zgarishiga sabab bo‘lmaydi.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Ta’rifni atama bilan juftlang",
+    "pairs": [
+     [
+      "Ikki yoki undan ortiq davlat fuqaroligiga ega shaxs",
+      "Bipatrid"
+     ],
+     [
+      "Hech bir davlat fuqaroligiga ega bo‘lmagan shaxs",
+      "Apatrid"
+     ],
+     [
+      "Qochoqlar, harbiy asirlar, emigrantlarning vataniga qaytishi",
+      "Repatriatsiya"
+     ],
+     [
+      "Odatda fuqarolikdan mahrum etib mamlakatdan chiqarib yuborish",
+      "Ekspatriatsiya"
+     ]
+    ],
+    "e": "Apatrid — fuqaroligi yo‘q, bipatrid — bir necha fuqarolikka ega shaxs; repatriatsiya vatanga qaytishni, ekspatriatsiya esa vatandan chiqarib yuborishni bildiradi.",
+    "s": ""
+   },
+   {
+    "title": "Fuqarolikdan chiqish jarayonidagi vazifani subyekt bilan juftlang",
+    "pairs": [
+     [
+      "Fuqarolikdan chiqish iltimosnomasi uning nomiga yoziladi",
+      "Prezident"
+     ],
+     [
+      "Respublikada yashovchi shaxs iltimosnomani shu yerga beradi",
+      "Ichki ishlar organi"
+     ],
+     [
+      "Xorijda yashovchi shaxs iltimosnomani shu yerga beradi",
+      "Konsullik muassasasi"
+     ],
+     [
+      "Ishonchli shaxs orqali beriladigan iltimosnomani tasdiqlaydi",
+      "Notarius"
+     ]
+    ],
+    "e": "Iltimosnoma Prezident nomiga shaxsan beriladi: ichkarida — ichki ishlar organiga, xorijda — konsullikka; uzrli sabab bo‘lsa, notarial tasdiqlangan iltimosnoma ishonchli shaxs orqali beriladi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Ikki yoki undan ortiq davlat fuqaroligiga ega bo‘lgan shaxs qanday ataladi?",
+    "o": [
+     "Bipatrid",
+     "Apatrid",
+     "Repatriant",
+     "Emigrant"
+    ],
+    "c": 0,
+    "e": "Bipatrid — bir vaqtning o‘zida ikki yoki undan ortiq davlat fuqaroligiga ega shaxs; apatrid esa hech bir davlat fuqaroligiga ega emas.",
+    "s": ""
+   },
+   {
+    "q": "Harbiy asirlar, qochoqlar va emigrantlarning vataniga qaytishi qanday atama bilan ifodalanadi?",
+    "o": [
+     "Repatriatsiya",
+     "Reintegratsiya",
+     "Ekspatriatsiya",
+     "Naturalizatsiya"
+    ],
+    "c": 0,
+    "e": "Repatriatsiya — vataniga qaytish; u harbiy asirlar, qochoqlar, emigrantlar va ko‘chirilganlarga nisbatan qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "O‘zbekistondagi yuksak xizmatlari uchun fuqaro bo‘lmagan shaxsga Prezident qanday unvon berishi mumkin?",
+    "o": [
+     "Faxriy fuqaro",
+     "Xalq qahramoni",
+     "Davlat vakili",
+     "Fahriy elchi"
+    ],
+    "c": 0,
+    "e": "O‘zbekiston fuqarosi bo‘lmagan shaxsga yuksak xizmatlari uchun Prezident tomonidan «faxriy fuqaro» unvoni berilishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Xorijda yashovchi shaxs fuqarolikdan chiqish haqidagi iltimosnomani qayerga topshiradi?",
+    "o": [
+     "Konsullik muassasasiga",
+     "Tashqi ishlar vazirligiga",
+     "Oliy sudga",
+     "Senat kotibiyatiga"
+    ],
+    "c": 0,
+    "e": "Iltimosnoma Prezident nomiga shaxsan beriladi: respublikada — ichki ishlar organiga, xorijda — konsullik muassasasiga.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaga ko‘ra O‘zbekiston o‘z fuqarolarini qayerda himoya qiladi?",
+    "o": [
+     "Hududida ham, tashqarisida ham",
+     "Faqat respublika hududida",
+     "Faqat elchixonasi bor davlatlarda",
+     "Faqat doimiy yashash joyida"
+    ],
+    "c": 0,
+    "e": "Davlat o‘z fuqarolarini respublika hududida ham, uning tashqarisida ham himoya qilishni va ularga homiylik ko‘rsatishni kafolatlaydi.",
+    "s": "Konstitutsiya 23-m."
+   },
+   {
+    "q": "Quyidagilardan qaysi biri O‘zbekiston fuqaroligini yo‘qotish asosi hisoblanadi?",
+    "o": [
+     "Xorij xavfsizlik organiga xizmatga kirish",
+     "Chet el fuqarosi bilan nikoh tuzish",
+     "Xorijiy universitetda uch yil o‘qish",
+     "Xorijiy kompaniyada ishlash"
+    ],
+    "c": 0,
+    "e": "Chet davlatning harbiy, xavfsizlik, huquqni muhofaza qiluvchi yoki hokimiyat organlariga xizmatga kirish fuqarolikni yo‘qotishga olib keladi; nikoh esa ta’sir qilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Shaxsni odatda fuqaroligidan mahrum etib mamlakatdan chiqarib yuborish qanday ataladi?",
+    "o": [
+     "Ekspatriatsiya",
+     "Repatriatsiya",
+     "Ekstraditsiya",
+     "Reintegratsiya"
+    ],
+    "c": 0,
+    "e": "Ekspatriatsiya (lot. ex — dan, patria — vatan) — insonni odatda fuqaroligidan mahrum etib mamlakatdan chiqarib yuborish; ekstraditsiya esa boshqa davlatga topshirishdir.",
+    "s": ""
+   },
+   {
+    "q": "Prezident milliy manfaatdan kelib chiqib, umumiy shartlarni talab qilmasdan fuqarolik bersa, bu qaysi tartib?",
+    "o": [
+     "Alohida tartib",
+     "Umumiy tartib",
+     "Soddalashtirilgan tartib",
+     "Tiklash tartibi"
+    ],
+    "c": 0,
+    "e": "Alohida tartibda Prezident umumiy va soddalashtirilgan tartib shartlarini chetlab o‘tib, bevosita o‘z farmoni bilan fuqarolikka qabul qilishi mumkin.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Umumiy tartibda fuqarolikka qabul qilish uchun O‘zbekistonda necha yil doimiy yashash talab etiladi?",
+    "o": [
+     "5 yil",
+     "3 yil",
+     "7 yil",
+     "10 yil"
+    ],
+    "e": "Yashash guvohnomasi olingan kundan boshlab 5 yil uzluksiz yashash talab etiladi. Bundan tashqari, tirikchilik manbai bo‘lishi va davlat tilini bilish shart.",
+    "s": ""
+   },
+   {
+    "q": "Quyidagilardan qaysi biri fuqarolikni tasdiqlovchi hujjat hisoblanadi?",
+    "o": [
+     "ID-karta",
+     "Haydovchilik guvohnomasi",
+     "Diplom",
+     "Mehnat daftarchasi"
+    ],
+    "e": "Fuqarolik pasport yoki ID-karta bilan tasdiqlanadi. Boshqa hujjatlar shaxsni tanitsa ham, fuqarolikni isbotlamaydi.",
+    "s": ""
+   },
+   {
+    "q": "Bola fuqaroligi ota-onasining fuqaroligiga qarab belgilanishi qaysi prinsip?",
+    "o": [
+     "Qon huquqi",
+     "Yer huquqi",
+     "Optatsiya",
+     "Reintegratsiya"
+    ],
+    "e": "Qon huquqi (jus sanguinis) bo‘yicha bola ota-onasining fuqaroligini oladi. Bunda tug‘ilgan joy hal qiluvchi ahamiyatga ega emas.",
+    "s": ""
+   },
+   {
+    "q": "Bola fuqaroligi u tug‘ilgan davlat hududiga qarab belgilanishi qaysi prinsip?",
+    "o": [
+     "Yer huquqi",
+     "Qon huquqi",
+     "Ekspatriatsiya",
+     "Repatriatsiya"
+    ],
+    "e": "Yer huquqi (jus soli) bo‘yicha fuqarolik tug‘ilgan joyga bog‘lanadi. O‘zbekiston qonunchiligida u qon huquqi bilan uyg‘un holda qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "O‘zbekiston fuqarosining chet el fuqarosi bilan nikoh tuzishi uning fuqaroligiga qanday ta’sir qiladi?",
+    "o": [
+     "Fuqarolik o‘zgarmaydi",
+     "Ikki fuqarolik vujudga keladi",
+     "Fuqarolik to‘xtatiladi",
+     "Turmush o‘rtog‘i fuqaroligiga o‘tadi"
+    ],
+    "e": "Nikoh tuzish yoki uni bekor qilish er-xotin fuqaroligining o‘zgarishiga sabab bo‘lmaydi. Bu fuqarolik prinsiplaridan biridir.",
+    "s": ""
+   },
+   {
+    "q": "Inson huquqlari umumjahon deklaratsiyasining qaysi moddasi fuqarolik huquqini mustahkamlaydi?",
+    "o": [
+     "15-modda",
+     "3-modda",
+     "19-modda",
+     "21-modda"
+    ],
+    "e": "Deklaratsiyaga ko‘ra, har bir shaxs fuqarolik huquqiga ega. Hech kim fuqarolikdan o‘zboshimchalik bilan mahrum etilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Inson huquqlari umumjahon deklaratsiyasi qaysi yili qabul qilingan?",
+    "o": [
+     "1948-yil",
+     "1945-yil",
+     "1966-yil",
+     "1950-yil"
+    ],
+    "e": "Deklaratsiya BMT Bosh Assambleyasi tomonidan 1948-yil 10-dekabrda qabul qilingan. 1966-yil esa xalqaro paktlar qabul qilingan yildir.",
+    "s": ""
+   },
+   {
+    "q": "Uzrli sabab bo‘lsa, notarial tasdiqlangan chiqish iltimosnomasini kim topshirishi mumkin?",
+    "o": [
+     "Ishonchli shaxs",
+     "Mahalla raisi",
+     "Ish beruvchi",
+     "Har qanday qo‘shni"
+    ],
+    "e": "Iltimosnoma odatda shaxsan beriladi. Uzrli sabab bo‘lganda notarial tasdiqlangan iltimosnomani ishonchli shaxs topshirishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Chet el fuqarolari O‘zbekistonda qaysi huquqdan foydalana olmaydi?",
+    "o": [
+     "Saylov huquqi",
+     "Sudga murojaat qilish",
+     "Mulkka egalik qilish",
+     "Tibbiy yordam olish"
+    ],
+    "e": "Saylash va saylanish, davlat xizmatiga kirish kabi siyosiy huquqlar fuqarolikka bog‘liq. Shu sababli chet el fuqarolari ulardan foydalanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolikni tugatishning qaysi shakli shaxsning o‘z irodasiga asoslanadi?",
+    "o": [
+     "Fuqarolikdan chiqish",
+     "Fuqarolikni yo‘qotish",
+     "Ekspatriatsiya",
+     "Deportatsiya"
+    ],
+    "e": "Chiqish ixtiyoriy bo‘lib, iltimosnoma asosida hal etiladi. Yo‘qotish esa qonundagi asoslar yuzaga kelganda majburiy tarzda yuz beradi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Vaziyatni fuqarolikka qabul qilish tartibi bilan juftlang",
+    "pairs": [
+     [
+      "5 yil doimiy yashagan, davlat tilini biladigan apatrid",
+      "Umumiy tartib"
+     ],
+     [
+      "Fuqaro bo‘lgan to‘g‘ri shajaradagi qarindoshi bor shaxs",
+      "Soddalashtirilgan tartib"
+     ],
+     [
+      "Milliy manfaat asosida Prezident Farmoni bilan",
+      "Alohida tartib"
+     ]
+    ]
+   },
+   {
+    "title": "Konstitutsiyaviy qoidani modda bilan juftlang",
+    "pairs": [
+     [
+      "Butun hududda yagona fuqarolik o‘rnatiladi",
+      "Konstitutsiya 22-modda"
+     ],
+     [
+      "Fuqaroni boshqa davlatga topshirish mumkin emas",
+      "Konstitutsiya 23-modda"
+     ],
+     [
+      "Chet el fuqarolari huquqi xalqaro normalar asosida",
+      "Konstitutsiya 24-modda"
+     ]
+    ]
+   },
+   {
+    "title": "Prinsip mazmunini nomi bilan juftlang",
+    "pairs": [
+     [
+      "Qanday olinganidan qat’i nazar fuqarolik bir xil",
+      "Teng fuqarolik"
+     ],
+     [
+      "Respublikaning barcha hududida bitta fuqarolik",
+      "Yagona fuqarolik"
+     ],
+     [
+      "Fuqaroning chet davlat fuqaroligi tan olinmaydi",
+      "Ikki fuqarolik taqiqi"
+     ]
+    ]
+   },
+   {
+    "title": "Shaxs holatini maqom bilan juftlang",
+    "pairs": [
+     [
+      "Boshqa davlat pasportiga ega, O‘zbekiston fuqarosi emas",
+      "Chet el fuqarosi"
+     ],
+     [
+      "Biror davlatga mansubligini isbotlay olmaydi",
+      "Apatrid"
+     ],
+     [
+      "Uch davlat fuqaroligini isbotlay oladi",
+      "Bipatrid"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Fuqarolik",
+    "b": "Shaxsning davlat bilan barqaror siyosiy-huquqiy aloqasi",
+    "s": ""
+   },
+   {
+    "a": "Huquqiy maqom",
+    "b": "Qonunda mustahkamlangan erkinlik va burchlar yaxlit tizimi",
+    "s": ""
+   },
+   {
+    "a": "Raqamli shaxs",
+    "b": "Insonning virtual makondagi elektron identifikatsiyasi",
+    "s": ""
+   },
+   {
+    "a": "Tenglik tamoyili",
+    "b": "Jinsi, irqi, tilidan qat’i nazar qonun oldida barobarlik",
+    "s": ""
+   },
+   {
+    "a": "Naturalizatsiya",
+    "b": "Ariza asosida shaxsni davlat fuqaroligiga qabul qilish",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda A. O‘zbekiston fuqaroligini qaysi asosda oladi?",
+    "cats": [
+     "Tug‘ilganlik bo‘yicha",
+     "Farzandlikka olish",
+     "Fuqarolikka qabul qilish",
+     "Fuqarolikni tiklash"
+    ],
+    "cards": [
+     {
+      "t": "A.ning ota-onasi O‘zbekiston fuqarolari. U Toshkentdagi tug‘ruqxonada dunyoga keldi.",
+      "c": 0,
+      "e": "Ota-onasi fuqaro bo‘lgan bola tug‘ilishi bilan O‘zbekiston fuqaroligini oladi. Bunda qon huquqi qo‘llanadi.",
+      "s": ""
+     },
+     {
+      "t": "A.ning ota-onasi O‘zbekiston fuqarolari. U ota-onasi xizmat safarida bo‘lgan xorijiy davlatda tug‘ildi.",
+      "c": 0,
+      "e": "Qon huquqi bo‘yicha ota-onasi fuqaro bo‘lsa, bola qayerda tug‘ilganidan qat’i nazar fuqarolikni tug‘ilganlik asosida oladi.",
+      "s": ""
+     },
+     {
+      "t": "A. O‘zbekiston hududida tug‘ildi. Ota-onasi fuqaroligi bo‘lmagan, biroq O‘zbekistonda doimiy yashovchi shaxslar.",
+      "c": 0,
+      "e": "Bu yer huquqi elementi: apatrid ota-onadan respublika hududida tug‘ilgan bola fuqarolikni tug‘ilganlik bo‘yicha oladi.",
+      "s": ""
+     },
+     {
+      "t": "O‘zbekiston fuqarolari bo‘lgan er-xotin xorijiy davlat fuqarosi bo‘lgan 3 yashar A.ni sud qarori bilan asrab oldi.",
+      "c": 1,
+      "e": "Fuqaro er-xotin tomonidan qonuniy tartibda asrab olingan bola O‘zbekiston fuqaroligini farzandlikka olish asosida oladi.",
+      "s": ""
+     },
+     {
+      "t": "Fuqaroligi bo‘lmagan yetim A.ni O‘zbekiston fuqarosi bo‘lgan oila qonuniy tartibda asrab oldi.",
+      "c": 1,
+      "e": "Asrab olish to‘g‘risidagi qonuniy qaror bolaning O‘zbekiston fuqaroligini olishi uchun mustaqil asos bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "Chet el fuqarosi A. yashash guvohnomasi bilan 5 yil yashadi, davlat tilini o‘rgandi va ariza berdi.",
+      "c": 2,
+      "e": "Muddat, til va boshqa shartlarga rioya qilingan holda ariza asosida fuqarolik berilsa, bu umumiy tartibdagi qabul qilishdir.",
+      "s": ""
+     },
+     {
+      "t": "Milliy manfaatdan kelib chiqib, taniqli olim A.ga Prezident Farmoni bilan fuqarolik berildi.",
+      "c": 2,
+      "e": "Prezident Farmoni bilan fuqarolik berilishi alohida tartibdagi qabul qilish hisoblanadi.",
+      "s": ""
+     },
+     {
+      "t": "Xorijlik A. Toshkentda yashovchi, O‘zbekiston fuqarosi bo‘lgan o‘g‘lining yoniga ko‘chib keldi va ariza berdi.",
+      "c": 2,
+      "e": "To‘g‘ri shajaradagi qarindoshi fuqaro bo‘lgan shaxs fuqarolikka soddalashtirilgan tartibda qabul qilinadi.",
+      "s": ""
+     },
+     {
+      "t": "A. bir necha yil oldin O‘zbekiston fuqaroligidan chiqqan edi. Endi u avvalgi fuqaroligini qaytarishni so‘rab ariza berdi.",
+      "c": 3,
+      "e": "Avval yo‘qotilgan yoki chiqilgan fuqarolikni qaytarish reintegratsiya, ya’ni fuqarolikni tiklash deyiladi.",
+      "s": ""
+     },
+     {
+      "t": "Avval O‘zbekiston fuqarosi bo‘lgan A. chet davlat fuqaroligidan chiqdi, vataniga qaytdi va ilgari ega bo‘lgan fuqaroligini so‘radi.",
+      "c": 3,
+      "e": "Shaxs ilgari ega bo‘lgan fuqaroligini qayta so‘rayapti. Shu bois bu yangi qabul qilish emas, balki fuqarolikni tiklashdir.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Qonun hujjatlarida mustahkamlangan va davlat kafolatlaydigan inson huquqlari, erkinliklari hamda burchlarining yaxlit tizimi qanday ataladi?",
+   "o": [
+    "Fuqarolik",
+    "Raqamli shaxs",
+    "Shaxsning huquqiy maqomi",
+    "Huquq layoqati"
+   ],
+   "c": 2,
+   "e": "Shaxsning huquqiy maqomi huquq, erkinlik va burchlarni yaxlit tizim sifatida qamraydi. Fuqarolik esa shaxs bilan davlat o‘rtasidagi barqaror huquqiy aloqadir.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagilardan qaysi biri O‘zbekiston fuqaroligini tasdiqlovchi hujjat hisoblanadi?",
+   "o": [
+    "Haydovchilik guvohnomasi",
+    "ID-karta",
+    "Mehnat daftarchasi",
+    "Oliy ta’lim diplomi"
+   ],
+   "c": 1,
+   "e": "Fuqarolikni pasport va ID-karta tasdiqlaydi. Qolgan hujjatlar boshqa huquqiy holatlarni qayd etadi, davlatga mansublikni tasdiqlamaydi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "O‘zbekistonda chet el fuqarosini fuqaroligi bo‘lmagan shaxsdan qaysi belgi farqlaydi?",
+   "o": [
+    "Doimiy yashash joyining mavjudligi",
+    "Mamlakatda yashagan muddati",
+    "O‘zbekistonda mulkka egaligi",
+    "Boshqa davlatga mansublik dalili"
+   ],
+   "c": 3,
+   "e": "Chet el fuqarosi boshqa davlat fuqaroligiga mansubligini tasdiqlovchi dalilga ega. Apatridda esa bunday dalil yo‘q. Yashash muddati yoki mulk bu maqomni belgilamaydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston hududidagi chet el fuqarolari qaysi burchlarni bajaradi?",
+   "o": [
+    "Konstitutsiya, qonunlar va xalqaro shartnomalardagi burchlarni",
+    "Faqat o‘zi fuqarosi bo‘lgan davlat qonunlaridagi burchlarni",
+    "Faqat soliq to‘lash va ro‘yxatdan o‘tish burchini",
+    "Hech qanday burch yuklatilmaydi, faqat huquqlar beriladi"
+   ],
+   "c": 0,
+   "e": "Chet el fuqarolari va apatridlarning huquqlari xalqaro huquq normalariga muvofiq ta’minlanadi. Ular O‘zbekiston Konstitutsiyasi, qonunlari va xalqaro shartnomalarida belgilangan burchlarni bajaradi.",
+   "s": "Konstitutsiya 24-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Umumjahon deklaratsiyaga ko‘ra hech kim o‘zboshimchalik bilan qaysi huquqdan ham, uni o‘zgartirish imkonidan ham mahrum etilmaydi?",
+   "o": [
+    "Mulk huquqi",
+    "Boshpana so‘rash huquqi",
+    "Fuqarolikka bo‘lgan huquq",
+    "Yashash joyini tanlash huquqi"
+   ],
+   "c": 2,
+   "e": "Deklaratsiya har kimning fuqarolikka bo‘lgan huquqini mustahkamlaydi. Shaxsni fuqarolikdan ham, uni o‘zgartirish huquqidan ham o‘zboshimchalik bilan mahrum qilish man etiladi.",
+   "s": "Inson huquqlari umumjahon deklaratsiyasi 15-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "O‘zbekistonda yashovchi shaxs uzrli sabab bilan fuqarolikdan chiqish iltimosnomasini shaxsan topshira olmasa, qanday yo‘l tutadi?",
+   "o": [
+    "Oddiy pochta xati bilan jo‘natadi",
+    "Notarial tasdiqlab, ishonchli shaxs orqali beradi",
+    "Mahalla raisi orqali og‘zaki bildiradi",
+    "Uni yaqin qarindoshi o‘z nomidan beradi"
+   ],
+   "c": 1,
+   "e": "Odatda iltimosnoma shaxsan beriladi. Uzrli sabab bo‘lsa, notarial tartibda tasdiqlangan iltimosnomani ishonchli shaxs orqali topshirishga yo‘l qo‘yiladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagilardan qaysi biri O‘zbekiston fuqaroligini olish asosi bo‘la olmaydi?",
+   "o": [
+    "Fuqarolikni tiklash tartibi",
+    "Fuqarolikka qabul qilinish",
+    "Tug‘ilganlik bo‘yicha olish",
+    "Fuqaro bilan nikohga kirish"
+   ],
+   "c": 3,
+   "e": "Fuqarolik tug‘ilganlik bo‘yicha, qabul qilish va tiklash natijasida olinadi. Nikoh tuzishning o‘zi fuqarolikni o‘zgartirmaydi; buning uchun qabul qilish tartibidan o‘tish lozim.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Bolaning fuqaroligi tug‘ilgan joyidan qat’i nazar ota-onasining fuqaroligiga qarab belgilanishi qaysi prinsipga asoslanadi?",
+   "o": [
+    "Qon huquqi (jus sanguinis)",
+    "Yer huquqi (jus soli)",
+    "Reintegratsiya prinsipi",
+    "Ekspatriatsiya prinsipi"
+   ],
+   "c": 0,
+   "e": "Qon huquqi fuqarolikni ota-onaning fuqaroligi bilan bog‘laydi. Yer huquqi esa tug‘ilgan hududga asoslanadi. Reintegratsiya va ekspatriatsiya tug‘ilish bilan bog‘liq emas.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra O‘zbekiston fuqarosiga nisbatan quyidagilardan qaysi biriga yo‘l qo‘yilmaydi?",
+   "o": [
+    "Qonunda belgilangan soliqni undirishga",
+    "Sud hukmi bilan jazo tayinlashga",
+    "Mamlakatdan majburan chiqarib yuborishga",
+    "Muddatli harbiy xizmatga chaqirishga"
+   ],
+   "c": 2,
+   "e": "Davlat fuqarolarini hududida ham, tashqarisida ham himoya qiladi. Fuqaroni majburan chiqarib yuborish yoki boshqa davlatga topshirish mumkin emas.",
+   "s": "Konstitutsiya 23-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Fuqarolikdan chiqish shaxsning ixtiyoriy iltimosnomasi asosida hal etiladi. Fuqarolikni yo‘qotish esa qonundagi asoslar yuzaga kelganda shaxs xohishidan qat’i nazar ro‘y beradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Chiqish Prezident nomiga shaxsan beriladigan iltimosnomaga asoslanadi. Yo‘qotish esa qonunda sanab o‘tilgan holatlar oqibatida majburiy tarzda yuz beradi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "O‘zbekiston fuqarosining chet el fuqarosi bilan nikoh tuzishi er-xotinning fuqaroligi o‘zgarishiga sabab bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Nikohning fuqarolikka ta’sir etmasligi prinsipiga ko‘ra, nikoh tuzish ham, uni bekor qilish ham er-xotinning fuqaroligini o‘zgartirmaydi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Fuqarolikka qabul qilish yo‘li bilan olingan O‘zbekiston fuqaroligi tug‘ilish bo‘yicha olingan fuqarolikka nisbatan kamroq huquq beradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "O‘zbekiston fuqaroligi qanday asosda olinganidan qat’i nazar hamma uchun teng. Qabul qilingan va tug‘ma fuqarolar bir xil huquq va burchlarga ega.",
+   "s": "Konstitutsiya 22-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "O‘zbekistonda doimiy yashovchi chet el fuqarosi Oliy Majlis Qonunchilik palatasi deputatlari saylovida saylash huquqiga ega.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Saylash va saylanish siyosiy huquq bo‘lib, faqat O‘zbekiston fuqarolariga tegishli. Chet el fuqarolari va apatridlar doimiy yashasa ham bu huquqqa ega emas.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Valdoriya fuqarosi E.K. Samarqandda O‘zbekiston fuqarosi bilan nikohdan o‘tdi. Bir oydan so‘ng u nikoh guvohnomasini ko‘rsatib, o‘ziga O‘zbekiston pasporti berilishini talab qildi. Uning fikricha, nikoh qayd etilishi bilan u avtomatik ravishda fuqaro bo‘lgan. Vaziyatga qanday huquqiy baho beriladi?",
+   "o": [
+    "Talab asosli: nikoh qayd etilgan kundan u fuqaro hisoblanadi",
+    "Nikoh fuqarolikni o‘zgartirmaydi; u qabul qilish tartibida murojaat qiladi",
+    "Talab faqat davlat tilidan imtihon topshirsa asosli bo‘ladi",
+    "Nikoh tufayli u avtomatik ravishda ikki davlat fuqarosiga aylanadi"
+   ],
+   "c": 1,
+   "e": "Nikoh tuzish er-xotinning fuqaroligini o‘zgartirmaydi. E.K. O‘zbekiston fuqaroligini faqat qonunda belgilangan tartibda fuqarolikka qabul qilish orqali olishi mumkin.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "R.M. O‘zbekiston fuqaroligiga qabul qilinishda bila turib soxta hujjat taqdim etgan. Oradan yillar o‘tib bu holat aniqlandi. Uning xotini tug‘ilganidan O‘zbekiston fuqarosi, o‘g‘li esa O‘zbekiston fuqarosi sifatida tug‘ilgan. Vaziyatning huquqiy oqibati qanday?",
+   "o": [
+    "Oilaning uchala a’zosi ham fuqaroligini yo‘qotadi",
+    "R.M. fuqaroligini saqlaydi, chunki ko‘p yil o‘tgan",
+    "R.M. va voyaga yetmagan o‘g‘li fuqarolikni yo‘qotadi",
+    "R.M. yo‘qotadi; xotini va o‘g‘lining fuqaroligi o‘zgarmaydi"
+   ],
+   "c": 3,
+   "e": "Soxta hujjat orqali qabul qilinish fuqarolikni yo‘qotish asosidir. Shaxsning fuqarolikni yo‘qotishi eri (xotini) va bolalarining fuqaroligini o‘zgartirmaydi.",
+   "s": "",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Asosiy qonun izidan",
+  "chars": [
+   {
+    "kod": "D.S.",
+    "ism": "Dilnoza Saidova",
+    "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+   },
+   {
+    "kod": "A.R.",
+    "ism": "Asror Rahimov",
+    "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+   },
+   {
+    "kod": "M.Q.",
+    "ism": "Malika Qodirova",
+    "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Botir To‘rayev",
+    "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+   },
+   {
+    "kod": "N.X.",
+    "ism": "Nodir Xolmatov",
+    "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "«Nordbild» loyihasining mahalliy rahbari, Toshkentda tug‘ilgan, Valdoriya pasportini olgan muhandis"
+   }
+  ],
+  "nom": "7-bob. Ikki pasportli muhandis",
+  "intro": "Chegara xaritasi ilovasini o‘rganayotgan D.S. va A.R. «Nordbild» loyihasining mahalliy rahbari S.O. ekanini aniqlashdi: u Toshkentda tug‘ilgan, biroq uch yil avval Valdoriya pasportini olgan. N.X. esa «S.O. — bizning fuqaro, yer shartnomalarini imzolashga to‘liq haqli» deb turib oldi. Shu orada B.T. klinikaga Valdoriyada ishlayotgan jiyanidan xavotirli xabar olib keldi, M.Q. esa arxivdan S.O.ning fuqarolik ishiga oid eski yozishmalarni topdi. Bitta odamning pasporti butun loyihaning qonuniyligini savol ostiga qo‘ydi.",
+  "outro": "Kechqurun A.R. S.O.ning eski fuqarolik ishidan bir varaq topdi: Valdoriya pasportini olgan kunning o‘zida u Chinor bog‘i yeriga oid ishonchnomani O‘zbekiston fuqarosi sifatida imzolagan ekan.",
+  "qs": [
+   {
+    "q": "Arxiv yozishmalaridan S.O. Valdoriya fuqaroligini o‘z xohishi bilan, ariza berib olgani ma’lum bo‘ldi. Uning O‘zbekiston fuqaroligi bilan nima sodir bo‘ladi?",
+    "o": [
+     "O‘zbekiston fuqaroligini yo‘qotadi",
+     "Ikkala fuqarolik birga saqlanib qoladi",
+     "Faqat Valdoriya roziligi bilan yo‘qotadi",
+     "Fuqarolik muddatsiz to‘xtatib turiladi"
+    ],
+    "e": "Chet davlat fuqaroligini ixtiyoriy ravishda qabul qilish O‘zbekiston fuqaroligini yo‘qotish asoslaridan biri; O‘zbekistonda ikki fuqarolikka yo‘l qo‘yilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "S.O.ning singlisi Valdoriya fuqarosiga turmushga chiqqan. N.X. «nikoh bilan u ham Valdoriya fuqarosi bo‘lib qoldi» deydi. To‘g‘ri xulosa qaysi?",
+    "o": [
+     "Nikoh uning fuqaroligini o‘zgartirmaydi",
+     "U avtomatik Valdoriya fuqarosiga aylanadi",
+     "U fuqaroligi bo‘lmagan shaxsga aylanadi",
+     "Fuqaroligi erining tanloviga bog‘liq bo‘ladi"
+    ],
+    "e": "O‘zbekiston fuqarosining chet el fuqarosi bilan nikoh tuzishi yoki uni bekor qilishi er-xotinning fuqaroligi o‘zgarishiga sabab bo‘lmaydi.",
+    "s": ""
+   },
+   {
+    "q": "M.Q. S.O.ning amaldagi Valdoriya pasporti nusxasini topdi; O‘zbekiston fuqaroligi esa unda saqlanmagan. Qonunchilikka ko‘ra O‘zbekistonda u kim hisoblanadi?",
+    "o": [
+     "Chet el fuqarosi",
+     "Fuqaroligi bo‘lmagan shaxs",
+     "Bipatrid",
+     "Faxriy fuqaro"
+    ],
+    "e": "O‘zbekiston fuqaroligiga ega bo‘lmagan, boshqa davlat fuqaroligiga mansubligini tasdiqlovchi dalilga ega shaxs chet el fuqarosi hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Qurilish maydonidagi ishchi K. O‘zbekiston fuqarosi emas va biror chet davlat fuqaroligiga mansubligi haqida hech qanday dalili yo‘q. A.R. uning maqomini qanday belgilaydi?",
+    "o": [
+     "Fuqaroligi bo‘lmagan shaxs",
+     "Chet el fuqarosi",
+     "Bipatrid",
+     "Repatriant"
+    ],
+    "e": "O‘zbekiston fuqarosi bo‘lmagan va chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs fuqaroligi bo‘lmagan shaxs (apatrid) hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Valdoriya elchixonasi loyihaga qarshi chiqqan O‘zbekiston fuqarosi B.T.ni mamlakatdan chiqarib yuborishni rasmiy talab qildi. Bu talabga konstitutsiyaviy javob qanday?",
+    "o": [
+     "Fuqaroni majburan chiqarib yuborish mumkin emas",
+     "Sud qarori bo‘lsa, chiqarib yuborish mumkin",
+     "Elchixona kafolat bersa, chiqarish mumkin",
+     "Faqat vaqtincha chiqarib yuborish mumkin"
+    ],
+    "e": "Konstitutsiyaga ko‘ra O‘zbekiston fuqarosini majburan chiqarib yuborish yoki chet davlatga topshirish mumkin emas; bu taqiq hech qanday shart bilan yumshatilmaydi.",
+    "s": "Konstitutsiya 23-m."
+   },
+   {
+    "q": "B.T.ning Valdoriyada ishlayotgan jiyanidan ish beruvchi pasportini tortib olgan. Konstitutsiyaga ko‘ra uning huquqlarini himoya qilish kimning zimmasida?",
+    "o": [
+     "O‘zbekiston davlati, xorijda ham",
+     "Faqat Valdoriya davlati",
+     "Faqat ish beruvchi kompaniya",
+     "Hech kim, u vatanga qaytguncha"
+    ],
+    "e": "Davlat o‘z fuqarolarini hududida ham, undan tashqarida ham himoya qiladi; xorijda bu vazifani amalda konsullik muassasalari bajaradi.",
+    "s": "Konstitutsiya 23-m."
+   },
+   {
+    "q": "N.X.: «Tug‘ilishdan fuqaro bo‘lganlar fuqarolikka qabul qilinganlardan ko‘proq huquqqa ega». D.S. qaysi konstitutsiyaviy qoida bilan e’tiroz bildiradi?",
+    "o": [
+     "Fuqarolik olinish asosidan qat’i nazar teng",
+     "Qabul qilinganlarga sinov muddati belgilanadi",
+     "Qo‘shimcha imtiyozni faqat Prezident beradi",
+     "Teng huquq o‘n yildan so‘ng boshlanadi"
+    ],
+    "e": "O‘zbekistonda butun hudud bo‘yicha yagona fuqarolik o‘rnatilgan va u qanday asosda olinganidan qat’i nazar hamma uchun teng.",
+    "s": "Konstitutsiya 22-m."
+   },
+   {
+    "q": "Valdoriyalik muhandis E. mahalliy Kengash saylovida ovoz berib, loyihani qo‘llab-quvvatlashni rejalashtirdi. Uning bunga haqqi bormi?",
+    "o": [
+     "Yo‘q, saylov huquqi fuqarolarga tegishli",
+     "Ha, doimiy yashash guvohnomasi bo‘lsa",
+     "Ha, loyihaga investor sifatida kirsa",
+     "Ha, elchixonasi rasmiy ruxsat bersa"
+    ],
+    "e": "Chet el fuqarolari va apatridlar saylash, saylanish, davlat xizmatiga kirish kabi siyosiy huquqlardan foydalanmaydi; bu huquqlar fuqarolikka bog‘liq.",
+    "s": ""
+   },
+   {
+    "q": "«Nordbild» muhandislari: «Biz chet elliklarmiz, O‘zbekistonning ekologik talablari bizga tatbiq etilmaydi». Bu da’vo qanchalik asosli?",
+    "o": [
+     "Asossiz: ular qonundagi burchlarni bajaradi",
+     "Asosli: ularga faqat Valdoriya qonuni amal qiladi",
+     "Asosli: investorlar milliy qonundan ozod",
+     "Qisman: ularga faqat jinoyat qonuni tatbiq etiladi"
+    ],
+    "e": "Chet el fuqarolari va apatridlarning huquqlari xalqaro huquqqa muvofiq ta’minlanadi, ular Konstitutsiya, qonunlar va xalqaro shartnomalarda belgilangan burchlarni bajaradi.",
+    "s": "Konstitutsiya 24-m."
+   },
+   {
+    "q": "S.O.ning Toshkentda doimiy yashovchi akasi ham Valdoriyaga ko‘chish uchun O‘zbekiston fuqaroligidan chiqmoqchi. U iltimosnomani qayerga topshiradi?",
+    "o": [
+     "Yashash joyidagi ichki ishlar organiga",
+     "Valdoriyaning Toshkentdagi elchixonasiga",
+     "Mahalladagi fuqarolar yig‘iniga",
+     "O‘zbekiston Konstitutsiyaviy sudiga"
+    ],
+    "e": "Respublikada yashovchi shaxs iltimosnomani doimiy yashash joyidagi ichki ishlar organiga, xorijda yashovchi shaxs esa konsullik muassasasiga shaxsan beradi.",
+    "s": ""
+   },
+   {
+    "q": "Aka og‘ir kasal bo‘lib, ichki ishlar organiga o‘zi bora olmaydi. Fuqarolikdan chiqish haqidagi iltimosnomani qanday topshirish mumkin?",
+    "o": [
+     "Notarial tasdiqlab, ishonchli shaxs orqali",
+     "Faqat sog‘ayib, o‘zi shaxsan borganda",
+     "Oddiy elektron xat bilan, tasdiqsiz",
+     "Valdoriya konsulining vakolatnomasi bilan"
+    ],
+    "e": "Iltimosnoma shaxsan beriladi; uzrli sabab bo‘lsa, notarial tartibda tasdiqlangan iltimosnoma ishonchli shaxslar orqali berilishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "S.O. avvalgi O‘zbekiston fuqaroligini qaytarib olish istagini bildirdi. M.Q. buni «repatriatsiya» deb atadi, D.S. esa uni tuzatdi. Qaysi atama aniq?",
+    "o": [
+     "Reintegratsiya",
+     "Ekspatriatsiya",
+     "Optatsiya",
+     "Apatridiya"
+    ],
+    "e": "Avval yo‘qotilgan fuqarolikni tiklash reintegratsiya deyiladi; repatriatsiya esa vatanga qaytish — asirlar, qochoqlar, emigrantlarning qaytishini anglatadi.",
+    "s": ""
+   },
+   {
+    "q": "Tekshiruvda S.O.ning sherigi O‘zbekiston fuqaroligiga qabul qilinishda bila turib soxta hujjat taqdim etgani ma’lum bo‘ldi. Huquqiy oqibat qanday?",
+    "o": [
+     "Fuqarolikni yo‘qotish asosi yuzaga keladi",
+     "Faqat ma’muriy jarima qo‘llaniladi",
+     "Fuqarolik saqlanadi, hujjat almashtiriladi",
+     "U avtomatik ravishda bipatrid deb topiladi"
+    ],
+    "e": "Fuqarolikka qabul qilish bila turib yolg‘on ma’lumot yoki soxta hujjat taqdim etish natijasida amalga oshirilgan bo‘lsa, bu fuqarolikni yo‘qotish asoslaridan biri.",
+    "s": ""
+   },
+   {
+    "q": "N.X.ning o‘rinbosarlari Valdoriyada turli faoliyat bilan band. Ulardan qaysi birining harakati O‘zbekiston fuqaroligini yo‘qotishga olib keladi?",
+    "o": [
+     "Valdoriya xavfsizlik xizmatiga ishga kirish",
+     "«Nordbild» xususiy kompaniyasida ishlash",
+     "Valdoriya universitetida tahsil olish",
+     "Valdoriyada uy-joyni ijaraga olib yashash"
+    ],
+    "e": "Chet davlatning harbiy, xavfsizlik, huquqni muhofaza qiluvchi yoki hokimiyat organlariga xizmatga kirish yo‘qotish asosi; xususiy ish yoki o‘qish bunday oqibat bermaydi.",
+    "s": ""
+   },
+   {
+    "q": "Valdoriyalik investor o‘ziga «faxriy fuqaro» unvoni berilsa, O‘zbekiston fuqarosi sifatida yer olishini aytdi. D.S.ning javobi qanday?",
+    "o": [
+     "Unvon fuqarolik maqomini bermaydi",
+     "Unvon bilan to‘liq fuqarolik o‘tadi",
+     "Unvon ikki fuqarolikka ruxsat beradi",
+     "Unvonni hokim berib, fuqarolik beradi"
+    ],
+    "e": "Faxriy fuqaro unvoni O‘zbekiston fuqarosi bo‘lmagan shaxsga yuksak xizmatlari uchun Prezident tomonidan beriladi; bu fuqarolikka qabul qilish hisoblanmaydi.",
+    "s": ""
+   }
+  ]
+ }
+}

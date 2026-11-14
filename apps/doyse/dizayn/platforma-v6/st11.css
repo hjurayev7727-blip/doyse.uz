@@ -1,0 +1,180 @@
+/* 11.11 kech (4-poll, Figma «Premium v3» tasdiqlangan): serif sarlavha, qora «keyingi qadam» + sariq urg'u, bento kataklar, «Tez kunda» bitta qator.
+   Tuzilma Maket v2 (st10) niki; bu qatlam faqat ko'rinish va kataklar o'lchami. */
+@font-face{font-family:FrauncesT;src:url(fonts/fraunces-latin.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:FrauncesT;src:url(fonts/fraunces-latin-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+1E00-1EFF}
+:root{--serif:FrauncesT,Georgia,"Times New Roman",serif;--sh11:0 1px 2px rgba(18,18,18,.04),0 8px 24px rgba(18,18,18,.06)}
+html[data-theme=light]{--c-bg:#FBF8F1}
+html:root body::before{background:none!important}
+
+/* ----- serif sarlavhalar ----- */
+:root body :is(.tp10 h1,.p10 .s9 .kt3 h2,.hr10 b,.t9.bg11 b,.p10 .fk8 b,.nm11 b,.ek10 .ak-card.on b,.ek10 .ak-more summary){font-family:var(--serif)!important;font-weight:600!important;letter-spacing:-.02em}
+:root body .tp10 h1{font-size:56px!important;line-height:60px!important}
+:root body .p10 .sb4x{margin-top:56px}
+:root body .p10 .s9 .kt3{margin-bottom:20px}
+:root body .tp10{gap:20px}
+
+/* ----- keyingi qadam: qora karta, sariq faqat urg'uda ----- */
+:root body .hr10{gap:32px;padding:32px 36px;border-radius:28px;background:#121212;color:#fff}
+:root body .hr10>div{gap:10px}
+:root body .hr10 small{font-size:14px;line-height:20px;color:#F5B400}
+:root body .hr10 b{font-size:34px;line-height:40px;color:#fff}
+:root body .hr10 .bn3.bp3{height:52px;min-height:52px;padding:0 28px;font-weight:700;background:#F5B400!important;color:#121212!important;border-color:#F5B400!important}
+:root body .pb11{position:relative;display:block;width:min(320px,100%);height:4px;margin-top:6px;border-radius:2px;background:rgba(255,255,255,.16);overflow:hidden}
+:root body .pb11::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--p);border-radius:2px;background:#F5B400}
+html:not([data-theme=light]) body .hr10{background:#1B1B1B;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+:root body .rw10{min-height:64px;padding:8px 8px 8px 24px;border-radius:20px;box-sizing:border-box}
+
+/* ----- kataklar: 12 ustunli bento ----- */
+:root body .p10 .g9{grid-template-columns:repeat(12,1fr);gap:16px;grid-auto-flow:dense;grid-auto-rows:104px}
+:root body .p10 .g9>*{grid-column:span 2}
+:root body .p10 .g9>[style*="--sp"]{grid-column:span var(--sp)}
+:root body .p10 .g9>.bg11{grid-column:span 4;grid-row:span 2}
+:root body .p10 .g9>.tl11{grid-row:span 2}
+:root body .p10 .g9.row11{grid-auto-rows:72px}
+:root body .p10 .t9{border-radius:18px}
+html[data-theme=light] body .p10 .t9>span:first-child{background:#FDF0C4;color:#121212}
+:root body .p10 .t9 .lk9{width:20px;height:20px;padding:0;justify-content:center;border-radius:50%}
+:root body .p10 .t9 .lk9 svg{width:11px;height:11px}
+:root body .p10 .t9.md11{flex-direction:row;justify-content:flex-start;gap:12px;padding:0 16px;text-align:left}
+
+/* katta karta */
+:root body .p10 .t9.bg11{align-items:flex-start;justify-content:flex-start;gap:0;padding:24px;border-radius:24px;text-align:left;box-shadow:var(--sh11)}
+:root body .p10 .t9.bg11>span:first-child{width:44px;height:44px;border-radius:14px}
+:root body .p10 .t9.bg11 b{margin-top:auto;font-size:26px;line-height:30px}
+:root body .p10 .t9.bg11 small{margin-top:6px;font-size:14px;line-height:20px;color:var(--c-muted)}
+:root body .p10 .t9.bg11 .ar11{position:absolute;top:36px;right:24px;display:flex}
+:root body .p10 .t9.bg11.ink{background:#121212;border-color:#121212;color:#fff;box-shadow:none}
+:root body .p10 .t9.bg11.ink>span:first-child{background:#F5B400;color:#121212}
+:root body .p10 .t9.bg11.ink small{color:rgba(255,255,255,.72)}
+html:not([data-theme=light]) body .p10 .t9.bg11.ink{background:#1B1B1B;border-color:rgba(255,255,255,.1)}
+:root body .p10 .t9.bg11.cream{background:#FDF0C4;border-color:#FDF0C4;color:#121212;box-shadow:none}
+:root body .p10 .t9.bg11.cream>span:first-child{background:#121212;color:#F5B400}
+:root body .p10 .t9.bg11.cream small{color:#5B5230}
+
+/* variantlar: raqamli katak */
+:root body .p10 .g9.nums11{grid-template-columns:repeat(5,1fr)}
+:root body .p10 .g9.nums11>*{grid-column:auto}
+:root body .p10 .t9.nm11{gap:2px}
+:root body .p10 .t9.nm11>span:first-child{display:none}
+:root body .p10 .t9.nm11 b{font-size:32px;line-height:36px}
+:root body .p10 .t9.nm11 small{font-size:13px;color:var(--c-muted)}
+:root body .p10 .t9.nm11:not(.pl9){background:#FDF0C4;border-color:#FDF0C4;color:#121212}
+:root body .p10 .t9.nm11:not(.pl9) small{color:#5B5230}
+
+/* ----- fan va kurs kartalari; «Tez kunda» bitta qator ----- */
+:root body .p10 .fg8{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+:root body .ek10 .ak-grid{gap:16px}
+:root body .p10 .fk8,:root body .ek10 .ak-card.on{padding:24px;border-radius:24px;gap:8px;box-shadow:var(--sh11)}
+:root body .p10 .fk8 b,:root body .ek10 .ak-card.on b{font-size:24px;line-height:30px}
+:root body .p10 .fk8 .fi8{width:48px;height:48px;margin-bottom:8px}
+:root body .cm11{display:flex;align-items:center;gap:12px;margin:16px 0 0;padding:14px 20px;border-radius:16px;background:color-mix(in srgb,var(--c-text) 4%,transparent);font-size:14px;line-height:20px;color:var(--c-muted)}
+:root body .cm11 svg{flex:none}
+:root body .cm11 b{flex:none;color:var(--c-text);font-weight:600}
+:root body .c10{border-radius:20px}
+:root body .pf10 #s9-kor .c10 b{font-family:var(--serif);font-size:32px;line-height:38px;letter-spacing:-.02em}
+
+/* ----- Bosh sahifa ----- */
+:root body #vw.hm10 :is(.hx3,.hd3)>.k3,:root body #vw.hm10 .hr3 .dy3{display:none!important}
+:root body #vw.hm10 .hr3 h1{font-family:var(--serif);font-weight:600;letter-spacing:-.025em;font-size:clamp(44px,5.4vw,72px);line-height:1.06;margin-top:0}
+:root body #vw.hm10 .hr3 h1 em{color:var(--c-text)!important;background:none!important}
+:root body #vw.hm10 :is(.sc3,.sc2,.s19) .hd3 h2{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;font-size:44px;line-height:50px}
+:root body #vw.hm10 .sx3{border-radius:24px;box-shadow:var(--sh11)}
+:root body #vw.hm10 .sx3 i{font-family:var(--serif);font-style:normal;font-weight:600;font-size:40px;line-height:44px;color:#F5B400;background:none}
+:root body #vw.hm10 .sx3 h3,:root body #vw.hm10 .pt4 li a b,:root body #vw.hm10 .pc3 strong{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
+:root body #vw.hm10 .sx3 h3{font-size:24px;line-height:30px}
+:root body #vw.hm10 .pt4 li a{border-radius:24px}
+:root body #vw.hm10 .pt4 li a b{font-size:26px;line-height:31px}
+:root body #vw.hm10 .pt4 li:first-child a{background:#121212;border-color:#121212;color:#fff}
+:root body #vw.hm10 .pt4 li:first-child a :is(b,i){color:#fff}
+:root body #vw.hm10 .pt4 li:first-child a small{color:rgba(255,255,255,.72)}
+:root body #vw.hm10 .pc3{border-radius:28px}
+:root body #vw.hm10 .pc3.hot{background:#121212;border-color:#121212;color:#fff}
+:root body #vw.hm10 .pc3.hot :is(b,strong,li){color:#fff}
+:root body #vw.hm10 .pc3.hot small{color:rgba(255,255,255,.7)}
+:root body #vw.hm10 .pc3.hot>b{color:#F5B400}
+:root body #vw.hm10 .pc3 li svg{color:#F5B400}
+
+@media(max-width:560px){
+ :root body .tp10{gap:14px}
+ :root body .tp10 h1{font-size:32px!important;line-height:36px!important}
+ :root body .p10 .sb4x{margin-top:36px}
+ :root body .p10 .s9 .kt3{margin-bottom:14px}
+ :root body .p10 .s9 .kt3 h2,:root body .ek10 .ak-more summary{font-size:22px;line-height:28px}
+ :root body .hr10{flex-direction:column;align-items:stretch;gap:18px;padding:20px;border-radius:22px}
+ :root body .hr10>div{gap:8px}
+ :root body .hr10 small{font-size:13px;line-height:18px}
+ :root body .hr10 b{font-size:22px;line-height:27px}
+ :root body .hr10 .bn3.bp3{height:48px;min-height:48px;font-size:15px;justify-content:center;text-align:center}
+ :root body .rw10{min-height:56px;padding:8px 8px 8px 16px;border-radius:18px}
+ :root body .p10 .g9{grid-template-columns:repeat(6,1fr);gap:12px;grid-auto-rows:auto}
+ :root body .p10 .g9>*,:root body .p10 .g9>[style*="--sp"]{grid-column:span 2;grid-row:auto}
+ :root body .p10 .g9>.hf11{grid-column:span 3}
+ :root body .p10 .g9>.fl11,:root body .p10 .g9>.bg11{grid-column:span 6}
+ :root body .p10 .t9{min-height:92px;border-radius:16px}
+ :root body .p10 .t9.md11{flex-direction:column;justify-content:center;gap:6px;padding:8px 4px;text-align:center}
+ :root body .p10 .t9:is(.hf11,.fl11){flex-direction:row;justify-content:flex-start;gap:10px;min-height:60px;padding:0 14px;text-align:left}
+ :root body .p10 .t9.bg11{min-height:148px;padding:20px;border-radius:20px}
+ :root body .p10 .t9.bg11 b{font-size:22px;line-height:26px}
+ :root body .p10 .t9.bg11 .ar11{top:32px;right:20px}
+ :root body .p10 .g9.nums11{gap:8px}
+ :root body .p10 .g9.nums11>*{grid-column:auto}
+ :root body .p10 .t9.nm11{min-height:72px}
+ :root body .p10 .t9.nm11 b{font-size:22px;line-height:26px}
+ :root body .p10 .t9.nm11 small{font-size:10px}
+ :root body .p10 .fg8,:root body .ek10 .ak-grid{grid-template-columns:1fr 1fr;gap:12px}
+ :root body .p10 .fk8,:root body .ek10 .ak-card.on{padding:16px;border-radius:18px}
+ :root body .p10 .fk8 b,:root body .ek10 .ak-card.on b{font-size:17px;line-height:22px}
+ :root body .p10 .fk8 .fi8{width:36px;height:36px;margin-bottom:4px}
+ :root body .cm11{flex-wrap:wrap;gap:4px 8px;margin-top:12px;padding:12px 16px;font-size:12px;line-height:18px}
+ :root body .cm11 b{font-size:13px}
+ :root body .cm11 span{flex:1 1 100%}
+ :root body .pf10 #s9-kor .c10 b{font-size:24px;line-height:30px}
+ :root body #vw.hm10 .hr3 h1{font-size:40px!important;line-height:44px!important}
+ :root body #vw.hm10 .hr3 h1 em{font-size:inherit!important;line-height:inherit!important}
+ :root body #vw.hm10 :is(.sc3,.sc2,.s19) .hd3 h2{font-size:28px!important;line-height:33px!important}
+ :root body #vw.hm10 .sx3 i{font-size:28px;line-height:32px}
+ :root body #vw.hm10 .sx3 h3{font-size:20px!important;line-height:25px!important}
+ :root body #vw.hm10 .pt4 li a b{font-size:20px;line-height:25px}}
+/* nuqtali fon naqshi olib tashlandi */
+html:root body::after{background-image:none!important}
+/* eski qatlamlar #vw h1..h3 ga !important sans beradi — shu darajada qaytaramiz */
+:root body #vw :is(.tp10 h1,.p10 .s9 .kt3 h2),:root body #vw.hm10 :is(.hr3 h1,.hd3 h2,.sx3 h3){font-family:var(--serif)!important;font-weight:600!important}
+:root body .p10 .g9.row11 .t9{min-height:0}
+/* Bosh: rol kartalari chiziqli ro'yxat emas — to'liq karta; birinchisi qora */
+:root body #vw.hm10 .pt3.pt4{gap:16px}
+:root body #vw.hm10 .pt4 li a{height:100%;box-sizing:border-box;padding:24px;border:1px solid var(--c-line-2);background:var(--c-surface);box-shadow:var(--sh11)}
+:root body #vw.hm10 .pt4 li:first-child a{background:#121212;border-color:#121212;box-shadow:none}
+:root body #vw.hm10 .pt4 li a i{background:#FDF0C4;color:#121212}
+:root body #vw.hm10 .pt4 li:first-child a i{background:#F5B400;color:#121212}
+:root body #vw.hm10 h2{font-family:var(--serif)!important;font-weight:600!important;letter-spacing:-.02em}
+@media(max-width:560px){:root body #vw.hm10 .pt3.pt4{grid-template-columns:1fr 1fr;gap:12px}:root body #vw.hm10 .pt4 li a{padding:16px;border-radius:20px}}
+/* Ulashish: QR (164px) 96px qutidan chiqib, havola va tugma ustini yopib qo'yardi — quti QR o'lchamiga moslashadi */
+:root body .shr{flex-wrap:wrap;align-items:flex-start}
+:root body .shr .qrb{width:auto;height:auto;padding:8px;line-height:0}
+:root body .shr .qrb :is(img,canvas){width:112px;height:112px}
+:root body .shr>.qrb+div{min-width:180px}
+
+/* ----- Bosh hero: to'liq kenglikdagi fon video, chapda matn. Doim qorong'i: chapdan va pastdan sahifa foniga eriydi ----- */
+:root body #vw .hb11{position:relative;display:grid;grid-template-columns:1fr;align-content:center;min-height:min(84vh,760px);padding:72px 0;isolation:isolate}
+:root body #vw .hb11 .bv11,:root body #vw .hb11::after{position:absolute;top:0;left:50%;width:100vw;height:100%;margin-left:-50vw;z-index:-1}
+:root body #vw .hb11 .bv11{object-fit:cover;max-width:none;background:#0A0A0A}
+:root body #vw .hb11::after{content:"";background:linear-gradient(90deg,#0A0A0A 0%,rgba(10,10,10,.82) 34%,rgba(10,10,10,.18) 68%,rgba(10,10,10,.36) 100%),linear-gradient(0deg,#0A0A0A 0%,transparent 22%)}
+:root body #vw .hb11 .hx3{max-width:720px}
+:root body #vw.hm10 .hb11 h1{font-size:clamp(30px,3.8vw,52px)!important;line-height:1.14!important}
+:root body #vw.hm10 .hb11 h1 em{color:#fff!important}
+html,body{overflow-x:clip}
+@media(max-width:760px){:root body #vw .hb11{min-height:76vh;align-content:end;padding:48px 0 32px}:root body #vw .hb11 .bv11{object-position:72% 50%}:root body #vw .hb11::after{background:linear-gradient(0deg,#0A0A0A 0%,rgba(10,10,10,.86) 38%,rgba(10,10,10,.2) 78%)}}
+
+/* ----- Footer: bitta qator. Huquqiy 3 havola «Hujjatlar» ostida, yuqoriga ochiladi ----- */
+:root body .ft4.f11{display:flex;align-items:center;flex-wrap:wrap;gap:8px 24px}
+:root body .ft4.f11 .cp11{font-size:13px;line-height:18px;color:var(--c-muted)}
+:root body .ft4.f11 nav{display:flex;align-items:center;flex-wrap:wrap;gap:0 24px;margin:0 0 0 auto;padding:0}
+:root body .ft4.f11 .dc11{position:relative}
+:root body .ft4.f11 .dc11 summary{display:inline-flex;align-items:center;gap:6px;min-height:32px;list-style:none;cursor:pointer;font:inherit;color:inherit}
+:root body .ft4.f11 .dc11 summary::-webkit-details-marker{display:none}
+:root body .ft4.f11 .dc11 summary::after{content:"";width:6px;height:6px;border:solid currentColor;border-width:1.5px 1.5px 0 0;transform:rotate(-45deg) translateY(2px);transition:transform .2s}
+:root body .ft4.f11 .dc11[open] summary::after{transform:rotate(135deg) translateY(2px)}
+:root body .ft4.f11 .dc11>div{position:absolute;right:0;bottom:calc(100% + 8px);z-index:5;display:grid;gap:4px;min-width:200px;padding:12px 16px;border-radius:16px;background:var(--c-surface);border:1px solid var(--c-line-2);box-shadow:0 16px 40px rgba(0,0,0,.24)}
+:root body .ft4.f11 .dc11>div :is(a,button){justify-content:flex-start;text-align:left;white-space:nowrap;background:none;border:0;font:inherit;color:inherit;cursor:pointer}
+@media(max-width:560px){:root body .ft4.f11{gap:4px 12px}:root body .ft4.f11 nav{margin-left:0;gap:0 12px}:root body .ft4.f11 .cp11{font-size:11px;flex:1}:root body .ft4.f11 .dc11>div{right:auto;left:0}}
+@media(max-width:560px){:root body #vw.hm10 .pt4 b{overflow-wrap:normal;word-break:normal;font-size:clamp(16px,4.6vw,22px)}}

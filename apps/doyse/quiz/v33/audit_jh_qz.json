@@ -1,0 +1,404 @@
+[
+ {
+  "id": "q6nbd0x",
+  "kind": "qz",
+  "problem": [
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Savoldagi «ekspertiza uni aqli raso deb topdi» iborasi javobni aytib qo‘yadi: JK 18¹-m. 1-q.ga ko‘ra aqli raso shaxs javobgar. Vaziyat «to‘liq darajada anglamagan» belgisi orqali berildi.",
+  "fix": {
+   "id": "q6nbd0x",
+   "t": "m06",
+   "q": "Ruhiy holati buzilganligi sababli A. qilmish vaqtida harakatlarining ahamiyatini anglagan, ammo to‘liq darajada emas. A.:",
+   "o": [
+    "Javobgarlikka tortiladi",
+    "Javobgarlikka tortilmaydi",
+    "Javobgarlikdan shartli ozod qilinadi",
+    "Javobgarligi sud ixtiyorida"
+   ],
+   "e": "JK 18¹-m. 1-q.: ahamiyatni to‘liq anglay olmagan yoki boshqara olmagan aqli raso shaxs javobgarlikka tortiladi.",
+   "a": "18-1",
+   "l": 2,
+   "s": "18:2;18¹:1"
+  }
+ },
+ {
+  "id": "q1mmja3b",
+  "kind": "qz",
+  "problem": [
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Savolda «og‘irroq jazo nazarda tutilgan 3-qismi» deyilgan — bu JK 33-m. 2-q.dagi «og‘irroq jazo belgilangan qismi» iborasini takrorlab, javobni ochib qo‘yadi. Sanksiyalarni raqam bilan berish kerak.",
+  "fix": {
+   "id": "q1mmja3b",
+   "t": "m10",
+   "q": "A.ning bitta qilmishida bir moddaning 2-qismi (3 yildan 5 yilgacha ozodlikdan mahrum qilish) va 3-qismi (5 yildan 8 yilgacha) belgilari bor. U qanday javobgarlikka tortiladi?",
+   "o": [
+    "Faqat 3-qism bo‘yicha",
+    "2- va 3-qism majmui bo‘yicha",
+    "Faqat 2-qism bo‘yicha",
+    "Sud tanlagan qism bo‘yicha"
+   ],
+   "e": "JK 33-m. 2-q.: bitta qilmishda bir moddaning turli qismlari belgilari bo‘lsa — og‘irroq jazo belgilangan qism bo‘yicha javobgarlik; majmui hosil bo‘lmaydi.",
+   "a": "33",
+   "l": 2,
+   "s": "33:2"
+  }
+ },
+ {
+  "id": "k1pefcty",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 11-m. 3-q.: kema «O‘zbekiston hududidan tashqarida bo‘lib», chet davlat hududi hisoblanmagan joyda bo‘lishi kerak; kartada hududdan tashqarida bo‘lish sharti tushib qolgan.",
+  "fix": {
+   "id": "k1pefcty",
+   "t": "m02",
+   "f": "O‘zbekiston bayrog‘i ostidagi kemada jinoyat",
+   "b": "O‘zbekiston bayrog‘i ostidagi yoki O‘zbekiston portida ro‘yxatga olingan havo, dengiz yoki daryo kemasida O‘zbekiston hududidan tashqarida, chet davlat hududi hisoblanmagan joyda sodir etilgan jinoyat uchun JK bo‘yicha javobgarlikka tortiladi (11-m. 3-q.).",
+   "a": "11"
+  }
+ },
+ {
+  "id": "k1p1xisf",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "Old tomon tamom bo‘lish paytini so‘raydi, orqa tomon esa JK 21-m. 1-q.dagi qasd ta’rifi bilan aralashib ketgan; javob avval paytni aniq aytishi kerak (13-m. 1-q., 21-m. 1-q.).",
+  "fix": {
+   "id": "k1p1xisf",
+   "t": "m04",
+   "f": "Formal tarkibli jinoyat tamom bo‘lish payti",
+   "b": "Ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) bajarilgan payt (13-m. 1-q., 21-m. 1-q.). Shaxs qilmishining xavfliligini anglab, uni sodir etishni istagan bo‘lsa, bunday jinoyat qasddan sodir etilgan hisoblanadi.",
+   "a": "21"
+  }
+ },
+ {
+  "id": "k1vilyjb",
+  "kind": "card",
+  "problem": [
+   "eskirgan"
+  ],
+  "severity": "uslub",
+  "why": "JK 19-m. 2026-yil 11-iyun tahririda yangi gap qo‘shilgan: mastlik holati shaxsni aqli noraso deb topish uchun asos bo‘lmaydi; kartada bu qism va tahrir belgisi yo‘q.",
+  "fix": {
+   "id": "k1vilyjb",
+   "t": "m06",
+   "f": "Mastlik holatida jinoyat sodir etish",
+   "b": "Mastlik holatida yoki giyohvandlik vositalari, psixotrop moddalar, ularning analoglari yoxud aql-irodaga ta’sir etuvchi boshqa moddalar ta’sirida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi. Bunday holat shaxsni aqli noraso deb topish uchun asos bo‘lmaydi (19-m., 2026-yil 11-iyun tahriri).",
+   "a": "19"
+  }
+ },
+ {
+  "id": "k1vfq6k7",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 58-m. 2-q. «a», «b» bandlarida istisnolar aniq sanalgan; kartadagi «voyaga yetmaganlarga qarshi jinsiy va ayrim boshqa jinoyatlar» noaniq va to‘liq emas.",
+  "fix": {
+   "id": "k1vfq6k7",
+   "t": "m07",
+   "f": "3/4 qoidasi kimlarga qo‘llanmaydi?",
+   "b": "a) o‘ta xavfli retsidivistlar, uyushgan guruh yoki jinoiy uyushma a’zolariga; b) tinchlik va xavfsizlikka qarshi tamom bo‘lmagan jinoyatlar hamda og‘irlashtiruvchi holatlarda qasddan odam o‘ldirish, voyaga yetmaganlarga nisbatan jinsiy jinoyatlar, voyaga yetmaganlar ishtirokidagi pornografiya va qo‘shmachilik, ommaviy qirg‘in quroli kontrabandasi bilan bog‘liq jinoyatlarga (58-m. 2-q.).",
+   "a": "58"
+  }
+ },
+ {
+  "id": "k1h57tvy",
+  "kind": "card",
+  "problem": [
+   "noaniq",
+   "imlo"
+  ],
+  "severity": "uslub",
+  "why": "JK 28-m. 5-q.da «jinoyat sodir etish quroli, izlari va vositalari» hamda «jinoiy yo‘l bilan qo‘lga kiritilgan narsalar» deyilgan; kartadagi «jinoiy topilgan narsalar» noto‘g‘ri ibora, «vositalar» tushib qolgan.",
+  "fix": {
+   "id": "k1h57tvy",
+   "t": "m08",
+   "f": "Yordamchi",
+   "b": "Jinoyat sodir etilishiga maslahat, ko‘rsatma, vosita berish yoki to‘siqni yo‘qotish bilan ko‘maklashgan, shuningdek jinoyatchini, jinoyat quroli, izlari va vositalarini yoxud jinoiy yo‘l bilan qo‘lga kiritilgan narsalarni yashirishga, ularni olish yoki o‘tkazishga oldindan va’da bergan shaxs.",
+   "a": "28"
+  }
+ },
+ {
+  "id": "k2ihgcl",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 31-m. 1–2-q.: xabar bermaslik 155¹ va 241-m.da, oldindan va’dasiz yashirish esa faqat 241-m.da nazarda tutilgan hollarda javobgarlikka sabab bo‘ladi; kartadagi qavsli ifoda chalkash.",
+  "fix": {
+   "id": "k2ihgcl",
+   "t": "m08",
+   "f": "Jinoyatga daxldorlik (oldindan va’dasiz yashirish, xabar bermaslik)",
+   "b": "Xabar bermaslik — faqat 155¹ va 241-m.da, yashirish — faqat 241-m.da nazarda tutilgan hollarda javobgarlikka sabab bo‘ladi. Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining yaqin qarindoshlari javobgar emas.",
+   "a": "31"
+  }
+ },
+ {
+  "id": "k1mwx57n",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 41-m. 4-q.: tavakkalchilik odamlar halokati, ekologiya halokati «yoxud boshqacha og‘ir oqibatlar» xavfini bila turib qilinsa asosli emas; oxirgi holat kartada tushib qolgan.",
+  "fix": {
+   "id": "k1mwx57n",
+   "t": "m09",
+   "f": "Asosli tavakkalchilik shartlari",
+   "b": "Harakat zamonaviy ilmiy-texnika bilim va tajribalariga mos, maqsadga tavakkalsiz erishib bo‘lmaydi, zararning oldini olish choralari ko‘rilgan. Odamlar halokati, ekologik halokat yoki boshqa og‘ir oqibat xavfini bila turib qilingani asosli emas.",
+   "a": "41"
+  }
+ },
+ {
+  "id": "k9512jv",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 34-m. 4-q.: shaxs sud hukmi bilan o‘ta xavfli retsidivist deb «topilishi mumkin» — bu sudning ixtiyori; karta uni majburiy («topiladi») qilib ko‘rsatadi.",
+  "fix": {
+   "id": "k9512jv",
+   "t": "m10",
+   "f": "O‘ta xavfli retsidivist",
+   "b": "34-m. 3-q.dagi shartlarda og‘ir yoki o‘ta og‘ir jinoyat sodir etgan shaxs faqat sud hukmi bilan shunday deb topilishi mumkin; 18 yoshgacha sodir etilgan jinoyat uchun va tugagan/olib tashlangan sudlanganlik inobatga olinmaydi.",
+   "a": "34"
+  }
+ },
+ {
+  "id": "keyjqyr",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 45¹-m. 4-q.: MJI «pensiya yoshiga yetgan shaxslar»ga (pensionerlarga emas) va O‘zbekistonda doimiy yashamaydigan shaxslarga ham qo‘llanmaydi; kartada bular noto‘liq.",
+  "fix": {
+   "id": "keyjqyr",
+   "t": "m11",
+   "f": "Majburiy jamoat ishlari",
+   "b": "Haq to‘lanmaydigan foydali ishlar: 120 soatdan 480 soatgacha, 6 oy ichida kuniga 4 soatdan ko‘p emas. Pensiya yoshidagilar, 16 yoshgacha, homiladorlar, 3 yoshgacha bolali ayollar, I–II guruh nogironlar, harbiylar, chet elliklar va doimiy yashamaydiganlarga qo‘llanmaydi.",
+   "a": "45-1"
+  }
+ },
+ {
+  "id": "k1sjkvpp",
+  "kind": "card",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "uslub",
+  "why": "JK 85-m. 1-q.: 1 oydan 10 yilgacha muddat 86-m. 2–4-q. (jinoyatlar majmui va bir necha hukm — 12/15 yilgacha) bundan mustasno; karta mutlaq chegaradek ko‘rsatadi.",
+  "fix": {
+   "id": "k1sjkvpp",
+   "t": "m15",
+   "f": "Voyaga yetmaganlarga ozodlikdan mahrum qilish",
+   "b": "1 oydan 10 yilgacha (86-m. majmui holatlari mustasno). 14–16 yosh: og‘ir — 6 yilgacha, o‘ta og‘ir — 10 yilgacha; 16–18 yosh: og‘ir — 7, o‘ta og‘ir — 10 yilgacha. Kichik, ehtiyotsiz va qasddan uncha og‘ir bo‘lmaganga tayinlanmaydi.",
+   "a": "85"
+  }
+ },
+ {
+  "id": "q1w5qrji",
+  "kind": "qz",
+  "problem": [
+   "imlo"
+  ],
+  "severity": "uslub",
+  "why": "Inkor so‘zi «ifodalanMAYDI» aralash registrda yozilgan; QOIDALAR bo‘yicha inkor to‘liq katta harf bilan beriladi. Mazmun JK 16-m. 1-q.ga mos.",
+  "fix": {
+   "id": "q1w5qrji",
+   "t": "m03",
+   "q": "Jinoyat uchun javobgarlik qaysi shaklda IFODALANMAYDI?",
+   "o": [
+    "Tergovchining ayblov qarori",
+    "Sudning hukm qilishi",
+    "Jazo qo‘llanilishi",
+    "Boshqa huquqiy ta’sir chorasi"
+   ],
+   "e": "JK 16-m. 1-q.: sud tomonidan hukm qilish, jazo yoki boshqa huquqiy ta’sir chorasi qo‘llanilishi.",
+   "a": "16",
+   "l": 2,
+   "s": "16:1"
+  }
+ },
+ {
+  "id": "q14ttezq",
+  "kind": "qz",
+  "problem": [
+   "ochiq"
+  ],
+  "severity": "uslub",
+  "why": "Savolda harakatsizlik ta’rifi deyarli so‘zma-so‘z keltirilgan («majburiy belgilangan», «ongli ravishda bajarmadi»), javob shundan bilinadi (JK 14-m. 1-q., VIII bo‘lim). Vaziyat ta’rifsiz bayon qilindi.",
+  "fix": {
+   "id": "q14ttezq",
+   "t": "m04",
+   "q": "Hamshira A. shifokor tayinlagan ukolni bemorga belgilangan vaqtda qilishi kerak edi, lekin navbatchilikda telefonda o‘yin o‘ynab o‘tirdi va ukolni qilmadi; bemorning ahvoli og‘irlashdi. A.ning xulq-atvori:",
+   "o": [
+    "Harakatsizlik shaklidagi qilmish",
+    "Harakat shaklidagi qilmish",
+    "Qilmish emas, faqat oqibat",
+    "Qilmish emas, faqat holat"
+   ],
+   "e": "JK 14-m. 1-q.: qilmish — harakat yoki harakatsizlik; VIII bo‘lim: harakatsizlik — bajarish shart bo‘lgan harakatni ongli va sust bajarmaslik.",
+   "a": "14",
+   "l": 1,
+   "s": "14:1"
+  }
+ },
+ {
+  "id": "qexoaj5",
+  "kind": "qz",
+  "problem": [
+   "manba"
+  ],
+  "severity": "uslub",
+  "why": "Vaziyat ixtiyoriy qaytish haqida (JK 26-m. 1-q.), «a» maydonida esa 25-modda ko‘rsatilgan; izohda 26-moddaga havola yo‘q.",
+  "fix": {
+   "id": "qexoaj5",
+   "t": "m04",
+   "q": "A. ish vaqtida ochiq turgan do‘konga kassadan pul o‘g‘irlash uchun kirdi, hech kim xalaqit bermasa ham fikridan qaytib, hech narsa olmay chiqib ketdi. Bu qilmish qaysi turga kiradi?",
+   "o": [
+    "Tamom bo‘lmagan jinoyat",
+    "Tamom bo‘lgan jinoyat",
+    "Jinoyat sodir etishga suiqasd",
+    "Kam ahamiyatli qilmish"
+   ],
+   "e": "JK VIII bo‘limi: tamom bo‘lmagan jinoyat — o‘zga sabablarga ko‘ra YOKI ixtiyoriy qaytish (26-m.) tufayli oxiriga yetmagan jinoyat; suiqasd emas (25-m. 2-q.).",
+   "a": "26",
+   "l": 3
+  }
+ },
+ {
+  "id": "q1phwxua",
+  "kind": "qz",
+  "problem": [
+   "noaniq",
+   "manba"
+  ],
+  "severity": "uslub",
+  "why": "Yengil shikast 126¹-m. 2-q. (18 yosh) yoki 3-q. (16 yosh) bo‘lishi mumkin; izoh esa faqat 3-qismni nazarda tutadi. Kalit o‘zgarmaydi, lekin vaziyatda sog‘liq yomonlashuvi muddati ko‘rsatilishi kerak (JK 17-m. 1–3-q.).",
+  "fix": {
+   "id": "q1phwxua",
+   "t": "m06",
+   "q": "15 yoshli A. bir ro‘zg‘orda birga yashaydigan akasiga qasddan badanga yengil shikast yetkazdi; akasining sog‘lig‘i 10 kunga yomonlashdi. A.:",
+   "o": [
+    "Javobgarlikka tortilmaydi",
+    "Javobgarlikka tortiladi",
+    "Jazosi yarmiga kamaytiriladi",
+    "Faqat 18 yoshdan keyin tortiladi"
+   ],
+   "e": "JK 17-m.: 126¹-m. 3-q. (sog‘liq 6–21 kun yomonlashgan yengil shikast) 2-q. (14 yosh) va 3-q. (18 yosh) ro‘yxatlarida yo‘q — 1-q. bo‘yicha 16 yosh.",
+   "a": "17",
+   "l": 3,
+   "s": "17"
+  }
+ },
+ {
+  "id": "q18hny6p",
+  "kind": "qz",
+  "problem": [
+   "manba"
+  ],
+  "severity": "uslub",
+  "why": "Izohda javobning asosi bo‘lgan alohida jinoyat moddasi ko‘rsatilmagan: soxta rasmiy hujjat yasash JK 228-m. 1-q. bilan, javobgarlik qoidasi esa JK 26-m. 3-q. bilan asoslanadi.",
+  "fix": {
+   "id": "q18hny6p",
+   "t": "m07",
+   "q": "A. firibgarlik uchun soxta notarial ishonchnoma yasadi, so‘ng imkoni bo‘la turib firibgarlikdan voz kechdi. A. nima uchun javob beradi?",
+   "o": [
+    "Faqat soxta hujjat yasaganlik uchun",
+    "Firibgarlikka tayyorgarlik uchun",
+    "Firibgarlikka suiqasd uchun",
+    "Hech qanday javobgarlikka tortilmaydi"
+   ],
+   "e": "JK 26-m. 2–3-q.: firibgarlikdan ixtiyoriy qaytish uning uchun javobgarlikni istisno qiladi, ammo soxta rasmiy hujjat yasash alohida jinoyat (228-m.) sifatida javobgarlikka sabab bo‘ladi.",
+   "a": "26",
+   "l": 2,
+   "s": "25;26"
+  }
+ },
+ {
+  "id": "q15f2v3t",
+  "kind": "qz",
+  "problem": [
+   "imlo",
+   "manba"
+  ],
+  "severity": "uslub",
+  "why": "JK 169-m. 3-q. «v» da «ko‘p miqdorda» atamasi ishlatiladi, «yirik miqdorda» emas; 5–8 yil sanksiyasi aynan shu qismga to‘g‘ri keladi. Izohga 169-m. 3-q. qo‘shildi.",
+  "fix": {
+   "id": "q15f2v3t",
+   "t": "m12",
+   "q": "A. ko‘p miqdorda o‘g‘rilik qilishga suiqasd qildi; bu qilmish uchun 5 yildan 8 yilgacha ozodlikdan mahrum qilish nazarda tutilgan. Unga ko‘pi bilan necha yil tayinlanishi mumkin?",
+   "o": [
+    "6 yil",
+    "8 yil",
+    "5 yil",
+    "4 yil"
+   ],
+   "e": "JK 58-m. 2-q.: tayyorgarlik va suiqasd uchun jazo eng ko‘p jazoning 3/4 qismidan oshmaydi (169-m. 3-q. «v»: 5–8 yil): 8 × 3/4 = 6 yil.",
+   "a": "58",
+   "l": 2,
+   "s": "58:2"
+  }
+ },
+ {
+  "id": "q1hrbqzf",
+  "kind": "qz",
+  "problem": [
+   "manba"
+  ],
+  "severity": "uslub",
+  "why": "Savol JK 55-m. 1-q. ro‘yxati haqida (s = 55:1), lekin a maydoni 56 ga qo‘yilgan; a va s bir-biriga mos emas.",
+  "fix": {
+   "id": "q1hrbqzf",
+   "t": "m12",
+   "q": "Qaysi biri qonunda sanalgan jazoni yengillashtiruvchi holat EMAS?",
+   "o": [
+    "Mastlik holatida jinoyat sodir etish",
+    "Homilador ayolning jinoyat sodir etishi",
+    "Voyaga yetmaganning jinoyat sodir etishi",
+    "Qaramlik sababli jinoyat sodir etish"
+   ],
+   "e": "JK 56-m. 1-q. «o» (2026-yil tahriri): mastlik yoki ong-irodaga ta’sir qiluvchi moddalar ta’sirida jinoyat — og‘irlashtiruvchi; qolganlari 55-m. «z», «j», «g».",
+   "a": "55",
+   "l": 1,
+   "s": "55:1"
+  }
+ },
+ {
+  "id": "qb2g4mf",
+  "kind": "qz",
+  "problem": [
+   "variant"
+  ],
+  "severity": "uslub",
+  "why": "Savol 78-m. dagi sudlanganlik muddatining ulushini so‘raydi, lekin «Jazoning yarmi» varianti boshqa toifadagi (jazo muddati) ulushni nazarda tutadi va qolgan variantlar bilan bir xil shaklda emas; JK 79-m. 1-q. bo‘yicha umumiy qoida — 78-m. muddatining yarmi.",
+  "fix": {
+   "id": "qb2g4mf",
+   "t": "m15",
+   "q": "A. soliq to‘lashdan bo‘yin tovlagani uchun sudlangan, davlatga juda ko‘p zarar yetkazilmagan. Sud sudlanganlik tugallanish muddatining kamida qancha qismi o‘tgach uni olib tashlashi mumkin?",
+   "o": [
+    "To‘rtdan bir qismi",
+    "Uchdan bir qismi",
+    "Yarmi",
+    "Uchdan ikki qismi"
+   ],
+   "e": "JK 79-m. 2-q.: 178–184, 185–185², 189–192-m. bo‘yicha (davlatga juda ko‘p zarar yetkazilmaganda) — 78-m. muddatining kamida to‘rtdan bir qismi; umumiy qoida — yarmi (1-q.).",
+   "a": "79",
+   "l": 3,
+   "s": "79:2"
+  }
+ }
+]

@@ -1,0 +1,360 @@
+{
+ "mission": "m10",
+ "q": {
+  "m10a_0": {
+   "t": "R.X. was sentenced in 2022 under Art. 169(2) to 2 years' imprisonment and served the sentence on 12.05.2024; his attempt to steal the disks on 03.02.2026 constitutes dangerous recidivism.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: under Art. 78(e) the criminal record remains in force until 12.05.2028; a new intentional crime similar to the one previously sentenced (theft) is dangerous recidivism (CC Art. 34(2)). The conditions for especially dangerous recidivism (Art. 34(3)) are absent."
+  },
+  "m10a_1": {
+   "t": "R.X.'s criminal record under [[Art. 169(2)]] expires once [[2 years]] of imprisonment have been served and [[four years]] have passed, i.e. on [[12.05.2027]].",
+   "iz": "Wrong fragment — the date: 12.05.2024 + 4 years = 12.05.2028. For imprisonment of not more than 5 years the period is four years (CC Art. 78(e))."
+  },
+  "m10a_2": {
+   "t": "J.E. was sentenced to 3 years for theft in 2018 and released on parole on 10.06.2020; his intentional infliction of grave bodily harm on R.X. in 2026 (Art. 107) is deemed recidivism.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: J.E. was released on parole on 10.06.2020; the period runs from the part actually served (CC Art. 80(2)) and under Art. 78(e) expired on 10.06.2024. CC Art. 77(4): all legal consequences are annulled — no recidivism."
+  },
+  "m10a_3": {
+   "t": "R.X.'s attempt on the disks will be [[dangerous recidivism]], because he was previously convicted of a [[negligent]] [[theft]] and has again committed a [[similar]] crime.",
+   "iz": "Wrong fragment — \"negligent\": theft can only be committed intentionally, and recidivism requires a conviction for a previously committed intentional crime (CC Art. 34(1)–(2))."
+  },
+  "m10a_4": {
+   "t": "P.O.'s transfers on the night of 03.02.2026 to 212 cards from a single source with a single intent are deemed repetition of crimes as 212 separate thefts.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: similar acts covered by a common intent and aimed at a single goal form a continued crime, which is not deemed repetition (CC Art. 32(3))."
+  },
+  "m10a_5": {
+   "t": "Under [[Art. 80(1)]], J.E.'s criminal record period ran from the [[actually served]] part of the sentence, i.e. from [[10.06.2020]], and expired after [[four]] years.",
+   "iz": "Wrong fragment — \"Art. 80(1)\": it is CC Art. 80(2) that provides that on early release the period runs from the part actually served; Part 1 is the general rule (from the day the sentence was served). Four years — Art. 78(e)."
+  },
+  "m10a_6": {
+   "t": "F.T.'s laundering under Art. 243 and covert mining under Art. 278⁹(2) form an aggregate of crimes, since they are provided for in different articles of the Special Part and he has not been convicted of either.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True: two acts provided for in different articles of the Special Part, with no conviction for either, form an aggregate of crimes (CC Art. 33(1)). Repetition (Art. 32) requires the same article and part."
+  },
+  "m10a_7": {
+   "t": "Under Art. 32 [[Part 3]], P.O.'s [[212]] transfers are a [[continuing]] crime covered by a common intent and are not deemed committed [[repeatedly]].",
+   "iz": "Wrong fragment — \"continuing\": a series of similar acts is a continued crime (CC Art. 32(3)); a continuing crime consists of a prolonged failure to perform duties (Art. 32(4))."
+  },
+  "m10a_8": {
+   "t": "R.X.'s negligent infliction of moderately grave bodily harm on T.R. (Art. 111(1)) is also recidivism, because his criminal record has not yet expired.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False: recidivism is the commission of a new INTENTIONAL crime after conviction (CC Art. 34(1)). The negligent act under Art. 111 does not form recidivism; together with the attempt it forms an aggregate (Art. 33)."
+  },
+  "m10a_9": {
+   "t": "F.T.'s laundering and mining are provided for in [[different articles]], were committed [[at different times]], and he was [[not convicted]] of either — therefore this is [[repetition]] of crimes.",
+   "iz": "Wrong fragment — \"repetition\": acts under different articles with no conviction form an aggregate of crimes (CC Art. 33(1)); repetition requires the same article/part (Art. 32(1))."
+  },
+  "m10b_0": {
+   "t": "On 12.05.2022 R.X. was sentenced under Art. 169(2) to 2 years' imprisonment, released on 12.05.2024 after serving it in full; the criminal record has not been removed. Absent a new crime, when would the criminal record have expired?",
+   "o": [
+    "On 12.05.2028 — after four years under Art. 78(e)",
+    "On 12.05.2031 — after seven years under Art. 78(f)",
+    "On 12.05.2026 — after two years under Art. 78(d)",
+    "On 12.05.2025 — after one year under Art. 78(c)"
+   ],
+   "iz": "A 2-year sentence is imprisonment \"of not more than five years\" — four years (CC Art. 78(e)). Point (f) concerns 5–10-year sentences, (d) restriction of liberty, (c) a fine/correctional labour. On 03.02.2026 R.X. is considered to have a criminal record."
+  },
+  "m10b_1": {
+   "t": "On 03.02.2026 R.X. entered the archive storeroom with a duplicate key and put 4 server disks into his bag, but was stopped by the guard on the way out. In 2022 he was sentenced to imprisonment for theft, and his criminal record has not expired. How is the act qualified?",
+   "o": [
+    "Art. 169(2)(d) and (3)(a) — an aggregate of crimes under two parts (Art. 33(1))",
+    "Art. 169(4)(b) (Art. 25(2)) — attempt by an especially dangerous recidivist",
+    "Art. 169(3)(a) (Art. 25(2)) — under the part with the more severe punishment (Art. 33(2))",
+    "Art. 169(2)(d) (Art. 25(2)) — recidivism affects only punishment, not qualification"
+   ],
+   "iz": "A new intentional crime, similar to the theft for which the person was convicted, committed while the record has not expired is dangerous recidivism (CC Art. 34(2)) — the feature of Art. 169(3)(a). CC Art. 33(2): where a single act has features of different parts of one article — the more severe part applies; entry into a storeroom (Part 2(d)) is absorbed by it. The disks were not taken out — attempt (Art. 25(2)). There is no especially dangerous recidivism (Art. 34(3))."
+  },
+  "m10b_2": {
+   "t": "The assistant prosecutor proposed counting J.E.'s judgment of 14.03.2018 (Art. 169(2), 3 years; paroled on 10.06.2020, no violations) as recidivism for his act of 03.02.2026. The correct assessment?",
+   "o": [
+    "Possible: for a 3-year sentence the seven years under Art. 78(f) last until 2027",
+    "Not possible: the record expired on 10.06.2024, its consequences are annulled (Art. 77(4))",
+    "Possible: on parole the period does not run, the record can only be removed",
+    "Not possible: because the act under Art. 107 was committed negligently (Art. 34)"
+   ],
+   "iz": "CC Art. 80(2): on early release the period runs from the part actually served — from 10.06.2020; for a 3-year sentence Art. 78(e) gives four years, i.e. 10.06.2024. CC Art. 77(4): consequences are annulled. Art. 107 is an intentional crime, so the ground in option 4 is wrong."
+  },
+  "m10b_3": {
+   "t": "Acting within the SOYA_Ops group, P.O. stole 40 mln UZS from \"AgroKredit\" on 18.12.2025, 95 mln UZS from \"TezPul\" on 09.01.2026 (each with a separate intent and a separate victim) and money from NurPay on 03.02.2026. He has not been convicted of any of them. How are the episodes assessed in relation to each other?",
+   "o": [
+    "A single continued crime — all done under one group plan (Art. 32(3))",
+    "Recidivism — every theft after the first episode is a new crime (Art. 34(1))",
+    "Not repetition — the tests are preparation absorbed by the main theft (Art. 25)",
+    "Repetition of crimes — same article and part, different times, no conviction for any (Art. 32(1))"
+   ],
+   "iz": "CC Art. 32(1): crimes under the same article and part, committed at different times, with no conviction for any — repetition. The \"tests\" were also committed within the SOYA_Ops group (m08e1), so all three thefts fall under Art. 169(4) (organized group — item (c); NurPay also item (a)): the same article and the same part. The tests had separate intent and victims and money was obtained — completed thefts; there is no continued crime (Art. 32(3)). Recidivism (Art. 34) requires a criminal record."
+  },
+  "m10b_4": {
+   "t": "On 03.02.2026 P.O. committed theft by unauthorised access to the NurPay information system (Art. 169(3)(b)), repeatedly ((3)(a)), on an especially large scale ((4)(a)). How are these features of a single act qualified?",
+   "o": [
+    "Only under Art. 169(4); the features of Part 3 are not qualified separately (Art. 33(2))",
+    "An aggregate of crimes under Art. 169(3) and (4) — different parts (Art. 33(1))",
+    "Only under Art. 169(3) — the repetition feature prevails over Part 4 (Art. 32)",
+    "Repetition of crimes under Art. 169(3) and (4) — the features are in different parts"
+   ],
+   "iz": "CC Art. 33(2): where a single act has features of different parts of one article, it is qualified under the part with the more severe punishment — Art. 169(4) (8–15 years). An aggregate (Art. 33(1)) and repetition (Art. 32) require several acts."
+  },
+  "m10b_5": {
+   "t": "The investigator proposed charging R.X. as an especially dangerous recidivist under Art. 169(4)(b). R.X. has been convicted only once before — in 2022, under Art. 169(2), to 2 years. Why is the proposal wrong?",
+   "o": [
+    "The second crime was not completed; an attempt does not form recidivism",
+    "The prior record had already expired under Art. 78(e) before 2026",
+    "Especially dangerous recidivism is possible only if the new crime is especially grave",
+    "There is no prior 5+ year sentence for an especially grave crime or two for grave crimes"
+   ],
+   "iz": "CC Art. 34(3): point (a) — an especially grave crime by a person previously sentenced for an especially grave crime, or twice for grave crimes, to imprisonment of not less than 5 years each; point (b) — a grave crime by a person previously convicted twice of a grave crime, or sentenced for grave/especially grave crimes to imprisonment of not less than 5 years each. R.X. — once, for a less grave crime, 2 years: no condition is met. The last part of Art. 34 also requires a prior finding of especially dangerous recidivist."
+  },
+  "m10b_6": {
+   "t": "Suppose: P.O. had previously been released from liability for the \"AgroKredit\" episode. He has not been convicted of the \"TezPul\" (09.01.2026) and NurPay (03.02.2026) thefts. How is the question of repetition resolved?",
+   "o": [
+    "All three episodes are repeated — release does not remove the act's criminality",
+    "\"AgroKredit\" is not counted; \"TezPul\" and NurPay are repetition between themselves (Art. 32)",
+    "Repetition is excluded entirely — release for one episode extends to the rest",
+    "\"AgroKredit\" is taken as recidivism, the other two are repetition of crimes"
+   ],
+   "iz": "CC Art. 32(2): if the person was released from liability or punishment for a previously committed act, repetition is not found — only with respect to that episode. The other two thefts were committed within SOYA_Ops, both under Art. 169(4): repetition under Art. 32(1). Recidivism (Art. 34) requires a criminal record."
+  },
+  "m10b_7": {
+   "t": "B.S. (born 20.01.2010) on 12.01.2026 acted as an accessory to theft by providing the \"NurLoader\" program (Art. 169(4)), and on 03.02.2026 deleted server logs (Art. 278⁴(1)). He has not been convicted of either. Which form of plurality is it?",
+   "o": [
+    "Repetition of crimes — both relate to computer information (Art. 32)",
+    "Only Art. 278⁴ — liability under Art. 169 starts at 16, and he was 15",
+    "Aggregate — different articles, and liability under Art. 169 starts at 14 (Art. 33)",
+    "A single continued crime — the program and deleting logs serve one goal"
+   ],
+   "iz": "CC Art. 33(1): two acts under different articles, no conviction — aggregate. CC Art. 17(2): liability under Art. 169 from age 14; under Art. 278⁴ from 16 (Art. 17(1)) — B.S. turned 16 on 20.01.2026. Repetition requires the same article and part."
+  },
+  "m10c_0": {
+   "t": "R.X. (convicted in 2022 under Art. 169(2), served the sentence on 12.05.2024) on 03.02.2026 tried to steal disks from the storeroom and, by switching off the electrical panel, negligently inflicted moderately grave bodily harm on T.R. Which statements are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "Attempt on the disks — especially dangerous recidivism, since it is his second theft",
+    "Attempt on the disks — dangerous recidivism: a similar crime, the record has not expired",
+    "Negligent harm to T.R. (Art. 111(1)) — not recidivism, since there is no intent",
+    "Punishment under Art. 60: the unserved part of the prior sentence is added to the new one",
+    "The attempt and Art. 111(1) — an aggregate of crimes under different articles (Art. 33)"
+   ],
+   "iz": "CC Art. 34(2) — dangerous recidivism (the conditions of Art. 34(3) for especially dangerous are absent); Art. 34(1) covers only a new intentional crime; CC Art. 33(1) — aggregate. Art. 60 applies only where the sentence has not been fully served, whereas R.X. finished serving it in 2024."
+  },
+  "m10c_1": {
+   "t": "Which of the following are NOT deemed repetition of crimes under Art. 32? (select 2 or 3 correct answers)",
+   "o": [
+    "P.O.'s 212 transfers on the night of 03.02.2026, made with a single intent",
+    "P.O.'s thefts from \"TezPul\" on 09.01.2026 and from NurPay on 03.02.2026",
+    "R.X.'s 2022 theft and his 2026 attempt on the disks",
+    "A theft by an unconvicted person and his later attempt at a similar theft",
+    "An episode for which the person was released from liability and a later similar theft"
+   ],
+   "iz": "A continued crime is not repetition (CC Art. 32(3)); a crime after a conviction is recidivism, while repetition requires no conviction (Art. 32(1), Art. 34); an episode from which the person was released is not counted (Art. 32(2)). The \"TezPul\" and NurPay thefts were both committed within SOYA_Ops — Art. 169(4) (the same article and part) — repetition. An attempt also forms repetition (Art. 32(1))."
+  },
+  "m10c_2": {
+   "t": "On 14.03.2018 J.E. was sentenced under Art. 169(2) to 3 years' imprisonment, released on parole on 10.06.2020 and committed no violations during the remaining term. Which statements about his criminal record are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "Under Art. 80(2) the period runs from the part actually served — from 10.06.2020",
+    "For a 3-year sentence the seven-year period under Art. 78(f) applies",
+    "The period runs from the full end date of the imposed sentence — from 14.03.2021",
+    "The record expired on 10.06.2024; in 2026 it has no legal consequences",
+    "The record is annulled only if the court removes it under Art. 79"
+   ],
+   "iz": "CC Art. 80(2) — from the part actually served; 3 years is \"not more than five years\" — Art. 78(e), four years → 10.06.2024. CC Art. 77(4): upon expiry of the period consequences are annulled; removal (Art. 79) is a separate, early route."
+  },
+  "m10c_3": {
+   "t": "On 12.05.2022 R.X. was sentenced under Art. 169(2) to 2 years' imprisonment and served the sentence in full on 12.05.2024. Had he committed no new crime, in which year would his criminal record have expired? (enter only the year as a four-digit number)",
+   "iz": "After serving imprisonment of not more than five years — four years (CC Art. 78(e)): 12.05.2024 + 4 = 12.05.2028. Therefore on 03.02.2026 he has a criminal record and there is dangerous recidivism (Art. 34(2)).",
+   "u": "year"
+  },
+  "m10c_4": {
+   "t": "Acting within the SOYA_Ops group, P.O. stole money from \"AgroKredit\" on 18.12.2025, from \"TezPul\" on 09.01.2026 (separate intent, separate victim), and on the night of 03.02.2026 with a single intent from NurPay via 212 transfers. How many separate theft episodes are counted in determining repetition? (number only)",
+   "iz": "The 212 transfers are a single continued crime (CC Art. 32(3)) — one episode. The two \"tests\" with separate intent are separate crimes. All three were committed within SOYA_Ops — Art. 169(4) (the same article and part): 3 episodes in total, repetition among them (Art. 32(1)).",
+   "u": "episodes"
+  },
+  "m10c_5": {
+   "t": "Which evidence directly shows that R.X.'s prior criminal record, as of 03.02.2026, had neither expired nor been removed?",
+   "iz": "m10e1: judgment of 12.05.2022 (Art. 169(2), 2 years), released 12.05.2024, \"criminal record not removed\" — under Art. 78(e) until 12.05.2028; this is the basis for dangerous recidivism under CC Art. 34(2). m10e2 concerns J.E."
+  },
+  "m10c_6": {
+   "t": "Which evidence directly confirms that P.O.'s 212 transfers on the night of 03.02.2026 are a continued crime with a single intent and a single source?",
+   "iz": "m10e3: \"single intent, single source, 212 transfers in one night\" — the features of a continued crime under CC Art. 32(3). m04e4 concerns the money withdrawn and converted to crypto, m10e1 and m10e4 concern R.X. and F.T."
+  },
+  "m10c_7": {
+   "t": "Suppose: J.E. (sentenced on 14.03.2018 under Art. 169(2) to 3 years, paroled on 10.06.2020) again committed an intentional theft on 01.05.2024. How would this be assessed?",
+   "o": [
+    "Dangerous recidivism — the record was in force until 10.06.2024 (Art. 34(2))",
+    "Not recidivism — a paroled person is deemed to have no criminal record (Art. 77)",
+    "Repetition of crimes — assessed together with the 2018 theft (Art. 32(1))",
+    "Simple recidivism — dangerous recidivism only under the very same part"
+   ],
+   "iz": "Under Art. 80(2) and Art. 78(e) the record expires on 10.06.2024; on 01.05.2024 it is still in force. A similar crime (theft) — dangerous recidivism (CC Art. 34(2)). Repetition requires the absence of a conviction (Art. 32)."
+  },
+  "m10d_0": {
+   "t": "P.O.: thefts within SOYA_Ops from \"AgroKredit\" on 18.12.2025 and \"TezPul\" on 09.01.2026, each with a separate intent, no conviction for either",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "Both were committed within the group — Art. 169(4): the same article and part, different times, no conviction — repetition (CC Art. 32(1)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_1": {
+   "t": "P.O.: transfers to 212 cards from a single source with a single intent on the night of 03.02.2026",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "A continued crime is a single crime, not repetition (CC Art. 32(3)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_2": {
+   "t": "F.T.: laundering 2.1 bn UZS (Art. 243) and covert mining since November 2025 (Art. 278⁹(2)), no prior convictions",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "Different articles, no conviction for either — aggregate of crimes (CC Art. 33(1)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_3": {
+   "t": "R.X.: attempted theft of disks from the storeroom on 03.02.2026 while his record for the 2022 theft had not expired",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "An intentional similar crime after conviction — dangerous recidivism (CC Art. 34(2)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_4": {
+   "t": "J.E.: an act under Art. 107 on 03.02.2026 after his record for the 2018 theft expired on 10.06.2024",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "The record has expired, its consequences are annulled (CC Art. 77(4), Art. 80(2)) — no recidivism.",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_5": {
+   "t": "B.S.: accessory to theft on 12.01.2026 (Art. 169(4)) and deleting logs on 03.02.2026 (Art. 278⁴(1))",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "Different articles, no conviction — aggregate (CC Art. 33(1)); liability under Art. 169 from age 14 (Art. 17(2)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_6": {
+   "t": "R.X.: the relation between two new acts committed on the night of 03.02.2026 — the attempt on the disks and negligent moderately grave bodily harm to T.R. (Art. 111(1))",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "Two new acts under different articles, with no conviction for them — aggregate (CC Art. 33(1)); Art. 111, being negligent, does not form recidivism (Art. 34(1)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10d_7": {
+   "t": "P.O.: the \"TezPul\" theft of 09.01.2026 and the NurPay theft of 03.02.2026, both within SOYA_Ops, no conviction for either",
+   "o": [
+    "Repetition of crimes (Art. 32)",
+    "Aggregate of crimes (Art. 33)",
+    "Recidivism (Art. 34)",
+    "No plurality (a single crime or the criminal record has expired)"
+   ],
+   "iz": "Both were committed within the group — Art. 169(4) (NurPay also item (a)): the same article and part at different times, no conviction — repetition (CC Art. 32(1)).",
+   "ttl": "Sort by forms of plurality of crimes"
+  },
+  "m10z_0": {
+   "t": "R.X. (12.05.2022, Art. 169(2), 2 years; served the sentence on 12.05.2024) on 03.02.2026 entered the storeroom with a duplicate key intending to carry out the disks but was stopped by the guard; before entering he switched off the electrical panel and negligently inflicted moderately grave bodily harm on T.R., who was in the room. Which legal assessment is fully correct?",
+   "o": [
+    "Art. 169(2)(d) (Art. 25(2)) and Art. 111(1) — both acts are recidivism",
+    "Art. 169(4)(b) (Art. 25(2)) as an especially dangerous recidivist, and Art. 111(1)",
+    "Art. 169(3)(a) (Art. 25(2)) as a dangerous recidivist, and Art. 111(1) — aggregate",
+    "Art. 169(3)(a) (Art. 25(2)) and Art. 111(1) — cumulative sentences under Art. 60"
+   ],
+   "iz": "Attempt (CC Art. 25(2)) by a dangerous recidivist — Art. 169(3)(a) (the more severe part under Art. 33(2)); aggregate with Art. 111(1) (Art. 33(1)). A negligent act is not recidivism (Art. 34(1)); Art. 60 applies where the sentence remains unserved."
+  },
+  "m10z_1": {
+   "t": "According to the certificate and the expert examination, F.T. engaged in covert mining from November 2025 (Art. 278⁹(2)) and, at a different time, laundered 2.1 bn UZS (Art. 243); P.O., acting within SOYA_Ops, after the \"test\" thefts of 18.12.2025 and 09.01.2026 made 212 transfers with a single intent on the night of 03.02.2026. Neither has prior convictions. Which conclusions are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "F.T.: laundering and covert mining — an aggregate of crimes (Art. 33(1))",
+    "F.T.: having no prior convictions, he is liable only for his graver crime",
+    "P.O.: the \"tests\" and the NurPay theft — repetition of crimes (Art. 32(1))",
+    "P.O.: the 212 transfers of 03.02.2026 — continued, not deemed repetition",
+    "P.O.: the \"tests\" are not counted at all, since he was not convicted of them"
+   ],
+   "iz": "CC Art. 33(1) — F.T.'s aggregate, punishment is imposed for each crime (Art. 59); CC Art. 32(1) — absence of a conviction is a condition of repetition, not an exception; the \"tests\" and the NurPay theft were committed within the group — Art. 169(4), the same article and part; Art. 32(3) — continued crime."
+  },
+  "m10z_2": {
+   "t": "Suppose: in 2022 R.X. was sentenced not to 2 years but under Art. 169(3) to 6 years' imprisonment and served the sentence in full. In that case, how many years after serving the sentence does the criminal record expire? (number only)",
+   "iz": "After serving imprisonment of more than five but not more than ten years — seven years (CC Art. 78(f)). For the actual 2-year sentence — four years (Art. 78(e)).",
+   "u": "years"
+  },
+  "m10z_3": {
+   "t": "R.X.'s 2022 criminal record was due to expire on 12.05.2028, but on 03.02.2026, i.e. before the period ended, he again committed an intentional crime. How is the expiry period of the prior record now calculated?",
+   "o": [
+    "The count is not interrupted — the prior record still expires on 12.05.2028",
+    "The period is interrupted and runs after the sentence for the last crime is actually served",
+    "The period is recalculated from the day the new judgment enters into legal force",
+    "The period is recalculated from 03.02.2026, the day the new crime was committed"
+   ],
+   "iz": "CC Art. 80(4): if a crime is committed again before the period ends, the running of the period is interrupted; the expiry period of the prior record is calculated from when the principal and additional punishment for the last crime have actually been served."
+  }
+ },
+ "ev": {
+  "m10e1": {
+   "tur": "Criminal record certificate",
+   "sarlavha": "R.X.",
+   "matn": "12.05.2022 — sentenced under Art. 169(2) to 2 years' imprisonment. Released on 12.05.2024 after serving the sentence in full. Criminal record not removed."
+  },
+  "m10e2": {
+   "tur": "Criminal record certificate",
+   "sarlavha": "J.E.",
+   "matn": "14.03.2018 — sentenced under Art. 169(2) to 3 years' imprisonment. Released on parole on 10.06.2020; no violations during the remaining term. Note on expiry of criminal record: 10.06.2024."
+  },
+  "m10e3": {
+   "tur": "Expert examination",
+   "sarlavha": "P.O.'s transactions",
+   "matn": "03.02.2026 01:12–04:55: single intent, single source, 212 transfers in one night.\nEarlier \"tests\": 18.12.2025 — 40 mln UZS from \"AgroKredit\"; 09.01.2026 — 95 mln UZS from \"TezPul\" (each with a separate intent, a separate victim). P.O. has not been convicted of any of them."
+  },
+  "m10e4": {
+   "tur": "Certificate",
+   "sarlavha": "F.T.'s activities",
+   "matn": "F.T. laundered 2.1 bn UZS through \"KriptoMarkaz\" (Art. 243). In addition, since November 2025 he operated a covert mining farm in the storeroom basement (Art. 278⁹(2)). The two acts had different purposes and were at different times. F.T. has no prior convictions."
+  }
+ },
+ "case": {
+  "oldin": [
+   "J.E.'s 1st blow — necessary defence; 2nd blow — exceeding the limits of defence (Art. 107).",
+   "The order was forged; S.B., who executed it, did not know this.",
+   "The threat to Sh.A. — only to reputation."
+  ],
+  "vazifa": "Several acts: repetition, aggregate, recidivism, or a single continued crime (Arts. 32–34)?"
+ }
+}

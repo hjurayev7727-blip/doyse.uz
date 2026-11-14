@@ -1,0 +1,890 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda mulkdor o‘zining qaysi vakolatini amalga oshirmoqda?",
+    "cats": [
+     "Egalik",
+     "Foydalanish",
+     "Tasarruf"
+    ],
+    "cards": [
+     {
+      "t": "A. xorijga ketishdan oldin o‘z kvartirasini singlisiga hadya qilib, notarial shartnoma tuzdi.",
+      "c": 2,
+      "e": "Hadya orqali mulkdor mol-mulkning yuridik taqdirini belgiladi, mulk huquqi boshqa shaxsga o‘tdi. Bu tasarruf vakolatidir.",
+      "s": "FK 164-m."
+     },
+     {
+      "t": "B. o‘z bog‘idan olma hosilini terib oldi va uni oilasi bilan iste’mol qildi.",
+      "c": 1,
+      "e": "Ashyodan foydali xususiyat, ya’ni hosil olinmoqda. Hosil va daromad olish foydalanish vakolatining mazmunidir.",
+      "s": "FK 164-m."
+     },
+     {
+      "t": "V. otasidan qolgan oltin uzukni uyidagi seyfda saqlaydi: uni taqmaydi ham, sotmaydi ham.",
+      "c": 0,
+      "e": "Uzuk jismonan V.ning ixtiyorida. U undan foyda olmayapti va uning taqdirini hal qilmayapti. Ashyoni amalda o‘z ixtiyorida tutish egalikdir.",
+      "s": "FK 164-m."
+     },
+     {
+      "t": "G. o‘z avtomobilini bankdan olgan krediti ta’minoti sifatida garovga qo‘ydi.",
+      "c": 2,
+      "e": "Garov mol-mulkning huquqiy holatini o‘zgartiradi: undiruv qaratilsa, ashyo mulkdordan chiqib ketishi mumkin. Bu tasarruf harakatidir.",
+      "s": "FK 164-m."
+     },
+     {
+      "t": "D. o‘z yuk mashinasida har kuni bozorga mahsulot tashib, daromad topadi.",
+      "c": 1,
+      "e": "Mashina o‘z vazifasiga ko‘ra ishlatilmoqda va undan daromad olinmoqda. Bu foydalanish vakolatini amalga oshirishdir.",
+      "s": "FK 164-m."
+     },
+     {
+      "t": "E. sotib olgan yer uchastkasini devor bilan o‘rab, darvozasini qulfladi; hozircha unda hech narsa qurmaydi.",
+      "c": 0,
+      "e": "E. uchastkani amalda o‘z ixtiyorida ushlab turibdi. U undan hali foydalanmayapti va uni begonalashtirmayapti. Bu egalik vakolatidir.",
+      "s": "FK 164-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Mulk huquqi qaysi asosda vujudga keldi?",
+    "pairs": [
+     [
+      "Do‘kondan haq to‘lab muzlatgich sotib olindi",
+      "Oldi-sotdi shartnomasi"
+     ],
+     [
+      "Vafot etgan otaning uyi o‘g‘liga vasiyatsiz o‘tdi",
+      "Qonun bo‘yicha meros"
+     ],
+     [
+      "Begona uyga 15 yil vijdonan, ochiq va uzluksiz egalik qilindi",
+      "Egalik qilish muddati"
+     ],
+     [
+      "Xabar berilgan topilmaning egasi olti oy ichida topilmadi",
+      "Topilma"
+     ]
+    ],
+    "e": "Mulk huquqi qonunda belgilangan asoslarda vujudga keladi: shartnoma, meros, egalik qilish muddati, topilma. Har bir asosning o‘z shartlari bor.",
+    "s": ""
+   },
+   {
+    "title": "Mulk huquqi qaysi asosda bekor bo‘ldi?",
+    "pairs": [
+     [
+      "Mulkdor uyini qo‘shnisiga sotib, ro‘yxatdan o‘tkazdi",
+      "Begonalashtirish"
+     ],
+     [
+      "Mulkdor eski divanni egalik niyatisiz ko‘chaga tashlab ketdi",
+      "Mulkdan voz kechish"
+     ],
+     [
+      "Ombor yong‘inda yonib, ichidagi tovar butunlay yo‘q bo‘ldi",
+      "Ashyoning nobud bo‘lishi"
+     ],
+     [
+      "Qarzdorning avtomobili sud qarori bilan kreditor uchun sotildi",
+      "Majburiyat bo‘yicha undiruv"
+     ]
+    ],
+    "e": "Mulk huquqi bir necha holatda bekor bo‘ladi: mulkdorning o‘z irodasi bilan (begonalashtirish, voz kechish), ashyo yo‘q bo‘lganda yoki qonunda nazarda tutilgan majburiy tartibda (undiruv qaratish).",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Mol-mulkdan uning foydali xususiyatlarini olish imkoniyati mulkdorning qaysi vakolati hisoblanadi?",
+    "o": [
+     "Foydalanish",
+     "Egalik",
+     "Tasarruf",
+     "Boshqarish"
+    ],
+    "c": 0,
+    "e": "Foydalanish ashyodan foydali xususiyatlar, hosil va daromad olishni anglatadi. Egalik amalda ushlab turish, tasarruf esa yuridik taqdirni belgilashdir.",
+    "s": "FK 164-m."
+   },
+   {
+    "q": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, mol-mulkni saqlash yuki kimning zimmasida bo‘ladi?",
+    "o": [
+     "Mulkdorning",
+     "Davlatning",
+     "Ashyodan foydalanuvchining",
+     "Mahalla fuqarolar yig‘inining"
+    ],
+    "c": 0,
+    "e": "Mulkdor o‘z mol-mulkini saqlash yukini ko‘taradi. Qonun yoki shartnomada bu yuk boshqa shaxsga yuklanishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, mol-mulkning tasodifan nobud bo‘lish xavfini kim ko‘taradi?",
+    "o": [
+     "Mulkdor",
+     "Ashyoni saqlagan shaxs",
+     "Davlat",
+     "Ashyoni yaratgan shaxs"
+    ],
+    "c": 0,
+    "e": "Tasodifiy nobud bo‘lish yoki shikastlanish xavfi, odatda, mulkdor zimmasida bo‘ladi. Bu mulk huquqining tabiiy oqibatidir.",
+    "s": ""
+   },
+   {
+    "q": "Mulkdor o‘z mol-mulkiga egalik va foydalanish huquqini shartnoma bilan boshqa shaxsga berdi. U mulkdorligicha qoladimi?",
+    "o": [
+     "Ha, mulk huquqini yo‘qotmaydi",
+     "Yo‘q, mulk huquqi ham o‘tadi",
+     "Faqat notarial tasdiq bo‘lsa",
+     "Faqat ommaviy mulk bo‘yicha"
+    ],
+    "c": 0,
+    "e": "Mulkdor o‘zi mulkdor bo‘lib qolgan holda vakolatlarini boshqa shaxsga topshirishi mumkin, masalan, ijara orqali.",
+    "s": ""
+   },
+   {
+    "q": "Qanday ashyo egasiz ashyo deb hisoblanadi?",
+    "o": [
+     "Mulkdori yo‘q yoki noma’lum ashyo",
+     "Ro‘yxatdan o‘tmagan ashyo",
+     "Uzoq vaqt ishlatilmagan ashyo",
+     "Mulkdori chet ellik bo‘lgan ashyo"
+    ],
+    "c": 0,
+    "e": "Egasiz ashyoning mulkdori yo‘q, mulkdori noma’lum yoki mulkdor undan voz kechgan bo‘ladi. Ro‘yxatdan o‘tmaganlik yoki ishlatilmaganlik bunga asos emas.",
+    "s": ""
+   },
+   {
+    "q": "Shartnoma bo‘yicha ko‘chmas mol-mulk sotib olinganda xaridorda mulk huquqi qaysi paytdan vujudga keladi?",
+    "o": [
+     "Davlat ro‘yxatidan o‘tkazilgandan",
+     "Shartnoma imzolangandan",
+     "Pul to‘liq to‘langandan",
+     "Kalitlar topshirilgandan"
+    ],
+    "c": 0,
+    "e": "Mol-mulkni begonalashtirish davlat ro‘yxatidan o‘tkazilishi lozim bo‘lsa, oluvchining mulk huquqi ro‘yxatdan o‘tkazilgan paytdan vujudga keladi.",
+    "s": ""
+   },
+   {
+    "q": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, ko‘char ashyoga mulk huquqi oluvchida qachon vujudga keladi?",
+    "o": [
+     "Ashyo topshirilgan paytdan",
+     "Shartnoma tuzilgan paytdan",
+     "To‘lov muddati tugagach",
+     "Sotuvchi kvitansiya bergach"
+    ],
+    "c": 0,
+    "e": "Shartnoma bo‘yicha oluvchida ko‘char ashyoga mulk huquqi, odatda, ashyo topshirilgan paytdan vujudga keladi.",
+    "s": ""
+   },
+   {
+    "q": "Mulkdor bo‘lmagan fuqaro ko‘chmas mol-mulkka necha yil vijdonan, oshkora va uzluksiz egalik qilsa, unga mulk huquqini oladi?",
+    "o": [
+     "15 yil",
+     "10 yil",
+     "5 yil",
+     "3 yil"
+    ],
+    "c": 0,
+    "e": "Egalik qilish muddati bo‘yicha ko‘chmas mol-mulkka mulk huquqi 15 yillik egalikdan keyin vujudga keladi. Ko‘char mol-mulk uchun bu muddat 5 yil.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Er-xotindan biriga nikohgacha tegishli bo‘lgan mol-mulk qanday mulk hisoblanadi?",
+    "o": [
+     "Uning shaxsiy mulki",
+     "Er-xotinning birgalikdagi mulki",
+     "Er-xotinning ulushli mulki",
+     "Oila a’zolarining umumiy mulki"
+    ],
+    "e": "Nikohgacha bo‘lgan mol-mulk, shuningdek nikohda hadya yoki meros tarzida olingan mol-mulk er yoki xotinning o‘z mulki bo‘lib qoladi.",
+    "s": ""
+   },
+   {
+    "q": "Unitar korxonaning mol-mulkini xodimlar o‘rtasida ulushlarga taqsimlash mumkinmi?",
+    "o": [
+     "Mumkin emas, u bo‘linmas",
+     "Mumkin, rahbar qarori bilan",
+     "Mumkin, xodimlar kelishsa",
+     "Faqat foyda qismini"
+    ],
+    "e": "Unitar korxonaning mol-mulki bo‘linmas. U hissa, ulush yoki paylarga, shu jumladan korxona xodimlari o‘rtasida ham taqsimlanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Boshqacha kelishilmagan bo‘lsa, dehqon xo‘jaligi a’zolarining mol-mulki qanday umumiy mulk?",
+    "o": [
+     "Birgalikdagi mulk",
+     "Ulushli mulk",
+     "Munitsipal mulk",
+     "Boshliqning xususiy mulki"
+    ],
+    "e": "Qonun yoki a’zolar kelishuvida boshqacha belgilanmagan bo‘lsa, dehqon xo‘jaligining mol-mulki uning a’zolariga birgalikdagi mulk huquqi asosida tegishli bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Jamoat birlashmasi a’zolik badallari hisobiga sotib olgan bino qaysi mulk shakliga kiradi?",
+    "o": [
+     "Xususiy mulk",
+     "Respublika mulki",
+     "Munitsipal mulk",
+     "Ommaviy mulk"
+    ],
+    "e": "Jamoat birlashmasi nodavlat yuridik shaxs. Uning badallar va xayriyalar hisobiga olgan mol-mulki xususiy mulk hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Er nikohda olingan televizorni sotdi. Bu bitimga xotinning roziligi haqida nima taxmin qilinadi?",
+    "o": [
+     "Roziligi bor deb",
+     "Roziligi yo‘q deb",
+     "Notarial rozilik kerak deb",
+     "Rozilik ahamiyatsiz deb"
+    ],
+    "e": "Er-xotindan biri umumiy mol-mulkni tasarruf etish bo‘yicha bitim tuzganda, u boshqasining roziligi bilan harakat qilmoqda deb taxmin qilinadi.",
+    "s": ""
+   },
+   {
+    "q": "Fermer xo‘jaligiga qishloq xo‘jaligi yerlari qanday huquq asosida beriladi?",
+    "o": [
+     "Uzoq muddatli ijara",
+     "Xususiy mulk",
+     "Umrbod meros egalik",
+     "Ulushli mulk"
+    ],
+    "e": "Qishloq xo‘jaligi yerlari ommaviy mulk bo‘lib qoladi. Fermer xo‘jaligiga ular uzoq muddatli ijara asosida beriladi.",
+    "s": ""
+   },
+   {
+    "q": "Er nikohda olingan uyni sotmoqchi. Buning uchun xotinning qanday roziligi kerak?",
+    "o": [
+     "Notarial tasdiqlangan",
+     "Og‘zaki",
+     "Mahalla tasdiqlagan",
+     "Guvohlar oldida berilgan"
+    ],
+    "e": "Er-xotindan biri ko‘chmas mulkni tasarruf etishi uchun boshqasining notarial tasdiqlangan roziligini olishi zarur.",
+    "s": ""
+   },
+   {
+    "q": "Ulushli mulk ishtirokchisining boshqa mol-mulki yetmasa, kreditori nimani talab qila oladi?",
+    "o": [
+     "Qarzdor ulushini ajratishni",
+     "Butun umumiy mulkni sotishni",
+     "Sheriklardan qarzni undirishni",
+     "Umumiy mulkni hibsga olishni"
+    ],
+    "e": "Qarzdorning boshqa mol-mulki yetarli bo‘lmasa, kreditor undiruv qaratish uchun uning umumiy mulkdagi ulushini ajratib berishni talab qilishga haqli.",
+    "s": ""
+   },
+   {
+    "q": "Davlat uy-joy fondidagi kvartira xususiylashtirilgach, qaysi mulk shakliga o‘tadi?",
+    "o": [
+     "Xususiy mulk",
+     "Munitsipal mulk",
+     "Respublika mulki",
+     "Ijara mulki"
+    ],
+    "e": "Xususiylashtirishda ommaviy mulk obyekti fuqaro mulkiga o‘tadi va uning xususiy mulkiga aylanadi.",
+    "s": ""
+   },
+   {
+    "q": "Xotinning shaxsiy uyi nikohda umumiy pulga kapital ta’mirlanib, qiymati ancha oshdi. Sud uni nima deb topishi mumkin?",
+    "o": [
+     "Birgalikdagi mulk deb",
+     "Xotinning ulushli mulki deb",
+     "Erning shaxsiy mulki deb",
+     "Munitsipal mulk deb"
+    ],
+    "e": "Shaxsiy mol-mulkning qiymati nikohda umumiy mablag‘ hisobiga kapital ta’mir yoki qayta qurish bilan ancha oshgan bo‘lsa, sud uni birgalikdagi mulk deb topishi mumkin.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Mol-mulk er-xotindan kimga tegishli?",
+    "pairs": [
+     [
+      "Erning nikohgacha sotib olgan avtomobili",
+      "Erning shaxsiy mulki"
+     ],
+     [
+      "Nikohda umumiy pulga olingan xotin kiyimlari",
+      "Xotinning shaxsiy mulki"
+     ],
+     [
+      "Nikohda er-xotin maoshiga olingan kvartira",
+      "Birgalikdagi mulk"
+     ]
+    ]
+   },
+   {
+    "title": "Mulkdor bo‘lmagan shaxsning qaysi ashyoviy huquqi?",
+    "pairs": [
+     [
+      "Qo‘shni yeri orqali o‘z uyiga o‘tib-qaytish huquqi",
+      "Servitut"
+     ],
+     [
+      "Fuqaroga merosga o‘tadigan qilib berilgan yer",
+      "Meros qilinadigan umrbod egalik"
+     ],
+     [
+      "Yuridik shaxsga muddatsiz egalikka berilgan yer",
+      "Doimiy egalik huquqi"
+     ]
+    ]
+   },
+   {
+    "title": "Ulushli mulk ishtirokchisi ulushini qanday tasarruf etdi?",
+    "pairs": [
+     [
+      "Ulushini o‘g‘liga tekinga o‘tkazdi",
+      "Hadya"
+     ],
+     [
+      "Ulushini o‘limidan so‘ng jiyaniga qoldirdi",
+      "Vasiyat"
+     ],
+     [
+      "Ulushini bank krediti ta’minotiga qo‘ydi",
+      "Garov"
+     ]
+    ]
+   },
+   {
+    "title": "Mulk huquqining qaysi elementi?",
+    "pairs": [
+     [
+      "Ashyoga ega bo‘lgan fuqaro yoki tashkilot",
+      "Mulk huquqi subyekti"
+     ],
+     [
+      "Mulkdorga qarashli ashyo yoki mulkiy huquq",
+      "Mulk huquqi obyekti"
+     ],
+     [
+      "Egalik, foydalanish va tasarruf vakolatlari",
+      "Mulk huquqi mazmuni"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Munitsipal mulk",
+    "b": "Ma’muriy-hududiy tuzilmaga qarashli ommaviy boylik",
+    "s": ""
+   },
+   {
+    "a": "Xususiy mulk",
+    "b": "Fuqaro yoki nodavlat tashkilotga qarashli ashyolar",
+    "s": ""
+   },
+   {
+    "a": "Ulush",
+    "b": "Ishtirokchining umumiy mulkdagi hissa miqdori",
+    "s": "FK 216-m."
+   },
+   {
+    "a": "Tasarruf etish",
+    "b": "Ashyoning yuridik taqdirini belgilash vakolati",
+    "s": "FK 164-m."
+   },
+   {
+    "a": "Egalik qilish",
+    "b": "Ashyoni amalda o‘z qo‘lida saqlab turish vakolati",
+    "s": "FK 164-m."
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Ulushli mulk ishtirokchisining harakati uchun qanday tartib talab etiladi?",
+    "cats": [
+     "Barcha ishtirokchilar kelishuvi",
+     "Imtiyozli sotib olish tartibi",
+     "Boshqalar roziligisiz"
+    ],
+    "cards": [
+     {
+      "t": "A. va B. teng ulushli uyni butunligicha bitta xaridorga sotishga qaror qilishdi.",
+      "c": 0,
+      "e": "Umumiy mol-mulkning o‘zini sotish butun mulkni tasarruf etishdir. Buning uchun barcha ulushli mulkdorlarning kelishuvi kerak.",
+      "s": ""
+     },
+     {
+      "t": "S. sherigi bilan umumiy omborni bir yilga ijaraga bermoqchi; sherigi hali javob bermagan.",
+      "c": 0,
+      "e": "Umumiy mulkka egalik qilish, undan foydalanish va uni ijaraga berish ishtirokchilar kelishuvi bilan hal qilinadi. Bir tomon yolg‘iz qaror qila olmaydi.",
+      "s": ""
+     },
+     {
+      "t": "D. aka-ukasi bilan egalik qiladigan dala hovlini butunligicha bankka garovga qo‘ymoqchi.",
+      "c": 0,
+      "e": "Butun umumiy mulkni garovga qo‘yish uni tasarruf etishdir. Shu sababli barcha ishtirokchilarning kelishuvi talab qilinadi.",
+      "s": ""
+     },
+     {
+      "t": "E. sheriklari bilan teng egalik qilgan eski do‘konni buzib, o‘rniga yangi bino qurmoqchi.",
+      "c": 0,
+      "e": "Umumiy ashyoni yo‘q qilish yoki qayta qurish uning taqdirini hal qiladi. Bunday harakatlar barcha mulkdorlarning kelishuvini talab etadi.",
+      "s": ""
+     },
+     {
+      "t": "F. akasi bilan teng ulushli kvartiradagi o‘z hissasini hamkasbiga pulga sotmoqchi.",
+      "c": 1,
+      "e": "Ulush begona shaxsga sotilganda qolgan ishtirokchi uni shu narx va shartlarda imtiyozli sotib olish huquqiga ega. Unga sotish niyati yozma ma’lum qilinadi.",
+      "s": ""
+     },
+     {
+      "t": "G. umumiy garajdagi yarim hissasini qo‘shnisiga 20 mln so‘mga sotishga og‘zaki kelishdi.",
+      "c": 1,
+      "e": "Qo‘shni ulushli mulk ishtirokchisi emas. Shuning uchun sherik bu ulushni o‘sha narxda birinchi bo‘lib sotib olish huquqiga ega.",
+      "s": ""
+     },
+     {
+      "t": "H. ulushli ustaxonadagi o‘z hissasini notanish tadbirkorga sotish shartnomasini tayyorlatdi.",
+      "c": 1,
+      "e": "Haq evaziga begona shaxsga sotishda sheriklar ogohlantiriladi. Ular rad etsa yoki belgilangan muddatda javob bermasa, ulush begonaga sotiladi.",
+      "s": ""
+     },
+     {
+      "t": "I. umumiy uydagi o‘z hissasini o‘g‘liga tekinga berib yubordi.",
+      "c": 2,
+      "e": "Ishtirokchi o‘z ulushini hadya qilishga haqli. Imtiyozli sotib olish faqat sotishda qo‘llaniladi, sheriklarning roziligi talab etilmaydi.",
+      "s": ""
+     },
+     {
+      "t": "J. ulushli kvartiradagi hissasini vasiyatnomada nevarasiga qoldirdi.",
+      "c": 2,
+      "e": "Ulushni vasiyat qilish ishtirokchining o‘z hissasini mustaqil tasarruf etishidir. Qolgan mulkdorlarning roziligi kerak bo‘lmaydi.",
+      "s": ""
+     },
+     {
+      "t": "K. umumiy bog‘dan o‘z hissasiga tushgan olmalarni bozorda sotdi.",
+      "c": 2,
+      "e": "Ulushli mulkdan olingan hosil ishtirokchilarga ulushlariga mutanosib tegishli bo‘ladi. O‘ziga tushgan qismni ishtirokchi erkin tasarruf etadi.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Mol-mulkdan foydalanish natijasida olingan hosil, mahsulot va daromadlar, qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, kimga tegishli bo‘ladi?",
+   "o": [
+    "Mol-mulkdan foydalanayotgan shaxsga",
+    "Mol-mulkning mulkdoriga",
+    "Hosil yetishtirilgan hudud hokimligiga",
+    "Mulkdor va foydalanuvchiga teng ulushda"
+   ],
+   "c": 1,
+   "e": "Hosil, mahsulot va daromadlar mol-mulkdan kim foydalanayotganidan qat’i nazar mulkdorga tegishli. Qonun yoki foydalanish shartnomasi boshqacha tartib belgilashi mumkin.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Respublika mulkidagi mol-mulk davlat korxonalari va muassasalariga xo‘jalik yuritish yoki operativ boshqarish huquqi asosida biriktirilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Respublika mulki davlat korxonalariga xo‘jalik yuritish, muassasalarga esa operativ boshqarish huquqi bilan biriktiriladi. Bunda mulkdor davlat bo‘lib qoladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulk ishtirokchisi ulushini begona shaxsga sotmoqchi. Qolgan ishtirokchilar ulushni qanday shartlarda imtiyozli sotib olishga haqli?",
+   "o": [
+    "Qonunda belgilangan imtiyozli narxda",
+    "Mustaqil baholovchi aniqlagan narxda",
+    "Ulush dastlab sotib olingan narxda",
+    "Begonaga taklif etilgan narx va shartlarda"
+   ],
+   "c": 3,
+   "e": "Qolgan ishtirokchilar ulushni begona shaxsga sotilayotgan narxda va boshqa teng shartlarda sotib olishda ustunlik huquqiga ega.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqaro jamoat birlashmasiga a’zolik badali sifatida pul topshirdi. U bu pulga nisbatan qanday holatda bo‘ladi?",
+   "o": [
+    "Birlashma bilan birga ulushli mulkdor bo‘ladi",
+    "A’zolikdan chiqqanda pulni qaytarib olishga haqli",
+    "Pulga nisbatan mulk huquqini yo‘qotadi",
+    "Pulning birgalikdagi mulkdoriga aylanadi"
+   ],
+   "c": 2,
+   "e": "Jamoat birlashmasi a’zolar mulk qilib bergan mol-mulkning, jumladan a’zolik badallarining mulkdori hisoblanadi; a’zolar bu mol-mulkka huquqlarini yo‘qotadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Ulushli mulk ishtirokchisi o‘z ulushini hadya qilganda ham qolgan ishtirokchilarning imtiyozli sotib olish huquqi qo‘llaniladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Imtiyozli sotib olish huquqi ulush haq evaziga begona shaxsga sotilganda qo‘llanadi. Hadya tekin bitim bo‘lgani uchun bu huquq amal qilmaydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Birgalikdagi mulk ishtirokchilaridan biri umumiy mol-mulkni tasarruf etish yuzasidan bitim tuzdi. Kelishuvda boshqacha belgilanmagan bo‘lsa, u qanday harakat qilgan deb hisoblanadi?",
+   "o": [
+    "Boshqa ishtirokchilarning roziligi bilan",
+    "Faqat o‘z ulushi doirasida",
+    "Vakolatsiz shaxs sifatida",
+    "Sudning oldindan ruxsati bilan"
+   ],
+   "c": 0,
+   "e": "Ishtirokchi barcha ishtirokchilarning roziligi bilan harakat qilmoqda deb faraz qilinadi. Rozilik yo‘qligi bitimni nizolashga, odatda, kontragent buni bilgan bo‘lsa asos bo‘ladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Davlat unitar korxonasi o‘ziga xo‘jalik yuritish huquqi bilan biriktirilgan ombor binosini sotmoqchi. Qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Bino korxona balansida, uni erkin sotadi",
+    "Korxona binoni faqat auksionda sota oladi",
+    "Sotish uchun mulkdorning roziligi kerak",
+    "Bino sotilishi umuman taqiqlangan"
+   ],
+   "c": 2,
+   "e": "Xo‘jalik yuritish huquqiga ega korxona ko‘chmas mol-mulkni mulkdor roziligisiz sotishi, ijaraga berishi yoki garovga qo‘yishi mumkin emas.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Mulk huquqi qonunda belgilangan muddat o‘tishi bilan o‘z-o‘zidan bekor bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Mulk huquqi muddatsiz. U faqat qonunda nazarda tutilgan asoslar bilan, masalan begonalashtirish, voz kechish yoki mol-mulk nobud bo‘lishi natijasida bekor bo‘ladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolar yoki yuridik shaxslar mulkida bo‘lishi mumkin bo‘lmagan mol-mulk turlari qanday hujjat bilan belgilanadi?",
+   "o": [
+    "Qonun bilan",
+    "Hokim qarori bilan",
+    "Mahalla yig‘ini qarori bilan",
+    "Tomonlar shartnomasi bilan"
+   ],
+   "c": 0,
+   "e": "Muomaladan chiqarilgan yoki muomalasi cheklangan obyektlar qonunda ko‘rsatiladi; qolgan mol-mulkka egalik qilish erkin.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Birgalikdagi mulkni ishtirokchilar o‘rtasida bo‘lish yoki undan bir ishtirokchining ulushini ajratish uchun avval nima qilinishi lozim?",
+   "o": [
+    "Mol-mulk davlat ro‘yxatidan chiqariladi",
+    "Mol-mulk auksionda sotiladi",
+    "Ishtirokchilar ulushli mulk shartnomasini notarial tasdiqlaydi",
+    "Har bir ishtirokchining ulushi aniqlanadi"
+   ],
+   "c": 3,
+   "e": "Birgalikdagi mulk bo‘linishi yoki ulush ajratilishi uchun dastlab ishtirokchilarning ulushlari aniqlanadi; boshqacha belgilanmagan bo‘lsa, ular teng deb olinadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Er-xotinning nikoh davomida umumiy mablag‘ga olingan shaxsiy foydalanish buyumlari, qimmatbaho buyumlar va zeb-ziynatlardan tashqari, ulardan qaysi biri foydalangan bo‘lsa, o‘shaning mulki hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kiyim-kechak kabi shaxsiy foydalanish buyumlari undan foydalangan er yoki xotinning shaxsiy mulki bo‘ladi. Qimmatbaho buyumlar va zeb-ziynatlar bundan mustasno.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Ulushli mulk ishtirokchisi ko‘char mol-mulkdagi ulushini sotish niyatini qolganlarga yozma ma’lum qildi. Ular qancha muddatda sotib olmasa, u ulushni begonaga sota oladi?",
+   "o": [
+    "Bir oy",
+    "O‘n kun",
+    "Uch oy",
+    "Bir yil"
+   ],
+   "c": 1,
+   "e": "Ko‘char mol-mulkdagi ulush bo‘yicha qolgan ishtirokchilar o‘n kun, ko‘chmas mol-mulkdagi ulush bo‘yicha bir oy ichida sotib olmasa, ulush istalgan shaxsga sotiladi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Davlat mulk huquqini bekor qiladigan qonun qabul qildi va bu fuqaroga zarar yetkazdi. Zarar qanday qoplanadi?",
+   "o": [
+    "Davlat tomonidan to‘liq qoplanadi",
+    "Qonun asosida bo‘lgani uchun qoplanmaydi",
+    "Mol-mulk qiymatining yarmi qoplanadi",
+    "Faqat sud xarajatlari qoplanadi"
+   ],
+   "c": 0,
+   "e": "Mulk huquqini bekor qiladigan qonun qabul qilinganda mulkdorga yetkazilgan zarar, jumladan mol-mulk qiymati, davlat tomonidan to‘liq qoplanadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "R. va Z. nikohda bo‘lib, nikoh davomida kvartira sotib olgan; kvartira R. nomiga ro‘yxatdan o‘tkazilgan. Nikoh shartnomasi tuzilmagan. R. Z.ning notarial tasdiqlangan roziligini olmasdan kvartirani T.ga sotdi. Z. bundan xabar topib, huquqshunosga murojaat qildi. Vaziyatni to‘g‘ri baholang.",
+   "o": [
+    "Kvartira R. nomida, shuning uchun bitim nizolanmaydi",
+    "Z. bitimni sudda haqiqiy emas deb topishni talab qila oladi",
+    "Z. faqat sotuv narxining choragini talab qila oladi",
+    "T. vijdonli xaridor, shuning uchun Z.da talab huquqi yo‘q"
+   ],
+   "c": 1,
+   "e": "Nikohda orttirilgan kvartira kimning nomida bo‘lishidan qat’i nazar umumiy birgalikdagi mulk. Uni tasarruf etishga ikkinchi er yoki xotinning notarial roziligi kerak; rozilik bo‘lmasa bitim sudda nizolanadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "F. va G. uyga teng ulushlarda egalik qiladi. F. bankdan olgan qarzini qaytarmadi, uning boshqa mol-mulki qarzni qoplashga yetmaydi. Bank F.ning uydagi ulushi hisobidan qarzni undirmoqchi. Bank birinchi navbatda nimani talab qilishga haqli?",
+   "o": [
+    "Butun uyni sotib, qarzni undirishni",
+    "G.dan F.ning qarzini to‘lashni",
+    "Uyni to‘liq bank mulkiga o‘tkazishni",
+    "F.ning ulushini ajratib berishni"
+   ],
+   "c": 3,
+   "e": "Qarzdorning boshqa mol-mulki yetarli bo‘lmasa, kreditor uning ulushini ajratishni talab qiladi; ajratish imkonsiz bo‘lsa, ulushni qolgan ishtirokchilarga bozor narxida sotishni talab qila oladi.",
+   "s": "",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "9-bob. Deklaratsiyadagi «xususiy mulk» (davomi)",
+  "intro": "Kechqurun S.O. arxivdan yana bir qog‘oz topdi: ombor binosi uch yil oldin hokimlikning hech qanday qarorisiz «Bozorchi»ga sotilgan, xarid shartnomasida esa uning o‘z imzosi turardi. Ertalab u qog‘ozni titroq qo‘llari bilan M.R.ning stoliga qo‘ydi: «O‘shanda menga buni oddiy rasmiyatchilik deyishgan edi». B.T. shartnomani uzoq o‘qidi va faqat bitta savol berdi: «Bu bino kimniki edi va uni sotishga kim haqli edi?» Shu payt telefonda J.K.ning yangi efiri haqida xabar chaqnadi, D.A. esa advokatlari bilan hokimlikka yo‘l olgan edi.",
+  "outro": "Kechasi N.Q.ga noma’lum raqamdan xabar keldi: «Ustaxonangizdagi eski pech tagini bir ko‘zdan kechiring — muzey inventar raqamlari faqat ko‘zalarda emas».",
+  "qs": [
+   {
+    "q": "S.O. topgan shartnomaga ko‘ra, tumanning munitsipal binosi hokimlik qarorisiz, faqat uning imzosi bilan «Bozorchi»ga sotilgan. Bino «Bozorchi» mulkiga o‘tganmi?",
+    "o": [
+     "Yo‘q, mulkdor nomidan tasarruf vakolati yo‘q edi",
+     "Ha, shartnoma imzolangani kifoya",
+     "Ha, xarid narxi to‘liq to‘langan",
+     "Ha, xodim hokimlik nomidan ishlagan"
+    ],
+    "e": "Munitsipal mulkni mulkdor — ma’muriy-hududiy tuzilma nomidan vakolatli organ tasarruf etadi. Vakolatsiz xodim imzosi binoga mulk huquqini o‘tkazmaydi.",
+    "s": ""
+   },
+   {
+    "q": "B.T.: «Munitsipal binoni xususiy shaxsga qonuniy sotishning to‘g‘ri yo‘li boshqa edi», dedi. U qaysi yo‘lni nazarda tutgan?",
+    "o": [
+     "Vakolatli organ qarori bilan xususiylashtirish",
+     "Xodim bilan oddiy oldi-sotdi shartnomasi",
+     "Natsionalizatsiya tartibida o‘tkazish",
+     "Rekvizitsiya tartibida o‘tkazish"
+    ],
+    "e": "Ommaviy mulkni xususiy mulkka o‘tkazish davlat tasarrufidan chiqarish va xususiylashtirish tartibida, vakolatli organ qarori asosida amalga oshiriladi.",
+    "s": ""
+   },
+   {
+    "q": "M.R. sotish bitimini haqiqiy emas deb topish to‘g‘risida da’vo tayyorladi. Bitim haqiqiy emas deb topilsa, qoida tariqasida, qanday oqibat yuzaga keladi?",
+    "o": [
+     "Tomonlar olganlarini bir-biriga qaytaradi",
+     "Bino ham, pul ham «Bozorchi»da qoladi",
+     "Bino va pul tekin davlatga o‘tadi",
+     "Faqat S.O. ma’muriy jarima to‘laydi"
+    ],
+    "e": "Haqiqiy bo‘lmagan bitim bo‘yicha har bir tomon olgan narsasini qaytaradi: «Bozorchi» binoni, tuman esa olingan pulni (ikki tomonlama restitutsiya).",
+    "s": ""
+   },
+   {
+    "q": "Tuman binoni «Bozorchi»dan qaytarib olishni talab qilmoqchi. Mulkdorning bu talabi mulk huquqi mazmunining qaysi jihatiga tayanadi?",
+    "o": [
+     "Huquqni har qanday buzishni bartaraf etish talabi",
+     "Mol-mulkdan hosil va daromad olish vakolati",
+     "Mol-mulkni ijaraga berish vakolati",
+     "Faqat mol-mulkni saqlash majburiyati"
+    ],
+    "e": "Mulk huquqi egalik, foydalanish va tasarruf qilish bilan birga mulkdorga o‘z huquqini kim buzmasin, uni bartaraf etishni talab qilish imkonini beradi.",
+    "s": "FK 164-m."
+   },
+   {
+    "q": "Arxivdan yana bir hujjat chiqdi: hokimlik «Bozorchi»ga tuman hududidagi qum karyerini «tuman mulki» sifatida bergan. Tuman bunday obyektni tasarruf eta oladimi?",
+    "o": [
+     "Yo‘q, yer osti boyliklari respublika mulki",
+     "Ha, karyer tuman hududida joylashgan",
+     "Ha, hokim qarori bo‘lsa yetarli",
+     "Ha, ijara haqi mahalliy byudjetga tushsa"
+    ],
+    "e": "Yer osti boyliklari qonunga ko‘ra respublika mulki hisoblanadi. Tuman ularni o‘z mulki sifatida tasarruf eta olmaydi.",
+    "s": ""
+   },
+   {
+    "q": "S.O. eslab qoldi: bino o‘shanda tumanning kommunal korxonasiga xo‘jalik yuritish huquqi bilan biriktirilgan edi. Korxona uni mulkdor roziligisiz sota olarmidi?",
+    "o": [
+     "Yo‘q, ko‘chmas mulkni roziliksiz sota olmaydi",
+     "Ha, xo‘jalik yuritish sotishni ham qamraydi",
+     "Ha, agar sotuv korxonaga foyda keltirsa",
+     "Ha, faqat narxi bozor qiymatida bo‘lsa"
+    ],
+    "e": "Xo‘jalik yuritish huquqi egasi o‘ziga biriktirilgan ko‘chmas mol-mulkni mulkdor roziligisiz sotish, ijaraga berish yoki garovga qo‘yishga haqli emas.",
+    "s": ""
+   },
+   {
+    "q": "J.K. efirda: «Hokim bitta qaror bilan «Bozorchi»ning o‘z mablag‘iga qurilgan barcha omborlarini ham tekin musodara qilsin», deb chaqirdi. Bu taklif qonunga mosmi?",
+    "o": [
+     "Yo‘q, mulkdan faqat qonuniy asos va tartibda mahrum etiladi",
+     "Ha, ommaviy manfaat bo‘lsa hokim bunga haqli",
+     "Ha, chunki asosiy bino noqonuniy olingan",
+     "Ha, agar jamoatchilik talab qilsa"
+    ],
+    "e": "Hech kim mulkidan qonunda nazarda tutilgan asos va tartibdan tashqari mahrum etilmaydi; musodara huquqbuzarlik uchun sanksiya sifatida qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "J.K. so‘radi: «Agar bino qonuniy xususiylashtirilganda, davlat uni keyinchalik qaytarib ololarmidi?» B.T. qaysi shartni ko‘rsatdi?",
+    "o": [
+     "Qonun asosida, qiymati va zararlar to‘langan holda",
+     "Hokim qarori bilan, kompensatsiyasiz",
+     "Har qanday vaqtda, mulkdor roziligisiz va tekin",
+     "Faqat xaridor o‘zi xohlab qaytarsa"
+    ],
+    "e": "Xususiy mulkni davlat mulkiga aylantirish (natsionalizatsiya) qonun asosida va mulkdorga mol-mulk qiymati hamda boshqa zararlar to‘langan holda amalga oshiriladi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. o‘z mablag‘iga qurgan yangi omborini to‘qima Alvoriya davlatining kompaniyasiga sotmoqchi. J.K.: «Chet elliklar bu yerda mulkdor bo‘lolmaydi», dedi. Bu fikr to‘g‘rimi?",
+    "o": [
+     "Yo‘q, xorijiy yuridik shaxs ham mulkdor bo‘la oladi",
+     "Ha, faqat O‘zbekiston fuqarolari mulkdor bo‘ladi",
+     "Ha, xorijiylar faqat ijarachi bo‘la oladi",
+     "Ha, faqat qo‘shma korxona orqali mumkin"
+    ],
+    "e": "Xususiy mulk subyekti fuqarolar va nodavlat yuridik shaxslar, jumladan xorijiy fuqarolar va xorijiy yuridik shaxslar ham bo‘lishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Ekspertiza «Bozorchi» omboridagi ayrim ashyolar muomaladan chiqarilgan obyektlar ekanini aniqladi. D.A. ularni platformada sota oladimi?",
+    "o": [
+     "Yo‘q, ular erkin muomalada bo‘la olmaydi",
+     "Ha, ular uning omborida saqlangan",
+     "Ha, agar deklaratsiyada ko‘rsatilgan bo‘lsa",
+     "Ha, faqat kim oshdi savdosi orqali"
+    ],
+    "e": "Muomaladan chiqarilgan obyektlarni begonalashtirishga yo‘l qo‘yilmaydi; ular fuqarolar va nodavlat yuridik shaxslarning xususiy mulki obyekti bo‘la olmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Ajrim arafasida D.A.ning xotini u nikohdan oldin o‘z nomiga sotib olgan kvartiraning yarmini talab qildi. Nikoh shartnomasi tuzilmagan. Kvartira kimning mulki?",
+    "o": [
+     "D.A.ning alohida mulki",
+     "Er-xotinning birgalikdagi mulki",
+     "Er-xotinning teng ulushli mulki",
+     "«Bozorchi» MChJning mulki"
+    ],
+    "e": "Nikohdan oldin er-xotindan har biriga tegishli bo‘lgan mol-mulk uning alohida mulki bo‘lib qoladi; nikoh shartnomasi yo‘qligi buni o‘zgartirmaydi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. nikoh davomida orttirilgan uy-joyini sud xarajatlari uchun xotinidan bexabar sotmoqchi. Bunday bitim uchun nima talab qilinadi?",
+    "o": [
+     "Xotinining notarial tasdiqlangan roziligi",
+     "Hokimlikning yozma ruxsatnomasi",
+     "Faqat D.A.ning o‘z xohishi kifoya",
+     "Sudning oldindan chiqargan qarori"
+    ],
+    "e": "Er-xotindan biri umumiy ko‘chmas mol-mulkni tasarruf etish bitimini tuzishi uchun ikkinchisining notarial tasdiqlangan roziligi talab qilinadi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q.ning ukasi ustaxonadagi ulushini xotiniga hadya qildi. N.Q. imtiyozli sotib olish huquqiga tayanib, ulushni o‘ziga o‘tkazishni talab qila oladimi?",
+    "o": [
+     "Yo‘q, bu huquq ulush sotilganda qo‘llanadi",
+     "Ha, u har qanday begonalashtirishga tatbiq etiladi",
+     "Ha, agar hadya notarial tasdiqlangan bo‘lsa",
+     "Ha, agar bir oy ichida talab qilsa"
+    ],
+    "e": "Imtiyozli sotib olish huquqi ulush begona shaxsga sotilganda qo‘llanadi; tekin begonalashtirish (hadya) bunga kirmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Ukasi «Bozorchi» oldida qarzdor bo‘lib qoldi, boshqa mol-mulki qarzni qoplashga yetmaydi. D.A. kreditor sifatida nimani talab qilishga haqli?",
+    "o": [
+     "Qarzdor ulushini ajratib, undiruvni unga qaratishni",
+     "Butun ustaxonani o‘z mulkiga o‘tkazishni",
+     "Qarzni N.Q.ning shaxsiy mablag‘idan undirishni",
+     "Ustaxonani tekin foydalanishga berishni"
+    ],
+    "e": "Ulushli mulk ishtirokchisining boshqa mol-mulki yetarli bo‘lmasa, kreditor qarzdorning ulushini ajratib, undiruvni shu ulushga qaratishni talab qila oladi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. vodiy kulollari uyushmasidan (notijorat tashkilot) chiqib, yillar davomida to‘lagan a’zolik badallarini qaytarishni talab qildi. Badallarga mulk huquqi kimga tegishli?",
+    "o": [
+     "Uyushmaning o‘ziga",
+     "N.Q.ga, chunki badalni u to‘lagan",
+     "Barcha a’zolarga ulushli tarzda",
+     "Tuman hokimligiga"
+    ],
+    "e": "Notijorat tashkilot a’zolari bergan badallar tashkilot mulkiga aylanadi; a’zo ularga mulk huquqini yo‘qotadi va chiqqanda, qoida tariqasida, qaytarishni talab qila olmaydi.",
+    "s": ""
+   }
+  ]
+ }
+}

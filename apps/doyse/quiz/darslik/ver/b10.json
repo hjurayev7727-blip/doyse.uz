@@ -1,0 +1,471 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Kalit to‘g‘ri, iqtibos so‘zma-so‘z, qolgan uch variant subyektiv belgilar.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Darslik 1-§ ga mos: har bir ishtirokchi jinoyat subyekti bo‘lishi shart; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "drop",
+   "why": "0-savol bilan bir xil fakt: obyektiv/subyektiv belgilar ro‘yxati teskari tomondan so‘ralgan. 0-savol variantlari bu javobni ochib qo‘yadi.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "O‘zaro xabardorlik yo‘qligi to‘g‘ri qo‘llangan, iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Darslik jumlasiga aniq tayanadi, kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "Amaldagi JK 127-moddasi (2026-yil tahriri) qismlarga bo‘linmagan. «3-qism» eskirgan, variantlar modda raqamiga keltirildi. | 3-tekshiruv: Izohda darslikka zid, asossiz da’vo bor: 127-modda 2026-yil tahririda qismlarsiz ekani aytilgan. Darslikda aniq JK 127-m. 3-q. ko‘rsatilgan.",
+   "fix": {
+    "q": "A. javobgarlik yoshiga yetmagan B.ni jinoyat sodir etishga og‘dirdi, B. uni sodir etdi. A.ning voyaga yetmaganga nisbatan harakatlari qo‘shimcha ravishda qaysi modda bo‘yicha kvalifikatsiya qilinadi?",
+    "o": [
+     "127-modda",
+     "126-modda",
+     "128-modda",
+     "129-modda"
+    ],
+    "e": "Darslikka ko‘ra, og‘dirgan A. jinoyat bajaruvchisi hisoblanadi. Voyaga yetmaganga nisbatan harakatlari qo‘shimcha JK 127-m. 3-q. bo‘yicha jinoyatga jalb qilish deb kvalifikatsiya qilinadi.",
+    "a": "127",
+    "jk": "",
+    "par": "2",
+    "iq": "uni jinoyat sodir etishga ogʻdirgan shaxs mazkur jinoyat bajaruvchisi hisoblanadi, uning voyaga yetmaganga nisbatan harakatlari esa qoʻshimcha tarzda JK 127-moddasi 3-qismi boʻyicha",
+    "l": 2,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 6,
+   "v": "fix",
+   "why": "To‘g‘ri variantning grammatikasi g‘ayritabiiy edi, variantlar uzunligi tenglashtirildi.",
+   "fix": {
+    "q": "Jinoyatni sodir etishda bajaruvchi foydalanadigan «o‘zga vositalar» deganda nima nazarda tutiladi?",
+    "o": [
+     "Jinoyat quroli sifatida ishlatiladigan yuqori xavflilik manbai",
+     "Bajaruvchining shaxsiy mol-mulki va transport vositasi",
+     "Jinoyat izlarini yashirish uchun ishlatiladigan narsalar",
+     "Jabrlanuvchini aldash uchun tayyorlangan soxta hujjatlar"
+    ],
+    "e": "JK 28-m. 2-q.dagi «o‘zga vositalar» — jinoyat quroli yoki vositasi sifatida foydalanish mumkin bo‘lgan yuqori xavflilik manbai.",
+    "a": "28",
+    "jk": "28-m. 2-q.",
+    "par": "2",
+    "iq": "Mazkur holatda gap, jinoyat quroli yoki vositasi sifatida foydalanish mumkin boʻlgan, yuqori xavflilik manbai haqida boradi",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Darslik misoliga aniq mos, kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "fix",
+   "why": "Darslikda aniq: tashkilotchilikning ikki turi. | 3-tekshiruv: Savol noaniq: darslik JK 28-m. 3-q. bo‘yicha 2 turni ajratadi, lekin uyushgan guruh yoki jinoiy uyushmani tashkil etishni ham tashkilotchilikning turi deydi. Shu sababli «3 ta» varianti ham asosli bo‘lib qoladi.",
+   "fix": {
+    "q": "Tashkilotchilik faoliyatining nechta turi ajratiladi?",
+    "o": [
+     "2 ta",
+     "4 ta",
+     "5 ta",
+     "6 ta"
+    ],
+    "e": "JK 28-m. 3-q. bo‘yicha ikki tur ajratiladi: jinoyatga tayyorgarlik ko‘rishga rahbarlik va jinoyatni sodir etishga rahbarlik.",
+    "a": "28",
+    "jk": "28-m. 3-q.",
+    "par": "2",
+    "iq": "JK 28-moddasi 3-qismidagi qoidalardan kelib chiqqan holda tashkilotchilik faoliyatining ikki turini ajratish mumkin",
+    "l": 1,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Buyruq faqat xizmat bo‘yicha bo‘ysunuvchiga nisbatan qo‘llanadi; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "Yordamchilik ikki turga bo‘linadi; iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Mavjud istakni mustahkamlash yordamchilik hisoblanadi; darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "Signalizatsiyani uzish — to‘siqni bartaraf etish, ya’ni jismoniy yordamchilik.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "fix",
+   "why": "Shakllar ro‘yxati 29-moddaning 1-qismida, jk aniqlashtirildi.",
+   "fix": {
+    "q": "Jinoyatdagi ishtirokchilik JK bo‘yicha nechta shaklda namoyon bo‘ladi?",
+    "o": [
+     "4 ta",
+     "3 ta",
+     "5 ta",
+     "6 ta"
+    ],
+    "e": "JK 29-m. 1-q.: oddiy ishtirokchilik, murakkab ishtirokchilik, uyushgan guruh va jinoiy uyushma — jami to‘rtta shakl.",
+    "a": "29",
+    "jk": "29-m. 1-q.",
+    "par": "3",
+    "iq": "Oʻzbekiston Respublikasi JK 29-moddasiga koʻra jinoyatdagi ishtirokchilik quyidagi shakllarda namoyon boʻladi",
+    "l": 1,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 14,
+   "v": "fix",
+   "why": "JK 29-m. 3-q.ga mos, kalit to‘g‘ri. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "A. va B. bir kun oldin o‘g‘irlik qilishga kelishib, ertasi kuni uni birgalikda sodir etdi. Ishtirokchilikning qaysi shakli?",
+    "o": [
+     "Murakkab ishtirokchilik",
+     "Oddiy ishtirokchilik",
+     "Uyushgan jinoiy guruh",
+     "Jinoiy uyushma (tashkilot)"
+    ],
+    "e": "Oldindan til biriktirib jinoyat sodir etilishida ishtirok qilish murakkab ishtirokchilik. Oddiy shaklda til biriktirish yo‘q; guruhda barqarorlik talab etiladi.",
+    "a": "29",
+    "jk": "29-m. 3-q.",
+    "par": "3",
+    "iq": "Ikki yoki undan ortiq shaxsning oldindan til biriktirib jinoyat sodir etilishida ishtirok qilishi murakkab ishtirokchilik deb topiladi",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "Obyektiv mezon rollar taqsimoti bilan tavsiflanadi; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "fix",
+   "why": "Yagona «Ha» varianti javobni shakldan ochib qo‘yardi, «faqat» variantlari bir xil edi.",
+   "fix": {
+    "q": "A. va B. oldindan shartlashdi: A. qo‘lini ko‘targanda B. o‘g‘irlikni boshlaydi. Ular o‘rtasida oldindan kelishuv mavjud deb hisoblanadimi?",
+    "o": [
+     "Ha, kelishuv imo-ishora orqali ham ifodalanadi",
+     "Yo‘q, kelishuv faqat so‘z bilan ifodalanadi",
+     "Ha, lekin bu oddiy ishtirokchilik hisoblanadi",
+     "Yo‘q, bu jinoyat jarayonidagi qo‘shilish xolos"
+    ],
+    "e": "Oldindan kelishuv og‘zaki, yozma, imo-ishora yoki shartli belgilar orqali ifodalanadi. Kelishuv bo‘lgani uchun oddiy ishtirokchilik emas.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Kelishuv: ogʻzaki, yozma, imo-ishora, shartli belgilar orqali ifodalanishi mumkin",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 17,
+   "v": "fix",
+   "why": "Darslikdagi aniq qoidaga tayanadi, iqtibos so‘zma-so‘z. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Murakkab ishtirokchilikda til biriktirish qaysi paytgacha amalga oshirilgan bo‘lishi kerak?",
+    "o": [
+     "Maxsus qismdagi qilmish boshlangunga qadar",
+     "Jinoiy oqibat to‘liq yuz bergunga qadar",
+     "Jinoyat to‘liq tugallangunga qadar",
+     "Jinoyatga tayyorgarlik boshlangunga qadar"
+    ],
+    "e": "Til biriktirish Maxsus qismda ko‘rsatilgan qilmish (jinoiy faoliyat emas) hech bo‘lmaganda bir kishi tomonidan sodir etilishi boshlanguncha bo‘lishi kerak.",
+    "a": "29",
+    "jk": "29-m. 3-q.",
+    "par": "3",
+    "iq": "JK Maxsus qismida koʻrsatilgan jinoiy qilmishning (jinoiy faoliyatning emas) hech boʻlmaganda bir kishi tomonidan sodir etish boshlanguncha til biriktirilganligi",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 18,
+   "v": "fix",
+   "why": "«Oddiy … guruh» ibora oddiy ishtirokchilik bilan chalkashadi. Iqtibos farqni bevosita ko‘rsatgan jumlaga almashtirildi.",
+   "fix": {
+    "q": "Qaysi belgi uyushgan guruhni oldindan til biriktirgan bir guruh shaxslardan (murakkab ishtirokchilikdan) farqlaydi?",
+    "o": [
+     "Faoliyatning barqarorligi va davomiyligi",
+     "Jinoyatning birgalikda sodir etilishi",
+     "Ishtirokchilar sonining kamida ikkita bo‘lishi",
+     "Oldindan til biriktirilganlik"
+    ],
+    "e": "Uyushgan guruhning asosiy farqi — barqarorlik va tizimli jinoiy faoliyat. Til biriktirish va kamida ikki shaxs ikkala shaklga ham xos.",
+    "a": "29",
+    "jk": "29-m. 4-q.",
+    "par": "3",
+    "iq": "Barqarorlik va jinoiy faoliyat kabi belgilar, uyushgan guruhning oldindan til biriktirib birgalikda jinoyat sodir qilishi murakkab ishtirokchilik",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "Yagona asos haqidagi darslik qoidasi, kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "JK 30-m. 1-q.ga mos.",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "fix",
+   "why": "Savol matni javobni («niyati bilan qamrab olinmagan») ochib qo‘ygan, iqtibosda shart qismi yo‘q edi, jk bo‘sh qolgan.",
+   "fix": {
+    "q": "A. talonchilik uchun uyushgan guruh tuzib, unga rahbarlik qiladi. Guruh a’zolari A.dan bexabar, o‘z tashabbusi bilan odam o‘g‘irlashdi. A. odam o‘g‘irlash uchun javobgarmi?",
+    "o": [
+     "Javobgar emas: bu jinoyat uning niyatiga kirmagan",
+     "Javobgar: guruh sodir etgan har bir jinoyat uchun",
+     "Javobgar: guruhga rahbarlik qilgani sababli",
+     "Javobgar emas: rahbar faqat tayyorgarlik uchun javobgar"
+    ],
+    "e": "JK 30-m. 3-q.: guruh rahbari guruh jinoyatlari uchun faqat ular uning jinoiy niyati bilan qamrab olingan bo‘lsa javob beradi.",
+    "a": "30",
+    "jk": "30-m. 3-q.",
+    "par": "4",
+    "iq": "shu guruh yoki uyushma sodir etgan barcha jinoyatlar uchun, basharti, bu jinoyatlar ularning jinoiy niyati bilan qamrab olingan boʻlsa, javobgarlikka tortiladilar",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 22,
+   "v": "fix",
+   "why": "Izohda imlo xatosi («ogirroq») tuzatildi.",
+   "fix": {
+    "q": "A. va B. S.ga o‘rtacha og‘ir tan jarohati yetkazishga kelishdi; B. S.ga og‘ir tan jarohati yetkazdi. B.ning harakati bajaruvchi eksessining qaysi turiga kiradi?",
+    "o": [
+     "Miqdor ko‘rsatkichli",
+     "Sifat ko‘rsatkichli",
+     "Aralash ko‘rsatkichli",
+     "Shaxsiy ko‘rsatkichli"
+    ],
+    "e": "Kelishilgan jinoyat sodir etilgan, lekin oqibati og‘irroq (o‘rtacha og‘ir o‘rniga og‘ir jarohat) — miqdor ko‘rsatkichli eksess. Sifat turida yangi jinoyat qo‘shiladi.",
+    "a": "30",
+    "jk": "30-m. 4-q.",
+    "par": "5",
+    "iq": "Miqdor koʻrsatkichli eksessda bajaruvchi boshqa ishtirokchilarning jinoiy niyati bilan qamrab olingan jinoyatni sodir qiladi, lekin uning oqibati boshqa ishtirokchilar oʻylaganidan koʻra ogʻirroq boʻladi",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 23,
+   "v": "ok",
+   "why": "Darslik misoliga mos, eski bankdagi sifat eksessi savolidan farqli burchak.",
+   "fix": null
+  },
+  {
+   "i": 24,
+   "v": "ok",
+   "why": "Moddiy tarkibda ko‘ndirish orqali qaytish sharti to‘g‘ri ko‘rsatilgan.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "Darslik 5-§ dagi kvalifikatsiya qoidasiga aniq mos.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "ok",
+   "why": "Modda savoli to‘g‘ri, qo‘shni moddalar variant sifatida berilgan.",
+   "fix": null
+  },
+  {
+   "i": 27,
+   "v": "fix",
+   "why": "Formal tarkib — tugallanish payti darslikda aniq ko‘rsatilgan. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Jinoyatni yashirish qaysi paytdan tugallangan hisoblanadi?",
+    "o": [
+     "Yashirish harakatlaridan biri bajarilgan paytdan",
+     "Jinoyatchi javobgarlikdan qutulgan paytdan",
+     "Jinoyat ochilishiga to‘sqinlik yuz bergan paytdan",
+     "Ish jinoyatchi aniqlanmay to‘xtatilgan paytdan"
+    ],
+    "e": "Yashirish tarkibi formal: yashirishga qaratilgan harakatlardan biri sodir etilgan paytdan jinoyat tugallangan hisoblanadi, oqibat shart emas.",
+    "a": "31",
+    "jk": "31-m. 2-q.",
+    "par": "6",
+    "iq": "Yaʼni yashirishga qaratilgan harakatlardan biri sodir etilgan paytdan boshlab jinoyat tugallangan deb hisoblanadi",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "Ro‘yxatda yo‘q variant aniq, qolganlari darslik ro‘yxatidan olingan.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "ok",
+   "why": "Darslikdagi organlar ro‘yxatiga mos.",
+   "fix": null
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Darslik jumlasiga tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Belgilar to‘g‘ri sanalgan.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "JK 28-m. 1-q.ga mos.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Darslikdagi farqlash qoidasiga mos.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Ta’rif va farq to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "«Turlari» sifatida ishtirokchilar turlari berilgan edi. Darslikda ishtirokchilik turlari mezonlar bo‘yicha (oddiy/murakkab, kelishilgan/kelishilmagan) ajratiladi.",
+   "fix": {
+    "f": "Ishtirokchilikning qanday turlari va shakllari ajratiladi? Amaldagi qonunchilikka muvofiq ishtirokchilikni shakllarga tasniflashning qanday mezonlari bor?",
+    "b": "Obyektiv mezon (rollar taqsimoti) bo‘yicha: oddiy va murakkab ishtirokchilik. Subyektiv mezon (kelishuv darajasi) bo‘yicha: oldindan kelishilmagan va kelishilgan. JK 29-m. shakllari: oddiy, murakkab ishtirokchilik, uyushgan guruh, jinoiy uyushma.",
+    "jk": "29-m. 1-q.",
+    "par": "3",
+    "iq": "Obyektiv mezon jinoyat sodir etish jarayonida ishtirokchilar oʻrtasida rollarning taqsimlanishi va ularning jinoiy harakatdagi oʻzaro aloqadorligini ifodalaydi"
+   }
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "fix",
+   "why": "Savolning kvalifikatsiya qismiga javob yo‘q edi.",
+   "fix": {
+    "f": "Jinoyat sodir etishda oddiy ishtirokchilik deganda nima tushuniladi? Bunda kvalifikatsiya qilishning qoidalari qanday?",
+    "b": "Ikki yoki undan ortiq shaxsning oldindan til biriktirmay, birgalikda, rollarni taqsimlamasdan jinoyat sodir etishda qatnashishi (masalan, birgalikda do‘pposlash). Barcha qatnashchilar yagona asosda javob beradi, qilmishi qoida tariqasida Maxsus qismning bir moddasi bo‘yicha baholanadi.",
+    "jk": "29-m. 2-q.",
+    "par": "3",
+    "iq": "Ikki yoki undan ortiq shaxsning oldindan til biriktirmay jinoyat sodir etishda qatnashishi oddiy ishtirokchilik deb topiladi"
+   }
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Ta’rif va til biriktirish payti to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "JK 29-m. 4-q. va darslik belgilariga mos.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "JK 29-m. 5-q.ga mos.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Subyekt alomatlari talabiga tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "Farqlar darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "ok",
+   "why": "Javobgarlik asoslari va doirasi to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 14,
+   "v": "ok",
+   "why": "Eksess turlari to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "Faol qaytish talabi to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "drop",
+   "why": "Maxsus subyektli jinoyatlarda ishtirokchilik darslik matnida yoritilmagan. Javob darslikka tayanmaydi.",
+   "fix": null
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "Daxldorlik ta’rifi va ishtirokchilikdan farqi to‘g‘ri berilgan.",
+   "fix": null
+  }
+ ]
+}

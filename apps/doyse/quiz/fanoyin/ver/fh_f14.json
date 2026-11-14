@@ -1,0 +1,895 @@
+{
+ "ok": false,
+ "why": "games: 1) duel bo‘sh edi, qoidaga ko‘ra aniq 8 ta savol bo‘lishi kerak. 8 ta yangi savol qo‘shildi; ular mavjud savollarni va tasnif kartalarini takrorlamaydi. 2) Tasnifning 4-kartasi «B.» bilan boshlangan edi; u «A. …» formatiga keltirildi. 3) 3-karta izohidagi «kreditor aybi bilan imkonsiz» iborasi norma matniga moslab «kreditor kechiktirgani sababli bajarib bo‘lmagan davr» deb tuzatildi. 4) 5-karta izohida kartada yo‘q «tikuvchi» so‘zi ishlatilgan edi; «A.» bilan almashtirildi. 5) 6-karta matnida «shartnomadagi oxirgi kun» noaniq edi; «shartnomadagi muddatning oxirgi kuni» deb aniqlashtirildi. 6) juft-1 da «Kreditor pulni qabul qilmay yurgan davr» chap qismi «Qarzdor kechiktirgan hisoblanmaydi» o‘ngiga ham mos kelardi, ya’ni bir chap ikki o‘ngga to‘g‘ri kelardi. 3- va 4-juftlar bir ma’noli qilib qayta yozildi; 2-juftning o‘ngi aniqlashtirildi. 7) juft-2 da «Yengib bo‘lmaydigan kuch» ta’rifi FK 337-m. da emas, shu bilan birga mavzudan chetda edi. U mavzuga oid «Tasodif xavfi» jufti bilan almashtirildi. Manba qatori juftlarga mos «FK 337-m.; FK 338-m.» qilindi, chunki kreditorning muddatni o‘tkazishi 338-m. da. Izoh yangilandi.\noyin: 1) boron[4]: «Kreditorning qo‘shnisiga» varianti bachkana edi, «Soliq organiga» bilan almashtirildi. 2) boron[7] (penya ta’rifi) mos[2] va juft to‘plamidagi penya juftini so‘zma-so‘z takrorlardi. U tilxat berishdan bosh tortgan kreditor muddatni o‘tkazgan hisoblanishi haqidagi yangi faktga almashtirildi. 3) boron[8]: to‘g‘ri variant «Majburiyatni buzgan shaxs» boshqalaridan ancha uzun bo‘lib ajralib turardi. Variantlar «Qarzdor/Kreditor/Sud/Kafil» shaklida tenglashtirildi. 4) juft[1]: «Yengib bo‘lmaydigan kuch» kechikish turi emas. Sarlavha «Vaziyat ↔ huquqiy tavsif» deb o‘zgartirildi. 5) juft[2]: «Penya» va «Boy berilgan foyda» himoya vositasi emas. Sarlavha «Vaziyat ↔ tushuncha» deb o‘zgartirildi. Takrorlangan penya jufti «bir martalik qat’iy summa ↔ Jarima» jufti bilan almashtirildi. Qolgan kalitlar FK 333, 337, 338-moddalar hamda depozit, yetti kunlik muddat va asl holida ijro qoidalariga mos.\nquiz: 1) 14-savol (kz): kazus 5 gapdan iborat edi; 3–4 gaplik talabga moslash uchun 3- va 4-gaplar birlashtirildi, mazmun va kalit o‘zgarmadi. 2) 9-savol (tn) 5-savol bilan bir xil qoidani (FK 338-m. bo‘yicha kreditorning zarardan ozod bo‘lish sharti va isbot yuki) takrorlardi. U kechiktirish uchun penya va zarar nisbati haqidagi yangi qiyin (l=3) tasdiq bilan almashtirildi. Normaning modda raqami aniq tasdiqlanmagani uchun s bo‘sh qoldirildi. Qolgan savollar tekshirildi: kalitlar FK 337–338-m.ga mos; tarkib 9 mc, 4 tn va 2 kz; qiyinlik taqsimoti 4/6/5; mc javob o‘rinlari turlicha; mavjud savollar takrorlanmagan.\nsyujet: 14-savol: izohdagi «muddatidan oldingi ijro lozim darajadagi ijro emas» qoidasi umumiy holda noto‘g‘ri. Oddiy majburiyatlarda qarzdor, odatda, muddatidan oldin bajarishga haqli. Bunga faqat tadbirkorlik majburiyatlarida, qonun yoki shartnoma ruxsat bermasa, yo‘l qo‘yilmaydi. Shu sababli savol matniga ikkala tomon tadbirkor ekani qo‘shildi, izoh esa tadbirkorlik majburiyatlari qoidasiga moslab qayta yozildi. Qolgan savollarning kalitlari, izohlari va manbalari (FK 333, 337, 338-m.) mos. Uzunlik, imlo va syujet uzviyligi talablari bajarilgan.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda kim muddatni o‘tkazib yuborgan?",
+     "cats": [
+      "Qarzdor",
+      "Kreditor",
+      "Hech kim"
+     ],
+     "cards": [
+      {
+       "t": "A. B ga 1-martgacha mebel yetkazishi kerak edi, ammo 20-martda ham yetkazmadi; B esa uni qabul qilishga tayyor turgan edi.",
+       "c": 0,
+       "e": "Mebelni yetkazish burchi A.da, muddat o‘tgan, B ijroga to‘sqinlik qilmagan. A. muddatni o‘tkazgan va kechikish keltirgan zarar uchun javob beradi.",
+       "s": "FK 337-m."
+      },
+      {
+       "t": "A. kelishilgan kuni sifatli yukni B omboriga olib keldi, B esa hech qanday asossiz uni qabul qilishdan bosh tortdi.",
+       "c": 1,
+       "e": "Lozim darajada taklif qilingan ijroni rad etgan taraf kreditor sifatida muddatni o‘tkazgan hisoblanadi; A. shu tufayli yetgan zararni undirishi mumkin.",
+       "s": "FK 337-m. 3-q.; FK 338-m. 1-q."
+      },
+      {
+       "t": "A. B ning kvartirasini ta’mirlashi kerak edi, biroq B kalitni bermagani uchun ishni boshlay olmadi va muddat o‘tdi.",
+       "c": 1,
+       "e": "B ijro uchun zarur harakatni qilmagan, ya’ni kreditor kechiktirgan. Kreditor kechiktirgani sababli bajarib bo‘lmagan davrda A. muddatni o‘tkazgan hisoblanmaydi.",
+       "s": "FK 337-m.; FK 338-m."
+      },
+      {
+       "t": "A. qarzni qaytarish muddatiga hali bir oy bor paytda B uni darhol to‘lashni talab qildi, A. to‘lamadi.",
+       "c": 2,
+       "e": "Ijro muddati hali kelmagan, shu sababli A. kechiktirmagan. B ham lozim ijroni rad etmagan. Demak, hech bir taraf muddatni o‘tkazib yubormagan.",
+       "s": ""
+      },
+      {
+       "t": "A. B ning to‘yi uchun buyurtma qilingan libosni to‘ydan bir hafta keyin tayyorlab, topshirmoqchi bo‘ldi.",
+       "c": 0,
+       "e": "A. muddatni o‘tkazgan. Ijro B uchun ahamiyatini yo‘qotgani sababli B libosni qabul qilmay, zararni qoplashni talab qilishi mumkin.",
+       "s": "FK 337-m."
+      },
+      {
+       "t": "A. yukni shartnomadagi muddatning oxirgi kuni ish vaqtida topshirdi, B uni o‘sha kuni tekshirib qabul qildi.",
+       "c": 2,
+       "e": "Muddatning oxirgi kuni ham muddat ichiga kiradi. Ijro o‘z vaqtida taklif qilingan va qabul qilingan, shuning uchun kechiktirish yo‘q.",
+       "s": "FK 148-m. 1-q."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vaziyat ↔ huquqiy oqibat",
+     "pairs": [
+      [
+       "Kechikish tufayli ijro kreditor uchun ahamiyatini yo‘qotdi",
+       "Ijrodan voz kechib, zarar talab qilish"
+      ],
+      [
+       "Kreditor ijroni qabul qilmagani sababli qarzdor zarar ko‘rdi",
+       "Kreditor qarzdorning zararini qoplaydi"
+      ],
+      [
+       "Kreditor kechiktirgan vaqtda pul qarzi bo‘yicha foiz",
+       "Qarzdor tomonidan to‘lanmaydi"
+      ],
+      [
+       "Buyurtmachi ish joyini bermagani sabab usta kechikdi",
+       "Qarzdor kechiktirgan hisoblanmaydi"
+      ]
+     ],
+     "e": "Qarzdorning kechiktirishi kreditorga ijrodan voz kechish va zararni undirish huquqini beradi. Kreditor kechiktirsa, qarzdor zararni undiradi, pul majburiyati bo‘yicha esa foiz to‘lamaydi.",
+     "s": "FK 337-m.; FK 338-m."
+    },
+    {
+     "title": "Ta’rif ↔ atama",
+     "pairs": [
+      [
+       "Majburiyatni belgilangan muddatda bajarmaslik",
+       "Qarzdorning muddatni o‘tkazishi"
+      ],
+      [
+       "Lozim darajada taklif qilingan ijroni asossiz qabul qilmaslik",
+       "Kreditorning muddatni o‘tkazishi"
+      ],
+      [
+       "Real yo‘qotishlar va olinmay qolgan daromad",
+       "Zarar"
+      ],
+      [
+       "Kechikish davrida kutilmagan hodisa tufayli imkonsizlik xavfi",
+       "Tasodif xavfi"
+      ]
+     ],
+     "e": "Oqibat kechiktirishni qaysi taraf sodir etganiga qarab belgilanadi. Kechiktirgan qarzdor zarar uchun va kechikish davrida tasodifan yuzaga kelgan imkonsizlik uchun javob beradi.",
+     "s": "FK 337-m.; FK 338-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Muddatni o‘tkazib yuborgan qarzdor kreditor oldida nima uchun javob beradi?",
+     "o": [
+      "Kechikish keltirgan zarar uchun",
+      "Faqat qarzning asosiy summasi uchun",
+      "Faqat shartnomaviy jarima uchun",
+      "Faqat sud xarajatlari uchun"
+     ],
+     "c": 0,
+     "e": "Qarzdor muddatni o‘tkazib yuborishi natijasida kreditorga yetkazilgan zarar uchun javob beradi; javobgarlik asosiy qarz summasi bilan cheklanmaydi.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "Kreditor ijroni qabul qilmagan kuni qarzdor uni bajarishni umuman taklif qilmagan edi. Kreditor kechiktirgan hisoblanadimi?",
+     "o": [
+      "Yo‘q, ijro taklif qilinmagan",
+      "Ha, ijro muddati o‘tgani uchun",
+      "Ha, agar qarzdor talab qilsa",
+      "Faqat pul majburiyatida"
+     ],
+     "c": 0,
+     "e": "Kreditorning kechiktirishi qarzdor lozim darajada taklif qilgan ijroni qabul qilmaslikdan kelib chiqadi. Taklif bo‘lmasa, kreditor muddatni o‘tkazgan hisoblanmaydi.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "Sotuvchi sifatsiz tovar olib keldi, xaridor uni qabul qilmadi. Xaridor kreditor sifatida kechiktirgan hisoblanadimi?",
+     "o": [
+      "Yo‘q, rad etish asosli",
+      "Ha, har qanday rad etish kechiktirish",
+      "Ha, agar tovar arzon bo‘lsa",
+      "Faqat sud qarori bo‘lsa"
+     ],
+     "c": 0,
+     "e": "Kreditor faqat lozim darajadagi ijroni asossiz qabul qilmasa kechiktirgan hisoblanadi. Sifatsiz tovarni rad etish asosli, shuning uchun kechiktirish yo‘q.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "Xaridor asossiz ravishda tovarni olib ketmadi, sotuvchi uni saqlash uchun ombor ijaraga oldi. Bu xarajatni kim qoplaydi?",
+     "o": [
+      "Xaridor",
+      "Sotuvchining o‘zi",
+      "Ombor egasi",
+      "Taraflar teng bo‘lib"
+     ],
+     "c": 0,
+     "e": "Xaridor kreditor sifatida muddatni o‘tkazgan. Kreditor kechiktirishi qarzdorga yetkazgan zarar, jumladan saqlash xarajatlari kreditor hisobidan qoplanadi.",
+     "s": "FK 338-m."
+    },
+    {
+     "q": "Qarzdor kechiktirgani sababli kreditor olinmay qolgan daromadni ham talab qila oladimi?",
+     "o": [
+      "Ha, boy berilgan foyda sifatida",
+      "Yo‘q, faqat real zarar undiriladi",
+      "Faqat neustoyka belgilangan bo‘lsa",
+      "Faqat tadbirkorlar o‘rtasida"
+     ],
+     "c": 0,
+     "e": "Zarar real yo‘qotishlar bilan birga olinmay qolgan daromadni ham qamrab oladi. Kechiktirgan qarzdor kechikish keltirgan zarar uchun javob beradi.",
+     "s": "FK 14-m.; FK 337-m."
+    },
+    {
+     "q": "Sotuvchi kechiktirgani uchun xaridor xuddi shu tovarni boshqa joydan qimmatroq oldi. Narx farqi zararning qaysi turi?",
+     "o": [
+      "Real zarar",
+      "Boy berilgan foyda",
+      "Ma’naviy zarar",
+      "Neustoyka"
+     ],
+     "c": 0,
+     "e": "Buzilgan huquqni tiklash uchun qilingan xarajatlar real zararga kiradi. Kechiktirgan sotuvchi bu farqni qoplashi kerak.",
+     "s": "FK 14-m.; FK 337-m."
+    },
+    {
+     "q": "Qarzdor muddatni o‘tkazib, keyin majburiyatni to‘liq bajardi. Kreditor kechikish zararini talab qila oladimi?",
+     "o": [
+      "Ha, kechikish zarari undiriladi",
+      "Yo‘q, ijro zararni qoplaydi",
+      "Faqat ijro rad etilgan bo‘lsa",
+      "Faqat yozma shartnoma bo‘lsa"
+     ],
+     "c": 0,
+     "e": "Kechikib bo‘lsa-da bajarilgan ijro qarzdorni muddatni o‘tkazish natijasida kreditorga yetkazilgan zarar uchun javobgarlikdan ozod qilmaydi.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "Shartnomada to‘lov kuni 10-may deb belgilangan. Qarzdor to‘lamasa, qaysi kundan muddatni o‘tkazgan hisoblanadi?",
+     "o": [
+      "11-maydan",
+      "10-maydan",
+      "1-maydan",
+      "Kreditor talab qilgan kundan"
+     ],
+     "c": 0,
+     "e": "10-may muddatning o‘zi bo‘lib, shu kun oxirigacha ijro mumkin. To‘lov amalga oshirilmasa, kechiktirish keyingi kundan boshlanadi.",
+     "s": "FK 148-m. 1-q."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Qarzdor muddatni o‘tkazib yuborgani uchun kim oldida javob beradi?",
+     "o": [
+      "Kreditor oldida",
+      "Davlat oldida",
+      "Kafil oldida",
+      "Notarius oldida"
+     ],
+     "e": "Muddatni o‘tkazib yuborgan qarzdor kechikish tufayli yetkazilgan zarar uchun majburiyatdagi qarshi tomon, ya’ni kreditor oldida javob beradi.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "Majburiyat kreditor kechikkani sababli bajarilmasa, qarzdor muddatni o‘tkazgan hisoblanadimi?",
+     "o": [
+      "Hisoblanmaydi",
+      "Hisoblanadi",
+      "Faqat pul majburiyatida",
+      "Faqat sud qarori bilan"
+     ],
+     "e": "Ijro kreditorning kechikishi tufayli amalga oshmagan bo‘lsa, qarzdor muddatni o‘tkazib yuborgan hisoblanmaydi.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "Qarzdor taklif qilgan lozim darajadagi ijroni qabul qilmaslik qanday ataladi?",
+     "o": [
+      "Kreditorning kechikishi",
+      "Qarzdorning kechikishi",
+      "Novatsiya",
+      "Majburiyatni hisobga olish"
+     ],
+     "e": "Kreditor lozim darajadagi ijroni qabul qilishdan bosh tortsa yoki zarur harakatlarni bajarmasa, u muddatni o‘tkazib yuborgan hisoblanadi.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "Kreditor o‘zi javobgar emasligini isbotlasa, qarzdor kechikish zararini undira oladimi?",
+     "o": [
+      "Undira olmaydi",
+      "Undira oladi",
+      "Ikki baravar undiradi",
+      "Faqat foizni undiradi"
+     ],
+     "e": "Qarzdorning zararni undirish huquqi kreditor o‘z harakatsizligi uchun javobgar emasligini isbotlamagan hollardagina saqlanadi.",
+     "s": "FK 339-m."
+    },
+    {
+     "q": "Kreditor pulni olishdan bosh tortsa, qarzdor uni qayerga topshirib majburiyatni bajarishi mumkin?",
+     "o": [
+      "Notarius depozitiga",
+      "Soliq organiga",
+      "Hokimlik kassasiga",
+      "Bojxona omboriga"
+     ],
+     "e": "Kreditor ijroni qabul qilishdan bosh tortganda qarzdor pul yoki qimmatli qog‘ozni depozitga kiritadi va bu majburiyatning bajarilishi hisoblanadi.",
+     "s": "FK 249-m."
+    },
+    {
+     "q": "Bajarish muddati belgilanmagan majburiyat talab qilingan kundan boshlab necha kunda bajarilishi kerak?",
+     "o": [
+      "Yetti kun",
+      "Uch kun",
+      "O‘n kun",
+      "O‘ttiz kun"
+     ],
+     "e": "Muddat ko‘rsatilmagan majburiyatni qarzdor kreditor talab qilgan kundan e’tiboran yetti kun ichida bajarishi lozim; shundan keyin kechikish boshlanadi.",
+     "s": "FK 242-m."
+    },
+    {
+     "q": "Kechikkan qarzdor neustoyka to‘lasa, majburiyatni asl holida bajarishdan ozod bo‘ladimi?",
+     "o": [
+      "Ozod bo‘lmaydi",
+      "Ozod bo‘ladi",
+      "Yarmidan ozod bo‘ladi",
+      "Kreditor roziligisiz ozod bo‘ladi"
+     ],
+     "e": "Lozim darajada bajarmaslik, jumladan kechiktirishda neustoyka to‘lash qarzdorni majburiyatni asl holida bajarishdan ozod qilmaydi.",
+     "s": "FK 330-m. 1-q."
+    },
+    {
+     "q": "Kreditor ijro uchun tilxat berishdan bosh tortsa, kim muddatni o‘tkazgan hisoblanadi?",
+     "o": [
+      "Kreditor",
+      "Qarzdor",
+      "Ikkala tomon",
+      "Hech kim"
+     ],
+     "e": "Kreditor tilxat berishdan bosh tortsa, qarzdor ijroni kechiktirishga haqli, kreditor esa muddatni o‘tkazib yuborgan hisoblanadi.",
+     "s": "FK 258-m."
+    },
+    {
+     "q": "Kechikishda aybning yo‘qligini isbotlash kimning zimmasida?",
+     "o": [
+      "Qarzdor",
+      "Kreditor",
+      "Sud",
+      "Kafil"
+     ],
+     "e": "Aybga ko‘ra javobgarlikda aybning yo‘qligini majburiyatni buzgan shaxs, ya’ni kechikkan qarzdor isbotlaydi.",
+     "s": "FK 333-m."
+    },
+    {
+     "q": "Tadbirkor qarzdor kechikish uchun qaysi holatda javobgarlikdan ozod bo‘ladi?",
+     "o": [
+      "Yengib bo‘lmaydigan kuch",
+      "Kontragentning to‘lamagani",
+      "Pul mablag‘i yetishmasligi",
+      "Tovarning bozorda yo‘qligi"
+     ],
+     "e": "Tadbirkor faqat yengib bo‘lmaydigan kuch tufayli ozod bo‘ladi; kontragentning buzishi, pul yoki tovar yo‘qligi bunday holat hisoblanmaydi.",
+     "s": "FK 333-m."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qoida ↔ modda",
+     "pairs": [
+      [
+       "Qarzdor kechikish uchun kreditor oldida javob beradi",
+       "FK 337-modda"
+      ],
+      [
+       "Kreditor kechiksa, qarzdor zararini undiradi",
+       "FK 338-modda"
+      ],
+      [
+       "Aybsizlikni majburiyatni buzgan shaxs isbotlaydi",
+       "FK 333-modda"
+      ]
+     ]
+    },
+    {
+     "title": "Vaziyat ↔ huquqiy tavsif",
+     "pairs": [
+      [
+       "Xaridor tovarni olib ketishga kelmadi",
+       "Kreditorning kechikishi"
+      ],
+      [
+       "Sotuvchi tovarni kelishilgan kundan kech yubordi",
+       "Qarzdorning kechikishi"
+      ],
+      [
+       "Tovar yo‘lda zilzila tufayli to‘xtab qoldi",
+       "Yengib bo‘lmaydigan kuch"
+      ]
+     ]
+    },
+    {
+     "title": "Vaziyat ↔ tushuncha",
+     "pairs": [
+      [
+       "Kreditor qarz pulini olishdan bosh tortmoqda",
+       "Depozitga kiritish"
+      ],
+      [
+       "Kechikish uchun bir martalik qat’iy summa belgilangan",
+       "Jarima"
+      ],
+      [
+       "Kechikish sababli kutilgan daromad olinmadi",
+       "Boy berilgan foyda"
+      ]
+     ]
+    },
+    {
+     "title": "Holat ↔ huquqiy natija",
+     "pairs": [
+      [
+       "Ijro kuni ko‘rsatilmagan, kreditor talab qildi",
+       "Yetti kunlik muddat"
+      ],
+      [
+       "Qarzdor penya to‘ladi, tovar hali berilmagan",
+       "Asl holida ijro saqlanadi"
+      ],
+      [
+       "Kreditor kechikdi, qarzdor omborga haq to‘ladi",
+       "Xarajatni undirish"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Qarzdorning kechikishi",
+     "b": "Majburiyatni belgilangan muddatda bajarmaslik",
+     "s": "FK 337-m."
+    },
+    {
+     "a": "Kreditorning kechikishi",
+     "b": "Taklif qilingan lozim ijroni qabul qilishdan bosh tortish",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "a": "Penya",
+     "b": "Kechiktirilgan har kun uchun hisoblanadigan neustoyka",
+     "s": "FK 261-m. 3-q."
+    },
+    {
+     "a": "Depozit",
+     "b": "Pul yoki qimmatli qog‘ozni notariusga topshirib qarzni uzish",
+     "s": "FK 249-m."
+    },
+    {
+     "a": "Boy berilgan foyda",
+     "b": "Huquq buzilmaganda olinishi mumkin bo‘lgan daromad",
+     "s": "FK 14-m."
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda qaysi huquqiy yechim to‘g‘ri?",
+     "cats": [
+      "Ijroni qabul qilmay, zararni talab qilish",
+      "Qarzni depozitga kiritish",
+      "Qarzdor kreditordan zararni undiradi",
+      "Qarzdor javobgarlikdan ozod"
+     ],
+     "cards": [
+      {
+       "t": "A. To‘y uchun buyurtma qilingan naqshli ko‘zalar to‘ydan bir hafta keyin keltirildi. Buyurtmachi ularni olishni istamaydi.",
+       "c": 0,
+       "e": "Kechikish tufayli ijro kreditor uchun ahamiyatini yo‘qotdi: u ijroni qabul qilmasdan zararni to‘lashni talab qila oladi.",
+       "s": "FK 337-m."
+      },
+      {
+       "t": "A. Yangi yil yarmarkasi uchun tayyorlangan bezaklar yarmarka yopilgach yetkazildi; savdogar ularni qabul qilmaslikka qaror qildi.",
+       "c": 0,
+       "e": "Mavsumiy tovar muddatdan keyin kreditorga keraksiz bo‘ldi, shu bois u ijrodan voz kechib, ko‘rgan zararini undirishga haqli.",
+       "s": "FK 337-m."
+      },
+      {
+       "t": "A. N.Q. ijara haqini to‘lamoqchi, ammo ijaraga beruvchi chet elga ketib, hech qanday manzil yoki hisob raqam qoldirmagan.",
+       "c": 1,
+       "e": "Kreditor yo‘qligi sababli ijro imkonsiz: qarzdor pulni depozitga kiritadi va bu majburiyatning bajarilishi hisoblanadi.",
+       "s": "FK 249-m."
+      },
+      {
+       "t": "A. Qarz beruvchi qarzni muddatida olishdan bosh tortib, pulni qabul qilmayapti; qarzdor majburiyatdan qutulmoqchi.",
+       "c": 1,
+       "e": "Kreditor ijroni qabul qilishdan bo‘yin tovlaganda qarzdor pulni depozitga topshirib, majburiyatni bajargan hisoblanadi.",
+       "s": "FK 249-m."
+      },
+      {
+       "t": "A. Xaridor tovarni olishga kelmadi, sotuvchi uni ikki hafta saqlash uchun pullik omborga haq to‘ladi.",
+       "c": 2,
+       "e": "Xaridor kreditor sifatida ijroni qabul qilmay kechikdi; sotuvchi saqlash xarajatini zarar sifatida undirishi mumkin.",
+       "s": "FK 338-m."
+      },
+      {
+       "t": "A. Buyurtmachi kelishilgan kuni ustaga xom ashyoni bermadi, usta kutib turgani uchun boshqa buyurtmalarni rad etdi.",
+       "c": 2,
+       "e": "Kreditor ijro uchun zarur harakatni bajarmadi; usta boy bergan daromadini undirishga haqli, agar buyurtmachi aybsizligini isbotlamasa.",
+       "s": "FK 338-m.; FK 339-m."
+      },
+      {
+       "t": "A. Mijoz kelishilgan kuni ta’mirchini xonadonga kiritmadi; usta ikki marta behuda yo‘l haqi sarfladi.",
+       "c": 2,
+       "e": "Mijozning harakatsizligi kreditor kechikishidir; ta’mirchi sarflangan yo‘l xarajatlarini zarar sifatida talab qilishi mumkin.",
+       "s": "FK 338-m."
+      },
+      {
+       "t": "A. Kulolning ustaxonasi zilziladan vayron bo‘lib, ko‘zalar muddatida tayyorlanmadi.",
+       "c": 3,
+       "e": "Zilzila — favqulodda va oldini olib bo‘lmaydigan holat; tadbirkor ham yengib bo‘lmaydigan kuch tufayli javobgarlikdan ozod bo‘ladi.",
+       "s": "FK 333-m."
+      },
+      {
+       "t": "A. Kreditor hisob raqamini bermagani sabab qarzdor pulni kech o‘tkazdi; kreditor endi penya talab qilmoqda.",
+       "c": 3,
+       "e": "Ijro kreditorning kechikishi tufayli bajarilmagan, shuning uchun qarzdor muddatni o‘tkazgan hisoblanmaydi va penya to‘lamaydi.",
+       "s": "FK 337-m. 3-q.; FK 260-m. 4-q."
+      },
+      {
+       "t": "A. Shartnomaga ko‘ra tovar oldindan to‘lovdan keyin jo‘natiladi. Xaridor to‘lamadi, sotuvchi tovarni yubormadi.",
+       "c": 3,
+       "e": "Sotuvchining ijrosi xaridor to‘loviga bog‘liq edi; kechikish kreditor tomonida, sotuvchi kechikkan qarzdor hisoblanmaydi.",
+       "s": "FK 337-m. 3-q."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Qarzdor majburiyatni belgilangan muddatda bajarmadi. U kechiktirish tufayli kreditorga yetkazilgan zarar uchun javob beradimi?",
+    "o": [
+     "Faqat shartnomada neustoyka belgilangan bo‘lsa",
+     "Yo‘q, faqat majburiyatni bajarish bilan cheklanadi",
+     "Ha, kechiktirish tufayli yetkazilgan zararni to‘laydi",
+     "Faqat kreditor yozma talab yuborgan bo‘lsa"
+    ],
+    "c": 2,
+    "e": "Muddatni o‘tkazib yuborgan qarzdor kreditor oldida kechiktirish tufayli yetkazilgan zarar uchun javob beradi. Bu javobgarlik neustoyka yoki yozma talab bilan shartlanmagan.",
+    "s": "FK 337-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Kreditor lozim darajadagi ijroni qabul qilmay turgan davrda qarzdorning holati qanday baholanadi?",
+    "o": [
+     "Qarzdor ham muddatni o‘tkazib yuborgan hisoblanadi",
+     "Qarzdor muddatni o‘tkazib yuborgan hisoblanmaydi",
+     "Ikkala tomon teng darajada kechiktirgan hisoblanadi",
+     "Qarzdor majburiyatdan butunlay ozod bo‘ladi"
+    ],
+    "c": 1,
+    "e": "Kreditor kechiktirgani sababli majburiyatni bajarib bo‘lmaydigan davrda qarzdor kechiktirgan hisoblanmaydi. Biroq majburiyatning o‘zi bekor bo‘lmaydi.",
+    "s": "FK 337-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Sotuvchi sifati shartnomaga mos kelmaydigan tovarni olib keldi, xaridor uni qabul qilmadi. Xaridorning bu harakati qanday baholanadi?",
+    "o": [
+     "Kreditorning muddatni o‘tkazib yuborishi",
+     "Ikkala tomonning kechiktirishi",
+     "Majburiyatning to‘liq bajarilishi",
+     "Kreditor kechiktirishi hisoblanmaydi"
+    ],
+    "c": 3,
+    "e": "Kreditor kechiktirishi faqat lozim darajadagi ijroni qabul qilishdan bosh tortganda yuzaga keladi. Sifatsiz tovarni qaytarish — kreditorning qonuniy huquqi.",
+    "s": "FK 337-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Kreditorning kechiktirishi qarzdorning majburiyatini o‘z-o‘zidan bekor qiladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Kreditor kechiktirishi qarzdorga zararni undirish huquqini beradi va uni kechiktirgan deb hisoblashni istisno qiladi, lekin majburiyatni o‘z-o‘zidan bekor qilmaydi.",
+    "s": "FK 338-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Kreditor kechiktirish tufayli qarzdorga yetkazilgan zararni to‘lashdan qaysi holatda ozod bo‘ladi?",
+    "o": [
+     "O‘zi va qabul qilishga mas’ul shaxslar javob bermaydigan holatni isbotlasa",
+     "Qarzdor zarar miqdorini notarius orqali tasdiqlatmagan bo‘lsa",
+     "Kechiktirish muddati bir oydan oshmagan va zarar kichik bo‘lsa",
+     "Qarzdor ijroni oldindan yozma shaklda taklif qilmagan bo‘lsa"
+    ],
+    "c": 0,
+    "e": "Kreditor kechiktirish o‘zi ham, ijroni qabul qilish yuklangan shaxslar ham javob bermaydigan holatlar tufayli yuz berganini isbotlasagina zararni to‘lashdan ozod bo‘ladi.",
+    "s": "FK 339-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Muddati talab qilib olish payti bilan belgilangan majburiyatda (darhol bajarish shart bo‘lmasa) qarzdor qachondan kechiktirgan hisoblanadi?",
+    "o": [
+     "Talab qo‘yilgan kunning ertasidan",
+     "Talab qo‘yilgan kundan uch kun o‘tgach",
+     "Talab qo‘yilgan kundan yetti kun o‘tgach",
+     "Talab qo‘yilgan kundan o‘ttiz kun o‘tgach"
+    ],
+    "c": 2,
+    "e": "Bunday majburiyatni qarzdor talab qo‘yilgan kundan boshlab yetti kunlik muddatda bajarishi kerak; shu muddat o‘tgach, u muddatni o‘tkazib yuborgan hisoblanadi.",
+    "s": "FK 242-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Kreditor ish muomalasi odatlaridan kelib chiqadigan va ijro uchun zarur bo‘lgan harakatni bajarmasa ham, muddatni o‘tkazib yuborgan hisoblanishi mumkin.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Kreditor kechiktirishi qonun, shartnoma, ish muomalasi odatlari yoki majburiyat mohiyatidan kelib chiqadigan, ularsiz qarzdor ijro qila olmaydigan harakatlarni bajarmaslikni ham qamraydi.",
+    "s": "FK 337-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Kreditor pulni qabul qilishdan bo‘yin tovlamoqda. Qarzdor pul majburiyatini qanday yo‘l bilan bajargan hisoblanishi mumkin?",
+    "o": [
+     "Pulni kreditorning qarindoshiga topshirib",
+     "Pulni notarius depozitiga topshirib",
+     "Pulni o‘z hisobida saqlab turib",
+     "Kreditorga og‘zaki ogohlantirish berib"
+    ],
+    "c": 1,
+    "e": "Kreditor ijroni qabul qilishdan bosh tortganda qarzdor pul yoki qimmatli qog‘ozni notarius (qonunda nazarda tutilgan hollarda sud) depozitiga topshirib, majburiyatni bajargan hisoblanadi.",
+    "s": "FK 249-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Kechiktirish uchun penya undirilgan bo‘lsa, kreditor zararning penya bilan qoplanmagan qismini undira olmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, zarar neustoyka bilan qoplanmagan qismda undiriladi. Penya undirilishi kechiktirish zararini talab qilishni istisno etmaydi.",
+    "s": "FK 325-m. 1-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Majburiyatni qismlarga bo‘lib bajarish nazarda tutilmagan. Qarzdor qarzning yarmini taklif qildi, kreditor qabul qilmadi. Bu qanday baholanadi?",
+    "o": [
+     "Kreditor qarzning yarmi bo‘yicha kechiktirgan",
+     "Kreditor butun qarz bo‘yicha kechiktirgan",
+     "Qarzdor qarzning yarmidan ozod bo‘ladi",
+     "Kreditor kechiktirgan hisoblanmaydi"
+    ],
+    "c": 3,
+    "e": "Agar qismlarga bo‘lib bajarish nazarda tutilmagan bo‘lsa, kreditor qisman ijroni qabul qilmaslikka haqli. Bunday taklif lozim darajadagi ijro emas, demak kechiktirish ham yo‘q.",
+    "s": "FK 239-m.; FK 337-m. 3-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Pudrat shartnomasi bo‘yicha buyurtmachi kelishilgan loyiha hujjatlarini bermadi, pudratchi ishni boshlay olmadi. Bu qanday baholanadi?",
+    "o": [
+     "Buyurtmachi — kreditor kechiktirgan",
+     "Pudratchi muddatni o‘tkazib yuborgan",
+     "Shartnoma o‘z-o‘zidan bekor bo‘lgan",
+     "Yengib bo‘lmaydigan kuch holati"
+    ],
+    "c": 0,
+    "e": "Buyurtmachi ijro uchun zarur, shartnomada nazarda tutilgan harakatni bajarmadi. Bu kreditor kechiktirishi bo‘lib, pudratchi shu davrda kechiktirgan hisoblanmaydi.",
+    "s": "FK 338-m.; FK 337-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Qarzdor kechiktirish tufayli yetkazilgan zararni to‘lagani uni majburiyatni asl holida bajarishdan ozod qilmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Majburiyat lozim darajada bajarilmaganda zararni to‘lash qarzdorni ijrodan ozod qilmaydi, agar qonun yoki shartnomada boshqacha nazarda tutilmagan bo‘lsa.",
+    "s": "FK 330-m. 1-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Qaysi biri qarzdor kechiktirishining qonunda belgilangan oqibatlariga kirmaydi?",
+    "o": [
+     "Kechiktirish tufayli yetkazilgan zararni to‘lash",
+     "Kechiktirish davridagi tasodifiy imkonsizlik uchun javob",
+     "Qarz summasini qonun bo‘yicha ikki barobar to‘lash",
+     "Ijro ahamiyatini yo‘qotsa, kreditorning undan voz kechishi"
+    ],
+    "c": 2,
+    "e": "Qarzdor kechiktirishining oqibatlari: zararni to‘lash, tasodifiy imkonsizlik uchun javob, ahamiyat yo‘qolsa kreditorning ijrodan voz kechishi. Qarzni ikki barobar to‘lash qoidasi yo‘q.",
+    "s": "FK 337-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "«Vodiy Sopol» MChJ yetkazib berish shartnomasi bo‘yicha 200 ta ko‘zani 1-dekabrda topshirishi kerak edi. Korxona ko‘zalarni 1-noyabrda olib keldi, xaridor ombor to‘la ekanini aytib, qabul qilmadi. Shartnoma ham, ish muomalasi odatlari ham muddatidan oldin bajarishga yo‘l qo‘ymaydi, korxona esa saqlash xarajatlarini kreditor kechiktirishi deb undirmoqchi. Talab asoslimi?",
+    "o": [
+     "Ha, kreditor har qanday ijroni qabul qilishi shart",
+     "Yo‘q, muddatidan oldingi ijroni rad etish kechiktirish emas",
+     "Ha, chunki tovar sifati shartnomaga mos",
+     "Qisman, xarajatlarning yarmi undiriladi"
+    ],
+    "c": 1,
+    "e": "Tadbirkorlik majburiyatida muddatidan oldin ijro faqat qonun, shartnoma, odat yoki majburiyat mohiyati yo‘l qo‘ysa mumkin. Uni rad etish kreditor kechiktirishi emas.",
+    "s": "FK 243-m.; FK 337-m. 3-q.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Buyurtmachi N.Q.ga ko‘zalar uchun maxsus naqsh eskizini 10-martda berishi kerak edi, lekin 25-martda berdi. N.Q. ishni shartnomadagi 1-aprel o‘rniga 15-aprelda topshirdi. Buyurtmachi 15 kunlik kechikish uchun penya talab qildi. Nizo qanday hal etiladi?",
+    "o": [
+     "N.Q. to‘liq 15 kun uchun penya to‘laydi",
+     "Penya ikki barobar miqdorda undiriladi",
+     "Buyurtmachi shartnomani bekor qilib, ko‘zalarni qaytaradi",
+     "N.Q. eskiz kechikkan davr uchun kechiktirgan hisoblanmaydi"
+    ],
+    "c": 3,
+    "e": "Kreditor zarur harakatni (eskiz berishni) 15 kun kechiktirdi. Majburiyatni shu sababli bajarib bo‘lmagan davrda qarzdor muddatni o‘tkazib yuborgan hisoblanmaydi.",
+    "s": "FK 337-m.; FK 338-m.",
+    "l": 2
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "14-bob. Yopiq darvoza oldidagi yuk",
+   "intro": "N.Q. notanish raqamdan kelgan xabarni M.R.ga ko‘rsatdi, M.R. esa uni prokuraturaga topshirish uchun darhol nusxaladi. Ertasiga «Bozorchi» qarshi da’vo qo‘zg‘atdi: go‘yo N.Q. festival uchun 300 ta ko‘zani kechiktirib yetkazgan va endi penya to‘lashi kerak. B.T. shartnomani varaqlar ekan, 1-mart kuni ombor darvozasi D.A.ning buyrug‘i bilan yopilganini eslatdi. J.K. esa o‘sha kuni darvoza oldida yuk mashinasi bilan kutib turgan N.Q.ni videoga olib qo‘ygan edi.",
+   "outro": "Sud majlisidan so‘ng S.O. izsiz g‘oyib bo‘ldi, uning stolida esa ombor darvozasining 1-mart kungi kuzatuv yozuvi o‘chirib tashlanganini ko‘rsatuvchi texnik dalolatnoma qolgan edi.",
+   "qs": [
+    {
+     "q": "1-mart — shartnomadagi yetkazish kuni. N.Q. sifatli 300 ta ko‘zani omborga olib keldi, D.A. esa ularni qabul qilmaslikni buyurdi. Kim muddatni o‘tkazib yuborgan?",
+     "o": [
+      "«Bozorchi» — kreditor sifatida",
+      "N.Q. — qarzdor sifatida",
+      "Ikkala tomon ham teng darajada",
+      "Hech kim, chunki ijro bo‘lmadi"
+     ],
+     "e": "Kreditor qarzdor taklif qilgan lozim darajadagi ijroni qabul qilishdan bosh tortsa, muddatni o‘tkazib yuborgan hisoblanadi.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "«Bozorchi» 1-martdan 15-martgacha bo‘lgan kunlar uchun N.Q.dan penya talab qilmoqda. Shu davrda N.Q. muddatni o‘tkazgan hisoblanadimi?",
+     "o": [
+      "Yo‘q, bu davrda kreditor kechiktirgan",
+      "Ha, chunki ko‘zalar topshirilmagan",
+      "Ha, agar penya shartnomada yozilgan bo‘lsa",
+      "Faqat muddatning yarmi bo‘yicha"
+     ],
+     "e": "Kreditor muddatni o‘tkazib yuborgan davrda qarzdor muddatni o‘tkazgan deb hisoblanmaydi, shu sababli bu kunlar uchun penya undirilmaydi.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "N.Q. ko‘zalarni ustaxonaga qaytarib tashish va ikki hafta saqlash uchun pul sarfladi. Bu xarajatlarni u kimdan undira oladi?",
+     "o": [
+      "«Bozorchi»dan, zarar sifatida",
+      "Hech kimdan, bu uning o‘z tavakkali",
+      "Faqat sug‘urta tashkilotidan",
+      "Yuk tashigan haydovchidan"
+     ],
+     "e": "Kreditorning muddatni o‘tkazib yuborishi qarzdorga shu tufayli yetkazilgan zararni to‘lashni talab qilish huquqini beradi.",
+     "s": "FK 338-m."
+    },
+    {
+     "q": "Ikkinchi partiya bo‘yicha shartnomada ko‘zalarni ustaxonadan «Bozorchi» mashinasi olib ketishi yozilgan, ammo mashina kelmadi. Bunga qanday huquqiy baho beriladi?",
+     "o": [
+      "Kreditor kechiktirgan hisoblanadi",
+      "N.Q. kechiktirgan hisoblanadi",
+      "Shartnoma o‘z-o‘zidan bekor bo‘ladi",
+      "Majburiyat tasodifan bajarilmagan"
+     ],
+     "e": "Kreditor shartnomada nazarda tutilgan, usiz qarzdor ijro eta olmaydigan harakatni qilmasa, muddatni o‘tkazib yuborgan hisoblanadi.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "D.A.ning advokati: «Ko‘zalarning bir qismi darz ketgan edi, shuning uchun qabul qilmadik», dedi. Agar bu isbotlansa, rad etish qanday baholanadi?",
+     "o": [
+      "Kreditor kechiktirgan hisoblanmaydi",
+      "Baribir kreditor kechiktirgan bo‘ladi",
+      "N.Q. majburiyatdan butunlay ozod bo‘ladi",
+      "Shartnoma o‘z-o‘zidan tugaydi"
+     ],
+     "e": "Kreditor faqat lozim darajadagi ijroni rad etgandagina muddatni o‘tkazgan sanaladi; sifatsiz ijroni qabul qilmaslik kechiktirish emas.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "«Ko‘k gumbaz» mehmonxonasi Navro‘z kechasi uchun N.Q.dan 50 ta ko‘za buyurtma qilgan edi, ular N.Q. aybi bilan bayramdan keyin keltirildi. Mehmonxona ularni qabul qilishga majburmi?",
+     "o": [
+      "Yo‘q, rad etib zararni talab qila oladi",
+      "Ha, lekin faqat penya undirishga haqli bo‘ladi",
+      "Ha, chunki ko‘zalarning sifati joyida",
+      "Faqat sudning ruxsati bilan rad eta oladi"
+     ],
+     "e": "Qarzdorning kechiktirishi oqibatida ijro kreditor uchun ahamiyatini yo‘qotsa, u ijroni qabul qilmasdan zararni to‘lashni talab qilishi mumkin.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "Ko‘zalar kechikkani uchun mehmonxona bayramga boshqa ustadan qimmatroq narxda ko‘za sotib oldi. Narxlar farqi qanday baholanadi?",
+     "o": [
+      "Kechiktirish tufayli yetkazilgan zarar",
+      "Mehmonxonaning o‘z xohishidagi xarajat",
+      "Faqat ma’naviy zarar",
+      "Qarzdorga aloqasi yo‘q tasodif"
+     ],
+     "e": "Muddatni o‘tkazib yuborgan qarzdor kechiktirish natijasida yetkazilgan zararni to‘laydi; qimmatroq o‘rinbosar xarid qilish farqi — real zarar.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "«Bozorchi» birinchi partiya pulini 10-aprelda to‘lashi kerak edi, ammo 20-aprelda taklif qildi; N.Q. jahl bilan pulni 30-aprelgacha olmadi. Qaysi davr uchun foiz hisoblanadi?",
+     "o": [
+      "10–20 aprel uchun",
+      "10–30 aprel uchun",
+      "20–30 aprel uchun",
+      "Hech qaysi davr uchun"
+     ],
+     "e": "10–20 aprelda qarzdor kechiktirgan. 20-apreldan kreditor kechiktirdi, pul majburiyati bo‘yicha bu davr uchun foiz to‘lanmaydi.",
+     "s": "FK 338-m."
+    },
+    {
+     "q": "«Bozorchi» kuryeri naqd pul olib keldi, ammo N.Q.ning yordamchisi tilxat yozib berishdan bosh tortdi va kuryer pulni qaytarib ketdi. Kim kechiktirgan hisoblanadi?",
+     "o": [
+      "Kreditor — N.Q. tomoni",
+      "Qarzdor — «Bozorchi»",
+      "Kuryerning o‘zi",
+      "Hech kim kechiktirmagan"
+     ],
+     "e": "Kreditor ijro uchun tilxat berishdan bosh tortsa, qarzdor ijroni ushlab turishga haqli, kreditor esa muddatni o‘tkazib yuborgan hisoblanadi.",
+     "s": "FK 258-m."
+    },
+    {
+     "q": "«Bozorchi» 1-martda omborni suv bosgani uchun ko‘zalarni qabul qila olmaganini da’vo qilmoqda. N.Q.ning zarar talabini rad etish uchun kim nimani isbotlashi kerak?",
+     "o": [
+      "«Bozorchi» — o‘zi javob bermaydigan holatni",
+      "N.Q. — «Bozorchi»ning aybini",
+      "Sud — o‘z tashabbusi bilan",
+      "J.K. — videoning haqiqiyligini"
+     ],
+     "e": "Kreditor kechiktirish o‘zi javob bermaydigan holatlar tufayli sodir bo‘lganini isbotlamasa, qarzdorga yetkazilgan zararni to‘lashi shart.",
+     "s": "FK 339-m."
+    },
+    {
+     "q": "J.K. efirda: «Bozorchi qabul qilmadimi — N.Q. endi ko‘za berishga umuman majbur emas», dedi. B.T. bunga qanday tuzatish kiritdi?",
+     "o": [
+      "Majburiyat saqlanadi, N.Q. kechikkan sanalmaydi",
+      "Majburiyat shu zahoti butunlay bekor bo‘ladi va tugaydi",
+      "N.Q. endi ko‘zalarni tekinga topshirishi kerak bo‘ladi",
+      "Majburiyat endi «Bozorchi» zimmasiga to‘liq o‘tadi"
+     ],
+     "e": "Kreditorning kechiktirishi majburiyatni bekor qilmaydi: qarzdor kechikkan hisoblanmaydi va zararini talab qila oladi, ijro majburiyati esa saqlanadi.",
+     "s": "FK 337-m.; FK 338-m."
+    },
+    {
+     "q": "«Bozorchi Logistika» tugatilgach, «Bozorchi» shartnoma talabiga qaramay ko‘zalarni qaysi omborga keltirishni N.Q.ga bildirmadi va u yetkaza olmadi. Oqibati qanday?",
+     "o": [
+      "N.Q. kechiktirgan hisoblanmaydi",
+      "N.Q. penya to‘lashi shart",
+      "N.Q. omborni o‘zi qidirishi shart",
+      "Majburiyat N.Q. aybi bilan buzilgan"
+     ],
+     "e": "Kreditor shartnomaga ko‘ra zimmasidagi, ijro uchun zarur harakatni (manzilni bildirishni) qilmasa, kechiktirish kreditorga tegishli bo‘ladi.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "Mehmonxona kechikkan ko‘zalarni baribir qabul qilib oldi, so‘ng kechikish tufayli ko‘rgan zararini talab qildi. N.Q.: «Qabul qildingiz — demak, da’vo yo‘q», dedi. Kim haq?",
+     "o": [
+      "Mehmonxona: zarar talabi saqlanadi",
+      "N.Q.: qabul qilish da’voni yo‘qqa chiqaradi",
+      "Hech kim: faqat penya undirilishi mumkin",
+      "N.Q.: zarar faqat rad etilganda to‘lanadi"
+     ],
+     "e": "Ijroni qabul qilish kreditorni kechiktirish natijasida yetkazilgan zararni undirish huquqidan mahrum qilmaydi.",
+     "s": "FK 337-m."
+    },
+    {
+     "q": "Ikkala tomon ham tadbirkor sifatida ishlaydi. N.Q. navbatdagi partiyani kelishilgan 10-maydan oldin, 28-aprelda olib keldi; «Bozorchi» joy yo‘qligini aytib qabul qilmadi. Shartnomada muddatidan oldin ijro nazarda tutilmagan. Kreditor kechikkanmi?",
+     "o": [
+      "Yo‘q, muddatidan oldingi ijroni rad etish mumkin",
+      "Ha, har qanday rad etish kechiktirish hisoblanadi",
+      "Ha, agar ko‘zalar sifatli bo‘lsa",
+      "Yo‘q, chunki N.Q. ombor ijarasini to‘lamagan"
+     ],
+     "e": "Tadbirkorlik majburiyatini muddatidan oldin bajarishga faqat qonun yoki shartnomada nazarda tutilgan hollarda yo‘l qo‘yiladi; bunday ijroni rad etgan kreditor muddatni o‘tkazmaydi.",
+     "s": "FK 243-m."
+    },
+    {
+     "q": "«Bozorchi» N.Q.ga to‘lovni kechiktirib: «Bizga xaridorlarimiz pul o‘tkazmadi», deb oqlandi. Tadbirkor sifatida u javobgarlikdan ozod bo‘ladimi?",
+     "o": [
+      "Yo‘q, kontragentning to‘lamasligi asos emas",
+      "Ha, chunki uning o‘zida hech qanday ayb yo‘q",
+      "Ha, agar to‘lamagan xaridorlar ro‘yxatini taqdim etsa",
+      "Faqat javobgarlikning yarmidan ozod bo‘ladi"
+     ],
+     "e": "Tadbirkorlik faoliyatida majburiyatni buzgan shaxs yengib bo‘lmaydigan kuchni isbotlamasa javob beradi; kontragentlarning majburiyatni buzishi bunday holat emas.",
+     "s": "FK 333-m."
+    }
+   ]
+  }
+ }
+}

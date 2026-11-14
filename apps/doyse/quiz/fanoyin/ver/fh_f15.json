@@ -1,0 +1,895 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif, 1-karta: bank karta xizmati fuqarolar uchun ommaviy shartnoma ham bo‘lishi mumkin edi, kalit ikki ma’noli bo‘lib qolardi. Vaziyat lizing kompaniyasining standart formulyariga almashtirildi. 2) tasnif, 3-, 4- va 6-kartalarda norma bor, lekin s bo‘sh edi. Dastlabki shartnoma uchun «FK 361-m.», uchinchi shaxs foydasiga shartnoma uchun «FK 362-m.» qo‘yildi. 3) juft, 1-to‘plam: s faqat shartnoma erkinligi moddasini ko‘rsatardi, oferta va aksept qamrab olinmagan edi. s «FK 367-m.; FK 370-m.» ga almashtirildi. Izohga aksept muddati sharti qo‘shildi. 4) juft, 2-to‘plam, 4-juft: «yolg‘iz to‘xtatdi» noaniq ifoda edi, «bir taraflama to‘xtatdi» deb tuzatildi. 5) duel, 6-savol (shartnoma shakli) s bo‘sh edi, «FK 366-m.» qo‘yildi. 6) duel, 8-savol (shartnomaning amal qilishi) s bo‘sh edi, «FK 357-m.» qo‘yildi. Qolgan kalitlar, uzunlik va son qoidalari to‘g‘ri.\noyin: 1) oyin.juft 3-to‘plam: «Muhim shartlardan biri bo‘yicha kelishuv yo‘q → Shartnoma tuzilmagan» jufti 2-to‘plamdagi «Kelishilmasa, shartnoma tuzilmagan hisoblanadi → Muhim shart» juftini mazmunan takrorlardi. U «Shartnoma taraflar kelishuvi bilan o‘zgartirildi → O‘zgargan holda saqlanadi» jufti bilan almashtirildi; o‘zgartirish oqibati shundan iborat. 2) oyin.juft 4-to‘plam («Oferent / Akseptant / Naf oluvchi uchinchi shaxs») boron 1-savol, mos «Aksept» ta’rifi va juft 1-to‘plamdagi «Uchinchi shaxs foydasiga» juftini takrorlardi. U shartnomalarning real/konsensual/haq evaziga turlari bo‘yicha yangi to‘plam bilan almashtirildi. Qolgan qismlar (boron, mos, tasnif) normaga mos, son va uzunlik talablari bajarilgan, shuning uchun o‘zgartirilmadi.\nquiz: 1) 5-mc (ommaviy oferta): norma mavjud bo‘lgani uchun manba qatori bo‘sh qolmasligi kerak. «FK 369-m.» qo‘shildi. 2) 2-kz (uchinchi shaxs foydasiga shartnoma): norma mavjud, manba bo‘sh edi. «FK 362-m.» qo‘shildi. Har ikki modda raqami FK boblari tuzilishiga tayanib aniqlandi, rasmiy matn bilan solishtirib tasdiqlash tavsiya etiladi. 3) 2-kz stemida imlo tuzatildi: «ikki baravar» o‘rniga adabiy me’yordagi «ikki barobar» yozildi. Qolgan savollar tekshirildi: kalitlar va moddalar mos (354, 355, 356, 357, 382–385). Taqsimot to‘g‘ri: 9 mc, 4 tn, 2 kz; qiyinlik 5/6/4. To‘g‘ri javob o‘rinlari turlicha, mavjud savollar takrorlanmagan.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatdagi shartnoma qaysi turga kiradi?",
+     "cats": [
+      "Ommaviy shartnoma",
+      "Qo‘shilish shartnomasi",
+      "Uchinchi shaxs foydasiga shartnoma",
+      "Dastlabki shartnoma"
+     ],
+     "cards": [
+      {
+       "t": "A. lizing kompaniyasi tayyorlagan standart formulyardagi shartlarni muhokama qilish imkonisiz, faqat butunicha qabul qildi.",
+       "c": 1,
+       "e": "Shartlarni bir taraf formulyar yoki standart shaklda belgilagan, ikkinchi taraf ularni faqat butunicha qabul qilishi mumkin. Bu qo‘shilish shartnomasi belgisi.",
+       "s": "FK 360-m."
+      },
+      {
+       "t": "A. shahar elektr tarmoqlari korxonasi bilan uyini elektr bilan ta’minlash shartnomasini tuzdi; tarif barcha iste’molchilar uchun bir xil.",
+       "c": 0,
+       "e": "Tijorat tashkiloti murojaat qilgan har bir iste’molchiga xizmatni bir xil shartlarda ko‘rsatishi shart. Bu ommaviy shartnoma.",
+       "s": "FK 358-m."
+      },
+      {
+       "t": "A. va B. ikki oy ichida kvartira oldi-sotdi shartnomasini tuzish majburiyatini, kvartira va narxni ko‘rsatib, yozma rasmiylashtirdi.",
+       "c": 3,
+       "e": "Taraflar kelgusida asosiy shartnoma tuzish majburiyatini olgan. Uning shakli asosiy shartnoma uchun belgilangan shaklga mos bo‘lishi kerak.",
+       "s": "FK 361-m."
+      },
+      {
+       "t": "A. B. bilan kelishdi: B. A.ning keksa onasiga har oy dori yetkazadi, onasi esa buni B.dan o‘zi talab qila oladi.",
+       "c": 2,
+       "e": "Shartnoma tuzishda qatnashmagan shaxs, ya’ni A.ning onasi, ijroni o‘z nomidan talab qilish huquqiga ega. Bu uchinchi shaxs foydasiga shartnoma.",
+       "s": "FK 362-m."
+      },
+      {
+       "t": "A. temir yo‘l kassasidan poyezdga chipta so‘radi; bo‘sh joylar bor bo‘lsa ham, kassir unga sotishdan bosh tortdi.",
+       "c": 0,
+       "e": "Yo‘lovchi tashish har bir murojaat qilganga ko‘rsatiladi. Imkon bo‘la turib tuzishdan bosh tortishga yo‘l qo‘yilmaydi.",
+       "s": "FK 358-m."
+      },
+      {
+       "t": "A. avtosalon bilan avtomobil kelgach uni sotib olish shartnomasini tuzish haqida kelishuv imzoladi; model va narx ko‘rsatilgan.",
+       "c": 3,
+       "e": "Hujjat mulkni hozir o‘tkazmaydi, balki keyinroq asosiy shartnoma tuzish majburiyatini belgilaydi. Shuning uchun u dastlabki shartnoma hisoblanadi.",
+       "s": "FK 361-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Shartnoma tuzishdagi holatni atamaga moslang",
+     "pairs": [
+      [
+       "Muayyan shaxsga yo‘llangan, muhim shartlari ko‘rsatilgan aniq taklif",
+       "Oferta"
+      ],
+      [
+       "Har bir javob bergan bilan tuzishga tayyorlik bildirilgan aniq taklif",
+       "Ommaviy oferta"
+      ],
+      [
+       "Taklif olgan shaxs muddat ichida, shartlarga ko‘ra tovarni jo‘natdi",
+       "Harakat bilan aksept"
+      ],
+      [
+       "Shartnoma tuzish-tuzmaslik va shartlarini taraflar o‘zi hal qiladi",
+       "Shartnoma erkinligi"
+      ]
+     ],
+     "e": "Oferta muayyan shaxsga, ommaviy oferta esa har kimga yo‘llanadi. Aksept uchun belgilangan muddatda ofertadagi shartlarni bajarishga kirishish aksept hisoblanadi. Shartnoma erkinligi tuzish va shartlarni tanlashning ixtiyoriyligini anglatadi.",
+     "s": "FK 367-m.; FK 370-m."
+    },
+    {
+     "title": "Shartnomani o‘zgartirish yoki bekor qilish asosini aniqlang",
+     "pairs": [
+      [
+       "Taraflar o‘zaro kelishib, shartnomani muddatidan oldin bekor qildi",
+       "Taraflar kelishuvi"
+      ],
+      [
+       "Tovar yetkazilmagani bois xaridor kutganidan ancha mahrum bo‘ldi",
+       "Jiddiy buzilish"
+      ],
+      [
+       "Taraflar oldindan ko‘ra olmagan holatlar tubdan o‘zgarib ketdi",
+       "Holatlarning jiddiy o‘zgarishi"
+      ],
+      [
+       "Taraf shartnomadagi huquqiga tayanib, ijroni bir taraflama to‘xtatdi",
+       "Ijrodan voz kechish"
+      ]
+     ],
+     "e": "Taraflar kelishuvi umumiy asos hisoblanadi. Bir tarafning talabi bilan sud shartnomani jiddiy buzilish yoki holatlar jiddiy o‘zgarganda o‘zgartiradi yoki bekor qiladi. Ijrodan bir taraflama voz kechish faqat qonun yoki shartnoma ruxsat berganda mumkin.",
+     "s": "FK 382-m.; FK 383-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Ikki yoki bir necha shaxsning fuqarolik huquq va burchlarini belgilash, o‘zgartirish yoki bekor qilishga doir kelishuvi nima deyiladi?",
+     "o": [
+      "Shartnoma",
+      "Majburiyat",
+      "Oferta",
+      "Vakolat"
+     ],
+     "c": 0,
+     "e": "Bunday kelishuv shartnoma deyiladi. Majburiyat shartnomadan kelib chiqishi mumkin, oferta esa shartnoma tuzish taklifi xolos.",
+     "s": "FK 353-m."
+    },
+    {
+     "q": "Shartnoma tuzishga majburlashga qaysi holda yo‘l qo‘yiladi?",
+     "o": [
+      "Qonun yoki ixtiyoriy majburiyatda nazarda tutilganda",
+      "Taraflardan biri bozorda ustun mavqega ega bo‘lganda",
+      "Kreditor bu haqda sudga yozma talab qo‘yganda",
+      "Hech qanday holatda yo‘l qo‘yilmaydi"
+     ],
+     "c": 0,
+     "e": "Shartnoma tuzish erkin. Majburlashga faqat bunday majburiyat qonunda yoki ixtiyoriy ravishda olingan majburiyatda nazarda tutilgan hollarda yo‘l qo‘yiladi.",
+     "s": "FK 354-m."
+    },
+    {
+     "q": "Haq to‘lanadigan shartnomada narx ko‘rsatilmagan va uni shartlardan aniqlab bo‘lmasa, ijro qanday narxda to‘lanadi?",
+     "o": [
+      "O‘xshash tovar uchun odatda olinadigan narxda",
+      "Sotuvchi bir taraflama belgilagan narxda",
+      "Hududdagi eng past bozor narxida",
+      "Narx yo‘qligi sababli to‘lov talab qilinmaydi"
+     ],
+     "c": 0,
+     "e": "Bunda to‘lov taqqoslanadigan sharoitda shunga o‘xshash tovar, ish yoki xizmat uchun odatda olinadigan narxda amalga oshiriladi.",
+     "s": "FK 356-m."
+    },
+    {
+     "q": "Ommaviy shartnomada tijorat tashkiloti bir iste’molchiga boshqasiga nisbatan imtiyoz bera oladimi?",
+     "o": [
+      "Qonunda nazarda tutilgan hollardagina",
+      "Ha, o‘z tijorat siyosatiga ko‘ra",
+      "Faqat doimiy mijozlariga nisbatan",
+      "Faqat alohida yozma kelishuv bo‘lsa"
+     ],
+     "c": 0,
+     "e": "Ommaviy shartnomada narx va boshqa shartlar barcha iste’molchilar uchun bir xil bo‘ladi. Imtiyozlarni faqat qonun belgilashi mumkin.",
+     "s": "FK 358-m."
+    },
+    {
+     "q": "Qo‘shilish shartnomasiga qo‘shilgan taraf qaysi holda uni o‘zgartirish yoki bekor qilishni talab qila oladi?",
+     "o": [
+      "Shartlar uning uchun ochiqdan-ochiq og‘ir bo‘lsa",
+      "Taklif qiluvchi narxni har safar oshirganda",
+      "Istalgan vaqtda, hech qanday sababsiz",
+      "Faqat shartnoma muddati tugaganidan so‘ng"
+     ],
+     "c": 0,
+     "e": "Shartlar odatda beriladigan huquqlardan mahrum etsa yoki ochiqdan-ochiq og‘ir bo‘lsa, qo‘shilgan taraf talab qila oladi. Bunday shartlarni u muhokamada qatnashganda qabul qilmagan bo‘lardi.",
+     "s": "FK 360-m."
+    },
+    {
+     "q": "Qonun talab qilmasa-da, taraflar shartnomani yozma tuzishga kelishgan. Shartnoma qachon tuzilgan hisoblanadi?",
+     "o": [
+      "Kelishilgan shaklga keltirilgan paytdan",
+      "Og‘zaki kelishuvga erishilgan zahoti",
+      "Taraflardan biri ijroni boshlagach",
+      "Notarius tomonidan tasdiqlangach"
+     ],
+     "c": 0,
+     "e": "Taraflar muayyan shaklni kelishgan bo‘lsa, qonun uni talab qilmasa ham, shartnoma o‘sha shaklga keltirilgan paytdan tuzilgan hisoblanadi.",
+     "s": "FK 366-m."
+    },
+    {
+     "q": "Qaysi shart har qanday shartnomaning muhim shartlari qatoriga albatta kiradi?",
+     "o": [
+      "Shartnoma predmeti to‘g‘risidagi shart",
+      "Ijro etiladigan joy to‘g‘risidagi shart",
+      "Nizolarni hal qilish tartibi haqidagi shart",
+      "Shartnoma qaysi tilda tuzilishi haqidagi shart"
+     ],
+     "c": 0,
+     "e": "Predmet doimo muhim shart hisoblanadi. Qonun muhim deb atagan shartlar va taraflardan biri kelishishni talab qilgan shartlar ham muhim shartlar qatoriga kiradi.",
+     "s": "FK 364-m."
+    },
+    {
+     "q": "Taraflar shartnoma shartlarini u tuzilgunga qadar paydo bo‘lgan munosabatlariga ham tatbiq eta oladimi?",
+     "o": [
+      "Ha, agar shartnomada shunday belgilansa",
+      "Yo‘q, shartnoma orqaga kuchga ega emas",
+      "Faqat sudning ruxsati bilan",
+      "Faqat notarial tasdiqdan keyin"
+     ],
+     "c": 0,
+     "e": "Shartnoma tuzilgan paytdan kuchga kiradi. Biroq taraflar uning shartlari ilgari vujudga kelgan munosabatlariga ham qo‘llanilishini belgilashga haqli.",
+     "s": "FK 357-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Shartnoma tuzish taklifini yuborgan shaxs qanday ataladi?",
+     "o": [
+      "Oferent",
+      "Akseptant",
+      "Benefitsiar",
+      "Kafil"
+     ],
+     "e": "Oferta yuborgan shaxs oferent, uni qabul qilgan shaxs esa akseptant deb ataladi.",
+     "s": ""
+    },
+    {
+     "q": "Taraflardan biri shartnomani jiddiy buzsa, ikkinchi taraf uni qaysi tartibda bekor qildira oladi?",
+     "o": [
+      "Sud qarori bilan",
+      "Bir tomonlama xabar bilan",
+      "Notarius dalolatnomasi bilan",
+      "Hokimlik qarori bilan"
+     ],
+     "e": "Kelishuvga erishilmasa, jiddiy buzilgan shartnoma bir tarafning talabi bilan sud tomonidan bekor qilinishi mumkin.",
+     "s": "FK 382-m."
+    },
+    {
+     "q": "Taraflar oldindan ko‘ra olmagan holatlarning jiddiy o‘zgarishi nimaga asos bo‘ladi?",
+     "o": [
+      "Shartnomani o‘zgartirish, bekor qilish",
+      "Shartnomani haqiqiy emas deb topish",
+      "Tarafni javobgarlikdan to‘liq ozod etish"
+     ],
+     "e": "Kutilmagan jiddiy o‘zgarish shartnomani kelishuv yoki sud orqali o‘zgartirish yoxud bekor qilishga asos bo‘ladi.",
+     "s": "FK 383-m."
+    },
+    {
+     "q": "Taklif oferta deb tan olinishi uchun unda nima bo‘lishi shart?",
+     "o": [
+      "Shartnomaning muhim shartlari",
+      "Notarial tasdiq",
+      "Davlat ro‘yxati raqami",
+      "Ikki guvoh imzosi"
+     ],
+     "e": "Oferta yetarlicha aniq bo‘lib, oferentning bog‘lanish irodasini va shartnomaning muhim shartlarini ifodalashi lozim.",
+     "s": "FK 367-m. 2-q."
+    },
+    {
+     "q": "Har bir javob bergan bilan shu shartlarda shartnoma tuzish irodasini bildirgan taklif qanday ataladi?",
+     "o": [
+      "Ommaviy oferta",
+      "Qo‘shilish shartnomasi",
+      "Dastlabki shartnoma",
+      "Kontroferta"
+     ],
+     "e": "Muhim shartlarni o‘z ichiga olgan, javob bergan har qanday shaxs bilan tuzish irodasi ifodalangan taklif ommaviy ofertadir.",
+     "s": "FK 369-m. 2-q."
+    },
+    {
+     "q": "Bir necha xil shartnoma unsurlarini o‘zida birlashtirgan shartnoma qanday ataladi?",
+     "o": [
+      "Aralash shartnoma",
+      "Qo‘shilish shartnomasi",
+      "Ommaviy shartnoma",
+      "Bosh shartnoma"
+     ],
+     "e": "Aralash shartnomaga uning har bir unsuriga tegishli shartnoma qoidalari qo‘llanadi.",
+     "s": "FK 354-m."
+    },
+    {
+     "q": "Yozma shaklda tuzilgan shartnomani o‘zgartirish kelishuvi qanday shaklda rasmiylashtiriladi?",
+     "o": [
+      "Yozma shaklda",
+      "Og‘zaki shaklda",
+      "Har qanday shaklda",
+      "Faqat notarial shaklda"
+     ],
+     "e": "Umumiy qoidaga ko‘ra o‘zgartirish kelishuvi shartnomaning o‘zi tuzilgan shaklda rasmiylashtiriladi.",
+     "s": "FK 384-m. 1-q."
+    },
+    {
+     "q": "Oferta qaytarib olingani haqidagi xabar ofertadan oldin yetib kelsa, oferta qanday hisoblanadi?",
+     "o": [
+      "Olinmagan hisoblanadi",
+      "Aksept qilingan hisoblanadi",
+      "Haqiqiy emas deb topiladi",
+      "Muddati uzaygan hisoblanadi"
+     ],
+     "e": "Qaytarib olish xabari oferta bilan bir vaqtda yoki undan oldin kelsa, oferta olinmagan hisoblanadi.",
+     "s": "FK 367-m. 4-q."
+    },
+    {
+     "q": "Shartnoma muddatining tugashi uni buzganlik uchun javobgarlikdan ozod qiladimi?",
+     "o": [
+      "Yo‘q",
+      "Ha, to‘liq ozod qiladi",
+      "Faqat neustoykadan ozod qiladi",
+      "Faqat zarardan ozod qiladi"
+     ],
+     "e": "Shartnomaning amal qilish muddati tugashi taraflarni uni buzganlik uchun javobgarlikdan ozod qilmaydi.",
+     "s": "FK 357-m. 5-q."
+    },
+    {
+     "q": "Shartnoma bekor qilingach, unga qadar ijro etilganini qaytarishni talab qilish mumkinmi?",
+     "o": [
+      "Umumiy qoidaga ko‘ra yo‘q",
+      "Ha, har doim",
+      "Faqat sud orqali",
+      "Faqat bir yil ichida"
+     ],
+     "e": "Qonun yoki kelishuvda boshqacha nazarda tutilmagan bo‘lsa, bekor qilinguncha bajarilganini qaytarish talab qilinmaydi.",
+     "s": "FK 385-m. 4-q."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Belgini shartnoma turiga moslang",
+     "pairs": [
+      [
+       "Shartlari bir taraf tuzgan standart formulyarda",
+       "Qo‘shilish shartnomasi"
+      ],
+      [
+       "Ijroni shartnomada qatnashmagan shaxs oladi",
+       "Uchinchi shaxs foydasiga"
+      ],
+      [
+       "Kelajakda asosiy shartnoma tuzish majburiyati",
+       "Dastlabki shartnoma"
+      ]
+     ]
+    },
+    {
+     "title": "Shartnoma shartini turiga moslang",
+     "pairs": [
+      [
+       "Kelishilmasa, shartnoma tuzilmagan hisoblanadi",
+       "Muhim shart"
+      ],
+      [
+       "Qonunda bor, alohida kelishuv talab qilmaydi",
+       "Odatdagi shart"
+      ],
+      [
+       "Taraflar o‘z xohishiga ko‘ra qo‘shimcha kiritgan",
+       "Tasodifiy shart"
+      ]
+     ]
+    },
+    {
+     "title": "Vaziyatni huquqiy oqibatga moslang",
+     "pairs": [
+      [
+       "Shartnoma taraflar kelishuvi bilan o‘zgartirildi",
+       "O‘zgargan holda saqlanadi"
+      ],
+      [
+       "Aksept qaytarilgani haqidagi xabar u bilan birga keldi",
+       "Aksept olinmagan hisoblanadi"
+      ],
+      [
+       "Shartnoma taraflar kelishuvi bilan bekor qilindi",
+       "Majburiyatlar tugaydi"
+      ]
+     ]
+    },
+    {
+     "title": "Belgini shartnomaning tasnifiy turiga moslang",
+     "pairs": [
+      [
+       "Mol-mulk topshirilgan paytdan tuzilgan hisoblanadi",
+       "Real shartnoma"
+      ],
+      [
+       "Kelishuvga erishilgan paytdan tuzilgan hisoblanadi",
+       "Konsensual shartnoma"
+      ],
+      [
+       "Taraf bajargani uchun qarshi ta’minot oladi",
+       "Haq evaziga shartnoma"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Oferta",
+     "b": "Shartnoma tuzish haqidagi aniq, manzilli va bog‘lovchi taklif",
+     "s": "FK 367-m."
+    },
+    {
+     "a": "Aksept",
+     "b": "Taklifni to‘liq va so‘zsiz qabul qilish haqidagi javob",
+     "s": "FK 370-m."
+    },
+    {
+     "a": "Ommaviy shartnoma",
+     "b": "Tijorat tashkiloti har mijoz bilan tuzishi shart bitim",
+     "s": "FK 358-m."
+    },
+    {
+     "a": "Shartnoma erkinligi",
+     "b": "Bitim tuzish va shartlarini tanlashda taraflar ixtiyori",
+     "s": "FK 354-m."
+    },
+    {
+     "a": "Shartnomani bekor qilish",
+     "b": "Bitim bo‘yicha majburiyatlarni kelgusi uchun tugatish",
+     "s": "FK 382-m."
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda shartnoma tuzishning qaysi harakati namoyon bo‘lmoqda?",
+     "cats": [
+      "Oferta",
+      "Oferta qilishga taklif",
+      "Aksept",
+      "Yangi oferta"
+     ],
+     "cards": [
+      {
+       "t": "A. B.ga xat yozib, avtomobilini 90 mln so‘mga sotishga tayyorligini va javobni 10 kun kutishini bildirdi.",
+       "c": 0,
+       "e": "Aniq shaxsga yo‘llangan, muhim shartlarni va bog‘lanish irodasini ifodalagan xabar ofertadir.",
+       "s": "FK 367-m."
+      },
+      {
+       "t": "Mebel fabrikasi gazetada yangi divanlar suratlari va narxlarini e’lon qildi, boshqa shartlarni ko‘rsatmadi.",
+       "c": 1,
+       "e": "Nomuayyan doiraga qaratilgan reklama, boshqacha aniq ko‘rsatilmagan bo‘lsa, oferta qilishga chaqiruv hisoblanadi.",
+       "s": "FK 369-m. 1-q."
+      },
+      {
+       "t": "B. A.ning xatiga javoban narx va muddatga roziligini yozdi, hech qanday qo‘shimcha shart qo‘ymadi.",
+       "c": 2,
+       "e": "Oferta oluvchining to‘liq va so‘zsiz roziligi aksept bo‘lib, shartnomani tuzilgan deb hisoblashga olib keladi.",
+       "s": "FK 370-m."
+      },
+      {
+       "t": "B. javob xatida avtomobilni olishga rozi ekanini, ammo narx 80 mln so‘m bo‘lishini shart qilib yozdi.",
+       "c": 3,
+       "e": "Boshqa shartlardagi rozilik aksept emas: u dastlabki ofertani rad etish va yangi oferta hisoblanadi.",
+       "s": "FK 375-m."
+      },
+      {
+       "t": "Do‘kon ijtimoiy tarmoqda yangi mavsum kiyimlari kelganini yozib, xaridorlarni ko‘rishga chaqirdi.",
+       "c": 1,
+       "e": "Muhim shartlarsiz, cheksiz doiraga qaratilgan xabar bog‘lovchi emas, faqat murojaat qilishga undaydi.",
+       "s": "FK 369-m. 1-q."
+      },
+      {
+       "t": "Firma hamkoriga hajm, narx va yetkazish muddati aniq ko‘rsatilgan yetkazib berish shartnomasi loyihasini yubordi.",
+       "c": 0,
+       "e": "Muhim shartlarni o‘z ichiga olgan, aniq kontragentga yuborilgan shartnoma loyihasi ofertadir.",
+       "s": "FK 367-m."
+      },
+      {
+       "t": "Kompaniya yetkazib berish shartlarini olib, javob yozmasdan, belgilangan muddatda ko‘rsatilgan summani to‘lab yubordi.",
+       "c": 2,
+       "e": "Belgilangan muddatda oferta shartlarini bajarishga qaratilgan harakatlar, boshqacha nazarda tutilmagan bo‘lsa, aksept hisoblanadi.",
+       "s": "FK 370-m. 4-q."
+      },
+      {
+       "t": "Ijarachi loyihani qaytarib: «Roziman, faqat to‘lov har oyning oxirida bo‘lsin», deb yozdi.",
+       "c": 3,
+       "e": "To‘lov muddatini o‘zgartirib berilgan javob pisandali rozilik bo‘lib, yangi oferta sifatida baholanadi.",
+       "s": "FK 375-m."
+      },
+      {
+       "t": "Ko‘chadagi bannerda yangi turar-joy majmuasidagi xonadonlarni sotib olishga chaqiruv joylashtirildi.",
+       "c": 1,
+       "e": "Banner nomuayyan shaxslarga qaratilgan, muhim shartlarni ko‘rsatmaydi — u faqat muzokaraga chorlaydi.",
+       "s": "FK 369-m. 1-q."
+      },
+      {
+       "t": "Internet-do‘kon sahifasida: «Narxni to‘lagan har bir kishiga tovarni shu shartlarda yetkazamiz» deb yozilgan.",
+       "c": 0,
+       "e": "Har bir javob bergan bilan tuzish irodasi aniq ifodalangan, muhim shartli taklif ommaviy oferta, ya’ni ofertaning bir turidir.",
+       "s": "FK 369-m. 2-q."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Shartnoma erkinligi tamoyili nimani anglatadi?",
+    "o": [
+     "Shartnoma shartlari faqat qonun bilan belgilanadi",
+     "Har bir taraf shartnomani bir tomonlama o‘zgartira oladi",
+     "Taraflar shartnoma tuzishda va shartlarini belgilashda erkin",
+     "Shartnoma faqat notarial tasdiqlangan shaklda tuziladi"
+    ],
+    "c": 2,
+    "e": "Fuqarolar va yuridik shaxslar shartnoma tuzishda erkin. Shartnoma shartlarini taraflar o‘z xohishiga ko‘ra belgilaydi, mazmuni qonunda majburiy belgilangan hollar bundan mustasno.",
+    "s": "FK 354-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Shartnomaning amal qilish muddati tugadi. Bu taraflarni shartnomani buzganlik uchun javobgarlikdan ozod qiladimi?",
+    "o": [
+     "Ozod qilmaydi",
+     "Ozod qiladi",
+     "Faqat kreditor rozi bo‘lsa ozod qiladi",
+     "Faqat sud qarori bilan ozod qiladi"
+    ],
+    "c": 0,
+    "e": "Shartnoma amal qilish muddatining tugashi taraflarni uni buzganlik uchun javobgarlikdan ozod qilmaydi. Muddat davomida yo‘l qo‘yilgan buzilish uchun javobgarlik saqlanib qoladi.",
+    "s": "FK 357-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Taraflar turli shartnomalar elementlarini o‘z ichiga olgan shartnoma tuzdi. Ularning munosabatlariga qanday qoidalar qo‘llaniladi?",
+    "o": [
+     "Faqat eng ko‘p uchragan shartnoma turi qoidalari",
+     "Faqat FK umumiy qismining qoidalari",
+     "Bunday shartnoma haqiqiy emas, qoidalar qo‘llanilmaydi",
+     "Har bir element bo‘yicha tegishli shartnoma qoidalari"
+    ],
+    "c": 3,
+    "e": "Aralash shartnoma bo‘yicha munosabatlarga, agar taraflar kelishuvidan yoki shartnoma mohiyatidan boshqacha anglashilmasa, elementlari mavjud shartnomalar qoidalari tegishli qismlarda qo‘llaniladi.",
+    "s": "FK 354-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Shartnoma tuzilgach, taraflar uchun majburiy bo‘lgan boshqacha qoidalarni belgilovchi qonun qabul qilindi. Tuzilgan shartnoma shartlari taqdiri qanday?",
+    "o": [
+     "Avtomatik ravishda yangi qonunga moslashadi",
+     "Kuchda qoladi, qonun orqaga tatbiq etilmagan bo‘lsa",
+     "Shartnoma o‘z-o‘zidan bekor bo‘ladi",
+     "Taraflar uni bir oy ichida qayta tuzishi shart"
+    ],
+    "c": 1,
+    "e": "Tuzilgan shartnoma shartlari kuchda qoladi, agar yangi qonunda uning amali ilgari tuzilgan shartnomalardan kelib chiqqan munosabatlarga ham tatbiq etilishi belgilanmagan bo‘lsa.",
+    "s": "FK 4-m. 4-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Shartnomaning barcha muhim shartlari bayon etilgan va javob bergan har bir kishi bilan shu shartlarda shartnoma tuzish xohishi ifodalangan taklif qanday ataladi?",
+    "o": [
+     "Ofertaga taklif",
+     "Dastlabki shartnoma",
+     "Ommaviy oferta",
+     "Qo‘shilish shartnomasi"
+    ],
+    "c": 2,
+    "e": "Bunday taklif ommaviy oferta hisoblanadi: unda muhim shartlar to‘liq bor va javob bergan har bir shaxs bilan shartnoma tuzish istagi aniq ifodalangan.",
+    "s": "FK 369-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Shartnomani o‘zgartirish to‘g‘risidagi kelishuv, agar qonun, shartnoma yoki ish muomalasi odatlaridan boshqacha anglashilmasa, qanday shaklda tuziladi?",
+    "o": [
+     "Asosiy shartnoma qaysi shaklda bo‘lsa, shunda",
+     "Har doim notarial tasdiqlangan yozma shaklda",
+     "Har qanday holatda og‘zaki shakl kifoya qiladi",
+     "Faqat davlat ro‘yxatidan o‘tkazilgan yozma shaklda"
+    ],
+    "c": 0,
+    "e": "Shartnomani o‘zgartirish yoki bekor qilish to‘g‘risidagi kelishuv, boshqacha anglashilmasa, shartnomaning o‘zi qanday shaklda tuzilgan bo‘lsa, xuddi shu shaklda tuziladi.",
+    "s": "FK 384-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Shartnoma sud tartibida o‘zgartirildi. Taraflarning majburiyatlari qaysi paytdan o‘zgargan hisoblanadi?",
+    "o": [
+     "Da’vo arizasi berilgan kundan",
+     "Shartnoma dastlab tuzilgan kundan",
+     "Sud majlisi boshlangan kundan",
+     "Sud qarori qonuniy kuchga kirgan paytdan"
+    ],
+    "c": 3,
+    "e": "Shartnoma sud tartibida o‘zgartirilganda majburiyatlar sudning shartnomani o‘zgartirish to‘g‘risidagi qarori qonuniy kuchga kirgan paytdan boshlab o‘zgargan hisoblanadi.",
+    "s": "FK 385-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Qanday holatda vaziyat o‘zgarishi shartnomani o‘zgartirish yoki bekor qilish uchun jiddiy deb e’tirof etiladi?",
+    "o": [
+     "Taraflardan biri shartnomadan kutgan foydasini ololmay qolganida",
+     "Uni bilganda taraflar shartnoma tuzmagan yoki boshqa shartlarda tuzgan bo‘lardi",
+     "Bozor narxlari shartnoma tuzilgandan keyin har qanday darajada o‘zgarganida",
+     "Taraflardan birining rahbari yoki ta’sischilari tarkibi almashganida"
+    ],
+    "c": 1,
+    "e": "Holatlar shu darajada o‘zgarsaki, taraflar buni oqilona oldindan ko‘ra olganlarida shartnoma umuman tuzilmagan yoki ancha farq qiluvchi shartlarda tuzilgan bo‘lardi — o‘zgarish jiddiy hisoblanadi.",
+    "s": "FK 383-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Shartnoma bir taraf uni jiddiy buzgani sababli sud tomonidan bekor qilindi. Ikkinchi taraf yana nimani talab qilishga haqli?",
+    "o": [
+     "Shartnoma bo‘yicha bajarilgan barcha narsani qaytarishni",
+     "Shartnomani avvalgi shartlarda tiklashni",
+     "Shartnoma bekor qilinishi bilan yetkazilgan zararni",
+     "Faqat to‘langan davlat bojini qaytarishni"
+    ],
+    "c": 2,
+    "e": "Shartnoma bir tarafning jiddiy buzishi sababli bekor qilinsa, ikkinchi taraf shartnomani bekor qilish bilan yetkazilgan zararning o‘rnini qoplashni talab qilishga haqli.",
+    "s": "FK 385-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Bir tomonlama bitim ham shartnoma hisoblanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Shartnoma — ikki yoki bir necha shaxsning kelishuvi, ya’ni ikki yoki ko‘p tomonlama bitim. Bir tomonlama bitim bitta tarafning irodasi bilan tuziladi.",
+    "s": "FK 353-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Shartnoma taraflarning kelishuviga ko‘ra o‘zgartirilishi yoki bekor qilinishi mumkin, agar qonunda yoki shartnomada boshqacha nazarda tutilmagan bo‘lsa.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Shartnomani o‘zgartirish va bekor qilishning umumiy asosi — taraflarning kelishuvi, agar FK, boshqa qonunlar yoki shartnomada boshqacha tartib belgilanmagan bo‘lsa.",
+    "s": "FK 382-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Tuzilgan shartnomada narxni o‘zgartirishga hech qanday holatda yo‘l qo‘yilmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Shartnoma tuzilgandan keyin narxni o‘zgartirishga shartnomada, qonun hujjatlarida nazarda tutilgan hollarda va shartlarda yo‘l qo‘yiladi.",
+    "s": "FK 356-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Muddat tugashi majburiyatlarni bekor qilishi qonun yoki shartnomada belgilanmagan bo‘lsa, shartnoma majburiyatni bajarishning shartnomada belgilangan oxirgi muddatigacha amal qiladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Muddat tugashi bilan majburiyatlar bekor bo‘lishi belgilanmagan shartnoma taraflar majburiyatni bajarishining shartnomada belgilangan oxirgi muddatigacha amal qiladi deb hisoblanadi.",
+    "s": "FK 357-m. 4-q.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "«Loy» MChJ va «Naqsh» ustaxonasi shartnoma tuzib, tayyor ko‘zalar bevosita uchinchi shaxs — A.ga topshirilishini kelishdi. A. «Loy»ga yozma xabar yuborib, ijroni talab qilish niyatini bildirdi. Shundan so‘ng taraflar A.ga aytmay shartnomani bekor qilishga kelishdi. Bu kelishuv qanday baholanadi?",
+    "o": [
+     "Haqiqiy, taraflar uni istalgan vaqtda bekor qila oladi",
+     "A. roziligisiz bekor qilib bo‘lmaydi, boshqacha kelishilmagan bo‘lsa",
+     "Faqat notarial tasdiqlansa haqiqiy hisoblanadi",
+     "A.ga zararni qoplab, istalgan vaqtda bekor qilish mumkin"
+    ],
+    "c": 1,
+    "e": "Uchinchi shaxs foydasiga shartnomada u huquqidan foydalanish niyatini bildirgach, taraflar shartnomani uning roziligisiz bekor qila yoki o‘zgartira olmaydi, qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa.",
+    "s": "FK 362-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Ustaxona yetkazib beruvchi bilan uch yillik loy yetkazib berish shartnomasi tuzdi; unda xom ashyo narxi oshishi xavfi to‘liq yetkazib beruvchi zimmasida ekani yozilgan. Bir yildan so‘ng narxlar ikki barobar oshdi. Yetkazib beruvchi holatlar jiddiy o‘zgarganini aytib, sudga shartnomani o‘zgartirish talabi bilan murojaat qildi. Sud qanday yo‘l tutishi kerak?",
+    "o": [
+     "Narx oshgani uchun shartnomani albatta o‘zgartiradi",
+     "Shartnomani bekor qilib, xarajatlarni teng taqsimlaydi",
+     "Ishni ko‘rmasdan da’vo arizasini qaytaradi",
+     "Rad etadi: bu xavf shartnomada yetkazib beruvchiga yuklangan"
+    ],
+    "c": 3,
+    "e": "Holatlar jiddiy o‘zgarishi asosida o‘zgartirish uchun xavf shartnoma yoki ish muomalasi odatlariga ko‘ra manfaatdor taraf zimmasida bo‘lmasligi shart. Bu yerda xavfni yetkazib beruvchi o‘z zimmasiga olgan.",
+    "s": "FK 383-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "15-bob. «Unutish» taklifi solingan jild",
+   "intro": "S.O. g‘oyib bo‘lganining ertasiga D.A.ning yuristi N.Q.ga qalin jild yubordi: unda «Bozorchi» bilan yangi hamkorlik shartnomasi loyihasi, muzey uchun alohida band va «eski nizolarni unutish» taklifi bor edi. M.R. jildni B.T.ning kutubxonasiga olib keldi, ustoz esa ko‘zoynagini taqib: «Har bir vergulni shartnoma qoidalari bilan tekshiramiz», dedi. Shu payt J.K. jonli efirda «Bozorchi» barcha kulollarga yangi shartlarni majburan tiqishtirayotganini da’vo qilardi. N.Q. ikkilanardi: imzolasa — ustaxonasi saqlanadi, imzolamasa — platformadan butunlay chetlatilishi mumkin edi.",
+   "outro": "Jildning eng so‘nggi sahifasida, ilova ostida, M.R. tanish dastxatni ko‘rdi: «Kelishuv ijrosini kafolatlayman — S.O.», sanasi esa uning g‘oyib bo‘lgan kunidan bir kun keyin edi.",
+   "qs": [
+    {
+     "q": "D.A.ning yuristi faqat N.Q.ga yo‘llagan xatida mahsulot, miqdor va narxni aniq ko‘rsatib, «rozi bo‘lsangiz, shartnoma tuzilgan sanaladi» deb yozgan. Bu xat qanday baholanadi?",
+     "o": [
+      "Oferta",
+      "Oferta qilishga taklif",
+      "Dastlabki shartnoma",
+      "Qo‘shilish shartnomasi"
+     ],
+     "e": "Bir yoki bir necha aniq shaxsga yo‘llangan, yetarli darajada aniq, shartnoma tuzish niyatini ifodalovchi va muhim shartlarni o‘z ichiga olgan taklif oferta hisoblanadi.",
+     "s": "FK 367-m."
+    },
+    {
+     "q": "Xatda aksept uchun 10 kun muddat berilgan. N.Q. yozma javob qaytarmay, 7-kuni ko‘zalarni xatda ko‘rsatilgan omborga jo‘natdi. Bu harakat qanday baholanadi?",
+     "o": [
+      "Aksept hisoblanadi",
+      "Yangi oferta hisoblanadi",
+      "Huquqiy ahamiyatga ega emas",
+      "Faqat yozma tasdiq bilan aksept bo‘ladi"
+     ],
+     "e": "Oferta olgan shaxsning aksept uchun belgilangan muddatda ofertadagi shartlarni bajarishga doir harakatlari (tovarni jo‘natish, haq to‘lash va h.k.) aksept hisoblanadi.",
+     "s": "FK 370-m."
+    },
+    {
+     "q": "Muzokarada N.Q. yozma ravishda: «Qadoqlash usuli kelishilmasa, shartnoma tuzmayman», dedi. Qonunda bu shart muhim deb ko‘rsatilmagan. Uning maqomi qanday?",
+     "o": [
+      "Muhim shartga aylanadi",
+      "Oddiy shart bo‘lib qoladi",
+      "Dispozitiv norma bilan to‘ldiriladi",
+      "Faqat sud qarori bilan muhim bo‘ladi"
+     ],
+     "e": "Taraflardan birining arizasiga ko‘ra kelishib olinishi zarur bo‘lgan shartlar ham muhim shartlar hisoblanadi; ular kelishilmaguncha shartnoma tuzilmaydi.",
+     "s": "FK 364-m."
+    },
+    {
+     "q": "Taraflar bitta hujjat tuzmasdan, imzolangan matnlarni elektron pochta orqali almashib, jo‘natuvchini aniq belgilagan holda kelishdi. Yozma shakl talabi qanday baholanadi?",
+     "o": [
+      "Yozma shaklga rioya etilgan",
+      "Shakl buzilgan, kelishuv haqiqiy emas",
+      "Faqat notarial tasdiq bilan yozma bo‘ladi",
+      "Og‘zaki shartnoma sanaladi"
+     ],
+     "e": "Yozma shartnoma bitta hujjat bilan ham, taraf ekanini aniqlash imkonini beruvchi aloqa vositalari, jumladan elektron vositalar orqali hujjatlar almashish yo‘li bilan ham tuziladi.",
+     "s": "FK 366-m."
+    },
+    {
+     "q": "Loyiha bitta hujjatda ko‘zalarni sotish, ularni omborda saqlash va platforma nomidan xaridor qidirish shartlarini birlashtirgan. Bunday shartnomaga qanday qoidalar qo‘llanadi?",
+     "o": [
+      "Har bir qismiga tegishli shartnoma qoidalari",
+      "Faqat oldi-sotdi shartnomasi qoidalari",
+      "Faqat saqlash shartnomasi qoidalari",
+      "Hech qaysi, chunki qonunda bunday tur yo‘q"
+     ],
+     "e": "Bu aralash shartnoma: kelishuv yoki uning mohiyatidan boshqacha tartib anglashilmasa, unga tegishli qismlarda elementlari mavjud shartnomalar qoidalari qo‘llanadi.",
+     "s": "FK 354-m."
+    },
+    {
+     "q": "Shartnoma imzolangach, kulolchilik mahsulotini majburiy sertifikatlash haqida imperativ qonun qabul qilindi. Unda avvalgi shartnomalar haqida hech narsa deyilmagan. Shartnoma shartlari-chi?",
+     "o": [
+      "O‘z kuchini saqlab qoladi",
+      "Avtomatik ravishda qonunga moslashadi",
+      "Shartnoma o‘z-o‘zidan bekor bo‘ladi",
+      "Sud qarorigacha to‘xtatib turiladi"
+     ],
+     "e": "Shartnoma tuzilgandan keyin qabul qilingan imperativ qonun, agar uning amali avval tuzilgan shartnomalarga tatbiq etilishi belgilanmagan bo‘lsa, shartnoma shartlariga ta’sir qilmaydi.",
+     "s": "FK 4-m. 4-q."
+    },
+    {
+     "q": "Imzolangan shartnomada narx qat’iy belgilangan. Bir oydan so‘ng D.A. «xom ashyo qimmatladi» deb narxni bir tomonlama oshirmoqchi. Bunga qachon yo‘l qo‘yiladi?",
+     "o": [
+      "Shartnoma yoki qonunda nazarda tutilgan hollarda",
+      "Inflyatsiya 10 foizdan oshgan taqdirda",
+      "Xom ashyo narxi o‘sganini hujjat bilan isbotlasa",
+      "Har qanday holda, oldindan xabardor qilinsa"
+     ],
+     "e": "Shartnoma tuzilgandan keyin narxni o‘zgartirishga faqat shartnomada, qonunda yoki qonunda belgilangan tartibda nazarda tutilgan hollarda va shartlar asosida yo‘l qo‘yiladi.",
+     "s": "FK 356-m."
+    },
+    {
+     "q": "N.Q. bilan «Bozorchi» o‘rtasidagi eski shartnoma muddati tugagan. D.A.: «Muddat o‘tdi — kechiktirilgan yetkazib berishlar uchun javob bermaymiz», deydi. Bu to‘g‘rimi?",
+     "o": [
+      "Yo‘q, muddat tugashi javobgarlikdan ozod qilmaydi",
+      "Ha, muddat tugashi bilan barcha majburiyat so‘nadi",
+      "Ha, agar talab muddat ichida yozilmagan bo‘lsa",
+      "Faqat neustoyka bo‘yicha javobgarlik saqlanadi"
+     ],
+     "e": "Shartnomaning amal qilish muddati tugashi taraflarni shartnomani buzganlik uchun javobgarlikdan ozod qilmaydi.",
+     "s": "FK 357-m."
+    },
+    {
+     "q": "«Bozorchi» saytida har bir murojaat etgan sotuvchiga bir xil shartda do‘kon ochish xizmati taklif etiladi. Bo‘sh joy bo‘la turib, platforma N.Q. bilan shartnoma tuzishni rad etdi. Bu qanday baholanadi?",
+     "o": [
+      "Yo‘l qo‘yilmaydi, bu ommaviy shartnoma",
+      "Qonuniy, chunki shartnoma erkinligi bor",
+      "Qonuniy, agar sababi yozma ko‘rsatilsa",
+      "Faqat hokimlik ruxsati bilan mumkin"
+     ],
+     "e": "Tijorat tashkilotining har bir murojaat etuvchiga ko‘rsatadigan xizmati bo‘yicha shartnoma ommaviydir; imkon bo‘la turib, uni tuzishdan bosh tortishga yo‘l qo‘yilmaydi.",
+     "s": "FK 358-m."
+    },
+    {
+     "q": "Platforma shartlari faqat standart elektron shaklda berilgan, sotuvchi ularni o‘zgartira olmaydi — faqat «Qabul qilaman» tugmasini bosadi. Bunday shartnoma qanday nomlanadi?",
+     "o": [
+      "Qo‘shilish shartnomasi",
+      "Ommaviy oferta",
+      "Namunaviy shartnoma",
+      "Aralash shartnoma"
+     ],
+     "e": "Shartlari bir taraf tomonidan formulyar yoki boshqa standart shaklda belgilanib, ikkinchi taraf faqat unga butunlay qo‘shilish yo‘li bilan qabul qiladigan shartnoma shunday ataladi.",
+     "s": "FK 360-m."
+    },
+    {
+     "q": "Loyihaga ko‘ra «Bozorchi» N.Q.ga emas, to‘g‘ridan-to‘g‘ri muzeyga 200 million so‘m to‘laydi. Muzey bu huquqdan foydalanish niyatini platformaga bildirdi. Endi taraflar bu bandni o‘zgartira oladimi?",
+     "o": [
+      "Faqat muzeyning roziligi bilan",
+      "Ha, ikki taraf kelishsa yetarli",
+      "Faqat sud qarori bilan",
+      "Hech qanday holda o‘zgartirib bo‘lmaydi"
+     ],
+     "e": "Uchinchi shaxs qarzdorga o‘z huquqidan foydalanish niyatini bildirgach, qonun yoki shartnomada boshqacha tartib bo‘lmasa, taraflar shartnomani uning roziligisiz o‘zgartira olmaydi.",
+     "s": "FK 362-m."
+    },
+    {
+     "q": "Loyihadagi «yetkazib berish o‘z vaqtida amalga oshiriladi» degan iborani taraflar turlicha tushunmoqda. Sud uni sharhlashda birinchi navbatda nimaga tayanadi?",
+     "o": [
+      "So‘z va iboralarning tom ma’nosiga",
+      "Kuchsizroq tarafning talqiniga",
+      "Loyihani tayyorlagan tarafning talqiniga",
+      "Ish bo‘yicha guvohlar ko‘rsatmasiga"
+     ],
+     "e": "Sud shartnomani sharhlashda undagi so‘z va iboralarning tom ma’nosini hisobga oladi; noaniq bo‘lsa, ular boshqa shartlar va butun shartnoma mazmuni bilan qiyoslanadi.",
+     "s": "FK 363-m."
+    },
+    {
+     "q": "B.T.: «Platforma ko‘zalaringni bir yil vitrinaga chiqarmasa, sen shartnomadan kutganingdan ancha mahrum bo‘lasan», dedi. Bunday buzilish qanday ahamiyatga ega?",
+     "o": [
+      "Sud tartibida bekor qilish asosi bo‘ladi",
+      "Faqat neustoyka undirish asosi bo‘ladi",
+      "Shartnoma o‘z-o‘zidan bekor bo‘ladi",
+      "Hech qanday huquqiy oqibat tug‘dirmaydi"
+     ],
+     "e": "Tarafni shartnoma tuzishda umid qilishga haqli bo‘lgan narsadan ancha mahrum qiladigan zarar keltirgan buzilish jiddiy hisoblanadi va sud orqali bekor qilishga asos bo‘ladi.",
+     "s": "FK 382-m."
+    },
+    {
+     "q": "J.K. efirda so‘radi: «Ombor kutilmaganda yopilsa, sud shartnomani qayta yozib bera oladimi?» Vaziyat jiddiy o‘zgarganda sud odatda qanday qaror qiladi?",
+     "o": [
+      "Bekor qiladi, o‘zgartirish — istisno holda",
+      "Har doim shartlarni yangi vaziyatga moslaydi",
+      "Faqat ijro muddatini uzaytiradi",
+      "Da’voni ko‘rmasdan qoldiradi"
+     ],
+     "e": "Vaziyat jiddiy o‘zgarganda shartnoma sud tomonidan bekor qilinadi; o‘zgartirish faqat bekor qilish jamoat manfaatlariga zid yoki zarari ancha katta bo‘ladigan istisno hollarda mumkin.",
+     "s": "FK 383-m."
+    },
+    {
+     "q": "Shartnoma bekor qilingach, D.A. N.Q.dan bekor qilishgacha to‘langan pulni qaytarishni talab qildi, ko‘zalar esa allaqachon yetkazilgan edi. Qonun va kelishuvda maxsus qoida yo‘q. Talab asoslimi?",
+     "o": [
+      "Yo‘q, bajarilgan narsa qaytarilmaydi",
+      "Ha, bekor qilish barcha to‘lovlarni qaytaradi",
+      "Ha, lekin faqat to‘lovning yarmi",
+      "Faqat foizlari bilan birga qaytariladi"
+     ],
+     "e": "Qonun yoki taraflar kelishuvida boshqacha tartib bo‘lmasa, taraflar majburiyat bekor qilingunga qadar bajarilgan narsalarni qaytarishni talab qila olmaydi.",
+     "s": "FK 385-m."
+    }
+   ]
+  }
+ }
+}

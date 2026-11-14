@@ -1,0 +1,360 @@
+{
+ "mission": "m01",
+ "q": {
+  "m01a_0": {
+   "t": "According to the director's statement, R.X. is in hospital. If another measure of legal influence is applied to R.X. instead of punishment, the ban on causing suffering and humiliation does not cover it, since it concerns punishment only.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. CC Art. 7(1): \"punishment and other measures of legal influence\" do not aim to cause physical suffering or to humiliate human dignity. The ban expressly covers other measures as well, not only punishment."
+  },
+  "m01a_1": {
+   "t": "[[No one]] may be held liable for [[a similar]] crime [[twice]] — therefore J.E. is not liable again for the [[2018]] theft.",
+   "iz": "Erroneous fragment — \"a similar\". CC Art. 8(2): no one may be held liable twice for \"one and the same\" crime. Liability for a similar act (e.g. a new theft) is not barred; J.E. is protected only from being held liable again for the 2018 theft itself."
+  },
+  "m01a_2": {
+   "t": "A.K.'s admin token was used and he flew to Istanbul. On the basis of these two facts, the investigator may declare A.K. guilty without a court judgment.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. No one may be found guilty of committing a crime except by a court judgment (CC Art. 4(2)); a person is liable only for acts in which guilt has been established in the manner prescribed by law (CC Art. 9). Use of the token is not proof of guilt."
+  },
+  "m01a_3": {
+   "t": "Under CC Art. 4, [[part 2]], without a [[prosecutor's decision]] no one may be found [[guilty]] of committing a crime; this rule applies [[fully]] to A.K. as well.",
+   "iz": "Wrong fragment: \"prosecutor's decision\". CC Art. 4(2): no one may be found guilty except by a \"court judgment\". Only a court judgment establishes guilt: not a prosecutor, not an investigator, not a Telegram channel."
+  },
+  "m01a_4": {
+   "t": "J.E. was convicted of theft in 2018. Therefore, examining his conduct in the warehouse clash of 03.02.2026 violates the prohibition on being held liable twice.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. CC Art. 8(2) only prohibits double liability for \"one and the same crime\". The incident of 03.02.2026 is a new act, different from the 2018 theft; examining it does not contradict the prohibition."
+  },
+  "m01a_5": {
+   "t": "Persons who have committed a crime are equal before the law regardless of [[age]], [[sex]], [[nationality]] and [[social status]]; the fact that Sh.A. is the nephew of the deputy hokim does not affect this either.",
+   "iz": "Wrong fragment: \"age\". CC Art. 5 (2024 wording) lists sex, race, nationality, language, religion, beliefs, social origin and social status; age is not on this list, and age has its own separate legal significance for liability (CC Art. 17)."
+  },
+  "m01a_6": {
+   "t": "Sh.A. is the nephew of the deputy district hokim. Under CC Art. 5, the relative's position gives Sh.A. no extra rights or privileges compared with other persons in the case.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 5: persons who have committed crimes have the same rights and duties and are equal before the law regardless of social origin or social status."
+  },
+  "m01a_7": {
+   "t": "The demand in the director's report relies on the rule: if [[the elements of a crime]] are established in a person's act, [[every]] such person [[must]] be held liable; this is the principle of [[justice]].",
+   "iz": "Wrong fragment: \"justice\". CC Art. 10 is the principle of inevitability of liability: \"Every person in whose act the elements of a crime have been established shall be held liable\". Justice is CC Art. 8."
+  },
+  "m01a_8": {
+   "t": "Criminal legislation consists of the Criminal Code and Presidential decrees, so a decree may also determine the criminality of the act in the NurPay case.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. CC Art. 1: criminal legislation is based on the Constitution and the generally recognised norms of international law and \"consists of this Code\". Criminality and punishability are determined only by the CC (CC Art. 4(1))."
+  },
+  "m01a_9": {
+   "t": "If R.X. is found guilty, the punishment imposed on him must correspond to [[the gravity of the crime]], [[the degree of guilt]] and [[the financial situation]] of the person; this is a requirement of CC [[Art. 8]](1).",
+   "iz": "Wrong fragment: \"the financial situation\". CC Art. 8(1): punishment must correspond to the gravity of the crime, the degree of guilt and the \"degree of social danger\" of the person, i.e. it must be just."
+  },
+  "m01b_0": {
+   "t": "On 04.02.2026 the \"Qarshi Xabar\" channel called A.K. a \"thief\" by his full name and demanded that he be jailed at once (48 300 views). Which CC rule does this post directly contradict?",
+   "o": [
+    "CC Art. 8(2): no double liability for one and the same crime",
+    "CC Art. 7(1): punishment does not aim at suffering or humiliation",
+    "CC Art. 4(2): no one is found guilty of a crime without a court judgment",
+    "CC Art. 10: every person whose act contains the elements is held liable"
+   ],
+   "iz": "CC Art. 4(2): no one may be found guilty of a crime and unlawfully punished without a court judgment. The channel declares A.K. a \"thief\" without any judgment and demands his jailing; Art. 8(2), Art. 7(1) and Art. 10 are not what this demand concerns."
+  },
+  "m01b_1": {
+   "t": "A.K. boarded the Tashkent–Istanbul flight on 02.02.2026 at 23:40 (no internet on board), while the transfers began on 03.02.2026 at 01:12. The channel relies only on the fact that his token was used. Which conclusion is correct?",
+   "o": [
+    "Use of the token is not yet guilt: guilt must be proven in the lawful manner",
+    "As the token owner, A.K. must prove his own innocence himself",
+    "As the head, A.K. is liable for any transfer made in the system",
+    "Since A.K. was on the flight, he is at once deemed uninvolved"
+   ],
+   "iz": "CC Art. 9: a person is liable only for socially dangerous acts for which his guilt has been established in the manner prescribed by law. The token is not proof of guilt and A.K. need not prove his innocence; liability \"for the post\" contradicts Art. 9. The flight alibi is a fact to be checked, not a ground to close the case unchecked."
+  },
+  "m01b_2": {
+   "t": "The director's report mentions a clash between J.E. and R.X. The investigator said: \"R.X. was seriously injured himself; even if it is confirmed that he intentionally caused J.E. grave bodily harm, we will not pursue the case against him\". Which principle does this contradict?",
+   "o": [
+    "CC Art. 7: principle of humanism",
+    "CC Art. 5: principle of equality before the law",
+    "CC Art. 9: principle of liability for guilt",
+    "CC Art. 10: inevitability of liability"
+   ],
+   "iz": "CC Art. 10: every person in whose act the elements of a crime are established must be held liable. R.X.'s injury does not cancel this duty; humanism (CC Art. 7) concerns the aim and measure of punishment and gives no ground to waive liability."
+  },
+  "m01b_3": {
+   "t": "Investigator K. Hamidov is preparing an official reply to the channel's post and wants to cite the principles listed in CC Art. 3. Which of the following is not named on the CC Art. 3 list?",
+   "o": [
+    "principle of the presumption of innocence",
+    "principle of inevitability of liability",
+    "equality of citizens before the law",
+    "principle of liability for guilt"
+   ],
+   "iz": "CC Art. 3 lists seven principles: legality, equality of citizens before the law, democracy, humanism, justice, liability for guilt, inevitability of liability. The \"presumption of innocence\" is not on this list by that name (its content is expressed in CC Art. 4(2))."
+  },
+  "m01b_4": {
+   "t": "If R.X. is found guilty, the director intends to ask for \"the harshest punishment for the damage caused to the company\". Under the law, what punishment should be imposed on R.X.?",
+   "o": [
+    "The harshest penalty in the sanction, to frighten others",
+    "The penalty necessary and sufficient to reform and prevent",
+    "Any penalty of the type and size the victim company asks for",
+    "A penalty lasting until the company's loss is fully repaid"
+   ],
+   "iz": "CC Art. 7(2): a person is given the punishment necessary and sufficient for their correction and for preventing them from committing new crimes; a harsher punishment only when the purpose cannot be achieved by a milder measure (Art. 7(3)). The victim's demand is not a criterion of punishment."
+  },
+  "m01b_5": {
+   "t": "R.X. was convicted in 2022 and is now being examined over the warehouse incident of 03.02.2026. His defence lawyer, citing his client's previous conviction, asked for the case to be discontinued. Which conclusion is correct?",
+   "o": [
+    "The request is justified: under Art. 8 a previously convicted person is not liable again",
+    "The request is justified: because of the 2022 judgment, a new case is opened only with court permission",
+    "The request is unfounded: Art. 8(2) prohibits repeated liability only for one and the same crime",
+    "The request is unfounded: under Art. 10 the 2022 case is also reviewed together with the new case"
+   ],
+   "iz": "CC Art. 8(2) prohibits double liability for one and the same crime. The incident of 03.02.2026 is a new act, so examining it is lawful. Reviewing the 2022 case, on the contrary, would contradict Art. 8(2); Art. 10 does not require it."
+  },
+  "m01b_6": {
+   "t": "A comment on the channel's post: \"In international practice thieves like this get life imprisonment; let it be the same here\". Which assessment is correct?",
+   "o": [
+    "Under CC Art. 1, international practice applies directly and makes the sanction harsher",
+    "International norms apply directly only when punishing foreign nationals",
+    "If there is a gap in the CC, foreign practice is applied by the court by analogy",
+    "Criminality and punishment are determined only by the CC; international norms are its basis"
+   ],
+   "iz": "CC Art. 1: criminal legislation is based on the Constitution and the generally recognised norms of international law, but consists of this Code. CC Art. 4(1): criminality, punishability and other consequences are determined only by the CC; there is no punishment by analogy or by foreign practice."
+  },
+  "m01b_7": {
+   "t": "The channel called itself \"the voice of the public\" and wrote that A.K.'s fate should be decided by a \"people's court\". Mahalla activists also want to take part in the case. Under the law, in what may the public be involved?",
+   "o": [
+    "Putting guilt to a vote and preparing a draft judgment",
+    "In cases set by law, the work of reforming the offender",
+    "Choosing the type of penalty with the investigator and proposing it",
+    "Giving an opinion on ending or continuing the criminal case"
+   ],
+   "iz": "CC Art. 6: public associations, self-government bodies or collectives may be involved in reforming persons who committed crimes in cases provided by law. Guilt is established only by a court judgment (CC Art. 4(2)); choosing the penalty and ending the case are not powers of the public."
+  },
+  "m01c_0": {
+   "t": "The deputy district hokim asked the investigator to \"remove even from the list of witnesses\" his nephew Sh.A. and to close the case with the others, writing: \"I vouch for him\". Which statements are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "The request contradicts Art. 5: a relative's position gives no privilege whatsoever",
+    "If the elements are established in Sh.A.'s act, liability is mandatory under Art. 10",
+    "Under Art. 6, an official's guarantee is a ground for terminating the case",
+    "Under Art. 7, Sh.A. may be removed from the case because of his youth and future",
+    "Under Art. 9, Sh.A. is not involved in the case until his guilt is proven"
+   ],
+   "iz": "CC Art. 5: social status and origin do not affect equality before the law. CC Art. 10: every person whose act contains the elements must be held liable. CC Art. 6 is only about involvement in correction; Art. 7 concerns the purpose of punishment; Art. 9 does not prohibit examination, it only excludes liability for an unproven act."
+  },
+  "m01c_1": {
+   "t": "\"Qarshi Xabar\" post: \"A.K. has cleaned out NurPay! His admin token was used, and he has fled to Istanbul. He should be locked up even without a trial!\" A comment: \"His father is a big man, he'll get off anyway\". Which statements are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "The investigation cannot declare A.K. guilty on the basis of the post (Art. 4(2))",
+    "Use of the token proves A.K.'s guilt to the standard required by Art. 9",
+    "Under Art. 5, the fact that \"his father is a big man\" does not affect liability",
+    "Under Art. 6, 48 300 views as a public demand make the punishment harsher",
+    "Even if A.K. is guilty, under Art. 7 the punishment does not aim to degrade"
+   ],
+   "iz": "Correct: CC Art. 4(2) (no one is found guilty without a court judgment), CC Art. 5 (equality regardless of social origin), CC Art. 7(1) (punishment does not aim to degrade dignity). The token is not proof of guilt (CC Art. 9); CC Art. 6 gives the public no power to make punishment harsher."
+  },
+  "m01c_2": {
+   "t": "Director B. Olimov's report states that 3 840 000 000 UZS was transferred and that there was a clash between J.E. and R.X., and asks to \"identify the guilty and hold them liable\". Which approaches are consistent with the CC principles? (mark 2 or 3 correct answers)",
+   "o": [
+    "The acts of J.E. and R.X. are examined separately; if the elements exist, they are liable (Art. 10)",
+    "Both persons named in the report are deemed guilty on the basis of the report (Art. 4)",
+    "Since J.E. has a prior conviction, his guilt in this case is deemed proven (Art. 9)",
+    "Only a court judgment establishes guilt; the report does not replace it (Art. 4(2))",
+    "Since the damage is very large, under Art. 8 the punishment will be only the harshest"
+   ],
+   "iz": "CC Art. 10: every person whose act contains the elements is liable. CC Art. 4(2): only a court judgment establishes guilt. A prior conviction does not prove guilt in a new case (CC Art. 9); CC Art. 8(1) matches punishment to the gravity of the crime, the guilt and the danger of the person, not \"only the harshest\"."
+  },
+  "m01c_3": {
+   "t": "J.E. was convicted of theft in 2018 and fully served his sentence. How many times in total may J.E. be held criminally liable for this very 2018 theft? (number only)",
+   "iz": "CC Art. 8(2): no one may be held liable twice for one and the same crime. J.E. has already been held liable once for the 2018 theft; he cannot be held liable for it again together with the new case.",
+   "u": "times"
+  },
+  "m01c_4": {
+   "t": "R.X.'s defence lawyer, relying on the principle of humanism, says: \"If the purpose of punishment can be achieved by a milder measure, a harsher punishment is not imposed\". In which part of CC Art. 7 is this rule? (number only)",
+   "iz": "CC Art. 7(3): a harsher punishment may be imposed only if the purpose of punishment cannot be achieved through the milder measures provided for in the Special Part. Part 1 is the ban on suffering and degradation, part 2 is the \"necessary and sufficient\" punishment.",
+   "u": "part"
+  },
+  "m01c_5": {
+   "t": "Which piece of evidence contains a demand that contradicts the principle of equality before the law?",
+   "iz": "m01e3 — the deputy district hokim's letter: it asks to remove his nephew Sh.A. from the witness list and to close the case \"with the others\" — a demand for privilege based on office and kinship (CC Art. 5; CC Art. 10). The demand in m01e2 contradicts CC Art. 4(2); m01e1 asks for no privilege."
+  },
+  "m01c_6": {
+   "t": "Which piece of evidence contains a demand that directly contradicts the presumption of innocence?",
+   "iz": "m01e2 — the \"Qarshi Xabar\" channel post: A.K. is declared to have \"robbed\" NurPay without any judgment, and it says he \"should be jailed even without a trial\". CC Art. 4(2): no one may be found guilty without a court judgment. m01e1 is a request to identify the culprits; m01e3 is a demand for privilege (CC Art. 5)."
+  },
+  "m01c_7": {
+   "t": "In his letter the deputy hokim wrote \"I vouch for him\" and presents this as public participation. Which assessment is correct?",
+   "o": [
+    "The guarantee decides nothing: Art. 6 concerns a collective's role in reform",
+    "Under Art. 6 the guarantee is a ground to remove Sh.A. from the witness list",
+    "If approved by the mahalla, the guarantee is a ground to end the case (Art. 6)",
+    "Under Art. 6 the guarantee is a mandatory mitigating circumstance"
+   ],
+   "iz": "CC Art. 6: public associations, self-government bodies or collectives may be involved in the correction of persons who have committed crimes in cases provided by law. An official's personal guarantee does not settle the question of liability (CC Art. 5, Art. 10)."
+  },
+  "m01d_0": {
+   "t": "Assistant prosecutor: we found no specific article in the CC for the crypto exchange, so we will charge under a \"similar\" fraud article",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 4(1): the criminality and punishability of an act are determined only by the CC; criminal law may not be applied by analogy.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_1": {
+   "t": "Assistant prosecutor: the public demands it, so we will declare A.K. guilty without waiting for the investigation to end",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 4(2): no one may be found guilty of committing a crime except by a court judgment.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_2": {
+   "t": "The deputy hokim used his position to ask for a privilege for his nephew Sh.A. that differs from other persons in the case",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 5: persons are equal before the law regardless of social status and origin; a relative's position gives no privilege.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_3": {
+   "t": "Channel comment: \"His father is a big man\", i.e. a claim that, because of his family's social status, A.K. will be treated differently and more leniently than others",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 5: persons who have committed crimes are equal before the law regardless of social origin and social status.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_4": {
+   "t": "Assistant prosecutor: let us hold J.E. liable again for the 2018 theft as well, together with the new case",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 8(2) (justice): no one may be held liable twice for one and the same crime.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_5": {
+   "t": "Assistant prosecutor: as a lesson to others, let us request the harshest penalty in the sanction",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 8(1) (justice): punishment must correspond to the gravity of the crime, the degree of guilt and the degree of social danger of the person.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_6": {
+   "t": "Investigator: R.X. was seriously injured himself; even if it is confirmed that he intentionally caused J.E. grave bodily harm, we will not pursue the case against him",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 10: every person in whose act the elements of a crime have been established shall be held liable.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01d_7": {
+   "t": "Director's report: asks to identify the guilty for all acts committed during the night and to hold each of them liable",
+   "o": [
+    "Legality (Art. 4)",
+    "Equality (Art. 5)",
+    "Justice (Art. 8)",
+    "Inevitability (Art. 10)"
+   ],
+   "iz": "CC Art. 10 (inevitability of liability): every person whose act contains the elements must be held liable; the demand in the report relies on this principle.",
+   "ttl": "Sort each situation under the principle it directly concerns"
+  },
+  "m01z_0": {
+   "t": "The assistant prosecutor's proposals of 06.02.2026: 1) hold J.E. liable again for the 2018 theft; 2) assess the crypto exchange under a \"similar\" fraud article; 3) declare A.K. guilty without waiting for the investigation; 4) ask for the harshest punishment as a lesson. Which pairs (proposal — the norm it violates) are correct? (mark 2 or 3 correct answers)",
+   "o": [
+    "Proposal 1 — CC Art. 8(2) (double liability for one crime)",
+    "Proposal 2 — CC Art. 4(1) (criminality determined only by the CC)",
+    "Proposal 3 — CC Art. 8(1) (punishment proportionate to the crime)",
+    "Proposal 4 — CC Art. 7(3) (harsher only if a milder one is insufficient)",
+    "Proposal 4 — CC Art. 5 (equality before the law regardless of status)"
+   ],
+   "iz": "Proposal 1 violates CC Art. 8(2), proposal 2 violates CC Art. 4(1) (analogy is prohibited), proposal 4 violates CC Art. 7(3) (and Art. 8(1)). Proposal 3 is not about the measure of punishment — it contradicts CC Art. 4(2); proposal 4 grants no one a privilege, so it is not an equality issue (Art. 5)."
+  },
+  "m01z_1": {
+   "t": "On 06.02.2026 the assistant prosecutor made four proposals: 1) hold J.E. liable again for the 2018 theft; 2) since no article for the crypto exchange was found in the CC, charge under a \"similar\" fraud article; 3) declare A.K. guilty without waiting for the investigation; 4) ask for the harshest punishment as a lesson. How many of these proposals violate a requirement of CC Art. 8? (number only)",
+   "iz": "2: proposal 1 violates CC Art. 8(2) (twice for one and the same crime), proposal 4 violates CC Art. 8(1) (punishment must match the gravity of the crime, the guilt and the person's danger). Proposal 2 contradicts Art. 4(1) and proposal 3 Art. 4(2); they are not Art. 8 issues.",
+   "u": "proposals"
+  },
+  "m01z_2": {
+   "t": "Case materials: the director's report, the channel post calling A.K. a \"thief\", the deputy hokim's letter about removing his nephew from the case, and the assistant prosecutor's proposals. In which way of continuing the case is the investigation team fully consistent with CC Art. 1–10?",
+   "o": [
+    "Sh.A. is questioned as a witness and, even if the elements exist, is released on the guarantee",
+    "A.K. is examined, but is not deemed guilty until his guilt is proven and without a court judgment",
+    "If no article is found for the crypto exchange, the closest article proposed by the prosecutor is applied",
+    "Since public pressure is strong, the harshest punishment is sought under Art. 7"
+   ],
+   "iz": "CC Art. 4(2) and CC Art. 9: A.K. may be found guilty only for guilt proven in the lawful manner and only by a court judgment. Release on a guarantee contradicts CC Art. 5 and Art. 10, analogy contradicts CC Art. 4(1), and the harshest punishment under pressure contradicts CC Art. 7(3)."
+  },
+  "m01z_3": {
+   "t": "Regarding F.T.'s conversion of the money into cryptocurrency, the assistant prosecutor said: \"We found no specific article in the CC, so we will charge under a similar fraud article\"; meanwhile, the public demands a quicker charge. What is the correct approach under the CC?",
+   "o": [
+    "If there is a gap in the CC, the closest article is applied by analogy and the punishment is mitigated",
+    "Analogy may be applied only to grave crimes and with the consent of the court (CC Art. 10)",
+    "If the public demands it, the criminality of the act is determined by a Supreme Court Plenum resolution",
+    "An act is assessed under a CC article only if it is provided for by that very article"
+   ],
+   "iz": "CC Art. 4(1): the criminality, punishability and other legal consequences of an act are determined only by the CC. Hence there is liability only if the act precisely matches a specific article of the CC (e.g. legalisation, CC Art. 243); applying a \"similar\" article is prohibited."
+  }
+ },
+ "ev": {
+  "m01e1": {
+   "tur": "Report",
+   "sarlavha": "Report of the NurPay director",
+   "matn": "To the Kashkadarya Regional police department (IIB).\nOn the night of 03.02.2026, from 01:12 to 04:55, a total of 3 840 000 000 UZS was transferred without authorisation from the company system to 212 bank cards. On the same night a clash took place in our archive warehouse between the guard J.E. and the warehouse worker R.X.; R.X. is in hospital. I ask you to identify the guilty and hold them liable.\nDirector B. Olimov"
+  },
+  "m01e2": {
+   "tur": "Screenshot",
+   "sarlavha": "Post of the \"Qarshi Xabar\" Telegram channel",
+   "matn": "\"OFFICIAL: IT director Aziz Karimov has cleaned out NurPay! His admin token was used, and he himself has fled to Istanbul. A thief like this should be locked up even without a trial!\"\n👁 Viewed 48 300 times. From the comments: \"His father is a big man, he'll get off anyway\"."
+  },
+  "m01e3": {
+   "tur": "Letter",
+   "sarlavha": "Letter of the deputy district hokim to the investigator",
+   "matn": "To investigator K. Hamidov.\nMy nephew Sherzod Aliyev got caught up in this case by accident. He is young and has a future. I ask you to remove him even from the list of witnesses and to close the case with the others. I vouch for him.\nSignature."
+  },
+  "m01e4": {
+   "tur": "Internal correspondence",
+   "sarlavha": "Proposal of the assistant prosecutor",
+   "matn": "1) J.E. was convicted of theft in 2018 and served his sentence. Let us hold him liable again for that 2018 theft, together with the new case.\n2) We found no specific article in the CC for the crypto exchange, so we will charge under a \"similar\" fraud article.\n3) The public demands it: without waiting for the investigation to end, we will declare A.K. guilty.\n4) Ask for the harshest punishment, so that it serves as a lesson to others.\nAttachment: internal memo of NurPay management: \"Order is the shadow of freedom. L.N.\""
+  }
+ },
+ "case": {
+  "oldin": [
+   "This is the first day of the case.",
+   "You have been assigned to the investigation team.",
+   "Read the evidence; take your time."
+  ],
+  "vazifa": "Is the case proceeding lawfully? Check every demand and action against the CC principles (Art. 1–10)."
+ }
+}

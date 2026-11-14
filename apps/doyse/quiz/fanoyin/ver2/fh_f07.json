@@ -1,0 +1,895 @@
+{
+ "ok": false,
+ "why": "games: Kalitlar, izohlar va uzunliklar to‘g‘ri, takror yo‘q. Tuzatish: normasi aniq bo‘lgan joylarda manba qatori bo‘sh qolgan edi. Tasnifning 6 ta kartasiga «FK 154-m.» (da’vo muddatining o‘ta boshlashi) qo‘shildi. Duel 1 ga «FK 153-m.» (muddatni qo‘llash to‘g‘risidagi ariza), duel 2 ga «FK 151-m.» (maxsus da’vo muddatlari), duel 8 ga «FK 242-m.» (yetti kunlik muddat) yozildi. Qolgan matnlar o‘zgarishsiz.\noyin: 1) boron[1] almashtirildi: ikkinchi savol da’vo muddati tatbiq etilmaydigan talablarga bag‘ishlangan edi. Bu mavzu boron[0], juft[2] va mavjud savolda allaqachon bor. Bundan tashqari, «da’vo muddati-chi?» degan elliptik stem oldingi savolsiz tushunarsiz edi. Uning o‘rniga ishonchnoma muddati haqidagi yangi fakt berildi. 2) boron[5] izohida imlo xatosi bor edi: «aksentni» → «akseptni». 3) boron[7] savoli 116 belgi edi (ruxsat ≤110), qisqartirildi. 4) boron[8] savoli 113 belgi edi (ruxsat ≤110), qisqartirildi. 5) juft[1] dagi «12-fevralda boshlangan» iborasi muddat boshlanishi qoidasiga ko‘ra noaniq edi. «tuzilgan» deb tuzatildi va uchinchi chap tomon aniqlashtirildi. 6) mos[2] «Da’vo muddatini tiklash — uzrli sabab bilan o‘tkazilgan davrni sud e’tiborga olishi» 1-qism juftidagi juftlikni deyarli aynan takrorlardi. U «Muddat» atamasi bilan almashtirildi.\nquiz: 1) 2-savol (yengib bo‘lmaydigan kuch da’vo muddatini to‘xtatib turadi) 1-qismdagi to‘xtatib turish savoli, juft va syujet savollarini takrorlagan. U kafolat muddati haqidagi yangi savolga almashtirildi (l=1, c=0). 2) 3-savol (sana bilan belgilangan muddat — vaqtning muayyan lahzasi) 1-qismdagi «sana / davr / voqea» savoli va juftini takrorlagan. U muddati belgilanmagan majburiyatni yetti kunda bajarish haqidagi yangi savolga almashtirildi (l=2, c=3). 3) 10-tasdiq (muddatni qonun, bitim yoki sud belgilaydi) 1-qismdagi manbaga ko‘ra tasniflash juftini takrorlagan. U majburiyatni muddatidan oldin bajarish haqidagi yangi tasdiqqa almashtirildi (l=1, To‘g‘ri). 4) Qolgan kalitlar FK normalariga mos. Sanalar tekshirildi: 28.02.2027 — yakshanba, demak 1-mart to‘g‘ri. Turlar soni 9/4/2, qiyinlik 5/6/4, to‘g‘ri javob o‘rinlari turlicha. 5) Modda raqamlari aniq tasdiqlanmagani uchun s maydonlari bo‘sh qoldirildi: noaniq manba yozilmadi.\nsyujet: 1) 2- va 3-savol: e’tiroz va shikoyat muddatlari ma’muriy tartib-taomillar qonunchiligi bilan tartibga solinadi, FK bilan emas. Vaziyatlar fuqarolik-huquqiy muddatlarga almashtirildi: pretenziyaga javob va nuqson haqida xabar berish. Sanalar va kalitlar saqlandi. 2) 4-savol: «oxirgi kun suriladi» degan to‘g‘ri variant shartsiz va noaniq edi. U «Barcha kalendar kunlar sanaladi» deb aniqlashtirildi, variant uzunliklari tenglashtirildi. 3) 8-savol: moratoriy muddatni faqat da’vo muddatining oxirgi olti oyida yuzaga kelsa yoki davom etsa to‘xtatadi. Bu shart savol matniga qo‘shildi, izoh moslashtirildi. 4) 9-savol: ortiqcha «regress» so‘zi olib tashlandi. 5) 10-savol: kafil to‘lagach kreditor huquqlari unga o‘tadi (subrogatsiya), shuning uchun «regress» kaliti munozarali edi. Vaziyat solidar qarzdorning regress talabiga almashtirildi. Javobgar «Bozorchi» deb ko‘rsatildi, chunki qarzdor D.A. shaxsan emas. 6) 11-savol: talab qilingunga qadar berilgan qarzni qaytarish muddatini qonun 30 kun deb belgilaydi, kreditor bergan 10 kun bilan kalit noaniq edi. Muhlat shartnomada kelishilgan deb tuzatildi. 7) 13-savol: stem tabiiylashtirildi («Ish yuzasidan» olib tashlandi). Qolgan savollar, kalitlar, manbalar, intro va outro qoidalarga mos.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda da’vo muddati qaysi paytdan o‘ta boshlaydi?",
+     "cats": [
+      "Huquq buzilganini bilgan yoki bilishi lozim bo‘lgan kundan",
+      "Ijro muddati tugaganidan keyin",
+      "Talab qilish huquqi paydo bo‘lgan yoki berilgan muhlat tugagan paytdan",
+      "Asosiy majburiyat bajarilgan paytdan"
+     ],
+     "cards": [
+      {
+       "t": "A. Qo‘shnining quvuri yorilib, A.ning xonadoni shiftini buzdi; A. bu haqda ta’tildan qaytgan kuni bildi.",
+       "c": 0,
+       "e": "Maxsus boshlanish payti belgilanmagan zarar talabida muddat shaxs o‘z huquqi buzilganini bilgan yoki bilishi lozim bo‘lgan kundan o‘tadi.",
+       "s": "FK 154-m."
+      },
+      {
+       "t": "A. Shoira J.ning she’rlari ruxsatsiz to‘plamga kiritilgan; u bu haqda kitob do‘konida tasodifan bilib qoldi.",
+       "c": 0,
+       "e": "Ruxsatsiz foydalanish haqida muallif xabar topgan kun — huquq buzilganini bilgan kun, da’vo muddati shundan boshlanadi.",
+       "s": "FK 154-m."
+      },
+      {
+       "t": "A. Qarz shartnomasiga ko‘ra B. pulni 2026-yil 1-iyungacha qaytarishi kerak edi, ammo qaytarmadi.",
+       "c": 1,
+       "e": "Ijro muddati aniq belgilangan majburiyatda da’vo muddati shu muddat tugaganidan keyin o‘ta boshlaydi.",
+       "s": "FK 154-m."
+      },
+      {
+       "t": "A. Ijara shartnomasiga ko‘ra E. haqni har oyning 5-sanasigacha to‘lashi lozim edi; aprel uchun to‘lov qilinmadi.",
+       "c": 1,
+       "e": "Har bir davriy to‘lov bo‘yicha da’vo muddati alohida, shu to‘lovning ijro muddati tugagach o‘ta boshlaydi.",
+       "s": "FK 154-m."
+      },
+      {
+       "t": "A. V. do‘stiga qaytarish sanasini ko‘rsatmay qarz berdi, so‘ng pulni so‘rab, qaytarish uchun yana bir oy vaqt berdi.",
+       "c": 2,
+       "e": "Talab qilib olinadigan majburiyatda muddat kreditor talab qilish huquqiga ega bo‘lgan paytdan, qarzdorga imtiyozli muddat berilgan bo‘lsa — u tugagach boshlanadi.",
+       "s": "FK 154-m."
+      },
+      {
+       "t": "A. Avtokorxona haydovchisi aybi bilan yetkazilgan zararni jabrlanuvchiga to‘ladi va endi summani haydovchidan undirmoqchi.",
+       "c": 3,
+       "e": "Bu regress talabi: da’vo muddati korxona jabrlanuvchi oldidagi asosiy majburiyatni bajargan paytdan o‘ta boshlaydi.",
+       "s": "FK 154-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Muddat turini uning mazmuni bilan moslang",
+     "pairs": [
+      [
+       "Sotuvchi tovar sifati uchun javobgar bo‘ladigan davr",
+       "Kafolat muddati"
+      ],
+      [
+       "U o‘tgach oziq-ovqat mahsuloti foydalanishga yaroqsiz sanaladi",
+       "Yaroqlilik muddati"
+      ],
+      [
+       "Ishlab chiqaruvchi tovardan xavfsiz foydalanishni ta’minlaydigan davr",
+       "Xizmat muddati"
+      ],
+      [
+       "Qarzdor majburiyatni bajarishi lozim bo‘lgan vaqt",
+       "Ijro muddati"
+      ]
+     ],
+     "e": "Kafolat, yaroqlilik va xizmat muddatlari tovar sifati bilan bog‘liq turli maqsadlarga xizmat qiladi; ijro muddati esa majburiyat qachon bajarilishini belgilaydi.",
+     "s": ""
+    },
+    {
+     "title": "Da’vo muddatiga daxldor tushunchani toping",
+     "pairs": [
+      [
+       "Majburiyatlar bajarilishining qonun asosida vaqtincha kechiktirilishi",
+       "Moratoriy"
+      ],
+      [
+       "Majburiyatni bajargan shaxsning asosiy qarzdordan qaytarib undirishi",
+       "Regress talabi"
+      ],
+      [
+       "Talab qilingan qarzni qaytarish uchun kreditor bergan qo‘shimcha vaqt",
+       "Imtiyozli muddat"
+      ],
+      [
+       "Kreditor talabining shartnoma asosida boshqa shaxsga o‘tkazilishi",
+       "Talabdan voz kechish (sessiya)"
+      ]
+     ],
+     "e": "Moratoriy da’vo muddatini to‘xtatib turadi, regress va imtiyozli muddat uning boshlanish paytiga ta’sir qiladi, sessiyada esa muddat o‘zgarmay davom etadi.",
+     "s": ""
+    }
+   ],
+   "duel": [
+    {
+     "q": "Nizodagi taraf da’vo muddatini qo‘llash haqidagi arizasini qaysi paytgacha bera oladi?",
+     "o": [
+      "Sud qaror chiqargunga qadar",
+      "Da’vo arizasi qabul qilingunga qadar",
+      "Birinchi sud majlisi boshlanguncha",
+      "Ijro varaqasi berilgunga qadar"
+     ],
+     "c": 0,
+     "e": "Da’vo muddati faqat nizodagi taraf arizasiga ko‘ra qo‘llaniladi va bunday ariza sud qaror chiqargunga qadar berilishi lozim.",
+     "s": "FK 153-m."
+    },
+    {
+     "q": "Umumiy da’vo muddati haqidagi qoidalar maxsus da’vo muddatlariga qanday tatbiq etiladi?",
+     "o": [
+      "Qonunda boshqacha bo‘lmasa, tatbiq etiladi",
+      "Hech qachon tatbiq etilmaydi",
+      "Taraflar kelishgandagina tatbiq etiladi",
+      "Faqat sud tashabbusi bilan tatbiq etiladi"
+     ],
+     "c": 0,
+     "e": "Maxsus (qisqartirilgan yoki uzaytirilgan) muddatlar umumiy qoidalarga bo‘ysunadi, faqat qonunning o‘zi istisno belgilashi mumkin.",
+     "s": "FK 151-m."
+    },
+    {
+     "q": "Muddat yuridik faktlarning qaysi turiga mansub?",
+     "o": [
+      "Hodisaga",
+      "Harakatga",
+      "Bitimga",
+      "Huquqbuzarlikka"
+     ],
+     "c": 0,
+     "e": "Muddat — vaqtning o‘tishi; u kishilar irodasiga bog‘liq bo‘lmagani uchun yuridik fakt sifatida hodisalar qatoriga kiradi.",
+     "s": ""
+    },
+    {
+     "q": "Fanda da’vo muddati muddatlarning qaysi guruhiga kiritiladi?",
+     "o": [
+      "Huquqni himoya qilish muddatlari",
+      "Huquqni amalga oshirish muddatlari",
+      "Majburiyatni bajarish muddatlari",
+      "Huquq vujudga kelish muddatlari"
+     ],
+     "c": 0,
+     "e": "Da’vo muddati buzilgan huquqni sud orqali majburan himoya qilish mumkin bo‘lgan davrdir, shu sabab himoya muddatlariga kiradi.",
+     "s": ""
+    },
+    {
+     "q": "Ko‘chmas mulkka ochiq, uzluksiz va vijdonan egalik qilgan fuqaro necha yildan so‘ng unga mulk huquqini oladi?",
+     "o": [
+      "15 yil",
+      "10 yil",
+      "5 yil",
+      "3 yil"
+     ],
+     "c": 0,
+     "e": "Egalik qilish muddati — huquq vujudga keltiruvchi muddat: ko‘chmas mulk uchun 15 yil, boshqa mol-mulk uchun 5 yil.",
+     "s": "FK 187-m."
+    },
+    {
+     "q": "Amal qilish muddati ko‘rsatilmagan ishonchnoma berilgan kundan boshlab qancha vaqt kuchda bo‘ladi?",
+     "o": [
+      "Bir yil",
+      "Uch yil",
+      "Olti oy",
+      "Besh yil"
+     ],
+     "c": 0,
+     "e": "Ishonchnoma muddati uch yildan oshmasligi kerak; muddat ko‘rsatilmagan bo‘lsa, u berilgan kundan bir yil davomida kuchda bo‘ladi.",
+     "s": "FK 139-m."
+    },
+    {
+     "q": "Shartnomada boshqacha kelishilmagan bo‘lsa, tovarning kafolat muddati qaysi paytdan o‘ta boshlaydi?",
+     "o": [
+      "Xaridorga topshirilgan paytdan",
+      "Ishlab chiqarilgan kundan",
+      "Shartnoma imzolangan kundan",
+      "Tovar haqi to‘langan kundan"
+     ],
+     "c": 0,
+     "e": "Kafolat muddati, agar shartnomada boshqacha nazarda tutilmagan bo‘lsa, tovar xaridorga topshirilgan paytdan boshlab hisoblanadi.",
+     "s": "FK 404-m."
+    },
+    {
+     "q": "Ijro muddati belgilanmagan, oqilona muddatda bajarilmagan majburiyatni qarzdor kreditor talabidan so‘ng qancha muddatda bajarishi lozim?",
+     "o": [
+      "Yetti kun ichida",
+      "O‘n kun ichida",
+      "Uch kun ichida",
+      "Bir oy ichida"
+     ],
+     "c": 0,
+     "e": "Qonun, shartnoma yoki majburiyat mohiyatidan boshqacha kelib chiqmasa, qarzdor kreditor talab qo‘ygan kundan e’tiboran yetti kun ichida bajarishi shart.",
+     "s": "FK 242-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Omonatchining bankdan omonatini qaytarishni talab qilishiga da’vo muddati qanday qo‘llaniladi?",
+     "o": [
+      "Umuman qo‘llanmaydi",
+      "Uch yillik muddat",
+      "Bir yillik muddat",
+      "Olti oylik muddat"
+     ],
+     "e": "Omonatchilarning bankka qo‘yilgan omonatlarini berish haqidagi talablari da’vo muddati tatbiq etilmaydigan talablar qatoriga kiradi.",
+     "s": "FK 163-m."
+    },
+    {
+     "q": "Ishonchnomada amal qilish muddati ko‘rsatilmagan bo‘lsa, u qancha vaqt kuchda bo‘ladi?",
+     "o": [
+      "Bir yil",
+      "Uch yil",
+      "Olti oy",
+      "Besh yil"
+     ],
+     "e": "Muddati ko‘rsatilmagan ishonchnoma berilgan kundan e’tiboran bir yil davomida o‘z kuchini saqlaydi.",
+     "s": "FK 139-m."
+    },
+    {
+     "q": "Ko‘char mol-mulkka vijdonan, ochiq va uzluksiz egalik qilgan fuqaro necha yildan so‘ng mulk huquqini oladi?",
+     "o": [
+      "Besh yil",
+      "Uch yil",
+      "O‘n yil",
+      "O‘n besh yil"
+     ],
+     "e": "Egalik qilish muddati bo‘yicha ko‘chmas mulkka 15 yil, boshqa mol-mulkka 5 yil talab etiladi; bu huquq hosil qiluvchi muddatdir.",
+     "s": "FK 187-m."
+    },
+    {
+     "q": "Topilma haqida xabar berilgach, egasi qancha vaqtda aniqlanmasa, topgan shaxs unga mulk huquqini oladi?",
+     "o": [
+      "Olti oy",
+      "Bir oy",
+      "Bir yil",
+      "Uch yil"
+     ],
+     "e": "Topilma haqida xabar berilganidan keyin olti oy ichida egasi aniqlanmasa yoki o‘zi talab qilmasa, topilma topgan shaxsning mulkiga o‘tadi.",
+     "s": "FK 193-m."
+    },
+    {
+     "q": "Merosga bo‘lgan huquq to‘g‘risidagi guvohnoma, qoida tariqasida, meros ochilgandan qancha vaqt o‘tib beriladi?",
+     "o": [
+      "Olti oy",
+      "Uch oy",
+      "Bir yil",
+      "Uch yil"
+     ],
+     "e": "Guvohnoma meros ochilgan kundan e’tiboran olti oy o‘tgach beriladi; boshqa merosxo‘rlar yo‘qligi ma’lum bo‘lsa, undan oldin ham berilishi mumkin.",
+     "s": "FK 1146-m."
+    },
+    {
+     "q": "Javob muddati ko‘rsatilgan oferta bo‘yicha shartnoma qaysi holatda tuzilgan hisoblanadi?",
+     "o": [
+      "Aksept shu muddatda olinganda",
+      "Aksept muddatdan keyin yuborilganda",
+      "Oferta yuborilgan zahoti",
+      "Javob istalgan paytda kelganda"
+     ],
+     "e": "Ofertada akseptlash muddati belgilangan bo‘lsa, shartnoma oferta yuborgan shaxs akseptni shu muddat ichida olgan taqdirda tuzilgan hisoblanadi.",
+     "s": "FK 372-m."
+    },
+    {
+     "q": "Qarzni qaytarish muddati shartnomada belgilanmagan bo‘lsa, qarz oluvchi uni qachon qaytaradi?",
+     "o": [
+      "Talabdan keyin 30 kun ichida",
+      "Talabdan keyin 7 kun ichida",
+      "Talab qilingan kuniyoq",
+      "Bir yil ichida"
+     ],
+     "e": "Muddat belgilanmagan qarz, boshqacha kelishilmagan bo‘lsa, qarz beruvchi talab qilgan kundan e’tiboran o‘ttiz kun ichida qaytarilishi lozim.",
+     "s": "FK 735-m. 2-q."
+    },
+    {
+     "q": "Ko‘chmas mulkdagi ulushni imtiyozli sotib olish uchun boshqa ishtirokchilarga qancha muddat beriladi?",
+     "o": [
+      "Bir oy",
+      "O‘n kun",
+      "Uch oy",
+      "Olti oy"
+     ],
+     "e": "Ishtirokchilar ko‘chmas mulk ulushini bir oy, ko‘char mulk ulushini o‘n kun ichida sotib olmasa, ulush begonaga sotilishi mumkin.",
+     "s": "FK 224-m. 3-q."
+    },
+    {
+     "q": "Kafillik muddatsiz berilgan bo‘lsa, kreditor kafilga qancha vaqtda da’vo qo‘ymasa, u bekor bo‘ladi?",
+     "o": [
+      "Bir yil",
+      "Olti oy",
+      "Uch yil",
+      "Ikki yil"
+     ],
+     "e": "Asosiy majburiyatni bajarish muddati kelgan kundan e’tiboran bir yil ichida kafilga da’vo qo‘yilmasa, kafillik bekor bo‘ladi.",
+     "s": "FK 298-m. 3-q."
+    },
+    {
+     "q": "Kafolat yoki yaroqlilik muddati belgilanmagan tovar nuqsoni haqida xaridor qachongacha talab qila oladi?",
+     "o": [
+      "Topshirilgandan 2 yil ichida",
+      "Topshirilgandan 6 oy ichida",
+      "Topshirilgandan 3 yil ichida",
+      "Topshirilgandan 1 oy ichida"
+     ],
+     "e": "Bunday nuqson oqilona muddatda, lekin tovar xaridorga topshirilgan kundan boshlab ikki yildan kechiktirmay aniqlanishi kerak.",
+     "s": "FK 410-m. 2-q."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Tovar sifatiga oid muddatni toping",
+     "pairs": [
+      [
+       "Shu davrda topilgan nuqson uchun sotuvchi javob beradi",
+       "Kafolat muddati"
+      ],
+      [
+       "Undan keyin mahsulotni iste’mol qilish xavfli sanaladi",
+       "Yaroqlilik muddati"
+      ],
+      [
+       "Ishlab chiqaruvchi tovar ishlashini ta’minlaydigan davr",
+       "Xizmat muddati"
+      ]
+     ]
+    },
+    {
+     "title": "Muddat qaysi kuni tugaydi?",
+     "pairs": [
+      [
+       "2026-yil 15-yanvarda tuzilgan, yarim yillik muddat",
+       "2026-yil 15-iyul"
+      ],
+      [
+       "2026-yil 12-fevralda tuzilgan, bir choraklik muddat",
+       "2026-yil 12-may"
+      ],
+      [
+       "2026-yil 2-aprelda (payshanba) tuzilgan, uch haftalik muddat",
+       "2026-yil 23-aprel"
+      ]
+     ]
+    },
+    {
+     "title": "Talabga qo‘llanadigan da’vo muddatini toping",
+     "pairs": [
+      [
+       "Qarzni qaytarish haqidagi oddiy talab",
+       "Uch yil"
+      ],
+      [
+       "Chek saqlovchining indossantlarga da’vosi",
+       "Olti oy"
+      ],
+      [
+       "Sha’n va qadr-qimmatni himoya qilish talabi",
+       "Muddat qo‘llanmaydi"
+      ]
+     ]
+    },
+    {
+     "title": "Qoidani muddatga oid tushuncha bilan moslang",
+     "pairs": [
+      [
+       "Sudga borishdan oldin kontragentga talab yo‘llash davri",
+       "Pretenziya muddati"
+      ],
+      [
+       "Muddati belgilanmagan majburiyatni bajarishga mos davr",
+       "Oqilona muddat"
+      ],
+      [
+       "Tugashi bilan shaxsda yangi huquq vujudga keladi",
+       "Huquq hosil qiluvchi muddat"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Umumiy da’vo muddati",
+     "b": "Alohida qoida yo‘q bo‘lsa, talablarga qo‘llanadigan uch yil",
+     "s": "FK 150-m."
+    },
+    {
+     "a": "Qisqartirilgan da’vo muddati",
+     "b": "Ayrim talablar uchun qonunda uch yildan kam belgilangan davr",
+     "s": "FK 151-m."
+    },
+    {
+     "a": "Muddat",
+     "b": "Huquqiy oqibatlar bog‘lanadigan vaqt davri yoki payt",
+     "s": ""
+    },
+    {
+     "a": "Kalendar sana",
+     "b": "Harakat bajarilishi lozim bo‘lgan aniq kun, oy va yil",
+     "s": ""
+    },
+    {
+     "a": "Huquqni amalga oshirish muddati",
+     "b": "Sub’ekt o‘ziga tegishli imkoniyatdan foydalana oladigan davr",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatdagi muddat qaysi turga kiradi?",
+     "cats": [
+      "Da’vo muddati",
+      "Preklyuziv muddat",
+      "Ijro muddati"
+     ],
+     "cards": [
+      {
+       "t": "A. pudrat shartnomasiga ko‘ra uyni 2027-yil 1-sentyabrgacha qurib, buyurtmachiga topshirishi shart.",
+       "c": 2,
+       "e": "Bu qarzdor majburiyatni bajarishi lozim bo‘lgan davr; u buzilgan huquqni sud orqali himoya qilish bilan emas, bajarish bilan bog‘liq.",
+       "s": ""
+      },
+      {
+       "t": "A. ijaraga olgan do‘koni uchun haqni har oyning 5-sanasigacha to‘lab borishi kerak.",
+       "c": 2,
+       "e": "Davriy to‘lovning har bir sanasi ijarachi o‘z majburiyatini bajarishi kerak bo‘lgan payt hisoblanadi.",
+       "s": ""
+      },
+      {
+       "t": "Yetkazib beruvchi A. shartnomaga ko‘ra tovar partiyasini har chorak boshida jo‘natishi lozim.",
+       "c": 2,
+       "e": "Partiyalarni jo‘natish davri majburiyatni bajarish tartibini belgilaydi, himoya muddati bilan aloqasi yo‘q.",
+       "s": ""
+      },
+      {
+       "t": "A. qarz pulini 2028-yil 15-iyungacha qaytarishni tilxatda yozib berdi.",
+       "c": 2,
+       "e": "Qaytarish sanasi — qarzdor bajarishi kerak bo‘lgan muddat; u o‘tgach, kreditorning himoya muddati boshlanadi.",
+       "s": ""
+      },
+      {
+       "t": "A. qaytarilmagan qarzni undirish uchun sudga murojaat qilmoqchi; qonun unga buning uchun uch yil beradi.",
+       "c": 0,
+       "e": "Huquqi buzilgan shaxsning sud orqali himoyalanish davri da’vo muddatidir; umumiy qoidada u uch yil.",
+       "s": "FK 150-m."
+      },
+      {
+       "t": "Kreditor A. kechikib sudga murojaat qildi; javobgar vaqt o‘tganini aytib, talabni rad etishni so‘radi.",
+       "c": 0,
+       "e": "Bu muddat sud tomonidan faqat nizodagi tarafning arizasiga ko‘ra qo‘llanadi — da’vo muddatining asosiy belgisi.",
+       "s": "FK 153-m."
+      },
+      {
+       "t": "Ijaraga beruvchi A. to‘lanmagan ijara haqini sud orqali undirish uchun berilgan uch yillik vaqtni o‘tkazib yubordi.",
+       "c": 0,
+       "e": "Gap majburiyatni bajarish emas, buzilgan huquqni sudda himoya qilish davri haqida; bu da’vo muddati.",
+       "s": ""
+      },
+      {
+       "t": "A.ga bir yilga ishonchnoma berilgan; muddat tugagach, u vakil sifatida bitim tuza olmaydi.",
+       "c": 1,
+       "e": "Muddat tugashi bilan vakolatning o‘zi so‘nadi va tiklanmaydi; huquqni bekor qiluvchi bunday muddat preklyuziv hisoblanadi.",
+       "s": ""
+      },
+      {
+       "t": "Kafillik muddati tugadi; kreditor A. endi kafildan qarzni talab qila olmaydi.",
+       "c": 1,
+       "e": "Muddat o‘tishi bilan kafillik majburiyatining o‘zi bekor bo‘ladi, sud uni tiklamaydi — bu preklyuziv muddat.",
+       "s": ""
+      },
+      {
+       "t": "Ofertada javob uchun 10 kun berilgan; A. rozilikni 15-kuni yubordi va shartnoma tuzilmadi.",
+       "c": 1,
+       "e": "Akseptlash muddati o‘tgach, oferta oluvchining shartnoma tuzish imkoniyati so‘nadi; bu huquqni so‘ndiruvchi muddat.",
+       "s": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Taraflar o‘zaro kelishuv bilan o‘zgartira olmaydigan muddatlar fanda qanday ataladi?",
+    "o": [
+     "Dispozitiv muddatlar",
+     "Shartnomaviy muddatlar",
+     "Imperativ muddatlar",
+     "Sud muddatlari"
+    ],
+    "c": 2,
+    "e": "Imperativ muddatlar qonunda qat’iy belgilanadi va taraflar xohishi bilan o‘zgarmaydi. Dispozitiv muddatlarni esa taraflar kelishuv bilan o‘zgartirishi mumkin.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Sotuvchi shu davr ichida aniqlangan tovar nuqsonlari uchun javob beradigan, shartnomada belgilangan muddat qanday ataladi?",
+    "o": [
+     "Kafolat muddati",
+     "Yaroqlilik muddati",
+     "Pretenziya muddati",
+     "Egalik qilish muddati"
+    ],
+    "c": 0,
+    "e": "Kafolat muddati ichida aniqlangan nuqsonlar uchun sotuvchi javob beradi. Yaroqlilik muddati esa tovar maqsadiga ko‘ra ishlatilishi mumkin bo‘lgan davrni bildiradi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Bajarish muddati belgilanmagan majburiyatni kreditor talab qildi. Boshqacha qoida bo‘lmasa, qarzdor uni qancha muddatda bajarishi kerak?",
+    "o": [
+     "O‘ttiz kun ichida",
+     "Uch kun ichida",
+     "O‘n kun ichida",
+     "Yetti kun ichida"
+    ],
+    "c": 3,
+    "e": "Bajarish muddati belgilanmagan majburiyatni qarzdor, agar darhol bajarish lozimligi kelib chiqmasa, kreditor talab qilgan kundan e’tiboran yetti kun ichida bajarishi lozim.",
+    "s": "FK 242-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Muayyan vaqt o‘tishi bilan sub’ektiv huquq paydo bo‘ladigan muddatlar (masalan, egalik qilish muddati tufayli mulk huquqini olish) fanda qanday ataladi?",
+    "o": [
+     "Huquqni bekor qiluvchi (so‘ndiruvchi) muddatlar",
+     "Huquq vujudga keltiruvchi muddatlar",
+     "Huquqni himoya qilish muddatlari",
+     "Pretenziya muddatlari"
+    ],
+    "c": 1,
+    "e": "Huquq vujudga keltiruvchi muddat o‘tishi bilan yangi huquq paydo bo‘ladi. Masalan, egalik qilish muddati tufayli mulk huquqi vujudga keladi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Qonunda belgilanadigan maxsus da’vo muddatlari umumiy da’vo muddatiga nisbatan qanday bo‘lishi mumkin?",
+    "o": [
+     "Umumiy muddatdan qisqa yoki uzoq",
+     "Faqat umumiy muddatdan qisqaroq bo‘lishi mumkin",
+     "Faqat umumiy muddatdan uzoq",
+     "Har doim aniq bir yilga teng"
+    ],
+    "c": 0,
+    "e": "Ayrim talablar uchun qonunda umumiy muddatga nisbatan qisqartirilgan yoki uzaytirilgan maxsus da’vo muddatlari belgilanishi mumkin.",
+    "s": "FK 151-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Kafil kreditorga qarzdor o‘rniga to‘lov qildi. Uning qarzdorga regress talabi bo‘yicha da’vo muddati qachondan o‘ta boshlaydi?",
+    "o": [
+     "Asosiy shartnoma tuzilgan kundan",
+     "Qarzdor muddatni o‘tkazgan kundan",
+     "Kafillik shartnomasi tuzilgan kundan",
+     "Asosiy majburiyat bajarilgan paytdan"
+    ],
+    "c": 3,
+    "e": "Regress majburiyatlari bo‘yicha da’vo muddati asosiy majburiyat bajarilgan paytdan o‘ta boshlaydi: kafil to‘lagach, unda qarzdorga talab qilish huquqi paydo bo‘ladi.",
+    "s": "FK 154-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Sudga murojaat qilishdan oldin nizoni qarzdorga talabnoma yuborish orqali hal etish uchun belgilangan muddat qanday ataladi?",
+    "o": [
+     "Kafolat muddati",
+     "Pretenziya muddati",
+     "Preklyuziv muddat",
+     "Yaroqlilik muddati"
+    ],
+    "c": 1,
+    "e": "Pretenziya muddati — qarzdorga talabnoma yuborish va unga javob berish uchun belgilangan, nizoni sudgacha hal qilishga xizmat qiladigan muddat.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Uch oylik muddat 2026-yil 30-noyabrda yuz bergan voqeadan boshlab hisoblanadi. 2027-yil 28-fevral yakshanbaga to‘g‘ri keladi. Muddat qaysi kuni tugaydi?",
+    "o": [
+     "2027-yil 28-fevral",
+     "2027-yil 2-mart",
+     "2027-yil 1-mart",
+     "2027-yil 26-fevral"
+    ],
+    "c": 0,
+    "e": "Fevralda 30-sana yo‘q, shu sababli muddat oyning oxirgi kuni — 28-fevralda tugaydi. FK da muddatning oxirgi kuni dam olish yoki bayram kuniga to‘g‘ri kelsa, uni keyingi ish kuniga surish qoidasi yo‘q.",
+    "s": "FK 147-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Maxsus da’vo muddati uch oy. To‘xtatib turish asosi bartaraf bo‘lganda muddatdan bir oy qolgan edi. Qolgan qism qanday hisoblanadi?",
+    "o": [
+     "Olti oygacha uzaytiriladi",
+     "Bir oyligicha qoladi",
+     "Muddat yangidan to‘liq boshlanadi",
+     "Uch oygacha uzaytiriladi"
+    ],
+    "c": 3,
+    "e": "Qolgan qism olti oydan kam bo‘lsa, u olti oygacha uzaytiriladi. Da’vo muddati olti oy yoki undan kam bo‘lsa, qolgan qism da’vo muddatining o‘zigacha uzaytiriladi.",
+    "s": "FK 156-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Fuqaro tadbirkorlik faoliyati bilan bog‘liq bo‘lmagan majburiyatni, agar qonun yoki shartnomada boshqacha nazarda tutilmagan bo‘lsa, muddatidan oldin bajarishga haqli.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "FK ga ko‘ra qarzdor majburiyatni muddatidan ilgari faqat qonunchilik yoki shartnomada nazarda tutilgan bo‘lsa yoxud majburiyat mohiyati yoki ish muomalasi odatlaridan anglashilsa bajarishga haqli.",
+    "s": "FK 243-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Muddat soatlar bilan hisoblanadigan vaqt davri bilan ham belgilanishi mumkin.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Davr bilan belgilangan muddat yillar, oylar, haftalar, kunlar yoki soatlar bilan hisoblanishi mumkin.",
+    "s": "FK 145-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Kunlar bilan belgilangan muddat, agar boshqacha nazarda tutilmagan bo‘lsa, faqat ish kunlarini sanash yo‘li bilan hisoblanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Kunlar bilan belgilangan muddat kalendar kunlarda hisoblanadi; dam olish va bayram kunlari ham sanaladi. FK oxirgi kunni ish kuniga surishni ham nazarda tutmaydi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "O‘tkazib yuborilgan da’vo muddatini sud faqat da’vogar fuqaro bo‘lgan hollarda tiklashi mumkin; yuridik shaxsga bu imkoniyat berilmagan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "FK 159-m. da’vogar kimligiga qarab cheklov qo‘ymaydi: sud sababni uzrli deb topsa (sabab muddatning oxirgi olti oyida yuz bergan bo‘lsa), yuridik shaxsning huquqi ham himoya qilinadi.",
+    "s": "FK 159-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Kreditor A. qarz bo‘yicha da’vo muddati tugashiga bir yil qolganda sudga belgilangan tartibda da’vo arizasi berdi. A. sud majlislariga uzrsiz ikki marta kelmagani sababli sud arizani ko‘rmasdan qoldirdi. Oradan ikki yil o‘tib A. yana shu talab bilan da’vo qo‘zg‘atdi. Da’vo muddati haqida qaysi xulosa to‘g‘ri?",
+    "o": [
+     "Muddat da’vo berilishi bilan uzilgan, yangi uch yil hali tugamagan",
+     "Da’vo muddati umumiy tartibda davom etgan va o‘tib ketgan",
+     "Sudda ish ko‘rilgan davrda muddat to‘xtatilgan, u hali o‘tmagan",
+     "Ko‘rmasdan qoldirish qolgan muddatni olti oyga uzaytiradi"
+    ],
+    "c": 1,
+    "e": "Da’vo ko‘rmasdan qoldirilsa, da’vo berilgunga qadar boshlangan muddat umumiy tartibda davom etadi. A.ning ixtiyorida qolgan bir yil allaqachon o‘tib ketgan.",
+    "s": "FK 158-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "B. 2022-yilda do‘sti V.ga qaytarish muddatini ko‘rsatmay qarz berdi. 2025-yil 1-martda B. qarzni qaytarishni yozma ravishda talab qildi, V. esa to‘lamadi. Qonunga ko‘ra bunday qarz talab qilingan kundan e’tiboran o‘ttiz kun ichida qaytarilishi lozim. B.ning da’vo muddati qachondan o‘ta boshlaydi?",
+    "o": [
+     "Qarz berilgan kundan, ya’ni 2022-yildan",
+     "Qarzdor yozma talabni olgan 2025-yil 1-mart kunidan",
+     "Sudga da’vo arizasi berilgan kundan",
+     "Talabdan keyingi o‘ttiz kunlik muddat tugagach"
+    ],
+    "c": 3,
+    "e": "Ijro muddati talab qilish payti bilan belgilangan majburiyatda qarzdorga bajarish uchun muhlat berilsa, da’vo muddati shu muhlat tugagan paytdan o‘ta boshlaydi.",
+    "s": "FK 154-m.",
+    "l": 2
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "7-bob. Kalendardagi tuzoq (davomi)",
+   "intro": "Tunda ko‘rgan o‘sha yozuv M.R.ga tinchlik bermadi: ertalab u hokimlik daftarining nusxasini B.T.ning stoliga qo‘ydi. B.T. ko‘zoynagini taqib, avval kalendarga, so‘ng daftardagi soatlar ustuniga uzoq tikildi. Shu payt N.Q. qo‘ng‘iroq qilib, D.A.dan yangi xat kelganini, unda «barcha muddatlar allaqachon tugagan» deb yozilganini aytdi. Ko‘p o‘tmay S.O.dan qisqa xabar keldi: «O‘sha belgini men qo‘ymaganman». B.T. kalendarni varaqlab: «Endi har bir kun va har bir soatni qaytadan sanaymiz», dedi.",
+   "outro": "Kechqurun J.K. blogida «Bozorchi» arxividan o‘chirilgan to‘lov yozuvlari haqida yangi video e’lon qilindi, unda esa S.O.ning ismi ham tilga olinardi.",
+   "qs": [
+    {
+     "q": "Erkin Sobirovning arizasi muddatning oxirgi kuni soat 19:20 da hokimlikka berilgan, hokimlikning ish vaqti esa 18:00 da tugaydi. M.R. qanday xulosaga keldi?",
+     "o": [
+      "Muddat o‘tkazilgan: u 18:00 da tugagan",
+      "Muddat o‘tkazilmagan: u 24:00 da tugaydi",
+      "Muddat o‘tkazilmagan: belgi qo‘yilgani yetarli",
+      "Muddat keyingi ish kunigacha surilgan"
+     ],
+     "e": "Harakat tashkilotda bajarilishi lozim bo‘lsa, muddat shu tashkilotda belgilangan ish vaqti tugagan soatda tugaydi. 19:20 dagi «qabul qilindi» belgisi muddatni saqlab qolmaydi.",
+     "s": "FK 148-m."
+    },
+    {
+     "q": "N.Q.ning pretenziyasi «Bozorchi»ga 1-yanvar, bayram kuni yetib bordi; shartnomaga ko‘ra javob uchun 10 kun berilgan. 11-yanvar ish kuni. Javob muddati qaysi kuni tugaydi?",
+     "o": [
+      "11-yanvar",
+      "12-yanvar",
+      "10-yanvar",
+      "13-yanvar"
+     ],
+     "e": "Muddat pretenziya olingan kundan keyingi kundan o‘ta boshlaydi; boshlanish kunining bayram bo‘lgani ahamiyatsiz. 10 kunlik muddat 11-yanvarda tugaydi.",
+     "s": "FK 146-m."
+    },
+    {
+     "q": "Ko‘zalarning ikkinchi partiyasi 2027-yil 25-fevralda topshirildi, «Bozorchi» nuqsonlar haqida 10 kun ichida xabar berishi kerak. 7-mart yakshanba, 8-mart bayram. Muddat qachon tugaydi?",
+     "o": [
+      "7-mart",
+      "9-mart",
+      "8-mart",
+      "6-mart"
+     ],
+     "e": "10 kun 26-fevraldan sanaladi va 7-martda tugaydi. FK da oxirgi kun dam olish yoki bayram kuniga tushsa, uni keyingi ish kuniga surish qoidasi yo‘q.",
+     "s": "FK 146-m."
+    },
+    {
+     "q": "D.A. yangi xatida «muddat hisobiga faqat ish kunlari kiradi» deb yozdi. Shartnomada esa shunchaki «10 kun ichida» deyilgan. B.T. qanday javob berdi?",
+     "o": [
+      "Barcha kalendar kunlar sanaladi",
+      "Faqat ish kunlari sanaladi",
+      "Dam olish kunlari kiradi, bayramlar kirmaydi",
+      "Kunlarni sud har bir ishda belgilaydi"
+     ],
+     "e": "Shartnomada boshqacha kelishilmagan bo‘lsa, kunlar bilan belgilangan muddatga barcha kalendar kunlar, jumladan dam olish va bayram kunlari ham kiradi.",
+     "s": ""
+    },
+    {
+     "q": "D.A. qarzni 2022-yil 1-iyunda qaytarishi kerak edi. N.Q.ning 2024-yil maydagi da’vosi dekabrda ko‘rmasdan qoldirildi, u 2026-yil martda qayta murojaat qildi. Da’vo muddati bilan nima bo‘ldi?",
+     "o": [
+      "Muddat o‘tgan: birinchi da’vo uni uzmagan",
+      "Muddat o‘tmagan: birinchi da’vo uni uzgan",
+      "Muddat o‘tmagan: u ko‘rmasdan qoldirilgan kundan boshlangan",
+      "Muddat o‘tmagan: sud uni avtomatik uzaytirgan"
+     ],
+     "e": "Da’vo ko‘rmasdan qoldirilsa, muddat uzilmaydi: da’vo berilgunga qadar boshlangan muddat umumiy tartibda davom etadi. 2026-yil martiga kelib uch yil o‘tib bo‘lgan.",
+     "s": "FK 158-m."
+    },
+    {
+     "q": "M.R. arxivda N.Q.ning ikki yil avval bergan da’vo arizasini topdi: u imzolanmagani sababli sud tomonidan qaytarilgan edi. Bu ariza da’vo muddatiga qanday ta’sir qilgan?",
+     "o": [
+      "Muddatni uzmagan: da’vo belgilangan tartibda berilmagan",
+      "Muddatni uzgan: ariza sudga yetib borgan",
+      "Muddatni qaytarilgunga qadar to‘xtatib turgan",
+      "Muddatni bir yilga uzaytirgan"
+     ],
+     "e": "Da’vo muddatini faqat belgilangan tartibda taqdim etilgan da’vo uzadi. Imzosizligi uchun qaytarilgan ariza berilmagan hisoblanadi va muddat odatdagidek o‘taveradi.",
+     "s": "FK 157-m."
+    },
+    {
+     "q": "Bank ko‘chirmasidan ma’lum bo‘ldiki, D.A. da’vo muddati ichida qarzning yarmini N.Q. hisobiga «qarz uchun» degan izoh bilan o‘tkazgan. Bu da’vo muddatiga qanday ta’sir qiladi?",
+     "o": [
+      "Muddat uziladi va yangidan o‘ta boshlaydi",
+      "Muddat to‘langan summaga mutanosib uzayadi",
+      "Muddat to‘xtaydi, so‘ng qolgan qismi davom etadi",
+      "Ta’sir qilmaydi, faqat yozma tan olish uzadi"
+     ],
+     "e": "Qarzning bir qismini to‘lash qarzdor qarzni tan olganini bildiruvchi harakatdir. U da’vo muddatini uzadi, uzilishgacha o‘tgan vaqt hisobga olinmaydi.",
+     "s": "FK 157-m."
+    },
+    {
+     "q": "S.O. hukumat qarorini ko‘rsatdi: vodiy ustaxonalarining ayrim majburiyatlari bajarilishi kechiktirilgan (moratoriy) va bu N.Q.ning da’vo muddatining oxirgi olti oyiga to‘g‘ri keldi. Muddat bilan nima bo‘ladi?",
+     "o": [
+      "Moratoriy davrida muddat to‘xtab turadi",
+      "Muddat uziladi va yangidan boshlanadi",
+      "Muddat hech o‘zgarishsiz o‘taveradi",
+      "Muddat moratoriy davrining ikki barobariga uzayadi"
+     ],
+     "e": "Majburiyatlar bajarilishini kechiktirish (moratoriy) da’vo muddatining oxirgi olti oyida bo‘lsa, muddatni to‘xtatib turadi. Moratoriy tugagach, muddatning o‘tishi davom etadi.",
+     "s": "FK 156-m."
+    },
+    {
+     "q": "«Bozorchi» MChJ o‘z talabi bo‘yicha da’vo muddatini o‘tkazib yubordi va sababini yuristi og‘ir kasal bo‘lgani bilan izohlab, muddatni tiklashni so‘radi. Sud qanday yo‘l tutadi?",
+     "o": [
+      "Uzrli deb topsa tiklashi mumkin",
+      "Tiklamaydi: faqat fuqarolarga beriladi",
+      "Faqat javobgar rozi bo‘lsa tiklaydi",
+      "Tiklamaydi: muddat har doim qat’iy"
+     ],
+     "e": "FK 159-m. yuridik shaxsni istisno qilmaydi: sud sababni uzrli deb topsa, muddat tiklanadi. Sabab da’vo muddatining oxirgi olti oyida yuz bergan bo‘lishi kerak.",
+     "s": "FK 159-m."
+    },
+    {
+     "q": "Erkin Sobirov «Bozorchi» bilan birga solidar qarzdor sifatida N.Q.ga butun qarzni to‘ladi va endi «Bozorchi» ulushini regress tartibida undirmoqchi. Uning da’vo muddati qachondan o‘ta boshlaydi?",
+     "o": [
+      "Erkin qarzni to‘lagan paytdan",
+      "Asosiy qarz muddati tugagan paytdan",
+      "Solidar majburiyat yuzaga kelgan paytdan",
+      "«Bozorchi» talab xatini olgan paytdan"
+     ],
+     "e": "Regress majburiyatlari bo‘yicha da’vo muddati asosiy majburiyat bajarilgan paytdan o‘ta boshlaydi. Solidar qarzdor uchun bu — kreditorga to‘lovni amalga oshirgan kun.",
+     "s": "FK 154-m."
+    },
+    {
+     "q": "N.Q. Erkinga qarz bergan, shartnomaga ko‘ra qarz talab qilingandan so‘ng 10 kun ichida qaytariladi. N.Q. 1-avgustda talab xati yubordi. Da’vo muddati qachondan boshlanadi?",
+     "o": [
+      "Talabni bajarish uchun 10 kun tugagach",
+      "Talab xati yuborilgan kundan",
+      "Qarz berilgan kundan",
+      "Erkin xatni olgan kundan"
+     ],
+     "e": "Talab qilish payti bilan belgilangan majburiyatda qarzdorga talabni bajarish uchun muhlat berilgan bo‘lsa, da’vo muddati shu muhlat tugaganidan keyin hisoblana boshlaydi.",
+     "s": "FK 154-m."
+    },
+    {
+     "q": "J.K. to‘rt yil oldin blogida N.Q.ning ko‘zalarini asossiz «qalbaki» deb atagan. N.Q. bu ma’lumotni rad etishni talab qilmoqda, D.A. esa «muddat o‘tgan» deydi. Kim haq?",
+     "o": [
+      "N.Q.: bu talabga da’vo muddati tatbiq etilmaydi",
+      "D.A.: uch yillik umumiy muddat o‘tib ketgan",
+      "D.A.: bir yillik maxsus muddat qo‘llanadi",
+      "N.Q.: muddat post o‘chirilgan kundan boshlanadi"
+     ],
+     "e": "Shaxsiy nomulkiy huquqlar va boshqa nomoddiy ne’matlarni himoya qilish haqidagi talablarga, qonunda boshqacha nazarda tutilmagan bo‘lsa, da’vo muddati tatbiq etilmaydi.",
+     "s": "FK 163-m."
+    },
+    {
+     "q": "Ustaxona hisob-kitoblarini tekshirar ekan, N.Q. olti yil oldin bankka qo‘ygan omonatini qaytarishni talab qildi, bank esa «da’vo muddati o‘tgan» deb rad javobini berdi. B.T.ning xulosasi qanday?",
+     "o": [
+      "Bankning rad javobi asossiz",
+      "Bank haq: uch yil o‘tib ketgan",
+      "Bank haq, agar omonat muddatli bo‘lsa",
+      "Bank faqat foizlarni to‘lashi kerak"
+     ],
+     "e": "Omonatchilarning bankka qo‘yilgan omonatlarini qaytarish haqidagi talablariga da’vo muddati tatbiq etilmaydi, shu sababli bank muddat o‘tganiga tayana olmaydi.",
+     "s": "FK 163-m."
+    },
+    {
+     "q": "D.A. va N.Q. qo‘shimcha kelishuv bilan ko‘zalarni yetkazib berish muddatini bir oyga uzaytirgan. D.A. endi «muddatni o‘zgartirish mumkin emas edi» demoqda. B.T. nima dedi?",
+     "o": [
+      "Mumkin: ijro muddati kelishuv bilan o‘zgaradi",
+      "Mumkin emas: muddatni faqat qonun belgilaydi",
+      "Mumkin, lekin faqat sudning ruxsati bilan",
+      "Mumkin, lekin faqat notarial tasdiq bilan"
+     ],
+     "e": "Majburiyatni bajarish muddatini taraflar o‘zaro kelishuv bilan o‘zgartirishi mumkin. Taraflar kelishuvi bilan o‘zgartirib bo‘lmaydigan muddat — da’vo muddati.",
+     "s": ""
+    },
+    {
+     "q": "Erkin nomidan ariza bergan S.O.ning ishonchnomasi 2024-yil 3-sentabrda muddati ko‘rsatilmay berilgan, ariza esa 2025-yil 20-oktabrda topshirilgan. S.O.ning vakolati bormidi?",
+     "o": [
+      "Yo‘q edi: ishonchnoma bir yilda kuchdan qolgan",
+      "Bor edi: ishonchnoma uch yil amal qiladi",
+      "Bor edi: u bekor qilinguncha amal qiladi",
+      "Bor edi: muddat ariza berilgach o‘ta boshlaydi"
+     ],
+     "e": "Muddati ko‘rsatilmagan ishonchnoma berilgan kundan e’tiboran bir yil kuchda bo‘ladi. 2025-yil oktabriga kelib bu muddat o‘tgan, S.O.da vakolat qolmagan edi.",
+     "s": "FK 139-m."
+    }
+   ]
+  }
+ }
+}

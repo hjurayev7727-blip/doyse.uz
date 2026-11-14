@@ -1,0 +1,882 @@
+{
+ "ok": false,
+ "why": "oyin: 1) boron[0]: hokimiyat manbai (7-m.) «Xalq hokimiyatchiligi» bobiga oid, izohdagi referendum/saylov qismi 7-m. matnida yo‘q. Konstitutsiya birinchi bo‘limi nomi haqidagi savol bilan almashtirildi. 2) boron[1]: BMT Ustavidagi suveren tenglik oyin.juft 3-to‘plamda takrorlangan edi. «Suverenitet» atamasining kelib chiqishi haqidagi savol bilan almashtirildi. 3) boron[6]: 1789-yilgi Deklaratsiya juftga ko‘chirildi, o‘rniga bayroq qonuni sanasi berildi. 4) boron[8]: Oppengeym juftga ko‘chirildi, o‘rniga millatlar soni berildi. 5) boron[5]: bayroq qonuni sanasi distraktor bo‘lib, boshqa savol javobini ochib qo‘yayotgan edi; u 1992-yil 8-dekabrga almashtirildi. 6) juft 1-to‘plam: birinchi chap 60 belgidan oshgan edi, qisqartirildi. 7) juft 2-to‘plam: Boden va Shteyn juftlari MAVJUD savollarni takrorlagan edi. Ular Forobiy va Oppengeym bilan almashtirildi. 8) juft 3-to‘plam: «hududiy yaxlitlik daxlsiz» Xelsinki hujjatiga ham mos kelib, ikki ma’noli edi. 1970-yilgi Deklaratsiya o‘rniga 1789-yilgi Deklaratsiya qo‘yildi, sarlavha aniqlashtirildi. 9) mos: «Ijtimoiy davlat» ta’rifi 60 belgidan oshgan edi, qisqartirildi. Ijtimoiy davlat va poytaxt ta’riflari doktrinal, 1- va 6-moddalarda ta’rif yo‘q, shuning uchun s bo‘shatildi. 10) tasnif: madhiyani tinglash (2-karta) va gerb-emblema (9-karta) kartalari oyin.juft 4-to‘plamni takrorlagan edi. Ular madhiya ijrosi marosimi va motam kunida bayroqni tushirish kartalari bilan almashtirildi. 8-kartadagi «hududiy» so‘zi toifa nomiga yaqin bo‘lgani uchun qayta yozildi. 1-karta izohi 4-modda mazmuniga moslashtirildi.\nquiz: 1) 6-savol izohi aniqlashtirildi: «vakillik, saylanuvchanlik» davlat suvereniteti belgilari emas, shu bois izohdagi umumlashma noto‘g‘ri edi. 2) 1-kazus (14-savol) shartidagi «Bunday organ Konstitutsiyada nazarda tutilmagan» gapi javobni ochib qo‘yayotgan edi. U neytral vaziyat gapi bilan almashtirildi, kazus 4 gaplik bo‘lib qoldi. 3) Shu kazusda to‘g‘ri variant boshqalaridan sezilarli uzun edi, u qisqartirildi. Qolgan savollar kalit, manba qatori, son (9 mc/4 tn/2 kz), qiyinlik (4/6/5) va takrorlanmaslik talablariga mos.\nsyujet: 3-savol: to‘g‘ri variant boshqalari bilan bir xil shaklga keltirildi («O‘zbekiston Respublikasining»). 4-savol: to‘g‘ri variant eng uzun bo‘lib ajralib turmasligi uchun chalg‘ituvchilar uzaytirildi. 5-savol: «Davlatning immunitetga egaligi» varianti olib tashlandi. Xorijiy organning hudud ichidagi masalani hal qilishga da’vosini immunitet bilan ham bog‘lash mumkin edi, bu esa ikki ma’noli kalitga yo‘l ochardi; uning o‘rniga «Hokimiyatlar bo‘linishi prinsipi» qo‘yildi. 9-savol: «Burgut» varianti savol matnining o‘zidayoq inkor qilingani uchun «Semurg‘» bilan almashtirildi. 11-savol: stem grammatikasi tuzatildi («... shaxslar uchun dam olish maskani yopilishi mumkin»). 14-savol: yagona «Asossiz» varianti javobni ochib qo‘yardi va eng uzun edi. Variantlar «Asossiz/Asosli» aralash, to‘g‘ri javob ajralmaydigan qilib qayta tuzildi.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda davlat suverenitetining qaysi belgisi namoyon bo‘ladi?",
+     "cats": [
+      "Hokimiyatning oliyligi",
+      "Hokimiyatning muddatsizligi",
+      "Davlat immuniteti",
+      "Suveren tenglik"
+     ],
+     "cards": [
+      {
+       "t": "A. Diniy tashkilot o‘z a’zolari uchun davlat qonunlaridan ustun turuvchi majburiy «farmonlar» chiqarishga urindi.",
+       "c": 0,
+       "e": "Mamlakatdagi hech bir tashkilot, uyushma yoki partiya hokimiyati davlat hokimiyatidan yuqori turmaydi; davlat ulardan ustun va mustaqil.",
+       "s": ""
+      },
+      {
+       "t": "A. Siyosiy partiya qurultoyi o‘z qarori bilan vazirlik buyrug‘ini bekor qilmoqchi bo‘ldi.",
+       "c": 0,
+       "e": "Partiya qarori davlat organi hujjatini bekor qila olmaydi: davlat hokimiyati siyosiy partiyalardan ustun va ulardan mustaqil.",
+       "s": ""
+      },
+      {
+       "t": "A. Prezidentning vakolati tugab, yangi saylangan Prezident qasamyod qildi; davlat hokimiyati bir kun ham uzilmadi.",
+       "c": 1,
+       "e": "Hokimiyat organlari davriy almashadi, ammo davlat hokimiyatining o‘zi uzluksiz: vaqtinchalik rahbar hokimiyat egasi emas, saqlovchisidir.",
+       "s": ""
+      },
+      {
+       "t": "A. Parlament yangi chaqiriq bilan almashdi, ammo avvalgi chaqiriq qabul qilgan qonunlar o‘z kuchida qolaverdi.",
+       "c": 1,
+       "e": "Deputatlar tarkibi o‘zgarsa-da, davlat hokimiyati va uning hujjatlari uzluksiz amal qiladi — bu hokimiyatning vaqt bilan cheklanmasligini ko‘rsatadi.",
+       "s": ""
+      },
+      {
+       "t": "A. Xorijiy davlat sudi O‘zbekiston davlatining o‘zini javobgar sifatida chaqirib, uning roziligisiz ishni ko‘rmoqchi bo‘ldi.",
+       "c": 2,
+       "e": "Davlat va uning nomidan ish ko‘ruvchi organlar xorijiy davlat yurisdiksiyasiga bo‘ysunmaydi: «par in parem non habet imperium».",
+       "s": ""
+      },
+      {
+       "t": "A. BMT Bosh Assambleyasida aholisi kam davlat ham, yirik davlat ham ovoz berishda bittadan ovozga ega.",
+       "c": 3,
+       "e": "Davlatlar kattaligidan qat’i nazar yuridik jihatdan teng; BMT o‘z a’zolarining suveren tengligi prinsipiga asoslanadi.",
+       "s": "BMT Ustavi 2-m. 1-b."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Konstitutsiya qoidasini «Davlat suvereniteti» bobidagi moddaga moslang",
+     "pairs": [
+      [
+       "Davlat xalq irodasini ifodalashi va uning manfaatlariga xizmati",
+       "Konstitutsiya 2-moddasi"
+      ],
+      [
+       "Davlat chegarasi va hududining daxlsizligi va bo‘linmasligi",
+       "Konstitutsiya 3-moddasi"
+      ],
+      [
+       "O‘zbek tilining maqomi va boshqa tillarning hurmat qilinishi",
+       "Konstitutsiya 4-moddasi"
+      ],
+      [
+       "Bayroq, gerb va madhiya qonun bilan tasdiqlanishi",
+       "Konstitutsiya 5-moddasi"
+      ]
+     ],
+     "e": "«Davlat suvereniteti» bobi 1–6-moddalardan iborat: 2-modda davlat va xalq munosabatini, 3-modda hudud va tuzilishni, 4-modda davlat tilini, 5-modda davlat ramzlarini belgilaydi.",
+     "s": ""
+    },
+    {
+     "title": "Mustaqillik ramzlariga oid hujjatni qabul qilingan sanasiga moslang",
+     "pairs": [
+      [
+       "«Davlat bayrog‘i to‘g‘risida»gi Qonun",
+       "1991-yil 18-noyabr"
+      ],
+      [
+       "«Davlat gerbi to‘g‘risida»gi Qonun",
+       "1992-yil 2-iyul"
+      ],
+      [
+       "«Davlat madhiyasi to‘g‘risida»gi Qonun",
+       "1992-yil 10-dekabr"
+      ],
+      [
+       "Davlat mustaqilligi asoslari to‘g‘risidagi Konstitutsiyaviy qonun",
+       "1991-yil 31-avgust"
+      ]
+     ],
+     "e": "Mustaqillik asoslari to‘g‘risidagi Konstitutsiyaviy qonun davlat ramzlarini ta’sis etish huquqini mustahkamladi; so‘ng bayroq, gerb va madhiya alohida qonunlar bilan tasdiqlandi.",
+     "s": ""
+    }
+   ],
+   "duel": [
+    {
+     "q": "«Suverenitet» atamasi bevosita qaysi tildagi so‘zdan kelib chiqqan?",
+     "o": [
+      "Fransuz tili",
+      "Nemis tili",
+      "Ingliz tili",
+      "Yunon tili"
+     ],
+     "c": 0,
+     "e": "Atama eski fransuzcha «soveranité» so‘zidan olingan, o‘zagi lotincha «suprema potestas» — oliy hokimiyat ma’nosini beradi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiya birinchi bo‘limining 1-bobi qanday nomlanadi?",
+     "o": [
+      "Davlat suvereniteti",
+      "Xalq hokimiyatchiligi",
+      "Konstitutsiya va qonunning ustunligi",
+      "Tashqi siyosat"
+     ],
+     "c": 0,
+     "e": "«Asosiy prinsiplar» bo‘limi «Davlat suvereniteti» bobidan boshlanadi; xalq hokimiyatchiligi, qonun ustunligi va tashqi siyosat keyingi boblardir.",
+     "s": ""
+    },
+    {
+     "q": "«Xalq suvereniteti» doktrinasining asoschisi deb kim e’tirof etiladi?",
+     "o": [
+      "J.J. Russo",
+      "J. Boden",
+      "L. Oppengeym",
+      "L. fon Shteyn"
+     ],
+     "c": 0,
+     "e": "Russo suverenitetni xalqning «umumiy irodasi» deb bilgan va uning ajralmasligi, bo‘linmasligi va oliyligini ajratgan.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra O‘zbekiston boshqaruvning qaysi shakliga ega davlat?",
+     "o": [
+      "Respublika",
+      "Konstitutsiyaviy monarxiya",
+      "Parlamentar monarxiya",
+      "Mutlaq monarxiya"
+     ],
+     "c": 0,
+     "e": "O‘zbekiston boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlatdir.",
+     "s": "Konstitutsiya 1-m."
+    },
+    {
+     "q": "Davlat bayrog‘i qaysi uch rangli endan tarkib topgan?",
+     "o": [
+      "To‘q moviy, oq, to‘q yashil",
+      "To‘q moviy, sariq, to‘q yashil",
+      "Moviy, qizil, to‘q yashil",
+      "Oq, to‘q moviy, to‘q qizil"
+     ],
+     "c": 0,
+     "e": "Bayroq to‘q moviy, oq va to‘q yashil enlardan iborat; oq en chetlaridan ingichka qizil hoshiyalar o‘tadi.",
+     "s": "«O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida»gi Qonun 4-m."
+    },
+    {
+     "q": "Davlat immuniteti qaysi lotincha prinsipning amaliy ifodasi hisoblanadi?",
+     "o": [
+      "Par in parem non habet imperium",
+      "Pacta sunt servanda",
+      "Lex specialis derogat generali",
+      "Nullum crimen sine lege"
+     ],
+     "c": 0,
+     "e": "«Teng tenglar ustidan hukmronlik qilmaydi» prinsipi davlat va uning organlari xorijiy davlat yurisdiksiyasiga bo‘ysunmasligini bildiradi.",
+     "s": ""
+    },
+    {
+     "q": "O‘zbekiston Respublikasi Davlat madhiyasi matnining muallifi kim?",
+     "o": [
+      "Abdulla Oripov",
+      "Erkin Vohidov",
+      "Muhammad Yusuf",
+      "G‘afur G‘ulom"
+     ],
+     "c": 0,
+     "e": "Madhiya matnini Abdulla Oripov, kuyini Mutal Burxonov yaratgan.",
+     "s": ""
+    },
+    {
+     "q": "Ijtimoiy davlat g‘oyasi ilgari surilgan «Fozil odamlar shahri» asarining muallifi kim?",
+     "o": [
+      "Abu Nasr Forobiy",
+      "Alisher Navoiy",
+      "Abu Rayhon Beruniy",
+      "Abu Ali ibn Sino"
+     ],
+     "c": 0,
+     "e": "Forobiy ushbu asarida ma’rifatli insonlar jamoasi va ideal jamiyat g‘oyasini tarannum etgan; Navoiy ham farovon jamiyat orzusini ilgari surgan.",
+     "s": ""
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "O‘zbekiston Konstitutsiyasining birinchi bo‘limi qanday nomlanadi?",
+     "o": [
+      "Asosiy prinsiplar",
+      "Davlat suvereniteti",
+      "Asosiy qoidalar",
+      "Konstitutsiyaviy tuzum"
+     ],
+     "e": "Birinchi bo‘lim «Asosiy prinsiplar» deb ataladi, uning birinchi bobi esa «Davlat suvereniteti» deb nomlangan.",
+     "s": ""
+    },
+    {
+     "q": "«Suverenitet» atamasi qaysi tildan kelib chiqqan?",
+     "o": [
+      "Fransuz tilidan",
+      "Nemis tilidan",
+      "Ingliz tilidan",
+      "Yunon tilidan"
+     ],
+     "e": "Atama fransuzcha so‘zdan kelib chiqqan bo‘lib, «oliy hokimiyat» ma’nosini beradi.",
+     "s": ""
+    },
+    {
+     "q": "O‘zbekiston Davlat bayrog‘ida nechta besh qirrali yulduz tasvirlangan?",
+     "o": [
+      "O‘n ikkita",
+      "Yettita",
+      "To‘qqizta",
+      "O‘n beshta"
+     ],
+     "e": "Bayroqning moviy enida oq rangli yangi oy va o‘n ikkita oq rangli besh qirrali yulduz tasvirlangan.",
+     "s": "«O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida»gi Qonun 4-m."
+    },
+    {
+     "q": "O‘zbekiston Davlat gerbining markazida qanotlarini yozgan qaysi qush tasvirlangan?",
+     "o": [
+      "Humo",
+      "Burgut",
+      "Laylak",
+      "Kaptar"
+     ],
+     "e": "Gerb markazidagi Humo qushi baxt va erksevarlik ramzi hisoblanadi.",
+     "s": "«O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida»gi Qonun 3-m."
+    },
+    {
+     "q": "O‘zbekiston Respublikasi Davlat madhiyasi kuyining muallifi kim?",
+     "o": [
+      "Mutal Burxonov",
+      "Abdulla Oripov",
+      "Yunus Rajabiy",
+      "Muxtor Ashrafiy"
+     ],
+     "e": "Madhiya kuyini Mutal Burxonov, matnini Abdulla Oripov yaratgan.",
+     "s": ""
+    },
+    {
+     "q": "O‘zbekiston Oliy Kengashi «Mustaqillik deklaratsiyasi»ni qachon qabul qilgan?",
+     "o": [
+      "1990-yil 20-iyun",
+      "1991-yil 31-avgust",
+      "1992-yil 8-dekabr",
+      "1989-yil 21-oktabr"
+     ],
+     "e": "Davlat ramzlariga ega bo‘lish g‘oyasi ilk bor 1990-yil 20-iyundagi Mustaqillik deklaratsiyasida ifodalangan.",
+     "s": ""
+    },
+    {
+     "q": "«O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida»gi Qonun qachon qabul qilingan?",
+     "o": [
+      "1991-yil 18-noyabr",
+      "1992-yil 2-iyul",
+      "1992-yil 10-dekabr",
+      "1991-yil 31-avgust"
+     ],
+     "e": "Bayroq to‘g‘risidagi Qonun 1991-yil 18-noyabrda qabul qilingan. Bu davlat ramzlari haqidagi qonunlarning eng birinchisidir.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra davlat ramzlari qanday hujjat bilan tasdiqlanadi?",
+     "o": [
+      "Qonun",
+      "Prezident farmoni",
+      "Hukumat qarori",
+      "Senat qarori"
+     ],
+     "e": "Bayroq, gerb va madhiya davlat ramzlari bo‘lib, ular qonun bilan tasdiqlanadi.",
+     "s": "Konstitutsiya 5-m."
+    },
+    {
+     "q": "O‘zbekistonda qancha millat va elat vakillari yashaydi?",
+     "o": [
+      "Yuzdan ortiq",
+      "Ellikka yaqin",
+      "Yetmishga yaqin",
+      "O‘ttizga yaqin"
+     ],
+     "e": "Mamlakatda yuzdan ortiq millat va elat vakillari yashaydi. Davlat ularning tillari va urf-odatlari hurmat qilinishini ta’minlaydi.",
+     "s": ""
+    },
+    {
+     "q": "«Davlat tili to‘g‘risida»gi Qonunning yangi tahriri qaysi yilda qabul qilingan?",
+     "o": [
+      "1995-yil",
+      "1989-yil",
+      "1992-yil",
+      "1997-yil"
+     ],
+     "e": "O‘zbek tiliga davlat tili maqomi 1989-yilda berilgan, Qonunning yangi tahriri esa 1995-yilda qabul qilingan.",
+     "s": ""
+    }
+   ],
+   "juft": [
+    {
+     "title": "Suverenitet turini uning mazmuniga moslang",
+     "pairs": [
+      [
+       "Milliy boylik va resurslarni mustaqil tasarruf qilish",
+       "Iqtisodiy suverenitet"
+      ],
+      [
+       "Xalqning o‘z hokimiyatini o‘zi mustaqil amalga oshirishi",
+       "Xalq suvereniteti"
+      ],
+      [
+       "Hokimiyatning ichkarida va xalqaro maydonda mustaqilligi",
+       "Davlat suvereniteti"
+      ]
+     ]
+    },
+    {
+     "title": "G‘oyani uning muallifiga moslang",
+     "pairs": [
+      [
+       "Ideal jamiyat g‘oyasi «Fozil odamlar shahri» asarida",
+       "Abu Nasr Forobiy"
+      ],
+      [
+       "Suverenitet — xalqning umumiy irodasi",
+       "J.J. Russo"
+      ],
+      [
+       "Suverenitet — ichki va tashqi to‘liq mustaqillik",
+       "L. Oppengeym"
+      ]
+     ]
+    },
+    {
+     "title": "Qoidani uni mustahkamlagan hujjatga moslang",
+     "pairs": [
+      [
+       "Tashkilot a’zolarining suveren tengligiga asoslanadi",
+       "BMT Ustavi"
+      ],
+      [
+       "Chegaralarning buzilmasligi va daxlsizligi tamoyili",
+       "Xelsinki Yakunlovchi hujjati"
+      ],
+      [
+       "Suverenitet manbai millatga asoslanishi",
+       "1789-yilgi Deklaratsiya"
+      ]
+     ]
+    },
+    {
+     "title": "Davlat ramzini uning tavsifiga moslang",
+     "pairs": [
+      [
+       "Muhrlarda va pul birligida aks ettiriladigan rasmiy emblema",
+       "Davlat gerbi"
+      ],
+      [
+       "Tik turib, o‘ng qo‘l kaftini ko‘krakka qo‘yib tinglanadi",
+       "Davlat madhiyasi"
+      ],
+      [
+       "Uzunligi 250 sm, kengligi 125 sm bo‘lgan uch enli mato",
+       "Davlat bayrog‘i"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Suverenitet",
+     "b": "Ichkarida oliy, tashqarida mustaqil davlat hokimiyati",
+     "s": ""
+    },
+    {
+     "a": "Immunitet",
+     "b": "Xorijiy davlat yurisdiksiyasiga bo‘ysunmaslik",
+     "s": ""
+    },
+    {
+     "a": "Ijtimoiy davlat",
+     "b": "Muhtojlar himoyasi va farovonlikni ta’minlovchi hokimiyat",
+     "s": ""
+    },
+    {
+     "a": "Poytaxt",
+     "b": "Mamlakatning bosh shahri va ma’muriy markazi",
+     "s": ""
+    },
+    {
+     "a": "Muddatsizlik",
+     "b": "Organlar almashsa ham hokimiyatning uzluksiz saqlanishi",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyat «Davlat suvereniteti» bobining qaysi instituti doirasiga kiradi?",
+     "cats": [
+      "Davlat tili va tillarga hurmat",
+      "Davlat ramzlari",
+      "Poytaxt maqomi",
+      "Hudud va tuzilish"
+     ],
+     "cards": [
+      {
+       "t": "Vazirlik kotibi R. idoradagi rasmiy ish yuritish hujjatlarini o‘zbek tilida rasmiylashtirdi.",
+       "c": 0,
+       "e": "O‘zbek tili davlat tili bo‘lib, rasmiy ish yuritishda uning qo‘llanishi shu konstitutsiyaviy maqomdan kelib chiqadi.",
+       "s": "Konstitutsiya 4-m."
+      },
+      {
+       "t": "Xalqaro musobaqa g‘olibi sharafiga o‘tkazilgan mukofotlash marosimida mamlakat madhiyasi yangradi.",
+       "c": 1,
+       "e": "Madhiya davlat ramzlaridan biri bo‘lib, tantanali va davlat tomonidan o‘tkaziladigan rasmiy marosimlarda ijro etiladi.",
+       "s": "Konstitutsiya 5-m."
+      },
+      {
+       "t": "Parlament, hukumat va markaziy sud idoralari mamlakatning bosh shahrida joylashgan.",
+       "c": 2,
+       "e": "Poytaxt bosh shahar va ma’muriy markaz bo‘lib, unda oliy davlat organlari joylashadi. O‘zbekistonda bu Toshkent shahri.",
+       "s": "Konstitutsiya 6-m."
+      },
+      {
+       "t": "Qo‘shni davlat chegara bo‘yidagi bir qishloqni o‘ziga o‘tkazishni taklif qildi; O‘zbekiston buni qat’iyan rad etdi.",
+       "c": 3,
+       "e": "Davlat chegarasi va hududi daxlsiz va bo‘linmasdir, shu bois hudud qismini boshqa davlatga berish taklifi rad etiladi.",
+       "s": "Konstitutsiya 3-m."
+      },
+      {
+       "t": "Viloyatdagi koreys madaniy markazi bolalar uchun ona tilini o‘rgatuvchi to‘garak ochishda davlat ko‘magini oldi.",
+       "c": 0,
+       "e": "Davlat barcha millat va elatlarning tillari, urf-odatlari hurmat qilinishini ta’minlaydi va ularning rivojlanishi uchun sharoit yaratadi.",
+       "s": "Konstitutsiya 4-m."
+      },
+      {
+       "t": "Tadbirkor S. reklama bannerida bayroqning ranglari va o‘lchamlarini o‘zgartirib tasvirladi; bu qonunbuzarlik deb topildi.",
+       "c": 1,
+       "e": "Bayroqning qonunda belgilangan ko‘rinishi, o‘lchovi va ranglarini buzish davlat ramzlari to‘g‘risidagi qonunchilikni buzish hisoblanadi va ma’muriy javobgarlikka sabab bo‘ladi.",
+       "s": "Konstitutsiya 5-m."
+      },
+      {
+       "t": "Xorijiy davlatlar elchixonalari va BMT tizimidagi tashkilotlar vakolatxonalari Toshkentda faoliyat yuritadi.",
+       "c": 2,
+       "e": "Poytaxt mamlakatning siyosiy markazi sifatida xorijiy diplomatik vakolatxonalar va xalqaro tashkilotlar joylashadigan shahardir.",
+       "s": "Konstitutsiya 6-m."
+      },
+      {
+       "t": "Mamlakat viloyat va tumanlarga qanday bo‘linishini tashqi ko‘rsatmasiz, o‘zi mustaqil belgiladi.",
+       "c": 3,
+       "e": "Suverenitet natijasida O‘zbekiston o‘z milliy-davlat va ma’muriy-hududiy tuzilishini mustaqil belgilaydi.",
+       "s": "Konstitutsiya 3-m."
+      },
+      {
+       "t": "Motam kuni ma’muriy binolarda bayroq flagshtok uzunligining uchdan biricha pastga tushirib qo‘yildi.",
+       "c": 1,
+       "e": "Motam kunlarida Davlat bayrog‘i flagshtok uzunligining 1/3 qismigacha tushiriladi yoki dastasiga qora tasma bog‘lanadi.",
+       "s": "«O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida»gi Qonun 9-m."
+      },
+      {
+       "t": "1989-yil kuzida ruslashtirish siyosatiga qarshi o‘laroq o‘zbek tiliga alohida huquqiy maqom berildi.",
+       "c": 0,
+       "e": "1989-yil 21-oktabrda o‘zbek tiliga davlat tili maqomi berilishi istiqlol sari qo‘yilgan muhim qadam bo‘ldi.",
+       "s": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasining poytaxti qaysi shahar?",
+    "o": [
+     "Samarqand shahri",
+     "Toshkent shahri",
+     "Buxoro shahri",
+     "Nukus shahri"
+    ],
+    "c": 1,
+    "e": "Konstitutsiyada O‘zbekiston Respublikasining poytaxti Toshkent shahri deb belgilangan. Poytaxt davlatning bosh shahri va ma’muriy markazi hisoblanadi.",
+    "s": "Konstitutsiya 6-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasining davlat ramzlari qatoriga nimalar kiradi?",
+    "o": [
+     "Bayroq, gerb va davlat muhri",
+     "Gerb, madhiya va poytaxt",
+     "Bayroq, gerb va madhiya",
+     "Bayroq, madhiya va pul birligi"
+    ],
+    "c": 2,
+    "e": "Konstitutsiyada davlat ramzlari sifatida bayroq, gerb va madhiya belgilangan. Muhr, pul birligi va poytaxt ramzlar qatoriga kirmaydi.",
+    "s": "Konstitutsiya 5-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "«O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida»gi Qonun qachon qabul qilingan?",
+    "o": [
+     "1991-yil 18-noyabrda",
+     "1992-yil 2-iyulda",
+     "1991-yil 31-avgustda",
+     "1992-yil 10-dekabrda"
+    ],
+    "c": 3,
+    "e": "Madhiya to‘g‘risidagi Qonun 1992-yil 10-dekabrda qabul qilingan. 18-noyabr 1991 — bayroq, 2-iyul 1992 — gerb to‘g‘risidagi qonunlar sanasi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Davlat va uning nomidan ish yurituvchi organlarning xorijiy davlat yurisdiksiyasiga bo‘ysunmasligi suverenitetning qaysi belgisi?",
+    "o": [
+     "Davlatning immunitetga egaligi",
+     "Hokimiyatning yagonaligi",
+     "Hududning bo‘linmasligi",
+     "Hokimiyatning muddatsizligi"
+    ],
+    "c": 0,
+    "e": "Immunitet davlat va uning organlari boshqa davlat yurisdiksiyasiga bo‘ysunmasligini bildiradi; u «teng tenglar ustidan hukmronlik qilmaydi» prinsipiga asoslanadi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "J.J. Russo xalq suvereniteti — «umumiy iroda»ning qaysi tarkibiy elementlarini ajratgan?",
+    "o": [
+     "Yagonalik, immunitet, tenglik",
+     "Muddatsizlik, daxlsizlik, mustaqillik",
+     "Ajralmaslik, bo‘linmaslik, oliylik",
+     "Oliylik, vakillik, saylanuvchanlik"
+    ],
+    "c": 2,
+    "e": "Russo xalq suverenitetini umumiy iroda deb bilib, uning uchta elementini ajratgan: ajralmasligi, bo‘linmasligi va oliyligi. Boshqa variantlardagi belgilar bu ro‘yxatga kirmaydi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Hokimiyat muddatsizligi belgisiga ko‘ra vakolat muddati cheklangan hukmdor hokimiyatga nisbatan qanday maqomda bo‘ladi?",
+    "o": [
+     "Hokimiyat saqlovchisi",
+     "Hokimiyat egasi",
+     "Suverenitet manbai",
+     "Suverenitet tashuvchisi"
+    ],
+    "c": 0,
+    "e": "Vaqtinchalik hukmdor suverenitet egasi emas, balki hokimiyat saqlovchisidir: organlar davriy almashsa-da, davlat hokimiyatining o‘zi uzluksiz bo‘ladi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaning birinchi moddasida O‘zbekiston qanday davlat sifatida tavsiflangan?",
+    "o": [
+     "Suveren, federativ, huquqiy, ijtimoiy, dunyoviy",
+     "Suveren, demokratik, huquqiy, ijtimoiy, dunyoviy",
+     "Suveren, demokratik, sotsialistik, ijtimoiy, dunyoviy",
+     "Demokratik, huquqiy, ijtimoiy, dunyoviy, konfederativ"
+    ],
+    "c": 1,
+    "e": "Konstitutsiyada O‘zbekiston suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat deb belgilangan. Federativ, konfederativ yoki sotsialistik sifatlar mavjud emas.",
+    "s": "Konstitutsiya 1-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "«Tashkilot o‘z a’zolarining suveren tengligi prinsipiga asoslanadi» degan qoida qaysi hujjatda mustahkamlangan?",
+    "o": [
+     "Xelsinki Yakunlovchi hujjatida",
+     "Vestfal tinchlik kelishuvida",
+     "Inson huquqlari umumjahon deklaratsiyasida",
+     "BMT Ustavida"
+    ],
+    "c": 3,
+    "e": "Suveren tenglik prinsipi BMT Ustavining 2-moddasi 1-bandida qayd etilgan. Xelsinki hujjatida esa chegaralarning buzilmasligi tamoyillari mustahkamlangan.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Konstitutsiyaga ko‘ra davlat ramzlari qonun bilan tasdiqlanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Bayroq, gerb va madhiya, ularning tasviri, matni va qo‘llanish tartibi alohida qonunlar bilan tasdiqlanadi.",
+    "s": "Konstitutsiya 5-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Sovet davrida qabul qilingan konstitutsiyalarda davlat organlarining fuqarolar oldidagi mas’uliyati aniq belgilab qo‘yilgan edi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Sovet konstitutsiyalarida davlatning fuqaro oldidagi mas’uliyati haqida norma bo‘lmagan, aksincha fuqaroning davlat oldidagi majburiyatlari ustun qo‘yilgan.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Huquqiy davlatda davlat hokimiyatining oliyligi hech qanday cheklovni bilmaydi, u hatto qonun bilan ham cheklanmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Oliylik boshqa hech bir hokimiyat davlat hokimiyatidan ustun emasligini bildiradi, biroq huquqiy davlatda bu hokimiyat doimo Konstitutsiya va qonun bilan cheklanadi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "«Davlat tili to‘g‘risida»gi Qonunning yangi tahriri 1995-yilda qabul qilingan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Davlat tili maqomi 1989-yilda berilgan, Qonunning yangi tahriri esa 1995-yilda qabul qilingan.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Bir tumandagi tashabbuskor guruh saylovsiz «Xalq oliy kengashi» tuzib, uning qarorlari hududdagi barcha davlat organlari uchun majburiy ekanini e’lon qildi. Kengash tuman hokimligining ayrim qarorlarini bekor qilishga ham kirishdi. Guruh a’zolari buni xalq suverenitetining bevosita ifodasi deb da’vo qilmoqda. Vaziyat qanday baholanadi?",
+    "o": [
+     "Xalq suvereniteti ifodasi, qarorlari majburiy",
+     "Tuman hokimi tasdiqlasa, qarorlari majburiy",
+     "Muvoziy tuzilma, Konstitutsiyaga xilof",
+     "Sudda ro‘yxatdan o‘tsa, qarorlari qonuniy"
+    ],
+    "c": 2,
+    "e": "Xalq hokimiyatni faqat referendum, saylov va saylangan organlar orqali amalga oshiradi. Konstitutsiyada nazarda tutilmagan muvoziy tuzilma hokimiyat yagonaligini buzadi.",
+    "s": "Konstitutsiya 7-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "«Vodiy reklama» MChJ bayram munosabati bilan ko‘chaga banner o‘rnatdi. Bannerdagi Davlat bayrog‘i to‘q yashil en o‘rniga qizil en bilan, yulduzlar soni esa kamaytirilgan holda tasvirlangan. Direktor buni dizayn erkinligi deb izohladi. Vaziyat qanday baholanadi?",
+    "o": [
+     "Dizayn erkinligi doirasida, huquqbuzarlik yo‘q",
+     "Ramz ko‘rinishi buzilgan, javobgarlikka asos bor",
+     "Faqat davlat binosida bo‘lsa, javobgarlik bor",
+     "Faqat mualliflik huquqi bo‘yicha nizo bor"
+    ],
+    "c": 1,
+    "e": "Bayroqning ko‘rinishi va ranglari qonun bilan belgilangan; ularni buzish davlat ramzlari to‘g‘risidagi qonunchilikni buzish sifatida javobgarlikka sabab bo‘ladi.",
+    "s": "Konstitutsiya 5-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "Asosiy qonun izidan",
+   "chars": [
+    {
+     "kod": "D.S.",
+     "ism": "Dilnoza Saidova",
+     "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+    },
+    {
+     "kod": "A.R.",
+     "ism": "Asror Rahimov",
+     "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+    },
+    {
+     "kod": "M.Q.",
+     "ism": "Malika Qodirova",
+     "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Botir To‘rayev",
+     "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+    },
+    {
+     "kod": "N.X.",
+     "ism": "Nodir Xolmatov",
+     "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+    },
+    {
+     "kod": "R.E.",
+     "ism": "Rustam Ergashev",
+     "rol": "O‘zini «Vodiy oqsoqollar kengashi» raisi deb e’lon qilgan sobiq tuman xodimi"
+    }
+   ],
+   "nom": "3-bob. Muvoziy kengash",
+   "intro": "Gazeta qirqimidagi ism R.E.ga tegishli ekan: u hokimlikda emas, o‘zi tuzgan «Vodiy oqsoqollar kengashi»da «rais» bo‘lib, bog‘ yerini qurilishga berish haqidagi qarorni aynan shu kengash nomidan imzolagan. D.S. va A.R. kengash idorasiga borganda eshik tepasida ranglari o‘zgartirilgan bayroq va gerbga o‘xshatib yasalgan muhrni ko‘rdilar. N.X. esa xorijiy hamkori — Valdoriya davlatidagi «Nordbild» kompaniyasi bilan shartnomani faqat chet tilida tuzgan edi. Mahalla yig‘ilishida B.T. «Bizni endi kim boshqaradi — hokimmi yoki kengashmi?» deb so‘raganda, M.Q. javobni suverenitet tushunchasidan izlash kerakligini aytdi.",
+   "outro": "Kechasi klinika pochtasiga Valdoriya elchixonasi muhri bosilgan xat keldi: unda «Nordbild» bilan bog‘liq har qanday nizoni faqat Valdoriya sudi ko‘rishi mumkinligi yozilgan edi.",
+   "qs": [
+    {
+     "q": "R.E. boshchiligidagi kengash Konstitutsiyada nazarda tutilmagan holda tuman hududida qurilishga ruxsat beruvchi qaror chiqardi. Suverenitetning qaysi belgisiga tajovuz qilinmoqda?",
+     "o": [
+      "Davlat hokimiyatining yagonaligi",
+      "Davlatning immunitetga egaligi",
+      "Xalqaro munosabatlarda suveren tenglik",
+      "Davlat hokimiyatining muddatsizligi"
+     ],
+     "e": "Hokimiyatning yangi va muvoziy tarkiblarini Konstitutsiyada nazarda tutilmagan tartibda tuzish Konstitutsiyaga xilof; bu hokimiyat yagonaligi belgisini buzadi.",
+     "s": "Konstitutsiya 7-m."
+    },
+    {
+     "q": "Mahalla yig‘ilishida B.T. «Hokimiyat aslida kimdan kelib chiqadi?» deb so‘radi. Konstitutsiyaga ko‘ra davlat hokimiyatining birdan bir manbai kim?",
+     "o": [
+      "Xalq",
+      "Oliy Majlis",
+      "Prezident",
+      "Mahalliy Kengashlar"
+     ],
+     "e": "Konstitutsiya xalqni davlat hokimiyatining birdan bir manbai deb belgilaydi; xalq hokimiyatni bevosita yoki o‘zi saylagan organlar orqali amalga oshiradi.",
+     "s": "Konstitutsiya 7-m."
+    },
+    {
+     "q": "R.E. kengashi bir necha mahallani birlashtirib, «Vodiy okrugi» degan yangi hududiy birlik e’lon qildi. Ma’muriy-hududiy tuzilishni belgilash kimning ishi?",
+     "o": [
+      "O‘zbekiston Respublikasining",
+      "Hududdagi jamoat kengashlarining",
+      "Mahalla yig‘ilishining",
+      "Hududdagi yirik investorlarning"
+     ],
+     "e": "Suverenitet natijasida O‘zbekiston o‘zining milliy-davlat va ma’muriy-hududiy tuzilishini, hokimiyat organlari tizimini mustaqil belgilaydi; jamoat tuzilmasi buni qila olmaydi.",
+     "s": "Konstitutsiya 3-m."
+    },
+    {
+     "q": "R.E.: «Hokim almashsa, avvalgi hokimiyat ham tugaydi, demak bo‘shliqni kengash to‘ldiradi». D.S. suverenitetning qaysi belgisini eslatdi?",
+     "o": [
+      "Davlat hokimiyatining muddatsizligi",
+      "Davlat hududining bo‘linmasligi",
+      "Davlatning immunitetga egaligi",
+      "Xalqaro munosabatlarda suveren tenglik"
+     ],
+     "e": "Organlar faoliyati davriy bo‘lsa-da, davlat hokimiyatining o‘zi uzluksiz; vaqtinchalik rahbar hokimiyat egasi emas, saqlovchisidir.",
+     "s": ""
+    },
+    {
+     "q": "N.X.ning valdoriyalik hamkori bog‘ yerining taqdirini o‘z davlati organlari hal qilishi kerakligini aytdi. Bu da’vo suverenitetning qaysi belgisiga zid?",
+     "o": [
+      "Davlat hokimiyatining oliyligi",
+      "Hokimiyatning muddatsizligi",
+      "Xalq irodasini ifodalashi",
+      "Hokimiyatlar bo‘linishi prinsipi"
+     ],
+     "e": "O‘zbekiston hududida boshqa hech bir hokimiyat davlat hokimiyatidan ustun bo‘lmaydi; xorijiy davlat organlari bu yerda yer masalasini hal qila olmaydi.",
+     "s": "Konstitutsiya 3-m."
+    },
+    {
+     "q": "Hamkor: «Valdoriya iqtisodi kattaroq, shuning uchun muzokarada uning so‘zi ustun». Xalqaro huquqning qaysi prinsipi bunga zid?",
+     "o": [
+      "Davlatlarning suveren tengligi",
+      "Davlat hokimiyatining yagonaligi",
+      "Hokimiyatlarning bo‘linishi",
+      "Davlat hokimiyatining muddatsizligi"
+     ],
+     "e": "BMT a’zolarining suveren tengligiga ko‘ra davlatlar iqtisodiy qudratidan qat’i nazar yuridik jihatdan teng va har biri to‘liq suverenitetdan foydalanadi.",
+     "s": "BMT Ustavi 2-m. 1-b."
+    },
+    {
+     "q": "Kengash binosi tepasidagi Davlat bayrog‘ining qonunda belgilangan ranglari o‘zgartirilgan. Bunday qoidabuzarlik qanday huquqiy oqibatga olib keladi?",
+     "o": [
+      "Ma’muriy javobgarlikka",
+      "Faqat og‘zaki ogohlantirishga",
+      "Fuqarolik-huquqiy javobgarlikka",
+      "Hech qanday javobgarlikka"
+     ],
+     "e": "Bayroq va gerbning qonunda belgilangan ko‘rinishi, o‘lchovi, ranglari buzilishi davlat ramzlari to‘g‘risidagi qonunchilikni buzish sifatida ma’muriy javobgarlikka sabab bo‘ladi.",
+     "s": ""
+    },
+    {
+     "q": "R.E. «kengashning o‘z bayrog‘i va gerbini rasmiy ramz qilib tasdiqlaymiz» dedi. Konstitutsiyaga ko‘ra davlat ramzlari qanday tasdiqlanadi?",
+     "o": [
+      "Qonun bilan",
+      "Hokim qarori bilan",
+      "Vazirlar Mahkamasi qarori bilan",
+      "Mahalliy Kengash qarori bilan"
+     ],
+     "e": "Davlat ramzlari — bayroq, gerb va madhiya qonun bilan tasdiqlanadi; jamoat tuzilmasi yoki mahalliy organ ularni o‘zicha belgilay olmaydi.",
+     "s": "Konstitutsiya 5-m."
+    },
+    {
+     "q": "Kengash muhriga gerb o‘rniga burgut tasviri tushirilgan. A.R. haqiqiy Davlat gerbi markazida qaysi qush tasvirlanganini aytdi?",
+     "o": [
+      "Humo qushi",
+      "Semurg‘",
+      "Lochin",
+      "Kaptar"
+     ],
+     "e": "Davlat gerbi markazida baxt va erksevarlik ramzi — qanotlarini yozgan Humo qushi tasvirlangan; o‘zgacha tasvirli muhr gerb hisoblanmaydi.",
+     "s": "«O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida»gi Qonun 3-m."
+    },
+    {
+     "q": "N.X. mahalla ahliga shartnomaning faqat chet tilidagi nusxasini ko‘rsatdi. Konstitutsiyaga ko‘ra O‘zbekiston Respublikasining davlat tili qaysi?",
+     "o": [
+      "O‘zbek tili",
+      "O‘zbek va rus tillari",
+      "Hududda ko‘pchilik gapiradigan til",
+      "Shartnoma taraflari tanlagan til"
+     ],
+     "e": "Davlat tili o‘zbek tilidir; shu bilan birga davlat barcha millat va elatlar tillari hurmat qilinishini ta’minlaydi.",
+     "s": "Konstitutsiya 4-m."
+    },
+    {
+     "q": "Qurilish tufayli bog‘dagi keksalar va nogironligi bo‘lgan shaxslar uchun dam olish maskani yopilishi mumkin. D.S. davlatning qaysi konstitutsiyaviy xususiyatiga tayandi?",
+     "o": [
+      "Ijtimoiy davlat ekaniga",
+      "Dunyoviy davlat ekaniga",
+      "Unitar davlat ekaniga",
+      "Respublika shaklidagi davlatligiga"
+     ],
+     "e": "Ijtimoiy davlat himoyaga muhtoj qatlamlar — keksalar, nogironligi bo‘lgan shaxslar, bolalar haqida g‘amxo‘rlik qilishi lozim.",
+     "s": "Konstitutsiya 1-m."
+    },
+    {
+     "q": "Klinika talabalari mahalla uchun eslatma tayyorladi. Quyidagilardan qaysi biri ijtimoiy davlat funksiyasi hisoblanadi?",
+     "o": [
+      "Aholi bandligini ta’minlash",
+      "Siyosiy partiyalarni taqiqlash",
+      "Davlat dinini belgilash",
+      "Xususiy mulkni bekor qilish"
+     ],
+     "e": "Ijtimoiy davlat funksiyalari: bandlikni ta’minlash, mehnat sharoitini yaxshilash, ta’lim, oila himoyasi, ijtimoiy ta’minot va sog‘liqni saqlash.",
+     "s": ""
+    },
+    {
+     "q": "R.E.: «Davlat fuqaroga emas, fuqaro davlatga javob beradi — sovet konstitutsiyalarida shunday edi». M.Q. bu tarixiy holatni qanday tavsifladi?",
+     "o": [
+      "Davlat mas’uliyati belgilanmagan edi",
+      "Davlat mas’uliyati batafsil yozilgan edi",
+      "Faqat sud mas’uliyati belgilangan edi",
+      "Ikkala tomon mas’uliyati teng edi"
+     ],
+     "e": "Sovet davri konstitutsiyalarida davlatning fuqaro oldidagi mas’uliyati belgilanmagan, aksincha fuqaroning davlat oldidagi majburiyatlari ustun bo‘lgan.",
+     "s": ""
+    },
+    {
+     "q": "R.E. kengashi «Vodiy okrugi» markazini mamlakatning «ikkinchi poytaxti» deb e’lon qildi. Bu da’vo qanday baholanadi?",
+     "o": [
+      "Asossiz: poytaxt Konstitutsiyada belgilangan",
+      "Asossiz: buni faqat Prezident farmoni hal qiladi",
+      "Asosli, agar mahalliy Kengash tasdiqlasa",
+      "Asossiz: buni Vazirlar Mahkamasi qarori hal qiladi"
+     ],
+     "e": "Konstitutsiyaga ko‘ra O‘zbekiston poytaxti Toshkent shahri; poytaxt maqomini hech bir mahalliy yoki jamoat tuzilmasi o‘zgartira olmaydi.",
+     "s": "Konstitutsiya 6-m."
+    },
+    {
+     "q": "Yig‘ilish yakunida D.S. suverenitetning qisqa ta’rifini tushuntirdi. Quyidagilardan qaysi biri to‘g‘ri ta’rif?",
+     "o": [
+      "Ichkarida oliylik, tashqarida mustaqillik",
+      "Faqat xalqaro hamjamiyat tan olishi",
+      "Faqat harbiy qudratga egalik",
+      "Faqat milliy boyliklarni tasarruf etish"
+     ],
+     "e": "Suverenitet — davlat hokimiyatining mamlakat ichida oliyligi va tashqi munosabatlarda mustaqilligi; boshqa variantlar uning ayrim jihatlarigina.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

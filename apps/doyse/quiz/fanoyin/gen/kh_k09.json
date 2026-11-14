@@ -1,0 +1,891 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda shaxs qaysi siyosiy huquqni amalga oshirmoqda?",
+    "cats": [
+     "Murojaat qilish huquqi",
+     "Tinch yig‘inlar o‘tkazish huquqi",
+     "Uyushish huquqi",
+     "Jamiyat va davlat ishlarini boshqarishda ishtirok etish"
+    ],
+    "cards": [
+     {
+      "t": "A. tuman hokimligiga mahalladagi yo‘lni ta’mirlash bo‘yicha o‘z taklifini yozma ravishda yubordi.",
+      "c": 0,
+      "e": "Taklif murojaatning shakllaridan biridir. Har kim davlat organlariga ariza, taklif va shikoyat bilan murojaat qilishi mumkin.",
+      "s": "Konstitutsiya 40-m."
+     },
+     {
+      "t": "B. va qo‘shnilari hokimlik binosi oldida plakat ko‘tarib, jim turgan holda bog‘ni saqlab qolishni talab qildi.",
+      "c": 1,
+      "e": "Plakat bilan obyekt oldida harakatsiz fikr bildirish piket hisoblanadi. Piket namoyish shakli bo‘lib, tinch yig‘inlar huquqiga kiradi.",
+      "s": "Konstitutsiya 38-m."
+     },
+     {
+      "t": "D. ekolog do‘stlari bilan tabiatni muhofaza qilish maqsadida nodavlat notijorat tashkilot ta’sis etdi.",
+      "c": 2,
+      "e": "Tabiatni muhofaza qilish maqsadida ixtiyoriy uyushma tuzish jamoat birlashmalariga uyushish huquqining amalga oshirilishidir.",
+      "s": "Konstitutsiya 39-m."
+     },
+     {
+      "t": "E. umumxalq ovoziga qo‘yilgan masala bo‘yicha referendumda o‘z ovozini berdi.",
+      "c": 3,
+      "e": "Referendum — fuqarolarning jamiyat va davlat ishlarini boshqarishda bevosita ishtirok etish vositalaridan biri.",
+      "s": "Konstitutsiya 36-m."
+     },
+     {
+      "t": "F. mahalladoshlari bilan birgalikda xalq deputatiga jamoaviy shikoyat imzolab topshirdi.",
+      "c": 0,
+      "e": "Murojaat yakka tartibda ham, boshqalar bilan birgalikda ham berilishi mumkin; xalq vakillari ham murojaat adresatlari qatoriga kiradi.",
+      "s": "Konstitutsiya 40-m."
+     },
+     {
+      "t": "G. tuman hokimligi faoliyatini o‘rganuvchi jamoatchilik guruhi tarkibida ishlab, xulosa tayyorladi.",
+      "c": 3,
+      "e": "Davlat organlari faoliyati ustidan jamoatchilik nazorati — fuqarolarning davlat ishlarini boshqarishda ishtirok etish vositasi.",
+      "s": "Konstitutsiya 36-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Siyosiy huquq ↔ Konstitutsiya moddasi",
+    "pairs": [
+     [
+      "Davlat xizmatiga kirishda teng huquqlilik",
+      "37-modda"
+     ],
+     [
+      "Mitinglar, yig‘ilishlar va namoyishlar o‘tkazish",
+      "38-modda"
+     ],
+     [
+      "Kasaba uyushmalari, partiyalar va birlashmalarga uyushish",
+      "39-modda"
+     ],
+     [
+      "Ariza, taklif va shikoyat bilan murojaat qilish",
+      "40-modda"
+     ]
+    ],
+    "e": "Konstitutsiyaning 36–40-moddalari siyosiy huquqlarni ketma-ket mustahkamlaydi: 36 — boshqaruvda ishtirok, 37 — davlat xizmati, 38 — tinch yig‘inlar, 39 — uyushish, 40 — murojaat.",
+    "s": ""
+   },
+   {
+    "title": "Ijtimoiy faollik shakli ↔ atama",
+    "pairs": [
+     [
+      "Oldindan belgilangan yo‘nalish bo‘ylab tashkillashgan harakatlanish",
+      "Ko‘cha yurishi"
+     ],
+     [
+      "Jamoat joyida to‘planib, ssenariyni bajarib, tarqalib ketish",
+      "Fleshmob"
+     ],
+     [
+      "Tashviqot materiallarisiz, maxsus joyda muhim masalani muhokama",
+      "Yig‘ilish"
+     ],
+     [
+      "Targ‘ibot materiallari bilan belgilangan joyda ommaviy fikr bildirish",
+      "Miting"
+     ]
+    ],
+    "e": "Miting targ‘ibot materiallaridan foydalanadi, yig‘ilish esa ulardan foydalanmaydi. Ko‘cha yurishi va fleshmob namoyishning shakllari hisoblanadi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Konstitutsiyaga ko‘ra fuqarolar jamiyat va davlat ishlarini boshqarishda qanday ishtirok etadi?",
+    "o": [
+     "Bevosita va o‘z vakillari orqali",
+     "Faqat saylangan deputatlar orqali",
+     "Faqat referendumlar vositasida",
+     "Faqat siyosiy partiyalar orqali"
+    ],
+    "c": 0,
+    "e": "Konstitutsiya fuqarolarning boshqaruvda ham bevosita, ham vakillari orqali ishtirok etishini mustahkamlaydi.",
+    "s": "Konstitutsiya 36-m."
+   },
+   {
+    "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonunga ko‘ra lavozimlar qaysi guruhlarga bo‘linadi?",
+    "o": [
+     "Siyosiy, boshqaruv va yordamchi",
+     "Oliy, o‘rta va quyi bo‘g‘in",
+     "Rahbar, mutaxassis va texnik",
+     "Saylanadigan, tayinlanadigan, vaqtincha"
+    ],
+    "c": 0,
+    "e": "2022-yil 8-avgustdagi O‘RQ-788-son Qonun davlat fuqarolik xizmati lavozimlarini siyosiy, boshqaruv va yordamchi guruhlarga ajratadi.",
+    "s": ""
+   },
+   {
+    "q": "Amalga oshirish usuliga ko‘ra davlat xizmatiga kirish huquqi qaysi turga kiradi?",
+    "o": [
+     "Individual",
+     "Jamoaviy",
+     "Aralash",
+     "Hosila"
+    ],
+    "c": 0,
+    "e": "Saylanish va davlat xizmatiga kirish huquqlari har bir shaxs tomonidan alohida amalga oshiriladi, shu bois individual huquqlar sirasiga kiradi.",
+    "s": ""
+   },
+   {
+    "q": "Jamoat birlashmalarini tuzish va ular faoliyatining asosiy prinsiplaridan biri qaysi?",
+    "o": [
+     "Ixtiyoriylik",
+     "Majburiy a’zolik",
+     "Davlat tomonidan boshqarilish",
+     "Yopiqlik va maxfiylik"
+    ],
+    "c": 0,
+    "e": "Jamoat birlashmalari ixtiyoriylik, a’zolarning teng huquqliligi, o‘zini o‘zi boshqarish, qonuniylik va oshkoralik asosida tuziladi.",
+    "s": ""
+   },
+   {
+    "q": "Siyosiy huquqlar mustahkamlangan manbasiga ko‘ra qaysi guruhlarga ajratiladi?",
+    "o": [
+     "Xalqaro, konstitutsiyaviy, qonun darajasidagi",
+     "Asosiy, qo‘shimcha va hosila darajadagi",
+     "Individual, jamoaviy va aralash turdagi",
+     "Fuqaroviy, iqtisodiy va ijtimoiy-madaniy"
+    ],
+    "c": 0,
+    "e": "Manbasiga ko‘ra siyosiy huquqlar xalqaro hujjatlarda, konstitutsiya va konstitutsiyaviy qonunlarda hamda qonun va qonunosti hujjatlarida mustahkamlanganlarga bo‘linadi.",
+    "s": ""
+   },
+   {
+    "q": "Quyidagi maqsadlardan qaysi birini ko‘zlagan jamoat birlashmasining tuzilishiga yo‘l qo‘yilmaydi?",
+    "o": [
+     "Milliy va diniy adovatni avj oldirish",
+     "Madaniy merosni muhofaza qilish",
+     "Xalqaro aloqalarni kengaytirish",
+     "Havaskorlik qiziqishlarini qondirish"
+    ],
+    "c": 0,
+    "e": "Urush, zo‘ravonlik, sinfiy, irqiy, milliy va diniy adovatni avj oldirishni maqsad qilgan birlashmalar taqiqlanadi; qolgan maqsadlar qonuniy hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaga ko‘ra davlat organlariga murojaat qilish huquqi kimga tegishli?",
+    "o": [
+     "Har kimga",
+     "Faqat O‘zbekiston fuqarolariga",
+     "Faqat voyaga yetgan fuqarolarga",
+     "Faqat yuridik shaxslarga"
+    ],
+    "c": 0,
+    "e": "Konstitutsiya murojaat qilish huquqini «har kim»ga beradi: u yakka o‘zi yoki boshqalar bilan birgalikda ariza, taklif va shikoyat yuborishi mumkin.",
+    "s": "Konstitutsiya 40-m."
+   },
+   {
+    "q": "Siyosiy huquqlar insonga kim sifatida jamiyat va davlat ishlarida mustaqil harakat qilish imkonini beradi?",
+    "o": [
+     "Siyosiy ong va iroda egasi",
+     "Mulk va kapital egasi",
+     "Mehnat jamoasining a’zosi",
+     "Oila va mahalla vakili"
+    ],
+    "c": 0,
+    "e": "Siyosiy huquqlar shaxsni siyosiy ong va siyosiy iroda egasi sifatida ko‘radi va unga ommaviy ishlarda mustaqil ishtirok etish imkonini beradi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Kasaba uyushmalari va siyosiy partiyalarga uyushish huquqi Konstitutsiyaning qaysi moddasida?",
+    "o": [
+     "39-modda",
+     "38-modda",
+     "37-modda",
+     "40-modda"
+    ],
+    "e": "39-modda fuqarolarning kasaba uyushmalari, siyosiy partiyalar va boshqa jamoat birlashmalariga uyushish huquqini mustahkamlaydi.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyada mitinglar, yig‘ilishlar va namoyishlar o‘tkazish huquqi kimga berilgan?",
+    "o": [
+     "O‘zbekiston fuqarolariga",
+     "Faqat siyosiy partiyalarga",
+     "Faqat jamoat birlashmalariga",
+     "Faqat mahalla yig‘inlariga"
+    ],
+    "e": "38-modda bu huquqni fuqarolarga beradi va uni qonunlarga muvofiq amalga oshirishni nazarda tutadi.",
+    "s": "Konstitutsiya 38-m."
+   },
+   {
+    "q": "Katta guruh jamoat joyida paydo bo‘lib, oldindan belgilangan ssenariyni bajarib tarqaladigan aksiya nima?",
+    "o": [
+     "Fleshmob",
+     "Piket",
+     "Miting",
+     "Yig‘ilish"
+    ],
+    "e": "Fleshmob — oldindan rejalashtirilgan ommaviy aksiya bo‘lib, namoyishning bir shakli hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Oldindan belgilangan yo‘nalish bo‘ylab fuqarolarning tashkillashtirilgan harakati qanday ataladi?",
+    "o": [
+     "Ko‘cha yurishi",
+     "Fleshmob",
+     "Piket",
+     "Miting"
+    ],
+    "e": "Ko‘cha yurishi — piyodalar yo‘li, ko‘cha, shohko‘cha va maydonlar bo‘ylab uyushgan harakat; namoyish shakli.",
+    "s": ""
+   },
+   {
+    "q": "O‘zaro bo‘ysunishiga ko‘ra siyosiy huquqlar qaysi turlarga bo‘linadi?",
+    "o": [
+     "Asosiy va qo‘shimcha",
+     "Individual va jamoaviy",
+     "Xalqaro va milliy",
+     "Doimiy va vaqtinchalik"
+    ],
+    "e": "Bu tasnifda asosiy (fundamental, bazaviy) va qo‘shimcha (ikkilamchi, hosila) huquqlar ajratiladi.",
+    "s": ""
+   },
+   {
+    "q": "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun qaysi sanada qabul qilingan?",
+    "o": [
+     "2022-yil 8-avgust",
+     "2023-yil 30-aprel",
+     "2021-yil 8-avgust",
+     "2022-yil 8-dekabr"
+    ],
+    "e": "O‘RQ-788-sonli Qonun 2022-yil 8-avgustda qabul qilingan; u lavozimlarni siyosiy, boshqaruv va yordamchi guruhlarga ajratadi.",
+    "s": ""
+   },
+   {
+    "q": "Siyosiy huquqlar qaysi mezonga ko‘ra inson huquqlarining alohida guruhi hisoblanadi?",
+    "o": [
+     "Amalga oshirish sohasiga",
+     "Mustahkamlangan manbasiga",
+     "Subyektlar soniga",
+     "Amal qilish muddatiga"
+    ],
+    "e": "Siyosiy huquqlar amalga oshirish sohasiga ko‘ra shaxsiy, iqtisodiy va boshqa huquqlardan ajratiladigan guruhdir.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyada davlat organlariga murojaatning qaysi turlari nomma-nom ko‘rsatilgan?",
+    "o": [
+     "Ariza, taklif va shikoyat",
+     "Petitsiya, so‘rov va talab",
+     "Ariza, da’vo va protest",
+     "Taklif, iltimos va hisobot"
+    ],
+    "e": "40-moddaga ko‘ra har kim arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqiga ega.",
+    "s": "Konstitutsiya 40-m."
+   },
+   {
+    "q": "Plakat va varaqalar bilan belgilangan joyda jamoatchilik fikrini ifodalovchi ommaviy ishtirok nima?",
+    "o": [
+     "Miting",
+     "Yig‘ilish",
+     "Fleshmob",
+     "Ko‘cha yurishi"
+    ],
+    "e": "Miting targ‘ibot materiallaridan foydalangan holda dolzarb masala bo‘yicha belgilangan joyda o‘tkaziladi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolarning muhim masalani umumxalq ovoz berishi orqali bevosita hal qilish shakli qaysi?",
+    "o": [
+     "Referendum",
+     "Jamoatchilik nazorati",
+     "Jamoatchilik eshituvi",
+     "Saylov oldi uchrashuvi"
+    ],
+    "e": "Referendum jamiyat va davlat ishlarini boshqarishda ishtirok etish vositalaridan biri sifatida ko‘rsatilgan.",
+    "s": "Konstitutsiya 36-m."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Tasniflash asosi ↔ shu asosdagi tur",
+    "pairs": [
+     [
+      "O‘zaro bo‘ysunishiga ko‘ra",
+      "Hosila huquqlar"
+     ],
+     [
+      "Mustahkamlangan manbasiga ko‘ra",
+      "Xalqaro-huquqiy huquqlar"
+     ],
+     [
+      "Amalga oshirish usuliga ko‘ra",
+      "Jamoaviy huquqlar"
+     ]
+    ]
+   },
+   {
+    "title": "Qoida ↔ hujjat",
+    "pairs": [
+     [
+      "Davlat xizmati lavozimlari uch guruhga bo‘linadi",
+      "Fuqarolik xizmati qonuni"
+     ],
+     [
+      "Murojaatlarni ko‘rib chiqish talablari va tartibi",
+      "Murojaatlar qonuni"
+     ],
+     [
+      "Har kim tinch yig‘ilish va uyushish erkinligiga ega",
+      "Umumjahon deklaratsiya (1948)"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyat ↔ boshqaruvda ishtirok vositasi",
+    "pairs": [
+     [
+      "Mahalla yig‘inida fuqarolar raisini sayladi",
+      "O‘zini o‘zi boshqarish"
+     ],
+     [
+      "Muhim masala umumxalq ovoziga qo‘yildi",
+      "Referendum"
+     ],
+     [
+      "Jamoatchilik kengashi hokimlik ishini o‘rgandi",
+      "Jamoatchilik nazorati"
+     ]
+    ]
+   },
+   {
+    "title": "Mazmun ↔ jamoat birlashmasi prinsipi",
+    "pairs": [
+     [
+      "A’zolikka hech kim majburlanmaydi",
+      "Ixtiyoriylik"
+     ],
+     [
+      "Barcha a’zolar bir xil huquqqa ega",
+      "Teng huquqlilik"
+     ],
+     [
+      "Birlashma faoliyati jamoatchilikka ochiq",
+      "Oshkoralik"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Siyosiy huquqlar",
+    "b": "Shaxsga boshqaruvda mustaqil ishtirok imkonini beruvchi guruh",
+    "s": ""
+   },
+   {
+    "a": "Yig‘ilish",
+    "b": "Tashviqotsiz, maxsus joyda ijtimoiy masalani muhokama qilish",
+    "s": ""
+   },
+   {
+    "a": "Namoyish",
+    "b": "Jamoatchilik kayfiyatini targ‘ibot bilan uyushgan ifodalash",
+    "s": ""
+   },
+   {
+    "a": "Jamoat birlashmasi",
+    "b": "Fuqarolarning ixtiyoriy, o‘zini o‘zi boshqaruvchi uyushmasi",
+    "s": ""
+   },
+   {
+    "a": "Jamiyat va davlat ishlari",
+    "b": "Ko‘pchilik anglagan umumiy ehtiyojlarni ro‘yobga chiqarish",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatdagi siyosiy huquq amalga oshirish usuliga ko‘ra qaysi turga kiradi?",
+    "cats": [
+     "Individual",
+     "Jamoaviy",
+     "Individual va jamoaviy"
+    ],
+    "cards": [
+     {
+      "t": "A. tuman kengashi deputatligiga nomzod sifatida ro‘yxatga olindi va saylovda g‘olib chiqdi.",
+      "c": 0,
+      "e": "Saylanish huquqi har bir nomzod tomonidan alohida amalga oshiriladi, shu sababli individual huquqlar qatoriga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "B. vazirlikdagi bo‘sh lavozimga tanlovda qatnashib, davlat xizmatiga qabul qilindi.",
+      "c": 0,
+      "e": "Davlat xizmatiga kirish huquqi shaxs tomonidan yakka tartibda amalga oshiriladi va individual turga mansub.",
+      "s": "Konstitutsiya 37-m."
+     },
+     {
+      "t": "I. Oliy Majlis quyi palatasiga deputat etib saylandi va mandatini oldi.",
+      "c": 0,
+      "e": "Deputat etib saylanish — saylanish huquqining ro‘yobi; u individual tarzda amalga oshiriladigan huquqdir.",
+      "s": ""
+     },
+     {
+      "t": "V. saylov kuni uchastkaga borib, byulletenni to‘ldirdi va ovoz berdi.",
+      "c": 1,
+      "e": "Saylash huquqi saylov natijasini birgalikda belgilaydigan saylovchilar ommasi orqali ro‘yobga chiqadi, shuning uchun jamoaviy turga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "G. siyosiy partiyaga a’zo bo‘lib, uning qurultoyida qatnashdi.",
+      "c": 1,
+      "e": "Siyosiy partiyaga uyushish boshqalar bilan birgalikdagina amalga oshadi — bu jamoaviy huquq.",
+      "s": "Konstitutsiya 39-m."
+     },
+     {
+      "t": "D. hamkasblari bilan birga korxonada kasaba uyushmasini tuzdi.",
+      "c": 1,
+      "e": "Kasaba uyushmasiga uyushish huquqi mohiyatan jamoaviy bo‘lib, bir guruh shaxslar ishtirokini talab qiladi.",
+      "s": "Konstitutsiya 39-m."
+     },
+     {
+      "t": "E. ruxsat etilgan maydonda plakatlar bilan o‘tgan mitingda so‘zga chiqdi.",
+      "c": 1,
+      "e": "Mitinglarda ishtirok etish huquqi ommaviy tadbir shaklida, ko‘pchilik bilan birgalikda amalga oshiriladi.",
+      "s": "Konstitutsiya 38-m."
+     },
+     {
+      "t": "K. ekologik jamoat birlashmasining ta’sis yig‘ilishida qatnashib, uning a’zosi bo‘ldi.",
+      "c": 1,
+      "e": "Jamoat birlashmasiga uyushish fuqarolarning birgalikdagi irodasini talab qiladi va jamoaviy huquq hisoblanadi.",
+      "s": "Konstitutsiya 39-m."
+     },
+     {
+      "t": "J. qo‘shnisining qurilishi yuzasidan hokimlikka shikoyat yozib yubordi.",
+      "c": 2,
+      "e": "Murojaat qilish huquqi ham yakka, ham boshqalar bilan birgalikda amalga oshirilishi mumkin, shu bois aralash turga kiradi.",
+      "s": "Konstitutsiya 40-m."
+     },
+     {
+      "t": "Z. va qirq nafar qo‘shnisi yo‘l ta’miri bo‘yicha tuman hokimligiga taklif yubordi.",
+      "c": 2,
+      "e": "Murojaat birgalikda yuborilgan bo‘lsa ham, bu huquq turi o‘zgarmaydi: u individual va jamoaviy tarzda amalga oshiriladi.",
+      "s": "Konstitutsiya 40-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra fuqarolarning kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish huquqi qaysi moddada mustahkamlangan?",
+   "o": [
+    "37-moddada",
+    "38-moddada",
+    "39-moddada",
+    "40-moddada"
+   ],
+   "c": 2,
+   "e": "39-modda uyushish huquqini mustahkamlaydi. 37-modda davlat xizmatiga kirish, 38-modda tinch yig‘inlar, 40-modda esa murojaat qilish huquqiga bag‘ishlangan.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra davlat organlariga murojaat qanday shakllarda qilinishi mumkin?",
+   "o": [
+    "Ariza, taklif va shikoyat",
+    "Faqat yozma shikoyat",
+    "Petitsiya va ultimatum",
+    "Faqat ariza va iltimosnoma"
+   ],
+   "c": 0,
+   "e": "Har kim davlat organlari, tashkilotlar, o‘zini o‘zi boshqarish organlari, mansabdor shaxslar va xalq vakillariga ariza, taklif va shikoyat bilan murojaat qilishi mumkin.",
+   "s": "Konstitutsiya 40-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "O‘zaro bo‘ysunishiga ko‘ra siyosiy huquqlar qaysi turlarga bo‘linadi?",
+   "o": [
+    "Individual va jamoaviy",
+    "Asosiy va qo‘shimcha",
+    "Xalqaro va milliy",
+    "Mutlaq va nisbiy"
+   ],
+   "c": 1,
+   "e": "O‘zaro bo‘ysunishiga ko‘ra siyosiy huquqlar asosiy (birlamchi, fundamental) va qo‘shimcha (ikkilamchi, hosila) huquqlarga ajratiladi. Individual va jamoaviy turlar amalga oshirish usuliga ko‘ra ajratiladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Amalga oshirish usuliga ko‘ra mitinglar, yig‘ilishlar va namoyishlar o‘tkazish huquqi qaysi turga kiradi?",
+   "o": [
+    "Individual",
+    "Aralash (individual va jamoaviy)",
+    "Qo‘shimcha (hosila)",
+    "Jamoaviy"
+   ],
+   "c": 3,
+   "e": "Saylash, uyushish, mitinglar, yig‘ilishlar va namoyishlarga bo‘lgan huquqlar jamoaviy huquqlarga kiradi. Murojaat qilish huquqi esa aralash tur hisoblanadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Katta guruh oldindan rejalashtirilgan holda jamoat joyida paydo bo‘lib, belgilangan ssenariyni bajaradi va tarqaladi. Bu qanday aksiya?",
+   "o": [
+    "Piket",
+    "Ko‘cha yurishi",
+    "Fleshmob",
+    "Yig‘ilish"
+   ],
+   "c": 2,
+   "e": "Fleshmob namoyishning bir shakli: katta guruh jamoat joyida paydo bo‘ladi, oldindan belgilangan harakatlarni bajaradi va keyin tarqalib ketadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra fuqarolar jamoatchilik nazoratini nimaning ustidan o‘rnatish orqali boshqaruvda ishtirok etadi?",
+   "o": [
+    "Davlat organlarining faoliyati ustidan",
+    "Fuqarolarning shaxsiy hayoti ustidan",
+    "Xususiy tadbirkorlar daromadi ustidan",
+    "Diniy tashkilotlar ta’limoti ustidan"
+   ],
+   "c": 0,
+   "e": "36-moddaga ko‘ra boshqaruvda ishtirok etish vositalaridan biri — davlat organlarining faoliyati ustidan jamoatchilik nazoratini o‘rnatish.",
+   "s": "Konstitutsiya 36-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagi maqsadlardan qaysi biri jamoat birlashmalari tuziladigan maqsadlar qatoriga kiradi?",
+   "o": [
+    "Muayyan millat ustunligini targ‘ib qilish",
+    "Hudud chegaralarini qayta chizish",
+    "Jamiyatni sinflarga ajratish",
+    "Madaniy meros obyektlarini muhofaza qilish"
+   ],
+   "c": 3,
+   "e": "Tabiat va madaniy meros obyektlarini muhofaza qilish birlashmalarning qonuniy maqsadlaridandir. Qolgan variantlar tuzilishiga yo‘l qo‘yilmaydigan birlashmalar belgilariga mos keladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ko‘cha yurishini piket o‘tkazishdan ajratib turuvchi belgi qaysi?",
+   "o": [
+    "Targ‘ibot materiallaridan foydalanilishi",
+    "Belgilangan yo‘nalish bo‘ylab harakatlanish",
+    "Ijtimoiy muhim fikrni ommaviy ifodalash",
+    "Bir guruh fuqarolarning uyushgan ishtiroki"
+   ],
+   "c": 1,
+   "e": "Ko‘cha yurishi oldindan belgilangan yo‘nalishda tashkillashtirilgan harakatni nazarda tutadi, piket esa obyekt oldida harakatsiz o‘tkaziladi. Targ‘ibot materiallari ikkalasida ham bo‘ladi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Xalqaro-huquqiy hujjatlarda siyosiy huquqlarning ko‘pincha «siyosiy erkinliklar» deb atalishiga nima sabab bo‘lgan?",
+   "o": [
+    "Faqat davlat fuqarolariga tegishli bo‘lib, chet elliklarga berilmasligi",
+    "Davlat tomonidan hech qanday holatda cheklanmasligi",
+    "Tinch yig‘in, uyushish va so‘z erkinligi bilan bog‘liqligi",
+    "Faqat jamoaviy tarzda amalga oshirilishi sababli"
+   ],
+   "c": 2,
+   "e": "Xalqaro hujjatlarda tinch yig‘inlar va uyushish erkinligi mustahkamlangan, so‘z erkinligi ham ko‘pchilik tomonidan siyosiy deb hisoblanadi — shu sababli «siyosiy erkinliklar» atamasi qo‘llanadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Konstitutsiyaga ko‘ra fuqarolar jamiyat va davlat ishlarini boshqarishda faqat o‘z vakillari orqali ishtirok etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Fuqarolar boshqaruvda ham bevosita, ham o‘z vakillari orqali ishtirok etadi; bevosita ishtirokka referendum va o‘zini o‘zi boshqarish misol bo‘ladi.",
+   "s": "Konstitutsiya 36-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Murojaat qilish huquqini shaxs yakka o‘zi ham, boshqalar bilan birgalikda ham amalga oshirishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya har kimning bevosita o‘zi va boshqalar bilan birgalikda murojaat qilish huquqini kafolatlaydi; shuning uchun bu huquq aralash (individual va jamoaviy) tur hisoblanadi.",
+   "s": "Konstitutsiya 40-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Muayyan obyekt oldida plakat ushlab, harakatsiz va ovoz kuchaytirgichsiz turgan bitta fuqaroning harakati ham piket bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Piket bir yoki undan ortiq fuqarolar tomonidan obyekt oldida, harakatsiz va ovoz kuchaytiruvchi vositalarsiz, targ‘ibot materiallari bilan fikr ifodalashni nazarda tutadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Jamoat birlashmalari qonunda taqiqlanmagan boshqa faoliyatni amalga oshirish maqsadida ham tuzilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Birlashmalar maqsadlari ro‘yxati yopiq emas: huquqlarni himoya qilish, xayriya, ijodkorlik kabi maqsadlar qatorida qonunda taqiqlanmagan boshqa faoliyat ham ko‘rsatilgan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Bir guruh fuqarolar «Vodiy ovozi» birlashmasini tuzmoqchi. Ustavda tumandagi madaniy merosni asrash bilan birga, viloyatni respublika tarkibidan ajratish uchun kampaniya yuritish ham maqsad sifatida yozilgan. Tashkilotchilar birinchi maqsad ezgu ekanini aytib, ro‘yxatdan o‘tkazishni talab qilmoqda. Qanday baho beriladi?",
+   "o": [
+    "Bitta ezgu maqsadning o‘zi ro‘yxatdan o‘tkazish uchun yetarli",
+    "Hudud birligini buzishni ko‘zlagani uchun tuzilishiga yo‘l qo‘yilmaydi",
+    "Faqat ajralish g‘oyasini ommaviy targ‘ib qilmasa, tuzilishi mumkin",
+    "Masala faqat viloyat aholisi referendumida hal qilinadi"
+   ],
+   "c": 1,
+   "e": "Respublika hududining birligini buzishni maqsad qilgan birlashmalarning tuzilishiga yo‘l qo‘yilmaydi; ustavdagi boshqa qonuniy maqsadlar bu taqiqni bartaraf etmaydi.",
+   "s": "Konstitutsiya 71-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Vazirlik bo‘sh boshqaruv lavozimiga tanlov e’lon qilib, unda faqat poytaxtda doimiy ro‘yxatda turgan va «Yangi davr» partiyasi a’zosi bo‘lgan nomzodlar qatnashishini belgiladi. Andijonda yashovchi, malakasi talabga to‘liq mos fuqaro R. hujjat topshirmoqchi. Vaziyatga qanday baho beriladi?",
+   "o": [
+    "Vazirlik tanlov shartlarini mustaqil belgilaydi, buzilish yo‘q",
+    "Faqat partiyaga a’zolik talabi qonuniy hisoblanadi",
+    "Tenglik faqat siyosiy lavozimlar uchun kafolatlangan",
+    "Bunday shartlar davlat xizmatiga teng kirish huquqini buzadi"
+   ],
+   "c": 3,
+   "e": "Fuqarolar davlat xizmatiga kirishda teng huquqqa ega. Yashash joyi va partiyaga a’zolik kabi lavozimga aloqasiz shartlar bu tenglikni cheklaydi va xalqaro standartga ham zid.",
+   "s": "Konstitutsiya 37-m.; FSHXP 25-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Asosiy qonun izidan",
+  "chars": [
+   {
+    "kod": "D.S.",
+    "ism": "Dilnoza Saidova",
+    "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+   },
+   {
+    "kod": "A.R.",
+    "ism": "Asror Rahimov",
+    "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+   },
+   {
+    "kod": "M.Q.",
+    "ism": "Malika Qodirova",
+    "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Botir To‘rayev",
+    "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+   },
+   {
+    "kod": "N.X.",
+    "ism": "Nodir Xolmatov",
+    "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+   },
+   {
+    "kod": "R.Y.",
+    "ism": "Rustam Yo‘ldoshev",
+    "rol": "Tuman hokimligining jamoat birlashmalari bilan ishlash bo‘limi mudiri"
+   }
+  ],
+  "nom": "9-bob. Qizil qalam bilan belgilangan ism",
+  "intro": "Ertalab A.R. tergovchi stolida ko‘rgan ro‘yxatni D.S.ga aytib berdi: qizil qalam bilan belgilangan ism B.T.niki edi. B.T. esa cho‘chimay, Chinor bog‘i taqdirini mahalla guzaridagi zalda muhokama qilishga, so‘ng yoshlar bilan hokimlik tomon chiqishga tayyorlanayotgan edi. Shu kuni R.Y. klinikaga qo‘ng‘iroq qilib, har qanday ommaviy tadbir «tuman obro‘siga putur yetkazishi» mumkinligini eslatdi. N.X. esa o‘z xodimlaridan shoshilinch ravishda yangi birlashma tuzishga kirishgan edi. M.Q. Konstitutsiyaning 36–40-moddalarini ochib qo‘ydi: bugun siyosiy huquqlar amalda sinovdan o‘tadigan kun edi.",
+  "outro": "Kechqurun hokimlikdan qaytgan B.T. qo‘lida imzosiz bir xat bor edi — unda Chinor bog‘i yerining haqiqiy egasi N.X. emas, R.Y.ning yaqin qarindoshi deb ko‘rsatilgan edi.",
+  "qs": [
+   {
+    "q": "N.X. «bog‘ masalasi — xususiy ish, mahallaning aralashuviga o‘rin yo‘q» dedi. D.S. esa Chinor bog‘ini jamiyat ishi deb hisoblaydi. Uning asosi qaysi?",
+    "o": [
+     "Bog‘ ko‘pchilik anglagan umumiy ehtiyojga xizmat qiladi",
+     "Bog‘ yeri hali davlat ro‘yxatidan o‘tkazilmagan",
+     "Loyihaga xorijiy kompaniya sarmoyasi jalb qilingan",
+     "Bog‘ masalasi allaqachon sudda ko‘rib chiqilmoqda"
+    ],
+    "e": "Jamiyat va davlat ishlari — ko‘pchilik tomonidan anglangan umumiy ehtiyojlarni ro‘yobga chiqarish va shu jarayonni boshqarish bilan bog‘liq masalalar.",
+    "s": ""
+   },
+   {
+    "q": "B.T. qo‘shnilarini mahalla guzaridagi maxsus zalga taklif qildi: plakat va varaqalarsiz, faqat bog‘ taqdirini muhokama qilish rejalashtirildi. Bu qaysi shakl?",
+    "o": [
+     "Yig‘ilish",
+     "Miting",
+     "Ko‘cha yurishi",
+     "Fleshmob"
+    ],
+    "e": "Yig‘ilish maxsus ajratilgan joyda, tashviqot materiallarisiz ijtimoiy muhim masalalarni muhokama qilishdir; miting esa targ‘ibot materiallari bilan o‘tadi.",
+    "s": "Konstitutsiya 38-m."
+   },
+   {
+    "q": "Yoshlar «Chinorni asraylik» bannerlari bilan oldindan belgilangan yo‘nalishda markaziy ko‘cha orqali hokimlik binosigacha piyoda borishni rejaladi. Bu qaysi shakl?",
+    "o": [
+     "Ko‘cha yurishi",
+     "Piket",
+     "Yig‘ilish",
+     "Fleshmob"
+    ],
+    "e": "Ko‘cha yurishi — belgilangan yo‘nalishda ko‘cha, shohko‘cha va maydonlar bo‘ylab fuqarolarning tashkillashtirilgan harakati; u namoyishning bir shakli.",
+    "s": ""
+   },
+   {
+    "q": "A.R.ning kursdoshlari bog‘da birdan paydo bo‘lib, kelishilgan ssenariy bo‘yicha bir daqiqa yashil barglarni ko‘tarib turib, so‘ng tarqalib ketishni rejaladi. Bu qanday aksiya?",
+    "o": [
+     "Fleshmob",
+     "Miting",
+     "Piket",
+     "Yig‘ilish"
+    ],
+    "e": "Fleshmob — oldindan rejalashtirilgan ommaviy aksiya: guruh jamoat joyida paydo bo‘ladi, ssenariyni bajaradi va tarqaladi; u namoyish shakllaridan biri.",
+    "s": ""
+   },
+   {
+    "q": "D.S. talabalarga yoshlarning ko‘cha yurishida qatnashish huquqini amalga oshirish usuliga ko‘ra tasniflashni topshirdi. To‘g‘ri javob qaysi?",
+    "o": [
+     "Jamoaviy",
+     "Individual",
+     "Aralash",
+     "Ikkilamchi"
+    ],
+    "e": "Mitinglar, yig‘ilishlar va namoyishlarga bo‘lgan huquq boshqalar bilan birgalikda amalga oshiriladi, shu bois jamoaviy siyosiy huquqlar qatoriga kiradi.",
+    "s": ""
+   },
+   {
+    "q": "R.Y. yoshlar yurishini «kompaniyani tanqid qiladi va tuman obro‘siga putur yetkazadi» degan asos bilan taqiqlamoqchi. D.S. bu asosga qanday baho beradi?",
+    "o": [
+     "Asossiz: taqiq faqat xavfsizlik uchun mumkin",
+     "Asosli: hokimlik o‘z obro‘sini himoya qiladi",
+     "Asosli: tadbirkorning roziligi talab qilinadi",
+     "Asossiz: taqiqni faqat sud qo‘ya oladi"
+    ],
+    "e": "Hokimiyat organlari mitinglar, yig‘ilishlar va namoyishlarni faqat xavfsizlik nuqtayi nazaridan to‘xtatishi yoki taqiqlashi mumkin; tanqid bunday asos emas.",
+    "s": "Konstitutsiya 38-m."
+   },
+   {
+    "q": "Mahalla faollari hokimlikning yer ajratish bo‘yicha qarorlarini muntazam o‘rganib, natijalarni e’lon qiladigan guruh tuzdi. Bu qaysi ishtirok vositasi?",
+    "o": [
+     "Jamoatchilik nazorati",
+     "Referendum o‘tkazish",
+     "Organlarni shakllantirish",
+     "Sud nazorati"
+    ],
+    "e": "Fuqarolar davlat organlari faoliyati ustidan jamoatchilik nazoratini o‘rnatish orqali ham jamiyat va davlat ishlarini boshqarishda ishtirok etadi.",
+    "s": "Konstitutsiya 36-m."
+   },
+   {
+    "q": "B.T. hokimlikka 40 nafar qo‘shnisi bilan birga imzolangan murojaat yubormoqchi. R.Y. «murojaat faqat shaxsan beriladi» dedi. To‘g‘ri yechim qaysi?",
+    "o": [
+     "Murojaat boshqalar bilan birgalikda ham beriladi",
+     "Jamoaviy murojaat faqat sud orqali beriladi",
+     "Jamoaviy murojaat uchun notarial tasdiq shart",
+     "Har bir qo‘shni alohida murojaat yozishi shart"
+    ],
+    "e": "Har kim bevosita o‘zi va boshqalar bilan birgalikda ariza, taklif va shikoyat bilan murojaat qilish huquqiga ega.",
+    "s": "Konstitutsiya 40-m."
+   },
+   {
+    "q": "Murojaatda mahalla bog‘ o‘rnida kutubxonali ochiq jamoat parki tashkil etishni tavsiya qildi. Bu murojaat qaysi turga kiradi?",
+    "o": [
+     "Taklif",
+     "Shikoyat",
+     "Ariza",
+     "So‘rov"
+    ],
+    "e": "Taklif — davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat; shikoyat esa buzilgan huquqni tiklash talabidir.",
+    "s": ""
+   },
+   {
+    "q": "B.T. va qo‘shnilari «Chinor do‘stlari» jamoat birlashmasini tuzib, bog‘ va undagi qadimiy obidani asrashni maqsad qildi. Bu maqsadga qanday baho beriladi?",
+    "o": [
+     "Tabiat va madaniy merosni muhofaza qilish — joiz maqsad",
+     "Bunday maqsadni faqat siyosiy partiya qo‘ya oladi",
+     "Bu vazifa faqat davlat organlariga tegishli bo‘ladi",
+     "Birlashma faqat xayriya maqsadida tuzilishi mumkin"
+    ],
+    "e": "Jamoat birlashmalari tabiatni va madaniy meros obyektlarini muhofaza qilish, vatanparvarlik tarbiyasi kabi maqsadlarda tuzilishi mumkin.",
+    "s": "Konstitutsiya 39-m."
+   },
+   {
+    "q": "«Chinor do‘stlari» ustavi loyihasida ta’sischilarga uch ovoz, oddiy a’zolarga bir ovoz berish taklif qilindi. M.Q. e’tiroz bildirdi. Qaysi prinsip buziladi?",
+    "o": [
+     "A’zolarning teng huquqliligi",
+     "Qonuniylik va oshkoralik",
+     "Ixtiyoriylik",
+     "O‘zini o‘zi boshqarish"
+    ],
+    "e": "Jamoat birlashmasi a’zolari (qatnashchilari) teng huquqli bo‘ladi; ovoz og‘irligini ta’sischilik maqomiga bog‘lash bu prinsipga zid.",
+    "s": ""
+   },
+   {
+    "q": "N.X. xodimlariga «Taraqqiyot tarafdorlari» birlashmasiga a’zo bo‘lmaganlar ishdan bo‘shatilishini aytdi. Jamoat birlashmasining qaysi prinsipi buzilmoqda?",
+    "o": [
+     "Ixtiyoriylik",
+     "Oshkoralik",
+     "Qonuniylik",
+     "O‘zini o‘zi boshqarish"
+    ],
+    "e": "Jamoat birlashmasiga a’zolik faqat ixtiyoriy bo‘ladi; ishdan bo‘shatish tahdidi bilan majburlash bu prinsipni qo‘pol buzadi.",
+    "s": ""
+   },
+   {
+    "q": "Yig‘ilishda notanish kishi «tumanimiz respublikadan ajralib chiqishi kerak» degan maqsadda «Vodiy birligi» birlashmasini tuzishni taklif qildi. Unga qanday baho beriladi?",
+    "o": [
+     "Hudud yaxlitligiga qarshi bo‘lgani uchun taqiqlanadi",
+     "Ro‘yxatdan o‘tsa, erkin faoliyat yuritishi mumkin",
+     "A’zolari yuz kishidan oshsa, tuzilishi mumkin",
+     "Faqat mahalliy darajada tuzilishiga ruxsat bor"
+    ],
+    "e": "Respublikaning suvereniteti va yaxlitligiga qarshi chiquvchi, uning hududi birligini buzishni ko‘zlagan birlashmalarning tuzilishi va faoliyati taqiqlanadi.",
+    "s": "Konstitutsiya 71-m."
+   },
+   {
+    "q": "A.R. hokimlikdagi bo‘sh lavozimga hujjat topshirdi. R.Y. «ustunlik shu tumanda tug‘ilganlarga beriladi» dedi. Bu talab qaysi konstitutsiyaviy qoidaga zid?",
+    "o": [
+     "Davlat xizmatiga kirishda tenglik",
+     "Murojaat qilish huquqi",
+     "Uyushish erkinligi",
+     "Jamoatchilik nazorati"
+    ],
+    "e": "Fuqarolar davlat xizmatiga kirishda teng huquqlarga ega; tug‘ilgan joyiga qarab ustunlik berish bu tenglikni buzadi.",
+    "s": "Konstitutsiya 37-m."
+   },
+   {
+    "q": "M.Q. fuqarolar yig‘ini raisligiga nomzod bo‘lmoqchi. Amalga oshirish usuliga ko‘ra saylanish huquqi qaysi turga kiradi?",
+    "o": [
+     "Individual",
+     "Jamoaviy",
+     "Aralash",
+     "Hosila"
+    ],
+    "e": "Saylanish va davlat xizmatiga kirish huquqi individual tarzda amalga oshiriladi; saylash, uyushish va tinch yig‘inlar huquqi jamoaviy hisoblanadi.",
+    "s": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,459 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Kalit to‘g‘ri (JK 35-m. 2-q. — 7 ta holat), iq so‘zma-so‘z.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "fix",
+   "why": "Institut ahamiyati JK normasi emas — a bo‘sh bo‘lishi kerak; «jazoni kuchaytirish» varianti juda ochiq, yaqinroq chalg‘ituvchi bilan almashtirildi.",
+   "fix": {
+    "q": "Jinoiylikni istisno qiluvchi holatlar institutining ahamiyati sifatida qaysi biri ko‘rsatilmagan?",
+    "o": [
+     "Jabrlanuvchiga zararni qoplash",
+     "Adolatsiz javobgarlikning oldini olish",
+     "Huquqiy faollikni oshirish",
+     "Qonuniy harakatlarni himoya qilish"
+    ],
+    "e": "Institut adolatsiz javobgarlikning oldini oladi, huquqiy faollikni oshiradi, qonuniy harakatlarni himoya qiladi; zararni qoplash uning ahamiyati sifatida sanalmagan.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "adolatsiz javobgarlikning oldini oladi; fuqarolarning huquqiy faolligini oshiradi; jinoyatchilikka qarshi kurashishda qonuniy harakatlarni himoya qiladi;",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Kalit JK 35-m. 1-q.ga mos; eski qoqhsbz dan burchagi farqli.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Savol JK 173-m. 1-q.dagi majburiy belgi (ancha miqdor)ga tayanadi — jk qo‘shildi.",
+   "fix": {
+    "q": "A. qo‘shnisining mulkini qasddan buzdi, ammo yetkazilgan zarar ancha miqdordan kam. Jinoyat ishi qanday asosda tugatiladi?",
+    "o": [
+     "Jinoyat tarkibi mavjud emasligi sababli",
+     "Qilmish kam ahamiyatli ekanligi sababli",
+     "Shaxsning aybsizligi sababli",
+     "Taraflarning yarashganligi sababli"
+    ],
+    "e": "Majburiy belgi — ancha miqdordagi zarar yo‘q; ish tarkib yo‘qligi (JPK 83-m. 2-b.) bilan tugatiladi, kam ahamiyatlilik bilan emas.",
+    "a": "173",
+    "jk": "173-m. 1-q.",
+    "par": "2",
+    "iq": "qoʻzgʻatilgan ish esa qilmishning kam ahamiyatli ekanligi tufayli emas, jinoyat tarkibining yoʻqligi sababli tugatilishi lozim",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 4,
+   "v": "fix",
+   "why": "Savol matni 5-savol javobini («ijtimoiy xavflilik darajasi past») ochib qo‘ygan — sinonim bilan qayta yozildi.",
+   "fix": {
+    "q": "Arzimasligi tufayli jinoyat deb topilmaydigan harakat yoki harakatsizlik JKning qaysi moddasida nazarda tutilgan?",
+    "o": [
+     "36-modda",
+     "35-modda",
+     "37-modda",
+     "38-modda"
+    ],
+    "e": "JK 36-m.: ish shu modda va JPK 83-m. 2-q. asosida tugatiladi. 35-m. umumiy tushuncha, 37-m. zaruriy mudofaa, 38-m. oxirgi zarurat.",
+    "a": "36",
+    "jk": "",
+    "par": "2",
+    "iq": "qoʻzgʻatilgan ish esa JK 36-moddasiga tayangan holda JPK 83-moddasining 2-qismiga muvofiq tugatilishi lozim",
+    "l": 2,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "Kalit darslikka mos, iq so‘zma-so‘z. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Kam ahamiyatli qilmishda jinoyatning tashqi belgilari bor va shaxs aybli bo‘lishi mumkin. Qaysi belgining darajasi juda past bo‘ladi?",
+    "o": [
+     "Ijtimoiy xavflilik darajasi",
+     "G‘ayriqonuniylik darajasi",
+     "Shaxsning aybi darajasi",
+     "Qasdning jadallik darajasi"
+    ],
+    "e": "Kam ahamiyatli qilmishda tashqi belgilar bor, ammo ijtimoiy xavflilik darajasi juda past — jinoyat deb baholash uchun yetarli xavf tug‘dirmaydi.",
+    "a": "36",
+    "jk": "",
+    "par": "2",
+    "iq": "jinoyatning tashqi belgilari bor, shaxs aybli ham boʻlishi mumkin, lekin qilmishning ijtimoiy xavflilik darajasi juda past boʻladi",
+    "l": 1,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Passiv himoya zaruriy mudofaa emasligi darslikda aniq; iq to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Xayoliy mudofaa ta’rifiga mos vaziyat; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "fix",
+   "why": "Vaziyatda B.ning hujumi aniq ko‘rsatilmagan — faktlar to‘ldirildi.",
+   "fix": {
+    "q": "B. A.ga pichoq bilan hujum qildi; A. pichoqni tortib oldi, ammo vaziyatga ko‘ra hujum tugaganini aniq anglay olmay, B.ga zarar yetkazdi. A.ning holati qanday?",
+    "o": [
+     "Zaruriy mudofaa holati davom etgan",
+     "Zaruriy mudofaa holati tugagan",
+     "Oxirgi zarurat holati vujudga kelgan",
+     "Mudofaa chegarasidan chiqilgan"
+    ],
+    "e": "Qurolning himoyalanuvchi qo‘liga o‘tishi o‘zi tajovuz tugaganini bildirmaydi; tugash vaqtini aniq anglamagan bo‘lsa, mudofaa holati davom etadi.",
+    "a": "37",
+    "jk": "",
+    "par": "3",
+    "iq": "Hujum vaqtida ishlatilgan qurol va boshqa ashyolarning tajovuzchidan himoyalanuvchining qoʻliga oʻtib qolishining oʻzi tajovuz tugaganligidan dalolat bermaydi",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 9,
+   "v": "fix",
+   "why": "JK 37-m. 1-q.ga mos; iq to‘g‘ri. | 3-tekshiruv: «Tajovuzchi va uning sheriklariga» varianti munozarali: hujumda ishtirok etgan sheriklar ham tajovuzchi hisoblanadi, shuning uchun bu variantni ham to‘g‘ri deb talqin qilish mumkin.",
+   "fix": {
+    "q": "Zaruriy mudofaada himoyalanuvchi zararni kimga yetkazishi lozim?",
+    "o": [
+     "Faqat tajovuzchiga",
+     "Tajovuzchi va uchinchi shaxslarga",
+     "Tajovuzchi va uning yaqinlariga",
+     "Tajovuzchi va davlatga"
+    ],
+    "e": "JK 37-m. 1-q.: zarar faqat tajovuzchi shaxsga yetkaziladi; uchinchi shaxslar, jamiyat yoki davlatga zarar yetkazilsa, bu zaruriy mudofaa bo‘lmaydi.",
+    "a": "37",
+    "jk": "37-m. 1-q.",
+    "par": "3",
+    "iq": "mutlaqo faqat tajovuzchi shaxsga zarar yetkazilishi orqali amalga oshirilishi lozimligi boʻlib",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "Darslikdagi aniq qoida; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Tuhmat darslikda misol sifatida keltirilgan; boshqa variantlar zo‘rlik tajovuzlari.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "fix",
+   "why": "Darslikdagi farq aniq; eski q1m7g3es dan burchagi farqli (nazariy). | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Oxirgi zaruratda zarar odatda kimning manfaatiga yetkaziladi?",
+    "o": [
+     "Xavfga aloqasiz uchinchi shaxsning",
+     "Xavfni keltirib chiqargan shaxsning",
+     "Faqat tajovuz qilgan shaxsning",
+     "Ushlab turilayotgan jinoyatchining"
+    ],
+    "e": "Zaruriy mudofaada zarar tajovuzchiga yetkaziladi, oxirgi zaruratda esa odatda vaziyat sabab zarar ko‘rayotgan uchinchi shaxsga.",
+    "a": "38",
+    "jk": "",
+    "par": "4",
+    "iq": "zaruriy mudofaada zarar — tajovuzchiga, oxirgi zaruratda zarar — odatda uchinchi shaxsga",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 13,
+   "v": "ok",
+   "why": "Xavf haqiqiyligi sharti darslikda aniq; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 14,
+   "v": "drop",
+   "why": "Eski qzyofa2 savoli bilan bir xil fakt (zarar oldi olingandan kam bo‘lishi) takrorlanadi.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "JK 38-m. 1-q. va darslikka mos; kalit yagona.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "ok",
+   "why": "JK 39-m. 4-q. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "O‘zboshimcha jazolash maqsadi darslikda noqonuniy deb ko‘rsatilgan; eski savollardan farqli.",
+   "fix": null
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "Vosita va usul farqi darslikda aniq.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "Darslikdagi aniq jumlaga tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "Uch shart darslikda sanalgan; yozma shakl yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "ok",
+   "why": "Darslikdagi aniq qoida; eski qpdpj5a/qai1q1r dan farqli holat.",
+   "fix": null
+  },
+  {
+   "i": 22,
+   "v": "fix",
+   "why": "To‘g‘ri javob boshqalardan ancha uzun edi — variantlar tenglashtirildi.",
+   "fix": {
+    "q": "Buyruqdan farqli ravishda mansab majburiyatlari nimani aks ettiradi?",
+    "o": [
+     "Xodimning funksional majburiyatlar doirasini",
+     "Vakolatli shaxsning muayyan talabini",
+     "Qonunosti aktiga asoslangan talabni",
+     "Ijrochining shaxsiy tashabbusini"
+    ],
+    "e": "Mansab majburiyatlari vakolatga qarab xodimlardan talab qilinadigan funksional majburiyatlar doirasi; buyruq esa vakolatli shaxsning aniq harakat haqidagi talabi.",
+    "a": "40",
+    "jk": "",
+    "par": "6",
+    "iq": "Buyruq yoki boshqa farmoyishlardan farqli ravishda mansab majburiyatlari vakolatiga qarab, xodimlardan bajarilishi talab qilinadigan funksional majburiyatlar doirasini oʻzida aks ettiradi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 23,
+   "v": "fix",
+   "why": "Izohda «ikki yoki undan ortiq» ta’rifi JK 41-m. 4-q.ga noto‘g‘ri nisbat berilgan — bu darslik talqini.",
+   "fix": {
+    "q": "Asosli tavakkalchilikda «odamlarning halok bo‘lish xavfi» deganda kamida nechta odam hayotining xavf ostida qolishi tushuniladi?",
+    "o": [
+     "Ikki yoki undan ortiq",
+     "Bir yoki undan ortiq",
+     "Uch yoki undan ortiq",
+     "Besh yoki undan ortiq"
+    ],
+    "e": "Darslik: halok bo‘lish xavfi — ikki yoki undan ortiq odam hayotining xavf ostida qolishi; buni bila turib qilingan tavakkalchilik asosli emas (JK 41-m. 4-q.).",
+    "a": "41",
+    "jk": "41-m. 4-q.",
+    "par": "7",
+    "iq": "Odamlarning halok boʻlish xavfi deganda, tavakkalchilikni amalga oshirish oqibatida ikki yoki undan ortiq odamlarning hayoti xavf ostida qolishi tushuniladi",
+    "l": 2,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 24,
+   "v": "ok",
+   "why": "JK 41-m. 4-q.ga mos; iq so‘zma-so‘z.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "Darslikdagi farqlash mezoni aniq; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "fix",
+   "why": "«Tavakkal qilmay erishishning iloji bo‘lmasligi» sharti JK 41-m. 2-qismida — jk tuzatildi.",
+   "fix": {
+    "q": "Shifokor A. bemorni oddiy, xavfsiz usul bilan ham davolay olardi, lekin tajriba tariqasida xavfli usulni tanladi va bemorga zarar yetdi. Tavakkalchilik qanday baholanadi?",
+    "o": [
+     "Tavakkalchilik oqlanmaydi",
+     "Tavakkalchilik oqlanadi",
+     "Oxirgi zarurat sifatida oqlanadi",
+     "Majburlash sifatida oqlanadi"
+    ],
+    "e": "JK 41-m. 2-q.: maqsadga tavakkal qilmay erishib bo‘lmasligi shart; oddiy xavfsiz usul mavjud bo‘lsa, tavakkalchilik asosli emas va oqlanmaydi.",
+    "a": "41",
+    "jk": "41-m. 2-q.",
+    "par": "7",
+    "iq": "Kasb yoki xoʻjalik faoliyatiga bogʻliq asosli tavakkalchilik qonuniyligining ikkinchi sharti tavakkalchilik qilmay turib ijtimoiy foydali maqsadlarga erishib boʻlmasligidir.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 27,
+   "v": "ok",
+   "why": "Darslikda aniq: boshqarish imkoni saqlansa — 38-m. qoidalari.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "Ruhiy majburlash ta’rifiga mos vaziyat.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "fix",
+   "why": "Savol matni «oxirgi zarurat shartlari»ni aytib, 27-savol javobini ochib qo‘ygan — faktlar orqali qayta yozildi.",
+   "fix": {
+    "q": "B. A.ni qiynoq bilan qo‘rqitdi; A. harakatlarini boshqara olardi, ammo talabni bajarib, oldi olingan zarardan ko‘proq zarar yetkazdi. A.ning harakatlari qanday tavsiflanadi?",
+    "o": [
+     "Mustaqil jinoyat sifatida",
+     "Jinoyat bo‘lmagan qilmish sifatida",
+     "Majburlovchining qilmishi sifatida",
+     "Kam ahamiyatli qilmish sifatida"
+    ],
+    "e": "Majburlangan shaxs qilmishi oxirgi zarurat qoidasi bilan baholanadi; zarar oldi olingandan oshsa (chegaradan chiqish), mustaqil jinoyat sifatida tavsiflanadi.",
+    "a": "38",
+    "jk": "",
+    "par": "8",
+    "iq": "Ammo, agar qilmish oʻta zaruriyatning qonuniyligi shartlariga javob bermasa yoxud uning chegaralaridan oʻtishi mavjud boʻlsa, unda majburlangan shaxsning harakatlari mustaqil jinoyat sifatida tavsiflanishi lozim",
+    "l": 3,
+    "k": "vaz"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Javob darslik va JK 35-m.ga mos.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "fix",
+   "why": "iq misollar o‘rniga kam ahamiyatlilik mohiyatini bayon qiluvchi jumla bilan almashtirildi.",
+   "fix": {
+    "f": "Qilmishning kam ahamiyatliligi nimadan iborat? Qilmishni kam ahamiyatli deb topish uchun qaysi holatlar inobatga olinishi zarur?",
+    "b": "Qilmishda jinoyatning tashqi belgilari bor, shaxs aybli bo‘lishi mumkin, lekin ijtimoiy xavflilik darajasi juda past. Ish JK 36-m. va JPK 83-m. 2-q. asosida tugatiladi; zarar miqdori majburiy belgi bo‘lsa — tarkib yo‘qligi bilan.",
+    "jk": "",
+    "par": "2",
+    "iq": "Bunday qilmishda: jinoyatning tashqi belgilari bor, shaxs aybli ham boʻlishi mumkin, lekin qilmishning ijtimoiy xavflilik darajasi juda past boʻladi."
+   }
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Darslik ta’rifiga mos.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Himoyaga oid shartlar to‘g‘ri sanalgan.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "JK 37-m. 2-q. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Xayoliy mudofaa ta’rifi to‘g‘ri; Plenum yondashuvi darslikda yo‘qligi qayd etilgan.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Ta’rif va shartlar darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "fix",
+   "why": "«Darslikda yoritilmagan» degan javob noto‘liq — amaldagi JK 38-m. 3-q. chegaradan chiqishni aniq belgilaydi.",
+   "fix": {
+    "f": "Oxirgi zarurat chegarasidan chetga chiqish mumkinmi?",
+    "b": "Ha. JK 38-m. 3-q.: xavfni boshqa vositalar bilan oldini olish mumkin bo‘lsa yoki yetkazilgan zarar oldi olingan zarardan oshib ketsa — oxirgi zarurat chegarasidan chetga chiqish. Darslikka ko‘ra teng yoki katta zarar yetkazish mumkin emas.",
+    "jk": "38-m. 3-q.",
+    "par": "4",
+    "iq": "Teng zarar yetkazish yoki undan ham katta zarar yetkazish mumkin emas."
+   }
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Darslik ta’rifiga mos.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "JK 39-m. 2-q.ga mos.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Uch shart to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "JK 40-m. 2-q. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "fix",
+   "why": "Asoslilik shartlari JK 41-m. 2-qismida — jk tuzatildi.",
+   "fix": {
+    "f": "Qanday holatlarda kasb yoki xo‘jalik faoliyatiga bog‘liq tavakkalchilik asosli deb topiladi?",
+    "b": "Ijtimoiy foydali maqsadga yo‘naltirilgan, tavakkalsiz erishib bo‘lmaydigan, zamonaviy ilmiy-texnika bilimlariga mos, zararning oldini olish choralari ko‘rilgan bo‘lsa; odamlar halokati, ekologik halokat yoki og‘ir oqibat xavfini bila turib qilinsa — asosli emas.",
+    "jk": "41-m. 2-q.",
+    "par": "7",
+    "iq": "Ijtimoiy foydali maqsadga erishish uchun kasb yoki xoʻjalik faoliyatiga bogʻliq asosli tavakkalchilik qilib, huquqlar va qonun bilan qoʻriqlanadigan manfaatlarga zarar yetkazish jinoyat deb topilmaydi"
+   }
+  },
+  {
+   "i": 14,
+   "v": "ok",
+   "why": "Darslikdagi farqlar to‘g‘ri berilgan.",
+   "fix": null
+  }
+ ]
+}

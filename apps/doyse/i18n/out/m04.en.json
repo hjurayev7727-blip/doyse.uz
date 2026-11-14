@@ -1,0 +1,360 @@
+{
+ "mission": "m04",
+ "q": {
+  "m04a_0": {
+   "t": "In making the transfers P.O. did not approach any NurPay staff member: having entered the system, he transferred the money by an automated script without their knowledge. This method matches the form of misappropriation under Art. 169, not Art. 168.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 169(1): theft is the covert misappropriation of another's property. CC Art. 168(1): in fraud, property is obtained by deception or abuse of trust — the deceived person hands it over. m04e1: the owner and staff did not consent to the transfer and did not see it."
+  },
+  "m04a_1": {
+   "t": "Theft is the [[covert]] misappropriation of another's property; since P.O. entered the NurPay system [[without authorisation]], his act also contains the element of Art. 169 [[(3)]], point [[(d)]].",
+   "iz": "Wrong fragment — (d). Theft committed by unlawfully (without authorisation) entering or using an information system is CC Art. 169(3)(b). Part 3(d) is theft committed from oil and gas pipelines."
+  },
+  "m04a_2": {
+   "t": "Because D.R., deceived by a phishing email, gave away her login and password, P.O.'s act is assessed under Art. 168(3)(c) as fraud committed using an information system.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. The deception was aimed not at handing over property but only at obtaining the means of access to the system (login and password); nobody voluntarily handed over the money, it was taken covertly. Therefore the act contains not CC Art. 168(3)(c) (2026 version) but the element of CC Art. 169(3)(b) (by unauthorised entry into an information system)."
+  },
+  "m04a_3": {
+   "t": "Fraud [[on an especially large scale]] is punishable under Art. 168 [[(4)]] by imprisonment from eight to [[fifteen]] years, while the same theft is punishable under Art. 169 [[(4)]].",
+   "iz": "Wrong fragment — \"fifteen\". CC Art. 168(4) (2026 version): fraud on an especially large scale is punishable by imprisonment from eight to ten years (or a fine of 400–600 BCA). Eight to fifteen years is the sanction of CC Art. 169(4)."
+  },
+  "m04a_4": {
+   "t": "At 02:05 on 03.02.2026, U.Q. saw the \"red\" alert but did not make the report required by his job description — his conduct falls under the omission form of an act.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 14(1): an act is an action or an omission. CC \"Legal meaning of terms\": omission is socially dangerous, conscious and passive conduct consisting in failure to perform specific actions that one was obliged to perform (m03e3: the duty to report is written in the job description)."
+  },
+  "m04a_5": {
+   "t": "A significant amount is from [[fifty]] to [[three hundred]] times the BCA, a large amount is from three hundred to [[five hundred]] times, and an especially large amount is [[five hundred]] times the BCA or more.",
+   "iz": "Wrong fragment — \"fifty\". CC \"Legal meaning of terms\": a significant amount is from one hundred to three hundred times the BCA. These thresholds separate CC Art. 169(2)(b), part 3(c) and part 4(a)."
+  },
+  "m04a_6": {
+   "t": "Since damage of 3 840 000 000 UZS was caused, P.O.'s act is qualified by the amount of damage under Art. 169(3)(c) (on a large scale).",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. A large amount is from 300 to 500 times the BCA; 500 times or more is an especially large amount (CC \"Legal meaning of terms\"). m04e1 defines the damage as especially large — CC Art. 169(4)(a)."
+  },
+  "m04a_7": {
+   "t": "In P.O.'s act, the [[funds]] transferred to 212 cards are the [[object]] of the crime, while D.R.'s login and password and A.K.'s [[hardware token]] are the [[means]] of the crime.",
+   "iz": "Wrong fragment — \"object\". The funds are the subject matter of the encroachment (\"another's property\" in CC Art. 169(1)); the object is the property relations protected by Chapter X (Misappropriation of another's property). The login, password and token are the means used to access the system."
+  },
+  "m04a_8": {
+   "t": "If P.O. fully compensates the damage caused, Art. 169, like Art. 168, provides that imprisonment and restriction of liberty are not applied.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. The rule that restriction of liberty and imprisonment are not applied when the damage is compensated is found in the last part of CC Art. 168, whereas CC Art. 169 has no such part. That is why correctly distinguishing Art. 168/169 is decisive for the punishment."
+  },
+  "m04a_9": {
+   "t": "Omission is a failure to perform specific actions that [[regulatory documents]] oblige a person to perform, expressed in socially dangerous, conscious and [[active]] conduct; an [[act]] takes the form of an action or an [[omission]].",
+   "iz": "Wrong fragment — \"active\". CC \"Legal meaning of terms\": omission is conscious and PASSIVE conduct; conscious and active conduct is an action. CC Art. 14(1): an act takes the form of an action or an omission."
+  },
+  "m04b_0": {
+   "t": "Using D.R.'s login and password and A.K.'s token, P.O. entered the NurPay system and, with nobody seeing or consenting, transferred 3 840 000 000 UZS to 212 cards by script (BCA = 412 000 UZS). Under which provision is the act qualified by its most serious element?",
+   "o": [
+    "Art. 169(4)(a) — theft on an especially large scale",
+    "Art. 168(4)(a) — fraud on an especially large scale",
+    "Art. 169(3)(b) — theft by unauthorised entry into an information system",
+    "Art. 167(3)(d) — embezzlement using computer equipment"
+   ],
+   "iz": "The method is covert taking (CC Art. 169(1)); 3 840 000 000 : 412 000 ≈ 9 320 BCA — an especially large amount: the most serious element is CC Art. 169(4)(a). The element of Art. 169(3)(b) is also present but is a lesser part; Art. 168 is obtaining by deception; Art. 167 concerns entrusted property, and the money was not entrusted to P.O."
+  },
+  "m04b_1": {
+   "t": "Investigator: \"D.R. was deceived by a phishing email, so P.O.'s act is fraud.\" Which of the following refutes this view?",
+   "o": [
+    "In fraud the victim can only be a natural person, and NurPay is an organisation",
+    "The deception aimed not at handing over property but at obtaining the means of access to the system",
+    "Since D.R. voluntarily gave the login and password, the owner is deemed to have consented",
+    "The deception was on 28.01 and the money was taken on 03.02, so they are unconnected"
+   ],
+   "iz": "In fraud the deceived person hands over the property himself (CC Art. 168(1)). m04e1: the owner and staff did not see the transfer and did not consent — the money was taken covertly (CC Art. 169(1)). Giving away a login and password is not handing over property; the CC contains no rule limiting victims to natural persons."
+  },
+  "m04b_2": {
+   "t": "According to m04e2, 4 backup server disks (not taken out of the warehouse) were found in R.X.'s bag, and a duplicate key used to enter the warehouse was found in his pocket. Choose the line in which the elements of the crime are correctly distinguished.",
+   "o": [
+    "Disks — object of the encroachment, duplicate key — subject matter of the encroachment",
+    "Duplicate key — subject matter of the encroachment, disks — means of the crime",
+    "Disks — subject matter of the encroachment, duplicate key — means of the crime",
+    "Disks — subject matter of the encroachment, duplicate key — object of the encroachment"
+   ],
+   "iz": "The subject matter is the material thing at which the encroachment is directly aimed (the disks); the means is a thing that facilitates the commission of the crime (the duplicate key — for entry). The object is not a thing but a social relation protected by law (CC Art. 14(2): protected objects)."
+  },
+  "m04b_3": {
+   "t": "R.X. had a 60 cm metal pipe in his hands (m04e2). Suppose R.X. had used this pipe to intentionally inflict bodily injury of medium gravity on J.E.: in which paragraph is the element of using a weapon provided for?",
+   "o": [
+    "Art. 104(2)(k) — using objects as a weapon",
+    "Art. 109(2)(c) — using objects as a weapon",
+    "Art. 105(2)(k) — using objects as a weapon",
+    "Art. 105(2)(l) — using objects as a weapon"
+   ],
+   "iz": "Bodily injury of medium gravity is CC Art. 105; \"using a weapon or objects that may be used as a cold weapon\" is CC Art. 105(2)(l). Art. 105(2)(k) is commission by an especially dangerous recidivist; Art. 104(2)(k) is for grave injury, Art. 109(2)(c) for minor injury."
+  },
+  "m04b_4": {
+   "t": "At 03:40 on 03.02.2026, B.S. deleted the NurPay server logs from his home. Which element of the actus reus must necessarily be established to hold him liable under Art. 278⁴(1)?",
+   "o": [
+    "Damage on a large scale or serious harm, and causation with it",
+    "Deleting the logs is sufficient in itself; the consequences need not be established",
+    "Only damage on an especially large scale — otherwise the act is not a crime",
+    "That a special virus program was used to delete the logs"
+   ],
+   "iz": "CC Art. 278⁴(1): deleting information is a crime if it \"caused damage on a large scale or serious harm\" — the consequence and causation are mandatory elements. Damage on an especially large scale is part 2(a) (aggravating); a virus program is an element of Art. 278⁶."
+  },
+  "m04b_5": {
+   "t": "Suppose that in the daytime, while lawfully present in the warehouse and aware that J.E. was watching, R.X. ran off with the disks without using violence, and they were worth less than a significant amount. By method, which provision does the act fall under?",
+   "o": [
+    "Art. 169(1) — covert misappropriation of another's property",
+    "Art. 164(1) — robbery, an attack with dangerous violence",
+    "Art. 166(1) — open misappropriation of another's property",
+    "Art. 166(2)(a) — open theft with non-dangerous violence"
+   ],
+   "iz": "Taking in full view of the owner or guard, with the offender aware of this, is the open method: CC Art. 166(1) (open theft). There is no covertness — so not Art. 169; there is no violence — so neither Art. 164 nor Art. 166(2)(a)."
+  },
+  "m04b_6": {
+   "t": "If the court erroneously qualifies P.O.'s act under Art. 168(4)(a) instead of Art. 169(4)(a), how does the upper limit of imprisonment change?",
+   "o": [
+    "It does not change — up to fifteen years in both parts",
+    "It rises from ten to fifteen years",
+    "It falls from fifteen to ten years",
+    "It falls from eight to five years"
+   ],
+   "iz": "CC Art. 169(4): eight to fifteen years; CC Art. 168(4) (2026 version): eight to ten years (or a fine of 400–600 BCA). The wrong qualification lowers the upper limit from 15 to 10 years; the lower limit is 8 years in both."
+  },
+  "m04b_7": {
+   "t": "P.O. stole the money (Art. 169), and B.S. deleted the server logs (Art. 278⁴). According to the structure of the Special Part, in which chapter is Art. 278⁴ located, and which generic object does it thereby protect?",
+   "o": [
+    "Chapter X — misappropriation of another's property",
+    "Chapter XI — property crimes not involving misappropriation",
+    "Chapter XVII — crimes against public safety",
+    "Chapter XX¹ — crimes in the field of information technology"
+   ],
+   "iz": "CC Art. 278⁴ is in \"Chapter XX¹. Crimes in the field of information technology\"; CC Art. 169 is in Chapter X (misappropriation of another's property). The objects differ — that is why the two acts are assessed separately."
+  },
+  "m04c_0": {
+   "t": "Using D.R.'s login and password and A.K.'s token, P.O. entered the NurPay system and transferred 3 840 000 000 UZS without letting anyone know (BCA = 412 000 UZS). Which elements of Art. 169 are present in his act? (select 2 or 3 correct answers)",
+   "o": [
+    "Part 3(c) — theft committed on a large scale",
+    "Part 3(b) — theft by unauthorised entry into an information system",
+    "Part 2(d) — theft by entering a storehouse or premises",
+    "Part 4(a) — theft committed on an especially large scale",
+    "Part 2(a) — theft of items from hand luggage"
+   ],
+   "iz": "CC Art. 169(3)(b): entering with someone else's login, password and token is unlawful (unauthorised) entry into an information system; part 4(a): 3 840 000 000 : 412 000 ≈ 9 320 BCA — an especially large amount (500 BCA or more). A \"large amount\" is limited to 300–500 BCA; there was no physical entry into a building and no pickpocketing."
+  },
+  "m04c_1": {
+   "t": "Ambulance record: call at 02:48, crew at 03:35 (47 minutes late); R.X. has a skull fracture, an injury dangerous to life; \"injury from J.E.'s 2nd blow, the delay did not affect the outcome\". Which conclusions are correct? (2 or 3)",
+   "o": [
+    "The grave injury is causally linked to J.E.'s 2nd blow",
+    "Because of the delay, the crew is also deemed to have caused the consequence",
+    "The 47-minute delay is not found to be a cause of the consequence",
+    "The injury is of medium gravity because R.X. survived",
+    "The road repairs are found to be the main cause of the consequence"
+   ],
+   "iz": "The consequence (grave injury) resulted from J.E.'s 2nd blow; the delay did not affect the outcome — it is not part of the causal chain. An injury dangerous to life is grave (CC Art. 104(1)); the victim's survival does not change the degree of gravity."
+  },
+  "m04c_2": {
+   "t": "Which circumstances provide grounds for distinguishing P.O.'s act from fraud (Art. 168) and assessing it as theft (Art. 169)? (2 or 3)",
+   "o": [
+    "D.R. believed the letter came from the Tax Committee",
+    "The damage amounted to an especially large amount",
+    "The owner and staff did not see the transfer",
+    "The system was entered by means of information technology",
+    "The money was transferred by a script without anyone's involvement"
+   ],
+   "iz": "Covertness is an element of theft (CC Art. 169(1)): nobody saw the transfer or voluntarily handed over the money (m04e1). An especially large amount and use of information technology exist in both articles (CC Art. 168(3)(c) — 2026 version, (4)(a); Art. 169(3)(b), (4)(a)), so they do not distinguish them."
+  },
+  "m04c_3": {
+   "t": "The BCA is 412 000 UZS. What must the minimum damage be, in millions of UZS, for P.O.'s act to be qualified under Art. 169(4)(a) (especially large amount)? (number only)",
+   "iz": "CC \"Legal meaning of terms\": an especially large amount is five hundred times the BCA or more. 500 × 412 000 = 206 000 000 UZS. 3 840 000 000 UZS is far above this — CC Art. 169(4)(a).",
+   "u": "mln UZS"
+  },
+  "m04c_4": {
+   "t": "Suppose P.O., acting alone and by the same method (unauthorised entry into the system), stole 150 000 000 UZS; there is no group, recidivism or other qualifying element, and the BCA is 412 000 UZS. What is the maximum term of imprisonment under the relevant part, in years? (number only)",
+   "iz": "150 000 000 : 412 000 ≈ 364 BCA — a large amount (300–500). Both unauthorised entry and a large amount fall under CC Art. 169(3) (points (b), (c)) — imprisonment from five to eight years. The maximum is 8 years.",
+   "u": "years"
+  },
+  "m04c_5": {
+   "t": "Which piece of evidence directly proves that the money was taken covertly, without the owner's knowledge or consent?",
+   "iz": "m04e1: the transfers were made by script without operators, the owner or staff did not consent and did not see them — covertness (CC Art. 169(1)). m03e2 shows that D.R. was deceived, but not that property was handed over; m02e1 shows only the point of entry."
+  },
+  "m04c_6": {
+   "t": "Which piece of evidence makes it possible to establish whose action exactly caused R.X.'s injury and whether the ambulance delay affected the outcome?",
+   "iz": "m04e3: the doctor's conclusion — \"injury from J.E.'s 2nd blow; the delay did not affect the outcome\"; the injury is dangerous to life (CC Art. 104(1)). m04e2 is only a list of items, m01e1 a general complaint about the clash."
+  },
+  "m04c_7": {
+   "t": "R.X.'s skull fracture was assessed as a grave injury. Which of the following criteria is the basis for this?",
+   "o": [
+    "Impairment of health for a period of 21 days to 4 months",
+    "Being dangerous to life at the time of infliction",
+    "Loss of working capacity of 10 to 33 percent",
+    "Impairment of health for 6 to 21 days"
+   ],
+   "iz": "CC Art. 104(1): an injury \"dangerous to life at the time of infliction\" is grave. 21 days–4 months and 10–33% are medium gravity (CC Art. 105(1)), 6–21 days is minor (CC Art. 109(1))."
+  },
+  "m04d_0": {
+   "t": "NurPay company's property relations concerning ownership of its own property (P.O.'s act)",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "The object is a social relation protected by law; misappropriation encroaches on the property relations protected by Chapter X (Misappropriation of another's property) (CC Art. 169, CC Art. 14(2)).",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_1": {
+   "t": "Social relations in the field of information technology (B.S. deleting NurPay's logs)",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "CC Art. 278⁴ is in Chapter XX¹ — \"Crimes in the field of information technology\"; the chapter title indicates the generic object.",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_2": {
+   "t": "NurPay funds transferred to 212 cards — as another's property",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "The funds are the subject matter of the theft: \"another's property\" (CC Art. 169(1)).",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_3": {
+   "t": "4 backup server disks found in R.X.'s bag, not taken out of the warehouse",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "The disks are the material thing at which the encroachment is directly aimed, i.e. the subject matter (m04e2; property within the meaning of CC Art. 169(1)).",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_4": {
+   "t": "Duplicate key found in R.X.'s pocket, used to enter the archive warehouse",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "The duplicate key is a means that facilitated the commission of the crime; it is not the subject matter of the encroachment (m04e2; compare: CC Art. 169(2)(d) — method of entering premises).",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_5": {
+   "t": "A.K.'s hardware token and D.R.'s login and password used to enter the NurPay system",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "The token and the login and password are the means of unauthorised entry (m04e1); the method is CC Art. 169(3)(b).",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_6": {
+   "t": "Property damage suffered by NurPay as 1 740 000 000 UZS was withdrawn in cash from 212 cards and 2 100 000 000 UZS was converted into crypto",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "The consequence is the harm caused to the object as a result of the encroachment; in total 3 840 000 000 UZS — an especially large amount (CC Art. 169(4)(a)).",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04d_7": {
+   "t": "R.X.'s skull fracture — a grave injury dangerous to life at the time it was inflicted",
+   "o": [
+    "Object of the encroachment",
+    "Subject matter of the encroachment",
+    "Instrument or means of the crime",
+    "Socially dangerous consequence"
+   ],
+   "iz": "An injury dangerous to life is the consequence of grave bodily injury (CC Art. 104(1)); according to m04e3 it is causally linked to J.E.'s 2nd blow.",
+   "ttl": "Sort the elements of the crime in the NurPay case"
+  },
+  "m04z_0": {
+   "t": "At 05:10 on 03.02.2026 a second batch of transfers worth 1 200 000 000 UZS was sent, but the bank's anti-fraud system automatically stopped it and the money did not leave the account. The group did not stop the transfer itself. How is the second wave assessed in terms of actus reus and consequence?",
+   "o": [
+    "Completed theft — from the moment the transfer order was sent",
+    "Preparation for a crime — Art. 25(1), the act had not begun",
+    "Voluntary renunciation — Art. 26, excludes liability",
+    "Attempt — Art. 25(2), the consequence did not occur for reasons beyond the person's control"
+   ],
+   "iz": "The theft had begun (the transfers were sent), but the property did not leave the account — the consequence did not occur because of the bank, i.e. a circumstance beyond the person's control: CC Art. 25(2) (attempt). Not preparation — execution had begun; not voluntary renunciation — it was the bank that stopped it (CC Art. 26(1))."
+  },
+  "m04z_1": {
+   "t": "m04e4: on 03.02.2026, 1 740 000 000 UZS was withdrawn in cash from 212 cards and 2 100 000 000 UZS was converted into crypto; the second wave of 1 200 000 000 UZS at 05:10 was stopped by the bank and did not leave the account. What is the damage actually caused by the completed theft, in millions of UZS? (number only)",
+   "iz": "The consequence is the property actually taken: 1 740 + 2 100 = 3 840 mln UZS (matching the sum in complaint m01e1). The stopped 1 200 mln UZS is not damage from the completed crime — it is assessed separately as an attempt under CC Art. 25(2).",
+   "u": "mln UZS"
+  },
+  "m04z_2": {
+   "t": "Summarise all the evidence (m04e1–m04e4): P.O.'s act, the items found on R.X., the cause of R.X.'s injury and the fate of the second wave. Which conclusions are correct? (2 or 3)",
+   "o": [
+    "P.O. — Art. 169(4)(a): the method is covert, entry unauthorised",
+    "Disks — subject matter of the encroachment, duplicate key — means",
+    "The second wave is also added to the damage, making it 5 040 mln",
+    "Because D.R. was deceived, the act moves to Art. 168(4)(a)",
+    "The ambulance delay is not causally linked to the injury"
+   ],
+   "iz": "P.O. — CC Art. 169(4)(a) (the element of part 3(b) is also present); the disks are the subject matter, the key is the means; the delay did not affect the outcome (m04e3). The second wave is not damage because the property did not leave (CC Art. 25(2)); the deception was aimed only at obtaining the login — not CC Art. 168."
+  },
+  "m04z_3": {
+   "t": "The judgment is delivered in September 2026 and the current text of the CC applies (the hypothetical change of law from seminar 02 is no longer taken into account). P.O.'s act has been qualified under Art. 169(4)(a). What is the range of the term of imprisonment in the sanction?",
+   "o": [
+    "From eight to fifteen years",
+    "From ten to fifteen years",
+    "From five to eight years",
+    "From eight to ten years"
+   ],
+   "iz": "Current CC Art. 169(4): imprisonment from eight to fifteen years. \"From ten\" is only the hypothetical condition in m02e4; 5–8 years is CC Art. 169(3); 8–10 years is CC Art. 168(4) (2026 version, fraud)."
+  }
+ },
+ "ev": {
+  "m04e1": {
+   "tur": "Expert examination",
+   "sarlavha": "Method of transferring the money",
+   "matn": "The transfers were made by entering the NurPay system with D.R.'s login and password and A.K.'s hardware token, without the involvement of operators, by means of an automated script. Neither the owner nor any of its staff consented to the transfer or saw it. Amount of damage — an especially large amount."
+  },
+  "m04e2": {
+   "tur": "Physical evidence",
+   "sarlavha": "Items seized at the warehouse",
+   "matn": "1) Metal pipe, 60 cm long (was in R.X.'s hands).\n2) Rubber baton (J.E.'s service equipment).\n3) 4 backup server disks (in R.X.'s bag, not taken out of the warehouse).\n4) Duplicate key (in R.X.'s pocket)."
+  },
+  "m04e3": {
+   "tur": "Medical document",
+   "sarlavha": "Ambulance record",
+   "matn": "02:48 — call received. 03:35 — crew arrived (delay of 47 minutes due to road repairs).\nR.X.: skull fracture, grave injury dangerous to life. Doctor's conclusion: \"injury from J.E.'s 2nd blow; the delay did not affect the outcome\"."
+  },
+  "m04e4": {
+   "tur": "Information note",
+   "sarlavha": "Second wave",
+   "matn": "At 05:10 on 03.02.2026 a second batch of transfers worth 1 200 000 000 UZS was sent. The bank's anti-fraud system automatically stopped it: the money did not leave the account. Meanwhile, 1 740 000 000 UZS was withdrawn in cash from 212 cards and 2 100 000 000 UZS was converted into crypto."
+  }
+ },
+ "case": {
+  "oldin": [
+   "P.O.'s act is especially grave; F.T.'s is in the grave category.",
+   "D.R. says \"I made a mistake\"; U.Q. saw the alert and kept silent.",
+   "The students who sold 40 cards are being checked."
+  ],
+  "vazifa": "What was encroached upon, and by what method? Establish the object, subject matter, consequence and causation."
+ }
+}

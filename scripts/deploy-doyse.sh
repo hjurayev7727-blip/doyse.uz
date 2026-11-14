@@ -1,0 +1,64 @@
+#!/bin/sh
+# DOYSE deploy (monorepo): avval sinov sayti, egasi bosib ko'radi, keyin prod.
+#   sh scripts/deploy-doyse.sh sinov   — sinov.doyse.uz ga (o'z bazasi, bot jim, cron yo'q)
+#   sh scripts/deploy-doyse.sh prod    — doyse.uz ga; faqat shu commit sinovga chiqarilgan bo'lsa
+#   QURUQ=1 qo'shilsa — tekshiruvlar va build yuradi, hech narsa chiqarilmaydi.
+# Eski qoidalar saqlangan (DOYSE/CLAUDE.md 3-bo'lim): faqat main, toza papka, test darvozasi, oxirgi prodni o'z ichiga olgan commit.
+set -e
+cd "$(dirname "$0")/.."
+ROOT="$PWD"; APP="$ROOT/apps/doyse"; M="${1:-}"
+case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
+export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
+ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
+toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
+
+B=$(git symbolic-ref --short -q HEAD || true)
+[ "$B" = main ] || { echo "❌ Deploy faqat main branchdan (hozir: ${B:-aniqlanmadi})."; exit 1; }
+toza "Commit qilinmagan o'zgarish bor — deploy qilinmaydi"
+if git rev-parse -q --verify refs/tags/prod > /dev/null; then
+  git merge-base --is-ancestor prod HEAD || { echo "❌ HEAD oxirgi prod ($(git rev-parse --short prod)) ni o'z ichiga olmaydi — eski nusxa."; exit 1; }
+fi
+if [ "$M" = prod ]; then
+  [ "$(git rev-parse -q --verify refs/tags/sinov || true)" = "$(git rev-parse HEAD)" ] || { echo "❌ Bu commit sinov saytiga chiqarilmagan. Avval: sh scripts/deploy-doyse.sh sinov"; exit 1; }
+fi
+git log --oneline -1
+
+# sayt har deployda qayta yig'iladi (yig'ilgan fayllar gitda yo'q), keyin to'liq darvoza
+npx turbo run build test
+(cd "$APP" && sh test/gate.sh) || { echo "❌ Test darvozasi yiqildi — deploy qilinmaydi."; exit 1; }
+toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
+if git ls-files | grep -E "(^|/)\.dev\.vars|(^|/)\.env|\.wshim|_demo\.json|cf_token|sinov\.env$"; then echo "❌ Maxfiy fayl gitda — deploy qilinmaydi."; exit 1; fi
+[ -z "$QURUQ" ] || { echo "✅ QURUQ: tekshiruvlar o'tdi, hech narsa chiqarilmadi."; exit 0; }
+
+T="$HOME/.config/doyse/cf_token"
+if [ -f "$T" ]; then export CLOUDFLARE_API_TOKEN="$(tr -d ' \r\n' < "$T")"; else echo "⚠️  Token yo'q ($T) — wrangler login ishlatiladi (1 soat)."; fi
+cd "$APP"
+
+if [ "$M" = sinov ]; then
+  [ -f "$ROOT/scripts/sinov.env" ] || { echo "❌ scripts/sinov.env yo'q — docs/SINOV-MUHITI.md dagi bir martalik sozlashni bajaring."; exit 1; }
+  . "$ROOT/scripts/sinov.env"
+  python3 "$ROOT/scripts/sinov-config.py" wrangler.toml .wrangler.sinov.toml "$SINOV_D1_ID"
+  ask "Sinov saytiga (sinov.doyse.uz) chiqaraymi? Prod o'zgarmaydi."
+  wrangler deploy -c .wrangler.sinov.toml
+  wrangler pages deploy site --project-name dosye --branch sinov --commit-dirty=true
+  git tag -f sinov HEAD
+  echo "✅ Sinov tayyor: https://sinov.doyse.uz — bosib ko'ring, keyin: sh scripts/deploy-doyse.sh prod"
+  exit 0
+fi
+
+ask "Sinov saytini (sinov.doyse.uz) bosib ko'rdingizmi va hammasi joyidami?"
+# har prod deploy oldidan baza zaxirasi (o'tkazib yuborish: ZAXIRASIZ=1)
+if [ -z "$ZAXIRASIZ" ]; then
+  Z="$ROOT/../ZAXIRA/doyse-d1-$(date +%F-%H%M).sql"
+  wrangler d1 export doyse --remote --output "$Z" || { echo "❌ Zaxira olinmadi — deploy to'xtatildi (baribir davom etish: ZAXIRASIZ=1)."; exit 1; }
+  echo "zaxira: $Z"
+fi
+ask "Worker (server) va saytni PRODga (doyse.uz) chiqaraymi?"
+wrangler deploy
+wrangler pages deploy site --project-name dosye --branch main --commit-dirty=true
+git tag -f prod HEAD
+echo "✅ Prod tayyor: https://doyse.uz ($(git rev-parse --short HEAD))"
+if git remote get-url origin > /dev/null 2>&1; then
+  ask "GitHub (yopiq repo) ga push qilaymi?"
+  git push origin main
+fi

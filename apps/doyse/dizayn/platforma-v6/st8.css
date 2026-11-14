@@ -1,0 +1,95 @@
+/* 11.11 (16-poll): Talaba va Ustoz — Studicata uslubi, monoxrom shisha + sariq; butun saytda kartalar pastdan ketma-ket suzib chiqadi */
+.gs8{background:var(--c-glass);-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border:1px solid var(--c-line);border-radius:20px;box-shadow:var(--c-shadow);color:var(--c-text)}
+a.gs8{text-decoration:none;transition:border-color .18s,transform .18s}a.gs8:hover{border-color:var(--s3y);transform:translateY(-2px)}
+
+/* sarlavha va pill tablar */
+.th8 .k3{margin-bottom:4px}.th8 h1{overflow-wrap:anywhere}
+.tb8{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin:18px 0 0}.tb8::-webkit-scrollbar{display:none}.tb8 a{flex:none}
+.t8 .sb4x:first-of-type,.u8 .sb4x:first-of-type{border-top:0}
+.lk8{color:var(--c-muted);font:600 14px var(--sans);text-decoration:none}.lk8:hover{color:var(--c-text);text-decoration:underline}
+.fi8{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:var(--c-surface-2);color:var(--c-text);position:relative}
+.fi8::after{content:"";position:absolute;right:-3px;top:-3px;width:10px;height:10px;border-radius:50%;background:var(--c,transparent);box-shadow:0 0 0 2px var(--c-surface)}
+.br8{display:block;height:6px;border-radius:9px;background:var(--c-surface-3);overflow:hidden;margin-top:8px}.br8 i{display:block;height:100%;border-radius:9px;background:var(--s3y)}
+
+/* Talaba dashboard */
+.jb8,.gm8,.nx8,.hs8{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:16px 20px;margin-bottom:14px}
+.jb8>div,.hs8>div{flex:1;min-width:220px;display:flex;flex-direction:column;gap:3px}.jb8 b,.hs8 b{font:700 17px var(--sans)}.jb8 small,.hs8 small{color:var(--c-muted);font-size:14px}
+.jb8 .jn18{display:flex;gap:8px;margin:0}.jb8 .jn18 input{width:150px;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--c-line-2);background:var(--c-surface);color:var(--c-text);font:700 16px var(--sans);letter-spacing:.2em;text-transform:uppercase}
+.gm8 svg,.gm8 img{width:64px;height:auto;flex:none}.gm8t{flex:1;min-width:200px;display:flex;flex-direction:column;gap:3px}.gm8t small{color:var(--c-muted)}
+.gm8n{display:flex;flex-direction:column;min-width:86px}.gm8n b{font:800 24px var(--sans);letter-spacing:-.01em}.gm8n small{color:var(--c-muted);font-size:13px}.gm8 .bn3{margin-left:auto}
+.nx8>div{flex:1;min-width:200px;display:flex;flex-direction:column;gap:2px}.nx8 small{color:var(--c-muted);font-size:13px}.nx8 b{font:700 18px/1.25 var(--sans);overflow-wrap:anywhere}
+.fg8{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.fk8{display:flex;flex-direction:column;gap:6px;padding:20px;min-width:0}.fk8 b{font:700 18px/1.2 var(--sans);margin-top:10px;overflow-wrap:anywhere}.fk8 small{color:var(--c-muted);font-size:13.5px}.fk8.off{opacity:.55}
+.vs8{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.vt8{display:flex;align-items:center;gap:12px;padding:16px 18px;min-width:0}.vt8 span{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--s3tint);color:var(--c-brand-text);flex:none}.vt8 b{font:700 16px var(--sans)}
+
+/* eski kartalar Talaba/Ustoz ichida — monoxrom shisha (16-poll 3, 5) */
+.t8 .cd.gl,.u8 .cd.gl,.t8 .glass8,.t8 .ty18,.t8 .kc3,.ub8~* .cd.gl{background:var(--c-glass)!important;-webkit-backdrop-filter:blur(18px) saturate(1.3);backdrop-filter:blur(18px) saturate(1.3);border:1px solid var(--c-line)!important;border-radius:20px!important;box-shadow:var(--c-shadow)!important;color:var(--c-text)!important}
+.t8 .ty18{--a:var(--c-text)}.t8 .ty18 img{border-radius:14px}.t8 .ty18 em{color:var(--c-brand-text)!important}.t8 .ti18{background:var(--c-surface-2)!important;color:var(--c-text)!important}
+.t8 .fchip8 .fc8,.fcx8 .fc8x{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--c-line-2)!important;background:var(--c-surface)!important;color:var(--c-text)!important;font:600 14px var(--sans);text-decoration:none;white-space:nowrap;box-shadow:none!important}
+.t8 .fchip8 .fc8.on,.fcx8 .fc8x.on{background:var(--c-text)!important;color:var(--c-bg)!important;border-color:var(--c-text)!important}.t8 .fchip8 .fc8 i,.fcx8 i{width:8px;height:8px;border-radius:50%;flex:none}
+.fcx8{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:18px}.fcx8::-webkit-scrollbar{display:none}.fcx8 .off{opacity:.5}
+.t8 .fchip8{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+
+/* fan sahifasi: chap mundarija + o'ngda mavzu (16-poll 2) */
+.fp8{display:grid;grid-template-columns:320px minmax(0,1fr);gap:20px;align-items:start}
+.toc8{position:sticky;top:84px;padding:6px;max-height:calc(100vh - 110px);overflow:auto}
+.toc8 summary{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:12px 14px;cursor:pointer;list-style:none}.toc8 summary::-webkit-details-marker{display:none}.toc8 summary small{color:var(--c-muted)}
+.toc8 ol{list-style:none;margin:0;padding:0 4px 6px;display:grid;gap:2px}
+.toc8 a{display:flex;gap:12px;align-items:flex-start;padding:10px;border-radius:12px;color:var(--c-text);text-decoration:none}.toc8 a:hover{background:var(--c-surface-2)}
+.toc8 a[aria-current]{background:var(--c-text);color:var(--c-bg)}.toc8 a[aria-current] small{color:inherit;opacity:.75}
+.toc8 i{display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid currentColor;font:700 12px var(--sans);font-style:normal;opacity:.8}.toc8 a.dn i{background:var(--s3y);border-color:var(--s3y);color:var(--s3ink);opacity:1}
+.toc8 span{display:flex;flex-direction:column;gap:2px;min-width:0}.toc8 b{font:600 14.5px/1.3 var(--sans);overflow-wrap:anywhere}.toc8 small{color:var(--c-muted);font-size:12.5px}
+.ls8{padding:22px;min-width:0;overflow:hidden}.ls8 h1,.ls8 h2{overflow-wrap:anywhere}
+
+/* Ustoz dashboard (16-poll 9–12) */
+.hs8 .bn3{gap:8px}
+.cl8s{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;margin:14px 0}
+.cl8{display:flex;flex-direction:column;gap:14px;padding:18px;min-width:0}.cl8.off{opacity:.62}
+.cl8h{display:flex;gap:12px;align-items:center}.cl8h>div{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.cl8h b{font:700 17px/1.25 var(--sans);overflow-wrap:anywhere}.cl8h small{color:var(--c-muted);font-size:13px}
+.bdg8{font:700 11px var(--sans);font-style:normal;letter-spacing:.06em;text-transform:uppercase;padding:4px 8px;border-radius:999px;background:var(--s3tint);color:var(--c-brand-text)}
+.sx8{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0}.sx8 div{padding:10px 12px;border-radius:12px;background:var(--c-surface-2)}.sx8 dt{color:var(--c-muted);font-size:12.5px}.sx8 dd{margin:2px 0 0;font:800 22px var(--sans)}
+.cl8a{display:flex;flex-wrap:wrap;gap:6px}
+.cl8f{display:flex;align-items:center;gap:14px;flex-wrap:wrap;font:500 13.5px var(--sans);color:var(--c-muted)}.cl8f label{display:flex;gap:6px;align-items:center;flex:1}.cl8f a{color:var(--c-text)}
+.u8 .nc7{margin-top:6px}
+.ub8{max-width:1180px;margin:20px auto 0;padding:0 24px}
+
+/* Seminar boshlash oynasi */
+.chs8{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 12px}.chs8.ql8{max-height:none}   /* hamma mavzu ko'rinsin: ichki aylantirish 9–15-mavzularni yashirardi */
+.pill:disabled,.bn3:disabled{opacity:.45;cursor:not-allowed}
+.ch8{min-height:38px;padding:0 14px;border-radius:999px;border:1px solid var(--c-line-2);background:var(--c-surface);color:var(--c-text);font:600 14px var(--sans);cursor:pointer;text-align:left}
+.ch8[aria-pressed=true]{background:var(--c-text);color:var(--c-bg);border-color:var(--c-text)}
+
+@media(max-width:860px){.fp8{grid-template-columns:1fr}.toc8{position:static;max-height:none}.gm8 .bn3{margin-left:0}.cl8s{grid-template-columns:1fr}.jb8 .jn18{width:100%}.jb8 .jn18 input{flex:1;width:auto}}
+
+/* butun sayt: pastdan 16 px, 60 ms oraliq (16-poll 4, 15); harakatni kamaytirish yoqilsa — yo'q */
+@media(prefers-reduced-motion:no-preference){
+ .rv8{opacity:0;transform:translateY(16px)}
+ .rv8.in{opacity:1;transform:none;transition:opacity .5s cubic-bezier(.2,0,0,1) var(--d8,0ms),transform .6s cubic-bezier(.2,0,0,1) var(--d8,0ms)}
+}
+/* fan sahifasi ichida keyingi mavzu — fan rangi o'rniga shisha (16-poll 3) */
+.ls8 .nx19{background:var(--c-surface-2)!important;color:var(--c-text)!important;border:1px solid var(--c-line);box-shadow:none!important;margin-bottom:8px}.ls8 .nx19 span{color:var(--c-brand-text)}
+.of8{margin-top:6px}.of8 summary{cursor:pointer;font:600 14px var(--sans);color:var(--c-muted);padding:6px 0}.of8 summary:hover{color:var(--c-text)}
+.jb8 .jn18{flex-direction:row;flex-wrap:nowrap;align-items:center}.jb8 .jn18 .pill{flex:none}
+@media(max-width:860px){.ls8{padding:10px;border-radius:16px}.jb8,.gm8,.nx8,.hs8{padding:14px 16px}}
+
+/* 11.11 tahlil: birinchi ekran matni animatsiyani kutmaydi (LCP); mehmon Ustoz sahifasi; mobil cookie paneli bir qator */
+:root body .hr3 .hx3 .rv2{opacity:1;transform:none;filter:none;transition:none}
+.um8>*{max-width:760px}.um8 h2{font:800 clamp(28px,4vw,44px)/1.1 var(--sans);letter-spacing:-.02em;margin:10px 0 12px;color:var(--c-text)}.um8p{font:400 18px/1.55 var(--sans);color:var(--c-muted);margin:0 0 18px}
+.um8 ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:10px}.um8 li{padding:14px 16px;border:1px solid var(--c-line);border-radius:14px;background:var(--c-surface-2);font:400 15px/1.5 var(--sans);color:var(--c-muted)}.um8 li b{color:var(--c-text)}
+.um8a{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}.um8 small{color:var(--c-muted);font:400 13px/1.5 var(--sans)}
+[data-go][role=link]:focus-visible{outline:2px solid var(--c-brand-text);outline-offset:3px;border-radius:12px}
+@media(max-width:860px){.ck4{padding:12px 14px;gap:10px;bottom:10px}.ck4 .ckl4{display:none}}
+#vw:focus{outline:none}
+
+/* 11.11 UX: Talaba 3 tab — telefonda pastki menyu (Abituriyent .ab5 kabi) */
+@media(max-width:560px){.tb8{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;padding:8px 10px calc(8px + env(safe-area-inset-bottom));background:var(--c-surface);border-top:1px solid var(--c-line);display:grid;grid-template-columns:repeat(3,1fr);gap:6px;overflow:visible}
+ .tb8 a{justify-content:center;text-align:center;padding-left:0;padding-right:0}.rp4:has(.tb8){padding-bottom:84px}}
+
+/* 11.11 UX: cookie oynasi pastki menyu ustiga tushmaydi */
+@media(max-width:560px){body:has(.ab5) .ck4,body:has(.tb8) .ck4{bottom:calc(72px + env(safe-area-inset-bottom))}}
+
+/* 11.11 (4-poll): rol FAQAT tepadan almashadi — telefonda ham header ichida 4 ta pill qatori */
+@media(max-width:860px){html:root body header.tb{flex-wrap:wrap}
+ html:root body header.tb .nav8.nv4{display:flex!important;order:9;flex:1 0 100%;justify-content:space-between;margin-top:8px}
+ html:root body header.tb .nav8.nv4 .rb4{flex:1;justify-content:center;padding:0 4px;height:34px;font-size:13.5px}}

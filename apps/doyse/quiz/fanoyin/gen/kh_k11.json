@@ -1,0 +1,892 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda huquq va erkinliklar kafolatining qaysi turi namoyon bo‘lmoqda?",
+    "cats": [
+     "Huquqiy kafolat",
+     "Institutsional kafolat",
+     "Texnik kafolat",
+     "Infratuzilmaviy kafolat"
+    ],
+    "cards": [
+     {
+      "t": "A. Yangi qabul qilingan qonunda nogironligi bo‘lgan bolalarning umumta’lim maktabida o‘qish huquqi aniq va ravshan mustahkamlab qo‘yildi.",
+      "c": 0,
+      "e": "Huquqning qonunda aniq mustahkamlanishi kafolatning ilk ko‘rinishi bo‘lib, huquqiy kafolat hisoblanadi.",
+      "s": ""
+     },
+     {
+      "t": "A. Asosiy qonunga xotin-qizlar va erkaklar teng huquqli ekanligi hamda davlat ularga teng imkoniyatlarni ta’minlashi haqidagi norma kiritildi.",
+      "c": 0,
+      "e": "Tenglik huquqining Konstitutsiyada qayd etilishi huquqiy kafolatdir: huquq avvalo normada mustahkamlanadi.",
+      "s": "Konstitutsiya 58-m."
+     },
+     {
+      "t": "A. Davlat organlari va hokimlarning qonunga xilof qarorlari ustidan fuqarolar shikoyatini ko‘rish uchun alohida sudlar tizimi tuzildi.",
+      "c": 1,
+      "e": "Huquqni ro‘yobga chiqarishga mas’ul organlarning qonun asosida tashkil etilishi institutsional kafolatdir; ma’muriy sudlar bunga misol.",
+      "s": "Konstitutsiya 55-m."
+     },
+     {
+      "t": "A. Fuqarolarning yashash joyida ro‘yxatga olinishi va erkin harakatlanishini ta’minlash uchun qonun asosida migratsiya xizmati tashkil etildi.",
+      "c": 1,
+      "e": "Muayyan huquqlarni amalga oshirishga sharoit yaratuvchi ommaviy boshqaruv organining tashkil etilishi institutsional kafolatga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "A. Maktab yonidagi ko‘chada piyodalar xavfsizligi uchun yo‘l belgilari o‘rnatildi, kechasi yo‘l yoritgichlar bilan yoritiladigan bo‘ldi.",
+      "c": 2,
+      "e": "Yo‘l belgilari, tungi yoritgichlar va texnik xavfsizlik vositalari huquqlardan foydalanishni qulaylashtiruvchi texnik kafolatlardir.",
+      "s": ""
+     },
+     {
+      "t": "A. Tog‘ etagidagi qishloqqa ichimlik suvi quvuri tortildi, xonadonlar tabiiy gaz, elektr energiyasi va internetga ulandi.",
+      "c": 3,
+      "e": "Gaz, ichimlik suvi, elektr energiyasi va internet kabi farovon hayot uchun zarur ne’matlarning yaratilishi infratuzilmaviy kafolatdir.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Konstitutsiyaviy qoidani uni mustahkamlagan moddaga moslang",
+    "pairs": [
+     [
+      "Insonning huquq va erkinliklarini ta’minlash — davlatning oliy maqsadi",
+      "54-modda"
+     ],
+     [
+      "Huquqlarni taqiqlanmagan barcha usullar bilan himoya qilish",
+      "55-modda"
+     ],
+     [
+      "Inson huquqlari bo‘yicha milliy institutlar faoliyati",
+      "56-modda"
+     ],
+     [
+      "Xotin-qizlar va erkaklarning teng huquqliligi",
+      "58-modda"
+     ]
+    ],
+    "e": "X bob kafolatlari: 54-modda davlatning oliy maqsadini, 55-modda himoya usullari va sudga shikoyatni, 56-modda milliy institutlarni, 58-modda gender tengligini mustahkamlaydi.",
+    "s": ""
+   },
+   {
+    "title": "Huquqlar himoyasidagi vazifani uni bajaruvchi tuzilmaga moslang",
+    "pairs": [
+     [
+      "Maxsus qonun asosida parlament nazoratini amalga oshiradi",
+      "Oliy Majlis Ombudsmani"
+     ],
+     [
+      "Tadbirkorlik subyektlarining huquqlari himoyasiga ko‘maklashadi",
+      "Biznes ombudsman"
+     ],
+     [
+      "Hokimlarning qonunga zid qarorlarini bekor qilib, huquqni tiklaydi",
+      "Ma’muriy sud"
+     ],
+     [
+      "Professional huquqiy yordam ko‘rsatadi, ishiga aralashuv taqiqlanadi",
+      "Advokatura"
+     ]
+    ],
+    "e": "Ombudsman va Biznes ombudsman milliy institutlar sifatida huquqlar ro‘yobiga ko‘maklashadi; ma’muriy sud qonunga xilof qarorlarni bekor qiladi; advokatura malakali yuridik yordam kafolatidir.",
+    "s": "Konstitutsiya 55-m.; Konstitutsiya 56-m."
+   }
+  ],
+  "duel": [
+   {
+    "q": "Konstitutsiyaga ko‘ra jamiyatning asosiy bo‘g‘ini hamda jamiyat va davlat muhofazasida bo‘lgan institut qaysi?",
+    "o": [
+     "Oila",
+     "Mahalla",
+     "Mehnat jamoasi",
+     "Fuqarolik jamiyati"
+    ],
+    "c": 0,
+    "e": "Konstitutsiya oilani jamiyatning asosiy bo‘g‘ini deb belgilab, uning jamiyat va davlat muhofazasida bo‘lishini kafolatlaydi.",
+    "s": "Konstitutsiya 76-m."
+   },
+   {
+    "q": "Farzandlarni voyaga yetgunlariga qadar boqish va tarbiyalash majburiyati Konstitutsiyada kimning zimmasiga yuklangan?",
+    "o": [
+     "Ota-onalarning",
+     "Vasiylik va homiylik organlarining",
+     "Mahalla fuqarolar yig‘inining",
+     "Umumta’lim muassasalarining"
+    ],
+    "c": 0,
+    "e": "Konstitutsiyaga ko‘ra ota-onalar farzandlarini voyaga yetgunlariga qadar boqish va tarbiyalashga majbur; davlat va jamiyat esa yetim bolalar g‘amxo‘rligini o‘z zimmasiga oladi.",
+    "s": ""
+   },
+   {
+    "q": "Inson huquq va erkinliklari kafolatlari shartli ravishda nechta asosiy turga ajratiladi?",
+    "o": [
+     "To‘rtta",
+     "Ikkita",
+     "Uchta",
+     "Beshta"
+    ],
+    "c": 0,
+    "e": "Kafolatlar huquqiy, institutsional, texnik va infratuzilmaviy turlarga ajratiladi.",
+    "s": ""
+   },
+   {
+    "q": "2019-yilning 11 oyi davomida ma’muriy sudlar davlat organlari, jumladan hokimlarning nechta qonunga zid qarorini bekor qilgan?",
+    "o": [
+     "1165 ta",
+     "865 ta",
+     "1560 ta",
+     "2165 ta"
+    ],
+    "c": 0,
+    "e": "Ma’muriy sudlar 2019-yilning 11 oyida 1165 ta qonunga zid qarorni bekor qilib, fuqarolar huquqlarini tikladi — bu sudga shikoyat huquqining amaliy kafolati.",
+    "s": ""
+   },
+   {
+    "q": "Saylov qonunchiligiga ko‘ra deputatlikka ko‘rsatilgan nomzodlarning kamida qancha qismini ayollar tashkil etishi shart?",
+    "o": [
+     "40 foizini",
+     "30 foizini",
+     "25 foizini",
+     "50 foizini"
+    ],
+    "c": 0,
+    "e": "Siyosiy sohada ayollar ulushini oshirish uchun nomzodlarning kamida 40 foizi ayollar bo‘lishi haqida imperativ norma belgilangan.",
+    "s": ""
+   },
+   {
+    "q": "Qisqa ta’rifga ko‘ra fuqarolik jamiyati qanday jamiyat?",
+    "o": [
+     "Fuqarolar boshqaradigan jamiyat",
+     "Davlat apparati boshqaradigan jamiyat",
+     "Partiyalar boshqaradigan jamiyat",
+     "Xalqaro tashkilotlar boshqaradigan jamiyat"
+    ],
+    "c": 0,
+    "e": "Fuqarolik jamiyati — huquq ustuvorligi, fikrlar xilma-xilligi va aholi tashabbuskorligi ta’minlangan, qisqasi, fuqarolar tomonidan boshqariladigan jamiyat.",
+    "s": ""
+   },
+   {
+    "q": "Davlat ichidagi barcha huquqiy himoya vositalaridan foydalanib bo‘lgan shaxs yana qayerga murojaat qilishga haqli?",
+    "o": [
+     "Xalqaro inson huquqlari organlariga",
+     "Faqat Oliy Majlis Senatining o‘ziga",
+     "Istalgan xorijiy davlatning sudiga",
+     "Faqat mahalliy Kengash sessiyasiga"
+    ],
+    "c": 0,
+    "e": "Ichki himoya vositalari tugagach, shaxs inson huquqlari va erkinliklarini himoya qiluvchi xalqaro organlarga murojaat qilishga haqli.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaviy normalarda «inson» tushunchasidan farqli ravishda «fuqaro» tushunchasi nimani ifodalaydi?",
+    "o": [
+     "Davlat bilan siyosiy-huquqiy bog‘liqlik",
+     "Shaxsning tabiiy va axloqiy mohiyati",
+     "Muomala layoqatiga ega bo‘lish holati",
+     "Muayyan hududda doimiy yashash fakti"
+    ],
+    "c": 0,
+    "e": "Fuqaro — shaxsning muayyan davlat bilan barqaror siyosiy-huquqiy aloqasini bildiruvchi yuridik tushuncha; inson esa keng falsafiy-tabiiy tushuncha.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Inson huquqlari umumjahon deklaratsiyasi qaysi yili qabul qilingan?",
+    "o": [
+     "1948-yil",
+     "1966-yil",
+     "1945-yil",
+     "1989-yil"
+    ],
+    "e": "Deklaratsiya BMT Bosh Assambleyasi tomonidan 1948-yil 10-dekabrda qabul qilingan. 1966-yilda esa ikki xalqaro pakt qabul qilingan.",
+    "s": ""
+   },
+   {
+    "q": "O‘zbekiston Oliy Kengashi Inson huquqlari umumjahon deklaratsiyasini qachon ratifikatsiya qilgan?",
+    "o": [
+     "1991-yil 30-sentabr",
+     "1991-yil 31-avgust",
+     "1992-yil 8-dekabr",
+     "1991-yil 18-noyabr"
+    ],
+    "e": "Deklaratsiya 1991-yil 30-sentabrda ratifikatsiya qilingan. Bu milliy huquq tizimining xalqaro standartlarga integratsiyalashuviga zamin yaratdi.",
+    "s": ""
+   },
+   {
+    "q": "Ombudsman qaysi organning inson huquqlari bo‘yicha vakili hisoblanadi?",
+    "o": [
+     "Oliy Majlis",
+     "Vazirlar Mahkamasi",
+     "Oliy sud",
+     "Bosh prokuratura"
+    ],
+    "e": "Ombudsman — Oliy Majlisning Inson huquqlari bo‘yicha vakili. U parlament nazorati doirasida maxsus qonun asosida faoliyat yuritadi.",
+    "s": ""
+   },
+   {
+    "q": "Biznes ombudsman kimning huzurida faoliyat yuritadi?",
+    "o": [
+     "Prezident",
+     "Oliy Majlis Senati",
+     "Vazirlar Mahkamasi",
+     "Savdo-sanoat palatasi"
+    ],
+    "e": "Tadbirkorlik subyektlarining huquq va qonuniy manfaatlarini himoya qiluvchi Biznes ombudsman O‘zbekiston Respublikasi Prezidenti huzurida tashkil etilgan.",
+    "s": ""
+   },
+   {
+    "q": "Davlatni xalq o‘z tabiiy huquqlarini himoya qilish uchun tuzadi degan g‘oya qaysi nazariyaga xos?",
+    "o": [
+     "Ijtimoiy shartnoma",
+     "Teologik",
+     "Patriarxal",
+     "Zo‘ravonlik"
+    ],
+    "e": "Bu nazariyaga ko‘ra jamiyat a’zolari yashash, erkinlik va mulkni himoya qilish uchun davlatni tuzadi va uni soliqlar hisobidan moliyalashtiradi.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaning qaysi bobi inson huquq va erkinliklari kafolatlariga bag‘ishlangan?",
+    "o": [
+     "X bob",
+     "VII bob",
+     "XIV bob",
+     "XXI bob"
+    ],
+    "e": "X bob huquq va erkinliklar kafolatlarini mustahkamlaydi. U inson huquqlarini ta’minlash davlatning oliy maqsadi ekani haqidagi qoida bilan boshlanadi.",
+    "s": ""
+   },
+   {
+    "q": "Konstitutsiyaga ko‘ra nikoh nimaga asoslanadi?",
+    "o": [
+     "Erkin rozilik va teng huquqlilikka",
+     "Ota-onalar va qarindoshlar roziligiga",
+     "Mahalla kengashi tavsiyasiga",
+     "Diniy marosim va to‘y o‘tkazilishiga"
+    ],
+    "e": "Nikoh ayol va erkakning erkin roziligi hamda teng huquqliligiga asoslanadi. Oila esa jamiyat va davlat muhofazasida bo‘ladi.",
+    "s": "Konstitutsiya 76-m."
+   },
+   {
+    "q": "Nizoni sudga bormasdan betaraf vositachi yordamida hal qilish usuli qanday ataladi?",
+    "o": [
+     "Mediatsiya",
+     "Apellyatsiya",
+     "Ekspertiza",
+     "Ratifikatsiya"
+    ],
+    "e": "Mediatsiya — nizolarni muqobil hal qilish instituti. U huquqlarni himoya qilishning qonunda taqiqlanmagan usullaridan biridir.",
+    "s": ""
+   },
+   {
+    "q": "Qonunchilik ta’rifiga ko‘ra bloger kim bo‘lishi mumkin?",
+    "o": [
+     "Faqat jismoniy shaxs",
+     "Faqat yuridik shaxs",
+     "Faqat davlat xizmatchisi",
+     "Faqat OAV muassisi"
+    ],
+    "e": "Bloger — internetdagi o‘z sahifasiga hamma foydalana oladigan ijtimoiy-siyosiy va boshqa axborotni joylashtiruvchi jismoniy shaxs.",
+    "s": ""
+   },
+   {
+    "q": "Ehtiyojmandlarni alohida himoya qilish O‘zbekistonning qanday davlat ekanidan kelib chiqadi?",
+    "o": [
+     "Ijtimoiy davlat",
+     "Unitar davlat",
+     "Dunyoviy davlat",
+     "Suveren davlat"
+    ],
+    "e": "O‘zbekiston ijtimoiy davlat deb e’lon qilingan. Shu bois keksalar, nogironligi bo‘lgan shaxslar va yetim bolalar davlatning alohida himoyasida.",
+    "s": "Konstitutsiya 1-m."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Xalqaro hujjatni u qabul qilingan yilga moslang",
+    "pairs": [
+     [
+      "Inson huquqlari umumjahon deklaratsiyasi",
+      "1948-yil"
+     ],
+     [
+      "Fuqaroviy va siyosiy huquqlar to‘g‘risidagi xalqaro pakt",
+      "1966-yil"
+     ],
+     [
+      "Bola huquqlari to‘g‘risidagi konvensiya",
+      "1989-yil"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyatni huquqni himoya qilish usuliga moslang",
+    "pairs": [
+     [
+      "Qo‘shnilar nizosi betaraf vositachi ishtirokida hal etildi",
+      "Mediatsiya"
+     ],
+     [
+      "Hokim qarori qonunga xilof deb sudga ariza berildi",
+      "Ma’muriy sudga shikoyat"
+     ],
+     [
+      "Javobsiz qolgan murojaat ijtimoiy tarmoqda ochiq yoritildi",
+      "Blogerlik faoliyati"
+     ]
+    ]
+   },
+   {
+    "title": "Shaxsni ijtimoiy ehtiyojmand toifasiga moslang",
+    "pairs": [
+     [
+      "Ruhiy kasalligi sababli sud bitim tuza olmaydi deb topgan fuqaro",
+      "Muomalaga layoqatsiz shaxs"
+     ],
+     [
+      "Parvarishga muhtoj, kimsasiz yashovchi 85 yoshli otaxon",
+      "Yolg‘iz keksa"
+     ],
+     [
+      "Ota-onasidan ayrilgan o‘n yoshli qiz",
+      "Yetim bola"
+     ]
+    ]
+   },
+   {
+    "title": "Gender tengligi kafolatini u tegishli sohaga moslang",
+    "pairs": [
+     [
+      "Deputatlikka nomzodlarning kamida 40 foizi ayollar",
+      "Siyosiy soha"
+     ],
+     [
+      "Kredit va uy-joy olishda teng asoslarda foydalanish",
+      "Ijtimoiy-iqtisodiy soha"
+     ],
+     [
+      "Nikoh erkin rozilik va teng huquqlilikka asoslanadi",
+      "Oilaviy munosabatlar"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Ombudsman",
+    "b": "Oliy Majlisning inson huquqlari bo‘yicha vakili",
+    "s": ""
+   },
+   {
+    "a": "Mediatsiya",
+    "b": "Nizoni betaraf vositachi ko‘magida ixtiyoriy hal qilish usuli",
+    "s": ""
+   },
+   {
+    "a": "Institutsional kafolat",
+    "b": "Mas’ul organlarning qonun asosida tashkil etilgani",
+    "s": ""
+   },
+   {
+    "a": "Dispozitiv norma",
+    "b": "Taqiqlanmagan har qanday usulga yo‘l qo‘yuvchi qoida",
+    "s": "Konstitutsiya 55-m."
+   },
+   {
+    "a": "Bloger",
+    "b": "Internetda ommaviy axborot joylashtiruvchi jismoniy shaxs",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda Konstitutsiyaning qaysi kafolat yo‘nalishi namoyon bo‘lmoqda?",
+    "cats": [
+     "Ehtiyojmand toifalar himoyasi",
+     "Xotin-qizlar va erkaklar tengligi",
+     "Oila va bolalar muhofazasi",
+     "Huquqni o‘zi himoya qilish usullari"
+    ],
+    "cards": [
+     {
+      "t": "A. Kimsasiz yashovchi 80 yoshli otaxonga davlat hisobidan ijtimoiy xodim biriktirilib, uyida parvarish xizmati yo‘lga qo‘yildi.",
+      "c": 0,
+      "e": "Mehnatga layoqatsiz va yolg‘iz keksalar davlat himoyasida; ularning turmush sifatini oshirish choralari ko‘riladi.",
+      "s": "Konstitutsiya 57-m."
+     },
+     {
+      "t": "A. Nogironlik aravachasidagi talaba uchun universitet binosiga panduslar o‘rnatildi va dars xonasi birinchi qavatga ko‘chirildi.",
+      "c": 0,
+      "e": "Nogironligi bo‘lgan shaxslarning jamiyat hayotida to‘laqonli ishtiroki uchun davlat to‘sqinliksiz sharoit yaratadi.",
+      "s": "Konstitutsiya 57-m."
+     },
+     {
+      "t": "A. Ijtimoiy ahamiyatli kasallikka chalingan bemor davlatning bepul davolanish dasturiga kiritildi.",
+      "c": 0,
+      "e": "Ijtimoiy ahamiyatga molik kasalliklarga chalingan shaxslar aholining ijtimoiy ehtiyojmand toifasiga kiradi.",
+      "s": "Konstitutsiya 57-m."
+     },
+     {
+      "t": "A. Partiya deputatlikka nomzodlar ro‘yxatini tuzishda nomzodlarning kamida 40 foizini ayollar tashkil etishini ta’minladi.",
+      "c": 1,
+      "e": "Saylov qonunchiligidagi 40 foizlik imperativ norma siyosiy sohada xotin-qizlar va erkaklar tengligini amalda ta’minlaydi.",
+      "s": "Konstitutsiya 58-m."
+     },
+     {
+      "t": "A. Bank ayol tadbirkorga kreditni faqat erining kafilligi bilan bermoqchi bo‘ldi, erkak mijozlardan esa bunday talab qilmadi.",
+      "c": 1,
+      "e": "Xotin-qizlar va erkaklar kredit olishda teng asoslarda foydalanish huquqiga ega; jinsga qarab qo‘shimcha shart qo‘yish kamsitishdir.",
+      "s": "Konstitutsiya 58-m."
+     },
+     {
+      "t": "A. Ish beruvchi bir xil lavozimda bir xil ish bajarayotgan xodima va xodimga bir xil ish haqi belgiladi.",
+      "c": 1,
+      "e": "Teng mehnat uchun teng haq to‘lash xotin-qizlar va erkaklar teng huquqliligining ijtimoiy-iqtisodiy sohadagi ifodasidir.",
+      "s": "Konstitutsiya 58-m."
+     },
+     {
+      "t": "A. Ajrashgan ota o‘n yoshli o‘g‘lining ta’minotidan bosh tortdi; sud undan har oy aliment undirishni belgiladi.",
+      "c": 2,
+      "e": "Ota-onalar farzandlarini voyaga yetgunlariga qadar boqish va tarbiyalashga majbur; bu majburiyat ajrashish bilan tugamaydi.",
+      "s": "Konstitutsiya 78-m."
+     },
+     {
+      "t": "A. Qiz roziligisiz unashtirildi; FHDYO organi uning xohishiga zid nikohni ro‘yxatdan o‘tkazishni rad etdi.",
+      "c": 2,
+      "e": "Oila jamiyat va davlat muhofazasida; nikoh tomonlarning erkin roziligi va teng huquqliligiga asoslanadi.",
+      "s": "Konstitutsiya 76-m."
+     },
+     {
+      "t": "A. Fuqaro uy-joy idorasi bilan nizoni sudga bormay, mediator ishtirokida tuzilgan kelishuv orqali hal qildi.",
+      "c": 3,
+      "e": "Har kim o‘z huquqlarini qonunda taqiqlanmagan barcha usullar bilan himoya qila oladi; mediatsiya ana shunday muqobil usul.",
+      "s": "Konstitutsiya 55-m."
+     },
+     {
+      "t": "A. Hokimlik javob bermagan murojaatini fuqaro ijtimoiy tarmoqdagi sahifasida ochiq yozib, jamoatchilik e’tiborini qaratdi.",
+      "c": 3,
+      "e": "Blogerlik va jamoatchilik fikrini shakllantirish qonunda taqiqlanmagan himoya usuli sifatida konstitutsiyaviy dispozitiv qoidaga tayanadi.",
+      "s": "Konstitutsiya 55-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra xotin-qizlar va erkaklarning o‘zaro huquqiy maqomi qanday belgilangan?",
+   "o": [
+    "Faqat mehnat sohasida teng",
+    "Ular teng huquqlidir",
+    "Erkaklar ustuvor huquqqa ega",
+    "Oilada turlicha, jamiyatda teng"
+   ],
+   "c": 1,
+   "e": "Konstitutsiya xotin-qizlar va erkaklarning teng huquqliligini hech qanday soha cheklovisiz mustahkamlaydi; davlat ularga teng imkoniyatlarni ham ta’minlaydi.",
+   "s": "Konstitutsiya 58-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Davlat xotin-qizlar va erkaklarga teng huquq va imkoniyatlarni qaysi doirada ta’minlaydi?",
+   "o": [
+    "Faqat oila va nikoh munosabatlarida",
+    "Faqat ta’lim va tibbiyot sohasida",
+    "Faqat xususiy tadbirkorlik sohasida",
+    "Davlat boshqaruvi va boshqa sohalarda"
+   ],
+   "c": 3,
+   "e": "Davlat teng huquq va imkoniyatlarni jamiyat va davlat ishlarini boshqarishda hamda jamiyat va davlat hayotining boshqa sohalarida ta’minlaydi.",
+   "s": "Konstitutsiya 58-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Ma’muriy sudlar tizimi davlat organlari va mansabdor shaxslarning qonunga xilof qarorlari ustidan sudga shikoyat qilish huquqining amaliy kafolatidir.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Konstitutsiya har kimga davlat organlari qarorlari, harakatlari va harakatsizligi ustidan sudga shikoyat qilish huquqini beradi; ma’muriy sudlar shu huquqni amalda ro‘yobga chiqaradi.",
+   "s": "Konstitutsiya 55-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Konstitutsiyaga ko‘ra nikoh nimaga asoslanadi?",
+   "o": [
+    "Ota-onalarning roziligi va diniy marosim o‘tkazilishiga",
+    "Mahalla fuqarolar yig‘inining yozma tavsiyasiga",
+    "Ayol va erkakning ixtiyoriy roziligi va teng huquqliligiga",
+    "Tomonlar oilalari o‘rtasidagi o‘zaro kelishuvga"
+   ],
+   "c": 2,
+   "e": "Oila jamiyatning asosiy bo‘g‘ini sifatida jamiyat va davlat muhofazasida; nikoh esa ayol va erkakning ixtiyoriy roziligi hamda teng huquqliligiga asoslanadi.",
+   "s": "Konstitutsiya 76-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Huquq va erkinliklarning huquqiy kafolatlari deganda nima tushuniladi?",
+   "o": [
+    "Huquqlarning Konstitutsiya va qonunlarda aniq mustahkamlanishi",
+    "Huquqlarni ta’minlovchi organlarning qonun asosida tuzilishi",
+    "Yo‘l belgilari va tungi yoritgichlarning o‘rnatilishi",
+    "Aholining gaz, suv va internet bilan ta’minlanishi"
+   ],
+   "c": 0,
+   "e": "Huquqiy kafolat — tabiiy va pozitiv huquqlarning normativ mustahkamlanishi; organlar tuzilishi institutsional, yoritgichlar texnik, gaz-suv infratuzilmaviy kafolatdir.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Inson huquqlari bo‘yicha milliy institutlar huquq himoyasining mavjud shakl va vositalari o‘rnini egallaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Milliy institutlar mavjud himoya shakl va vositalarini almashtirmaydi, balki to‘ldiradi hamda fuqarolik jamiyatini rivojlantirishga ko‘maklashadi.",
+   "s": "Konstitutsiya 56-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Har kim o‘z huquqlarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli ekanini belgilovchi qoida nazariy jihatdan qanday norma?",
+   "o": [
+    "Imperativ norma",
+    "Blanket norma",
+    "Dispozitiv norma",
+    "Havola norma"
+   ],
+   "c": 2,
+   "e": "Bu qoida «qonun bilan taqiqlanmagan har qanday harakatga ruxsat beriladi» prinsipiga tayanib, shaxsga himoya usulini tanlash erkinligini beradi — dispozitiv norma.",
+   "s": "Konstitutsiya 55-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Tuman hokimligi rahbar kadrlar zaxirasiga tanlov e’lon qilib, unda «faqat erkak nomzodlar ko‘rib chiqiladi» deb yozdi. Davlat boshqaruvi bo‘yicha magistr darajasiga ega Z.ning hujjatlari qabul qilinmadi. Hokimlik vakili buni «ish og‘ir, ayollarga mos emas» deb izohladi. Vaziyatga qanday baho beriladi?",
+   "o": [
+    "Hokimlik nomzodlar jinsini o‘z ixtiyoricha belgilashga haqli",
+    "Tenglik faqat saylovda kafolatlanadi, tanlovda emas",
+    "Talab teng huquqlilikni buzadi; Z. uni sudda nizolashi mumkin",
+    "Z. darhol xalqaro organga murojaat qilishi shart"
+   ],
+   "c": 2,
+   "e": "Davlat boshqaruvida jinsidan qat’i nazar teng imkoniyat kafolatlanadi; hokimlikning xilof harakati sudda nizolanadi, xalqaro organga esa ichki vositalardan so‘ng murojaat qilinadi.",
+   "s": "Konstitutsiya 58-m.; Konstitutsiya 55-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Deputatlikka nomzodlar orasida ayollar ulushi bo‘yicha saylov qonunchiligidagi kvota normasi qanday xususiyatga ega?",
+   "o": [
+    "Tavsiyaviy, partiyalar ixtiyoriga qoldirilgan",
+    "Imperativ, ya’ni bajarilishi majburiy",
+    "Faqat mahalliy kengashlarga taalluqli",
+    "Faqat Senat a’zolariga nisbatan qo‘llanadi"
+   ],
+   "c": 1,
+   "e": "Saylov qonunchiligi deputatlikka ko‘rsatilgan nomzodlarning kamida 40 foizi ayollar bo‘lishini majburiy talab qiladi; bu gender tengligining siyosiy kafolati.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Jamiyat a’zolari tabiiy huquqlarini himoya qilish uchun davlatni tuzib, uni soliqlar hisobidan moliyalashtiradi, degan g‘oya qaysi nazariyaga xos?",
+   "o": [
+    "Teologik nazariya",
+    "Patriarxal nazariya",
+    "Zo‘rlik nazariyasi",
+    "Ijtimoiy shartnoma nazariyasi"
+   ],
+   "c": 3,
+   "e": "Ijtimoiy shartnoma nazariyasiga ko‘ra davlat organlari xalqning «yollangan xizmatchisi»; inson huquqlarini ta’minlash davlatning oliy maqsadi ekani g‘oyasi shunga tayanadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Konstitutsiyaning huquq va erkinliklar kafolatlariga oid qoidalaridagi «inson» tushunchasi voyaga yetmaganlar va muomala layoqati cheklanganlarni ham qamrab oladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "«Inson» — «fuqaro»dan kengroq tushuncha; u muomala layoqatiga to‘liq ega bo‘lmagan shaxslarni ham qamrab olib, ularga insoniy munosabatni kafolatlaydi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Keksalarning qaysi guruhi aholining ijtimoiy ehtiyojmand toifalari qatoriga kiritilgan?",
+   "o": [
+    "O‘zgalar parvarishiga muhtoj yolg‘iz yashovchilar",
+    "Pensiya yoshiga yetgan barcha shaxslar",
+    "Faqat qishloq joylarida yashovchi keksalar",
+    "Faqat mehnat stajiga ega bo‘lmaganlar"
+   ],
+   "c": 0,
+   "e": "Ehtiyojmand toifaga o‘zgalar parvarishiga ehtiyoji bo‘lgan yolg‘iz yashovchi keksalar kiritiladi; mezon — yolg‘izlik va parvarishga muhtojlik, yosh yoki yashash joyi hal qiluvchi bo‘lmaydi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Kredit olish, uy-joy sharoitini yaxshilash va pensiya ta’minotidan foydalanishda erkaklarga xotin-qizlarga nisbatan ustuvorlik beriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ijtimoiy-iqtisodiy sohada xotin-qizlar va erkaklar kredit, uy-joy, moddiy yordam va pensiya ta’minotidan teng asoslarda foydalanadi.",
+   "s": "Konstitutsiya 58-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Biznes ombudsman qaysi davlat organi huzurida faoliyat yuritadi?",
+   "o": [
+    "Oliy Majlis Senati",
+    "Vazirlar Mahkamasi",
+    "O‘zbekiston Respublikasi Prezidenti",
+    "Oliy sud"
+   ],
+   "c": 2,
+   "e": "Tadbirkorlar huquqlari himoyasiga ixtisoslashgan Biznes ombudsman Prezident huzurida, Inson huquqlari bo‘yicha vakil (Ombudsman) esa Oliy Majlis huzurida faoliyat yuritadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "kz",
+   "q": "Nogironlik aravachasidan foydalanuvchi L. tuman davlat xizmatlari markaziga kira olmaydi: binoda pandus yo‘q. Bir yil davomida yozgan arizalariga «mablag‘ ajratilmagan» degan javob kelgan. L. endi markaz rahbarining harakatsizligi ustidan shikoyat qilmoqchi. Qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Pandus qurish xayriya tashkilotlarining ixtiyoriy ishi",
+    "Sudga faqat harakat ustidan shikoyat qilinadi, harakatsizlik ustidan emas",
+    "L. bu masalada faqat Ombudsmanga murojaat qila oladi",
+    "Davlat sharoit yaratishga majbur; harakatsizlik sudda nizolanadi"
+   ],
+   "c": 3,
+   "e": "Nogironligi bo‘lgan shaxslar huquqlari davlat himoyasida; davlat to‘sqinliksiz foydalanish sharoitini yaratadi. Organ harakatsizligi ustidan sudga shikoyat qilish huquqi kafolatlangan.",
+   "s": "Konstitutsiya 57-m.; Konstitutsiya 55-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Asosiy qonun izidan",
+  "chars": [
+   {
+    "kod": "D.S.",
+    "ism": "Dilnoza Saidova",
+    "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+   },
+   {
+    "kod": "A.R.",
+    "ism": "Asror Rahimov",
+    "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+   },
+   {
+    "kod": "M.Q.",
+    "ism": "Malika Qodirova",
+    "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Botir To‘rayev",
+    "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+   },
+   {
+    "kod": "N.X.",
+    "ism": "Nodir Xolmatov",
+    "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+   },
+   {
+    "kod": "Z.E.",
+    "ism": "Zebo Ergasheva",
+    "rol": "Oysha buvining nevarasi, nogironligi bo‘lgan o‘g‘lini yolg‘iz tarbiyalayotgan ona"
+   }
+  ],
+  "nom": "11-bob. Oysha buvining vasiyati",
+  "intro": "Soxta vasiyatnoma sanasi D.S.ni muhim xulosaga olib keldi: Chinor bog‘i chetidagi uy ikki yil avval vafot etgan yolg‘iz keksa Oysha buviniki edi. Ertalab B.T. klinikaga buvining nevarasi Z.E.ni boshlab keldi — u nogironligi bo‘lgan o‘g‘li Sardorni yolg‘iz tarbiyalayotgan, yaqinda ishidan ham chetlatilgan yosh ona edi. Z.E.ning papkasida hokimlik javobsiz qoldirgan arizalar, maktabning rad xati va R.Y. qarindoshining meros haqidagi da’vosi bor edi. A.R. bilan M.Q. hujjatlarni taqsimlab olishdi, D.S. esa doskaga bitta so‘z yozdi: «Kafolat».",
+  "outro": "Kechqurun Z.E. qo‘ng‘iroq qildi: vasiyatnomani tasdiqlagan notarius idorasi kuni bilan yopilgan, eshikdagi yorliq ostidan esa «Yashil vodiy» muhri chiqib qolgan edi.",
+  "qs": [
+   {
+    "q": "Z.E. sudga borishdan oldin mahalla blogida voqeani yoritmoqchi va mediatorga murojaat qilmoqchi. A.R. bu usullarni nima uchun joiz deb biladi?",
+    "o": [
+     "Qonunda taqiqlanmagan har qanday usul joiz",
+     "Faqat sud orqali himoya joiz sanaladi",
+     "Blog faqat hokim roziligi bilan joiz",
+     "Mediatsiya faqat yuridik shaxslar uchun"
+    ],
+    "e": "Har kim o‘z huquq va erkinliklarini qonunda taqiqlanmagan barcha usullar bilan himoya qilishga haqli; blog va mediatsiya ham shunday usullardandir.",
+    "s": "Konstitutsiya 55-m."
+   },
+   {
+    "q": "Hokimlik Z.E.ning meros uyini ro‘yxatga olish haqidagi arizasiga ikki oydan beri javob bermayapti va «hech qanday qaror chiqarmadik, shikoyat qiladigan narsa yo‘q» demoqda. Qaysi yondashuv to‘g‘ri?",
+    "o": [
+     "Harakatsizlik ustidan ham sudga shikoyat qilish mumkin",
+     "Qaror bo‘lmagani uchun shikoyat qilib bo‘lmaydi",
+     "Faqat yuqori hokimga og‘zaki arz qilish mumkin",
+     "Faqat prokuror roziligi bilan sudga borish mumkin"
+    ],
+    "e": "Konstitutsiya davlat organlari va mansabdorlarning qonunga xilof qarorlari va harakatlari bilan birga harakatsizligi ustidan ham sudga shikoyat qilish huquqini kafolatlaydi.",
+    "s": "Konstitutsiya 55-m."
+   },
+   {
+    "q": "N.X. vakili: «Oysha buvi umrining oxirida muomalaga layoqatsiz deb topilgan, uning nomidan konstitutsiyaviy kafolatlarni talab qilish o‘rinsiz», dedi. D.S. qanday e’tiroz bildiradi?",
+    "o": [
+     "X bobdagi «inson» tushunchasi uni ham qamrab oladi",
+     "Kafolatlar faqat muomalaga layoqatli fuqarolarga tegishli",
+     "Layoqatsiz shaxs faqat xalqaro himoyaga ega bo‘ladi",
+     "Kafolatlar faqat vasiyning roziligi bilan amal qiladi"
+    ],
+    "e": "«Inson» tushunchasi «fuqaro»dan kengroq: u voyaga yetmaganlar, muomala layoqati cheklangan va layoqatsiz shaxslarni ham qamrab oladi.",
+    "s": ""
+   },
+   {
+    "q": "Sardor o‘qiydigan maktab ma’muriyati «nogironlar aravachasi uchun pandus qurish bizning ishimiz emas» deb javob qaytardi. D.S. qaysi konstitutsiyaviy qoidaga tayanadi?",
+    "o": [
+     "Nogironligi bo‘lgan shaxslar huquqlari davlat himoyasida",
+     "Ta’lim faqat ota-onaning shaxsiy majburiyatidir",
+     "Maktab faqat sog‘lom bolalarni qabul qilishga haqli",
+     "Bunday masalalar faqat xayriya tashkilotlari ishi"
+    ],
+    "e": "Mehnatga layoqatsiz va yolg‘iz keksalar, nogironligi bo‘lgan shaxslar va ehtiyojmand toifalar huquqlari davlat himoyasida; davlat ularga to‘sqinliksiz muhit yaratadi.",
+    "s": "Konstitutsiya 57-m."
+   },
+   {
+    "q": "Z.E. bola parvarishi ta’tilidan qaytganida xususiy klinika rahbari «bu lavozimga erkak kishi kerak» deb uni pastroq ishga o‘tkazdi. Bu qaysi konstitutsiyaviy qoidaga zid?",
+    "o": [
+     "Xotin-qizlar va erkaklar teng huquqliligi",
+     "Mehnat shartnomasi erkinligi prinsipi",
+     "Ish beruvchining kadr tanlash erkinligi",
+     "Mulk daxlsizligi kafolati"
+    ],
+    "e": "Xotin-qizlar va erkaklar teng huquqli; davlat ularga jamiyat hayotining barcha sohalarida, jumladan mehnatda teng huquq va imkoniyatlarni kafolatlaydi.",
+    "s": "Konstitutsiya 58-m."
+   },
+   {
+    "q": "Sardorning otasi «ajrashganimizdan keyin bolaga hech qanday majburiyatim qolmadi» demoqda. Konstitutsiyaga ko‘ra uning boqish va tarbiyalash majburiyati qachongacha davom etadi?",
+    "o": [
+     "Farzand voyaga yetgunga qadar",
+     "Nikoh bekor qilingunga qadar",
+     "Bola maktabni bitirgunga qadar",
+     "Farzand o‘n to‘rt yoshga to‘lgunga qadar"
+    ],
+    "e": "Ota-onalar farzandlarini voyaga yetgunlariga qadar boqish va tarbiyalashga majbur; nikohning bekor qilinishi bu majburiyatni to‘xtatmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Oysha buvining sog‘lom, ishlab yurgan o‘g‘li onasidan yillab xabar olmagan, endi esa merosga da’vo qilmoqda. D.S. unga Konstitutsiyadagi qaysi majburiyatni eslatadi?",
+    "o": [
+     "Mehnatga layoqatli farzandning ota-onaga g‘amxo‘rligi",
+     "Davlatning yolg‘iz keksalarni to‘liq ta’minlashi",
+     "Mahallaning keksalar ustidan homiylik qilishi",
+     "Nevaralarning buvisi uchun mulkiy javobgarligi"
+    ],
+    "e": "Voyaga yetgan, mehnatga layoqatli farzandlar o‘z ota-onalari haqida g‘amxo‘rlik qilishga majbur; bu oiladagi o‘zaro konstitutsiyaviy burchdir.",
+    "s": ""
+   },
+   {
+    "q": "Oysha buvining yana bir nevarasi — ota-onasidan ayrilgan 9 yoshli Jasurni meros mojarosi tufayli qarindoshlardan hech kim o‘z qaramog‘iga olmayapti. Konstitutsiyaga ko‘ra uni boqish va tarbiyalash kimning zimmasida?",
+    "o": [
+     "Davlat va jamiyat zimmasida",
+     "Faqat eng yaqin qarindosh zimmasida",
+     "Faqat merosni olgan shaxs zimmasida",
+     "Faqat mahalla fuqarolar yig‘ini zimmasida"
+    ],
+    "e": "Yetim bolalar va ota-ona qaramog‘idan mahrum bolalarni boqish, tarbiyalash va o‘qitishni davlat va jamiyat ta’minlaydi; ular davlat himoyasidagi ehtiyojmand toifadir.",
+    "s": ""
+   },
+   {
+    "q": "M.Q. aniqladi: mojaroni «tinchitish» uchun Z.E.ning amakivachchasini R.Y.ning jiyaniga uzatish rejalashtirilgan, qizning o‘zidan esa so‘ralmagan. Konstitutsiyaga ko‘ra nikoh nimaga asoslanishi kerak?",
+    "o": [
+     "Ayol va erkakning ixtiyoriy roziligiga",
+     "Ota-onaning farzand taqdirini hal qilishiga",
+     "Mahalla kengashining oldindan ruxsatiga",
+     "Ikki oila o‘rtasidagi yozma kelishuvga"
+    ],
+    "e": "Oila jamiyatning asosiy bo‘g‘ini; nikoh ayol va erkakning ixtiyoriy roziligi va teng huquqliligiga asoslanadi. Majburlab uzatish bu qoidani buzadi.",
+    "s": "Konstitutsiya 76-m."
+   },
+   {
+    "q": "B.T. xursand: «Mahallamizga tungi yoritgichlar va piyodalar o‘tish joyi belgilari o‘rnatildi, Sardor endi maktabga xavfsiz boradi». Bu huquqlar kafolatining qaysi turiga misol?",
+    "o": [
+     "Texnik kafolat",
+     "Huquqiy kafolat",
+     "Institutsional kafolat",
+     "Infratuzilmaviy kafolat"
+    ],
+    "e": "Yo‘l belgilari, tungi yoritgichlar kabi xavfsizlik vositalari texnik kafolatlarga kiradi; gaz, ichimlik suvi, internet esa infratuzilmaviy kafolatdir.",
+    "s": ""
+   },
+   {
+    "q": "A.R. Z.E.ning shikoyatini inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiruvchi institutga yubormoqchi. Bu qaysi institut?",
+    "o": [
+     "Oliy Majlisning Inson huquqlari bo‘yicha vakili",
+     "Prezident huzuridagi Biznes ombudsman",
+     "Inson huquqlari bo‘yicha Milliy markaz",
+     "Savdo-sanoat palatasi"
+    ],
+    "e": "Ombudsman Oliy Majlis huzurida maxsus qonun asosida faoliyat yuritadi va inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiradi.",
+    "s": ""
+   },
+   {
+    "q": "Shu orada N.X. «tadbirkorlik huquqlarim poymol qilinmoqda» deb shikoyat qilmoqchi. Uning maqomiga ko‘ra eng mos milliy institut qaysi?",
+    "o": [
+     "Prezident huzuridagi Biznes ombudsman",
+     "Oliy Majlisning Inson huquqlari bo‘yicha vakili",
+     "Inson huquqlari bo‘yicha Milliy markaz",
+     "Konstitutsiyaviy sud"
+    ],
+    "e": "Biznes ombudsman Prezident huzurida tadbirkorlik subyektlarining huquq va qonuniy manfaatlarini himoya qilishga ixtisoslashgan milliy institutdir.",
+    "s": ""
+   },
+   {
+    "q": "Tushkunlikka tushgan Z.E.: «Hech kim eshitmayapti, hoziroq BMT qo‘mitasiga yozaman», dedi. A.R. xalqaro organga murojaatning qanday shartini tushuntiradi?",
+    "o": [
+     "Avval ichki himoya vositalari tugatilishi kerak",
+     "Avval Prezident ruxsati olinishi kerak",
+     "Faqat advokat orqali va istalgan paytda",
+     "Xalqaro organga faqat yuridik shaxs yoza oladi"
+    ],
+    "e": "Xalqaro shartnomalarga muvofiq, ichki himoya vositalarining barchasidan foydalanib bo‘lingandagina inson huquqlari bo‘yicha xalqaro organlarga murojaat qilish mumkin.",
+    "s": "Konstitutsiya 55-m."
+   },
+   {
+    "q": "Ishdan ilhomlangan mahalla yigit-qizlari klinikada ko‘ngilli bo‘lish istagini bildirdi. Konstitutsiyaga ko‘ra davlat yoshlarga nisbatan nimani rag‘batlantiradi?",
+    "o": [
+     "Jamiyat hayotida faol ishtirokini",
+     "Faqat harbiy xizmatga kirishini",
+     "Partiyalarga majburiy a’zoligini",
+     "Faqat xorijda ta’lim olishini"
+    ],
+    "e": "Yoshlar huquqlari davlat himoyasida; davlat ularning ta’limi, bandligi va jamiyat hayotidagi faol ishtirokini rag‘batlantiradi.",
+    "s": ""
+   },
+   {
+    "q": "Kun yakunida D.S. talabalarga: «Hokimlik xodimlari — soliq to‘lovchilar yollagan xizmatchilar, ular xalq huquqlari uchun javob beradi», dedi. Bu fikr qaysi nazariyaga asoslanadi?",
+    "o": [
+     "Ijtimoiy shartnoma nazariyasi",
+     "Ilohiy kelib chiqish nazariyasi",
+     "Zo‘ravonlik nazariyasi",
+     "Patriarxal nazariya"
+    ],
+    "e": "Ijtimoiy shartnoma nazariyasiga ko‘ra jamiyat a’zolari tabiiy huquqlarini himoya qilish uchun davlatni tuzadi va moliyalashtiradi; davlat ularga xizmat qiladi.",
+    "s": ""
+   }
+  ]
+ }
+}

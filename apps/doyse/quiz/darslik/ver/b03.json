@@ -1,0 +1,432 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Kalit darslikka mos, iq so‘zma-so‘z, variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "fix",
+   "why": "To‘g‘ri javob yagona «Yo‘q» shaklida va eng uzun edi. Variantlar shakli tenglashtirildi.",
+   "fix": {
+    "q": "A.ning qilmishi JKda aniq taqiqlanmagan, ammo unga o‘xshash qilmish uchun modda bor. Sud o‘xshashlikka tayanib uni jinoyat deb topa oladimi?",
+    "o": [
+     "Yo‘q, o‘xshashlik qo‘llanmaydi",
+     "Ha, qilmish xavfli bo‘lsa",
+     "Ha, sanksiyasi yengil bo‘lsa",
+     "Faqat prokuror talab qilsa"
+    ],
+    "e": "Qilmishni huquqqa xilof deb baholashda huquq yoki qonun analogiyasi qo‘llanmaydi. JKda ko‘rsatilmagan qilmish xavfli bo‘lsa ham jinoyat emas.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "biror-bir xulq-atvorni huquqqa xilof deb baholashda huquq yoki qonun analogiyasining qoʻllanilishiga yoʻl qoʻyilmaydi",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 2,
+   "v": "fix",
+   "why": "Savol ta’rifni so‘zma-so‘z keltirib «bu nima?» deb so‘rardi. Boshqa burchakdan qayta tuzildi.",
+   "fix": {
+    "q": "Jinoyat tushunchasining qaysi belgisi JK 14-moddasi 2-qismida jinoyat-huquqiy muhofaza obyektlariga havola qilingan holda ifodalangan?",
+    "o": [
+     "Moddiy belgi",
+     "Formal belgi",
+     "Subyektiv belgi",
+     "Protsessual belgi"
+    ],
+    "e": "14-moddaning 2-qismidagi moddiy belgi qilmishning ijtimoiy xavfliligini muhofaza obyektlariga zarar orqali ochadi. Formal belgi esa qonundagi taqiqni bildiradi.",
+    "a": "14",
+    "jk": "14-m. 2-q.",
+    "par": "1",
+    "iq": "Shunga koʻra JK 14-moddasi 2-qismidagi moddiy belgi jinoyat-huquqiy muhofaza obyektlariga havola qilingan holda ifodalangan.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Darslikka mos, iq so‘zma-so‘z, distraktorlar aniq noto‘g‘ri. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Qonunda jinoyat-huquqiy taqiqning o‘rnatilishi qaysi prinsipni qamrab oladi?",
+    "o": [
+     "nullum crimen sine lege",
+     "nulla poena sine culpa",
+     "in dubio pro reo",
+     "lex retro non agit"
+    ],
+    "e": "Formal belgining qonundagi ifodasi jinoyat-huquqiy taqiqni o‘rnatadi va nullum crimen nulla poena sine lege prinsipini qamrab oladi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Ushbu shartning formalligi qonunda jinoyat-huquqiy taqiqning oʻrnatilishi va nullum crimen nulla poena sine lege prinsipini qamrab oladi.",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "«Qaysi moddada» turi, jk bo‘sh, a=2 to‘g‘ri, iq aniq.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Oson modda savoli, kalit to‘g‘ri, jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Doktrinal savol, darslik aniq bayon qilgan, iq so‘zma-so‘z.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Darslik misoliga tayanadi, kalit to‘g‘ri, iq 8 so‘z.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Sifat va miqdor tomoni farqi darslikda aniq berilgan.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Ro‘yxat darslikdan, oilaviy ahvol sanalmagan.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "fix",
+   "why": "Darslik ro‘yxatiga mos, konstitutsiyaviy tur sanalmagan. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Qonun chiqaruvchi huquqbuzarliklarni ajratadigan turlar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Konstitutsiyaviy",
+     "Jinoiy-huquqiy",
+     "Ma’muriy-huquqiy",
+     "Fuqaroviy-huquqiy"
+    ],
+    "e": "Qonun chiqaruvchi huquqbuzarliklarni jinoiy, ma’muriy, intizomiy yoki fuqaroviy-huquqiy da’voli ishlarga ajratadi; konstitutsiyaviy tur sanalmagan.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Qonun chiqaruvchi huquqbuzarliklarni jinoiy, maʼmuriy, intizomiy yoki fuqaroviy-huquqiy daʼvoli ishlarga ajratadi.",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Kalit darslikka mos. Huquqqa xiloflik variantlarda yo‘q, shuning uchun bahs tug‘ilmaydi.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "fix",
+   "why": "Savoldagi «jazo» so‘zi javobdagi «jazoga sazovorlik» bilan bir o‘zakli edi. Boshqa jumla asosida qayta tuzildi.",
+   "fix": {
+    "q": "Jinoyatning qaysi belgisi sodir etilgan qilmish uchun javobgarlikning muqarrarligi prinsipini ifodalaydi?",
+    "o": [
+     "Jazoga sazovorlik",
+     "Aybning mavjudligi",
+     "Huquqqa xiloflik",
+     "Ijtimoiy xavflilik"
+    ],
+    "e": "Javobgarlikning muqarrarligini jazoga sazovorlik ifodalaydi: taqiqni buzgan shaxs qoidaga ko‘ra jazoga tortiladi. Huquqqa xiloflik esa taqiqning buzilishini bildiradi.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Jazoga sazovorlik sodir etilgan qilmish uchun javobgarlikning muqarrarligi prinsipini ifodalaydi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 13,
+   "v": "ok",
+   "why": "NOTA BENE ta’rifiga mos, kalit aniq.",
+   "fix": null
+  },
+  {
+   "i": 14,
+   "v": "ok",
+   "why": "Oson vaziyat, darslik jumlasiga mos.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "fix",
+   "why": "Darslik misoliga mos oson savol. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "A. B.ni haqorat qildi. Bu qilmish qaysi qadriyatga qarshi qaratilgan?",
+    "o": [
+     "Sha’n va qadr-qimmatga",
+     "Hayot va sog‘liqqa",
+     "Mulkiy huquqlarga",
+     "Jamoat xavfsizligiga"
+    ],
+    "e": "Haqorat sha’n va qadr-qimmatga qarshi qaratilgan; odam o‘ldirish hayotga, o‘g‘rilik mulkka qarshi qaratilgan jinoyatdir.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "odam oʻldirish — hayotga qarshi, oʻgʻrilik — mulkka qarshi, haqorat — shaʼn va qadr-qimmatga qarshi",
+    "l": 1,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 16,
+   "v": "ok",
+   "why": "Xususiyat va daraja omillari darslikda alohida sanalgan, kalit yagona.",
+   "fix": null
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "Eski q1r918kf savoli inkor burchagida edi. Bu savol ijobiy mezonni so‘raydi, darslikka va JK 15-m. ga mos.",
+   "fix": null
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "Og‘ir va o‘ta og‘ir toifa faqat qasddan bo‘ladi (JK 15-m. 4–5-q.). Kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "fix",
+   "why": "Izoh JK 15-m. 2-q. ga darslik fikrini yozib qo‘ygan edi; JKda bunday jumla yo‘q. Izoh tuzatildi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "A. qasddan jinoyat sodir etdi; moddada ozodlikdan mahrum qilish umuman nazarda tutilmagan, faqat jarima belgilangan. Jinoyat qaysi toifaga kiradi?",
+    "o": [
+     "Ijtimoiy xavfi katta bo‘lmagan",
+     "Uncha og‘ir bo‘lmagan",
+     "Og‘ir toifaga mansub bo‘lgan",
+     "O‘ta og‘ir toifaga mansub"
+    ],
+    "e": "Ozodlikdan mahrum qilish nazarda tutilmagan jinoyat eng yengil toifaga kiradi. Qolgan toifalar 3 yildan ortiq ozodlikdan mahrum qilish muddati bilan belgilanadi.",
+    "a": "15",
+    "jk": "15-m. 2-q.",
+    "par": "3",
+    "iq": "Baʼzi hollarda bu jinoyatlar uchun ozodlikdan mahrum qilish jazosi umuman nazarda tutilmagan boʻlishi mumkin.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "Darslik JK 34-m. bilan bog‘lagan, kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "fix",
+   "why": "To‘g‘ri javob yagona «Yo‘q» shaklida va eng uzun edi. Izohga JK 51-m. 2-q. aniqlashtirildi. | 3-tekshiruv: Izohdagi umrbod jazo faqat 97-m. 2-q. va 155-m. 3-q. uchun belgilanadi degan da'vo amaldagi JKga mos kelmasligi mumkin, chunki keyingi o'zgartirishlar bilan bu ro'yxat kengaytirilgan. Kalit to'g'ri, faqat izoh tuzatildi.",
+   "fix": {
+    "q": "A. qasddan og‘ir toifadagi jinoyat sodir etdi. Unga umrbod ozodlikdan mahrum qilish tayinlanishi mumkinmi?",
+    "o": [
+     "Yo‘q, bu o‘ta og‘irga xos jazo",
+     "Ha, og‘ir jinoyatga ham mumkin",
+     "Ha, agar takroran sodir etsa",
+     "Ha, agar retsidiv bo‘lsa"
+    ],
+    "e": "JK 51-m.: umrbod ozodlikdan mahrum qilish faqat o‘ta og‘ir jinoyatlar uchun qo‘llanadi. Og‘ir toifadagi jinoyatda takrorlik yoki retsidiv bo‘lsa ham bu jazo tayinlanmaydi.",
+    "a": "51",
+    "jk": "51-m. 2-q.",
+    "par": "3",
+    "iq": "JK 51-moddasiga koʻra, bu jazo faqat oʻta ogʻir jinoyatlar uchun qoʻllaniladi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 22,
+   "v": "fix",
+   "why": "Oson savol, darslik jumlasiga mos. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Mahkum qaysi turdagi koloniyada jazo o‘tashi nimaga bog‘liq?",
+    "o": [
+     "Jinoyat turkumiga",
+     "Jabrlanuvchi holatiga",
+     "Sud o‘tgan joyga",
+     "Hukm chiqqan sanaga"
+    ],
+    "e": "Jazo o‘tash koloniyasining turi sodir etilgan jinoyatning turkumiga (toifasiga) bog‘liq.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Shaxs qaysi turdagi koloniyada jazo oʻtashi ham sodir etilgan jinoyat turkumiga bogʻliq.",
+    "l": 1,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 23,
+   "v": "fix",
+   "why": "Savol matni grammatik jihatdan noqulay edi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Jinoyatlar tasnifi qo‘llanadigan masalalar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Ayblov xulosasi shaklini belgilash",
+     "Jinoyat uchun jazo tayinlash",
+     "Jinoiy javobgarlikdan ozod qilish",
+     "Retsidiv turini aniqlash"
+    ],
+    "e": "Tasnif jazo tayinlash, javobgarlikdan ozod qilish va retsidivni aniqlashda qo‘llanadi. Ayblov xulosasi shakli protsessual masala, sanalmagan.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Bu tasnif jinoyat huquqida jazo tayinlash, javobgarlikdan ozod qilish, retsidivni aniqlash kabi muhim masalalarni hal qilishda qoʻllaniladi.",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 24,
+   "v": "ok",
+   "why": "Ma’muriy preyuditsiya muddati darslikda aniq ko‘rsatilgan; eski bankda yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "drop",
+   "why": "Eski q1a67ak2 (qasddan 4–7 yil → og‘ir) bilan bir xil fakt va bir xil burchak.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "drop",
+   "why": "Eski q1ryb2o7 (og‘ir jinoyat chegarasi 10 yil) bilan bir xil chegara va bir xil raqam burchagi.",
+   "fix": null
+  },
+  {
+   "i": 27,
+   "v": "ok",
+   "why": "Eski bankda bu chegara raqam sifatida so‘ralgan; bu savol vaziyat burchagida. Kalit JK 15-m. 3-q. ga mos.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "fix",
+   "why": "Turkumga bog‘liq oqibatlar ro‘yxati darslikda bor; joyni aniqlash sanalmagan. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Jinoyat turkumiga bog‘liq huquqiy oqibatlar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Jinoyat joyini aniqlash",
+     "Jazo o‘tash joyini belgilash",
+     "Sudlanganlikning tugashi",
+     "Da’vo muddatining o‘tishi"
+    ],
+    "e": "Turkumga jazo o‘tash joyi, sudlanganlikning tugashi, da’vo muddati o‘tishi va boshqalar bog‘liq; jinoyat sodir etilgan joyni aniqlash sanalmagan.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Jinoyatni qaysi turkumga kirishi bir qator huquqiy oqibatlarni keltirib chiqaradi.",
+    "l": 3,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 29,
+   "v": "fix",
+   "why": "Darslik jumlasiga mos; 24-savoldan javob bilinmaydi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Ijtimoiy xavfi katta bo‘lmagan jinoyatlar ko‘pincha qaysi asosda sodir etiladi?",
+    "o": [
+     "Ma’muriy preyuditsiya asosida",
+     "Jinoiy takroriylik asosida",
+     "Davomli faoliyat asosida",
+     "Xavfli retsidiv asosida"
+    ],
+    "e": "Ijtimoiy xavfi katta bo‘lmagan jinoyatlar ko‘pincha ma’muriy preyuditsiya asosida sodir etiladi.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Koʻpincha bunday jinoyatlar maʼmuriy preyuditsiya asosida sodir etiladi.",
+    "l": 3,
+    "k": "naz"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Ta’rif JK 14-m. ga mos.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Formal va moddiy belgi darslikka mos qisqa berilgan.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "To‘rt belgi darslik bo‘yicha sanalgan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "NOTA BENE ta’rifiga mos.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Darslikdagi ikki belgi bayoniga mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Darslik jumlasiga mos.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "fix",
+   "why": "Javobda «uncha og‘ir» toifa nomi to‘liq yozilmagan edi.",
+   "fix": {
+    "f": "Jinoyatlarni tasniflash asosiga qanday mezonlar qoʻyilgan?",
+    "b": "JK 15-moddasi jinoyatlarni ijtimoiy xavflilik darajasi va xususiyatiga asoslangan moddiy belgiga ko‘ra turlarga ajratadi. Toifalar: ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan, og‘ir va o‘ta og‘ir jinoyatlar.",
+    "jk": "15-m. 1-q.",
+    "par": "3",
+    "iq": "JK 15-moddasi ijtimoiy xavflilik darajasi va xususiyatiga asoslangan moddiy belgiga koʻra jinoyatlarni turlarga ajratadi."
+   }
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "JK 15-m. 2-q. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "JK 15-m. 3-q. ga mos.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "JK 15-m. 4–5-q. ga mos.",
+   "fix": null
+  }
+ ]
+}

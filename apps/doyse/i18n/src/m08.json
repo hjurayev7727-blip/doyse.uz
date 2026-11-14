@@ -1,0 +1,403 @@
+{
+ "mission": "m08",
+ "q": {
+  "m08a_0": {
+   "typ": "tf",
+   "t": "A.X. — R.X. ning akasi — 02.02 da ukasidan maqsadini bilmagan holda benzin idishi va ombor sxemasini saqlashga olgan, 04.02 da voqeani bilib, oldindan hech narsa va’da qilmagan holda ularni bog‘ga ko‘mgan. A.X. 241-m. 2-q. bo‘yicha jinoyatni yashirgani uchun javobgar.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. JK 31-m. 3-q.: oldindan va’da bermagan holda jinoyatni yashirganlik uchun gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining yaqin qarindoshlari javobgarlikka tortilmaydi. Aka — yaqin qarindosh, shuning uchun 241-m. 2-q. A.X. ga qo‘llanmaydi."
+  },
+  "m08a_1": {
+   "typ": "err",
+   "t": "Jinoyat sodir etilishiga [[qiziqtiruvchi]] shaxs [[dalolatchi]], jinoyatga tayyorgarlik ko‘rilishiga yoki uning sodir etilishiga [[rahbarlik]] qilgan shaxs esa [[yordamchi]] deb topiladi — SOYA guruhda «reja va vaqt»ni o‘z zimmasiga olgan.",
+   "iz": "Xato bo‘lak — «yordamchi». JK 28-m. 3-q.: tayyorgarlik ko‘rilishiga yoki jinoyat sodir etilishiga rahbarlik qilgan shaxs — tashkilotchi. Qiziqtiruvchi shaxs — dalolatchi (28-m. 4-q.), yordamchi — 28-m. 5-q.",
+   "c": 3
+  },
+  "m08a_2": {
+   "typ": "tf",
+   "t": "Ombor ishchisi Q.B. R.X. ga qarindosh emas. U 03.02 da R.X. disklarni o‘g‘irlashga urinib qorovul bilan urishganini aniq bilgan, lekin hech kimga xabar bermagan; tergov R.X. qilmishini og‘ir jinoyat deb malakalagan deb hisoblang. Q.B. 241-m. 1-q. bo‘yicha javobgarlikka tortilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. JK 31-m. 1-q.: oldindan va’da bermagan holda xabar qilmaslik faqat 155¹ va 241-moddalarda nazarda tutilgan hollarda javobgarlikka sabab bo‘ladi. JK 241-m. 1-q. — og‘ir yoki o‘ta og‘ir jinoyat haqida aniq bilgani holda xabar bermaslik. Q.B. yaqin qarindosh emas, 31-m. 3-q. imtiyozi unga tatbiq etilmaydi."
+  },
+  "m08a_3": {
+   "typ": "err",
+   "t": "Ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borish uchun [[oldindan]] bir guruhga birlashishi [[uyushgan guruh]], ikki yoki undan ortiq uyushgan guruhning shunday birlashishi esa [[murakkab ishtirokchilik]] deb topiladi; SOYA_Ops [[05.12.2025]] da tuzilgan.",
+   "iz": "Xato bo‘lak — «murakkab ishtirokchilik». JK 29-m. 5-q.: ikki yoki undan ortiq uyushgan guruhning jinoiy faoliyat uchun oldindan birlashishi — jinoiy uyushma. Murakkab ishtirokchilik — oldindan til biriktirib sodir etish (29-m. 3-q.). SOYA_Ops — uyushgan guruh (29-m. 4-q.).",
+   "c": 2
+  },
+  "m08a_4": {
+   "typ": "tf",
+   "t": "SOYA_Ops guruhi 05.12.2025 da rollar taqsimlanib tuzilgan va «katta ish»dan oldin 3 ta sinov o‘tkazgan. Guruhda atigi to‘rt kishi bo‘lgani sababli bu oddiy ishtirokchilik hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Oddiy ishtirokchilik — oldindan til biriktirmay qatnashish (JK 29-m. 2-q.). SOYA_Ops a’zolari birgalikda jinoiy faoliyat olib borish uchun oldindan birlashgan — uyushgan guruh (JK 29-m. 4-q.). Qonun uchun ikki yoki undan ortiq shaxs yetarli, a’zolar soni hal qiluvchi emas."
+  },
+  "m08a_5": {
+   "typ": "err",
+   "t": "Oldindan va’da bermagan holda jinoyatni yashirganlik uchun gumon qilinuvchining [[yaqin qarindoshlari]] javobgarlikka [[tortiladi]] — R.X. ning [[akasi]] A.X. 04.02 da benzin idishi va ombor sxemasini oldindan va’dasiz [[bog‘ga ko‘mgan]].",
+   "iz": "Xato bo‘lak — «tortiladi». JK 31-m. 3-q.: yaqin qarindoshlar oldindan va’da bermagan holda xabar bermaganlik yoki yashirganlik uchun javobgarlikka «tortilmaydi». Qolgan bo‘laklar m08e3 dalilga mos.",
+   "c": 1
+  },
+  "m08a_6": {
+   "typ": "tf",
+   "t": "F.T. pulni kriptoga aylantirishni dekabrdayoq va’da qilgan va 03.02 da 2 100 000 000 so‘mni USDT ga aylantirgan. O‘g‘rilikka nisbatan u 31-m. dagi daxldor emas, balki 28-m. dagi yordamchi hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. JK 28-m. 5-q. (oxirgi qism): jinoiy yo‘l bilan qo‘lga kiritilgan narsalarni yashirishga, olish yoki o‘tkazishga oldindan va’da bergan shaxs — yordamchi. JK 31-m. faqat «oldindan va’da bermagan» holatni qamraydi (daxldorlik)."
+  },
+  "m08a_7": {
+   "typ": "err",
+   "t": "Tashkilotchi, dalolatchi yoki yordamchi jinoyatdan [[ixtiyoriy]] qaytib, jinoyatning oldini olish uchun o‘ziga bog‘liq [[barcha]] choralarni [[o‘z vaqtida]] ko‘rsa, bu uning jazosini [[yengillashtiradi]] — Sh.A. guruhdan chiqmoqchi bo‘lsa, shu shartlar tekshiriladi.",
+   "iz": "Xato bo‘lak — «yengillashtiradi». JK 30-m. 5-q.: bunday ixtiyoriy qaytish jinoyatda ishtirokchilik uchun javobgarlikni «istisno qiladi», jazoni yengillashtirish bilan cheklanmaydi.",
+   "c": 3
+  },
+  "m08a_8": {
+   "typ": "tf",
+   "t": "B.S. 20.01.2026 da Sh.A. ning «talabalarni ko‘ndirishga yordam ber» degan taklifini «bunga aralashmayman» deb rad etgan, 40 ta kartani Sh.A. o‘zi yig‘gan. Kartalar yig‘ish epizodi bo‘yicha B.S. yordamchi hisoblanmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. Ishtirokchilik qasddan birgalashib qatnashishni talab qiladi (JK 27-m.); yordamchi maslahat, ko‘rsatma, vosita yoki to‘siqni yo‘qotish bilan ko‘maklashadi (28-m. 5-q.). B.S. kartalar yig‘ishga hech qanday hissa qo‘shmagan (m08e4). Bu uning dastur yozgan epizodiga ta’sir qilmaydi."
+  },
+  "m08a_9": {
+   "typ": "err",
+   "t": "Boshqa ishtirokchilarning jinoiy niyati bilan [[qamrab olinmagan]] qilmish uchun [[tashkilotchi]] javobgar bo‘ladi: R.X. ga [[faqat disklarni]] olib chiqib yoqib yuborish buyurilgan, u esa J.E. ga [[quvur bilan]] hujum qilgan.",
+   "iz": "Xato bo‘lak — «tashkilotchi». JK 30-m. 4-q.: boshqa ishtirokchilarning jinoiy niyati bilan qamrab olinmagan qilmish uchun «uni sodir etgan shaxs» javobgar bo‘ladi (bajaruvchining eksessi). Quvur bilan hujum uchun R.X. ning o‘zi javob beradi.",
+   "c": 1
+  },
+  "m08b_0": {
+   "typ": "mc",
+   "t": "SOYA_Ops chatida (05.12.2025) SOYA: «Pavel — kirish va o‘tkazma». P.O. 03.02.2026 01:12–04:55 da Almatidan NurPay tizimiga kirib, 212 kartaga 3 840 000 000 so‘m o‘tkazgan. O‘g‘rilikda P.O. ning roli va uning JKdagi asosi qaysi?",
+   "o": [
+    "Tashkilotchi — JK 28-m. 3-q.",
+    "Bajaruvchi — JK 28-m. 2-q.",
+    "Yordamchi — JK 28-m. 5-q.",
+    "Bajaruvchi — JK 28-m. 3-q."
+   ],
+   "iz": "Jinoyatni bevosita to‘la yoki qisman sodir etgan shaxs — bajaruvchi (JK 28-m. 2-q.). P.O. o‘g‘rilikning obyektiv tomonini o‘zi bajargan. 28-m. 3-q. — tashkilotchi ta’rifi; texnik vosita ishlatilgani uni yordamchiga aylantirmaydi."
+  },
+  "m08b_1": {
+   "typ": "mc",
+   "t": "SOYA 05.12.2025 da guruh a’zolariga rollarni taqsimlagan («Men — reja va vaqt»), 02.02.2026 da «Vaqt — ertaga tun» deb buyruq bergan, lekin o‘zi tizimga kirmagan va pulga tegmagan. SOYA ning roli qaysi?",
+   "o": [
+    "Tashkilotchi — JK 28-m. 3-q.",
+    "Dalolatchi — JK 28-m. 4-q.",
+    "Bajaruvchi — JK 28-m. 2-q.",
+    "Yordamchi — JK 28-m. 5-q."
+   ],
+   "iz": "Tayyorgarlik ko‘rilishiga yoki jinoyat sodir etilishiga rahbarlik qilgan shaxs — tashkilotchi (JK 28-m. 3-q.). SOYA rollarni taqsimlagan va vaqtni belgilagan — bu rahbarlik; dalolatchi faqat qiziqtiradi (28-m. 4-q.), rahbarlik qilmaydi."
+  },
+  "m08b_2": {
+   "typ": "mc",
+   "t": "R.X. ning akasi A.X.: «02.02 da ukam menga benzin solingan ikkinchi idish va ombor sxemasini saqlab turishni berdi, nima uchunligini aytmadi. 04.02 da voqeani bilib, ularni bog‘ga ko‘mib qo‘ydim. Oldindan hech narsa va’da qilmaganman». A.X. qanday baholanadi?",
+   "o": [
+    "Javobgar — JK 241-m. 2-q.",
+    "Yordamchi — JK 28-m. 5-q.",
+    "Javobgar — JK 241-m. 1-q.",
+    "Javobgar emas — JK 31-m. 3-q."
+   ],
+   "iz": "02.02 da A.X. buyumlarning maqsadini bilmagan — qasd yo‘q, ishtirokchilik ham yo‘q (JK 27-m.); oldindan va’da ham bermagan, shuning uchun yordamchi emas (28-m. 5-q.). 04.02 da bilib yashirgani — daxldorlik (31-m. 2-q.), lekin aka — yaqin qarindosh: JK 31-m. 3-q. bo‘yicha javobgar emas."
+  },
+  "m08b_3": {
+   "typ": "mc",
+   "t": "Ombor ishchisi Q.B. (R.X. ga qarindosh emas) 03.02 da R.X. disklarni o‘g‘irlashga urinib, qorovul bilan urishganini aniq bilgan, lekin hech kimga xabar bermagan. Faraz: tergov R.X. qilmishini og‘ir jinoyat deb malakalagan. Q.B. ga nisbatan qaysi qoida qo‘llanadi?",
+   "o": [
+    "Javobgar — JK 241-m. 2-q.",
+    "Javobgar emas — JK 31-m. 3-q.",
+    "Javobgar — JK 241-m. 1-q.",
+    "Yordamchi — JK 28-m. 5-q."
+   ],
+   "iz": "Og‘ir jinoyat haqida aniq bilib, oldindan va’dasiz xabar bermaslik — JK 241-m. 1-q. (31-m. 1-q. havolasi). 241-m. 2-q. — yashirish, Q.B. esa yashirmagan. 31-m. 3-q. faqat yaqin qarindoshlarga tegishli; hamkasblik qarindoshlik emas."
+  },
+  "m08b_4": {
+   "typ": "mc",
+   "t": "SOYA, P.O., F.T. va Sh.A. 05.12.2025 da «SOYA_Ops» guruhiga birlashgan, rollarni taqsimlagan, 3 ta «sinov» operatsiyasini o‘tkazib, keyin 03.02.2026 dagi «katta ish»ni qilgan. Ishtirokchilikning qaysi shakli?",
+   "o": [
+    "Murakkab ishtirokchilik — JK 29-m. 3-q.",
+    "Uyushgan guruh — JK 29-m. 4-q.",
+    "Jinoiy uyushma — JK 29-m. 5-q.",
+    "Oddiy ishtirokchilik — JK 29-m. 2-q."
+   ],
+   "iz": "Birgalikda jinoiy faoliyat olib borish uchun oldindan bir guruhga birlashish — uyushgan guruh (JK 29-m. 4-q.). Faqat bitta jinoyat uchun til biriktirish murakkab ishtirokchilik (29-m. 3-q.) bo‘lardi; jinoiy uyushma uchun kamida ikki uyushgan guruh kerak (29-m. 5-q.)."
+  },
+  "m08b_5": {
+   "typ": "mc",
+   "t": "R.X.: «Menga faqat disklarni olib chiqib yoqib yuborish buyurilgan». Ombor videosida R.X. 02:31:10 da quvur bilan J.E. boshiga zarba bermoqchi bo‘lgan. Tergov aniqladi: buyruq beruvchi qorovulga hujumni rejalashtirmagan va bunga kelishmagan. Hujum uchun kim javob beradi?",
+   "o": [
+    "R.X. va buyruq beruvchi — JK 30-m. 1-q.",
+    "Faqat buyruq beruvchi — JK 28-m. 3-q.",
+    "R.X. va buyruq beruvchi — JK 30-m. 3-q.",
+    "Faqat R.X. ning o‘zi — JK 30-m. 4-q."
+   ],
+   "iz": "JK 30-m. 4-q.: boshqa ishtirokchilarning jinoiy niyati bilan qamrab olinmagan qilmish uchun uni sodir etgan shaxs javobgar (bajaruvchi eksessi). 30-m. 3-q. ham faqat niyat bilan qamrab olingan jinoyatlar uchun javobgarlikni belgilaydi."
+  },
+  "m08b_6": {
+   "typ": "mc",
+   "t": "Sh.A. 20–28.01.2026 da talabalardan 40 ta kartani har birini 300 000 so‘mdan sotib olib yig‘gan; 03.02 da o‘g‘irlangan pul aynan shunday kartalarga o‘tkazilgan. SOYA chatida: «Sherzod — kartalar». O‘g‘rilikda Sh.A. ning roli qaysi?",
+   "o": [
+    "Yordamchi — vositalar berish bilan ko‘maklashgan",
+    "Bajaruvchi — o‘g‘rilikni qisman o‘zi bajargan",
+    "Dalolatchi — talabalarni sotishga ko‘ndirgan",
+    "Tashkilotchi — kartalar ishiga rahbarlik qilgan"
+   ],
+   "iz": "Jinoyat sodir etilishiga vositalar berish bilan ko‘maklashgan shaxs — yordamchi (JK 28-m. 5-q.). Sh.A. tizimga kirmagan va o‘tkazmani bajarmagan (bajaruvchi emas, 28-m. 2-q.). Talabalar o‘g‘rilik sodir etmagan — ularni ko‘ndirish dalolat (28-m. 4-q.) emas."
+  },
+  "m08b_7": {
+   "typ": "mc",
+   "t": "P.O. o‘g‘rilikning bajaruvchisi sifatida 169-m. 4-q. bo‘yicha javob beradi. SOYA va F.T. tizimga kirmagan, pulni o‘zlari o‘tkazmagan, lekin o‘g‘rilikda ishtirok etgan. O‘g‘rilikdagi ishtiroki uchun ular qaysi modda bo‘yicha javobgarlikka tortiladi?",
+   "o": [
+    "Mustaqil jinoyat sifatida faqat 28-m. bo‘yicha",
+    "Jinoyat haqida xabar bermaslik — 241-m. bo‘yicha",
+    "Bajaruvchi javob beradigan 169-m. bo‘yicha",
+    "Faqat o‘z harakati uchun — 243-m. bo‘yicha"
+   ],
+   "iz": "JK 30-m. 1-q.: tashkilotchi, dalolatchi va yordamchilar Maxsus qismning bajaruvchini javobgarlikka tortish belgilangan moddasi bo‘yicha javob beradi (28-moddaga havola bilan). 28-m. mustaqil jinoyat tarkibi emas; 241-m. — ishtirokchi bo‘lmaganlar uchun."
+  },
+  "m08c_0": {
+   "typ": "multi",
+   "t": "03.02.2026 dagi o‘g‘rilik bo‘yicha qaysi shaxslar ishtirokchi hisoblanadi? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "A.X. — benzin idishi va sxemani ko‘mgan aka",
+    "P.O. — tizimga kirib, pulni o‘tkazgan shaxs",
+    "Q.B. — bilib turib xabar bermagan ishchi",
+    "F.T. — oldindan va’da berib, USDT ga aylantirgan",
+    "Sh.A. — 40 ta kartani yig‘ib bergan kuryer"
+   ],
+   "iz": "P.O. — bajaruvchi (JK 28-m. 2-q.), F.T. — oldindan va’da bergan yordamchi, Sh.A. — vosita bergan yordamchi (28-m. 5-q.). A.X. va Q.B. oldindan va’dasiz — daxldorlik (JK 31-m.), ishtirokchilik emas."
+  },
+  "m08c_1": {
+   "typ": "multi",
+   "t": "A.X. (R.X. ning akasi, 02.02 da maqsadini bilmay olgan benzin idishi va ombor sxemasini 04.02 da bilib, oldindan va’dasiz ko‘mgan) va Q.B. (qarindosh emas, aniq bilib xabar bermagan) haqida qaysi xulosalar to‘g‘ri? R.X. qilmishi og‘ir jinoyat deb hisoblansin. (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Q.B. — JK 241-m. 1-q. bo‘yicha javobgar bo‘lishi mumkin",
+    "Q.B. — hamkasbi bo‘lgani uchun 31-m. 3-q. bo‘yicha ozod",
+    "A.X. — 02.02 da vositalarni saqlashga olgani uchun yordamchi",
+    "A.X. — yaqin qarindosh, 31-m. 3-q. bo‘yicha javob bermaydi",
+    "A.X. — yashirgani uchun 241-m. 2-q. bo‘yicha javob beradi"
+   ],
+   "iz": "Q.B. — og‘ir jinoyat haqida xabar bermaslik (JK 241-m. 1-q., 31-m. 1-q.); 31-m. 3-q. faqat yaqin qarindoshlarga. A.X. — yaqin qarindosh, oldindan va’dasiz yashirgan: JK 31-m. 3-q. bo‘yicha javobgar emas. 02.02 da A.X. maqsadni bilmagan — qasd yo‘q (27-m.), oldindan va’da ham yo‘q (28-m. 5-q.)."
+  },
+  "m08c_2": {
+   "typ": "multi",
+   "t": "SOYA_Ops ni uyushgan guruh deb topish uchun qonundagi qaysi belgilar ish faktlarida mavjud? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Ikki yoki undan ortiq shaxs: SOYA, P.O., F.T. va Sh.A.",
+    "Kamida beshta a’zo va yozma nizom bilan tuzilgan guruh",
+    "Oldindan, 05.12.2025 da, o‘g‘rilikdan ancha avval birlashgan",
+    "Ikki yoki undan ortiq uyushgan guruhning birlashishi",
+    "Bitta ish emas — birgalikdagi faoliyat: 3 sinov va «katta ish»"
+   ],
+   "iz": "JK 29-m. 4-q.: ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borish uchun oldindan bir guruhga birlashishi. A’zolar soni (beshta) yoki nizom talab qilinmaydi; ikki guruhning birlashishi — jinoiy uyushma (29-m. 5-q.)."
+  },
+  "m08c_3": {
+   "typ": "num",
+   "t": "Q.B. qarindosh emas, R.X. ning og‘ir jinoyati haqida aniq bilgan va oldindan va’da bermagan holda xabar bermagan. JK 241-m. 1-q. bo‘yicha unga tayinlanishi mumkin bo‘lgan ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)",
+   "iz": "JK 241-m. 1-q. sanksiyasi: ... yoki uch yilgacha ozodlikdan mahrum qilish. Eng ko‘pi — 3 yil. 5 yil — yashirish uchun 241-m. 2-q. sanksiyasi, Q.B. esa yashirmagan.",
+   "u": "yil"
+  },
+  "m08c_4": {
+   "typ": "num",
+   "t": "P.O. ikkinchi to‘lqin (05:10, 1 200 000 000 so‘m) uchun JK 169-m. 4-q. bo‘yicha suiqasdda ayblanmoqda va SOYA_Ops uyushgan guruhi a’zosi deb topilgan. Unga shu suiqasd uchun ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)",
+   "iz": "JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha. Suiqasd uchun «to‘rtdan uch» cheklovi (11,25 yil) JK 58-m. 2-q. «a» bandiga ko‘ra uyushgan guruh a’zolariga qo‘llanilmaydi — eng ko‘pi 15 yil.",
+   "u": "yil"
+  },
+  "m08c_5": {
+   "typ": "ev",
+   "t": "Qaysi dalil F.T. ning pulni kriptoga aylantirish bo‘yicha va’dasi o‘g‘rilikdan oldin berilganini guruh rahbarining so‘zlari bilan tasdiqlaydi (yordamchilik uchun)?",
+   "iz": "m08e1 (05.12.2025): «Farrux — pulni kriptoga aylantirish, oldindan kelishdik, 12% sizniki» — guruh rahbari SOYA so‘zi. Oldindan va’da — JK 28-m. 5-q. dagi yordamchilik belgisi. m08e2 ham va’dani tasdiqlaydi, lekin F.T. ning o‘z so‘zi bilan, rahbarniki emas."
+  },
+  "m08c_6": {
+   "typ": "ev",
+   "t": "Qaysi dalil benzin idishi va ombor sxemasini yashirgan shaxs yaqin qarindosh ekanini va oldindan hech narsa va’da qilmaganini ko‘rsatadi?",
+   "iz": "m08e3: A.X. — R.X. ning akasi, «Oldindan hech narsa va’da qilmaganman». Bu JK 31-m. 3-q. ni qo‘llash uchun ikki shartni beradi. m04e2 — ashyolar ro‘yxati, m07e4 — R.X. ning o‘z ko‘rsatmasi; ular A.X. haqida emas."
+  },
+  "m08c_7": {
+   "typ": "mc",
+   "t": "Faraz qiling: Sh.A. 25.01.2026 da yig‘gan kartalarni SOYA ga topshirib, «men chiqaman» deb guruhdan chiqib ketgan, lekin kartalarni qaytarib olmagan va hech kimga xabar bermagan; o‘g‘rilik 03.02 da shu kartalar orqali sodir etilgan. Ishtirokchilik uchun uning javobgarligi istisno qilinadimi?",
+   "o": [
+    "Yo‘q: oldini olish uchun o‘ziga bog‘liq barcha choralarni ko‘rmagan",
+    "Ha: jinoyat boshlanishidan oldin guruhdan o‘z vaqtida chiqib ketgan",
+    "Ha: 26-m. bo‘yicha ixtiyoriy qaytish ishtirokchi uchun ham yetarli",
+    "Yo‘q, lekin u yordamchi emas, faqat 241-m. bo‘yicha javob beradi"
+   ],
+   "iz": "JK 30-m. 5-q.: tashkilotchi, dalolatchi yoki yordamchining javobgarligi faqat u jinoyatning oldini olish uchun o‘ziga bog‘liq bo‘lgan barcha choralarni o‘z vaqtida ko‘rgan bo‘lsa istisno qilinadi. Sh.A. bergan vosita (kartalar) jinoyatda ishlatilgan, u hech narsa qilmagan."
+  },
+  "m08d_0": {
+   "typ": "sort",
+   "t": "P.O. Almatidan NurPay tizimiga kirib, 212 kartaga 3 840 000 000 so‘m o‘tkazgan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Jinoyatni bevosita sodir etgan — JK 28-m. 2-q. (bajaruvchi).",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_1": {
+   "typ": "sort",
+   "t": "SOYA 05.12.2025 da rollarni taqsimlagan, 02.02 da «Vaqt — ertaga tun» deb buyruq bergan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Jinoyatga tayyorgarlik va uni sodir etishga rahbarlik — JK 28-m. 3-q. (tashkilotchi).",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_2": {
+   "typ": "sort",
+   "t": "F.T. dekabrda oldindan va’da berib, o‘g‘irlangan pulni 06:00–08:00 da USDT ga aylantirgan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Jinoiy yo‘l bilan olingan narsalarni yashirishga oldindan va’da — JK 28-m. 5-q. (yordamchi), 31-m. emas.",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_3": {
+   "typ": "sort",
+   "t": "Sh.A. talabalardan 40 ta kartani 300 000 so‘mdan sotib olib, pul tushadigan kartalarni ta’minlagan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Jinoyat sodir etilishiga vositalar berish bilan ko‘maklashgan — JK 28-m. 5-q. (yordamchi).",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_4": {
+   "typ": "sort",
+   "t": "B.S. pul olish uchun kerakligini bilib, «NurLoader» dasturini yozib SOYAga 1 500 USDT ga bergan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Jinoyat vositasini berish bilan qasddan ko‘maklashgan — JK 28-m. 5-q. (yordamchi); 169-m. bo‘yicha javobgarlik yoshi 14 (17-m. 2-q.).",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_5": {
+   "typ": "sort",
+   "t": "A.X. 02.02 da maqsadini bilmay olgan benzin idishi va ombor sxemasini 04.02 da bilib ko‘mgan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "02.02 da qasd yo‘q (JK 27-m.), va’da yo‘q; 04.02 dagi oldindan va’dasiz yashirish — daxldorlik (JK 31-m. 2-q.), ishtirokchilik emas; yaqin qarindosh sifatida 31-m. 3-q. bo‘yicha javob bermaydi.",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_6": {
+   "typ": "sort",
+   "t": "Q.B. R.X. ning disklarni o‘g‘irlashga urinib, qorovul bilan urishganini aniq bilib, xabar bermagan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Xabar bermaslik — daxldorlik (JK 31-m. 1-q.); og‘ir jinoyat bo‘lsa 241-m. 1-q. bo‘yicha alohida javobgarlik, ishtirokchilik emas.",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08d_7": {
+   "typ": "sort",
+   "t": "Talaba M.Yu. kartasini Sh.A. ga 300 000 so‘mga sotgan, unga nima bo‘lishini bilmagan",
+   "o": [
+    "Bajaruvchi",
+    "Tashkilotchi",
+    "Yordamchi",
+    "Ishtirokchi emas"
+   ],
+   "iz": "Ishtirokchilik faqat qasddan birgalashib qatnashish (JK 27-m.); M.Yu. jinoyat haqida bilmagan — ishtirokchi emas.",
+   "ttl": "Ishtirokchilar va daxldorlarni saralang"
+  },
+  "m08z_0": {
+   "typ": "mc",
+   "t": "Voqeadan so‘ng ikki kishi R.X. qilmishiga aloqador bo‘ldi: R.X. ning akasi A.X. 02.02 da ukasidan maqsadini bilmay olgan benzin idishi va ombor sxemasini 04.02 da voqeani bilgach, oldindan va’dasiz bog‘ga ko‘mdi; qarindosh bo‘lmagan ombor ishchisi Q.B. R.X. ning o‘g‘rilikka urinishi va qorovul bilan urishganini aniq bilib, hech kimga xabar bermadi. Tergov R.X. qilmishini og‘ir jinoyat deb malakalagan. Kim javobgar bo‘ladi?",
+   "o": [
+    "Faqat A.X. — 241-m. 2-q.; Q.B. 31-m. 3-q. bo‘yicha javob bermaydi",
+    "Ikkalasi ham — A.X. 241-m. 2-q., Q.B. 241-m. 1-q. bo‘yicha javob beradi",
+    "Faqat Q.B. — 241-m. 1-q.; A.X. 31-m. 3-q. bo‘yicha javob bermaydi",
+    "Ikkalasi ham 28-m. 5-q. bo‘yicha R.X. jinoyatining yordamchilari"
+   ],
+   "iz": "Q.B. — og‘ir jinoyat haqida aniq bilib xabar bermagan: JK 241-m. 1-q. (31-m. 1-q.). A.X. — yaqin qarindosh, oldindan va’dasiz yashirgan: JK 31-m. 3-q. bo‘yicha javobgarlikka tortilmaydi. Ikkalasi ham oldindan va’da bermagan — yordamchi emas (28-m. 5-q.)."
+  },
+  "m08z_1": {
+   "typ": "multi",
+   "t": "SOYA 05.12.2025 da SOYA_Ops uyushgan guruhini tuzib, rollarni taqsimladi, 02.02.2026 da «Vaqt — ertaga tun» dedi. 03.02 da P.O. o‘g‘rilikni bajardi, F.T. pulni USDT ga aylantirdi. Alohida, R.X. ga faqat disklarni olib chiqib yoqish buyurilgan edi, lekin u J.E. ga quvur bilan hujum qildi. SOYA javobgarligi haqida qaysi xulosalar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "SOYA — tashkilotchi: rollar va vaqtni belgilab rahbarlik qilgan",
+    "SOYA guruhning niyati qamragan barcha jinoyatlari uchun javob beradi",
+    "SOYA bajaruvchi bo‘lmagani uchun faqat 28-m. bo‘yicha javob beradi",
+    "R.X. ning J.E. ga hujumi uchun ham SOYA bajaruvchi bilan javob beradi",
+    "SOYA faqat guruh o‘tkazgan 3 ta sinov operatsiyasi uchun javob beradi"
+   ],
+   "iz": "SOYA — tashkilotchi (JK 28-m. 3-q.). JK 30-m. 3-q.: uyushgan guruhni tashkil etgan shaxs guruh sodir etgan, niyati bilan qamrab olingan barcha jinoyatlar uchun javob beradi. Javobgarlik bajaruvchi moddasi bo‘yicha (30-m. 1-q.), 28-m. mustaqil emas. Niyatdan tashqari hujum uchun faqat R.X. (30-m. 4-q.)."
+  },
+  "m08z_2": {
+   "typ": "num",
+   "t": "Faraz qiling: benzin idishi va ombor sxemasini R.X. ning akasi A.X. emas, balki qarindosh bo‘lmagan ombor ishchisi Q.B. voqeani bilgach, oldindan hech narsa va’da qilmagan holda yashirgan. R.X. qilmishi og‘ir jinoyat deb malakalangan. JK 241-m. bo‘yicha Q.B. ga tayinlanishi mumkin bo‘lgan ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)",
+   "iz": "Oldindan va’dasiz yashirish — daxldorlik (JK 31-m. 2-q.), u faqat 241-m. da nazarda tutilgan hollarda javobgarlikka sabab bo‘ladi. JK 241-m. 2-q. (og‘ir yoki o‘ta og‘ir jinoyatni yashirish): besh yilgacha ozodlikdan mahrum qilish. Q.B. yaqin qarindosh emas — 31-m. 3-q. qo‘llanmaydi.",
+   "u": "yil"
+  },
+  "m08z_3": {
+   "typ": "mc",
+   "t": "Faraz qiling: F.T. SOYA_Ops guruhi a’zosi bo‘lmagan va hech narsa va’da qilmagan. 03.02.2026 ertalab unga birinchi marta murojaat qilishgan, u pul o‘g‘irlanganini bilib, 2 100 000 000 so‘mni USDT ga aylantirib hamyonga o‘tkazgan. O‘g‘rilikning o‘ziga nisbatan F.T. ning huquqiy holati qanday?",
+   "o": [
+    "Ishtirokchi emas; yashirish 31-m. 2-q. va 241-m. doirasida baholanadi",
+    "Yordamchi — 28-m. 5-q.: o‘g‘irlangan pulni yashirishga ko‘maklashgan",
+    "Bajaruvchi — 28-m. 2-q.: o‘g‘rilik obyektiv tomonini qisman bajargan",
+    "Javobgar emas — 31-m. 3-q.: jinoyatni oldindan va’dasiz yashirgan"
+   ],
+   "iz": "Oldindan va’da bo‘lmasa, jinoiy yo‘l bilan olingan narsalarni yashirish o‘g‘rilikda ishtirok emas, daxldorlikdir (JK 31-m. 2-q.) va faqat 241-m. da nazarda tutilgan hollarda javobgarlikka sabab bo‘ladi; pulni USDT ga aylantirish esa alohida jinoyat sifatida JK 243-m. bo‘yicha baholanishi mumkin, lekin bu ham o‘g‘rilikda ishtirok emas. 28-m. 5-q. oldindan va’da talab qiladi; 31-m. 3-q. faqat yaqin qarindoshlar uchun."
+  }
+ },
+ "ev": {
+  "m08e1": {
+   "tur": "Tiklangan chat",
+   "sarlavha": "«SOYA_Ops» guruhi",
+   "matn": "SOYA (05.12.2025): «Rollar: Pavel — kirish va o‘tkazma. Farrux — pulni kriptoga aylantirish, oldindan kelishdik, 12% sizniki. Sherzod — kartalar. Men — reja va vaqt. Uch sinovdan keyin katta ish.»\nSOYA (02.02.2026): «Chorshanbadagi kengashda xavfsizlik auditi 10-fevralga qoldirildi. Vaqt — ertaga tun.»"
+  },
+  "m08e2": {
+   "tur": "Ko‘rsatma",
+   "sarlavha": "F.T. ko‘rsatmasi",
+   "matn": "«Men tizimga kirmaganman, faqat 06:00 dan keyin kelgan pulni USDT ga aylantirdim. Buni dekabrdayoq va’da qilgandim.»"
+  },
+  "m08e3": {
+   "tur": "Ko‘rsatma",
+   "sarlavha": "R.X. ning akasi A.X.",
+   "matn": "«02.02 da ukam menga benzin solingan ikkinchi idish va ombor sxemasini saqlab turishni berdi, nima uchunligini aytmadi. 04.02 da voqeani bilib, ularni bog‘ga ko‘mib qo‘ydim. Oldindan hech narsa va’da qilmaganman.»\nOmbor ishchisi Q.B. (R.X. ga qarindosh emas) 03.02 da R.X. disklarni o‘g‘irlashga urinib, qorovul bilan urishganini aniq bilgan, lekin hech kimga xabar bermagan."
+  },
+  "m08e4": {
+   "tur": "Yozishma",
+   "sarlavha": "B.S. va Sh.A.",
+   "matn": "Sh.A.: «Talabalarni ko‘ndirishga yordam ber, sen ular bilan bir kollejdasan.»\nB.S.: «Yo‘q, bunga aralashmayman.»\nSh.A. 40 kartani o‘zi yig‘gan."
+  }
+ },
+ "case": {
+  "oldin": [
+   "Ikkinchi to‘lqin — suiqasd: bank to‘xtatgan.",
+   "Sh.A. yechish mumkinligini bilib turib to‘xtagan.",
+   "«NurPay-3» rejasi — tayyorgarlik bosqichida qolgan."
+  ],
+  "vazifa": "Kim kim? Bajaruvchi, tashkilotchi, dalolatchi, yordamchi — va guruh shakli (27–31-m.)."
+ }
+}

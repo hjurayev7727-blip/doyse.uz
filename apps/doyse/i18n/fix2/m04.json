@@ -1,0 +1,406 @@
+{
+ "mission": "m04",
+ "items": [
+  {
+   "id": "m04a_0",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 1-q.: «o‘zganing mol-mulkini yashirin ravishda talon-toroj qilish»; 168-m. 1-q.: «aldash yoki ishonchni suiiste’mol qilish yo‘li bilan … qo‘lga kiritish» (lex.uz, amaldagi tahrir)",
+   "why": "Savolda «aldab emas» — firibgarlik ta’rifining o‘zagi (aldash) inkor shaklida berilib, javob savolning o‘zidan chiqib qolgan edi. Faktlar neytral bayon qilindi; tur (tf), kalit (To‘g‘ri) saqlandi. | Tekshiruvchi: Yangi «P.O. NurPay xodimlariga murojaat qilmagan» — dalillarda tasdiqlanmagan: D.R. (NurPay xodimi) fishing xati bilan aldangan (m05e4), fishing kim tomonidan yuborilgani noma’lum. Agar P.O. bo‘lsa, gap noto‘g‘ri bo‘lib qoladi. Murojaat aynan o‘tkazmalar bosqichiga cheklandi (m04e1 bilan mos). iz/iz2 o‘zgarmaydi.",
+   "uz": {
+    "t": "O‘tkazmalarni bajarishda P.O. NurPay xodimlarining hech biriga murojaat qilmagan: tizimga kirib, pulni avtomatik skript bilan ular bilmagan holda o‘tkazgan. Bu usul 168-m. dagi emas, 169-m. dagi talon-toroj shakliga mos keladi.",
+    "iz": "To‘g‘ri. JK 169-m. 1-q.: o‘g‘rilik — o‘zganing mol-mulkini yashirin ravishda talon-toroj qilish. JK 168-m. 1-q.: firibgarlikda mulk aldash yoki ishonchni suiiste’mol qilish yo‘li bilan qo‘lga kiritiladi — mulkni aldangan shaxs o‘zi topshiradi. m04e1: mulk egasi va xodimlar o‘tkazmaga rozilik bermagan va uni ko‘rmagan."
+   },
+   "ru": {
+    "t": "При совершении переводов P.O. ни к кому из сотрудников NurPay не обращался: войдя в систему, он перевёл деньги автоматическим скриптом без их ведома. Этот способ соответствует форме хищения по ст. 169, а не по ст. 168.",
+    "iz": "Верно. Ст. 169 ч. 1 УК: кража — тайное хищение чужого имущества. Ст. 168 ч. 1 УК: при мошенничестве имущество приобретается путём обмана или злоупотребления доверием — обманутое лицо само передаёт имущество. m04e1: собственник и сотрудники не давали согласия на перевод и не видели его."
+   },
+   "en": {
+    "t": "In making the transfers P.O. did not approach any NurPay staff member: having entered the system, he transferred the money by an automated script without their knowledge. This method matches the form of misappropriation under Art. 169, not Art. 168.",
+    "iz": "True. CC Art. 169(1): theft is the covert misappropriation of another's property. CC Art. 168(1): in fraud, property is obtained by deception or abuse of trust — the deceived person hands it over. m04e1: the owner and staff did not consent to the transfer and did not see it."
+   },
+   "iz2": "To‘g‘ri. Talon-toroj shakli mulk egasidan qanday ajratilganiga qarab belgilanadi. JK 169-m. 1-q.: o‘g‘rilik — o‘zganing mol-mulkini yashirin ravishda talon-toroj qilish. JK 168-m. 1-q.: firibgarlikda aybdor aldash yoki ishonchni suiiste’mol qilish yo‘li bilan mulkni qo‘lga kiritadi — aldangan shaxs mulkni o‘zi topshiradi. P.O. xodimlarga murojaat qilmagan, skript ular bilmagan holda pul o‘tkazgan, hech kim mulkni ixtiyoriy bermagan (m04e1).\nTuzoq: «axborot tizimi ishlatilgan — demak firibgarlik». Texnik vosita usulni emas, faqat og‘irlashtiruvchi belgini (169-m. 3-q. «b») belgilaydi."
+  },
+  {
+   "id": "m04a_1",
+   "verdict": "ok",
+   "basis": "JK 169-m. 3-q. «b»: «qonunga xilof ravishda (ruxsatsiz) axborot tizimiga kirib yoki undan foydalanib»; 3-q. «g»: neft, gaz quvurlarida (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «g» — bir ma’noli; qolgan uch bo‘lak qonun matniga mos, bo‘laklar ru/en da ham to‘g‘ri indeksda."
+  },
+  {
+   "id": "m04a_2",
+   "verdict": "fixed",
+   "basis": "JK 168-m. 3-q. «v»: «axborot tizimidan, shu jumladan axborot texnologiyalaridan foydalanib» (ZRU-1155, 22.06.2026 tahriri); 169-m. 3-q. «b» (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (Noto‘g‘ri). Savoldagi 168-m. 3-q. «v» bandi 2026-yil tahririda — QOIDALAR 1-bo‘limiga ko‘ra izohga tahrir belgisi qo‘shildi.",
+   "uz": {
+    "iz": "Noto‘g‘ri. Aldash mulkni topshirishga emas, faqat tizimga kirish vositasini (login-parol) qo‘lga kiritishga qaratilgan; pulni hech kim ixtiyoriy topshirmagan, u yashirin olingan. Shu sabab JK 168-m. 3-q. «v» (2026-yil tahriri) emas, JK 169-m. 3-q. «b» (ruxsatsiz axborot tizimiga kirib) belgisi mavjud."
+   },
+   "ru": {
+    "iz": "Неверно. Обман был направлен не на передачу имущества, а лишь на получение средства доступа к системе (логин-пароль); деньги никто добровольно не передавал, они были изъяты тайно. Поэтому имеется признак не ст. 168 ч. 3 п. «в» УК (ред. 2026 г.), а ст. 169 ч. 3 п. «б» УК (с несанкционированным проникновением в информационную систему)."
+   },
+   "en": {
+    "iz": "False. The deception was aimed not at handing over property but only at obtaining the means of access to the system (login and password); nobody voluntarily handed over the money, it was taken covertly. Therefore the act contains not CC Art. 168(3)(c) (2026 version) but the element of CC Art. 169(3)(b) (by unauthorised entry into an information system)."
+   },
+   "iz2": "Noto‘g‘ri. Firibgarlikda aldangan shaxs mulkni yoki mulkka huquqni o‘zi topshiradi (JK 168-m. 1-q.). D.R. aldanib faqat login-parolni bergan — bu tizimga kirish vositasi, mulk emas. Pul esa keyin hech kimning ishtirokisiz va roziligisiz yashirin o‘tkazilgan (m04e1) — JK 169-m. 1-q. Ruxsatsiz kirish belgisi — JK 169-m. 3-q. «b». JK 168-m. 3-q. «v» (axborot tizimidan foydalanib firibgarlik) — 2026-yil tahriri (ZRU-1155), lekin bu yerda qo‘llanmaydi.\nTuzoq: «aldov bor — demak firibgarlik». Aldov mulkni topshirishga qaratilgandagina firibgarlik bo‘ladi."
+  },
+  {
+   "id": "m04a_3",
+   "verdict": "fixed",
+   "basis": "JK 168-m. 4-q. sanksiyasi (ZRU-1155, 22.06.2026 tahriri): «BHMning 400–600 baravari jarima yoki … sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish»; 169-m. 4-q.: «sakkiz yildan o‘n besh yilgacha» (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (xato bo‘lak «o‘n besh»). 168-m. 4-q. sanksiyasi 2026-yil tahririda — izohga tahrir belgisi qo‘shildi.",
+   "uz": {
+    "iz": "Xato bo‘lak — «o‘n besh». JK 168-m. 4-q. (2026-yil tahriri): juda ko‘p miqdordagi firibgarlik uchun sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish (yoki BHMning 400–600 baravari jarima). Sakkiz yildan o‘n besh yilgacha — JK 169-m. 4-q. sanksiyasi."
+   },
+   "ru": {
+    "iz": "Ошибочный фрагмент — «пятнадцати». Ст. 168 ч. 4 УК (ред. 2026 г.): за мошенничество в особо крупном размере — лишение свободы от восьми до десяти лет (или штраф от 400 до 600 БРВ). От восьми до пятнадцати лет — санкция ст. 169 ч. 4 УК."
+   },
+   "en": {
+    "iz": "Wrong fragment — \"fifteen\". CC Art. 168(4) (2026 version): fraud on an especially large scale is punishable by imprisonment from eight to ten years (or a fine of 400–600 BCA). Eight to fifteen years is the sanction of CC Art. 169(4)."
+   },
+   "iz2": "Xato bo‘lak — «o‘n besh». JK 168-m. 4-q. (2026-yil tahriri, ZRU-1155): juda ko‘p miqdordagi firibgarlik — BHMning 400–600 baravari jarima yoki muayyan huquqdan mahrum etilgan holda sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish. «Sakkiz yildan o‘n besh yilgacha» — JK 169-m. 4-q. (o‘g‘rilik) sanksiyasi.\nQolgan bo‘laklar to‘g‘ri: «juda ko‘p miqdordagi» — 168-m. 4-q. «a» va 169-m. 4-q. «a»; ikkala «4-q.» ham to‘g‘ri qism. Shuning uchun 168/169 ni adashtirish yuqori chegarani 15 yildan 10 yilga tushiradi."
+  },
+  {
+   "id": "m04a_4",
+   "verdict": "ok",
+   "basis": "JK 14-m. 1-q.: «qilmish (harakat yoki harakatsizlik)»; Sakkizinchi bo‘lim: harakatsizlik — «normativ hujjatlarda bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslik… sust xulq-atvor» (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri; savolda atama o‘zagi yo‘q (faktlar: majburiyat yo‘riqnomada, xabar berilmagan). Avval m04a_9 bu javobni ochib qo‘yardi — m04a_9 tuzatildi."
+  },
+  {
+   "id": "m04a_5",
+   "verdict": "ok",
+   "basis": "JK Sakkizinchi bo‘lim: ancha miqdor — BHMning 100–300 baravari; ko‘p miqdor — 300–500; juda ko‘p miqdor — 500 baravari va undan ortiq (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «ellik» bir ma’noli; raqamlar amaldagi (2019 tahriri) ta’riflarga mos."
+  },
+  {
+   "id": "m04a_6",
+   "verdict": "ok",
+   "basis": "JK Sakkizinchi bo‘lim: juda ko‘p miqdor — BHMning 500 baravari va undan ortiq; 169-m. 3-q. «v», 4-q. «a» (lex.uz, amaldagi tahrir)",
+   "why": "3 840 000 000 so‘m ≈ 9 320 BHM — juda ko‘p miqdor; «3-q. «v»» noto‘g‘ri. Kalit to‘g‘ri, savolda javob ko‘rinmaydi."
+  },
+  {
+   "id": "m04a_7",
+   "verdict": "ok",
+   "basis": "JK 169-m. 1-q.: «o‘zganing mol-mulkini…» (predmet); 14-m. 2-q.: «Kodeks bilan qo‘riqlanadigan obyektlar» (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «obyekti» bir ma’noli: pul — predmet, obyekt — munosabat."
+  },
+  {
+   "id": "m04a_8",
+   "verdict": "ok",
+   "basis": "JK 168-m. oxirgi qismi: «Yetkazilgan moddiy zararning o‘rni qoplangan taqdirda ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi»; 169-m. da bunday qism yo‘q (lex.uz, amaldagi tahrir)",
+   "why": "Kalit (Noto‘g‘ri) JK matni bilan tasdiqlanadi."
+  },
+  {
+   "id": "m04a_9",
+   "verdict": "fixed",
+   "basis": "JK Sakkizinchi bo‘lim: «Harakatsizlik — shaxsning normativ hujjatlarda bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va sust xulq-atvori»; «Harakat — … ongli va faol xulq-atvori»; 14-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "(1) To‘g‘ri bo‘laklar «U.Q. ning 02:05 dagi jim turishi — shunga misol» m04a_4 javobini (U.Q. xulq-atvori — harakatsizlik) oldindan aytib qo‘yardi. (2) ru/en tarjimada bo‘laklar tartibi buzilgan edi: c=1 indeksida «нормативным документам»/«regulatory documents» turardi, xato «активное»/«active» esa 0-indeksda. Bo‘laklar soni (4) va c=1 saqlandi.",
+   "uz": {
+    "t": "Harakatsizlik — shaxsning [[normativ hujjatlarda]] bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va [[faol]] xulq-atvori; qilmish [[14-m.]] 1-q. ga ko‘ra harakat yoki [[harakatsizlik]] shaklida bo‘ladi.",
+    "iz": "Xato bo‘lak — «faol». JK «Atamalarning huquqiy ma’nosi»: harakatsizlik — ongli va SUST xulq-atvor; ongli va faol xulq-atvor — harakat. JK 14-m. 1-q.: qilmish harakat yoki harakatsizlik shaklida bo‘ladi."
+   },
+   "ru": {
+    "t": "Бездействие — выразившееся в невыполнении определённых действий, обязательных для лица согласно [[нормативным документам]], общественно опасное, осознанное и [[активное]] поведение лица; согласно ст. [[14]] ч. 1 деяние совершается в форме действия или [[бездействия]].",
+    "iz": "Ошибочный фрагмент — «активное». УК «Правовое значение терминов»: бездействие — осознанное и ПАССИВНОЕ поведение; осознанное и активное поведение — действие. Ст. 14 ч. 1 УК: деяние совершается в форме действия или бездействия."
+   },
+   "en": {
+    "t": "Omission is a failure to perform specific actions that [[regulatory documents]] oblige a person to perform, expressed in socially dangerous, conscious and [[active]] conduct; under Art. [[14]](1), an act takes the form of an action or an [[omission]].",
+    "iz": "Wrong fragment — \"active\". CC \"Legal meaning of terms\": omission is conscious and PASSIVE conduct; conscious and active conduct is an action. CC Art. 14(1): an act takes the form of an action or an omission."
+   },
+   "iz2": "Xato bo‘lak — «faol». JK «Atamalarning huquqiy ma’nosi»: harakatsizlik — shaxsning normativ hujjatlarda bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va SUST xulq-atvori. Ongli va faol xulq-atvor — harakat ta’rifi.\nQolgan bo‘laklar to‘g‘ri: «normativ hujjatlarda» — majburiyat manbai (masalan, U.Q. ning lavozim yo‘riqnomasi); «14-m.» — JK 14-m. 1-q. jinoyatni «ijtimoiy xavfli qilmish (harakat yoki harakatsizlik)» deb ta’riflaydi; «harakatsizlik» — qilmishning ikkinchi shakli."
+  },
+  {
+   "id": "m04b_0",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 1-q., 4-q. «a»; 168-m. 4-q. «a» (2026-yil tahriri, 8–10 yil); 167-m. 3-q. «g»; Sakkizinchi bo‘lim: juda ko‘p miqdor — BHMning 500 baravari va undan ortiq (lex.uz, amaldagi tahrir)",
+   "why": "Savoldagi «(juda ko‘p miqdor)» to‘g‘ri variant va 168-m. variantidagi «juda ko‘p miqdordagi» so‘zlarini takrorlab, tanlovni ikki variantga qisqartirardi. Endi miqdor BHM orqali aniqlanadi (raqamlar m04c_3 bilan bir xil).",
+   "uz": {
+    "t": "P.O. D.R. login-paroli va A.K. tokeni bilan NurPay tizimiga kirib, hech kim ko‘rmagan va rozilik bermagan holda skript orqali 3 840 000 000 so‘mni 212 kartaga o‘tkazdi (BHM — 412 000 so‘m). Qilmish eng og‘ir belgisiga ko‘ra qaysi norma bilan malakalanadi?",
+    "iz": "Usul — yashirin olish (JK 169-m. 1-q.); 3 840 000 000 : 412 000 ≈ 9 320 BHM — juda ko‘p miqdor: eng og‘ir belgi JK 169-m. 4-q. «a» (8–15 yil). 169-m. 3-q. «b» belgisi ham bor, lekin u yengilroq qism; 168-m. (4-q. — 2026-yil tahriri) — aldash bilan qo‘lga kiritish; 167-m. — aybdorga ishonib topshirilgan mulk, P.O. ga pul topshirilmagan."
+   },
+   "ru": {
+    "t": "P.O., войдя в систему NurPay с логином-паролем D.R. и токеном A.K., без чьего-либо ведома и согласия перевёл с помощью скрипта 3 840 000 000 сумов на 212 карт (БРВ — 412 000 сумов). По какой норме квалифицируется деяние по наиболее тяжкому признаку?",
+    "iz": "Способ — тайное изъятие (ст. 169 ч. 1 УК); 3 840 000 000 : 412 000 ≈ 9 320 БРВ — особо крупный размер: наиболее тяжкий признак — ст. 169 ч. 4 п. «а» УК (8–15 лет). Признак ст. 169 ч. 3 п. «б» тоже имеется, но это более мягкая часть; ст. 168 (ч. 4 — ред. 2026 г.) — завладение путём обмана; ст. 167 — вверенное виновному имущество, а P.O. деньги не вверялись."
+   },
+   "en": {
+    "t": "Using D.R.'s login and password and A.K.'s token, P.O. entered the NurPay system and, with nobody seeing or consenting, transferred 3 840 000 000 UZS to 212 cards by script (BCA = 412 000 UZS). Under which provision is the act qualified by its most serious element?",
+    "iz": "The method is covert taking (CC Art. 169(1)); 3 840 000 000 : 412 000 ≈ 9 320 BCA — an especially large amount: the most serious element is CC Art. 169(4)(a) (8–15 years). The element of Art. 169(3)(b) is also present but is a lesser part; Art. 168 (part 4 — 2026 version) is obtaining by deception; Art. 167 concerns entrusted property, and the money was not entrusted to P.O."
+   },
+   "iz2": "To‘g‘ri — A. Usul yashirin (hech kim ko‘rmagan, rozilik bermagan) — JK 169-m. 1-q. Miqdor: 3 840 000 000 : 412 000 ≈ 9 320 BHM — 500 baravardan ko‘p, ya’ni juda ko‘p miqdor. Bir qilmishda bir necha malakalovchi belgi bo‘lsa, eng og‘ir qism bo‘yicha malakalanadi: JK 169-m. 4-q. «a» (8–15 yil).\n✗ B) 168-m. (4-q. — 2026-yil tahriri, 8–10 yil) — mulkni aldash yo‘li bilan qo‘lga kiritish; bu yerda pulni hech kim topshirmagan.\n✗ C) 169-m. 3-q. «b» belgisi bor, lekin u 4-qismga nisbatan yengilroq (5–8 yil).\n✗ D) 167-m. — aybdorga ishonib topshirilgan mulk; P.O. ga pul ishonib topshirilmagan."
+  },
+  {
+   "id": "m04b_1",
+   "verdict": "ok",
+   "basis": "JK 168-m. 1-q.: «aldash … yo‘li bilan o‘zganing mulkini … qo‘lga kiritish»; 169-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "Variantlar teng uzunlikda; distraktorlar (jabrlanuvchi faqat jismoniy shaxs, rozilik, sana) JK matni bilan rad etiladi."
+  },
+  {
+   "id": "m04b_2",
+   "verdict": "ok",
+   "basis": "JK 14-m. 2-q.: «Kodeks bilan qo‘riqlanadigan obyektlar»; 169-m. 1-q. «o‘zganing mol-mulki» (lex.uz, amaldagi tahrir)",
+   "why": "Variantlar bir xil shaklda va teng; kalit to‘g‘ri."
+  },
+  {
+   "id": "m04b_3",
+   "verdict": "fixed",
+   "basis": "JK 105-m. 2-q. «m»: «qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni ishlatib»; 105-m. 2-q. «l»: «o‘ta xavfli retsidivist tomonidan»; 104-m. 2-q. «l»; 109-m. 2-q. «v» (lex.uz, amaldagi tahrir)",
+   "why": "C varianti («105-m. 2-q. «i» — bir guruh shaxslar») yagona «qurol» so‘zisiz variant bo‘lib, savoldagi «qurol ishlatish belgisi» bilan darhol chiqib ketardi (kuchsiz distraktor). Endi to‘rt variant bir xil mazmunda, faqat modda va band harfi farq qiladi.",
+   "uz": {
+    "o": [
+     "104-m. 2-q. «l» — qurol sifatida ashyo ishlatib",
+     "109-m. 2-q. «v» — qurol sifatida ashyo ishlatib",
+     "105-m. 2-q. «l» — qurol sifatida ashyo ishlatib",
+     "105-m. 2-q. «m» — qurol sifatida ashyo ishlatib"
+    ],
+    "iz": "O‘rtacha og‘ir shikast — JK 105-m.; «qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni ishlatib» — JK 105-m. 2-q. «m». 105-m. 2-q. «l» — o‘ta xavfli retsidivist tomonidan; 104-m. 2-q. «l» — og‘ir shikast uchun, 109-m. 2-q. «v» — yengil shikast uchun."
+   },
+   "ru": {
+    "o": [
+     "Ст. 104 ч. 2 п. «л» — с применением предметов, используемых в качестве оружия",
+     "Ст. 109 ч. 2 п. «в» — с применением предметов, используемых в качестве оружия",
+     "Ст. 105 ч. 2 п. «л» — с применением предметов, используемых в качестве оружия",
+     "Ст. 105 ч. 2 п. «м» — с применением предметов, используемых в качестве оружия"
+    ],
+    "iz": "Телесное повреждение средней тяжести — ст. 105 УК; «с применением оружия или предметов, которые могут быть использованы в качестве холодного оружия» — ст. 105 ч. 2 п. «м» УК. Ст. 105 ч. 2 п. «л» — особо опасным рецидивистом; ст. 104 ч. 2 п. «л» — для тяжкого повреждения, ст. 109 ч. 2 п. «в» — для лёгкого повреждения."
+   },
+   "en": {
+    "o": [
+     "Art. 104(2)(k) — using objects as a weapon",
+     "Art. 109(2)(c) — using objects as a weapon",
+     "Art. 105(2)(k) — using objects as a weapon",
+     "Art. 105(2)(l) — using objects as a weapon"
+    ],
+    "iz": "Bodily injury of medium gravity is CC Art. 105; \"using a weapon or objects that may be used as a cold weapon\" is CC Art. 105(2)(l). Art. 105(2)(k) is commission by an especially dangerous recidivist; Art. 104(2)(k) is for grave injury, Art. 109(2)(c) for minor injury."
+   },
+   "iz2": "To‘g‘ri — D. Avval shikast og‘irligi bo‘yicha modda tanlanadi: o‘rtacha og‘ir shikast — JK 105-m. Keyin malakalovchi band: «qurolni yoki sovuq qurol sifatida foydalanilishi mumkin bo‘lgan ashyolarni ishlatib» — JK 105-m. 2-q. «m». Metall quvur — shunday ashyo.\n✗ A) 104-m. 2-q. «l» — xuddi shu belgi, lekin og‘ir shikast uchun.\n✗ B) 109-m. 2-q. «v» — yengil shikast uchun.\n✗ C) 105-m. 2-q. «l» — o‘ta xavfli retsidivist tomonidan sodir etish; qurol belgisi «m» bandida."
+  },
+  {
+   "id": "m04b_4",
+   "verdict": "ok",
+   "basis": "JK 278⁴-m. 1-q.: «… ko‘p miqdorda zarar yoxud jiddiy ziyon yetkazilishiga sabab bo‘lsa»; 2-q. «a»; 278⁶-m. (lex.uz, amaldagi tahrir)",
+   "why": "Variantlar teng uzunlikda; to‘g‘ri javob JK matnidagi zaruriy oqibat va sababiy bog‘lanishdan kelib chiqadi."
+  },
+  {
+   "id": "m04b_5",
+   "verdict": "ok",
+   "basis": "JK 166-m. 1-q.: «o‘zganing mulkini ochiqdan-ochiq talon-toroj qilish»; 169-m. 1-q.; 164-m. 1-q.; 166-m. 2-q. «a» (lex.uz, amaldagi tahrir)",
+   "why": "Faktlar (ko‘rib turganini anglagan, zo‘rlik yo‘q, ancha miqdordan kam) bir ma’noli 166-m. 1-q. ga olib keladi; savolda atama o‘zagi («ochiq») yo‘q."
+  },
+  {
+   "id": "m04b_6",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 4-q.: «sakkiz yildan o‘n besh yilgacha»; 168-m. 4-q. (ZRU-1155, 22.06.2026 tahriri): «sakkiz yildan o‘n yilgacha» (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri. 168-m. 4-q. sanksiyasi 2026-yil tahririda — izohga tahrir belgisi qo‘shildi.",
+   "uz": {
+    "iz": "JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha; JK 168-m. 4-q. (2026-yil tahriri): sakkiz yildan o‘n yilgacha (yoki 400–600 BHM jarima). Xato malakalash yuqori chegarani 15 yildan 10 yilga tushiradi; quyi chegara — ikkalasida 8 yil."
+   },
+   "ru": {
+    "iz": "Ст. 169 ч. 4 УК: от восьми до пятнадцати лет; ст. 168 ч. 4 УК (ред. 2026 г.): от восьми до десяти лет (или штраф от 400 до 600 БРВ). Ошибочная квалификация снижает верхний предел с 15 до 10 лет; нижний предел — в обоих случаях 8 лет."
+   },
+   "en": {
+    "iz": "CC Art. 169(4): eight to fifteen years; CC Art. 168(4) (2026 version): eight to ten years (or a fine of 400–600 BCA). The wrong qualification lowers the upper limit from 15 to 10 years; the lower limit is 8 years in both."
+   },
+   "iz2": "To‘g‘ri — C. JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha ozodlikdan mahrum qilish. JK 168-m. 4-q. (2026-yil tahriri, ZRU-1155): BHMning 400–600 baravari jarima yoki sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish. Demak 169 o‘rniga 168 bo‘yicha malakalash yuqori chegarani 15 yildan 10 yilga tushiradi.\n✗ A) Ikkala qismda yuqori chegara bir xil emas.\n✗ B) Yo‘nalish teskari — chegara ko‘tarilmaydi, pasayadi.\n✗ D) Quyi chegara ikkala qismda ham 8 yil; 5 yil — 169-m. 3-q. quyi chegarasi."
+  },
+  {
+   "id": "m04b_7",
+   "verdict": "ok",
+   "basis": "JK Maxsus qism tuzilishi: X bob — o‘zgalar mulkini talon-toroj qilish; XI bob; XVII bob — jamoat xavfsizligiga qarshi; XX¹ bob — axborot texnologiyalari sohasidagi jinoyatlar (278⁴-m. shu bobda) (lex.uz, amaldagi tahrir)",
+   "why": "Barcha variantlar JKdagi haqiqiy bob nomlari; kalit to‘g‘ri."
+  },
+  {
+   "id": "m04c_0",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 3-q. «b»: «qonunga xilof ravishda (ruxsatsiz) axborot tizimiga kirib»; 4-q. «a»: «juda ko‘p miqdorda»; Sakkizinchi bo‘lim: juda ko‘p miqdor — BHMning 500 baravari va undan ortiq (lex.uz, amaldagi tahrir)",
+   "why": "Savoldagi «ruxsatsiz kirib» va «(juda ko‘p miqdor)» so‘zlari to‘g‘ri variantlar (3-q. «b» — ruxsatsiz…, 4-q. «a» — juda ko‘p miqdorda) bilan so‘zma-so‘z mos edi. Faktlar neytral berildi, miqdor BHM orqali hisoblanadi.",
+   "uz": {
+    "t": "P.O. D.R. login-paroli va A.K. tokeni bilan NurPay tizimiga kirib, 3 840 000 000 so‘mni hech kimga bildirmay o‘tkazdi (BHM — 412 000 so‘m). Uning qilmishida 169-m. ning qaysi belgilari bor? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+    "iz": "JK 169-m. 3-q. «b»: begona login-parol va token bilan kirish — qonunga xilof (ruxsatsiz) axborot tizimiga kirish; 4-q. «a»: 3 840 000 000 : 412 000 ≈ 9 320 BHM — juda ko‘p miqdor (500 baravar va undan ortiq). «Ko‘p miqdor» 300–500 BHM bilan chegaralangan; binoga jismoniy kirish va kissavurlik yo‘q."
+   },
+   "ru": {
+    "t": "P.O., войдя в систему NurPay с логином-паролем D.R. и токеном A.K., перевёл 3 840 000 000 сумов, никому об этом не сообщив (БРВ — 412 000 сумов). Какие признаки ст. 169 имеются в его деянии? (отметьте 2 или 3 правильных ответа)",
+    "iz": "Ст. 169 ч. 3 п. «б» УК: вход с чужим логином-паролем и токеном — незаконное (несанкционированное) проникновение в информационную систему; ч. 4 п. «а»: 3 840 000 000 : 412 000 ≈ 9 320 БРВ — особо крупный размер (500 БРВ и более). «Крупный размер» ограничен 300–500 БРВ; физического проникновения в здание и карманной кражи нет."
+   },
+   "en": {
+    "t": "Using D.R.'s login and password and A.K.'s token, P.O. entered the NurPay system and transferred 3 840 000 000 UZS without letting anyone know (BCA = 412 000 UZS). Which elements of Art. 169 are present in his act? (select 2 or 3 correct answers)",
+    "iz": "CC Art. 169(3)(b): entering with someone else's login, password and token is unlawful (unauthorised) entry into an information system; part 4(a): 3 840 000 000 : 412 000 ≈ 9 320 BCA — an especially large amount (500 BCA or more). A \"large amount\" is limited to 300–500 BCA; there was no physical entry into a building and no pickpocketing."
+   },
+   "iz2": "To‘g‘ri — B va D. Begona shaxsning login-paroli va tokeni bilan kirish — qonunga xilof (ruxsatsiz) axborot tizimiga kirish: JK 169-m. 3-q. «b». Miqdor: 3 840 000 000 : 412 000 ≈ 9 320 BHM — 500 baravardan ortiq, ya’ni juda ko‘p miqdor: JK 169-m. 4-q. «a».\n✗ A) «Ko‘p miqdor» — 300–500 BHM; bu yerda chegaradan oshib ketgan, shuning uchun 4-q. «a» qo‘llanadi.\n✗ C) 2-q. «g» — uy-joy, omborxona yoki xonaga jismoniy kirish; P.O. binoga kirmagan.\n✗ E) Kissavurlik — jabrlanuvchining kiyimi, sumkasi yoki qo‘l yukidagi ashyo; bu yerda yo‘q."
+  },
+  {
+   "id": "m04c_1",
+   "verdict": "fixed",
+   "basis": "JK 104-m. 1-q.: «Sodir etilayotgan paytda hayot uchun xavfli bo‘lgan qasddan badanga og‘ir shikast»; m04e3 (shifokor xulosasi) (lex.uz, amaldagi tahrir)",
+   "why": "Savoldagi «og‘ir shikast» D variantini («o‘rtacha og‘ir, chunki hayotda qolgan») avtomatik rad etar va A variantdagi «og‘ir»ni tayyor berardi. Endi og‘irlik darajasi 104-m. 1-q. mezoni (hayot uchun xavfli) bo‘yicha aniqlanadi.",
+   "uz": {
+    "t": "Tez yordam kartasi: chaqiruv 02:48, brigada 03:35 da (47 daqiqa kechikish); R.X. da bosh suyagi yorilishi, hayot uchun xavfli shikast; «jarohat J.E. ning 2-zarbasidan, kechikish natijaga ta’sir qilmagan». Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta)"
+   },
+   "ru": {
+    "t": "Карта скорой помощи: вызов 02:48, бригада в 03:35 (опоздание 47 минут); у R.X. перелом черепа, повреждение, опасное для жизни; «травма от 2-го удара J.E., опоздание на результат не повлияло». Какие выводы правильны? (2 или 3)"
+   },
+   "en": {
+    "t": "Ambulance record: call at 02:48, crew at 03:35 (47 minutes late); R.X. has a skull fracture, an injury dangerous to life; \"injury from J.E.'s 2nd blow, the delay did not affect the outcome\". Which conclusions are correct? (2 or 3)"
+   },
+   "iz2": "To‘g‘ri — A va C. Shikast sodir etilayotgan paytda hayot uchun xavfli bo‘lgan — JK 104-m. 1-q. bo‘yicha bu og‘ir shikast. Shifokor xulosasiga ko‘ra jarohat J.E. ning 2-zarbasidan kelib chiqqan — sababiy bog‘lanish shu zarba bilan. Kechikish natijaga ta’sir qilmagan — u sababiy zanjirga kirmaydi.\n✗ B) Kechikish oqibatni keltirib chiqarmagan — brigada sababchi emas.\n✗ D) Og‘irlik darajasi hayot uchun xavflilik mezoni bilan belgilanadi; jabrlanuvchining tirik qolishi uni o‘zgartirmaydi.\n✗ E) Yo‘l ta’miri faqat kechikishni tushuntiradi, oqibatga ta’sir qilmagan."
+  },
+  {
+   "id": "m04c_2",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 1-q. «yashirin ravishda»; 168-m. 1-q. «aldash … yo‘li bilan»; 168-m. 3-q. «v» (2026-yil tahriri), 4-q. «a»; 169-m. 3-q. «b», 4-q. «a» (lex.uz, amaldagi tahrir)",
+   "why": "Savoldagi qavs («m04e1: operatorlarsiz skript, mulk egasi rozilik bermagan va ko‘rmagan») to‘g‘ri variantlar C va E ni deyarli so‘zma-so‘z aytib qo‘yardi. Qavs olib tashlandi; izohga 168-m. 3-q. «v» tahrir belgisi qo‘shildi.",
+   "uz": {
+    "t": "P.O. qilmishini firibgarlikdan (168-m.) ajratib, o‘g‘rilik (169-m.) deb baholashga qaysi holatlar asos bo‘ladi? (2 yoki 3 ta)",
+    "iz": "Yashirinlik — o‘g‘rilik belgisi (JK 169-m. 1-q.): hech kim o‘tkazmani ko‘rmagan va pulni ixtiyoriy topshirmagan (m04e1). Juda ko‘p miqdor va axborot texnologiyalaridan foydalanish ikkala moddada ham bor (JK 168-m. 3-q. «v» — 2026-yil tahriri, 4-q. «a»; 169-m. 3-q. «b», 4-q. «a»), shuning uchun farqlamaydi."
+   },
+   "ru": {
+    "t": "Какие обстоятельства служат основанием для отграничения деяния P.O. от мошенничества (ст. 168) и оценки его как кражи (ст. 169)? (2 или 3)",
+    "iz": "Тайность — признак кражи (ст. 169 ч. 1 УК): никто не видел перевода и не передавал деньги добровольно (m04e1). Особо крупный размер и использование информационных технологий имеются в обеих статьях (ст. 168 ч. 3 п. «в» — ред. 2026 г., ч. 4 п. «а»; ст. 169 ч. 3 п. «б», ч. 4 п. «а» УК), поэтому они не разграничивают."
+   },
+   "en": {
+    "t": "Which circumstances provide grounds for distinguishing P.O.'s act from fraud (Art. 168) and assessing it as theft (Art. 169)? (2 or 3)",
+    "iz": "Covertness is an element of theft (CC Art. 169(1)): nobody saw the transfer or voluntarily handed over the money (m04e1). An especially large amount and use of information technology exist in both articles (CC Art. 168(3)(c) — 2026 version, 168(4)(a); Art. 169(3)(b), 169(4)(a)), so they do not distinguish them."
+   },
+   "iz2": "To‘g‘ri — C va E. O‘g‘rilikni firibgarlikdan usul ajratadi: o‘g‘rilik — yashirin olish (JK 169-m. 1-q.), firibgarlik — aldangan shaxs mulkni o‘zi topshiradi (JK 168-m. 1-q.). Mulk egasi va xodimlar o‘tkazmani ko‘rmagan, pul hech kimning ishtirokisiz skript bilan o‘tkazilgan (m04e1) — yashirinlik.\n✗ A) D.R. aldangani faqat login-parol berilishini tushuntiradi; u pulni topshirmagan.\n✗ B) Juda ko‘p miqdor — ikkala moddada ham 4-q. «a».\n✗ D) Axborot texnologiyalari ikkala moddada ham bor: 168-m. 3-q. «v» (2026-yil tahriri) va 169-m. 3-q. «b»."
+  },
+  {
+   "id": "m04c_3",
+   "verdict": "ok",
+   "basis": "JK Sakkizinchi bo‘lim: «Juda ko‘p miqdor — BHMning besh yuz baravari va undan ortiq»; 169-m. 4-q. «a» (lex.uz, amaldagi tahrir)",
+   "why": "500 × 412 000 = 206 000 000 so‘m = 206 mln — javob bir ma’noli; raqamlar shartda berilgan."
+  },
+  {
+   "id": "m04c_4",
+   "verdict": "ok",
+   "basis": "JK 169-m. 3-q. «b», «v»: «besh yildan sakkiz yilgacha ozodlikdan mahrum qilish»; ko‘p miqdor — BHMning 300–500 baravari (lex.uz, amaldagi tahrir)",
+   "why": "150 000 000 : 412 000 ≈ 364 BHM — ko‘p miqdor; 3-q. sanksiyasi bo‘yicha eng ko‘pi 8 yil. Bir ma’noli."
+  },
+  {
+   "id": "m04c_5",
+   "verdict": "ok",
+   "basis": "JK 169-m. 1-q. «yashirin ravishda»; m04e1 (lex.uz, amaldagi tahrir)",
+   "why": "Dalil savoli; distraktor dalillar (m03e2, m02e1, m04e3) usulni isbotlamaydi. Kalit to‘g‘ri."
+  },
+  {
+   "id": "m04c_6",
+   "verdict": "fixed",
+   "basis": "m04e3 (shifokor xulosasi); JK 104-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "Savol «sababiy bog‘lanishni va tez yordam kechikishining natijaga ta’sir qilmaganini ko‘rsatadi» deb javobni tayyor aytardi — bu m04c_1 (A, C) va m04z_2 (E) javoblarini ochib qo‘yardi. Savol neytral qilindi.",
+   "uz": {
+    "t": "Qaysi dalil R.X. shikasti aynan kimning qaysi harakatidan kelib chiqqanini va tez yordam kechikishi natijaga ta’sir qilgan-qilmaganini aniqlashga xizmat qiladi?"
+   },
+   "ru": {
+    "t": "Какая улика позволяет установить, от чьего именно действия возникло повреждение R.X. и повлияло ли опоздание скорой помощи на результат?"
+   },
+   "en": {
+    "t": "Which piece of evidence makes it possible to establish whose action exactly caused R.X.'s injury and whether the ambulance delay affected the outcome?"
+   },
+   "iz2": "To‘g‘ri dalil — m04e3 (tez yordam kartasi). Unda shifokor xulosasi bor: jarohat J.E. ning 2-zarbasidan, 47 daqiqalik kechikish natijaga ta’sir qilmagan; shikast hayot uchun xavfli — JK 104-m. 1-q. bo‘yicha og‘ir. Shu bilan oqibat va uning sababi o‘rtasidagi bog‘lanish hamda kechikishning sababiy zanjirdan tashqarida ekani aniqlanadi.\nBoshqalari: m04e2 — faqat ashyolar ro‘yxati (quvur, tayoq, disklar, kalit); m01e1 — to‘qnashuv haqida umumiy ariza; m04e1 — pul o‘tkazish usuli, boshqa epizod."
+  },
+  {
+   "id": "m04c_7",
+   "verdict": "fixed",
+   "basis": "JK 104-m. 1-q.: «Sodir etilayotgan paytda hayot uchun xavfli bo‘lgan …»; 105-m. 1-q.: «kamida yigirma bir kun, ammo to‘rt oydan ko‘p bo‘lmagan», «o‘n foizidan o‘ttiz uch foizigacha»; 109-m. 1-q.: «olti kundan ortiq, ammo yigirma bir kundan ko‘p bo‘lmagan» (lex.uz, amaldagi tahrir)",
+   "why": "Savolda «sodir etilgan paytda hayot uchun xavfli shikast» deyilib, to‘g‘ri variant («Sodir etilayotgan paytda hayot uchun xavfli bo‘lganligi») bilan so‘zma-so‘z mos edi. Endi qaysi mezon aynan 104-m. ga tegishli ekanini bilish talab etiladi.",
+   "uz": {
+    "t": "R.X. ning bosh suyagi yorilishi 104-m. bo‘yicha og‘ir shikast deb baholandi. Quyidagi mezonlardan qaysi biri aynan 104-m. 1-q. da nazarda tutilgan va shikastni og‘ir deb topishga asos bo‘ladi?"
+   },
+   "ru": {
+    "t": "Перелом черепа у R.X. оценён как тяжкое повреждение по ст. 104. Какой из следующих критериев предусмотрен именно в ст. 104 ч. 1 и служит основанием признать повреждение тяжким?"
+   },
+   "en": {
+    "t": "R.X.'s skull fracture was assessed as a grave injury under Art. 104. Which of the following criteria is provided for specifically in Art. 104(1) and is the basis for finding the injury grave?"
+   },
+   "iz2": "To‘g‘ri — B. JK 104-m. 1-q.: «sodir etilayotgan paytda hayot uchun xavfli bo‘lgan» shikast — og‘ir; bu mezon oqibat (masalan, tuzalish muddati) qanday bo‘lishidan qat’i nazar qo‘llanadi. m04e3 da R.X. shikasti aynan hayot uchun xavfli deb qayd etilgan.\n✗ A) 21 kundan 4 oygacha sog‘liq yomonlashuvi — o‘rtacha og‘ir shikast (JK 105-m. 1-q.).\n✗ C) Umumiy mehnat qobiliyatining 10–33 foizi yo‘qolishi — ham o‘rtacha og‘ir (JK 105-m. 1-q.); og‘irda — kamida 33 foiz doimiy.\n✗ D) 6 kundan 21 kungacha — yengil shikast (JK 109-m. 1-q.)."
+  },
+  {
+   "id": "m04d_0",
+   "verdict": "ok",
+   "basis": "JK 14-m. 2-q.: «Kodeks bilan qo‘riqlanadigan obyektlar»; X bob «O‘zgalar mulkini talon-toroj qilish» (lex.uz, amaldagi tahrir)",
+   "why": "Saralash bandi: mulkiy munosabat — obyekt; javob kategoriyaning mohiyatidan kelib chiqadi, boshqa toifalar bilan adashmaydi."
+  },
+  {
+   "id": "m04d_1",
+   "verdict": "ok",
+   "basis": "JK XX¹ bob «Axborot texnologiyalari sohasidagi jinoyatlar» (278⁴-m.) (lex.uz, amaldagi tahrir)",
+   "why": "Ijtimoiy munosabatlar — obyekt; bir ma’noli."
+  },
+  {
+   "id": "m04d_2",
+   "verdict": "ok",
+   "basis": "JK 169-m. 1-q. «o‘zganing mol-mulki» (lex.uz, amaldagi tahrir)",
+   "why": "Pul — predmet; bir ma’noli."
+  },
+  {
+   "id": "m04d_3",
+   "verdict": "ok",
+   "basis": "JK 169-m. 1-q.; m04e2 (lex.uz, amaldagi tahrir)",
+   "why": "Disklar — tajovuz qaratilgan moddiy narsa (predmet); bir ma’noli."
+  },
+  {
+   "id": "m04d_4",
+   "verdict": "ok",
+   "basis": "m04e2; JK 169-m. 2-q. «g» (qiyos uchun) (lex.uz, amaldagi tahrir)",
+   "why": "Kalit nusxasi — vosita; predmet emas. Bir ma’noli."
+  },
+  {
+   "id": "m04d_5",
+   "verdict": "ok",
+   "basis": "m04e1; JK 169-m. 3-q. «b» (lex.uz, amaldagi tahrir)",
+   "why": "Token va login-parol — kirish vositasi; bir ma’noli."
+  },
+  {
+   "id": "m04d_6",
+   "verdict": "ok",
+   "basis": "JK 169-m. 4-q. «a»; m04e4 (1 740 + 2 100 = 3 840 mln) (lex.uz, amaldagi tahrir)",
+   "why": "Mulkiy zarar — oqibat; bir ma’noli."
+  },
+  {
+   "id": "m04d_7",
+   "verdict": "ok",
+   "basis": "JK 104-m. 1-q.; m04e3 (lex.uz, amaldagi tahrir)",
+   "why": "Hayot uchun xavfli shikast — oqibat; bir ma’noli."
+  },
+  {
+   "id": "m04z_0",
+   "verdict": "ok",
+   "basis": "JK 25-m. 2-q.: «Qasddan sodir etiladigan jinoyat boshlanib, shaxsga bog‘liq bo‘lmagan holatlarga ko‘ra oxiriga yetkazilmagan bo‘lsa»; 25-m. 1-q.; 26-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "Bank to‘xtatgani — shaxsga bog‘liq bo‘lmagan holat; ijro boshlangan. Variantlar teng, kalit to‘g‘ri."
+  },
+  {
+   "id": "m04z_1",
+   "verdict": "ok",
+   "basis": "JK 25-m. 2-q.; m04e4: 1 740 000 000 + 2 100 000 000 so‘m (lex.uz, amaldagi tahrir)",
+   "why": "1 740 + 2 100 = 3 840 mln — bir ma’noli; to‘xtatilgan 1 200 mln suiqasd sifatida alohida."
+  },
+  {
+   "id": "m04z_2",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 4-q. «a», 3-q. «b»; 25-m. 2-q.; 168-m. 1-q.; m04e1–m04e4 (lex.uz, amaldagi tahrir)",
+   "why": "Savol matni dalillar xulosasini qayta aytib («ruxsatsiz kirib… yashirin», «tez yordam kechikishi natijaga ta’sir qilmagan»), A va E variantlarni so‘zma-so‘z ochib qo‘yardi. Endi savol faqat qaysi masalalarni umumlashtirish kerakligini ko‘rsatadi.",
+   "uz": {
+    "t": "Barcha dalillarni (m04e1–m04e4) umumlashtiring: P.O. qilmishi, R.X. dan topilgan ashyolar, R.X. shikastining sababi va ikkinchi to‘lqin taqdiri. Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta)"
+   },
+   "ru": {
+    "t": "Обобщите все улики (m04e1–m04e4): деяние P.O., предметы, изъятые у R.X., причина повреждения R.X. и судьба второй волны. Какие выводы правильны? (2 или 3)"
+   },
+   "en": {
+    "t": "Summarise all the evidence (m04e1–m04e4): P.O.'s act, the items found on R.X., the cause of R.X.'s injury and the fate of the second wave. Which conclusions are correct? (2 or 3)"
+   },
+   "iz2": "To‘g‘ri — A, B va E. P.O.: begona login-parol bilan kirib (169-m. 3-q. «b»), hech kim ko‘rmagan holda juda ko‘p miqdorda pul o‘tkazgan — JK 169-m. 4-q. «a» (m04e1). Disklar — tajovuz predmeti, kalit nusxasi — vosita (m04e2). Shifokor xulosasi: jarohat J.E. ning 2-zarbasidan, kechikish natijaga ta’sir qilmagan (m04e3).\n✗ C) Ikkinchi to‘lqin bankda to‘xtagan, pul hisobvaraqdan chiqmagan — bu suiqasd (JK 25-m. 2-q.), zararga qo‘shilmaydi.\n✗ D) Aldash faqat login olishga qaratilgan, pulni hech kim topshirmagan — JK 168-m. emas."
+  },
+  {
+   "id": "m04z_3",
+   "verdict": "fixed",
+   "basis": "JK 169-m. 4-q.: «sakkiz yildan o‘n besh yilgacha ozodlikdan mahrum qilish»; 169-m. 3-q.; 168-m. 4-q. (ZRU-1155, 22.06.2026 tahriri) (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri. Izohdagi 168-m. 4-q. sanksiyasi 2026-yil tahririda — tahrir belgisi qo‘shildi.",
+   "uz": {
+    "iz": "Amaldagi JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha ozodlikdan mahrum qilish. «O‘n yildan» — faqat m02e4 dagi faraziy shart; 5–8 yil — JK 169-m. 3-q.; 8–10 yil — JK 168-m. 4-q. (2026-yil tahriri, firibgarlik)."
+   },
+   "ru": {
+    "iz": "Действующая ст. 169 ч. 4 УК: лишение свободы от восьми до пятнадцати лет. «От десяти» — лишь гипотетическое условие из m02e4; 5–8 лет — ст. 169 ч. 3 УК; 8–10 лет — ст. 168 ч. 4 УК (ред. 2026 г., мошенничество)."
+   },
+   "en": {
+    "iz": "Current CC Art. 169(4): imprisonment from eight to fifteen years. \"From ten\" is only the hypothetical condition in m02e4; 5–8 years is CC Art. 169(3); 8–10 years is CC Art. 168(4) (2026 version, fraud)."
+   },
+   "iz2": "To‘g‘ri — A. Hukm chiqarilgan paytda amaldagi JK 169-m. 4-q. qo‘llanadi: sakkiz yildan o‘n besh yilgacha ozodlikdan mahrum qilish. 02-seminardagi faraziy o‘zgarish endi hisobga olinmaydi.\n✗ B) «O‘n yildan o‘n besh yilgacha» — faqat m02e4 dagi faraziy shart, amaldagi matnda yo‘q.\n✗ C) Besh yildan sakkiz yilgacha — JK 169-m. 3-q. sanksiyasi.\n✗ D) Sakkiz yildan o‘n yilgacha — JK 168-m. 4-q. (2026-yil tahriri, firibgarlik)."
+  }
+ ]
+}

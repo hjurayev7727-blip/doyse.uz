@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE Premium · xarajat ohangi</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--fb:Manrope,system-ui,sans-serif;--fd:'Bricolage Grotesque',Manrope,sans-serif;--ink:#F2F5FF;--tx2:#B9C3E8;--btn:linear-gradient(110deg,#7CF5D0 0%,#9ADFFF 48%,#C9B8FF 100%);--teal:#0E8F78}
+*{box-sizing:border-box;margin:0}
+body{font-family:var(--fb);background:#DDE9E6;color:#0B1A1A;padding:24px 16px}
+h1{font:800 22px var(--fd);margin-bottom:4px}.lead{color:#3c5552;font-weight:600;margin-bottom:20px;max-width:900px}
+.row{display:flex;gap:22px;flex-wrap:wrap;align-items:flex-start}
+.ph{width:360px;max-width:100%;border-radius:36px;background:linear-gradient(180deg,#E9F4F1,#D3E7E2);padding:18px 14px 20px;box-shadow:0 20px 50px rgba(0,40,40,.18);position:relative;overflow:hidden}
+.cap{font:800 12px var(--fb);letter-spacing:.08em;text-transform:uppercase;color:#4d6b67;margin:0 0 10px 4px}
+.brand{font:800 22px var(--fd);margin:2px 4px 12px}
+.task{border-radius:24px;padding:18px;background:linear-gradient(135deg,#1FB591,#0B6E5E);color:#fff;margin-bottom:12px}
+.task small{font-weight:800;letter-spacing:.06em;opacity:.85}.task b{display:block;font:800 30px var(--fd);margin:4px 0}
+.card{background:#fff;border-radius:20px;padding:14px;margin-bottom:10px;display:flex;align-items:center;gap:12px;box-shadow:0 2px 0 rgba(0,0,0,.05)}
+.ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:#E6F5F1;flex:none}
+.card .t{font-weight:800}.card .s{font-size:12.5px;color:#5a706d;font-weight:600}
+.chev{margin-left:auto;color:#9bb}
+.sheet{background:#050816;color:var(--ink);border-radius:28px;padding:18px;position:relative;overflow:hidden;isolation:isolate}
+.sheet:before{content:"";position:absolute;inset:-40%;z-index:-1;background:radial-gradient(circle at 25% 20%,rgba(124,245,208,.28),transparent 40%),radial-gradient(circle at 80% 35%,rgba(167,139,250,.35),transparent 42%),radial-gradient(circle at 50% 90%,rgba(92,200,255,.25),transparent 45%)}
+.why{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:18px;padding:14px;margin:12px 0}
+.why .k{display:flex;gap:10px;align-items:flex-start}
+.why p{font-size:14.5px;line-height:1.45;font-weight:600}
+.why p b{color:#9ADFFF}
+.meter{height:8px;border-radius:8px;background:rgba(255,255,255,.12);margin:12px 0 6px;overflow:hidden}.meter i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#7CF5D0,#C9B8FF)}
+.mt{display:flex;justify-content:space-between;font-size:12px;color:var(--tx2);font-weight:700}
+.plans{display:grid;gap:10px;margin:12px 0}
+.pl{border-radius:18px;padding:13px 14px;border:1.5px solid rgba(255,255,255,.18);background:rgba(255,255,255,.05);display:flex;align-items:center;gap:12px;cursor:pointer}
+.pl.on{border-color:#7CF5D0;background:rgba(124,245,208,.1)}
+.rd{width:20px;height:20px;border-radius:50%;border:2px solid rgba(255,255,255,.5);flex:none}.pl.on .rd{border:6px solid #7CF5D0}
+.pl .n{font-weight:800;font-size:15px}.pl .d{font-size:12px;color:var(--tx2);font-weight:600}
+.pl .p{margin-left:auto;white-space:nowrap;text-align:right;font:800 20px var(--fd)}.pl .p small{display:block;font:700 11px var(--fb);color:var(--tx2)}
+.chip{display:inline-block;font:800 11px var(--fb);padding:3px 8px;border-radius:99px;background:#7CF5D0;color:#05302A;margin-left:6px;vertical-align:2px}
+.deal{display:flex;align-items:center;gap:8px;margin-top:4px}
+.deal .b{background:#F0596A;color:#fff;font:800 12px var(--fb);padding:5px 10px;border-radius:99px}
+.deal .tm{font:800 13px var(--fd);background:rgba(255,255,255,.1);padding:4px 8px;border-radius:8px}
+.btn{width:100%;height:54px;border:0;border-radius:16px;background:var(--btn);color:#06121F;font:800 16px var(--fb);margin-top:6px}
+.btn2{width:100%;height:44px;border-radius:14px;background:transparent;border:1px solid rgba(255,255,255,.2);color:#EAF0FF;font:700 14px var(--fb);margin-top:8px}
+.pay{display:flex;gap:8px;justify-content:center;margin-top:10px;font-size:12px;color:var(--tx2);font-weight:700}
+.note{font-size:12px;color:var(--tx2);text-align:center;margin-top:8px;font-weight:600}
+.calc{display:grid;gap:6px;margin:12px 0;font-size:14px;font-weight:600}
+.calc div{display:flex;justify-content:space-between}.calc .tot{border-top:1px dashed rgba(255,255,255,.25);padding-top:8px;font:800 18px var(--fd)}
+.tbl{background:#fff;border-radius:20px;padding:14px}
+.tbl .h{display:flex;justify-content:space-between;font-weight:800;margin-bottom:10px}
+.st{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px solid #EEF3F2;font-size:14px;font-weight:700}
+.av{width:30px;height:30px;border-radius:50%;background:#CFE7E1;display:grid;place-items:center;font-size:12px;font-weight:800}
+.tag{margin-left:auto;font-size:11.5px;font-weight:800;padding:3px 8px;border-radius:99px}
+.tg1{background:#EDE7FF;color:#5B2FD1}.tg0{background:#EEF3F2;color:#6b7f7c}
+.diff{max-width:1180px;margin-top:26px;background:#fff;border-radius:20px;padding:18px 20px;font-size:14px;line-height:1.55}
+.diff h2{font:800 16px var(--fd);margin-bottom:8px}.diff li{margin-left:18px}
+@media(max-width:420px){.ph{width:100%}}
+</style></head><body>
+<h1>DOYSE Premium — sotuv emas, xarajat ohangi (namuna)</h1>
+<p class="lead">10-poll qarorlari: nom «Premium» qoladi · matn «tokenlar belgilangan xarajatga yetdi» · faqat limit tugaganda · taymer/chegirmalar qoladi · semestr yopiladi → Yillik 99 000 · oylik 19 000 · semestrdagilar yillikka imtiyozli o‘tadi · Stars avtomatik · ustozdan sotuv olib tashlanadi.</p>
+
+<div class="row">
+
+<!-- 1. Bosh: katta Premium kartasi yo'q -->
+<div class="ph">
+ <div class="cap">1 · Bosh sahifa</div>
+ <div class="brand">Doyse</div>
+ <div class="task"><small>BUGUNGI VAZIFA</small><b>10 savol</b>≈ 6 daqiqa · +10 coin</div>
+ <div class="card"><div class="ic">⚡</div><div><div class="t">Blits</div><div class="s">Bugun 1 ta bepul</div></div><span class="chev">›</span></div>
+ <div class="card"><div class="ic">🎮</div><div><div class="t">O‘yinlar</div><div class="s">Seminar oldidan qizdiring</div></div><span class="chev">›</span></div>
+ <div class="cap" style="margin-top:14px">Profil ichida — kichik qator</div>
+ <div class="card"><div class="ic" style="background:#EDE7FF">💎</div><div><div class="t">Premium</div><div class="s">Bepul mashq: bugun 7 / 10 ishlatildi</div></div><span class="chev">›</span></div>
+</div>
+
+<!-- 2. Limit tugaganda -->
+<div class="ph" style="background:#0A0F24">
+ <div class="cap" style="color:#9fb0d8">2 · Bepul mashq tugaganda</div>
+ <div class="sheet">
+  <div style="font:800 22px var(--fd)">Bugungi bepul mashq yakunlandi</div>
+  <div class="why"><div class="k"><span style="font-size:22px">🧾</span>
+   <p>Bepul mashq uchun ajratilgan tokenlar <b>belgilangan xarajatga yetdi</b>. Qo‘shimcha mashq xarajatini o‘zingiz ta’minlashingiz mumkin.</p></div>
+   <div class="meter"><i></i></div><div class="mt"><span>Bugungi bepul ulush</span><span>10 / 10</span></div>
+  </div>
+  <div class="plans">
+   <div class="pl" onclick="pick(this)"><span class="rd"></span><div><div class="n">Oylik</div><div class="d">30 kun · cheksiz mashq</div></div><div class="p">19 000<small>so‘m · 100 ⭐</small></div></div>
+   <div class="pl on" onclick="pick(this)"><span class="rd"></span><div><div class="n">Yillik <span class="chip">−57%</span></div><div class="d">365 kun · oyiga ~8 250 so‘m</div></div><div class="p">99 000<small>so‘m · 521 ⭐</small></div></div>
+  </div>
+  <div class="deal"><span class="b">−20% · Faqat bugun</span><span class="tm">05</span>:<span class="tm">14</span>:<span class="tm">03</span></div>
+  <button class="btn">Xarajatni qoplash · Premium</button>
+  <button class="btn2">Ertaga bepul davom etaman</button>
+  <div class="pay">Payme · Telegram Stars</div>
+ </div>
+</div>
+
+<!-- 3. Semestrdagi talaba -->
+<div class="ph" style="background:#0A0F24">
+ <div class="cap" style="color:#9fb0d8">3 · Semestr tarifidagi talaba</div>
+ <div class="sheet">
+  <div style="font:800 22px var(--fd)">Semestr tarifi yopildi</div>
+  <div class="why"><p>Semestr Premiumingiz <b>21-dekabrgacha</b> ishlayveradi. Xohlasangiz, hozir Yillikka o‘ting — qolgan kunlaringiz pulga aylanib, narxdan chegiriladi.</p></div>
+  <div class="calc">
+   <div><span>Yillik · 365 kun</span><span>99 000</span></div>
+   <div><span>Qolgan 68 kun (semestr)</span><span>− 27 700</span></div>
+   <div class="tot"><span>To‘lov</span><span>71 300 so‘m</span></div>
+  </div>
+  <button class="btn">Yillikka o‘tish</button>
+  <button class="btn2">Semestr oxirigacha qolaman</button>
+  <div class="note">Yillik bugundan 365 kun. Stars: 375 ⭐</div>
+ </div>
+</div>
+
+<!-- 4. Ustoz paneli -->
+<div class="ph">
+ <div class="cap">4 · Ustoz paneli (sotuvsiz)</div>
+ <div class="tbl">
+  <div class="h"><span>101-guruh · talabalar</span><span style="color:#5B2FD1">Premium 9 / 28</span></div>
+  <div class="st"><span class="av">AS</span>Aziza Sobirova<span class="tag tg1">Premium</span></div>
+  <div class="st"><span class="av">BT</span>Bekzod To‘xtayev<span class="tag tg0">Bepul</span></div>
+  <div class="st"><span class="av">DR</span>Dilnoza Rahimova<span class="tag tg1">Premium</span></div>
+  <div class="st"><span class="av">JQ</span>Jasur Qodirov<span class="tag tg0">Bepul</span></div>
+  <p style="font-size:12.5px;color:#5a706d;font-weight:600;margin-top:10px">Ustoz hech kimga Premium taklif qilmaydi. Guruh postlarida «Premium oling» chaqiruvi yo‘q.</p>
+ </div>
+</div>
+</div>
+
+<div class="diff"><h2>Kodda nima o‘zgaradi</h2><ul>
+<li>Server: <code>sem_*</code> o‘rniga <code>yr_price 99 000 · yr_days 365</code>; tarif kaliti <code>'y'</code>; Stars = 100 × 99 000 / 19 000 ≈ 521 ⭐.</li>
+<li>Semestrdan o‘tish: qolgan kunlar × 49 000 / 120 so‘m chegiriladi (pastga yaxlitlab 100 so‘mga).</li>
+<li>Bosh sahifadagi katta Premium kartasi olinadi; limit oynasi, Profil qatori qoladi.</li>
+<li>Limit matni yangisiga almashadi; slayd/taymer/chegirma tizimi o‘zgarmaydi (qaror 4: «Qolsin»).</li>
+<li>Ustoz paneli va guruh boti postlaridan Premium chaqiruvlari olib tashlanadi; jamoa chegirmasi xabari semestrsiz.</li>
+<li>i18n (uz/ru/en), testlar: premium, grow, payme_bot, retain.</li></ul></div>
+<script>function pick(e){document.querySelectorAll('.pl').forEach(x=>x.classList.toggle('on',x===e))}</script>
+</body></html>

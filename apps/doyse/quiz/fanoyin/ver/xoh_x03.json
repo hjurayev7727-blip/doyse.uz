@@ -1,0 +1,890 @@
+{
+ "ok": false,
+ "why": "games: 1) duel 4: s bo‘sh edi, ammo norma mavjud. Xalqaro Dengiz Tubi Organi rayondagi faoliyatni UNCLOS 157-m. asosida tashkil etadi va nazorat qiladi, rayonning maqomi esa 136-m. da belgilangan. s «UNCLOS 136-m.; UNCLOS 157-m.» deb to‘ldirildi. 2) duel 8: to‘g‘ri variant eng uzun bo‘lib ajralib turardi. U «Qirg‘oqbo‘yi davlati roziligi bilan» deb qisqartirildi, mazmuni o‘zgarmadi. 3) tasnif 1- va 6-karta izohlarida ruscha «polosa» so‘zi o‘zbekcha «mintaqa» bilan almashtirildi. Qolgan kalitlar, manba qatorlari, son va uzunlik talablari tekshirildi, ular to‘g‘ri.\noyin: 1) mos «Terra nullius»: ta’rifdagi «egallanishi mumkin yer» grammatik jihatdan to‘liqsiz edi. U «Egallash orqali o‘zlashtirish mumkin bo‘lgan egasiz yer» deb tuzatildi (55 belgi). 2) mos «Talveg»: s qatori «Davlat chegarasi to‘g‘risidagi Qonun 6-m.» edi. 6-modda chegaraning talveg bo‘ylab o‘tishini belgilaydi, lekin talvegni ta’riflamaydi. Ta’rif doktrinal bo‘lgani uchun s \"\" qilindi. Qolgan qismlar tekshirildi: boron 10 ta, juft 4×3, mos 5 ta, tasnif 1×10 (toifalar bo‘yicha 2/3/3/2 karta). Uzunliklar, kalitlar, izohlar va manba qatorlari mos, takror yo‘q.\nquiz: Bitta tuzatish kiritildi. Oxirgi kz savolida (20 mil, kontrabanda) to‘g‘ri variant «Bojxona qoidalari buzilishining oldini olish uchun nazoratga haqli» boshqa variantlardan uzunroq bo‘lib, ajralib turardi. U «Bojxona qoidalari buzilishiga qarshi nazoratga haqli» deb qisqartirildi; mazmuni UNCLOS 33-m. ga mos qoldi. Qolgan tekshiruvlar muammo ko‘rsatmadi: savollar soni 9 mc + 4 tn + 2 kz; qiyinlik taqsimoti 5/6/4; mc dagi to‘g‘ri javob o‘rni turlicha; kalitlar va manba qatorlari normaga mos; mavjud savollar takrorlanmagan; imlo to‘g‘ri.\nsyujet: 1) Intro: «demarkatsiya protokollari hech qachon imzolanmagan» iborasi 1-savol javobini oldindan ochib qo‘yardi. U «Zarin bo‘yida birorta ham chegara belgisi o‘rnatilmagan» deb almashtirildi. 2) 8-savol: orol bahorgi toshqindan keyin yaqinda paydo bo‘lgan, shu sababli Belvarning u yerda «soliq yig‘gani» syujet xronologiyasiga zid. Dalil «post qurgani va muntazam patrul o‘tkazayotgani» bilan almashtirildi. 3) 14-savol izohi 190 belgi chegarasiga juda yaqin edi (189). Izoh qisqartirildi va mazmuni aniqlashtirildi: O‘zbekiston chegara masalalarini muzokara va hududlar almashinuvi orqali hal qilgan. 4) 15-savol matni tabiiyroq tahrir qilindi, kalit o‘zgarmadi. Qolgan kalitlar, izohlar va manba qatorlari normaga mos, soni va formati to‘g‘ri.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyat qaysi dengiz zonasining huquqiy rejimiga taalluqli?",
+     "cats": [
+      "Hududiy dengiz",
+      "Tutash zona",
+      "Mutlaq iqtisodiy zona",
+      "Ochiq dengiz"
+     ],
+     "cards": [
+      {
+       "t": "A davlati qirg‘og‘idan 10 mil narida B harbiy kemasi to‘xtamasdan va uzluksiz suzib o‘tmoqda; A unga to‘sqinlik qilishga haqli emas.",
+       "c": 0,
+       "e": "Boshlang‘ich chiziqdan 12 milgacha bo‘lgan dengiz mintaqasida qirg‘oqbo‘yi davlatining to‘liq suvereniteti amal qiladi, biroq xorijiy kemalar tinch o‘tish huquqiga ega.",
+       "s": "UNCLOS 3-m.; UNCLOS 17-m."
+      },
+      {
+       "t": "A bojxonachilari boshlang‘ich chiziqdan 20 mil masofada A portiga kontrabanda olib ketayotgan kemani to‘xtatib, tekshirdi.",
+       "c": 1,
+       "e": "12 mildan 24 milgacha bo‘lgan zonada suverenitet yo‘q, ammo bojxona, fiskal, immigratsiya va sanitariya qonunbuzarliklarining oldini olish uchun nazorat amal qiladi.",
+       "s": "UNCLOS 33-m."
+      },
+      {
+       "t": "B kompaniyasi A qirg‘og‘idan 150 mil uzoqlikda A ruxsatisiz shamol energiyasi qurilmasini o‘rnatmoqchi; A bunga qarshi chiqdi.",
+       "c": 2,
+       "e": "200 milgacha bo‘lgan zonada energiya ishlab chiqarish va inshootlar qurish qirg‘oqbo‘yi davlatining suveren huquqi va yurisdiksiyasiga kiradi.",
+       "s": "UNCLOS 56-m.; UNCLOS 57-m."
+      },
+      {
+       "t": "B davlati A qirg‘og‘idan 180 mil narida suvosti kabelini yotqizmoqda; baliq zaxiralarini nazorat qiluvchi A bunga monelik qilmaydi.",
+       "c": 2,
+       "e": "Bu zonada resurslar ustidan suveren huquqlar qirg‘oqbo‘yi davlatiniki, lekin boshqa davlatlar navigatsiya, parvoz, kabel va quvur yotqizish erkinliklaridan foydalanadi.",
+       "s": "UNCLOS 58-m."
+      },
+      {
+       "t": "Turli bayroqli kemalar har qanday qirg‘oqdan 250 mil uzoqlikda hech kimning ruxsatisiz baliq ovlamoqda va ilmiy tadqiqot olib bormoqda.",
+       "c": 3,
+       "e": "200 millik zonadan tashqaridagi suvlarda hech bir davlat suvereniteti yoki suveren huquqlari yo‘q; barcha davlatlar navigatsiya, baliq ovlash va tadqiqot erkinliklariga ega.",
+       "s": "UNCLOS 87-m."
+      },
+      {
+       "t": "B samolyoti A qirg‘og‘idan 6 mil narida dengiz ustidan A ruxsatisiz uchib o‘tdi; A buni suverenitet buzilishi deb baholadi.",
+       "c": 0,
+       "e": "12 millik mintaqa ustidagi havo bo‘shlig‘i ham davlat hududi: ruxsatsiz parvoz suverenitetni buzadi, tinch o‘tish huquqi havo kemalariga tatbiq etilmaydi.",
+       "s": "Chikago konvensiyasi 1-m.; UNCLOS 2-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qoida — uni mustahkamlagan xalqaro hujjat",
+     "pairs": [
+      [
+       "Antarktidadagi hududiy da’volar muzlatiladi",
+       "Antarktida Shartnomasi (1959)"
+      ],
+      [
+       "Antarktidada qazilma boyliklar bilan bog‘liq faoliyat taqiqlanadi",
+       "Madrid protokoli (1991)"
+      ],
+      [
+       "Orbitaga ommaviy qirg‘in qurollari joylashtirilmaydi",
+       "Kosmos to‘g‘risidagi Shartnoma (1967)"
+      ],
+      [
+       "Suvaysh kanali urushda ham barcha kemalar uchun ochiq",
+       "Konstantinopol konvensiyasi (1888)"
+      ]
+     ],
+     "e": "Xalqaro rejimli hududlar va kanallar alohida shartnomalar bilan tartibga solinadi: Antarktida — 1959-yilgi Shartnoma va 1991-yilgi protokol, kosmos — 1967-yilgi Shartnoma, Suvaysh — 1888-yilgi konvensiya.",
+     "s": ""
+    },
+    {
+     "title": "Ta’rif — hududiy huquq atamasi",
+     "pairs": [
+      [
+       "Chegarani joyning o‘zida belgilar bilan belgilash",
+       "Demarkatsiya"
+      ],
+      [
+       "Uzoq vaqt e’tiroz bildirmaslik orqali zimdan rozilik",
+       "Acquiescence"
+      ],
+      [
+       "Sobiq ma’muriy chegaralar davlatlararo chegaraga aylanadi",
+       "Uti possidetis juris"
+      ],
+      [
+       "Hech kimga tegishli bo‘lmagan yerni egallab, nazorat o‘rnatish",
+       "Okkupatsiya"
+      ]
+     ],
+     "e": "Chegarani joyda belgilash texnik bosqichdir; sukut orqali rozilik va sobiq ma’muriy chegaralar tamoyili hududiy nizolarda qo‘llaniladi; terra nullius egallash an’anaviy usul hisoblanadi.",
+     "s": ""
+    }
+   ],
+   "duel": [
+    {
+     "q": "Tutash zonaning kengligi boshlang‘ich chiziqdan necha dengiz milidan oshmasligi kerak?",
+     "o": [
+      "24 dengiz mili",
+      "12 dengiz mili",
+      "36 dengiz mili",
+      "48 dengiz mili"
+     ],
+     "c": 0,
+     "e": "Tutash zona hududiy dengizga tutash bo‘lib, boshlang‘ich chiziqdan 24 milgacha cho‘ziladi; unda bojxona, fiskal, immigratsiya va sanitariya nazorati amalga oshiriladi.",
+     "s": "UNCLOS 33-m."
+    },
+    {
+     "q": "Montevideo konvensiyasi (1933) davlat belgilari qatorida nimani ko‘rsatmaydi?",
+     "o": [
+      "Boshqa davlatlar tomonidan tan olinishi",
+      "Doimiy aholining mavjudligi",
+      "Aniq belgilangan hudud",
+      "Boshqa davlatlar bilan munosabatga kirisha olish"
+     ],
+     "c": 0,
+     "e": "Konvensiya doimiy aholi, aniq belgilangan hudud, hukumat va boshqa davlatlar bilan munosabatga kirisha olishni sanaydi; tan olinish davlat belgisi sifatida keltirilmagan.",
+     "s": "Montevideo konvensiyasi 1-m."
+    },
+    {
+     "q": "O‘zbekiston qonunchiligiga ko‘ra kema qatnaydigan chegaradosh daryoda Davlat chegarasi qayerdan o‘tadi?",
+     "o": [
+      "Bosh farvater o‘rtasi yoki talveg bo‘ylab",
+      "Daryo o‘zanining ikki qirg‘oqdan teng o‘rtasidan",
+      "Yuqori oqimdagi davlat qirg‘og‘i bo‘ylab",
+      "Kelishuvsiz, chap qirg‘oq chizig‘i bo‘ylab"
+     ],
+     "c": 0,
+     "e": "Kema qatnaydigan daryolarda chegara bosh farvater o‘rtasidan yoki talveg bo‘ylab o‘tadi; o‘zan o‘rtasi qoidasi kema qatnamaydigan daryolarga xos.",
+     "s": "«O‘zbekiston Respublikasining Davlat chegarasi to‘g‘risida»gi Qonun 6-m."
+    },
+    {
+     "q": "Milliy yurisdiksiyadan tashqaridagi dengiz tubi rayoni resurslarini qidirish va qazib olishni qaysi organ tartibga soladi?",
+     "o": [
+      "Xalqaro Dengiz Tubi Organi",
+      "Xalqaro dengiz tashkiloti (IMO)",
+      "BMT Xavfsizlik Kengashi",
+      "Dengiz huquqi bo‘yicha xalqaro tribunal"
+     ],
+     "c": 0,
+     "e": "Dengiz tubi rayoni va uning resurslari insoniyatning umumiy merosi deb e’lon qilingan; ular ustidan faoliyatni UNCLOS asosida tuzilgan Xalqaro Dengiz Tubi Organi nazorat qiladi.",
+     "s": "UNCLOS 136-m.; UNCLOS 157-m."
+    },
+    {
+     "q": "Stimson doktrinasining mazmuni nimadan iborat?",
+     "o": [
+      "Kuch bilan qilingan hududiy o‘zgarishlarni tan olmaslik",
+      "Terra nullius hududga birinchi kelgan davlat ustuvorligi",
+      "Dengiz chegaralarini faqat ekvidistansiya bilan belgilash",
+      "Xalqaro kanallarni doimiy neytral deb e’lon qilish"
+     ],
+     "c": 0,
+     "e": "Doktrinaga ko‘ra kuch ishlatish natijasidagi hududiy o‘zgarishlar qonuniy tan olinmaydi; bu yondashuv zabt etish va anneksiyaning taqiqlanishini mustahkamladi.",
+     "s": ""
+    },
+    {
+     "q": "1959-yilgi Antarktida Shartnomasining qaysi moddasi yadroviy portlashlar va radioaktiv chiqindilarni ko‘mishni taqiqlaydi?",
+     "o": [
+      "V-modda",
+      "I-modda",
+      "II-modda",
+      "IV-modda"
+     ],
+     "c": 0,
+     "e": "I-modda tinch maqsadlarda foydalanishni, II-modda ilmiy tadqiqotlar erkinligini, IV-modda hududiy da’volarni muzlatishni, V-modda yadroviy faoliyat taqiqini belgilaydi.",
+     "s": ""
+    },
+    {
+     "q": "Kosmik obyekt qulab tushib, boshqa davlat fuqarolarining mol-mulkiga zarar yetkazdi. Xalqaro javobgarlik kimga yuklanadi?",
+     "o": [
+      "Obyektni uchirgan davlat",
+      "Zarar ko‘rgan davlatning o‘zi",
+      "BMT Kosmik ishlar boshqarmasi",
+      "Faqat obyektni yasagan xususiy kompaniya"
+     ],
+     "c": 0,
+     "e": "Davlat o‘zi uchirgan kosmik obyekt boshqa davlatga yoki uning jismoniy va yuridik shaxslariga yetkazgan zarar uchun javob beradi, faoliyatni xususiy subyekt yuritgan bo‘lsa ham.",
+     "s": "Kosmos to‘g‘risidagi Shartnoma VI-m.; Kosmos to‘g‘risidagi Shartnoma VII-m."
+    },
+    {
+     "q": "Qirg‘oqbo‘yi davlati o‘z kontinental shelfi resurslarini qazib olmayapti. Boshqa davlat bu faoliyatni qanday shartda boshlashi mumkin?",
+     "o": [
+      "Qirg‘oqbo‘yi davlati roziligi bilan",
+      "Xalqaro Dengiz Tubi Organi ruxsati bilan",
+      "Shelf 10 yil o‘zlashtirilmasa, erkin tarzda",
+      "Ochiq dengiz erkinligi asosida ruxsatsiz"
+     ],
+     "c": 0,
+     "e": "Shelf resurslariga huquqlar eksklyuziv bo‘lib, ipso facto va ab initio mavjud: davlat ularni o‘zlashtirmasa ham, hech kim uning roziligisiz qidiruv yoki qazib olishni boshlay olmaydi.",
+     "s": "UNCLOS 77-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Mutlaq iqtisodiy zona boshlang‘ich chiziqdan necha dengiz milidan oshmasligi kerak?",
+     "o": [
+      "200 dengiz mili",
+      "24 dengiz mili",
+      "12 dengiz mili",
+      "350 dengiz mili"
+     ],
+     "e": "MIZ hududiy dengizga tutash bo‘lib, boshlang‘ich chiziqdan 200 milgacha boradi; 24 mil — tutash zona, 350 mil — shelfning tashqi chegarasi.",
+     "s": "UNCLOS 57-m."
+    },
+    {
+     "q": "Terra nullius hududni egallab, unda effektiv nazorat o‘rnatish qanday usul deyiladi?",
+     "o": [
+      "Okkupatsiya",
+      "Preskripsiya",
+      "Akkretsiya",
+      "Sessiya"
+     ],
+     "e": "Okkupatsiya faqat hech kimga tegishli bo‘lmagan hududga nisbatan qo‘llanadi; bugun bunday hududlar deyarli qolmagani uchun u ahamiyatini yo‘qotgan.",
+     "s": ""
+    },
+    {
+     "q": "UNCLOSga ko‘ra milliy yurisdiksiyadan tashqaridagi dengiz tubi rayoni qanday maqomga ega?",
+     "o": [
+      "Insoniyatning umumiy merosi",
+      "Qirg‘oqbo‘yi davlatlari mulki",
+      "Terra nullius",
+      "Aralash rejimli hudud"
+     ],
+     "e": "Rayon va uning resurslari insoniyatning umumiy merosi; ularni qidirish va qazib olishni Xalqaro dengiz tubi organi nazorat qiladi.",
+     "s": "UNCLOS 136-m."
+    },
+    {
+     "q": "Xorijiy kemalar boshqa davlatning hududiy dengizi orqali qaysi huquq asosida o‘tadi?",
+     "o": [
+      "Tinch o‘tish huquqi",
+      "Ochiq dengiz erkinligi",
+      "Faqat maxsus ruxsat bilan",
+      "Kabotaj huquqi"
+     ],
+     "e": "Hududiy dengizda qirg‘oqbo‘yi davlati to‘liq suverenitetga ega, biroq barcha davlatlar kemalari tinch o‘tish huquqidan foydalanadi.",
+     "s": "UNCLOS 17-m."
+    },
+    {
+     "q": "Delimitatsiya qilingan chegarani joyning o‘zida belgilar bilan belgilash qanday ataladi?",
+     "o": [
+      "Demarkatsiya",
+      "Ratifikatsiya",
+      "Akkretsiya",
+      "Kodifikatsiya"
+     ],
+     "e": "Demarkatsiya — texnik bosqich: qo‘shma komissiya ustun va belgilar o‘rnatib, protokollar tuzadi; delimitatsiya undan oldin keladi.",
+     "s": "«O‘zbekiston Respublikasining Davlat chegarasi to‘g‘risida»gi Qonun 4-m."
+    },
+    {
+     "q": "Xalqaro daryolarda navigatsiya erkinligi ilk bor qaysi hujjatda mustahkamlangan?",
+     "o": [
+      "1815-y. Vena kongressi Yakuniy akti",
+      "1888-y. Konstantinopol konvensiyasi",
+      "1948-y. Belgrad konvensiyasi",
+      "1969-y. Vena konvensiyasi"
+     ],
+     "e": "1815-yilgi Vena kongressi Yakuniy akti Yevropa daryolarida barcha davlatlar kemalarining erkin suzishi tamoyilini birinchi bo‘lib qayd etgan.",
+     "s": ""
+    },
+    {
+     "q": "BMT BA ning Ukraina hududiy yaxlitligi haqidagi 68/262-son rezolyutsiyasi qachon qabul qilingan?",
+     "o": [
+      "2014-yil 27-mart",
+      "2014-yil 18-mart",
+      "2015-yil 27-mart",
+      "2016-yil 12-iyul"
+     ],
+     "e": "Rezolyutsiya Qrimdagi «referendum»ni qonuniy kuchga ega emas deb topib, davlatlarni Qrim maqomi o‘zgarishini tan olmaslikka chaqirgan.",
+     "s": ""
+    },
+    {
+     "q": "Kosmos to‘g‘risidagi Shartnomaga ko‘ra Yer orbitasiga nimani joylashtirish taqiqlangan?",
+     "o": [
+      "Ommaviy qirg‘in qurollarini",
+      "Aloqa sun’iy yo‘ldoshlarini",
+      "Ilmiy stansiyalarni",
+      "Meteorologik zondlarni"
+     ],
+     "e": "Davlatlar orbitaga yadroviy va boshqa ommaviy qirg‘in qurollarini chiqarmaslik majburiyatini olgan; Oy va samoviy jismlar faqat tinch maqsadda ishlatiladi.",
+     "s": "Kosmos to‘g‘risidagi Shartnoma IV-m."
+    },
+    {
+     "q": "Relyefi bir xil cho‘l va tekisliklarda chegara ko‘pincha qaysi usulda o‘rnatiladi?",
+     "o": [
+      "Geometrik",
+      "Orografik",
+      "Gidrografik"
+     ],
+     "e": "Geometrik usulda chegara nuqtalarni birlashtiruvchi to‘g‘ri chiziqlar bilan o‘tkaziladi; tog‘da orografik, daryoda gidrografik usul qo‘llanadi.",
+     "s": ""
+    },
+    {
+     "q": "Ochiq dengiz erkinliklari UNCLOSning qaysi moddasida sanab o‘tilgan?",
+     "o": [
+      "87-modda",
+      "56-modda",
+      "76-modda",
+      "17-modda"
+     ],
+     "e": "87-modda navigatsiya, parvoz, kabel va quvur yotqizish, baliq ovlash, ilmiy tadqiqot erkinliklarini sanaydi; 56-modda — MIZ, 76-modda — shelf.",
+     "s": ""
+    }
+   ],
+   "juft": [
+    {
+     "title": "Nizo holati — Xalqaro Sud tayanadigan tamoyil",
+     "pairs": [
+      [
+       "Chegara amaldagi shartnomada aniq tavsiflangan",
+       "Shartnoma ustuvorligi"
+      ],
+      [
+       "Davlat bahsli orolda uzoq yillar soliq yig‘ib, sud yuritgan",
+       "Effektiv nazorat"
+      ],
+      [
+       "Yangi davlat sobiq ma’muriy chegarani meros qilib oldi",
+       "Uti possidetis juris"
+      ]
+     ]
+    },
+    {
+     "title": "Chegara chizig‘i — o‘rnatish usuli",
+     "pairs": [
+      [
+       "Chegara tog‘ tizmasining suvayirg‘ichi bo‘ylab o‘tkazildi",
+       "Orografik usul"
+      ],
+      [
+       "Chegara muayyan meridian bo‘ylab o‘tkazildi",
+       "Astronomik usul"
+      ],
+      [
+       "Chegara daryo farvaterining o‘rtasidan o‘tdi",
+       "Gidrografik usul"
+      ]
+     ]
+    },
+    {
+     "title": "Suv yo‘li rejimi — uni belgilagan hujjat",
+     "pairs": [
+      [
+       "Suvaysh kanali urush va tinchlikda barcha kemalarga ochiq",
+       "Konstantinopol konvensiyasi"
+      ],
+      [
+       "Panama kanali doimiy neytral va barcha millatlarga ochiq",
+       "Neytralitet shartnomasi (1977)"
+      ],
+      [
+       "Dunayda savdo kemalari uchun navigatsiya erkinligi",
+       "Belgrad konvensiyasi"
+      ]
+     ]
+    },
+    {
+     "title": "Qoida — xalqaro shartnoma moddasi",
+     "pairs": [
+      [
+       "Antarktidada ilmiy tadqiqotlar barcha davlatlar uchun erkin",
+       "Antarktida Shartnomasi II-m."
+      ],
+      [
+       "Milliy kosmik faoliyat uchun davlat xalqaro javobgar",
+       "Kosmos Shartnomasi VI-m."
+      ],
+      [
+       "Antarktidada foydali qazilmalar qazish taqiqlangan",
+       "Madrid protokoli 7-m."
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Acquiescence",
+     "b": "Uzoq vaqt e’tiroz bildirmaslik orqali zimdan rozilik",
+     "s": ""
+    },
+    {
+     "a": "Res communis omnium",
+     "b": "Milliy o‘zlashtirib bo‘lmaydigan, hammaga ochiq makon maqomi",
+     "s": ""
+    },
+    {
+     "a": "Terra nullius",
+     "b": "Egallash orqali o‘zlashtirish mumkin bo‘lgan egasiz yer",
+     "s": ""
+    },
+    {
+     "a": "Preskripsiya",
+     "b": "Boshqa davlat hududini uzoq, ochiq va tinch egallab turish",
+     "s": ""
+    },
+    {
+     "a": "Talveg",
+     "b": "Daryo o‘zanining eng chuqur qismidan o‘tuvchi chiziq",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Hududiy o‘zgarish hududga egalik qilishning qaysi usuliga to‘g‘ri keladi?",
+     "cats": [
+      "Okkupatsiya",
+      "Sessiya",
+      "Akkretsiya",
+      "Zabt etish / anneksiya"
+     ],
+     "cards": [
+      {
+       "t": "XVII asrda hech kim yashamagan va hech bir davlatga qarashli bo‘lmagan orolga dengizchilar kelib, u yerda doimiy ma’muriyat tuzdi.",
+       "c": 0,
+       "e": "Egasiz hududni egallab, unda effektiv nazorat o‘rnatish — okkupatsiya; bugun bunday hududlar deyarli qolmagani uchun usul ahamiyatini yo‘qotgan.",
+       "s": ""
+      },
+      {
+       "t": "Tarixda Valdor davlati egasiz qoyali orolni o‘ziniki deb e’lon qildi, unga mayoq qurib, muntazam qo‘riqlab turdi.",
+       "c": 0,
+       "e": "Faqat e’lon kifoya emas: egasiz hududda mayoq qurish va doimiy qo‘riqlash davlat hokimiyatining amalda yuritilishini ko‘rsatadi.",
+       "s": ""
+      },
+      {
+       "t": "Ikki davlat chegara shartnomasi bilan bir qishloqni teng maydondagi yaylov yerlari evaziga almashtirdi.",
+       "c": 1,
+       "e": "Hududni xalqaro shartnoma asosida ixtiyoriy berish sessiyadir; o‘zaro almashtirish ham ikki tomonlama sessiyaning bir ko‘rinishi.",
+       "s": ""
+      },
+      {
+       "t": "Davlat ratifikatsiya qilingan shartnoma bo‘yicha qo‘shnisiga o‘z hududidagi kichik anklavni ixtiyoriy topshirdi.",
+       "c": 1,
+       "e": "Hudud tinch yo‘l bilan, davlatlarning erkin irodasi va shartnoma asosida o‘tmoqda — bu bugun eng keng tarqalgan qonuniy usul.",
+       "s": ""
+      },
+      {
+       "t": "Davlat o‘ziga qarashli orollar guruhini kelishilgan haq evaziga shartnoma bilan boshqa davlatga sotdi.",
+       "c": 1,
+       "e": "Hududni sotish ham shartnoma asosida ixtiyoriy berish hisoblanadi, shuning uchun u sessiyaning bir turi sifatida baholanadi.",
+       "s": ""
+      },
+      {
+       "t": "Daryo yotqiziqlari tufayli davlat qirg‘og‘ida yillar davomida yangi quruqlik maydoni paydo bo‘ldi.",
+       "c": 2,
+       "e": "Hudud insonning huquqiy harakati bilan emas, tabiiy geografik jarayon natijasida kengaygan — bu akkretsiya.",
+       "s": ""
+      },
+      {
+       "t": "Davlatning hududiy dengizida vulqon otilishi natijasida yangi orol vujudga keldi.",
+       "c": 2,
+       "e": "Yangi orol tabiiy jarayon natijasida davlat hududida paydo bo‘lgani uchun shu davlat hududining bir qismiga aylanadi.",
+       "s": ""
+      },
+      {
+       "t": "Dengiz to‘lqinlari asta-sekin qum keltirib, davlat qirg‘og‘idagi sayozlikni quruqlikka aylantirdi.",
+       "c": 2,
+       "e": "Qirg‘oq chizig‘ining tabiiy surilishi hisobiga hudud ortgan; hech qanday shartnoma yoki egallash harakati talab qilinmagan.",
+       "s": ""
+      },
+      {
+       "t": "Davlat qo‘shnisining chegara viloyatiga qo‘shin kiritib, uni o‘z tarkibiga qo‘shib olganini e’lon qildi.",
+       "c": 3,
+       "e": "Kuch ishlatib hudud egallash hududiy yaxlitlik tamoyiliga zid; bunday o‘zgarish qonuniy tan olinmaydi (Stimson doktrinasi).",
+       "s": "BMT Ustavi 2-m. 4-b."
+      },
+      {
+       "t": "Urushda g‘olib chiqqan davlat mag‘lub tomonning roziligisiz uning provinsiyasini o‘z hududi deb e’lon qildi.",
+       "c": 3,
+       "e": "Klassik huquqda bu suverenitetni qo‘lga kiritish usuli bo‘lgan, BMT Ustavidan keyin esa kuch bilan egallash taqiqlangan.",
+       "s": "BMT Ustavi 2-m. 4-b."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Delimitatsiya qilingan chegara chizig‘ini joyning o‘zida ustunlar va boshqa chegara belgilari bilan belgilash qanday ataladi?",
+    "o": [
+     "Delimitatsiya",
+     "Ratifikatsiya",
+     "Demarkatsiya",
+     "Kodifikatsiya"
+    ],
+    "c": 2,
+    "e": "Demarkatsiya — texnik bosqich. Qo‘shma komissiya shartnomada tavsiflangan chiziqni joyda belgilar bilan belgilaydi va protokollar tuzadi.",
+    "s": "«O‘zbekiston Respublikasining Davlat chegarasi to‘g‘risida»gi Qonun 4-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Okkupatsiya yo‘li bilan hududga egalik qilish qanday hududga nisbatan qo‘llanilgan?",
+    "o": [
+     "Boshqa davlatning bosib olingan hududiga",
+     "Hech kimga tegishli bo‘lmagan hududga",
+     "Shartnoma bilan berilgan hududga",
+     "Vasiylikdagi hududga"
+    ],
+    "c": 1,
+    "e": "Okkupatsiya terra nullius, ya’ni hech bir davlatga tegishli bo‘lmagan hududni egallab, unda effektiv nazorat o‘rnatishni anglatadi. Bugun bunday hududlar deyarli qolmagan.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Chegara muayyan meridian yoki parallel chiziqlari bo‘ylab o‘tkazilsa, bu qanday usul deyiladi?",
+    "o": [
+     "Orografik",
+     "Gidrografik",
+     "Geometrik",
+     "Astronomik"
+    ],
+    "c": 3,
+    "e": "Astronomik (koordinatali) usulda chegara geografik koordinatalar bo‘yicha belgilanadi. Geometrik usulda esa nuqtalarni tutashtiruvchi to‘g‘ri chiziqlar olinadi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Quyidagilardan qaysi biri davlat hududi tarkibiga kirmaydi?",
+    "o": [
+     "Hududiy dengiz",
+     "Mutlaq iqtisodiy zona",
+     "Ichki suvlar",
+     "Quruqlik ostidagi yer qa’ri"
+    ],
+    "c": 1,
+    "e": "MIZda qirg‘oqbo‘yi davlati to‘liq suverenitetga ega emas. Unga faqat resurslarga suveren huquqlar va yurisdiksiya tegishli, shu sababli MIZ aralash rejimli hududdir.",
+    "s": "UNCLOS 56-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Qirg‘oqbo‘yi davlati tutash zonada qaysi qoidalar buzilishining oldini olish va jazolash uchun nazorat o‘rnatishi mumkin?",
+    "o": [
+     "Bojxona, fiskal, immigratsiya va sanitariya",
+     "Baliq ovlash, dengiz ekologiyasi va energetika",
+     "Harbiy xavfsizlik, razvedka va radioaloqa",
+     "Mehnat, ijtimoiy sug‘urta va valyuta nazorati"
+    ],
+    "c": 0,
+    "e": "Tutash zona 24 milgacha cho‘ziladi. Unda davlat suverenitetga ega emas, faqat bojxona, fiskal, immigratsiya va sanitariya qoidalari buzilishiga qarshi nazorat huquqi bor.",
+    "s": "UNCLOS 33-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Milliy yurisdiksiyadan tashqaridagi dengiz tubi rayoni va uning resurslari qanday maqomga ega?",
+    "o": [
+     "Eng yaqin qirg‘oqbo‘yi davlatining mulki",
+     "Birinchi qazib olgan davlatning mulki",
+     "Terra nullius — okkupatsiya obyekti",
+     "Insoniyatning umumiy merosi"
+    ],
+    "c": 3,
+    "e": "Dengiz tubi rayoni («The Area») insoniyatning umumiy merosi deb e’lon qilingan. Uning resurslari milliy o‘zlashtirilmaydi va xalqaro nazorat ostida qazib olinadi.",
+    "s": "UNCLOS 136-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "1888-yilgi Konstantinopol konvensiyasiga ko‘ra Suvaysh kanali urush davrida qanday rejimda bo‘ladi?",
+    "o": [
+     "Faqat neytral davlatlar kemalari uchun ochiq",
+     "Hududiy davlat qaroriga ko‘ra yopilishi mumkin",
+     "Barcha tijorat va harbiy kemalar uchun ochiq",
+     "Faqat tijorat kemalari uchun ochiq"
+    ],
+    "c": 2,
+    "e": "Konvensiyaga ko‘ra kanal urush va tinchlik davrida bayroqdan qat’i nazar har qanday tijorat va harbiy kema uchun erkin va ochiq. Kanalni blokada qilish taqiqlanadi.",
+    "s": "Konstantinopol konvensiyasi 1-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Qirg‘oqbo‘yi davlatining kontinental shelf resurslariga suveren huquqlari qanday vujudga keladi?",
+    "o": [
+     "Ipso facto va ab initio mavjud bo‘ladi",
+     "Shelf rasman e’lon qilingan paytdan",
+     "Qazib olish amalda boshlangan paytdan",
+     "Xaritalar BMTga topshirilgan paytdan"
+    ],
+    "c": 0,
+    "e": "Shelf quruqlikning suv ostidagi tabiiy davomi. Shu sababli unga bo‘lgan huquqlar amalda egallash yoki maxsus e’longa bog‘liq emas.",
+    "s": "UNCLOS 77-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Qarama-qarshi qirg‘oqli ikki davlat o‘rtasida MIZ va kontinental shelf chegarasi qanday belgilanadi?",
+    "o": [
+     "Majburiy ravishda teng masofa chizig‘i bo‘yicha",
+     "Uzunroq qirg‘oq chizig‘iga ega davlat foydasiga",
+     "Faqat Xalqaro Sud qarori bilan",
+     "Adolatli yechim maqsadida kelishuv asosida"
+    ],
+    "c": 3,
+    "e": "Delimitatsiya xalqaro huquq asosida kelishuv yo‘li bilan, adolatli yechimga erishish maqsadida o‘tkaziladi. Ekvidistansiya majburiy qoida emas.",
+    "s": "UNCLOS 74-m.; UNCLOS 83-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Antarktida Shartnomasiga ko‘ra Antarktidada harbiy bazalar qurish va harbiy manevrlar o‘tkazish taqiqlanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Shartnoma Antarktidadan faqat tinch maqsadlarda foydalanishni belgilaydi. Harbiy bazalar qurish, manevrlar o‘tkazish va qurol sinovlari man etiladi.",
+    "s": "Antarktida Shartnomasi I-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Mutlaq iqtisodiy zonadagi suv qatlami na hududiy dengiz, na ochiq dengiz hisoblanib, o‘ziga xos huquqiy rejimga ega.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "MIZ sui generis zonadir. Qirg‘oqbo‘yi davlati resurslarga suveren huquqlarga ega, boshqa davlatlar esa navigatsiya, parvoz, kabel va quvur yotqizish erkinliklarini saqlaydi.",
+    "s": "UNCLOS 56-m.; UNCLOS 58-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Xorijiy kemalar qirg‘oqbo‘yi davlatining ichki suvlarida umumiy qoida sifatida tinch o‘tish huquqidan foydalanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Ichki suvlar quruqlik hududi kabi to‘liq suverenitet ostida bo‘ladi. Tinch o‘tish huquqi hududiy dengizga tegishli, ichki suvlarda esa faqat istisno holatlarda amal qiladi.",
+    "s": "UNCLOS 8-m.; UNCLOS 17-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "2016-yilgi Janubiy Xitoy dengizi arbitraj qarorida Spratli arxipelagidagi bahsli obyektlar 200 millik MIZ yarata oladigan to‘laqonli orol deb topilgan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Tribunal Spratli obyektlarining hech biri to‘laqonli orol maqomiga ega emas, degan xulosaga kelgan. Shu sababli ular 200 millik MIZ yarata olmaydi.",
+    "s": "UNCLOS 121-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "B davlati bayrog‘idagi yuk kemasi A davlati boshlang‘ich chizig‘idan 8 dengiz mili masofada to‘xtamasdan va hech qanday faoliyat yuritmasdan tranzit suzib o‘tmoqda. A kemani oldindan ruxsat olmagani uchun to‘xtatdi. B norozilik bildirdi. A ning harakati qanday baholanadi?",
+    "o": [
+     "Qonuniy: hududiy dengizdan o‘tish uchun ruxsat shart",
+     "Noqonuniy: kema tinch o‘tish huquqiga ega",
+     "Qonuniy: 8 mil ichki suvlar tarkibiga kiradi",
+     "Noqonuniy: bu hudud ochiq dengiz hisoblanadi"
+    ],
+    "c": 1,
+    "e": "8 mil masofa hududiy dengizga kiradi. To‘xtamasdan uzluksiz o‘tish tinch o‘tish hisoblanadi va qirg‘oqbo‘yi davlatining ruxsatini talab qilmaydi.",
+    "s": "UNCLOS 3-m.; UNCLOS 17-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Boshlang‘ich chiziqdan 20 dengiz mili masofada A davlati chegara xizmati B bayrog‘idagi kemani kuzatdi; ma’lumotlarga ko‘ra kema A portiga kontrabanda tovar olib kirmoqchi. A kemani to‘xtatib, ko‘rikdan o‘tkazmoqchi, B esa kema hali A hududiga kirmaganini aytmoqda. A qanday huquqqa ega?",
+    "o": [
+     "Hech qanday choraga haqli emas: bu ochiq dengiz",
+     "Faqat kema hududiy dengizga kirgandan keyin harakat qiladi",
+     "Bojxona qoidalari buzilishiga qarshi nazoratga haqli",
+     "MIZdagi suveren huquqlari asosida kemani musodara qila oladi"
+    ],
+    "c": 2,
+    "e": "20 mil masofa tutash zonaga kiradi. A u yerda o‘z hududida bojxona qoidalari buzilishining oldini olish uchun zarur nazoratni amalga oshira oladi. MIZdagi huquqlar esa resurslarga oid.",
+    "s": "UNCLOS 33-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "Zarin daryosi ishi",
+   "chars": [
+    {
+     "kod": "K.H.",
+     "ism": "Kamola Hasanova",
+     "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+    },
+    {
+     "kod": "R.T.",
+     "ism": "Rustam Toshev",
+     "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+    },
+    {
+     "kod": "D.M.",
+     "ism": "Dilnoza Murodova",
+     "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+    },
+    {
+     "kod": "A.S.",
+     "ism": "Akmal Sobirov",
+     "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+    },
+    {
+     "kod": "L.V.",
+     "ism": "Lena Varg",
+     "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+    }
+   ],
+   "nom": "3-bob. Oltinqum oroli",
+   "intro": "Bahorgi toshqindan so‘ng Zarin daryosining o‘rtasida qumdan iborat yangi orol — Oltinqum paydo bo‘ldi va bir hafta o‘tmay Belvar chegarachilari unga bayroq tikdi. R.T. 1998-yilgi shartnoma xaritalarini stolga yoyib, K.H. ga Zarin bo‘yida hanuz birorta ham chegara belgisi o‘rnatilmaganini ko‘rsatdi. Parlament minbaridan A.S. orolni «har qanday vosita bilan» qaytarishni talab qilar, D.M. esa arxivdan Belvarning 2005-yilgi xaritasini topib keldi. Gaagadagi navbatdagi uchrashuvda L.V. sovuqqonlik bilan: «Sizlar o‘n besh yil jim turdingiz», — dedi.",
+   "outro": "Yarim tunda K.H. ga noma’lum raqamdan surat keladi: Oltinqum yonida Belvar bayrog‘i ostida burg‘ulash qurilmasi o‘rnatilmoqda — orol tagidan kimdir allaqachon neft izlayotgan ekan.",
+   "qs": [
+    {
+     "q": "1998-yilgi shartnomada Zarin bo‘yicha chegara so‘z bilan tavsiflangan va xaritaga tushirilgan, ammo qo‘shma komissiya joyda birorta ham belgi o‘rnatmagan. Qaysi bosqich amalga oshirilmay qolgan?",
+     "o": [
+      "Demarkatsiya",
+      "Delimitatsiya",
+      "Ratifikatsiya",
+      "Notifikatsiya"
+     ],
+     "e": "Delimitatsiya shartnoma va xarita bilan yakunlangan; chegarani joyning o‘zida belgilar bilan belgilash — demarkatsiya — qo‘shma komissiya protokollari bilan rasmiylashadi.",
+     "s": "«O‘zbekiston Respublikasining Davlat chegarasi to‘g‘risida»gi Qonun 4-m."
+    },
+    {
+     "q": "Shartnomaga ko‘ra chegara Zarinning kema qatnaydigan asosiy oqimi o‘rtasidan o‘tadi. Chegara o‘rnatishning bu usuli qanday ataladi?",
+     "o": [
+      "Gidrografik",
+      "Orografik",
+      "Geometrik",
+      "Astronomik"
+     ],
+     "e": "Chegara daryo yoki ko‘l bo‘ylab belgilansa — gidrografik usul; kema qatnaydigan daryoda u asosiy farvater o‘rtasidan o‘tadi.",
+     "s": ""
+    },
+    {
+     "q": "Zarindan janubda, relyefi bir xil cho‘l uchastkasida chegara ikki tayanch nuqtani birlashtiruvchi to‘g‘ri chiziq bilan tortilgan. Bu qaysi usul?",
+     "o": [
+      "Geometrik",
+      "Gidrografik",
+      "Orografik",
+      "Astronomik"
+     ],
+     "e": "Ikki nuqtani to‘g‘ri chiziq bilan birlashtirish geometrik usul bo‘lib, cho‘l va tekisliklarda qo‘llaniladi; meridian yoki parallel bo‘ylab o‘tsa — astronomik usul.",
+     "s": ""
+    },
+    {
+     "q": "A.S. parlamentda Oltinqumga harbiy qism tushirib, orolni kuch bilan qaytarishni taklif qildi. K.H. bunga qanday huquqiy e’tiroz bildiradi?",
+     "o": [
+      "Hududiy yaxlitlikka qarshi kuch ishlatish taqiqlangan",
+      "Orolni egallash uchun avval ultimatum berish kerak",
+      "Kuch ishlatish faqat ochiq dengizda taqiqlangan",
+      "Kuch faqat Belvar roziligi bilan ishlatiladi"
+     ],
+     "e": "Har qanday davlatning hududiy daxlsizligi yoki siyosiy mustaqilligiga qarshi kuch ishlatish va kuch bilan tahdid qilish taqiqlangan; bu tamoyil jus cogens sifatida tan olingan.",
+     "s": "BMT Ustavi 2-m. 4-b."
+    },
+    {
+     "q": "R.T. vazirga Oltinqum nizosini hal etishning qonuniy yo‘lini tushuntirmoqda. BMT a’zolari hududiy nizolarni qanday hal qilishga majbur?",
+     "o": [
+      "Muzokara, vositachilik, sud kabi tinch vositalar bilan",
+      "Faqat Xavfsizlik Kengashining majburiy buyrug‘i bilan",
+      "Qarshi choralar va dengiz blokadasini qo‘llash orqali",
+      "Faqat ikki tomonlama harbiy kelishuv imzolash bilan"
+     ],
+     "e": "Ustav a’zolarni nizolarni xalqaro tinchlik, xavfsizlik va adolatga xavf solmaydigan tinch vositalar — muzokara, vositachilik, arbitraj, sud — orqali hal qilishga majbur etadi.",
+     "s": "BMT Ustavi 2-m. 3-b.; BMT Ustavi 33-m."
+    },
+    {
+     "q": "L.V. Sardoriya Belvarning 2005-yilgi xaritasiga 15 yil e’tiroz bildirmaganini aytdi. D.M. esa 2009 va 2014-yillardagi rasmiy norozilik notalarini topdi. Notalar qanday ahamiyatga ega?",
+     "o": [
+      "Zimdan rozilik haqidagi dalilni zaiflashtiradi",
+      "Xaritani avtomatik ravishda bekor qilib yuboradi",
+      "Belvarni sudga murojaat huquqidan mahrum etadi",
+      "Hech qanday huquqiy ahamiyatga ega emas"
+     ],
+     "e": "Acquiescence uzoq sukutga asoslanadi; vaqtida bildirilgan rasmiy noroziliklar sukut bo‘lmaganini, ya’ni da’voga rozilik berilmaganini ko‘rsatadi (Prea Vixear ishi, 1962).",
+     "s": ""
+    },
+    {
+     "q": "Zarinning yuqori oqimida chegara shartnomasi yo‘q; Sardoriya va Belvar bir paytlar bitta mustamlaka imperiyasining ikki ma’muriy okrugi bo‘lgan. Sud qaysi tamoyilga tayanishi mumkin?",
+     "o": [
+      "Uti possidetis juris",
+      "Terra nullius",
+      "Res communis omnium",
+      "Ekvidistansiya"
+     ],
+     "e": "Uti possidetis juris bo‘yicha mustaqillikka erishgan sobiq mustamlakalar chegarasi avvalgi ma’muriy chegaralar bo‘ylab o‘tadi; bu chegaralar barqarorligini ta’minlaydi.",
+     "s": ""
+    },
+    {
+     "q": "Belvar orolda post qurgani va muntazam patrul o‘tkazayotganini dalil qilmoqda, biroq 1998-yilgi shartnoma chizig‘i orol joylashgan uchastkani Sardoriya tomonida qoldiradi. Sud odatda qaysi dalilga ustunlik beradi?",
+     "o": [
+      "Amaldagi chegara shartnomasiga",
+      "Effektiv nazorat dalillariga",
+      "Aholining etnik tarkibiga",
+      "Tomonlarning iqtisodiy ehtiyojlariga"
+     ],
+     "e": "Chegara shartnomasi mavjud bo‘lsa, Sud uni tarixiy, geografik va iqtisodiy dalillardan ustun qo‘yadi; effektiv nazorat aniq huquqiy asos bo‘lmaganda ahamiyat kasb etadi.",
+     "s": ""
+    },
+    {
+     "q": "Belvar harbiy droni daryoning Sardoriyaga tegishli qismi va qirg‘og‘i ustidan 3 km balandlikda ruxsatsiz uchdi. L.V. «u faqat suv ustida edi» deb oqlanmoqda. K.H. javobi qanday?",
+     "o": [
+      "Suv hududi ustidagi havo ham Sardoriyaniki",
+      "3 km dan yuqorisi kosmik fazo hisoblanadi",
+      "Harbiy dronlar uchun ruxsat talab qilinmaydi",
+      "Daryo ustidagi havo xalqaro rejimga ega"
+     ],
+     "e": "Davlat quruqlik va suv hududi ustidagi havo bo‘shlig‘ida to‘liq va mutlaq suverenitetga ega; xorijiy havo kemasi faqat ruxsat yoki shartnoma asosida kira oladi.",
+     "s": "Chikago konvensiyasi 1-m.; Chikago konvensiyasi 3-m."
+    },
+    {
+     "q": "Zarin quyiladigan Mirzam ko‘rfazida Belvar tankeri Sardoriya boshlang‘ich chizig‘idan 8 dengiz mili masofada to‘xtovsiz suzib o‘tdi. A.S. buni chegarani buzish deb atadi. Huquqiy baho qanday?",
+     "o": [
+      "Tinch o‘tish huquqidan foydalanilgan",
+      "Sardoriya ichki suvlari buzilgan",
+      "Bu ochiq dengiz, Sardoriyaning huquqi yo‘q",
+      "Tutash zona rejimi qo‘pol buzilgan"
+     ],
+     "e": "8 mil — hududiy dengiz; u yerda Sardoriya to‘liq suverenitetga ega, biroq barcha davlatlar kemalari to‘xtovsiz va tinch o‘tish huquqidan foydalanadi.",
+     "s": "UNCLOS 17-m."
+    },
+    {
+     "q": "Sardoriya bojxona kateri boshlang‘ich chiziqdan 20 mil masofada kontrabanda yukni hududga olib kirishga tayyorlanayotgan kemani to‘xtatdi. Bu qaysi zona doirasidagi vakolat?",
+     "o": [
+      "Tutash zona",
+      "Hududiy dengiz",
+      "Ochiq dengiz",
+      "Kontinental shelf"
+     ],
+     "e": "Tutash zona 24 milgacha; qirg‘oqbo‘yi davlati u yerda bojxona, fiskal, immigratsiya va sanitariya qonunbuzarliklarining oldini olish va jazolash uchun nazorat qiladi.",
+     "s": "UNCLOS 33-m."
+    },
+    {
+     "q": "Belvar kompaniyasi Sardoriya boshlang‘ich chizig‘idan 120 mil masofada, uning roziligisiz neft qidirish uchun seysmik tadqiqot o‘tkazmoqda. Bu nimaning buzilishi?",
+     "o": [
+      "Sardoriyaning MIZdagi suveren huquqlari",
+      "Sardoriyaning to‘liq hududiy suvereniteti",
+      "Barcha davlatlarning ochiq dengiz erkinliklari",
+      "Sardoriya kemalarining tinch o‘tish huquqi"
+     ],
+     "e": "200 milgacha MIZda tabiiy resurslarni qidirish va qazib olish qirg‘oqbo‘yi davlatining suveren huquqi; boshqalarga navigatsiya, parvoz, kabel va quvur erkinliklari qoladi.",
+     "s": "UNCLOS 56-m.; UNCLOS 58-m."
+    },
+    {
+     "q": "Mirzam ko‘rfazida Sardoriya qirg‘og‘i botiq; L.V. MIZni qat’iy teng masofa chizig‘i bilan bo‘lishni talab qilmoqda. K.H. qaysi qoidaga tayanadi?",
+     "o": [
+      "Delimitatsiya adolatli yechim uchun kelishuv asosida",
+      "Teng masofa chizig‘i — majburiy odat normasi",
+      "Chegara faqat qirg‘oq uzunligiga mutanosib bo‘ladi",
+      "Ko‘rfaz to‘liq kattaroq qirg‘oqli davlatga o‘tadi"
+     ],
+     "e": "MIZ va shelf adolatli yechimga erishish maqsadida kelishuv asosida bo‘linadi; Shimoliy dengiz ishida (1969) ekvidistansiya odat normasi emasligi qayd etilgan.",
+     "s": "UNCLOS 74-m.; UNCLOS 83-m."
+    },
+    {
+     "q": "R.T. murosa taklif qiladi: Oltinqum Belvarga o‘tadi, evaziga Sardoriya chegaradagi yaylovlarni oladi va almashinuv shartnoma bilan rasmiylashtiriladi. Hududga egalik qilishning qaysi usuli qo‘llanmoqda?",
+     "o": [
+      "Sessiya",
+      "Okkupatsiya",
+      "Akkretsiya",
+      "Preskripsiya"
+     ],
+     "e": "Hududni shartnoma asosida ixtiyoriy berish — sessiya, bugun hududiy o‘zgarishning qonuniy yo‘li. O‘zbekiston ham chegara masalalarini muzokara va hudud almashinuvi orqali hal qilgan.",
+     "s": ""
+    },
+    {
+     "q": "Belvar Zarinni Sardoriya savdo kemalari uchun yopish bilan tahdid qildi. K.H. javobida navigatsiya erkinligi tamoyilini ilk bor mustahkamlagan hujjatga tayandi. Bu qaysi hujjat?",
+     "o": [
+      "1815-yilgi Vena kongressi Yakuniy akti",
+      "1888-yilgi Konstantinopol konvensiyasi",
+      "1948-yilgi Belgrad konvensiyasi",
+      "1997-yilgi BMT suv oqimlari konvensiyasi"
+     ],
+     "e": "Navigatsiya erkinligi tamoyili XIX asrda Yevropada shakllanib, ilk bor 1815-yilgi Vena kongressi Yakuniy aktida mustahkamlangan; keyinchalik Dunay kabi daryolar rejimiga o‘tgan.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

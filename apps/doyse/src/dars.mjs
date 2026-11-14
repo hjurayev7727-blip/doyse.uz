@@ -1,0 +1,168 @@
+// Ustoz paneli (14.11.2026, 24 + 12 + 12-poll): markaziy obyekt — Dars = mavzu + bosqichlar tasmasi. Dars guruhga BOG'LANMAGAN:
+// har o'tkazishda kim kod bilan kirsa — o'sha qatnashadi; guruh belgisi (tags) faqat yorliq. Har o'tkazish — alohida yozuv (natija).
+// Dvigatellar o'zgarmagan: zanjir va nazorat xonalari (sayt3 web.live.new), klassik seminar (sem33), vazifa (gt_ / gtr_).
+// kv: drs_<tg>  ustoz darslari [] (MAX tagacha)     drsl_<tg> doskadagi dars { id, i, code, codes, v, t0 }
+//     drn_<tg>_<id> dars o'tkazilishi (natija): { id, les, nm, set, tags, ts, n, acc, hard, rows: [{ tg?, n, ok, tot, b }] }
+//     drj_<talaba tg> talaba qatnashgan o'tkazishlar [id] — vazifa shular orqali yetadi (sayt3 taskGroups: 'r' + id → gt_r<id>_<vazifa>)
+//     drsj_<tg>_<sinf> Guruhlar paneli: sinf xonasi keshi (10 daqiqa)
+import { who } from './sayt.mjs';
+import { now, rnd, dayTK } from './util.mjs';
+import { ugTeacher, ustOpen, kvRange, parse, liveOk, gameMeta } from './sayt3.mjs';
+import { ask, cost, month, rl } from './sayt4.mjs';
+import { journal as clsJournal, LIM } from './sinf.mjs';
+import { grJournal } from './teacher.mjs';
+import { ZK, hard } from './zanjir.mjs';
+
+export const MAX = 120, SG_MAX = 20, DAY = 864e5, RUNS = 80;
+// bosqich turlari: n — o'yin, so'rov va nazoratda savol soni; kazus, metodika, video va notesda daqiqa
+export const TUR = { zanjir: [1, 30], sorov: [1, 10], nazorat: [10, 10], kazus: [3, 40], metod: [3, 60], video: [1, 60], notes: [3, 40], uy: [1, 30], sem: [1, 1] };
+const str = (v, n) => Array.from(String(v ?? ''), c => (c < ' ' && c !== '\n' ? ' ' : c)).join('').trim().slice(0, n);
+const SET_RE = /^[a-z0-9]{1,12}-[a-z0-9]{1,12}$/, CLS_RE = /^(g:[A-Za-z0-9_-]{1,16}|c:[a-z0-9]{8})$/, ID_RE = /^[a-z0-9]{8}$/, ABC = 'abcdefghijkmnpqrstuvwxyz23456789';
+
+export function cleanSg(L) {
+  return (Array.isArray(L) ? L : []).slice(0, SG_MAX).map(x => {
+    const t = String(x?.t || ''), lim = TUR[t]; if (!lim) return null;
+    const o = { t, name: str(x.name, 60) || 'Bosqich', n: Math.max(lim[0], Math.min(lim[1], Math.round(Number(x.n)) || lim[0])) };
+    if (t === 'zanjir') o.k = ZK.includes(x.k) ? x.k : 'quiz';
+    if (t === 'kazus' && x.txt) o.txt = str(x.txt, 1500);
+    if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, '');   // metodika yoki DOYSE kazusi
+    if (t === 'video' && /^[A-Za-z0-9_-]{11}$/.test(String(x.yt || ''))) o.yt = String(x.yt);
+    return o;
+  }).filter(Boolean);
+}
+// daqiqa: savol-javob bosqichi — savoliga ~0,8 daq; klassik seminar — 80 daq; vazifa darsdan tashqari
+export const minOf = s => ['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n;
+export const cleanTags = L => [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 24)).filter(x => x && !/[<>"'`&]/.test(x)))].slice(0, 6);   // guruh yoki sinf nomi — faqat yorliq
+export function cleanLes(b, old) {
+  const set = SET_RE.test(String(b?.set || '')) ? String(b.set) : '';
+  return { id: old?.id || rnd(8, ABC), nm: str(b?.nm, 80) || 'Nomsiz dars', set, fanN: str(b?.fanN, 60), tags: cleanTags(b?.tags), sg: cleanSg(b?.sg), ts: now(), c0: old?.c0 || now() };
+}
+// bir darsdagi bir nechta xona (o'yinlar zanjiri, nazorat) natijasi → bitta ro'yxat: akkaunt (tg) yoki ism bo'yicha birlashtiriladi
+export function mergeRows(L) {
+  const M = new Map();
+  for (const r of L) { const k = r.tg ? 't' + r.tg : 'n' + String(r.n || '').toLowerCase(), o = M.get(k) || { ...(r.tg ? { tg: r.tg } : {}), n: r.n, ok: 0, tot: 0 }; o.ok += r.ok; o.tot += r.tot; M.set(k, o); }
+  return [...M.values()].map(o => ({ ...o, b: o.tot ? Math.round(o.ok / o.tot * 100) : 0 })).sort((a, c) => c.b - a.b || String(a.n).localeCompare(String(c.n)));
+}
+export const accOf = rows => { const ok = rows.reduce((a, r) => a + r.ok, 0), tot = rows.reduce((a, r) => a + r.tot, 0); return tot ? Math.round(ok / tot * 100) : 0; };
+// ikki jurnal → bitta ko'rinish (Guruhlar paneli): cols [{ t: 'd' dars | 'v' vazifa | 'm' ma'ruza, title, d }], rows [{ name, c: [0–100 | -1 qatnashdi | null], avg }]
+export function roomOfCls(c, J) {
+  const cols = [...J.tasks.map(t => ({ t: 'v', id: t.id, title: t.title, d: t.until, open: t.until > now() ? 1 : 0 })), ...J.lives.map(l => ({ t: 'd', title: l.title, d: l.ts }))];
+  return { nom: c.nom, fan: c.fan, uni: 0, kod: c.kod, cols, rows: J.rows.map(r => ({ tg: r.tg, name: r.name, c: [...r.t, ...r.l], avg: r.avg })) };
+}
+export function roomOfGr(g, J) {
+  const cols = (J.dates || []).map(h => ({ t: h.task ? 'v' : h.lec ? 'm' : 'd', title: h.mnom || (h.lec ? 'Maʼruza' : 'Seminar'), d: h.d }));
+  return { nom: g + '-guruh', fan: '', uni: 1, cols, rows: (J.rows || []).map(r => ({ name: r.name, c: r.cells.map(x => (x.s != null ? Math.round(x.s) : x.p ? -1 : null)), avg: r.avg == null ? null : Math.round(r.avg) })) };
+}
+
+async function me(S, b) {   // sessiya + ustoz (universitet yoki ochiq platforma)
+  const s = await who(S, b.token); if (!s) return { err: 'auth' };
+  const T = await ugTeacher(S, s.tg), O = T ? null : await ustOpen(S, s.tg); if (!T && !O) return { err: 'noust' };
+  return { s, T, O };
+}
+// sinf ustozniki ekanini tekshiradi: g:<guruh> — biriktirilgan guruh, c:<id> — o'z ochiq sinfi
+async function clsOf(S, r, c) {
+  if (!CLS_RE.test(c)) return null;
+  if (c[0] === 'g') { const g = c.slice(2); return (r.T?.groups || []).map(String).includes(g) ? { g } : null; }
+  const x = await S.get('cls_' + c.slice(2)); return x && x.tg === r.s.tg ? { cls: x } : null;
+}
+const list = async (S, tg) => (await S.get('drs_' + tg)) || [];
+const runKey = (tg, id) => 'drn_' + tg + '_' + id;
+// o'tkazilgan xonalar (faqat shu ustoz ochganlari) → qatnashganlar va eng qiyin savollar
+async function runRows(S, tg, codes) {
+  const rows = [], P = [];
+  for (const code of [...new Set((Array.isArray(codes) ? codes : []).map(c => String(c).replace(/\D/g, '').slice(0, 6)).filter(Boolean))].slice(0, 12)) {
+    const R = await S.get('lr_' + code); if (!R || R.host !== tg) continue;
+    for (const x of await kvRange(S, 'la_' + code + '_')) { const p = parse(x.v); if (!p) continue; const [ok, tot] = liveOk(R, p); if (tot) { rows.push({ tg: p.tg || 0, n: str(p.n, 60) || 'Talaba', ok, tot }); P.push(p); } }
+  }
+  return { rows: mergeRows(rows), hard: hard(P).map(x => x.q) };
+}
+
+export const PUBLIC_DARS = {
+  async 'web.dars.list'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const used = r.O && !r.O.vip ? (await S.get('aiu_' + month() + '_' + r.s.tg)) || 0 : 0;
+    return { ok: 1, les: await list(S, r.s.tg), live: (await S.get('drsl_' + r.s.tg)) || null, ai: r.O && !r.O.vip ? { used, lim: LIM.ai } : null };
+  },
+  async 'web.dars.save'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const L = await list(S, r.s.tg), id = String(b.les?.id || ''), i = ID_RE.test(id) ? L.findIndex(x => x.id === id) : -1;
+    if (i < 0 && L.length >= MAX) return { err: 'max', lim: MAX };
+    const les = cleanLes(b.les, i >= 0 ? L[i] : null);
+    if (i >= 0) L[i] = les; else L.unshift(les);
+    await S.set('drs_' + r.s.tg, L); return { ok: 1, les };
+  },
+  async 'web.dars.del'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    await S.set('drs_' + r.s.tg, (await list(S, r.s.tg)).filter(x => x.id !== String(b.id || '')));
+    if ((await S.get('drsl_' + r.s.tg))?.id === String(b.id || '')) await S.del('drsl_' + r.s.tg);   // doskadagi dars o'chirilsa — doska yozuvi ham
+    return { ok: 1 };
+  },
+  // doskadagi dars holati: sahifa yangilansa — shu bosqichdan davom etadi. end — dars yakuni: xonalardan natija yig'iladi
+  async 'web.dars.live'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const k = 'drsl_' + r.s.tg, L = await list(S, r.s.tg), les = L.find(x => x.id === String(b.id || '')); if (!les) return { err: 'id' };
+    const codes = [...new Set((Array.isArray(b.codes) ? b.codes : []).map(c => String(c).replace(/\D/g, '').slice(0, 6)).filter(Boolean))].slice(0, 12);
+    if (b.end) {
+      const { rows, hard: hq } = await runRows(S, r.s.tg, codes), id = rnd(8, ABC);
+      const run = { id, les: les.id, nm: les.nm, set: les.set, fanN: les.fanN, tags: les.tags || [], ts: now(), sg: les.sg.length, n: rows.length, acc: accOf(rows), hard: hq.slice(0, 3), rows: rows.slice(0, 200) };
+      await S.set(runKey(r.s.tg, id), run); await S.set('drr_' + id, r.s.tg); await S.del(k);   // drr_ — talaba stoli o'tkazish egasini topadi (dosye.mjs)
+      for (const p of run.rows) if (p.tg) { const j = ((await S.get('drj_' + p.tg)) || []).filter(x => x !== id); await S.set('drj_' + p.tg, [id, ...j].slice(0, 30)); }
+      const old = (await kvRange(S, 'drn_' + r.s.tg + '_')).map(x => x.k).sort(); for (const x of old.slice(0, Math.max(0, old.length - RUNS))) await S.del(x);   // eng eski natijalar (RUNS dan ortig'i)
+      return { ok: 1, run };
+    }
+    const v = Array.isArray(b.v) ? b.v.slice(0, 2).map(x => Math.max(0, Math.min(999, Number(x) | 0))) : [0, 0];
+    const live = { id: les.id, i: Math.max(0, Math.min(les.sg.length - 1, Number(b.i) | 0)), code: String(b.code || '').replace(/\D/g, '').slice(0, 6), codes, v, t0: Number(b.t0) || now(), ts: now() };
+    await S.set(k, live); return { ok: 1, live };
+  },
+  // natijalar: o'tkazilgan darslar (yangi birinchi); id bilan — bitta yozuv va uning vazifalari (kim bajardi)
+  async 'web.dars.runs'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    if (b.id) {
+      const id = String(b.id).replace(/[^a-z0-9]/g, ''), run = await S.get(runKey(r.s.tg, id)); if (!run) return { err: 'id' };
+      const tasks = []; for (const x of await kvRange(S, 'gt_r' + id + '_')) { const t = parse(x.v); if (!t) continue; const done = (await kvRange(S, 'gtr_' + t.id + '_')).map(y => parse(y.v)).filter(Boolean); tasks.push({ id: t.id, title: t.title, until: t.until, done: done.map(p => ({ n: p.name, b: Math.round(p.best / Math.max(p.n, 1) * 100) })) }); }
+      return { ok: 1, run, tasks };
+    }
+    return { ok: 1, runs: (await kvRange(S, 'drn_' + r.s.tg + '_')).map(x => parse(x.v)).filter(Boolean).sort((a, c) => c.ts - a.ts).slice(0, RUNS) };
+  },
+  async 'web.dars.run.del'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    await S.del(runKey(r.s.tg, String(b.id || '').replace(/[^a-z0-9]/g, ''))); return { ok: 1 };
+  },
+  // vazifa — shu darsda qatnashganlarga (akkaunt bilan kirganlarga): gt_r<o'tkazish>_<id>, talabaga drj_ orqali yetadi
+  async 'web.dars.hw'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const id = String(b.run || '').replace(/[^a-z0-9]/g, ''), run = await S.get(runKey(r.s.tg, id)); if (!run) return { err: 'id' };
+    const m = await gameMeta(S, String(b.gid || '')); if (!m) return { err: 'gid' };
+    const until = Number(b.until) || 0; if (until < now() + 600e3 || until > now() + 31 * DAY) return { err: 'until' };
+    if ((await kvRange(S, 'gt_r' + id + '_')).length >= 5) return { err: 'max' };
+    const tid = now().toString(36) + rnd(3, 'abcdefghijkmnpqrstuvwxyz'), u = await S.get('ust_' + r.s.tg);
+    await S.set('gt_r' + id + '_' + tid, { id: tid, gr: 'r' + id, ...m, until, c: now(), by: str(u?.ism || r.T?.name || r.s.name, 60) });
+    return { ok: 1, id: tid, n: run.rows.filter(p => p.tg).length };
+  },
+  // Guruhlar paneli: sinf xonasi va jurnal (10 daqiqa kesh)
+  async 'web.dars.room'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const c = String(b.c || ''), k = 'drsj_' + r.s.tg + '_' + c, old = b.force ? null : await S.get(k); if (old && now() - old.ts < 600e3) return { ok: 1, room: old.R };
+    const x = await clsOf(S, r, c); if (!x) return { err: 'role' };
+    const R = x.cls ? roomOfCls(x.cls, await clsJournal(S, x.cls)) : roomOfGr(x.g, await grJournal(S, x.g, dayTK(now() - 90 * DAY), dayTK()));
+    R.id = c; await S.set(k, { ts: now(), R }); return { ok: 1, room: R };
+  },
+  // AI ssenariy yig'adi: limit va byudjet — web.ug.ai bilan bitta hisob (aiu_, aib_)
+  async 'web.dars.ai'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const env = S.env || {};
+    if (env.AI_ON !== '1' || (!env.ANTHROPIC_API_KEY && !(env.AI_MOCK === '1' && env.APP_URL !== 'https://doyse.uz'))) return { err: 'off' };
+    const goal = str(b.goal, 400); if (goal.length < 10) return { err: 'goal' };
+    const uk = 'aiu_' + month() + '_' + r.s.tg, lim1 = r.O && !r.O.vip;
+    if (lim1 && ((await S.get(uk)) || 0) >= LIM.ai) return { err: 'month', lim: LIM.ai };
+    const mk = 'aib_' + month(), B = (await S.get(mk)) || { usd: 0, n: 0 }; if (B.usd >= (Number(env.AI_BUDGET_USD) || 10)) return { err: 'budget' };
+    if (!(await rl(S, 'aib:' + r.s.tg, 1, 20)) || !(await rl(S, 'aid:' + r.s.tg, 10, 86400))) return { err: 'limit' };
+    const STR = { type: 'string' }, schema = { type: 'object', additionalProperties: false, required: ['title', 'sg'], properties: { title: STR, sg: { type: 'array', items: { type: 'object', additionalProperties: false, required: ['t', 'k', 'name', 'n'], properties: { t: { type: 'string', enum: ['zanjir', 'sorov', 'nazorat', 'kazus', 'metod', 'notes', 'uy'] }, k: STR, name: STR, n: { type: 'integer' } } } } } };
+    const sys = 'Siz O‘zbekistonda huquq fanidan dars beradigan tajribali metodistsiz. 80 daqiqalik amaliy dars ssenariysini bosqichlar ketma-ketligi sifatida tuzasiz. O‘zbek tilida, lotin yozuvida yozing.';
+    const user = `Mavzu: ${str(b.title, 120) || 'ko‘rsatilmagan'}\nDars maqsadi: ${goal}\n\nBosqich turlari: zanjir — o‘quv o‘yini (k: quiz Viktorina, juft Juftlash, xot Xotira, tas Tasnif, mill Millioner, bal Sharlar, race Poyga, gold Oltin qidiruv, court Sud zali, surv Omon qolish; n — savol soni 5–15); sorov — tezkor so‘rov yoki chiqish chiptasi (n — 3 savol); nazorat — baholanadigan test (n — 10); notes — mavzu qoidalari doskada (n — daqiqa); kazus — kazus va muhokama (n — daqiqa); metod — metodika: jigsaw, debat, sud o‘yini, dalil devori (n — daqiqa); uy — uyga vazifa (n — 10). k faqat zanjirda to‘ldiriladi, qolganlarida "". 5–8 bosqich, jami 80 daqiqadan oshmasin, oxirida chiqish chiptasi va uyga vazifa bo‘lsin.`;
+    let gen; try { gen = await ask(env, sys, user, schema); } catch { return { err: 'ai' }; }
+    const sg = cleanSg(gen.data?.sg); if (lim1) await S.set(uk, ((await S.get(uk)) || 0) + 1);
+    B.usd = Math.round((B.usd + cost(gen.usage)) * 1e4) / 1e4; B.n++; await S.set(mk, B);
+    return { ok: 1, title: str(gen.data?.title, 80), sg, used: lim1 ? (await S.get(uk)) || 0 : 0 };
+  }
+};

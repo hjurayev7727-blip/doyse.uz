@@ -1,0 +1,71 @@
+# Sinov muhiti va deploy (3-bosqich)
+
+Holat (14.11): skriptlar tayyor va quruq sinovdan o'tgan. **Sinov muhiti hali yaratilmagan, prod hali eski repodan chiqariladi.**
+
+## Deploy tartibi (yangi)
+
+```
+sh scripts/deploy-doyse.sh sinov   →  sinov.doyse.uz   →  egasi bosib ko'radi
+sh scripts/deploy-doyse.sh prod    →  doyse.uz
+```
+
+`prod` faqat aynan shu commit sinovga chiqarilgan bo'lsa ishlaydi. Har ikkala buyruq oldin saytni qayta yig'adi va to'liq test darvozasini yurgizadi. `prod` oldidan baza zaxirasi `EKOTIZIM/ZAXIRA/` ga olinadi. Hech narsa chiqarmasdan tekshirish: `QURUQ=1 sh scripts/deploy-doyse.sh sinov`.
+
+## Sinov muhiti proddan nimasi bilan farq qiladi
+
+`scripts/sinov-config.py` prod sozlamasidan (`apps/doyse/wrangler.toml`) sinov sozlamasini har safar qayta yasaydi:
+
+| Narsa | Prod | Sinov |
+|---|---|---|
+| Server | `doyse-api` | `doyse-api-sinov` |
+| Baza | `doyse` | `doyse-sinov` (alohida, bo'sh) |
+| Video ombori | `doyse-video` | `doyse-video-sinov` |
+| Jadval bo'yicha vazifalar (cron) | 5 ta | yo'q |
+| Bot xabarlari | yuboradi | jim (`MUTE=1`, bot kaliti berilmaydi) |
+| To'lov | haqiqiy | sinov rejimi, kalitlar berilmaydi |
+| A+ va umumiy profil bazasi | ulangan | ulanmagan |
+
+Oqibati: sinov saytida Telegram orqali kirish ishlamaydi (bot kaliti yo'q). Google orqali kirish uchun Google konsolida `https://sinov.doyse.uz` manzilini ruxsat etilganlar ro'yxatiga qo'shish kerak. A+ bo'limi sinovda «o'chirilgan» ko'rinadi.
+
+## Bir martalik sozlash (egasi bajaradi)
+
+Hammasi `apps/doyse` papkasidan, Cloudflare tokeni bilan.
+
+1. Repo'ni git'ga aylantirish (1-bosqichdan qolgan):
+   ```bash
+   cd "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/huquq-ekotizim" && git init -b main && git add -A && git commit -q -m "Monorepo: skelet, DOYSE nusxasi, packages/api, deploy skriptlari" && git log --oneline -1
+   ```
+2. Sinov bazasi — chiqqan `database_id` ni `scripts/sinov.env` ga yozing (`scripts/sinov.env.namuna` dan nusxa):
+   ```bash
+   npx wrangler d1 create doyse-sinov
+   ```
+3. Bazaga jadvallar:
+   ```bash
+   for f in schema.sql migrate_v9.sql migrate_v10.sql migrate_v10b.sql migrate_v11.sql migrate_v12.sql migrate_v13.sql migrate_v20.sql migrate_v31.sql migrate_v34_tgmsg.sql; do npx wrangler d1 execute doyse-sinov --remote --file "$f"; done
+   ```
+4. Video ombori:
+   ```bash
+   npx wrangler r2 bucket create doyse-video-sinov
+   ```
+5. Cloudflare panelida (buyruq bilan bo'lmaydi):
+   - Pages → `dosye` loyihasi → Custom domains → `sinov.doyse.uz` ni `sinov` tarmog'iga ulash.
+   - Zero Trust → Access → `sinov.doyse.uz` uchun qoida: faqat egasining pochtasi.
+6. Birinchi sinov deployi:
+   ```bash
+   sh scripts/deploy-doyse.sh sinov
+   ```
+
+## Prodni yangi repoga o'tkazish kuni (hakatondan keyin)
+
+1. Eski repoda yangi ish to'xtatiladi.
+2. `sh scripts/sinx-doyse.sh` — oxirgi kodni olib keladi; farq ko'rib chiqiladi, commit.
+3. `sh scripts/deploy-doyse.sh sinov` → bosib ko'rish → `sh scripts/deploy-doyse.sh prod`.
+4. doyse.uz'da versiya va asosiy yo'llar tekshiriladi. 15 daqiqada tuzalmaydigan xato bo'lsa — eski repodan `sh deploy.sh` bilan qaytariladi.
+5. Hammasi joyida bo'lsa, eski repodagi `deploy.sh` o'chiriladi (`sayt.sh` kabi) — ikki joydan deploy bo'lmasin.
+
+## Hali qilinmagan (shu bosqich qarorlaridan)
+
+- Kunlik avtomatik baza zaxirasi (hozir faqat prod deploy oldidan).
+- Xato chiqqanda Telegram'ga avtomatik xabar.
+- Kalitlarning ortiqcha nusxalarini yig'ishtirish (o'chirish — egasi tasdig'i bilan).
+- GitHub'da yopiq repo yaratish va `origin` ulash.

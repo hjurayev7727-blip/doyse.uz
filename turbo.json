@@ -1,0 +1,8 @@
+{
+  "$schema": "https://turbo.build/schema.json",
+  "tasks": {
+    "build": { "dependsOn": ["^build"], "outputs": ["site/platforma.js", "site/platforma.css", "site/index.html", "site/doysecha.js", "site/oyin3core.js", "site/oyin3.css", ".next/**", "!.next/cache/**"] },
+    "test": { "dependsOn": ["build"] },
+    "lint": {}
+  }
+}

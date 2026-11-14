@@ -1,0 +1,591 @@
+{
+ "questions": [
+  {
+   "q": "Qilmishning jinoiylikni istisno qiluvchi holatlari qonunda nechta turda sanab o‘tilgan?",
+   "o": [
+    "7 ta",
+    "5 ta",
+    "6 ta",
+    "8 ta"
+   ],
+   "e": "JK 35-m. 2-q.: ro‘yxat 7 ta holatdan iborat va to‘liq; qonunda ko‘rsatilmagan boshqa holatlar bu toifaga kiritilmaydi.",
+   "a": "35",
+   "jk": "35-m. 2-q.",
+   "par": "1",
+   "iq": "Bu roʻyxat toʻliq hisoblanadi. Yaʼni qonunda koʻrsatilmagan boshqa holatlar bu toifaga kiritilmaydi.",
+   "l": 1,
+   "k": "raq"
+  },
+  {
+   "q": "Jinoiylikni istisno qiluvchi holatlar institutining ahamiyati sifatida qaysi biri ko‘rsatilmagan?",
+   "o": [
+    "Jazo choralarini kuchaytirish",
+    "Adolatsiz javobgarlikning oldini olish",
+    "Huquqiy faollikni oshirish",
+    "Qonuniy harakatlarni himoya qilish"
+   ],
+   "e": "Institut adolatsiz javobgarlikning oldini oladi, huquqiy faollikni oshiradi, qonuniy harakatlarni himoya qiladi; jazoni kuchaytirish uning ahamiyati emas.",
+   "a": "35",
+   "jk": "",
+   "par": "1",
+   "iq": "adolatsiz javobgarlikning oldini oladi; fuqarolarning huquqiy faolligini oshiradi; jinoyatchilikka qarshi kurashishda qonuniy harakatlarni himoya qiladi;",
+   "l": 2,
+   "k": "emas"
+  },
+  {
+   "q": "Qilmishning jinoyat deb topilishi uchun unda qaysi zarur belgilar jamlanishi kerak?",
+   "o": [
+    "Ijtimoiy xavflilik, g‘ayriqonuniylik, ayblilik",
+    "Ijtimoiy xavflilik, ayblilik, jazoga sazovorlik",
+    "G‘ayriqonuniylik, ayblilik, jazoga sazovorlik",
+    "Ijtimoiy xavflilik, g‘ayriqonuniylik, jazoga sazovorlik"
+   ],
+   "e": "JK 35-m. 1-q.: ijtimoiy xavflilik, g‘ayriqonuniylik va ayblilikdan kamida bittasi bo‘lmasa, qilmish jinoyat hisoblanmaydi.",
+   "a": "35",
+   "jk": "35-m. 1-q.",
+   "par": "1",
+   "iq": "Chunki jinoyat boʻlishi uchun qilmishda barcha zarur belgilar boʻlishi kerak",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "A. qo‘shnisining mulkini qasddan buzdi, ammo yetkazilgan zarar ancha miqdordan kam. Jinoyat ishi qanday asosda tugatiladi?",
+   "o": [
+    "Jinoyat tarkibi mavjud emasligi sababli",
+    "Qilmish kam ahamiyatli ekanligi sababli",
+    "Shaxsning aybsizligi sababli",
+    "Taraflarning yarashganligi sababli"
+   ],
+   "e": "Majburiy belgi — ancha miqdordagi zarar yo‘q; ish tarkib yo‘qligi (JPK 83-m. 2-b.) bilan tugatiladi, kam ahamiyatlilik bilan emas.",
+   "a": "173",
+   "jk": "",
+   "par": "2",
+   "iq": "qoʻzgʻatilgan ish esa qilmishning kam ahamiyatli ekanligi tufayli emas, jinoyat tarkibining yoʻqligi sababli tugatilishi lozim",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Ijtimoiy xavflilik darajasi juda past bo‘lgani uchun jinoyat deb topilmaydigan qilmish JKning qaysi moddasida tartibga solingan?",
+   "o": [
+    "36-modda",
+    "35-modda",
+    "37-modda",
+    "38-modda"
+   ],
+   "e": "JK 36-m.: ish shu modda va JPK 83-m. 2-q. asosida tugatiladi. 35-m. umumiy, 37-m. zaruriy mudofaa, 38-m. oxirgi zarurat.",
+   "a": "36",
+   "jk": "",
+   "par": "2",
+   "iq": "qoʻzgʻatilgan ish esa JK 36-moddasiga tayangan holda JPK 83-moddasining 2-qismiga muvofiq tugatilishi lozim",
+   "l": 2,
+   "k": "modda"
+  },
+  {
+   "q": "Kam ahamiyatli qilmishda jinoyatning tashqi belgilari bor va shaxs aybli bo‘lishi mumkin. Qaysi belgining darajasi juda past bo‘ladi?",
+   "o": [
+    "Ijtimoiy xavflilik darajasi",
+    "G‘ayriqonuniylik darajasi",
+    "Ayblilik darajasi",
+    "Qasd darajasi"
+   ],
+   "e": "Kam ahamiyatli qilmishda tashqi belgilar bor, ammo ijtimoiy xavflilik darajasi juda past — jinoyat deb baholash uchun yetarli xavf tug‘dirmaydi.",
+   "a": "36",
+   "jk": "",
+   "par": "2",
+   "iq": "jinoyatning tashqi belgilari bor, shaxs aybli ham boʻlishi mumkin, lekin qilmishning ijtimoiy xavflilik darajasi juda past boʻladi",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "A. hujumchi bilan to‘qnashmay, shunchaki qochib ketdi; uni quvlayotgan hujumchi yiqilib, tan jarohati oldi. A.ning harakati qanday baholanadi?",
+   "o": [
+    "Zaruriy mudofaa deb topilmaydi",
+    "Zaruriy mudofaa deb topiladi",
+    "Oxirgi zarurat deb topiladi",
+    "Xayoliy mudofaa deb topiladi"
+   ],
+   "e": "Faol himoya qo‘llanmagan passiv himoya (qochish) zaruriy mudofaa emas, tajovuzchiga zarar yetgan bo‘lsa ham.",
+   "a": "37",
+   "jk": "",
+   "par": "3",
+   "iq": "Ijtimoiy xavfli tajovuzga javob berish faol himoya harakatlari qoʻllanmagan holda, passiv himoya qilish orqali",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "A. qorong‘ida yaqinlashgan tanishini hujumchi deb xato o‘ylab, o‘zini himoya qilish uchun uni urdi; aslida hech qanday tajovuz yo‘q edi. Bu holat qanday ataladi?",
+   "o": [
+    "Xayoliy mudofaa",
+    "Zaruriy mudofaa",
+    "Oxirgi zarurat",
+    "Mudofaa chegarasidan chiqish"
+   ],
+   "e": "Haqiqiy ijtimoiy xavfli tajovuz bo‘lmaganda uni mavjud deb xato taxmin qilib zarar yetkazish — xayoliy mudofaa; tajovuz haqiqiyligi shu bilan farqlanadi.",
+   "a": "37",
+   "jk": "",
+   "par": "3",
+   "iq": "Xayoliy mudofaa deb, taxmin etilgan tajovuzchiga haqiqiy ijtimoiy xavfli tajovuz boʻlmagan holda, shaxs uni mavjud deb xato taxmin etgan",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "B.dan tortib olingan pichoq A.ning qo‘liga o‘tdi. A. hujum tugaganini aniq anglay olmay, B.ga zarar yetkazdi. A.ning holati qanday?",
+   "o": [
+    "Zaruriy mudofaa holati davom etgan",
+    "Zaruriy mudofaa holati tugagan",
+    "Oxirgi zarurat holati vujudga kelgan",
+    "Mudofaa chegarasidan chiqilgan"
+   ],
+   "e": "Qurolning himoyalanuvchi qo‘liga o‘tishi o‘zi tajovuz tugaganini bildirmaydi; tugash vaqtini aniq anglamagan bo‘lsa, mudofaa holati davom etadi.",
+   "a": "37",
+   "jk": "",
+   "par": "3",
+   "iq": "Hujum vaqtida ishlatilgan qurol va boshqa ashyolarning tajovuzchidan himoyalanuvchining qoʻliga oʻtib qolishining oʻzi tajovuz tugaganligidan dalolat bermaydi",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Zaruriy mudofaada himoyalanuvchi zararni kimga yetkazishi lozim?",
+   "o": [
+    "Faqat tajovuzchiga",
+    "Tajovuzchi va uchinchi shaxslarga",
+    "Tajovuzchi va uning sheriklariga",
+    "Tajovuzchi va davlatga"
+   ],
+   "e": "JK 37-m. 1-q.: zarar mutlaqo faqat tajovuzchi shaxsga yetkaziladi; uchinchi shaxs yoki jamiyatga zarar yetkazilsa, bu mudofaa bo‘lmaydi.",
+   "a": "37",
+   "jk": "37-m. 1-q.",
+   "par": "3",
+   "iq": "mutlaqo faqat tajovuzchi shaxsga zarar yetkazilishi orqali amalga oshirilishi lozimligi boʻlib",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "A. unga qilingan hujumni qaytarish vaqtida hujumchiga ehtiyotsizlik bilan zarar yetkazdi. Jinoiy javobgarlik masalasi qanday hal bo‘ladi?",
+   "o": [
+    "Jinoiy javobgarlik kelib chiqmaydi",
+    "Ehtiyotsizlik uchun javobgarlik kelib chiqadi",
+    "Qasddan zarar uchun javobgarlik kelib chiqadi",
+    "Yengillashtiruvchi holat bilan javobgarlik kelib chiqadi"
+   ],
+   "e": "Mudofaa chegarasidan chiqish faqat qasddan bo‘ladi; hujumni qaytarishda ehtiyotsizlik bilan yetkazilgan zarar jinoiy javobgarlik keltirmaydi.",
+   "a": "37",
+   "jk": "",
+   "par": "3",
+   "iq": "Tajovuzchiga uning hujumini qaytarish vaqtida ehtiyotsizlik bilan yetkazilgan zarar jinoiy javobgarlikni keltirib chiqarmaydi",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Quyidagilardan qaysi birini to‘xtatish uchun tajovuzchiga zarar yetkazish zaruriy mudofaa deb qaralishi mumkin emas?",
+   "o": [
+    "Tuhmat qilishni",
+    "Odam o‘ldirishni",
+    "Bosqinchilik qilishni",
+    "Nomusga tegishni"
+   ],
+   "e": "Mehnat huquqini buzish, tuhmat, pora berish kabi jinoyatlar shu ondagi zo‘rlik bilan oldini olishni talab qilmaydi; zarar yetkazgan umumiy asosda javob beradi.",
+   "a": "37",
+   "jk": "",
+   "par": "3",
+   "iq": "Bunday jinoyatlar sifatida, masalan, mehnat huquqini buzish, tuhmat, pora berish va boshqalar tan olinadi",
+   "l": 3,
+   "k": "emas"
+  },
+  {
+   "q": "Oxirgi zaruratda zarar odatda kimning manfaatiga yetkaziladi?",
+   "o": [
+    "Xavfni keltirib chiqarmagan uchinchi shaxsning",
+    "Xavfni keltirib chiqargan shaxsning",
+    "Faqat tajovuzchi shaxsning",
+    "Ushlab turilgan shaxsning"
+   ],
+   "e": "Zaruriy mudofaada zarar tajovuzchiga yetkaziladi, oxirgi zaruratda esa odatda vaziyat sabab zarar ko‘rayotgan uchinchi shaxsga.",
+   "a": "38",
+   "jk": "",
+   "par": "4",
+   "iq": "zaruriy mudofaada zarar — tajovuzchiga, oxirgi zaruratda zarar — odatda uchinchi shaxsga",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Xavf allaqachon bartaraf bo‘lganidan keyin A. begona shaxsning mulkiga zarar yetkazdi. A.ning harakati qanday baholanadi?",
+   "o": [
+    "Oxirgi zarurat hisoblanmaydi",
+    "Oxirgi zarurat hisoblanadi",
+    "Zaruriy mudofaa hisoblanadi",
+    "Asosli tavakkalchilik hisoblanadi"
+   ],
+   "e": "JK 38-m. 1-q.: xavf haqiqiy bo‘lishi kerak; taxminiy yoki allaqachon tugagan xavfda oxirgi zarurat bo‘lmaydi.",
+   "a": "38",
+   "jk": "38-m. 1-q.",
+   "par": "4",
+   "iq": "Agar xavf faqat taxminiy yoki allaqachon tugagan boʻlsa, oxirgi zarurat boʻlmaydi.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Oxirgi zaruratda yetkazilgan zarar oldi olingan zararga nisbatan qanday bo‘lishi kerak?",
+   "o": [
+    "Kamroq",
+    "Teng",
+    "Ko‘proq",
+    "Ikki baravar ko‘p"
+   ],
+   "e": "JK 38-m. 1-q.: kamroq zarar yetkazib, kattaroq zararning oldi olinadi; teng yoki undan katta zarar yetkazish mumkin emas.",
+   "a": "38",
+   "jk": "38-m. 1-q.",
+   "par": "4",
+   "iq": "Teng zarar yetkazish yoki undan ham katta zarar yetkazish mumkin emas.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Oxirgi zaruratga murojaat qilib bo‘lmaydigan holat qaysi?",
+   "o": [
+    "Xavfni zarar yetkazmasdan bartaraf etish mumkin bo‘lsa",
+    "Xavf shu zahoti zarar yetkazishi mumkin bo‘lsa",
+    "Xavf bir necha kishining hayotiga tahdid solsa",
+    "Xavf tabiiy kuchdan kelib chiqqan bo‘lsa"
+   ],
+   "e": "JK 38-m. 1-q.: xavfni zarar yetkazmasdan yoki boshqa qonuniy yo‘l bilan bartaraf etish mumkin bo‘lsa, oxirgi zaruratga murojaat qilib bo‘lmaydi.",
+   "a": "38",
+   "jk": "38-m. 1-q.",
+   "par": "4",
+   "iq": "Agar xavfni: zarar yetkazmasdan, yoki boshqa qonuniy yoʻl bilan bartaraf etish mumkin boʻlsa, oxirgi zaruratga murojaat qilib boʻlmaydi.",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash huquqiga kim ega?",
+   "o": [
+    "Har qanday jismoniy shaxs",
+    "Faqat maxsus vakolatli shaxslar",
+    "Faqat jabrlanuvchi",
+    "Faqat voyaga yetgan fuqarolar"
+   ],
+   "e": "JK 39-m. 4-q.: maxsus vakolatli shaxslar bilan bir qatorda jabrlanuvchi va boshqa fuqarolar ham ushlash huquqiga ega; yosh va mansab ahamiyatsiz.",
+   "a": "39",
+   "jk": "39-m. 4-q.",
+   "par": "5",
+   "iq": "Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash huquqiga yoshi, ijtimoiy kelib chiqishi, jinsi va mansabidan qatʼi nazar, har qanday jismoniy shaxs egadir.",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "S. o‘g‘rini ushlab, hokimiyatga topshirmasdan o‘zi jazolash uchun omborxonaga qamab qo‘ydi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Ushlash sifatida qonuniy deb tan olinmaydi",
+    "Ushlash sifatida qonuniy deb tan olinadi",
+    "Zaruriy mudofaa sifatida qonuniy deb tan olinadi",
+    "Oxirgi zarurat sifatida qonuniy deb tan olinadi"
+   ],
+   "e": "Ushlash faqat shaxsni hokimiyatga topshirish maqsadida qonuniy; o‘zboshimcha jazolash maqsadidagi qisqa muddatli ozodlikdan mahrum qilish noqonuniy.",
+   "a": "39",
+   "jk": "",
+   "par": "5",
+   "iq": "sudsiz oʻzboshimcha jazolash maqsadida amalga oshirilgan qisqa muddatli ozodlikdan mahrum qilish ham noqonuniy deb tan olinadi",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Ushlash qonuniyligi shartlarida «vositalar» deganda nima tushuniladi?",
+   "o": [
+    "Qurol, texnik moslama va boshqa buyumlar",
+    "Ushlashning turli taktik usullari",
+    "Ushlovchining kuchi va imkoniyatlari",
+    "Ushlash sharoiti va ruhiy holat"
+   ],
+   "e": "Vositalar — ushlash davomida ishlatiladigan qurollar, texnik moslamalar va buyumlar; usullar esa taktik ta’sir ko‘rsatish yo‘llari (zo‘rlik, aldov, ishontirish).",
+   "a": "39",
+   "jk": "",
+   "par": "5",
+   "iq": "vositalar deganda esa, ushlash davomida ishlatiladigan jami qurollar, texnik moslamalar va boshqa buyumlar tushuniladi",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Ushlash huquqi qaysi paytdan boshlab yuzaga keladi?",
+   "o": [
+    "Jinoyatni sodir etish paytidan boshlab",
+    "Jinoiy ish qo‘zg‘atilgan paytdan boshlab",
+    "Shaxsga ayb e’lon qilingan paytdan boshlab",
+    "Jinoyat oqibati yuz bergan paytdan boshlab"
+   ],
+   "e": "Ushlash huquqi jinoyat sodir etilishi paytidan boshlab yuzaga keladi; jinoiy ish qo‘zg‘atilishi yoki ayb e’lon qilinishi kutilmaydi.",
+   "a": "39",
+   "jk": "",
+   "par": "5",
+   "iq": "Ushlash huquqi istalgan (odatda zoʻrlik ishlatib sodir etilgan) jinoyatni sodir etish paytidan boshlab yuzaga keladi",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "Buyruq, farmoyish yoki xizmat vazifasi qonuniy bo‘lishi shartlari qatorida qaysi biri yo‘q?",
+   "o": [
+    "Yozma shaklda rasmiylashtirilgan bo‘lishi",
+    "Vakolatli shaxs tomonidan berilgan bo‘lishi",
+    "Mazmuni qonunga zid bo‘lmasligi",
+    "Ijrosi qonuniy usulda bo‘lishi"
+   ],
+   "e": "Uch shart: vakolatli shaxs bergan, mazmuni qonunga zid emas, ijrosi qonuniy usulda. Yozma shakl talab qilinmaydi.",
+   "a": "40",
+   "jk": "",
+   "par": "6",
+   "iq": "Mazmuni qonunga zid boʻlmasligi kerak. Buyruq Jinoyat kodeksiga, boshqa qonunlarga, qonunosti hujjatlarga qarshi boʻlmasligi kerak.",
+   "l": 2,
+   "k": "emas"
+  },
+  {
+   "q": "A. rahbarining buyrug‘ini qonuniy deb o‘ylab, jinoiyligini oldindan bilmay, o‘z vakolati doirasida bajardi. Asosiy javobgarlik kimga tushadi?",
+   "o": [
+    "Buyruqni bergan shaxsga",
+    "Buyruqni bajargan shaxsga",
+    "Ikkala shaxsga teng",
+    "Hech qaysi shaxsga"
+   ],
+   "e": "Buyruqning jinoiyligini bilmay, vakolat doirasida ijro etgan shaxs odatda javobgar bo‘lmaydi; javobgarlik buyruqni bergan shaxsga tushadi.",
+   "a": "40",
+   "jk": "",
+   "par": "6",
+   "iq": "Bunday holatda asosiy javobgarlik buyruqni bergan shaxsga tushadi.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Buyruqdan farqli ravishda mansab majburiyatlari nimani aks ettiradi?",
+   "o": [
+    "Xodimlardan talab qilinadigan funksional majburiyatlar doirasini",
+    "Vakolatli shaxsning bir martalik talabini",
+    "Qonunosti aktlarga asoslangan talabni",
+    "Ijrochining shaxsiy tashabbusini"
+   ],
+   "e": "Mansab majburiyatlari vakolatga qarab xodimlardan talab qilinadigan funksional majburiyatlar doirasini bildiradi; buyruq esa aniq harakat haqidagi talabdir.",
+   "a": "40",
+   "jk": "",
+   "par": "6",
+   "iq": "Buyruq yoki boshqa farmoyishlardan farqli ravishda mansab majburiyatlari vakolatiga qarab, xodimlardan bajarilishi talab qilinadigan funksional majburiyatlar doirasini oʻzida aks ettiradi.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Asosli tavakkalchilikda «odamlarning halok bo‘lish xavfi» deganda kamida nechta odam hayotining xavf ostida qolishi tushuniladi?",
+   "o": [
+    "Ikki yoki undan ortiq",
+    "Bir yoki undan ortiq",
+    "Uch yoki undan ortiq",
+    "Besh yoki undan ortiq"
+   ],
+   "e": "JK 41-m. 4-q.: halok bo‘lish xavfi — tavakkalchilik oqibatida ikki yoki undan ortiq odam hayotining xavf ostida qolishi; bunda tavakkalchilik asosli bo‘lmaydi.",
+   "a": "41",
+   "jk": "41-m. 4-q.",
+   "par": "7",
+   "iq": "Odamlarning halok boʻlish xavfi deganda, tavakkalchilikni amalga oshirish oqibatida ikki yoki undan ortiq odamlarning hayoti xavf ostida qolishi tushuniladi",
+   "l": 2,
+   "k": "raq"
+  },
+  {
+   "q": "Korxona rahbari A. yangi texnologiyani sinab ko‘rdi; keng qamrovli neft avariyasi va tabiatga jiddiy zarar yetishi mumkinligini bilgan holda ishni davom ettirdi. Tavakkalchilik qanday baholanadi?",
+   "o": [
+    "Asosli deb topilmaydi",
+    "Asosli deb topiladi",
+    "Oxirgi zarurat deb topiladi",
+    "Kam ahamiyatli qilmish deb topiladi"
+   ],
+   "e": "JK 41-m. 4-q.: ekologik halokat yoki boshqa og‘ir oqibat mumkinligini bila turib qilingan tavakkalchilik asosli deb topilmaydi.",
+   "a": "41",
+   "jk": "41-m. 4-q.",
+   "par": "7",
+   "iq": "Tavakkalchilik odamlarning halok boʻlish xavfi, ekologiya halokati yoxud boshqacha ogʻir oqibatlarning kelib chiqishi mumkinligini bila turib qilingan boʻlsa, asosli deb topilmaydi",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Asosli tavakkalchilikka asoslangan qilmishda zarar yetkazish qanday xarakterga ega bo‘ladi?",
+   "o": [
+    "Ehtimoliy",
+    "Muqarrar",
+    "Yagona chora",
+    "Zaruriy"
+   ],
+   "e": "Tavakkalchilikda zarar ehtimoliy, oqibat kelib chiqishi zarur emas; oxirgi zaruratda esa zarar yetkazish ko‘proq zararning oldini olishning yagona vositasi.",
+   "a": "41",
+   "jk": "",
+   "par": "7",
+   "iq": "tavakkalchilik bilan bogʻliq qilmishlar asosida zarar yetkazish ehtimoliy boʻlib, oqibatning kelib chiqishi zarur hisoblanmaydi",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Shifokor A. bemorni oddiy, xavfsiz usul bilan ham davolay olardi, lekin tajriba tariqasida xavfli usulni tanladi va bemorga zarar yetdi. Tavakkalchilik qanday baholanadi?",
+   "o": [
+    "Tavakkalchilik oqlanmaydi",
+    "Tavakkalchilik oqlanadi",
+    "Oxirgi zarurat sifatida oqlanadi",
+    "Majburlash sifatida oqlanadi"
+   ],
+   "e": "JK 41-m.: tavakkalchiliksiz ijtimoiy foydali maqsadga erishib bo‘lmasligi shart; oddiy xavfsiz usul mavjud bo‘lsa, tavakkalchilik oqlanmaydi.",
+   "a": "41",
+   "jk": "41-m. 1-q.",
+   "par": "7",
+   "iq": "Kasb yoki xoʻjalik faoliyatiga bogʻliq asosli tavakkalchilik qonuniyligining ikkinchi sharti tavakkalchilik qilmay turib ijtimoiy foydali maqsadlarga erishib boʻlmasligidir.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "B. A.ni qiynoq bilan qo‘rqitib, begona shaxsning mulkini yo‘q qildirdi; A. o‘z harakatlarini boshqarish imkoniyatini saqlab qolgan edi. A.ning qilmishi qaysi qoidalar bo‘yicha baholanadi?",
+   "o": [
+    "Oxirgi zarurat qoidalari bo‘yicha",
+    "Zaruriy mudofaa qoidalari bo‘yicha",
+    "Asosli tavakkalchilik qoidalari bo‘yicha",
+    "Buyruqni bajarish qoidalari bo‘yicha"
+   ],
+   "e": "Harakatlarini boshqarish imkoniyati saqlansa, majburlanuvchining qilmishi oxirgi zarurat (JK 38-m.) qoidalariga ko‘ra baholanadi.",
+   "a": "38",
+   "jk": "",
+   "par": "8",
+   "iq": "Bunday vaziyatda majburlanuvchining qilmishi JKning 38-moddasiga muvofiq oʻta zaruriyat qoidalariga koʻra baholanadi",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "A. shaxsning yaqinlariga zarar yetkazish bilan tahdid qilib, uni jinoyat sodir etishga undadi. Bunday ta’sir qanday majburlash hisoblanadi?",
+   "o": [
+    "Ruhiy majburlash",
+    "Jismoniy majburlash",
+    "Aldov yo‘li bilan undash",
+    "Ishontirish yo‘li bilan undash"
+   ],
+   "e": "Hayot, sog‘liq, mulk yoki yaqinlarning manfaatiga zarar yetkazish xavfini yaratish ruhiy majburlash (ruhiy zo‘rlik) hisoblanadi.",
+   "a": "",
+   "jk": "",
+   "par": "8",
+   "iq": "Ruhiy majburlash boshqa shaxsga hayotga, sogʻlikka, mulkka yoki majburlanuvchi shaxs yoki uning yaqinlarining huquq va manfaatlariga zarar yetkazish xavfida",
+   "l": 1,
+   "k": "vaz"
+  },
+  {
+   "q": "A. qo‘rqitilganida harakatlarini boshqara olardi, biroq qilmishi oxirgi zarurat shartlariga javob bermadi yoki uning chegarasidan chiqdi. A.ning harakatlari qanday tavsiflanadi?",
+   "o": [
+    "Mustaqil jinoyat sifatida",
+    "Jinoyat bo‘lmagan qilmish sifatida",
+    "Majburlovchining qilmishi sifatida",
+    "Kam ahamiyatli qilmish sifatida"
+   ],
+   "e": "Majburlangan shaxsning qilmishi oxirgi zarurat shartlariga mos kelmasa yoki chegarasidan oshsa, mustaqil jinoyat sifatida tavsiflanishi lozim.",
+   "a": "38",
+   "jk": "",
+   "par": "8",
+   "iq": "Ammo, agar qilmish oʻta zaruriyatning qonuniyligi shartlariga javob bermasa yoxud uning chegaralaridan oʻtishi mavjud boʻlsa, unda majburlangan shaxsning harakatlari mustaqil jinoyat sifatida tavsiflanishi lozim",
+   "l": 3,
+   "k": "vaz"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Qilmishning jinoiyligini istisno qiluvchi holatlar deganda nima tushuniladi? Ushbu holatlarni baholash mezonlari qanday?",
+   "b": "Qilmishda jinoyat alomatlari rasmiy mavjud bo‘lsa-da, u ijtimoiy xavfli, g‘ayriqonuniy yoki aybli bo‘lmasa, bunday holatlar jinoiylikni istisno qiladi. Ro‘yxat (JK 35-m. 2-q.) 7 ta holatdan iborat va to‘liq.",
+   "jk": "35-m. 1-q.",
+   "par": "1",
+   "iq": "JK 35-moddasiga koʻra, agar qilmishda jinoyat alomatlari rasmiy jihatdan mavjud boʻlsa-da, lekin u: ijtimoiy xavfli boʻlmasa"
+  },
+  {
+   "f": "Qilmishning kam ahamiyatliligi nimadan iborat? Qilmishni kam ahamiyatli deb topish uchun qaysi holatlar inobatga olinishi zarur?",
+   "b": "Qilmishda jinoyatning tashqi belgilari bor, shaxs aybli bo‘lishi mumkin, lekin ijtimoiy xavflilik darajasi juda past. Ish JK 36-m. va JPK 83-m. 2-q. asosida tugatiladi; zarar belgisi talab etilsa, tarkib yo‘qligi bilan.",
+   "jk": "",
+   "par": "2",
+   "iq": "Misollar: bir dona ruchkani yashirin olish, bitta daftarni olish, bogʻdan bitta olma uzib olish."
+  },
+  {
+   "f": "Zaruriy mudofaa ostida nima tushuniladi?",
+   "b": "Shaxsning o‘zini, boshqa shaxslarni, jamiyat yoki davlat manfaatlarini ijtimoiy xavfli va qonunga xilof tajovuzdan himoya qilishi. Tajovuzchiga zarar yetkazilishi mumkin, himoya qonun doirasida bo‘lsa jinoyat emas.",
+   "jk": "37-m. 1-q.",
+   "par": "3",
+   "iq": "Bunda tajovuzchiga zarar yetkazilishi mumkin, lekin agar himoya qonun doirasida boʻlsa, bu jinoyat hisoblanmaydi"
+  },
+  {
+   "f": "Zaruriy mudofaaning himoyaga taalluqli huquqqa muvofiqligi shartlari nimadan iborat?",
+   "b": "Himoya odatda faol harakat bilan amalga oshiriladi; zarar faqat tajovuzchiga yetkaziladi; himoya tajovuz xarakteri, xavfliligi, hujumchilar soni, qurol, vaqt va joyga mos bo‘lishi, mudofaa chegarasidan chiqmasligi kerak.",
+   "jk": "37-m. 2-q.",
+   "par": "3",
+   "iq": "Himoya: tajovuzning xarakteri, xavflilik darajasi, vaziyat, hujumchilar soni, qurol bor-yoʻqligi, vaqt va joy kabi holatlarga mos boʻlishi kerak."
+  },
+  {
+   "f": "Zaruriy mudofaa chegarasidan chetga chiqish ostida nima tushuniladi? U nimada ifodalanishi mumkin?",
+   "b": "Tajovuz xususiyati va xavfliligi darajasiga butunlay mos kelmaydigan mudofaa. Obyektiv tomondan tajovuzchiga ancha og‘ir zarar yetkaziladi; subyektiv tomondan faqat qasddan bo‘ladi, ehtiyotsizlik javobgarlik keltirmaydi.",
+   "jk": "37-m. 2-q.",
+   "par": "3",
+   "iq": "tajovuzning xususiyati va xavfliligi darajasiga butunlay muvofiq kelmaydigan mudofaa"
+  },
+  {
+   "f": "Xayoliy mudofaa nima? O‘zbekiston Respublikasi Oliy sudi Plenumining rahbariy ko‘rsatmalarida xayoliy mudofaa holatida sodir qilingan qilmishning kvalifikatsiyasiga doir qanday yondashuv mavjud?",
+   "b": "Haqiqiy tajovuz bo‘lmaganda shaxs uni mavjud deb xato taxmin etib zarar yetkazishi. Tajovuzning haqiqiyligi (obyektiv mavjudligi) mudofaani xayoliydan farqlaydi. Plenum yondashuvi darslik matnida keltirilmagan.",
+   "jk": "",
+   "par": "3",
+   "iq": "Tajovuz haqiqiyligining belgisi zaruriy mudofaani xayoliy mudofaadan farqlash imkonini beradi."
+  },
+  {
+   "f": "Oxirgi zarurat ostida nima tushuniladi? Oxirgi zarurat holati mavjudligini qanday shartlar belgilaydi?",
+   "b": "Bir xavfni bartaraf etish uchun boshqa huquq yoki manfaatga zarar yetkazishga to‘g‘ri keladigan holat. Shartlar: xavf haqiqiy; boshqa usul bilan bartaraf etib bo‘lmaydi; zarar oldi olingan zarardan kam; zarar odatda uchinchi shaxsga yetadi.",
+   "jk": "38-m. 1-q.",
+   "par": "4",
+   "iq": "Oxirgi zarurat — bu shunday holatki, unda bir xavfni bartaraf etish uchun boshqa bir huquq yoki manfaatga zarar yetkazishga toʻgʻri keladi."
+  },
+  {
+   "f": "Oxirgi zarurat chegarasidan chetga chiqish mumkinmi?",
+   "b": "Darslikda bu tushuncha alohida yoritilmagan. Oxirgi zaruratda zarar oldi olingan zarardan kamroq bo‘lishi shart; teng yoki undan katta zarar yetkazish mumkin emas.",
+   "jk": "38-m. 1-q.",
+   "par": "4",
+   "iq": "Teng zarar yetkazish yoki undan ham katta zarar yetkazish mumkin emas."
+  },
+  {
+   "f": "Jismoniy va ruhiy zo‘rlash ostida nima tushuniladi? Ushbu xatti-harakat jinoiylikni istisno qilishi mumkinmi?",
+   "b": "Jismoniy majburlash — shaxs irodasiga qarshi jismoniy choralar qo‘llash; ruhiy majburlash — zarar yetkazish xavfi yoki ruhiyatga ta’sir. Harakatni boshqara olmasa, javobgarlik inkor etiladi; boshqara olsa, oxirgi zarurat qoidalari qo‘llanadi.",
+   "jk": "",
+   "par": "8",
+   "iq": "Jismoniy majburlash boshqa shaxsga nisbatan majburiy xarakterga ega, yaʼni uning irodasiga qarshi, irodasini"
+  },
+  {
+   "f": "Ijtimoiy xavfli qilmishni sodir etgan shaxsni ushlash vaqtida zarar yetkazish ostida nima tushuniladi?",
+   "b": "Shaxsni hokimiyat idoralariga topshirish maqsadida ushlash paytida zarar yetkazish; ushlash vositalari, usullari, qilmish va shaxsning xavflilik darajasi hamda sharoitga mos kelsa, jinoyat bo‘lmaydi.",
+   "jk": "",
+   "par": "5",
+   "iq": "Ijtimoiy xavfli qilmish sodir etgan shaxsni hokimiyat idoralariga topshirish maqsadida ushlash paytida zarar yetkazish"
+  },
+  {
+   "f": "Ijtimoiy xavfli qilmishni sodir etgan shaxsni ushlash vaqtida, ushlash uchun zarur bo‘lgan choralarning chegarasidan chetga chiqish nimadan iborat? Ushlash vaqtida inson o‘limiga yo‘l qo‘yish mumkinmi?",
+   "b": "Ushlash sharoitiga butunlay mos kelmaydigan, zarurat taqozo etmagan holda qasddan zarar yetkazish chegaradan chiqish hisoblanadi. O‘lim masalasi darslikda alohida yoritilmagan; zarar muvofiq bo‘lishi shart.",
+   "jk": "39-m. 2-q.",
+   "par": "5",
+   "iq": "ushlash zarurati taqozo etmagan holda ushlanayotgan shaxsga qasddan zarar yetkazish ushlash choralari chegarasidan chetga chiqish deb topiladi"
+  },
+  {
+   "f": "Qaysi shartlarda buyruq yoki boshqa farmoyishni bajarish jinoiylikni istisno qiluvchi holat deb tan olinadi?",
+   "b": "Buyruq vakolatli shaxs tomonidan berilgan bo‘lishi, mazmuni qonunga zid bo‘lmasligi va ijrosi qonuniy usulda bo‘lishi kerak; shunda ijro etish tufayli yetkazilgan zarar jinoyat deb topilmaydi.",
+   "jk": "40-m. 1-q.",
+   "par": "6",
+   "iq": "Yaʼni buyruq berayotgan odamning bunga huquqi boʻlishi kerak."
+  },
+  {
+   "f": "Oldindan jinoiy buyruqni (farmoyish yoki mansab vazifasini) bajarish deganda nima tushuniladi? Qilmishni bunday holatda kvalifikatsiya qilishning o‘ziga xos xususiyatlari nimada?",
+   "b": "Buyruqning jinoiyligi oldindan ayon bo‘lsa-yu shaxs uni bajarsa, u umumiy asoslarda javobgar bo‘ladi; buyruq beruvchi tashkilotchi, bajaruvchi ijrochi sifatida baholanishi mumkin.",
+   "jk": "",
+   "par": "6",
+   "iq": "Agar buyruqning jinoiyligi oldindan ayon boʻlsa va shaxs baribir uni bajarsa, u umumiy asoslarda javobgar boʻladi"
+  },
+  {
+   "f": "Qanday holatlarda kasb yoki xo‘jalik faoliyatiga bog‘liq tavakkalchilik asosli deb topiladi?",
+   "b": "Ijtimoiy foydali maqsadga yo‘naltirilgan, tavakkalsiz erishib bo‘lmaydigan, zamonaviy ilm-fan yutuqlariga mos, zararning oldini olish choralari ko‘rilgan bo‘lsa; odamlar halokati yoki ekologik halokat xavfi bo‘lsa asosli emas.",
+   "jk": "41-m. 1-q.",
+   "par": "7",
+   "iq": "Ijtimoiy foydali maqsadga erishish uchun kasb yoki xoʻjalik faoliyatiga bogʻliq asosli tavakkalchilik qilib, huquqlar va qonun bilan qoʻriqlanadigan manfaatlarga zarar yetkazish jinoyat deb topilmaydi"
+  },
+  {
+   "f": "Kasb yoki xo‘jalik faoliyatiga bog‘liq asosli tavakkalchilik holatining oxirgi zarurat holatidan qanday farqlari mavjud?",
+   "b": "Oxirgi zaruratda xavf manbai bor va qilmish uni bartaraf etishga qaratilgan, zarar bartaraf etilgandan kam bo‘lishi shart, zarar yetkazish yagona vosita. Tavakkalchilikda maqsad ijtimoiy foyda, zarar hajmi muhim emas, zarar ehtimoliy.",
+   "jk": "",
+   "par": "7",
+   "iq": "oxirgi zaruratda yetkazilgan zarar bartaraf etilgan zarardan kamroq boʻlishi kerak, asosli tavakkalchilikda esa zararning hajmi"
+  }
+ ]
+}

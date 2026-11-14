@@ -1,0 +1,207 @@
+{
+ "mission": "m12",
+ "items": [
+  {
+   "id": "m12a_1",
+   "verdict": "ok",
+   "basis": "JK 61-m. 1-q.: ozodlikdan mahrum qilishning bir kuni «a) ozodlikni cheklashning yoki intizomiy qismga jo‘natishning bir kuniga; b) axloq tuzatish ishlarining yoki xizmat bo‘yicha cheklashning uch kuniga; v) majburiy jamoat ishlarining to‘rt soatiga to‘g‘ri keladi»",
+   "why": "Amaldagi matnda 1 kun OMQ = 4 soat MJI (8 soat emas). «uch» va «to‘rt» to‘g‘ri, «ikki» — xato bo‘lak (c=1) to‘g‘ri. Shu nisbatga bog‘liq m12b_5, m12c_0, m12c_3, m12z_0, m12z_1 ham to‘g‘ri."
+  },
+  {
+   "id": "m12d_3",
+   "verdict": "ok",
+   "basis": "JK 169-m. 3-q. «a»: «takroran yoki xavfli retsidivist tomonidan»; 56-m. 1-q. «n»; 56-m. oxirgi qismi: «Ushbu holatlar Kodeks Maxsus qismining moddasida jinoyat tarkibining zaruriy belgisi sifatida nazarda tutilgan bo‘lsa, jazo tayinlashda hisobga olinmaydi»",
+   "why": "169-m. 3-q. «a» bandi aynan takroriylik / xavfli retsidivni qamraydi (miqdor — «v» band, «ko‘p miqdorda»). Shuning uchun «Hisobga olinmaydi: zaruriy belgi» (c=2) va 56-m. oxirgi qismi havolasi to‘g‘ri."
+  },
+  {
+   "id": "m12d_5",
+   "verdict": "ok",
+   "basis": "JK 55-m. 1-q. «e»: zaruriy mudofaa chegarasidan chetga chiqish; 55-m. oxirgi qismi: «Yengillashtiruvchi holat ushbu Kodeks Maxsus qismining moddasida jinoyat tarkibining zaruriy belgisi sifatida nazarda tutilgan bo‘lsa, jazo tayinlashda hisobga olinmaydi»",
+   "why": "Bu yengillashtiruvchi holat, shuning uchun havola 55-m. oxirgi qismiga to‘g‘ri (56-m. oxirgi qismi — og‘irlashtiruvchilar uchun). Xato yo‘q."
+  },
+  {
+   "id": "m12z_2",
+   "verdict": "ok",
+   "basis": "JK 169-m. 3-q. «a» (takroran yoki xavfli retsidivist; 5–8 yil); 58-m. 2-q. (¾ — 6 yil) va 58-m. oxirgi qismidan oldingi qism: tamom bo‘lmagan jinoyat uchun umrbod tayinlanmaydi; 59-m. 3-q. (og‘ir jinoyat bo‘lsa — to‘la yoki qisman qo‘shish); 62-m. 1-q. «a» (uy qamog‘i 1:1); 56-m. oxirgi qismi",
+   "why": "«a» band xavfli retsidivni qamraydi — izoh to‘g‘ri. 0, 2, 4 to‘g‘ri; retsidiv qayta og‘irlashtiruvchi bo‘lmaydi, uy qamog‘i 2:1 emas, 1:1."
+  },
+  {
+   "id": "m12z_3",
+   "verdict": "fixed",
+   "basis": "JK 62-m. 2-q.: «jarima tayinlashda ushlab turishning, qamoqda yoki uy qamog‘ida saqlashning bir kunini bazaviy hisoblash miqdorining ikkidan bir qismiga tenglashtirib hisobga oladi»",
+   "why": "1 kun = 0,5 BHM: 12 × 0,5 = 6; 80 − 6 = 74 — javob to‘g‘ri. | Manba qarori: «62-m. 2-q. bo‘yicha» — hisob normasini ko‘rsatuvchi ishora; olib tashlandi",
+   "uz": {
+    "t": "Faraz qiling: J.E. 03.02.2026 dan 12 kun ushlab turilgan va qamoqda saqlangan. Sud unga 107-m. bo‘yicha BHMning 80 baravari miqdorida jarima tayinladi va qamoq muddatini hisobga oldi. J.E. BHMning necha baravarini to‘lashi kerak? (faqat son)"
+   },
+   "ru": {
+    "t": "Допустим: J.E. с 03.02.2026 12 дней находился под задержанием и стражей. Суд назначил ему по ст. 107 штраф в размере 80 БРВ и зачёл срок содержания под стражей. Сколько БРВ должен уплатить J.E.? (только число)"
+   },
+   "en": {
+    "t": "Suppose: J.E. was detained and held in custody for 12 days from 03.02.2026. The court imposed on him a fine of 80 times the BCA under Art. 107 and credited the custody period. How many times the BCA must J.E. pay? (number only)"
+   }
+  },
+  {
+   "id": "m12d_1",
+   "verdict": "fixed",
+   "note": "2026-10-03: majburlash — 41¹-m.",
+   "uz": {
+    "iz": "Majburlash natijasida jinoyat sodir etish — JK 55-m. 1-q. «g» bandi (41¹-m. bo‘yicha jinoiylikni istisno etmasa ham)."
+   },
+   "ru": {
+    "iz": "Совершение преступления вследствие принуждения — п. «г» ч. 1 ст. 55 УК (даже если по ст. 41¹ это не исключает преступность деяния)."
+   },
+   "en": {
+    "iz": "Committing a crime as a result of coercion — CC Art. 55(1)(d) (even if under Art. 41¹ it does not exclude criminality)."
+   }
+  },
+  {
+   "id": "m12b_2",
+   "uz": {
+    "iz": "JK 57¹-m.: 55-m. «a» va «b» bandlari mavjud, 56-m. holatlari yo‘q — jazo eng ko‘p jazoning uchdan ikki qismidan oshmaydi: 24 × 2/3 = 16 oy. Qoida «jazo muddati yoki miqdori»ga taalluqli, faqat ozodlikdan mahrum qilishga emas.",
+    "t": "D.R. aybini bo‘yniga olib arz qilgan va zararni ixtiyoriy qoplagan, og‘irlashtiruvchi holatlar yo‘q. Sud unga 278¹-m. 2-q. (jarima yoki 1–2 yil AT) bo‘yicha AT tayinlamoqda. Eng ko‘p muddat qancha?"
+   },
+   "ru": {
+    "iz": "Ст. 57¹ УК: имеются пункты «а» и «б» ст. 55, обстоятельств ст. 56 нет — наказание не превышает двух третей максимального наказания: 24 × 2/3 = 16 месяцев. Правило относится к «сроку или размеру наказания», а не только к лишению свободы.",
+    "t": "D.R. явилась с повинной и добровольно возместила ущерб, отягчающих обстоятельств нет. Суд назначает ей ИР по ст. 278¹ ч. 2 (штраф или 1–2 года ИР). Каков максимальный срок?"
+   },
+   "en": {
+    "iz": "CC Art. 57¹: points (a) and (b) of Art. 55 are present and there are no Art. 56 circumstances — punishment does not exceed two thirds of the maximum punishment: 24 × 2/3 = 16 months. The rule refers to \"the term or amount of punishment\", not only to imprisonment.",
+    "t": "D.R. surrendered and confessed and voluntarily compensated the damage; there are no aggravating circumstances. The court is imposing CL on her under Art. 278¹(2) (fine or 1–2 years of CL). What is the maximum term?"
+   },
+   "verdict": "fixed",
+   "basis": "JK 57¹-m.: «jazo muddati yoki miqdori … eng ko‘p jazoning uchdan ikki qismidan oshmasligi kerak»",
+   "why": "O‘zbekcha izohda «faqat qamoqqa emas» deyilgan — qamoq jazo turi bekor qilingan; «faqat ozodlikdan mahrum qilishga emas» deb tuzatildi (ru/en da allaqachon shunday). | Manba qarori: «(55-m. «a», «b»)» — 57¹-m. shartini ko‘rsatuvchi huquqiy ishora; faqat faktlar qoldi"
+  },
+  {
+   "id": "m12b_3",
+   "uz": {
+    "t": "Prokuror P.O. uchun og‘irlashtiruvchi holatlarni sanadi: 1) juda ko‘p miqdor; 2) uyushgan guruh tarkibida; 3) g‘arazli niyat; 4) ayolni (D.R.) jabrlanuvchi qilib tanlagani; 5) sudda aybini tan olmagani. Qaysi juftlikdagi IKKALA holat ham 56-m. ro‘yxatida yo‘q?",
+    "iz": "JK 56-m. da «uyushgan guruh» («m») va «g‘arazli niyat» («k») bor; ayol jabrlanuvchi faqat homiladorligi ayon bo‘lsa («a»); aybni tan olmaslik yo‘q. Juda ko‘p miqdor ham ro‘yxatda yo‘q, lekin u 169-m. 4-q. «a» tarkib belgisi. Ro‘yxatdan tashqarisini og‘irlashtiruvchi deb topish mumkin emas (56-m. 3-q.)."
+   },
+   "ru": {
+    "t": "Прокурор перечислил отягчающие обстоятельства для P.O.: 1) особо крупный размер; 2) в составе организованной группы; 3) корыстные побуждения; 4) выбор женщины (D.R.) в качестве потерпевшей; 5) непризнание вины в суде. В какой паре ОБА обстоятельства отсутствуют в перечне ст. 56?",
+    "iz": "В ст. 56 УК есть «организованная группа» (п. «м») и «корыстные побуждения» (п. «к»); женщина-потерпевшая — только если её беременность очевидна (п. «а»); непризнания вины нет. Особо крупного размера в перечне тоже нет, но это признак состава ст. 169 ч. 4 п. «а». Признавать отягчающим то, что вне перечня, нельзя (ст. 56 ч. 3)."
+   },
+   "en": {
+    "t": "The prosecutor listed aggravating circumstances for P.O.: 1) especially large amount; 2) as part of an organized group; 3) mercenary motive; 4) choosing a woman (D.R.) as the victim; 5) not admitting guilt in court. In which pair are BOTH circumstances absent from the Art. 56 list?",
+    "iz": "CC Art. 56 includes \"organized group\" (point (l)) and \"mercenary motive\" (point (j)); a woman victim only if her pregnancy was evident (point (a)); not admitting guilt is absent. An especially large amount is not on the list either, but it is an element under Art. 169(4)(a). Anything outside the list cannot be deemed aggravating (Art. 56(3))."
+   },
+   "verdict": "fixed",
+   "basis": "JK 56-m. 1-q. «a», «k», «m»; 56-m. 3-q. va oxirgi qismi",
+   "why": "«Qaysilar ro‘yxatda umuman yo‘q?» deb so‘ralgan, lekin 1) «juda ko‘p miqdor» ham 56-m. ro‘yxatida yo‘q — to‘liq javob 1, 4, 5 bo‘lardi, variantlar esa juftlik. Savol «qaysi juftlikdagi IKKALA holat ham yo‘q» deb aniqlashtirildi; izohga 1) bo‘yicha izoh qo‘shildi. Kalit o‘zgarmaydi."
+  },
+  {
+   "id": "m12d_2",
+   "uz": {
+    "iz": "Mastlik holatida jinoyat sodir etish — JK 56-m. 1-q. «o» bandi (2026-yil tahriri); 107-m. tarkibining belgisi emas."
+   },
+   "ru": {
+    "iz": "Совершение преступления в состоянии опьянения — п. «о» ч. 1 ст. 56 УК (ред. 2026 г.); признаком состава ст. 107 не является."
+   },
+   "en": {
+    "iz": "Committing a crime while intoxicated — CC Art. 56(1)(n) (2026 wording); it is not an element of the Art. 107 crime."
+   },
+   "verdict": "fixed",
+   "basis": "JK 56-m. 1-q. «o» (2026-yil 11-iyundagi O‘RQ-1151 tahriri): «mastlik holatida yoki giyohvandlik vositalari … ta’siri ostida jinoyat sodir etish»",
+   "why": "«o» band 2026 yilda yangi tahrirda bayon etilgan — QOIDALAR 1-bo‘limiga ko‘ra izohga tahrir belgisi qo‘shildi. Alkogol mastligi oldingi tahrirda ham og‘irlashtiruvchi edi, toifa (kalit) o‘zgarmaydi."
+  },
+  {
+   "id": "m12b_0",
+   "uz": {
+    "t": "R.X. ga 169-m. 3-q. (5–8 yil ozodlikdan mahrum qilish) bo‘yicha disklarni o‘g‘irlashga suiqasd uchun jazo tayinlanmoqda. U xavfli retsidivist, lekin o‘ta xavfli retsidivist emas va uyushgan guruh a’zosi emas. Unga eng ko‘p qancha jazo tayinlanishi mumkin?"
+   },
+   "ru": {
+    "t": "R.X. назначается наказание по ст. 169 ч. 3 (5–8 лет лишения свободы) за покушение на кражу дисков. Он опасный рецидивист, но не особо опасный рецидивист и не член организованной группы. Какое максимальное наказание может быть ему назначено?"
+   },
+   "en": {
+    "t": "R.X. is being sentenced under Art. 169(3) (5–8 years of imprisonment) for attempted theft of the disks. He is a dangerous recidivist, but not an especially dangerous recidivist and not a member of an organized group. What is the maximum punishment that may be imposed on him?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «58-m. 2-q. bo‘yicha» to‘g‘ri variantdagi «(58-m. 2-q.)» bilan mos kelib javobni ochardi; olib tashlandi"
+  },
+  {
+   "id": "m12b_7",
+   "uz": {
+    "t": "Faraz qiling: R.X. ga faqat 111-m. 1-q. bo‘yicha 1 yil axloq tuzatish ishlari tayinlandi. U 2 oy qamoqda va 4 oy uy qamog‘ida bo‘lgan. Shu muddatlar hisobga olingach, qancha AT o‘talishi qoladi?"
+   },
+   "ru": {
+    "t": "Допустим: R.X. назначен только 1 год исправительных работ по ст. 111 ч. 1. Он был 2 месяца под стражей и 4 месяца под домашним арестом. Сколько ИР останется отбыть после зачёта этих сроков?"
+   },
+   "en": {
+    "t": "Suppose: R.X. received only 1 year of correctional labour under Art. 111(1). He spent 2 months in custody and 4 months under house arrest. After crediting these periods, how much CL remains to be served?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «62-m. bo‘yicha» — hisob normasini ko‘rsatuvchi ishora; olib tashlandi"
+  },
+  {
+   "id": "m12c_3",
+   "uz": {
+    "t": "R.X. ga 111-m. 1-q. bo‘yicha tayinlangan 1 yil axloq tuzatish ishlari 169-m. 3-q. bo‘yicha tayinlangan ozodlikdan mahrum qilishga to‘la qo‘shilmoqda. Bu AT ozodlikdan mahrum qilishning necha oyiga teng? (1 yil = 12 oy; faqat son)"
+   },
+   "ru": {
+    "t": "Назначенный R.X. по ст. 111 ч. 1 1 год исправительных работ полностью присоединяется к лишению свободы, назначенному по ст. 169 ч. 3. Скольким месяцам лишения свободы соответствуют эти ИР? (1 год = 12 месяцев; только число)"
+   },
+   "en": {
+    "t": "The 1 year of correctional labour imposed on R.X. under Art. 111(1) is being added in full to the imprisonment imposed under Art. 169(3). How many months of imprisonment does this CL equal? (1 year = 12 months; number only)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «61-m. bo‘yicha» — hisob normasini ko‘rsatuvchi ishora; olib tashlandi"
+  },
+  {
+   "id": "m12c_4",
+   "uz": {
+    "t": "Faraz qiling: ikkinchi to‘lqindagi suiqasd (169-m. 4-q., 8–15 yil) uchun uyushgan guruh a’zosi bo‘lmagan va o‘ta xavfli retsidivist bo‘lmagan shaxs javobgar. Unga eng ko‘p necha oy ozodlikdan mahrum qilish tayinlanishi mumkin? (faqat son)"
+   },
+   "ru": {
+    "t": "Допустим: за покушение во второй волне (ст. 169 ч. 4, 8–15 лет) отвечает лицо, не являющееся членом организованной группы и особо опасным рецидивистом. Какой максимальный срок лишения свободы в месяцах может быть ему назначен? (только число)"
+   },
+   "en": {
+    "t": "Suppose: the person liable for the second-wave attempt (Art. 169(4), 8–15 years) is not a member of an organized group and not an especially dangerous recidivist. What is the maximum number of months of imprisonment that may be imposed on him? (number only)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «58-m. 2-q. bo‘yicha» — javob normasini ko‘rsatuvchi ishora; olib tashlandi"
+  },
+  {
+   "id": "m12c_7",
+   "uz": {
+    "t": "Faraz qiling: F.T. aybini bo‘yniga olib arz qilgan va zararni ixtiyoriy qoplagan, og‘irlashtiruvchi holatlar yo‘q. 243-m. (5–10 yil) bo‘yicha unga eng ko‘p qancha muddat tayinlanishi mumkin?"
+   },
+   "ru": {
+    "t": "Допустим: F.T. явился с повинной и добровольно возместил ущерб, отягчающих обстоятельств нет. Какой максимальный срок может быть ему назначен по ст. 243 (5–10 лет)?"
+   },
+   "en": {
+    "t": "Suppose: F.T. surrendered and confessed and voluntarily compensated the damage, and there are no aggravating circumstances. What is the maximum term that may be imposed on him under Art. 243 (5–10 years)?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «(55-m. «a», «b»)» va «56-m. 1-q. dagi» — 57¹-m. shartlarini qonun tilida sanash; faqat faktlar qoldi"
+  },
+  {
+   "id": "m12z_0",
+   "uz": {
+    "t": "R.X. ga 169-m. 3-q. (suiqasd) bo‘yicha 3 yil ozodlikdan mahrum qilish va 111-m. 1-q. bo‘yicha 1 yil axloq tuzatish ishlari tayinlandi, sud jazolarni to‘la qo‘shdi. U 2 oy qamoqda va 4 oy uy qamog‘ida bo‘lgan. Shu muddatlar hisobga olingach, necha oy ozodlikdan mahrum qilish o‘talishi qoladi? (1 yil = 12 oy; faqat son)"
+   },
+   "ru": {
+    "t": "R.X. назначено 3 года лишения свободы по ст. 169 ч. 3 (покушение) и 1 год исправительных работ по ст. 111 ч. 1, суд полностью сложил наказания. Он был 2 месяца под стражей и 4 месяца под домашним арестом. Сколько месяцев лишения свободы останется отбыть после зачёта этих сроков? (1 год = 12 месяцев; только число)"
+   },
+   "en": {
+    "t": "R.X. received 3 years of imprisonment under Art. 169(3) (attempt) and 1 year of correctional labour under Art. 111(1); the court added the punishments in full. He spent 2 months in custody and 4 months under house arrest. After crediting these periods, how many months of imprisonment remain to be served? (1 year = 12 months; number only)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «61-m. bo‘yicha» va «62-m. bo‘yicha» — hisob normalarini ko‘rsatuvchi ishoralar; olib tashlandi"
+  },
+  {
+   "id": "m12z_1",
+   "uz": {
+    "t": "Faraz qiling: F.T. ga 243-m. bo‘yicha 6 yil ozodlikdan mahrum qilish, 278⁹-m. 2-q. bo‘yicha 1 yil ozodlikni cheklash tayinlandi. Sud jazolarni to‘la qo‘shishga qaror qildi. Uzil-kesil jazo qanday bo‘ladi?"
+   },
+   "ru": {
+    "t": "Допустим: F.T. назначено 6 лет лишения свободы по ст. 243 и 1 год ограничения свободы по ст. 278⁹ ч. 2. Суд решил полностью сложить наказания. Каким будет окончательное наказание?"
+   },
+   "en": {
+    "t": "Suppose: F.T. received 6 years of imprisonment under Art. 243 and 1 year of restriction of liberty under Art. 278⁹(2). The court decided to add the punishments in full. What will the final punishment be?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «59-m. 3-q. bo‘yicha» — huquqiy asos, savolda kerak emas; olib tashlandi"
+  }
+ ]
+}

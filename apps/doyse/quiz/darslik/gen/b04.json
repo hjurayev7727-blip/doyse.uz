@@ -1,0 +1,542 @@
+{
+ "questions": [
+  {
+   "q": "Jinoiy javobgarlik jami nechta bosqichda namoyon bo‘ladi?",
+   "o": [
+    "5 ta",
+    "3 ta",
+    "4 ta",
+    "6 ta"
+   ],
+   "e": "Javobgarlik 5 bosqichda namoyon bo‘ladi: jazo xavfi, tergov, sud, jazo ijrosi va sudlanganlik davri. Qolgan raqamlar bosqichlar sonini noto‘g‘ri beradi.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Tergov bosqichi — shaxsni jazoga tortish uchun tayyorgarlik koʻriladi.",
+   "l": 2,
+   "k": "raq"
+  },
+  {
+   "q": "Jinoiy javobgarlikning qaysi bosqichida jazo turi va miqdori belgilanadi?",
+   "o": [
+    "Sud bosqichi",
+    "Tergov bosqichi",
+    "Jazo ijrosi bosqichi",
+    "Sudlanganlik davri"
+   ],
+   "e": "Jazo turi va miqdorini sud bosqichida sud belgilaydi. Tergovda faqat tayyorgarlik ko‘riladi, ijro va sudlanganlik keyingi bosqichlardir.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Sud bosqichi — sud jazo turini va miqdorini belgilaydi.",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "A. jazoni to‘liq o‘tab chiqdi, biroq hukmning huquqiy oqibatlari saqlanib turibdi. Bu javobgarlikning qaysi bosqichi?",
+   "o": [
+    "Sudlanganlik davri",
+    "Jazo ijrosi",
+    "Sud bosqichi",
+    "Tergov bosqichi"
+   ],
+   "e": "Jazo o‘tab bo‘lingach sudlanganlik oqibatlari davom etadi — bu 5-bosqich. Jazo ijrosi esa jazo o‘talayotgan davrni ifodalaydi.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Sudlanganlik davri — jazo oʻtab boʻlingandan keyin sudlanganlik oqibatlari davom etadi.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Jinoiy javobgarlikdagi «boshqa huquqiy ta’sir choralari»ga qaysilar kiritiladi?",
+   "o": [
+    "Tibbiy va voyaga yetmaganlarga tarbiyaviy majburlov",
+    "Ma’muriy jarima va intizomiy jazo choralari",
+    "Fuqarolik-huquqiy zararni qoplash choralari",
+    "Mol-mulkni musodara va lavozimdan chetlatish"
+   ],
+   "e": "Boshqa jinoiy-huquqiy ta’sir choralari — tibbiy yo‘sindagi va voyaga yetmaganlarga nisbatan tarbiyaviy majburlov choralari. Boshqa variantlar bu guruhga kiritilmagan.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Boshqa jinoiy-huquqiy taʼsir choralariga tibbiy yoʻsindagi hamda voyaga yetmaganlarga nisbatan tarbiyaviy xarakterda boʻlgan majburlov choralarini kiritishimiz mumkin.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Jazo o‘rnini bosuvchi huquqiy ta’sir choralariga xos xususiyat qaysi biri emas?",
+   "o": [
+    "Sudlanganlikni keltirib chiqaradi",
+    "Shaxs roziligidan qat’i nazar qo‘llanadi",
+    "Faqat sud organlari tomonidan qo‘llanadi",
+    "Ba’zan jazoning o‘rnini bosadi"
+   ],
+   "e": "Jazo bilan asosiy farq: huquqiy ta’sir chorasi sudlanganlikni keltirib chiqarmaydi. Qolgan uch xususiyat shu choralarga xos.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Jazo bilan asosiy farqi huquqiy taʼsir chorasi sudlanganlikni keltirib chiqarmaydi.",
+   "l": 2,
+   "k": "emas"
+  },
+  {
+   "q": "Jinoiy javobgarlik qo‘llanadigan qilmishning zarur belgisi qaysi biri emas?",
+   "o": [
+    "Faqat qonunda taqiqlangan bo‘lishi",
+    "Haqiqatan sodir etilgan bo‘lishi",
+    "Aybli tarzda sodir etilgan bo‘lishi",
+    "Ijtimoiy xavfli bo‘lishi"
+   ],
+   "e": "Faqat qonunda norma borligi o‘zi bilan javobgarlikni keltirib chiqarmaydi; javobgarlik haqiqatan sodir etilgan, aybli, ijtimoiy xavfli qilmish uchun qo‘llanadi.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "Faqat qonunda norma borligi oʻzi bilan jinoiy javobgarlikni keltirib chiqarmaydi.",
+   "l": 3,
+   "k": "emas"
+  },
+  {
+   "q": "Jinoiy javobgarlikning huquqiy oqibati elementlaridan biri qaysi?",
+   "o": [
+    "Sudlanganlikning vujudga kelishi",
+    "Mol-mulkning avtomatik musodara etilishi",
+    "Fuqarolikdan mahrum bo‘lish",
+    "Lavozimdan avtomatik bo‘shatilish"
+   ],
+   "e": "Oqibat elementlari: sudlanganlikning vujudga kelishi, jazo yoki boshqa ta’sir chorasi qo‘llanishi, sud hukmi bilan baholanishdan kelib chiqadigan huquqiy oqibatlar.",
+   "a": "",
+   "jk": "",
+   "par": "1",
+   "iq": "ijtimoiy xavfli qilmishni sodir etganlikda sudlanganlikning vujudga kelishi",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Jinoiy javobgarlik tushunchasi JKning qaysi moddasida berilgan?",
+   "o": [
+    "16-modda",
+    "15-modda",
+    "17-modda",
+    "18-modda"
+   ],
+   "e": "JK 16-m.: jinoyat uchun javobgarlik tushunchasi shu moddada berilgan. Qo‘shni modda raqamlari bu tushunchani bermaydi.",
+   "a": "16",
+   "jk": "",
+   "par": "1",
+   "iq": "JK 16-moddasi jinoiy javobgarlikni yuridik javobgarlikning bir koʻrinishi sifatida atroflicha yoritib beradi.",
+   "l": 1,
+   "k": "modda"
+  },
+  {
+   "q": "Jinoiy javobgarlikning asosiy belgilari qatorida qaysi biri yo‘q?",
+   "o": [
+    "Ma’muriy-huquqiy munosabatlar doirasida amalga oshirilishi",
+    "Jinoyat sodir etish oqibati hisoblanishi",
+    "Sud hukmi orqali majburlov sifatida qo‘llanishi",
+    "Ijtimoiy xavfli qilmishdan keyin vujudga kelishi"
+   ],
+   "e": "JK 16-m. 1-q.: javobgarlik jinoyat-huquqiy munosabatlar doirasida amalga oshiriladi, ma’muriy-huquqiy emas.",
+   "a": "16",
+   "jk": "16-m. 1-q.",
+   "par": "1",
+   "iq": "Sud hukmi orqali davlat majburlov chorasi sifatida qoʻllaniladi.",
+   "l": 2,
+   "k": "emas"
+  },
+  {
+   "q": "Jinoiy javobgarlikka tortishning yagona asosi nima?",
+   "o": [
+    "Jinoyat tarkibining barcha alomatlari bor qilmishni sodir etish",
+    "Qilmishning faqat ijtimoiy xavfli ekanligi aniqlanishi",
+    "Shaxsning o‘z aybiga sud majlisida iqror bo‘lishi",
+    "Jabrlanuvchi tomonidan ariza berilishi"
+   ],
+   "e": "JK 16-m. 2-q.: yagona asos — JKdagi jinoyat tarkibining barcha alomatlari mavjud qilmishni sodir etish. Boshqa variantlar asos emas.",
+   "a": "16",
+   "jk": "16-m. 2-q.",
+   "par": "2",
+   "iq": "jinoiy javobgarlikka tortishning yagona asosi JKda nazarda tutilgan jinoyat tarkibining barcha alomatlari mavjud boʻlgan qilmishni sodir etishdir.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Jinoyat tarkibining qaysi elementlari juftligi obyektiv elementlar guruhini tashkil etadi?",
+   "o": [
+    "Obyekt va obyektiv tomon",
+    "Subyekt va subyektiv tomon",
+    "Obyekt va subyekt",
+    "Obyektiv tomon va subyektiv tomon"
+   ],
+   "e": "Obyektiv elementlarga obyekt va obyektiv tomon, subyekt elementlarga subyekt va subyektiv tomon kiradi.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Obyektiv elementlarga jinoyat tarkibining obyekti va obyektiv tomoni kiradi.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Sud jazoni individuallashtirishda jinoyat motivini hisobga oldi, ammo motiv qilmish kvalifikatsiyasiga ta’sir etmaydi. Bu qanday belgi?",
+   "o": [
+    "Fakultativ belgi",
+    "Zaruriy belgi",
+    "Asosiy belgi",
+    "Kvalifikatsiyalovchi belgi"
+   ],
+   "e": "Kvalifikatsiyaga ta’sir etmaydigan, tarkib mavjudligini anglatmaydigan, lekin jazoni individuallashtirishda hisobga olinadigan belgilar fakultativ; motiv shular qatorida.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Fakultativ belgilar — jinoyat tarkibining mavjudligini anglatmaydigan, kvalifikatsiyaga taʼsir etmaydigan, lekin jazoni individuallashtirishda hisobga olinadigan belgilar.",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Formal tarkibli jinoyatning obyektiv tomonida quyidagilardan qaysi biri fakultativ belgi hisoblanadi?",
+   "o": [
+    "Sababiy bog‘lanish",
+    "Harakat yoki harakatsizlik",
+    "Jinoyat obyekti",
+    "Jinoyat subyekti"
+   ],
+   "e": "Formal tarkibda jinoiy oqibat, sababiy bog‘lanish, vaqt, joy, usul va boshqalar fakultativ belgilardir. Qilmish, obyekt va subyekt esa tarkibning zaruriy belgilaridir.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Fakultativ belgilarga quyidagilar kiradi: jinoyat predmeti; formal jinoyat tarkibining obyektiv tomonida — jinoiy oqibatlar, sababiy bogʻlanish",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Jinoyat tarkibi nima uchun «tarkib» deb nomlanadi?",
+   "o": [
+    "Unda to‘rt element bir butun holda mujassamlashgan",
+    "U faqat qilmish va oqibatdan tashkil topadi",
+    "U sud hukmining tarkibiy qismi hisoblanadi",
+    "U jazo turlarining majmuini ifodalaydi"
+   ],
+   "e": "Tarkib deb atalishining sababi: obyekt, obyektiv tomon, subyekt va subyektiv tomon bir butun holda mujassamlashgan.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "unda jinoyatning obyekti, obyektiv tomoni, subyekti va subyektiv tomoni degan tushunchalar (elementlar) bir butun holda mujassamlashgan",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Obyektiv va subyekt elementlar qaysi ikki turdagi belgilarga ega?",
+   "o": [
+    "Zaruriy va fakultativ",
+    "Aniq va baholovchi",
+    "Asosiy va yengillashtiruvchi",
+    "Oddiy va murakkab"
+   ],
+   "e": "Obyektiv va subyekt elementlar zaruriy va fakultativ belgilarga ega. Boshqa juftliklar tarkibni boshqa asoslarda tasniflaydi.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Obyektiv va subyekt elementlar zaruriy va fakultativ belgilarga ega.",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "Jinoyat-huquqiy munosabatlarning eng muhim xususiyati nima?",
+   "o": [
+    "Jinoyatni kvalifikatsiya qilish",
+    "Jazoni ijro etish tartibi",
+    "Sudlanganlikni olib tashlash",
+    "Jabrlanuvchini himoya qilish"
+   ],
+   "e": "Jinoyat-huquqiy munosabatlarning eng muhim xususiyati — jinoyatni kvalifikatsiya qilish; boshqa variantlar bunday deb ta’riflanmagan.",
+   "a": "",
+   "jk": "",
+   "par": "2",
+   "iq": "Jinoyat-huquqiy munosabatlarning eng muhim xususiyati bu jinoyatni kvalifikatsiya qilish hisoblanadi.",
+   "l": 1,
+   "k": "naz"
+  },
+  {
+   "q": "Jinoyat tarkibi JK Maxsus qismida ifodalanishiga ko‘ra nechta asos bo‘yicha tasniflanadi?",
+   "o": [
+    "3 ta",
+    "2 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "e": "Tasnif uch asosda: ijtimoiy xavflilik darajasi, tavsiflanish usuli va tuzilishining xususiyati.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Jinoyat qonuni — JK Maxsus qismi moddalarida ifodalanishiga koʻra jinoyat tarkibi uchta asos boʻyicha tasniflanadi:",
+   "l": 1,
+   "k": "raq"
+  },
+  {
+   "q": "Tavsiflanish usuliga ko‘ra jinoyat tarkibi nechta turga bo‘linadi?",
+   "o": [
+    "2 ta",
+    "3 ta",
+    "4 ta",
+    "5 ta"
+   ],
+   "e": "Tavsiflanish usuliga ko‘ra tarkib ikkiga bo‘linadi: oddiy va murakkab. Uch tur — tuzilish bo‘yicha tasnif.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Tavsiflanish usuliga koʻra jinoyat tarkibi ikkiga boʻlinadi: oddiy va murakkab.",
+   "l": 1,
+   "k": "raq"
+  },
+  {
+   "q": "Qasddan badanga o‘rtacha og‘ir shikast yetkazish JKning qaysi moddasida nazarda tutilgan?",
+   "o": [
+    "105-modda",
+    "104-modda",
+    "106-modda",
+    "107-modda"
+   ],
+   "e": "Qasddan badanga o‘rtacha og‘ir shikast yetkazish JK 105-moddasida; 104-modda og‘ir shikast bilan bog‘liq.",
+   "a": "105",
+   "jk": "",
+   "par": "3",
+   "iq": "Masalan, qasddan badanga oʻrtacha ogʻir shikast yetkazish (JK 105-moddasi) yoki ekologiya xavfsizligiga oid normalar va talablarni buzish (JK 193-moddasi) va boshqalar.",
+   "l": 2,
+   "k": "modda"
+  },
+  {
+   "q": "Jinoiy uyushma tashkil etish JKning qaysi moddasida nazarda tutilgan?",
+   "o": [
+    "242-modda",
+    "241-modda",
+    "243-modda",
+    "244-modda"
+   ],
+   "e": "Jinoiy uyushma tashkil etish JK 242-moddasida nazarda tutilgan; qo‘shni modda raqamlari boshqa jinoyatlarga tegishli.",
+   "a": "242",
+   "jk": "",
+   "par": "3",
+   "iq": "Masalan, bosqinchilik (JK 164-moddasi) yoki jinoiy uyushma tashkil etish (JK 242-moddasi) va boshqalar.",
+   "l": 2,
+   "k": "modda"
+  },
+  {
+   "q": "A. kuchli ruhiy hayajonlanish holatida B.ni qasddan o‘ldirdi. Bu tarkib ijtimoiy xavflilik darajasiga ko‘ra qaysi tur?",
+   "o": [
+    "Yengillashtiruvchi tarkib",
+    "Asosiy tarkib",
+    "Og‘irlashtiruvchi tarkib",
+    "Alohida og‘irlashtiruvchi tarkib"
+   ],
+   "e": "Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish (JK 98–101-m.) yengillashtiruvchi tarkibga misol; asosiy tarkib — 97-m. 1-q.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Masalan, JK 98—101-moddalarida nazarda tutilgan jinoyat tarkiblari — kuchli ruhiy hayajonlanish holatida qasddan odam oʻldirish, onaning oʻz chaqalogʻini qasddan oʻldirishi.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "A. o‘zganing mulkini yashirincha olib qo‘ydi. Bu jinoyat tarkibi tavsiflanish usuliga ko‘ra qaysi tur?",
+   "o": [
+    "Oddiy tarkib",
+    "Muqobil tarkib",
+    "Davomli tarkib",
+    "Tarkibli tarkib"
+   ],
+   "e": "O‘g‘rilik (JK 169-m. 1-q.) — bir obyekt, bir qilmish, bir oqibat va bir ayb shakliga ega oddiy tarkib.",
+   "a": "169",
+   "jk": "169-m. 1-q.",
+   "par": "3",
+   "iq": "Oddiy tarkib — bir obyekt, bir qilmish, bir oqibat va bir ayb shakliga ega jinoyat tarkibidir.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "A. qonunga xilof ravishda portlovchi moddalarni egalladi; qilmish bir vaqtda mulkka ham, ijtimoiy xavfsizlikka ham tajovuz qiladi. Bu murakkab tarkibning qaysi ko‘rinishi?",
+   "o": [
+    "Ko‘p obyektli tarkib",
+    "Ikki oqibatli tarkib",
+    "Ikki ayb shaklli tarkib",
+    "Muqobil tarkib"
+   ],
+   "e": "JK 247-m.: mulk va ijtimoiy xavfsizlikka tahdid soluvchi tarkib ko‘p obyektli jinoyatga misol sifatida keltirilgan.",
+   "a": "247",
+   "jk": "",
+   "par": "3",
+   "iq": "Mulk va ijtimoiy xavfsizlikka tahdid soluvchi JK 247-moddasida koʻrsatilgan jinoyat tarkibi",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Moddada bir necha muqobil qilmish sanalgan; A. ulardan faqat birini sodir etdi. Jinoyat qanday hisoblanadi?",
+   "o": [
+    "Tugallangan jinoyat",
+    "Jinoyatga suiqasd",
+    "Jinoyatga tayyorgarlik",
+    "Davom etayotgan jinoyat"
+   ],
+   "e": "Muqobil tarkibda qilmishlardan birini sodir etish jinoyatni tugallangan deb topish va javobgarlikka tortish uchun yetarli.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "ulardan birini sodir qilish, jinoyatni tugallangan deb topish va jinoiy javobgarlikka tortish uchun yetarlidir.",
+   "l": 3,
+   "k": "vaz"
+  },
+  {
+   "q": "Alohida olinganda har biri mustaqil jinoyat tarkibini tashkil etuvchi bir necha oddiy jinoyatdan iborat jinoyatlar qanday ataladi?",
+   "o": [
+    "Tarkibli jinoyatlar",
+    "Davomli jinoyatlar",
+    "Uzoqqa cho‘zilgan jinoyatlar",
+    "Muqobil jinoyatlar"
+   ],
+   "e": "Tarkibli jinoyatlar ikki yoki undan ortiq oddiy mustaqil jinoyatdan iborat (masalan, talonchilik, bezorilik). Davomli va uzoqqa cho‘zilgan jinoyatlar — jarayonning uzayishi.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Tarkibli jinoyatlar ikki yoki undan ortiq oddiy mustaqil jinoyatlardan iborat boʻlgan jinoyatlardir",
+   "l": 3,
+   "k": "naz"
+  },
+  {
+   "q": "Tarkibi faqat qilmishdan iborat jinoyatda A. harakatni bajardi, keyin faktik oqibatlar yuz berdi. Jinoyat qaysi paytda tamom bo‘lgan hisoblanadi?",
+   "o": [
+    "Qilmish sodir etilgan vaqtda",
+    "Faktik oqibat yuz bergan vaqtda",
+    "Sud hukmi chiqqan vaqtda",
+    "Ish qo‘zg‘atilgan vaqtda"
+   ],
+   "e": "Formal tarkibda faktik oqibatlar kelib chiqqanligiga qaramay, qilmish sodir etilgan vaqt jinoyat tamom bo‘lgan vaqt hisoblanadi.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Formal tarkibli jinoyatlarda faktik oqibatlar kelib chiqqanligiga qaramay qilmish sodir etilgan vaqt jinoyat tamom boʻlgan vaqt deb hisoblanadi.",
+   "l": 2,
+   "k": "vaz"
+  },
+  {
+   "q": "Moddiy tarkibli jinoyat qaysi paytda tamom bo‘lgan hisoblanadi?",
+   "o": [
+    "Dispozitsiyadagi oqibat yuzaga kelganda",
+    "Qilmish boshlanganda",
+    "Aybdor aniqlanganda",
+    "Hukm qonuniy kuchga kirganda"
+   ],
+   "e": "Moddiy tarkibli jinoyatda dispozitsiyada ko‘rsatilgan oqibat yuzaga kelishi bilan jinoyat tamom bo‘ladi.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Moddiy tarkibli jinoyatlarda dispozitsiyada koʻrsatilgan oqibat yuzaga kelishi bilan jinoyat tamom boʻlgan hisoblanadi.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Qonun jinoyatning oxiriga yetgan vaqtini oldingi bosqichga ko‘chirgan tarkib qaysi tur?",
+   "o": [
+    "Kesik tarkib",
+    "Formal tarkib",
+    "Moddiy tarkib",
+    "Murakkab tarkib"
+   ],
+   "e": "Kesik tarkibda qonun jinoyat tamom bo‘lgan vaqtni oldingi bosqichga ko‘chiradi (masalan, bosqinchilik, jinoiy uyushma tashkil etish).",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Kesik tarkibda jinoyatning oxiriga yetgan vaqtini qonun oldingi bosqichga koʻchiradi.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Dispozitsiyada «ko‘p miqdor» kabi qolipli so‘zlar qo‘llangan tarkib elementlarning qanday belgilarini ko‘rsatadi?",
+   "o": [
+    "Aniq belgilarini",
+    "Baholovchi belgilarini",
+    "Fakultativ belgilarini",
+    "Zaruriy belgilarini"
+   ],
+   "e": "Aniq belgilar dispozitsiyada «ko‘p miqdor», «juda ko‘p miqdor» kabi qolipli so‘zlar bilan ifodalanadi; ular bazaviy hisoblash miqdoridan kelib chiqadi.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "Bu qonunda «koʻp miqdor» yoki «juda koʻp miqdor» kabi qolipli soʻzlarni qoʻllashda ifodalanadi.",
+   "l": 2,
+   "k": "naz"
+  },
+  {
+   "q": "Sud tomonidan sharhlanishga muhtoj baholovchi atamalar qatorida qaysi biri yo‘q?",
+   "o": [
+    "«Juda ko‘p miqdor»",
+    "«O‘ta shafqatsizlik»",
+    "«Shaxsiy manfaatlar»",
+    "«Jiddiy zarar»"
+   ],
+   "e": "«Juda ko‘p miqdor» aniq belgi (BHMdan kelib chiqadi). «O‘ta shafqatsizlik», «shaxsiy manfaatlar», «jiddiy zarar» baholovchi atamalar.",
+   "a": "",
+   "jk": "",
+   "par": "3",
+   "iq": "«oʻta shafqatsizlik», «shaxsiy manfaatlar» kabi atamalar sud tomonidan sharhlanishga muhtoj.",
+   "l": 3,
+   "k": "emas"
+  }
+ ],
+ "cards": [
+  {
+   "f": "Jinoiy javobgarlik nima?",
+   "b": "Jinoyat sodir etishda aybdor shaxsga nisbatan sud tomonidan hukm qilish, jazo yoki boshqa huquqiy ta’sir chorasi qo‘llanilishida ifodalanadigan jinoyat sodir etishning huquqiy oqibati.",
+   "jk": "16-m. 1-q.",
+   "par": "1",
+   "iq": "Jinoyat uchun javobgarlik — jinoyat sodir etishda aybdor boʻlgan shaxsga nisbatan sud tomonidan hukm qilish"
+  },
+  {
+   "f": "Jinoyat tarkibi deganda nima tushuniladi? Uning umumijtimoiy va jinoyat-huquqiy ahamiyati nimada?",
+   "b": "Aniq ijtimoiy xavfli qilmishni jinoyat deb baholash uchun zarur obyektiv va subyekt elementlar yig‘indisi. Tasnifi odillik va insonparvarlik prinsiplarini ro‘yobga chiqaradi va to‘g‘ri kvalifikatsiyaning sharti hisoblanadi.",
+   "jk": "16-m. 2-q.",
+   "par": "2",
+   "iq": "Jinoyat tarkibi deganda, aniq ijtimoiy xavfli qilmishni jinoyat deb baholash uchun zarur boʻlgan obyektiv va subyekt elementlar yigʻindisi tushuniladi."
+  },
+  {
+   "f": "Jinoyat tarkibining zaruriy va fakultativ belgilari soniga nimalar kiradi?",
+   "b": "Zaruriy belgilar yig‘indisi qilmishni jinoyat deb hisoblash uchun minimal va yetarli. Fakultativ belgilarga jinoyat predmeti, oqibat, sababiy bog‘lanish, vaqt, joy, usul, vosita, motiv, emotsional holat, maxsus subyekt belgilari kiradi.",
+   "jk": "",
+   "par": "2",
+   "iq": "ularning yigʻindisi qilmishni jinoyat deb hisoblash uchun minimal va yetarli boʻlgan ijtimoiy xavfliligini tashkil qiladi."
+  },
+  {
+   "f": "Jinoyat tarkiblarini tasniflashning qanday asoslari mavjud?",
+   "b": "Uch asos: ijtimoiy xavflilik darajasiga ko‘ra (asosiy, yengillashtiruvchi, og‘irlashtiruvchi), tavsiflanish usuliga ko‘ra (oddiy, murakkab), tuzilishining xususiyatiga ko‘ra (formal, moddiy, kesik).",
+   "jk": "",
+   "par": "3",
+   "iq": "Jinoyat qonuni — JK Maxsus qismi moddalarida ifodalanishiga koʻra jinoyat tarkibi uchta asos boʻyicha tasniflanadi:"
+  },
+  {
+   "f": "JKda asosiy, yengillashtiruvchi va og‘irlashtiruvchi jinoyat tarkiblarining mavjud bo‘lishini aniq misollar bilan isbotlang.",
+   "b": "Asosiy — JK 97-m. 1-q. qasddan odam o‘ldirish; yengillashtiruvchi — 98–101-m. (kuchli ruhiy hayajonda o‘ldirish, onaning chaqaloqni o‘ldirishi); og‘irlashtiruvchi — 97-m. 2-q. (tamagirlik niyatida, guruh bilan).",
+   "jk": "",
+   "par": "3",
+   "iq": "Asosiy tarkib — bu shunday jinoyat tarkibiki, uning belgilari shunday jinoyat yoki jinoyatlar guruhidagi barcha jinoyatlar uchun xosdir."
+  },
+  {
+   "f": "O‘ta og‘irlashtiruvchi jinoyat tarkibi nima?",
+   "b": "Alohida og‘irlashtiruvchi tarkib — og‘irlashtiruvchi belgilarga ega jinoyat tarkibi. Misol: JK 97-m. 2-q. — ikki yoki undan ortiq shaxsni guruh bo‘lib tamagirlik niyatida o‘ldirish.",
+   "jk": "",
+   "par": "3",
+   "iq": "Ogʻirlashtiruvchi (alohida ogʻirlashtiruvchi) tarkib — ogʻirlashtiruvchi belgilarga ega boʻlgan jinoyat tarkibi."
+  },
+  {
+   "f": "Oddiy va murakkab jinoyat tarkiblarining o‘zaro nisbati nimadan iborat?",
+   "b": "Oddiy tarkib — bir obyekt, bir qilmish, bir oqibat va bir ayb shakliga ega. Murakkab tarkibda elementlar soni ortadi, jarayon uzayadi, elementlar muqobil bo‘ladi yoki bir necha oddiy tarkib birlashadi.",
+   "jk": "",
+   "par": "3",
+   "iq": "Murakkab tarkiblarda elementlar sonining ortishi (masalan, ikkita obyekt, ikkita qilmish, ikkita oqibat, ikkita ayb shakli)"
+  },
+  {
+   "f": "JK Maxsus qismida formal, moddiy va kesik tarkibli jinoyatlarni toping. Formal va kesik tarkibli jinoyatlar o‘rtasidagi farq nimadan iborat?",
+   "b": "Formal: JK 150, 151-m.; moddiy: 105, 193-m.; kesik: 164, 242-m. Formal tarkib faqat qilmishdan iborat, qilmish bilan tamom bo‘ladi; kesik tarkibda qonun tugallanish vaqtini oldingi bosqichga ko‘chiradi.",
+   "jk": "",
+   "par": "3",
+   "iq": "Oqibatni qamrab olmagan va faqat qilmish (harakat yoki harakatsizlik)dan iborat boʻlgan jinoyat tarkibi formal tarkib hisoblanadi."
+  }
+ ]
+}

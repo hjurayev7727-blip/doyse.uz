@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DOYSE fan o'yinlari</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Inter:wght@400;500;600;700;800&family=Source+Serif+4:wght@600&display=swap">
+<style>
+:root{--a:#06B6D4;--d:#2563EB;--txt:#1B1F3B;--dim:#6B7090;--line:#E6E8F2}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#DCDDE8;font-family:Inter,system-ui,sans-serif;color:var(--txt)}
+.wrap{display:flex;gap:26px;justify-content:center;align-items:flex-start;padding:22px 14px}
+.note{max-width:320px;font-size:13.5px;line-height:1.55;color:#3d4263}.note h1{font:900 22px 'Exo 2';margin:0 0 8px}
+.ftabs{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}.ftabs button{border:2px solid #cfd2e2;background:#fff;border-radius:99px;padding:6px 11px;font:800 12.5px Inter;cursor:pointer}.ftabs button.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}
+.tg{display:flex;align-items:center;gap:8px;margin-top:10px;font-weight:700}
+.phone{width:390px;height:844px;border-radius:44px;background:#000;padding:10px;box-shadow:0 30px 60px rgba(20,24,60,.25);flex:none}
+.scr{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:var(--bg)}
+@media(max-width:760px){.wrap{flex-direction:column;align-items:center;padding:10px 0}.note{max-width:none;padding:0 16px}.phone{width:100vw;height:100dvh;border-radius:0;padding:0}.scr{border-radius:0}}
+.page{position:absolute;inset:0;overflow-y:auto;padding:52px 16px 30px;scrollbar-width:none}.page::-webkit-scrollbar{display:none}
+/* dunyo foni */
+.world{position:absolute;inset:0;z-index:0;pointer-events:none}
+.emb{position:absolute;right:-30px;top:30px;font-size:210px;opacity:.07;transform:rotate(-12deg)}
+.page>*{position:relative;z-index:1}
+.hd{display:flex;justify-content:space-between;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--line);border-radius:99px;padding:6px 12px 6px 6px;font-weight:800;font-size:14px}
+.chip i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--a)}
+.rank{margin:14px 0 14px;border-radius:22px;padding:16px;color:#fff;background:linear-gradient(135deg,var(--a),var(--d));box-shadow:0 5px 0 rgba(0,0,0,.18);position:relative;overflow:hidden}
+.rank small{font-size:11px;letter-spacing:1.5px;font-weight:800;opacity:.85;text-transform:uppercase}.rank b{display:block;font:900 22px 'Exo 2';margin:2px 0}
+.rank .ln{display:flex;gap:4px;margin-top:10px}.rank .ln span{flex:1;height:6px;border-radius:6px;background:rgba(255,255,255,.3)}.rank .ln span.on{background:#fff}
+.rank .nx{font-size:12px;margin-top:6px;opacity:.9}
+.ttl{font:900 24px 'Exo 2';margin:6px 2px 10px}
+.gm{display:flex;gap:14px;align-items:center;background:#fff;border-radius:22px;padding:14px;margin-bottom:12px;border:2px solid var(--line);box-shadow:0 5px 0 var(--line);cursor:pointer;position:relative}
+.gm:active{transform:translateY(3px);box-shadow:0 2px 0 var(--line)}
+.gm .ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:30px;flex:none;color:#fff;background:linear-gradient(135deg,var(--a),var(--d))}
+.gm.sig{border-color:var(--a);box-shadow:0 5px 0 var(--d)}.gm.sig .ic{width:66px;height:66px;font-size:34px}
+.gm b{font:800 17px 'Exo 2';display:block}.gm small{color:var(--dim);font-size:12.5px;line-height:1.35;display:block}
+.gm .mt{display:flex;gap:8px;margin-top:5px;font-size:12px;font-weight:700;color:var(--dim)}
+.gm .st{color:#F5B83D;letter-spacing:1px}
+.gm .lk{position:absolute;right:12px;top:10px;font-size:11px;font-weight:800;background:#FFF4DA;color:#9A6400;border-radius:99px;padding:3px 8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}.grid div{background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px 4px;text-align:center;font-weight:800;font-size:12px}.grid i{font-style:normal;font-size:20px;display:block}
+/* o'yin ekrani */
+.game{position:absolute;inset:0;z-index:20;background:var(--gbg);color:#fff;display:flex;flex-direction:column;padding:50px 18px 24px;transform:translateY(100%);transition:transform .3s cubic-bezier(.2,.9,.3,1)}
+.game.on{transform:none}
+.gh{display:flex;justify-content:space-between;align-items:center;font-weight:800}.gh button{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.18);color:#fff;font-size:17px;cursor:pointer}
+.gbar{height:7px;border-radius:7px;background:rgba(255,255,255,.2);margin:12px 0}.gbar b{display:block;height:100%;border-radius:7px;background:#fff;transition:width .3s}
+.gq{font:600 19px/1.38 'Source Serif 4',Georgia,serif;margin:8px 0 14px}
+.gsrc{font-size:12px;opacity:.75;margin-top:8px}
+.opt{display:block;width:100%;text-align:left;border:0;border-radius:16px;padding:14px;margin:0 0 9px;font:600 15px Inter;background:rgba(255,255,255,.14);color:#fff;cursor:pointer}
+.opt.ok{background:#22C55E}.opt.no{background:#E5484D}.opt.sel{outline:3px solid #fff}
+.ev{display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.14);border-radius:16px;padding:13px;margin-bottom:9px;cursor:pointer;font-weight:700;font-size:14.5px}
+.ev .n{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;font-weight:900;flex:none}
+.ev.on .n{background:#fff;color:var(--d)}.ev.ok{background:#22C55E}.ev.no{background:#E5484D}
+.ev .y{margin-left:auto;font:900 15px 'Exo 2'}
+.sw{flex:1;display:grid;place-items:center;position:relative}
+.card{width:100%;min-height:240px;border-radius:24px;background:#fff;color:var(--txt);padding:22px;display:flex;flex-direction:column;justify-content:center;text-align:center;font:600 19px/1.4 'Source Serif 4',serif;box-shadow:0 18px 40px rgba(0,0,0,.25);transition:transform .25s,opacity .25s;touch-action:pan-y;user-select:none}
+.swb{display:flex;gap:12px}.swb button{flex:1;border:0;border-radius:18px;padding:18px;font:900 16px 'Exo 2';cursor:pointer;color:#fff}
+.cats{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}.cats button{border:2px dashed rgba(255,255,255,.5);background:rgba(255,255,255,.1);color:#fff;border-radius:16px;padding:14px 8px;font:800 13.5px Inter;cursor:pointer;min-height:64px}
+.cats button.ok{background:#22C55E;border-style:solid}.cats button.no{background:#E5484D;border-style:solid}
+.item{background:#fff;color:var(--txt);border-radius:20px;padding:20px;text-align:center;font:600 18px/1.4 'Source Serif 4',serif;margin:20px 0;box-shadow:0 12px 30px rgba(0,0,0,.2)}
+.pairs{display:grid;grid-template-columns:1fr 1fr;gap:8px}.pairs button{border:0;border-radius:14px;padding:12px 8px;font:700 13px/1.3 Inter;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;min-height:58px}
+.pairs button.sel{background:#fff;color:var(--d)}.pairs button.done{background:#22C55E;opacity:.75}.pairs button.no{background:#E5484D}
+.bets{display:flex;gap:8px;margin:6px 0 14px}.bets button{flex:1;border:2px solid rgba(255,255,255,.4);background:transparent;color:#fff;border-radius:14px;padding:12px 4px;font:900 15px 'Exo 2';cursor:pointer}.bets button.on{background:#fff;color:var(--d)}
+.coins{font:900 22px 'Exo 2'}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chips button{border:2px solid rgba(255,255,255,.4);background:rgba(255,255,255,.08);color:#fff;border-radius:99px;padding:10px 14px;font:700 13.5px Inter;cursor:pointer}
+.chips button.on{background:#fff;color:var(--d)}.chips button.ok{background:#22C55E;border-color:#22C55E;color:#fff}.chips button.no{background:#E5484D;border-color:#E5484D;color:#fff}.chips button.miss{border-color:#22C55E;border-style:dashed}
+.num{display:flex;gap:10px;align-items:center;margin:10px 0}.num input{flex:1;border:0;border-radius:16px;padding:16px;font:900 26px 'Exo 2';text-align:center}.num span{font-weight:800;font-size:16px}
+.kp{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:auto}.kp button{border:0;border-radius:14px;padding:15px;font:900 20px 'Exo 2';background:rgba(255,255,255,.15);color:#fff;cursor:pointer}
+.go{display:block;width:100%;border:0;border-radius:18px;padding:16px;font:900 16px 'Exo 2';background:#fff;color:var(--d);cursor:pointer;margin-top:12px;box-shadow:0 5px 0 rgba(0,0,0,.25)}
+.fb{border-radius:16px;padding:12px 14px;margin-top:10px;font-size:13.5px;line-height:1.45;background:rgba(255,255,255,.14)}
+.res{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.res .s{font-size:54px;letter-spacing:6px}.res h2{font:900 30px 'Exo 2';margin:10px 0 4px}.res p{margin:4px 0;opacity:.9}
+.badge{margin-top:14px;background:rgba(255,255,255,.16);border-radius:16px;padding:12px 16px;font-weight:800}
+.lot{background:rgba(255,255,255,.12);border:2px dashed rgba(255,255,255,.4);border-radius:18px;padding:12px;margin-bottom:10px;text-align:center;font-weight:800}
+.lot b{font:900 26px 'Exo 2';display:block}
+</style></head><body>
+<div class="wrap">
+<div class="note">
+<h1>Fan o'yinlari · namuna</h1>
+8-poll qarorlari: har fan — o'z kasbi dunyosi, imzo o'yini + 2 o'yin, kasb unvonlari, ⭐ yulduzlar, XP, haftalik TOP-10, nishonlar. Yangi o'yinlar — Premium.
+<div class="ftabs" id="ftabs"></div>
+<label class="tg"><input type="checkbox" id="freeT" onchange="paint()"> Bepul talaba ko'rinishi (🔒)</label>
+<p style="margin-top:12px">Namunadagi savollar — haqiqiy qonun normalari bo'yicha qisqa misollar. To'liq kontent (har o'yinga 24–48 element) hozir yozilmoqda va 2 marta tekshiriladi.</p>
+<p>DHN — Kahoot uslubidagi jonli seminar, Jinoyat huquqi — DOYSE 5 bosqichli seminar o'zgarmaydi.</p>
+</div>
+<div class="phone"><div class="scr" id="scr"><div class="world" id="world"></div><div class="page" id="pg"></div><div class="game" id="game"></div></div></div>
+</div>
+<script>
+const W={
+ xoh:{n:'Xalqaro ommaviy huquq',ic:'🌐',a:'#06B6D4',d:'#2563EB',bg:'radial-gradient(circle at 20% 15%,#D7F4FB 0,transparent 40%),radial-gradient(circle at 85% 70%,#DCE7FF 0,transparent 45%),#EEF6FC',w:'Diplomat',
+  R:['Attashe','Uchinchi kotib','Maslahatchi','Elchi','Favqulodda va muxtor elchi'],r:1,
+  G:[{k:'xron',ic:'📅',n:'Xronologiya',d:'4 ta tarixiy hujjatni yil bo‘yicha tartiblang',sig:1},{k:'pair',ic:'🤝',n:'Diplomatik juftlash',d:'Atama va uning ma’nosini juftlang'},{k:'swipe',ic:'✋',n:'Veto',d:'Tasdiqmi yoki veto? Surib qaror qiling',L:['✋ Veto','✅ Tasdiq']}]},
+ kh:{n:'Konstitutsiyaviy huquq',ic:'🇺🇿',a:'#A855F7',d:'#BE185D',bg:'repeating-linear-gradient(0deg,#F7F0FB 0,#F7F0FB 28px,#EFE3F7 29px),#F7F0FB',w:'Parlament',
+  R:['Deputat yordamchisi','Ekspert','Deputat','Senator','Konstitutsiyaviy sud sudyasi'],r:2,
+  G:[{k:'tasnif',ic:'⚖',n:'Hokimiyat taqsimoti',d:'Vakolatni to‘g‘ri organga yuboring',sig:1},{k:'swipe2',ic:'👆',n:'Huquqmi yoki burchmi?',d:'Surib ajrating',L:['📜 Huquq','🛡 Burch']},{k:'bet',ic:'💰',n:'Tikish',d:'Bilimingizga ishonasizmi? Tangalarni tiking'}]},
+ fh:{n:'Fuqarolik huquqi',ic:'📜',a:'#3B82F6',d:'#1D4ED8',bg:'linear-gradient(180deg,#FBF8F1,#F3EEE2)',w:'Notarius',
+  R:['Yurist-stajyor','Yurist','Notarius','Advokat','Hakam (arbitr)'],r:0,
+  G:[{k:'contract',ic:'✍',n:'Shartnoma tuz',d:'Shartnomaning muhim shartlarini tanlang',sig:1},{k:'swipe3',ic:'👆',n:'Haqiqiymi?',d:'Bitim haqiqiymi yoki haqiqiy emas',L:['❌ Haqiqiy emas','✅ Haqiqiy']},{k:'num',ic:'⏳',n:'Muddatni hisobla',d:'Kodeksdagi muddat va raqamlar'}]},
+ mh:{n:'Mehnat huquqi',ic:'👷',a:'#F97316',d:'#C2410C',bg:'linear-gradient(#FFF7EF,#FFF7EF) padding-box,repeating-linear-gradient(90deg,transparent 0 31px,#FDE6D2 31px 32px),repeating-linear-gradient(0deg,transparent 0 31px,#FDE6D2 31px 32px)',w:'Kadrlar bo‘limi',
+  R:['Kadrlar inspektori','HR mutaxassisi','Mehnat inspektori','Bosh mehnat inspektori','Mehnat vaziri'],r:1,
+  G:[{k:'kadr',ic:'🗂',n:'Kadrlar bo‘limi',d:'3 qadamli ish: siz qaror qilasiz',sig:1},{k:'num2',ic:'🧮',n:'Hisob-kitob',d:'Ish vaqti, ta’til, muddatlar'},{k:'swipe4',ic:'👆',n:'Qonuniymi?',d:'Ish beruvchi qonuniy harakat qildimi?',L:['🚫 Noqonuniy','✅ Qonuniy']}]},
+ mol:{n:'Moliya huquqi',ic:'💰',a:'#10B981',d:'#047857',bg:'linear-gradient(160deg,#EFFBF5,#E7F6FF)',w:'Birja',
+  R:['Kassir','Buxgalter','Soliq inspektori','Moliya tahlilchisi','Markaziy bank raisi'],r:3,
+  G:[{k:'tasnif2',ic:'📊',n:'Budjet tuz',d:'To‘lovni to‘g‘ri toifaga joylang',sig:1},{k:'bet2',ic:'📈',n:'Birja',d:'Tangalarni tiking — kurs ko‘tariladimi?'},{k:'pair2',ic:'🤝',n:'Juftlash',d:'Atama ↔ ta’rif'}]},
+ mul:{n:'Mulk huquqi',ic:'🏠',a:'#84CC16',d:'#3F6212',bg:'linear-gradient(170deg,#F5FBEA,#EEF6E0)',w:'Kim oshdi savdo',
+  R:['Kadastr muhandisi','Baholovchi','Rieltor','Mulk huquqi eksperti','Kadastr agentligi rahbari'],r:0,
+  G:[{k:'auction',ic:'🔨',n:'Kim oshdi savdo',d:'Lotga narx qo‘ying — to‘g‘ri bilsangiz yutasiz',sig:1},{k:'tasnif3',ic:'🏛',n:'Ashyoviy huquqlar',d:'Himoya usulini aniqlang'},{k:'pair3',ic:'🤝',n:'Juftlash',d:'Atama ↔ ta’rif'}]}
+};
+/* namunaviy kontent (qisqa) */
+const C={
+ xron:[{ev:'BMT Ustavi imzolandi (San-Fransisko)',y:1945},{ev:'Inson huquqlari umumjahon deklaratsiyasi qabul qilindi',y:1948},{ev:'Shartnomalar huquqi to‘g‘risidagi Vena konvensiyasi qabul qilindi',y:1969},{ev:'Xalqaro jinoiy sudning Rim Statuti qabul qilindi',y:1998}],
+ pair:[['Agreman','Qabul qiluvchi davlatning elchi nomzodiga roziligi'],['Persona non grata','Maqbul bo‘lmagan shaxs deb e’lon qilish'],['Ratifikatsiya','Shartnomaga majburiylik roziligini tasdiqlash'],['Jus cogens','Umumiy xalqaro huquqning imperativ normasi']],
+ swipe:[{t:'BMT Xavfsizlik Kengashining doimiy a’zolari 5 ta',c:1,s:'BMT Ustavi 23-m.'},{t:'Bosh Assambleya rezolyutsiyalari barcha davlatlar uchun majburiy',c:0,s:'BMT Ustavi 10-m. (tavsiyalar)'},{t:'Xalqaro Sud 15 nafar sudyadan iborat',c:1,s:'Xalqaro Sud Statuti 3-m.'}],
+ tasnif:{cats:['Prezident','Oliy Majlis palatalari','Vazirlar Mahkamasi','Konstitutsiyaviy sud'],items:[{t:'Qonunlarning Konstitutsiyaga muvofiqligini aniqlaydi',c:3},{t:'Qonunlarni imzolaydi va e’lon qiladi',c:0},{t:'Qonunlar qabul qiladi',c:1},{t:'Iqtisodiyot va ijtimoiy sohaning samarali faoliyatiga rahbarlik qiladi',c:2}]},
+ swipe2:[{t:'Soliqlar va yig‘imlarni to‘lash',c:1},{t:'Fikrlash, so‘z va e’tiqod erkinligi',c:0},{t:'O‘zbekiston Respublikasini himoya qilish',c:1},{t:'Mulkdor bo‘lish',c:0}],
+ bet:[{q:'O‘zbekiston Konstitutsiyasining yangi tahriri qaysi yili referendumda qabul qilingan?',o:['2023','2021','2019','2017'],c:0,s:'Konstitutsiya (2023-y. 30-aprel referendumi)'},{q:'Konstitutsiyaviy sud qaysi organ hujjatlarining Konstitutsiyaga muvofiqligini tekshiradi?',o:['Qonunlar va Prezident farmonlari','Faqat mahalliy kengashlar qarorlari','Faqat sud hukmlari','Faqat xalqaro shartnomalar matni'],c:0}],
+ contract:{title:'Oldi-sotdi shartnomasi',ok:['Tovar nomi va miqdori'],no:['Notarial tasdiqlash','Tovarni qadoqlash turi','Yetkazib berish manzili','Sotuvchining litsenziyasi'],s:'FK oldi-sotdi qoidalari (predmet — muhim shart)'},
+ swipe3:[{t:'13 yoshli bola do‘kondan daftar va ruchka sotib oldi',c:1,s:'FK 29-m. — mayda maishiy bitimlar'},{t:'12 yoshli bola ota-onasiz uyini sotish shartnomasini imzoladi',c:0,s:'FK 29-m.'},{t:'Sud tomonidan muomalaga layoqatsiz deb topilgan fuqaro uy sotish shartnomasini tuzdi',c:0}],
+ num:[{q:'Umumiy da’vo muddati necha yil?',a:3,u:'yil',s:'FK 150-m.'}],
+ kadr:{title:'Xodim o‘z xohishi bilan ketmoqda',intro:'Dilshod 1-oktabrda bo‘shash haqida ariza yozdi. Siz — kadrlar bo‘limi xodimisiz.',steps:[{q:'Boshqacha kelishuv bo‘lmasa, mehnat shartnomasi qachon bekor qilinadi?',o:['Ogohlantirishdan 14 kun o‘tgach','Ertasi kuni','3 oy o‘tgach','Rahbar xohlagan kuni'],c:0},{q:'Dilshod ariza muddati tugaguncha arizasini qaytarib olsa-chi?',o:['Ariza qaytarib olinishi mumkin','Ariza qaytarib olinmaydi','Faqat sud orqali','Faqat kasaba uyushmasi roziligi bilan'],c:0},{q:'Oxirgi ish kuni nima qilinadi?',o:['To‘liq hisob-kitob qilinadi va mehnat daftarchasi (ma’lumoti) beriladi','Faqat ish haqi keyingi oy beriladi','Hisob-kitob 3 oydan keyin','Hech narsa'],c:0}]},
+ num2:[{q:'Normal ish vaqti haftasiga ko‘pi bilan necha soat?',a:40,u:'soat'},{q:'Asosiy yillik ta’til kamida necha kalendar kun?',a:21,u:'kun'}],
+ swipe4:[{t:'Homilador xodim ish beruvchi tashabbusi bilan bo‘shatildi (tashkilot tugatilmagan)',c:0},{t:'Xodim yozma roziligi bilan dam olish kuni ishga jalb qilindi va haqi ikki baravar to‘landi',c:1}],
+ tasnif2:{cats:['Soliq','Boj yoki yig‘im'],items:[{t:'Qo‘shilgan qiymat solig‘i',c:0},{t:'Davlat boji',c:1},{t:'Jismoniy shaxslardan olinadigan daromad solig‘i',c:0},{t:'Bojxona boji',c:1}]},
+ bet2:[{q:'Soliq kodeksiga ko‘ra soliq — bu…',o:['Budjet tizimiga majburiy beg‘araz to‘lov','Ixtiyoriy xayriya','Xizmat uchun shartnomaviy to‘lov','Qaytariladigan qarz'],c:0,s:'SK 16-m.'}],
+ pair2:[['Budjet','Davlat daromad va xarajatlarining rejasi'],['Soliq','Majburiy beg‘araz to‘lov'],['Kredit','Qaytarish va foiz sharti bilan berilgan pul'],['Inflyatsiya','Narxlarning umumiy darajasi o‘sishi']],
+ auction:[{q:'Ko‘chmas mulkni necha yil ochiq va uzluksiz egallab kelgan vijdonli shaxs unga mulk huquqini oladi?',o:['15 yil','5 yil','10 yil','3 yil'],c:0,s:'FK 187-m. 1-q.',lot:'Lot №1 · Uy-joy'}],
+ tasnif3:{cats:['Vindikatsion da’vo','Negator da’vo'],items:[{t:'Mulkdor o‘z mulkini boshqaning noqonuniy egaligidan talab qilib olmoqda',c:0},{t:'Qo‘shni mulkdorning hovlisidan yo‘l o‘tkazib, egalikdan mahrum qilmasdan foydalanishga to‘sqinlik qilmoqda',c:1}]},
+ pair3:[['Servitut','Boshqa shaxsning ko‘chmas mulkidan cheklangan foydalanish huquqi'],['Garov','Majburiyat bajarilishini mulk bilan ta’minlash'],['Vindikatsiya','Mulkni noqonuniy egalikdan talab qilish'],['Egalik qilish','Mol-mulkni amalda o‘z qo‘lida saqlab turish']]
+};
+let F='xoh',G=null,FREE=false;
+const $=id=>document.getElementById(id);
+function tabs(){$('ftabs').innerHTML=Object.entries(W).map(([k,f])=>'<button class="'+(k===F?'on':'')+'" onclick="F=\''+k+'\';paint()">'+f.ic+' '+f.w+'</button>').join('')}
+function paint(){FREE=$('freeT').checked;tabs();const f=W[F],r=document.documentElement.style;r.setProperty('--a',f.a);r.setProperty('--d',f.d);$('scr').style.setProperty('--bg',f.bg);$('scr').style.background=f.bg;$('world').innerHTML='<div class="emb">'+f.ic+'</div>';
+ const st=[3,2,0],tp=[4,12,null];
+ $('pg').innerHTML='<div class="hd"><span class="chip"><i>'+f.ic+'</i>'+f.n.split(' ')[0]+' ▾</span><span class="chip" style="padding:6px 12px">🔥 4</span></div>'+
+  '<div class="rank"><small>'+f.w+' · unvoningiz</small><b>'+f.R[f.r]+'</b><div class="ln">'+f.R.map((_,i)=>'<span class="'+(i<=f.r?'on':'')+'"></span>').join('')+'</div><div class="nx">Keyingisi: <b style="display:inline;font-size:13px">'+(f.R[f.r+1]||'eng yuqori')+'</b> · 120 XP qoldi</div></div>'+
+  '<div class="ttl">Tayyorlov</div>'+f.G.map((g,i)=>'<div class="gm'+(g.sig?' sig':'')+'" onclick="play('+i+')">'+(FREE?'<span class="lk">🔒 Premium</span>':'')+'<span class="ic">'+g.ic+'</span><span style="flex:1;min-width:0"><b>'+g.n+'</b><small>'+g.d+'</small><span class="mt"><span class="st">'+'★'.repeat(st[i])+'☆'.repeat(3-st[i])+'</span>'+(tp[i]?'<span>🏆 '+tp[i]+'-o‘rin</span>':'<span>hali o‘ynalmagan</span>')+'</span></span></div>').join('')+
+  '<div class="grid"><div><i>⚡</i>Blits</div><div><i>🧭</i>Diagnostika</div><div><i>🔁</i>Xatolar</div><div><i>🃏</i>Kartochka</div><div><i>⚔️</i>Duel</div><div><i>🏆</i>Musobaqa</div></div>'}
+/* o'yin dvigatellari */
+let S={};
+function open(h){const g=$('game');g.style.setProperty('--gbg','linear-gradient(160deg,'+W[F].a+','+W[F].d+')');g.style.background='linear-gradient(160deg,'+W[F].a+','+W[F].d+')';g.innerHTML=h;g.classList.add('on')}
+function close(){$('game').classList.remove('on')}
+function head(t,i,n){return '<div class="gh"><span>'+W[F].G[G].ic+' '+W[F].G[G].n+'</span><button onclick="close()">✕</button></div><div class="gbar"><b style="width:'+Math.round(i/n*100)+'%"></b></div><div style="font-size:12px;font-weight:800;opacity:.85">'+t+'</div>'}
+function play(i){G=i;const g=W[F].G[i];if(FREE){open('<div class="gh"><span>'+g.ic+' '+g.n+'</span><button onclick="close()">✕</button></div><div class="res"><div style="font-size:64px">🔒</div><h2>Premium o‘yin</h2><p>'+g.d+'</p><p style="font-size:13px">Bitta obuna — barcha fanlarning barcha o‘yinlari</p><button class="go" onclick="close()">⭐ Premiumni ochish</button></div>');return}
+ S={ok:0,n:0};const k=g.k.replace(/\d$/,'');({xron,pair,swipe,tasnif,bet,contract,num,kadr,auction})[k](C[g.k],g)}
+function finish(){const p=S.n?S.ok/S.n:0,st=p>=.99?3:p>=.6?2:p>0?1:0,xp=S.ok*10;
+ open('<div class="gh"><span>'+W[F].G[G].ic+' '+W[F].G[G].n+'</span><button onclick="close()">✕</button></div><div class="res"><div class="s">'+'⭐'.repeat(st)+'<span style="opacity:.3">'+'⭐'.repeat(3-st)+'</span></div><h2>'+S.ok+' / '+S.n+'</h2><p>+'+xp+' XP · seriya saqlandi 🔥</p><p>🏆 Haftalik TOP-10: <b>4-o‘rin</b></p>'+(st===3?'<div class="badge">🏅 Yangi nishon: «'+({xron:'Xronolog',tasnif:'Taqsimotchi',contract:'Shartnomachi',kadr:'Kadrlar ustasi',auction:'Savdo ustasi'}[W[F].G[G].k]||'Bexato')+'»</div>':'')+'<button class="go" onclick="play('+G+')">↻ Yana</button><button class="go" style="background:transparent;color:#fff;box-shadow:none;border:2px solid rgba(255,255,255,.5)" onclick="close()">Tayyorlovga</button></div>')}
+// 1) Xronologiya: tartib bilan bosish
+function xron(D){const ord=[...D].sort(()=>Math.random()-.5);S.n=D.length;let pick=[];
+ const draw=(done)=>{open(head('Eng eski hujjatdan boshlab bosing',pick.length,D.length)+'<div class="gq">Qaysi biri birinchi?</div>'+ord.map((e,i)=>{const p=pick.indexOf(i);const right=done&&[...D].sort((a,b)=>a.y-b.y).indexOf(e)===p;return '<div class="ev'+(p>=0?' on':'')+(done?(right?' ok':' no'):'')+'" onclick="'+(done?'':'xp('+i+')')+'"><span class="n">'+(p>=0?p+1:'')+'</span>'+e.ev+(done?'<span class="y">'+e.y+'</span>':'')+'</div>'}).join('')+(done?'<button class="go" onclick="finish()">Natija</button>':''))};
+ window.xp=i=>{if(pick.includes(i))return;pick.push(i);if(pick.length===D.length){const so=[...D].sort((a,b)=>a.y-b.y);S.ok=pick.filter((x,j)=>ord[x]===so[j]).length;draw(1)}else draw()};draw()}
+// 2) Juftlash
+function pair(D){const L=D.map((p,i)=>({t:p[0],i})).sort(()=>Math.random()-.5),R=D.map((p,i)=>({t:p[1],i})).sort(()=>Math.random()-.5);S.n=D.length;let sel=null,done=new Set(),err=-1;
+ const draw=()=>{open(head('Chapdan atamani, o‘ngdan ta’rifni tanlang',done.size,D.length)+'<div class="pairs" style="margin-top:14px">'+L.map((x,j)=>'<button class="'+(done.has(x.i)?'done':sel===x.i?'sel':'')+'" onclick="pl('+x.i+')">'+x.t+'</button><button class="'+(done.has(R[j].i)?'done':err===R[j].i?'no':'')+'" onclick="pr('+R[j].i+')">'+R[j].t+'</button>').join('')+'</div>'+(done.size===D.length?'<button class="go" onclick="finish()">Natija</button>':''))};
+ let miss=0;window.pl=i=>{if(!done.has(i)){sel=i;err=-1;draw()}};window.pr=i=>{if(sel==null||done.has(i))return;if(i===sel){done.add(i);sel=null;err=-1;if(done.size===D.length)S.ok=Math.max(0,D.length-miss)}else{err=i;miss++}draw()};draw()}
+// 3) Surish
+function swipe(D,g){S.n=D.length;let i=0;const L=g.L;
+ const draw=(fb)=>{const x=D[i];open(head((i+1)+' / '+D.length,i,D.length)+'<div class="sw"><div class="card" id="cd">'+x.t+(x.s?'<div style="font:600 12px Inter;color:#6B7090;margin-top:10px">📚 '+x.s+'</div>':'')+'</div></div>'+(fb?'<div class="fb">'+fb+'</div><button class="go" onclick="sn()">Keyingi</button>':'<div class="swb"><button style="background:#E5484D" onclick="sa(0)">'+L[0]+'</button><button style="background:#22C55E" onclick="sa(1)">'+L[1]+'</button></div>'))};
+ window.sa=v=>{const ok=v===D[i].c;if(ok)S.ok++;const cd=$('cd');cd.style.transform='translateX('+(v?'':'-')+'120%) rotate('+(v?'':'-')+'14deg)';cd.style.opacity=0;setTimeout(()=>draw((ok?'✅ To‘g‘ri':'❌ Noto‘g‘ri')+' — '+L[D[i].c]),220)};
+ window.sn=()=>{i++;i<D.length?draw():finish()};draw()}
+// 4) Tasnif
+function tasnif(D){const it=[...D.items].sort(()=>Math.random()-.5);S.n=it.length;let i=0;
+ const draw=(res)=>{const x=it[i];open(head('Qaysi toifaga tegishli?',i,it.length)+'<div class="item">'+x.t+'</div><div class="cats">'+D.cats.map((c,j)=>'<button class="'+(res!=null?(j===x.c?'ok':j===res?'no':''):'')+'" onclick="'+(res!=null?'':'tc('+j+')')+'">'+c+'</button>').join('')+'</div>'+(res!=null?'<button class="go" onclick="tn()">Keyingi</button>':''))};
+ window.tc=j=>{if(j===it[i].c)S.ok++;draw(j)};window.tn=()=>{i++;i<it.length?draw():finish()};draw()}
+// 5) Tikish (va Birja)
+function bet(D){S.n=D.length;let i=0,coin=10,b=1;
+ const draw=(pk)=>{const x=D[i];open(head('Tangalar: '+coin+' 🪙',i,D.length)+'<div class="gq">'+x.q+'</div>'+(pk==null?'<div style="font-weight:800;font-size:13px">Qancha tikasiz?</div><div class="bets">'+[1,2,3].map(v=>'<button class="'+(b===v?'on':'')+'" onclick="bb('+v+')">'+v+' 🪙</button>').join('')+'</div>':'')+x.o.map((o,j)=>'<button class="opt '+(pk!=null?(j===x.c?'ok':j===pk?'no':''):'')+'" onclick="'+(pk!=null?'':'bp('+j+')')+'">'+o+'</button>').join('')+(pk!=null?'<div class="fb">'+(pk===x.c?'✅ +'+b*2+' 🪙':'❌ −'+b+' 🪙')+(x.s?' · 📚 '+x.s:'')+'</div><button class="go" onclick="bn()">Keyingi</button>':''))};
+ window.bb=v=>{b=v;draw()};window.bp=j=>{if(j===D[i].c){S.ok++;coin+=b*2}else coin-=b;draw(j)};window.bn=()=>{i++;b=1;i<D.length?draw():finish()};draw()}
+// 6) Kim oshdi savdo: lotga narx qo'yiladi (tikish), javob to'g'ri bo'lsa lot sizniki
+function auction(D){S.n=D.length;let i=0,b=100;
+ const draw=(pk)=>{const x=D[i];open(head('Byudjet: 1000 🪙',i,D.length)+'<div class="lot">🔨 '+x.lot+'<b>'+b+' 🪙</b><div class="bets" style="margin:8px 0 0">'+[100,300,500].map(v=>'<button class="'+(b===v?'on':'')+'" onclick="ab('+v+')">'+v+'</button>').join('')+'</div></div><div class="gq">'+x.q+'</div>'+x.o.map((o,j)=>'<button class="opt '+(pk!=null?(j===x.c?'ok':j===pk?'no':''):'')+'" onclick="'+(pk!=null?'':'ap('+j+')')+'">'+o+'</button>').join('')+(pk!=null?'<div class="fb">'+(pk===x.c?'🔨 Sotildi! Lot sizniki: +'+b:'Lot raqibga ketdi: −'+b)+' 🪙 · 📚 '+x.s+'</div><button class="go" onclick="an()">Keyingi</button>':''))};
+ window.ab=v=>{b=v;draw()};window.ap=j=>{if(j===D[i].c)S.ok++;draw(j)};window.an=()=>{i++;i<D.length?draw():finish()};draw()}
+// 7) Shartnoma tuz: muhim shartlarni belgilash
+function contract(D){const all=[...D.ok,...D.no].sort(()=>Math.random()-.5);let on=new Set(),done=false;S.n=1;
+ const draw=()=>{open(head(D.title,done?1:0,1)+'<div class="gq">✍ '+D.title+': muhim shartlarni belgilang</div><div class="chips">'+all.map((c,j)=>{const isOk=D.ok.includes(c),sel=on.has(j);return '<button class="'+(done?(isOk&&sel?'ok':!isOk&&sel?'no':isOk?'miss':''):sel?'on':'')+'" onclick="'+(done?'':'cs('+j+')')+'">'+c+'</button>'}).join('')+'</div>'+(done?'<div class="fb">📚 '+D.s+'</div><button class="go" onclick="finish()">Natija</button>':'<button class="go" onclick="cd()">✍ Imzolash</button>'))};
+ window.cs=j=>{on.has(j)?on.delete(j):on.add(j);draw()};window.cd=()=>{done=true;S.ok=[...on].every(j=>D.ok.includes(all[j]))&&D.ok.every(c=>on.has(all.indexOf(c)))?1:0;draw()};draw()}
+// 8) Son kiritish (muddat / hisob-kitob)
+function num(D){S.n=D.length;let i=0,v='';
+ const draw=(res)=>{const x=D[i];open(head((i+1)+' / '+D.length,i,D.length)+'<div class="gq">'+x.q+'</div><div class="num"><input readonly value="'+v+'" placeholder="?"><span>'+x.u+'</span></div>'+(res!=null?'<div class="fb">'+(res?'✅ To‘g‘ri':'❌ To‘g‘ri javob: '+x.a+' '+x.u)+(x.s?' · 📚 '+x.s:'')+'</div><button class="go" onclick="nn()">Keyingi</button>':'<div class="kp">'+[1,2,3,4,5,6,7,8,9,'⌫',0,'✓'].map(k=>'<button onclick="nk(\''+k+'\')">'+k+'</button>').join('')+'</div>'))};
+ window.nk=k=>{if(k==='⌫')v=v.slice(0,-1);else if(k==='✓'){if(!v)return;const ok=Number(v)===D[i].a;if(ok)S.ok++;return draw(ok)}else if(v.length<4)v+=k;draw()};window.nn=()=>{i++;v='';i<D.length?draw():finish()};draw()}
+// 9) Kadrlar bo'limi: 3 qadamli kazus
+function kadr(D){S.n=D.steps.length;let i=0;
+ const draw=(pk)=>{const x=D.steps[i];open(head('Qadam '+(i+1)+' / 3',i,3)+(i===0?'<div class="fb" style="margin-top:4px">🗂 <b>'+D.title+'</b><br>'+D.intro+'</div>':'')+'<div class="gq">'+x.q+'</div>'+x.o.map((o,j)=>'<button class="opt '+(pk!=null?(j===x.c?'ok':j===pk?'no':''):'')+'" onclick="'+(pk!=null?'':'kp2('+j+')')+'">'+o+'</button>').join('')+(pk!=null?'<button class="go" onclick="kn()">'+(i<2?'Keyingi qadam':'Ishni yopish')+'</button>':''))};
+ window.kp2=j=>{if(j===D.steps[i].c)S.ok++;draw(j)};window.kn=()=>{i++;i<3?draw():finish()};draw()}
+paint();
+</script>
+</body></html>

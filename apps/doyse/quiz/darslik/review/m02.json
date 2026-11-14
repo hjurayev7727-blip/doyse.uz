@@ -1,0 +1,43 @@
+{
+ "bad": [
+  {
+   "id": "d7b4151f4",
+   "act": "fix",
+   "cat": "maxsus",
+   "why": "Kalitni Maxsus qism moddasi (110-m.) sanksiyasidagi jazo turlari soni hal qiladi. Savol endi Umumiy qism instituti bo‘lgan sanksiya turini tekshiradi.",
+   "q": "Qiynash uchun normada sudga jarima, majburiy jamoat ishlari, axloq tuzatish ishlari, ozodlikni cheklash yoki ozodlikdan mahrum qilishdan birini tanlash imkoni berilgan. Bu qaysi sanksiya turi?",
+   "o": [
+    "Alternativ sanksiya",
+    "Nisbiy muayyan sanksiya",
+    "Mutlaq-muayyan sanksiya",
+    "Havolaki sanksiya"
+   ],
+   "e": "Ikki yoki undan ortiq jazo turini nazarda tutib, jazoni individuallashtirish imkonini beruvchi sanksiya alternativ sanksiyadir. Nisbiy muayyan sanksiyada esa bitta jazo turi bo‘ladi.",
+   "s": "",
+   "f": "",
+   "b": ""
+  },
+  {
+   "id": "da96033f8",
+   "act": "fix",
+   "cat": "maxsus",
+   "why": "Kalit faqat Maxsus qism moddasi raqamini (209-m.) bilishga tayanadi. Savol Umumiy qism mavzusidagi dispozitsiya turini tekshiradigan qilib qayta yozildi.",
+   "q": "Normada mansab soxtakorligi nomlanibgina qolmay, uning belgilari (soxta yozuv kiritish, hujjatni qalbakilashtirish, jiddiy zarar) sanab berilgan. Bu qaysi dispozitsiya?",
+   "o": [
+    "Tasvirlov dispozitsiya",
+    "Oddiy dispozitsiya",
+    "Blanket dispozitsiya",
+    "Havolaki dispozitsiya"
+   ],
+   "e": "Tasvirlov dispozitsiya qilmishni jinoiy deb tavsiflovchi belgilar majmuini ko‘rsatadi (209-m. 1-q.). Oddiy dispozitsiyada esa faqat jinoyatning nomi beriladi.",
+   "s": "",
+   "f": "",
+   "b": ""
+  }
+ ],
+ "calc": [
+  "q12geq5k",
+  "q1lfre67",
+  "df4febd36"
+ ]
+}

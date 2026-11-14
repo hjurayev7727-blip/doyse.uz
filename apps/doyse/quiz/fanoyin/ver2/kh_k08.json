@@ -1,0 +1,889 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif: 2-, 3-, 4-, 5- va 6-kartalar «A. …» formatiga keltirildi, ya’ni bosh harf bilan boshlanadi. 2) tasnif: toifalar aniqlashtirildi. 31-modda bo‘yicha cheklov ham qonunga, ham sud qaroriga asoslanadi, shuning uchun 0- va 1-toifalar o‘rtasidagi noaniqlik bartaraf etildi. 3) tasnif: 4-karta izohi 33-moddadagi aniq maqsadga moslandi — davlat sirlarining oshkor etilishining oldini olish. 4) duel 2 almashtirildi. Avvalgi savolda stem javobni ochib qo‘ygan («Qiynoq…» → «Qiynoqlarga…»), juft 2 dagi manba qatori ham javobni ko‘rsatgan, qiynoq ta’rifi esa juft 2 da takrorlangan. O‘rniga «Miranda qoidasi» bo‘yicha sukut saqlash huquqi haqida yangi savol berildi. 5) duel 7: to‘g‘ri variant eng uzun bo‘lib ajralib turardi, shuning uchun variantlar uzunligi tenglashtirildi. 6) duel 8 almashtirildi. «Mulkiy holatidan qat’i nazar» iborasining Konstitutsiya 29-moddasida aynan borligi tasdiqlanmagan, savol 1-qismdagi davlat hisobidan advokat haqi savoliga yaqin edi, «Faqat …dan qat’i nazar» variantlari esa mantiqsiz edi. O‘rniga yashash huquqining vujudga kelish payti haqida savol berildi.\noyin: 1) boron: 2-savol (qamoqqa olish faqat sud qarori bilan) mos dagi «Habeas corpus» bilan bir xil faktni takrorlagani uchun Internetdan foydalanish shart-sharoiti (33-m.) haqidagi savol bilan almashtirildi. 7-savol («Miranda qoidasi») 1-qism juftidagi «Ushlanganga sukut saqlash va advokat huquqi tushuntirildi» bandini takrorlagani uchun axborot huquqini cheklash maqsadi (33-m.) haqidagi savolga almashtirildi. 10-savol (yashash huquqi tug‘ilish bilan vujudga keladi) 1-qismdagi «Yashash huquqi» atamasi ta’rifini takrorlagani uchun Qiynoqlarga qarshi qo‘mita misoli haqidagi savolga almashtirildi. 8-savol variantidagi «mansabdorlarga» so‘zi «mansabdor shaxslarga» deb aniqlashtirildi. 2) juft: 3-to‘plam (IHUD 13, Pakt 19, Qiynoqlarga qarshi konvensiya) 1-qismdagi xalqaro hujjatlar to‘plamini takrorlagani, o‘ng ustunda ham format aralashib ketgani uchun yangi «Huquq ↔ Konstitutsiya moddasi» to‘plami (26, 31, 27-m.) bilan almashtirildi; bu moddalar 1-qismda ishlatilmagan. 1-to‘plamda hokimlik qarorini tanqid qilish vaziyati 1-qism syujetidagi B.T. savolini takrorlagani uchun almashtirildi. «Izlab topdi» so‘zi javobni (Axborot izlash huquqi) ochib qo‘ygani uchun boshqacha ifodalandi. 3) mos: «Habeas corpus» 1-qism juftidagi «Ushlab turish muddati faqat sud qarori bilan uzaytirildi» bandini takrorlagani uchun ilgari ishlatilmagan «Universallik» atamasi bilan almashtirildi. 4) tasnif: T kartasi (tarjimon) boron 3-savolini takrorlagani uchun sukut saqlash haqidagi kartaga almashtirildi. Y kartasi (otasi sudlangani uchun rad etish) 1-qismdagi ikki kazusni takrorlagani uchun mahkumning o‘z ishidagi hujjatlar bilan tanishishi (34-m.) haqidagi kartaga almashtirildi. K kartasi 1-qism jufti bilan deyarli bir xil bo‘lgani uchun qayta ifodalandi.\nsyujet: 1) 6-savol: «qamoqdagi S.O.ning qamoqda saqlash muddati» takrori olib tashlandi. 2) 7-savol: stemdagi «Konvensiya bo‘yicha» olib tashlandi, chunki asos savol matnida yozilmaydi; manba s qatorida qoldi. 3) 8-savol: «Konvensiya ta’rifi bo‘yicha» o‘rniga «Qiynoq ta’rifiga ko‘ra» yozildi. 4) 11-savol izohi: Konstitutsiyaning 33-moddasida «davlat xavfsizligi» emas, «jamoat xavfsizligi, jamoat tartibi» asoslari bor; izoh normaga moslandi. 5) 12-savol: stemdagi «Xalqaro paktning 19-moddasidagi» olib tashlandi, chunki asos savolda ko‘rsatilmaydi; s qatori o‘zgarmadi. Qolgan qismlar to‘g‘ri: kalitlar 2023-yilgi tahrirdagi 25–28, 31–33, 35-moddalar va Konvensiyaning 1-moddasiga mos, son va uzunlik talablari bajarilgan.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatdagi huquqni cheklash qanday asosda mumkin?",
+     "cats": [
+      "Qonun asosida va faqat sud qarori bilan cheklanadi",
+      "Qonunda belgilangan hollarda cheklanadi, sud qarori shart emas",
+      "Hech qanday asosda cheklanmaydi"
+     ],
+     "cards": [
+      {
+       "t": "B. ushlanganiga ikki sutka to‘lmoqda; tergovchi uni yana besh kun saqlab turmoqchi.",
+       "c": 0,
+       "e": "Ushlab turish 48 soatdan oshishi, qamoqqa olish yoki uning muddatini uzaytirish faqat sud qarori bilan mumkin.",
+       "s": "Konstitutsiya 27-m."
+      },
+      {
+       "t": "K. gumon qilinuvchi sifatida tekshirilmoqda; tergov organi uning telefon so‘zlashuvlarini eshitishni boshlamoqchi.",
+       "c": 0,
+       "e": "Yozishmalar va telefon so‘zlashuvlari sirini cheklashga faqat qonunga muvofiq va sud qarori asosida yo‘l qo‘yiladi.",
+       "s": "Konstitutsiya 31-m."
+      },
+      {
+       "t": "D. yashaydigan tumanda karantin e’lon qilindi; tumanga kirish va undan chiqish belgilangan tartibda vaqtincha to‘xtatildi.",
+       "c": 1,
+       "e": "Erkin harakatlanish huquqi qonunda belgilangan hollarda cheklanishi mumkin; bunday cheklov uchun alohida sud qarori talab etilmaydi.",
+       "s": "Konstitutsiya 32-m."
+      },
+      {
+       "t": "E. davlat sirini tashkil etuvchi ma’lumotni ijtimoiy tarmoqqa joylamoqchi edi, ammo bu qonun bilan taqiqlangan.",
+       "c": 1,
+       "e": "Axborot tarqatish huquqi davlat sirlarining oshkor etilishining oldini olish maqsadida qonun bilan cheklanishi mumkin; sud qarori talab etilmaydi.",
+       "s": "Konstitutsiya 33-m."
+      },
+      {
+       "t": "F. portlash tayyorlashda gumon qilinmoqda; tergovchi tezroq ma’lumot olish uchun unga qattiq azob bermoqchi.",
+       "c": 2,
+       "e": "Qiynoq taqiqi mutlaq: favqulodda vaziyat ham, jamoat xavfsizligi ham qasddan kuchli azob berishni oqlamaydi.",
+       "s": "Konstitutsiya 26-m."
+      },
+      {
+       "t": "G. boshchiligidagi deputatlar guruhi og‘ir jinoyatlar uchun o‘lim jazosini oddiy qonun bilan qayta joriy etishni taklif qildi.",
+       "c": 2,
+       "e": "O‘lim jazosi Konstitutsiya darajasida taqiqlangan, shu bois uni hech qanday qonun bilan joriy etib bo‘lmaydi.",
+       "s": "Konstitutsiya 25-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Konstitutsiyaviy kafolatni tegishli modda bilan moslang",
+     "pairs": [
+      [
+       "Malakali yuridik yordam, himoyachi va tarjimon xizmati",
+       "29-modda"
+      ],
+      [
+       "Rasmiy e’lon qilinmagan qonun asosida hukm qilinmaslik",
+       "30-modda"
+      ],
+      [
+       "Yozishmalar va telefon so‘zlashuvlari sirining himoyasi",
+       "31-modda"
+      ],
+      [
+       "Inson sha’ni daxlsizligi va qiynoqning taqiqlanishi",
+       "26-modda"
+      ]
+     ],
+     "e": "26–31-moddalar shaxsning sha’ni, sud jarayonidagi himoyasi va shaxsiy hayot sirini kafolatlaydi; har bir modda alohida kafolat guruhini mustahkamlaydi.",
+     "s": ""
+    },
+    {
+     "title": "Qiynoq ta’rifidagi belgini uning mazmuni bilan moslang",
+     "pairs": [
+      [
+       "Mansabdor shaxs yoki uning roziligi bilan harakat qilgan shaxs",
+       "Maxsus sub’ekt"
+      ],
+      [
+       "Ma’lumot, iqror olish, jazolash yoki qo‘rqitish uchun",
+       "Aniq maqsad"
+      ],
+      [
+       "Og‘riq ataylab, ongli ravishda yetkaziladi",
+       "Qasddan sodir etish"
+      ],
+      [
+       "Jismoniy yoki ruhiy og‘riqning kuchli darajasi",
+       "Azobning jiddiyligi"
+      ]
+     ],
+     "e": "Konvensiya qiynoqni maxsus sub’ekt, qasd, kuchli azob va aniq maqsad belgilari orqali ta’riflaydi; birortasi bo‘lmasa, qilmish boshqa shafqatsiz muomala deb baholanishi mumkin.",
+     "s": "Qiynoqlarga qarshi konvensiya 1-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Barcha insonlar bir xil darajada inson huquqlariga ega ekanini shaxsiy huquqlarning qaysi xususiyati ifodalaydi?",
+     "o": [
+      "Universallik",
+      "Bo‘linmaslik",
+      "O‘zaro bog‘liqlik",
+      "Ajralmaslik"
+     ],
+     "c": 0,
+     "e": "Universallik huquqlar hamma uchun bir xil darajada mavjudligini bildiradi; bo‘linmaslik va o‘zaro bog‘liqlik huquqlar o‘rtasidagi aloqani tavsiflaydi.",
+     "s": ""
+    },
+    {
+     "q": "«Miranda qoidasi»ga ko‘ra ushlangan shaxsga qaysi huquqi albatta tushuntirilishi lozim?",
+     "o": [
+      "Sukut saqlash huquqi",
+      "Saylovda ovoz berish huquqi",
+      "Mulkni meros qoldirish huquqi",
+      "Davlat xizmatiga kirish huquqi"
+     ],
+     "c": 0,
+     "e": "Miranda qoidasi ushlanganga sukut saqlash, o‘ziga qarshi guvohlik bermaslik va malakali yuridik yordam olish huquqlarini tushuntirishni talab qiladi.",
+     "s": ""
+    },
+    {
+     "q": "Qiynoqlarga qarshi qo‘mita amaliyotida qaysi harakat qadr-qimmatni kamsituvchi muomala misoli sifatida keltirilgan?",
+     "o": [
+      "Mahbuslarni muntazam yechintirib ko‘zdan kechirish",
+      "Mahbusga har kuni toza havoda sayr qilishni ta’minlash",
+      "Mahbusga yaqinlari bilan uchrashuv tashkil etish",
+      "Mahbusni rejali tibbiy ko‘rikdan o‘tkazish"
+     ],
+     "c": 0,
+     "e": "Qo‘mita muntazam yechintirib tekshirish, uzoq yolg‘iz qamash va kamsituvchi belgilarni majburan taqishni shaxsni «buyum»ga aylantiruvchi muomala deb biladi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra davlat axborot erkinligini ta’minlash uchun qaysi tarmoqdan foydalanishga shart-sharoit yaratadi?",
+     "o": [
+      "Internet jahon axborot tarmog‘i",
+      "Faqat davlat televideniyesi",
+      "Idoraviy yopiq tarmoqlar",
+      "Faqat bosma matbuot tizimi"
+     ],
+     "c": 0,
+     "e": "Yangi tahrirdagi Konstitutsiya davlat zimmasiga Internet jahon axborot tarmog‘idan foydalanish uchun shart-sharoit yaratish majburiyatini yuklagan.",
+     "s": "Konstitutsiya 33-m."
+    },
+    {
+     "q": "Axborotni izlash, olish va tarqatish huquqi qanday tartibda cheklanishi mumkin?",
+     "o": [
+      "Qonun bilan, xavfsizlik va tartib maqsadida",
+      "Hokim farmoyishi bilan, istalgan maqsadda",
+      "Vazirlik buyrug‘i bilan, siyosiy maqsadda",
+      "Hech qanday holatda cheklab bo‘lmaydi"
+     ],
+     "c": 0,
+     "e": "Axborot huquqini cheklash faqat qonun bilan va davlat xavfsizligi, jamoat tartibi, boshqalarning huquqlarini himoya qilish kabi maqsadlarda mumkin.",
+     "s": "Konstitutsiya 33-m."
+    },
+    {
+     "q": "Din va e’tiqodni jamoatchilik oldida namoyon etish erkinligiga nisbatan qaysi qoida amal qiladi?",
+     "o": [
+      "Legitim sabablar asosida cheklanishi mumkin",
+      "Mutlaq bo‘lib, hech qachon cheklanmaydi",
+      "Faqat maxsus ruxsatnoma bilan amalga oshadi",
+      "Faqat fuqarolarga tegishli bo‘ladi"
+     ],
+     "c": 0,
+     "e": "Ichki e’tiqodni shakllantirish (forum internum) mutlaq himoyalangan, uni tashqi namoyon etish esa legitim sabablar bilan cheklanishi mumkin.",
+     "s": "FSHP 18-m."
+    },
+    {
+     "q": "Xalqaro paktga ko‘ra davlat hududini erkin tark etish huquqi kimlarga tegishli?",
+     "o": [
+      "Har kimga, hatto vaqtincha noqonuniy turganga",
+      "Faqat shu davlat fuqarolari va ularning oilasiga",
+      "Faqat doimiy yashash ruxsatnomasi bor shaxslarga",
+      "Faqat qonuniy turgan chet el fuqarolariga"
+     ],
+     "c": 0,
+     "e": "Pakt bo‘yicha fuqaro, chet ellik va hatto hududda vaqtincha noqonuniy yashayotgan shaxs ham davlat hududini erkin tark etish huquqiga ega.",
+     "s": "FSHP 12-m."
+    },
+    {
+     "q": "Yashash huquqi qaysi paytdan boshlab vujudga keladigan huquq sifatida ta’riflanadi?",
+     "o": [
+      "Inson tug‘ilgan paytdan",
+      "Voyaga yetgan paytdan",
+      "Pasport olgan paytdan",
+      "Fuqarolikka qabul qilingan paytdan"
+     ],
+     "c": 0,
+     "e": "Yashash huquqi inson tug‘ilishi bilan vujudga keladi, uning biologik mavjudligini ta’minlaydi va davlat tomonidan muhofaza etiladi.",
+     "s": ""
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Konstitutsiyaga ko‘ra inson hayotiga suiqasd qilish qanday baholanadi?",
+     "o": [
+      "Eng og‘ir jinoyat",
+      "Ma’muriy huquqbuzarlik",
+      "O‘rtacha og‘ir jinoyat",
+      "Intizomiy nojo‘ya xatti-harakat"
+     ],
+     "e": "Konstitutsiya yashash huquqini ajralmas deb e’lon qilib, inson hayotiga suiqasd qilishni eng og‘ir jinoyat sifatida baholaydi.",
+     "s": "Konstitutsiya 25-m."
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra Internet jahon axborot tarmog‘idan foydalanish uchun shart-sharoitlarni kim yaratadi?",
+     "o": [
+      "Davlat",
+      "Xususiy provayderlar",
+      "Xalqaro tashkilotlar",
+      "Fuqarolar yig‘inlari"
+     ],
+     "e": "Konstitutsiya davlat zimmasiga Internet jahon axborot tarmog‘idan foydalanish uchun shart-sharoit yaratish majburiyatini yuklagan.",
+     "s": "Konstitutsiya 33-m."
+    },
+    {
+     "q": "Sud ishi yuritilayotgan tilni bilmaydigan shaxs qanday xizmatdan foydalanish huquqiga ega?",
+     "o": [
+      "Tarjimon xizmatidan",
+      "Notarius xizmatidan",
+      "Ekspert xizmatidan",
+      "Mediator xizmatidan"
+     ],
+     "e": "Tilni bilmaslik himoya huquqini amalga oshirishga to‘sqinlik qilmasligi uchun shaxsga tarjimon yordami kafolatlanadi.",
+     "s": "Konstitutsiya 29-m."
+    },
+    {
+     "q": "Qonunni buzgan holda olingan dalillar odil sudlovda qanday maqomga ega?",
+     "o": [
+      "Yo‘l qo‘yib bo‘lmaydigan dalil",
+      "Qo‘shimcha dalil",
+      "Bilvosita dalil",
+      "Sud ixtiyoriga ko‘ra dalil"
+     ],
+     "e": "Qonunni buzib olingan dalillar ish bo‘yicha qaror qabul qilishda foydalanilmaydi; bu qiynoq va bosimga qarshi muhim kafolatdir.",
+     "s": "Konstitutsiya 29-m. 4-q."
+    },
+    {
+     "q": "Uy-joyga unda yashovchilarning xohishiga qarshi kirishga qachon yo‘l qo‘yiladi?",
+     "o": [
+      "Qonunda nazarda tutilgan hollarda",
+      "Mahalla raisining yozma ruxsati bilan",
+      "Qo‘shnilarning jamoaviy talabi bilan",
+      "Har qanday ma’muriy tekshiruvda"
+     ],
+     "e": "Uy-joy daxlsizligi shaxsiy hayotning tarkibiy qismi; unga kirish va tintuv faqat qonunda belgilangan asos va tartibda mumkin.",
+     "s": "Konstitutsiya 31-m."
+    },
+    {
+     "q": "Mamlakat bo‘ylab erkin harakatlanish va yashash joyini tanlash huquqi kimga tegishli?",
+     "o": [
+      "Hududda qonuniy turgan har kimga",
+      "Faqat O‘zbekiston fuqarolariga",
+      "Faqat doimiy ro‘yxatdagilarga",
+      "Faqat voyaga yetgan fuqarolarga"
+     ],
+     "e": "Bu huquq fuqarolikka emas, hududda qonuniy asosda bo‘lishga bog‘langan; cheklovlar faqat qonunda belgilanadi.",
+     "s": "Konstitutsiya 32-m."
+    },
+    {
+     "q": "Axborot izlash va tarqatish huquqi qaysi maqsadda qonun bilan cheklanishi mumkin?",
+     "o": [
+      "Jamoat tartibini ta’minlash uchun",
+      "Mansabdor obro‘sini himoya qilish uchun",
+      "Hokimiyat tanqidining oldini olish uchun",
+      "Idora ish rejasini bajarish uchun"
+     ],
+     "e": "Axborot huquqi faqat qonunga muvofiq, konstitutsiyaviy tuzum, jamoat xavfsizligi va tartibi, boshqalar huquqlarini himoya qilish uchun zarur doirada cheklanadi.",
+     "s": "Konstitutsiya 33-m."
+    },
+    {
+     "q": "Shaxsga uning huquqlariga daxldor hujjatlar bilan tanishish imkonini berish majburiyati kimga yuklangan?",
+     "o": [
+      "Davlat organlari va mansabdor shaxslarga",
+      "Faqat advokatlik tuzilmalariga",
+      "Faqat ommaviy axborot vositalariga",
+      "Faqat nodavlat tashkilotlarga"
+     ],
+     "e": "Davlat organlari va tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ularning mansabdor shaxslari bu imkoniyatni ta’minlashi shart.",
+     "s": "Konstitutsiya 34-m."
+    },
+    {
+     "q": "Insonlar qadr-qimmati va huquqlarida bir-biridan farqlanmasligini shaxsiy huquqlarning qaysi xususiyati ifodalaydi?",
+     "o": [
+      "Tenglik",
+      "Bo‘linmaslik",
+      "O‘zaro bog‘liqlik",
+      "Ajralmaslik"
+     ],
+     "e": "Tenglik barcha insonlar qadr-qimmati va huquqlarida teng ekanini anglatadi; bo‘linmaslik va o‘zaro bog‘liqlik huquqlar orasidagi aloqani bildiradi.",
+     "s": ""
+    },
+    {
+     "q": "Qiynoqlarga qarshi qo‘mita qaysi harakatni qadr-qimmatni kamsituvchi muomala misoli deb biladi?",
+     "o": [
+      "Muntazam yechintirib tekshirish",
+      "Xat yozishga ruxsat berish",
+      "Tibbiy ko‘rikdan o‘tkazish",
+      "Oila bilan uchrashuvga ruxsat berish"
+     ],
+     "e": "Qo‘mita 7 kundan ortiq yolg‘iz qamash, muntazam yechintirib tekshirish va kamsituvchi belgi taqishga majburlashni shunday muomala deb biladi.",
+     "s": ""
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vaziyatni unda amalga oshirilayotgan huquq bilan moslang",
+     "pairs": [
+      [
+       "Bloger ijtimoiy muammo haqida fikrini e’lon qildi",
+       "So‘z erkinligi"
+      ],
+      [
+       "Talaba internetdan qonun loyihasi matnini topib o‘qidi",
+       "Axborot izlash huquqi"
+      ],
+      [
+       "Dindor bo‘lmagan xodim diniy marosimdan voz kechdi",
+       "Vijdon erkinligi"
+      ]
+     ]
+    },
+    {
+     "title": "Shaxsiy hayot daxlsizligining tarkibiy qismini moslang",
+     "pairs": [
+      [
+       "Er-xotin munosabati tafsiloti oshkor qilinmaydi",
+       "Oilaviy sir"
+      ],
+      [
+       "Elektron pochta xatlari sudsiz o‘qilmaydi",
+       "Yozishmalar siri"
+      ],
+      [
+       "Pasport va biometrik ma’lumotlar maxfiy saqlanadi",
+       "Shaxsga doir ma’lumotlar"
+      ]
+     ]
+    },
+    {
+     "title": "Huquqni Konstitutsiya moddasi bilan moslang",
+     "pairs": [
+      [
+       "Inson sha’ni va qadr-qimmatining daxlsizligi",
+       "26-modda"
+      ],
+      [
+       "Shaxsiy va oilaviy sirga ega bo‘lish huquqi",
+       "31-modda"
+      ],
+      [
+       "Erkinlik va shaxsiy daxlsizlik huquqi",
+       "27-modda"
+      ]
+     ]
+    },
+    {
+     "title": "Ta’rifni atama bilan moslang",
+     "pairs": [
+      [
+       "Ongni tozalash orqali e’tiqodga aralashuv",
+       "Indoktrinatsiya"
+      ],
+      [
+       "Chet davlatga doimiy yoki vaqtincha ko‘chib ketish",
+       "Emigratsiya"
+      ],
+      [
+       "Uy-joyni qonun asosida majburan tekshirish",
+       "Tintuv"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Universallik",
+     "b": "Barchaning inson huquqlariga bir xil darajada ega bo‘lishi",
+     "s": ""
+    },
+    {
+     "a": "Aybsizlik prezumpsiyasi",
+     "b": "Hukm kuchga kirguncha shaxsni jinoyatchi sanamaslik qoidasi",
+     "s": "Konstitutsiya 28-m."
+    },
+    {
+     "a": "Malakali yuridik yordam",
+     "b": "Advokatning professional huquqiy ko‘magi",
+     "s": "Konstitutsiya 29-m."
+    },
+    {
+     "a": "Oqlov hukmi",
+     "b": "Ayb isbotlanmaganda sud shaxsni aybsiz deb topuvchi qaror",
+     "s": ""
+    },
+    {
+     "a": "Apatrid",
+     "b": "Hech qaysi davlat fuqaroligiga ega bo‘lmagan shaxs",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Konstitutsiyaviy kafolat jinoiy jarayonning qaysi bosqichida namoyon bo‘lmoqda?",
+     "cats": [
+      "Ushlash va ushlab turish chog‘ida",
+      "Sud muhokamasida",
+      "Hukm kuchga kirgandan keyin"
+     ],
+     "cards": [
+      {
+       "t": "K. bo‘limga olib kelingach, unga ushlash sababi va huquqlari u yaxshi tushunadigan tilda izohlab berildi.",
+       "c": 0,
+       "e": "Ushlash paytidayoq shaxsga huquqlari va ushlash asoslari tushunarli tilda tushuntirilishi shart.",
+       "s": "Konstitutsiya 27-m."
+      },
+      {
+       "t": "M. ushlab turilgach, sud qarori olinmagani uchun 48 soat tugashidan oldin ozod qilindi.",
+       "c": 0,
+       "e": "Sud qarorisiz ushlab turish 48 soatdan oshmasligi kerak; qaror bo‘lmasa, shaxs ozod qilinadi.",
+       "s": "Konstitutsiya 27-m."
+      },
+      {
+       "t": "R. ushlangan zahoti o‘zi tanlagan advokat bilan uchrashish imkoniga ega bo‘ldi.",
+       "c": 0,
+       "e": "Himoyachi yordamidan foydalanish huquqi sudda emas, ushlangan paytdan e’tiboran amal qiladi.",
+       "s": "Konstitutsiya 29-m."
+      },
+      {
+       "t": "Sud majlisida S.ga qarshi dalillarni ayblovchi taqdim etdi, undan aybsizligini isbotlash talab qilinmadi.",
+       "c": 1,
+       "e": "Sud muhokamasida isbotlash yuki ayblov tarafida bo‘ladi, sudlanuvchi aybsizligini isbotlashga majbur emas.",
+       "s": "Konstitutsiya 28-m."
+      },
+      {
+       "t": "T. sud majlisida savollarga javob bermay sukut saqlashni tanladi, sud buni aybiga dalil deb hisoblamadi.",
+       "c": 1,
+       "e": "Sudlanuvchi istalgan vaqtda sukut saqlashga haqli; bu huquqdan foydalanish aybni tasdiqlovchi dalil sifatida baholanmaydi.",
+       "s": "Konstitutsiya 28-m."
+      },
+      {
+       "t": "U.ga qarshi yagona dalil uning iqrori bo‘lgani sababli sud oqlov hukmi chiqardi.",
+       "c": 1,
+       "e": "Aybni tan olish yagona dalil bo‘lsa, sud shaxsni aybdor deb topa olmaydi — bu masala sud muhokamasida hal bo‘ladi.",
+       "s": "Konstitutsiya 28-m."
+      },
+      {
+       "t": "Sud V.ning ishini ochiq majlisda ko‘rdi va ayb oshkora tarzda isbotlandi.",
+       "c": 1,
+       "e": "Ayb qonuniy tartibda, oshkora sud muhokamasida isbotlanmaguncha shaxs aybsiz hisoblanadi.",
+       "s": "Konstitutsiya 28-m."
+      },
+      {
+       "t": "X. jazo o‘tayotgan muassasada unga insoniy muomala qilinib, qadr-qimmatini kamsituvchi choralar qo‘llanmadi.",
+       "c": 2,
+       "e": "Ozodlikdan mahrum etilgan shaxs ham insoniy muomala va qadr-qimmati hurmat qilinishi huquqini saqlab qoladi.",
+       "s": "Konstitutsiya 28-m. 6-q."
+      },
+      {
+       "t": "Y. jazo muassasasida turib, o‘z ishidagi sud qarorlari nusxasi bilan tanishishni so‘radi va unga imkon berildi.",
+       "c": 2,
+       "e": "Davlat organlari shaxsga uning huquqlariga daxldor hujjatlar bilan tanishish imkonini berishi shart; mahkum ham bu huquqdan mahrum emas.",
+       "s": "Konstitutsiya 34-m."
+      },
+      {
+       "t": "Z. o‘g‘irlik uchun jazosini o‘tab chiqqach, ayni o‘sha qilmish uchun qayta javobgarlikka tortilmadi.",
+       "c": 2,
+       "e": "Hech kim ayni bir jinoyat uchun ikki marta jinoiy javobgarlikka tortilishi mumkin emas; kafolat hukmdan keyin ham amal qiladi.",
+       "s": "Konstitutsiya 30-m."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Konstitutsiyada inson hayotiga suiqasd qilish qanday baholangan?",
+    "o": [
+     "Og‘ir ma’muriy huquqbuzarlik",
+     "Eng og‘ir jinoyat",
+     "Fuqarolik-huquqiy delikt",
+     "O‘rtacha og‘irlikdagi jinoyat"
+    ],
+    "c": 1,
+    "e": "Yashash huquqi har bir insonning ajralmas huquqi deb e’lon qilingan. Inson hayotiga suiqasd qilish eng og‘ir jinoyat ekani qat’iy belgilangan.",
+    "s": "Konstitutsiya 25-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Vijdon erkinligi Konstitutsiyaning qaysi moddasida kafolatlangan?",
+    "o": [
+     "31-modda",
+     "33-modda",
+     "35-modda",
+     "37-modda"
+    ],
+    "c": 2,
+    "e": "Vijdon erkinligi 35-moddada kafolatlangan: har kim xohlagan dinga e’tiqod qilishi yoki hech biriga e’tiqod qilmasligi mumkin. 33-modda esa so‘z erkinligiga bag‘ishlangan.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Yashash huquqi insonda qachondan vujudga keladi?",
+    "o": [
+     "Tug‘ilishi bilan",
+     "Voyaga yetishi bilan",
+     "Fuqarolikni olishi bilan",
+     "Shaxsini tasdiqlovchi hujjat olishi bilan"
+    ],
+    "c": 0,
+    "e": "Yashash huquqi insonning tug‘ilishi bilan vujudga keladi. U insonning biologik mavjudligini ta’minlaydi va davlat tomonidan muhofaza etiladi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Uy-joy daxlsizligi qaysi kengroq huquqning tarkibiy qismi hisoblanadi?",
+    "o": [
+     "Erkin harakatlanish huquqi",
+     "Vijdon erkinligi",
+     "Hujjatlar bilan tanishish huquqi",
+     "Shaxsiy hayot daxlsizligi"
+    ],
+    "c": 3,
+    "e": "Uy-joy daxlsizligi shaxsiy hayot daxlsizligining bir qismidir. U yozishmalar va xabarlar siri bilan birga bir moddada himoya qilinadi.",
+    "s": "Konstitutsiya 31-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Quyidagilardan qaysi biri «Miranda qoidasi» talablariga kirmaydi?",
+    "o": [
+     "Ushlanganga ushlash asoslarini tushuntirish",
+     "Sukut saqlash huquqini ma’lum qilish",
+     "So‘roqdan oldin iqror xati yozishga undash",
+     "Advokat yordamiga haqli ekanini bildirish"
+    ],
+    "c": 2,
+    "e": "Qoida, aksincha, shaxsni o‘ziga qarshi guvohlik berishga majburlashdan himoya qiladi. U huquqlar, asoslar, sukut saqlash va advokat haqida xabardor qilishni talab etadi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Shaxsning huquq va manfaatlariga daxldor hujjatlar bilan tanishishiga imkon yaratish majburiyati kimlar zimmasiga yuklangan?",
+    "o": [
+     "Faqat sud va prokuratura organlari, boshqa idoralar emas",
+     "Davlat organlari, fuqarolar yig‘inlari va mansabdor shaxslar",
+     "Faqat ish yuritayotgan tergov yoki surishtiruv organi",
+     "Faqat shaxs ishlaydigan tashkilot rahbariyati"
+    ],
+    "c": 1,
+    "e": "Bu majburiyat keng doiraga — davlat organlari va tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ularning mansabdor shaxslariga yuklangan.",
+    "s": "Konstitutsiya 34-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Sud ishi yuritilayotgan tilni bilmaydigan ayblanuvchiga Konstitutsiya qaysi kafolatni beradi?",
+    "o": [
+     "Tarjimon xizmatidan foydalanish huquqi",
+     "Ishni boshqa davlat sudiga o‘tkazish huquqi",
+     "Sud majlisida ishtirok etmaslik majburiyati",
+     "Javobgarlikdan avtomatik ozod bo‘lish"
+    ],
+    "c": 0,
+    "e": "Malakali yuridik yordam va himoya bilan bir qatorda tarjimon xizmatidan foydalanish ham kafolatlanadi. Til bilmaslik himoya huquqini cheklamasligi lozim.",
+    "s": "Konstitutsiya 29-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra shaxs o‘zi haqida qonunga xilof yo‘l bilan to‘plangan ma’lumotlarga nisbatan nimani talab qilishga haqli?",
+    "o": [
+     "Faqat ularning arxivga o‘tkazilishini",
+     "Faqat tovon to‘lanishini",
+     "Oshkor qilmaslik haqida tilxat olishni",
+     "Ularning yo‘q qilinishini"
+    ],
+    "c": 3,
+    "e": "Har kim shaxsga oid ma’lumotlari himoya qilinishini talab qila oladi. U noto‘g‘ri ma’lumot tuzatilishini va qonunga xilof to‘plangan ma’lumot yo‘q qilinishini ham talab qilishga haqli.",
+    "s": "Konstitutsiya 31-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Ayblanuvchi so‘roqda sukut saqladi, tergovchi esa buni bilvosita aybga iqrorlik deb baholadi. Bu yondashuv to‘g‘rimi?",
+    "o": [
+     "Ha, sukut aybni bilvosita tasdiqlaydi",
+     "Ha, agar boshqa dalil topilmasa",
+     "Yo‘q, aybsizlikni isbotlash shart emas",
+     "Yo‘q, faqat advokat ishtirok etmasa"
+    ],
+    "c": 2,
+    "e": "Ayblanuvchi o‘z aybsizligini isbotlashga majbur emas va istalgan paytda sukut saqlashi mumkin. Shu sababli sukut aybga dalil sifatida baholanmaydi.",
+    "s": "Konstitutsiya 28-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Shaxsiy huquqlar davlat tomonidan in’om etiladi, shu sababli davlat ularni istalgan paytda bekor qilishi mumkin.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Shaxsiy huquqlar tabiiy va ajralmasdir: ular davlat tomonidan berilmaydi, davlat ularni tan olishi va himoya qilishi shart. Ular faqat qonun asosida cheklanishi mumkin.",
+    "s": "Konstitutsiya 19-m.; Konstitutsiya 21-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Konstitutsiya faqat qog‘oz xatlar sirini himoya qiladi, telefon so‘zlashuvlari bu himoyaga kirmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Yozishmalar bilan bir qatorda telefon so‘zlashuvlari, pochta va boshqa xabarlar siri ham himoyalanadi. Bu huquqni cheklash faqat qonun va sud qarori asosida mumkin.",
+    "s": "Konstitutsiya 31-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Yashash huquqi urush yoki favqulodda holat davrida ham cheklanishi mumkin emas.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Yashash huquqi mutlaq xarakterga ega: favqulodda holatda ham undan chekinishga yo‘l qo‘yilmaydi. O‘lim jazosi esa Konstitutsiya darajasida taqiqlangan.",
+    "s": "FSHP 4-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Shaxsning jinoyat sodir etgani ham uning sha’ni va qadr-qimmatini kamsitish uchun asos bo‘la olmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Hech narsa sha’n va qadr-qimmatni kamsitish uchun asos bo‘la olmaydi. Ozodlikdan mahrum etilgan shaxslar ham insoniy muomalaga haqli.",
+    "s": "Konstitutsiya 26-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "«Zarbof» savdo markazining xususiy qo‘riqchilari kassadan pul yo‘qolgach, sotuvchi F.ni omborxonaga qamab, bir kun tashqariga chiqarmadi. Ular «tan olmaguningcha ketmaysan» deb turib oldi. Davlat organlari bundan bexabar bo‘lgan va rozilik bermagan. Holat konstitutsiyaviy nuqtai nazardan qanday baholanadi?",
+    "o": [
+     "Konvensiya ma’nosidagi qiynoq, chunki maqsad iqror olish",
+     "Erkinlik va shaxsiy daxlsizlikka qonunsiz tajovuz",
+     "Qonuniy ushlash, chunki pul yo‘qolgani aniq",
+     "Faqat mehnat intizomi masalasi, huquq buzilmagan"
+    ],
+    "c": 1,
+    "e": "Konvensiyadagi qiynoq mansabdor shaxs ishtiroki yoki roziligini talab qiladi. Bu yerda esa xususiy shaxslar F.ni qonunga asoslanmay erkinlikdan mahrum qilgan.",
+    "s": "Konstitutsiya 27-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Davlat umumta’lim maktabi direktori o‘qituvchilikka nomzod L.ning suhbatda «hech qaysi dinga e’tiqod qilmayman» deganini eshitdi va uni ishga olishdan bosh tortdi. Direktor «Bizga dindor xodim kerak» deb izoh berdi. L.ning malakasi talablarga to‘liq mos keladi. Rad etish qanday baholanadi?",
+    "o": [
+     "Qonuniy, chunki direktor jamoani o‘zi tanlaydi",
+     "Qonuniy, agar maktab nizomida shunday yozilgan bo‘lsa",
+     "Faqat axloqiy masala, huquqiy oqibati yo‘q",
+     "Vijdon erkinligi buzilgan: e’tiqod qilmaslik ham huquq"
+    ],
+    "c": 3,
+    "e": "Vijdon erkinligi har qanday dinga e’tiqod qilish bilan birga hech biriga e’tiqod qilmaslikni ham qamraydi. Shu asosda shaxsni kamsitish taqiqlanadi.",
+    "s": "Konstitutsiya 35-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "Asosiy qonun izidan",
+   "chars": [
+    {
+     "kod": "D.S.",
+     "ism": "Dilnoza Saidova",
+     "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+    },
+    {
+     "kod": "A.R.",
+     "ism": "Asror Rahimov",
+     "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+    },
+    {
+     "kod": "M.Q.",
+     "ism": "Malika Qodirova",
+     "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Botir To‘rayev",
+     "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+    },
+    {
+     "kod": "N.X.",
+     "ism": "Nodir Xolmatov",
+     "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+    }
+   ],
+   "nom": "8-bob. Tungi ushlov (davomi)",
+   "intro": "A.R. ro‘yxatni telefoniga suratga olib, darhol D.S.ga yubordi. Ertasi kuni ertalab mahalla yig‘ilishi endi boshlanganda, forma kiygan ikki xodim B.T.ni «suhbat uchun» deb mashinaga o‘tqazib olib ketdi. Zal burchagida N.X. hech narsa ko‘rmagandek telefonini varaqlab o‘tirardi. D.S. va A.R. ichki ishlar bo‘limiga yo‘l oldi, M.Q. esa klinikada qolib, qizil qalamli ro‘yxatni kim tuzganini aniqlashga kirishdi.",
+   "outro": "Kechqurun M.Q. qo‘ng‘iroq qildi: qizil qalamli ro‘yxat hokimlikning emas, «Yashil vodiy»ning ish qog‘oziga bosilgan ekan.",
+   "qs": [
+    {
+     "q": "Yig‘ilishdan olib ketilayotgan B.T. sababini so‘raganda, xodimlar «Bo‘limda bilib olasiz» deb javob berdi. Ular Konstitutsiyaning qaysi talabini buzdi?",
+     "o": [
+      "Ushlashda asos va huquqlarni tushuntirish",
+      "Ushlashni faqat kunduzi amalga oshirish",
+      "Ushlashga prokurordan oldindan ruxsat olish",
+      "Ushlanganni bir soat ichida sudga keltirish"
+     ],
+     "e": "Ushlab turish chog‘idayoq shaxsga uning huquqlari va ushlash asoslari tushunarli tilda tushuntirilishi shart; «keyin bilasiz» degan javob bu talabga zid.",
+     "s": "Konstitutsiya 27-m."
+    },
+    {
+     "q": "Bo‘lim koridorida B.T.ni kishanlab, bo‘yniga «Tartibbuzar» yozuvli taxtacha osib suratga olishdi va surat kanalga tarqaldi. Avvalo qaysi huquq poymol etilgan?",
+     "o": [
+      "Sha’n va qadr-qimmat daxlsizligi",
+      "Erkin harakatlanish huquqi",
+      "Vijdon erkinligi",
+      "Hujjatlar bilan tanishish huquqi"
+     ],
+     "e": "Inson sha’ni va qadr-qimmati daxlsiz, hech narsa ularni kamsitishga asos bo‘lmaydi; shaxsni ommaviy xo‘rlash qadr-qimmatni kamsituvchi muomaladir.",
+     "s": "Konstitutsiya 26-m."
+    },
+    {
+     "q": "So‘roqda B.T. savollarga javob bermadi. Tergovchi bayonnomaga: «Sukut saqlagani — aybini tan olganidir» deb yozdi. Bu yozuv qanday baholanadi?",
+     "o": [
+      "Asossiz: sukut — huquq, iqror emas",
+      "To‘g‘ri: sukut bilvosita iqrordir",
+      "To‘g‘ri, agar sukut bir soatdan oshsa",
+      "Asosli, chunki advokat hali kelmagan"
+     ],
+     "e": "Gumon qilinuvchi va ayblanuvchi istalgan paytda sukut saqlash huquqiga ega; bu huquqdan foydalanish aybga iqror sifatida baholanmaydi.",
+     "s": "Konstitutsiya 28-m."
+    },
+    {
+     "q": "Tergovchi B.T.ga: «Yig‘ilishda tartibsizlik qilmaganingizni o‘zingiz isbotlang, bo‘lmasa aybdor hisoblanasiz», dedi. Bu talab qanday baholanadi?",
+     "o": [
+      "Noqonuniy: aybsizlikni isbotlash shart emas",
+      "Qonuniy: guvohlarni B.T. o‘zi topishi kerak",
+      "Qonuniy, agar ish hali sudga yetmagan bo‘lsa",
+      "Faqat advokat ishtirokida qonuniy bo‘ladi"
+     ],
+     "e": "Gumon qilinuvchi o‘z aybsizligini isbotlashi shart emas; isbotlash yuki ayblov tarafda, isbotlanmagan ayb esa isbotlangan aybsizlikka tengdir.",
+     "s": "Konstitutsiya 28-m."
+    },
+    {
+     "q": "Tergovchi B.T.ning telefonidagi yozishmalarni sud qarorisiz ko‘chirib olib, ish materiallariga qo‘shdi. Sud bu yozishmalarga dalil sifatida tayana oladimi?",
+     "o": [
+      "Yo‘q, qonunni buzib olingan dalil yaroqsiz",
+      "Ha, agar mazmuni haqiqatga mos bo‘lsa",
+      "Ha, agar B.T. ularni inkor etmasa",
+      "Faqat prokuror tasdiqlasa tayana oladi"
+     ],
+     "e": "Yozishmalar sirini cheklash faqat qonun asosida va sud qarori bilan mumkin; qonunni buzgan holda olingan dalillardan odil sudlovda foydalanilmaydi.",
+     "s": "Konstitutsiya 29-m.; Konstitutsiya 31-m."
+    },
+    {
+     "q": "Ayni paytda S.O.ning qamoqda saqlash muddati sud emas, prokuror qarori bilan uzaytirilgani ma’lum bo‘ldi. D.S. bunga qanday baho beradi?",
+     "o": [
+      "Noqonuniy: muddatni faqat sud uzaytiradi",
+      "Qonuniy: prokuror nazorat organi hisoblanadi",
+      "Qonuniy, agar tergovchi ham rozilik bergan bo‘lsa",
+      "Qonuniy, agar uzaytirish bir oydan oshmasa"
+     ],
+     "e": "Shaxsni qamoqqa olish va qamoqda saqlash muddatini uzaytirishga faqat sud qarori bo‘yicha yo‘l qo‘yiladi; prokuror yoki tergovchi bu masalani o‘zi hal qilolmaydi.",
+     "s": "Konstitutsiya 27-m."
+    },
+    {
+     "q": "S.O. aytdi: tergovchi xonadan chiqib, «yaxshilab gaplashib qo‘yinglar» degan va N.X.ning ikki qo‘riqchisi iqror olish uchun uni do‘pposlagan. Bu harakat qanday baholanadi?",
+     "o": [
+      "Qiynoq, chunki mansabdor gij-gijlagan",
+      "Qiynoq emas, chunki urganlar xususiy shaxs",
+      "Oddiy bezorilik, davlatga daxli yo‘q",
+      "Faqat intizomiy nojo‘ya xatti-harakat"
+     ],
+     "e": "Qiynoq xususiy shaxs qo‘li bilan, ammo mansabdor shaxsning gij-gijlashi, xabardorligi yoki roziligi bilan iqror olish uchun qasddan kuchli azob berilganda ham yuzaga keladi.",
+     "s": "Qiynoqlarga qarshi konvensiya 1-m."
+    },
+    {
+     "q": "A.R. so‘radi: agar qo‘riqchilar hech bir mansabdor bilmagan holda, faqat shaxsiy adovat tufayli S.O.ni urganida-chi? Qiynoq ta’rifiga ko‘ra javob qanday?",
+     "o": [
+      "Qiynoq emas: rasmiy shaxs ishtiroki yo‘q",
+      "Qiynoq: har qanday kaltaklash qiynoqdir",
+      "Qiynoq, agar jarohat og‘ir bo‘lsa",
+      "Qiynoq, agar azob uzoq davom etsa"
+     ],
+     "e": "Konvensiyaga ko‘ra qiynoqning majburiy belgisi — mansabdor yoki rasmiy shaxsning ishtiroki, gij-gijlashi yoki roziligi; usiz qilmish boshqa jinoyat sifatida baholanadi.",
+     "s": "Qiynoqlarga qarshi konvensiya 1-m."
+    },
+    {
+     "q": "Kechqurun ozod qilingan B.T. eshigida «Tilingni tiy, bo‘lmasa ertaga ko‘rmaysan» degan xat topdi. Uchastka inspektori «Hali hech narsa bo‘lmadi» deb arizani olmadi. U nimani e’tiborsiz qoldirdi?",
+     "o": [
+      "Hayotni muhofaza qilish majburiyatini",
+      "Axborot berish majburiyatini",
+      "Shaxsiy sirni saqlash majburiyatini",
+      "Hujjat bilan tanishtirish majburiyatini"
+     ],
+     "e": "Yashash huquqi ajralmas va qonun bilan muhofaza qilinadi; davlat hayotdan mahrum etmaslik bilan birga, real tahdid bo‘lganda himoya choralarini ham ko‘rishi lozim.",
+     "s": "Konstitutsiya 25-m."
+    },
+    {
+     "q": "M.Q. aniqladi: qizil ro‘yxat ilovasida B.T. «ilgari sudlangan» deb yozilgan, holbuki u hech qachon sudlanmagan. B.T. bu yozuvni o‘chirtirish uchun qaysi huquqqa tayanadi?",
+     "o": [
+      "O‘ziga doir ma’lumotni tuzattirish huquqi",
+      "Vatanga to‘sqinliksiz qaytish huquqi",
+      "Diniy e’tiqodni namoyon etish huquqi",
+      "Malakali yuridik yordam olish huquqi"
+     ],
+     "e": "Har kim o‘ziga doir ma’lumotlar himoyasi, noto‘g‘ri ma’lumotlarni tuzattirish va qonunga xilof to‘plangan ma’lumotlarni yo‘q qilishni talab qilish huquqiga ega.",
+     "s": "Konstitutsiya 31-m."
+    },
+    {
+     "q": "B.T. hokimlikdan bog‘ o‘rnidagi qurilishning ekologik xulosasini so‘radi, javob esa «Bu sizning ishingiz emas» bo‘ldi. B.T. qaysi huquqni amalga oshirmoqchi edi?",
+     "o": [
+      "Axborotni izlash va olish huquqi",
+      "Vijdon erkinligi huquqi",
+      "Erkin harakatlanish huquqi",
+      "Shaxsiy sirga ega bo‘lish huquqi"
+     ],
+     "e": "Har kim axborotni izlash, olish va tarqatish huquqiga ega; bu huquq faqat qonunga muvofiq, jamoat xavfsizligi, jamoat tartibi kabi maqsadlarda cheklanishi mumkin.",
+     "s": "Konstitutsiya 33-m."
+    },
+    {
+     "q": "N.X. yig‘ilishda B.T.dan qurilish haqidagi fikridan ommaviy voz kechishni, aks holda faollar kengashidan chiqarishni talab qildi. B.T.ning qaysi kafolati buzilmoqda?",
+     "o": [
+      "O‘z fikrida to‘siqsiz sobit bo‘lish",
+      "Bir ish uchun ikki marta jazolanmaslik",
+      "Davlat hududini erkin tark etish",
+      "Ozodlikdan mahrumlarga insoniy muomala"
+     ],
+     "e": "Paktning 19-moddasiga ko‘ra har kim hech bir to‘siqsiz o‘z fikrida sobit bo‘lish va uni erkin bayon etish huquqiga ega; fikrdan voz kechishga majburlash bunga zid.",
+     "s": "FSHP 19-m."
+    },
+    {
+     "q": "B.T.ning jiyani — Valdoriya fuqarosi, qonuniy yashash ruxsatnomasiga ega. Hokimlik xodimi unga «Chet ellik bu mahallada yashay olmaydi, boshqa tumanga ko‘ching» dedi. Bu qanday baholanadi?",
+     "o": [
+      "Asossiz: qonuniy turgan shaxs joy tanlaydi",
+      "Asosli: bu huquq faqat fuqarolarga tegishli",
+      "Asosli, agar mahalla yig‘ilishi rozi bo‘lsa",
+      "Asosli, chunki u o‘z vataniga qaytishi mumkin"
+     ],
+     "e": "Qonuniy asosda hududda bo‘lgan har kim erkin harakatlanish, turar va yashash joyini tanlash huquqiga ega; cheklovlar faqat qonunda belgilangan hollarda o‘rnatiladi.",
+     "s": "Konstitutsiya 32-m."
+    },
+    {
+     "q": "M.Q. «Yashil vodiy» anketasini topdi: «Diniy e’tiqodingiz» grafasiga «yo‘q» deb yozganlar ishga olinmagan. Vijdon erkinligi nuqtai nazaridan bu qanday baholanadi?",
+     "o": [
+      "Huquqbuzarlik: e’tiqodsizlik ham himoyada",
+      "Joiz: korxona ichki tartibni o‘zi belgilaydi",
+      "Joiz, agar anketa ixtiyoriy deb yozilgan bo‘lsa",
+      "Huquqbuzarlik faqat davlat idorasida bo‘ladi"
+     ],
+     "e": "Vijdon erkinligi har qanday dinga e’tiqod qilish yoki hech biriga e’tiqod qilmaslik huquqini qamraydi; dinga munosabati uchun kamsitish bu kafolatga zid.",
+     "s": "Konstitutsiya 35-m."
+    },
+    {
+     "q": "D.S. sudga shikoyat tayyorladi: maqsad — ushlangan shaxsni sud oldiga keltirib, ozodlikdan mahrum etish qonuniyligini tekshirtirish. Bu an’anaviy institut qanday nomlanadi?",
+     "o": [
+      "Habeas corpus",
+      "Miranda qoidasi",
+      "Forum internum",
+      "Aybsizlik prezumpsiyasi"
+     ],
+     "e": "Habeas corpus — ozodlikdan mahrum etish qonuniyligi ustidan sud nazorati; Konstitutsiyada qamoqqa olish va muddatni uzaytirish faqat sud qarori bilan ekanida aks etgan.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

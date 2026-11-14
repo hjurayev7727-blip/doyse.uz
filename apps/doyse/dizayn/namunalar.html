@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE dizayn namunalari</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&family=Nunito:wght@600;700;800;900&family=Source+Serif+4:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--pg:#e9ebf0;--pgt:#1b1f2a}
+@media (prefers-color-scheme:dark){:root{--pg:#0b0d12;--pgt:#e8eaf0}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--pg);color:var(--pgt);font-family:Inter,system-ui,sans-serif;padding:28px 16px 60px}
+h1{font:800 26px 'Exo 2',sans-serif;text-align:center}
+.sub{text-align:center;opacity:.7;margin:6px 0 26px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:34px;justify-content:center}
+.col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.lab{font:700 17px Inter;text-align:center}.lab small{display:block;font-weight:500;opacity:.65;font-size:12.5px;margin-top:3px;max-width:330px}
+.sw{display:flex;gap:6px}.sw button{border:0;border-radius:99px;padding:7px 14px;font:600 13px Inter;cursor:pointer;background:rgba(127,127,127,.18);color:inherit}.sw button.on{background:#1b1f2a;color:#fff}
+@media (prefers-color-scheme:dark){.sw button.on{background:#fff;color:#111}}
+.phone{width:340px;height:700px;border-radius:44px;padding:10px;background:#0a0a0a;box-shadow:0 30px 60px rgba(0,0,0,.28)}
+.scr{width:100%;height:100%;border-radius:35px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.scr>.v{display:none;flex:1;flex-direction:column;min-height:0}.scr>.v.on{display:flex}
+.tgbar{height:44px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font:600 13px Inter;flex-shrink:0}
+.body{flex:1;overflow:hidden;padding:4px 16px 0;display:flex;flex-direction:column;gap:12px}
+.tabs{display:flex;justify-content:space-around;padding:8px 6px 18px;flex-shrink:0}
+.tabs div{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;width:64px}
+.tabs i{font-style:normal;font-size:19px;line-height:1}
+.mono{font-family:'IBM Plex Mono',monospace}
+
+/* ===== A: TUNGI DOSYE ===== */
+.A{background:#0E1320;color:#EEF1F7;font-family:Inter}
+.A .tgbar{color:#8A94AB}
+.A .h{display:flex;justify-content:space-between;align-items:center}
+.A .hi{font:800 22px 'Exo 2'}.A .dim{color:#8A94AB;font-size:12.5px}
+.A .pill{background:#212A3F;border-radius:99px;padding:6px 11px;font:600 13px 'IBM Plex Mono';display:flex;gap:5px;align-items:center}
+.A .card{background:#171E2E;border:1px solid rgba(255,255,255,.06);border-radius:16px;padding:14px}
+.A .ring{width:62px;height:62px;border-radius:50%;background:conic-gradient(#F5B83D 0 60%,#212A3F 0);display:grid;place-items:center;flex-shrink:0}
+.A .ring b{width:48px;height:48px;border-radius:50%;background:#171E2E;display:grid;place-items:center;font:700 14px 'IBM Plex Mono'}
+.A .tag{display:inline-block;background:rgba(245,184,61,.14);color:#F5B83D;border-radius:6px;padding:3px 7px;font:600 10.5px 'IBM Plex Mono';letter-spacing:.6px}
+.A .bar{height:6px;background:#212A3F;border-radius:9px;overflow:hidden}.A .bar b{display:block;height:100%;background:#F5B83D;border-radius:9px}
+.A .btn{background:#F5B83D;color:#1a1305;border-radius:14px;height:52px;display:grid;place-items:center;font:800 16px 'Exo 2';letter-spacing:.3px;box-shadow:0 4px 0 #B9861F}
+.A .case{background:linear-gradient(135deg,#1d2640,#171E2E);position:relative;overflow:hidden}
+.A .case:after{content:'MAXFIY';position:absolute;right:-8px;top:14px;transform:rotate(14deg);border:2px solid rgba(255,90,95,.55);color:rgba(255,90,95,.7);font:800 12px 'Exo 2';padding:2px 10px;border-radius:4px;letter-spacing:2px}
+.A .tabs{background:#121827;border-top:1px solid rgba(255,255,255,.06)}.A .tabs div{color:#6f7891}.A .tabs .on{color:#F5B83D}
+.A .seg{display:flex;gap:4px}.A .seg b{flex:1;height:5px;border-radius:4px;background:#212A3F}.A .seg b.d{background:#F5B83D}.A .seg b.c{background:#fff}
+.A .q{font:600 18px/1.4 Inter}
+.A .opt{background:#171E2E;border:1.5px solid #263048;border-radius:14px;padding:13px 12px;display:flex;gap:11px;align-items:center;font-size:14.5px;font-weight:500;box-shadow:0 3px 0 #0a0e18}
+.A .opt span{width:28px;height:28px;border-radius:8px;background:#212A3F;display:grid;place-items:center;font:700 13px 'IBM Plex Mono';flex-shrink:0}
+.A .opt.ok{border-color:#2FD07F;background:rgba(47,208,127,.12)}.A .opt.ok span{background:#2FD07F;color:#06210f}
+.A .sheet{margin-top:auto;background:#12301f;border-top:3px solid #2FD07F;border-radius:22px 22px 0 0;padding:16px 16px 22px;display:flex;flex-direction:column;gap:9px}
+.A .sheet .t{font:800 19px 'Exo 2';color:#2FD07F;display:flex;justify-content:space-between}
+.A .sheet p{font-size:13.5px;line-height:1.45;color:#d4e8dc}.A .src{font:500 12px 'IBM Plex Mono';color:#9fc7b0}
+.A .sheet .btn{background:#2FD07F;box-shadow:0 4px 0 #1b8f55;color:#06210f}
+.A .tiles{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.A .tl{border-radius:14px;height:92px;padding:10px;display:flex;flex-direction:column;justify-content:space-between;font-weight:700;font-size:13px;color:#fff}
+.A .tl i{font-style:normal;font-size:20px}
+
+/* ===== B: ARENA ===== */
+.B{background:#fff;color:#1B1F3B;font-family:Nunito}
+.B .tgbar{color:#8b8fa8;font-family:Nunito}
+.B .h{display:flex;justify-content:space-between;align-items:center}
+.B .hi{font:900 23px Nunito}.B .dim{color:#7a7f99;font-size:13px;font-weight:700}
+.B .pill{border-radius:99px;padding:5px 11px;font:900 14px Nunito;display:flex;gap:4px;align-items:center}
+.B .card{background:#F3F4FA;border-radius:20px;padding:14px;border:2px solid #e6e8f2}
+.B .path{display:flex;flex-direction:column;align-items:center;gap:10px;padding:6px 0}
+.B .node{width:64px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:24px;color:#fff;box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.B .btn{background:#6C4CF5;color:#fff;border-radius:16px;height:52px;display:grid;place-items:center;font:900 16px Nunito;letter-spacing:.8px;text-transform:uppercase;box-shadow:0 5px 0 #5136C9}
+.B .tabs{border-top:2px solid #eceef6}.B .tabs div{color:#a3a7bd}.B .tabs .on{color:#6C4CF5}
+.B .bar{height:16px;background:#e9eaf3;border-radius:9px;overflow:hidden}.B .bar b{display:block;height:100%;background:#22C55E;border-radius:9px;box-shadow:inset 0 -4px 0 rgba(0,0,0,.1)}
+.B .q{font:800 19px/1.35 Nunito}
+.B .opt{border:2px solid #e3e5ef;border-radius:16px;padding:13px 14px;font-size:15px;font-weight:700;box-shadow:0 4px 0 #e3e5ef;background:#fff}
+.B .opt.ok{border-color:#22C55E;box-shadow:0 4px 0 #22C55E;background:#effcf3;color:#137a3a}
+.B .sheet{margin-top:auto;background:#d7ffb8;padding:16px 16px 22px;display:flex;flex-direction:column;gap:9px}
+.B .sheet .t{font:900 21px Nunito;color:#3a8a02}.B .sheet p{font-size:14px;font-weight:600;color:#3d6b18;line-height:1.4}.B .src{font-size:12.5px;font-weight:800;color:#58a700}
+.B .sheet .btn{background:#58CC02;box-shadow:0 5px 0 #46a302}
+
+/* ===== C: QORA PAPKA ===== */
+.C{background:#F7F4EE;color:#1A1A1A;font-family:'IBM Plex Sans'}
+.C .tgbar{color:#8a857c}
+.C .h{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #1A1A1A;padding-bottom:10px}
+.C .hi{font:700 24px 'Source Serif 4'}.C .dim{color:#6B6B6B;font-size:12.5px}
+.C .lbl{font:600 10.5px 'IBM Plex Mono';letter-spacing:1.5px;text-transform:uppercase;color:#6B6B6B}
+.C .card{background:#fff;border:1px solid #dcd6ca;border-radius:8px;padding:14px}
+.C .redact{display:inline-block;background:#1A1A1A;height:11px;border-radius:1px;vertical-align:middle}
+.C .btn{background:#1A1A1A;color:#F7F4EE;border-radius:8px;height:50px;display:grid;place-items:center;font:600 15px 'IBM Plex Sans';letter-spacing:.4px}
+.C .tabs{border-top:1px solid #dcd6ca;background:#F7F4EE}.C .tabs div{color:#9a948a}.C .tabs .on{color:#B3261E}
+.C .q{font:600 19px/1.4 'Source Serif 4'}
+.C .opt{border:1px solid #cfc8bb;border-radius:8px;padding:12px 13px;font-size:14.5px;background:#fff;display:flex;gap:10px}
+.C .opt span{font:600 13px 'IBM Plex Mono';color:#6B6B6B}
+.C .opt.ok{border:1.5px solid #2E7D4F;background:#f1f7f2}.C .opt.ok span{color:#2E7D4F}
+.C .sheet{margin-top:auto;background:#fff;border-top:1px solid #1A1A1A;padding:16px 16px 22px;display:flex;flex-direction:column;gap:9px}
+.C .sheet .t{font:700 18px 'Source Serif 4';color:#2E7D4F}.C .sheet p{font-size:13.5px;line-height:1.5;color:#3b3b3b}.C .src{font:500 12px 'IBM Plex Mono';color:#6B6B6B}
+.C .stamp{border:2px solid #B3261E;color:#B3261E;font:700 11px 'IBM Plex Mono';letter-spacing:2px;padding:3px 8px;transform:rotate(-6deg);display:inline-block}
+.note{max-width:1100px;margin:34px auto 0;font-size:14px;line-height:1.6;background:rgba(127,127,127,.1);border-radius:16px;padding:18px 20px}
+.note b{font-weight:700}
+</style></head><body>
+<h1>DOYSE Mini App — 3 ta yo‘nalish</h1>
+<p class="sub">Har telefon ostidagi tugmalar bilan ekranni almashtiring: Bosh · Savol · Seminar o‘yini</p>
+<div class="row">
+
+<!-- A -->
+<div class="col">
+<div class="lab">A · «Tungi Dosye» <small>Qorong‘i, detektiv uslub, bitta amber urg‘u. Duolingo’dan 3D tugma va pastdan chiqadigan javob oynasi. Tavsiya</small></div>
+<div class="phone"><div class="scr A">
+ <div class="tgbar"><span>✕ Yopish</span><b style="color:#EEF1F7">DOYSE</b><span>⋯</span></div>
+ <div class="v on" data-v="home"><div class="body">
+  <div class="h"><div><div class="dim">Seshanba · 105-guruh</div><div class="hi">Salom, Husan</div></div><div class="pill">🔥 12</div></div>
+  <div class="card" style="display:flex;gap:14px;align-items:center"><div class="ring"><b>3/5</b></div><div><div style="font-weight:700">Kunlik maqsad</div><div class="dim" style="margin-top:3px">Yana 2 ta savol — seriya saqlanadi</div></div></div>
+  <div class="card case"><span class="tag">ISH №0427</span><div style="font:700 17px 'Exo 2';margin:9px 0 4px">Kunning ishi: «Tungi do‘kon»</div><div class="dim">3 ta dalil · 2 gumonlanuvchi</div><div class="mono" style="margin-top:10px;color:#F5B83D;font-size:13px">⏳ 04:12:33 qoldi</div></div>
+  <div class="card"><div class="dim">Davom ettirish</div><div style="font-weight:700;margin:4px 0 10px">3-mavzu. Jinoyat tushunchasi va tasnifi</div><div class="bar"><b style="width:60%"></b></div></div>
+  <div style="margin-top:auto;padding-bottom:12px"><div class="btn">MASHQNI BOSHLASH</div></div>
+ </div></div>
+ <div class="v" data-v="q"><div class="body">
+  <div class="h"><span style="font-size:18px;color:#8A94AB">✕</span><div class="seg" style="flex:1;margin:0 12px"><b class="d"></b><b class="d"></b><b class="d"></b><b class="c"></b><b></b><b></b><b></b><b></b><b></b><b></b></div><div class="pill">0:18</div></div>
+  <span class="tag" style="align-self:flex-start">6-MAVZU · JINOYAT SUBYEKTI</span>
+  <div class="q">15 yoshli A. do‘kondan telefon o‘g‘irladi. U jinoiy javobgarlikka tortiladimi?</div>
+  <div class="opt ok"><span>A</span>Ha — o‘g‘irlik uchun 14 yoshdan javobgarlik</div>
+  <div class="opt"><span>B</span>Yo‘q — javobgarlik 16 yoshdan</div>
+  <div class="opt"><span>C</span>Faqat ma’muriy javobgarlik</div>
+ </div>
+ <div class="sheet"><div class="t">✓ To‘g‘ri <span class="mono" style="font-size:15px">+10</span></div><p>Umumiy yosh — 16, ammo o‘g‘irlik kabi ayrim jinoyatlar uchun javobgarlik 14 yoshdan boshlanadi.</p><div class="src">📚 Manba: JK 17-m. 2-q.</div><div class="btn">DAVOM ETISH</div></div></div>
+ <div class="v" data-v="g"><div class="body">
+  <div class="h"><span class="tag">BLITS · 4/10</span><div class="pill">🛡 LOGOS · 62</div></div>
+  <div class="card" style="text-align:center"><div class="mono" style="font-size:34px;color:#F5B83D;font-weight:600">0:07</div><div class="q" style="font-size:16px;margin-top:6px">Qaysi holat zaruriy mudofaa hisoblanadi?</div></div>
+  <div class="tiles">
+   <div class="tl" style="background:#E5484D;box-shadow:0 4px 0 #a92f33"><i>▲</i>Hujum tugagach urish</div>
+   <div class="tl" style="background:#3B82F6;box-shadow:0 4px 0 #2a5fb6"><i>◆</i>Davom etayotgan hujumni qaytarish</div>
+   <div class="tl" style="background:#d99a1c;box-shadow:0 4px 0 #9c6e12"><i>●</i>Qasos olish</div>
+   <div class="tl" style="background:#22C55E;box-shadow:0 4px 0 #178a42"><i>■</i>Tahdid gumoni</div>
+  </div>
+  <div class="card" style="display:flex;justify-content:space-between;font-size:13px"><span>👥 Javob berdi</span><b class="mono">17 / 23</b></div>
+ </div></div>
+ <div class="tabs"><div class="on"><i>⌂</i>Bosh</div><div><i>✎</i>Mashq</div><div><i>⚖</i>Seminar</div><div><i>☺</i>Profil</div></div>
+</div></div>
+<div class="sw" data-p="A"><button class="on" data-v="home">Bosh</button><button data-v="q">Savol</button><button data-v="g">Seminar o‘yini</button></div>
+</div>
+
+<!-- B -->
+<div class="col">
+<div class="lab">B · «Arena» <small>Yorqin, Duolingo/Kahoot ruhi: katta 3D tugmalar, mavzular yo‘li, konfetti. Eng o‘yinga o‘xshash, lekin talabalarga bolalarcha ko‘rinishi mumkin</small></div>
+<div class="phone"><div class="scr B">
+ <div class="tgbar"><span>✕ Yopish</span><b style="color:#1B1F3B">DOYSE</b><span>⋯</span></div>
+ <div class="v on" data-v="home"><div class="body">
+  <div class="h"><div class="pill" style="color:#ff9600">🔥 12</div><div class="pill" style="color:#e0a400">⚡ 340 XP</div><div class="pill" style="color:#ff4b4b">❤ 5</div></div>
+  <div class="card" style="background:#6C4CF5;border-color:#6C4CF5;color:#fff;box-shadow:0 5px 0 #5136C9"><div style="font-weight:800;opacity:.85;font-size:12px;letter-spacing:1px">3-MAVZU</div><div style="font:900 18px Nunito;margin-top:2px">Jinoyat tushunchasi va tasnifi</div></div>
+  <div class="path">
+   <div class="node" style="background:#22C55E">✓</div>
+   <div class="node" style="background:#22C55E;margin-left:70px">✓</div>
+   <div class="node" style="background:#6C4CF5;width:76px;height:70px;font-size:28px;box-shadow:0 6px 0 #5136C9,0 0 0 8px rgba(108,76,245,.18)">★</div>
+   <div class="node" style="background:#e5e6ef;color:#b4b7c9;margin-right:70px">🔒</div>
+   <div class="node" style="background:#e5e6ef;color:#b4b7c9">🕵</div>
+  </div>
+  <div style="margin-top:auto;padding-bottom:12px"><div class="btn">Boshlash</div></div>
+ </div></div>
+ <div class="v" data-v="q"><div class="body">
+  <div style="display:flex;gap:12px;align-items:center"><span style="font-size:20px;color:#b4b7c9">✕</span><div class="bar" style="flex:1"><b style="width:40%"></b></div><span class="pill" style="color:#ff4b4b">❤ 5</span></div>
+  <div class="q" style="margin-top:6px">15 yoshli A. do‘kondan telefon o‘g‘irladi. U jinoiy javobgarlikka tortiladimi?</div>
+  <div class="opt ok">Ha — o‘g‘irlik uchun 14 yoshdan javobgarlik</div>
+  <div class="opt">Yo‘q — javobgarlik 16 yoshdan</div>
+  <div class="opt">Faqat ma’muriy javobgarlik</div>
+ </div>
+ <div class="sheet"><div class="t">🎉 Zo‘r! To‘g‘ri</div><p>Umumiy yosh — 16, ammo o‘g‘irlik uchun javobgarlik 14 yoshdan.</p><div class="src">📚 Manba: JK 17-m. 2-q.</div><div class="btn">Davom etish</div></div></div>
+ <div class="v" data-v="g"><div class="body">
+  <div class="h"><span class="pill" style="background:#F3F4FA">BLITS 4/10</span><span class="pill" style="background:#6C4CF5;color:#fff">0:07</span></div>
+  <div class="card" style="text-align:center;font:800 17px Nunito">Qaysi holat zaruriy mudofaa hisoblanadi?</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+   <div class="opt" style="background:#ff4b4b;color:#fff;border:0;box-shadow:0 5px 0 #c93636;height:96px">▲ Hujum tugagach urish</div>
+   <div class="opt" style="background:#1CB0F6;color:#fff;border:0;box-shadow:0 5px 0 #1489c0;height:96px">◆ Davom etayotgan hujumni qaytarish</div>
+   <div class="opt" style="background:#FFC233;color:#4a3400;border:0;box-shadow:0 5px 0 #d19a14;height:96px">● Qasos olish</div>
+   <div class="opt" style="background:#58CC02;color:#fff;border:0;box-shadow:0 5px 0 #46a302;height:96px">■ Tahdid gumoni</div>
+  </div>
+ </div></div>
+ <div class="tabs"><div class="on"><i>⌂</i>Bosh</div><div><i>✎</i>Mashq</div><div><i>⚖</i>Seminar</div><div><i>☺</i>Profil</div></div>
+</div></div>
+<div class="sw" data-p="B"><button class="on" data-v="home">Bosh</button><button data-v="q">Savol</button><button data-v="g">Seminar o‘yini</button></div>
+</div>
+
+<!-- C -->
+<div class="col">
+<div class="lab">C · «Qora Papka» <small>Jiddiy, nashriyot uslubi: qog‘oz fon, serif sarlavha, arxiv/maxfiy hujjat ruhi. Eng nufuzli, lekin o‘yin hissi kam</small></div>
+<div class="phone"><div class="scr C">
+ <div class="tgbar"><span>✕ Yopish</span><b style="color:#1A1A1A">DOYSE</b><span>⋯</span></div>
+ <div class="v on" data-v="home"><div class="body">
+  <div class="h"><div><div class="lbl">Ish yuritish · 105-guruh</div><div class="hi">Husan Jurayev</div></div><div class="lbl" style="color:#B3261E">Seriya 12</div></div>
+  <div class="card"><div class="lbl">Ish №0427</div><div style="font:700 19px 'Source Serif 4';margin:6px 0">Kunning ishi: «Tungi do‘kon»</div><div class="dim">Guvoh <span class="redact" style="width:70px"></span> ko‘rsatmasi · 3 dalil</div><div style="margin-top:12px;display:flex;justify-content:space-between;align-items:center"><span class="stamp">MAXFIY</span><span class="lbl">04:12:33</span></div></div>
+  <div class="card"><div class="lbl">Davom ettirish</div><div style="font:600 16px 'Source Serif 4';margin:6px 0 10px">3-mavzu. Jinoyat tushunchasi va tasnifi</div><div style="height:3px;background:#e6e0d4"><div style="width:60%;height:100%;background:#1A1A1A"></div></div></div>
+  <div class="card" style="display:flex;justify-content:space-between"><div><div class="lbl">Kunlik maqsad</div><div style="font:700 22px 'Source Serif 4'">3 / 5</div></div><div><div class="lbl">Liga</div><div style="font:700 22px 'Source Serif 4'">#4</div></div></div>
+  <div style="margin-top:auto;padding-bottom:12px"><div class="btn">Mashqni boshlash →</div></div>
+ </div></div>
+ <div class="v" data-v="q"><div class="body">
+  <div style="display:flex;justify-content:space-between"><span class="lbl">Savol 04 / 10</span><span class="lbl">0:18</span></div>
+  <div style="height:2px;background:#e6e0d4"><div style="width:40%;height:100%;background:#1A1A1A"></div></div>
+  <div class="lbl" style="color:#B3261E">6-mavzu · Jinoyat subyekti</div>
+  <div class="q">15 yoshli A. do‘kondan telefon o‘g‘irladi. U jinoiy javobgarlikka tortiladimi?</div>
+  <div class="opt ok"><span>A</span>Ha — o‘g‘irlik uchun 14 yoshdan javobgarlik</div>
+  <div class="opt"><span>B</span>Yo‘q — javobgarlik 16 yoshdan</div>
+  <div class="opt"><span>C</span>Faqat ma’muriy javobgarlik</div>
+ </div>
+ <div class="sheet"><div class="t">To‘g‘ri. +10</div><p>Umumiy yosh — 16, ammo o‘g‘irlik kabi ayrim jinoyatlar uchun javobgarlik 14 yoshdan boshlanadi.</p><div class="src">📚 Manba: JK 17-m. 2-q.</div><div class="btn">Davom etish →</div></div></div>
+ <div class="v" data-v="g"><div class="body">
+  <div style="display:flex;justify-content:space-between"><span class="lbl">Blits · 4/10</span><span class="lbl" style="color:#B3261E">0:07</span></div>
+  <div class="q" style="font-size:18px">Qaysi holat zaruriy mudofaa hisoblanadi?</div>
+  <div class="opt"><span>▲</span>Hujum tugagach urish</div>
+  <div class="opt"><span>◆</span>Davom etayotgan hujumni qaytarish</div>
+  <div class="opt"><span>●</span>Qasos olish</div>
+  <div class="opt"><span>■</span>Tahdid gumoni</div>
+  <div class="card" style="display:flex;justify-content:space-between;font-size:13px"><span class="lbl">Javob berdi</span><b>17 / 23</b></div>
+ </div></div>
+ <div class="tabs"><div class="on"><i>⌂</i>Bosh</div><div><i>✎</i>Mashq</div><div><i>⚖</i>Seminar</div><div><i>☺</i>Profil</div></div>
+</div></div>
+<div class="sw" data-p="C"><button class="on" data-v="home">Bosh</button><button data-v="q">Savol</button><button data-v="g">Seminar o‘yini</button></div>
+</div>
+</div>
+
+<div class="note"><b>Hammasida bir xil tartib (tartibsizlikka qarshi):</b> pastda faqat 4 ta tab (Bosh · Mashq · Seminar · Profil); har ekranda bitta asosiy tugma; bosh sahifada faqat 3 narsa — seriya/maqsad, kunning ishi, davom ettirish; izoh va «📚 Manba» savol ekranida emas, javobdan keyin pastdan chiqadigan oynada; tugmalar kamida 48px; har bosishda telefon titrashi (haptic) va yumshoq ovoz (o‘chirsa bo‘ladi); liga, nishonlar, do‘kon — Profil ichida.</div>
+<script>
+document.querySelectorAll('.sw').forEach(sw=>sw.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const scr=sw.previousElementSibling.querySelector('.scr');sw.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));scr.querySelectorAll('.v').forEach(v=>v.classList.toggle('on',v.dataset.v===b.dataset.v));}));
+</script>
+</body></html>

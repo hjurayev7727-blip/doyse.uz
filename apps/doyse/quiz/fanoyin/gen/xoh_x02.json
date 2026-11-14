@@ -1,0 +1,886 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatni huquqiy vorislik nuqtai nazaridan tasniflang: qaysi hol yuz bergan?",
+    "cats": [
+     "Davlatning bo‘linishi (tugatilishi)",
+     "Birlashish yoki qo‘shilish",
+     "Hudud qismining topshirilishi",
+     "Vorislik yuzaga kelmaydi"
+    ],
+    "cards": [
+     {
+      "t": "A federatsiyasi tarkibidagi respublikalar mustaqil bo‘ldi, federatsiya esa tugatildi; uning xorijdagi elchixona binolari taqsimlanmoqda.",
+      "c": 0,
+      "e": "Davlat tugab, o‘rnida bir necha yangi davlat paydo bo‘ldi — bu bo‘linish; chet eldagi mulk voris davlatlarga adolatli ulushlarda o‘tadi.",
+      "s": "1983-y. Vena konvensiyasi 18-m."
+     },
+     {
+      "t": "A va B davlatlari yagona yangi davlat tuzdi; har birining shartnomalari avval amal qilgan hududdagina qo‘llanmoqda.",
+      "c": 1,
+      "e": "Davlatlar birlashganda ularning shartnomalari o‘z kuchida qoladi, lekin vorislik paytida amal qilgan hudud qismidagina qo‘llanadi.",
+      "s": "1978-y. Vena konvensiyasi 31-m."
+     },
+     {
+      "t": "A davlati chegaradosh tumanini B davlatiga topshirdi; tumandagi davlat binolari va temir yo‘l vagonlari taqdiri hal qilinmoqda.",
+      "c": 2,
+      "e": "Hudud qismi topshirilganda ko‘chmas mulk hamda shu hudud faoliyatiga bog‘liq ko‘char mulk (vagonlar ham) voris davlatga o‘tadi.",
+      "s": "1983-y. Vena konvensiyasi 14-m."
+     },
+     {
+      "t": "A davlatida referendum natijasida monarxiya bekor qilinib, respublika e’lon qilindi; davlat hududi o‘zgarmadi.",
+      "c": 3,
+      "e": "Boshqaruv shaklining o‘zgarishi hududiy o‘zgarish emas, shu bois vorislik yuzaga kelmaydi va shartnomalar majburiyligicha qoladi.",
+      "s": ""
+     },
+     {
+      "t": "A davlati o‘z subyektligini saqlab qolgan B davlati tarkibiga kirdi; B ning shartnomalari endi sobiq A hududiga ham tatbiq etilmoqda.",
+      "c": 1,
+      "e": "Bir davlat ikkinchisiga qo‘shilganda (1990-yil GDR va GFR misoli) qabul qiluvchi davlat shartnomalari qo‘shilgan hududga ham yoyiladi.",
+      "s": ""
+     },
+     {
+      "t": "A davlatida harbiy to‘ntarish yuz berdi; yangi hukumat avvalgi hukumat tuzgan shartnomalarni bajarmasligini e’lon qildi.",
+      "c": 3,
+      "e": "Hukumatning g‘ayrikonstitutsiyaviy almashinuvi ham hududiy o‘zgarish emas; davlat tuzgan shartnomalar uni bog‘lashda davom etadi.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "1983-yilgi Vena konvensiyasi: qoida ↔ modda",
+    "pairs": [
+     [
+      "«Avvalgi davlatning davlat mulki» tushunchasining ta’rifi",
+      "1983-y. Vena konvensiyasi 8-m."
+     ],
+     [
+      "Topshirilgan hududdagi ko‘chmas mulk voris davlatga o‘tadi",
+      "1983-y. Vena konvensiyasi 14-m."
+     ],
+     [
+      "Davlat arxivlari kompensatsiyasiz o‘tadi",
+      "1983-y. Vena konvensiyasi 23-m."
+     ],
+     [
+      "Vorislik kreditorlar huquqlariga daxl qilmaydi",
+      "1983-y. Vena konvensiyasi 36-m."
+     ]
+    ],
+    "e": "1983-yilgi Vena konvensiyasi davlat mulki, arxivlari va qarzlariga nisbatan vorislikni tartibga soladi: 8-m. — tushuncha, 14-m. — hudud topshirilishi, 23-m. — arxivlar, 36-m. — kreditorlar.",
+    "s": ""
+   },
+   {
+    "title": "Tan olish: ta’rif ↔ atama",
+    "pairs": [
+     [
+      "Tan olish davlat subyektligini yaratadi, deb hisoblovchi qarash",
+      "Konstitutiv nazariya"
+     ],
+     [
+      "Davlat tashkil topishi bilanoq subyekt, tan olish faqat qayd etadi",
+      "Deklarativ nazariya"
+     ],
+     [
+      "To‘liq, uzil-kesil; diplomatik aloqa va shartnomalarga yo‘l ochadi",
+      "De-yure tan olish"
+     ],
+     [
+      "Faqat muayyan bir holat doirasidagi tan olish akti",
+      "Ad hoc tan olish"
+     ]
+    ],
+    "e": "Ikki nazariya tan olishning yuridik ahamiyatini turlicha baholaydi; de-yure tan olish doimiy va to‘liq bo‘lsa, ad hoc tan olish bir holat bilan cheklanadi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Hosila (ikkilamchi) xalqaro huquq subyektining huquq layoqati hajmi nimaga bog‘liq?",
+    "o": [
+     "Ta’sischilar irodasi va maqsadiga",
+     "Uni tan olgan davlatlar soniga",
+     "Xavfsizlik Kengashi ruxsatiga",
+     "A’zo davlatlar aholisi soniga"
+    ],
+    "c": 0,
+    "e": "Hosila subyektlarni birlamchi subyektlar yaratadi, shu bois ularning layoqati ta’sischilar irodasi va ta’sis hujjatida belgilangan maqsadlar bilan cheklanadi.",
+    "s": ""
+   },
+   {
+    "q": "Davlat suverenitetining qaysi ikki jihati yaxlit va ajralmas hisoblanadi?",
+    "o": [
+     "Ichki ustuvorlik va tashqi mustaqillik",
+     "Hududiy va harbiy qudrat",
+     "Iqtisodiy va madaniy salohiyat",
+     "Qonunchilik va sud hokimiyati"
+    ],
+    "c": 0,
+    "e": "Suverenitet — davlat hokimiyatining mamlakat ichida ustuvorligi va tashqi aloqalarda mustaqilligi; bu ikki jihat bir-biridan ajratilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Xalqning o‘z tabiiy resurslari va milliy boyliklarini erkin tasarruf etish huquqi qaysi tushuncha bilan ifodalanadi?",
+    "o": [
+     "Iqtisodiy suverenitet",
+     "Siyosiy suverenitet",
+     "Hududiy oliy hokimiyat",
+     "Doimiy betaraflik"
+    ],
+    "c": 0,
+    "e": "Iqtisodiy suverenitet xalqning milliy boyliklarini mustaqil tasarruf qilishi va resurslardan foydalanish usullarini erkin belgilashini anglatadi.",
+    "s": ""
+   },
+   {
+    "q": "1991-yilda Sharqiy Yevropa va SSSR hududidagi yangi davlatlarni tan olish mezonlarini qaysi tuzilma qabul qilgan?",
+    "o": [
+     "Yevropa hamjamiyati",
+     "BMT Bosh Assambleyasi",
+     "Yevropa Kengashi",
+     "MDH davlat rahbarlari Kengashi"
+    ],
+    "c": 0,
+    "e": "Mezonlar Bryusselda Yevropa hamjamiyati Kengashining tashqi ishlar vazirlari majlisida qabul qilingan; MDH davlatlari bunga e’tiroz bildirmagan.",
+    "s": ""
+   },
+   {
+    "q": "MDH davlat rahbarlari Kengashining 1992-yil 20-martdagi qarori bilan Hamdo‘stlik davlatlari qanday maqomda tan olingan?",
+    "o": [
+     "Sobiq SSSRning huquqiy vorislari",
+     "Sobiq SSSRning yagona davomchisi",
+     "BMTning yangi ta’sischi a’zolari",
+     "Betaraf kuzatuvchi davlatlar"
+    ],
+    "c": 0,
+    "e": "Qarorga ko‘ra Hamdo‘stlikka a’zo barcha davlatlar sobiq SSSR huquq va majburiyatlari bo‘yicha huquqiy vorislar sifatida tan olingan.",
+    "s": ""
+   },
+   {
+    "q": "1983-yilgi Vena konvensiyasi qaysi mulkka nisbatan vorislikni tartibga soladi?",
+    "o": [
+     "Avvalgi davlatning davlat mulkiga",
+     "Jismoniy shaxslarning mulkiga",
+     "Yuridik shaxslarning aktivlariga",
+     "Xorijiy investorlar mulkiga"
+    ],
+    "c": 0,
+    "e": "Konvensiya faqat avvalgi davlatning ichki huquqiga ko‘ra unga tegishli mol-mulk, huquq va manfaatlarga taalluqli; xususiy mulkka ta’sir etmaydi.",
+    "s": "1983-y. Vena konvensiyasi 8-m."
+   },
+   {
+    "q": "Avvalgi davlat hududida saqlanayotgan, ammo uchinchi davlatga tegishli arxivlarga vorislik qanday ta’sir qiladi?",
+    "o": [
+     "Ularga daxl qilmaydi",
+     "Voris davlatga o‘tadi",
+     "Kompensatsiya evaziga o‘tadi",
+     "Teng ulushda bo‘linadi"
+    ],
+    "c": 0,
+    "e": "Ichki huquqqa ko‘ra uchinchi davlatga tegishli arxivlar vorislik predmeti bo‘lmaydi; vorislik ularga daxl qilmaydi.",
+    "s": "1983-y. Vena konvensiyasi 24-m."
+   },
+   {
+    "q": "Suriya va Misr birlashib tuzgan BARning 1958-yilgi Muvaqqat konstitutsiyasi avvalgi shartnomalar haqida nimani belgilagan?",
+    "o": [
+     "Avvalgi hududiy doirada kuchda qoladi",
+     "Butun yangi hududga tatbiq etiladi",
+     "Barchasi o‘z kuchini yo‘qotadi",
+     "Qayta ratifikatsiya talab etiladi"
+    ],
+    "c": 0,
+    "e": "Konstitutsiyaga ko‘ra bitim va shartnomalar ratifikatsiya paytida amal qilishi belgilangan mintaqaviy doiralarda o‘z kuchini saqlab qolgan.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Davlat belgilarini sanab o‘tgan Montevideo konvensiyasi qaysi yili qabul qilingan?",
+    "o": [
+     "1933-yil",
+     "1945-yil",
+     "1969-yil",
+     "1978-yil"
+    ],
+    "e": "Davlatlarning huquq va majburiyatlari to‘g‘risidagi Montevideo konvensiyasi 1933-yil 26-dekabrda qabul qilingan; 1-moddada davlatning to‘rt belgisi sanalgan.",
+    "s": "Montevideo konvensiyasi 1-m."
+   },
+   {
+    "q": "Vorislikdagi «tabula rasa» prinsipi so‘zma-so‘z qanday tarjima qilinadi?",
+    "o": [
+     "Toza qog‘oz",
+     "Davomchilik",
+     "Teng ulush",
+     "Avvalgi holat"
+    ],
+    "e": "Tabula rasa usulida yangi davlat avvalgi davlatning huquq va majburiyatlarini to‘laligicha qaytadan ko‘rib chiqadi.",
+    "s": ""
+   },
+   {
+    "q": "1978-yilgi Vena konvensiyasining qaysi moddasi chegara shartnomalarini vorislik ta’siridan himoya qiladi?",
+    "o": [
+     "11-modda",
+     "8-modda",
+     "18-modda",
+     "36-modda"
+    ],
+    "e": "11-moddaga ko‘ra davlatlar vorisligi shartnoma bilan o‘rnatilgan chegaralar va chegara rejimiga daxl qilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Hudud qismi topshirilganda avvalgi davlatning u yerdagi ko‘chmas davlat mulki kimga o‘tadi?",
+    "o": [
+     "Voris davlatga",
+     "Avvalgi davlatda qoladi",
+     "Hudud aholisiga",
+     "BMT vasiyligiga"
+    ],
+    "e": "Topshirilayotgan hududdagi ko‘chmas mulk, shuningdek hudud faoliyatiga bog‘liq ko‘char mulk voris davlatga o‘tadi.",
+    "s": "1983-yilgi Vena konvensiyasi 14-m."
+   },
+   {
+    "q": "Shimoliy Kipr Turk Respublikasi mustaqilligini qaysi yili e’lon qilgan?",
+    "o": [
+     "1983-yil",
+     "1974-yil",
+     "1991-yil",
+     "2008-yil"
+    ],
+    "e": "1974-yilgi turk harbiy amaliyotidan so‘ng tuzilgan bu tuzilma 1983-yilda mustaqillik e’lon qilgan; BMT a’zolaridan uni faqat Turkiya tan olgan.",
+    "s": ""
+   },
+   {
+    "q": "Suriya Birlashgan Arab Respublikasi tarkibidan qaysi yili ajralib chiqqan?",
+    "o": [
+     "1961-yil",
+     "1958-yil",
+     "1967-yil",
+     "1971-yil"
+    ],
+    "e": "1958-yilda Misr bilan BARga birlashgan Suriya 1961-yilda ajralib chiqdi va uning BMTga a’zoligi qiyinchiliksiz tiklandi.",
+    "s": ""
+   },
+   {
+    "q": "De-yure tan olish odatda qanday munosabatlarga yo‘l ochadi?",
+    "o": [
+     "Diplomatik munosabatlarga",
+     "Faqat konsullik aloqasiga",
+     "Faqat savdo aloqasiga",
+     "Bir martalik muzokaraga"
+    ],
+    "e": "De-yure tan olish to‘liq va doimiy bo‘lib, diplomatik munosabatlar o‘rnatish va xalqaro shartnomalar tuzishga yo‘l ochadi.",
+    "s": ""
+   },
+   {
+    "q": "Rossiya sobiq SSSRning chet eldagi mulkini o‘z zimmasiga olgan Prezident farmoni qaysi yili chiqqan?",
+    "o": [
+     "1993-yil",
+     "1991-yil",
+     "1992-yil",
+     "1996-yil"
+    ],
+    "e": "1993-yil 8-fevraldagi farmonga Ukraina TIV bunday bir tomonlama qaror xalqaro huquq normalariga zid, deb e’tiroz bildirgan.",
+    "s": ""
+   },
+   {
+    "q": "Huquqiy vorislikda avvalgi davlatning qarzi voris davlatga umumiy qoidaga ko‘ra qanday o‘tadi?",
+    "o": [
+     "Adolatli ulushda",
+     "To‘liq hajmda",
+     "Umuman o‘tmaydi",
+     "Kreditor tanlovida"
+    ],
+    "e": "Ulush voris davlatga o‘tadigan mol-mulk, huquq va manfaatlarni hisobga olib belgilanadi; vorislik kreditorlar huquqlariga daxl qilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "«Yugoslaviya» nomini 2003-yil apreligacha qaysi respublikalar federatsiyasi saqlab qolgan?",
+    "o": [
+     "Serbiya va Chernogoriya",
+     "Serbiya va Xorvatiya",
+     "Sloveniya va Xorvatiya",
+     "Bosniya va Serbiya"
+    ],
+    "e": "Bu federatsiya sobiq YuSFR o‘rnini BMTda davom ettirishni da’vo qilgan, ammo Xavfsizlik Kengashi 1992-yilda bu da’vo umum qabul qilinmaganini qayd etgan.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoida ↔ xalqaro hujjat",
+    "pairs": [
+     [
+      "Vorislik chegara shartnomalariga daxl qilmaydi",
+      "1978-yilgi Vena konvensiyasi"
+     ],
+     [
+      "Davlat arxivlari kompensatsiyasiz o‘tadi",
+      "1983-yilgi Vena konvensiyasi"
+     ],
+     [
+      "Davlat belgilari: aholi, hudud, hukumat va boshqalar",
+      "Montevideo konvensiyasi"
+     ]
+    ]
+   },
+   {
+    "title": "Vorislik usuli yoki konsepsiyasi ↔ atama",
+    "pairs": [
+     [
+      "Barcha majburiyatlar shartsiz o‘z zimmasiga olinadi",
+      "So‘zsiz vorislik"
+     ],
+     [
+      "Avvalgi majburiyatlar to‘laligicha qayta ko‘riladi",
+      "Tabula rasa"
+     ],
+     [
+      "Yangi davlat sobiq ittifoq o‘rnini davom ettiradi",
+      "Davomchilik konsepsiyasi"
+     ]
+    ]
+   },
+   {
+    "title": "Qaror yoki voqea ↔ sana",
+    "pairs": [
+     [
+      "Xitoyning BMTdagi o‘rni XXR vakillariga o‘tkazildi",
+      "1971-yil 25-oktabr"
+     ],
+     [
+      "MDH Rossiyaning BMTdagi a’zoligini qo‘llab-quvvatladi",
+      "1991-yil 21-dekabr"
+     ],
+     [
+      "MDH davlatlari SSSRning huquqiy vorislari deb tan olindi",
+      "1992-yil 20-mart"
+     ]
+    ]
+   },
+   {
+    "title": "Tarixiy misol ↔ vorislik asosi",
+    "pairs": [
+     [
+      "1958: Suriya va Misr yagona BARni tuzdi",
+      "Davlatlar birlashishi"
+     ],
+     [
+      "1961: Suriya BAR tarkibidan chiqdi",
+      "Ajralib chiqish"
+     ],
+     [
+      "1991: SSSR o‘rnida bir necha mustaqil davlat paydo bo‘ldi",
+      "Davlatning bo‘linishi"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Birlamchi subyekt",
+    "b": "O‘z-o‘zidan, ijtimoiy organizm sifatida vujudga kelgan ishtirokchi",
+    "s": ""
+   },
+   {
+    "a": "Davlat suvereniteti",
+    "b": "Hokimiyatning ichkarida ustuvorligi, tashqarida mustaqilligi",
+    "s": ""
+   },
+   {
+    "a": "Huquqiy vorislik",
+    "b": "Davlat almashganda hudud bo‘yicha majburiyatlarning o‘tishi",
+    "s": "1978-yilgi Vena konvensiyasi 2-m."
+   },
+   {
+    "a": "Tan olinmagan davlat",
+    "b": "Hudud va boshqaruvga ega, ammo e’tirof etilmagan tuzilma",
+    "s": ""
+   },
+   {
+    "a": "Davlatsimon tuzilma",
+    "b": "Vatikan, Malta ordeni kabi o‘zini o‘zi boshqaruvchi birlashma",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatdagi ishtirokchi xalqaro huquqning qaysi turdagi subyekti hisoblanadi?",
+    "cats": [
+     "Birlamchi subyekt",
+     "Hosila subyekt",
+     "Subyektligi munozarali"
+    ],
+    "cards": [
+     {
+      "t": "A. Velora respublikasi doimiy aholi, aniq hudud va hukumatga ega bo‘lib, qo‘shnilari bilan shartnomalar tuzadi.",
+      "c": 0,
+      "e": "Davlat belgilariga ega tuzilma ijtimoiy organizm sifatida o‘z-o‘zidan paydo bo‘ladi va xalqaro huquqning asosiy, birlamchi subyekti hisoblanadi.",
+      "s": "Montevideo konvensiyasi 1-m."
+     },
+     {
+      "t": "A. Mustamlaka ostidagi xalq milliy ozodlik harakati orqali mustaqil davlat tuzish uchun kurash olib bormoqda.",
+      "c": 0,
+      "e": "Mustaqillik uchun kurashayotgan xalqlar va millatlar davlatlar bilan birga birlamchi subyektlar qatoriga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "A. Federativ tuzilishdagi Ardon davlati BMTga a’zo bo‘lib, xalqaro majburiyatlarni o‘z nomidan zimmasiga oladi.",
+      "c": 0,
+      "e": "Murakkab (federativ) davlat ham unitar davlat kabi birlamchi subyekt; tuzilish shakli subyektlik turiga ta’sir qilmaydi.",
+      "s": ""
+     },
+     {
+      "t": "A. Uch davlat ta’sis shartnomasi bilan suv resurslari bo‘yicha tashkilot tuzdi; uning vakolatlari Nizomda sanab o‘tilgan.",
+      "c": 1,
+      "e": "Hukumatlararo tashkilotni davlatlar yaratadi; uning huquq layoqati hajmi ta’sis hujjati va a’zolar irodasiga bog‘liq.",
+      "s": ""
+     },
+     {
+      "t": "A. Rim shahri ichidagi kichik hududda joylashgan, Papa boshchiligidagi tuzilma davlatlar bilan elchilar almashadi.",
+      "c": 1,
+      "e": "Vatikan davlatsimon tuzilma sifatida hosila subyektlar qatoriga kiritiladi.",
+      "s": ""
+     },
+     {
+      "t": "A. Qadimiy diniy-ritsarlik ordeni o‘z hududiga ega bo‘lmasa-da, ko‘plab davlatlar bilan diplomatik aloqa olib boradi.",
+      "c": 1,
+      "e": "Malta ordeni davlatsimon tuzilma sifatida cheklangan, hosila xalqaro subyektlikka ega deb qaraladi.",
+      "s": ""
+     },
+     {
+      "t": "A. BMT o‘z missiyasida xizmat qilgan xodimiga yetkazilgan zarar uchun davlatga xalqaro da’vo qo‘zg‘atdi.",
+      "c": 1,
+      "e": "BMT davlatlar tomonidan yaratilgan tashkilot; da’vo qo‘zg‘atish layoqati uning maqsad va funksiyalaridan kelib chiqadi.",
+      "s": ""
+     },
+     {
+      "t": "A. Yuzlab mamlakatda filiali bo‘lgan korporatsiya bir davlat bilan yirik investitsiya kelishuvi tuzdi.",
+      "c": 2,
+      "e": "TMKlarning subyektligi eng bahsli masala: ular ishtirokidagi munosabatlar asosan xalqaro xususiy huquq bilan tartibga solinadi.",
+      "s": ""
+     },
+     {
+      "t": "A. Fuqaro o‘z huquqlari buzilgani haqida xalqaro shartnomaviy qo‘mitaga individual shikoyat yubordi.",
+      "c": 2,
+      "e": "Shaxs xalqaro huquqning to‘la huquqli subyekti emas, biroq ikkinchi darajali subyekt sifatida ayrim huquqlarga ega bo‘lishi mumkin.",
+      "s": ""
+     },
+     {
+      "t": "A. Xalqaro tribunal sobiq qo‘mondonni harbiy jinoyat uchun shaxsan javobgarlikka tortdi.",
+      "c": 2,
+      "e": "Shaxsning bevosita xalqaro javobgarligi uning subyektligi haqidagi bahsda dalil bo‘ladi, ammo bu to‘liq subyektlikni anglatmaydi.",
+      "s": "Rim Statuti 25-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Quyidagilardan qaysi biri xalqaro huquqning hosila (ikkilamchi) subyekti hisoblanadi?",
+   "o": [
+    "Federativ davlat",
+    "Hukumatlararo tashkilot",
+    "Mustaqillik uchun kurashayotgan xalq",
+    "Unitar davlat"
+   ],
+   "c": 1,
+   "e": "Hosila subyektlarni birlamchi subyektlar yaratadi. Ularga hukumatlararo tashkilotlar va davlatsimon tuzilmalar kiradi. Davlatlar va kurashayotgan xalqlar birlamchi subyekt hisoblanadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Vatikan va Malta ordeni xalqaro huquqning birlamchi subyektlari hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Vatikan va Malta ordeni davlatsimon tuzilmalardir. Ular hosila (ikkilamchi) subyektlar qatoriga kiradi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "De-yure tan olish odatda qanday huquqiy oqibatga yo‘l ochadi?",
+   "o": [
+    "Faqat konsullik aloqalarini o‘rnatishga",
+    "Faqat savdo aloqalarini yo‘lga qo‘yishga",
+    "Diplomatik aloqalar va shartnomalar tuzishga",
+    "Bir martalik muzokara o‘tkazishga"
+   ],
+   "c": 2,
+   "e": "De-yure tan olish to‘liq, uzil-kesil va doimiy xarakterga ega. U diplomatik munosabatlar o‘rnatish hamda xalqaro shartnomalar tuzishga yo‘l ochadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Transmilliy korporatsiyalarning xalqaro ommaviy huquq subyekti ekanligi bahsli bo‘lishining asosiy sababi nimada?",
+   "o": [
+    "Ular ishtirokidagi munosabatlar xalqaro xususiy huquq bilan tartibga solinadi",
+    "BMT Ustavi ularning subyektligini to‘g‘ridan-to‘g‘ri taqiqlab qo‘ygan",
+    "Ular faqat bitta davlat hududida faoliyat yuritishi shart qilingan",
+    "Ularning jahon iqtisodiyotiga ta’siri amalda sezilmaydi"
+   ],
+   "c": 0,
+   "e": "TMKlar iqtisodiyot va siyosatga katta ta’sir ko‘rsatadi. Biroq ular ishtirokidagi munosabatlar asosan xalqaro xususiy huquq normalari bilan tartibga solinadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Yangi davlat avvalgi davlatning huquq va majburiyatlarini to‘laligicha qaytadan ko‘rib chiqadigan vorislik usuli qanday ataladi?",
+   "o": [
+    "So‘zsiz vorislik",
+    "Uti possidetis",
+    "Davomchilik konsepsiyasi",
+    "Tabula rasa"
+   ],
+   "c": 3,
+   "e": "Tabula rasa («toza qog‘oz») usulida yangi davlat avvalgi majburiyatlarni qaytadan ko‘rib chiqadi. So‘zsiz vorislikda esa ularni shartsiz o‘z zimmasiga oladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Xalqaro hayotda nodavlat aktorlar rolining o‘sishi davlatning rolini pasaytiradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Nodavlat munosabatlarning kengayishi ularni boshqarish vazifasini murakkablashtiradi. Natijada davlatning roli pasaymaydi, balki ortadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1983-yilda mustaqillik e’lon qilgan Shimoliy Kipr Turk Respublikasini BMT a’zolaridan qaysi biri tan olgan?",
+   "o": [
+    "Gretsiya",
+    "Buyuk Britaniya",
+    "Turkiya",
+    "Kipr Respublikasi"
+   ],
+   "c": 2,
+   "e": "Shimoliy Kipr tan olinmagan davlatga misoldir: unda davlatchilik belgilari bor, biroq BMT a’zolaridan uni faqat Turkiya tan olgan.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Davlat suverenitetini kengaytirish ham, kamaytirish ham mumkin emas.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Suverenitetga sanoq mezonlarini qo‘llab bo‘lmaydi. Uning ikki jihati — ichki ustuvorlik va tashqi mustaqillik — yaxlit va ajralmasdir.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1983-yilgi Vena konvensiyasiga ko‘ra «avvalgi davlatning davlat mulki» tarkibi qaysi huquq asosida aniqlanadi?",
+   "o": [
+    "Voris davlatning ichki huquqi",
+    "Avvalgi davlatning ichki huquqi",
+    "Mulk joylashgan uchinchi davlat huquqi",
+    "BMT Bosh Assambleyasi qarorlari"
+   ],
+   "c": 1,
+   "e": "Davlat mulki — vorislik paytida avvalgi davlatning ichki huquqiga binoan unga tegishli bo‘lgan mol-mulk, huquq va manfaatlar. Vorislik xususiy shaxslar mulkiga daxl qilmaydi.",
+   "s": "1983-yilgi Vena konvensiyasi 8-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "1961-yilda Birlashgan Arab Respublikasidan ajralib chiqqan Suriyaning BMTdagi a’zoligi qanday hal qilingan?",
+   "o": [
+    "Yangi a’zo sifatida qabul tartibi talab etilgan",
+    "Unga kuzatuvchi davlat maqomi berilgan",
+    "A’zoligi qiyinchiliksiz tiklangan",
+    "BARning o‘rni to‘liq Suriyaga o‘tkazilgan"
+   ],
+   "c": 2,
+   "e": "Suriya 1958-yilda Misr bilan birlashib, BARni tashkil etgan edi. 1961-yilda ajralib chiqqach, uning BMTga a’zoligi hech qanday qiyinchiliksiz tiklangan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Davlat bo‘linib tugatilgan va voris davlatlar boshqacha kelishmagan bo‘lsa, avvalgi davlatning davlat qarzi qanday o‘tadi?",
+   "o": [
+    "Faqat eng yirik voris davlatga to‘liq o‘tadi",
+    "Voris davlatlar o‘rtasida aholi soniga ko‘ra bo‘linadi",
+    "Kreditorlar roziligisiz hisobdan chiqariladi",
+    "O‘tadigan mulk va huquqlarni hisobga olib adolatli ulushlarda"
+   ],
+   "c": 3,
+   "e": "Qarz voris davlatlarga adolatli ulushlarda o‘tadi. Ulush ularga o‘tadigan mol-mulk, huquq va manfaatlarni hisobga olib belgilanadi. Vorislik kreditorlar huquqiga daxl qilmaydi.",
+   "s": "1983-yilgi Vena konvensiyasi 41-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "BMT Xavfsizlik Kengashining 1992-yil 30-maydagi rezolyutsiyasi Serbiya va Chernogoriyaning sobiq YuSFR a’zoligini davom ettirish da’vosini qanday baholagan?",
+   "o": [
+    "Da’vo umum qabul qilinmaganini qayd etgan",
+    "Da’voni to‘liq qo‘llab-quvvatlagan",
+    "Da’voni Xalqaro Sudga yuborgan",
+    "Da’voni shartli ravishda ma’qullagan"
+   ],
+   "c": 0,
+   "e": "Yugoslaviya Federativ Respublikasi sobiq federatsiya hududi va aholisining qariyb yarmini saqlab qolgan edi. Shunga qaramay, uning BMT a’zoligini avtomatik davom ettirish da’vosi umum qabul qilinmagan.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "GDR GFR tarkibiga kirganda GFR shartnomalari o‘z kuchida qolgan va sobiq GDR hududiga ham tatbiq etilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "1990-yilgi birlashish shartnomasiga ko‘ra GFR shartnomalari butun hududda amal qila boshlagan. GDR shartnomalari esa uning sheriklari bilan birgalikda ko‘rib chiqilgan.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Bitimga ko‘ra Alvon davlati o‘zining Tarsa viloyatini qo‘shni Merdiyaga topshirdi; mulk taqsimoti haqida alohida kelishuv tuzilmadi. Viloyatda Alvonga tegishli davlat binolari va viloyat temir yo‘llarida ishlaydigan vagonlar bor. Alvon poytaxtidagi muzeyda esa viloyatga aloqasi yo‘q kolleksiya saqlanadi. Merdiyaga nima o‘tadi?",
+   "o": [
+    "Faqat viloyatdagi davlat binolari",
+    "Viloyatdagi binolar va viloyat faoliyatiga aloqador vagonlar",
+    "Binolar, vagonlar va poytaxtdagi kolleksiya",
+    "Hech narsa, chunki mulk faqat alohida bitim bilan o‘tadi"
+   ],
+   "c": 1,
+   "e": "Hudud qismi topshirilganda va kelishuv bo‘lmaganda voris davlatga ikki turdagi mulk o‘tadi: ko‘chmas davlat mulki hamda topshirilayotgan hudud faoliyatiga aloqador ko‘char mulk.",
+   "s": "1983-yilgi Vena konvensiyasi 14-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Federativ Valoriya davlati tugatilib, o‘rnida uchta mustaqil davlat tashkil topdi. Ular o‘rtasida chet eldagi mulk bo‘yicha bitim tuzilmadi. Voris davlatlardan biri o‘zini yagona davomchi deb e’lon qildi va Valoriyaning xorijdagi barcha elchixona binolarini bir tomonlama o‘z mulki sifatida ro‘yxatdan o‘tkazdi. Bu harakat qanday baholanadi?",
+   "o": [
+    "Qonuniy, chunki davomchi davlat chet eldagi mulkni to‘liq oladi",
+    "Qonuniy, chunki xorijdagi mulk birinchi talab qilganga o‘tadi",
+    "Noqonuniy, chunki mulk voris davlatlarga adolatli ulushlarda o‘tadi",
+    "Noqonuniy, chunki mulk joylashgan davlat ixtiyoriga o‘tadi"
+   ],
+   "c": 2,
+   "e": "Davlat bo‘linganda, kelishuv bo‘lmasa, chet eldagi mulk voris davlatlarga adolatli ulushlarda o‘tadi. Bir tomonlama davomchilik e’loni boshqa vorislarning huquqlarini buzadi.",
+   "s": "1983-yilgi Vena konvensiyasi 18-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "2-bob. Imzo ortidagi davlat",
+  "intro": "K.H. ikkinchi nusxadagi imzoni tekshirib, u 1997-yilgi to‘ntarishdan so‘ng Belvarda hokimiyatga kelgan Muvaqqat kengash raisiga tegishli ekanini aniqladi. Ertasi kuni L.V. dastlabki maslahatlashuvda «bu imzo hozirgi Belvarni bog‘lamaydi» dedi va yana bir xabarni ma’lum qildi: Zarinning yuqori oqimi 2010-yildan beri Belvardan ajralib chiqqan Tirkon Respublikasi nazoratida. A.S. parlament minbaridan «tan olinmagan Tirkon — xalqaro huquq uchun yo‘q joy» deb bayonot berdi. D.M. esa Belvar davlat arxivida 1998-yilgi xaritalarning asl nusxalari saqlanayotganini aniqladi, R.T. bo‘lsa shogirdiga: «Endi har bir so‘zni vorislik huquqi tarozisida tort», dedi.",
+  "outro": "Kechqurun D.M. dan qisqa xabar keladi: Tirkonning hozirgi tashqi ishlar vaziri 1998-yilda Belvar delegatsiyasi tarkibida shartnoma loyihasini o‘z qo‘li bilan tahrir qilgan ekan.",
+  "qs": [
+   {
+    "q": "K.H. aniqladi: 1998-yilgi shartnomani to‘ntarish bilan kelgan Muvaqqat kengash raisi imzolagan, keyin Belvarda konstitutsiyaviy tuzum tiklangan. L.V.: «Bu vorislik holati, shartnoma bizni bog‘lamaydi». Dalil qanday baholanadi?",
+    "o": [
+     "Asossiz: hukumat almashinuvi vorislik tug‘dirmaydi",
+     "Asosli: to‘ntarish hukumati aktlari tiklangan tuzumni bog‘lamaydi",
+     "Asosli: hukumat almashinuvi tabula rasa vorisligini tug‘diradi",
+     "Asossiz, agar shartnoma BMTda ro‘yxatdan o‘tgan bo‘lsa"
+    ],
+    "e": "Vorislik faqat hududiy o‘zgarishda yuzaga keladi; hukumatning, hatto g‘ayrikonstitutsiyaviy almashinuvi ham shartnomaning davlat uchun majburiylik kuchiga ta’sir qilmaydi.",
+    "s": "1969-y. Vena konvensiyasi 26-m."
+   },
+   {
+    "q": "A.S. ta’kidladi: Belvar 2004-yilda federatsiyadan unitar davlatga aylangan. Bu o‘zgarish 1998-yilgi shartnomaga qanday ta’sir qiladi?",
+    "o": [
+     "Ta’sir qilmaydi: bu vorislik asosi emas",
+     "Shartnoma o‘z kuchini yo‘qotadi, vorislik boshlanadi",
+     "Shartnoma faqat qayta ratifikatsiyadan so‘ng amal qiladi",
+     "Shartnoma ad hoc tan olish orqali tiklanadi"
+    ],
+    "e": "Davlat tuzilishi (federatsiya–unitar) yoki boshqaruv shaklidagi o‘zgarishlar shartnomalarga daxl qilmaydi: vorislik faqat hudud bo‘yicha suverenitet almashganda yuzaga keladi.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon o‘z aholisi, hududi, hukumati va qonunlariga ega, biroq uni BMTning faqat uch a’zosi tan olgan. Xalqaro amaliyotda bunday tuzilma qanday ataladi?",
+    "o": [
+     "Tan olinmagan davlat",
+     "Davlatsimon tuzilma",
+     "Kurashayotgan tomon",
+     "Hosila xalqaro huquq subyekti"
+    ],
+    "e": "Davlatchilik belgilariga ega, lekin BMT a’zolari tomonidan keng diplomatik tan olinmagan tuzilmalar tan olinmagan davlatlar deyiladi; misol — Shimoliy Kipr, Janubiy Osetiya.",
+    "s": ""
+   },
+   {
+    "q": "A.S.: «Tirkonni hech kim tan olmagan, demak u xalqaro huquq subyekti sifatida mavjud emas». Bu qarash qaysi nazariyaga mos keladi?",
+    "o": [
+     "Konstitutiv nazariya",
+     "Deklarativ nazariya",
+     "Tabula rasa prinsipi",
+     "Siyosiy davomchilik konsepsiyasi"
+    ],
+    "e": "Konstitutiv nazariyaga ko‘ra aynan tan olish faktik holatni yuridik holatga aylantiradi va subyektlikni yaratadi; tan olinmagan tuzilma subyekt hisoblanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "R.T. A.S. ga e’tiroz bildirdi: davlat tashkil topishi bilanoq subyekt bo‘ladi. Shunga qaramay, nega Tirkonning xalqaro maydondagi imkoniyatlari cheklangan?",
+    "o": [
+     "Huquqlardan amalda foydalanish tan olinishga bog‘liq",
+     "Deklarativ nazariya amaldagi huquqda rad etilgan",
+     "Tan olinmagan tuzilma suverenitetdan mahrum bo‘ladi",
+     "Tan olish huquqi faqat BMT Xavfsizlik Kengashiga tegishli"
+    ],
+    "e": "Deklarativ yondashuvda subyektlik tan olinishga bog‘liq emas, ammo yangi davlatning o‘z huquqlaridan amalda foydalanishi boshqa davlatlar uni tan olishiga bog‘liq bo‘lib qoladi.",
+    "s": ""
+   },
+   {
+    "q": "Sardoriya hukumati Tirkonda elchixona ochish va u bilan suv taqsimoti shartnomasini tuzishni ko‘rib chiqmoqda. Buning uchun tan olishning qaysi turi zarur?",
+    "o": [
+     "De-yure tan olish",
+     "De-fakto tan olish",
+     "Ad hoc tan olish",
+     "Isyonchi tomon sifatida tan olish"
+    ],
+    "e": "De-yure tan olish to‘liq va uzil-kesil bo‘lib, diplomatik munosabatlar o‘rnatish va xalqaro shartnomalar tuzishga yo‘l ochadi; de-fakto tan olish bunga yetarli emas.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon 2010-yilda Belvar hududining yuqori Zarin qismida mustaqillik e’lon qildi, Belvar esa davlat sifatida saqlanib qoldi. Vorislikning qaysi asosi yuz bergan?",
+    "o": [
+     "Hudud qismida yangi davlat tashkil topishi",
+     "Davlatning bo‘linib, butunlay tugatilishi",
+     "Bir davlatning boshqasi tarkibiga kirishi",
+     "Hudud qismining boshqa davlatga o‘tishi"
+    ],
+    "e": "Avvalgi davlat saqlanib qolib, uning hududi qismida yangi davlat paydo bo‘lsa — bu ajralib chiqish; bo‘linishda esa avvalgi davlat to‘liq tugaydi.",
+    "s": ""
+   },
+   {
+    "q": "L.V.: «Tirkon ajralib chiqqan bo‘lsa-da, Belvar avvalgi davlat sifatida qoldi». Belvarning shartnomaviy munosabatlari va BMT a’zoligi qanday bo‘ladi?",
+    "o": [
+     "O‘zgarmaydi, ajralgan hududga oid shartnomalar bundan mustasno",
+     "Hammasi qayta ko‘riladi, BMT a’zoligi uchun ariza qayta beriladi",
+     "A’zolik saqlanadi, shartnomalar Tirkon bilan teng taqsimlanadi",
+     "Faqat Xavfsizlik Kengashi qarori bilan saqlanib qolishi mumkin"
+    ],
+    "e": "Bir qismi avvalgi davlat sifatida qolsa, uning shartnomalari va BMTdagi a’zoligi saqlanadi; faqat ajralgan hududga bevosita daxldor shartnomalar istisno. Misol — 1947-y. Hindiston.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon tashqi ishlar vaziri bayonot berdi: «Belvardan qolgan barcha shartnomalarni boshidan qayta ko‘rib chiqamiz». Bu vorislikning qaysi usuli?",
+    "o": [
+     "Tabula rasa",
+     "So‘zsiz vorislik",
+     "Siyosiy davomchilik",
+     "Ad hoc vorislik"
+    ],
+    "e": "Tabula rasa («toza qog‘oz») usulida yangi davlat avvalgi davlatning huquq va majburiyatlarini to‘liq qaytadan ko‘rib chiqadi; amaliyotda u so‘zsiz vorislik bilan aralash qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "Vazir 1998-yilgi shartnoma bilan Zarin bo‘ylab belgilangan chegara chizig‘ini ham qayta ko‘rib chiqishini aytdi. K.H. qanday huquqiy javob beradi?",
+    "o": [
+     "Vorislik shartnomaviy chegara va uning rejimiga daxl qilmaydi",
+     "Tabula rasa usuli chegaralarga ham to‘liq tatbiq etiladi",
+     "Chegara Tirkon tan olingandagina unga majburiy bo‘ladi",
+     "Rejim saqlanadi, ammo chegara chizig‘i qayta belgilanadi"
+    ],
+    "e": "Yangi davlat chegaralar va ularning rejimini avvalgi davlatda qanday bo‘lsa, shundayligicha qabul qiladi; norozilik bo‘lsa, xalqaro huquq qoidalariga to‘liq amal qilib muzokara talab etadi.",
+    "s": "1978-y. Vena konvensiyasi 11-m."
+   },
+   {
+    "q": "2015-yilda Belvar daryo bo‘yidagi Qorasoy hududini Sardoriyaga topshirgan. U yerda Belvarning nasos stansiyasi va faqat shu hududda ishlaydigan daryo kemalari bor edi. Ular kimga o‘tadi?",
+    "o": [
+     "Ikkalasi ham Sardoriyaga o‘tadi",
+     "Stansiya Sardoriyaga o‘tadi, kemalar Belvarda qoladi",
+     "Ikkalasi ham Belvar mulki bo‘lib qoladi",
+     "Ikkalasi faqat to‘liq kompensatsiya evaziga o‘tadi"
+    ],
+    "e": "Hudud qismi topshirilganda avvalgi davlatning ko‘chmas mulki, shuningdek shu hudud faoliyatiga aloqador ko‘char mulki (transport vositalari va h.k.) voris davlatga o‘tadi.",
+    "s": "1983-y. Vena konvensiyasi 14-m."
+   },
+   {
+    "q": "D.M. Belvar arxivida Tirkon hududiga oid xaritalar va suv o‘lchash jurnallarini topdi; Tirkon ularni talab qilmoqda. Arxivning qaysi qismi odatda voris davlatga o‘tadi?",
+    "o": [
+     "Hududni boshqarish uchun zarur va unga bevosita oid qismi",
+     "Belvar arxivining Tirkon aholisi soniga mutanosib ulushi",
+     "Faqat Tirkon mustaqilligidan keyin yaratilgan hujjatlar",
+     "Hech qaysi qismi, chunki arxiv fondlari bo‘linmaydi"
+    ],
+    "e": "Voris davlatga hududini samarali boshqarish uchun zarur hamda uning hududiga bevosita tegishli arxiv qismlari o‘tadi; fondlar yaxlitligi prinsipi buni istisno etmaydi.",
+    "s": "1983-y. Vena konvensiyasi 30-m."
+   },
+   {
+    "q": "Belvar 2006-yilda Zarindagi to‘g‘on uchun xorijiy bankdan kredit olgan; to‘g‘on hozir Tirkon hududida. Shu qarz bo‘yicha Tirkon ulushi qanday aniqlanadi?",
+    "o": [
+     "Unga o‘tgan mulk va manfaatlarni hisobga olib, adolatli ulushda",
+     "Tirkon aholisi soniga qat’iy mutanosib ravishda belgilanadi",
+     "Ulush yo‘q: tabula rasa tufayli Tirkon qarzni o‘z zimmasiga olmaydi",
+     "Kreditor bank bir tomonlama belgilagan ulushda to‘lanadi"
+    ],
+    "e": "Avvalgi davlat qarzi voris davlatga adolatli ulushda o‘tadi: ulush qarz bilan bog‘liq holda unga o‘tadigan mol-mulk, huquq va manfaatlarni hisobga olib belgilanadi.",
+    "s": "1983-y. Vena konvensiyasi 37-m."
+   },
+   {
+    "q": "1999-yilda Sardoriya va Belvar ta’sis etgan Zarin havzasi hukumatlararo komissiyasi Gaagadagi jarayonda o‘z pozitsiyasini bildirmoqchi. Komissiya qanday subyekt?",
+    "o": [
+     "Hosila subyekt, layoqati ta’sis hujjatiga bog‘liq",
+     "Birlamchi subyekt, chunki davlatlar tomonidan tuzilgan",
+     "Subyekt emas, ikki vazirlik o‘rtasidagi ichki organ",
+     "Davlatsimon tuzilma, o‘z suverenitetiga ega"
+    ],
+    "e": "Hukumatlararo tashkilotlarni birlamchi subyektlar — davlatlar yaratadi; shu bois ular hosila subyekt bo‘lib, huquq layoqati hajmi ta’sis hujjati va maqsadlariga bog‘liq.",
+    "s": ""
+   },
+   {
+    "q": "To‘g‘onni qurgan transmilliy «Akva-Trans» kompaniyasi Zarin nizosi bo‘yicha Xalqaro Sudda mustaqil taraf sifatida qatnashmoqchi. Bu mumkinmi?",
+    "o": [
+     "Yo‘q: Sudda faqat davlatlar taraf bo‘la oladi",
+     "Ha, agar Tirkon unga yozma rozilik bersa",
+     "Ha, chunki TMK to‘la huquqli xalqaro subyekt",
+     "Faqat Bosh Assambleya maxsus ruxsati bilan"
+    ],
+    "e": "Xalqaro Sudda ish bo‘yicha faqat davlatlar taraf bo‘la oladi; TMKlar to‘la huquqli xalqaro subyekt emas, ular ishtirokidagi munosabatlar asosan xalqaro xususiy huquq bilan tartibga solinadi.",
+    "s": "Xalqaro Sud Statuti 34-m. 1-q."
+   }
+  ]
+ }
+}

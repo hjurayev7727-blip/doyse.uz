@@ -1,0 +1,896 @@
+{
+ "ok": true,
+ "why": "",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda kreditorning zarar undirish talabi uchun qaysi shart yetishmaydi?",
+     "cats": [
+      "Huquqqa xilof xatti-harakat",
+      "Zarar",
+      "Sababiy bog‘lanish",
+      "Ayb"
+     ],
+     "cards": [
+      {
+       "t": "A. tovarni aynan shartnomadagi kunda, kelishilgan miqdor va sifatda topshirdi, ammo xaridor undan baribir zarar undirmoqchi.",
+       "c": 0,
+       "e": "Qarzdor majburiyatni lozim darajada bajargan. Shartnoma yoki qonunni buzish bo‘lmagani uchun javobgarlik vujudga kelmaydi.",
+       "s": ""
+      },
+      {
+       "t": "Bank to‘lovni mijoz yozgan rekvizitlar bo‘yicha aniq o‘tkazdi; keyin rekvizitlarni mijozning o‘zi xato yozgani ma’lum bo‘ldi.",
+       "c": 0,
+       "e": "Bank topshiriqni aynan mijoz ko‘rsatmasiga muvofiq bajargan, ya’ni majburiyatni buzmagan. Mijoz o‘z xatosi oqibatlarini o‘zi ko‘taradi.",
+       "s": ""
+      },
+      {
+       "t": "Ta’minotchi tovarni ikki kun kech yetkazdi; xaridor shu kunlarda hech qanday yo‘qotish ko‘rmagan bo‘lsa-da, zarar undirishni talab qildi.",
+       "c": 1,
+       "e": "Zarar undirilishi uchun yo‘qotish haqiqatda mavjud bo‘lishi va isbotlanishi kerak. Neustoyka esa zarar isbotlanmasa ham undiriladi.",
+       "s": "FK 14-m."
+      },
+      {
+       "t": "Pudratchi ta’mirni kechiktirdi. Do‘kon o‘sha kunlarda soliq organi qarori bilan muhrlangan edi, ammo buyurtmachi tushum yo‘qotilishini undan talab qildi.",
+       "c": 2,
+       "e": "Tushum pudratchining kechikishi tufayli emas, do‘kon muhrlangani sababli yo‘qolgan. Buzilish bilan zarar o‘rtasida sababiy bog‘lanish yo‘q.",
+       "s": ""
+      },
+      {
+       "t": "Ijaraga beruvchi binoni kech topshirdi; ijarachi esa xodimi kasal bo‘lgani sababli yopilgan boshqa filialining tushumini ham undan talab qildi.",
+       "c": 2,
+       "e": "Boshqa filial tushumining yo‘qolishi binoni kech topshirish oqibati emas. Qarzdor faqat o‘z buzilishi keltirib chiqargan zarar uchun javob beradi.",
+       "s": ""
+      },
+      {
+       "t": "Tadbirkor bo‘lmagan B. qo‘shnisidan olgan suratni qulflangan seyfda saqladi; seyfni buzib kirgan o‘g‘ri suratni olib ketdi.",
+       "c": 3,
+       "e": "Tadbirkor bo‘lmagan qarzdor ayb bo‘lgandagina javob beradi. Barcha oqilona ehtiyot choralarini ko‘rgan B. aybsiz deb topiladi.",
+       "s": "FK 333-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Ko‘p shaxsli javobgarlik: tavsif ↔ atama",
+     "pairs": [
+      [
+       "Kreditor qarzdorlardan istalganidan to‘liq ijroni talab qiladi",
+       "Solidar javobgarlik"
+      ],
+      [
+       "Har bir qarzdor faqat o‘z hissasi doirasida javob beradi",
+       "Ulushli javobgarlik"
+      ],
+      [
+       "Asosiy qarzdor qondirmagan talab bo‘yicha qo‘shimcha javob",
+       "Subsidiar javobgarlik"
+      ],
+      [
+       "Kreditorga to‘lagan shaxsning aybdorga qaytarma talabi",
+       "Regress"
+      ]
+     ],
+     "e": "Javobgarlik bir necha shaxs o‘rtasida ulushli, solidar yoki subsidiar taqsimlanadi. O‘zgalar aybi uchun to‘lagan shaxs aybdorga regress talabi qo‘yadi.",
+     "s": ""
+    },
+    {
+     "title": "Vaziyat ↔ neustoyka taqdiri",
+     "pairs": [
+      [
+       "Penya kreditor zararidan bir necha barobar ortiq",
+       "Sud uni kamaytirishi mumkin"
+      ],
+      [
+       "Tadbirkor sel tufayli kechikdi, oldini olib bo‘lmagan",
+       "Qarzdor uni to‘lamaydi"
+      ],
+      [
+       "Asosiy shartnoma haqiqiy emas deb topildi",
+       "Neustoyka sharti ham kuchsiz"
+      ],
+      [
+       "Neustoyka keyinroq alohida yozma kelishuvda belgilandi",
+       "Kelishuv kuchga ega"
+      ]
+     ],
+     "e": "Neustoyka asosiy majburiyatga tobe va alohida yozma kelishuvda ham belgilanishi mumkin. Qarzdor javobgar bo‘lmasa, u undirilmaydi; nomutanosib bo‘lsa, sud kamaytiradi.",
+     "s": "FK 326-m.; FK 259-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Asosiy qarzdor kreditor talabini qondirishdan bosh tortdi. Qonunga ko‘ra subsidiar javobgar ham bor. Kreditor endi nima qila oladi?",
+     "o": [
+      "Talabni subsidiar javobgarga qo‘yadi",
+      "Talabdan voz kechgan hisoblanadi",
+      "Faqat asosiy qarzdordan undirishni kutadi",
+      "Talabni davlat organiga qo‘yadi"
+     ],
+     "c": 0,
+     "e": "Asosiy qarzdor talabni qondirishdan bosh tortsa yoki oqilona muddatda javob bermasa, kreditor talabni subsidiar javobgar shaxsga qo‘yishi mumkin.",
+     "s": "FK 329-m. 2-q."
+    },
+    {
+     "q": "Kreditor asosiy qarzdorga qarshi talabini o‘zaro hisob-kitob bilan qanoatlantira oladi. Subsidiar javobgarga talab qo‘ya oladimi?",
+     "o": [
+      "Yo‘q, bunday holda qo‘ya olmaydi",
+      "Ha, qaysi birini tanlashni o‘zi hal qiladi",
+      "Ha, lekin talabning yarmiga",
+      "Faqat sud ruxsati bilan qo‘yadi"
+     ],
+     "c": 0,
+     "e": "Talabni asosiy qarzdorga qarshi hisob-kitob yoki so‘zsiz undirish yo‘li bilan qanoatlantirish mumkin bo‘lsa, kreditor subsidiar javobgarga talab qo‘yishga haqli emas.",
+     "s": "FK 329-m. 3-q."
+    },
+    {
+     "q": "Kreditor majburiyat buzilganidan zarar undirmoqchi. Zarar mavjudligi va uning miqdorini kim isbotlaydi?",
+     "o": [
+      "Kreditor",
+      "Qarzdor",
+      "Sud o‘z tashabbusi bilan",
+      "Notarius"
+     ],
+     "c": 0,
+     "e": "Zarar undirish talabida yo‘qotish va uning miqdorini talab qiluvchi kreditor isbotlaydi. Qarzdor esa o‘zini javobgarlikdan ozod qiluvchi holatni isbotlaydi.",
+     "s": ""
+    },
+    {
+     "q": "Sotuvchi turga xos tovar — 100 qop unni bermadi. Xaridor unni boshqa joydan oqilona narxda sotib oldi. U sotuvchidan nimani undira oladi?",
+     "o": [
+      "Zaruriy xarajat va boshqa zararni",
+      "Faqat unning shartnomadagi narxini",
+      "Hech narsani, chunki o‘zi sotib olgan",
+      "Faqat yetkazib berish xarajatini"
+     ],
+     "c": 0,
+     "e": "Turga xos ashyo berilmasa, kreditor uni uchinchi shaxslardan oqilona narxda sotib olib, zaruriy xarajatlar va boshqa zararni qarzdordan undirishga haqli.",
+     "s": "FK 328-m."
+    },
+    {
+     "q": "Qarzdor bitta individual belgilangan ashyoni ikki kreditorga berish majburiyatini oldi, ashyo hali qarzdorda. Ashyoni olishda kim ustun?",
+     "o": [
+      "Majburiyati oldinroq vujudga kelgan kreditor",
+      "Ko‘proq haq to‘lagan kreditor",
+      "Qarzdor o‘zi tanlagan kreditor",
+      "Ashyo ikkala kreditorga teng ulushda beriladi"
+     ],
+     "c": 0,
+     "e": "Bir ashyoni bir necha kreditorga berish majburiyati bo‘lsa, majburiyat avval vujudga kelgan kreditor ustun turadi; buni aniqlab bo‘lmasa — avval da’vo qo‘ygan kreditor.",
+     "s": "FK 331-m."
+    },
+    {
+     "q": "Bajarish yuklatilgan tashuvchi yukni buzdi, qarzdor kreditorga zararni to‘ladi. Qarzdor endi tashuvchiga nisbatan nimaga haqli?",
+     "o": [
+      "Regress tartibida talab qo‘yishga",
+      "Hech narsaga, xavf o‘z zimmasida",
+      "Kreditordan pulni qaytarib olishga",
+      "Davlatdan tovon olishga"
+     ],
+     "c": 0,
+     "e": "Uchinchi shaxs buzgan majburiyat uchun kreditor oldida qarzdor javob beradi. To‘lagan qarzdor esa aybdor ijrochiga regress talabi bilan murojaat qiladi.",
+     "s": ""
+    },
+    {
+     "q": "Boy berilgan foyda miqdorini aniqlashda kreditorning nimasi hisobga olinadi?",
+     "o": [
+      "Foyda olish uchun ko‘rgan choralari",
+      "Sudga murojaat qilgan sanasi",
+      "Shaxsiy yillik daromad deklaratsiyasi",
+      "Raqobatchilarining o‘rtacha daromadi"
+     ],
+     "c": 0,
+     "e": "Boy berilgan foyda taxmin emas: kreditor uni olish uchun qanday choralar ko‘rgani va qanday tayyorgarlik qilgani hisobga olinadi.",
+     "s": "FK 324-m. 3-q."
+    },
+    {
+     "q": "Ijarachi kelishilgan ijara haqini to‘lamadi. Bu holat qanday javobgarlikni keltirib chiqaradi?",
+     "o": [
+      "Shartnomaviy javobgarlik",
+      "Shartnomadan tashqari javobgarlik",
+      "Ma’muriy javobgarlik",
+      "Intizomiy javobgarlik"
+     ],
+     "c": 0,
+     "e": "Ijara haqini to‘lash burchi taraflar tuzgan shartnomadan kelib chiqadi; uni buzish shartnomaviy fuqarolik-huquqiy javobgarlikka sabab bo‘ladi.",
+     "s": ""
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Subsidiar javobgarga talab qo‘yishdan oldin kreditor kimga murojaat qilishi shart?",
+     "o": [
+      "Asosiy qarzdorga",
+      "Sudga",
+      "Notariusga",
+      "Kreditorlar yig‘ilishiga"
+     ],
+     "e": "Subsidiar javobgarlik qo‘shimcha xususiyatga ega: kreditor talabini avval asosiy qarzdorga qo‘yadi.",
+     "s": "FK 329-m. 1-q."
+    },
+    {
+     "q": "Subsidiar javobgarga da’vo qo‘yilsa, u ishda ishtirok etishga kimni jalb qilishi kerak?",
+     "o": [
+      "Asosiy qarzdorni",
+      "Kreditorning xodimini",
+      "Kafil bankni",
+      "Prokurorni"
+     ],
+     "e": "Subsidiar javobgar asosiy qarzdorni ishga jalb etmasa, asosiy qarzdor uning regress talabiga kreditorga qarshi e’tirozlarini qo‘yishi mumkin.",
+     "s": "FK 329-m. 4-q."
+    },
+    {
+     "q": "Individual ashyo uchinchi shaxs mulkiga topshirilgan bo‘lsa, kreditor qarzdordan nimani talab qiladi?",
+     "o": [
+      "Zararni to‘lashni",
+      "Ashyoni olib berishni",
+      "Ashyoning nusxasini",
+      "Shartnomani yangilashni"
+     ],
+     "e": "Ashyo mulk huquqi bilan uchinchi shaxsga o‘tgan bo‘lsa, kreditorning uni olib qo‘yish huquqi yo‘qoladi; u zararni to‘lashni talab qiladi.",
+     "s": "FK 331-m."
+    },
+    {
+     "q": "Majburiyatni buzganlik uchun fuqarolik-huquqiy javobgarlik qanday tusga ega?",
+     "o": [
+      "Mulkiy",
+      "Intizomiy",
+      "Jinoiy",
+      "Ma’muriy"
+     ],
+     "e": "Javobgarlik huquqbuzarning mol-mulkiga qaratiladi: zarar, neustoyka, foiz to‘lash yoki zakalatdan mahrum bo‘lish.",
+     "s": ""
+    },
+    {
+     "q": "Fuqarolik-huquqiy javobgarlikning asosiy vazifasi qaysi?",
+     "o": [
+      "Zararni qoplash",
+      "Huquqbuzarni jazolash",
+      "Davlat daromadini oshirish",
+      "Jamoatchilikni ogohlantirish"
+     ],
+     "e": "Javobgarlik avvalo kreditorning buzilgan mulkiy holatini tiklashga, ya’ni kompensatsiyaga qaratilgan.",
+     "s": ""
+    },
+    {
+     "q": "Bir ashyo bo‘yicha majburiyatlar qachon vujudga kelgani aniqlanmasa, ashyo kimga beriladi?",
+     "o": [
+      "Avval da’vo qo‘ygan kreditorga",
+      "Ko‘proq to‘lagan kreditorga",
+      "Qarzdor o‘zi tanlagan kreditorga",
+      "Qur’a tashlab aniqlanganga"
+     ],
+     "e": "Majburiyat oldin vujudga kelgan kreditorni aniqlab bo‘lmasa, ustunlik avval da’vo qo‘ygan kreditorga beriladi.",
+     "s": "FK 331-m."
+    },
+    {
+     "q": "Neustoykani kamaytirishda sud qarzdorning nimasini e’tiborga oladi?",
+     "o": [
+      "Majburiyatni qay darajada bajarganini",
+      "Shartnoma imzolangan joyni",
+      "Ta’sischilarining fuqaroligi va yoshini",
+      "Ish yuritish tilini"
+     ],
+     "e": "Sud qarzdor majburiyatni qanchalik bajarganini, taraflarning mulkiy holatini va kreditorning manfaatlarini e’tiborga oladi.",
+     "s": "FK 326-m."
+    },
+    {
+     "q": "Ayrim turdagi majburiyatlar bo‘yicha zararni to‘liq qoplash huquqi nima bilan cheklanishi mumkin?",
+     "o": [
+      "Qonun bilan",
+      "Hokim qarori bilan",
+      "Bank ko‘rsatmasi bilan",
+      "Kreditor xati bilan"
+     ],
+     "e": "Ayrim turdagi majburiyatlar (masalan, tashish) bo‘yicha qonun qarzdor to‘laydigan zarar hajmini cheklashi mumkin.",
+     "s": "FK 332-m. 1-q."
+    },
+    {
+     "q": "Zakalat to‘g‘risidagi kelishuv qanday shaklda tuziladi?",
+     "o": [
+      "Yozma shaklda",
+      "Og‘zaki ham yetarli",
+      "Faqat sud orqali",
+      "Faqat elektron"
+     ],
+     "e": "Zakalat to‘g‘risidagi kelishuv summasidan qat’i nazar yozma shaklda tuzilishi kerak.",
+     "s": "FK 311-m. 2-q."
+    },
+    {
+     "q": "Penya odatda nimaga nisbatan foizda hisoblanadi?",
+     "o": [
+      "Bajarilmagan majburiyat summasiga",
+      "Qarzdorning ustav fondiga",
+      "Kreditorning yillik sof daromadiga",
+      "Davlat boji miqdoriga"
+     ],
+     "e": "Penya kechikishning har bir kuni uchun bajarilmagan (to‘lanmagan) majburiyat summasiga nisbatan foizda hisoblanadi.",
+     "s": "FK 261-m. 3-q."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vaziyat ↔ zakalat taqdiri",
+     "pairs": [
+      [
+       "Zakalat bergan xaridor shartnomadan bosh tortdi",
+       "Sotuvchida qoladi"
+      ],
+      [
+       "Ijro boshlanmay, taraflar kelishib shartnomani bekor qildi",
+       "Qaytariladi"
+      ],
+      [
+       "Zakalat bergan taraf aybdor, zarar zakalatdan ortiq",
+       "Farqi qo‘shimcha undiriladi"
+      ]
+     ]
+    },
+    {
+     "title": "Javobgarlikni cheklash: vaziyat ↔ oqibat",
+     "pairs": [
+      [
+       "MChJlar ehtiyotsiz buzilish zararini 10 mln bilan chekladi",
+       "Cheklov amal qiladi"
+      ],
+      [
+       "Do‘kon iste’molchi bilan qonuniy javobgarlikni kamaytirdi",
+       "Cheklov haqiqiy emas"
+      ],
+      [
+       "Cheklov na qonunda, na shartnomada bor",
+       "Zarar to‘liq qoplanadi"
+      ]
+     ]
+    },
+    {
+     "title": "Misol ↔ javobgarlik turi",
+     "pairs": [
+      [
+       "Pudratchi ta’mirni sifatsiz bajardi",
+       "Shartnomaviy javobgarlik"
+      ],
+      [
+       "Haydovchi begona mashinani urib yubordi",
+       "Shartnomadan tashqari"
+      ],
+      [
+       "Qarzdor to‘lamagach, qonunga ko‘ra qo‘shimcha shaxs to‘laydi",
+       "Subsidiar javobgarlik"
+      ]
+     ]
+    },
+    {
+     "title": "Muddatni o‘tkazish: vaziyat ↔ oqibat",
+     "pairs": [
+      [
+       "Xaridor tovarni olmay, sotuvchi ombor ijarasiga to‘ladi",
+       "Xaridor qoplaydi"
+      ],
+      [
+       "Ta’minotchi kechikkani sabab xaridor ortiqcha xarajat qildi",
+       "Ta’minotchi qoplaydi"
+      ],
+      [
+       "Buyurtmachi chizmani bermagani sabab ish kechikdi",
+       "Pudratchi kechikmagan"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Zakalat",
+     "b": "Shartnomani tasdiqlab, to‘lov hisobiga oldindan berilgan pul",
+     "s": "FK 311-m."
+    },
+    {
+     "a": "Qo‘pol ehtiyotsizlik",
+     "b": "Har kim ko‘radigan eng oddiy choralarni ham ko‘rmaslik",
+     "s": ""
+    },
+    {
+     "a": "Ayb",
+     "b": "Huquqbuzarning o‘z harakati va oqibatiga ruhiy munosabati",
+     "s": ""
+    },
+    {
+     "a": "Lozim darajada bajarmaslik",
+     "b": "Ijroning sifat, miqdor, muddat yoki joy shartlariga zidligi",
+     "s": ""
+    },
+    {
+     "a": "Jarima",
+     "b": "Buzilish uchun bir marta qat’iy summada olinadigan neustoyka",
+     "s": "FK 261-m. 2-q."
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda majburiyat qay tarzda buzilgan?",
+     "cats": [
+      "Umuman bajarilmagan",
+      "Muddati buzilgan",
+      "Sifati buzilgan",
+      "Miqdori yoki butligi buzilgan"
+     ],
+     "cards": [
+      {
+       "t": "Sotuvchi oldindan to‘langan 50 qop sementni yetkazmadi va pulni ham qaytarmadi.",
+       "c": 0,
+       "e": "Qarzdor kelishilgan harakatni umuman amalga oshirmagan — bu majburiyatni bajarmaslikdir.",
+       "s": ""
+      },
+      {
+       "t": "Rassom kelishilgan portretni chizmadi va olgan avansini ham qaytarmadi.",
+       "c": 0,
+       "e": "Ish umuman bajarilmagan; buyurtmachi zarar va avansni qaytarishni talab qilishga haqli.",
+       "s": ""
+      },
+      {
+       "t": "Ijarachi bir yil davomida ijara haqining birorta oyligini ham to‘lamadi.",
+       "c": 0,
+       "e": "Pul majburiyati umuman bajarilmagan; ijaraga beruvchi qarz, foiz va zararni undiradi.",
+       "s": ""
+      },
+      {
+       "t": "Pudratchi uy tomini 1-iyunda topshirishi kerak edi, ammo uni 20-iyulda topshirdi.",
+       "c": 1,
+       "e": "Ish bajarilgan, lekin kelishilgan muddatdan kech — qarzdor muddatni o‘tkazib yuborgan.",
+       "s": ""
+      },
+      {
+       "t": "Bank mijozning to‘lov topshirig‘ini belgilangan kunning ertasiga o‘tkazdi.",
+       "c": 1,
+       "e": "To‘lov amalga oshgan, ammo kechikib; bu muddat shartining buzilishidir.",
+       "s": ""
+      },
+      {
+       "t": "Tikuvchi kostyumni vaqtida berdi, ammo uning choklari birinchi kiyishdayoq so‘kildi.",
+       "c": 2,
+       "e": "Ijro o‘z vaqtida, biroq kelishilgan sifatga mos emas — nuqsonli bajarish.",
+       "s": ""
+      },
+      {
+       "t": "Sotuvchi muzlatgichni yetkazdi, lekin u umuman sovutmaydigan nosoz chiqdi.",
+       "c": 2,
+       "e": "Tovar topshirilgan, ammo sifati shartnoma talabiga javob bermaydi.",
+       "s": ""
+      },
+      {
+       "t": "Ta’mirchi devorni bo‘yadi, ammo bo‘yoq qavati notekis bo‘lib, ko‘chib tushmoqda.",
+       "c": 2,
+       "e": "Ish bajarilgan, lekin lozim sifatda emas; buyurtmachi kamchilikni bartaraf etishni talab qiladi.",
+       "s": ""
+      },
+      {
+       "t": "Ta’minotchi 1000 dona g‘isht o‘rniga 700 dona yetkazdi.",
+       "c": 3,
+       "e": "Tovar kelishilgan miqdordan kam topshirilgan — miqdor sharti buzilgan.",
+       "s": ""
+      },
+      {
+       "t": "Mebel to‘plami javonsiz, faqat stol va stullar bilan topshirildi.",
+       "c": 3,
+       "e": "To‘plam to‘liq emas — butlik sharti buzilgan.",
+       "s": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Quyidagilardan qaysi biri majburiyatni buzganlik uchun fuqarolik-huquqiy javobgarlik shakli hisoblanmaydi?",
+    "o": [
+     "Zararni to‘lash",
+     "Neustoyka to‘lash",
+     "Zakalatdan mahrum bo‘lish",
+     "Ma’muriy jarima to‘lash"
+    ],
+    "c": 3,
+    "e": "Fuqarolik-huquqiy javobgarlik mulkiy va kreditor foydasiga qo‘llanadi. Ma’muriy jarima esa davlat foydasiga undiriladigan ommaviy-huquqiy chora.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Quyidagilardan qaysi biri majburiyat buzilganda zarar undirish shartlariga kirmaydi?",
+    "o": [
+     "Huquqqa xilof xatti-harakat",
+     "Zarar mavjudligi",
+     "Qarzdorning sudlanganligi",
+     "Sababiy bog‘lanish"
+    ],
+    "c": 2,
+    "e": "Zarar undirish uchun huquqqa xilof xatti-harakat, zarar, ular o‘rtasidagi sababiy bog‘lanish va qonunda nazarda tutilganda ayb bo‘lishi kerak. Sudlanganlik ahamiyatsiz.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Shartnomaga ko‘ra kechiktirilgan har bir kun uchun to‘lanmagan summaning 0,1 foizi miqdorida penya to‘lanadi. 10 mln so‘mlik to‘lov 20 kun kechiktirildi. Penya qancha?",
+    "o": [
+     "200 ming so‘m",
+     "20 ming so‘m",
+     "2 mln so‘m",
+     "100 ming so‘m"
+    ],
+    "c": 0,
+    "e": "Kunlik penya: 10 mln × 0,1% = 10 ming so‘m. 20 kun uchun: 10 ming × 20 = 200 ming so‘m.",
+    "s": "FK 261-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Ikki MChJ shartnomada «kechikish uchun javobgarlik 1 mln so‘mdan oshmaydi» deb kelishdi. Ta’minotchi ehtiyotsizlik bilan kechikdi, xaridor zarari 4 mln so‘m. Xaridor qancha undiradi?",
+    "o": [
+     "4 mln so‘m",
+     "1 mln so‘m",
+     "5 mln so‘m",
+     "Hech narsa"
+    ],
+    "c": 1,
+    "e": "Tadbirkorlar o‘rtasida javobgarlik miqdorini cheklash kelishuvi haqiqiy; faqat qasddan buzish uchun oldindan qilingan cheklov kuchsiz. Shu sabab 1 mln so‘m undiriladi.",
+    "s": "FK 14-m.; FK 333-m. 4-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Tovar yetkazish kechikdi. Shartnomada neustoyka yo‘q, qonunda ham bu majburiyat uchun neustoyka belgilanmagan. Xaridor nimani undira oladi?",
+    "o": [
+     "Kunlik penyani",
+     "Bir martalik jarimani",
+     "Isbotlangan zararni",
+     "Ikki baravar zakalatni"
+    ],
+    "c": 2,
+    "e": "Neustoyka faqat shartnoma yoki qonunda belgilangan bo‘lsa undiriladi. U bo‘lmasa, kreditor kechikishdan ko‘rgan zararini isbotlab undiradi.",
+    "s": "FK 14-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Shartnomada kechiktirilgan har bir kun uchun penya belgilangan. Qarzdor qarzni sud qarori chiqqanidan keyin to‘liq to‘ladi. Boshqacha shart bo‘lmasa, penya qaysi kungacha hisoblanadi?",
+    "o": [
+     "Da’vo qo‘zg‘atilgan kungacha",
+     "Sud qarori chiqqan kungacha",
+     "Muddat o‘tgandan so‘ng 30 kun ichida",
+     "Qarz haqiqatda to‘langan kungacha"
+    ],
+    "c": 3,
+    "e": "Penya kechikishning har bir kuni uchun hisoblanadi, shuning uchun u majburiyat haqiqatda bajarilgan kungacha davom etadi; sud qarori uni to‘xtatmaydi.",
+    "s": "FK 261-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Shartnomada hisobga olinadigan neustoyka — 4 mln so‘m. Qarzdor majburiyatni buzdi, kreditorning isbotlangan zarari — 3 mln so‘m. Sud neustoykani kamaytirmadi. Kreditor jami qancha oladi?",
+    "o": [
+     "3 mln so‘m",
+     "4 mln so‘m",
+     "7 mln so‘m",
+     "1 mln so‘m"
+    ],
+    "c": 1,
+    "e": "Hisobga olinadigan neustoykada zarar neustoyka qoplamagan qismdagina undiriladi. Zarar (3 mln) neustoykadan (4 mln) kam, qo‘shimcha summa yo‘q — jami 4 mln.",
+    "s": "FK 325-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Ta’minotchi uskunani 20 kun kech yetkazdi; xaridor uni qabul qildi, chunki uskuna unga hali kerak edi. Kechikish davrida xaridor boshqa uskunani ijaraga olib, 4 mln so‘m to‘lagan. Bu summa undiriladimi?",
+    "o": [
+     "Ha, kechikish oqibatidagi zarar sifatida",
+     "Yo‘q, ijroni qabul qilgach talab so‘nadi",
+     "Yo‘q, faqat neustoyka undirilishi mumkin",
+     "Ha, lekin faqat yarmi undiriladi"
+    ],
+    "c": 0,
+    "e": "Muddatni o‘tkazib yuborgan qarzdor kreditorga kechikish tufayli yetkazilgan zararni to‘laydi. Kechikkan ijroni qabul qilish bu talab huquqini yo‘qotmaydi.",
+    "s": "FK 337-m. 1-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Qaysi holatda qarzdor majburiyatni lozim darajada bajarmagan hisoblanadi?",
+    "o": [
+     "Tovarni o‘z vaqtida va to‘liq topshirdi",
+     "Shartnomadagi narxni muddatida to‘ladi",
+     "Kelishilgan sifatdagi xizmatni ko‘rsatdi",
+     "Tovarni kelishilgan miqdordan kam berdi"
+    ],
+    "c": 3,
+    "e": "Lozim darajada bajarish muddat, sifat, miqdor va boshqa shartlarga to‘liq muvofiqlikni talab qiladi. Tovarni kam topshirish — miqdor shartining buzilishi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Zarar undirilishi uchun qarzdorning xatti-harakati bilan kreditor ko‘rgan zarar o‘rtasida sababiy bog‘lanish bo‘lishi shart.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Qarzdor faqat o‘z buzilishi oqibatida yuzaga kelgan zarar uchun javob beradi. Sababiy bog‘lanish bo‘lmasa, zarar undirilmaydi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Jarima — majburiyat bajarilishi kechiktirilgan har bir kun uchun hisoblanadigan neustoyka.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Har bir kun (davr) uchun hisoblanadigan neustoyka — penya. Jarima esa buzilish uchun bir marta, qat’iy summada yoki foizda undiriladi.",
+    "s": "FK 261-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Fuqaro-iste’molchi kreditor bo‘lgan shartnomada qonunda belgilangan javobgarlik miqdorini oldindan cheklash to‘g‘risidagi kelishuv haqiqiy hisoblanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Javobgarlik miqdori qonunda belgilangan bo‘lsa, iste’molchi-fuqaro bilan uni oldindan cheklash to‘g‘risidagi kelishuv haqiqiy emas — bu kuchsiz tarafni himoya qiladi.",
+    "s": "FK 332-m. 2-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Individual belgilangan ashyo uchinchi shaxsga mulk qilib topshirilgan bo‘lsa ham, kreditor uni olib qo‘yib, o‘ziga berishni talab qila oladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Ashyo mulk huquqi asosida uchinchi shaxsga topshirilgan bo‘lsa, kreditorning uni olib qo‘yish huquqi yo‘qoladi; u faqat zararni to‘lashni talab qiladi.",
+    "s": "FK 331-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "A. uy sotib olish uchun B. bilan yozma kelishuv tuzib, unga 3 mln so‘m zakalat berdi. B. uyni boshqa shaxsga sotib yubordi. A. ijara va boshqa xarajatlardan 10 mln so‘m zarar ko‘rganini isbotladi. Shartnomada boshqacha shart yo‘q. A. B.dan jami qancha undiradi?",
+    "o": [
+     "10 mln so‘m",
+     "16 mln so‘m",
+     "7 mln so‘m",
+     "13 mln so‘m"
+    ],
+    "c": 3,
+    "e": "Zakalat olgan aybdor taraf uni ikki baravar — 6 mln qaytaradi. Zarar zakalat summasi hisobga olinib undiriladi: 10 − 3 = 7 mln. Jami: 6 + 7 = 13 mln so‘m.",
+    "s": "FK 312-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "«Qurilish» MChJ buyurtmachi beradigan loyiha hujjatlari asosida ish bajarishi kerak edi. Buyurtmachi hujjatlarni kelishilgan kundan 15 kun kech berdi. Pudratchi ishni shartnoma muddatidan 15 kun kech topshirdi. Buyurtmachi shu 15 kun uchun penya talab qildi. Talab asoslimi?",
+    "o": [
+     "Ha, tadbirkor aybidan qat’i nazar javob beradi",
+     "Yo‘q, kechikish kreditor muddati tufayli",
+     "Ha, lekin penya yarmiga kamaytiriladi",
+     "Yo‘q, penya faqat pul majburiyatida bo‘ladi"
+    ],
+    "c": 1,
+    "e": "Buyurtmachi pudratchi uchun zarur harakatni qilmay, o‘zi muddatni o‘tkazgan (337-m. 3-q.); qarzdor javobgar bo‘lmagan kechikish uchun neustoyka talab qilinmaydi (260-m. 4-q.).",
+    "s": "FK 337-m. 3-q.; FK 260-m. 4-q.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "13-bob. Singan ko‘zalar hisob-kitobi (davomi)",
+   "intro": "N.Q. xabarni ko‘rsatganda M.R. telefonni darhol B.T.ga uzatdi. B.T. xotirjam javob berdi: «Bunday takliflarga javob berilmaydi — xabarni saqlab qo‘yamiz, da’vo esa davom etadi». Ertasi kuni D.A.ning vakili sudga yangi hujjatlar to‘plamini taqdim etdi: shartnomaning javobgarlikni cheklovchi bandi, penyani kamaytirish haqidagi ariza va N.Q.ga qarshi qarshi da’vo. J.K. esa kanalida «Bozorchi» omboridan olingan yangi suratlarni e’lon qildi, S.O. bu safar majlisga kelmadi.",
+   "outro": "Majlis yopilayotganda sud ijrochisi zalga kirib, «Bozorchi» hisob raqamlari bir kun oldin bo‘shatilgani va pullar tuman hokimligi homiylik qilayotgan jamg‘armaga o‘tkazilganini ma’lum qildi.",
+   "qs": [
+    {
+     "q": "Shartnomada: «Platforma javobgarligi buyurtma qiymatining 10 foizi bilan cheklanadi». J.K. isbotladi: D.A. N.Q.ning tushumini o‘z aylanmasida ishlatish uchun ataylab ushlab qolgan. Bu cheklov shu buzilishga qo‘llanadimi?",
+     "o": [
+      "Yo‘q, qasddan buzishga cheklov amal qilmaydi",
+      "Ha, taraflar uni ixtiyoriy kelishgan",
+      "Ha, chunki ikkala taraf ham tadbirkor",
+      "Faqat sud cheklov miqdorini ikki baravar oshirsa"
+     ],
+     "e": "Majburiyatni qasddan buzganlik uchun javobgarlikni oldindan cheklash yoki bartaraf etish to‘g‘risidagi kelishuv haqiqiy emas.",
+     "s": "FK 333-m. 4-q."
+    },
+    {
+     "q": "Cheklov bandi qo‘llanmasligi aniqlangach, D.A. dedi: «Zarar faqat singan ko‘zalar tannarxi doirasida to‘lansin, boy berilgan foyda — ortiqcha talab». Bu dalil to‘g‘rimi?",
+     "o": [
+      "Yo‘q, zarar to‘liq hajmda to‘lanadi",
+      "Ha, foyda faqat jinoiy ishda undiriladi",
+      "Ha, tadbirkor faqat tannarxni qoplaydi",
+      "Yo‘q, lekin foyda yarmiga kamaytiriladi"
+     ],
+     "e": "Qonun yoki shartnomada kamroq miqdor belgilanmagan bo‘lsa, huquqi buzilgan shaxs haqiqiy zarar va boy berilgan foydadan iborat zararni to‘liq talab qiladi.",
+     "s": "FK 14-m."
+    },
+    {
+     "q": "«Bozorchi» vakili ariza berdi: kechikish uchun hisoblangan penya 30 mln so‘m, N.Q.ning isbotlangan zarari esa 2 mln so‘m. Sud qanday yo‘l tutishi mumkin?",
+     "o": [
+      "Penyani kamaytirishga haqli",
+      "Penyani to‘liq bekor qilishi shart",
+      "Penyani zarar bilan qo‘shib undiradi",
+      "Arizani ko‘rmasdan qaytaradi"
+     ],
+     "e": "Undiriladigan neustoyka buzilish oqibatlariga nisbatan haddan tashqari ko‘p bo‘lsa, sud uni kamaytirishga haqli; bunda kreditor manfaatlari ham e’tiborga olinadi.",
+     "s": "FK 326-m."
+    },
+    {
+     "q": "D.A. isbotladi: yagona yo‘lni sel yuvib ketgani sabab besh kun davomida yetkazishning hech qanday imkoni bo‘lmagan. Shu besh kun uchun penya undiriladimi?",
+     "o": [
+      "Yo‘q, bu kunlar uchun qarzdor javobgar emas",
+      "Ha, tadbirkor har qanday holatda ham to‘laydi",
+      "Ha, lekin yarim miqdorda undiriladi",
+      "Faqat N.Q. zarar ko‘rganini isbotlasa"
+     ],
+     "e": "Yengib bo‘lmaydigan kuch tufayli bajarib bo‘lmagan davr uchun tadbirkor javobgar emas; qarzdor javobgar bo‘lmagan buzilish uchun neustoyka ham undirilmaydi.",
+     "s": "FK 333-m."
+    },
+    {
+     "q": "D.A.ning yana bir dalili: N.Q. iyun partiyasini platformaga o‘n kun kech topshirgan, shu sabab ko‘zalar xaridorlarga ham kech yetgan. Shu o‘n kun uchun «Bozorchi» muddatni o‘tkazgan hisoblanadimi?",
+     "o": [
+      "Yo‘q, bu kreditor muddati davri",
+      "Ha, tadbirkor aybidan qat’i nazar javob beradi",
+      "Ha, lekin penya ikki baravar kamayadi",
+      "Yo‘q, chunki shartnoma bekor bo‘lgan"
+     ],
+     "e": "N.Q. o‘zi qilishi kerak bo‘lgan harakatni — partiyani topshirishni kechiktirgan; bu kreditor muddatni o‘tkazishi, shu davrdagi kechikish uchun «Bozorchi» javob bermaydi.",
+     "s": "FK 337-m. 3-q."
+    },
+    {
+     "q": "Sotilmay qolgan 60 ta ko‘zani «Bozorchi» qaytarmoqchi bo‘ldi, ammo N.Q. ularni bir oy asossiz olmadi va platforma ombor ijarasiga 1,5 mln so‘m to‘ladi. Bu xarajat kimning zimmasida?",
+     "o": [
+      "N.Q.ning — kreditor muddati tufayli",
+      "«Bozorchi»ning — u ombor egasi va qarzdor",
+      "Ikkalasining teng yarmidan",
+      "Ombor egasining"
+     ],
+     "e": "Kreditor lozim ijroni asossiz qabul qilmasa, muddatni o‘tkazib yuborgan hisoblanadi va shu tufayli qarzdorga yetkazilgan zararni qoplaydi.",
+     "s": "FK 338-m. 1-q."
+    },
+    {
+     "q": "Shartnomaga ko‘ra «Bozorchi» N.Q.ga 500 ta brendli qadoq qutisini yetkazishi kerak edi, ammo bermadi. N.Q. xuddi shunday qutilarni boshqa ta’minotchidan oqilona narxda sotib oldi. U nimaga haqli?",
+     "o": [
+      "Xarajat va boshqa zararni undirishga",
+      "Faqat shartnomadagi narxni olishga",
+      "Hech narsaga, chunki o‘zi sotib olgan",
+      "Faqat neustoykaga, xarajatsiz"
+     ],
+     "e": "Turga xos ashyo berilmasa, kreditor uni uchinchi shaxsdan oqilona narxda sotib olib, zaruriy xarajat va boshqa zararni qarzdordan undirishga haqli.",
+     "s": "FK 328-m."
+    },
+    {
+     "q": "Qarshi da’voda D.A. N.Q.dan 5 mln so‘m neustoyka talab qildi. U eksklyuziv shartnomadagi bandga asoslangan, ammo sud o‘sha shartnomani haqiqiy emas deb topgan. Neustoyka undiriladimi?",
+     "o": [
+      "Yo‘q, asosiy shartnoma bilan birga kuchsiz",
+      "Ha, neustoyka bandi asosiy shartnomadan mustaqil",
+      "Ha, lekin yarim miqdorda undiriladi",
+      "Faqat N.Q. aybdor deb topilsa"
+     ],
+     "e": "Neustoyka asosiy majburiyatni ta’minlaydi. Asosiy majburiyat haqiqiy bo‘lmasa, uni ta’minlovchi neustoyka sharti ham haqiqiy bo‘lmaydi.",
+     "s": "FK 259-m. 3-q."
+    },
+    {
+     "q": "N.Q. Toshkentdagi yarmarkada olinmay qolgan 15 mln so‘mlik foydani ham talab qildi. Ammo u yarmarkaga ro‘yxatdan o‘tmagan, joy ijaraga olmagan va ko‘za tayyorlamagan edi. Bu talab qanday baholanadi?",
+     "o": [
+      "Asossiz: tayyorgarlik ko‘rilmagan",
+      "To‘liq hajmda qanoatlantiriladi",
+      "Faqat yarmi miqdorida qanoatlantiriladi",
+      "Neustoyka shaklida undiriladi"
+     ],
+     "e": "Boy berilgan foydani aniqlashda kreditor uni olish uchun ko‘rgan choralari va tayyorgarligi hisobga olinadi; tayyorgarlik bo‘lmasa, daromad faqat taxmin bo‘lib qoladi.",
+     "s": "FK 324-m. 3-q."
+    },
+    {
+     "q": "N.Q. ustaxonasi tuman bo‘yicha elektr uzilishi sabab bir hafta ishlamadi. U shu haftalik tushum yo‘qotilishini ham «Bozorchi»dan talab qildi. Talab qanoatlantiriladimi?",
+     "o": [
+      "Yo‘q, buzilish bilan sababiy bog‘lanish yo‘q",
+      "Ha, chunki «Bozorchi» tadbirkor",
+      "Ha, zarar miqdori isbotlangani yetarli hisoblanadi",
+      "Faqat neustoyka miqdorida"
+     ],
+     "e": "Zarar aynan qarzdorning majburiyatni buzishi oqibatida yuzaga kelgan bo‘lishi kerak. Elektr uzilishi «Bozorchi» harakatlariga bog‘liq emas.",
+     "s": ""
+    },
+    {
+     "q": "Sudya N.Q.dan singan ko‘zalar soni va narxini tasdiqlovchi hujjatlarni so‘radi. N.Q. e’tiroz bildirdi: «Isbotlash — «Bozorchi»ning ishi». Kim haq?",
+     "o": [
+      "Sudya — zararni kreditor isbotlaydi",
+      "N.Q. — buzgan taraf hammasini isbotlaydi",
+      "N.Q. — tadbirkor qarzdor doim isbotlaydi",
+      "Hech kim — sud zararni o‘zi hisoblaydi"
+     ],
+     "e": "Zarar undirish talabida yo‘qotishlar va ularning miqdorini kreditor isbotlaydi. Qarzdor esa javobgarlikdan ozod qiluvchi holatlarni isbotlaydi.",
+     "s": ""
+    },
+    {
+     "q": "N.Q.ning yagona «Oltin xum» ko‘zasini «Bozorchi» mart oyida bir kolleksionerga, may oyida esa J.K.ga sotish shartnomasini tuzgan; ko‘za hali omborda. Ko‘zani olishda kim ustun?",
+     "o": [
+      "Mart oyidagi xaridor — kolleksioner",
+      "J.K. — oxirgi shartnoma egasi",
+      "Ko‘proq haq to‘lashga rozi bo‘lgan xaridor",
+      "Ikkalasi ko‘zaga teng ulushda"
+     ],
+     "e": "Bir ashyoni bir necha kreditorga berish majburiyati bo‘lsa, majburiyat avval vujudga kelgan kreditor ustun; buni aniqlab bo‘lmasa — avval da’vo qo‘ygan.",
+     "s": "FK 331-m."
+    },
+    {
+     "q": "Keyin ma’lum bo‘ldiki, majlisdan bir kun oldin D.A. «Oltin xum»ni boshqa kolleksionerga mulk qilib topshirgan. Mart oyidagi xaridor endi «Bozorchi»dan nimani talab qila oladi?",
+     "o": [
+      "Zararni to‘lashni",
+      "Ko‘zani yangi egadan olib berishni",
+      "Ko‘zaning aynan nusxasini yasashni",
+      "Shartnomani qayta rasmiylashtirishni"
+     ],
+     "e": "Individual ashyo mulk huquqi bilan uchinchi shaxsga topshirilgan bo‘lsa, kreditor uni olib qo‘yishni talab qila olmaydi; u zararni to‘lashni talab qiladi.",
+     "s": "FK 331-m."
+    },
+    {
+     "q": "J.K. sharh videosi uchun N.Q.dan bir ko‘zani vaqtincha olib turdi va uni avtomobil tomiga mahkamlamay qo‘ydi; ko‘za yiqilib sindi. J.K. tadbirkor emas. U javob beradimi?",
+     "o": [
+      "Ha, ehtiyotsizlik ham ayb hisoblanadi",
+      "Yo‘q, chunki u tadbirkor emas",
+      "Yo‘q, faqat qasd uchun javob beradi",
+      "Faqat ko‘za oldindan sug‘urtalangan bo‘lsa"
+     ],
+     "e": "Tadbirkor bo‘lmagan qarzdor ayb bo‘lganda javob beradi; ayb qasd yoki ehtiyotsizlik shaklida bo‘ladi. Oddiy ehtiyot choralarini ko‘rmaslik — ehtiyotsizlik.",
+     "s": "FK 333-m."
+    },
+    {
+     "q": "Sud «Bozorchi»dan zararni undirdi. D.A. endi ko‘zalarni yo‘lda sindirgan «Bozorchi Logistika»ga to‘lagan summasi yuzasidan qanday talab qo‘yishi mumkin?",
+     "o": [
+      "Regress talabini",
+      "Vindikatsiya talabini",
+      "Negator talabini",
+      "Hech qanday talab qo‘ya olmaydi"
+     ],
+     "e": "Kreditor oldida uchinchi shaxs — ijrochi uchun javob bergan qarzdor to‘lagan summasini aybdor ijrochidan regress tartibida talab qiladi.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,105 @@
+[
+ {
+  "t": "k12",
+  "k": "mc",
+  "q": "AQSh sud tizimida qo‘llangan qaysi algoritm qora tanli fuqarolarga asossiz yuqori retsidiv xavfi bahosini bergani aniqlangan?",
+  "o": [
+   "COMPAS",
+   "Clearview AI",
+   "GDPR",
+   "Ijtimoiy kredit"
+  ],
+  "c": 0,
+  "e": "COMPAS bir xil sharoitda qora tanlilarga yuqoriroq xavf bahosi bergan — bu algoritmik diskriminatsiyaning klassik misoli.",
+  "s": "",
+  "l": 2
+ },
+ {
+  "t": "k12",
+  "k": "mc",
+  "q": "YeI Umumiy ma’lumotlarni himoya qilish reglamenti (GDPR) faqat avtomatlashtirilgan ishlovga asoslangan qarorlar yuzasidan shaxsga qanday kafolat beradi?",
+  "o": [
+   "Inson aralashuvini so‘rash va qarorga e’tiroz bildirish",
+   "Algoritmning manba kodini olish va uni tahlil qilish",
+   "Qarorni albatta sud tasdiqlashini talab qilish",
+   "Ma’lumotlarni faqat davlat serverida saqlatish"
+  ],
+  "c": 0,
+  "e": "22-moddaga ko‘ra shaxs huquqiy oqibat tug‘diruvchi faqat avtomatlashtirilgan qarorga bo‘ysundirilmaslik huquqiga ega; bunday qarorga ruxsat etilgan istisno hollarda ham u inson aralashuvini so‘rash, o‘z fikrini bildirish va qarorga e’tiroz qilish huquqini saqlaydi.",
+  "s": "GDPR 22-m. 3-b.",
+  "l": 2
+ },
+ {
+  "t": "k12",
+  "k": "mc",
+  "q": "Algoritmlar foydalanuvchiga faqat unga mos kontentni ko‘rsatishi natijasida axborot erkinligining torayishi qanday ataladi?",
+  "o": [
+   "Filtr pufakchasi",
+   "Algoritmik shaffoflik",
+   "Raqamli daxlsizlik",
+   "Geo-kuzatuv"
+  ],
+  "c": 0,
+  "e": "«Filtr pufakchalari» (filter bubbles) ma’lumot manipulyatsiyasi va qat’iy filtrlash bilan birga so‘z va axborot erkinligiga tahdid soladi.",
+  "s": "",
+  "l": 1
+ },
+ {
+  "t": "k12",
+  "k": "mc",
+  "q": "Kanada va Niderlandiyada algoritmik diskriminatsiyaning oldini olish uchun qanday yondashuv qo‘llanadi?",
+  "o": [
+   "SI tizimlari ijtimoiy ta’sir darajasiga ko‘ra baholanadi",
+   "SI tizimlaridan davlat sektorida foydalanish taqiqlangan",
+   "SI qarorlari faqat sud tomonidan tasdiqlanadi",
+   "Barcha algoritmlar davlat litsenziyasidan ozod"
+  ],
+  "c": 0,
+  "e": "Bu davlatlarda SI tizimlari ijtimoiy ta’sir darajasiga qarab tasniflanadi va maxsus baholashdan o‘tkaziladi.",
+  "s": "",
+  "l": 2
+ },
+ {
+  "t": "k12",
+  "k": "mc",
+  "q": "Quyidagi SI funksiyalaridan qaysi biri fuqarolarni yalpi nazorat ostiga olish xavfini oshiruvchi sifatida tilga olinadi?",
+  "o": [
+   "Yuzni tanish",
+   "Mashina tarjimasi",
+   "Imlo tekshiruvi",
+   "Ob-havo prognozi"
+  ],
+  "c": 0,
+  "e": "Yuzni tanish, xulqni prognoz qilish va geo-kuzatuv maxfiylikni buzish va yalpi nazorat xavfini oshiradi.",
+  "s": "",
+  "l": 1
+ },
+ {
+  "t": "k12",
+  "k": "tn",
+  "q": "SI tizimlari mutlaqo xolis bo‘lgani uchun tarixiy ma’lumotlardagi stereotiplarni takrorlamaydi.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 1,
+  "e": "SI insonlar bergan katta ma’lumotlar asosida ishlaydi; ulardagi diskriminatsiya va stereotiplarni avtomatik takrorlaydi va qonuniylashtiradi.",
+  "s": "",
+  "l": 1
+ },
+ {
+  "t": "k12",
+  "k": "kz",
+  "q": "Bankning SI tizimi fuqaro N.ga kredit berishni avtomatik rad etdi; bank sababini tushuntirmadi va xodim tomonidan qayta ko‘rib chiqishni ham rad etdi. Qaysi tamoyil talablari ta’minlanmagan?",
+  "o": [
+   "Algoritmik shaffoflik va inson nazorati",
+   "Aybsizlik prezumpsiyasi va himoya huquqi",
+   "Vijdon erkinligi va e’tiqod erkinligi",
+   "Erkin harakatlanish va yashash joyini tanlash"
+  ],
+  "c": 0,
+  "e": "SI qarorlari qanday qabul qilinganini tushuntirish, e’tiroz bildirish imkoni va inson nazorati ta’minlanishi lozim.",
+  "s": "",
+  "l": 3
+ }
+]

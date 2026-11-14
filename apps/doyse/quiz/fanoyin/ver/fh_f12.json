@@ -1,0 +1,896 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif: 1-karta — «A. B. bilan» bir shaxsdek o‘qilardi, «A. va B.» deb aniqlashtirildi. 2-karta izohi kartada yo‘q «yozma» faktiga tayanardi, shu sababli qayta yozildi. 3-karta — gap tuzilishi buzilgan edi, qayta yozildi; s=«FK 264-m.» qo‘shildi. 4-karta — izoh noaniq edi («ko‘chma mulk bilan bog‘liq turi»), aniqlashtirildi; s=«FK 264-m.» qo‘shildi. 5-karta — «A. …» formatiga keltirildi; s=«FK 290-m.» qo‘shildi. 2) juft[0]: sarlavha juftlash yo‘nalishiga zid edi (chapda rol, o‘ngda ishtirokchi), tuzatildi. 1-chap «Qarzdor»ga ham mos kelishi mumkin edi, «qarzdor yoki uchinchi shaxs» deb aniqlashtirildi. 3) duel[3]: to‘g‘ri variant eng uzun bo‘lib ajralib turardi, qisqartirildi; s=«FK 290-m.» qo‘shildi. Qolgan kalitlar FK 260, 261, 292, 293, 326-moddalariga mos.\noyin: 1) boron №4: «Ular bilan teng navbatda» va «Hech qanday ustunliksiz» bir xil ma’noda edi; ikkinchisi «Faqat sud ruxsati bilan» bilan almashtirildi. 2) boron №8: savol aniqlashtirildi: «topshirilishi lozim bo‘lgan ashyoni». 3) boron №9: to‘g‘ri variant eng uzun bo‘lib ajralib turardi; chalg‘ituvchilar teng uzunlikka keltirildi. 4) oyin.juft 3-to‘plam oyin.tasnif bilan aynan bir xil edi (zakalat taqdiri). U «Garov / Bank kafolati / Neustoyka» to‘plami bilan almashtirildi; o‘nglar boshqa to‘plamlarda takrorlanmaydi. 5) mos: «Ipoteka» boron №3 ni, «Penya» juft 2-to‘plamni takrorlardi. Ular «Garovga qo‘yuvchi» va «Garovga oluvchi» bilan almashtirildi (FK 264-m.). 6) tasnif: D va Z kartalarida zakalat kim tomonidan berilgani yoki olingani ko‘rsatilmagan edi; matn aniqlashtirildi.\nquiz: 14-savol (kz): kazus 4 ta gap va savoldan, jami 5 gapdan iborat edi. Qoida 3–4 gapni talab qiladi, shuning uchun matn qisqartirilib, savol bilan birga 3 gapga keltirildi. Mazmun, variantlar, kalit, izoh va manba o‘zgarmadi. Qolgan 14 savol tekshirildi: kalitlar FK 259–264, 290–295-moddalarga mos; turlar soni 9/4/2; qiyinlik taqsimoti 4/6/5; to‘g‘ri javob o‘rinlari turlicha; mavjud savollar takrorlanmagan.\nsyujet: 1) 7-savol: to‘g‘ri variant boshqalaridan sezilarli uzun edi. U «Muzey bilan bir xil hajmda» deb qisqartirildi. 2) 10-savol: to‘g‘ri variant eng uzun bo‘lib ajralib turardi. U «Bino qiymatidan imtiyozli qanoatlanish» deb qisqartirildi. 3) 15-savol: to‘g‘ri variant qisqartirildi, uzunlik bo‘yicha ajralib turmasin. 4) 14-savol: imlo «Printsipal» → «Prinsipal» (variant va izohda). 5) 9-savol: manba qatori kalitni bevosita asoslovchi FK 291-m. bilan cheklandi. 6) Outro: bank kafolatini bankning o‘zi emas, boshqa tashkilot bergani aniq ifodalandi; aks holda bank xabari bilan mantiqiy ziddiyat bor edi. Qolgan kalitlar, izohlar va moddalar (FK 259, 260, 262, 263, 264, 290, 292, 294) to‘g‘ri, mavjud savollar takrorlanmagan.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda majburiyat bajarilishi qaysi usul bilan ta’minlangan?",
+     "cats": [
+      "Neustoyka",
+      "Garov",
+      "Ushlab qolish",
+      "Kafillik"
+     ],
+     "cards": [
+      {
+       "t": "A. va B. yozma shartnomada har bir kechiktirilgan kun uchun to‘lanmagan summaning 0,1 foizi to‘lanishini kelishdi.",
+       "c": 0,
+       "e": "Kechiktirilgan har bir kun uchun foizda hisoblanadigan pul summasi neustoykaning bir ko‘rinishi bo‘lib, kreditor zarar isbotlamasdan uni talab qila oladi.",
+       "s": "FK 260-m."
+      },
+      {
+       "t": "A. ko‘zalarni kelishilgan kunda yetkazmasa, buyurtmachiga qat’iy belgilangan summani to‘lashi shartnomada yozib qo‘yildi.",
+       "c": 0,
+       "e": "Majburiyat buzilgani uchun bir martalik qat’iy summa ham neustoyka hisoblanadi; bunday kelishuv yozma shaklda tuzilishi shart.",
+       "s": "FK 260-m.; FK 261-m."
+      },
+      {
+       "t": "A. bankdan kredit oldi; qarz qaytmasa, bank kulolchilik pechini sotib, pulidan boshqa kreditorlardan oldin qoniqishi kelishildi.",
+       "c": 1,
+       "e": "Qarzdor majburiyatni bajarmasa, kreditor ta’minot qilingan mol-mulk qiymatidan boshqa kreditorlardan ustun qanoatlantirilish huquqiga ega bo‘ladi.",
+       "s": "FK 264-m."
+      },
+      {
+       "t": "A. qarz evaziga oltin uzugini B.ning qo‘liga topshirdi; qarz to‘liq qaytarilgach, uzuk egasiga qaytariladi.",
+       "c": 1,
+       "e": "Ko‘char mulk qarzni ta’minlash uchun kreditorning egaligiga topshirilgan; qarz qaytmasa, kreditor uning qiymatidan ustun qoniqadi.",
+       "s": "FK 264-m."
+      },
+      {
+       "t": "A. ta’mirlagan soatini buyurtmachi ish haqini to‘lamaguncha unga qaytarishdan bosh tortdi.",
+       "c": 2,
+       "e": "Ashyoni qarzdorga topshirishi lozim bo‘lgan kreditor haq to‘lanmasa, talabi qanoatlantirilguncha ashyoni o‘zida saqlab turishga haqli.",
+       "s": "FK 290-m."
+      },
+      {
+       "t": "A. do‘stining bankdagi qarzi bo‘yicha, u to‘lamasa, qarzni o‘zi to‘lashini bank bilan yozma shartnomada kelishdi.",
+       "c": 3,
+       "e": "Uchinchi shaxs boshqaning majburiyati uchun kreditor oldida to‘liq yoki qisman javob berish majburiyatini o‘z zimmasiga oldi.",
+       "s": "FK 292-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Ta’minot munosabatidagi rolni ishtirokchi bilan juftlang",
+     "pairs": [
+      [
+       "Ta’minot uchun mol-mulkini garovga bergan qarzdor yoki uchinchi shaxs",
+       "Garovga qo‘yuvchi"
+      ],
+      [
+       "Mol-mulk qiymatidan boshqa kreditorlardan ustun qoniqadi",
+       "Garovga oluvchi"
+      ],
+      [
+       "Boshqa shaxsning qarzi uchun kreditor oldida javob beradi",
+       "Kafil"
+      ],
+      [
+       "Kafil to‘lagach, unga nisbatan regress talab qo‘yiladi",
+       "Qarzdor"
+      ]
+     ],
+     "e": "Garovga qo‘yuvchi qarzdorning o‘zi yoki uchinchi shaxs bo‘lishi mumkin; garovga oluvchi ustun huquqqa ega; kafil to‘lagach kreditor huquqlari unga o‘tadi va u qarzdordan undiradi.",
+     "s": "FK 266-m. 1-q.; FK 295-m. 1-q."
+    },
+    {
+     "title": "Neustoyka va zarar nisbatini neustoyka turi bilan juftlang",
+     "pairs": [
+      [
+       "Zarar neustoyka bilan qoplanmagan qismidagina undiriladi",
+       "Hisobga olinadigan neustoyka"
+      ],
+      [
+       "Zarar emas, faqat neustoyka undiriladi",
+       "Istisno qiluvchi neustoyka"
+      ],
+      [
+       "Zarar neustoykadan tashqari to‘liq hajmda undiriladi",
+       "Jarima neustoykasi"
+      ],
+      [
+       "Kreditor neustoyka yoki zararni tanlab undiradi",
+       "Muqobil neustoyka"
+      ]
+     ],
+     "e": "Umumiy qoida — hisobga olinadigan neustoyka; qolgan uch tur qonun yoki shartnomada alohida nazarda tutilgan hollardagina qo‘llanadi.",
+     "s": "FK 325-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Kreditor qarzdordan neustoyka to‘lashni talab qilganda nimani isbotlashi shart emas?",
+     "o": [
+      "O‘ziga zarar yetkazilganini",
+      "Majburiyat buzilganini",
+      "Neustoyka kelishilganini",
+      "Majburiyat mavjudligini"
+     ],
+     "c": 0,
+     "e": "Neustoyka talab qilinganda kreditor zarar yetkazilganini isbotlashga majbur emas; majburiyat va uning buzilganini ko‘rsatishi kifoya.",
+     "s": "FK 260-m."
+    },
+    {
+     "q": "Garov shartnomasida garovga qo‘yuvchi sifatida kim qatnashishi mumkin?",
+     "o": [
+      "Qarzdorning o‘zi yoki uchinchi shaxs",
+      "Faqat qarzdorning o‘zi",
+      "Faqat ro‘yxatdagi tadbirkor",
+      "Faqat qarzdorning qarindoshi"
+     ],
+     "c": 0,
+     "e": "Garovga qo‘yuvchi qarzdorning o‘zi ham, qarzdor uchun o‘z mol-mulkini ta’minot qilib bergan uchinchi shaxs ham bo‘lishi mumkin.",
+     "s": "FK 266-m. 1-q."
+    },
+    {
+     "q": "Sud qaysi holatda kreditor talab qilgan neustoykani kamaytirishga haqli?",
+     "o": [
+      "Zararga nomutanosib darajada katta bo‘lsa",
+      "Neustoyka foizda belgilangan bo‘lsa",
+      "Kreditor yuridik shaxs bo‘lsa",
+      "Shartnoma bir yildan uzoq bo‘lsa"
+     ],
+     "c": 0,
+     "e": "To‘lanishi lozim bo‘lgan neustoyka kreditor zarariga nisbatan haddan tashqari katta bo‘lsa, sud uni kamaytirishi mumkin.",
+     "s": "FK 326-m."
+    },
+    {
+     "q": "Ushlab qolish huquqi kimga tegishli?",
+     "o": [
+      "Ashyoni berishi lozim kreditorga",
+      "Ashyoni yo‘qotgan uchinchi shaxsga",
+      "Qarzdorning istalgan kreditoriga",
+      "Faqat sud ijrochisiga"
+     ],
+     "c": 0,
+     "e": "Ashyoni qarzdorga topshirishi lozim bo‘lgan kreditor qarzdor haq to‘lamasa, talabi qanoatlantirilguncha ashyoni o‘zida ushlab turishi mumkin.",
+     "s": "FK 290-m."
+    },
+    {
+     "q": "Zakalat to‘g‘risidagi kelishuv qanday shaklda tuzilishi kerak?",
+     "o": [
+      "Summadan qat’i nazar yozma",
+      "Summa katta bo‘lsa notarial",
+      "Og‘zaki shakl ham yetarli",
+      "Faqat bank o‘tkazmasi bilan"
+     ],
+     "c": 0,
+     "e": "Zakalat haqidagi kelishuv uning summasidan qat’i nazar yozma shaklda tuzilishi talab etiladi.",
+     "s": "FK 311-m. 2-q."
+    },
+    {
+     "q": "Qarzdor o‘rniga majburiyatni bajargan kafilga qanday huquq o‘tadi?",
+     "o": [
+      "Kreditorning qarzdorga talab huquqlari",
+      "Qarzdor mol-mulkiga egalik huquqi",
+      "Kreditordan neustoyka olish huquqi",
+      "Hech qanday talab huquqi"
+     ],
+     "c": 0,
+     "e": "Majburiyatni bajargan kafilga bajarilgan hajmda kreditorning shu majburiyat bo‘yicha huquqlari o‘tadi va u qarzdorga regress talab qo‘yadi.",
+     "s": "FK 295-m. 1-q."
+    },
+    {
+     "q": "Bank kafolati bo‘yicha kafolat beruvchining majburiyati asosiy majburiyatga nisbatan qanday?",
+     "o": [
+      "Undan mustaqil",
+      "Unga to‘liq bog‘liq",
+      "Uning tarkibiy qismi",
+      "Undan keyin kuchga kiradi"
+     ],
+     "c": 0,
+     "e": "Kafolat beruvchining kreditor oldidagi majburiyati u ta’minlagan asosiy majburiyatdan mustaqil bo‘lib, asosiy majburiyat bekor bo‘lsa ham avtomatik tugamaydi.",
+     "s": "FK 301-m."
+    },
+    {
+     "q": "Bank va kafil kafillik shartnomasini faqat og‘zaki kelishuv bilan tuzdi. Bunday shartnoma qanday oqibatga ega?",
+     "o": [
+      "Haqiqiy emas",
+      "To‘liq haqiqiy",
+      "Nizolashilsa bekor bo‘ladi",
+      "Guvoh bo‘lsa haqiqiy"
+     ],
+     "c": 0,
+     "e": "Kafillik shartnomasi yozma shaklda tuzilishi shart; bu talabga rioya qilinmasa, shartnoma haqiqiy hisoblanmaydi.",
+     "s": "FK 292-m. 3-q."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Shartnoma ijrosini ta’minlovchi zakalat qanday ko‘rinishda beriladi?",
+     "o": [
+      "Faqat pul summasi",
+      "Ko‘chmas mulk",
+      "Qimmatli qog‘oz",
+      "Har qanday ashyo"
+     ],
+     "e": "Zakalat — shartnoma tuzilganini isbotlash va ijrosini ta’minlash uchun beriladigan pul summasi. Ashyoni kreditorga topshirish garov turiga kiradi.",
+     "s": "FK 311-m. 1-q."
+    },
+    {
+     "q": "Berilgan summa zakalat ekanligida shubha bo‘lsa, u qanday baholanadi?",
+     "o": [
+      "Bo‘nak (avans)",
+      "Neustoyka",
+      "Garov",
+      "Hadya"
+     ],
+     "e": "Summaning zakalat ekanligi aniq bo‘lmasa, u bo‘nak deb hisoblanadi. Bo‘nak shartnoma bajarilmasa oddiy tartibda qaytariladi.",
+     "s": "FK 311-m. 3-q."
+    },
+    {
+     "q": "Uy-joy yoki boshqa ko‘chmas mulk garovi qanday ataladi?",
+     "o": [
+      "Ipoteka",
+      "Lombard garovi",
+      "Ushlab qolish",
+      "Zakalat"
+     ],
+     "e": "Ko‘chmas mulk garovi ipoteka deb ataladi. U garovning alohida turi bo‘lib, qo‘shimcha shakl talablariga ega.",
+     "s": "FK 265-m. 3-q."
+    },
+    {
+     "q": "Qarzdor majburiyatni bajarmasa, garovga oluvchi boshqa kreditorlarga nisbatan qanday holatda bo‘ladi?",
+     "o": [
+      "Imtiyozli qanoatlanadi",
+      "Ular bilan teng navbatda",
+      "Eng oxirgi navbatda",
+      "Faqat sud ruxsati bilan"
+     ],
+     "e": "Garovga oluvchi garov narsasi qiymatidan boshqa kreditorlarga nisbatan imtiyozli tarzda qanoatlantirilish huquqiga ega.",
+     "s": "FK 264-m."
+    },
+    {
+     "q": "Qonuniy neustoyka miqdorini taraflar kelishuvi bilan oshirish mumkinmi?",
+     "o": [
+      "Mumkin, qonun taqiqlamasa",
+      "Mutlaqo mumkin emas",
+      "Faqat sud qarori bilan",
+      "Faqat kamaytirish mumkin"
+     ],
+     "e": "Qonunda belgilangan neustoyka miqdori, agar qonun buni taqiqlamasa, taraflar kelishuvi bilan oshirilishi mumkin.",
+     "s": "FK 263-m. 2-q."
+    },
+    {
+     "q": "Neustoyka qanday ko‘rinishda belgilanadi?",
+     "o": [
+      "Pul summasi",
+      "Ashyo topshirish",
+      "Xizmat ko‘rsatish",
+      "Mulkiy huquq"
+     ],
+     "e": "Neustoyka — qonun yoki shartnomada belgilangan, qarzdor majburiyatni buzganda kreditorga to‘laydigan pul summasi.",
+     "s": "FK 260-m."
+    },
+    {
+     "q": "Kafillik shartnomasi kimlar o‘rtasida tuziladi?",
+     "o": [
+      "Kafil va kreditor",
+      "Kafil va qarzdor",
+      "Qarzdor va notarius",
+      "Kreditor va bank"
+     ],
+     "e": "Kafillik shartnomasi bo‘yicha kafil qarzdorning kreditori oldida uning majburiyati bajarilishi uchun javob berish majburiyatini oladi.",
+     "s": "FK 292-m."
+    },
+    {
+     "q": "Kreditor qarzdorga topshirilishi lozim bo‘lgan ashyoni haq to‘languncha bermay turishi qaysi usul?",
+     "o": [
+      "Ushlab qolish",
+      "Garov",
+      "Zakalat",
+      "Kafolat"
+     ],
+     "e": "Ushlab qolishda kreditor qarzdorga topshirilishi lozim bo‘lgan ashyoni qarzdor to‘lov majburiyatini bajarmaguncha o‘zida saqlab turadi.",
+     "s": "FK 290-m. 1-q."
+    },
+    {
+     "q": "Kafolatni odatda kim beradi?",
+     "o": [
+      "Bank yoki sug‘urta tashkiloti",
+      "Qarzdorning yaqin qarindoshi",
+      "Notarial idora xodimi",
+      "Har qanday jismoniy shaxs"
+     ],
+     "e": "Kafolatni bank, boshqa kredit tashkiloti yoki sug‘urta tashkiloti beradi va benefitsiar talabiga ko‘ra pul to‘lash majburiyatini oladi.",
+     "s": "FK 299-m."
+    },
+    {
+     "q": "Jarima penyadan nimasi bilan farq qiladi?",
+     "o": [
+      "Bir martalik undiriladi",
+      "Har kun hisoblanadi",
+      "Faqat qonunda bo‘ladi",
+      "Pulda ifodalanmaydi"
+     ],
+     "e": "Jarima qoidabuzarlik uchun bir marta qat’iy summada yoki foizda undiriladi, penya esa kechikishning har bir davri uchun hisoblanadi.",
+     "s": "FK 261-m."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qoidani ta’minlash usuli bilan juftlang",
+     "pairs": [
+      [
+       "Tuzilganlikni isbotlaydi va to‘lov hisobiga beriladi",
+       "Zakalat"
+      ],
+      [
+       "Qarzdor to‘lamaguncha uning ashyosini bermay turish",
+       "Ushlab qolish"
+      ],
+      [
+       "Uchinchi shaxs kreditor oldida qarzdor uchun javob beradi",
+       "Kafillik"
+      ]
+     ]
+    },
+    {
+     "title": "Neustoyka turini uning belgisi bilan juftlang",
+     "pairs": [
+      [
+       "Kechikishning har bir kuni uchun foizda hisoblanadi",
+       "Penya"
+      ],
+      [
+       "Qoidabuzarlik uchun bir marta qat’iy summada",
+       "Jarima"
+      ],
+      [
+       "Miqdori bevosita qonunda belgilangan",
+       "Qonuniy neustoyka"
+      ]
+     ]
+    },
+    {
+     "title": "Kreditor talabi qanday qoplanishini usul bilan juftlang",
+     "pairs": [
+      [
+       "Talab garovdagi narsa qiymatidan imtiyozli qoplanadi",
+       "Garov"
+      ],
+      [
+       "Bank benefitsiarning yozma talabiga ko‘ra pul to‘laydi",
+       "Bank kafolati"
+      ],
+      [
+       "Buzilish uchun oldindan belgilangan pul summasi to‘lanadi",
+       "Neustoyka"
+      ]
+     ]
+    },
+    {
+     "title": "Garov munosabatidagi holatni atama bilan juftlang",
+     "pairs": [
+      [
+       "Garovdagi narsa yana boshqa kreditorga garovga qo‘yiladi",
+       "Keyingi garov"
+      ],
+      [
+       "Fuqarolarning ko‘char ashyosini qisqa kredit uchun oladi",
+       "Lombard"
+      ],
+      [
+       "Qarz qoplanmagach, garov narsasi sotiladi",
+       "Undiruv qaratish"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Kafil",
+     "b": "Qarzdor uchun kreditor oldida javob beruvchi uchinchi shaxs",
+     "s": "FK 292-m."
+    },
+    {
+     "a": "Benefitsiar",
+     "b": "Kafolat bo‘yicha pul to‘lovini talab qiluvchi kreditor",
+     "s": "FK 299-m."
+    },
+    {
+     "a": "Garovga qo‘yuvchi",
+     "b": "Qarz ta’minoti uchun o‘z mol-mulkini bergan shaxs",
+     "s": "FK 264-m."
+    },
+    {
+     "a": "Garovga oluvchi",
+     "b": "Ta’minot narsasidan imtiyozli qoplanish huquqiga ega kreditor",
+     "s": "FK 264-m."
+    },
+    {
+     "a": "Regress",
+     "b": "Qarzni to‘lagan kafilning qarzdorga qaytarma talabi",
+     "s": "FK 295-m. 1-q."
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda zakalat summasining taqdiri qanday hal bo‘ladi?",
+     "cats": [
+      "Olgan tarafda qoladi",
+      "Ikki baravar qaytariladi",
+      "Bergan tarafga qaytariladi",
+      "To‘lov hisobiga o‘tadi"
+     ],
+     "cards": [
+      {
+       "t": "A. uy uchun 5 mln so‘m zakalat berdi, so‘ng hech qanday asossiz oldi-sotdidan voz kechdi.",
+       "c": 0,
+       "e": "Shartnoma bajarilmasligiga zakalat bergan taraf javobgar bo‘lsa, zakalat uni olgan tarafda qoladi.",
+       "s": "FK 312-m. 2-q."
+      },
+      {
+       "t": "B. zakalat olgach, uyni boshqa xaridorga qimmatroq sotib yubordi.",
+       "c": 1,
+       "e": "Shartnoma bajarilmasligiga zakalat olgan taraf javobgar bo‘lsa, u zakalatni ikki baravar miqdorda qaytarishi shart.",
+       "s": "FK 312-m. 2-q."
+      },
+      {
+       "t": "V. va G. bajarish boshlanguncha shartnomani o‘zaro kelishib bekor qildi.",
+       "c": 2,
+       "e": "Majburiyat bajarilishi boshlanguncha taraflar kelishuvi bilan tugatilsa, zakalat bergan tarafga qaytarilishi kerak.",
+       "s": "FK 312-m. 1-q."
+      },
+      {
+       "t": "D. zakalat bergach, narxning qolgan qismini to‘ladi, sotuvchi esa tovarni to‘liq topshirdi.",
+       "c": 3,
+       "e": "Shartnoma bajarilganda zakalat to‘lovlar hisobidan berilgani uchun umumiy narxning bir qismi sifatida hisobga olinadi.",
+       "s": "FK 311-m."
+      },
+      {
+       "t": "Ye. kulolga zakalat berib buyurtma qildi, ammo kelishilgan kuni ko‘zalarni qabul qilishdan bosh tortdi.",
+       "c": 0,
+       "e": "Buyurtmachi zakalat bergan va o‘zi shartnomani buzgan; shuning uchun zakalat kulolda qoladi.",
+       "s": "FK 312-m. 2-q."
+      },
+      {
+       "t": "J. zakalat oldi, biroq o‘z aybi bilan ko‘zalarni muddatida tayyorlamadi va shartnoma bajarilmadi.",
+       "c": 1,
+       "e": "Zakalat olgan taraf aybli bo‘lgani sababli u zakalat summasini ikki baravar qaytaradi.",
+       "s": "FK 312-m. 2-q."
+      },
+      {
+       "t": "Z. zakalat olib ijaraga bermoqchi bo‘lgan ombori zilziladan butunlay vayron bo‘ldi, ijara imkonsiz bo‘lib qoldi.",
+       "c": 2,
+       "e": "Majburiyat taraflar javob bermaydigan holat sababli bajarish imkonsizligi tufayli bekor bo‘lsa, zakalat qaytariladi.",
+       "s": "FK 312-m. 1-q."
+      },
+      {
+       "t": "I. ustaxonasi buyurtmani muddatida topshirdi, buyurtmachi narxning qolgan qismini to‘ladi.",
+       "c": 3,
+       "e": "Ikki taraf ham majburiyatni bajardi; avval berilgan zakalat narx hisobiga o‘tadi.",
+       "s": "FK 311-m."
+      },
+      {
+       "t": "K. omborni ijaraga olish uchun zakalat berdi, so‘ng shartnomani o‘zi bir tomonlama buzdi.",
+       "c": 0,
+       "e": "Shartnomani buzgan taraf zakalat bergan K.dir; zakalat ijaraga beruvchida qoladi.",
+       "s": "FK 312-m. 2-q."
+      },
+      {
+       "t": "L. platformasi xaridordan zakalat olgach, o‘z aybi bilan tovarni umuman yetkazmadi.",
+       "c": 1,
+       "e": "Bajarmaslikka zakalat olgan platforma javobgar; u zakalatni ikki baravar qaytarishi lozim.",
+       "s": "FK 312-m. 2-q."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Fuqarolik kodeksiga ko‘ra neustoyka nima?",
+    "o": [
+     "Qarzdor kreditorga topshiradigan ko‘char ashyo",
+     "Shartnoma bo‘yicha oldindan to‘lanadigan avans",
+     "Majburiyat buzilganda to‘lanadigan pul summasi",
+     "Qarzdorning sud chiqimlarini qoplovchi summa"
+    ],
+    "c": 2,
+    "e": "Neustoyka qonun yoki shartnomada belgilangan pul summasi. Qarzdor majburiyatni bajarmasa yoki lozim darajada bajarmasa, uni kreditorga to‘laydi.",
+    "s": "FK 260-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Fuqarolik kodeksida sanab o‘tilgan majburiyatni ta’minlash usullari ro‘yxati qanday tavsifga ega?",
+    "o": [
+     "Yopiq: faqat kodeksda sanalgan usullar qo‘llanadi",
+     "Ochiq: qonun yoki shartnomada boshqa usul bo‘lishi mumkin",
+     "Tadbirkorlar uchun ochiq, fuqarolar uchun yopiq",
+     "Yangi usul faqat sud qarori bilan qo‘llanishi mumkin"
+    ],
+    "c": 1,
+    "e": "Kodeks neustoyka, garov, ushlab qolish, kafillik, kafolat va zakalatni sanaydi. Qonun hujjatlari yoki shartnomada nazarda tutilgan boshqa usullarga ham yo‘l qo‘yadi.",
+    "s": "FK 259-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Kafillik shartnomasi qaysi shaxslar o‘rtasida tuziladi?",
+    "o": [
+     "Kafil va qarzdor o‘rtasida",
+     "Qarzdor va kreditor o‘rtasida",
+     "Kafil, qarzdor va notarius o‘rtasida",
+     "Kafil va kreditor o‘rtasida"
+    ],
+    "c": 3,
+    "e": "Kafil qarzdorning majburiyati bajarilishi uchun uning kreditori oldida javob berish majburiyatini oladi. Shu sababli shartnoma kafil bilan kreditor o‘rtasida tuziladi.",
+    "s": "FK 292-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Garov kreditorga asosan qanday imkoniyat beradi?",
+    "o": [
+     "Garov qiymatidan boshqa kreditorlardan ustun qanoatlanish",
+     "Qarzdorning barcha mol-mulkini o‘z mulkiga aylantirish",
+     "Qarzdordan neustoykani ikki baravar undirish",
+     "Majburiyatni sudsiz bir tomonlama bekor qilish"
+    ],
+    "c": 0,
+    "e": "Qarzdor majburiyatni bajarmasa, garovga oluvchi garovga qo‘yilgan mol-mulk qiymatidan boshqa kreditorlarga nisbatan imtiyozli qanoatlantiriladi.",
+    "s": "FK 264-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Qonunda belgilangan neustoyka miqdorini taraflar kelishuv bilan o‘zgartirishi haqida qaysi fikr to‘g‘ri?",
+    "o": [
+     "Hech qanday holatda o‘zgartirib bo‘lmaydi",
+     "Kamaytirish mumkin, oshirish taqiqlangan",
+     "Qonun taqiqlamasa, oshirish mumkin",
+     "Faqat sud ruxsati bilan o‘zgartiriladi"
+    ],
+    "c": 2,
+    "e": "Agar qonun taqiqlamasa, qonuniy neustoyka miqdori taraflar kelishuvi bilan oshirilishi mumkin. Uni kelishuv bilan kamaytirish nazarda tutilmagan.",
+    "s": "FK 263-m. 2-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Kafillik shartnomasida boshqacha belgilanmagan bo‘lsa, kafil kreditor oldida qanday hajmda javob beradi?",
+    "o": [
+     "Faqat asosiy qarz summasi doirasida, foizlarsiz",
+     "Qarzning yarmi doirasida, qolganiga qarzdor javob beradi",
+     "Faqat shartnomadagi neustoyka summasi doirasida",
+     "Qarzdor kabi: qarz, foiz, chiqim va zararlar bilan"
+    ],
+    "c": 3,
+    "e": "Kafil kreditor oldida qarzdor kabi hajmda javob beradi. Bunga foizlar, qarzni undirish bo‘yicha sud chiqimlari va qarzdor tufayli yetkazilgan zararlar kiradi.",
+    "s": "FK 293-m. 2-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Sud neustoykani kamaytirish masalasini hal qilayotganda quyidagilardan qaysi birini e’tiborga oladi?",
+    "o": [
+     "Qarzdor majburiyatni qay darajada bajarganini",
+     "Shartnoma tuzilgan shahar va sanani",
+     "Kreditor vakilining ish stajini",
+     "Taraflar avval sudlashgan-sudlashmaganini"
+    ],
+    "c": 0,
+    "e": "Neustoyka buzilish oqibatlariga nomutanosib yuqori bo‘lsa, sud qarzdor majburiyatni qay darajada bajarganini, taraflarning mulkiy holati va kreditor manfaatlarini hisobga oladi.",
+    "s": "FK 326-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Qarzdor kreditor talabiga qarshi da’vo muddati o‘tganligi haqidagi e’tirozdan voz kechdi. Bu kafilga qanday ta’sir qiladi?",
+    "o": [
+     "Kafil ham bu e’tirozni bildirish huquqini yo‘qotadi",
+     "Kafil bu e’tirozni bildirish huquqini saqlab qoladi",
+     "Kafil faqat qarzdor roziligi bilan e’tiroz bildiradi",
+     "Kafillik shu zahoti o‘z-o‘zidan bekor bo‘ladi"
+    ],
+    "c": 1,
+    "e": "Kafil kreditor talabiga qarshi qarzdor bildirishi mumkin bo‘lgan e’tirozlarni bildirishga haqli. Qarzdor ulardan voz kechgan yoki qarzni tan olgan bo‘lsa ham, bu huquq saqlanadi.",
+    "s": "FK 294-m. 1-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Kafillik qaysi majburiyatni ta’minlash uchun berilishi mumkin?",
+    "o": [
+     "Faqat sud tomonidan tasdiqlangan majburiyatni",
+     "Faqat bajarilish muddati boshlangan majburiyatni",
+     "Kelajakda vujudga keladigan majburiyatni ham",
+     "Faqat pul majburiyatini, boshqa majburiyatni emas"
+    ],
+    "c": 2,
+    "e": "Kafillik shartnomasi mavjud majburiyat bilan bir qatorda kelajakda vujudga keladigan majburiyatni ta’minlash uchun ham tuzilishi mumkin.",
+    "s": "FK 292-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Qonun hujjatlarida belgilangan neustoyka taraflar kelishuvida nazarda tutilmagan bo‘lsa ham, kreditor uni talab qilishga haqli.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Kreditor qonuniy neustoykani talab qilishga haqli. Uning to‘lanishi taraflar kelishuvida nazarda tutilgan-tutilmagani bunga ta’sir qilmaydi.",
+    "s": "FK 263-m. 1-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Garov faqat taraflar o‘rtasidagi shartnoma asosida vujudga keladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Garov shartnoma asosida vujudga keladi. Qonunda ko‘rsatilgan holatlar yuz berganda u qonun asosida ham vujudga keladi.",
+    "s": "FK 264-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Bir majburiyat bo‘yicha birgalikda kafillik bergan shaxslar, shartnomada boshqacha belgilanmagan bo‘lsa, kreditor oldida ulushli javob beradi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Shartnomada boshqacha nazarda tutilmagan bo‘lsa, birgalikda kafillik bergan shaxslar kreditor oldida solidar javob beradi, ulushli emas.",
+    "s": "FK 293-m. 3-q.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Neustoyka to‘g‘risidagi kelishuv haqiqiy emas deb topilsa, u ta’minlagan asosiy shartnoma ham haqiqiy emas bo‘ladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Majburiyatni ta’minlash to‘g‘risidagi kelishuvning haqiqiy emasligi asosiy majburiyatning haqiqiy emasligiga olib kelmaydi.",
+    "s": "FK 259-m.",
+    "l": 1
+   },
+   {
+    "k": "kz",
+    "q": "Fuqaro A. bankdan kredit olib, avtomobilini garovga qo‘ydi, keyinroq esa B.dan garovsiz qarz oldi. A. ikkala qarzni qaytarmadi, undirish natijasida sotilgan avtomobildan tushgan pul ikki qarzni to‘liq qoplashga yetmaydi. Pul qanday taqsimlanadi?",
+    "o": [
+     "Bank va B. o‘rtasida qarzlariga mutanosib bo‘linadi",
+     "Sudga birinchi murojaat qilgan kreditorga beriladi",
+     "Avval bank talabi qanoatlantiriladi, qolgani B.ga",
+     "Avval B.ga beriladi, chunki u jismoniy shaxs"
+    ],
+    "c": 2,
+    "e": "Garovga oluvchi garov mol-mulki qiymatidan boshqa kreditorlarga nisbatan imtiyozli qanoatlantiriladi. Avval bank talabi qoplanadi, qolgan summa B.ga beriladi.",
+    "s": "FK 264-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Avtoservis C.ning avtomobilini ta’mirladi, ammo C. haq to‘lamadi va servis avtomobilni qaytarmay ushlab turibdi. Shu orada C. avtomobilni D.ga sotib yubordi. D. avtomobilni servisdan talab qilmoqda. Servisning huquqiy holati qanday?",
+    "o": [
+     "Avtomobilni darhol D.ga qaytarishi shart",
+     "Avtomobilni faqat sud qarori bilan ushlab turishi mumkin",
+     "D.dan to‘lovni ikki baravar talab qila oladi",
+     "Ushlab turishni D.ga nisbatan ham davom ettira oladi"
+    ],
+    "c": 3,
+    "e": "Ashyo kreditor egaligiga o‘tgandan keyin unga uchinchi shaxs huquq olgan bo‘lsa ham, kreditor uni ushlab turishi mumkin. Talab garov bilan ta’minlangan talab kabi tartibda qanoatlantiriladi.",
+    "s": "FK 290-m.; FK 291-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "12-bob. Kafilning ikki yuzli imzosi",
+   "intro": "Ertalab M.R. va B.T. muzey arxividan bobo bilan tuzilgan eski oldi-sotdi shartnomasini topishdi. Unda ko‘za haqi bo‘lib-bo‘lib to‘lanishi, har kechikkan kun uchun penya undirilishi va muzey qarzi uchun D.A.ning otasi Anvar Aliyev kafil bo‘lgani yozilgan edi. N.Q. bobosi ikkinchi juft ko‘zani to‘lov tugaguncha ustaxonada saqlab turganini eslab qoldi. Tushda D.A. murosa taklifi bilan keldi: ombor binosini garovga qo‘yish, zakalat berish va bank kafolati taqdim etish. J.K. esa efirda «Aliyevlar oilasi pulni ikki tomondan olgan» degan shubhani tarqatdi, S.O. esa bu gal negadir jim edi.",
+   "outro": "Kechasi N.Q.ning banki yozma xabar yubordi: D.A. taqdim etgan «bank kafolati»ni aslida bank emas, S.O.ning ukasi rahbarlik qiladigan noma’lum bir tashkilot bergan edi.",
+   "qs": [
+    {
+     "q": "Muzey shartnomasida «to‘lov kechiktirilgan har bir kun uchun qolgan summaning 0,1 foizi to‘lanadi» deyilgan. Bu shart majburiyatni qaysi usul bilan ta’minlaydi?",
+     "o": [
+      "Neustoyka",
+      "Zakalat",
+      "Ushlab qolish",
+      "Kafolat"
+     ],
+     "e": "Majburiyat bajarilmaganda yoki lozim darajada bajarilmaganda to‘lanadigan, qonun yoki shartnomada belgilangan pul summasi neustoyka hisoblanadi; kunbay hisoblangani penya turidir.",
+     "s": "FK 260-m."
+    },
+    {
+     "q": "Shartnomaning boshqa bandida: «muzey ko‘zani belgilangan kunda olib ketmasa, bobo foydasiga bir martalik 500 ming so‘m to‘laydi». Bu qanday neustoyka?",
+     "o": [
+      "Jarima",
+      "Penya",
+      "Qonuniy neustoyka",
+      "Kompensatsiya"
+     ],
+     "e": "Qat’iy belgilangan bir martalik summa jarima, muddat o‘tishi bilan davriy hisoblanadigani penya bo‘ladi. Ikkalasi ham neustoyka turidir.",
+     "s": "FK 261-m."
+    },
+    {
+     "q": "Muzey vakili: «Bu buzilish uchun penya shartnomada yozilmagan, demak to‘lamaymiz», dedi. Biroq bunday holat uchun neustoyka qonunda belgilangan. Kreditor uni talab qila oladimi?",
+     "o": [
+      "Ha, kelishuv bor-yo‘qligidan qat’i nazar",
+      "Yo‘q, faqat shartnomadagi neustoyka undiriladi",
+      "Faqat muzey yozma rozilik bersa",
+      "Faqat zarar isbotlangan summa doirasida"
+     ],
+     "e": "Qonuniy neustoykani taraflar uni kelishuvda nazarda tutgan-tutmaganidan qat’i nazar kreditor talab qilishi mumkin.",
+     "s": "FK 263-m. 1-q."
+    },
+    {
+     "q": "Yillar davomida yig‘ilgan penya muzeyning asosiy qarzidan bir necha baravar oshib ketdi. Sud uni kamaytirishda qaysi holatni hisobga oladi?",
+     "o": [
+      "Qarzdor majburiyatni qay darajada bajarganini",
+      "Kreditorning ijtimoiy kelib chiqishini",
+      "Shartnoma tuzilgan joyning uzoqligini",
+      "Muzey direktori almashganini"
+     ],
+     "e": "Nomutanosib neustoykani kamaytirishda sud qarzdorning bajarganlik darajasini, taraflarning mulkiy ahvolini va kreditorning manfaatlarini e’tiborga oladi.",
+     "s": "FK 326-m."
+    },
+    {
+     "q": "Sud penya to‘g‘risidagi bandni haqiqiy emas deb topsa, muzey bilan bobo o‘rtasidagi oldi-sotdi shartnomasining o‘zi qanday bo‘ladi?",
+     "o": [
+      "Haqiqiyligicha qoladi",
+      "O‘z-o‘zidan bekor bo‘ladi",
+      "Faqat yarmi haqiqiy bo‘ladi",
+      "Kafil roziligi bilangina amal qiladi"
+     ],
+     "e": "Majburiyat bajarilishini ta’minlash haqidagi kelishuvning haqiqiy emasligi asosiy majburiyatning haqiqiy emasligiga sabab bo‘lmaydi.",
+     "s": "FK 259-m."
+    },
+    {
+     "q": "Daftarda Anvar Aliyevning kafilligi muzey bilan tuzilgan kelishuv sifatida qayd etilgan. Kafillik shartnomasi aslida kimlar o‘rtasida tuziladi?",
+     "o": [
+      "Kafil va qarzdorning kreditori",
+      "Kafil va qarzdorning o‘zi",
+      "Qarzdor va uning kreditori",
+      "Kafil, qarzdor va notarius"
+     ],
+     "e": "Kafil boshqa shaxsning kreditori oldida javob berish majburiyatini oladi. Shuning uchun shartnoma kafil bilan kreditor — bu yerda bobo — o‘rtasida tuziladi.",
+     "s": "FK 292-m."
+    },
+    {
+     "q": "Kafillik shartnomasida boshqacha ko‘rsatilmagan bo‘lsa, Anvar Aliyev bobo oldida qaysi hajmda javob berishi kerak edi?",
+     "o": [
+      "Muzey bilan bir xil hajmda",
+      "Faqat asosiy qarzning yarmi miqdorida",
+      "Faqat penya miqdorida, asosiy qarzsiz",
+      "Faqat sud xarajatlari miqdorida"
+     ],
+     "e": "Shartnomada boshqacha belgilanmagan bo‘lsa, kafil qarzdor bilan bir xil hajmda — asosiy qarz, foizlar, neustoyka, sud xarajatlari va zararlar bo‘yicha javob beradi.",
+     "s": "FK 293-m. 2-q."
+    },
+    {
+     "q": "Bobo muzey to‘lovni tugatmaguncha unga topshirilishi lozim bo‘lgan ikkinchi ko‘zani ustaxonasida saqlab turgan. Bu qanday ta’minlash usuli?",
+     "o": [
+      "Ushlab qolish",
+      "Garov",
+      "Zakalat",
+      "Kafillik"
+     ],
+     "e": "Qarzdorga topshirilishi lozim bo‘lgan ashyo qo‘lida turgan kreditor qarzdor to‘lamaguncha uni o‘zida saqlab turishga haqli — bu ushlab qolishdir.",
+     "s": "FK 290-m."
+    },
+    {
+     "q": "Muzey baribir to‘lamaganida bobo ushlab qolingan ko‘za hisobidan o‘z talabini qanday qanoatlantira olardi?",
+     "o": [
+      "Garovli talab kabi, ko‘za qiymatidan",
+      "Ko‘zani o‘z-o‘zidan o‘z mulkiga aylantirib",
+      "Ko‘zani qaytarib, so‘ng sudlashib",
+      "Hech qanday — faqat saqlab turishi mumkin"
+     ],
+     "e": "Ushlab qoluvchining talablari garov bilan ta’minlangan talablar uchun belgilangan hajm va tartibda ashyo qiymatidan qanoatlantiriladi.",
+     "s": "FK 291-m."
+    },
+    {
+     "q": "D.A. murosa shartlari bajarilishini ta’minlash uchun ombor binosini N.Q.ga garovga qo‘yishni taklif qildi. Garov N.Q.ga asosan qanday afzallik beradi?",
+     "o": [
+      "Bino qiymatidan imtiyozli qanoatlanish",
+      "Binoga darhol mulk huquqini olish",
+      "D.A.dan ikki baravar summa undirish",
+      "Bino ijarasidan doimiy daromad olish"
+     ],
+     "e": "Qarzdor majburiyatni bajarmaganda garovga oluvchi garovga qo‘yilgan mol-mulk qiymatidan boshqa kreditorlarga nisbatan imtiyozli qanoatlanish huquqiga ega.",
+     "s": "FK 264-m."
+    },
+    {
+     "q": "D.A. binodan tashqari o‘zining turli talab huquqlarini ham garovga taklif qildi. Ulardan qaysi biri garov predmeti bo‘la olmaydi?",
+     "o": [
+      "Hayotiga yetkazilgan zararni qoplash talabi",
+      "Kontragentdan pul undirish talabi",
+      "Ijara to‘lovlarini olish huquqi",
+      "Yetkazilgan tovar haqi talabi"
+     ],
+     "e": "Kreditor shaxsi bilan uzviy bog‘liq talablar — aliment, hayot yoki sog‘liqqa yetkazilgan zararni qoplash talablari — garov predmeti bo‘la olmaydi.",
+     "s": "FK 267-m. 1-q."
+    },
+    {
+     "q": "D.A. kelgusi ko‘za oldi-sotdisi uchun N.Q.ga «zakalat» bermoqchi. B.T. zakalatning avansdan farqini tushuntirdi. Asosiy farq nimada?",
+     "o": [
+      "Zakalat ijroni ta’minlaydi, avans esa yo‘q",
+      "Avans naqd, zakalat faqat bank orqali",
+      "Zakalat har doim avansdan ko‘p bo‘ladi",
+      "Avans yozma, zakalat og‘zaki beriladi"
+     ],
+     "e": "Zakalat to‘lov hisobiga beriladi, shartnoma tuzilganini tasdiqlaydi va uning bajarilishini ta’minlaydi; avans esa faqat oldindan to‘lov bo‘lib, ta’minlash vazifasiga ega emas.",
+     "s": "FK 311-m."
+    },
+    {
+     "q": "Faraz qiling, zakalat berilgach, shartnomani bajarishdan D.A.ning o‘zi bosh tortdi. Zakalat taqdiri qanday hal bo‘ladi?",
+     "o": [
+      "N.Q.da qoladi",
+      "N.Q. uni ikki baravar qaytaradi",
+      "N.Q. uni to‘liq qaytaradi",
+      "Davlat daromadiga o‘tkaziladi"
+     ],
+     "e": "Shartnoma bajarilmasligi uchun zakalat bergan taraf javobgar bo‘lsa, zakalat ikkinchi tarafda qoladi.",
+     "s": "FK 312-m. 2-q."
+    },
+    {
+     "q": "D.A. sud qarori ijrosi uchun N.Q. foydasiga bank kafolati taqdim etdi. Bu munosabatda N.Q. qanday maqomda bo‘ladi?",
+     "o": [
+      "Benefitsiar",
+      "Kafolat beruvchi",
+      "Prinsipal",
+      "Garovga qo‘yuvchi"
+     ],
+     "e": "Kafolat beruvchi prinsipal (D.A.) iltimosiga ko‘ra kreditor — benefitsiarga (N.Q.) uning yozma talabiga binoan pul to‘lash majburiyatini oladi.",
+     "s": "FK 299-m."
+    },
+    {
+     "q": "J.K. efirda: «Qonunda nomi sanab o‘tilmagan usul bilan qarzni ta’minlab bo‘lmaydi», dedi. M.R. bunga qanday javob berdi?",
+     "o": [
+      "Qonun yoki shartnomadagi usul ham bo‘ladi",
+      "To‘g‘ri, usullar ro‘yxati qat’iy yopiq",
+      "Boshqa usullar faqat notarial tasdiq bilan",
+      "Boshqa usullar faqat davlat tashkilotlariga"
+     ],
+     "e": "Neustoyka, garov, ushlab qolish, kafillik, kafolat va zakalatdan tashqari qonun yoki shartnomada nazarda tutilgan boshqa usullar ham qo‘llanishi mumkin.",
+     "s": "FK 259-m."
+    }
+   ]
+  }
+ }
+}

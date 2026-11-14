@@ -1,0 +1,582 @@
+[
+ {
+  "i": 0,
+  "verdict": "fix",
+  "reason": "169-m. 3-q. «a» takroran o‘g‘rilikni malakalovchi belgi qiladi: ikkinchi epizod 3-q.ga o‘tadi, «bitta moddaning turli qismlari» (33-m.) deb majmui bahsi ochiladi. Malakalovchi «takroran» belgisi yo‘q 173-m. 1-q. bilan almashtirildi.",
+  "fix": {
+   "q": "A. bir oy ichida turli kunlarda, har safar yangi niyat bilan, 173-m. 1-q.dagi qilmishni (o‘zganing mulkini qasddan nobud qilish) ikki marta sodir etdi; hech biri uchun sudlanmagan. Bu qanday holat?",
+   "o": [
+    "Takroran jinoyat",
+    "Jinoyatlar majmui",
+    "Retsidiv jinoyat",
+    "Davomli jinoyat"
+   ],
+   "e": "JK 32-m. 1-q.: bir modda va qismdagi ikki jinoyat, birortasi uchun sudlanmagan — takroriylik. Majmui — turli modda/qism (33-m.), retsidiv — sudlanganlikdan keyin (34-m.)."
+  }
+ },
+ {
+  "i": 1,
+  "verdict": "ok",
+  "reason": "32-m. 3-q. davomli: bitta reja, o‘xshash qilmishlar; distraktorlar rad etiladi."
+ },
+ {
+  "i": 2,
+  "verdict": "ok",
+  "reason": "32-m. 4-q. uzoqqa cho‘zilgan — vazifani uzoq bajarmaslik; to‘g‘ri."
+ },
+ {
+  "i": 3,
+  "verdict": "ok",
+  "reason": "33-m. 1-q.: turli moddalar (169, 277), sudlanmagan — majmui."
+ },
+ {
+  "i": 4,
+  "verdict": "ok",
+  "reason": "33-m. 2-q.: og‘irroq jazoli qism bo‘yicha."
+ },
+ {
+  "i": 5,
+  "verdict": "fix",
+  "reason": "To‘g‘ri variant «Retsidiv mavjud emas» — qolgan uchtasi retsidiv turlari; amalda «hech biri» turidagi variant, shakldan bilinadi. Ha/Yo‘q 2:2 formatiga o‘tkazildi.",
+  "fix": {
+   "q": "A. qasddan jinoyati uchun sudlangan, sudlanganligi hali tugamagan. Endi u ehtiyotsizlik orqasida odam o‘ldirdi. Bu qilmish JK 34-m. bo‘yicha retsidiv hosil qiladimi?",
+   "o": [
+    "Yo‘q, yangi jinoyat qasddan emas",
+    "Ha, retsidiv jinoyat hosil qiladi",
+    "Ha, xavfli retsidiv hosil qiladi",
+    "Yo‘q, avvalgisi og‘ir jinoyat emas"
+   ],
+   "e": "JK 34-m. 1-q.: retsidiv — qasddan jinoyat uchun sudlangandan keyin YANGI QASDDAN jinoyat; ehtiyotsizlikdagi jinoyat retsidiv hosil qilmaydi. Avvalgi jinoyat og‘irligi 1-q. uchun ahamiyatsiz."
+  }
+ },
+ {
+  "i": 6,
+  "verdict": "ok",
+  "reason": "34-m. 2-q.: o‘xshash qasddan jinoyat sudlanganlikdan keyin — xavfli retsidiv; o‘ta xavfli uchun ≥5 yil sharti yo‘q."
+ },
+ {
+  "i": 7,
+  "verdict": "ok",
+  "reason": "34-m. 3-q. «a»: avval o‘ta og‘ir uchun 8 yil (≥5), yangi o‘ta og‘ir 12 yil — o‘ta xavfli; boshqa tur — xavfli emas."
+ },
+ {
+  "i": 8,
+  "verdict": "ok",
+  "reason": "34-m. 7-q. matniga mos."
+ },
+ {
+  "i": 9,
+  "verdict": "ok",
+  "reason": "59-m. 4-q.: umrbod bo‘lsa faqat qoplash."
+ },
+ {
+  "i": 10,
+  "verdict": "ok",
+  "reason": "60-m. 1-q.: hukmdan keyin, jazo o‘talguncha yangi jinoyat."
+ },
+ {
+  "i": 11,
+  "verdict": "ok",
+  "reason": "60-m. 5-q.: faqat muddatlar qo‘shiladi."
+ },
+ {
+  "i": 12,
+  "verdict": "ok",
+  "reason": "34-m. 3-q.: har biri ≥5 yil."
+ },
+ {
+  "i": 13,
+  "verdict": "ok",
+  "reason": "34-m. 6-q.: 18 yosh."
+ },
+ {
+  "i": 14,
+  "verdict": "fix",
+  "reason": "«Necha marta bo‘lishi kerak» — uch marta hukm qilingan shaxs ham shartga javob beradi; «kamida» qo‘shildi.",
+  "fix": {
+   "q": "Yangi og‘ir jinoyat o‘ta xavfli retsidiv bo‘lishi uchun shaxs avval faqat og‘ir jinoyatlar uchun kamida necha marta hukm qilingan bo‘lishi kerak (har biriga ≥5 yil)?",
+   "o": [
+    "Ikki marta",
+    "Bir marta",
+    "Uch marta",
+    "To‘rt marta"
+   ],
+   "e": "JK 34-m. 3-q. «b»: ilgari og‘ir jinoyat uchun ikki marta (har biriga ≥5 yil ozodlikdan mahrum) hukm qilingan shaxsning yangi og‘ir jinoyati."
+  }
+ },
+ {
+  "i": 15,
+  "verdict": "ok",
+  "reason": "15-m.: 3 yilgacha qasddan — xavfi katta bo‘lmagan, 5 yilgacha — uncha og‘ir; 59-m. 2-q.: eng og‘iri maksimumi 5 yil."
+ },
+ {
+  "i": 16,
+  "verdict": "ok",
+  "reason": "60-m. 1-q.: 3 + (6−4)=5."
+ },
+ {
+  "i": 17,
+  "verdict": "ok",
+  "reason": "59-m. 8-q.: 6 − 1 = 5."
+ },
+ {
+  "i": 18,
+  "verdict": "ok",
+  "reason": "59-m. 3-q. + 50-m. 2-q.: 20 yil; 25 — 50-m. 5-q. (60-m.)."
+ },
+ {
+  "i": 19,
+  "verdict": "ok",
+  "reason": "50-m. 5-q.: 25 yil."
+ },
+ {
+  "i": 20,
+  "verdict": "fix",
+  "reason": "(1) «jazodan ozod qilingan» odatda hukmdan keyin bo‘ladi — «hech biri uchun sudlanmagan» bilan ziddiyat; grammatika («Avvalgisidan jazodan») noto‘g‘ri. (2) «tayyorgarlik bosqichida» — 32-m. faqat «jazoga sazovor» tayyorgarlikni hisobga oladi; uncha og‘ir jinoyatga tayyorgarlik jazolanmaydi, distraktor ham to‘g‘ri bo‘lib qolishi mumkin.",
+  "fix": {
+   "q": "Ikkala jinoyat bir modda va qismda nazarda tutilgan, shaxs hech biri uchun sudlanmagan. Qaysi holatda keyingi jinoyat takroran sodir etilgan deb topilMAYDI?",
+   "o": [
+    "Avvalgisi uchun javobgarlikdan ozod etilgan",
+    "Avvalgisi suiqasd bosqichida qolgan",
+    "Avvalgisi ishtirokchilikda sodir etilgan",
+    "Avvalgisi jazoga sazovor tayyorgarlik bo‘lgan"
+   ],
+   "e": "JK 32-m. 2-q.: avvalgi qilmish uchun javobgarlikdan yoki jazodan ozod qilingan bo‘lsa — takroriylik yo‘q; jazoga sazovor tayyorgarlik, suiqasd, ishtirokchilik hisobga olinadi (1-q.)."
+  }
+ },
+ {
+  "i": 21,
+  "verdict": "fix",
+  "reason": "«Chet davlat sudi hukmi» — 34-m. 5-q.: hisobga olinishi MUMKIN, ya’ni sud olmasligi ham mumkin — bahsli. «Og‘ir jinoyat uchun 6 yilga» — 18 yoshgacha qilingan bo‘lsa inobatga olinmaydi; variantlar grammatik to‘liq emas. Shart va variantlar aniqlashtirildi.",
+  "fix": {
+   "q": "Shaxs barcha jinoyatlarini 18 yoshdan keyin sodir etgan. Uni o‘ta xavfli retsidivist deb topishda qaysi sudlanganlik inobatga olinMAYDI?",
+   "o": [
+    "Olib tashlangan sudlanganlik",
+    "Tugamagan (amaldagi) sudlanganlik",
+    "Og‘ir jinoyat uchun sudlanganlik",
+    "O‘ta og‘ir jinoyat uchun sudlanganlik"
+   ],
+   "e": "JK 34-m. 6-q.: 18 yoshgacha qilingan jinoyat uchun, muddati o‘tgan yoki olib tashlangan sudlanganlik inobatga olinmaydi; og‘ir/o‘ta og‘ir uchun amaldagi sudlanganlik — 3-q. asosi."
+  }
+ },
+ {
+  "i": 22,
+  "verdict": "ok",
+  "reason": "59-m. 3-q.: faqat to‘la/qisman qo‘shish; qo‘shimcha jazoni qo‘shish 7-q.da bor."
+ },
+ {
+  "i": 23,
+  "verdict": "fix",
+  "reason": "«Faqat qoplash usulini qo‘llash» — 60-m. 3-q.da umrbod tayinlanganda aynan faqat qoplash qo‘llanadi; to‘g‘ri javob bahsli. 60-m.da umuman yo‘q qoida (59-m. 2-q. chegarasi) bilan almashtirildi.",
+  "fix": {
+   "q": "Qaysi qoida JK 60-m.da (bir necha hukm yuzasidan jazo tayinlash) nazarda tutilMAGAN?",
+   "o": [
+    "Eng og‘ir jinoyat maksimumidan oshirmaslik",
+    "O‘talmagan jazoni to‘la qo‘shish",
+    "O‘talmagan jazoni qisman qo‘shish",
+    "Yengilini umrbod bilan qoplash"
+   ],
+   "e": "JK 60-m. 1-q.: o‘talmagan jazo to‘la yoki qisman qo‘shiladi; 3-q.: umrbod bilan qoplash. «Eng og‘ir jinoyat maksimumidan oshmaslik» — 59-m. 2-q. (majmui) qoidasi."
+  }
+ },
+ {
+  "i": 24,
+  "verdict": "ok",
+  "reason": "«Maxsus retsidiv» atamasi 34-m.da yo‘q."
+ },
+ {
+  "i": 25,
+  "verdict": "fix",
+  "reason": "«Bir modda turli qismlaridagi qilmish» (birlik) — bitta qilmish deb o‘qilsa 33-m. 2-q. bo‘yicha majmui YO‘Q, ikkinchi to‘g‘ri javob chiqadi; «ikki qilmish» qilindi.",
+  "fix": {
+   "q": "Shaxs hech bir qilmishi uchun sudlanmagan. Qaysi holatda jinoyatlar majmui YO‘Q?",
+   "o": [
+    "Bir modda bir qismidagi ikki qilmish",
+    "Ikki turli moddadagi ikki qilmish",
+    "Bir modda turli qismlaridagi ikki qilmish",
+    "Uch turli moddadagi uch qilmish"
+   ],
+   "e": "JK 33-m. 1-q.: majmui — turli moddalar yoki bir moddaning turli qismlari. Bir qismdagi ikki qilmish — takroriylik (32-m. 1-q.)."
+  }
+ },
+ {
+  "i": 26,
+  "verdict": "ok",
+  "reason": "32-m. 3–4-q."
+ },
+ {
+  "i": 27,
+  "verdict": "ok",
+  "reason": "34-m. 4-q."
+ },
+ {
+  "i": 28,
+  "verdict": "ok",
+  "reason": "59-m. 8-q.; 60-m. — hukmdan keyingi jinoyat."
+ },
+ {
+  "i": 29,
+  "verdict": "ok",
+  "reason": "60-m. 6-q."
+ },
+ {
+  "i": 30,
+  "verdict": "fix",
+  "reason": "ATI 46-m. 2-q. bo‘yicha kamida 6 oy; 3 oylik ATI bilan almashtirish minimumga zid deb bahs qilinishi mumkin. 1 oydan boshlanadigan ozodlikni cheklash bilan almashtirildi (hisob o‘zgarmaydi).",
+  "fix": {
+   "q": "A. 48 BHM jarimaga hukm qilindi, lekin uni to‘lashdan bo‘yin tovladi. Sud jarimani ozodlikni cheklash bilan almashtirsa, muddat qancha bo‘ladi?",
+   "o": [
+    "3 oy",
+    "4 oy",
+    "6 oy",
+    "2 oy"
+   ],
+   "e": "JK 44-m. 3-q.: ozodlikni cheklash (shuningdek ATI, xizmat cheklash, ozodlikdan mahrum qilish)ning har bir oyi 16 BHM jarimaga teng: 48 : 16 = 3 oy."
+  }
+ },
+ {
+  "i": 31,
+  "verdict": "ok",
+  "reason": "45¹-m. 4-q.: chet el fuqarolariga qo‘llanmaydi."
+ },
+ {
+  "i": 32,
+  "verdict": "ok",
+  "reason": "50-m. 6-q.: 10 × 2/3 = 6 yil 8 oy; 5–10 yil qasddan — og‘ir (15-m.)."
+ },
+ {
+  "i": 33,
+  "verdict": "ok",
+  "reason": "52-m. 1-q.: faqat og‘ir/o‘ta og‘ir uchun."
+ },
+ {
+  "i": 34,
+  "verdict": "ok",
+  "reason": "52-m. 2-q.: sud taqdimnomasi."
+ },
+ {
+  "i": 35,
+  "verdict": "ok",
+  "reason": "49-m. 2-q.; 47-m. (kontrakt), 45¹-m. 4-q., 46-m. 3-q. (harbiylar) distraktorlarni rad etadi."
+ },
+ {
+  "i": 36,
+  "verdict": "ok",
+  "reason": "47-m. 2-q.; 49-m. — muddatli xizmatchi; MJI/ATI harbiylarga qo‘llanmaydi."
+ },
+ {
+  "i": 37,
+  "verdict": "ok",
+  "reason": "46-m. 4-q. (2024-y. tahriri): 40 > 30 kun, xuddi shu muddatga ozodlikni cheklash yoki ozodlikdan mahrum qilish; variantlar orasida yagona to‘g‘ri."
+ },
+ {
+  "i": 38,
+  "verdict": "ok",
+  "reason": "45-m. 5-q."
+ },
+ {
+  "i": 39,
+  "verdict": "fix",
+  "reason": "Muddatidan oldin ozod qilinsa jami muddat 7 yildan kam bo‘ladi; «asosiy jazoni to‘liq o‘tasa» sharti qo‘shildi.",
+  "fix": {
+   "q": "A.ga 5 yil ozodlikdan mahrum qilish va qo‘shimcha jazo sifatida 2 yil muayyan lavozimni egallash huquqidan mahrum qilish tayinlandi. Asosiy jazoni to‘liq o‘tasa, taqiq jami necha yil amal qiladi?",
+   "o": [
+    "7 yil",
+    "2 yil",
+    "5 yil",
+    "3 yil"
+   ],
+   "e": "JK 45-m. 4-q.: ozodlikdan mahrum qilishga qo‘shimcha bo‘lsa — asosiy jazoning butun muddatiga va bundan tashqari hukmdagi muddatga: 5 + 2 = 7 yil."
+  }
+ },
+ {
+  "i": 40,
+  "verdict": "ok",
+  "reason": "50-m. 9-q. «b»: 8 > 5 yil, turma ≤5 yil."
+ },
+ {
+  "i": 41,
+  "verdict": "ok",
+  "reason": "50-m. 7-q. «b»."
+ },
+ {
+  "i": 42,
+  "verdict": "ok",
+  "reason": "44-m. 2-q."
+ },
+ {
+  "i": 43,
+  "verdict": "ok",
+  "reason": "44-m. 3-q.: 2,5 soat."
+ },
+ {
+  "i": 44,
+  "verdict": "ok",
+  "reason": "45¹-m. 3-q."
+ },
+ {
+  "i": 45,
+  "verdict": "ok",
+  "reason": "46-m. 2-q."
+ },
+ {
+  "i": 46,
+  "verdict": "ok",
+  "reason": "48¹-m. 2-q."
+ },
+ {
+  "i": 47,
+  "verdict": "ok",
+  "reason": "49-m. 2-q."
+ },
+ {
+  "i": 48,
+  "verdict": "ok",
+  "reason": "50-m. 3-q."
+ },
+ {
+  "i": 49,
+  "verdict": "ok",
+  "reason": "47-m. 2-q."
+ },
+ {
+  "i": 50,
+  "verdict": "ok",
+  "reason": "42-m. 2-q.: zararni qoplash maqsad emas."
+ },
+ {
+  "i": 51,
+  "verdict": "ok",
+  "reason": "43-m. 1-q.: musodara yo‘q."
+ },
+ {
+  "i": 52,
+  "verdict": "ok",
+  "reason": "43-m. 2-q. va 4-q."
+ },
+ {
+  "i": 53,
+  "verdict": "ok",
+  "reason": "45¹-m. 4-q.: III guruh, talaba, 16 yoshli — qo‘llanadi."
+ },
+ {
+  "i": 54,
+  "verdict": "fix",
+  "reason": "«20 yoshli erkak» jinoyatni 18 yoshga to‘lmasdan qilgan bo‘lishi mumkin (51-m. 3-q.) — distraktor ham to‘g‘ri bo‘lib qoladi; 61 yosh esa jinoyat paytida 60 bo‘lgan bo‘lishi mumkin. Jinoyat yoshi = hukm yoshi sharti va 62 yosh.",
+  "fix": {
+   "q": "JK 97-m. 2-q. bo‘yicha aybli deb topilgan, jinoyatni hozirgi yoshida sodir etgan qaysi erkakka umrbod ozodlikdan mahrum qilish tayinlab BO‘LMAYDI?",
+   "o": [
+    "62 yoshli erkakka",
+    "59 yoshli erkakka",
+    "45 yoshli erkakka",
+    "25 yoshli erkakka"
+   ],
+   "e": "JK 51-m. 3-q.: umrbod ayolga, 18 yoshga to‘lmasdan jinoyat qilgan shaxsga va 60 yoshdan oshgan erkakka tayinlanmaydi."
+  }
+ },
+ {
+  "i": 55,
+  "verdict": "ok",
+  "reason": "48¹-m. oxirgi (7-) qismi: harbiylar; pensioner, homilador, talaba sanalmagan."
+ },
+ {
+  "i": 56,
+  "verdict": "ok",
+  "reason": "42-m. 1-q."
+ },
+ {
+  "i": 57,
+  "verdict": "ok",
+  "reason": "50-m. 7–8-q."
+ },
+ {
+  "i": 58,
+  "verdict": "ok",
+  "reason": "46-m. 1-q."
+ },
+ {
+  "i": 59,
+  "verdict": "ok",
+  "reason": "48¹-m. 3-q."
+ },
+ {
+  "i": 60,
+  "verdict": "ok",
+  "reason": "55-m. 1-q. «b»."
+ },
+ {
+  "i": 61,
+  "verdict": "ok",
+  "reason": "56-m. 1-q. «a»."
+ },
+ {
+  "i": 62,
+  "verdict": "ok",
+  "reason": "97-m. 2-q. «j» — o‘ta shafqatsizlik (uz matni tasdiqlandi); 56-m. 4-q."
+ },
+ {
+  "i": 63,
+  "verdict": "ok",
+  "reason": "55-m. 2-q."
+ },
+ {
+  "i": 64,
+  "verdict": "ok",
+  "reason": "56-m. 3-q."
+ },
+ {
+  "i": 65,
+  "verdict": "ok",
+  "reason": "56-m. 2-q.; ojiz ahvol — 56-m. 1-q. «b»."
+ },
+ {
+  "i": 66,
+  "verdict": "ok",
+  "reason": "57¹-m. 2-gap: 97-m. 2-q.ga tatbiq etilmaydi."
+ },
+ {
+  "i": 67,
+  "verdict": "ok",
+  "reason": "58-m. 2-q. «a»."
+ },
+ {
+  "i": 68,
+  "verdict": "ok",
+  "reason": "58-m. 4-q. (oxirgi qism)."
+ },
+ {
+  "i": 69,
+  "verdict": "ok",
+  "reason": "57-m. 1-q."
+ },
+ {
+  "i": 70,
+  "verdict": "ok",
+  "reason": "62-m. 1-q. «b»: 90×3=270."
+ },
+ {
+  "i": 71,
+  "verdict": "ok",
+  "reason": "61-m. 2-q."
+ },
+ {
+  "i": 72,
+  "verdict": "ok",
+  "reason": "61-m. 1-q. «b»."
+ },
+ {
+  "i": 73,
+  "verdict": "ok",
+  "reason": "61-m. 1-q. «v»."
+ },
+ {
+  "i": 74,
+  "verdict": "ok",
+  "reason": "61-m. 1-q. «a»."
+ },
+ {
+  "i": 75,
+  "verdict": "ok",
+  "reason": "62-m. 2-q."
+ },
+ {
+  "i": 76,
+  "verdict": "fix",
+  "reason": "«O‘g‘rilik, 3 yildan 8 yilgacha» — amaldagi 169-m.da bunday sanksiya yo‘q (2-q. 3–5, 3-q. 5–8). Real sanksiya (169-m. 3-q.) bilan, hisob o‘zgarmaydi.",
+  "fix": {
+   "q": "A. yirik miqdorda o‘g‘rilik qilishga suiqasd qildi; 169-m. 3-q. 5 yildan 8 yilgacha ozodlikdan mahrum qilishni nazarda tutadi. Unga ko‘pi bilan necha yil tayinlanishi mumkin?",
+   "o": [
+    "6 yil",
+    "8 yil",
+    "5 yil",
+    "4 yil"
+   ],
+   "e": "JK 58-m. 2-q.: tayyorgarlik va suiqasd uchun jazo eng ko‘p jazoning 3/4 qismidan oshmaydi: 8 × 3/4 = 6 yil."
+  }
+ },
+ {
+  "i": 77,
+  "verdict": "ok",
+  "reason": "57¹-m.: 12 × 2/3 = 8; 12 yilgacha sanksiya — 97-2/155-3 emas."
+ },
+ {
+  "i": 78,
+  "verdict": "ok",
+  "reason": "62-m. 2-q.: 10×0,5=5; 50−5=45."
+ },
+ {
+  "i": 79,
+  "verdict": "ok",
+  "reason": "61-m. 1-q. «b»: 6 oy ATI = 2 oy."
+ },
+ {
+  "i": 80,
+  "verdict": "ok",
+  "reason": "54-m. 2-q."
+ },
+ {
+  "i": 81,
+  "verdict": "ok",
+  "reason": "56-m. 1-q. «o» (2026-y. tahriri, ZRU-1151); qolganlari 55-m. «z», «j», «g»."
+ },
+ {
+  "i": 82,
+  "verdict": "ok",
+  "reason": "55-m. 1-q. «d»; qolganlari 56-m. «d», «k», «e»."
+ },
+ {
+  "i": 83,
+  "verdict": "ok",
+  "reason": "58-m. 2-q. «a»."
+ },
+ {
+  "i": 84,
+  "verdict": "ok",
+  "reason": "58-m. 3-q.; 97-m. 2-q. sanksiyasi 15–25 yoki umrbod, 58-m. 2-q. «b» bo‘yicha 3/4 cheklovi yo‘q."
+ },
+ {
+  "i": 85,
+  "verdict": "ok",
+  "reason": "57-m. 3-q."
+ },
+ {
+  "i": 86,
+  "verdict": "ok",
+  "reason": "57-m. 1-q."
+ },
+ {
+  "i": 87,
+  "verdict": "ok",
+  "reason": "57¹-m."
+ },
+ {
+  "i": 88,
+  "verdict": "fix",
+  "reason": "Savol moddaning nomini deyarli so‘zma-so‘z takrorlaydi («Ushlab turish, qamoqqa olish yoki uy qamog‘i vaqtini hisobga olish») — QOIDALAR 3-bo‘lim.",
+  "fix": {
+   "q": "Hukmgacha hibsda o‘tkazilgan har bir kunni tayinlangan jazo kunlari, soatlari yoki BHMga tenglashtirish nisbatlari qaysi moddada?",
+   "o": [
+    "62-modda",
+    "61-modda",
+    "60-modda",
+    "63-modda"
+   ],
+   "e": "JK 62-m.: ushlab turish, qamoqqa olish yoki uy qamog‘i vaqtini hisobga olish qoidalari."
+  }
+ },
+ {
+  "i": 89,
+  "verdict": "fix",
+  "reason": "Savol modda nomiga juda yaqin («Jazolarni qo‘shishning hisoblash qoidalari»); tavsif bilan yozildi.",
+  "fix": {
+   "q": "Ozodlikdan mahrum qilishning bir kuni boshqa turdagi asosiy jazolarning necha kuni yoki soatiga to‘g‘ri kelishi qaysi moddada belgilangan?",
+   "o": [
+    "61-modda",
+    "62-modda",
+    "60-modda",
+    "59-modda"
+   ],
+   "e": "JK 61-m. 1-q.: har xil turdagi asosiy jazolarni qo‘shishning hisoblash qoidalari."
+  }
+ }
+]

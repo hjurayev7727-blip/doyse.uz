@@ -1,0 +1,441 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "fix",
+   "why": "iq bosqichlar sonini asoslamaydi; «5 bosqich» jumlasi bilan almashtirildi.",
+   "fix": {
+    "q": "Jinoiy javobgarlik jami nechta bosqichda namoyon bo‘ladi?",
+    "o": [
+     "5 ta",
+     "3 ta",
+     "4 ta",
+     "6 ta"
+    ],
+    "e": "Javobgarlik 5 bosqichda namoyon bo‘ladi: jazo xavfi, tergov, sud, jazo ijrosi va sudlanganlik davri. Qolgan raqamlar bosqichlar sonini noto‘g‘ri beradi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Jinoiy javobgarlik 5 bosqichda namoyon boʻladi: 1. Jinoyat sodir etilgandan keyin — jazo xavfi paydo boʻladi.",
+    "l": 2,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Kalit va iqtibos to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "fix",
+   "why": "Vaziyat darslikdagi 5-bosqichga mos. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "A. jazoni to‘liq o‘tab chiqdi, biroq hukmning huquqiy oqibatlari saqlanib turibdi. Bu javobgarlikning qaysi bosqichi?",
+    "o": [
+     "Sudlanganlik davri",
+     "Jazo ijrosi davri",
+     "Sud muhokamasi",
+     "Tergov bosqichi"
+    ],
+    "e": "Jazo o‘tab bo‘lingach sudlanganlik oqibatlari davom etadi — bu 5-bosqich. Jazo ijrosi esa jazo o‘talayotgan davrni ifodalaydi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Sudlanganlik davri — jazo oʻtab boʻlingandan keyin sudlanganlik oqibatlari davom etadi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Darslikdagi NOTA BENE ga aniq tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "fix",
+   "why": "Savol boshidagi «jazo o‘rnini bosuvchi» D variantni ochib qo‘yadi va noaniq; atama darslikdagidek berildi.",
+   "fix": {
+    "q": "Boshqa jinoiy-huquqiy ta’sir choralariga xos xususiyat qaysi biri emas?",
+    "o": [
+     "Sudlanganlikni keltirib chiqaradi",
+     "Shaxs roziligidan qat’i nazar qo‘llanadi",
+     "Faqat sud organlari tomonidan qo‘llanadi",
+     "Ba’zan jazoning o‘rnini bosadi"
+    ],
+    "e": "Jazodan asosiy farqi: boshqa huquqiy ta’sir chorasi sudlanganlikni keltirib chiqarmaydi. Qolgan uch xususiyat shu choralarga xos.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Jazo bilan asosiy farqi huquqiy taʼsir chorasi sudlanganlikni keltirib chiqarmaydi.",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "«Faqat qonunda taqiqlangan bo‘lishi» bahsli (qonunda taqiqlanganlik jinoyat belgisi) va «faqat» so‘zi javobni ochadi; aniq noto‘g‘ri distraktor qo‘yildi.",
+   "fix": {
+    "q": "Javobgarlik qo‘llanadigan qilmishga qo‘yiladigan talablar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Oldindan rejalashtirilgan bo‘lishi",
+     "Haqiqatan sodir etilgan bo‘lishi",
+     "Aybli tarzda sodir etilgan bo‘lishi",
+     "Ijtimoiy xavfli bo‘lishi"
+    ],
+    "e": "Javobgarlik haqiqatan sodir etilgan, aybli va ijtimoiy xavfli qilmish uchun qo‘llanadi; oldindan rejalashtirilganlik talab qilinmaydi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Faqat qonunda norma borligi oʻzi bilan jinoiy javobgarlikni keltirib chiqarmaydi.",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Kalit darslikdagi oqibat elementlariga mos.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "JK 16-m. to‘g‘ri, qo‘shni moddalar distraktor.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "fix",
+   "why": "To‘g‘ri javob eng uzun edi; belgilar ro‘yxati doktrinal, JK 16-m.da yo‘q — jk/a va izoh tuzatildi.",
+   "fix": {
+    "q": "Jinoiy javobgarlikning asosiy belgilari qatorida qaysi biri yo‘q?",
+    "o": [
+     "Ma’muriy-huquqiy munosabatlarda amalga oshishi",
+     "Jinoyat sodir etish oqibati hisoblanishi",
+     "Sud hukmi orqali majburlov sifatida qo‘llanishi",
+     "Ijtimoiy xavfli qilmishdan keyin vujudga kelishi"
+    ],
+    "e": "Belgilar: jinoyat oqibati, qilmishdan keyin vujudga kelishi, sud hukmi orqali qo‘llanishi, jinoyat-huquqiy (ma’muriy emas) munosabatlar doirasida amalga oshishi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Sud hukmi orqali davlat majburlov chorasi sifatida qoʻllaniladi.",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 9,
+   "v": "fix",
+   "why": "To‘g‘ri variant boshqalardan ancha uzun edi; uzunliklar tenglashtirildi.",
+   "fix": {
+    "q": "Jinoiy javobgarlikka tortishning yagona asosi nima?",
+    "o": [
+     "Tarkibning barcha alomatlari bor qilmishni sodir etish",
+     "Qilmishning ijtimoiy xavfli ekani aniqlanishi",
+     "Shaxsning sud majlisida aybiga iqror bo‘lishi",
+     "Jabrlanuvchining jinoyat haqida ariza berishi"
+    ],
+    "e": "JK 16-m. 2-q.: yagona asos — JKdagi jinoyat tarkibining barcha alomatlari mavjud qilmishni sodir etish. Faqat ijtimoiy xavflilik, iqror yoki ariza asos emas.",
+    "a": "16",
+    "jk": "16-m. 2-q.",
+    "par": "2",
+    "iq": "jinoiy javobgarlikka tortishning yagona asosi JKda nazarda tutilgan jinoyat tarkibining barcha alomatlari mavjud boʻlgan qilmishni sodir etishdir.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "To‘g‘ri, bahssiz.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "fix",
+   "why": "Savol fakultativ belgi ta’rifini so‘zma-so‘z keltirib javobni ochardi; vaziyat qayta tuzildi.",
+   "fix": {
+    "q": "A. o‘g‘rilikni qasos olish niyatida sodir etdi. Bu motiv o‘g‘rilik tarkibining qanday belgisi hisoblanadi?",
+    "o": [
+     "Fakultativ belgisi",
+     "Zaruriy belgisi",
+     "Baholovchi belgisi",
+     "Aniq belgisi"
+    ],
+    "e": "Motiv subyektiv tomonning fakultativ belgisi: 169-m. 1-q. dispozitsiyasida u ko‘rsatilmagan, faqat jazoni individuallashtirishda hisobga olinadi.",
+    "a": "169",
+    "jk": "169-m. 1-q.",
+    "par": "2",
+    "iq": "subyektiv tomonda — motiv va emotsional holat; subyektda — maxsus subyektning belgilari.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "Kalit darslikdagi fakultativ belgilar ro‘yxatiga mos.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "ok",
+   "why": "To‘g‘ri, variantlar teng.",
+   "fix": null
+  },
+  {
+   "i": 14,
+   "v": "ok",
+   "why": "To‘g‘ri, oson.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "Darslik jumlasiga aniq tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "JK 105-m. tasdiqlanadi.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "JK 242-m. tasdiqlanadi.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "fix",
+   "why": "Hal qiluvchi modda (98) a/jk ga qo‘shildi.",
+   "fix": {
+    "q": "A. kuchli ruhiy hayajonlanish holatida B.ni qasddan o‘ldirdi. Bu tarkib ijtimoiy xavflilik darajasiga ko‘ra qaysi tur?",
+    "o": [
+     "Yengillashtiruvchi tarkib",
+     "Asosiy tarkib",
+     "Og‘irlashtiruvchi tarkib",
+     "Alohida og‘irlashtiruvchi tarkib"
+    ],
+    "e": "Kuchli ruhiy hayajonlanish holatida qasddan odam o‘ldirish (JK 98-m.) yengillashtiruvchi tarkib; asosiy tarkib — 97-m. 1-q.",
+    "a": "98",
+    "jk": "98-m.",
+    "par": "3",
+    "iq": "Masalan, JK 98—101-moddalarida nazarda tutilgan jinoyat tarkiblari — kuchli ruhiy hayajonlanish holatida qasddan odam oʻldirish, onaning oʻz chaqalogʻini qasddan oʻldirishi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 21,
+   "v": "ok",
+   "why": "169-m. 1-q. oddiy tarkib misoli.",
+   "fix": null
+  },
+  {
+   "i": 22,
+   "v": "fix",
+   "why": "Savoldagi «mulkka ham, xavfsizlikka ham tajovuz» javobni ochardi; «muqobil» distraktori 247-m.ga nisbatan bahsli.",
+   "fix": {
+    "q": "A. omborxonadan o‘g‘rilik yo‘li bilan portlovchi moddalarni egalladi. Bu tarkib murakkab tarkibning qaysi ko‘rinishiga misol?",
+    "o": [
+     "Ko‘p obyektli tarkib",
+     "Ikki oqibatli tarkib",
+     "Ikki ayb shaklli tarkib",
+     "Oddiy tarkib"
+    ],
+    "e": "JK 247-m. 1-q. tarkibi mulk va ijtimoiy xavfsizlikka tahdid soladi — ko‘p obyektli. Unda ikki oqibat yoki ikki ayb shakli talab qilinmaydi.",
+    "a": "247",
+    "jk": "247-m. 1-q.",
+    "par": "3",
+    "iq": "Mulk va ijtimoiy xavfsizlikka tahdid soluvchi JK 247-moddasida koʻrsatilgan jinoyat tarkibi",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 23,
+   "v": "ok",
+   "why": "Muqobil tarkib qoidasiga mos.",
+   "fix": null
+  },
+  {
+   "i": 24,
+   "v": "fix",
+   "why": "Ta’rifni so‘zma-so‘z keltirib nomini so‘rash taqiqlangan; darslik misoli asosida vaziyat tuzildi.",
+   "fix": {
+    "q": "A. B.ga hayot va sog‘liq uchun xavfli bo‘lmagan zo‘rlik ishlatib, uning sumkasini ochiqdan-ochiq tortib oldi. Bu murakkab tarkibning qaysi turiga misol?",
+    "o": [
+     "Tarkibli jinoyat",
+     "Davomli jinoyat",
+     "Uzoqqa cho‘zilgan jinoyat",
+     "Oddiy jinoyat"
+    ],
+    "e": "Zo‘rlik ishlatilgan talonchilik (166-m. 2-q.) — tarkibli jinoyat: zo‘rlik va talon-toroj alohida mustaqil tarkib bo‘la oladi. Davomli, cho‘zilgan — jarayon uzayishi.",
+    "a": "166",
+    "jk": "166-m. 2-q.",
+    "par": "3",
+    "iq": "Bunday belgilarga zoʻrlik ishlatish bilan bogʻliq boʻlgan talonchilik jinoyatining tarkibi (JK 166-moddasi 2-qismi) ega",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "Formal tarkib tugallanish payti to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "fix",
+   "why": "To‘g‘ri javob eng uzun va yagona aniq variant edi; distraktorlar tenglashtirildi.",
+   "fix": {
+    "q": "Moddiy tarkibli jinoyat qaysi paytda tamom bo‘lgan hisoblanadi?",
+    "o": [
+     "Dispozitsiyadagi oqibat yuzaga kelganda",
+     "Dispozitsiyadagi harakat bajarilganda",
+     "Jinoiy niyat tashqi harakatda ifodalanganda",
+     "Tayyorgarlik bosqichi tugallanganda"
+    ],
+    "e": "Moddiy tarkibda dispozitsiyadagi oqibat yuzaga kelishi bilan jinoyat tamom bo‘ladi; harakatning o‘zi bilan tamom bo‘lish — formal tarkibga xos.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Moddiy tarkibli jinoyatlarda dispozitsiyada koʻrsatilgan oqibat yuzaga kelishi bilan jinoyat tamom boʻlgan hisoblanadi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 27,
+   "v": "fix",
+   "why": "Ta’rif so‘zma-so‘z keltirilib nomi so‘ralgan; darslik misoli (164-m.) asosida vaziyatga aylantirildi.",
+   "fix": {
+    "q": "A. mulkni egallash maqsadida B.ga hayot uchun xavfli zo‘rlik ishlatib hujum qildi, mulkni olishga ulgurmay ushlandi; jinoyat tamom bo‘lgan deb topildi. Tarkib tuzilishiga ko‘ra qaysi tur?",
+    "o": [
+     "Kesik tarkib",
+     "Formal tarkib",
+     "Moddiy tarkib",
+     "Murakkab tarkib"
+    ],
+    "e": "Bosqinchilikda (164-m.) qonun tugallanish vaqtini oldingi bosqichga — hujum paytiga ko‘chiradi, bu kesik tarkib. Formal tarkib qilmishning o‘zidan iborat.",
+    "a": "164",
+    "jk": "164-m. 1-q.",
+    "par": "3",
+    "iq": "Kesik tarkibda jinoyatning oxiriga yetgan vaqtini qonun oldingi bosqichga koʻchiradi.",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 28,
+   "v": "fix",
+   "why": "«Ko‘p miqdor» misoli keyingi savol javobini ochardi; savol boshqa jumla orqali qayta tuzildi.",
+   "fix": {
+    "q": "Barcha belgilari Maxsus qism dispozitsiyasida bazaviy hisoblash miqdori asosidagi qolipli so‘zlar bilan ko‘rsatilgan tarkib elementlarning qanday belgilarini ko‘rsatadi?",
+    "o": [
+     "Aniq belgilarini",
+     "Baholovchi belgilarini",
+     "Fakultativ belgilarini",
+     "Zaruriy belgilarini"
+    ],
+    "e": "Aniq belgili tarkibda belgilar dispozitsiyada qolipli so‘zlar bilan, BHMdan kelib chiqib ko‘rsatiladi; baholovchi belgilar esa sud yoki doktrinal sharhga muhtoj.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Elementlarning aniq belgilarini koʻrsatuvchi jinoyat tarkiblarida barcha belgilar Maxsus qism moddalari dispozitsiyasida ijtimoiy xavflilik nuqtayi nazaridan aniq koʻrsatiladi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 29,
+   "v": "ok",
+   "why": "Kalit to‘g‘ri, variantlar teng uzunlikda.",
+   "fix": null
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "JK 16-m. 1-q. ta’rifiga mos.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "fix",
+   "why": "Ahamiyat qismida tasnif ahamiyati berilgan edi; tarkibning o‘z ahamiyati (yagona asos, kvalifikatsiya) yozildi.",
+   "fix": {
+    "f": "Jinoyat tarkibi deganda nima tushuniladi? Uning umumijtimoiy va jinoyat-huquqiy ahamiyati nimada?",
+    "b": "Aniq ijtimoiy xavfli qilmishni jinoyat deb baholash uchun zarur obyektiv va subyekt elementlar yig‘indisi. Ahamiyati: u jinoiy javobgarlikning yagona asosi (JK 16-m. 2-q.) va jinoyatni kvalifikatsiya qilish negizi.",
+    "jk": "16-m. 2-q.",
+    "par": "2",
+    "iq": "Jinoyat tarkibi deganda, aniq ijtimoiy xavfli qilmishni jinoyat deb baholash uchun zarur boʻlgan obyektiv va subyekt elementlar yigʻindisi tushuniladi."
+   }
+  },
+  {
+   "i": 2,
+   "v": "fix",
+   "why": "Oqibat va sababiy bog‘lanish faqat formal tarkibda fakultativ ekani ko‘rsatilmagan edi.",
+   "fix": {
+    "f": "Jinoyat tarkibining zaruriy va fakultativ belgilari soniga nimalar kiradi?",
+    "b": "Zaruriy belgilar — tarkib mavjudligi uchun zarur, yig‘indisi minimal va yetarli ijtimoiy xavflilikni tashkil etadi. Fakultativ: jinoyat predmeti; formal tarkibda oqibat, sababiy bog‘lanish; vaqt, joy, usul, vosita, sharoit; motiv, emotsional holat; maxsus subyekt belgilari.",
+    "jk": "",
+    "par": "2",
+    "iq": "ularning yigʻindisi qilmishni jinoyat deb hisoblash uchun minimal va yetarli boʻlgan ijtimoiy xavfliligini tashkil qiladi."
+   }
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "To‘g‘ri va to‘liq.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Darslik misollariga mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Darslikdagi alohida og‘irlashtiruvchi tarkib bayoniga mos.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "To‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Misollar va farq darslikka mos.",
+   "fix": null
+  }
+ ]
+}

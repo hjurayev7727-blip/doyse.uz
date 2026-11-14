@@ -1,0 +1,215 @@
+{
+ "_izoh": "2-tekshiruv natijasi (11.10.2026). q: audit_jh_570.json dagi fix (uz + IZ2) ustiga shu yerdagi uz/ru/en/IZ2 qo‘shiladi; audit=false — audit tashqarisidagi tuzatish. IZ2r — IZ2 ichida [eski, yangi] almashtirish. Qo‘llash: node quiz/v33/apply_jh.mjs",
+ "q": {
+  "m01d_3": {
+   "ru": {"t": "Комментарий в канале: «Отец — большой человек» — то есть утверждение, что из-за общественного положения семьи к A.K. будут относиться иначе, мягче, чем к другим"},
+   "en": {"t": "Channel comment: \"His father is a big man\", i.e. a claim that, because of his family's social status, A.K. will be treated differently and more leniently than others"}
+  },
+  "m01z_3": {}, "m04a_9": {}, "m10a_9": {}, "m15a_9": {}, "m15d_6": {}, "m09c_5": {},
+  "m04b_0": {
+   "ru": {"o": ["Ст. 169 ч. 4 п. «а» — кража в особо крупном размере", "Ст. 168 ч. 4 п. «а» — мошенничество в особо крупном размере", "Ст. 169 ч. 3 п. «б» — кража с несанкционированным проникновением в информационную систему", "Ст. 167 ч. 3 п. «г» — присвоение с использованием средств компьютерной техники"],
+     "iz": "Способ — тайное изъятие (ст. 169 ч. 1 УК); 3 840 000 000 : 412 000 ≈ 9 320 БРВ — особо крупный размер: наиболее тяжкий признак — ст. 169 ч. 4 п. «а» УК. Признак ст. 169 ч. 3 п. «б» тоже имеется, но это более мягкая часть; ст. 168 — завладение путём обмана; ст. 167 — вверенное виновному имущество, а P.O. деньги не вверялись."},
+   "en": {"o": ["Art. 169(4)(a) — theft on an especially large scale", "Art. 168(4)(a) — fraud on an especially large scale", "Art. 169(3)(b) — theft by unauthorised entry into an information system", "Art. 167(3)(d) — embezzlement using computer equipment"],
+     "iz": "The method is covert taking (CC Art. 169(1)); 3 840 000 000 : 412 000 ≈ 9 320 BCA — an especially large amount: the most serious element is CC Art. 169(4)(a). The element of Art. 169(3)(b) is also present but is a lesser part; Art. 168 is obtaining by deception; Art. 167 concerns entrusted property, and the money was not entrusted to P.O."}
+  },
+  "m05a_9": {
+   "ru": {"t": "При сложной вине в результате умышленного преступления [[по неосторожности]] наступает иное последствие, закон связывает с этим [[более мягкую]] ответственность, и преступление в целом как совершённое [[умышленно]] [[признаётся]] таковым.",
+     "iz": "Ошибочный фрагмент — «более мягкую». УК ст. 23: если закон связывает с таким деянием БОЛЕЕ СТРОГУЮ ответственность, это преступление со сложной виной; в целом оно признаётся совершённым умышленно."},
+   "en": {"t": "In a mixed form of guilt an intentional crime [[negligently]] results in another consequence, the law attaches [[milder]] liability to this, and the crime as a whole, being committed [[intentionally]], is [[deemed]] such.",
+     "iz": "The wrong fragment is \"milder\". CC Art. 23: if the law attaches STRICTER liability to such an act, it is a crime with a mixed form of guilt; as a whole it is deemed to have been committed intentionally."}
+  },
+  "m05b_3": {
+   "ru": {"t": "В переписке B.S. три фразы: «Знаю, это нужно, чтобы забрать деньги», «Мне всё равно», «лишь бы мои деньги пришли». В какой строке верно указаны фраза, выражающая волевой признак умысла, и вид умысла, которому она присуща?",
+     "o": ["«Знаю» — сознательное допущение последствия, косвенный умысел", "«Лишь бы мои деньги пришли» — желание последствия, прямой умысел", "«Мне всё равно» — сознательное допущение последствия, косвенный умысел", "«Мне всё равно» — желание последствия, прямой умысел"],
+     "iz": "«Знаю» — интеллектуальный признак (предвидел); «Мне всё равно» — волевой признак: последствия не желает, но сознательно допускает — косвенный умысел (УК ст. 21 ч. 4). «Лишь бы мои деньги пришли» — цель получить свою плату, а не желание завладеть деньгами NurPay; желание — прямой умысел (ст. 21 ч. 3)."},
+   "en": {"t": "B.S.'s chat contains three phrases: \"I know, this is needed to take the money\", \"I don't care\", \"as long as I get my money\". Which line correctly gives the phrase expressing the volitional element of intent and the type of intent it belongs to?",
+     "o": ["\"I know\" — consciously allowing the consequence, indirect intent", "\"As long as I get my money\" — desiring the consequence, direct intent", "\"I don't care\" — consciously allowing the consequence, indirect intent", "\"I don't care\" — desiring the consequence, direct intent"],
+     "iz": "\"I know\" is the intellectual element (he foresaw); \"I don't care\" is the volitional element: he does not desire the consequence but consciously allows it — indirect intent (CC Art. 21(4)). \"As long as I get my money\" — the aim is to get paid, not a desire for NurPay's money to be taken; desire means direct intent (Art. 21(3))."}
+  },
+  "m07a_4": {
+   "ru": {"t": "Условие казуса: деньги на 12 картах ещё не сняты, и их снятие наличными считается действием, доводящим кражу до конца. Sh.A. в 07:10 у банкомата видел, что нет ни камеры, ни охранника, но не снял деньги с 12 карт и в 08:30 сдал карты в банк — это добровольный отказ от совершения преступления.",
+     "iz": "Верно. По условию казуса снятие — действие, доводящее кражу до конца. УК ст. 26 ч. 1: прекращение действий при сознании возможности довести их до конца — добровольный отказ. Видя, что нет ни камеры, ни охранника, Sh.A. сознавал эту возможность (m07e2); остановился он по собственному решению."},
+   "en": {"t": "Case condition: the money on the 12 cards has not yet been withdrawn, and withdrawing it in cash is deemed the act that completes the theft. At 07:10 at the ATM, Sh.A. saw there was neither a camera nor a guard, yet withdrew no money from the 12 cards and at 08:30 handed the cards over to the bank — this is voluntary renunciation of a crime.",
+     "iz": "True. Under the case condition, withdrawal is the act that completes the theft. CC Art. 26(1): stopping while aware that the act can be completed is voluntary renunciation. Seeing there was neither a camera nor a guard, Sh.A. was aware of the opportunity (m07e2); he stopped by his own decision."}
+  },
+  "m07b_7": {
+   "ru": {"t": "На основании дополнительных показаний R.X. от 26.02.2026 и заключения экспертизы (m07e4), а также изъятых со склада предметов (m04e2): какой факт даёт основание оценить деяние R.X. не как оконченную кражу, а как неоконченное преступление?"},
+   "en": {"t": "Based on R.X.'s additional statement of 26.02.2026 and the expert finding (m07e4), and on the items seized at the warehouse (m04e2): which fact is the basis for assessing R.X.'s act as an inchoate crime rather than a completed theft?"}
+  },
+  "m07c_5": {
+   "ru": {"iz": "В m07e1 есть запись P.O. в 05:12: «Банк заблокировал, ничего не выйдет». Остановка при сознании невозможности не отвечает требованию УК ст. 26 ч. 1 — это покушение (УК ст. 25 ч. 2). m04e4 говорит лишь о том, что банк остановил переводы; m07e2 и m07e4 — о Sh.A. и R.X."},
+   "en": {"iz": "m07e1 contains P.O.'s message at 05:12: \"The bank has blocked it, there's no way\". Stopping while aware that completion is impossible does not meet the requirement of CC Art. 26(1) — this is an attempt (CC Art. 25(2)). m04e4 only says that the bank stopped the transfers; m07e2 and m07e4 concern Sh.A. and R.X."}
+  },
+  "m07c_6": {
+   "ru": {"iz": "m07e2: «Не было ни камеры, ни охранника — я спокойно мог бы снять», после чего он сдал карты в банк. Это подтверждает критерий УК ст. 26 ч. 1 «сознавая возможность доведения до конца». m07e1 — P.O. сознавал невозможность, m03e4 — студент продал карту."},
+   "en": {"iz": "m07e2: \"There was neither a camera nor a guard — I could easily have withdrawn it\", after which he handed the cards to the bank. This confirms the criterion of CC Art. 26(1), \"while aware of the possibility of completion\". m07e1 — P.O. was aware that completion was impossible, m03e4 — a student sold his card."}
+  },
+  "m07d_3": {
+   "ru": {"t": "Условие казуса: снятие денег с карты — действие, доводящее кражу до конца. Sh.A. в 07:10, хотя не было ни камеры, ни охранника, не снял деньги с 12 карт и сдал карты в банк",
+     "iz": "По условию казуса преступление не окончено; прекращение действий при сознании возможности довести их до конца — УК ст. 26 ч. 1; ответственность исключается (ст. 26 ч. 2)."},
+   "en": {"t": "Case condition: withdrawing the money from the card is the act that completes the theft. Sh.A. at 07:10, though there was no camera or guard, took no money from 12 cards and handed the cards to the bank",
+     "iz": "Under the case condition the crime is not completed; stopping while aware that the act could be completed — CC Art. 26(1); liability is excluded (Art. 26(2))."}
+  },
+  "m07z_0": {
+   "ru": {"t": "Предположим (условие казуса: снятие денег с карты наличными — действие, доводящее кражу до конца): Sh.A. в 07:10 вставил первую карту в банкомат и набрал PIN-код. В этот момент подошёл охранник, сказал, что зал закрывается, и вывел его от банкомата; деньги сняты не были. В тот же день в 07:40 Sh.A. задержали с картами. Как оценивается деяние Sh.A. по 12 картам?",
+     "iz": "По условию казуса снятие — завершающее действие. Вставить карту и набрать PIN — значит начать выполнение снятия. Причина остановки — охранник вывел его, то есть не зависящее от Sh.A. обстоятельство: УК ст. 25 ч. 2 (покушение). Для УК ст. 26 ч. 1 лицо должно само прекратить действия, сознавая возможность довести их до конца."},
+   "en": {"t": "Suppose (case condition: withdrawing the money from the card in cash is the act that completes the theft): at 07:10 Sh.A. inserted the first card into the ATM and entered the PIN. At that moment a guard came up, said the hall was closing and led him away from the ATM; no money was withdrawn. At 07:40 the same day Sh.A. was detained with the cards. How is Sh.A.'s act regarding the 12 cards assessed?",
+     "iz": "Under the case condition, withdrawal is the completing act. Inserting the card and entering the PIN is the start of performing the withdrawal. The reason for stopping was that the guard led him away, i.e. a circumstance beyond Sh.A.'s control: CC Art. 25(2) (attempt). Art. 26(1) requires the person to stop on his own while aware that completion is possible."}
+  },
+  "m08a_5": {
+   "ru": {"t": "За заранее не обещанное укрывательство преступления [[близкие родственники]] подозреваемого [[привлекаются]] к ответственности — [[старший брат]] R.X. A.X. 04.02 без предварительного обещания [[закопал в саду]] канистру с бензином и схему склада."},
+   "en": {"t": "For concealing a crime without a prior promise, the [[close relatives]] of a suspect [[are held]] liable — R.X.'s [[older brother]] A.X. on 04.02, without any prior promise, [[buried in the garden]] the petrol canister and the warehouse plan."}
+  },
+  "m08c_5": {
+   "ru": {"iz": "m08e1 (05.12.2025): «Farrux — перевод денег в крипту, договорились заранее, 12% ваши» — слова руководителя группы SOYA. Заранее данное обещание — признак пособничества по УК ст. 28 ч. 5. m08e2 тоже подтверждает обещание, но словами самого F.T., а не руководителя."},
+   "en": {"iz": "m08e1 (05.12.2025): \"Farrux: converting the money to crypto, agreed in advance, 12% is yours\" — the words of the group leader SOYA. A prior promise is the feature of accessory liability under CC Art. 28(5). m08e2 also confirms the promise, but in F.T.'s own words, not the leader's."}
+  },
+  "m09c_6": {
+   "ru": {"iz": "Экспертиза m09e3: подпись поддельная, S.B. считал приказ законным и не мог знать о его незаконности — УК ст. 40 ч. 2 не применяется. m03e3 — бездействие U.Q., m06e4 — невменяемость U.Q., m09e4 — угроза Sh.A. (ст. 41¹)."},
+   "en": {"iz": "Expert examination m09e3: the signature is forged, S.B. believed the order lawful and could not have known it was unlawful — CC Art. 40(2) does not apply. m03e3 — U.Q.'s omission, m06e4 — U.Q.'s insanity, m09e4 — the threat to Sh.A. (Art. 41¹)."}
+  },
+  "m10a_6": {
+   "ru": {"t": "Легализация F.T. по ст. 243 и скрытый майнинг по ст. 278⁹ ч. 2 образуют совокупность преступлений, поскольку они предусмотрены разными статьями Особенной части и ни за одно из них он не был осуждён."},
+   "en": {"t": "F.T.'s laundering under Art. 243 and covert mining under Art. 278⁹(2) form an aggregate of crimes, since they are provided for in different articles of the Special Part and he has not been convicted of either."}
+  },
+  "m10d_6": {
+   "ru": {"t": "R.X.: соотношение двух новых деяний, совершённых в ночь на 03.02.2026, — покушение на диски и неосторожное причинение T.R. телесного повреждения средней тяжести (ст. 111 ч. 1)",
+     "iz": "Два новых деяния по разным статьям, за которые лицо не осуждалось, — совокупность (ст. 33 ч. 1 УК); ст. 111 как неосторожное рецидива не образует (ст. 34 ч. 1)."},
+   "en": {"t": "R.X.: the relation between two new acts committed on the night of 03.02.2026 — the attempt on the disks and negligent moderately grave bodily harm to T.R. (Art. 111(1))",
+     "iz": "Two new acts under different articles, with no conviction for them — aggregate (CC Art. 33(1)); Art. 111, being negligent, does not form recidivism (Art. 34(1))."}
+  },
+  "m10z_1": {
+   "ru": {"t": "Согласно справке и экспертизе, F.T. с ноября 2025 года занимался скрытым майнингом (ст. 278⁹ ч. 2) и в другое время легализовал 2,1 млрд сумов (ст. 243); P.O. же в составе SOYA_Ops после «пробных» краж 18.12.2025 и 09.01.2026 в ночь на 03.02.2026 с единым умыслом совершил 212 переводов. Оба ранее не судимы. Какие выводы верны? (отметьте 2 или 3 правильных ответа)"},
+   "en": {"t": "According to the certificate and the expert examination, F.T. engaged in covert mining from November 2025 (Art. 278⁹(2)) and, at a different time, laundered 2.1 bn UZS (Art. 243); P.O., acting within SOYA_Ops, after the \"test\" thefts of 18.12.2025 and 09.01.2026 made 212 transfers with a single intent on the night of 03.02.2026. Neither has prior convictions. Which conclusions are correct? (select 2 or 3 correct answers)"}
+  },
+  "m11b_2": {
+   "uz": {"iz": "JK 45¹-m.: 120–480 soat, kuniga 4 soatdan ko‘p emas; istisno toifalar — pensiya yoshidagilar, 16 yoshgacha, homilador, 3 yoshgacha bolasi borlar, I–II guruh nogironlari, harbiylar, chet elliklar va doimiy yashamaydiganlar. Ishsizlik istisno emas."},
+   "ru": {"t": "Прокурор просил назначить Sh.A. 400 часов обязательных общественных работ. Sh.A. — мужчина 23 лет, гражданин Узбекистана, безработный, инвалидности не имеет, не военнослужащий. Какая оценка этого предложения верна только с точки зрения требований ст. 45¹ (без учёта санкции)?",
+     "iz": "Ст. 45¹ УК: 120–480 часов, не более 4 часов в день; исключённые категории — лица пенсионного возраста, лица до 16 лет, беременные, имеющие детей до 3 лет, инвалиды I–II группы, военнослужащие, иностранцы и лица, не проживающие постоянно в Узбекистане. Безработица исключением не является."},
+   "en": {"t": "The prosecutor requested 400 hours of compulsory community service for Sh.A. Sh.A. is a 23-year-old man, a citizen of Uzbekistan, unemployed, has no disability and is not a serviceman. Judging only by the requirements of Art. 45¹ (disregarding the sanction), which assessment of this proposal is correct?",
+     "iz": "CC Art. 45¹: 120–480 hours, no more than 4 hours a day; excluded categories — persons of pensionable age, persons under 16, pregnant women, those with children under 3, group I–II disabled persons, military personnel, foreigners and persons not permanently resident in Uzbekistan. Unemployment is not an exclusion."}
+  },
+  "m11d_0": {
+   "ru": {"t": "F.T. (лейтенант запаса, не военнослужащий) — суд, применив ст. 57, вместо лишения свободы по ст. 243 направляет его в дисциплинарную часть на 1 год как более мягкий вид наказания",
+     "iz": "Только военнослужащему срочной службы (ст. 49 ч. 1, ст. 43 ч. 3 УК); ст. 57 снимает препятствие санкции, но не условие о субъекте."},
+   "en": {"t": "F.T. (reserve lieutenant, not a serviceman) — the court, applying Art. 57, assigns him to a disciplinary unit for 1 year as a milder type of punishment instead of imprisonment under Art. 243",
+     "iz": "Only for a conscript serviceman (CC Art. 49(1), Art. 43(3)); Art. 57 removes the sanction obstacle but not the requirement as to the subject."}
+  },
+  "m11d_1": {
+   "uz": {"t": "D.R. (bosh buxgalter, harbiy xizmatchi emas) — sud 47-m. 2-q. ga tayanib, axloq tuzatish ishlari o‘rniga 1 yil xizmat bo‘yicha cheklash"},
+   "ru": {"t": "D.R. (главный бухгалтер, не военнослужащая) — суд на основании ст. 47 ч. 2 вместо исправительных работ назначает 1 год ограничения по военной службе",
+     "iz": "Ограничение по военной службе — только военнослужащему по контракту (ст. 47 ч. 1, ст. 43 ч. 3 УК); замена по ст. 47 ч. 2 тоже возможна только в отношении такого субъекта."},
+   "en": {"t": "D.R. (chief accountant, not a servicewoman) — relying on Art. 47(2), the court imposes 1 year of restriction in military service instead of correctional labour",
+     "iz": "Restriction in military service applies only to a contract serviceman (CC Art. 47(1), Art. 43(3)); the substitution under Art. 47(2) is likewise available only for such a subject."}
+  },
+  "m12d_4": {
+   "uz": {"t": "Prokuror: P.O. o‘g‘rilikni uyushgan guruh tarkibida sodir etgan (56-m. 1-q. «m»), qilmish esa 169-m. 4-q. «v» bandi bo‘yicha ham malakalangan"},
+   "IZ2r": [["Lekin qilmish 169-m. 4-q. «v» (uyushgan guruh tomonidan) bo‘yicha malakalangan", "Lekin qilmish 169-m. 4-q. «v» (uyushgan guruh tomonidan) bo‘yicha ham malakalangan"]],
+   "ru": {"t": "Прокурор: P.O. совершил кражу в составе организованной группы (ст. 56 ч. 1 п. «м»), а деяние квалифицировано также по п. «в» ч. 4 ст. 169",
+     "iz": "Организованная группа есть в ст. 56 ч. 1 п. «м», но в ст. 169 ч. 4 п. «в» это квалифицирующий признак — при назначении наказания повторно не учитывается (последняя часть ст. 56 УК)."},
+   "en": {"t": "Prosecutor: P.O. committed the theft as part of an organized group (an aggravating circumstance under Art. 56(1)), and the act was also qualified under Art. 169(4)(c)",
+     "iz": "An organized group is listed in Art. 56(1), but in Art. 169(4)(c) it is a qualifying element — it is not counted again in sentencing (CC Art. 56, last part)."}
+  },
+  "m13b_4": {
+   "ru": {"t": "Предположим: деяние P.O. — ст. 169 ч. 4 (особо тяжкое), 03.02.2026. До приговора он заболел психическим расстройством и освобождён по ст. 67; суд 01.10.2026 применил к нему принудительную меру медицинского характера. До какой даты он будет привлечён к ответственности, если выздоровеет?"},
+   "en": {"t": "Suppose: P.O.'s act — Art. 169(4) (especially grave), 03.02.2026. Before the judgment he fell mentally ill and was released under Art. 67; on 01.10.2026 the court applied a compulsory medical measure to him. Up to what date will he be prosecuted if he recovers?"}
+  },
+  "m13c_7": {
+   "ru": {"iz": "Ст. 15 ч. 2 УК: умышленное преступление, за которое законом предусмотрено лишение свободы на срок не свыше трёх лет, не представляет большой общественной опасности; деяние, санкция которого вовсе не предусматривает лишения свободы, тоже не превышает этого предела. Срок — два года (ст. 64 ч. 1 п. «а» УК). Ст. 169 ч. 3 и ст. 243 — тяжкие, восемь лет."},
+   "en": {"iz": "CC Art. 15(2): an intentional crime punishable by law with imprisonment of up to three years does not pose a great public danger; an act whose sanction provides no imprisonment at all also stays within this limit. The period is two years (CC Art. 64(1)(a)). Art. 169(3) and Art. 243 are grave — eight years."}
+  },
+  "m14a_2": {
+   "ru": {"t": "R.X. осуждён за кражу (ст. 169 ч. 3) к 4 годам при опасном рецидиве. Ст. 73 ч. 4 не исключает его из условно-досрочного освобождения: п. «б» называет только особо опасного рецидивиста, а кражи нет и в других пунктах ч. 4.",
+     "iz": "Верно. Ст. 73 ч. 4 п. «б» исключает только особо опасного рецидивиста; кражи нет и в других пунктах ч. 4. К R.X. применяется ч. 3 п. «б»: не менее двух третей (ст. 73 ч. 3 п. «б», ч. 4 УК)."},
+   "en": {"t": "R.X. was sentenced for theft (Art. 169(3)) to 4 years with dangerous recidivism. Art. 73(4) does not exclude him from parole: point (b) names only an especially dangerous recidivist, and theft is not in the other points of part 4 either.",
+     "iz": "True. Art. 73(4)(b) excludes only an especially dangerous recidivist; theft is not in the other points of part 4 either. Part 3(b) applies to R.X.: at least two thirds (CC Art. 73(3)(b), (4))."}
+  },
+  "m14a_5": {
+   "ru": {"iz": "R.X. ранее осуждался к лишению свободы за умышленное преступление, и текущее преступление тяжкое — это ст. 74 ч. 3 п. «б» (не менее половины); п. «в» — особо тяжкое преступление, две трети (ст. 74 ч. 2–3 УК, п. «в» — в ред. 2024 г.)."},
+   "en": {"iz": "R.X. was previously sentenced to imprisonment for an intentional crime and his current crime is grave — this is Art. 74(3)(b) (at least half); point (c) is for an especially grave crime, two thirds (CC Art. 74(2)–(3); point (c) — 2024 version)."}
+  },
+  "m14b_1": {}, "m14z_0": {},
+  "m14z_3": {
+   "ru": {"iz": "Условно-досрочное освобождение применяется только к осуждённому, соблюдающему требования режима и добросовестно относящемуся к труду (ст. 73 ч. 2 УК). Часть (32 месяца) отбыта, но условия ч. 2 нет. Ст. 73 ч. 4 п. «б» исключает только особо опасного рецидивиста."},
+   "en": {"iz": "Parole applies only to a convict who complies with the prison rules and has a conscientious attitude to work (CC Art. 73(2)). The share (32 months) has been reached, but the Part 2 condition is not met. Art. 73(4)(b) excludes only an especially dangerous recidivist."}
+  },
+  "m15b_2": {
+   "ru": {"iz": "Ст. 278⁴ нет в перечне ст. 17 ч. 2 — общий возраст 16 (ст. 17 ч. 1 УК). Ст. 17 ч. 3 (18 лет; ред. 2026 г.) касается только ст. 279–302 и других перечисленных статей; ст. 278⁴ там тоже нет."},
+   "en": {"iz": "Art. 278⁴ is not on the Art. 17(2) list, so the general age of 16 applies (CC Art. 17(1)). Art. 17(3) (age 18; 2026 version) covers only Arts. 279–302 and the other listed articles; Art. 278⁴ is not there either."}
+  },
+
+  "m10c_6": {"audit": false,
+   "uz": {"o": ["m10e1", "m04e4", "m10e4", "m10e3"], "c": 3,
+     "iz": "m10e3: «bitta niyat, bitta manba, bir kechada 212 ta o‘tkazma» — JK 32-m. 3-q. dagi davomli jinoyat belgilari. m04e4 — yechilgan va kriptoga aylantirilgan pul, m10e1 va m10e4 — R.X. va F.T. haqida."},
+   "IZ2": "To‘g‘ri dalil — m10e3 (P.O. operatsiyalari ekspertizasi): «03.02.2026 01:12–04:55: bitta niyat, bitta manba, bir kechada 212 ta o‘tkazma».\nU JK 32-m. 3-q. dagi davomli jinoyatning uchala belgisini bevosita qayd etadi: umumiy qasd (bitta niyat), yagona maqsad va bir tarkib (bitta manba — NurPay), o‘xshash qilmishlar (bir xil o‘tkazmalar). Shu sababli ular takrorlik emas, bitta jinoyat.\n✗ m10e1 — R.X. ning sudlanganligi haqida.\n✗ m04e4 — ikkinchi to‘lqin, yechib olingan va kriptoga aylantirilgan summalar; niyat haqida emas.\n✗ m10e4 — F.T. faoliyati (legallashtirish va mayning).",
+   "ru": {"iz": "m10e3: «единый умысел, один источник, 212 переводов за одну ночь» — признаки продолжаемого преступления по ст. 32 ч. 3 УК. m04e4 — снятые и переведённые в криптовалюту деньги, m10e1 и m10e4 — о R.X. и F.T."},
+   "en": {"iz": "m10e3: \"single intent, single source, 212 transfers in one night\" — the features of a continued crime under CC Art. 32(3). m04e4 concerns the money withdrawn and converted to crypto, m10e1 and m10e4 concern R.X. and F.T."}
+  },
+  "m13c_4": {"audit": false,
+   "uz": {"o": ["m03e2", "m13e1", "m13e2", "m13e3"], "c": 2,
+     "iz": "m13e2: ilgari sudlanmagan, o‘zi arz qilgan, domen haqida ma’lumot bergan, zarar to‘liq qoplangan (JK 66-m. 1-q.). m03e2 — D.R. ning «jinoyat emas» degan tushuntirishi, m13e1 — J.E. va R.X. yarashuvi, m13e3 — L.N. ning eski epizodi."},
+   "IZ2": "Dalil 66-m. 1-q. ning har bir shartini qamrashi kerak. m13e2 bir hujjatda hammasini ko‘rsatadi: D.R. ilgari sudlanmagan (birinchi marta), o‘zi kelib arz qilgan, fishing domeni haqida ma’lumot bergan (ochilishga faol yordam), NurPay zarar to‘liq qoplanganini tasdiqlagan.\n✗ m03e2 — D.R. ning «jinoyat emas» degan tushuntirishi; aksincha, o‘sha paytda iqror yo‘qligini ko‘rsatadi.\n✗ m13e1 — J.E. va R.X. ning yarashuvi (66¹-m.), D.R. ga aloqasi yo‘q.\n✗ m13e3 — L.N. ning 2017 yilgi epizodi (64-m.).",
+   "ru": {"iz": "m13e2: ранее не судима, сама явилась с повинной, сообщила сведения о домене, ущерб полностью возмещён (ст. 66 ч. 1 УК). m03e2 — объяснение D.R. о том, что это «не преступление», m13e1 — примирение J.E. и R.X., m13e3 — старый эпизод L.N."},
+   "en": {"iz": "m13e2: no prior convictions, came forward with a confession herself, gave information about the domain, damage fully compensated (CC Art. 66(1)). m03e2 is D.R.'s explanation that it is \"not a crime\", m13e1 is the reconciliation of J.E. and R.X., m13e3 is L.N.'s old episode."}
+  },
+  "m14c_3": {"audit": false,
+   "uz": {"o": ["m10e4", "m14e2", "m14e3", "m14e1"], "c": 1,
+     "iz": "m14e2: «tartibni buzmadim, halol ishladim» — 73-m. 2-q. shartlari (JK 73-m. 2-q.). m10e4 faqat sudlanmaganlikni, m14e1 — tayinlangan jazoni, m14e3 — R.X. xatini ko‘rsatadi."},
+   "IZ2": "73-m. 2-q. ikki shartni talab qiladi: belgilangan tartib-qoida talablarini bajarish va mehnatga halol munosabat. m14e2 da F.T. «tartibni buzmadim, halol ishladim» deydi — aynan shu ikki shartga ishora (amalda buni koloniya ma’muriyatining tavsifnomasi tasdiqlashi kerak).\n✗ m10e4 — faqat ilgari sudlanmaganlikni ko‘rsatadi (73-m. 3-q. ulushini tanlashga oid).\n✗ m14e1 — hukm ko‘chirmasi: tayinlangan jazo, jazoni o‘tash davridagi xulq haqida emas.\n✗ m14e3 — R.X. ning koloniyadan xati, F.T. ga aloqasi yo‘q.",
+   "ru": {"iz": "m14e2: «режим не нарушал, добросовестно трудился» — условия ст. 73 ч. 2 (ст. 73 ч. 2 УК). m10e4 показывает только отсутствие судимости, m14e1 — назначенное наказание, m14e3 — письмо R.X."},
+   "en": {"iz": "m14e2: \"I did not break the rules, I worked conscientiously\" — the conditions of Art. 73(2) (CC Art. 73(2)). m10e4 shows only the absence of prior convictions, m14e1 the imposed punishment, m14e3 R.X.'s letter."}
+  },
+
+  "m13a_3": {"audit": false,
+   "uz": {"t": "Agar P.O. hukm chiqarilguniga qadar ruhiy kasallikka chalinib, harakatlarining ahamiyatini anglay olmay qolganida, [[75-m.]] ga ko‘ra u [[javobgarlikdan]] ozod qilinardi; sud unga [[tibbiy yo‘sindagi majburlov choralarini]] qo‘llashi mumkin edi; tuzalsa va [[64-m.]] muddatlari o‘tmagan bo‘lsa, javobgarlikka tortilardi."},
+   "ru": {"t": "Если бы P.O. до вынесения приговора заболел психическим расстройством и утратил способность сознавать значение своих действий, то согласно [[ст. 75]] он освобождался бы [[от ответственности]]; суд мог бы применить к нему [[принудительные меры медицинского характера]]; при выздоровлении, если сроки [[ст. 64]] не истекли, он привлекался бы к ответственности."},
+   "en": {"t": "If P.O. had fallen mentally ill before the judgment and could no longer understand the significance of his actions, then under [[Art. 75]] he would be released [[from liability]]; the court could apply [[compulsory medical measures]] to him; on recovery, if the periods of [[Art. 64]] had not expired, he would be prosecuted."}
+  },
+  "m13a_4": {"audit": false,
+   "uz": {"t": "Agar P.O. 2026 yil iyulida, ya’ni hukmdan oldin og‘ir ruhiy kasallikka chalinib, harakatlarining ahamiyatini anglay olmay qolganida, u JK 75-m. bo‘yicha jazoni o‘tashdan ozod qilinardi."},
+   "IZ2r": [["P.O. 2026 yil iyulida, hukm chiqarilguniga qadar kasal bo‘lgan, shuning uchun", "Shartga ko‘ra kasallik 2026 yil iyulida, hukm chiqarilguniga qadar yuzaga kelgan, shuning uchun"]],
+   "ru": {"t": "Если бы P.O. в июле 2026 года, то есть до вынесения приговора, заболел тяжёлым психическим расстройством и утратил способность сознавать значение своих действий, он освобождался бы от отбывания наказания по ст. 75 УК."},
+   "en": {"t": "If in July 2026, i.e. before the judgment, P.O. had fallen seriously mentally ill and could no longer understand the significance of his actions, he would be released from serving the punishment under CC Art. 75."}
+  },
+  "m13b_3": {"audit": false,
+   "uz": {"t": "m13e4 (kazus sharti): agar P.O. 2026 yil iyulida, hukm chiqarilguniga qadar og‘ir surunkali ruhiy kasallikka chalinib, o‘z harakatlarining ahamiyatini anglay olmay qolganida (03.02.2026 da u aqli raso bo‘lgan), to‘g‘ri yechim qaysi bo‘lardi?"},
+   "IZ2r": [["Ruhiy kasallik hukm chiqarilguniga qadar (2026 yil iyuli) yuzaga kelgan va P.O. o‘z harakatlarining ahamiyatini anglay olmaydi", "Kazus sharti bo‘yicha ruhiy kasallik hukm chiqarilguniga qadar (2026 yil iyuli) yuzaga kelgan va P.O. o‘z harakatlarining ahamiyatini anglay olmay qolgan"]],
+   "ru": {"t": "m13e4 (условие казуса): если бы P.O. в июле 2026 года, до вынесения приговора, заболел тяжёлым хроническим психическим расстройством и утратил способность сознавать значение своих действий (03.02.2026 он был вменяем), какое решение было бы правильным?"},
+   "en": {"t": "m13e4 (case condition): if in July 2026, before the judgment, P.O. had fallen ill with a severe chronic mental illness and could no longer understand the significance of his actions (on 03.02.2026 he was sane), what would be the correct solution?"}
+  },
+  "m13c_6": {"audit": false,
+   "uz": {"t": "Faraz qiling: P.O. ruhiy kasallikka m13e4 shartidagidek 2026 yil iyulida emas, 25.09.2026 dagi hukm qonuniy kuchga kirganidan keyin, 2026 yil dekabrida chalingan. Endi qaysi qoida qo‘llanadi?"},
+   "ru": {"t": "Предположим: P.O. заболел психическим расстройством не в июле 2026 года, как в условии m13e4, а в декабре 2026 года, после вступления в законную силу приговора от 25.09.2026. Какая норма применяется теперь?"},
+   "en": {"t": "Suppose: P.O. fell mentally ill not in July 2026, as in the m13e4 condition, but in December 2026, after the judgment of 25.09.2026 entered into legal force. Which rule applies now?"}
+  },
+  "m13d_3": {"audit": false,
+   "uz": {"t": "Faraz (m13e4): P.O. 2026 yil iyulida, hukm chiqarilguniga qadar o‘z harakatlarining ahamiyatini anglay olmaydigan ruhiy kasallikka chalingan bo‘lsa"},
+   "IZ2r": [["Kalit belgi — vaqt: ruhiy holat buzilishi hukm chiqarilguniga qadar yuzaga kelgan va P.O. o‘z harakatlarining ahamiyatini anglay olmaydi.", "Kalit belgi — vaqt: farazga ko‘ra ruhiy holat buzilishi hukm chiqarilguniga qadar yuzaga kelgan va P.O. o‘z harakatlarining ahamiyatini anglay olmay qolgan."]],
+   "ru": {"t": "Допущение (m13e4): P.O. в июле 2026 года, до вынесения приговора, заболел психическим расстройством, лишающим его возможности сознавать значение своих действий"},
+   "en": {"t": "Assumption (m13e4): in July 2026, before the judgment, P.O. fell ill with a mental illness that deprives him of the ability to understand the significance of his actions"}
+  },
+  "m13z_1": {"audit": false,
+   "uz": {"t": "Ish bo‘yicha 13-bosqich xulosalari: L.N. ning 2017 yilgi epizodi, D.R. ning arz va to‘lovi, J.E. va R.X. yarashuvi, P.O. ning iyuldagi kasalligi (m13e4 kazus sharti). Qaysi xulosalar JK ga to‘liq mos? (2 yoki 3 ta to‘g‘ri javobni belgilang)"},
+   "ru": {"t": "Выводы по делу на этапе 13: эпизод L.N. 2017 года, явка с повинной и выплата D.R., примирение J.E. и R.X., июльское заболевание P.O. (условие казуса m13e4). Какие выводы полностью соответствуют УК? (Отметьте 2 или 3 правильных ответа)"},
+   "en": {"t": "Conclusions of stage 13 of the case: L.N.'s 2017 episode, D.R.'s confession and payment, the reconciliation of J.E. and R.X., P.O.'s July illness (case condition m13e4). Which conclusions fully comply with the CC? (Mark 2 or 3 correct answers)"}
+  },
+  "m02b_7": {"audit": false,
+   "uz": {"o": ["Hukm chiqarilayotgan paytda amalda bo‘lgan qonun bilan", "Jinoyat ishi qo‘zg‘atilgan paytda amalda bo‘lgan qonun bilan", "Qilmish sodir etilgan vaqtda amalda bo‘lgan qonun bilan", "Shaxs ushlangan davlatning amaldagi qonuni bilan"]}
+  }
+ },
+ "ev": {
+  "m13e4": {
+   "uz": {"tur": "O‘quv sharti", "sarlavha": "P.O. ruhiy holati (kazus sharti)",
+     "matn": "KAZUS SHARTI (faraziy): agar P.O. 2026 yil iyulida, hukm chiqarilguniga qadar og‘ir surunkali ruhiy kasallikka chalinib, o‘z harakatlarining ahamiyatini anglay olmay qolganida — 13-seminar kazuslari shu farazdan kelib chiqadi. Jinoyat paytida (03.02.2026) P.O. aqli raso bo‘lgan. 14-seminarda P.O. ga 25.09.2026 da hukm chiqarilgan (m14e1) — u yerda bu faraz qo‘llanmaydi."},
+   "ru": {"tur": "Учебное условие", "sarlavha": "Психическое состояние P.O. (условие казуса)",
+     "matn": "УСЛОВИЕ КАЗУСА (гипотетическое): если бы P.O. в июле 2026 года, до вынесения приговора, заболел тяжёлым хроническим психическим расстройством и утратил способность сознавать значение своих действий, — казусы 13-го семинара исходят из этого допущения. Во время совершения преступления (03.02.2026) P.O. был вменяем. На 14-м семинаре P.O. осуждён приговором от 25.09.2026 (m14e1) — там это допущение не применяется."},
+   "en": {"tur": "Training condition", "sarlavha": "P.O.'s mental state (case condition)",
+     "matn": "CASE CONDITION (hypothetical): suppose that in July 2026, before the judgment, P.O. had fallen ill with a severe chronic mental illness and could no longer understand the significance of his actions — the cases of seminar 13 proceed from this assumption. At the time of the crime (03.02.2026) P.O. was sane. In seminar 14, P.O. is sentenced by the judgment of 25.09.2026 (m14e1) — this assumption does not apply there."}
+  },
+  "m11e2": {
+   "uz": {"matn": "D.R. — homilador emas, oylik maoshi bor.\nSh.A. — O‘zbekiston fuqarosi, ishsiz, nogironligi yo‘q, harbiy xizmatchi emas.\nF.T. — zaxiradagi leytenant, harbiy xizmatchi emas.\nJ.E. — 42 yosh, sog‘lom."},
+   "ru": {"matn": "D.R. — не беременна, имеет ежемесячный заработок.\nSh.A. — гражданин Узбекистана, безработный, инвалидности не имеет, не военнослужащий.\nF.T. — лейтенант запаса, не военнослужащий.\nJ.E. — 42 года, здоров."},
+   "en": {"matn": "D.R. — not pregnant, has a monthly salary.\nSh.A. — citizen of Uzbekistan, unemployed, has no disability, not a serviceman.\nF.T. — reserve lieutenant, not a serviceman.\nJ.E. — aged 42, healthy."}
+  }
+ }
+}

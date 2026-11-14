@@ -1,0 +1,507 @@
+[
+ {
+  "id": "m01d_3",
+  "typ": "sort",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Izohdagi «baribir qutulib ketadi» va stemdagi «javobgarlikka ta’sir qiladi» iborasi javobgarlikdan qochish g‘oyasini beradi — bu JK 10-m. («har bir shaxs javobgarlikka tortilishi shart») toifasini ham himoyalanadigan qiladi. Stem farqli munosabat (JK 5-m.: «ijtimoiy kelib chiqishi, ijtimoiy mavqeidan qat’i nazar ... qonun oldida tengdirlar») ga aniq bog‘lanishi kerak.",
+  "fix": {
+   "t": "Kanal izohi: «Otasi katta odam» — ya’ni oilasining ijtimoiy mavqei tufayli A.K. ga boshqalardan farqli, yumshoqroq munosabat bo‘ladi degan da’vo",
+   "IZ2": "Toifa — Tenglik (JK 5-m.).\nMantiq: da’vo shaxsga oilasining mavqei tufayli boshqalardan farqli munosabat bo‘lishiga qurilgan. JK 5-m. aynan buni rad etadi: jinoyat sodir etgan shaxslar jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeidan qat’i nazar bir xil huquq va majburiyatlarga ega bo‘lib, qonun oldida tengdirlar. «Otasi katta odam» — ijtimoiy kelib chiqishiga ishora.\nNega muqarrarlik emas: JK 10-m. tarkib aniqlangan shaxsni javobgarlikka tortish majburiyatini belgilaydi; bu yerda esa muammo — mavqe tufayli farqli munosabat kutilayotgani, ya’ni tenglik.\nNega qonuniylik emas: izohning o‘zida sudsiz ayblash yoki o‘xshashlik masalasi yo‘q — bu postning boshqa qismi (4-m. 2-q.) bilan bog‘liq."
+  }
+ },
+ {
+  "id": "m01z_3",
+  "typ": "mc",
+  "problem": [
+   "izoh",
+   "faktlar"
+  ],
+  "severity": "muhokamali",
+  "why": "Prokuror yordamchisining «JK da aniq modda topmadik» degan asosi amaldagi JK ga to‘g‘ri kelmaydi: JK 278⁸-m. (kripto-aktivlar aylanmasi sohasidagi qonunchilikni buzish) «kripto-aktivlarni qonunga xilof ravishda olish, o‘tkazish yoki ayirboshlash»ni, «shunday harakatlar uchun ma’muriy jazo qo‘llanilganidan keyin» sodir etilgan bo‘lsa, jinoyat deb belgilaydi. Kalit (D) to‘g‘ri, lekin IZ2 faqat 243-m. ni ko‘rsatib, talabada «kripto uchun modda yo‘q» degan noto‘g‘ri tasavvur qoldiradi.",
+  "fix": {
+   "IZ2": "To‘g‘ri javob — D. JK 4-m. 1-q.: qilmishning jinoiyligi, jazoga sazovorligi va boshqa huquqiy oqibatlari faqat JK bilan belgilanadi. F.T. qilmishi faqat uning belgilariga aniq mos keladigan JK moddasi bilan baholanadi: pulni kriptovalyutaga aylantirish jinoiy daromadning kelib chiqishiga qonuniy tus berish bo‘lsa — JK 243-m. (o‘tkazish, mulkka aylantirish yoki almashtirish yo‘li bilan legallashtirish); kripto-aktivlarni qonunga xilof ravishda ayirboshlash ma’muriy jazodan keyin takrorlangan bo‘lsa — JK 278⁸-m. belgilari tekshiriladi. Demak «aniq modda yo‘q» degan asos ham noto‘g‘ri; mos modda bo‘lmaganda esa «o‘xshash» modda qo‘llanmaydi.\n✗ A) Bo‘shliqni o‘xshashlik bilan to‘ldirish taqiqlangan — «yengillashtirish» ham buni qonuniy qilmaydi.\n✗ B) 10-m. da o‘xshashlik haqida gap yo‘q; u hech qanday toifada qo‘llanmaydi.\n✗ C) Plenum qarori tushuntiradi, lekin jinoiylikni belgilamaydi."
+  }
+ },
+ {
+  "id": "m04a_9",
+  "typ": "err",
+  "problem": [
+   "izoh"
+  ],
+  "severity": "uslub",
+  "why": "IZ2 «Qolgan bo‘laklar» qatorida «14-m.» bo‘lagi sanalgan, lekin t da bunday [[…]] bo‘lak yo‘q; aksincha, haqiqiy bo‘lak «qilmish» izohlanmagan. JK «Atamalarning huquqiy ma’nosi»: qilmish — harakat yoki harakatsizlik.",
+  "fix": {
+   "IZ2": "Xato bo‘lak — «faol». JK «Atamalarning huquqiy ma’nosi»: harakatsizlik — shaxsning normativ hujjatlarda bajarishi shart qilib belgilangan muayyan harakatlarni bajarmaslikda ifodalangan ijtimoiy xavfli, ongli va SUST xulq-atvori. Ongli va faol xulq-atvor — harakat ta’rifi.\nQolgan bo‘laklar to‘g‘ri: «normativ hujjatlarda» — majburiyat manbai (masalan, U.Q. ning lavozim yo‘riqnomasi); «qilmish» — JK 14-m. 1-q. jinoyatni «ijtimoiy xavfli qilmish (harakat yoki harakatsizlik)» deb ta’riflaydi, «Atamalarning huquqiy ma’nosi»da ham qilmish — harakat yoki harakatsizlik; «harakatsizlik» — qilmishning ikkinchi shakli."
+  }
+ },
+ {
+  "id": "m04b_0",
+  "typ": "mc",
+  "problem": [
+   "ochiq",
+   "variant"
+  ],
+  "severity": "muhokamali",
+  "why": "Variantlarda sanksiya muddatlari yozilgan («8–15 yil», «8–10 yil», «5–8 yil»): bu shu moduldagi m04a_3 (168-m. 4-q. — o‘n yilgacha), m04b_6 (15→10) va m04z_3 (8–15 yil) javoblarini oldindan ochib beradi. JK 169-m. 4-q. — 8–15 yil; JK 168-m. 4-q. (2026-yil tahriri, ZRU-1155) — 8–10 yil. Savol faqat malakalashni so‘raydi, muddat ortiqcha.",
+  "fix": {
+   "o": [
+    "169-m. 4-q. «a» — juda ko‘p miqdordagi o‘g‘rilik",
+    "168-m. 4-q. «a» — juda ko‘p miqdordagi firibgarlik",
+    "169-m. 3-q. «b» — axborot tizimiga ruxsatsiz kirib o‘g‘rilik",
+    "167-m. 3-q. «g» — kompyuter texnikasi vositalaridan foydalanib o‘zlashtirish"
+   ],
+   "iz": "Usul — yashirin olish (JK 169-m. 1-q.); 3 840 000 000 : 412 000 ≈ 9 320 BHM — juda ko‘p miqdor: eng og‘ir belgi JK 169-m. 4-q. «a». 169-m. 3-q. «b» belgisi ham bor, lekin u yengilroq qism; 168-m. — aldash bilan qo‘lga kiritish; 167-m. — aybdorga ishonib topshirilgan mulk, P.O. ga pul topshirilmagan.",
+   "IZ2": "To‘g‘ri — A. Usul yashirin (hech kim ko‘rmagan, rozilik bermagan) — JK 169-m. 1-q. Miqdor: 3 840 000 000 : 412 000 ≈ 9 320 BHM — 500 baravardan ko‘p, ya’ni juda ko‘p miqdor. Bir qilmishda bir necha malakalovchi belgi bo‘lsa, eng og‘ir qism bo‘yicha malakalanadi: JK 169-m. 4-q. «a».\n✗ B) 168-m. (4-q. — 2026-yil tahriri) — mulkni aldash yo‘li bilan qo‘lga kiritish; bu yerda pulni hech kim topshirmagan.\n✗ C) 169-m. 3-q. «b» belgisi bor, lekin u 4-qismga nisbatan yengilroq qism.\n✗ D) 167-m. — aybdorga ishonib topshirilgan yoki uning ixtiyorida bo‘lgan mulk; P.O. ga pul ishonib topshirilmagan."
+  }
+ },
+ {
+  "id": "m05a_9",
+  "typ": "err",
+  "problem": [
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Xato bo‘lak («ehtiyotsizlik orqasida» o‘rniga «qasddan») aynan oldingi m05a_8 tf stemida so‘zma-so‘z yozilgan: «murakkab aybli jinoyat umuman qasddan sodir etilgan deb topiladi». Bir guruhdagi savol javobni ochib qo‘yadi. JK 23-m. ning m05a_8 da tilga olinmagan elementi — «qattiqroq javobgarlik» — xato bo‘lakka aylantirildi; bo‘laklar soni (4) saqlandi.",
+  "fix": {
+   "t": "Murakkab aybda qasddan jinoyat natijasida [[ehtiyotsizlik]] orqasida boshqa oqibat yuz beradi, qonun buni [[yengilroq]] javobgarlik bilan bog‘laydi va jinoyat umuman [[qasddan]] sodir etilgan deb [[topiladi]].",
+   "c": 1,
+   "iz": "Xato bo‘lak — «yengilroq». JK 23-m.: qo‘shimcha oqibat yuz bergan qilmishni qonun QATTIQROQ javobgarlik bilan bog‘lagan bo‘lsa — murakkab aybli jinoyat; u umuman qasddan sodir etilgan deb topiladi.",
+   "IZ2": "Xato bo‘lak — «yengilroq». To‘g‘ri: JK 23-m. — shunday qilmishni qonun QATTIQROQ javobgarlik bilan bog‘lagan bo‘lsa (masalan, JK 104-m. 3-q. «d» — 8–10 yil, 104-m. 1-q. dagi 3–5 yil o‘rniga).\nQolgan bo‘laklar to‘g‘ri: qo‘shimcha oqibat «ehtiyotsizlik» orqasida yuz beradi (unga ham qasd bo‘lsa — boshqa, qasddan jinoyat); jinoyat umuman «qasddan» sodir etilgan deb «topiladi» — bu JK 23-m. ning bevosita ko‘rsatmasi.\nTuzoq: ikki ayb shakli bo‘lgani uchun jinoyatni «aralash» yoki yengilroq deb o‘ylash."
+  }
+ },
+ {
+  "id": "m05b_3",
+  "typ": "mc",
+  "problem": [
+   "variant",
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Stem izlanayotgan belgini o‘zi ta’riflaydi («oqibatga ongli ravishda yo‘l qo‘yish»), A va B variantlar esa o‘zini «to‘g‘ri qasd», D — «ko‘zi yetmaslik» deb atab, stem ta’rifiga zid keladi: C ni o‘qimasdan topish mumkin. JK 21-m. 3-q. (istash — to‘g‘ri qasd), 4-q. (ongli yo‘l qo‘yish — egri qasd). Stemdan ta’rif olib tashlandi, har bir variant «ibora + iroda mazmuni + qasd turi» juftligiga keltirildi.",
+  "fix": {
+   "t": "B.S. yozishmasida uch ibora bor: «Bilaman, bu pulni olish uchun kerak», «Menga baribir», «pulim kelsa bo‘ldi». Qaysi qatorda qasdning irodaviy belgisini ifodalovchi ibora va u xos bo‘lgan qasd turi to‘g‘ri ko‘rsatilgan?",
+   "o": [
+    "«Bilaman» — oqibatga ongli yo‘l qo‘yish, egri qasd",
+    "«Pulim kelsa bo‘ldi» — oqibatni istash, to‘g‘ri qasd",
+    "«Menga baribir» — oqibatga ongli yo‘l qo‘yish, egri qasd",
+    "«Menga baribir» — oqibatni istash, to‘g‘ri qasd"
+   ],
+   "c": 2,
+   "iz": "«Bilaman» — intellektual belgi (ko‘zi yetgan); «Menga baribir» — irodaviy belgi: oqibatni istamaydi, lekin ongli ravishda yo‘l qo‘yadi — egri qasd (JK 21-m. 4-q.). «Pulim kelsa bo‘ldi» — o‘z haqini olish maqsadi, NurPay pulining olinishini istash emas; istash — to‘g‘ri qasd (21-m. 3-q.).",
+   "IZ2": "To‘g‘ri — C. JK 21-m. 4-q.: egri qasdda shaxs oqibatga ko‘zi yetadi va uning yuz berishiga ongli ravishda yo‘l qo‘yadi. «Menga baribir» — oqibatni istamaslik, ammo unga befarq qarash, ya’ni ongli yo‘l qo‘yish. Istash bo‘lsa — 21-m. 3-q. (to‘g‘ri qasd).\n✗ A) «Bilaman» — irodaviy emas, intellektual belgi: oqibatga ko‘zi yetganini bildiradi.\n✗ B) «Pulim kelsa bo‘ldi» — B.S. ning o‘z haqini olish maqsadi, NurPay pulining olinishini istash emas.\n✗ D) Ibora to‘g‘ri tanlangan, lekin «baribir» — istash emas, befarqlik; istash to‘g‘ri qasdga (21-m. 3-q.) xos."
+  }
+ },
+ {
+  "id": "m07a_4",
+  "typ": "tf",
+  "problem": [
+   "bahsli",
+   "faktlar"
+  ],
+  "severity": "muhokamali",
+  "why": "JK o‘g‘rilik qachon tamom bo‘lishini belgilamaydi. Modulning o‘zi (m07b_0 ✗D, m07b_7) «mulk olinib, tasarruf etish imkoni paydo bo‘lganda tamom» deydi. 12 kartadagi pul birinchi to‘lqinda 04:57 gacha tushgan (m02e3) va Sh.A. 07:10 da uni «bemalol yechib olishi» mumkin edi — shu mezon bo‘yicha o‘g‘rilik allaqachon tamom bo‘lgan, tamom bo‘lgan jinoyatdan esa JK 26-m. bo‘yicha qaytish bo‘lmaydi (26-m. 1-q.: «oxiriga yetkazish mumkinligini anglagan holda to‘xtatsa»). Bundan tashqari m08 da Sh.A. yordamchi (28-m. 5-q.), yordamchining qaytishi esa 30-m. 5-q. bilan hal qilinadi. Natija doktrinaga bog‘liq; bitta javob JK dan chiqishi uchun stemga kazus sharti qo‘shilsin. Xuddi shu muammo m07a_9, m07b_2, m07c_1, m07c_6 da ham bor, lekin u yerda kalitga ta’sir qilmaydi.",
+  "fix": {
+   "t": "Kazus sharti: 12 kartadagi pul hali yechilmagan va uni naqd yechish o‘g‘rilikni oxiriga yetkazuvchi harakat deb hisoblanadi. Sh.A. 07:10 da bankomat oldida kamera ham, qo‘riqchi ham yo‘qligini ko‘rgan, ammo 12 ta kartadan pul yechmay ketgan va 08:30 da kartalarni bankka topshirgan — bu jinoyat sodir etishdan ixtiyoriy qaytish.",
+   "iz": "To‘g‘ri. Kazus shartiga ko‘ra yechish — o‘g‘rilikni oxiriga yetkazuvchi harakat. JK 26-m. 1-q.: oxiriga yetkazish mumkinligini anglagan holda to‘xtatish — ixtiyoriy qaytish. Kamera ham, qo‘riqchi ham yo‘qligini ko‘rgan Sh.A. imkoniyatni anglagan (m07e2); to‘xtashga o‘z qarori sabab bo‘lgan.",
+   "IZ2": "Javob: To‘g‘ri. Kazus shartiga ko‘ra 12 kartadagi pulni yechish o‘g‘rilikni oxiriga yetkazuvchi harakat — demak jinoyat hali tamom bo‘lmagan. JK 26-m. 1-q. ikki belgini talab qiladi: shaxs harakatni oxiriga yetkazish mumkinligini anglaydi va uni o‘zi to‘xtatadi. Sh.A. kamera ham, qo‘riqchi ham yo‘qligini ko‘rgan («bemalol yechib olsam bo‘lardi», m07e2) — imkoniyatni anglagan; tashqi to‘siq bo‘lmagan, pulni yechmagan. Kartalarni 08:30 da bankka topshirish — qo‘shimcha ijobiy fakt, ixtiyoriylik mezoni emas. Natija: 26-m. 2-q. bo‘yicha qaytilgan jinoyat uchun javobgarlik istisno qilinadi.\nTuzoq: P.O. bilan solishtiring — u «iloji yo‘q» deb to‘xtagan, bu suiqasd. Agar o‘g‘rilik allaqachon tamom bo‘lgan bo‘lsa, 26-m. qo‘llanmas edi — shuning uchun kazus sharti muhim."
+  }
+ },
+ {
+  "id": "m07b_7",
+  "typ": "mc",
+  "problem": [
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Stemdagi iqtibos «Disklar olib chiqilmadi» kalit B («Disklar ombordan olib chiqilmagani…») bilan so‘zma-so‘z mos — javob stemdan topiladi, boshqa variantlar (benzin, kalit, kontuziya) iqtibosda yo‘q.",
+  "fix": {
+   "t": "R.X. ning 26.02.2026 dagi qo‘shimcha ko‘rsatmasi va ekspertiza xulosasi (m07e4) hamda ombordan olingan ashyolar (m04e2) asosida: qaysi fakt R.X. qilmishini tamom bo‘lgan o‘g‘rilik emas, tamom bo‘lmagan jinoyat deb baholashga asos bo‘ladi?",
+   "iz": "O‘g‘rilik mulk olinib, uni tasarruf etish imkoniyati paydo bo‘lganda tamom bo‘ladi. Disklar ombordan chiqarilmagan — jinoyat oxiriga yetmagan: JK 25-m. 2-q. (suiqasd). Benzin va kalit nusxasi jinoyat bosqichini o‘zgartirmaydi; 18¹-holat (m06e2) — subyektga oid masala.",
+   "IZ2": "To‘g‘ri — B. O‘g‘rilik mulk egasining egaligidan chiqarilib, aybdorda uni tasarruf etish imkoni paydo bo‘lganda tamom bo‘ladi. Disklar ombordan olib chiqilmagan (m04e2, m07e4), R.X. ularni tasarruf qila olmagan — jinoyat boshlangan, lekin J.E. aralashuvi tufayli tugamagan: JK 25-m. 2-q.\n✗ A) Benzin idishi keyingi niyatni (yoqish) ko‘rsatadi, lekin o‘g‘rilik bosqichini o‘zgartirmaydi.\n✗ C) Kalit nusxasi bilan yashirincha kirish — o‘g‘rilikning usuli va malakalovchi belgisi, tugaganlik mezoni emas.\n✗ D) Kontuziya — aqli rasolikni cheklovchi holat (18¹-m.), ya’ni subyektga oid masala; jinoyat bosqichiga aloqasi yo‘q."
+  }
+ },
+ {
+  "id": "m07c_5",
+  "typ": "ev",
+  "problem": [
+   "variant",
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Variantlardan faqat m07e1 joriy modul dalili; m02e3 va m05e3 mavzuga umuman aloqasiz — javob variant shaklidan topiladi. Distraktorlar m07 dalillari bilan almashtirilsin, kalit joyi (B) saqlanadi.",
+  "fix": {
+   "o": [
+    "m04e4",
+    "m07e1",
+    "m07e2",
+    "m07e4"
+   ],
+   "iz": "m07e1 da P.O. ning 05:12 dagi yozuvi bor: «Bank bloklabdi, iloji yo‘q». Imkon yo‘qligini anglab to‘xtash JK 26-m. 1-q. talabiga javob bermaydi — bu suiqasd (JK 25-m. 2-q.). m04e4 faqat bank to‘xtatganini aytadi; m07e2 va m07e4 — Sh.A. va R.X. haqida.",
+   "IZ2": "Javob: m07e1. Bu dalil P.O. ning 05:12 dagi chat yozuvini qayd etadi: «Bank bloklabdi, iloji yo‘q. Chiqib ketdim». U P.O. ning subyektiv holatini — oxiriga yetkazish mumkin emasligini anglaganini bevosita ko‘rsatadi. JK 26-m. 1-q. esa aksincha, imkoniyatni anglab to‘xtatishni talab qiladi; demak qaytish ixtiyoriy emas, qilmish JK 25-m. 2-q. dagi suiqasd.\nNega boshqalari emas: m04e4 bank to‘xtatgani va yechilgan pul faktini ko‘rsatadi, lekin P.O. nimani anglaganini emas; m07e2 — Sh.A. ning anglashi, m07e4 — R.X. ko‘rsatmasi; ularda P.O. ning 05:12 dagi anglashi yo‘q."
+  }
+ },
+ {
+  "id": "m07c_6",
+  "typ": "ev",
+  "problem": [
+   "variant",
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Variantlardan faqat m07e2 joriy modul dalili (m03e4, m01e3, m04e4 — boshqa mavzular); javob shakldan topiladi. Distraktorlarga m07e1 (P.O. «iloji yo‘q» — teskari anglash) va m07e3 qo‘yilsin, kalit joyi (C) saqlanadi.",
+  "fix": {
+   "o": [
+    "m07e1",
+    "m03e4",
+    "m07e2",
+    "m07e3"
+   ],
+   "iz": "m07e2: «Kamera ham, qo‘riqchi ham yo‘q edi — bemalol yechib olsam bo‘lardi», keyin kartalarni bankka topshirgan. Bu JK 26-m. 1-q. dagi «oxiriga yetkazish mumkinligini anglagan holda» mezonini tasdiqlaydi. m07e1 — P.O. imkon yo‘qligini anglagani, m03e4 — kartalar sotilgani.",
+   "IZ2": "Javob: m07e2. Unda Sh.A. ko‘rsatmasi bor: «Kamera ham, qo‘riqchi ham yo‘q edi — bemalol yechib olsam bo‘lardi», shuningdek kartalar 08:30 da bankka topshirilgani. Bu JK 26-m. 1-q. dagi hal qiluvchi mezonni — harakatni oxiriga yetkazish mumkinligini anglaganini bevosita isbotlaydi; demak qaytish ixtiyoriy va javobgarlik istisno qilinadi (26-m. 2-q.).\nNega boshqalari emas: m07e1 — P.O. ning «iloji yo‘q» yozuvi, ya’ni aksincha imkon yo‘qligini anglash; m03e4 — talabaning kartani sotgani; m07e3 — F.T. ofisidagi tintuv. Ularda Sh.A. ning 07:10 dagi anglashi yo‘q."
+  }
+ },
+ {
+  "id": "m07d_3",
+  "typ": "sort",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Xuddi m07a_4 dagi muammo: shartsiz holda 12 kartadagi pul 04:57 da tushgan va tasarruf imkoni bo‘lgan — modulning o‘z mezoni bo‘yicha «Tamom bo‘lgan jinoyat» (C) ham himoya qilinadi. Stemga kazus sharti qo‘shilsin.",
+  "fix": {
+   "t": "Kazus sharti: kartadagi pulni yechish o‘g‘rilikni oxiriga yetkazuvchi harakat. Sh.A. 07:10 da kamera va qo‘riqchi yo‘q bo‘lsa-da, 12 kartadan pul yechmay, kartalarni bankka topshirgan",
+   "iz": "Kazus sharti bo‘yicha jinoyat tamom bo‘lmagan; oxiriga yetkazish mumkinligini anglagan holda to‘xtatish — JK 26-m. 1-q.; javobgarlik istisno qilinadi (26-m. 2-q.).",
+   "IZ2": "Javob: Ixtiyoriy qaytish. Tekshirish tartibi: 1) Jinoyat oxiriga yetganmi? Yo‘q — kazus shartiga ko‘ra yechish o‘g‘rilikni yakunlovchi harakat, 12 kartadan pul yechilmagan. 2) To‘xtash sababi kimda? Tashqi to‘siq yo‘q: Sh.A. o‘zi «bemalol yechib olsam bo‘lardi» deydi, ya’ni oxiriga yetkazish mumkinligini anglagan holda to‘xtagan — JK 26-m. 1-q. ning aynan mezoni. 3) Oqibat: 26-m. 2-q. — javobgarlik istisno qilinadi; kartalarni bankka topshirish qaytishni tasdiqlovchi qo‘shimcha fakt. Faqat amalda sodir etilgan qilmishda boshqa tarkib alomatlari bo‘lsa, u bo‘yicha javob beradi (26-m. 3-q.)."
+  }
+ },
+ {
+  "id": "m07z_0",
+  "typ": "mc",
+  "problem": [
+   "bahsli"
+  ],
+  "severity": "muhokamali",
+  "why": "Shartsiz holda pul kartaga 04:57 da tushgan, tasarruf imkoni bor — modul mezoni bo‘yicha o‘g‘rilik tamom; u holda A (suiqasd) emas, tamom bo‘lgan jinoyat to‘g‘ri bo‘lardi (bunday variant yo‘q). Kalit kazus shartiga tayanishi kerak.",
+  "fix": {
+   "t": "Faraz qiling (kazus sharti: kartadagi pulni naqd yechish o‘g‘rilikni oxiriga yetkazuvchi harakat): Sh.A. 07:10 da bankomatga birinchi kartani qo‘yib, PIN-kodni tergan. Shu payt qo‘riqchi kelib, zal yopilayotganini aytib, uni bankomat oldidan chiqarib yuborgan; pul yechilmagan. O‘sha kuni 07:40 da Sh.A. kartalar bilan ushlangan. Sh.A. ning 12 karta bo‘yicha qilmishi qanday baholanadi?",
+   "iz": "Kazus sharti bo‘yicha yechish — yakunlovchi harakat. Kartani qo‘yib PIN terish — yechishni bajarish boshlangani. To‘xtash sababi — qo‘riqchi uni chiqarib yuborgani, ya’ni Sh.A. ga bog‘liq bo‘lmagan holat: JK 25-m. 2-q. (suiqasd). JK 26-m. 1-q. uchun shaxs oxiriga yetkazish mumkinligini anglab, o‘zi to‘xtatishi kerak.",
+   "IZ2": "To‘g‘ri — A. Kazus shartiga ko‘ra pulni naqd yechish o‘g‘rilikni oxiriga yetkazuvchi harakat. Kartani bankomatga qo‘yib PIN-kod terish — pulni yechishga bevosita kirishish, ya’ni jinoyat boshlangan. Uni qo‘riqchi bankomat oldidan chiqarib yuborgan — to‘xtash sababi Sh.A. ning o‘z qarori emas, unga bog‘liq bo‘lmagan holat. JK 25-m. 2-q. — suiqasd.\n✗ B) 26-m. 1-q. shaxs oxiriga yetkazish mumkinligini anglab, o‘zi to‘xtatishini talab qiladi; bu farazda uni qo‘riqchi to‘xtatgan.\n✗ C) PIN terilgan — tayyorgarlik bosqichi o‘tgan (25-m. 1-q. faqat jinoyat boshlangunga qadar).\n✗ D) Zarar yetmagani tamom bo‘lmagan jinoyatga xos; suiqasd ham jinoiy (25-m. 3-q.)."
+  }
+ },
+ {
+  "id": "m08a_5",
+  "typ": "err",
+  "problem": [
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Gapning o‘zi ichki ziddiyatli: «javobgarlikka tortiladi; shu bois … javob bermaydi». Xato bo‘lak qonunni bilmasdan, faqat mantiqdan topiladi (IZ2 ham buni tan oladi). Xulosa qismi neytral faktga almashtirilsin; [[…]] soni 4 ta qoladi.",
+  "fix": {
+   "t": "Oldindan va’da bermagan holda jinoyatni yashirganlik uchun gumon qilinuvchining [[yaqin qarindoshlari]] javobgarlikka [[tortiladi]] — R.X. ning [[akasi]] A.X. 04.02 da benzin idishi va ombor sxemasini oldindan va’dasiz [[bog‘ga ko‘mgan]].",
+   "iz": "Xato bo‘lak — «tortiladi». JK 31-m. 3-q.: yaqin qarindoshlar oldindan va’da bermagan holda xabar bermaganlik yoki yashirganlik uchun javobgarlikka «tortilmaydi». Qolgan bo‘laklar m08e3 dalilga mos.",
+   "IZ2": "Xato bo‘lak — «tortiladi». JK 31-m. 3-q.: oldindan va’da bermagan holda jinoyat haqida xabar bermaganlik yoki jinoyatni yashirganlik uchun gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining yaqin qarindoshlari javobgarlikka «tortilmaydi». Demak A.X. 241-m. 2-q. bo‘yicha javob bermaydi.\nQolgan bo‘laklar to‘g‘ri va m08e3 ga mos: «yaqin qarindoshlari» — qonun atamasi; A.X. — R.X. ning «akasi»; u buyumlarni «bog‘ga ko‘mgan». Imtiyoz faqat oldindan va’da bo‘lmaganda ishlaydi — va’da bo‘lsa, yordamchilik (28-m. 5-q.)."
+  }
+ },
+ {
+  "id": "m08c_5",
+  "typ": "ev",
+  "problem": [
+   "variant",
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Variantlardan faqat m08e1 joriy modul dalili; m07e3, m03e1, m04e4 mavzuga aloqasiz — javob shakldan topiladi. Distraktorga m08e2 (F.T. ning o‘z so‘zi bilan «dekabrdayoq va’da qilgandim») qo‘yilsa, stemdagi «guruh rahbarining so‘zlari» mezoni ishlaydi. Kalit joyi (B) saqlanadi.",
+  "fix": {
+   "o": [
+    "m08e2",
+    "m08e1",
+    "m03e1",
+    "m08e3"
+   ],
+   "iz": "m08e1 (05.12.2025): «Farrux — pulni kriptoga aylantirish, oldindan kelishdik, 12% sizniki» — guruh rahbari SOYA so‘zi. Oldindan va’da — JK 28-m. 5-q. dagi yordamchilik belgisi. m08e2 ham va’dani tasdiqlaydi, lekin F.T. ning o‘z so‘zi bilan, rahbarniki emas.",
+   "IZ2": "Javob: m08e1. Bu SOYA_Ops chatidagi 05.12.2025 yozuv — guruh rahbari SOYA so‘zlari: «Farrux — pulni kriptoga aylantirish, oldindan kelishdik, 12% sizniki». U ikki narsani isbotlaydi: va’da o‘g‘rilikdan (03.02.2026) ancha oldin berilgan va u aynan jinoiy pulni o‘tkazish/aylantirishga oid. JK 28-m. 5-q. ning oxirgi qismiga ko‘ra bunday oldindan va’da F.T. ni daxldor (31-m.) emas, yordamchi qiladi.\nNega boshqalari emas: m08e2 — F.T. ning o‘z ko‘rsatmasi («dekabrdayoq va’da qilgandim»), guruh rahbarining so‘zi emas; m03e1 — tergovchining dastlabki jadvali; m08e3 — A.X. va Q.B. haqida."
+  }
+ },
+ {
+  "id": "m09c_5",
+  "typ": "ev",
+  "problem": [
+   "variant",
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Variantlardan faqat m09e1 joriy modul dalili; javob shakldan topiladi. Bitta distraktor m09 dalili bilan almashtirilsin (m09e2 olinmadi: unda ham «quvurni olmoqchi bo‘ldi — boshiga urdim» bor, ikki javob chiqadi). Kalit joyi (B) saqlanadi.",
+  "fix": {
+   "o": [
+    "m04e3",
+    "m09e1",
+    "m06e3",
+    "m09e3"
+   ],
+   "iz": "m09e1 videoyozuvi: 02:31:32 da R.X. quvurga cho‘ziladi, 02:31:34 da J.E. quvurni surish o‘rniga boshga butun kuchi bilan uradi — mudofaa holati bor, lekin chegaradan chiqilgan (JK 37-m. 2-q.). m04e3 faqat shikast 2-zarbadan ekanini, m06e3 J.E. mastligini ko‘rsatadi.",
+   "IZ2": "Javob: m09e1. Ombor videoyozuvi voqeani soniyalab qayd etadi: 02:31:32 da R.X. yerda yotib quvurga cho‘ziladi — tajovuz tugamagan, mudofaa holati saqlangan; 02:31:34 da J.E. quvurni chetga surish o‘rniga boshiga butun kuchi bilan uradi — mudofaa tajovuzga butunlay muvofiq emas. Ikkala fakt birga JK 37-m. 2-q. (chegaradan chetga chiqish) va 107-m. ni asoslaydi.\nNega boshqalari emas: m04e3 faqat og‘ir shikast 2-zarbadan ekanini ko‘rsatadi, harakatlar ketma-ketligini emas; m06e3 — J.E. mastligi; m09e3 — antifrodni o‘chirish buyrug‘i, ombordagi voqeaga aloqasi yo‘q."
+  }
+ },
+ {
+  "id": "m09c_6",
+  "typ": "ev",
+  "problem": [
+   "variant",
+   "ochiq"
+  ],
+  "severity": "muhokamali",
+  "why": "Variantlardan faqat m09e3 joriy modul dalili; javob shakldan topiladi. m01e4 o‘rniga m09e4 (Sh.A. — majburlash, 41¹-m.) qo‘yilsin; kalit joyi (D) saqlanadi.",
+  "fix": {
+   "o": [
+    "m03e3",
+    "m09e4",
+    "m06e4",
+    "m09e3"
+   ],
+   "iz": "m09e3 ekspertizasi: imzo qalbaki, S.B. buyruqni qonuniy deb bilgan va xilofligini bilishi mumkin emas edi — JK 40-m. 2-q. qo‘llanmaydi. m03e3 — U.Q. harakatsizligi, m06e4 — U.Q. aqli norasoligi, m09e4 — Sh.A. ga qo‘rqitish (41¹-m.).",
+   "IZ2": "Javob: m09e3. Ekspertiza xulosasi uch narsani qayd etadi: buyruqdagi imzo qalbaki; S.B. buyruqni qonuniy deb bilgan; u xilofligini bilishi mumkin ham emas edi. JK 40-m. 2-q. faqat jinoiyligi oldindan ayon bo‘lgan buyruqni bajarganni umumiy asoslarda javobgar qiladi — ekspertiza aynan ayonlik yo‘qligini isbotlaydi, shuning uchun S.B. javobgar emas.\nNega boshqalari emas: m03e3 — U.Q. harakatsizligi (u ham «buyruq bilan o‘chirilgan» deydi, lekin S.B. ning anglashi haqida emas), m06e4 — U.Q. ruhiy holati, m09e4 — Sh.A. ga qo‘rqitish (41¹-m.); ularning hech biri S.B. ning anglashi haqida emas."
+  }
+ },
+ {
+  "id": "m10a_6",
+  "typ": "tf",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "Gap majmuini faqat «ikkalasi uchun ham sudlanmagani sababli» deb asoslaydi. JK 33-m. 1-q. ikki shartni talab qiladi: Maxsus qismning turli moddalari (yoki bir moddaning turli qismlari) VA birortasi uchun sudlanmaganlik. Sudlanmaganlik takrorlikda ham bor (32-m. 1-q.), shuning uchun keltirilgan sabab yolg‘iz o‘zi majmuini bermaydi — sinchkov talaba «Noto‘g‘ri» deb javob berishi mumkin. Ikkala shartni stemga kiritish kerak.",
+  "fix": {
+   "t": "F.T. ning 243-m. bo‘yicha legallashtirishi va 278⁹-m. 2-q. bo‘yicha yashirin mayningi Maxsus qismning turli moddalarida nazarda tutilgani va ikkalasi uchun ham sudlanmagani sababli jinoyatlar majmuini tashkil etadi.",
+   "iz": "To‘g‘ri: Maxsus qismning turli moddalarida nazarda tutilgan ikki qilmish, birortasi uchun sudlanmagan — jinoyatlar majmui (JK 33-m. 1-q.). Takrorlik (32-m.) aynan bir modda va qismni talab qiladi.",
+   "IZ2": "To‘g‘ri. JK 33-m. 1-q.: Maxsus qismning turli moddalarida nazarda tutilgan ikki yoki bir necha qilmish, birortasi uchun shaxs sudlanmagan bo‘lsa — jinoyatlar majmui. Ikki shart birga kerak: turli moddalar VA sudlanmaganlik.\nF.T.: 243-m. (legallashtirish, 5–10 yil — og‘ir) va 278⁹-m. 2-q. (yashirin mayning) — har xil moddalar, har xil maqsad va vaqt (m10e4), ilgari sudlanmagan.\nTakrorlik (JK 32-m. 1-q.) Maxsus qismning aynan bir moddasini (qismini) talab qiladi, retsidiv (34-m.) esa avvalgi sudlanganlikni. Natija: har bir jinoyat alohida malakalanadi, jazo 59-m. bo‘yicha tayinlanadi (243-m. og‘ir — 59-m. 3-q., faqat qo‘shish). Tuzoq: sudlanmaganlikning o‘zini majmui asosi deb bilish — u takrorlikda ham bor."
+  }
+ },
+ {
+  "id": "m10a_9",
+  "typ": "err",
+  "problem": [
+   "faktlar"
+  ],
+  "severity": "uslub",
+  "why": "IZ2 «03.02.2026 da legallashtirish (m10e4)» deydi, lekin m10e4 da legallashtirish sanasi yo‘q — faqat «Ikki qilmish har xil maqsadda, har xil vaqtda» va mayning 2025 yil noyabridan. Dalilga mos yozish kerak.",
+  "fix": {
+   "IZ2": "Xato bo‘lak — «takroran». To‘g‘risi: jinoyatlar majmui.\nJK 32-m. 1-q.: takrorlik — Maxsus qismning AYNAN BIR moddasida (qismida) nazarda tutilgan jinoyatlar (boshqa moddalar faqat Kodeksda alohida ko‘rsatilganda). 243-m. va 278⁹-m. uchun bunday maxsus ko‘rsatma yo‘q.\nJK 33-m. 1-q.: turli moddalardagi qilmishlar, birortasi uchun sudlanmagan — majmui.\nQolgan bo‘laklar to‘g‘ri: «turli moddalarda» — 243 va 278⁹; «turli vaqtda» — m10e4: «Ikki qilmish har xil maqsadda, har xil vaqtda» (mayning 2025 yil noyabridan); «sudlanmagan» — F.T. ilgari sudlanmagan."
+  }
+ },
+ {
+  "id": "m10d_6",
+  "typ": "sort",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "R.X. ning disklarga suiqasdi 2022 yilgi hukmga nisbatan xavfli retsidiv (34-m. 2-q.; m10d_3 da aynan shu kalit). Stemda ikki qilmish birga berilgan, lekin nimaning nimaga nisbati so‘ralayotgani aytilmagan — «Retsidiv (34-m.)» toifasi ham himoyalanadigan javob bo‘lib qoladi. Stem ikki YANGI qilmishning o‘zaro nisbatini so‘rashi kerak (33-m. 1-q. — majmui).",
+  "fix": {
+   "t": "R.X.: 03.02.2026 tunda sodir etilgan ikki yangi qilmishning o‘zaro nisbati — disklarga suiqasd va T.R. ga ehtiyotsizlik orqasida o‘rtacha og‘ir shikast (111-m. 1-q.)",
+   "iz": "Ikki turli moddadagi yangi qilmish, ular uchun sudlanmagan — majmui (JK 33-m. 1-q.); 111-m. ehtiyotsiz bo‘lgani uchun retsidiv hosil qilmaydi (34-m. 1-q.).",
+   "IZ2": "To‘g‘ri toifa — «Jinoyatlar majmui (33-m.)».\nMantiq zanjiri:\n1) Ikki yangi qilmish: disklarga suiqasd (169-m. 3-q. «a», 25-m. 2-q.) va T.R. ga ehtiyotsiz o‘rtacha og‘ir shikast (111-m. 1-q.).\n2) Moddalar turli, ikkalasi uchun ham R.X. hali sudlanmagan — JK 33-m. 1-q.: majmui.\n3) Retsidiv bu ikki qilmishning o‘zaro nisbati emas: u suiqasdning 2022 yilgi hukmga nisbati (m10d_3). 111-m. qilmishi esa ehtiyotsiz, 34-m. 1-q. qasddan yangi jinoyatni talab qiladi.\nTuzoq: bir tunda sodir etilgani «bitta jinoyat» degani emas — obyekt, shakl va moddalar har xil."
+  }
+ },
+ {
+  "id": "m10z_1",
+  "typ": "multi",
+  "problem": [
+   "faktlar"
+  ],
+  "severity": "uslub",
+  "why": "Stem F.T. ma’lumotlarini «Ekspertizaga ko‘ra» deb beradi va legallashtirishni «03.02.2026 da» deydi; m10e4 — ma’lumotnoma (ekspertiza emas) va unda legallashtirish sanasi yo‘q. Javobga ta’sir qilmaydi, lekin dalil bilan zid.",
+  "fix": {
+   "t": "Ma’lumotnoma va ekspertizaga ko‘ra F.T. 2025 yil noyabridan yashirin mayning (278⁹-m. 2-q.) bilan shug‘ullangan va boshqa vaqtda 2,1 mlrd so‘mni legallashtirgan (243-m.); P.O. esa SOYA_Ops tarkibida 18.12.2025 va 09.01.2026 dagi «sinov» o‘g‘riliklaridan keyin 03.02.2026 kechasi bitta niyat bilan 212 o‘tkazma qilgan. Ikkalasi ilgari sudlanmagan. Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "iz": "JK 33-m. 1-q. — F.T. majmui, har bir jinoyat uchun jazo tayinlanadi (59-m.); JK 32-m. 1-q. — sudlanmaganlik takrorlikning sharti, istisno emas; «sinov»lar va NurPay o‘g‘riligi guruh tarkibida — 169-m. 4-q., aynan bir modda va qism; 32-m. 3-q. — davomli jinoyat.",
+   "IZ2": "To‘g‘ri javoblar — A, C, D.\nA) F.T.: 243-m. va 278⁹-m. 2-q. — turli moddalar, sudlanmagan: majmui (JK 33-m. 1-q.).\nC) P.O.: «sinov»lar va NurPay — bir modda (169-m.), turli vaqt, sudlanmagan: takrorlik (JK 32-m. 1-q.).\nD) 212 o‘tkazma — davomli jinoyat (JK 32-m. 3-q.), ular o‘zaro takrorlik emas.\n✗ B) Majmuida har bir jinoyat uchun alohida jazo tayinlanib, so‘ng 59-m. bo‘yicha uzil-kesil jazo belgilanadi; «faqat og‘irrog‘i» degan qoida yo‘q.\n✗ E) Sudlanmaganlik takrorlikning SHARTI — u epizodlarni hisobdan chiqarmaydi, aksincha takrorlikni hosil qiladi."
+  }
+ },
+ {
+  "id": "m11b_2",
+  "typ": "mc",
+  "problem": [
+   "faktlar",
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "Kalit D «Sh.A. istisno qilingan toifalarga kirmaydi» deydi, lekin 45¹-m. 4-q. istisnolari: pensiya yoshi, 16 yoshgacha, homilador, 3 yoshgacha bolasi bor ayol, I VA II guruh nogironi, harbiy, chet el fuqarosi, doimiy yashamaydigan. m11e2 faqat «1-guruh nogironi emas» deydi (II guruh ochiq), yosh, jins va fuqarolik ham berilmagan; IZ2 esa «(m11e2)» ga tayanadi. Stemda barcha istisnolarni yopish kerak; m11e2 matnini ham «nogironligi yo‘q» qilib tuzatish tavsiya etiladi (dalil maydoni bu formatda yo‘q).",
+  "fix": {
+   "t": "Prokuror Sh.A. ga 400 soat majburiy jamoat ishlarini so‘ragan. Sh.A. — 23 yoshli erkak, O‘zbekiston fuqarosi, ishsiz, nogironligi yo‘q, harbiy xizmatchi emas. Faqat 45¹-m. talablari nuqtai nazaridan (sanksiyani hisobga olmay) bu taklifga to‘g‘ri baho qaysi?",
+   "iz": "JK 45¹-m.: 120–480 soat, kuniga 4 soatdan ko‘p emas; istisno toifalar — pensionerlar, 16 yoshgacha, homilador, 3 yoshgacha bolasi borlar, I–II guruh nogironlari, harbiylar, chet elliklar va doimiy yashamaydiganlar. Ishsizlik istisno emas.",
+   "IZ2": "To‘g‘ri javob — D. JK 45¹-m. 3-q.: MJI 120 soatdan 480 soatgacha — 400 soat doirada. 45¹-m. 4-q. istisnolari: pensiya yoshidagilar, 16 yoshgacha, homilador ayollar, 3 yoshgacha bolasi bor ayollar, I va II guruh nogironlari, harbiy xizmatchilar, chet el fuqarolari va doimiy yashamaydiganlar. Sh.A. — 23 yoshli erkak, O‘zbekiston fuqarosi, nogironligi yo‘q, harbiy emas: hech biriga kirmaydi. (Sanksiya alohida tekshiriladi — savol buni chetlab o‘tgan.)\n✗ A) 360 soat — umumiy chegara emas (169-m. 1-q. sanksiyasidagi raqam).\n✗ B) Ishsizlik istisno emas; 45¹-m. 1-q. ishlayotgan/o‘qiyotgan uchun faqat o‘tash vaqtini belgilaydi.\n✗ C) Kuniga 4 soatdan ko‘p emas, 8 soat emas."
+  }
+ },
+ {
+  "id": "m11d_0",
+  "typ": "sort",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "243-m. sanksiyasida faqat 5–10 yil OMQ bor; intizomiy qism 49-m. 2-q. bo‘yicha faqat 3 yilgacha OMQ o‘rniga qo‘llanadi. Demak taklif sanksiya doirasidan ham tashqarida — «C) sanksiya yoki 51-m. doirasidan tashqari» toifasi ham himoyalanadi. Stemga 57-m. qo‘llanganini kiritib (intizomiy qism OMQ dan yengilroq tur, 43-m. tartibi), sanksiya to‘sig‘ini olib tashlash kerak — shunda yagona to‘siq subyekt (43-m. 3-q., 49-m. 1-q.). m11d_4 dagi usul bilan bir xil.",
+  "fix": {
+   "t": "F.T. (zaxiradagi leytenant, harbiy xizmatchi emas) — sud 57-m. ni qo‘llab, 243-m. dagi OMQ o‘rniga yengilroq tur sifatida 1 yil intizomiy qismga jo‘natish",
+   "iz": "Faqat muddatli harbiy xizmatchiga (JK 49-m. 1-q., 43-m. 3-q.); 57-m. sanksiya to‘sig‘ini olib tashlaydi, lekin subyekt shartini emas.",
+   "IZ2": "To‘g‘ri toifa — «Mumkin emas: faqat harbiy xizmatchilarga».\nMantiq:\n1) Jazo turi: intizomiy qismga jo‘natish — JK 43-m. 3-q. bo‘yicha faqat harbiy xizmatchilarga, 49-m. 1-q. bo‘yicha aynan muddatli harbiy xizmatdagilarga.\n2) Sanksiya to‘siq emas: JK 57-m. sanksiyada yo‘q yengilroq turni tayinlashga ruxsat beradi, intizomiy qism esa OMQ dan yengil (43-m. tartibi). Muddat (1 yil) 49-m. 2-q. dagi 3 oy–1 yil ichida.\n3) Subyekt: F.T. — zaxiradagi leytenant, harbiy xizmatchi emas (m11e2). 57-m. jazo turining o‘z qo‘llanish shartlarini bekor qilmaydi.\nDemak, yagona to‘siq — shaxsning harbiy maqomi yo‘qligi. Unvon bilan bog‘liq yagona imkoniyat — 52-m. bo‘yicha qo‘shimcha jazo sifatida unvondan mahrum qilish."
+  }
+ },
+ {
+  "id": "m11d_1",
+  "typ": "sort",
+  "problem": [
+   "noaniq"
+  ],
+  "severity": "muhokamali",
+  "why": "Xizmat bo‘yicha cheklash 278¹-m. 2-q. sanksiyasida yo‘q — IZ2 ning o‘zi buni tan oladi, demak «C) sanksiya ... doirasidan tashqari» ham himoyalanadi. JK 47-m. 2-q. ijtimoiy xavfi katta bo‘lmagan jinoyat uchun AT o‘rniga xizmat bo‘yicha cheklashni qo‘llashga ruxsat beradi — stemda shunga tayanilsa, sanksiya to‘sig‘i yo‘qoladi va yagona to‘siq subyekt (47-m. 1-q., 43-m. 3-q.) qoladi.",
+  "fix": {
+   "t": "D.R. (bosh buxgalter, harbiy xizmatchi emas) — sud 47-m. 2-q. ga tayanib, AT o‘rniga 1 yil xizmat bo‘yicha cheklash",
+   "iz": "Xizmat bo‘yicha cheklash faqat kontrakt bo‘yicha harbiy xizmatchiga (JK 47-m. 1-q., 43-m. 3-q.); 47-m. 2-q. dagi almashtirish ham faqat shu subyektga.",
+   "IZ2": "To‘g‘ri toifa — «Mumkin emas: faqat harbiy xizmatchilarga».\nMantiq:\n1) Jazo turi: xizmat bo‘yicha cheklash — JK 47-m. 1-q.: kontrakt bo‘yicha harbiy xizmatni o‘tayotgan harbiy xizmatchining pul ta’minotidan 10–30 foiz ushlab qolish; 43-m. 3-q. — faqat harbiy xizmatchilarga.\n2) Sanksiya to‘siq emas: 47-m. 2-q. ijtimoiy xavfi katta bo‘lmagan jinoyat uchun AT o‘rniga shu muddatga xizmat bo‘yicha cheklashni qo‘llashga ruxsat beradi; 278¹-m. 2-q. da AT bor.\n3) Subyekt: D.R. — bosh buxgalter, fuqarolik xodimi. Harbiy xizmatchi bo‘lmagan shaxsga bu tur umuman qo‘llanmaydi.\nFuqarolik xodimi uchun o‘xshash jazo — axloq tuzatish ishlari (46-m.), u sanksiyada bor."
+  }
+ },
+ {
+  "id": "m12d_4",
+  "typ": "sort",
+  "problem": [
+   "noaniq",
+   "iqtibos"
+  ],
+  "severity": "muhokamali",
+  "why": "JK 56-m. oxirgi qismi «Ushbu holatlar» — ya’ni 56-m. 1-q. ro‘yxatidagi holatlar — tarkib belgisi bo‘lsa hisobga olinmasligini aytadi. «Juda ko‘p miqdor» 56-m. 1-q. ro‘yxatida umuman yo‘q (IZ2 ham tan oladi), shuning uchun matnga ko‘ra aniqroq asos 56-m. 3-q. — «D) Og‘irlashtiruvchi deb topish mumkin emas» toifasi ham himoyalanadi. Ro‘yxatda BOR va ayni paytda tarkib belgisi bo‘lgan holatni olish kerak: uyushgan guruh (56-m. 1-q. «m») — 169-m. 4-q. «v» belgisi.",
+  "fix": {
+   "t": "Prokuror: P.O. o‘g‘rilikni uyushgan guruh tarkibida sodir etgan (56-m. «m»), qilmish esa 169-m. 4-q. «v» bo‘yicha malakalangan",
+   "iz": "Uyushgan guruh 56-m. 1-q. «m» da bor, lekin 169-m. 4-q. «v» da malaka belgisi — jazo tayinlashda qayta hisobga olinmaydi (JK 56-m. oxirgi qismi).",
+   "IZ2": "To‘g‘ri toifa — «Hisobga olinmaydi: tarkibning zaruriy belgisi».\nMantiq:\n1) Holat 56-m. 1-q. ro‘yxatida bor — «m»: bir guruh shaxslar tomonidan oldindan til biriktirib yoki uyushgan guruh yoxud jinoiy uyushma tomonidan.\n2) Lekin qilmish 169-m. 4-q. «v» (uyushgan guruh tomonidan) bo‘yicha malakalangan — bu belgi sanksiyani 8–15 yilga ko‘targan.\n3) JK 56-m. oxirgi qismi: ro‘yxatdagi holat tarkibning zaruriy belgisi sifatida nazarda tutilgan bo‘lsa, jazo tayinlashda hisobga olinmaydi.\nNega «56-m. 3-q.» toifasi emas: holat ro‘yxatda bor, uni topish taqiqlanmagan — u malaka belgisi bo‘lgani uchun chiqariladi. Taqqoslang: «juda ko‘p miqdor» ro‘yxatda umuman yo‘q (56-m. 3-q.)."
+  }
+ },
+ {
+  "id": "m13b_4",
+  "typ": "mc",
+  "problem": [
+   "faktlar"
+  ],
+  "severity": "muhokamali",
+  "why": "Savol faraz deb belgilanmagan, P.O. 67-m. bo‘yicha ozod qilingan va 01.10.2026 da majburlov qo‘llangan deydi. m14e1 esa P.O. ga 25.09.2026 da 12 yil OMQ tayinlanganini ko‘rsatadi (m13c_6 ham shu hukmga tayanadi). m13e4 ga ko‘ra P.O. iyuldan beri o‘z harakatlarining ahamiyatini anglay olmaydi. JK 67-m. 1-q. bo‘yicha bunday shaxs «javobgarlikdan ozod qilinadi», shuning uchun 25.09.2026 dagi hukm syujetga zid. Minimal tuzatish: bu stemni «Faraz:» bilan boshlash. Egasi qaror qilishi kerak: m13e4 ni «kazus sharti/faraz» deb belgilash yoki m14e1 dagi P.O. hukmini izohlash.",
+  "fix": {
+   "t": "Faraz: P.O. qilmishi — 169-m. 4-q. (o‘ta og‘ir), 03.02.2026. U hukmgacha ruhiy kasallikka chalinib, 67-m. bo‘yicha ozod qilindi; sud 01.10.2026 da unga tibbiy yo‘sindagi majburlov chorasini qo‘lladi. Qaysi sanagacha tuzalsa, u javobgarlikka tortiladi?",
+   "iz": "Tuzalgan shaxs 64-m. muddatlari o‘tmagan bo‘lsa javobgarlikka tortiladi, muddat tibbiy majburlov qo‘llangan kundan hisoblanadi (JK 67-m. 3-q.). O‘ta og‘ir jinoyat — o‘n to‘rt yil (JK 64-m. 1-q. «g»).",
+   "IZ2": "JK 67-m. 3-q.: kasallik tufayli ozod qilingan shaxs 64-m. muddatlari o‘tmasdan tuzalsa, javobgarlikka tortiladi; bu holda muddat sud tibbiy majburlov chorasini qo‘llagan kundan hisoblanadi. 169-m. 4-q. — o‘ta og‘ir jinoyat, muddat o‘n to‘rt yil (64-m. 1-q. «g»): 01.10.2026 + 14 = 01.10.2040.\n✗ A) Hisob boshi noto‘g‘ri — jinoyat kuni emas, majburlov qo‘llangan kun.\n✗ B) Sakkiz yil — og‘ir jinoyat uchun («v»).\n✗ D) 25 yil — 64-m. 5-q. dagi mutlaq chegara, asosiy muddat emas."
+  }
+ },
+ {
+  "id": "m13c_7",
+  "typ": "multi",
+  "problem": [
+   "iqtibos",
+   "uslub"
+  ],
+  "severity": "uslub",
+  "why": "iz va IZ2 JK 15-m. 2-q. matniga «yoki bunday jazo umuman yo‘q» degan so‘zlarni qo‘shib iqtibos qiladi. Matnda bunday ibora yo‘q: «qasddan sodir etilib, qonunda uch yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish tarzidagi jazo nazarda tutilgan jinoyatlar». Kalit to‘g‘ri, faqat iqtibos tuzatiladi: OMQ yo‘q sanksiya uch yillik chegaradan oshmaydi.",
+  "fix": {
+   "iz": "JK 15-m. 2-q.: qasddan sodir etilib, uch yildan ko‘p bo‘lmagan ozodlikdan mahrum qilish nazarda tutilgan jinoyat — ijtimoiy xavfi katta bo‘lmagan; sanksiyada OMQ umuman yo‘q qilmish ham bu chegaradan oshmaydi. Muddat ikki yil (JK 64-m. 1-q. «a»). 169-m. 3-q. va 243-m. — og‘ir, sakkiz yil.",
+   "IZ2": "JK 15-m. 2-q.: qasddan sodir etilib, qonunda uch yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish nazarda tutilgan jinoyatlar — ijtimoiy xavfi katta bo‘lmagan; muddat ikki yil (64-m. 1-q. «a»). 278⁴-m. 1-q. — ikki yilgacha OMQ. 107-m. va 278¹-m. 2-q. sanksiyasida OMQ umuman yo‘q (jarima, majburiy jamoat ishlari, axloq tuzatish ishlari) — uch yillik chegaradan oshmaydi, demak ular ham shu toifada.\n✗ A) 169-m. 3-q. (5–8 yil) — og‘ir jinoyat, muddat sakkiz yil.\n✗ C) 243-m. (5–10 yil) — og‘ir jinoyat, muddat sakkiz yil."
+  }
+ },
+ {
+  "id": "m14a_2",
+  "typ": "tf",
+  "problem": [
+   "noaniq",
+   "iqtibos"
+  ],
+  "severity": "muhokamali",
+  "why": "Stemdagi asos («retsidivistlardan u faqat o‘ta xavfli retsidivistni sanaydi») 73-m. 4-q. ga to‘liq mos emas. 4-q. «g» bandi (2026-yil tahriri) ham «takroran yoki xavfli retsidivist tomonidan yoxud juda ko‘p miqdorda pora olish»ni sanaydi. Diqqatli talaba shu sababli «Noto‘g‘ri»ni tanlashi mumkin. Asosni «b» band va o‘g‘rilikning 4-q. da yo‘qligi bilan aniqlashtirish kerak.",
+  "fix": {
+   "t": "R.X. o‘g‘rilik (169-m. 3-q.) uchun xavfli retsidiv bilan 4 yilga hukm qilingan. 73-m. 4-q. uni muddatidan ilgari shartli ozod qilishdan chiqarmaydi: «b» bandi faqat o‘ta xavfli retsidivistni sanaydi, o‘g‘rilik esa 4-q. ning boshqa bandlarida yo‘q.",
+   "iz": "To‘g‘ri. 73-m. 4-q. «b» faqat o‘ta xavfli retsidivistni chiqaradi; o‘g‘rilik 4-q. ning boshqa bandlarida ham yo‘q. R.X. ga 3-q. «b» qo‘llanadi: kamida uchdan ikki qism (JK 73-m. 3-q. «b», 4-q.).",
+   "IZ2": "To‘g‘ri. 73-m. 4-q. muddatidan ilgari shartli ozod qilish qo‘llanmaydigan shaxslarni sanaydi. «b» bandida faqat o‘ta xavfli retsidivist bor. Xavfli retsidivist faqat «g» bandida (2026-yil tahriri) va faqat pora bilan bog‘liq jinoyatlar uchun tilga olinadi; o‘g‘rilik 4-q. ning hech bir bandida yo‘q.\nR.X. uchun ulush 73-m. 3-q. «b» bo‘yicha: joriy jinoyat og‘ir (169-m. 3-q.) va u ilgari qasddan jinoyat uchun ozodlikdan mahrum qilingan — kamida uchdan ikki qism, ya’ni 4 yildan 2 yil 8 oy. Bundan tashqari 73-m. 2-q. talablari (tartib-qoida, mehnatga halol munosabat) bajarilishi kerak."
+  }
+ },
+ {
+  "id": "m14a_5",
+  "typ": "err",
+  "problem": [
+   "eskirgan"
+  ],
+  "severity": "uslub",
+  "why": "74-m. 3-q. «v» 2024-yil 7-avgustdagi O‘RQ-938 tahririda (o‘ta og‘ir — uchdan ikki). Kalit aynan «v» bandga tayanadi, shuning uchun tahrir belgisi qo‘yilishi kerak.",
+  "fix": {
+   "iz": "R.X. ilgari qasddan jinoyat uchun ozodlikdan mahrum qilingan va joriy jinoyati og‘ir — bu 74-m. 3-q. «b» (kamida yarmi); «v» — o‘ta og‘ir jinoyat, uchdan ikki (JK 74-m. 2–3-q., «v» — 2024-yil tahriri)."
+  }
+ },
+ {
+  "id": "m14b_1",
+  "typ": "mc",
+  "problem": [
+   "uslub"
+  ],
+  "severity": "uslub",
+  "why": "iz da ruscha «UDO» qisqartmasi bor, JK atamasi — «muddatidan ilgari shartli ozod qilish».",
+  "fix": {
+   "iz": "Og‘ir jinoyat — kamida uchdan ikki qism (JK 73-m. 3-q. «b»): 84 oyning 2/3 = 56 oy = 4 yil 8 oy; o‘talgan 3 yil, qolgani 1 yil 8 oy. Yarmi — 74-m. 3-q. «b» (almashtirish) uchun, shartli ozod qilish uchun emas."
+  }
+ },
+ {
+  "id": "m14z_0",
+  "typ": "mc",
+  "problem": [
+   "uslub"
+  ],
+  "severity": "uslub",
+  "why": "iz da ruscha «UDO» qisqartmasi bor, JK atamasi — «muddatidan ilgari shartli ozod qilish».",
+  "fix": {
+   "iz": "Og‘ir jinoyat — uchdan ikki: 4 yil 8 oy (JK 73-m. 3-q. «b»); almashtirish uchun yarmi — 3 yil 6 oy (JK 74-m. 3-q. «b»); 3 yil ikkalasiga ham yetmaydi. Og‘ir jinoyat shartli ozod qilishni istisno qilmaydi (JK 73-m. 4-q.)."
+  }
+ },
+ {
+  "id": "m14z_3",
+  "typ": "mc",
+  "problem": [
+   "iqtibos"
+  ],
+  "severity": "uslub",
+  "why": "iz da «73-m. 4-q. faqat o‘ta xavfli retsidivistni chiqaradi» deyilgan. 4-q. «g» (2026-yil tahriri) xavfli retsidivistni ham pora jinoyatlari uchun sanaydi. To‘g‘ri ifoda — «4-q. «b» faqat o‘ta xavfli retsidivistni sanaydi».",
+  "fix": {
+   "iz": "Shartli ozod qilish faqat tartib-qoida talablarini bajargan va mehnatga halol munosabatdagi mahkumga qo‘llanadi (JK 73-m. 2-q.). Ulush (32 oy) yetgan, lekin 2-q. sharti yo‘q. 73-m. 4-q. «b» faqat o‘ta xavfli retsidivistni chiqaradi."
+  }
+ },
+ {
+  "id": "m15a_9",
+  "typ": "err",
+  "problem": [
+   "eskirgan"
+  ],
+  "severity": "uslub",
+  "why": "17-m. 3-q. (18 yosh ro‘yxati) 2026-yil 11-iyundagi O‘RQ-1151 tahririda. IZ2 shu ro‘yxatni sanaydi, shuning uchun tahrir belgisi qo‘yilishi kerak.",
+  "fix": {
+   "IZ2": "Xato bo‘lak — «18 yoshdan». 278⁴-m. 17-m. 2-q. (14 yosh) ro‘yxatida yo‘q, lekin 17-m. 3-q. (18 yosh; 2026-yil tahriri) ro‘yxatida ham yo‘q (u yerda 122, 123, 205–210, 279–302-m. va boshqalar). Demak umumiy qoida — 16 yosh (17-m. 1-q.).\nQolgan bo‘laklar to‘g‘ri: 169-m. 17-m. 2-q. ro‘yxatida bor, javobgarlik 14 yoshdan.\nXulosa: 2-q. ro‘yxatida yo‘qligi avtomatik ravishda «18 yosh» degani emas."
+  }
+ },
+ {
+  "id": "m15b_2",
+  "typ": "mc",
+  "problem": [
+   "eskirgan"
+  ],
+  "severity": "uslub",
+  "why": "C variantini rad etish 17-m. 3-q. ga tayanadi. Bu qism 2026-yil 11-iyundagi O‘RQ-1151 tahririda, belgi yo‘q.",
+  "fix": {
+   "iz": "278⁴-m. 17-m. 2-q. ro‘yxatida yo‘q — umumiy yosh 16 (JK 17-m. 1-q.). 17-m. 3-q. (18 yosh; 2026-yil tahriri) faqat 279–302-m. va boshqa sanalgan moddalarga; 278⁴-m. u yerda ham yo‘q."
+  }
+ },
+ {
+  "id": "m15d_6",
+  "typ": "sort",
+  "problem": [
+   "izoh"
+  ],
+  "severity": "uslub",
+  "why": "Bu element F.T. haqida, lekin IZ2 ning ikkinchi xatboshisi («Nega bu yerda B.S. emas…») shu holatga aloqasiz, B.S. ga oid 77-m. 6-q. mulohazasini keltiradi. Uni olib tashlash yoki F.T. ga oid izoh bilan almashtirish kerak.",
+  "fix": {
+   "IZ2": "F.T. ga (faraz) faqat 278⁹-m. 2-q. (yashirin mayning) bo‘yicha 1 yil ozodlikni cheklash tayinlangan — sanksiyada ikki yilgacha ozodlikni cheklash bor. Sudlanganlikning tugallanish muddatini jinoyat toifasi emas, tayinlangan jazo turi belgilaydi: JK 78-m. «g» — ozodlikni cheklash o‘talganidan keyin ikki yil; muddat jazo o‘talgan kundan hisoblanadi (80-m. 1-q.).\nTuzoq: ozodlikni cheklashni 1 yillik muddat tufayli axloq tuzatish ishlari shkalasi («v» — 1 yil) bilan adashtirish."
+  }
+ }
+]

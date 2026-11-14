@@ -1,0 +1,887 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Davlat shartnoma majburiyligiga roziligini qaysi usulda bildirmoqda?",
+    "cats": [
+     "Ratifikatsiya",
+     "Qo‘shilish",
+     "Imzo orqali rozilik",
+     "Hujjatlar almashish"
+    ],
+    "cards": [
+     {
+      "t": "A davlati parlamenti shartnomani qonun bilan ma’qulladi, prezident yorliqni rasmiylashtirib depozitariyga topshirdi.",
+      "c": 0,
+      "e": "Parlament qonuni va yorliqni topshirish — ratifikatsiya; ko‘p tomonlama shartnomada yorliq depozitariyga topshirilgach jarayon yakunlanadi.",
+      "s": "1969-y. Vena konvensiyasi 14-m.; 1969-y. Vena konvensiyasi 16-m."
+     },
+     {
+      "t": "B davlati konvensiya matnini ishlab chiqishda qatnashmagan; u kuchga kirgach, ishtirokchi bo‘lish hujjatini BMT Bosh kotibiga topshirdi.",
+      "c": 1,
+      "e": "Boshqalar tuzgan shartnomaga keyinroq ishtirokchi bo‘lish — qo‘shilish; bu imkoniyat shartnomada nazarda tutiladi yoki ishtirokchilar kelishib oladi.",
+      "s": "1969-y. Vena konvensiyasi 15-m."
+     },
+     {
+      "t": "C va D davlatlari hukumat boshliqlari bitim ostiga qo‘l qo‘ydi; matnda bitim shu kundan majburiy bo‘lishi aytilgan.",
+      "c": 2,
+      "e": "Shartnoma imzoga majburiy kuch berishni nazarda tutsa, imzo rozilik ifodasidir; hukumat boshlig‘i vakolat hujjatisiz harakat qiladi.",
+      "s": "1969-y. Vena konvensiyasi 12-m.; 1969-y. Vena konvensiyasi 7-m."
+     },
+     {
+      "t": "E va F tashqi ishlar vazirliklari bir xil matndagi diplomatik xatlar yo‘llashdi; kelishuv javob xati olingan kundan kuchga kiradi.",
+      "c": 3,
+      "e": "Shartnomani tashkil etuvchi hujjatlar (notalar) almashish — alohida rozilik usuli, agar hujjatlarda almashishga shunday kuch berilgan bo‘lsa.",
+      "s": "1969-y. Vena konvensiyasi 13-m."
+     },
+     {
+      "t": "G davlati kuchdagi ko‘p tomonlama konvensiyani imzolamagan, ammo undagi ochiq ishtirok qoidasi asosida uning ishtirokchisiga aylandi.",
+      "c": 1,
+      "e": "Imzolamagan davlatning keyinchalik shartnoma ishtirokchisiga aylanishi qo‘shilish orqali yuz beradi.",
+      "s": "1969-y. Vena konvensiyasi 15-m."
+     },
+     {
+      "t": "H va I davlatlari parlamentlari ikki tomonlama shartnomani ma’qulladi; davlat rahbarlari rasmiylashtirgan yorliqlar almashildi.",
+      "c": 0,
+      "e": "Ikki tomonlama shartnomada ratifikatsiya yorliqlari almashilgach jarayon yakunlanadi; bu notalar almashish usulidan farq qiladi.",
+      "s": "1969-y. Vena konvensiyasi 16-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoidani 1969-yilgi Vena konvensiyasi moddasi bilan moslang",
+    "pairs": [
+     [
+      "Matnni imzo, ad referendum imzo yoki parafirovaniya bilan autentik qilish",
+      "10-modda"
+     ],
+     [
+      "Rozilik imzo, ratifikatsiya, qo‘shilish va boshqa usulda bildiriladi",
+      "11-modda"
+     ],
+     [
+      "Asl matnni saqlash, nusxalarni tarqatish, ishtirokchilarni xabardor qilish",
+      "77-modda"
+     ],
+     [
+      "Kuchga kirgan shartnoma ro‘yxatga olish uchun BMT Kotibiyatiga yuboriladi",
+      "80-modda"
+     ]
+    ],
+    "e": "10-modda matn autentikligini, 11-modda rozilik usullarini, 77-modda depozitariy funksiyalarini, 80-modda shartnomalarni ro‘yxatga olish va e’lon qilishni tartibga soladi.",
+    "s": ""
+   },
+   {
+    "title": "Harakatni u rasmiylashtiriladigan hujjat bilan moslang",
+    "pairs": [
+     [
+      "Vazir bo‘lmagan delegat davlat nomidan muzokara huquqini tasdiqlaydi",
+      "Vakolat hujjati"
+     ],
+     [
+      "Parlament qonuni asosida davlat rahbari imzolab, depozitariyga beriladi",
+      "Ratifikatsiya yorlig‘i"
+     ],
+     [
+      "Davlat boshqa ishtirokchi bergan ogovorkaga rozi emasligini bildiradi",
+      "Ogovorkaga e’tiroz"
+     ],
+     [
+      "Davlat ilgari bergan ogovorkasidan voz kechganini ma’lum qiladi",
+      "Ogovorkani qaytarib olish xabarnomasi"
+     ]
+    ],
+    "e": "Lavozimiga ko‘ra vakil bo‘lmagan shaxs vakolat hujjati taqdim etadi; ratifikatsiya yorliq bilan rasmiylashadi; e’tiroz va ogovorkani qaytarib olish yozma shaklda bildiriladi.",
+    "s": "1969-y. Vena konvensiyasi 7-m.; 1969-y. Vena konvensiyasi 23-m."
+   }
+  ],
+  "duel": [
+   {
+    "q": "Qoidaga ko‘ra davlat nomidan shartnomaga qo‘shilishni qaysi organlar amalga oshiradi?",
+    "o": [
+     "Ratifikatsiya qiluvchi yoki tasdiqlovchi organ",
+     "Depozitariy vazifasini bajaruvchi davlat organlari",
+     "BMT Bosh kotibi ruxsat bergan milliy organ",
+     "Faqat davlatning oliy sud hokimiyati organi"
+    ],
+    "c": 0,
+    "e": "Qo‘shilish ham majburiylikka rozilik akti bo‘lgani uchun uni odatda ratifikatsiya yoki tasdiqlash bilan shug‘ullanadigan organlar amalga oshiradi.",
+    "s": ""
+   },
+   {
+    "q": "Ko‘p tomonlama shartnoma xalqaro konferensiyada qabul qilinsa, odatda kim depozitariy etib tayinlanadi?",
+    "o": [
+     "Konferensiya o‘tkazilgan davlat",
+     "Eng ko‘p aholiga ega ishtirokchi davlat",
+     "Birinchi bo‘lib ratifikatsiya qilgan davlat",
+     "Xalqaro Sud Raisi"
+    ],
+    "c": 0,
+    "e": "Depozitariyni muzokara ishtirokchilari belgilaydi: odatda konferensiya o‘tgan davlat, tashkilot doirasidagi shartnomada esa tashkilotning vakolatli organi.",
+    "s": "1969-y. Vena konvensiyasi 76-m."
+   },
+   {
+    "q": "Tomonlar shartnomani dastlabki tarzda (parafirovaniya, ad referendum) imzolashni qachon tanlaydi?",
+    "o": [
+     "Biror shart bajarilishini zarur deb bilganda",
+     "Shartnoma darhol kuchga kirishi kerak bo‘lganda",
+     "Shartnoma og‘zaki shaklda tuzilgan hollarda",
+     "Depozitariy hali tayinlanmagan holatlarda"
+    ],
+    "c": 0,
+    "e": "Dastlabki imzolash tomonlar biron-bir shart (masalan, vakolatli organ tasdig‘i) bajarilishini zarur deb hisoblaganda qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "Ogovorka shartnomaning barcha ishtirokchilari tomonidan qabul qilinishi qachon talab etiladi?",
+    "o": [
+     "Ishtirokchilar kam va shartnoma yaxlit qo‘llanishi shart",
+     "Ogovorka qo‘shilishda emas, imzoda berilganda",
+     "Ogovorkani davlat rahbari emas, vazir bildirsa",
+     "Shartnoma BMT Kotibiyatida ro‘yxatdan o‘tgan bo‘lsa"
+    ],
+    "c": 0,
+    "e": "Ishtirokchilar soni cheklangan va obyekt-maqsaddan shartnomaning barchaga to‘liq qo‘llanishi zarurligi ko‘rinsa, ogovorka hammaning roziligini talab qiladi.",
+    "s": "1969-y. Vena konvensiyasi 20-m. 2-b."
+   },
+   {
+    "q": "Ikki tomonlama shartnomani tayyorlashda vakillarning vakolat hujjatlari bilan odatda nima qilinadi?",
+    "o": [
+     "Tomonlar o‘rtasida o‘zaro almashinadi",
+     "Depozitariyga saqlash uchun topshiriladi",
+     "BMT Kotibiyatida ro‘yxatdan o‘tkaziladi",
+     "Parlament tomonidan ratifikatsiya qilinadi"
+    ],
+    "c": 0,
+    "e": "Ikki tomonlama shartnomada vakolatlar o‘zaro almashinadi, ko‘p tomonlama shartnomalarni tayyorlashda esa tekshirish uchun taqdim etiladi.",
+    "s": ""
+   },
+   {
+    "q": "Xalqaro konferensiyada shartnoma matni, boshqacha qoida belgilanmagan bo‘lsa, qanday ko‘pchilik bilan qabul qilinadi?",
+    "o": [
+     "Hozir bo‘lib, ovoz berganlarning 2/3 qismi",
+     "Barcha qatnashchilarning oddiy ko‘pchiligi",
+     "Barcha davlatlarning bir ovozdan roziligi",
+     "Xavfsizlik Kengashi doimiy a’zolari roziligi"
+    ],
+    "c": 0,
+    "e": "Konferensiyada matn hozir bo‘lgan va ovoz berayotgan davlatlarning uchdan ikki qismi ovozi bilan qabul qilinadi, agar shu ko‘pchilik boshqa qoida belgilamasa.",
+    "s": "1969-y. Vena konvensiyasi 9-m. 2-b."
+   },
+   {
+    "q": "Fakultativ bayonot bergan davlatlar o‘rtasida qaysi nizo Xalqaro Sudning majburiy yurisdiksiyasiga kiradi?",
+    "o": [
+     "Shartnomani talqin qilish bo‘yicha nizo",
+     "Ichki konstitutsiyaviy vakolatlar nizosi",
+     "Xususiy firmalar o‘rtasidagi savdo nizosi",
+     "Parlament saylovi natijasi bo‘yicha nizo"
+    ],
+    "c": 0,
+    "e": "Statut sanab o‘tgan huquqiy nizolar qatorida shartnoma talqini, xalqaro huquq masalalari, majburiyat buzilishi fakti va kompensatsiya bor; ro‘yxat to‘liq emas.",
+    "s": "Xalqaro Sud Statuti 36-m. 2-b."
+   },
+   {
+    "q": "Parlament ratifikatsiya to‘g‘risida qonun qabul qilgach, ratifikatsiya yorlig‘ini kim imzolaydi?",
+    "o": [
+     "Davlat rahbari",
+     "Parlament spikeri",
+     "Shartnoma depozitariysi",
+     "Konstitutsiyaviy sud raisi"
+    ],
+    "c": 0,
+    "e": "Ratifikatsiya to‘g‘risidagi hujjat asosida yorliqni davlat rahbari imzolaydi; so‘ng yorliqlar almashiladi yoki depozitariyga topshiriladi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Shartnomalar huquqi to‘g‘risidagi 1986-yilgi Vena konvensiyasi qaysi kuni qabul qilingan?",
+    "o": [
+     "21-mart",
+     "23-may",
+     "23-avgust",
+     "8-aprel"
+    ],
+    "e": "1986-yil 21-martda qabul qilingan; 23-may — 1969-yilgi, 23-avgust — 1978-yilgi, 8-aprel — 1983-yilgi Vena konvensiyalari sanasi.",
+    "s": ""
+   },
+   {
+    "q": "Ko‘p tomonlama shartnomaga quyidagilardan qaysi biri depozitariy bo‘la olmaydi?",
+    "o": [
+     "Xususiy bank",
+     "Bir yoki bir necha davlat",
+     "Xalqaro tashkilot",
+     "Tashkilotning bosh mansabdor shaxsi"
+    ],
+    "e": "Depozitariy etib davlat (bir nechtasi ham), xalqaro tashkilot yoki uning bosh ijrochi mansabdor shaxsi tayinlanadi; xususiy shaxs bu vazifani bajarmaydi.",
+    "s": "1969-yilgi Vena konvensiyasi 76-m."
+   },
+   {
+    "q": "1969-yilgi Vena konvensiyasida «ogovorka» atamasining ta’rifi qaysi moddada berilgan?",
+    "o": [
+     "2-modda",
+     "19-modda",
+     "21-modda",
+     "23-modda"
+    ],
+    "e": "Ta’rif 2-modda 1-band «d» kichik bandida; 19–23-moddalar ogovorkani berish, qabul qilish va oqibatlarini tartibga soladi.",
+    "s": ""
+   },
+   {
+    "q": "Shartnoma kuchga kirgunga qadar, u yoki tomonlar kelishuvi shuni nazarda tutsa, qanday qo‘llanishi mumkin?",
+    "o": [
+     "Muvaqqat tarzda",
+     "Orqaga qaytuvchi kuch bilan",
+     "Faqat depozitariy ruxsati bilan",
+     "Faqat sud qarori asosida"
+    ],
+    "e": "Shartnoma yoki uning bir qismi kuchga kirgunga qadar, shartnomada nazarda tutilgan yoki tomonlar kelishgan bo‘lsa, muvaqqat qo‘llanishi mumkin.",
+    "s": "1969-yilgi Vena konvensiyasi 25-m."
+   },
+   {
+    "q": "Shartnomani bajarish uchun zarur obyekt butunlay va doimiy yo‘qolsa, ishtirokchi qaysi asosga tayanadi?",
+    "o": [
+     "Bajarishning imkonsizligi",
+     "Holatlarning tub o‘zgarishi",
+     "Shartnomaning jiddiy buzilishi",
+     "Diplomatik aloqalar uzilishi"
+    ],
+    "e": "Bajarish uchun zarur obyekt doimiy yo‘qolishi natijasidagi imkonsizlik shartnomani tugatish yoki amalini to‘xtatish asosi bo‘ladi.",
+    "s": "1969-yilgi Vena konvensiyasi 61-m."
+   },
+   {
+    "q": "Umumiy qoidaga ko‘ra shartnomaga o‘zgartirish qanday kiritiladi?",
+    "o": [
+     "Ishtirokchilar kelishuvi bilan",
+     "Depozitariy qarori bilan",
+     "BMT Bosh kotibi ruxsati bilan",
+     "Bir tomonlama bildirishnoma bilan"
+    ],
+    "e": "Shartnomaga o‘zgartirish ishtirokchilarning kelishuvi asosida kiritiladi; depozitariy yoki bir tomonning harakati bunga asos bo‘lmaydi.",
+    "s": "1969-yilgi Vena konvensiyasi 39-m."
+   },
+   {
+    "q": "Xalqaro tashkilot organiga akkreditatsiya qilingan vakil vakolat hujjatisiz qaysi harakatni bajara oladi?",
+    "o": [
+     "Shu organda matnni qabul qilish",
+     "Shartnomani ratifikatsiya qilish",
+     "Ogovorkani bekor qilish",
+     "Har qanday shartnomani imzolash"
+    ],
+    "e": "Bunday vakil faqat o‘zi akkreditatsiya qilingan konferensiya yoki tashkilot organida shartnoma matnini qabul qilish uchun davlat vakili hisoblanadi.",
+    "s": "1969-yilgi Vena konvensiyasi 7-m. 2-b."
+   },
+   {
+    "q": "Ogovorka, uni aniq qabul qilish va unga e’tiroz qanday shaklda bildirilishi lozim?",
+    "o": [
+     "Yozma shaklda",
+     "Og‘zaki bayonot bilan",
+     "Istalgan shaklda",
+     "Faqat notarial tasdiq bilan"
+    ],
+    "e": "Ogovorka, uni aniq qabul qilish va e’tiroz yozma tuziladi hamda ishtirokchilarga va ishtirokchi bo‘lish huquqiga ega davlatlarga yetkaziladi.",
+    "s": "1969-yilgi Vena konvensiyasi 23-m."
+   },
+   {
+    "q": "Boshqacha niyat aniqlanmasa, shartnoma ishtirokchi uchun qaysi hududga nisbatan majburiy?",
+    "o": [
+     "Uning butun hududiga",
+     "Faqat poytaxtiga",
+     "Faqat chegara hududlariga",
+     "Depozitariy belgilagan qismiga"
+    ],
+    "e": "Shartnomadan boshqacha niyat anglashilmasa yoki boshqacha belgilanmagan bo‘lsa, u har bir ishtirokchi uchun uning butun hududiga nisbatan majburiy.",
+    "s": "1969-yilgi Vena konvensiyasi 29-m."
+   },
+   {
+    "q": "Bir masala bo‘yicha ketma-ket ikki shartnoma tuzgan ishtirokchilar bir xil bo‘lsa, qaysi biri ustun?",
+    "o": [
+     "Keyingi shartnoma",
+     "Avvalgi shartnoma",
+     "Depozitariy tanlagan shartnoma",
+     "Ko‘proq moddali shartnoma"
+    ],
+    "e": "Ishtirokchilar bir xil bo‘lsa, avvalgi shartnoma faqat keyingisiga mos keladigan qismida qo‘llanadi, ya’ni keyingi shartnoma ustun turadi.",
+    "s": "1969-yilgi Vena konvensiyasi 30-m. 3-b."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Shartnomani ishtirokchilar doirasi bo‘yicha turi bilan moslang",
+    "pairs": [
+     [
+      "Faqat ikki davlat imzolagan chegara to‘g‘risidagi bitim",
+      "Ikki tomonlama shartnoma"
+     ],
+     [
+      "Dunyoning barcha davlatlari ishtirokiga ochiq konvensiya",
+      "Universal shartnoma"
+     ],
+     [
+      "Faqat bir qit’a davlatlari o‘rtasidagi hamkorlik bitimi",
+      "Mintaqaviy shartnoma"
+     ]
+    ]
+   },
+   {
+    "title": "Shartnoma amali tugashining asosini moslang",
+    "pairs": [
+     [
+      "Barcha ishtirokchilar shartnomani tugatishga kelishdi",
+      "Ishtirokchilar roziligi"
+     ],
+     [
+      "Shartnomada belgilangan o‘n yillik amal muddati o‘tdi",
+      "Muddatning tugashi"
+     ],
+     [
+      "Ishtirokchi shartnoma nazarda tutgan tartibda undan chiqdi",
+      "Denonsatsiya"
+     ]
+    ]
+   },
+   {
+    "title": "Shartnoma tarkibiy qismini mazmuni bilan moslang",
+    "pairs": [
+     [
+      "Tomonlar maqsadi va tuzish sabablari bayon etilgan kirish",
+      "Preambula"
+     ],
+     [
+      "Kuchga kirish, tillar, depozitariy haqidagi so‘nggi bandlar",
+      "Yakuniy qoidalar"
+     ],
+     [
+      "Texnik ro‘yxat, jadval va xaritalar joylashgan qo‘shimcha",
+      "Ilova"
+     ]
+    ]
+   },
+   {
+    "title": "Talqinni uni bergan subyekt bo‘yicha turi bilan moslang",
+    "pairs": [
+     [
+      "Ishtirokchilarning o‘zi kelishib bergan izoh",
+      "Autentik talqin"
+     ],
+     [
+      "Xalqaro Sud nizo bo‘yicha qarorida bergan izoh",
+      "Sud talqini"
+     ],
+     [
+      "Olimlar ilmiy asarlarida bergan izoh",
+      "Doktrinal talqin"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Suspenziya",
+    "b": "Shartnoma amalining tugatilmasdan vaqtincha to‘xtatib turilishi",
+    "s": "1969-yilgi Vena konvensiyasi 57-m."
+   },
+   {
+    "a": "Vakolatnoma",
+    "b": "Shaxsni davlat nomidan shartnoma tuzishga tayinlovchi yozma akt",
+    "s": "1969-yilgi Vena konvensiyasi 2-m. 1-b."
+   },
+   {
+    "a": "Autentik matn",
+    "b": "Muzokara yakunida asl va yakuniy deb belgilangan nusxa",
+    "s": "1969-yilgi Vena konvensiyasi 10-m."
+   },
+   {
+    "a": "Kodifikatsiya",
+    "b": "Odat normalarini tizimlab, yozma konvensiyaga jamlash",
+    "s": ""
+   },
+   {
+    "a": "Ochiq shartnoma",
+    "b": "Har qanday davlat qo‘shilishi mumkin bo‘lgan kelishuv",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda shartnoma haqiqiy emasligining qaysi asosi mavjud?",
+    "cats": [
+     "Xato",
+     "Aldov",
+     "Majburlash",
+     "Imperativ normaga zidlik"
+    ],
+    "cards": [
+     {
+      "t": "A. Chegara bitimi xaritasidagi tog‘ tizmasi joyida mavjud emas; A roziligi aynan shu tizma bo‘ylab chiziq o‘tishiga asoslangan edi.",
+      "c": 0,
+      "e": "Tuzish paytida mavjud deb faraz qilingan va rozilikning muhim asosi bo‘lgan fakt bo‘yicha xato, davlat o‘zi bunga hissa qo‘shmagan bo‘lsa, asos bo‘ladi.",
+      "s": "1969-yilgi Vena konvensiyasi 48-m."
+     },
+     {
+      "t": "A. Ikki tomon ko‘l maydonini noto‘g‘ri o‘lchov ma’lumotiga tayanib suvni teng bo‘lishga kelishdi; ana shu raqam rozilikning asosi edi.",
+      "c": 0,
+      "e": "Rozilikning muhim asosi bo‘lgan faktik ma’lumot noto‘g‘ri bo‘lib chiqdi — bu xatoga tayanish holati.",
+      "s": "1969-yilgi Vena konvensiyasi 48-m."
+     },
+     {
+      "t": "A. A davlati sotib olishga rozi bo‘lgan orol imzo kuniyoq suv ostida qolgan, ammo buni hech bir tomon bilmagan.",
+      "c": 0,
+      "e": "Holat tuzish paytidayoq mavjud bo‘lgan va tomonlarga noma’lum edi; keyin yuzaga kelgan imkonsizlikdan farqli o‘laroq, bu xato hisoblanadi.",
+      "s": "1969-yilgi Vena konvensiyasi 48-m."
+     },
+     {
+      "t": "A. B davlati muzokarada ataylab soxta geologik hisobot taqdim etib, A ni kon bo‘yicha noqulay bitimga undadi.",
+      "c": 1,
+      "e": "Boshqa muzokara ishtirokchisining qasddan yolg‘on harakati bilan rozilikka undash — aldov; jabrlangan davlat unga tayanishi mumkin.",
+      "s": "1969-yilgi Vena konvensiyasi 49-m."
+     },
+     {
+      "t": "A. Imzo oldidan B delegatsiyasi qasddan varaqni almashtirib, A vakiliga kelishilmagan band kiritilgan nusxani imzolatdi.",
+      "c": 1,
+      "e": "B ning firibgarona xatti-harakati A ni shartnoma tuzishga undadi; bu aldov asosidir.",
+      "s": "1969-yilgi Vena konvensiyasi 49-m."
+     },
+     {
+      "t": "A. B davlati A chegarasiga qo‘shin tortib, bitim imzolanmasa poytaxtni bombardimon qilishini ma’lum qildi.",
+      "c": 2,
+      "e": "BMT Ustavi prinsiplarini buzib kuch ishlatish tahdidi bilan tuzilgan shartnoma o‘z-o‘zidan haqiqiy emas.",
+      "s": "1969-yilgi Vena konvensiyasi 52-m."
+     },
+     {
+      "t": "A. A delegatsiya rahbari oila a’zolari garovga olingach, shaxsiy tahdid ostida imzo qo‘ydi.",
+      "c": 2,
+      "e": "Davlat vakiliga qarshi harakat yoki tahdid orqali olingan rozilik hech qanday yuridik kuchga ega emas.",
+      "s": "1969-yilgi Vena konvensiyasi 51-m."
+     },
+     {
+      "t": "A. Bosqinchi qo‘shinlar nazoratidagi A hukumatiga hududining bir qismini berish haqidagi bitim kuch ishlatib imzolatildi.",
+      "c": 2,
+      "e": "Davlatga nisbatan kuch ishlatish orqali tuzilgan shartnoma haqiqiy emas; bunday bitim hududni o‘tkazishga asos bo‘lmaydi.",
+      "s": "1969-yilgi Vena konvensiyasi 52-m."
+     },
+     {
+      "t": "A. Ikki davlat uchinchi bir xalq vakillarini qul sifatida o‘zaro almashish to‘g‘risida bitim tuzdi.",
+      "c": 3,
+      "e": "Qullikni taqiqlash umumiy xalqaro huquqning og‘ish mumkin bo‘lmagan normasi; unga zid shartnoma tuzilgan paytdan haqiqiy emas.",
+      "s": "1969-yilgi Vena konvensiyasi 53-m."
+     },
+     {
+      "t": "A. Ikki davlat qo‘shni davlatga birgalikda qurolli hujum qilib, uning hududini bo‘lib olishga kelishdi.",
+      "c": 3,
+      "e": "Agressiyani taqiqlash jus cogens normasidir; uni amalga oshirishga qaratilgan kelishuv haqiqiy emas.",
+      "s": "1969-yilgi Vena konvensiyasi 53-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Shartnoma tuzishning besh bosqichli bo‘linishida matnni autentik deb belgilash qaysi bosqichdan keyin keladi?",
+   "o": [
+    "Muzokaralarga kirishish va ularni olib borish",
+    "Majburiylikka rozilik bildirish",
+    "Matnni tayyorlash va qabul qilish",
+    "Shartnoma tashabbusini ilgari surish"
+   ],
+   "c": 2,
+   "e": "Ketma-ketlik quyidagicha: tashabbus, muzokaralar, matnni tayyorlash va qabul qilish, matnni autentik deb belgilash, so‘ngra majburiylikka rozilik bildirish.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Shartnoma yoki tomonlar kelishuviga ko‘ra uning qoidalarini shartnoma kuchga kirgunga qadar qo‘llash qanday ataladi?",
+   "o": [
+    "Muvaqqat qo‘llash",
+    "Shartnoma prolongatsiyasi",
+    "Orqaga qaytuvchi kuch berish",
+    "Ad referendum imzolash"
+   ],
+   "c": 0,
+   "e": "Shartnomada nazarda tutilgan yoki tomonlar boshqacha kelishgan bo‘lsa, shartnoma yoki uning bir qismi kuchga kirgunga qadar muvaqqat qo‘llanadi.",
+   "s": "1969-y. Vena konvensiyasi 25-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Ogovorka, uni aniq qabul qilish va unga e’tiroz bildirish qanday shaklda ifodalanishi lozim?",
+   "o": [
+    "Og‘zaki yoki yozma — davlat tanloviga ko‘ra",
+    "Faqat diplomatik konferensiyada og‘zaki",
+    "Notarial tartibda tasdiqlangan holda",
+    "Yozma shaklda"
+   ],
+   "c": 3,
+   "e": "Ogovorka, uni aniq qabul qilish va unga e’tiroz yozma shaklda ifodalanadi hamda ishtirokchilarga va ishtirokchi bo‘lish huquqiga ega davlatlarga yetkaziladi.",
+   "s": "1969-y. Vena konvensiyasi 23-m. 1-b.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Davlat shartnomaga qo‘shilish yo‘li bilan uning ishtirokchisi bo‘lishi qachon mumkin?",
+   "o": [
+    "Faqat shartnoma kuchga kirishidan oldingi davrda bo‘lsa",
+    "Shartnomada nazarda tutilgan yoki ishtirokchilar kelishgan bo‘lsa",
+    "Davlat matnni tayyorlash muzokaralarida qatnashgan bo‘lsa",
+    "BMT Bosh kotibi bunga yozma ruxsat bergan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Qo‘shilish imkoniyati shartnomaning o‘zida ko‘zda tutiladi yoki ishtirokchilar o‘rtasida kelishib olinadi; muzokaralarda qatnashish shart emas.",
+   "s": "1969-y. Vena konvensiyasi 15-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Ikki davlat shartnoma asosida birgalikda foydalanadigan GES zilzila oqibatida butunlay vayron bo‘ldi va uni tiklab bo‘lmaydi. Tomonlar qaysi tugatish asosiga tayanadi?",
+   "o": [
+    "Holatlarning tub o‘zgarishi",
+    "Shartnomaning jiddiy buzilishi",
+    "Ijroning keyinchalik imkonsiz bo‘lishi",
+    "Yangi imperativ normaning paydo bo‘lishi"
+   ],
+   "c": 2,
+   "e": "Ijro uchun zarur obyektning butunlay yo‘q bo‘lishi yoki vayron bo‘lishi ijroni imkonsiz qilsa, ishtirokchi bunga shartnomani tugatish asosi sifatida tayana oladi.",
+   "s": "1969-y. Vena konvensiyasi 61-m. 1-b.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Ishtirokchilarning talqin borasidagi kelishuvini ifodalovchi, shartnomani qo‘llashdagi keyingi amaliyoti talqinda qanday hisobga olinadi?",
+   "o": [
+    "Kontekst bilan birga hisobga olinadi",
+    "Faqat qo‘shimcha vosita sifatida olinadi",
+    "Talqinda umuman hisobga olinmaydi",
+    "Faqat Xalqaro Sud ruxsati bilan olinadi"
+   ],
+   "c": 0,
+   "e": "Umumiy qoidaga ko‘ra kontekst bilan birga keyingi kelishuvlar, talqin bo‘yicha kelishuvni ifodalovchi keyingi amaliyot va tegishli xalqaro huquq normalari hisobga olinadi.",
+   "s": "1969-y. Vena konvensiyasi 31-m. 3-b.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Bir masalaga oid ketma-ket ikki shartnomaning ishtirokchilari bir xil, oldingisi tugatilmagan va amali to‘xtatilmagan. Oldingi shartnoma qanday qo‘llanadi?",
+   "o": [
+    "To‘liq ustunlikka ega bo‘lib qo‘llanadi",
+    "Keyingi shartnomani haqiqiy emas qiladi",
+    "Ikkalasi bilan birga avtomatik tugaydi",
+    "Keyingisiga mos keladigan darajada qo‘llanadi"
+   ],
+   "c": 3,
+   "e": "Bunday holatda oldingi shartnoma faqat uning qoidalari keyingi shartnoma qoidalariga mos keladigan darajada qo‘llanadi (lex posterior).",
+   "s": "1969-y. Vena konvensiyasi 30-m. 3-b.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Ishtirokchilar doirasi cheklangan, boshqa davlatlarning erkin qo‘shilishi ko‘zda tutilmagan shartnoma tasnifda qanday ataladi?",
+   "o": [
+    "Ochiq shartnoma",
+    "Yopiq shartnoma",
+    "Universal shartnoma",
+    "Hukumatlararo shartnoma"
+   ],
+   "c": 1,
+   "e": "Yopiq shartnomaga boshqa davlat faqat ishtirokchilar roziligi bilan qo‘shila oladi; ochiq shartnomada esa qo‘shilish istagan davlat uchun erkin.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Davlat shartnomaga roziligini xatoga asoslanib haqiqiy emas deb hisoblashga qaysi holatda tayana olmaydi?",
+   "o": [
+    "Xato shartnoma tuzilgan paytda mavjud fakt yoki holatga oid bo‘lsa",
+    "Xato rozilikning muhim asosi bo‘lgan bo‘lsa",
+    "Davlat xatoga o‘z xatti-harakati bilan sabab bo‘lgan bo‘lsa",
+    "Xato faktga oid bo‘lib, matn tahririga taalluqli bo‘lmasa"
+   ],
+   "c": 2,
+   "e": "Davlat xatoga o‘z xatti-harakati bilan hissa qo‘shgan yoki holatlar uni ehtimoliy xato haqida ogohlantirgan bo‘lsa, unga tayanish huquqiga ega emas.",
+   "s": "1969-y. Vena konvensiyasi 48-m. 2-b.",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Agar boshqacha niyat aniqlanmasa, shartnoma har bir ishtirokchi uchun uning butun hududiga nisbatan majburiy hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Shartnomadan yoki boshqa yo‘l bilan o‘zgacha niyat aniqlanmasa, shartnoma har bir ishtirokchining butun hududida majburiy kuchga ega.",
+   "s": "1969-y. Vena konvensiyasi 29-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Shartnomaning tugatilishi uning ijrosi natijasida tugatilishgacha yuzaga kelgan huquq, majburiyat va huquqiy holatlarni ham bekor qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tugatish ishtirokchilarni kelgusida bajarish majburiyatidan ozod qiladi, lekin tugatilishgacha ijro natijasida yuzaga kelgan huquq va majburiyatlarga ta’sir qilmaydi.",
+   "s": "1969-y. Vena konvensiyasi 70-m. 1-b.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Shartnomani uning barcha ishtirokchilari roziligi bilan istalgan paytda tugatish mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Shartnoma uning qoidalariga muvofiq yoki istalgan paytda barcha ishtirokchilarning roziligi bilan (boshqa ahdlashuvchi davlatlar bilan maslahatlashgan holda) tugatilishi mumkin.",
+   "s": "1969-y. Vena konvensiyasi 54-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Muzokara ishtirokchilari roziligi bilan matn qabul qilinishining o‘ziyoq shartnomani ular uchun yuridik majburiy qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Matnni qabul qilish tomonlarga yuridik majburiyat yuklamaydi; majburiyat davlat imzo, ratifikatsiya, qo‘shilish yoki boshqa usulda rozilik bildirgandagina yuzaga keladi.",
+   "s": "1969-y. Vena konvensiyasi 9-m.; 11-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "A davlati B davlati bilan uzoq muddatli konsessiya shartnomasini tuzdi va uni ratifikatsiya qildi. Keyinroq A delegatsiyasi rahbari B hukumati nazoratidagi kompaniyadan katta miqdorda pul olib, noqulay shartlarga rozi bo‘lgani ma’lum bo‘ldi. A bu haqda bilgach, darhol roziligini haqiqiy emas deb bilishini bildirdi. Huquqiy baho qanday?",
+   "o": [
+    "Shartnoma hech qanday bildirishsiz, o‘z-o‘zidan haqiqiy emas",
+    "Ratifikatsiya qilingani sababli A endi biror asosga tayana olmaydi",
+    "Nizo faqat B davlatining ichki sudida ko‘rib chiqilishi mumkin",
+    "A vakil og‘dirilganiga roziligini haqiqiy emas deyishda tayana oladi"
+   ],
+   "c": 3,
+   "e": "Vakilni boshqa ishtirokchi og‘dirishi nisbiy asos: davlat unga tayanishi mumkin. A haqiqatdan xabar topgach shartnomaga rozilik bildirmagani uchun bu huquq saqlanadi.",
+   "s": "1969-y. Vena konvensiyasi 50-m.; 45-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Ko‘p tomonlama konvensiyaning 12-moddasi ishtirokchilarga ifloslanish haqida 24 soat ichida xabar berishni yuklaydi. A davlati 12-moddani o‘ziga nisbatan istisno qiluvchi ogovorka berdi, B uni qabul qildi. Keyinroq B hududida avariya yuz berdi, ammo B A ni xabardor qilmadi va A buni konvensiya buzilishi deb hisoblaydi. Huquqiy baho qanday?",
+   "o": [
+    "B konvensiyani buzgan, chunki ogovorka faqat A majburiyatini o‘zgartiradi",
+    "B A bilan munosabatda ogovorka doirasida 12-modda bilan bog‘lanmagan",
+    "B shu ogovorka tufayli barcha ishtirokchilar oldida 12-moddadan ozod",
+    "Ogovorka konvensiyani A va B o‘rtasida butunlay amaldan chiqaradi"
+   ],
+   "c": 1,
+   "e": "Qabul qilingan ogovorka o‘zaro tamoyil asosida ishlaydi: tegishli qoida A va B o‘rtasida ikkala tomon uchun bir xil o‘zgaradi; B ning boshqa ishtirokchilarga majburiyati saqlanadi.",
+   "s": "1969-y. Vena konvensiyasi 21-m. 1-b.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "5-bob. Memorandum soyasida (davomi)",
+  "intro": "R.T. ning bosh harflari 1998-yilgi shartnomada ham, yangi memorandumda ham bir xil qo‘l bilan qo‘yilgan edi. Ertasi kuni D.M. gazetada «Zarin bitimi sotilganmi?» sarlavhali maqola chiqarib, 1998-yilda Belvar tomoni R.T. ga qimmatbaho sovg‘alar berganini yozdi. A.S. parlament minbaridan shartnomani shu kunning o‘zidayoq haqiqiy emas deb e’lon qilishni talab qildi. L.V. esa Belvar shartnomaning har bir bandini oxirigacha himoya qilishini bildirdi. K.H. ustozi haqidagi haqiqatni faqat huquq tili bilan aniqlashga qaror qildi.",
+  "outro": "Kechqurun R.T. K.H. ning stoliga muhrlangan konvert qoldirdi, uning ustida «1998-yilning o‘zida ochilishi kerak edi» degan yozuv bor edi.",
+  "qs": [
+   {
+    "q": "Arxiv bayonnomasiga ko‘ra, 1998-yilda Sardoriya va Belvar delegatsiyalari R.T. qo‘ygan bosh harflar imzo o‘rnida bo‘lishini kelishgan. Bu parafirovaniya qanday baholanadi?",
+    "o": [
+     "Shartnomaning imzolanishi hisoblanadi",
+     "Faqat matnning dastlabki tasdig‘i bo‘lib qoladi",
+     "Ratifikatsiya o‘rnini bosadi",
+     "Hech qanday huquqiy ahamiyatga ega emas"
+    ],
+    "e": "Muzokara olib borgan davlatlar shunday kelishgani aniqlansa, parafirovaniya shartnomani imzolash hisoblanadi. Imzo majburiylikka rozilik bo‘lishi esa alohida shartlarga bog‘liq.",
+    "s": "1969-y. Vena konvensiyasi 12-m. 2-b."
+   },
+   {
+    "q": "Memorandumni R.T. ad referendum imzolagan, bir oydan so‘ng Sardoriya hukumati bu imzoni tasdiqladi. Endi imzo qanday maqomga ega?",
+    "o": [
+     "To‘liq imzo deb hisoblanadi",
+     "Parafirovaniya darajasida qoladi",
+     "Faqat R.T. ni shaxsan bog‘laydi",
+     "Ratifikatsiyaga tenglashadi"
+    ],
+    "e": "Ad referendum imzo davlat tomonidan tasdiqlansa, shartnomaning to‘liq imzolanishi hisoblanadi. Ratifikatsiya talab etilsa, u alohida bosqich bo‘lib qoladi.",
+    "s": "1969-y. Vena konvensiyasi 12-m. 2-b."
+   },
+   {
+    "q": "D.M.: «1998-yilgi Zarin konferensiyasida R.T. vakolat hujjatisiz matnni qabul qilish uchun ovoz bergan». R.T. konferensiyaga Sardoriya vakili sifatida akkreditatsiya qilingan edi. Ovoz qanday baholanadi?",
+    "o": [
+     "Matnni qabul qilish uchun vakolati yetarli",
+     "Ovoz huquqiy jihatdan haqiqiy emas",
+     "Faqat tashqi ishlar vaziri ovoz bera olardi",
+     "Ovoz keyin parlament tasdig‘ini talab qiladi"
+    ],
+    "e": "Konferensiyaga akkreditatsiya qilingan vakil shu konferensiyada matnni qabul qilish maqsadida vakolat hujjatisiz o‘z davlatining vakili hisoblanadi.",
+    "s": "1969-y. Vena konvensiyasi 7-m. 2-b."
+   },
+   {
+    "q": "D.M. maqolasiga ko‘ra, 1998-yilda Belvar hukumati vositachi orqali R.T. ga qimmatbaho sovg‘alar bergan. Agar bu isbotlansa, Sardoriya qanday huquqqa ega bo‘ladi?",
+    "o": [
+     "Rozilikni haqiqiy emas deb da’vo qilish",
+     "Faqat R.T. ni jinoiy javobgarlikka tortish",
+     "Shartnomani qayta ratifikatsiya qilish",
+     "Hech qanday: imzo o‘z kuchida qoladi"
+    ],
+    "e": "Davlat vakili boshqa muzokara qatnashchisi tomonidan bevosita yoki bilvosita sotib olingan bo‘lsa, davlat bunga rozilikni haqiqiy emas deyish asosi sifatida tayanishi mumkin.",
+    "s": "1969-y. Vena konvensiyasi 50-m."
+   },
+   {
+    "q": "K.H. arxivdan topdi: hukumat R.T. ga 4-moddaga faqat izoh bilan rozi bo‘lishni yozma topshirgan, ammo bu cheklov Belvarga bildirilmagan. A.S. shunga tayanib rozilikni haqiqiy emas demoqchi. To‘g‘ri baho?",
+    "o": [
+     "Bildirilmagan cheklovga tayanib bo‘lmaydi",
+     "Cheklov buzilgani rozilikni bekor qiladi",
+     "Belvar cheklovni o‘zi aniqlashi shart edi",
+     "Faqat Xalqaro Sud cheklovni tiklay oladi"
+    ],
+    "e": "Vakil vakolatiga qo‘yilgan maxsus cheklov rozilik bildirilgunga qadar boshqa muzokara qatnashchilariga ma’lum qilinmagan bo‘lsa, uni buzish rozilikni haqiqiy emas deyishga asos bo‘lmaydi.",
+    "s": "1969-y. Vena konvensiyasi 47-m."
+   },
+   {
+    "q": "Ma’lum bo‘lishicha, sovg‘alar haqidagi ma’lumot 2003-yildayoq hukumatga yetib kelgan, ammo Sardoriya 20 yil shartnomani bajarib, uning haqiqiyligini bir necha bor tasdiqlagan. Endi korrupsiyaga tayanish mumkinmi?",
+    "o": [
+     "Yo‘q, bu huquqdan amalda voz kechgan",
+     "Ha, korrupsiyaga muddat qo‘llanmaydi",
+     "Ha, parlament qarori kifoya qiladi",
+     "Faqat Belvar rozi bo‘lsa mumkin"
+    ],
+    "e": "Faktlardan xabardor bo‘lgach shartnomani haqiqiy deb ochiq tan olgan yoki xatti-harakati bilan unga rozi bo‘lgan davlat haqiqiy emaslik asosiga tayanish huquqini yo‘qotadi.",
+    "s": "1969-y. Vena konvensiyasi 45-m."
+   },
+   {
+    "q": "Shartnoma ilovasidagi xaritada Qumorol oroli noto‘g‘ri belgilangan. Xaritani Sardoriyaning o‘z kartograflari tayyorlagan. Sardoriya bu xatoga tayana oladimi?",
+    "o": [
+     "Yo‘q, xatoga o‘zi sababchi bo‘lgan",
+     "Ha, har qanday faktik xato yetarli",
+     "Ha, agar Belvar xatodan foyda ko‘rsa",
+     "Faqat depozitariy roziligi bilan"
+    ],
+    "e": "Davlat o‘z xatti-harakati bilan xatoga hissa qo‘shgan yoki vaziyat uni xato ehtimolidan ogohlantiradigan bo‘lsa, u xatoga tayana olmaydi.",
+    "s": "1969-y. Vena konvensiyasi 48-m. 2-b."
+   },
+   {
+    "q": "L.V. sardor tilidagi matnning 7-moddasida «yillik» o‘rniga «oylik» deb yozilganini ko‘rsatdi; ikki tomon buni texnik xato deb tan oldi. A.S. butun shartnoma haqiqiy emas deydi. Oqibat qanday?",
+    "o": [
+     "Shartnoma kuchda, matn tuzatiladi",
+     "Butun shartnoma haqiqiy emas",
+     "Faqat 7-modda o‘z kuchini yo‘qotadi",
+     "Shartnoma qayta tuzilishi shart"
+    ],
+    "e": "Faqat matn ifodasiga oid xato shartnoma haqiqiyligiga ta’sir qilmaydi; u tomonlar kelishuvi yoki depozitariy orqali xatolarni tuzatish tartibida bartaraf etiladi.",
+    "s": "1969-y. Vena konvensiyasi 48-m. 3-b.; 79-m."
+   },
+   {
+    "q": "Xaritadagi noaniqlik faqat Qumorol orolini tavsiflovchi ilova bandiga taalluqli; bu band qolgan qoidalardan ajratiladi va rozilikning asosiy sababi bo‘lmagan. Unga qaysi doirada tayaniladi?",
+    "o": [
+     "Faqat shu bandga nisbatan",
+     "Butun shartnomaga nisbatan",
+     "Ilova va preambulaga nisbatan",
+     "Hech bir qismiga nisbatan"
+    ],
+    "e": "Asos faqat muayyan qoidalarga tegishli bo‘lsa, ular ajratiladigan, rozilikning asosiy sababi bo‘lmagan va qolganini bajarish adolatsiz bo‘lmasa, faqat shu qoidalarga nisbatan tayaniladi.",
+    "s": "1969-y. Vena konvensiyasi 44-m. 3-b."
+   },
+   {
+    "q": "A.S.: «Hukumat ertaga shartnomani haqiqiy emas deb e’lon qilsin, Belvarga xabar berish shart emas». K.H. qanday tartibni eslatadi?",
+    "o": [
+     "Yozma bildirishnoma va kamida uch oy kutish",
+     "Bir tomonlama e’lon qilish kifoya qiladi",
+     "Faqat BMT Xavfsizlik Kengashiga murojaat qilish",
+     "Belvar parlamentining roziligini olish"
+    ],
+    "e": "Haqiqiy emaslik yoki tugatish asosiga tayangan ishtirokchi boshqalarni yozma xabardor qiladi; alohida shoshilinch holatdan tashqari kamida uch oy e’tiroz kutiladi.",
+    "s": "1969-y. Vena konvensiyasi 65-m.; 67-m."
+   },
+   {
+    "q": "Toshqin qo‘shma o‘lchov stansiyasi joylashgan Qumorol orolini vaqtincha suv ostida qoldirdi. Gidrologlar orol ikki yilda qayta paydo bo‘lishini aytmoqda. Sardoriya nimaga haqli?",
+    "o": [
+     "Shartnoma amalini to‘xtatib turishga",
+     "Shartnomani butunlay tugatishga",
+     "Belvardan toshqin zararini undirishga",
+     "Shartnomadan darhol chiqib ketishga"
+    ],
+    "e": "Bajarish uchun zarur obyekt butunlay yo‘qolsa, bu tugatishga asos bo‘ladi; imkonsizlik vaqtinchalik bo‘lsa, faqat amalni to‘xtatib turishga tayanish mumkin.",
+    "s": "1969-y. Vena konvensiyasi 61-m. 1-b."
+   },
+   {
+    "q": "Qo‘shma komissiya 20 yil davomida «asosiy oqim»ni eng chuqur o‘zan bo‘yicha o‘lchagan, ikki tomon har yili bayonnomalarni imzolagan. Talqinda bu amaliyot qanday hisobga olinadi?",
+    "o": [
+     "Kontekst bilan birga e’tiborga olinadi",
+     "Faqat qo‘shimcha vosita sifatida",
+     "Umuman hisobga olinmaydi",
+     "Shartnoma matnidan ustun turadi"
+    ],
+    "e": "Ishtirokchilarning talqin bo‘yicha kelishuvini ko‘rsatuvchi keyingi amaliyot talqinning umumiy qoidasiga ko‘ra kontekst bilan birga hisobga olinadi.",
+    "s": "1969-y. Vena konvensiyasi 31-m. 3-b."
+   },
+   {
+    "q": "A.S.: «Shartnomani qonuniy tartibda tugatamiz va Belvar 1998-yildan beri olgan suv to‘lovlarini qaytaradi». Tugatish shu to‘lovlarga qanday ta’sir qiladi?",
+    "o": [
+     "Ular saqlanib qoladi, qaytarilmaydi",
+     "To‘liq qaytarilishi shart",
+     "Faqat yarmi qaytariladi",
+     "Sud qaroriga qadar muzlatiladi"
+    ],
+    "e": "Tugatish ishtirokchilarni keyingi bajarishdan ozod qiladi, ammo tugatishgacha shartnoma ijrosi orqali vujudga kelgan huquq, majburiyat va huquqiy holatlarga ta’sir qilmaydi.",
+    "s": "1969-y. Vena konvensiyasi 70-m. 1-b."
+   },
+   {
+    "q": "Memorandumda u imzolangan kundan ratifikatsiyagacha muvaqqat qo‘llanishi belgilangan. Parlament ratifikatsiyani rad etdi. Muvaqqat qo‘llashni to‘xtatish uchun Sardoriya nima qiladi?",
+    "o": [
+     "Ishtirokchi bo‘lmaslik niyatini bildiradi",
+     "Hech narsa: qo‘llash o‘z-o‘zidan tugaydi",
+     "Xalqaro Suddan alohida ruxsat so‘raydi",
+     "Memorandumga qo‘shimcha ogovorka bildiradi"
+    ],
+    "e": "Boshqacha kelishilmagan bo‘lsa, muvaqqat qo‘llash davlat boshqa davlatlarga shartnoma ishtirokchisi bo‘lmaslik niyatini bildirgach, unga nisbatan tugaydi.",
+    "s": "1969-y. Vena konvensiyasi 25-m. 2-b."
+   },
+   {
+    "q": "1998-yilgi shartnomada Tirkon baliqchilik kemalariga Zarin bo‘ylab erkin suzish huquqi berilgan. Tirkon bunga hech qachon rozilik ham, e’tiroz ham bildirmagan. Huquq vujudga kelganmi?",
+    "o": [
+     "Ha, rozilik taxmin qilinadi",
+     "Yo‘q, Tirkonning yozma roziligi shart",
+     "Yo‘q, uchinchi davlatga huquq berilmaydi",
+     "Faqat Tirkon shartnomaga qo‘shilsa"
+    ],
+    "e": "Ishtirokchilar niyat qilsa va uchinchi davlat rozi bo‘lsa, unga huquq vujudga keladi; aksi ko‘rsatilmaguncha rozilik mavjud deb taxmin qilinadi.",
+    "s": "1969-y. Vena konvensiyasi 36-m. 1-b."
+   }
+  ]
+ }
+}

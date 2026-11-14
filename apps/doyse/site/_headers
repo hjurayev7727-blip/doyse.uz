@@ -1,0 +1,38 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client 'unsafe-inline' https://telegram.org https://static.cloudflareinsights.com https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://accounts.google.com/gsi/ https://cloudflareinsights.com https://doyse.uz wss://doyse.uz wss://www.doyse.uz; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://accounts.google.com/gsi/ https://oauth.telegram.org https://www.youtube-nocookie.com https://www.youtube.com; frame-ancestors 'self' https://web.telegram.org https://*.telegram.org https://t.me; object-src 'none'; base-uri 'none'; form-action 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+# xavfsizlik (09.11): sayt platformasi sahifasida inline skript yo'q — script-src 'unsafe-inline'siz (XSS bo'lsa ham begona skript ishlamaydi)
+/
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://accounts.google.com/gsi/ https://cloudflareinsights.com https://doyse.uz wss://doyse.uz wss://www.doyse.uz; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://accounts.google.com/gsi/ https://oauth.telegram.org https://www.youtube-nocookie.com https://www.youtube.com; frame-ancestors 'self' https://web.telegram.org https://*.telegram.org https://t.me; object-src 'none'; base-uri 'none'; form-action 'none'
+/index.html
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' https://accounts.google.com/gsi/client https://static.cloudflareinsights.com https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https://accounts.google.com/gsi/style https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com; connect-src 'self' https://accounts.google.com/gsi/ https://cloudflareinsights.com https://doyse.uz wss://doyse.uz wss://www.doyse.uz; worker-src 'self'; manifest-src 'self'; frame-src 'self' https://accounts.google.com/gsi/ https://oauth.telegram.org https://www.youtube-nocookie.com https://www.youtube.com; frame-ancestors 'self' https://web.telegram.org https://*.telegram.org https://t.me; object-src 'none'; base-uri 'none'; form-action 'none'
+/*.js
+  Cache-Control: public, max-age=31536000, immutable
+/*.css
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+# 16-poll (12): rasm va video — 30 kun kesh (nomi o'zgarmaydigan statik fayllar)
+/sayt/*
+  Cache-Control: public, max-age=2592000
+/oyin/*
+  Cache-Control: public, max-age=2592000
+/video/*
+  Cache-Control: public, max-age=2592000
+/favicon.svg
+  Cache-Control: public, max-age=86400
+/sw.js
+  ! Cache-Control
+  Cache-Control: no-cache
+/*.html
+  Cache-Control: no-cache
+# 30.10 ochiq dars: Dars.html ichidagi shriftlar va rasmlar data: URI (bitta fayl)
+/od/*
+  ! Content-Security-Policy
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self'; connect-src 'self'; frame-src 'self'; frame-ancestors 'self'; object-src 'none'; base-uri 'none'; form-action 'none'

@@ -1,0 +1,887 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Har bir qilmish xalqaro jinoyatning qaysi turiga yoki konvensiyaviy jinoyatlar guruhiga kiradi?",
+    "cats": [
+     "Tinchlikka qarshi jinoyat",
+     "Harbiy jinoyat",
+     "Insoniyatga qarshi jinoyat",
+     "Xalqaro xarakterdagi (konvensiyaviy) jinoyat"
+    ],
+    "cards": [
+     {
+      "t": "A. Ochiq dengizda xususiy kema ekipaji shaxsiy manfaat uchun boshqa kemaga hujum qilib, uning yukini talon-toroj qildi.",
+      "c": 3,
+      "e": "Xususiy kema ekipajining shaxsiy maqsadda ochiq dengizda boshqa kemaga qarshi zo‘ravonligi va talon-toroji qaroqchilikdir. Bu konvensiya bilan belgilangan jinoyat.",
+      "s": "UNCLOS 101-m."
+     },
+     {
+      "t": "A. Davlat rahbari qo‘shni davlatga bosqinchilik urushini rejalashtirib, bosh shtab tayyorlagan hujum rejasini tasdiqladi.",
+      "c": 0,
+      "e": "Bosqinchilik urushini rejalashtirish, tayyorlash va boshlash urushdan keyingi tribunallar nizomlarida tinchlikka qarshi jinoyat sifatida belgilangan.",
+      "s": "Rim Statuti 5-m."
+     },
+     {
+      "t": "A. Hukumat tinch aholining muayyan diniy guruhini keng ko‘lamli va tizimli ravishda ta’qib qilib, minglab kishini qamoqqa tashladi.",
+      "c": 2,
+      "e": "Tinch aholiga qarshi keng ko‘lamli yoki tizimli hujum doirasida diniy sabablarga ko‘ra ta’qib va qamoqqa tashlash insoniyatga qarshi jinoyat hisoblanadi.",
+      "s": "Rim Statuti 7-m."
+     },
+     {
+      "t": "A. Istilo etilgan hududda qo‘lga olingan harbiy asirlar qiynoqqa solindi, ulardan bir nechtasi otib tashlandi.",
+      "c": 1,
+      "e": "Harbiy asirlarni o‘ldirish va qiynoqqa solish urush qonunlari va odatlarini jiddiy buzishdir; bu 1949-yilgi Jeneva konvensiyalarida mustahkamlangan.",
+      "s": "Rim Statuti 8-m."
+     },
+     {
+      "t": "A. Yo‘lovchi parvozdagi samolyot uchuvchisini qurol bilan qo‘rqitib, havo kemasini boshqa davlat aeroportiga burib yubordi.",
+      "c": 3,
+      "e": "Parvozdagi havo kemasini kuch yoki tahdid bilan g‘ayriqonuniy egallash 1970-yilgi Gaaga konvensiyasida jinoyat deb belgilangan konvensiyaviy jinoyatdir.",
+      "s": ""
+     },
+     {
+      "t": "A. Rejim o‘z mamlakati aholisiga qarshi tizimli hujum doirasida muxolif fikrdagi minglab fuqarolarni qirg‘in qildi.",
+      "c": 2,
+      "e": "Tinch aholiga qarshi tizimli hujum doirasida qirg‘in qilish qurolli mojaro bor-yo‘qligidan qat’i nazar insoniyatga qarshi jinoyat sifatida baholanadi.",
+      "s": "Rim Statuti 7-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Konvensiyaviy jinoyatlarga oid konvensiya va uning qabul qilingan yili",
+    "pairs": [
+     [
+      "Garovga olishga qarshi kurash to‘g‘risidagi konvensiya",
+      "1979-yil"
+     ],
+     [
+      "Yollanma jinoyatchilikka qarshi kurash to‘g‘risidagi konvensiya",
+      "1989-yil"
+     ],
+     [
+      "Xalqaro himoyadagi shaxslarga qarshi jinoyatlar to‘g‘risidagi konvensiya",
+      "1973-yil"
+     ],
+     [
+      "Yadroviy materialni fizik himoyalash to‘g‘risidagi konvensiya",
+      "1980-yil"
+     ]
+    ],
+    "e": "Xalqaro xarakterdagi jinoyatlar alohida konvensiyalar bilan belgilanadi: garovga olish — 1979, xalqaro himoyadagi shaxslar — 1973, yadroviy material — 1980, yollanma jinoyatchilik — 1989-yil.",
+    "s": ""
+   },
+   {
+    "title": "Rim Statutidagi prinsip va uni mustahkamlagan modda",
+    "pairs": [
+     [
+      "Qonunsiz jinoyat yo‘q (nullum crimen sine lege)",
+      "22-modda"
+     ],
+     [
+      "Qonunsiz jazo yo‘q (nulla poena sine lege)",
+      "23-modda"
+     ],
+     [
+      "Bir qilmish uchun ikki bor sud qilmaslik (ne bis in idem)",
+      "20-modda"
+     ],
+     [
+      "Ishning qabul qilinishi masalasi (komplementarlik)",
+      "17-modda"
+     ]
+    ],
+    "e": "Rim Statutida jinoyat huquqining umumiy prinsiplari alohida moddalarda berilgan: ne bis in idem — 20, qonunsiz jinoyat yo‘q — 22, qonunsiz jazo yo‘q — 23; qabul qilinish — 17-modda.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "1998-yilgi Rim diplomatik konferensiyasida Xalqaro jinoyat sudi Statutini qabul qilish uchun nechta davlat ovoz bergan?",
+    "o": [
+     "120 davlat",
+     "160 davlat",
+     "138 davlat",
+     "98 davlat"
+    ],
+    "c": 0,
+    "e": "Konferensiyada 160 dan ziyod davlat delegatsiyasi ishtirok etgan, Statutni qabul qilish uchun 120 davlat ovoz bergan.",
+    "s": ""
+   },
+   {
+    "q": "Xalqaro jinoyat sudi yurisdiksiyasidagi jinoyatlar ro‘yxatida qaysi biri yo‘q?",
+    "o": [
+     "Terrorizm",
+     "Genotsid",
+     "Agressiya jinoyati",
+     "Harbiy jinoyatlar"
+    ],
+    "c": 0,
+    "e": "Sud yurisdiksiyasi to‘rt jinoyatni qamraydi: genotsid, insoniyatga qarshi jinoyatlar, harbiy jinoyatlar va agressiya jinoyati. Terrorizm alohida konvensiyalar bilan tartibga solinadi.",
+    "s": "Rim Statuti 5-m."
+   },
+   {
+    "q": "Xalqaro jinoyat sudi tayinlagan ozodlikdan mahrum qilish jazosi qayerda o‘taladi?",
+    "o": [
+     "Sud ro‘yxatdan belgilagan davlatda",
+     "Faqat Gaagadagi Sud qamoqxonasida",
+     "Sudlanganning fuqaroligi davlatida",
+     "Jinoyat sodir etilgan davlatda"
+    ],
+    "c": 0,
+    "e": "Jazo sudlanganlarni qabul qilishga tayyorligini bildirgan davlatlar ro‘yxatidan Sud belgilagan davlatda o‘taladi.",
+    "s": "Rim Statuti 103-m."
+   },
+   {
+    "q": "Quyidagilardan qaysi biri Xalqaro jinoyat sudi yurisdiksiyasini amalga oshirishga asos bo‘la oladi?",
+    "o": [
+     "Xavfsizlik Kengashining murojaati",
+     "Bosh Assambleya tavsiyasi",
+     "Xalqaro Sudning maslahat xulosasi",
+     "Interpolning qidiruv kartasi"
+    ],
+    "c": 0,
+    "e": "Yurisdiksiya ishtirokchi davlat yoki BMT Xavfsizlik Kengashi murojaati, shuningdek prokurorning o‘z tashabbusi bilan ishga tushadi.",
+    "s": "Rim Statuti 13-m."
+   },
+   {
+    "q": "Interpol a’zo davlatlarda milliy politsiya organlari bilan aloqani qaysi tuzilma orqali yuritadi?",
+    "o": [
+     "Milliy markaziy byuro",
+     "Elchixona qoshidagi attashelik",
+     "Mintaqaviy prokuratura",
+     "Xalqaro tergov palatasi"
+    ],
+    "c": 0,
+    "e": "A’zo davlatlarda Interpol Markaziy byurosi bilan milliy jinoyat politsiyasi faoliyatini muvofiqlashtiruvchi Milliy byurolar ta’sis etiladi.",
+    "s": ""
+   },
+   {
+    "q": "1971-yilgi Monreal konvensiyasi havo kemasiga qarshi harakatlarga qaysi davr oralig‘ida qo‘llaniladi?",
+    "o": [
+     "Parvozoldi tayyorgarlikdan qo‘nishdan 24 soat o‘tguncha",
+     "Eshiklar yopilgan paytdan to ular ochilgunga qadar",
+     "Dvigatel ishga tushgandan to qo‘nish tugagunga qadar",
+     "Ro‘yxatdan o‘tishdan to yo‘lovchilar tushgunga qadar"
+    ],
+    "c": 0,
+    "e": "Monreal konvensiyasi parvozoldi tayyorgarlik boshlangandan to parvoz tugaganidan keyin 24 soat o‘tgunga qadar davrni qamraydi; eshiklar yopilib-ochilishi Gaaga konvensiyasi mezonidir.",
+    "s": ""
+   },
+   {
+    "q": "1926-yilgi Qullikka oid konvensiyada qullik qanday ta’riflangan?",
+    "o": [
+     "Shaxsga mulk huquqi atributlari qo‘llanadigan holat",
+     "Shaxsni qarz evaziga muddatli ishlatish holati",
+     "Shaxsni majburiy harbiy xizmatga jalb etish",
+     "Shaxsni ozodlikdan qonunsiz mahrum qilish"
+    ],
+    "c": 0,
+    "e": "Konvensiyaga ko‘ra qullik — insonga nisbatan mulk huquqi atributlari amal qiladigan holat yoki maqom; 1956-yilgi qo‘shimcha konvensiya bu sohani kengaytirgan.",
+    "s": ""
+   },
+   {
+    "q": "Yollanma jinoyatchi qurolli mojaroda qo‘lga tushsa, unga nisbatan qaysi rejim qo‘llanilmaydi?",
+    "o": [
+     "Harbiy asirlik rejimi",
+     "Milliy jinoiy ta’qib",
+     "Hibsga olish va tergov",
+     "Davlatlararo huquqiy yordam"
+    ],
+    "c": 0,
+    "e": "Yollanma jinoyatchilar harbiy asir maqomiga ega emas; ular joylashgan davlat milliy qonunchiligiga ko‘ra hibsga olinadi va tergov qilinadi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Xalqaro jinoyat sudining Rim Statuti qachon qabul qilingan?",
+    "o": [
+     "1998-yil 17-iyul",
+     "2002-yil 1-iyul",
+     "1993-yil 25-may",
+     "1994-yil 8-noyabr"
+    ],
+    "e": "Statut Rimdagi diplomatik konferensiyada 1998-yil 17-iyulda qabul qilingan, 2002-yil 1-iyulda esa kuchga kirgan.",
+    "s": ""
+   },
+   {
+    "q": "Sobiq Yugoslaviya bo‘yicha xalqaro tribunal qaysi yili tuzilgan?",
+    "o": [
+     "1993-yil",
+     "1994-yil",
+     "1998-yil",
+     "1991-yil"
+    ],
+    "e": "Tribunal 1993-yilda BMT Xavfsizlik Kengashi rezolyutsiyasi bilan tuzilgan. Ruanda bo‘yicha tribunal esa 1994-yilda tashkil etilgan.",
+    "s": ""
+   },
+   {
+    "q": "UNCLOSning qaysi moddasi qaroqchilikka ta’rif beradi?",
+    "o": [
+     "101-modda",
+     "100-modda",
+     "105-modda",
+     "110-modda"
+    ],
+    "e": "101-moddaga ko‘ra, xususiy kema ekipaji yoki yo‘lovchilarining shaxsiy maqsaddagi g‘ayriqonuniy zo‘ravonligi qaroqchilik hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Rim Statutining qaysi moddasida genotsid ta’riflangan?",
+    "o": [
+     "6-modda",
+     "5-modda",
+     "7-modda",
+     "8-modda"
+    ],
+    "e": "6-modda genotsidni, 7-modda insoniyatga qarshi jinoyatlarni, 8-modda esa harbiy jinoyatlarni ta’riflaydi.",
+    "s": ""
+   },
+   {
+    "q": "1946-yilda Narkotik vositalar bo‘yicha komissiya qaysi BMT organi huzurida tuzilgan?",
+    "o": [
+     "EKOSOS",
+     "Bosh Assambleya",
+     "Xavfsizlik Kengashi",
+     "Kotibiyat"
+    ],
+    "e": "Komissiya 1946-yilda Iqtisodiy va Ijtimoiy Kengash (EKOSOS) huzurida tashkil etilgan.",
+    "s": ""
+   },
+   {
+    "q": "1988-yilgi BMT narkotiklar konvensiyasi qaysi yangi chorani nazarda tutgan?",
+    "o": [
+     "Nazorat ostida yetkazib berish",
+     "Universal yurisdiksiya",
+     "Sirtdan sud qilish",
+     "Majburiy arbitraj"
+    ],
+    "e": "Bu konvensiya xorijiy mol-mulkni xatlashni va narkotik yuklarini nazorat ostida o‘tkazish usulini joriy etgan.",
+    "s": "1988-y. Narkotik konvensiyasi 11-m."
+   },
+   {
+    "q": "Fuqarolik va siyosiy huquqlar paktining qaysi normasi ne bis in idem prinsipini mustahkamlaydi?",
+    "o": [
+     "14-modda 7-band",
+     "9-modda 1-band",
+     "15-modda 1-band",
+     "26-modda"
+    ],
+    "e": "Bu normaga ko‘ra, yakuniy hukm bilan oqlangan yoki hukm qilingan shaxs o‘sha jinoyati uchun qayta sud qilinmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Prokuror o‘z tashabbusi bilan tergovni boshlash uchun qaysi organning ruxsatini oladi?",
+    "o": [
+     "Dastlabki tergov palatasi",
+     "Xavfsizlik Kengashi",
+     "Ishtirokchi davlatlar assambleyasi",
+     "Apellyatsiya palatasi"
+    ],
+    "e": "Asos yetarli bo‘lsa, prokuror Dastlabki tergov palatasiga so‘rov yuboradi. Tergov faqat palata ruxsat berganidan keyin boshlanadi.",
+    "s": "Rim Statuti 15-m."
+   },
+   {
+    "q": "1970-yilgi Gaaga konvensiyasiga ko‘ra havo kemasi qachondan «parvozda» hisoblanadi?",
+    "o": [
+     "Tashqi eshiklar yopilgandan",
+     "Dvigatel ishga tushgandan",
+     "Yerdan ko‘tarilgandan",
+     "Yo‘lakka chiqqandan"
+    ],
+    "e": "Kema bortga chiqilgach, barcha tashqi eshiklar yopilgan paytdan to tushish uchun eshik ochilgunga qadar parvozda hisoblanadi.",
+    "s": "Gaaga konvensiyasi 3-m."
+   },
+   {
+    "q": "Xalqaro jinoyat sudi yurisdiksiyasiga nechta jinoyat turi kiradi?",
+    "o": [
+     "To‘rtta",
+     "Uchta",
+     "Beshta",
+     "Oltita"
+    ],
+    "e": "Bular: genotsid, insoniyatga qarshi jinoyatlar, harbiy jinoyatlar va agressiya jinoyati.",
+    "s": "Rim Statuti 5-m."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Xalqaro jinoyat sudi faoliyati qoidasi va Statut moddasi",
+    "pairs": [
+     [
+      "Sud — milliy yurisdiksiyani to‘ldiruvchi doimiy institut",
+      "Rim Statuti 1-m."
+     ],
+     [
+      "Ishni davlat, Xavfsizlik Kengashi yoki prokuror qo‘zg‘atadi",
+      "Rim Statuti 13-m."
+     ],
+     [
+      "Qamoq jazosi Sud tanlagan ro‘yxatdagi davlatda o‘taladi",
+      "Rim Statuti 103-m."
+     ]
+    ]
+   },
+   {
+    "title": "Jinoyat belgisi va Rim Statutidagi ta’rif moddasi",
+    "pairs": [
+     [
+      "Guruhni to‘liq yoki qisman yo‘q qilish niyati",
+      "Rim Statuti 6-m."
+     ],
+     [
+      "Tinch aholiga qarshi keng ko‘lamli yoki tizimli hujum",
+      "Rim Statuti 7-m."
+     ],
+     [
+      "1949-yilgi Jeneva konvensiyalarini jiddiy buzish",
+      "Rim Statuti 8-m."
+     ]
+    ]
+   },
+   {
+    "title": "Hamkorlik vazifasi va uni ta’minlovchi hujjat yoki tashkilot",
+    "pairs": [
+     [
+      "MDH doirasida tintuv, ekspertiza va shaxslarni berish",
+      "1993-y. Minsk konvensiyasi"
+     ],
+     [
+      "Qidiruv kartalari va barmoq izlarini tarqatish",
+      "Interpol"
+     ],
+     [
+      "Jinoiy daromadni aniqlash, olib qo‘yish, konfiskatsiya",
+      "Yevropa Kengashi konv. (1990)"
+     ]
+    ]
+   },
+   {
+    "title": "Ko‘rilgan ishlar va xalqaro tribunal",
+    "pairs": [
+     [
+      "Germaniyaning asosiy harbiy jinoyatchilari ustidan sud",
+      "Nyurnberg tribunali"
+     ],
+     [
+      "Yaponiyaning asosiy harbiy jinoyatchilari ustidan sud",
+      "Tokio tribunali"
+     ],
+     [
+      "1994-yildagi XK rezolyutsiyasi; ichki mojaro va genotsid",
+      "Ruanda tribunali"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Ekstraditsiya",
+    "b": "Ayblanuvchi yoki mahkumni jinoyat joyi davlatiga berish",
+    "s": ""
+   },
+   {
+    "a": "Universal yurisdiksiya",
+    "b": "Joy va aybdor fuqaroligidan qat’i nazar har davlat ta’qibi",
+    "s": ""
+   },
+   {
+    "a": "Komplementarlik",
+    "b": "Xalqaro sudning milliy sudlarni almashtirmay, to‘ldirishi",
+    "s": "Rim Statuti 17-m."
+   },
+   {
+    "a": "Qaroqchilik",
+    "b": "Xususiy kema ekipajining shaxsiy maqsaddagi zo‘ravonligi",
+    "s": "UNCLOS 101-m."
+   },
+   {
+    "a": "Ne bis in idem",
+    "b": "Bir qilmish uchun ikki marta sud qilinmaslik",
+    "s": "Rim Statuti 20-m."
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Har bir vaziyatda davlatlar va xalqaro organlarning hamkorligi qaysi shaklda namoyon bo‘lmoqda?",
+    "cats": [
+     "Ekstraditsiya",
+     "Huquqiy yordam",
+     "Interpol axborot faoliyati",
+     "Xalqaro jinoyat sudiga murojaat"
+    ],
+    "cards": [
+     {
+      "t": "A davlati firibgarlikda ayblanayotgan fuqarosini sud qilish uchun B davlatidan uni o‘ziga berishni rasman so‘radi.",
+      "c": 0,
+      "e": "Ayblanuvchini jinoyat sodir etilgan davlatga berish — ekstraditsiya. Odatda qilmish ikkala davlatda ham jinoyat bo‘lishi talab qilinadi.",
+      "s": ""
+     },
+     {
+      "t": "Hukmdan keyin mahkum K. C davlatiga qochdi. Hukm chiqargan D davlati jazoni o‘tashi uchun uni qaytarib berishni talab qilmoqda.",
+      "c": 0,
+      "e": "Ekstraditsiya sudlangan shaxsga ham tatbiq etiladi: u o‘zi sudlangan davlatga beriladi.",
+      "s": ""
+     },
+     {
+      "t": "E davlati qochoqni F davlatiga berishdan bosh tortdi: ayblov aslida muxolifat faoliyati uchun ta’qibni niqoblayotgani aniqlandi.",
+      "c": 0,
+      "e": "Shaxs siyosiy sabablarga ko‘ra ta’qib qilinayotganiga asos bo‘lsa, u berilmaydi. Bu ekstraditsiya institutining muhim cheklovidir.",
+      "s": ""
+     },
+     {
+      "t": "G davlati sudi qo‘shni davlatdagi guvohni so‘roq qilish va ekspertiza o‘tkazishni iltimos qilib, o‘sha davlat sudiga murojaatnoma yubordi.",
+      "c": 1,
+      "e": "1993-yilgi Minsk konvensiyasi so‘roq, ekspertiza, tintuv kabi protsessual harakatlarni bir-birining iltimosiga ko‘ra bajarishni nazarda tutadi.",
+      "s": ""
+     },
+     {
+      "t": "H davlati sudi I davlati sudining qaroriga asosan jinoiy daromadga oid bank hujjatlarini xatlab, ma’lumotlarni yubordi.",
+      "c": 1,
+      "e": "1990-yilgi Yevropa Kengashi konvensiyasiga ko‘ra, xorijiy sud qarori bo‘yicha hujjat va daromadlar xatlanadi; bank siri bunga to‘siq bo‘lmaydi.",
+      "s": ""
+     },
+     {
+      "t": "Ikki davlat prokuraturasi ikki tomonlama bitim asosida tayyorlanayotgan jinoyat haqidagi ma’lumotlarni almashdi.",
+      "c": 1,
+      "e": "Tayyorlanayotgan va sodir etilgan jinoyatlar haqida axborot almashish ikki tomonlama shartnomalar tartibga soladigan masalalardan biridir.",
+      "s": ""
+     },
+     {
+      "t": "Xalqaro politsiya tuzilmasi qidiruvdagi shaxsning fotosurati va barmoq izlarini barcha a’zo davlatlarga tarqatdi.",
+      "c": 2,
+      "e": "Qidiruv kartalari, fotosuratlar va barmoq izlarini tarqatish Interpolning asosiy axborot vazifalari sirasiga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "M davlatining milliy markaziy byurosi aniqlanmagan jasad kartasini xalqaro bazaga joylab, boshqa davlatlardan ma’lumot so‘radi.",
+      "c": 2,
+      "e": "Milliy markaziy byurolar Interpol bilan bog‘lanib turadi. Aniqlanmagan jasadlar kartalari esa tashkilot tarqatadigan axborot turlaridan biri.",
+      "s": ""
+     },
+     {
+      "t": "Rim Statuti ishtirokchisi bo‘lgan N davlati o‘z hududidagi ommaviy qotilliklar bo‘yicha vaziyatni Gaagadagi doimiy sud prokuroriga yubordi.",
+      "c": 3,
+      "e": "Ishtirokchi davlatning murojaati Xalqaro jinoyat sudi yurisdiksiyasini ishga solish asoslaridan biridir.",
+      "s": "Rim Statuti 13-m.; 14-m."
+     },
+     {
+      "t": "Xavfsizlik Kengashi VII bob asosida P davlatidagi vaziyatni Statut bo‘yicha tergov qilish uchun prokurorga yo‘naltirdi.",
+      "c": 3,
+      "e": "Xavfsizlik Kengashi BMT Ustavining VII bobi asosida vaziyatni prokurorga yuborishi mumkin. Bu ham Sud yurisdiksiyasini ishga soladi.",
+      "s": "Rim Statuti 13-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "1970-yilgi Gaaga konvensiyasiga ko‘ra havo kemasi qaysi oraliqda «parvozda» deb hisoblanadi?",
+   "o": [
+    "Uchish-qo‘nish yo‘lagiga chiqqandan to to‘xtagunga qadar",
+    "Tashqi eshiklar yopilgandan to ochilgunga qadar",
+    "Parvozoldi tayyorgarlikdan 24 soat o‘tgunga qadar",
+    "Dvigatellar yoqilgandan to o‘chirilgunga qadar"
+   ],
+   "c": 1,
+   "e": "Kema yo‘lovchilar chiqqach barcha tashqi eshiklari yopilgan paytdan tushish uchun ochilgunga qadar parvozda hisoblanadi; 24 soatlik oraliq Monreal konvensiyasiga xos.",
+   "s": "1970-y. Gaaga konvensiyasi 3-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Xalqaro jinoyat sudi Rim Statutiga ko‘ra kimlarga nisbatan yurisdiksiyani amalga oshiradi?",
+   "o": [
+    "Davlatlar va ularning hukumatlariga",
+    "Xalqaro tashkilotlarga",
+    "Jismoniy shaxslarga",
+    "Yuridik shaxslar va korporatsiyalarga"
+   ],
+   "c": 2,
+   "e": "Sud jismoniy shaxslar ustidan yurisdiksiyaga ega; davlatlararo nizolar Xalqaro Sud vakolatida. Yuridik shaxslarning jinoiy javobgarligi Statutda nazarda tutilmagan.",
+   "s": "Rim Statuti 25-m. 1-b.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Parvozdagi havo kemasi bortida sodir etilgan jinoyatga umumiy qoidaga ko‘ra qaysi davlat yurisdiksiyani amalga oshiradi?",
+   "o": [
+    "Kema qayddan o‘tkazilgan davlat",
+    "Kema qo‘ngan aeroport joylashgan davlat",
+    "Jinoyatchi fuqarosi bo‘lgan davlat",
+    "Kema ustidan uchib o‘tayotgan davlat"
+   ],
+   "c": 0,
+   "e": "Bort yurisdiksiyasi qayd davlatiga tegishli; boshqa davlatlar jinoyat ularning hududida oqibat keltirsa, xavfsizligiga qarshi bo‘lsa yoki fuqarosi bilan bog‘liq bo‘lsa aralasha oladi.",
+   "s": "1963-y. Tokio konvensiyasi 3-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "1982-yilgi BMT Dengiz huquqi bo‘yicha konvensiyasi qaroqchilikning zaruriy belgisi sifatida qanday maqsadni ko‘rsatadi?",
+   "o": [
+    "Siyosiy maqsad",
+    "Davlat topshirig‘ini bajarish",
+    "Harbiy ustunlikka erishish",
+    "Shaxsiy maqsadlar"
+   ],
+   "c": 3,
+   "e": "Qaroqchilik — xususiy kema yoki uchish apparati ekipaji yoki yo‘lovchilari tomonidan shaxsiy maqsadlarda boshqa kemaga, bortdagi shaxs yoki mulkka qarshi g‘ayriqonuniy zo‘ravonlik, ushlab turish yoki talon-toroj.",
+   "s": "UNCLOS 101-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1948-yilda BMT Bosh Assambleyasi doimiy xalqaro jinoyat sudini tashkil etish masalasini o‘rganishni qaysi organga topshirgan?",
+   "o": [
+    "Xalqaro Sudga",
+    "Xalqaro huquq komissiyasiga",
+    "Xavfsizlik Kengashiga",
+    "Inson huquqlari komissiyasiga"
+   ],
+   "c": 1,
+   "e": "Xalqaro huquq komissiyasi sud nizomi loyihasini 1994-yilda yakunlagan; shu asosda 1998-yilda Rim diplomatik konferensiyasi Statutni qabul qilgan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1988-yilgi BMTning Narkotik vositalar va psixotrop moddalar bilan noqonuniy muomalaga qarshi konvensiyasi qaysi yangi chorani joriy etgan?",
+   "o": [
+    "Nazorat ostida yetkazib berish",
+    "Iste’molchilarni majburiy ekstraditsiya qilish",
+    "Ko‘knori ekishga xalqaro litsenziya berish",
+    "Tranzit yuklardan bojni bekor qilish"
+   ],
+   "c": 0,
+   "e": "Konvensiya shubhali yukni vakolatli organlar kuzatuvida o‘tkazib, ishtirokchilarni aniqlash usulini hamda xorijdagi mol-mulkni xatlashni nazarda tutgan.",
+   "s": "1988-y. BMT konvensiyasi 11-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1973-yilgi xalqaro himoyadan foydalanuvchi shaxslarga qarshi jinoyatlar to‘g‘risidagi konvensiya kimni ham shunday shaxs deb biladi?",
+   "o": [
+    "Xorijga turist sifatida borgan har qanday fuqaro",
+    "Xalqaro sport musobaqasi ishtirokchisi",
+    "Xorijda turgan hukumat boshlig‘i va hamroh oilasi",
+    "Chet el kompaniyasining boshqaruvchisi"
+   ],
+   "c": 2,
+   "e": "Xorijda bo‘lib turgan davlat boshlig‘i, hukumat boshlig‘i, tashqi ishlar vaziri va hamroh oila a’zolari, shuningdek maxsus himoyaga ega davlat vakillari va xalqaro tashkilot xodimlari kiradi.",
+   "s": "1973-y. Nyu-York konvensiyasi 1-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Rim Statutiga ko‘ra jinoyat ta’rifi noaniq bo‘lib chiqsa, u qanday talqin qilinadi?",
+   "o": [
+    "Jabrlanuvchilar manfaatini ko‘zlab",
+    "Prokuror taklif qilgan talqin bo‘yicha",
+    "Milliy qonunga analogiya qilish orqali",
+    "Ta’qib qilinayotgan shaxs foydasiga"
+   ],
+   "c": 3,
+   "e": "Jinoyat ta’rifi qat’iy talqin qilinadi va analogiya bilan kengaytirilmaydi; noaniqlik tergov, ta’qib yoki hukm qilinayotgan shaxs foydasiga hal etiladi.",
+   "s": "Rim Statuti 22-m. 2-b.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Xalqaro jinoyat sudi prokurori o‘z tashabbusi bilan tergov boshlamoqchi bo‘lsa, qaysi organning ruxsati talab etiladi?",
+   "o": [
+    "Ishtirokchi davlatlar assambleyasi",
+    "Dastlabki tergov palatasi",
+    "BMT Xavfsizlik Kengashi",
+    "Sud Prezidentligi"
+   ],
+   "c": 1,
+   "e": "Prokuror tergov uchun asosli sabab borligini aniqlasa, Dastlabki tergov palatasiga ruxsat so‘rab murojaat qiladi; palata ruxsat bersagina tergov boshlanadi.",
+   "s": "Rim Statuti 15-m. 3-b.",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "1993-yilgi MDH Minsk konvensiyasi faqat jinoiy ishlar bo‘yicha huquqiy yordamni tartibga soladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Konvensiya fuqarolik, oila va jinoiy ishlar bo‘yicha huquqiy yordamni qamraydi: tintuv, ekspertiza, so‘roq, qidiruv va shaxslarni topshirish shular jumlasidan.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Interpolga siyosiy, harbiy, diniy yoki irqiy xususiyatga ega ishlarga aralashish taqiqlangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Interpol faqat umumjinoiy jinoyatchilikka qarshi kurashda ko‘maklashadi; uning Nizomi siyosiy, harbiy, diniy va irqiy xususiyatdagi faoliyatni man etadi.",
+   "s": "Interpol Nizomi 3-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Davlat boshlig‘i yoki hukumat a’zosi maqomi shaxsni Xalqaro jinoyat sudi oldidagi javobgarlikdan ozod qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Statut rasmiy maqomdan qat’i nazar barchaga teng qo‘llaniladi; mansab immunitetlari Sudning yurisdiksiyani amalga oshirishiga to‘sqinlik qilmaydi va jazoni yengillashtirmaydi.",
+   "s": "Rim Statuti 27-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Ustuvor qarashga ko‘ra, «bir jinoyat uchun ikki marta javobgarlik yo‘q» prinsipi shartnomada boshqacha belgilanmagan bo‘lsa, bir davlat doirasida amal qiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Boshqa davlatda sudlangan yoki oqlangan shaxsni qayta ta’qib qilishni taqiqlash uchun alohida shartnoma kerak, masalan, 1972-yilgi Yevropa konvensiyasi.",
+   "s": "Fuqarolik va siyosiy huquqlar pakti 14-m. 7-b.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Rim Statuti ishtirokchisi Moravin davlatida general G. tinch aholini ommaviy qatl etishga buyruq bergani uchun sudlandi. Ish shoshilinch ko‘rilib, qilmish «xizmat vakolatini suiiste’mol qilish» deb baholandi va G. ga shartli jazo tayinlandi. Prokuror to‘plagan dalillar jarayon G. ni xalqaro javobgarlikdan saqlash uchun uyushtirilganini ko‘rsatadi. Xalqaro jinoyat sudi G. ni sud qila oladimi?",
+   "o": [
+    "Yo‘q, ne bis in idem qayta sudlashni so‘zsiz taqiqlaydi",
+    "Ha, milliy jarayon uni javobgarlikdan himoyalash uchun o‘tgan",
+    "Faqat Moravin hukumati rozilik bergandagina",
+    "Yo‘q, shartli jazo ham ijro etilgan hukm hisoblanadi"
+   ],
+   "c": 1,
+   "e": "Milliy sud jarayoni shaxsni Sud yurisdiksiyasidagi jinoyat uchun javobgarlikdan himoyalash maqsadida o‘tkazilgan bo‘lsa, ne bis in idem Sudga to‘siq bo‘lmaydi.",
+   "s": "Rim Statuti 20-m. 3-b.; 17-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Ochiq dengizda Qorasoy fuqarolaridan iborat qurollangan guruh xususiy qayiqdan Velor bayrog‘i ostidagi yuk kemasiga hujum qilib, ekipajni bog‘lab, yukni talon-toroj qildi. Yaqin atrofdagi Tamir davlatining harbiy kemasi guruhni qo‘lga oldi. Tamir na bayroq davlati, na hujumchilarning fuqarolik davlati. Tamir sudlari ularni sud qilishga haqlimi?",
+   "o": [
+    "Yo‘q, ish faqat bayroq davlati Velor vakolatida",
+    "Faqat Xalqaro jinoyat sudining ruxsati bilan",
+    "Ha, qaroqchilikka universal yurisdiksiya tatbiq etiladi",
+    "Yo‘q, ular fuqarolik davlati Qorasoyga topshirilishi shart"
+   ],
+   "c": 2,
+   "e": "Har qanday davlat ochiq dengizda qaroqchi kemani harbiy kemasi orqali ushlashi va bortdagilarni hibsga olishi mumkin; shu davlat sudlari jazo tayinlaydi.",
+   "s": "UNCLOS 105-m.; UNCLOS 107-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "9-bob. Flesh-kartadagi buyruq",
+  "intro": "D.M. bergan flesh-kartadagi yozuvda Belvar chegara polkining qo‘mondoni polkovnik N. Zarin bo‘yidagi Qumtepa va unga qo‘shni ikki qishloq aholisini bir kecha ichida haydab chiqarib, uylarni yoqishni buyuradi. K.H. yozuvni R.T. bilan qayta-qayta tinglab, bu endi davlatlararo chegara nizosi emas, aniq bir shaxsning xalqaro jinoyati ekanini anglaydi. Parlament minbarida A.S. darhol «genotsid!» deb hayqiradi, L.V. esa Sardoriyaning har qanday ayblovini «siyosiy o‘yin» deb ataydi. Rim Statuti ishtirokchisi bo‘lgan Sardoriya uchun Gaagadagi Xalqaro jinoyat sudi eshigi endi ochilishi mumkin edi.",
+  "outro": "Ertasi tongda D.M. tahririyati serveri buzilib, yozuvning nusxasi internetga tarqaladi — xakerlik izlari esa Tirkondagi noma’lum serverlarga olib boradi.",
+  "qs": [
+   {
+    "q": "Yozuvda polkovnik N. reja asosida uch qishloqning tinch aholisini haydab chiqarishni buyuradi. K.H. bu qilmishni Rim Statuti bo‘yicha qanday baholaydi?",
+    "o": [
+     "Aholini majburan ko‘chirish — insoniyatga qarshi jinoyat",
+     "Genotsid — milliy guruhni yo‘q qilish jinoyati",
+     "Agressiya jinoyati — davlatning bosqinchilik siyosati",
+     "Garovga olish — konvensiyaviy jinoyat"
+    ],
+    "e": "Tinch aholiga qarshi keng ko‘lamli yoki tizimli hujum doirasida aholini deportatsiya qilish yoki majburan ko‘chirish insoniyatga qarshi jinoyat hisoblanadi.",
+    "s": "Rim Statuti 7-m."
+   },
+   {
+    "q": "A.S. haydash voqeasini «genotsid» deb atamoqda. R.T. bu kvalifikatsiya uchun qaysi belgi isbotlanmaganini aytadi?",
+    "o": [
+     "Guruhni yo‘q qilishga qaratilgan maxsus niyat",
+     "Qurolli mojaro rasman e’lon qilingani",
+     "Qurbonlar soni kamida mingtaga yetgani",
+     "Davlat rahbarining yozma buyrug‘i"
+    ],
+    "e": "Genotsid milliy, etnik, irqiy yoki diniy guruhni to‘liq yoki qisman yo‘q qilish niyatida sodir etiladi; ko‘chirishning o‘zi bu niyatni isbotlamaydi.",
+    "s": "Rim Statuti 6-m."
+   },
+   {
+    "q": "L.V.: «Belvar Rim Statutida qatnashmaydi, Sud bizning polkovnikni sud qila olmaydi». K.H. Sud yurisdiksiyasini nimaga asoslaydi?",
+    "o": [
+     "Qishloqlar ishtirokchi davlat — Sardoriya hududida",
+     "Polkovnik N. Belvar fuqarosi ekanligi asosida",
+     "Belvarning BMT a’zosi ekanligi asosida",
+     "Belvar yurisdiksiyani oldindan tan olgani"
+    ],
+    "e": "Sud yurisdiksiyani jinoyat ishtirokchi davlat hududida yoki uning fuqarosi tomonidan sodir etilganda amalga oshiradi; ayblanuvchining fuqaroligi hal qiluvchi emas.",
+    "s": "Rim Statuti 12-m."
+   },
+   {
+    "q": "Sardoriya hukumati ishni Xalqaro jinoyat sudiga o‘zi yetkazmoqchi. R.T. qaysi yo‘lni tavsiya qiladi?",
+    "o": [
+     "Vaziyatni Prokurorga yuborish",
+     "Xalqaro Sudga da’vo arizasi berish",
+     "Bosh Assambleyadan rezolyutsiya so‘rash",
+     "Interpol orqali ayblov e’lon qilish"
+    ],
+    "e": "Ishtirokchi davlat jinoyat alomatlari bor vaziyatni Prokurorga yuborishi mumkin; BMT Xalqaro Sudi esa jismoniy shaxslarning jinoiy ishlarini ko‘rmaydi.",
+    "s": "Rim Statuti 13-m.; Rim Statuti 14-m."
+   },
+   {
+    "q": "A.S.: «Hukumat ikkilansa-chi?» K.H. Prokuror o‘z tashabbusi bilan tergov boshlashi uchun nima zarurligini tushuntiradi. Nima?",
+    "o": [
+     "Dastlabki tergov palatasining ruxsati",
+     "Xavfsizlik Kengashining roziligi",
+     "Belvar hukumatining roziligi",
+     "BMT Bosh kotibining topshirig‘i"
+    ],
+    "e": "Prokuror o‘z tashabbusi bilan tergov boshlashi mumkin, biroq yetarli asos borligi to‘g‘risida Dastlabki tergov palatasidan ruxsat olishi lozim.",
+    "s": "Rim Statuti 15-m."
+   },
+   {
+    "q": "Belvar Xavfsizlik Kengashidagi ittifoqchilari orqali tergovni to‘xtatmoqchi. R.T. Kengashning vakolati qanday ekanini aytadi?",
+    "o": [
+     "Tergovni 12 oyga kechiktirishni so‘rashi mumkin",
+     "Ishni yopib, sudyalarni almashtirishi mumkin",
+     "Chiqarilgan hukmni bekor qilishi mumkin",
+     "Tergovga hech qanday ta’sir ko‘rsata olmaydi"
+    ],
+    "e": "Xavfsizlik Kengashi VII bob asosidagi rezolyutsiya bilan tergov yoki ta’qibni 12 oyga to‘xtatishni so‘rashi mumkin; so‘rov shu tartibda yangilanishi mumkin.",
+    "s": "Rim Statuti 16-m."
+   },
+   {
+    "q": "Belvar harbiy sudi N. ni shoshilinch «vakolatni oshirish» uchun ramziy jarimaga tortdi — maqsad uni xalqaro ta’qibdan asrash edi. Sud ishni ko‘ra oladimi?",
+    "o": [
+     "Ko‘ra oladi: jarayon himoyalash maqsadida o‘tgan",
+     "Ko‘ra olmaydi: Belvar hukmi kuchga kirgan",
+     "Faqat Belvar roziligi bilan ko‘ra oladi",
+     "Faqat jarima to‘lanmagan bo‘lsa ko‘ra oladi"
+    ],
+    "e": "Milliy jarayon shaxsni Sud yurisdiksiyasidagi jinoyat uchun javobgarlikdan himoyalash maqsadida o‘tkazilgan bo‘lsa, ne bis in idem Sudga to‘siq bo‘lmaydi.",
+    "s": "Rim Statuti 20-m. 3-b."
+   },
+   {
+    "q": "N. tez orada Belvar mudofaa vazirining o‘rinbosari etib tayinlanadi. L.V. uning rasmiy maqomiga tayanadi. K.H. qanday javob beradi?",
+    "o": [
+     "Lavozim Sud oldida javobgarlikdan ozod qilmaydi",
+     "Vazir o‘rinbosari Sud yurisdiksiyasidan ozod",
+     "Faqat lavozimdan ketgach javobgar bo‘ladi",
+     "Belvar parlamenti ruxsati bilan javobgar bo‘ladi"
+    ],
+    "e": "Davlat yoki hukumat boshlig‘i, mansabdor shaxs sifatidagi rasmiy maqom jinoiy javobgarlikdan ozod qilmaydi va jazoni yengillashtirish asosi bo‘lmaydi.",
+    "s": "Rim Statuti 27-m."
+   },
+   {
+    "q": "Yozuvda N. «Bosh shtab buyrug‘ini bajaryapman» deydi. Uning himoyachisi shunga tayanmoqchi. K.H. nimani ta’kidlaydi?",
+    "o": [
+     "Bunday buyruq ochiq-oydin g‘ayriqonuniy",
+     "Yuqori buyruq har doim javobgarlikni istisno qiladi",
+     "Buyruq yozma bo‘lsa, javobgarlik istisno etiladi",
+     "Bajaruvchi emas, faqat davlat javob beradi"
+    ],
+    "e": "Genotsid yoki insoniyatga qarshi jinoyat sodir etish haqidagi buyruqlar ochiqdan-ochiq g‘ayriqonuniy hisoblanadi va bajaruvchini javobgarlikdan ozod qilmaydi.",
+    "s": "Rim Statuti 33-m."
+   },
+   {
+    "q": "D.M. aniqlaydi: N. ning boshlig‘i bo‘lgan general buyruqni ratsiya orqali eshitgan, lekin to‘xtatish uchun hech narsa qilmagan. Generalning javobgarligi qanday ataladi?",
+    "o": [
+     "Qo‘mondon va boshliqlarning javobgarligi",
+     "Davlatning xalqaro-huquqiy javobgarligi",
+     "Jamoaviy jinoiy javobgarlik",
+     "Aybsiz ob’ektiv javobgarlik"
+    ],
+    "e": "Harbiy qo‘mondon qo‘l ostidagilar jinoyatini bilib turib, uning oldini olish yoki jazolash uchun zarur choralarni ko‘rmasa, o‘zi jinoiy javobgar bo‘ladi.",
+    "s": "Rim Statuti 28-m."
+   },
+   {
+    "q": "N. ning advokati: «Majburiy ko‘chirish Belvar Jinoyat kodeksida alohida jinoyat sifatida yo‘q». K.H. qaysi qoidani eslatadi?",
+    "o": [
+     "Qilmish Statut bo‘yicha jinoyat ekani hal qiluvchi",
+     "Belvar kodeksida yo‘qligi javobgarlikni istisno qiladi",
+     "Sud Belvar kodeksini qo‘llashi shart",
+     "Jinoyatlik Sardoriya kodeksi bilan belgilanadi"
+    ],
+    "e": "Shaxs qilmishi sodir etilgan paytda Sud yurisdiksiyasidagi jinoyat bo‘lsa javobgar bo‘ladi; jinoyat tarkibi xalqaro huquq bo‘yicha aniqlanadi.",
+    "s": "Rim Statuti 22-m."
+   },
+   {
+    "q": "N. Tirkonga qochadi. Sardoriya prokuraturasi uni topish va vaqtincha hibsga olish uchun Interpol orqali qaysi xabarnomani so‘raydi?",
+    "o": [
+     "Qizil xabarnoma",
+     "Sariq xabarnoma",
+     "Qora xabarnoma",
+     "Yashil xabarnoma"
+    ],
+    "e": "Qizil xabarnoma qidiruvdagi shaxsni topish va keyinchalik topshirish maqsadida vaqtincha hibsga olishni so‘rab tarqatiladi; sariq — bedarak yo‘qolganlar, qora — aniqlanmagan jasadlar uchun.",
+    "s": ""
+   },
+   {
+    "q": "A.S. Interpol agentlari N. ni Tirkonda zudlik bilan qo‘lga olishini talab qiladi. R.T. vaziyatni qanday tushuntiradi?",
+    "o": [
+     "Hibsni Interpol emas, milliy politsiya amalga oshiradi",
+     "Interpol agentlari istalgan davlatda hibsga oladi",
+     "Interpol shaxsni faqat Lionda hibsga oladi",
+     "Interpol hibsi uchun Xalqaro Sud ruxsati kerak"
+    ],
+    "e": "Interpol axborot almashish va xalqaro qidiruvni muvofiqlashtiradi; hibsga olishni a’zo davlatning milliy organlari o‘z qonunchiligi asosida amalga oshiradi.",
+    "s": ""
+   },
+   {
+    "q": "Sud N. ga hibs ordeni chiqaradi. L.V.: «Ishtirokchi davlat Tirkon ekstraditsiya shartnomasisiz uni berolmaydi». K.H. qanday e’tiroz bildiradi?",
+    "o": [
+     "Bu ekstraditsiya emas, Sudga topshirish majburiyati",
+     "Ikki tomonlama ekstraditsiya shartnomasi kerak",
+     "Tirkon faqat o‘z fuqarolarini topshira oladi",
+     "Topshirish uchun Belvar roziligi shart"
+    ],
+    "e": "Statut davlat shaxsni Sudga berishini «topshirish», boshqa davlatga berishini «ekstraditsiya» deb farqlaydi; ishtirokchi davlat hibs va topshirish so‘roviga amal qilishi shart.",
+    "s": "Rim Statuti 89-m.; Rim Statuti 102-m."
+   },
+   {
+    "q": "Sardoriya sudi ilgari shu voqeada ishtirok etgan askar E. ni yakuniy hukm bilan oqlagan edi. A.S. uni Sardoriyada qayta sud qilishni talab qiladi. K.H. nima deydi?",
+    "o": [
+     "Yakuniy oqlangan shaxs qayta sud qilinmaydi",
+     "Yangi siyosiy vaziyat qayta sud uchun asos",
+     "Parlament qarori bilan qayta sud qilinadi",
+     "Interpol so‘rovi bo‘lsa qayta sud qilinadi"
+    ],
+    "e": "Davlat qonuni va protsessual tartibiga ko‘ra yakuniy sudlangan yoki oqlangan shaxs o‘sha jinoyat uchun qayta sud qilinmaydi va jazolanmaydi.",
+    "s": "Fuqarolik va siyosiy huquqlar pakti 14-m. 7-b."
+   }
+  ]
+ }
+}

@@ -1,0 +1,891 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif, 2-karta izohi: «to‘g‘ridan to‘g‘ri» imlosi «to‘g‘ridan-to‘g‘ri» deb tuzatildi. 2) tasnif, 6-karta izohi: chegara masalalari «faqat» muzokara orqali hal etiladi degan ortiqcha qat’iy da’vo olib tashlandi. Arbitraj ham tinch vosita, shu sabab «tinch muzokaralar orqali hal etilishi lozim» deb yumshatildi. 3) duel, 6-savol izohi: Markaziy Osiyo ustuvorligi BMT BA 72-sessiyasida «e’lon qilingan» emas. Prezident uni shu sessiyada ta’kidlagan, matn shunga moslab tuzatildi. Qolgan qismlar tekshirildi: son va uzunlik talablari, kalitlar, 17-, 18-, 93-, 109-moddalar, sanalar va takrorlar bo‘yicha qoidalar bajarilgan.\noyin: 1) boron[3]: «Harbiy-siyosiy blokka a’zolik e’lon qilindi» varianti 44 belgidan iborat edi (chegara 40). U «Harbiy blokka a’zolik e’lon qilindi» deb qisqartirildi. 2) juft[3]: «ilk bor e’lon qilingan» degan da’vo manbada tasdiqlanmagan. Chap qism «1990-yilda xalqaro huquqqa sodiqlikni e’lon qilgan» deb aniqlashtirildi. 3) juft[3]: «Respublikaning milliy armiyaga…» chap qismi 62 belgi edi (chegara 60). U «Milliy armiyaga ega bo‘lish huquqini qayd etgan» deb qisqartirildi. 4) juft[4]: «Xalqaro moliya institutlari bilan yirik investitsiya loyihalari» chap qismi 61 belgi edi. U «Xalqaro moliya institutlari bilan yirik loyihalar» deb qisqartirildi. 5) mos «Denonsatsiya»: ta’rif «Konstitutsiya 93-m.» manba qatoriga mos emasdi, chunki 93-modda denonsatsiyani Oliy Majlis palatalari vakolati sifatida belgilaydi. Ta’rif «Oliy Majlis palatalari xalqaro shartnomadan chiqishi» deb moslashtirildi. Qolgan kalitlar, izohlar, manba qatorlari va son qoidalari tekshirildi va tasdiqlandi.\nquiz: 1) tn1 (Prezident imzolaydi, Oliy Majlis ratifikatsiya qiladi) mavjud «ratifikatsiya va denonsatsiya kimning vakolatiga kiradi?» savolini takrorlaydi. Bu fakt kz2 va mc5 da ham sinalgani uchun tn1 1992-yil 14-yanvardagi farmon haqidagi to‘g‘ri tasdiq bilan almashtirildi (l=2, s=\"\"). 2) tn2 (gumanitar xavfsizlik) mavjud tn (ekologik xavfsizlik milliy xavfsizlik yo‘nalishlariga kiradimi) va mc4 bilan bir mazmunni takrorlaydi. U yangi tashqi siyosatdagi iqtisodiy komponent haqidagi oson to‘g‘ri tasdiq bilan almashtirildi (l=1). 3) tn3 davlat xavfsizligi ta’rifini sinaydi va mavjud «...qanday ataladi?» savolini takrorlaydi. U jamoat xavfsizligi ta’rifi tarkibi bo‘yicha noto‘g‘ri tasdiq bilan almashtirildi (l=3). tn javoblari muvozanati 2 «To‘g‘ri» / 2 «Noto‘g‘ri» bo‘lib saqlandi; qiyinlik taqsimoti 4/6/5. Qolgan 12 savol kalit, izoh, manba, format va imlo jihatidan to‘g‘ri, o‘zgarishsiz qoldirildi.\nsyujet: 1) 14-savol (ratifikatsiya ikki palataning birgalikdagi vakolati) MAVJUD savol bilan mazmunan takror edi — Prezidentning muzokara olib borish va shartnoma imzolash vakolati (Konstitutsiya 109-m.) bo‘yicha yangi syujet savoli bilan almashtirildi. 2) 2-savol matnidagi «harbiy blok» iborasi javobni ochib qo‘yardi — stem qayta yozildi. 3) 5-savolda «iqtisodga yuz tutgan» iborasi javobni ochardi, chalg‘ituvchilar esa ochiq-oydin noto‘g‘ri edi — stem va variantlar ishonarliroq qilib qayta tuzildi. 4) 6-savolda uchta chalg‘ituvchi «Faqat…» bilan boshlanib, to‘g‘ri javob ajralib turardi — variantlar bir xil uslubga keltirildi. Qolgan savollar, manba qatorlari, intro/outro va qahramonlar qoidalarga mos.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda xalqaro huquqning qaysi umume’tirof etilgan prinsipi buzilgan yoki amalga oshirilgan?",
+     "cats": [
+      "Kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik",
+      "Boshqa davlatlarning ichki ishlariga aralashmaslik",
+      "Nizolarni tinch yo‘l bilan hal etish",
+      "Chegaralarning buzilmasligi"
+     ],
+     "cards": [
+      {
+       "t": "A davlati qo‘shni B davlatiga talablari bajarilmasa, uch kun ichida havo hujumi uyushtirishini ochiq ultimatum tarzida e’lon qildi.",
+       "c": 0,
+       "e": "Prinsip faqat haqiqiy qurolli harakatni emas, kuch bilan tahdid qilishni ham taqiqlaydi. Hujum boshlanmagan bo‘lsa ham, ultimatumning o‘zi buzilish hisoblanadi.",
+       "s": "Konstitutsiya 17-m. 2-q."
+      },
+      {
+       "t": "A davlatining harbiy kemalari B davlati portini qamal qilib, unga yaqinlashgan ta’minot kemalarini o‘qqa tuta boshladi.",
+       "c": 0,
+       "e": "Dengiz blokadasi va kemalarni o‘qqa tutish to‘g‘ridan-to‘g‘ri qurolli kuch ishlatishdir. Bu xalqaro munosabatlarda kuch ishlatishni taqiqlovchi prinsipni qo‘pol buzadi.",
+       "s": "Konstitutsiya 17-m. 2-q."
+      },
+      {
+       "t": "A davlati B davlatidagi prezidentlik saylovida o‘ziga ma’qul nomzodni yashirin moliyalashtirib, uning shtabiga yo‘riqnomalar yubordi.",
+       "c": 1,
+       "e": "Saylov boshqa davlatning ichki vakolatiga kiradi. Nomzodni yashirin moliyalashtirish va boshqarish uning siyosiy jarayoniga tashqaridan aralashishdir.",
+       "s": "Konstitutsiya 17-m. 2-q."
+      },
+      {
+       "t": "A davlati B davlatiga hukumat tarkibini o‘zgartirmasa, savdo imtiyozlarini bekor qilishini bildirib, vazirlikka o‘z nomzodlarini ko‘rsatdi.",
+       "c": 1,
+       "e": "Hukumat tarkibini shakllantirish davlatning ichki ishi. Iqtisodiy bosim o‘tkazib, vazirlarni tanlashga ta’sir ko‘rsatish aralashmaslik prinsipini buzadi.",
+       "s": "Konstitutsiya 17-m. 2-q."
+      },
+      {
+       "t": "Suv taqsimoti bo‘yicha uzoq kelishmovchilikdan so‘ng A va B davlatlari nizoni xalqaro arbitrajga topshirishga yozma ravishda kelishdi.",
+       "c": 2,
+       "e": "Arbitraj, muzokara va vositachilik nizolarni tinch hal etishning xalqaro huquqda tan olingan vositalaridir. Bu holatda tomonlar prinsipga amal qilgan.",
+       "s": "Konstitutsiya 17-m. 2-q."
+      },
+      {
+       "t": "A davlati chegara chizig‘idagi belgilarni tunda bir necha yuz metr ichkariga surib, shu hududni o‘ziniki deb e’lon qildi.",
+       "c": 3,
+       "e": "Kelishilgan chegara chizig‘ini bir tomonlama o‘zgartirish taqiqlanadi. Chegara masalalari delimitatsiya va demarkatsiya bo‘yicha tinch muzokaralar orqali hal etilishi lozim.",
+       "s": "Konstitutsiya 17-m. 2-q."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Konstitutsiyaviy qoidani u mustahkamlangan modda bilan juftlang",
+     "pairs": [
+      [
+       "O‘zbekiston xalqaro munosabatlarning to‘la huquqli subyekti",
+       "17-modda"
+      ],
+      [
+       "Tinchliksevar tashqi siyosat, ikki va ko‘p tomonlama hamkorlik",
+       "18-modda"
+      ],
+      [
+       "Xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish",
+       "93-modda"
+      ],
+      [
+       "Prezidentning muzokaralar olib borishi va shartnomalar imzolashi",
+       "109-modda"
+      ]
+     ],
+     "e": "Tashqi siyosatning asosiy prinsiplari Konstitutsiya IV bobida mustahkamlangan. Shartnoma imzolash Prezident vakolatiga, ratifikatsiya va denonsatsiya esa Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi.",
+     "s": ""
+    },
+    {
+     "title": "Mustaqillik va mudofaa tarixidagi hujjatni uning sanasi bilan juftlang",
+     "pairs": [
+      [
+       "Mustaqillik deklaratsiyasining qabul qilinishi",
+       "1990-yil 20-iyun"
+      ],
+      [
+       "Davlat mustaqilligi asoslari to‘g‘risidagi Konstitutsiyaviy qonun",
+       "1991-yil 31-avgust"
+      ],
+      [
+       "Sobiq Ittifoq harbiy qismlarini respublikaga o‘tkazgan qaror",
+       "1992-yil 14-yanvar"
+      ],
+      [
+       "Mustaqil O‘zbekistonning birinchi Konstitutsiyasi",
+       "1992-yil 8-dekabr"
+      ]
+     ],
+     "e": "Deklaratsiyada xalqaro huquq prinsiplariga sodiqlik e’lon qilingan. Konstitutsiyaviy qonun milliy gvardiya tuzish huquqini bergan, Oliy Kengash qarori Qurolli Kuchlar o‘zagini yaratgan, Konstitutsiya ularga asos bo‘lgan.",
+     "s": ""
+    }
+   ],
+   "duel": [
+    {
+     "q": "1970-yilgi Xalqaro huquq prinsiplari to‘g‘risidagi deklaratsiya nechta asosiy prinsipni qamrab olgan?",
+     "o": [
+      "Yettita",
+      "Beshta",
+      "O‘nta",
+      "To‘qqizta"
+     ],
+     "c": 0,
+     "e": "Deklaratsiya yetti prinsipni belgilagan. 1975-yilgi Xelsinki Yakunlovchi akti yana uchtasini qo‘shgani sababli ko‘pincha o‘nta universal prinsip haqida gapiriladi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaning tashqi siyosat prinsiplari sanab o‘tilgan qismida qaysi biri alohida nomlanmagan?",
+     "o": [
+      "Majburiyatlarni vijdonan bajarish",
+      "Davlatlarning suveren tengligi",
+      "Nizolarni tinch yo‘l bilan hal etish",
+      "Ichki ishlarga aralashmaslik"
+     ],
+     "c": 0,
+     "e": "Majburiyatlarni vijdonan bajarish prinsipi 1970-yilgi Deklaratsiyada bor. Konstitutsiyada u alohida sanalmagan, biroq «umume’tirof etilgan boshqa prinsip va normalar» havolasi orqali qamrab olinadi.",
+     "s": "Konstitutsiya 17-m. 2-q."
+    },
+    {
+     "q": "Milliy xavfsizlikning siyosiy va iqtisodiy yo‘nalishlari qanday jihatlarga qarab yana bo‘linadi?",
+     "o": [
+      "Ichki va tashqi",
+      "Harbiy va fuqaroviy",
+      "Mintaqaviy va global",
+      "Davlat va jamoat"
+     ],
+     "c": 0,
+     "e": "Siyosiy xavfsizlik ichki siyosiy va tashqi siyosiy, iqtisodiy xavfsizlik esa ichki iqtisodiy va tashqi iqtisodiy xavfsizlikka bo‘linadi.",
+     "s": ""
+    },
+    {
+     "q": "Jamiyatning qonunga xilof tajovuzlar, millatlararo nizolar va favqulodda vaziyatlardan himoyalanganlik holati qanday ataladi?",
+     "o": [
+      "Jamoat xavfsizligi",
+      "Davlat xavfsizligi",
+      "Axborot xavfsizligi",
+      "Gumanitar xavfsizlik"
+     ],
+     "c": 0,
+     "e": "Jamoat xavfsizligi jamiyatning barqaror rivojlanishiga xizmat qiladi. Davlat xavfsizligi esa konstitutsiyaviy tuzum, suverenitet va hududiy yaxlitlikning himoyalanganligini anglatadi.",
+     "s": ""
+    },
+    {
+     "q": "Huquq subyektlarining tabiiy huquqlariga bevosita daxldor bo‘lgan holat, jarayon yoki masala qanday ataladi?",
+     "o": [
+      "Huquqiy manfaat",
+      "Huquqiy siyosat",
+      "Milliy xavfsizlik",
+      "Tashqi siyosat"
+     ],
+     "c": 0,
+     "e": "Huquqiy manfaat — tabiiy huquqlarga bevosita daxldor holat. Huquqiy siyosat esa shunday masalalarni ilmiy asoslangan qonun asosida tartibga solish faoliyatidir.",
+     "s": ""
+    },
+    {
+     "q": "O‘zbekiston tashqi siyosatida qaysi mintaqa ustuvor yo‘nalish deb belgilangan?",
+     "o": [
+      "Markaziy Osiyo",
+      "Janubiy Kavkaz",
+      "Yaqin Sharq",
+      "Sharqiy Yevropa"
+     ],
+     "c": 0,
+     "e": "Prezident BMT Bosh Assambleyasining 72-sessiyasida bu ustuvorlikni ta’kidlagan. Maqsad — mintaqani barqarorlik, izchil taraqqiyot va yaxshi qo‘shnichilik hududiga aylantirish.",
+     "s": ""
+    },
+    {
+     "q": "1991-yil 31-avgustdagi Konstitutsiyaviy qonunda mudofaa sohasida respublikaning qaysi huquqi qayd etilgan?",
+     "o": [
+      "Milliy gvardiya (armiya)ga ega bo‘lish",
+      "Harbiy bloklarga a’zo bo‘lish",
+      "Xorijiy bazalarni joylashtirish",
+      "Umumiy harbiy majburiyatni bekor qilish"
+     ],
+     "c": 0,
+     "e": "Qonunda davlatning o‘z milliy gvardiyasi (armiyasi)ga ega bo‘lishi ta’kidlangan. Bu Qurolli Kuchlar mavjud bo‘lishining dastlabki huquqiy asosi bo‘ldi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra kim muzokaralar olib boradi va O‘zbekiston nomidan xalqaro shartnomalarni imzolaydi?",
+     "o": [
+      "Prezident",
+      "Senat",
+      "Vazirlar Mahkamasi",
+      "Qonunchilik palatasi"
+     ],
+     "c": 0,
+     "e": "Muzokara olib borish va shartnomani imzolash Prezident vakolatiga kiradi. Ratifikatsiya va denonsatsiya esa Oliy Majlis palatalarining birgalikdagi vakolatidir.",
+     "s": "Konstitutsiya 109-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Tinchliksevar tashqi siyosat va ikki hamda ko‘p tomonlama hamkorlik Konstitutsiyaning qaysi moddasida?",
+     "o": [
+      "18-modda",
+      "17-modda",
+      "93-modda",
+      "109-modda"
+     ],
+     "e": "18-moddaga ko‘ra O‘zbekiston davlatlar va xalqaro tashkilotlar bilan ikki va ko‘p tomonlama munosabatlarni rivojlantiruvchi tinchliksevar siyosat yuritadi.",
+     "s": ""
+    },
+    {
+     "q": "Xalqaro huquq prinsiplariga sodiqlik e’lon qilingan Mustaqillik deklaratsiyasi qachon qabul qilingan?",
+     "o": [
+      "1990-yil 20-iyun",
+      "1991-yil 31-avgust",
+      "1992-yil 8-dekabr",
+      "1991-yil 1-sentabr"
+     ],
+     "e": "1990-yil 20-iyundagi Mustaqillik deklaratsiyasida xalqaro huquqning umume’tirof etilgan prinsiplariga sodiqlik e’lon qilingan.",
+     "s": ""
+    },
+    {
+     "q": "Oliy Kengashning 1992-yil 14-yanvardagi qarori bilan mudofaa sohasida nima amalga oshirildi?",
+     "o": [
+      "Ittifoq qismlari respublikaga o‘tkazildi",
+      "Mudofaa doktrinasi rasman tasdiqlandi",
+      "Harbiy blokka a’zolik e’lon qilindi",
+      "Qurolli Kuchlar Bosh shtabi tugatildi"
+     ],
+     "e": "Qaror bilan sobiq Ittifoqning respublikadagi harbiy qismlari va tuzilmalari mustaqil davlat ixtiyoriga olinib, Qurolli Kuchlar o‘zagini tashkil etdi.",
+     "s": ""
+    },
+    {
+     "q": "Milliy xavfsizlik konsepsiyasi kabi konseptual hujjatlar qanday qilib huquqiy kuch oladi?",
+     "o": [
+      "Qonun yoki farmon bilan tasdiqlanib",
+      "Vazirlik buyrug‘i bilan",
+      "Imzolangan kundan o‘z-o‘zidan",
+      "Faqat referendumda ma’qullanib"
+     ],
+     "e": "Konseptual va dasturiy hujjatlar bevosita normativ hujjat bo‘lmasa-da, qonun yoki Prezident farmoni bilan tasdiqlanib huquqiy kuchga ega bo‘ladi.",
+     "s": ""
+    },
+    {
+     "q": "Amaldagi «O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida»gi Qonun qaysi yili qabul qilingan?",
+     "o": [
+      "2019-yil",
+      "1995-yil",
+      "2023-yil",
+      "2008-yil"
+     ],
+     "e": "Amaldagi qonun 2019-yilda qabul qilingan; u xalqaro shartnomalarni tuzish, bajarish va bekor qilish tartibini belgilaydi.",
+     "s": ""
+    },
+    {
+     "q": "Prezident Markaziy Osiyo ustuvorligini BMT Bosh Assambleyasining qaysi sessiyasida ta’kidlagan?",
+     "o": [
+      "72-sessiyasida",
+      "75-sessiyasida",
+      "70-sessiyasida",
+      "78-sessiyasida"
+     ],
+     "e": "72-sessiyada Markaziy Osiyo tashqi siyosatning ustuvor yo‘nalishi, tinch va taraqqiy etgan mintaqa esa asosiy maqsad ekani bayon qilingan.",
+     "s": ""
+    },
+    {
+     "q": "Chegaralar buzilmasligi prinsipini qo‘shgan Xelsinki Yakunlovchi akti qaysi yili qabul qilingan?",
+     "o": [
+      "1975-yil",
+      "1970-yil",
+      "1948-yil",
+      "1991-yil"
+     ],
+     "e": "1975-yilgi Yakunlovchi akt 1970-yilgi yetti prinsipga chegaralar buzilmasligi, hududiy yaxlitlik va inson huquqlarini hurmat qilishni qo‘shgan.",
+     "s": ""
+    },
+    {
+     "q": "Xalqaro huquq prinsiplari to‘g‘risidagi 1970-yilgi deklaratsiyani qaysi organ qabul qilgan?",
+     "o": [
+      "BMT Bosh Assambleyasi",
+      "BMT Xavfsizlik Kengashi",
+      "BMT Xalqaro Sudi",
+      "YXHT Doimiy kengashi"
+     ],
+     "e": "Deklaratsiya BMT Bosh Assambleyasi tomonidan qabul qilingan va BMT Ustaviga muvofiq yetti asosiy prinsipni tizimlashtirgan.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaga ko‘ra Qurolli Kuchlar nimani himoya qilish uchun tuziladi?",
+     "o": [
+      "Suverenitet va hududiy yaxlitlikni",
+      "Xorijdagi ittifoqchilar hududini",
+      "Vazirlarning shaxsiy xavfsizligini",
+      "Faqat chegaradagi bojxona postlarini"
+     ],
+     "e": "Qurolli Kuchlar davlat suvereniteti, hududiy yaxlitligi, aholining tinch hayoti va xavfsizligini himoya qilish uchun tuziladi.",
+     "s": "Konstitutsiya 152-m. 1-q."
+    },
+    {
+     "q": "O‘zbekiston Respublikasi Qurolli Kuchlarining Oliy Bosh Qo‘mondoni kim hisoblanadi?",
+     "o": [
+      "Prezident",
+      "Mudofaa vaziri",
+      "Bosh vazir",
+      "Senat Raisi"
+     ],
+     "e": "Konstitutsiyaga ko‘ra davlat boshlig‘i Qurolli Kuchlarning Oliy Bosh Qo‘mondoni hisoblanadi.",
+     "s": "Konstitutsiya 109-m."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vakolat yoki vazifani uning egasi bilan juftlang",
+     "pairs": [
+      [
+       "Muzokara olib borib, xalqaro shartnomani imzolaydi",
+       "Prezident"
+      ],
+      [
+       "Xalqaro shartnomani ratifikatsiya va denonsatsiya qiladi",
+       "Oliy Majlis palatalari"
+      ],
+      [
+       "Davlat suvereniteti va hududiy yaxlitligini himoya qiladi",
+       "Qurolli Kuchlar"
+      ]
+     ]
+    },
+    {
+     "title": "Himoya obyektini xavfsizlik turi bilan juftlang",
+     "pairs": [
+      [
+       "Konstitutsiyaviy tuzum, suverenitet va hududiy yaxlitlik",
+       "Davlat xavfsizligi"
+      ],
+      [
+       "Millatlararo nizolar va favqulodda vaziyatlardan himoya",
+       "Jamoat xavfsizligi"
+      ],
+      [
+       "Munosib turmush darajasi va barqaror rivojlanishni qamraydi",
+       "Milliy xavfsizlik"
+      ]
+     ]
+    },
+    {
+     "title": "Hujjatni uning mazmuni bilan juftlang",
+     "pairs": [
+      [
+       "1990-yilda xalqaro huquqqa sodiqlikni e’lon qilgan",
+       "Mustaqillik deklaratsiyasi"
+      ],
+      [
+       "Inson huquqlarini hurmat qilish prinsipini qo‘shgan",
+       "Xelsinki Yakunlovchi akti"
+      ],
+      [
+       "Milliy armiyaga ega bo‘lish huquqini qayd etgan",
+       "1991-y. Konstitutsiyaviy qonun"
+      ]
+     ]
+    },
+    {
+     "title": "Tashqi siyosat vositasini tushuncha bilan juftlang",
+     "pairs": [
+      [
+       "Tashqi siyosat maqsadlariga erishishning asosiy ijro vositasi",
+       "Diplomatiya"
+      ],
+      [
+       "Viza rejimini erkinlashtirish, madaniy-gumanitar aloqalar",
+       "Yumshoq kuch"
+      ],
+      [
+       "Xalqaro moliya institutlari bilan yirik loyihalar",
+       "Iqtisodiy komponent"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Huquqiy siyosat",
+     "b": "Ilmiy asosli qonun orqali tabiiy haqlarni tartibga solish",
+     "s": ""
+    },
+    {
+     "a": "Milliy xavfsizlik",
+     "b": "Shaxs, jamiyat, davlatning tahdidlardan himoyalanganligi",
+     "s": ""
+    },
+    {
+     "a": "Ratifikatsiya",
+     "b": "Xalqaro shartnomani Oliy Majlis palatalari tasdiqlashi",
+     "s": "Konstitutsiya 93-m."
+    },
+    {
+     "a": "Denonsatsiya",
+     "b": "Oliy Majlis palatalari xalqaro shartnomadan chiqishi",
+     "s": "Konstitutsiya 93-m."
+    },
+    {
+     "a": "Anklav",
+     "b": "Boshqa davlat hududi bilan har tomondan o‘ralgan hudud",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyat milliy xavfsizlikning qaysi yo‘nalishiga taalluqli?",
+     "cats": [
+      "Iqtisodiy xavfsizlik",
+      "Harbiy xavfsizlik",
+      "Axborot xavfsizligi",
+      "Ekologik xavfsizlik"
+     ],
+     "cards": [
+      {
+       "t": "Respublika yagona xorijiy yetkazib beruvchiga qaram bo‘lib qolmaslik uchun gaz importini bir necha davlat o‘rtasida taqsimladi.",
+       "c": 0,
+       "e": "Energiya ta’minotida tashqi qaramlikni kamaytirish tashqi iqtisodiy xavfsizlikni ta’minlash choralaridan biridir.",
+       "s": ""
+      },
+      {
+       "t": "Hukumat milliy valyutaning keskin qadrsizlanishi oldini olish uchun oltin-valyuta zaxiralarini mustahkamladi.",
+       "c": 0,
+       "e": "Moliyaviy barqarorlik va valyuta zaxiralarini himoya qilish ichki iqtisodiy xavfsizlik masalasidir.",
+       "s": ""
+      },
+      {
+       "t": "Yirik bankning to‘lovga qobiliyatsizligi butun moliya tizimini izdan chiqarishi xavfi paydo bo‘ldi.",
+       "c": 0,
+       "e": "Moliya tizimidagi tizimli tahdid davlatning barqaror ijtimoiy-iqtisodiy rivojlanishiga xavf soladi.",
+       "s": ""
+      },
+      {
+       "t": "Davlat chegarasi yaqinida noma’lum qurolli guruhlar to‘planganidan so‘ng chegara qo‘shinlari kuchaytirildi.",
+       "c": 1,
+       "e": "Hududiy yaxlitlikka qurolli tahdidni bartaraf etish va chegarani mudofaa qilish harbiy xavfsizlik yo‘nalishiga kiradi.",
+       "s": ""
+      },
+      {
+       "t": "Mudofaa vazirligi qo‘shinlarning jangovar tayyorgarligini tekshirish uchun keng ko‘lamli mashg‘ulot o‘tkazdi.",
+       "c": 1,
+       "e": "Qurolli Kuchlarning jangovar shayligini ta’minlash mudofaa qobiliyati, ya’ni harbiy xavfsizlik bilan bog‘liq.",
+       "s": ""
+      },
+      {
+       "t": "Xakerlar davlat xizmatlari portaliga hujum qilib, fuqarolarning shaxsiy ma’lumotlarini o‘g‘irlashga urindi.",
+       "c": 2,
+       "e": "Kibermakondagi hujum shaxs, jamiyat va davlat manfaatlariga tahdid bo‘lib, ilmiy-texnik va axborot xavfsizligi doirasiga kiradi.",
+       "s": ""
+      },
+      {
+       "t": "Hukumat davlat idoralarida faqat sertifikatlangan shifrlash vositalaridan foydalanishni majburiy qilib qo‘ydi.",
+       "c": 2,
+       "e": "Ma’lumotlarni texnik himoya qilish choralari axborot sohasidagi manfaatlar himoyalanganligini ta’minlaydi.",
+       "s": ""
+      },
+      {
+       "t": "Transchegaraviy daryoning yuqori oqimida suv keskin kamayib, quyi hududlarda qurg‘oqchilik xavfi tug‘ildi.",
+       "c": 3,
+       "e": "Suv resurslari tanqisligi va qurg‘oqchilik tabiiy muhit va aholi hayotiga tahdid bo‘lib, ekologik xavfsizlik masalasidir.",
+       "s": ""
+      },
+      {
+       "t": "Kimyo zavodidan zaharli chiqindilar ariqqa oqizilib, atrofdagi aholi salomatligiga xavf tug‘dirdi.",
+       "c": 3,
+       "e": "Atrof-muhitning ifloslanishi va uning salomatlikka ta’siri ekologik xavfsizlik yo‘nalishida ko‘riladi.",
+       "s": ""
+      },
+      {
+       "t": "Orol dengizining qurigan tubidan ko‘tarilayotgan tuzli changlar qo‘shni viloyatlarda kasalliklarni ko‘paytirdi.",
+       "c": 3,
+       "e": "Orol fojiasi oqibatlari mintaqaviy miqyosdagi ekologik tahdid bo‘lib, ekologik xavfsizlikni ta’minlashni talab qiladi.",
+       "s": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Quyidagi qonunlardan qaysi biri O‘zbekiston tashqi siyosatining huquqiy asoslaridan biri hisoblanadi?",
+    "o": [
+     "«Davlat fuqarolik xizmati to‘g‘risida»gi Qonun",
+     "«Murojaatlar to‘g‘risida»gi Qonun",
+     "O‘zbekiston Mudofaa doktrinasi to‘g‘risidagi Qonun",
+     "«Referendum to‘g‘risida»gi Qonun"
+    ],
+    "c": 2,
+    "e": "Tashqi siyosatning huquqiy asoslari Konstitutsiya, xalqaro shartnomalar va Mudofaa doktrinasi to‘g‘risidagi qonunlarda mustahkamlangan; qolganlari ichki munosabatlarga oid.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra O‘zbekiston davlatlar va xalqaro tashkilotlar bilan munosabatlarda qanday tashqi siyosatni amalga oshiradi?",
+    "o": [
+     "Tinchliksevar siyosatni",
+     "Faqat ikki tomonlama siyosatni",
+     "Yopiq, izolyatsion siyosatni",
+     "Faqat mintaqaviy siyosatni"
+    ],
+    "c": 0,
+    "e": "O‘zbekiston ikki va ko‘p tomonlama munosabatlarni har tomonlama rivojlantirishga qaratilgan tinchliksevar tashqi siyosatni amalga oshiradi.",
+    "s": "Konstitutsiya 18-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Quyidagilardan qaysi biri O‘zbekistonning to‘la huquqli xalqaro subyektligi namoyon bo‘lishiga kirmaydi?",
+    "o": [
+     "Xalqaro tashkilotlarga a’zo bo‘lish",
+     "Chet davlatlarda diplomatik vakolatxona ochish",
+     "Xalqaro majburiyatlarni vijdonan bajarish",
+     "Boshqa davlat ichki ishlarini hal qilish"
+    ],
+    "c": 3,
+    "e": "Subyektlik a’zolik, diplomatik aloqalar, shartnomalar tuzish va majburiyatlarni vijdonan bajarishda ko‘rinadi. Boshqa davlat ichki ishlariga aralashish esa prinsipga zid.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Milliy xavfsizlik yo‘nalishlari tasnifida axborot xavfsizligi qaysi yo‘nalishlar bilan bir guruhda sanaladi?",
+    "o": [
+     "Ijtimoiy va gumanitar",
+     "Ilmiy-texnikaviy va texnologik",
+     "Harbiy va ekologik",
+     "Ichki va tashqi siyosiy"
+    ],
+    "c": 1,
+    "e": "Tasnifda «ilmiy-texnikaviy, texnologik va axborot xavfsizligi» bitta yo‘nalish sifatida ko‘rsatiladi; ijtimoiy, gumanitar, harbiy, ekologik xavfsizlik alohida sanaladi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Davlatning xalqaro shartnomadan chiqishini rasmiylashtiruvchi huquqiy harakat qanday ataladi?",
+    "o": [
+     "Ratifikatsiya",
+     "Akkreditatsiya",
+     "Denonsatsiya",
+     "Implementatsiya"
+    ],
+    "c": 2,
+    "e": "Denonsatsiya — shartnomadan chiqish; ratifikatsiya esa shartnomani majburiy deb tasdiqlash. Ikkalasi ham Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi.",
+    "s": "Konstitutsiya 93-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Diplomatiya davlatning tashqi siyosatiga nisbatan qanday o‘rin tutadi?",
+    "o": [
+     "Uning asosiy ijro vositasi",
+     "Uning mustaqil muqobili",
+     "Ichki siyosatning bir turi",
+     "Faqat protokol marosimi"
+    ],
+    "c": 0,
+    "e": "Tashqi siyosat diplomatiya bilan chambarchas bog‘liq: diplomatiya uning asosiy ijro vositasi, ya’ni maqsadlarga erishish usullari majmui hisoblanadi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Xalqaro huquqning asosiy prinsiplari qanday xususiyatga ega normalar sifatida tavsiflanadi?",
+    "o": [
+     "Tavsiyaviy, ixtiyoriy normalar",
+     "Faqat ikki tomonlama normalar",
+     "Dispozitiv, o‘zgaruvchan normalar",
+     "Jus cogens — qat’iy normalar"
+    ],
+    "c": 3,
+    "e": "Asosiy prinsiplar xalqaro munosabatlar subyektlarining yurish-turish normalari bo‘lib, jus cogens, ya’ni qat’iy va majburiy xarakterga ega.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "1990-yil 20-iyundagi Mustaqillik deklaratsiyasida davlatning oliy maqsadi nima deb belgilangan edi?",
+    "o": [
+     "Qurolli kuchlarni qudratli qilish",
+     "Inson huquq va erkinliklarini ta’minlash",
+     "Tashqi savdo hajmini oshirish",
+     "Davlat boshqaruvini markazlashtirish"
+    ],
+    "c": 1,
+    "e": "Deklaratsiyada xalqaro huquqning umume’tirof etilgan prinsiplariga sodiqlik e’lon qilingan va davlatning oliy maqsadi inson huquq va erkinliklarini ta’minlashga xizmat qilish deb qayd etilgan.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Milliy xavfsizlik konsepsiyasi kabi konseptual hujjatlar qanday yo‘l bilan huquqiy kuchga ega bo‘ladi?",
+    "o": [
+     "Oliy sud Plenumining qarori bilan",
+     "Vazirlikning ichki buyrug‘i bilan",
+     "Qonun yoki farmon bilan tasdiqlanib",
+     "Xalqaro tashkilot roziligi bilan"
+    ],
+    "c": 2,
+    "e": "Konseptual va dasturiy hujjatlar bevosita normativ-huquqiy hujjat sanalmaydi, lekin qonunlar yoki Prezident farmonlari bilan tasdiqlanib, huquqiy kuch oladi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Oliy Kengashning 1992-yil 14-yanvardagi qarori bilan sobiq Ittifoqning respublika hududidagi harbiy qismlari O‘zbekiston ixtiyoriga olingan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Shu qaror bilan harbiy qismlar, qo‘shilmalar va harbiy-o‘quv yurtlari respublika ixtiyoriga olinib, Qurolli Kuchlar o‘zagini tashkil etgan.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Tashqi siyosiy faoliyatda iqtisodiy komponent ahamiyatining oshib borayotgani yangi O‘zbekiston tashqi siyosatining o‘ziga xos jihati hisoblanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Iqtisodiy komponentning kuchayishi «yumshoq kuch» vositalaridan faol foydalanish bilan birga yangi tashqi siyosatning o‘ziga xos jihati sifatida e’tirof etiladi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Jamoat xavfsizligi ta’rifi qonunga xilof tajovuzlardan himoyalanganlikni qamrab oladi, ammo favqulodda vaziyatlardan himoyalanganlikni o‘z ichiga olmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Jamoat xavfsizligi jamiyatning qonunga xilof tajovuzlar, ijtimoiy va millatlararo nizolar, favqulodda vaziyatlar va boshqa tahdidlardan himoyalanganligini anglatadi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Qonunchilikda «axborot borasidagi xavfsizlik» va «kiberxavfsizlik» tushunchalari bir xil ta’rif bilan berilgan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Axborot xavfsizligi axborot sohasidagi manfaatlar himoyasini, kiberxavfsizlik esa kibermakonda tashqi va ichki tahdidlardan himoyalanganlikni anglatadi.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Ardaniya bilan chegaradagi anklav hududda suvdan foydalanish yuzasidan kelishmovchilik chiqdi. Bir deputat chegara bo‘yiga harbiy texnika olib borib, qo‘shni tomonni «ko‘ndirish»ni taklif qildi. Boshqa deputat delimitatsiya bo‘yicha qo‘shma hukumatlararo komissiya tuzishni ilgari surdi. Konstitutsiyaga ko‘ra qaysi baho to‘g‘ri?",
+    "o": [
+     "Ikkala taklif ham maqbul, tanlov hukumat ixtiyorida",
+     "Komissiya maqbul, harbiy bosim kuch bilan tahdid sanaladi",
+     "Harbiy bosim maqbul, chunki hududiy yaxlitlik ustun",
+     "Masalani faqat xalqaro sud hal qilishi shart"
+    ],
+    "c": 1,
+    "e": "Tashqi siyosat kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik va nizolarni tinch yo‘l bilan hal etish prinsiplariga asoslanadi; chegara masalalari muzokara orqali hal etiladi.",
+    "s": "Konstitutsiya 17-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "O‘zbekiston Lorvan davlati bilan tuzgan va Oliy Majlis ratifikatsiya qilgan investitsiya shartnomasi kutilgan natija bermadi. Vazirlar Mahkamasi o‘z qarori bilan shartnomani denonsatsiya qilib, Lorvanga nota yubormoqchi. Hukumat tashqi iqtisodiy aloqalarni ijro hokimiyati boshqaradi, deb hisoblaydi. Bu yondashuvga qanday baho beriladi?",
+    "o": [
+     "To‘g‘ri, chunki shartnoma iqtisodiy xususiyatga ega",
+     "To‘g‘ri, agar Prezident roziligi olinsa",
+     "Noto‘g‘ri, faqat Konstitutsiyaviy sud denonsatsiya qiladi",
+     "Noto‘g‘ri, denonsatsiya Oliy Majlis palatalari vakolati"
+    ],
+    "c": 3,
+    "e": "Ratifikatsiya qilingan shartnomani denonsatsiya qilish Oliy Majlis palatalarining birgalikdagi vakolati; hukumat qarori yoki Prezident roziligi bu tartibni almashtira olmaydi.",
+    "s": "Konstitutsiya 93-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "Asosiy qonun izidan",
+   "chars": [
+    {
+     "kod": "D.S.",
+     "ism": "Dilnoza Saidova",
+     "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+    },
+    {
+     "kod": "A.R.",
+     "ism": "Asror Rahimov",
+     "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+    },
+    {
+     "kod": "M.Q.",
+     "ism": "Malika Qodirova",
+     "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Botir To‘rayev",
+     "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+    },
+    {
+     "kod": "N.X.",
+     "ism": "Nodir Xolmatov",
+     "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+    }
+   ],
+   "nom": "6-bob. Tepalikdagi «logistika markazi»",
+   "intro": "Konstitutsiyaviy sud xabarida murojaatchi sifatida «Valdoriya–Vodiy hamkorlik jamg‘armasi» ko‘rsatilgan edi. D.S. reyestrni tekshirib, uning hammuassislaridan biri N.X. ekanini aniqladi. Ertalab A.R. va M.Q. bitim loyihasining ilovasini qatorma-qator o‘qib chiqdi: «Nordbild» chegara yaqinidagi tepalikda «logistika markazi» qurishi va uni Valdoriya harbiy qismi qo‘riqlashi ko‘zda tutilgan ekan. Tushda B.T. klinikaga hovliqib kirdi — mahallada markaz atrofida turli mish-mishlar tarqalayotgan edi, kechga yaqin esa klinika sayti ham ishlamay qoldi.",
+   "outro": "Tun yarmida D.S.ning telefoniga noma’lum raqamdan xabar keldi: «Ilovaning uchinchi sahifasini Senatga yetib bormasidan oldin o‘qing — u yerda chegara xaritasi bor».",
+   "qs": [
+    {
+     "q": "Bitim ilovasida logistika markazini Valdoriya harbiy qismi doimiy qo‘riqlashi yozilgan. A.R. bu bandni qaysi tamoyilga zid deb topdi?",
+     "o": [
+      "Xorijiy harbiy bazalarga yo‘l qo‘ymaslik",
+      "Iqtisodiy diplomatiyani kuchaytirish",
+      "Viza rejimini erkinlashtirish",
+      "Markaziy Osiyoni ustuvor deb bilish"
+     ],
+     "e": "O‘zbekiston o‘z hududida xorijiy davlatlarning harbiy bazalari joylashtirilishiga yo‘l qo‘ymaydi; doimiy turadigan xorijiy harbiy qism amalda bazaga tenglashadi.",
+     "s": ""
+    },
+    {
+     "q": "Ilovaning so‘nggi bandida O‘zbekiston «Shimoliy xavfsizlik ittifoqi»ga a’zo bo‘lib, uning qo‘shma qo‘mondonligiga bo‘ysunishi ko‘zda tutilgan. M.Q. qaysi tamoyilni eslatdi?",
+     "o": [
+      "Harbiy-siyosiy bloklardan uzoq turish",
+      "Ochiq va faol tashqi siyosat yuritish",
+      "Ko‘p tomonlama hamkorlikni kengaytirish",
+      "Xalqaro forumlarda faol qatnashish"
+     ],
+     "e": "Mamlakat uzoq muddatli milliy manfaatlarini ko‘zlab harbiy-siyosiy blok va alyanslardan uzoq turadi; ochiqlik va hamkorlik bloklarga qo‘shilishni anglatmaydi.",
+     "s": ""
+    },
+    {
+     "q": "Valdoriya elchixonasi xatida: «Bitim tasdiqlanmasa, chegara yaqinida qo‘shin mashqlari o‘tkaziladi». D.S. bu jumlani qaysi prinsipning buzilishi deb baholadi?",
+     "o": [
+      "Kuch bilan tahdid qilmaslik",
+      "Xalqlarning o‘z taqdirini belgilashi",
+      "Davlatlararo hamkorlik qilish",
+      "Inson huquqlarini hurmat qilish"
+     ],
+     "e": "Tashqi siyosat kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik prinsipiga asoslanadi; harbiy mashq bilan qo‘rqitib bitimga majburlash — kuch bilan tahdid.",
+     "s": "Konstitutsiya 17-m."
+    },
+    {
+     "q": "Bitimga ko‘ra markaz bo‘yicha har qanday nizo faqat Valdoriya sudida ko‘riladi, O‘zbekiston esa uning qarorini so‘zsiz ijro etadi. Bu band avvalo qaysi prinsipga zid?",
+     "o": [
+      "Davlatlarning suveren tengligi",
+      "Chegaralarning buzilmasligi",
+      "Davlatlarning hududiy yaxlitligi",
+      "Xalqlarning o‘z taqdirini belgilashi"
+     ],
+     "e": "Suveren tenglikda davlatlar teng huquqli; nizoni faqat bir tomon sudiga bo‘ysundirib, ikkinchisini so‘zsiz ijroga majburlash bu tenglikni yo‘qqa chiqaradi.",
+     "s": "Konstitutsiya 17-m."
+    },
+    {
+     "q": "N.X. o‘zini oqlab: «Bitim mamlakatga sarmoya va ish o‘rinlari olib keladi, bugungi diplomatiyada aynan shu birinchi o‘rinda-ku» dedi. U yangi tashqi siyosatning qaysi xususiyatiga tayanmoqda?",
+     "o": [
+      "Iqtisodiy komponent ahamiyatining oshishi",
+      "«Yumshoq kuch» vositalarining kengayishi",
+      "Markaziy Osiyoga ustuvor ahamiyat berish",
+      "Harbiy-siyosiy bloklardan uzoq turish"
+     ],
+     "e": "Yangi tashqi siyosatda iqtisodiy komponentning ahamiyati oshgan; biroq bu suverenitet va xorijiy bazalarga yo‘l qo‘ymaslik tamoyillaridan voz kechishni anglatmaydi.",
+     "s": ""
+    },
+    {
+     "q": "Valdoriya vakili D.S.ga: «O‘zbekiston faqat qo‘shnilari bilan ishlaydi, uzoq davlatlarga yo‘l yopiq» dedi. D.S. Konstitutsiyadagi qaysi qoidani eslatdi?",
+     "o": [
+      "Ikki va ko‘p tomonlama tinchliksevar hamkorlik",
+      "Qo‘shnilar bilan cheklangan mintaqaviy aloqa",
+      "Faqat ikki tomonlama shartnomaviy aloqalar",
+      "Ittifoqdoshlar bilan tanlab hamkorlik qilish"
+     ],
+     "e": "O‘zbekiston davlatlar va xalqaro tashkilotlar bilan ikki va ko‘p tomonlama munosabatlarni rivojlantiruvchi tinchliksevar siyosat yuritadi; Markaziy Osiyo ustuvor, ammo yagona emas.",
+     "s": "Konstitutsiya 18-m."
+    },
+    {
+     "q": "M.Q. B.T.ga O‘zbekistonning xalqaro munosabatlardagi maqomini tushuntirdi. To‘la huquqli xalqaro subyektlik quyidagilardan qaysi birida namoyon bo‘ladi?",
+     "o": [
+      "Chet davlatlar bilan shartnoma tuzish",
+      "Xorijiy sud qarorlarini so‘zsiz ijro etish",
+      "Chegara nazoratini xorijga topshirish",
+      "Boshqa davlat qonunlarini o‘zlashtirish"
+     ],
+     "e": "To‘la huquqli subyektlik xalqaro shartnomalar tuzish, tashkilotlarga a’zolik, diplomatik vakolatxonalar ochish va majburiyatlarni vijdonan bajarishda namoyon bo‘ladi.",
+     "s": "Konstitutsiya 17-m."
+    },
+    {
+     "q": "Shu kechasi klinika sayti va elektron pochtasiga tarmoq orqali hujum qilinib, mijozlar yozishmalari o‘chirib tashlandi. Bu tahdid xavfsizlikning qaysi turiga daxldor?",
+     "o": [
+      "Kiberxavfsizlik",
+      "Jamoat xavfsizligi",
+      "Ekologik xavfsizlik",
+      "Harbiy xavfsizlik"
+     ],
+     "e": "Kiberxavfsizlik — kibermakonda shaxs, jamiyat va davlat manfaatlarining tashqi va ichki tahdidlardan himoyalanganlik holati; tarmoq orqali hujum aynan shu sohaga tegadi.",
+     "s": ""
+    },
+    {
+     "q": "B.T.: «Mahallada markazga faqat bir millat vakillari ishga olinadi degan gap tarqaldi, janjal chiqishi mumkin». Xavfsizlikning qaysi turi xavf ostida?",
+     "o": [
+      "Jamoat xavfsizligi",
+      "Davlat xavfsizligi",
+      "Kiberxavfsizlik",
+      "Ilmiy-texnik xavfsizlik"
+     ],
+     "e": "Jamoat xavfsizligi — jamiyatning qonunga xilof tajovuzlar, ijtimoiy va millatlararo nizolar, favqulodda vaziyatlar kabi tahdidlardan himoyalanganlik holati.",
+     "s": ""
+    },
+    {
+     "q": "Loyiha hujjatlarida markaz chiqindilari chegaradosh daryoga oqizilishi ko‘rsatilgan. Milliy xavfsizlikning qaysi yo‘nalishi bevosita zarar ko‘radi?",
+     "o": [
+      "Ekologik xavfsizlik",
+      "Gumanitar xavfsizlik",
+      "Siyosiy xavfsizlik",
+      "Ilmiy-texnik xavfsizlik"
+     ],
+     "e": "Milliy xavfsizlik siyosiy, iqtisodiy, ijtimoiy, gumanitar, harbiy, ilmiy-texnik, axborot va ekologik yo‘nalishlarga bo‘linadi; daryoni ifloslantirish ekologik tahdid.",
+     "s": ""
+    },
+    {
+     "q": "M.Q. B.T.ga: «Fuqarolar huquqlari, munosib turmush darajasi, suverenitet va barqaror rivojlanish ta’minlangan holda shaxs, jamiyat va davlatning tahdidlardan himoyalanganligi». U nimani ta’rifladi?",
+     "o": [
+      "Milliy xavfsizlik",
+      "Davlat xavfsizligi",
+      "Jamoat xavfsizligi",
+      "Axborot xavfsizligi"
+     ],
+     "e": "Milliy xavfsizlik shaxs, jamiyat va davlatni birga qamraydi; davlat xavfsizligi esa konstitutsiyaviy tuzum, suverenitet va hududiy yaxlitlik himoyasiga qaratilgan.",
+     "s": ""
+    },
+    {
+     "q": "B.T. so‘radi: «Chegaraga xorijiy qo‘shin kelsa, bizni kim va nima uchun himoya qiladi?» Konstitutsiyaga ko‘ra Qurolli Kuchlar nimani himoya qiladi?",
+     "o": [
+      "Suverenitet, hududiy yaxlitlik va aholini",
+      "Xorijiy investorlar va ularning mulkini",
+      "Ittifoqdosh davlatlarning chegaralarini",
+      "Xususiy kompaniyalarning savdo obyektlarini"
+     ],
+     "e": "Qurolli Kuchlar davlat suvereniteti, hududiy yaxlitligi va aholi xavfsizligini himoya qiladi; xususiy yoki xorijiy manfaatlarni qo‘riqlash ularning vazifasi emas.",
+     "s": "Konstitutsiya 152-m. 1-q."
+    },
+    {
+     "q": "M.Q. arxivdan Qurolli Kuchlar o‘zagi qanday shakllanganini topdi. 1992-yil 14-yanvardagi Oliy Kengash qarori bilan nima amalga oshirilgan?",
+     "o": [
+      "Sobiq Ittifoq qismlari respublika ixtiyoriga o‘tdi",
+      "Mudofaa doktrinasi qonun sifatida tasdiqlandi",
+      "Milliy xavfsizlik konsepsiyasi qabul qilindi",
+      "Xalqaro shartnomalar haqidagi qonun qabul qilindi"
+     ],
+     "e": "Qaror bilan respublikadagi sobiq Ittifoq harbiy qismlari, qo‘shilmalari va harbiy o‘quv yurtlari mustaqil davlat ixtiyoriga olinib, Qurolli Kuchlar o‘zagini tashkil etdi.",
+     "s": ""
+    },
+    {
+     "q": "N.X.: «Jamg‘armamiz Valdoriya bilan matnni o‘zi kelishib, davlat nomidan imzolab qo‘yaversa bo‘ladi». D.S. e’tiroz bildirdi. Konstitutsiyaga ko‘ra muzokaralar olib borish va xalqaro shartnomalarni imzolash kimning vakolati?",
+     "o": [
+      "Respublika Prezidenti",
+      "Oliy Majlis Senati",
+      "Konstitutsiyaviy sud",
+      "Qonunchilik palatasi"
+     ],
+     "e": "Prezident muzokaralar olib boradi va xalqaro shartnomalarni imzolaydi; xususiy jamg‘arma davlat nomidan bitim tuza olmaydi, ratifikatsiya esa Oliy Majlis vakolatida.",
+     "s": "Konstitutsiya 109-m."
+    },
+    {
+     "q": "D.S. deputatlarga yozgan xatida: «Fuqarolarning tabiiy huquqlariga daxldor masala ratsional, ilmiy asoslangan qonun asosida hal etilishi kerak» dedi. Bu qaysi tushunchaning mohiyati?",
+     "o": [
+      "Huquqiy siyosat",
+      "Huquqiy manfaat",
+      "Tashqi siyosat",
+      "Iqtisodiy diplomatiya"
+     ],
+     "e": "Huquqiy siyosat — huquq subyektlarining tabiiy huquqlariga daxldor masalalarni ratsional va ilmiy asoslangan qonun asosida tartibga solish faoliyati.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

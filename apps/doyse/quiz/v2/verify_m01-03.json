@@ -1,0 +1,532 @@
+[
+ {
+  "i": 0,
+  "verdict": "ok",
+  "reason": "8-m. 1-q. elementlari bilan mos; distraktorlar (qonuniylik, demokratizm, insonparvarlik) aniq noto‘g‘ri."
+ },
+ {
+  "i": 1,
+  "verdict": "fix",
+  "reason": "«Qaysi prinsipga zid?» bahsli: takroriy javobgarlik 4-m. 2-q. («qonunga xilof jazoga tortilmaslik», qonuniylik) bilan ham asoslanishi mumkin. Savolni taqiq bevosita qaysi prinsip moddasida yozilganiga qaratish kerak.",
+  "fix": {
+   "q": "A. o‘g‘irlik uchun sudlanib, jazoni o‘tab bo‘ldi. Endi aynan o‘sha o‘g‘irlik uchun uni yana javobgarlikka tortishmoqchi. JK bu taqiqni qaysi prinsip moddasida bevosita belgilaydi?",
+   "o": [
+    "Odillik prinsipi",
+    "Qonuniylik prinsipi",
+    "Demokratizm prinsipi",
+    "Insonparvarlik prinsipi"
+   ],
+   "e": "JK 8-m. 2-q. (odillik prinsipi): hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas; 4-m.da bu qoida yo‘q."
+  }
+ },
+ {
+  "i": 2,
+  "verdict": "ok",
+  "reason": "4-m. 2-q.: sud hukmisiz aybli deb topish taqiqlangan; distraktorlarda ayb uchun javobgarlik yo‘q — bahs yo‘q."
+ },
+ {
+  "i": 3,
+  "verdict": "fix",
+  "reason": "Prinsip nomi qisqartirilgan («Qonun oldida tenglik»); rasmiy nomi — «Fuqarolarning qonun oldida tengligi prinsipi» (JK 3-, 5-m.). Rasmiy nom eng uzun variant bo‘lib qoladi, ammo prinsip nomlarini tenglashtirib bo‘lmaydi; distraktorlar to‘g‘ri tanlangan (odillik yo‘q).",
+  "fix": {
+   "q": "Sud B.ning yuqori lavozimini hisobga olib, unga xuddi shunday jinoyat qilgan boshqa sudlanuvchilarga nisbatan alohida imtiyoz berdi. Qaysi prinsip buzildi?",
+   "o": [
+    "Fuqarolarning qonun oldida tengligi prinsipi",
+    "Javobgarlikning muqarrarligi prinsipi",
+    "Ayb uchun javobgarlik prinsipi",
+    "Insonparvarlik prinsipi"
+   ],
+   "e": "JK 5-m. (2024-yil tahriri): jinoyat sodir etgan shaxslar ijtimoiy mavqeidan qat’i nazar bir xil huquq va majburiyatlarga ega, qonun oldida teng."
+  }
+ },
+ {
+  "i": 4,
+  "verdict": "ok",
+  "reason": "6-m.: jamoalar qonunda nazarda tutilgan hollarda jalb qilinadi (ru: «коллективы»). To‘g‘ri."
+ },
+ {
+  "i": 5,
+  "verdict": "ok",
+  "reason": "7-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 6,
+  "verdict": "fix",
+  "reason": "Distraktorda prinsip nomi qisqartirilgan («Qonun oldida tenglik»); rasmiy nom — «Fuqarolarning qonun oldida tengligi prinsipi». Javob va izoh to‘g‘ri.",
+  "fix": {
+   "q": "Sud B.ni tuzatish uchun Maxsus qism moddasidagi yengilroq chora yetarli ekanini aniqlab, og‘irroq jazodan voz kechdi. Sud qaysi prinsip talabiga amal qildi?",
+   "o": [
+    "Insonparvarlik prinsipi",
+    "Javobgarlikning muqarrarligi prinsipi",
+    "Ayb uchun javobgarlik prinsipi",
+    "Fuqarolarning qonun oldida tengligi prinsipi"
+   ],
+   "e": "JK 7-m. 3-q.: og‘irroq jazo yengilroq chora bilan jazo maqsadiga erishib bo‘lmagan taqdirdagina tayinlanadi (insonparvarlik prinsipi)."
+  }
+ },
+ {
+  "i": 7,
+  "verdict": "fix",
+  "reason": "Distraktorda prinsip nomi qisqartirilgan («Qonun oldida tenglik»); rasmiy nom — «Fuqarolarning qonun oldida tengligi prinsipi». Javob va izoh to‘g‘ri.",
+  "fix": {
+   "q": "Tergovchi A.ning qilmishida jinoyatning barcha belgilarini aniqladi, lekin ish ko‘pligini bahona qilib, uni ta’qib qilmadi. Qaysi prinsip buzildi?",
+   "o": [
+    "Javobgarlikning muqarrarligi prinsipi",
+    "Ayb uchun javobgarlik prinsipi",
+    "Fuqarolarning qonun oldida tengligi prinsipi",
+    "Insonparvarlik prinsipi"
+   ],
+   "e": "JK 10-m.: qilmishida jinoyat tarkibi mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart (javobgarlikning muqarrarligi)."
+  }
+ },
+ {
+  "i": 8,
+  "verdict": "fix",
+  "reason": "Distraktorda prinsip nomi qisqartirilgan («Qonun oldida tenglik»); rasmiy nom — «Fuqarolarning qonun oldida tengligi prinsipi». Javob va izoh to‘g‘ri.",
+  "fix": {
+   "q": "Dalillar B. qilmishni sodir etganini tasdiqlamadi, biroq sud «gumon kuchli» deb unga jazo tayinladi. Qaysi prinsip buzildi?",
+   "o": [
+    "Ayb uchun javobgarlik prinsipi",
+    "Javobgarlikning muqarrarligi prinsipi",
+    "Fuqarolarning qonun oldida tengligi prinsipi",
+    "Insonparvarlik prinsipi"
+   ],
+   "e": "JK 9-m.: shaxs qonunda belgilangan tartibda aybi isbotlangan ijtimoiy xavfli qilmishlari uchungina javobgar bo‘ladi."
+  }
+ },
+ {
+  "i": 9,
+  "verdict": "ok",
+  "reason": "4-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 10,
+  "verdict": "ok",
+  "reason": "1-m. (2021-yil tahriri): qonunchilik ushbu Kodeksdan iborat. To‘g‘ri variant shakli bilan biroz ajraladi, lekin mazmun bilimini talab qiladi."
+ },
+ {
+  "i": 11,
+  "verdict": "ok",
+  "reason": "2-m. 1-q. — vazifa; 3-m. prinsiplarda va 42-m. 2-q. maqsadlarida yo‘q. To‘g‘ri."
+ },
+ {
+  "i": 12,
+  "verdict": "fix",
+  "reason": "Javob to‘g‘ri (7 ta). Izohdagi prinsip nomlari qisqartirilgan («qonun oldida tenglik») — rasmiy nomlarga keltirildi. Eslatma: m01 vaziyat savollari variantlari birgalikda 7 prinsipni ko‘rsatadi (zaif ishora).",
+  "fix": {
+   "q": "JK 3-m.da Kodeks nechta prinsipga asoslanishi sanab o‘tilgan?",
+   "o": [
+    "7 ta",
+    "6 ta",
+    "8 ta",
+    "5 ta"
+   ],
+   "e": "JK 3-m.: qonuniylik, fuqarolarning qonun oldida tengligi, demokratizm, insonparvarlik, odillik, ayb uchun javobgarlik, javobgarlikning muqarrarligi."
+  }
+ },
+ {
+  "i": 13,
+  "verdict": "ok",
+  "reason": "5-m. (2024 tahriri) ro‘yxatida 8 belgi; ru matni bilan mos."
+ },
+ {
+  "i": 14,
+  "verdict": "ok",
+  "reason": "5-m. matni ЎРҚ-963 (20.09.2024) tahririda. To‘g‘ri."
+ },
+ {
+  "i": 15,
+  "verdict": "ok",
+  "reason": "1-m. ЎРҚ-683 (21.04.2021) tahririda. To‘g‘ri."
+ },
+ {
+  "i": 16,
+  "verdict": "ok",
+  "reason": "8-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 17,
+  "verdict": "ok",
+  "reason": "I bob 1–10-moddalar (qo‘shimcha raqamli moddalar yo‘q). To‘g‘ri."
+ },
+ {
+  "i": 18,
+  "verdict": "fix",
+  "reason": "Javob to‘g‘ri (22.09.1994 — qabul qilingan). Biroq 01.04.1995 (kuchga kirgan sana) distraktor sifatida berilgan — talaba «amaldagi JK qachondan» deb bahslashishi mumkin; uni olib tashlash va izohda farqni aytish kerak. Shuningdek «a» maydoni «—».",
+  "fix": {
+   "q": "Amaldagi O‘zbekiston Respublikasi Jinoyat kodeksi qaysi sanada qabul qilingan (kuchga kirgan sanasi emas)?",
+   "o": [
+    "1994-yil 22-sentabrda",
+    "1994-yil 29-avgustda",
+    "1992-yil 8-dekabrda",
+    "1995-yil 21-dekabrda"
+   ],
+   "e": "JK rekvizitlari (lex.uz): 22.09.1994-yilda qabul qilingan; 01.04.1995 dan kuchga kirgan. 08.12.1992 — Konstitutsiya qabul qilingan sana."
+  }
+ },
+ {
+  "i": 19,
+  "verdict": "ok",
+  "reason": "3-m.da oshkoralik yo‘q. To‘g‘ri."
+ },
+ {
+  "i": 20,
+  "verdict": "ok",
+  "reason": "2-m. 1-q. ro‘yxatida davlat chegarasi alohida nomlanmagan; «alohida nomlab» iborasi bahsni yopadi."
+ },
+ {
+  "i": 21,
+  "verdict": "ok",
+  "reason": "2-m. 2-q.: jazoni ijro etish tartibi sanalmagan. To‘g‘ri."
+ },
+ {
+  "i": 22,
+  "verdict": "ok",
+  "reason": "4-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 23,
+  "verdict": "ok",
+  "reason": "5-m. ro‘yxatida yosh yo‘q. To‘g‘ri."
+ },
+ {
+  "i": 24,
+  "verdict": "ok",
+  "reason": "6-m.: davlat organlari sanalmagan; korxona jamoasi «jamoalar»ga kiradi. To‘g‘ri."
+ },
+ {
+  "i": 25,
+  "verdict": "ok",
+  "reason": "4-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 26,
+  "verdict": "ok",
+  "reason": "7-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 27,
+  "verdict": "ok",
+  "reason": "1-m. To‘g‘ri."
+ },
+ {
+  "i": 28,
+  "verdict": "ok",
+  "reason": "9-m. To‘g‘ri."
+ },
+ {
+  "i": 29,
+  "verdict": "ok",
+  "reason": "10-m. («tortilishi shart»); 16-m. asosni belgilaydi, majburiylikni emas. To‘g‘ri."
+ },
+ {
+  "i": 30,
+  "verdict": "ok",
+  "reason": "11-m. 2-q. «v». To‘g‘ri."
+ },
+ {
+  "i": 31,
+  "verdict": "ok",
+  "reason": "11-m. 2-q. «b» (oqibat — mulkiy zarar O‘zbekistonda); har qanday talqinda JK qo‘llanadi — javob bahssiz."
+ },
+ {
+  "i": 32,
+  "verdict": "ok",
+  "reason": "11-m. 3-q. To‘g‘ri."
+ },
+ {
+  "i": 33,
+  "verdict": "ok",
+  "reason": "11-m. 4-q. To‘g‘ri."
+ },
+ {
+  "i": 34,
+  "verdict": "ok",
+  "reason": "12-m. 1-q. (shuningdek 8-m. 2-q.). To‘g‘ri."
+ },
+ {
+  "i": 35,
+  "verdict": "ok",
+  "reason": "12-m. 1-q.: doimiy yashovchi apatrid. To‘g‘ri."
+ },
+ {
+  "i": 36,
+  "verdict": "ok",
+  "reason": "11-m. 2-q. «g». To‘g‘ri."
+ },
+ {
+  "i": 37,
+  "verdict": "ok",
+  "reason": "12-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 38,
+  "verdict": "ok",
+  "reason": "13-m. 1-q. (harakat tamomlanadigan tarkib). To‘g‘ri."
+ },
+ {
+  "i": 39,
+  "verdict": "ok",
+  "reason": "13-m. 1-q. matni oqibat paytini aniq belgilaydi; stem tarkib turini ko‘rsatgan. To‘g‘ri."
+ },
+ {
+  "i": 40,
+  "verdict": "ok",
+  "reason": "13-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 41,
+  "verdict": "ok",
+  "reason": "13-m. 1-, 3-q. To‘g‘ri."
+ },
+ {
+  "i": 42,
+  "verdict": "fix",
+  "reason": "«Nechta holat (band)» ikki ma’noli: «a» bandi o‘zi 3 holatni (boshlangan/tamomlangan/to‘xtatilgan) qamraydi — holatlar soni 6 deb bahslashish mumkin. Faqat bandlar sonini so‘rash kerak.",
+  "fix": {
+   "q": "JK 11-m. 2-q.da qilmish O‘zbekiston hududida sodir etilgan deb topiladigan holatlar nechta bandda («a», «b»…) sanalgan?",
+   "o": [
+    "4 ta",
+    "3 ta",
+    "5 ta",
+    "2 ta"
+   ],
+   "e": "JK 11-m. 2-q.: «a»–«g» — 4 band (boshlangan/tamomlangan/to‘xtatilgan; oqibat bu yerda; qilmish bu yerda; bir qismi bu yerda)."
+  }
+ },
+ {
+  "i": 43,
+  "verdict": "drop",
+  "reason": "Boshqa savoldan bilinadi: 49-savol variantlarida uchala haqiqiy kema turi (havo, dengiz, daryo) + soxta «kosmik» beriladi — 43-savol javobi (3 ta) ochilib qoladi; ayni fakt 49-savolda yaxshiroq tekshirilgan. (Muqobil: kema bayroq ostida YOKI O‘zbekiston portida ro‘yxatga olingan bo‘lishi haqida yangi savol.)"
+ },
+ {
+  "i": 44,
+  "verdict": "ok",
+  "reason": "11-m. 5-q. ЎРҚ-1158 (13.07.2026), kuchga kirishi 25.07.2026 — ikkalasi 2026-yil, bahs yo‘q."
+ },
+ {
+  "i": 45,
+  "verdict": "ok",
+  "reason": "13-m. 3-q. To‘g‘ri."
+ },
+ {
+  "i": 46,
+  "verdict": "ok",
+  "reason": "II bob 11–13-m. To‘g‘ri."
+ },
+ {
+  "i": 47,
+  "verdict": "ok",
+  "reason": "11-m. 2-q. «b». To‘g‘ri."
+ },
+ {
+  "i": 48,
+  "verdict": "ok",
+  "reason": "13-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 49,
+  "verdict": "ok",
+  "reason": "11-m. 3-q. To‘g‘ri."
+ },
+ {
+  "i": 50,
+  "verdict": "ok",
+  "reason": "11-m. 5-q. ro‘yxatida mehnat qonunchiligi yo‘q. To‘g‘ri."
+ },
+ {
+  "i": 51,
+  "verdict": "ok",
+  "reason": "13-m. 2–3-q. To‘g‘ri."
+ },
+ {
+  "i": 52,
+  "verdict": "ok",
+  "reason": "11-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 53,
+  "verdict": "ok",
+  "reason": "13-m. 2-q.: o‘tagan shaxslarga «hali sudlangan hisoblansa» sharti bilan (ru: «но имеющим судимость»). To‘g‘ri."
+ },
+ {
+  "i": 54,
+  "verdict": "ok",
+  "reason": "12-m. 1- va 3-q. To‘g‘ri."
+ },
+ {
+  "i": 55,
+  "verdict": "ok",
+  "reason": "11-m. 5-q. To‘g‘ri."
+ },
+ {
+  "i": 56,
+  "verdict": "ok",
+  "reason": "12-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 57,
+  "verdict": "ok",
+  "reason": "13-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 58,
+  "verdict": "ok",
+  "reason": "12-m. 3-q. To‘g‘ri."
+ },
+ {
+  "i": 59,
+  "verdict": "ok",
+  "reason": "11-m. 4-q. To‘g‘ri."
+ },
+ {
+  "i": 60,
+  "verdict": "ok",
+  "reason": "15-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 61,
+  "verdict": "ok",
+  "reason": "15-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 62,
+  "verdict": "ok",
+  "reason": "16-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 63,
+  "verdict": "ok",
+  "reason": "15-m. 3-q. To‘g‘ri."
+ },
+ {
+  "i": 64,
+  "verdict": "ok",
+  "reason": "15-m. 4-q. To‘g‘ri."
+ },
+ {
+  "i": 65,
+  "verdict": "ok",
+  "reason": "15-m. 5-q. To‘g‘ri."
+ },
+ {
+  "i": 66,
+  "verdict": "ok",
+  "reason": "14-m. 1-q., 20-m. To‘g‘ri."
+ },
+ {
+  "i": 67,
+  "verdict": "ok",
+  "reason": "14-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 68,
+  "verdict": "ok",
+  "reason": "14-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 69,
+  "verdict": "ok",
+  "reason": "16-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 70,
+  "verdict": "ok",
+  "reason": "16-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 71,
+  "verdict": "ok",
+  "reason": "16-m. 1-q., 4-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 72,
+  "verdict": "drop",
+  "reason": "Boshqa savollardan bilinadi: 60–65-savollarning har birida variantlar aynan to‘rtta haqiqiy toifa — javob «4 ta» bevosita ko‘rinadi; qisman 79-savol ham. Faktni o‘zgartirmay tuzatib bo‘lmaydi."
+ },
+ {
+  "i": 73,
+  "verdict": "ok",
+  "reason": "15-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 74,
+  "verdict": "ok",
+  "reason": "15-m. 3-q. To‘g‘ri."
+ },
+ {
+  "i": 75,
+  "verdict": "ok",
+  "reason": "15-m. 4-q. To‘g‘ri."
+ },
+ {
+  "i": 76,
+  "verdict": "ok",
+  "reason": "15-m. 5-q. ЎРҚ-99 (11.07.2007). To‘g‘ri."
+ },
+ {
+  "i": 77,
+  "verdict": "ok",
+  "reason": "15-m. 2–3-q. 254-II (29.08.2001). To‘g‘ri."
+ },
+ {
+  "i": 78,
+  "verdict": "ok",
+  "reason": "15-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 79,
+  "verdict": "ok",
+  "reason": "15-m. 1-q. To‘g‘ri (60–65-savollar variantlari zaif ishora beradi)."
+ },
+ {
+  "i": 80,
+  "verdict": "ok",
+  "reason": "15-m. 3–4-q. To‘g‘ri."
+ },
+ {
+  "i": 81,
+  "verdict": "ok",
+  "reason": "14-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 82,
+  "verdict": "ok",
+  "reason": "16-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 83,
+  "verdict": "ok",
+  "reason": "15-m. 1–5-q. To‘g‘ri."
+ },
+ {
+  "i": 84,
+  "verdict": "ok",
+  "reason": "III bob «Jinoyat» 14–16-m.; ayb — V bob. To‘g‘ri."
+ },
+ {
+  "i": 85,
+  "verdict": "ok",
+  "reason": "15-m. To‘g‘ri."
+ },
+ {
+  "i": 86,
+  "verdict": "ok",
+  "reason": "14-m. 2-q. To‘g‘ri."
+ },
+ {
+  "i": 87,
+  "verdict": "ok",
+  "reason": "16-m. 1-q. To‘g‘ri."
+ },
+ {
+  "i": 88,
+  "verdict": "ok",
+  "reason": "15-m. 4–5-q.; 22-m. — ehtiyotsizlik ta’rifi. To‘g‘ri."
+ },
+ {
+  "i": 89,
+  "verdict": "ok",
+  "reason": "14-m. 1-q. To‘g‘ri."
+ }
+]

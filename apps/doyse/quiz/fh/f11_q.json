@@ -1,0 +1,103 @@
+[
+ {
+  "t": "f11",
+  "k": "mc",
+  "q": "Majburiyatda qaysi taraf muayyan harakatni amalga oshirishga majbur bo‘ladi?",
+  "o": [
+   "Qarzdor",
+   "Kreditor",
+   "Benefitsiar",
+   "Vakolat beruvchi"
+  ],
+  "c": 0,
+  "e": "Majburiyatga ko‘ra bir shaxs (qarzdor) boshqa shaxs (kreditor) foydasiga muayyan harakatni amalga oshirishga yoki undan o‘zini saqlashga majbur, kreditor esa ijroni talab qilish huquqiga ega.",
+  "s": "FK 234-m. 1-q.",
+  "l": 1
+ },
+ {
+  "t": "f11",
+  "k": "mc",
+  "q": "Bajarish muddati ko‘rsatilmagan majburiyatni, uni darhol bajarish vazifasi anglashilmasa, qarzdor kreditor talab qilgan kundan boshlab qancha muddatda bajarishi shart?",
+  "o": [
+   "Yetti kun ichida",
+   "Uch kun ichida",
+   "O‘n kun ichida",
+   "O‘ttiz kun ichida"
+  ],
+  "c": 0,
+  "e": "Muddati ko‘rsatilmagan yoki talab qilish payti bilan belgilangan majburiyat kreditor talab qilgan kundan boshlab yetti kun ichida bajarilishi shart.",
+  "s": "FK 242-m.",
+  "l": 2
+ },
+ {
+  "t": "f11",
+  "k": "mc",
+  "q": "Bajarish joyi belgilanmagan pul majburiyati, umumiy qoidaga ko‘ra, qayerda bajarilishi kerak?",
+  "o": [
+   "Majburiyat vujudga kelgan paytdagi kreditor yashash joyida",
+   "Qarzdorning to‘lov amalga oshirilayotgan paytdagi yashash joyida",
+   "Shartnoma imzolangan va rasmiylashtirilgan aholi punktida",
+   "Qarzdorga xizmat ko‘rsatuvchi bank joylashgan yerda"
+  ],
+  "c": 0,
+  "e": "Pul majburiyati majburiyat vujudga kelgan paytda kreditor yashagan (yuridik shaxs bo‘lsa — joylashgan) joyda bajariladi; boshqa majburiyatlar umumiy qoidaga ko‘ra qarzdorning yashash joyida.",
+  "s": "FK 246-m.",
+  "l": 2
+ },
+ {
+  "t": "f11",
+  "k": "mc",
+  "q": "Solidar majburiyatni to‘liq bajargan qarzdor qolgan qarzdorlarga nisbatan qanday huquqqa ega bo‘ladi?",
+  "o": [
+   "O‘z ulushini chegirib, qolganlarga teng ulushlarda regress talab qo‘yadi",
+   "Qolgan qarzdorlarning har biridan to‘lagan summani to‘liq undiradi",
+   "Hech kimga talab qo‘ya olmaydi, chunki majburiyat bekor bo‘lgan",
+   "Faqat kreditordan ortiqcha to‘langan summani qaytarib oladi"
+  ],
+  "c": 0,
+  "e": "Solidar majburiyatni bajargan qarzdor, boshqacha belgilanmagan bo‘lsa, o‘z ulushini chegirib tashlab, boshqa qarzdorlarga teng ulushlarda regress talabi qo‘yadi.",
+  "s": "FK 254-m. 2-q.",
+  "l": 2
+ },
+ {
+  "t": "f11",
+  "k": "tn",
+  "q": "Solidar majburiyatda kreditor qarzdorlardan istalgan biridan qarzni to‘liq bajarishni talab qilishga haqli.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 0,
+  "e": "To‘g‘ri. Kreditor barcha qarzdorlardan birgalikda yoki har biridan alohida, qarzni to‘liq yoki qisman bajarishni talab qilishga haqli.",
+  "s": "FK 252-m. 1-q.",
+  "l": 1
+ },
+ {
+  "t": "f11",
+  "k": "tn",
+  "q": "Muqobil majburiyatda, qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, qaysi harakatni bajarishni tanlash huquqi kreditorga tegishli bo‘ladi.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 1,
+  "e": "Noto‘g‘ri. Qarzdor ikki yoki bir necha harakatdan birini bajarishi lozim bo‘lsa, boshqacha tartib anglashilmasa, tanlash huquqi qarzdorga tegishli.",
+  "s": "FK 250-m.",
+  "l": 2
+ },
+ {
+  "t": "f11",
+  "k": "kz",
+  "q": "Qarzdor belgilangan kuni qarzni qaytarish uchun kreditor huzuriga keldi, ammo kreditor pulni qabul qilishdan bo‘yin tovladi. Qarzdor majburiyatni qanday yo‘l bilan bajarilgan deb hisoblatishi mumkin?",
+  "o": [
+   "Pulni notariusning depozitiga qo‘yish orqali",
+   "Pulni kreditorning qo‘shnisiga topshirish orqali",
+   "Pulni o‘z bank hisobida saqlab qo‘yish orqali",
+   "Qarzni bir tomonlama hisobdan chiqarish orqali"
+  ],
+  "c": 0,
+  "e": "Kreditor ijroni qabul qilishdan bo‘yin tovlasa, qarzdor pul yoki qimmatli qog‘ozlarni notarius (qonunda nazarda tutilgan hollarda — sud) depozitiga qo‘yishi mumkin; bu majburiyatni bajarish hisoblanadi.",
+  "s": "FK 249-m.",
+  "l": 2
+ }
+]

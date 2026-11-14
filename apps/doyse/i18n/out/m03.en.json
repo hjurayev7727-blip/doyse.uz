@@ -1,0 +1,360 @@
+{
+ "mission": "m03",
+ "q": {
+  "m03a_0": {
+   "t": "In the investigator's table, P.O.'s act is classified under Art. 169(4)(a) (imprisonment from eight to fifteen years). This is an especially grave crime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. Art. 15(5) CC: intentional crimes for which the law provides imprisonment for a term exceeding ten years are especially grave. The upper limit of the sanction of Art. 169(4) is 15 years."
+  },
+  "m03a_1": {
+   "t": "P.O.'s act (Art. 169(4), [[8–15]] years) is an [[especially grave]] crime because it was committed [[intentionally]] and the sanction provides for imprisonment exceeding [[five years]].",
+   "iz": "Wrong fragment: \"five years\". Art. 15(5) CC: especially grave is an intentional crime for which imprisonment for a term \"exceeding ten years\" or life imprisonment is provided. Over five years and up to ten years is grave (Art. 15(4))."
+  },
+  "m03a_2": {
+   "t": "In the table, F.T.'s act is classified under Art. 243 (imprisonment from five to ten years). Since the upper limit of the sanction is ten years, this is an especially grave crime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Art. 15(4) CC: an intentional crime for which imprisonment for a term exceeding five but not more than ten years is provided is grave. Especially grave requires a term \"exceeding\" ten years (Art. 15(5))."
+  },
+  "m03a_3": {
+   "t": "The investigator wrote a note on negligent crimes: crimes committed through [[negligence]] for which the law provides a term of not more than [[five years]] of [[imprisonment]] are [[less grave]] crimes.",
+   "iz": "Wrong fragment: \"less grave\". Art. 15(2) CC: crimes committed through negligence for which imprisonment for not more than five years is provided are crimes not posing a great public danger. If over five years, they are less grave (Art. 15(3))."
+  },
+  "m03a_4": {
+   "t": "In the table, B.S.'s act is classified under Art. 278⁴(1) (imprisonment of up to two years). This is a crime not posing a great public danger.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. Art. 15(2) CC: intentional crimes for which the law provides imprisonment for not more than three years are crimes not posing a great public danger. Art. 278⁴(1) CC provides up to two years."
+  },
+  "m03a_5": {
+   "t": "The table also has a row for D.R. A socially dangerous act [[prohibited]] by the Code and [[culpable]] is deemed a crime under threat of a [[fine]]; D.R.'s act is also checked against these [[features]].",
+   "iz": "Wrong fragment: \"fine\". Art. 14(1) CC: a culpable socially dangerous act (action or omission) prohibited by the Code is deemed a crime under threat of \"punishment\". A fine is merely one of the types of punishment (Art. 43 CC)."
+  },
+  "m03a_6": {
+   "t": "In the table, R.X.'s row is marked \"Art. 104(1)?\" (imprisonment from three to five years). If this part is confirmed, R.X.'s act will be a grave crime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Art. 15(3) CC: an intentional crime for which imprisonment for a term exceeding three but not more than five years is provided is less grave. The sanction of Art. 104(1) CC is 3–5 years."
+  },
+  "m03a_7": {
+   "t": "R.X.'s row in the table is \"under review\". Under [[Art. 16]](2) CC, committing an act containing [[some]] features of the elements of a crime constitutes, for [[bringing to liability]], the [[basis]].",
+   "iz": "Wrong fragment: \"some\". Art. 16(2) CC: the basis for bringing to liability is the commission of an act containing \"all\" the features of the elements of a crime provided for by the Code. If even one feature is missing, there is no liability."
+  },
+  "m03a_8": {
+   "t": "The second wave of 1 200 000 000 UZS at 05:10 on 03.02.2026 was stopped by the bank. Only an act that caused real harm is socially dangerous, so this attempt is not socially dangerous.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Art. 14(2) CC: an act is deemed socially dangerous if it causes harm to objects protected by the Code \"or creates a real threat of causing such harm\". The stopped transfer created a real threat of harm."
+  },
+  "m03a_9": {
+   "t": "Note for R.X.'s row in the table: crimes for which the law provides punishment in the form of [[restriction of liberty]] for a term exceeding [[three years]] but not more than [[five years]], if committed [[intentionally]], are less grave crimes.",
+   "iz": "Wrong fragment: \"restriction of liberty\". Art. 15(3) CC classifies crimes by the term of punishment in the form of \"imprisonment\". Restriction of liberty (Art. 43(e¹) CC) is a different type of punishment, not a classification criterion."
+  },
+  "m03b_0": {
+   "t": "Investigator's table: F.T. — Art. 243 (legalisation of proceeds of criminal activity), imprisonment from five to ten years. Which category does F.T.'s act fall into?",
+   "o": [
+    "Especially grave, because the upper limit reaches ten years",
+    "Grave, but only if the legalisation was repeated",
+    "Less grave, because the lower limit is five years",
+    "Grave: over five years, not more than ten"
+   ],
+   "iz": "Art. 15(4) CC: grave is an intentional crime for which imprisonment for a term exceeding five but not more than ten years is provided. The category is determined by the upper limit of the sanction; especially grave requires more than ten years."
+  },
+  "m03b_1": {
+   "t": "Suppose the investigator is considering changing R.X.'s row from Art. 104(1) to Art. 104(3) (imprisonment from eight to ten years). Which category would R.X.'s act then fall into?",
+   "o": [
+    "Especially grave, because the sanction starts at eight years",
+    "Grave, because the upper limit does not exceed ten years",
+    "Especially grave, because it is the gravest part of the article",
+    "Less grave, because the basic offence is Art. 104(1)"
+   ],
+   "iz": "Art. 15(4) CC: a term exceeding five but not more than ten years means a grave crime. The upper limit of Art. 104(3) is exactly 10 years, not \"exceeding ten years\", so it is not especially grave (Art. 15(5))."
+  },
+  "m03b_2": {
+   "t": "D.R.'s explanation: \"I thought the letter came from the Tax Committee, and at night I gave out the SMS code. The SMS said 'do not give the code to anyone'. This is just a mistake, not a crime, right?\" Which assessment is correct?",
+   "o": [
+    "A mistake is not intent; the CC sets no liability for unintentional acts",
+    "D.R. was deceived herself; a deceived person's act is not deemed a crime",
+    "Since the consequences are grave, the act is a crime even if guilt is not found",
+    "Negligence is also a form of guilt: if the CC provides for it, a mistake is a crime"
+   ],
+   "iz": "Art. 20 CC: a person who committed an act intentionally \"or through negligence\" may be found guilty; Art. 14(1) CC: a crime is a culpable act. A \"mistake\" (negligence) provided for by the CC is a crime; deception does not by itself exclude guilt, while an innocent act is not a crime (Art. 24 CC)."
+  },
+  "m03b_3": {
+   "t": "At 00:40 on 03.02.2026 D.R. gave the SMS code to the \"bank security service\". Which set of features does the law require for her act to be deemed a crime?",
+   "o": [
+    "Prohibited by the CC, culpable, socially dangerous, under threat of punishment",
+    "Prohibited by the CC, socially dangerous, intentional, having caused harm",
+    "Culpable, socially dangerous, a victim's complaint exists, threat of punishment exists",
+    "Immoral, culpable, socially dangerous, with a large amount of harm"
+   ],
+   "iz": "Art. 14(1) CC: a culpable socially dangerous act (action or omission) prohibited by this Code is deemed a crime under threat of punishment. Guilt may also take the form of negligence; a complaint and the amount of harm are not features of the definition."
+  },
+  "m03b_4": {
+   "t": "Suppose B.S.'s act is classified under Art. 278⁴(2)(b) (by a group by prior conspiracy; imprisonment from two to three years). Which category does this act fall into?",
+   "o": [
+    "Less grave, because the sanction reaches three years",
+    "Less grave, because it was committed by a group",
+    "Not posing a great public danger: not more than three years",
+    "Grave, automatically, because it is an aggravated offence"
+   ],
+   "iz": "Art. 15(2) CC: an intentional crime for which imprisonment for \"not more than three years\" is provided is a crime not posing a great public danger. Three years falls within this limit; less grave requires \"more than\" three years (Art. 15(3))."
+  },
+  "m03b_5": {
+   "t": "P.O.'s defence counsel asks to reclassify the act from Art. 169(4)(a) to Art. 169(3)(b) (theft by unauthorised access to an information system; imprisonment from five to eight years). If granted, how does the category change?",
+   "o": [
+    "From especially grave to grave",
+    "From especially grave to less grave",
+    "It does not change: both are especially grave",
+    "From grave to less grave"
+   ],
+   "iz": "Art. 169(4) (8–15 years) is especially grave (Art. 15(5) CC); Art. 169(3) (5–8 years) is grave (Art. 15(4) CC: over five, not more than ten years). So the category drops from especially grave to grave."
+  },
+  "m03b_6": {
+   "t": "Suppose the CC provides at most five years of imprisonment for D.R.'s negligent act. Which category does this act fall into?",
+   "o": [
+    "Less grave, because the sanction exceeds three years",
+    "Less grave, because it reaches the five-year limit",
+    "Grave, because the harm is in an especially large amount",
+    "Not posing a great public danger: negligence, up to 5 years"
+   ],
+   "iz": "Art. 15(2) CC: a crime committed through negligence for which imprisonment for not more than five years is provided is a crime not posing a great public danger. The \"three years\" limit applies only to intentional crimes; a negligent crime is never grave."
+  },
+  "m03b_7": {
+   "t": "The investigator's table has a \"liability\" column. D.R. asked: \"If I am charged, is that liability?\" What does liability for a crime consist in?",
+   "o": [
+    "Being brought into the case as an accused by the investigator",
+    "Conviction by a court, punishment or another measure of influence",
+    "A fine or warning imposed by an administrative body",
+    "The prosecutor approving and announcing the indictment"
+   ],
+   "iz": "Art. 16(1) CC: liability for a crime is a legal consequence expressed in a court's conviction of the guilty person and the application of punishment or another measure of legal influence. A charge, investigative actions or measures of an administrative body are not criminal liability."
+  },
+  "m03c_0": {
+   "t": "Report: from 18:45 on 01.02.2026 to 05:30 on 03.02.2026 the anti-fraud system was off. Junior admin U.Q. saw a \"red\" signal on screen at 02:05 but did not report it; his instructions impose a duty to report immediately. Which statements are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "Omission is also a form of act and can be a crime",
+    "A crime is committed only by active conduct; staying silent is no crime",
+    "For an omission to be a crime, it must also be culpable",
+    "Since the signal was disabled by order, silence is a crime in itself",
+    "Since the duty is written down, U.Q. is liable regardless of his guilt"
+   ],
+   "iz": "Art. 14(1) CC: a crime is a culpable socially dangerous act \"(action or omission)\" prohibited by the Code. Hence omission may also be a crime, but only if guilt is present; a duty in the instructions does not replace guilt (Arts. 9, 20 CC)."
+  },
+  "m03c_1": {
+   "t": "Based on the sanctions in the investigator's table, which pairs (article part — category) are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "Art. 169(4) (8–15 years) — especially grave crime",
+    "Art. 243 (5–10 years) — especially grave crime",
+    "Art. 104(3) (8–10 years) — grave crime",
+    "Art. 278⁴(2) (2–3 years) — no great danger",
+    "Art. 104(1) (3–5 years) — no great danger"
+   ],
+   "iz": "Art. 15 CC: especially grave — over ten years (Art. 169(4), 15 years); grave — over five, up to ten years (Art. 243, Art. 104(3)); not posing a great public danger — up to three years (Art. 278⁴(2)); less grave — over three, up to five years (Art. 104(1))."
+  },
+  "m03c_2": {
+   "t": "Facts of the NurPay case: 3 840 000 000 UZS was transferred to 212 cards; the second wave of 1 200 000 000 UZS at 05:10 was stopped by the bank's anti-fraud system. Which statements fit the concept of a \"socially dangerous act\"? (select 2 or 3 correct answers)",
+   "o": [
+    "The stopped second wave is dangerous because it created a real threat of harm",
+    "The transfer to 212 cards is socially dangerous because it caused real harm to property",
+    "Any act that caused no harm cannot be socially dangerous",
+    "An act becomes socially dangerous only after the victim files a complaint",
+    "To be socially dangerous, the harm must be in an especially large amount"
+   ],
+   "iz": "Art. 14(2) CC: an act that causes harm to protected objects \"or creates a real threat of causing such harm\" is socially dangerous. Filing a complaint or the amount of harm are not features of the definition."
+  },
+  "m03c_3": {
+   "t": "F.T.'s act is classified under Art. 243. What is the maximum number of years the upper limit of imprisonment in the sanction may be for an intentional crime to remain in the grave category? (number only)",
+   "iz": "Art. 15(4) CC: grave crimes are intentional crimes for which imprisonment for a term exceeding five but \"not more than ten years\" is provided. Art. 243 (5–10 years) is exactly within this range: grave.",
+   "u": "years"
+  },
+  "m03c_4": {
+   "t": "D.R. calls her act a \"mistake\". What is the maximum number of years of imprisonment in the sanction for a crime committed through negligence to remain in the category not posing a great public danger? (number only)",
+   "iz": "Art. 15(2) CC: crimes committed through negligence for which the law provides imprisonment for \"not more than five years\" are crimes not posing a great public danger (for intentional crimes this limit is three years).",
+   "u": "years"
+  },
+  "m03c_5": {
+   "t": "Which piece of evidence illustrates an act in the form of omission?",
+   "iz": "m03e3: U.Q. saw the \"red\" signal and, despite the duty in his instructions, told no one. Art. 14(1) CC defines an act as \"action or omission\". In m03e2, D.R. took active action (gave out the code)."
+  },
+  "m03c_6": {
+   "t": "Which piece of evidence gives the sanction limits under the current CC for the suspects' acts?",
+   "iz": "m03e1 is the investigator's table: the acts of P.O., F.T., R.X., J.E., B.S., D.R. and the current sanctions; the category under Art. 15 CC is determined from these sanctions. m02e4 is only a hypothetical case condition for seminar 02; later seminars apply the current CC."
+  },
+  "m03c_7": {
+   "t": "Suppose a classmate of B.S. knew for certain about his act under Art. 278⁴(1) (imprisonment of up to two years) but did not report it. Is he liable under Art. 241 CC (failure to report a grave or especially grave crime)?",
+   "o": [
+    "Yes: Art. 278⁴(1) requires large-scale damage, so it is grave",
+    "No: Art. 278⁴(1) does not pose a great public danger",
+    "Yes: Art. 278⁴(1) is committed intentionally, so it is grave",
+    "No: liability arises only if the crime is not completed"
+   ],
+   "iz": "Art. 241(1) CC makes a crime only the failure to report a grave or especially grave crime known for certain. Art. 278⁴(1) CC (up to two years) is, under Art. 15(2) CC, a crime not posing a great public danger. In this way the category determines whether other norms apply."
+  },
+  "m03d_0": {
+   "t": "B.S.: deleting logs under Art. 278⁴(1) (imprisonment of up to two years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(2) CC: intentional, a term of not more than three years: not posing a great public danger.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_1": {
+   "t": "Suppose B.S.'s act falls under Art. 278⁴(2)(b) (as a group; imprisonment from two to three years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(2) CC: three years falls within the \"not more than three years\" limit: not posing a great public danger.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_2": {
+   "t": "R.X.: if Art. 104(1) is confirmed in respect of J.E. (imprisonment from three to five years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(3) CC: intentional, a term exceeding three but not more than five years: a less grave crime.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_3": {
+   "t": "Suppose R.X.'s attack on the disks is classified under Art. 169(2)(d) (with unlawful entry into a storage facility; from three to five years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(3) CC: the sanction of Art. 169(2) is imprisonment from three to five years, hence less grave.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_4": {
+   "t": "F.T.: converting the money into USDT under Art. 243 (imprisonment from five to ten years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(4) CC: a term exceeding five but not more than ten years: a grave crime.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_5": {
+   "t": "Suppose the \"similar\" fraud article mentioned by the assistant prosecutor is Art. 168(4) (in an especially large amount; from eight to ten years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(4) CC: the upper limit of Art. 168(4) (2026 wording) is 10 years, not \"more than ten\" — a grave crime (unlike Art. 169(4)).",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_6": {
+   "t": "P.O.: theft in an especially large amount under Art. 169(4)(a) (imprisonment from eight to fifteen years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(5) CC: intentional, a term exceeding ten years: an especially grave crime.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03d_7": {
+   "t": "Suppose \"SOYA_Ops\" is found to be an organized group and the theft is classified under Art. 169(4)(c) (from eight to fifteen years)",
+   "o": [
+    "Not posing a great public danger",
+    "Less grave",
+    "Grave",
+    "Especially grave"
+   ],
+   "iz": "Art. 15(5) CC: the upper limit of the sanction of Art. 169(4) is 15 years: an especially grave crime, whichever paragraph applies.",
+   "ttl": "Sort the acts into categories under Art. 15 CC (sanctions of the current CC)"
+  },
+  "m03z_0": {
+   "t": "Application of student M.Yu.: \"I sold my card to Sherzod Aliyev for 300 000 UZS. 18 000 000 UZS came into my card and was withdrawn the same day. I did not know what had happened.\" Each of the 40 students who sold cards is being checked separately. Is M.Yu.'s act a crime?",
+   "o": [
+    "Yes: harm was caused through his card, so it is a crime regardless of guilt",
+    "No: 300 000 UZS is insignificant (Art. 36 CC)",
+    "Only if intent or negligence is established; an act without guilt is not a crime",
+    "Yes: the 40 students acted together, so it was done as a group"
+   ],
+   "iz": "Art. 14(1) CC: a crime is a \"culpable\" socially dangerous act; Art. 20 CC: guilt takes the form of intent or negligence; innocent infliction of harm is not a crime (Art. 24 CC). Insignificance (Art. 36 CC) concerns not guilt but the dangerousness of the act; there are no facts that the students acted in concert."
+  },
+  "m03z_1": {
+   "t": "Based on all the evidence (investigator's table, D.R.'s explanation, U.Q.'s report, M.Yu.'s application), under the current CC: P.O. — Art. 169(4)(a); F.T. — Art. 243; R.X. — Art. 104(1) (if confirmed); B.S. — Art. 278⁴(1); D.R. — Art. 278¹(2) (fine or correctional labour). Which conclusions are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "P.O. especially grave, F.T. grave: limits of 15 and 10 years, both intentional",
+    "B.S. less grave, because computer information is a particularly important object",
+    "R.X. (Art. 104(1)) less grave: over three, up to five years",
+    "D.R.'s sanction has no imprisonment, so her act is not a crime",
+    "F.T. especially grave, because the legalised sum is 2 100 000 000 UZS"
+   ],
+   "iz": "Art. 15(5) CC (P.O., 15 years), Art. 15(4) (F.T., 10 years), Art. 15(3) (R.X., 3–5 years). B.S. is not posing a great public danger under Art. 15(2) (the object does not determine the category). The absence of imprisonment in the sanction does not make the act a non-crime (Art. 14 CC). The category depends on the sanction, not on the sum."
+  },
+  "m03z_2": {
+   "t": "Investigator's table (current CC): P.O. — Art. 169(4) (8–15 years), F.T. — Art. 243 (5–10 years), R.X. — Art. 104(1) (3–5 years), B.S. — Art. 278⁴(1) (up to 2 years). How many of these four acts are grave or especially grave crimes? (number only)",
+   "iz": "Art. 15 CC: P.O. especially grave (over ten years, part 5), F.T. grave (over five, up to ten years, part 4). R.X. (Art. 104(1)) less grave (part 3), B.S. (Art. 278⁴(1)) not posing a great public danger (part 2). Total: 2.",
+   "u": "acts"
+  },
+  "m03z_3": {
+   "t": "Suppose a NurPay employee knew for certain on the morning of 03.02.2026 that P.O.'s theft in an especially large amount (Art. 169(4)(a), 8–15 years) had been committed, had made no prior promise and did not take part, but told no one. Is he liable under Art. 241 CC?",
+   "o": [
+    "No: Art. 241 concerns only a crime being prepared",
+    "No: failure to report is criminal only for intentional murder",
+    "Yes: Art. 169(4) is especially grave, which gives the elements of Art. 241(1)",
+    "Yes, but only as an accomplice in legalisation under Art. 243"
+   ],
+   "iz": "Art. 241(1) CC: failure to report a grave or especially grave crime being prepared \"or committed\", while knowing of it for certain, is a crime. Art. 169(4) is especially grave (Art. 15(5) CC). As there was no prior promise, this is not complicity but a separate offence."
+  }
+ },
+ "ev": {
+  "m03e1": {
+   "tur": "Investigator's table",
+   "sarlavha": "Draft preliminary classification",
+   "matn": "P.O. — Art. 169(4)(a) (theft in an especially large amount): 8–15 years of imprisonment.\nF.T. — Art. 243 (legalisation): 5–10 years.\nR.X. — Art. 104(1)? (against J.E.) — under review.\nJ.E. — Art. 107 (exceeding the limits of necessary defence): fine / compulsory community service / correctional labour.\nB.S. — Art. 278⁴(1) (modification): imprisonment of up to 2 years.\nD.R. — Art. 278¹(2): fine or correctional labour."
+  },
+  "m03e2": {
+   "tur": "Written explanation",
+   "sarlavha": "D.R.'s explanation",
+   "matn": "\"I did not steal anything. I thought the letter came from the Tax Committee. At night they called and said 'your card will be blocked', and I gave them the SMS code. The SMS said 'do not give the code to anyone', but I thought it was from the bank. This is just a mistake, not a crime, right?\""
+  },
+  "m03e3": {
+   "tur": "Report",
+   "sarlavha": "Omission of junior admin U.Q.",
+   "matn": "From 18:45 on 01.02.2026 to 05:30 on 03.02.2026 the anti-fraud alerts were switched off. The junior admin on duty, U.Q., saw a \"red\" signal on screen at 02:05 but told no one: \"It had been switched off by order, it was none of my concern.\" His job description sets out a duty to report the signal immediately."
+  },
+  "m03e4": {
+   "tur": "Application",
+   "sarlavha": "Application of student M.Yu.",
+   "matn": "\"I sold my card to Sherzod Aliyev for 300 000 UZS. 18 000 000 UZS came into my card and was withdrawn the same day. I did not know what had happened.\" Investigation: each of the 40 students who sold cards is being checked separately."
+  }
+ },
+ "case": {
+  "oldin": [
+   "The crime was found to have been committed on the territory of Uzbekistan (Art. 11).",
+   "P.O. is a foreign national, B.S. is a citizen of Uzbekistan.",
+   "Change in the law: a mitigating law is retroactive, an aggravating one is not."
+  ],
+  "vazifa": "Is each act a crime? Which category does it fall into (Arts. 14–16)? The category then determines time limits, punishment and release."
+ }
+}

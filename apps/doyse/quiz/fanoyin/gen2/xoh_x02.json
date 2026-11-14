@@ -1,0 +1,886 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda tan olishning qaysi shakli qo‘llanmoqda?",
+    "cats": [
+     "De-yure tan olish",
+     "De-fakto tan olish",
+     "Ad hoc tan olish"
+    ],
+    "cards": [
+     {
+      "t": "A. Alvon yangi davlatga elchilar almashish va ikki tomonlama shartnomalar tuzishga tayyorligini bildiruvchi nota yubordi.",
+      "c": 0,
+      "e": "To‘liq va doimiy tan olish diplomatik munosabatlar o‘rnatish hamda xalqaro shartnomalar tuzishga yo‘l ochadi — bu de-yure tan olish.",
+      "s": ""
+     },
+     {
+      "t": "A. Tolmiya fuqarolar urushi davom etayotgan yangi davlatda faqat konsullik idorasi ochib, savdo aloqalarini yo‘lga qo‘ydi, elchixona ochmadi.",
+      "c": 1,
+      "e": "Konsullik va savdo aloqalari bilan cheklangan, to‘liqsiz tan olish de-fakto tan olishga xos; diplomatik munosabat o‘rnatilmaydi.",
+      "s": ""
+     },
+     {
+      "t": "A. Ravon hukumati yangi tuzilma bilan faqat qo‘lga olingan baliqchilarni qaytarish uchun bir martalik kelishuv tuzdi, boshqa aloqa o‘rnatmadi.",
+      "c": 2,
+      "e": "Faqat muayyan bir masala doirasida aloqa qilish, umumiy munosabatlarga yo‘l ochmaydigan tan olish akti ad hoc tan olish deyiladi.",
+      "s": ""
+     },
+     {
+      "t": "A. Sezar shakllanishi hali yakunlanmagan davlat bilan rasmiyatchiliksiz, yarim rasmiy aloqa o‘rnatdi va uni vaqtinchalik deb e’lon qildi.",
+      "c": 1,
+      "e": "Davlat shakllanishi uzoq davom etganda vaqtinchalik, yuridik rasmiyatchiliksiz yarim rasmiy munosabatlar qo‘llanadi — bu de-fakto tan olish.",
+      "s": ""
+     },
+     {
+      "t": "A. Merdiya yangi davlatni uzil-kesil tan olib, u bilan diplomatik munosabatlar o‘rnatish haqidagi qo‘shma kommyunikeni imzoladi.",
+      "c": 0,
+      "e": "Umumiy qoidaga ko‘ra davlatni tan olish to‘liq va uzil-kesil bo‘ladi; diplomatik munosabat o‘rnatish de-yure tan olishning oqibati.",
+      "s": ""
+     },
+     {
+      "t": "A. Kalvar o‘zi tan olmagan tuzilma vakillari bilan faqat chegara yaqinidagi o‘rmon yong‘inini o‘chirish bo‘yicha bir galgi uchrashuvda kelishdi.",
+      "c": 2,
+      "e": "Tan olmagan tomon bilan aniq bir vaziyat doirasida bir martalik kelishuv ad hoc tan olishga misol; u keng huquqiy oqibat tug‘dirmaydi.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Davlat shaklini uning tavsifi bilan moslang",
+    "pairs": [
+     [
+      "Yagona konstitutsiya, hududi ma’muriy birliklardan iborat",
+      "Unitar davlat"
+     ],
+     [
+      "O‘z konstitutsiyasiga ega subyektlardan tuzilgan ittifoq davlat",
+      "Federatsiya"
+     ],
+     [
+      "Suverenitetini saqlagan davlatlarning muayyan maqsaddagi ittifoqi",
+      "Konfederatsiya"
+     ],
+     [
+      "Har qanday urushda qatnashmaslik majburiyatini olgan davlat",
+      "Doimiy betaraf davlat"
+     ]
+    ],
+    "e": "Unitar va murakkab davlatlar, shuningdek doimiy betaraf davlatlar xalqaro huquqning birlamchi subyektlari hisoblanadi; ularning ichki tuzilishi subyektlik sifatiga ta’sir qilmaydi.",
+    "s": ""
+   },
+   {
+    "title": "Tan olish obyektini vaziyat bilan moslang",
+    "pairs": [
+     [
+      "Yangi davlat xalqaro maydonga chiqqanda",
+      "Davlatni tan olish"
+     ],
+     [
+      "Davlat saqlangan, hokimiyatni to‘ntarish bilan yangi rahbariyat oldi",
+      "Hukumatni tan olish"
+     ],
+     [
+      "Mustamlakaga qarshi kurashayotgan xalqning siyosiy organi",
+      "Milliy ozodlik harakatini tan olish"
+     ],
+     [
+      "Fuqarolar urushida hudud qismini nazorat qilayotgan qo‘zg‘olonchilar",
+      "Isyonchi (kurashayotgan) tomon sifatida tan olish"
+     ]
+    ],
+    "e": "Tan olishning barcha turlari ichida davlat va hukumatni tan olish alohida ahamiyatga ega; milliy ozodlik harakati va isyonchilarni tan olish ularga cheklangan xalqaro maqom beradi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Doktrinaga ko‘ra davlat suvereniteti aslida nimaning ustuvorligi va mustaqilligini anglatadi?",
+    "o": [
+     "Davlat hokimiyatining",
+     "Davlat hududining",
+     "Davlat aholisining",
+     "Davlat mulkining"
+    ],
+    "c": 0,
+    "e": "Suverenitet — davlatning emas, balki davlat hokimiyatining ustuvorligi va mustaqilligi; «davlat» va uning «hokimiyati» turli kategoriyalardir.",
+    "s": ""
+   },
+   {
+    "q": "Hozirgi xalqaro amaliyotda tan olishning qaysi turi deyarli uchramaydi?",
+    "o": [
+     "De-fakto tan olish",
+     "De-yure tan olish",
+     "Davlatni tan olish",
+     "Hukumatni tan olish"
+    ],
+    "c": 0,
+    "e": "Vaqtinchalik, to‘liqsiz de-fakto tan olish hozirgi amaliyotda deyarli qo‘llanmaydi; davlatlar odatda darhol de-yure tan olishni tanlaydi.",
+    "s": ""
+   },
+   {
+    "q": "1978-yilgi Vena konvensiyasi davlatlar vorisligini nimaga nisbatan tartibga soladi?",
+    "o": [
+     "Xalqaro shartnomalarga",
+     "Davlat arxivlariga",
+     "Davlat qarzlariga",
+     "Xususiy shaxslar mulkiga"
+    ],
+    "c": 0,
+    "e": "1978-yilgi konvensiya shartnomalarga nisbatan vorislikni, 1983-yilgisi esa davlat mulki, arxivlari va qarzlariga nisbatan vorislikni tartibga soladi.",
+    "s": ""
+   },
+   {
+    "q": "SSSR parchalanishida yangi Rossiya hukumati o‘z xalqaro maqomini asoslash uchun qaysi konsepsiyani ilgari surgan?",
+    "o": [
+     "Siyosiy davomchilik",
+     "Tabula rasa",
+     "Konstitutiv tan olish",
+     "Doimiy betaraflik"
+    ],
+    "c": 0,
+    "e": "Rossiya o‘zini SSSRning davomchisi deb, uning huquq va majburiyatlarini to‘liq davom ettirishga tayyorligini bildirgan; ammo konsepsiya yuridik rivoj topmagan.",
+    "s": ""
+   },
+   {
+    "q": "Ikki davlat birlashib yagona voris davlatni tuzganda ularning davlat arxivlari qanday hal qilinadi?",
+    "o": [
+     "Birlashgan davlatga o‘tadi",
+     "Teng ikkiga bo‘linadi",
+     "Uchinchi davlatga beriladi",
+     "Kompensatsiya bilan sotiladi"
+    ],
+    "c": 0,
+    "e": "Davlatlar birlashganda avvalgi davlatlarning arxivlari birlashgan voris davlat ixtiyoriga o‘tadi; bu holda vorislik nisbatan oson hal etiladi.",
+    "s": "1983-yilgi Vena konvensiyasi 29-m."
+   },
+   {
+    "q": "1992-yilgi MDH bitimiga ko‘ra sobiq SSSR davlat arxivlari voris davlatlar o‘rtasida qaysi mezon bo‘yicha taqsimlangan?",
+    "o": [
+     "Hududiy mezon",
+     "Aholi soniga mutanosib",
+     "Milliy daromad ulushi",
+     "Teng ulushlar"
+    ],
+    "c": 0,
+    "e": "Har ishtirokchi hududidagi davlat arxivlari, jumladan umumittifoq arxivlari, uning yurisdiksiyasiga o‘tgani o‘zaro tan olingan; fondlar yaxlitligi ham shu asosda talqin etilgan.",
+    "s": ""
+   },
+   {
+    "q": "1984-yilda Nigeriyadagi to‘ntarishdan keyin yangi hukumat boshlig‘i avvalgi shartnomalar haqida qanday bayonot bergan?",
+    "o": [
+     "Ular hurmat qilinib, bajarilishini",
+     "Barchasi bekor qilinishini",
+     "Faqat ikki tomonlamalari saqlanishini",
+     "Qayta ratifikatsiya qilinishini"
+    ],
+    "c": 0,
+    "e": "Hukumatning g‘ayrikonstitutsiyaviy almashuvi shartnomalarning majburiylik kuchiga ta’sir qilmaydi; yangi hukumatlar odatda ularga amal qilish niyatini bildiradi.",
+    "s": ""
+   },
+   {
+    "q": "1983-yilgi Vena konvensiyasi avvalgi davlatning qaysi qarzlariga nisbatan vorislikni tartibga soladi?",
+    "o": [
+     "Xalqaro huquq subyekti oldidagi",
+     "Xorijiy jismoniy shaxslar oldidagi",
+     "Ichki yuridik shaxslar oldidagi",
+     "Aholi jamg‘armalari bo‘yicha"
+    ],
+    "c": 0,
+    "e": "Konvensiya faqat boshqa davlat, xalqaro tashkilot yoki boshqa xalqaro huquq subyekti oldidagi moliyaviy majburiyatlarni qamraydi; xususiy shaxslar oldidagi qarzlar tashqarida qoladi.",
+    "s": "1983-yilgi Vena konvensiyasi 33-m."
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Ukrainaning 1990-yilgi suverenitet deklaratsiyasiga ko‘ra hududdagi iqtisodiy salohiyat kimga tegishli?",
+    "o": [
+     "Ukraina xalqiga",
+     "SSSR umumittifoq fondiga",
+     "MDH davlatlariga birgalikda",
+     "Respublika hukumatiga"
+    ],
+    "e": "Deklaratsiya Ukraina hududidagi jami iqtisodiy va ilmiy-texnikaviy salohiyatni uning xalqi mulki deb e’lon qilib, SSSR mulk qonunlarini amalda bekor qilgan.",
+    "s": ""
+   },
+   {
+    "q": "1993-yilda sobiq ittifoqdosh respublikalar qaysi mulkni taqsimlash va birga foydalanish bitimini imzolagan?",
+    "o": [
+     "Yuk vagonlari va konteynerlar",
+     "Harbiy-dengiz floti kemalari",
+     "Xorijdagi elchixona binolari",
+     "Oltin-valyuta zaxiralari"
+    ],
+    "e": "Bitim sobiq SSSR temir yo‘llar vazirligiga qarashli yuk vagonlari va konteynerlar inventar parkini taqsimlash hamda ulardan birgalikda foydalanishni nazarda tutgan.",
+    "s": ""
+   },
+   {
+    "q": "Rossiyaning sobiq SSSR xorijdagi mulki haqidagi 1993-yilgi farmoniga qaysi davlat TIV e’tiroz bildirgan?",
+    "o": [
+     "Ukraina",
+     "Belarus",
+     "Qozog‘iston",
+     "Gruziya"
+    ],
+    "e": "Ukraina TIV davomchilik maqomini bir tomonlama belgilash xalqaro huquqqa zid va boshqa voris davlatlar huquqlarini buzadi, deb bayonot bergan.",
+    "s": ""
+   },
+   {
+    "q": "1992-yilgi bitimga ko‘ra sobiq SSSRning aholi oldidagi qarzlari respublikalarga qanday taqsimlangan?",
+    "o": [
+     "Jamg‘arma kassalaridagi qoldiqqa ko‘ra",
+     "Respublika aholisi soniga ko‘ra",
+     "Respublika hududi maydoniga ko‘ra",
+     "Faqat Rossiya zimmasiga to‘liq"
+    ],
+    "e": "Har bir ishtirokchi o‘z hududidagi sobiq SSSR jamg‘arma muassasalari balansidagi qarz qoldig‘iga proporsional ravishda aholiga to‘lash majburiyatini olgan.",
+    "s": ""
+   },
+   {
+    "q": "Rossiyaning 1993-yilgi taklifiga ko‘ra respublikalar tashqi qarz ulushi to‘lovi evaziga nimani topshirgan?",
+    "o": [
+     "SSSR aktividagi o‘z ulushlarini",
+     "Chegara hududlarining bir qismini",
+     "Milliy valyuta emissiyasi huquqini",
+     "BMTdagi ovoz berish huquqini"
+    ],
+    "e": "Respublikalar qarz ulushini to‘lashni Rossiya zimmasiga yuklab, kompensatsiya sifatida sobiq SSSR aktividagi ulushlarini unga topshirgan; yechim ikki tomonlama bitimlarga tayangan.",
+    "s": ""
+   },
+   {
+    "q": "GDR GFR tarkibiga kirganda GDRning xalqaro shartnomalari qanday hal qilingan?",
+    "o": [
+     "Sheriklar bilan birga ko‘rib chiqilgan",
+     "Avtomatik ravishda kuchda qolgan",
+     "Barchasi darhol bekor qilingan",
+     "GFR hududiga ham tatbiq etilgan"
+    ],
+    "e": "GDR shartnomalari sherik davlatlar ishonchi, GFR majburiyatlari va Yevropa hamjamiyati vakolatlarini hisobga olib, sheriklar bilan birgalikda ko‘rib chiqilgan.",
+    "s": ""
+   },
+   {
+    "q": "1992-yilgi MDH arxiv bitimi Vena konvensiyasidagi qaysi prinsipga tayangan?",
+    "o": [
+     "Fondlar yaxlitligi",
+     "Fondlarni sotib olish",
+     "Fondlarni teng bo‘lish",
+     "Fondlarni xalqarolashtirish"
+    ],
+    "e": "Yaxlitlik va bo‘linmaslikdan kelib chiqib, ishtirokchilar o‘z hududidan tashqarida saqlanayotgan imperiya va SSSR oliy organlari fondlariga da’vo qilmagan.",
+    "s": ""
+   },
+   {
+    "q": "Ikki davlat birlashib yagona voris davlat tuzganda ularning davlat mulki kimga o‘tadi?",
+    "o": [
+     "Birlashgan voris davlatga",
+     "Avvalgi egalarida ulush bo‘yicha",
+     "BMT vasiyligiga vaqtincha",
+     "Uchinchi davlatlar bilan bo‘linadi"
+    ],
+    "e": "Birlashuvda vorislik nisbatan oson hal etiladi: birlashayotgan davlatlarning davlat mulki birlashgan voris davlat ixtiyoriga o‘tadi.",
+    "s": "1983-yilgi Vena konvensiyasi 16-m."
+   },
+   {
+    "q": "Xalqaro huquqqa ko‘ra davlatlarning huquqiy vorisligi qanday o‘zgarishdagina yuzaga keladi?",
+    "o": [
+     "Hududiy o‘zgarishda",
+     "Hukumat almashinuvida",
+     "Boshqaruv shakli o‘zgarishida",
+     "Davlat tuzilishi o‘zgarishida"
+    ],
+    "e": "Vorislik faqat hududiy o‘zgarishda boshlanadi; boshqaruv shakli, tuzilishi yoki hukumatning g‘ayrikonstitutsiyaviy almashinuvi shartnomalar kuchiga ta’sir qilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "«E’tirof etilmagan davlatlar» atamasi qachondan boshlab faol qo‘llanila boshlangan?",
+    "o": [
+     "1990-yillar boshidan",
+     "1940-yillar oxiridan",
+     "1970-yillar o‘rtasidan",
+     "2010-yillar boshidan"
+    ],
+    "e": "Atama 1990-yillar boshidan faol qo‘llaniladi; ba’zan «bahsli mamlakatlar» yoki «o‘zini o‘zi e’lon qilgan davlatlar» iboralari ham ishlatiladi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoidani uni mustahkamlagan hujjat bilan moslang",
+    "pairs": [
+     [
+      "Davlatning siyosiy mavjudligi tan olinishiga bog‘liq emas",
+      "ADT Nizomi"
+     ],
+     [
+      "Rossiya chet eldagi sobiq SSSR mulkini o‘z zimmasiga oldi",
+      "RF Prezidenti farmoni (1993)"
+     ],
+     [
+      "«Tashqi davlat qarzlari va aktivlari» tushunchasi ochildi",
+      "1991-yilgi ko‘p tomonlama bitim"
+     ]
+    ]
+   },
+   {
+    "title": "Vorislik bilan bog‘liq voqeani yili bilan moslang",
+    "pairs": [
+     [
+      "Pokiston Hindiston tarkibidan ajralib chiqdi",
+      "1947-yil"
+     ],
+     [
+      "GDR Germaniya Federativ Respublikasi tarkibiga kirdi",
+      "1990-yil"
+     ],
+     [
+      "Ikki respublika federatsiyasi «Yugoslaviya» nomidan voz kechdi",
+      "2003-yil"
+     ]
+    ]
+   },
+   {
+    "title": "SSSR vorisligidagi masalani uning taqdiri bilan moslang",
+    "pairs": [
+     [
+      "Sobiq SSSRning chet eldagi mulkini MDH doirasida taqsimlash",
+      "Yagona bitim tuzilmadi"
+     ],
+     [
+      "Ittifoqdosh respublikalar o‘rtasidagi chegaralar",
+      "Qayta ko‘rib chiqilmadi"
+     ],
+     [
+      "Rossiya ilgari surgan siyosiy «davomchilik» konsepsiyasi",
+      "Yuridik rivoj topmadi"
+     ]
+    ]
+   },
+   {
+    "title": "Subyektlik masalasini doktrinadagi yechimi bilan moslang",
+    "pairs": [
+     [
+      "TMKlar ishtirokidagi munosabatlarni tartibga solish",
+      "Xalqaro xususiy huquq"
+     ],
+     [
+      "Jismoniy shaxsning xalqaro huquqdagi maqomi",
+      "Ikkinchi darajali subyekt"
+     ],
+     [
+      "Vatikan va Malta ordenining maqomi",
+      "Davlatsimon tuzilma"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Tabula rasa",
+    "b": "Yangi davlat avvalgi majburiyatlarni qayta ko‘rib chiqishi",
+    "s": ""
+   },
+   {
+    "a": "So‘zsiz vorislik",
+    "b": "Avvalgi huquq va majburiyatlarni shartsiz zimmaga olish",
+    "s": ""
+   },
+   {
+    "a": "De-fakto tan olish",
+    "b": "Vaqtinchalik, to‘liqsiz e’tirof; konsullik aloqasi imkoni",
+    "s": ""
+   },
+   {
+    "a": "Davlat qarzi",
+    "b": "Xalqaro huquq subyekti oldidagi moliyaviy majburiyat",
+    "s": "1983-yilgi Vena konvensiyasi 33-m."
+   },
+   {
+    "a": "Hosila subyekt",
+    "b": "Davlatlar yaratgan, layoqati ta’sis aktiga bog‘liq tuzilma",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda huquqiy vorislikning qaysi obyekti haqida so‘z bormoqda?",
+    "cats": [
+     "Xalqaro shartnomalar",
+     "Davlat mulki",
+     "Davlat arxivlari",
+     "Davlat qarzlari"
+    ],
+    "cards": [
+     {
+      "t": "Voris Norvan avvalgi davlat Lirsa bilan tuzgan tranzit bitimi endi o‘zini ham bog‘laydimi, degan savolni ko‘tardi.",
+      "c": 0,
+      "e": "Avvalgi davlat bitimlarining voris davlatga o‘tishi yoki o‘tmasligi davlatlararo kelishuvlarga nisbatan vorislik masalasidir.",
+      "s": "1978-yilgi Vena konvensiyasi 1-m."
+     },
+     {
+      "t": "Ajralib chiqqan Sarvon avvalgi davlat imzolagan chegara chizig‘i haqidagi bitimni qayta ko‘rib chiqmoqchi.",
+      "c": 0,
+      "e": "Chegara va uning rejimini belgilagan kelishuvlar vorislik ta’siridan himoyalangan: voris davlat ularni avvalgidek tan olishga majbur.",
+      "s": "1978-yilgi Vena konvensiyasi 11-m."
+     },
+     {
+      "t": "Mustaqillikka erishgan sobiq mustamlaka metropoliya imzolagan ko‘p tomonlama konvensiyalarda qolish-qolmasligini o‘zi hal qilmoqda.",
+      "c": 0,
+      "e": "Yangi mustaqil davlat avvalgi davlat kelishuvlari bilan faqat vorislik faktining o‘zi tufayli bog‘lanmaydi — bu «toza qog‘oz» yondashuvidir.",
+      "s": "1978-yilgi Vena konvensiyasi 16-m."
+     },
+     {
+      "t": "Parchalangan federatsiyaning xorijdagi elchixona binolarini voris davlatlar o‘zaro bo‘lishmoqda.",
+      "c": 1,
+      "e": "Davlat tugatilganda uning chet eldagi ko‘char va ko‘chmas mulki voris davlatlarga adolatli ulushlarda o‘tadi.",
+      "s": "1983-yilgi Vena konvensiyasi 18-m."
+     },
+     {
+      "t": "Topshirilgan viloyatdagi temir yo‘l vagonlari va harbiy texnika qaysi davlatga qolishi bahsga aylandi.",
+      "c": 1,
+      "e": "Hudud faoliyatiga aloqador ko‘char obyektlar, jumladan transport va qurol-yarog‘, ko‘chmas obyektlar bilan birga voris davlatga o‘tadi.",
+      "s": "1983-yilgi Vena konvensiyasi 14-m."
+     },
+     {
+      "t": "Ikki davlat birlashgach, ularning hukumat binolari va aloqa tarmoqlari yangi davlat ixtiyoriga o‘tdi.",
+      "c": 1,
+      "e": "Birlashuvda avvalgi davlatlarga tegishli obyektlar birlashgan voris davlatga o‘tadi; bu eng oson hal etiladigan holat.",
+      "s": "1983-yilgi Vena konvensiyasi 16-m."
+     },
+     {
+      "t": "Voris davlat o‘z hududini boshqarish uchun zarur bo‘lgan yer kadastri yozuvlari va xaritalar fondini talab qildi.",
+      "c": 2,
+      "e": "Avvalgi davlat yaratgan yoki olgan, unga mansub hujjatlar jamlanmasi; voris hududini samarali boshqarish uchun zarur qismi unga o‘tadi.",
+      "s": "1983-yilgi Vena konvensiyasi 20-m."
+     },
+     {
+      "t": "Avvalgi davlat yaratgan tarixiy hujjatlar to‘plami voris davlatga hech qanday to‘lovsiz topshirildi.",
+      "c": 2,
+      "e": "Umumiy qoidaga ko‘ra, hujjat fondlari voris davlatga kompensatsiyasiz o‘tadi.",
+      "s": "1983-yilgi Vena konvensiyasi 23-m."
+     },
+     {
+      "t": "Bo‘lingan davlatning xalqaro tashkilot oldidagi moliyaviy majburiyati voris davlatlar o‘rtasida adolatli ulushlarda taqsimlandi.",
+      "c": 3,
+      "e": "Tugatilgan davlatning moliyaviy majburiyati voris davlatlarga, ularga o‘tgan mol-mulk, huquq va manfaatlarni hisobga olgan holda, adolatli ulushda o‘tadi.",
+      "s": "1983-yilgi Vena konvensiyasi 41-m."
+     },
+     {
+      "t": "Kreditor bank voris davlatlarning o‘zaro kelishuvi uning talab huquqlarini kamaytira olmasligini ta’kidladi.",
+      "c": 3,
+      "e": "Davlatlar vorisligi, alohida hollarni istisno etganda, kredit beruvchilarning huquq va majburiyatlariga daxl qilmaydi.",
+      "s": "1983-yilgi Vena konvensiyasi 36-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Qaysi ittifoqdosh respublikalar SSSR bilan bir qatorda BMT a’zosi bo‘lgan?",
+   "o": [
+    "Rossiya SFSR va Ukraina SSR",
+    "Qozog‘iston SSR va Belorussiya SSR",
+    "Ukraina SSR va Belorussiya SSR",
+    "Litva SSR va Latviya SSR"
+   ],
+   "c": 2,
+   "e": "Ukraina SSR va Belorussiya SSR 1945-yildan BMTning ta’sischi a’zolari edi. SSSR parchalangach, ularning a’zoligi davom etdi, Rossiya esa SSSR o‘rnini egalladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Kosovo hukumati mustaqillikni qaysi yili e’lon qilgan?",
+   "o": [
+    "1999-yil",
+    "2008-yil",
+    "2006-yil",
+    "2010-yil"
+   ],
+   "c": 1,
+   "e": "Kosovo 2008-yilda mustaqillik e’lon qilgan. Serbiya Konstitutsiyasiga ko‘ra esa u Kosovo va Metoxiya avtonom viloyati sifatida Serbiya tarkibida qoladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ikki davlat birlashib yagona voris davlatni tuzganda ularning davlat mulki qanday hal qilinadi?",
+   "o": [
+    "Aholi soniga mutanosib ravishda bo‘linadi",
+    "Kreditorlarga garov sifatida o‘tadi",
+    "Xalqaro boshqaruvga topshiriladi",
+    "Birlashgan voris davlatga o‘tadi"
+   ],
+   "c": 3,
+   "e": "Birlashish holatida vorislik nisbatan oson hal etiladi: birlashayotgan davlatlarning davlat mulki birlashgan voris davlat ixtiyoriga o‘tadi.",
+   "s": "1983-y. Vena konvensiyasi 16-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Vorislik vaziyati murakkab bo‘lgan hollarda 1983-yilgi Vena konvensiyasi asosiy hal qilish vositasi sifatida nimani ko‘rsatadi?",
+   "o": [
+    "Manfaatdor davlatlarning o‘zaro bitimini",
+    "BMT Xavfsizlik Kengashi qarorini",
+    "Xalqaro Sudning majburiy qarorini",
+    "Avvalgi davlat parlamenti qonunini"
+   ],
+   "c": 0,
+   "e": "Konvensiya o‘zaro bitimni asosiy vosita deb biladi va o‘z qoidalarini faqat bitim bo‘lmagan hollar uchun taklif etadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1991-yilda Yevropa hamjamiyati a’zolari MDH respublikalarini qachon tan olishini ma’lum qilgan?",
+   "o": [
+    "BMTga a’zo bo‘lib kirgandan keyin",
+    "SSSR qarzlarini to‘liq to‘lagach",
+    "Mezon talablariga shaylik kafolati olingach",
+    "Hamjamiyatga a’zolik arizasi berilgach"
+   ],
+   "c": 2,
+   "e": "Hamjamiyat yangi davlatlarni tan olish mezonlarini qabul qilgan va respublikalardan talablarni bajarishga shaylik kafolati olinishi bilanoq ularni tan olishini bildirgan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "1992-yilgi bitimga ko‘ra sobiq SSSRning aholi oldidagi jamg‘arma qarzlari voris davlatlar o‘rtasida qanday taqsimlangan?",
+   "o": [
+    "Har bir davlat aholisi soniga mutanosib",
+    "Hududdagi jamg‘arma qarz qoldig‘iga mutanosib",
+    "Barcha davlatlar o‘rtasida teng ulushda",
+    "To‘liq Rossiya zimmasiga yuklangan"
+   ],
+   "c": 1,
+   "e": "Har bir ishtirokchi o‘z hududidagi sobiq SSSR jamg‘arma muassasalari balansidagi qarz qoldig‘iga proporsional miqdorda aholiga to‘lash majburiyatini olgan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Rossiyaning 1993-yil 8-fevraldagi sobiq SSSRning chet eldagi mulki haqidagi farmoniga Ukraina qanday munosabat bildirgan?",
+   "o": [
+    "Farmonni to‘liq qo‘llab-quvvatlagan",
+    "Masalani Xalqaro Sudga taqdim etgan",
+    "Ulush so‘rab BMT Bosh Assambleyasiga murojaat qilgan",
+    "Bir tomonlama qarorni xalqaro huquqqa zid deb bildirgan"
+   ],
+   "c": 3,
+   "e": "Ukraina TIV davomchilik maqomini bir tomonlama belgilash xalqaro huquqqa zid ekani va boshqa voris davlatlar huquqlarini buzishi haqida bayonot bergan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Rossiya hukumatining 1993-yil 17-maydagi qaroriga ko‘ra respublikalar tashqi qarz ulushini Rossiyaga yuklash evaziga nima qilishi kerak edi?",
+   "o": [
+    "SSSR aktividagi o‘z ulushini Rossiyaga berishi",
+    "Rossiyaga hududiy kompensatsiya berishi",
+    "MDH umumiy fondiga yillik badal to‘lashi",
+    "Rossiya bilan harbiy ittifoq tuzishi"
+   ],
+   "c": 0,
+   "e": "Qaror ikki tomonlama bitimlar g‘oyasiga asoslangan: respublikalar qarz ulushini Rossiya zimmasiga yuklab, kompensatsiya sifatida sobiq SSSR aktividagi ulushlarini unga topshirgan.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Huquqiy vorislikda avvalgi davlat voris davlatga, odatda, qaysi ma’lumotlarni taqdim etishga majbur?",
+   "o": [
+    "Harbiy rejalashtirishga oid maxfiy ma’lumotlar",
+    "Faqat madaniy qadriyatlar ro‘yxati",
+    "Chegaralar va hududiy huquqlarga oid ma’lumotlar",
+    "Sobiq rahbarlarning shaxsiy yozishmalari"
+   ],
+   "c": 2,
+   "e": "Avvalgi davlat chegaralarni belgilovchi hududiy huquqlarga oid va topshirilgan arxiv mazmunini aniqlash uchun zarur ma’lumotlarni berishi shart; MDH bitimida bu qoida aks etmagan.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Xalqaro amaliyotda keng tarqalgan fikrga ko‘ra, davlatni tan olish to‘laligicha tan oluvchi davlatning irodasiga bog‘liq.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Huquqiy adabiyot va amaliyotda tan olish ixtiyoriy akt sifatida qaraladi: uni berish yoki bermaslik tan oluvchi davlatning irodasiga bog‘liq.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "SSSR parchalanishida ittifoqdosh respublikalar o‘rtasidagi chegaralar vorislik jarayonida qayta ko‘rib chiqilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Vorislik chegaralar va ularning rejimini belgilagan shartnomalarga daxl qilmaydi; sobiq SSSR hududida respublikalararo chegaralarni qayta ko‘rib chiqish hollari kuzatilmagan.",
+   "s": "1978-y. Vena konvensiyasi 11-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "1918-yilda shartnomalarni to‘xtatish haqida dekret chiqargan sovet hokimiyati keyinchalik avvalgi ko‘p tomonlama konvensiyalarning birortasini ham tan olmagan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Shartnomalardan voz kechish zarari tez ayon bo‘lgan; 1920-yillarning ikkinchi yarmida Rossiya ilgari imzolagan qator ko‘p tomonlama konvensiyalarning kuchi tan olingan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "1992-yilgi MDH arxiv bitimi ishtirokchilari imperiya va SSSR oliy organlari faoliyatida yuzaga kelib, o‘z hududidan tashqarida saqlanayotgan fondlarga da’vo qilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Arxiv fondlarining yaxlitligi va bo‘linmasligi prinsipidan kelib chiqib, ishtirokchilar o‘z hududidan tashqaridagi bunday fondlarga da’vogarlik qilmasligini kelishgan.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Yangi e’lon qilingan Varta davlati aholi, hudud va samarali hukumatga ega, ammo uni hali hech kim tan olmagan. Qo‘shni Korvon «tan olinmagan hududda suveren yo‘q» deb Vartaga qo‘shin kiritib, uning bir qismini egalladi. Korvon tan olish yo‘qligini harakatining huquqiy asosi deb ko‘rsatmoqda. Bu pozitsiya qanday baholanadi?",
+   "o": [
+    "Asosli: tan olinmaguncha Varta subyekt emas",
+    "Asosli, agar Korvon Xavfsizlik Kengashini xabardor qilsa",
+    "Asossiz: tan olinmagan davlat ham kuchdan himoyalangan",
+    "Asossiz, faqat Vartani biror davlat tan olgan bo‘lsa"
+   ],
+   "c": 2,
+   "e": "Davlatning siyosiy mavjudligi tan olinishiga bog‘liq emas, u tan olinishidan oldin ham yaxlitligini himoya qila oladi; kuch ishlatish taqiqi har qanday davlatga taalluqli.",
+   "s": "Montevideo konvensiyasi 3-m.; BMT Ustavi 2-m. 4-b.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Ostra federatsiyasi Ost va Rava davlatlariga bo‘linib tugatildi. Ostra ilgari hukumatlararo taraqqiyot bankidan kredit olgan edi. Ost va Rava bank ishtirokisiz butun qarzni Rava to‘lashini kelishdi; Rava to‘lovni to‘xtatgach, bank Ostga murojaat qildi. Ost «o‘zaro bitim bizni ozod qilgan» demoqda. Qanday baholanadi?",
+   "o": [
+    "Ost haq: vorislar bitimi bank uchun ham majburiy",
+    "Ost haq: davlat tugatilgach qarzlari ham bekor bo‘ladi",
+    "Bank faqat Ravadan undira oladi, Ostdan emas",
+    "Ost dalili asossiz: bitim bank huquqlariga daxl qilmaydi"
+   ],
+   "c": 3,
+   "e": "Vorislik kreditor huquqlariga daxl qilmaydi; vorislarning o‘zaro bitimi bank roziligisiz unga qarshi qo‘llanmaydi. Bo‘linishda qarz vorislarga adolatli ulushda o‘tadi.",
+   "s": "1983-y. Vena konvensiyasi 36-m.; 41-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "2-bob. Imzo ortidagi davlat (davomi)",
+  "intro": "Kechqurun D.M. dan qisqa xabar keladi: Tirkonning hozirgi tashqi ishlar vaziri 1998-yilda Belvar delegatsiyasi tarkibida shartnoma loyihasini o‘z qo‘li bilan tahrir qilgan ekan. Ertasi kuni ertalab K.H. xabarni R.T. ning stoliga qo‘yadi; ustoz ko‘zoynagini yechib, uzoq jim turadi. Peshinda L.V. Belvar arxividan yangi papka bilan keladi, A.S. esa parlament minbaridan «Tirkon bilan bizni hech narsa bog‘lamaydi» deb bayonot beradi. K.H. tushunadi: endi bahs imzo kimniki ekanida emas, imzo ortida qaysi davlat turganida.",
+  "outro": "Kech tunda L.V. K.H. ga qo‘ng‘iroq qilib, Belvar arxividagi 1998-yilgi papkada hech kimga ma’lum bo‘lmagan ikkinchi protokol borligini shivirlab aytadi.",
+  "qs": [
+   {
+    "q": "D.M. xabaridan so‘ng A.S. bayonot berdi: «Shartnomani hozirgi Tirkon vaziri tahrir qilgan, demak bu uning shaxsiy majburiyati». 1998-yilgi shartnoma bo‘yicha kim majburiyat olgan?",
+    "o": [
+     "Belvar davlati — vazir uning vakili bo‘lgan",
+     "Vazirning o‘zi jismoniy shaxs sifatida",
+     "Tirkon — vaziri loyihani tayyorlagani uchun",
+     "Belvar delegatsiyasi a’zolari birgalikda"
+    ],
+    "e": "Shartnoma xalqaro huquq subyekti — davlat nomidan tuziladi; delegatsiya a’zosi davlat vakili sifatida harakat qiladi. Shaxsning keyingi lavozimi shartnoma taraflarini o‘zgartirmaydi.",
+    "s": "1969-yilgi Vena konvensiyasi 7-m."
+   },
+   {
+    "q": "R.T. K.H. ga eslatdi: SSSR parchalanayotganda sobiq ittifoqdosh respublikalar uning xalqaro shartnomalari yuzasidan dastlab qanday qadam qo‘ygan edi?",
+    "o": [
+     "Ularni bajarishga shayligini bir tomonlama bayon qilgan",
+     "Barcha shartnomalarni darhol bekor deb e’lon qilgan",
+     "Ularni Xavfsizlik Kengashi tasdig‘iga yuborgan",
+     "Har bir shartnomani qayta imzolashni talab qilgan"
+    ],
+    "e": "Respublikalar avval SSSR shartnomalaridan kelib chiqadigan majburiyatlarni bajarishga shayligini bir tomonlama bildirgan, keyin bu MDHni tashkil etish bitimida jamoa tarzida tasdiqlangan.",
+    "s": ""
+   },
+   {
+    "q": "L.V. taklif qildi: Tirkon hududiga taalluqli Belvar shartnomalarining to‘liq ro‘yxatini tuzish kerak. SSSR vorislari amaliyotida bunday ish qanday bajarilgan?",
+    "o": [
+     "Har biri inventarizatsiya qilgan, ba’zan sherik bilan",
+     "Ro‘yxatni faqat BMT Kotibiyati tuzib bergan",
+     "Ro‘yxatni Rossiya hamma uchun yagona tuzgan",
+     "Ro‘yxat tuzilmay, shartnomalar avtomatik qolgan"
+    ],
+    "e": "Amalda barcha yangi davlatlar o‘z hududiga taalluqli sobiq SSSR shartnomalarini inventarizatsiyadan o‘tkazgan; ayrim hollarda bu shartnoma sheriklari bilan birgalikda qilingan.",
+    "s": ""
+   },
+   {
+    "q": "1998-yilgi shartnoma chegara chizig‘idan tashqari Zarinning chegara qismida baliq ovlash va kema qatnovi tartibini ham belgilagan. Tirkonning «toza qog‘oz» bayonoti bu tartibga ta’sir qiladimi?",
+    "o": [
+     "Yo‘q, chegara rejimi ham vorislikdan daxlsiz",
+     "Ha, faqat chegara chizig‘i daxlsiz qoladi",
+     "Ha, agar Tirkon BMTga a’zo bo‘lsa",
+     "Ha, rejim masalasi faqat Belvar bilan qoladi"
+    ],
+    "e": "Vorislik shartnoma bilan o‘rnatilgan chegaralargagina emas, chegara rejimiga oid huquq va majburiyatlarga ham daxl qilmaydi; «toza qog‘oz» bu sohaga tatbiq etilmaydi.",
+    "s": "1978-yilgi Vena konvensiyasi 11-m."
+   },
+   {
+    "q": "Tirkon vaziri: «Biz chegaradan baribir norozimiz». K.H. fikricha, Tirkon bu noroziligini qanday yo‘l bilan ilgari surishi mumkin?",
+    "o": [
+     "Avval chegarani tan olib, keyin xalqaro qoidalar asosida",
+     "Chegarani bir tomonlama o‘zgartirib, keyin muzokara bilan",
+     "Vorislikni rad etib, chegarani qayta chizish yo‘li bilan",
+     "Faqat Belvar konstitutsiyasini o‘zgartirish orqali"
+    ],
+    "e": "Yangi davlat chegara va rejimni avvalgidek tan oladi; norozilik bo‘lsa, keyin xalqaro-huquqiy qoidalarga to‘liq amal qilib ko‘rib chiqishni talab qilishi mumkin.",
+    "s": "1978-yilgi Vena konvensiyasi 11-m."
+   },
+   {
+    "q": "D.M. aniqladi: 2009-yilda, mustaqillik e’lonidan avval, Zarin xalqining ozodlik harakati Sardoriya bilan qochqinlar bo‘yicha bitim imzolagan. Bu harakat ortidagi xalq qanday subyekt hisoblanadi?",
+    "o": [
+     "Birlamchi — mustaqillik uchun kurashuvchi xalq",
+     "Hosila — Sardoriya irodasi bilan yaratilgan",
+     "Davlatsimon tuzilma — Vatikan singari",
+     "Subyekt emas — faqat ichki huquq ishtirokchisi"
+    ],
+    "e": "Birlamchi subyektlarga davlatlar bilan birga o‘z mustaqilligi uchun kurashayotgan xalqlar va millatlar kiradi; ular boshqa subyekt irodasi bilan yaratilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon notasi: «Sardoriya bizni tan olishga majbur, chunki biz barcha davlat belgilariga egamiz». R.T. qanday javob tayyorlaydi?",
+    "o": [
+     "Tan olish tan oluvchi davlat irodasiga bog‘liq",
+     "Montevideo belgilari bo‘lsa, tan olish majburiy",
+     "Tan olish BMT Bosh Assambleyasi qaroriga bog‘liq",
+     "Tan olish Belvar roziligi bilan majburiy bo‘ladi"
+    ],
+    "e": "Keng tarqalgan fikr va amaliyotga ko‘ra tan olish to‘laligicha tan oluvchi davlatning irodasiga bog‘liq; davlat belgilarining mavjudligi tan olish majburiyatini tug‘dirmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Tirkonning mustaqillik deklaratsiyasida yozilgan: «Hududda tashkil topgan butun iqtisodiy va ilmiy-texnikaviy salohiyat Tirkon xalqining mulki». Bu band vorislik masalasiga qanday ta’sir qiladi?",
+    "o": [
+     "Davlat mulki keng bo‘lgani uchun vorislik doirasi kengayadi",
+     "Vorislik faqat xususiy mulkka tatbiq etiladigan bo‘ladi",
+     "Vorislik doirasi torayib, unda faqat arxivlar qoladi",
+     "Vorislik o‘rniga Belvarning ichki qonunlari amal qiladi"
+    ],
+    "e": "Ukrainaning 1990-yilgi deklaratsiyasidagi kabi band butun iqtisodiy salohiyatni xalq mulki deb e’lon qiladi; davlat mulki keng bo‘lgan joyda vorislik doirasi ham keng bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon «Akva-Trans» kompaniyasining Zarindagi omborlari va texnikasini «Belvar davlat mulki sifatida bizga o‘tdi» deb e’lon qildi. Bu da’vo qanday baholanadi?",
+    "o": [
+     "Asossiz — vorislik yuridik shaxslar mulkiga ta’sir etmaydi",
+     "Asosli — hududdagi barcha mulk voris davlatga o‘tadi",
+     "Asosli — agar kompaniya Belvarda ro‘yxatdan o‘tgan bo‘lsa",
+     "Asossiz — faqat Sardoriya bu mulkka da’vo qila oladi"
+    ],
+    "e": "Konvensiya faqat avvalgi davlatning ichki huquqiga ko‘ra unga tegishli mol-mulkka taalluqli; jismoniy va yuridik shaxslarning mol-mulki vorislik rejimiga tushmaydi.",
+    "s": "1983-yilgi Vena konvensiyasi 8-m."
+   },
+   {
+    "q": "Belvar va Tirkon Zarin bo‘yidagi davlat mulkini bo‘lish bo‘yicha bahslashmoqda. R.T. 1983-yilgi Konvensiya mantig‘idan kelib chiqib, qaysi yo‘lni asosiy deb biladi?",
+    "o": [
+     "Tomonlar bitimi, u bo‘lmasa Konvensiya qoidalari",
+     "Faqat Konvensiya qoidalari, bitimlar bunda taqiqlangan",
+     "Xalqaro Sudning har ikki tomon uchun majburiy qarori",
+     "BMT Bosh Assambleyasining taqsimlash rezolyutsiyasi"
+    ],
+    "e": "Murakkab holatlarda o‘zaro bitim vorislikni hal etishning asosiy vositasi; Konvensiya qoidalari bitim bo‘lmagan hollardagina taklif etiladi.",
+    "s": ""
+   },
+   {
+    "q": "L.V. olib kelgan papkada Zarin bo‘yidagi chegarani belgilovchi hujjatlarga ishoralar bor, ammo asl nusxalar Belvar poytaxtida qolgan. Tirkon Belvardan nimani talab qilishga haqli?",
+    "o": [
+     "Chegaraga oid zarur ma’lumotlarni taqdim etishni",
+     "Belvarning butun davlat arxivini topshirishni",
+     "Arxiv uchun Belvardan kompensatsiya olishni",
+     "Hech narsa — arxiv to‘liq Belvarda qoladi"
+    ],
+    "e": "Avvalgi davlat voris davlatga uning chegaralarini belgilovchi hududiy huquqlarga oid hamda topshirilgan arxiv mazmunini aniqlash uchun zarur ma’lumotlarni berishga majbur.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon Belvar poytaxtida saqlanayotgan yagona «Zarin gidrologiya fondi»ni jismonan teng ikkiga bo‘lishni talab qildi. L.V. fondni bo‘lmasdan nusxalar almashishni taklif etdi. Bu taklif qaysi prinsipga tayanadi?",
+    "o": [
+     "Davlat arxiv fondlari yaxlitligini saqlash",
+     "Arxivlarni kompensatsiyasiz topshirish",
+     "Tabula rasa — toza qog‘oz prinsipi",
+     "Chegaralar daxlsizligi prinsipi"
+    ],
+    "e": "Vena konvensiyasida davlat arxiv fondlari yaxlitligini saqlash prinsipi mustahkamlangan; u 1992-yilgi MDH arxivlar bitimida fondlarning bo‘linmasligi sifatida aks etgan.",
+    "s": ""
+   },
+   {
+    "q": "Taraqqiyot banki to‘g‘on krediti bo‘yicha Belvarga murojaat qildi. L.V.: «Qarz Tirkonga o‘tdi, bank endi faqat Tirkondan undirsin». Bu pozitsiya qanday baholanadi?",
+    "o": [
+     "Noto‘g‘ri — vorislik kreditor huquqlariga daxl qilmaydi",
+     "To‘g‘ri — qarz voris davlatga to‘liq o‘tadi",
+     "To‘g‘ri — Belvar hududiy o‘zgarishdan keyin ozod",
+     "Noto‘g‘ri — qarzni faqat Sardoriya to‘lashi kerak"
+    ],
+    "e": "Davlatlar vorisligi, alohida hollarni istisno etganda, kreditorlar huquqlariga ziyon yetkazmaydi; Belvar va Tirkon kelishuvi bankning talab huquqini o‘z-o‘zidan cheklamaydi.",
+    "s": "1983-yilgi Vena konvensiyasi 36-m."
+   },
+   {
+    "q": "Belvar jamg‘arma bankida Zarin aholisining omonatlari qolgan. K.H. sobiq SSSR ichki qarzlari bo‘yicha 1992-yilgi bitimni misol keltirdi. Unda aholiga qarz respublikalar o‘rtasida qanday taqsimlangan?",
+    "o": [
+     "Hududdagi jamg‘arma qoldiqlariga mutanosib",
+     "Respublikalar aholisi soniga teng ulushlarda",
+     "Butunlay Rossiya zimmasiga yuklangan holda",
+     "Respublika hududining maydoniga mutanosib"
+    ],
+    "e": "Ishtirokchilar har birining hududidagi sobiq SSSR jamg‘arma muassasalari balansidagi qarz qoldig‘iga proporsional miqdorda aholiga to‘lash majburiyatini olgan.",
+    "s": ""
+   },
+   {
+    "q": "Tirkon taklif qildi: Belvar to‘g‘on qarzidagi Tirkon ulushini to‘liq o‘ziga olsin, evaziga Tirkon Belvarning xorijdagi aktivlaridagi ulushidan voz kechadi. R.T. bu modelni qaysi tarixiy tajribaga o‘xshatdi?",
+    "o": [
+     "Rossiyaning 1993-yilgi qarz–aktiv almashuvi",
+     "GDRning 1990-yilda GFR tarkibiga kirishi",
+     "BARning 1958-yilgi Muvaqqat konstitutsiyasi",
+     "Pokistonning 1947-yilda ajralib chiqishi"
+    ],
+    "e": "1993-yilda Rossiya respublikalarning qarz ulushlarini o‘z zimmasiga olishni, evaziga ular SSSR aktividagi ulushlarini Rossiyaga berishini taklif etgan; asos — ikki tomonlama bitimlar.",
+    "s": ""
+   }
+  ]
+ }
+}

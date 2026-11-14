@@ -1,0 +1,1 @@
+INSERT INTO kv(k,v) VALUES('pw','{"s":"0123456789abcdef","h":"1567f96e391e541844fcd3b325ece68a793da45c7bf9b2a1c3fad107e073187d"}'),('setupUsed','"e65fa0fb38c428dde04cdb2bc402bdd5c31f3baba4647b032e8b931fe6be8e31"');

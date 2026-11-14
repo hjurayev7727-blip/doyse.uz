@@ -1,0 +1,893 @@
+{
+ "ok": true,
+ "why": "",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Ofertaga berilgan javob qanday huquqiy baho oladi?",
+     "cats": [
+      "O‘z vaqtidagi aksept",
+      "Kechikkan, lekin kechikmagan deb sanaladi",
+      "Kechikkan — shartnoma tuzilmaydi",
+      "Aksept hisoblanmaydi"
+     ],
+     "cards": [
+      {
+       "t": "A. B.ga yozma oferta yuborib, javobni 10 kun kutishini yozdi. B.ning to‘liq roziligi 8-kuni A.ga yetib keldi.",
+       "c": 0,
+       "e": "Oferentga ofertada belgilangan muddat ichida kelgan to‘liq va so‘zsiz rozilik aksept bo‘lib, shartnoma tuzilgan hisoblanadi.",
+       "s": "FK 372-m."
+      },
+      {
+       "t": "A. B.ga yuzma-yuz suhbatda muddat aytmay, og‘zaki taklif qildi. B. shu zahoti hamma shartlarga rozi ekanini aytdi.",
+       "c": 0,
+       "e": "Muddat ko‘rsatilmagan og‘zaki oferta, agar boshqa taraf uni darhol qabul qilsa, aksept qilingan hisoblanadi.",
+       "s": "FK 373-m. 2-q."
+      },
+      {
+       "t": "B.ning rozilik xati muddatda yuborilgani pochta muhridan ko‘rinadi, lekin pochta aybi bilan kech keldi. A. bu haqda hech narsa demadi.",
+       "c": 1,
+       "e": "O‘z vaqtida yuborilgani ko‘rinib turgan aksept kech kelsa-yu, oferent darhol kechikish haqida xabar qilmasa, aksept kechikmagan hisoblanadi.",
+       "s": "FK 374-m. 1-q."
+      },
+      {
+       "t": "B.ning rozilik xati muddatda jo‘natilgan, ammo pochta aybi bilan kech yetdi. A. xatni olgan kuni B.ga «javob kechikdi» deb xabar qildi.",
+       "c": 2,
+       "e": "Oferent kechikib kelgan akseptni olgani zahoti kechikish haqida xabar bersa, aksept kechikkan sanaladi va shartnoma tuzilmaydi.",
+       "s": "FK 374-m. 1-q."
+      },
+      {
+       "t": "Ofertada javob uchun 7 kun berilgan edi. B. rozilik xatini faqat 12-kuni jo‘natdi.",
+       "c": 2,
+       "e": "Belgilangan muddat o‘tgach yuborilgan javob o‘z vaqtidagi aksept emas: oferent unga bog‘lanmaydi, shartnoma tuzilmaydi.",
+       "s": "FK 372-m."
+      },
+      {
+       "t": "B. ofertani olib, hech qanday javob bermadi va hech narsa qilmadi. Taraflar ilgari hamkorlik qilmagan, bu borada odat ham yo‘q.",
+       "c": 3,
+       "e": "Sukut, agar qonun, ish muomalasi odati yoki taraflarning oldingi munosabatlaridan boshqacha kelib chiqmasa, aksept hisoblanmaydi.",
+       "s": "FK 370-m. 3-q."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vaziyat ↔ shartnoma tuzilgan deb hisoblanadigan payt",
+     "pairs": [
+      [
+       "Qarz beruvchi qarz oluvchiga pulni sanab topshirdi",
+       "Pul topshirilgan payt"
+      ],
+      [
+       "Qonunga ko‘ra ro‘yxatdan o‘tkaziladigan bitim imzolandi",
+       "Davlat ro‘yxatidan o‘tgan payt"
+      ],
+      [
+       "Oferent xat orqali to‘liq rozilik javobini oldi",
+       "Akseptni olgan payt"
+      ],
+      [
+       "Kim oshdi savdosi yakunida g‘olib aniqlandi",
+       "Bayonnoma imzolangan payt"
+      ]
+     ],
+     "e": "Konsensual shartnoma akseptni olgan paytdan, real shartnoma mol-mulk topshirilgandan, ro‘yxatdan o‘tkaziladigan — ro‘yxatdan o‘tgandan tuziladi. Savdo natijasi bayonnomada qayd etiladi.",
+     "s": "FK 365-m.; FK 366-m."
+    },
+    {
+     "title": "Savdolar: tavsif ↔ savdo shakli",
+     "pairs": [
+      [
+       "G‘olib — eng yuqori narx taklif qilgan qatnashchi",
+       "Auksion"
+      ],
+      [
+       "G‘olib — komissiya xulosasiga ko‘ra eng yaxshi shart taklif etgan",
+       "Tanlov"
+      ],
+      [
+       "Qatnashishga har qanday shaxs haqli",
+       "Ochiq savdo"
+      ],
+      [
+       "Qatnashishga faqat maxsus taklif etilganlar haqli",
+       "Yopiq savdo"
+      ]
+     ],
+     "e": "Kimoshdi savdosi g‘olibni aniqlash mezoniga ko‘ra auksion yoki tanlov shaklida, qatnashchilar doirasiga ko‘ra esa ochiq yoki yopiq bo‘ladi.",
+     "s": "FK 379-m.; FK 380-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Muddat ko‘rsatilmagan og‘zaki oferta qanday holatda aksept qilingan hisoblanadi?",
+     "o": [
+      "Boshqa taraf uni darhol qabul qilsa",
+      "Bir kun ichida qabul qilinsa",
+      "Uch kun ichida yozma tasdiqlansa",
+      "Bir hafta ichida javob berilsa"
+     ],
+     "c": 0,
+     "e": "Og‘zaki ofertaga muddat berilmagan bo‘lsa, shartnoma faqat boshqa taraf uni zudlik bilan qabul qilganda tuzilgan hisoblanadi.",
+     "s": "FK 373-m. 2-q."
+    },
+    {
+     "q": "Aksept muddati ko‘rsatilmagan yozma oferta bo‘yicha aksept qaysi muddatda kelsa, shartnoma tuziladi?",
+     "o": [
+      "Odatda zarur bo‘lgan vaqt ichida",
+      "Faqat oferta olingan kunning o‘zida",
+      "Istalgan vaqtda, muddat cheklanmaydi",
+      "Faqat bir yil ichida"
+     ],
+     "c": 0,
+     "e": "Yozma ofertada muddat bo‘lmasa, aksept qonunda belgilangan muddatda, u ham bo‘lmasa — odatda zarur bo‘lgan vaqt ichida kelishi lozim.",
+     "s": "FK 373-m. 1-q."
+    },
+    {
+     "q": "Holatlar jiddiy o‘zgarganda sud shartnomani bekor qilmay, uni o‘zgartirishi qaysi holda mumkin?",
+     "o": [
+      "Bekor qilish jamiyat manfaatlariga zid bo‘lsa",
+      "Taraflardan biri buni iltimos qilsa",
+      "Shartnoma uch yildan ortiq muddatga tuzilsa",
+      "Narxlar kamida ikki barobar oshsa"
+     ],
+     "c": 0,
+     "e": "Holatlar o‘zgarganda o‘zgartirish istisno: bekor qilish jamiyat manfaatlariga zid bo‘lsa yoki taraflarga o‘zgartirishdan ko‘ra ancha ko‘p zarar keltirsa.",
+     "s": "FK 383-m."
+    },
+    {
+     "q": "Kim oshdi savdosi g‘olibi savdo natijalari bayonnomasini imzolashdan bo‘yin tovladi. U nimadan mahrum bo‘ladi?",
+     "o": [
+      "O‘zi to‘lagan zakalatdan",
+      "Hech narsadan mahrum bo‘lmaydi",
+      "Kelgusi savdolarda umrbod qatnashishdan",
+      "Faqat mol-mulkka egalik huquqidan"
+     ],
+     "c": 0,
+     "e": "Bayonnomani imzolashdan bo‘yin tovlagan g‘olib o‘zi bergan zakalatdan mahrum bo‘ladi; tashkilotchi ham bo‘yin tovlasa, zakalatni ikki barobar qaytaradi.",
+     "s": "FK 380-m. 9-q."
+    },
+    {
+     "q": "Ommaviy shartnomada qonunda asos bo‘lmagan holda bir iste’molchiga boshqalarnikidan og‘irroq narx belgilandi. Bu shart qanday?",
+     "o": [
+      "Haqiqiy emas",
+      "Taraflar kelishgani uchun haqiqiy",
+      "Faqat sud tasdiqlasa haqiqiy",
+      "Narx farqi qaytarilsa haqiqiy"
+     ],
+     "c": 0,
+     "e": "Ommaviy shartnomada narx va boshqa shartlar hamma iste’molchilar uchun bir xil; bu talabga zid shartlar haqiqiy emas.",
+     "s": "FK 358-m."
+    },
+    {
+     "q": "Norma «shartnomada boshqacha nazarda tutilmagan bo‘lsa» deb boshlanadi, taraflar esa boshqacha kelishgan. Nima qo‘llanadi?",
+     "o": [
+      "Shartnomadagi shart",
+      "Qonundagi norma",
+      "Ikkalasi navbat bilan",
+      "Sud tanlagan qoida"
+     ],
+     "c": 0,
+     "e": "Bunday norma dispozitiv: u faqat taraflar boshqacha kelishmaganda qo‘llanadi. Kelishuv bo‘lsa, shartnomadagi shart amal qiladi.",
+     "s": "FK 354-m. 6-q."
+    },
+    {
+     "q": "Shartnoma taraflar kelishuvi bilan bekor qilindi, kelishuvda boshqa sana ko‘rsatilmagan. Majburiyatlar qachondan tugaydi?",
+     "o": [
+      "Kelishuv tuzilgan paytdan",
+      "Shartnoma tuzilgan paytdan",
+      "Keyingi oy boshidan",
+      "Notarius tasdiqlagan kundan"
+     ],
+     "c": 0,
+     "e": "Kelishuv bilan bekor qilinganda, kelishuv mazmunidan boshqacha anglashilmasa, majburiyatlar shu kelishuv tuzilgan paytdan tugagan hisoblanadi.",
+     "s": "FK 385-m."
+    },
+    {
+     "q": "Shartnomani majburiy tuzishda oferent aksept o‘rniga kelishmovchiliklar bayonnomasini oldi va uni rad etdi. Nizoni kim hal qiladi?",
+     "o": [
+      "Sud",
+      "Notarius",
+      "Hokimlik",
+      "Soliq organi"
+     ],
+     "c": 0,
+     "e": "Majburiy tuzishda kelishilmagan shartlar bo‘yicha nizo sudga topshiriladi; sud bu shartlarni o‘z qarori bilan belgilaydi.",
+     "s": "FK 377-m.; FK 378-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Oferta oferentni qaysi paytdan bog‘laydi?",
+     "o": [
+      "Adresat uni olgan paytdan",
+      "Oferta yozilgan paytdan",
+      "Aksept berilgan paytdan"
+     ],
+     "e": "Oferta adresatga yetib borgan paytdan oferentni bog‘laydi; undan oldin yoki u bilan birga kelgan qaytarib olish xabari ofertani kuchsiz qiladi.",
+     "s": "FK 367-m. 3-q."
+    },
+    {
+     "q": "Aksept muddati ko‘rsatilgan oferta shu muddat davomida qaytarib olinishi mumkinmi?",
+     "o": [
+      "Yo‘q, ofertada boshqacha aytilmasa",
+      "Ha, aksept kelguniga qadar istalgan payt",
+      "Ha, faqat sudning ruxsati bilan"
+     ],
+     "e": "Muddatli oferta, agar unda boshqacha qoida nazarda tutilmagan bo‘lsa, shu muddat tugaguncha qaytarib olinmaydi.",
+     "s": "FK 368-m."
+    },
+    {
+     "q": "Kim oshdi savdosida yutqazgan qatnashchining zakalati bilan nima bo‘ladi?",
+     "o": [
+      "Unga qaytariladi",
+      "Tashkilotchida qoladi",
+      "G‘olibga beriladi",
+      "Davlat byudjetiga o‘tadi"
+     ],
+     "e": "Zakalat g‘olib bo‘lmagan qatnashchilarga qaytariladi; g‘olibniki esa shartnoma bo‘yicha to‘lovga hisoblanadi.",
+     "s": "FK 380-m. 7-q."
+    },
+    {
+     "q": "Ochiq savdoda kimlar qatnasha oladi?",
+     "o": [
+      "Har qanday shaxs",
+      "Faqat maxsus taklif etilganlar",
+      "Faqat yuridik shaxslar",
+      "Faqat davlat korxonalari"
+     ],
+     "e": "Ochiq savdoda istalgan shaxs qatnasha oladi; yopiq savdoda esa faqat shu maqsadda taklif etilgan shaxslar qatnashadi.",
+     "s": "FK 380-m. 1-q."
+    },
+    {
+     "q": "Shartnoma tuzilgan joy unda ko‘rsatilmasa, u kimning yashash yoki joylashgan joyida tuzilgan hisoblanadi?",
+     "o": [
+      "Oferentning",
+      "Akseptantning",
+      "Guvohning",
+      "Notariusning"
+     ],
+     "e": "Joy ko‘rsatilmagan shartnoma ofertani yuborgan fuqaroning yashash joyida yoki yuridik shaxsning joylashgan joyida tuzilgan hisoblanadi.",
+     "s": "FK 376-m."
+    },
+    {
+     "q": "Kim oshdi savdosi g‘olibi va savdo tashkilotchisi savdo kuni qanday hujjatni imzolaydi?",
+     "o": [
+      "Savdo natijalari bayonnomasi",
+      "Oferta qaytarib olinganlik xati",
+      "G‘olibga beriladigan ishonchnoma"
+     ],
+     "e": "G‘olib va tashkilotchi savdo kuni natijalar bayonnomasini imzolaydi; u shartnoma kuchiga ega.",
+     "s": "FK 380-m. 9-q."
+    },
+    {
+     "q": "Auksionda g‘olib qanday aniqlanadi?",
+     "o": [
+      "Eng yuqori narx taklif etgani",
+      "Birinchi bo‘lib ariza bergani",
+      "Qur’a tashlash yo‘li bilan",
+      "Eng past narx taklif etgani"
+     ],
+     "e": "Auksionda eng yuqori narxni taklif qilgan shaxs g‘olib bo‘ladi, tanlovda esa eng yaxshi shartni taklif etgan.",
+     "s": ""
+    },
+    {
+     "q": "Shartnomani majburiy tuzishda oferta olgan taraf, umumiy qoidaga ko‘ra, necha kun ichida javob beradi?",
+     "o": [
+      "30 kun",
+      "10 kun",
+      "15 kun",
+      "60 kun"
+     ],
+     "e": "Shartnoma tuzishi shart bo‘lgan taraf ofertani olgach, 30 kun ichida aksept, rad javobi yoki kelishmovchiliklar bayonnomasini yuboradi.",
+     "s": "FK 377-m. 1-q."
+    },
+    {
+     "q": "Qonundan, mazmun yoki mohiyatidan boshqacha anglashilmasa, shartnoma qanday deb taxmin qilinadi?",
+     "o": [
+      "Haq evaziga",
+      "Tekin",
+      "Haqiqiy emas",
+      "Shartli"
+     ],
+     "e": "Umumiy qoidaga ko‘ra shartnoma haq evaziga deb taxmin qilinadi; tekinlik qonundan yoki shartnoma mohiyatidan kelib chiqishi kerak.",
+     "s": "FK 355-m. 3-q."
+    },
+    {
+     "q": "Qonunda boshqacha belgilanmasa, dastlabki shartnoma qaysi shaklda tuziladi?",
+     "o": [
+      "Asosiy shartnoma shaklida",
+      "Doimo og‘zaki, hujjatsiz shaklda",
+      "Faqat notarial tasdiqlangan shaklda",
+      "Taraflar xohlagan istalgan shaklda"
+     ],
+     "e": "Dastlabki shartnoma asosiy shartnoma uchun belgilangan shaklda, bunday shakl yo‘q bo‘lsa — yozma shaklda tuziladi.",
+     "s": "FK 361-m. 2-q."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Misolni shartnoma turiga moslang",
+     "pairs": [
+      [
+       "Qarz beruvchi faqat qarzni qaytarishni talab qiladi",
+       "Bir tomonlama shartnoma"
+      ],
+      [
+       "Sotuvchi ham, xaridor ham bir-biriga burchli",
+       "Ikki tomonlama shartnoma"
+      ],
+      [
+       "Hadya oluvchi hech qanday qarshi ta’minot bermaydi",
+       "Tekin shartnoma"
+      ]
+     ]
+    },
+    {
+     "title": "Dastlabki shartnoma: masala ↔ qoida",
+     "pairs": [
+      [
+       "Asosiy shartnoma tuzish muddati ko‘rsatilmagan",
+       "Bir yil ichida tuziladi"
+      ],
+      [
+       "Taraf asosiy shartnoma tuzishdan bo‘yin tovladi",
+       "Majburlash haqida da’vo"
+      ],
+      [
+       "Qonundagi shakl talabiga rioya qilinmadi",
+       "Shartnoma haqiqiy emas"
+      ]
+     ]
+    },
+    {
+     "title": "Shartnomani o‘zgartirish: vaziyat ↔ oqibat",
+     "pairs": [
+      [
+       "Ikkinchi taraf o‘zgartirish taklifini rad etdi",
+       "Sudga murojaat qilish mumkin"
+      ],
+      [
+       "Taklifda javob muddati ko‘rsatilmagan",
+       "O‘ttiz kundan keyin sudga"
+      ],
+      [
+       "Qonun bir tomonlama voz kechishga yo‘l qo‘yadi",
+       "Shartnoma bekor sanaladi"
+      ]
+     ]
+    },
+    {
+     "title": "Uchinchi shaxs foydasiga shartnoma",
+     "pairs": [
+      [
+       "Kreditor qarzdordan qanday ijroni talab qiladi",
+       "Uchinchi shaxsga topshirishni"
+      ],
+      [
+       "Qarzdorning kreditorga qarshi e’tirozlari",
+       "Unga qarshi ham bildiriladi"
+      ],
+      [
+       "Uchinchi shaxs berilgan huquqdan voz kechdi",
+       "Kreditor foydalana oladi"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Auksion",
+     "b": "Eng yuqori narx bergan qatnashchi yutadigan savdo shakli",
+     "s": "FK 379-m. 4-q."
+    },
+    {
+     "a": "Zakalat",
+     "b": "Savdoda qatnashish uchun oldindan to‘lanadigan ta’minot",
+     "s": "FK 380-m. 7-q."
+    },
+    {
+     "a": "Kelishmovchiliklar bayonnomasi",
+     "b": "Loyihaning ayrim bandlariga e’tirozlar yozilgan hujjat",
+     "s": "FK 377-m. 1-q."
+    },
+    {
+     "a": "Dispozitiv norma",
+     "b": "Taraflar o‘zaro kelishib chetga surishi mumkin bo‘lgan qoida",
+     "s": "FK 354-m. 6-q."
+    },
+    {
+     "a": "Akseptant",
+     "b": "Taklifni olgan va unga javob berishga haqli shaxs",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda shartnoma qaysi yo‘l bilan tuzilmoqda?",
+     "cats": [
+      "Oferta va aksept almashinuvi",
+      "Savdolar natijasida",
+      "Majburiy tartibda",
+      "Dastlabki shartnoma asosida"
+     ],
+     "cards": [
+      {
+       "t": "Fermer kim oshdi savdosida eng yuqori narxni taklif qilib, yer uchastkasini ijaraga olish huquqini yutdi.",
+       "c": 1,
+       "e": "Savdo g‘olibi bilan shartnoma savdo natijalari bayonnomasi asosida tuziladi.",
+       "s": "FK 379-m. 4-q."
+      },
+      {
+       "t": "Hokimlik maktab qurilishiga tanlov e’lon qildi va komissiya eng yaxshi shartlarni bergan pudratchini tanladi.",
+       "c": 1,
+       "e": "Tanlov savdolarning bir shakli: g‘olib komissiya xulosasiga ko‘ra eng yaxshi shart taklif etgan shaxs bo‘ladi.",
+       "s": "FK 379-m. 4-q."
+      },
+      {
+       "t": "Ko‘chmas mulk ochiq auksionda sotildi, g‘olib bilan bayonnoma imzolandi.",
+       "c": 1,
+       "e": "Ochiq auksion — kim oshdi savdosi; uning natijasi bayonnoma bilan rasmiylashtiriladi.",
+       "s": "FK 380-m. 9-q."
+      },
+      {
+       "t": "A. B.ga xat yozib, uyidagi pianinoni sotishni taklif qildi; B. belgilangan muddatda to‘liq roziligini yubordi.",
+       "c": 0,
+       "e": "Aniq taklif va unga muddatida berilgan so‘zsiz rozilik shartnoma tuzishning odatiy yo‘lidir.",
+       "s": "FK 364-m. 3-q."
+      },
+      {
+       "t": "Xaridor narxi yozilgan peshtaxtadan tovarni olib, kassada narxini to‘ladi.",
+       "c": 0,
+       "e": "Peshtaxtadagi narxli tovar — ommaviy oferta, xaridorning to‘lov harakati esa aksept.",
+       "s": "FK 426-m. 2-q.; FK 370-m. 4-q."
+      },
+      {
+       "t": "A. do‘stiga yuzma-yuz velosipedini sotishni taklif qildi, do‘sti shu zahoti rozi bo‘ldi.",
+       "c": 0,
+       "e": "Muddatsiz og‘zaki ofertani darhol qabul qilish shartnomani tuzadi.",
+       "s": "FK 373-m. 2-q."
+      },
+      {
+       "t": "Bo‘sh quvvat bo‘la turib gaz ta’minoti korxonasi A. bilan shartnoma tuzmadi; sud uni shartnoma tuzishga majbur qildi.",
+       "c": 2,
+       "e": "Tuzish shart bo‘lgan taraf bo‘yin tovlasa, boshqa taraf sud orqali shartnoma tuzishga majburlashni talab qiladi.",
+       "s": "FK 377-m. 6-q."
+      },
+      {
+       "t": "Qonunga ko‘ra davlat ehtiyojlari uchun yetkazib berishi shart bo‘lgan korxona buyurtmachi ofertasiga 30 kun ichida javob yo‘lladi.",
+       "c": 2,
+       "e": "Qonunda tuzish shart qilingan hollarda taraf ofertaga belgilangan muddatda javob berishga burchli.",
+       "s": "FK 377-m. 1-q."
+      },
+      {
+       "t": "A. va B. bir yil oldin imzolagan hujjatdagi kelishuvga ko‘ra, belgilangan kunda kvartira oldi-sotdi shartnomasini tuzdi.",
+       "c": 3,
+       "e": "Avval kelajakda asosiy shartnoma tuzish majburiyati olingan; endi shu majburiyat bajarildi.",
+       "s": "FK 361-m."
+      },
+      {
+       "t": "Ijarachi va mulkdor ilgari kelishilgan shartlar va muddat asosida bino ijarasi shartnomasini imzoladi.",
+       "c": 3,
+       "e": "Asosiy ijara shartnomasi oldindan olingan tuzish majburiyati asosida, kelishilgan shartlarda tuzildi.",
+       "s": "FK 361-m."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Qonunda boshqacha belgilanmagan bo‘lsa, shartnoma qaysi paytdan tuzilgan hisoblanadi?",
+    "o": [
+     "Oferta adresatga yetib borgan paytdan",
+     "Akseptant rozilik xatini yozgan paytdan",
+     "Oferent akseptni olgan paytdan",
+     "Shartnoma ijro etila boshlagan paytdan"
+    ],
+    "c": 2,
+    "e": "Konsensual shartnoma ofertani yuborgan shaxs akseptni olgan paytda tuzilgan hisoblanadi; real shartnomalarda esa mol-mulk topshirilganda.",
+    "s": "FK 365-m. 1-q.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Shartnoma tuzilayotgan paytda amalda bo‘lgan qaysi qoidalarga u mos bo‘lishi shart?",
+    "o": [
+     "Faqat taraflar tanlagan ish odatlariga",
+     "Taraflar uchun majburiy (imperativ) qoidalarga",
+     "Faqat namunaviy shartnoma shakllariga",
+     "Faqat sud amaliyotidagi tavsiyalarga"
+    ],
+    "c": 1,
+    "e": "Shartnoma tuzilish paytida amalda bo‘lgan qonun va boshqa hujjatlarning taraflar uchun majburiy qoidalariga muvofiq bo‘lishi kerak.",
+    "s": "FK 354-m. 5-q.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Qonunga ko‘ra shartnoma tuzishi shart bo‘lgan taraf ofertani oldi. U, umumiy qoidaga ko‘ra, qancha muddatda javob yuborishi kerak?",
+    "o": [
+     "10 kun ichida",
+     "15 kun ichida",
+     "60 kun ichida",
+     "30 kun ichida"
+    ],
+    "c": 3,
+    "e": "Majburiy tuzishda ofertani olgan taraf 30 kun ichida aksept, rad javobi yoki kelishmovchiliklar bayonnomasini yuboradi.",
+    "s": "FK 377-m. 1-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Tanlov shaklidagi savdoda g‘olib qanday aniqlanadi?",
+    "o": [
+     "Komissiya xulosasiga ko‘ra eng yaxshi shart taklif etgan",
+     "Hujjatlarini hammadan oldin topshirgan qatnashchi",
+     "Eng ko‘p miqdorda zakalat to‘lagan qatnashchi",
+     "Qatnashchilarning o‘zlari ovoz berib saylagan"
+    ],
+    "c": 0,
+    "e": "Auksionda mezon — eng yuqori narx, tanlovda esa tashkilotchi tayinlagan komissiya fikricha eng yaxshi shartlar.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Kim oshdi savdosini tashkil etuvchi bayonnomani imzolashdan bo‘yin tovladi. G‘olib olgan zakalat bo‘yicha qanday oqibat yuzaga keladi?",
+    "o": [
+     "Zakalat g‘olibga qaytarilmay, tashkilotchida qoladi",
+     "Tashkilotchi zakalatni ikki barobar qaytaradi",
+     "Zakalatning faqat yarmi g‘olibga qaytariladi",
+     "Zakalat davlat daromadiga o‘tkazib yuboriladi"
+    ],
+    "c": 1,
+    "e": "Tashkilotchi bayonnomani imzolashdan bo‘yin tovlasa, zakalatni ikki barobar qaytarishga va qolgan zararni qoplashga burchli.",
+    "s": "FK 380-m. 9-q.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Holatlar jiddiy o‘zgargani sababli sud shartnomani bekor qildi. Bekor qilish oqibatlarini sud nimaga asoslanib belgilaydi?",
+    "o": [
+     "Faqat da’vogar taraf bildirgan talab miqdoriga",
+     "Faqat shartnomadagi jarima va penya bandlariga",
+     "Xarajatlarni taraflar o‘rtasida adolatli taqsimlashga",
+     "Javobgar tarafning moliyaviy to‘lov qobiliyatiga"
+    ],
+    "c": 2,
+    "e": "Bunday bekor qilishda sud taraflar talabiga ko‘ra oqibatlarni belgilaydi, bunda ijro bilan bog‘liq xarajatlarni adolatli taqsimlash zaruratiga tayanadi.",
+    "s": "FK 383-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Dastlabki shartnomada belgilangan muddat o‘tdi, biroq hech bir taraf ikkinchisiga asosiy shartnoma tuzish taklifini yubormadi. Oqibat qanday?",
+    "o": [
+     "Dastlabki shartnoma bo‘yicha majburiyatlar bekor bo‘ladi",
+     "Muddat avtomatik ravishda yana bir yilga uzayadi",
+     "Asosiy shartnoma o‘z-o‘zidan tuzilgan deb hisoblanadi",
+     "Har ikki taraf bir-birining zararini teng qoplaydi"
+    ],
+    "c": 0,
+    "e": "Muddat oxirigacha asosiy shartnoma tuzilmasa yoki hech bir taraf ikkinchisiga uni tuzish taklifini yubormasa, dastlabki shartnoma bo‘yicha majburiyatlar bekor bo‘ladi.",
+    "s": "FK 361-m. 6-q.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "«Atlas» MChJ shartnoma narxini o‘zgartirishni istab, kontragentga hech qanday taklif yubormasdan to‘g‘ridan-to‘g‘ri sudga da’vo berdi. Bu murojaat qanday baholanadi?",
+    "o": [
+     "Asosli: narx o‘zgarishi har doim sud orqali hal etiladi",
+     "Asosli: shartnoma amalda ekan, talabni istalgan payt berish mumkin",
+     "Asossiz: shartnoma hech qachon sud orqali o‘zgartirilmaydi",
+     "Erta berilgan: avval kontragentga taklif yuborilishi kerak edi"
+    ],
+    "c": 3,
+    "e": "O‘zgartirish talabi sudga ikkinchi taraf taklifni rad etgach yoki taklifdagi, u bo‘lmasa 30 kunlik muddatda javob bermagach berilishi mumkin.",
+    "s": "FK 384-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "A. B. bilan shartnoma tuzdi: B. mebelni A.ga emas, V.ga yetkazadi. A. kelishilgan oldindan to‘lovni qilmagan. V. B.dan ijroni talab qildi. B. A.ning to‘lamaganini ro‘kach qila oladimi?",
+    "o": [
+     "Yo‘q, V. shartnoma tarafi emas, unga qarshi e’tiroz bildirilmaydi",
+     "Ha, kreditorga qarshi e’tirozlar uchinchi shaxsga ham bildiriladi",
+     "Yo‘q, V. talab qilgach, bu e’tiroz o‘z kuchini butunlay yo‘qotadi",
+     "Faqat A. sud qarori bilan qarzdor deb topilgan bo‘lsagina"
+    ],
+    "c": 1,
+    "e": "Uchinchi shaxs foydasiga shartnomada qarzdor kreditorga qarshi bildirishi mumkin bo‘lgan e’tirozlarni uchinchi shaxsning talabiga qarshi ham bildira oladi.",
+    "s": "FK 362-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "Ofertaga javob bermaslik (sukut), qonun, ish muomalasi odati yoki taraflarning oldingi munosabatlaridan boshqacha kelib chiqmasa, aksept hisoblanmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Sukut, umumiy qoidaga ko‘ra, rozilik ifodasi emas; u faqat qonun, odat yoki oldingi munosabatlar shuni ko‘zda tutganda aksept bo‘ladi.",
+    "s": "FK 370-m. 3-q.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Qonundan, shartnoma mazmuni yoki mohiyatidan boshqacha anglashilmasa, shartnoma tekin deb taxmin qilinadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Taxmin aksincha: shartnoma haq evaziga deb hisoblanadi, tekinlik qonundan, shartnoma mazmuni yoki mohiyatidan kelib chiqishi lozim.",
+    "s": "FK 355-m. 3-q.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Dastlabki shartnoma asosiy shartnoma uchun belgilangan shaklda, bunday shakl belgilanmagan bo‘lsa — yozma shaklda tuziladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Dastlabki shartnoma shakli asosiy shartnoma shakliga bog‘liq; bu shaklga rioya qilmaslik uni haqiqiy emas deb topishga olib keladi.",
+    "s": "FK 361-m. 2-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Kim oshdi savdosida yutmagan qatnashchilarga ular to‘lagan zakalat qaytarilmaydi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Zakalat savdoda yutmagan qatnashchilarga qaytariladi; g‘olibning zakalati esa tuziladigan shartnoma bo‘yicha to‘lovga hisoblanadi.",
+    "s": "FK 380-m. 7-q.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "A. va B. 1-martda yozma dastlabki shartnoma tuzib, uy oldi-sotdisi shartlarini kelishdi, asosiy shartnoma muddatini ko‘rsatmadi. 1-sentabrda A. B.ga asosiy shartnoma loyihasini yubordi, B. imzolashdan bosh tortdi. A. nimaga haqli?",
+    "o": [
+     "Hech narsaga: muddat ko‘rsatilmagani uchun dastlabki shartnoma haqiqiy emas",
+     "Faqat B.ning ixtiyoriy roziligini kutishga",
+     "Sud orqali B.ni asosiy shartnoma tuzishga majburlash va zararni undirishga",
+     "Uyni B. roziligisiz uchinchi shaxsga sotib, farqni undirishga"
+    ],
+    "c": 2,
+    "e": "Muddat ko‘rsatilmasa, asosiy shartnoma bir yil ichida tuziladi. Bu muddat o‘tmagan, shuning uchun bo‘yin tovlagan taraf sud orqali majburlanadi va zararni qoplaydi.",
+    "s": "FK 361-m.; FK 377-m.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Gaz ta’minoti korxonasi bo‘sh quvvatga ega bo‘la turib, A.ning arizasini sababsiz rad etdi. A. qishda uyini isitish uchun qimmat elektr isitgichlar sotib olib, ortiqcha xarajat qildi. A. sudda nimani talab qilishga haqli?",
+    "o": [
+     "Faqat korxona rahbarini intizomiy javobgarlikka tortishni",
+     "Korxonani shartnoma tuzishga majburlash va zararni qoplashni",
+     "Faqat rad etish sababini tushuntiruvchi rasmiy yozma javobni",
+     "Faqat korxona litsenziyasini bekor qilish va jarima solishni"
+    ],
+    "c": 1,
+    "e": "Ommaviy shartnoma tuzishdan asossiz bosh tortilganda iste’molchi sud orqali shartnoma tuzishga majburlashni va zararni qoplashni talab qila oladi.",
+    "s": "FK 358-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "15-bob. «Unutish» taklifi solingan jild (davomi)",
+   "intro": "S.O.ning dastxati xonadagilarni sarosimaga soldi: g‘oyib bo‘lgan odam qanday qilib ertasi kuni kafolat yoza oldi? B.T. sanani ekspertizaga topshirishni buyurdi. Ayni shu kunlarda tuman hokimligi muzey yonidagi ko‘rgazma binosini ijaraga berish uchun kim oshdi savdosi e’lon qildi, D.A. esa N.Q.ga yangi taklif xatini va «dastlabki kelishuv» loyihasini yubordi. M.R. bu safar har bir sana va muddatni daftariga alohida yozib bordi.",
+   "outro": "Savdo bayonnomasi nusxasini varaqlagan M.R. qotib qoldi: g‘olib kompaniyaning ishonchli vakili qatorida yana o‘sha dastxat turardi — «S.O.». B.T. sekin dedi: «Demak, u yashirinmagan. U kimdir uchun imzo chekib yuribdi».",
+   "qs": [
+    {
+     "q": "D.A.ning yangi xatida: «Javobingizni 20-maygacha kutamiz» deb yozilgan. 15-may kuni u xatni qaytarib olmoqchi bo‘ldi. Bunga haqlimi?",
+     "o": [
+      "Yo‘q, ofertada boshqacha aytilmagani uchun muddat tugaguncha",
+      "Ha, aksept kelmaguncha istalgan paytda qaytarish mumkin",
+      "Ha, agar N.Q. hali xatni o‘qimagan bo‘lsa",
+      "Faqat N.Q.ga tovon to‘lagan holda"
+     ],
+     "e": "Aksept uchun muddat belgilangan oferta, unda boshqacha nazarda tutilmagan bo‘lsa, shu muddat davomida qaytarib olinmaydi.",
+     "s": "FK 368-m."
+    },
+    {
+     "q": "N.Q. 19-may kuni rozilik xatini tezkor pochtaga topshirdi. Xat pochta aybi bilan 23-may yetdi, D.A. esa kechikish haqida hech narsa demadi. Shartnoma taqdiri qanday?",
+     "o": [
+      "Tuzilgan: aksept kechikmagan hisoblanadi",
+      "Tuzilmagan: aksept muddatdan keyin keldi",
+      "Tuzilmagan: D.A. alohida tasdiqlashi kerak",
+      "Sud qarori bilan tuzilgan hisoblanadi"
+     ],
+     "e": "O‘z vaqtida yuborilgani ko‘rinib turgan, kech kelgan akseptni olgan oferent darhol kechikish haqida xabar bermasa, aksept kechikmagan sanaladi.",
+     "s": "FK 374-m. 1-q."
+    },
+    {
+     "q": "Ofertani «Bozorchi» Toshkentdan yuborgan, N.Q. Rishtonda rozilik bildirgan; shartnomada tuzilgan joy ko‘rsatilmagan. Shartnoma qayerda tuzilgan hisoblanadi?",
+     "o": [
+      "Toshkentda, «Bozorchi» joylashgan joyda",
+      "Rishtonda, N.Q. yashaydigan joyda",
+      "Ko‘zalar topshiriladigan omborda",
+      "Pochta bo‘limi joylashgan joyda"
+     ],
+     "e": "Shartnomada joy ko‘rsatilmasa, u ofertani yuborgan yuridik shaxsning joylashgan joyida yoki fuqaroning yashash joyida tuzilgan hisoblanadi.",
+     "s": "FK 376-m."
+    },
+    {
+     "q": "D.A. muzey direktori bilan og‘zaki kelishdi: «Bir yil ichida binoni ijaraga olish shartnomasini tuzamiz». Asosiy ijara shartnomasi qonunga ko‘ra yozma bo‘lishi lozim. Bu kelishuv qanday?",
+     "o": [
+      "Haqiqiy emas: dastlabki shartnoma shakli buzilgan",
+      "Haqiqiy: dastlabki shartnoma shakli erkin",
+      "Haqiqiy, faqat guvohlar bo‘lsa",
+      "Asosiy ijara shartnomasi tuzilgan hisoblanadi"
+     ],
+     "e": "Dastlabki shartnoma asosiy shartnoma shaklida tuziladi; shu shaklga rioya qilmaslik uni haqiqiy emas deb topishga olib keladi.",
+     "s": "FK 361-m. 2-q."
+    },
+    {
+     "q": "Hokimlik ko‘rgazma binosini ijaraga berish uchun auksion o‘tkazmoqda. Savdo g‘olibi qanday aniqlanadi?",
+     "o": [
+      "Eng yuqori ijara haqini taklif etgani",
+      "Hokimlik bilan eng uzoq hamkorlik qilgani",
+      "Eng birinchi ariza bergan qatnashchi",
+      "Komissiya eng obro‘li deb topgani"
+     ],
+     "e": "Auksionda g‘olib — eng yuqori narx taklif qilgan shaxs. Eng yaxshi shartlar mezoni tanlovga xos.",
+     "s": ""
+    },
+    {
+     "q": "J.K. ham savdoda qatnashib, zakalat to‘ladi, ammo yutqazdi. Uning zakalati bilan nima bo‘ladi?",
+     "o": [
+      "Unga qaytariladi",
+      "Hokimlik byudjetiga o‘tadi",
+      "G‘olibning to‘loviga qo‘shiladi",
+      "Keyingi savdogacha muzlatiladi"
+     ],
+     "e": "Savdoda yutmagan qatnashchilarning zakalati qaytariladi.",
+     "s": "FK 380-m. 7-q."
+    },
+    {
+     "q": "Savdoda yutgan kompaniya bayonnomani imzolashdan bo‘yin tovladi. Qanday oqibat yuz beradi?",
+     "o": [
+      "Kompaniya bergan zakalatidan mahrum bo‘ladi",
+      "Kompaniya zakalatni ikki barobar qaytarib oladi",
+      "Hokimlik g‘olibni qamoqqa olishni talab qiladi",
+      "Hech qanday oqibat yuz bermaydi"
+     ],
+     "e": "Bayonnomani imzolashdan bo‘yin tovlagan g‘olib zakalatdan mahrum bo‘ladi; ikki barobar qaytarish tashkilotchi bo‘yin tovlagan holga tegishli.",
+     "s": "FK 380-m. 9-q."
+    },
+    {
+     "q": "Loyihada: «N.Q. 10 kun ichida javob bermasa, yangi shartlarga rozi deb sanaladi». Taraflar ilgari bunday tartibni kelishmagan. N.Q.ning sukuti qanday baholanadi?",
+     "o": [
+      "Aksept hisoblanmaydi",
+      "Aksept hisoblanadi",
+      "Yangi oferta hisoblanadi",
+      "Ofertani qaytarib olish hisoblanadi"
+     ],
+     "e": "Oferent bir tomonlama sukutni rozilik deb e’lon qila olmaydi: sukut faqat qonun, odat yoki oldingi munosabatlar shuni ko‘zda tutsa aksept bo‘ladi.",
+     "s": "FK 370-m. 3-q."
+    },
+    {
+     "q": "N.Q. loyihani imzolamay, e’tiroz bildirgan bandlarini va o‘z tahririni alohida hujjatga yozib qaytardi. Bu hujjat qanday ataladi?",
+     "o": [
+      "Kelishmovchiliklar bayonnomasi",
+      "Savdo natijalari bayonnomasi",
+      "Ishonchnoma",
+      "Kafillik xati"
+     ],
+     "e": "Shartnoma loyihasining ayrim shartlariga e’tirozlar va taklif etilgan tahrir kelishmovchiliklar bayonnomasida rasmiylashtiriladi.",
+     "s": "FK 377-m. 1-q."
+    },
+    {
+     "q": "Loyihada muzey ko‘rgazmasi uchun platforma vitrinasi ajratilishi yozilgan, haq haqida esa hech narsa deyilmagan, tekinligi ham mohiyatidan anglashilmaydi. Bu xizmat qanday taxmin qilinadi?",
+     "o": [
+      "Haq evaziga",
+      "Tekin",
+      "Haqiqiy emas",
+      "Hadya"
+     ],
+     "e": "Qonundan, shartnoma mazmuni yoki mohiyatidan boshqacha kelib chiqmasa, shartnoma haq evaziga deb taxmin qilinadi.",
+     "s": "FK 355-m. 3-q."
+    },
+    {
+     "q": "Qonundagi qoida «shartnomada boshqacha nazarda tutilmagan bo‘lsa» bilan boshlanib, topshirish joyini sotuvchi ombori deb belgilaydi. Loyihada esa — xaridor manzili. Qaysi biri amal qiladi?",
+     "o": [
+      "Loyihadagi, kelishilgan shart",
+      "Qonundagi umumiy qoida",
+      "Ikkalasi ham, xaridor tanlaydi",
+      "Hech biri, sud belgilaydi"
+     ],
+     "e": "Dispozitiv norma taraflar boshqacha kelishmaganda qo‘llanadi; kelishuv bo‘lsa, shartnomadagi shart ustun.",
+     "s": "FK 354-m. 6-q."
+    },
+    {
+     "q": "N.Q. D.A.ga eski shartnomadagi narxni o‘zgartirish taklifini yubordi, javob muddatini ko‘rsatmadi. 10 kun o‘tdi, javob yo‘q. N.Q. hoziroq sudga murojaat qila oladimi?",
+     "o": [
+      "Yo‘q, 30 kun o‘tishini kutishi kerak",
+      "Ha, 10 kunlik sukut rad etish demakdir",
+      "Ha, taklif yuborilishining o‘zi yetarli",
+      "Yo‘q, narx faqat kelishuv bilan o‘zgaradi"
+     ],
+     "e": "Taklifda muddat bo‘lmasa, sudga o‘zgartirish talabi bilan ikkinchi taraf rad etgach yoki 30 kun ichida javob bermagach murojaat qilinadi.",
+     "s": "FK 384-m."
+    },
+    {
+     "q": "Rishtondagi gaz ta’minoti uzilib, kulollar pechlari to‘xtadi. B.T.: «Sud shartnomani bekor qilmay, o‘zgartirib qoldirishi ham mumkin». Bu qaysi holda mumkin?",
+     "o": [
+      "Bekor qilish jamiyat manfaatlariga zid bo‘lsa",
+      "N.Q. sudda faqat o‘zgartirishni so‘rasa",
+      "D.A. o‘zgartirishga ochiqdan-ochiq qarshi bo‘lsa",
+      "Shartnomada jarima bandi umuman bo‘lmasa"
+     ],
+     "e": "Holatlar jiddiy o‘zgarganda sud odatda bekor qiladi; o‘zgartirish bekor qilish jamiyat manfaatlariga zid bo‘lsa yoki ancha katta zarar keltirsa mumkin.",
+     "s": "FK 383-m."
+    },
+    {
+     "q": "Muzey yangi homiy topib, «Bozorchi» to‘lashi kerak bo‘lgan 200 million so‘mdan voz kechdi. Endi bu huquqdan kim foydalana oladi?",
+     "o": [
+      "N.Q., agar qonunchilik va shartnomaga zid bo‘lmasa",
+      "«Bozorchi», pulni hech kimga to‘lamay o‘zida qoldirib",
+      "Hokimlik, uni davlat ulushi sifatida olib qo‘yib",
+      "Hech kim, chunki bu band o‘z-o‘zidan bekor bo‘ladi"
+     ],
+     "e": "Uchinchi shaxs berilgan huquqdan voz kechsa, bu qonunchilik va shartnomaga zid bo‘lmasa, kreditorning o‘zi undan foydalanishi mumkin.",
+     "s": "FK 362-m. 4-q."
+    },
+    {
+     "q": "Nihoyat D.A. va N.Q. eski shartnomani kelishuv bilan bekor qilishga rozi bo‘ldi, kelishuvda boshqa sana ko‘rsatilmadi. Majburiyatlar qachondan tugaydi?",
+     "o": [
+      "Bekor qilish kelishuvi tuzilgan paytdan",
+      "Eski shartnoma tuzilgan kundan",
+      "Muddat oxiri kelgan kundan",
+      "Sud bu kelishuvni tasdiqlagan kundan"
+     ],
+     "e": "Kelishuv bilan bekor qilinganda, uning mazmunidan boshqacha anglashilmasa, majburiyatlar kelishuv tuzilgan paytdan tugaydi.",
+     "s": "FK 385-m."
+    }
+   ]
+  }
+ }
+}

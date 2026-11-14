@@ -1,0 +1,891 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatdagi nizo qaysi qonun qoidasi asosida hal etiladi?",
+    "cats": [
+     "Tushumlar mol-mulkdan qonuniy foydalanuvchiga tegishli",
+     "Mansub ashyo asosiy ashyoga ergashadi",
+     "Bitim murakkab ashyoning barcha qismlariga taalluqli",
+     "Mulkiy kompleks tarkibiga qarzlar ham kiradi"
+    ],
+    "cards": [
+     {
+      "t": "A. qo‘ylarini B.ga topshirishdan oldin qirqib, junini o‘zida qoldirdi; B. qo‘ylar bilan birga junni ham bepul berishni talab qilmoqda.",
+      "c": 0,
+      "e": "Qo‘ylar topshirilguncha ulardan olingan jun egasi A.ga tegishli: mol-mulkdan foydalanish natijasida olingan tushum, boshqacha kelishilmagan bo‘lsa, unga tegishli bo‘ladi.",
+      "s": "FK 89-m."
+     },
+     {
+      "t": "A. o‘z garajini ijaraga berdi; garajni qachonlardir qurib bergan usta har oylik ijara haqining yarmini talab qilmoqda.",
+      "c": 0,
+      "e": "Ijara haqi garajdan foydalanishdan olinadigan daromad bo‘lib, qonuniy egasi A.ga tegishli; usta pudrat bo‘yicha haqini olgan, daromadga huquqi yo‘q.",
+      "s": "FK 89-m."
+     },
+     {
+      "t": "A. fotoapparatini sotdi, ammo unga maxsus mo‘ljallangan zaryadlovchi qurilmani bermadi; shartnomada qurilma tilga olinmagan.",
+      "c": 1,
+      "e": "Zaryadlovchi asosiy ashyoga xizmat qiladi; shartnomada boshqacha kelishilmagani uchun u fotoapparat bilan birga xaridorga o‘tishi lozim.",
+      "s": "FK 88-m."
+     },
+     {
+      "t": "A. qayig‘ini sotdi, eshkaklarini esa «alohida narsa» deb o‘zida qoldirdi; shartnomada eshkaklar haqida hech narsa yozilmagan.",
+      "c": 1,
+      "e": "Eshkaklar qayiqqa xizmat qilish uchun mo‘ljallangan; boshqacha kelishuv bo‘lmasa, ular asosiy ashyo taqdiriga ergashadi va xaridorga beriladi.",
+      "s": "FK 88-m."
+     },
+     {
+      "t": "A. kutubxonaga 20 jildli yagona nashr ensiklopediyasini sotdi, lekin 7-jildni o‘zida qoldirmoqchi; shartnomada faqat «to‘plam» deyilgan.",
+      "c": 2,
+      "e": "Yagona maqsadda foydalaniladigan jildlar bir butunlikni tashkil etadi; boshqacha kelishilmagan bo‘lsa, bitim to‘plamning barcha qismlariga tatbiq etiladi.",
+      "s": "FK 87-m."
+     },
+     {
+      "t": "B. qandolatchilik sexini yaxlit mulkiy kompleks sifatida sotib oldi; endi sexning yetkazib beruvchilari undan eski qarzni to‘lashni so‘ramoqda.",
+      "c": 3,
+      "e": "Yaxlit mulkiy kompleks tarkibiga yer, bino, uskuna bilan birga talab huquqlari va qarzlar ham kiradi, shu sabab qarzlar xaridorga o‘tadi.",
+      "s": "FK 85-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoida — Fuqarolik kodeksi moddasi",
+    "pairs": [
+     [
+      "Ko‘chmas mulkka huquqlarni davlat ro‘yxatidan o‘tkazish",
+      "FK 84-m."
+     ],
+     [
+      "Obyektlarning muomalada bo‘lishi va uning cheklanishi",
+      "FK 82-m."
+     ],
+     [
+      "Murakkab ashyo haqidagi bitimning barcha qismlarga tatbiqi",
+      "FK 87-m."
+     ],
+     [
+      "Mol-mulkdan olingan hosil, mahsulot va daromadlar",
+      "FK 89-m."
+     ]
+    ],
+    "e": "Obyektlar haqidagi asosiy qoidalar Fuqarolik kodeksining umumiy qismida ketma-ket joylashgan: muomala, ro‘yxatdan o‘tkazish, murakkab ashyo va tushumlar alohida moddalarda tartibga solinadi.",
+    "s": ""
+   },
+   {
+    "title": "Misol — fuqarolik huquqi obyektining turi",
+    "pairs": [
+     [
+      "Sotilgan tovar narxini xaridordan undirish huquqi",
+      "Mulkiy huquq"
+     ],
+     [
+      "Turistik agentlik tomonidan sayohatni tashkil etish",
+      "Xizmat"
+     ],
+     [
+      "Patent bilan qo‘riqlanadigan yangi qurilma ixtirosi",
+      "Intellektual faoliyat natijasi"
+     ],
+     [
+      "Fuqaroning shaxsiy va oilaviy sirlari",
+      "Nomoddiy ne’mat"
+     ]
+    ],
+    "e": "Qonun ashyolar bilan bir qatorda mulkiy huquqlar, ishlar va xizmatlar, intellektual faoliyat natijalari hamda nomoddiy ne’matlarni ham fuqarolik huquqlari obyekti deb biladi.",
+    "s": "FK 81-m."
+   }
+  ],
+  "duel": [
+   {
+    "q": "Yer osti boyliklari uchastkasi qonunga ko‘ra qanday ashyo hisoblanadi?",
+    "o": [
+     "Ko‘chmas ashyo",
+     "Ko‘char ashyo",
+     "Mansub ashyo",
+     "Murakkab ashyo"
+    ],
+    "c": 0,
+    "e": "Yer uchastkalari, yer osti boyliklari uchastkalari va yer bilan uzviy bog‘langan boshqa obyektlar ko‘chmas ashyolar qatoriga kiradi.",
+    "s": "FK 83-m."
+   },
+   {
+    "q": "Korxona butunligicha yoki uning bir qismi qanday bitimlar predmeti bo‘la oladi?",
+    "o": [
+     "Oldi-sotdi, garov, ijara bitimlari",
+     "Faqat meros tartibida o‘tishi",
+     "Faqat davlat organiga sotilishi",
+     "Bitimlar predmeti bo‘la olmaydi"
+    ],
+    "c": 0,
+    "e": "Korxona yaxlit mulkiy kompleks sifatida oldi-sotdi, garov, ijara va mulk huquqini vujudga keltiruvchi, o‘zgartiruvchi yoki bekor qiluvchi boshqa bitimlar predmeti bo‘ladi.",
+    "s": "FK 85-m."
+   },
+   {
+    "q": "Quyidagilardan qaysi biri iste’mol qilinmaydigan ashyoga misol bo‘ladi?",
+    "o": [
+     "Turar joy binosi",
+     "Yoqilg‘i (benzin)",
+     "Un va shakar",
+     "Qurilish sementi"
+    ],
+    "c": 0,
+    "e": "Iste’mol qilinmaydigan ashyo foydalanishda shaklini uzoq saqlab, asta-sekin eskiradi; iste’mol qilinadigan ashyo esa bir martalik foydalanishda yo‘qoladi.",
+    "s": ""
+   },
+   {
+    "q": "Quyidagilardan qaysi biri individual belgilari bilan aniqlangan ashyo?",
+    "o": [
+     "Muallifning original rang-tasviri",
+     "Bir tonna bug‘doy",
+     "Yuz litr o‘simlik yog‘i",
+     "Zavodda chiqarilgan g‘isht"
+    ],
+    "c": 0,
+    "e": "Individual belgilangan ashyo takrorlanmas xususiyatga ega va almashtirilmaydi; turga xos ashyolar son, og‘irlik yoki o‘lchov bilan belgilanadi.",
+    "s": ""
+   },
+   {
+    "q": "Ishdan farqli ravishda xizmatning o‘ziga xos belgisi nimada?",
+    "o": [
+     "Natijasi moddiy shaklga ega bo‘lmaydi",
+     "Doim davlat organi ko‘rsatadi",
+     "Faqat bepul ko‘rsatiladi",
+     "Faqat yuridik shaxsga ko‘rsatiladi"
+    ],
+    "c": 0,
+    "e": "Ish natijasi moddiy shaklda gavdalanadi (masalan, qurilgan uy), xizmatda esa faoliyatning o‘zi qadrlanadi va ajralib turadigan moddiy natija qolmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Sha’ni kamsitilgan fuqaro raddiyadan tashqari yana nimani talab qila oladi?",
+    "o": [
+     "Zarar va ma’naviy ziyon qoplanishini",
+     "Tarqatuvchini jinoiy jazolashni",
+     "Nashrning butunlay yopilishini",
+     "Tarqatuvchi mulkining musodarasini"
+    ],
+    "c": 0,
+    "e": "Sha’n, qadr-qimmat yoki ishchanlik obro‘siga putur yetkazuvchi ma’lumot tarqatilgan fuqaro raddiya bilan birga zarar va ma’naviy ziyonni qoplashni talab qila oladi.",
+    "s": "FK 100-m."
+   },
+   {
+    "q": "Mol-mulkdan foydalanish natijasida olingan tushumga qaysi biri misol bo‘ladi?",
+    "o": [
+     "Ijaraga berilgan uy uchun ijara haqi",
+     "Uyni sotishdan olingan narx",
+     "Uy uchun to‘langan mulk solig‘i",
+     "Uyni sug‘urtalash uchun badal"
+    ],
+    "c": 0,
+    "e": "Hosil, mahsulot va daromad mol-mulkdan foydalanishdan olinadi; sotishdan olingan narx esa mulkni begonalashtirish natijasi bo‘lib, tushum hisoblanmaydi.",
+    "s": "FK 89-m."
+   },
+   {
+    "q": "OAVda huquqi yoki qonuniy manfaati kamsitilgan fuqaro qanday maxsus huquqqa ega?",
+    "o": [
+     "Shu vositada javob e’lon qilish",
+     "Tahririyatni o‘zi yopib qo‘yish",
+     "Jurnalistdan jarima undirish",
+     "Nashrni sotuvdan olib qo‘yish"
+    ],
+    "c": 0,
+    "e": "Huquqlari yoki qonun bilan qo‘riqlanadigan manfaatlari OAVdagi ma’lumot bilan kamsitilgan fuqaro o‘sha OAVda o‘z javobini e’lon qildirish huquqiga ega.",
+    "s": "FK 100-m."
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Kamsituvchi ma’lumot tashkilot bergan ma’lumotnomada bo‘lsa, shu hujjat bilan nima qilinadi?",
+    "o": [
+     "Almashtiriladi yoki chaqirib olinadi",
+     "Notarial tartibda tasdiqlanadi",
+     "Davlat arxiviga topshiriladi",
+     "Sud tomonidan muhrlab qo‘yiladi"
+    ],
+    "e": "Sha’nni kamsituvchi ma’lumot tashkilotdan chiqqan hujjatda bo‘lsa, bunday hujjat almashtirilishi yoki chaqirib olinishi kerak.",
+    "s": "FK 100-m."
+   },
+   {
+    "q": "Sha’n va qadr-qimmatni himoya qilish talabiga, qoidaga ko‘ra, da’vo muddati qanday qo‘llanadi?",
+    "o": [
+     "Da’vo muddati tatbiq etilmaydi",
+     "Bir yillik muddat qo‘llanadi",
+     "Uch yillik muddat qo‘llanadi",
+     "Olti oylik muddat qo‘llanadi"
+    ],
+    "e": "Shaxsiy nomulkiy huquqlar va nomoddiy ne’matlarni himoya qilish talablariga, qonunda nazarda tutilgan hollardan tashqari, da’vo muddati tatbiq etilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Hayot, sog‘liq, shaxsiy daxlsizlik kabi ne’matlar fuqaroga qanday asosda tegishli bo‘ladi?",
+    "o": [
+     "Tug‘ilishdan yoki qonun kuchiga ko‘ra",
+     "Voyaga yetgan paytdan boshlab",
+     "Pasport olingan kundan boshlab",
+     "Davlat ro‘yxatidan o‘tgan paytdan"
+    ],
+    "e": "Nomoddiy ne’matlar fuqaroga tug‘ilishidan yoki qonun kuchiga ko‘ra tegishli bo‘ladi; ular begonalashtirilmaydi.",
+    "s": "FK 99-m."
+   },
+   {
+    "q": "Ko‘chmas mulkka huquqni davlat ro‘yxatidan o‘tkazish rad etilsa, manfaatdor shaxs nima qila oladi?",
+    "o": [
+     "Rad etish ustidan sudga shikoyat qiladi",
+     "Mulkni ro‘yxatsiz sotib yuboradi",
+     "Faqat notariusga murojaat qiladi",
+     "Qarorni qayta ko‘rib bo‘lmaydi"
+    ],
+    "e": "Davlat ro‘yxatidan o‘tkazishni rad etish yoki undan asossiz bo‘yin tovlash ustidan sudga shikoyat qilinishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Faqat maxsus ruxsat bilan muomalada bo‘ladigan obyektlar turlari qanday aniqlanadi?",
+    "o": [
+     "Qonunda belgilangan tartibda",
+     "Tomonlar kelishuviga ko‘ra",
+     "Mulkdorning xohishiga ko‘ra",
+     "Sud amaliyoti asosida"
+    ],
+    "e": "Muomaladan chiqarilgan obyektlar qonunda bevosita ko‘rsatiladi, muomalasi cheklangan obyektlar turlari esa qonunda belgilangan tartibda aniqlanadi.",
+    "s": "FK 82-m."
+   },
+   {
+    "q": "Fuqaroning shaxsiy va oilaviy siri fuqarolik huquqi obyektlarining qaysi turiga kiradi?",
+    "o": [
+     "Nomoddiy ne’matlar",
+     "Tijorat siri",
+     "Intellektual mulk",
+     "Mulkiy huquqlar"
+    ],
+    "e": "Shaxsiy va oilaviy sir shaxs bilan uzviy bog‘liq nomoddiy ne’mat; tijorat siridan farqli o‘laroq, u tijorat qiymatiga qarab himoyalanmaydi.",
+    "s": "FK 99-m."
+   },
+   {
+    "q": "Firma raqobatchining tijorat sirini qonunga xilof olgan bo‘lsa, nimaga majbur bo‘ladi?",
+    "o": [
+     "Yetkazilgan zararni to‘lashga",
+     "Davlatga boj to‘lashga",
+     "Sirni patentlab olishga",
+     "Litsenziya rasmiylashtirishga"
+    ],
+    "e": "Xizmat yoki tijorat sirini qonunga xilof usullar bilan olgan shaxs yetkazilgan zararni to‘lashi shart.",
+    "s": "FK 98-m."
+   },
+   {
+    "q": "Gazetada fuqaro haqida haqiqatga mos, lekin unga yoqmaydigan ma’lumot chiqdi. Raddiya talab qilinadimi?",
+    "o": [
+     "Talab qilinmaydi",
+     "Talab qilinadi",
+     "Faqat tahririyat roziligi bilan",
+     "Faqat ma’lumot eskirgan bo‘lsa"
+    ],
+    "e": "Raddiya faqat haqiqatga to‘g‘ri kelmaydigan, sha’n, qadr-qimmat yoki ishchanlik obro‘sini kamsituvchi ma’lumotga nisbatan talab qilinadi.",
+    "s": "FK 100-m."
+   },
+   {
+    "q": "O‘zbekiston hududida chet el valyutasidan foydalanish qanday amalga oshiriladi?",
+    "o": [
+     "Qonunda belgilangan hollar va tartibda",
+     "Tomonlarning o‘zaro kelishuviga ko‘ra",
+     "Faqat Markaziy bankning o‘zi uchun",
+     "Hech qanday cheklovsiz, erkin"
+    ],
+    "e": "So‘m qonuniy to‘lov vositasi; chet el valyutasidan foydalanishga qonun hujjatlarida belgilangan hollarda va tartibda yo‘l qo‘yiladi.",
+    "s": "FK 90-m."
+   },
+   {
+    "q": "Ko‘chmas mulkka mulk huquqi, qoidaga ko‘ra, oluvchida qaysi paytdan vujudga keladi?",
+    "o": [
+     "Davlat ro‘yxatidan o‘tkazilgan paytdan",
+     "Shartnoma imzolangan paytdan",
+     "Narxi to‘liq to‘langan paytdan",
+     "Kalitlar topshirilgan paytdan"
+    ],
+    "e": "Mol-mulkni begonalashtirish davlat ro‘yxatidan o‘tkazilishi lozim bo‘lsa, oluvchida mulk huquqi ro‘yxatdan o‘tkazilgan paytdan vujudga keladi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Mol-mulkdan olingan tushum — uning turi",
+    "pairs": [
+     [
+      "Bog‘dagi o‘rik daraxtidan terilgan meva",
+      "Hosil"
+     ],
+     [
+      "Ijaraga berilgan do‘kon uchun oylik to‘lov",
+      "Daromad"
+     ],
+     [
+      "Tikuv sexida tikilgan ko‘ylaklar partiyasi",
+      "Mahsulot"
+     ]
+    ]
+   },
+   {
+    "title": "Qoida — FK moddasi",
+    "pairs": [
+     [
+      "Ashyolarning ko‘chmas va ko‘charga ajratilishi",
+      "FK 83-m."
+     ],
+     [
+      "Ashyolarning bo‘linadigan va bo‘linmaydiganga ajratilishi",
+      "FK 86-m."
+     ],
+     [
+      "Sha’n, qadr-qimmat va ishchanlik obro‘si himoyasi",
+      "FK 100-m."
+     ]
+    ]
+   },
+   {
+    "title": "Buzilish — himoya qilinadigan nomoddiy ne’mat",
+    "pairs": [
+     [
+      "Kitob boshqa shaxs nomi bilan nashr etildi",
+      "Muallif nomi"
+     ],
+     [
+      "Firma bankrot bo‘lyapti, degan yolg‘on xabar tarqaldi",
+      "Ishchanlik obro‘si"
+     ],
+     [
+      "Qo‘shni A.ning shaxsiy xatlarini tarmoqqa joyladi",
+      "Shaxsiy hayot daxlsizligi"
+     ]
+    ]
+   },
+   {
+    "title": "Qimmatli qog‘oz turi — huquqni o‘tkazish usuli",
+    "pairs": [
+     [
+      "Taqdim etuvchiga qimmatli qog‘oz",
+      "Oddiy topshirish"
+     ],
+     [
+      "Order qimmatli qog‘oz",
+      "Indossament"
+     ],
+     [
+      "Egasi nomi ko‘rsatilgan (atalgan) qimmatli qog‘oz",
+      "Talabni o‘tkazish (sessiya)"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Iste’mol qilinadigan ashyo",
+    "b": "Bir marta ishlatilganda tugaydigan narsa (non, yoqilg‘i)",
+    "s": ""
+   },
+   {
+    "a": "Muomaladan chiqarilgan obyekt",
+    "b": "Begonalashtirilishiga qonun mutlaqo yo‘l qo‘ymaydigan narsa",
+    "s": "FK 82-m."
+   },
+   {
+    "a": "Individual belgili ashyo",
+    "b": "Yagona alomatlari tufayli o‘rnini bosib bo‘lmaydigan narsa",
+    "s": ""
+   },
+   {
+    "a": "Bo‘linadigan ashyo",
+    "b": "Ajratilgan har qismi vazifasini saqlaydigan narsa",
+    "s": "FK 86-m."
+   },
+   {
+    "a": "Raddiya",
+    "b": "Tarqatilgan yolg‘on ma’lumotni rasman inkor etuvchi xabar",
+    "s": "FK 100-m."
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatdagi obyekt fuqarolik muomalasida qanday rejimga ega?",
+    "cats": [
+     "Erkin muomalada",
+     "Muomalasi cheklangan",
+     "Muomaladan chiqarilgan"
+    ],
+    "cards": [
+     {
+      "t": "A. o‘z yengil avtomobilini qo‘shnisiga sotdi va uni yangi egasi nomiga ro‘yxatdan o‘tkazish uchun murojaat qildi.",
+      "c": 0,
+      "e": "Avtomobil davlat ro‘yxatidan o‘tkazilsa-da, uni har qanday shaxs erkin sotib ola oladi; ro‘yxatdan o‘tkazish muomalani cheklamaydi.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "B. bozordan chorva uchun o‘nta qo‘y sotib oldi va ularni qishloqdagi uyiga olib ketdi.",
+      "c": 0,
+      "e": "Chorva hayvonlari maxsus ruxsatsiz sotiladi, ijaraga beriladi va meros bo‘lib o‘tadi.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "V. o‘ziga tegishli aksiyalarni investitsiya fondiga sotib, pulini bank omonatiga qo‘ydi.",
+      "c": 0,
+      "e": "Aksiyalar qimmatli qog‘oz sifatida erkin begonalashtiriladi; ularning muomalada bo‘lishi qoidaga ko‘ra cheklanmaydi.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "G. shaxsiy kutubxonasidagi kitoblarning bir qismini do‘stiga hadya qildi.",
+      "c": 0,
+      "e": "Kitob oddiy ko‘char ashyo bo‘lib, hadya, sotish va meros orqali bir shaxsdan boshqasiga erkin o‘tadi.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "D. dorixonasi kuchli ta’sirli psixotrop dorini faqat shifokor retsepti bo‘yicha sotadi.",
+      "c": 1,
+      "e": "Bunday dorilar maxsus ruxsat va qat’iy tartib asosida muomalada bo‘ladi, ularni erkin sotish mumkin emas.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "Ye. klinikasi nur terapiyasi uchun radioaktiv manbani faqat ruxsatnoma asosida xarid qildi.",
+      "c": 1,
+      "e": "Radioaktiv materiallarni faqat vakolatli organdan ruxsatnoma olgan subyektlar egallashi va saqlashi mumkin.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "J. qo‘riqlash firmasi xodimlariga xizmat qurolini vakolatli organ ruxsati bilan berdi.",
+      "c": 1,
+      "e": "Xizmat quroli faqat maxsus ruxsatga ega tashkilotlarda bo‘lishi mumkin; oddiy fuqaro uni erkin sotib ololmaydi.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "Z. fermer xo‘jaligi kuchli zaharli kimyoviy moddani faqat maxsus ruxsatnoma bilan saqlaydi.",
+      "c": 1,
+      "e": "Kuchli zaharli moddalar faqat belgilangan subyektlarda va ruxsat asosida bo‘ladi, ularning aylanishi qat’iy nazoratda.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "I. geroin partiyasini sotish yuzasidan yozma «oldi-sotdi shartnomasi» tuzdi.",
+      "c": 2,
+      "e": "Geroin muomalasi butunlay taqiqlangan; uni sotish bo‘yicha bitim qonunga zid bo‘lib, haqiqiy emas.",
+      "s": "FK 82-m."
+     },
+     {
+      "t": "K. firmasi xorijiy hamkordan kimyoviy qurol namunalarini xarid qilish haqida kelishuv tayyorladi.",
+      "c": 2,
+      "e": "Kimyoviy qurolni ishlab chiqarish, egallash va saqlash xalqaro konvensiya bilan taqiqlangan; u fuqarolik muomalasida bo‘la olmaydi.",
+      "s": "FK 82-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Fuqarolik huquqi obyektining bir shaxsdan boshqasiga universal huquqiy vorislik tartibida o‘tishiga qaysi biri misol bo‘ladi?",
+   "o": [
+    "Uyni hadya shartnomasi bo‘yicha berish",
+    "Avtomobilni oldi-sotdi shartnomasi bilan sotish",
+    "Mol-mulkning meros bo‘yicha o‘tishi",
+    "Omborni ijara shartnomasi bilan berish"
+   ],
+   "c": 2,
+   "e": "Universal vorislikda huquq va majburiyatlar yaxlit o‘tadi; qonun bunga meros va yuridik shaxsni qayta tashkil etishni misol qiladi. Qolgan holatlar singular vorislikdir.",
+   "s": "FK 82-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Faqat muayyan ishtirokchilarga tegishli bo‘lishi mumkin bo‘lgan obyektlarning turlari qanday aniqlanadi?",
+   "o": [
+    "Shartnoma taraflarining kelishuvi bilan",
+    "Qonunda belgilangan tartibda",
+    "Mahalliy hokimlik qarori bilan",
+    "Har bir holatda sud qarori bilan"
+   ],
+   "c": 1,
+   "e": "Muomalasi cheklangan obyektlar turlari qonunda belgilangan tartibda aniqlanadi; taraflar, sud yoki mahalliy organ ularni o‘z xohishicha belgilay olmaydi.",
+   "s": "FK 82-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagilardan qaysi biri qonunda nomoddiy ne’matlar qatorida ko‘rsatilgan?",
+   "o": [
+    "Korxona aksiyasi",
+    "Bankdagi omonat",
+    "Uyni ijaraga olish huquqi",
+    "Shaxsiy va oilaviy sir"
+   ],
+   "c": 3,
+   "e": "Shaxsiy va oilaviy sir — shaxsdan ajralmas nomoddiy ne’mat. Aksiya, omonat va ijara huquqi mulkiy xususiyatga ega, pul bilan baholanadi.",
+   "s": "FK 99-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqaroni obro‘sizlantiruvchi, haqiqatga to‘g‘ri kelmaydigan ma’lumot tashkilot bergan hujjatda bo‘lsa, qanday chora ko‘riladi?",
+   "o": [
+    "Hujjat almashtiriladi yoki chaqirib olinadi",
+    "Hujjat o‘z kuchida qoladi, faqat tovon to‘lanadi",
+    "Raddiya faqat gazetada e’lon qilinadi",
+    "Hujjatni bergan xodim ishdan bo‘shatiladi"
+   ],
+   "c": 0,
+   "e": "Obro‘sizlantiruvchi ma’lumot tashkilot hujjatida bo‘lsa, bunday hujjat almashtirilishi yoki chaqirib olinishi lozim; boshqa hollarda raddiya tartibini sud belgilaydi.",
+   "s": "FK 100-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Obro‘sizlantiruvchi ma’lumotni tarqatgan shaxsni aniqlashning imkoni bo‘lmasa, jabrlanuvchi fuqaro qanday yo‘l tutishi mumkin?",
+   "o": [
+    "Himoyaga bo‘lgan huquqi to‘liq yo‘qolgan deb hisoblanadi",
+    "Faqat prokuraturaga murojaat qilib, tergov kuta oladi",
+    "Sudga ma’lumotni haqiqatga zid deb topishni so‘raydi",
+    "Tovonni davlat byudjetidan undirishni talab qila oladi"
+   ],
+   "c": 2,
+   "e": "Tarqatuvchi noma’lum bo‘lsa, fuqaro sudga tarqatilgan ma’lumotni haqiqatga to‘g‘ri kelmaydi deb topish to‘g‘risida ariza bilan murojaat qilishga haqli.",
+   "s": "FK 100-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Ko‘chmas mulkka bo‘lgan huquqni davlat ro‘yxatidan o‘tkazish rad etilsa, manfaatdor shaxs qanday huquqqa ega?",
+   "o": [
+    "Mulkni ro‘yxatsiz tasarruf etishga",
+    "Rad etish ustidan sudga shikoyat qilishga",
+    "Faqat bir yildan so‘ng qayta murojaat qilishga",
+    "Bitimni o‘z-o‘zidan ro‘yxatdan o‘tgan deb hisoblashga"
+   ],
+   "c": 1,
+   "e": "Ro‘yxatdan o‘tkazish rad etilganligi yoki undan bosh tortilganligi ustidan sudga shikoyat qilinishi mumkin; ro‘yxatsiz huquq vujudga kelmaydi.",
+   "s": "FK 84-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Qimmatli qog‘oz bo‘yicha huquqlarni amalga oshirish uchun uni ko‘rsatishning o‘zi kifoya bo‘lsa, bunday qog‘oz qanday ataladi?",
+   "o": [
+    "Nomi yozilgan qimmatli qog‘oz",
+    "Order qimmatli qog‘oz",
+    "Hujjatsiz shakldagi qimmatli qog‘oz",
+    "Taqdim etuvchiga qimmatli qog‘oz"
+   ],
+   "c": 3,
+   "e": "Taqdim etuvchiga qog‘ozda egasi ko‘rsatilmaydi: uni taqdim etgan shaxs huquq egasi hisoblanadi. Nomi yozilgan qog‘oz muayyan shaxsga, order qog‘oz buyruq bilan o‘tadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Firma nomi va tovar belgisi fuqarolik huquqi obyektlarining qaysi guruhiga kiradi?",
+   "o": [
+    "Intellektual mulk obyektlari",
+    "Nomoddiy shaxsiy ne’matlar",
+    "Qimmatli qog‘ozlar",
+    "Xizmat va tijorat siri"
+   ],
+   "c": 0,
+   "e": "Firma nomi va tovar belgisi — muomala ishtirokchilari va tovarlarni individuallashtirish vositalari; ular intellektual mulk obyektlari sifatida muhofaza qilinadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Order qimmatli qog‘oz bo‘yicha huquqlar boshqa shaxsga qanday usulda o‘tkaziladi?",
+   "o": [
+    "Faqat notarial tasdiqlangan shartnoma bilan",
+    "Qog‘ozni oddiy topshirish orqali",
+    "Qog‘ozga indossament yozish orqali",
+    "Faqat emitentning roziligi bilan"
+   ],
+   "c": 2,
+   "e": "Order qog‘ozdagi huquqlar indossament — qog‘ozga o‘tkazish yozuvi qilish yo‘li bilan o‘tkaziladi. Oddiy topshirish taqdim etuvchiga qog‘ozga xos usul.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Pul faqat to‘lov vositasi bo‘lgani uchun fuqarolik huquqlarining obyekti hisoblanmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun pulni ashyolar va qimmatli qog‘ozlar bilan birga fuqarolik huquqlari obyektlari qatorida bevosita sanab o‘tadi.",
+   "s": "FK 81-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Ko‘chmas mulkka bo‘lgan ashyoviy huquqlarning faqat vujudga kelishi davlat ro‘yxatidan o‘tkaziladi, ularning bekor bo‘lishi ro‘yxatdan o‘tkazilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Davlat ro‘yxatidan o‘tkazish huquqlarning vujudga kelishi, boshqa shaxsga o‘tishi, cheklanishi va bekor bo‘lishini qamrab oladi.",
+   "s": "FK 84-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Ixtirolar, sanoat namunalari hamda fan, adabiyot va san’at asarlari qonunda fuqarolik huquqlari obyektlari qatorida bevosita ko‘rsatilgan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Qonun intellektual faoliyat natijalarini — ixtirolar, sanoat namunalari, fan, adabiyot va san’at asarlarini — fuqarolik huquqlari obyektlari qatorida sanaydi.",
+   "s": "FK 81-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Muomalasi cheklangan obyektlar ham muomaladagi boshqa obyektlar kabi bir shaxsdan boshqasiga erkin o‘tishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Erkin o‘tish qoidasi faqat muomaladan chiqarilmagan va muomalasi cheklanmagan obyektlarga tatbiq etiladi; cheklanganlari qonundagi shartlar asosida o‘tadi.",
+   "s": "FK 82-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "A. ov miltig‘ini ro‘yxatdan o‘tkazgan holda qonuniy saqlaydi. U miltiqni qurol saqlashga ruxsatnomasi bo‘lmagan qo‘shnisi B.ga sotib, pulini oldi. Keyinroq B. bitimni haqiqiy deb, miltiq uchun hujjat rasmiylashtirishni talab qildi. Bitimga qanday baho beriladi?",
+   "o": [
+    "Haqiqiy, chunki taraflar o‘zaro kelishgan",
+    "Qonunga zid bo‘lgani uchun haqiqiy emas",
+    "Haqiqiy, faqat A. ma’muriy javobgar bo‘ladi",
+    "B. ruxsatnoma olsa, bitim o‘tmishdan kuchga kiradi"
+   ],
+   "c": 1,
+   "e": "Ov quroli muomalasi cheklangan: unga faqat ruxsatnomasi bor shaxs ega bo‘la oladi. Bu talabni buzib tuzilgan bitim qonunga zid va o‘z-o‘zidan haqiqiy emas.",
+   "s": "FK 82-m.; FK 116-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "A. B.dan uy sotib olib, notarial tasdiqlangan shartnoma tuzdi, pulni to‘lab, kalitlarni oldi, ammo huquqni davlat ro‘yxatidan o‘tkazmadi. Bir oydan so‘ng B. shu uyni C.ga sotdi va C.ning mulk huquqi ro‘yxatdan o‘tkazildi. A. o‘zini mulkdor deb, C.ni uydan chiqarishni talab qilmoqda. Vaziyatga qanday baho beriladi?",
+   "o": [
+    "A. mulkdor, chunki birinchi bo‘lib pul to‘lagan",
+    "A. va C. uyning teng ulushli mulkdorlari",
+    "A. mulkdor emas; u B.dan zararni undirishi mumkin",
+    "C.ning huquqi A.ning roziligisiz haqiqiy emas"
+   ],
+   "c": 2,
+   "e": "Ro‘yxatdan o‘tishi lozim bo‘lgan ko‘chmas mulkka huquq ro‘yxatdan o‘tkazilgan paytdan vujudga keladi. A.da mulk huquqi vujudga kelmagan, u B.ga mulkiy talab qo‘yadi.",
+   "s": "FK 84-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "4-bob. Yuk mashinalaridagi «mol-mulk» (davomi)",
+  "intro": "M.R. qadimiy ko‘za tubidagi muzey inventar raqamini B.T.ga telefonda o‘qib berdi; ustoz bir zum jim qoldi-da: «Endi bu oddiy savdo nizosi emas», dedi. Omborda D.A. hamon yuk mashinalari, loy qoplari va sir bochkalarini «shaxsiy tovarim» deb turib oldi. S.O. hokimlik nomidan dalolatnoma tuzishga shoshilar, N.Q. esa o‘z ustaxonasi haqida tarqalgan mish-mishlardan larzada edi. Tashqarida J.K. yana jonli efirga ulanayotgan edi.",
+  "outro": "Inventar raqami bo‘yicha muzey arxivi ochilganda, M.R. yo‘qolgan ashyolar dalolatnomasida tanish imzoni ko‘rdi — bu S.O.ning imzosi edi.",
+  "qs": [
+   {
+    "q": "D.A. inventar raqamini ko‘rib: «Ko‘zani xususiy kolleksionerdan pulga sotib olganman, endi u oddiy tovar», dedi. M.R. qanday e’tiroz bildirdi?",
+    "o": [
+     "Muomaladagi cheklov qonundan kelib chiqadi, bitim uni olib tashlamaydi",
+     "Haq to‘lab olingani uchun ko‘za erkin muomalaga o‘tgan hisoblanadi",
+     "Kolleksionerdan olingan har qanday ashyo muomaladan chiqarilgan bo‘ladi",
+     "Hokimlik ruxsatnomasi bilan ko‘za erkin tovarga aylanib qolgan"
+    ],
+    "e": "Obyektning muomalada bo‘la olishi qonun bilan belgilanadi; xususiy bitim muomalasi cheklangan obyektni erkin muomaladagi tovarga aylantira olmaydi.",
+    "s": "FK 82-m."
+   },
+   {
+    "q": "S.O. yuk mashinalari yo‘l harakati organlarida davlat ro‘yxatidan o‘tganini ko‘rsatib, ularni dalolatnomada ko‘chmas mulk deb yozmoqchi bo‘ldi. To‘g‘ri baho qaysi?",
+    "o": [
+     "Ko‘char mol-mulk: ro‘yxatga olish ashyo maqomini o‘zgartirmaydi",
+     "Ko‘chmas mol-mulk, chunki ular davlat reyestrida hisobda turadi",
+     "Mansub ashyo, chunki ular ombor binosiga xizmat qilib keladi",
+     "Muomaladan chiqarilgan ashyo, chunki davlat raqami bilan belgilangan"
+    ],
+    "e": "Ko‘chmas mulk mezoni — yer bilan uzviy bog‘liqlik. Avtomobil ro‘yxatdan o‘tgan bo‘lsa ham, uni maqsadiga zarar yetkazmay ko‘chirish mumkin, demak u ko‘char mol-mulk.",
+    "s": "FK 83-m."
+   },
+   {
+    "q": "Omborda N.Q.ga tegishli ikki tonna maxsus vodiy loyi bor. Opa-singil uni teng bo‘lib olmoqchi. Bu loy qanday ashyo hisoblanadi?",
+    "o": [
+     "Bo‘linadigan ashyo",
+     "Bo‘linmaydigan ashyo",
+     "Murakkab ashyo",
+     "Mansub ashyo"
+    ],
+    "e": "Loy qismlarga ajratilganda ham har bir qism o‘z maqsadiga ko‘ra ishlatilaveradi, shuning uchun u bo‘linadigan ashyodir.",
+    "s": "FK 86-m."
+   },
+   {
+    "q": "Yukda bir necha bochka sir — ko‘zaga suriladigan shishasimon qoplama bor; u bir marta ishlatilgach, mustaqil ashyo sifatida yo‘qoladi. Bu qanday ashyo?",
+    "o": [
+     "Iste’mol qilinadigan ashyo",
+     "Iste’mol qilinmaydigan ashyo",
+     "Individual belgilangan ashyo",
+     "Asosiy ashyo"
+    ],
+    "e": "Foydalanish jarayonida butunlay sarflanadigan yoki tabiiy shaklini yo‘qotadigan ashyo iste’mol qilinadigan ashyo hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Ma’lum bo‘ldiki, «Bozorchi» qalbaki ko‘zalarni zavodda bitta qolipda minglab quygan; ular faqat soni va o‘lchami bilan aniqlanadi. Bu ko‘zalar qanday ashyo?",
+    "o": [
+     "Turga xos alomatlari bilan belgilanadigan ashyolar",
+     "Individual belgilari bilan aniqlangan ashyolar",
+     "Bo‘linmaydigan murakkab ashyolar majmui",
+     "Muomalada cheklangan ashyolar guruhi"
+    ],
+    "e": "Son, o‘lchov, vazn bilan aniqlanadigan, bir-biridan farqlanmaydigan ashyolar turga xos ashyolardir; N.Q.ning tamg‘ali ko‘zalaridan aynan shu bilan farq qiladi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. «Nodira naqshi» tovar belgisini ro‘yxatdan o‘tkazgan, «Bozorchi» esa qalbaki ko‘zalarga shu belgini bosgan. Tovar belgisi qaysi obyektlar guruhiga kiradi?",
+    "o": [
+     "Intellektual mulk — individuallashtirish vositasi",
+     "Nomoddiy ne’mat — fuqaroning shaxsiy sha’ni",
+     "Ashyo — ko‘zaga bosilgan ko‘char narsa",
+     "Xizmat va tijorat siri — maxfiy axborot"
+    ],
+    "e": "Tovar belgisi mahsulotni individuallashtiruvchi vosita bo‘lib, intellektual mulk obyektlari qatoriga kiradi; uni ruxsatsiz ishlatish huquqbuzarlikdir.",
+    "s": "FK 81-m."
+   },
+   {
+    "q": "Platformaning savdo dasturi — «Bozorchi» dasturchilari yozgan kompyuter dasturi ham dalillar ro‘yxatiga kirdi. U fuqarolik huquqining qaysi obyekti?",
+    "o": [
+     "Intellektual faoliyat natijasi",
+     "Ko‘char ashyo — moddiy narsa",
+     "Xizmat — dasturchilar mehnati",
+     "Nomoddiy ne’mat — shaxsiy huquq"
+    ],
+    "e": "Kompyuter dasturi ijodiy faoliyat natijasi bo‘lib, intellektual faoliyat natijalari qatorida muhofaza qilinadi; u saqlangan disk esa alohida ashyo.",
+    "s": "FK 81-m."
+   },
+   {
+    "q": "Serverdan aniqlandi: D.A.ning tanishi N.Q. kompyuterini buzib, u sir tutgan glazur tayyorlash retseptini qo‘lga kiritgan. Retsept patentlanmagan. N.Q. nimani talab qila oladi?",
+    "o": [
+     "Yetkazilgan zararni to‘lashni",
+     "Faqat ma’muriy jarima solishni",
+     "Hech narsani — patent yo‘q",
+     "Retseptni ommaga e’lon qilishni"
+    ],
+    "e": "Xizmat yoki tijorat sirini qonunga xilof usullar bilan olgan shaxslar yetkazilgan zararni to‘lashi shart; himoya uchun patent talab qilinmaydi.",
+    "s": "FK 98-m."
+   },
+   {
+    "q": "D.A. qarzni uzish uchun N.Q.ga «Bozorchi» MChJdagi ulushini «aksiya» deb taklif qildi. M.R. buni qanday to‘g‘riladi?",
+    "o": [
+     "Ulush qimmatli qog‘oz emas, u mulkiy huquqdir",
+     "Ulush aksiya bilan teng qimmatli qog‘ozdir",
+     "Ulush korxona sifatida ko‘chmas mol-mulkdir",
+     "Ulush nomoddiy ne’mat bo‘lib, o‘tkazilmaydi"
+    ],
+    "e": "MChJ ishtirokchisining ulushi qimmatli qog‘oz shaklida rasmiylashtirilmaydi; u «boshqa mol-mulk» tarkibidagi mulkiy huquq sifatida muomalada bo‘ladi.",
+    "s": "FK 81-m."
+   },
+   {
+    "q": "D.A. «Bozorchi»ni boshqa jamiyatga qo‘shib yubormoqchi: ombordagi tovarlar va talablar yangi jamiyatga alohida shartnomalarsiz o‘tadi. Bu qaysi tartib?",
+    "o": [
+     "Universal huquqiy vorislik",
+     "Singular huquqiy vorislik",
+     "Hadya orqali begonalashtirish",
+     "Mol-mulkni majburan olib qo‘yish"
+    ],
+    "e": "Muomaladagi obyektlar erkin begonalashtirilishi yoki universal huquqiy vorislik (meros, yuridik shaxsni qayta tashkil etish) tartibida o‘tishi mumkin.",
+    "s": "FK 82-m."
+   },
+   {
+    "q": "N.Q. ustaxona yonidagi o‘rikzorni «Bozorchi»ga ijaraga bergan; shartnomada hosil haqida hech narsa yozilmagan. D.A. terilgan o‘rikni ham yukka ortgan. Hosil kimga tegishli?",
+    "o": [
+     "Qonuniy asosda foydalanuvchi — ijarachiga",
+     "Har qanday holda yer egasi N.Q.ga",
+     "Ijaraga beruvchi va ijarachiga teng",
+     "Shartnomada yo‘qligi uchun davlatga"
+    ],
+    "e": "Boshqacha tartib belgilanmagan bo‘lsa, hosil, mahsulot va daromadlar mol-mulkdan qonuniy asosda foydalanuvchi shaxsga — bu yerda ijarachiga tegishli.",
+    "s": "FK 89-m."
+   },
+   {
+    "q": "Ustaxona oldida N.Q.ning g‘ildirakli savdo do‘konchasi turibdi; uni tirkama bilan boshqa joyga olib borish mumkin. D.A.: «Yerda turibdi — demak, ko‘chmas», dedi. To‘g‘ri baho?",
+    "o": [
+     "Ko‘char ashyo — yer bilan uzviy bog‘lanmagan",
+     "Ko‘chmas ashyo — yer uchastkasida joylashgan",
+     "Ko‘chmas ashyo — unda savdo faoliyati yuritiladi",
+     "Mansub ashyo — ustaxona binosiga xizmat qiladi"
+    ],
+    "e": "Yerda turishning o‘zi yetarli emas: ashyo yer bilan uzviy bog‘lanib, uni maqsadiga nomutanosib zarar yetkazmay ko‘chirib bo‘lmasagina ko‘chmas hisoblanadi.",
+    "s": "FK 83-m."
+   },
+   {
+    "q": "D.A. N.Q.ga taklif qildi: u pul evaziga o‘z sha’ni va ismini «Bozorchi»ga «sotadi», platforma esa uning nomidan istalgan mahsulot chiqaradi. M.R. qanday baho berdi?",
+    "o": [
+     "Sha’n kabi ne’matlar begonalashtirilmaydi",
+     "Notarial tasdiqlansa, kelishuv kuchga kiradi",
+     "Bunday ne’mat faqat yuridik shaxsga sotiladi",
+     "Davlat ro‘yxatidan o‘tsa, kelishuv haqiqiy"
+    ],
+    "e": "Hayot, sog‘liq, sha’n, qadr-qimmat, ism kabi nomoddiy ne’matlar begonalashtirilmaydi va boshqa usulda boshqa shaxsga berilmaydi.",
+    "s": "FK 99-m."
+   },
+   {
+    "q": "S.O. hokimlik blankasida «N.Q. ustaxonasi noqonuniy faoliyat yuritadi» degan ma’lumotnoma bergan; bu haqiqatga zid ekani isbotlandi. Hujjat bilan nima qilinadi?",
+    "o": [
+     "Hujjat almashtirilishi yoki chaqirib olinishi lozim",
+     "Hokimlik faqat og‘zaki uzr so‘rashi kifoya",
+     "N.Q. boshqa ma’lumotnoma olishi bilan cheklanadi",
+     "Hujjat faqat jinoyat ishi orqali bekor qilinadi"
+    ],
+    "e": "Obro‘sizlantiruvchi, haqiqatga zid ma’lumot tashkilotdan chiqqan hujjatda bo‘lsa, bunday hujjat almashtirilishi yoki chaqirib olinishi kerak.",
+    "s": "FK 100-m."
+   },
+   {
+    "q": "Kechasi anonim Telegram kanal «N.Q. ko‘zalari zaharli sir bilan qoplangan» deb yozdi; kanal muallifini aniqlashning iloji bo‘lmadi. N.Q. qanday yo‘l tutishi mumkin?",
+    "o": [
+     "Sudga ma’lumotni haqiqatga zid deb topish haqida ariza",
+     "Muallif aniqlanmaguncha himoyaga murojaat qilolmaydi",
+     "J.K.dan muallif o‘rniga raddiya e’lon qilishni talab",
+     "Kanal obunachilaridan ma’naviy zarar undirish"
+    ],
+    "e": "Obro‘sizlantiruvchi ma’lumotni tarqatgan shaxsni aniqlab bo‘lmasa, jabrlanuvchi sudga ma’lumotni haqiqatga to‘g‘ri kelmaydi deb topish haqida ariza bilan murojaat qiladi.",
+    "s": "FK 100-m."
+   }
+  ]
+ }
+}

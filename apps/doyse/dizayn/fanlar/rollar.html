@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE · Rollar namunasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--txt:#1B1F3B;--dim:#6B7090;--line:#E3E5EF;--ok:#16A34A;--bad:#E5484D;--gold:#F5B83D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--txt);background:#F4F5FA}
+h1,h2,h3{font-family:'Exo 2',Inter,sans-serif}
+.wrap{max-width:1200px;margin:0 auto;padding:20px 16px 40px}
+.head h1{font-size:26px}.head .d{color:var(--dim);font-size:14px;margin:4px 0 12px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.steps button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font:800 13px Inter;cursor:pointer;color:var(--txt)}.steps button.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}
+.stage{display:grid;grid-template-columns:390px 1fr;gap:22px;align-items:start}@media(max-width:900px){.stage{grid-template-columns:1fr}}
+.phone{width:375px;height:760px;border-radius:44px;background:#111;padding:12px;box-shadow:0 20px 50px rgba(20,24,60,.25);margin:0 auto}
+.scr{width:100%;height:100%;border-radius:34px;overflow:hidden;position:relative;display:flex;flex-direction:column}
+.body{flex:1;overflow:auto;padding:0 14px 16px}
+.note{background:#fff;border:2px solid var(--line);border-radius:18px;padding:18px 20px;line-height:1.6;font-size:15px}.note h2{font-size:20px;margin-bottom:6px}.note ul{margin:6px 0 0 18px}
+.tag{display:inline-block;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:800;margin:2px 4px 2px 0}
+/* rol mavzulari */
+.adm{background:#0B1530;color:#EEF1F7}.adm .card{background:#14213F;border-color:#22325A;box-shadow:0 4px 0 #0A1226;color:#EEF1F7}.adm .dim{color:#9AA6C4}.adm .nav{background:#0E1A38;border-color:#22325A}.adm .nav .on{color:var(--gold)}
+.tch{background:linear-gradient(180deg,#E6FAF8,#E3F0FF)}.tch .nav .on{color:#075E6B}
+.stu{background:linear-gradient(180deg,#EEE9FF,#E6F4FF)}
+.hd{padding:16px 16px 8px;display:flex;align-items:center;gap:8px}.logo{font:900 18px 'Exo 2';letter-spacing:4px}.badge{border-radius:99px;padding:4px 10px;font-weight:900;font-size:12px}
+.adm .badge{background:var(--gold);color:#1a1305}.tch .badge{background:linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff}
+.seg{display:flex;gap:4px;margin:0 14px 8px;border-radius:12px;padding:3px}.adm .seg{background:#14213F}.tch .seg{background:#fff;border:1px solid var(--line)}
+.seg b{flex:1;text-align:center;font-size:13px;padding:8px 4px;border-radius:9px;cursor:pointer}.adm .seg b.on{background:var(--gold);color:#1a1305}.tch .seg b.on{background:#0E9F9A;color:#fff}
+.chips{display:flex;gap:6px;overflow:auto;padding:0 14px 8px}.chips span{white-space:nowrap;border-radius:99px;padding:6px 11px;font-weight:800;font-size:12.5px;border:2px solid transparent;cursor:pointer}
+.adm .chips span{background:#14213F;color:#C9D2EA}.adm .chips span.on{border-color:var(--gold);color:var(--gold)}.tch .chips span{background:#fff;color:#3F4663;border-color:var(--line)}.tch .chips span.on{background:#0E9F9A;color:#fff;border-color:#0E9F9A}
+.card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:13px;margin:9px 0;box-shadow:0 4px 0 var(--line)}
+.h{font:900 20px 'Exo 2';margin:8px 0 4px}.dim{color:var(--dim)}.sm{font-size:12.5px}
+.todo{display:flex;align-items:center;gap:10px;padding:11px 12px}.todo .n{min-width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900}.adm .todo .n{background:var(--gold);color:#1a1305}
+.todo .t{flex:1;font-weight:800;font-size:14px}.todo .a{font-size:20px;opacity:.6}
+.met{display:grid;grid-template-columns:1fr 1fr;gap:8px}.met div{border-radius:14px;padding:11px}.adm .met div{background:#14213F;border:1px solid #22325A}.tch .met div{background:#fff;border:2px solid var(--line)}.met b{display:block;font:900 22px 'Exo 2'}.met span{font-size:12px;opacity:.75}
+.btn{display:block;width:100%;border:0;border-radius:14px;padding:13px;font:900 15px 'Exo 2';cursor:pointer;margin-top:8px;text-align:center}
+.adm .btn{background:var(--gold);color:#1a1305;box-shadow:0 4px 0 #B9861F}.tch .btn{background:linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff;box-shadow:0 4px 0 #075E6B}.btn.g{background:#fff!important;color:var(--txt)!important;border:2px solid var(--line);box-shadow:0 4px 0 var(--line)!important}.adm .btn.g{background:#14213F!important;color:#EEF1F7!important;border-color:#22325A}
+.nav{display:flex;border-top:2px solid var(--line);background:rgba(255,255,255,.95);padding:8px 0 14px}.nav div{flex:1;text-align:center;font-size:10.5px;font-weight:800;color:#9AA0B8;cursor:pointer;position:relative}.nav div i{display:block;font-style:normal;font-size:20px}.nav em{position:absolute;top:-4px;right:18%;background:var(--bad);color:#fff;font-style:normal;font-size:10px;border-radius:99px;padding:1px 6px}
+.row{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(128,128,128,.18)}.row:first-child{border-top:0}.row .sp{flex:1}
+.pill{display:inline-block;border-radius:99px;padding:6px 11px;font-weight:800;font-size:12.5px;margin:3px 3px 0 0;border:2px solid var(--line);background:#fff}.adm .pill{background:#14213F;border-color:#22325A;color:#C9D2EA}.pill.on{background:var(--gold);color:#1a1305;border-color:var(--gold)}.tch .pill.on{background:#0E9F9A;color:#fff;border-color:#0E9F9A}
+.fan{border-radius:16px;padding:13px;color:#fff;margin:8px 0;position:relative}.fan b{font:900 17px 'Exo 2'}.fan .st{position:absolute;right:12px;top:12px;font-size:11px;font-weight:800;background:rgba(255,255,255,.25);padding:3px 9px;border-radius:99px}
+.rolecard{border-radius:22px;padding:20px;margin:12px 0;cursor:pointer;box-shadow:0 6px 0 rgba(0,0,0,.18)}.rolecard b{display:block;font:900 22px 'Exo 2';margin:6px 0 2px}.rolecard span{font-size:13px;opacity:.85}
+.ribbon{background:#FFE29A;color:#5a3d00;font-weight:800;font-size:12.5px;padding:8px 12px;display:flex;justify-content:space-between}
+.chat{background:#DCE6F0;flex:1;padding:14px 12px;overflow:auto}.bub{background:#fff;border-radius:16px 16px 16px 4px;padding:10px 12px;font-size:13.5px;max-width:88%;margin:7px 0;line-height:1.45;box-shadow:0 1px 1px rgba(0,0,0,.08)}
+.kb{background:#F1F3F6;padding:8px;display:grid;grid-template-columns:1fr 1fr;gap:6px}.kb div{background:#fff;border-radius:10px;padding:10px 6px;text-align:center;font-size:13px;font-weight:700;box-shadow:0 1px 1px rgba(0,0,0,.1)}.kb .w{grid-column:span 2}
+.menubtn{display:flex;align-items:center;gap:8px;padding:8px 10px;background:#fff}.menubtn span{background:#3390EC;color:#fff;border-radius:10px;padding:7px 12px;font-weight:800;font-size:13px}
+.desk{background:#fff;border:2px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 10px 30px rgba(20,24,60,.12);margin-bottom:16px}
+.dtop{display:flex;align-items:center;gap:10px;padding:12px 16px;flex-wrap:wrap}.tabs{display:flex;gap:6px;padding:10px 16px;flex-wrap:wrap;border-top:2px solid var(--line)}.tabs span{padding:6px 11px;border-radius:99px;font-weight:800;font-size:12.5px;background:#fff;border:2px solid var(--line)}.tabs span.x{opacity:.35;text-decoration:line-through}
+.qr{width:110px;height:110px;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/16px 16px;border:6px solid #fff;outline:3px solid #0E9F9A;border-radius:8px;margin:6px auto}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="head"><h1>DOYSE · Admin / Ustoz / Talaba — namuna</h1><div class="d">Rol bo‘yicha aniq ajratish (20-poll). Telefon ichidagi tablar va tugmalar bosiladi.</div></div>
+ <div class="steps" id="steps"></div>
+ <div class="stage"><div id="L"></div><div id="R"></div></div>
+</div>
+<script>
+const $=i=>document.getElementById(i);
+const FC={jh:['⚖','JH','#F5B83D','#C98300'],dhn:['🏛','DHN','#0E9F9A','#0369A1'],fh:['📜','FH','#3B82F6','#1D4ED8']};
+let ST=0,ATAB='bugun',UTAB='bugun',AF='all',UF='dhn';
+const steps=[
+ ['1. Bot — rolga qarab',botS,'<h2>1. Bot: «DOYSE» hammada, klaviatura rolga qarab</h2>Pastki chap menyu tugmasi hammaga <b>«DOYSE»</b> (#3). Klaviatura esa rolga qarab (#13): telefonning pastidagi rol tugmalarini almashtiring. Admin salomi va xabarlarida <b>«👑 Admin»</b> — «o‘qituvchi» emas (#4). Xabarlar ham ajratilgan (#14): adminga to‘lov va xatolar, ustozga faqat o‘z guruhi.'],
+ ['2. DOYSE → rol tanlash',roleS,'<h2>2. Xodim «DOYSE» ni bossa — rol tanlash</h2>Admin uchun uchta katta karta: <b>👑 Admin · 🧑‍🏫 Ustoz · 🎓 Talaba</b> (#5). Ustoz uchun faqat Ustoz va Talaba. Oxirgi tanlangani eslab qolinadi. Talaba esa to‘g‘ridan-to‘g‘ri «Fanni tanlang» ga tushadi.'],
+ ['2b. Talaba kirishi',stuIn,'<h2>Talaba qanday kiradi</h2>Talabaning roli bitta — <b>rol tanlash ekrani chiqmaydi</b>. Botda «DOYSE» bosadi → to‘g‘ridan-to‘g‘ri <b>«Fanni tanlang»</b>. QR orqali kelsa — to‘g‘ri seminarga.'],
+ ['3. 👑 Admin paneli',admS,'<h2>3. Admin paneli — to‘q ko‘k + oltin</h2>Boshqa rejimlardan rangi bilan darhol ajraladi (#2, #19). Rol — <b>Profil → «🔄 Rolni o‘zgartirish»</b> dan; tepada rol nishoni va fan chiplari: «Hammasi» + har fan (#16). Pastda 5 tab: <b>Bugun · Pul · Odamlar · Fanlar · Yana</b> (#6). «Bugun» — avval «Qilish kerak» (#7). Tablarni bosib ko‘ring.'],
+ ['4. 🧑‍🏫 Ustoz paneli',tchS,'<h2>4. Ustoz paneli — zumrad</h2>Tablar: <b>Bugun · Seminar · Guruhim · Jurnal · Profil</b> (#9). Faqat o‘z fanlari va guruhlari (#10, #16). «Bugun»: bugungi seminar + Ochish, kirish so‘rovlari, faol emaslar, guruh raqamlari (#17). «Seminar» → <b>🖥 Proyektorda ochish</b> (#11). To‘lov, hammaga xabar, server — ko‘rinmaydi.'],
+ ['5. 🎓 Talaba rejimi',stuS,'<h2>5. Talaba rejimi (tekshirish uchun)</h2>Haqiqiy talaba ilovasi; tepada sariq lenta: <b>«👁 Talaba ko‘rinishi · natija yozilmaydi · Chiqish»</b> (#18). Fan va Bepul/Premium tanlanadi — talaba aynan nimani ko‘rishini tekshirasiz.'],
+ ['6. Yangi ustoz taklifi',invS,'<h2>6. Yangi ustoz — taklif havolasi</h2>Admin → Odamlar → <b>«+ Ustoz»</b> → fan va guruhlarni belgilaydi → havola (#12). Ustoz havolani bosadi → ustoz paneli tayyor, faqat shu fan va guruhlar bilan.'],
+ ['7. Keng shtab (kompyuter)',deskS,'<h2>7. Keng shtab — tartiblangan</h2>12 tab saqlanadi, lekin <b>4 guruhga</b> bo‘lingan: 🎓 Seminar · 👥 Odamlar · 📚 Kontent · ⚙️ Tizim (S1, S4). Tepada <b>rol nishoni + rang, fan chiplari, guruh tanlash, «qilish kerak» soni</b> (S3). Ustozga admin tablari ko‘rinmaydi. <b>🖥 Proyektorda ochish</b> — alohida to‘liq ekran oyna (S2).']];
+function nav(){$('steps').innerHTML=steps.map((s,i)=>'<button class="'+(i===ST?'on':'')+'" onclick="go('+i+')">'+s[0]+'</button>').join('')}
+function go(i){ST=i;nav();const s=steps[i];$('R').innerHTML='<div class="note">'+s[2]+'</div>';
+ if(i===7){$('L').innerHTML='';$('R').innerHTML='<div class="note" style="margin-bottom:14px">'+s[2]+'</div>'+s[1]();return}
+ $('L').innerHTML='<div class="phone"><div class="scr" id="scr"></div></div>';s[1]()}
+const fchips=(sel,list,fn,all)=>'<div class="chips">'+(all?'<span class="'+(sel==='all'?'on':'')+'" onclick="'+fn+'(\'all\')">Hammasi</span>':'')+list.map(k=>'<span class="'+(sel===k?'on':'')+'" onclick="'+fn+'(\''+k+'\')">'+FC[k][0]+' '+FC[k][1]+'</span>').join('')+'</div>';
+/* 1. bot */
+let BROLE='a';
+function botS(){const K={a:[['👑 Admin panel',1],['💳 Cheklar (3)'],['📊 Hisobot'],['📣 Xabar']],t:[['🧑‍🏫 Ustoz paneli',1],['📡 Seminar'],['📋 Hisobot'],['✉️ Guruhga xabar']],s:[['📊 Natijam'],['⭐ Premium'],['⚙️ Sozlamalar'],['❓ Yordam']]};
+ const M={a:['👑 <b>Admin</b>, xush kelibsiz!','💳 Yangi chek: Karimov Aziz — 19 000 so‘m (DHN). Tasdiqlang.','⚠️ Kunlik holat (barcha fanlar): JH 142 faol, DHN 97 faol, xato yo‘q.'],t:['🧑‍🏫 <b>Ustoz</b> Najmiddin E., xush kelibsiz!','📋 103-guruh seminari yakunlandi: 26 kishi, o‘rtacha 71%.','😴 3 kundan beri kirmagan: 4 talaba — eslatma yuborilsinmi?'],s:['Assalomu alaykum, Dilnoza! 👋','🏛 DHN-1 seminari ertaga 10:00 da.']};
+ $('scr').innerHTML='<div class="chat"><div style="text-align:center;font-weight:800;margin-bottom:6px">DOYSE 🤖</div>'+M[BROLE].map(x=>'<div class="bub">'+x+'</div>').join('')+'</div>'+
+  '<div class="kb">'+K[BROLE].map(k=>'<div class="'+(k[1]?'w':'')+'">'+k[0]+'</div>').join('')+'</div><div class="menubtn"><span>DOYSE</span><span style="background:#fff;color:#888;flex:1">Xabar yozing…</span></div>'+
+  '';$('R').innerHTML+='<div class="note" style="margin-top:12px;border-style:dashed"><b>Namuna uchun:</b> qaysi rolning boti ko‘rinishini tanlang (haqiqiy botda bu tugmalar YO‘Q — har kim faqat o‘z klaviaturasini ko‘radi):<div style="margin-top:8px">'+[['a','👑 Admin boti'],['t','🧑‍🏫 Ustoz boti'],['s','🎓 Talaba boti']].map(r=>'<span class="pill'+(BROLE===r[0]?' on':'')+'" style="cursor:pointer" onclick="BROLE=\''+r[0]+'\';go(0)">'+r[1]+'</span>').join('')+'</div></div>'}
+/* 2. rol tanlash */
+function roleS(){$('scr').className='scr stu';$('scr').innerHTML='<div class="hd"><span class="logo">DOYSE</span></div><div class="body"><div class="h">Kim sifatida kirasiz?</div><div class="dim sm">Sulton aka · oxirgisi: 👑 Admin</div>'+
+ '<div class="rolecard" style="background:#0B1530;color:#fff" onclick="go(3)"><div style="font-size:34px">👑</div><b>Admin</b><span>To‘lovlar, odamlar, fanlar, umumiy hisobot</span></div>'+
+ '<div class="rolecard" style="background:linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff" onclick="go(4)"><div style="font-size:34px">🧑‍🏫</div><b>Ustoz</b><span>Seminar, guruhim, jurnal</span></div>'+
+ '<div class="rolecard" style="background:linear-gradient(135deg,#7C5CFF,#3B82F6);color:#fff" onclick="go(5)"><div style="font-size:34px">🎓</div><b>Talaba</b><span>Talaba qanday ko‘rishini tekshirish · natija yozilmaydi</span></div></div>'}
+function stuIn(){const s=$('scr');s.className='scr stu';s.innerHTML='<div class="hd"><span class="logo">DOYSE</span><span style="flex:1"></span><span class="dim sm">Dilnoza</span></div><div class="body"><div class="h">Fanni tanlang</div><div class="dim sm">Talaba — rol tanlashsiz, darhol shu ekran</div>'+[['dhn','Davlat va huquq nazariyasi','DHN-1 · 🔥 3'],['jh','Jinoyat huquqi','103 · 🔥 12']].map(x=>'<div class="fan" style="background:linear-gradient(135deg,'+FC[x[0]][2]+','+FC[x[0]][3]+');padding:18px"><span class="st">'+x[2]+'</span><div style="font-size:30px">'+FC[x[0]][0]+'</div><b>'+x[1]+'</b></div>').join('')+'<div class="fan" style="background:#E7E8F0;color:#8A8FA8;padding:18px"><span class="st" style="background:#fff;color:#8A8FA8">⏳ Tez kunda</span><div style="font-size:30px">📜</div><b>Fuqarolik huquqi</b></div></div>'}
+/* 3. admin */
+function admS(){const s=$('scr');s.className='scr adm';
+ const tabs=[['bugun','🏠','Bugun',6],['pul','💳','Pul',3],['odam','👥','Odamlar'],['fan','📚','Fanlar'],['prof','👤','Profil']];
+ const P={bugun:()=>'<div class="h">Qilish kerak</div>'+[['3','💳 Cheklarni tasdiqlash','pul'],['1','🧑‍🏫 Ustoz so‘rovi','odam'],['2','🛠 Savol shikoyatlari','fan'],['0','⚙️ Server xatolari','prof']].map(x=>'<div class="card todo" onclick="ATAB=\''+x[2]+'\';admS()" style="cursor:pointer"><div class="n">'+x[0]+'</div><div class="t">'+x[1]+'</div><div class="a">›</div></div>').join('')+
+   '<div class="h" style="margin-top:14px">Raqamlar · '+(AF==='all'?'barcha fanlar':FC[AF][1])+'</div><div class="met">'+[['239','faol talaba (7 kun)'],['+18','yangi bugun'],['1,24 mln','daromad (oy)'],['64%','o‘rtacha natija']].map(x=>'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('')+'</div>',
+  pul:()=>'<div class="h">💳 Cheklar (3)</div>'+[['Karimov Aziz','DHN-1','19 000'],['Toshmatova Madina','103','19 000'],['Aliyev Sardor','DHN-1','15 200 (−20%)']].map(x=>'<div class="card"><div class="row"><div class="sp"><b>'+x[0]+'</b><div class="dim sm">'+x[1]+' · '+x[2]+' so‘m · chek rasmi ›</div></div></div><div style="display:flex;gap:6px"><span class="btn" style="margin:0;padding:9px">✓ Tasdiq</span><span class="btn g" style="margin:0;padding:9px">✕ Rad</span></div></div>').join('')+'<div class="card"><b>Tariflar</b><div class="dim sm">Premium 19 000 · 30 kun · barcha fanlar</div></div>',
+  odam:()=>'<div class="h">👥 Odamlar</div><div class="card"><input placeholder="🔎 Talaba yoki ustoz qidirish" style="width:100%;padding:10px;border-radius:10px;border:1px solid #22325A;background:#0E1A38;color:#fff"></div><div class="card"><b>🧑‍🏫 Ustozlar</b>'+[['Eshmuradov Najmiddin','⚖ JH · 101, 102'],['(so‘rov) Rahimova Lola','📜 FH — tasdiq kutmoqda']].map(x=>'<div class="row"><div class="sp"><b>'+x[0]+'</b><div class="dim sm">'+x[1]+'</div></div><span class="dim">›</span></div>').join('')+'<span class="btn" onclick="go(6)">+ Ustoz (taklif havolasi)</span></div><div class="card"><b>🎓 Guruhlar</b><div class="dim sm" style="margin-top:4px">⚖ 101 · 102 · 103 · 104 · 105 · MEHMON<br>🏛 DHN-1</div></div>',
+  fan:()=>'<div class="h">📚 Fanlar</div>'+[['jh','Jinoyat huquqi','✓ ochiq','570 savol · 6 guruh · 1 ustoz'],['dhn','Davlat va huquq nazariyasi','✓ ochiq','450 savol · 1 guruh'],['fh','Fuqarolik huquqi','⏳ tez kunda','darslik kutilmoqda']].map(x=>'<div class="fan" style="background:linear-gradient(135deg,'+FC[x[0]][2]+','+FC[x[0]][3]+')"><span class="st">'+x[2]+'</span>'+FC[x[0]][0]+' <b>'+x[1]+'</b><div class="sm" style="opacity:.9;margin-top:3px">'+x[3]+'</div></div>').join('')+'<span class="btn">+ Yangi fan</span><div class="card"><b>🛠 Shikoyatlar (2)</b><div class="dim sm">DHN · d05 #19 «sui generis» · JH · m04 …</div></div>',
+  prof:()=>'<div class="h">👤 Profil</div><div class="card"><b>👑 Admin · Sulton aka</b><div class="dim sm">Barcha fanlar · Telegram orqali</div></div><span class="btn" onclick="go(1)">🔄 Rolni o‘zgartirish</span>'+['📣 Ommaviy xabar (o‘zimga sinov → hammaga)','📜 Amallar jurnali','🗄 Zaxira va server','🔐 Parol va xavfsizlik','🖥 Keng shtab (kompyuter)'].map(x=>'<div class="card todo"><div class="t">'+x+'</div><div class="a">›</div></div>').join('')};
+ s.innerHTML='<div class="hd"><span class="logo">DOYSE</span><span class="badge">👑 Admin</span><span style="flex:1"></span><span class="dim sm">Sulton aka</span></div>'+
+  fchips(AF,['jh','dhn','fh'],'setAF',1)+'<div class="body">'+P[ATAB]()+'</div><div class="nav">'+tabs.map(t=>'<div class="'+(ATAB===t[0]?'on':'')+'" onclick="ATAB=\''+t[0]+'\';admS()"><i>'+t[1]+'</i>'+t[2]+(t[3]?'<em>'+t[3]+'</em>':'')+'</div>').join('')+'</div>'}
+function setAF(k){AF=k;admS()}
+/* 4. ustoz */
+function tchS(){const s=$('scr');s.className='scr tch';
+ const tabs=[['bugun','🏠','Bugun',2],['sem','📡','Seminar'],['guruh','🎓','Guruhim'],['jurnal','🗂','Jurnal'],['prof','👤','Profil']],f=FC[UF];
+ const P={bugun:()=>'<div class="card" style="background:linear-gradient(135deg,'+f[2]+','+f[3]+');color:#fff;border:0"><div class="sm" style="opacity:.85;font-weight:800">BUGUNGI SEMINAR · 10:00</div><div style="font:900 19px \'Exo 2\';margin:4px 0">'+f[0]+' DHN-1 · 4-mavzu</div><div class="sm" style="opacity:.9">Davlatning funksiyalari</div><span class="btn" style="background:#fff;color:#075E6B" onclick="UTAB=\'sem\';tchS()">▶ Ochish</span></div>'+
+   '<div class="card"><b>🙋 Kirish so‘rovlari (2)</b>'+['Yusupov Kamol','Saidova Mohinur'].map(n=>'<div class="row"><span class="sp">'+n+'</span><span class="pill on" style="margin:0">✓</span><span class="pill" style="margin:0">✕</span></div>').join('')+'</div>'+
+   '<div class="card"><b>😴 Faol emaslar (3 kun+)</b><div class="dim sm" style="margin:4px 0">Rahimov Jasur, Qodirova Nilufar, Ergashev Bekzod, Usmonova Zarina</div><span class="btn g" style="padding:10px">🔔 Hammasiga eslatma</span></div>'+
+   '<div class="met">'+[['27','faol talaba'],['71%','o‘rtacha natija'],['2-mavzu','eng zaif'],['3','seminar o‘tdi']].map(x=>'<div><b>'+x[0]+'</b><span>'+x[1]+'</span></div>').join('')+'</div>',
+  sem:()=>'<div class="h">📡 Seminar</div><div class="card"><b>Guruh</b><div><span class="pill on">DHN-1</span></div><b style="display:block;margin-top:8px">Mavzular</b><div>'+['1','2','3','4'].map((x,i)=>'<span class="pill'+(i===3?' on':'')+'">'+x+'-mavzu</span>').join('')+'</div><span class="btn">▶ Lobbini ochish</span></div>'+
+   '<div class="card" style="text-align:center"><b>Lobbi ochildi · xona HPW98</b><div class="qr"></div><div class="dim sm">Qo‘shilganlar: 24</div><span class="btn">🖥 Proyektorda ochish</span><div class="dim sm" style="margin-top:6px">Kompyuterda: doyse.uz/p/HPW98 — boshqaruv telefonda ham, kompyuterda ham</div><span class="btn g">⚡ Blitsni boshlash</span></div>',
+  guruh:()=>'<div class="h">🎓 DHN-1 · 31 talaba</div>'+['Aliyev Sardor · 88% · 🔥5','Karimova Dilnoza · 74% · 🔥3','Rahimov Jasur · 41% · 😴 4 kun'].map(x=>'<div class="card">'+x+'</div>').join('')+'<span class="btn g">✉️ Guruhga xabar</span><span class="btn g">🔗 Guruhga taklif havolasi</span>',
+  jurnal:()=>'<div class="h">🗂 Davomat jurnali</div><div class="card"><div class="row"><span class="sp"><b>09.10</b> · 1–3-mavzular</span><b>27/31</b></div><div class="row"><span class="sp"><b>02.10</b> · 1-mavzu</span><b>29/31</b></div></div><span class="btn g">⬇ Excel</span>',
+  prof:()=>'<div class="h">👤 Profil</div><div class="card"><b>Ustoz Najmiddin Eshmuradov</b><div class="dim sm">'+'🏛 DHN-1'+'</div></div><div class="card">🔔 Xabarnomalar: seminar hisoboti, faol emaslar</div><span class="btn" onclick="go(1)">🔄 Rolni o‘zgartirish (Ustoz · Talaba)</span>'};
+ s.innerHTML='<div class="hd"><span class="logo">DOYSE</span><span class="badge">🧑‍🏫 Ustoz</span><span style="flex:1"></span><span class="dim sm">Najmiddin E.</span></div>'+
+  '<div class="dim sm" style="padding:0 16px 6px">Oddiy ustozda «Admin» yo‘q. Faqat o‘z fanlari: '+f[0]+' '+f[1]+' (bitta fan — almashtirgich yashirin)</div><div class="body">'+P[UTAB]()+'</div><div class="nav">'+tabs.map(t=>'<div class="'+(UTAB===t[0]?'on':'')+'" onclick="UTAB=\''+t[0]+'\';tchS()"><i>'+t[1]+'</i>'+t[2]+(t[3]?'<em>'+t[3]+'</em>':'')+'</div>').join('')+'</div>'}
+/* 5. talaba */
+function stuS(){const s=$('scr');s.className='scr stu';s.innerHTML='<div class="ribbon"><span>👁 Talaba ko‘rinishi · natija yozilmaydi</span><span style="cursor:pointer" onclick="go(1)">Chiqish ✕</span></div><div class="hd"><span class="logo">DOYSE</span><span style="flex:1"></span><span class="pill on" style="margin:0">Bepul</span><span class="pill" style="margin:0">⭐ Premium</span></div><div class="body"><div class="h">Fanni tanlang</div>'+
+ [['dhn','Davlat va huquq nazariyasi','DHN-1'],['jh','Jinoyat huquqi','103']].map(x=>'<div class="fan" style="background:linear-gradient(135deg,'+FC[x[0]][2]+','+FC[x[0]][3]+');padding:18px"><span class="st">'+x[2]+'</span><div style="font-size:30px">'+FC[x[0]][0]+'</div><b>'+x[1]+'</b></div>').join('')+
+ '<div class="fan" style="background:#E7E8F0;color:#8A8FA8;padding:18px"><span class="st" style="background:#fff;color:#8A8FA8">⏳ Tez kunda</span><div style="font-size:30px">📜</div><b>Fuqarolik huquqi</b></div></div>'}
+/* 6. taklif */
+function invS(){const s=$('scr');s.className='scr adm';s.innerHTML='<div class="hd"><span class="logo">DOYSE</span><span class="badge">👑 Admin</span></div><div class="body"><div class="h">+ Yangi ustoz</div><div class="card"><b>Fan</b><div><span class="pill">⚖ JH</span><span class="pill on">🏛 DHN</span><span class="pill">📜 FH</span></div><b style="display:block;margin-top:10px">Guruhlar</b><div><span class="pill on">DHN-1</span><span class="pill">+ yangi guruh</span></div><b style="display:block;margin-top:10px">Huquqlar</b><div class="dim sm">Seminar, guruh, jurnal, guruhga xabar ✓ · To‘lov, hammaga xabar, server ✕</div><span class="btn">🔗 Taklif havolasini yaratish</span></div>'+
+ '<div class="card"><div class="dim sm">Havola (24 soat, bir martalik):</div><b style="word-break:break-all">t.me/doyse_uz_bot?start=t_DHN_7KQ2M</b><span class="btn g">📋 Nusxa olish · ✈️ Yuborish</span></div><div class="card sm">Ustoz bosadi → bot: «🧑‍🏫 Siz DHN-1 guruhi ustozisiz» → [🧑‍🏫 Ustoz paneli]</div></div>'}
+/* 7. desktop */
+function deskS(){const G=[['🎓 Seminar',['Sessiya','Arxiv','Liga']],['👥 Odamlar',['Guruhlar','Jurnal','Faollik','Lidlar*','Xabar*']],['📚 Kontent',['O‘quv','Shikoyatlar','Fanlar*']],['⚙️ Tizim',['Amallar*','Server*']]];
+ const T=role=>{const adm=role==='a';return '<div class="desk"><div class="dtop" style="background:'+(adm?'#0B1530':'linear-gradient(135deg,#0E9F9A,#0369A1)')+';color:#fff"><span class="logo">DOYSE</span><span class="badge" style="background:'+(adm?'#F5B83D;color:#1a1305':'#fff;color:#075E6B')+'">'+(adm?'👑 Admin':'🧑‍🏫 Ustoz · Najmiddin E.')+'</span>'+
+  (adm?['all','jh','dhn','fh'].map(k=>'<span class="pill'+(k==='dhn'?' on':'')+'" style="margin:0;color:#1B1F3B">'+(k==='all'?'Hammasi':FC[k][0]+' '+FC[k][1])+'</span>').join(''):'<span class="pill" style="margin:0;color:#1B1F3B">🏛 DHN</span>')+
+  '<select style="border-radius:10px;padding:6px 10px;font-weight:800;border:0"><option>'+(adm?'DHN-1':'DHN-1')+'</option></select><span style="flex:1"></span>'+(adm?'<span class="badge" style="background:#E5484D;color:#fff">⚠ Qilish kerak: 6</span>':'<span class="badge" style="background:#fff;color:#075E6B">🙋 So‘rovlar: 2</span>')+'</div>'+
+  '<div style="display:flex;flex-wrap:wrap;gap:14px;padding:12px 16px;border-top:2px solid var(--line)">'+G.filter(g=>adm||g[0]!=='⚙️ Tizim').map(g=>'<div><div class="dim sm" style="font-weight:800;margin-bottom:4px">'+g[0]+'</div>'+g[1].filter(t=>adm||!t.endsWith('*')).map((t,i)=>'<span class="pill'+(g[0]==='🎓 Seminar'&&i===0?' on':'')+'" style="margin:0 4px 0 0">'+t.replace('*','')+'</span>').join('')+'</div>').join('')+'</div>'+
+  '<div style="padding:12px 16px;border-top:2px solid var(--line);display:flex;gap:10px;align-items:center;flex-wrap:wrap"><b>📡 Sessiya · DHN-1</b><span class="dim sm">mavzular, lobbi, boshqaruv</span><span style="flex:1"></span><span class="btn" style="width:auto;margin:0;padding:10px 16px;background:'+(adm?'#F5B83D;color:#1a1305':'linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff')+'">🖥 Proyektorda ochish ↗</span></div></div>'};
+ const P='<div class="desk" style="background:#0B1530;color:#fff;padding:22px;text-align:center"><div class="dim sm" style="color:#9AA6C4;letter-spacing:2px;font-weight:800">🖥 PROYEKTOR OYNASI (alohida, to‘liq ekran)</div><div style="font:900 30px \'Exo 2\';margin:10px 0">Davlat qanday funksiyalarni bajaradi?</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:640px;margin:0 auto">'+['#E5484D','#2563EB','#E8A317','#16A34A'].map((c,i)=>'<div style="background:'+c+';border-radius:14px;padding:14px;font-weight:800">'+['Ichki va tashqi','Faqat ichki','Faqat iqtisodiy','Faqat siyosiy'][i]+'</div>').join('')+'</div><div class="dim sm" style="color:#9AA6C4;margin-top:10px">18 / 27 javob berdi · 14 s · boshqaruv shtabda yoki telefonda</div></div>';
+ return '<div class="dim sm" style="margin:0 2px 6px;font-weight:800">👑 ADMIN SHTABI — 12 tab, 4 guruhda</div>'+T('a')+'<div class="dim sm" style="margin:10px 2px 6px;font-weight:800">🧑‍🏫 USTOZ SHTABI — Lidlar, Xabar-hammaga, Fanlar, Tizim yashirin</div>'+T('t')+P}
+nav();go(0);
+</script>
+</body>
+</html>

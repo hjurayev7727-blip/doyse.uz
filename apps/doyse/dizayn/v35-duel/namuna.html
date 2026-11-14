@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>DOYSE Rejim va Duel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* DOYSE v35 namuna (22.10, docs/QARORLAR-REJIM-DUEL.md): rejim tanlovi + Swiss Duel. Tokenlar — v33 «Tungi Dosye». */
+:root{
+ --bg:#061210;--card:#0E201C;--card2:#132A25;--line:rgba(255,255,255,.07);--tx:#EAF5F2;--tx2:#C3D6D1;--dim:#86A29A;
+ --ok:#2FD58A;--okbg:rgba(47,213,138,.14);--bad:#FF6B70;--badbg:rgba(255,107,112,.14);--gold:#F5B83D;--coral:#F57A5D;
+ --sh:inset 0 1px 0 rgba(255,255,255,.04),0 12px 30px -16px rgba(0,0,0,.8);
+ --page:#030807;--pagetx:#A9C2BB;color-scheme:dark
+}
+.ph{--ac:#14A38B;--ac2:#5FD6C1;--acd:#00594A;--grad:linear-gradient(140deg,#25C2A4 0%,#0B8C76 42%,#00594A 78%,#003A31 100%);--soft:rgba(20,163,139,.12)}
+.ph[data-role=ustoz]{--ac:#7357F6;--ac2:#B4A3FF;--acd:#33209A;--grad:linear-gradient(140deg,#9A80FF 0%,#6A4BEE 42%,#3F25B8 78%,#24137A 100%);--soft:rgba(115,87,246,.13)}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--page);color:var(--tx);min-height:100vh;padding:24px 16px 60px}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.dsp{font-family:'Bricolage Grotesque',Manrope,sans-serif;letter-spacing:-.02em}
+h1.top{font:800 30px 'Bricolage Grotesque';letter-spacing:-.02em;text-align:center}
+.lead{color:var(--pagetx);text-align:center;max-width:760px;margin:6px auto 22px;font-size:14.5px;line-height:1.5}
+.tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:20px}
+.tabs button{padding:10px 18px;border-radius:99px;background:#0E1B18;border:1px solid var(--line);font-weight:800;font-size:14px;color:var(--dim)}
+.tabs button.on{background:var(--tx);color:#061210}
+.wrap{display:flex;gap:28px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+.side{width:300px;flex:none;color:var(--pagetx);font-size:13.5px;line-height:1.5}
+.side .lbl{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;opacity:.7;margin:4px 0 8px}
+.scr{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.scr button{text-align:left;padding:10px 12px;border-radius:12px;background:#0B1714;border:1px solid var(--line);font-weight:700;font-size:13.5px;color:var(--tx2)}
+.scr button.on{border-color:var(--ac2,#5FD6C1);background:#10241F;color:var(--tx)}
+.note{background:#0B1714;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.note b{color:var(--tx)}
+/* telefon */
+.ph{width:390px;height:844px;border-radius:54px;position:relative;overflow:hidden;flex:none;background:var(--bg);isolation:isolate;
+ box-shadow:0 0 0 11px #0A0F0E,0 0 0 12.5px #2A3330,0 40px 80px -20px rgba(0,0,0,.55)}
+.ph::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 55% at 85% -12%,color-mix(in srgb,var(--ac) 30%,transparent),transparent 62%),radial-gradient(90% 40% at -10% 8%,color-mix(in srgb,var(--coral) 12%,transparent),transparent 60%)}
+.sbar{height:50px;display:flex;align-items:center;justify-content:space-between;padding:6px 32px 0;font:700 15px Manrope}
+.sbar .isl{width:122px;height:34px;background:#000;border-radius:20px;position:absolute;left:50%;top:11px;transform:translateX(-50%)}
+.pb{position:absolute;top:50px;left:0;right:0;bottom:0;overflow-y:auto;padding:6px 16px 28px;scrollbar-width:none}
+.hd{display:flex;align-items:center;gap:10px;margin:4px 0 14px}
+.hd .bk{width:36px;height:36px;border-radius:12px;background:var(--card);display:grid;place-items:center;font-size:18px}
+.hd h2{font:800 21px 'Bricolage Grotesque';letter-spacing:-.02em;flex:1}
+.chip{display:inline-flex;align-items:center;gap:6px;font-weight:800;font-size:12px;padding:5px 10px;border-radius:99px;background:var(--soft);color:var(--ac2)}
+.chip.g{background:var(--okbg);color:var(--ok)}.chip.w{background:rgba(245,184,61,.15);color:var(--gold)}.chip.r{background:var(--badbg);color:var(--bad)}.chip.n{background:var(--card2);color:var(--tx2)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--sh);margin-bottom:12px}
+.cap{font-size:11.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-bottom:8px}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{border-radius:16px;padding:14px 10px;background:var(--card2);border:1.5px solid transparent;text-align:left}
+.seg button b{display:block;font:800 16px 'Bricolage Grotesque';margin:4px 0 2px}
+.seg button span{font-size:12px;color:var(--dim);line-height:1.35;display:block}
+.seg button .e{font-size:24px}
+.seg button.on{border-color:var(--ac2);background:var(--soft)}
+.grs{display:flex;gap:8px;flex-wrap:wrap}
+.grs span{padding:9px 14px;border-radius:12px;background:var(--card2);font-weight:800;font-size:14px}
+.grs span.on{background:var(--ac);color:#fff}
+.row{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14px}
+.row:first-of-type{border-top:0}
+.row .n{width:22px;font-weight:800;color:var(--dim);text-align:right}
+.row .nm{flex:1;font-weight:700}
+.row .v{font-weight:800}
+.btn{display:block;width:100%;padding:16px;border-radius:18px;background:var(--grad);color:#fff;font:800 17px 'Bricolage Grotesque';text-align:center;margin-top:6px;box-shadow:0 12px 26px -12px var(--ac)}
+.btn.s{background:var(--card2);color:var(--tx);box-shadow:none}
+.hint{font-size:12.5px;color:var(--dim);line-height:1.45;margin-top:8px}
+.vs{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:8px;text-align:center}
+.vs .p{background:var(--card2);border-radius:16px;padding:12px 6px}
+.vs .p.me{background:var(--soft);outline:1.5px solid var(--ac2)}
+.vs .p b{display:block;font:800 15px 'Bricolage Grotesque'}
+.vs .p small{color:var(--dim);font-size:11.5px;font-weight:700}
+.vs .x{font:800 26px 'Bricolage Grotesque';color:var(--gold)}
+.sc{font:800 40px 'Bricolage Grotesque';text-align:center;margin:8px 0 2px;letter-spacing:.02em}
+.dots{display:flex;gap:6px;justify-content:center;margin:6px 0 2px}
+.dots i{width:28px;height:6px;border-radius:3px;background:var(--card2)}.dots i.ok{background:var(--ok)}.dots i.bad{background:var(--bad)}.dots i.cur{background:var(--ac2)}
+.q{font:700 17px/1.4 Manrope;margin:6px 0 12px}
+.opt{display:flex;gap:10px;align-items:center;padding:13px 14px;border-radius:16px;background:var(--card2);margin-bottom:8px;font-weight:700;font-size:14.5px}
+.opt i{font-style:normal;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;background:rgba(255,255,255,.07);font-weight:800;font-size:13px;flex:none}
+.tm{height:6px;border-radius:3px;background:var(--card2);overflow:hidden;margin:4px 0 12px}.tm i{display:block;height:100%;width:62%;background:var(--ac2)}
+.big{text-align:center;padding:18px 6px 6px}
+.big .e{font-size:58px}
+.big h3{font:800 28px 'Bricolage Grotesque';margin:6px 0 4px}
+.big p{color:var(--tx2);font-size:14px}
+.stat3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;text-align:center}
+.stat3 div{background:var(--card2);border-radius:14px;padding:10px 4px}
+.stat3 b{display:block;font:800 22px 'Bricolage Grotesque'}.stat3 small{color:var(--dim);font-size:11px;font-weight:700}
+.br{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.br .m{background:var(--card2);border-radius:14px;padding:8px 10px;font-size:13px}
+.br .m div{display:flex;justify-content:space-between;padding:3px 0;font-weight:700}
+.br .m div.w{color:var(--ok)}
+.tag{font-size:11px;font-weight:800;color:var(--dim);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+/* doska */
+.bdw{width:min(1100px,100%);flex:none}
+.bdbox{position:relative;width:100%;aspect-ratio:16/9;border-radius:18px;overflow:hidden;box-shadow:0 0 0 8px #0A0F0E,0 0 0 9.5px #2A3330,0 30px 60px -20px rgba(0,0,0,.6)}
+#bd{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden;color:var(--tx);
+ background:radial-gradient(1200px 700px at 88% -12%,rgba(37,194,164,.34),transparent 60%),radial-gradient(900px 600px at -6% 112%,rgba(245,122,93,.22),transparent 60%),linear-gradient(160deg,#04110E,#082019 50%,#04100D)}
+.btop{height:112px;display:flex;align-items:center;gap:22px;padding:0 56px;border-bottom:1px solid rgba(255,255,255,.07)}
+.wmb{font:800 40px 'Bricolage Grotesque';letter-spacing:-.03em}
+.sp{flex:1}
+.bchip{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:24px;padding:10px 22px;border-radius:99px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.1);white-space:nowrap}
+.bchip.g{background:rgba(47,213,138,.15);color:#5BE6A6;border-color:transparent}.bchip.w{background:rgba(255,213,110,.16);color:#FFD56E;border-color:transparent}
+.bbody{position:absolute;top:112px;left:0;right:0;bottom:0;padding:40px 56px;display:flex;gap:44px}
+.col{flex:1;min-width:0;display:flex;flex-direction:column}
+.bttl{font-size:26px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#5FD6C1}
+.bq{font:800 58px/1.18 'Bricolage Grotesque';letter-spacing:-.02em;margin:16px 0 30px}
+.bopts{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.bopt{display:flex;gap:20px;align-items:center;padding:26px 28px;border-radius:26px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);font-size:30px;font-weight:700}
+.bopt i{font-style:normal;width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:rgba(255,255,255,.1);font-weight:800;flex:none}
+.pan{width:600px;flex:none;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:30px;padding:28px 30px}
+.pan h4{font-size:22px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:rgba(234,245,242,.62);margin-bottom:12px}
+.tr{display:flex;align-items:center;gap:16px;padding:9px 0;font-size:27px;border-top:1px solid rgba(255,255,255,.07)}
+.tr:first-of-type{border-top:0}
+.tr .n{width:44px;font-weight:800;color:rgba(234,245,242,.5);text-align:right}
+.tr .nm{flex:1;font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tr .g{font-size:18px;font-weight:800;padding:4px 10px;border-radius:9px;background:rgba(255,255,255,.08);color:rgba(234,245,242,.7)}
+.tr .v{font-weight:800;width:80px;text-align:right}
+.gbar{margin-top:16px}
+.gb{display:flex;align-items:center;gap:14px;font-size:24px;font-weight:800;margin:10px 0}
+.gb span:first-child{width:70px}
+.gb .bar{flex:1;height:22px;border-radius:11px;background:rgba(255,255,255,.07);overflow:hidden}.gb .bar i{display:block;height:100%;border-radius:11px}
+.gb b{width:70px;text-align:right}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pr{display:grid;grid-template-columns:1fr 64px 1fr;align-items:center;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:22px;padding:16px 18px;font-size:24px;font-weight:700}
+.pr span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pr span:last-child{text-align:right}
+.pr .s{font:800 26px 'Bricolage Grotesque';text-align:center;color:#FFD56E}
+.pr .w{color:#5BE6A6}.pr .l{opacity:.45}
+.pr.sh span:last-child{color:rgba(234,245,242,.55);font-style:italic}
+.pg{display:flex;gap:10px;justify-content:center;margin-top:22px}.pg i{width:40px;height:8px;border-radius:4px;background:rgba(255,255,255,.12)}.pg i.on{background:#5FD6C1}
+.bracket{display:grid;grid-template-columns:1fr 160px 1fr 160px 1fr;align-items:center;gap:0;height:100%}
+.bm{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09);border-radius:26px;padding:10px 0;font-size:32px;font-weight:700}
+.bm div{display:flex;justify-content:space-between;padding:14px 28px}.bm div+div{border-top:1px solid rgba(255,255,255,.07)}
+.bm .w{color:#5BE6A6}.bm small{font-size:20px;color:rgba(234,245,242,.5);font-weight:800;margin-right:12px}
+.ln{height:4px;background:rgba(255,255,255,.15)}
+.fin{display:grid;grid-template-columns:1fr 260px 1fr;align-items:center;width:100%;text-align:center}
+.fp{padding:40px 20px;border-radius:40px;background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.09)}
+.fp .av{width:160px;height:160px;border-radius:50%;margin:0 auto 22px;display:grid;place-items:center;font:800 64px 'Bricolage Grotesque'}
+.fp b{display:block;font:800 52px 'Bricolage Grotesque'}.fp small{font-size:26px;color:rgba(234,245,242,.62);font-weight:700}
+.fp .dd{display:flex;gap:12px;justify-content:center;margin-top:24px}.fp .dd i{width:60px;height:14px;border-radius:7px;background:rgba(255,255,255,.12)}.fp .dd i.ok{background:#2FD58A}.fp .dd i.bad{background:#FF6B70}
+.fx .sc{font:800 120px 'Bricolage Grotesque';color:#FFD56E}.fx div{font-size:28px;font-weight:800;color:rgba(234,245,242,.62)}
+@media(max-width:760px){.side{width:100%}.ph{transform:scale(.92);transform-origin:top center;margin-bottom:-60px}}
+</style>
+</head>
+<body>
+<h1 class="top">Rejim tanlovi va Swiss Duel</h1>
+<p class="lead">22.10 dagi 12 ta poll asosidagi namuna. Ekranni chapdagi ro'yxatdan tanlang. Ma'lumotlar soxta: ma'ruza 101 + 102 + 103, 27 ishtirokchi.</p>
+<div class="tabs"><button data-t="u" class="on">📱 Ustoz</button><button data-t="s">📱 Talaba</button><button data-t="d">📺 Doska</button></div>
+<div class="wrap">
+ <aside class="side"><div class="lbl">Ekranlar</div><div class="scr" id="scr"></div><div class="note" id="note"></div></aside>
+ <main class="ph" id="ph" data-role="ustoz"><div class="sbar"><span>14:20</span><span class="isl"></span><span>5G ▮</span></div><div class="pb" id="pb"></div></main>
+ <section class="bdw" id="bdw" hidden><div class="bdbox" id="bdbox"><div id="bd"><div class="btop"><span class="wmb">DOYSE</span><span class="bchip" id="bch1">101 · 102 · 103 · ma’ruza</span><span class="sp"></span><span class="bchip g" id="bch2"></span></div><div class="bbody" id="bb"></div></div></div></section>
+</div>
+<script>
+const P=['Aziza Karimova','Bekzod Tursunov','Dilnoza Yo‘ldosheva','Elyor Rahimov','Feruza Abdullayeva','G‘ayrat Sobirov','Hilola Nazarova','Islom Qodirov','Jasur Ergashev','Kamola Mirzayeva','Laziz Xolmatov','Madina Usmonova','Nodir Ismoilov','Ozoda Hamidova','Rustam Jo‘rayev','Sevara Aliyeva','Temur Valiyev','Umida Sultonova','Xurshid Komilov','Yulduz Raxmonova','Zafar Boboyev','Shahnoza To‘xtayeva','Akmal Saidov','Barno Qosimova','Diyor Murodov','Gulnoza Fayzullayeva','Ibrohim Ahmedov'];
+const G=['101','102','103'], gc={101:'#5FD6C1',102:'#9A80FF',103:'#F5B83D'};
+const sh=n=>{const a=n.split(' ');return a[0]+' '+a[1][0]+'.'};
+const topN=(k)=>P.slice(0,k).map((n,i)=>({n,g:G[i%3],v:[930,905,880,861,840,812,799,770,744,730][i]||700}));
+
+const U={
+ u1:{t:'Xona ochish · rejim',note:'<b>Poll 1.</b> Rejim har xona ochishda tanlanadi. Oxirgi tanlov guruh bo‘yicha eslab qolinadi, tugma oldindan belgilangan bo‘ladi.',h:()=>`
+ <div class="hd"><span class="bk">‹</span><h2>Seminar ochish</h2><span class="chip">104-guruh</span></div>
+ <div class="card"><div class="cap">Kim bilan o‘ynaymiz?</div><div class="seg">
+  <button class="on"><span class="e">👤</span><b>Har kim o‘zi</b><span>Shaxsiy ball, jonli TOP-10. Jamoa ligasiga yozilmaydi</span></button>
+  <button><span class="e">👥</span><b>Jamoa</b><span>Guruh jamoalari: Adolat, Qalqon, Mezon, Bayt</span></button></div>
+  <p class="hint">↺ Oxirgi safar shu tanlangan edi</p></div>
+ <div class="card"><div class="cap">Reja</div>
+  <div class="row"><span>⚡</span><span class="nm">Blits</span><span class="v">10 savol</span></div>
+  <div class="row"><span>⚔️</span><span class="nm">Duel · Swiss + final</span><span class="v">15 savol</span></div>
+  <div class="row"><span>⚖️</span><span class="nm">Verdikt</span><span class="v">1 kazus</span></div></div>
+ <div class="card"><div class="cap">Natija qayerga yoziladi</div><p class="hint" style="margin:0">✓ Shaxsiy liga va jurnal &nbsp; ✓ Prestij &nbsp; — Jamoa ligasi o‘zgarmaydi</p></div>
+ <button class="btn">Xonani ochish</button>`},
+ u2:{t:'Ma’ruza ochish · guruhlar + rejim',note:'<b>Poll 2.</b> Ma’ruzada jamoaviy rejim tanlansa, jamoa = guruh bo‘ladi (101, 102 va 103 bir-biriga qarshi). <b>Poll 3:</b> natija faqat ma’ruza hisobotida qoladi.',h:()=>`
+ <div class="hd"><span class="bk">‹</span><h2>🎓 Ma’ruza</h2></div>
+ <div class="card"><div class="cap">Guruhlar</div><div class="grs"><span class="on">101</span><span class="on">102</span><span class="on">103</span><span>104</span></div></div>
+ <div class="card"><div class="cap">Kim bilan o‘ynaymiz?</div><div class="seg">
+  <button><span class="e">👤</span><b>Har kim o‘zi</b><span>27 kishi alohida. Doskada guruhlar o‘rtachasi ham</span></button>
+  <button class="on"><span class="e">👥</span><b>Guruhlar</b><span>101 ⚔ 102 ⚔ 103 — guruh balli = a’zolar o‘rtachasi</span></button></div></div>
+ <div class="card"><div class="cap">Natija</div><p class="hint" style="margin:0">Faqat «Ma’ruza hisoboti» — har guruh ustoziga. Jurnal va ligaga tegilmaydi.</p></div>
+ <button class="btn">Ma’ruzani ochish</button>`},
+ u3:{t:'Pult · Duel Swiss 2/3',note:'<b>Poll 5–8.</b> Hamma o‘ynaydi: 27 kishi → 13 juft + 1 «soya». Pultda raund holati, javob bermaganlar va TOP-4 nomzodlari ko‘rinadi.',h:()=>`
+ <div class="hd"><span class="bk">‹</span><h2>Pult</h2><span class="chip g">● Jonli</span></div>
+ <div class="card"><div class="cap">⚔️ Duel · Swiss</div>
+  <div class="dots"><i class="ok"></i><i class="cur"></i><i></i><i></i><i></i></div>
+  <p class="hint" style="text-align:center;margin:4px 0 10px">Raund 2/3 · 2-savol · keyin: yarim final, final</p>
+  <div class="stat3"><div><b>13</b><small>juftlik</small></div><div><b>1</b><small>soyaga qarshi</small></div><div><b>21/27</b><small>javob berdi</small></div></div></div>
+ <div class="card"><div class="cap">TOP-4 nomzodlari (g‘alaba)</div>
+  ${topN(6).map((x,i)=>`<div class="row"><span class="n">${i+1}</span><span class="nm">${sh(x.n)}</span><span class="chip n">${x.g}</span><span class="v">${i<2?'1–0':'1–0'}</span></div>`).join('')}</div>
+ <button class="btn">Keyingi savol ›</button><button class="btn s" style="margin-top:8px">⏸ Pauza</button>`}
+};
+const S={
+ s1:{t:'Duel · raund savoli',note:'<b>Poll 8.</b> Raund 3 savoldan iborat. Telefonda raqib, raund hisobi va 3 ta nuqta (savollar) ko‘rinadi.',h:()=>`
+ <div class="hd"><h2>⚔️ Raund 2/3</h2><span class="chip w">1 g‘alaba</span></div>
+ <div class="card"><div class="vs"><div class="p me"><b>Siz</b><small>101 · 1 g‘.</small></div><span class="x">1:0</span><div class="p"><b>Jasur E.</b><small>102 · 1 g‘.</small></div></div>
+ <div class="dots"><i class="ok"></i><i class="cur"></i><i></i></div></div>
+ <div class="tm"><i></i></div>
+ <p class="q">Jinoyat qonunining orqaga qaytish kuchi qaysi holatda qo‘llanadi?</p>
+ <div class="opt"><i>A</i>Qilmishning jinoiyligini bekor qilsa</div><div class="opt"><i>B</i>Jazoni og‘irlashtirsa</div><div class="opt"><i>C</i>Faqat sud qarori bilan</div><div class="opt"><i>D</i>Hech qachon</div>`},
+ s2:{t:'Raund natijasi',note:'<b>Poll 6.</b> Keyingi raundda raqib g‘alabasi teng bo‘lgan odamlar orasidan tanlanadi va avvalgi raqib qaytarilmaydi.',h:()=>`
+ <div class="big"><div class="e">🏆</div><h3>Raundni yutdingiz!</h3><p>Jasur E. ga qarshi · 2:1 · 6,4 s tezroq</p></div>
+ <div class="card"><div class="stat3"><div><b>2</b><small>g‘alaba</small></div><div><b>5/27</b><small>o‘rin</small></div><div><b>1</b><small>raund qoldi</small></div></div></div>
+ <div class="card"><div class="cap">Keyingi raqib</div><div class="vs"><div class="p me"><b>Siz</b><small>2 g‘.</small></div><span class="x">⚔</span><div class="p"><b>Madina U.</b><small>103 · 2 g‘.</small></div></div>
+ <p class="hint">Ikkalangiz ham 2 g‘alabadasiz. Shu raundni yutgan TOP-4 ga yaqinlashadi.</p></div>`},
+ s3:{t:'«Soya» raqib (toq son)',note:'<b>Poll 7.</b> Ishtirokchilar toq bo‘lsa, bitta kishi raund o‘rtachasiga qarshi o‘ynaydi. Bu navbat har raundda boshqa odamga tushadi.',h:()=>`
+ <div class="hd"><h2>⚔️ Raund 3/3</h2><span class="chip w">1 g‘alaba</span></div>
+ <div class="card"><div class="vs"><div class="p me"><b>Siz</b><small>103 · 1 g‘.</small></div><span class="x">0:0</span><div class="p" style="border:1.5px dashed var(--dim);background:transparent"><b>👤 Soya</b><small>raund o‘rtachasi</small></div></div>
+ <p class="hint">Bu raundda raqibingiz — hammaning o‘rtacha natijasi. O‘rtachadan ko‘p to‘g‘ri yoki tezroq javob bersangiz — g‘alaba.</p></div>
+ <div class="tm"><i style="width:30%"></i></div><p class="q">Kim jinoyat subyekti bo‘la olmaydi?</p>
+ <div class="opt"><i>A</i>14 yoshga to‘lmagan shaxs</div><div class="opt"><i>B</i>Chet el fuqarosi</div><div class="opt"><i>C</i>Fuqaroligi yo‘q shaxs</div>`},
+ s4:{t:'Final — tomosha',note:'<b>Poll 9.</b> Yarim final va finalni faqat TOP-4 o‘ynaydi. Qolganlar telefonda jonli hisobni ko‘radi, javob tugmalari yo‘q.',h:()=>`
+ <div class="hd"><h2>👀 Final</h2><span class="chip n">tomosha</span></div>
+ <div class="card"><div class="tag">Final · 2-savol</div><div class="vs"><div class="p"><b>Aziza K.</b><small>101</small></div><span class="x">1:1</span><div class="p"><b>Bekzod T.</b><small>102</small></div></div></div>
+ <div class="card"><div class="cap">Yarim finallar</div><div class="br">
+  <div class="m"><div class="w"><span>Aziza K.</span><b>2</b></div><div><span>Dilnoza Y.</span><b>1</b></div></div>
+  <div class="m"><div class="w"><span>Bekzod T.</span><b>3</b></div><div><span>Elyor R.</span><b>0</b></div></div></div></div>
+ <div class="card"><div class="stat3"><div><b>2</b><small>g‘alabangiz</small></div><div><b>7/27</b><small>o‘rningiz</small></div><div><b>14</b><small>to‘g‘ri</small></div></div>
+ <p class="hint">Swiss natijangiz shaxsiy ligaga yozildi.</p></div>`},
+ s5:{t:'Individual natija (yakun)',note:'<b>Poll 3–4.</b> Har kim o‘z o‘rnini ko‘radi. Ma’ruzada guruhning o‘rni ham ko‘rsatiladi.',h:()=>`
+ <div class="big"><div class="e">🥈</div><h3>5-o‘rin · 27 dan</h3><p>Ma’ruza · 101 · 102 · 103</p></div>
+ <div class="card"><div class="stat3"><div><b>812</b><small>ball</small></div><div><b>14/18</b><small>to‘g‘ri</small></div><div><b>2</b><small>duel g‘.</small></div></div></div>
+ <div class="card"><div class="cap">Guruhlar o‘rtachasi</div>
+  <div class="row"><span class="n">1</span><span class="nm">101 · siz shu yerda</span><span class="v">742</span></div>
+  <div class="row"><span class="n">2</span><span class="nm">103</span><span class="v">705</span></div>
+  <div class="row"><span class="n">3</span><span class="nm">102</span><span class="v">688</span></div></div>`}
+};
+const D={
+ d1:{t:'Individual · savol + TOP-10',c:'⚡ Blits · 4/10',note:'<b>Poll 4.</b> Individual rejimda jonli TOP-10 ko‘rinadi. Ma’ruzada pastda guruhlar o‘rtachasi chiqadi.',h:()=>`
+ <div class="col"><div class="bttl">⚡ Blits · 4-savol</div><div class="bq">Jinoyat qonunining orqaga qaytish kuchi qaysi holatda qo‘llanadi?</div>
+ <div class="bopts"><div class="bopt"><i>A</i>Qilmishning jinoiyligini bekor qilsa</div><div class="bopt"><i>B</i>Jazoni og‘irlashtirsa</div><div class="bopt"><i>C</i>Faqat sud qarori bilan</div><div class="bopt"><i>D</i>Hech qachon</div></div></div>
+ <div class="pan"><h4>🏆 TOP-10 · jonli</h4>${topN(10).map((x,i)=>`<div class="tr"><span class="n">${i+1}</span><span class="nm">${sh(x.n)}</span><span class="g">${x.g}</span><span class="v">${x.v}</span></div>`).join('')}
+ <div class="gbar"><h4 style="margin-top:14px">Guruhlar o‘rtachasi</h4>${[[101,742],[103,705],[102,688]].map(([g,v])=>`<div class="gb"><span>${g}</span><span class="bar"><i style="width:${v/8}%;background:${gc[g]}"></i></span><b>${v}</b></div>`).join('')}</div></div>`},
+ d2:{t:'Swiss · barcha juftliklar',c:'⚔️ Duel · raund 2/3',note:'<b>Poll 11.</b> Doskada barcha juftliklar ko‘rinadi: 1 sahifada 12 ta, keyingisi 8 soniyada almashadi. Jonli hisob savoldan keyin yangilanadi.',h:()=>{
+  const L=[];for(let i=0;i<26;i+=2)L.push([P[i],P[i+1]]);
+  return `<div class="col"><div class="bttl" style="margin-bottom:22px">⚔️ Raund 2/3 · 2-savol · 13 juftlik + 1 soyaga qarshi</div><div class="pairs">${L.slice(0,11).map(([a,b],i)=>{const s=[[1,0],[0,1],[1,1],[2,0],[0,0],[1,0],[0,2],[1,1],[1,0],[0,1],[2,0]][i];return `<div class="pr"><span class="${s[0]>s[1]?'w':''}">${sh(a)}</span><span class="s">${s[0]}:${s[1]}</span><span class="${s[1]>s[0]?'w':''}">${sh(b)}</span></div>`}).join('')}<div class="pr sh"><span>${sh(P[26])}</span><span class="s">1:0</span><span>👤 Soya</span></div></div><div class="pg"><i class="on"></i><i></i></div></div>`}},
+ d3:{t:'Swiss jadvali (raund yakuni)',c:'⚔️ Duel · 3 raund tugadi',note:'<b>Poll 5.</b> 3 raunddan keyin g‘alabalar → to‘g‘ri javoblar → tezlik bo‘yicha tartiblanadi. TOP-4 ajratib ko‘rsatiladi.',h:()=>`
+ <div class="col"><div class="bttl" style="margin-bottom:18px">Swiss natijasi · TOP-4 yarim finalga</div>
+ <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 48px">${topN(10).concat(P.slice(10,16).map((n,i)=>({n,g:G[i%3]}))).map((x,i)=>`<div class="tr" style="${i<4?'color:#FFD56E':''}"><span class="n">${i+1}</span><span class="nm">${sh(x.n)}</span><span class="g">${x.g}</span><span class="v">${i<2?3:i<9?2:1} g‘</span></div>`).join('')}</div></div>`},
+ d4:{t:'Yarim final',c:'⚔️ Yarim final',note:'<b>Poll 5.</b> Yarim finalda 1-o‘rin 4-o‘rin bilan, 2-o‘rin 3-o‘rin bilan o‘ynaydi, keyin final. Har uchrashuv 3 savoldan iborat.',h:()=>`
+ <div class="bracket" style="width:100%"><div style="display:grid;gap:60px"><div class="bm"><div class="w"><span><small>1</small>Aziza K.</span><b>2</b></div><div><span><small>4</small>Dilnoza Y.</span><b>1</b></div></div><div class="bm"><div class="w"><span><small>2</small>Bekzod T.</span><b>3</b></div><div><span><small>3</small>Elyor R.</span><b>0</b></div></div></div>
+ <div class="ln"></div><div class="bm"><div><span>Aziza K.</span><b>–</b></div><div><span>Bekzod T.</span><b>–</b></div></div><div class="ln"></div>
+ <div style="text-align:center"><div style="font-size:120px">🏆</div><div style="font:800 40px 'Bricolage Grotesque'">Final</div><div style="font-size:24px;color:rgba(234,245,242,.62);font-weight:800;margin-top:8px">3 savol</div></div></div>`},
+ d5:{t:'Final A ⚔ B',c:'🏆 Final · 2/3',note:'<b>Poll 9.</b> Finalda doskada katta ekran chiqadi, qolganlar tomosha qiladi.',h:()=>`
+ <div class="fin"><div class="fp"><div class="av" style="background:${gc[101]};color:#04110E">AK</div><b>Aziza Karimova</b><small>101-guruh</small><div class="dd"><i class="ok"></i><i class="bad"></i><i></i></div></div>
+ <div class="fx"><div class="sc">1:1</div><div>2-savol</div></div>
+ <div class="fp"><div class="av" style="background:${gc[102]};color:#04110E">BT</div><b>Bekzod Tursunov</b><small>102-guruh</small><div class="dd"><i class="bad"></i><i class="ok"></i><i></i></div></div></div>`}
+};
+let T='u',K='u1';
+const ph=document.getElementById('ph'),pb=document.getElementById('pb'),bdw=document.getElementById('bdw'),bd=document.getElementById('bd'),bb=document.getElementById('bb');
+function fit(){const w=document.getElementById('bdbox').clientWidth;bd.style.transform='scale('+(w/1920)+')'}
+function draw(){
+ const M=T==='u'?U:T==='s'?S:D;if(!M[K])K=Object.keys(M)[0];
+ document.getElementById('scr').innerHTML=Object.entries(M).map(([k,v])=>`<button data-k="${k}" class="${k===K?'on':''}">${v.t}</button>`).join('');
+ document.getElementById('note').innerHTML=M[K].note;
+ const isD=T==='d';ph.hidden=isD;bdw.hidden=!isD;
+ if(isD){bb.innerHTML=M[K].h();document.getElementById('bch2').textContent=M[K].c;fit()}else{ph.dataset.role=T==='u'?'ustoz':'talaba';pb.innerHTML=M[K].h();pb.scrollTop=0}
+ document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===T));
+}
+document.querySelector('.tabs').onclick=e=>{const b=e.target.closest('button');if(b){T=b.dataset.t;K='';draw()}};
+document.getElementById('scr').onclick=e=>{const b=e.target.closest('button');if(b){K=b.dataset.k;draw()}};
+document.querySelectorAll('.seg').forEach(()=>{});
+document.addEventListener('click',e=>{const b=e.target.closest('.seg button');if(b){b.parentNode.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b))}});
+addEventListener('resize',fit);draw();
+</script>
+</body>
+</html>

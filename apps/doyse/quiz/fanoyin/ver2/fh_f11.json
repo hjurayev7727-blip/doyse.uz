@@ -1,0 +1,896 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif: 1-, 4- va 6-kartalar 3 gapdan iborat edi; qoida bo‘yicha 1–2 gapga qisqartirildi, mazmun va kalit saqlandi. 2) juft (2-to‘plam): «Ijro bilan bekor bo‘lish» jufti duel 7–8 dagi savollar bilan takrorlanardi. «Kelishilgan qismlab bajarish» esa 1-qismda yoritilgan jihat edi. Ularning o‘rniga yangi jihatlar kiritildi: «Qarzdorning muddatni o‘tkazib yuborishi» va «Talablarni so‘ndirish navbati». «Qarshi bajarish» vaziyati boshqa juftlar bilan chalkashmasligi uchun aniqlashtirildi. Izoh (e) shunga moslab yangilandi. 3) duel 5: qarshi bajarish juft bilan takrorlanardi. U solidar kreditorning qolgan kreditorlar oldidagi burchi haqidagi savolga almashtirildi. 4) duel 1: izohdagi «Kreditorlar o‘zaro hisob-kitob qiladi» jumlasi yangi duel 5 javobini ochib qo‘ygani uchun olib tashlandi. 5) duel 4: «to‘lab bo‘linganiga» imlo-grammatik xatosi «to‘lanib bo‘linganiga» deb tuzatildi.\noyin: 1) boron[1] (mazmun/ob’ekt/sub’ekt) oyin.juft 1-to‘plamdagi «Mazmuni» jufti bilan aynan bir faktni so‘rardi. U solidar kreditorlardan biriga ijro qilish oqibati haqidagi yangi savol bilan almashtirildi. 2) boron[9] izohi 163 belgi edi, 160 dan oshgani uchun qisqartirildi. 3) oyin.mos almashtirildi. «Solidar majburiyat», «Regress talabi» va «Depozitga topshirish» MAVJUD savollardagi faktlarni takrorlardi. «Turga xos belgili ashyo» juft o‘ng ustuni va boron[6] bilan, «Bir tomonlama majburiyat» esa boron[2] bilan takrorlanardi. O‘rniga 5 ta yangi atama berildi: aksessor majburiyat, qarshi bajarish, bajarish muddati, bajarish joyi, ulushli majburiyat. Atama so‘zi ta’rifda takrorlanmaydi, uzunliklar ≤40/≤60. Qolgan qismlar me’yorga mos.\nquiz: 2-savol izohida imlo xatosi tuzatildi: «kelishuvisiz» → «kelishuvsiz». Boshqa kalitlar, manba qatorlari, savol soni (9 mc, 4 tn, 2 kz), qiyinlik taqsimoti (5/6/4) va to‘g‘ri javob o‘rinlari qoidaga mos, takror yo‘q.\nsyujet: 1-savol: stemdagi «hech qanday asossiz olgan» iborasi «Asossiz boylik orttirishdan» javobini ochib qo‘yardi. Stem vakolat va kelishuv yo‘qligi orqali qayta yozildi. 2-savol: merosxo‘rning meros qiymati doirasidagi javobgarligi meros huquqiga oid, f11 mavzusidan tashqarida. U solidar kreditorlarga ijro qilish haqidagi mavzuga oid yangi savol bilan almashtirildi. 8-savol: to‘g‘ri variant «Kreditorning ijroni olish xarajatlarini» eng uzun bo‘lib ajralib turardi. U «Undirish xarajatlarini» deb qisqartirildi. Qolgan savollar, kalitlar, izohlar, manba qatorlari va uzunliklar talabga mos.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda A. majburiyatda qanday maqomga ega?",
+     "cats": [
+      "Kreditor",
+      "Qarzdor",
+      "Ham kreditor, ham qarzdor",
+      "Majburiyatda taraf emas"
+     ],
+     "cards": [
+      {
+       "t": "A. do‘kondan muzlatkich sotib olib, narxini oldindan to‘ladi, do‘kon uni ertaga uyiga yetkazishi kerak. Yetkazish bo‘yicha A. kim?",
+       "c": 0,
+       "e": "Narx to‘langan, endi harakat qilishga do‘kon burchli. A. esa yetkazib berishni talab qilish huquqiga ega.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. hovlisidagi daraxtni kesayotib, shoxni qo‘shnisining mashinasiga tashladi va oynasini sindirdi. Zararni qoplash bo‘yicha A. kim?",
+       "c": 1,
+       "e": "Zarar yetkazish majburiyat asoslaridan biri. Zarar yetkazgan shaxs uni qoplashga burchli, jabrlanuvchi esa qoplashni talab qilishga haqli.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. B. bilan kvartira ijarasi shartnomasini tuzdi: A. uyni foydalanishga beradi, B. har oy haq to‘laydi. Shartnomada A. kim?",
+       "c": 2,
+       "e": "Ijara o‘zaro shartnoma hisoblanadi. A. haq talab qilishga haqli va ayni paytda uyni foydalanishga berishga burchli.",
+       "s": "FK 235-m. 3-q."
+      },
+      {
+       "t": "B. bankdan kredit oldi, uning akasi A. hech qanday hujjat imzolamagan, ammo bank to‘lovni undan talab qilmoqda. A. kim?",
+       "c": 3,
+       "e": "Majburiyat unda qatnashmagan shaxs uchun burch keltirib chiqarmaydi. A. kafil ham, qarz oluvchi ham emas.",
+       "s": "FK 235-m. 4-q."
+      },
+      {
+       "t": "A. do‘sti B.ga bir oy muddatga 5 mln so‘m qarz berdi va tilxat oldi. Pulni qaytarish bo‘yicha A. kim?",
+       "c": 0,
+       "e": "Qarz bergan A. pulni qaytarishni talab qilish huquqiga ega. B. esa uni muddatida qaytarishga burchli.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. mashinasini avtoservisda ta’mirlatdi, usta ishni sifatli tugatdi, ammo A. haqni hali to‘lamagan. Haq to‘lash bo‘yicha A. kim?",
+       "c": 1,
+       "e": "Ish bajarilgach, A. kelishilgan haqni to‘lashga burchli. Avtoservis esa to‘lovni talab qilishga haqli.",
+       "s": "FK 234-m."
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Ko‘p sub’ektli majburiyat: tavsif ↔ atama",
+     "pairs": [
+      [
+       "Bir necha kreditor, har biri to‘liq ijroni talab qila oladi",
+       "Faol solidarlik"
+      ],
+      [
+       "Bir necha qarzdor, har biri qarz uchun to‘liq javob beradi",
+       "Passiv solidarlik"
+      ],
+      [
+       "Ikkala tomonda bir necha shaxs, hammasi solidar bog‘langan",
+       "Aralash solidarlik"
+      ],
+      [
+       "Har bir qarzdor faqat o‘z hissasi doirasida javob beradi",
+       "Ulushli majburiyat"
+      ]
+     ],
+     "e": "Solidarlik kreditor tomonida, qarzdor tomonida yoki ikkala tomonda bo‘lishi mumkin. Ulushli majburiyatda esa har bir ishtirokchi o‘z ulushi bilan cheklanadi.",
+     "s": ""
+    },
+    {
+     "title": "Majburiyatni bajarish: vaziyat ↔ atama",
+     "pairs": [
+      [
+       "Xaridor oldindan to‘lamagani uchun sotuvchi tovarni bermay turdi",
+       "Qarshi bajarish"
+      ],
+      [
+       "Kreditor kelishilgan kuni tovarni qabul qilishga kelmadi",
+       "Kreditorning muddatni o‘tkazib yuborishi"
+      ],
+      [
+       "Qarzdor tovarni kelishilgan kundan bir oy kechikib yetkazdi",
+       "Qarzdorning muddatni o‘tkazib yuborishi"
+      ],
+      [
+       "Yetmagan to‘lov avval xarajat, so‘ng foiz, keyin asosiy qarzga",
+       "Talablarni so‘ndirish navbati"
+      ]
+     ],
+     "e": "O‘zaro majburiyatda ijrolar bir-biriga qarshi turadi. Muddatni o‘tkazib yuborish qarzdor tomonida ham, kreditor tomonida ham bo‘lishi mumkin. Pul yetmasa, avval xarajat, so‘ng foiz, keyin asosiy qarz so‘ndiriladi.",
+     "s": "FK 248-m.; FK 337-m."
+    }
+   ],
+   "duel": [
+    {
+     "q": "Qarzdor solidar kreditorlardan biriga ijroni to‘liq topshirdi. Qolgan kreditorlarga nisbatan u qanday holatda bo‘ladi?",
+     "o": [
+      "Majburiyatdan to‘liq ozod bo‘ladi",
+      "Har biriga yana to‘liq to‘laydi",
+      "Ularga ulushlarini alohida to‘laydi",
+      "Faqat sud qarori bilan ozod bo‘ladi"
+     ],
+     "c": 0,
+     "e": "Solidar kreditorlardan biriga to‘liq ijro qilinishi qarzdorni qolgan kreditorlar oldidagi majburiyatdan ham ozod qiladi.",
+     "s": "FK 255-m. 3-q."
+    },
+    {
+     "q": "Kreditor solidar qarzdorlardan biridan qarzning faqat bir qismini undira oldi. Qoldiq bo‘yicha u nima qila oladi?",
+     "o": [
+      "Qolgan qarzdorlardan talab qiladi",
+      "Qoldiqni talab qilish huquqini yo‘qotadi",
+      "Faqat o‘sha qarzdordan talab qiladi",
+      "Qoldiqni faqat kafildan undiradi"
+     ],
+     "c": 0,
+     "e": "Qarz to‘liq to‘lanmaguncha solidar qarzdorlar majburiyatda qoladi. Kreditor olinmagan qismni ularning istalganidan talab qila oladi.",
+     "s": "FK 252-m. 2-q."
+    },
+    {
+     "q": "Ko‘p qarzdorli majburiyatda solidarlik, umumiy qoidaga ko‘ra, qachon vujudga keladi?",
+     "o": [
+      "Shartnoma yoki qonunda nazarda tutilsa",
+      "Qarzdorlar o‘zaro qarindosh bo‘lsa",
+      "Qarz summasi juda katta bo‘lsa",
+      "Kreditor buni bir tomonlama talab qilsa"
+     ],
+     "c": 0,
+     "e": "Ko‘p qarzdorli majburiyat, qonun yoki shartnomada boshqacha tartib belgilanmagan bo‘lsa, ulushli bo‘ladi. Solidarlik shu manbalarda nazarda tutilgan hollarda vujudga keladi.",
+     "s": "FK 251-m."
+    },
+    {
+     "q": "Solidar qarzdor kreditor talabiga qarshi qanday e’tirozni bildirishga haqli emas?",
+     "o": [
+      "Boshqa qarzdorlar munosabatiga oid",
+      "Majburiyat haqiqiy emasligiga oid",
+      "Da’vo muddati o‘tganiga oid",
+      "Qarz to‘lanib bo‘linganiga oid"
+     ],
+     "c": 0,
+     "e": "Solidar qarzdor umumiy majburiyatdan yoki o‘zi bilan kreditor o‘rtasidagi munosabatdan kelib chiqadigan e’tirozlarni bildiradi. Boshqa qarzdorlarning e’tirozlarini bildira olmaydi.",
+     "s": "FK 253-m."
+    },
+    {
+     "q": "Solidar kreditorlardan biri qarzdordan to‘liq ijroni oldi. U qolgan kreditorlar oldida qanday burchga ega?",
+     "o": [
+      "Ularga tegishli ulushni qoplashga",
+      "Hech qanday burchi yo‘q",
+      "Olinganni qarzdorga qaytarishga",
+      "Faqat sud qarori bilan qoplashga"
+     ],
+     "c": 0,
+     "e": "Ijroni olgan solidar kreditor, o‘zaro munosabatlardan boshqacha kelib chiqmasa, qolgan kreditorlarga ularga tegishli ulushni teng hissada qoplashi shart.",
+     "s": "FK 255-m. 4-q."
+    },
+    {
+     "q": "Majburiyatni bajarish muddati ma’lum davr bilan belgilangan. Qarzdor uni qachon bajarishi mumkin?",
+     "o": [
+      "Shu davrning istalgan paytida",
+      "Faqat davrning birinchi kunida",
+      "Faqat davrning oxirgi kunida",
+      "Kreditor alohida ko‘rsatgan kunda"
+     ],
+     "c": 0,
+     "e": "Majburiyatda bajarish davri belgilangan bo‘lsa, qarzdor uni shu davr ichidagi istalgan paytda bajarishga haqli.",
+     "s": ""
+    },
+    {
+     "q": "Qarz to‘langach, kreditor qarz hujjatini qaytara olmaydi. U beradigan tilxatda nima ko‘rsatilishi kerak?",
+     "o": [
+      "Hujjatni qaytarish imkoni yo‘qligi",
+      "Qarzning qolgan qismi miqdori",
+      "Qarzdorning yashash manzili",
+      "Guvoh bo‘lgan notarius ismi"
+     ],
+     "c": 0,
+     "e": "Qarz hujjati qarzdorga qaytariladi. Buning iloji bo‘lmasa, kreditor bu holatni o‘zi beradigan tilxatda ko‘rsatishi shart.",
+     "s": "FK 257-m. 2-q."
+    },
+    {
+     "q": "Qarzdor majburiyatni shartlarga to‘la muvofiq bajardi. Majburiyatning o‘zi bilan nima sodir bo‘ladi?",
+     "o": [
+      "Bekor bo‘ladi",
+      "To‘xtatib turiladi",
+      "Yangilanadi",
+      "Uchinchi shaxsga o‘tadi"
+     ],
+     "c": 0,
+     "e": "Lozim darajada bajarish majburiyatni bekor qiladi. Kreditor talab qilish huquqini, qarzdor esa o‘z burchini yo‘qotadi.",
+     "s": "FK 341-m."
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Majburiyat huquqiy munosabati qanday shaxslar o‘rtasida vujudga keladi?",
+     "o": [
+      "Aniq belgilangan shaxslar",
+      "Shaxslarning noaniq doirasi",
+      "Faqat davlat organlari",
+      "Faqat yuridik shaxslar"
+     ],
+     "e": "Majburiyat nisbiy munosabat: kreditor faqat muayyan qarzdordan talab qiladi. Mulk huquqi esa absolyut, u barcha shaxslarga qarshi turadi.",
+     "s": ""
+    },
+    {
+     "q": "Qarzdor solidar kreditorlardan biriga ijroni to‘liq bajarsa, qolgan kreditorlar oldida nima bo‘ladi?",
+     "o": [
+      "Burchidan ozod bo‘ladi",
+      "Ularga ham to‘liq to‘lashi shart",
+      "Ularga ulushini qayta to‘laydi",
+      "Faqat sud qarori bilan ozod bo‘ladi"
+     ],
+     "e": "Solidar kreditorlardan biriga to‘liq ijro qarzdorni qolganlar oldida ham ozod qiladi. Ijroni olgan kreditor esa boshqalarga ularning ulushini beradi.",
+     "s": "FK 255-m. 3-q."
+    },
+    {
+     "q": "Qarz summasi topshirilgach, qarz shartnomasidan qanday majburiyat kelib chiqadi?",
+     "o": [
+      "Bir tomonlama",
+      "O‘zaro",
+      "Muqobil",
+      "Fakultativ"
+     ],
+     "e": "Pul berilgach qarz beruvchida faqat talab huquqi qoladi. Qarz oluvchida esa faqat qaytarish burchi bo‘ladi. Shu bois majburiyat bir tomonlama hisoblanadi.",
+     "s": ""
+    },
+    {
+     "q": "Kreditor ijroni qabul qilmagani uchun majburiyat kechiksa, qarzdor muddatni o‘tkazgan hisoblanadimi?",
+     "o": [
+      "Yo‘q, hisoblanmaydi",
+      "Ha, har doim hisoblanadi",
+      "Faqat pul majburiyatida",
+      "Faqat sud shunday topsa"
+     ],
+     "e": "Ijro kreditorning muddatni o‘tkazishi sababli kechiksa, qarzdor muddatni o‘tkazgan deb hisoblanmaydi va buning uchun javob bermaydi.",
+     "s": "FK 337-m.; FK 338-m."
+    },
+    {
+     "q": "Sana va davrdan tashqari bajarish muddati qanday voqea ko‘rsatilishi bilan belgilanishi mumkin?",
+     "o": [
+      "Muqarrar sodir bo‘ladigan",
+      "Sodir bo‘lishi noaniq",
+      "Bir tarafning xohishiga bog‘liq",
+      "Faqat sud belgilagan"
+     ],
+     "e": "Muddat kalendar sana, vaqt davri yoki muqarrar sodir bo‘ladigan voqea bilan belgilanadi. Ro‘y berishi noaniq voqea muddat emas, shart hisoblanadi.",
+     "s": "FK 145-m. 2-q."
+    },
+    {
+     "q": "Qonun va shartnomada solidarlik nazarda tutilmasa, bir necha qarzdor kreditor oldida qanday javob beradi?",
+     "o": [
+      "Teng ulushlarda",
+      "Solidar",
+      "Subsidiar",
+      "Navbatma-navbat"
+     ],
+     "e": "Qonun yoki shartnomadan boshqacha tartib anglashilmasa, har bir qarzdor majburiyatni boshqalar bilan teng ulushlarda bajaradi.",
+     "s": "FK 251-m."
+    },
+    {
+     "q": "Turga xos belgilar bilan aniqlangan ashyoni berish majburiyatida qarzdor nimani topshiradi?",
+     "o": [
+      "Shu turdagi talabga mos ashyoni",
+      "Faqat aniq bitta nusxani",
+      "Uning pul qiymatini",
+      "Kreditor tanlagan boshqa ashyoni"
+     ],
+     "e": "Turga xos ashyo son, o‘lchov yoki og‘irlik bilan aniqlanadi va almashtiriladi. Qarzdor kelishilgan sifat va miqdordagi shunday ashyoni beradi.",
+     "s": ""
+    },
+    {
+     "q": "Majburiyat unda taraf bo‘lmagan shaxs uchun qachon huquq vujudga keltirishi mumkin?",
+     "o": [
+      "Qonun yoki kelishuvda nazarda tutilsa",
+      "Hech qachon, bu taqiqlangan",
+      "Har doim, taraflar roziligisiz",
+      "Faqat sud qarori bilan belgilansa"
+     ],
+     "e": "Majburiyat uchinchi shaxslarga burch yuklamaydi. Biroq qonun yoki taraflar kelishuvida nazarda tutilgan hollarda u ular uchun huquq yaratishi mumkin.",
+     "s": "FK 235-m. 5-q."
+    },
+    {
+     "q": "Muqobil majburiyatda tanlov amalga oshirilgach, majburiyat qanday tusga kiradi?",
+     "o": [
+      "Bir predmetli oddiy majburiyat",
+      "Fakultativ majburiyat",
+      "Subsidiar majburiyat",
+      "Solidar majburiyat"
+     ],
+     "e": "Tanlov qilingach, ikki predmetdan faqat biri qoladi. Qarzdor endi faqat tanlangan harakatni bajarishga burchli bo‘ladi.",
+     "s": ""
+    },
+    {
+     "q": "Zarar yetkazish yoki asossiz boyishdan kelib chiqadigan majburiyatlar qaysi guruhga kiradi?",
+     "o": [
+      "Shartnomadan tashqari",
+      "Shartnomaviy",
+      "Fakultativ",
+      "Muqobil"
+     ],
+     "e": "Bu majburiyatlar kelishuvdan emas, qonunda ko‘rsatilgan faktlardan vujudga keladi. Shu sababli ular shartnomadan tashqari majburiyatlardir.",
+     "s": "FK 234-m."
+    }
+   ],
+   "juft": [
+    {
+     "title": "Majburiyat tarkibi: tavsif ↔ element",
+     "pairs": [
+      [
+       "Kreditor huquqi va qarzdor burchi yig‘indisi",
+       "Mazmuni"
+      ],
+      [
+       "Qarzdor bajarishi lozim bo‘lgan harakat",
+       "Ob’ekti"
+      ],
+      [
+       "Munosabatda ishtirok etuvchi kreditor va qarzdor",
+       "Sub’ektlari"
+      ]
+     ]
+    },
+    {
+     "title": "Bajarish muddati: shart ↔ belgilash usuli",
+     "pairs": [
+      [
+       "«Ko‘zalar 2027-yil 1-martda topshiriladi»",
+       "Kalendar sana"
+      ],
+      [
+       "«Ish shartnomadan so‘ng 30 kun ichida bajariladi»",
+       "Vaqt davri"
+      ],
+      [
+       "«Qarz kreditor so‘ragan paytda qaytariladi»",
+       "Talab qilib olish payti"
+      ]
+     ]
+    },
+    {
+     "title": "Ijro xususiyati: vaziyat ↔ atama",
+     "pairs": [
+      [
+       "Muzey zalidagi aynan 17-raqamli ko‘zani berish",
+       "Individual belgili ashyo"
+      ],
+      [
+       "Istalgan 10 qop birinchi nav unni yetkazish",
+       "Turga xos belgili ashyo"
+      ],
+      [
+       "Mashhur rassom buyurtmachi portretini chizadi",
+       "Shaxsan bajarish"
+      ]
+     ]
+    },
+    {
+     "title": "Kechikish: vaziyat ↔ atama",
+     "pairs": [
+      [
+       "Yetkazib beruvchi kelishilgan kunda tovarni bermadi",
+       "Qarzdorning kechikishi"
+      ],
+      [
+       "Xaridor kelishilgan kunda tovarni qabul qilmadi",
+       "Kreditorning kechikishi"
+      ],
+      [
+       "Tovar kelishilgan kunda to‘liq topshirildi",
+       "O‘z vaqtida bajarish"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Aksessor majburiyat",
+     "b": "Asosiy burchga tobe holda mavjud qo‘shimcha burch",
+     "s": ""
+    },
+    {
+     "a": "Qarshi bajarish",
+     "b": "Bir taraf ijrosi ikkinchisi ijrosiga bog‘liq bo‘lishi",
+     "s": "FK 256-m. 1-q."
+    },
+    {
+     "a": "Bajarish muddati",
+     "b": "Ijro amalga oshirilishi lozim bo‘lgan payt yoki davr",
+     "s": ""
+    },
+    {
+     "a": "Bajarish joyi",
+     "b": "Qarzdor ijroni amalga oshirishi lozim bo‘lgan manzil",
+     "s": ""
+    },
+    {
+     "a": "Ulushli majburiyat",
+     "b": "Har qarzdor faqat o‘z hissasi bo‘yicha javob beradigan aloqa",
+     "s": "FK 251-m."
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda qarzdor (A.) zimmasidagi burch nimadan iborat?",
+     "cats": [
+      "Mol-mulk berish",
+      "Ish bajarish",
+      "Pul to‘lash",
+      "Harakatdan tiyilish"
+     ],
+     "cards": [
+      {
+       "t": "A. bozorda sotgan sigirini ertasi kuni xaridorning hovlisiga olib borib berishga kelishdi.",
+       "c": 0,
+       "e": "Sotilgan ashyoni xaridorga topshirish mol-mulk berish burchidir. Bunda qarzdor ashyoni kreditor egaligiga o‘tkazadi.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. ombordagi 20 tonna sementni qurilish firmasiga topshirishi lozim.",
+       "c": 0,
+       "e": "Turga xos ashyoni muayyan miqdorda yetkazish ham mol-mulk berish burchiga kiradi. Qarzdor tegishli sementni kreditor ixtiyoriga o‘tkazadi.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. muzeydan vaqtincha olgan qadimiy gilamni muddat tugagach qaytarishi kerak.",
+       "c": 0,
+       "e": "Foydalanishga olingan ashyoni qaytarish ham mol-mulk berish shaklidir. Bunda ashyo uning egasiga qayta topshiriladi.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. buyurtmachiga sopol plitkadan hammom devorini terib berishni o‘z zimmasiga oldi.",
+       "c": 1,
+       "e": "Bunda qarzdor moddiy natija yaratadigan ishni bajarishi lozim. Shuning uchun burch ish bajarishdan iborat.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. fermerning yeriga quduq qazib berishga kelishdi.",
+       "c": 1,
+       "e": "Quduq qazish natijasi gavdalanadigan mehnat jarayonidir. Bu ish bajarish burchini tashkil etadi.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. olgan qarzini 1-dekabrgacha 5 mln so‘m qilib qaytarishi lozim.",
+       "c": 2,
+       "e": "Qarz summasini qaytarish pul majburiyatidir. Qarzdor kreditorga muayyan pul miqdorini berishga burchli.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. yo‘l hodisasida shikastlangan yo‘lovchining davolanish xarajatini qoplashi kerak.",
+       "c": 2,
+       "e": "Zararni qoplash majburiyati pul shaklida bajariladi. Uning asosi shartnoma emas, zarar yetkazish faktidir.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. kvartira ijarasi uchun egasiga har oy 3 mln so‘m o‘tkazib turishi kerak.",
+       "c": 2,
+       "e": "Ijara haqini davriy ravishda o‘tkazish ijarachining pul to‘lash burchidir.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. sobiq ish beruvchisining tijorat sirini hech kimga oshkor qilmaslikni zimmasiga oldi.",
+       "c": 3,
+       "e": "Bunda qarzdorning burchi faol harakatda emas, balki muayyan harakatni qilmaslikda ifodalanadi.",
+       "s": "FK 234-m."
+      },
+      {
+       "t": "A. qo‘shnisi bilan uning derazasi oldiga baland devor qurmaslik haqida shartnoma tuzdi.",
+       "c": 3,
+       "e": "Qarzdor kelishuvga ko‘ra muayyan harakatdan o‘zini tiyishi shart. Bu majburiyatning passiv mazmunidir.",
+       "s": "FK 234-m."
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Majburiyat huquqiy munosabatini mulk huquqidan ajratib turadigan asosiy belgi qaysi?",
+    "o": [
+     "Burchli shaxs sifatida cheksiz doiradagi har kim qatnashadi",
+     "Faqat ko‘chmas mulkka nisbatan vujudga keladi",
+     "Huquq va burch aniq belgilangan shaxslarni bog‘laydi",
+     "Faqat davlat ro‘yxatidan o‘tgach kuchga kiradi"
+    ],
+    "c": 2,
+    "e": "Majburiyat nisbiy munosabat: kreditor talabini faqat aniq qarzdorga qaratadi. Mulk huquqi esa mutlaq — unga hamma rioya qilishi shart.",
+    "s": "FK 234-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Begona mol-mulkka zarar yetkazish natijasida vujudga kelgan majburiyat qaysi guruhga kiradi?",
+    "o": [
+     "Shartnomadan tashqari majburiyat",
+     "Shartnomaviy majburiyat",
+     "Muqobil majburiyat",
+     "Fakultativ majburiyat"
+    ],
+    "c": 0,
+    "e": "Zarar yetkazish (delikt) taraflar kelishuvsiz, qonun kuchi bilan majburiyat keltirib chiqaradi, shu bois u shartnomadan tashqari majburiyatlar qatoriga kiradi.",
+    "s": "FK 234-m.",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Majburiyatni lozim darajada bajarish uning sub’ekt, predmet, muddat, joy va usul jihatidan to‘g‘ri amalga oshirilishini anglatadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Lozim darajada bajarish majburiyat shartlari va qonun talablariga barcha jihatdan muvofiq ijroni talab qiladi: kim, nimani, qachon, qayerda va qanday bajaradi.",
+    "s": "FK 236-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Majburiyat huquqiy munosabati qaysi elementlardan tarkib topadi?",
+    "o": [
+     "Gipoteza, dispozitsiya va sanksiya",
+     "Taklif, aksept va bitim shakli",
+     "Ob’ekt, ob’ektiv tomon va sub’ektiv tomon",
+     "Sub’ekt, ob’ekt va mazmun"
+    ],
+    "c": 3,
+    "e": "Har qanday huquqiy munosabat kabi majburiyatda ham sub’ektlar (kreditor, qarzdor), ob’ekt va mazmun (huquq va burchlar) bor. Gipoteza va dispozitsiya — norma tuzilmasi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Majburiyatda bajarish muddati ko‘rsatilmagan va uni aniqlash imkonini beruvchi shartlar ham bo‘lmasa, u qachon bajarilishi lozim?",
+    "o": [
+     "Majburiyat vujudga kelgan kunning o‘zida",
+     "Kreditor talabidan so‘ng yetti kun ichida",
+     "Majburiyat vujudga kelgach bir yil ichida",
+     "Faqat sud belgilagan muddatda"
+    ],
+    "c": 1,
+    "e": "Muddat ko‘rsatilmagan bo‘lsa, kreditor ijroni har qachon talab qila oladi; darhol bajarish anglashilmasa, qarzdor talab qilingan kundan boshlab yetti kun ichida bajaradi.",
+    "s": "FK 242-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Majburiyatni bajarish joyi qonun yoki shartnomada belgilanmagan bo‘lsa, u ish muomalasi odatlari yoki majburiyat mohiyatidan aniqlanishi mumkin.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Bajarish joyi avvalo qonun yoki shartnoma bilan, ular bo‘lmasa — ish muomalasi odatlari yoki majburiyat mohiyatidan, shunda ham aniqlanmasa — qonundagi zaxira qoidalar bo‘yicha belgilanadi.",
+    "s": "FK 246-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Ulushli majburiyatda qarzdorlardan biri o‘z ulushini to‘liq to‘ladi. Kreditor undan boshqa qarzdorlarning ulushini ham talab qila oladimi?",
+    "o": [
+     "Ha, qarzdorlar o‘zaro kafil hisoblanadi",
+     "Ha, agar qolganlar to‘lovga qodir bo‘lmasa",
+     "Yo‘q, u faqat o‘z ulushi doirasida javob beradi",
+     "Yo‘q, ammo u yarim summani to‘lashi shart"
+    ],
+    "c": 2,
+    "e": "Ulushli majburiyatda har bir qarzdor faqat o‘z ulushini bajaradi. To‘liq ijroni qarzdorlardan istalganidan talab qilish solidar majburiyatga xos.",
+    "s": "FK 251-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Pul majburiyati bo‘yicha kreditor bajarish vaqtigacha yashash joyini o‘zgartirib, bu haqda qarzdorga xabar berdi. Majburiyat qayerda bajariladi?",
+    "o": [
+     "Kreditorning yangi yashash joyida, qo‘shimcha xarajatlar uning hisobidan",
+     "Kreditorning eski yashash joyida, hech qanday qo‘shimcha xarajatsiz",
+     "Kreditorning yangi yashash joyida, qo‘shimcha xarajatlar qarzdor hisobidan",
+     "Qarzdorning yashash joyida, kreditor pulni o‘zi kelib oladi"
+    ],
+    "c": 0,
+    "e": "Xabardor qilingan qarzdor yangi joyda to‘laydi, ammo bajarish joyi o‘zgarishi bilan bog‘liq xarajatlarni kreditor qoplaydi.",
+    "s": "FK 246-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Majburiyatda ham kreditor, ham qarzdor tomonida bir necha shaxs qatnashsa, bunday ko‘plik qanday ataladi?",
+    "o": [
+     "Faol (aktiv) ko‘plik",
+     "Passiv ko‘plik",
+     "Subsidiar ko‘plik",
+     "Aralash ko‘plik"
+    ],
+    "c": 3,
+    "e": "Bir necha kreditor — faol, bir necha qarzdor — passiv ko‘plik. Ikkala tomonda ham bir necha shaxs bo‘lsa, aralash ko‘plik deyiladi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Bajarish kuni aniq belgilangan majburiyatni qarzdor shu kundan keyin oqilona muddat ichida bajarsa, muddat buzilmagan hisoblanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Kun belgilangan bo‘lsa, majburiyat aynan o‘sha kuni bajarilishi kerak. Yetti kunlik muddat faqat bajarish muddati ko‘rsatilmagan majburiyatga, kreditor talab qilganda qo‘llanadi.",
+    "s": "FK 242-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Tovar topshirish majburiyatida joy belgilanmagan, tashish ham nazarda tutilmagan. Majburiyat vujudga kelganda tovar saqlanayotgan ombor kreditorga ma’lum edi. Tovar qayerda topshiriladi?",
+    "o": [
+     "Kreditorning yashash joyida",
+     "Tovar saqlanayotgan omborda",
+     "Qarzdorning yashash joyida",
+     "Shartnoma imzolangan joyda"
+    ],
+    "c": 1,
+    "e": "Tashish nazarda tutilmagan tovar, uning tayyorlanadigan yoki saqlanadigan joyi majburiyat vujudga kelganda kreditorga ma’lum bo‘lsa, o‘sha joyda topshiriladi.",
+    "s": "FK 246-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "Kreditor lozim darajada taklif qilingan ijroni asossiz ravishda qabul qilmadi. Uning bu holati qanday ataladi?",
+    "o": [
+     "Qarzdorning muddatni o‘tkazib yuborishi",
+     "Majburiyatni yangilash (novatsiya)",
+     "Kreditorning muddatni o‘tkazib yuborishi",
+     "Talabdan voz kechish"
+    ],
+    "c": 2,
+    "e": "Kreditor lozim ijroni qabul qilmasa yoki qarzdor bajarishi uchun zarur harakatlarni qilmasa, kreditor muddatni o‘tkazib yuborgan hisoblanadi va oqibatlar uning zimmasiga tushadi.",
+    "s": "FK 337-m. 3-q.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "To‘langan summa pul majburiyatini to‘liq qoplashga yetmasa, kelishuv bo‘lmaganda, u avvalo asosiy qarzni qoplashga yo‘naltiriladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Kelishuv bo‘lmasa, avval kreditorning ijroni olish bilan bog‘liq xarajatlari, so‘ng foizlar, qolgan qismi bilan esa asosiy qarz qoplanadi.",
+    "s": "FK 248-m. 1-q.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "A., B. va V. kreditor oldida solidar javobgar bo‘lib, 9 mln so‘m qarzdor edi; ularning o‘zaro ulushlari teng. A. qarzni to‘liq to‘ladi. Keyin ma’lum bo‘ldiki, V. to‘lovga qodir emas va o‘z ulushini A.ga qaytara olmaydi. A. B.dan qancha summani talab qilishga haqli?",
+    "o": [
+     "3 mln so‘m",
+     "4,5 mln so‘m",
+     "6 mln so‘m",
+     "9 mln so‘m"
+    ],
+    "c": 1,
+    "e": "A. o‘z ulushini chegirib regress talab qiladi. V. to‘lamagan 3 mln teng ravishda A. va B. zimmasiga tushadi: B. 3 mln + 1,5 mln = 4,5 mln to‘laydi.",
+    "s": "FK 254-m. 2-q.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Ikki aka-uka ota-onasidan qolgan otni qo‘shni fermerga sotdi va uni topshirish bo‘yicha solidar javob berishini shartnomada yozib qo‘ydi. Kenja uka otni berishdan bosh tortdi. Fermer akadan otni to‘liq topshirishni talab qila oladimi?",
+    "o": [
+     "Yo‘q, aka faqat o‘z ulushi — otning yarmiga javob beradi",
+     "Yo‘q, avval kenja ukadan undirish choralari ko‘rilishi kerak",
+     "Yo‘q, bunday shartnoma bajarilmas deb bekor bo‘ladi",
+     "Ha, shartnomada solidar burch belgilangan"
+    ],
+    "c": 3,
+    "e": "Solidar majburiyatda kreditor qarzdorlarning hammasidan ham, istalgan biridan ham to‘liq yoki qisman ijroni talab qilishga haqli; avval boshqasidan undirish shart emas.",
+    "s": "FK 252-m. 1-q.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+   "chars": [
+    {
+     "kod": "M.R.",
+     "ism": "Malika Rahimova",
+     "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Bahodir To‘rayev",
+     "rol": "Sobiq sudya, M.R.ning ustozi"
+    },
+    {
+     "kod": "N.Q.",
+     "ism": "Nodira Qosimova",
+     "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+    },
+    {
+     "kod": "D.A.",
+     "ism": "Dilshod Aliyev",
+     "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+    },
+    {
+     "kod": "S.O.",
+     "ism": "Sardor Odilov",
+     "rol": "Tuman hokimligi xodimi"
+    },
+    {
+     "kod": "J.K.",
+     "ism": "Javlon Karimov",
+     "rol": "Bloger, savdo sharhlovchisi"
+    }
+   ],
+   "nom": "11-bob. Muzey to‘lamagan qarz (davomi)",
+   "intro": "M.R. daftarni chiroq ostida sahifama-sahifa ko‘zdan kechirdi: barcha «berildi» yozuvlari bir xil siyohda, go‘yo bir kunda qo‘yilganga o‘xshardi. B.T. ko‘zoynagini taqib: «Pul kimning qo‘liga borgan bo‘lsa, haqiqat o‘sha yerdan boshlanadi», dedi. D.A. otasining ismini ko‘rib rangi o‘chdi va bu haqda hech narsa bilmasligini aytdi. N.Q. esa indamay boboning eski xatlari solingan qutichani stolga qo‘ydi.",
+   "outro": "Quticha tubidan chiqqan sarg‘aygan konvertda boboning qo‘li bilan yozilgan bitta ism bor edi — lekin bu D.A.ning otasi emas, butunlay boshqa odamning ismi edi.",
+   "qs": [
+    {
+     "q": "Daftardan ma’lum bo‘ldi: D.A.ning otasi na bobodan vakolat, na muzey bilan kelishuvga ega bo‘lmay, pulni olib ketgan. Muzeyning undan pulni qaytarishni talab qilish huquqi nimadan kelib chiqadi?",
+     "o": [
+      "Asossiz boylik orttirishdan",
+      "Muzey bilan tuzilgan shartnomadan",
+      "Zarar yetkazishdan (delikt)",
+      "Bir tomonlama bitimdan"
+     ],
+     "e": "Qonuniy asossiz o‘zganing mol-mulkini olish majburiyatning alohida asosi — asossiz boylik orttirishdir; olgan shaxs uni qaytarishga burchli.",
+     "s": "FK 234-m."
+    },
+    {
+     "q": "Muzey bobo merosxo‘rlari bilan kelishuv imzoladi: ular qolgan haqni solidar tarzda talab qiladi. N.Q.ning akasi hali da’vo qilmagan. Muzey qarzni to‘liq kimga to‘lashga haqli?",
+     "o": [
+      "Merosxo‘rlardan istalgan biriga",
+      "Faqat ikkala merosxo‘rga birgalikda",
+      "Faqat yoshi kattaroq merosxo‘rga",
+      "Faqat notarius depozitiga"
+     ],
+     "e": "Solidar talabda ijroni kreditorlardan biriga to‘liq bajarish qarzdorni qolgan kreditorlar oldidagi majburiyatdan ham ozod qiladi.",
+     "s": "FK 255-m. 3-q."
+    },
+    {
+     "q": "Muzey direktori: «Pulni g‘aznachi noto‘g‘ri bergan, merosxo‘rlar undan undirsin», dedi. Merosxo‘rlar oldidagi to‘lov majburiyati bo‘yicha kim javob beradi?",
+     "o": [
+      "Muzey — o‘z xodimi harakatlari uchun",
+      "G‘aznachi — shaxsan o‘zi",
+      "D.A. — otasining merosxo‘ri sifatida",
+      "Muzey va g‘aznachi teng ulushda"
+     ],
+     "e": "Majburiyat tarafi — muzey. Ijroni topshirgan xodimning harakatlari qarzdorning harakati hisoblanadi; muzey keyin g‘aznachiga regress qilishi mumkin.",
+     "s": ""
+    },
+    {
+     "q": "Daftarda «berildi» yozuvi bor, ammo bobo yoki uning vakili pulni olgani haqida tilxat yo‘q. Sudda to‘lov amalga oshirilganini kim isbotlashi lozim?",
+     "o": [
+      "Muzey — qarzdor sifatida",
+      "Merosxo‘rlar — kreditor sifatida",
+      "S.O. — daftarni topgan shaxs",
+      "Sud o‘z tashabbusi bilan"
+     ],
+     "e": "Majburiyat bajarilganini qarzdor isbotlaydi; ijroni kreditor yoki vakolatli shaxs olganini tasdiqlovchi dalil bo‘lmasa, qarz saqlanib qoladi.",
+     "s": "FK 240-m."
+    },
+    {
+     "q": "B.T. so‘radi: «Agar bobo muzeyga yozma ravishda qolgan haqni D.A.ning otasiga berishni so‘ragan bo‘lsa-chi?» Bu holda muzeyning to‘lovi qanday baholanadi?",
+     "o": [
+      "Lozim shaxsga qilingan ijro deb",
+      "Begona shaxsga qilingan ijro deb",
+      "Faqat yarmi bajarilgan deb",
+      "Notarius tasdiqlamasa haqiqiy emas deb"
+     ],
+     "e": "Ijro kreditorga yoki u vakolat bergan shaxsga topshirilsa, lozim darajada bajarilgan hisoblanadi; boboning yozma topshirig‘i shunday vakolat bo‘lardi.",
+     "s": "FK 240-m."
+    },
+    {
+     "q": "Bobo muzeydan haqini ololmay vafot etdi. Muzeyga nisbatan pul talab qilish huquqi bilan nima sodir bo‘ladi?",
+     "o": [
+      "Merosxo‘rlarga meros tarkibida o‘tadi",
+      "Kreditor vafoti bilan bekor bo‘ladi",
+      "Davlat daromadiga o‘tadi",
+      "Muzey ixtiyorida qoladi"
+     ],
+     "e": "Pul talabi kreditor shaxsi bilan uzviy bog‘liq emas, shu bois meros tarkibiga kiradi va merosxo‘rlarga universal vorislik tartibida o‘tadi.",
+     "s": ""
+    },
+    {
+     "q": "Bobo bilan shartnomada haq shartli birliklarda belgilangan va to‘lov kunidagi rasmiy kurs bo‘yicha hisoblanishi yozilgan. Muzey merosxo‘rlarga qanday to‘laydi?",
+     "o": [
+      "So‘mda, to‘lov kunidagi kurs bo‘yicha",
+      "Shartli birlikning o‘zida",
+      "Chet el valyutasida, naqd",
+      "So‘mda, shartnoma kunidagi kurs bilan"
+     ],
+     "e": "Pul majburiyati shartli birliklarda ifodalanishi mumkin, ammo so‘mda to‘lanadi; summa kelishilgan kun — to‘lov kunidagi rasmiy kurs bo‘yicha aniqlanadi.",
+     "s": "FK 245-m. 1-q."
+    },
+    {
+     "q": "Merosxo‘rlar asosiy qarz, foizlar va undirish xarajatlarini talab qilmoqda. Muzey yetarli bo‘lmagan summa o‘tkazdi, qoplash navbati kelishilmagan. Summa birinchi navbatda nimani qoplaydi?",
+     "o": [
+      "Undirish xarajatlarini",
+      "Asosiy qarzni",
+      "Foizlarni",
+      "Uchala talabni teng ulushda"
+     ],
+     "e": "Kelishuv bo‘lmasa, yetarli bo‘lmagan to‘lov avval kreditorning ijroni olish bo‘yicha chiqimlarini, so‘ng foizlarni, qolgani asosiy qarzni qoplaydi.",
+     "s": "FK 248-m. 1-q."
+    },
+    {
+     "q": "Muzey hujjatida qolgan haq «g‘aznaga mablag‘ tushganda» to‘lanishi yozilgan. Bu shart majburiyat muddati sifatida qanday baholanadi?",
+     "o": [
+      "Muddat belgilanmagan hisoblanadi",
+      "Aniq kalendar sana hisoblanadi",
+      "Davr bilan belgilangan muddat",
+      "Kreditor tanlaydigan muddat"
+     ],
+     "e": "Muddat sana, davr yoki muqarrar sodir bo‘ladigan voqea bilan belgilanadi. Mablag‘ tushishi muqarrar emas, shuning uchun muddat belgilanmagan deb qaraladi.",
+     "s": "FK 145-m. 2-q.; FK 242-m."
+    },
+    {
+     "q": "N.Q. ustaxonasini boshqa shaharga ko‘chirdi va bu haqda «Bozorchi»ni yozma xabardor qildi. Platforma ko‘zalar haqini qayerda to‘laydi va qo‘shimcha xarajat kimga tushadi?",
+     "o": [
+      "Yangi joyda, xarajat N.Q. hisobidan",
+      "Eski joyda, xarajat platforma hisobidan",
+      "Platforma joyida, xarajat N.Q. hisobidan",
+      "Yangi joyda, xarajat platforma hisobidan"
+     ],
+     "e": "Kreditor joyini o‘zgartirib, qarzdorni xabardor qilgan bo‘lsa, pul majburiyati yangi joyda bajariladi; ijro bilan bog‘liq qo‘shimcha xarajatlar kreditor zimmasida.",
+     "s": "FK 246-m."
+    },
+    {
+     "q": "N.Q. va «Bozorchi» shartnomasida: «Har bir taraf 30 kun oldin ogohlantirib, bajarishdan voz kechishi mumkin», deyilgan. Ikkala taraf tadbirkor. D.A. shu bandga tayandi. Bu qanday baholanadi?",
+     "o": [
+      "Shartnomada nazarda tutilgani uchun joiz",
+      "Har qanday holda taqiqlangan bosh tortish",
+      "Faqat sud qarori bilan haqiqiy bo‘ladi",
+      "Faqat N.Q. foydalana oladigan huquq"
+     ],
+     "e": "Bir tomonlama bosh tortish umuman taqiqlanadi, biroq qonunchilik yoki shartnomada nazarda tutilgan hollarda yo‘l qo‘yiladi; bu yerda shartnomada bunday band bor.",
+     "s": "FK 237-m."
+    },
+    {
+     "q": "N.Q. muzeyga ko‘k sirli ko‘za nusxasini yasab berishga kelishgan edi, ammo yashil sirli ko‘za topshirib, «baribir chiroyli chiqdi», dedi. Ijroga qanday baho beriladi?",
+     "o": [
+      "Lozim darajada bajarilmagan",
+      "Lozim darajada bajarilgan",
+      "Muqobil tarzda bajarilgan",
+      "Muddatidan ilgari bajarilgan"
+     ],
+     "e": "Majburiyat uning shartlariga muvofiq bajarilishi kerak. Kelishilgan rangdan chetga chiqish ijroning lozim darajada emasligini bildiradi.",
+     "s": "FK 236-m."
+    },
+    {
+     "q": "J.K. blogida: «Platforma qarzini D.A. shaxsiy hamyonidan to‘lasin», deb yozdi. Shartnomani «Bozorchi» MChJ tuzgan. Umumiy qoidaga ko‘ra, N.Q. oldida qarzdor kim?",
+     "o": [
+      "«Bozorchi» MChJ — yuridik shaxs",
+      "D.A. — muassis sifatida shaxsan",
+      "D.A. va MChJ — solidar tarzda",
+      "«Bozorchi»ning barcha xodimlari"
+     ],
+     "e": "Majburiyat tarafi shartnoma tuzgan yuridik shaxsdir. Muassis, qonunda nazarda tutilgan holatlardan tashqari, uning majburiyatlari bo‘yicha javob bermaydi.",
+     "s": "FK 48-m. 3-q."
+    },
+    {
+     "q": "Kafolat xatiga ko‘ra, ko‘zalar haqini to‘lash bo‘yicha «Bozorchi Logistika» subsidiar javobgar. N.Q. darhol «Logistika»ga da’vo qildi. U avval nima qilishi kerak edi?",
+     "o": [
+      "Talabni asosiy qarzdorga qo‘yishi",
+      "Talabni notarial tasdiqlatishi",
+      "«Logistika»dan garov olishi",
+      "Talabni hokimlikka yuborishi"
+     ],
+     "e": "Subsidiar javobgarlikda talab avval asosiy qarzdorga qo‘yiladi; u rad etsa yoki oqilona muddatda javob bermasa, talab subsidiar javobgarga qaratiladi.",
+     "s": "FK 329-m."
+    },
+    {
+     "q": "N.Q. va ikki hamkori loy yetkazib beruvchiga solidar qarzdor edi. N.Q. qarzni to‘liq to‘ladi, ammo hamkorlardan biri to‘lovga qodir emas. Uning ulushi qanday taqsimlanadi?",
+     "o": [
+      "N.Q. va qolgan hamkor o‘rtasida teng",
+      "To‘liq N.Q. zimmasida qoladi",
+      "Faqat qolgan hamkorga yuklanadi",
+      "Kreditor hisobidan hisobdan chiqariladi"
+     ],
+     "e": "Solidar qarzdorlardan biri to‘lamagan ulush regress huquqiga ega qarzdor va qolgan qarzdorlar zimmasiga teng ulushlarda tushadi.",
+     "s": "FK 254-m. 2-q."
+    }
+   ]
+  }
+ }
+}

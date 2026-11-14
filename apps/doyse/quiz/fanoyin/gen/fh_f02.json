@@ -1,0 +1,892 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda bitim tuzgan (yoki nomidan bitim tuzilgan) shaxsning muomala layoqati qaysi turga kiradi?",
+    "cats": [
+     "To‘la muomala layoqati",
+     "Qisman muomala layoqati (14–18 yosh)",
+     "Yosh bolalar muomala layoqati (6–14 yosh)",
+     "Muomala layoqati yo‘q"
+    ],
+    "cards": [
+     {
+      "t": "A. 19 yoshli talaba o‘z nomiga kvartira sotib olish shartnomasini notarial tasdiqlatdi.",
+      "c": 0,
+      "e": "Fuqaro o‘n sakkiz yoshga to‘lgach, o‘z harakatlari bilan huquq va burchlarni to‘la hajmda egallaydi va amalga oshiradi.",
+      "s": "FK 20-m."
+     },
+     {
+      "t": "A. 17 yoshli qiz qonuniy nikohdan o‘tgach, o‘ziga tegishli avtomobilni ota-onasining roziligisiz sotdi.",
+      "c": 0,
+      "e": "O‘n sakkiz yoshga to‘lmasdan qonuniy nikohdan o‘tgan fuqaro nikoh qayd etilgan paytdan boshlab to‘la muomala layoqatini egallaydi.",
+      "s": "FK 20-m. 2-q."
+     },
+     {
+      "t": "A. 15 yoshli o‘smir o‘ziga to‘langan stipendiyani ota-onasidan so‘ramay bankdagi omonat hisobiga qo‘ydi.",
+      "c": 1,
+      "e": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmagan o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf eta oladi.",
+      "s": ""
+     },
+     {
+      "t": "A. 8 yoshli bola o‘ziga berilgan pulga maktab yonidagi do‘kondan daftar va qalam sotib oldi.",
+      "c": 2,
+      "e": "Olti yoshdan o‘n to‘rt yoshgacha bo‘lgan bolalar mayda maishiy bitimlarni mustaqil tuza oladi, boshqa bitimlarni ular nomidan qonuniy vakillari tuzadi.",
+      "s": ""
+     },
+     {
+      "t": "A. 4 yoshli bolaga buvisi uy hadya qildi, hadya shartnomasini bola nomidan otasi imzoladi.",
+      "c": 3,
+      "e": "Olti yoshga to‘lmagan bola hech qanday bitimni mustaqil tuza olmaydi, uning nomidan barcha bitimlarni ota-onasi yoki vasiysi tuzadi.",
+      "s": ""
+     },
+     {
+      "t": "A. Ruhiy kasalligi tufayli sud qarori bilan vasiylikka olingan fuqaro nomidan vasiysi uy-joy ijara shartnomasini tuzdi.",
+      "c": 3,
+      "e": "Ruhiy kasalligi sababli o‘z harakatlarini anglay olmaydigan va boshqara olmaydigan fuqaro sud tomonidan muomalaga layoqatsiz deb topiladi, bitimlarni vasiy tuzadi.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoidani tegishli yosh chegarasi bilan juftlang",
+    "pairs": [
+     [
+      "Nikohsiz holda to‘la muomala layoqati vujudga keladigan yosh",
+      "18 yosh"
+     ],
+     [
+      "Mayda maishiy bitimlarni mustaqil tuzish boshlanadigan yosh",
+      "6 yosh"
+     ],
+     [
+      "Voyaga yetmaganlarga vasiylik belgilanadigan davr",
+      "14 yoshgacha"
+     ],
+     [
+      "Voyaga yetmaganlarga homiylik belgilanadigan davr",
+      "14 yoshdan 18 yoshgacha"
+     ]
+    ],
+    "e": "To‘la muomala layoqati umumiy qoidaga ko‘ra 18 yoshdan boshlanadi; olti yoshdan bola mayda maishiy bitimlar tuza oladi; 14 yoshgacha vasiylik, 14–18 yoshda homiylik belgilanadi.",
+    "s": "FK 20-m."
+   },
+   {
+    "title": "Vaziyatni tegishli huquqiy institut bilan juftlang",
+    "pairs": [
+     [
+      "Ruhiy kasal fuqaro o‘z harakatlarini anglay olmaydi",
+      "Muomalaga layoqatsiz deb topish"
+     ],
+     [
+      "Giyohvandlik tufayli oilasini og‘ir ahvolga solmoqda",
+      "Muomala layoqatini cheklash"
+     ],
+     [
+      "16 yoshli o‘smir mehnat shartnomasi bilan ishlaydi",
+      "Emansipatsiya"
+     ],
+     [
+      "Fuqaro haqida besh yildan beri hech qanday ma’lumot yo‘q",
+      "Vafot etgan deb e’lon qilish"
+     ]
+    ],
+    "e": "Layoqatsiz deb topish va layoqatni cheklash sud tartibida amalga oshiriladi; emansipatsiya mehnat yoki tadbirkorlik bilan bog‘liq; besh yil ma’lumot bo‘lmasa, fuqaro vafot etgan deb e’lon qilinishi mumkin.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Fuqaroning huquq layoqati qachon tugaydi?",
+    "o": [
+     "Vafoti bilan",
+     "18 yoshga to‘lganda",
+     "Pensiyaga chiqqanda",
+     "Sudlanganda"
+    ],
+    "c": 0,
+    "e": "Huquq layoqati tug‘ilgan paytdan vujudga keladi va fuqaroning vafoti bilan tugaydi; uni yosh, ish yoki sudlanganlik tugatmaydi.",
+    "s": "FK 16-m."
+   },
+   {
+    "q": "Fuqaro huquq va burchlarni qaysi ism ostida egallaydi va amalga oshiradi?",
+    "o": [
+     "O‘z ismi ostida",
+     "Faqat otasining ismi ostida",
+     "Istalgan to‘qima ism ostida",
+     "Faqat taxallus ostida"
+    ],
+    "c": 0,
+    "e": "Fuqaro o‘z ismi (familiyasi, ismi, otasining ismi) ostida huquq va burchlarga ega bo‘ladi; taxallusdan faqat qonunda nazarda tutilgan hollarda foydalanadi.",
+    "s": "FK 18-m."
+   },
+   {
+    "q": "O‘n to‘rt yoshga to‘lmagan bolaning yashash joyi deb qaysi joy hisoblanadi?",
+    "o": [
+     "Ota-onasi yoki vasiysining yashash joyi",
+     "Bolaning o‘zi tanlagan joy",
+     "Bola tug‘ilgan aholi punkti",
+     "Bola o‘qiydigan maktab hududi"
+    ],
+    "c": 0,
+    "e": "O‘n to‘rt yoshga to‘lmagan voyaga yetmaganlarning yashash joyi ularning ota-onasi, farzandlikka oluvchilari yoki vasiylarining yashash joyi hisoblanadi.",
+    "s": "FK 19-m."
+   },
+   {
+    "q": "Fuqaroning huquq layoqatidan to‘la voz kechishi haqidagi bitim qanday huquqiy oqibatga ega?",
+    "o": [
+     "Haqiqiy emas",
+     "Notarial tasdiqdan so‘ng kuchga kiradi",
+     "Sud tasdiqlasa haqiqiy bo‘ladi",
+     "Bir yil muddatga amal qiladi"
+    ],
+    "c": 0,
+    "e": "Fuqaroning huquq layoqati yoki muomala layoqatidan to‘la yoki qisman voz kechishi va ularni cheklashga qaratilgan bitimlar haqiqiy emas.",
+    "s": "FK 21-m."
+   },
+   {
+    "q": "Fuqaro yuridik shaxs tuzmasdan tadbirkorlik faoliyati bilan qaysi paytdan shug‘ullanishi mumkin?",
+    "o": [
+     "Davlat ro‘yxatidan o‘tgan paytdan",
+     "Mahalla roziligini olgan paytdan",
+     "Birinchi soliqni to‘lagan paytdan",
+     "Bank hisobi ochilgan paytdan"
+    ],
+    "c": 0,
+    "e": "Fuqaro yakka tartibdagi tadbirkor sifatida davlat ro‘yxatidan o‘tgan paytdan boshlab tadbirkorlik faoliyati bilan shug‘ullanishga haqli.",
+    "s": "FK 22-m."
+   },
+   {
+    "q": "Bedarak yo‘qolgan deb topilgan fuqaro qaytib kelsa yoki qayerdaligi aniqlansa, sud qanday qaror qabul qiladi?",
+    "o": [
+     "Avvalgi qarorini bekor qiladi",
+     "Fuqaroga vasiy tayinlaydi",
+     "Mol-mulkini davlatga o‘tkazadi",
+     "Qarorni o‘z kuchida qoldiradi"
+    ],
+    "c": 0,
+    "e": "Fuqaro paydo bo‘lsa yoki turgan joyi aniqlansa, sud uni bedarak yo‘qolgan deb topish haqidagi qarorini bekor qiladi va mol-mulkini boshqarish tugatiladi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqaro baxtsiz hodisa natijasida halok bo‘lgan deb taxmin qilishga asos bo‘lsa, qancha muddatdan keyin vafot etgan deb e’lon qilinishi mumkin?",
+    "o": [
+     "Olti oydan keyin",
+     "Besh yildan keyin",
+     "Uch yildan keyin",
+     "Bir oydan keyin"
+    ],
+    "c": 0,
+    "e": "Umumiy muddat — besh yil; o‘lim xavfi tug‘dirgan vaziyatda yoki baxtsiz hodisa tufayli bedarak yo‘qolganda bu muddat olti oyni tashkil etadi.",
+    "s": ""
+   },
+   {
+    "q": "Sud tomonidan muomala layoqati cheklangan fuqaro o‘z ish haqini qanday olib, tasarruf eta oladi?",
+    "o": [
+     "Homiysining roziligi bilan",
+     "Umuman ololmaydi",
+     "Faqat sud ruxsati bilan",
+     "Hech qanday cheklovsiz"
+    ],
+    "c": 0,
+    "e": "Muomala layoqati cheklangan fuqaroga homiylik belgilanadi; u ish haqi, pensiya va boshqa daromadlarni homiyning roziligi bilan olib, tasarruf etadi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Fuqaro necha yoshga to‘lgach, odatda, to‘la hajmda muomalaga layoqatli bo‘ladi?",
+    "o": [
+     "18 yosh",
+     "16 yosh",
+     "21 yosh",
+     "14 yosh"
+    ],
+    "e": "To‘la muomala layoqati voyaga yetish, ya’ni 18 yoshga to‘lish bilan vujudga keladi. Nikoh va emansipatsiya bu qoidadan istisno hisoblanadi.",
+    "s": "FK 22-m."
+   },
+   {
+    "q": "Ruhiy kasalligi sababli fuqaroni muomalaga layoqatsiz deb qaysi organ topadi?",
+    "o": [
+     "Sud",
+     "Vasiylik va homiylik organi",
+     "Tibbiy komissiya",
+     "Tuman hokimligi"
+    ],
+    "e": "Fuqaroni layoqatsiz deb topish faqat sud tartibida, sud-psixiatriya ekspertizasi xulosasi asosida amalga oshiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Muomalaga layoqatsiz deb topilgan fuqaro ustidan qaysi institut belgilanadi?",
+    "o": [
+     "Vasiylik",
+     "Homiylik",
+     "Patronaj",
+     "Ishonchli boshqaruv"
+    ],
+    "e": "Layoqatsiz fuqaro nomidan bitimlarni uning vasiysi tuzadi.",
+    "s": ""
+   },
+   {
+    "q": "Muomala layoqati cheklangan fuqaro ustidan qaysi institut belgilanadi?",
+    "o": [
+     "Homiylik",
+     "Vasiylik",
+     "Patronaj",
+     "Farzandlikka olish"
+    ],
+    "e": "Muomala layoqati cheklangan fuqaro mayda maishiy bitimlardan boshqa bitimlarni homiysining roziligi bilan tuzadi.",
+    "s": ""
+   },
+   {
+    "q": "15 yoshli o‘smir qaysi mablag‘ini ota-onasining roziligisiz tasarruf eta oladi?",
+    "o": [
+     "O‘z ish haqini",
+     "Ota-onasi bergan uyni",
+     "Meros avtomobilni",
+     "Oilaviy omonatni"
+    ],
+    "e": "14 yoshdan 18 yoshgacha bo‘lganlar o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etadi.",
+    "s": ""
+   },
+   {
+    "q": "Yashash joyida qancha vaqt darak bo‘lmasa, sud fuqaroni vafot etgan deb e’lon qilishi mumkin?",
+    "o": [
+     "Uch yil",
+     "Bir yil",
+     "Besh yil",
+     "Olti oy"
+    ],
+    "e": "Umumiy muddat — uch yil. O‘lim xavfi tug‘dirgan vaziyatda bu muddat olti oy, harbiy harakatlarda esa ular tugaganidan keyin ikki yil.",
+    "s": ""
+   },
+   {
+    "q": "Yakka tartibdagi tadbirkor majburiyatlari bo‘yicha qanday mol-mulk bilan javob beradi?",
+    "o": [
+     "Barcha mol-mulki bilan",
+     "Faqat ro‘yxatdagi mulki bilan",
+     "Faqat tadbirkorlik daromadi bilan",
+     "Faqat ustav fondi bilan"
+    ],
+    "e": "Tadbirkor-fuqaro o‘ziga tegishli butun mol-mulki bilan javob beradi. Qonunga ko‘ra undiruv qaratilishi mumkin bo‘lmagan mulk bundan mustasno.",
+    "s": ""
+   },
+   {
+    "q": "Ota-ona rozi bo‘lsa, 16 yoshli ishlovchi o‘smirni to‘la layoqatli deb kim e’lon qiladi?",
+    "o": [
+     "Vasiylik va homiylik organi",
+     "Tuman sudi",
+     "Ish beruvchi ma’muriyati",
+     "Notarial idora"
+    ],
+    "e": "Ota-ona rozi bo‘lsa, emansipatsiya vasiylik va homiylik organi qarori bilan amalga oshiriladi. Rozilik bo‘lmasa, masalani sud hal qiladi.",
+    "s": ""
+   },
+   {
+    "q": "Bedarak yo‘qolgan deb topilgan fuqaroning mol-mulkini boshqarish uchun qanday shartnoma tuziladi?",
+    "o": [
+     "Ishonchli boshqaruv",
+     "Ijara",
+     "Hadya",
+     "Saqlash"
+    ],
+    "e": "Bunday mulk vasiylik va homiylik organi belgilagan shaxs bilan tuzilgan ishonchli boshqaruv shartnomasi asosida boshqariladi.",
+    "s": ""
+   },
+   {
+    "q": "14–18 yoshdagi o‘smir o‘zi tuzgan bitim bo‘yicha mulkiy javobgarlikni kim zimmasiga oladi?",
+    "o": [
+     "O‘smirning o‘zi",
+     "Ota-onasi",
+     "Vasiylik organi",
+     "Davlat"
+    ],
+    "e": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmaganlar o‘zlari tuzgan bitimlar bo‘yicha mustaqil ravishda mulkiy javobgar bo‘ladi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Shaxs holatini unga belgilanadigan himoya shakli bilan juftlang",
+    "pairs": [
+     [
+      "Ruhiy kasallik sababli muomalaga layoqatsiz deb topilgan",
+      "Vasiylik"
+     ],
+     [
+      "Giyohvandlik tufayli muomala layoqati cheklangan",
+      "Homiylik"
+     ],
+     [
+      "Layoqatli, ammo sog‘lig‘i sabab huquqini himoya qila olmaydi",
+      "Patronaj"
+     ]
+    ]
+   },
+   {
+    "title": "Holatni sudning tegishli qarori bilan juftlang",
+    "pairs": [
+     [
+      "Yashash joyida bir yil davomida darak yo‘q",
+      "Bedarak yo‘qolgan deb topish"
+     ],
+     [
+      "Yashash joyida uch yil davomida darak yo‘q",
+      "Vafot etgan deb e’lon qilish"
+     ],
+     [
+      "Layoqatsiz deb topilgan fuqaro sog‘aydi",
+      "Muomalaga layoqatli deb topish"
+     ]
+    ]
+   },
+   {
+    "title": "Misolni huquq layoqatining tegishli mazmuni bilan juftlang",
+    "pairs": [
+     [
+      "Fuqaro bobosidan qolgan uyni oladi",
+      "Meros olish huquqi"
+     ],
+     [
+      "Fuqaro ro‘yxatdan o‘tib, do‘kon ochadi",
+      "Tadbirkorlik huquqi"
+     ],
+     [
+      "Fuqaro yangi romanini yozib, nashr ettiradi",
+      "Mualliflik huquqi"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyatni bitim tuzish tartibi bilan juftlang",
+    "pairs": [
+     [
+      "Besh yoshli bola nomidan hadya qabul qilish",
+      "Ota-ona tuzadi"
+     ],
+     [
+      "16 yoshli o‘smir kvartira ijaraga olmoqchi",
+      "Ota-ona roziligi bilan"
+     ],
+     [
+      "15 yoshli o‘smir stipendiyasiga kitob oladi",
+      "Mustaqil tuzadi"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Huquq layoqati",
+    "b": "Tug‘ilgandan vafotgacha subyekt bo‘la olish qobiliyati",
+    "s": "FK 16-m."
+   },
+   {
+    "a": "Muomala layoqati",
+    "b": "O‘z harakati bilan huquq va burchlarni yarata olish",
+    "s": "FK 22-m."
+   },
+   {
+    "a": "Emansipatsiya",
+    "b": "Ishlovchi o‘smirni to‘la layoqatli deb e’lon qilish",
+    "s": ""
+   },
+   {
+    "a": "Yashash joyi",
+    "b": "Fuqaro doimiy yoki asosan istiqomat qiladigan joy",
+    "s": "FK 19-m."
+   },
+   {
+    "a": "Yakka tartibdagi tadbirkor",
+    "b": "Yuridik shaxssiz ro‘yxatdan o‘tib, daromad oluvchi fuqaro",
+    "s": "FK 20-m."
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyat sudning qaysi qaroriga asos bo‘ladi (bir nechtasi mos kelsa — eng kuchli oqibatlisi)?",
+    "cats": [
+     "Bedarak yo‘qolgan deb topish",
+     "Vafot etgan deb e’lon qilish",
+     "Muomala layoqatini cheklash",
+     "Muomalaga layoqatsiz deb topish"
+    ],
+    "cards": [
+     {
+      "t": "A.ning yashash joyida 14 oydan beri uning qayerdaligi haqida hech qanday ma’lumot yo‘q.",
+      "c": 0,
+      "e": "Bir yildan ortiq darak yo‘q, ammo uch yil hali o‘tmagan. Shu sababli faqat bedarak yo‘qolgan deb topish mumkin.",
+      "s": ""
+     },
+     {
+      "t": "B. ishlash uchun boshqa shaharga ketganiga bir yarim yil bo‘ldi; oilasi undan biror xabar ololmayapti.",
+      "c": 0,
+      "e": "Bir yarim yil — bedarak yo‘qolgan deb topish uchun yetarli, vafot etgan deb e’lon qilish uchun esa yetarli emas.",
+      "s": ""
+     },
+     {
+      "t": "K. xorijga ketganiga 13 oy bo‘ldi, telefoni o‘chiq, yashash joyida u haqda hech qanday xabar yo‘q.",
+      "c": 0,
+      "e": "Yashash joyida bir yildan ortiq ma’lumot yo‘q. O‘lim xavfi haqida dalil bo‘lmagani uchun bedarak yo‘qolgan deb topish qo‘llanadi.",
+      "s": ""
+     },
+     {
+      "t": "V. to‘rt yildan beri yashash joyida ko‘rinmaydi va u haqda hech qanday ma’lumot yo‘q.",
+      "c": 1,
+      "e": "Uch yillik umumiy muddat o‘tgan, shu sababli sud fuqaroni vafot etgan deb e’lon qilishi mumkin.",
+      "s": ""
+     },
+     {
+      "t": "G. harbiy harakatlarda qatnashgan; urush tugaganiga uch yil bo‘ldi, ammo uning taqdiri hamon noma’lum.",
+      "c": 1,
+      "e": "Harbiy harakatlar bilan bog‘liq holda bedarak ketgan shaxs ular tugaganidan ikki yil o‘tgach vafot etgan deb e’lon qilinishi mumkin.",
+      "s": ""
+     },
+     {
+      "t": "L. besh yildan beri yashash joyida yo‘q; oxirgi marta xorijda ko‘rilgan, keyin izsiz g‘oyib bo‘lgan.",
+      "c": 1,
+      "e": "Yashash joyida uch yildan ortiq darak yo‘q — bu vafot etgan deb e’lon qilish uchun yetarli asos.",
+      "s": ""
+     },
+     {
+      "t": "D. giyohvand moddalarga ruju qo‘yib, ish haqini shunga sarflamoqda; oilasi nochor ahvolga tushgan.",
+      "c": 2,
+      "e": "Giyohvandlik vositalarini suiiste’mol qilib, oilasini og‘ir moddiy ahvolga solgan fuqaroning muomala layoqati sud tomonidan cheklanadi.",
+      "s": ""
+     },
+     {
+      "t": "E. har kuni ichkilikbozlik qilib, uydagi buyumlarni sotib yubormoqda; xotini va bolalari muhtojlikda qolgan.",
+      "c": 2,
+      "e": "Spirtli ichimliklarni suiiste’mol qilish oilani og‘ir moddiy ahvolga solsa, muomala layoqatini cheklash va homiylik belgilash uchun asos bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "Z. og‘ir ruhiy kasallik tufayli o‘z harakatlarining ahamiyatini tushunmaydi va ularni boshqara olmaydi.",
+      "c": 3,
+      "e": "Ruhiy kasallik sababli harakatlarini anglay olmaydigan va boshqara olmaydigan fuqaro layoqatsiz deb topiladi va unga vasiy tayinlanadi.",
+      "s": ""
+     },
+     {
+      "t": "I. aqli zaifligi sababli harakatlarini boshqara olmaydi; ekspertiza uning holati turg‘un ekanini qayd etdi.",
+      "c": 3,
+      "e": "Aqli zaiflik harakatlarni anglash va boshqarish qobiliyatini yo‘qqa chiqarsa, sud fuqaroni layoqatsiz deb topadi.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Fuqaroning to‘la muomala layoqati umumiy qoidaga ko‘ra qaysi yoshga to‘lgach vujudga keladi?",
+   "o": [
+    "O‘n olti yosh",
+    "O‘n sakkiz yosh",
+    "Yigirma bir yosh",
+    "O‘n to‘rt yosh"
+   ],
+   "c": 1,
+   "e": "Fuqaro voyaga yetgach, ya’ni o‘n sakkiz yoshga to‘lgach, o‘z harakatlari bilan huquqlarga ega bo‘lish va burchlarni bajarish layoqatiga to‘la ega bo‘ladi.",
+   "s": "FK 20-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolik huquqlariga ega bo‘lish va burchlarni bajarish layoqati fuqarolarga qanday tarzda tan olinadi?",
+   "o": [
+    "Yoshiga qarab bosqichma-bosqich",
+    "Mulkiy ahvoliga mutanosib ravishda",
+    "Barcha fuqarolarga teng tarzda",
+    "Faqat voyaga yetgan fuqarolarga"
+   ],
+   "c": 2,
+   "e": "Huquq layoqati barcha fuqarolarga teng tan olinadi: u yosh, jins, mulkiy holat va boshqa belgilarga bog‘liq emas.",
+   "s": "FK 16-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqaro o‘z majburiyatlari bo‘yicha umumiy qoidaga ko‘ra qanday mol-mulk bilan javob beradi?",
+   "o": [
+    "Undiruv qaratilmaydiganidan boshqa barcha mol-mulki bilan",
+    "Faqat tadbirkorlik uchun ajratilgan mol-mulki bilan",
+    "Faqat pul mablag‘lari va qimmatli qog‘ozlari bilan",
+    "Mol-mulkining yarmidan oshmaydigan qismi bilan"
+   ],
+   "c": 0,
+   "e": "Fuqaro o‘ziga tegishli barcha mol-mulk bilan javob beradi; qonunga ko‘ra undiruv qaratilishi mumkin bo‘lmagan mol-mulk bundan mustasno.",
+   "s": "FK 24-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Fuqaro qonunda nazarda tutilgan hollarda va tartibda taxallusdan (to‘qima ismdan) foydalanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fuqaro huquq va burchlarni o‘z ismi ostida egallaydi, biroq qonunda belgilangan hollarda taxallusdan foydalanishga yo‘l qo‘yiladi.",
+   "s": "FK 18-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "O‘n olti yoshga to‘lgan voyaga yetmagan shaxsni ikkala ota-onaning roziligi bo‘lganda to‘la muomalaga layoqatli deb e’lon qilish qaysi organ qarori bilan amalga oshiriladi?",
+   "o": [
+    "Sud",
+    "Notarius",
+    "FHDYO organi",
+    "Vasiylik va homiylik organi"
+   ],
+   "c": 3,
+   "e": "Emansipatsiya ota-onalar rozi bo‘lsa vasiylik va homiylik organi qarori bilan, rozilik bo‘lmaganda esa sud qarori bilan amalga oshiriladi.",
+   "s": "FK 22-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "O‘n besh yoshli o‘smir quyidagi harakatlardan qaysi birini ota-onasining roziligisiz mustaqil amalga oshira oladi?",
+   "o": [
+    "O‘ziga tegishli kvartirani sotish",
+    "O‘z ish haqini tasarruf etish",
+    "Avtomobilni boshqa shaxsga hadya qilish",
+    "Uy-joyni garovga qo‘yish"
+   ],
+   "c": 1,
+   "e": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmagan o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etadi; yirik bitimlar uchun qonuniy vakil roziligi zarur.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmaganlar o‘zlari yetkazgan zarar uchun mustaqil ravishda mulkiy javobgar bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Bu yoshdagi voyaga yetmaganlar o‘zlari yetkazgan zarar uchun umumiy qoidaga ko‘ra o‘zlari javob beradi; mablag‘ yetmagan hollar alohida tartibga solinadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Ruhiy kasalligi sababli o‘z harakatlarining ahamiyatini tushunmaydigan va ularni boshqara olmaydigan fuqaro sud tomonidan muomalaga layoqatsiz deb topilsa, unga nisbatan nima belgilanadi?",
+   "o": [
+    "Homiylik",
+    "Patronaj",
+    "Vasiylik",
+    "Ishonchli boshqaruv"
+   ],
+   "c": 2,
+   "e": "Muomalaga layoqatsiz deb topilgan fuqaroga vasiylik belgilanadi va uning nomidan bitimlarni vasiy tuzadi; homiylik muomala layoqati cheklanganlarga belgilanadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Yakka tartibdagi tadbirkor sifatida amalga oshiriladigan faoliyatga, agar qonundan boshqacha tartib kelib chiqmasa, qaysi qoidalar qo‘llaniladi?",
+   "o": [
+    "Notijorat tashkilotlar faoliyatiga oid qoidalar",
+    "Davlat korxonalari faoliyatiga oid qoidalar",
+    "Faqat mehnat qonunchiligi qoidalari",
+    "Tijoratchi yuridik shaxslar faoliyatiga oid qoidalar"
+   ],
+   "c": 3,
+   "e": "Fuqaroning yuridik shaxs tuzmasdan amalga oshiradigan tadbirkorlik faoliyatiga tijoratchi yuridik shaxslar faoliyatini tartibga soluvchi qoidalar tegishincha qo‘llaniladi.",
+   "s": "FK 23-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Emansipatsiya qilingan voyaga yetmaganning majburiyatlari, shu jumladan zarar yetkazish natijasida vujudga kelgan majburiyatlari bo‘yicha uning ota-onasi javob beradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "To‘la muomalaga layoqatli deb e’lon qilingan voyaga yetmagan barcha majburiyatlari bo‘yicha o‘zi javob beradi; ota-ona uning majburiyatlari uchun javobgar emas.",
+   "s": "FK 22-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Umumiy qoidaga ko‘ra, fuqaroning qayerdaligi haqida yashash joyida qancha vaqt ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin?",
+   "o": [
+    "Bir yil",
+    "Ikki yil",
+    "Uch yil",
+    "Besh yil"
+   ],
+   "c": 2,
+   "e": "Umumiy qoidaga ko‘ra uch yil davomida ma’lumot bo‘lmasa, fuqaro vafot etgan deb e’lon qilinishi mumkin; halokat xavfi bo‘lgan holatlarda bu muddat qisqaroq.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Umumiy qoidaga ko‘ra, sud tomonidan vafot etgan deb e’lon qilingan fuqaroning vafot etgan kuni deb qaysi kun hisoblanadi?",
+   "o": [
+    "Sud qarori qonuniy kuchga kirgan kun",
+    "Ariza sudga kelib tushgan kun",
+    "U haqda oxirgi ma’lumot olingan kun",
+    "Sud qarori FHDYOda qayd etilgan kun"
+   ],
+   "c": 0,
+   "e": "Vafot kuni deb sud qarori qonuniy kuchga kirgan kun hisoblanadi; halokat xavfi ostida bedarak yo‘qolganda sud taxminiy halok bo‘lgan kunni ko‘rsatishi mumkin.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Muomalaga layoqatsiz deb topilgan fuqaroning nomidan bitimlarni homiysining roziligi bilan fuqaroning o‘zi tuzadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Muomalaga layoqatsiz fuqaroning nomidan bitimlarni uning vasiysi tuzadi; homiy roziligi bilan bitim tuzish muomala layoqati cheklangan fuqarolarga xos.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Rustamov sud qarori bilan vafot etgan deb e’lon qilindi. Uning avtomobilini meros sifatida olgan jiyani uni Olimovga haq evaziga sotdi; Olimov Rustamovning tirikligidan bexabar edi. Bir yildan so‘ng Rustamov qaytib keldi va avtomobilni Olimovdan talab qildi. Talab qanday hal etiladi?",
+   "o": [
+    "Qondiriladi: mol-mulk har qanday holatda qaytariladi",
+    "Qondiriladi, lekin faqat avtomobil qiymatining yarmi",
+    "Rad etiladi: Olimov haq to‘lab, vijdonan olgan",
+    "Rad etiladi: mulk huquqi e’lon bilan butunlay tugagan"
+   ],
+   "c": 2,
+   "e": "Haq evaziga olgan shaxsdan mol-mulk faqat u olish paytida fuqaroning tirikligini bilgani isbotlansa qaytarib olinadi. Olimov bexabar bo‘lgani uchun talab rad etiladi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Sobirov sud tomonidan bedarak yo‘qolgan deb topildi. Uning singlisi akasining uyi va avtomobilini «meros» sifatida darhol o‘ziga berishni so‘radi. Shu bilan birga Sobirovning xotini voyaga yetmagan farzandlari uchun ta’minot so‘rab murojaat qildi. Qaysi yechim qonunga mos?",
+   "o": [
+    "Mol-mulk merosxo‘rlar o‘rtasida darhol taqsimlanadi",
+    "Mol-mulk ishonchli boshqaruvga beriladi, undan bolalarga ta’minot to‘lanadi",
+    "Mol-mulk davlat mulkiga o‘tkazilib, bolalarga nafaqa tayinlanadi",
+    "Mol-mulk singlisiga beriladi, u bolalarni ta’minlaydi"
+   ],
+   "c": 1,
+   "e": "Bedarak yo‘qolgan deb topish merosni ochmaydi: mol-mulk ishonchli boshqaruvga topshiriladi, undan qaramog‘idagi shaxslarga ta’minot beriladi va qarzlari to‘lanadi.",
+   "s": "",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "2-bob. Jadvaldagi begona ismlar",
+  "intro": "M.R. imzosiz konvertdagi jadvalni B.T.ning kutubxonasida stolga yoydi: N.Q.ning ko‘zalari «Bozorchi»da to‘rt xil akkaunt orqali sotilgan ekan. Akkauntlar N.Q.ning 16 yoshli o‘g‘li Akmal, 12 yoshli qizi Zarina, 15 yoshli jiyani Bekzod va ikki yildan beri darak yo‘q ukasi Rustam nomida ochilgan edi. D.A. matbuotga «voyaga yetmaganlar va yo‘q odamlar bilan tuzilgan shartnomalar hech narsani anglatmaydi» deb bayonot berdi. J.K. blogida jadvalni hunarmandlarga qarshi hiyla deb atadi, S.O. esa hokimlikning vasiylik va homiylik bo‘limiga N.Q.ning oilasi bo‘yicha so‘rov kelganini ma’lum qildi.",
+  "outro": "Kechqurun S.O. qo‘ng‘iroq qilib, Rustamni oxirgi marta ko‘rgan guvoh topilganini va u o‘shanda «Bozorchi» ombori yonida turganini aytdi.",
+  "qs": [
+   {
+    "q": "16 yoshli Akmal ustaxonada mehnat shartnomasi bilan ishlaydi. N.Q. va eri uni to‘la muomalaga layoqatli deb e’lon qilishga rozi. Bu masala qanday hal etiladi?",
+    "o": [
+     "Vasiylik va homiylik organi qarori bilan",
+     "Faqat sud qarori bilan",
+     "Ota-onaning notarial arizasi bilan",
+     "Ish beruvchining buyrug‘i bilan"
+    ],
+    "e": "Ikkala ota-ona rozi bo‘lsa, emansipatsiya vasiylik va homiylik organi qarori bilan, rozilik bo‘lmaganda esa sud qarori bilan amalga oshiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Emansipatsiyadan so‘ng Akmal mijozning buyumini sindirib zarar yetkazdi. D.A. tovonni N.Q.dan undirmoqchi. Bu talab asoslimi?",
+    "o": [
+     "Yo‘q, Akmalning o‘zi javob beradi",
+     "Ha, ota-ona qo‘shimcha javob beradi",
+     "Ha, 18 yoshgacha ota-ona javob beradi",
+     "Zarar ota-ona bilan teng bo‘linadi"
+    ],
+    "e": "To‘la muomalaga layoqatli deb e’lon qilingan voyaga yetmaganning majburiyatlari, jumladan zarar yetkazishdan kelib chiqqanlari bo‘yicha ota-onasi javob bermaydi.",
+    "s": ""
+   },
+   {
+    "q": "15 yoshli Bekzod o‘zi yasagan ko‘zalarni sotib topgan puliga ota-onasidan so‘ramay telefon sotib oldi. Bu bitim qanday baholanadi?",
+    "o": [
+     "O‘z daromadini mustaqil tasarruf etishga haqli",
+     "Ota-onaning yozma roziligi shart edi",
+     "Vasiylik organining ruxsati kerak edi",
+     "16 yoshga to‘lmagani uchun haqiqiy emas"
+    ],
+    "e": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lganlar o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf eta oladi.",
+    "s": ""
+   },
+   {
+    "q": "Bekzod «Bozorchi» bilan yirik yetkazib berish shartnomasini o‘zi imzolagan. Shartnoma haqiqiy bo‘lishi uchun nima talab etiladi?",
+    "o": [
+     "Ota-onasi yoki homiysining roziligi",
+     "Vasiylik organining alohida ruxsati",
+     "Shartnomaning notarial tasdig‘i",
+     "Platforma ma’muriyatining ruxsati"
+    ],
+    "e": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lganlar bitimlarni, qonunda ko‘rsatilgan istisnolardan tashqari, ota-onasi, farzandlikka oluvchisi yoki homiysining roziligi bilan tuzadi.",
+    "s": ""
+   },
+   {
+    "q": "Bekzod rozilik asosida tuzilgan shartnoma bo‘yicha oldindan pul olib, ko‘zalarni topshirmadi. Bu bitim bo‘yicha kim mulkiy javobgar bo‘ladi?",
+    "o": [
+     "Bekzodning o‘zi",
+     "Faqat uning ota-onasi",
+     "Rozilik bergan homiy",
+     "Hech kim, u voyaga yetmagan"
+    ],
+    "e": "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmaganlar o‘zlari tuzgan bitimlar bo‘yicha mustaqil ravishda mulkiy javobgar bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "12 yoshli Zarina akkaunti orqali katta summaga pech uskunasi sotib olingan. Bunday bitimni Zarina nomidan kim tuzishi lozim edi?",
+    "o": [
+     "Uning ota-onasi",
+     "Zarina ota-ona roziligi bilan",
+     "Zarinaning o‘zi mustaqil",
+     "Vasiylik organi xodimi"
+    ],
+    "e": "Olti yoshdan o‘n to‘rt yoshgacha bo‘lganlar faqat mayda maishiy va ayrim boshqa bitimlarni tuzadi; qolganlarini ular nomidan ota-onasi, farzandlikka oluvchi yoki vasiy tuzadi.",
+    "s": ""
+   },
+   {
+    "q": "Jadvalga ko‘ra, kimdir Rustamning ismi bilan akkaunt ochib, uning nomidan savdo shartnomalari tuzgan. Bu qanday baholanadi?",
+    "o": [
+     "Boshqa shaxs ismi ostida huquq olish mumkin emas",
+     "Qarindosh ismidan foydalanish mumkin",
+     "Ism savdo belgisi sifatida erkin",
+     "Rustam qarshi bo‘lmasa, qonuniy"
+    ],
+    "e": "Fuqaro huquq va burchlarni o‘z ismi ostida egallaydi; boshqa shaxsning ismi ostida huquq va burchlarni egallashga yo‘l qo‘yilmaydi.",
+    "s": "FK 19-m."
+   },
+   {
+    "q": "Sud Rustamni bedarak yo‘qolgan deb topdi. Uning ustaxonadagi jihozlari va boshqa mol-mulki bilan nima qilinadi?",
+    "o": [
+     "Ishonchli boshqaruvga topshiriladi",
+     "Merosxo‘rlarga taqsimlanadi",
+     "Davlat mulkiga o‘tkaziladi",
+     "Sotilib, puli depozitga qo‘yiladi"
+    ],
+    "e": "Bedarak yo‘qolgan deb topilgan fuqaroning mol-mulki vasiylik va homiylik organi belgilagan shaxs bilan tuzilgan ishonchli boshqaruv shartnomasi asosida boshqariladi.",
+    "s": ""
+   },
+   {
+    "q": "Rustamning loy yetkazib beruvchiga qarzi va u boqishi shart bo‘lgan qizi bor. Bu majburiyatlar qanday bajariladi?",
+    "o": [
+     "Uning mol-mulki hisobidan",
+     "U qaytguncha to‘xtatib turiladi",
+     "Faqat vafot etgan deb e’lon qilingach",
+     "N.Q. o‘z mablag‘idan to‘laydi"
+    ],
+    "e": "Bedarak yo‘qolganning mol-mulkidan u boqishi shart bo‘lgan shaxslarga ta’minot beriladi va uning boshqa majburiyatlari bo‘yicha qarzlari to‘lanadi.",
+    "s": ""
+   },
+   {
+    "q": "Rustam halokat xavfisiz sharoitda g‘oyib bo‘lgan. Umumiy tartibda vafot etgan deb e’lon qilish uchun u haqda qancha muddat ma’lumot bo‘lmasligi kerak?",
+    "o": [
+     "Uch yil",
+     "Bir yil",
+     "Besh yil",
+     "Ikki yil"
+    ],
+    "e": "Fuqaroning yashash joyida u haqda uch yil davomida ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin; baxtsiz hodisada muddat qisqaroq.",
+    "s": ""
+   },
+   {
+    "q": "Agar sud Rustamni umumiy tartibda vafot etgan deb e’lon qilsa, uning vafot etgan kuni deb qaysi kun hisoblanadi?",
+    "o": [
+     "Sud qarori qonuniy kuchga kirgan kun",
+     "U haqda oxirgi ma’lumot olingan kun",
+     "Ariza sudga berilgan kun",
+     "Bedarak yo‘qolgan deb topilgan kun"
+    ],
+    "e": "Umumiy qoidaga ko‘ra, vafot etgan deb e’lon qilingan fuqaroning vafot kuni — sud qarori qonuniy kuchga kirgan kun; halokat holatida taxminiy halok bo‘lgan kun ko‘rsatilishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Faraz qilaylik, Rustam vafot etgan deb e’lon qilingach qaytdi. Uning mashinasini qo‘shni merosxo‘rdan pul to‘lab olgan va Rustam tirikligini bilmagan. Mashina qaytariladimi?",
+    "o": [
+     "Yo‘q, oluvchi tirikligini bilmagan",
+     "Ha, mol-mulk har doim qaytariladi",
+     "Ha, agar u uch yil ichida qaytsa",
+     "Faqat ishonchli boshqaruvchi orqali"
+    ],
+    "e": "Haq evaziga olgan shaxs fuqaroning tirikligini bilgani isbotlangandagina mol-mulkni qaytarishi shart; tekin olgan shaxs esa saqlanib qolgan mulkni qaytaradi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. platformaga «vodiylik hunarmandlar faqat shaharlik vositachi orqali savdo qiladi» degan qoida kiritgan. J.K. buni kamsitish deb yozdi. Kim haq?",
+    "o": [
+     "J.K.: huquq layoqati hammaga teng",
+     "D.A.: platforma qoidasi ustun",
+     "D.A.: yashash joyiga qarab cheklash mumkin",
+     "Ikkalasi ham, hokimlik ruxsat bersa"
+    ],
+    "e": "Fuqarolik huquq layoqati barcha fuqarolar uchun bir xilda tan olinadi; uni xususiy qoidalar bilan cheklab bo‘lmaydi.",
+    "s": "FK 16-m."
+   },
+   {
+    "q": "Loy yetkazib beruvchi yakka tartibdagi tadbirkor N.Q.dan qarzni undirmoqchi. N.Q. o‘z majburiyatlari bo‘yicha qanday mol-mulk bilan javob beradi?",
+    "o": [
+     "Undiruv qaratilmaydiganidan tashqari butun mulki bilan",
+     "Faqat tadbirkorlik uchun ajratgan mulki bilan",
+     "Faqat ro‘yxatdan o‘tishda ko‘rsatilgan summa bilan",
+     "Faqat ustaxonadagi tovar qoldig‘i bilan"
+    ],
+    "e": "Fuqaro o‘z majburiyatlari yuzasidan o‘ziga tegishli butun mol-mulki bilan javob beradi; qonunga ko‘ra undiruv qaratilishi mumkin bo‘lmagan mol-mulk bundan mustasno.",
+    "s": ""
+   },
+   {
+    "q": "Jadvalda N.Q.ning amakisi nomidan ham shartnoma bor; sud uni ruhiy kasalligi sababli muomalaga layoqatsiz deb topgan. Uning nomidan bitimlarni kim tuzadi?",
+    "o": [
+     "Uning vasiysi",
+     "Uning homiysi",
+     "O‘zi, homiy roziligi bilan",
+     "Vasiylik organi xodimi"
+    ],
+    "e": "Muomalaga layoqatsiz deb topilgan fuqaroga vasiylik belgilanadi va uning nomidan bitimlarni vasiy tuzadi; o‘zi tuzgan bitim haqiqiy bo‘lmaydi.",
+    "s": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,94 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<title>Ochiq dars — pult</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:#16130f;color:#f4ecd8;font:16px/1.4 system-ui,-apple-system,sans-serif;min-height:100vh;display:flex;flex-direction:column;padding:12px 12px 76px;gap:10px;user-select:none}
+.hol{background:#2a241b;border-radius:12px;padding:10px 14px}
+.hol .y{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#a99a80}
+.hol b{display:block;font-size:18px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hol .tm{float:right;font:700 26px ui-monospace,monospace;color:#f2b134}
+button{border:0;border-radius:12px;font:600 17px system-ui;color:#16130f;background:#f4ecd8;padding:14px 6px}
+button:active{transform:scale(.96);filter:brightness(.85)}
+.ch{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.ch button.on{background:#f2b134}
+.asos{display:grid;grid-template-columns:1fr 2fr;gap:10px;flex:1;min-height:220px}
+.asos button{font-size:28px}.asos .kl{background:#f2b134;font-size:32px}
+.qat{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.qat button{background:#3a3226;color:#f4ecd8}
+.bolim{display:none;flex-direction:column;gap:10px;flex:1}.bolim.on{display:flex}
+nav{position:fixed;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(4,1fr);background:#0d0b09;border-top:1px solid #3a3226;padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+nav button{background:none;color:#a99a80;font-size:13px;padding:8px 2px}nav button.on{color:#f2b134}nav button i{display:block;font-style:normal;font-size:22px}
+table{width:100%;border-collapse:collapse}th,td{padding:6px 3px;text-align:center;border-bottom:1px solid #3a3226;font-size:13px}th:first-child,td:first-child{text-align:left}
+td input{width:52px;font:700 18px system-ui;text-align:center;padding:6px 2px;border-radius:8px;border:1px solid #5a4d3a;background:#f4ecd8;color:#16130f}
+.jami td{font-weight:700;color:#f2b134;font-size:16px}
+.jq{background:#2a241b;border-radius:12px;padding:10px 12px}.jq .s{font-weight:700;font-size:18px}.jq .r{display:inline-block;color:#fff;font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 7px;border-radius:4px;margin:4px 0}
+.jq .h{font-size:13px;color:#cbbd9c}.jq .t{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:8px}
+.jq .t button{padding:10px 4px;font-size:14px;background:#3a3226;color:#f4ecd8}.jq .t button.ok{background:#2fbf5b;color:#06210f}
+.xv{background:#fdf1d6;color:#16130f;border-radius:12px;padding:14px;font-size:16px;line-height:1.5}
+.iz{font-size:13px;color:#a99a80;text-align:center}.xato{color:#ff6b5e;font-size:14px;min-height:18px;text-align:center}
+</style></head><body>
+<div class="hol"><span class="tm" id="tm">--:--</span><div class="y" id="y">ulanmoqda…</div><b id="t">—</b></div>
+
+<section class="bolim on" id="s-b">
+ <div class="ch" id="ch"></div>
+ <div class="asos"><button id="prev">◀</button><button id="next" class="kl">Keyingi ▶</button></div>
+ <div class="qat"><button data-c="tmr">⏯ Taymer</button><button data-c="rst">↺ Qayta</button><button data-c="sx">▦ Sxema</button></div>
+</section>
+
+<section class="bolim" id="s-ball">
+ <table id="bt"></table>
+ <div class="iz">O‘zgartirsangiz, ekrandagi tablo darhol yangilanadi. Devor va asos ballari — «Javob» bo‘limida.</div>
+</section>
+
+<section class="bolim" id="s-j"><div id="jw"></div></section>
+
+<section class="bolim" id="s-x">
+ <div class="xv" id="xv">—</div>
+ <div class="qat"><button data-c="sub">−1 daq</button><button data-c="add">+1 daq</button><button data-c="mute" id="mu">🔊 Ovoz</button></div>
+ <div class="iz">Taymer to‘xtab qolgan bo‘lsa, «+1 daq» uni yana ishga tushiradi.</div>
+</section>
+
+<div class="xato" id="x"></div>
+<nav><button class="on" data-s="b"><i>🎮</i>Boshqaruv</button><button data-s="ball"><i>🧮</i>Ball</button><button data-s="j"><i>🔑</i>Javob</button><button data-s="x"><i>⚠️</i>Agar…</button></nav>
+<script>
+const K = (location.hash.slice(1) || new URLSearchParams(location.search).get('k') || '').toLowerCase();
+const NOM = ['Tayyorlov', 'Ochilish', 'Jigsaw', 'Dalil devori', 'So‘roq', 'Himoya', 'Blits', 'Yakun', 'Refleksiya'];
+const RANG = {Bajaruvchi: '#b3261e', Tashkilotchi: '#5b3a8c', Dalolatchi: '#c26a0a', Yordamchi: '#1f6f5c'};
+const MEZON = [['jig', 0, 'Jigsaw', 10], ['sor', 0, 'So‘roq: rollar', 4], ['sor', 1, 'Aktyorlik', 3], ['him', 0, 'Himoya', 15], ['sav', 0, 'Qo‘sh. savol', 10], ['blits', 0, 'Blits', 10]];
+const $ = s => document.querySelector(s), esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const api = o => fetch('/api', {method: 'POST', headers: {'Content-Type': 'text/plain'}, body: JSON.stringify({k: K, ...o})}).then(r => r.json());
+let navb = Promise.resolve(), ST = null;
+$('#ch').innerHTML = NOM.slice(1).map((n, i) => `<button data-c="go" data-v="${i + 1}">${i + 1}</button>`).join('');
+$('#bt').innerHTML = '<tr><th>Mezon</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>' + MEZON.map(([k, i, n, mx]) => `<tr><td>${n} <small style="color:#a99a80">/${mx}</small></td>${[1, 2, 3, 4].map(g => `<td><input type="number" inputmode="decimal" min="0" max="${mx}" step="${k === 'blits' ? .1 : 1}" data-k="${k}" data-i="${i}" data-g="${g}"></td>`).join('')}</tr>`).join('') +
+  '<tr class="jami"><td>Jami</td><td id="j1"></td><td id="j2"></td><td id="j3"></td><td id="j4"></td></tr>';
+function cmd(c, v, p) {   // ketma-ket yuboriladi — ball buyruqlari bir-birini bosib ketmasin
+  try { navigator.vibrate && navigator.vibrate(18) } catch (e) {}
+  navb = navb.then(() => api({a: 'od.cmd', c, v, p})).then(r => { $('#x').textContent = r.ok || r.err === 'slow' ? '' : 'Xato: ' + r.err }).catch(() => { $('#x').textContent = 'Internet yo‘q' });
+  return navb }
+document.body.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.s) { document.querySelectorAll('nav button').forEach(x => x.classList.toggle('on', x === b)); document.querySelectorAll('.bolim').forEach(x => x.classList.toggle('on', x.id === 's-' + b.dataset.s)); return }
+  if ((b.id === 'next' || b.id === 'prev') && Date.now() - (window.navT || 0) < 700) return;   // ikki marta bosish — bir qadam
+  if (b.id === 'next' || b.id === 'prev') window.navT = Date.now();
+  if (b.id === 'next') cmd('next'); else if (b.id === 'prev') cmd('prev');
+  else if (b.dataset.kz) { const [g, r, k] = b.dataset.kz.split(':'), v = b.classList.contains('ok') ? 0 : 1; b.classList.toggle('ok', !!v); cmd('kz', 0, {g: +g, r: +r, k, v}) }
+  else if (b.dataset.c) cmd(b.dataset.c, b.dataset.v) });
+$('#bt').addEventListener('change', e => { const t = e.target; if (!t.dataset.k) return; cmd('ball', 0, {k: t.dataset.k, g: +t.dataset.g, i: +t.dataset.i, v: Math.max(0, Math.min(+t.max, +t.value || 0))}) });
+function chizJ(j) { const w = $('#jw');
+  if (!j) { w.innerHTML = '<div class="xv">Javob kaliti himoya ekranlarida (5-bosqich) ochiladi. «Boshqaruv» → 5.</div>'; return }
+  if (w.dataset.g == j.g && w.querySelector('.jq')) { j.r.forEach((x, r) => x.c.forEach((v, i) => { const b = w.querySelector(`[data-kz="${j.g}:${r}:${['rol', 'har', 'asos'][i]}"]`); if (b) b.classList.toggle('ok', !!v) })); return }
+  w.dataset.g = j.g;
+  w.innerHTML = `<div class="iz">${j.g}-guruh himoyasi · tugma — ekranda ham belgilanadi</div>` + j.r.map((x, r) => `<div class="jq"><div class="s">${esc(x.s)}</div><span class="r" style="background:${RANG[x.r] || '#555'}">${esc(x.r)}</span><div class="h">${esc(x.h)}</div>
+   <div class="t">${['Rol', 'Harakat', 'Asos'].map((n, i) => `<button data-kz="${j.g}:${r}:${['rol', 'har', 'asos'][i]}" class="${x.c[i] ? 'ok' : ''}">${n}</button>`).join('')}</div></div>`).join('') }
+function chizB(sc) { if (!sc) return; document.querySelectorAll('#bt input').forEach(t => { if (t === document.activeElement) return;
+  const k = t.dataset.k, g = +t.dataset.g - 1, a = sc[k]; if (!a) return; const v = k === 'sor' ? (a[g] || [])[+t.dataset.i] : a[g]; t.value = v ?? 0 });
+  (sc.jami || []).forEach((v, i) => { const e = $('#j' + (i + 1)); if (e) e.textContent = v }) }
+async function hol() {
+  try { const r = await api({a: 'od.get'}); const s = r.st; ST = s;
+    if (s) { $('#y').textContent = `${s.b}-bosqich · ${NOM[s.b] || ''} · ekran ${s.i + 1}/${s.n}`; $('#t').textContent = s.t || '—'; $('#tm').textContent = s.tm || '--:--';
+      document.querySelectorAll('#ch button').forEach(b => b.classList.toggle('on', +b.dataset.v === s.b));
+      $('#xv').textContent = s.x || 'Bu bosqich uchun B-reja yo‘q.'; $('#mu').textContent = s.mu ? '🔇 Ovozsiz' : '🔊 Ovoz';
+      chizJ(s.j); chizB(s.sc) }
+    else $('#y').textContent = 'Ekran hali ulanmagan';
+    $('#x').textContent = '';
+  } catch (e) { $('#x').textContent = 'Internet yo‘q' } }
+if (!/^[a-z0-9]{16,40}$/.test(K)) $('#y').textContent = 'Kalit yo‘q — ekrandagi QR ni qayta skanerlang';
+else { hol(); setInterval(hol, 1500) }
+</script></body></html>

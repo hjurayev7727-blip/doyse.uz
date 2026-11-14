@@ -1,0 +1,421 @@
+{
+ "mission": "m06",
+ "items": [
+  {
+   "id": "m06a_0",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 1-q.: «… o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar»; 17-m. 2-q. ro‘yxatida 278⁶-m. yo‘q; JK 17-m. 3-q. (ZRU-1151, 11.06.2026 tahriri): «122, 123, 125¹, 126¹ (1–2-q.), 127, 127¹, 128¹, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 276¹⁰, 279–302-moddalar … o‘n sakkiz yosh» — 278⁶-m. yo‘q (lex.uz, amaldagi tahrir)",
+   "why": "Eski tahrir («278⁶-m. 17-m. 2-q. ro‘yxatida yo‘q, shuning uchun … tortilmaydi») to‘g‘ri tasdiq bo‘lib, m06b_0, m06d_1, m06z_1 «A» va m06z_3 javoblarini tayyor aytardi. Yangi tahrir yoshni sanaga qo‘llashni tekshiradi; faraziy sana (25.01.2026) tug‘ilgan kunning o‘zi emas, shuning uchun yosh hisoblash bahsli emas. Kalit (To‘g‘ri) saqlandi.",
+   "uz": {
+    "t": "Agar B.S. (20.01.2010 da tug‘ilgan) «NurLoader»ni 12.01.2026 da emas, 25.01.2026 da yozganida edi, yosh jihatidan u 278⁶-m. bo‘yicha javobgarlikka tortilishi mumkin bo‘lardi.",
+    "iz": "To‘g‘ri. 278⁶-m. JK 17-m. 2-q. (14 yosh) va 3-q. (18 yosh, 2026-yil tahriri) ro‘yxatlarida yo‘q — umumiy yosh 16 (JK 17-m. 1-q.). B.S. 16 yoshga 20.01.2026 da to‘lgan: 25.01.2026 da u 16 yoshda bo‘lardi. Haqiqiy sana 12.01.2026 da esa u 15 yoshda edi."
+   },
+   "ru": {
+    "t": "Если бы B.S. (родился 20.01.2010) написал «NurLoader» не 12.01.2026, а 25.01.2026, то по возрасту он мог бы быть привлечён к ответственности по ст. 278⁶.",
+    "iz": "Верно. Ст. 278⁶ нет в перечнях ст. 17 ч. 2 (14 лет) и ч. 3 (18 лет, ред. 2026 г.) УК — общий возраст 16 лет (ст. 17 ч. 1 УК). 16 лет B.S. исполнилось 20.01.2026: 25.01.2026 ему было бы 16. А на фактическую дату 12.01.2026 ему было 15 лет."
+   },
+   "en": {
+    "t": "Had B.S. (born 20.01.2010) written \"NurLoader\" on 25.01.2026 instead of 12.01.2026, he could, by age, have been held liable under Art. 278⁶.",
+    "iz": "True. Art. 278⁶ is not in the lists of CC Art. 17(2) (14) or 17(3) (18, 2026 version), so the general age of 16 applies (CC Art. 17(1)). B.S. turned 16 on 20.01.2026: on 25.01.2026 he would have been 16. On the actual date, 12.01.2026, he was 15."
+   },
+   "iz2": "To‘g‘ri. 278⁶-m. (zarar keltiruvchi dasturlarni yaratish) JK 17-m. 2-q. (o‘n to‘rt yosh) ro‘yxatida ham, 3-q. (o‘n sakkiz yosh, 2026-yil tahriri) ro‘yxatida ham yo‘q — umumiy qoida: jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan bo‘lish (JK 17-m. 1-q.). B.S. 20.01.2010 da tug‘ilgan — 16 yoshga 20.01.2026 da to‘lgan. 25.01.2026 da yozilgan dastur uchun yosh yetarli bo‘lardi; haqiqiy sana 12.01.2026 da esa u 15 yoshda edi — javobgarlik yo‘q.\nTuzoq: yoshni hukm yoki dastur ishlatilgan kun bo‘yicha hisoblash. Yosh — qilmish sodir etilgan kunga nisbatan."
+  },
+  {
+   "id": "m06a_1",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q.: «Jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar» (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «o‘n to‘rt» bir ma’noli; 17-m. 1-q. 2026-yilda o‘zgarmagan."
+  },
+  {
+   "id": "m06a_2",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q.; m06e1 (tug‘ilgan sana 20.01.2010; loglar 03.02.2026) (lex.uz, amaldagi tahrir)",
+   "why": "03.02.2026 tug‘ilgan kundan 14 kun keyin — 16 yosh bahssiz; kalit (Noto‘g‘ri) to‘g‘ri."
+  },
+  {
+   "id": "m06a_3",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q., 2-q.; m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «17» bir ma’noli; sanalar tug‘ilgan kunga to‘g‘ri kelmaydi (12.01 — 8 kun oldin, 03.02 — 14 kun keyin)."
+  },
+  {
+   "id": "m06a_4",
+   "verdict": "ok",
+   "basis": "JK 17-m. 2-q. (ZRU-829, 2023 tahriri): «… 137, 164–166, 169-moddalari …» — o‘n to‘rt yosh (lex.uz, amaldagi tahrir)",
+   "why": "Tasdiq qonun ro‘yxatiga mos; kalit to‘g‘ri."
+  },
+  {
+   "id": "m06a_5",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 3-q. (ZRU-1151, 11.06.2026 tahriri): «122, 123, 125¹, 126¹ (1–2-q.), 127, 127¹, 128¹, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 276¹⁰, 279–302-moddalar … o‘n sakkiz yosh»; 17-m. 2-q. (o‘n to‘rt yosh ro‘yxati); 17-m. 4-q. (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (xato bo‘lak «4-q.»). 17-m. 3-q. 2026-yil tahririda (ZRU-1151) — izohga tahrir belgisi qo‘shildi; 205–210 va 279–302 yangi ro‘yxatda ham bor.",
+   "uz": {
+    "iz": "Xato bo‘lak — «4-q.». O‘n to‘rt yoshdan javobgarlik ro‘yxati JK 17-m. 2-q. da; 17-m. 4-q. — voyaga yetmaganlar javobgarligining xususiyatlari (oltinchi bo‘lim) haqida. 205–210 va 279–302-moddalar 17-m. 3-q. ning amaldagi ro‘yxatida bor (2026-yil tahriri)."
+   },
+   "ru": {
+    "iz": "Ошибочный фрагмент — «ч. 4». Перечень ответственности с четырнадцати лет — в ст. 17 ч. 2 УК; ст. 17 ч. 4 — об особенностях ответственности несовершеннолетних (раздел шестой). Статьи 205–210 и 279–302 есть в действующем перечне ст. 17 ч. 3 (ред. 2026 г.)."
+   },
+   "en": {
+    "iz": "Wrong fragment: \"part 4\". The list of liability from fourteen is in CC Art. 17(2); Art. 17(4) concerns the specific features of the liability of minors (Section Six). Articles 205–210 and 279–302 are in the current list of Art. 17(3) (2026 version)."
+   },
+   "iz2": "Xato bo‘lak — «4-q.». O‘n to‘rt yoshdan javobgarlik ro‘yxati — JK 17-m. 2-q. JK 17-m. 4-q. esa o‘n sakkiz yoshga to‘lgunga qadar jinoyat sodir etganlar umumiy qoidalar va Umumiy qismning oltinchi bo‘limi xususiyatlari bilan javobgar bo‘lishini belgilaydi.\nQolgan bo‘laklar to‘g‘ri: 17-m. 3-q. (2026-yil tahriri, ZRU-1151) ro‘yxatida 205–210 va 279–302-moddalar bor — ular uchun javobgarlik o‘n sakkiz yoshdan. Yangi tahrirda ro‘yxatga 127-m. ham kiradi."
+  },
+  {
+   "id": "m06a_6",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 3-q. (ZRU-1151, 11.06.2026 tahriri): «122, 123, 125¹, 126¹ (1–2-q.), 127, 127¹, 128¹, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 276¹⁰, 279–302-moddalar … o‘n sakkiz yosh» — 243-m. yo‘q; 17-m. 2-q. — 243-m. yo‘q; 17-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (Noto‘g‘ri). 17-m. 3-q. 2026-yil tahririda — izohga tahrir belgisi qo‘shildi; 243-m. yangi ro‘yxatda ham yo‘q.",
+   "uz": {
+    "iz": "Noto‘g‘ri. JK 17-m. 3-q. (o‘n sakkiz yosh; 2026-yil tahriri) ro‘yxatida 243-m. yo‘q, 2-q. (o‘n to‘rt yosh) ro‘yxatida ham yo‘q — demak umumiy qoida: o‘n olti yosh (JK 17-m. 1-q.)."
+   },
+   "ru": {
+    "iz": "Неверно. Ст. 243 нет в перечне ст. 17 ч. 3 УК (восемнадцать лет; ред. 2026 г.), нет её и в перечне ч. 2 (четырнадцать лет) — значит, действует общее правило: шестнадцать лет (ст. 17 ч. 1 УК)."
+   },
+   "en": {
+    "iz": "False. Art. 243 is not in the list of CC Art. 17(3) (eighteen; 2026 version), nor in the list of part 2 (fourteen), so the general rule applies: sixteen (CC Art. 17(1))."
+   },
+   "iz2": "Noto‘g‘ri. JK 17-m. 3-q. (o‘n sakkiz yosh, 2026-yil tahriri, ZRU-1151) ro‘yxati: 122, 123, 125¹, 126¹ (1–2-q.), 127, 127¹, 128¹, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 276¹⁰, 279–302-moddalar — 243-m. unda yo‘q. 17-m. 2-q. (o‘n to‘rt yosh) ro‘yxatida ham yo‘q. Demak 243-m. uchun umumiy qoida — o‘n olti yosh (JK 17-m. 1-q.).\nTuzoq: «murakkab iqtisodiy jinoyat — demak 18 yoshdan» degan mantiq; yosh faqat qonundagi ro‘yxat bo‘yicha aniqlanadi."
+  },
+  {
+   "id": "m06a_7",
+   "verdict": "ok",
+   "basis": "JK 81-m. 2-q.: «O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga nisbatan qo‘shimcha jazolar tayinlanishi mumkin emas»; 81-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «mumkin» bir ma’noli."
+  },
+  {
+   "id": "m06a_8",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 4-q.: «O‘n sakkiz yoshga to‘lgunga qadar jinoyat sodir etgan shaxslar umumiy qoidalarga muvofiq va … Umumiy qismi oltinchi bo‘limida nazarda tutilgan xususiyatlar hisobga olingan holda javobgarlikka tortiladilar»; m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "Savol 17-m. 4-q. matnini so‘zma-so‘z takrorlab, faqat tasdiqlashni so‘rardi (qonunga o‘xshash ifoda javobni ko‘rsatardi). Endi norma B.S. ning 278⁴-m. epizodiga qo‘llanadi — yoshni sanadan aniqlash kerak. Kalit (To‘g‘ri) saqlandi.",
+   "uz": {
+    "t": "B.S. ga 278⁴-m. bo‘yicha jazo tayinlashda Maxsus qism sanksiyasi bilan birga Umumiy qismning oltinchi bo‘limidagi xususiyatlar ham hisobga olinadi.",
+    "iz": "To‘g‘ri. 03.02.2026 da B.S. 16 yoshda — 18 ga to‘lmagan. JK 17-m. 4-q.: o‘n sakkiz yoshga to‘lgunga qadar jinoyat sodir etgan shaxslar umumiy qoidalarga muvofiq va oltinchi bo‘lim («Voyaga yetmaganlar javobgarligining xususiyatlari», JK 81-m. dan) xususiyatlari hisobga olingan holda javobgar bo‘ladi."
+   },
+   "ru": {
+    "t": "При назначении B.S. наказания по ст. 278⁴ наряду с санкцией Особенной части учитываются и особенности, предусмотренные разделом шестым Общей части.",
+    "iz": "Верно. 03.02.2026 B.S. было 16 лет — восемнадцати он не достиг. Ст. 17 ч. 4 УК: лица, совершившие преступление до восемнадцати лет, отвечают по общим правилам и с учётом особенностей раздела шестого («Особенности ответственности несовершеннолетних», со ст. 81 УК)."
+   },
+   "en": {
+    "t": "When B.S. is sentenced under Art. 278⁴, the specific features of Section Six of the General Part are taken into account alongside the sanction of the Special Part.",
+    "iz": "True. On 03.02.2026 B.S. was 16, i.e. under eighteen. CC Art. 17(4): persons who committed a crime before turning eighteen are liable under the general rules and taking into account the features of Section Six (\"Specific features of the liability of minors\", from CC Art. 81)."
+   },
+   "iz2": "To‘g‘ri. B.S. 20.01.2010 da tug‘ilgan; loglarni o‘chirgan 03.02.2026 da u 16 yoshda — 278⁴-m. uchun yosh yetarli (JK 17-m. 1-q.), lekin 18 ga to‘lmagan. JK 17-m. 4-q.: o‘n sakkiz yoshga to‘lgunga qadar jinoyat sodir etgan shaxslar umumiy qoidalarga muvofiq va Umumiy qismning oltinchi bo‘limi («Voyaga yetmaganlar javobgarligining xususiyatlari», JK 81-m. dan) hisobga olingan holda javobgar. Masalan, jarima — BHMning 2–20 baravari (JK 82-m.), qo‘shimcha jazo yo‘q (JK 81-m. 2-q.).\nTuzoq: voyaga yetmaganlarga faqat maxsus qoidalar qo‘llanadi, deb o‘ylash — umumiy qoidalar ham amal qiladi."
+  },
+  {
+   "id": "m06a_9",
+   "verdict": "ok",
+   "basis": "JK 17-m. 2-q. («… 164–166, 169-moddalari …» — o‘n to‘rt yosh); m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "Xato bo‘lak «o‘n olti» bir ma’noli."
+  },
+  {
+   "id": "m06b_0",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q.; 17-m. 2-q. va 3-q. (2026-yil tahriri) ro‘yxatlarida 278⁶-m. yo‘q; m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "12.01.2026 — tug‘ilgan kundan 8 kun oldin, 15 yosh bahssiz; variantlar teng. Avval m06a_0 bu javobni tasdiq sifatida aytardi — m06a_0 tuzatildi."
+  },
+  {
+   "id": "m06b_1",
+   "verdict": "ok",
+   "basis": "JK 18¹-m. 1-q., 2-q.; 96-m. 1-q.: «… agar tibbiy xulosa mavjud bo‘lsa, sud jazo tayinlash bilan birga … tayinlashi mumkin»; 18-m. 2-q. (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri; variantlar bir xil shaklda («Aqli raso, javobgar; …»)."
+  },
+  {
+   "id": "m06b_2",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q., 4-q.; m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "03.02.2026 da 16 yosh bahssiz; kalit to‘g‘ri."
+  },
+  {
+   "id": "m06b_3",
+   "verdict": "ok",
+   "basis": "JK 17-m. 2-q. (169-m. — o‘n to‘rt yosh); 17-m. 1-q. «jinoyat sodir etgunga qadar» (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri; distraktorlar qonun bilan rad etiladi."
+  },
+  {
+   "id": "m06b_4",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 3-q. (ZRU-1151, 11.06.2026 tahriri): «122, 123, 125¹, 126¹ (1–2-q.), 127, 127¹, 128¹, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 276¹⁰, 279–302-moddalar … o‘n sakkiz yosh»; 17-m. 2-q. (169-m.); 17-m. 1-q. (243-, 278⁴-m.) (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (205-m. — o‘n sakkiz yosh). 17-m. 3-q. 2026-yil tahririda — izohga tahrir belgisi qo‘shildi; savol «yoshi sababli» deb aniq chegaralangani uchun 205-m. dagi maxsus subyekt (mansabdor shaxs) belgisi javobni noaniq qilmaydi.",
+   "uz": {
+    "iz": "JK 17-m. 3-q. (2026-yil tahriri): 205–210-moddalar uchun javobgarlik o‘n sakkiz yoshdan. 169-m. — o‘n to‘rt yoshdan (17-m. 2-q.); 243-m. va 278⁴-m. — umumiy o‘n olti yoshdan (17-m. 1-q.)."
+   },
+   "ru": {
+    "iz": "Ст. 17 ч. 3 УК (ред. 2026 г.): за ст. 205–210 ответственность с восемнадцати лет. Ст. 169 — с четырнадцати (ст. 17 ч. 2); ст. 243 и ст. 278⁴ — с общих шестнадцати лет (ст. 17 ч. 1)."
+   },
+   "en": {
+    "iz": "CC Art. 17(3) (2026 version): liability for Articles 205–210 starts at eighteen. Art. 169 from fourteen (Art. 17(2)); Art. 243 and Art. 278⁴ from the general age of sixteen (Art. 17(1))."
+   },
+   "iz2": "To‘g‘ri — D. JK 17-m. 3-q. (2026-yil tahriri, ZRU-1151): 205–210-moddalardagi jinoyatlar uchun jinoyat sodir etgunga qadar o‘n sakkiz yoshga to‘lgan shaxslar javobgar. 16 yoshli B.S. yoshi sababli 205-m. subyekti bo‘la olmaydi.\n✗ A) 169-m. — JK 17-m. 2-q. ro‘yxatida, o‘n to‘rt yoshdan.\n✗ B) 243-m. — 2- va 3-q. ro‘yxatlarida yo‘q, umumiy o‘n olti yosh (17-m. 1-q.).\n✗ C) 278⁴-m. — ham umumiy o‘n olti yosh; B.S. aynan shu modda bo‘yicha javobgar."
+  },
+  {
+   "id": "m06b_5",
+   "verdict": "fixed",
+   "basis": "JK 18¹-m. 1-q.: «… ahamiyatini to‘liq darajada anglay olmagan yoki ularni boshqara olmagan aqli raso shaxs»; 18-m. 2-q.: «… ruhiy holati surunkali yoki vaqtincha buzilganligi … anglay olmagan yoki boshqara olmagan»; m06e2 (lex.uz, amaldagi tahrir)",
+   "why": "B («kontuziya 2024 yilda») va C («voqeadan keyin jarohat») distraktorlari sana/xronologiyaga oid bo‘lib, 18/18¹ mezoniga aloqasizligi sababli darhol chiqib ketardi. Ular 18-m. 2-q. va 18¹-m. matnidagi, lekin hal qiluvchi bo‘lmagan belgilar bilan almashtirildi; kalit (D) saqlandi.",
+   "uz": {
+    "o": [
+     "Surunkali ruhiy kasallikka umuman chalinmaganligi",
+     "Harakatlarining ahamiyatini anglay olganligi",
+     "Ruhiy holati buzilganini ekspertiza qayd etganligi",
+     "Anglagan, lekin to‘liq boshqara olmaganligi"
+    ],
+    "iz": "JK 18¹-m.: ahamiyatini TO‘LIQ darajada anglay olmagan yoki boshqara olmagan aqli raso shaxs. JK 18-m. 2-q.: anglay olmagan YOKI boshqara olmagan shaxs aqli noraso — shuning uchun faqat anglagani hal qiluvchi emas; ruhiy holat buzilishi ikkala moddada ham bor; vaqtincha buzilish ham norasolikka olib kelishi mumkin — surunkali kasallik yo‘qligi mezon emas."
+   },
+   "ru": {
+    "o": [
+     "То, что он вообще не страдает хроническим психическим заболеванием",
+     "То, что он мог осознавать значение своих действий",
+     "То, что экспертиза зафиксировала психическое расстройство",
+     "То, что осознавал, но не мог в полной мере руководить"
+    ],
+    "iz": "Ст. 18¹ УК: вменяемое лицо, не способное В ПОЛНОЙ мере осознавать значение своих действий или руководить ими. Ст. 18 ч. 2 УК: невменяем тот, кто не мог осознавать ИЛИ руководить, — поэтому одно лишь осознание не решающее; психическое расстройство есть в обеих статьях; к невменяемости может привести и временное расстройство — отсутствие хронического заболевания не критерий."
+   },
+   "en": {
+    "o": [
+     "That he has no chronic mental illness at all",
+     "That he was able to understand the significance of his actions",
+     "That the examination recorded a mental disorder",
+     "That he understood but could not fully control his actions"
+    ],
+    "iz": "CC Art. 18¹: a sane person unable to FULLY understand the significance of his actions or control them. CC Art. 18(2): a person who could not understand OR could not control is insane, so understanding alone is not decisive; a mental disorder features in both articles; a temporary disorder may also lead to insanity, so the absence of a chronic illness is not a criterion."
+   },
+   "iz2": "To‘g‘ri — D. JK 18¹-m.: ruhiy holati buzilganligi tufayli harakatlarining ahamiyatini TO‘LIQ darajada anglay olmagan yoki ularni boshqara olmagan aqli raso shaxs javobgar. R.X. anglagan, lekin to‘liq boshqara olmagan — boshqarish qobiliyati butunlay yo‘qolmagan, faqat cheklangan.\n✗ A) JK 18-m. 2-q.: vaqtincha buzilish ham norasolikka olib kelishi mumkin — surunkali kasallik yo‘qligi hal qilmaydi.\n✗ B) Anglash yetarli emas: 18-m. 2-q. bo‘yicha boshqara olmagan shaxs ham aqli noraso.\n✗ C) Ruhiy holat buzilishi 18-m. 2-q. da ham, 18¹-m. da ham bor — farqlamaydi."
+  },
+  {
+   "id": "m06b_6",
+   "verdict": "ok",
+   "basis": "JK 94-m. oxirgi qismi: jazoni ijro etish muassasalarining davolash-profilaktika bo‘limlarida majburiy ambulatoriya kuzatuvi «aqli rasolikni istisno etmaydigan tarzda ruhiy holati buzilgan … shaxslarga nisbatan tayinlanishi mumkin»; 93-m. «d»; 96-m. 3-q. (lex.uz, amaldagi tahrir)",
+   "why": "Ozodlikdan mahrum qilinganga davolash jazo o‘talayotgan joyda (96-m. 3-q.) — 93-m. «d» bir ma’noli."
+  },
+  {
+   "id": "m06b_7",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q., 2-q. (169-m. — o‘n to‘rt yosh) (lex.uz, amaldagi tahrir)",
+   "why": "«Zarur va yetarli» — o‘n to‘rt yosh; fuqarolik subyekt belgisi emas. Variantlar teng."
+  },
+  {
+   "id": "m06c_0",
+   "verdict": "fixed",
+   "basis": "JK 19-m. (ZRU-1151, 11.06.2026 tahriri): «Mastlik holatida yoki giyohvandlik vositalari … ta’siri ostida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi. Bunday holat shaxsni aqli noraso deb topish uchun asos bo‘lmaydi»; JK 18¹-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (A, D). 19-m. 2026-yil tahririda (ZRU-1151) — izohga tahrir belgisi qo‘shildi; tahrirdagi «aqli noraso deb topish uchun asos bo‘lmaydi» qoidasi B variantni bevosita rad etadi.",
+   "uz": {
+    "iz": "JK 19-m. (2026-yil tahriri): mastlik holatida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi va bu holat aqli noraso deb topish uchun asos bo‘lmaydi. JK 18¹-m.: to‘liq boshqara olmagan aqli raso shaxs javobgarlikka tortiladi. Xotirani saqlash mastlikni inkor etmaydi — 1,4 promille tibbiy xulosa bilan qayd etilgan."
+   },
+   "ru": {
+    "iz": "Ст. 19 УК (ред. 2026 г.): лицо, совершившее преступление в состоянии опьянения, не освобождается от ответственности, и это состояние не является основанием для признания его невменяемым. Ст. 18¹ УК: вменяемое лицо, не способное в полной мере руководить своими действиями, подлежит ответственности. Сохранение памяти не опровергает опьянения — 1,4 промилле зафиксировано медицинским заключением."
+   },
+   "en": {
+    "iz": "CC Art. 19 (2026 version): a person who committed a crime while intoxicated is not released from liability, and this condition is not a ground for finding him insane. CC Art. 18¹: a sane person unable to fully control his actions is held liable. Retaining memory does not negate intoxication: 1.4 per mille is recorded in a medical report."
+   },
+   "iz2": "To‘g‘ri — A va D. JK 19-m. (2026-yil tahriri, ZRU-1151): mastlik holatida yoki giyohvandlik vositalari va boshqa moddalar ta’sirida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi; bu holat uni aqli noraso deb topish uchun asos bo‘lmaydi. JK 18¹-m.: to‘liq boshqara olmagan aqli raso shaxs javobgar.\n✗ B) 1,4 promille — mastlik, norasolik emas (19-m.).\n✗ C) 18¹-m. javobgarlikdan ozod qilmaydi; sud jazo bilan birga davolash tayinlashi mumkin.\n✗ E) Xotira saqlangani mastlikni inkor etmaydi — u tibbiy xulosa bilan qayd etilgan."
+  },
+  {
+   "id": "m06c_1",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q., 2-q., 4-q.; m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "Sanalar tug‘ilgan kunga to‘g‘ri kelmaydi; kalit (B, D) bir ma’noli."
+  },
+  {
+   "id": "m06c_2",
+   "verdict": "fixed",
+   "basis": "JK 18¹-m. 1-q.; 18¹-m. 2-q.: «… sud tomonidan jazo bilan birga tibbiy yo‘sindagi majburlov choralari tayinlanishi mumkin»; 96-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "To‘g‘ri C varianti («Tibbiy xulosa bo‘lsa, jazo bilan birga davolash mumkin») boshqalaridan sezilarli uzun va yagona shartli («…bo‘lsa») qonuniy tuzilmaga ega bo‘lib, shaklidan bilinardi. Qisqartirildi; mazmun 18¹-m. 2-q. ga mos.",
+   "uz": {
+    "o": [
+     "Tibbiy majburlov tayinlash sud uchun majburiy",
+     "R.X. aqli raso va javobgarlikka tortiladi",
+     "Jazo bilan birga davolash tayinlanishi mumkin",
+     "Kontuziya sababli R.X. aqli noraso deb topiladi",
+     "R.X. ga jazo o‘rniga faqat davolash tayinlanadi"
+    ]
+   },
+   "ru": {
+    "o": [
+     "Назначение принудительных мер для суда обязательно",
+     "R.X. вменяем и подлежит ответственности",
+     "Наряду с наказанием может быть назначено лечение",
+     "Из-за контузии R.X. признаётся невменяемым",
+     "R.X. вместо наказания назначается только лечение"
+    ]
+   },
+   "en": {
+    "o": [
+     "Imposing compulsory medical measures is mandatory",
+     "R.X. is sane and is held liable",
+     "Treatment may be imposed together with punishment",
+     "Because of the contusion R.X. is found insane",
+     "R.X. is given only treatment instead of punishment"
+    ]
+   },
+   "iz2": "To‘g‘ri — B va C. JK 18¹-m. 1-q.: ruhiy holati buzilganligi tufayli harakatlarini to‘liq boshqara olmagan aqli raso shaxs javobgarlikka tortiladi. 18¹-m. 2-q. va JK 96-m. 1-q.: sud jazo bilan BIRGA tibbiy yo‘sindagi majburlov choralarini tayinlashi MUMKIN (96-m.: tibbiy xulosa mavjud bo‘lsa).\n✗ A) Qonun «mumkin» deydi — majburiy emas.\n✗ D) Kontuziya R.X. ni aqli noraso qilmaydi: ekspertiza — aqli raso.\n✗ E) Davolash jazo o‘rniga emas, jazo bilan birga tayinlanadi."
+  },
+  {
+   "id": "m06c_3",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 1-q. (o‘n olti yosh); 17-m. 2-q., 3-q. ro‘yxatlarida 278⁶-m. yo‘q; m06e1 (20.01.2010, 12.01.2026) (lex.uz, amaldagi tahrir)",
+   "why": "«Javobgarlik yoshiga to‘lgunga qadar necha kun» — yosh tug‘ilgan kuni yoki ertasidan to‘lgan hisoblanishi JK matnida emas, doktrina/sud amaliyotida hal qilinadi (javob 8 yoki 9 bo‘lishi mumkin edi). Endi kalendar sanalar orasidagi farq so‘raladi — javob bir ma’noli 8.",
+   "uz": {
+    "t": "B.S. 20.01.2010 da tug‘ilgan va «NurLoader»ni 12.01.2026 da yozgan. Dastur yozilgan sanadan B.S. 278⁶-m. bo‘yicha javobgarlik yoshiga to‘ladigan tug‘ilgan kuni sanasigacha necha kun bor edi? (faqat son)",
+    "iz": "278⁶-m. uchun yosh — o‘n olti (JK 17-m. 1-q.; 2- va 3-q. ro‘yxatlarida yo‘q). B.S. ning 16 yoshga to‘ladigan tug‘ilgan kuni — 20.01.2026; 12.01 dan 20.01 gacha — 8 kun. Qilmish shu yoshga to‘lgunga qadar sodir etilgan — javobgarlik yo‘q."
+   },
+   "ru": {
+    "t": "B.S. родился 20.01.2010 и написал «NurLoader» 12.01.2026. Сколько дней было от даты написания программы до даты дня рождения, в который B.S. достигает возраста ответственности по ст. 278⁶? (только число)",
+    "iz": "Возраст для ст. 278⁶ — шестнадцать лет (ст. 17 ч. 1 УК; в перечнях ч. 2 и 3 её нет). День рождения, в который B.S. исполняется 16, — 20.01.2026; с 12.01 до 20.01 — 8 дней. Деяние совершено до достижения этого возраста — ответственности нет."
+   },
+   "en": {
+    "t": "B.S. was born on 20.01.2010 and wrote \"NurLoader\" on 12.01.2026. How many days were there from the date the program was written to the date of the birthday on which B.S. reaches the age of liability under Art. 278⁶? (number only)",
+    "iz": "The age for Art. 278⁶ is sixteen (CC Art. 17(1); it is not in the lists of parts 2 and 3). The birthday on which B.S. turns 16 is 20.01.2026; from 12.01 to 20.01 is 8 days. The act was committed before he reached this age, so there is no liability."
+   },
+   "iz2": "Bosqichlar:\n1) 278⁶-m. uchun yosh: 17-m. 2-q. va 3-q. (2026-yil tahriri) ro‘yxatlarida yo‘q → umumiy 16 yosh (JK 17-m. 1-q.).\n2) B.S. 20.01.2010 da tug‘ilgan → 16 yoshga to‘ladigan tug‘ilgan kuni sanasi — 20.01.2026.\n3) Dastur yozilgan sana: 12.01.2026. Kalendar farq: 20 − 12 = 8 kun.\nJavob: 8. Xulosa: qilmish talab etilgan yoshga to‘lishidan oldin sodir etilgan — 278⁶-m. bo‘yicha javobgarlik yo‘q. Savol ataylab tug‘ilgan kun SANASIGACHA bo‘lgan farqni so‘raydi: yosh aynan qaysi lahzada to‘lgan hisoblanishi bu yerda ahamiyatsiz."
+  },
+  {
+   "id": "m06c_4",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 3-q. (ZRU-1151, 11.06.2026 tahriri): «122, 123, 125¹, 126¹ (1–2-q.), 127, 127¹, 128¹, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 276¹⁰, 279–302-moddalar … o‘n sakkiz yosh»; 127-m. (ZRU-1151, 11.06.2026 tahriri): «Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish — besh yildan o‘n yilgacha ozodlikdan mahrum qilish» — modda qismlarga bo‘linmagan (lex.uz, amaldagi tahrir)",
+   "why": "(1) «127-m. 3-q.» — eskirgan: 127-m. 2026-yil tahririda (ZRU-1151) bitta qismdan iborat. (2) Faraziy qilmish sanasi 20.01.2026 — aynan tug‘ilgan kun bo‘lib, shu kuni 16 yoshga to‘lgan-to‘lmaganligi doktrinaga bog‘liq (bahsli); 25.01.2026 ga almashtirildi. Javob (2028) va son o‘zgarmaydi; izohga 17-m. 3-q. tahrir belgisi qo‘shildi.",
+   "uz": {
+    "t": "B.S. 20.01.2010 da tug‘ilgan. Faraz qiling: 25.01.2026 da u Sh.A. taklifini qabul qilib, kollejdagi voyaga yetmagan kursdoshlarini jinoyat qilishga jalb etgan (127-m.). 17-m. ga ko‘ra B.S. shu modda bo‘yicha javobgar bo‘lishi uchun qilmish eng erta qaysi yilda sodir etilgan bo‘lishi kerak edi? (faqat son)",
+    "iz": "JK 17-m. 3-q. (2026-yil tahriri): 127-m. dagi jinoyat uchun jinoyat sodir etgunga qadar o‘n sakkiz yoshga to‘lgan shaxslar javobgar. B.S. 18 yoshga 20.01.2028 da to‘ladi — eng erta 2028 yil. 25.01.2026 da u 16 yoshda: umumiy yosh (17-m. 1-q.) yetarli bo‘lsa ham, 127-m. uchun subyekt emas."
+   },
+   "ru": {
+    "t": "B.S. родился 20.01.2010. Допустим: 25.01.2026, приняв предложение Sh.A., он вовлёк несовершеннолетних однокурсников по колледжу в совершение преступления (ст. 127). В каком году самое раннее должно было быть совершено деяние, чтобы согласно ст. 17 B.S. подлежал ответственности по этой статье? (только число)",
+    "iz": "Ст. 17 ч. 3 УК (ред. 2026 г.): за преступление по ст. 127 отвечают лица, достигшие до совершения преступления восемнадцати лет. 18 лет B.S. исполнится 20.01.2028 — значит, самое раннее 2028 год. 25.01.2026 ему 16 лет: хотя общего возраста (ст. 17 ч. 1) достаточно, по ст. 127 он не субъект."
+   },
+   "en": {
+    "t": "B.S. was born on 20.01.2010. Suppose that on 25.01.2026, accepting Sh.A.'s proposal, he drew his underage college classmates into committing a crime (Art. 127). Under Art. 17, in which year at the earliest would the act have had to be committed for B.S. to be liable under this article? (number only)",
+    "iz": "CC Art. 17(3) (2026 version): for the crime under Art. 127, persons who had reached eighteen before committing the crime are liable. B.S. turns 18 on 20.01.2028, so the earliest is 2028. On 25.01.2026 he is 16: although the general age (Art. 17(1)) is sufficient, he is not a subject under Art. 127."
+   },
+   "iz2": "Bosqichlar:\n1) 127-m. (voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish; 2026-yil tahririda bitta qism) JK 17-m. 3-q. (2026-yil tahriri) ro‘yxatida — jinoyat sodir etgunga qadar o‘n sakkiz yoshga to‘lgan shaxslar javobgar.\n2) B.S. 20.01.2010 da tug‘ilgan: 2010 + 18 = 2028 → 18 yoshga 20.01.2028 da to‘ladi.\n3) Shu yoshga to‘lgandan keyin sodir etilgan jalb qilish uchun u 127-m. subyekti bo‘ladi.\nJavob: 2028. 25.01.2026 da u 16 yoshda: umumiy yosh (17-m. 1-q.) yetarli bo‘lsa ham, 18 yoshli maxsus ro‘yxat uchun yetarli emas."
+  },
+  {
+   "id": "m06c_5",
+   "verdict": "fixed",
+   "basis": "m06e2 (sud-psixiatriya ekspertizasi: «aqli raso, ruhiy holati buzilgan (aqli rasolikni istisno etmaydi)»); JK 18¹-m. (lex.uz, amaldagi tahrir)",
+   "why": "Savol «R.X. aqli raso, lekin … to‘liq boshqara olmaganini (18¹-m.)» deb natijani aytib, m06b_1, m06b_5, m06c_2, m06d_5 javoblarini ochib qo‘yardi. Savol neytral qilindi.",
+   "uz": {
+    "t": "Qaysi dalil R.X. ning qilmish paytidagi ruhiy holati va aqli rasoligi masalasini hal qiladi?"
+   },
+   "ru": {
+    "t": "Какая улика решает вопрос о психическом состоянии и вменяемости R.X. во время деяния?"
+   },
+   "en": {
+    "t": "Which piece of evidence resolves the question of R.X.'s mental state and sanity at the time of the act?"
+   },
+   "iz2": "To‘g‘ri dalil — m06e2 (R.X. bo‘yicha sud-psixiatriya ekspertizasi). Unda R.X. surunkali kasallikka chalinmagani, voqea paytida harakatlarining ahamiyatini anglagani, lekin 2024 yildagi kontuziya tufayli ularni to‘liq boshqara olmagani qayd etilgan; xulosa: aqli raso, ruhiy holati buzilgan (aqli rasolikni istisno etmaydi) — JK 18¹-m.\nBoshqalari: m04e3 — R.X. ning bosh jarohati haqidagi tez yordam kartasi (somatik, psixiatrik emas); m05e2 — R.X. ning o‘z ko‘rsatmasi; m06e1 — B.S. ning tug‘ilganlik guvohnomasi."
+  },
+  {
+   "id": "m06c_6",
+   "verdict": "ok",
+   "basis": "m06e1 (tug‘ilgan sana 20.01.2010); JK 17-m. (lex.uz, amaldagi tahrir)",
+   "why": "Dalil savoli; distraktorlar yoshni aniqlashga xizmat qilmaydi."
+  },
+  {
+   "id": "m06c_7",
+   "verdict": "fixed",
+   "basis": "JK 56-m. 1-q. «o»: mastlik holatida jinoyat sodir etish — og‘irlashtiruvchi holat; 56-m. 2-q.: sud … og‘irlashtiruvchi holat deb topmasligi ham mumkin; JK 19-m. (ZRU-1151, 11.06.2026 tahriri): «Mastlik holatida yoki giyohvandlik vositalari … ta’siri ostida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi. Bunday holat shaxsni aqli noraso deb topish uchun asos bo‘lmaydi»; 55-m. (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri. 19-m. 2026-yil tahririda — izohga tahrir belgisi qo‘shildi. | Tekshiruvchi: Kalit to‘g‘ri, lekin izohdagi 56-m. 1-q. «o» ham 2026-yil (ZRU-1151, 12.06.2026) tahririda — QOIDALAR 1-bo‘lim bo‘yicha belgi kerak (19-m. ga qo‘yilgan, 56-m. ga yo‘q).",
+   "uz": {
+    "iz": "JK 56-m. 1-q. «o» (2026-yil tahriri): mastlik holatida jinoyat sodir etish — og‘irlashtiruvchi holat; 56-m. 2-q.: sud jinoyat xususiyatini e’tiborga olib uni og‘irlashtiruvchi deb topmasligi ham mumkin. JK 19-m. (2026-yil tahriri): mastlik javobgarlikdan ozod qilmaydi; 55-m. da mastlik yo‘q."
+   },
+   "ru": {
+    "iz": "Ст. 56 ч. 1 п. «о» УК (ред. 2026 г.): совершение преступления в состоянии опьянения — отягчающее обстоятельство; ст. 56 ч. 2: суд, учитывая характер преступления, может и не признать его отягчающим. Ст. 19 УК (ред. 2026 г.): опьянение не освобождает от ответственности; в ст. 55 опьянения нет."
+   },
+   "en": {
+    "iz": "CC Art. 56(1)(n) (2026 version): committing a crime while intoxicated is an aggravating circumstance; Art. 56(2): the court, taking into account the nature of the crime, may decide not to treat it as aggravating. CC Art. 19 (2026 version): intoxication does not release from liability; Art. 55 does not mention intoxication."
+   },
+   "iz2": "To‘g‘ri — A. JK 56-m. 1-q. «o» (2026-yil tahriri, ZRU-1151): mastlik holatida (yoki giyohvandlik vositalari va boshqa moddalar ta’sirida) jinoyat sodir etish — jazoni og‘irlashtiruvchi holat. 56-m. 2-q.: sud jinoyat xususiyatini e’tiborga olib uni og‘irlashtiruvchi deb topmasligi ham mumkin — shuning uchun «sud ixtiyoriga ko‘ra».\n✗ B) JK 55-m. dagi yengillashtiruvchi holatlar ro‘yxatida mastlik yo‘q.\n✗ C) JK 19-m. (2026-yil tahriri): mastlik javobgarlikdan ozod qilmaydi va norasolikka asos bo‘lmaydi.\n✗ D) «Har doim majburiy» — 56-m. 2-q. ga zid."
+  },
+  {
+   "id": "m06d_0",
+   "verdict": "ok",
+   "basis": "JK 18-m. 2-q.; m06e4 (01.02–05.02.2026 anglay olmagan) (lex.uz, amaldagi tahrir)",
+   "why": "Qilmish paytida aqli noraso — javobgar emas; bir ma’noli."
+  },
+  {
+   "id": "m06d_1",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q.; 17-m. 2-q., 3-q. ro‘yxatlarida 278⁶-m. yo‘q (lex.uz, amaldagi tahrir)",
+   "why": "15 yosh, 278⁶-m. — 16 yoshdan; bir ma’noli."
+  },
+  {
+   "id": "m06d_2",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q. (278⁴-m. — umumiy 16 yosh) (lex.uz, amaldagi tahrir)",
+   "why": "Faraz: 15 yoshda — subyekt emas; bir ma’noli."
+  },
+  {
+   "id": "m06d_3",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q., 4-q. (lex.uz, amaldagi tahrir)",
+   "why": "16 yosh, voyaga yetmagan; bir ma’noli."
+  },
+  {
+   "id": "m06d_4",
+   "verdict": "ok",
+   "basis": "JK 17-m. 2-q. (169-m. — 14 yosh), 4-q. (lex.uz, amaldagi tahrir)",
+   "why": "15 yosh, 169-m. uchun yetarli, voyaga yetmagan; bir ma’noli."
+  },
+  {
+   "id": "m06d_5",
+   "verdict": "ok",
+   "basis": "JK 18¹-m. (lex.uz, amaldagi tahrir)",
+   "why": "Aqli raso, to‘liq boshqara olmagan — 18¹-m.; bir ma’noli."
+  },
+  {
+   "id": "m06d_6",
+   "verdict": "fixed",
+   "basis": "JK 19-m. (ZRU-1151, 11.06.2026 tahriri): «Mastlik holatida yoki giyohvandlik vositalari … ta’siri ostida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi. Bunday holat shaxsni aqli noraso deb topish uchun asos bo‘lmaydi» (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri. 19-m. 2026-yil tahririda — izohga tahrir belgisi qo‘shildi.",
+   "uz": {
+    "iz": "JK 19-m. (2026-yil tahriri): mastlik javobgarlikdan ozod qilmaydi va norasolikka asos emas — umumiy asosda javobgar."
+   },
+   "ru": {
+    "iz": "Ст. 19 УК (ред. 2026 г.): опьянение не освобождает от ответственности и не является основанием невменяемости — отвечает на общих основаниях."
+   },
+   "en": {
+    "iz": "CC Art. 19 (2026 version): intoxication does not release from liability and is not a ground for insanity, so he is liable on general grounds."
+   },
+   "iz2": "Javob — javobgar, umumiy asosda. JK 19-m. (2026-yil tahriri, ZRU-1151): mastlik holatida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi va bu holat uni aqli noraso deb topish uchun asos bo‘lmaydi. J.E. 42 yoshda, aqli raso deb topilgan — 17-m. 1-q. talablari bajarilgan.\n18¹-m. emas — mastlik ruhiy holat buzilishi sifatida baholanmaydi. Jazo tayinlashda mastlik og‘irlashtiruvchi holat bo‘lishi mumkin (JK 56-m. 1-q. «o»; sud 2-q. bo‘yicha uni hisobga olmasligi ham mumkin)."
+  },
+  {
+   "id": "m06d_7",
+   "verdict": "ok",
+   "basis": "JK 18-m. 1-q. (qilmish sodir etish vaqtida); 17-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "06.02 da aqli raso, 19 yosh — umumiy asosda; bir ma’noli."
+  },
+  {
+   "id": "m06z_0",
+   "verdict": "ok",
+   "basis": "JK 18-m. 1-q., 2-q., 3-q.; 92-m.; 18¹-m.; m06e4 (lex.uz, amaldagi tahrir)",
+   "why": "Aqli rasolik qilmish vaqtiga nisbatan aniqlanadi — bir ma’noli; variantlar teng."
+  },
+  {
+   "id": "m06z_1",
+   "verdict": "fixed",
+   "basis": "JK 17-m. 1-q.; JK 19-m. (ZRU-1151, 11.06.2026 tahriri): «Mastlik holatida yoki giyohvandlik vositalari … ta’siri ostida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi. Bunday holat shaxsni aqli noraso deb topish uchun asos bo‘lmaydi»; 18-m. 2-q.; 18¹-m. (lex.uz, amaldagi tahrir)",
+   "why": "Kalit to‘g‘ri (A, B, D). 19-m. 2026-yil tahririda — izohga tahrir belgisi qo‘shildi.",
+   "uz": {
+    "iz": "B.S.: 12.01.2026 da 15 yosh — 278⁶-m. bo‘yicha subyekt emas; 03.02.2026 da 16 yosh — 278⁴-m. uchun yetarli (JK 17-m. 1-q.). R.X. — JK 18¹-m.; U.Q. — JK 18-m. 2-q.; J.E. — JK 19-m. (2026-yil tahriri): mastlik norasolikka asos bo‘lmaydi."
+   },
+   "ru": {
+    "iz": "B.S.: 12.01.2026 — 15 лет, по ст. 278⁶ не субъект; 03.02.2026 — 16 лет, для ст. 278⁴ достаточно (ст. 17 ч. 1 УК). R.X. — ст. 18¹ УК; U.Q. — ст. 18 ч. 2 УК; J.E. — ст. 19 УК (ред. 2026 г.): опьянение не является основанием невменяемости."
+   },
+   "en": {
+    "iz": "B.S.: on 12.01.2026 aged 15, not a subject under Art. 278⁶; on 03.02.2026 aged 16, sufficient for Art. 278⁴ (CC Art. 17(1)). R.X.: CC Art. 18¹; U.Q.: CC Art. 18(2); J.E.: CC Art. 19 (2026 version), intoxication is not a ground for insanity."
+   },
+   "iz2": "To‘g‘ri — A, B va D. B.S.: 12.01.2026 da 15 yoshda — 278⁶-m. (umumiy 16 yosh) bo‘yicha subyekt emas; 03.02.2026 da 16 yoshda — 278⁴-m. uchun yetarli (JK 17-m. 1-q.). R.X. — aqli raso, to‘liq boshqara olmagan: JK 18¹-m. U.Q. — qilmish paytida anglay olmagan: JK 18-m. 2-q., javobgarlikka tortilmaydi.\n✗ C) JK 19-m. (2026-yil tahriri): mastlik norasolikka asos bo‘lmaydi — J.E. aqli raso.\n✗ E) 03.02.2026 da B.S. 16 yoshga to‘lgan (20.01.2026 da)."
+  },
+  {
+   "id": "m06z_2",
+   "verdict": "ok",
+   "basis": "JK 82-m. 1-q.: «Jarima BHMning ikki baravaridan yigirma baravarigacha miqdorda tayinlanadi»; 17-m. 4-q.; 278⁴-m. 1-q. (lex.uz, amaldagi tahrir)",
+   "why": "20 — bir ma’noli."
+  },
+  {
+   "id": "m06z_3",
+   "verdict": "ok",
+   "basis": "JK 17-m. 1-q., 2-q.; m06e1 (lex.uz, amaldagi tahrir)",
+   "why": "Epizodlar sanasi tug‘ilgan kunga to‘g‘ri kelmaydi; (2) va (3) bir ma’noli."
+  }
+ ]
+}

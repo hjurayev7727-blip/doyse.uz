@@ -1,0 +1,360 @@
+{
+ "mission": "m08",
+ "q": {
+  "m08a_0": {
+   "t": "A.X., R.X.'s older brother, on 02.02, without knowing their purpose, took a petrol canister and a warehouse plan from his younger brother for safekeeping; on 04.02, having learned of the incident and without any prior promise, he buried them in the garden. A.X. is liable for concealing a crime under Art. 241(2).",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. CC Art. 31(3): close relatives of a suspect, accused or defendant are not held liable for concealing a crime without a prior promise. A brother is a close relative, so Art. 241(2) does not apply to A.X."
+  },
+  "m08a_1": {
+   "t": "A person who [[induced]] the commission of a crime is deemed an [[instigator]], and a person who [[directed]] the preparation or commission of a crime is deemed an [[accessory]]; in the group, SOYA took charge of \"plan and timing\".",
+   "iz": "Wrong fragment: \"accessory\". CC Art. 28(3): a person who directed the preparation or commission of a crime is an organizer. A person who induced it is an instigator (Art. 28(4)); an accessory is covered by Art. 28(5)."
+  },
+  "m08a_2": {
+   "t": "Warehouse worker Q.B. is not related to R.X. On 03.02 he knew for certain that R.X. had tried to steal the disks and had fought with the guard, but told no one; assume the investigation classified R.X.'s act as a grave crime. Q.B. may be held liable under Art. 241(1).",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 31(1): failure to report without a prior promise entails liability only in the cases provided for in Arts. 155¹ and 241. CC Art. 241(1) covers failure to report a grave or especially grave crime known for certain. Q.B. is not a close relative, so the Art. 31(3) exemption does not extend to him."
+  },
+  "m08a_3": {
+   "t": "The [[prior]] uniting of two or more persons into a group for joint criminal activity is deemed an [[organized group]], and a similar uniting of two or more organized groups is deemed [[complex complicity]]; SOYA_Ops was formed on [[05.12.2025]].",
+   "iz": "Wrong fragment: \"complex complicity\". CC Art. 29(5): the prior uniting of two or more organized groups for criminal activity is a criminal association. Complex complicity is commission by prior conspiracy (Art. 29(3)). SOYA_Ops is an organized group (Art. 29(4))."
+  },
+  "m08a_4": {
+   "t": "The SOYA_Ops group was formed on 05.12.2025 with roles assigned and ran 3 test runs before the \"big job\". Since the group had only four people, this is simple complicity.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Simple complicity is participation without prior conspiracy (CC Art. 29(2)). The members of SOYA_Ops united in advance for joint criminal activity: an organized group (CC Art. 29(4)). The law requires two or more persons; the number of members is not decisive."
+  },
+  "m08a_5": {
+   "t": "For concealing a crime without a prior promise, the [[close relatives]] of a suspect [[are held]] liable — R.X.'s [[older brother]] A.X. on 04.02, without any prior promise, [[buried in the garden]] the petrol canister and the warehouse plan.",
+   "iz": "Wrong fragment: \"are held\". CC Art. 31(3): close relatives \"are not held\" liable for failure to report or concealment without a prior promise. The other fragments match evidence m08e3."
+  },
+  "m08a_6": {
+   "t": "F.T. promised back in December to convert the money into crypto and on 03.02 converted 2 100 000 000 UZS into USDT. With respect to the theft he is not an involved person under Art. 31 but an accessory under Art. 28.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. CC Art. 28(5) (final part): a person who promised in advance to conceal, acquire or sell items obtained by criminal means is an accessory. CC Art. 31 covers only the case \"without a prior promise\" (involvement in a crime)."
+  },
+  "m08a_7": {
+   "t": "If an organizer, instigator or accessory [[voluntarily]] renounces the crime and takes [[all]] measures within his power [[in good time]] to prevent the crime, this [[mitigates]] his punishment; if Sh.A. wants to leave the group, these are the conditions to be checked.",
+   "iz": "Wrong fragment: \"mitigates\". CC Art. 30(5): such voluntary renunciation \"excludes\" liability for complicity in the crime; it is not limited to mitigating the punishment."
+  },
+  "m08a_8": {
+   "t": "On 20.01.2026 B.S. turned down Sh.A.'s request to \"help persuade the students\", saying \"I'm not getting involved\", and Sh.A. collected the 40 cards himself. In the card-collecting episode, B.S. is not an accessory.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. Complicity requires intentional joint participation (CC Art. 27); an accessory assists by advice, instructions, providing means or removing obstacles (Art. 28(5)). B.S. made no contribution to collecting the cards (m08e4). This does not affect the episode in which he wrote the program."
+  },
+  "m08a_9": {
+   "t": "For an act [[not covered]] by the criminal intent of the other participants, the [[organizer]] is liable: R.X. was ordered to carry out and burn [[only the disks]], but he attacked J.E. [[with a pipe]].",
+   "iz": "Wrong fragment: \"organizer\". CC Art. 30(4): for an act not covered by the criminal intent of the other participants, \"the person who committed it\" is liable (the perpetrator's excess). R.X. himself answers for the attack with the pipe."
+  },
+  "m08b_0": {
+   "t": "In the SOYA_Ops chat (05.12.2025) SOYA wrote: \"Pavel: access and transfer\". On 03.02.2026 from 01:12 to 04:55, P.O. logged into the NurPay system from Almaty and transferred 3 840 000 000 UZS to 212 cards. What is P.O.'s role in the theft and its basis in the CC?",
+   "o": [
+    "Organizer: CC Art. 28(3)",
+    "Perpetrator: CC Art. 28(2)",
+    "Accessory: CC Art. 28(5)",
+    "Perpetrator: CC Art. 28(3)"
+   ],
+   "iz": "A person who directly committed the crime, in whole or in part, is the perpetrator (CC Art. 28(2)). P.O. himself performed the actus reus of the theft. Art. 28(3) defines the organizer; using a technical tool does not turn him into an accessory."
+  },
+  "m08b_1": {
+   "t": "On 05.12.2025 SOYA assigned roles to the group members (\"Me: plan and timing\"), on 02.02.2026 gave the order \"Time: tomorrow night\", but never logged into the system himself or touched the money. What is SOYA's role?",
+   "o": [
+    "Organizer: CC Art. 28(3)",
+    "Instigator: CC Art. 28(4)",
+    "Perpetrator: CC Art. 28(2)",
+    "Accessory: CC Art. 28(5)"
+   ],
+   "iz": "A person who directed the preparation or commission of a crime is the organizer (CC Art. 28(3)). SOYA assigned roles and set the timing, which is direction; an instigator only induces (Art. 28(4)) and does not direct."
+  },
+  "m08b_2": {
+   "t": "R.X.'s older brother A.X.: \"On 02.02 my younger brother gave me a second canister of petrol and the warehouse plan to keep, without saying why. On 04.02, having learned what happened, I buried them in the garden. I had promised nothing in advance.\" How is A.X. assessed?",
+   "o": [
+    "Liable: CC Art. 241(2)",
+    "Accessory: CC Art. 28(5)",
+    "Liable: CC Art. 241(1)",
+    "Not liable: CC Art. 31(3)"
+   ],
+   "iz": "On 02.02 A.X. did not know the purpose of the items: no intent and no complicity (CC Art. 27); nor did he make a prior promise, so he is not an accessory (Art. 28(5)). Knowingly concealing them on 04.02 is involvement in a crime (Art. 31(2)), but a brother is a close relative: not liable under CC Art. 31(3)."
+  },
+  "m08b_3": {
+   "t": "Warehouse worker Q.B. (not related to R.X.) knew for certain on 03.02 that R.X. had tried to steal the disks and had fought with the guard, but told no one. Assumption: the investigation classified R.X.'s act as a grave crime. Which rule applies to Q.B.?",
+   "o": [
+    "Liable: CC Art. 241(2)",
+    "Not liable: CC Art. 31(3)",
+    "Liable: CC Art. 241(1)",
+    "Accessory: CC Art. 28(5)"
+   ],
+   "iz": "Failure to report a grave crime known for certain, without a prior promise, falls under CC Art. 241(1) (referenced by Art. 31(1)). Art. 241(2) is concealment, and Q.B. concealed nothing. Art. 31(3) applies only to close relatives; being a co-worker is not kinship."
+  },
+  "m08b_4": {
+   "t": "On 05.12.2025 SOYA, P.O., F.T. and Sh.A. united into the \"SOYA_Ops\" group, assigned roles, carried out 3 \"test\" operations and then did the \"big job\" on 03.02.2026. Which form of complicity is this?",
+   "o": [
+    "Complex complicity: CC Art. 29(3)",
+    "Organized group: CC Art. 29(4)",
+    "Criminal association: CC Art. 29(5)",
+    "Simple complicity: CC Art. 29(2)"
+   ],
+   "iz": "The prior uniting into a group for joint criminal activity is an organized group (CC Art. 29(4)). Conspiring for just one crime would be complex complicity (Art. 29(3)); a criminal association requires at least two organized groups (Art. 29(5))."
+  },
+  "m08b_5": {
+   "t": "R.X.: \"I was only ordered to carry out the disks and burn them.\" In the warehouse video at 02:31:10, R.X. tried to strike J.E. on the head with a pipe. The investigation established that the person who gave the order neither planned nor agreed to an attack on the guard. Who is liable for the attack?",
+   "o": [
+    "R.X. and the person giving the order: CC Art. 30(1)",
+    "Only the person giving the order: CC Art. 28(3)",
+    "R.X. and the person giving the order: CC Art. 30(3)",
+    "Only R.X. himself: CC Art. 30(4)"
+   ],
+   "iz": "CC Art. 30(4): for an act not covered by the criminal intent of the other participants, the person who committed it is liable (the perpetrator's excess). Art. 30(3) likewise establishes liability only for crimes covered by intent."
+  },
+  "m08b_6": {
+   "t": "Between 20 and 28.01.2026 Sh.A. bought and collected 40 cards from students at 300 000 UZS each; on 03.02 the stolen money was transferred to exactly such cards. In SOYA's chat: \"Sherzod: cards\". What is Sh.A.'s role in the theft?",
+   "o": [
+    "Accessory: assisted by providing means",
+    "Perpetrator: partly committed the theft himself",
+    "Instigator: induced the students to sell",
+    "Organizer: directed the card operation"
+   ],
+   "iz": "A person who assisted the commission of a crime by providing means is an accessory (CC Art. 28(5)). Sh.A. did not log into the system or make the transfer (not a perpetrator, Art. 28(2)). The students did not commit the theft, so persuading them is not instigation (Art. 28(4))."
+  },
+  "m08b_7": {
+   "t": "P.O., as perpetrator of the theft, is liable under Art. 169(4). SOYA and F.T. did not log into the system or transfer the money themselves, but took part in the theft. Under which article are they held liable for their part in the theft?",
+   "o": [
+    "Only under Art. 28 as a separate crime",
+    "Failure to report a crime: under Art. 241",
+    "Under Art. 169, under which the perpetrator is liable",
+    "Only for their own actions: under Art. 243"
+   ],
+   "iz": "CC Art. 30(1): the organizer, instigator and accessories are liable under the article of the Special Part establishing the perpetrator's liability (with reference to Art. 28). Art. 28 is not a separate set of elements of a crime; Art. 241 is for non-participants."
+  },
+  "m08c_0": {
+   "t": "Which persons are participants in the theft of 03.02.2026? (select 2 or 3 correct answers)",
+   "o": [
+    "A.X.: the brother who buried the petrol canister and the plan",
+    "P.O.: the person who logged into the system and transferred the money",
+    "Q.B.: the worker who knew but did not report",
+    "F.T.: promised in advance and converted into USDT",
+    "Sh.A.: the courier who collected and supplied 40 cards"
+   ],
+   "iz": "P.O. is the perpetrator (CC Art. 28(2)), F.T. an accessory who made a prior promise, Sh.A. an accessory who provided means (Art. 28(5)). A.X. and Q.B. acted without a prior promise: involvement in a crime (CC Art. 31), not complicity."
+  },
+  "m08c_1": {
+   "t": "Which conclusions are correct about A.X. (R.X.'s older brother who, having learned of the incident on 04.02, without a prior promise buried the petrol canister and warehouse plan he had taken on 02.02 without knowing their purpose) and Q.B. (not a relative, knew for certain and did not report)? Treat R.X.'s act as a grave crime. (select 2 or 3 correct answers)",
+   "o": [
+    "Q.B. may be liable under CC Art. 241(1)",
+    "Q.B. is exempt under Art. 31(3) as a co-worker",
+    "A.X. is an accessory for taking the means for safekeeping on 02.02",
+    "A.X. is a close relative and not liable under Art. 31(3)",
+    "A.X. is liable under Art. 241(2) for concealment"
+   ],
+   "iz": "Q.B.: failure to report a grave crime (CC Art. 241(1), Art. 31(1)); Art. 31(3) applies only to close relatives. A.X. is a close relative who concealed without a prior promise: not liable under CC Art. 31(3). On 02.02 A.X. did not know the purpose: no intent (Art. 27) and no prior promise (Art. 28(5))."
+  },
+  "m08c_2": {
+   "t": "Which statutory features required to find SOYA_Ops an organized group are present in the facts of the case? (select 2 or 3 correct answers)",
+   "o": [
+    "Two or more persons: SOYA, P.O., F.T. and Sh.A.",
+    "A group of at least five members with a written charter",
+    "United in advance, on 05.12.2025, well before the theft",
+    "The uniting of two or more organized groups",
+    "Not a single job but joint activity: 3 tests and the \"big job\""
+   ],
+   "iz": "CC Art. 29(4): the prior uniting of two or more persons into a group for joint criminal activity. A number of members (five) or a charter is not required; the uniting of two groups is a criminal association (Art. 29(5))."
+  },
+  "m08c_3": {
+   "t": "Q.B. is not a relative, knew for certain about R.X.'s grave crime and did not report it, without a prior promise. What is the maximum term of imprisonment, in years, that may be imposed on him under CC Art. 241(1)? (number only)",
+   "iz": "Sanction of CC Art. 241(1): ... or imprisonment for up to three years. The maximum is 3 years. 5 years is the sanction of Art. 241(2) for concealment, and Q.B. concealed nothing.",
+   "u": "years"
+  },
+  "m08c_4": {
+   "t": "P.O. is charged with attempt under CC Art. 169(4) for the second wave (05:10, 1 200 000 000 UZS) and has been found a member of the SOYA_Ops organized group. What is the maximum term of imprisonment, in years, for this attempt? (number only)",
+   "iz": "CC Art. 169(4): from eight to fifteen years. The \"three quarters\" cap for attempt (11,25 years) does not apply to members of an organized group under CC Art. 58(2)(a), so the maximum is 15 years.",
+   "u": "years"
+  },
+  "m08c_5": {
+   "t": "Which evidence confirms, in the group leader's own words, that F.T.'s promise to convert the money into crypto was given before the theft (for accessory liability)?",
+   "iz": "m08e1 (05.12.2025): \"Farrux: converting the money to crypto, agreed in advance, 12% is yours\" — the words of the group leader SOYA. A prior promise is the feature of accessory liability under CC Art. 28(5). m08e2 also confirms the promise, but in F.T.'s own words, not the leader's."
+  },
+  "m08c_6": {
+   "t": "Which evidence shows that the person who concealed the petrol canister and warehouse plan is a close relative and promised nothing in advance?",
+   "iz": "m08e3: A.X. is R.X.'s older brother: \"I had promised nothing in advance.\" This provides both conditions for applying CC Art. 31(3). m04e2 is the list of items, m07e4 R.X.'s own statement; they are not about A.X."
+  },
+  "m08c_7": {
+   "t": "Suppose: on 25.01.2026 Sh.A. handed the collected cards to SOYA and left the group saying \"I'm out\", but did not take the cards back or tell anyone; the theft on 03.02 was committed using those cards. Is his liability for complicity excluded?",
+   "o": [
+    "No: he did not take all measures within his power to prevent it",
+    "Yes: he left the group in good time, before the crime began",
+    "Yes: voluntary renunciation under Art. 26 suffices for a participant too",
+    "No, but he is not an accessory and is liable only under Art. 241"
+   ],
+   "iz": "CC Art. 30(5): the liability of an organizer, instigator or accessory is excluded only if he took, in good time, all measures within his power to prevent the crime. The means Sh.A. supplied (the cards) were used in the crime, and he did nothing."
+  },
+  "m08d_0": {
+   "t": "P.O. logged into the NurPay system from Almaty and transferred 3 840 000 000 UZS to 212 cards",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Directly committed the crime: CC Art. 28(2) (perpetrator).",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_1": {
+   "t": "SOYA assigned roles on 05.12.2025 and gave the order \"Time: tomorrow night\" on 02.02",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Directed the preparation and commission of the crime: CC Art. 28(3) (organizer).",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_2": {
+   "t": "F.T., having promised in advance in December, converted the stolen money into USDT between 06:00 and 08:00",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Prior promise to conceal items obtained by criminal means: CC Art. 28(5) (accessory), not Art. 31.",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_3": {
+   "t": "Sh.A. bought 40 cards from students at 300 000 UZS each and supplied the cards to receive the money",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Assisted the commission of the crime by providing means: CC Art. 28(5) (accessory).",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_4": {
+   "t": "B.S., knowing it was needed to obtain the money, wrote the \"NurLoader\" program and gave it to SOYA for 1 500 USDT",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Intentionally assisted by providing an instrument of the crime: CC Art. 28(5) (accessory); the age of criminal responsibility for Art. 169 is 14 (Art. 17(2)).",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_5": {
+   "t": "A.X., having learned the facts on 04.02, buried the petrol canister and warehouse plan he had taken on 02.02 without knowing their purpose",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "On 02.02 there was no intent (CC Art. 27) and no promise; concealment on 04.02 without a prior promise is involvement in a crime (CC Art. 31(2)), not complicity; as a close relative he is not liable under Art. 31(3).",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_6": {
+   "t": "Q.B., knowing for certain that R.X. had tried to steal the disks and fought with the guard, did not report it",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Failure to report is involvement in a crime (CC Art. 31(1)); if the crime is grave, separate liability under Art. 241(1), not complicity.",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08d_7": {
+   "t": "Student M.Yu. sold his card to Sh.A. for 300 000 UZS without knowing what would happen to it",
+   "o": [
+    "Perpetrator",
+    "Organizer",
+    "Accessory",
+    "Not a participant"
+   ],
+   "iz": "Complicity is only intentional joint participation (CC Art. 27); M.Yu. did not know about the crime, so he is not a participant.",
+   "ttl": "Sort the participants and involved persons"
+  },
+  "m08z_0": {
+   "t": "After the incident, two people became involved in R.X.'s act: R.X.'s older brother A.X., having learned of the incident on 04.02, without a prior promise buried in the garden the petrol canister and warehouse plan he had taken from his younger brother on 02.02 without knowing their purpose; warehouse worker Q.B., who is not a relative, knew for certain of R.X.'s attempted theft and fight with the guard and told no one. The investigation classified R.X.'s act as a grave crime. Who is liable?",
+   "o": [
+    "Only A.X.: Art. 241(2); Q.B. is not liable under Art. 31(3)",
+    "Both: A.X. under Art. 241(2), Q.B. under Art. 241(1)",
+    "Only Q.B.: Art. 241(1); A.X. is not liable under Art. 31(3)",
+    "Both are accessories to R.X.'s crime under Art. 28(5)"
+   ],
+   "iz": "Q.B. knew for certain of a grave crime and did not report it: CC Art. 241(1) (Art. 31(1)). A.X. is a close relative who concealed without a prior promise: not held liable under CC Art. 31(3). Neither made a prior promise, so neither is an accessory (Art. 28(5))."
+  },
+  "m08z_1": {
+   "t": "On 05.12.2025 SOYA formed the SOYA_Ops organized group, assigned roles, and on 02.02.2026 said \"Time: tomorrow night\". On 03.02 P.O. carried out the theft and F.T. converted the money into USDT. Separately, R.X. had been ordered only to carry out and burn the disks, but he attacked J.E. with a pipe. Which conclusions about SOYA's liability are correct? (select 2 or 3 correct answers)",
+   "o": [
+    "SOYA is the organizer: he directed by setting roles and timing",
+    "SOYA is liable for all the group's crimes covered by his intent",
+    "SOYA is not the perpetrator, so he is liable only under Art. 28",
+    "SOYA is also liable, together with the perpetrator, for R.X.'s attack on J.E.",
+    "SOYA is liable only for the 3 test operations the group carried out"
+   ],
+   "iz": "SOYA is the organizer (CC Art. 28(3)). CC Art. 30(3): a person who formed an organized group is liable for all crimes committed by the group that were covered by his intent. Liability is under the perpetrator's article (Art. 30(1)); Art. 28 is not self-standing. For the attack outside the intent, only R.X. is liable (Art. 30(4))."
+  },
+  "m08z_2": {
+   "t": "Suppose: the petrol canister and warehouse plan were concealed not by R.X.'s older brother A.X. but by warehouse worker Q.B., who is not a relative, after he learned of the incident and without any prior promise. R.X.'s act has been classified as a grave crime. What is the maximum term of imprisonment, in years, that may be imposed on Q.B. under CC Art. 241? (number only)",
+   "iz": "Concealment without a prior promise is involvement in a crime (CC Art. 31(2)), which entails liability only in the cases provided for in Art. 241. CC Art. 241(2) (concealment of a grave or especially grave crime): imprisonment for up to five years. Q.B. is not a close relative, so Art. 31(3) does not apply.",
+   "u": "years"
+  },
+  "m08z_3": {
+   "t": "Suppose: F.T. was not a member of the SOYA_Ops group and promised nothing. On the morning of 03.02.2026 he was approached for the first time; knowing the money was stolen, he converted 2 100 000 000 UZS into USDT and moved it to a wallet. What is F.T.'s legal position with respect to the theft itself?",
+   "o": [
+    "Not a participant; the concealment is assessed under Art. 31(2) and Art. 241",
+    "Accessory under Art. 28(5): he helped conceal the stolen money",
+    "Perpetrator under Art. 28(2): he partly performed the actus reus of the theft",
+    "Not liable under Art. 31(3): he concealed the crime without a prior promise"
+   ],
+   "iz": "Without a prior promise, concealing items obtained by criminal means is not complicity in the theft but involvement in a crime (CC Art. 31(2)), entailing liability only in the cases provided for in Art. 241; converting the money into USDT may be assessed as a separate crime under CC Art. 243, but that too is not complicity in the theft. Art. 28(5) requires a prior promise; Art. 31(3) applies only to close relatives."
+  }
+ },
+ "ev": {
+  "m08e1": {
+   "tur": "Recovered chat",
+   "sarlavha": "\"SOYA_Ops\" group",
+   "matn": "SOYA (05.12.2025): \"Roles: Pavel: access and transfer. Farrux: converting the money to crypto, agreed in advance, 12% is yours. Sherzod: cards. Me: plan and timing. After three tests, the big job.\"\nSOYA (02.02.2026): \"At Wednesday's meeting the security audit was postponed to 10 February. Time: tomorrow night.\""
+  },
+  "m08e2": {
+   "tur": "Statement",
+   "sarlavha": "Statement of F.T.",
+   "matn": "\"I never logged into the system; I only converted the money that arrived after 06:00 into USDT. I had promised this back in December.\""
+  },
+  "m08e3": {
+   "tur": "Statement",
+   "sarlavha": "A.X., R.X.'s older brother",
+   "matn": "\"On 02.02 my younger brother gave me a second canister of petrol and the warehouse plan to keep, without saying why. On 04.02, having learned what happened, I buried them in the garden. I had promised nothing in advance.\"\nWarehouse worker Q.B. (not related to R.X.) knew for certain on 03.02 that R.X. had tried to steal the disks and had fought with the guard, but told no one."
+  },
+  "m08e4": {
+   "tur": "Correspondence",
+   "sarlavha": "B.S. and Sh.A.",
+   "matn": "Sh.A.: \"Help me persuade the students, you're at the same college as them.\"\nB.S.: \"No, I'm not getting involved.\"\nSh.A. collected the 40 cards himself."
+  }
+ },
+ "case": {
+  "oldin": [
+   "Second wave: an attempt, stopped by the bank.",
+   "Sh.A. stopped although he knew he could withdraw the money.",
+   "The \"NurPay-3\" plan remained at the preparation stage."
+  ],
+  "vazifa": "Who is who? Perpetrator, organizer, instigator, accessory, and the form of the group (Arts. 27–31)."
+ }
+}

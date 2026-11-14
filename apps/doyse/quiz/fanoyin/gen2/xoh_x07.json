@@ -1,0 +1,886 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda diplomatik huquqning qaysi daxlsizlik obyekti tajovuzga uchragan?",
+    "cats": [
+     "Vakolatxona binolari daxlsizligi",
+     "Arxiv va hujjatlar daxlsizligi",
+     "Diplomatik pochta daxlsizligi",
+     "Diplomatik agent shaxsiy daxlsizligi"
+    ],
+    "cards": [
+     {
+      "t": "A. Sud ijrochilari kommunal qarz uchun elchixona hovlisiga vakolatxona boshlig‘ining ruxsatisiz kirib, mulkni xatlay boshladi.",
+      "c": 0,
+      "e": "Mahalliy organlar vakolatxona boshlig‘i roziligisiz binoga kira olmaydi; binolar va undagi mol-mulk tintuv, xatlov va ijro choralaridan ozod.",
+      "s": "1961-y. Vena konvensiyasi 22-m."
+     },
+     {
+      "t": "A. Elchixona xodimi taksida unutib qoldirgan rasmiy yozishmalar jildini politsiya topib, sudda dalil sifatida ishlatmoqchi.",
+      "c": 1,
+      "e": "Vakolatxona arxivi va hujjatlari har doim va qayerda bo‘lmasin daxlsiz; bino tashqarisida topilgani bu himoyani yo‘qotmaydi.",
+      "s": "1961-y. Vena konvensiyasi 24-m."
+     },
+     {
+      "t": "A. Ko‘chish paytida elchixonaning yopiq yozishmalar qutilari omborda qolib ketdi; bojxona ularni ochib, nusxa ko‘chirib oldi.",
+      "c": 1,
+      "e": "Vakolatxona yozishmalari joylashgan joyidan qat’i nazar daxlsiz; ularni ochish va nusxa olish taqiqlanadi.",
+      "s": "1961-y. Vena konvensiyasi 24-m."
+     },
+     {
+      "t": "A. Chegarada tashqi belgisi bor, muhrlangan rasmiy jo‘natma «shubhali» deb uch kun ushlab turildi.",
+      "c": 2,
+      "e": "Tashqi belgili, rasmiy hujjat va buyumlar solingan jo‘natma ochilmaydi va ushlab qolinmaydi; shubhaning o‘zi uni to‘xtatishga asos emas.",
+      "s": "1961-y. Vena konvensiyasi 27-m."
+     },
+     {
+      "t": "A. Yo‘l politsiyasi tezlikni oshirgan elchixona maslahatchisini kishanlab, tunash uchun bo‘limga olib ketdi.",
+      "c": 3,
+      "e": "Diplomatik agent hech qanday shaklda hibsga yoki qamoqqa olinmaydi; qoidabuzarlikka faqat diplomatik yo‘l bilan munosabat bildiriladi.",
+      "s": "1961-y. Vena konvensiyasi 29-m."
+     },
+     {
+      "t": "A. Qabul qiluvchi davlat elchiga suiqasd tayyorlanayotganini bilib turib, qo‘riqlash yoki oldini olish choralarini ko‘rmadi.",
+      "c": 3,
+      "e": "Qabul qiluvchi davlat agent shaxsi, erkinligi va qadr-qimmatiga har qanday tajovuzning oldini olish uchun barcha zarur choralarni ko‘rishi shart.",
+      "s": "1961-y. Vena konvensiyasi 29-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Diplomatik va konsullik huquqidagi voqea — sana",
+    "pairs": [
+     [
+      "Maxsus missiyalar to‘g‘risidagi Konvensiya qabul qilindi",
+      "1969-yil 8-dekabr"
+     ],
+     [
+      "Xalqaro Sud Tehron ishi bo‘yicha qaror chiqardi",
+      "1980-yil 24-may"
+     ],
+     [
+      "Tehrondagi AQSh elchixonasi bosib olindi",
+      "1979-yil 4-noyabr"
+     ],
+     [
+      "O‘zbekiston Konsullik ustavini tasdiqlovchi qonun qabul qilindi",
+      "2019-yil 17-yanvar"
+     ]
+    ],
+    "e": "Elchixona 1979-yil noyabrda bosib olingan, Xalqaro Sud qarori 1980-yil mayda chiqqan; maxsus missiyalar 1969-yilgi Konvensiya, O‘zbekiston konsullik faoliyati esa 2019-yilgi Ustav bilan tartibga solinadi.",
+    "s": ""
+   },
+   {
+    "title": "Qoida — Vena konvensiyalari moddasi",
+    "pairs": [
+     [
+      "Diplomatni sababsiz maqbul bo‘lmagan shaxs deb e’lon qilish",
+      "1961-y. Vena konvensiyasi 9-m."
+     ],
+     [
+      "Jinoiy yurisdiksiyadan to‘liq immunitet va fuqaroviy istisnolar",
+      "1961-y. Vena konvensiyasi 31-m."
+     ],
+     [
+      "Immunitetdan faqat yuboruvchi davlat aniq ifodalab voz kechadi",
+      "1961-y. Vena konvensiyasi 32-m."
+     ],
+     [
+      "Konsulni faqat og‘ir jinoyatda sud qarori bilan hibsga olish",
+      "1963-y. Vena konvensiyasi 41-m."
+     ]
+    ],
+    "e": "Persona non grata — 9-m., yurisdiksiyadan immunitet — 31-m., undan voz kechish — 32-m. (1961); konsullik mansabdor shaxsining cheklangan shaxsiy daxlsizligi — 1963-yilgi Konvensiyaning 41-m.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Diplomatik agentga qarshi qaysi da’vo fuqarolik yurisdiksiyasidan immunitet istisnosiga kiradi?",
+    "o": [
+     "Xususiy tijorat faoliyatidan kelib chiqqan da’vo",
+     "Rasmiy bayonot uchun tuhmat da’vosi",
+     "Vakolatxona binosi ijarasi bo‘yicha da’vo",
+     "Xizmat avtomobili xaridi bo‘yicha da’vo"
+    ],
+    "c": 0,
+    "e": "Istisnolar: xususiy ko‘chmas mulk, meros hamda rasmiy funksiyadan tashqari kasbiy yoki tijorat faoliyati. Qolgan variantlar xizmat bilan bog‘liq.",
+    "s": "1961-y. Vena konvensiyasi 31-m."
+   },
+   {
+    "q": "Savdo, investitsiya va iqtisodiy manfaatlarni ilgari surishga qaratilgan diplomatiya shakli qanday ataladi?",
+    "o": [
+     "Iqtisodiy diplomatiya",
+     "Madaniy diplomatiya",
+     "Xalq diplomatiyasi",
+     "Raqamli diplomatiya"
+    ],
+    "c": 0,
+    "e": "Madaniy diplomatiya «yumshoq kuch»ga, xalq diplomatiyasi xorijiy jamoatchilikka, raqamli diplomatiya ijtimoiy tarmoqlardan foydalanishga qaratilgan.",
+    "s": ""
+   },
+   {
+    "q": "Diplomatik vakolatxona odatda qayerda joylashadi va qaysi hokimiyat bilan ishlaydi?",
+    "o": [
+     "Poytaxtda, markaziy hukumat bilan",
+     "Okrugda, mahalliy hokimiyat bilan",
+     "Chegarada, bojxona organlari bilan",
+     "Har shaharda, munitsipalitet bilan"
+    ],
+    "c": 0,
+    "e": "Vakolatxona siyosiy vakillikni amalga oshiradi; konsullik muassasasi esa konsullik okrugi doirasida mahalliy hokimiyat organlari bilan ishlaydi.",
+    "s": ""
+   },
+   {
+    "q": "1946-yilgi Konvensiyaga ko‘ra BMT mol-mulki va aktivlari sud jarayonidan qay darajada immunitetga ega?",
+    "o": [
+     "Joyi va egasidan qat’i nazar, har qanday shaklda",
+     "Faqat shtab-kvartira davlati hududida",
+     "Faqat jinoiy ishlar bo‘yicha",
+     "Faqat Bosh Assambleya roziligi bilan"
+    ],
+    "c": 0,
+    "e": "Tashkilot aniq voz kechmagan bo‘lsa, uning mol-mulki qayerda va kimning egaligida bo‘lishidan qat’i nazar har qanday sud jarayonidan immunitetga ega.",
+    "s": "BMT Ustavi 105-m."
+   },
+   {
+    "q": "Yuboruvchi davlat o‘z diplomatik agentining immunitetidan voz kechishga nisbatan qanday holatda?",
+    "o": [
+     "Haqli, lekin majbur emas",
+     "Sud talab qilsa, majbur",
+     "Voz kechishga haqli emas",
+     "Faqat BMT roziligi bilan haqli"
+    ],
+    "c": 0,
+    "e": "Davlat diplomat immunitetidan o‘z ixtiyori bilan, aniq ifodalab voz kechadi; BMT Bosh kotibidan farqli o‘laroq, unda voz kechish majburiyati yo‘q.",
+    "s": "1961-y. Vena konvensiyasi 32-m."
+   },
+   {
+    "q": "Xalqaro tashkilot va u joylashgan mezbon davlat o‘rtasida imtiyozlar yuzasidan qanday bitim tuziladi?",
+    "o": [
+     "Shtab-kvartira to‘g‘risidagi bitim",
+     "Ikki tomonlama konsullik konvensiyasi",
+     "Agreman to‘g‘risidagi nota",
+     "Maxsus missiya protokoli"
+    ],
+    "c": 0,
+    "e": "Shtab-kvartira bitimlari (masalan, BMT va AQSh o‘rtasidagi bitim) xalqaro tashkilotlar diplomatik huquqining manbalaridan biri hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Qadimgi Sharq davlatlarida elchilarning daxlsizligi ko‘pincha nima bilan mustahkamlangan?",
+    "o": [
+     "Diniy e’tiqodlar bilan",
+     "Yozma konvensiyalar bilan",
+     "Xalqaro sud qarorlari bilan",
+     "Savdo bitimlari bilan"
+    ],
+    "c": 0,
+    "e": "Elchiga qilingan tajovuz u vakillik qilayotgan hukmdorga va xudolarga qarshi tajovuz deb baholangan.",
+    "s": ""
+   },
+   {
+    "q": "2019-yilgi Konsullik ustavi qaysi yilda qabul qilingan avvalgi Ustavni o‘z kuchini yo‘qotgan deb topdi?",
+    "o": [
+     "1996-yilda",
+     "1992-yilda",
+     "1994-yilda",
+     "2001-yilda"
+    ],
+    "c": 0,
+    "e": "O‘RQ-517-son Qonun bilan tasdiqlangan amaldagi Ustav 1996-yilgi Konsullik ustavining o‘rnini egalladi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Davlatlar o‘rtasida diplomatik munosabatlar va doimiy vakolatxonalar qanday asosda o‘rnatiladi?",
+    "o": [
+     "O‘zaro rozilik asosida",
+     "Xavfsizlik Kengashi qarori bilan",
+     "Tan olish faktining o‘zi bilan",
+     "Bir tomonlama notifikatsiya bilan"
+    ],
+    "e": "Diplomatik munosabatlar o‘rnatish va doimiy vakolatxona ta’sis etish davlatlarning o‘zaro roziligi bilan amalga oshiriladi.",
+    "s": "1961-yilgi Vena konvensiyasi 2-m."
+   },
+   {
+    "q": "Diplomatik agent qabul qiluvchi davlat sudida guvoh sifatida ko‘rsatma berishga majburmi?",
+    "o": [
+     "Yo‘q, majbur emas",
+     "Faqat jinoiy ishlarda majbur",
+     "Faqat fuqarolik ishlarida majbur",
+     "Sud chaqiruvi bo‘lsa majbur"
+    ],
+    "e": "Diplomatik agent guvoh sifatida ko‘rsatma berishga majbur emas; bu yurisdiksiyadan immunitetning tarkibiy qismidir.",
+    "s": "1961-yilgi Vena konvensiyasi 31-m. 2-b."
+   },
+   {
+    "q": "Diplomat bilan birga yashovchi, qabul qiluvchi davlat fuqarosi bo‘lmagan oila a’zolari qanday himoyaga ega?",
+    "o": [
+     "Agentnikiga teng imtiyozlarga",
+     "Faqat xizmat harakatlari bo‘yicha",
+     "Hech qanday immunitetga",
+     "Faqat soliq imtiyozlariga"
+    ],
+    "e": "Bunday oila a’zolari qabul qiluvchi davlat fuqarosi bo‘lmasa, 29–36-moddalardagi imtiyoz va immunitetlardan foydalanadi.",
+    "s": "1961-yilgi Vena konvensiyasi 37-m. 1-b."
+   },
+   {
+    "q": "Diplomatik agent imtiyoz va immunitetlardan, odatda, qaysi paytdan foydalana boshlaydi?",
+    "o": [
+     "Hududga kirgan paytdan",
+     "Ishonch yorlig‘ini topshirgach",
+     "Agreman olingan kundan",
+     "Akkreditatsiyadan bir oy o‘tib"
+    ],
+    "e": "Imtiyozlar lavozimni egallash uchun hududga kirgan paytdan, hududda bo‘lsa — tayinlov TIVga xabar qilingan paytdan amal qiladi.",
+    "s": "1961-yilgi Vena konvensiyasi 39-m. 1-b."
+   },
+   {
+    "q": "Vakolatxonaning transport vositalari tintuv, rekvizitsiya va arestga nisbatan qanday maqomga ega?",
+    "o": [
+     "Ulardan immunitetga ega",
+     "Sud qarori bilan tintuv qilinadi",
+     "Faqat bojxonada tintuv qilinadi",
+     "Umumiy tartibda tintuv qilinadi"
+    ],
+    "e": "Vakolatxona binolari, jihozlari va transport vositalari tintuv, rekvizitsiya, arest va ijro harakatlaridan immunitetga ega.",
+    "s": "1961-yilgi Vena konvensiyasi 22-m. 3-b."
+   },
+   {
+    "q": "Diplomatik munosabatlar o‘rnatishga rozilik, boshqacha kelishilmagan bo‘lsa, yana nimaga rozilikni anglatadi?",
+    "o": [
+     "Konsullik munosabatlariga",
+     "Harbiy hamkorlikka",
+     "Vizasiz rejimga",
+     "Maxsus missiyalar almashishga"
+    ],
+    "e": "Diplomatik munosabatlar o‘rnatishga berilgan rozilik, aksi kelishilmagan bo‘lsa, konsullik munosabatlari o‘rnatishga ham rozilikni bildiradi.",
+    "s": "1963-yilgi Vena konvensiyasi 2-m. 2-b."
+   },
+   {
+    "q": "BMT Ustaviga ko‘ra Tashkilot har bir a’zo hududida funksiyalari uchun zarur bo‘lgan nimaga ega?",
+    "o": [
+     "Huquqiy layoqatga",
+     "Hududiy suverenitetga",
+     "Soliq solish huquqiga",
+     "Veto huquqiga"
+    ],
+    "e": "BMT a’zolar hududida funksiyalarini bajarish uchun zarur huquqiy layoqatga ega; imtiyoz va immunitetlar alohida moddada belgilangan.",
+    "s": "BMT Ustavi 104-m."
+   },
+   {
+    "q": "Diplomatik agent tovar narxiga qo‘shilgan bilvosita soliqlardan ozod qilinadimi?",
+    "o": [
+     "Yo‘q, ular istisno qilingan",
+     "Ha, barcha soliqlardan ozod",
+     "Faqat o‘zaro asosda ozod",
+     "Faqat elchi ozod qilinadi"
+    ],
+    "e": "Diplomatik agent soliqlardan ozod, biroq tovar va xizmat narxiga odatda qo‘shiladigan bilvosita soliqlar istisno qilingan.",
+    "s": "1961-yilgi Vena konvensiyasi 34-m."
+   },
+   {
+    "q": "1979-yilda Tehrondagi AQSh elchixonasi bosib olinganda qancha diplomatik va konsullik xodimi garovga olingan?",
+    "o": [
+     "50 dan ortiq",
+     "10 ga yaqin",
+     "200 dan ortiq",
+     "Faqat elchi va konsul"
+    ],
+    "e": "1979-yil 4-noyabrda namoyishchilar elchixonani bosib olib, 50 dan ortiq diplomatik va konsullik xodimini garovga olgan.",
+    "s": ""
+   },
+   {
+    "q": "Imtiyozga ega shaxslar qabul qiluvchi davlat qonunlariga nisbatan qanday majburiyatga ega?",
+    "o": [
+     "Ularni hurmat qilishga",
+     "Ularga rioya qilmaslikka haqli",
+     "Faqat jinoyat qonunini hurmat qilishga",
+     "Faqat o‘z qonuniga bo‘ysunishga"
+    ],
+    "e": "Imtiyozlariga zarar yetkazmagan holda, bunday shaxslar qabul qiluvchi davlat qonunlarini hurmat qilishi va ichki ishlariga aralashmasligi shart.",
+    "s": "1961-yilgi Vena konvensiyasi 41-m. 1-b."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Soha — tartibga soluvchi hujjat",
+    "pairs": [
+     [
+      "BMT ixtisoslashgan muassasalarining imtiyozlari",
+      "1947-yilgi Konvensiya"
+     ],
+     [
+      "Davlatlarning universal XT huzuridagi vakilligi",
+      "1975-yilgi Vena konvensiyasi"
+     ],
+     [
+      "O‘zbekiston konsullik faoliyatining milliy asosi",
+      "Konsullik ustavi"
+     ]
+    ]
+   },
+   {
+    "title": "Tavsif — diplomatik-konsullik atamasi",
+    "pairs": [
+     [
+      "Elchi qabul qiluvchi davlat boshlig‘iga topshiradigan hujjat",
+      "Ishonch yorlig‘i"
+     ],
+     [
+      "Konsullik muassasasi boshlig‘ining vakolat hujjati",
+      "Konsullik patenti"
+     ],
+     [
+      "Boshliq yo‘qligida vakolatxonani vaqtincha boshqaruvchi",
+      "Muvaqqat ishlar vakili"
+     ]
+    ]
+   },
+   {
+    "title": "Qoida — 1961-yilgi Vena konvensiyasi moddasi",
+    "pairs": [
+     [
+      "Vakolatxona uchun bino olishda ko‘maklashish",
+      "21-modda"
+     ],
+     [
+      "Shaxsiy buyumlarning bojxona bojidan ozodligi",
+      "36-modda"
+     ],
+     [
+      "Uzilishda manfaatlarni uchinchi davlatga topshirish",
+      "45-modda"
+     ]
+    ]
+   },
+   {
+    "title": "Qoida — 1963-yilgi Vena konvensiyasi moddasi",
+    "pairs": [
+     [
+      "Konsullik arxivi har doim, qayerda bo‘lmasin daxlsiz",
+      "33-modda"
+     ],
+     [
+      "Konsullik muassasasining erkin aloqa qilish huquqi",
+      "35-modda"
+     ],
+     [
+      "Xizmatga oid masalada guvohlik berish majburiy emas",
+      "44-modda"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Pacta sunt servanda",
+    "b": "Shartnomalarga vijdonan rioya qilish tamoyili",
+    "s": "1969-yilgi Shartnomalar huquqi konvensiyasi 26-m."
+   },
+   {
+    "a": "Kodifikatsiya",
+    "b": "Odat normalarini yozma hujjatda tizimlashtirish",
+    "s": ""
+   },
+   {
+    "a": "Ad hoc diplomatiya",
+    "b": "Muayyan masala uchun vaqtinchalik elchilar yuborish amaliyoti",
+    "s": ""
+   },
+   {
+    "a": "Diplomatik huquq",
+    "b": "Doimiy vakolatxonalar maqomini belgilovchi normalar majmui",
+    "s": ""
+   },
+   {
+    "a": "Ikki tomonlama diplomatiya",
+    "b": "Bir juft davlat o‘rtasidagi an’anaviy aloqa shakli",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Qabul qiluvchi davlat organining harakati xalqaro huquq bo‘yicha qanday baholanadi?",
+    "cats": [
+     "Qonuniy, ruxsat etilgan",
+     "Konvensiyaning buzilishi",
+     "Faqat immunitetdan aniq voz kechilsa mumkin"
+    ],
+    "cards": [
+     {
+      "t": "B davlati TIV A davlati maslahatchisini sababini tushuntirmay maqbul bo‘lmagan shaxs deb e’lon qildi va bu haqda nota yubordi.",
+      "c": 0,
+      "e": "Qabul qiluvchi davlat istalgan vaqtda, sabab ko‘rsatmay diplomatni persona non grata deb e’lon qilishi mumkin; bu uning suveren huquqi.",
+      "s": "1961-yilgi Vena konvensiyasi 9-m."
+     },
+     {
+      "t": "A davlatining B dagi konsuli nasiyaga olgan mebel pulini to‘lamadi; sotuvchi B sudiga da’vo qildi va sud ishni ko‘rdi.",
+      "c": 0,
+      "e": "Konsul faqat xizmat vazifalarini bajarishdagi harakatlari uchun immunitetga ega; shaxsiy qarz bo‘yicha da’vo umumiy tartibda ko‘riladi.",
+      "s": "1963-yilgi Vena konvensiyasi 43-m."
+     },
+     {
+      "t": "A diplomati B da shaxsiy turistik agentlik ochib, mijozga pulini qaytarmadi; mijoz da’vosini B sudi ko‘rdi.",
+      "c": 0,
+      "e": "Diplomat rasmiy funksiyalardan tashqari shug‘ullangan kasbiy yoki tijorat faoliyati bo‘yicha da’volar fuqarolik immunitetidan istisno qilingan.",
+      "s": "1961-yilgi Vena konvensiyasi 31-m. 1-b."
+     },
+     {
+      "t": "A diplomati B sudiga ijara bo‘yicha da’vo qo‘zg‘atdi; javobgar shu ijaradan kelib chiqqan qarshi da’vo bildirdi va sud uni ham ko‘rdi.",
+      "c": 0,
+      "e": "Diplomat o‘zi da’vo qo‘zg‘atgan bo‘lsa, asosiy da’vo bilan bevosita bog‘liq qarshi da’vo bo‘yicha immunitetga tayana olmaydi.",
+      "s": "1961-yilgi Vena konvensiyasi 32-m. 3-b."
+     },
+     {
+      "t": "B shahar hokimligi A elchixonasi binosi va elchi avtomobilidagi davlat bayrog‘ini olib tashlashni talab qildi.",
+      "c": 1,
+      "e": "Vakolatxona va uning boshlig‘i binolar, qarorgoh va transport vositalarida yuboruvchi davlat bayrog‘i va gerbidan foydalanish huquqiga ega.",
+      "s": "1961-yilgi Vena konvensiyasi 20-m."
+     },
+     {
+      "t": "B hukumati xavfsizlik zonalari bilan bog‘liq bo‘lmagan holda A diplomatlariga poytaxtdan tashqariga chiqishni taqiqladi.",
+      "c": 1,
+      "e": "Qabul qiluvchi davlat taqiqlangan zonalardan tashqari hududda vakolatxona a’zolariga harakatlanish va sayohat erkinligini ta’minlashi shart.",
+      "s": "1961-yilgi Vena konvensiyasi 26-m."
+     },
+     {
+      "t": "B politsiyasi qizil chiroqqa o‘tgan A diplomatini ma’muriy tartibda uch sutka qamoqqa oldi.",
+      "c": 1,
+      "e": "Diplomatik agent hech qanday shaklda hibsga yoki qamoqqa olinmaydi; huquqbuzarlik yuzasidan faqat diplomatik yo‘l bilan choralar ko‘riladi.",
+      "s": "1961-yilgi Vena konvensiyasi 29-m."
+     },
+     {
+      "t": "B prokuraturasi A diplomatini katta firibgarlikda ayblab, uni o‘z sudida jinoiy javobgarlikka tortmoqchi.",
+      "c": 2,
+      "e": "Diplomat jinoiy yurisdiksiyadan to‘liq immunitetga ega; sud ishni faqat yuboruvchi davlat aniq voz kechsa ko‘ra oladi, aks holda persona non grata qoladi.",
+      "s": "1961-yilgi Vena konvensiyasi 31-m.; 32-m."
+     },
+     {
+      "t": "Yo‘l-transport hodisasida jabrlangan B fuqarosi A diplomatidan zarar undirish uchun B sudiga da’vo qilmoqchi.",
+      "c": 2,
+      "e": "Bunday da’vo fuqarolik immunitetidan istisnolar qatoriga kirmaydi, shu bois sud uni faqat yuboruvchi davlat immunitetdan aniq voz kechsa ko‘radi.",
+      "s": "1961-yilgi Vena konvensiyasi 31-m.; 32-m."
+     },
+     {
+      "t": "A davlati diplomatning fuqarolik ishida sudlanishiga rozilik berdi; ish yutqazilgach, B sud ijrochisi qarorni majburan ijro etmoqchi.",
+      "c": 2,
+      "e": "Fuqarolik ishida immunitetdan voz kechish qarorni ijro etishdan immunitetdan voz kechishni anglatmaydi; buning uchun alohida voz kechish kerak.",
+      "s": "1961-yilgi Vena konvensiyasi 32-m. 4-b."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Ikki davlat o‘rtasida diplomatik munosabatlar va doimiy diplomatik vakolatxonalar qanday asosda ta’sis etiladi?",
+   "o": [
+    "Yuboruvchi davlatning bir tomonlama qarori bilan",
+    "BMT Xavfsizlik Kengashining tavsiyasi bilan",
+    "Davlatlarning o‘zaro roziligi bilan",
+    "Xalqaro Sudning maslahat xulosasi bilan"
+   ],
+   "c": 2,
+   "e": "Diplomatik munosabatlar o‘rnatish va doimiy vakolatxona ta’sis etish davlatlarning o‘zaro roziligi bilan amalga oshiriladi. Uchinchi davlat yoki xalqaro organ ruxsati talab qilinmaydi.",
+   "s": "1961-y. Vena konvensiyasi 2-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Imtiyoz va immunitetlarga ega diplomatik agent qabul qiluvchi davlat oldida qanday majburiyatni saqlab qoladi?",
+   "o": [
+    "Uning qonunlarini hurmat qilish, ichki ishlariga aralashmaslik",
+    "Har qanday ishda mahalliy sudga guvoh bo‘lib kelish",
+    "Daromadlari bo‘yicha barcha soliqlarni to‘liq to‘lash",
+    "Har bir safari haqida politsiyaga oldindan xabar berish"
+   ],
+   "c": 0,
+   "e": "Imtiyozlar mahalliy qonunlarni hurmat qilish va ichki ishlarga aralashmaslik majburiyatini bekor qilmaydi. Immunitet yurisdiksiyadan himoya qiladi, qonunga rioya qilishdan ozod etmaydi.",
+   "s": "1961-y. Vena konvensiyasi 41-m. 1-b.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "BMT ixtisoslashgan muassasalarining imtiyoz va immunitetlari qaysi yilda qabul qilingan konvensiya bilan tartibga solinadi?",
+   "o": [
+    "1946-yil",
+    "1961-yil",
+    "1975-yil",
+    "1947-yil"
+   ],
+   "c": 3,
+   "e": "1946-yilgi Konvensiya BMTning o‘ziga taalluqli. 1947-yilgi Konvensiya ixtisoslashgan muassasalarga tegishli. 1975-yilgi Konvensiya esa davlatlarning tashkilotlar huzuridagi vakolatxonalari haqida.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Diplomatik kuryer o‘z vazifasini bajarayotganda shaxsiy daxlsizlikka ega emas: daxlsizlik faqat u olib yurgan pochtaga tegishli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Diplomatik kuryer vazifasini bajarish chog‘ida shaxsiy daxlsizlikka ega. U hech qanday shaklda hibsga yoki qamoqqa olinmaydi.",
+   "s": "1961-y. Vena konvensiyasi 27-m. 5-b.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "BMT mansabdor shaxsining immuniteti uning xizmatdan tashqari shaxsiy harakatlariga ham to‘liq tatbiq etiladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Xalqaro tashkilot xodimlarining immuniteti funksional xarakterga ega. U faqat xizmat vazifalarini mustaqil bajarish uchun zarur doirada beriladi.",
+   "s": "BMT Ustavi 105-m. 2-b.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Diplomatik agent qabul qiluvchi davlat sudiga guvoh sifatida chaqirilsa, uning ko‘rsatma berish majburiyati qanday?",
+   "o": [
+    "Faqat jinoyat ishlari bo‘yicha ko‘rsatma berishga majbur",
+    "Ko‘rsatma berishga majbur emas",
+    "Sud chaqiruv qog‘ozi kelsa, ko‘rsatma berishga majbur",
+    "Faqat fuqarolik ishlari bo‘yicha ko‘rsatma berishga majbur"
+   ],
+   "c": 1,
+   "e": "1961-yilgi Konvensiya diplomatik agentni guvoh sifatida ko‘rsatma berish majburiyatidan ozod qiladi. Bu qoida ish turiga bog‘liq emas.",
+   "s": "1961-y. Vena konvensiyasi 31-m. 2-b.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Diplomatik agent qabul qiluvchi davlatda qaysi to‘lovdan ozod qilinmaydi?",
+   "o": [
+    "Yuboruvchi davlatdan oladigan maoshi solig‘i",
+    "Rasmiy foydalanish uchun keltirilgan buyum bojlari",
+    "Tovar narxiga kiritilgan bilvosita soliqlar",
+    "Shaxsiy foydalanish uchun keltirilgan buyum boji"
+   ],
+   "c": 2,
+   "e": "Diplomatik agent soliq va bojlarning ko‘pidan ozod. Biroq tovar yoki xizmat narxiga odatda kiritiladigan bilvosita soliqlarni u ham to‘laydi.",
+   "s": "1961-y. Vena konvensiyasi 34-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Diplomatik agent bilan birga yashovchi oila a’zolari, qabul qiluvchi davlat fuqarosi bo‘lmasa, qanday imtiyozlardan foydalanadi?",
+   "o": [
+    "Faqat bojxona imtiyozlaridan",
+    "Faqat xizmat harakatlari bo‘yicha immunitetdan",
+    "Hech qanday imtiyozga ega bo‘lmaydi",
+    "Agentning o‘ziga berilgan imtiyozlardan"
+   ],
+   "c": 3,
+   "e": "Diplomatik agent xonadoniga mansub oila a’zolari qabul qiluvchi davlat fuqarosi bo‘lmasa, agentga berilgan imtiyoz va immunitetlardan foydalanadi.",
+   "s": "1961-y. Vena konvensiyasi 37-m. 1-b.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Vakolatxonaning transport vositalari qabul qiluvchi davlatda qanday huquqiy rejimga ega?",
+   "o": [
+    "Faqat bojxona ko‘rigidan ozod qilingan",
+    "Tintuv, rekvizitsiya, xatlov va ijrodan immun",
+    "Sud qarori bilan xatlanishi mumkin",
+    "Faqat elchining avtomobili daxlsiz"
+   ],
+   "c": 1,
+   "e": "Vakolatxona binolari, jihozlari, undagi mulk va transport vositalari tintuv, rekvizitsiya, xatlov va ijro harakatlaridan immunitetga ega.",
+   "s": "1961-y. Vena konvensiyasi 22-m. 3-b.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Agar boshqacha kelishilmagan bo‘lsa, ikki davlatning diplomatik munosabatlar o‘rnatishga roziligi konsullik munosabatlari o‘rnatishga rozilikni ham anglatadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Diplomatik munosabatlar o‘rnatishga berilgan rozilik, aksincha bayon qilinmagan bo‘lsa, konsullik munosabatlariga ham rozilik hisoblanadi.",
+   "s": "1963-y. Vena konvensiyasi 2-m. 2-b.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "A davlatining B dagi elchixonasi tomiga B ning roziligisiz radiouzatgich o‘rnatildi. B Tashqi ishlar vazirligi uni demontaj qilishni talab qildi. A elchisi: «Aloqa erkinligi va bino daxlsizligi bizga istalgan aloqa vositasidan foydalanish huquqini beradi», dedi. Huquqiy baho qanday?",
+   "o": [
+    "A haqli: aloqa erkinligi hech qanday cheklanmaydi",
+    "A haqli: bino daxlsiz, B uning tomiga aralasha olmaydi",
+    "B politsiyasi binoga kirib, uzatgichni olib qo‘yishi mumkin",
+    "B talabi asosli: radiouzatgich uchun uning roziligi kerak"
+   ],
+   "c": 3,
+   "e": "Vakolatxona aloqa erkinligiga ega, ammo radiouzatgichni faqat qabul qiluvchi davlat roziligi bilan o‘rnatadi. Shunda ham politsiya binoga boshliq roziligisiz kira olmaydi.",
+   "s": "1961-y. Vena konvensiyasi 27-m. 1-b.; 22-m. 1-b.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Diplomatik agentga qarshi fuqarolik ishida immunitetdan voz kechilgan. Sud qarorini majburiy ijro etish uchun yana nima talab qilinadi?",
+   "o": [
+    "Ijrodan immunitetdan alohida voz kechish",
+    "Hech narsa: avvalgi voz kechish yetarli",
+    "Qabul qiluvchi davlat TIV ning ruxsati",
+    "Xalqaro Sudning qarorni tasdiqlashi"
+   ],
+   "c": 0,
+   "e": "Fuqarolik yoki ma’muriy ishda yurisdiksiyadan voz kechish qarorni ijro etishdan immunitetdan voz kechishni anglatmaydi. Ijro uchun alohida voz kechish zarur.",
+   "s": "1961-y. Vena konvensiyasi 32-m. 4-b.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Konsullik pochtasida rasmiy bo‘lmagan narsalar borligiga jiddiy asos bo‘lsa, qabul qiluvchi davlat organlari nima qila oladi?",
+   "o": [
+    "Pochtani bojxonada o‘z xodimlari zudlik bilan ochadi",
+    "Pochtani musodara qilib, jinoyat ishi qo‘zg‘atadi",
+    "Vakil huzurida ochishni so‘raydi, rad etilsa qaytaradi",
+    "Hech qanday chora ko‘rishga haqli emas"
+   ],
+   "c": 2,
+   "e": "Diplomatik pochtadan farqli o‘laroq, konsullik pochtasini yuboruvchi davlat vakili huzurida ochish so‘ralishi mumkin. Rad etilsa, pochta jo‘natilgan joyiga qaytariladi.",
+   "s": "1963-y. Vena konvensiyasi 35-m. 3-b.",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Diplomatik agentning qabul qiluvchi davlat yurisdiksiyasidan immuniteti uni yuboruvchi davlat yurisdiksiyasidan ozod qilmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Immunitet javobgarlikni yo‘q qilmaydi. Diplomatik agent o‘z davlati sudlari yurisdiksiyasida qoladi va u yerda javobgarlikka tortilishi mumkin.",
+   "s": "1961-y. Vena konvensiyasi 31-m. 4-b.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "A davlatining B dagi konsuli xizmat safari chog‘ida konsullik avtomobilini boshqarib, B fuqarosining do‘koniga zarar yetkazdi. Do‘kon egasi zararni undirish to‘g‘risida B sudiga fuqarolik da’vosi qo‘zg‘atdi. Konsul safar xizmat vazifasi doirasida bo‘lganini aytib, immunitetga tayanmoqda. Sud qanday yo‘l tutishi lozim?",
+   "o": [
+    "Da’voni rad etadi: xizmat harakati uchun immunitet to‘liq",
+    "Da’voni ko‘radi: transport hodisasi zarari uchun istisno bor",
+    "Faqat A davlatining yozma roziligi bilan ko‘ra oladi",
+    "Nizoni hal qilish uchun ishni Xalqaro Sudga yuboradi"
+   ],
+   "c": 1,
+   "e": "Konsullik immuniteti xizmat harakatlariga tatbiq etiladi. Biroq transport vositasi keltirgan zarar yuzasidan uchinchi shaxs qo‘zg‘atgan fuqarolik da’vosiga u qo‘llanmaydi.",
+   "s": "1963-y. Vena konvensiyasi 43-m. 2-b.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "7-bob. Elchixona oldidagi olomon (davomi)",
+  "intro": "1998-yilda R.T. va L.V. Zarin bo‘yicha ilk bitim loyihasini birga yozgan, o‘shanda yosh ekspert A.S. esa uni «taslimchilik» deb atab, xonani tark etgan edi. Endi missiya Belvar poytaxti aeroportiga tushganda L.V. ularni sovuq tabassum bilan kutib oldi. Ayni damda D.M. Sardoriyadagi Belvar elchixonasi oldidagi olomon tarqalmayotganini xabar qildi. K.H. Vena konvensiyalari matni solingan papkani mahkamroq ushladi.",
+  "outro": "Muzokaralarning so‘nggi kuni D.M. Zarin bo‘yida ushlangan baliqchilar haftalab sudsiz saqlanayotgani aks etgan suratlarni yubordi — endi gap davlatlar emas, inson huquqlari haqida borardi.",
+  "qs": [
+   {
+    "q": "Missiya Belvarga yetgach, A.S. xavotirlandi: «Biz vaqtinchalik missiyamiz, elchi emasmiz — politsiya xohlasa bizni ushlaydi». Ikkala davlat 1969-yilgi Konvensiya ishtirokchisi. K.H. javobi qanday?",
+    "o": [
+     "Shaxsiy daxlsizlik va jinoiy yurisdiksiyadan to‘liq immunitet bor",
+     "Faqat xizmat harakatlari uchun funksional immunitet bor",
+     "Immunitet faqat missiya boshlig‘iga taalluqli bo‘ladi",
+     "Vaqtinchalik missiyaga immunitet umuman berilmaydi"
+    ],
+    "e": "1969-yilgi Konvensiya maxsus missiya vakillari va diplomatik xodimlariga 1961-yilgi rejimga yaqin keng himoya — shaxsiy daxlsizlik va jinoiy yurisdiksiyadan to‘liq immunitet beradi.",
+    "s": "Maxsus missiyalar to‘g‘risidagi Konvensiya 29-m.; 31-m."
+   },
+   {
+    "q": "Sardoriyaning Belvardagi elchixonasi missiya bilan maxfiy aloqa uchun binoga o‘z radiouzatkichini o‘rnatmoqchi. R.T. K.H. dan buning tartibini so‘radi. To‘g‘ri javob qaysi?",
+    "o": [
+     "Faqat Belvarning roziligi bilan o‘rnatish va ishlatish mumkin",
+     "Bino daxlsiz, shuning uchun hech kimning ruxsati kerak emas",
+     "Belvarga o‘rnatilgandan keyin xabar berish kifoya",
+     "Faqat Xalqaro elektraloqa ittifoqi ruxsati bilan"
+    ],
+    "e": "Qabul qiluvchi davlat vakolatxonaning rasmiy aloqa erkinligini himoya qiladi, ammo radiouzatkich faqat uning roziligi bilan o‘rnatiladi va ishlatiladi.",
+    "s": "1961-y. Vena konvensiyasi 27-m. 1-b."
+   },
+   {
+    "q": "Elchixona kuryeri missiya hujjatlari solingan rasmiy pochta bilan Belvar aeroportiga tushdi. Kuryer hujjati joyida bo‘lsa-da, chegarachilar uni «so‘roq uchun» ushlab qolmoqchi. Baho qanday?",
+    "o": [
+     "Kuryer shaxsiy daxlsizlikka ega, uni ushlab bo‘lmaydi",
+     "Pochta daxlsiz, kuryerning o‘zini esa ushlash mumkin",
+     "Kuryerni so‘roq uchun 24 soatgacha ushlash mumkin",
+     "Kuryer diplomat bo‘lmagani uchun himoyaga ega emas"
+    ],
+    "e": "Rasmiy hujjat bilan ta’minlangan diplomatik kuryer vazifasini bajarayotganda qabul qiluvchi davlat himoyasida bo‘ladi, shaxsiy daxlsizlikka ega, hibsga yoki ushlashga olinmaydi.",
+    "s": "1961-y. Vena konvensiyasi 27-m. 5-b."
+   },
+   {
+    "q": "D.M. xabar qildi: Sardoriya sud ijrochisi ijara qarzi bahonasida Belvar elchixonasining xizmat avtomobilini xatlab, kim oshdi savdosiga qo‘ymoqchi. A.S. buni olqishladi. K.H. bahosi qanday?",
+    "o": [
+     "Vakolatxona transporti xatlov va ijrodan immunitetga ega",
+     "Qarz mavjud ekan, avtomobilni xatlash qonuniy",
+     "Avtomobilni faqat bino tashqarisida xatlash mumkin",
+     "Xatlovga faqat Tashqi ishlar vazirligi ruxsat beradi"
+    ],
+    "e": "Vakolatxona binolari, undagi jihozlar, boshqa mol-mulk va transport vositalari tintuv, rekvizitsiya, xatlov va ijro choralaridan immunitetga ega.",
+    "s": "1961-y. Vena konvensiyasi 22-m. 3-b."
+   },
+   {
+    "q": "Belvar poytaxtida yo‘l-transport hodisasini ko‘rgan Sardoriya elchixonasi maslahatchisini Belvar tergovchisi chaqiruv qog‘ozi bilan guvoh sifatida so‘roqqa majburlamoqchi. R.T. qanday tushuntiradi?",
+    "o": [
+     "Diplomatik agent guvohlik berishga majbur emas",
+     "Guvohlik majburiy, rad etsa jarima qo‘llanadi",
+     "Faqat elchining yozma ruxsati bilan majburlash mumkin",
+     "Jinoyat ishi bo‘yicha guvohlik berish majburiy"
+    ],
+    "e": "Diplomatik agent guvoh sifatida ko‘rsatma berishga majbur emas; u ixtiyoriy yordam berishi yoki yuboruvchi davlat ruxsati bilan ko‘rsatma berishi mumkin.",
+    "s": "1961-y. Vena konvensiyasi 31-m. 2-b."
+   },
+   {
+    "q": "D.M. aniqladi: Sardoriya elchixonasining Belvardagi attashesi u yerda pora olgan. A.S.: «Immuniteti bor ekan, endi u hech qayerda javob bermaydi». K.H. e’tirozi qanday?",
+    "o": [
+     "Immunitet uni Sardoriya yurisdiksiyasidan ozod qilmaydi",
+     "Uni faqat Xalqaro Sud javobgarlikka torta oladi",
+     "Belvar sudi uni sirtdan hukm qilishga haqli",
+     "Immunitet faqat fuqarolik ishlariga taalluqli"
+    ],
+    "e": "Qabul qiluvchi davlat yurisdiksiyasidan immunitet diplomatik agentni yuboruvchi davlat yurisdiksiyasidan ozod qilmaydi: Sardoriya uni o‘z qonuni bo‘yicha javobgarlikka tortishi mumkin.",
+    "s": "1961-y. Vena konvensiyasi 31-m. 4-b."
+   },
+   {
+    "q": "Belvarning Sardoriyadagi maslahatchisi shaxsiy shartnoma bo‘yicha Sardoriya firmasiga qarshi o‘zi sudga da’vo qildi. Firma shu shartnomadan kelib chiqqan qarshi da’vo berdi, maslahatchi esa immunitetga tayanmoqda. Baho qanday?",
+    "o": [
+     "Bog‘liq qarshi da’voda immunitetga tayanib bo‘lmaydi",
+     "Har qanday qarshi da’voda immunitet saqlanib qoladi",
+     "Qarshi da’voni faqat Belvar sudi ko‘rishi mumkin",
+     "Da’vo bergani uchun immunitetini butunlay yo‘qotadi"
+    ],
+    "e": "Diplomatik agent o‘zi ish qo‘zg‘atsa, asosiy da’voga bevosita bog‘liq qarshi da’vo bo‘yicha yurisdiksiyadan immunitetga tayanishga haqli emas.",
+    "s": "1961-y. Vena konvensiyasi 32-m. 3-b."
+   },
+   {
+    "q": "Belvar o‘z diplomatining fuqarolik ishi bo‘yicha immunitetidan aniq voz kechdi; Sardoriya sudi uning zarariga qaror chiqardi. Endi A.S. diplomat mol-mulkidan darhol undirishni talab qilmoqda. K.H. nima deydi?",
+    "o": [
+     "Ijro uchun Belvarning alohida voz kechishi kerak",
+     "Yurisdiksiyadan voz kechish ijroni ham qamraydi",
+     "Ijro uchun diplomatning shaxsan roziligi yetarli",
+     "Qaror chiqqach, ijro immuniteti avtomatik tugaydi"
+    ],
+    "e": "Fuqarolik yoki ma’muriy ish bo‘yicha yurisdiksiya immunitetidan voz kechish qarorni ijro etishdan immunitetdan voz kechishni anglatmaydi; buning uchun alohida voz kechish zarur.",
+    "s": "1961-y. Vena konvensiyasi 32-m. 4-b."
+   },
+   {
+    "q": "Belvar elchisining rafiqasi — Belvar fuqarosi — Sardoriya poytaxtidagi do‘konda janjal chiqarib, sotuvchini haqoratladi. A.S. uni ma’muriy qamoqqa olishni talab qildi. Baho qanday?",
+    "o": [
+     "Oila a’zosi sifatida u ham shaxsiy daxlsizlikka ega",
+     "Immunitet faqat elchining o‘ziga beriladi",
+     "Faqat elchi bilan birga yurganda daxlsiz bo‘ladi",
+     "Ma’muriy qamoq immunitet doirasiga kirmaydi"
+    ],
+    "e": "Diplomatik agent xonadoniga mansub, qabul qiluvchi davlat fuqarosi bo‘lmagan oila a’zolari 29–36-moddalardagi imtiyozlardan, jumladan shaxsiy daxlsizlikdan foydalanadi.",
+    "s": "1961-y. Vena konvensiyasi 37-m. 1-b."
+   },
+   {
+    "q": "Belvar elchixonasining texnik xodimi — axborot tizimlari mutaxassisi, Belvar fuqarosi — shaxsiy avtomobil xaridi bo‘yicha qarzini to‘lamadi. Sotuvchi Sardoriya sudiga da’vo qildi. Sud qanday yo‘l tutadi?",
+    "o": [
+     "Ko‘radi: fuqarolik immuniteti faqat xizmat ishlariga oid",
+     "Rad etadi: texnik xodim to‘liq immunitetga ega",
+     "Faqat Belvar roziligi olingandan so‘ng ko‘radi",
+     "Ishni Belvar sudiga o‘tkazib yuboradi"
+    ],
+    "e": "Ma’muriy-texnik xodimlar jinoiy yurisdiksiyadan to‘liq immunitetga ega, fuqarolik va ma’muriy yurisdiksiyadan esa faqat xizmat vazifalari doirasidagi harakatlar uchun.",
+    "s": "1961-y. Vena konvensiyasi 37-m. 2-b."
+   },
+   {
+    "q": "Ilgari Sardoriyada ishlagan Belvar diplomati vazifasi tugab ketganidan ikki yil o‘tib, sayyoh sifatida qaytdi. A.S. uni xizmat paytida imzolagan rasmiy notasi uchun sudga bermoqchi. Baho qanday?",
+    "o": [
+     "Xizmat vazifasi doirasidagi harakatlar bo‘yicha immunitet saqlanadi",
+     "Vazifa tugagach, barcha harakatlar uchun immunitet tugaydi",
+     "Faqat Belvar fuqaroligini saqlasa immuniteti bor",
+     "Sayyoh sifatida kelgani uchun diplomatik maqom tiklanadi"
+    ],
+    "e": "Vazifa tugagach imtiyozlar odatda mamlakatni tark etish paytida to‘xtaydi, ammo missiya a’zosi sifatida vazifani bajarishdagi harakatlar bo‘yicha immunitet saqlanib qoladi.",
+    "s": "1961-y. Vena konvensiyasi 39-m. 2-b."
+   },
+   {
+    "q": "D.M. aniqladi: Belvarning Sardoriyadagi maslahatchisi o‘z nomiga yuridik maslahat firmasi ochib, mahalliy mijozlardan shaxsiy daromad olmoqda. K.H. bahosi qanday?",
+    "o": [
+     "Diplomatik agentga shaxsiy foyda uchun tijorat faoliyati taqiqlangan",
+     "Diplomat istalgan tadbirkorlik bilan shug‘ullanishi mumkin",
+     "Firma Sardoriyada ro‘yxatdan o‘tgan bo‘lsa, taqiq yo‘q",
+     "Soliq to‘lab tursa, faoliyati qonuniy hisoblanadi"
+    ],
+    "e": "Diplomatik agent qabul qiluvchi davlatda shaxsiy foyda uchun kasbiy yoki tijorat faoliyati bilan shug‘ullanmaydi; bunday faoliyatga oid da’volarda fuqarolik immuniteti ham qo‘llanmaydi.",
+    "s": "1961-y. Vena konvensiyasi 42-m.; 31-m. 1-b."
+   },
+   {
+    "q": "A.S. parlamentda: «Belvar elchixonasi josuslik qilgan, olomonni to‘xtatmasligimiz — adolatli javob». K.H. Tehron ishidagi Xalqaro Sud pozitsiyasini eslatdi. U qanday edi?",
+    "o": [
+     "Diplomatik huquq — o‘z himoya vositalariga ega yopiq rejim",
+     "Diplomat josuslik qilsa, elchixona daxlsizligi to‘xtaydi",
+     "Josuslik isbotlansa, binoni egallash mutanosib javob",
+     "Avval BMT Xavfsizlik Kengashi ruxsati olinishi kerak"
+    ],
+    "e": "Sud diplomatik huquqni o‘zini o‘zi ta’minlovchi rejim deb atadi: suiiste’molga qarshi vositalar — persona non grata yoki munosabatlarni uzish; elchixonani egallash oqlanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Belvar bojxonasi Sardoriya konsulxonasiga yuborilgan konsullik pochtasida rasmiy bo‘lmagan buyum bor deb jiddiy gumon qildi. Qaysi tartib to‘g‘ri?",
+    "o": [
+     "Vakil ishtirokida ochishni so‘rash, rad etilsa qaytarish",
+     "Pochtani rentgendan o‘tkazib, darhol musodara qilish",
+     "Konsul roziligisiz pochtani bojxonada ochib ko‘rish",
+     "Gumon bartaraf bo‘lguncha pochtani muddatsiz ushlash"
+    ],
+    "e": "Jiddiy asos bo‘lsa, qabul qiluvchi davlat konsullik pochtasini yuboruvchi davlat vakili ishtirokida ochishni so‘rashi mumkin; rad etilsa, pochta jo‘natilgan joyiga qaytariladi.",
+    "s": "1963-y. Vena konvensiyasi 35-m. 3-b."
+   },
+   {
+    "q": "Muzokaralar boshi berk ko‘chaga kirgach, Belvar diplomatik munosabatlarni uzishga tahdid qildi. A.S.: «Unda Belvardagi elchixonamiz binosi qarovsiz qoladi». R.T. qanday imkoniyatni eslatdi?",
+    "o": [
+     "Binoni Belvar ma’qul ko‘rgan uchinchi davlat qaramog‘iga berish",
+     "Binoni BMT bayrog‘i ostiga o‘tkazishni talab qilish",
+     "Binoni darhol sotish, chunki daxlsizlik tugaydi",
+     "Binoni Qizil Xoch qo‘mitasiga topshirish majburiy"
+    ],
+    "e": "Munosabatlar uzilganda yuboruvchi davlat vakolatxona binosi, mulki va arxivi qaramog‘ini qabul qiluvchi davlat ma’qul ko‘rgan uchinchi davlatga topshirishi mumkin.",
+    "s": "1961-y. Vena konvensiyasi 45-m."
+   }
+  ]
+ }
+}

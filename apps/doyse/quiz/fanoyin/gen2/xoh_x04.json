@@ -1,0 +1,886 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Xalqaro-huquqiy javobgarlikni kim zimmasiga oladi?",
+    "cats": [
+     "Davlat javob beradi",
+     "Tashkilot javob beradi",
+     "Tashkilot va unda ishtirok etuvchi davlatlar",
+     "Xalqaro javobgarlik yuzaga kelmaydi"
+    ],
+    "cards": [
+     {
+      "t": "A. Chegara posti boshlig‘i buyruqqa zid ravishda, o‘z bilganicha xorijiy kompaniyaning yuk mashinasini musodara qildi.",
+      "c": 0,
+      "e": "Davlat organi yoki mansabdor shaxs vakolatidan oshib ketgan bo‘lsa ham, rasmiy maqomda qilingan harakat davlatga nisbat beriladi.",
+      "s": "XHK moddalari 7-m."
+     },
+     {
+      "t": "A. Olomon uch kun xorijiy konsullikni o‘rab turdi; politsiya xavfni bilsa-da aralashmadi va oxiri bino talon-taroj qilindi.",
+      "c": 0,
+      "e": "Hokimiyat o‘z vaqtida aralashib huquqbuzarlikning oldini olishi mumkin bo‘lgan holatda uning harakatsizligi davlat javobgarligini keltirib chiqaradi.",
+      "s": "XHK moddalari 2-m."
+     },
+     {
+      "t": "A. Hukumatlararo birlashma kotibiyati qarorgoh joylashgan davlatning mehnat qonunlarini buzib, mahalliy xodimlarni noqonuniy ishdan bo‘shatdi.",
+      "c": 1,
+      "e": "Xalqaro tashkilot o‘z ijro organlari va xodimlari harakati uchun, shu jumladan qabul qiluvchi davlat qonunchiligini buzgani uchun javob beradi.",
+      "s": ""
+     },
+     {
+      "t": "A. Uch davlat tuzgan mintaqaviy kosmik agentlik uchirgan sun’iy yo‘ldosh qulab, qo‘shni davlatdagi omborni yondirdi.",
+      "c": 2,
+      "e": "Kosmik obyektni uchirgan xalqaro tashkilot yetkazilgan zarar uchun javob beradi; bunday tashkilotda ishtirok etuvchi davlatlar ham javobgar bo‘ladi.",
+      "s": "Kosmik obyektlar zarari to‘g‘risidagi Konvensiya XXII-m."
+     },
+     {
+      "t": "A. Xorijiy sayyoh o‘z tashabbusi bilan boshqa davlatdagi tarixiy yodgorlikka zarar yetkazdi; mahalliy politsiya uni darhol ushlab, sudga berdi.",
+      "c": 3,
+      "e": "Xalqaro-huquqiy javobgarlik subyekti faqat xalqaro huquq subyekti bo‘ladi; jismoniy shaxsning xususiy qilmishi milliy qonun bo‘yicha javobgarlik tug‘diradi.",
+      "s": ""
+     },
+     {
+      "t": "A. Parlament qabul qilgan qonun bilan xorijiy investorlar mulki ikki tomonlama shartnomaga zid ravishda tovonsiz milliylashtirildi.",
+      "c": 0,
+      "e": "Organning hokimiyat tizimidagi mavqeidan qat’i nazar, qonun chiqaruvchi organ xatti-harakati ham davlatga nisbat beriladi.",
+      "s": "XHK moddalari 4-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Hujjat qabul qilingan yilni toping",
+    "pairs": [
+     [
+      "Kosmos to‘g‘risidagi Shartnoma",
+      "1967-yil"
+     ],
+     [
+      "Kosmik obyektlar yetkazgan zarar uchun javobgarlik konvensiyasi",
+      "1972-yil"
+     ],
+     [
+      "XHKning davlatlar javobgarligi to‘g‘risidagi moddalari",
+      "2001-yil"
+     ],
+     [
+      "Davlatlar va mol-mulkining yurisdiksiya immuniteti konvensiyasi",
+      "2004-yil"
+     ]
+    ],
+    "e": "Kosmos shartnomasi (1967) tashkilotlar javobgarligini, 1972-yilgi konvensiya aybsiz javobgarlikni belgilaydi; XHK moddalari 2001-yilda, immunitet konvensiyasi 2004-yilda qabul qilingan.",
+    "s": ""
+   },
+   {
+    "title": "Vaziyat javobgarlikning qaysi maqsadini ifodalaydi?",
+    "pairs": [
+     [
+      "Javobgarlik namunasi boshqalarni ham xuddi shunday qadamdan qaytaradi",
+      "Potensial huquqbuzarni tiyib turish"
+     ],
+     [
+      "Huquqbuzar to‘xtatgan tranzit majburiyatini qayta ijro eta boshlaydi",
+      "Majburiyatni bajarishga undash"
+     ],
+     [
+      "Jabrlanuvchiga yo‘qotishlar va obro‘ga yetgan putur uchun to‘lov beriladi",
+      "Moddiy va ma’naviy zararni qoplash"
+     ],
+     [
+      "Ikki davlat aloqalari nizo boshlanishidan oldingi darajada tiklanadi",
+      "Munosabatlarni avvalgi holatga qaytarish"
+     ]
+    ],
+    "e": "Javobgarlik to‘rt maqsadni ko‘zlaydi: huquqbuzarlikning oldini olish, majburiyatni bajartirish, zararni qoplash va munosabatlarni avvalgi darajada tiklash.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Davlat immuniteti prinsipi chet davlatning qaysi yurisdiksiyalariga taalluqli?",
+    "o": [
+     "Qonun chiqaruvchi, ijro etuvchi va sud",
+     "Faqat fuqarolik ishlari bo‘yicha sudga",
+     "Faqat jinoyat ishlari bo‘yicha sudga",
+     "Faqat soliq va bojxona organlariga"
+    ],
+    "c": 0,
+    "e": "Immunitet suveren tenglikdan kelib chiqib, chet davlatning qonun chiqaruvchi, ijro etuvchi va sud yurisdiksiyalarini qamrab oladi.",
+    "s": ""
+   },
+   {
+    "q": "Aybsiz javobgarlikni nazarda tutuvchi shartnomalar asosan qaysi sohaga taalluqli?",
+    "o": [
+     "Yuqori xavfli manbalardan foydalanish",
+     "Diplomatik vakolatxonalar faoliyati",
+     "Ikki tomonlama savdo bitimlari",
+     "Madaniy meros obyektlarini muhofaza"
+    ],
+    "c": 0,
+    "e": "Bunday shartnomalar hozircha kam va barchasi yuqori xavf-xatarli manbalar (masalan, kosmik obyektlar) bilan bog‘liq davlatlararo munosabatlarga tegishli.",
+    "s": ""
+   },
+   {
+    "q": "Janubiy Rodeziyadagi irqchilik rejimiga chek qo‘yishda ko‘p jihatdan qaysi omil hal qiluvchi bo‘lgan?",
+    "o": [
+     "BMT sanksiyalari",
+     "Xalqaro Sud qarori",
+     "Ikki tomonlama retorsiyalar",
+     "Xalqaro jinoyat sudi hukmi"
+    ],
+    "c": 0,
+    "e": "Janubiy Rodeziya va Janubiy Afrikadagi irqchilik rejimlariga ko‘p jihatdan BMT sanksiyalari tufayli barham berilgan.",
+    "s": ""
+   },
+   {
+    "q": "1990-yilda Iroqqa qarshi ko‘rilgan choralarda qaysi kamchilik ko‘zga tashlangan?",
+    "o": [
+     "Kuch ishlatishga davlatlar guruhi rahbarlik qildi",
+     "Xavfsizlik Kengashi umuman qaror qabul qilmadi",
+     "Sanksiyalar agressiyadan bir yil keyin boshlandi",
+     "Iqtisodiy choralar umuman qo‘llanilmadi"
+    ],
+    "c": 0,
+    "e": "Qurolli kuchlarga BMT emas, bir guruh davlatlar rahbarlik qildi; iqtisodiy sanksiyalar ham ko‘p mamlakatlarga jiddiy moddiy talafot keltirdi.",
+    "s": ""
+   },
+   {
+    "q": "Davlat o‘zini o‘zi mudofaa choralarini ko‘rayotganda Xavfsizlik Kengashining vakolatlari bilan nima bo‘ladi?",
+    "o": [
+     "To‘liq saqlanib qoladi",
+     "Choralar tugaguncha to‘xtatiladi",
+     "Bosh Assambleyaga o‘tadi",
+     "Faqat maslahat xususiyatini oladi"
+    ],
+    "c": 0,
+    "e": "O‘zini o‘zi mudofaa choralari Kengashning tinchlikni saqlash yoki tiklash uchun zarur harakatlarni amalga oshirish vakolatiga ta’sir qilmaydi.",
+    "s": "BMT Ustavi 51-m."
+   },
+   {
+    "q": "Davlatlar qo‘llaydigan retorsiyalar odatda qanday xususiyatga ega bo‘ladi?",
+    "o": [
+     "Qarshi qaratilgan choraga o‘xshash, munosib",
+     "Har doim qurolli kuch bilan bog‘liq",
+     "Faqat BMT ruxsati bilan qo‘llanadi",
+     "Faqat Xalqaro Sud qaroridan so‘ng"
+    ],
+    "c": 0,
+    "e": "Retorsiya odatda nodo‘stona harakatga aynan o‘xshash yoki unga munosib qonuniy chora bo‘ladi, masalan, xuddi shunday viza cheklovi.",
+    "s": ""
+   },
+   {
+    "q": "Bosh Assambleyaning qoralovchi qarori qachon muayyan huquqiy oqibat keltirishi mumkin?",
+    "o": [
+     "Kuch bilan erishilgan natijani tan olmaslik nazarda tutilsa",
+     "Huquqbuzar davlat qarorga qarshi ovoz bergan bo‘lsa",
+     "Qaror Xavfsizlik Kengashi raisi tomonidan imzolansa",
+     "Qaror ovoz berishsiz, konsensus bilan qabul qilinsa"
+    ],
+    "c": 0,
+    "e": "Bunday qarorlar kuch ishlatish yoki tahdid bilan erishilgan natijalarni tan olmaslik haqida bo‘lsa, muayyan huquqiy oqibat tug‘dirishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Repressaliyaning alohida turi huquqbuzarga nisbatan nimani nazarda tutadi?",
+    "o": [
+     "Buzilgan shartnoma amalini to‘xtatib turish",
+     "Uning diplomatlarini hibsga olish",
+     "Qurolli kuchni cheklangan qo‘llash",
+     "Uning fuqarolarini ommaviy chiqarish"
+    ],
+    "c": 0,
+    "e": "Repressaliyaning alohida turi — huquqbuzarga nisbatan u buzgan normalar yoki shartnoma amalini qisman to‘xtatib turish yoki butunlay tugatish.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "XHK moddalarida rozilik huquqqa xiloflikni istisno qiluvchi holat sifatida qaysi moddada berilgan?",
+    "o": [
+     "20-modda",
+     "25-modda",
+     "22-modda",
+     "7-modda"
+    ],
+    "e": "Rozilik 20-moddada berilgan. Harakat berilgan rozilik doirasidan chiqmasa, uning xilofligi istisno qilinadi.",
+    "s": ""
+   },
+   {
+    "q": "XHK moddalarida zararni pul bilan qoplash — kompensatsiya qaysi moddada belgilangan?",
+    "o": [
+     "36-modda",
+     "35-modda",
+     "37-modda",
+     "31-modda"
+    ],
+    "e": "35-modda restitutsiyani, 36-modda kompensatsiyani, 37-modda satisfaksiyani belgilaydi; 31-modda to‘liq qoplashning umumiy majburiyatidir.",
+    "s": ""
+   },
+   {
+    "q": "2004-yilgi BMTning davlatlar yurisdiksiya immuniteti konvensiyasi nechta ratifikatsiyadan keyin kuchga kiradi?",
+    "o": [
+     "30 ta",
+     "20 ta",
+     "35 ta",
+     "60 ta"
+    ],
+    "e": "Konvensiya o‘ttizinchi ratifikatsiya yoki qo‘shilish hujjati saqlovchiga topshirilgandan so‘ng kuchga kiradi.",
+    "s": ""
+   },
+   {
+    "q": "Davlatlar va mol-mulkining yurisdiksiya immuniteti to‘g‘risidagi 2004-yilgi konvensiyani qaysi organ qabul qilgan?",
+    "o": [
+     "BMT Bosh Assambleyasi",
+     "BMT Xavfsizlik Kengashi",
+     "Xalqaro huquq komissiyasi",
+     "Xalqaro Sud"
+    ],
+    "e": "Konvensiya 2004-yilda BMT Bosh Assambleyasi tomonidan qabul qilingan.",
+    "s": ""
+   },
+   {
+    "q": "BMT Ustavi individual va jamoaviy o‘zini o‘zi mudofaa huquqini qanday huquq deb ataydi?",
+    "o": [
+     "Ajralmas huquq",
+     "Shartli imtiyoz",
+     "Vaqtinchalik vakolat",
+     "Hosila huquq"
+    ],
+    "e": "Ustav bu huquqni har bir davlatning ajralmas huquqi deb belgilaydi. Undan faqat qurolli hujum sodir bo‘lganda foydalaniladi.",
+    "s": "BMT Ustavi 51-m."
+   },
+   {
+    "q": "Huquqbuzarlik xavfi mavjud bo‘lganda retorsiya qanday chora sifatida qo‘llanishi mumkin?",
+    "o": [
+     "Ogohlantiruvchi",
+     "Jazolovchi",
+     "Harbiy",
+     "Tiklovchi"
+    ],
+    "e": "Retorsiya qonuniy chora. Huquqbuzarlik xavfi tug‘ilganda u oldini olish, ya’ni ogohlantirish maqsadida ham qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "Javobgarlik masalalarini tartibga soluvchi normalar asosan qayerda mustahkamlangan?",
+    "o": [
+     "Xalqaro shartnomalarda",
+     "Milliy kodekslarda",
+     "Sud pretsedentlarida",
+     "Diplomatik notalarda"
+    ],
+    "e": "Bu normalar asosan xalqaro shartnomalarda aks etgan, BMT va boshqa xalqaro tashkilotlar rezolyutsiyalarida esa tasdiqlangan.",
+    "s": ""
+   },
+   {
+    "q": "Javobgarlik xalqaro huquqning qanday instituti hisoblanadi?",
+    "o": [
+     "Eng qadimiy",
+     "Eng yangi",
+     "Faqat mintaqaviy",
+     "Yordamchi"
+    ],
+    "e": "Javobgarlik xalqaro huquqning eng qadimiy institutlaridan biri hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Davlat immuniteti masalalarining bir qismi qaysi darajada hal etiladi?",
+    "o": [
+     "Milliy qonunchilikda",
+     "Xalqaro Sud statutida",
+     "XK rezolyutsiyalarida",
+     "Mintaqaviy bitimlarda"
+    ],
+    "e": "Immunitet bo‘yicha yagona jahon amaliyoti yo‘q. Shu bois masalalarning bir qismi davlatlarning milliy qonunchiligida hal etiladi.",
+    "s": ""
+   },
+   {
+    "q": "1990-yilda Iroqqa nisbatan Xavfsizlik Kengashining dastlabki qarori qachon qabul qilingan?",
+    "o": [
+     "Agressiya boshlangan kuni",
+     "Bir haftadan so‘ng",
+     "Bir oydan so‘ng",
+     "Yil oxirida"
+    ],
+    "e": "Kengash Quvaytga hujum boshlangan kunning o‘zidayoq dastlabki qarorini qabul qildi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Ozod qilish asosi qaysi shart bilan bog‘liq?",
+    "pairs": [
+     [
+      "Harakat berilgan ruxsat doirasidan chiqmagan bo‘lsa",
+      "Rozilik"
+     ],
+     [
+      "Holatni davlatning o‘z xatti-harakati keltirmagan",
+      "Fors-major"
+     ],
+     [
+      "Boshqalarning muhim manfaatiga jiddiy zarar yetmasa",
+      "Zaruriyat holati"
+     ]
+    ]
+   },
+   {
+    "title": "Belgi qaysi javob chorasiga xos?",
+    "pairs": [
+     [
+      "Ko‘pincha fuqarolar xorijda tahqirlanganda qo‘llanadi",
+      "Retorsiya"
+     ],
+     [
+      "Intensivligi maqsad talab qilganidan oshmasligi shart",
+      "Repressaliya"
+     ],
+     [
+      "Hujumga uchragan davlatga ittifoqchilar yordam beradi",
+      "Jamoaviy o‘zini o‘zi mudofaa"
+     ]
+    ]
+   },
+   {
+    "title": "XHK moddalari (2001): mavzu ↔ moddalar",
+    "pairs": [
+     [
+      "Huquqbuzarlikning umumiy asosi va elementlari",
+      "1–2-moddalar"
+     ],
+     [
+      "Restitutsiya, kompensatsiya va satisfaksiya",
+      "34–37-moddalar"
+     ],
+     [
+      "Qarshi choralarning maqsadi, cheklovi, mutanosibligi",
+      "49–51-moddalar"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyat ↔ tushuncha",
+    "pairs": [
+     [
+      "Kapitan ekipajni qutqarish uchun yopiq portga kirdi",
+      "Falokat (distress)"
+     ],
+     [
+      "XK qarori bilan agressorga neft embargosi joriy etildi",
+      "BMT sanksiyasi"
+     ],
+     [
+      "Kosmik obyekt orbitada boshqa davlat yo‘ldoshiga urildi",
+      "Aybga asoslangan javobgarlik"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Xalqaro huquqbuzarlik",
+    "b": "Subyektga nisbat beriladigan, majburiyatni buzuvchi qilmish",
+    "s": "XHK moddalari 2-m."
+   },
+   {
+    "a": "Sababiy bog‘liqlik",
+    "b": "Zarar aynan huquqbuzar qilmishi natijasida kelib chiqqani",
+    "s": ""
+   },
+   {
+    "a": "Aybsiz javobgarlik",
+    "b": "Yuqori xavf manbai zarari uchun faqat shartnomaviy mas’uliyat",
+    "s": "1972-y. Konvensiya II-m."
+   },
+   {
+    "a": "Nisbat berish (atributsiya)",
+    "b": "Organ qilmishini davlatning o‘z qilmishi deb hisoblash",
+    "s": "XHK moddalari 4-m."
+   },
+   {
+    "a": "Qarshi chora",
+    "b": "Huquqbuzarni majburiyatni bajarishga undovchi javob harakati",
+    "s": "XHK moddalari 49-m."
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda qanday javobgarlik rejimi amal qiladi?",
+    "cats": [
+     "Xilof qilmish uchun javobgarlik",
+     "Mutlaq (aybsiz) javobgarlik",
+     "Javobgarlik yuzaga kelmaydi"
+    ],
+    "cards": [
+     {
+      "t": "A. Ogohlantirishlarga qaramay, A politsiyasi namoyishchilar B elchixonasiga bostirib kirishiga to‘sqinlik qilmadi; elchixona talon-taroj qilindi.",
+      "c": 0,
+      "e": "Hokimiyat o‘z vaqtida aralashib oldini olishi mumkin bo‘lgan holatdagi harakatsizlik ham davlatga nisbat beriladi va javobgarlik tug‘diradi.",
+      "s": "XHK moddalari 2-m."
+     },
+     {
+      "t": "A. A bojxona xodimi rahbariyat ko‘rsatmasini buzib, B ga tegishli kemani asossiz ushlab qoldi.",
+      "c": 0,
+      "e": "Organ xodimi rasmiy maqomda vakolatidan oshib ketsa yoki ko‘rsatmani buzsa ham, uning qilmishi davlatga nisbat beriladi.",
+      "s": "XHK moddalari 7-m."
+     },
+     {
+      "t": "A. A parlamenti qonun qabul qilib, B bilan shartnomada kafolatlangan investor mulkini tovonsiz musodara qildi.",
+      "c": 0,
+      "e": "Qonun chiqaruvchi organ ham davlat organi hisoblanadi. Uning qilmishi davlatga nisbat beriladi va milliy qonun bilan oqlanmaydi.",
+      "s": "XHK moddalari 4-m."
+     },
+     {
+      "t": "A. A shartnoma bo‘yicha tranzitni to‘xtatdi va buni «yangi milliy qonunimiz shuni talab qiladi» deb izohladi.",
+      "c": 0,
+      "e": "Davlat shartnomani bajarmaslikni oqlash uchun ichki huquqiga havola qila olmaydi, shu bois xilof qilmish uchun javob beradi.",
+      "s": "1969-y. Vena konvensiyasi 27-m.; XHK moddalari 3-m."
+     },
+     {
+      "t": "A. A uchirgan sun’iy yo‘ldosh qoldiqlari B hududiga qulab, fermer xo‘jaligi omborini yondirib yubordi.",
+      "c": 1,
+      "e": "Kosmik ob’ekt Yer yuzasiga yetkazgan zarar uchun uchiruvchi davlat ayb isbotlanmasa ham to‘liq javob beradi.",
+      "s": "1972-y. Konvensiya II-m."
+     },
+     {
+      "t": "A. Xalqaro tashkilot uchirgan raketa bosqichi parvozdagi B yo‘lovchi samolyotiga urilib, unga shikast yetkazdi.",
+      "c": 1,
+      "e": "Parvozdagi havo kemasiga yetkazilgan zarar ham mutlaq javobgarlik doirasiga kiradi. Uchirgan tashkilot va unda ishtirok etuvchi davlatlar javob beradi.",
+      "s": "1972-y. Konvensiya XXII-m."
+     },
+     {
+      "t": "A. B hukumatining rasmiy iltimosi bilan A qutqaruvchilari B hududiga kirib, faqat kelishilgan hududda ish olib bordi.",
+      "c": 2,
+      "e": "Vakolatli organning aniq roziligi xiloflikni istisno qiladi, agar harakat rozilik doirasidan chiqmasa.",
+      "s": "XHK moddalari 20-m."
+     },
+     {
+      "t": "A. Kuchli zilzila A dagi gaz quvurini buzdi va B ga shartnomaviy yetkazib berish to‘xtadi; A bu xavfni o‘z zimmasiga olmagan.",
+      "c": 2,
+      "e": "Kutilmagan, nazoratdan tashqari hodisa majburiyatni bajarishni moddiy jihatdan imkonsiz qildi. Bunday fors-major xiloflikni istisno qiladi.",
+      "s": "XHK moddalari 23-m."
+     },
+     {
+      "t": "A. Xususiy shaxslar A dagi B bayrog‘ini yoqdi; A politsiyasi ularni darhol ushladi va jinoiy ish qo‘zg‘atdi.",
+      "c": 2,
+      "e": "Xususiy shaxslar qilmishi davlatga nisbat berilmaydi. Hokimiyat zarur choralarni ko‘rgani uchun harakatsizlik ham yo‘q.",
+      "s": "XHK moddalari 2-m."
+     },
+     {
+      "t": "A. B savdo bitimini buzdi. A buzilishni to‘xtatishni talab qilib, ogohlantirgach, B ga bojxona imtiyozlarini mutanosib tarzda to‘xtatdi.",
+      "c": 2,
+      "e": "Huquqbuzarlikka javoban talab va ogohlantirishdan keyin qo‘llangan mutanosib, qurolsiz qarshi chora xiloflikni istisno qiladi.",
+      "s": "XHK moddalari 22-m.; XHK moddalari 52-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Xalqaro huquqbuzarlik qaysi shaklda sodir etilishi mumkin?",
+   "o": [
+    "Faqat faol harakat shaklida",
+    "Faqat qurolli kuch ishlatish orqali",
+    "Faqat normativ hujjat qabul qilish orqali",
+    "Harakat yoki harakatsizlik shaklida"
+   ],
+   "c": 3,
+   "e": "Davlatga nisbat beriladigan va uning xalqaro majburiyatini buzuvchi xatti-harakat harakat ham, harakatsizlik ham bo‘lishi mumkin.",
+   "s": "XHK moddalari 2-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Davlat xatti-harakati xalqaro majburiyatni buzgan deb topilishi uchun shu majburiyat qachon davlat uchun amalda bo‘lishi kerak?",
+   "o": [
+    "Xatti-harakat sodir etilgan paytda",
+    "Nizo Xalqaro Sudga berilgan paytda",
+    "Jabrlanuvchi norozilik notasini yuborganda",
+    "Sud qarori qonuniy kuchga kirganda"
+   ],
+   "c": 0,
+   "e": "Davlat xatti-harakat sodir etilgan paytda o‘sha majburiyat bilan bog‘langan bo‘lishi kerak; keyinroq paydo bo‘lgan majburiyat orqaga qaytib qo‘llanmaydi.",
+   "s": "XHK moddalari 13-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Xalqaro tashkilotlar qanday turdagi xalqaro javobgarlikka tortilishi mumkin?",
+   "o": [
+    "Faqat moddiy javobgarlikka",
+    "Faqat siyosiy javobgarlikka",
+    "Ham siyosiy, ham moddiy javobgarlikka",
+    "Hech qanday, chunki ular immunitetga ega"
+   ],
+   "c": 2,
+   "e": "Xalqaro tashkilotlar xalqaro huquq subyekti sifatida siyosiy va moddiy javobgarlikni o‘z zimmasiga olishi mumkin; immunitet javobgarlikni yo‘qqa chiqarmaydi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Davom etayotgan huquqbuzarlikni to‘xtatish bilan bir qatorda, vaziyat taqozo etsa, huquqbuzar davlat yana nima berishi shart?",
+   "o": [
+    "Hukumat a’zolarining iste’fosi haqida bayonot",
+    "Hududining bir qismini vaqtincha boshqaruvga",
+    "Takrorlanmaslik haqida kafolat va ishonch",
+    "BMT a’zoligidan vaqtincha voz kechish"
+   ],
+   "c": 2,
+   "e": "Huquqbuzar davlat qilmishni to‘xtatishi va, agar holat taqozo etsa, uni takrorlamaslik haqida tegishli ishonch va kafolat berishi shart.",
+   "s": "XHK moddalari 30-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Davlat immuniteti masalalarini hal qilishda hozirgi kunda yagona jahon amaliyoti shakllangan.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Davlat immunitetini qo‘llash bo‘yicha yagona jahon amaliyoti yo‘q; bu masalalarning bir qismi milliy qonunchilik bilan hal qilinadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "2004-yilgi BMTning Davlatlar va ularning mol-mulkining yurisdiksiya immunitetlari to‘g‘risidagi konvensiyasi kuchga kirishi uchun nechta davlat ratifikatsiyasi talab etiladi?",
+   "o": [
+    "20 ta",
+    "30 ta",
+    "45 ta",
+    "60 ta"
+   ],
+   "c": 1,
+   "e": "Konvensiya o‘ttizinchi ratifikatsiya, qabul qilish, tasdiqlash yoki qo‘shilish hujjati topshirilganidan keyin kuchga kirishi belgilangan.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Jabrlanuvchi davlat qarshi choralarni qaysi maqsaddagina qo‘llashi mumkin?",
+   "o": [
+    "Huquqbuzar davlatni jazolash va obro‘sizlantirish",
+    "Huquqbuzar hukumatini almashtirishga erishish",
+    "Huquqbuzarni majburiyatlarini bajarishga undash",
+    "Huquqbuzar hududida o‘z nazoratini o‘rnatish"
+   ],
+   "c": 2,
+   "e": "Qarshi choralar jazo emas: ular huquqbuzarni qilmishni to‘xtatish va zararni qoplash majburiyatlarini bajarishga undash uchungina qo‘llanadi va iloji boricha qaytariladigan bo‘ladi.",
+   "s": "XHK moddalari 49-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Xalqaro tashkilot o‘zi joylashgan qabul qiluvchi davlat qonunchiligini buzgani uchun javobgarlikka tortilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Xalqaro tashkilot javobgarligi u xalqaro huquq normalarini, o‘z ichki normalarini yoki qabul qiluvchi mamlakat qonunchiligini buzganida ham yuzaga kelishi mumkin.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Satisfaksiya shakli va hajmiga xalqaro huquq qanday cheklov qo‘yadi?",
+   "o": [
+    "Faqat pul to‘lovi shaklida berilishi mumkin",
+    "Faqat Xavfsizlik Kengashi ruxsati bilan beriladi",
+    "Huquqbuzar davlat uni o‘zi xohlasagina beradi",
+    "Zararga nomutanosib va kamsituvchi bo‘lmasligi kerak"
+   ],
+   "c": 3,
+   "e": "Satisfaksiya (tan olish, afsus bildirish, rasmiy uzr va h.k.) zararga nomutanosib bo‘lmasligi va huquqbuzar davlatni kamsituvchi shaklda bo‘lmasligi lozim.",
+   "s": "XHK moddalari 37-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "O‘zini o‘zi mudofaa huquqi Xavfsizlik Kengashi xalqaro tinchlik va xavfsizlikni saqlash uchun zarur choralarni ko‘rgunga qadar amalga oshiriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Ustavga ko‘ra, o‘zini o‘zi mudofaa huquqi Xavfsizlik Kengashi zarur choralarni ko‘rgunga qadar amal qiladi va Kengashning vakolatlariga ta’sir qilmaydi.",
+   "s": "BMT Ustavi 51-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Huquqbuzar davlat qaysi holatda restitutsiya qilishga majbur emas?",
+   "o": [
+    "Milliy qonuni mulkni qaytarishni to‘g‘ridan to‘g‘ri taqiqlasa",
+    "Yuki undan olinadigan nafga mutlaqo nomutanosib bo‘lsa",
+    "Huquqbuzarlikdan keyin mamlakatda hukumat almashgan bo‘lsa",
+    "Davlat byudjetida buning uchun mablag‘ yetishmasa"
+   ],
+   "c": 1,
+   "e": "Restitutsiya moddiy jihatdan imkonsiz bo‘lsa yoki uning yuki kompensatsiya o‘rniga olinadigan nafga mutlaqo nomutanosib bo‘lsa talab qilinmaydi. Milliy qonunga havola asos bo‘lmaydi.",
+   "s": "XHK moddalari 35-m.; XHK moddalari 32-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "A davlatining sun’iy yo‘ldoshi orbitada B davlatining sun’iy yo‘ldoshiga zarar yetkazdi. 1972-yilgi konvensiyaga ko‘ra A qanday asosda javob beradi?",
+   "o": [
+    "Faqat o‘z aybi bo‘lgan taqdirda javob beradi",
+    "Aybidan qat’i nazar mutlaq javob beradi",
+    "Kosmosdagi zarar uchun umuman javob bermaydi",
+    "Faqat BMT Bosh kotibi aniqlasa javob beradi"
+   ],
+   "c": 0,
+   "e": "Yer yuzasiga yoki parvozdagi havo kemasiga yetkazilgan zarar uchun javobgarlik mutlaq; Yer yuzasidan tashqarida boshqa kosmik obyektga yetkazilgan zarar uchun esa faqat ayb bo‘lsa javob beriladi.",
+   "s": "1972-y. Kosmik obyektlar konvensiyasi III-m.",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Huquqqa xiloflikni istisno qiluvchi holatga havola qilish shu qilmish yetkazgan moddiy zarar uchun kompensatsiya masalasini o‘z-o‘zidan bartaraf etadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Istisno qiluvchi holatga havola qilish qilmish yetkazgan moddiy zarar uchun kompensatsiya masalasiga ta’sir qilmaydi; masalan, zaruriyat holatida ham tovon masalasi ochiq qoladi.",
+   "s": "XHK moddalari 27-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "A davlatida fuqarolar urushi paytida «Yangi tong» qo‘zg‘olonchi harakati B davlati fuqarolariga tegishli fabrikani talon-taroj qildi. O‘sha paytda hukumat qo‘shinlari bu hududni nazorat qilmagan va voqeaning oldini olish imkoniga ega bo‘lmagan. Bir yildan so‘ng harakat g‘alaba qozonib, A ning yangi hukumatini tuzdi. B tovon talab qilmoqda. Qo‘zg‘olonchilarning xatti-harakati qanday baholanadi?",
+   "o": [
+    "Xususiy guruh qilmishi bo‘lgani uchun hech kimga nisbat berilmaydi",
+    "Yangi hukumatga aylangan harakat qilmishi A ga nisbat beriladi",
+    "Faqat qo‘zg‘olonchi rahbarlar shaxsan javob beradi, A esa javob bermaydi",
+    "Faqat voqea paytida hokimiyatda bo‘lgan sobiq hukumat javob beradi"
+   ],
+   "c": 1,
+   "e": "Davlatning yangi hukumatiga aylangan qo‘zg‘olonchi harakatning xatti-harakati xalqaro huquq bo‘yicha shu davlatning xatti-harakati deb hisoblanadi, shu sababli A javob beradi.",
+   "s": "XHK moddalari 10-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "B davlati qo‘shinlari A davlati hududiga bostirib kirdi. A rasman C davlatidan harbiy yordam so‘radi. C o‘z qo‘shinlarini yuborib, faqat bostirib kirgan bo‘linmalarga qarshi harakat qildi va bu haqda Xavfsizlik Kengashiga darhol xabar berdi. B: «C ga hech kim hujum qilmagan, demak u kuch ishlatish taqiqini buzdi», deydi. To‘g‘ri baho qaysi?",
+   "o": [
+    "C faqat o‘ziga qurolli hujum qilingandagina kuch qo‘llashi mumkin edi",
+    "C avval Xavfsizlik Kengashi ruxsatini olishi shart edi",
+    "C ning harakati retorsiya bo‘lib, mutanosiblik talab etilmaydi",
+    "C ning harakati qonuniy jamoaviy o‘zini o‘zi mudofaadir"
+   ],
+   "c": 3,
+   "e": "Ustav individual va jamoaviy o‘zini o‘zi mudofaa huquqini tan oladi: hujumga uchragan A ning so‘rovi bilan C yordam bera oladi, Kengashga darhol xabar berilgan. Bu harakat xiloflikni istisno qiladi.",
+   "s": "BMT Ustavi 51-m.; XHK moddalari 21-m.",
+   "l": 2
+  }
+ ],
+ "syujet": {
+  "title": "Zarin daryosi ishi",
+  "chars": [
+   {
+    "kod": "K.H.",
+    "ism": "Kamola Hasanova",
+    "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+   },
+   {
+    "kod": "R.T.",
+    "ism": "Rustam Toshev",
+    "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+   },
+   {
+    "kod": "D.M.",
+    "ism": "Dilnoza Murodova",
+    "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+   },
+   {
+    "kod": "A.S.",
+    "ism": "Akmal Sobirov",
+    "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+   },
+   {
+    "kod": "L.V.",
+    "ism": "Lena Varg",
+    "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+   }
+  ],
+  "nom": "4-bob. Daryodagi qora dog‘ (davomi)",
+  "intro": "Tanaffusda L.V. K.H. ga sekin shivirlaydi: «Qurilmani o‘rnatishga ruxsat qog‘ozini bizning vazir emas, sizning hukumatingizdagi kimdir imzolagan». K.H. darhol R.T. ga xabar beradi, D.M. esa kechqurungacha arxivdan Sardoriya qishloq xo‘jaligi vazirligi bo‘lim boshlig‘i imzolagan hujjatni topib keladi. Hujjatda faqat qirg‘oqdan uch kilometr narida tekshiruv qurilmasini o‘rnatishga ruxsat berilgan, neft chiqarish haqida bir so‘z ham yo‘q. A.S. jahl bilan «Aybdorni topamiz, Belvarni esa jazolaymiz!» deydi, R.T. esa sokin ohangda: «Avval huquq, keyin his-tuyg‘u», — deb javob beradi.",
+  "outro": "Yarim tunda D.M. dan qisqa xabar keladi: «Daryoga yangi neft tashigan tanker Belvar emas, Tarlon bayrog‘i ostida suzmoqda».",
+  "qs": [
+   {
+    "q": "L.V.: «Sardoriya ruxsat bergan, demak sizish uchun Belvar javob bermaydi». Ruxsatnomada esa faqat tekshiruv qurilmasini o‘rnatish ko‘rsatilgan. K.H. qanday javob beradi?",
+    "o": [
+     "Rozilik faqat o‘z doirasida xiloflikni istisno qiladi",
+     "Har qanday rozilik barcha oqibatlar uchun javobgarlikni yo‘qotadi",
+     "Rozilik faqat parlament ratifikatsiyasidan keyin kuchga ega",
+     "Rozilik xalqaro huquqda javobgarlikni istisno qilmaydi"
+    ],
+    "e": "Rozilik qilmish xiloflikni faqat berilgan rozilik doirasida istisno qiladi. Qurilma o‘rnatishga ruxsat neft chiqarish va daryoni ifloslantirishga rozilikni anglatmaydi.",
+    "s": "XHK moddalari 20-m."
+   },
+   {
+    "q": "D.M. aniqladi: Sardoriya bo‘lim boshlig‘i ruxsat berishdan oldin qurilma xavfsizligini tekshirmagan va bu sizish ko‘lamini oshirgan. Bu Belvar to‘laydigan tovonga qanday ta’sir qiladi?",
+    "o": [
+     "Jabrlanuvchining o‘z hissasi zararni qoplashda hisobga olinadi",
+     "Belvar sizish uchun javobgarlikdan to‘liq ozod bo‘ladi",
+     "Endi Sardoriyaning o‘zi Belvarga tovon to‘lashi shart",
+     "Bu holat tovon miqdoriga hech qanday ta’sir qilmaydi"
+    ],
+    "e": "Jabrlangan davlatning qasddan yoki ehtiyotsiz harakati yoki harakatsizligi zararga hissa qo‘shgan bo‘lsa, bu tovonni belgilashda hisobga olinadi, lekin javobgarlikni yo‘qotmaydi.",
+    "s": "XHK moddalari 39-m."
+   },
+   {
+    "q": "A.S. Belvar prezidentidan Sardoriya parlamenti oldida tiz cho‘kib uzr so‘rashini talab qilmoqchi. R.T. nega bu talabni qo‘llab-quvvatlamaydi?",
+    "o": [
+     "Satisfaksiya huquqbuzarni kamsituvchi shaklda bo‘lmasligi kerak",
+     "Satisfaksiya faqat pul to‘lash shaklida beriladi",
+     "Uzr so‘rash faqat Xalqaro Sud qarori bilan talab qilinadi",
+     "Satisfaksiya faqat xalqaro tashkilotlarga beriladi"
+    ],
+    "e": "Satisfaksiya — huquqbuzarlikni tan olish, afsus bildirish, rasmiy uzr va h.k. U zararga nomutanosib bo‘lmasligi va huquqbuzar davlatni kamsituvchi shaklda bo‘lmasligi kerak.",
+    "s": "XHK moddalari 37-m. 3-b."
+   },
+   {
+    "q": "Sardoriya Belvardan qurilmani demontaj qilib, daryo tubini to‘liq almashtirishni talab qilmoqda. Ekspertlar bu tovondan yuz barobar qimmat, foydasi esa deyarli bir xil ekanini aytdi. Qoida qanday?",
+    "o": [
+     "Nomutanosib og‘ir restitutsiya o‘rniga kompensatsiya beriladi",
+     "Restitutsiya har qanday xarajatdan qat’i nazar majburiy",
+     "Belvar bunday holda har qanday tovondan ozod bo‘ladi",
+     "Masalani faqat Xavfsizlik Kengashi hal qila oladi"
+    ],
+    "e": "Restitutsiya moddiy jihatdan imkonsiz bo‘lsa yoki kompensatsiya o‘rniga undan olinadigan foydaga mutlaqo nomutanosib yuk tug‘dirsa, talab qilinmaydi; zarar kompensatsiya bilan qoplanadi.",
+    "s": "XHK moddalari 35-m."
+   },
+   {
+    "q": "Belvar sizishni to‘xtatdi va tovon to‘lashga rozi. R.T. esa Zarin bo‘yida yana ikki shunday qurilma qurilayotganini bildi. U qonuniy ravishda qo‘shimcha nimani talab qila oladi?",
+    "o": [
+     "Takrorlanmasligi haqida tegishli kafolat va ishonch",
+     "Belvar hududining bir qismini Sardoriyaga berishni",
+     "Belvar hukumatining zudlik bilan iste’foga chiqishini",
+     "Belvarning BMT a’zoligidan chiqarilishini"
+    ],
+    "e": "Huquqbuzar davlat huquqqa xilof qilmishni to‘xtatishi, vaziyat talab qilsa, uning takrorlanmasligi haqida tegishli ishonch va kafolatlar berishi shart.",
+    "s": "XHK moddalari 30-m."
+   },
+   {
+    "q": "D.M. aniqladi: qurilmani Belvar va qo‘shni Tarlon birgalikda tuzgan davlatlararo agentlik boshqargan. L.V.: «Tarlon ham ishtirok etgan, javobni u bersin». To‘g‘ri baho qaysi?",
+    "o": [
+     "Har bir davlat javobgarligiga alohida havola qilish mumkin",
+     "Faqat agentlik qarorgohi joylashgan davlat javob beradi",
+     "Ikki davlat ishtiroki javobgarlikni butunlay istisno qiladi",
+     "Javobgarlik to‘liq ravishda faqat Tarlon zimmasiga o‘tadi"
+    ],
+    "e": "Bir xil huquqqa xilof qilmish uchun bir necha davlat javobgar bo‘lsa, ularning har birining javobgarligiga havola qilish mumkin; Tarlon ishtiroki Belvarni ozod qilmaydi.",
+    "s": "XHK moddalari 47-m."
+   },
+   {
+    "q": "A.S. qarshi chora sifatida Belvarning Sardoriya bankidagi mablag‘larini butunlay musodara qilib, davlat byudjetiga o‘tkazishni taklif qiladi. R.T. qaysi talabni eslatadi?",
+    "o": [
+     "Qarshi chora imkon qadar qaytariladigan bo‘lishi kerak",
+     "Qarshi chora faqat Bosh Assambleya ruxsati bilan qo‘llanadi",
+     "Qarshi chora faqat harbiy shaklda bo‘lishi mumkin",
+     "Qarshi chora faqat uchinchi davlatga qaratiladi"
+    ],
+    "e": "Qarshi choralar vaqtinchalik bo‘lib, imkon qadar tegishli majburiyatlarni bajarishni qayta tiklashga imkon beradigan tarzda qo‘llanadi; mulkni butunlay musodara qilish bunga zid.",
+    "s": "XHK moddalari 49-m. 3-b."
+   },
+   {
+    "q": "Belvar sizishni to‘xtatdi, ikki davlat esa nizoni majburiy qaror chiqaradigan Xalqaro Sudga topshirdi. A.S. baribir yangi qarshi choralar boshlashni talab qilmoqda. Qoida qanday?",
+    "o": [
+     "Qilmish to‘xtagan va nizo sudda bo‘lsa, qarshi chora qo‘llanmaydi",
+     "Sudga murojaat qarshi choralarni kuchaytirishga asos bo‘ladi",
+     "Qarshi choralar sud jarayonidan qat’i nazar davom etadi",
+     "Yangi qarshi chora faqat Tarlon roziligi bilan mumkin"
+    ],
+    "e": "Huquqqa xilof qilmish to‘xtagan va nizo majburiy qaror chiqarish vakolatiga ega sud yoki tribunalda ko‘rilayotgan bo‘lsa, qarshi choralar qo‘llanmaydi, qo‘llanganlari to‘xtatiladi.",
+    "s": "XHK moddalari 52-m. 3-b."
+   },
+   {
+    "q": "Belvar to‘liq tovon to‘ladi, rasmiy uzr so‘radi va qurilmani yopdi. Sardoriya ilgari qo‘llagan qarshi choralar bilan nima qilishi kerak?",
+    "o": [
+     "Ularni darhol to‘xtatishi lozim",
+     "Ularni xohlagancha davom ettirishi mumkin",
+     "Ularni BMT sanksiyasiga aylantirishi kerak",
+     "Ularni endi Tarlonga nisbatan qo‘llashi kerak"
+    ],
+    "e": "Qarshi choralarning maqsadi — huquqbuzarni majburiyatlarni bajarishga undash. Huquqbuzar davlat o‘z majburiyatlarini bajarishi bilan ular to‘xtatilishi lozim.",
+    "s": "XHK moddalari 53-m."
+   },
+   {
+    "q": "Shu kunlarda Belvar meteorologik yo‘ldoshining bo‘lagi Zarin bo‘yidagi fermer omboriga qulab tushdi. L.V.: «Biz hech qanday ehtiyotsizlik qilmaganmiz». Belvar javob beradimi?",
+    "o": [
+     "Ha, Yer yuzasidagi zarar uchun aybsiz javob beradi",
+     "Yo‘q, aybi isbotlanmasa javob bermaydi",
+     "Yo‘q, kosmik faoliyat javobgarlikdan ozod",
+     "Faqat yo‘ldoshni yasagan firma javob beradi"
+    ],
+    "e": "1972-yilgi konvensiyaga ko‘ra uchiruvchi davlat o‘z kosmik obyekti Yer yuzasida yetkazgan zarar uchun mutlaq javob beradi; aybsiz javobgarlik shu shartnomaning o‘zidan kelib chiqadi.",
+    "s": "1972-y. Kosmik obyektlar zarari konvensiyasi II-m."
+   },
+   {
+    "q": "Daryo monitoringini Belvar, Sardoriya va Tarlon tuzgan «Zarin havzasi komissiyasi» (xalqaro tashkilot) olib borardi. Uning inspektori sizish signalini qasddan yashirgan. Komissiya javob beradimi?",
+    "o": [
+     "Ha, tashkilot o‘z xodimlarining xilof harakatlari uchun javob beradi",
+     "Yo‘q, xalqaro tashkilot javobgarlik subyekti bo‘la olmaydi",
+     "Yo‘q, faqat inspektor fuqarosi bo‘lgan davlat javob beradi",
+     "Faqat tashkilot qarorgohi joylashgan davlat javob beradi"
+    ],
+    "e": "Xalqaro tashkilotlar ham siyosiy va moddiy javobgarlikka tortilishi mumkin; tashkilot o‘z ijro organlari va xodimlarining huquqqa xilof harakatlari uchun javob beradi.",
+    "s": ""
+   },
+   {
+    "q": "A.S. Sardoriya tuman sudida Belvarga qarshi da’vo qo‘zg‘atib, davlat sifatidagi suveren harakatlari uchun undan tovon undirmoqchi. K.H. uni nimadan ogohlantiradi?",
+    "o": [
+     "Belvar odatda Sardoriya sudlari yurisdiksiyasidan immunitetga ega",
+     "Tuman sudi bu ishda Xalqaro Sud vakolatlariga ega bo‘ladi",
+     "Immunitet faqat xalqaro tashkilotlarga taalluqli bo‘ladi",
+     "Milliy sud xorijiy davlatni har doim sudlashi mumkin"
+    ],
+    "e": "Davlat immuniteti suveren tenglikdan kelib chiqadi: suveren davlat boshqa davlatning sud yurisdiksiyasiga bo‘ysunmaydi. Bunday nizo davlatlararo vositalar bilan hal etiladi.",
+    "s": "BMT Ustavi 2-m. 1-b."
+   },
+   {
+    "q": "Zarar ko‘rgan sardoriyalik baliqchilar Belvarga qarshi o‘zlari xalqaro da’vo qo‘ya olmaydi. Sardoriya ularning talablarini o‘z nomidan Belvarga taqdim etsa, bu qanday ataladi?",
+    "o": [
+     "Diplomatik himoya",
+     "Retorsiya",
+     "Konsullik legalizatsiyasi",
+     "Repressaliya"
+    ],
+    "e": "Jismoniy shaxslar xalqaro-huquqiy javobgarlik subyekti emas; davlat o‘z fuqarolariga yetkazilgan zarar yuzasidan ularning talablarini o‘z nomidan ilgari surishi diplomatik himoya deyiladi.",
+    "s": ""
+   },
+   {
+    "q": "Sizishdan bir hafta o‘tib Belvar parlamenti chegara daryolarida burg‘ulashni orqaga qaytuvchi kuch bilan «qonuniy» deb e’lon qildi. L.V. shunga tayanmoqda. K.H. javobi qaysi?",
+    "o": [
+     "Qilmish xilofligi milliy qonun bilan emas, xalqaro huquq bilan belgilanadi",
+     "Belvarning yangi qonuni sodir bo‘lgan huquqbuzarlikni bekor qiladi",
+     "Milliy qonun faqat Sardoriya uni tan olgandagina hisobga olinadi",
+     "Bunday qonun Xalqaro Sud tasdiqlagach xiloflikni istisno qiladi"
+    ],
+    "e": "Qilmishni xalqaro huquqqa xilof deb baholash xalqaro huquq bilan belgilanadi, milliy huquqdagi qonuniyligi bunga ta’sir qilmaydi; davlat ichki qonuniga tayanib o‘zini oqlay olmaydi.",
+    "s": "XHK moddalari 3-m.; 32-m."
+   },
+   {
+    "q": "L.V. yangi dalil keltiradi: qurilmada yong‘in chiqqanda ekipaj o‘z hayotini saqlash uchun klapanlarni ochib, zaharli gazni Sardoriya qishlog‘i tomon chiqargan. Belvar falokatga tayana oladimi?",
+    "o": [
+     "Yo‘q, qilmish qiyoslanadigan yoki kattaroq xavf tug‘dirgan",
+     "Ha, hayotni saqlash har qanday oqibatni oqlaydi",
+     "Ha, falokat zaruriyat holatidan doim kuchliroq asos",
+     "Yo‘q, falokat faqat harbiy kemalarga taalluqli"
+    ],
+    "e": "Falokat holati, agar u davlatning o‘z harakati tufayli yuzaga kelgan bo‘lsa yoki qilmish shunga o‘xshash yoki undan katta xavf tug‘dirsa, xiloflikni istisno qilmaydi.",
+    "s": "XHK moddalari 24-m. 2-b."
+   }
+  ]
+ }
+}

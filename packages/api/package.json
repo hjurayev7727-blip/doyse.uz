@@ -1,0 +1,16 @@
+{
+  "name": "@huquq/api",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./actions": "./src/aplus-actions.ts"
+  },
+  "scripts": {
+    "test": "node --test src/*.test.ts"
+  },
+  "dependencies": {
+    "zod": "^4.6.5"
+  }
+}

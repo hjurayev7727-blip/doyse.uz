@@ -1,0 +1,892 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Munosabat fuqarolik huquqi predmetining qaysi turiga kiradi yoki unga umuman kirmaydi?",
+    "cats": [
+     "Mulkiy munosabat",
+     "Mulk bilan bog‘liq shaxsiy nomulkiy munosabat",
+     "Mulk bilan bog‘liq bo‘lmagan shaxsiy nomulkiy munosabat",
+     "Fuqarolik huquqi predmetiga kirmaydi"
+    ],
+    "cards": [
+     {
+      "t": "A. do‘kondan muzlatgich sotib olib, uning narxini to‘liq to‘ladi.",
+      "c": 0,
+      "e": "Tovar-pul ayirboshlash teng va mulkiy jihatdan mustaqil taraflar o‘rtasida vujudga keladi. Bu fuqarolik huquqi predmetining asosiy qismidir.",
+      "s": "FK 1-m."
+     },
+     {
+      "t": "A. qo‘shnisining derazasini to‘p bilan sindirdi. Qo‘shni ko‘rilgan zararni A. dan undirmoqchi.",
+      "c": 0,
+      "e": "Zarar yetkazishdan kelib chiqadigan majburiyat mulkiy manfaatni tiklashga qaratilgan. Shu sababli u mulkiy munosabat hisoblanadi.",
+      "s": "FK 1-m."
+     },
+     {
+      "t": "Rassom A. ning kartinasi ko‘rgazmaga boshqa shaxs nomi bilan qo‘yildi. A. o‘z muallifligini tan olishni talab qilmoqda.",
+      "c": 1,
+      "e": "Muallif deb tan olinish huquqi nomulkiy huquqdir. Biroq u asardan foydalanishga oid mulkiy huquqlar bilan uzviy bog‘liq.",
+      "s": ""
+     },
+     {
+      "t": "Gazeta A. haqida haqiqatga to‘g‘ri kelmaydigan, sha’nini kamsituvchi maqola chiqardi. A. raddiya berilishini talab qilmoqda.",
+      "c": 2,
+      "e": "Sha’n va qadr-qimmat mulk bilan bog‘liq bo‘lmagan nomoddiy ne’matlardir. Ularni himoya qilish ham fuqarolik huquqi doirasiga kiradi.",
+      "s": ""
+     },
+     {
+      "t": "Soliq organi tadbirkor A. ga qo‘shimcha soliq hisobladi va uni to‘lashni talab qildi.",
+      "c": 3,
+      "e": "Soliq munosabati bir tarafning ikkinchisiga ma’muriy bo‘ysunishiga asoslanadi. Bunday munosabatga fuqarolik qonunchiligi, qoida tariqasida, qo‘llanilmaydi.",
+      "s": "FK 1-m."
+     },
+     {
+      "t": "Yo‘l harakati inspektori tezlikni oshirgani uchun A. ga jarima soldi.",
+      "c": 3,
+      "e": "Jarima solish hokimiyat va bo‘ysunishga asoslangan ma’muriy munosabatdir. Taraflar teng bo‘lmagani uchun u fuqarolik huquqi predmetiga kirmaydi.",
+      "s": ""
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Vaziyatni fuqarolik qonunchiligining asosiy negizi bilan juftlang",
+    "pairs": [
+     [
+      "Taraflar bitim shartlarini o‘z xohishiga ko‘ra belgilaydi",
+      "Shartnoma erkinligi"
+     ],
+     [
+      "Davlat ham, fuqaro ham munosabatda bir xil maqomda",
+      "Ishtirokchilar tengligi"
+     ],
+     [
+      "Egasi ashyosidan o‘zboshimchalik bilan mahrum qilinmaydi",
+      "Mulk daxlsizligi"
+     ],
+     [
+      "Begona shaxs fuqaroning shaxsiy hayotiga ixtiyoriy suqilmaydi",
+      "Xususiy ishlarga aralashmaslik"
+     ]
+    ],
+    "e": "Tenglik, mulk daxlsizligi, shartnoma erkinligi va xususiy ishlarga o‘zboshimchalik bilan aralashmaslik fuqarolik qonunchiligining asosiy negizlari qatoriga kiradi.",
+    "s": "FK 2-m."
+   },
+   {
+    "title": "Huquqiy institut mazmunini fuqarolik huquqi tizimidagi bo‘lim bilan juftlang",
+    "pairs": [
+     [
+      "Egalik qilish, foydalanish va tasarruf etish vakolatlari",
+      "Mulk huquqi va ashyoviy huquqlar"
+     ],
+     [
+      "Oldi-sotdi, ijara va pudrat shartnomalari",
+      "Majburiyat huquqi"
+     ],
+     [
+      "Ixtiro, asar va tovar belgisiga mutlaq huquq",
+      "Intellektual mulk huquqi"
+     ],
+     [
+      "Vafot etgan shaxs mol-mulkining boshqalarga o‘tishi",
+      "Vorislik huquqi"
+     ]
+    ],
+    "e": "Fuqarolik huquqi tizimi umumiy qism va maxsus institutlardan iborat. Maxsus institutlarga ashyoviy huquq, majburiyat, intellektual mulk va vorislik huquqi kiradi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Fuqarolik huquqiy tartibga solish metodiga xos asosiy belgi qaysi?",
+    "o": [
+     "Taraflarning yuridik tengligi",
+     "Hokimiyat va bo‘ysunish",
+     "Davlatning majburiy ko‘rsatmasi",
+     "Jinoiy jazo bilan tahdid qilish"
+    ],
+    "c": 0,
+    "e": "Fuqarolik huquqi taraflarning tengligi va iroda muxtoriyatiga tayanadi. Hokimiyat va bo‘ysunish esa ommaviy huquq tarmoqlariga xos.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolik huquqi predmetini, avvalo, qaysi munosabatlar tashkil etadi?",
+    "o": [
+     "Mulkiy va shaxsiy nomulkiy munosabatlar",
+     "Soliq va moliyaviy munosabatlar",
+     "Davlat boshqaruvidagi munosabatlar",
+     "Jinoiy javobgarlikka oid munosabatlar"
+    ],
+    "c": 0,
+    "e": "Fuqarolik qonunchiligi tenglik, iroda muxtoriyati va mulkiy mustaqillikka asoslangan mulkiy hamda shaxsiy nomulkiy munosabatlarni tartibga soladi.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "Taraflar kelishuvi bilan boshqacha qoida belgilashga yo‘l qo‘yadigan huquq normasi qanday ataladi?",
+    "o": [
+     "Dispozitiv norma",
+     "Imperativ norma",
+     "Blanket norma",
+     "Havola qiluvchi norma"
+    ],
+    "c": 0,
+    "e": "Dispozitiv norma taraflar o‘zlari boshqacha kelishmagan hollardagina qo‘llaniladi. Imperativ normadan esa kelishuv bilan chetga chiqib bo‘lmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Oilaviy va mehnat munosabatlariga fuqarolik qonunchiligi qaysi holda qo‘llaniladi?",
+    "o": [
+     "Maxsus qonunlar bilan tartibga solinmasa",
+     "Faqat sudning alohida ruxsati bilan",
+     "Taraflarning notarial kelishuvi bo‘lsa",
+     "Hech qanday holda qo‘llanilmaydi"
+    ],
+    "c": 0,
+    "e": "Oilaviy, mehnat va tabiiy resurslardan foydalanish munosabatlariga fuqarolik qonunchiligi qo‘llaniladi. Buning sharti — ular maxsus qonunchilikda tartibga solinmagan bo‘lishi.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "Fuqarolik huquqi huquq tarmoqlarining qaysi guruhiga mansub?",
+    "o": [
+     "Xususiy huquq",
+     "Ommaviy huquq",
+     "Protsessual huquq",
+     "Xalqaro ommaviy huquq"
+    ],
+    "c": 0,
+    "e": "Fuqarolik huquqi xususiy shaxslarning teng huquqli munosabatlarini tartibga soladi. Shu bois u xususiy huquqning yetakchi tarmog‘i hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Qonunda nomi ko‘rsatilmagan shartnoma fuqarolik huquq va burchlarini keltirib chiqaradimi?",
+    "o": [
+     "Ha, umumiy negizlarga mos bo‘lsa",
+     "Faqat notarial tasdiqlansa",
+     "Faqat davlat ro‘yxatidan o‘tsa",
+     "Yo‘q, faqat qonundagi turlar"
+    ],
+    "c": 0,
+    "e": "Huquq va burchlar qonunda nazarda tutilmagan, lekin fuqarolik qonunchiligining umumiy negizlari va mazmuniga mos harakatlardan ham vujudga keladi.",
+    "s": "FK 8-m."
+   },
+   {
+    "q": "Fuqarolik huquqi tizimi an’anaviy ravishda qaysi ikki qismga bo‘linadi?",
+    "o": [
+     "Umumiy va maxsus qism",
+     "Moddiy va protsessual qism",
+     "Ichki va tashqi qism",
+     "Ommaviy va xususiy qism"
+    ],
+    "c": 0,
+    "e": "Umumiy qism barcha institutlar uchun umumiy qoidalarni belgilaydi. Maxsus qism esa ashyoviy, majburiyat, intellektual mulk va vorislik institutlarini qamrab oladi.",
+    "s": ""
+   },
+   {
+    "q": "Shaxsning sha’ni va qadr-qimmatini himoya qilish munosabati qaysi turga kiradi?",
+    "o": [
+     "Shaxsiy nomulkiy munosabat",
+     "Mulkiy munosabat",
+     "Ma’muriy munosabat",
+     "Protsessual munosabat"
+    ],
+    "c": 0,
+    "e": "Sha’n va qadr-qimmat pul bilan o‘lchanmaydigan, shaxsdan ajralmas ne’matlardir. Ularni himoya qilish shaxsiy nomulkiy munosabat sifatida fuqarolik huquqi doirasiga kiradi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "FK bo‘yicha fuqarolik huquqlari qanday asosdagina cheklanishi mumkin?",
+    "o": [
+     "Faqat qonun asosida",
+     "Hokim qarori asosida",
+     "Vazirlik buyrug‘i asosida",
+     "Idora nizomi asosida"
+    ],
+    "e": "Fuqarolik huquqlarini cheklash faqat qonun bilan va qonunda ko‘rsatilgan maqsadlarda zarur darajada mumkin; idoraviy hujjat bunga asos bo‘lmaydi.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "O‘zbekiston hududida tovarlar, xizmatlar va moliyaviy mablag‘lar qanday harakatlanadi?",
+    "o": [
+     "Erkin harakatlanadi",
+     "Faqat litsenziya bilan",
+     "Hokimlik ruxsati bilan",
+     "Faqat davlat orqali"
+    ],
+    "e": "FK tovarlar, xizmatlar va moliyaviy mablag‘larning respublika hududida erkin harakatlanishini belgilaydi; cheklash faqat qonun bilan mumkin.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "Chet el fuqarosi ishtirokidagi mulkiy munosabatga FK qoidalari qo‘llaniladimi?",
+    "o": [
+     "Ha, qonunda boshqacha bo‘lmasa",
+     "Yo‘q, hech qachon",
+     "Faqat o‘zaro yozma kelishilsa",
+     "Faqat xalqaro shartnoma bo‘lsa"
+    ],
+    "e": "FK qoidalari chet elliklar va fuqaroligi bo‘lmagan shaxslar ishtirokidagi munosabatlarga ham tatbiq etiladi, agar qonunda boshqacha belgilanmagan bo‘lsa.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "Fuqarolar fuqarolik huquqlarini qo‘lga kiritish va amalga oshirishda nimaga tayanadi?",
+    "o": [
+     "O‘z xohish-irodasi va manfaatiga",
+     "Davlat organining ko‘rsatmasiga",
+     "Mahalla faollari tavsiyasiga",
+     "Ish beruvchining roziligiga"
+    ],
+    "e": "Fuqarolar va yuridik shaxslar fuqarolik huquqlarini o‘z xohish-irodasi bilan va o‘z manfaatlarini ko‘zlab qo‘lga kiritadi hamda amalga oshiradi.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "Huquqni amalga oshirishdan voz kechish, qoida tariqasida, uni bekor qiladimi?",
+    "o": [
+     "Yo‘q, huquq saqlanib qoladi",
+     "Ha, darhol bekor bo‘ladi",
+     "Ha, bir yil o‘tgach",
+     "Faqat notarius tasdiqlasa"
+    ],
+    "e": "Huquqni amalga oshirishdan voz kechish, qonunda nazarda tutilgan hollardan tashqari, bu huquqning bekor bo‘lishiga olib kelmaydi.",
+    "s": "FK 9-m."
+   },
+   {
+    "q": "FK negizlariga ko‘ra buzilgan fuqarolik huquqlarining himoyasi asosan qanday tartibda ta’minlanadi?",
+    "o": [
+     "Sud orqali",
+     "Faqat prokuratura orqali",
+     "Faqat hokimlik orqali",
+     "Faqat mahalla orqali"
+    ],
+    "e": "Buzilgan huquqlarni tiklash va ularni sud orqali himoya qilish fuqarolik qonunchiligi asoslanadigan negizlar qatorida e’tirof etilgan.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "Bitimlar instituti fuqarolik huquqi tizimining qaysi qismiga kiradi?",
+    "o": [
+     "Umumiy qism",
+     "Maxsus qism",
+     "Majburiyat huquqi",
+     "Meros huquqi"
+    ],
+    "e": "Bitimlar, shaxslar, obyektlar, vakillik va da’vo muddati barcha institutlar uchun umumiy bo‘lgani sababli Umumiy qismda o‘rganiladi.",
+    "s": ""
+   },
+   {
+    "q": "Soliq to‘lash munosabatlari asosan qaysi tartibga solish metodiga tayanadi?",
+    "o": [
+     "Imperativ metod",
+     "Dispozitiv metod",
+     "Tavsiyaviy metod",
+     "Shartnomaviy metod"
+    ],
+    "e": "Soliq munosabatlari hokimiyat va bo‘ysunishga asoslanib, imperativ metod bilan tartibga solinadi; FK ularga, qoida tariqasida, qo‘llanilmaydi.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "O‘zbekiston FK ning birinchi qismi qachon qabul qilingan?",
+    "o": [
+     "1995-yil 21-dekabrda",
+     "1996-yil 29-avgustda",
+     "1997-yil 1-martda",
+     "1992-yil 8-dekabrda"
+    ],
+    "e": "FK ning birinchi qismi 1995-yil 21-dekabrda, ikkinchi qismi 1996-yil 29-avgustda qabul qilingan; kodeks 1997-yil 1-martdan amalga kiritilgan.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolik huquqi huquq tarmog‘i va yuridik fandan tashqari yana qanday ma’noda qo‘llanadi?",
+    "o": [
+     "O‘quv fani sifatida",
+     "Davlat organi sifatida",
+     "Sud amaliyoti sifatida",
+     "Mahalliy odat sifatida"
+    ],
+    "e": "Fuqarolik huquqi uch ma’noda tushuniladi: huquq tarmog‘i, yuridik fan va o‘quv fani sifatida.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Fuqarolik munosabati ishtirokchisini misol bilan juftlang",
+    "pairs": [
+     [
+      "Kvartira sotib olgan 30 yoshli shaxs",
+      "Fuqaro"
+     ],
+     [
+      "«Nur-Savdo» mas’uliyati cheklangan jamiyati",
+      "Yuridik shaxs"
+     ],
+     [
+      "Ichki zayom bo‘yicha qarzdor bo‘lgan respublika",
+      "Davlat"
+     ]
+    ]
+   },
+   {
+    "title": "Fuqarolik huquqiy metod belgisini uning ko‘rinishi bilan juftlang",
+    "pairs": [
+     [
+      "Huquqni amalga oshirish-oshirmaslik egasi ixtiyorida",
+      "Dispozitivlik"
+     ],
+     [
+      "Buzilgan huquq asosan da’vo orqali tiklanadi",
+      "Sud himoyasi"
+     ],
+     [
+      "Huquqbuzar zararni o‘z mol-mulki hisobidan qoplaydi",
+      "Mulkiy javobgarlik"
+     ]
+    ]
+   },
+   {
+    "title": "Qoida mazmunini Fuqarolik kodeksi moddasi bilan juftlang",
+    "pairs": [
+     [
+      "Tartibga solinadigan munosabatlar doirasi",
+      "FK 1-moddasi"
+     ],
+     [
+      "Fuqarolik qonunchiligining asosiy negizlari",
+      "FK 2-moddasi"
+     ],
+     [
+      "Fuqarolik huquqlarini amalga oshirish",
+      "FK 9-moddasi"
+     ]
+    ]
+   },
+   {
+    "title": "Munosabatni uni tartibga soluvchi huquq tarmog‘i bilan juftlang",
+    "pairs": [
+     [
+      "Fuqaroning daromadidan byudjetga majburiy to‘lov",
+      "Soliq huquqi"
+     ],
+     [
+      "Ishchining ish vaqti va ta’tilini belgilash",
+      "Mehnat huquqi"
+     ],
+     [
+      "Ikki qo‘shni o‘rtasidagi uy oldi-sotdisi",
+      "Fuqarolik huquqi"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Fuqarolik huquqi predmeti",
+    "b": "Tarmoq tartibga oladigan mulkiy va nomulkiy munosabatlar",
+    "s": ""
+   },
+   {
+    "a": "Tartibga solish metodi",
+    "b": "Munosabatlarga huquqiy ta’sir ko‘rsatish usullari majmui",
+    "s": ""
+   },
+   {
+    "a": "Imperativ norma",
+    "b": "Taraflar kelishuvi bilan o‘zgartirib bo‘lmaydigan qat’iy qoida",
+    "s": ""
+   },
+   {
+    "a": "Shartnoma erkinligi",
+    "b": "Kelishuv tuzish va uning shartlarini taraflar o‘zi belgilashi",
+    "s": "FK 2-m."
+   },
+   {
+    "a": "Fuqarolik huquqi tizimi",
+    "b": "Tarmoq normalari va institutlarining ichki tuzilishi",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda fuqarolik qonunchiligining qaysi asosiy negizi buzilgan?",
+    "cats": [
+     "Mulk daxlsizligi",
+     "Shartnoma erkinligi",
+     "Xususiy ishlarga aralashmaslik",
+     "Huquqlarni to‘siqsiz amalga oshirish"
+    ],
+    "cards": [
+     {
+      "t": "A. Tuman hokimligi xodimi fuqaroning garajini sud qarorisiz va tovon to‘lamay buzib tashladi.",
+      "c": 0,
+      "e": "Mol-mulkdan qonunsiz mahrum qilish mulk daxlsizligini buzadi: mulk faqat qonunda nazarda tutilgan asos va tartibda olinishi mumkin.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Mahalla raisi fuqaroning avtomobilini «jamoat ishlari uchun» deb uning roziligisiz olib qo‘ydi.",
+      "c": 0,
+      "e": "Egasining roziligisiz va qonuniy asossiz mol-mulkni olib qo‘yish mulk daxlsizligi negiziga ziddir.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Inspektor sud hujjatisiz do‘kon egasining tovarlarini olib, omborga olib ketdi.",
+      "c": 0,
+      "e": "Tovarlarni qonuniy asos va tartibsiz olib qo‘yish mulkdorni o‘z mol-mulkidan o‘zboshimchalik bilan mahrum qilishdir.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Tuman hokimi fermerni yetishtirgan mevasini faqat o‘zi ko‘rsatgan firmaga, belgilangan narxda sotishga majburladi.",
+      "c": 1,
+      "e": "Kontragent va narxni taraflar o‘zi tanlaydi; ma’muriy majburlov bilan bitim tuzdirish shartnoma erkinligini buzadi.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Bank kredit berishni faqat o‘zining sho‘ba kompaniyasidan qimmat sug‘urta polisi olish sharti bilan amalga oshirdi.",
+      "c": 1,
+      "e": "Mijozga keraksiz qo‘shimcha bitimni majburan yuklash kelishuv tuzish va shartlarni erkin tanlash huquqini cheklaydi.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Ish beruvchi xodimning shaxsiy yozishmalarini uning roziligisiz o‘qib, jamoaga tarqatdi.",
+      "c": 2,
+      "e": "Shaxsiy yozishmalar xususiy hayotga taalluqli; ularga o‘zboshimchalik bilan aralashish bu negizni buzadi.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Uy-joy shirkati raisi kvartira egasidan uyiga kimlar mehmon bo‘lib kelgani haqida har hafta hisobot talab qildi.",
+      "c": 2,
+      "e": "Mehmon qabul qilish shaxsning xususiy ishi; shirkatning bunday nazorati o‘zboshimchalik bilan aralashuvdir.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Tashkilot xodimdan dam olish kunlari qayerda va kim bilan bo‘lgani haqida yozma tushuntirish talab qildi.",
+      "c": 2,
+      "e": "Ishdan tashqari vaqt shaxsning xususiy hayotiga taalluqli; uni hisobot qildirish o‘zboshimchalik bilan aralashishdir.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Kadastr idorasi qonunda yo‘q ma’lumotnomalarni talab qilib, merosxo‘rning uyga bo‘lgan huquqini ro‘yxatga olishni oylab cho‘zdi.",
+      "c": 3,
+      "e": "Qonunda nazarda tutilmagan talablar bilan huquqni amalga oshirishga g‘ov solish uni to‘siqsiz amalga oshirish negiziga zid.",
+      "s": "FK 2-m."
+     },
+     {
+      "t": "A. Ro‘yxatga olish idorasi xaridor qonuniy sotib olgan avtomobilni asossiz bahonalar bilan qayd etmay keldi.",
+      "c": 3,
+      "e": "Mol-mulk olib qo‘yilmagan, ammo egasi huquqidan to‘liq foydalana olmayapti: bu huquqni amalga oshirishga asossiz g‘ov solishdir.",
+      "s": "FK 2-m."
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Quyidagi munosabatlardan qaysi biri fuqarolik huquqi predmetiga kiradi?",
+   "o": [
+    "Soliq qarzini undirish bo‘yicha munosabat",
+    "Ma’muriy jarima solish bo‘yicha munosabat",
+    "Kvartirani ijaraga berish bo‘yicha munosabat",
+    "Bojxona to‘lovini undirish bo‘yicha munosabat"
+   ],
+   "c": 2,
+   "e": "Ijara — mustaqil va teng taraflar o‘rtasidagi mulkiy munosabat. Soliq, jarima va bojxona to‘lovi hokimiyat va bo‘ysunishga asoslanadi, shu sababli fuqarolik huquqi predmetiga kirmaydi.",
+   "s": "FK 1-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolar va yuridik shaxslar o‘z fuqarolik huquqlarini qanday tarzda egallaydi va amalga oshiradi?",
+   "o": [
+    "O‘z xohishi bilan va o‘z manfaatini ko‘zlab",
+    "Vakolatli davlat organining ruxsati bilan",
+    "Mahalliy hokimlik ko‘rsatmasiga muvofiq",
+    "Faqat sud qarori asosida va uning doirasida"
+   ],
+   "c": 0,
+   "e": "Fuqarolik huquqi xususiy huquq sohasi: subyektlar huquqlarni o‘z irodasi bilan va o‘z manfaatlarini ko‘zlab egallaydi hamda amalga oshiradi, tashqi ruxsat talab etilmaydi.",
+   "s": "FK 2-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolik huquqlari qanday asosda cheklanishi mumkin?",
+   "o": [
+    "Vazirlik buyrug‘i asosida",
+    "Tashkilotning ichki nizomi asosida",
+    "Mahalliy hokimlik qarori asosida",
+    "Faqat qonun asosida"
+   ],
+   "c": 3,
+   "e": "Fuqarolik huquqlari faqat qonun asosida cheklanishi mumkin. Idoraviy buyruq, hokimlik qarori yoki ichki nizom bunday cheklov uchun asos bo‘la olmaydi.",
+   "s": "FK 2-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Fuqarolik-huquqiy javobgarlik, qoida tariqasida, qanday xususiyatga ega?",
+   "o": [
+    "Shaxsiy, ozodlikni cheklovchi",
+    "Mulkiy, buzilgan holatni tiklovchi",
+    "Intizomiy, lavozimdan chetlatuvchi",
+    "Ma’muriy, davlat foydasiga undiriluvchi"
+   ],
+   "c": 1,
+   "e": "Fuqarolik javobgarligi jabrlanuvchining mulkiy holatini tiklashga qaratilgan (zararni qoplash, neustoyka). U jazolashdan ko‘ra kompensatsiya vazifasini bajaradi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Viloyat hokimligi qo‘shni viloyatdan un olib kirishni taqiqlovchi qaror qabul qildi. Bu qaror fuqarolik qonunchiligining qaysi negiziga zid?",
+   "o": [
+    "Qonunning vaqt bo‘yicha amal qilishiga",
+    "Qonunchilikni o‘xshashlik bo‘yicha qo‘llashga",
+    "Tovarlarning erkin harakatlanishiga",
+    "Huquqni suiiste’mol qilish taqiqiga"
+   ],
+   "c": 2,
+   "e": "Tovarlar, xizmatlar va moliyaviy mablag‘lar respublikaning butun hududida erkin harakatlanadi. Cheklov faqat qonun bilan va qonunda ko‘rsatilgan maqsadlarda kiritilishi mumkin.",
+   "s": "FK 2-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Shaxsiy hayot daxlsizligi kabi nomoddiy ne’matlar fuqarolik qonunchiligi bilan qachon himoya qilinadi?",
+   "o": [
+    "Ne’mat mohiyatidan boshqacha hol kelib chiqmasa",
+    "Faqat ular mulkiy munosabat bilan bog‘liq bo‘lsa",
+    "Faqat shu holat bo‘yicha jinoyat ishi qo‘zg‘atilsa",
+    "Faqat ular davlat ro‘yxatidan o‘tkazilgan bo‘lsa"
+   ],
+   "c": 0,
+   "e": "Shaxsning ajralmas huquq va erkinliklari hamda boshqa nomoddiy ne’matlar, agar bu ne’matlarning mohiyatidan boshqacha hol kelib chiqmasa, fuqarolik qonunchiligi bilan himoya qilinadi.",
+   "s": "FK 1-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Chet el fuqarosi ishtirokidagi mulkiy munosabatlarga O‘zbekiston fuqarolik qonunchiligi qanday qo‘llaniladi?",
+   "o": [
+    "Qo‘llanilmaydi, faqat xalqaro shartnoma amal qiladi",
+    "Faqat davlatlar o‘rtasida o‘zaro tamoyil bo‘lsa",
+    "Faqat chet el fuqarosining yozma roziligi bilan",
+    "Qonunda boshqacha nazarda tutilmagan bo‘lsa, qo‘llaniladi"
+   ],
+   "c": 3,
+   "e": "Fuqarolik qonunchiligi, agar qonunda boshqacha hol nazarda tutilmagan bo‘lsa, chet el fuqarolari, fuqaroligi bo‘lmagan shaxslar va chet el yuridik shaxslari ishtirokidagi munosabatlarga ham qo‘llaniladi.",
+   "s": "FK 1-m.",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagi institutlardan qaysi biri fuqarolik huquqining umumiy qismiga mansub?",
+   "o": [
+    "Oldi-sotdi shartnomasi",
+    "Bitimlar va da’vo muddati",
+    "Vasiyatnoma bo‘yicha meros",
+    "Pudrat shartnomasi"
+   ],
+   "c": 1,
+   "e": "Umumiy qism barcha munosabatlar uchun umumiy qoidalarni (subyektlar, obyektlar, bitimlar, vakillik, muddatlar) qamraydi. Oldi-sotdi, pudrat va meros maxsus qismga kiradi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Ashyoviy huquq, majburiyat huquqi va meros huquqi fuqarolik huquqi tizimida qanday tuzilma sifatida qaraladi?",
+   "o": [
+    "Mustaqil huquq tarmoqlari",
+    "Alohida huquq normalari",
+    "Kichik tarmoqlar (podtarmoqlar)",
+    "Huquqiy tartibga solish metodlari"
+   ],
+   "c": 2,
+   "e": "Fuqarolik huquqi tizimi: norma — institut — kichik tarmoq — tarmoq. Ashyoviy, majburiyat va meros huquqi kabi yirik bloklar institutlarni birlashtiruvchi kichik tarmoqlardir.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Davlat ham fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar ishtirokchisi bo‘lishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fuqarolar va yuridik shaxslar bilan bir qatorda davlat ham fuqarolik munosabatlarida boshqa ishtirokchilar bilan teng asoslarda qatnashadi.",
+   "s": "FK 1-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Fuqarolik huquqi faqat tadbirkorlik faoliyati bilan shug‘ullanuvchi subyektlar o‘rtasidagi munosabatlarni tartibga soladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Fuqarolik huquqi tadbirkorlik munosabatlari bilan birga oddiy fuqarolar o‘rtasidagi maishiy mulkiy munosabatlarni va shaxsiy nomulkiy munosabatlarni ham tartibga soladi.",
+   "s": "FK 1-m.",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Mulkiy munosabatlar bilan bog‘liq bo‘lmagan shaxsiy nomulkiy munosabatlar ham fuqarolik huquqi bilan tartibga solinishi yoki himoya qilinishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Fuqarolik huquqi predmetiga mulkiy munosabatlar bilan bog‘liq shaxsiy nomulkiy munosabatlar ham, bog‘liq bo‘lmaganlari ham kiradi; masalan, sha’n va qadr-qimmat himoyasi.",
+   "s": "FK 1-m.",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Fuqaro, qoida tariqasida, davlat organining talabi bilan shartnoma tuzishga majburlanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Shartnoma tuzish erkin. Shartnoma tuzishga majburlash faqat qonunda yoki ixtiyoriy ravishda olingan majburiyatda nazarda tutilgan hollarda yo‘l qo‘yiladi.",
+   "s": "FK 354-m.",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "Tuman hokimining qarori bilan bozordagi barcha savdogarlarga mahsulotni faqat hokimlik tanlagan ulgurji firmadan sotib olish majburiyati yuklandi. Tadbirkor N.S. arzonroq yetkazib beruvchi bilan shartnoma tuzmoqchi edi. Bozor ma’muriyati uni savdo joyidan mahrum qilish bilan ogohlantirdi. Bu holatda fuqarolik qonunchiligining qaysi negizi buzilgan?",
+   "o": [
+    "Qonunning orqaga qaytish kuchi yo‘qligi",
+    "Shartnoma erkinligi negizi",
+    "Qonunchilikni o‘xshashlik bo‘yicha qo‘llash",
+    "Ish muomalasi odatlarining ustunligi"
+   ],
+   "c": 1,
+   "e": "Subyektlar kontragentni tanlash va shartnoma shartlarini belgilashda erkin. Hokimlik qarori qonun asosisiz xususiy ishlarga aralashib, shartnoma erkinligini cheklagan.",
+   "s": "FK 2-m.; FK 354-m.",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Fuqaro B.T. do‘kondan sotib olgan muzlatgich nosoz chiqdi. Shu oyda davlat soliq xizmati do‘konga soliq qarzi uchun penya undirdi. Do‘kon xodimi esa mehnat inspeksiyasiga ish haqi kechikkani haqida ariza berdi. Bu munosabatlardan qaysi biri fuqarolik qonunchiligi bilan tartibga solinadi?",
+   "o": [
+    "Soliq xizmati va do‘kon o‘rtasidagi munosabat",
+    "Xodim va do‘kon o‘rtasidagi mehnat munosabati",
+    "Soliq va mehnat munosabatlari birgalikda",
+    "B.T. va do‘kon o‘rtasidagi oldi-sotdi munosabati"
+   ],
+   "c": 3,
+   "e": "Oldi-sotdi — teng taraflar o‘rtasidagi mulkiy munosabat. Soliq munosabati hokimiyat-bo‘ysunishga asoslanadi; mehnat munosabati esa maxsus mehnat qonunchiligi bilan tartibga solinadi.",
+   "s": "FK 1-m.",
+   "l": 2
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "1-bob. «Biz teng emasmiz», degan platforma",
+  "intro": "Vodiylik kulol N.Q. ertalab telefonini ochib, «Bozorchi» platformasi vositachilik haqini hech qanday ogohlantirishsiz 8 foizdan 25 foizga ko‘targanini ko‘rdi. Platforma asoschisi D.A. qisqa javob yozdi: «Kim rozi bo‘lmasa — ketsin». Shu kuni tuman hokimligi xodimi S.O. ustaxonaga kelib, ko‘zalarni «tavsiya etilgan narxda» sotishni talab qildi, bloger J.K. esa N.Q.ni «soxta usta» deb atagan video joyladi. Yosh advokat M.R. ishni qo‘liga oldi va kechqurun ustozi, sobiq sudya B.T.ning eshigini taqillatdi.",
+  "outro": "Ertasi kuni M.R.ning pochtasiga imzosiz konvert keldi: ichida «Bozorchi» serverlaridan ko‘chirilgan, N.Q.ning barcha sotuvlari aks etgan maxfiy jadval bor edi.",
+  "qs": [
+   {
+    "q": "N.Q. va «Bozorchi» MChJ o‘rtasidagi vositachilik haqi bo‘yicha nizo qaysi munosabat turiga kiradi?",
+    "o": [
+     "Mulkiy munosabat",
+     "Shaxsiy nomulkiy munosabat",
+     "Ma’muriy-huquqiy munosabat",
+     "Protsessual munosabat"
+    ],
+    "e": "Vositachilik haqi pul bilan bog‘liq, taraflar teng va mulkiy jihatdan mustaqil — bu fuqarolik huquqi predmetining asosiy qismi bo‘lgan mulkiy munosabatdir.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "D.A. yozishmada: «Biz yirik platformamiz, kichik sotuvchi biz bilan bir xil huquqqa ega emas», dedi. Bu fikr qaysi asosiy negizga zid?",
+    "o": [
+     "Ishtirokchilarning tengligi",
+     "Mulk daxlsizligi",
+     "Tovarlarning erkin harakati",
+     "Buzilgan huquqning tiklanishi"
+    ],
+    "e": "Fuqarolik munosabatida tarafning hajmi, boyligi yoki nufuzi unga ustunlik bermaydi: yirik platforma ham, yakka kulol ham teng ishtirokchidir.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "B.T.: «Platforma bilan munosabat bir metod, hokimlik bilan munosabat esa boshqa metod bilan tartibga solinadi», dedi. S.O.ning narx haqidagi buyrug‘i qaysi metodga xos?",
+    "o": [
+     "Hokimiyat va bo‘ysunish metodi",
+     "Taraflar tengligi metodi",
+     "Dispozitiv metod",
+     "Iroda muxtoriyati metodi"
+    ],
+    "e": "Bir taraf ikkinchisiga majburiy buyruq beradigan imperativ metod ma’muriy huquqqa xos; fuqarolik huquqi esa tenglik va iroda muxtoriyatiga tayanadi.",
+    "s": ""
+   },
+   {
+    "q": "S.O. N.Q.ga ko‘zalarni faqat hokimlik «tavsiya etgan» narxda sotishni buyurdi, qonunda bunday narx tartibi yo‘q. Bu, avvalo, qaysi negizni buzadi?",
+    "o": [
+     "Shartnoma erkinligi",
+     "Huquqni sud orqali himoya qilish",
+     "Buzilgan huquqning tiklanishi",
+     "Tovarlarning erkin harakati"
+    ],
+    "e": "Taraflar shartnoma shartlarini, jumladan narxni, qonunga zid bo‘lmagan holda o‘zlari erkin belgilaydi; qonuniy asossiz ko‘rsatma bu erkinlikni buzadi.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "S.O. «jamoat manfaati» bahonasida N.Q.ning savdosini o‘z xati bilan cheklamoqchi. Fuqarolik huquqlari qanday cheklanishi mumkin?",
+    "o": [
+     "Faqat qonun asosida va zarur darajada",
+     "Tuman hokimining qarori bilan",
+     "Mahalla fuqarolar yig‘ini qarori bilan",
+     "Mansabdor shaxsning xati bilan"
+    ],
+    "e": "Fuqarolik huquqlari faqat qonun asosida va konstitutsiyaviy tuzum, axloq, boshqalar huquqlari, mudofaa va xavfsizlikni himoya qilish uchun zarur darajada cheklanadi.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "S.O. sopol buyumlarni tuman hududidan olib chiqishni og‘zaki taqiqladi. Bu ko‘rsatma fuqarolik qonunchiligining qaysi qoidasiga zid?",
+    "o": [
+     "Tovarlarning erkin harakati",
+     "Shaxsiy nomulkiy ne’matlar himoyasi",
+     "Qonun o‘xshashligini qo‘llash",
+     "Ish muomalasi odatlari"
+    ],
+    "e": "Tovarlar, xizmatlar va moliyaviy mablag‘lar respublika hududida erkin harakatlanadi; ularga cheklov faqat qonunga muvofiq joriy etilishi mumkin.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "S.O. «tekshiruv» bahonasida N.Q.dan oilaviy xarajatlari va shaxsiy omonati haqida hisobot talab qildi. Bunda qaysi negiz buziladi?",
+    "o": [
+     "Xususiy ishlarga aralashishga yo‘l qo‘yilmasligi",
+     "Tovar va moliyaviy mablag‘lar erkin harakati",
+     "Shartnoma shartlarini belgilash erkinligi",
+     "Fuqarolik ishtirokchilarining tengligi"
+    ],
+    "e": "Fuqaroning shaxsiy mablag‘i va oilaviy xarajatlari uning xususiy ishidir; qonuniy asossiz bunday ma’lumot talab qilish xususiy ishlarga aralashuvdir.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "Ustaxona binosini N.Q. tuman hokimligidan ijaraga olgan. S.O. «Hokimlik ijarada ham buyruq beradi», deydi. Ijara shartnomasida hokimlik qanday ishtirok etadi?",
+    "o": [
+     "Boshqa taraf bilan teng asosda",
+     "Hokimiyat egasi sifatida ustun",
+     "Faqat nazorat qiluvchi organ sifatida",
+     "Ijarachiga bo‘ysunuvchi taraf sifatida"
+    ],
+    "e": "Davlat va uning organlari fuqarolik munosabatiga kirganda boshqa ishtirokchilar bilan teng asosda qatnashadi; ijarada buyruq emas, shartnoma amal qiladi.",
+    "s": ""
+   },
+   {
+    "q": "Platforma «qarz» bahonasida N.Q.ning omborda saqlanayotgan ko‘zalarini sud qarorisiz ushlab qoldi va sotuvga qo‘ydi. Qaysi negiz buzildi?",
+    "o": [
+     "Mulk daxlsizligi",
+     "Shartnoma erkinligi",
+     "Tovarlarning erkin harakati",
+     "Xususiy ishlarga aralashmaslik"
+    ],
+    "e": "Mulkdor o‘z mulkidan qonunga xilof ravishda mahrum etilmaydi; birovning mulkini o‘zboshimchalik bilan ushlab qolish va sotish mulk daxlsizligini buzadi.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "N.Q. platformadan qarzni hozircha talab qilmadi. D.A.: «Talab qilmadingiz — huquqingiz yo‘qoldi», dedi. Bu fikr qanchalik asosli?",
+    "o": [
+     "Noto‘g‘ri, bosh tortish uni bekor qilmaydi",
+     "To‘g‘ri, huquq shu zahoti bekor bo‘ladi",
+     "To‘g‘ri, huquq bir oyda o‘z-o‘zidan yo‘qoladi",
+     "To‘g‘ri, huquq platformaga o‘tadi"
+    ],
+    "e": "Huquqni amalga oshirishdan bosh tortish, qonunda nazarda tutilgan hollardan tashqari, uning bekor bo‘lishiga olib kelmaydi; da’vo muddati alohida masala.",
+    "s": "FK 9-m."
+   },
+   {
+    "q": "Platforma shartnomasida «sotuvchi sudga murojaat qilmaydi, nizolarni faqat platforma komissiyasi hal qiladi» sharti bor. M.R. qaysi negizga tayanib bu shartni bahslaydi?",
+    "o": [
+     "Huquqlarning sud orqali himoya qilinishi",
+     "Tovar va xizmatlarning erkin harakatlanishi",
+     "Xususiy ishlarga aralashishga yo‘l qo‘yilmasligi",
+     "Ishtirokchilarning mulkiy mustaqilligi"
+    ],
+    "e": "Buzilgan huquqlarni tiklash va ularni sud orqali himoya qilish — asosiy negiz; tarafning ichki komissiyasi sud himoyasining o‘rnini bosa olmaydi.",
+    "s": "FK 2-m."
+   },
+   {
+    "q": "J.K. videoda N.Q.ni «soxta usta» deb atadi; bu da’vo savdo yoki pul bilan bog‘liq emas. Fuqarolik qonunchiligi N.Q.ning sha’nini himoya qiladimi?",
+    "o": [
+     "Ha, mulkiy munosabatga bog‘liq bo‘lmasa ham",
+     "Yo‘q, faqat mulkiy munosabatga bog‘liq bo‘lsa",
+     "Faqat jinoyat ishi qo‘zg‘atilgandan keyin",
+     "Yo‘q, bu faqat ma’muriy huquq sohasi"
+    ],
+    "e": "Ajralmas huquq va erkinliklar hamda boshqa nomulkiy ne’matlar, qonunda boshqacha belgilanmagan bo‘lsa, mulkiy munosabatga bog‘liq bo‘lmasa ham himoyalanadi.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "Platforma N.Q. yaratgan naqshli ko‘zalarni sotishda uning muallif sifatidagi ismini olib tashladi. Muallif nomiga bo‘lgan huquq qaysi munosabat turiga kiradi?",
+    "o": [
+     "Mulkiy bilan bog‘liq shaxsiy nomulkiy",
+     "Sof mulkiy munosabat",
+     "Mulkiy bilan bog‘liq bo‘lmagan nomulkiy",
+     "Ma’muriy-huquqiy munosabat"
+    ],
+    "e": "Muallif nomi huquqi pul bilan o‘lchanmaydi, lekin asardan foydalanish bilan bog‘liq — bu mulkiy munosabatlar bilan bog‘liq shaxsiy nomulkiy munosabatdir.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "Ko‘zalarni to‘qima Valoriya davlati fuqarosi platforma orqali sotib oldi va nizo chiqdi. Fuqarolik qonunchiligi qoidalari chet el fuqarosi ishtirokidagi munosabatga qo‘llanadimi?",
+    "o": [
+     "Ha, qonunda boshqacha belgilanmagan bo‘lsa",
+     "Yo‘q, faqat O‘zbekiston fuqarolariga",
+     "Faqat xaridor yozma rozilik bersa",
+     "Faqat xalqaro sud qarori bilan"
+    ],
+    "e": "Qonunda boshqacha belgilanmagan bo‘lsa, fuqarolik qonunchiligi chet el fuqarolari, fuqaroligi bo‘lmagan shaxslar va chet el yuridik shaxslari ishtirokidagi munosabatlarga ham qo‘llanadi.",
+    "s": "FK 1-m."
+   },
+   {
+    "q": "M.R. vositachilik (agentlik) shartnomasining alohida qoidalarini izlamoqda. Bu qoidalar fuqarolik huquqi tizimining qaysi qismida joylashgan?",
+    "o": [
+     "Maxsus qismda",
+     "Umumiy qismda",
+     "Vorislik huquqi bo‘limida",
+     "Mulk huquqi bo‘limida"
+    ],
+    "e": "Umumiy qism shaxslar, bitimlar, muddatlar kabi umumiy institutlarni qamraydi; shartnomalarning alohida turlari esa majburiyat huquqining Maxsus qismida tartibga solinadi.",
+    "s": ""
+   }
+  ]
+ }
+}

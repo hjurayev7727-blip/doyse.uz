@@ -1,0 +1,403 @@
+{
+ "mission": "m01",
+ "q": {
+  "m01a_0": {
+   "typ": "tf",
+   "t": "Direktor arizasiga ko‘ra R.X. shifoxonada. Agar R.X. ga jazo o‘rniga boshqa huquqiy ta’sir chorasi qo‘llansa, azob berish va kamsitish taqiqi unga taalluqli bo‘lmaydi, chunki bu taqiq faqat jazoga oid.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. JK 7-m. 1-q.: «Jazo va boshqa huquqiy ta’sir choralari» jismoniy azob berish yoki inson qadr-qimmatini kamsitish maqsadini ko‘zlamaydi. Taqiq jazodan boshqa choralarga ham bevosita tatbiq etiladi."
+  },
+  "m01a_1": {
+   "typ": "err",
+   "t": "[[Hech kim]] [[bir turdagi]] jinoyat uchun [[ikki marta]] javobgarlikka tortilishi mumkin emas — shu sababli J.E. [[2018 yilgi]] o‘g‘rilik uchun qayta javob bermaydi.",
+   "iz": "Xato bo‘lak — «bir turdagi». JK 8-m. 2-q.: hech kim «aynan bitta» jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas. Bir turdagi (masalan, yangi o‘g‘rilik) qilmish uchun javobgarlik taqiqlanmaydi; J.E. faqat 2018 yilgi o‘g‘rilikning o‘zi uchun qayta javob bermaydi.",
+   "c": 1
+  },
+  "m01a_2": {
+   "typ": "tf",
+   "t": "A.K. ning admin-tokeni ishlatilgan va u Istanbulga uchib ketgan. Shu ikki fakt asosida tergovchi A.K. ni sud hukmisiz aybdor deb e’lon qilishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Hech kim sudning hukmi bo‘lmay turib jinoyat sodir qilishda aybli deb topilishi mumkin emas (JK 4-m. 2-q.); shaxs faqat qonunda belgilangan tartibda aybi isbotlangan qilmishi uchun javob beradi (JK 9-m.). Token ishlatilgani — aybning isboti emas."
+  },
+  "m01a_3": {
+   "typ": "err",
+   "t": "JK 4-m. [[2-q.]] ga ko‘ra hech kim [[prokuror qarori]] bo‘lmay turib jinoyat sodir qilishda [[aybli]] deb topilishi mumkin emas; bu qoida A.K. ga ham [[to‘liq]] tatbiq etiladi.",
+   "iz": "Xato bo‘lak — «prokuror qarori». JK 4-m. 2-q.: hech kim «sudning hukmi» bo‘lmay turib aybli deb topilishi mumkin emas. Aybdorlikni faqat sud hukmi belgilaydi — na prokuror, na tergovchi, na Telegram kanal.",
+   "c": 1
+  },
+  "m01a_4": {
+   "typ": "tf",
+   "t": "J.E. 2018 yilda o‘g‘rilik uchun sudlangan. Shu sababli 03.02.2026 dagi omborxona to‘qnashuvi bo‘yicha uning xatti-harakatini tekshirish ikki marta javobgarlikka tortish taqiqini buzadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. JK 8-m. 2-q. faqat «aynan bitta jinoyat» uchun ikki marta javobgarlikni taqiqlaydi. 03.02.2026 dagi voqea — 2018 yilgi o‘g‘rilikdan boshqa, yangi qilmish; uni tekshirish taqiqqa zid emas."
+  },
+  "m01a_5": {
+   "typ": "err",
+   "t": "Jinoyat sodir etgan shaxslar [[yoshi]], [[jinsi]], [[millati]] va [[ijtimoiy mavqeyi]]dan qat’i nazar qonun oldida teng — Sh.A. ning hokim o‘rinbosariga jiyanligi ham bunga ta’sir qilmaydi.",
+   "iz": "Xato bo‘lak — «yoshi». JK 5-m. (2024-yil tahriri) jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeini sanaydi; yosh bu ro‘yxatda yo‘q — yosh javobgarlik uchun alohida huquqiy ahamiyatga ega (JK 17-m.).",
+   "c": 0
+  },
+  "m01a_6": {
+   "typ": "tf",
+   "t": "Sh.A. tuman hokimi o‘rinbosarining jiyani. JK 5-m. ga ko‘ra qarindoshining lavozimi Sh.A. ga ishdagi boshqa shaxslarga nisbatan ortiqcha huquq yoki imtiyoz bermaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. JK 5-m.: jinoyat sodir etgan shaxslar ijtimoiy kelib chiqishi, ijtimoiy mavqeyidan qat’i nazar bir xil huquq va majburiyatlarga ega bo‘lib, qonun oldida tengdirlar."
+  },
+  "m01a_7": {
+   "typ": "err",
+   "t": "Direktor arizasidagi talab quyidagi qoidaga tayanadi: qilmishida [[jinoyat tarkibining]] mavjudligi aniqlangan [[har bir]] shaxs javobgarlikka tortilishi [[shart]] — bu [[odillik]] prinsipi.",
+   "iz": "Xato bo‘lak — «odillik». JK 10-m. — javobgarlikning muqarrarligi prinsipi: «Qilmishida jinoyat tarkibining mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart». Odillik — JK 8-m.",
+   "c": 3
+  },
+  "m01a_8": {
+   "typ": "tf",
+   "t": "Jinoyat to‘g‘risidagi qonunchilik Jinoyat kodeksi va Prezident farmonlaridan iborat, shuning uchun NurPay ishidagi qilmishning jinoiyligini farmon ham belgilashi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. JK 1-m.: jinoyat to‘g‘risidagi qonunchilik Konstitutsiya va xalqaro huquqning umum e’tirof etilgan normalariga asoslangan bo‘lib, «ushbu Kodeksdan iboratdir». Jinoiylik va jazoga sazovorlik faqat JK bilan belgilanadi (JK 4-m. 1-q.)."
+  },
+  "m01a_9": {
+   "typ": "err",
+   "t": "Agar R.X. aybdor deb topilsa, unga tayinlanadigan jazo [[jinoyatning og‘ir-yengilligiga]], [[aybning]] va shaxsning [[moddiy ahvoliga]] muvofiq bo‘lishi kerak — bu JK [[8-m.]] 1-q. talabi.",
+   "iz": "Xato bo‘lak — «moddiy ahvoliga». JK 8-m. 1-q.: jazo jinoyatning og‘ir-yengilligiga, aybning va shaxsning «ijtimoiy xavflilik darajasiga» muvofiq bo‘lishi, ya’ni odilona bo‘lishi kerak.",
+   "c": 2
+  },
+  "m01b_0": {
+   "typ": "mc",
+   "t": "04.02.2026 da «Qarshi Xabar» kanali A.K. ni to‘liq ismi bilan «o‘g‘ri» deb atab, uni darhol qamashni talab qildi (48 300 ko‘rish). Bu post JK ning qaysi qoidasiga bevosita zid?",
+   "o": [
+    "JK 8-m. 2-q.: aynan bitta jinoyat uchun ikki marta javobgarlik yo‘q",
+    "JK 7-m. 1-q.: jazo azob berish yoki kamsitishni maqsad qilmaydi",
+    "JK 4-m. 2-q.: hech kim sud hukmisiz jinoyatda aybli deb topilmaydi",
+    "JK 10-m.: tarkib aniqlangan har bir shaxs javobgarlikka tortiladi"
+   ],
+   "iz": "JK 4-m. 2-q.: hech kim sudning hukmi bo‘lmay turib jinoyat sodir qilishda aybli deb topilishi va qonunga xilof ravishda jazoga tortilishi mumkin emas. Kanal A.K. ni hukmsiz «o‘g‘ri» deb e’lon qilib, qamashni talab qilmoqda; 8-m. 2-q., 7-m. 1-q. va 10-m. bu talabga aloqador emas."
+  },
+  "m01b_1": {
+   "typ": "mc",
+   "t": "A.K. 02.02.2026 23:40 da Toshkent–Istanbul reysiga chiqqan (bortda internet yo‘q), o‘tkazmalar esa 03.02.2026 01:12 da boshlangan. Kanal esa faqat uning tokeni ishlatilganini asos qilmoqda. Qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Token ishlatilgani hali ayb emas: aybi qonuniy tartibda isbotlanishi kerak",
+    "Token egasi bo‘lgani uchun A.K. o‘zining aybsizligini isbotlashi shart",
+    "Rahbar sifatida A.K. tizimdagi har qanday o‘tkazma uchun javob beradi",
+    "Reysda bo‘lgani uchun A.K. ishga aloqasi yo‘q deb darhol topiladi"
+   ],
+   "iz": "JK 9-m.: shaxs qonunda belgilangan tartibda aybi isbotlangan qilmishlari uchungina javobgar. Token — ayb isboti emas, A.K. aybsizligini isbotlashga majbur emas; lavozim uchun javobgarlik ham 9-m. ga zid. Reysdagi alibi — tekshiriladigan fakt, ishni tekshiruvsiz yopish asosi emas."
+  },
+  "m01b_2": {
+   "typ": "mc",
+   "t": "Direktor arizasida J.E. va R.X. o‘rtasidagi to‘qnashuv tilga olingan. Tergovchi: «R.X. o‘zi og‘ir jarohat olgan; J.E. ga qasddan og‘ir shikast yetkazgani tasdiqlansa ham, unga nisbatan ishni yuritmaymiz» dedi. Bu qaysi prinsipga zid?",
+   "o": [
+    "JK 7-m. — insonparvarlik prinsipi",
+    "JK 5-m. — qonun oldida tenglik prinsipi",
+    "JK 9-m. — ayb uchun javobgarlik prinsipi",
+    "JK 10-m. — javobgarlikning muqarrarligi"
+   ],
+   "iz": "JK 10-m.: qilmishida jinoyat tarkibining mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart. R.X. ning jarohati bu majburiyatni bekor qilmaydi; insonparvarlik (JK 7-m.) jazoning maqsadi va miqdoriga taalluqli, javobgarlikdan voz kechishga asos bermaydi."
+  },
+  "m01b_3": {
+   "typ": "mc",
+   "t": "Tergovchi K. Hamidov kanal postiga rasmiy javob tayyorlab, JK 3-m. da sanab o‘tilgan prinsiplarni keltirmoqchi. Quyidagilardan qaysi biri JK 3-m. ro‘yxatida nomi bilan sanalmagan?",
+   "o": [
+    "aybsizlik prezumpsiyasi prinsipi",
+    "javobgarlikning muqarrarligi prinsipi",
+    "fuqarolarning qonun oldida tengligi",
+    "ayb uchun javobgarlik prinsipi"
+   ],
+   "iz": "JK 3-m. yettita prinsipni sanaydi: qonuniylik, fuqarolarning qonun oldida tengligi, demokratizm, insonparvarlik, odillik, ayb uchun javobgarlik, javobgarlikning muqarrarligi. «Aybsizlik prezumpsiyasi» nomi bilan bu ro‘yxatda yo‘q (uning mazmuni JK 4-m. 2-q. da ifodalangan)."
+  },
+  "m01b_4": {
+   "typ": "mc",
+   "t": "Agar R.X. aybdor deb topilsa, direktor «korxonaga yetgan zarar uchun eng og‘ir jazo» so‘ramoqchi. Qonunga ko‘ra R.X. ga qanday jazo tayinlanishi kerak?",
+   "o": [
+    "Sanksiyadagi eng og‘ir, boshqalarni qo‘rqitadigan qattiq jazo",
+    "Tuzalishi va yangi jinoyat oldini olishga zarur va yetarli jazo",
+    "Jabrlanuvchi korxona so‘ragan tur va miqdordagi har qanday jazo",
+    "Korxona zarari to‘liq qoplanguniga qadar davom etadigan jazo"
+   ],
+   "iz": "JK 7-m. 2-q.: shaxsga u axloqan tuzalishi va yangi jinoyat sodir etishining oldini olish uchun zarur hamda yetarli bo‘ladigan jazo tayinlanadi; og‘irroq jazo faqat yengilroq chora bilan maqsadga erishib bo‘lmaganda (7-m. 3-q.). Jabrlanuvchi talabi jazo mezoni emas."
+  },
+  "m01b_5": {
+   "typ": "mc",
+   "t": "R.X. 2022 yilda sudlangan, endi 03.02.2026 dagi omborxona voqeasi bo‘yicha tekshirilmoqda. Uning himoyachisi mijozi ilgari sudlanganini aytib, ishni to‘xtatishni so‘radi. Qaysi xulosa to‘g‘ri?",
+   "o": [
+    "Talab asosli: ilgari sudlangan shaxs 8-m. ga ko‘ra qayta javobgar bo‘lmaydi",
+    "Talab asosli: 2022 yilgi hukm bo‘lgani uchun yangi ish faqat sud ruxsati bilan ochiladi",
+    "Talab asossiz: 8-m. 2-q. faqat aynan bitta jinoyat uchun qayta javobgarlikni taqiqlaydi",
+    "Talab asossiz: 10-m. ga ko‘ra 2022 yilgi ish ham yangi ish bilan birga qayta ko‘riladi"
+   ],
+   "iz": "JK 8-m. 2-q. aynan bitta jinoyat uchun ikki marta javobgarlikni taqiqlaydi. 03.02.2026 dagi voqea — yangi qilmish, shuning uchun tekshirish qonuniy. 2022 yilgi ishni qayta ko‘rish esa aksincha 8-m. 2-q. ga zid bo‘lardi; 10-m. buni talab qilmaydi."
+  },
+  "m01b_6": {
+   "typ": "mc",
+   "t": "Kanal postiga izoh: «Xalqaro amaliyotda bunday o‘g‘rilarga umrbod qamoq beriladi, bizda ham shunday bo‘lsin». Qaysi baho to‘g‘ri?",
+   "o": [
+    "Xalqaro amaliyot JK 1-m. ga ko‘ra bevosita qo‘llanib, sanksiyani og‘irlashtiradi",
+    "Xalqaro normalar faqat chet el fuqarolariga jazo belgilashda to‘g‘ridan qo‘llanadi",
+    "JK da bo‘shliq bo‘lsa, chet el amaliyoti sud tomonidan o‘xshashlik bo‘yicha qo‘llanadi",
+    "Jinoiylik va jazo faqat JK bilan belgilanadi; xalqaro normalar JK ning asosidir"
+   ],
+   "iz": "JK 1-m.: jinoyat to‘g‘risidagi qonunchilik Konstitutsiya va xalqaro huquqning umum e’tirof etilgan normalariga asoslanadi, lekin ushbu Kodeksdan iborat. JK 4-m. 1-q.: jinoiylik, jazoga sazovorlik va boshqa oqibatlar faqat JK bilan belgilanadi — o‘xshashlik yoki xorijiy amaliyot bo‘yicha jazo yo‘q."
+  },
+  "m01b_7": {
+   "typ": "mc",
+   "t": "Kanal o‘zini «jamoatchilik ovozi» deb, A.K. taqdirini «xalq sudi» hal qilsin deb yozdi. Mahalla faollari ham ishda qatnashmoqchi. Qonunga ko‘ra jamoatchilik qaysi ishga jalb qilinishi mumkin?",
+   "o": [
+    "Aybdorlik masalasini ovozga qo‘yib, hukm loyihasini tayyorlashga",
+    "Qonunda ko‘rsatilgan hollarda aybdorning axloqini tuzatish ishiga",
+    "Tergovchi bilan birga jazo turini tanlab, taklif kiritishga",
+    "Jinoyat ishini tugatish yoki davom ettirish xulosasini berishga"
+   ],
+   "iz": "JK 6-m.: jamoat birlashmalari, o‘zini o‘zi boshqarish organlari yoki jamoalar jinoyat sodir etgan shaxslar axloqini tuzatish ishiga qonunda nazarda tutilgan hollarda jalb qilinishi mumkin. Aybdorlikni faqat sud hukmi belgilaydi (JK 4-m. 2-q.); jazo tanlash va ishni tugatish jamoatchilik vakolati emas."
+  },
+  "m01c_0": {
+   "typ": "multi",
+   "t": "Tuman hokimi o‘rinbosari tergovchiga jiyani Sh.A. ni «guvohlar ro‘yxatidan ham chiqarib», ishni boshqalar bilan yakunlashni so‘radi va «Men uning uchun kafilman» deb yozdi. Qaysi fikrlar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Iltimos 5-m. ga zid: qarindoshning mavqei hech qanday imtiyoz bermaydi",
+    "Sh.A. qilmishida tarkib aniqlansa, 10-m. ga ko‘ra javobgarlik shart",
+    "6-m. ga ko‘ra mansabdor kafilligi ishni tugatish uchun asos bo‘ladi",
+    "7-m. ga ko‘ra yoshi va kelajagi uchun Sh.A. ishdan chiqarilishi mumkin",
+    "9-m. ga ko‘ra aybi isbotlanmaguncha Sh.A. ishga jalb qilinmaydi"
+   ],
+   "iz": "JK 5-m.: ijtimoiy mavqe va kelib chiqish qonun oldidagi tenglikka ta’sir qilmaydi. JK 10-m.: tarkib aniqlangan har bir shaxs javobgarlikka tortilishi shart. JK 6-m. faqat axloq tuzatishga jalb qilish haqida; 7-m. jazo maqsadiga oid; 9-m. tekshiruvni taqiqlamaydi, faqat isbotlanmagan qilmish uchun javobgarlikni istisno qiladi."
+  },
+  "m01c_1": {
+   "typ": "multi",
+   "t": "«Qarshi Xabar» posti: «NurPay’ni A.K. o‘marib ketdi! Admin-tokeni ishlatilgan, o‘zi Istanbulga qochgan. Sudsiz ham qamash kerak!» Izohda: «Otasi katta odam, baribir qutulib ketadi». Qaysi fikrlar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Tergov postga tayanib A.K. ni aybdor deb e’lon qila olmaydi (4-m. 2-q.)",
+    "Token ishlatilgani A.K. aybini 9-m. talabi darajasida isbotlab beradi",
+    "«Otasi katta odam» holati 5-m. ga ko‘ra javobgarlikka ta’sir qilmaydi",
+    "48 300 ko‘rish jamoat talabi sifatida 6-m. ga ko‘ra jazoni kuchaytiradi",
+    "A.K. aybdor bo‘lsa ham, jazo 7-m. ga ko‘ra kamsitishni ko‘zlamaydi"
+   ],
+   "iz": "To‘g‘ri: JK 4-m. 2-q. (sud hukmisiz aybli topilmaydi), JK 5-m. (ijtimoiy kelib chiqishidan qat’i nazar tenglik), JK 7-m. 1-q. (jazo qadr-qimmatni kamsitishni ko‘zlamaydi). Token — ayb isboti emas (JK 9-m.); JK 6-m. jamoatchilikka jazoni kuchaytirish vakolatini bermaydi."
+  },
+  "m01c_2": {
+   "typ": "multi",
+   "t": "Direktor B. Olimov arizasida 3 840 000 000 so‘m o‘tkazilgani, J.E. va R.X. o‘rtasida to‘qnashuv bo‘lgani aytilib, «aybdorlarni aniqlab, javobgarlikka tortish» so‘ralgan. Qaysi yondashuvlar JK prinsiplariga mos? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "J.E. va R.X. qilmishi alohida tekshirilib, tarkib bo‘lsa javob beradi (10-m.)",
+    "Arizada nomi keltirilgan har ikki shaxs ariza asosida aybdor sanaladi (4-m.)",
+    "J.E. ilgari sudlangani uchun bu ishdagi aybi isbotlangan hisoblanadi (9-m.)",
+    "Aybdorlikni faqat sud hukmi belgilaydi, ariza uni almashtirmaydi (4-m. 2-q.)",
+    "Zarar juda katta bo‘lgani uchun jazo 8-m. ga ko‘ra faqat eng og‘iri bo‘ladi"
+   ],
+   "iz": "JK 10-m.: tarkibi aniqlangan har bir shaxs javobgar. JK 4-m. 2-q.: aybdorlikni faqat sud hukmi belgilaydi. Ilgari sudlanganlik yangi ishda aybni isbotlamaydi (JK 9-m.); JK 8-m. 1-q. jazoni jinoyat og‘irligi, ayb va shaxs xavfliligiga muvofiqlashtiradi, «faqat eng og‘iri»ni emas."
+  },
+  "m01c_3": {
+   "typ": "num",
+   "t": "J.E. 2018 yilda o‘g‘rilik uchun sudlanib, jazoni to‘liq o‘tagan. Aynan shu 2018 yilgi o‘g‘rilik uchun J.E. jami necha marta jinoiy javobgarlikka tortilishi mumkin? (faqat son)",
+   "iz": "JK 8-m. 2-q.: hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas. J.E. 2018 yilgi o‘g‘rilik uchun bir marta javobgar bo‘lib bo‘lgan — yangi ish bilan birga uni qayta javobgarlikka tortish mumkin emas.",
+   "u": "marta"
+  },
+  "m01c_4": {
+   "typ": "num",
+   "t": "R.X. ning himoyachisi: «Yengilroq chora bilan jazo maqsadiga erishish mumkin bo‘lsa, og‘irroq jazo tayinlanmaydi» deb, insonparvarlik prinsipiga tayanmoqda. Bu qoida JK 7-m. ning nechanchi qismida? (faqat son)",
+   "iz": "JK 7-m. 3-q.: jazolashdan ko‘zlangan maqsadga Maxsus qismda nazarda tutilgan yengilroq choralar orqali erishib bo‘lmaydigan taqdirdagina og‘irroq jazo tayinlanishi mumkin. 1-q. — azob va kamsitish taqiqi, 2-q. — «zarur hamda yetarli» jazo.",
+   "u": "qism"
+  },
+  "m01c_5": {
+   "typ": "ev",
+   "t": "Qaysi dalilda bayon etilgan talab qonun oldida tenglik prinsipiga zid?",
+   "iz": "m01e3 — tuman hokimi o‘rinbosarining xati: jiyani Sh.A. ni guvohlar ro‘yxatidan chiqarish va ishni «boshqalar bilan» yakunlash so‘ralgan — lavozim va qarindoshlikka asoslangan imtiyoz talabi (JK 5-m.; JK 10-m.). m01e2 dagi talab JK 4-m. 2-q. ga zid; m01e1 da imtiyoz so‘ralmagan."
+  },
+  "m01c_6": {
+   "typ": "ev",
+   "t": "Qaysi dalilda bayon etilgan talab aybsizlik prezumpsiyasiga bevosita zid?",
+   "iz": "m01e2 — «Qarshi Xabar» kanali posti: A.K. sud hukmisiz «o‘marib ketdi» deb e’lon qilingan va «sudsiz ham qamash kerak» deyilgan. JK 4-m. 2-q.: hech kim sud hukmisiz jinoyatda aybli deb topilishi mumkin emas. m01e1 — aybdorlarni aniqlash so‘rovi, m01e3 — imtiyoz talabi (JK 5-m.)."
+  },
+  "m01c_7": {
+   "typ": "mc",
+   "t": "Hokim o‘rinbosari xatida «Men uning uchun kafilman» deb yozgan va buni jamoatchilik ishtiroki sifatida ko‘rsatmoqda. Qaysi baho to‘g‘ri?",
+   "o": [
+    "Kafillik ishni hal qilmaydi: 6-m. jamoaning tuzatishdagi ishtiroki haqida",
+    "Kafillik 6-m. ga ko‘ra Sh.A. ni guvohlar ro‘yxatidan chiqarishga asos",
+    "Kafillik mahalla yig‘ini tasdiqlasa, 6-m. ga ko‘ra ishni tugatish asosi",
+    "Kafillik 6-m. ga ko‘ra jazo tayinlashda majburiy yengillashtiruvchi holat"
+   ],
+   "iz": "JK 6-m.: jamoat birlashmalari, o‘zini o‘zi boshqarish organlari yoki jamoalar jinoyat sodir etgan shaxslar axloqini tuzatish ishiga qonunda nazarda tutilgan hollarda jalb qilinishi mumkin. Mansabdorning shaxsiy kafilligi javobgarlik masalasini hal qilmaydi (JK 5-m., 10-m.)."
+  },
+  "m01d_0": {
+   "typ": "sort",
+   "t": "Prokuror yordamchisi: kripto-almashuv uchun JK da aniq modda topilmadi — «o‘xshash» firibgarlik moddasi bilan ayblaymiz",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 4-m. 1-q.: qilmishning jinoiyligi va jazoga sazovorligi faqat JK bilan belgilanadi — jinoyat qonunini o‘xshashlik bo‘yicha qo‘llash mumkin emas.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_1": {
+   "typ": "sort",
+   "t": "Prokuror yordamchisi: jamoatchilik talab qilyapti, tergov tugashini kutmay A.K. ni aybdor deb e’lon qilamiz",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 4-m. 2-q.: hech kim sudning hukmi bo‘lmay turib jinoyat sodir qilishda aybli deb topilishi mumkin emas.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_2": {
+   "typ": "sort",
+   "t": "Hokim o‘rinbosari lavozimidan foydalanib, jiyani Sh.A. ga ishdagi boshqa shaxslardan farqli imtiyoz so‘ragan",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 5-m.: ijtimoiy mavqe va kelib chiqishidan qat’i nazar shaxslar qonun oldida teng; qarindoshning lavozimi imtiyoz bermaydi.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_3": {
+   "typ": "sort",
+   "t": "Kanal izohi: «Otasi katta odam» — ya’ni oilasining ijtimoiy mavqei tufayli A.K. ga boshqalardan farqli, yumshoqroq munosabat bo‘ladi degan da’vo",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 5-m.: ijtimoiy kelib chiqishi va ijtimoiy mavqeyidan qat’i nazar jinoyat sodir etgan shaxslar qonun oldida tengdirlar.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_4": {
+   "typ": "sort",
+   "t": "Prokuror yordamchisi: J.E. ni 2018 yilgi o‘g‘rilik uchun ham yangi ish bilan birga yana javobgarlikka tortaylik",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 8-m. 2-q. (odillik): hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_5": {
+   "typ": "sort",
+   "t": "Prokuror yordamchisi: jazo boshqalarga saboq bo‘lishi uchun sanksiyadagi eng og‘iri so‘ralsin",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 8-m. 1-q. (odillik): jazo jinoyatning og‘ir-yengilligiga, aybning va shaxsning ijtimoiy xavflilik darajasiga muvofiq bo‘lishi kerak.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_6": {
+   "typ": "sort",
+   "t": "Tergovchi: R.X. o‘zi og‘ir jarohat olgan; J.E. ga qasddan og‘ir shikast yetkazgani tasdiqlansa ham, unga nisbatan ishni yuritmaymiz",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 10-m.: qilmishida jinoyat tarkibining mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01d_7": {
+   "typ": "sort",
+   "t": "Direktor arizasi: kechasi sodir bo‘lgan barcha qilmishlar bo‘yicha aybdorlarni aniqlab, har birini javobgarlikka tortishni so‘ragan",
+   "o": [
+    "Qonuniylik (4-m.)",
+    "Tenglik (5-m.)",
+    "Odillik (8-m.)",
+    "Muqarrarlik (10-m.)"
+   ],
+   "iz": "JK 10-m. (javobgarlikning muqarrarligi): tarkibi aniqlangan har bir shaxs javobgarlikka tortilishi shart — arizadagi talab shu prinsipga tayanadi.",
+   "ttl": "Har bir holatni u bevosita tegishli bo‘lgan prinsip bo‘yicha saralang"
+  },
+  "m01z_0": {
+   "typ": "multi",
+   "t": "Prokuror yordamchisining 06.02.2026 dagi takliflari: 1) J.E. ni 2018 yilgi o‘g‘rilik uchun yana javobgarlikka tortish; 2) kripto-almashuvni «o‘xshash» firibgarlik moddasi bilan baholash; 3) tergovni kutmay A.K. ni aybdor deb e’lon qilish; 4) saboq uchun eng og‘ir jazo so‘rash. Qaysi juftliklar (taklif — u buzadigan norma) to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "1-taklif — JK 8-m. 2-q. (bitta jinoyat uchun ikki marta javobgarlik)",
+    "2-taklif — JK 4-m. 1-q. (jinoiylik faqat JK bilan belgilanadi)",
+    "3-taklif — JK 8-m. 1-q. (jazo jinoyat og‘irligiga mutanosib bo‘ladi)",
+    "4-taklif — JK 7-m. 3-q. (og‘irroq jazo faqat yengilroq yetmasa)",
+    "4-taklif — JK 5-m. (mavqeidan qat’i nazar qonun oldida tenglik)"
+   ],
+   "iz": "1-taklif JK 8-m. 2-q. ni, 2-taklif JK 4-m. 1-q. ni (o‘xshashlik taqiqlangan), 4-taklif JK 7-m. 3-q. ni (va 8-m. 1-q. ni) buzadi. 3-taklif jazo miqdori haqida emas — u JK 4-m. 2-q. ga zid; 4-taklif hech kimga imtiyoz bermaydi, tenglik (5-m.) masalasi emas."
+  },
+  "m01z_1": {
+   "typ": "num",
+   "t": "Prokuror yordamchisi 06.02.2026 da to‘rtta taklif berdi: 1) J.E. ni 2018 yilgi o‘g‘rilik uchun yana javobgarlikka tortish; 2) kripto-almashuv uchun JK da modda topilmagani sababli «o‘xshash» firibgarlik moddasi bilan ayblash; 3) A.K. ni tergovni kutmay aybdor deb e’lon qilish; 4) saboq uchun eng og‘ir jazo so‘rash. Shu takliflardan nechtasi JK 8-moddaning talabini buzadi? (faqat son)",
+   "iz": "2 ta: 1-taklif JK 8-m. 2-q. ni (aynan bitta jinoyat uchun ikki marta javobgarlik), 4-taklif JK 8-m. 1-q. ni (jazo jinoyat og‘irligi, ayb va shaxs xavfliligiga muvofiq bo‘lishi) buzadi. 2-taklif JK 4-m. 1-q. ga, 3-taklif JK 4-m. 2-q. ga zid — ular 8-m. masalasi emas.",
+   "u": "ta"
+  },
+  "m01z_2": {
+   "typ": "mc",
+   "t": "Ish materiallari: direktor arizasi, A.K. ni «o‘g‘ri» deb atagan kanal posti, hokim o‘rinbosarining jiyanini ishdan chiqarish haqidagi xati va prokuror yordamchisining takliflari. Tergov guruhi ishni qaysi tartibda davom ettirishi JK 1–10-m. ga to‘liq mos keladi?",
+   "o": [
+    "Sh.A. guvoh sifatida so‘roq qilinadi, tarkib bo‘lsa ham kafillik hisobiga ozod bo‘ladi",
+    "A.K. tekshiriladi, lekin aybi isbotlanmaguncha va sud hukmisiz aybdor sanalmaydi",
+    "Kripto-almashuv uchun modda topilmasa, prokuror taklif qilgan eng yaqin modda qo‘llanadi",
+    "Jamoatchilik bosimi kuchli bo‘lgani uchun 7-m. ga ko‘ra eng og‘ir jazo chorasi so‘raladi"
+   ],
+   "iz": "JK 4-m. 2-q. va JK 9-m.: A.K. faqat qonuniy tartibda isbotlangan aybi uchun va faqat sud hukmi bilan aybdor deb topilishi mumkin. Kafillik hisobiga ozod qilish JK 5-m. va 10-m. ga, o‘xshashlik JK 4-m. 1-q. ga, bosim ostida eng og‘ir jazo JK 7-m. 3-q. ga zid."
+  },
+  "m01z_3": {
+   "typ": "mc",
+   "t": "Prokuror yordamchisi F.T. ning pulni kriptovalyutaga aylantirishi uchun «JK da aniq modda topmadik — o‘xshash firibgarlik moddasi bilan ayblaymiz» dedi; jamoatchilik esa tezroq ayblov talab qilmoqda. JK ga ko‘ra to‘g‘ri yondashuv qaysi?",
+   "o": [
+    "JK da bo‘shliq bo‘lsa, eng yaqin modda o‘xshashlik bo‘yicha qo‘llanib, jazo yengillashtiriladi",
+    "O‘xshashlik faqat og‘ir jinoyatlarda va sud roziligi bilan qo‘llanishi mumkin (JK 10-m.)",
+    "Qilmish jinoiyligini jamoatchilik talabi bo‘lsa, Oliy sud Plenumi qarori belgilab beradi",
+    "Qilmish JK moddasida nazarda tutilgan bo‘lsagina, aynan o‘sha modda bilan baholanadi"
+   ],
+   "iz": "JK 4-m. 1-q.: qilmishning jinoiyligi, jazoga sazovorligi va boshqa huquqiy oqibatlari faqat JK bilan belgilanadi. Demak, qilmish JK ning muayyan moddasiga (masalan, legallashtirish — JK 243-m.) aniq mos kelsagina javobgarlik bor; «o‘xshash» moddani qo‘llash taqiqlanadi."
+  }
+ },
+ "ev": {
+  "m01e1": {
+   "tur": "Ariza",
+   "sarlavha": "NurPay direktorining arizasi",
+   "matn": "Qashqadaryo viloyati IIB ga.\n03.02.2026 kechasi 01:12 dan 04:55 gacha kompaniya tizimidan 212 ta bank kartasiga jami 3 840 000 000 so‘m ruxsatsiz o‘tkazilgan. Xuddi shu kechasi arxiv omborimizda qorovul J.E. va ombor ishchisi R.X. o‘rtasida to‘qnashuv bo‘lgan, R.X. shifoxonada. Aybdorlarni aniqlab, javobgarlikka tortishingizni so‘rayman.\nDirektor B. Olimov"
+  },
+  "m01e2": {
+   "tur": "Skrinshot",
+   "sarlavha": "«Qarshi Xabar» Telegram kanali posti",
+   "matn": "«RASMAN: NurPay’ni IT direktor Aziz Karimov o‘marib ketdi! Uning admin-tokeni ishlatilgan, o‘zi esa Istanbulga qochgan. Bunday o‘g‘rini sudsiz ham qamash kerak!»\n👁 48 300 marta ko‘rilgan. Izohlardan: «Otasi katta odam, baribir qutulib ketadi»."
+  },
+  "m01e3": {
+   "tur": "Xat",
+   "sarlavha": "Tuman hokimi o‘rinbosarining tergovchiga xati",
+   "matn": "Tergovchi K. Hamidovga.\nJiyanim Sherzod Aliyev bu ishga tasodifan aralashib qolgan. U yosh, kelajagi bor. Uni guvohlar ro‘yxatidan ham chiqarib, ishni boshqalar bilan yakunlashingizni so‘rayman. Men uning uchun kafilman.\nImzo."
+  },
+  "m01e4": {
+   "tur": "Xizmat yozishmasi",
+   "sarlavha": "Prokuror yordamchisining taklifi",
+   "matn": "1) J.E. 2018 yilda o‘g‘rilik uchun sudlanib, jazoni o‘tagan. O‘sha 2018 yilgi o‘g‘rilik uchun uni yangi ish bilan birga yana javobgarlikka tortaylik.\n2) Kripto-almashuv uchun JKda aniq modda topmadik — «o‘xshash» firibgarlik moddasi bilan ayblaymiz.\n3) Jamoatchilik talab qilyapti: tergov tugashini kutmay, A.K. ni aybdor deb e’lon qilamiz.\n4) Jazo boshqalarga saboq bo‘lishi uchun eng og‘iri so‘ralsin.\nIlova: NurPay rahbariyatining ichki eslatmasi — «Tartib — erkinlikning soyasi. L.N.»"
+  }
+ },
+ "case": {
+  "oldin": [
+   "Bu — ishning birinchi kuni.",
+   "Siz tergov guruhiga biriktirildingiz.",
+   "Dalillarni o‘qing, shoshmang."
+  ],
+  "vazifa": "Ish qonuniy yo‘ldan ketyaptimi? Har bir talab va harakatni JK prinsiplari (1–10-m.) bilan tekshiring."
+ }
+}

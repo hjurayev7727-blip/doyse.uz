@@ -1,0 +1,892 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Bitim shakli yoki ro‘yxat talabi buzilganda qanday oqibat yuzaga keladi?",
+    "cats": [
+     "Bitim haqiqiy emas",
+     "Guvohlar ko‘rsatuviga tayanib bo‘lmaydi",
+     "Sud bitimni haqiqiy deb topishi mumkin",
+     "Sud ro‘yxatdan o‘tkazish haqida qaror chiqaradi"
+    ],
+    "cards": [
+     {
+      "t": "A. qonunga ko‘ra notarial tasdiqlanishi shart bitimni B. bilan oddiy yozma tuzdi; hech biri ijro etmagan, endi B. undan voz kechdi.",
+      "c": 0,
+      "e": "Notarial shaklga rioya qilinmagan bitim haqiqiy emas. Taraflar ijroga kirishmagani uchun sud orqali haqiqiy deb topish istisnosi qo‘llanmaydi.",
+      "s": "FK 112-m."
+     },
+     {
+      "t": "A. MChJ xorijiy firmaga paxta tolasi yetkazib berishni faqat telefon orqali og‘zaki kelishdi.",
+      "c": 0,
+      "e": "Tashqi iqtisodiy bitimning oddiy yozma shakliga rioya qilmaslik bitimni haqiqiy emas qiladi.",
+      "s": "FK 109-m."
+     },
+     {
+      "t": "A. MChJ va B. MChJ yuk tashish narxini og‘zaki kelishdi; nizoda A. faqat haydovchilarni guvoh sifatida chaqirmoqchi.",
+      "c": 1,
+      "e": "Yuridik shaxslar o‘rtasidagi bitim oddiy yozma tuziladi. Shakl buzilsa, guvohlik ko‘rsatuvlariga tayanib bo‘lmaydi, yozma va boshqa dalillar esa qabul qilinadi.",
+      "s": "FK 108-m.; FK 109-m."
+     },
+     {
+      "t": "A. qo‘shnisiga qimmatbaho gilamni katta narxda tilxatsiz sotdi; narx to‘lanmagach, sotuvni faqat qo‘shnilar guvohligi bilan isbotlamoqchi.",
+      "c": 1,
+      "e": "Fuqarolar o‘rtasidagi qonunda belgilangan summadan oshgan bitim yozma tuzilishi kerak. Aks holda nizoda guvohlar ko‘rsatuviga tayanib bo‘lmaydi.",
+      "s": "FK 108-m.; FK 109-m."
+     },
+     {
+      "t": "A. notarial tasdiq talab etiladigan bitim bo‘yicha mulkni B.ga topshirdi, B. esa notariusga borishdan bo‘yin tovlamoqda.",
+      "c": 2,
+      "e": "Bitimni to‘la yoki qisman bajargan taraf talabiga ko‘ra sud uni haqiqiy deb topishi mumkin. Keyin bitimni notarial rasmiylashtirish talab etilmaydi.",
+      "s": "FK 112-m."
+     },
+     {
+      "t": "A. ipoteka shartnomasini B. bilan talab qilingan shaklda tuzdi, ammo B. uni davlat ro‘yxatidan o‘tkazishdan qochmoqda.",
+      "c": 3,
+      "e": "Bitim tegishli shaklda tuzilgan bo‘lib, taraflardan biri ro‘yxatdan o‘tkazishdan bo‘yin tovlasa, sud ikkinchi taraf talabi bilan ro‘yxatdan o‘tkazish haqida qaror chiqaradi.",
+      "s": "FK 112-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Bitim shakliga oid qoida — Fuqarolik kodeksi moddasi",
+    "pairs": [
+     [
+      "Qonun yoki kelishuvda yozma shakl belgilanmagan bitimlar",
+      "FK 106-m."
+     ],
+     [
+      "Yozma bitim imzosi, faksimile va elektron raqamli imzo",
+      "FK 107-m."
+     ],
+     [
+      "Notarius tasdiq yozuvi qo‘yadigan bitimlar",
+      "FK 110-m."
+     ],
+     [
+      "Notarial shakl yoki ro‘yxat talabi buzilishining oqibatlari",
+      "FK 112-m."
+     ]
+    ],
+    "e": "106-m. og‘zaki bitimlarni, 107-m. yozma shakl va imzo talablarini, 110-m. notarial tasdiqlashni, 112-m. notarial shakl va ro‘yxat talabi buzilishi oqibatlarini tartibga soladi.",
+    "s": ""
+   },
+   {
+    "title": "Bitim haqiqiyligi sharti — u qaysi element bilan bog‘liq",
+    "pairs": [
+     [
+      "Bitim tuzuvchida zarur muomala layoqati bo‘lishi",
+      "Subyekt"
+     ],
+     [
+      "Ichki xohish va uning tashqi ifodasi bir-biriga mos kelishi",
+      "Iroda va ifoda"
+     ],
+     [
+      "Bitim shartlari qonun va axloq asoslariga zid bo‘lmasligi",
+      "Mazmun"
+     ],
+     [
+      "Bitim qonunda talab qilingan ko‘rinishda rasmiylashtirilishi",
+      "Shakl"
+     ]
+    ],
+    "e": "Bitim haqiqiy bo‘lishi uchun to‘rt shart birga mavjud bo‘lishi kerak: layoqatli subyekt, erkin va to‘g‘ri ifodalangan iroda, qonuniy mazmun hamda talab qilingan shakl.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Yuridik shaxslarning o‘zaro bitimlari, qoida tariqasida, qanday shaklda tuziladi?",
+    "o": [
+     "Oddiy yozma shaklda",
+     "Og‘zaki shaklda",
+     "Faqat notarial shaklda",
+     "Faqat elektron shaklda"
+    ],
+    "c": 0,
+    "e": "Tuzilayotgan paytda ijro etiladigan bitimlardan tashqari, yuridik shaxslar o‘rtasidagi va ularning fuqarolar bilan bitimlari oddiy yozma shaklda tuziladi.",
+    "s": "FK 108-m."
+   },
+   {
+    "q": "Bitimni notarial tasdiqlash qanday amalga oshiriladi?",
+    "o": [
+     "Hujjatga notarius tasdiq yozuvi qo‘yish bilan",
+     "Taraflar guvohlar ishtirokida qasamyod qilishi bilan",
+     "Hujjatni hokimlikda ro‘yxatga olish bilan",
+     "Bitim matnini matbuotda e’lon qilish bilan"
+    ],
+    "c": 0,
+    "e": "Notarial tasdiqlash yozma bitim talablariga mos hujjatga notarius yoki bunday harakatga haqli mansabdor shaxs tasdiq yozuvini qo‘yishi bilan bajariladi.",
+    "s": "FK 110-m."
+   },
+   {
+    "q": "Yuridik shaxs nomidan yozma bitimni kim imzolaydi?",
+    "o": [
+     "Ta’sis hujjatlari bilan vakil qilingan shaxs",
+     "Yuridik shaxsning shtatdagi istalgan xodimi",
+     "Faqat ta’sischilarning umumiy yig‘ilishi a’zolari",
+     "Har qanday holda bosh hisobchi"
+    ],
+    "c": 0,
+    "e": "Yuridik shaxs nomidan yozma bitimni uning ta’sis hujjatlariga muvofiq bunga vakil qilingan shaxslar, odatda rahbar, imzolaydi.",
+    "s": "FK 107-m."
+   },
+   {
+    "q": "Ko‘chmas mulkka oid bitimlar qonunda nazarda tutilgan hollarda qo‘shimcha qanday talabga bo‘ysunadi?",
+    "o": [
+     "Davlat ro‘yxatidan o‘tkazilishi",
+     "Matbuotda e’lon qilinishi",
+     "Mahalla fuqarolar yig‘inida ma’qullanishi",
+     "Ikki guvoh imzosi bilan tasdiqlanishi"
+    ],
+    "c": 0,
+    "e": "Qonunda belgilangan hollarda bitimlar, ayniqsa ko‘chmas mulkka oidlari, davlat ro‘yxatidan o‘tkaziladi; bu bitim ustidan davlat nazoratini ta’minlaydi.",
+    "s": "FK 111-m."
+   },
+   {
+    "q": "Oddiy yozma shaklga rioya qilmaslik qaysi holda bitimni haqiqiy emas qiladi?",
+    "o": [
+     "Bu qonun yoki kelishuvda bevosita ko‘rsatilsa",
+     "Taraflardan biri keyinchalik bitimdan voz kechsa",
+     "Bitim summasi qonunda belgilangan miqdordan kam bo‘lsa",
+     "Bitim tuzilgan zahoti ijro etilsa"
+    ],
+    "c": 0,
+    "e": "Oddiy yozma shakl buzilsa, odatda guvohlik ko‘rsatuvlariga tayanish taqiqlanadi; haqiqiy emaslik faqat qonunda yoki kelishuvda bevosita nazarda tutilganda yuzaga keladi.",
+    "s": "FK 109-m."
+   },
+   {
+    "q": "Sud notarial rasmiylashtirishdan qochilgan bitimni haqiqiy deb topdi. Endi bitimni notarial tasdiqlash talab etiladimi?",
+    "o": [
+     "Yo‘q, notarial rasmiylashtirish talab etilmaydi",
+     "Ha, sud qaroridan keyin bir oy ichida shart",
+     "Ha, aks holda sud qarori o‘z kuchini yo‘qotadi",
+     "Faqat ikkinchi taraf rozilik bergan holda shart"
+    ],
+    "c": 0,
+    "e": "Ijro etgan taraf talabi bilan sud bitimni haqiqiy deb topsa, bitimni keyinchalik notarial rasmiylashtirish talab etilmaydi.",
+    "s": "FK 112-m."
+   },
+   {
+    "q": "Bitimni ro‘yxatdan o‘tkazishdan asossiz bo‘yin tovlagan taraf ikkinchi tarafga nima qilishi lozim?",
+    "o": [
+     "Kechiktirish tufayli yetkazilgan zararni to‘lashi",
+     "Bitim summasini ikki baravar qaytarishi",
+     "Davlat bojini ikki baravar to‘lashi",
+     "Bitim summasining yarmini jarima sifatida berishi"
+    ],
+    "c": 0,
+    "e": "Notarial rasmiylashtirish yoki ro‘yxatdan o‘tkazishdan asossiz bo‘yin tovlagan taraf kechiktirish tufayli ikkinchi tarafga yetkazilgan zararni to‘laydi.",
+    "s": "FK 112-m."
+   },
+   {
+    "q": "Bitim shaklining amaliy ahamiyati, avvalo, nimada namoyon bo‘ladi?",
+    "o": [
+     "Bitim mazmunini isbotlashni osonlashtiradi",
+     "Taraflarni javobgarlikdan to‘liq ozod qiladi",
+     "Bitimni har qanday soliqdan ozod qiladi",
+     "Bitimni muddatsiz va o‘zgarmas holga keltiradi"
+    ],
+    "c": 0,
+    "e": "Shakl, ayniqsa yozma va notarial shakl, bitim tuzilgani va shartlarini qayd etadi, nizoda dalil bo‘lib xizmat qiladi hamda taraflarni ehtiyotkorlikka undaydi.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Ssuda shartnomasi qarshi taqdim mezoniga ko‘ra qaysi turga kiradi?",
+    "o": [
+     "Tekin bitim",
+     "Haq evaziga bitim",
+     "Abstrakt bitim",
+     "Shartli bitim"
+    ],
+    "e": "Ssuda oluvchi mulkdan foydalangani uchun haq to‘lamaydi. Qarshi taqdim yo‘q, shuning uchun bitim tekin hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Qonun yoki taraflar kelishuvi yozma bitimga qanday qo‘shimcha talab belgilashi mumkin?",
+    "o": [
+     "Muhr bilan tasdiqlash",
+     "Ikki guvoh imzosi",
+     "Videoyozuv qilish",
+     "Sud tasdig‘i"
+    ],
+    "e": "Yozma bitimga qo‘shimcha talablar qo‘yilishi mumkin: muayyan shakldagi blankada tuzish, muhr bilan tasdiqlash va hokazo.",
+    "s": "FK 107-m."
+   },
+   {
+    "q": "Huquqiy asosi (maqsadi) hujjat matnidan ko‘rinib turadigan bitim nazariyada qanday ataladi?",
+    "o": [
+     "Kauzal bitim",
+     "Abstrakt bitim",
+     "Fidutsiar bitim",
+     "Konsensual bitim"
+    ],
+    "e": "Kauzal bitimda asos ochiq ko‘rinadi: masalan, oldi-sotdida pul tovar uchun to‘lanadi. Abstrakt bitimda asos matnda aks etmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Fuqaro va yuridik shaxs o‘rtasidagi bitim tuzilish paytida ijro etilmasa, qanday shaklda tuziladi?",
+    "o": [
+     "Oddiy yozma",
+     "Og‘zaki",
+     "Notarial",
+     "Konkludent"
+    ],
+    "e": "Yuridik shaxslarning fuqarolar bilan bitimlari oddiy yozma shaklda tuziladi. Tuzilish paytida ijro etiladigan bitimlar bundan mustasno.",
+    "s": "FK 108-m."
+   },
+   {
+    "q": "Bir tomonlama bitim, qoida tariqasida, kim uchun majburiyat keltirib chiqaradi?",
+    "o": [
+     "Uni tuzgan shaxs uchun",
+     "Har qanday uchinchi shaxs uchun",
+     "Faqat davlat organlari uchun",
+     "Faqat merosxo‘rlar uchun"
+    ],
+    "e": "Bir tomonlama bitim uni tuzgan shaxsga majburiyat yuklaydi. Boshqa shaxslar uchun faqat qonunda yoki ular bilan kelishuvda nazarda tutilgan hollarda.",
+    "s": "FK 103-m."
+   },
+   {
+    "q": "Kredit shartnomasini ta’minlash uchun tuzilgan garov shartnomasi nazariyada qanday bitim hisoblanadi?",
+    "o": [
+     "Akssessor bitim",
+     "Asosiy bitim",
+     "Abstrakt bitim",
+     "Bir tomonlama bitim"
+    ],
+    "e": "Garov asosiy majburiyatga bog‘liq qo‘shimcha bitimdir. Asosiy majburiyat bekor bo‘lsa, garov ham bekor bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Vasiyatnoma, qoida tariqasida, qanday shaklda tuziladi?",
+    "o": [
+     "Yozma, notarial tasdiqlangan",
+     "Og‘zaki, ikki guvoh huzurida",
+     "Oddiy yozma, notariussiz",
+     "Konkludent harakatlar orqali"
+    ],
+    "e": "Vasiyatnoma yozma shaklda tuzilib, notarial tasdiqlanadi. Qonunda notarial tasdiqqa tenglashtirilgan vasiyatnomalar ham nazarda tutilgan.",
+    "s": ""
+   },
+   {
+    "q": "Davlat ro‘yxatidan o‘tkazilishi lozim bo‘lgan shartnoma qachondan tuzilgan hisoblanadi?",
+    "o": [
+     "Ro‘yxatga olingan paytdan",
+     "Taraflar imzolagan paytdan",
+     "Narx to‘langan paytdan",
+     "Mulk topshirilgan paytdan"
+    ],
+    "e": "Davlat ro‘yxatidan o‘tkazilishi lozim bo‘lgan shartnoma, qonunda boshqacha belgilanmagan bo‘lsa, ro‘yxatdan o‘tkazilgan paytdan tuzilgan hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Oldi-sotdi shartnomasi tuzilish paytiga ko‘ra, qoida tariqasida, qaysi turga kiradi?",
+    "o": [
+     "Konsensual bitim",
+     "Real bitim",
+     "Abstrakt bitim",
+     "Tekin bitim"
+    ],
+    "e": "Oldi-sotdi taraflar barcha muhim shartlarni kelishgan paytdan tuzilgan hisoblanadi. Tovarni topshirish esa ijro bosqichidir.",
+    "s": ""
+   },
+   {
+    "q": "Kafillik shartnomasining yozma shakliga rioya qilinmasa, qanday oqibat yuzaga keladi?",
+    "o": [
+     "Shartnoma haqiqiy emas",
+     "Faqat jarima undiriladi",
+     "Guvohlar bilan isbotlanadi",
+     "Hech qanday oqibat yo‘q"
+    ],
+    "e": "Kafillik shartnomasi uchun qonun yozma shaklni majburiy qiladi. Bu shaklga rioya qilmaslik shartnomani haqiqiy emas deb topishga olib keladi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Vazifa — hujjat",
+    "pairs": [
+     [
+      "Qarz olingani va qaytarish majburiyatini tasdiqlaydi",
+      "Tilxat"
+     ],
+     [
+      "Mol-mulk vafotdan keyin kimga o‘tishini belgilaydi",
+      "Vasiyatnoma"
+     ],
+     [
+      "Og‘zaki bitim bo‘yicha pul to‘langanini tasdiqlaydi",
+      "Kvitansiya"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyat — bitimning nazariy turi",
+    "pairs": [
+     [
+      "Kredit qaytarilishini ta’minlash uchun garov qo‘yildi",
+      "Akssessor bitim"
+     ],
+     [
+      "Ijara haqi to‘lanib, ombor bir yilga olindi",
+      "Haq evaziga bitim"
+     ],
+     [
+      "Egasi haq olmay, zalni tadbir uchun bir kunga berdi",
+      "Tekin bitim"
+     ]
+    ]
+   },
+   {
+    "title": "Bitim tushunchasi va turlari — FK moddasi",
+    "pairs": [
+     [
+      "Bitimning umumiy ta’rifi beriladi",
+      "FK 101-modda"
+     ],
+     [
+      "Bir, ikki va ko‘p tomonlama bitimlar ajratiladi",
+      "FK 102-modda"
+     ],
+     [
+      "Kechiktiruvchi va bekor qiluvchi shartlar belgilanadi",
+      "FK 104-modda"
+     ]
+    ]
+   },
+   {
+    "title": "Shartnomadagi band — u nimani ifodalaydi",
+    "pairs": [
+     [
+      "Huquqlar kelgusi yil 1-martdan vujudga keladi",
+      "Muddatli bitim"
+     ],
+     [
+      "Huquq o‘g‘il oliygohga kirsa vujudga keladi",
+      "Kechiktiruvchi shart"
+     ],
+     [
+      "Shartnoma ustaxona yopilsa o‘z kuchini yo‘qotadi",
+      "Bekor qiluvchi shart"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Konsensual shartnoma",
+    "b": "Muhim shartlar kelishilgan paytdan tuzilgan kelishuv",
+    "s": ""
+   },
+   {
+    "a": "Oddiy yozma shakl",
+    "b": "Taraflar imzolagan, notarius tasdig‘isiz hujjat",
+    "s": "FK 107-m."
+   },
+   {
+    "a": "Davlat ro‘yxati",
+    "b": "Bitim haqida vakolatli organ reyestriga yozuv kiritish",
+    "s": "FK 111-m."
+   },
+   {
+    "a": "Ko‘p tomonlama bitim",
+    "b": "Uch va undan ortiq taraf irodasining kelishuvi",
+    "s": "FK 102-m."
+   },
+   {
+    "a": "Ishonchnoma",
+    "b": "Bir shaxs boshqasiga vakillik uchun beradigan yozma vakolat",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatdagi yuridik fakt qaysi turga kiradi?",
+    "cats": [
+     "Bitim",
+     "Yuridik xatti-harakat",
+     "Ma’muriy akt",
+     "Hodisa"
+    ],
+    "cards": [
+     {
+      "t": "A. qo‘shnisiga avtomashinasini boshqarish huquqini berib, ishonchnoma yozib berdi.",
+      "c": 0,
+      "e": "Ishonchnoma vakolat berishga qaratilgan bir tomonlama irodaviy harakatdir. U aynan huquqiy oqibatni maqsad qiladi.",
+      "s": "FK 101-m."
+     },
+     {
+      "t": "B. va V. ombor ijarasi bo‘yicha barcha shartlarni kelishib, hujjatga imzo chekishdi.",
+      "c": 0,
+      "e": "Taraflar huquq va burchlarni belgilashga qaratilgan kelishuvga erishdi. Bu ikki tomonlama shartnoma.",
+      "s": "FK 101-m.; FK 102-m."
+     },
+     {
+      "t": "G. do‘kondan non olib, pulini kassada darhol to‘ladi.",
+      "c": 0,
+      "e": "Maishiy xarid ham oldi-sotdi hisoblanadi. U tuzilish paytida ijro etilgani uchun og‘zaki tuzilishi mumkin.",
+      "s": "FK 106-m."
+     },
+     {
+      "t": "D. o‘z ustaxonasida yog‘ochdan yangi stol yasadi.",
+      "c": 1,
+      "e": "Bu harakat huquqiy oqibatni maqsad qilmaydi. Biroq yangi ashyo yaratish qonunga ko‘ra yasovchiga mulk huquqini keltirib chiqaradi.",
+      "s": "FK 8-m."
+     },
+     {
+      "t": "E. rassom sifatida o‘z tashabbusi bilan yangi manzara chizib tugatdi.",
+      "c": 1,
+      "e": "Asar yaratish faktining o‘zi mualliflik huquqini vujudga keltiradi. Buning uchun irodaning huquqiy oqibatga yo‘naltirilishi talab etilmaydi.",
+      "s": "FK 8-m."
+     },
+     {
+      "t": "Tuman hokimi qarori bilan J.ga uy-joy qurish uchun yer uchastkasi ajratildi.",
+      "c": 2,
+      "e": "Davlat organi hokimiyat vakolati asosida hujjat chiqardi. U fuqarolik huquqlarini vujudga keltiradi, lekin taraflar kelishuvi hisoblanmaydi.",
+      "s": "FK 8-m."
+     },
+     {
+      "t": "Vakolatli davlat organi Z.ga faoliyat turi bo‘yicha litsenziya berish haqida qaror chiqardi.",
+      "c": 2,
+      "e": "Qaror bir tomonlama hokimiyat irodasi asosida qabul qilinadi. U fuqarolik-huquqiy kelishuv emas, davlat organi hujjatidir.",
+      "s": "FK 8-m."
+     },
+     {
+      "t": "Kuchli sel oqibatida I.ning sug‘urtalangan uyi vayron bo‘ldi.",
+      "c": 3,
+      "e": "Tabiiy ofat inson irodasiga bog‘liq emas. Ammo u sug‘urta tovonini olish huquqini keltirib chiqaradi.",
+      "s": ""
+     },
+     {
+      "t": "K.ning otasi vafot etdi va uning mol-mulki bo‘yicha meros ochildi.",
+      "c": 3,
+      "e": "Shaxsning vafoti irodadan tashqari yuz beradigan fakt bo‘lib, meros ochilishiga sabab bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "L. bilan tuzilgan ijara shartnomasida belgilangan kalendar muddat o‘tib ketdi.",
+      "c": 3,
+      "e": "Vaqtning o‘tishi irodaga bog‘liq bo‘lmagan fakt. Muddat tugashi bilan ijara munosabati to‘xtaydi.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Fuqaro o‘z harakatlari bilan bitim tuzishi uchun, avvalo, qaysi layoqatga ega bo‘lishi lozim?",
+   "o": [
+    "Huquq layoqatiga",
+    "Delikt layoqatiga",
+    "Muomala layoqatiga",
+    "Protsessual layoqatga"
+   ],
+   "c": 2,
+   "e": "Huquq layoqati barchada bor. O‘z harakatlari bilan huquq va burchlarni vujudga keltirish uchun esa muomala layoqati zarur; u bitim haqiqiyligi shartlaridan biri.",
+   "s": "FK 22-m.",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Bitim faqat fuqarolar tomonidan tuziladi; yuridik shaxslarning harakatlari bitim hisoblanmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Fuqarolik huquq va burchlarini vujudga keltirish, o‘zgartirish yoki bekor qilishga qaratilgan harakatlarni fuqarolar ham, yuridik shaxslar ham amalga oshiradi.",
+   "s": "FK 101-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagi holatlardan qaysi biri bitimda shart sifatida ko‘rsatilishi mumkin?",
+   "o": [
+    "Kelgusi yil 1-martning kelishi",
+    "Shartnoma imzolangandan 30 kun o‘tishi",
+    "Navbatdagi yangi yilning boshlanishi",
+    "Xaridorning o‘g‘li oliygohga o‘qishga kirishi"
+   ],
+   "c": 3,
+   "e": "Shart — yuz berish-bermasligi noma’lum bo‘lgan holat. Sana kelishi yoki muddat o‘tishi muqarrar, shuning uchun ular shart emas, muddat hisoblanadi.",
+   "s": "FK 104-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Bitimni davlat boshqaruvi organining ma’muriy aktidan ajratib turuvchi asosiy belgi qaysi?",
+   "o": [
+    "Bitim faqat yozma shaklda tuziladi",
+    "Ishtirokchilarning tengligi va iroda erkinligi",
+    "Bitim faqat pul bilan bog‘liq bo‘ladi",
+    "Bitimda davlat organi ishtirok eta olmaydi"
+   ],
+   "c": 1,
+   "e": "Bitim teng huquqli subyektlarning erkin irodasiga asoslanadi; ma’muriy akt esa hokimiyat va bo‘ysunuv munosabatida bir tomonlama chiqariladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Yozma bitim haqiqiy bo‘lishi uchun uning butun matni bitim tuzuvchi shaxsning o‘z qo‘li bilan yozilgan bo‘lishi shart.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Matn har qanday usulda (bosma, elektron) tayyorlanishi mumkin; muhimi — hujjatni bitim tuzuvchi shaxslar yoki ularning vakillari imzolashi.",
+   "s": "FK 107-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Majburiyatni vujudga keltirgan asos matnidan yoki mohiyatidan bevosita ko‘rinib turadigan bitimlar nazariyada qanday ataladi?",
+   "o": [
+    "Abstrakt bitimlar",
+    "Fidutsiar bitimlar",
+    "Kauzal bitimlar",
+    "Konsensual bitimlar"
+   ],
+   "c": 2,
+   "e": "Kauzal bitimda asos (kauza) aniq: masalan, oldi-sotdida narx tovar evaziga to‘lanadi. Abstrakt bitimda esa majburiyat asosdan ajralgan holda amal qiladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Bitim haqiqiy bo‘lishi uchun shaxsning ichki irodasi bilan uning tashqi ifodasi o‘rtasida qanday munosabat bo‘lishi lozim?",
+   "o": [
+    "Ular bir-biriga mos kelishi lozim",
+    "Faqat tashqi ifoda ahamiyatga ega",
+    "Faqat ichki iroda ahamiyatga ega",
+    "Ular o‘rtasidagi nomuvofiqlik ahamiyatsiz"
+   ],
+   "c": 0,
+   "e": "Iroda va uning ifodasi birligi — bitimning zarur sharti. Aldash, zo‘rlik yoki xato tufayli ular mos kelmasa, bitim haqiqiy emas deb topilishi mumkin.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Qonun hujjatlari va taraflar kelishuvi bilan yozma bitim shakliga qo‘shimcha talablar, masalan, muayyan blankada tuzish yoki muhr bilan tasdiqlash belgilanishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Yozma shakl umumiy talablardan tashqari, qonun yoki taraflar kelishuvida belgilangan qo‘shimcha rekvizitlarga ham javob berishi mumkin: blanka, muhr va hokazo.",
+   "s": "FK 107-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Merosxo‘rning notariusga merosni qabul qilish to‘g‘risida ariza berishi tomonlar soniga ko‘ra qanday bitim hisoblanadi?",
+   "o": [
+    "Ikki tomonlama bitim",
+    "Ko‘p tomonlama bitim",
+    "Bitim emas, ma’muriy harakat",
+    "Bir tomonlama bitim"
+   ],
+   "c": 3,
+   "e": "Merosni qabul qilish uchun merosxo‘rning o‘z irodasi yetarli. Notarius bitim tarafi emas, u ifodalangan irodani qabul qilib rasmiylashtiradi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Shartnoma tuzish, o‘zgartirish va bekor qilishga bitimlar to‘g‘risidagi umumiy qoidalar qo‘llaniladimi?",
+   "o": [
+    "Faqat taraflar kelishgan bo‘lsa",
+    "Ha, shartnoma bitimning bir turi",
+    "Yo‘q, faqat shartnoma qoidalari",
+    "Faqat tadbirkorlik shartnomalariga"
+   ],
+   "c": 1,
+   "e": "Shartnoma — ikki yoki undan ortiq shaxsning kelishuvi, ya’ni ikki yoki ko‘p tomonlama bitim; shu bois unga bitimlarning shakli va haqiqiyligi haqidagi qoidalar ham tatbiq etiladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "R. jiyani bilan yozma shartnoma tuzdi: «Agar sen shu yil tibbiyot institutiga o‘qishga kirsang, avtomobilimni senga hadya qilaman». Qabul imtihonlari hali boshlanmagan. Jiyan avtomobilni hoziroq topshirishni talab qilib sudga murojaat etdi. Sud qanday qaror qabul qilishi lozim?",
+   "o": [
+    "Talabni qanoatlantirish: shartnoma yozma tuzilgan",
+    "Shartnomani haqiqiy emas deb topish",
+    "Talabni rad etish: shart hali yuz bermagan",
+    "Avtomobilni sud qaroriga qadar xatlash"
+   ],
+   "c": 2,
+   "e": "Bu to‘xtatuvchi shartli bitim: jiyanning avtomobilni talab qilish huquqi u o‘qishga kirgandan keyin vujudga keladi. Hozircha talab asossiz.",
+   "s": "FK 104-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Bitim tuzishga undagan sabab (motiv), qoida tariqasida, bitimning haqiqiyligiga qanday ta’sir ko‘rsatadi?",
+   "o": [
+    "Motiv yanglish bo‘lsa, bitim o‘z-o‘zidan haqiqiy emas",
+    "Motiv matnda yozilmasa, bitim tuzilmagan",
+    "Qoida tariqasida ta’sir ko‘rsatmaydi",
+    "Motiv bitimning majburiy mazmuni hisoblanadi"
+   ],
+   "c": 2,
+   "e": "Motiv bitimdan tashqarida qoladi va odatda uning haqiqiyligiga ta’sir qilmaydi. Taraflar uni shart sifatida bitimga kiritsa, u huquqiy ahamiyat kasb etadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "To‘xtatuvchi shart bilan tuzilgan bitimda shart endi hech qachon yuz bermasligi aniq bo‘lib qolsa, qanday oqibat yuzaga keladi?",
+   "o": [
+    "Huquq va burchlar vujudga kelmaydi",
+    "Huquq va burchlar darhol vujudga keladi",
+    "Bitim muddatli bitimga aylanadi",
+    "Shartni almashtirish majburiy bo‘ladi"
+   ],
+   "c": 0,
+   "e": "To‘xtatuvchi shartda huquq va burchlar shart yuz berishiga bog‘lanadi; shart yuz bermasligi aniq bo‘lsa, ular vujudga kelmaydi va bitim kutilgan oqibatsiz qoladi.",
+   "s": "FK 104-m.",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Hadya shartnomasida faqat hadya qiluvchi zimmasida burch bo‘lgani uchun u tomonlar soniga ko‘ra bir tomonlama bitim hisoblanadi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Tomonlar soni ifodalangan irodalar soniga qarab belgilanadi: hadya ikki tarafning kelishuvini talab qiladi, shu bois u ikki tomonlama bitim, garchi majburiyat bir tomonlama bo‘lsa ham.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Z. notarial tasdiqlangan ishonchnoma yozib, unda qo‘shnisi B.ga o‘z avtomobilini bir oy ichida sotib berishni majburiyat sifatida yukladi. B. bu haqda Z. bilan hech qanday kelishuv tuzmagan. Bir oy o‘tgach, Z. avtomobil sotilmagani uchun B.dan zarar undirishni talab qildi. Talab qanday baholanadi?",
+   "o": [
+    "Asosli: ishonchnoma notarial tasdiqlangan",
+    "Asossiz: B. bilan kelishuv bo‘lmagan",
+    "Asosli: ishonchnoma bir tomonlama bitim",
+    "Qisman asosli: B. qo‘shni sifatida xabardor"
+   ],
+   "c": 1,
+   "e": "Bir tomonlama bitim uni tuzgan shaxsga majburiyat yuklaydi; boshqa shaxslarga esa faqat qonunda yoki ular bilan kelishuvda nazarda tutilgan hollarda. B.da majburiyat yo‘q.",
+   "s": "FK 103-m.",
+   "l": 3
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "5-bob. Ko‘za ortidagi imzolar zanjiri (davomi)",
+  "intro": "Vasiyatnomada oilada hech kim tanimaydigan Ulug‘bek Sobirov degan kishining ismi yozilgan edi. N.Q.ning rangi oqarib ketdi: «Bobom bunday qog‘ozni hech qachon yozmagan!» B.T. ko‘zoynagini taqib, hujjatning sanasi va tasdiq yozuviga uzoq tikilib qoldi. Ayni paytda J.K. o‘z kanalida «Bozorchi» ko‘zalari meros mojarosiga aralashgani haqida jonli efir boshlagan, S.O. esa hokimlik arxividan bobo ustaxonasiga oid qog‘ozlarni olib kelayotgan edi.",
+  "outro": "Kechasi B.T.ga noma’lum raqamdan qisqa xabar keldi: «Ulug‘bek Sobirov degan odam o‘n yil oldin vafot etgan»",
+  "qs": [
+   {
+    "q": "M.R. N.Q.ni tinchlantirdi: bobo hayotligida vasiyatnoma hech kimga huquq bermagan. Vasiyatnoma huquqiy oqibatni qachon keltirib chiqaradi?",
+    "o": [
+     "Vasiyat qiluvchi vafotidan so‘ng",
+     "Notarius tasdiqlagan kunning o‘zida",
+     "Merosxo‘r matn bilan tanishganda",
+     "Matn yozib tugatilgan zahoti"
+    ],
+    "e": "Vasiyatnoma o‘lim munosabati bilan tuziladigan bitimdir: u vasiyat qiluvchi vafot etib, meros ochilgandan keyingina merosxo‘r uchun huquq vujudga keltiradi.",
+    "s": ""
+   },
+   {
+    "q": "B.T. vasiyatnoma shaklini tekshira boshladi. Vasiyatnoma, qoida tariqasida, qanday shaklda tuzilishi lozim?",
+    "o": [
+     "Notarial tasdiqlangan yozma shaklda",
+     "Og‘zaki shaklda, ikki guvoh huzurida",
+     "Oddiy yozma shaklda, notariussiz",
+     "Konkludent harakatlar orqali ifodalab"
+    ],
+    "e": "Vasiyatnoma yozma shaklda tuzilib, notarial tasdiqlanadi; qonunda sanab o‘tilgan hollardagina boshqa shaxslar tasdig‘i notarial tasdiqqa tenglashtiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Vasiyatnoma bobo davolangan shifoxonada tuzilib, bosh shifokor tomonidan tasdiqlangani ma’lum bo‘ldi. M.R. qanday xulosa qildi?",
+    "o": [
+     "U notarial tasdiqlanganiga tenglashtiriladi",
+     "Shakl buzilgani uchun u o‘z-o‘zidan haqiqiy emas",
+     "U faqat oddiy yozma bitim kuchiga ega",
+     "Uni hokimlik tasdiqlasagina kuchga kiradi"
+    ],
+    "e": "Statsionar davolash muassasasining bosh shifokori tasdiqlagan vasiyatnoma qonunda notarial tasdiqlangan vasiyatnomaga tenglashtiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Ulug‘bek aka nomidan shahar notariusiga merosni qabul qilish to‘g‘risida ariza topshirilgan. B.T. bu harakatni qanday baholadi?",
+    "o": [
+     "Bir tomonlama bitim",
+     "Ikki tomonlama bitim — shartnoma",
+     "Yuridik xatti-harakat",
+     "Ma’muriy hujjat"
+    ],
+    "e": "Merosni qabul qilish faqat merosxo‘rning irodasi bilan amalga oshadi va unga huquq vujudga keltiradi, shu bois u bir tomonlama bitim hisoblanadi.",
+    "s": "FK 102-m."
+   },
+   {
+    "q": "S.O. bobo ustaxonasiga yer ajratilgani haqidagi hokim qarorini olib keldi. J.K. uni ham «bitim» deb atadi. M.R. nega bu fikrga qo‘shilmadi?",
+    "o": [
+     "Qaror hokimiyat vakolati asosidagi ma’muriy akt",
+     "Qaror og‘zaki emas, yozma shaklda chiqarilgan",
+     "Qaror notarius tomonidan tasdiqlanmagan",
+     "Qaror fuqaroga hech qanday huquq bermaydi"
+    ],
+    "e": "Bitim — fuqarolar va yuridik shaxslarning fuqarolik huquq va burchlarini belgilashga qaratilgan harakati; hokim qarori esa hokimiyat vakolatiga asoslangan ma’muriy akt.",
+    "s": "FK 101-m."
+   },
+   {
+    "q": "Tergov chog‘ida D.A. ombor mudiriga bergan ishonchnomani bekor qildi. M.R. bu harakatni ham bitim deb hisobladi. Nima uchun?",
+    "o": [
+     "U fuqarolik huquqlarini bekor qilishga qaratilgan",
+     "U faqat notarius huzurida bajarilgan",
+     "U ikki tarafning kelishuvi bilan tuzilgan",
+     "U har doim yozma shaklni talab etadi"
+    ],
+    "e": "Bitim huquq va burchlarni vujudga keltirishgagina emas, ularni o‘zgartirish yoki bekor qilishga qaratilgan harakat hamdir; ishonchnomani bekor qilish shunday bitim.",
+    "s": "FK 101-m."
+   },
+   {
+    "q": "J.K. efirda: «Har qanday bitim — bu shartnoma», dedi. M.R.ning izohida qaysi fikr to‘g‘ri?",
+    "o": [
+     "Har shartnoma bitim, ammo har bitim shartnoma emas",
+     "Har bitim shartnoma, ammo har shartnoma bitim emas",
+     "Bitim va shartnoma — aynan bir xil tushuncha",
+     "Shartnoma bitim turlari qatoriga kirmaydi"
+    ],
+    "e": "Ikki va ko‘p tomonlama bitimlar shartnoma hisoblanadi; vasiyatnoma, ishonchnoma kabi bir tomonlama bitimlar esa shartnoma emas.",
+    "s": "FK 102-m."
+   },
+   {
+    "q": "D.A. platformada e’lon berdi: «Ro‘yxatdagi barcha kulollar ko‘zalarini faqat «Bozorchi»ga sotishi shart». N.Q. rozilik bermagan. E’lon unga majburiyat yuklaydimi?",
+    "o": [
+     "Yo‘q, faqat qonun yoki kelishuv asosida",
+     "Ha, bir tomonlama bitim hammaga majburiy",
+     "Ha, e’lon platformada joylangani uchun",
+     "Ha, agar N.Q. e’londan xabardor bo‘lsa"
+    ],
+    "e": "Bir tomonlama bitim uni tuzgan shaxsga majburiyat yuklaydi; boshqa shaxslarga esa faqat qonunda yoki ular bilan kelishuvda nazarda tutilgan hollarda.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. va D.A. yozma shartnomada «har bir ilova muhr bilan tasdiqlanadi» deb kelishgan. Taraflar yozma shaklga bunday talab qo‘yishga haqlimi?",
+    "o": [
+     "Ha, kelishuv bilan qo‘shimcha talab qo‘yish mumkin",
+     "Yo‘q, bunday talabni faqat qonun belgilaydi",
+     "Yo‘q, muhr faqat notarial bitimda qo‘llanadi",
+     "Ha, lekin bitim davlat ro‘yxatidan o‘tsagina"
+    ],
+    "e": "Qonun va taraflar kelishuvi yozma bitimga qo‘shimcha talablar — muayyan blankada tuzish, muhr bilan tasdiqlash kabilarni belgilashi mumkin.",
+    "s": "FK 107-m."
+   },
+   {
+    "q": "N.Q. bobosidan qolgan boshqa bir ko‘zani shahar muzeyiga hadya qildi. J.K.: «Majburiyat faqat N.Q.da, demak bu bir tomonlama bitim», dedi. M.R. qanday tuzatdi?",
+    "o": [
+     "Bitim ikki tomonlama, shartnoma esa bir tomonlama",
+     "Bu, haqiqatan, bir tomonlama bitim",
+     "Bu muzey ishtirokidagi ko‘p tomonlama bitim",
+     "Bu bitim emas, yuridik xatti-harakat"
+    ],
+    "e": "Hadya ikki taraf kelishuvi bilan tuziladi, ya’ni ikki tomonlama bitim (shartnoma); majburiyat faqat hadya qiluvchida bo‘lgani uchun u bir tomonlama shartnoma.",
+    "s": ""
+   },
+   {
+    "q": "D.A. N.Q.ga bir yilga kulolchilik pechi va charxni tekin foydalanishga berdi. Qarshi taqdim mezoniga ko‘ra bu qanday bitim?",
+    "o": [
+     "Tekin bitim",
+     "Haq evaziga bitim",
+     "Abstrakt bitim",
+     "Bir tomonlama bitim"
+    ],
+    "e": "Mol-mulkdan foydalanuvchi buning evaziga hech narsa bermaydi, shu sababli bitim tekin hisoblanadi; bu uning ikki tomonlama shartnoma ekanini o‘zgartirmaydi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. va D.A. o‘rtasidagi shartnomada «narx to‘langani evaziga ko‘za topshiriladi», deb yozilgan. Asosi matndan ochiq ko‘rinadigan bunday bitim qanday ataladi?",
+    "o": [
+     "Kauzal bitim",
+     "Abstrakt bitim",
+     "Real bitim",
+     "Fidutsiar bitim"
+    ],
+    "e": "Kauzal bitimda huquqiy asos (kauza) bitimning o‘zidan ko‘rinadi va uning haqiqiyligiga ta’sir qiladi; abstrakt bitim esa asosidan ajralgan bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "S.O. olib kelgan arxivdan ma’lum bo‘ldi: bobo ustaxona binosini sotish shartnomasini imzolagan, ammo u davlat ro‘yxatidan o‘tkazilmagan. Bunday shartnoma qachon tuzilgan hisoblanadi?",
+    "o": [
+     "Davlat ro‘yxatidan o‘tkazilgan paytdan",
+     "Taraflar imzo qo‘ygan paytdan",
+     "Bino xaridorga topshirilgan paytdan",
+     "Narx to‘liq to‘langan paytdan"
+    ],
+    "e": "Davlat ro‘yxatidan o‘tkazilishi lozim bo‘lgan shartnoma, qonunda boshqacha belgilanmagan bo‘lsa, ro‘yxatdan o‘tkazilgan paytdan e’tiboran tuzilgan hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "J.K. efirda bobo bilan ko‘za savdosini og‘zaki kelishganini aytdi: yozma shakl talab etiladigan summani oldindan to‘lab, ko‘zani bir oydan so‘ng olmoqchi bo‘lgan. Sudda u qaysi dalilga tayana olmaydi?",
+    "o": [
+     "Guvohlar ko‘rsatuviga",
+     "Bank o‘tkazmasi hujjatiga",
+     "Bobo yozib bergan tilxatga",
+     "Telefondagi yozishmalarga"
+    ],
+    "e": "Oddiy yozma shaklga rioya qilinmasa, nizo chiqqanda taraf bitim va uning shartlarini guvoh ko‘rsatuvlari bilan isbotlay olmaydi, yozma va boshqa dalillar esa mumkin.",
+    "s": "FK 109-m."
+   },
+   {
+    "q": "Kun yakunida B.T. shogirdiga: «Bu ishdagi har bir chigal bitimdan boshlangan», dedi. Fuqarolik huquqida bitimlarning asosiy ahamiyati nimada?",
+    "o": [
+     "Shaxslar o‘z irodasi bilan huquq-burch belgilaydi",
+     "Davlat organlari fuqarolarga buyruq beradi",
+     "Huquqbuzarlik uchun jazo tayinlanadi",
+     "Huquqiy munosabat faqat qonundan kelib chiqadi"
+    ],
+    "e": "Bitim fuqarolik muomalasining asosiy vositasi: u orqali subyektlar o‘z xohishi bilan mulkiy va boshqa munosabatlarni vujudga keltiradi, o‘zgartiradi va bekor qiladi.",
+    "s": ""
+   }
+  ]
+ }
+}

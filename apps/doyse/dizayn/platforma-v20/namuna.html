@@ -1,0 +1,208 @@
+<!doctype html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE v20 namuna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* Palitra: to'q ko'k (ishonch, huquq) + oltin (brend sarig'i, premium) + fil suyagi (o'qish uchun yumshoq fon) */
+:root{--n:#0B1B3A;--n2:#13284F;--n3:#1C3766;--g:#F5B400;--g2:#E2A300;--gd:#B98200;--iv:#FAF7F0;--card:#fff;--t2:#46516A;--t3:#7C8598;--ln:#E5E2D8;
+ --serif:Fraunces,Georgia,serif;--f:Inter,-apple-system,system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}body{font:400 16.5px/1.6 var(--f);color:var(--n);background:var(--iv);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.w{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:12px;font:600 15px var(--f);border:0;cursor:pointer;transition:transform .18s cubic-bezier(.2,1.6,.4,1),box-shadow .2s}
+.btn:active{transform:scale(.96)}.btn.g{background:var(--g);color:var(--n);box-shadow:0 10px 24px -12px rgba(245,180,0,.8)}.btn.o{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.35)}.btn.n{background:var(--n);color:#fff}.btn.l{background:#fff;color:var(--n);box-shadow:inset 0 0 0 1.5px var(--ln)}.btn.sm{height:40px;padding:0 16px;font-size:14px}
+.kick{display:inline-flex;align-items:center;gap:10px;font:600 12.5px var(--f);letter-spacing:.14em;text-transform:uppercase;color:var(--gd)}.kick::before{content:"";width:28px;height:1.5px;background:currentColor}
+/* menyu */
+.nav{position:fixed;inset:0 0 auto;z-index:30;transition:background .3s,box-shadow .3s}.nav.s{background:rgba(11,27,58,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.nav .w{display:flex;align-items:center;gap:28px;height:68px;color:#fff}.logo{display:flex;align-items:center;gap:9px;font:800 21px var(--f);letter-spacing:-.04em}
+.nav ul{display:flex;gap:24px;list-style:none;padding:0;font:500 14.5px var(--f);color:#C3CBDB}.sp{flex:1}.burger{display:none}
+/* hero — to'q ko'k, oltin nur, 3D Doysecha */
+.hero{position:relative;overflow:hidden;padding:140px 0 110px;background:radial-gradient(60% 70% at 78% 40%,#1E3C70 0%,var(--n) 62%);color:#fff}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(30% 35% at 78% 45%,rgba(245,180,0,.28),transparent 70%);animation:glow 6s ease-in-out infinite}
+@keyframes glow{50%{opacity:.6;transform:scale(1.06)}}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 80% at 60% 40%,#000,transparent)}
+.hero .w{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}.hero .kick{color:var(--g)}
+.hero h1{font-size:clamp(34px,4.4vw,56px);line-height:1.04;margin:18px 0 18px}.hero h1 em{font-style:italic;color:var(--g)}
+.lead{font-size:18.5px;color:#C3CBDB;max-width:540px}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.trust{display:flex;gap:26px;margin-top:38px;color:#9AA6BE;font-size:14px}.trust b{display:block;font:700 26px var(--f);color:#fff}
+.stage{position:relative;justify-self:center;width:100%;max-width:480px;aspect-ratio:1;perspective:900px}
+.m3d{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .25s ease-out;animation:bob 5s ease-in-out infinite}
+.m3d img{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 40px 60px rgba(245,180,0,.25))}
+@keyframes bob{50%{translate:0 -14px}}
+.chip{position:absolute;padding:10px 14px;border-radius:14px;background:rgba(255,255,255,.08);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.14);font:600 13.5px var(--f);color:#fff;animation:bob 6s ease-in-out infinite}
+.chip small{display:block;font-weight:500;color:#9AA6BE}.c1{left:-4%;top:18%}.c2{right:-2%;top:62%;animation-delay:-2s}.c3{left:4%;bottom:6%;animation-delay:-4s}
+/* jonli ish (hero ostida suzib turadi) */
+.case{position:relative;z-index:2;max-width:860px;margin:-64px auto 0;padding:26px;border-radius:24px;background:#fff;box-shadow:0 30px 70px -30px rgba(11,27,58,.45);display:grid;grid-template-columns:1fr 150px;gap:20px}
+.case .no{font:600 12px ui-monospace,SFMono-Regular,monospace;letter-spacing:.1em;color:var(--gd)}.case h3{font-size:22px;line-height:1.3;margin:8px 0 16px}
+.op{display:grid;grid-template-columns:1fr 1fr;gap:10px}.op button{display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border:0;border-radius:14px;background:#F4F2EC;text-align:left;font:500 15px/1.3 var(--f);cursor:pointer;transition:background .2s,transform .18s cubic-bezier(.2,1.6,.4,1)}
+.op button:hover{background:#ECE8DD}.op button:active{transform:scale(.97)}.op b{display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:8px;background:var(--n);color:#fff;font:700 13px var(--f)}
+.op .ok{background:#DCF1E3;color:#14613A}.op .ok b{background:#1E8A43}.op .bad{background:#FADFDB;color:#9E2A20}.op .bad b{background:#C0362C}
+.why{display:none;margin-top:14px;padding:14px 16px;border-left:3px solid var(--g);border-radius:0 12px 12px 0;background:#FFF8E1;font-size:15px}.why.on{display:block;animation:up .4s}
+.why b{display:block;font:700 12px var(--f);letter-spacing:.1em;text-transform:uppercase;color:var(--gd);margin-bottom:4px}
+.cm{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:8px;text-align:center}.cm img{width:140px;transition:transform .4s cubic-bezier(.2,1.5,.4,1)}.cm.pop img{transform:scale(1.08) rotate(-4deg)}
+.cm p{font:600 13.5px/1.35 var(--f);color:var(--t2)}@keyframes up{from{opacity:0;transform:translateY(6px)}}
+/* bo'limlar */
+section.s{padding:110px 0 0}.s h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1;margin-top:12px}.sub{color:var(--t2);margin-top:12px;max-width:600px;font-size:17.5px}
+/* vositalar */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px;perspective:1000px}
+.tool{position:relative;overflow:hidden;display:flex;flex-direction:column;min-height:340px;padding:24px;border-radius:24px;background:var(--card);box-shadow:0 0 0 1px var(--ln);transition:transform .25s ease-out,box-shadow .25s}
+.tool:hover{box-shadow:0 0 0 1px var(--ln),0 24px 50px -28px rgba(11,27,58,.45)}
+.tool .ix{display:grid;place-items:center;width:52px;height:52px;border-radius:14px;background:var(--n);color:var(--g)}.tool .ix svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tool h3{font-size:22px;margin:18px 0 8px}.tool p{color:var(--t2);font-size:15px}.tool .pv{margin-top:auto;padding:14px;border-radius:14px;background:#F6F4EE;font-size:12.5px}
+.pv b{display:block;font:600 13px/1.35 var(--f);margin-bottom:6px}.pv i{display:block;font-style:normal;padding:6px 9px;margin-top:4px;border-radius:8px;background:#fff}.pv i.ok{background:#DCF1E3;color:#14613A}
+.ln{height:7px;border-radius:9px;background:#E6E2D7;margin-top:7px}.ln.s{width:60%}.rw{display:flex;justify-content:space-between;font-weight:700}
+.tool .go{margin-top:16px;font:600 14.5px var(--f);color:var(--gd)}
+/* skroll hikoya — papka ochiladi, varaqlar chiqadi */
+.story{height:300vh;margin-top:110px;background:var(--n);color:#fff}
+.stk{position:sticky;top:0;height:100vh;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;max-width:1160px;margin:0 auto;padding:0 24px}
+.stx .kick{color:var(--g)}.stx h2{font-size:clamp(30px,3.6vw,46px);line-height:1.1;margin:12px 0 26px}
+.stp{display:grid;gap:12px}.stp div{display:grid;grid-template-columns:44px 1fr;gap:4px 14px;padding:16px;border-radius:16px;opacity:.35;transition:opacity .4s,background .4s}
+.stp div.on{opacity:1;background:rgba(255,255,255,.06)}.stp em{grid-row:span 2;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--g);color:var(--n);font:800 16px var(--f);font-style:normal}
+.stp b{font:700 18px var(--f)}.stp span{color:#9AA6BE;font-size:15px}
+.fold{position:relative;justify-self:center;width:min(400px,90%);aspect-ratio:1.15;margin-top:18vh}
+.fb{position:absolute;inset:18% 0 0;border-radius:22px;background:linear-gradient(160deg,#F7C334,#E2A300)}.fb::before{content:"";position:absolute;left:0;top:-14%;width:42%;height:18%;border-radius:16px 16px 0 0;background:#E2A300}
+.sh{position:absolute;left:10%;right:10%;top:22%;height:56%;padding:18px;border-radius:14px;background:#FFFDF7;color:var(--n);box-shadow:0 18px 40px -20px rgba(0,0,0,.6);font-size:13.5px;
+ transform:translateY(calc((1 - var(--k,0)) * 0px - var(--k,0) * var(--dy))) rotate(calc(var(--k,0) * var(--rot)));transition:transform .15s linear}
+.sh small{font:700 11px var(--f);letter-spacing:.12em;text-transform:uppercase;color:var(--gd)}.sh b{display:block;font:600 16px/1.35 var(--serif);margin:6px 0}
+.s1{--dy:105%;--rot:-7deg;z-index:1}.s2{--dy:66%;--rot:5deg;z-index:2}.s3{--dy:27%;--rot:-3deg;z-index:3}
+.ff{position:absolute;inset:34% 0 0;border-radius:22px;background:linear-gradient(170deg,#FFD24A,#F5B400 60%,#E2A300);z-index:4;transform-origin:50% 100%;transform:rotateX(calc(var(--o,0) * 38deg));box-shadow:0 -10px 30px -10px rgba(0,0,0,.35)}
+.ff::after{content:"DOYSE";position:absolute;left:24px;bottom:22px;font:800 22px var(--f);letter-spacing:.1em;color:rgba(11,27,58,.5)}
+/* reja */
+.plan{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding:48px;border-radius:32px;background:linear-gradient(135deg,var(--n),var(--n3));color:#fff}
+.plan .kick{color:var(--g)}.plan h2{color:#fff}.plan .sub{color:#C3CBDB}.plan img{width:100%;max-width:300px;justify-self:center;mix-blend-mode:lighten}
+.qs{display:flex;gap:8px;margin-top:22px}.qs i{width:44px;height:8px;border-radius:9px;background:rgba(255,255,255,.18)}.qs i.f{background:var(--g)}
+/* telefon */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.phone{justify-self:center;width:290px;height:600px;padding:12px;border-radius:46px;background:var(--n);box-shadow:0 40px 80px -40px rgba(11,27,58,.7);transform:rotate(-4deg)}
+.phone .scr{position:relative;width:100%;height:100%;border-radius:36px;overflow:hidden;background:#FFFBF2}.phone img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .6s}.phone img.on{opacity:1}
+.li{list-style:none;padding:0;margin-top:26px;display:grid;gap:14px}.li li{display:flex;gap:14px;align-items:flex-start;font-size:16.5px;color:var(--t2)}.li li::before{content:"✓";display:grid;place-items:center;flex:none;width:28px;height:28px;border-radius:50%;background:var(--n);color:var(--g);font:800 14px var(--f)}
+/* raqamlar */
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}.num{padding:28px 24px;border-radius:24px;background:#fff;box-shadow:0 0 0 1px var(--ln)}
+.num b{display:block;font:600 52px/1 var(--serif);letter-spacing:-.03em;color:var(--n)}.num b sup{font-size:24px;color:var(--g2)}.num span{display:block;margin-top:10px;color:var(--t2)}
+/* yig'iladigan */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px}.acc{margin-top:26px;border-top:1px solid var(--ln)}details{border-bottom:1px solid var(--ln)}
+summary{list-style:none;display:flex;align-items:center;gap:14px;padding:20px 2px;cursor:pointer;font:600 17px var(--f)}summary::-webkit-details-marker{display:none}
+summary .ic{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;flex:none;background:var(--n);color:var(--g);font:700 13px var(--f)}summary small{display:block;font:500 13.5px var(--f);color:var(--t3)}
+summary::after{content:"+";margin-left:auto;font:400 26px var(--f);color:var(--gd);transition:transform .25s}details[open] summary::after{transform:rotate(45deg)}
+.dc{padding:0 2px 20px 54px;color:var(--t2);font-size:15.5px}.dc ol{padding-left:18px}.dc li{margin:4px 0}.soon summary{color:var(--t3)}
+/* chaqiruv */
+.cta{position:relative;overflow:hidden;margin:110px 0 80px;padding:56px;border-radius:32px;background:var(--n);color:#fff;display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.cta::before{content:"";position:absolute;right:-10%;top:-40%;width:60%;height:180%;background:radial-gradient(closest-side,rgba(245,180,0,.3),transparent)}
+.cta h2{color:#fff;font-size:clamp(28px,3.4vw,42px)}.cta p{color:#C3CBDB;margin-top:8px}.cta .btn{position:relative}
+footer{padding:30px 0 50px;color:var(--t3);font-size:14px;border-top:1px solid var(--ln)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+@media (max-width:900px){.w,.stk{padding:0 16px}.nav ul,.nav .btn.o{display:none}.burger{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.3)}
+ .hero{padding:96px 0 90px}.hero .w{grid-template-columns:1fr;gap:10px}.stage{max-width:280px;order:-1}.chip{display:none}.lead{font-size:16.5px}.trust{gap:18px}
+ .case{grid-template-columns:1fr;margin:-50px 16px 0;padding:18px}.cm{flex-direction:row;text-align:left}.cm img{width:70px}.op{grid-template-columns:1fr}
+ section.s{padding-top:72px}.tools{grid-template-columns:1fr 1fr;gap:10px}.tool{min-height:0;padding:16px}.tool h3{font-size:18px}.tool p{font-size:13.5px}
+ .stk{grid-template-columns:1fr;align-content:center;gap:12px}.fold{width:min(260px,70%);order:-1}.stp div{padding:10px}.stx h2{margin-bottom:12px}
+ .plan,.how,.two{grid-template-columns:1fr;gap:24px}.plan{padding:26px}.plan img{max-width:180px}.phone{width:230px;height:470px}
+ .nums{grid-template-columns:1fr 1fr;gap:10px}.num{padding:18px}.num b{font-size:40px}.cta{grid-template-columns:1fr;padding:28px}.dc{padding-left:2px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.rv{opacity:1;transform:none}}
+</style></head>
+<body>
+<header class="nav" id="nav"><div class="w">
+ <a class="logo" href="#"><svg width="30" height="26" viewBox="0 0 58 50"><path d="M2 8a6 6 0 0 1 6-6h14l6 6h22a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H8a6 6 0 0 1-6-6z" fill="#F5B400"/><path d="M2 18h54" stroke="#D99A00" stroke-width="3"/></svg>Doyse</a>
+ <ul><li>Doyselar</li><li>Mashqlar</li><li>A+ sertifikat</li><li>Ustozlar uchun</li></ul><span class="sp"></span>
+ <a class="btn o sm" href="#">Kirish</a><a class="btn g sm" href="#">Boshlash</a><span class="burger">☰</span>
+</div></header>
+
+<section class="hero"><div class="grid"></div><div class="w">
+ <div>
+  <span class="kick">Huquqiy ta'lim platformasi</span>
+  <h1>Huquqiy bilimni <em>amaliy holatlar</em> orqali mustahkamlang</h1>
+  <p class="lead">Har bir doyse — real huquqiy vaziyat, aniq savol va me'yoriy asos. Nazariyani amaliyot bilan bog'lang.</p>
+  <div class="acts"><a class="btn g" href="#">Men talabaman</a><a class="btn o" href="#">Men o'qituvchiman</a></div>
+  <div class="trust"><div><b data-n="30">0</b>ochiq doyse</div><div><b data-n="68">0</b>mashq</div><div><b data-n="8">0</b>fan rejada</div></div>
+ </div>
+ <div class="stage" id="stage"><div class="m3d" id="m3d"><img src="../../site/oyin/v17/d-sariq-t.webp" alt="Doysecha"></div>
+  <span class="chip c1">JK 73-modda<small>me'yoriy asos</small></span><span class="chip c2">✓ To'g'ri javob<small>+10 XP</small></span><span class="chip c3">Doyse № 01<small>Jinoyat huquqi</small></span></div>
+</div></section>
+
+<div class="w"><div class="case rv" id="case">
+ <div><span class="no">HOLAT № 298 · JINOYAT HUQUQI</span>
+  <h3>Uncha og'ir bo'lmagan jinoyatda shartli ozod qilish uchun jazoning qancha qismi o'talishi kerak?</h3>
+  <div class="op" id="op"><button data-c="1"><b>A</b>Kamida 1/3</button><button><b>B</b>Kamida 1/2</button><button><b>C</b>Kamida 1/4</button><button><b>D</b>Kamida 3/4</button></div>
+  <div class="why" id="why"><b>Me'yoriy asos</b>JK 73-moddasi 3-qismi «a» bandi: ijtimoiy xavfi katta bo'lmagan yoki uncha og'ir bo'lmagan jinoyatda — jazoning kamida uchdan bir qismi.</div></div>
+ <div class="cm" id="cm"><img src="../../site/oyin/v17/doysecha-a.webp" alt=""><p id="cmt">Javobingizni tanlang.</p></div>
+</div></div>
+
+<section class="s"><div class="w">
+ <span class="kick rv">O'quv vositalari</span><h2 class="rv">Bilimni egallash, mustahkamlash va baholash</h2><p class="sub rv">To'rt yo'nalish — bir maqsad: imtihonda va amaliyotda ishonch.</p>
+ <div class="tools">
+  <a class="tool rv" href="#"><span class="ix"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><h3>Holat tahlili</h3><p>Real vaziyat asosida savol va asoslangan tushuntirish.</p>
+   <div class="pv"><b>Shaxs do'kondan telefonni yashirincha olib chiqdi. Qilmish qanday baholanadi?</b><i>Talonchilik</i><i class="ok">O'g'irlik ✓</i></div><span class="go">Boshlash →</span></a>
+  <a class="tool rv" href="#"><span class="ix"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h6"/></svg></span><h3>Mashqlar</h3><p>Viktorina, tasnif va xotira — takroriy mashg'ulotlar.</p>
+   <div class="pv"><div class="rw"><span>Viktorina</span><span>10 savol</span></div><div class="ln"></div><div class="ln s"></div></div><span class="go">Mashq qilish →</span></a>
+  <a class="tool rv" href="#"><span class="ix"><svg viewBox="0 0 24 24"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 8h6M9 12h6"/></svg></span><h3>Konspekt</h3><p>Mavzu bo'yicha qisqa nazariy sharh va manbalar.</p>
+   <div class="pv"><b>Jinoyat qonunchiligining vazifalari</b><div class="ln"></div><div class="ln"></div><div class="ln s"></div></div><span class="go">O'qish →</span></a>
+  <a class="tool rv" href="#"><span class="ix"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg></span><h3>A+ sertifikat</h3><p>Milliy sertifikat imtihoniga tizimli tayyorgarlik.</p>
+   <div class="pv"><div class="rw"><span>Sinov testi</span><span>30 savol</span></div><div class="ln"></div><div class="ln s"></div></div><span class="go">Batafsil →</span></a>
+ </div>
+</div></section>
+
+<section class="story" id="story"><div class="stk">
+ <div class="stx"><span class="kick">Doyse qanday tuzilgan</span><h2>Har bir ish — uch qatlamli tahlil</h2>
+  <div class="stp" id="stp"><div data-i="0"><em>1</em><b>Fabula</b><span>Ishning holatlari: kim, qachon, qanday harakat qildi.</span></div>
+   <div data-i="1"><em>2</em><b>Huquqiy masala</b><span>Aniq savol: qilmish qanday baholanadi?</span></div>
+   <div data-i="2"><em>3</em><b>Me'yoriy asos</b><span>Modda, sharh va to'g'ri javobning asoslanishi.</span></div></div></div>
+ <div class="fold" id="fold"><div class="fb"></div>
+  <div class="sh s3"><small>3 · Me'yoriy asos</small><b>JK 169-moddasi — o'g'irlik</b>Boshqa shaxsning mulkini yashirin talon-taroj qilish.</div>
+  <div class="sh s2"><small>2 · Huquqiy masala</small><b>Qilmish qanday baholanadi?</b>O'g'irlikmi yoki talonchilikmi?</div>
+  <div class="sh s1"><small>1 · Fabula</small><b>Do'kondagi voqea</b>Fuqaro A. sotuvchi ko'rmagan paytda telefonni cho'ntagiga solib chiqib ketdi.</div>
+  <div class="ff"></div></div>
+</div></section>
+
+<section class="s"><div class="w"><div class="plan rv">
+ <div><span class="kick">Diagnostik test</span><h2>Bilim darajangizni aniqlang</h2><p class="sub">Besh savollik test natijasiga ko'ra shaxsiy o'quv rejasi tuziladi: avval qaysi mavzularni o'rganish kerakligini ko'rasiz.</p>
+  <div class="qs"><i class="f"></i><i class="f"></i><i></i><i></i><i></i></div><div class="acts"><a class="btn g" href="#">Testni boshlash</a></div></div>
+ <img src="../../site/oyin/v17/d-sariq-t.webp" alt="">
+</div></div></section>
+
+<section class="s"><div class="w how">
+ <div class="phone"><div class="scr"><img class="on" src="../../site/oyin/v19/ek1.webp" alt=""><img src="../../site/oyin/v19/ek2.webp" alt=""><img src="../../site/oyin/v19/ek3.webp" alt=""></div></div>
+ <div><span class="kick rv">Yagona akkaunt</span><h2 class="rv">Telegram va veb-saytda bir xil natija</h2><p class="sub rv">Telegram orqali bir marta kiring — seriya, ball va reyting ikkala joyda saqlanadi.</p>
+  <ul class="li rv"><li>Kirish uchun alohida parol kerak emas</li><li>Natijalar va o'quv rejasi sinxronlanadi</li><li>O'qituvchi guruh natijalarini kuzatib boradi</li></ul></div>
+</div></section>
+
+<section class="s"><div class="w">
+ <span class="kick rv">Platforma raqamlarda</span><h2 class="rv">Tizimli o'quv dasturi</h2>
+ <div class="nums"><div class="num rv"><b data-n="30">0</b><span>ochiq doyse — 2 fan bo'yicha</span></div><div class="num rv"><b data-n="68">0</b><span>mashq: viktorina, tasnif, xotira</span></div><div class="num rv"><b data-n="6">0</b><span>bo'lim — har biri 5 doysedan</span></div><div class="num rv"><b data-n="8">0</b><span>fan — o'quv rejasida</span></div></div>
+</div></section>
+
+<section class="s"><div class="w two">
+ <div><span class="kick rv">Fanlar</span><h2 class="rv">O'quv dasturi</h2>
+  <div class="acc"><details><summary><span class="ic">JH</span><span>Jinoyat huquqi<small>15 doyse · 3 bo'lim</small></span></summary><div class="dc"><ol><li>Jinoyat qonunchiligining vazifalari va prinsiplari</li><li>Jinoyat qonunining vaqt va hudud bo'yicha amal qilishi</li><li>Jinoyat tushunchasi va tasnifi</li><li>…</li></ol></div></details>
+   <details><summary><span class="ic">DH</span><span>Davlat va huquq nazariyasi<small>15 doyse · 3 bo'lim</small></span></summary><div class="dc">Mavzular ro'yxati…</div></details>
+   <details class="soon"><summary><span class="ic">+6</span><span>Tayyorlanmoqda<small>Konstitutsiyaviy, Fuqarolik, Xalqaro, Moliya, Mulk, Mehnat huquqi</small></span></summary></details></div></div>
+ <div><span class="kick rv">Savollar</span><h2 class="rv">Ko'p beriladigan savollar</h2>
+  <div class="acc"><details><summary>DOYSE nima?</summary><div class="dc">«Dosye» — ish papkasi. Har bir doyse real huquqiy holatni, savolni va me'yoriy asosni o'z ichiga oladi.</div></details>
+   <details><summary>Platforma bepulmi?</summary><div class="dc">Asosiy doyselar bepul. Premium tarif qo'shimcha imkoniyatlar beradi.</div></details>
+   <details><summary>O'qituvchilar uchun qanday imkoniyatlar bor?</summary><div class="dc">Interaktiv doska, guruh jurnali, ma'ruza rejimi va masofaviy mashg'ulotlar.</div></details></div></div>
+</div></section>
+
+<div class="w"><div class="cta rv"><div><h2>O'qishni bugun boshlang</h2><p>Ro'yxatdan o'tish talab etilmaydi — birinchi doyseni hoziroq oching.</p></div><a class="btn g" href="#">Birinchi doyse</a></div></div>
+<footer><div class="w">© DOYSE · doyse.uz</div></footer>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+addEventListener('scroll',()=>$('#nav').classList.toggle('s',scrollY>40),{passive:true});
+// 3D Doysecha sichqonchaga qarab buriladi
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;$('#m3d').style.transform=`rotateY(${x*22}deg) rotateX(${-y*14}deg)`},{passive:true});
+// jonli ish
+const cmt=$('#cmt'),img=$('#cm img');let tried=false;
+$('#op').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const ok=!!b.dataset.c;
+ if(!ok&&!tried){tried=true;b.classList.add('bad');b.disabled=true;cmt.textContent='Diqqat bilan qayta o‘qing: JK 73-moddasiga qarang.';return}
+ $$('#op button').forEach(x=>{x.disabled=true});b.classList.add(ok?'ok':'bad');$('#op [data-c]').classList.add('ok');$('#why').classList.add('on');
+ cmt.textContent=ok?'To‘g‘ri. Asosini quyida ko‘ring.':'Javob noto‘g‘ri. Me’yoriy asos bilan tanishing.';$('#cm').classList.add('pop');setTimeout(()=>$('#cm').classList.remove('pop'),400)});
+// raqamlar sanaladi + paydo bo'lish
+const cnt=el=>{const n=+el.dataset.n,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200);el.textContent=Math.round(n*(1-(1-k)**3));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(!x.isIntersecting)return;x.target.classList.add('in');x.target.querySelectorAll?.('[data-n]').forEach(cnt);if(x.target.dataset?.n)cnt(x.target);io.unobserve(x.target)}),{threshold:.2});
+$$('.rv,.trust b').forEach(e=>io.observe(e));
+// skroll hikoya: papka ochiladi, varaqlar navbat bilan chiqadi
+const st=$('#story'),fold=$('#fold'),steps=$$('#stp div'),sh=[$('.s1'),$('.s2'),$('.s3')];
+const story=()=>{const r=st.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight)));fold.style.setProperty('--o',Math.min(1,p*4));
+ sh.forEach((s,i)=>s.style.setProperty('--k',Math.min(1,Math.max(0,(p-.12-i*.26)/.22))));const a=Math.min(2,Math.floor(Math.max(0,p-.08)/.3));steps.forEach((d,i)=>d.classList.toggle('on',i===a))};
+addEventListener('scroll',story,{passive:true});story();
+// telefon ekranlari almashadi
+let pi=0;setInterval(()=>{const im=$$('.phone img');im[pi].classList.remove('on');pi=(pi+1)%im.length;im[pi].classList.add('on')},2600);
+</script>
+</body></html>

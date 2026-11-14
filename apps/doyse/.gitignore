@@ -1,0 +1,22 @@
+wrangler.v31.toml
+.wrangler/
+node_modules
+.env
+quiz/darslik/node_modules/
+quiz/darslik/text/
+quiz/darslik/*.log
+quiz/darslik/namuna_v1/
+test/_*.log
+# yakuniy namuna suratlari va lokal demo tokeni (14.10)
+dizayn/yakuniy/
+test/_demo.json
+# maxfiy kalitlar — gitga kirmaydi (14.10)
+.dev.vars
+.env*
+.wshim/
+test/.natija.txt
+site/video/*.mp4
+!site/video/*-boshi.mp4
+# maxfiy hujjatlar (muhr, imzo, rekvizit) va talabalar ro'yxati — gitga kirmaydi (11.11); nusxa: DOYSE/ZAXIRA/
+payme-integratsiya/
+scripts/v31_jurnal_names.json

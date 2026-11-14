@@ -1,0 +1,890 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif, 1-karta: Konstitutsiyaviy sudning vazirlik buyrug‘ini tekshirishi Konstitutsiyada aniq tasdiqlanmagan. Shu sabab «vazirlik buyrug‘i» o‘rniga «hukumat qarori» yozildi. 2) tasnif, 6-karta: ijtimoiy davlat va fuqarolik jamiyati qurish «niyati» 1-moddada emas, muqaddimada bayon qilingan. Karta matni aniqlashtirildi, s «Konstitutsiya 1-m.» o‘rniga \"\" qo‘yildi (muqaddimaning modda raqami yo‘q). 3) juft, 2-to‘plam: ikkita chap qism 70 belgidan oshgan edi (75 va 73). Ular qisqartirildi: «Mustaqillik deklaratsiyasi qabul qilinib, komissiya tuzildi» va «Konstitutsiya loyihasi ikkinchi marta muhokamaga e’lon qilindi». 4) duel, 2-savol: «Tarbiyaviy funksiya» «Mafkuraviy funksiya» bilan ma’nodosh (g‘oyaviy-mafkuraviy, tarbiyaviy). U «Tashkiliy funksiya» bilan almashtirildi. 5) duel, 8-savol: «10 mingga yaqin» varianti ikkinchi bosqichdagi qo‘shimcha muhokamalardagi qariyb 10 ming taklif bilan chalkashadi va qisman to‘g‘ri bo‘lib qoladi. U «300 mingdan ortiq» bilan almashtirildi.\noyin: 1) oyin.mos: «Muqaddima» juftligi boron 10-savoli bilan bir xil faktni takrorlagan («bosib o‘tilgan yo‘l va maqsadlar bayon etilgan kirish qism»). U «Ijtimoiy shartnoma — xalq va davlat o‘rtasidagi umumiy kelishuv» bilan almashtirildi. 2) oyin.tasnif, 6-karta: matndagi «davlat mafkurasi» iborasi «Mafkuraviy funksiya» toifasini ochib qo‘ygan. Karta toifa so‘zisiz qayta yozildi; izoh mafkuraviy funksiyaga moslandi. 3) oyin.tasnif, 8-karta: «konstitutsiyaviy-huquqiy siyosatini» so‘zi «Siyosiy funksiya» toifasiga ishora qilgan. Karta «davlat boshqaruvi strategiyasini» deb qayta ifodalandi. Qolgan qismlar tekshirildi: son, uzunlik, kalitlar, modda raqamlari va s qatorlari qoidaga mos.\nquiz: mc6: savol matnida asos («1-moddasiga ko‘ra») ko‘rsatilgan edi. Qoidaga ko‘ra asos savol matniga yozilmaydi, shuning uchun stem tabiiy shaklga keltirildi. Kalit, izoh va manba qatori o‘zgarmadi. Qolgan 14 savolda kalit, izoh, manba, son (9 mc / 4 tn / 2 kz) va qiyinlik taqsimoti (5/6/4) qoidaga mos.\nsyujet: 9-savol: stemdagi «davlatning ijtimoiy burchiga mos» iborasi to‘g‘ri javobni («Ijtimoiy va dunyoviy davlat») ochib qo‘yayotgan edi. U «aholi farovonligi haqidagi g‘amxo‘rligiga mos» deb almashtirildi. 11-savol: syujet ichidagi stemdan meta-izoh «to‘qima» olib tashlandi, shunda vaziyat tabiiy o‘qiladi. Qolgan qismlar tekshirildi va o‘zgarishsiz qoldirildi: kalitlar, izohlar, manba qatorlari (154-, 27-, 28-, 1-, 42-moddalar), intro (4 gap), outro (1 gap), aniq 15 savol, e uzunligi ≤190, o‘zbek imlosi.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda Konstitutsiyaning qaysi yuridik xususiyati namoyon bo‘lmoqda?",
+     "cats": [
+      "Oliy yuridik kuch",
+      "Alohida o‘zgartirish tartibi",
+      "Ta’sis etuvchi normalar",
+      "Kelajakka yo‘naltirilganlik"
+     ],
+     "cards": [
+      {
+       "t": "Konstitutsiyaviy sud hukumat qarorining bir bandini Asosiy Qonunga zid deb topdi va bu band o‘z kuchini yo‘qotdi.",
+       "c": 0,
+       "e": "Barcha normativ hujjatlar Konstitutsiyaga muvofiq bo‘lishi shart. Unga zid norma kuchga ega bo‘lmaydi — bu Konstitutsiyaning ustuvorligidir.",
+       "s": "Konstitutsiya 15-m. 2-q."
+      },
+      {
+       "t": "Mehnat to‘g‘risidagi qonun loyihasi Asosiy Qonundagi adolatli haq olish kafolatidan past standart belgilagani uchun qayta ishlashga qaytarildi.",
+       "c": 0,
+       "e": "Qonunlar Konstitutsiyaga zid bo‘lmasligi va uning normalarini rivojlantirishi kerak. Mehnat qonunchiligi 42-moddadagi kafolatlarga tayanadi.",
+       "s": "Konstitutsiya 42-m."
+      },
+      {
+       "t": "Oddiy qonun uchun deputatlarning ko‘pchilik ovozi yetarli bo‘ldi. Asosiy Qonunga tuzatish uchun esa palatalar umumiy sonining uchdan ikki qismi talab etildi.",
+       "c": 1,
+       "e": "Konstitutsiyaga o‘zgartish palatalar umumiy sonining kamida 2/3 qismi qabul qilgan Konstitutsiyaviy qonun yoki referendum orqali kiritiladi.",
+       "s": "Konstitutsiya 154-m."
+      },
+      {
+       "t": "«Xalq davlat hokimiyatining birdan-bir manbaidir» degan qoida asosida saylanadigan vakillik organlari tizimi shakllantirildi.",
+       "c": 2,
+       "e": "Bu qoida davlat hokimiyatining vujudga kelishi uchun asos bo‘ladi. Undan boshqa normalar va munosabatlar kelib chiqadi.",
+       "s": "Konstitutsiya 7-m."
+      },
+      {
+       "t": "Hokimiyatlar bo‘linishi qoidasidan kelib chiqib, qonun chiqaruvchi, ijro etuvchi va sud organlarining alohida tizimlari tuzildi.",
+       "c": 2,
+       "e": "Hokimiyatlar bo‘linishi qoidasi davlat apparatini tashkil etishga asos bo‘ladi va shu ma’noda boshlang‘ich, ta’sis xarakteriga ega.",
+       "s": "Konstitutsiya 11-m."
+      },
+      {
+       "t": "Asosiy Qonun muqaddimasida xalqning ijtimoiy va dunyoviy davlat hamda fuqarolik jamiyati barpo etish niyati bayon qilingan.",
+       "c": 3,
+       "e": "Konstitutsiya mavjud munosabatlarni tartibga solish bilan cheklanmaydi. U kelajakda erishiladigan maqsadlarni ham belgilaydi.",
+       "s": ""
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Ta’rifni konstitutsiyaviy tushuncha bilan moslang",
+     "pairs": [
+      [
+       "Alohida tartibda qabul qilinadigan, oliy yuridik kuchga ega qonun",
+       "Formal konstitutsiya"
+      ],
+      [
+       "Davlat hokimiyatini tashkil etishning hayotda real amalga oshishi",
+       "Moddiy konstitutsiya"
+      ],
+      [
+       "Matnda e’lon qilingan, ammo amalda ijro etilmaydigan hujjat",
+       "Fiktiv konstitutsiya"
+      ],
+      [
+       "Hokimiyat cheklanganligi va qonun ustuvorligining amalda hukmronligi",
+       "Konstitutsionalizm"
+      ]
+     ],
+     "e": "Formal konstitutsiya — yuridik hujjat, moddiy konstitutsiya — uning hayotdagi ifodasi. Fiktiv konstitutsiyaning matni bor, amali yo‘q (masalan, SSSRning 1936-yilgi Konstitutsiyasi). Konstitutsionalizm esa hujjatning o‘zi emas, uning amalda hukmron bo‘lishidir.",
+     "s": ""
+    },
+    {
+     "title": "Voqeani sanasi bilan moslang",
+     "pairs": [
+      [
+       "Mustaqillik deklaratsiyasi qabul qilinib, komissiya tuzildi",
+       "1990-yil 20-iyun"
+      ],
+      [
+       "Davlat mustaqilligi asoslari to‘g‘risidagi Konstitutsiyaviy qonun",
+       "1991-yil 31-avgust"
+      ],
+      [
+       "Konstitutsiya loyihasi ikkinchi marta muhokamaga e’lon qilindi",
+       "1992-yil 21-noyabr"
+      ],
+      [
+       "Yangi tahrirdagi Konstitutsiya referendumda qabul qilindi",
+       "2023-yil 30-aprel"
+      ]
+     ],
+     "e": "Mustaqillik deklaratsiyasi qabul qilingan sessiyada 64 kishilik komissiya tuzildi. Mustaqillik to‘g‘risidagi Konstitutsiyaviy qonun birinchi Konstitutsiya uchun asos bo‘ldi. Loyiha ikki marta xalq muhokamasidan o‘tdi. Yangi tahrir esa referendum orqali qabul qilindi.",
+     "s": ""
+    }
+   ],
+   "duel": [
+    {
+     "q": "Yangi tahrirdagi O‘zbekiston Konstitutsiyasi nechta moddadan iborat?",
+     "o": [
+      "155 ta",
+      "128 ta",
+      "149 ta",
+      "146 ta"
+     ],
+     "c": 0,
+     "e": "Yangi tahrir muqaddima, 6 bo‘lim, 27 bob va 155 moddadan iborat. 1992-yilgi matnda 128 ta modda bor edi.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaning qaysi funksiyasi qonunchilikda yangi hujjatlar qabul qilinishiga turtki bo‘ladi?",
+     "o": [
+      "Yuridik funksiya",
+      "Siyosiy funksiya",
+      "Mafkuraviy funksiya",
+      "Tashkiliy funksiya"
+     ],
+     "c": 0,
+     "e": "Yuridik funksiya huquqiy tizim va tartibotga asos bo‘ladi. U ijtimoiy munosabatlarni tartibga soladi va yangi qonunlar qabul qilinishiga turtki beradi.",
+     "s": ""
+    },
+    {
+     "q": "1990-yilda tuzilgan Konstitutsiya loyihasini tayyorlash komissiyasi necha kishidan iborat edi?",
+     "o": [
+      "64 kishi",
+      "48 kishi",
+      "72 kishi",
+      "100 kishi"
+     ],
+     "c": 0,
+     "e": "Oliy Kengash sessiyasida 64 kishilik komissiya tuzildi. Uning tarkibiga deputatlar, hududlar vakillari, rahbarlar va huquqshunos olimlar kirdi.",
+     "s": ""
+    },
+    {
+     "q": "Amaldagi Konstitutsiyaga ko‘ra O‘zbekistonda o‘lim jazosi masalasi qanday hal etilgan?",
+     "o": [
+      "O‘lim jazosi taqiqlanadi",
+      "Faqat urush davrida qo‘llanadi",
+      "Faqat terrorizm uchun tayinlanadi",
+      "Vaqtinchalik moratoriy bilan to‘xtatilgan"
+     ],
+     "c": 0,
+     "e": "Yangi tahrirda yashash huquqi bilan birga o‘lim jazosi to‘g‘ridan-to‘g‘ri taqiqlandi. Insonni hayotdan hatto davlat ham mahrum eta olmaydi.",
+     "s": "Konstitutsiya 25-m."
+    },
+    {
+     "q": "Konstitutsiyaviy huquq tarkiban qaysi elementlardan tashkil topadi?",
+     "o": [
+      "Normalar, prinsiplar va institutlar",
+      "Normalar, sanksiyalar va pretsedentlar",
+      "Prinsiplar, odatlar va shartnomalar",
+      "Institutlar, organlar va lavozimlar"
+     ],
+     "c": 0,
+     "e": "Konstitutsiyaviy huquq normalar, prinsiplar va institutlardan iborat. Institutlar o‘z navbatida inson huquqlari va davlat hokimiyati guruhlariga bo‘linadi.",
+     "s": ""
+    },
+    {
+     "q": "«Parlament ikki palatadan iborat» qoidasi huquq normasi tuzilishi jihatidan nimaga misol bo‘ladi?",
+     "o": [
+      "Faqat dispozitsiyadan iborat norma",
+      "Gipoteza va sanksiyadan iborat norma",
+      "Faqat sanksiyadan iborat norma",
+      "Uch qismdan to‘liq iborat norma"
+     ],
+     "c": 0,
+     "e": "Konstitutsiyaviy normalarda ko‘pincha sanksiya ko‘rsatilmaydi. Bunday norma faqat dispozitsiyadan iborat bo‘lishi mumkin.",
+     "s": ""
+    },
+    {
+     "q": "Yangi tahrirdagi Konstitutsiyada o‘zgarishlarning 50 foizdan ortig‘i qaysi soha bilan bog‘liq?",
+     "o": [
+      "Inson huquqlari bilan bog‘liq",
+      "Saylov tizimi bilan bog‘liq",
+      "Mudofaa va xavfsizlik bilan bog‘liq",
+      "Mahalliy hokimiyat bilan bog‘liq"
+     ],
+     "c": 0,
+     "e": "Avvalgi o‘zgartirishlar asosan davlat boshqaruvi va saylov tizimiga tegishli edi. Yangi tahrirda esa o‘zgarishlarning yarmidan ko‘pi inson huquqlari kafolatlariga qaratildi.",
+     "s": ""
+    },
+    {
+     "q": "Yangi tahrir loyihasi umumxalq muhokamasining ikkinchi bosqichida qancha taklif bildirildi?",
+     "o": [
+      "150 mingdan ortiq",
+      "6 mingdan ortiq",
+      "60 mingdan ortiq",
+      "300 mingdan ortiq"
+     ],
+     "c": 0,
+     "e": "Loyihaning umumxalq muhokamasida (2022-yil 25-iyun – 1-avgust) 150 mingdan ortiq taklif tushgan; ikki bosqichda jami 220 mingdan ortiq fikr va taklif qabul qilingan.",
+     "s": ""
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "«Konstitutsiya» atamasi qaysi lotincha so‘zdan olingan?",
+     "o": [
+      "constitutio",
+      "constans",
+      "consensus",
+      "conventio"
+     ],
+     "e": "Lotincha «constitutio» so‘zi «tuzish», «belgilash», «o‘rnatish» ma’nolarini anglatadi.",
+     "s": ""
+    },
+    {
+     "q": "Yangi tahrirdagi Konstitutsiyada normalar soni nechtaga yetdi?",
+     "o": [
+      "434 ta",
+      "275 ta",
+      "155 ta",
+      "128 ta"
+     ],
+     "e": "Avvalgi matnda 275 ta norma bo‘lgan. Yangi tahrirda ularning soni 434 taga oshdi.",
+     "s": ""
+    },
+    {
+     "q": "Yangi tahrirdagi Konstitutsiya nechta bobdan iborat?",
+     "o": [
+      "27 ta",
+      "26 ta",
+      "6 ta",
+      "30 ta"
+     ],
+     "e": "Yangi tahrir muqaddima, 6 bo‘lim, 27 bob va 155 moddadan iborat. 1992-yilgi matnda 26 bob bo‘lgan.",
+     "s": ""
+    },
+    {
+     "q": "Qaysi davlat konstitutsiyasi yaxlit konstitutsiyaga misol bo‘ladi?",
+     "o": [
+      "Braziliya",
+      "Shvetsiya",
+      "Isroil",
+      "Buyuk Britaniya"
+     ],
+     "e": "Braziliya, O‘zbekiston va Rossiya konstitutsiyalari bir hujjat sifatida bir vaqtda qabul qilingan. Shvetsiya va Isroilniki noyaxlit konstitutsiya.",
+     "s": ""
+    },
+    {
+     "q": "Normativistlar Konstitutsiya mohiyatini qanday tushunadi?",
+     "o": [
+      "Oliy huquqiy normaning ifodasi",
+      "Xalq irodasi — ijtimoiy shartnoma",
+      "Sinfiy kurash mahsuli",
+      "Sud pretsedentlari yig‘indisi"
+     ],
+     "e": "Normativ huquq nazariyasi Konstitutsiyani oliy huquqiy normaning ifodasi deb biladi. Ijtimoiy shartnoma — tabiiy huquq maktabining qarashi.",
+     "s": ""
+    },
+    {
+     "q": "Aybsizlik prezumpsiyasi Konstitutsiyaning qaysi moddasida mustahkamlangan?",
+     "o": [
+      "28-modda",
+      "25-modda",
+      "27-modda",
+      "42-modda"
+     ],
+     "e": "28-modda — aybsizlik prezumpsiyasi. 25-modda — yashash huquqi, 27-modda — 48 soatlik muddat, 42-modda — mehnat huquqi.",
+     "s": ""
+    },
+    {
+     "q": "1992-yilgi Konstitutsiyani qaysi organ qabul qilgan?",
+     "o": [
+      "Oliy Kengash",
+      "Oliy Majlis",
+      "Konstitutsiyaviy komissiya",
+      "Vazirlar Mahkamasi"
+     ],
+     "e": "Konstitutsiyani Oliy Kengashning XII chaqiriq XI sessiyasida deputatlar yakdillik bilan qabul qilgan.",
+     "s": ""
+    },
+    {
+     "q": "Yangi tahrir loyihasi ikki bosqichli muhokamasida fuqarolardan jami qancha fikr va taklif qabul qilingan?",
+     "o": [
+      "220 mingdan ortiq",
+      "60 mingdan ortiq",
+      "6 mingdan ortiq",
+      "1 mingga yaqin"
+     ],
+     "e": "Konstitutsiyaviy sud xulosasiga ko‘ra ikki bosqichda 220 mingdan ortiq fikr va taklif qabul qilingan; loyiha umumxalq muhokamasining o‘zida 150 mingdan ortiq.",
+     "s": ""
+    },
+    {
+     "q": "Qaysi modda O‘zbekistonni ijtimoiy va dunyoviy davlat deb belgilaydi?",
+     "o": [
+      "1-modda",
+      "12-modda",
+      "13-modda",
+      "11-modda"
+     ],
+     "e": "1-moddaga ko‘ra O‘zbekiston boshqaruvning respublika shaklidagi suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlatdir.",
+     "s": ""
+    },
+    {
+     "q": "Konstitutsiyaning qaysi qismida bosib o‘tilgan yo‘l va asosiy maqsadlar bayon qilinadi?",
+     "o": [
+      "Muqaddimada",
+      "Birinchi bobda",
+      "Yakuniy moddada",
+      "Oxirgi bo‘limda"
+     ],
+     "e": "Muqaddima — kirish qism. Unda Konstitutsiya nima uchun qabul qilingani bayon etiladi, g‘oyalari esa keyingi normalarda rivojlanadi.",
+     "s": ""
+    }
+   ],
+   "juft": [
+    {
+     "title": "Konstitutsiya turini belgisi bilan moslang",
+     "pairs": [
+      [
+       "Oddiy qonunlar kabi o‘zgartiriladi",
+       "Yumshoq konstitutsiya"
+      ],
+      [
+       "Faqat murakkab maxsus tartibda o‘zgartiriladi",
+       "Qattiq konstitutsiya"
+      ],
+      [
+       "Turli vaqtda qabul qilingan qonunlardan iborat",
+       "Noyaxlit konstitutsiya"
+      ]
+     ]
+    },
+    {
+     "title": "Qoidani Konstitutsiya moddasi bilan moslang",
+     "pairs": [
+      [
+       "Hech qaysi mafkura davlat mafkurasi bo‘lolmaydi",
+       "12-modda"
+      ],
+      [
+       "O‘lim jazosi taqiqlanadi",
+       "25-modda"
+      ],
+      [
+       "Sud qarorisiz 48 soatdan ortiq ushlab turilmaydi",
+       "27-modda"
+      ]
+     ]
+    },
+    {
+     "title": "Konstitutsiya funksiyasini mazmuni bilan moslang",
+     "pairs": [
+      [
+       "Davlat hokimiyatini tashkil etish asoslarini o‘rnatadi",
+       "Siyosiy funksiya"
+      ],
+      [
+       "Huquq tizimi va qonunchilik uchun asos bo‘ladi",
+       "Yuridik funksiya"
+      ],
+      [
+       "Jamiyat qadriyatlarini mustahkamlab, tarbiyalaydi",
+       "Mafkuraviy funksiya"
+      ]
+     ]
+    },
+    {
+     "title": "Konstitutsiyalar turini tasnif mezoni bilan moslang",
+     "pairs": [
+      [
+       "Formal va moddiy (amaliy) konstitutsiya",
+       "Mohiyatiga ko‘ra"
+      ],
+      [
+       "G‘arb, o‘tish davri, teokratik davlatlar konstitutsiyasi",
+       "Ijtimoiy mazmuniga ko‘ra"
+      ],
+      [
+       "Yozma va yozilmagan konstitutsiya",
+       "Shakliga ko‘ra"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Konstitutsionalizm",
+     "b": "Hokimiyat cheklangan, Asosiy Qonun amalda hukmron tizim",
+     "s": ""
+    },
+    {
+     "a": "Formal konstitutsiya",
+     "b": "Alohida tartibda qabul qilinadigan, oliy kuchli Asosiy Qonun",
+     "s": ""
+    },
+    {
+     "a": "Moddiy konstitutsiya",
+     "b": "Davlat hokimiyatining hayotda real amalga oshishi",
+     "s": ""
+    },
+    {
+     "a": "Ijtimoiy shartnoma",
+     "b": "Xalq va davlat o‘rtasidagi umumiy kelishuv",
+     "s": ""
+    },
+    {
+     "a": "Konstitutsiya tuzilishi",
+     "b": "Normalarning maqsad bo‘yicha turkumlanib joylashuvi",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatda Konstitutsiyaning qaysi funksiyasi namoyon bo‘lmoqda?",
+     "cats": [
+      "Siyosiy funksiya",
+      "Mafkuraviy funksiya",
+      "Yuridik funksiya"
+     ],
+     "cards": [
+      {
+       "t": "Sudya A. nizoni hal qilishda qonun bo‘shlig‘iga duch keldi va Asosiy Qonun normasini to‘g‘ridan-to‘g‘ri qo‘lladi.",
+       "c": 2,
+       "e": "Konstitutsiya bevosita amal qiluvchi huquq manbai sifatida qo‘llanmoqda. Bu yuridik funksiyaning ko‘rinishi.",
+       "s": ""
+      },
+      {
+       "t": "Yangi tahrir asosida Oliy Majlis, Prezident va Hukumat o‘rtasida vakolatlar qayta taqsimlandi.",
+       "c": 0,
+       "e": "Davlat hokimiyatini tashkil etish asoslarini belgilash — siyosiy funksiya. Bunda tiyib turish va manfaatlar muvozanati hisobga olingan.",
+       "s": ""
+      },
+      {
+       "t": "O‘quvchilar Asosiy Qonundagi inson qadri va oila qadriyatlari ruhida tarbiyalanmoqda.",
+       "c": 1,
+       "e": "Konstitutsiyada mustahkamlangan qadriyatlar jamiyat a’zolarini tarbiyalashga xizmat qiladi. Bu mafkuraviy funksiyadir.",
+       "s": ""
+      },
+      {
+       "t": "Deputat B. munosib mehnat va adolatli haq olish huquqini batafsil tartibga soluvchi qonun loyihasini kiritdi.",
+       "c": 2,
+       "e": "Konstitutsiya qonunchilik asosi: mehnat qonunlari undagi mehnat huquqlarini rivojlantiradi.",
+       "s": "Konstitutsiya 42-m."
+      },
+      {
+       "t": "Partiyalar saylov kurashini faqat Asosiy Qonunda belgilangan qoidalar doirasida olib bormoqda.",
+       "c": 0,
+       "e": "Konstitutsiya siyosiy kuchlar o‘rtasidagi kurash qoidalarini belgilaydi va siyosiy aktorlar kelishuvini ifodalaydi.",
+       "s": ""
+      },
+      {
+       "t": "V. boshchiligidagi partiya o‘z ta’limotini hamma uchun majburiy yagona g‘oya qilishni talab qildi; jamiyatda qarashlar xilma-xilligi saqlab qolindi.",
+       "c": 1,
+       "e": "Konstitutsiya muayyan ta’limotning yakka hokimligini istisno etib, qarashlar xilma-xilligini qadriyat sifatida mustahkamlaydi. Bu mafkuraviy funksiyaning chegarasidir.",
+       "s": "Konstitutsiya 12-m."
+      },
+      {
+       "t": "Vazirlik tayyorlagan qonun loyihasi Asosiy Qonunga zid deb topilib, qayta ishlashga qaytarildi.",
+       "c": 2,
+       "e": "Qonunlar Konstitutsiyaga zid bo‘lmasligi kerak. Konstitutsiya huquq tizimining poydevori sifatida yuridik funksiyani bajarmoqda.",
+       "s": ""
+      },
+      {
+       "t": "Hukumat davlat boshqaruvi strategiyasini Asosiy Qonun g‘oyalari va tamoyillari asosida ishlab chiqdi.",
+       "c": 0,
+       "e": "Davlatning konstitutsiyaviy-huquqiy siyosati Konstitutsiya g‘oyalari va tamoyillari asosida shakllanadi. Bu siyosiy funksiyaning ifodasi.",
+       "s": ""
+      },
+      {
+       "t": "Yangi tahrir qabul qilingach, o‘nlab amaldagi qonunlarni unga moslashtirish rejasi tuzildi.",
+       "c": 2,
+       "e": "Konstitutsiya qonunchilikda yangi hujjatlar qabul qilinishi va o‘zgartirilishiga turtki beradi. Bu yuridik funksiyadir.",
+       "s": ""
+      },
+      {
+       "t": "G. fuqarolarda vatanparvarlik va qonunga hurmat hissini uyg‘otish uchun Asosiy Qonun qadriyatlarini targ‘ib qilmoqda.",
+       "c": 1,
+       "e": "Huquqiy ongni shakllantirish va qonunga hurmatni tarbiyalash Konstitutsiyaning g‘oyaviy-mafkuraviy funksiyasiga kiradi.",
+       "s": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "O‘zbekiston Respublikasi Konstitutsiyasining yangi tahriri 2023-yil 30-aprelda qanday yo‘l bilan qabul qilindi?",
+    "o": [
+     "Oliy Majlis palatalarining qo‘shma majlisida",
+     "Umumxalq referendumida",
+     "Prezident farmoni bilan tasdiqlanib",
+     "Konstitutsiyaviy sud qarori bilan"
+    ],
+    "c": 1,
+    "e": "Yangi tahrir ikki bosqichli umumxalq muhokamasidan so‘ng 2023-yil 30-aprelda o‘tkazilgan referendumda xalq ovozi bilan qabul qilingan.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyalar tasnifida AQSh Konstitutsiyasi o‘zgartirish tartibiga ko‘ra qaysi turga kiradi?",
+    "o": [
+     "Yumshoq",
+     "Muvaqqat",
+     "Noyaxlit",
+     "Qattiq"
+    ],
+    "c": 3,
+    "e": "AQSh Konstitutsiyasi murakkab maxsus tartibda o‘zgartiriladi, shu sababli O‘zbekiston Konstitutsiyasi kabi qattiq konstitutsiyalar sirasiga kiradi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "«Konstitutsiya» atamasi kelib chiqqan lotincha «constitutio» so‘zi qanday ma’noni anglatadi?",
+    "o": [
+     "Tuzish, o‘rnatish",
+     "Kelishish, bitishish",
+     "Hukm qilish, jazolash",
+     "Saylash, tanlash"
+    ],
+    "c": 0,
+    "e": "«Constitutio» — «tuzish», «belgilash», «o‘rnatish» ma’nolarini beradi; Qadimgi Rimda imperatorlarning muhim farmonlari shu nom bilan atalgan.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Yangi tahrirdagi Konstitutsiyada normalar soni avvalgi 275 tadan nechtaga yetdi?",
+    "o": [
+     "398 ta",
+     "362 ta",
+     "434 ta",
+     "512 ta"
+    ],
+    "c": 2,
+    "e": "Yangi tahrirda normalar soni 275 tadan 434 taga oshdi, moddalar soni esa 128 tadan 155 taga yetdi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Normativ huquq nazariyasi vakillari Konstitutsiya mohiyatini qanday tushunadi?",
+    "o": [
+     "Sinfiy kurashning mahsuli",
+     "Xalq irodasini ifodalovchi shartnoma",
+     "Hukmdorning shaxsiy farmoni",
+     "Oliy huquqiy normaning ifodasi"
+    ],
+    "c": 3,
+    "e": "Normativistlar Konstitutsiyani oliy huquqiy norma deb biladi; ijtimoiy shartnoma — tabiiy huquq maktabi, sinfiy kurash mahsuli — marksizm qarashi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga ko‘ra O‘zbekiston boshqaruvning qaysi shaklidagi davlat hisoblanadi?",
+    "o": [
+     "Respublika",
+     "Konstitutsiyaviy monarxiya",
+     "Parlamentar monarxiya",
+     "Mutlaq monarxiya"
+    ],
+    "c": 0,
+    "e": "1-moddaga ko‘ra O‘zbekiston boshqaruvning respublika shaklidagi suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlatdir.",
+    "s": "Konstitutsiya 1-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyaga o‘zgartish kirituvchi Konstitutsiyaviy qonun palatalar a’zolari umumiy sonining kamida qancha qismi ovozi bilan qabul qilinadi?",
+    "o": [
+     "Yarmidan ko‘prog‘i",
+     "Uchdan ikki qismi",
+     "To‘rtdan uch qismi",
+     "Beshdan uch qismi"
+    ],
+    "c": 1,
+    "e": "O‘zgartish uchun malakali ko‘pchilik — palatalar umumiy sonining kamida 2/3 qismi talab etiladi yoki referendum o‘tkaziladi; bu Konstitutsiyani qattiq qiladi.",
+    "s": "Konstitutsiya 154-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Konstitutsiyani faqat shu maqsadda tuzilgan maxsus organ qabul qilganiga qaysi davlat misol qilib keltiriladi?",
+    "o": [
+     "Rossiya",
+     "Buyuk Britaniya",
+     "Shvetsiya",
+     "Germaniya"
+    ],
+    "c": 3,
+    "e": "Germaniya Konstitutsiyasi maxsus tashkil etilgan organ tomonidan qabul qilingan; Rossiya Konstitutsiyasi esa referendum orqali qabul qilingan.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "A davlatida mukammal Konstitutsiya matni bor, ammo amalda hokimiyat cheklanmagan va suiiste’mol qilinadi. Nazariyaga ko‘ra bu davlatda nima yo‘q?",
+    "o": [
+     "Konstitutsionalizm",
+     "Formal konstitutsiya",
+     "Yozma konstitutsiya",
+     "Asosiy qonun"
+    ],
+    "c": 0,
+    "e": "Konstitutsionalizm — hokimiyatning cheklanganligi va huquqlarning real kafolatlanishi; matn bo‘lib, amalda hukmron bo‘lmasa, konstitutsiya bor, konstitutsionalizm yo‘q.",
+    "s": "",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "O‘zbekiston Konstitutsiyasi matni bir hujjat sifatida bir vaqtda qabul qilingani sababli yaxlit konstitutsiyalar qatoriga kiradi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Yaxlit konstitutsiya bir hujjat sifatida bir vaqtda qabul qilinadi; O‘zbekiston, Rossiya, Braziliya konstitutsiyalari bunga misol.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Alohida tartibda qabul qilinadigan va o‘zgartiriladigan, oliy yuridik kuchga ega qonun moddiy konstitutsiya deb ataladi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Bu formal (yuridik) konstitutsiya ta’rifi. Moddiy konstitutsiya — davlat hokimiyatini real tartibga soluvchi normalar va ularning hayotda amalga oshishi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "1992-yilgi Konstitutsiya loyihasi qabul qilinishidan oldin ikki marta umumxalq muhokamasiga qo‘yilgan.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Loyiha 1992-yil sentyabr va noyabrda ikki marta matbuotda e’lon qilinib, muhokama davomida 6 mingdan ortiq taklif bildirilgan.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Mansabdor shaxsning qonunga xilof harakati tufayli yetkazilgan zarar Konstitutsiyaga ko‘ra faqat shu shaxsning shaxsiy mablag‘idan qoplanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Yangi tahrirda davlat organlari va mansabdor shaxslarning qonunga xilof qarorlari, harakatlari yoki harakatsizligi tufayli yetkazilgan zararni davlat qoplashi kafolatlangan.",
+    "s": "Konstitutsiya 55-m. 5-q.",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "Fuqaro S. dushanba kuni soat 10:00 da ushlab turildi. Chorshanba kuni soat 14:00 bo‘ldi, biroq uni qamoqqa olish haqida sud qarori hali yo‘q. Tergovchi «ish murakkab, yana bir kun saqlaymiz» demoqda. Vaziyatga qanday baho beriladi?",
+    "o": [
+     "Tergovchi asoslab, muddatni 72 soatgacha uzaytira oladi",
+     "Prokuror yozma roziligi bilan ushlab turish davom etadi",
+     "Muddat o‘tgan, shaxs zudlik bilan ozod qilinishi lozim",
+     "Murakkab ishlarda bu muddat cheklovi amal qilmaydi"
+    ],
+    "c": 2,
+    "e": "S. 52 soatdan beri ushlab turilmoqda. Konstitutsiyaga ko‘ra shaxs sud qarorisiz 48 soatdan ortiq ushlab turilishi mumkin emas, istisno nazarda tutilmagan.",
+    "s": "Konstitutsiya 27-m.",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Qonunchilik palatasida mehnat sohasidagi qonun loyihasi muhokama qilinmoqda. Unga ish beruvchi homilador ayolni ishga olishni rad eta olishi haqida norma kiritilgan. Deputat V.: «Qonun keyinroq qabul qilinadi va maxsus normadir, demak u ustun» deydi. Qaysi baho to‘g‘ri?",
+    "o": [
+     "Masala faqat mehnat qonunchiligi doirasida hal etiladi",
+     "Qonun Konstitutsiyaga zid bo‘lmasligi kerak, norma kiritilmaydi",
+     "Keyin qabul qilingan maxsus qonun ustun turadi",
+     "Senat ma’qullasa, bunday norma kuchga kiradi"
+    ],
+    "c": 1,
+    "e": "Konstitutsiya oliy yuridik kuchga ega, qonunlar unga zid bo‘lmasligi shart. Homiladorlik sababli ishga olishni rad etish Konstitutsiyada taqiqlangan.",
+    "s": "Konstitutsiya 16-m. 2-q.; Konstitutsiya 42-m. 3-q.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "Asosiy qonun izidan",
+   "chars": [
+    {
+     "kod": "D.S.",
+     "ism": "Dilnoza Saidova",
+     "rol": "«Mezon» huquqiy klinikasi rahbari, konstitutsiyaviy huquq dotsenti"
+    },
+    {
+     "kod": "A.R.",
+     "ism": "Asror Rahimov",
+     "rol": "Uchinchi kurs talabasi, klinikaning ko‘ngilli maslahatchisi"
+    },
+    {
+     "kod": "M.Q.",
+     "ism": "Malika Qodirova",
+     "rol": "Talaba, konstitutsiyalar tarixiga qiziquvchi tadqiqotchi"
+    },
+    {
+     "kod": "B.T.",
+     "ism": "Botir To‘rayev",
+     "rol": "Mahalla faoli, klinikaning birinchi mijozi"
+    },
+    {
+     "kod": "N.X.",
+     "ism": "Nodir Xolmatov",
+     "rol": "«Yashil vodiy» MChJ direktori, bog‘ o‘rnida qurilish rejalashtirgan tadbirkor"
+    }
+   ],
+   "nom": "2-bob. Shubhali imzo",
+   "intro": "A.R. shubhali imzoni D.S.ga ko‘rsatgan tongda klinikaga B.T. hansirab kirib keldi: bog‘dagi tinch yig‘inda jiyani Sherzod ushlangan, uch kundan beri sud qarori yo‘q. Shu kuni N.X.ning advokati hokim qarori «Konstitutsiyadan ham aniqroq hujjat» ekanini matbuotga e’lon qildi. M.Q. esa arxivda 1992-yilgi Konstitutsiya muhokamasiga oid gazetalarni varaqlab, qarordagi iqtiboslarni solishtirayotgan edi. D.S. jamoaga qat’iy topshiriq berdi: har bir da’vo Asosiy qonun bilan birma-bir tekshiriladi.",
+   "outro": "Kechqurun M.Q. arxivdan topgan eski gazeta qirqimida hokim qaroridagi imzo egasining ismi butunlay boshqa lavozimda tilga olingan edi.",
+   "qs": [
+    {
+     "q": "N.X.ning advokati: «Hokim qarori aniq masalaga oid, shuning uchun Konstitutsiyadan ustun», dedi. D.S. qanday javob berdi?",
+     "o": [
+      "Konstitutsiya oliy yuridik kuchga ega, qaror unga zid bo‘lolmaydi",
+      "Maxsus hujjat har doim umumiy normadan ustun turadi",
+      "Mahalliy qaror sud tasdiqlasa, Konstitutsiyadan ustun bo‘ladi",
+      "Hokim qarori o‘z hududida Konstitutsiya bilan teng kuchga ega"
+     ],
+     "e": "Konstitutsiya oliy yuridik kuchga ega Asosiy Qonun; qonunlar va boshqa hujjatlar unga zid bo‘lmasligi, aksincha, uning normalarini rivojlantirishi kerak.",
+     "s": "Konstitutsiya 15-m. 2-q.; Konstitutsiya 16-m. 2-q."
+    },
+    {
+     "q": "N.X. Konstitutsiyaga bog‘ hududiga oid o‘zgartish kiritishni taklif qildi. A.R. Konstitutsiyaviy qonun uchun qanday ovoz zarurligini tushuntirdi?",
+     "o": [
+      "Palatalar umumiy sonining kamida uchdan ikki qismi",
+      "Majlisda hozir bo‘lganlarning oddiy ko‘pchiligi",
+      "Qonunchilik palatasi deputatlarining yarmidan ko‘pi",
+      "Senatorlarning kamida to‘rtdan uch qismi"
+     ],
+     "e": "O‘zgartish palatalar umumiy sonining kamida 2/3 qismi qabul qilgan Konstitutsiyaviy qonun yoki referendum orqali kiritiladi — shu bois Konstitutsiya «qattiq».",
+     "s": "Konstitutsiya 154-m."
+    },
+    {
+     "q": "B.T.ning jiyani Sherzod sud qarorisiz uch kun saqlab turildi. A.R. qaysi konstitutsiyaviy muddat buzilganini ko‘rsatdi?",
+     "o": [
+      "48 soatlik muddat",
+      "24 soatlik muddat",
+      "72 soatlik muddat",
+      "5 sutkalik muddat"
+     ],
+     "e": "Yangi tahrirga ko‘ra shaxs sudning qarorisiz 48 soatdan ortiq ushlab turilishi mumkin emas; uch kun saqlash bu chegarani aniq buzadi.",
+     "s": "Konstitutsiya 27-m."
+    },
+    {
+     "q": "Tergovchi Sherzodga: «Aybsizligingni o‘zing isbotlamaguningcha aybdor hisoblanasan», dedi. Bu gap qaysi prinsipga zid?",
+     "o": [
+      "Aybsizlik prezumpsiyasi",
+      "Hokimiyatlar bo‘linishi",
+      "Mafkuralar xilma-xilligi",
+      "Xalq suvereniteti"
+     ],
+     "e": "Shaxsning aybi qonunda nazarda tutilgan tartibda isbotlanmaguncha u aybsiz hisoblanadi; aybsizligini isbotlash majburiyati gumon qilinuvchiga yuklanmaydi.",
+     "s": "Konstitutsiya 28-m."
+    },
+    {
+     "q": "M.Q. arxivda 1992-yilgi Konstitutsiya loyihasi umumxalq muhokamasi yakunini topdi. O‘shanda qancha taklif tushgan?",
+     "o": [
+      "6 mingdan ortiq",
+      "60 mingdan ortiq",
+      "150 mingdan ortiq",
+      "600 ga yaqin"
+     ],
+     "e": "Birinchi Konstitutsiya loyihasi ikki marta umumxalq muhokamasiga qo‘yilgan va 6 mingdan ortiq taklif, tavsiya va mulohaza bildirilgan.",
+     "s": ""
+    },
+    {
+     "q": "M.Q. Konstitutsiya loyihasini tayyorlovchi komissiya Mustaqillik deklaratsiyasi qabul qilingan sessiyada tuzilganini aniqladi. Bu qachon bo‘lgan?",
+     "o": [
+      "1990-yil 20-iyun",
+      "1991-yil 31-avgust",
+      "1992-yil 8-dekabr",
+      "1991-yil 1-sentyabr"
+     ],
+     "e": "1990-yil 20-iyunda Oliy Kengash sessiyasida Mustaqillik deklaratsiyasi qabul qilinib, 64 kishilik Konstitutsiya loyihasini tayyorlash komissiyasi tuzilgan.",
+     "s": ""
+    },
+    {
+     "q": "N.X. press-relizida «Konstitutsiya — faqat huquqshunoslar uchun yuridik matn» deb yozdi. D.S. qaysi funksiyalarni sanab, buni rad etdi?",
+     "o": [
+      "Siyosiy, mafkuraviy va yuridik",
+      "Faqat yuridik va sud-ijro",
+      "Iqtisodiy, moliyaviy va soliq",
+      "Ma’muriy, intizomiy va jinoiy"
+     ],
+     "e": "Konstitutsiya yuridik hujjat bo‘lishi bilan birga siyosiy va mafkuraviy hujjat hamdir; shunga ko‘ra uning siyosiy, mafkuraviy va yuridik funksiyalari ajratiladi.",
+     "s": ""
+    },
+    {
+     "q": "Kuzatuvchi so‘radi: «Matn mukammal bo‘lsa-yu, amalda hokimiyat suiiste’mol qilinsa, davlatda nima yo‘q bo‘ladi?» D.S. qaysi tushunchani aytdi?",
+     "o": [
+      "Konstitutsionalizm",
+      "Formal konstitutsiya",
+      "Konstitutsiya muqaddimasi",
+      "Yumshoq konstitutsiya"
+     ],
+     "e": "Konstitutsionalizm — hokimiyat cheklangani, inson huquqlari real kafolatlangani va qonun ustuvorligi amalda hukmron bo‘lishi; matnning o‘zi bunga kafolat emas.",
+     "s": ""
+    },
+    {
+     "q": "Yig‘inda B.T. bog‘ni saqlash davlatning aholi farovonligi haqidagi g‘amxo‘rligiga mos, dedi. 2023-yilgi tahrirda muqaddima va 1-moddaga davlatning qaysi tavsifi qo‘shilgan?",
+     "o": [
+      "Ijtimoiy va dunyoviy davlat",
+      "Federativ va konfederativ davlat",
+      "Unitar va avtonom davlat",
+      "Monarxiya va respublika"
+     ],
+     "e": "Yangi tahrirda xalq maqsadlari qatoriga ijtimoiy va dunyoviy davlat qurish, fuqarolik jamiyati barpo etish qo‘shildi va bu 1-moddada ham mustahkamlandi.",
+     "s": "Konstitutsiya 1-m."
+    },
+    {
+     "q": "«Yashil vodiy» qurilishiga yollangan ishchilarga belgilangan eng kam miqdordan past haq to‘lanmoqda. A.R. qaysi huquq buzilganini aytdi?",
+     "o": [
+      "Adolatli haq olish huquqi",
+      "Murojaat qilish huquqi",
+      "Mulkka egalik qilish huquqi",
+      "Dam olish huquqi"
+     ],
+     "e": "Har kim mehnati uchun kamsitishlarsiz va belgilangan eng kam miqdordan kam bo‘lmagan tarzda adolatli haq olish huquqiga ega; bu mehnat qonunchiligi uchun asos.",
+     "s": "Konstitutsiya 42-m."
+    },
+    {
+     "q": "M.Q. «Sarvon Respublikasi»ning faqat o‘tish davriga, yangi Asosiy qonun qabul qilinguncha amal qiladigan konstitutsiyasini o‘rgandi. Bu qaysi tur?",
+     "o": [
+      "Muvaqqat konstitutsiya",
+      "Yumshoq konstitutsiya",
+      "Fiktiv konstitutsiya",
+      "Noyaxlit konstitutsiya"
+     ],
+     "e": "Amal qilish muddatiga ko‘ra konstitutsiyalar doimiy va vaqtinchalik (muvaqqat) turlarga bo‘linadi; ma’lum davr uchun qabul qilingani muvaqqat hisoblanadi.",
+     "s": ""
+    },
+    {
+     "q": "D.S. ishni ikki yo‘nalishga ajratdi: Sherzodning ushlanishi va hokim vakolatlari. Bu konstitutsiyaviy institutlarning qaysi guruhlariga mos?",
+     "o": [
+      "Inson huquqlari va davlat hokimiyati",
+      "Konstitutsiyaviy normalar va prinsiplar",
+      "Muqaddima va yakuniy qoidalar",
+      "Gipoteza va sanksiya"
+     ],
+     "e": "Konstitutsiyaviy institutlar ikki guruhga bo‘linadi: inson huquqlari instituti va davlat hokimiyati instituti; har biri yana tarkibiy institutlarga ajraladi.",
+     "s": ""
+    },
+    {
+     "q": "B.T. yig‘inda «Xalq davlat hokimiyatining birdan-bir manbaidir» degan qoidani o‘qidi. D.S. bu norma Konstitutsiyaning qaysi xususiyatini ko‘rsatishini aytdi?",
+     "o": [
+      "Ta’sis etuvchi xarakterini",
+      "Kelajakka yo‘naltirilganligini",
+      "Alohida qabul qilish tartibini",
+      "Tartibga solish doirasi kengligini"
+     ],
+     "e": "Bu qoida davlat hokimiyatining vujudga kelishiga asos bo‘ladi va boshqa normalar hamda munosabatlarni keltirib chiqaradi — Konstitutsiya normalarining ta’sis xarakteri.",
+     "s": ""
+    },
+    {
+     "q": "B.T. yangi tahrirdagi Konstitutsiya uchun referendumda ovoz berganini esladi. Bu referendum qachon o‘tgan?",
+     "o": [
+      "2023-yil 30-aprel",
+      "2023-yil 14-mart",
+      "2022-yil 24-iyun",
+      "2023-yil 10-mart"
+     ],
+     "e": "Konstitutsiyaviy qonun loyihasi umumxalq referendumiga qo‘yilib, yangi tahrirdagi Konstitutsiya 2023-yil 30-aprelda qabul qilindi.",
+     "s": ""
+    },
+    {
+     "q": "A.R. mijozlar uchun jadval tuzdi: muqaddima, 6 bo‘lim, … bob, 155 modda. Bo‘sh joyga qaysi raqam yoziladi?",
+     "o": [
+      "27",
+      "26",
+      "28",
+      "25"
+     ],
+     "e": "Yangi tahrirdagi Konstitutsiya muqaddima, 6 bo‘lim, 27 bob va 155 moddadan iborat; 1992-yilgi matnda 26 bob va 128 modda bo‘lgan.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

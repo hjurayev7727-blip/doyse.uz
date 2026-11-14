@@ -1,0 +1,375 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Darslik matniga mos, kalit to‘g‘ri, eski bankda yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "fix",
+   "why": "Savol ta’rifni deyarli so‘zma-so‘z takrorlagan edi; darslikdagi misol orqali vaziyatga aylantirildi.",
+   "fix": {
+    "q": "Normada jinoyat faqat «hurmatsizlik qilish» iborasi bilan nomlangan, uning belgilari esa ochib berilmagan. Bu dispozitsiyaning qaysi turi?",
+    "o": [
+     "Oddiy dispozitsiya",
+     "Tasvirlov dispozitsiya",
+     "Blanket dispozitsiya",
+     "Havolaki dispozitsiya"
+    ],
+    "e": "Oddiy dispozitsiyada belgilar ochilmaydi, faqat tanish nom beriladi (215-m.). Tasvirlov dispozitsiyada esa belgilar majmui sanab o‘tiladi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Oddiy dispozitsiyada jinoyat tarkibining belgilarini ifodalamasdan, jinoyatning umumeʼtirof etilgan, tanish nomi koʻrsatiladi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Blanket dispozitsiya 266-m. misolida to‘g‘ri berilgan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Grammatik xato («takrorlarni oldini olish») tuzatildi, mazmun saqlandi.",
+   "fix": {
+    "q": "Ortiqcha takrorlarning oldini olish uchun normaning mazmuni Jinoyat kodeksining o‘zidagi boshqa normaga murojaat orqali aniqlanadi. Bu qaysi dispozitsiya?",
+    "o": [
+     "Havolaki dispozitsiya",
+     "Blanket dispozitsiya",
+     "Oddiy dispozitsiya",
+     "Tasvirlov dispozitsiya"
+    ],
+    "e": "Havolaki dispozitsiya kodeksning boshqa normasiga murojaat qiladi. Blanket dispozitsiya esa boshqa huquq sohasi hujjatlariga yo‘llaydi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Havolaki dispozitsiyada ortiqcha takrorlashlarni bartaraf qilish maqsadida normaning mazmunini aniqlash uchun kodeksning boshqa bir normasiga murojaat etiladi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 4,
+   "v": "fix",
+   "why": "Savol javobni ochib qo‘ygan edi, «Murakkab dispozitsiya» darslikda yo‘q; 137-m. misoli asosida vaziyatga aylantirildi.",
+   "fix": {
+    "q": "Normada qilmish «odam o‘g‘irlash» deb nomlanadi va u boshqa moddada nazarda tutilgan alomatlar bo‘lmagan holdagina jinoyat deyiladi. Bu qaysi dispozitsiya?",
+    "o": [
+     "Aralash dispozitsiya",
+     "Havolaki dispozitsiya",
+     "Oddiy dispozitsiya",
+     "Blanket dispozitsiya"
+    ],
+    "e": "137-m. 1-q.da oddiy (nom) va havolaki (245-m.ga ishora) belgilari birga bor, shuning uchun u aralash; faqat havolaki emas.",
+    "a": "137",
+    "jk": "137-m. 1-q.",
+    "par": "1",
+    "iq": "Ushbu moddada dispozitsiyaning ham oddiy (odam oʻgʻirlash), ham havolaki (Jinoyat kodeksi 245-moddasida nazarda tutilgan alomatlar mavjud boʻlmasa) turlari mavjud",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Kalit darslikka mos, variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "fix",
+   "why": "To‘g‘ri variant eng uzun edi; savol nazariy (k=naz), a=99 asossiz qo‘yilgan edi.",
+   "fix": {
+    "q": "Sanksiyada ozodlikdan mahrum qilishning faqat yuqori chegarasi («uch yilgacha») ko‘rsatilgan. Quyi chegara qanday belgilanadi?",
+    "o": [
+     "Umumiy qismda shu jazo turi uchun belgilangan quyi chegara bilan",
+     "Sud har bir ish bo‘yicha o‘zi mustaqil belgilaydigan muddat bilan",
+     "Maxsus qismdagi o‘xshash moddalarning eng kam muddati bilan",
+     "Sanksiyadagi yuqori chegaraning yarmiga teng muddat bilan"
+    ],
+    "e": "Sanksiyada faqat yuqori chegara ko‘rsatilgan bo‘lsa, quyi chegara JK Umumiy qismida shu jazo turi uchun belgilangan quyi chegaraga teng bo‘ladi.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "Bunday hollarda quyi chegara, jazoning mazkur turi uchun JK Umumiy qismida koʻrsatilgan quyi chegara bilan belgilanadi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "110-m. 1-q. sanksiyasida haqiqatan besh tur jazo bor.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "fix",
+   "why": "Darslik matniga mos. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "JK Umumiy qismi moddalarining aksariyati qanday xususiyatga ega?",
+    "o": [
+     "Tartibga soluvchi",
+     "Taqiq belgilovchi",
+     "Sanksiya belgilovchi",
+     "Jazoni belgilovchi"
+    ],
+    "e": "Umumiy qism moddalarining aksariyati tartibga soluvchi: ular aniq jinoiy qilmishlarga bog‘liq emas va tasvirlov xususiyatiga ega.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "JK Umumiy qismi moddalarining aksariyati tartibga soluvchidir, chunki ularning qoʻllanishi aniq jinoiy qilmishlar bilan bogʻliq emas",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Darslik matniga mos.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "fix",
+   "why": "Savolda modda nomi so‘zma-so‘z berilgan edi; mazmun tavsifi bilan almashtirildi. 2026-yilgi tahrir hisobga olindi. | 3-tekshiruv: Izohda manbada tasdiqlanmagan taxmin bor: «2026-yil tahririda dispozitsiya o‘zgargan». Bu ma'lumot darslik matnida keltirilmagan.",
+   "fix": {
+    "q": "Mansabdor shaxsning rasmiy hujjatlarga bila turib soxta ma’lumot va yozuvlar kiritishi uchun javobgarlik JKning qaysi moddasida belgilangan?",
+    "o": [
+     "209-modda",
+     "207-modda",
+     "208-modda",
+     "210-modda"
+    ],
+    "e": "209-m. 1-q. (mansab soxtakorligi) tasvirlov dispozitsiyaga misol: unda jinoyat belgilari sanab berilgan. 210-m. esa pora olishga oid.",
+    "a": "209",
+    "jk": "",
+    "par": "1",
+    "iq": "Masalan, JK 209-moddasi 1-qismi jinoyatni koʻrsatibgina qolmasdan, mansab soxtakorligi deganda, mansabdor shaxsning gʻarazgoʻylik yoki boshqa manfaatlarni koʻzlab",
+    "l": 2,
+    "k": "modda"
+   }
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "Sanksiya norma elementi bo‘lib, institutlar qatorida keltirilmagan.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "fix",
+   "why": "Hudud tarkibi JKda emas, doktrinada berilgan; shuning uchun a bo‘sh qoldirildi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "O‘zbekiston hududi tarkibiga qaysi biri kirmaydi?",
+    "o": [
+     "Ochiq dengiz",
+     "Havo hududi",
+     "Yer qa’ri",
+     "Ichki suvlar"
+    ],
+    "e": "Hudud quruqlik, suv hududi (ichki suvlar bilan birga), havo hududi va yer qa’ridan iborat. Ochiq dengiz hech bir davlat suverenitetiga qarashli emas.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "deyilganda, makonning shunday qismi, yaʼni Oʻzbekiston Respublikasi suverenitetiga qarashli quyidagi joylar tushuniladi",
+    "l": 1,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 13,
+   "v": "fix",
+   "why": "Ikki tomonlama jinoiylik sharti JK 12-moddada yo‘q, u darslik doktrinasi; vaziyat JK matniga zid talqin berardi. Nazariy savolga aylantirildi.",
+   "fix": {
+    "q": "Fuqarolik prinsipi qo‘llanganda qilmishni jinoyat sifatida baholash uchun talab etiladigan shartlardan biri qaysi?",
+    "o": [
+     "Qilmish sodir etilgan davlatda ham u uchun javobgarlik belgilangani",
+     "Jabrlanuvchi albatta O‘zbekiston fuqarosi bo‘lgani",
+     "Shaxs O‘zbekistonga o‘z ixtiyori bilan qaytib kelgani",
+     "Qilmish chet davlatda og‘ir jinoyat toifasiga kirgani"
+    ],
+    "e": "Ikki shart bor: qilmish sodir etilgan davlatda u uchun jinoiy javobgarlik belgilangan bo‘lishi va O‘zbekiston JKda ham jinoyat deb topilishi.",
+    "a": "12",
+    "jk": "",
+    "par": "2",
+    "iq": "birinchidan, mazkur qilmish sodir etilgan davlat hududida bu qilmish uchun jinoiy javobgarlik belgilanganligi;",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 14,
+   "v": "drop",
+   "why": "Konstitutsiya moddasi raqami jinoyat huquqi fakti emas; Konstitutsiyaning 2023-yilgi tahririda raqam bahsli.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "fix",
+   "why": "Savol doktrinaga tayanadi; 12-m. 3-q. bu qoidani belgilamaydi, shuning uchun jk va a bo‘sh qoldirildi.",
+   "fix": {
+    "q": "Xalqaro jinoyatlardan farqli ravishda, xalqaro xarakterdagi jinoyat uchun javobgarlik kimning zimmasiga yuklanadi?",
+    "o": [
+     "Shaxsning zimmasiga",
+     "Davlatning zimmasiga",
+     "Xalqaro tashkilot zimmasiga",
+     "Hudud davlati zimmasiga"
+    ],
+    "e": "Xalqaro xarakterdagi jinoyat uchun javobgarlik davlatga emas, balki shaxsning o‘ziga yuklanadi.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Xalqaro jinoyatlardan farqli oʻlaroq, xalqaro xarakterdagi jinoyat uchun javobgarlik davlatning emas, balki shaxsning zimmasiga yuklanadi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 16,
+   "v": "ok",
+   "why": "Darslik ro‘yxatiga mos; eski diplomat savolidan boshqa burchak.",
+   "fix": null
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "Darslik matniga mos.",
+   "fix": null
+  },
+  {
+   "i": 18,
+   "v": "ok",
+   "why": "Xorijiy port holati 11-m. 3-q. bilan izchil; eski bankdagi kema savollaridan boshqa burchak.",
+   "fix": null
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "Darslik matniga mos.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "Modda raqami to‘g‘ri, jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "drop",
+   "why": "JK 12-m. 1-q. «sud hukmi bilan jazolangan» deydi; darslikdagi kengaytirilgan talqin JK matniga zid va bahsli.",
+   "fix": null
+  },
+  {
+   "i": 22,
+   "v": "drop",
+   "why": "Hukumat qarorlari va idoraviy hujjatlarni «qonun» deb hisoblash JK 1- va 4-moddalariga zid; eski bank (qynf6sn) bilan ham to‘qnashadi.",
+   "fix": null
+  },
+  {
+   "i": 23,
+   "v": "ok",
+   "why": "Darslik matniga mos, kalit aniq.",
+   "fix": null
+  },
+  {
+   "i": 24,
+   "v": "drop",
+   "why": "Boshqa qonunning modda raqami so‘ralgan; JK 13-m. shu Qonunning 41-moddasiga havola qiladi, 38-modda raqami bahsli.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "ok",
+   "why": "Darslikdagi dekriminalizatsiya ta’rifiga mos.",
+   "fix": null
+  },
+  {
+   "i": 26,
+   "v": "ok",
+   "why": "Darslik ro‘yxatiga mos.",
+   "fix": null
+  },
+  {
+   "i": 27,
+   "v": "ok",
+   "why": "13-m. 2-q. va darslik qoidasiga mos.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "Darslik matniga mos.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "ok",
+   "why": "Darslikdagi ta’rifga mos.",
+   "fix": null
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Javob darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Javob darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Javob darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Javob darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "fix",
+   "why": "Javobdagi meta-izoh olib tashlandi, formal tarkibga misol qo‘shildi.",
+   "fix": {
+    "f": "Jinoyat qonunining vaqt boʻyicha amal qilishi deganda nima tushuniladi? Moddiy tarkibli, formal tarkibli va keskin tarkibli jinoyatlarni taʼriflab bering.",
+    "b": "Qilmishning jinoiyligi va jazoga sazovorligi qilmish sodir etilgan vaqtda amalda bo‘lgan qonun bilan belgilanadi. Moddiy tarkibli jinoyatda sodir etish vaqti — ijtimoiy xavfli oqibat yuzaga kelgan vaqt (masalan, o‘lim). Formal tarkibli jinoyatda — oqibatdan qat’i nazar qilmish sodir etilgan vaqt (masalan, qalbaki pul tayyorlash).",
+    "jk": "13-m. 1-q.",
+    "par": "3",
+    "iq": "moddiy tarkibli jinoyatlarda jinoyat sodir etish vaqti ijtimoiy xavfli oqibat yuzaga kelgan vaqt hisoblanadi"
+   }
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Javob darslik va 13-moddaga mos.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "drop",
+   "why": "Bob matnida sharhlash mavzusi yo‘q, iqtibos keltirib bo‘lmaydi.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "drop",
+   "why": "Bob matnida sharhlash turlari bayon etilmagan.",
+   "fix": null
+  }
+ ]
+}

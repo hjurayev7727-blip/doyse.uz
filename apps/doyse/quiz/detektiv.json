@@ -1,0 +1,912 @@
+[
+  {
+    "id": "g01",
+    "title": "Yotoqxonadagi noutbuk",
+    "intro": "Toshkentdagi universitet yotoqxonasi, 3-qavat, 314-xona. 14-mart kuni soat 13:00–15:00 oralig‘ida talaba Jasur Karimovning xonasidan noutbuki g‘oyib bo‘ldi. Eshik qulfi buzilmagan; xona kaliti xonadoshda va navbatchi qorovuldagi kalitlar qutisida bor. Jasur o‘sha paytda imtihonda edi. Ertasi kuni noutbuk Malika bozoridagi texnika do‘konida sotuvda topildi. Tergovchi uch kishini so‘roq qildi.",
+    "suspects": [
+      {"n": "Bekzod Tursunov (xonadosh)", "alibi": "13:00 dan 16:00 gacha kutubxonada kurs ishi yozdim. Kutubxonachi meni ko‘rgan."},
+      {"n": "Sardor Aliyev (qo‘shni xonadagi talaba)", "alibi": "O‘sha kuni Chilonzordagi uyimda edim, yotoqxonaga umuman kelmadim. Kalitlar qutisiga ham yaqinlashmaganman."},
+      {"n": "Rustam Qodirov (navbatchi qorovul)", "alibi": "Smenam 08:00–20:00. Postdan jilmadim. Kun davomida faqat bir marta, 13:20 da ta’mirchiga kalit berdim."}
+    ],
+    "clues": [
+      "Kalitlar jurnalida: 13:20 da 314-xona kaliti «ta’mirchi uchun» berilgan, imzo noaniq. O‘sha kuni yotoqxonada hech qanday ta’mir buyurtmasi bo‘lmagan.",
+      "Kutubxona turniketi: Bekzodning talaba kartasi 12:55 da kirgan, 16:05 da chiqqan. Oraliqda chiqish qayd etilmagan.",
+      "Yotoqxona kirish kamerasi: Sardor 13:15 da bo‘sh qo‘l bilan kirgan, 14:05 da qora ryukzak bilan chiqqan. Qorovul butun smena postda ko‘rinadi.",
+      "Texnika do‘koni kvitansiyasi: noutbukni 15-mart 10:40 da Sardor Aliyev o‘z pasporti bilan topshirgan. Qorovul uni suratdan «o‘zini ta’mirchi degan yigit» deb tanidi."
+    ],
+    "answer": 1,
+    "why": "Sardor yotoqxonaga kelmaganini aytdi, ammo kamera uni 13:15 da kirib, 14:05 da ryukzak bilan chiqqanini ko‘rsatadi. Kalit «ta’mirchi»ga 13:20 da — u kirgandan 5 daqiqa keyin berilgan, ta’mir esa bo‘lmagan. Qorovul uni tanidi, noutbukni ham Sardor o‘z pasporti bilan sotgan. Bekzod kutubxonada edi.",
+    "law": {
+      "q": "Sardor qorovulni aldab kalit oldi, egasiz xonaga kirib noutbukni yashirincha olib chiqdi. Qilmish qanday kvalifikatsiya qilinadi?",
+      "o": ["169-m. 2-q. «g» — xonaga kirib o‘g‘rilik", "168-m. — firibgarlik", "166-m. — talonchilik", "167-m. — o‘zlashtirish"],
+      "c": 0,
+      "e": "Mulk yashirin olingan — o‘g‘rilik. Qorovulni aldash mulkni olish usuli emas, xonaga kirish vositasi. Xonaga g‘ayriqonuniy kirib o‘g‘rilik — JK 169-m. 2-q. «g» bandi."
+    }
+  },
+  {
+    "id": "g02",
+    "title": "Choyxonaga tahdid",
+    "intro": "Samarqand, Registon yaqinidagi choyxona egasi Dilshod Nazarovga 2-oktabr soat 23:10 da anonim Telegram akkauntdan xabar keldi: «3 kun ichida 20 mln so‘m o‘tkazmasangiz, oshxonangizda aynigan go‘sht ishlatilayotgani haqida soxta video tarqataman». Xabarda faqat ichkaridagilar biladigan tafsilot bor edi: muzlatgich termometri buzilgani. Pul hali o‘tkazilmagan. Shubha uch kishiga tushdi.",
+    "suspects": [
+      {"n": "Anvar Rasulov (bo‘shatilgan oshpaz)", "alibi": "Sentabr o‘rtasida ishdan ketganimdan beri Toshkentdaman, yangi restoranda ishlayman. Samarqandga kelmadim."},
+      {"n": "Nodira Ismoilova (raqobatchi kafe egasi)", "alibi": "Dilshod bilan raqobatimiz bor, lekin bunday ishga bormayman. 2-oktabr kechqurun to‘yda edim."},
+      {"n": "Otabek Ergashev (ofitsiant)", "alibi": "Xo‘jayinim bilan munosabatimiz yaxshi. Soat 23:10 da uyda uxlab yotgandim, telefonim o‘chiq edi."}
+    ],
+    "clues": [
+      "Termometr buzilgani haqida 28-sentabrda faqat xodimlar guruh chatida yozilgan. Chatda hozirgi va sobiq xodimlar bor — Anvar guruhdan chiqarilmagan.",
+      "Akkaunt to‘lov uchun «Humo» karta raqamini ko‘rsatgan. Karta 72 yoshli Halima Ergasheva nomiga ochilgan.",
+      "Telegram so‘roviga javob: xabar 23:10 da Otabek uyidagi Wi‑Fi tarmog‘i IP-manzilidan yuborilgan. Anvarning telefoni o‘sha kuni Toshkent bazaviy stansiyalarida.",
+      "Halima Ergasheva — Otabekning buvisi; kartaning SMS-banki Otabek raqamiga ulangan. 23:12 da shu raqamga kelgan SMS ochilib o‘qilgan."
+    ],
+    "answer": 2,
+    "why": "Otabek 23:10 da uxlab yotgani va telefoni o‘chiqligini aytdi, ammo xabar aynan o‘sha daqiqada uning uyidagi Wi‑Fi tarmog‘idan yuborilgan, 23:12 da uning raqamiga kelgan SMS o‘qilgan. To‘lov kartasi buvisiniki va uning raqamiga ulangan. Termometr haqida u chatdan bilgan. Anvar Toshkentda bo‘lgan.",
+    "law": {
+      "q": "Dilshod pulni hali o‘tkazmagan, faqat talab qo‘yilgan. Tovlamachilik tamom bo‘lganmi?",
+      "o": ["Ha — talab qo‘yilgan paytdan tamom", "Yo‘q — tovlamachilikka suiqasd", "Yo‘q — tayyorgarlik bosqichi", "Jinoyat emas, oddiy tahdid"],
+      "c": 0,
+      "e": "JK 165-m. qo‘rqitib mulkni topshirishni «talab qilish»ni jinoyat deb belgilaydi — tarkib formal (kesik): talab bildirilishi bilan tamom bo‘ladi, pul olingani shart emas."
+    }
+  },
+  {
+    "id": "g03",
+    "title": "Kassadagi kamomad",
+    "intro": "Toshkent, tijorat banki Yunusobod filiali. 20-may kuni kun yakunida kassada 48 mln so‘m kamomad aniqlandi. Pul seyfdan emas, kassirning operatsion qutisidan yo‘qolgan. Kassa xonasiga uch kishi kira oladi: bosh kassir, inkassator va IT-mutaxassis. Hisobotda 47 ta kirim operatsiyasi, shuningdek «mijoz omonatni qaytarib oldi» degan 3 ta storno yozuvi bor.",
+    "suspects": [
+      {"n": "Gulnora Saidova (bosh kassir)", "alibi": "Kun bo‘yi mijozlarga xizmat qildim. 3 ta storno — mijozlar o‘zlari kelib omonatni qaytarib olishdi, pulni qo‘llariga berdim."},
+      {"n": "Shuhrat Mirzayev (inkassator)", "alibi": "Men faqat 17:30 da plombalangan sumkalarni olib ketaman. Kassa qutisiga qo‘l tekkizmaganman."},
+      {"n": "Ilhom Jo‘rayev (IT-mutaxassis)", "alibi": "Soat 14:00 da kassa kompyuterini yangiladim, 10 daqiqa ishladim. Pul bilan aloqam yo‘q."}
+    ],
+    "clues": [
+      "Kassa kompyuterida 14:00–14:10 oralig‘ida administrator sessiyasi ochilgan. Shu kuni tizimga yana 3 marta kirilgan.",
+      "Inkassatsiya sumkalarining plombasi butun, og‘irligi hisobotga mos. Kamerada inkassator kassa qutisiga yaqinlashmagan.",
+      "Uchala storno 16:42, 16:44 va 16:47 da Gulnoraning shaxsiy logini va barmoq izi skaneri orqali o‘tkazilgan. Ilhomning sessiyasi 14:10 da yopilgan.",
+      "Zal kamerasi: 16:40–16:50 da Gulnora oynasi oldida birorta mijoz yo‘q. Storno qilingan uch mijoz o‘sha kuni bankka kelmaganini va pul olmaganini aytdi."
+    ],
+    "answer": 0,
+    "why": "Gulnora storno mijozlar kelib pulni olgani uchun qilinganini aytdi. Ammo storno uning barmoq izi bilan 16:42–16:47 da o‘tkazilgan, o‘sha paytda oynasi oldida hech kim bo‘lmagan, mijozlar esa kelmagan. Ilhomning sessiyasi 14:10 da yopilgan, inkassator qutiga tegmagan.",
+    "law": {
+      "q": "Pul Gulnoraga xizmat vazifasi bo‘yicha ishonib topshirilgan edi. Uning qilmishi qaysi moddaga to‘g‘ri keladi?",
+      "o": ["167-m. — o‘zlashtirish yoki rastrata", "169-m. — o‘g‘rilik", "168-m. — firibgarlik", "209-m. — mansab soxtakorligi"],
+      "c": 0,
+      "e": "Aybdorga ishonib topshirilgan mulkni talon-toroj qilish — JK 167-m. Kompyuter texnikasidan foydalanib sodir etilgani 167-m. 3-q. «g» bandi bo‘yicha og‘irlashtiradi."
+    }
+  },
+  {
+    "id": "g04",
+    "title": "«Soliq»dan kelgan havola",
+    "intro": "Toshkent, «DataSoft» IT kompaniyasi. 11-noyabr soat 10:48 da buxgalter Zarina Hamidovaga «Soliq qo‘mitasi» nomidan xat keldi. U havolani ochib, korporativ karta ma’lumotlarini kiritdi. 10 daqiqadan so‘ng kartadan 35 mln so‘mni chet el hamyoniga o‘tkazishga urinish bo‘ldi, ammo bankning anti-frod tizimi to‘lovni to‘xtatdi. Xat kompaniyaning ichki xodimlar ro‘yxati bo‘yicha yuborilgan.",
+    "suspects": [
+      {"n": "Kamol Yusupov (tizim administratori)", "alibi": "Hujumni aynan men aniqladim. 10 va 11-noyabr kunlari ofisda navbatchi edim."},
+      {"n": "Javohir Toshpo‘latov (sobiq stajyor-dasturchi)", "alibi": "Stajirovkam 1-noyabrda tugagan, o‘shandan beri kompaniya tizimlariga bir marta ham kirmaganman. Hozir Samarqanddaman."},
+      {"n": "Laylo Nurmatova (HR menejer)", "alibi": "Xodimlar ro‘yxati menda bor, lekin uni hech kimga bermaganman. 10:00–12:00 da nomzodlar bilan suhbat o‘tkazdim."}
+    ],
+    "clues": [
+      "Fishing xati 42 nafar xodim manzillari ro‘yxatiga yuborilgan. Bu ro‘yxatni ichki tizimdan administrator, HR va loyiha guruhi yuklab olishi mumkin.",
+      "Soxta sayt domeni 9-noyabrda kriptovalyutada to‘lab ro‘yxatdan o‘tkazilgan. Laylo bilan 10:00–12:00 da suhbatlashgan 5 nafar nomzod buni tasdiqladi.",
+      "Server logi: ro‘yxat 10-noyabr 23:50 da bloklanmagan eski «intern2» stajyor akkaunti orqali yuklab olingan. Kamol uni 1-noyabrdan keyin o‘chirishni unutgan.",
+      "«intern2» kirishi Samarqanddagi mobil IP-dan, Javohir nomidagi SIM orqali bo‘lgan. 23:50 da Kamol ofis kamerasida, ofis tarmog‘idan boshqa kirish qayd etilmagan."
+    ],
+    "answer": 1,
+    "why": "Javohir 1-noyabrdan keyin tizimga kirmaganini aytdi. Biroq ro‘yxat 10-noyabr 23:50 da uning eski «intern2» akkaunti orqali, uning nomidagi SIM bilan Samarqanddan yuklab olingan. Kamol o‘sha payt ofisda edi, uning tarmog‘idan kirish yo‘q. Laylo suhbatda bo‘lgan.",
+    "law": {
+      "q": "Bank to‘lovni to‘xtatdi, pul hisobdan chiqmadi. Javohirning qilmishi qanday baholanadi?",
+      "o": ["Firibgarlikka suiqasd (25-m. 2-q., 168-m.)", "Tamom bo‘lgan firibgarlik", "Firibgarlikka tayyorgarlik", "Ixtiyoriy qaytish — javobgarlik yo‘q"],
+      "c": 0,
+      "e": "Jinoyat bevosita boshlangan, lekin unga bog‘liq bo‘lmagan sabab (anti-frod) bilan tugallanmagan — suiqasd (JK 25-m. 2-q.). Axborot tizimidan foydalanib — 168-m. 3-q. «v»."
+    }
+  },
+  {
+    "id": "g05",
+    "title": "Siyob bozoridagi yong‘in",
+    "intro": "Samarqand, Siyob bozori yonidagi kiyim do‘koni 7-iyul tunda soat 02:15 da yonib ketdi. Olov yonidagi ikki do‘konga ham o‘tdi, qo‘riqchi tutundan zaharlanishiga oz qoldi. Ekspertiza: orqa eshik yonida benzin izlari, o‘t qasddan qo‘yilgan. Bir hafta oldin do‘kon egasi Shavkat Yo‘ldoshev mayda o‘g‘irlik qilgan o‘smirni hammaning oldida urishib haydagan edi. Uch kishi tekshirildi.",
+    "suspects": [
+      {"n": "Shavkat Yo‘ldoshev (do‘kon egasi)", "alibi": "Do‘kon 3 oy oldin sug‘urta qilingan, lekin o‘z mulkimni yoqmayman. Tunda Urgutdagi uyimda edim."},
+      {"n": "Farhod Rahimov (qo‘shni do‘kon egasi)", "alibi": "Shavkat bilan joy talashib janjallashganmiz, bu rost. Ammo 01:00 dan 03:00 gacha taksida ishladim."},
+      {"n": "Doniyor Saidov (15 yosh, o‘quvchi)", "alibi": "Kechasi uyda edim, onam tasdiqlaydi. Benzinni umuman qo‘limga olmaganman, oilamizda mashina yo‘q."}
+    ],
+    "clues": [
+      "Benzin izlari AI-80 markasiga mos. Bozor yonidagi yoqilg‘i shoxobchasi AI-80 ni kanistrga quyib ham sotadi.",
+      "Shavkat do‘konni 3 oy oldin sug‘urtalagan. Farhod 5-iyulda unga «hali pushaymon bo‘lasan» degan SMS yuborgan.",
+      "Shoxobcha kamerasi: 6-iyul 21:40 da kapyushonli o‘smir 5 litrli kanistrga AI-80 quydirgan, naqd to‘lagan (chek 21:41). Kassir uni Doniyor deb tanidi.",
+      "Orqa eshik yonidan topilgan kanistrda Doniyorning barmoq izlari. Taksi GPS: Farhod 02:05–02:25 da 6 km uzoqda; Shavkatning telefoni tun bo‘yi Urgutda."
+    ],
+    "answer": 2,
+    "why": "Doniyor benzinni qo‘liga olmaganini aytdi, ammo yong‘indan bir kun oldin u kanistrga AI-80 sotib olgani kamera va kassir orqali tasdiqlangan, kanistrda uning izlari bor. Motivi — xo‘rlangani. Farhod GPS bo‘yicha uzoqda, Shavkat Urgutda bo‘lgan.",
+    "law": {
+      "q": "Doniyor 15 yoshda. Atrofdagilar uchun xavfli usulda (o‘t qo‘yib) mulkni nobud qilgani uchun u javobgarmi?",
+      "o": ["Ha — 173-m. 2-q. uchun 14 yoshdan", "Yo‘q — faqat 16 yoshdan", "Yo‘q — faqat 18 yoshdan", "Yo‘q — ota-onasi javob beradi"],
+      "c": 0,
+      "e": "JK 17-m. 2-q.: 173-moddaning ikkinchi va uchinchi qismlari uchun javobgarlik 14 yoshdan. O‘t qo‘yish — atrofdagilar uchun xavfli usul, 173-m. 2-q. «b» bandi."
+    }
+  },
+  {
+    "id": "g06",
+    "title": "Piyoda yo‘lakdagi «…45»",
+    "intro": "Toshkent, Mirzo Ulug‘bek tumani, Buyuk Ipak yo‘li ko‘chasi. 23-dekabr soat 22:35 da piyodalar o‘tish joyida talaba Aziz Qurbonovni oq «Cobalt» urib ketdi va to‘xtamay qochdi. Azizning oyog‘i singan — o‘rtacha og‘ir tan jarohati. Guvohlar davlat raqamining faqat oxiri «…45» ekanini eslab qoldi. Tumanda raqami «…45» bilan tugaydigan uchta oq Cobalt aniqlandi.",
+    "suspects": [
+      {"n": "Elbek Hasanov (taksi haydovchisi)", "alibi": "22:00 da mashinani Qoraqamishdagi garajga qo‘ydim va kechqurun boshqa hech qayoqqa chiqmadim."},
+      {"n": "Mansur Abdullayev (kuryer)", "alibi": "22:30 da Yunusoboddagi buyurtmani topshirdim, mijoz tasdiqlaydi. Keyin to‘g‘ri uyga ketdim."},
+      {"n": "Sevara Komilova (shifokor)", "alibi": "Kechki navbatda kasalxonada edim, mashinam xodimlar turargohida turdi. Kalit cho‘ntagimda edi."}
+    ],
+    "clues": [
+      "Voqea joyida oq bo‘yoq zarralari va o‘ng old fara parchalari topildi. Uchala mashina ham bir xil zavod bo‘yog‘ida.",
+      "Kasalxona turargohining kamerasi 21:00–23:00 oralig‘ida texnik nosozlik sabab yozmagan.",
+      "Taksi ilovasi: Elbek 22:20–22:41 oralig‘ida faol buyurtma bajargan, marshrut Buyuk Ipak yo‘li bo‘ylab o‘tgan.",
+      "24-dekabr 09:15 da Elbek Qoraqamishdagi ustaxonada o‘ng old farani almashtirgan (chek bor). Mansurning buyurtmasi 22:31 da Yunusobodda yopilgan, Sevara turniketdan 07:02 da chiqqan."
+    ],
+    "answer": 0,
+    "why": "Elbek 22:00 dan keyin chiqmaganini aytdi, lekin taksi ilovasi uni 22:20–22:41 da aynan Buyuk Ipak yo‘lida buyurtma bilan ko‘rsatadi. Ertasi kuni u singan o‘ng old farani almashtirgan. Mansur 22:31 da Yunusobodda edi, Sevara ertalabgacha kasalxonadan chiqmagan.",
+    "law": {
+      "q": "Elbek tezlikni oshirib, piyodaga yo‘l bermadi, lekin jarohat yetkazishni istamadi. Oqibatga nisbatan ayb shakli qanday?",
+      "o": ["Ehtiyotsizlik", "To‘g‘ri qasd", "Egri qasd", "Aybsiz zarar yetkazish"],
+      "c": 0,
+      "e": "Qoidalar ongli buzilishi mumkin, ammo o‘rtacha og‘ir jarohatga nisbatan ayb — ehtiyotsizlik (JK 22-m.). Qilmish JK 266-m. 1-q. bilan kvalifikatsiya qilinadi."
+    }
+  },
+  {
+    "id": "g07",
+    "title": "Kulrang «Malibu»dagi konvert",
+    "intro": "Toshkent viloyati, tuman hokimligi qurilish bo‘limi. Tadbirkor Ravshan Olimov kafe qurish ruxsatnomasini 2 oy ololmadi. 9-aprel kuni unga notanish raqamdan «5 ming dollar bersangiz, ertaga ruxsatnoma tayyor» degan xabar keldi. Ravshan 10-aprel 18:30 da pulni bo‘lim binosi yonidagi turargohda turgan kulrang «Malibu»ning ochiq oynasidan tashladi. 11-aprel kuni ruxsatnoma imzolandi.",
+    "suspects": [
+      {"n": "Baxtiyor Usmonov (bo‘lim mutaxassisi)", "alibi": "Hujjatlarni men tayyorlayman, imzolash huquqim yo‘q. 10-aprel 18:00 da ishdan chiqib, sport zalga bordim."},
+      {"n": "Akmal Sharipov (bo‘lim boshlig‘i)", "alibi": "Ruxsatnomani qonuniy asosda imzoladim. Kulrang Malibu bilan aloqam yo‘q, men qora «Gentra» haydayman."},
+      {"n": "Feruza Xolmatova (kotiba)", "alibi": "Men faqat qabulxonada ishlayman. 18:30 da bog‘chadan qizimni olib ketayotgan edim."}
+    ],
+    "clues": [
+      "Xabar yuborilgan SIM-karta 8-aprelda bozordagi rastadan begona shaxs pasportiga sotib olingan. Ravshanning hujjatlarini bo‘limdagi uchala xodim ham ko‘rgan.",
+      "Turargoh kamerasi: 18:32 da Malibu yonida erkak kishi turgan, yuzi kapyushon ostida ko‘rinmaydi.",
+      "YHXB bazasi: kulrang Malibu Akmalning qaynonasi nomida, haydash ishonchnomasi Akmalga berilgan. 18:41 da mashina Akmal uyi yonidagi kamerada qayd etilgan.",
+      "Anonim SIM 9-aprel 21:03 da Akmalning shaxsiy telefoni bilan bir xil IMEI-qurilmada ishlagan. Baxtiyor sport zal turniketida 18:05–19:30 qayd etilgan."
+    ],
+    "answer": 1,
+    "why": "Akmal Malibu bilan aloqasi yo‘qligini aytdi, ammo mashina ishonchnoma bilan unga berilgan va pul tashlangandan keyin uning uyiga borgan. Anonim SIM uning telefonida ishlagan. Ruxsatnomani ham u imzolagan. Baxtiyor sport zalda, kamerada esa erkak — Feruza emas.",
+    "law": {
+      "q": "Ravshandan pora tamagirlik bilan so‘ralgan. U 10 kun ichida o‘zi IIBga arz qilib, tergovga faol yordam bersa-chi?",
+      "o": ["Javobgarlikdan ozod etiladi", "Faqat jazo yengillashadi", "Baribir 211-m. bilan javob beradi", "Faqat sud qarori bilan shartli ozod"],
+      "c": 0,
+      "e": "JK 211-m. izohi: pora tamagirlik bilan so‘ralgan, shaxs 30 sutka ichida ixtiyoriy arz qilib, pushaymon bo‘lib, jinoyatni ochishga faol yordam bersa — javobgarlikdan ozod."
+    }
+  },
+  {
+    "id": "g08",
+    "title": "Chilonzordagi pichoq",
+    "intro": "Toshkent, Chilonzor 9-kvartal. 15-fevral soat 21:50 da podyezd oldida talaba Nilufar Tojiyevaga erkak chap qo‘lida pichoq o‘qtalib: «Telefon va sumkani ber, bo‘lmasa so‘yaman!» dedi. Nilufar qichqirdi, qo‘shni chiqib kelgach hujumchi hech narsa olmay qochdi. Nilufar uning qora kurtkada ekanini eslab qoldi. Yarim soat ichida atrofdan uch kishi ushlandi.",
+    "suspects": [
+      {"n": "Umid Nazarov (kuryer)", "alibi": "21:40 dan 22:10 gacha 7-kvartalda restoran oldida buyurtma kutib turdim. Qora kurtka — kuryer formamiz."},
+      {"n": "Islom Karimov (avval sudlangan)", "alibi": "Ha, sudlanganman, lekin tuzalganman. O‘sha payt do‘stimnikida futbol ko‘rayotgandim."},
+      {"n": "Bobur Ahmedov (qo‘shni uyda yashaydi)", "alibi": "21:30 dan beri uyda edim, akam tasdiqlaydi. Pichoqni umuman ushlamaganman."}
+    ],
+    "clues": [
+      "Uch gumonlanuvchidan ikkitasi qora kurtkada: Umid va Bobur. Islom kulrang kurtkada ushlangan.",
+      "Islom ilgari o‘g‘rilik uchun sudlangan. Do‘stining uyidagi TV-obuna tarixi 21:30–22:45 da futbol ko‘rilganini ko‘rsatadi.",
+      "Kuryer ilovasi GPS: Umid 21:38–22:12 da 7-kvartalda bir nuqtada turgan. Bobur yashaydigan podyezd kamerasi: u 21:58 da kirgan, 21:30 da emas.",
+      "Hovlidagi axlat qutisidan topilgan pichoq dastasida Boburning chap qo‘l barmoq izlari. Qayta so‘roqda akasi Bobur «taxminan 22:00 da» kelganini tan oldi."
+    ],
+    "answer": 2,
+    "why": "Bobur 21:30 dan beri uyda bo‘lganini va pichoqni ushlamaganini aytdi. Ammo kamera uni 21:58 da — hujumdan 8 daqiqa keyin kirganini ko‘rsatadi, pichoqda uning chap qo‘l izlari bor, akasi ham so‘zidan qaytdi. Umid GPS bo‘yicha 7-kvartalda edi, Islomning kurtkasi kulrang.",
+    "law": {
+      "q": "Hujumchi hech narsa olmay qochdi. Bosqinchilik qaysi paytdan tamom bo‘lgan hisoblanadi?",
+      "o": ["Hujum qilingan paytdan", "Mulk qo‘lga kiritilgan paytdan", "Mulkni tasarruf qilish imkoni paydo bo‘lganda", "Bu faqat bosqinchilikka suiqasd"],
+      "c": 0,
+      "e": "JK 164-m. bosqinchilikni mulkni talon-toroj qilish maqsadida xavfli zo‘rlik yoki u bilan qo‘rqitib hujum deb ta’riflaydi — tarkib kesik: hujum bilan tamom, mulk olinishi shart emas."
+    }
+  },
+  {
+    "id": "g09",
+    "title": "Soxta bulletenlar",
+    "intro": "Samarqand shahridagi davlat oilaviy poliklinikasi. Prokuratura tekshiruvida yil davomida 30 ta soxta mehnatga layoqatsizlik varaqasi (bulleten) aniqlandi: «bemorlar» o‘sha kunlari ishda yoki chet elda bo‘lgan. Varaqalar tibbiy axborot tizimida rasmiylashtirilib, muhr bosilgan. Har bir varaqa uchun 500 ming so‘m olingani taxmin qilinmoqda. Tizimga kirish huquqi bor uch xodim tekshirildi.",
+    "suspects": [
+      {"n": "Ulug‘bek Haydarov (bosh shifokor o‘rinbosari)", "alibi": "Men ma’muriy ishlar bilan bandman, bulleten yozmayman. Tizimdagi loginimdan deyarli foydalanmayman."},
+      {"n": "Mohira Sobirova (registrator)", "alibi": "Men bemorlarni navbatga yozaman, xolos. Muhr menda emas, seyfda turadi."},
+      {"n": "Shaxzod Ro‘ziyev (terapevt)", "alibi": "Faqat o‘zim ko‘rgan bemorlarga bulleten berganman. Soxta varaqalarning birortasini men rasmiylashtirmaganman."}
+    ],
+    "clues": [
+      "30 ta varaqaning 22 tasida davolovchi shifokor sifatida Shaxzod Ro‘ziyevning ismi yozilgan.",
+      "Muhr saqlanadigan seyf kalitlari bosh shifokor o‘rinbosari kabinetida va registraturada turadi.",
+      "Tizim loglari: 30 varaqaning barchasi Ulug‘bekning logini va elektron raqamli imzosi bilan, asosan soat 19:00 dan keyin yaratilgan. Shaxzod ulardan 9 tasi sanasida ta’tilda bo‘lgan.",
+      "Varaqa egalaridan 5 nafari pulni Ulug‘bekning turmush o‘rtog‘i kartasiga o‘tkazgan. Mohira har kuni 18:00 da turniketdan chiqib ketgan."
+    ],
+    "answer": 0,
+    "why": "Ulug‘bek loginidan deyarli foydalanmasligini aytdi, ammo barcha 30 varaqa aynan uning logini va ERI bilan, ish vaqtidan keyin yaratilgan; pullar uning xotini kartasiga tushgan. Shaxzodning ismi faqat qalqon sifatida yozilgan — u ta’tilda edi. Mohira 18:00 da ketgan.",
+    "law": {
+      "q": "Agar varaqalarni mansabdor bo‘lmagan registrator soxtalashtirganida, qilmish qaysi moddaga tushardi?",
+      "o": ["228-m. — rasmiy hujjatni qalbakilashtirish", "209-m. — mansab soxtakorligi", "210-m. — pora olish", "Jinoyat emas"],
+      "c": 0,
+      "e": "209-m. subyekti — faqat davlat organi yoki tashkiloti mansabdor shaxsi. Mansabdor bo‘lmagan shaxs huquq beruvchi rasmiy hujjatni qalbakilashtirsa — JK 228-m."
+    }
+  },
+  {
+    "id": "g10",
+    "title": "Zargarlik do‘konidagi ichki odam",
+    "intro": "Toshkent, Abu Saxiy savdo majmuasidagi zargarlik do‘koni. 3-avgust tunda soat 03:10 da niqobli ikki kishi orqa eshikdan kirib, 400 mln so‘mlik taqinchoqlarni olib ketdi. Signalizatsiya 02:55 da o‘chirilgan, eshik kalit bilan ochilgan — buzilish izi yo‘q. Tergov xulosasi: o‘g‘rilarga kimdir kod va kalit bergan. Kod va kalit faqat uch kishida bor.",
+    "suspects": [
+      {"n": "Hamid Ortiqov (do‘kon egasi)", "alibi": "Do‘kon sug‘urtalanmagan, o‘zimga zarar qilmayman. Tunda uyda edim, kalitim bog‘lamimda."},
+      {"n": "Zafar Mo‘minov (tungi qorovul)", "alibi": "02:30–03:30 da majmuaning narigi qanotini aylanib chiqdim. Kalitimni hech kimga bermaganman."},
+      {"n": "Lola Qosimova (sotuvchi)", "alibi": "Do‘konni 21:00 da yopdim, signalizatsiyani o‘zim yoqdim. Keyin metroda uyga ketdim."}
+    ],
+    "clues": [
+      "Pult jurnali: 02:55 da signalizatsiya to‘g‘ri kod bilan o‘chirilgan. Kod har oy yangilanadi; oxirgisi 1-avgustda uchalasiga SMS qilingan.",
+      "Sug‘urta reyestri do‘kon sug‘urtalanmaganini tasdiqladi. Lolaning metro kartasi 21:18 da «Olmazor» bekatida qayd etilgan.",
+      "Qorovul patrul tizimi: Zafarning NFC-belgisi 02:30 dan keyin narigi qanotda bir marta ham skanerlanmagan. 02:52 da orqa koridor kamerasida qorovul formasidagi kishi pultga yaqinlashgan.",
+      "Zafarning kalitida nusxa olishda qoladigan mum izlari bor; 2-avgust kuni uning kartasidan kalit yasash ustaxonasiga to‘lov o‘tgan. Hamid va Lolaning telefonlari tun bo‘yi uylarida."
+    ],
+    "answer": 1,
+    "why": "Zafar 02:30–03:30 da narigi qanotda bo‘lganini aytdi, ammo patrul belgisi u yerda skanerlanmagan, 02:52 da esa qorovul formasidagi kishi pult yonida — 3 daqiqadan keyin signalizatsiya o‘chgan. Kalitida mum izlari, kalit ustaxonasiga to‘lovi bor. Hamid va Lola uylarida bo‘lgan.",
+    "law": {
+      "q": "Zafar do‘konga kirmagan: faqat kalit nusxasini bergan va signalizatsiyani o‘chirgan. Ishtirokchilikdagi roli qanday?",
+      "o": ["Yordamchi", "Bajaruvchi", "Tashkilotchi", "Dalolatchi"],
+      "c": 0,
+      "e": "JK 28-m.: vositalar berish yoki to‘siqlarni yo‘qotish bilan jinoyatga ko‘maklashgan shaxs — yordamchi. U o‘g‘rilik (169-m.) uchun 28-m.ga havola bilan javob beradi."
+    }
+  },
+  {
+    "id": "g11",
+    "title": "Bog‘dagi soyabon",
+    "intro": "Toshkent, Bobur nomidagi bog‘, 18-may soat 22:40. Ofitsiant Akmal Saidov ishdan qaytayotganda unga noma’lum erkak pichoq bilan tashlanib, bilagini kesdi. Akmal qo‘lidagi metall soyabon bilan hujumchining peshonasiga urdi, u pichoqni tashlab qochdi. Pichoqdagi izlar yaroqsiz chiqdi. Akmal qorong‘ida yuzni ko‘rmadi, faqat «Dilnozadan uzoqlash!» degan baqiriqni eslaydi. Tergovchi uch kishini so‘roq qildi.",
+    "suspects": [
+      {"n": "Jahongir Po‘latov (Dilnozaning sobiq kuyovi)", "alibi": "Kechqurun 21:00 dan ertalabgacha Yunusoboddagi uyimda edim. Akmalni tanimayman ham."},
+      {"n": "Sherzod Karimov (Dilnozaning akasi)", "alibi": "Singlimning Akmal bilan uchrashishiga qarshiman, lekin pichoq ko‘tarmaganman. 22:00–23:30 Chorsudagi kafeda futbol ko‘rdim."},
+      {"n": "Farrux Nazarov (Akmalning hamkasbi)", "alibi": "Akmal bilan bir smenada ishlaymiz. 22:30 da restorandan chiqib, taksida to‘g‘ri uyga ketdim."}
+    ],
+    "clues": [
+      "Dilnozaning aytishicha, uchalasi ham uning Akmal bilan uchrashayotganini bilgan; Farrux esa bir oy oldin unga ko‘ngil izhor qilib, rad javobini olgan.",
+      "Kafe kamerasi: Sherzod 22:00 dan 23:35 gacha zalda, stoldan turmagan. Taksi xizmati: Farrux 22:34 da restoran oldidan olingan, 22:58 da Chilonzorda tushgan.",
+      "Jahongirning telefoni 22:20–22:55 oralig‘ida Bobur bog‘i yonidagi bazaviy stansiyaga ulangan; uydagi Wi‑Fi tarmog‘iga esa 23:30 da qayta ulangan.",
+      "19-may ertalab Jahongir peshonasidagi yangi g‘urra bilan travmpunktga murojaat qilib, «eshikka urildim» degan. Ekspert: g‘urra shakli soyabon tutqichiga mos."
+    ],
+    "answer": 0,
+    "why": "Jahongir uyda bo‘lganini aytdi, ammo telefoni hujum vaqtida bog‘ yonida edi, uyga esa 23:30 da qaytgan. Ertasi kuni peshonasidagi g‘urra soyabon tutqichiga mos keldi. Sherzod butun vaqt kafeda kamerada ko‘rinadi, Farrux 22:34 dan taksida bog‘dan uzoqlashgan.",
+    "law": {
+      "q": "Akmal qochib ketishi yoki yordam chaqirishi mumkin edi, lekin hujumchini soyabon bilan urdi. Bu zaruriy mudofaani istisno qiladimi?",
+      "o": ["Yo‘q — qochish imkoniyatidan qat’i nazar mudofaa huquqi bor", "Ha — avval qochishga urinishi shart edi", "Ha — avval IIBga murojaat qilishi kerak edi", "Ha — hujumchiga zarar yetkazish taqiqlangan"],
+      "c": 0,
+      "e": "JK 37-m. 3-q.: yordam so‘rab murojaat qilish yoki tajovuzdan o‘zga yo‘sinda qutulish imkoniyati bor-yo‘qligidan qat’i nazar, zaruriy mudofaa huquqi shaxsga tegishli. Pichoqli hujumga soyabon bilan javob — chegaradan chiqish emas."
+    }
+  },
+  {
+    "id": "g12",
+    "title": "Dorixona vitrinasi",
+    "intro": "Andijon, ko‘p qavatli uylar orasidagi tungi yopiladigan dorixona. 9-yanvar soat 03:20 da signalizatsiya chalindi: vitrina oynasi tosh bilan sindirilgan. Qo‘riqlash xizmati kelganda ichkarida hech kim yo‘q edi. Inventarizatsiyada aniqlandi: kassa va qimmat dorilarga tegilmagan, bitta mahsulot yo‘q. Kechasi qor yog‘ib, yo‘llar muz bo‘lgan. Shubha uch kishiga tushdi.",
+    "suspects": [
+      {"n": "Ilhom Xoliqov (dorixona qo‘shnisi, 6 yoshli o‘g‘li astmali)", "alibi": "Tun bo‘yi uyda edim. O‘g‘limning xuruji kechqurun bosilgan, tez yordam chaqirmaganmiz."},
+      {"n": "Bobur Rasulov (dorixonaning bo‘shatilgan qorovuli)", "alibi": "Ishdan haydalganim alamli, lekin oynani sindirmaganman. Tunda Asakadagi qishlog‘imda edim."},
+      {"n": "Timur Saidov (tungi taksi haydovchisi)", "alibi": "03:00 atrofida o‘sha ko‘chadan yo‘lovchi bilan o‘tdim, to‘xtamadim."}
+    ],
+    "clues": [
+      "Yo‘qolgan yagona mahsulot — salbutamol ingalyatori. Peshtaxtada 50 ming so‘m va «Kechiring, bolam bo‘g‘ilyapti, ertaga kelaman» degan qog‘oz qoldirilgan.",
+      "Bobur telefoni tun bo‘yi Asaka bazaviy stansiyasida. Taksi trekeri: Timur mashinasi 03:05 dan 03:40 gacha aeroport yo‘lida, yo‘lovchi bilan.",
+      "Tez yordam: 02:58 da Ilhomning manzilidan «bola nafas ololmayapti» chaqiruvi tushgan; brigada muz va qor sababli 03:45 da yetib kelgan.",
+      "Qog‘ozdagi yozuv Ilhomning qo‘lyozmasiga mos; vitrina chetidagi qon izi uning kaftidagi yangi kesikdan."
+    ],
+    "answer": 0,
+    "why": "Ilhom tez yordam chaqirmaganini aytdi, ammo 02:58 dagi chaqiruv uning manzilidan tushgan, brigada esa kechikkan. Faqat ingalyator olingan, pul va kechirim xati qoldirilgan. Qo‘lyozma va qon izi Ilhomniki; Bobur Asakada, Timur aeroport yo‘lida bo‘lgan.",
+    "law": {
+      "q": "Ilhom tez yordam kechikayotgan paytda bo‘g‘ilayotgan o‘g‘lini qutqarish uchun vitrinani sindirib ingalyator oldi. Qilmish qanday baholanadi?",
+      "o": ["Oxirgi zarurat — jinoyat emas", "Xonaga kirib o‘g‘rilik (169-m.)", "Zaruriy mudofaa — jinoyat emas", "Mulkni qasddan nobud qilish (173-m.)"],
+      "c": 0,
+      "e": "JK 38-m.: xavfni boshqa choralar bilan qaytarishning iloji bo‘lmasa va yetkazilgan zarar (oyna, ingalyator) oldi olingan zarardan (bola hayoti) kam bo‘lsa — jinoyat emas. Zaruriy mudofaa tajovuzchiga zarar yetkazishdir."
+    }
+  },
+  {
+    "id": "g13",
+    "title": "Bekatdagi iPhone",
+    "intro": "Toshkent, «Chorsu» metro bekati chiqishi, 4-iyun soat 18:15. Talaba Madina Yo‘ldosheva telefonda gaplashib turganida yonidan o‘tgan yigit iPhone’ni qo‘lidan yulqib olib, olomon orasiga yugurdi. Madina «To‘xta!» deb qichqirdi, yigit ortiga qarab kuldi va g‘oyib bo‘ldi. Telefon narxi — 9 mln so‘m. Madinaga hech qanday zo‘rlik ishlatilmagan. Tergovchi uch kishini so‘roq qildi.",
+    "suspects": [
+      {"n": "Aziz Mirzayev (velokuryer)", "alibi": "18:00–18:30 Beshyog‘ochda buyurtma yetkazdim, ilova tarixida bor."},
+      {"n": "Sanjar Ro‘ziyev (bozorda yuk tashuvchi)", "alibi": "Chorsuda ishlayman, o‘sha payt aravamni yuklab turgandim, hamma ko‘rgan."},
+      {"n": "Ulug‘bek Toshpo‘latov (ilgari telefon o‘g‘irligi uchun sudlangan)", "alibi": "Men tuzalganman. 18:15 da Olmazordagi uyimda edim."}
+    ],
+    "clues": [
+      "Madina: yigit qora kepkada, bo‘yi baland edi. Uchala gumonlanuvchining bo‘yi ham 180 sm atrofida, uchalasida ham qora kepka bor.",
+      "Ulug‘bekning qo‘shnisi uni 18:10 da hovlida ko‘rgan; telefoni 17:50–19:00 uyidagi Wi‑Fi tarmog‘ida. Bozor kamerasi: Sanjar 18:00–18:30 aravasi yonida.",
+      "Kuryer ilovasi: Aziz buyurtmani 18:05 da «yetkazildi» deb belgilagan, ammo mijoz uni 18:40 da olganini aytdi. Bekat kamerasi: 18:14 da qora kepkali, qizil kuryer sumkali yigit.",
+      "5-iyun telefon Malika bozorida sotuvga qo‘yilgan; sotuvchi do‘kon daftarida «Aziz Mirzayev» deb yozilgan, pasport nusxasi ilova qilingan."
+    ],
+    "answer": 0,
+    "why": "Aziz buyurtmani 18:05 da yetkazganini aytdi, ammo mijoz uni 18:40 da olgan — vaqt bo‘shlig‘i bor. Bekat kamerasidagi qizil kuryer sumkali yigit va telefonni o‘z pasporti bilan sotgani Azizga ishora qiladi. Ulug‘bek uyda, Sanjar aravasi yonida edi.",
+    "law": {
+      "q": "Aziz telefonni Madinaning ko‘z oldida, zo‘rlik ishlatmay yulqib oldi va Madina buni ko‘rayotganini bildi. Qilmish qanday kvalifikatsiya qilinadi?",
+      "o": ["166-m. — talonchilik", "169-m. 2-q. «a» — kissavurlik", "164-m. — bosqinchilik", "165-m. — tovlamachilik"],
+      "c": 0,
+      "e": "Mulk egasining ko‘z oldida olingan va aybdor buni anglagan — talon-toroj ochiq: JK 166-m. talonchilik. Kissavurlik yashirin bo‘ladi; bosqinchilik hayot yoki sog‘liq uchun xavfli zo‘rlik bilan hujumni talab qiladi."
+    }
+  },
+  {
+    "id": "g14",
+    "title": "Elektron jurnaldagi «5»lar",
+    "intro": "Samarqanddagi universitet. 12-iyun yakuniy nazoratdan so‘ng elektron jurnalda 2-kurs talabasi Alisher Normatovning uch fandan «2» baholari «5» ga o‘zgartirildi. O‘zgarish dotsent Lola Karimova akkauntidan soat 23:47 da kiritilgan, lekin dotsent o‘sha payt uxlab yotganini aytdi. Moddiy zarar yo‘q, ammo sessiya natijalari buzilgan. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Alisher Normatov (talaba)", "alibi": "Men IT ni tushunmayman. 23:00 dan keyin yotoqxonada uxladim."},
+      {"n": "Lola Karimova (dotsent)", "alibi": "Akkauntimni kechqurun ishlatmadim. Parolim kabinetimdagi daftarda yozilgan edi."},
+      {"n": "Dilmurod Qosimov (kafedra laboranti)", "alibi": "Kabinetlarni yig‘ishtirib, 18:00 da ketdim. Kechasi tizimga kirmaganman."}
+    ],
+    "clues": [
+      "Tizim jurnali: 23:47 dagi kirish dotsentning kompyuteridan emas, «TTJ-Guest» tarmog‘idagi qurilmadan bo‘lgan. Bu — talabalar turar joyining mehmon Wi‑Fi tarmog‘i.",
+      "Dotsentning telefoni va noutbuki 23:00–07:00 faol bo‘lmagan. Laborantning telefoni 19:00 dan Urgutdagi uyida, «TTJ-Guest»ga hech qachon ulanmagan.",
+      "Kafedra kamerasi: 10-iyun Alisher «kurs ishi topshirish» uchun dotsent kabinetiga kirib, stol ustidagi daftarni telefoniga suratga olgan.",
+      "Yotoqxona routeri: 23:45–23:52 oralig‘ida «TTJ-Guest»ga ulangan yagona qurilma — Alisherning ro‘yxatdagi noutbuki (MAC-manzil mos)."
+    ],
+    "answer": 0,
+    "why": "Kirish talabalar turar joyi tarmog‘idan bo‘lgan — dotsent va laborant bu tarmoqqa ulanmagan. Alisher parol yozilgan daftarni suratga olgan, 23:45–23:52 da tarmoqqa ulangan yagona qurilma esa uning noutbuki. «IT ni tushunmayman» degani dalillarga zid.",
+    "law": {
+      "q": "Alisher dotsent parolida tizimga kirib, baholarni o‘zgartirdi. JK 278²-m. tarkibi uchun qaysi belgi zarur?",
+      "o": ["Ruxsatsiz foydalanish axborotning modifikatsiyasi, nusxasi, yo‘q qilinishi kabi oqibatga sabab bo‘lishi", "G‘arazli maqsad — moddiy foyda olish", "Kamida ko‘p miqdorda moddiy zarar", "Himoyani maxsus dastur bilan buzib kirish — parol bilan kirish yetmaydi"],
+      "c": 0,
+      "e": "JK 278²-m.: ruxsatsiz foydalanish axborotning yo‘q qilinishi, to‘sib qo‘yilishi, modifikatsiyasi, nusxa ko‘chirilishi yoki qo‘lga kiritilishiga sabab bo‘lsa — jinoyat. Baho o‘zgartirish — modifikatsiya; g‘araz yoki zarar shart emas."
+    }
+  },
+  {
+    "id": "g15",
+    "title": "Lentadagi qora chamadon",
+    "intro": "Toshkent xalqaro aeroporti, 27-fevral, Istanbuldan 06:10 da qo‘ngan reys. Bagaj lentasida egasi olmagan qora chamadon qoldi. Kinolog iti uni belgiladi: ichida kiyimlar orasiga yashirilgan gashish qadoqlari. Chamadondagi bagaj birkasi yirtib olingan. Reysdagi yo‘lovchilardan uch kishi bagaj zonasida uzoq turgani uchun so‘roq qilindi.",
+    "suspects": [
+      {"n": "Bahrom Tojiyev", "alibi": "Mening yukim faqat kichkina ryukzak, chamadon topshirmaganman."},
+      {"n": "Nigora Usmonova", "alibi": "Mening chamadonim ko‘k rangda, uni olib chiqib ketdim. Qora chamadon meniki emas."},
+      {"n": "Elyor Hamroyev", "alibi": "Men tranzit yo‘lovchiman, bagajim to‘g‘ridan-to‘g‘ri Olmaotaga ketgan."}
+    ],
+    "clues": [
+      "Birka yirtilgan, lekin chamadon yon tomonidagi aviakompaniya shtrix-kodi qolgan: bagaj Istanbulda aynan shu reysga topshirilgan.",
+      "Nigoraning ko‘k chamadoni chiqishdagi rentgen tasvirida bor, ichida faqat kiyim. Elyorning tranzit bagaji Olmaotada egasiga topshirilganini aviakompaniya tasdiqladi.",
+      "Shtrix-kod bo‘yicha qora chamadon 23 kg vaznda Bahrom Tojiyev nomiga, uning chiptasiga ro‘yxatga olingan.",
+      "Kamera: Bahrom 06:40 da lenta yonida turib, kinolog itni olib kelganini ko‘rgach, chamadonni olmay chiqishga yo‘l olgan. Chamadon tutqichida uning barmoq izlari."
+    ],
+    "answer": 0,
+    "why": "Bahrom chamadon topshirmaganini aytdi, ammo shtrix-kod chamadonni uning chiptasiga bog‘laydi. Nigoraning chamadoni boshqa, Elyorning bagaji Olmaotada. Bahrom kinologni ko‘rib chamadonni tashlab ketgan, tutqichda uning izlari.",
+    "law": {
+      "q": "Gashish miqdori «ko‘p miqdor»ga yetmaydi. Bahrom JK 246-m. (kontrabanda) bo‘yicha javobgar bo‘ladimi?",
+      "o": ["Ha — giyohvandlik vositalari miqdordan qat’i nazar kontrabanda predmeti", "Yo‘q — faqat ko‘p miqdorda javobgarlik", "Yo‘q — faqat ma’muriy javobgarlik", "Yo‘q — faqat 276-m. (sotish maqsadisiz saqlash)"],
+      "c": 0,
+      "e": "JK 246-m. 1-q. giyohvandlik vositalari va psixotrop moddalarni bojxona nazoratini chetlab yoki yashirib chegaradan o‘tkazishni miqdordan qat’i nazar jinoyat deb belgilaydi. Ko‘p miqdor — 2-qismdagi og‘irroq tarkib."
+    }
+  },
+  {
+    "id": "g16",
+    "title": "Shkafdagi tarozi",
+    "intro": "Toshkent, Yunusobod, kollej yonidagi ijara kvartira. 15-oktabr IIB xodimlari tintuv o‘tkazdi: umumiy shkafda 12 ta o‘ramda marixuana, elektron tarozi va bo‘sh zip-paketlar topildi. Bundan oldin kollej o‘quvchisi Telegram’dagi @green_tash akkauntidan o‘ram sotib olganini aytgan edi. Kvartirada uch yigit yashaydi, har biri «meniki emas» deydi.",
+    "suspects": [
+      {"n": "Islom Barotov", "alibi": "Shkaf umumiy. Men faqat kechasi kelib yotaman, kunduzi zavodda ishlayman."},
+      {"n": "Ravshan Mamatqulov", "alibi": "Men chekmayman ham. Kvartiraga ikki hafta oldin ko‘chib keldim."},
+      {"n": "Kamron Sobirov", "alibi": "Chekishimni tan olaman, o‘zim uchun ozroq olaman, lekin sotmayman. O‘ramlar meniki emas."}
+    ],
+    "clues": [
+      "@green_tash akkaunti kvartiradagi Wi‑Fi tarmog‘idan boshqarilgan, xaridorlarga xabarlar asosan 10:00–16:00 oralig‘ida yozilgan.",
+      "Zavod turniketi: Islom oxirgi bir oyda har kuni 08:00–18:00 ish joyida bo‘lgan.",
+      "Kamron qonida marixuana izlari bor, ammo telefonida faqat xarid haqida yozishma; sotuv haqida biror xabar yo‘q, u bilan @green_tash o‘rtasida bog‘lanish topilmadi.",
+      "Tarozi va paketlarda Ravshanning barmoq izlari. @green_tash ga ulangan telefon raqami Ravshan nomiga, u ko‘chib kelishidan bir kun oldin ro‘yxatdan o‘tgan."
+    ],
+    "answer": 1,
+    "why": "Akkaunt kunduzi kvartiradan boshqarilgan — Islom bu vaqtda zavodda. Kamron iste’molchi, sotuvga aloqasi topilmadi. Tarozi va paketlardagi izlar hamda akkaunt raqami Ravshanga tegishli. «Chekmayman» degani sotuvchi emasligini isbotlamaydi.",
+    "law": {
+      "q": "Ravshan marixuanani o‘ramlarga bo‘lib, Telegram orqali o‘quvchilarga sotgan. Qilmish qanday baholanadi?",
+      "o": ["273-m. — o‘tkazish maqsadida saqlash va o‘tkazish", "276-m. — o‘tkazish maqsadisiz saqlash", "Faqat ma’muriy huquqbuzarlik", "246-m. — kontrabanda"],
+      "c": 0,
+      "e": "Tarozi, qadoqlar va xaridorlar bilan yozishma o‘tkazish maqsadini ko‘rsatadi — JK 273-m. Internet orqali sotish 273-m. 4-q. «e» bandidagi og‘irlashtiruvchi belgi. Kamronning o‘zi uchun saqlashi esa 276-m. doirasida baholanadi."
+    }
+  },
+  {
+    "id": "g17",
+    "title": "To‘ydagi ko‘zgu",
+    "intro": "Namangan, to‘yxona, 21-avgust soat 22:30. Raqs paytida mehmonlardan biri hech qanday sababsiz ofitsiantni itarib, yuziga musht urdi, so‘ng stulni zal ko‘zgusiga uloqtirib sindirdi va so‘kinib baqirdi. Ofitsiant burnidan jarohat oldi, to‘y 20 daqiqa to‘xtadi. Shovqin-suronda hujumchi chiqib ketgan. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Qahramon Yo‘ldoshev (kuyovning amakivachchasi)", "alibi": "Men 22:00 da mast bo‘lib qolgan do‘stimni uyiga olib ketdim, voqeani keyin eshitdim."},
+      {"n": "Murodjon Abdullayev (kelinning sobiq sinfdoshi)", "alibi": "Ofitsiant bilan gap talashib qoldik, xolos. Men urmaganman, ko‘zguni ham men sindirmaganman."},
+      {"n": "Akbar Xasanov (to‘yxona qo‘riqchisi)", "alibi": "Men janjalni to‘xtatishga urindim. Qo‘limdagi tirnalish o‘shandan."}
+    ],
+    "clues": [
+      "Videooperator yozuvi: 22:28 da oq ko‘ylakli erkak ofitsiantni itarib, yuziga musht urgan; uning yuzi kadrga tushmagan.",
+      "Taksi ilovasi: Qahramon 22:05 da to‘yxona oldidan buyurtma bergan va 22:40 da Uychi tumanida tushgan.",
+      "To‘y suratlarida o‘sha kechasi oq ko‘ylakda faqat Qahramon va Murodjon bor; Akbar qora qo‘riqchi formasida.",
+      "Ko‘zgu siniqlari orasidagi qon izi Murodjonning kaftidagi yangi kesikka mos. Ofitsiant yuzlashtirishda uni tanidi."
+    ],
+    "answer": 1,
+    "why": "Hujumchi oq ko‘ylakda bo‘lgan — bu Qahramon va Murodjonni qoldiradi, Akbar qora formada. Qahramon 22:05 da taksida ketgan. Ko‘zgu siniqlaridagi qon Murodjonning kesigiga mos, ofitsiant ham uni tanidi.",
+    "law": {
+      "q": "Murodjon ofitsiantni shaxsiy adovatsiz, ko‘pchilik oldida urib, ko‘zguni sindirdi. Qilmishni bezorilik deb baholashning asosiy belgisi qaysi?",
+      "o": ["Jamiyatda yurish-turish qoidalarini qasddan mensimaslik", "Ofitsiantga nisbatan shaxsiy adovat", "Ko‘zgu narxining ko‘p miqdorda bo‘lishi", "Aybdorning mast holatda bo‘lishi"],
+      "c": 0,
+      "e": "JK 277-m.: bezorilik — jamiyatda yurish-turish qoidalarini qasddan mensimaslik bilan bog‘liq urish-do‘pposlash, yengil shikast yoki mulkka zarar. Shaxsiy adovat zamiridagi urish shaxsga qarshi jinoyat sifatida baholanadi; mastlik belgi emas."
+    }
+  },
+  {
+    "id": "g18",
+    "title": "Kiyinish xonasidagi disk",
+    "intro": "Toshkent, Sergeli, fitnes klub kiyinish xonasi, 3-noyabr soat 20:10. Murabbiy Rustam Ahmedovni kimdir orqadan gantel diski bilan urib, o‘mrov suyagini sindirdi. Tibbiy xulosa: hayot uchun xavfli emas, sog‘liq 35 kunga yomonlashgan. Kiyinish xonasida kamera yo‘q, Rustam hujumchini ko‘rmadi. Klubga faqat turniketdagi a’zolik kartasi bilan kiriladi. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Botir Islomov (klubdan chetlatilgan mijoz)", "alibi": "Chetlatilganimdan beri klubga kelmayman. 20:00 da Chirchiqdagi uyimda futbol ko‘rdim."},
+      {"n": "Shoxrux Valiyev (ikkinchi murabbiy)", "alibi": "Rustam bilan mijoz talashamiz, lekin urmaganman. 19:50–20:40 zalda mashg‘ulot o‘tkazdim."},
+      {"n": "Otabek Musayev (administrator)", "alibi": "Butun kech qabulxona peshtaxtasida edim, kiyinish xonasiga kirmadim."}
+    ],
+    "clues": [
+      "Turniket: 19:55 da Botirning bloklanmagan eski kartasi ishlatilgan. Chetlatilgan mijozlar kartasini bloklash — administrator vazifasi.",
+      "Botirning telefoni 19:30–21:00 Chirchiqda; qo‘shnilari uni hovlida futbol ko‘rayotganini tasdiqladi. Zal kamerasi: Shoxrux 19:50–20:40 guruh bilan, zaldan chiqmagan.",
+      "Qabulxona kamerasi 20:04–20:13 oralig‘ida peshtaxtani bo‘sh ko‘rsatadi. Bir hafta oldin Rustamning shikoyati sabab Otabek mukofotdan mahrum qilingan.",
+      "Botirning eski kartasi Otabekning stol tortmasidan topildi; gantel diskida Otabekning barmoq izlari."
+    ],
+    "answer": 2,
+    "why": "Botirning kartasi ishlatilgan, ammo Botir Chirchiqda edi, karta esa Otabekning tortmasidan chiqdi. Otabek peshtaxtadan jilmaganini aytdi, lekin kamera 20:04–20:13 da uni yo‘q ko‘rsatadi. Shoxrux zalda edi. Diskdagi izlar va motiv Otabekka ishora qiladi.",
+    "law": {
+      "q": "Shikast hayot uchun xavfli bo‘lmagan, sog‘liq 35 kunga yomonlashgan. Qanday shikast?",
+      "o": ["Qasddan o‘rtacha og‘ir shikast (105-m.)", "Qasddan og‘ir shikast (104-m.)", "Qasddan yengil shikast (109-m.)", "Ehtiyotsizlikdan shikast"],
+      "c": 0,
+      "e": "JK 105-m.: hayot uchun xavfli bo‘lmagan, ammo sog‘liqni kamida 21 kun, lekin 4 oydan ko‘p bo‘lmagan muddatga yomonlashtirgan shikast — o‘rtacha og‘ir. Yengil — 6 kundan 21 kungacha. Disk — qurol sifatida ishlatilgan ashyo: 105-m. 2-q. «m»."
+    }
+  },
+  {
+    "id": "g19",
+    "title": "Hokimlikdagi «tanish»",
+    "intro": "Qarshi. Tadbirkor Sevara Qodirova sex qurish uchun yer uchastkasini bir yildan beri kutardi. Mart boshida unga «hokim o‘rinbosarining odami» deb tanishtirilgan kishi qo‘ng‘iroq qilib, «10 ming dollar bersangiz, masala hal» dedi. Sevara 5-mart 19:30 da bog‘da, oq «Gentra»dagi erkakka konvert berdi. Uchastka ajratilmadi, raqam o‘chdi. Sevara IIBga arz qildi. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Jamshid Rahmonov (hokim o‘rinbosari)", "alibi": "Hech kimdan pul olmaganman, Sevarani tanimayman. 5-mart kuni Toshkentda kengashda edim."},
+      {"n": "Nodir Eshonqulov (hokimlik haydovchisi)", "alibi": "Men faqat rahbarlarni tashiyman, bunday ishlarga aralashmayman. Kechqurun uyda edim."},
+      {"n": "Hamid Turdiyev (Sevaraning qo‘shnisi)", "alibi": "Sevaraga «hokimlikda tanishim bor» deb raqam berganim rost, xolos. Pulni ko‘rmaganman."}
+    ],
+    "clues": [
+      "Sevara: konvert olgan erkak ko‘zoynakli, tibbiy niqobda edi; raqamni Hamid bergan. Hamid bilan uchrashuvdan keyin unga hech qanday pul o‘tkazilmagan.",
+      "Jamshid 5-mart Toshkentdagi kengashda — mehmonxona va aviachipta qaydlari bor. Uning va oila a’zolarining hisoblarida yangi mablag‘ yo‘q.",
+      "Hamid bergan raqam Nodir nomiga rasmiylashtirilmagan, lekin bu SIM-karta Nodirning telefonida ishlagan (IMEI mos). Hamid 19:00–21:00 to‘yda, videoda ko‘rinadi.",
+      "Bog‘ kamerasi: 19:31 da hokimlikning oq «Gentra»si; o‘sha kuni avtomobil Nodirga biriktirilgan. 7-mart Nodir 9 800 dollarga naqd mashina sotib olgan."
+    ],
+    "answer": 1,
+    "why": "Jamshid Toshkentda edi, pul unga yetmagan. Hamid faqat raqam bergan va o‘sha payt to‘yda edi. Qo‘ng‘iroq qilgan SIM Nodirning telefonida ishlagan, konvert berilgan payt bog‘da unga biriktirilgan «Gentra» turgan, ikki kundan keyin u naqd mashina olgan.",
+    "law": {
+      "q": "Nodir pulni o‘rinbosarga berish niyatida emas edi, o‘zida qoldirdi. Uning qilmishi qanday baholanadi?",
+      "o": ["Firibgarlik (168-m.)", "Pora olish (210-m.)", "Pora olish-berishda vositachilik (212-m.)", "O‘zlashtirish (167-m.)"],
+      "c": 0,
+      "e": "Nodir mansabdor emas va pulni hech kimga yetkazish niyati bo‘lmagan — «pora» bahonasida aldab mulkni qo‘lga kiritgan: JK 168-m. firibgarlik. 212-m. poraning haqiqatan berilishiga qaratilgan faoliyatni talab qiladi."
+    }
+  },
+  {
+    "id": "g20",
+    "title": "Kredit bo‘limidagi diplom",
+    "intro": "Toshkent, tijorat banki bosh ofisi. Kredit bo‘limiga faqat oliy iqtisodiy ma’lumotli mutaxassislar olinadi. Oktabrda bankka anonim xat keldi: «Bo‘limdagi yangi xodimlardan birining diplomi sotib olingan». Ichki audit sentabrda ishga olingan uch mutaxassisning hujjatlarini oliy ta’lim reyestri va xorijiy universitetlar bilan solishtirdi. Uch kishi tushuntirish berdi.",
+    "suspects": [
+      {"n": "Shahzod Ortiqov", "alibi": "Toshkentdagi iqtisodiyot universitetini 2019 yilda bitirganman, diplomim reyestrda bor."},
+      {"n": "Feruza Nurmatova", "alibi": "Moskvadagi universitetni sirtqi bitirganman, diplomim apostil bilan tasdiqlangan."},
+      {"n": "Laziz Haydarov", "alibi": "Samarqanddagi institutni 2021 yilda bitirganman. Diplomni o‘zim borib olganman."}
+    ],
+    "clues": [
+      "Reyestr: Shahzod diplomining raqami, F.I.Sh. va bitirgan yili mos. Laziz diplomidagi raqam ham reyestrda mavjud.",
+      "Feruzaning apostili Rossiya ta’lim vazirligi bazasida tasdiqlangan; universitet uning bitirganini rasmiy xat bilan tasdiqladi.",
+      "Reyestrga ko‘ra Laziz diplomidagi raqam 2021 yilda boshqa shaxs — Lazokat Haydarova nomiga berilgan; Laziz nomiga hech qanday diplom yo‘q.",
+      "Lazizning telefonida 2023 yildagi «diplom 900$» yozishmasi va diplom maketi topildi. Kadrlar bo‘limi diplomni ishga kirishda uning o‘zi topshirganini tasdiqladi."
+    ],
+    "answer": 2,
+    "why": "Raqamning reyestrda borligi yetarli emas: u boshqa shaxsga berilgan, Laziz nomiga diplom yo‘q. Shahzod va Feruzaning diplomlari rasman tasdiqlandi. Lazizning yozishmasi diplomni sotib olganini, kadrlar bo‘limi esa uni o‘zi topshirganini ko‘rsatadi.",
+    "law": {
+      "q": "Diplomni Lazizning o‘zi yasamagan — u sotib olib, ishga kirishda topshirgan. Undan foydalangani uchun javobgarmi?",
+      "o": ["Ha — qalbaki hujjatdan bila turib foydalanish (228-m.)", "Yo‘q — faqat soxtalashtirgan shaxs javobgar", "Yo‘q — tijorat banki davlat organi emas", "Yo‘q — faqat intizomiy javobgarlik"],
+      "c": 0,
+      "e": "JK 228-m.: hujjatning qalbaki ekanligini bila turib undan foydalanish alohida jinoyat sifatida belgilangan. Diplom — muayyan huquq beradigan rasmiy hujjat; uni qaysi tashkilotga topshirgani ahamiyatsiz."
+    }
+  },
+  {
+    "id": "g21",
+    "title": "Bankomat yonidagi «Damas»",
+    "intro": "Farg‘ona, 2-dekabr soat 02:30. Patrul bank bankomati yonidagi qorong‘i hovlida turgan oq «Damas»ga yaqinlashganda, haydovchi o‘rindig‘idan bir kishi sakrab tushib qochib ketdi. Ichida gaz kesgich, ballon, metall arra va ikkita niqob topildi; bankomatga hali tegilmagan. Mashina ijaraga berilgan. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Komil Abdurahmonov (Damas egasi)", "alibi": "Damasni 1-dekabr kechqurun Ixtiyorga yuk tashish uchun berdim. Tunda uyda edim."},
+      {"n": "Ixtiyor Mahmudov (bankomatlarga xizmat ko‘rsatuvchi texnik)", "alibi": "Damasni olganim rost, lekin 23:00 da Komilning uyi oldiga qaytarib qo‘ydim, kalitni pochta qutisiga tashladim."},
+      {"n": "Sardor Jo‘rayev (inkassator)", "alibi": "Bankomatlarga pul joylash jadvalini bilaman, lekin hech kimga aytmadim. Tunda uyda edim."}
+    ],
+    "clues": [
+      "Bank: 1-dekabr kechqurun shu bankomatga 600 mln so‘m joylangan. Jadvalni inkassatorlar va xizmat ko‘rsatuvchi texniklar biladi.",
+      "Komil uyining kamerasi: 22:10 dan ertalabgacha uy oldiga hech qanday «Damas» kelmagan; Komilning o‘zi 22:10 dan uyda.",
+      "Gaz kesgichni 28-noyabr bozordan bank texnigi formasidagi yigit naqd sotib olgan; inkassatorlar formasi boshqa — kulrang zirhli nimcha. Sardorning telefoni tun bo‘yi uyida.",
+      "Niqob va gaz kesgich dastasida Ixtiyorning barmoq izlari. Uning telefoni 02:10–02:30 oralig‘ida bankomat yonidagi bazaviy stansiyaga ulangan."
+    ],
+    "answer": 1,
+    "why": "Ixtiyor Damasni qaytarganini aytdi, ammo Komilning kamerasi mashina kelmaganini ko‘rsatadi. Gaz kesgichni texnik formasidagi yigit olgan, asbob va niqobda Ixtiyorning izlari, telefoni voqea paytida bankomat yonida. Sardor uyda edi.",
+    "law": {
+      "q": "Ixtiyor asboblarni tayyorlab bankomat yoniga keldi, lekin uni kesishga kirishmasdan patruldan qochdi. Bu qaysi bosqich?",
+      "o": ["Jinoyatga tayyorgarlik", "Jinoyatga suiqasd", "Ixtiyoriy qaytish — javobgarlik yo‘q", "Jazolanmaydigan jinoiy niyat"],
+      "c": 0,
+      "e": "JK 25-m. 1-q.: shart-sharoit yaratish (asbob olish, joyga kelish) o‘ziga bog‘liq bo‘lmagan sabab bilan bajarilish boshlanguncha to‘xtatilgan — tayyorgarlik. Patrul tufayli qochish ixtiyoriy qaytish emas."
+    }
+  },
+  {
+    "id": "g22",
+    "title": "Sotilmagan o‘yin akkaunti",
+    "intro": "Buxoro. 9-sinf o‘quvchisi Asadbek Telegram’da @pro_seller_bx dan mashhur onlayn o‘yinning «top» akkauntini 1,2 mln so‘mga sotib olmoqchi bo‘lib, pulni ko‘rsatilgan kartaga o‘tkazdi. Akkaunt berilmadi, sotuvchi uni bloklab qo‘ydi. Ota-onasi IIBga ariza berdi. Karta egasi va akkaunt bilan bog‘liq uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Sanjar Hakimov (19 yosh, o‘yin klubi xodimi)", "alibi": "Akkaunt sotish bilan shug‘ullanmayman. Kartam meniki, lekin uni boshqalar ham ishlatib turadi."},
+      {"n": "Javlon Rahimov (15 yosh, Asadbekning maktabdoshi)", "alibi": "Men faqat o‘yin o‘ynayman. Sotuvchi kimligini bilmayman."},
+      {"n": "Feruz Olimov (17 yosh, kollej talabasi)", "alibi": "Mening ham akkauntlarim bor, lekin Asadbekka hech narsa sotmadim."}
+    ],
+    "clues": [
+      "Pul Sanjar nomidagi kartaga tushgan. Sanjar: «Klubdagi doimiy mijoz bolalarga kartamni o‘yin ichidagi xaridlar uchun ilovasi bilan berib turaman».",
+      "@pro_seller_bx Asadbekka 2-oktabr 16:00–16:30 da yozgan. Feruz o‘sha kuni Toshkentdagi kibersport turnirida, telefoni Toshkentda qayd etilgan.",
+      "Sanjar 2-oktabr 14:00–20:00 klubda smenada, kamerada telefoni bilan shug‘ullanmagan. Klub kamerasi: 15:50 da Javlon Sanjardan kartani olib ketgan.",
+      "Javlonning telefonida @pro_seller_bx akkaunti ochiq, Asadbek bilan yozishma saqlangan; kartadagi pul uning telefonidagi ilova orqali boshqa hisobga o‘tkazilgan."
+    ],
+    "answer": 1,
+    "why": "Feruz Toshkentda edi, Sanjar esa smenada va kartani 15:50 da Javlonga bergan. Yozishma 16:00 da boshlangan, @pro_seller_bx akkaunti va pul o‘tkazmasi Javlonning telefonidan. «Sotuvchini bilmayman» degani yolg‘on.",
+    "law": {
+      "q": "Javlon 15 yoshda. U o‘yin akkauntini sotaman deb aldab pulni olgan. Firibgarlik uchun jinoiy javobgarmi?",
+      "o": ["Yo‘q — 168-m. uchun javobgarlik 16 yoshdan", "Ha — 14 yoshdan javobgar", "Ha — 13 yoshdan javobgar", "Ha — o‘rniga ota-onasi jinoiy javobgar"],
+      "c": 0,
+      "e": "JK 17-m.: umumiy javobgarlik yoshi — 16. 14 yoshdan javobgarlik ro‘yxatida 164–166, 169-m. bor, 168-m. (firibgarlik) yo‘q. Zarar fuqarolik tartibida qoplanadi; ota-onaning jinoiy javobgarligi bo‘lmaydi."
+    }
+  },
+  {
+    "id": "g23",
+    "title": "Kichkina «xaridor»",
+    "intro": "Toshkent, savdo markazidagi elektronika do‘koni, 11-sentabr soat 17:40. Kamerada 12 yoshli bola vitrinadan ikki juft simsiz quloqchinni yashirincha cho‘ntagiga solib chiqib ketgani ko‘rinadi. Xavfsizlik xodimi bolani 18:10 da qayta kirganida ushladi, quloqchinlar yonida yo‘q edi. Bola: «Bir amaki 100 ming beraman, olib chiq, dedi». Uch katta kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Erkin Sodiqov (bolaning qo‘shnisi)", "alibi": "Bola bilan salomlashib yuraman, xolos. Kechqurun ishxonamda edim."},
+      {"n": "Rustam Bakirov (savdo markazi xavfsizlik xodimi)", "alibi": "Smenada edim. Bolani o‘zim ushladim, avval uni hech ko‘rmaganman."},
+      {"n": "Nurbek Qayumov (bolaning amakisi)", "alibi": "Jiyanimni bunday ishga hech qachon undamayman. O‘sha kuni Samarqandda to‘yda edim."}
+    ],
+    "clues": [
+      "Bola: «Amaki ko‘k «Nexia»da kutib turdi, quloqchinni olgach, mashinada pul berdi». Erkin va Nurbekda ko‘k «Nexia» bor; Rustam velosipedda yuradi.",
+      "Rustam 16:00–20:00 smenada, monitor xonasi kamerasida doim ko‘rinadi.",
+      "Nurbek 16:00–19:00 Samarqanddagi to‘yda — to‘y videosida ko‘rinadi, mashinasi to‘yxona oldida turgan.",
+      "Parkovka kamerasi: 17:44 da bola davlat raqami aniq ko‘ringan Erkinning «Nexia»siga o‘tirgan. 12-sentabr quloqchinlar Erkinning e’lonida sotuvga qo‘yilgan."
+    ],
+    "answer": 0,
+    "why": "Ko‘k «Nexia» Erkin va Nurbekni qoldiradi, Rustam esa smenada edi. Nurbek Samarqanddagi to‘yda bo‘lgan. Bola Erkinning mashinasiga o‘tirgani kamerada aniq, quloqchinlar ertasi kuni uning e’lonida chiqdi.",
+    "law": {
+      "q": "Erkin do‘konga kirmadi: u 12 yoshli bolani pul evaziga o‘g‘irlikka ko‘ndirdi. Uning roli qanday?",
+      "o": ["Bajaruvchi — javobgarlikka tortilmaydigan shaxsdan foydalangan", "Dalolatchi", "Yordamchi", "Javobgar emas — o‘g‘irlikni bola qilgan"],
+      "c": 0,
+      "e": "JK 28-m. 2-q.: javobgarlikka tortilishi mumkin bo‘lmagan shaxslardan foydalanib jinoyat sodir etgan shaxs — bajaruvchi (vositali ijro). 12 yoshli bola 169-m. uchun javobgar emas (17-m.), shuning uchun Erkin o‘g‘rilikning bajaruvchisi."
+    }
+  },
+  {
+    "id": "g24",
+    "title": "Qulfsiz telefon",
+    "intro": "Toshkent, IT parkdagi kofe-zona, 7-mart soat 13:05. Dasturchi Kamola Ergasheva telefonini qulfsiz stolda qoldirib, 10 daqiqaga chiqib ketdi. Qaytgach ko‘rdi: bank ilovasidan 18 mln so‘m noma’lum kartaga o‘tkazilgan, tasdiq SMS’i o‘chirilgan. Kamolani hech kim aldamagan, qo‘ng‘iroq ham qilmagan. Stol yonida bo‘lgan uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Akrom Toshev (hamkasbi)", "alibi": "Kofe navbatida edim, keyin 13:10 gacha o‘z telefonimda o‘tirdim. Kamolaning telefoniga tegmadim."},
+      {"n": "Dildora Nazarova (stajyor)", "alibi": "13:00 dan 13:30 gacha majlis xonasida intervyuda edim."},
+      {"n": "Bekzod Sharipov (kuryer)", "alibi": "Kofe yetkazib, darrov chiqib ketdim, telefonga tegmadim."}
+    ],
+    "clues": [
+      "Bank: o‘tkazma 13:07 da Kamolaning telefonidan qilingan, ilovaga PIN-kod bilan kirilgan. Kamola PIN-kodni hamkasblari oldida tez-tez ochiq kiritardi.",
+      "Majlis xonasi yozuvi: Dildora 12:58–13:35 intervyu panelida, xonadan chiqmagan.",
+      "Turniket: Bekzod 13:03 da yetkazib, 13:04 da binodan chiqqan.",
+      "Pul tushgan karta Akromning akasi nomida; 13:20 da undan naqd pul yechib olgan bankomat kamerasida Akrom ko‘rinadi."
+    ],
+    "answer": 0,
+    "why": "PIN-kodni hamkasblar ko‘rgan. Dildora o‘sha payt intervyuda, Bekzod 13:04 da binodan chiqib ketgan — 13:07 dagi o‘tkazmani qila olmasdi. Pul Akromning akasi kartasiga tushgan, uni Akromning o‘zi yechib olgan.",
+    "law": {
+      "q": "Akrom hech kimni aldamay, Kamolaning telefonidagi bank ilovasiga yashirincha kirib pulni o‘tkazdi. Qilmish qanday baholanadi?",
+      "o": ["O‘g‘rilik — axborot tizimiga ruxsatsiz kirib (169-m. 3-q. «b»)", "Firibgarlik — axborot tizimidan foydalanib (168-m.)", "O‘zlashtirish (167-m.)", "Faqat kompyuter axborotidan ruxsatsiz foydalanish (278²-m.)"],
+      "c": 0,
+      "e": "Pul aldovsiz, yashirin olingan — o‘g‘rilik. Bank ilovasiga egasining ruxsatisiz kirish — 169-m. 3-q. «b» bandidagi og‘irlashtiruvchi belgi. Firibgarlikda jabrlanuvchi aldanib, mulkni o‘zi beradi."
+    }
+  },
+  {
+    "id": "g25",
+    "title": "Bozordagi 200 minglik",
+    "intro": "Qo‘qon dehqon bozori, 14-aprel. Kun yakunida olti sotuvchi kassasidan bir xil seriyali qalbaki 200 000 so‘mlik banknotalar chiqdi: rangli printerda bosilgan, suv belgisi xira. Qalbakilar ilk qarashda haqiqiysidan farq qilmaydi. Sotuvchilar shubhani o‘sha kuni yirik pul bilan to‘lagan uch xaridorga qaratdi.",
+    "suspects": [
+      {"n": "Abbos Qurbonov (to‘y uchun guruch olgan)", "alibi": "Pulni ertalab bankomatdan yechganman, chekim bor."},
+      {"n": "Shavkat Ne’matov (qo‘shni viloyatdan kelgan xaridor)", "alibi": "Bozorga sabzavot olish uchun keldim, faqat bitta rastadan xarid qildim."},
+      {"n": "Gulchehra Aminova (meva ulgurji xaridori)", "alibi": "Pulni do‘konim tushumidan oldim. Qalbaki pulni umuman ko‘rmaganman."}
+    ],
+    "clues": [
+      "Barcha banknotalar seriyasi bir xil — AA 4417…; olti sotuvchi turli rastalarda: sabzavot, guruch, ziravor, choy.",
+      "Abbosning cheki: bankomat 09:12 da 4 mln so‘m bergan; inkassatsiyada bankomat kassetasida qalbaki banknota topilmadi. Guruch sotuvchisidagi 200 minglik esa haqiqiy chiqdi.",
+      "Olti sotuvchidan beshtasi xaridorni «qora kurtkali, mo‘ylovli erkak» deb tasvirladi: u 30–50 minglik mayda xarid qilib, qaytimini haqiqiy pulda olgan.",
+      "Shavkat cho‘ntagidan yana 14 ta AA 4417… seriyali banknota hamda ularni «tanish»dan arzon sotib olgani haqidagi yozishma topildi."
+    ],
+    "answer": 1,
+    "why": "Abbosning puli bankomatdan va haqiqiy chiqdi. Xaridor erkak bo‘lgan — bu Gulchehrani chiqaradi. Mayda xarid qilib, haqiqiy qaytim olish usuli bitta rastada savdo qilganini aytgan Shavkatga zid; cho‘ntagidagi 14 ta xuddi shu seriyali banknota uni fosh qiladi.",
+    "law": {
+      "q": "Shavkat qalbaki pullarni o‘zi yasamagan: arzon sotib olib, bozorda ishlatgan. U JK 176-m. bo‘yicha javobgarmi?",
+      "o": ["Ha — qalbaki pulni o‘tkazish ham jinoyat", "Yo‘q — faqat yasagan shaxs javobgar", "Yo‘q — faqat firibgarlik (168-m.)", "Yo‘q — faqat ma’muriy javobgarlik"],
+      "c": 0,
+      "e": "JK 176-m. o‘tkazish maqsadida qalbaki pul yasash bilan birga uni o‘tkazishni ham jinoyat deb belgilaydi. Banknota haqiqiysiga o‘xshash va muomalaga chiqarilgan — firibgarlik emas, 176-m."
+    }
+  },
+  {
+    "id": "g26",
+    "title": "Ombordagi pichoq",
+    "intro": "Jizzax, qurilish mollari ombori, 30-noyabr soat 01:00. Ombordan 60 mln so‘mlik mis kabel olib ketildi. Qorovul Ergash ota uyg‘onib, ichkariga kirganida niqobli ikki kishidan biri unga pichoq urib, qo‘lini yaraladi. Uchinchi sherik tashqarida mashinada kutgan. Uch gumonlanuvchi qo‘lga olindi: kabel o‘g‘irlashga kelishganini uchalasi ham tan oldi, ammo pichoqni hech biri bo‘yniga olmayapti.",
+    "suspects": [
+      {"n": "Ziyod Qobilov", "alibi": "Men mashinada kutib turdim, omborga umuman kirmadim."},
+      {"n": "Toxir Bozorov", "alibi": "Ichkarida kabel tashidim, qorovulni ko‘rmadim ham."},
+      {"n": "Nurillo Saidov", "alibi": "Men ham ichkarida edim, lekin pichoq olib yurmayman. Qorovulni Toxir itardi."}
+    ],
+    "clues": [
+      "Qorovul: «Pichoqni o‘ng qo‘lida ushlab urdi». Telegram yozishmasida reja: «qorovul uxlaganda jimgina olamiz, hech kimga tegmaymiz».",
+      "Ombor darvozasidagi kamera: Ziyod butun vaqt mashina rulida, mashinadan tushmagan.",
+      "Travmpunkt qaydi: Toxirning o‘ng qo‘li 2 haftadan beri gipsda; u kabelni faqat chap qo‘li bilan sudragan.",
+      "Pichoq ombor yonidagi ariqdan topildi; dastasida Nurilloning barmoq izlari va qorovulning qoni."
+    ],
+    "answer": 2,
+    "why": "Ziyod mashinadan tushmagan, Toxirning o‘ng qo‘li gipsda — o‘ng qo‘lda pichoq ushlay olmasdi. Pichoqdagi izlar va qorovul qoni Nurilloga ishora qiladi. «Toxir itardi» degani gipsli qo‘l bilan to‘g‘ri kelmaydi.",
+    "law": {
+      "q": "Sheriklar faqat yashirin o‘g‘rilikka kelishgan; pichoqni Nurillo o‘zboshimchalik bilan ishlatdi. Toxir va Ziyod nima uchun javob beradi?",
+      "o": ["Faqat kelishilgan o‘g‘rilik uchun", "Bosqinchilik uchun — guruh bir butun", "Qorovulga yetkazilgan shikast uchun ham", "Hech narsa uchun — jinoyatni Nurillo og‘irlashtirgan"],
+      "c": 0,
+      "e": "JK 30-m. 4-q.: boshqa ishtirokchilar niyati bilan qamrab olinmagan qilmish uchun uni sodir etgan shaxs javob beradi (bajaruvchi eksessi). Pichoq uchun faqat Nurillo; Toxir va Ziyod guruh bo‘lib o‘g‘rilik uchun javobgar."
+    }
+  },
+  {
+    "id": "g27",
+    "title": "Iskala chetida",
+    "intro": "Toshkent, Yashnobod, to‘qqiz qavatli uy qurilishi, 16-iyul soat 11:20. Montajchi Shuhrat Ergashev 4-qavat iskalasidan qulab, oyog‘i va umurtqasidan og‘ir jarohat oldi. Unda xavfsizlik kamari bo‘lmagan, iskala chetida to‘siq yo‘q edi. Inspeksiya kim aybdorligini aniqlashi kerak. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Ravshan Olimjonov (uchastka prorabi)", "alibi": "Kamarlar omborda bor edi, ishchilar o‘zi olmaydi. Men ertalab yo‘riqnoma o‘tkazganman."},
+      {"n": "Shavkat Rajabov (kran operatori)", "alibi": "Iskalaga aloqam yo‘q. Shuhrat yiqilganda yuk ko‘tarmayotgandim."},
+      {"n": "Muzaffar Qosimov (Shuhratning sherigi)", "alibi": "Biz yonma-yon ishladik, men uni itarmadim. U o‘zi muvozanatni yo‘qotdi."}
+    ],
+    "clues": [
+      "Kran jurnali va sensorlar: 11:00–11:40 kran to‘xtab turgan, iskalaga hech qanday yuk urilmagan.",
+      "Qo‘shni bino kamerasi: yiqilish paytida Muzaffar 3 metr narida, Shuhratga tegmagan; Shuhrat to‘siqsiz chetdan qadam bosib qulagan.",
+      "Ombor jurnali: 1-iyuldan beri kamarlar berilmagan. Omborchi: «Prorab kamarlarni faqat tekshiruv kuni ber, buzilib ketadi», degan.",
+      "Yo‘riqnoma jurnalidagi 16-iyul imzolari soat 15:00 da, hodisadan keyin qo‘yilgan. Buyruq bilan Ravshan uchastkada mehnat muhofazasi uchun mas’ul etib tayinlangan."
+    ],
+    "answer": 0,
+    "why": "Kran to‘xtab turgan, Muzaffar Shuhratga tegmagan — yiqilish kamarsiz va to‘siqsiz ishlash oqibati. Kamarlarni bermaslik buyrug‘ini Ravshan bergan, yo‘riqnoma imzolari esa hodisadan keyin to‘ldirilgan. U mehnat muhofazasi uchun mas’ul shaxs.",
+    "law": {
+      "q": "Ravshan Shuhratning yiqilishini istamagan, lekin ishchilarni kamarsiz ishlatgan. JK 257-m. bo‘yicha kim javobgar bo‘la oladi?",
+      "o": ["Faqat qoidalarga rioya etilishi uchun mas’ul shaxs", "Har qanday 16 yoshga to‘lgan shaxs", "Faqat korxona rahbari", "Jabrlanuvchining o‘zi"],
+      "c": 0,
+      "e": "JK 257-m. — maxsus subyektli jinoyat: qoidalarni ularga rioya etilishi uchun mas’ul shaxs buzsa va bu o‘rtacha og‘ir yoki og‘ir tan jarohatiga sabab bo‘lsa. Buyruq bilan tayinlangan prorab — aynan shunday subyekt."
+    }
+  },
+  {
+    "id": "g28",
+    "title": "Trassadagi «tormoz»",
+    "intro": "Samarqand–Buxoro avtoyo‘li, 214-km dagi YHXB posti. 8-avgust soat 15:40 da haydovchi Sobir Mamadaliyev to‘xtatildi. Inspektor hujjatlarni olib: «Tormozingiz nosoz, mashinani jarima maydonchasiga jo‘nataman. 500 ming bersangiz, ketaverasiz», dedi. Sobir aka pulni berdi; mashina bir hafta oldin texnik ko‘rikdan o‘tgan edi. U o‘sha kuniyoq arz qildi, lekin inspektorni aniq tanimaydi. Postda uch xodim navbatchi edi.",
+    "suspects": [
+      {"n": "Katta leytenant Anvar Tursunov", "alibi": "14:00–16:00 post binosida bayonnomalar bilan o‘tirdim, yo‘lga chiqmadim."},
+      {"n": "Leytenant Bahodir Sultonov", "alibi": "Yo‘lda edim, lekin faqat yuk mashinalarini to‘xtatdim. Yengil mashinalarga tegmadim."},
+      {"n": "Serjant Ilyos Komilov", "alibi": "15:30–16:00 postdan 2 km dagi oshxonada tushlik qildim."}
+    ],
+    "clues": [
+      "Sobir aka: inspektor ko‘krak kamerasini o‘chiq holda taqqan, nimchasidagi ism nishonini qo‘li bilan to‘sib turgan.",
+      "Post kamerasi: Anvar 14:00–16:10 bino ichida monitor oldida. Oshxona kamerasi: Ilyos 15:32 dan 15:55 gacha ichkarida.",
+      "Bahodirning ko‘krak kamerasi 15:35–15:50 oralig‘ida «batareya tugadi» deb o‘chgan; boshqa vaqtdagi yozuvlarda faqat yuk mashinalari.",
+      "Avtoyo‘l kamerasi: 15:41 da Sobirning «Cobalt»i yonida Bahodir turibdi. 15:58 da Bahodir yaqin shoxobchadagi bankomat orqali o‘z kartasiga 500 ming so‘m naqd kiritgan."
+    ],
+    "answer": 1,
+    "why": "Anvar binoda, Ilyos oshxonada kamerada ko‘rinadi. Bahodirning kamerasi aynan voqea vaqtida «o‘chgan», yo‘l kamerasi esa uni 15:41 da Sobirning mashinasi yonida ko‘rsatadi. 17 daqiqadan so‘ng u aynan 500 ming so‘mni kartasiga kiritgan.",
+    "law": {
+      "q": "Bahodir asossiz «mashinani jarima maydonchasiga jo‘nataman» deb qo‘rqitib pul oldi. Qilmish qanday baholanadi?",
+      "o": ["Tamagirlik yo‘li bilan pora olish (210-m. 2-q. «v»)", "Tovlamachilik (165-m.)", "Firibgarlik (168-m.)", "Hokimiyat vakolatini suiiste’mol qilish — pora emas"],
+      "c": 0,
+      "e": "Mansabdor shaxs o‘z vakolatidan foydalanib, qonuniy manfaatlarga zarar yetkazish bilan qo‘rqitib pul talab qilsa — tamagirlik yo‘li bilan pora olish: JK 210-m. 2-q. «v». Tovlamachilik umumiy subyekt tomonidan, xizmat mavqeisiz sodir etiladi."
+    }
+  },
+  {
+    "id": "g29",
+    "title": "O‘chirilgan serverlar",
+    "intro": "Toshkent, «TezYuk» logistika kompaniyasi. 20-yanvar soat 02:00 da buyurtmalar serveri ishdan chiqdi: disklar formatlangan, zaxira nusxalar o‘chirilgan. Kompaniya uch kun ishlay olmadi, mijozlar ma’lumoti esa o‘g‘irlanmagan. Tizimga administrator huquqi bilan kirishi mumkin bo‘lgan uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Sherali Ahmedov (bir hafta oldin bo‘shatilgan tizim administratori)", "alibi": "Bo‘shatilganda barcha parollarni topshirdim. O‘sha tunda Dubayga uchishga ketayotgandim."},
+      {"n": "Komila Rasulova (yangi administrator)", "alibi": "Men faqat kunduzi ishlayman, tunda VPN orqali kirmayman."},
+      {"n": "Davron Yo‘ldoshev (IT bo‘limi boshlig‘i)", "alibi": "Barcha kalitlar menda, lekin o‘z kompaniyamga zarar qilarmidim? Tunda uxlab yotgandim."}
+    ],
+    "clues": [
+      "Server jurnali: 01:55 da «backup_svc» xizmat akkaunti orqali VPN’ga kirilgan. Bu akkaunt hujjatlarda yo‘q, u 2 oy oldin yaratilgan.",
+      "Komilaning VPN kaliti siyosatga ko‘ra 18:00 dan bloklangan. Davronning noutbuki o‘sha tun ofis seyfida, uning uy manzilidan VPN ulanishi qayd etilmagan.",
+      "VPN ulanishi IP-manzili — Toshkent xalqaro aeroportining jamoat Wi‑Fi tarmog‘i. Sherali 03:30 dagi Dubay reysiga 01:20 da ro‘yxatdan o‘tgan.",
+      "«backup_svc» 2 oy oldin Sherali ishlagan paytda uning ish kompyuteridan yaratilgan. Aeroport kamerasi: 01:50–02:05 da u kutish zalida noutbuk bilan o‘tirgan."
+    ],
+    "answer": 0,
+    "why": "Kirish yashirin «backup_svc» akkaunti orqali aeroport Wi‑Fi’idan bo‘lgan. Komilaning kaliti bloklangan, Davronning noutbuki seyfda. Akkauntni Sherali o‘z kompyuteridan yaratgan va ulanish paytida aeroportda noutbuk bilan o‘tirgan — «parollarni topshirdim» degani yetarli emas.",
+    "law": {
+      "q": "Sherali alam bilan kompaniya serverlarini qasddan ishdan chiqardi, ma’lumotni o‘g‘irlamadi. Qilmish qanday baholanadi?",
+      "o": ["Kompyuter sabotaji (278⁵-m.)", "Axborotlashtirish qoidalarini buzish (278¹-m.)", "Telekommunikatsiya tarmog‘idan ruxsatsiz foydalanish (278⁷-m.)", "Jinoyat emas — ma’lumot o‘g‘irlanmagan"],
+      "c": 0,
+      "e": "JK 278⁵-m.: o‘zganing yoki xizmatdagi kompyuter uskunasini qasddan ishdan chiqarish, kompyuter tizimini buzish — kompyuter sabotaji. 278¹-m. himoya choralarini ko‘rmaslik, 278⁷-m. xalqaro trafik haqida."
+    }
+  },
+  {
+    "id": "g30",
+    "title": "Eshik oldidan qaytgan sherik",
+    "intro": "Urganch, ko‘p qavatli uy, 5-qavat. 2-fevral soat 14:00–16:00 oralig‘ida pensioner Saodat opaning kvartirasidan 40 mln so‘mlik tilla taqinchoqlar o‘g‘irlandi. Eshik buzilmagan — nusxa kalit bilan ochilgan. Saodat opa o‘sha payt shifoxonada edi. Kalitga bir hafta oldin santexnik ega bo‘lgan, jiyani esa uyda ko‘p bo‘lardi. Uch kishi so‘roq qilindi.",
+    "suspects": [
+      {"n": "Oybek Matyoqubov (Saodat opaning jiyani)", "alibi": "Xolamning uyiga kalitim yo‘q. 14:00–16:00 sport zalida edim."},
+      {"n": "Xurshid Qalandarov (santexnik)", "alibi": "Kalitni ta’mirdan keyin o‘sha kuniyoq qaytarib berdim, nusxa olmaganman."},
+      {"n": "Sarvar Ro‘zmetov (Oybekning do‘sti)", "alibi": "Oybek «xolamning uyida tilla bor, birga olamiz» dedi. Eshik oldigacha bordim, lekin o‘zim qaytib ketdim, ichkariga kirmadim."}
+    ],
+    "clues": [
+      "Kalit ustasi: 25-yanvar bir yigit nusxa kalit yasattirgan. Usta Xurshidni suratdan ko‘rib, «bu u emas» dedi.",
+      "Sport zali turniketida Oybekning kartasi 13:50 da kirgan, 16:10 da chiqqan; ammo zal kameralarida 14:00–16:00 oralig‘ida Oybek ko‘rinmaydi — karta bilan boshqa yigit kirgan.",
+      "Podyezd kamerasi: 14:20 da Oybek va Sarvar birga kirgan; 14:23 da Sarvar yolg‘iz tushib, chiqib ketgan; Oybek 14:48 da sport sumkasi bilan chiqqan.",
+      "Kalit ustasi suratdan Oybekni tanidi. 3-fevral taqinchoqlar lombardga Oybekning pasporti bilan topshirilgan."
+    ],
+    "answer": 0,
+    "why": "Kalit nusxasini Xurshid emas, Oybek yasattirgan. Oybekning sport zali alibisi soxta — karta bilan boshqa odam kirgan. Kamera Sarvarning 3 daqiqada qaytib ketganini, Oybekning esa 25 daqiqadan so‘ng sumka bilan chiqqanini ko‘rsatadi. Taqinchoqlarni Oybek o‘z pasporti bilan topshirgan.",
+    "law": {
+      "q": "Sarvar Oybek bilan eshik oldigacha bordi, lekin hech kim to‘sqinlik qilmasa ham o‘z xohishi bilan qaytib ketdi va ichkariga kirmadi. Uning qilmishi qanday baholanadi?",
+      "o": ["Ixtiyoriy qaytish — javobgarlik istisno etiladi", "O‘g‘rilikka tayyorgarlik — javobgar", "O‘g‘rilikda yordamchi sifatida javobgar", "Guruh bo‘lib o‘g‘rilik — Oybek bilan teng javobgar"],
+      "c": 0,
+      "e": "JK 26-m.: jinoyatni oxiriga yetkazish mumkinligini anglagan holda o‘z xohishi bilan to‘xtatish — ixtiyoriy qaytish, u javobgarlikni istisno qiladi. Sarvar ichkariga kirmagan, Oybekka yordam bermagan; qilmishida boshqa jinoyat tarkibi yo‘q."
+    }
+  },
+    {
+        "id": "g31",
+        "title": "Singan vitrina",
+        "intro": "Buxoro, Navoiy shoh ko‘chasidagi «Kamolot» qandolatxonasi. 12-aprel soat 11:20 da sariq qutili kuryer skuteri yo‘lakka chiqib, qandolatxonaning shisha vitrinasini sindirdi va to‘xtamasdan ketib qoldi. Vitrina va ichidagi tortlar bilan zarar 6 mln so‘mga baholandi. Qutidagi logotip shaharda faqat «Tez Yetkaz» MChJda bor. Kompaniyaning uch kuryeri tekshirildi.",
+        "suspects": [
+            {
+                "n": "Shohruh Valiyev (kuryer)",
+                "alibi": "12-aprel dam olish kunim edi. Ilovaga kirmadim, skuterim kompaniya garajida turdi."
+            },
+            {
+                "n": "Azizbek Sobirov (kuryer)",
+                "alibi": "11:00–11:40 oralig‘ida Kogon yo‘lida buyurtma yetkazdim, markazga umuman kirmadim."
+            },
+            {
+                "n": "Murod Hakimov (kuryer)",
+                "alibi": "Buyurtmani boshqa ko‘chadan olib bordim, qandolatxona yonidan o‘tmaganman."
+            }
+        ],
+        "clues": [
+            "Qandolatxona kamerasi: 11:20 da «Tez Yetkaz» qutili, kompaniya kurtkasidagi haydovchi vitrinaga urilgan. Raqamning faqat oxirgi ikki raqami — «47» ko‘ringan.",
+            "Kompaniya ilovasi: Shohruhning akkaunti kun bo‘yi oflayn, uning «…12» raqamli skuteri GPS bo‘yicha 08:00 dan 20:00 gacha garajdan chiqmagan.",
+            "Azizbekning skuteri 11:20 da Kogon yo‘lida, qandolatxonadan 9 km uzoqda. Buyurtmachi 11:24 da yetkazilgan yukni imzolab qabul qilgan. Murodning «…47» raqamli skuteri 11:19–11:21 da Navoiy shoh ko‘chasida, tezligi 11:20 da keskin nolga tushgan.",
+            "11:20 da Murodda 418-buyurtma «yo‘lda» holatida bo‘lgan. Ertasi kuni u skuterining old qopqog‘ini ta’mirlatgan; ustaxona ichidan vitrina shishasining siniqlarini topgan."
+        ],
+        "answer": 2,
+        "why": "Murod qandolatxona yonidan o‘tmaganini aytdi. Biroq GPS uning «…47» raqamli skuterini 11:20 da aynan shu ko‘chada qayd etgan, kameradagi raqam ham «47». Skuter tezligi o‘sha soniyada nolga tushgan, ta’mirda vitrina siniqlari chiqqan. Shohruhning skuteri garajda, Azizbek 9 km uzoqda bo‘lgan. Murod o‘sha paytda kompaniya buyurtmasini yetkazayotgan edi.",
+        "law": {
+            "q": "Murod zararni «Tez Yetkaz» buyurtmasini yetkazayotgan paytda yetkazdi. Qandolatxona egasi zararni qoplashni kimdan talab qiladi?",
+            "o": [
+                "Faqat Murodning o‘zidan — zararni u yetkazgan",
+                "«Tez Yetkaz» MChJdan — ish beruvchi sifatida",
+                "418-buyurtma egasidan — yuk uniki edi",
+                "Hech kimdan — haydovchi joyidan ketib qolgan"
+            ],
+            "c": 1,
+            "e": "FK 989-m. 1-q.: yuridik shaxs o‘z xodimi mehnat (xizmat, lavozim) majburiyatlarini bajarib turgan vaqtida yetkazgan zararni qoplaydi. Murod buyurtmani yetkazayotgan edi, shu bois javobgar — «Tez Yetkaz» MChJ."
+        }
+    },
+    {
+        "id": "g32",
+        "title": "Ishonchnomali «Cobalt»",
+        "intro": "Toshkent, Chilonzor tumani, Bunyodkor ko‘chasi. 5-iyun soat 19:40 da oq «Cobalt» (01 A 345 BC) yo‘l chetidagi meva rastasiga urilib, peshtaxta va mahsulotni yaroqsiz qildi, so‘ng to‘xtamay ketdi. Rasta egasining zarari 9 mln so‘m. Avtomobil Bahodir Rahimov nomida ro‘yxatda turadi. Shubha uch kishiga tushdi.",
+        "suspects": [
+            {
+                "n": "Jahongir Qosimov (egasining qaynisi)",
+                "alibi": "Mashinaga notarial ishonchnomam bor, lekin o‘sha kuni uni Sanjarga berib qo‘ygandim. Kechqurun uyda edim."
+            },
+            {
+                "n": "Bahodir Rahimov (avtomobil egasi)",
+                "alibi": "Iyun boshidan Istanbulda ishdaman. Mashinani bir yilga qaynimga ishonchnoma bilan topshirganman."
+            },
+            {
+                "n": "Sanjar Usmonov (qo‘shni yigit)",
+                "alibi": "Men bu mashinani hech qachon haydamaganman. 5-iyun kechqurun stadionda futbol ko‘rdim."
+            }
+        ],
+        "clues": [
+            "Ko‘cha kamerasi: 19:40 da 01 A 345 BC raqamli «Cobalt» rastaga urilgan. Rulda qora kepkali erkak, salonda boshqa odam ko‘rinmaydi.",
+            "Chegara xizmati ma’lumoti: Bahodir 1-iyunda Istanbulga uchib ketgan, 10-iyunda qaytgan.",
+            "Sanjarning chiptasi stadion turniketida 19:05 da skanerlangan, chiqish 21:10 da. Sug‘urta polisida avtomobilni boshqarishga faqat Jahongir kiritilgan.",
+            "19:52 da, voqea joyidan 3 km narida, shu raqamli mashinaga yoqilg‘i Jahongirning «Humo» kartasi bilan to‘langan. Shoxobcha kamerasida qora kepkali Jahongir va mashinaning bukilgan old bamperi ko‘rinadi."
+        ],
+        "answer": 0,
+        "why": "Jahongir mashinani Sanjarga berganini va uyda bo‘lganini aytdi. Ammo voqeadan 12 daqiqa o‘tib shu mashinaga uning kartasi bilan yoqilg‘i olingan, kamerada u o‘sha kepkada, bamper esa bukilgan. Sanjar bu vaqtda stadionda, Bahodir Istanbulda bo‘lgan. Sug‘urtada ham faqat Jahongir haydovchi sifatida ko‘rsatilgan.",
+        "law": {
+            "q": "Avtomobil Bahodir nomida, lekin Jahongir uni notarial ishonchnoma asosida boshqarib, zarar yetkazdi. Zararni to‘lash majburiyati kimga yuklanadi?",
+            "o": [
+                "Bahodirga — avtomobil uning mulki",
+                "Bahodir va Jahongirga teng ulushda",
+                "Hech kimga — rasta yo‘l chetida turgan",
+                "Jahongirga — ishonchnoma asosida egalik qiluvchi"
+            ],
+            "c": 3,
+            "e": "FK 999-m. 2-q.: oshiqcha xavf manbai yetkazgan zararni to‘lash majburiyati unga mulk huquqi yoxud boshqa qonuniy asosda, jumladan transport vositasini boshqarish huquqini beradigan ishonchnoma bo‘yicha egalik qiluvchi shaxsga yuklanadi. Bu asosda egalik qiluvchi — Jahongir."
+        }
+    },
+    {
+        "id": "g33",
+        "title": "Derazadagi to‘p",
+        "intro": "Andijon, «Bog‘ishamol» mahallasi. 15-may soat 16:30 da Nodira Tojiyevaning hovli tomondagi derazasi singan, xonaga uchib kirgan futbol to‘pi televizor ekranini ham yorib yuborgan. Zarar 7 mln so‘m. Maktab darslari 14:00 da tugagan. Deraza yonidagi maydonchada odatda uch bola to‘p tepadi.",
+        "suspects": [
+            {
+                "n": "Alisher Mamatov (12 yosh)",
+                "alibi": "Darsdan keyin to‘g‘ri musiqa maktabiga bordim, 16:00 dan 17:30 gacha dutor darsida edim."
+            },
+            {
+                "n": "Diyor Rasulov (11 yosh)",
+                "alibi": "16:00 dan beri uyda uy vazifasini qildim. To‘pim bir haftadan beri yo‘q, yo‘qotib qo‘yganman."
+            },
+            {
+                "n": "Bobur Yo‘ldoshev (13 yosh)",
+                "alibi": "Bu payt onam bilan tish shifokorida edim, hovliga kechqurun qaytdik."
+            }
+        ],
+        "clues": [
+            "Xonadan topilgan to‘p — 4-o‘lchamli, ustida «Yosh lochinlar» futbol to‘garagining yopishqoq belgisi bor. Bunday to‘plar to‘garakda faqat Diyor va Boburga berilgan.",
+            "Musiqa maktabi jurnali va o‘qituvchi: Alisher 16:00–17:30 dagi darsda qatnashgan, tanaffusda ham binodan chiqmagan.",
+            "Klinika kvitansiyasi 16:20 da Bobur nomiga rasmiylashtirilgan. Klinika kamerasida u 16:10 dan 17:05 gacha kutish zalida va kabinetda.",
+            "Diyorning onasi 16:28 da oilaviy chatga video joylagan: Diyor shu maydonchada 7-raqamli formada to‘p tepyapti. Videodagi to‘pdagi seriya raqami xonadan topilgan to‘pnikiga mos keladi."
+        ],
+        "answer": 1,
+        "why": "Diyor 16:00 dan uyda bo‘lganini va to‘pi yo‘qolganini aytdi. Biroq onasining 16:28 dagi videosida u aynan shu maydonchada, seriya raqami xonadagi to‘pnikiga mos to‘p bilan o‘ynayapti — deraza ikki daqiqadan so‘ng singan. «Yosh lochinlar» to‘pi yana faqat Boburda bor, u esa klinikada edi. Alisher dutor darsida bo‘lgan.",
+        "law": {
+            "q": "Diyor 11 yoshda, voqea darsdan keyin, maktab nazoratidan tashqarida yuz bergan. Deraza va televizor uchun zararni kim qoplaydi?",
+            "o": [
+                "Diyorning o‘zi — voyaga yetgach",
+                "Zarar qoplanmaydi — bola hali kichik",
+                "Ota-onasi, agar zarar o‘z aybi bilan yetkazilmaganini isbotlay olmasalar",
+                "Diyor o‘qiydigan maktab"
+            ],
+            "c": 2,
+            "e": "FK 993-m. 1-q.: o‘n to‘rt yoshgacha bo‘lgan voyaga yetmagan yetkazgan zarar uchun uning ota-onasi, agar zarar o‘z aybi bilan yetkazilmaganini isbotlay olmasalar, javobgar bo‘ladi. Maktabning javobgarligi (shu moddaning 3-qismi) bola uning nazoratida bo‘lgan vaqtga taalluqli."
+        }
+    },
+    {
+        "id": "g34",
+        "title": "Oltmish ikki soat",
+        "intro": "Namangan shahri, ichki ishlar bo‘limi. 3-mart soat 20:00 da fuqaro Ulug‘bek Sattorov bozordagi janjal yuzasidan ushlandi va bo‘limga keltirildi. U 6-mart soat 10:00 da qo‘yib yuborildi — ushlab turish 62 soat davom etgan, bu davrda sud qarori chiqarilmagan. Prokuror tekshiruvida uch mansabdor shaxs tushuntirish berdi.",
+        "suspects": [
+            {
+                "n": "Bekzod Ortiqov (patrul inspektori)",
+                "alibi": "Ulug‘bekni 20:30 da bo‘limga topshirdim. Smenam 21:00 da tugadi, keyingi taqdiriga aloqam yo‘q."
+            },
+            {
+                "n": "Komil Nazarov (navbatchi)",
+                "alibi": "Men faqat jurnalga qayd etib, ushlanganni tergovchiga topshirdim. Ushlash bayonnomasini men tuzmaganman."
+            },
+            {
+                "n": "Farhod Ismoilov (tergovchi)",
+                "alibi": "4-mart kuni ertalab sudga qamoqqa olish to‘g‘risida iltimosnoma yubordim. Sud o‘z vaqtida ko‘rmagan."
+            }
+        ],
+        "clues": [
+            "Navbatchilik jurnali: Ulug‘bek 20:30 da bo‘limga keltirilgan, 22:05 da tergovchi Farhod Ismoilovga imzo bilan topshirilgan.",
+            "Bo‘lim kamerasi: Bekzod 21:02 da bino chiqishidan o‘tgan va 4-mart ertalabgacha qaytmagan. Komil ushlanganni topshirgach, navbatchilik qismidan chiqmagan.",
+            "Ushlash bayonnomasi 22:10 da tuzilgan va faqat Farhod imzolagan. 6-mart 10:00 dagi ozod qilish qarori ham uning imzosi bilan.",
+            "Shahar sudi devonxonasi: 3–6-mart oralig‘ida Ulug‘bek Sattorov bo‘yicha hech qanday iltimosnoma kelmagan. Farhodning kompyuterida iltimosnoma loyihasi 6-mart 09:40 da yaratilgan va hech qayerga yuborilmagan."
+        ],
+        "answer": 2,
+        "why": "Farhod 4-mart kuni sudga iltimosnoma yuborganini aytdi. Ammo devonxonaga hech narsa kelmagan, iltimosnoma loyihasi esa faqat 6-mart 09:40 da — ozod qilishdan 20 daqiqa oldin — tuzilgan. Ushlash bayonnomasi va ozod qilish qarori uning imzosida, ya’ni ushlab turish 22:10 dan uning tasarrufida bo‘lgan. Bekzod 21:02 da ketgan, Komil esa ushlanganni jurnal bo‘yicha topshirgan.",
+        "law": {
+            "q": "Konstitutsiyaga ko‘ra shaxsni sud qarorisiz eng ko‘pi bilan qancha muddat ushlab turish mumkin?",
+            "o": [
+                "48 soat",
+                "72 soat",
+                "24 soat",
+                "Prokuror ruxsati bilan 10 sutkagacha"
+            ],
+            "c": 0,
+            "e": "Konstitutsiya 27-m. 3-q.: hibsga olishga, qamoqqa olishga va qamoqda saqlashga faqat sudning qaroriga ko‘ra yo‘l qo‘yiladi; shaxs sudning qarorisiz qirq sakkiz soatdan ortiq muddat ushlab turilishi mumkin emas. 62 soatlik ushlab turish bu talabni buzgan."
+        }
+    },
+    {
+        "id": "g35",
+        "title": "Kanaldagi yozishmalar",
+        "intro": "Toshkent, «TezAloqa» mobil aloqa operatori. 20-sentabr soat 02:30 da anonim Telegram kanalda bloger Shahnoza Abdullayevaning shaxsiy SMS yozishmalari skrinshotlari e’lon qilindi. Shahnoza telefonini hech kimga bermaganini, yozishmalarni o‘chirib yurishini aytdi. Unga nisbatan hech qanday sud qarori chiqarilmagan. Uch kishi tekshirildi.",
+        "suspects": [
+            {
+                "n": "Sherzod Abdullayev (Shahnozaning sobiq turmush o‘rtog‘i)",
+                "alibi": "Ajrashganimizdan beri uning telefoniga yaqin ham kelmaganman. Kanal bilan aloqam yo‘q."
+            },
+            {
+                "n": "Akmal Rustamov (operatorning texnik mutaxassisi)",
+                "alibi": "Abonentlarning xabarlari mazmuniga kirishim yo‘q, men faqat tarmoq uskunalari bilan ishlayman. 19-sentabr kechasi uyda uxladim."
+            },
+            {
+                "n": "Madina Qodirova (raqib bloger)",
+                "alibi": "Shahnoza bilan kelishmovchiligimiz bor, lekin bunday ish qilmayman. O‘sha kechasi Dubayga uchayotgandim."
+            }
+        ],
+        "clues": [
+            "Skrinshotlar telefon ekranidan emas: ularda operatorning ichki SMS arxivi interfeysi, xabar raqamlari va «Delivered» tamg‘asi ko‘rinadi. Shahnoza o‘chirgan xabarlar ham ular orasida bor.",
+            "Ichki arxivga faqat texnik bo‘lim xodimlari shaxsiy login bilan kira oladi. Sherzodning operatorda ishlagani yoki arxivga kirish huquqi bo‘lgani qayd etilmagan.",
+            "Aviakompaniya ma’lumoti: Madina 01:50 dan 05:10 gacha bortda bo‘lgan, reysda internet xizmati yo‘q. Kanal posti 02:30 da joylangan.",
+            "Arxiv logi: Shahnozaning yozishmalari 20-sentabr 02:14 da Akmalning logini bilan, uy IP-manzilidan ochilgan; kirish uchun sud qarori so‘rovi rasmiylashtirilmagan. Anonim kanal administratori akkaunti Akmalning raqamiga bog‘langan."
+        ],
+        "answer": 1,
+        "why": "Akmal xabarlar mazmuniga kirishi yo‘qligini va kechasi uxlaganini aytdi. Biroq arxiv 02:14 da aynan uning logini bilan, uyidan ochilgan, 16 daqiqadan so‘ng skrinshotlar uning raqamiga bog‘langan kanalda chiqqan. Skrinshotlar ichki arxivdan olingan — Sherzodning bunga kirish imkoni bo‘lmagan. Madina o‘sha payt internetsiz reysda edi.",
+        "law": {
+            "q": "Konstitutsiyaga ko‘ra fuqaroning yozishmalari va elektron xabarlari sirini saqlash huquqini cheklashga qachon yo‘l qo‘yiladi?",
+            "o": [
+                "Prokurorning sanksiyasi bilan",
+                "Faqat qonunga muvofiq va sudning qaroriga asosan",
+                "Aloqa operatori rahbarining buyrug‘i bilan",
+                "Abonent ustidan shikoyat kelib tushganda"
+            ],
+            "c": 1,
+            "e": "Konstitutsiya 31-m. 2-q.: har kim yozishmalari, telefon orqali so‘zlashuvlari, pochta, elektron va boshqa xabarlari sir saqlanishi huquqiga ega; bu huquqning cheklanishiga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi. Akmal sud qarorisiz arxivga kirib, bu huquqni buzgan."
+        }
+    }
+]

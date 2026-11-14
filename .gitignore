@@ -1,0 +1,18 @@
+node_modules
+.turbo
+.DS_Store
+.claude/
+# maxfiy kalitlar — hech qachon gitga kirmaydi
+.dev.vars
+.env*
+# yig'ilgan fayllar (apps/doyse: python3 dizayn/platforma-v6/build_site.py) — har build'da qayta yasaladi
+apps/doyse/site/platforma.js
+apps/doyse/site/platforma.css
+apps/doyse/site/index.html
+apps/doyse/site/doysecha.js
+apps/doyse/site/oyin3core.js
+apps/doyse/site/oyin3.css
+apps/doyse/site/platforma.js.map
+apps/doyse/site/fan/
+apps/doyse/.wrangler.sinov.toml
+scripts/sinov.env

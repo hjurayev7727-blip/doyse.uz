@@ -1,0 +1,351 @@
+{
+ "t": "m15",
+ "tasnif": [
+  {
+   "title": "Sudlanganlik qachon tugallanadi?",
+   "cats": [
+    "Darhol",
+    "1 yil o‘tgach",
+    "2 yil o‘tgach",
+    "4 yil o‘tgach"
+   ],
+   "cards": [
+    {
+     "t": "A. majburiy jamoat ishlarini to‘liq o‘tab bo‘ldi",
+     "c": 0,
+     "e": "JK 78-m. «b»: majburiy jamoat ishlari, xizmat bo‘yicha cheklash, intizomiy qism — jazo o‘talgach.",
+     "s": "78"
+    },
+    {
+     "t": "Shartli hukm qilingan B.ning sinov muddati qonunbuzarliksiz tugadi",
+     "c": 0,
+     "e": "JK 78-m. «a»: shartli hukm qilinganlarga nisbatan — sinov muddati tugagan kundan.",
+     "s": "78"
+    },
+    {
+     "t": "S. axloq tuzatish ishlarini o‘tab bo‘ldi",
+     "c": 1,
+     "e": "JK 78-m. «v»: jarima ijro etilgach, muayyan huquqdan mahrum qilish yoki axloq tuzatish ishlari o‘talgach — 1 yil.",
+     "s": "78"
+    },
+    {
+     "t": "D.ga tayinlangan jarima to‘liq undirildi",
+     "c": 1,
+     "e": "JK 78-m. «v»: jarima ijro etilgan kundan keyin 1 yil o‘tgach.",
+     "s": "78"
+    },
+    {
+     "t": "E. 1 yillik ozodlikni cheklash jazosini o‘tab bo‘ldi",
+     "c": 2,
+     "e": "JK 78-m. «g»: ozodlikni cheklash o‘talgach — 2 yil.",
+     "s": "78"
+    },
+    {
+     "t": "F. 5 yillik ozodlikdan mahrum qilish jazosini to‘liq o‘tab chiqdi",
+     "c": 3,
+     "e": "JK 78-m. «d»: 5 yildan ko‘p bo‘lmagan ozodlikdan mahrum qilish o‘talgach — 4 yil.",
+     "s": "78"
+    }
+   ]
+  },
+  {
+   "title": "Voyaga yetmaganga qo‘llash mumkinmi?",
+   "cats": [
+    "Asosiy jazo sifatida",
+    "Majburlov chorasi sifatida",
+    "Qo‘llanilmaydi"
+   ],
+   "cards": [
+    {
+     "t": "BHMning 2 baravaridan 20 baravarigacha miqdorda pul undirish",
+     "c": 0,
+     "e": "JK 81-m. «a», 82-m. 1-q.: jarima — BHMning 2 baravaridan 20 baravarigacha.",
+     "s": "82:1"
+    },
+    {
+     "t": "Bir oydan ikki yilgacha muddatga erkinlikni cheklab, nazorat ostida ushlash",
+     "c": 0,
+     "e": "JK 81-m. «v¹», 84¹-m.: ozodlikni cheklash — 1 oydan 2 yilgacha (2025-yil tahriri).",
+     "s": "84¹"
+    },
+    {
+     "t": "Sud belgilagan shaklda jabrlanuvchidan uzr so‘rash majburiyatini yuklash",
+     "c": 1,
+     "e": "JK 88-m. 1-q. «a»: majburlov choralaridan biri.",
+     "s": "88:1"
+    },
+    {
+     "t": "Maxsus o‘quv-tarbiya muassasasiga joylashtirish",
+     "c": 1,
+     "e": "JK 88-m. 1-q. «v»: majburlov choralaridan biri; muddat va shartlar qonunchilik bilan belgilanadi.",
+     "s": "88:1"
+    },
+    {
+     "t": "Intizomiy qismga jo‘natish",
+     "c": 2,
+     "e": "JK 81-m. 1-q.: voyaga yetmaganlarga jarima, majburiy jamoat ishlari, axloq tuzatish ishlari, ozodlikni cheklash, ozodlikdan mahrum qilish.",
+     "s": "81:1"
+    },
+    {
+     "t": "Asosiy jazoga qo‘shib muayyan huquqdan mahrum qilish",
+     "c": 2,
+     "e": "JK 81-m. 2-q.: 18 yoshga to‘lmasdan jinoyat sodir etganlarga qo‘shimcha jazo tayinlanishi mumkin emas.",
+     "s": "81:2"
+    }
+   ]
+  }
+ ],
+ "juft": [
+  {
+   "title": "Ozodlikdan mahrum qilish muddati ↔ sudlanganlik tugashi",
+   "pairs": [
+    [
+     "3 yil ozodlikdan mahrum qilish o‘talgach",
+     "4 yil"
+    ],
+    [
+     "8 yil ozodlikdan mahrum qilish o‘talgach",
+     "7 yil"
+    ],
+    [
+     "13 yil ozodlikdan mahrum qilish o‘talgach",
+     "10 yil"
+    ],
+    [
+     "Ozodlikni cheklash o‘talgach",
+     "2 yil"
+    ]
+   ],
+   "e": "JK 78-m. «g»–«j»: 5 yilgacha — 4 yil; 5–10 yil — 7 yil; 10–15 yil — 10 yil; ozodlikni cheklash — 2 yil.",
+   "s": "78"
+  },
+  {
+   "title": "Voyaga yetmagan ↔ ozodlikdan mahrum qilish chegarasi",
+   "pairs": [
+    [
+     "15 yoshda sodir etilgan og‘ir jinoyat",
+     "6 yilgacha"
+    ],
+    [
+     "17 yoshda sodir etilgan og‘ir jinoyat",
+     "7 yilgacha"
+    ],
+    [
+     "15 yoshda jinoyatlar majmui (o‘ta og‘ir yo‘q)",
+     "10 yilgacha"
+    ],
+    [
+     "17 yoshda majmui, biri o‘ta og‘ir",
+     "15 yilgacha"
+    ]
+   ],
+   "e": "JK 85-m. 2-q. «b», 3-q. «b»; 86-m. 2-q. (14–16 yosh: 10/12 yil), 3-q. (16–18 yosh: 12/15 yil).",
+   "s": "85;86"
+  },
+  {
+   "title": "Voyaga yetmagan mahkum ↔ eng kam o‘talgan qism",
+   "pairs": [
+    [
+     "Uncha og‘ir bo‘lmagan jinoyat: shartli ozod qilish",
+     "To‘rtdan bir qismi"
+    ],
+    [
+     "Og‘ir jinoyat: shartli ozod qilish",
+     "Uchdan bir qismi"
+    ],
+    [
+     "O‘ta og‘ir jinoyat: shartli ozod qilish",
+     "Yarmi"
+    ],
+    [
+     "Uncha og‘ir bo‘lmagan jinoyat: yengilrog‘iga almashtirish",
+     "Beshdan bir qismi"
+    ]
+   ],
+   "e": "JK 89-m. 3-q. «a»–«v»; 90-m. 3-q. «a».",
+   "s": "89:3;90:3"
+  }
+ ],
+ "duel": [
+  {
+   "q": "B. 16 yoshida o‘ta og‘ir jinoyat sodir etib, tayinlangan jazoni o‘tab bo‘ldi. U sudlangan hisoblanadimi?",
+   "o": [
+    "Ha: o‘ta og‘ir jinoyat istisno qilingan",
+    "Yo‘q: jinoyatni 18 yoshgacha qilgan",
+    "Yo‘q: jazoni to‘liq o‘tab bo‘lgan",
+    "Ha: faqat 18 yoshga to‘lgunga qadar"
+   ],
+   "c": 0,
+   "e": "JK 77-m. 6-q. (2025-yil tahriri): 18 yoshgacha qilgan jinoyat uchun jazoni o‘tagan sudlanmagan, o‘ta og‘ir jinoyatlar bundan mustasno.",
+   "s": "77:6"
+  },
+  {
+   "q": "S. 15 yoshida uncha og‘ir bo‘lmagan jinoyat uchun jazoni o‘tab, 17 yoshida qasddan yangi jinoyat qildi. Birinchi jinoyat bo‘yicha u kim?",
+   "o": [
+    "Sudlangan: 18 gacha qasddan yangi jinoyat",
+    "Sudlanmagan: jinoyatni 18 yoshgacha qilgan",
+    "Sudlanmagan: jinoyat og‘ir toifada emas",
+    "Sudlangan: faqat sud alohida qaror qilsa"
+   ],
+   "c": 0,
+   "e": "JK 77-m. 6-q.: jazo o‘talgach 18 yoshga to‘lgunga qadar qasddan yangi jinoyat sodir etish holi istisno qilingan.",
+   "s": "77:6"
+  },
+  {
+   "q": "Sud A.ni aybdor deb topdi, ammo uni jazodan ozod qildi. A. sudlangan hisoblanadimi?",
+   "o": [
+    "Yo‘q: sudlanmagan hisoblanadi",
+    "Ha: hukm qonuniy kuchga kirgan",
+    "Ha: bir yil davomida sudlangan",
+    "Ha, lekin huquqiy oqibatlarsiz"
+   ],
+   "c": 0,
+   "e": "JK 77-m. 2-q.: sud tomonidan jazodan ozod qilingan shaxs sudlanmagan deb hisoblanadi.",
+   "s": "77:2"
+  },
+  {
+   "q": "Shaxs qaysi paytdan boshlab sudlangan deb hisoblanadi?",
+   "o": [
+    "Jazoli hukm kuchga kirgan kundan",
+    "Hukm e’lon qilingan kundan",
+    "Jazoni o‘tay boshlagan kundan",
+    "Ayblov e’lon qilingan kundan"
+   ],
+   "c": 0,
+   "e": "JK 77-m. 2-q.: jazo tayinlangan ayblov hukmi qonuniy kuchga kirgan kundan boshlab.",
+   "s": "77:2"
+  },
+  {
+   "q": "O‘ta xavfli retsidivist jazoni o‘tab chiqdi. Sud sudlanganlikni olib tashlashi uchun u necha yil yangi jinoyat qilmasligi kerak?",
+   "o": [
+    "15 yil",
+    "10 yil",
+    "8 yil",
+    "20 yil"
+   ],
+   "c": 0,
+   "e": "JK 79-m. 3-q.: 15+ yil jazoni o‘taganlar va o‘ta xavfli retsidivistlar — jazodan keyin 15 yil yangi jinoyat qilmasa.",
+   "s": "79:3"
+  },
+  {
+   "q": "A.ga 6 yil ozodlikdan mahrum qilish tayinlangan, 4 yilini o‘tab muddatidan ilgari shartli ozod qilindi. Sudlanganligi necha yilda tugaydi?",
+   "o": [
+    "4 yilda",
+    "7 yilda",
+    "2 yilda",
+    "10 yilda"
+   ],
+   "c": 0,
+   "e": "JK 80-m. 2-q.: muddat amalda o‘talgan jazodan (4 yil) kelib chiqib hisoblanadi; 78-m. «d»: 5 yilgacha — 4 yil.",
+   "s": "80:2;78"
+  },
+  {
+   "q": "17 yoshli B.ga ozodlikdan mahrum qilish bilan birga qo‘shimcha jazo tayinlash mumkinmi?",
+   "o": [
+    "Yo‘q, qo‘shimcha jazo tayinlanmaydi",
+    "Ha, faqat jarima ko‘rinishida",
+    "Ha, 16 yoshga to‘lgan bo‘lsa",
+    "Ha, o‘ta og‘ir jinoyat bo‘lsa"
+   ],
+   "c": 0,
+   "e": "JK 81-m. 2-q.: 18 yoshga to‘lmasdan jinoyat sodir etganlarga qo‘shimcha jazolar tayinlanishi mumkin emas.",
+   "s": "81:2"
+  },
+  {
+   "q": "Voyaga yetmagan axloq tuzatish ishlaridan bo‘yin tovladi; o‘talmagan qism 90 kun. Ozodlikni cheklashga almashtirilsa, necha kun?",
+   "o": [
+    "30 kun",
+    "45 kun",
+    "90 kun",
+    "270 kun"
+   ],
+   "c": 0,
+   "e": "JK 83-m. 2-q.: axloq tuzatish ishlarining har 3 kuni ozodlikni cheklashning 1 kuniga tenglashtiriladi: 90 : 3 = 30.",
+   "s": "83:2"
+  },
+  {
+   "q": "A. 15 yoshida bitta o‘ta og‘ir jinoyat sodir etdi. Unga ozodlikdan mahrum qilish ko‘pi bilan qancha muddatga tayinlanadi?",
+   "o": [
+    "10 yilgacha",
+    "12 yilgacha",
+    "7 yilgacha",
+    "15 yilgacha"
+   ],
+   "c": 0,
+   "e": "JK 85-m. 2-q. «v»: 14–16 yoshlilarga o‘ta og‘ir jinoyat uchun — 10 yilgacha. 12 yil — 86-m. 2-q. (majmui).",
+   "s": "85:2"
+  },
+  {
+   "q": "Jinoyat paytida 14–18 yoshda bo‘lgan shaxsga bir necha hukm yuzasidan ozodlikdan mahrum qilish ko‘pi bilan necha yil bo‘ladi?",
+   "o": [
+    "15 yil",
+    "12 yil",
+    "10 yil",
+    "20 yil"
+   ],
+   "c": 0,
+   "e": "JK 86-m. 4-q. (2021-yil tahriri): bir necha hukm yuzasidan muddat 15 yildan oshmasligi kerak.",
+   "s": "86:4"
+  },
+  {
+   "q": "16 yoshli B. birinchi marta uncha og‘ir bo‘lmagan jinoyat qildi (sanksiya 5 yilgacha); jazosiz tuzatish mumkin. Sud nima qilishi SHART?",
+   "o": [
+    "Ozod qilish masalasini ko‘rish",
+    "Jazodan albatta ozod qilish",
+    "Ishni komissiyaga topshirish",
+    "Shartli hukm qo‘llash"
+   ],
+   "c": 0,
+   "e": "JK 87-m. 2-q.: sud jazodan ozod qilish va majburlov chorasi qo‘llash masalasini ko‘rib chiqishi shart (ozod qilishi emas).",
+   "s": "87:2"
+  },
+  {
+   "q": "17 yoshli S. 15 BHM miqdorida zarar yetkazdi. Unga zararni o‘z mehnati bilan qoplash majburiyatini yuklash mumkinmi?",
+   "o": [
+    "Yo‘q: zarar 10 BHMdan oshgan",
+    "Ha: u 16 yoshga to‘lgan",
+    "Ha: zarar 20 BHMdan oshmagan",
+    "Yo‘q: u 18 yoshga to‘lmagan"
+   ],
+   "c": 0,
+   "e": "JK 88-m. 1-q. «b»: zarar 10 BHMdan oshmasa qo‘llanadi; boshqa hollarda fuqaroviy-huquqiy tartibda undiriladi.",
+   "s": "88:1"
+  },
+  {
+   "q": "A. 16 yoshida o‘ta og‘ir jinoyat uchun 8 yil ozodlikdan mahrum qilindi. Kamida qancha o‘tagach shartli ozod qilinishi mumkin?",
+   "o": [
+    "4 yil",
+    "6 yil",
+    "2 yil 8 oy",
+    "5 yil 4 oy"
+   ],
+   "c": 0,
+   "e": "JK 89-m. 3-q. «v»: o‘ta og‘ir jinoyat uchun — kamida yarmi (8 : 2 = 4). 6 yil — kattalar uchun 3/4 (73-m.).",
+   "s": "89:3"
+  },
+  {
+   "q": "B. 17 yoshida og‘ir jinoyat uchun 6 yil ozodlikdan mahrum qilindi. Jazo yengilrog‘iga kamida qancha o‘tagach almashtirilishi mumkin?",
+   "o": [
+    "1 yil 6 oy",
+    "2 yil",
+    "3 yil",
+    "1 yil 2 oy"
+   ],
+   "c": 0,
+   "e": "JK 90-m. 3-q. «b»: og‘ir jinoyat uchun — kamida to‘rtdan bir qismi (6 : 4 = 1,5 yil). 2 yil — shartli ozod qilish uchun (89-m.).",
+   "s": "90:3"
+  },
+  {
+   "q": "Voyaga yetmaganlarga ozodlikni cheklash muddati qaysi moddada belgilangan?",
+   "o": [
+    "84¹-moddada",
+    "83-moddada",
+    "85-moddada",
+    "82¹-moddada"
+   ],
+   "c": 0,
+   "e": "JK 84¹-m. (2025-yil tahriri): ozodlikni cheklash voyaga yetmaganlarga 1 oydan 2 yilgacha tayinlanadi.",
+   "s": ""
+  }
+ ]
+}

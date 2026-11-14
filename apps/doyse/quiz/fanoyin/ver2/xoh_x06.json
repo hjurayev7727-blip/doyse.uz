@@ -1,0 +1,890 @@
+{
+ "ok": false,
+ "why": "games: 1) tasnif: 5- va 6-kartalardagi «Oliy organ» iborasi «Oliy plenar organ» toifa nomini qisman takrorlab, javobga ishora qilardi. Shu sababli 5-karta «40 a’zodan 12 tasi saylangan kengash…» deb, 6-karta «Besh yil muddatga saylangan bosh ma’mur…» deb qayta yozildi. 2) juft (1-to‘plam): «BA har yilgi muntazam va maxsus sessiyalari — 20-m.» jufti duelning 6-savoli bilan bir xil normani (20-m., maxsus sessiyalar) takrorlardi. U «Bosh Assambleyaning yordamchi organlar ta’sis etish huquqi — BMT Ustavi 22-m.» jufti bilan almashtirildi va to‘plam izohi moslandi. 3) duel 3: «Qizil Xochning ECOSOC huzuridagi maqomi» chalg‘ituvchisi faktik jihatdan noaniq edi (XQXQ BA da kuzatuvchi, ECOSOC konsultativ maqomida emas). U «NNTning ECOSOC huzuridagi konsultativ maqomi» bilan almashtirildi. 4) duel 7: 1946-yilgi Konvensiya haqidagi savol 1-qismdagi «BMT imtiyoz va immunitetlarining batafsil tartibi» jufti bilan mazmunan takrorlanardi. U BA da muhim masalalar bo‘yicha 2/3 ko‘pchilik qoidasi haqidagi yangi savol bilan almashtirildi (BMT Ustavi 18-m. 2-b.); variantlar uzunligi tenglashtirildi. Qolgan kalitlar, moddalar (97, 101-m. 3-b., 63, 20, 17, 6, 100-m.), uzunlik va son qoidalari tekshirildi — muvofiq.\noyin: 1) boron[5]: savol 1-qismdagi «Bosh Assambleya muntazam sessiyalari davriyligi» savoliga juda yaqin, shuning uchun almashtirildi. O‘rniga Kotibiyat xodimlarini tayinlash haqidagi yangi savol qo‘yildi (BMT Ustavi 101-m.). 2) mos: «Ixtisoslashgan muassasa» (57-m.) 1-qismdagi savol va juftda, «Ixtiyoriy badallar» esa 1-qism syujetidagi qo‘shimcha xarajatlar savolida allaqachon bor edi. Ular yangi «Doimiy vakolatxona» va «Universal tashkilot» atamalari bilan almashtirildi. 3) tasnif, 7-karta: matnda toifa nomi («hukumatlararo tashkilot») yozilgan edi. Karta «mintaqaviy iqtisodiy ittifoq» deb qayta yozildi, izoh moslashtirildi. Qolgan elementlar tekshirildi: kalitlar to‘g‘ri, hajm va uzunlik talablariga mos.\nquiz: 1) 3-savol (Millatlar Ligasi Birinchi jahon urushidan oldin tuzilgani) 1-qismdagi «Millatlar Ligasi qaysi yilda tashkil topgan?» savolining faktini takrorlaydi. U kotibiyat xodimlarini geografik asosda tanlash haqidagi yangi tn savoli bilan almashtirildi (Noto‘g‘ri, l=1, BMT Ustavi 101-m. 3-b.). 2) 4-savolda to‘g‘ri javob («Xalqaro valyuta fondi») eng uzun variant edi. «Kotibiyat» o‘rniga «Iqtisodiy va Ijtimoiy Kengash» qo‘yildi, e moslandi. 3) 6-savolda BMT Ustavi 23-m. 1-b. kalitga zid: u yerda «birinchi navbatda» tinchlikka qo‘shgan hissa ko‘rsatilgan, geografik taqsimot emas. s \"\" qilindi, e dan Ustav jumlasi olib tashlandi. To‘g‘ri variant eng uzun bo‘lmasligi uchun distraktorlar ham tahrirlandi. 4) 10-kazusda imlo xatosi tuzatildi: «o‘zgartish» → «o‘zgartirish». 5) 11-tn tasdig‘i aniqlashtirildi: har qanday xalqaro tashkilot emas, BMT va uning ixtisoslashgan muassasalarining vakolat berilgan organlari maslahat xulosasi so‘raydi. 6) 15-kazus izohida «qabul qilmaydi» o‘rniga «qabul qila olmaydi» deb yozildi.",
+ "set": {
+  "games": {
+   "tasnif": [
+    {
+     "title": "Vaziyatda xalqaro tashkilotning qaysi organi harakat qilmoqda?",
+     "cats": [
+      "Oliy plenar organ",
+      "Cheklangan tarkibli ijroiya organ",
+      "Sud organi",
+      "Kotibiyat"
+     ],
+     "cards": [
+      {
+       "t": "A. Tashkilotning barcha 40 a’zosi vakillari ikki yilda bir marta yig‘ilib, budjet va faoliyatning asosiy yo‘nalishlarini tasdiqladi.",
+       "c": 0,
+       "e": "Barcha a’zolar vakillari qatnashadigan, davriy yig‘iladigan va asosiy masalalarni hal qiladigan organ — oliy plenar organ (assambleya, konferensiya).",
+       "s": ""
+      },
+      {
+       "t": "A. Ishdan bo‘shatilgan tashkilot xodimining shikoyatini davlat vakillari emas, mustaqil mutaxassislardan iborat organ ko‘rib chiqdi.",
+       "c": 2,
+       "e": "Xodimlarga nisbatan ma’muriy yurisdiksiya sud organlariga xos; mustaqillikni kafolatlash uchun ular davlat vakillaridan emas, mutaxassislardan tuziladi.",
+       "s": ""
+      },
+      {
+       "t": "A. Mintaqaviy vakillik asosida saylangan 9 a’zoli organ sessiyalar oralig‘ida tashkilot qarorlari ijrosini boshqarib bordi.",
+       "c": 1,
+       "e": "Oliy organ mintaqalar vakilligini hisobga olib saylaydigan, sessiyalar oralig‘ida ishlaydigan cheklangan tarkibli organ — ijroiya organ.",
+       "s": ""
+      },
+      {
+       "t": "A. Bosh direktor boshchiligidagi doimiy xodimlar sessiya hujjatlarini tayyorladi, tarjima va yig‘ilishlar xizmatini ta’minladi.",
+       "c": 3,
+       "e": "Tashkilotga doimiy xizmat ko‘rsatish — kotibiyat vazifasi; uni oliy organ muayyan muddatga saylaydigan bosh ma’mur boshqaradi.",
+       "s": ""
+      },
+      {
+       "t": "A. 40 a’zodan 12 tasi saylangan kengash sessiyalar oralig‘ida dasturlar ijrosini kuzatib, navbatdagi sessiya kun tartibi loyihasini tuzdi.",
+       "c": 1,
+       "e": "Cheklangan tarkibli kengash oliy organ tomonidan saylanadi, uning qarorlari ijrosini tashkil etadi va sessiyalarga tayyorgarlik ko‘radi.",
+       "s": ""
+      },
+      {
+       "t": "A. Besh yil muddatga saylangan bosh ma’mur tashkilot ishi to‘g‘risidagi yillik hisobotni a’zolarga taqdim etdi.",
+       "c": 3,
+       "e": "Bosh kotib (bosh direktor) — kotibiyatning bosh ma’muri; u oliy organ tomonidan muayyan muddatga saylanadi va tashkilot faoliyati haqida hisobot beradi.",
+       "s": ""
+      }
+     ]
+    }
+   ],
+   "juft": [
+    {
+     "title": "Qoidani BMT Ustavining tegishli moddasi bilan moslang",
+     "pairs": [
+      [
+       "Bosh Assambleyaning yordamchi organlar ta’sis etish huquqi",
+       "BMT Ustavi 22-m."
+      ],
+      [
+       "Tashkilot budjetini Bosh Assambleya ko‘rib chiqishi va tasdiqlashi",
+       "BMT Ustavi 17-m."
+      ],
+      [
+       "Ustav prinsiplarini muntazam buzgan a’zoni Tashkilotdan chiqarish",
+       "BMT Ustavi 6-m."
+      ],
+      [
+       "Kotibiyat xodimlari hukumatlardan ko‘rsatma so‘ramasligi",
+       "BMT Ustavi 100-m."
+      ]
+     ],
+     "e": "22-m. Bosh Assambleyaga yordamchi organlar tuzish huquqini, 17-m. budjet vakolatini, 6-m. a’zoni chiqarishni, 100-m. Bosh kotib va xodimlarning mustaqil, xalqaro maqomini belgilaydi.",
+     "s": ""
+    },
+    {
+     "title": "Xalqaro tashkilotni uning asosiy faoliyat sohasi bilan moslang",
+     "pairs": [
+      [
+       "YeXHT — Yevropada xavfsizlik va hamkorlik tashkiloti",
+       "Siyosiy soha"
+      ],
+      [
+       "NATO — Shimoliy Atlantika Shartnomasi Tashkiloti",
+       "Harbiy soha"
+      ],
+      [
+       "Yevropa Kengashi",
+       "Huquqiy soha"
+      ],
+      [
+       "XVF — Xalqaro valyuta fondi",
+       "Valyuta-moliya sohasi"
+      ]
+     ],
+     "e": "Har bir xalqaro tashkilot davlatlarning muayyan sohadagi sa’y-harakatlarini birlashtiradi; BMT esa umumiy vakolatli tashkilot sifatida barcha sohalarni qamraydi.",
+     "s": ""
+    }
+   ],
+   "duel": [
+    {
+     "q": "BMT Ustaviga ko‘ra Bosh kotib qanday tartibda tayinlanadi?",
+     "o": [
+      "Bosh Assambleya, XK tavsiyasiga ko‘ra",
+      "Xavfsizlik Kengashi, BA tavsiyasiga ko‘ra",
+      "Xalqaro Sud raisi, BA roziligi bilan",
+      "Doimiy a’zolar o‘zaro navbat asosida"
+     ],
+     "c": 0,
+     "e": "Bosh kotibni Bosh Assambleya Xavfsizlik Kengashining tavsiyasi bilan tayinlaydi; u Tashkilotning bosh ma’muriy mansabdor shaxsi hisoblanadi.",
+     "s": "BMT Ustavi 97-m."
+    },
+    {
+     "q": "Millatlar Ligasining asosiy organlari qatoriga qaysi to‘plam kirgan?",
+     "o": [
+      "Assambleya, Kengash va doimiy kotibiyat",
+      "Assambleya, Xavfsizlik Kengashi va Sud",
+      "Kongress, Senat va Vazirlar qo‘mitasi",
+      "Konferensiya, Direktorat va Arbitraj sudi"
+     ],
+     "c": 0,
+     "e": "Liganing asosiy organlari barcha a’zolar yig‘ini (Assambleya), Kengash va doimiy kotibiyat edi; Xavfsizlik Kengashi keyinroq BMT tarkibida paydo bo‘lgan.",
+     "s": ""
+    },
+    {
+     "q": "Xalqaro tashkilot o‘zi ham boshqa xalqaro tashkilot a’zosi bo‘la olishiga qaysi misol mos?",
+     "o": [
+      "YeIning baliqchilik tashkilotlariga a’zoligi",
+      "NNTning ECOSOC huzuridagi konsultativ maqomi",
+      "Shveysariyaning BA dagi kuzatuvchiligi",
+      "Lyubekning Ganza ittifoqiga boshchiligi"
+     ],
+     "c": 0,
+     "e": "Yevropa Ittifoqi ko‘plab xalqaro baliqchilik tashkilotlarining a’zosi; bu ta’sis shartnomalari taraflari sifatida tashkilotlar ham ishtirok etishini ko‘rsatadi.",
+     "s": ""
+    },
+    {
+     "q": "BMT Kotibiyati xodimlarini yollashda yuqori malaka va halollikdan tashqari nimaga e’tibor beriladi?",
+     "o": [
+      "Keng geografik asosda tanlashga",
+      "Davlat badali miqdoriga mutanosiblikka",
+      "Xavfsizlik Kengashi a’zoligiga",
+      "Ta’sischi davlatlar fuqaroligiga"
+     ],
+     "c": 0,
+     "e": "Xodimlarni imkon qadar keng geografik asosda yollash muhim deb belgilangan; bu turli mintaqalar vakilligini ta’minlaydi.",
+     "s": "BMT Ustavi 101-m. 3-b."
+    },
+    {
+     "q": "BMT nomidan ixtisoslashgan muassasa bilan bog‘lanish to‘g‘risidagi bitimni qaysi organ tuzadi?",
+     "o": [
+      "Iqtisodiy va Ijtimoiy Kengash",
+      "Xavfsizlik Kengashi",
+      "Vasiylik Kengashi",
+      "Xalqaro Sud"
+     ],
+     "c": 0,
+     "e": "Bunday bitimlarni Iqtisodiy va Ijtimoiy Kengash tuzadi, ular Bosh Assambleya tomonidan tasdiqlanadi.",
+     "s": "BMT Ustavi 63-m."
+    },
+    {
+     "q": "BMT Bosh Assambleyasining maxsus sessiyalari kimning talabi bilan chaqiriladi?",
+     "o": [
+      "XK yoki a’zolar ko‘pchiligi talabi bilan",
+      "Faqat Bosh kotibning o‘z tashabbusi bilan",
+      "Doimiy a’zolardan birining talabi bilan",
+      "Xalqaro Sudning xulosasi asosida"
+     ],
+     "c": 0,
+     "e": "Maxsus sessiyalarni Bosh kotib Xavfsizlik Kengashi yoki BMT a’zolarining ko‘pchiligi talabi bilan chaqiradi.",
+     "s": "BMT Ustavi 20-m."
+    },
+    {
+     "q": "BMT Bosh Assambleyasida muhim masalalar bo‘yicha qarorlar qanday ko‘pchilik bilan qabul qilinadi?",
+     "o": [
+      "Hozir bo‘lgan va ovoz berganlarning 2/3 qismi",
+      "Barcha a’zolarning oddiy ko‘pchilik ovozi bilan",
+      "Ovoz bermasdan, konsensus asosida qaror bilan",
+      "Doimiy a’zolar qo‘shilgan to‘qqiz a’zo ovozi bilan"
+     ],
+     "c": 0,
+     "e": "Muhim masalalar (tinchlik va xavfsizlik bo‘yicha tavsiyalar, a’zolarni qabul qilish, budjet va b.) hozir bo‘lgan va ovoz bergan a’zolarning uchdan ikki ko‘pchiligi bilan hal etiladi.",
+     "s": "BMT Ustavi 18-m. 2-b."
+    },
+    {
+     "q": "YeXHT Parlament assambleyasi a’zolari qanday tartibda shakllanadi?",
+     "o": [
+      "Milliy parlamentlar tomonidan tayinlanadi",
+      "Fuqarolar to‘g‘ridan-to‘g‘ri saylaydi",
+      "Bosh kotib mutaxassislardan tanlaydi",
+      "Vazirlar kengashi navbat bilan belgilaydi"
+     ],
+     "c": 0,
+     "e": "Parlament organlari yo bevosita saylanadi (Yevropa parlamenti), yo milliy parlamentlar tomonidan tayinlanadi; YeXHT Parlament assambleyasi ikkinchi usulga misol.",
+     "s": ""
+    }
+   ]
+  },
+  "oyin": {
+   "boron": [
+    {
+     "q": "Xalqaro tashkilotlar ishtirokidagi shartnomalar huquqi bo‘yicha Vena konvensiyasi qachon qabul qilingan?",
+     "o": [
+      "1986-yil 21-mart",
+      "1969-yil 23-may",
+      "1978-yil 23-avgust",
+      "1946-yil 13-fevral"
+     ],
+     "e": "1986-yil 21-martdagi konvensiya davlat bilan tashkilot va tashkilotlararo shartnomalarni tartibga soladi. 1969-yilgisi faqat davlatlararo shartnomalarga oid.",
+     "s": ""
+    },
+    {
+     "q": "Xalqaro Sud «BMT xizmatida yetkazilgan zararni qoplash» maslahat xulosasini qachon bergan?",
+     "o": [
+      "1949-yil 11-aprel",
+      "1946-yil 18-aprel",
+      "1945-yil 24-oktabr",
+      "1951-yil 28-may"
+     ],
+     "e": "1949-yil 11-apreldagi xulosada Sud BMTning xalqaro huquq subyektligini va uning xalqaro da’vo qo‘zg‘atish huquqini e’tirof etdi.",
+     "s": ""
+    },
+    {
+     "q": "BMT Ustavi qachon kuchga kirgan?",
+     "o": [
+      "1945-yil 24-oktabr",
+      "1945-yil 26-iyun",
+      "1946-yil 10-yanvar",
+      "1944-yil 7-dekabr"
+     ],
+     "e": "Ustav 26-iyunda San-Fransiskoda imzolangan. Ratifikatsiyalar to‘plangach, 24-oktabrda kuchga kirgan. Bu kun BMT kuni sifatida nishonlanadi.",
+     "s": ""
+    },
+    {
+     "q": "Xalqaro o‘lchov va tarozilar byurosi qaysi yilda tuzilgan?",
+     "o": [
+      "1875-yilda",
+      "1831-yilda",
+      "1919-yilda",
+      "1946-yilda"
+     ],
+     "e": "Byuro XIX asr ikkinchi yarmidagi ma’muriy ittifoqlar qatoriga kiradi va telegraf (1865) hamda pochta (1874) ittifoqlaridan keyin tuzilgan.",
+     "s": ""
+    },
+    {
+     "q": "Ustavga ko‘ra BMT Kotibiyati xodimlarini kim tayinlaydi?",
+     "o": [
+      "Bosh kotib",
+      "Bosh Assambleya",
+      "Xavfsizlik Kengashi",
+      "A’zo davlat hukumati"
+     ],
+     "e": "Bosh kotib xodimlarni Bosh Assambleya belgilagan qoidalar asosida tayinlaydi. Bunda malaka, halollik va keng geografik vakillik hisobga olinadi.",
+     "s": "BMT Ustavi 101-m."
+    },
+    {
+     "q": "BMT Ustaviga ko‘ra Xalqaro Suddan har qanday huquqiy masala bo‘yicha maslahat xulosasini kim so‘ray oladi?",
+     "o": [
+      "Bosh Assambleya yoki Xavfsizlik Kengashi",
+      "Bosh kotib yoki Xalqaro Sud raisi",
+      "Har qanday a’zo davlat mustaqil ravishda",
+      "Faqat ixtisoslashgan muassasalar"
+     ],
+     "e": "Boshqa organlar va ixtisoslashgan muassasalar BA ruxsati bilan faqat o‘z faoliyati doirasidagi masalalar bo‘yicha so‘raydi. Davlatlar xulosa so‘ray olmaydi.",
+     "s": "BMT Ustavi 96-m."
+    },
+    {
+     "q": "BMT budjetini ko‘rib chiqish va tasdiqlash qaysi organ vakolatiga kiradi?",
+     "o": [
+      "Bosh Assambleya",
+      "Xavfsizlik Kengashi",
+      "Bosh kotib",
+      "Iqtisodiy va Ijtimoiy Kengash"
+     ],
+     "e": "Xarajatlar a’zolar o‘rtasida Assambleya belgilagan ulushlarda taqsimlanadi. Budjet masalalari muhim masala sifatida 2/3 ovoz bilan hal etiladi.",
+     "s": "BMT Ustavi 17-m.; BMT Ustavi 18-m."
+    },
+    {
+     "q": "Ustav prinsiplarini muntazam buzgan davlat BMT a’zoligidan qaysi tartibda chiqarilishi mumkin?",
+     "o": [
+      "BA qarori, XK tavsiyasi bilan",
+      "Bosh kotib buyrug‘i bilan",
+      "Xalqaro Sud hukmi bilan",
+      "XK qarori, BA tavsiyasi bilan"
+     ],
+     "e": "Chiqarish Xavfsizlik Kengashining tavsiyasiga ko‘ra Bosh Assambleya qarori bilan amalga oshiriladi. Amalda bu chora hali qo‘llanmagan.",
+     "s": "BMT Ustavi 6-m."
+    },
+    {
+     "q": "Ustavga ko‘ra BMT Kotibiyati xodimlari kimning oldida javobgar xalqaro mansabdor shaxslardir?",
+     "o": [
+      "Faqat Tashkilot oldida",
+      "O‘z davlati hukumati oldida",
+      "Mezbon davlat oldida",
+      "XK doimiy a’zolari oldida"
+     ],
+     "e": "Xodimlar hech bir hukumat yoki tashqi hokimiyatdan ko‘rsatma so‘ramaydi va olmaydi. A’zolar ularning xalqaro xarakterini hurmat qilishga majbur.",
+     "s": "BMT Ustavi 100-m."
+    },
+    {
+     "q": "Millatlar Ligasi qaysi davlatning Abissiniyaga (Efiopiyaga) hujumining oldini ololmagan?",
+     "o": [
+      "Italiya",
+      "Germaniya",
+      "Yaponiya",
+      "Ispaniya"
+     ],
+     "e": "Italiya-Abissiniya mojarosi Liga choralarining zaifligini ko‘rsatdi. Liga Yaponiyaning Xitoyga, Germaniyaning Avstriya va Chexoslovakiyaga hujumini ham to‘xtata olmadi.",
+     "s": ""
+    }
+   ],
+   "juft": [
+    {
+     "title": "Vaziyatni a’zolik tugash asosi bilan moslang",
+     "pairs": [
+      [
+       "Davlat nizom tartibida tashkilotni tark etdi",
+       "Ixtiyoriy chiqish"
+      ],
+      [
+       "Huquqbuzar a’zo xohishiga qaramay ro‘yxatdan o‘chirildi",
+       "Chetlashtirish"
+      ],
+      [
+       "A’zolar roziligi bilan tashkilot faoliyati batamom to‘xtadi",
+       "Tashkilotning tugatilishi"
+      ]
+     ]
+    },
+    {
+     "title": "Tashkilot harakatini huquq subyektligi elementi bilan moslang",
+     "pairs": [
+      [
+       "Tashkilot mezbon davlat bilan shtab-kvartira bitimi tuzadi",
+       "Shartnomaviy huquq layoqati"
+      ],
+      [
+       "Tashkilot davlat qoshida o‘z vakolatxonasini ochadi",
+       "Diplomatik munosabatlar"
+      ],
+      [
+       "Tashkilot xalqaro normani buzgani uchun da’voga duch keldi",
+       "Xalqaro javobgarlik"
+      ]
+     ]
+    },
+    {
+     "title": "Qoidani tegishli xalqaro hujjat bilan moslang",
+     "pairs": [
+      [
+       "Ta’sis hujjatiga shartnomalar huquqi qo‘llanadi",
+       "1969-yilgi Vena konvensiyasi"
+      ],
+      [
+       "Sudning maslahat xulosasi berish tartibi",
+       "Xalqaro Sud Statuti"
+      ],
+      [
+       "Urush ochgan a’zo bilan savdo-moliyaviy aloqalarni uzish",
+       "Millatlar Ligasi Nizomi"
+      ]
+     ]
+    },
+    {
+     "title": "Tavsifni hukumatlararo tashkilot alomati bilan moslang",
+     "pairs": [
+      [
+       "Davlatlar tuzgan xalqaro bitim asosida vujudga keladi",
+       "Shartnomaviy asos"
+      ],
+      [
+       "Shtab-kvartira va doimiy organlar tizimiga ega",
+       "Doimiy tuzilma"
+      ],
+      [
+       "Vazifani bajarish vositalarini a’zolardan mustaqil tanlaydi",
+       "Avtonom iroda"
+      ]
+     ]
+    }
+   ],
+   "mos": [
+    {
+     "a": "Simmakiya",
+     "b": "Qadimgi yunon polislari va yig‘inlarining uyushmasi",
+     "s": ""
+    },
+    {
+     "a": "Plenar organ",
+     "b": "Assambleya, konferensiya kabi umumiy tarkibli oliy bo‘g‘in",
+     "s": ""
+    },
+    {
+     "a": "Doimiy vakolatxona",
+     "b": "Davlatning tashkilot qoshidagi muntazam diplomatik missiyasi",
+     "s": ""
+    },
+    {
+     "a": "Universal tashkilot",
+     "b": "Barcha davlatlar uchun ochiq, dunyo miqyosidagi birlashma",
+     "s": ""
+    },
+    {
+     "a": "Doimiy budjet",
+     "b": "Oddiy joriy chiqimlarni qoplovchi asosiy moliya rejasi",
+     "s": ""
+    }
+   ],
+   "tasnif": [
+    {
+     "title": "Vaziyatdagi tuzilma qaysi turga mansub?",
+     "cats": [
+      "Hukumatlararo tashkilot",
+      "Xalqaro nohukumat tashkilot",
+      "Xalqaro tashkilot emas"
+     ],
+     "cards": [
+      {
+       "t": "Uch davlat shartnoma imzolab, doimiy kotibiyati va shtab-kvartirasi bo‘lgan Daryo havzasi kengashini tuzdi.",
+       "c": 0,
+       "e": "Davlatlararo shartnoma va doimiy organlar tizimi hukumatlararo tashkilotning asosiy alomatlaridir.",
+       "s": ""
+      },
+      {
+       "t": "Ikki davlat shifokorlari ta’sis akti bilan «Chegarasiz shifo» uyushmasini tuzib, har ikki mamlakatda klinikalar ochdi.",
+       "c": 1,
+       "e": "Tuzilma hukumatlararo bitim bilan emas, ta’sis akti asosida tuzilgan va kamida ikki davlatda faoliyat yuritadi.",
+       "s": ""
+      },
+      {
+       "t": "Besh davlat tashqi ishlar vazirlari bir martalik uchrashuvda qo‘shma bayonot qabul qilib tarqalishdi, doimiy organ tuzilmadi.",
+       "c": 2,
+       "e": "Doimiy tuzilma yo‘q. Bu hamkorlikning boshqa shakli bo‘lib, tashkilotni ajratib turuvchi doimiylik belgisi mavjud emas.",
+       "s": ""
+      },
+      {
+       "t": "Yetti davlat konvensiya bilan aloqa ittifoqini tuzdi. Ittifoq o‘z budjetiga ega va qarorlarini o‘zi tanlagan vositalar bilan ijro etadi.",
+       "c": 0,
+       "e": "Shartnomaviy asos, mustaqil budjet va a’zolardan avtonom iroda hukumatlararo tashkilotga xosdir.",
+       "s": ""
+      },
+      {
+       "t": "Uch mamlakat ekologlari ta’sis akti asosida tuzgan jamg‘arma BMT ECOSOC huzurida konsultativ maqom so‘radi.",
+       "c": 1,
+       "e": "Konsultativ maqom nohukumat tashkilotlarning hukumatlararo tashkilotlar bilan hamkorligining asosiy shaklidir.",
+       "s": ""
+      },
+      {
+       "t": "Ikki davlat faqat bitta savdo bitimini imzolash uchun chaqirgan diplomatik konferensiya o‘z ishini tugatdi.",
+       "c": 2,
+       "e": "Bir martalik konferensiyada doimiy organlar va avtonom iroda yo‘q. Shu sababli u xalqaro tashkilot hisoblanmaydi.",
+       "s": ""
+      },
+      {
+       "t": "Davlatlar va bir mintaqaviy iqtisodiy ittifoq shartnoma asosida baliqchilik komissiyasini tuzdi, uning doimiy kotibiyati bor.",
+       "c": 0,
+       "e": "Davlatlar bilan birga boshqa xalqaro tashkilot ham ta’sischi va a’zo bo‘lishi mumkin; masalan, YeI baliqchilik tashkilotlari a’zosi.",
+       "s": ""
+      },
+      {
+       "t": "Bir davlat vazirligi qoshida xorijlik ekspertlardan iborat maslahat kengashi tuzildi.",
+       "c": 2,
+       "e": "Bu ichki huquq asosida tuzilgan milliy tuzilma. Xalqaro shartnoma ham, davlatlar birlashmasi ham yo‘q.",
+       "s": ""
+      },
+      {
+       "t": "To‘rt davlat jurnalistlari tuzgan uyushma nizom asosida ishlaydi. Uni bir davlat ro‘yxatga olgan, faoliyati esa ikki davlatda.",
+       "c": 1,
+       "e": "Kamida bitta davlat tan olgan, ikki davlatda faoliyat yurituvchi, hukumatlararo bitimsiz tuzilgan tashkilot nohukumat tashkilot hisoblanadi.",
+       "s": ""
+      },
+      {
+       "t": "Davlatlar xalqaro shartnoma bilan sud tashkiloti tuzdi. Unga a’zo davlatlar badal to‘laydi, sudyalar esa mustaqil mutaxassislar.",
+       "c": 0,
+       "e": "Shartnomaviy asos, a’zo davlatlar va badallar hukumatlararo tashkilot belgilaridir. Sudyalarning mustaqil mutaxassisligi bu tabiatni o‘zgartirmaydi.",
+       "s": ""
+      }
+     ]
+    }
+   ]
+  },
+  "quiz": [
+   {
+    "k": "mc",
+    "q": "Davlatning xalqaro tashkilot huzurida doimiy faoliyat yurituvchi diplomatik organi qanday ataladi?",
+    "o": [
+     "Doimiy vakolatxona",
+     "Konsullik muassasasi",
+     "Maxsus missiya",
+     "Savdo vakolatxonasi"
+    ],
+    "c": 0,
+    "e": "Davlatlar tashkilotlar huzurida doimiy vakolatxonalar ochadi. Tashkilotlar ham davlatlarga o‘z missiyalarini yuboradi va ularda vakolatxonalar ta’sis etadi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Qadimgi Gretsiyada Lakedimon va Delos birlashmalari kabi polislarning harbiy-siyosiy ittifoqlari qanday atalgan?",
+    "o": [
+     "Amfiktioniya",
+     "Ganza",
+     "Simmakiya",
+     "Konfederatsiya"
+    ],
+    "c": 2,
+    "e": "Simmakiya — polislarning ittifoqi. Amfiktioniya esa diniy-siyosiy qabila va shaharlar birlashmasi edi. Ikkalasi ham zamonaviy tashkilotlarning ilk timsoli hisoblanadi.",
+    "s": "",
+    "l": 1
+   },
+   {
+    "k": "tn",
+    "q": "Xalqaro tashkilot kotibiyati xodimlari, umumiy qoidaga ko‘ra, faqat shtab-kvartira joylashgan davlat fuqarolari orasidan tanlanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Kotibiyat xodimlari turli mintaqalar vakilligini hisobga olib, iloji boricha keng geografik asosda tanlanadi. Bu tashkilotning xalqaro xarakterini ta’minlaydi.",
+    "s": "BMT Ustavi 101-m. 3-b.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Quyidagilardan qaysi biri BMT Ustavida sanab o‘tilgan bosh organlar qatoriga kirmaydi?",
+    "o": [
+     "Vasiylik Kengashi",
+     "Xalqaro valyuta fondi",
+     "Xalqaro Sud",
+     "Iqtisodiy va Ijtimoiy Kengash"
+    ],
+    "c": 1,
+    "e": "Bosh organlar: Bosh Assambleya, Xavfsizlik Kengashi, ECOSOC, Vasiylik Kengashi, Xalqaro Sud va Kotibiyat. XVF esa BMT bilan bog‘langan ixtisoslashgan muassasa.",
+    "s": "BMT Ustavi 7-m. 1-b.; BMT Ustavi 57-m.",
+    "l": 1
+   },
+   {
+    "k": "mc",
+    "q": "Quyidagi holatlardan qaysi biri hukumatlararo tashkilotga a’zolikning tugashiga asos bo‘ladi?",
+    "o": [
+     "A’zo davlatda hukumat almashishi",
+     "Badal to‘lovining bir oyga kechikishi",
+     "Davlat rahbarining iste’foga chiqishi",
+     "A’zo davlatning barham topishi"
+    ],
+    "c": 3,
+    "e": "A’zolik quyidagi hollarda tugaydi: tashkilot yoki a’zo davlat tugatilganda, davlat chiqqanda yoki chetlashtirilganda. Hukumat almashishi davlatning a’zoligiga ta’sir qilmaydi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Xalqaro tashkilotning cheklangan tarkibli organlarini shakllantirishda eng avvalo qaysi mezon hisobga olinadi?",
+    "o": [
+     "A’zo davlatlar aholisining umumiy soni",
+     "Mintaqalar va davlatlar guruhlarining vakilligi",
+     "Ta’sis shartnomasini ratifikatsiya qilish navbati",
+     "Davlatlar hududining kattaligi"
+    ],
+    "c": 1,
+    "e": "Plenar organ saylaydigan cheklangan tarkibli organlarni tuzishda eng avvalo asosiy mintaqalar va davlatlar guruhlarining vakilligi hisobga olinadi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "Davlatni tan olish huquqiy jihatdan boshqa davlatlarning vakolati bo‘lib qoladi, ammo uning xalqaro tashkilotga qabul qilinishi amalda tan olinishga muhim yo‘l hisoblanadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Tashkilotlar tan olish jarayonida ishtirok etadi. Tashkilotga qabul qilinish ba’zan alohida davlatlarning tan olishidan ham ko‘proq ahamiyatga ega bo‘ladi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "BMT Ustaviga ko‘ra Tashkilot budjetini ko‘rib chiqish va tasdiqlash qaysi organ vakolatiga kiradi?",
+    "o": [
+     "Xavfsizlik Kengashi",
+     "Iqtisodiy va Ijtimoiy Kengash",
+     "Bosh Assambleya",
+     "Bosh kotib"
+    ],
+    "c": 2,
+    "e": "Bosh Assambleya budjetni ko‘rib chiqadi va tasdiqlaydi. Tashkilot xarajatlari a’zolar zimmasiga Assambleya belgilagan ulushlarda yuklanadi.",
+    "s": "BMT Ustavi 17-m.",
+    "l": 2
+   },
+   {
+    "k": "mc",
+    "q": "Xalqaro tashkilotning a’zo davlatlar irodasidan avtonom irodaga egaligi amalda nimada namoyon bo‘ladi?",
+    "o": [
+     "Vazifalarni bajarish vositalarini mustaqil tanlashida",
+     "Ta’sis hujjatidan tashqari sohalarda erkin harakatida",
+     "A’zolarning ichki qonunlarini bekor qila olishida",
+     "Davlatlar ustidan oliy hokimiyat yuritishida"
+    ],
+    "c": 0,
+    "e": "Tashkilot a’zolar yuklagan huquq va majburiyatlarni amalga oshirish vositalarini o‘zi tanlaydi. Biroq u ta’sis hujjatidagi vakolatlaridan tashqariga chiqa olmaydi.",
+    "s": "",
+    "l": 2
+   },
+   {
+    "k": "kz",
+    "q": "Karon davlati fuqarosi BMT Kotibiyatida yurist bo‘lib ishlaydi. Karon tashqi ishlar vazirligi unga Kotibiyat tayyorlayotgan hisobot loyihasiga Karon foydasiga o‘zgartirish kiritishni yozma ravishda «tavsiya qildi». Xodim bu ko‘rsatmani bajarmadi. Uning xatti-harakati qanday baholanadi?",
+    "o": [
+     "Noqonuniy: xodim o‘z davlatiga sodiq qolishi shart",
+     "Qonuniy, faqat Bosh kotib yozma ruxsat bergan bo‘lsa",
+     "Qonuniy: xodim hech bir hukumatdan ko‘rsatma olmaydi",
+     "Noqonuniy: Karon budjetga eng ko‘p badal to‘laydi"
+    ],
+    "c": 2,
+    "e": "Bosh kotib va xodimlar hech bir hukumatdan ko‘rsatma so‘ramaydi va olmaydi. A’zolar esa xodimlarning xalqaro xarakterini hurmat qilishi va ularga ta’sir o‘tkazmasligi shart.",
+    "s": "BMT Ustavi 100-m.",
+    "l": 2
+   },
+   {
+    "k": "tn",
+    "q": "BMT va uning ixtisoslashgan muassasalari Xalqaro Sudda nizoli ishda taraf bo‘la olmaydi, ammo ularning vakolat berilgan organlari maslahat xulosasi so‘rashi mumkin.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 0,
+    "e": "Statutga ko‘ra Sudda ish taraflari faqat davlatlar bo‘ladi. BMT organlari va vakolat berilgan ixtisoslashgan muassasalar esa maslahat xulosasi so‘rashi mumkin.",
+    "s": "Xalqaro Sud Statuti 34-m. 1-b.; BMT Ustavi 96-m.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "1969-yilgi Vena konvensiyasi xalqaro tashkilotning ta’sis hujjati bo‘lgan shartnomaga qanday qo‘llanadi?",
+    "o": [
+     "Qo‘llanmaydi, chunki tashkilot uning ishtirokchisi emas",
+     "Faqat Bosh Assambleya rozilik bergan taqdirda qo‘llanadi",
+     "Tashkilot qoidalaridan ustunlik qilgan holda qo‘llanadi",
+     "Tashkilotning tegishli qoidalariga zarar yetkazmasdan qo‘llanadi"
+    ],
+    "c": 3,
+    "e": "Konvensiya ta’sis hujjati bo‘lgan har qanday shartnomaga qo‘llanadi. Bunda tashkilotning tegishli qoidalariga zarar yetkazilmaydi.",
+    "s": "1969-y. Vena konvensiyasi 5-m.",
+    "l": 3
+   },
+   {
+    "k": "tn",
+    "q": "BMT Bosh Assambleyasida budjet masalalari bo‘yicha qarorlar hozir bo‘lgan va ovoz berayotgan a’zolarning oddiy ko‘pchiligi bilan qabul qilinadi.",
+    "o": [
+     "To‘g‘ri",
+     "Noto‘g‘ri"
+    ],
+    "c": 1,
+    "e": "Budjet masalalari muhim masalalar qatoriga kiradi. Ular hozir bo‘lgan va ovoz berayotgan a’zolarning uchdan ikki qismi ko‘pchiligi bilan hal etiladi.",
+    "s": "BMT Ustavi 18-m. 2-b.",
+    "l": 3
+   },
+   {
+    "k": "mc",
+    "q": "1946-yilgi Konvensiyaga ko‘ra BMT Bosh kotibining immunitetidan voz kechish huquqi kimga tegishli?",
+    "o": [
+     "Bosh kotibning o‘ziga",
+     "Bosh Assambleya raisiga",
+     "Xavfsizlik Kengashiga",
+     "Xalqaro Sudga"
+    ],
+    "c": 2,
+    "e": "Boshqa mansabdor shaxslarning immunitetidan Bosh kotib voz kechadi. Bosh kotibning o‘ziga nisbatan esa bu huquq Xavfsizlik Kengashiga berilgan.",
+    "s": "1946-y. BMT imtiyozlari konvensiyasi 20-seksiya",
+    "l": 3
+   },
+   {
+    "k": "kz",
+    "q": "BMT a’zosi Tarvon davlati Ustav prinsiplarini yillar davomida muntazam buzib kelmoqda. Xavfsizlik Kengashidagi tegishli loyiha veto tufayli qabul qilinmadi. Shundan so‘ng bir guruh davlatlar Bosh Assambleyaning o‘zi uchdan ikki ovoz bilan Tarvonni Tashkilotdan chiqarishini taklif qildi. Bu yo‘l Ustavga mosmi?",
+    "o": [
+     "Ha: muhim masalada uchdan ikki ovoz kifoya",
+     "Yo‘q: Ustav a’zoni chiqarishni nazarda tutmaydi",
+     "Ha: a’zolik masalasida Assambleya mutlaq vakolatli",
+     "Yo‘q: chiqarish faqat Kengash tavsiyasi bilan mumkin"
+    ],
+    "c": 3,
+    "e": "Ustav prinsiplarini muntazam buzgan a’zoni Bosh Assambleya faqat Xavfsizlik Kengashi tavsiyasi bilan chiqara oladi. Tavsiya bo‘lmasa, Assambleya bunday qarorni o‘zi qabul qila olmaydi.",
+    "s": "BMT Ustavi 6-m.",
+    "l": 3
+   }
+  ],
+  "syujet": {
+   "title": "Zarin daryosi ishi",
+   "chars": [
+    {
+     "kod": "K.H.",
+     "ism": "Kamola Hasanova",
+     "rol": "Sardoriya Tashqi ishlar vazirligi xalqaro huquq bo‘limining yosh yuristi"
+    },
+    {
+     "kod": "R.T.",
+     "ism": "Rustam Toshev",
+     "rol": "Bo‘lim boshlig‘i, K.H. ning ustozi, tajribali diplomat"
+    },
+    {
+     "kod": "D.M.",
+     "ism": "Dilnoza Murodova",
+     "rol": "Poytaxt gazetasining tergovchi jurnalisti"
+    },
+    {
+     "kod": "A.S.",
+     "ism": "Akmal Sobirov",
+     "rol": "Sardoriya parlamenti deputati, «suveren qat’iyat» tarafdori"
+    },
+    {
+     "kod": "L.V.",
+     "ism": "Lena Varg",
+     "rol": "Qo‘shni Belvar davlati delegatsiyasining bosh huquqshunosi"
+    }
+   ],
+   "nom": "6-bob. Komissiya muhri (davomi)",
+   "intro": "Sessiya so‘ngida komissiya kotibi K.H. ga eski bayonnomani uzatgan edi: 1998-yilda neft qidiruvini komissiya vakolatiga kiritishni ilk bor taklif qilgan delegat yosh diplomat A.S. bo‘lgan ekan. Endi esa parlament minbaridan komissiyani «suverenitetga tajovuz»da ayblayotgan ham aynan shu odam. K.H. bayonnomani R.T. ga ko‘rsatganda, ustoz sokin ohangda: «Eski taklif ko‘pincha yangi niyatning izi bo‘ladi», dedi. Kechqurun D.M. qo‘ng‘iroq qilib, Belvar delegatsiyasi budjet bo‘yicha kutilmagan taklif tayyorlayotganini xabar qildi. L.V. esa ertangi majlisda komissiya ta’sis shartnomasini «qayta o‘qib chiqish»ni talab qilishini yashirmayotgan edi.",
+   "outro": "Bayonnoma ilovasini varaqlarkan, K.H. 1998-yilgi taklif matnida Belvar neft kompaniyasining muhri turganini ko‘rib qoladi.",
+   "qs": [
+    {
+     "q": "1998-yilgi bayonnomada A.S. neft qidiruvini komissiya vakolatiga kiritishni taklif qilgan, ammo ta’sis shartnomasi o‘zgarmagan. L.V. shu taklifni «vakolat allaqachon kengaygan» deb talqin qilmoqda. Komissiya vakolati qanday kengaytirilishi mumkin?",
+     "o": [
+      "A’zolar ta’sis shartnomasini o‘zgartirsa",
+      "Delegat taklifi bayonnomaga kirsa kifoya",
+      "Bosh ma’murning buyrug‘i bilan",
+      "Komissiyaning o‘z ixtiyori bilan istalgan vaqtda"
+     ],
+     "e": "Tashkilot vakolatlari ta’sis hujjatida mustahkamlanadi va u ulardan tashqariga chiqa olmaydi; vakolatni kengaytirish a’zolar roziligi bilan ta’sis shartnomasini o‘zgartirishni talab qiladi.",
+     "s": ""
+    },
+    {
+     "q": "L.V. muqobil loyiha taklif qildi: komissiya o‘rniga vazirlar yiliga bir marta yig‘ilib, kelishuvlarni bayonot bilan rasmiylashtirsin, doimiy organ va qarorgoh bo‘lmasin. K.H. nega buni xalqaro tashkilot deb bo‘lmasligini aytadi?",
+     "o": [
+      "Doimiy organlar tuzilmasi yo‘q",
+      "Unda suveren davlatlar qatnashmaydi",
+      "Unda kamida o‘nta davlat ishtirok etmaydi",
+      "Nomida «tashkilot» so‘zi yo‘q"
+     ],
+     "e": "Tashkil etuvchi tuzilma — doimiy organlar tizimi tashkilotning doimiylik belgisi bo‘lib, uni xalqaro hamkorlikning boshqa shakllari, masalan, davriy uchrashuvlardan ajratadi.",
+     "s": ""
+    },
+    {
+     "q": "Plenar organ Zarindan foydalanishda a’zolar amal qilishi lozim bo‘lgan maqsad, prinsip va xulq qoidalarini belgilovchi rezolyutsiya qabul qildi. Bu komissiyaning qaysi funksiyasi ifodasi?",
+     "o": [
+      "Tartibga solish funksiyasi",
+      "Operativ funksiya",
+      "Nazorat funksiyasi",
+      "Delegitimatsiya"
+     ],
+     "e": "Tartibga solish funksiyasi a’zolarning maqsad, prinsip va xulq qoidalarini belgilovchi qarorlar qabul qilishda namoyon bo‘ladi; bunday qarorlar asosan axloqiy-siyosiy kuchga ega.",
+     "s": ""
+    },
+    {
+     "q": "Sessiya davomida rezolyutsiya loyihalarini tayyorlash uchun barcha a’zo davlatlar vakillaridan iborat tuzilma tashkil etildi; u faqat sessiya vaqtida ishlaydi. Bu qanday tuzilma?",
+     "o": [
+      "Umumiy tarkibdagi komissiya (komitet)",
+      "Cheklangan tarkibli ijroiya organ",
+      "Kotibiyatning doimiy bo‘limi",
+      "Parlamentar organ"
+     ],
+     "e": "Plenar organ rezolyutsiyalarni tayyorlash uchun umumiy tarkibdagi komissiya va komitetlar tuzadi; ular oliy organ sessiyasi davomida ishlaydi.",
+     "s": ""
+    },
+    {
+     "q": "Plenar organ yangi ijroiya kengashni saylamoqda. L.V. barcha o‘rinlarni faqat yuqori oqimdagi davlatlarga berishni taklif qildi. K.H. bunday organni shakllantirishda qaysi mezonni eslatadi?",
+     "o": [
+      "Mintaqalar va davlat guruhlari vakilligi",
+      "Budjetga eng ko‘p badal to‘lash",
+      "Daryo qirg‘og‘i uzunligi bo‘yicha navbat",
+      "Faqat ta’sischi davlatlarning ustunligi"
+     ],
+     "e": "Cheklangan tarkibli organlarni tashkil etishda, eng avvalo, asosiy mintaqalar va davlatlar guruhlarining vakilligi hisobga olinadi.",
+     "s": ""
+    },
+    {
+     "q": "D.M. aytgan taklif ma’lum bo‘ldi: L.V. komissiya doimiy budjetining 40 foizini Sardoriya to‘lashini, kichik Marvonni esa badaldan butunlay ozod qilishni so‘radi. Umumiy qoida nuqtai nazaridan taklif qanday baholanadi?",
+     "o": [
+      "Ikkala qismi ham umumiy chegaraga zid",
+      "Faqat Marvonni ozod qilish qismi noto‘g‘ri",
+      "To‘lov qobiliyatiga mos, demak to‘g‘ri",
+      "Faqat Sardoriya ulushiga oid qismi noto‘g‘ri"
+     ],
+     "e": "BMT amaliyotida bitta davlat ulushi budjetning 22 foizidan oshmaydi va 0,001 foizdan kam bo‘lmaydi; 40 foiz ham, nol ulush ham bu chegaralardan chiqadi.",
+     "s": ""
+    },
+    {
+     "q": "Zarinda yangi neft dog‘i paydo bo‘lgach, komissiya o‘z kemalari va mutaxassislari bilan tozalash ishlarini olib bordi hamda Marvonga texnik yordam ko‘rsatdi. Bu komissiyaning qaysi funksiyasi?",
+     "o": [
+      "Operativ funksiya",
+      "Nazorat funksiyasi",
+      "Tartibga solish funksiyasi",
+      "Legitimatsiya"
+     ],
+     "e": "Operativ funksiya — tashkilot maqsadlariga o‘z vositalari bilan erishishi; iqtisodiy, ilmiy-texnik yordam va maslahat xizmati ham shu jumlaga kiradi.",
+     "s": ""
+    },
+    {
+     "q": "Tozalash paytida komissiya qarori bilan o‘rnatilgan to‘siq Marvon hududidagi to‘g‘onga zarar yetkazdi, xalqaro majburiyat buzildi. L.V. «tashkilot emas, faqat a’zo davlatlar javob beradi» deydi. K.H. qanday e’tiroz bildiradi?",
+     "o": [
+      "Tashkilot ham huquqbuzarlik uchun javob beradi",
+      "Faqat qarorgoh joylashgan davlat javob beradi",
+      "Javobgarlik faqat xodimlarga shaxsan yuklanadi",
+      "Tashkilotga hech qachon da’vo qilinmaydi"
+     ],
+     "e": "Boshqa subyektlar kabi, xalqaro tashkilot xalqaro huquq normalarini bajarishga majbur va ularni buzganlik uchun javobgarlikka tortiladi.",
+     "s": ""
+    },
+    {
+     "q": "Sardoriya soliq inspeksiyasi komissiya kotibiyatida ishlovchi Marvon fuqarosining komissiyadan olayotgan maoshiga daromad solig‘i solmoqchi. R.T. bunga qanday baho beradi?",
+     "o": [
+      "Xodim mustaqilligi uchun soliqdan immunitetga ega",
+      "Maosh Sardoriya solig‘iga to‘liq tortiladi",
+      "Soliqni Marvon roziligi bilan undirish mumkin",
+      "Immunitet faqat bosh ma’murga tegishli"
+     ],
+     "e": "Kotibiyat xodimlarining mustaqilligini ta’minlash uchun ularga soliq solishdan va mahalliy qonunlardan himoyalovchi immunitet beriladi; zarur hollarda tashkilot undan voz kechadi.",
+     "s": ""
+    },
+    {
+     "q": "Marvon komissiya qarorgohi joylashgan shaharda komissiya huzurida doimiy vakolatxona ochmoqchi. A.S. «diplomatik munosabat faqat davlatlar o‘rtasida bo‘ladi» deb e’tiroz qildi. To‘g‘ri xulosa qaysi?",
+     "o": [
+      "Tashkilot vakolati doirasida diplomatiyada qatnashadi",
+      "Doimiy vakolatxona faqat BMT huzurida ochiladi",
+      "A.S. haq: tashkilot diplomatik munosabat subyekti emas",
+      "Tashkilot faqat ichki huquqiy munosabatlarga kirishadi"
+     ],
+     "e": "Tashkilotlar o‘z vakolati doirasida diplomatik munosabatlarda ishtirok etadi: ularda davlatlarning doimiy vakolatxonalari bo‘ladi, tashkilotlar ham davlatlarga missiya yuboradi.",
+     "s": ""
+    },
+    {
+     "q": "Zarinning yuqori oqimidagi Qorasuv komissiyaga a’zo emas, lekin sessiyalarda ovoz huquqisiz qatnashib, munozaralarni kuzatib borishni istaydi. Unga qanday maqom berilishi mumkin?",
+     "o": [
+      "Kuzatuvchi maqomi",
+      "Assotsiatsiyali a’zolik",
+      "Konsultativ maqom",
+      "Boshlang‘ich ishtirokchi maqomi"
+     ],
+     "e": "Kuzatuvchi maqomi tashkilotga a’zo bo‘lmagan davlatlarga, shuningdek organ tarkibiga kirmagan a’zolarga beriladi; konsultativ maqom esa nohukumat tashkilotlarga xos.",
+     "s": ""
+    },
+    {
+     "q": "A.S. komissiya huzurida milliy parlamentlar tayinlaydigan deputatlar assambleyasini tuzishni taklif qilib, u «komissiya qarorlarini bekor qila oladi» deb va’da berdi. Bunday organlarning odatiy vakolati qanday?",
+     "o": [
+      "Tavsiyalarni muhokama qilish va tinglash",
+      "Komissiya qarorlarini bekor qilish",
+      "A’zolar uchun majburiy qonunlar qabul qilish",
+      "Kotibiyatni tarqatib yuborish"
+     ],
+     "e": "Parlamentar organlar demokratik vakillik uchun tuziladi, lekin ko‘p hollarda tavsiyalarni muhokama qilish va tinglash bilan cheklanadi; kengroq huquqlar Yevropa parlamentiga xos.",
+     "s": ""
+    },
+    {
+     "q": "L.V. Belvar hukumati nomidan bayonot berdi: ta’sis shartnomasidagi tartibga rioya qilib, Belvar o‘z xohishi bilan komissiyani tark etadi. A’zolik tugashining bu usuli qanday ataladi?",
+     "o": [
+      "Tashkilotdan chiqish",
+      "A’zolikdan chetlashtirish",
+      "Tashkilotni tugatish",
+      "A’zolikni to‘xtatib turish"
+     ],
+     "e": "A’zolik tashkilotdan chiqish natijasida tugashi mumkin; bu ko‘pgina tashkilotlar nizomlarida nazarda tutilgan va davlatning o‘z irodasiga asoslanadi.",
+     "s": ""
+    },
+    {
+     "q": "Belvar bayonotidan g‘azablangan A.S. «Sardoriya parlamenti qarori bilan komissiyani butunlay tugatamiz» deb chiqdi. R.T. qanday tushuntiradi?",
+     "o": [
+      "Tashkilot a’zolarning roziligi bilan tugatiladi",
+      "Qarorgoh joylashgan davlat yakka tugata oladi",
+      "Bosh ma’mur buyrug‘i bilan tugatiladi",
+      "Uni faqat Xalqaro Sud tugatishi mumkin"
+     ],
+     "e": "Tashkilotlar a’zolarning roziligi bilan tugatiladi; masalan, Varshava shartnomasi tashkiloti 1991-yilda a’zo davlatlar roziligi bilan tugatilgan.",
+     "s": ""
+    },
+    {
+     "q": "D.M. so‘radi: agar Belvardan ajralib chiqqan Quyi Zarin mustaqil davlat sifatida komissiyaga qabul qilinsa, bu uni har bir a’zo tan olgani bo‘ladimi? R.T. qanday javob beradi?",
+     "o": [
+      "Tan olish davlatlar imtiyozi, qabul esa unga muhim yo‘l",
+      "Ha, qabul barcha a’zolar uchun avtomatik tan olishdir",
+      "Qabul qilish tan olish masalasiga umuman ta’sir qilmaydi",
+      "Tan olish haqida faqat kotibiyat qaror chiqaradi"
+     ],
+     "e": "Huquqan tan olish davlatlarning imtiyozi; ammo tashkilotga qabul qilish tan olinishga to‘g‘ridan-to‘g‘ri yo‘l bo‘lib, ba’zan alohida davlatlar tan olishidan ko‘proq ahamiyatga ega.",
+     "s": ""
+    }
+   ]
+  }
+ }
+}

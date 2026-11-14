@@ -1,0 +1,891 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Vaziyatda kafillik qaysi asosga ko‘ra bekor bo‘ladi?",
+    "cats": [
+     "Ta’minlangan majburiyat bekor bo‘ldi yoki kafilga og‘irlashdi",
+     "Qarz kafil roziligisiz boshqa shaxsga o‘tkazildi",
+     "Kreditor lozim darajadagi ijroni qabul qilmadi",
+     "Kafillik shartnomasidagi muddat o‘tdi"
+    ],
+    "cards": [
+     {
+      "t": "A. bankdan olgan qarzini foizlari bilan to‘liq qaytardi. Shundan keyin bank kafil B.ga ham to‘lov talabini yubordi.",
+      "c": 0,
+      "e": "Kafillik ta’minlangan majburiyatga bog‘liq: qarz to‘liq bajarilib, majburiyat bekor bo‘lgach, kafillik ham bekor bo‘ladi va kafilga talab qo‘yib bo‘lmaydi.",
+      "s": "FK 298-m."
+     },
+     {
+      "t": "Kreditor bilan A. kafil B.dan so‘ramay, qarz foizini ikki baravar oshirishga va muddatni qisqartirishga kelishdi.",
+      "c": 0,
+      "e": "Majburiyat kafil roziligisiz o‘zgartirilib, uning javobgarligini oshirsa yoki unga boshqa noqulay oqibat keltirsa, kafillik bekor bo‘ladi.",
+      "s": "FK 298-m."
+     },
+     {
+      "t": "A. qarz o‘rniga kreditorga o‘z avtomobilini berdi, kreditor uni to‘lov o‘rniga qabul qilib, tilxat yozib berdi.",
+      "c": 0,
+      "e": "Tovon berilishi bilan asosiy majburiyat bekor bo‘ldi. Ta’minlangan majburiyat bekor bo‘lgach, unga bog‘liq kafillik ham saqlanmaydi.",
+      "s": "FK 298-m."
+     },
+     {
+      "t": "A.ning qarzi kreditor roziligi bilan V.ga o‘tkazildi. Kafil B. yangi qarzdor V. uchun javob berishga rozilik bermagan.",
+      "c": 1,
+      "e": "Kafil qarzdor shaxsiga ishonib javobgarlikni olgan. Qarz boshqa shaxsga o‘tkazilib, kafil yangi qarzdor uchun javob berishga rozi bo‘lmasa, kafillik bekor bo‘ladi.",
+      "s": "FK 298-m."
+     },
+     {
+      "t": "Kafil B. muddat kelganda qarzning to‘liq summasini kreditorga olib keldi, ammo kreditor pulni olishdan bosh tortdi.",
+      "c": 2,
+      "e": "Qarzdor yoki kafil taklif qilgan lozim darajadagi ijroni kreditor qabul qilmasa, kafillik bekor bo‘ladi: kreditor o‘z xatti-harakati oqibatini o‘zi ko‘taradi.",
+      "s": "FK 298-m."
+     },
+     {
+      "t": "Kafillik shartnomasida «2025-yil 31-dekabrgacha amal qiladi» deyilgan. Kreditor kafilga talabni 2026-yil fevralida qo‘ydi.",
+      "c": 3,
+      "e": "Kafillik shartnomada ko‘rsatilgan muddat o‘tishi bilan bekor bo‘ladi. Muddat tugagach qo‘yilgan talab kafil uchun majburiy emas.",
+      "s": "FK 298-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Ta’minot munosabati ishtirokchisini aniqlang",
+    "pairs": [
+     [
+      "Kafolat berishni so‘rab bankka murojaat qilgan qarzdor",
+      "Prinsipal"
+     ],
+     [
+      "Kafolat bo‘yicha pul to‘lash majburiyatini olgan bank",
+      "Kafolat beruvchi"
+     ],
+     [
+      "Ashyoni haq to‘languncha qarzdorga bermay turgan kreditor",
+      "Ushlab qoluvchi"
+     ],
+     [
+      "Shartnoma bo‘yicha to‘lov hisobiga oldindan summa bergan taraf",
+      "Zakalat beruvchi"
+     ]
+    ],
+    "e": "Kafolatda uch ishtirokchi bor: prinsipal (qarzdor), kafolat beruvchi (bank) va benefitsiar (kreditor). Ushlab qolishda ashyo kreditorda bo‘ladi, zakalatda summa to‘lovchi tomonidan beriladi.",
+    "s": "FK 259-m."
+   },
+   {
+    "title": "Neustoyka summasini hisoblang",
+    "pairs": [
+     [
+      "Qarz 10 mln so‘m, penya kuniga 0,1 foiz, kechikish 10 kun",
+      "100 ming so‘m"
+     ],
+     [
+      "Qarz 10 mln so‘m, penya kuniga 0,5 foiz, kechikish 4 kun",
+      "200 ming so‘m"
+     ],
+     [
+      "Shartnoma 20 mln so‘m, bajarmaganlik uchun jarima 5 foiz",
+      "1 mln so‘m"
+     ],
+     [
+      "Qarz 5 mln so‘m, penya kuniga 0,2 foiz, kechikish 30 kun",
+      "300 ming so‘m"
+     ]
+    ],
+    "e": "Penya davomli: summa × kunlik foiz × kechikkan kunlar soni. Jarima bir martalik: shartnoma summasining belgilangan foizi yoki qat’iy summa.",
+    "s": "FK 260-m."
+   }
+  ],
+  "duel": [
+   {
+    "q": "Ushlab qolish huquqi qaysi ashyoga nisbatan amalga oshiriladi?",
+    "o": [
+     "Kreditor qo‘lidagi, qarzdorga berilishi lozim ashyoga",
+     "Qarzdorning istalgan ko‘chmas mulkiga",
+     "Uchinchi shaxs qo‘lidagi qarzdor ashyosiga",
+     "Faqat qarzdorning bankdagi pul mablag‘iga"
+    ],
+    "c": 0,
+    "e": "Ushlab qolish — qarzdorga yoki u ko‘rsatgan shaxsga topshirilishi lozim bo‘lgan ashyo qo‘lida bo‘lgan kreditorning uni talab qondirilguncha bermay turish huquqi.",
+    "s": "FK 290-m."
+   },
+   {
+    "q": "Tadbirkorlar o‘rtasida ushlab qolish qaysi talablarni ta’minlashi mumkin?",
+    "o": [
+     "Ashyo haqiga bog‘liq bo‘lmagan talablarni ham",
+     "Faqat ashyo haqini to‘lash talabini",
+     "Faqat ashyoni saqlash xarajatlarini",
+     "Faqat sud tasdiqlagan talablarni"
+    ],
+    "c": 0,
+    "e": "Tadbirkorlik faoliyatini amalga oshiruvchi taraflar o‘rtasida ushlab qolish ashyo haqi yoki xarajatlar bilan bog‘liq bo‘lmagan majburiyatlardan kelib chiqqan talablarni ham ta’minlaydi.",
+    "s": "FK 290-m."
+   },
+   {
+    "q": "Shartnomada boshqacha belgilanmagan bo‘lsa, garov kreditor talabini qaysi hajmda ta’minlaydi?",
+    "o": [
+     "Talabni xarajatlari bilan birga to‘liq",
+     "Faqat asosiy qarz summasini",
+     "Faqat qarz va foizlarni",
+     "Faqat qarzning yarmini"
+    ],
+    "c": 0,
+    "e": "Garov talabni qondirish paytidagi hajmda — asosiy qarz, foizlar, neustoyka, kechikish zararlari hamda saqlash va undiruv xarajatlari bilan birga ta’minlaydi.",
+    "s": "FK 267-m."
+   },
+   {
+    "q": "Shartnomada boshqacha belgilanmagan bo‘lsa, garovga qo‘yilgan avtomobil kimda qoladi?",
+    "o": [
+     "Garovga qo‘yuvchida",
+     "Garovga oluvchida",
+     "Davlat saqlov omborida",
+     "Notariusda"
+    ],
+    "c": 0,
+    "e": "Umumiy qoidaga ko‘ra garov narsasi garovga qo‘yuvchida qoladi va undan foydalanishda davom etadi. Narsani garovga oluvchiga topshirish shartnomada alohida belgilanadi.",
+    "s": ""
+   },
+   {
+    "q": "Shartnomada boshqacha belgilanmagan bo‘lsa, garovga qo‘yuvchi garov narsasini sota oladimi?",
+    "o": [
+     "Garovga oluvchining roziligi bilan",
+     "Hech qanday cheklovsiz sota oladi",
+     "Faqat notarius ruxsati bilan",
+     "Qarzning yarmi to‘langach o‘zi sota oladi"
+    ],
+    "c": 0,
+    "e": "Garov narsasini begonalashtirish garovga oluvchining manfaatiga ta’sir qiladi, shu bois umumiy qoidaga ko‘ra uning roziligi talab etiladi.",
+    "s": ""
+   },
+   {
+    "q": "Sifatsiz tovar yetkazgani uchun jarima to‘lagan sotuvchi majburiyatni asliga bajarishdan ozod bo‘ladimi?",
+    "o": [
+     "Yo‘q, majburiyatni asliga bajarishi kerak",
+     "Ha, jarima to‘langach majburiyat bekor bo‘ladi",
+     "Faqat jarima zarardan ko‘p bo‘lsa ozod bo‘ladi",
+     "Faqat xaridor talab qilmasa ozod bo‘ladi"
+    ],
+    "c": 0,
+    "e": "Lozim darajada bajarmaganlik uchun neustoyka to‘lash, qonun yoki shartnomada boshqacha nazarda tutilmagan bo‘lsa, qarzdorni majburiyatni asl holida bajarishdan ozod qilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Uy-joyni garovga qo‘yish (ipoteka) shartnomasi qanday rasmiylashtiriladi?",
+    "o": [
+     "Notarial tasdiqlanib, davlat ro‘yxatidan o‘tkaziladi",
+     "Oddiy yozma shaklda tuzilishi yetarli",
+     "Og‘zaki kelishuvning o‘zi yetarli",
+     "Faqat bank ichki buyrug‘i bilan"
+    ],
+    "c": 0,
+    "e": "Ko‘chmas mulk garovi qat’iy shakl talab qiladi: ipoteka shartnomasi notarial tasdiqlanadi va davlat ro‘yxatidan o‘tkaziladi, aks holda u haqiqiy emas.",
+    "s": ""
+   },
+   {
+    "q": "Kafil kreditor talabini qanoatlantirishdan oldin qarzdorga nisbatan nima qilishi lozim?",
+    "o": [
+     "Qarzdorni bundan xabardor qilishi",
+     "Qarzdordan yozma ruxsat olishi",
+     "Qarzdor mulkini xatlashi",
+     "Qarzdor bilan yangi shartnoma tuzishi"
+    ],
+    "c": 0,
+    "e": "Kafil to‘lovdan oldin qarzdorni ogohlantiradi, unga da’vo qo‘zg‘atilsa — qarzdorni ishga jalb etadi. Aks holda qarzdor kreditorga qarshi e’tirozlarini kafilga qarshi qo‘yishi mumkin.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Bank kafolati, unda boshqacha nazarda tutilmagan bo‘lsa, kafolat beruvchi tomonidan qaytarib olinadimi?",
+    "o": [
+     "Yo‘q, qaytarib olinmaydi",
+     "Ha, istalgan vaqtda olinadi",
+     "Faqat principal roziligi bilan",
+     "Faqat sud qarori bilan"
+    ],
+    "e": "Kafolatda boshqacha shart bo‘lmasa, uni kafolat beruvchi qaytarib ola olmaydi. Benefitsiar shu barqarorlikka tayanadi.",
+    "s": ""
+   },
+   {
+    "q": "Asosiy majburiyat to‘liq bajarilsa, uni ta’minlagan garov qanday bo‘ladi?",
+    "o": [
+     "Bekor bo‘ladi",
+     "Yana bir yil saqlanadi",
+     "Garovga oluvchi xohlasa qoladi",
+     "Notarius bekor qilguncha amal qiladi"
+    ],
+    "e": "Garov asosiy majburiyatga ergashadi. Majburiyat bekor bo‘lishi bilan uni ta’minlagan garov ham bekor bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Boshqacha kelishilmagan bo‘lsa, garovdan tushgan pul qarzga yetmasa, qoldiq qayerdan undiriladi?",
+    "o": [
+     "Qarzdorning boshqa mol-mulkidan",
+     "Undirilmaydi, qarz bekor bo‘ladi",
+     "Faqat garovga qo‘yuvchi oilasidan",
+     "Davlat byudjeti hisobidan"
+    ],
+    "e": "Yetmagan summani garovga oluvchi qarzdorning boshqa mol-mulkidan undiradi. Bunda garov imtiyozi bo‘lmaydi, undirish umumiy tartibda amalga oshiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Garovga qo‘yilgan mol-mulkdan undirish qaratilganda, u qanday usulda sotiladi?",
+    "o": [
+     "Ommaviy savdo orqali",
+     "Garovga oluvchi mulkiga o‘tkazib",
+     "Hokimlik qarori bilan taqsimlanib",
+     "Notarius belgilagan xaridorga"
+    ],
+    "e": "Undirish qaratilgan garov narsasi, qonunda boshqacha belgilanmagan bo‘lsa, ommaviy savdoda sotiladi. Tushgan pul talabni qoplashga yo‘naltiriladi.",
+    "s": ""
+   },
+   {
+    "q": "Kreditor da’vosiga javoban kafil qanday e’tirozlarni bildirishga haqli?",
+    "o": [
+     "Qarzdor bildira oladigan e’tirozlarni",
+     "Faqat o‘zining shaxsiy e’tirozlarini",
+     "Hech qanday e’tiroz bildira olmaydi",
+     "Faqat sud xarajatlariga oid e’tirozlarni"
+    ],
+    "e": "Kafil kreditor talabiga qarshi qarzdor bildirishi mumkin bo‘lgan barcha e’tirozlarni bildirishga haqli.",
+    "s": ""
+   },
+   {
+    "q": "Majburiyat buzilishiga qarzdor javobgar bo‘lmasa, kreditor neustoyka talab qila oladimi?",
+    "o": [
+     "Yo‘q, talab qila olmaydi",
+     "Ha, har qanday holda",
+     "Faqat penyani talab qiladi",
+     "Faqat yarmini talab qiladi"
+    ],
+    "e": "Neustoyka javobgarlik chorasidir. Qarzdor majburiyat buzilishiga javobgar bo‘lmagan hollarda uni to‘lashga majbur emas.",
+    "s": ""
+   },
+   {
+    "q": "Benefitsiar talabni kafolat muddati tugaganidan keyin taqdim etsa, kafolat beruvchi nima qiladi?",
+    "o": [
+     "Talabni rad etadi",
+     "Summani to‘liq to‘laydi",
+     "Summaning yarmini to‘laydi",
+     "Muddatni o‘zi uzaytiradi"
+    ],
+    "e": "Kafolat beruvchining majburiyati kafolatda ko‘rsatilgan muddat bilan cheklangan. Muddatdan keyin kelgan talab qanoatlantirilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Boshqacha kelishilmagan bo‘lsa, garovga qo‘yilgan mol-mulkni kim sug‘urta qiladi?",
+    "o": [
+     "U qaysi tarafda bo‘lsa, o‘sha",
+     "Har doim garovga oluvchi",
+     "Har doim qarzdorning kafili",
+     "Hech kim sug‘urta qilmaydi"
+    ],
+    "e": "Shartnomada boshqacha belgilanmagan bo‘lsa, garov narsasini sug‘urta qilish u qaysi tarafda turgan bo‘lsa, o‘sha taraf zimmasida bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Muomaladan chiqarilgan mol-mulk garov predmeti bo‘la oladimi?",
+    "o": [
+     "Yo‘q, bo‘la olmaydi",
+     "Ha, notarial tasdiq bilan",
+     "Ha, faqat ipotekada",
+     "Ha, bank roziligi bilan"
+    ],
+    "e": "Garov predmeti faqat muomaladagi mol-mulk bo‘ladi. Muomaladan chiqarilgan narsadan undirib bo‘lmaydi, shu sababli u garovga qo‘yilmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Benefitsiar kafolat bo‘yicha talab huquqini boshqa shaxsga o‘tkaza oladimi?",
+    "o": [
+     "Kafolatda nazarda tutilsagina",
+     "Istalgan vaqtda erkin o‘tkaza oladi",
+     "Faqat principal roziligi bilan",
+     "Faqat bankrot bo‘lgan holda"
+    ],
+    "e": "Kafolatda boshqacha nazarda tutilmagan bo‘lsa, benefitsiarning talab huquqi boshqa shaxsga o‘tkazilmaydi.",
+    "s": ""
+   }
+  ],
+  "juft": [
+   {
+    "title": "Qoidani ta’minlash usuliga bog‘lang",
+    "pairs": [
+     [
+      "Talabga zarur hujjatlar ilova qilinmasa, to‘lov rad etiladi",
+      "Bank kafolati"
+     ],
+     [
+      "Narsa egasi o‘zgarsa ham kreditor huquqi saqlanadi",
+      "Garov"
+     ],
+     [
+      "Da’vo qilingan shaxs qarzdorni ishga jalb qilishi lozim",
+      "Kafillik"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyatga mos oqibatni tanlang",
+    "pairs": [
+     [
+      "Garovga qo‘yuvchi sotuvgacha qarzni to‘liq to‘ladi",
+      "Undirish to‘xtatiladi"
+     ],
+     [
+      "Garov narsasi sotildi, tushgan pul qarzdan ortib qoldi",
+      "Ortig‘i garovga qo‘yuvchiniki"
+     ],
+     [
+      "Benefitsiar kafolat summasini to‘liq oldi",
+      "Kafolat bekor bo‘ladi"
+     ]
+    ]
+   },
+   {
+    "title": "Huquq yoki majburiyat kimga tegishli?",
+    "pairs": [
+     [
+      "Nomutanosib neustoykani kamaytirishga haqli",
+      "Sud"
+     ],
+     [
+      "Kafolat summasini to‘lagan bankka uni qoplaydi",
+      "Principal"
+     ],
+     [
+      "Talabni olgach, bu haqda principalni xabardor qiladi",
+      "Kafolat beruvchi"
+     ]
+    ]
+   },
+   {
+    "title": "Garov turini aniqlang",
+    "pairs": [
+     [
+      "Do‘kon sotuvdagi mahsulotlari zaxirasini garovga qo‘ydi",
+      "Muomaladagi tovarlar garovi"
+     ],
+     [
+      "Korxona o‘ziga tegishli aksiyalarni bankka garovga qo‘ydi",
+      "Qimmatli qog‘ozlar garovi"
+     ],
+     [
+      "Ijarachi ijara huquqini kreditorga garovga qo‘ydi",
+      "Mulkiy huquqlar garovi"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Solidar javobgarlik",
+    "b": "Kreditor qarzdor va kafildan birga yoki alohida undira oladi",
+    "s": ""
+   },
+   {
+    "a": "Garov narsasi",
+    "b": "Talab qiymatidan qoplanishi uchun ajratilgan mol-mulk",
+    "s": ""
+   },
+   {
+    "a": "Ommaviy savdo",
+    "b": "Mol-mulk eng yuqori narx taklif etganga sotiladigan tartib",
+    "s": ""
+   },
+   {
+    "a": "Kafolat muddati",
+    "b": "Benefitsiar bank to‘lovini talab qila oladigan davr",
+    "s": ""
+   },
+   {
+    "a": "Asosiy majburiyat",
+    "b": "Ta’minot choralari xizmat qiladigan bosh qarz munosabati",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "Vaziyatda garov huquqining taqdiri qanday bo‘ladi?",
+    "cats": [
+     "Garov saqlanib qoladi",
+     "Garov bekor bo‘ladi",
+     "Garov narsasidan undirish mumkin"
+    ],
+    "cards": [
+     {
+      "t": "A. garovdagi kvartirasini garovga oluvchining roziligi bilan B.ga sotdi.",
+      "c": 0,
+      "e": "Garov narsasiga mulk huquqi boshqa shaxsga o‘tsa ham garov huquqi saqlanadi. Bunda B. garovga qo‘yuvchining o‘rnini egallaydi.",
+      "s": ""
+     },
+     {
+      "t": "V. garovga qo‘ygan avtomobil uning vafotidan so‘ng merosxo‘ri G.ga o‘tdi.",
+      "c": 0,
+      "e": "Meros tartibida o‘tish garovni bekor qilmaydi. Merosxo‘r garovga qo‘yuvchi o‘rnini egallaydi, kreditor esa avtomobildan qoniqish huquqini saqlaydi.",
+      "s": ""
+     },
+     {
+      "t": "D. garovdagi omborini garovga oluvchining roziligi bilan ijaraga berdi.",
+      "c": 0,
+      "e": "Garovga oluvchi roziligi bilan garov narsasini ijaraga berish garov huquqini bekor qilmaydi. Garov narsa bilan birga saqlanib qoladi.",
+      "s": ""
+     },
+     {
+      "t": "E. MChJ boshqa jamiyatga qo‘shilib ketdi, uning garovdagi uskunalari yangi jamiyatga o‘tdi.",
+      "c": 0,
+      "e": "Qayta tashkil etishda mol-mulk huquqiy vorisga o‘tadi va garov huquqi u bilan birga saqlanadi.",
+      "s": ""
+     },
+     {
+      "t": "J. bankdan olgan kreditini foizlari bilan muddatida to‘liq qaytardi.",
+      "c": 1,
+      "e": "Garov asosiy majburiyatga ergashadi. Kredit to‘liq qaytarilgach, majburiyat bekor bo‘ladi, u bilan birga garov ham bekor bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "Z.ning garovdagi stanoklari ommaviy savdoda sotildi, xaridor narxini to‘liq to‘ladi.",
+      "c": 1,
+      "e": "Garov narsasi undirish tartibida ommaviy savdoda sotilgach, garov o‘z vazifasini bajargan hisoblanadi va bekor bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "K. qarzdori bilan kelishib, garov bilan ta’minlangan qarzni butunlay kechib yubordi.",
+      "c": 1,
+      "e": "Qarzdan kechish majburiyatni bekor qiladi. Ta’minlanadigan talab qolmagani uchun garov ham bekor bo‘ladi.",
+      "s": ""
+     },
+     {
+      "t": "L. kreditni qaytarish muddati o‘tgandan keyin ham uzrli sababsiz to‘lamadi.",
+      "c": 2,
+      "e": "Ta’minlangan majburiyat qarzdor javobgar bo‘lgan holatlar tufayli bajarilmasa, garovga oluvchi garov narsasidan undirishga haqli.",
+      "s": ""
+     },
+     {
+      "t": "M. qarzning yarmini to‘ladi, qolgan yarmini belgilangan muddatda qaytarmadi.",
+      "c": 2,
+      "e": "Qisman to‘lov garovni bekor qilmaydi. To‘lanmagan qism bo‘yicha garovga oluvchi garov narsasidan undirishi mumkin.",
+      "s": ""
+     },
+     {
+      "t": "N. muddat o‘tgach to‘lamadi va kreditorga «garovdagi mashinamdan undiring» deb yozma javob berdi.",
+      "c": 2,
+      "e": "Majburiyat muddatida bajarilmagan, qarzdorning o‘zi buni tan olmoqda. Garovga oluvchi belgilangan tartibda garov narsasidan undirishga haqli.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Garovga qo‘yilgan mol-mulk sotildi, tushgan summa garovga oluvchining talabidan ortib ketdi. Ortiqcha summa kimga beriladi?",
+   "o": [
+    "Garovga oluvchida jarima sifatida qoladi",
+    "Davlat daromadiga o‘tkaziladi",
+    "Garovga qo‘yuvchiga qaytariladi",
+    "Sotuvni o‘tkazgan tashkilotga beriladi"
+   ],
+   "c": 2,
+   "e": "Garov kreditorga faqat talabi doirasida imtiyozli qoniqish beradi; talabdan ortgan summa mol-mulk egasi — garovga qo‘yuvchiga qaytariladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Qaysi holatda kreditor neustoyka to‘lashni talab qilishga haqli emas?",
+   "o": [
+    "Kreditor zarar miqdorini aniq ko‘rsata olmasa",
+    "Qarzdor majburiyat buzilishi uchun javobgar bo‘lmasa",
+    "Neustoyka summasi asosiy qarzdan kam bo‘lsa",
+    "Majburiyat qisman bajarilgan bo‘lsa"
+   ],
+   "c": 1,
+   "e": "Neustoyka javobgarlik chorasidir: qarzdor buzilish uchun javobgar bo‘lmasa, uni undirib bo‘lmaydi. Zararni isbotlash esa talab qilinmaydi.",
+   "s": "FK 260-m.",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Muomaladagi tovarlar garovida garovga qo‘yuvchi garovdagi tovarlar bilan qanday harakat qilishi mumkin?",
+   "o": [
+    "Ularni sotib, o‘rniga boshqa tovar qo‘ymasligi mumkin",
+    "Tovarlarni hech qanday tarzda tasarruf eta olmaydi",
+    "Barcha tovarlarni garovga oluvchiga topshirishi shart",
+    "Tarkibini almashtira oladi, qiymatini kamaytirmay"
+   ],
+   "c": 3,
+   "e": "Muomaladagi tovarlar garovida tovarlar tarkibi va shakli o‘zgarishi mumkin, biroq ularning umumiy qiymati shartnomada belgilangandan kam bo‘lmasligi lozim.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "tn",
+   "q": "Asosiy majburiyat to‘liq bajarilishi bilan uni ta’minlagan kafillik ham bekor bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kafillik asosiy majburiyatga ergashuvchi (akkessor) majburiyat: ta’minlanayotgan majburiyat bekor bo‘lsa, kafillik ham bekor bo‘ladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Garovga qo‘yilgan mol-mulkni undiruv tartibida sotish, odatda, qanday yo‘l bilan amalga oshiriladi?",
+   "o": [
+    "Ochiq kim oshdi savdosi orqali",
+    "Garovga oluvchi o‘z mulkiga aylantirishi orqali",
+    "Qarzdorning qarindoshlariga taklif qilish orqali",
+    "Hokimlik belgilagan narxda sotish orqali"
+   ],
+   "c": 0,
+   "e": "Garov narsasi real bozor narxini aniqlash va taraflar manfaatini muvozanatlash uchun ochiq savdolarda sotiladi; garovga oluvchi uni o‘z-o‘zidan mulkiga aylantira olmaydi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Kafil kreditorga qarzni to‘ladi, lekin bu haqda qarzdorni xabardor qilmadi. Qarzdor ham kreditorga to‘ladi. Kafil endi qanday yo‘l tutadi?",
+   "o": [
+    "Qarzdordan regress tartibida undiradi",
+    "Qarzdor va kreditordan solidar undiradi",
+    "Kreditordan asossiz olingan summani talab qiladi",
+    "Hech kimdan hech narsa talab qila olmaydi"
+   ],
+   "c": 2,
+   "e": "Kafil to‘laganini qarzdorga bildirmagani sababli qarzdorning to‘lovi haqiqiy bajarish hisoblanadi; kafil kreditordan asossiz olingan mablag‘ni qaytarishni talab qiladi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Kafolatda boshqacha nazarda tutilmagan bo‘lsa, kafolat beruvchi bank uni o‘z xohishiga ko‘ra qaytarib olishi mumkin.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Bank kafolati, agar unda boshqacha belgilanmagan bo‘lsa, kafolat beruvchi tomonidan qaytarib olinishi mumkin emas — bu benefitsiar ishonchini ta’minlaydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Bank kafolati bo‘yicha kafolat beruvchining benefitsiar oldidagi majburiyati nima bilan cheklanadi?",
+   "o": [
+    "Asosiy qarz va barcha zararlar summasi bilan",
+    "Kafolatda ko‘rsatilgan summa bilan",
+    "Printsipal mol-mulkining qiymati bilan",
+    "Benefitsiar talabida ko‘rsatilgan summa bilan"
+   ],
+   "c": 1,
+   "e": "Kafolat beruvchining majburiyati kafolat matnida ko‘rsatilgan summa bilan chegaralanadi; asosiy shartnoma bo‘yicha zararlar hajmi bunga ta’sir qilmaydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Kafolatda boshqacha nazarda tutilmagan bo‘lsa, benefitsiar kafolat bo‘yicha talab huquqini boshqa shaxsga o‘tkaza oladimi?",
+   "o": [
+    "Ha, kafolat beruvchini xabardor qilgan holda",
+    "Ha, printsipal roziligi bilan",
+    "Ha, istalgan paytda va cheklovsiz",
+    "Yo‘q, bu huquq o‘tkazilmaydi"
+   ],
+   "c": 3,
+   "e": "Benefitsiarga tegishli kafolat bo‘yicha talab huquqi, agar kafolatda boshqacha belgilanmagan bo‘lsa, boshqa shaxsga o‘tkazilishi mumkin emas.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Kafil kreditor talabiga qarshi qarzdor bildirishi mumkin bo‘lgan e’tirozlarni bildirishga haqli.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Kafil qarzdor uchun javob bergani bois, qarzdor kreditorga qarshi bildira oladigan e’tirozlarni (masalan, qarz qisman to‘langanini) kafil ham bildira oladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Zakalat bergan taraf shartnoma bajarilmasligi uchun javobgar bo‘lib, zakalatni yo‘qotdi. Boshqa taraf zararni ham undira oladimi?",
+   "o": [
+    "Ha, zakalat summasini hisobga olgan holda",
+    "Yo‘q, zakalat zararning o‘rnini to‘liq bosadi",
+    "Ha, zakalatdan tashqari to‘liq hajmda",
+    "Yo‘q, faqat neustoyka undirilishi mumkin"
+   ],
+   "c": 0,
+   "e": "Javobgar taraf, shartnomada boshqacha belgilanmagan bo‘lsa, boshqa tarafga yetkazilgan zararni zakalat summasini hisobga olgan holda qoplaydi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Bank kafolatida bank kimning iltimosiga ko‘ra kafolat beradi?",
+   "o": [
+    "Benefitsiarning",
+    "Notariusning",
+    "Printsipalning",
+    "Garovga oluvchining"
+   ],
+   "c": 2,
+   "e": "Bank yoki boshqa kredit tashkiloti printsipal (qarzdor) iltimosiga ko‘ra uning kreditori — benefitsiarga pul to‘lash majburiyatini yozma ravishda oladi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Garov narsasini sotishdan tushgan summa talabni qoplashga yetmasa, garovga oluvchi yetmagan qismini qarzdorning boshqa mol-mulkidan undira olmaydi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, yetmagan summa qarzdorning boshqa mol-mulkidan undiriladi, biroq bunda garov imtiyozi qo‘llanilmaydi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "Fuqaro G. bankdan kredit olib, o‘z uyini ipotekaga qo‘ydi; ipoteka belgilangan tartibda davlat ro‘yxatidan o‘tkazildi. Keyinroq G. uyni H.ga sotdi va kreditni qaytarmadi. H. «Uy endi meniki, G.ning qarzi meni qiziqtirmaydi», demoqda. Bankning holati qanday?",
+   "o": [
+    "Garov bekor bo‘lgan, bank faqat G.ning boshqa mulkidan undiradi",
+    "Garov saqlanadi, bank H.dagi uyga undiruv qaratishi mumkin",
+    "Bank H.dan kreditni to‘liq naqd pulda talab qiladi",
+    "Oldi-sotdi o‘z-o‘zidan haqiqiy emas, uy G.ga qaytadi"
+   ],
+   "c": 1,
+   "e": "Garovdagi mol-mulkka mulk huquqi boshqa shaxsga o‘tganda garov huquqi o‘z kuchini saqlaydi: H. garovga qo‘yuvchi o‘rnini egallaydi, bank uyga undiruv qaratadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "I. J.dan kvartira sotib olish shartnomasini tuzib, unga zakalat sifatida 20 mln so‘m berdi. Kvartira topshirilishidan oldin taraflar o‘zaro kelishib, shartnomani bekor qildi. J. «Zakalat menda qoladi», deb pulni qaytarmayapti. Nizo qanday hal bo‘ladi?",
+   "o": [
+    "Zakalat J.da qoladi, chunki bitim bajarilmadi",
+    "J. zakalatni ikki baravar miqdorda qaytaradi",
+    "Zakalat summasi taraflar o‘rtasida teng bo‘linadi",
+    "J. zakalatni I.ga to‘liq qaytarishi lozim"
+   ],
+   "c": 3,
+   "e": "Majburiyat bajarilishi boshlangunga qadar taraflar kelishuvi bilan bekor bo‘lsa, zakalat qaytariladi: bunda hech bir taraf buzilish uchun javobgar emas.",
+   "s": "",
+   "l": 2
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "12-bob. Kafilning ikki yuzli imzosi (davomi)",
+  "intro": "Kechasi N.Q.ning banki yozma xabar yubordi: D.A. taqdim etgan «bank kafolati»ni aslida bank emas, S.O.ning ukasi rahbarlik qiladigan noma’lum bir tashkilot bergan edi. Tong otmasdan M.R. va B.T. ustaxonaga yetib kelib, stol ustiga hujjatlarni yoyishdi va Anvar Aliyev imzosi qo‘yilgan kafillikning ikki xil nusxasini topishdi. N.Q. qo‘lidagi naqshli ko‘zani sekin qo‘yib: «Demak, kafolat ham, kafillik ham qog‘ozdagi soya ekan-da?» — dedi. Shu payt J.K. jonli efirda «Bozorchi» omborining kutilmagan yangi egasi paydo bo‘lganini e’lon qildi.",
+  "outro": "B.T. ombor hujjatlaridagi muhrga lupa tutib qotib qoldi: bu muhr hech qaysi tashkilotniki emas, S.O.ning shaxsiy muhri edi.",
+  "qs": [
+   {
+    "q": "S.O.ning ukasi rahbarlik qiladigan tashkilot o‘zi bergan kafolatni «chaqirib olamiz» deb xat yubordi. Kafolat matnida bu haqda hech narsa yozilmagan. Bu xat qanday kuchga ega?",
+    "o": [
+     "Kafolat chaqirib olinmaydi, xat kuchsiz",
+     "Kafolat xat olingan kundan bekor bo‘ladi",
+     "Kafolat D.A. rozi bo‘lsa, bekor bo‘ladi",
+     "Kafolat o‘n kundan so‘ng bekor bo‘ladi"
+    ],
+    "e": "Agar kafolatda boshqacha nazarda tutilmagan bo‘lsa, kafolat beruvchi uni chaqirib ola olmaydi. Bu qoida benefitsiarning ishonchini himoya qiladi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. kafolat bo‘yicha talab huquqini xom ashyo yetkazib beruvchisiga o‘tkazmoqchi. Kafolatda bu masala ochiq qolgan. M.R. qanday maslahat beradi?",
+    "o": [
+     "Talab huquqini o‘tkazib bo‘lmaydi",
+     "Notarial tasdiq bilan o‘tkazish mumkin",
+     "Kafolat beruvchiga xabar berib o‘tkaziladi",
+     "D.A. roziligi bilan erkin o‘tkaziladi"
+    ],
+    "e": "Benefitsiarning kafolat bo‘yicha talab huquqi, agar kafolatda boshqacha nazarda tutilmagan bo‘lsa, boshqa shaxsga o‘tkazilishi mumkin emas.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. tashkilotga to‘lov talabini kafolat muddati tugaganidan keyin yubordi va rad javobi oldi. Rad etish asoslimi?",
+    "o": [
+     "Ha, muddatdan keyingi talab rad etiladi",
+     "Yo‘q, talab da’vo muddati ichida yuborilgan",
+     "Yo‘q, faqat to‘lovni kechiktirish mumkin",
+     "Ha, ammo faqat D.A. rozi bo‘lgan holda"
+    ],
+    "e": "Kafolat beruvchi talab yoki unga ilova qilingan hujjatlar kafolat shartlariga mos kelmasa yoki kafolat muddati tugagach taqdim etilsa, talabni rad etadi.",
+    "s": ""
+   },
+   {
+    "q": "Tashkilotga N.Q.ning to‘lov talabi kelib tushdi. Kafolat beruvchi bu haqda kimni kechiktirmay xabardor qilishi shart?",
+    "o": [
+     "Principal — D.A.ni",
+     "Kafil — Anvar Aliyevni",
+     "Tuman hokimligini",
+     "N.Q. xizmat ko‘rsatadigan bankni"
+    ],
+    "e": "Kafolat beruvchi benefitsiar talabini olgach, bu haqda kafolat kimning iltimosiga ko‘ra berilgan bo‘lsa, o‘sha principalni kechiktirmay xabardor qilishi lozim.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. Anvar Aliyevdan to‘lovni talab qildi. Anvar xuddi D.A. kabi «yetkazilgan ko‘zalar shartnomaga mos emas» degan e’tirozni bildirmoqchi. Bunga haqlimi?",
+    "o": [
+     "Ha, qarzdorning e’tirozlarini bildira oladi",
+     "Yo‘q, faqat o‘z shaxsiy e’tirozlarini bildiradi",
+     "Faqat D.A.ning yozma roziligi bilan",
+     "Yo‘q, avval to‘lab, keyin nizolashadi"
+    ],
+    "e": "Kafil kreditor talabiga qarshi qarzdor bildirishi mumkin bo‘lgan e’tirozlarni bildirishga haqli; qarzdor ulardan voz kechgan bo‘lsa ham, bu huquq kafilda saqlanadi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. qarzni N.Q.ga to‘lab qo‘ygan, ammo bu haqda Anvarga xabar bermagan. Anvar bundan bexabar holda N.Q.ga yana to‘ladi. Anvar qanday huquqqa ega?",
+    "o": [
+     "N.Q.dan yoki D.A.dan undirishni tanlaydi",
+     "Faqat N.Q.dan qaytarishni talab qiladi",
+     "Hech kimdan hech narsa talab qila olmaydi",
+     "Faqat D.A.dan neustoyka undiradi"
+    ],
+    "e": "Qarzdor kafilni bajarilish haqida xabardor qilmagan bo‘lsa, kafil kreditordan asossiz olinganni qaytarishni yoki qarzdorga regress talab qo‘yishni tanlaydi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. o‘z qarzini N.Q. roziligi bilan, lekin Anvarning roziligisiz S.O.ning ukasi boshqaradigan tashkilotga o‘tkazdi. Anvarning kafilligi nima bo‘ladi?",
+    "o": [
+     "Kafillik bekor bo‘ladi",
+     "Yangi qarzdor uchun saqlanadi",
+     "D.A. uchun avvalgidek davom etadi",
+     "Kafil javobgarligi subsidiar bo‘lib qoladi"
+    ],
+    "e": "Kafillik bilan ta’minlangan qarz boshqa shaxsga o‘tkazilsa va kafil yangi qarzdor uchun javob berishga rozilik bermagan bo‘lsa, kafillik bekor bo‘ladi.",
+    "s": ""
+   },
+   {
+    "q": "Boshqa bir holatda Anvar qarzni N.Q.ga to‘liq to‘ladi. Shundan so‘ng N.Q. Anvarga nimani topshirishi shart?",
+    "o": [
+     "Talab hujjatlari va ta’minot huquqlarini",
+     "Faqat to‘lov olinganini tasdiqlovchi tilxatni",
+     "Ustaxonadagi ko‘zalarning bir qismini",
+     "Hech narsani, chunki majburiyat bekor bo‘ldi"
+    ],
+    "e": "Majburiyatni bajargan kafilga kreditor qarzdorga bo‘lgan talabni tasdiqlovchi hujjatlarni berishi va talabni ta’minlovchi huquqlarni topshirishi lozim.",
+    "s": ""
+   },
+   {
+    "q": "D.A. N.Q.ga garovga qo‘yilgan omborni S.O.ning ukasiga sotib yubordi. J.K. efirda: «Endi N.Q.ning garovi tugadi», dedi. Bu fikr to‘g‘rimi?",
+    "o": [
+     "Yo‘q, garov yangi egaga nisbatan saqlanadi",
+     "Ha, mulkdor almashgani uchun garov tugaydi",
+     "Ha, agar xaridor garovdan bexabar bo‘lsa",
+     "Yo‘q, garov D.A.ning boshqa mulkiga o‘tadi"
+    ],
+    "e": "Garovga qo‘yilgan mol-mulkka bo‘lgan huquq boshqa shaxsga o‘tganda garov saqlanib qoladi; yangi egasi garovga qo‘yuvchining huquq va majburiyatlarini oladi.",
+    "s": ""
+   },
+   {
+    "q": "Ombor belgilangan tartibda sotildi va tushgan summa N.Q.ning ta’minlangan talabidan ancha ko‘p chiqdi. Ortiqcha qism kimga beriladi?",
+    "o": [
+     "Garovga qo‘yuvchiga",
+     "N.Q.ga qo‘shimcha tovon sifatida",
+     "Davlat byudjetiga",
+     "Auksion tashkilotchisiga"
+    ],
+    "e": "Garov narsasini sotishdan tushgan summa garov bilan ta’minlangan talabdan ortiq bo‘lsa, farq garovga qo‘yuvchiga qaytariladi.",
+    "s": ""
+   },
+   {
+    "q": "Faraz qiling, ombor sotuvidan tushgan pul N.Q. talabini qoplashga yetmadi. Shartnomada maxsus qoida yo‘q. Qolgan qism bo‘yicha N.Q. qanday huquqqa ega?",
+    "o": [
+     "D.A.ning boshqa mulkidan imtiyozsiz undiradi",
+     "D.A.ning boshqa mulkidan imtiyozli undiradi",
+     "Qolgan qism undirilmaydi, talab tugaydi",
+     "Faqat kafil Anvardan undirish mumkin"
+    ],
+    "e": "Qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, garovga oluvchi yetmagan summani qarzdorning boshqa mol-mulkidan undiradi, ammo garov imtiyozidan foydalanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. ko‘zalar kechiktirib yetkazilgani uchun N.Q.dan penya talab qildi. Biroq kechikishga «Bozorchi»ning o‘zi va’da qilingan loyni yetkazmagani sabab bo‘lgan. Penya undiriladimi?",
+    "o": [
+     "Yo‘q, qarzdor javobgar bo‘lmasa undirilmaydi",
+     "Ha, penya har qanday holda to‘lanadi",
+     "Ha, lekin faqat yarmi undiriladi",
+     "Yo‘q, faqat penya miqdori kichik bo‘lgani uchun"
+    ],
+    "e": "Qarzdor majburiyatni bajarmaslik yoki lozim darajada bajarmaslik uchun javobgar bo‘lmasa, kreditor neustoyka to‘lashni talab qilishga haqli emas.",
+    "s": ""
+   },
+   {
+    "q": "D.A. kelgusi ko‘zalar uchun N.Q.ga zakalat bergan edi. Bajarish boshlanmasdan turib taraflar shartnomani o‘zaro kelishuv bilan bekor qildi. Zakalat bilan nima qilinadi?",
+    "o": [
+     "N.Q. uni D.A.ga qaytaradi",
+     "N.Q.da tovon sifatida qoladi",
+     "N.Q. uni ikki baravar qilib qaytaradi",
+     "Teng ikkiga bo‘linadi"
+    ],
+    "e": "Majburiyat bajarilishi boshlanguniga qadar taraflar kelishuvi bilan bekor qilinsa, zakalat uni bergan tarafga qaytarilishi lozim.",
+    "s": ""
+   },
+   {
+    "q": "Faraz qiling, shartnoma N.Q. aybi bilan bajarilmadi va u zakalatning ikki baravarini to‘ladi. D.A.ning zarari bundan ham ko‘p, shartnomada boshqacha qoida yo‘q. D.A. qolgan zararni undira oladimi?",
+    "o": [
+     "Ha, zakalat summasi hisobga olingan holda",
+     "Yo‘q, zakalat zararni to‘liq almashtiradi",
+     "Ha, zakalatdan tashqari to‘liq hajmda",
+     "Faqat N.Q. qasddan harakat qilgan bo‘lsa"
+    ],
+    "e": "Shartnomada boshqacha belgilanmagan bo‘lsa, bajarilmaslik uchun javobgar taraf boshqa tarafga zararni zakalat summasini hisobga olgan holda qoplaydi.",
+    "s": ""
+   },
+   {
+    "q": "Garovga qo‘yilgan ombor hali D.A. mulkida turganda tasodifiy yong‘indan shikastlandi, hech kim aybdor emas. Shartnomada maxsus qoida yo‘q. Tasodifiy shikastlanish xavfi kim zimmasida?",
+    "o": [
+     "Mulkdor — garovga qo‘yuvchi D.A.",
+     "Garovga oluvchi — N.Q.",
+     "Kafil — Anvar Aliyev",
+     "Teng ulushda N.Q. va D.A."
+    ],
+    "e": "Mol-mulkning tasodifan nobud bo‘lishi yoki shikastlanishi xavfi, agar qonun yoki shartnomada boshqacha belgilanmagan bo‘lsa, mulkdor zimmasida bo‘ladi.",
+    "s": ""
+   }
+  ]
+ }
+}

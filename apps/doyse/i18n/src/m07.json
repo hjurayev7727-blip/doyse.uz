@@ -1,0 +1,403 @@
+{
+ "mission": "m07",
+ "q": {
+  "m07a_0": {
+   "typ": "tf",
+   "t": "P.O. 05:12 da chatda «Bank bloklabdi, iloji yo‘q. Chiqib ketdim» deb yozib, 05:10 dagi ikkinchi to‘lqinni davom ettirmagan — bu jinoyat sodir etishdan ixtiyoriy qaytish.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Ixtiyoriy qaytish uchun shaxs harakatni oxiriga yetkazish mumkinligini anglagan holda to‘xtatishi kerak (JK 26-m. 1-q.). P.O. «iloji yo‘q» deb bilgan, o‘tkazmalarni esa 05:10:04 da bank antifrodi to‘xtatgan — bu unga bog‘liq bo‘lmagan holat, ya’ni suiqasd (JK 25-m. 2-q.)."
+  },
+  "m07a_1": {
+   "typ": "err",
+   "t": "F.T. ofisidagi SIM-kartalar va soxta ID-lar: qasddan qilinadigan jinoyatni sodir etish yoki [[yashirish]] uchun shart-sharoit yaratuvchi qilmish [[o‘ziga bog‘liq bo‘lmagan]] holatlarga ko‘ra jinoyat sodir etilishi [[tugaganidan keyin]] to‘xtatilsa — [[tayyorgarlik]] deb topiladi.",
+   "iz": "Xato bo‘lak — «tugaganidan keyin». JK 25-m. 1-q. da qilmish jinoyat sodir etilishi «boshlangunga qadar» to‘xtatilgan bo‘lishi kerak. «NurPay-3» rejasi boshlanmasdan 25.02 dagi tintuv bilan to‘xtatilgan, shuning uchun bu tayyorgarlik.",
+   "c": 2
+  },
+  "m07a_2": {
+   "typ": "tf",
+   "t": "Jinoyatga tayyorgarlik faqat og‘ir yoki o‘ta og‘ir jinoyatga nisbatan jinoiy hisoblanadi; shu sababli F.T. ning SIM-kartalar yig‘ishi avval toifa bo‘yicha tekshiriladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. O‘zbekiston JK 25-m. 1-q. tayyorgarlikni toifa bilan cheklamaydi: har qanday «qasddan qilinadigan jinoyat»ni sodir etish yoki yashirish uchun shart-sharoit yaratish tayyorgarlik hisoblanadi. Og‘ir/o‘ta og‘ir cheklovi — boshqa davlatlar kodekslaridagi tipik chalkashlik."
+  },
+  "m07a_3": {
+   "typ": "err",
+   "t": "Qasddan sodir etiladigan jinoyat [[boshlanib]], shaxsga [[bog‘liq bo‘lgan]] holatlarga ko‘ra [[oxiriga yetkazilmagan]] bo‘lsa, jinoyat sodir etishga [[suiqasd]] deb topiladi — P.O. ning 05:10 dagi to‘lqini shunday.",
+   "iz": "Xato bo‘lak — «bog‘liq bo‘lgan». JK 25-m. 2-q. da jinoyat shaxsga «bog‘liq bo‘lmagan» holatlarga ko‘ra oxiriga yetkazilmagan bo‘lishi kerak. P.O. to‘lqinini bank antifrodi to‘xtatgan — bu P.O. irodasidan tashqari holat.",
+   "c": 1
+  },
+  "m07a_4": {
+   "typ": "tf",
+   "t": "Kazus sharti: 12 kartadagi pul hali yechilmagan va uni naqd yechish o‘g‘rilikni oxiriga yetkazuvchi harakat deb hisoblanadi. Sh.A. 07:10 da bankomat oldida kamera ham, qo‘riqchi ham yo‘qligini ko‘rgan, ammo 12 ta kartadan pul yechmay ketgan va 08:30 da kartalarni bankka topshirgan — bu jinoyat sodir etishdan ixtiyoriy qaytish.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. Kazus shartiga ko‘ra yechish — o‘g‘rilikni oxiriga yetkazuvchi harakat. JK 26-m. 1-q.: oxiriga yetkazish mumkinligini anglagan holda to‘xtatish — ixtiyoriy qaytish. Kamera ham, qo‘riqchi ham yo‘qligini ko‘rgan Sh.A. imkoniyatni anglagan (m07e2); to‘xtashga o‘z qarori sabab bo‘lgan."
+  },
+  "m07a_5": {
+   "typ": "err",
+   "t": "Jinoyat sodir etishdan ixtiyoriy qaytish [[javobgarlikni istisno qiladi]]; ammo shaxs amalda sodir etgan qilmishida [[boshqa]] jinoyat tarkibining [[barcha]] alomatlari bo‘lsa, u shu qilmish uchun [[jazodan ozod qilinadi]] — Sh.A. ishida shu jihat alohida tekshiriladi.",
+   "iz": "Xato bo‘lak — «jazodan ozod qilinadi». JK 26-m. 3-q.: amalda sodir etilgan qilmishda boshqa jinoyat tarkibining barcha alomatlari bo‘lsa, shaxs «ushbu Kodeks bo‘yicha javobgarlikka tortiladi». Ixtiyoriy qaytish faqat qaytilgan jinoyat uchun javobgarlikni istisno qiladi (26-m. 2-q.).",
+   "c": 3
+  },
+  "m07a_6": {
+   "typ": "tf",
+   "t": "R.X. disklarni sumkaga solib chiqish eshigiga yetgan, lekin J.E. ning zarbasi sabab ularni ombordan olib chiqa olmagan — bu o‘g‘rilikka tayyorgarlik ko‘rish bosqichi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "Noto‘g‘ri. Disklarni sumkaga solish — o‘g‘rilikning obyektiv tomonini bajarish boshlangani, ya’ni jinoyat boshlangan. U R.X. ga bog‘liq bo‘lmagan holat (J.E. zarbasi) tufayli oxiriga yetmagan — bu suiqasd (JK 25-m. 2-q.), tayyorgarlik (25-m. 1-q.) emas."
+  },
+  "m07a_7": {
+   "typ": "err",
+   "t": "R.X. ga jazo tayinlashda: tayyorgarlik va suiqasd uchun jazo muddati Maxsus qism moddasidagi [[eng ko‘p]] jazoning [[uchdan ikki]] qismidan oshmasligi kerak, [[tamom bo‘lmagan]] jinoyat uchun esa [[umrbod]] ozodlikdan mahrum qilish tayinlanishi mumkin emas.",
+   "iz": "Xato bo‘lak — «uchdan ikki». JK 58-m. 2-q. da chegara — eng ko‘p jazoning «to‘rtdan uch» qismi. Umrbod ozodlikdan mahrum qilishni tamom bo‘lmagan jinoyat uchun tayinlash taqiqi JK 58-m. 3-q. da.",
+   "c": 1
+  },
+  "m07a_8": {
+   "typ": "tf",
+   "t": "Tamom bo‘lmagan jinoyat uchun javobgarlik alohida «suiqasd moddasi» bilan emas, Maxsus qismning tamom bo‘lgan jinoyat uchun javobgarlikni belgilovchi moddasiga muvofiq hal qilinadi — P.O. ikkinchi to‘lqin uchun 169-m. bo‘yicha javob beradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "iz": "To‘g‘ri. JK 25-m. 3-q.: tayyorgarlik va suiqasd uchun javobgarlik Maxsus qismning tamom bo‘lgan jinoyat uchun javobgarlikni belgilovchi moddasiga muvofiq (25-moddaga havola bilan) hal qilinadi. Maxsus qismda alohida «suiqasd» moddasi yo‘q."
+  },
+  "m07a_9": {
+   "typ": "err",
+   "t": "Ixtiyoriy qaytishda shaxs harakatni oxiriga yetkazish [[mumkin emasligini]] anglagan holda to‘xtatadi: Sh.A. 12 ta kartadagi [[216 000 000]] so‘mni yechmay, kartalarni [[08:30]] da bankka topshirgan va [[hammasini aytib bergan]].",
+   "iz": "Xato bo‘lak — «mumkin emasligini». JK 26-m. 1-q. da shaxs harakatni oxiriga yetkazish «mumkinligini» anglagan holda to‘xtatishi kerak. Mumkin emas deb to‘xtash (P.O. dagi kabi) — suiqasd. Qolgan faktlar m07e2 dalilga mos.",
+   "c": 0
+  },
+  "m07b_0": {
+   "typ": "mc",
+   "t": "P.O. 03.02.2026 05:10 da 1 200 000 000 so‘mni 60 ta kartaga yuborgan, 05:10:04 da bank antifrodi barcha o‘tkazmalarni to‘xtatgan, pul hisobvaraqdan chiqmagan. Ikkinchi to‘lqin qanday baholanadi?",
+   "o": [
+    "Suiqasd: jinoyat boshlangan, lekin unga bog‘liq bo‘lmagan sabab bilan tugamagan",
+    "Tayyorgarlik: pul kartaga tushmagani uchun jinoyat hali boshlanmagan edi",
+    "Ixtiyoriy qaytish: P.O. 05:12 da o‘zi «chiqib ketdim» deb, o‘z harakatini to‘xtatgan",
+    "Tamom bo‘lgan o‘g‘rilik: o‘tkazma buyrug‘ini yuborish bilan qilmish tugagan"
+   ],
+   "iz": "O‘tkazmalar yuborilgani — o‘g‘rilikni bajarish boshlangani; pul hisobvaraqdan chiqmagan, sababi bank antifrodi. Bu JK 25-m. 2-q. dagi suiqasd. Tayyorgarlik (25-m. 1-q.) jinoyat boshlangunga qadar bo‘ladi; «chiqib ketdim» esa imkon yo‘qligidan — 26-m. 1-q. talabi yo‘q."
+  },
+  "m07b_1": {
+   "typ": "mc",
+   "t": "25.02.2026 da F.T. ofisida 30 ta SIM-karta, 25 ta soxta ID nusxasi va «NurPay-3» jadvali (mart oyida boshqa tashkilotdan 5 mlrd so‘m olish, sana, ijrochilar) topildi. Reja amalga oshirilmagan. Qilmish qanday baholanadi?",
+   "o": [
+    "Suiqasd: jadvalda sana va ijrochilar belgilangani jinoyatning boshlanishidir",
+    "Jinoiy emas: reja faqat niyat bo‘lib, hech qanday tashqi harakat qilinmagan",
+    "Tayyorgarlik: vositalar va reja tayyorlangan, jinoyat boshlanmay to‘xtagan",
+    "Ixtiyoriy qaytish: mart kelmasdan F.T. rejani o‘zi amalga oshirmay qo‘ygan"
+   ],
+   "iz": "SIM-kartalar va soxta ID larni to‘plash — jinoyat uchun shart-sharoit yaratish; jinoyat boshlanmasdan tintuv (F.T. ga bog‘liq bo‘lmagan holat) bilan to‘xtatilgan — JK 25-m. 1-q. Bu yalang‘och niyat emas (vositalar bor), ixtiyoriy qaytish ham emas (26-m. 1-q.: to‘xtatish o‘z qarori bilan bo‘lmagan)."
+  },
+  "m07b_2": {
+   "typ": "mc",
+   "t": "Sh.A. 07:10 da 12 ta kartadan pulni yechmay ketgan: «Kamera ham, qo‘riqchi ham yo‘q edi — bemalol yechib olsam bo‘lardi. Lekin onamning yuzini esladim». Qaytishni ixtiyoriy qiladigan hal qiluvchi belgi qaysi?",
+   "o": [
+    "Onasini eslab, qilmishidan chin ko‘ngildan pushaymon bo‘lgani",
+    "Oxiriga yetkazish mumkinligini anglagan holda harakatni to‘xtatgani",
+    "Kartalarni 08:30 da bankka topshirib, hammasini aytib bergani",
+    "Bankomat yonida kamera va qo‘riqchi haqiqatan ham umuman yo‘q bo‘lgani"
+   ],
+   "iz": "JK 26-m. 1-q. ixtiyoriylik mezonini aniq beradi: shaxs harakatni oxiriga yetkazish «mumkinligini anglagan holda» to‘xtatadi. Motiv (pushaymonlik) qonunda shart qilinmagan; kartalarni topshirish va vaziyatning obyektiv xavfsizligi o‘z-o‘zidan ixtiyoriylikni belgilamaydi."
+  },
+  "m07b_3": {
+   "typ": "mc",
+   "t": "Faraz qiling: tergov P.O. ni uyushgan guruh a’zosi deb topdi. Ikkinchi to‘lqin (suiqasd) uchun jazo tayinlashda «eng ko‘p jazoning to‘rtdan uch qismi» cheklovi P.O. ga qanday qo‘llanadi?",
+   "o": [
+    "Qo‘llanadi: cheklov tamom bo‘lmagan har qanday jinoyatda majburiydir",
+    "Qo‘llanmaydi: istisnoni 169-m. 4-q. dagi juda ko‘p miqdor keltirib chiqaradi",
+    "Qo‘llanadi: «a» banddagi istisno faqat o‘ta xavfli retsidivistlarga oid",
+    "Qo‘llanmaydi: 58-m. 2-q. «a» bandidagi istisno P.O. ga ham tatbiq etiladi"
+   ],
+   "iz": "JK 58-m. 2-q. «a» bandi: to‘rtdan uch qoidasi o‘ta xavfli retsidivistlarga, uyushgan guruh yoki jinoiy uyushma a’zolariga nisbatan qo‘llanilmaydi — P.O. uyushgan guruh a’zosi. «a» band faqat retsidivistlar bilan cheklanmaydi; juda ko‘p miqdor esa 58-m. 2-q. istisnolari qatorida yo‘q."
+  },
+  "m07b_4": {
+   "typ": "mc",
+   "t": "03.02.2026 dagi epizodlardan qaysi biri tamom bo‘lgan jinoyat hisoblanadi (tayyorgarlik yoki suiqasd emas)?",
+   "o": [
+    "P.O. 05:10 da 60 kartaga 1 200 000 000 so‘m yuborib, uni bank to‘xtatgani",
+    "R.X. disklarni sumkaga solib, chiqish eshigida J.E. zarbasidan to‘xtagani",
+    "P.O. 01:12–04:55 da 212 kartaga 3 840 000 000 so‘m o‘tkazib, pul yechilgani",
+    "F.T. «NurPay-3» uchun 30 ta SIM-karta va 25 ta soxta ID yig‘ib qo‘ygani"
+   ],
+   "iz": "Birinchi to‘lqinda pul 212 kartaga tushgan va 1 740 000 000 so‘m naqd yechilgan (m04e4) — jinoyat oxiriga yetgan. 05:10 dagi to‘lqin va R.X. disklari — suiqasd (JK 25-m. 2-q.), «NurPay-3» — tayyorgarlik (JK 25-m. 1-q.)."
+  },
+  "m07b_5": {
+   "typ": "mc",
+   "t": "Sud P.O. ga ikkinchi to‘lqin (suiqasd) uchun jazo tayinlamoqda. Umumiy asoslardan tashqari sud tamom bo‘lmagan jinoyatda nimani ALBATTA hisobga oladi?",
+   "o": [
+    "Niyat amalga oshirilishi darajasi va oxiriga yetkaza olmaganlik sabablari",
+    "Jinoyat tamom bo‘lganida kelishi mumkin bo‘lgan zarar va P.O. ning daromadi",
+    "Suiqasd davomiyligi va bank antifrod tizimining texnik imkoniyatlari",
+    "Jinoiy niyat paydo bo‘lgan vaqt va jinoyatda qatnashgan shaxslar soni"
+   ],
+   "iz": "JK 58-m. 1-q.: sud tamom bo‘lmagan jinoyat uchun jazo tayinlashda jinoyatning og‘ir-yengilligini, jinoiy niyat amalga oshirilishining darajasini va jinoyatni oxiriga yetkaza olmaganlik sabablarini hisobga oladi. Qolgan omillar bu qismda sanalmagan."
+  },
+  "m07b_6": {
+   "typ": "mc",
+   "t": "Faraz qiling: P.O. 05:10 da o‘tkazmalarni yuborgan, bank ularni to‘xtatmagan; 05:11 da P.O. pul kartalarga tushishi aniq ekanini bilib turib, o‘zi barcha o‘tkazmalarni bekor qilgan va pul hisobvaraqdan chiqmagan. Bu qanday baholanadi?",
+   "o": [
+    "Suiqasd: o‘tkazma yuborilgach harakat tugagan, qaytish mumkin emas",
+    "Amalda pushaymonlik: 66-m. bo‘yicha javobgarlikdan ozod qilinishi mumkin",
+    "Tayyorgarlik: pul hisobvaraqdan chiqmagani uchun jinoyat boshlanmagan",
+    "Ixtiyoriy qaytish: oqibat mumkinligini anglab, uning oldini olgan"
+   ],
+   "iz": "JK 26-m. 1-q. ikkinchi shakl: jinoiy oqibat kelib chiqishi mumkinligini anglagan holda shunday oqibatning oldini olish ham ixtiyoriy qaytishdir; u javobgarlikni istisno qiladi (26-m. 2-q.). 66-m. — tamom bo‘lgan jinoyatdan keyingi pushaymonlik, bu yerda jinoyat tugamagan."
+  },
+  "m07b_7": {
+   "typ": "mc",
+   "t": "R.X. ning 26.02.2026 dagi qo‘shimcha ko‘rsatmasi va ekspertiza xulosasi (m07e4) hamda ombordan olingan ashyolar (m04e2) asosida: qaysi fakt R.X. qilmishini tamom bo‘lgan o‘g‘rilik emas, tamom bo‘lmagan jinoyat deb baholashga asos bo‘ladi?",
+   "o": [
+    "Sumkasida disklarni yoqib yuborish uchun benzin solingan idish bo‘lgani",
+    "Disklar ombordan olib chiqilmagani va tasarruf qilish imkoni yo‘qligi",
+    "Omborga kalit nusxasi bilan, qorovul bilmagan holda yashirincha kirgani",
+    "2024 yildagi kontuziya tufayli o‘z harakatlarini to‘liq boshqara olmagani"
+   ],
+   "iz": "O‘g‘rilik mulk olinib, uni tasarruf etish imkoniyati paydo bo‘lganda tamom bo‘ladi. Disklar ombordan chiqarilmagan — jinoyat oxiriga yetmagan: JK 25-m. 2-q. (suiqasd). Benzin va kalit nusxasi jinoyat bosqichini o‘zgartirmaydi; 18¹-holat (m06e2) — subyektga oid masala."
+  },
+  "m07c_0": {
+   "typ": "multi",
+   "t": "03.02.2026 va undan keyingi epizodlardan qaysilari tamom bo‘lmagan jinoyat (tayyorgarlik yoki suiqasd) hisoblanadi? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "P.O. ning 05:10 dagi 1 200 000 000 so‘mlik ikkinchi to‘lqini",
+    "Sh.A. ning 07:10 da 12 ta kartadan pulni yechmay ketishi",
+    "F.T. ofisidan topilgan «NurPay-3» rejasi va SIM-kartalar",
+    "F.T. ning 06:00–08:00 da pulni USDT ga aylantirgani",
+    "R.X. ning disklarni sumkaga solib, chiqa olmay qolgani"
+   ],
+   "iz": "Ikkinchi to‘lqin va R.X. disklari — suiqasd (JK 25-m. 2-q.), «NurPay-3» — tayyorgarlik (JK 25-m. 1-q.). Sh.A. — ixtiyoriy qaytish (JK 26-m. 1-q.), u tamom bo‘lmagan jinoyat sifatida jazolanmaydi; F.T. ning konvertatsiyasi oxiriga yetgan harakat."
+  },
+  "m07c_1": {
+   "typ": "multi",
+   "t": "Sh.A. ning qaytishi ixtiyoriy deb topilishi uchun qaysi shartlar zarur? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Hokimiyat organlariga o‘zi kelib, jinoyat haqida xabar berishi",
+    "Harakatni oxiriga yetkazish mumkinligini anglagan bo‘lishi",
+    "Qaytishning sababi faqat chin ko‘ngildan pushaymonlik bo‘lishi",
+    "Harakatni to‘xtatishi yoki jinoiy oqibatning oldini olishi",
+    "Yetkazilgan zararni to‘liq qoplagan yoki bartaraf qilgan bo‘lishi"
+   ],
+   "iz": "JK 26-m. 1-q. faqat ikki narsani talab qiladi: oxiriga yetkazish mumkinligini anglash va harakatni to‘xtatish (yoki oqibatning oldini olish). Xabar berish, pushaymonlik motivi, zararni qoplash — 66-m. (amalda pushaymonlik) belgilari, ixtiyoriy qaytish sharti emas."
+  },
+  "m07c_2": {
+   "typ": "multi",
+   "t": "Tergov ishdagi shaxslarning holatini baholayapti. Tamom bo‘lmagan jinoyat uchun «eng ko‘p jazoning to‘rtdan uch qismi» cheklovi qaysi hollarda QO‘LLANILMAYDI? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Suiqasd qilgan shaxs o‘ta xavfli retsidivist deb topilganda",
+    "Suiqasd qilgan shaxs ilgari bir marta sudlangan bo‘lganda",
+    "Shaxs uyushgan guruh yoki jinoiy uyushma a’zosi bo‘lganda",
+    "Jinoyat juda ko‘p miqdordagi mulkka qaratilgan bo‘lganda",
+    "Tinchlik va xavfsizlikka qarshi tamom bo‘lmagan jinoyatda"
+   ],
+   "iz": "JK 58-m. 2-q. «a» bandi — o‘ta xavfli retsidivistlar, uyushgan guruh yoki jinoiy uyushma a’zolari; «b» bandi — tinchlik va xavfsizlikka qarshi tamom bo‘lmagan jinoyatlar. Oddiy sudlanganlik (R.X. 2022 yilda sudlangan) yoki juda ko‘p miqdor istisno sifatida sanalmagan."
+  },
+  "m07c_3": {
+   "typ": "num",
+   "t": "R.X. ning disklarni o‘g‘irlashga suiqasdi JK 169-m. 3-q. bo‘yicha malakalangan deb hisoblang. R.X. uyushgan guruh a’zosi ham, o‘ta xavfli retsidivist ham emas. Unga shu suiqasd uchun tayinlanishi mumkin bo‘lgan ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)",
+   "iz": "JK 169-m. 3-q. sanksiyasi: besh yildan sakkiz yilgacha ozodlikdan mahrum qilish, eng ko‘pi — 8 yil. JK 58-m. 2-q.: suiqasd uchun jazo eng ko‘p jazoning to‘rtdan uch qismidan oshmaydi: 8 × 3/4 = 6 yil. «a» bandidagi istisnolar (o‘ta xavfli retsidivist, uyushgan guruh a’zosi) R.X. ga tatbiq etilmaydi.",
+   "u": "yil"
+  },
+  "m07c_4": {
+   "typ": "num",
+   "t": "«NurPay-3» rejasi (5 mlrd so‘m) JK 169-m. 4-q. bo‘yicha o‘g‘rilikka tayyorgarlik deb malakalangan, F.T. esa tergovda uyushgan guruh a’zosi deb topilgan deb hisoblang. F.T. ga shu tayyorgarlik uchun tayinlanishi mumkin bo‘lgan ozodlikdan mahrum qilishning eng ko‘p muddati necha yil? (faqat son)",
+   "iz": "JK 169-m. 4-q.: sakkiz yildan o‘n besh yilgacha. Odatda tayyorgarlik uchun 3/4 cheklovi (11,25 yil) bor, ammo JK 58-m. 2-q. «a» bandiga ko‘ra u uyushgan guruh a’zolariga qo‘llanilmaydi — shuning uchun eng ko‘pi 15 yil.",
+   "u": "yil"
+  },
+  "m07c_5": {
+   "typ": "ev",
+   "t": "Qaysi dalil P.O. ikkinchi to‘lqinni oxiriga yetkazish mumkin emas deb bilganini, ya’ni uning to‘xtashi ixtiyoriy qaytish emasligini bevosita ko‘rsatadi?",
+   "iz": "m07e1 da P.O. ning 05:12 dagi yozuvi bor: «Bank bloklabdi, iloji yo‘q». Imkon yo‘qligini anglab to‘xtash JK 26-m. 1-q. talabiga javob bermaydi — bu suiqasd (JK 25-m. 2-q.). m04e4 faqat bank to‘xtatganini aytadi; m07e2 va m07e4 — Sh.A. va R.X. haqida."
+  },
+  "m07c_6": {
+   "typ": "ev",
+   "t": "Qaysi dalil Sh.A. 12 ta kartadan pulni yechib olish imkoniyati borligini anglaganini (ixtiyoriylik mezonini) isbotlaydi?",
+   "iz": "m07e2: «Kamera ham, qo‘riqchi ham yo‘q edi — bemalol yechib olsam bo‘lardi», keyin kartalarni bankka topshirgan. Bu JK 26-m. 1-q. dagi «oxiriga yetkazish mumkinligini anglagan holda» mezonini tasdiqlaydi. m07e1 — P.O. imkon yo‘qligini anglagani, m03e4 — kartalar sotilgani."
+  },
+  "m07c_7": {
+   "typ": "mc",
+   "t": "B.S. 20.01.2010 da tug‘ilgan. Faraz qiling: 2025 yil dekabrida B.S. NurPay dan pul o‘g‘irlash uchun xodimlarning parollarini sotib olgan, lekin 10.01.2026 da o‘g‘rilik boshlanmasdan ushlangan. Uni 169-m. bo‘yicha tayyorgarlik uchun javobgarlikka tortish mumkinmi?",
+   "o": [
+    "Mumkin emas: B.S. o‘sha paytda 16 yoshga to‘lmagan, 17-m. 1-q. yetmaydi",
+    "Mumkin emas: tayyorgarlik faqat og‘ir va o‘ta og‘ir jinoyatlarda jazolanadi",
+    "Mumkin, lekin 169-m. bo‘yicha emas, faqat 278⁴-m. bo‘yicha javob beradi",
+    "Mumkin: 169-m. uchun javobgarlik 14 yoshdan, tayyorgarlik esa jinoiy"
+   ],
+   "iz": "Dekabr 2025 da B.S. 15 yoshda. JK 17-m. 2-q. ga ko‘ra 169-m. bo‘yicha javobgarlik 14 yoshdan. JK 25-m. 1-q. tayyorgarlikni jinoyat toifasi bilan cheklamaydi, javobgarlik 25-m. 3-q. bo‘yicha 169-m. ga muvofiq. 16 yosh — umumiy chegara (17-m. 1-q.), bu yerda qo‘llanmaydi."
+  },
+  "m07d_0": {
+   "typ": "sort",
+   "t": "P.O. 01:12–04:55 da 212 kartaga 3 840 000 000 so‘m o‘tkazgan, pul kartalardan yechilgan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Pul kartalarga tushib, 1 740 000 000 so‘m yechilgan — o‘g‘rilik oxiriga yetgan; javobgarlik JK 169-m. bo‘yicha, 25-moddaga havolasiz.",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_1": {
+   "typ": "sort",
+   "t": "P.O. 05:10 da 60 kartaga 1 200 000 000 so‘m yuborgan, 05:10:04 da bank antifrodi to‘xtatgan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Jinoyat boshlangan, P.O. ga bog‘liq bo‘lmagan sabab bilan tugamagan — JK 25-m. 2-q. (suiqasd).",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_2": {
+   "typ": "sort",
+   "t": "F.T. ofisida 30 ta SIM-karta, 25 ta soxta ID va «NurPay-3» rejasi topilgan, reja tintuv bilan to‘xtagan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Shart-sharoit yaratilgan, jinoyat boshlanmasdan tintuv bilan to‘xtatilgan — JK 25-m. 1-q. (tayyorgarlik).",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_3": {
+   "typ": "sort",
+   "t": "Kazus sharti: kartadagi pulni yechish o‘g‘rilikni oxiriga yetkazuvchi harakat. Sh.A. 07:10 da kamera va qo‘riqchi yo‘q bo‘lsa-da, 12 kartadan pul yechmay, kartalarni bankka topshirgan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Kazus sharti bo‘yicha jinoyat tamom bo‘lmagan; oxiriga yetkazish mumkinligini anglagan holda to‘xtatish — JK 26-m. 1-q.; javobgarlik istisno qilinadi (26-m. 2-q.).",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_4": {
+   "typ": "sort",
+   "t": "R.X. disklarni sumkaga solib chiqish eshigiga yetgan, J.E. zarbasi sabab disklar olib chiqilmagan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "O‘g‘rilik boshlangan, tashqi to‘siq (J.E.) tufayli tugamagan — JK 25-m. 2-q. (suiqasd), tayyorgarlik emas.",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_5": {
+   "typ": "sort",
+   "t": "F.T. 06:00–08:00 da 2 100 000 000 so‘mni USDT ga aylantirib, «0x7a…e41» hamyonga o‘tkazgan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Mulkni almashtirish va o‘tkazish harakati to‘liq bajarilgan — JK 243-m. dagi harakat tamom bo‘lgan; 25-m. qo‘llanmaydi.",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_6": {
+   "typ": "sort",
+   "t": "Faraz: P.O. 02.02 kuni kirish skriptini sozlab qo‘ygan, lekin tizimga kirishdan oldin ushlangan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Vosita tayyorlangan, o‘g‘rilik bajarilishi boshlanmagan va P.O. ga bog‘liq bo‘lmagan sabab bilan to‘xtagan — JK 25-m. 1-q.",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07d_7": {
+   "typ": "sort",
+   "t": "Faraz: R.X. atrofda hech kim yo‘qligini ko‘rib turib, disklarni joyiga qaytargan va bo‘sh qo‘l bilan chiqib ketgan",
+   "o": [
+    "Tayyorgarlik",
+    "Suiqasd",
+    "Tamom bo‘lgan jinoyat",
+    "Ixtiyoriy qaytish"
+   ],
+   "iz": "Oxiriga yetkazish mumkinligini anglab to‘xtagan — JK 26-m. 1-q.; o‘g‘rilik uchun javobgarlik istisno qilinadi (26-m. 2-q.).",
+   "ttl": "Jinoyat bosqichi bo‘yicha saralang"
+  },
+  "m07z_0": {
+   "typ": "mc",
+   "t": "Faraz qiling (kazus sharti: kartadagi pulni naqd yechish o‘g‘rilikni oxiriga yetkazuvchi harakat): Sh.A. 07:10 da bankomatga birinchi kartani qo‘yib, PIN-kodni tergan. Shu payt qo‘riqchi kelib, zal yopilayotganini aytib, uni bankomat oldidan chiqarib yuborgan; pul yechilmagan. O‘sha kuni 07:40 da Sh.A. kartalar bilan ushlangan. Sh.A. ning 12 karta bo‘yicha qilmishi qanday baholanadi?",
+   "o": [
+    "Suiqasd: yechish boshlangan, qo‘riqchi — unga bog‘liq bo‘lmagan holat",
+    "Ixtiyoriy qaytish: pulni yechish imkoni bo‘lsa ham o‘zi ketgan",
+    "Tayyorgarlik: pul yechilmagani uchun jinoyat hali boshlanmagan",
+    "Jinoiy emas: pul kartada qolgani sababli hech qanday zarar yetmagan"
+   ],
+   "iz": "Kazus sharti bo‘yicha yechish — yakunlovchi harakat. Kartani qo‘yib PIN terish — yechishni bajarish boshlangani. To‘xtash sababi — qo‘riqchi uni chiqarib yuborgani, ya’ni Sh.A. ga bog‘liq bo‘lmagan holat: JK 25-m. 2-q. (suiqasd). JK 26-m. 1-q. uchun shaxs oxiriga yetkazish mumkinligini anglab, o‘zi to‘xtatishi kerak."
+  },
+  "m07z_1": {
+   "typ": "multi",
+   "t": "R.X. 03.02.2026 02:30 da kalit nusxasi bilan omborga kirgan, 4 ta zaxira server diskini sumkaga solib chiqish eshigiga yetgan, sumkasida disklarni yoqish uchun benzin idishi bo‘lgan. Shu payt J.E. zarbasi bilan to‘xtatilgan, disklar olib chiqilmagan. Qaysi xulosalar to‘g‘ri? (2 yoki 3 ta to‘g‘ri javobni belgilang)",
+   "o": [
+    "Disklarni o‘g‘irlash — tamom bo‘lmagan jinoyat, ya’ni suiqasd",
+    "Benzin olib kelingani sababli o‘g‘rilik tamom bo‘lgan deb topiladi",
+    "J.E. zarbasi unga bog‘liq bo‘lmagan holat — ixtiyoriy qaytish yo‘q",
+    "Jazo 58-m. 2-q. bo‘yicha eng ko‘p jazoning yarmidan oshmasligi kerak",
+    "Javobgarlik 25-moddaga havola bilan 169-m. bo‘yicha hal qilinadi"
+   ],
+   "iz": "Disklar chiqarilmagan — suiqasd (JK 25-m. 2-q.); to‘xtash J.E. zarbasi tufayli — 26-m. 1-q. talabi yo‘q; javobgarlik JK 25-m. 3-q. bo‘yicha 169-m. ga muvofiq. JK 58-m. 2-q. dagi chegara — «to‘rtdan uch», yarmi emas; benzin jinoyatni tugallamaydi."
+  },
+  "m07z_2": {
+   "typ": "num",
+   "t": "Faraz qiling: tergov R.X. ning 02:31:10 da quvur bilan J.E. boshiga zarba berishga urinishini (J.E. chetlangan) JK 104-m. 2-q. «l» bandi (sovuq qurol sifatida foydalaniladigan ashyo bilan) bo‘yicha qasddan badanga og‘ir shikast yetkazishga suiqasd deb malakaladi. R.X. o‘ta xavfli retsidivist ham, uyushgan guruh a’zosi ham emas. Unga ozodlikdan mahrum qilishning eng ko‘p muddati necha yil bo‘lishi mumkin? (faqat son)",
+   "iz": "JK 104-m. 2-q. sanksiyasi: besh yildan sakkiz yilgacha ozodlikdan mahrum qilish, eng ko‘pi 8 yil. JK 58-m. 2-q.: suiqasd uchun eng ko‘p jazoning to‘rtdan uch qismi — 8 × 3/4 = 6 yil. Istisnolar («a», «b» bandlari) R.X. ga tatbiq etilmaydi.",
+   "u": "yil"
+  },
+  "m07z_3": {
+   "typ": "mc",
+   "t": "B.S. 12.01.2026 da «NurLoader» dasturini yozib SOYAga bergan. Faraz qiling, voqea boshqacha kechgan: loglarni o‘chirish maqsadida B.S. 02.02.2026 da uyiga masofaviy kirish dasturini o‘rnatgan, ammo 03.02 kechasi elektr uzilib, o‘chirish amalga oshmagan. Bu qilmish qanday baholanadi?",
+   "o": [
+    "Jinoyatni yashirishga suiqasd, chunki dastur o‘rnatilishi bilan boshlangan",
+    "Jinoyatdan ixtiyoriy qaytish, chunki B.S. loglarni o‘zi o‘chirmay qo‘ygan",
+    "Jinoyatni yashirish uchun shart-sharoit yaratish, u boshlanmay to‘xtagan",
+    "Jinoiy bo‘lmagan harakat, chunki JK faqat sodir etishga tayyorgarlikni oladi"
+   ],
+   "iz": "JK 25-m. 1-q. tayyorgarlikka jinoyatni «sodir etish yoki yashirish uchun» shart-sharoit yaratishni kiritadi. Dastur o‘rnatish — o‘chirishning boshlanishi emas, shart-sharoit; to‘xtash sababi elektr uzilishi — B.S. ga bog‘liq emas, shuning uchun 26-m. 1-q. qo‘llanmaydi."
+  }
+ },
+ "ev": {
+  "m07e1": {
+   "tur": "Bank ma’lumotnomasi",
+   "sarlavha": "Ikkinchi to‘lqin tafsiloti",
+   "matn": "05:10 — 1 200 000 000 so‘m 60 ta kartaga yuborildi.\n05:10:04 — bank antifrodi barcha o‘tkazmalarni to‘xtatdi.\nP.O. (chatda, 05:12): «Bank bloklabdi, iloji yo‘q. Chiqib ketdim.»"
+  },
+  "m07e2": {
+   "tur": "Ko‘rsatma",
+   "sarlavha": "Sh.A. ko‘rsatmasi",
+   "matn": "«07:10 da bankomatda 12 ta karta bilan turdim, har birida pul bor edi. Kamera ham, qo‘riqchi ham yo‘q edi — bemalol yechib olsam bo‘lardi. Lekin onamning yuzini esladim. Pulni yechmadim, 08:30 da kartalarni bankka topshirib, hammasini aytib berdim.» Bank: 12 kartadagi 216 000 000 so‘m saqlab qolindi."
+  },
+  "m07e3": {
+   "tur": "Tintuv bayonnomasi",
+   "sarlavha": "F.T. ofisi",
+   "matn": "Topildi: 30 ta yangi SIM-karta, 25 ta soxta ID-karta nusxasi, «NurPay-3» deb nomlangan jadval — mart oyida yana bir tashkilotdan 5 mlrd so‘m olish rejasi (sana, ijrochilar). Reja amalga oshirilmagan: 25.02 da tintuv bo‘ldi."
+  },
+  "m07e4": {
+   "tur": "Ko‘rsatma",
+   "sarlavha": "R.X. qo‘shimcha ko‘rsatmasi",
+   "matn": "«Disklarni sumkaga soldim va chiqish eshigiga yetdim. Shu payt J.E. meni urdi. Disklar olib chiqilmadi.» Ekspertiza: R.X. disklarni yoqib yubormoqchi bo‘lgan, buning uchun sumkasida benzin solingan idish bo‘lgan."
+  }
+ },
+ "case": {
+  "oldin": [
+   "B.S. dasturni 15 yoshida yozgan, loglarni 16 yoshida o‘chirgan.",
+   "R.X. — aqli raso, lekin 18¹-holat.",
+   "U.Q. qilmish paytida aqli noraso."
+  ],
+  "vazifa": "Qaysi jinoyat tugagan, qaysi biri tayyorgarlik yoki suiqasd bosqichida qolgan, kim ixtiyoriy qaytgan (25–26-m.)?"
+ }
+}

@@ -1,0 +1,72 @@
+/* 12.11 (egasi): telefonda ham saytning o‘zi — 360–430 px maket. Oxirgi CSS qatlami.
+   Qoidalar: 4 rol pill — header ichida bitta qator (☰ yo‘q); bosiladigan joy ≥44 px; asosiy matn ≥15 px, yorliqlar ≥13 px; gorizontal skroll yo‘q. */
+/* Ustoz arizasi: input'ning o‘z ko‘rinishi yo‘q edi (faqat textarea, st3.css) — hamma kenglikda maydon ko‘rinsin */
+.yf3 input{width:100%;min-height:48px;padding:10px 16px;border-radius:14px;border:1.5px solid var(--c-line-2);background:var(--c-surface);color:var(--c-text);font:17px var(--sans)}
+.yf3 input:focus{outline:none;border-color:var(--c-text)}
+
+@media (max-width:767px){
+  /* sahifa kengligi: hech narsa ekrandan chiqmasin */
+  :root body{overflow-x:hidden}
+  :root body #vw img,:root body #vw video,:root body #vw iframe{max-width:100%}
+  /* .fc2 nomi ikki narsada: fan kartasi (ustun, min-height) va filtr qatori (app.css, −14px) — telefonda ajratiladi */
+  :root body #vw .fg2>.fc2{margin-inline:0}
+  :root body #vw .fc2:has(>.fch){flex-direction:row;align-items:center;gap:8px;min-height:0}
+
+  /* header: logo · 4 rol · profil — bitta qator, chetma-chet */
+  html:root body header.tb{padding:4px 8px!important;gap:6px!important;min-height:56px}
+  html:root body header.tb .brand8{flex:none;min-height:44px;padding:0 4px}
+  html:root body header.tb .nav8.nv4{flex:1 1 auto!important;min-width:0;padding:2px!important;gap:0!important}
+  html:root body header.tb .nav8.nv4 .rb4{flex:1 1 auto!important;justify-content:center;min-width:0;height:44px!important;padding:0 5px!important;font-size:13px!important}
+  /* 14.11: 375 px da 4 rol yozuvi tugmadan toshib, bir-biriga yopishardi — yozuv kichrayadi, logo yozuvi yashiriladi, matn kesilmaydi */
+  html:root body header.tb .nav8.nv4 .rb4{flex:0 1 auto!important;padding:0 7px!important;font-size:12px!important;white-space:nowrap;overflow:visible}
+  html:root body header.tb .nav8.nv4{justify-content:space-between;overflow-x:auto!important;scrollbar-width:none}
+  /* 11.11 Maket v2: coin faqat Profilda — telefonda header'dagi coin yashiriladi, 4 rol yozuvi to'liq sig'adi */
+  @media(max-width:420px){html:root body header.tb .brand8 span,html:root body header.tb #tbr #coinTo{display:none!important}html:root body header.tb .nav8.nv4 .rb4{flex:0 0 auto!important}}
+  html:root body header.tb .acc19b{width:44px;height:44px;min-width:44px;display:grid;place-items:center}
+  html:root body header.tb .acc19b .av{width:36px!important;height:36px!important;font-size:14px!important}
+
+  /* bosiladigan joylar ≥44 px */
+  :root body :is(#vw,.ft4,#pl,.pm3) :is(button,.bn3,.pill,.ghost,.bk10,.fch,summary,select,input:not([type=checkbox],[type=radio],[type=range])),
+  :root body .pm3,:root body .ft4 :is(nav a,.dc11 a),:root body #pl :is(.x,.snd){min-height:44px!important}
+  :root body :is(#vw,#pl) button,:root body #pl :is(.x,.snd){min-width:44px}
+  :root body #vw :is(.bn3,.pill,.ghost,.bk10,.fch){display:inline-flex;align-items:center;justify-content:center}
+  :root body .ft4 nav a{display:inline-flex;align-items:center}
+  :root body #vw :is(.sh2>a,.bc a){display:inline-flex;align-items:center;min-height:44px}   /* «Hammasi», yo‘l (breadcrumb) havolalari */
+
+  /* asosiy matn ≥15 px (iOS kattalashtirmasin — maydonlar 16 px) */
+  html:root body #vw :is(li,.nt3,.sub2,.aph p,.ak-card p,.cb3 p,.bc3 span,.bc3 b,.cm11 span,.glass8 b,.pm3,.ak-box p,.ak-dr span,.glass8 small){font-size:15px!important}
+  :root body #vw .c10>b{font-size:20px!important}   /* Profil ko‘rsatkichi: qiymat yorliqdan katta */
+  :root body #vw :is(.bn3,.pill,.ghost,.bk10,.fch,.fc2 button,.th4 button,.stabs button,.ak-more summary){font-size:15px!important}
+  :root body #vw :is(input,select,textarea){font-size:16px!important}
+  /* yorliqlar (izoh, teg, statistika nomi) ≥13 px */
+  :root body #vw :is(small,.ak-tag,.ak-st,.ak-kick,.k3,.sr3 span,.rw10 b,.t9 b,.cm11 b,.ak-card b,.pc3 em,.pm3 b,.pm3 span,.tr .av){font-size:max(13px,1em)!important}
+  :root body #vw :is(.ak-rb span,.ak-kp>span,.ak-tf,.bc,.bc a){font-size:13px!important}
+  html:root body .ft4.f11 :is(nav a,.dc11 a,.cp11,summary){font-size:14px!important}
+  :root body .ck4 .bn3{min-height:44px}
+  :root body .ck4 p{font-size:13px;margin:0;flex:1 1 auto;min-width:0}
+  /* 14.11 (24-poll 16): telefonda cookie — ingichka pastki chiziq, kontentni yopmaydi */
+  :root body .ck4{flex-wrap:nowrap;flex-direction:row;align-items:center;gap:8px;padding:8px 10px;bottom:8px;border-radius:14px}
+  :root body .ck4 .bn3{min-height:44px;padding:0 12px;flex:0 0 auto;width:auto;font-size:13px}
+  :root body .ck4 > div{display:flex;gap:6px;flex:0 0 auto;width:auto}
+
+  /* yorliqli qatorlar (Dars kodi, Yo‘nalish filtri…): yorliq tepada, boshqaruv to‘liq kenglikda */
+  :root body #vw .rw10{flex-wrap:wrap;gap:8px 10px}
+  :root body #vw .rw10>b{flex:1 0 100%}
+  :root body #vw .rw10>.fc2{flex:1 1 100%;min-width:0;min-height:0}   /* fan kartasi min-height (o‘sha .fc2 nomi) filtrga tushmasin */
+  :root body #vw .jn18{display:flex;flex:1 1 100%;flex-wrap:nowrap;gap:8px}
+  :root body #vw .jn18 input{flex:1 1 auto;min-width:0}
+
+  /* Akademiya kursi: ko‘rsatkichlar 2×2 */
+  :root body #vw .ak-kp{display:grid;grid-template-columns:1fr 1fr}
+  :root body #vw .ak-mods{grid-template-columns:minmax(0,1fr)}
+  :root body #vw .ak-mod summary{flex-wrap:wrap}
+  :root body #vw .ak-mod summary>div{flex:1 1 0;min-width:0}
+}
+@media (max-width:767px) and (prefers-reduced-motion:reduce){
+  :root body *,:root body *::before,:root body *::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+/* 14.11 (24-poll 13): telefonda rol kapsulasi — joriy rol kengligida, «▾» bosilsa 4 rol ochiladi (studiya.js) */
+@media (max-width:520px){html:root body header.tb .nav8.nv4:has(.cur4):not(.stu-open){flex:0 0 auto!important;width:auto!important;max-width:none!important;margin-right:auto}
+ html:root body header.tb .nav8.nv4:has(.cur4):not(.stu-open) .rb4.cur4::after{content:"▾";margin-left:4px;font-size:.9em}}
+/* 14.11 (24-poll 14): Akademiya kurs nomi havolasi 21 px edi — barmoq uchun ≥44 px */
+@media (max-width:560px){html:root body .ak2-cn{display:flex;align-items:center;min-height:44px}}

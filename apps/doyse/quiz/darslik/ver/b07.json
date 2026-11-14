@@ -1,0 +1,447 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Kalit to‘g‘ri, iqtibos so‘zma-so‘z, variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Darslikka mos, iqtibos aniq; noto‘g‘ri variantlar rad etiladi.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Oson nazariy savol, darslikdagi aniq jumlaga tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Qavs ichida ikki komponent sanab berilgan, shu sabab javob savolning o‘zidan ko‘rinadi.",
+   "fix": {
+    "q": "Ayb o‘z tuzilishiga ko‘ra nechta komponentdan tashkil topgan?",
+    "o": [
+     "Ikkita",
+     "Uchta",
+     "To‘rtta",
+     "Beshta"
+    ],
+    "e": "Ayb ikki komponentdan iborat: intellektual va irodaviy element. Motiv, maqsad va his-tuyg‘u ayb elementlari emas.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Shunday qilib, ayb ikki (komponent): intellektual va irodaviy elementdan tashkil topgan",
+    "l": 1,
+    "k": "raq"
+   }
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Modda turidagi savol, qo‘shni moddalar variant sifatida berilgan, jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "fix",
+   "why": "To‘g‘ri variant boshqalaridan ancha uzun va savoldagi «irodaviy» so‘zi bilan bir o‘zakli; savol teskari qilib qayta tuzildi.",
+   "fix": {
+    "q": "Aybning qaysi elementi qilmish natijasida real borliqda yuz bergan o‘zgarishlarga subyektning munosabatini ifodalaydi?",
+    "o": [
+     "Irodaviy element",
+     "Intellektual element",
+     "Emotsional element",
+     "Motivatsion element"
+    ],
+    "e": "Irodaviy element real borliqdagi o‘zgarishlarga subyekt irodasining munosabatini ifodalaydi. Intellektual element esa qilmishning obyektiv xususiyatini anglashni qamraydi.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "Aybning irodaviy elementi ijtimoiy xavfli qilmishni sodir etish natijasida real borliqdagi oʻzgarishlarga boʻlgan jinoyat subyekti irodasining munosabatini ifodalaydi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Jazo miqdori qilmishning obyektiv xususiyati emas; kalit himoyalanadi.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "Darslikdagi aniq jumlaga tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "JK 21-m. 1-q. va darslik mos keladi.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Formal tarkibda irodaviy munosabat qilmishning o‘ziga qaratiladi; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "fix",
+   "why": "To‘g‘ri variant eng uzun edi; uzunliklar tenglashtirildi.",
+   "fix": {
+    "q": "Affekt holatidagi qasd to‘satdan paydo bo‘lgan qasddan nimasi bilan farqlanadi?",
+    "o": [
+     "Jabrlanuvchining xilof harakati sabab bo‘lganligi bilan",
+     "Niyat va ijro orasida katta vaqt oralig‘i borligi bilan",
+     "Jinoyat rejasi puxta tuzib qo‘yilganligi bilan",
+     "Qurol va sherik oldindan tanlab olinganligi bilan"
+    ],
+    "e": "Affekt holatidagi qasdga jabrlanuvchining axloq va huquqqa xilof harakatlari sabab bo‘ladi (JK 98, 106-m.). Vaqt oralig‘i va puxta reja oldindan o‘ylangan qasdga xos.",
+    "a": "98;106",
+    "jk": "98-m.",
+    "par": "3",
+    "iq": "uning jinoyat-huquqiy mazmunga ega boʻlishiga affekt holatini keltirib chiqargan jabrlanuvchining axloq va huquqqa xilof harakatlari sabab boʻladi",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 11,
+   "v": "fix",
+   "why": "«Aniqlab bo‘lmaydi» varianti boshqalaridan shakl jihatdan farq qiladi va zaif; variantlar bir xil shaklga keltirildi.",
+   "fix": {
+    "q": "A. chekishga bermagani uchun ko‘chada tasodifan o‘tayotgan odamni o‘ylamay o‘ldirdi; S. esa rashk tufayli oldindan puxta rejalab o‘ldirdi. Qaysi qilmish og‘irroq hisoblanadi?",
+    "o": [
+     "A.ning qilmishi og‘irroq",
+     "S.ning qilmishi og‘irroq",
+     "Ikkala qilmish teng og‘irlikda",
+     "Og‘irlik faqat oqibatga qarab belgilanadi"
+    ],
+    "e": "Sababsiz, bezorilik orqasida to‘satdan odam o‘ldirish rashk tufayli puxta o‘ylangan odam o‘ldirishdan ancha og‘irroq. Oldindan rejalash bu yerda og‘irlik mezoni emas.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "oldindan va puxta oʻylangan rashk tufayli odam oʻldirishdan ancha ogʻirroq jinoyat hisoblanadi",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 12,
+   "v": "ok",
+   "why": "Vaziyat oldindan o‘ylangan qasd belgilariga mos; atama savol matnida yo‘q.",
+   "fix": null
+  },
+  {
+   "i": 13,
+   "v": "ok",
+   "why": "JK 21-m. 3-q. to‘g‘ri qasdni belgilaydi; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 14,
+   "v": "ok",
+   "why": "Darslikdagi aniq jumlaga tayanadi.",
+   "fix": null
+  },
+  {
+   "i": 15,
+   "v": "fix",
+   "why": "Faqat to‘g‘ri variantda «bosqich» so‘zi bor edi; tamom bo‘lmagan jinoyat burchagi eski bankda (q1ojrs8x) bor. Shu sabab savol ishtirokchilik burchagiga o‘tkazildi.",
+   "fix": {
+    "q": "Ehtiyotsizlik bilan sodir etilgan jinoyatlarda odatda qaysi biri uchramaydi?",
+    "o": [
+     "Jinoyatda ishtirokchilik",
+     "Ijtimoiy xavfli oqibat",
+     "Sababiy bog‘lanish",
+     "Jinoyatlar majmui"
+    ],
+    "e": "Ehtiyotsizlik jinoyatlarida odatda tayyorgarlik, suiqasd va ishtirokchilik bo‘lmaydi. Ular moddiy tarkibli bo‘lgani uchun oqibat va sababiy bog‘lanish mavjud bo‘ladi.",
+    "a": "",
+    "jk": "",
+    "par": "4",
+    "iq": "Shuningdek, ehtiyotsizlik bilan sodir etilgan jinoyatlarda, odatda, jinoyatga tayyorgarlik, suiqasd yoki ishtirokchilik bosqichlari mavjud boʻlmaydi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 16,
+   "v": "fix",
+   "why": "Ta’rif so‘zma-so‘z keltirilib, atamasi so‘ralgan edi; savol teskari tuzildi.",
+   "fix": {
+    "q": "Beparvolikning ijobiy mezoni nimani bildiradi?",
+    "o": [
+     "Oqibatni ko‘rishi lozim va mumkin bo‘lganligini",
+     "Oqibatni haqiqatan oldindan ko‘rmaganligini",
+     "Oqibatga ongli ravishda yo‘l qo‘yganligini",
+     "Oqibat kelmasligiga asossiz umid qilganini"
+    ],
+    "e": "Ijobiy mezon oqibatni ko‘rish lozim va mumkin bo‘lganini bildiradi; haqiqatan ko‘rmaganlik nisbiy mezondir. Ongli yo‘l qo‘yish egri qasdga, asossiz umid o‘z-o‘ziga ishonishga xos.",
+    "a": "22",
+    "jk": "22-m. 3-q.",
+    "par": "4",
+    "iq": "Bu shaxsning oqibatni oldindan koʻrishi lozim va mumkin boʻlganligini bildiradi.",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 17,
+   "v": "fix",
+   "why": "To‘g‘ri javob yagona «Jabrlanuvchining…» shaklida, qolganlari «Shaxsning…» edi; variantlar bir shaklga keltirildi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Beparvolikda shaxsning oqibatni oldindan ko‘rishi lozimligi bog‘liq bo‘lgan xususiyatlar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Moddiy ahvoli",
+     "Egallagan kasbi",
+     "Hayotiy tajribasi",
+     "Olgan ma’lumoti"
+    ],
+    "e": "Oqibatni ko‘rish lozimligi kasb, tajriba, ma’lumot, sog‘liq, vaziyatni tushunish qobiliyati va qoidalardagi majburiyatlarga bog‘liq. Moddiy ahvol bu ro‘yxatda sanalmagan.",
+    "a": "22",
+    "jk": "22-m. 3-q.",
+    "par": "4",
+    "iq": "Bu quyidagilarga bogʻliq: kasbi, tajribasi, maʼlumoti, sogʻligʻi, vaziyatni tushunish qobiliyati, qonun va qoidalardagi majburiyatlari.",
+    "l": 2,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 18,
+   "v": "fix",
+   "why": "To‘g‘ri variant boshqalaridan ancha uzun edi; uzunliklar tenglashtirildi.",
+   "fix": {
+    "q": "A. B.ga og‘ir tan jarohati yetkazishni ko‘zlagan, B. esa A.ning ehtiyotsizligi natijasida vafot etdi. Qilmish qanday kvalifikatsiya qilinadi?",
+    "o": [
+     "O‘limga sabab bo‘lgan og‘ir shikast yetkazish",
+     "Og‘irlashtiruvchi holatsiz qasddan odam o‘ldirish",
+     "Ehtiyotsizlik orqasida odam o‘ldirish",
+     "Qasddan o‘rtacha og‘ir shikast yetkazish"
+    ],
+    "e": "JK 104-m. 3-q. «d» b.: shikastga nisbatan qasd, o‘limga nisbatan ehtiyotsizlik. Qasddan odam o‘ldirishda (97-m.) aybdor hayotdan mahrum qilishni maqsad qiladi.",
+    "a": "104",
+    "jk": "104-m. 3-q. «d» b.",
+    "par": "5",
+    "iq": "ogʻir tan jarohati yetkazish natijasida oʻlim yuzaga kelgan holatda esa aybdor shaxsning oʻlimga nisbatan aybi ehtiyotsizlik shaklida boʻladi",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 19,
+   "v": "ok",
+   "why": "JK 114-m. 3-q. «a» b.ga mos; jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 20,
+   "v": "fix",
+   "why": "Darslik 8-§ dagi misolga mos; kalit to‘g‘ri. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Tajribasiz haydovchi burilishda to‘satdan qattiq tormoz berdi, avtomobil sirpanib ketib, yo‘lovchilar jarohat oldi; u oqibatni aniq tasavvur qilmagan edi. Qilmish qanday baholanishi mumkin?",
+    "o": [
+     "Ehtiyotsizlikdan zarar yetkazish",
+     "Egri qasd bilan zarar yetkazish",
+     "Aybsiz, tasodifan zarar yetkazish",
+     "Oxirgi zaruratda zarar yetkazish"
+    ],
+    "e": "Haydovchi yo‘l harakati qoidalari tufayli oqibatni oldindan ko‘ra bilishi mumkin va lozim edi, shuning uchun ehtiyotsizlik orqasida zarar yetkazish.",
+    "a": "",
+    "jk": "",
+    "par": "8",
+    "iq": "Shu sababli bunday holatda shaxsning harakatlari ehtiyotsizlik orqasida zarar yetkazish sifatida baholanishi mumkin.",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 21,
+   "v": "fix",
+   "why": "Variantlar grammatik shakli bir xil emas edi («jinoyatlar» so‘zi faqat ikkitasida); bir xillashtirildi.",
+   "fix": {
+    "q": "Shaxs qilmishining ijtimoiy xavfliligini anglash majburiyati ham, imkoniyati ham bo‘lmagan kazus odatda qaysi tarkibli jinoyatlar bilan bog‘liq?",
+    "o": [
+     "Formal tarkibli",
+     "Moddiy tarkibli",
+     "Kvalifikatsiyalangan tarkibli",
+     "Imtiyozli tarkibli"
+    ],
+    "e": "JK 24-m.: kazusning birinchi ko‘rinishi odatda formal tarkibli jinoyatlarda uchraydi. Oqibatni ko‘ra olmaslik turidagi kazus esa ko‘proq moddiy tarkiblilarda uchraydi.",
+    "a": "24",
+    "jk": "24-m.",
+    "par": "6",
+    "iq": "Mazkur turdagi kazus, odatda, formal tarkibli jinoyatlar bilan bogʻliq vaziyatlarda uchraydi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 22,
+   "v": "ok",
+   "why": "Modda savoli, qo‘shni moddalar variant sifatida berilgan, jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 23,
+   "v": "ok",
+   "why": "JK 124-m. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 24,
+   "v": "ok",
+   "why": "Qo‘rqoqlik darslikda past niyatdan xoli motivlar qatorida berilgan.",
+   "fix": null
+  },
+  {
+   "i": 25,
+   "v": "fix",
+   "why": "Savolda javobning asoslanishi so‘zma-so‘z berilgan edi; vaziyat neytral qilib qayta yozildi.",
+   "fix": {
+    "q": "A. jabrlanuvchining og‘ir haqoratidan to‘satdan kuchli ruhiy hayajonga tushib, uni urdi; ekspertiza fiziologik affektni aniqladi. Bu holat A.ning javobgarligiga qanday ta’sir qiladi?",
+    "o": [
+     "Javobgarlikni istisno qilmaydi",
+     "Javobgarlikni istisno qiladi",
+     "Aqli norasolik deb topiladi",
+     "Jinoyat tarkibini yo‘qotadi"
+    ],
+    "e": "Fiziologik affektda ong chuqur xiralashmaydi va o‘zini tuta bilish saqlanadi, shuning uchun u javobgarlikni istisno qilmaydi. Patologik affektdan farqi shunda.",
+    "a": "",
+    "jk": "",
+    "par": "7",
+    "iq": "Biroq bu bilan ongning chuqur xiralashishi kelib chiqmaydi, oʻzini tuta bilish saqlanib qoladi va shuning uchun fiziologik affekt javobgarlikni istisno qilmaydi.",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 26,
+   "v": "fix",
+   "why": "Savolda anglamaslik va boshqara olmaslik aytilib, javob ochilgan edi; vaziyat qayta tuzildi.",
+   "fix": {
+    "q": "Ekspertiza A. qilmish vaqtida patologik affekt holatida bo‘lganini aniqladi. A. jinoyat subyekti bo‘ladimi?",
+    "o": [
+     "Yo‘q, subyekt bo‘la olmaydi",
+     "Ha, umumiy asosda subyekt bo‘ladi",
+     "Ha, ammo jazosi yengillashadi",
+     "Faqat qasd bo‘lsa subyekt bo‘ladi"
+    ],
+    "e": "Patologik affektda shaxs qilmishi xususiyatini anglamaydi va uni boshqara olmaydi, shuning uchun jinoyat subyekti bo‘la olmaydi. Fiziologik affekt esa javobgarlikni istisno qilmaydi.",
+    "a": "",
+    "jk": "",
+    "par": "7",
+    "iq": "Patologik affektda shaxs jinoyat subyekti boʻla olmaydi, chunki oʻzi sodir etayotgan qilmishining xususiyatini anglamaydi va ularni boshqara olmaydi",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 27,
+   "v": "ok",
+   "why": "Yuridik xato bo‘yicha darslik qoidasiga mos.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "Xayoliy jinoyat javobgarlikka olib kelmaydi; kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "fix",
+   "why": "jk aniqlashtirildi: suiqasd JK 25-m. 2-q.da belgilangan. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Dorixonadan narkotik moddali dorini o‘g‘irlamoqchi bo‘lgan A. adashib boshqa dorini o‘g‘irladi. Qilmish qanday baholanadi?",
+    "o": [
+     "Qasd qaratilgan obyektga suiqasd",
+     "Tugallangan o‘g‘rilik jinoyati",
+     "Ehtiyotsizlik orqasidagi jinoyat",
+     "Jinoyat tarkibi mavjud emas"
+    ],
+    "e": "Obyektga nisbatan xatoda qilmish qasd yo‘nalishi bo‘yicha baholanadi. Qasd qaratilgan obyekt zarar ko‘rmagani uchun bu suiqasd (JK 25, 271-m.), tugallangan jinoyat emas.",
+    "a": "25;271",
+    "jk": "25-m. 2-q.",
+    "par": "8",
+    "iq": "shuning uchun qilmish tugallanmagan jinoyat sifatida koʻrilib, jinoyatga suiqasd sifatida qaraladi",
+    "l": 3,
+    "k": "vaz"
+   }
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "fix",
+   "why": "iq so‘zma-so‘z emas edi: matnda «bogʻliq» emas, «bogʻlangan» deb yozilgan.",
+   "fix": {
+    "f": "Jinoyat subyektiv tomoni o‘zida nimani ifoda etadi? Ularning ahamiyati nimada?",
+    "b": "Subyektiv tomon jinoyatning ruhiy mazmunini ifodalaydi: aybdorning qilmishiga ruhiy munosabati, uning aybi, motivi, maqsadi va his-tuyg‘usi. U obyektiv tomon (tashqi ko‘rinish) bilan chambarchas bog‘liq.",
+    "jk": "",
+    "par": "1",
+    "iq": "Subyektiv tomoni jinoyatning ruhiy mazmunini taʼriflab, u jinoyat tashqi koʻrinishi, yaʼni obyektiv tomoni bilan chambarchas bogʻlangan."
+   }
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Javob darslikka mos, iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Javob darslik va JK 20–22-m.ga mos.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "Javob to‘g‘ri, iqtibos so‘zma-so‘z.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "JK 22-m. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Irodaviy elementdagi farq to‘g‘ri bayon qilingan.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Mezonlar darslikka mos, iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "JK 23-m. va darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 8,
+   "v": "ok",
+   "why": "Ta’riflar darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 9,
+   "v": "ok",
+   "why": "Yuridik va faktik xato ta’riflari darslikka mos.",
+   "fix": null
+  }
+ ]
+}

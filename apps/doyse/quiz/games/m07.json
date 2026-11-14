@@ -1,0 +1,81 @@
+{
+  "t": "m07",
+  "tasnif": [
+    {
+      "title": "Qilmish qaysi bosqichda to‘xtadi?",
+      "cats": ["Tayyorgarlik", "Suiqasd", "Tamom bo‘lgan jinoyat"],
+      "cards": [
+        {"t": "A. o‘g‘rilik uchun qo‘shnisining kvartira kalitidan nusxa yasatdi, lekin o‘sha kuni boshqa ish bo‘yicha ushlandi.", "c": 0, "e": "JK 25-m. 1-q.: kalit nusxasi — shart-sharoit yaratish; o‘g‘rilik boshlanmay, A.ga bog‘liq bo‘lmagan sabab bilan to‘xtagan.", "s": "25"},
+        {"t": "A. B.ni o‘ldirish uchun unga zahar qo‘shilgan ovqat berdi; B. ovqatni yemay, tashlab yubordi.", "c": 1, "e": "JK 25-m. 2-q.: zaharli ovqat berish bilan jinoyat boshlangan, lekin A.ga bog‘liq bo‘lmagan sabab bilan oxiriga yetmagan.", "s": "25"},
+        {"t": "A. B.ni o‘ldirish maqsadida pichoq bilan urdi; B. ikki kundan so‘ng shifoxonada vafot etdi.", "c": 2, "e": "JK 25-m.: bosqichlar faqat jinoyat oxiriga yetmaganda qo‘llanadi; o‘lim yuz bergan — qasddan o‘ldirish tamom bo‘lgan.", "s": "25"},
+        {"t": "A. bankni talash uchun bino chizmasini chizib, niqob va arqon sotib oldi; reja kuni ertalab ushlandi.", "c": 0, "e": "JK 25-m. 1-q.: vosita va reja tayyorlash — shart-sharoit yaratish; talonchilik boshlanmagan.", "s": "25"},
+        {"t": "A. B.ni o‘ldirish uchun unga qarata tepkini bosdi, lekin patron nuqsonli chiqib, o‘q otilmadi.", "c": 1, "e": "JK 25-m. 2-q.: o‘ldirishga bevosita qaratilgan harakat boshlangan; A.ga bog‘liq bo‘lmagan sabab (nuqsonli patron) tufayli oxiriga yetmagan.", "s": "25"},
+        {"t": "A. B.ning avtomobilini yashirincha olib ketib, ertasi kuni uni boshqa viloyatda sotib yubordi.", "c": 2, "e": "JK 25-m.: mulk olinib, tasarruf qilingan — jinoyat oxiriga yetgan, tamom bo‘lmagan jinoyat qoidalari qo‘llanmaydi.", "s": "25"},
+        {"t": "A. mansabdorga berish uchun 5 mln so‘mni konvertga solib qo‘ydi, lekin uchrashuvga yetib bormay ushlandi.", "c": 0, "e": "JK 25-m. 1-q.: pulni tayyorlab qo‘yish — shart-sharoit yaratish; pora berish boshlanmasdan A.ga bog‘liq bo‘lmagan sabab bilan to‘xtagan.", "s": "25"}
+      ]
+    },
+    {
+      "title": "A. qanday javob beradi?",
+      "cats": ["Javobgarlikka tortilmaydi", "Amalda bajarilgan boshqa jinoyat uchun", "Tamom bo‘lmagan jinoyat uchun", "Tamom bo‘lgan jinoyat uchun"],
+      "cards": [
+        {"t": "A. B.ni urib jarohatlash uchun uning yo‘lini poyladi; B. kelganda, hech kim xalal bermasa-da, fikridan qaytib, uyiga ketdi.", "c": 0, "e": "JK 26-m. 1–2-q.: oxiriga yetkazish mumkinligini anglab to‘xtatish — ixtiyoriy qaytish; javobgarlik istisno qilinadi.", "s": "26"},
+        {"t": "A. B.ni o‘ldirish uchun qonunga xilof ravishda o‘qotar qurol sotib oldi, keyin o‘z xohishi bilan niyatidan voz kechdi.", "c": 1, "e": "JK 26-m. 3-q.: qaytgan shaxs amalda bajargan qilmishda boshqa jinoyat tarkibi bo‘lsa (qurolni qonunga xilof egallash), shu uchun javob beradi.", "s": "26"},
+        {"t": "A. o‘g‘rilik uchun begona uyga kirdi, lekin xonadon egasi qaytib kelgani uchun hech narsa olmay qochdi.", "c": 2, "e": "JK 26-m. 1-q.: to‘xtash A.ga bog‘liq bo‘lmagan sababdan — ixtiyoriy qaytish emas; JK 25-m. 2-q.: o‘g‘rilikka suiqasd.", "s": "26"},
+        {"t": "A. B.ning choyiga zahar qo‘shdi, keyin pushaymon bo‘lib, tez yordam chaqirdi, ammo B. baribir vafot etdi.", "c": 3, "e": "JK 26-m. 1-q.: ixtiyoriy qaytish uchun oqibatning oldi olinishi kerak; o‘lim yuz bergani uchun qasddan o‘ldirish tamom bo‘lgan.", "s": "26"},
+        {"t": "A. omborga o‘t qo‘yish uchun benzin sepib, gugurt chaqdi; olov chiqqach o‘zi o‘chirdi va hech narsa shikastlanmadi.", "c": 0, "e": "JK 26-m. 1–2-q.: jinoiy oqibat kelib chiqishining oldini o‘zi olgan — ixtiyoriy qaytish, javobgarlik istisno qilinadi.", "s": "26"}
+      ]
+    }
+  ],
+  "juft": [
+    {
+      "title": "Qoida ↔ JK normasi",
+      "pairs": [
+        ["Sharoit yaratilib, jinoyat boshlanmay to‘xtagan", "JK 25-m. 1-q."],
+        ["Jinoyat boshlanib, oxiriga yetkazilmagan", "JK 25-m. 2-q."],
+        ["Javob tamom jinoyat moddasi bo‘yicha hal qilinadi", "JK 25-m. 3-q."],
+        ["O‘z xohishi bilan to‘xtagan shaxs javob bermaydi", "JK 26-m. 2-q."]
+      ],
+      "e": "JK 25-m.: 1-q. tayyorgarlik, 2-q. suiqasd, 3-q. Maxsus qism moddasi bo‘yicha javobgarlik; JK 26-m. 2-q.: ixtiyoriy qaytish javobgarlikni istisno qiladi.",
+      "s": "25;26"
+    },
+    {
+      "title": "Sanksiyadagi eng ko‘p jazo ↔ suiqasd uchun eng ko‘p jazo (istisnolar yo‘q)",
+      "pairs": [
+        ["4 yil ozodlikdan mahrum qilish", "3 yil"],
+        ["8 yil ozodlikdan mahrum qilish", "6 yil"],
+        ["10 yil ozodlikdan mahrum qilish", "7 yil 6 oy"],
+        ["20 yil ozodlikdan mahrum qilish", "15 yil"]
+      ],
+      "e": "JK 58-m. 2-q.: tayyorgarlik va suiqasd uchun jazo Maxsus qism moddasidagi eng ko‘p jazoning 3/4 qismidan oshmaydi.",
+      "s": "58:2"
+    },
+    {
+      "title": "JK normasi ↔ mazmuni",
+      "pairs": [
+        ["JK 58-m. 1-q.", "Jinoiy niyat amalga oshish darajasi hisobga olinadi"],
+        ["JK 58-m. 2-q.", "Jazo eng ko‘p jazoning 3/4 qismidan oshmaydi"],
+        ["JK 58-m. 3-q.", "Umrbod ozodlikdan mahrum qilish tayinlanmaydi"],
+        ["JK 26-m. 3-q.", "Amalda bajarilgan boshqa jinoyat uchun javob"]
+      ],
+      "e": "JK 58-m. 1–3-q.: tamom bo‘lmagan jinoyat uchun jazo tayinlash qoidalari; JK 26-m. 3-q.: qaytgan shaxs boshqa jinoyat tarkibi bo‘lsa javob beradi.",
+      "s": "58;26"
+    }
+  ],
+  "duel": [
+    {"q": "A. B.ning uyiga o‘t qo‘ydi, lekin kuchli yomg‘ir olovni o‘chirdi va uyga zarar yetmadi. A.ning qilmishi qanday baholanadi?", "o": ["Jinoyat sodir etishga suiqasd", "Jinoyatga tayyorgarlik ko‘rish", "Jinoyatdan ixtiyoriy qaytish", "Tamom bo‘lgan jinoyat"], "c": 0, "e": "JK 25-m. 2-q.: o‘t qo‘yish bilan jinoyat boshlangan, A.ga bog‘liq bo‘lmagan sabab (yomg‘ir) tufayli oxiriga yetmagan — suiqasd.", "s": "25", "lvl": 1},
+    {"q": "A. B.ga o‘ldirish maqsadida zaharli ichimlik berdi. B. ichdi, ammo shifokorlar uni qutqarib qolishdi. A. nima uchun javob beradi?", "o": ["Qasddan o‘ldirishga suiqasd uchun", "Hech narsa uchun, ixtiyoriy qaytgan", "Qasddan o‘ldirishga tayyorgarlik uchun", "Tamom bo‘lgan qasddan o‘ldirish uchun"], "c": 0, "e": "JK 25-m. 2-q.: o‘lim A.ga bog‘liq bo‘lmagan sabab (shifokorlar) tufayli yuz bermagan — suiqasd. JK 26-m.: oqibatning oldini A. o‘zi olmagan.", "s": "25", "lvl": 2},
+    {"q": "A. o‘g‘rilik maqsadida B.ning cho‘ntagiga qo‘l soldi, lekin cho‘ntak bo‘sh chiqdi. A.ning qilmishi qanday baholanadi?", "o": ["O‘g‘rilikka suiqasd", "O‘g‘rilikka tayyorgarlik", "Jinoyat tarkibi yo‘q", "Tamom bo‘lgan o‘g‘rilik"], "c": 0, "e": "JK 25-m. 2-q.: o‘g‘rilik boshlangan, A.ga bog‘liq bo‘lmagan sabab (cho‘ntak bo‘sh) tufayli oxiriga yetmagan — suiqasd.", "s": "25", "lvl": 2},
+    {"q": "A. bankomatni buzish uchun gaz kesuvchi apparat sotib oldi, lekin bankomatga borishdan oldin ushlandi. Qilmish qaysi bosqichda?", "o": ["Jinoyatga tayyorgarlik ko‘rish", "Jinoyat sodir etishga suiqasd", "Jinoyatdan ixtiyoriy qaytish", "Tamom bo‘lgan jinoyat"], "c": 0, "e": "JK 25-m. 1-q.: vosita sotib olish — shart-sharoit yaratish; jinoyat boshlanmasdan A.ga bog‘liq bo‘lmagan sabab bilan to‘xtagan.", "s": "25", "lvl": 1},
+    {"q": "A. kassani o‘marish uchun do‘konga kirdi, lekin hech kim xalal bermasa-da, rejasidan qaytib, hech narsa olmay ketdi. A. qanday javob beradi?", "o": ["Javobgarlikka tortilmaydi", "O‘g‘rilikka suiqasd uchun javob beradi", "O‘g‘rilikka tayyorgarlik uchun javob beradi", "Yengillashtirilgan jazo bilan javob beradi"], "c": 0, "e": "JK 26-m. 1–2-q.: oxiriga yetkazish mumkinligini anglab to‘xtatgan — ixtiyoriy qaytish; javobgarlik istisno qilinadi.", "s": "", "lvl": 1},
+    {"q": "Sanksiya: 2 yildan 5 yilgacha ozodlikdan mahrum qilish. A. shu jinoyatga tayyorgarlik ko‘rdi, istisnolar yo‘q. Eng ko‘p muddat?", "o": ["3 yil 9 oy", "2 yil 6 oy", "3 yil 4 oy", "4 yil"], "c": 0, "e": "JK 58-m. 2-q.: jazo eng ko‘p jazoning 3/4 qismidan oshmaydi: 5 yil × 3/4 = 3 yil 9 oy.", "s": "58:2", "lvl": 2},
+    {"q": "Sanksiyada eng ko‘p jazo — 300 BHM jarima. A. shu jinoyatga suiqasd qildi, istisnolar yo‘q. Jarima eng ko‘pi bilan qancha?", "o": ["225 BHM", "150 BHM", "200 BHM", "250 BHM"], "c": 0, "e": "JK 58-m. 2-q.: jazo miqdori ham eng ko‘p jazoning 3/4 qismidan oshmaydi: 300 × 3/4 = 225 BHM.", "s": "58:2", "lvl": 2},
+    {"q": "Sanksiyada eng ko‘p jazo — 2 yil axloq tuzatish ishlari. A. shu jinoyatga suiqasd qildi, istisnolar yo‘q. Eng ko‘p muddat?", "o": ["1 yil 6 oy", "1 yil", "1 yil 4 oy", "1 yil 9 oy"], "c": 0, "e": "JK 58-m. 2-q.: jazo muddati eng ko‘p jazoning 3/4 qismidan oshmaydi: 24 oy × 3/4 = 18 oy.", "s": "58:2", "lvl": 2},
+    {"q": "Qaysi qilmish jinoyatga tayyorgarlik deb topilishi MUMKIN EMAS?", "o": ["Ehtiyotsiz jinoyat uchun sharoit yaratish", "Qasddan jinoyat uchun vosita topish", "Qasddan jinoyatni yashirishga sharoit yaratish", "Qasddan jinoyat uchun qurol tayyorlash"], "c": 0, "e": "JK 25-m. 1-q.: tayyorgarlik faqat qasddan qilinadigan jinoyatni sodir etish yoki yashirish uchun shart-sharoit yaratishda bo‘ladi.", "s": "25:1", "lvl": 1},
+    {"q": "Jinoyat sodir etishdan ixtiyoriy qaytish ta’rifida qaysi biri YO‘Q?", "o": ["Hokimiyat organlariga xabar qilish", "Davom ettirish mumkinligini anglash", "Boshlangan harakatlarni to‘xtatish", "Jinoiy oqibat oldini olish"], "c": 0, "e": "JK 26-m. 1-q.: harakatni oxiriga yetkazish mumkinligini anglab to‘xtatish yoki oqibat oldini olish; organlarga xabar qilish talab qilinmaydi.", "s": "26:1", "lvl": 2},
+    {"q": "Quyidagilardan qaysi biri o‘g‘rilikka suiqasd qilsa, jazosi eng ko‘p jazoning 3/4 qismi bilan cheklanadi?", "o": ["Oldin sudlanmagan shaxs", "O‘ta xavfli retsidivist", "Uyushgan guruh a’zosi", "Jinoiy uyushma a’zosi"], "c": 0, "e": "JK 58-m. 2-q. «a»: 3/4 qoidasi o‘ta xavfli retsidivistlar, uyushgan guruh va jinoiy uyushma a’zolariga qo‘llanmaydi.", "s": "58:2", "lvl": 2},
+    {"q": "Qaysi jinoyatga suiqasd uchun jazo eng ko‘p jazoning 3/4 qismi bilan CHEKLANADI?", "o": ["Og‘irlashtiruvchi holatlarsiz qasddan o‘ldirish", "Og‘irlashtiruvchi holatlarda qasddan o‘ldirish", "Tinchlik va xavfsizlikka qarshi jinoyat", "Radioaktiv materiallar kontrabandasi"], "c": 0, "e": "JK 58-m. 2-q. «b»: cheklov og‘irlashtiruvchi holatlarda qasddan o‘ldirish, tinchlik va xavfsizlikka qarshi jinoyat, radioaktiv material kontrabandasiga qo‘llanmaydi.", "s": "58:2", "lvl": 2},
+    {"q": "Tamom bo‘lmagan jinoyat uchun umrbod ozodlikdan mahrum qilish tayinlanmasligi JK’ning qaysi moddasida?", "o": ["58-modda", "57-modda", "59-modda", "25-modda"], "c": 0, "e": "JK 58-m. 3-q.: tamom bo‘lmagan jinoyatlar uchun umrbod ozodlikdan mahrum qilish tayinlanishi mumkin emas.", "s": "", "lvl": 1},
+    {"q": "Jinoyatdan qaytgan shaxs amalda bajargan boshqa jinoyat uchun javob berishi JK’ning qaysi moddasida?", "o": ["26-modda", "25-modda", "27-modda", "30-modda"], "c": 0, "e": "JK 26-m. 3-q.: qilmishda boshqa jinoyat tarkibining barcha alomatlari bo‘lsa, qaytgan shaxs shu Kodeks bo‘yicha javob beradi.", "s": "", "lvl": 2},
+    {"q": "Tamom bo‘lmagan jinoyatga jazo tayinlashda sud umumiy asoslardan tashqari qaysi holatni ham hisobga oladi?", "o": ["Jinoyat oxiriga yetmaganlik sabablarini", "Jabrlanuvchining oilaviy va moddiy ahvolini", "Tayyorgarlikka sarflangan mablag‘ miqdorini", "Tergov va sud davom etgan muddatni"], "c": 0, "e": "JK 58-m. 1-q.: sud jinoyatning og‘ir-yengilligini, niyat amalga oshish darajasini va jinoyat oxiriga yetmaganlik sabablarini hisobga oladi.", "s": "58:1", "lvl": 2}
+  ]
+}

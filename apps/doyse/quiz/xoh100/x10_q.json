@@ -1,0 +1,148 @@
+[
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "Kibermakon tushunchasiga quyidagilardan qaysi biri mos keladi?",
+  "o": [
+   "Tarmoqlar, bulut, OT/SCADA, IoT va qurilmalar majmui; ma’lumot chegarani kesib o‘tadi",
+   "Faqat davlat organlari foydalanadigan, internetdan uzilgan yopiq tarmoqlar",
+   "Davlat havo hududi ustidagi aloqa sun’iy yo‘ldoshlari va ularning orbitalari",
+   "Faqat ijtimoiy tarmoqlar, messenjerlar va ularning foydalanuvchilari"
+  ],
+  "c": 0,
+  "e": "Kibermakon — internet protokollari, aloqa tarmoqlari, bulut infratuzilmasi, OT/SCADA, IoT va yakuniy qurilmalar majmui; transchegaraviy tabiati qo‘llaniladigan huquq, yurisdiksiya va ijro masalalarini murakkablashtiradi.",
+  "s": "",
+  "l": 1
+ },
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "Kiberjinoyatchilik to‘g‘risidagi Budapesht konvensiyasi (2001) qaysi tashkilot doirasida qabul qilingan?",
+  "o": [
+   "Yevropa Kengashi",
+   "Yevropa Ittifoqi",
+   "NATO",
+   "BMT Bosh Assambleyasi"
+  ],
+  "c": 0,
+  "e": "Budapesht konvensiyasi Yevropa Kengashining 2001-yil 23-noyabrdagi shartnomasi; u Kengashga a’zo bo‘lmagan davlatlar uchun ham ochiq.",
+  "s": "",
+  "l": 1
+ },
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "B davlati A davlatidagi saylovlarda ovozlarni o‘zgartirish maqsadida saylov tizimiga kiberoperatsiya o‘tkazdi. Bu operatsiya qanday baholanishi mumkin?",
+  "o": [
+   "G‘ayriqonuniy aralashuv",
+   "Xalqaro huquqda taqiqlanmagan oddiy josuslik",
+   "O‘zini himoya qilishga asos bo‘luvchi qurolli hujum",
+   "Faqat A ning ichki ishi, xalqaro huquqqa aloqasiz"
+  ],
+  "c": 0,
+  "e": "Saylov, xavfsizlik siyosati kabi boshqa davlatning ichki vakolatiga («rezerv kompetensiyasi») majburiy ta’sir ko‘rsatuvchi kiberamallar g‘ayriqonuniy aralashuv hisoblanadi; oddiy josuslik esa xalqaro huquqda to‘g‘ridan-to‘g‘ri taqiqlanmagan.",
+  "s": "Tallinn qo‘llanmasi 2.0, 66-qoida",
+  "l": 2
+ },
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "Qurolli mojaro vaqtida qanday kiberoperatsiya «kiberhujum» hisoblanadi?",
+  "o": [
+   "Jarohat, o‘lim yoki obyektlar shikastlanishiga olib kelishi kutiladigan",
+   "Faqat dushman harbiy tarmog‘iga ruxsatsiz kirishni ko‘zlaydigan",
+   "Faqat hujum maqsadida, mudofaa maqsadisiz o‘tkaziladigan",
+   "Davlat organlari saytlariga ommaviy DDoS bilan bog‘liq"
+  ],
+  "c": 0,
+  "e": "Kiberhujum — hujum yoki mudofaa xususiyatidan qat’i nazar, odamlar jarohatlanishi yoki halok bo‘lishi, obyektlar shikastlanishi yoki yo‘q qilinishiga olib kelishi oqilona kutiladigan kiberoperatsiya.",
+  "s": "Tallinn qo‘llanmasi 2.0, 92-qoida",
+  "l": 2
+ },
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "Tallinn qo‘llanmasi 2.0 da kiberoperatsiya qaysi holatda kuch ishlatish deb baholanadi?",
+  "o": [
+   "Ko‘lami va oqibatlari kinetik kuch ishlatishga qiyoslansa",
+   "Zararli dastur davlat serverlari orqali tarqatilsa",
+   "Hujumni davlatning harbiy razvedka xodimlari uyushtirgan bo‘lsa",
+   "Hujum davlat saytlarini bir necha soatga to‘xtatsa"
+  ],
+  "c": 0,
+  "e": "Oqibatga yo‘naltirilgan (effects-based) yondashuv: kiberoperatsiya miqyosi va oqibatlari bo‘yicha an’anaviy kuch ishlatishga teng bo‘lsa, BMT Ustavining 2(4)-moddasi doirasiga tushadi; vazirlik saytini bir necha soatga o‘chirish bu darajaga yetmaydi.",
+  "s": "Tallinn qo‘llanmasi 2.0, 69-qoida",
+  "l": 2
+ },
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "Toshkentdagi bankka Sharqiy Osiyodagi serverdan kiberhujum uyushtirildi. O‘zbekiston bu holatda qaysi asosda yurisdiksiyaga ega bo‘ladi?",
+  "o": [
+   "Hududiy prinsip — «oqibat» asosida",
+   "Hududiy prinsip — «harakat» asosida",
+   "Faol shaxs (fuqarolik) prinsipi asosida",
+   "Universal yurisdiksiya prinsipi asosida"
+  ],
+  "c": 0,
+  "e": "Davlat o‘z hududida boshlangan yoki yakunlangan kiberfaoliyat ustidan yurisdiksiyaga ega: O‘zbekiston «oqibat», hujum boshlangan davlat esa «harakat» asosida (Tallinn 2.0, 8–9-qoidalar).",
+  "s": "Tallinn qo‘llanmasi 2.0, 9-qoida",
+  "l": 2
+ },
+ {
+  "t": "x10",
+  "k": "mc",
+  "q": "Kiberhujumga javoban o‘zini o‘zi himoya qilishda IP-manzil yoki zararli kod kabi texnik izlar qanday dalil hisoblanadi?",
+  "o": [
+   "Ishora bo‘ladi, lekin o‘z-o‘zidan yetarli emas",
+   "Atributsiya uchun yetarli va hal qiluvchi dalil",
+   "Faqat Xavfsizlik Kengashi tasdiqlasa yetarli",
+   "Xalqaro sudda dalil sifatida umuman olinmaydi"
+  ],
+  "c": 0,
+  "e": "Javob choralarining qonuniyligi uchun nisbatlash (attribution) markaziy shart va ishonchli dalillar zanjirini talab qiladi; texnik izlar faqat «ishora», chunki hujumchi boshqa davlat serverlarini «niqob» qilishi mumkin («Neft platformalari», 2003).",
+  "s": "",
+  "l": 3
+ },
+ {
+  "t": "x10",
+  "k": "tn",
+  "q": "Kiberhujumga javoban o‘zini o‘zi himoya qilish choralari faqat kiber vositalar bilan cheklanadi.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 1,
+  "e": "Javob choralari kiber vositalar bilan cheklanmaydi: zarur va mutanosib bo‘lsa, kiberhujumga an’anaviy harbiy javob ham qonuniy bo‘lishi mumkin.",
+  "s": "",
+  "l": 2
+ },
+ {
+  "t": "x10",
+  "k": "tn",
+  "q": "Sun’iy intellekt xalqaro huquqda mustaqil huquqiy shaxs sifatida tan olinadi va o‘z harakatlari uchun o‘zi javob beradi.",
+  "o": [
+   "To‘g‘ri",
+   "Noto‘g‘ri"
+  ],
+  "c": 1,
+  "e": "Sun’iy intellekt huquqiy shaxs emas; javobgarlik ishlab chiquvchi, operator, buyurtmachi va nazorat organlari o‘rtasida taqsimlanadi.",
+  "s": "",
+  "l": 1
+ },
+ {
+  "t": "x10",
+  "k": "kz",
+  "q": "A davlatidagi suv omborini boshqaruvchi tizimga B hududidagi xususiy xakerlar serverlaridan kiberhujum bo‘ldi, odamlar jarohatlandi. A bir hafta oldin B ni shu serverlardagi shubhali faollik haqida ogohlantirgan, B chora ko‘rmagan. B ning holati qanday baholanadi?",
+  "o": [
+   "B lozim darajadagi ehtiyotkorlik majburiyatini buzgan bo‘lishi mumkin",
+   "Xakerlar xususiy shaxs bo‘lgani uchun B hech qanday javob bermaydi",
+   "B ning harakatsizligi o‘z-o‘zidan B tomonidan qurolli hujumdir",
+   "B faqat IP-manzil isbotlangandagina javobgar bo‘ladi"
+  ],
+  "c": 0,
+  "e": "«Korfu bo‘g‘ozi» va Tallinn 2.0 ning 6-qoidasiga ko‘ra davlat o‘z hududidan boshqa davlatga hujum uyushtirilayotganini bilsa, uni to‘xtatish uchun oqilona choralar ko‘rishi shart.",
+  "s": "Tallinn qo‘llanmasi 2.0, 6-qoida",
+  "l": 3
+ }
+]

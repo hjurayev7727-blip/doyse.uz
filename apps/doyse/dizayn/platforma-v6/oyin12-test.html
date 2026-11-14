@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>oyin12 sinov</title>
+<link rel="stylesheet" href="../../site/platforma.css"><link rel="stylesheet" href="oyin12.css">
+<style>#bt{position:fixed;left:0;right:0;bottom:0;z-index:99;display:flex;flex-wrap:wrap;gap:4px;padding:6px;background:#000c}#bt button{padding:6px 9px;border-radius:8px;background:#E3BE6B;color:#000;font-size:12px;font-weight:800}.pl{bottom:90px}</style>
+</head><body>
+<div class="pl on" id="pl" style="--a:#E9B44C">
+ <div class="pt"><div class="sp"><small id="ptype"></small><b id="ptitle"></b></div><div class="score">Ball <b id="psc">0</b></div></div>
+ <div class="prog"><i id="pbar"></i></div>
+ <div class="stage"><div class="inner" id="pin"></div></div>
+</div>
+<div id="bt"></div>
+<script>
+/* bundle globallari stubi */
+var still=false,G=null,score=0,timer=null,start=0,miss=[],pin=document.getElementById('pin'),LAST=null;
+function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t}return a}
+function setScore(v){score=v;document.getElementById('psc').textContent=v}
+function bar(f){document.getElementById('pbar').style.width=(f*100)+'%'}
+var S={ok:function(){},no:function(){},flip:function(){},win:function(){}};function confetti(){}function flyCoin(){}
+var T={quiz:['Viktorina','#E9B44C','x'],tasnif:['Tasnif','#2BD4B4','x'],xotira:['Xotira','#A78BFA','x'],juft:['Juftlash','#F2786B'],gildirak:['G‘ildirak','#F472B6'],krossvord:['Krossvord','#A3E635']};
+var I={krossvord:'<svg></svg>'},IMG={quiz:'/oyin/quiz.webp',tasnif:'/oyin/tasnif.webp',xotira:'/oyin/xotira.webp',juft:'/oyin/juft.webp',xron:'/oyin/xron.webp',gildirak:'/oyin/gildirak.webp',krossvord:'/oyin/krossvord.webp'};
+function art(t){return '<img src="'+IMG[t]+'">'}
+function result(ok,total,extra){clearInterval(timer);document.onkeydown=null;bar(1);LAST={type:G.type,ok:ok,total:total,miss:miss.slice()};pin.textContent='';
+ var w=el('div','intro');w.appendChild(el('h2','',ok+' / '+total));w.appendChild(el('p','','Ball: '+score+' · xatolar: '+miss.length));
+ var ul=el('ul');miss.forEach(function(m){ul.appendChild(el('li','',m.q+' → '+m.a+(m.e?' ('+m.e+')':'')))});w.appendChild(ul);pin.appendChild(w);console.log('RESULT',JSON.stringify(LAST))}
+</script>
+<script>
+/* oyin12.js ni bundle'dagidek 'use strict' ichida yuklaymiz — yashirin global xatolarini ushlaydi */
+var D={
+ juft:{pairs:[['JK 97-modda','Qasddan odam o‘ldirish'],['JK 169-modda','O‘g‘rilik'],['JK 166-modda','Talonchilik'],['JK 168-modda','Firibgarlik'],['JK 165-modda','Tovlamachilik']]},
+ tf:{items:[{t:'Jinoiy javobgarlik umumiy holda 16 yoshdan boshlanadi.',c:1,e:'JK 17-modda.'},{t:'Zaruriy mudofaa — jinoyat hisoblanadi.',c:0,e:'JK 37-modda: jinoyat emas.'},{t:'Jarima — asosiy jazo turi.',c:1,e:'JK 43-modda.'}]},
+ tartib:{items:[{t:'Jinoyat ishini qo‘zg‘atish'},{t:'Dastlabki tergov'},{t:'Ishni sudga yuborish'},{t:'Sud muhokamasi'},{t:'Hukm chiqarish'}]},
+ bosh:{items:[{q:'Javobgarlik umumiy holda ___ yoshdan boshlanadi.',o:['16','14','18','13'],c:0,e:'JK 17-modda.'},{q:'O‘g‘rilik — o‘zganing mulkini ___ talon-toroj qilish.',o:['yashirin','ochiqdan-ochiq','aldov yo‘li bilan'],c:0,e:'JK 169-modda.'}]},
+ gildirak:{items:[{q:'Firibgarlik qaysi moddada?',o:['168','169','166','165'],c:0,e:'JK 168.'},{q:'Bosqinchilik qaysi moddada?',o:['164','166','167','169'],c:0,e:'JK 164.'},{q:'Talonchilik qaysi moddada?',o:['166','168','164','97'],c:0,e:'JK 166.'}]},
+ anagram:{items:[{w:'jinoyat',h:'Ijtimoiy xavfli qilmish'},{w:'og‘ir',h:'Jinoyat toifasi: … jinoyat'},{w:'ma’naviy',h:'… zarar (moddiy emas)'}]},
+ kross:{items:[{w:'jarima',h:'Pul undirish jazosi'},{w:'qasd',h:'Aybning bir shakli'},{w:'sud',h:'Odil sudlovni amalga oshiruvchi organ'},{w:'hukm',h:'Sudning yakuniy qarori'},{w:'ozodlik',h:'… dan mahrum qilish'},{w:'g‘arazli',h:'… maqsad (manfaatparastlik)'}]},
+ soz:{items:[{w:'jarima',h:'Pul jazosi'},{w:'qasd',h:'Ayb shakli'},{w:'sud'},{w:'hukm'},{w:'ehtiyotsizlik'.slice(0,10)},{w:'og‘irlik'}]},
+ millioner:{items:[ /* namuna: ekspert tekshiradi */
+  {q:'O‘g‘rilik JKning qaysi moddasida?',o:['169','166','168','164'],c:0,e:'O‘g‘rilik — o‘zganing mulkini yashirin talon-toroj qilish.',s:'JK 169-modda'},
+  {q:'Jinoiy javobgarlik umumiy holda necha yoshdan?',o:['14','16','18','13'],c:1,e:'Umumiy yosh — 16.',s:'JK 17-modda'},
+  {q:'Qasddan odam o‘ldirish qaysi moddada?',o:['97','98','104','105'],c:0,e:'',s:'JK 97-modda'},
+  {q:'O‘zganing mulkini ochiqdan-ochiq talon-toroj qilish — bu…',o:['O‘g‘rilik','Talonchilik','Firibgarlik','Tovlamachilik'],c:1,e:'Talonchilik — ochiq, o‘g‘rilik — yashirin.',s:'JK 166-modda'},
+  {q:'Aldash yoki ishonchni suiiste’mol qilish yo‘li bilan mulkni egallash — bu…',o:['Firibgarlik','Talonchilik','O‘g‘rilik','Bosqinchilik'],c:0,e:'',s:'JK 168-modda'},
+  {q:'Aybning shakllari qaysilar?',o:['Qasd va ehtiyotsizlik','Qasd va motiv','Maqsad va motiv','Ehtiyotsizlik va beparvolik'],c:0,e:'Ehtiyotsizlik — o‘z navbatida o‘z-o‘ziga ishonish va beparvolik.',s:'JK 20-modda'},
+  {q:'Jinoyatlar ijtimoiy xavfiga ko‘ra nechta toifaga bo‘linadi?',o:['3','4','5','2'],c:1,e:'Xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan, og‘ir, o‘ta og‘ir.',s:'JK 15-modda'},
+  {q:'Hayot yoki sog‘liq uchun xavfli zo‘rlik bilan mulkka hujum qilish — bu…',o:['Talonchilik','Bosqinchilik','Tovlamachilik','O‘g‘rilik'],c:1,e:'',s:'JK 164-modda'},
+  {q:'Zaruriy mudofaa holatida zarar yetkazish…',o:['jinoyat hisoblanmaydi','yengillashtiruvchi holat','har doim jinoyat','faqat sud qaroriga bog‘liq'],c:0,e:'Chegarasidan chiqilmagan bo‘lsa.',s:'JK 37-modda'},
+  {q:'Jinoyat tarkibining elementlari nechta?',o:['2','3','4','5'],c:2,e:'Obyekt, obyektiv tomon, subyekt, subyektiv tomon.'},
+  {q:'Mulkni yoki huquqni talab qilib, zo‘rlik ishlatish yoki sir oshkor qilish bilan qo‘rqitish — bu…',o:['Tovlamachilik','Firibgarlik','Talonchilik','Bosqinchilik'],c:0,e:'',s:'JK 165-modda'},
+  {q:'Qasddan odam o‘ldirish (og‘irlashtiruvchi holatlarda) uchun javobgarlik necha yoshdan?',o:['16','14','13','12'],c:2,e:'Istisno: JK 17-moddada sanab o‘tilgan.',s:'JK 17-modda'},
+  {q:'Ilgari qasddan jinoyat uchun sudlangan shaxsning yana qasddan jinoyat sodir etishi…',o:['Takroriylik','Retsidiv','Jinoyatlar majmui','Ishtirokchilik'],c:1,e:'Sudlanganlik tugallanmagan bo‘lishi shart.'},
+  {q:'Oxirgi zarurat holatida yetkazilgan zarar qanday bo‘lishi kerak?',o:['Oldi olingan zarardan kam','Unga teng','Undan ko‘p bo‘lishi mumkin','Ahamiyati yo‘q'],c:0,e:'Teng yoki ko‘p bo‘lsa — chegaradan chiqish.',s:'JK 38-modda'},
+  {q:'Jinoyat sodir etishga bevosita qatnashmay, uni tashkil etgan va boshqargan shaxs…',o:['Bajaruvchi','Dalolatchi','Tashkilotchi','Yordamchi'],c:2,e:'Ishtirokchilar turlari: bajaruvchi, tashkilotchi, dalolatchi, yordamchi.'}]},
+ norma:{items:[ /* namuna: matn lex.uz bilan solishtirilmagan */
+  {q:'Jinoyat sodir etguniga qadar [o‘n olti] yoshga to‘lgan [aqli raso] jismoniy shaxslar jinoiy javobgarlikka tortiladi.',o:['o‘n to‘rt','o‘n sakkiz','muomalaga layoqatli'],s:'JK 17-modda',e:'Ayrim jinoyatlar uchun — 13 va 14 yoshdan.'},
+  {q:'O‘zganing mulkini [yashirin] ravishda talon-toroj qilish, ya’ni [o‘g‘rilik] …',o:['ochiqdan-ochiq','talonchilik'],s:'JK 169-modda',e:''},
+  {q:'Aybning shakllari: [qasd] va [ehtiyotsizlik].',o:['motiv','maqsad'],s:'JK 20-modda',e:''}]},
+ katak:{items:[
+  {q:'O‘g‘rilik qaysi moddada?',o:['169','166','168','164'],c:0,e:''},{q:'Jinoiy javobgarlik yoshi?',o:['14','16','18','13'],c:1,e:'JK 17'},
+  {q:'Aybning shakllari soni?',o:['2','3','4','1'],c:0,e:'Qasd va ehtiyotsizlik'},{q:'Talonchilik — mulkni … talon-toroj qilish',o:['yashirin','ochiqdan-ochiq','aldov bilan','zo‘rlik bilan'],c:1,e:'JK 166'},
+  {q:'Jinoyatlar toifalari soni?',o:['3','4','5','2'],c:1,e:'JK 15'},{q:'Firibgarlik qaysi moddada?',o:['168','165','169','167'],c:0,e:''},
+  {q:'Zaruriy mudofaa qaysi moddada?',o:['36','37','38','39'],c:1,e:''},{q:'Qasddan odam o‘ldirish qaysi moddada?',o:['97','98','99','104'],c:0,e:''}]},
+ quti:{items:[
+  {q:'A do‘kondan telefonni hech kimga sezdirmay olib chiqdi. Qilmish qanday baholanadi?',o:['O‘g‘rilik','Talonchilik','Firibgarlik','Bosqinchilik'],c:0,e:'Yashirin — o‘g‘rilik (JK 169).'},
+  {q:'B ko‘chada sumkani yulqib olib qochdi. Jabrlanuvchi buni ko‘rdi.',o:['O‘g‘rilik','Talonchilik','Bosqinchilik','Tovlamachilik'],c:1,e:'Ochiqdan-ochiq — talonchilik (JK 166).'},
+  {q:'V pichoq ko‘rsatib, hayot uchun xavfli zo‘rlik bilan qo‘rqitib pul talab qildi va oldi.',o:['Talonchilik','Bosqinchilik','Tovlamachilik','O‘g‘rilik'],c:1,e:'JK 164.'},
+  {q:'G soxta ijara shartnomasi bilan oldindan to‘lov olib, yo‘qoldi.',o:['Firibgarlik','O‘g‘rilik','Talonchilik','Tovlamachilik'],c:0,e:'Aldov — firibgarlik (JK 168).'},
+  {q:'D sirini oshkor qilish bilan qo‘rqitib, qo‘shnisidan pul talab qildi.',o:['Tovlamachilik','Firibgarlik','Bosqinchilik','Talonchilik'],c:0,e:'JK 165.'},
+  {q:'15 yoshli E o‘g‘rilik qildi. Jinoiy javobgarlik bormi?',o:['Ha','Yo‘q — 16 yoshdan','Faqat ma’muriy','Ota-onasi javob beradi'],c:1,e:'O‘g‘rilik uchun umumiy yosh — 16 (JK 17). Tekshiring: 14 yoshdan javobgarlik ro‘yxati.'}]},
+ omad:{items:[{t:'1-bob: Umumiy qoidalar'},{t:'Jinoyat tushunchasi'},{t:'Ayb'},{t:'Ishtirokchilik'},{t:'Zaruriy mudofaa'},{t:'Jazo turlari'},{t:'Aziza'},{t:'Bekzod'}]},
+ bahs:{items:[
+  {q:'Kechasi uyiga kirgan qurolsiz o‘g‘rini egasi otib o‘ldirdi. Bu zaruriy mudofaa chegarasida bo‘ldimi?',o:['Ha, chegarada','Yo‘q, chegaradan chiqilgan','Holatga bog‘liq'],c:2,e:'Tajovuz xarakteri va xavfi, vaziyat baholanadi (JK 37). Sud amaliyoti bilan tekshiring.'}]},
+ guruh:{cats:['Shaxsga qarshi','Mulkka qarshi'],items:[{t:'Qasddan odam o‘ldirish',c:0},{t:'O‘g‘rilik',c:1},{t:'Tuhmat',c:0,e:'JK 139'},{t:'Firibgarlik',c:1},{t:'Haqorat',c:0},{t:'Talonchilik',c:1}]}};
+fetch('oyin12.js?'+Date.now()).then(function(r){return r.text()}).then(function(src){
+ var X=new Function('"use strict";'+src+';return {PLAYERS:PLAYERS,PCOUNT:PCOUNT,p12tok:p12tok,p12layout:p12layout}')();window.X=X;
+ Object.keys(D).forEach(function(k){var b=el('button','',k+' ('+X.PCOUNT(Object.assign({type:k},D[k]))+')');b.onclick=function(){launch(k)};document.getElementById('bt').appendChild(b)});
+ window.launch=function(k){clearInterval(timer);G=Object.assign({type:k,title:T[k][0]+' — JK namunasi',id:'t-'+k,fan:'jh'},JSON.parse(JSON.stringify(D[k])));miss=[];setScore(0);bar(0);document.getElementById('pl').style.setProperty('--a',T[k][1]);document.getElementById('ptype').textContent=T[k][0];document.getElementById('ptitle').textContent=G.title;start=Date.now();X.PLAYERS[k]()};
+ console.log('READY',Object.keys(X.PLAYERS).join(','));
+}).catch(function(e){console.error('LOAD',e&&e.stack||e)});
+</script>
+</body></html>

@@ -1,0 +1,360 @@
+{
+ "mission": "m06",
+ "q": {
+  "m06a_0": {
+   "t": "Had B.S. (born 20.01.2010) written \"NurLoader\" on 25.01.2026 instead of 12.01.2026, he could, by age, have been held liable under Art. 278⁶.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. Art. 278⁶ is not in the lists of CC Art. 17(2) (14) or part 3 (18, 2026 version), so the general age of 16 applies (CC Art. 17(1)). B.S. turned 16 on 20.01.2026: on 25.01.2026 he would have been 16. On the actual date, 12.01.2026, he was 15."
+  },
+  "m06a_1": {
+   "t": "As a general rule, persons who had reached the age of [[fourteen]] before committing the crime, being [[sane]] [[natural]] persons, are held [[liable]].",
+   "iz": "Wrong fragment: \"fourteen\". CC Art. 17(1): the general rule is sane natural persons who have reached SIXTEEN. Fourteen applies only to the articles listed in Art. 17(2)."
+  },
+  "m06a_2": {
+   "t": "B.S. deleted the server logs on 03.02.2026; since he was still 15 at that time, he is not liable under Art. 278⁴.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. B.S. was born on 20.01.2010, so he turned 16 on 20.01.2026; on 03.02.2026 he was 16. Under CC Art. 17(1), age 16 is sufficient for Art. 278⁴."
+  },
+  "m06a_3": {
+   "t": "B.S. was born on 20.01.2010: on 12.01.2026 he was [[15]], and on 03.02.2026 he was [[17]]; therefore he is [[liable]] under Art. 278⁴ and [[not liable]] under Art. 278⁶.",
+   "iz": "Wrong fragment: \"17\". On 03.02.2026 B.S. was 16 (he reached that age on 20.01.2026). Age 16 is sufficient for Art. 278⁴; there is no liability under Art. 278⁶ for a program written at 15 (CC Art. 17(1), (2))."
+  },
+  "m06a_4": {
+   "t": "Criminal liability for theft (Art. 169) applies to persons who had reached the age of fourteen before committing the crime.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. The list in CC Art. 17(2) includes \"Articles 164–166, 169\": liability from fourteen. Therefore, even though B.S. handed over the program at 15, age is no bar under Art. 169."
+  },
+  "m06a_5": {
+   "t": "Under Art. 17(3), liability for the crimes in Articles [[205–210]] and [[279–302]] starts at [[eighteen]], and for those listed in Art. 17 [[part 4]] it starts at fourteen.",
+   "iz": "Wrong fragment: \"part 4\". The list of liability from fourteen is in CC Art. 17(2); Art. 17(4) concerns the specific features of the liability of minors (Section Six). Articles 205–210 and 279–302 are in the current list of Art. 17(3) (2026 version)."
+  },
+  "m06a_6": {
+   "t": "Liability for legalisation of proceeds of criminal activity (Art. 243) starts at eighteen.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "False. Art. 243 is not in the list of CC Art. 17(3) (eighteen; 2026 version), nor in the list of part 2 (fourteen), so the general rule applies: sixteen (CC Art. 17(1))."
+  },
+  "m06a_7": {
+   "t": "When B.S. deleted the logs on 03.02.2026 he was a [[minor]], therefore [[additional]] punishments [[may]] be imposed on him, while the principal punishments are listed in [[Art. 81]].",
+   "iz": "Wrong fragment: \"may\". CC Art. 81(2): additional punishments may NOT be imposed on persons who committed a crime before turning eighteen. CC Art. 17(4) requires applying the specific features of Section Six to minors."
+  },
+  "m06a_8": {
+   "t": "B.S. (born on 20.01.2010) deleted the logs on 03.02.2026. When he is sentenced under Art. 278⁴, the specific features of Section Six of the General Part are also taken into account.",
+   "o": [
+    "True",
+    "False"
+   ],
+   "iz": "True. On 03.02.2026 B.S. was 16, i.e. under 18. CC Art. 17(4): persons who committed a crime before turning eighteen are liable under the general rules and taking into account the features of Section Six (\"Specific features of the liability of minors\", from CC Art. 81)."
+  },
+  "m06a_9": {
+   "t": "B.S. knew the program was given to SOYA for [[covert theft of money]]; [[Art. 169]] is in the list of Art. 17 [[part 2]], so liability under this article starts at [[sixteen]].",
+   "iz": "Wrong fragment: \"sixteen\". Art. 169 is in the list of CC Art. 17(2): liability starts at FOURTEEN. m06e1: B.S. knew the program was given for Art. 169."
+  },
+  "m06b_0": {
+   "t": "B.S. was born on 20.01.2010. He wrote the malicious program \"NurLoader\" on 12.01.2026 and gave it to SOYA (Art. 278⁶). Is B.S., in terms of age, liable under Art. 278⁶?",
+   "o": [
+    "Liable: Art. 278⁶ is in the Art. 17(2) list, from fourteen",
+    "Liable: the program was used on 03.02, when he was 16",
+    "Not liable: the program was written at 15, Art. 278⁶ applies from 16",
+    "Not liable: liability under Art. 278⁶ starts at eighteen"
+   ],
+   "iz": "On 12.01.2026 B.S. was 15. CC Art. 17(1): the general age is 16; Art. 278⁶ is in neither the Art. 17(2) list (14) nor the part 3 list (18). The fact that others used the program later does not change the time of B.S.'s own act."
+  },
+  "m06b_1": {
+   "t": "Examination (m06e2): R.X. has no chronic mental illness; at the time of the incident he understood the significance of his actions, but due to a 2024 contusion he could not fully control them. What legal consequence follows?",
+   "o": [
+    "Insane: not held liable, only treated",
+    "Sane, liable; the court may order treatment alongside punishment",
+    "Sane, liable; medical coercion applies only instead of punishment",
+    "Sane, liable; the mental disorder is disregarded"
+   ],
+   "iz": "CC Art. 18¹: a sane person who, due to a mental disorder, could not fully control his actions is held liable; the court may impose compulsory medical measures alongside punishment (Art. 18¹(2), CC Art. 96). Insanity (CC Art. 18(2)) requires a complete absence of the capacity to control."
+  },
+  "m06b_2": {
+   "t": "B.S. was born on 20.01.2010 and on 03.02.2026 at 03:40 deleted the NurPay logs (Art. 278⁴). What was his age at that moment and what legal consequence follows from it?",
+   "o": [
+    "16 years: a minor, Section Six applies",
+    "16 years: an adult, only the general rules apply",
+    "15 years: liable only for articles in the Art. 17(2) list",
+    "17 years: a minor, punishment is left solely to the court"
+   ],
+   "iz": "B.S. turned 16 on 20.01.2026, so on 03.02.2026 he was 16 and a minor. CC Art. 17(4): persons who committed a crime before turning 18 are held liable taking into account the general rules and the specific features of Section Six."
+  },
+  "m06b_3": {
+   "t": "m06e1: B.S. knew the program was given to SOYA for covert theft of money (Art. 169); the program was handed over on 12.01.2026, when B.S. was 15. Is age a bar to B.S.'s liability under Art. 169?",
+   "o": [
+    "A bar: he was under 16, the general rule of Art. 17(1) applies",
+    "A bar: liability for Art. 169(3)(b) starts at eighteen",
+    "Not a bar: Art. 169 is in Art. 17(2), liability from fourteen",
+    "Not a bar: age is determined as of the date of the judgment"
+   ],
+   "iz": "The list in CC Art. 17(2) includes Art. 169: liability from fourteen; age 15 is no bar. Art. 169 is not in the Art. 17(3) list (18); the age must be reached before committing the crime (CC Art. 17(1)), not by the date of the judgment."
+  },
+  "m06b_4": {
+   "t": "Several articles are under consideration in the NurPay case. Had B.S. (16 on 03.02.2026) committed an act provided for in one of the following articles, under which one could he not be a subject because of his age?",
+   "o": [
+    "Art. 169: covert theft of property",
+    "Art. 243: legalisation of proceeds",
+    "Art. 278⁴: modification of computer information",
+    "Art. 205: abuse of official authority"
+   ],
+   "iz": "CC Art. 17(3) (2026 version): liability for Articles 205–210 starts at eighteen. Art. 169 from fourteen (Art. 17(2)); Art. 243 and Art. 278⁴ from the general age of sixteen (Art. 17(1))."
+  },
+  "m06b_5": {
+   "t": "R.X.'s examination (m06e2) contains several details. Which one is the decisive ground for assessing him not as insane but as a person with diminished responsibility?",
+   "o": [
+    "That he has no chronic mental illness at all",
+    "That he was able to understand the significance of his actions",
+    "That the examination recorded a mental disorder",
+    "That he understood but could not fully control his actions"
+   ],
+   "iz": "CC Art. 18¹: a sane person unable to FULLY understand the significance of his actions or control them. CC Art. 18(2): a person who could not understand OR could not control is insane, so understanding alone is not decisive; a mental disorder features in both articles; a temporary disorder may also lead to insanity, so the absence of a chronic illness is not a criterion."
+  },
+  "m06b_6": {
+   "t": "Suppose R.X. was sentenced to imprisonment and the court imposed a compulsory medical measure alongside the punishment. Which type applies?",
+   "o": [
+    "Art. 93(a): compulsory outpatient observation at a dispensary",
+    "Art. 93(e): outpatient observation in a penal institution",
+    "Art. 93(d): treatment in a psychiatric hospital with enhanced observation",
+    "Art. 93(b): treatment in a psychiatric institution with ordinary observation"
+   ],
+   "iz": "CC Art. 94, last part: compulsory outpatient observation in the medical and preventive units of penal institutions (CC Art. 93(e)) is imposed on persons with a mental disorder that does not exclude sanity. Points (a), (b), (d) are mainly for insane persons."
+  },
+  "m06b_7": {
+   "t": "P.O. is a citizen of the Russian Federation, aged 36, living in Almaty. Which set of features is necessary and sufficient to find him a subject of the crime under Art. 169 (theft)?",
+   "o": [
+    "Natural person, sane, has reached fourteen",
+    "Natural person, sane, citizen of Uzbekistan",
+    "Natural person, sane, has reached sixteen",
+    "Natural or legal person, has reached eighteen"
+   ],
+   "iz": "CC Art. 17: the subject is a sane natural person; the age for Art. 169 is fourteen (Art. 17(2)). Citizenship is not a feature of the subject: it concerns the operation of the law in space (CC Art. 11–12); a legal person is not a subject under the CC."
+  },
+  "m06c_0": {
+   "t": "J.E. had 1.4 per mille of alcohol in his blood, said \"I had been drinking, but I remember everything\", and was found sane; R.X., due to a contusion, could not fully control his actions. Which conclusions are correct? (2 or 3)",
+   "o": [
+    "Intoxication does not release J.E. from liability",
+    "J.E. with 1.4 per mille is found insane",
+    "R.X. is released from liability under Art. 18¹",
+    "R.X.'s condition does not exclude sanity",
+    "Saying \"I remember everything\" excludes intoxication"
+   ],
+   "iz": "CC Art. 19 (2026 version): a person who committed a crime while intoxicated is not released from liability, and this condition is not a ground for finding him insane. CC Art. 18¹: a sane person unable to fully control his actions is held liable. Retaining memory does not negate intoxication: 1.4 per mille is recorded in a medical report."
+  },
+  "m06c_1": {
+   "t": "B.S. was born on 20.01.2010: on 12.01.2026 he wrote \"NurLoader\" (Art. 278⁶), on 03.02.2026 he deleted the logs (Art. 278⁴), and he knew the program was given for Art. 169. Which age-related conclusions are correct? (2 or 3)",
+   "o": [
+    "On 03.02.2026 he is considered an adult",
+    "Age is no bar under Art. 278⁴ for the logs",
+    "Involvement in Art. 169 requires age 16",
+    "Not liable under Art. 278⁶ for the program",
+    "Art. 278⁴ is in Art. 17(2), so from 14"
+   ],
+   "iz": "On 03.02.2026 B.S. was 16: sufficient for Art. 278⁴ (CC Art. 17(1)), but he is a minor (Art. 17(4)). On 12.01.2026 he was 15: not a subject under Art. 278⁶. Art. 169 from 14 (Art. 17(2)); Art. 278⁴ is not in that list."
+  },
+  "m06c_2": {
+   "t": "The court is taking into account examination m06e2 regarding R.X. (sane, could not fully control his actions due to a contusion). Which conclusions are correct? (2 or 3)",
+   "o": [
+    "Imposing compulsory medical measures is mandatory",
+    "R.X. is sane and is held liable",
+    "Treatment may be imposed together with punishment",
+    "Because of the contusion R.X. is found insane",
+    "R.X. is given only treatment instead of punishment"
+   ],
+   "iz": "CC Art. 18¹(1): a sane person is held liable; part 2 and CC Art. 96(1): where there is a medical report, the court MAY impose compulsory medical measures ALONGSIDE punishment; this is neither mandatory nor instead of punishment."
+  },
+  "m06c_3": {
+   "t": "B.S. was born on 20.01.2010 and wrote \"NurLoader\" on 12.01.2026. How many days were there from that date to the day he reaches the age of liability under Art. 278⁶? (number only)",
+   "iz": "The age for Art. 278⁶ is sixteen (CC Art. 17(1); it is not in the lists of parts 2 and 3). The birthday on which B.S. turns 16 is 20.01.2026; from 12.01 to 20.01 is 8 days. The act was committed before he reached this age, so there is no liability.",
+   "u": "days"
+  },
+  "m06c_4": {
+   "t": "B.S. was born on 20.01.2010. Suppose that on 25.01.2026, accepting Sh.A.'s proposal, he drew his underage college classmates into committing a crime (Art. 127). In which year at the earliest would the act have had to be committed for B.S. to be liable under this article? (number only)",
+   "iz": "CC Art. 17(3) (2026 version): for the crime under Art. 127, persons who had reached eighteen before committing the crime are liable. B.S. turns 18 on 20.01.2028, so the earliest is 2028. On 25.01.2026 he is 16: although the general age (Art. 17(1)) is sufficient, he is not a subject under Art. 127.",
+   "u": "year"
+  },
+  "m06c_5": {
+   "t": "Which piece of evidence resolves the question of R.X.'s mental state and sanity at the time of the act?",
+   "iz": "m06e2, forensic psychiatric examination: \"sane, mental disorder (does not exclude sanity)\", CC Art. 18¹. m04e3 is R.X.'s injury, m05e2 his testimony, m06e1 B.S.'s certificate."
+  },
+  "m06c_6": {
+   "t": "Which piece of evidence gives the information (date of birth) needed to determine B.S.'s age when the program was written and the logs were deleted?",
+   "iz": "m06e1, birth certificate: 20.01.2010; it also contains the dates of the acts (12.01.2026 and 03.02.2026), allowing the age to be determined under CC Art. 17(1), (2). m02e2 is only citizenship, m05e1 correspondence, m06e3 J.E.'s intoxication."
+  },
+  "m06c_7": {
+   "t": "J.E. (sane) was intoxicated at 1.4 per mille at the time of the incident. If he is found liable for any crime, how is his intoxication assessed when imposing punishment?",
+   "o": [
+    "Aggravating at the court's discretion: Art. 56",
+    "Mitigating circumstance: under Art. 55",
+    "Fully excludes liability: under Art. 19",
+    "Always a mandatory aggravating circumstance"
+   ],
+   "iz": "CC Art. 56(1)(n) (2026 version): committing a crime while intoxicated is an aggravating circumstance; Art. 56(2): the court, taking into account the nature of the crime, may decide not to treat it as aggravating. CC Art. 19 (2026 version): intoxication does not release from liability; Art. 55 does not mention intoxication."
+  },
+  "m06d_0": {
+   "t": "U.Q. (19): on 03.02.2026 at 02:05 saw the alert and stayed silent; 01.02–05.02.2026 in an acute psychotic state, unable to understand",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "Insane at the time of the act: not held liable (CC Art. 18(2)); his recovery from 06.02 is irrelevant.",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_1": {
+   "t": "B.S.: wrote the \"NurLoader\" program on 12.01.2026, at age 15 (Art. 278⁶)",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "Art. 278⁶ requires age 16 (CC Art. 17(1)); it is not in the Art. 17(2) list.",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_2": {
+   "t": "Suppose B.S. deleted the server logs not on 03.02.2026 but on 12.01.2026 (at 15) (Art. 278⁴)",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "Art. 278⁴: the general age of 16 (CC Art. 17(1)); at 15 he is not a subject.",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_3": {
+   "t": "B.S.: deleted the server logs on 03.02.2026, at age 16 (Art. 278⁴)",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "Age 16 is sufficient (CC Art. 17(1)), but he is under 18: Art. 17(4) and the specific features of Section Six.",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_4": {
+   "t": "B.S.: at 15 gave the program to SOYA knowing it was given for covert theft of money (Art. 169)",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "Art. 169: from fourteen (CC Art. 17(2)); under 18, so a minor (Art. 17(4)).",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_5": {
+   "t": "R.X. (31): sane, but due to a contusion could not fully control his actions",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "CC Art. 18¹: liable; the court may impose compulsory medical measures alongside punishment.",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_6": {
+   "t": "J.E. (42): 1.4 per mille of alcohol in his blood, found sane",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "CC Art. 19 (2026 version): intoxication does not release from liability and is not a ground for insanity, so he is liable on general grounds.",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06d_7": {
+   "t": "Suppose U.Q. saw the same alert on 06.02.2026, after his recovery, and stayed silent",
+   "o": [
+    "Not held liable",
+    "Liable: as a minor",
+    "Liable: with the Art. 18¹ feature",
+    "Liable: on general grounds"
+   ],
+   "iz": "Recovered from 06.02: sane at the time of the act, aged 19, so a subject on general grounds (CC Art. 17(1), CC Art. 18(1)).",
+   "ttl": "Sort by features of the subject (age, sanity)"
+  },
+  "m06z_0": {
+   "t": "Junior admin U.Q. (19) saw a \"red\" alert on the screen on 03.02.2026 at 02:05 but, although the instructions required it, told no one. Examination: from 01.02.2026 to 05.02.2026, in an acute psychotic state, he could not understand the significance of his actions; he recovered from 06.02.2026. How is the issue resolved?",
+   "o": [
+    "Liable: aged 19, fully meets the age requirement of Art. 17(1)",
+    "Liable: recovered from 06.02, sane at the time of judgment",
+    "Liable, but under Art. 18¹ treated alongside punishment",
+    "Not liable: insane at the time of the act, Art. 18(2)"
+   ],
+   "iz": "Sanity is determined with reference to the time the act was committed (CC Art. 18(1), (2)): on 03.02 U.Q. could not understand, so he is not held liable; if he is dangerous to society, the court may impose compulsory medical measures (Art. 18(3), CC Art. 92). Art. 18¹ concerns only a partial disorder (inability to understand fully)."
+  },
+  "m06z_1": {
+   "t": "All evidence (m06e1–m06e4): B.S. was born on 20.01.2010, wrote the program on 12.01.2026, deleted the logs on 03.02.2026; R.X. is sane but could not fully control his actions due to a contusion; J.E. had 1.4 per mille and is sane; U.Q. was insane at the time of the act. Which conclusions are correct? (2 or 3)",
+   "o": [
+    "B.S. is not a subject of the crime under Art. 278⁶",
+    "R.X. is liable, and the rules of Art. 18¹ apply to him",
+    "J.E. is found insane because of intoxication",
+    "U.Q. is not held liable under Art. 18(2)",
+    "Under Art. 278⁴ B.S. had not reached 16"
+   ],
+   "iz": "B.S.: on 12.01.2026 aged 15, not a subject under Art. 278⁶; on 03.02.2026 aged 16, sufficient for Art. 278⁴ (CC Art. 17(1)). R.X.: CC Art. 18¹; U.Q.: CC Art. 18(2); J.E.: CC Art. 19 (2026 version), intoxication is not a ground for insanity."
+  },
+  "m06z_2": {
+   "t": "B.S., aged 16, deleted the NurPay logs on 03.02.2026. The sanction of Art. 278⁴(1) provides a fine of up to one hundred times the BCA. If the court imposes a fine on him, what is the maximum fine, as a multiple of the BCA, under the special rule for minors? (number only)",
+   "iz": "B.S. is a minor (CC Art. 17(4)), so Section Six applies: CC Art. 82(1): a fine from two to twenty times the BCA. Therefore, instead of the 100 BCA limit in Art. 278⁴, the maximum is 20 BCA.",
+   "u": "times the BCA"
+  },
+  "m06z_3": {
+   "t": "There are three episodes concerning B.S. (born 20.01.2010): (1) 12.01.2026, creating \"NurLoader\" (Art. 278⁶); (2) 12.01.2026, giving the program to SOYA knowing it would be used for covert theft of money (Art. 169); (3) 03.02.2026, deleting the logs (Art. 278⁴). In terms of age, in which episodes can B.S. be a subject?",
+   "o": [
+    "(1), (2) and (3): all of them",
+    "Only (3): the episode after turning 16",
+    "(2) and (3), but not (1)",
+    "(1) and (3), but not (2)"
+   ],
+   "iz": "(1) at 15, Art. 278⁶ applies from 16 (CC Art. 17(1)): not a subject. (2) Art. 169 from 14 (CC Art. 17(2)): age 15 is sufficient. (3) at 16, Art. 278⁴: sufficient. Hence (2) and (3)."
+  }
+ },
+ "ev": {
+  "m06e1": {
+   "tur": "Birth certificate",
+   "sarlavha": "B.S.",
+   "matn": "Sodiqov Botir, date of birth: 20.01.2010.\nInvestigation: the \"NurLoader\" program was written on 12.01.2026 and given to SOYA. The logs were deleted on 03.02.2026 at 03:40 from B.S.'s computer (Art. 278⁴). B.S. knew the program was given to SOYA for covert theft of money (Art. 169)."
+  },
+  "m06e2": {
+   "tur": "Forensic psychiatric examination",
+   "sarlavha": "R.X.",
+   "matn": "R.X. has no chronic mental illness. At the time of the incident, even before the head injury, he understood the significance of his actions, but due to a 2024 contusion he could not fully control them. Conclusion: sane, mental disorder (does not exclude sanity)."
+  },
+  "m06e3": {
+   "tur": "Medical report",
+   "sarlavha": "J.E.'s state of intoxication",
+   "matn": "1.4 per mille of alcohol was found in J.E.'s blood. J.E.: \"I had been drinking, but I remember everything\".\nNote: J.E. was found sane."
+  },
+  "m06e4": {
+   "tur": "Forensic psychiatric examination",
+   "sarlavha": "Junior admin U.Q.",
+   "matn": "U.Q. (19) was in an acute psychotic state during the events: from 01.02.2026 to 05.02.2026 he could not understand the significance of his actions. He recovered from 06.02.2026. Conclusion: insane at the time of the act."
+  }
+ },
+ "case": {
+  "oldin": [
+   "B.S. knew the program was needed for money and was indifferent to it.",
+   "R.X. should have known and could have known about T.R.",
+   "The phishing domain was registered with the phone number ...44-17."
+  ],
+  "vazifa": "Who can be held liable? Check age, sanity, the Art. 18¹ condition and intoxication (Art. 17–19)."
+ }
+}

@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE · v6d «Zumrad + Marjon»</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;600;700;800;900&family=Golos+Text:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ===== PALITRALAR (p1 tavsiya) ===== */
+.p1{--pri:#00A389;--pri2:#008A74;--pri3:#006352;--acc:#9FF5E0;--on-pri:#E6FFF8;--soft:#E3F7F1;--soft-line:#A8E6D7;--link:#00806B;
+ --btn:#FF6B4A;--btn-edge:#D2462A;--btn-ink:#3A0E00;--btn-soft:#FFE8E1}
+.p2{--pri:#6C3BFF;--pri2:#5728E6;--pri3:#3E17B0;--acc:#D7F96B;--on-pri:#F0EAFF;--soft:#EFE9FF;--soft-line:#CBB8FF;--link:#5A2BE8;
+ --btn:#B8F03C;--btn-edge:#86B81B;--btn-ink:#1E2A00;--btn-soft:#F1FCD2}
+.p3{--pri:#E0245E;--pri2:#C21A4F;--pri3:#8E0F37;--acc:#9BE6FF;--on-pri:#FFE9F0;--soft:#FFE7EE;--soft-line:#FFB8CB;--link:#C21A4F;
+ --btn:#2EC5FF;--btn-edge:#1596C9;--btn-ink:#00303F;--btn-soft:#DDF5FF}
+.ph{--bg:#FFFFFF;--card:#FFFFFF;--ink:#0B2A26;--mute:#4D6662;--hint:#6A7F7B;--line:#E2ECEA;--line2:#C9D8D5;--sf:#F4F8F7;
+ --ok:#0A7549;--ok-fill:#19C37D;--ok-edge:#0E9460;--ok-sheet:#D7F5E5;--ok-ink:#145A3C;--ok-mute:#2C7255;--ok-btn:#0E9460;--ok-btn-edge:#0A6B45;
+ --no:#C8303F;--no-fill:#FF5A6A;--no-edge:#D23A4A;--no-sheet:#FFE3E6;--no-ink:#7A1B27;--no-mute:#9E3A47;--no-btn:#E5394B;--no-btn-edge:#B02232;
+ --fire:#C2410C;--skel:#EDF3F2;--skel-hi:#F8FBFA;--tg:#1F8FE5;--edge:#E2ECEA}
+.ph.dk{--bg:#17212B;--card:#1E2A36;--ink:#F2F6FB;--mute:#9AAFC0;--hint:#8093A8;--line:#2A3A4B;--line2:#0F171F;--sf:#1E2A36;--soft:#123A35;--soft-line:#1E5A51;--link:#5FE3C8;
+ --ok:#4FE0A2;--ok-sheet:#13301F;--ok-ink:#BFF0D8;--ok-mute:#7FC4A3;--no:#FF8C98;--no-sheet:#36191F;--no-ink:#FFD3D8;--no-mute:#E59AA4;--fire:#FF7A3D;--skel:#223040;--skel-hi:#2B3B4D;--tg:#6AB3F3;--edge:#0F171F;--btn-soft:#3A2018}
+:root{--fd:'Rubik',system-ui,sans-serif;--fb:'Golos Text',system-ui,sans-serif;
+ --jh:#F5B83D;--dhn:#0E9F9A;--xoh:#06B6D4;--kh:#A855F7;--fh:#3B82F6;--mol:#10B981;--mul:#84CC16;--mh:#F97316}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#E9EFEE;color:#0B2A26;font-family:var(--fb);-webkit-font-smoothing:antialiased}
+body{width:1380px;margin:0 auto;padding:36px 40px 56px}
+.ic{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;display:inline-block;vertical-align:middle}
+.ic.sm{width:17px;height:17px}.ic.lg{width:26px;height:26px}.ic.fill{fill:currentColor;stroke:none}
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.top h1{font:800 42px/1 var(--fd);letter-spacing:-.02em}.top h1 span{color:#00A389}
+.top p{font:500 15px/1.55 var(--fb);color:#4D6662;max-width:780px;margin-top:12px}
+.top .m{font:600 12px/1.7 var(--fb);color:#4D6662;text-align:right}
+.sec{margin-top:36px}.sec>h2{font:800 26px var(--fd);margin-bottom:6px}.sec>p{font:500 14px/1.5 var(--fb);color:#4D6662;margin-bottom:16px;max-width:1000px}
+.panel{background:#fff;border-radius:24px;padding:20px}
+.grid3{display:grid;grid-template-columns:repeat(3,390px);justify-content:space-between;row-gap:28px}
+.fr{display:flex;flex-direction:column;gap:10px}
+.cap{display:flex;gap:10px;align-items:flex-start}
+.cap .n{font:800 13px var(--fd);background:#0B2A26;color:#fff;border-radius:8px;min-width:30px;height:26px;display:grid;place-items:center}
+.cap b{font:700 15.5px var(--fd)}.cap p{font:500 12.5px/1.45 var(--fb);color:#4D6662;margin-top:2px}
+.rec{outline:3px solid #00A389;outline-offset:-3px}
+.tagrec{float:right;font:800 11px var(--fd);letter-spacing:.08em;background:#00A389;color:#fff;padding:4px 8px;border-radius:7px}
+.msc{display:inline-block;line-height:0}.msc svg{width:var(--s,96px);height:var(--s,96px);overflow:visible}
+/* logos */
+.lg3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.lo h3{font:800 18px var(--fd)}.lo p{font:500 13px/1.45 var(--fb);color:#4D6662;margin:6px 0 12px;min-height:38px}
+.lo .big{display:flex;align-items:center;gap:14px;background:#F4F8F7;border-radius:18px;padding:18px}
+.lo .sz{display:flex;align-items:flex-end;gap:18px;margin-top:14px;font:600 11px var(--fb);color:#6A7F7B}
+.lo .sz>span{display:flex;flex-direction:column;align-items:center;gap:6px}
+.av{width:96px;height:96px;border-radius:50%;display:grid;place-items:center}
+/* mascot moods */
+.moods{display:grid;grid-template-columns:repeat(6,1fr);gap:10px}
+.moods div{background:#F4F8F7;border-radius:18px;display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;font:700 12px var(--fd);color:#4D6662;gap:4px}
+.tints{display:flex;gap:10px;align-items:center;margin-top:12px;font:600 12px var(--fb);color:#4D6662}
+
+/* ===== PHONE ===== */
+.ph{width:390px;height:844px;border-radius:38px;overflow:hidden;position:relative;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:var(--fb);box-shadow:0 0 0 1px rgba(11,42,38,.08),0 26px 50px -28px rgba(11,42,38,.45);isolation:isolate}
+html.capture .ph,html.capture .proj{border-radius:0;box-shadow:none}
+.sb{height:46px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:6px 28px 0 32px;font:600 15px var(--fb)}
+.tgh{height:50px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.tgh .x{font:500 16px var(--fb);color:var(--tg);width:70px}
+.tgh .t{text-align:center;line-height:1.15}.tgh .t b{font:700 15px var(--fb);display:block}.tgh .t small{font:500 12px var(--fb);color:var(--hint)}
+.tgh .m{width:70px;display:flex;justify-content:flex-end}.tgh .m i{width:32px;height:32px;border-radius:50%;border:2px solid var(--tg);color:var(--tg);display:grid;place-items:center}
+.bd{flex:1;min-height:0;padding:6px 16px 14px;display:flex;flex-direction:column;gap:14px;overflow:hidden}
+.bd>*{flex-shrink:0}
+.row{display:flex;align-items:center;gap:10px}.sp{justify-content:space-between}
+.mute{font:500 13.5px var(--fb);color:var(--mute)}
+.h1{font:800 26px/1.1 var(--fd);letter-spacing:-.01em}
+.h2{font:700 18px/1.2 var(--fd)}
+/* 3D */
+.b3{height:56px;border-radius:16px;display:flex;align-items:center;justify-content:center;gap:10px;font:800 16px var(--fd);letter-spacing:.06em;text-transform:uppercase;background:var(--btn);color:var(--btn-ink);box-shadow:0 5px 0 var(--btn-edge);width:100%}
+.b3.pri{background:var(--pri);color:#fff;box-shadow:0 5px 0 var(--pri3)}
+.b3.ok{background:var(--ok-btn);color:#fff;box-shadow:0 5px 0 var(--ok-btn-edge)}
+.b3.no{background:var(--no-btn);color:#fff;box-shadow:0 5px 0 var(--no-btn-edge)}
+.b3.gh{background:var(--card);color:var(--link);box-shadow:0 4px 0 var(--line);border:2px solid var(--line)}
+.card{background:var(--card);border:2px solid var(--line);border-radius:20px;padding:14px;box-shadow:0 4px 0 var(--edge)}
+.chip{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 13px;border-radius:14px;background:var(--card);border:2px solid var(--line);box-shadow:0 3px 0 var(--edge);font:800 16px var(--fd)}
+/* tab bar */
+.tb{flex:none;display:flex;justify-content:space-around;background:var(--bg);border-top:2px solid var(--line);padding:8px 6px 24px;color:var(--hint)}
+.tb div{display:flex;flex-direction:column;align-items:center;gap:3px;font:600 11px var(--fb);width:66px}
+.tb .i{width:52px;height:34px;border-radius:12px;display:grid;place-items:center;border:2px solid transparent}
+.tb .on{color:var(--link)}.tb .on .i{background:var(--soft);border-color:var(--soft-line)}
+/* hero */
+.hero{background:var(--pri);border-radius:26px;padding:16px;color:#fff;position:relative;overflow:hidden;box-shadow:0 6px 0 var(--pri3)}
+.hero .deco{position:absolute;border-radius:50%;background:var(--acc);opacity:.18}
+.hero>*:not(.deco):not(.mwrap){position:relative;z-index:2}
+.bub{background:#fff;color:#0B2A26;border-radius:16px;padding:9px 12px;font:600 13px/1.35 var(--fb);position:relative;max-width:210px;box-shadow:0 3px 0 rgba(0,0,0,.12)}
+.bub b{display:block;font:700 14px var(--fd)}
+.bub::after{content:"";position:absolute;right:-8px;top:18px;border:8px solid transparent;border-left-color:#fff;border-right:0}
+.mwrap{position:absolute;right:-10px;top:-12px;width:134px;height:134px;border-radius:50%;background:var(--acc);display:grid;place-items:center;z-index:1}
+.pbar{height:14px;border-radius:9px;background:var(--pri3);overflow:hidden}
+.pbar b{display:block;height:100%;border-radius:9px;background:var(--acc);transform-origin:left;transform:scaleX(var(--v,.6))}
+/* streak */
+.days{display:flex;justify-content:space-between;margin-top:12px}
+.days div{display:flex;flex-direction:column;align-items:center;gap:5px;font:700 12px var(--fd);color:var(--mute)}
+.days i{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;background:var(--sf);font-style:normal}
+.days .d i{background:#FFE6D6;color:var(--fire)}.ph.dk .days .d i{background:#3A2818}
+.days .t i{background:transparent;border:2.5px dashed var(--fire);color:var(--fire)}.days .t{color:var(--fire)}
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}
+.tl{border-radius:20px;padding:11px;height:118px;display:flex;flex-direction:column;justify-content:space-between;border:2px solid var(--tc2);background:var(--tc3);box-shadow:0 4px 0 var(--tc2)}
+.tl .ti{width:38px;height:38px;border-radius:12px;background:var(--tc);color:#fff;display:grid;place-items:center}
+.tl b{font:700 14px/1.15 var(--fd);color:var(--tci)}.tl small{font:600 12px/1.25 var(--fb);color:var(--tci);opacity:.85;display:block}
+.ph.dk .tl{background:color-mix(in srgb,var(--tc) 18%,#1E2A36);border-color:color-mix(in srgb,var(--tc) 35%,#1E2A36);box-shadow:0 4px 0 #0F171F}
+.ph.dk .tl b,.ph.dk .tl small{color:#F2F6FB}
+/* path */
+.subj{display:flex;gap:8px;overflow:hidden;margin-right:-16px}
+.sj{flex-shrink:0;width:58px;display:flex;flex-direction:column;align-items:center;gap:4px;font:600 10.5px/1.1 var(--fb);color:var(--mute);text-align:center}
+.sj i{width:48px;height:48px;border-radius:16px;display:grid;place-items:center;color:#fff;font-style:normal;box-shadow:0 4px 0 rgba(0,0,0,.18)}
+.sj.on i{box-shadow:0 0 0 3px #fff,0 0 0 6px var(--ink)}.sj.on{color:var(--ink);font-weight:800}
+.sj.soon i{opacity:.45}
+.unit{border-radius:20px;padding:12px 14px;color:#fff;display:flex;align-items:center;gap:12px;box-shadow:0 5px 0 rgba(0,0,0,.22)}
+.unit small{font:600 12px var(--fb);opacity:.92;display:block}.unit b{font:800 18px var(--fd)}
+.path{position:relative;height:420px}
+.nd{position:absolute;width:70px;height:64px;border-radius:50%;display:grid;place-items:center;color:#fff}
+.nd.done{background:var(--ok-fill);box-shadow:0 6px 0 var(--ok-edge)}
+.nd.cur{background:var(--sjc);box-shadow:0 6px 0 rgba(0,0,0,.25),0 0 0 7px color-mix(in srgb,var(--sjc) 25%,transparent);width:84px;height:76px}
+.nd.lock{background:var(--sf);border:2px solid var(--line);color:var(--hint);box-shadow:0 5px 0 var(--line2)}
+.nl{position:absolute;font:600 12.5px var(--fb);color:var(--mute)}
+.start{position:absolute;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:5px 10px;text-align:center;font:700 13px var(--fd);box-shadow:0 3px 0 var(--edge)}
+.start small{display:block;font:800 10px var(--fd);letter-spacing:.1em;color:var(--link)}
+/* practice */
+.prog{display:flex;align-items:center;gap:12px}
+.prog .tr{flex:1;height:16px;border-radius:9px;background:var(--line);overflow:hidden}
+.prog .tr b{display:block;height:100%;background:var(--ok-fill);border-radius:9px;transform-origin:left;transform:scaleX(var(--v))}
+.qt{font:700 20px/1.35 var(--fd)}
+.op{display:flex;align-items:center;gap:12px;padding:13px 14px;border-radius:16px;border:2px solid var(--line);box-shadow:0 4px 0 var(--edge);font:600 15.5px var(--fb);background:var(--card)}
+.op .k{width:28px;height:28px;border-radius:8px;border:2px solid var(--line);display:grid;place-items:center;font:700 13px var(--fd);color:var(--mute)}
+.op.ok{border-color:var(--ok-fill);background:var(--ok-sheet);color:var(--ok-ink);box-shadow:0 4px 0 var(--ok-edge)}.op.ok .k{background:var(--ok-fill);border-color:var(--ok-fill);color:#fff}
+.op.no{border-color:var(--no-fill);background:var(--no-sheet);color:var(--no-ink);box-shadow:0 4px 0 var(--no-edge)}.op.no .k{background:var(--no-fill);border-color:var(--no-fill);color:#fff}
+.op.okd{border-style:dashed;border-color:var(--ok-fill);color:var(--ok-ink)}.op.okd .k{border-color:var(--ok-fill);color:var(--ok)}
+.op>.ic:last-child{margin-left:auto}
+.sheet{margin:auto -16px -14px;padding:18px 16px 22px;display:flex;flex-direction:column;gap:9px;position:relative}
+.sheet.ok{background:var(--ok-sheet);color:var(--ok-ink)}.sheet.no{background:var(--no-sheet);color:var(--no-ink)}
+.sheet h3{font:800 22px var(--fd);display:flex;align-items:center;gap:10px}
+.sheet h3 i{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;color:#fff;font-style:normal}
+.sheet.ok h3 i{background:var(--ok-fill)}.sheet.no h3 i{background:var(--no-fill)}
+.sheet p{font:500 14.5px/1.45 var(--fb)}.sheet .src{font:600 12.5px var(--fb);display:flex;gap:6px;align-items:center}
+.sheet.ok .src{color:var(--ok-mute)}.sheet.no .src{color:var(--no-mute)}
+.sheet .msc{position:absolute;right:12px;top:-62px}
+.streak{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:12px;background:var(--fire);color:#fff;font:800 15px var(--fd);box-shadow:0 4px 0 #9A3412}
+/* natija */
+.ring{position:relative;width:96px;height:96px;flex-shrink:0;display:grid;place-items:center}
+.ring svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.ring b{font:800 22px var(--fd);position:relative}
+.mrow{display:grid;grid-template-columns:30px 1fr auto;gap:10px;align-items:center;font:600 14.5px var(--fb)}
+.mrow i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-style:normal}
+.mrow .tr{grid-column:2/4;height:8px;border-radius:5px;background:var(--line);overflow:hidden;margin-top:-4px}
+.mrow .tr b{display:block;height:100%;border-radius:5px;transform-origin:left;transform:scaleX(var(--v))}
+/* seminar */
+.teams{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tm{display:flex;align-items:center;gap:10px;padding:11px;border-radius:18px;background:var(--card);border:2px solid var(--line);box-shadow:0 4px 0 var(--edge)}
+.tm.on{border-color:var(--tc);background:color-mix(in srgb,var(--tc) 12%,#fff);box-shadow:0 4px 0 var(--tc)}
+.em{width:38px;height:42px;flex-shrink:0;display:grid;place-items:center;color:#fff;font:800 16px var(--fd);background:var(--tc);clip-path:path('M19 0 38 7v15c0 10-8 17-19 20C8 39 0 32 0 22V7z')}
+.em.sm{width:26px;height:29px;font-size:12px;clip-path:path('M13 0 26 5v10c0 7-5 12-13 14C5 27 0 22 0 15V5z')}
+.tm b{display:block;font:800 15px var(--fd);letter-spacing:.03em}.tm small{font:600 12px var(--fb);color:var(--mute)}
+.code{display:flex;align-items:baseline;gap:10px}.code b{font:800 40px/1 var(--fd);letter-spacing:.12em}
+.live{display:inline-flex;align-items:center;gap:7px;height:28px;padding:0 10px;border-radius:99px;background:#fff;color:#C8102E;font:800 12px var(--fd);letter-spacing:.08em}
+.live i{width:8px;height:8px;border-radius:50%;background:#E5394B;position:relative}
+.live i::after{content:"";position:absolute;inset:-4px;border-radius:50%;background:#E5394B;animation:pulse 1.6s cubic-bezier(.16,1,.3,1) infinite}
+@keyframes pulse{0%{transform:scale(.4);opacity:.7}100%{transform:scale(1.7);opacity:0}}
+.ans{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.an{min-height:132px;border-radius:20px;padding:13px;color:#fff;display:flex;flex-direction:column;justify-content:space-between;font:700 15.5px/1.28 var(--fd);box-shadow:0 6px 0 var(--ae);background:var(--ac);position:relative}
+.an.yel{color:#3A2600}
+.an .ic{width:28px;height:28px}
+.an.dim{opacity:.5}.an.sel{outline:4px solid var(--ink);outline-offset:3px}
+.an .okp{position:absolute;top:10px;right:10px;height:26px;padding:0 9px;border-radius:99px;background:#fff;color:#0B2A26;font:800 11.5px var(--fd);display:flex;align-items:center;gap:4px}
+.tmr{font:800 34px/1 var(--fd);font-variant-numeric:tabular-nums}
+.tbar{height:12px;border-radius:7px;background:var(--line);overflow:hidden}.tbar b{display:block;height:100%;border-radius:7px;background:var(--btn);transform-origin:left;transform:scaleX(var(--v,.6))}
+.st{display:grid;grid-template-columns:20px 26px 72px 1fr 40px 38px;gap:8px;align-items:center;padding:8px 10px;border-radius:14px;font:700 13.5px var(--fd)}
+.st.me{background:var(--soft);border:2px solid var(--soft-line)}
+.st .tr{height:12px;border-radius:7px;background:var(--line);overflow:hidden}.st .tr b{display:block;height:100%;border-radius:7px;background:var(--tc);transform-origin:left;transform:scaleX(var(--v))}
+.st .dl{font:700 12px var(--fd);color:var(--ok);text-align:right}
+.st .sc{text-align:right}
+.pod{display:flex;align-items:flex-end;justify-content:center;gap:8px}
+.pd{width:106px;border-radius:18px 18px 0 0;color:#fff;display:flex;flex-direction:column;align-items:center;padding-top:10px;gap:1px;background:var(--tc);box-shadow:inset 0 -6px 0 rgba(0,0,0,.15)}
+.pd b{font:900 34px/1 var(--fd)}.pd span{font:800 13px var(--fd);letter-spacing:.04em}.pd small{font:600 12px var(--fb)}
+/* markaz */
+.car{display:flex;gap:10px;margin-right:-16px}
+.cs{flex-shrink:0;width:316px;height:166px;border-radius:24px;padding:16px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden;color:#fff;box-shadow:0 5px 0 rgba(0,0,0,.2)}
+.cs h3{font:800 21px/1.12 var(--fd);max-width:180px}.cs p{font:600 13px var(--fb);opacity:.95}
+.cs .tag{align-self:flex-start;height:24px;padding:0 9px;border-radius:99px;background:#fff;color:var(--ink);font:800 11px var(--fd);letter-spacing:.06em;display:flex;align-items:center}
+.cs .msc{position:absolute;right:4px;bottom:2px}
+.dots{display:flex;gap:5px;justify-content:center}.dots i{width:7px;height:7px;border-radius:4px;background:var(--line)}.dots i.on{width:20px;background:var(--pri)}
+.nw{display:flex;gap:11px;align-items:center}
+.nw .ni{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#fff;flex-shrink:0;position:relative}
+.nw .ni.u::after{content:"";position:absolute;top:-3px;right:-3px;width:11px;height:11px;border-radius:50%;background:#E5394B;box-shadow:0 0 0 2px var(--bg)}
+.nw b{display:block;font:700 14.5px/1.3 var(--fd)}.nw small{font:500 12.5px var(--fb);color:var(--mute)}
+.hk2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hk{border-radius:20px;padding:12px;height:104px;display:flex;flex-direction:column;justify-content:space-between;position:relative;color:#fff;box-shadow:0 4px 0 rgba(0,0,0,.25)}
+.hk .t{position:absolute;top:10px;right:10px;font:800 9.5px var(--fd);letter-spacing:.1em;padding:3px 7px;border-radius:6px;background:rgba(255,255,255,.2)}
+.hk .lg{font:900 23px/1 'Rubik';color:#F6C163}.hk b{font:700 14px var(--fd);display:block}.hk small{font:600 10.5px/1.25 var(--fb);color:rgba(255,255,255,.88)}
+.t10 div{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:center;height:40px;padding:0 10px;border-radius:12px;font:600 14.5px var(--fb)}
+.t10 .md{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:800 12px var(--fd)}
+.t10 .me{background:var(--soft);border:2px solid var(--soft-line)}
+/* premium */
+.plan{display:flex;align-items:center;gap:12px;padding:14px;border-radius:20px;background:var(--card);border:2px solid var(--line);box-shadow:0 4px 0 var(--edge)}
+.plan.on{border-color:var(--pri);box-shadow:0 4px 0 var(--pri3);background:var(--soft)}
+.plan .rd{width:24px;height:24px;border-radius:50%;border:2.5px solid var(--hint);display:grid;place-items:center;flex-shrink:0}
+.plan.on .rd{border-color:var(--pri)}.plan.on .rd::after{content:"";width:12px;height:12px;border-radius:50%;background:var(--pri)}
+.plan b{font:700 16px var(--fd);display:block}.plan small{font:500 12.5px var(--fb);color:var(--mute)}
+.plan .pr{margin-left:auto;text-align:right;display:flex;flex-direction:column}
+.plan .pr b{font:800 20px var(--fd)}.plan .pr s{font:500 12px var(--fb);color:var(--hint)}
+.ben{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ben div{display:flex;gap:9px;align-items:center;font:600 13.5px var(--fb);padding:10px;border-radius:14px;background:var(--sf)}
+.ben .ic{color:var(--pri)}
+.offer{display:flex;align-items:center;gap:10px;border-radius:18px;padding:11px 14px;background:var(--btn-soft);border:2px solid var(--btn);box-shadow:0 4px 0 var(--btn-edge)}
+.offer b{font:800 15px var(--fd);display:block}.offer small{font:600 12px var(--fb);color:var(--mute)}
+.offer .tm2{margin-left:auto;font:800 16px var(--fd);color:var(--btn-edge)}
+/* profil */
+.av2{width:64px;height:64px;border-radius:20px;background:var(--pri);color:#fff;display:grid;place-items:center;font:800 28px var(--fd);box-shadow:0 4px 0 var(--pri3)}
+.stt{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stt div{border-radius:18px;padding:12px;border:2px solid var(--line);box-shadow:0 4px 0 var(--edge)}
+.stt b{font:800 24px var(--fd);display:block}.stt small{font:600 12.5px var(--fb);color:var(--mute)}
+.bdg{display:flex;justify-content:space-between}
+.bdg div{display:flex;flex-direction:column;align-items:center;gap:4px;font:600 10.5px/1.15 var(--fb);color:var(--mute);width:54px;text-align:center}
+.bdg i{width:46px;height:50px;display:grid;place-items:center;color:#fff;font-style:normal;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%)}
+.lst div{display:flex;align-items:center;gap:12px;height:50px;border-bottom:2px solid var(--line);font:600 15px var(--fb)}
+.lst div:last-child{border:0}.lst .ic:first-child{color:var(--pri)}.lst span{margin-left:auto;color:var(--mute);font-size:14px}
+/* pult */
+.bigb{height:84px;font-size:20px;border-radius:22px}
+/* proj */
+.proj{width:1280px;height:720px;background:#F4F8F7;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 30px 60px -30px rgba(11,42,38,.5);--ink:#0B2A26;--mute:#4D6662;--line:#E2ECEA;--card:#fff;--soft:#E3F7F1;--soft-line:#A8E6D7;--ok:#0A7549;color:#0B2A26}
+.pjh{height:80px;display:flex;align-items:center;gap:18px;padding:0 32px;background:var(--pri);color:#fff}
+.stg{display:flex;gap:6px;margin-left:12px}
+.stg span{height:34px;padding:0 13px;border-radius:10px;display:flex;align-items:center;font:800 13px var(--fd);letter-spacing:.06em;background:rgba(255,255,255,.16);color:#E6FFF8}
+.stg span.on{background:#fff;color:var(--pri3)}
+.pjb{flex:1;display:grid;grid-template-columns:1fr 380px;gap:22px;padding:22px 32px 26px}
+.pjq{background:#fff;border-radius:28px;padding:26px;display:flex;flex-direction:column;gap:18px;border:2px solid var(--line);box-shadow:0 6px 0 var(--line)}
+.pjq p{font:800 40px/1.2 var(--fd);letter-spacing:-.01em}
+.pans{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:auto}
+.pans .an{min-height:100px;flex-direction:row;align-items:center;justify-content:flex-start;gap:16px;font-size:22px;padding:16px 20px}
+.pans .an .ic{width:40px;height:40px}
+.side{display:flex;flex-direction:column;gap:16px}
+.pt{background:var(--btn);color:var(--btn-ink);border-radius:28px;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 6px 0 var(--btn-edge)}
+.pt b{font:900 78px/1 var(--fd)}
+.race{background:#fff;border-radius:28px;padding:18px 20px;flex:1;display:flex;flex-direction:column;gap:13px;border:2px solid var(--line);box-shadow:0 6px 0 var(--line)}
+.race .st{grid-template-columns:30px 90px 1fr 44px;padding:0;font-size:15px}
+.race .st .tr{height:18px}
+/* skeleton */
+.sk{background:var(--skel);border-radius:12px}
+/* moods anim */
+.breathe{transform-box:fill-box;transform-origin:50% 100%;animation:br 3.2s ease-in-out infinite}
+@keyframes br{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.025)}}
+.blink{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}
+@keyframes bl{0%,93%,100%{transform:scaleY(1)}96%{transform:scaleY(.1)}}
+html.paused *,.off *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+html.lite *{animation:none!important;transition:none!important}
+.still *{animation:none!important}
+</style></head>
+<body>
+<header class="top"><div><h1>DOYSE · <span>Zumrad + Marjon</span></h1><p>A+ v6g tuzilmasi va sifati (tab bar, bitta «bugun» hero + maskot pufagi, havola plitalari, bo‘lim ranglari, yo‘l xaritasi, qalin 3D tugmalar, mashq varaqlari, yangiliklar + HAMKOR, skelet, .lite) — lekin DOYSE ning o‘z kimligi: zumrad asosiy yuza + marjon tugma, Rubik + Golos Text shrifti, yangi logo, Doysecha. A+ (qirollik ko‘k + oltin, Unbounded + Onest, sertifikat A’lobek) bilan bir qarashda farqlanadi.</p></div>
+<div class="m">NAMUNA v6d · 10.10.2026<br>«Barcha huquq fanlari — bitta dosyeda»<br>Fanlar: src/fan.mjs FAN_DEF (8)<br>Narxlar: src/premium.mjs</div></header>
+
+<section class="sec" id="palitra"><h2>Palitra — 3 variant, bir xil Bosh ekranda</h2><p>Hammasi oq fon, asosiy matn #0B2A26 (≥ 12:1). Tugma matni har palitrada to‘q (marjon/laym/moviy ustida oq emas).</p><div class="grid3" id="pals"></div></section>
+<section class="sec" id="logolar"><h2>Logo — 3 yangi variant</h2><p>Avvalgilari (papka-D, gap pufagi, javon, tablo, maskot yuzi) ishlatilmadi. Har biri: belgi, gorizontal yozuv, 24/32 px, Telegram avatar.</p><div class="lg3" id="lg3"></div></section>
+<section class="sec" id="maskot"><h2>Doysecha — 6 kayfiyat</h2><p>Jonli papka, A+ sifat darajasida inline SVG: yumshoq hajm (ikki ton), oq ko‘z yaltirog‘i, nafas (scaleY 1→1.025) va ko‘z qisish — ikkalasi ham transform. Papka yorlig‘i fan rangini oladi.</p><div class="panel"><div class="moods" id="moods"></div><div class="tints" id="tints"></div></div></section>
+<section class="sec"><h2>Ekranlar — «Zumrad + Marjon»</h2><p>Tablar: Bosh (bugungi qadam) · Tayyorlov (8 fan yo‘li va mashq) · DOYSE markazi (yangiliklar, HAMKOR, TOP) · Dars (jonli seminar) · Profil (statistika, nishonlar, Premium). Har tab — bitta vazifa, bloklar takrorlanmaydi.</p><div class="grid3" id="grid"></div><div class="fr" style="margin-top:28px" id="pj"></div></section>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+<script>
+const I={
+home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"/>',
+pencil:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+scale:'<path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1z"/><path d="M7 21h10M12 3v18M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/>',
+user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+flame:'<path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>',
+star:'<path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/>',
+lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+unlock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 7.5-2"/>',
+repeat:'<path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/>',
+check:'<path d="M20 6 9 17l-5-5"/>',
+x:'<path d="M18 6 6 18M6 6l12 12"/>',
+alert:'<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>',
+'check-c':'<circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
+'x-c':'<circle cx="12" cy="12" r="9"/><path d="m15 9-6 6M9 9l6 6"/>',
+zap:'<path d="M13 2 3 14h9l-1 8 10-12h-9z"/>',
+heart:'<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/>',
+users:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+trophy:'<path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0z"/>',
+timer:'<path d="M10 2h4M12 14l3-3"/><circle cx="12" cy="14" r="8"/>',
+hourglass:'<path d="M5 22h14M5 2h14"/><path d="M17 22v-4.17a2 2 0 0 0-.59-1.42L12 12l-4.41 4.41A2 2 0 0 0 7 17.83V22M7 2v4.17a2 2 0 0 0 .59 1.42L12 12l4.41-4.41A2 2 0 0 0 17 6.17V2"/>',
+folder:'<path d="M4 20h16a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2z"/>',
+file:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>',
+book:'<path d="M2 4h6a4 4 0 0 1 4 4v13a3 3 0 0 0-3-3H2zM22 4h-6a4 4 0 0 0-4 4v13a3 3 0 0 1 3-3h7z"/>',
+target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/>',
+'vol-x':'<path d="M11 5 6 9H2v6h4l5 4z"/><path d="m22 9-6 6M16 9l6 6"/>',
+'vol':'<path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>',
+archive:'<rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8M10 12h4"/>',
+radio:'<circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49M7.76 16.24a6 6 0 0 1 0-8.49M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14"/>',
+eye:'<path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+search:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+fingerprint:'<path d="M12 11v3a8 8 0 0 1-1 4"/><path d="M8 13a4 4 0 0 1 8 0v1a12 12 0 0 1-.6 4"/><path d="M5 15a7 7 0 0 1 .6-5.5A7 7 0 0 1 19 13"/><path d="M7.5 4.5A9 9 0 0 1 21 11M3 10a9 9 0 0 1 1.5-3"/>',
+phone:'<rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 18h2"/>',
+ban:'<circle cx="12" cy="12" r="9"/><path d="m5.6 5.6 12.8 12.8"/>',
+swords:'<path d="M14.5 17.5 3 6V3h3l11.5 11.5M13 19l6-6M16 16l4 4M19 21l2-2M14.5 6.5 18 3h3v3l-3.5 3.5M5 14l4 4M7 17l-3 3M3 19l2 2"/>',
+shield:'<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>',
+crown:'<path d="m2 7 4.5 4L12 4l5.5 7L22 7l-2 12H4z"/>',
+stop:'<path d="M7.86 2h8.28L22 7.86v8.28L16.14 22H7.86L2 16.14V7.86z"/><path d="m15 9-6 6M9 9l6 6"/>',
+send:'<path d="m22 2-7 20-4-9-9-4zM22 2 11 13"/>',
+mail:'<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
+glasses:'<circle cx="6" cy="15" r="4"/><circle cx="18" cy="15" r="4"/><path d="M14 15a2 2 0 0 0-4 0M2.5 13 5 7c.7-1.3 1.4-2 3-2M21.5 13 19 7c-.7-1.3-1.5-2-3-2"/>',
+chart:'<path d="M3 3v18h18M8 17v-6M13 17V7M18 17v-4"/>',
+calendar:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+gift:'<rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/>',
+medal:'<circle cx="12" cy="15" r="6"/><path d="M8.2 10.5 5 2h4l3 6 3-6h4l-3.2 8.5"/>',
+link:'<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
+key:'<circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3L22 7l-3-3"/>',
+sparkles:'<path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 3v4M17 5h4M5 17v4M3 19h4"/>',
+megaphone:'<path d="m3 11 18-5v12L3 14z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/>',
+cap:'<path d="M22 10 12 5 2 10l10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5M22 10v6"/>',
+handshake:'<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3M3 4h8"/>',
+landmark:'<path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7"/><path d="m12 2 8 5H4z"/>',
+globe:'<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>',
+scroll:'<path d="M8 21h12a2 2 0 0 0 2-2v-2H10v2a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v3h4"/><path d="M19 17V5a2 2 0 0 0-2-2H4M10 8h6M10 12h6"/>',
+coins:'<circle cx="8" cy="8" r="6"/><path d="M18.09 10.37A6 6 0 1 1 10.34 18M7 6h1v4M16.71 13.88l.7.71-2.82 2.82"/>',
+building:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/>',
+briefcase:'<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>',
+constitution:'<path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="M10 2v8l3-3 3 3V2"/>',
+news:'<path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8M15 18h-5M10 6h8v4h-8z"/>',
+bell:'<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
+share:'<path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8M16 6l-4-4-4 4M12 2v13"/>',
+camera:'<path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3z"/><circle cx="12" cy="13" r="3"/>',
+monitor:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>',
+board:'<path d="M2 3h20M21 3v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V3M7 21l5-5 5 5"/>',
+card:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/>',
+qr:'<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 14v.01M14 21h.01M17 21h4v-4"/>',
+play:'<path d="M6 3l14 9-14 9z"/>',
+pause:'<rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/>',
+flag:'<path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-1.33a1 1 0 0 1 1.6.8v9.53a1 1 0 0 1-.4.8A6 6 0 0 1 16 15c-3 0-5-2-8-2a6 6 0 0 0-4 1.53"/>',
+refresh:'<path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5M21 12a9 9 0 0 1-15 6.7L3 16M8 16H3v5"/>',
+trash:'<path d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>',
+printer:'<path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>',
+download:'<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',
+edit:'<path d="M12 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.4 2.6a2.1 2.1 0 0 1 3 3L12 15l-4 1 1-4z"/>',
+clipboard:'<rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/>',
+save:'<path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/>',
+dice:'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/>',
+cart:'<circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2 2h2l2.7 12.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 1.9-1.6L22 7H5.1"/>',
+stamp:'<path d="M5 22h14M19.27 13.73A2.5 2.5 0 0 0 17.5 13h-11A2.5 2.5 0 0 0 4 15.5V17a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-1.5c0-.66-.26-1.3-.73-1.77zM14 13V8.5C14 7 15 7 15 5a3 3 0 0 0-6 0c0 2 1 2 1 3.5V13"/>',
+maximize:'<path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/>',
+undo:'<path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/>',
+wrench:'<path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94z"/>',
+hand:'<path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-6-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>',
+flask:'<path d="M9 3h6M10 3v6.5L4.5 19a1.5 1.5 0 0 0 1.3 2h12.4a1.5 1.5 0 0 0 1.3-2L14 9.5V3M7 15h10"/>',
+help:'<circle cx="12" cy="12" r="9"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3M12 17h.01"/>',
+idcard:'<rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="11" r="2"/><path d="M14 10h4M14 14h4M5 16.5a3 3 0 0 1 6 0"/>',
+gavel:'<path d="m14 13-7.5 7.5a2.12 2.12 0 0 1-3-3L11 10M16 16l6-6M8 8l6-6M9 7l8 8M21 11l-8-8"/>',
+clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+siren:'<path d="M7 18v-6a5 5 0 1 1 10 0v6M5 21a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1zM21 12h1M18.5 4.5 18 5M2 12h1M12 2v1M4.93 4.93l.71.71"/>',
+'trend-down':'<path d="m22 17-8.5-8.5-5 5L2 7M16 17h6v-6"/>',
+eraser:'<path d="m7 21-4.3-4.3a1 1 0 0 1 0-1.4l10-10a1 1 0 0 1 1.4 0l5.6 5.6a1 1 0 0 1 0 1.4L11 21zM22 21H7M5 11l9 9"/>',
+compass:'<circle cx="12" cy="12" r="9"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36z"/>',
+square:'<rect x="3" y="3" width="18" height="18" rx="2"/>',
+'sq-check':'<rect x="3" y="3" width="18" height="18" rx="2"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
+infinity:'<path d="M12 12c-2-2.67-4-4-6-4a4 4 0 1 0 0 8c2 0 4-1.33 6-4zm0 0c2 2.67 4 4 6 4a4 4 0 0 0 0-8c-2 0-4 1.33-6 4z"/>',
+logout:'<path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/>',
+'wifi-off':'<path d="M12 20h.01M8.5 16.43a5 5 0 0 1 7 0M2 8.82a15 15 0 0 1 4.17-2.65M10.66 5c4.01-.36 8.14.9 11.34 3.76M16.85 11.25a10 10 0 0 1 2.22 1.68M5 13a10 10 0 0 1 5.24-2.76M2 2l20 20"/>',
+'chev-r':'<path d="m9 18 6-6-6-6"/>',
+'chev-l':'<path d="m15 18-6-6 6-6"/>',
+'chev-d':'<path d="m6 9 6 6 6-6"/>',
+plus:'<path d="M12 5v14M5 12h14"/>',
+more:'<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>'
+};
+const SH={tri:'<path d="M12 3 22 20H2z"/>',dia:'<path d="M12 2 22 12 12 22 2 12z"/>',cir:'<circle cx="12" cy="12" r="9.5"/>',sq:'<rect x="3" y="3" width="18" height="18" rx="3"/>'};
+document.getElementById('defs').innerHTML=Object.entries(I).map(([k,v])=>'<symbol id="i-'+k+'" viewBox="0 0 24 24">'+v+'</symbol>').join('')+Object.entries(SH).map(([k,v])=>'<symbol id="s-'+k+'" viewBox="0 0 24 24">'+v+'</symbol>').join('')+'<symbol id="sig" viewBox="0 0 64 14"><rect x="0" y="9" width="3" height="5" rx="1" fill="currentColor"/><rect x="5" y="6" width="3" height="8" rx="1" fill="currentColor"/><rect x="10" y="3" width="3" height="11" rx="1" fill="currentColor"/><rect x="15" y="0" width="3" height="14" rx="1" fill="currentColor"/><path d="M27 5.5a9 9 0 0 1 12 0M29.5 8.3a5.5 5.5 0 0 1 7 0M32 11.2h2" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/><rect x="44" y="1" width="18" height="12" rx="3.5" stroke="currentColor" stroke-width="1.6" fill="none"/><rect x="46" y="3" width="13" height="8" rx="2" fill="currentColor"/></symbol>';
+const ic=(n,c='')=>'<svg class="ic '+c+'"><use href="#i-'+n+'"/></svg>',shp=n=>'<svg class="ic fill"><use href="#s-'+n+'"/></svg>';
+const FANS=[['jh','Jinoyat huquqi','Jinoyat','scale','#F5B83D',1],['dhn','Davlat va huquq nazariyasi','DHN','landmark','#0E9F9A',1],['xoh','Xalqaro ommaviy huquq','XOH','globe','#06B6D4',0],['kh','Konstitutsiyaviy huquq','Konstitutsiya','constitution','#A855F7',0],['fh','Fuqarolik huquqi','Fuqarolik','scroll','#3B82F6',0],['mol','Moliya huquqi','Moliya','coins','#10B981',0],['mul','Mulk huquqi','Mulk','building','#84CC16',0],['mh','Mehnat huquqi','Mehnat','briefcase','#F97316',0]];
+const PAL={p1:['Zumrad + Marjon','#00A389','#FF6B4A','#006352'],p2:['Binafsha + Laym','#6C3BFF','#B8F03C','#3E17B0'],p3:['Malina + Moviy','#E0245E','#2EC5FF','#8E0F37']};
+const INK='#0B2A26';
+
+/* ===== Doysecha v6d (viewBox 120) ===== */
+function doy(m,o={}){const body=o.body||'#2BC7AE',sh=o.sh||'#13A891',back=o.back||'#0E8C78',tab=o.tab||'#FF6B4A',O='#0B2A26';
+ const S='stroke="'+O+'" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+ const arm=(d,hx,hy)=>'<path d="'+d+'" fill="none" stroke="'+O+'" stroke-width="8.5" stroke-linecap="round"/><path d="'+d+'" fill="none" stroke="'+body+'" stroke-width="3.5" stroke-linecap="round"/><circle cx="'+hx+'" cy="'+hy+'" r="6.2" fill="'+body+'" '+S+'/>';
+ let arms,eyes,mouth,brows='',fx='',tilt='',prop='';
+ const E=(lx,ly,rx,ry,px=1.5,py=1.5)=>'<g class="blink"><ellipse cx="'+lx+'" cy="'+ly+'" rx="9" ry="10.5" fill="#fff" '+S+'/><ellipse cx="'+rx+'" cy="'+ry+'" rx="9" ry="10.5" fill="#fff" '+S+'/><circle cx="'+(lx+px)+'" cy="'+(ly+py)+'" r="5" fill="'+O+'"/><circle cx="'+(rx+px)+'" cy="'+(ry+py)+'" r="5" fill="'+O+'"/><circle cx="'+(lx+px+1.7)+'" cy="'+(ly+py-1.9)+'" r="1.8" fill="#fff"/><circle cx="'+(rx+px+1.7)+'" cy="'+(ry+py-1.9)+'" r="1.8" fill="#fff"/></g>';
+ const sp=(x,y,s,c)=>'<path transform="translate('+x+' '+y+') scale('+s+')" d="M0-9 2.4-2.4 9 0 2.4 2.4 0 9-2.4 2.4-9 0-2.4-2.4z" fill="'+c+'" stroke="'+O+'" stroke-width="1.5" stroke-linejoin="round"/>';
+ const smile='<path d="M50 80q10 9 20 0" fill="none" '+S+'/>', open='<path d="M48 78q12 16 24 0z" fill="'+O+'" '+S+'/><path d="M53 85q7 4 14 0" stroke="#FF8A7A" stroke-width="3.2" stroke-linecap="round"/>';
+ if(m==='salom'){arms=arm('M18 78q-10 6-10 16',8,96)+arm('M102 72q13-6 13-24',115,46);eyes=E(44,63,76,63);mouth=smile;}
+ else if(m==='togri'){arms=arm('M18 72Q6 56 10 38',10,36)+arm('M102 72q14-16 8-34',110,36);eyes='<path d="M37 64q7-9 14 0M69 64q7-9 14 0" fill="none" stroke="'+O+'" stroke-width="3.8" stroke-linecap="round"/>';mouth=open;fx=sp(20,16,1,'#FFC94D')+sp(100,12,.8,'#FF6B4A')+sp(60,5,.6,'#2BC7AE');}
+ else if(m==='hechqisi'){tilt='rotate(-6 60 76)';arms=arm('M18 78q-10 6-10 16',8,96)+arm('M102 76q12 0 14-12',116,62)+'<path d="M113 57v-7" stroke="'+O+'" stroke-width="3.4" stroke-linecap="round"/>';eyes=E(44,62,76,62,0,-1.5);brows='<path d="M34 47l11-4M86 47l-11-4" stroke="'+O+'" stroke-width="3.4" stroke-linecap="round"/>';mouth='<path d="M52 82q8 4 16 0" fill="none" '+S+'/>';}
+ else if(m==='oylayapti'){arms=arm('M18 78q-10 6-10 16',8,96)+arm('M102 80q4 8-14 10',86,90);eyes=E(44,62,76,62,2.5,-3);brows='<path d="M36 46q8-5 15-1M70 44q8-3 15 1" fill="none" stroke="'+O+'" stroke-width="3.2" stroke-linecap="round"/>';mouth='<path d="M54 83h12" '+S+'/>';fx='<circle cx="104" cy="26" r="4" fill="#fff" '+S+'/><circle cx="112" cy="14" r="6.5" fill="#fff" '+S+'/><path d="M110 12q2-3 4 0q0 2-2 3v1" fill="none" stroke="'+O+'" stroke-width="1.8" stroke-linecap="round"/>';}
+ else if(m==='hayrat'){arms=arm('M18 72Q8 64 10 50',10,48)+arm('M102 72q10-8 8-22',110,48);eyes=E(44,61,76,61,0,0);brows='<path d="M36 44q8-6 16-2M68 42q8-4 16 2" fill="none" stroke="'+O+'" stroke-width="3.2" stroke-linecap="round"/>';mouth='<ellipse cx="60" cy="84" rx="6" ry="7.5" fill="'+O+'"/>';fx='<path d="M20 30l-6-5M24 22l-2-8M100 30l6-5M96 22l2-8" stroke="'+O+'" stroke-width="2.6" stroke-linecap="round"/>';}
+ else {/* golib */arms=arm('M18 72Q8 58 14 42',14,40)+arm('M102 72q12-14 6-30',108,40);eyes='<path d="M37 64q7-9 14 0M69 64q7-9 14 0" fill="none" stroke="'+O+'" stroke-width="3.8" stroke-linecap="round"/>';mouth=open;prop='<g transform="translate(96 4)"><path d="M4 6h20v6a10 10 0 0 1-20 0z" fill="#FFC94D" '+S+'/><path d="M4 9H0q0 7 5 8M24 9h4q0 7-5 8" fill="none" stroke="'+O+'" stroke-width="2.4"/><path d="M14 22v6M8 30h12" '+S+'/></g>';fx=sp(18,20,.9,'#FFC94D')+sp(64,6,.6,'#FF6B4A');}
+ return fx+'<g transform="'+tilt+'"><g class="breathe"><path d="M44 106v8M76 106v8" stroke="'+O+'" stroke-width="6.5" stroke-linecap="round"/>'+
+ '<path d="M17 34a8 8 0 0 1 8-8h19l7 8h43a8 8 0 0 1 8 8v58H17z" fill="'+back+'" '+S+'/>'+
+ '<rect x="46" y="20" width="50" height="28" rx="3" fill="#fff" '+S+'/><path d="M53 29h26M53 36h36" stroke="#B9CFCA" stroke-width="2.6" stroke-linecap="round"/>'+
+ '<path d="M17 42V27a6 6 0 0 1 6-6h14a6 6 0 0 1 5 2.5l5 7.5v11z" fill="'+tab+'" '+S+'/>'+arms+
+ '<rect x="12" y="42" width="96" height="66" rx="13" fill="'+body+'" '+S+'/><path d="M14 92q46 14 92 0v3a13 13 0 0 1-13 13H27a13 13 0 0 1-13-13z" fill="'+sh+'"/><rect x="12" y="42" width="96" height="66" rx="13" fill="none" '+S+'/>'+
+ '<path d="M22 50h56" stroke="#fff" stroke-width="3.2" stroke-linecap="round" opacity=".55"/>'+brows+eyes+'<ellipse cx="29" cy="81" rx="5.5" ry="3.8" fill="#FF8A7A" opacity=".55"/><ellipse cx="91" cy="81" rx="5.5" ry="3.8" fill="#FF8A7A" opacity=".55"/>'+mouth+'</g></g>'+prop;}
+const M=(m,s,o)=>'<span class="msc" style="--s:'+s+'px"><svg viewBox="0 0 120 120" role="img" aria-label="Doysecha">'+doy(m,o)+'</svg></span>';
+
+/* ===== LOGOLAR ===== */
+const L={
+ gavel:(s,c='#00A389',w='#fff')=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 64 64"><path d="M8 6h22a26 26 0 0 1 0 52H8z" fill="'+c+'"/><g transform="rotate(-38 33 31)"><rect x="21" y="19" width="22" height="11" rx="3.5" fill="'+w+'"/><rect x="29.5" y="29" width="5" height="21" rx="2.5" fill="'+w+'"/></g><rect x="14" y="47" width="14" height="5" rx="2.5" fill="#FF6B4A"/></svg>',
+ stripes:(s)=>{let g='';FANS.forEach((f,i)=>g+='<rect x="0" y="'+(6+i*6.5)+'" width="64" height="5.3" fill="'+f[4]+'"/>');return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 64 64"><defs><clipPath id="sd'+s+'"><path d="M9 6h20a26 26 0 0 1 0 52H9z"/></clipPath></defs><g clip-path="url(#sd'+s+')">'+g+'</g></svg>'},
+ tick:(s,c='#00A389')=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 64 64"><path d="M6 16a6 6 0 0 1 6-6h14l6 6h20a6 6 0 0 1 6 6v28a6 6 0 0 1-6 6H12a6 6 0 0 1-6-6z" fill="'+c+'"/><path d="M6 22h52v4H6z" fill="#000" opacity=".12"/><path d="M19 36l9 9 18-18" fill="none" stroke="#FF6B4A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M19 36l9 9 18-18" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>'};
+const WM=(s,c=INK)=>'<span style="font:800 '+s+'px/1 Rubik;letter-spacing:-.02em;color:'+c+'">d<span style="color:#FF6B4A">o</span>yse</span>';
+const LO=[['gavel','Bolg‘a-D','Qalin zumrad «D» ichida sudya bolg‘asi kesimi, ostida marjon «taglik». Huquq — bir qarashda; 24 px da ham «D» + bolg‘a.',1,'#00A389','tavsiya'],
+ ['stripes','8 qatlam','«D» harfi 8 ta fan rangidagi qatlamlardan: «barcha huquq fanlari — bitta dosyeda» so‘zma-so‘z. 24 px da rang-barang «D».',0,'#FFFFFF',''],
+ ['tick','Dosye + belgi','Dosye yorlig‘i + marjon/oq «to‘g‘ri» belgisi: tayyorlov va natija g‘oyasi. Ikonka sifatida eng sodda.',0,'#00A389','']];
+document.getElementById('lg3').innerHTML=LO.map(([k,n,d,rec,av],i)=>'<div class="panel lo'+(rec?' rec':'')+'">'+(rec?'<span class="tagrec">TAVSIYA</span>':'')+'<h3>'+(i+1)+' · '+n+'</h3><p>'+d+'</p><div class="big">'+L[k](78)+'<div>'+WM(48)+'<div style="font:600 13px var(--fb);color:#4D6662;margin-top:6px">Barcha huquq fanlari — bitta dosyeda</div></div></div><div class="sz"><span>'+L[k](24)+'24</span><span>'+L[k](32)+'32</span><span><span class="av" style="background:'+av+';box-shadow:inset 0 0 0 2px #E2ECEA">'+(k==='stripes'?L[k](66):L[k](66,'#fff',k==='gavel'?'#00A389':undefined))+'</span>Telegram avatar</span><span><div style="display:flex;align-items:center;gap:7px">'+L[k](30)+WM(26)+'</div>sarlavha</span></div></div>').join('');
+document.getElementById('moods').innerHTML=[['salom','Salom'],['togri','To‘g‘ri!'],['hechqisi','Hechqisi yo‘q'],['oylayapti','O‘ylayapti'],['hayrat','Hayratda'],['golib','G‘olib']].map(x=>'<div>'+M(x[0],120)+x[1]+'</div>').join('');
+document.getElementById('tints').innerHTML='Yorliq fan rangida: '+FANS.map(f=>M('salom',46,{tab:f[4]})).join('')+'<span style="margin-left:auto">24 px: '+M('salom',24)+' 32 px: '+M('salom',32)+'</span>';
+
+/* ===== FRAME ===== */
+const frame=(inner,o={})=>'<div class="ph '+(o.p||'p1')+(o.dk?' dk':'')+'"><div class="sb"><span>9:41</span><svg viewBox="0 0 64 14" width="64" height="14"><use href="#sig"/></svg></div><div class="tgh"><span class="x">'+(o.back||'Yopish')+'</span><div class="t"><b>'+(o.title||'DOYSE')+'</b><small>'+(o.sub||'mini ilova')+'</small></div><span class="m"><i>'+ic('more','sm')+'</i></span></div><div class="bd"'+(o.bs?' style="'+o.bs+'"':'')+'>'+inner+'</div>'+(o.tab!==undefined?tb(o.tab,o.p):'')+'</div>';
+function tb(on,p='p1'){const c=PAL[p][1];return '<nav class="tb">'+[['home','Bosh'],['book','Tayyorlov'],['',''],['scale','Dars'],['user','Profil']].map((x,i)=>i===2?'<div class="'+(on===2?'on':'')+'"><span class="i">'+L.gavel(26,c)+'</span>DOYSE</div>':'<div class="'+(on===i?'on':'')+'"><span class="i">'+ic(x[0])+'</span>'+x[1]+'</div>').join('')+'</nav>';}
+
+const MB={p1:{},p2:{body:'#9E7BFF',sh:'#7D55F5',back:'#4A1FD1'},p3:{body:'#FF6A93',sh:'#F04477',back:'#A8133F'}};
+function bosh(p='p1',dk=false){const c=PAL[p];
+ return frame('<div class="row sp"><span class="row" style="gap:8px">'+L.gavel(36,c[1])+WM(28,dk?'#F2F6FB':INK)+'</span><span class="row" style="gap:8px"><span class="chip">'+ic('calendar','sm')+'78 kun</span><span class="chip" style="color:var(--fire)">'+ic('flame','sm')+'14</span></span></div>'+
+ '<div class="hero"><span class="deco" style="width:220px;height:220px;right:-70px;bottom:-90px"></span><span class="deco" style="width:90px;height:90px;left:-30px;top:60px"></span><span class="mwrap">'+M('salom',112,Object.assign({tab:'#F5B83D'},MB[p]))+'</span>'+
+ '<div class="bub"><b>Xayrli tong, Husan!</b>Bugun 8 ta savol qoldi</div><p style="font:600 13px var(--fb);color:var(--on-pri);margin-top:14px">Jinoyat huquqi · 3-bo‘lim</p><h2 style="font:800 26px/1.1 var(--fd);margin:2px 0 12px">Jinoyat tarkibi</h2><div class="row" style="gap:10px"><span class="pbar" style="flex:1"><b style="--v:.6"></b></span><b style="font:800 16px var(--fd)">12/20</b></div><div class="b3" style="margin-top:14px">Bugungi qadam'+ic('chev-r','sm')+'</div></div>'+
+ '<div class="card"><div class="row" style="gap:12px"><span style="width:46px;height:50px;background:#FFE6D6;color:var(--fire);display:grid;place-items:center;clip-path:path(\'M23 0 46 8v18c0 13-10 21-23 24C10 47 0 39 0 26V8z\')">'+ic('flame','lg')+'</span><div><b style="font:800 18px var(--fd)">14 kunlik seriya</b><p class="mute">Bugun mashq qilsangiz — 15 kun</p></div></div><div class="days">'+['Du','Se','Ch','Pa','Ju','Sh','Ya'].map((d,i)=>'<div class="'+(i<4?'d':i===4?'t':'')+'"><i>'+(i<5?ic('flame','sm'):'')+'</i>'+d+'</div>').join('')+'</div></div>'+
+ '<div class="tiles"><div class="tl" style="--tc:#E5394B;--tc2:#FFC2C9;--tc3:#FFF0F2;--tci:#8E1B28"><span class="ti">'+ic('radio')+'</span><div><b>Jonli seminar</b><small>bugun 14:00</small></div></div><div class="tl" style="--tc:#7C3AED;--tc2:#D9C7FF;--tc3:#F4EEFF;--tci:#4C1D95"><span class="ti">'+ic('swords')+'</span><div><b>Duel</b><small>2 ta chaqiruv</small></div></div><div class="tl" style="--tc:#D97706;--tc2:#FBD38D;--tc3:#FFF7E6;--tci:#7A3E00"><span class="ti">'+ic('fingerprint')+'</span><div><b>Kunning ishi</b><small>04:12 qoldi</small></div></div></div>',{p,dk,tab:0});}
+
+const S=[];
+S.push(['Bosh (yorug‘)','A+ tuzilmasi: bitta zumrad hero, Doysecha pufagi, marjon 3D «Bugungi qadam», seriya, 3 ta havola plitasi (seminar, duel, kunning ishi). Yangiliklar Boshda yo‘q — ular DOYSE markazida.',bosh()]);
+S.push(['Bosh (Telegram tungi)','Tungi rejim: fon #17212B (Telegram bilan bir xil), hero va tugma o‘z rangida qoladi, plitalar to‘q tonda.',bosh('p1',true)]);
+S.push(['Tayyorlov · 8 fan yo‘li','Tepada 8 ta fan (src/fan.mjs), tanlangan fan rangida bo‘lim banneri va yo‘l xaritasi: bajarilgan, joriy (BOSHLASH), qulf. Doysecha yorlig‘i fan rangida.',frame(
+ '<div class="row sp"><span class="row" style="gap:10px"><span style="width:38px;height:38px;border-radius:12px;background:var(--pri);color:#fff;display:grid;place-items:center;box-shadow:0 3px 0 var(--pri3)">'+ic('book','sm')+'</span><div><b class="h2">Tayyorlov</b><p class="mute" style="font-size:12.5px">8 fan · 2 tasi ochiq</p></div></span><span class="chip" style="color:#C8303F;font-size:14px">'+ic('archive','sm')+'Xatolar 12</span></div>'+
+ '<div class="subj">'+FANS.map((f,i)=>'<div class="sj'+(i===0?' on':'')+(f[5]?'':' soon')+'"><i style="background:'+f[4]+'">'+(f[5]?ic(f[3]):ic('lock','sm'))+'</i>'+f[2]+'</div>').join('')+'</div>'+
+ '<div class="unit" style="background:#F5B83D;color:#3A2600">'+ic('scale','lg')+'<div style="flex:1"><small>3-bo‘lim · 6 mavzudan 3 tasi</small><b>Jinoyat huquqi</b></div><span style="width:40px;height:40px;border-radius:12px;background:rgba(255,255,255,.55);display:grid;place-items:center">'+ic('file')+'</span></div>'+
+ '<div class="path" style="--sjc:#F5B83D"><svg width="358" height="420" style="position:absolute;inset:0"><path d="M150 30 C 230 60, 250 110, 200 150 S 90 200, 110 260 S 220 320, 200 380" fill="none" stroke="var(--line2)" stroke-width="5" stroke-dasharray="2 12" stroke-linecap="round"/></svg>'+
+ '<span class="nd done" style="left:116px;top:4px">'+ic('check','lg')+'</span><span class="nl" style="left:196px;top:24px">Jinoyat tushunchasi</span>'+
+ '<span class="nd done" style="left:170px;top:104px">'+ic('check','lg')+'</span><span class="nl" style="left:40px;top:124px">Jinoyat obyekti</span>'+
+ '<span class="nd done" style="left:76px;top:196px">'+ic('check','lg')+'</span><span class="nl" style="left:160px;top:214px">Obyektiv tomon</span>'+
+ '<span class="start" style="left:150px;top:270px">Subyektiv tomon<small>BOSHLASH</small></span><span class="nd cur" style="left:170px;top:322px">'+ic('star','lg')+'</span>'+
+ '<span style="position:absolute;left:8px;top:300px">'+M('salom',96,{tab:'#F5B83D'})+'</span></div>',{tab:1})]);
+const opts=(mode)=>[['A','Jinoyat obyekti'],['B','Obyektiv tomon'],['C','Subyektiv tomon'],['D','Jinoyat subyekti']].map((o,i)=>{let c='';if(mode==='ok'&&i===1)c='ok';if(mode==='no'&&i===0)c='no';if(mode==='no'&&i===1)c='okd';return '<div class="op '+c+'"><span class="k">'+o[0]+'</span>'+o[1]+(c==='ok'||c==='okd'?ic('check'):c==='no'?ic('x'):'')+'</div>'}).join('');
+const mq=(mode)=>'<div class="prog">'+ic('x')+'<span class="tr"><b style="--v:.7"></b></span>'+(mode==='ok'?'<span class="row" style="gap:3px;color:var(--fire);font:800 16px var(--fd)">'+ic('flame','sm')+'5</span>':'<span class="row" style="gap:3px;color:var(--hint);font:800 16px var(--fd)">'+ic('flame','sm')+'0</span>')+'</div>'+
+ (mode==='ok'?'<div class="row"><span class="streak">'+ic('flame','sm')+'5 tasi ketma-ket!</span><span class="chip" style="height:30px;font-size:13px;color:var(--link);background:var(--soft);border-color:var(--soft-line)">14 / 20</span></div>':'<span class="chip" style="height:30px;font-size:13px;color:var(--link);background:var(--soft);border-color:var(--soft-line);align-self:flex-start">15 / 20</span>')+
+ '<p class="qt">Jinoyat sodir etilgan vaqt, joy, usul va vosita jinoyat tarkibining qaysi elementiga kiradi?</p><div style="display:grid;gap:10px">'+opts(mode)+'</div>'+
+ (mode==='ok'?'<div class="sheet ok">'+M('togri',96,{tab:'#F5B83D'})+'<h3><i>'+ic('check','sm')+'</i>Barakalla! To‘g‘ri</h3><p>Vaqt, joy, usul va vosita — obyektiv tomonning ixtiyoriy belgilari.</p><span class="src">'+ic('book','sm')+'Manba: Jinoyat huquqi. Umumiy qism</span><div class="b3 ok" style="margin-top:6px">Davom etish</div></div>':
+ '<div class="sheet no">'+M('hechqisi',96,{tab:'#F5B83D'})+'<h3><i>'+ic('x','sm')+'</i>Hechqisi yo‘q!</h3><p>To‘g‘ri javob — <b>obyektiv tomon</b>. Vaqt, joy, usul va vosita uning ixtiyoriy belgilari.</p><span class="src">'+ic('archive','sm')+'Xatolar jildiga qo‘shildi · Manba: Jinoyat huquqi</span><div class="b3 no" style="margin-top:6px">Tushundim</div></div>');
+S.push(['Mashq · to‘g‘ri','A+ dagi kabi: progress, kombo, savol, A–D variantlar, pastdan yashil varaq + Doysecha «To‘g‘ri!» va manba qatori.',frame(mq('ok'),{title:'Aqlli mashq',sub:'Jinoyat huquqi',back:'Orqaga'})]);
+S.push(['Mashq · xato','Qizil varaq, to‘g‘ri javob uzuq yashil, «Hechqisi yo‘q» Doysecha; savol Xatolar jildiga tushadi.',frame(mq('no'),{title:'Aqlli mashq',sub:'Jinoyat huquqi',back:'Orqaga'})]);
+S.push(['Natija','Doysecha «G‘olib», zumrad natija kartasi (85% halqa, 17/20), mavzular bo‘yicha, bitta marjon tugma.',frame(
+ '<div class="row" style="gap:12px">'+M('golib',96)+'<div><h1 class="h1" style="font-size:24px">Ajoyib natija, Husan!</h1><p class="mute">Kechagidan 3 ta ko‘p to‘g‘ri javob</p></div></div>'+
+ '<div class="hero" style="display:flex;align-items:center;gap:16px"><span class="ring"><svg width="96" height="96"><circle cx="48" cy="48" r="40" fill="none" stroke="var(--pri3)" stroke-width="11"/><circle cx="48" cy="48" r="40" fill="none" stroke="var(--acc)" stroke-width="11" stroke-linecap="round" stroke-dasharray="214 252"/></svg><b>85%</b></span><div><b style="font:900 44px/1 var(--fd)">17<span style="font-size:22px;opacity:.8"> / 20</span></b><p style="font:600 13px var(--fb);color:var(--on-pri);margin-top:4px">to‘g‘ri javob · 6 daq 12 son</p></div></div>'+
+ '<div class="card" style="display:grid;gap:12px"><div class="row sp"><b class="h2" style="font-size:16px">Mavzular bo‘yicha</b><span class="mute">20 savol</span></div>'+[['Jinoyat tarkibi','9/10','#F5B83D',.9],['Obyektiv tomon','5/6','#0E9F9A',.83],['Subyektiv tomon','3/4','#A855F7',.75]].map(r=>'<div class="mrow"><i style="background:'+r[2]+'">'+ic('scale','sm')+'</i>'+r[0]+'<b style="font:800 15px var(--fd)">'+r[1]+'</b><span class="tr"><b style="background:'+r[2]+';--v:'+r[3]+'"></b></span></div>').join('')+'</div>'+
+ '<div style="margin-top:auto;display:grid;gap:12px"><div class="b3">Xatolarni takrorlash'+ic('chev-r','sm')+'</div><div class="b3 gh">Bosh sahifaga</div></div>',{title:'Test natijasi',sub:'Jinoyat huquqi'})]);
+const TEAMS=[['BAYT','B','#E5394B','#B02232',5],['LOGOS','L','#1D9BF0','#1578BD',6],['SIGMA','S','#7C3AED','#5B21B6',4],['QALQON','Q','#0E9F6E','#0A7550',5],['AMID','A','#F97316','#C2410C',3]];
+S.push(['Seminar · lobbi (Dars tabi)','Zumrad hero: JONLI, xona kodi, ulanganlar soni (faqat raqam yangilanadi). 5 jamoa — 3D kartalar, bitta marjon tugma.',frame(
+ '<div class="hero"><span class="deco" style="width:200px;height:200px;right:-60px;top:-80px"></span><div class="row sp"><span class="live"><i></i>JONLI</span><span style="font:600 13px var(--fb);color:var(--on-pri)">Jinoyat huquqi · 104-guruh</span></div><div class="row sp" style="margin-top:14px;align-items:flex-end"><div><p style="font:600 13px var(--fb);color:var(--on-pri)">Xona kodi</p><div class="code"><b>4821</b></div></div><div style="text-align:right"><b style="font:900 46px/1 var(--fd)" id="lobN">23</b><p style="font:600 13px var(--fb);color:var(--on-pri)">talaba ulandi</p></div></div></div>'+
+ '<b class="h2">Jamoangizni tanlang</b><div class="teams">'+TEAMS.map((t,i)=>'<div class="tm'+(i===1?' on':'')+'" style="--tc:'+t[2]+'"><span class="em">'+t[1]+'</span><div><b>'+t[0]+'</b><small>'+(i===1?'Siz · ':'')+t[4]+' kishi</small></div></div>').join('')+'<div class="tm" style="justify-content:center;border-style:dashed;box-shadow:none">'+M('salom',56)+'</div></div>'+
+ '<div style="margin-top:auto;display:grid;gap:8px"><div class="b3">'+ic('check','sm')+'LOGOS — tayyorman</div><p class="mute" style="text-align:center">Ustoz boshlashini kuting</p></div>',{title:'Jonli seminar',sub:'Dars',tab:3})]);
+const ANS=[['tri','#E5394B','#B02232','Hujum tugagach tajovuzkorni urish'],['dia','#1D9BF0','#1578BD','Davom etayotgan hujumni qaytarish'],['cir','#FFC94D','#D9921A','Qasos olish maqsadida zarar yetkazish'],['sq','#16A34A','#0E7A37','Tahdid gumoni bilan oldindan hujum']];
+S.push(['Seminar · savol','Jamoa belgisi, bosqich, katta taymer; 4 ta 3D shakl-rang tugma (sariqda to‘q matn). Tanlangach qolganlari xiralashadi.',frame(
+ '<div class="row sp"><span class="row" style="gap:8px"><span class="em sm" style="--tc:#1D9BF0">L</span><b style="font:800 15px var(--fd)">LOGOS · 62</b></span><span class="chip" style="height:32px;font-size:13px;color:var(--link);background:var(--soft);border-color:var(--soft-line)">EKSPERTIZA · 4/10</span></div>'+
+ '<div><div class="row sp" style="margin-bottom:8px"><span class="mute">Javob vaqti</span><span class="tmr" style="color:var(--btn-edge)">0:18</span></div><div class="tbar"><b style="--v:.62"></b></div></div>'+
+ '<p class="qt" style="font-size:21px">Zaruriy mudofaa holatida qaysi harakat jinoyat hisoblanmaydi?</p><div class="ans">'+ANS.map((a,i)=>'<div class="an'+(i===1?' sel':' dim')+(i===2?' yel':'')+'" style="--ac:'+a[1]+';--ae:'+a[2]+'">'+(i===1?'<span class="okp">'+ic('check','sm')+'Yuborildi</span>':'')+shp(a[0])+a[3]+'</div>').join('')+'</div>'+
+ '<p class="mute" style="text-align:center;margin-top:auto">Jamoangizdan 4/6 javob berdi · natija ustoz ochganda</p>',{title:'Jonli seminar',sub:'4-savol'})]);
+S.push(['Seminar · kutish','«Keyingi savol…» o‘rniga: qabul qilindi, qayta sanoq, jamoalar jonli jadvali (+ball) va keyingi bosqich tizeri.',frame(
+ '<div class="card row" style="gap:12px;background:var(--ok-sheet);border-color:#A7E8C6;box-shadow:0 4px 0 #A7E8C6"><span style="width:44px;height:44px;border-radius:50%;background:var(--ok-fill);color:#fff;display:grid;place-items:center">'+ic('check')+'</span><div><b style="font:800 17px var(--fd);color:var(--ok-ink)">Javob qabul qilindi</b><p style="font:500 13px var(--fb);color:var(--ok-mute)">To‘g‘ri javob ustoz ochganda chiqadi</p></div></div>'+
+ '<div><div class="row sp" style="margin-bottom:8px"><span class="mute" style="font-weight:700">Keyingi savolgacha</span><span class="tmr">0:08</span></div><div class="tbar"><b style="--v:.4;background:var(--pri)"></b></div></div>'+
+ '<div class="row sp"><b class="h2">Jamoalar</b><span class="live" style="background:var(--no-sheet)"><i></i>JONLI</span></div><div style="display:grid;gap:6px">'+[[2,74,.86,'+20'],[1,62,.72,'+30'],[0,52,.6,'+10'],[3,41,.47,'+0'],[4,30,.34,'+10']].map((r,i)=>{const t=TEAMS[r[0]];return '<div class="st'+(t[0]==='LOGOS'?' me':'')+'" style="--tc:'+t[2]+'"><span style="color:var(--mute)">'+(i+1)+'</span><span class="em sm">'+t[1]+'</span><span>'+t[0]+'</span><span class="tr"><b style="--v:'+r[2]+'"></b></span><span class="sc">'+r[1]+'</span><span class="dl"'+(r[3]==='+0'?' style="color:var(--hint)"':'')+'>'+r[3]+'</span></div>'}).join('')+'</div>'+
+ '<div class="card" style="margin-top:auto;background:var(--soft);border-color:var(--soft-line);box-shadow:0 4px 0 var(--soft-line)"><div class="row sp"><span class="chip" style="height:26px;font-size:11.5px;background:var(--pri);color:#fff;border:0;box-shadow:none">KEYINGI · KARTOTEKA</span><span class="mute" style="font-size:12.5px">0:08 da ochiladi</span></div><b class="h2" style="display:block;margin-top:8px">5-savol · Ayb shakllari</b><div style="display:grid;gap:6px;margin-top:8px"><i class="sk" style="height:10px;width:92%"></i><i class="sk" style="height:10px;width:70%;background:var(--ink);opacity:.85"></i></div></div>',{title:'Jonli seminar',sub:'Kutish'})]);
+S.push(['Seminar · podium','Jamoa ranglaridagi 3D podium, g‘olib jamoada Doysecha «G‘olib», sizning ballingiz. Bitta tugma — Xatolarni ko‘rish.',frame(
+ '<div style="text-align:center"><p class="mute">Seminar yakunlandi</p><h1 class="h1">SIGMA g‘olib!</h1></div><div class="pod">'+
+ '<div class="pd" style="--tc:#1D9BF0;height:166px">'+M('togri',56,{body:'#7CCBFF',sh:'#4FB2F2',back:'#1578BD'})+'<b>2</b><span>LOGOS</span><small>62 ball</small></div><div class="pd" style="--tc:#7C3AED;height:210px">'+M('golib',64,{body:'#B08CFF',sh:'#9568F5',back:'#5B21B6'})+'<b>1</b><span>SIGMA</span><small>74 ball</small></div><div class="pd" style="--tc:#E5394B;height:140px">'+M('salom',48,{body:'#FF8A96',sh:'#F26674',back:'#B02232'})+'<b>3</b><span>BAYT</span><small>52 ball</small></div></div>'+
+ '<div class="card row" style="gap:14px"><span class="em" style="--tc:#1D9BF0">L</span><div style="flex:1"><p class="mute">Sizning ballingiz</p><b style="font:900 40px/1 var(--fd)" id="cu" data-to="84">84</b></div><div style="text-align:right"><b style="font:800 20px var(--fd)">8/10</b><p class="mute">to‘g‘ri</p></div></div>'+
+ '<div style="margin-top:auto;display:grid;gap:12px"><div class="b3">'+ic('archive','sm')+'2 ta xatoni ko‘rish</div><div class="b3 gh">'+ic('share','sm')+'Natijani ulashish</div></div>',{title:'Jonli seminar',sub:'Natija'})]);
+S.push(['Ustoz pulti','Telefondagi pult: savol, jonli javoblar soni (WebSocket — faqat raqam), taqsimot; katta 3D «Javobni ochish», keyingisi, vaqt/pauza/qulf.',frame(
+ '<div class="row sp"><div><p class="mute">104-guruh · XONA 4821</p><h1 class="h1">Ustoz pulti</h1></div><span class="chip" style="color:var(--ok);font-size:13px;height:32px"><i style="width:8px;height:8px;border-radius:50%;background:var(--ok-fill)"></i>Ulangan</span></div>'+
+ '<div class="card"><div class="row sp"><span class="chip" style="height:28px;font-size:12px;color:var(--link);background:var(--soft);border-color:var(--soft-line);box-shadow:none">4/10 · EKSPERTIZA</span><span class="tmr" style="font-size:24px;color:var(--btn-edge)">0:18</span></div><p style="font:600 15px/1.4 var(--fb);margin-top:10px">Zaruriy mudofaa holatida qaysi harakat jinoyat hisoblanmaydi?</p></div>'+
+ '<div class="card"><div class="row sp" style="align-items:flex-end"><div class="row" style="align-items:baseline;gap:8px"><b style="font:900 56px/1 var(--fd)" id="ansN">17</b><span style="font:700 18px var(--fd);color:var(--hint)">/ 23</span></div><span class="mute" style="text-align:right">javob berdi<br>6 kishi kutilmoqda</span></div><div style="display:grid;gap:7px;margin-top:12px">'+ANS.map((a,i)=>'<div class="row" style="gap:10px;color:'+a[1]+'">'+shp(a[0])+'<span class="tbar" style="flex:1"><b style="background:'+a[1]+';--v:'+[.18,.65,.12,.06][i]+'"></b></span><b style="font:800 14px var(--fd);color:var(--ink);width:22px;text-align:right">'+[3,11,2,1][i]+'</b>'+(i===1?'<span style="color:var(--ok)">'+ic('check','sm')+'</span>':'<span style="width:17px"></span>')+'</div>').join('')+'</div></div>'+
+ '<div style="margin-top:auto;display:grid;gap:12px"><div class="b3 bigb">'+ic('eye','lg')+'Javobni ochish</div><div class="b3 pri">Keyingi savol'+ic('chev-r','sm')+'</div><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px">'+[['timer','+15 s'],['pause','Pauza'],['lock','Qulf']].map(b=>'<div class="b3 gh" style="height:52px;font-size:13px;letter-spacing:.02em">'+ic(b[0],'sm')+b[1]+'</div>').join('')+'</div></div>',{title:'DOYSE · Pult',sub:'ustoz'})]);
+S.push(['DOYSE markazi','Logotip + shior, karusel (Doysecha fan rangida), yangiliklar, HAMKOR — A+ Huquq va Ilmiy agent o‘z ranglarida, TOP-10 + siz.',frame(
+ '<div class="row sp"><span class="row" style="gap:8px">'+L.gavel(36)+WM(28)+'</span><span class="mute">10-oktabr</span></div><p style="font:700 15px var(--fd);color:var(--link);margin-top:-6px">Barcha huquq fanlari — bitta dosyeda</p>'+
+ '<div class="car"><div class="cs" style="background:#F97316"><span class="tag">YANGI FAN</span><div><h3>Mehnat huquqi tez kunda</h3><p>Yangi Mehnat kodeksi asosida</p></div>'+M('hayrat',96,{tab:'#FFC94D'})+'</div><div class="cs" style="background:#7C3AED"><span class="tag">MUSOBAQA</span><h3>Haftalik liga</h3></div></div><div class="dots"><i class="on"></i><i></i><i></i></div>'+
+ '<div class="row sp"><b class="h2">Yangiliklar</b><span style="font:700 13px var(--fd);color:#C8303F">2 yangi</span></div>'+
+ '<div class="nw"><span class="ni u" style="background:#0E9F9A">'+ic('calendar')+'</span><div><b>Juma 14:00 — DHN jonli seminari</b><small>2 soat oldin</small></div></div>'+
+ '<div class="hk2"><div class="hk" style="background:linear-gradient(140deg,#002C86,#001633)"><span class="t">HAMKOR</span><span class="lg">A+</span><div><b>A+ Huquq</b><small>Milliy sertifikatga tayyorlov</small></div></div><div class="hk" style="background:linear-gradient(140deg,#1E1B4B,#4338CA)"><span class="t">HAMKOR</span><span class="lg" style="font-size:20px">IA</span><div><b>Ilmiy agent</b><small>Maqola, dissertatsiya, patent</small></div></div></div>'+
+ '<div class="row sp"><b class="h2">Haftaning TOP-10</b><span class="mute">barcha fanlar</span></div><div class="t10"><div><span class="md" style="background:#FFC94D;color:#4A2C00">1</span>Dilnoza R.<b style="font:800 14px var(--fd)">2 480</b></div><div class="me"><span class="md" style="background:var(--pri);color:#fff">14</span>Siz · Husan<b style="font:800 14px var(--fd)">1 240</b></div></div>',{tab:2})]);
+S.push(['Premium','Haqiqiy narxlar (src/premium.mjs): 19 000 / 30 kun, 49 000 / 120 kun, taklif 9 900 (24 soat), jamoa −25% (4 kishidan), 3 kun sinov. Bitta tugma — Payme.',frame(
+ '<div class="hero" style="display:flex;align-items:center;gap:12px;padding:14px"><span class="deco" style="width:160px;height:160px;right:-50px;top:-60px"></span>'+M('golib',88)+'<div><h1 style="font:900 28px/1.05 var(--fd)">DOYSE Premium</h1><p style="font:600 14px var(--fb);color:var(--on-pri);margin-top:4px">Bitta obuna — barcha fanlar</p></div></div>'+
+ '<div class="offer">'+ic('gift','lg')+'<div><b>Birinchi oy — 9 900 so‘m</b><small>Faqat siz uchun · 24 soat</small></div><span class="tm2">23:41</span></div>'+
+ '<div class="ben">'+[['infinity','Cheksiz mashq'],['zap','Blits'],['archive','Xatolar jildi'],['book','Premium izohlar']].map(b=>'<div>'+ic(b[0],'sm')+b[1]+'</div>').join('')+'</div>'+
+ '<div class="plan on"><span class="rd"></span><div><b>Oylik</b><small>30 kun</small></div><div class="pr"><b>9 900</b><s>19 000 so‘m</s></div></div><div class="plan"><span class="rd"></span><div><b>Semestr</b><small>120 kun · oyiga 12 250</small></div><div class="pr"><b>49 000</b><small>so‘m</small></div></div>'+
+ '<p class="mute" style="text-align:center;font-size:12.5px">Jamoadan 4 kishi to‘lasa −25% · 3 kun bepul sinov</p><div style="margin-top:auto;display:grid;gap:10px"><div class="b3">Payme orqali · 9 900 so‘m</div><p style="text-align:center;font:700 14px var(--fd);color:var(--link)">Karta orqali chek yuborish</p></div>',{title:'Premium',sub:'DOYSE'})]);
+S.push(['Profil','Avatar, Premium holati, 4 statistika plitasi, nishonlar (olti burchak), sozlamalar. Premium kirishi faqat shu yerda va markazda.',frame(
+ '<div class="row" style="gap:14px"><span class="av2">H</span><div style="flex:1"><h1 class="h1" style="font-size:24px">Husan</h1><p style="font:700 13px var(--fd);color:var(--link)">Premium · 24-dekabrgacha</p></div><span class="chip" style="width:42px;justify-content:center;padding:0;color:var(--link)">'+ic('edit','sm')+'</span></div>'+
+ '<div class="stt"><div><b>1 248</b><small>jami javob</small></div><div><b>82%</b><small>aniqlik</small></div><div><b style="color:var(--fire)">21 kun</b><small>eng uzun seriya</small></div><div style="background:var(--pri);border-color:var(--pri);box-shadow:0 4px 0 var(--pri3);color:#fff"><b>2-o‘rin</b><small style="color:var(--on-pri)">seminar jamoasi LOGOS</small></div></div>'+
+ '<div class="card"><div class="row sp"><b class="h2" style="font-size:16px">Nishonlar</b><span class="mute">4 / 8</span></div><div class="bdg" style="margin-top:12px">'+[['#E5394B','target','Birinchi qadam'],['#F97316','flame','Bir hafta'],['#1D9BF0','users','Jamoa'],['#7C3AED','swords','Duel g‘olibi'],['#CBD5D3','lock','Liga'],['#CBD5D3','lock','8 fan']].map(b=>'<div><i style="background:'+b[0]+'">'+ic(b[1],'sm')+'</i>'+b[2]+'</div>').join('')+'</div></div>'+
+ '<div class="card lst" style="padding:2px 14px">'+[['bell','Eslatma vaqti','20:00'],['globe','Til','O‘zbekcha'],['send','Telegram','bog‘langan'],['help','Yordam','']].map(r=>'<div>'+ic(r[0])+r[1]+'<span>'+r[2]+'</span>'+ic('chev-r','sm')+'</div>').join('')+'</div>',{tab:4})]);
+
+document.getElementById('grid').innerHTML=S.map((s,i)=>'<div class="fr"><div id="s'+(i+1)+'">'+s[2]+'</div><div class="cap"><span class="n">'+(i+1)+'</span><div><b>'+s[0]+'</b><p>'+s[1]+'</p></div></div></div>').join('');
+document.getElementById('pals').innerHTML=['p1','p2','p3'].map((p,i)=>'<div class="fr"><div id="pal'+(i+1)+'">'+bosh(p)+'</div><div class="cap"><span class="n" style="background:'+PAL[p][1]+'">'+(i+1)+'</span><div><b>'+PAL[p][0]+(i===0?' — tavsiya':'')+'</b><p>'+['Zumrad yuza + marjon tugma: A+ ko‘k/oltin va Ilmiy agent indigodan eng uzoq; huquq — «adolat yashili», energiya — marjon.','Binafsha + laym: eng shov-shuvli, lekin binafsha Ilmiy agent indigosiga yaqin — ekotizimda adashish xavfi.','Malina + moviy: qaynoq, sport ruhida; malina xato (qizil) rangiga yaqin — mashqda chalkashlik xavfi.'][i]+'</p></div></div></div>').join('');
+document.getElementById('pj').innerHTML='<div class="proj p1" id="s15"><div class="pjh">'+L.gavel(46,'#fff','#00A389')+WM(34,'#fff')+'<div class="stg">'+['BLITS','BRIFING','EKSPERTIZA','KARTOTEKA','VERDIKT'].map((x,i)=>'<span class="'+(i===2?'on':'')+'">'+x+'</span>').join('')+'</div><span style="margin-left:auto;font:700 16px var(--fb)">doyse.uz · xona <b style="font:900 30px var(--fd);letter-spacing:.1em;margin-left:6px">4821</b></span></div>'+
+ '<div class="pjb"><div class="pjq"><div class="row sp"><span class="live" style="background:#FFE3E6"><i></i>4-SAVOL / 10</span><span style="font:700 18px var(--fd);color:#4D6662">Javob berdi: <b style="color:#0B2A26">17 / 23</b></span></div><p>Zaruriy mudofaa holatida qaysi harakat jinoyat hisoblanmaydi?</p><div class="pans">'+ANS.map((a,i)=>'<div class="an'+(i===2?' yel':'')+'" style="--ac:'+a[1]+';--ae:'+a[2]+'">'+shp(a[0])+a[3]+'</div>').join('')+'</div></div>'+
+ '<div class="side"><div class="pt"><div><p style="font:700 16px var(--fb)">Qolgan vaqt</p><b>0:18</b></div>'+M('oylayapti',104)+'</div><div class="race"><b style="font:800 22px var(--fd)">Jamoalar</b>'+[[2,74,.86],[1,62,.72],[0,52,.6],[3,41,.47],[4,30,.34]].map(r=>{const t=TEAMS[r[0]];return '<div class="st" style="--tc:'+t[2]+'"><span class="em sm">'+t[1]+'</span><span>'+t[0]+'</span><span class="tr"><b style="--v:'+r[2]+'"></b></span><span class="sc" style="font:900 20px var(--fd)">'+r[1]+'</span></div>'}).join('')+'</div></div></div></div><div class="cap"><span class="n">15</span><div><b>Proyektor shtabi · 1280×720</b><p>Zumrad sarlavha + bosqichlar, oq savol kartasi 40 px, 4 ta 3D shakl-rang javob, marjon taymer va jamoalar poygasi. Yorug‘ sinfda uzoqdan o‘qiladi.</p></div></div>';
+
+/* motion safety: har ekranda faqat birinchi maskot jonli (nafas+ko'z = 2 cheksiz) */
+document.querySelectorAll('.ph,.proj,.moods').forEach(ph=>ph.querySelectorAll('.msc').forEach((m,i)=>{if(i)m.classList.add('still')}));
+document.querySelectorAll('.ph .live').forEach(l=>{const ph=l.closest('.ph');ph.querySelectorAll('.msc').forEach(m=>m.classList.add('still'))});
+const H=document.documentElement;
+if(/[?&]shot/.test(location.search)||/Telegram-Android.*\bLOW\b/i.test(navigator.userAgent)||matchMedia('(prefers-reduced-motion: reduce)').matches)H.classList.add('lite');
+if(/[?&]cap/.test(location.search))H.classList.add('capture');
+document.addEventListener('visibilitychange',()=>H.classList.toggle('paused',document.hidden));
+const io=new IntersectionObserver(es=>es.forEach(x=>x.target.classList.toggle('off',!x.isIntersecting)));document.querySelectorAll('.ph,.proj,.panel').forEach(s=>io.observe(s));
+if(!H.classList.contains('lite')){const n=document.getElementById('lobN');let c=23;setInterval(()=>{n.textContent=++c>28?(c=23):c},2200);}
+</script>
+</body></html>

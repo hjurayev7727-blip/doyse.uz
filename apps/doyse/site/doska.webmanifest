@@ -1,0 +1,19 @@
+{
+  "id": "/doska",
+  "name": "DOYSE Doska",
+  "short_name": "DOYSE Doska",
+  "description": "Sinfxona doskasi: DOYSE seminarini katta ekranda ko‘rsatadi. Boshqaruv — ustoz telefonida.",
+  "lang": "uz",
+  "start_url": "/doska",
+  "scope": "/doska",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#04110E",
+  "theme_color": "#04110E",
+  "icons": [
+    {"src": "icon-192.png?v=2", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "favicon.svg?v=1", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}

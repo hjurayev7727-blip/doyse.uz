@@ -1,0 +1,459 @@
+{
+ "questions": [
+  {
+   "i": 0,
+   "v": "fix",
+   "why": "«Davlat organi» boshqa toifadan, to‘g‘ri javob ko‘rinib qolgan. U ishonarliroq «Sud amaliyoti» bilan almashtirildi.",
+   "fix": {
+    "q": "Jinoyat huquqi tushunchasi qo‘llaniladigan ma’nolar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Sud amaliyoti",
+     "Qonun sohasi",
+     "Fan tarmog‘i",
+     "O‘quv predmeti"
+    ],
+    "e": "Jinoyat huquqi qonun sohasi, huquq tarmog‘i, fan tarmog‘i va o‘quv predmeti ma’nolarida qo‘llanadi. Sud amaliyoti bu ro‘yxatda yo‘q.",
+    "a": "",
+    "jk": "",
+    "par": "1",
+    "iq": "1) qonun sohasi; 2) huquq tarmogʻi; 3) fan tarmogʻi; 4) oʻquv predmeti.",
+    "l": 1,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "Darslikka mos, iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "Predmet ta’rifi darslikka mos, variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "fix",
+   "why": "Vaziyat qiyosiy-huquqiy metodni to‘g‘ri qo‘llaydi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Olim A. turli davlatlar qonunchiligini solishtirib, qonun ijodkorligi uchun xulosalar chiqardi. U qaysi metoddan foydalandi?",
+    "o": [
+     "Qiyosiy-huquqiy metod",
+     "Tarixiy-huquqiy metod",
+     "Formal-yuridik metod",
+     "Sotsiologik metod"
+    ],
+    "e": "Turli davlatlarning huquq tizimi va qonunchiligini solishtirishga imkon beradigan metod qiyosiy-huquqiy metoddir; tarixiy metod o‘tmish tajribasiga tayanadi.",
+    "a": "",
+    "jk": "",
+    "par": "2",
+    "iq": "qonun ijodkorligi, huquqni qoʻllash va ilmiy tadqiqot maqsadlarida turli davlatlarning huquq tizimi va qonunchiligini solishtirishga imkon beradigan qiyosiy-huquqiy metod",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "Tizimli metod tavsifi darslikka mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Umumiy prevensiya to‘g‘ri qo‘llangan.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Maxsus prevensiya to‘g‘ri qo‘llangan.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "fix",
+   "why": "To‘g‘ri variant eng uzun edi, uzunliklar tenglashtirildi.",
+   "fix": {
+    "q": "JK ijtimoiy munosabatlarni jinoyat sodir etilishidan avval qanday himoya qiladi?",
+    "o": [
+     "Qilmishlarni taqiqlab, faoliyat chegarasini belgilash orqali",
+     "Aybdorga jazo qo‘llab, buzilgan huquqni tiklash orqali",
+     "Jabrlanuvchi zararini undirish tartibini belgilash orqali",
+     "Jinoyatni tergov qilish tartibini belgilash orqali"
+    ],
+    "e": "Jinoyatdan avval himoya qilmishlarni taqiqlash va yo‘l qo‘yiladigan faoliyat chegarasini belgilash orqali bo‘ladi. Jazo orqali huquqni tiklash jinoyatdan keyingi yo‘l.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "jinoyat sodir etilishidan avval maʼlum qilmishlarni taqiqlash yoki tegishli xulq-atvorga rioya etish, yaʼni huquqiy jihatdan yoʻl qoʻyiladigan faoliyat chegaralarini belgilash orqali",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 8,
+   "v": "fix",
+   "why": "99-modda darslikda faqat misol, hal qiluvchi norma emas. Shuning uchun a bo‘shatildi.",
+   "fix": {
+    "q": "A. yangi tug‘ilgan chaqaloqqa nisbatan jinoyat sodir etdi. Chaqaloq JK muhofazasi nuqtayi nazaridan shaxs deb tan olinadimi?",
+    "o": [
+     "Ha, yoshi va salomatligi ahamiyatga ega emas",
+     "Yo‘q, chunki u muomalaga layoqatsiz",
+     "Ha, faqat tug‘ilganiga bir yil bo‘lsa",
+     "Yo‘q, chunki ijtimoiy aloqalari yo‘q"
+    ],
+    "e": "Muhofaza obyekti sifatida shaxs deb tan olinishi uchun yosh, kelib chiqish va salomatlik ahamiyatga ega emas. Yangi tug‘ilgan chaqaloq ham shaxs hisoblanadi.",
+    "a": "",
+    "jk": "",
+    "par": "3",
+    "iq": "Insonning JK tomonidan muhofaza obyekti sifatidagi shaxs deb tan olinishi uchun uning yoshi, ijtimoiy kelib chiqishi, salomatligi va boshqa holatlar ahamiyatga ega emas",
+    "l": 1,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 9,
+   "v": "drop",
+   "why": "Konstitutsiya modda raqamini yodlashga oid, amaldagi (2023-yil) Konstitutsiya tahririda raqam mosligi shubhali. Jinoyat huquqiga oid qiymati past.",
+   "fix": null
+  },
+  {
+   "i": 10,
+   "v": "ok",
+   "why": "Tarbiya mohiyati darslikka mos, eski bankdagi «vazifa» savolidan burchagi farqli.",
+   "fix": null
+  },
+  {
+   "i": 11,
+   "v": "ok",
+   "why": "«Qaysi moddada» turi, jk bo‘sh, kalit to‘g‘ri.",
+   "fix": null
+  },
+  {
+   "i": 12,
+   "v": "fix",
+   "why": "Darslikdagi ta’rifga aniq tayanadi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Jinoyat-huquqiy prinsiplar jinoiy javobgarlikning nimalarini belgilovchi tayanch g‘oyalardir?",
+    "o": [
+     "Asoslari, yo‘nalishi va hajmini",
+     "Muddati, shakli va ijro tartibini",
+     "Subyekti, obyekti va oqibatlarini",
+     "Turi, joyi va sodir etilish vaqtini"
+    ],
+    "e": "Prinsiplar Kodeks vazifalaridan kelib chiqib, jinoiy javobgarlikning umumiy asoslarini, yo‘nalishini va hajmini belgilovchi tayanch g‘oyalardir.",
+    "a": "",
+    "jk": "",
+    "par": "4",
+    "iq": "jinoiy javobgarlikning umumiy asoslarini, yoʻnalishini va hajmini belgilovchi tayanch gʻoyalardir",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 13,
+   "v": "fix",
+   "why": "«Qonun orqaga qaytmaydi» varianti doktrinada nullum crimen mazmuniga kiradi (lex praevia), shu sabab bahsli. U «ne bis in idem» bilan almashtirildi.",
+   "fix": {
+    "q": "«Nullum crimen sine lege» prinsipining an’anaviy mazmuni nimada?",
+    "o": [
+     "Faqat qonun taqiqlagan xatti-harakat jinoyat sanaladi",
+     "Qonunni bilmaslik javobgarlikdan ozod qilmaydi",
+     "Jinoyat uchun faqat sud javobgarlikka tortadi",
+     "Bir jinoyat uchun ikki marta jazolanmaydi"
+    ],
+    "e": "Asosiy va an’anaviy mazmun: aynan qonun bilan taqiqlangan xatti-harakatgina jinoyatdir. Ikki marta javobgarlik taqiqi odillik prinsipiga tegishli.",
+    "a": "4",
+    "jk": "4-m. 1-q.",
+    "par": "5",
+    "iq": "u aynan qonun bilan taqiqlangan xatti-harakatgina jinoyat ekanligini anglatadi",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 14,
+   "v": "fix",
+   "why": "To‘g‘ri variantdagi «jazosi» so‘zi javobni ochib qo‘yardi. U boshqa jazo turi bilan almashtirildi.",
+   "fix": {
+    "q": "Qonuniylik prinsipiga ko‘ra jazo sirasiga kirmaydigan «boshqa huquqiy oqibatlar» qatorida qaysi biri yo‘q?",
+    "o": [
+     "Axloq tuzatish ishlari",
+     "Sudlanganlik",
+     "Tibbiy majburlov choralari",
+     "Javobgarlikdan ozod qilish"
+    ],
+    "e": "Boshqa huquqiy oqibatlarga javobgarlik va jazodan ozod qilish, tibbiy majburlov choralari va sudlanganlik kiradi. Axloq tuzatish ishlari esa jazo turi.",
+    "a": "",
+    "jk": "",
+    "par": "5",
+    "iq": "jinoiy javobgarlik va jazodan ozod qilishning barcha koʻrinishi, tibbiy yoʻsindagi majburlov choralarini qoʻllash, sudlanganlik va hokazolar boshqa huquqiy oqibatlar jumlasiga kiradi",
+    "l": 3,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 15,
+   "v": "ok",
+   "why": "Darslikka va JK 4-m. ishorasiga (Konstitutsiya 28-m.) mos.",
+   "fix": null
+  },
+  {
+   "i": 16,
+   "v": "fix",
+   "why": "Savol ta’rifni deyarli so‘zma-so‘z takrorlardi. U darslikdagi bezorilik misoli asosidagi vaziyatga aylantirildi.",
+   "fix": {
+    "q": "Bezorilikda ayblangan A. va B.ning ishida sud ulardan hech birini ikkinchisidan afzal ko‘rmadi. Bu tenglik prinsipining qaysi ko‘rinishi?",
+    "o": [
+     "Xususiy ko‘rinishi",
+     "Umumiy ko‘rinishi",
+     "Konstitutsiyaviy ko‘rinishi",
+     "Protsessual ko‘rinishi"
+    ],
+    "e": "Xususiy ko‘rinish bir xil jinoyat sodir etgan shaxslarni bir-biridan ustun qo‘yishga yo‘l qo‘ymaydi. Umumiy ko‘rinish huquqiy maqomning fundamental asoslariga taalluqli.",
+    "a": "5",
+    "jk": "5-m.",
+    "par": "6",
+    "iq": "Jinoyat huquqi uchun xususiy koʻrinish tenglik prinsipida bir xil jinoyat sodir etgan shaxslar bir-biridan ustun qoʻyilishiga yoʻl qoʻymaydi.",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 17,
+   "v": "ok",
+   "why": "Darslikka mos, variantlar teng va bir shaklda.",
+   "fix": null
+  },
+  {
+   "i": 18,
+   "v": "fix",
+   "why": "JK 6-moddasi samaradorlik haqida emas, bu fikr doktrinal. Shuning uchun a bo‘shatildi.",
+   "fix": {
+    "q": "Jamoatchilik vakillarini tarbiyaga jalb qilish yo‘li bilan o‘tkazilayotgan islohotlar nimani ta’minlaydi?",
+    "o": [
+     "Jinoyat-huquqiy siyosat samaradorligini",
+     "Jazo muddatlarining qisqarishini",
+     "Jinoyatlar sonining muqarrar kamayishini",
+     "Sud hukmlari sonining ortishini"
+    ],
+    "e": "Jamoatchilikni jalb qilish yo‘li bilan o‘tkazilayotgan islohotlar davlat jinoyat-huquqiy siyosatini amalga oshirish samaradorligini ta’minlaydi.",
+    "a": "",
+    "jk": "",
+    "par": "7",
+    "iq": "Xuddi shu yoʻl bilan oʻtkazilayotgan islohotlar davlatning jinoyat-huquqiy siyosatini amalga oshirishning samaradorligini taʼminlaydi",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 19,
+   "v": "fix",
+   "why": "To‘g‘ri variant eng uzun, «guvohlar» varianti esa bema’ni edi. Uzunliklar tenglashtirildi.",
+   "fix": {
+    "q": "Qonun jamoatchilik vakillarini jalb qilishga asosiy e’tiborni qaysi shaxslar axloqini tuzatishga qaratadi?",
+    "o": [
+     "Ozodlikdan mahrum etishdan ozod qilinganlar",
+     "Koloniyada jazo o‘tayotgan mahkumlar",
+     "Ma’muriy jazoga tortilgan shaxslar",
+     "Jinoyatga tayyorgarlik ko‘rganlar"
+    ],
+    "e": "Asosiy e’tibor ozodlikdan mahrum etish muassasasidan ozod qilinganlar va ijtimoiy xavfli qilmish sodir etgan voyaga yetmaganlarni tarbiyalashga qaratiladi.",
+    "a": "",
+    "jk": "",
+    "par": "7",
+    "iq": "Qonun asosiy eʼtiborni ozodlikdan mahrum etish muassasasidan ozod qilingan shaxslar axloqini tuzatish, ijtimoiy xavfli qilmish sodir etgan voyaga yetmaganlarni tarbiyalashga jamoatchilik vakillarini jalb qilishga qaratadi.",
+    "l": 2,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 20,
+   "v": "ok",
+   "why": "JK 7-m. 3-q. ga mos, jk bo‘sh («qaysi qismda» turi).",
+   "fix": null
+  },
+  {
+   "i": 21,
+   "v": "fix",
+   "why": "To‘g‘ri variant ancha uzun edi, variantlar tenglashtirildi.",
+   "fix": {
+    "q": "Jazo tayinlashning zarurligi nimani belgilashda namoyon bo‘ladi?",
+    "o": [
+     "Jinoyatga qo‘llanishi mumkin jazo turi va miqdorini",
+     "Shaxsni tarbiyalashga yetadigan eng kam jazoni",
+     "Jazoni ijro etish muassasasi va rejimini",
+     "Jazodan ozod qilish asoslari va shartlarini"
+    ],
+    "e": "Zarurlik umumiy xususiyatga ega: jinoyatga qo‘llanishi mumkin jazo turi va miqdorini belgilaydi. Shaxsni tarbiyalashga yetadigan eng kam jazoni tanlash yetarlilikka tegishli.",
+    "a": "7",
+    "jk": "7-m. 2-q.",
+    "par": "8",
+    "iq": "Jazo tayinlashning zarurligi sodir etilgan jinoyatga nisbatan qoʻllanilishi mumkin boʻlgan jazo turi va miqdorini belgilashda namoyon boʻlib",
+    "l": 3,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 22,
+   "v": "drop",
+   "why": "Zarurlik/yetarlilik farqi 21-savolda yoritilgan (izohi javobni ochadi). Savol ta’rifni so‘zma-so‘z keltiradi.",
+   "fix": null
+  },
+  {
+   "i": 23,
+   "v": "fix",
+   "why": "Savol darslik jumlasini ko‘chirgan edi. U darslikdagi misol (retsidivist, giyohvand) asosidagi vaziyatga aylantirildi. | variantlar uzunligi tenglashtirildi",
+   "fix": {
+    "q": "Sud jazo tayinlashda B.ning bir necha bor sudlangan retsidivist ekanini va giyohvandlik vositalarini iste’mol qilishini hisobga oldi. Odillikning qaysi mezoni baholandi?",
+    "o": [
+     "Shaxsning xavflilik darajasi",
+     "Jinoyatning og‘irlik darajasi",
+     "Aybning shakli va darajasi",
+     "Qilmish oqibatlarining hajmi"
+    ],
+    "e": "Retsidivlik va giyohvandlik shaxsning g‘ayriijtimoiy xulq-atvoridan dalolat beradi, ya’ni shaxsning ijtimoiy xavfliligini tavsiflaydi. Og‘irlik esa qilmishning obyektiv tomonini bildiradi.",
+    "a": "8",
+    "jk": "8-m. 1-q.",
+    "par": "9",
+    "iq": "Jinoyatchi shaxsining ijtimoiy xavfliligi uning ijtimoiy hayotda tutgan oʻrni, xulq-atvorining huquqqa xilof qatʼiy yoʻnalishga ega ekanligi yoki uning gʻayriijtimoiy xulq-atvoridan dalolat beradi",
+    "l": 2,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 24,
+   "v": "fix",
+   "why": "To‘g‘ri variant boshqalardan ancha uzun edi, qisqartirildi.",
+   "fix": {
+    "q": "Aybning darajasini tavsiflovchi belgilar qatorida qaysi biri yo‘q?",
+    "o": [
+     "Obyektiv tomon",
+     "Ruhiy holat",
+     "Ayb shakli",
+     "Motiv va maqsad"
+    ],
+    "e": "Aybning darajasi ruhiy holat, ayb shakli, motiv, maqsad, kayfiyat va kechinmalarni tavsiflaydi. Obyektiv tomon jinoyatning og‘irlik darajasi bilan ifodalanadi.",
+    "a": "8",
+    "jk": "8-m. 1-q.",
+    "par": "9",
+    "iq": "aybning darajasi bu shaxsning ruhiy holati, ayb shakli, xulq-atvorining motivi, maqsadi, aybdorning kayfiyati, his-hayajoni va turli kechinmalarini umumiy tavsiflovchi kategoriyadir",
+    "l": 3,
+    "k": "emas"
+   }
+  },
+  {
+   "i": 25,
+   "v": "fix",
+   "why": "Savol matni javobni («faqat qasddan») aytib qo‘ygan edi, olib tashlandi.",
+   "fix": {
+    "q": "Tug‘ruqxona hamshirasi A. charchoq tufayli e’tiborsizlik qilib, ikki chaqaloqni almashtirib qo‘ydi; uning g‘arazli niyati bo‘lmagan. A. bolani almashtirish uchun javob beradimi?",
+    "o": [
+     "Yo‘q: moddada faqat qasddan almashtirish nazarda tutilgan",
+     "Ha: ehtiyotsizlik ham bu moddada jazolanadi",
+     "Ha: oqibati og‘ir bo‘lgani uchun javob beradi",
+     "Ha, lekin jazo yengillashtirilib tayinlanadi"
+    ],
+    "e": "Ayb uchun javobgarlik prinsipi bo‘yicha qonun talab qilgan ayb shakli aniqlanadi. 124-moddada faqat qasddan almashtirish jazolanadi, ehtiyotsizlik uchun javobgarlik yo‘q.",
+    "a": "124",
+    "jk": "124-m.",
+    "par": "10",
+    "iq": "mazkur moddada ayb uchun ehtiyotsizlik oqibatida sodir etganlik sifatida jinoiy javobgarlik qoʻllash mumkin emas",
+    "l": 3,
+    "k": "vaz"
+   }
+  },
+  {
+   "i": 26,
+   "v": "fix",
+   "why": "JK 9-moddasida ayb shakllari sanalmagan, savol doktrinal. Shuning uchun a/jk bo‘shatildi.",
+   "fix": {
+    "q": "Ijtimoiy xavfli qilmishga nisbatan shaxsning ruhiy munosabati qanday ko‘rinishlarda namoyon bo‘ladi?",
+    "o": [
+     "Qasd yoki ehtiyotsizlik",
+     "Niyat yoki tayyorgarlik",
+     "Istak yoki befarqlik",
+     "Rozilik yoki e’tiroz"
+    ],
+    "e": "Shaxsning qilmishiga ruhiy munosabati qasd yoki ehtiyotsizlik ko‘rinishida namoyon bo‘ladi; har bir holatda qonun talab qilgan ayb belgilanadi.",
+    "a": "",
+    "jk": "",
+    "par": "10",
+    "iq": "Sodir qilgan ijtimoiy xavfli qilmishiga nisbatan shaxsning ruhiy munosabati qasd yoki ehtiyotsizlik koʻrinishida namoyon boʻladi",
+    "l": 1,
+    "k": "naz"
+   }
+  },
+  {
+   "i": 27,
+   "v": "ok",
+   "why": "Darslikka mos, variantlar bir toifadan.",
+   "fix": null
+  },
+  {
+   "i": 28,
+   "v": "ok",
+   "why": "«Qaysi moddada» turi, qo‘shni moddalar, jk bo‘sh.",
+   "fix": null
+  },
+  {
+   "i": 29,
+   "v": "ok",
+   "why": "Raqamli savol, eski bankdagi vazifalar savollaridan burchagi farqli.",
+   "fix": null
+  }
+ ],
+ "cards": [
+  {
+   "i": 0,
+   "v": "ok",
+   "why": "Darslik bo‘yicha aniq javob.",
+   "fix": null
+  },
+  {
+   "i": 1,
+   "v": "ok",
+   "why": "JK 3-m. ga mos.",
+   "fix": null
+  },
+  {
+   "i": 2,
+   "v": "ok",
+   "why": "JK 4-m. mazmuniga mos.",
+   "fix": null
+  },
+  {
+   "i": 3,
+   "v": "ok",
+   "why": "JK 5-m. ga mos, iqtibos aniq.",
+   "fix": null
+  },
+  {
+   "i": 4,
+   "v": "ok",
+   "why": "JK 6-m. ga mos.",
+   "fix": null
+  },
+  {
+   "i": 5,
+   "v": "ok",
+   "why": "Darslik asosida qisqa sintez, iqtibos matnda bor.",
+   "fix": null
+  },
+  {
+   "i": 6,
+   "v": "ok",
+   "why": "Darslik asosida to‘g‘ri sintez.",
+   "fix": null
+  },
+  {
+   "i": 7,
+   "v": "ok",
+   "why": "JK 9-m. va darslikka mos.",
+   "fix": null
+  }
+ ]
+}

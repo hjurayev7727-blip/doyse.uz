@@ -1,0 +1,892 @@
+{
+ "games": {
+  "tasnif": [
+   {
+    "title": "Bitimning haqiqiy emasligi qaysi elementdagi nuqsondan kelib chiqqan?",
+    "cats": [
+     "Iroda nuqsoni",
+     "Subyekt nuqsoni",
+     "Shakl nuqsoni",
+     "Mazmun nuqsoni"
+    ],
+    "cards": [
+     {
+      "t": "A. B.ga oddiy otni naslli tulpor deb, soxta zootexnik guvohnoma ko‘rsatib sotdi.",
+      "c": 0,
+      "e": "B.ning irodasi aldov bilan shakllangan: uning ichki xohishi tashqi ifodasiga mos emas. Bunday bitim jabrlanuvchi da’vosi bilan haqiqiy emas topiladi.",
+      "s": ""
+     },
+     {
+      "t": "A. oilasiga zarar yetkazish bilan tahdid qilingach, hovlisini B.ga hadya qilish shartnomasini imzoladi.",
+      "c": 0,
+      "e": "Irodani tashqi tazyiq buzgan: shartnoma qo‘rqitish ostida imzolangan. Bu nizoli bitim, uni tahdidga uchragan taraf nizolaydi.",
+      "s": ""
+     },
+     {
+      "t": "A. psixik kasalligi sababli sud qarori bilan muomalaga layoqatsiz deb topilgan, ammo vasiysiz o‘z hovlisini B.ga ijaraga berdi.",
+      "c": 1,
+      "e": "Nuqson bitim tuzgan shaxsning o‘zida: layoqatsiz fuqaro nomidan bitimni faqat vasiy tuza oladi, shu sababli bitim o‘z-o‘zidan haqiqiy emas.",
+      "s": ""
+     },
+     {
+      "t": "A. va B. qonun notarial tasdiqlashni talab qilgan shartnomani notariusga bormay, faqat o‘zaro imzolangan qog‘oz bilan rasmiylashtirdi.",
+      "c": 2,
+      "e": "Iroda, layoqat va mazmun joyida, ammo qonun talab qilgan notarial rasmiylashtirish yo‘q. Bunday bitim o‘z-o‘zidan haqiqiy emas.",
+      "s": ""
+     },
+     {
+      "t": "A. sudda B. foydasiga yolg‘on guvohlik berishi evaziga undan pul olish haqida kelishdi.",
+      "c": 3,
+      "e": "Bitim maqsadi huquq-tartibot va axloq asoslariga ataylab zid: kelishuvning mazmunining o‘zi g‘ayriqonuniy.",
+      "s": "FK 117-m."
+     },
+     {
+      "t": "A. va B. davlat mulki bo‘lgan yer qa’ri uchastkasini xususiy mulk sifatida oldi-sotdi qildi.",
+      "c": 3,
+      "e": "Yer qa’ri davlat mulki, uni xususiy oldi-sotdi qilish qonunga zid. Nuqson bitim mazmunida — taraflar kelishgan shartlarning o‘zida.",
+      "s": "FK 116-m."
+     }
+    ]
+   }
+  ],
+  "juft": [
+   {
+    "title": "Haqiqiy emaslik asosi ↔ uni sudda talab qilishga haqli shaxs",
+    "pairs": [
+     [
+      "Muassasa ustavida aniq cheklangan maqsadlarga zid bitim tuzdi",
+      "Yuridik shaxs, muassis yoki nazorat organi"
+     ],
+     [
+      "Hadya shartnomasi hayotiga tahdid ostida imzolatildi",
+      "Tahdidga uchragan tarafning o‘zi"
+     ],
+     [
+      "Vakil ikkinchi taraf bilan til biriktirib, zararli bitim tuzdi",
+      "Vakolat beruvchi (vakillik qilinuvchi)"
+     ],
+     [
+      "Notarial shakli buzilgan bitim oqibatlarini qo‘llash talabi",
+      "Har qanday manfaatdor shaxs"
+     ]
+    ],
+    "e": "Nizoli bitimni faqat qonunda ko‘rsatilgan shaxs — huquqi buzilgan jabrlanuvchi yoki maxsus subyekt nizolaydi. O‘z-o‘zidan haqiqiy bo‘lmagan bitim oqibatlarini esa har qanday manfaatdor shaxs talab qila oladi.",
+    "s": ""
+   },
+   {
+    "title": "Haqiqiy emaslik oqibati yoki usuli ↔ uning atamasi",
+    "pairs": [
+     [
+      "Layoqatsiz shaxsning foydali bitimi sudda haqiqiy deb topiladi",
+      "Konvalidatsiya"
+     ],
+     [
+      "Olingan narsalar ikki tomonga qaytarilib, avvalgi holat tiklanadi",
+      "Ikki tomonlama restitutsiya"
+     ],
+     [
+      "Qasdi bor tarafning olgani va olishi lozim bo‘lgani davlatga o‘tadi",
+      "Davlat daromadiga undirish"
+     ],
+     [
+      "Ko‘rsatilgan xizmatni qaytarib bo‘lmagani sababli qiymati to‘lanadi",
+      "Pul kompensatsiyasi"
+     ]
+    ],
+    "e": "Umumiy oqibat — taraflarni avvalgi holatga qaytarish. Natura holida qaytarish imkonsiz bo‘lsa, qiymat pulda to‘lanadi; qasddan axloqqa zid bitimda mulk davlatga o‘tadi; ayrim hollarda sud bitimni haqiqiy deb topadi.",
+    "s": ""
+   }
+  ],
+  "duel": [
+   {
+    "q": "Bitim tuzishga majburlash usuli sifatida qo‘rqitishni zo‘rlikdan nima ajratib turadi?",
+    "o": [
+     "Kelajakdagi zarar bilan ruhiy tazyiq",
+     "Jismoniy kuch ishlatilishi",
+     "Faqat uchinchi shaxs qilishi",
+     "Faqat mulkka qaratilgani"
+    ],
+    "c": 0,
+    "e": "Zo‘rlik — jismoniy ta’sir; qo‘rqitish — shaxsga, yaqinlariga yoki mulkiga zarar yetkazish tahdidi orqali irodaga ruhiy ta’sir. Ikkalasi ham bitimni nizoli qiladi.",
+    "s": ""
+   },
+   {
+    "q": "Ikkala taraf axloqqa ataylab zid maqsadda bitim tuzdi, uni faqat A. ijro etdi. B. olgan narsa qanday taqdirlanadi?",
+    "o": [
+     "Davlat daromadiga undiriladi",
+     "A.ga qaytariladi",
+     "B.ning o‘zida qoladi",
+     "Taraflarga teng bo‘linadi"
+    ],
+    "c": 0,
+    "e": "Ikkala tarafda qasd bo‘lsa, B. olgan narsa ham, A.ga berilishi lozim bo‘lgan narsa ham davlat daromadiga undiriladi.",
+    "s": "FK 117-m."
+   },
+   {
+    "q": "10 yoshli bola do‘kondan o‘z cho‘ntak puliga daftar va ruchka sotib oldi. Bu bitim qanday?",
+    "o": [
+     "Haqiqiy mayda maishiy bitim",
+     "O‘z-o‘zidan haqiqiy emas",
+     "Ota-ona da’vosi bilan nizoli",
+     "Vasiy tasdiqlasagina haqiqiy"
+    ],
+    "c": 0,
+    "e": "Olti yoshdan o‘n to‘rt yoshgacha bo‘lgan bolalar mayda maishiy bitimlarni mustaqil tuzadi, shu sababli bunday xarid haqiqiy.",
+    "s": ""
+   },
+   {
+    "q": "O‘n to‘rt yoshga to‘lmagan bola tuzgan, uning o‘zi uchun foydali bitim kimning talabi bilan haqiqiy deb topilishi mumkin?",
+    "o": [
+     "Ota-onasi yoki vasiysining",
+     "Bolaning o‘zining",
+     "Ikkinchi tarafning",
+     "Notariusning"
+    ],
+    "c": 0,
+    "e": "Bunday bitim o‘z-o‘zidan haqiqiy emas, biroq bola manfaati yo‘lida ota-onasi, farzandlikka oluvchilari yoki vasiysi talabi bilan sud uni haqiqiy deb topishi mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Fuqarolar muomalasidan chiqarilgan ob’ekt yuzasidan tuzilgan oldi-sotdi shartnomasi qanday bitim hisoblanadi?",
+    "o": [
+     "O‘z-o‘zidan haqiqiy emas",
+     "Nizoli bitim",
+     "Ro‘yxatdan o‘tsa haqiqiy",
+     "Faqat kelajak uchun bekor"
+    ],
+    "c": 0,
+    "e": "Muomaladan chiqarilgan ob’ektni begonalashtirish qonunga zid, bunday bitim sud qaroridan qat’i nazar haqiqiy emas.",
+    "s": "FK 116-m."
+   },
+   {
+    "q": "Quyidagilardan qaysi biri bitim tuzishda aldash sifatida baholanadi?",
+    "o": [
+     "Muhim nuqsonni qasddan yashirish",
+     "Narx bo‘yicha savdolashish",
+     "Tovar afzalliklarini so‘zlash",
+     "Bitim sabablarida yanglishish"
+    ],
+    "c": 0,
+    "e": "Aldash faqat yolg‘on gapirish emas: ikkinchi taraf bilsa bitim tuzmasligi mumkin bo‘lgan muhim holatni qasddan yashirish ham aldashdir.",
+    "s": ""
+   },
+   {
+    "q": "Og‘ir holatlar ta’sirida tuzilgan bitimni nizolash uchun qaysi belgi zarur emas?",
+    "o": [
+     "Og‘ir holatni ikkinchi taraf yaratgani",
+     "Fuqaroning og‘ir ahvolda bo‘lgani",
+     "Shartlarning o‘ta noqulayligi",
+     "Ikkinchi taraf bundan foydalangani"
+    ],
+    "c": 0,
+    "e": "Asoratli bitimda og‘ir holat, o‘ta noqulay shartlar va ikkinchi tarafning bundan foydalanishi talab qilinadi; holatni kim yaratgani ahamiyatga ega emas.",
+    "s": ""
+   },
+   {
+    "q": "Bitim haqiqiyligining umumiy shartlariga qaysi biri kirmaydi?",
+    "o": [
+     "Narxning bozor narxiga tengligi",
+     "Subyektlarning muomala layoqati",
+     "Iroda va ifodaning mosligi",
+     "Talab qilingan shaklga rioya"
+    ],
+    "c": 0,
+    "e": "Bitim haqiqiyligi mazmunning qonuniyligi, subyekt layoqati, iroda va ifodaning mosligi hamda shaklga bog‘liq. Kelishilgan narx bozor narxidan farq qilishi mumkin.",
+    "s": ""
+   }
+  ]
+ },
+ "oyin": {
+  "boron": [
+   {
+    "q": "Zo‘rlik ta’sirida tuzilgan bitim qaysi turga kiradi?",
+    "o": [
+     "Nizoli bitim",
+     "O‘z-o‘zidan haqiqiy emas",
+     "Soxta bitim",
+     "Shartli bitim"
+    ],
+    "e": "Zo‘rlik ta’sirida tuzilgan bitimni jabrlanuvchining da’vosi bilan sud haqiqiy emas deb topadi. Demak, u nizoli bitimdir.",
+    "s": "FK 123-m."
+   },
+   {
+    "q": "Aldash ta’sirida tuzilgan bitimni haqiqiy emas deb topishni kim talab qila oladi?",
+    "o": [
+     "Jabrlanuvchi",
+     "Har qanday shaxs",
+     "Aldagan taraf",
+     "Faqat notarius"
+    ],
+    "e": "Aldash ta’sirida tuzilgan bitim nizoli. Uni haqiqiy emas deb topishni aldangan taraf, ya’ni jabrlanuvchi talab qiladi.",
+    "s": "FK 123-m."
+   },
+   {
+    "q": "Bitim chog‘ida o‘z harakatlari ahamiyatini tushuna olmagan layoqatli fuqaroning bitimini kim nizolay oladi?",
+    "o": [
+     "Shu fuqaro, huquqi buzilgan shaxs",
+     "Faqat bitimning ikkinchi tarafi",
+     "Faqat vasiylik organi",
+     "Hech kim, bitim haqiqiy"
+    ],
+    "e": "Bunday bitim fuqaroning o‘zi yoki huquqi va qonuniy manfaati buzilgan shaxsning da’vosi bilan haqiqiy emas deb topilishi mumkin.",
+    "s": "FK 121-m."
+   },
+   {
+    "q": "Boshqa bitimni niqoblash uchun tuzilgan bitimning o‘zi qanday hisoblanadi?",
+    "o": [
+     "O‘z-o‘zidan haqiqiy emas",
+     "Nizoli",
+     "To‘liq haqiqiy",
+     "Shartli bitim"
+    ],
+    "e": "Niqob bitim o‘z-o‘zidan haqiqiy emas. Taraflar aslida nazarda tutgan bitimga esa uning tabiatiga mos qoidalar qo‘llanadi.",
+    "s": "FK 124-m."
+   },
+   {
+    "q": "Huquq-tartibot asoslariga ataylab zid maqsadda tuzilgan bitim qanday hisoblanadi?",
+    "o": [
+     "O‘z-o‘zidan haqiqiy emas",
+     "Nizoli",
+     "Haqiqiy, lekin jarimali",
+     "Kelajak uchun to‘xtatiladi"
+    ],
+    "e": "Huquq-tartibot yoki axloq asoslariga ataylab zid maqsadda tuzilgan bitim sud qaroridan qat’i nazar haqiqiy emas.",
+    "s": ""
+   },
+   {
+    "q": "Yuridik shaxs ta’sis hujjatlaridagi maqsadlariga zid bitim tuzdi. Bu bitim qaysi turga kiradi?",
+    "o": [
+     "Nizoli bitim",
+     "O‘z-o‘zidan haqiqiy emas",
+     "Soxta bitim",
+     "Ko‘zbo‘yamachilik bitimi"
+    ],
+    "e": "Bunday bitim sud tomonidan haqiqiy emas deb topilishi mumkin. Buning uchun ikkinchi taraf cheklovni bilgan yoki bilishi lozim bo‘lgan bo‘lishi kerak.",
+    "s": ""
+   },
+   {
+    "q": "Nizoli bitimni haqiqiy emas deb topish vakolati kimga tegishli?",
+    "o": [
+     "Sud",
+     "Notarius",
+     "Hokimlik",
+     "Prokuratura"
+    ],
+    "e": "Nizoli bitim faqat sud qarori bilan haqiqiy emas bo‘ladi. Sud uni haqiqiy emas deb topmaguncha bitim haqiqiy hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "Nizoli bitimni haqiqiy emas deb topish talabi qonunda nima sifatida belgilangan?",
+    "o": [
+     "Huquqni himoya qilish usuli",
+     "Ma’muriy jazo turi",
+     "Intizomiy chora",
+     "Jinoiy jazo turi"
+    ],
+    "e": "Nizoli bitimni haqiqiy emas deb topish va haqiqiy emaslik oqibatlarini qo‘llash fuqarolik huquqlarini himoya qilish usullariga kiradi.",
+    "s": "FK 11-m."
+   },
+   {
+    "q": "Layoqati cheklangan voyaga yetgan fuqaro homiy roziligisiz qaysi bitimni mustaqil tuza oladi?",
+    "o": [
+     "Mayda maishiy bitim",
+     "Uyini sotish",
+     "Avtomobilni hadya qilish",
+     "Qarz olish"
+    ],
+    "e": "Muomala layoqati cheklangan fuqaro mayda maishiy bitimlarni mustaqil tuzadi. Mulkni tasarruf etish kabi boshqa bitimlarni homiy roziligi bilan tuzadi.",
+    "s": ""
+   },
+   {
+    "q": "Yanglishish ta’sirida tuzilgan bitimni kim nizolay oladi?",
+    "o": [
+     "Yanglishgan taraf",
+     "Har qanday shaxs",
+     "Faqat prokuror",
+     "Ikkinchi taraf"
+    ],
+    "e": "Jiddiy ahamiyatga ega yanglishish ta’sirida tuzilgan bitimni yanglishgan tarafning da’vosi bilan sud haqiqiy emas deb topishi mumkin.",
+    "s": "FK 122-m."
+   }
+  ],
+  "juft": [
+   {
+    "title": "Bitim tuzuvchi shaxs ↔ uning qonuniy vakili",
+    "pairs": [
+     [
+      "Sud layoqatsiz deb topgan bemor nomidan bitim tuzadi",
+      "Vasiy"
+     ],
+     [
+      "Layoqati cheklangan ichkilikboz bitimiga rozilik beradi",
+      "Homiy"
+     ],
+     [
+      "Oilada yashovchi 8 yoshli bola nomidan bitim tuzadi",
+      "Ota-ona"
+     ]
+    ]
+   },
+   {
+    "title": "Vaziyat ↔ bitimni nizolash asosi",
+    "pairs": [
+     [
+      "Imzo chektirish uchun sotuvchini xonaga qamab qo‘yishdi",
+      "Zo‘rlik"
+     ],
+     [
+      "Sotuvchi avariyada bo‘lgan mashinani ataylab «butun» dedi",
+      "Aldash"
+     ],
+     [
+      "Fuqaro bitim chog‘ida yuqori isitmadan alahsirab yotgan",
+      "O‘z harakatini anglamaslik"
+     ]
+    ]
+   },
+   {
+    "title": "Voyaga yetmaganlar bitimi ↔ uning holati",
+    "pairs": [
+     [
+      "13 yoshli qiz o‘z pulini maktab oshxonasiga to‘ladi",
+      "Haqiqiy bitim"
+     ],
+     [
+      "15 yoshli o‘smir roziliksiz o‘ziga meros uyni sotdi",
+      "Nizoli bitim"
+     ],
+     [
+      "9 yoshli bola o‘ziga hadya qilingan tilla zanjirni sotdi",
+      "O‘z-o‘zidan haqiqiy emas"
+     ]
+    ]
+   },
+   {
+    "title": "Niqob bitim ↔ taraflar aslida tuzgan bitim",
+    "pairs": [
+     [
+      "Hujjatda ijara, aslida narxni to‘lab mulk sotib olingan",
+      "Oldi-sotdi shartnomasi"
+     ],
+     [
+      "Hujjatda sotish, aslida pulsiz sovg‘a qilingan",
+      "Hadya shartnomasi"
+     ],
+     [
+      "Hujjatda sheriklik, aslida foiz bilan pul berilgan",
+      "Qarz shartnomasi"
+     ]
+    ]
+   }
+  ],
+  "mos": [
+   {
+    "a": "Restitutsiya",
+    "b": "Haqiqiy emas bitim bo‘yicha olinganni bir-biriga qaytarish",
+    "s": ""
+   },
+   {
+    "a": "Qo‘rqitish",
+    "b": "Kelajakda zarar yetkazish bilan ruhiy tazyiq o‘tkazish",
+    "s": "FK 123-m."
+   },
+   {
+    "a": "Iroda nuqsoni",
+    "b": "Xohish erkin shakllanmagani yoki ifodasiga mos kelmasligi",
+    "s": ""
+   },
+   {
+    "a": "Pul kompensatsiyasi",
+    "b": "Natura holida qaytarib bo‘lmagan narsa qiymatini to‘lash",
+    "s": ""
+   },
+   {
+    "a": "Manfaatdor shaxs",
+    "b": "Bitim oqibatlari huquqiga ta’sir qiladigan har qanday kishi",
+    "s": ""
+   }
+  ],
+  "tasnif": [
+   {
+    "title": "O‘z-o‘zidan haqiqiy bo‘lmagan bitim qaysi asosga ko‘ra haqiqiy emas?",
+    "cats": [
+     "Soxta bitim",
+     "Ko‘zbo‘yamachilik bitimi",
+     "Huquq-tartibot yoki axloqqa zid bitim",
+     "Muomala layoqati yo‘q shaxs bitimi"
+    ],
+    "cards": [
+     {
+      "t": "Kompaniya hisobotda daromad ko‘rsatish uchun A. bilan xizmat shartnomasi tuzdi. Xizmat ko‘rsatish ham, haq to‘lash ham hech kimning niyatida yo‘q edi.",
+      "c": 0,
+      "e": "Taraflar hech qanday yuridik oqibat tug‘dirish niyatida emas. Bitim nomigagina tuzilgan, shu sababli o‘z-o‘zidan haqiqiy emas.",
+      "s": "FK 124-m."
+     },
+     {
+      "t": "A. va B. bank tekshiruvini chalg‘itish uchun qarz shartnomasini imzolashdi. Pul berish va qaytarish niyati ikkalasida ham bo‘lmagan.",
+      "c": 0,
+      "e": "Shartnoma faqat ko‘rinish uchun tuzilgan, real qarz munosabati vujudga kelishi ko‘zda tutilmagan. Bu yuridik oqibatsiz bitimdir.",
+      "s": "FK 124-m."
+     },
+     {
+      "t": "Soliqni kamaytirish uchun uy narxi shartnomada 300 mln o‘rniga 100 mln so‘m deb yozildi, qolgan pul qo‘lma-qo‘l berildi.",
+      "c": 1,
+      "e": "Hujjatdagi shart haqiqiy narxdagi oldi-sotdini yashiradi. Taraflar aslida kelishgan shartlarga oldi-sotdi qoidalari qo‘llanadi.",
+      "s": "FK 124-m."
+     },
+     {
+      "t": "A. qo‘shnisining yer uchastkasini hadya deb rasmiylashtirib oldi, evaziga esa unga o‘z avtomobilini berdi.",
+      "c": 1,
+      "e": "Hadya qaytarilmaydigan ayirboshlashni yashiradi. Taraflar aslida nazarda tutgan ayirboshlash shartnomasi qoidalari qo‘llanadi.",
+      "s": "FK 124-m."
+     },
+     {
+      "t": "A. B.ga qarz berib, uning avtomobilini «sotib oldi». Kelishuvga ko‘ra qarz qaytarilsa, mashina B.ga qaytadi.",
+      "c": 1,
+      "e": "Oldi-sotdi qarz va uni ta’minlash munosabatini niqoblaydi. Niqob bitim haqiqiy emas, real munosabatga qarz va ta’minlash qoidalari qo‘llanadi.",
+      "s": "FK 124-m."
+     },
+     {
+      "t": "A. guvoh B.ga sudda yolg‘on ko‘rsatma berishi evaziga pul to‘lash haqida yozma kelishuv tuzdi.",
+      "c": 2,
+      "e": "Bitim maqsadi odil sudlovga to‘sqinlik qilish, ya’ni huquq-tartibot asoslariga ataylab zid. U sud qaroridan qat’i nazar haqiqiy emas.",
+      "s": ""
+     },
+     {
+      "t": "A. va B. kontrabanda yo‘li bilan kiritilgan tovarni yashirin sotish uchun yetkazib berish shartnomasi tuzishdi.",
+      "c": 2,
+      "e": "Ikkala taraf jinoiy maqsadni bilgan holda bitim tuzgan. Bunday kelishuv huquq-tartibot asoslariga ataylab zid va haqiqiy emas.",
+      "s": ""
+     },
+     {
+      "t": "A. raqibining omborini yoqib yuborishi uchun B.ga haq to‘lash haqida shartnoma imzoladi.",
+      "c": 2,
+      "e": "Bitim jinoyat sodir etishga qaratilgan, maqsadi huquq-tartibot va axloq asoslariga ochiq zid. Bunday shartnoma hech qanday kuchga ega emas.",
+      "s": ""
+     },
+     {
+      "t": "Ruhiy kasalligi sababli sud qarori bilan ustidan vasiylik o‘rnatilgan A. qimmatbaho uzugini zargarga sotdi.",
+      "c": 3,
+      "e": "Ustidan vasiylik o‘rnatilgan ruhiy bemor o‘zi bitim tuza olmaydi, uning nomidan vasiy harakat qiladi. Shu sababli bitim o‘z-o‘zidan haqiqiy emas.",
+      "s": ""
+     },
+     {
+      "t": "Ruhiy bemor B. ustidan sud vasiylik o‘rnatgan. U vasiysidan bexabar kvartirasini boshqa uyga ayirboshladi.",
+      "c": 3,
+      "e": "Bitimni muomalaga layoqatsiz shaxs shaxsan tuzgan. Bunday bitim sud qarorini kutmasdan haqiqiy emas, olinganlar qaytarilishi lozim.",
+      "s": ""
+     }
+    ]
+   }
+  ]
+ },
+ "quiz": [
+  {
+   "k": "mc",
+   "q": "Quyidagilardan qaysi biri qonunda fuqarolik huquqlarini himoya qilish usuli sifatida nazarda tutilgan?",
+   "o": [
+    "Bitimni hokimlik qarori bilan bekor qilish",
+    "Taraflarni ma’muriy hibsga olish",
+    "Nizoli bitimni haqiqiy emas deb topish",
+    "Shartnomani bir tomonlama yangilash"
+   ],
+   "c": 2,
+   "e": "Qonun himoya usullari qatorida nizoli bitimni haqiqiy emas deb topish va uning oqibatlarini, shuningdek o‘z-o‘zidan haqiqiy bo‘lmagan bitim oqibatlarini qo‘llashni nazarda tutadi.",
+   "s": "FK 11-m.",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "16 yoshli talaba ota-onasining roziligisiz o‘z stipendiyasiga mobil telefon sotib oldi. Bitim qanday?",
+   "o": [
+    "Haqiqiy, rozilik talab etilmaydi",
+    "Nizoli, ota-ona da’vosi bilan bekor bo‘ladi",
+    "O‘z-o‘zidan haqiqiy emas",
+    "Vasiylik organi tasdiqlasagina haqiqiy"
+   ],
+   "c": 0,
+   "e": "14 yoshdan 18 yoshgacha bo‘lgan voyaga yetmagan o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf eta oladi; bunday bitimga ota-ona roziligi kerak emas.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Haqiqiy bo‘lmagan bitim bo‘yicha taraf olgan narsa bajarilgan ish yoki ko‘rsatilgan xizmatdan iborat. Qaytarish qanday amalga oshiriladi?",
+   "o": [
+    "Ish qayta bajarilib, natijasi yo‘q qilinadi",
+    "Uning qiymati pul bilan qoplanadi",
+    "Qaytarish talab etilmaydi",
+    "Xizmat qiymati davlat daromadiga o‘tadi"
+   ],
+   "c": 1,
+   "e": "Olingan narsani natura holida qaytarish mumkin bo‘lmasa, jumladan u mol-mulkdan foydalanish, bajarilgan ish yoki xizmatdan iborat bo‘lsa, uning qiymati pul bilan to‘lanadi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Quyidagi bitimlardan qaysi biri o‘z-o‘zidan haqiqiy emas hisoblanadi?",
+   "o": [
+    "Aldash ta’sirida tuzilgan qarz shartnomasi",
+    "Og‘ir holat tufayli tuzilgan oldi-sotdi",
+    "15 yoshli o‘smir roziliksiz tuzgan ijara",
+    "12 yoshli bola tuzgan uy oldi-sotdisi"
+   ],
+   "c": 3,
+   "e": "O‘n to‘rt yoshga to‘lmagan voyaga yetmagan tuzgan bitim (mayda maishiy va qonunda ruxsat etilganlaridan tashqari) o‘z-o‘zidan haqiqiy emas; qolgan uchtasi nizoli bitimlardir.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Davlat ro‘yxatidan o‘tkazilishi lozim bo‘lgan bitim tegishli shaklda tuzilgan, lekin taraflardan biri ro‘yxatdan o‘tkazishdan bo‘yin tovlamoqda. Ikkinchi taraf sudda nimaga erisha oladi?",
+   "o": [
+    "Bitimni o‘z-o‘zidan haqiqiy emas deb e’lon qilish",
+    "Bo‘yin tovlagan tarafni jinoiy javobgarlikka tortish",
+    "Bitimni ro‘yxatdan o‘tkazish haqida qaror",
+    "Bitimni og‘zaki bitim deb tan olish"
+   ],
+   "c": 2,
+   "e": "Bunday holda sud ikkinchi taraf talabi bilan bitimni ro‘yxatdan o‘tkazish to‘g‘risida qaror chiqaradi; asossiz bo‘yin tovlagan taraf yetkazilgan zararni qoplaydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Haqiqiy bo‘lmagan bitim bo‘yicha restitutsiya talabi kimga nisbatan qo‘yiladi?",
+   "o": [
+    "Bitimning ikkinchi tarafiga",
+    "Mol-mulkning har qanday keyingi egasiga",
+    "Bitimni tasdiqlagan notariusga",
+    "Ro‘yxatga olgan davlat organiga"
+   ],
+   "c": 0,
+   "e": "Restitutsiya — bitim taraflari o‘rtasidagi majburiyat. Mol-mulk uchinchi shaxsga o‘tgan bo‘lsa, uni qaytarish mulkni boshqa birovning noqonuniy egaligidan talab qilish qoidalari bilan hal etiladi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "mc",
+   "q": "Fuqaro bitimni o‘z harakatlarining ahamiyatini tushuna olmagan holatda tuzgan, keyinroq sud uni muomalaga layoqatsiz deb topdi. Bitimni kim nizolay oladi?",
+   "o": [
+    "Vasiylik va homiylik organi",
+    "Uning vasiysi",
+    "Faqat prokuror",
+    "Hech kim, nizolash huquqi tugaydi"
+   ],
+   "c": 1,
+   "e": "Bunday bitim fuqaroning o‘zi yoki, u keyinchalik muomalaga layoqatsiz deb topilsa, uning vasiysi da’vosi bilan haqiqiy emas deb topilishi mumkin.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "mc",
+   "q": "Haqiqiy emas deb topilgan oldi-sotdi shartnomasini hali hech bir taraf ijro etmagan. Asosiy oqibat nima?",
+   "o": [
+    "Taraflar o‘zaro restitutsiya qiladi",
+    "Bitim summasi davlat daromadiga o‘tadi",
+    "Sotuvchi neustoyka to‘laydi",
+    "Taraflar ijro majburiyatidan ozod bo‘ladi"
+   ],
+   "c": 3,
+   "e": "Haqiqiy bo‘lmagan bitim tuzilgan paytidan huquq va majburiyat tug‘dirmaydi; ijro bo‘lmagani uchun qaytariladigan narsa yo‘q, taraflar uni bajarishga majbur emas.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "mc",
+   "q": "Taraflar uy oldi-sotdisini «nomigagina» rasmiylashtirgan, lekin keyin xaridor pulni to‘lab, uyni haqiqatda egallab oldi. Bitimni soxta deb topish mumkinmi?",
+   "o": [
+    "Ha, dastlabki niyat hal qiluvchi",
+    "Ha, agar notarius buni tasdiqlasa",
+    "Yo‘q, u haqiqatda ijro etilgan",
+    "Faqat soliq organi talabi bilan"
+   ],
+   "c": 2,
+   "e": "Soxta bitim yuridik oqibat tug‘dirish niyatisiz tuziladi. Taraflar uni haqiqatda ijro etib, pul va mulkni o‘tkazgani bunday niyat mavjud bo‘lganini ko‘rsatadi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Muomala layoqati cheklangan fuqaro mayda maishiy bitimlarni homiy roziligisiz mustaqil tuza oladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Layoqati cheklangan fuqaro mol-mulkni tasarruf etish bitimlarini homiy roziligi bilan tuzadi, mayda maishiy bitimlarni esa mustaqil tuzadi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Ikki tomonlama restitutsiyada bitim bo‘yicha olgan narsani faqat aybdor taraf qaytaradi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Ikki tomonlama restitutsiyada aybdan qat’i nazar har bir taraf ikkinchisidan olgan hamma narsani qaytaradi, natura holida imkonsiz bo‘lsa — qiymatini pulda to‘laydi.",
+   "s": "",
+   "l": 1
+  },
+  {
+   "k": "tn",
+   "q": "Asosiy shartnoma haqiqiy emas deb topilsa, uning bajarilishini ta’minlash uchun kelishilgan neustoyka ham haqiqiy emas bo‘ladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 0,
+   "e": "Neustoyka asosiy majburiyatga tobe: asosiy majburiyatning haqiqiy emasligi uni ta’minlovchi kelishuvni ham haqiqiy emas qiladi, aksincha holat esa asosiy majburiyatga ta’sir qilmaydi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "tn",
+   "q": "Bitim haqiqiy emas deb topilganda ikkinchi tarafga real zararni qoplash majburiyati faqat aldash, zo‘rlik va qo‘rqitish hollarida yuzaga keladi.",
+   "o": [
+    "To‘g‘ri",
+    "Noto‘g‘ri"
+   ],
+   "c": 1,
+   "e": "Real zararni qoplash boshqa hollarda ham bor: masalan, sherigining layoqatsizligini bilgan taraf yoki aybi bilan yanglishishga sabab bo‘lgan taraf ham zararni qoplaydi.",
+   "s": "",
+   "l": 2
+  },
+  {
+   "k": "kz",
+   "q": "R. aldov ta’sirida avtomobilini T.ga sotdi. T. uni tezda U.ga sotib yubordi; U. haq to‘lagan va avvalgi bitimdagi aldovdan bexabar edi. R. va T. o‘rtasidagi bitim haqiqiy emas deb topildi. R. o‘z manfaatini qanday himoya qila oladi?",
+   "o": [
+    "U.dan restitutsiya tartibida avtomobilni qaytarib oladi",
+    "T.dan avtomobil qiymati va zararni undiradi",
+    "U. bilan tuzilgan bitim avtomatik bekor bo‘ladi",
+    "Avtomobil davlat daromadiga undiriladi"
+   ],
+   "c": 1,
+   "e": "Restitutsiya faqat taraflar o‘rtasida qo‘llanadi. Mulk egasi ixtiyori bilan chiqqan, vijdonli xaridor haq evaziga olgan avtomobilni U.dan talab qilib bo‘lmaydi, shu sabab R. qiymat va real zararni T.dan undiradi.",
+   "s": "",
+   "l": 3
+  },
+  {
+   "k": "kz",
+   "q": "F. qo‘shnisi H.ga qonunga ko‘ra yozma shaklda rasmiylashtirilishi shart bo‘lgan katta miqdorda qarz berdi, ammo tilxat olmadi; pulni bank kartasidan o‘tkazdi. H. qarzni tan olmayapti. F. sudga bitta guvoh va bank ko‘chirmasini taqdim etdi. Sud dalillarni qanday baholaydi?",
+   "o": [
+    "Qarz shartnomasi o‘z-o‘zidan haqiqiy emas, da’vo rad etiladi",
+    "Guvoh ko‘rsatuvining o‘zi yetarli, boshqa dalil kerak emas",
+    "Notarial tasdiq yo‘qligi sababli da’vo rad etiladi",
+    "Guvohga tayanmaydi, bank ko‘chirmasini dalil deb oladi"
+   ],
+   "c": 3,
+   "e": "Oddiy yozma shaklga rioya qilmaslik bitimni haqiqiy emas qilmaydi, faqat nizoda guvoh ko‘rsatuviga tayanish huquqidan mahrum etadi; yozma va boshqa dalillar bilan isbotlash mumkin.",
+   "s": "",
+   "l": 2
+  }
+ ],
+ "syujet": {
+  "title": "«Bozorchi» ishi: sopol ko‘zalar siri",
+  "chars": [
+   {
+    "kod": "M.R.",
+    "ism": "Malika Rahimova",
+    "rol": "Yosh advokat, fuqarolik ishlari bo‘yicha mutaxassis"
+   },
+   {
+    "kod": "B.T.",
+    "ism": "Bahodir To‘rayev",
+    "rol": "Sobiq sudya, M.R.ning ustozi"
+   },
+   {
+    "kod": "N.Q.",
+    "ism": "Nodira Qosimova",
+    "rol": "Vodiylik kulol, naqshli ko‘zalar ustaxonasi egasi"
+   },
+   {
+    "kod": "D.A.",
+    "ism": "Dilshod Aliyev",
+    "rol": "«Bozorchi» onlayn savdo platformasi asoschisi"
+   },
+   {
+    "kod": "S.O.",
+    "ism": "Sardor Odilov",
+    "rol": "Tuman hokimligi xodimi"
+   },
+   {
+    "kod": "J.K.",
+    "ism": "Javlon Karimov",
+    "rol": "Bloger, savdo sharhlovchisi"
+   }
+  ],
+  "nom": "6-bob. Notarius ko‘rmagan vasiyatnoma (davomi)",
+  "intro": "Kechqurun Erkin Sobirov M.R.ning idorasiga o‘zi kirib keldi — qo‘lida N.Q.ning bobosi imzolagan ishonchnoma bor edi, uning sanasi esa bobo vafotidan uch oy keyingi kunga to‘g‘ri kelardi. «Shu qog‘oz bilan ustaxona binosini D.A.ga sotganman, endi u meni sudga bermoqchi», — dedi u past ovozda. M.R. hujjatni chiroq ostida uzoq ko‘zdan kechirdi va darhol B.T.ga qo‘ng‘iroq qildi. Ertasi kuni ertalab S.O. hokimlik arxividan yangi xabar olib keldi: bino allaqachon «Vodiy Savdo» MChJ nomiga o‘tkazilgan ekan. J.K. esa kanalida «Ishonchnoma bor — demak, hammasi qonuniy» degan sarlavha bilan efir e’lon qilib ulgurgan edi.",
+  "outro": "Shu payt B.T.ga notarial idoradan qo‘ng‘iroq bo‘ldi: soxta muhr qo‘yilgan ishonchnomalar bitta emas, o‘n ikkita ekan — va ularning hammasida «Bozorchi» ombori manzili ko‘rsatilgan edi.",
+  "qs": [
+   {
+    "q": "Ishonchnoma bobo vafotidan uch oy keyin imzolangan deb ko‘rsatilgan. B.T. bu hujjatdan kelib chiqadigan vakolatni qanday baholaydi?",
+    "o": [
+     "Vakolat yo‘q: vafot bilan vakillik tugaydi",
+     "Vakolat merosxo‘rlar nomidan amal qiladi",
+     "Vakolat muddati tugaguncha kuchda qoladi",
+     "Notarius tasdiqlasa, vakolat saqlanadi"
+    ],
+    "e": "Vakil qilgan fuqaro vafot etishi bilan ishonchnoma bekor bo‘ladi. Undan keyingi sana bilan rasmiylashtirilgan hujjat hech qanday vakolat bermaydi.",
+    "s": ""
+   },
+   {
+    "q": "M.R. amaliyotchi talabaga tushuntirdi: ishonchnoma ham bitim, shuning uchun uni haqiqiy emas deb topish mumkin. U bitimning qaysi turiga kiradi?",
+    "o": [
+     "Bir tomonlama bitim",
+     "Ikki tomonlama shartnoma",
+     "Ko‘p tomonlama bitim",
+     "Real shartnoma"
+    ],
+    "e": "Ishonchnoma bir shaxsning irodasi bilan vujudga keladi. Shu sababli unga ham bitimlarning haqiqiy emasligi to‘g‘risidagi qoidalar qo‘llanadi.",
+    "s": ""
+   },
+   {
+    "q": "Sud-xat ekspertizasi ishonchnomadagi imzo boboga tegishli emasligini aniqladi. Bitim haqiqiyligining qaysi sharti umuman mavjud emas?",
+    "o": [
+     "Bitim tuzuvchining irodasi",
+     "Bitimning yozma shakli",
+     "Mazmunning qonunga mosligi",
+     "Shaxsning huquq layoqati"
+    ],
+    "e": "Imzo boboga tegishli bo‘lmagani uchun hujjat uning irodasini ifodalamaydi. Iroda va uning ifodasi bo‘lmagan joyda haqiqiy bitim vujudga kelmaydi.",
+    "s": ""
+   },
+   {
+    "q": "Erkinning papkasidan bobo nomidan yana bir ishonchnoma chiqdi: unda tuzilgan sana umuman yozilmagan. Bu hujjat qanday baholanadi?",
+    "o": [
+     "Haqiqiy emas",
+     "Bir yil davomida amal qiladi",
+     "Uch yil davomida amal qiladi",
+     "Notarius sana qo‘ysa kuchga kiradi"
+    ],
+    "e": "Tuzilgan sanasi ko‘rsatilmagan ishonchnoma qonunga ko‘ra haqiqiy emas. Bir yillik muddat esa sana bor-u, amal qilish muddati yozilmagan holga taalluqli.",
+    "s": ""
+   },
+   {
+    "q": "Erkin shu ishonchnoma bilan bobo nomidan binoni D.A.ga sotgan, merosxo‘rlar bitimni ma’qullamadi. Bitim kim uchun huquq va majburiyat tug‘diradi?",
+    "o": [
+     "Bitimni tuzgan Erkinning o‘zi uchun",
+     "Bobo merosxo‘rlari uchun",
+     "Erkin va merosxo‘rlar uchun birga",
+     "Faqat bino xaridori uchun"
+    ],
+    "e": "Vakolatsiz tuzilgan bitimni vakil qilinuvchi ma’qullamasa, u uni tuzgan shaxsning o‘z nomidan va manfaatida tuzilgan hisoblanadi.",
+    "s": ""
+   },
+   {
+    "q": "D.A. binoni «Vodiy Savdo» MChJga sotgan, u haq to‘lagan va soxtalikni bilmagan. Bino egalarining irodasidan tashqari chiqqan. N.Q. binoni qanday qaytaradi?",
+    "o": [
+     "«Vodiy Savdo»dan vindikatsiya da’vosi bilan",
+     "Faqat D.A.dan restitutsiya tartibida",
+     "Hech qanday: xaridor vijdonli",
+     "Faqat Erkindan pul ko‘rinishida"
+    ],
+    "e": "Restitutsiya faqat bitim taraflari orasida qo‘llanadi. Bino egalarining irodasidan tashqari chiqqani uchun uni vijdonli oluvchidan ham talab qilib olish mumkin.",
+    "s": ""
+   },
+   {
+    "q": "Sud D.A. bilan tuzilgan oldi-sotdini haqiqiy emas deb topdi. D.A. sakkiz oy davomida binodagi kulolchilik xumdonidan foydalangan. Bu foydalanish qanday qaytariladi?",
+    "o": [
+     "Foydalanish qiymati pulda qoplanadi",
+     "Foydalanish bepul deb hisoblanadi",
+     "Xumdon D.A. mulkiga o‘tadi",
+     "Faqat sud xarajatlari undiriladi"
+    ],
+    "e": "Olingan narsa mol-mulkdan foydalanishdan iborat bo‘lsa, uni natura holida qaytarib bo‘lmaydi — uning qiymati pul bilan qoplanadi.",
+    "s": "FK 114-m."
+   },
+   {
+    "q": "D.A. Erkinga 120 mln so‘m qarzni og‘zaki bergan, tilxat yo‘q, garchi qonun yozma shaklni talab qilsa-da. Nizoda D.A. qaysi dalilga tayana olmaydi?",
+    "o": [
+     "Guvohlar ko‘rsatuviga",
+     "Bank ko‘chirmasiga",
+     "Erkinning yozishmalariga",
+     "Erkinning yozma tan olishiga"
+    ],
+    "e": "Oddiy yozma shaklga rioya qilmaslik bitimni haqiqiy emas qilmaydi, ammo nizoda taraflarni guvohlar ko‘rsatuviga asoslanish huquqidan mahrum etadi; yozma dalillar qabul qilinadi.",
+    "s": ""
+   },
+   {
+    "q": "Erkin: «D.A. qarzni qaytarmasam sudga berishini aytdi — meni qo‘rqitdi». Bunday ogohlantirish bitimni qo‘rqitish asosida nizolashga asos bo‘ladimi?",
+    "o": [
+     "Yo‘q: bu qonuniy huquqdan foydalanish",
+     "Ha: har qanday tahdid qo‘rqitishdir",
+     "Ha, agar qarz summasi katta bo‘lsa",
+     "Faqat ogohlantirish yozma bo‘lsa"
+    ],
+    "e": "Qo‘rqitish — g‘ayriqonuniy zarar yetkazish bilan tahdid. Qarzni sud orqali undirish kabi qonuniy huquqni amalga oshirish bilan ogohlantirish qo‘rqitish hisoblanmaydi.",
+    "s": ""
+   },
+   {
+    "q": "N.Q. o‘tgan yili D.A. odamlarining tahdidi ostida ko‘zalar katalogini «Bozorchi»ga mutlaq foydalanishga bergan, lekin shartnomani hali nizolamagan. U hozir qanday holatda?",
+    "o": [
+     "Amal qiladi va oqibat tug‘diradi",
+     "Imzolangan kundan haqiqiy emas",
+     "Faqat D.A. uchun majburiy",
+     "Sud qarorigacha to‘xtatilgan"
+    ],
+    "e": "Nizoli bitim sud uni haqiqiy emas deb topmaguncha amal qiladi. Sud qaroridan keyin u, umumiy qoidaga ko‘ra, tuzilgan paytdan haqiqiy emas hisoblanadi.",
+    "s": "FK 113-m."
+   },
+   {
+    "q": "S.O. tasdiqladi: D.A. Erkinga ko‘rsatgan «bino buziladi» degan hokimlik xati soxta. Erkin shu xatga ishonib narxni tushirgan. Bu nizolashning qaysi asosi?",
+    "o": [
+     "Aldash",
+     "Jiddiy yanglishish",
+     "Og‘ir holatlar",
+     "Yomon niyatli kelishuv"
+    ],
+    "e": "Ikkinchi taraf qasddan soxta hujjat ko‘rsatib, noto‘g‘ri tasavvur uyg‘otgan — bu aldash. Yanglishishda esa shaxs kimningdir qasdisiz o‘zicha adashadi.",
+    "s": ""
+   },
+   {
+    "q": "Notarius reyestrida ishonchnoma haqida yozuv yo‘q, muhr soxta. Bino oldi-sotdisi notarial shaklda tuzilishi shart edi. Ishonchnoma qanday shaklda bo‘lishi lozim edi?",
+    "o": [
+     "Notarial tasdiqlangan",
+     "Oddiy yozma",
+     "Og‘zaki",
+     "Ikki guvoh imzosi bilan"
+    ],
+    "e": "Notarial shaklda tuzilishi shart bo‘lgan bitim uchun ishonchnoma ham notarial tasdiqlanishi lozim. Soxta muhr bu talab bajarilmaganini bildiradi.",
+    "s": ""
+   },
+   {
+    "q": "J.K. efirda: «Bino «Vodiy Savdo» nomiga davlat ro‘yxatidan o‘tgan, endi bitimni nizolab bo‘lmaydi». M.R. qanday javob beradi?",
+    "o": [
+     "Ro‘yxat bitim nuqsonini tuzatmaydi",
+     "Ro‘yxatdan so‘ng nizolab bo‘lmaydi",
+     "Bir yil o‘tsa, nizolab bo‘lmaydi",
+     "Faqat hokimlik ro‘yxatni nizolaydi"
+    ],
+    "e": "Davlat ro‘yxatidan o‘tkazish bitimni haqiqiy qiluvchi asos emas. Bitim haqiqiy emas deb topilsa, unga asoslangan ro‘yxat yozuvi ham kuchini yo‘qotadi.",
+    "s": ""
+   },
+   {
+    "q": "Bitim haqiqiy emas deb topildi. Erkin D.A.dan olgan 300 mln so‘mni allaqachon sarflab bo‘lgan. Pulni qaytarish majburiyati-chi?",
+    "o": [
+     "Saqlanadi, summani qaytaradi",
+     "Pul sarflangani uchun bekor",
+     "Faqat yarmini qaytaradi",
+     "Davlat daromadiga undiriladi"
+    ],
+    "e": "Har bir taraf bitim bo‘yicha olgan hamma narsani qaytaradi. Pul turga xos ashyo — uni sarflab yuborish qaytarish majburiyatini bekor qilmaydi.",
+    "s": "FK 114-m."
+   },
+   {
+    "q": "Erkin va D.A. shartnomasida band bor: «Ishonchnoma soxta chiqsa ham, bitim kuchda qoladi». Sud bu bandni qanday baholaydi?",
+    "o": [
+     "Band ham haqiqiy emas",
+     "Band bitimni saqlab qoladi",
+     "Band faqat D.A.ni himoya qiladi",
+     "Band sud nazoratidan chetda"
+    ],
+    "e": "Haqiqiy emaslik asoslari qonundan kelib chiqadi, taraflar ularni kelishuv bilan bartaraf eta olmaydi. Bunday band bitimning nuqsonini tuzatmaydi.",
+    "s": ""
+   }
+  ]
+ }
+}

@@ -1,0 +1,475 @@
+{
+ "mission": "m01",
+ "items": [
+  {
+   "id": "m01a_0",
+   "uz": {
+    "t": "Direktor arizasiga ko‘ra R.X. shifoxonada. Agar R.X. ga jazo o‘rniga boshqa huquqiy ta’sir chorasi qo‘llansa, azob berish va kamsitish taqiqi unga taalluqli bo‘lmaydi, chunki bu taqiq faqat jazoga oid.",
+    "c": 1,
+    "iz": "Noto‘g‘ri. JK 7-m. 1-q.: «Jazo va boshqa huquqiy ta’sir choralari» jismoniy azob berish yoki inson qadr-qimmatini kamsitish maqsadini ko‘zlamaydi. Taqiq jazodan boshqa choralarga ham bevosita tatbiq etiladi."
+   },
+   "ru": {
+    "t": "Согласно заявлению директора, R.X. находится в больнице. Если к R.X. вместо наказания будет применена иная мера правового воздействия, запрет причинения страданий и унижения на неё не распространяется, поскольку касается только наказания.",
+    "iz": "Неверно. Ст. 7 ч. 1 УК: «Наказание и иные меры правового воздействия» не имеют целью причинение физических страданий или унижение человеческого достоинства. Запрет прямо распространяется и на иные меры, а не только на наказание."
+   },
+   "en": {
+    "t": "According to the director's statement, R.X. is in hospital. If another measure of legal influence is applied to R.X. instead of punishment, the ban on causing suffering and humiliation does not cover it, since it concerns punishment only.",
+    "iz": "False. CC Art. 7(1): \"punishment and other measures of legal influence\" do not aim to cause physical suffering or to humiliate human dignity. The ban expressly covers other measures as well, not only punishment."
+   },
+   "verdict": "fixed",
+   "basis": "JK 7-m. 1-q.: «Jazo va boshqa huquqiy ta’sir choralari jismoniy azob berish yoki inson qadr-qimmatini kamsitish maqsadini ko‘zlamaydi»",
+   "why": "Edi: 7-m. 1-q. so‘zma-so‘z keltirilib, «to‘g‘rimi?» deb so‘ralgan — javob savolda. Qilindi: normaning qamrovi (jazo VA boshqa choralar) qo‘llanadigan vaziyat; kalit «Noto‘g‘ri». | Manba qarori: Bugun qo‘shilgan «JK 7-m. 1-q. dagi» havolasi olib tashlandi; tuzatilgan da’vo saqlandi"
+  },
+  {
+   "id": "m01a_1",
+   "uz": {
+    "t": "[[Hech kim]] [[bir turdagi]] jinoyat uchun [[ikki marta]] javobgarlikka tortilishi mumkin emas — shu sababli J.E. [[2018 yilgi]] o‘g‘rilik uchun qayta javob bermaydi.",
+    "c": 1,
+    "iz": "Xato bo‘lak — «bir turdagi». JK 8-m. 2-q.: hech kim «aynan bitta» jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas. Bir turdagi (masalan, yangi o‘g‘rilik) qilmish uchun javobgarlik taqiqlanmaydi; J.E. faqat 2018 yilgi o‘g‘rilikning o‘zi uchun qayta javob bermaydi."
+   },
+   "ru": {
+    "t": "[[Никто]] не может быть привлечён к ответственности за [[однородное]] преступление [[дважды]] — поэтому J.E. не отвечает повторно за кражу [[2018 года]].",
+    "iz": "Ошибочный фрагмент — «однородное». Ст. 8 ч. 2 УК: никто не может быть дважды привлечён к ответственности за «одно и то же» преступление. Ответственность за однородное деяние (например, новую кражу) не запрещена; J.E. не отвечает повторно лишь за саму кражу 2018 года."
+   },
+   "en": {
+    "t": "[[No one]] may be held liable for [[a similar]] crime [[twice]] — therefore J.E. is not liable again for the [[2018]] theft.",
+    "iz": "Erroneous fragment — \"a similar\". CC Art. 8(2): no one may be held liable twice for \"one and the same\" crime. Liability for a similar act (e.g. a new theft) is not barred; J.E. is protected only from being held liable again for the 2018 theft itself."
+   },
+   "verdict": "fixed",
+   "basis": "JK 8-m. 2-q.: «Hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas»",
+   "why": "Edi: xato bo‘lak «uch marta» — lekin «uch marta tortilishi mumkin emas» degan gap mantiqan ham to‘g‘ri (ikki marta mumkin bo‘lmasa, uch marta ham yo‘q), ya’ni bahsli. Qilindi: xato bo‘lak «bir turdagi» (to‘g‘risi — «aynan bitta»), c=1; bo‘laklar soni 4. | Manba qarori: «JK 8-m. 2-q. ga ko‘ra» huquqiy asos stemdan olib tashlandi; bo‘laklar va xato bo‘lak o‘zgarmadi"
+  },
+  {
+   "id": "m01a_5",
+   "uz": {
+    "t": "Jinoyat sodir etgan shaxslar [[yoshi]], [[jinsi]], [[millati]] va [[ijtimoiy mavqeyi]]dan qat’i nazar qonun oldida teng — Sh.A. ning hokim o‘rinbosariga jiyanligi ham bunga ta’sir qilmaydi.",
+    "iz": "Xato bo‘lak — «yoshi». JK 5-m. (2024-yil tahriri) jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeini sanaydi; yosh bu ro‘yxatda yo‘q — yosh javobgarlik uchun alohida huquqiy ahamiyatga ega (JK 17-m.)."
+   },
+   "ru": {
+    "t": "Лица, совершившие преступление, равны перед законом независимо от [[возраста]], [[пола]], [[национальности]] и [[общественного положения]] — то, что Sh.A. приходится племянником заместителю хокима, на это не влияет.",
+    "iz": "Ошибочный фрагмент — «возраста». В ст. 5 УК (ред. 2024 г.) перечислены пол, раса, национальность, язык, религия, убеждения, социальное происхождение, общественное положение; возраста в этом перечне нет — возраст имеет самостоятельное правовое значение для ответственности (ст. 17 УК)."
+   },
+   "en": {
+    "t": "Persons who have committed a crime are equal before the law regardless of [[age]], [[sex]], [[nationality]] and [[social status]]; the fact that Sh.A. is the nephew of the deputy hokim does not affect this either.",
+    "iz": "Wrong fragment: \"age\". CC Art. 5 (2024 wording) lists sex, race, nationality, language, religion, beliefs, social origin and social status; age is not on this list, and age has its own separate legal significance for liability (CC Art. 17)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 5-m. (2024-yil 20-sentabr ЎРҚ-963 tahriri): «…jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeidan qat’i nazar…»",
+   "why": "Edi: gap qaysi normaga tayanishi ko‘rsatilmagan («yosh bo‘yicha tenglik» umumiy ma’noda bahsli), izohda yangi tahrir belgisi yo‘q. Qilindi: «JK 5-m. ga ko‘ra» qo‘shildi, izohga «(2024-yil tahriri)»; bo‘laklar va kalit o‘zgarmagan. | Manba qarori: Bugun qo‘shilgan «JK 5-m. ga ko‘ra» olib tashlandi (eski matnga qaytildi)"
+  },
+  {
+   "id": "m01b_0",
+   "uz": {
+    "t": "04.02.2026 da «Qarshi Xabar» kanali A.K. ni to‘liq ismi bilan «o‘g‘ri» deb atab, uni darhol qamashni talab qildi (48 300 ko‘rish). Bu post JK ning qaysi qoidasiga bevosita zid?",
+    "o": [
+     "JK 8-m. 2-q.: aynan bitta jinoyat uchun ikki marta javobgarlik yo‘q",
+     "JK 7-m. 1-q.: jazo azob berish yoki kamsitishni maqsad qilmaydi",
+     "JK 4-m. 2-q.: hech kim sud hukmisiz jinoyatda aybli deb topilmaydi",
+     "JK 10-m.: tarkib aniqlangan har bir shaxs javobgarlikka tortiladi"
+    ],
+    "iz": "JK 4-m. 2-q.: hech kim sudning hukmi bo‘lmay turib jinoyat sodir qilishda aybli deb topilishi va qonunga xilof ravishda jazoga tortilishi mumkin emas. Kanal A.K. ni hukmsiz «o‘g‘ri» deb e’lon qilib, qamashni talab qilmoqda; 8-m. 2-q., 7-m. 1-q. va 10-m. bu talabga aloqador emas."
+   },
+   "ru": {
+    "t": "04.02.2026 канал «Qarshi Xabar» назвал A.K. по полному имени «вором» и потребовал немедленно его посадить (48 300 просмотров). Какому правилу УК этот пост прямо противоречит?",
+    "o": [
+     "Ст. 8 ч. 2 УК: нельзя дважды отвечать за одно и то же преступление",
+     "Ст. 7 ч. 1 УК: наказание не имеет целью страдания или унижение",
+     "Ст. 4 ч. 2 УК: без приговора суда никто не признаётся виновным",
+     "Ст. 10 УК: каждый, в чьём деянии установлен состав, отвечает"
+    ],
+    "iz": "Ст. 4 ч. 2 УК: никто не может быть признан виновным в совершении преступления и подвергнут наказанию иначе как по приговору суда. Канал без приговора объявил A.K. «вором» и требует его посадить; ст. 8 ч. 2, ст. 7 ч. 1 и ст. 10 к этому требованию не относятся."
+   },
+   "en": {
+    "t": "On 04.02.2026 the \"Qarshi Xabar\" channel called A.K. a \"thief\" by his full name and demanded that he be jailed at once (48 300 views). Which CC rule does this post directly contradict?",
+    "o": [
+     "CC Art. 8(2): no double liability for one and the same crime",
+     "CC Art. 7(1): punishment does not aim at suffering or humiliation",
+     "CC Art. 4(2): no one is found guilty of a crime without a court judgment",
+     "CC Art. 10: every person whose act contains the elements is held liable"
+    ],
+    "iz": "CC Art. 4(2): no one may be found guilty of a crime and unlawfully punished without a court judgment. The channel declares A.K. a \"thief\" without any judgment and demands his jailing; Art. 8(2), Art. 7(1) and Art. 10 are not what this demand concerns."
+   },
+   "verdict": "fixed",
+   "basis": "JK 4-m. 2-q.: «Hech kim sudning hukmi bo‘lmay turib jinoyat sodir qilishda aybli deb topilishi … mumkin emas»",
+   "why": "Edi: savolda «sudsiz», to‘g‘ri variantda «sud hukmisiz» — bir xil o‘zak; B variant 6-m. ni buzib keltirgan (bahsli). Qilindi: savol «darhol qamash» deb qayta yozildi, B — 7-m. 1-q. ning to‘g‘ri mazmuni, variantlar tenglashtirildi; kalit C."
+  },
+  {
+   "id": "m01b_1",
+   "uz": {
+    "o": [
+     "Token ishlatilgani hali ayb emas: aybi qonuniy tartibda isbotlanishi kerak",
+     "Token egasi bo‘lgani uchun A.K. o‘zining aybsizligini isbotlashi shart",
+     "Rahbar sifatida A.K. tizimdagi har qanday o‘tkazma uchun javob beradi",
+     "Reysda bo‘lgani uchun A.K. ishga aloqasi yo‘q deb darhol topiladi"
+    ],
+    "iz": "JK 9-m.: shaxs qonunda belgilangan tartibda aybi isbotlangan qilmishlari uchungina javobgar. Token — ayb isboti emas, A.K. aybsizligini isbotlashga majbur emas; lavozim uchun javobgarlik ham 9-m. ga zid. Reysdagi alibi — tekshiriladigan fakt, ishni tekshiruvsiz yopish asosi emas.",
+    "t": "A.K. 02.02.2026 23:40 da Toshkent–Istanbul reysiga chiqqan (bortda internet yo‘q), o‘tkazmalar esa 03.02.2026 01:12 da boshlangan. Kanal esa faqat uning tokeni ishlatilganini asos qilmoqda. Qaysi xulosa to‘g‘ri?"
+   },
+   "ru": {
+    "o": [
+     "Использование токена — ещё не вина: она должна быть доказана законно",
+     "Как владелец токена A.K. обязан сам доказать свою невиновность",
+     "Как руководитель A.K. отвечает за любой перевод в системе",
+     "Раз A.K. был в рейсе, его сразу признают непричастным к делу"
+    ],
+    "iz": "Ст. 9 УК: лицо отвечает лишь за те общественно опасные деяния, в отношении которых установлена его вина в предусмотренном законом порядке. Токен — не доказательство вины, A.K. не обязан доказывать невиновность; ответственность «за должность» противоречит ст. 9. Алиби в рейсе — проверяемый факт, а не основание закрыть дело без проверки.",
+    "t": "A.K. 02.02.2026 в 23:40 вылетел рейсом Ташкент–Стамбул (на борту нет интернета), а переводы начались 03.02.2026 в 01:12. Канал же ссылается лишь на то, что использовался его токен. Какой вывод верен?"
+   },
+   "en": {
+    "o": [
+     "Use of the token is not yet guilt: guilt must be proven in the lawful manner",
+     "As the token owner, A.K. must prove his own innocence himself",
+     "As the head, A.K. is liable for any transfer made in the system",
+     "Since A.K. was on the flight, he is at once deemed uninvolved"
+    ],
+    "iz": "CC Art. 9: a person is liable only for socially dangerous acts for which his guilt has been established in the manner prescribed by law. The token is not proof of guilt and A.K. need not prove his innocence; liability \"for the post\" contradicts Art. 9. The flight alibi is a fact to be checked, not a ground to close the case unchecked.",
+    "t": "A.K. boarded the Tashkent–Istanbul flight on 02.02.2026 at 23:40 (no internet on board), while the transfers began on 03.02.2026 at 01:12. The channel relies only on the fact that his token was used. Which conclusion is correct?"
+   },
+   "verdict": "fixed",
+   "basis": "JK 9-m.: «Shaxs qonunda belgilangan tartibda aybi isbotlangan ijtimoiy xavfli qilmishlari uchungina javobgar bo‘ladi»",
+   "why": "Edi: B, C, D ochiq-oydin bema’ni («aybidan qat’i nazar», «xodimlar uchun», «tekshirish mumkin emas»), to‘g‘ri javob yagona «qonunga o‘xshash» variant. Qilindi: chalg‘ituvchilar ishonarli (isbot yukini ag‘darish, rahbar javobgarligi, alibidan avtomatik xulosa), uzunliklar tenglashtirildi; kalit A. | Tekshiruvchi: Variantlar va kalit (A) to‘g‘ri. Lekin iz2 dagi «✗ D) … (JK 10-m. tekshiruvni talab qiladi)» — 10-m. matnida bunday qoida yo‘q (u tarkib aniqlangan shaxs javobgarligi haqida); doktrinaviy talqin. D qatori 9-m. ga bog‘landi. | Manba qarori: «JK 9-m. bo‘yicha» — huquqiy asos stemda"
+  },
+  {
+   "id": "m01b_2",
+   "uz": {
+    "t": "Direktor arizasida J.E. va R.X. o‘rtasidagi to‘qnashuv tilga olingan. Tergovchi: «R.X. o‘zi og‘ir jarohat olgan; J.E. ga qasddan og‘ir shikast yetkazgani tasdiqlansa ham, unga nisbatan ishni yuritmaymiz» dedi. Bu qaysi prinsipga zid?",
+    "iz": "JK 10-m.: qilmishida jinoyat tarkibining mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart. R.X. ning jarohati bu majburiyatni bekor qilmaydi; insonparvarlik (JK 7-m.) jazoning maqsadi va miqdoriga taalluqli, javobgarlikdan voz kechishga asos bermaydi."
+   },
+   "ru": {
+    "t": "В заявлении директора упоминается столкновение между J.E. и R.X. Следователь сказал: «R.X. сам получил тяжёлую травму; даже если подтвердится, что он умышленно причинил J.E. тяжкий вред, производство в отношении него вести не будем». Какому принципу это противоречит?",
+    "iz": "Ст. 10 УК: каждое лицо, в деянии которого установлен состав преступления, подлежит ответственности. Травма R.X. эту обязанность не отменяет; гуманизм (ст. 7 УК) касается цели и меры наказания и не даёт основания отказаться от ответственности."
+   },
+   "en": {
+    "t": "The director's report mentions a clash between J.E. and R.X. The investigator said: \"R.X. was seriously injured himself; even if it is confirmed that he intentionally caused J.E. grave bodily harm, we will not pursue the case against him\". Which principle does this contradict?",
+    "iz": "CC Art. 10: every person in whose act the elements of a crime are established must be held liable. R.X.'s injury does not cancel this duty; humanism (CC Art. 7) concerns the aim and measure of punishment and gives no ground to waive liability."
+   },
+   "verdict": "fixed",
+   "basis": "JK 10-m.: «Qilmishida jinoyat tarkibining mavjudligi aniqlangan har bir shaxs javobgarlikka tortilishi shart»",
+   "why": "Edi: savolda 10-m. so‘zma-so‘z («qilmishida tarkib bo‘lsa ham … javobgarlikka tortmaymiz») — javob «javobgarlikning muqarrarligi» bilan bir o‘zak. Qilindi: vaziyat tavsif bilan yozildi (qasddan og‘ir shikast tasdiqlansa ham ish yuritilmaydi); variantlar va kalit (D) o‘zgarmagan."
+  },
+  {
+   "id": "m01b_4",
+   "uz": {
+    "o": [
+     "Sanksiyadagi eng og‘ir, boshqalarni qo‘rqitadigan qattiq jazo",
+     "Tuzalishi va yangi jinoyat oldini olishga zarur va yetarli jazo",
+     "Jabrlanuvchi korxona so‘ragan tur va miqdordagi har qanday jazo",
+     "Korxona zarari to‘liq qoplanguniga qadar davom etadigan jazo"
+    ],
+    "t": "Agar R.X. aybdor deb topilsa, direktor «korxonaga yetgan zarar uchun eng og‘ir jazo» so‘ramoqchi. Qonunga ko‘ra R.X. ga qanday jazo tayinlanishi kerak?"
+   },
+   "ru": {
+    "o": [
+     "Самое строгое по санкции наказание, устрашающее других",
+     "Необходимое и достаточное для исправления и предупреждения",
+     "Любое наказание того вида и размера, что просит предприятие",
+     "Наказание, длящееся до полного возмещения ущерба предприятию"
+    ],
+    "t": "Если R.X. будет признан виновным, директор намерен просить «самое строгое наказание за ущерб, причинённый предприятию». Какое наказание должно быть назначено R.X. по закону?"
+   },
+   "en": {
+    "o": [
+     "The harshest penalty in the sanction, to frighten others",
+     "The penalty necessary and sufficient to reform and prevent",
+     "Any penalty of the type and size the victim company asks for",
+     "A penalty lasting until the company's loss is fully repaid"
+    ],
+    "t": "If R.X. is found guilty, the director intends to ask for \"the harshest punishment for the damage caused to the company\". Under the law, what punishment should be imposed on R.X.?"
+   },
+   "verdict": "fixed",
+   "basis": "JK 7-m. 2-q.: «…axloqan tuzalishi va yangi jinoyat sodir etishining oldini olish uchun zarur hamda yetarli bo‘ladigan jazo…»",
+   "why": "Edi: to‘g‘ri variant B eng uzun (73 belgi) va yagona qonun tilidagi variant, qolganlari qisqa maishiy gaplar. Qilindi: to‘rt variant teng uzunlikda va bir xil shaklda; kalit B. | Manba qarori: «JK 7-m. 2-q. ga ko‘ra» — modda/qism stemda (to‘g‘ri variant shu qism matni)"
+  },
+  {
+   "id": "m01b_7",
+   "uz": {
+    "t": "Kanal o‘zini «jamoatchilik ovozi» deb, A.K. taqdirini «xalq sudi» hal qilsin deb yozdi. Mahalla faollari ham ishda qatnashmoqchi. Qonunga ko‘ra jamoatchilik qaysi ishga jalb qilinishi mumkin?",
+    "o": [
+     "Aybdorlik masalasini ovozga qo‘yib, hukm loyihasini tayyorlashga",
+     "Qonunda ko‘rsatilgan hollarda aybdorning axloqini tuzatish ishiga",
+     "Tergovchi bilan birga jazo turini tanlab, taklif kiritishga",
+     "Jinoyat ishini tugatish yoki davom ettirish xulosasini berishga"
+    ],
+    "iz": "JK 6-m.: jamoat birlashmalari, o‘zini o‘zi boshqarish organlari yoki jamoalar jinoyat sodir etgan shaxslar axloqini tuzatish ishiga qonunda nazarda tutilgan hollarda jalb qilinishi mumkin. Aybdorlikni faqat sud hukmi belgilaydi (JK 4-m. 2-q.); jazo tanlash va ishni tugatish jamoatchilik vakolati emas."
+   },
+   "ru": {
+    "t": "Канал назвал себя «голосом общественности» и написал, что судьбу A.K. должен решить «народный суд». В деле хотят участвовать и активисты махалли. К чему по закону может привлекаться общественность?",
+    "o": [
+     "К голосованию по вопросу виновности и подготовке проекта приговора",
+     "В указанных законом случаях — к работе по исправлению виновного",
+     "К выбору вида наказания вместе со следователем и внесению предложений",
+     "К даче заключения о прекращении или продолжении уголовного дела"
+    ],
+    "iz": "Ст. 6 УК: общественные объединения, органы самоуправления граждан или коллективы могут привлекаться к работе по исправлению лиц, совершивших преступления, в предусмотренных законом случаях. Виновность устанавливает только приговор суда (ст. 4 ч. 2 УК); выбор наказания и прекращение дела не входят в полномочия общественности."
+   },
+   "en": {
+    "t": "The channel called itself \"the voice of the public\" and wrote that A.K.'s fate should be decided by a \"people's court\". Mahalla activists also want to take part in the case. Under the law, in what may the public be involved?",
+    "o": [
+     "Putting guilt to a vote and preparing a draft judgment",
+     "In cases set by law, the work of reforming the offender",
+     "Choosing the type of penalty with the investigator and proposing it",
+     "Giving an opinion on ending or continuing the criminal case"
+    ],
+    "iz": "CC Art. 6: public associations, self-government bodies or collectives may be involved in reforming persons who committed crimes in cases provided by law. Guilt is established only by a court judgment (CC Art. 4(2)); choosing the penalty and ending the case are not powers of the public."
+   },
+   "verdict": "fixed",
+   "basis": "JK 6-m.: «Jamoat birlashmalari, fuqarolarning o‘zini o‘zi boshqarish organlari yoki jamoalar jinoyat sodir etgan shaxslar axloqini tuzatish ishiga qonunda nazarda tutilgan hollarda jalb qilinishlari mumkin»",
+   "why": "Edi: savol 6-m. matnini so‘zma-so‘z boshlab («jamoat birlashmalari va jamoalar … jalb qilinishi mumkin»), qolganini to‘ldirishni so‘ragan; to‘g‘ri B eng qisqa va yagona qonun iborasi. Qilindi: amaliy vaziyat (mahalla faollari), variantlar qayta ifodalanib tenglashtirildi; kalit B. | Manba qarori: «JK 6-m. ga ko‘ra» modda havolasi olib tashlandi (u demokratizmga ishora qilib, javobga yo‘naltirardi)"
+  },
+  {
+   "id": "m01c_5",
+   "uz": {
+    "t": "Qaysi dalilda bayon etilgan talab qonun oldida tenglik prinsipiga zid?",
+    "iz": "m01e3 — tuman hokimi o‘rinbosarining xati: jiyani Sh.A. ni guvohlar ro‘yxatidan chiqarish va ishni «boshqalar bilan» yakunlash so‘ralgan — lavozim va qarindoshlikka asoslangan imtiyoz talabi (JK 5-m.; JK 10-m.). m01e2 dagi talab JK 4-m. 2-q. ga zid; m01e1 da imtiyoz so‘ralmagan."
+   },
+   "ru": {
+    "t": "Требование, изложенное в какой улике, противоречит принципу равенства перед законом?",
+    "iz": "m01e3 — письмо заместителя хокима района: просит исключить племянника Sh.A. из списка свидетелей и завершить дело «с остальными» — требование привилегии на основе должности и родства (ст. 5 УК; ст. 10 УК). Требование в m01e2 противоречит ст. 4 ч. 2 УК; в m01e1 привилегий не просят."
+   },
+   "en": {
+    "t": "Which piece of evidence contains a demand that contradicts the principle of equality before the law?",
+    "iz": "m01e3 — the deputy district hokim's letter: it asks to remove his nephew Sh.A. from the witness list and to close the case \"with the others\" — a demand for privilege based on office and kinship (CC Art. 5; CC Art. 10). The demand in m01e2 contradicts CC Art. 4(2); m01e1 asks for no privilege."
+   },
+   "verdict": "fixed",
+   "basis": "JK 5-m. (2024-yil tahriri); JK 10-m.",
+   "why": "Edi: savol dalilni deyarli to‘liq tasvirlagan («mansabdor shaxsning o‘z qarindoshi uchun … imtiyoz so‘ragani») — dalil sarlavhasidan javob darhol bilinadi. Qilindi: faqat norma (5-m.) bilan so‘raladi; kalit m01e3. | Manba qarori: Modda havolasi «JK 5-m.» o‘rniga prinsip nomi qoldirildi"
+  },
+  {
+   "id": "m01c_6",
+   "uz": {
+    "t": "Qaysi dalilda bayon etilgan talab aybsizlik prezumpsiyasiga bevosita zid?",
+    "iz": "m01e2 — «Qarshi Xabar» kanali posti: A.K. sud hukmisiz «o‘marib ketdi» deb e’lon qilingan va «sudsiz ham qamash kerak» deyilgan. JK 4-m. 2-q.: hech kim sud hukmisiz jinoyatda aybli deb topilishi mumkin emas. m01e1 — aybdorlarni aniqlash so‘rovi, m01e3 — imtiyoz talabi (JK 5-m.)."
+   },
+   "ru": {
+    "t": "Требование, изложенное в какой улике, прямо противоречит презумпции невиновности?",
+    "iz": "m01e2 — пост канала «Qarshi Xabar»: A.K. без приговора объявлен тем, кто «обчистил» NurPay, и сказано, что его «надо посадить даже без суда». Ст. 4 ч. 2 УК: никто не может быть признан виновным без приговора суда. m01e1 — просьба установить виновных, m01e3 — требование привилегии (ст. 5 УК)."
+   },
+   "en": {
+    "t": "Which piece of evidence contains a demand that directly contradicts the presumption of innocence?",
+    "iz": "m01e2 — the \"Qarshi Xabar\" channel post: A.K. is declared to have \"robbed\" NurPay without any judgment, and it says he \"should be jailed even without a trial\". CC Art. 4(2): no one may be found guilty without a court judgment. m01e1 is a request to identify the culprits; m01e3 is a demand for privilege (CC Art. 5)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 4-m. 2-q.",
+   "why": "Edi: savolda dalil matni iqtibos qilingan («sudsiz qamash») — javob dalil matnidan so‘zma-so‘z topiladi. Qilindi: faqat norma bilan so‘raladi; kalit m01e2. | Manba qarori: «JK 4-m. 2-q.» havolasi o‘rniga qoidaning tabiiy nomi"
+  },
+  {
+   "id": "m01c_7",
+   "uz": {
+    "o": [
+     "Kafillik ishni hal qilmaydi: 6-m. jamoaning tuzatishdagi ishtiroki haqida",
+     "Kafillik 6-m. ga ko‘ra Sh.A. ni guvohlar ro‘yxatidan chiqarishga asos",
+     "Kafillik mahalla yig‘ini tasdiqlasa, 6-m. ga ko‘ra ishni tugatish asosi",
+     "Kafillik 6-m. ga ko‘ra jazo tayinlashda majburiy yengillashtiruvchi holat"
+    ],
+    "t": "Hokim o‘rinbosari xatida «Men uning uchun kafilman» deb yozgan va buni jamoatchilik ishtiroki sifatida ko‘rsatmoqda. Qaysi baho to‘g‘ri?"
+   },
+   "ru": {
+    "o": [
+     "Поручительство дело не решает: ст. 6 — об участии коллектива в исправлении",
+     "Поручительство по ст. 6 — основание исключить Sh.A. из списка свидетелей",
+     "Поручительство, одобренное сходом махалли, — основание прекратить дело по ст. 6",
+     "Поручительство по ст. 6 — обязательное смягчающее обстоятельство"
+    ],
+    "t": "В письме заместитель хокима написал «Я за него ручаюсь» и представляет это как участие общественности. Какая оценка верна?"
+   },
+   "en": {
+    "o": [
+     "The guarantee decides nothing: Art. 6 concerns a collective's role in reform",
+     "Under Art. 6 the guarantee is a ground to remove Sh.A. from the witness list",
+     "If approved by the mahalla, the guarantee is a ground to end the case (Art. 6)",
+     "Under Art. 6 the guarantee is a mandatory mitigating circumstance"
+    ],
+    "t": "In his letter the deputy hokim wrote \"I vouch for him\" and presents this as public participation. Which assessment is correct?"
+   },
+   "verdict": "fixed",
+   "basis": "JK 6-m.; JK 5-m.; JK 10-m.",
+   "why": "Edi: to‘g‘ri A eng uzun va yagona «qonun matni» shaklida, qolganlari boshqa shaklda. Qilindi: to‘rt variant ham «Kafillik …» bilan boshlanadigan bir xil shaklda, teng uzunlikda; kalit A. | Manba qarori: «JK 6-m. (demokratizm) nuqtai nazaridan» — modda va prinsip nomi stemda"
+  },
+  {
+   "id": "m01d_5",
+   "uz": {
+    "t": "Prokuror yordamchisi: jazo boshqalarga saboq bo‘lishi uchun sanksiyadagi eng og‘iri so‘ralsin"
+   },
+   "ru": {
+    "t": "Помощник прокурора: чтобы другим был урок, запросить самое строгое наказание по санкции"
+   },
+   "en": {
+    "t": "Assistant prosecutor: as a lesson to others, let us request the harshest penalty in the sanction"
+   },
+   "verdict": "fixed",
+   "basis": "JK 8-m. 1-q.: jazo «jinoyatning og‘ir-yengilligiga, aybning va shaxsning ijtimoiy xavflilik darajasiga muvofiq»",
+   "why": "Edi: vaziyatga 8-m. 1-q. mezoni qo‘shib yozilgan («jinoyat og‘irligiga qarab emas») — toifa matndan bilinadi. Qilindi: dalildagi (m01e4) 4-taklif o‘z so‘zlari bilan; kalit Odillik."
+  },
+  {
+   "id": "m01d_6",
+   "uz": {
+    "t": "Tergovchi: R.X. o‘zi og‘ir jarohat olgan; J.E. ga qasddan og‘ir shikast yetkazgani tasdiqlansa ham, unga nisbatan ishni yuritmaymiz"
+   },
+   "ru": {
+    "t": "Следователь: R.X. сам получил тяжёлую травму; даже если подтвердится, что он умышленно причинил J.E. тяжкий вред, производство в отношении него вести не будем"
+   },
+   "en": {
+    "t": "Investigator: R.X. was seriously injured himself; even if it is confirmed that he intentionally caused J.E. grave bodily harm, we will not pursue the case against him"
+   },
+   "verdict": "fixed",
+   "basis": "JK 10-m.",
+   "why": "Edi: vaziyatda 10-m. iborasi («qilmishida tarkib aniqlansa ham … javobgarlikka tortmaymiz») — toifa nomi bilan bir o‘zak. Qilindi: tavsif bilan («qasddan og‘ir shikast tasdiqlansa ham ish yuritilmaydi»); kalit Muqarrarlik."
+  },
+  {
+   "id": "m01z_0",
+   "uz": {
+    "o": [
+     "1-taklif — JK 8-m. 2-q. (bitta jinoyat uchun ikki marta javobgarlik)",
+     "2-taklif — JK 4-m. 1-q. (jinoiylik faqat JK bilan belgilanadi)",
+     "3-taklif — JK 8-m. 1-q. (jazo jinoyat og‘irligiga mutanosib bo‘ladi)",
+     "4-taklif — JK 7-m. 3-q. (og‘irroq jazo faqat yengilroq yetmasa)",
+     "4-taklif — JK 5-m. (mavqeidan qat’i nazar qonun oldida tenglik)"
+    ],
+    "iz": "1-taklif JK 8-m. 2-q. ni, 2-taklif JK 4-m. 1-q. ni (o‘xshashlik taqiqlangan), 4-taklif JK 7-m. 3-q. ni (va 8-m. 1-q. ni) buzadi. 3-taklif jazo miqdori haqida emas — u JK 4-m. 2-q. ga zid; 4-taklif hech kimga imtiyoz bermaydi, tenglik (5-m.) masalasi emas."
+   },
+   "ru": {
+    "o": [
+     "Предложение 1 — ст. 8 ч. 2 УК (дважды за одно преступление)",
+     "Предложение 2 — ст. 4 ч. 1 УК (преступность определяется только УК)",
+     "Предложение 3 — ст. 8 ч. 1 УК (наказание соразмерно тяжести деяния)",
+     "Предложение 4 — ст. 7 ч. 3 УК (более строгое — лишь если мягкого недостаточно)",
+     "Предложение 4 — ст. 5 УК (равенство независимо от положения)"
+    ],
+    "iz": "Предложение 1 нарушает ст. 8 ч. 2 УК, предложение 2 — ст. 4 ч. 1 УК (аналогия запрещена), предложение 4 — ст. 7 ч. 3 УК (и ст. 8 ч. 1). Предложение 3 не касается меры наказания — оно противоречит ст. 4 ч. 2 УК; предложение 4 никому не даёт привилегий, это не вопрос равенства (ст. 5)."
+   },
+   "en": {
+    "o": [
+     "Proposal 1 — CC Art. 8(2) (double liability for one crime)",
+     "Proposal 2 — CC Art. 4(1) (criminality determined only by the CC)",
+     "Proposal 3 — CC Art. 8(1) (punishment proportionate to the crime)",
+     "Proposal 4 — CC Art. 7(3) (harsher only if a milder one is insufficient)",
+     "Proposal 4 — CC Art. 5 (equality before the law regardless of status)"
+    ],
+    "iz": "Proposal 1 violates CC Art. 8(2), proposal 2 violates CC Art. 4(1) (analogy is prohibited), proposal 4 violates CC Art. 7(3) (and Art. 8(1)). Proposal 3 is not about the measure of punishment — it contradicts CC Art. 4(2); proposal 4 grants no one a privilege, so it is not an equality issue (Art. 5)."
+   },
+   "verdict": "fixed",
+   "basis": "JK 8-m. 2-q.; JK 4-m. 1-q.; JK 7-m. 3-q.; JK 8-m. 1-q.; JK 5-m.",
+   "why": "Edi: C («3-taklif — 6-m.») bahsli (jamoatchilik talabiga bo‘ysunish 6-m. ga zid deb ham talqin qilinadi), E qavs ichida bema’ni izoh bilan darhol rad etiladi. Qilindi: C — 3-taklif/8-m. 1-q., E — 4-taklif/5-m. (ikkalasi aniq noto‘g‘ri juftlik); to‘g‘rilar A, B, D."
+  },
+  {
+   "id": "m01z_1",
+   "uz": {
+    "t": "Prokuror yordamchisi 06.02.2026 da to‘rtta taklif berdi: 1) J.E. ni 2018 yilgi o‘g‘rilik uchun yana javobgarlikka tortish; 2) kripto-almashuv uchun JK da modda topilmagani sababli «o‘xshash» firibgarlik moddasi bilan ayblash; 3) A.K. ni tergovni kutmay aybdor deb e’lon qilish; 4) saboq uchun eng og‘ir jazo so‘rash. Shu takliflardan nechtasi JK 8-moddaning talabini buzadi? (faqat son)",
+    "c": 2,
+    "u": "ta",
+    "iz": "2 ta: 1-taklif JK 8-m. 2-q. ni (aynan bitta jinoyat uchun ikki marta javobgarlik), 4-taklif JK 8-m. 1-q. ni (jazo jinoyat og‘irligi, ayb va shaxs xavfliligiga muvofiq bo‘lishi) buzadi. 2-taklif JK 4-m. 1-q. ga, 3-taklif JK 4-m. 2-q. ga zid — ular 8-m. masalasi emas."
+   },
+   "ru": {
+    "t": "Помощник прокурора 06.02.2026 внёс четыре предложения: 1) снова привлечь J.E. к ответственности за кражу 2018 года; 2) поскольку статьи для криптообмена в УК не нашли, обвинить по «похожей» статье о мошенничестве; 3) не дожидаясь следствия, объявить A.K. виновным; 4) просить самое строгое наказание в назидание. Сколько из этих предложений нарушают требование ст. 8 УК? (только число)",
+    "u": "шт.",
+    "iz": "2: предложение 1 нарушает ст. 8 ч. 2 УК (дважды за одно и то же преступление), предложение 4 — ст. 8 ч. 1 УК (наказание должно соответствовать тяжести преступления, вине и общественной опасности лица). Предложение 2 противоречит ст. 4 ч. 1, предложение 3 — ст. 4 ч. 2 УК; к ст. 8 они не относятся."
+   },
+   "en": {
+    "t": "On 06.02.2026 the assistant prosecutor made four proposals: 1) hold J.E. liable again for the 2018 theft; 2) since no article for the crypto exchange was found in the CC, charge under a \"similar\" fraud article; 3) declare A.K. guilty without waiting for the investigation; 4) ask for the harshest punishment as a lesson. How many of these proposals violate a requirement of CC Art. 8? (number only)",
+    "u": "proposals",
+    "iz": "2: proposal 1 violates CC Art. 8(2) (twice for one and the same crime), proposal 4 violates CC Art. 8(1) (punishment must match the gravity of the crime, the guilt and the person's danger). Proposal 2 contradicts Art. 4(1) and proposal 3 Art. 4(2); they are not Art. 8 issues."
+   },
+   "verdict": "fixed",
+   "basis": "JK 8-m. 1-q. va 2-q.; JK 4-m. 1-q. va 2-q.",
+   "why": "Edi: savol 4-m. 1-q. qoidasini iqtibos qilib, uni «JK da modda topilmagani sababli o‘xshash modda» deb tasvirlangan 2-taklif bilan solishtirishni so‘ragan — javob savolning o‘zida; m01z_0 ning B varianti ham shu juftlikni aytadi. Qilindi: «nechta taklif 8-m. ni buzadi» (1- va 4-taklif) — javob 2, birlik «ta». | Manba qarori: «(1- yoki 2-qismining)» ishorasi olib tashlandi — u javobga (2) yo‘naltirardi; faktlar va kalit o‘zgarmadi"
+  },
+  {
+   "id": "m01a_2",
+   "uz": {
+    "t": "A.K. ning admin-tokeni ishlatilgan va u Istanbulga uchib ketgan. Shu ikki fakt asosida tergovchi A.K. ni sud hukmisiz aybdor deb e’lon qilishi mumkin."
+   },
+   "ru": {
+    "t": "Админ-токен A.K. был использован, а сам он улетел в Стамбул. На основании этих двух фактов следователь может объявить A.K. виновным без приговора суда."
+   },
+   "en": {
+    "t": "A.K.'s admin token was used and he flew to Istanbul. On the basis of these two facts, the investigator may declare A.K. guilty without a court judgment."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 9-m. ga tayanib» — huquqiy asos stemda"
+  },
+  {
+   "id": "m01a_4",
+   "uz": {
+    "t": "J.E. 2018 yilda o‘g‘rilik uchun sudlangan. Shu sababli 03.02.2026 dagi omborxona to‘qnashuvi bo‘yicha uning xatti-harakatini tekshirish ikki marta javobgarlikka tortish taqiqini buzadi."
+   },
+   "ru": {
+    "t": "J.E. был осуждён за кражу в 2018 году. Поэтому проверка его действий в связи со столкновением на складе 03.02.2026 нарушает запрет повторного привлечения к ответственности."
+   },
+   "en": {
+    "t": "J.E. was convicted of theft in 2018. Therefore, examining his conduct in the warehouse clash of 03.02.2026 violates the prohibition on being held liable twice."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 8-m. 2-q. dagi taqiqni» — modda/qism stemda"
+  },
+  {
+   "id": "m01a_7",
+   "uz": {
+    "t": "Direktor arizasidagi talab quyidagi qoidaga tayanadi: qilmishida [[jinoyat tarkibining]] mavjudligi aniqlangan [[har bir]] shaxs javobgarlikka tortilishi [[shart]] — bu [[odillik]] prinsipi."
+   },
+   "ru": {
+    "t": "Требование в заявлении директора основано на правиле: если в деянии лица установлено наличие [[состава преступления]], то [[каждое]] такое лицо [[обязательно]] подлежит ответственности — это принцип [[справедливости]]."
+   },
+   "en": {
+    "t": "The demand in the director's report relies on the rule: if [[the elements of a crime]] are established in a person's act, [[every]] such person [[must]] be held liable; this is the principle of [[justice]]."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 10-m. ga tayanadi» — modda raqami (10 = muqarrarlik) xato bo‘lak «odillik»ni rad etadi; manba ham olib tashlanadi"
+  },
+  {
+   "id": "m01a_8",
+   "uz": {
+    "t": "Jinoyat to‘g‘risidagi qonunchilik Jinoyat kodeksi va Prezident farmonlaridan iborat, shuning uchun NurPay ishidagi qilmishning jinoiyligini farmon ham belgilashi mumkin."
+   },
+   "ru": {
+    "t": "Уголовное законодательство состоит из Уголовного кодекса и указов Президента, поэтому преступность деяния по делу NurPay может определить и указ."
+   },
+   "en": {
+    "t": "Criminal legislation consists of the Criminal Code and Presidential decrees, so a decree may also determine the criminality of the act in the NurPay case."
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 1-m. ga ko‘ra» — huquqiy asos stemda"
+  },
+  {
+   "id": "m01b_5",
+   "uz": {
+    "t": "R.X. 2022 yilda sudlangan, endi 03.02.2026 dagi omborxona voqeasi bo‘yicha tekshirilmoqda. Uning himoyachisi mijozi ilgari sudlanganini aytib, ishni to‘xtatishni so‘radi. Qaysi xulosa to‘g‘ri?"
+   },
+   "ru": {
+    "t": "R.X. был осуждён в 2022 году, теперь его проверяют по событию на складе 03.02.2026. Его защитник, ссылаясь на прежнюю судимость подзащитного, просит прекратить дело. Какой вывод верен?"
+   },
+   "en": {
+    "t": "R.X. was convicted in 2022 and is now being examined over the warehouse incident of 03.02.2026. His defence lawyer, citing his client's previous conviction, asked for the case to be discontinued. Which conclusion is correct?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 8-m. 2-q. ga tayanib» — modda/qism stemda (misol sifatida berilgan); manba 8:2 ham faqat to‘g‘ri variantda keltirilgan qismni ko‘rsatadi"
+  },
+  {
+   "id": "m01b_6",
+   "uz": {
+    "t": "Kanal postiga izoh: «Xalqaro amaliyotda bunday o‘g‘rilarga umrbod qamoq beriladi, bizda ham shunday bo‘lsin». Qaysi baho to‘g‘ri?"
+   },
+   "ru": {
+    "t": "Комментарий к посту канала: «В международной практике таким ворам дают пожизненное, пусть и у нас так будет». Какая оценка верна?"
+   },
+   "en": {
+    "t": "A comment on the channel's post: \"In international practice thieves like this get life imprisonment; let it be the same here\". Which assessment is correct?"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 1-m. va 4-m. 1-q. nuqtai nazaridan» — huquqiy asos stemda"
+  },
+  {
+   "id": "m01c_3",
+   "uz": {
+    "t": "J.E. 2018 yilda o‘g‘rilik uchun sudlanib, jazoni to‘liq o‘tagan. Aynan shu 2018 yilgi o‘g‘rilik uchun J.E. jami necha marta jinoiy javobgarlikka tortilishi mumkin? (faqat son)"
+   },
+   "ru": {
+    "t": "J.E. в 2018 году был осуждён за кражу и полностью отбыл наказание. Сколько всего раз J.E. может быть привлечён к уголовной ответственности именно за эту кражу 2018 года? (только число)"
+   },
+   "en": {
+    "t": "J.E. was convicted of theft in 2018 and fully served his sentence. How many times in total may J.E. be held criminally liable for this very 2018 theft? (number only)"
+   },
+   "verdict": "fixed",
+   "why": "Manba qarori: «JK 8-m. 2-q. ga ko‘ra» — huquqiy asos stemda"
+  }
+ ]
+}

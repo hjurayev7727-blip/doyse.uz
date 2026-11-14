@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DOYSE · Doska namunasi</title>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@700;800;900&family=Inter:wght@400;600;700;800&family=Source+Serif+4:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--txt:#1B1F3B;--dim:#6B7090;--line:#E3E5EF;--gold:#F5B83D}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--txt);background:#F4F5FA}
+h1,h2{font-family:'Exo 2',Inter,sans-serif}
+.wrap{max-width:1300px;margin:0 auto;padding:20px 16px 40px}
+.top h1{font-size:26px}.top p{color:var(--dim);font-size:14px;margin:4px 0 12px}
+.steps{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}.steps button{border:2px solid var(--line);background:#fff;border-radius:12px;padding:9px 12px;font:800 13px Inter;cursor:pointer;color:var(--txt)}.steps button.on{background:#1B1F3B;color:#fff;border-color:#1B1F3B}
+.stage{display:grid;grid-template-columns:1fr 300px;gap:18px;align-items:start}@media(max-width:1000px){.stage{grid-template-columns:1fr}}
+.note{background:#fff;border:2px solid var(--line);border-radius:16px;padding:14px 18px;line-height:1.55;font-size:14.5px;margin-top:12px}.note b{color:#1B1F3B}
+/* noutbuk → panel */
+.board{background:#0B0F1A;border-radius:22px;padding:14px;box-shadow:0 20px 50px rgba(20,24,60,.3)}
+.bscr{aspect-ratio:16/9;border-radius:12px;overflow:hidden;position:relative;background:linear-gradient(160deg,#0E2A3A,#0B1530);color:#fff;display:flex;flex-direction:column}
+.blabel{color:#9AA6C4;font-size:12px;font-weight:800;letter-spacing:2px;text-align:center;margin-top:8px}
+.bar{display:flex;align-items:center;gap:10px;padding:14px 22px;font-weight:800}.bar .logo{font:900 22px 'Exo 2';letter-spacing:6px}.bar .r{margin-left:auto;opacity:.75;font-size:14px}
+.fs{position:absolute;right:16px;bottom:14px;background:rgba(255,255,255,.12);border:2px solid rgba(255,255,255,.25);border-radius:12px;padding:8px 14px;font-weight:900;font-size:14px}
+.net{position:absolute;left:16px;bottom:14px;background:#E5484D;border-radius:10px;padding:5px 10px;font-size:12px;font-weight:800}
+.cen{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:10px 30px}
+.big{font:900 clamp(40px,7vw,96px) 'Exo 2';letter-spacing:12px;color:var(--gold)}
+.qr{width:clamp(120px,17vw,220px);aspect-ratio:1;background:repeating-conic-gradient(#111 0 25%,#fff 0 50%) 0 0/18px 18px;border:10px solid #fff;border-radius:14px}
+.names{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;max-width:90%;margin-top:14px}.names span{background:rgba(255,255,255,.12);border-radius:10px;padding:6px 12px;font-weight:800;font-size:clamp(12px,1.3vw,16px)}
+.q{font:700 clamp(20px,2.8vw,38px)/1.3 'Source Serif 4',Georgia,serif;max-width:92%}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:92%;margin-top:18px}.opts div{border-radius:16px;padding:16px 18px;font-weight:800;font-size:clamp(14px,1.6vw,22px);text-align:left;position:relative}
+.opts .ct{position:absolute;right:12px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,.25);border-radius:10px;padding:2px 10px;font:900 20px 'Exo 2'}
+.dimq{opacity:.25}.cor{outline:5px solid #fff}
+.ring{width:72px;height:72px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:900 30px 'Exo 2';background:conic-gradient(#0E9F9A 0 70%,rgba(255,255,255,.15) 0)}
+.pod{display:flex;align-items:flex-end;gap:14px;margin-top:10px}.pod div{width:clamp(100px,15vw,200px);text-align:center}.pod .bl{border-radius:14px 14px 0 0;font:900 44px 'Exo 2';padding-top:8px}
+.top5{width:46%;text-align:left}.top5 div{display:flex;justify-content:space-between;padding:7px 4px;border-bottom:1px solid rgba(255,255,255,.12);font-weight:800;font-size:clamp(13px,1.4vw,18px)}
+/* telefon */
+.phone{width:280px;height:560px;border-radius:36px;background:#111;padding:10px;margin:0 auto;box-shadow:0 16px 40px rgba(20,24,60,.25)}
+.ps{width:100%;height:100%;border-radius:28px;overflow:hidden;background:linear-gradient(180deg,#E6FAF8,#E3F0FF);display:flex;flex-direction:column;font-size:13px}
+.ph{padding:12px 12px 6px;display:flex;align-items:center;gap:6px}.ph b{font:900 14px 'Exo 2';letter-spacing:3px}.ph span{background:linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff;border-radius:99px;padding:3px 8px;font-weight:900;font-size:11px}
+.pb{flex:1;padding:6px 12px;overflow:auto}.card{background:#fff;border:2px solid var(--line);border-radius:14px;padding:10px;margin:7px 0}
+.btn{display:block;border:0;border-radius:12px;padding:11px;font:900 13px 'Exo 2';text-align:center;margin-top:7px;background:linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff;cursor:pointer}.btn.g{background:#fff;color:var(--txt);border:2px solid var(--line)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <div class="top"><h1>DOYSE · Doska (noutbuk → HDMI → interaktiv panel)</h1><p>Chap — doskada ko‘rinadigan ekran (Chrome, doyse.uz/doska). O‘ng — telefoningizdagi boshqaruv. Qadamlarni bosing.</p></div>
+ <div class="steps" id="steps"></div>
+ <div class="stage"><div><div class="board"><div class="bscr" id="B"></div></div><div class="blabel">🖥 NOUTBUK → HDMI → PANEL · Chrome · doyse.uz/doska</div><div class="note" id="N"></div></div><div class="phone"><div class="ps" id="P"></div></div></div>
+</div>
+<script>
+const $=i=>document.getElementById(i);let ST=0;
+const COL=['#E5484D','#2563EB','#E8A317','#16A34A'],SH=['▲','◆','●','■'],OPT=['Ichki va tashqi funksiyalar','Faqat ichki funksiyalar','Faqat iqtisodiy funksiyalar','Faqat siyosiy funksiyalar'];
+const bar=r=>'<div class="bar"><span class="logo">DOYSE</span><span style="background:linear-gradient(135deg,#0E9F9A,#0369A1);border-radius:99px;padding:4px 12px;font-size:13px">🏛 DHN-1</span><span class="r">'+(r||'')+'</span></div>';
+const phH='<div class="ph"><b>DOYSE</b><span>🧑‍🏫 Ustoz</span></div>';
+const S=[
+ ['1. Birinchi marta: ulash',
+  ()=>bar('ulanmagan')+'<div class="cen"><div style="font-size:20px;opacity:.8">Bu doskani ulash uchun telefoningizda:</div><div style="font-weight:800;margin:8px 0 14px">DOYSE → Profil → «🔗 Doskani ulash»</div><div class="big">4 7 2 9</div><div style="opacity:.6;margin-top:10px">Kod 10 daqiqa amal qiladi · parol kerak emas</div></div><div class="fs">⛶ To‘liq ekran</div>',
+  ()=>phH+'<div class="pb"><div class="card"><b>🔗 Doskani ulash</b><div style="margin:6px 0;color:#6B7090">Doskadagi 4 raqam:</div><div style="font:900 30px \'Exo 2\';letter-spacing:10px;text-align:center;border:2px solid #E3E5EF;border-radius:12px;padding:8px">4729</div><span class="btn" onclick="go(1)">Ulash</span></div><div class="card" style="font-size:12px;color:#6B7090">Ulangan doskalar: —<br>Ruxsat: semestr oxirigacha · «Uzish» istalgan payt</div></div>',
+  '<b>Semestr boshida bir marta.</b> Chrome’da doyse.uz/doska → 4 raqam → telefonda Profil → «Doskani ulash». Noutbukka parol yoki Telegram kiritilmaydi.'],
+ ['2. Seminar yo‘q paytda',
+  ()=>bar('ulangan ✓ · Najmiddin E.')+'<div class="cen"><div style="opacity:.7;font-weight:800;letter-spacing:2px">KEYINGI SEMINAR</div><div style="font:900 40px \'Exo 2\';margin:6px 0">Bugun 10:00 · DHN-1</div><div class="top5" style="margin-top:14px"><div style="opacity:.6;border:0">🏆 HAFTALIK TOP-10 · DHN</div>'+['Aliyev Sardor · 9/10','Karimova Dilnoza · 9/10','Toshmatova Madina · 8/10','Rahimov Jasur · 8/10'].map((x,i)=>'<div><span>'+(['🥇','🥈','🥉'][i]||i+1+'.')+' '+x.split(' · ')[0]+'</span><span>'+x.split(' · ')[1]+'</span></div>').join('')+'</div><div style="opacity:.5;margin-top:14px">Telefoningizda seminarni oching — bu yerda o‘zi chiqadi</div></div><div class="fs">⛶</div>',
+  ()=>phH+'<div class="pb"><div class="card" style="background:linear-gradient(135deg,#0E9F9A,#0369A1);color:#fff;border:0"><div style="opacity:.85;font-weight:800;font-size:11px">BUGUN 10:00</div><b style="font-size:16px">🏛 DHN-1 · 4-mavzu</b><span class="btn" style="background:#fff;color:#075E6B" onclick="go(2)">▶ Lobbini ochish</span></div><div class="card" style="font-size:12px">🖥 Doska: <b>ulangan ✓</b></div></div>',
+  'Doska ochiq turaveradi — haftalik TOP-10 va keyingi seminar vaqti. Telefonda «Lobbini ochish» bosilishi bilan doska <b>o‘zi</b> lobbiga o‘tadi.'],
+ ['3. Lobbi (QR)',
+  ()=>bar('xona K7P2Q · 24 talaba')+'<div class="cen" style="flex-direction:row;gap:40px"><div><div class="qr"></div><div style="font:900 34px \'Exo 2\';letter-spacing:8px;margin-top:8px;color:var(--gold)">K7P2Q</div><div style="opacity:.7">📱 Kamera → Telegram</div></div><div style="max-width:55%"><div style="font:900 46px \'Exo 2\'">24 <span style="font-size:20px;opacity:.7">talaba kirdi</span></div><div class="names" style="justify-content:flex-start">'+['Aliyev Sardor','Karimova Dilnoza Baxtiyorovna','Rahimov Jasur','Toshmatova Madina','Qodirova Nilufar','Ergashev Bekzod','Usmonova Zarina','Yusupov Kamol','Saidova Mohinur'].map(n=>'<span>'+n+'</span>').join('')+'</div></div></div><div class="fs">⛶</div>',
+  ()=>phH+'<div class="pb"><div class="card"><b>Lobbi · K7P2Q</b><div style="color:#6B7090">24 talaba · 2 so‘rov</div></div><span class="btn" onclick="go(3)">⚡ Blitsni boshlash</span><span class="btn g">🔒 Lobbini yopish</span><span class="btn g">⏹ Bekor qilish</span></div>',
+  'Doskada QR va kirgan talabalar ismlari (to‘liq). Kech qolganlar keyin ham burchakdagi kichik QR orqali kiradi.'],
+ ['4. Savol',
+  ()=>bar('⚡ BLITS · 3/10')+'<div class="cen"><div style="display:flex;align-items:center;gap:18px"><div class="ring">14</div><div class="q">Davlat qanday funksiyalarni bajaradi?</div></div><div class="opts">'+OPT.map((o,i)=>'<div style="background:'+COL[i]+'">'+SH[i]+' '+o+'</div>').join('')+'</div><div style="margin-top:14px;font:900 22px \'Exo 2\';opacity:.85">18 / 24 javob berdi</div></div><div class="net">📶 qayta ulanmoqda…</div>',
+  ()=>phH+'<div class="pb"><div class="card"><b>⚡ Blits · 3/10</b><div style="color:#6B7090">14 s · 18/24 javob</div></div><div class="grid2"><span class="btn g">⏸ Pauza</span><span class="btn g">+15 s</span></div><span class="btn" onclick="go(4)">✓ Javobni ochish</span><span class="btn g">⏭ Keyingi</span></div>',
+  'Savol doskada va har talabaning telefonida bir vaqtda. Hamma javob bersa yoki vaqt tugasa — o‘zi ochiladi. Tovush: oxirgi 5 soniya taymer. Internet bir zum uzilsa — chap pastda belgi, o‘zi qayta ulanadi.'],
+ ['5. Natija',
+  ()=>bar('⚡ BLITS · 3/10')+'<div class="cen"><div class="q" style="font-size:clamp(16px,2vw,26px)">Davlat qanday funksiyalarni bajaradi?</div><div class="opts">'+OPT.map((o,i)=>'<div class="'+(i===0?'cor':'dimq')+'" style="background:'+COL[i]+'">'+SH[i]+' '+o+'<span class="ct">'+[17,4,2,1][i]+'</span></div>').join('')+'</div><div style="display:flex;gap:20px;width:92%;margin-top:14px;text-align:left"><div style="flex:1;opacity:.85;font-size:clamp(12px,1.3vw,16px)">Davlat ichki (tartib, iqtisodiyot) va tashqi (mudofaa, diplomatiya) funksiyalarni bajaradi.<div style="color:#5FE0D6;font-weight:800;margin-top:4px">📚 Darslik, 4-bob, 4.2</div></div><div class="top5"><div style="opacity:.6;border:0">🏅 TOP-5</div>'+['Aliyev Sardor','Karimova Dilnoza','Rahimov Jasur'].map((n,i)=>'<div><span>'+['🥇','🥈','🥉'][i]+' '+n+'</span><span>'+[3,3,2][i]+'</span></div>').join('')+'</div></div></div>',
+  ()=>phH+'<div class="pb"><div class="card"><b>Javob ochildi</b><div style="color:#6B7090">17/24 to‘g‘ri (71%)</div></div><span class="btn" onclick="go(5)">⏭ Keyingi savol</span><span class="btn g">⏸ Pauza</span></div>',
+  'To‘g‘ri javob, har variantni nechta talaba tanlagani, izoh va manba, TOP-5. Keyin — keyingi savol (avtomatik yoki telefondan).'],
+ ['6. Yakun (podium)',
+  ()=>bar('seminar yakunlandi')+'<div class="cen"><div style="font:900 40px \'Exo 2\'">🏁 Seminar yakuni</div><div class="pod">'+[['Karimova Dilnoza','#94A3B8',120,2],['Aliyev Sardor','#E8A317',170,1],['Rahimov Jasur','#B45309',90,3]].map(x=>'<div><div style="font-weight:900;font-size:clamp(14px,1.6vw,20px);margin-bottom:6px">'+x[0]+'</div><div class="bl" style="background:'+x[1]+';height:'+x[2]+'px">'+x[3]+'</div></div>').join('')+'</div><div style="opacity:.6;margin-top:12px">🎉 konfetti · tovush</div></div>',
+  ()=>phH+'<div class="pb"><div class="card"><b>✅ Yakunlandi</b><div style="color:#6B7090">Arxiv, Jurnal (davomat) va talabalarga Telegram xabari — o‘zi</div></div><span class="btn g" onclick="go(1)">↩ Doska kutish ekraniga</span></div>',
+  'Podium, konfetti, tovush. Natija arxiv, jurnal va har talabaning statistikasiga o‘zi yoziladi. Doska yana kutish ekraniga qaytadi.'],
+ ['7. Doskani uzish',
+  ()=>bar('ulanmagan')+'<div class="cen"><div style="font-size:60px">🔒</div><div style="font:900 30px \'Exo 2\';margin-top:8px">Doska uzildi</div><div style="opacity:.7;margin-top:6px">Qayta ulash uchun yangi kod kerak</div><div class="big" style="font-size:48px;margin-top:14px">8 3 1 5</div></div>',
+  ()=>phH+'<div class="pb"><div class="card"><b>🖥 Doskalarim</b><div style="display:flex;justify-content:space-between;align-items:center;margin-top:6px"><span>Noutbuk · Chrome<br><small style="color:#6B7090">09.10 dan · 2-auditoriya</small></span><span class="btn g" style="margin:0;padding:8px 10px;color:#E5484D">Uzish</span></div></div><div class="card" style="font-size:12px;color:#6B7090">Uzilgan doska darhol ruxsatini yo‘qotadi.</div></div>',
+  'Telefonda Profil → Doskalarim → <b>«Uzish»</b> — noutbuk ruxsati darhol o‘chadi. Begona havolani ko‘rsa ham faqat ekranni tomosha qila oladi, boshqara olmaydi.']];
+function go(i){ST=i;$('steps').innerHTML=S.map((s,k)=>'<button class="'+(k===i?'on':'')+'" onclick="go('+k+')">'+s[0]+'</button>').join('');$('B').innerHTML=S[i][1]();$('P').innerHTML=S[i][2]();$('N').innerHTML=S[i][3]}
+go(0);
+</script>
+</body>
+</html>
