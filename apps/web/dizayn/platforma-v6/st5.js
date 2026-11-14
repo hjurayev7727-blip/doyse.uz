@@ -80,7 +80,7 @@ const wrap5=(cur,body)=>{setTimeout(fx2,0);return `<div class="v2 v3 rp4">${head
 const _ap5=V.aplus;
 V.aplus=a=>{const k=a?.[1];if(!k)return V.abituriyent();   // 14.11 (24-poll 6): mehmonga bo'sh karta o'rniga to'liq sahifa
 
- if(SUB5[k]){if(!guest&&!AP)apWait5();return wrap5(`#/aplus/${PAR5[k]||k}`,guest?'<p>Avval kiring.</p><button class="bn3 bp3" data-login>Kirish</button>':SUB5[k]())}
+ if(SUB5[k]){if(!guest&&!AP)apWait5();return wrap5(`#/aplus/${PAR5[k]||k}`,guest?needIn9:SUB5[k]())}
  if(k==='dars')return wrap5('#/aplus/dars',_ap5(a));
  return _ap5(a)};
 V.abituriyent=()=>{if(!guest&&!AP)apWait5();return wrap5('#/abituriyent',bugun5())};

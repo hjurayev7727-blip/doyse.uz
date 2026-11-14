@@ -10,7 +10,7 @@ function apdBc(t){return '<div class="bc" style="margin-bottom:10px"><a href="#/
 function apdTabs(on){var D=APD||{};if(!D.teacher||!D.teacher.length)return '';return '<div class="stabs" role="tablist"><button role="tab" aria-selected="'+(on=='t')+'" data-go="#/aplus/dars">Talaba</button><button role="tab" aria-selected="'+(on=='u')+'" data-go="#/aplus/dars/ustoz">Ustoz · guruhlarim</button></div>'}
 function apdWait(t){return '<div class="cd gl"><p class="sub2">'+(t||'Yuklanmoqda…')+'</p></div>'}
 function apdErr(e){return '<div class="cd gl"><b>Dars ma’lumotlari ochilmadi</b><p class="sub2" style="margin:6px 0 12px">'+(e=='off'?'Bo‘lim ulanmoqda.':'A+ bilan bog‘lanib bo‘lmadi.')+' Hozircha A+ ilovasidagi «Dars» bo‘limida ishlang.</p><div class="acts2"><button class="pill sm" data-apdre>Qayta urinish</button><a class="ghost" href="https://t.me/aplushuquq_bot?startapp=dars">A+ ilovasi</a></div></div>'}
-function apdPage(a){if(guest){return apdBc()+'<div class="cd gl"><p class="sub2">Dars bo‘limi uchun Telegram bilan kiring.</p><button class="pill sm" style="margin-top:10px" data-login>Kirish</button></div>'}
+function apdPage(a){if(guest){return apdBc()+'<div class="cd gl"><p class="sub2">Guruh darslari: ustoz bilan jadval bo‘yicha, uy vazifasi va natija tahlili.</p><button class="pill sm" style="margin-top:10px" data-login>Guruhga qo‘shilamiz</button></div>'}
  if(!APD){apdLoad();return apdBc()+apdWait()}
  if(APD.err)return apdBc()+apdErr(APD.err);
  if(a[2]=='ustoz')return apdTeacher(+a[3]||0);

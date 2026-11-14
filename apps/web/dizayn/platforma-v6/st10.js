@@ -17,7 +17,7 @@ function abTop10(){const nx=(AP.plan?.steps||[]).find(s=>!s.done)||null,open=(AP
   `<b>Bugungi reja</b><span class="fl10">${rest.length?rest.map(s=>esc(s.title)).join(' · '):AP.review_due?`Takrorlash: ${AP.review_due}`:'Hammasi bajarildi'}</span><button class="bn3 bp3 bs3" data-ab10>Ko‘ramiz</button>`)}
 V.abituriyent=()=>{if(guest)return pg10('ab9',top10('Milliy sertifikatga tayyorlanamiz','A+ dasturi · rasmiy format, 75 ball','Diagnostikadan boshlaymiz','<button class="bn3 bp3" data-login>Kiramiz</button>'),
    sec9('imk','Ichkarida',grid9([t9('#/abituriyent',I3.tm,'10 ta variant','',1),t9('#/abituriyent',I3.bolt,'Blits'),t9('#/abituriyent',I3.tm,'Kunlik test'),t9('#/abituriyent',I3.mq,'Mavzu mashqlari'),t9('#/abituriyent',I3.ok,'Takrorlash'),t9('#/abituriyent',I3.fan,'Musobaqa'),
-    t9('#/abituriyent',I3.sem,'Guruh darslari','',1),t9('#/abituriyent',I3.doc,'AI tushuntirish','',1)])+needIn9));
+    t9('#/abituriyent',I3.sem,'Guruh darslari','',1),t9('#/abituriyent',I3.doc,'AI tushuntirish','',1)]).replace(/<a /g,'<a data-h ')+needIn9));   // 14.11: karta bosilsa — kirish oynasi (qoida.js)
  if(!AP){apWait5();return ld10('Abituriyent')}
  if(AP.err)return wrap5('#/abituriyent',_ap5(['aplus']));
  const B=k=>`data-apgo="${k}"`,H=u=>`href="${u}"`;

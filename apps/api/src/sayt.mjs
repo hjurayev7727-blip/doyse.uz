@@ -10,6 +10,7 @@ import { memByTg } from './mem.mjs';
 import { addAct } from './engage.mjs';
 import { now } from './util.mjs';
 import { onPlay, ugPremium, premiumOwn } from './sayt3.mjs';
+import { extPrem } from './premium.mjs';   // 14.11 kirish qoidasi: web.fans da VIP holati (sayt «harakat» yordamchisi uchun)
 import { rl } from './sayt4.mjs';
 import { obGet } from './onboard.mjs';
 import { fioUsed, nameOfTg } from './fio.mjs';
@@ -128,7 +129,7 @@ export const PUBLIC_SAYT = {
   async 'web.fans'(S, b) {
     const s = await who(S, b.token); if (!s) return { err: 'auth' };
     let u = await getUser(S, s.tg);
-    const pro = { prem: (await ugPremium(S, s.tg)) ? 1 : 0, ob: (await obGet(S, s.tg)) || null, fio: (await fioUsed(S, s.tg)) ? 1 : 0 };   // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
+    const pro = { prem: (await ugPremium(S, s.tg)) ? 1 : 0, vip: (await extPrem(S, s.tg, true)) ? 1 : 0, ob: (await obGet(S, s.tg)) || null, fio: (await fioUsed(S, s.tg)) ? 1 : 0 };   // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
     // 14.11 (8-poll): fan tanlash YO'Q — kirgan har kim (talaba, ustoz, Creator, admin, Google veb-hisobi) fanga o'zi yoziladi; birinchi ochiq fandan boshlanadi
     const fan0 = async () => (await fanList(S)).find(f => f.st === 'open')?.id || '';
     if (!u || (u.r === 's' && u.st !== 'ok')) {
