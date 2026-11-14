@@ -36,7 +36,7 @@ fi
 npx turbo run build test
 (cd "$API" && sh test/gate.sh) || { echo "❌ Test darvozasi yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
-if git ls-files | grep -E "(^|/)\.dev\.vars|(^|/)\.env|\.wshim|_demo\.json|cf_token|sinov\.env$"; then echo "❌ Maxfiy fayl gitda — deploy qilinmaydi."; exit 1; fi
+if git ls-files | grep -vE "(^|/)\.env\.example$" | grep -E "(^|/)\.dev\.vars|(^|/)\.env|\.wshim|_demo\.json|cf_token|sinov\.env$"; then   # .env.example — bo'sh namuna, ruxsat echo "❌ Maxfiy fayl gitda — deploy qilinmaydi."; exit 1; fi
 [ -z "$QURUQ" ] || { echo "✅ QURUQ: tekshiruvlar o'tdi, hech narsa chiqarilmadi."; exit 0; }
 
 T="$HOME/.config/doyse/cf_token"
