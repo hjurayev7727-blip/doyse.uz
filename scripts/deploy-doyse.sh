@@ -22,6 +22,15 @@ if [ "$M" = prod ]; then
   [ "$(git rev-parse -q --verify refs/tags/sinov || true)" = "$(git rev-parse HEAD)" ] || { echo "❌ Bu commit sinov saytiga chiqarilmagan. Avval: sh scripts/deploy-doyse.sh sinov"; exit 1; }
 fi
 git log --oneline -1
+# Eski repo hali ishlatilayotgan bo'lsa: u yerdan prodga chiqqan versiya biz olib kelgan versiya bilan bir xil bo'lishi shart —
+# aks holda bu deploy u yerdan chiqqan o'zgarishlarni prodda o'chirib yuboradi (14.11 da shunday bo'lishiga oz qoldi).
+ESKI="${DOYSE_SRC:-/Users/sultan/CLAUDE AI/AI STARTUPS/DOYSE/AKTIV/_doyse_prod19}"
+if [ -d "$ESKI/.git" ] || [ -f "$ESKI/.git" ]; then
+  EP=$(git -C "$ESKI" rev-parse --short prod 2>/dev/null || true); BIZ=$(cat apps/api/.manba-commit 2>/dev/null || true)
+  if [ -n "$EP" ] && [ "$EP" != "$BIZ" ] && ! git -C "$ESKI" merge-base --is-ancestor "$EP" "$BIZ" 2>/dev/null; then
+    echo "❌ Eski repodan prodga yangi versiya chiqqan ($EP), bizda $BIZ. Avval: sh scripts/sinx-doyse.sh — keyin sinov."; exit 1
+  fi
+fi
 
 # sayt har deployda qayta yig'iladi (yig'ilgan fayllar gitda yo'q), keyin to'liq darvoza
 npx turbo run build test
