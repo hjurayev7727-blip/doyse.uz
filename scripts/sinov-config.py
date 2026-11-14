@@ -12,7 +12,8 @@ def sub(pat, new, n=1):
     assert c == n, f'{pat}: {c} ta topildi, {n} kutilgan'
 
 sub(r'^name = "doyse-api"$', 'name = "doyse-api-sinov"')
-sub(r'^(compatibility_flags = .*)$', r'\1\nroutes = [{ pattern = "sinov.doyse.uz/api*", zone_name = "doyse.uz" }]')
+# prod route'lari (doyse.uz, www, admin, mini) o'rniga faqat sinov; workers.dev o'chiq — Access qulfini aylanib o'tmasin
+sub(r'^workers_dev = true\nroutes = \[\n(?:  .*\n)+\]$', 'workers_dev = false\nroutes = [{ pattern = "sinov.doyse.uz/api*", zone_name = "doyse.uz" }]')
 sub(r'^database_name = "doyse"$', 'database_name = "doyse-sinov"')
 sub(r'^database_id = "[0-9a-f-]{36}"$', f'database_id = "{d1}"')
 sub(r'^bucket_name = "doyse-video"$', 'bucket_name = "doyse-video-sinov"')

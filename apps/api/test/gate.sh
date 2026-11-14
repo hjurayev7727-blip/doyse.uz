@@ -9,7 +9,7 @@ export PATH="$HOME/.local/node/bin:$PWD/node_modules/.bin:$PATH"
 bad=0
 run() { printf '== %s: ' "$1"; shift; if "$@" > test/_gate_last.log 2>&1; then tail -1 test/_gate_last.log; else bad=1; echo "YIQILDI"; cat test/_gate_last.log; fi; }
 
-for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs; do run "$t" node "test/$t"; done
+for t in payme_router.test.mjs ustpul.unit.mjs swiss.unit.mjs akextra.unit.mjs o3mini.unit.mjs shoh.unit.mjs jonli.unit.mjs zanjir.unit.mjs xato.unit.mjs; do run "$t" node "test/$t"; done
 run kb.unit.mjs node --import ./test/_cfstub.mjs test/kb.unit.mjs
 run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11: Ustoz studiyasi — ssenariy tozalash, sinf xonasi, signallar
 run dosye.unit.mjs node --import ./test/_cfstub.mjs test/dosye.unit.mjs   # 14.11: Talaba dosye stoli — o'z qatori, shohsupa, bosqich ko'rinishi
