@@ -2,3 +2,5 @@
 /blits /panel 302
 # masofaviy guruh (21.10): Telegramsiz qisqa havola — SMS/WhatsApp uchun
 /r/* /r 200
+# 14.11: admin bo'limiga qisqa havola (admin.doyse.uz/ da admin.js o'zi #/admin ga o'tkazadi — _redirects domenni ajrata olmaydi)
+/admin /#/admin 302

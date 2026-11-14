@@ -24,7 +24,9 @@ sh scripts/deploy-doyse.sh prod    →  doyse.uz
 | Bot xabarlari | yuboradi | jim (`MUTE=1`, bot kaliti berilmaydi) |
 | To'lov | haqiqiy | sinov rejimi, kalitlar berilmaydi |
 | A+ va umumiy profil bazasi | ulangan | ulanmagan |
-| Ruxsat etilgan manzil | `doyse.uz`, `www.doyse.uz` | qo'shimcha `sinov.doyse.uz` (`EXTRA_ORIGIN`) |
+| Ruxsat etilgan manzil | `doyse.uz`, `www.doyse.uz`, `admin.doyse.uz`, `mini.doyse.uz` (docs/ADMIN-DOMEN.md) | qo'shimcha `sinov.doyse.uz` (`EXTRA_ORIGIN`) |
+| Server manzillari (route), workers.dev | 4 ta `.../api*`, workers.dev yoqiq | faqat `sinov.doyse.uz/api*`, workers.dev o'chiq (Access chetlab o'tilmasin) |
+| Xato → Telegram | egasiga, 1 soatda 1 marta | jim (`MUTE`, kalit yo'q) |
 
 **Sinov serveriga hech qachon bot kaliti (`BOT_TOKEN`) berilmaydi.** Server ishga tushganda bir martalik e'lon vazifalarini bajaradi; sinov bazasi bo'sh bo'lgani uchun ular «hali yuborilmagan» deb hisoblanadi — kalit bo'lsa, guruhlarga eski e'lonlar qayta ketardi.
 
