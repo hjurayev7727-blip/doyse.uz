@@ -24,6 +24,9 @@ sh scripts/deploy-doyse.sh prod    →  doyse.uz
 | Bot xabarlari | yuboradi | jim (`MUTE=1`, bot kaliti berilmaydi) |
 | To'lov | haqiqiy | sinov rejimi, kalitlar berilmaydi |
 | A+ va umumiy profil bazasi | ulangan | ulanmagan |
+| Ruxsat etilgan manzil | `doyse.uz`, `www.doyse.uz` | qo'shimcha `sinov.doyse.uz` (`EXTRA_ORIGIN`) |
+
+**Sinov serveriga hech qachon bot kaliti (`BOT_TOKEN`) berilmaydi.** Server ishga tushganda bir martalik e'lon vazifalarini bajaradi; sinov bazasi bo'sh bo'lgani uchun ular «hali yuborilmagan» deb hisoblanadi — kalit bo'lsa, guruhlarga eski e'lonlar qayta ketardi.
 
 Oqibati: sinov saytida Telegram orqali kirish ishlamaydi (bot kaliti yo'q). Google orqali kirish uchun Google konsolida `https://sinov.doyse.uz` manzilini ruxsat etilganlar ro'yxatiga qo'shish kerak. A+ bo'limi sinovda «o'chirilgan» ko'rinadi.
 
