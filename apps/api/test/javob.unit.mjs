@@ -6,9 +6,10 @@ const ok = (c, m, x) => (c ? pass++ : fails.push(`${m} :: ${JSON.stringify(x)?.s
 
 for (const fan of Object.keys(FAN_DEF)) {
   const pos = [0, 0, 0, 0]; let n = 0;
-  for (const T of topics(fan)) {
+  // 15.11: kichik banklarda (mavzuda 4 test) 3 marta = ~60 namuna — 40% chegarasi tasodifan oshardi; ≥ 400 namunagacha takrorlanadi (55% «A» xatosi baribir ushlanadi)
+  for (let r = 0; r < 60 && (r < 3 || n < 400); r++) for (const T of topics(fan)) {
     if (!T.mc?.length) continue;
-    for (let r = 0; r < 3; r++) {
+    {
       const g = oyinGet(`${fan}-${T.t}-quiz`);
       for (const it of g?.items || []) {
         const src = T.mc.find(q => q.q === it.q && [...q.o].sort().join() === [...it.o].sort().join());
