@@ -1,31 +1,34 @@
 # @doyse/admin — admin.doyse.uz
 
-DOYSE shtabi va A+ admini bitta ilovada (Next.js 16, Cloudflare Workers + OpenNext). Hozir — 1-bosqich: faqat o'qish.
-Funksiyalar ro'yxati va ko'chirish tartibi: [docs/ADMIN-INVENTAR.md](../../../docs/ADMIN-INVENTAR.md). Skrinshotlar (mock ma'lumot): [skrinshot/](skrinshot/).
+DOYSE shtabi va A+ admini bitta ish panelida (Next.js 16, Cloudflare Workers + OpenNext). 8-poll (15.11) qarorlari bo'yicha.
+Amallar ro'yxati, xavf darajalari, matnlar qayerda turishi: [docs/ADMIN-INVENTAR.md](../../../docs/ADMIN-INVENTAR.md). Skrinshotlar (soxta ma'lumot): [skrinshot/](skrinshot/).
 
 ## Ekranlar
 | Yo'l | Nima |
 |---|---|
-| `/` | Umumiy ko'rsatkichlar: DOYSE va A+ foydalanuvchilar, faol Premium, shu oy to'lovlari, faol guruhlar |
-| `/foydalanuvchi?q=` | Qidiruv: Telegram ID (raqam) yoki ism / @username — ikki tomonda birga |
-| `/foydalanuvchi/<tg>` | Bitta odamning DOYSE va A+ dagi holati yonma-yon (tarif, Premium muddati, guruhlar, oxirgi to'lovlar) |
+| `/` | Ko'rsatkichlar: DOYSE va A+ foydalanuvchilar, faol Premium, shu oy to'lovlari, faol guruhlar |
+| `/foydalanuvchi` | Telegram ID yoki ism bo'yicha qidiruv; `/foydalanuvchi/<tg>` — ikki tomondagi holati |
+| `/tolovlar` | Cheklar navbati (DOYSE + A+): har qatorda Tasdiqlash / Rad etish |
+| `/b/odamlar`, `/b/kontent`, `/b/xabar`, `/b/nazorat` | 4 bo'lim: DOYSE 192 + A+ 90 amal, qidiruv va filtr (ko'rish / o'zgartirish / xavfli) |
+| `/amal/<doyse|aplus>/<amal>` | Har bir amal: forma → tasdiq oynasi → natija (jadval) |
+| `/matnlar` | Fan nomlari, tarif, bot matnlari — «hozir / keyin» bilan |
+| `/jurnal` | Panel orqali qilingan har o'zgartirish: kim (email + Telegram ID), qachon, nima, oldin/keyin, qabul qiluvchilar soni |
 
-## Lokal ishga tushirish
+## Qanday ishlaydi
+- Kirish: Cloudflare Access → `Cf-Access-Jwt-Assertion`. Admin ilova, DOYSE Worker va A+ — uchalasi JWT ni o'zi tekshiradi; email `ADMIN_EMAILS` orqali Telegram ID ga, u `SAYT_ADMINS` da bo'lishi shart. A+ da qo'shimcha: `profiles.role = admin`.
+- DOYSE: Service Binding `DOYSE` → `POST /api/admin/call` (`apps/api/src/admingw.mjs`) → mavjud 188 amal + yangi `adm.*`. Har yozuv amali jurnalga (kv `aj_*`), eski jurnal (`al_*`) ham.
+- A+: Service Binding `APLUS` → `POST /api/admin/<amal>` (`apps/aplus/src/app/api/admin`) → A+ ning mavjud server-action'lari egasi nomidan (huquq, `admin_log`, bot xabarlari o'zgarishsiz). Natija umumiy jurnalga ham yoziladi.
+- Admin ilovasida maxfiy kalit yo'q (Supabase kaliti ham).
+- Amallar ro'yxati: `packages/api/src/admin-registry.ts` — `node apps/admin/scripts/registry.mjs` yasaydi (inventar + handler kodidan).
+
+## Lokal
 ```bash
 npm install --cache "$TMPDIR/npmcache"
 ADMIN_DEV=1 ADMIN_MOCK=1 SAYT_ADMINS=1912830573 npx next dev apps/admin -p 3030
 ```
-`ADMIN_DEV=1` — kirishsiz ochiladi, lekin faqat `next dev` va `localhost` so'rovida (production build'da va boshqa hostda ishlamaydi).
-`ADMIN_MOCK=1` — soxta ma'lumot. Haqiqiy ma'lumot uchun `.env.example` dagi o'zgaruvchilarni `apps/admin/.env.local` ga yozing.
+`ADMIN_DEV=1` — faqat `next dev` + localhost. `ADMIN_MOCK=1` — soxta ma'lumot. Lokal Worker bilan: `DOYSE_API_URL=http://127.0.0.1:8787` (Worker `DEV_ROLES=1`, `APP_URL` localhost).
 
-## Kirish (production)
-1. Cloudflare Zero Trust → Access → Application: `admin.doyse.uz`, siyosat — faqat egasining emaili.
-2. `CF_ACCESS_TEAM_DOMAIN` (masalan `doyse.cloudflareaccess.com`) va `CF_ACCESS_AUD` (ilovaning AUD tegi) — `wrangler.jsonc` `vars`.
-3. `ADMIN_EMAILS="email=TelegramID"` va `SAYT_ADMINS` (Worker'dagi bilan bir xil). Ikkalasida ham bo'lmasa — «Ruxsat yo'q».
-4. Ilova `Cf-Access-Jwt-Assertion` imzosini Access kalitlari bilan tekshiradi (Access o'chib qolsa ham ochilib ketmaydi).
-
-## Deploy (hali qilinmagan)
-```bash
-cd apps/admin && npx opennextjs-cloudflare build && npx wrangler deploy
-```
-Oldin: `wrangler secret put SUPABASE_SECRET_KEY`, `wrangler secret put DOYSE_ADMIN_KEY`; domen `admin.doyse.uz` ni Worker'ga ulash; Worker'da `/api/admin/*` (docs/ADMIN-INVENTAR.md) tayyor bo'lishi.
+## Reliz kuni (egasi)
+1. doyse-api va aplus Worker'lariga vars: `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD_ADMIN` (Access «admin» ilovasining AUD tegi), `ADMIN_EMAILS="email=1912830573"` (+ aplus'ga `SAYT_ADMINS`). Bo'lmasa ikkalasi ham hammaga «auth» qaytaradi (yopiq).
+2. doyse-admin: `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD_ADMIN`, `ADMIN_EMAILS`, `SAYT_ADMINS` (`wrangler.jsonc`); `cd apps/admin && npx opennextjs-cloudflare build && npx wrangler deploy`.
+3. admin.doyse.uz domenini Pages `dosye` dan `doyse-admin` Worker'iga o'tkazish. `admin.doyse.uz/api*` yo'li doyse-api da qoladi — admin ilovasi `/api` ishlatmaydi.

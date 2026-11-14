@@ -30,7 +30,14 @@ export const PARAM: Record<string, string> = {
   team: "Jamoa", title: "Sarlavha", url: "Havola", price: "Narx", n: "Soni", k: "Kalit", v: "Qiymat", st: "Holat", send: "Yuborish (1)",
 };
 
-const ALL: Amal[] = [...DOYSE_AMALLAR.map((x) => ({ ...x, side: "doyse" as const })), ...APLUS_AMALLAR.map((x) => ({ ...x, side: "aplus" as const }))];
+// Gateway'ning o'z amallari (apps/api/src/admingw.mjs) — inventarda yo'q, yangi
+const GW: DoyseAmal[] = [
+  { a: "adm.fan.name", t: "Fan nomini o'zgartirish", s: "kontent", g: "Fanlar", w: 1, x: "yoz", p: ["id", "n"], n: "kv fanlar; bo'sh — asl nom" },
+  { a: "adm.overview", t: "Bosh sahifa ko'rsatkichlari", s: "nazorat", g: "Statistika", w: 0, x: "", p: [], n: "" },
+  { a: "adm.users", t: "Odamni topish (Telegram ID yoki ism)", s: "odamlar", g: "Foydalanuvchilar", w: 0, x: "", p: ["tg", "q"], n: "" },
+  { a: "adm.user", t: "Telegram ID bo'yicha holat", s: "odamlar", g: "Foydalanuvchilar", w: 0, x: "", p: ["tg"], n: "" },
+];
+const ALL: Amal[] = [...[...DOYSE_AMALLAR, ...GW].map((x) => ({ ...x, side: "doyse" as const })), ...APLUS_AMALLAR.map((x) => ({ ...x, side: "aplus" as const }))];
 export const amal = (side: string, a: string) => ALL.find((x) => x.side === side && x.a === a);
 export const bolimAmallari = (s: string) => ALL.filter((x) => x.s === s);
 // Tasdiq oynasi majburiy: har yozuv amali va shaxsiy ma'lumot o'qilishi (8-poll, 5-qaror)

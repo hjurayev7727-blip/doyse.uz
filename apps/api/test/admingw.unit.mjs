@@ -64,5 +64,17 @@ ok(jl.length === 2 && jl.some(x => x.side === 'aplus' && x.a === 'grantPremium')
   const u = (await rd('adm.user', { tg: 1912830573 })).user;
   ok(u.tarif === 'premium' && u.groups.length === 2 && u.payments[0]?.amount_uzs === 99000 && u.rol === 'talaba', 'adm.user: ' + JSON.stringify(u));
   ok((await rd('adm.user', { tg: 77 })).user === null && (await rd('adm.user', { tg: 'x' })).err === 'tg', "adm.user: yo'q / noto'g'ri tg");
-  ok(!(await rd('adm.users', { q: 'sard' })).list.some(x => x.phone), "qidiruvda telefon yo'q"); }
+  ok(!(await rd('adm.users', { q: 'sard' })).list.some(x => x.phone), "qidiruvda telefon yo'q");
+  // fan nomi: kv fanlar ustidan, jurnal oldin/keyin bilan
+  const DEF = { jh: 'Jinoyat huquqi', dhn: 'Davlat va huquq nazariyasi' };
+  ADMIN['fan.st'] = async S => { const o = (await S.get('fanlar')) || {}; return { ok: 1, list: Object.entries(DEF).map(([id, n]) => ({ id, n: o[id]?.n || n, st: o[id]?.st || 'open' })) }; };
+  const set = (k, v) => db.prepare('INSERT OR REPLACE INTO kv (k, v) VALUES (?, ?)').run(k, JSON.stringify(v));
+  S2.set = async (k, v) => set(k, v);
+  set('fanlar', { jh: { st: 'open' } });
+  ok((await rd('adm.fan.name', { id: 'jh', n: '  Jinoyat   huquqi (umumiy) ' })).n === 'Jinoyat huquqi (umumiy)', 'fan nomi yangilandi');
+  ok((await S2.get('fanlar')).jh.st === 'open', 'fan holati saqlanib qoldi');
+  const fj = JSON.parse(db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%' ORDER BY k DESC LIMIT 1").get().v);
+  ok(fj.a === 'adm.fan.name' && fj.j.before === 'Jinoyat huquqi' && fj.j.after === 'Jinoyat huquqi (umumiy)', 'fan nomi jurnalda: ' + JSON.stringify(fj.j));
+  ok((await rd('adm.fan.name', { id: 'jh', n: '' })).n === 'Jinoyat huquqi', "bo'sh — asl nom");
+  ok((await rd('adm.fan.name', { id: 'yoq', n: 'X Y' })).err === 'fan' && (await rd('adm.fan.name', { id: 'jh', n: 'x' })).err === 'n', "noto'g'ri fan / juda qisqa nom — rad"); }
 console.log(`admingw.unit: ${pass} o'tdi, ${fails.length} yiqildi`); if (fails.length) { console.log(fails.join('\n')); process.exit(1); }

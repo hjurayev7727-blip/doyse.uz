@@ -72,6 +72,25 @@ Eski 188 amalni qayta yozmaslik uchun: `POST /api/admin/token` (`x-admin-key` + 
 
 ---
 
+## 4a. Matnlar va sozlamalar — qayerda turadi (8-poll, 3-qaror)
+
+| Nima | Qayerda | Panelda | Amal |
+|---|---|---|---|
+| DOYSE fan nomlari | kod `apps/api/src/fan.mjs` FAN_DEF + kv `fanlar[id].n` ustidan yoziladi | **Ha** — «Matnlar va sozlamalar» | `adm.fan.name` (yangi, gateway) |
+| DOYSE fanni ochish/yopish | kv `fanlar[id].st` | Ha | `fan.open` (ochilganda «xabar ber» bosganlarga xabar) |
+| DOYSE tarif narxlari, to'lov usullari, chegirma, karta matni | kv `plan` | **Ha** — oldin/keyin bilan | `plan.set` |
+| DOYSE guruh: bepul / faqat Premium / masofaviy | kv `cfg_<gr>` | Ha | `plan.free`, `plan.ponly`, `grp.*` |
+| DOYSE yangiliklar | kv `news` | Ha | `news.add`, `news.del`, `news.set` |
+| DOYSE «seminarga faqat bot orqali» | kv `tgreq` | Ha | `tg.req` |
+| A+ bot matnlari (salom, ertalab, kechqurun) | Supabase `app_settings.bot_texts` | **Ha** | `saveBotTexts` |
+| A+ e'lonlar (bannerlar, karusel) | `announcements` | Ha | `saveAnnouncement`, `setAnnouncementStatus`, `deleteAnnouncement` |
+| A+ karta, Payme, billing, imtihon sanasi, Premium klub | `app_settings` | Ha | `savePaymentSettings`, `savePaymeSetting`, `setBillingMode`, `setExamDate`, `setPremiumKlub` |
+| A+ tariflar, promo-kodlar | `plans`, `promo_codes` | Ha | `savePlan`, `togglePlan`, `createPromo` … |
+| **DOYSE bot matnlari** (uz/ru/en, ~150 kalit) | **kod** `apps/api/src/i18n.mjs` | Yo'q | relizning oxirgi bosqichi: kv `txt_bot` ustidan yozish |
+| **Sayt va Mini App matnlari, bannerlar, bo'lim nomlari** | **kod** `apps/web/site/*.html`, `apps/web/dizayn/platforma-v6/*.js` | Yo'q | oxirgi bosqich — `apps/web` ga tegadi (oldin xabar beriladi, kesh `V` oshiriladi) |
+| Fan rangi/ikonkasi | kod FAN_DEF (kv `fanlar` ustidan yozish mumkin) | Yo'q | kerak bo'lsa `adm.fan.name` kabi |
+| A+ sayt matnlari | kod `apps/aplus/src/**/*.tsx` | Yo'q | rejada yo'q |
+
 ## 5. DOYSE shtabi — to‘liq ro‘yxat
 
 Manba: `apps/api/src/index.mjs` (router), 30 ta modulning `ADMIN_*` obyektlari. Mijozlar: `apps/web/site/shtab.html` (+`shtab21.js`, `shtab_dhn.js`, `shtab_dk.js`), `apps/web/site/panel.html` + `panel33.js` (v33 telefon paneli — asosiy joriy panel), `apps/web/site/doska.js`, `apps/web/dizayn/platforma-v6/admin.js`, `admin2.js`, `st6.js`, `st7.js`.

@@ -3,11 +3,15 @@
 import { useEffect, useRef, useState } from "react";
 
 export type Preview = { before?: unknown; after?: unknown; n?: number; sample?: string; warn?: string };
-const show = (v: unknown) => (typeof v === "string" ? v : JSON.stringify(v, null, 2));
+// oddiy obyekt — «nomi: qiymat» qatorlari (egasi dasturchi emas), qolgani — JSON
+const show = (v: unknown) => typeof v === "string" ? v
+  : v && typeof v === "object" && !Array.isArray(v) && Object.values(v).every((x) => x === null || typeof x !== "object")
+    ? Object.entries(v).map(([k, x]) => `${k}: ${x ?? "—"}`).join("\n") || "—"
+    : JSON.stringify(v, null, 2);
 
-export function Confirm({ title, danger, params, preview, busy, onOk, onCancel }: {
+export function Confirm({ title, danger, params, preview, busy, onOk, onCancel, children, ready = true }: {
   title: string; danger?: { t: string; c: string } | null; params: Record<string, string>; preview: Preview | null; busy: boolean;
-  onOk: () => void; onCancel: () => void;
+  onOk: () => void; onCancel: () => void; children?: React.ReactNode; ready?: boolean;
 }) {
   const ref = useRef<HTMLDialogElement>(null);
   const [ack, setAck] = useState(false);
@@ -29,13 +33,14 @@ export function Confirm({ title, danger, params, preview, busy, onOk, onCancel }
       {preview?.before === undefined && filled.length > 0 && (
         <><div className="k">Yuboriladigan qiymatlar</div><dl>{filled.map(([k, v]) => [<dt key={k + "t"}>{k}</dt>, <dd key={k}>{v.slice(0, 300)}</dd>])}</dl></>
       )}
+      {children}
       {preview?.warn && <p className="warn">{preview.warn}</p>}
       {!preview && <p className="sub">Tayyorlanmoqda…</p>}
       <p className="sub">Amal jurnalga yoziladi: kim, qachon, nima.</p>
       {strict && <label className="ack"><input type="checkbox" checked={ack} onChange={(e) => setAck(e.target.checked)} /> Nima bo&apos;lishini tushundim</label>}
       <div className="dlg-b">
         <button type="button" className="ghost" onClick={onCancel} disabled={busy}>Bekor qilish</button>
-        <button type="button" className={strict ? "danger" : ""} onClick={onOk} disabled={busy || !preview || (!!strict && !ack)}>{busy ? "Bajarilmoqda…" : "Bajarish"}</button>
+        <button type="button" className={strict ? "danger" : ""} onClick={onOk} disabled={busy || !ready || !preview || (!!strict && !ack)}>{busy ? "Bajarilmoqda…" : "Bajarish"}</button>
       </div>
     </dialog>
   );

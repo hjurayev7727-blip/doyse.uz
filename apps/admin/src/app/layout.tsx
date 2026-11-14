@@ -11,7 +11,9 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   const items = [
     { href: "/", t: "Bosh sahifa" },
     { href: "/foydalanuvchi", t: "Foydalanuvchini topish" },
+    { href: "/tolovlar", t: "To'lovlar navbati" },
     ...BOLIMLAR.map((b) => ({ href: `/b/${b.s}`, t: b.t, n: bolimAmallari(b.s).length })),
+    { href: "/matnlar", t: "Matnlar va sozlamalar" },
     { href: "/jurnal", t: "Jurnal" },
   ];
   return (

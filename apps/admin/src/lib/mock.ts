@@ -34,8 +34,9 @@ export function doyseCall(a: string, p: Record<string, unknown>): Record<string,
   if (a === "adm.users") return { ok: 1, list: doyseSearch(p.tg ? { tg: Number(p.tg) } : { name: String(p.q ?? "") }) };
   if (a === "adm.user") return { ok: 1, user: doyseUser(Number(p.tg)) };
   if (a === "adm.journal") return { ok: 1, list: journal };
+  if (a === "fan.st") return { ok: 1, list: [{ id: "jh", n: "Jinoyat huquqi", st: "open" }, { id: "dhn", n: "Davlat va huquq nazariyasi", st: "open" }, { id: "kh", n: "Konstitutsiyaviy huquq", st: "soon" }] };
   if (a === "bc.count") return { ok: 1, n: 1834, off: 112 };
-  if (a === "plan.get") return { ok: 1, plan: { price: 99000, days: 30, methods: ["payme", "click", "manual"] }, stat: { act: 1204, tri: 88, sum: 41250000, stars: 12 } };
+  if (a === "plan.get") return { ok: 1, plan: { price: 99000, days: 30, yr_price: 690000, yr_days: 365, yr_on: 1, trial: 3, stars: 500, sale_pct: 0, sale_until: 0, payme: 1, click: 0, manual_on: 1, stars_on: 1, manual: "Karta: 8600 **** **** 1234 (Sulton J.)" }, stat: { act: 1204, tri: 88, sum: 41250000, stars: 12 } };
   if (a === "pay.list") return { ok: 1, list: [
     { id: "m81", gr: "101", name: "Madina Yusupova", method: "manual", amount: 99000, days: 30, status: "pending", note: "chek", ts: 1794600000000, done: null },
     { id: "m80", gr: "dhn", name: "Sardor Karimov", method: "payme", amount: 99000, days: 30, status: "paid", note: "", ts: 1794500000000, done: 1794500100000 },
@@ -57,6 +58,7 @@ export function aplusCall(a: string, p: Record<string, unknown>): Record<string,
     { id: 412, provider: "manual", amount_uzs: 149000, months: 1, status: "pending", plan_code: "oy", created_at: "2026-11-14T09:12:00Z", profiles: { full_name: "Madina Yusupova", telegram_username: "madina_y" } },
     { id: 411, provider: "manual", amount_uzs: 399000, months: 3, status: "pending", plan_code: "3oy", created_at: "2026-11-13T18:40:00Z", profiles: { full_name: "Jasur Toshev", telegram_username: null } },
   ] };
+  if (a === "r.bottexts") return { ok: 1, texts: { welcome: "Assalomu alaykum! A+ Huquq ga xush kelibsiz." } };
   if (a === "r.broadcasts") return { ok: 1, list: [{ id: 7, title: "Imtihon oldidan", text: "Ertaga sinov imtihoni — 10:00 da boshlanadi.", status: "draft", target_count: 2140 }] };
   if (a.startsWith("r.")) return { ok: 1, mock: 1, list: [{ id: 1, nomi: "A+ namuna", holat: "faol" }] };
   return { ok: 1, result: null };

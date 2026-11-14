@@ -10,7 +10,7 @@
   "services": [{ "binding": "DOYSE", "service": "doyse-api" }, { "binding": "APLUS", "service": "aplus" }],
   "vars": {
     "CF_ACCESS_TEAM_DOMAIN": "",
-    "CF_ACCESS_AUD": "",
+    "CF_ACCESS_AUD_ADMIN": "",
     "ADMIN_EMAILS": "",
     "SAYT_ADMINS": ""
   }

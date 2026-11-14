@@ -6,7 +6,7 @@ export type Admin = { email: string; tg: number; dev: boolean };
 
 export type AuthEnv = {
   CF_ACCESS_TEAM_DOMAIN?: string; // masalan: doyse.cloudflareaccess.com
-  CF_ACCESS_AUD?: string; // Access ilovasining "Application Audience (AUD) Tag"
+  CF_ACCESS_AUD_ADMIN?: string; // Access ilovasining "Application Audience (AUD) Tag"
   ADMIN_EMAILS?: string; // "a@x.uz=1912830573,b@y.uz=123" — Access emaili → Telegram ID
   SAYT_ADMINS?: string; // "1912830573,123" — Worker'dagi bilan bir xil ro'yxat
   ADMIN_DEV?: string; // "1" — faqat `next dev` + localhost
@@ -44,7 +44,7 @@ function remoteKeys(team: string): JWTVerifyGetKey {
 // Imzo, issuer, audience va muddat tekshiriladi; xato bo'lsa null (sababi tashqariga chiqmaydi).
 export async function verifyAccessJwt(token: string, env: AuthEnv, keys?: JWTVerifyGetKey): Promise<string | null> {
   const team = env.CF_ACCESS_TEAM_DOMAIN?.trim();
-  const aud = env.CF_ACCESS_AUD?.trim();
+  const aud = env.CF_ACCESS_AUD_ADMIN?.trim();
   if (!token || !team || !aud) return null;
   try {
     const { payload } = await jwtVerify(token, keys ?? remoteKeys(team), {

@@ -5,7 +5,7 @@ import { isLocalHost, parseAdmins, resolveAdmin } from "./auth.ts";
 
 const TEAM = "doyse.cloudflareaccess.com";
 const AUD = "aud-tag-123";
-const env = { CF_ACCESS_TEAM_DOMAIN: TEAM, CF_ACCESS_AUD: AUD, ADMIN_EMAILS: "Egasi@Doyse.uz=1912830573,boshqa@x.uz=555", SAYT_ADMINS: "1912830573", NODE_ENV: "production" };
+const env = { CF_ACCESS_TEAM_DOMAIN: TEAM, CF_ACCESS_AUD_ADMIN: AUD, ADMIN_EMAILS: "Egasi@Doyse.uz=1912830573,boshqa@x.uz=555", SAYT_ADMINS: "1912830573", NODE_ENV: "production" };
 
 const { publicKey, privateKey } = await generateKeyPair("RS256");
 const jwk = { ...(await exportJWK(publicKey)), kid: "k1", alg: "RS256" };
@@ -46,7 +46,7 @@ test("rad: email ro'yxatda yo'q yoki Telegram ID SAYT_ADMINS da yo'q", async () 
 
 test("rad: Access sozlanmagan (team/aud bo'sh)", async () => {
   const t = await sign({ email: "egasi@doyse.uz" });
-  assert.equal(await resolveAdmin(req({ "cf-access-jwt-assertion": t }), { ...env, CF_ACCESS_AUD: "" }, keys), null);
+  assert.equal(await resolveAdmin(req({ "cf-access-jwt-assertion": t }), { ...env, CF_ACCESS_AUD_ADMIN: "" }, keys), null);
 });
 
 test("dev rejim: faqat localhost, faqat production emas, faqat ADMIN_DEV=1", async () => {

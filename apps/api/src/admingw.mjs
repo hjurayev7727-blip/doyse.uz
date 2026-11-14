@@ -78,6 +78,18 @@ export async function adminCall(S, req, ADMIN, o = {}) {
     return { ok: 1 };
   }
   if (READ[a]) return READ[a](S, p);
+  if (a === 'adm.fan.name') {   // 8-poll (3): fan nomi — kv fanlar[id].n (fanList kod qiymatini shu bilan almashtiradi); bo'sh — asl nom
+    const L = (await ADMIN['fan.st'](S, { _au: { admin: 1 } })).list || [], f = L.find(x => x.id === String(p.id || ''));
+    if (!f) return { err: 'fan' };
+    const n = String(p.n ?? '').replace(/\s+/g, ' ').trim();
+    if (n && (n.length < 2 || n.length > 60)) return { err: 'n' };
+    const o = (await S.get('fanlar')) || {}, cur = { ...(o[f.id] || {}) };
+    if (n) cur.n = n; else delete cur.n;
+    o[f.id] = cur; await S.set('fanlar', o); await S.set('fanv', now());   // stats keshi versiyasi (index.mjs)
+    const after = (await ADMIN['fan.st'](S, { _au: { admin: 1 } })).list.find(x => x.id === f.id)?.n;
+    await journal(S, { t: now(), side: 'doyse', who, a, p: cut(p), j: { before: f.n, after }, ok: 1 });
+    return { ok: 1, id: f.id, n: after };
+  }
   if (!ADMIN[a]) return { err: 'unknown' };
   const au = { admin: 1, name: adm.email, tg: adm.tg, gw: 1 };
   const res = await ADMIN[a](S, { ...p, a, _au: au });   // p ichida _au/tok bo'lsa ham ustidan yoziladi
