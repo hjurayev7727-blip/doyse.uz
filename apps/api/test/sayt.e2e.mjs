@@ -51,10 +51,15 @@ ok(S1 && S2 && ST && SA, 'to‘rt sessiya');
 ok((await A({ a: 'web.me', token: S1 })).ok, 'web.me');
 ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sessiya rad');
 const fans = await A({ a: 'web.fans', token: S1 }); ok(fans.ok && fans.my?.some(m => m.fan === 'jh'), 'web.fans', fans);
+// 14.11 (8-poll): katalog — malaka talabi fanlari saytda (kurs bilan, bankisizlari «Tez kunda»); Mini App reestri o'zgarmaydi; «ochilganda xabar ber» sayt sessiyasi bilan
+{ const st = await G('action=stats'), reg = await A({ a: 'fan.reg' }), cat = st.fans.filter(f => !reg.fans.some(x => x.id === f.id));
+  ok(st.fans.length >= 29 && st.fans.every(f => f.kurs >= 1 && f.kurs <= 4) && cat.length >= 21 && cat.every(f => f.st === 'soon'), 'katalog: 29 fan, hammasida kurs, yangilari «Tez kunda»', [st.fans.length, cat.length]);
+  ok(reg.fans.length === 8 && reg.fans.find(f => f.id === 'jh')?.k === 120, 'Mini App reestri: 8 fan, kartochka soni buzilmagan', reg.fans.map(f => f.id));
+  ok((await A({ a: 'fan.bell', init: 'ws:' + S1, fan: 'mah' })).ok === 1 && (await A({ a: 'fan.bell', init: 'ws:' + S1, fan: 'yoq' })).err === 'fan', 'Tez kunda: xabar berish yoziladi, yo‘q fan rad'); }
 // 251–252: ro'yxatsiz kirish — Telegram sessiyasi + bir bosishda fan (web.join)
 { const SN = await login(9106, 'Yangi');
-  { const f = await A({ a: 'web.fans', token: SN }); ok(f.noreg === 1 && !f.ob, 'ro‘yxatsiz: noreg, A+ da yo‘q — rol berilmaydi', f); }
-  { const SP = await login(9188, 'nik77'), f = await A({ a: 'web.fans', token: SP }); ok(f.noreg === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi', f);
+  { const f = await A({ a: 'web.fans', token: SN }); ok(!f.noreg && !f.ob && f.my?.some(m => m.fan === 'jh'), 'yangi foydalanuvchi: fan tanlash so‘ralmaydi — o‘zi yoziladi; A+ da yo‘q — rol berilmaydi', f); }
+  { const SP = await login(9188, 'nik77'), f = await A({ a: 'web.fans', token: SP }); ok(!f.noreg && f.my?.length === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi, fanga o‘zi yozilgan', f);
     // 14.11 (8-poll): Premium — arizasiz ustoz studiyasi; Premiumsiz — yo'q
     ok((await A({ a: 'web.ust.prem', token: SN })).err === 'prem', 'Premiumsiz: studiya arizasiz ochilmaydi');
     const p = await A({ a: 'web.ust.prem', token: SP }), m = await A({ a: 'web.ust.me', token: SP });

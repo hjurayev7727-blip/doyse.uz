@@ -37,7 +37,7 @@ export const PUBLIC_GOOGLE = {
     if (!S.env?.GOOGLE_CLIENT_ID) return { err: 'off' };
     const p = await cred(S, b.cred); if (!p) return { err: 'sign' };
     let tg = await S.get(`gg_${p.sub}`);
-    if (!tg) { const r = crypto.getRandomValues(new Uint32Array(2)); tg = -(1e12 + (r[0] % 1e6) * 1e6 + (r[1] % 1e6)); await S.set(`gg_${p.sub}`, tg); }   // tasodifiy: KV hisoblagichi poygada ikki hisobni qo'shib yuborardi
+    if (!tg) { const r = crypto.getRandomValues(new Uint32Array(2)); tg = -(3e15 + (r[0] % 1e6) * 1e6 + (r[1] % 1e6)); await S.set(`gg_${p.sub}`, tg); }   // tasodifiy: KV hisoblagichi poygada ikki hisobni qo'shib yuborardi
     return { ...(await session(S, tg, nameOf(p))), google: 1, web: tg < 0 ? 1 : 0 };
   },
   // Telegram hisobiga Google ulash: shundan keyin Google bilan kirish shu hisobga olib boradi

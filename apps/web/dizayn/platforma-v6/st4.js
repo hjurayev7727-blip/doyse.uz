@@ -60,11 +60,11 @@ ptabs19=k=>k==='admin'?'':`<div class="stabs" role="tablist"><button role="tab" 
 const row4=(u,h,s,x)=>`<a class="pr4r" href="${u}"${/^https/.test(u)?' target="_blank" rel="noopener"':''}><span><b>${h}</b>${s?`<small>${s}</small>`:''}</span>${x||ic2(I3.go,16)}</a>`;
 function pf4(){if(!WHO&&!V._wl8){V._wl8=1;whoLoad()}if(typeof apLoad==='function'&&!AP)apLoad();
  const r=rankOf(ME.xp||0),i=RANKS.indexOf(r),nx=RANKS[i+1],pc=nx?Math.round(((ME.xp||0)-r[3])/(nx[3]-r[3])*100):100;
- const role=WHO?.admin?'Admin':ME.staff?'Ustoz':'Talaba',R=Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]),F=(ME.my||[]).map(m=>(STATS.fans||[]).find(f=>f.id===m.fan)).filter(Boolean);
+ const role=WHO?.admin?'Admin':ME.staff?'Ustoz':'Talaba',R=Object.keys(MYRES).map(id=>[BY[id],MYRES[id]]).filter(x=>x[0]),F=fans7();   // 14.11: fan tanlash yo'q — hamma ochiq fan
  let h=`<section class="pf4"><span class="pa4">${esc(((ME.name||'D').trim()[0]||'D').toUpperCase())}</span><div><h1>${esc(ME.name||'Foydalanuvchi')}</h1><p>${role}${AP?.profile_no?` · ID ${hjno(AP.profile_no)}`:''}${ME.premium?' · <b>Premium</b>':''}</p></div></section>`;
  h+=`<div class="kp4"><div><b>${r[2]} ${esc(r[1])}</b><small>unvon</small></div><div><b>🔥 ${ME.streak||0}</b><small>seriya</small></div><div><b>${fmt2(ME.xp||0)}</b><small>XP</small></div></div>`+
   `${nx?`<div class="nx4"><i style="width:${pc}%"></i></div><p class="nt3">Keyingi unvon «${esc(nx[1])}»: yana ${fmt2(nx[3]-(ME.xp||0))} XP</p>`:''}`;
- h+=`<h3 class="sl4">Fanlarim</h3><div class="pr4">${F.length?F.map(f=>row4('#/doyse',esc(f.n),`${fanTopics(f.id).length} ta doyse`)).join(''):row4('#/talaba','Fan tanlang','Seriya va XP shu fandan yuritiladi')}</div>`;
+ h+=`<h3 class="sl4">Fanlar</h3><div class="pr4">${F.length?F.map(f=>row4('#/doyse',esc(f.n),`${fanTopics(f.id).length} ta doyse`)).join(''):row4('#/fanlar','Fanlar','Hamma fan ochiq')}</div>`;
  h+=`<h3 class="sl4">Natijalar</h3><div class="pr4">${row4('#/reyting','Haftalik reyting',ME.place?`${ME.place}-o‘rin`:'Bu hafta to‘plagan XP bo‘yicha')}${R.length?R.slice(0,5).map(([g,m])=>row4(`#/o/${g.id}`,esc(g.title),esc((FANS[g.fan]||[''])[0]),`<em class="sc4">${m.ok}/${m.n}</em>`)).join(''):''}</div>`;
  h+=`<h3 class="sl4">Premium</h3><div class="pr4">${ME.premium?row4(MINI_PREM,'Premium faol','A+ va barcha fanlar ochiq'):row4('#/narx','Bepul tarif','Premium: chuqur o‘qish, to‘liq video, simulyatsiya')}</div>`;
  if(ME.staff)h+=`<h3 class="sl4">Ustoz vositalari</h3><div class="pr4">${row4('#/ustoz','Seminar va sinflar','Doska, pult, jurnal')}${row4('#/creator','Mashqlarim','Yaratish va statistika')}</div>`;

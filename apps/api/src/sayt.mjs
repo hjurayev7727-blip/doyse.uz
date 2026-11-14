@@ -4,7 +4,7 @@
 import { arenaOfFan } from './arena.mjs';
 import { TOPICS } from './game.mjs';
 import { OYIN } from './oyin_data.mjs';
-import { FAN_DEF, enrollments, useEnroll, webJoin } from './fan.mjs';
+import { FAN_DEF, enrollments, useEnroll, webJoin, fanList } from './fan.mjs';
 import { getUser, learner } from './tg.mjs';
 import { memByTg } from './mem.mjs';
 import { addAct } from './engage.mjs';
@@ -127,16 +127,22 @@ export const PUBLIC_SAYT = {
   // Bitta tizim, ikki eshik (QURISH-REJA 1-bosqich): sayt sessiyasi → Mini App talaba tokeni (stok). Keyin sayt Mini App amallarini (v33.home, me.stats, top…) shu stok bilan chaqiradi.
   async 'web.fans'(S, b) {
     const s = await who(S, b.token); if (!s) return { err: 'auth' };
-    const u = await getUser(S, s.tg);
+    let u = await getUser(S, s.tg);
     const pro = { prem: (await ugPremium(S, s.tg)) ? 1 : 0, ob: (await obGet(S, s.tg)) || null, fio: (await fioUsed(S, s.tg)) ? 1 : 0 };   // 10.11 (28-poll): saytda Premium holati va onboarding; 12.11: fio — «Ism-familiyani o'zgartirish» ishlatilgan
-    if (u && u.r !== 's') return { ok: 1, staff: 1, ...pro, r: u.r, name: (u.name !== 'Shtab' && u.name) || s.name, my: learner(u) ? (await enrollments(S, u.tg)).map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' })) : [] };   // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
-    if (!u || u.st !== 'ok') {
+    // 14.11 (8-poll): fan tanlash YO'Q — kirgan har kim (talaba, ustoz, Creator, admin, Google veb-hisobi) fanga o'zi yoziladi; birinchi ochiq fandan boshlanadi
+    const fan0 = async () => (await fanList(S)).find(f => f.st === 'open')?.id || '';
+    if (!u || (u.r === 's' && u.st !== 'ok')) {
       if (!pro.ob && (pro.ob = await aplusAdopt(S, s.tg))) pro.prem = (await ugPremium(S, s.tg)) ? 1 : 0;   // 14.11: A+ foydalanuvchisi — so'roqsiz Abituriyent
-      return { ok: 1, noreg: 1, ...pro, name: await nameOfTg(S, s.tg, s.name) };
-    }   // saytda bir bosishda fan (web.join), botga yuborilmaydi   // 09.11: o'qituvchi/admin — profil ochiladi (talaba statistikasisiz)
+      const name = await nameOfTg(S, s.tg, s.name), j = await webJoin(S, s.tg, name, await fan0());
+      if (j.err) return { ok: 1, noreg: 1, ...pro, name };   // ochiq fan yo'q (yoki yozilmadi) — eski holat
+      u = await getUser(S, s.tg);
+    }
+    let E = learner(u) ? await enrollments(S, u.tg) : [];
+    if (learner(u) && !E.length && !(await webJoin(S, u.tg, u.name, await fan0())).err) E = await enrollments(S, u.tg);
+    const my = E.map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
+    if (u.r !== 's') return { ok: 1, staff: 1, ...pro, r: u.r, name: (u.name !== 'Shtab' && u.name) || s.name, my };   // 10.11: ustoz ham o'quvchi   // 09.11: st tekshirilmaydi — ustoz/admin qayta ro'yxatga yuborilmaydi
     const last = (await S.get('enl_' + u.tg)) || '';
     // 09.11: Mini App'dagi har qanday fan (saytda hali «tez kunda» bo'lsa ham) — profil va seriya bitta
-    const my = (await enrollments(S, u.tg)).map(e => ({ fan: e.fan, gr: e.gr, sgr: e.sgr || '' }));
     return { ok: 1, ...pro, name: u.name || s.name, last, my };
   },
   async 'web.join'(S, b) {   // 09.11 (251): ro'yxatsiz — Telegram sessiyasi + fan tanlovi yetadi
@@ -146,8 +152,8 @@ export const PUBLIC_SAYT = {
   async 'web.use'(S, b) {
     const s = await who(S, b.token); if (!s) return { err: 'auth' };
     const u = await getUser(S, s.tg); if (!learner(u)) return { err: 'noreg' };
-    const e = (await enrollments(S, u.tg)).find(x => x.fan === String(b.fan || '')); if (!e) return { err: 'fan' };
-    return useEnroll(S, u, e);
+    const e = (await enrollments(S, u.tg)).find(x => x.fan === String(b.fan || ''));
+    return e ? useEnroll(S, u, e) : webJoin(S, s.tg, u.name, String(b.fan || ''));   // 14.11: yozilmagan fan — ochilganda o'zi yoziladi
   },
   // 2-bosqich (QURISH-REJA, 75/100-qarorlar): A+ Sertifikat saytda. Brauzer A+ ga to'g'ridan-to'g'ri ulanmaydi: DOYSE sessiyasidagi
   // telegram_id bilan A+ serverining /api/doyse route'iga (APLUS_SSO_SECRET) proksi. Baholash/limit/Premium — A+ ning o'z kodi.

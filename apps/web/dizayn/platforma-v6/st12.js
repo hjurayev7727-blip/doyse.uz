@@ -30,7 +30,16 @@ function fanCard12(f){const on=f.st==='open',L=fanTopics(f.id),mq=L.reduce((a,t)
  return `<a class="fk12 rv2${on?'':' soon'}" ${on?`href="#/doyse" data-df="${f.id}"`:'aria-disabled="true" tabindex="-1"'}><span class="fv12">${cov12(f.id,c,fanIcon(f.id,36))}${on?'':'<em>Tez kunda</em>'}</span>`+
   `<b>${esc(f.n)}</b><small>${on?`${L.length} mavzu${mq?` · ${mq} mashq`:''}`:'Tayyorlanmoqda'}</small>${on&&p[0]?`<i class="pb2"><i style="width:${pc}%"></i></i>`:''}`+
   `<span class="fb12">${on?`${p[0]?'Davom etamiz':'Boshlaymiz'}${ic2(I3.go,16)}`:'Kutamiz'}</span></a>`}
-const fanGrid12=()=>{const F=(STATS.fans||[]).slice().sort((a,b)=>(b.st==='open')-(a.st==='open'));return F.length?`<div class="fg12">${F.map(fanCard12).join('')}</div>`:''};
+// 14.11 (8-poll): katalog kurslar bo'yicha; banki yo'q fan — «Tez kunda» + «Ochilganda xabar bering» (fan.bell). Bosh sahifada — faqat ochiq fanlar
+const bell12=()=>{try{return JSON.parse(localStorage.getItem('dy_bell')||'[]')}catch{return []}};
+const fanSoon12=f=>{const w=bell12().includes(f.id);return `<button class="fk12 rv2 soon" data-bell12="${f.id}"${w?' disabled':''}><span class="fv12"><span class="cv12" style="--c:${f.c?.[0]||'#888'}"><i class="ci12">${fanIcon(f.id,36)}</i></span><em>Tez kunda</em></span><b>${esc(f.n)}</b><small>Tayyorlanmoqda</small><span class="fb12">${w?'Ochilganda xabar beramiz':'Ochilganda xabar bering'}</span></button>`};
+const fanRow12=F=>`<div class="fg12">${F.map(f=>f.st==='open'?fanCard12(f):fanSoon12(f)).join('')}</div>`;
+const fanGrid12=all=>{const F=(STATS.fans||[]).slice().sort((a,b)=>(b.st==='open')-(a.st==='open'));if(!F.length)return '';
+ if(!all)return fanRow12(F.filter(f=>f.st==='open'));
+ return [1,2,3,4].map(k=>{const L=F.filter(f=>(f.kurs||1)===k);return L.length?`<h2 class="kh12">${k}-kurs</h2>${fanRow12(L)}`:''}).join('')};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-bell12]');if(!b)return;if(guest||!SES){login(true);return}b.disabled=true;
+ api({a:'fan.bell',init:'ws:'+SES,fan:b.dataset.bell12}).then(r=>{if(!r.ok){b.disabled=false;toast('Saqlab bo‘lmadi. Qayta urinib ko‘ring.');return}
+  try{localStorage.setItem('dy_bell',JSON.stringify([...new Set([...bell12(),b.dataset.bell12])]))}catch{/* yopiq */}b.querySelector('.fb12').textContent='Ochilganda xabar beramiz';toast('Fan ochilganda xabar beramiz')})});
 const fans12=()=>{const g=fanGrid12();return g?`<section class="sc3 fs12"><div class="hd12 rv2"><h2>Fanlar</h2><a href="#/doyse">Hammasi ${ic2(I3.go,15)}</a></div>${g}</section>`:''};
 
 /* ----- 3. Noutbuk ichida seminar videosi (lentasiz) ----- */
@@ -57,7 +66,7 @@ const home12=()=>{if(!TP.length)return `<div class="v2 v3">${promo3()}${hero3()}
  return `<div class="v2 v3 h12">${promo3()}${hero3()}${src3()}${banner12()}${fans12()}${free3()}${laptop12()}${games19()}${price3()}${app12()}${faq12()}${cta3()}${foot2()}</div>`};
 V.home=()=>{setTimeout(()=>{fx2();bnInit12();document.querySelector('.ls12 video[autoplay]')?.play().catch(()=>{})},0);return home12()};
 /* #/fanlar ro'yxati ham Bosh sahifadagi muqovali kartalar bilan (bitta uslub); #/fanlar/<fan> o'zgarmaydi */
-const fanlar12=V.fanlar;V.fanlar=a=>{const g=a[1]?'':fanGrid12();if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div>${g}</section></div>`};
+const fanlar12=V.fanlar;V.fanlar=a=>{const g=a[1]?'':fanGrid12(1);if(!g)return fanlar12(a);setTimeout(fx2,0);return `<div class="v2 v3 h12"><section class="sc3 fs12"><div class="hd12"><h1>Fanlar</h1></div>${g}</section></div>`};
 
 /* ----- 6. Kunlik mukofot: 7 kun, k-kun = k coin; kirganga Boshda kuniga 1 marta o'zi ochiladi, coin chipi bosilganda ham ----- */
 const kbDay12=()=>new Date().toISOString().slice(0,10);

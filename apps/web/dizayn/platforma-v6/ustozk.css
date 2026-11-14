@@ -11,3 +11,6 @@
 }
 .dmb14{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;padding:14px 18px;border-radius:16px;border:1px dashed var(--s3y,#F5B400);background:var(--c-surface)}
 .dmb14 p{margin:0;flex:1;min-width:240px;color:var(--c-muted)}.dmb14 p b{color:var(--c-text)}.dmb14>span{display:flex;gap:8px;flex-wrap:wrap}
+/* 14.11: Fanlar katalogi — kurs sarlavhasi, «Tez kunda» kartasi (tugma) */
+.kh12{margin:26px 0 12px;font:800 20px/1.2 var(--sans);color:var(--c-text)}.kh12:first-child{margin-top:0}
+button.fk12{font:inherit;color:inherit;text-align:left;cursor:pointer;-webkit-appearance:none;appearance:none}button.fk12:disabled{cursor:default}

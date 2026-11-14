@@ -1,4 +1,5 @@
 import { DHN_CHAT_ID, logDhnMsg } from './tgmsg.mjs';
+import { webTg } from './util.mjs';
 // v10: Telegram xabarlari navbati — bitta Durable Object (TgOutbox, nomi "main").
 // Nega: bepul tarifda bitta so'rov ichida ~50 tashqi so'rov chegarasi bor; guruhga 100 ta xabar yuborish
 // navbatga qo'yiladi va alarm orqali har ~1,1 s da 25 tadan yuboriladi (Telegram limiti ~30/s).
@@ -17,6 +18,7 @@ const BATCH = 25, GAP = 1100, MAX_TRIES = 5;
 
 export async function tgApi(env, method, params, file) {
   if (!env.BOT_TOKEN) return { ok: false, description: 'no token' };
+  if (webTg(params?.chat_id)) return { ok: true, result: { message_id: 0 }, muted: true };   // 14.11: veb-hisobda Telegram yo'q — yuborilmaydi, navbat qatori yopiladi
   const internal = params && params._i; if (internal) { params = { ...params }; delete params._i; }
   if (env.MUTE === '1' && SEND_RE.test(method) && !internal && !REPLY.getStore() && Number(params?.chat_id) !== DHN_CHAT_ID) return { ok: true, result: { message_id: 0 }, muted: true };   // navbat qatori ham «yuborildi» deb o'chadi
   const url = (env.TG_API || 'https://api.telegram.org') + '/bot' + env.BOT_TOKEN + '/' + method;

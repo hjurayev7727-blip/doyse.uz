@@ -83,7 +83,7 @@ function stage() {
   const p = autoPick(), t = p?.[0] || nextTopic();
   const old = DY.runs.find(r => [3, 7, 21].some(d => Math.abs((Date.now() - r.ts) / DAY - d) < 0.5));
   if (old && (!t || tpProg(t)[0] === 0)) return { tab: 'Takrorlash vaqti', h: esc(old.nm), chips: `<span class="dsy-chip">${ic('rep', 15)} ${Math.round((Date.now() - old.ts) / DAY)} kun oʻtdi</span>`, cta: `<a class="dsy-b dsy-lg dsy-gr" href="#/mashq-aqlli">${ic('rep')} Takrorlash</a><a class="dsy-b dsy-wh" href="#/talaba/dosye/r${old.id}">Dosyeni koʻrish</a>` };
-  if (!t) return { tab: 'Boshlaymiz', h: 'Birinchi mavzu', chips: '', cta: '<a class="dsy-b dsy-lg" href="#/fanlar">Fanni tanlaymiz</a>' };
+  if (!t) return { tab: 'Boshlaymiz', h: 'Birinchi mavzu', chips: '', cta: '<a class="dsy-b dsy-lg" href="#/fanlar">Fanlarni ochamiz</a>' };
   const d = tpProg(t);
   return { tab: d[0] ? 'Davom etish' : 'Boshlaymiz', h: esc(t.title), chips: `<span class="dsy-chip">${fanN(t.fan)}</span>${d[1] ? `<span class="dsy-chip dsy-ok">${Math.round(d[0] / d[1] * 100)}%</span>` : ''}`, cta: `<a class="dsy-b dsy-lg" href="#/talaba/dosye/t${t.k}">${ic('play')} ${d[0] ? 'Davom etamiz' : 'Boshlaymiz'}</a>` };
 }

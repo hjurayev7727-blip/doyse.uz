@@ -119,8 +119,8 @@ var _ln9=loginNeed;loginNeed=function(){return _ln9().replace('<h2','<div style=
 var _pf9=V.profil;V.profil=function(a){if(guest||MEOK)return _pf9(a);
  var res=Object.keys(MYRES).map(function(id){return BY[id]&&{g:BY[id],r:MYRES[id]}}).filter(Boolean),role=ME.staff?(WHO&&WHO.admin?'Admin':'O‘qituvchi'):'Talaba';
  var h='<div class="cd gl pf9"><div class="pf9h">'+XD(ME.staff?'golib':'salom',96,null,1)+'<div><span class="mk9">Sizning doysengiz · '+role+'</span><h1>'+esc(ME.name||'Foydalanuvchi')+'</h1>'+
-  '<p class="sub2">'+(ME.staff?'O‘qituvchi profili: sinflar, seminar va mashqlaringiz shu yerdan.':ME.noreg?'Telegram botida ro‘yxatni yakunlang — seriya, coin va liga shu profilga qo‘shiladi.':'Fanni tanlang — seriya, coin va liga shu profilda yuritiladi. Saytdagi natijalaringiz saqlanmoqda.')+'</p>'+
-  '<div class="acts9" style="justify-content:flex-start">'+(ME.staff?'<a class="pill" href="#/sinf">Sinflar</a><a class="ghost9" href="#/creator">Mashqlarim</a>':'<a class="pill" href="https://t.me/doyse_uz_bot/app">'+(ME.noreg?'Botda yakunlash':'Fan tanlash')+'</a>')+'<button class="ghost9" data-logout>Chiqish</button></div></div></div></div>';
+  '<p class="sub2">'+(ME.staff?'O‘qituvchi profili: sinflar, seminar va mashqlaringiz shu yerdan.':'Hamma fan ochiq — istalganidan boshlang. Seriya, coin va liga shu profilda yuritiladi.')+'</p>'+
+  '<div class="acts9" style="justify-content:flex-start">'+(ME.staff?'<a class="pill" href="#/sinf">Sinflar</a><a class="ghost9" href="#/creator">Mashqlarim</a>':'<a class="pill" href="#/fanlar">Fanlar</a>')+'<button class="ghost9" data-logout>Chiqish</button></div></div></div></div>';
  h+=hd9('salom','Yechilgan <em>doyselar</em>',res.length?res.length+' ta mashq natijasi':'Hali natija yo‘q — birinchi doyseni oching.');
  if(res.length)h+='<div class="gg">'+res.slice(0,12).map(function(x){return gk(x.g)}).join('')+'</div>';else h+='<a class="pill" href="#/">Doyseni ochish</a>';
  return h};

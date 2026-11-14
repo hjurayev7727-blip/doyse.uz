@@ -27,7 +27,7 @@ const paint1m=()=>{const e=$('mn1r');if(e)e.innerHTML=R1m?run1m():''};
 const rp1m=()=>{const e=$('mn1b'),k=kOf1m();if(e&&(k==='c'||k==='v'))e.innerHTML=k==='c'?cardsBody1m():examBody1m();else route()};
 const others1m=k=>`<nav class="ch9" aria-label="Mashq rejimlari">${[...'sbdcv'].map(x=>`<a href="#/${T1m[x][0]}"${x===k?' aria-current="page"':''}>${T1m[x][1].replace(' variantlari','')}</a>`).join('')}</nav>`;   // 8-poll 11.11: katta kartalar o'rniga bitta qator
 const err1m={fan:['Bu rejim Jinoyat huquqi savollari bo‘yicha. Faningiz mashqlarini «Mashqlar» bo‘limida topamiz.','#/kashf','Mashqlarga o‘tamiz'],
- auth:['Avval fanga yozilamiz, shunda natijalar profilingizda saqlanadi.','#/talaba','Fanni tanlaymiz'],net:['Internet aloqasi yo‘q. Qayta urinib ko‘ramiz.'],
+ auth:['Profil hali yuklanmadi. Sahifani yangilab ko‘ring.','#/fanlar','Fanlar'],net:['Internet aloqasi yo‘q. Qayta urinib ko‘ramiz.'],
  premium:['Bu bo‘lim Premium obunada ochiq.','#/narx','Premium olish'],window:['Sinov imtihoni nazoratdan 7 kun oldin ochiladi.'],
  nosess:['Imtihon topilmadi yoki allaqachon yakunlangan.'],ko:['«Talaba ko‘zi» rejimida bajarilmaydi.']};
 const errBox1m=(e,k)=>{const [m,u,l]=err1m[e]||[`Xatolik: ${esc(e)}`];

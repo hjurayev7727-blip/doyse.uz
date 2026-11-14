@@ -14,7 +14,7 @@ const tg4=(u,t)=>`<a class="bn3 bg3 bs3" href="${u}" target="_blank" rel="noopen
 
 // DOYSE bo'limlari: mehmon — tushuntirish + kirish; fanga yozilmagan — fan tanlash
 const dGate4=(h,intro,body)=>page9('mn4','Talaba',h,guest?`<div class="gi4 gs8">${XD('salom',88,null,1)}<p>${intro}</p></div>${needIn9}`
- :!STOK?em4(XD('salom',96,null,1),'Bu bo‘lim fanga yozilgandan keyin ochiladi.',bt3('#/talaba','Fanni tanlaymiz')):body());
+ :!STOK?em4(XD('salom',96,null,1),'Profil hali yuklanmadi. Sahifani yangilab ko‘ring.',bt3('#/fanlar','Fanlar')):body());
 // A+ bo'limlari: profil (home) — AP bo'lsa o'sha, bo'lmasa shu yerda yuklanadi
 const aGate4=(h,intro,body)=>{const A=guest?null:AP||ax4('home');if(A?.ok&&!AP)AP=A;
  return page9('mn4 ab4','Abituriyent',h,guest?`<div class="gi4 gs8">${XA('base',88)}<p>${intro}</p></div>${needIn9}`:!A?wait4:A.err?err4(A):body(A))};
@@ -74,7 +74,7 @@ function mis4(C){const L=Object.entries(C.m).filter(([,m])=>m.ev.some(e=>EV4[e.i
  return L.map(([id,m],i)=>`<details class="ms4 gs8"${i?'':' open'}><summary><span class="k4">DOYSE ${id.slice(1)} · ${m.ev.filter(e=>EV4[e.id]).length} / ${m.ev.length} dalil</span><b>${esc(m.vazifa)}</b></summary>`+
   `${m.oldin?.length?`<ul class="ol4">${m.oldin.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<div class="el4">${m.ev.map(evRow4).join('')}</div></details>`).join('')}
 function soya4(){const gr=(ME.my||[]).find(m=>m.fan==='jh')?.gr;
- if(!gr)return em4(XD('oylayapti',110,null,1),'Bu Jinoyat huquqi seminarlarining tergov jildi. Fanga yozilsangiz, guruhingiz ochgan dalillar shu yerda chiqadi.',bt3('#/talaba','Fanni tanlaymiz'));
+ if(!gr)return em4(XD('oylayapti',110,null,1),'Bu Jinoyat huquqi seminarlarining tergov jildi. Seminar guruhiga qo‘shilsangiz, guruhingiz ochgan dalillar shu yerda chiqadi.',bt3('#/fanlar','Fanlar'));
  const C=case4(),B=ld4(`bank:${gr}:${STOK}`,()=>api({a:'bank',gr,lang:'uz',izl:1,stok:STOK}));
  if(!C||!B)return wait4;if(C.err||B.err)return err4(C.err?C:B);
  EV4=Object.fromEntries((B.ev||[]).map(d=>[d.id,d]));const gm=new Set(C.gumon);

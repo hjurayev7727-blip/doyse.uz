@@ -283,7 +283,7 @@ export async function topWeek(S, gr, limit = 10, prev = false, fan = '', person 
   const [gs, ...gb] = gr ? grSql('a.pk', gr) : [''];
   const key = person ? "COALESCE(CAST(m.tg AS TEXT), a.pk)" : 'a.pk';
   const { results } = await S.db.prepare(`SELECT ${key} k, MIN(a.pk) pk, SUM(a.ok) p, SUM(a.n) n, MAX(m.name) name, ${person ? "''" : 'm.gr'} gr, ${person ? "''" : 'm.fan'} fan, MAX(m.tg) tg FROM act a LEFT JOIN mem m ON m.pk = a.pk
-    WHERE a.day >= ? AND a.day < ? ${gr ? 'AND ' + gs : ''} ${fan ? 'AND m.fan = ?' : ''} GROUP BY ${key} ORDER BY p DESC, n DESC LIMIT ?`).bind(w, w2, ...gb, ...(fan ? [fan] : []), limit).all();
+    WHERE a.day >= ? AND a.day < ? AND (m.tg IS NULL OR m.tg NOT IN (SELECT tg FROM tg_user WHERE r IN ('t', 'w'))) ${gr ? 'AND ' + gs : ''} ${fan ? 'AND m.fan = ?' : ''} GROUP BY ${key} ORDER BY p DESC, n DESC LIMIT ?`).bind(w, w2, ...gb, ...(fan ? [fan] : []), limit).all();
   const tc = s => s.split(' ').map(w => w ? w[0].toUpperCase() + w.slice(1) : w).join(' ');
   const L = results.map(r => ({ name: r.name || tc(legacyName(r.pk)), gr: person ? '' : r.fan ? r.gr || '' : legacyGr(r.pk), fan: r.fan || '', p: r.p, n: r.n, pk: r.pk, k: r.k, tg: r.tg }));
   // v31 (poll #23): bir xil ism — farqlovchi belgi (guruh yoki Telegram ID ning oxirgi 3 raqami); tg mijozga chiqmaydi

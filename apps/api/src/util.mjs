@@ -1,6 +1,8 @@
 // Umumiy yordamchilar: vaqt, tasodifiy satr, xesh, matnni tozalash.
 
 export const now = () => Date.now();
+// Veb-hisob (Google bilan ochilgan, Telegramsiz): manfiy ID. 14.11 dan -(3e15+…); undan oldingilari -(1e12…2e12) — superguruh ID lari (-100…, ≥ -1,01e12) bilan to'qnashmaydigan qismi
+export const webTg = tg => { tg = Number(tg); return tg < -1e15 || (tg < -1.01e12 && tg > -2.01e12); };
 
 const enc = new TextEncoder();
 export async function sha(s) {

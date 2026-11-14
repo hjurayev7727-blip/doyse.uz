@@ -38,7 +38,7 @@ const appUrl = (env, room) => (env.APP_URL || 'https://doyse.uz') + '/talaba' + 
 const mname = (mid, L = 'uz') => mnomOf(mid, L);
 
 // 10.11 (poll): ustoz/admin ham o'quvchi — mashq, seriya, Premium; rol o'zgarmaydi ('w' — kiritilmaydi)
-export const learner = u => !!u && u.st === 'ok' && (u.r === 's' || u.r === 't');
+export const learner = u => !!u && u.st === 'ok' && ['s', 't', 'w'].includes(u.r);   // 14.11 (8-poll): hamma rol fanlarda mashq qiladi (Creator ham)
 export async function getUser(S, tg) { return S.db.prepare('SELECT * FROM tg_user WHERE tg = ?').bind(tg).first(); }
 export async function saveUser(S, u) {
   await S.db.prepare(`INSERT INTO tg_user (tg, r, lang, phone, gr, name, pk, st, tmp, opt, ts, seen, blocked) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11, ?12, 0)

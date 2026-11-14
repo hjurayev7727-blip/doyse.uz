@@ -4,6 +4,15 @@
 # 20.10 (docs/PAPKALAR-BIRLASHTIRISH.md): faqat main, toza papka va oxirgi prodni o'z ichiga olgan commit deploy qilinadi.
 set -e
 cd "$(dirname "$0")"
+# 14.11 (egasi qarori): DOYSE endi monorepodan chiqariladi — EKOTIZIM/doyse.uz, `sh scripts/deploy-doyse.sh sinov|prod`.
+# Bu repodan oddiy deploy yopiq: ikki joydan chiqarish bir-birining ishini prodda o'chirib yuborardi.
+# Faqat favqulodda qaytarish uchun: QAYTARISH=1 sh deploy.sh (yangi repodan chiqqan versiya buzilgan bo'lsa).
+if [ "$QAYTARISH" != 1 ]; then
+  echo "❌ Bu repodan deploy yopilgan. Yangi joy: EKOTIZIM/doyse.uz — sh scripts/deploy-doyse.sh sinov|prod"
+  echo "   Yangi ish shu yerda boshlangan bo'lsa: main ga commit qiling, keyin doyse.uz da: sh scripts/sinx-doyse.sh"
+  exit 1
+fi
+echo "⚠️  QAYTARISH rejimi: eski repodan prodga chiqariladi."
 export PATH="$HOME/.local/node/bin:$PWD/node_modules/.bin:$PATH"
 ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 

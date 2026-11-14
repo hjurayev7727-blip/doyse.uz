@@ -19,4 +19,8 @@ ok(!(await verifyGoogle(await sign(base, 'k1', other.privateKey), 'CID', [jwk], 
 const t = await sign(base), [h, , s] = t.split('.');
 ok(!(await verifyGoogle(`${h}.${enc({ ...base, sub: '999' })}.${s}`, 'CID', [jwk], T)), "o'zgartirilgan payload rad");
 ok(!(await verifyGoogle('a.b', 'CID', [jwk], T)) && !(await verifyGoogle(t, '', [jwk], T)), "noto'g'ri format / kalitsiz rad");
+// 14.11: veb-hisob ID si — bot xabari ketmaydigan oraliq; superguruh va oddiy foydalanuvchi ID lari unga tushmaydi
+{ const { webTg } = await import('../src/util.mjs');
+  ok(webTg(-3000000123456789) && webTg(-1500000000000) && webTg('-1999999999999'), 'veb ID: yangi va eski oraliq');
+  ok(!webTg(-1003651189754) && !webTg(-1009999999999) && !webTg(-5597674331) && !webTg(1912830573) && !webTg(0) && !webTg(undefined), 'veb ID emas: superguruh, guruh, foydalanuvchi'); }
 console.log(`google.unit: ${pass} o'tdi, ${fails.length} yiqildi`); if (fails.length) { console.log(fails.join('\n')); process.exit(1); }

@@ -93,8 +93,8 @@ export async function pubStats(S, force = false) {
       dars: await one('SELECT COUNT(*) n FROM arch'), javob: await one('SELECT COALESCE(SUM(n), 0) n FROM act'), t: now() };
     await S.set('pub_stats', n);
   }
-  const { fans } = await PUBLIC_FAN['fan.reg'](S), P = await planOf(S);
-  return { ok: 1, n, p: { m: P.price, y: P.yr_on ? P.yr_price : 0, trial: P.trial || 0 }, fans: fans.map(f => ({ id: f.id, n: f.n, c: f.c, st: f.st, q: f.q || 0, m: f.m || 0 })) };
+  const { fans } = await PUBLIC_FAN['fan.reg'](S, null, true), P = await planOf(S);   // 14.11: sayt katalogi — «Tez kunda» fanlari bilan
+  return { ok: 1, n, p: { m: P.price, y: P.yr_on ? P.yr_price : 0, trial: P.trial || 0 }, fans: fans.map(f => ({ id: f.id, n: f.n, c: f.c, st: f.st, q: f.q || 0, m: f.m || 0, kurs: f.kurs || 1 })) };
 }
 
 /* ---------------- admin amallari ---------------- */

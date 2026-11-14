@@ -17,17 +17,43 @@ import { fioDone } from './fio.mjs';
 const appUrl = (env, q = '') => (env.APP_URL || 'https://doyse.uz') + '/talaba' + q;
 
 export const FAN_DEF = {
-  jh: { n: 'Jinoyat huquqi', ic: '⚖', c: ['#F5B83D', '#C98300'], st: 'open' },
-  dhn: { n: 'Davlat va huquq nazariyasi', ic: '🏛', c: ['#0E9F9A', '#0369A1'], st: 'open' },
-  xoh: { n: 'Xalqaro ommaviy huquq', ic: '🌐', c: ['#06B6D4', '#2563EB'], st: 'soon' },   // 09.10 kech (QARORLAR-FANLAR-v2): XOH → KH → FH
-  kh: { n: 'Konstitutsiyaviy huquq', ic: '🇺🇿', c: ['#A855F7', '#BE185D'], st: 'soon' },
-  fh: { n: 'Fuqarolik huquqi', ic: '📜', c: ['#3B82F6', '#1D4ED8'], st: 'soon' },
-  mol: { n: 'Moliya huquqi', ic: '💰', c: ['#10B981', '#047857'], st: 'soon' },   // 09.10 kech: TSUL kurslari asosida
-  mul: { n: 'Mulk huquqi', ic: '🏠', c: ['#84CC16', '#3F6212'], st: 'soon' },
-  mh: { n: 'Mehnat huquqi', ic: '👷', c: ['#F97316', '#C2410C'], st: 'soon' }   // 10.10: yangi Mehnat kodeksi asosida (arena «MH», w01–w10)
+  jh: { n: 'Jinoyat huquqi', ic: '⚖', c: ['#F5B83D', '#C98300'], st: 'open', k: 2 },
+  dhn: { n: 'Davlat va huquq nazariyasi', ic: '🏛', c: ['#0E9F9A', '#0369A1'], st: 'open', k: 1 },
+  xoh: { n: 'Xalqaro ommaviy huquq', ic: '🌐', c: ['#06B6D4', '#2563EB'], st: 'soon', k: 2 },   // 09.10 kech (QARORLAR-FANLAR-v2): XOH → KH → FH
+  kh: { n: 'Konstitutsiyaviy huquq', ic: '🇺🇿', c: ['#A855F7', '#BE185D'], st: 'soon', k: 1 },
+  fh: { n: 'Fuqarolik huquqi', ic: '📜', c: ['#3B82F6', '#1D4ED8'], st: 'soon', k: 1 },
+  mol: { n: 'Moliya huquqi', ic: '💰', c: ['#10B981', '#047857'], st: 'soon', k: 2 },   // 09.10 kech: TSUL kurslari asosida
+  mul: { n: 'Mulk huquqi', ic: '🏠', c: ['#84CC16', '#3F6212'], st: 'soon', k: 2 },
+  mh: { n: 'Mehnat huquqi', ic: '👷', c: ['#F97316', '#C2410C'], st: 'soon', k: 3 }   // 10.10: yangi Mehnat kodeksi asosida (arena «MH», w01–w10)
 };
+// 14.11 (8-poll): katalog — «60420100 – Yurisprudensiya» malaka talabi (29.08.2026, fanlar katalogi 4.1) va CSU o'quv rejasidagi huquqiy fanlar.
+// k — kurs (semestr: 1–2 → 1, 3–4 → 2, 5–6 → 3, 7 → 4). cat: 1 — banki hali yo'q: saytda «Tez kunda» (ochilganda xabar — fan.bell); Mini App reestrida ko'rinmaydi.
+const CAT = (n, ic, c, k) => ({ n, ic, c, st: 'soon', k, cat: 1 });
+Object.assign(FAN_DEF, {
+  dht: CAT('Davlat va huquq tarixi', '📜', ['#B45309', '#78350F'], 1),
+  hat: CAT('Huquqiy axborot texnologiyalari (legal tech)', '💻', ['#0EA5E9', '#0369A1'], 1),
+  hkm: CAT('Huquqiy ko‘nikmalar va metodologiya', '🧭', ['#64748B', '#334155'], 1),
+  mah: CAT('Ma’muriy huquq', '🏢', ['#6366F1', '#4338CA'], 2),
+  koh: CAT('Korporativ huquq', '🏦', ['#14B8A6', '#0F766E'], 2),
+  ekh: CAT('Ekologiya huquqi', '🌿', ['#22C55E', '#15803D'], 2),
+  ih: CAT('Inson huquqlari', '🕊', ['#38BDF8', '#0284C7'], 2),
+  jph: CAT('Jinoyat-protsessual huquqi', '🔎', ['#EF4444', '#B91C1C'], 3),
+  fph: CAT('Fuqarolik protsessual huquqi', '📑', ['#3B82F6', '#1E40AF'], 3),
+  kos: CAT('Konstitutsiyaviy odil sudlov', '⚖', ['#A855F7', '#7E22CE'], 3),
+  iph: CAT('Iqtisodiy protsessual huquq', '📊', ['#F59E0B', '#B45309'], 3),
+  maj: CAT('Majburiyat huquqi', '🤝', ['#06B6D4', '#0E7490'], 3),
+  msi: CAT('Ma’muriy sud ish yurituvi', '🏛', ['#8B5CF6', '#6D28D9'], 3),
+  kih: CAT('Kiber huquq', '🛡', ['#10B981', '#047857'], 3),
+  asm: CAT('Axborot va shaxsiy ma’lumotlarni himoya qilish huquqi', '🔐', ['#0D9488', '#115E59'], 3),
+  kjh: CAT('Kiberjinoyat va huquq', '🕵', ['#F43F5E', '#BE123C'], 3),
+  rde: CAT('Raqamli dalillar va elektron kashfiyotlar', '🧬', ['#7C3AED', '#5B21B6'], 3),
+  yt: CAT('Yuridik texnika', '✍', ['#78716C', '#44403C'], 4),
+  shh: CAT('Shartnoma huquqi', '📝', ['#2563EB', '#1E3A8A'], 4),
+  xxh: CAT('Xalqaro xususiy huquq', '🌍', ['#0891B2', '#155E75'], 4),
+  xkr: CAT('Xalqaro kiberhuquq va raqamli suverenitet', '🛰', ['#4F46E5', '#3730A3'], 4)
+});
 // Yangi fan faqat admin ochganda (kv fanlar {xoh:{st:'open'}}, «fan.open») va banki tayyor bo'lsa ochiq — namuna tasdiqlanmaguncha talabaga ko'rinmaydi
-export async function fanList(S) { const o = (await S.get('fanlar')) || {}; return Object.entries(FAN_DEF).map(([id, f]) => { const x = { id, ...f, ...(o[id] || {}) }; if (x.st === 'open' && arenaOfFan(id) && !arenaReady(arenaOfFan(id))) x.st = 'soon'; return x; }); }
+export async function fanList(S, all = false) { const o = (await S.get('fanlar')) || {}; return Object.entries(FAN_DEF).map(([id, f]) => { const x = { id, ...f, ...(o[id] || {}) }; if (x.st === 'open' && arenaOfFan(id) && !arenaReady(arenaOfFan(id))) x.st = 'soon'; return x; }).filter(x => all || !x.cat || x.st === 'open'); }   // all — katalog fanlari bilan (sayt, admin); aks holda Mini App reestri avvalgidek
 // Guruh qaysi fanga tegishli: cfg.fan; aks holda arena guruhi (DHN, XOH, KH, FH), qolganlari (101–105, MEHMON) → jh
 // «Sinov» (st:'test') va yopiq arena fanlari guruhlari — talabaga ko'rinmaydi (ro'yxatdan o'tish, guruhlar ro'yxati); admin panelida va «Talaba ko'zi»da bor
 export async function hiddenGroups(S) { const L = await fanList(S); return new Set(L.filter(f => f.st !== 'open' && arenaOfFan(f.id)).map(f => arenaOfFan(f.id).gr)); }
@@ -107,7 +133,7 @@ const fanSize = id => { const A = arenaOfFan(id); return A ? { q: A.Q.length, k:
 const shuf = (a, r = Math.random) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 export const PUBLIC_FAN = {
   // Reestr (autentifikatsiyasiz): «Talaba ko'zi» va oflayn kesh uchun — hamma fan, holati va hajmi
-  async 'fan.reg'(S) { const L = await fanList(S); return { ok: 1, fans: L.map(f => ({ ...fanSize(f.id), id: f.id, n: f.n, ic: f.ic, c: f.c, st: f.st })) }; },
+  async 'fan.reg'(S, _b, all) { const L = await fanList(S, all === true); return { ok: 1, fans: L.map(f => ({ ...fanSize(f.id), id: f.id, n: f.n, ic: f.ic, c: f.c, st: f.st, kurs: f.k || 1 })) }; },   // kurs — alohida nom: fanSize dagi k (kartochkalar soni) ustidan yozilmasin
   // Tanishtiruv oynasining 2-sahifasi: fandan bitta namunaviy savol (4 variantli, 1–2 qiyinlik, izoh va manba bilan); variantlar aralash
   async 'fan.intro'(S, b) {
     const A = arenaOfFan(b.fan); if (!A || !A.Q.length) return { err: 'fan' };
@@ -176,7 +202,7 @@ export const ADMIN_FAN = {
   async 'news.del'(S, b) { if (b._au && !b._au.admin) return { err: 'role' }; const L = ((await S.get('news')) || []).filter(y => y.id !== String(b.id || '')); await S.set('news', L); return { ok: 1, n: L.length }; },
 
   async 'fan.st'(S) {
-    const L = await fanList(S);
+    const L = await fanList(S, true);   // admin: katalog fanlari ham (ochish uchun)
     return { ok: 1, list: L.map(f => { const A = arenaOfFan(f.id); return { id: f.id, n: f.n, ic: f.ic, st: f.st, q: A ? A.Q.length : f.id === 'jh' ? 570 : 0, k: A ? A.K.length : 0, gr: A ? A.lab : f.id === 'jh' ? '101–105' : '' }; }) };
   }
 };
@@ -193,7 +219,7 @@ export async function fanBellSend(S, fan) {
 export async function webJoin(S, tg, name, fan) {
   const F = (await fanList(S)).find(f => f.id === fan && f.st === 'open'); if (!F) return { err: 'fan' };
   let u = await getUser(S, tg);
-  if (u && u.r !== 's' && u.r !== 't') return { err: 'staff' };   // 10.11: ustoz/admin ham fanga yoziladi, roli o'zgarmaydi
+  if (u && !['s', 't', 'w'].includes(u.r)) return { err: 'staff' };   // 10.11: ustoz/admin ham fanga yoziladi, roli o'zgarmaydi; 14.11: Creator ham
   if (!u || u.st !== 'ok') { await saveUser(S, { ...(u || {}), tg, r: 's', st: 'ok', name: (u && u.name) || String(name || '').slice(0, 60) || 'Talaba', lang: (u && u.lang) || 'uz', ts: (u && u.ts) || now() }); u = await getUser(S, tg); }
   return useEnroll(S, u, enrOf(await fanEnsure(S, u, fan)));
 }

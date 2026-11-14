@@ -22,7 +22,7 @@ function fanCard8(f){const on=f.st==='open',p=fanProg(f.id);
 
 /* ----- 2. FAN SAHIFASI: chap mundarija + o'ngda mavzu (16-poll 2–3) ----- */
 function fanPage8(k){if(!DF||OPENF.indexOf(DF)<0)DF=OPENF[0]||'';const L=fanTopics(DF),fp=fanProg(DF),fn=(STATS.fans||[]).find(f=>f.id===DF)?.n||'Fanlar';
- const chips=`<div class="fcx8">${(STATS.fans||[]).map(f=>f.st==='open'?`<a class="fc8x${f.id===DF?' on':''}" href="#/doyse" data-df="${f.id}"><i style="background:${fanColor(f.id)}"></i>${esc(f.n)}</a>`:`<span class="fc8x off"><i style="background:${fanColor(f.id)}"></i>${esc(f.n)} · tez kunda</span>`).join('')}<a class="fc8x" href="#/video">Video ma’ruzalar</a></div>`;
+ const chips=`<div class="fcx8">${(STATS.fans||[]).filter(f=>f.st==='open').map(f=>`<a class="fc8x${f.id===DF?' on':''}" href="#/doyse" data-df="${f.id}"><i style="background:${fanColor(f.id)}"></i>${esc(f.n)}</a>`).join('')}<a class="fc8x" href="#/fanlar">Hamma fanlar</a><a class="fc8x" href="#/video">Video ma’ruzalar</a></div>`;   // 14.11: «tez kunda» fanlari — katalogda (#/fanlar), bu yerda faqat ochiqlari
  if(!L.length)return wrap8('t8',talH8('f',esc(fn)),`<section class="sb4x">${chips}<div class="ld9">${XD('oylayapti',96)}<p>Bu fan mavzulari tez orada.</p></div></section>`);
  const curI=L.findIndex(t=>!topicDone(t)),sel=TPK[k]?.fan===DF?TPK[k]:L[Math.max(0,curI)];
  const toc=`<details class="toc8 gs8"${innerWidth>860?' open':''}><summary><b>Mundarija</b><small>${fp[0]} / ${fp[1]} yakunlangan</small></summary><ol>${L.map((t,i)=>{const p=tpProg(t),d=topicDone(t);
