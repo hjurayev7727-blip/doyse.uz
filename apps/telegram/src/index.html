@@ -1565,7 +1565,7 @@ async function tgBoot(){
  if(!r||!r.ok)return false;
  // v10: til tanlanmagan bo'lsa — botdagi til
  try{if(!localStorage.getItem('dy_lang')&&r.lang&&r.lang!==LANG){localStorage.setItem('dy_lang',r.lang);location.reload();return 'stop'}}catch(e){}
- if(r.teacher){try{sessionStorage.setItem('dyGate',String(Date.now()))}catch(e){}location.replace((window.innerWidth>=900?'shtab':'panel')+location.hash);return 'stop'}   // v22: telefonda — panel, keng ekranda — shtab
+ if(r.teacher){try{sessionStorage.setItem('dyGate',String(Date.now()))}catch(e){}location.replace((location.hostname==='mini.doyse.uz'?'https://doyse.uz/':'')+(window.innerWidth>=900?'shtab':'panel')+location.hash);return 'stop'}   // 15.11: mini.doyse.uz da panel/shtab yo'q — ustoz doyse.uz dagi paneliga (Telegram ma'lumoti hash bilan o'tadi)   // v22: telefonda — panel, keng ekranda — shtab
  if(r.room&&!ROOMP){const u=new URL(location.href);u.searchParams.set('room',r.room);location.replace(u.toString());return 'stop'}
  TGP=r;
  // v31: profil = Telegram + fan — guruh, jamoa va ism har doim serverdan (a'zolik); jamoa tanlash kerak bo'lsa — «team» ekrani
