@@ -16,9 +16,9 @@ echo "Lokal baza: $DB"; echo "Manba: $F"
 sqlite3 "$DB" "SELECT 'DROP '||type||' IF EXISTS \"'||name||'\";' FROM sqlite_master WHERE type IN ('view','table') AND name NOT LIKE 'sqlite_%' AND name NOT LIKE '_cf_%' ORDER BY type='table'" | sqlite3 "$DB"
 sqlite3 "$DB" < "$F"
 
-# 5 rol: tokenlar 32 belgi [a-z0-9] (sayt.mjs who()), muddat 2033 yilgacha
+# 5 rol: tokenlar 32 belgi [a-z0-9] (sayt.mjs who()), muddat 2033 yilgacha (ms)
 tok() { LC_ALL=C tr -dc 'a-z0-9' < /dev/urandom | head -c 32; }
-T1=$(tok); T2=$(tok); T3=$(tok); T4=$(tok); E=2000000000
+T1=$(tok); T2=$(tok); T3=$(tok); T4=$(tok); E=2000000000000   # millisoniya (util.mjs now = Date.now)
 sqlite3 "$DB" <<SQL
 DELETE FROM tg_user WHERE tg BETWEEN 900000001 AND 900000004;
 INSERT INTO tg_user (tg, r, lang, name, st, ts, seen, blocked) VALUES
