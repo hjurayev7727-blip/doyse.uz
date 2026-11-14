@@ -22,10 +22,10 @@ function harakat(t, fn) {
   if (q === 'tarif') { tarifM(t); return; }
   fn?.();
 }
-// belgilangan elementlar: [data-h] ('' | premium | vip), Premium belgili kartalar (.pl9), mashq tugmalari [data-m1s] (mehmon ham ko'radi)
+// belgilangan elementlar: [data-h] ('' | premium | vip), Premium belgili kartalar (.pl9), A+ Premium variantlari [data-aplock], mashq tugmalari [data-m1s] (mehmon ham ko'radi)
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-h],.pl9,[data-m1s]'); if (!b) return;
-  const t = b.dataset.h ?? (b.classList.contains('pl9') ? 'premium' : '');
+  const b = e.target.closest('[data-h],.pl9,[data-aplock],[data-m1s]'); if (!b) return;
+  const t = b.dataset.h ?? (b.classList.contains('pl9') || b.dataset.aplock != null ? 'premium' : '');
   if (qoida(qoidaMen(), t) === 'ok') return;
   e.preventDefault(); e.stopImmediatePropagation(); harakat(t);
 }, true);

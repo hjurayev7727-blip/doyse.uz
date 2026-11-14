@@ -134,7 +134,7 @@ function weak() {
     return `<div class="ab-wr"><span><b>${esc(s.title)}</b><small>${p}% · ${s.answered} javob</small></span><button class="ab-b" ${t ? `data-ab="set" data-slug="${esc(t.slug)}" data-title="${esc(t.title)}"` : 'data-apgo="smart.start"'}>${IC.play}Mashq</button></div>`; }).join('')}</div>`;
 }
 function zal() {
-  return `<section class="ab-sec" id="ab-imt"><div class="ab-sh"><h2>Imtihon</h2></div><div class="ab-tkr">${(AP.variants || []).map(v => { const lock = !v.is_free && !AP.premium; return `<button class="ab-tk${lock ? ' lk' : ''}" ${lock ? 'data-aplock' : `data-apvar="${v.number}"`} aria-label="${v.number}-variant${lock ? ', Premium' : ''}"><b>${v.number}-variant</b>${lock ? IC.lock : IC.play}</button>`; }).join('')}
+  return `<section class="ab-sec" id="ab-imt"><div class="ab-sh"><h2>Imtihon</h2></div><div class="ab-tkr">${(AP.variants || []).map(v => { const lock = !v.is_free && !AP.premium; return `<button class="ab-tk${lock ? ' lk' : ''}" ${lock ? 'data-aplock' : `data-apvar="${v.number}"`} aria-label="${v.number}-variant${lock ? ', Premium' : ''}"><b>${v.number}-variant</b>${lock ? lock9() : IC.play}</button>`; }).join('')}
    <button class="ab-tk" data-apgo="mock.random"><b>Tasodifiy</b>${IC.play}</button><a class="ab-tk ms" href="#/aplus/musobaqa"><b>Musobaqa</b>${IC.flag}</a></div></section>`;
 }
 function guruh() {

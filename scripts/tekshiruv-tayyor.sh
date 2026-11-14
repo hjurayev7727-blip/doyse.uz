@@ -31,9 +31,11 @@ INSERT OR REPLACE INTO kv (k, v) VALUES
  ('ws_$T2', '{"tg":900000002,"name":"Sinov Premium","exp":$E}'),
  ('ws_$T3', '{"tg":900000003,"name":"Sinov VIP","exp":$E}'),
  ('ws_$T4', '{"tg":900000004,"name":"Sinov Ustoz","exp":$E}'),
- ('apr_900000002', '{"until":$E}'),
  ('vip_900000003', '{"until":$E}'),
  ('ust_900000004', '{"tg":900000004,"ism":"Sinov Ustoz","ish":"TDYU","ijt":[],"ochiq":1,"holat":"ok","vip_until":0,"kod":"SINOV1","ts":$E}');   -- studiya ustozi: haqiqiy ust_ yozuvi shakli (sinf.mjs web.ust.me)
+-- Premium: DOYSE o'zi sotgan obuna (sub jadvali, fan profili orqali) — A+ ham uni «doyse_premium» deb ko'radi
+INSERT OR IGNORE INTO mem (pk, tg, fan, gr, name, nch, ts) VALUES ('u:900000002:jh', 900000002, 'jh', '', 'Sinov Premium', 0, $E);
+INSERT OR REPLACE INTO sub (pk, until, trial, src, ts) VALUES ('u:900000002:jh', $E, 0, 'payme', $E);
 SQL
 mkdir -p "$ROOT/docs/tekshiruv"
 printf '{"mehmon":"","bepul":"%s","premium":"%s","vip":"%s","ustoz":"%s"}\n' "$T1" "$T2" "$T3" "$T4" > "$ROOT/docs/tekshiruv/rollar.json"
