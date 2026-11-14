@@ -36,6 +36,9 @@ export default async function Matnlar() {
       )}
       <p className="sub">Fanni ochish/yopish — <Link href="/amal/doyse/fan.open">Fanni ochish</Link> (ochilganda «xabar ber» bosganlarga xabar ketadi).</p>
 
+      <h2><span className="tag">DOYSE</span> Bot matnlari</h2>
+      <p className="sub"><Link className="btn" href="/matnlar/bot">Bot matnlarini tahrirlash (uz · ru · en)</Link></p>
+
       <h2><span className="tag">DOYSE</span> Tarif va to&apos;lov usullari</h2>
       {"err" in plan && plan.err ? <div className="err">{String(plan.err)}</div> : (
         <EditCard side="doyse" a="plan.set" title="Premium tarifi" wrap="plan" danger={XAVF.pul}

@@ -271,9 +271,40 @@ const T = {
 };
 
 const esc = s => String(s ?? '').replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
+
+// 15.11 (8-poll): admin tahrir qilgan matnlar — kv `txt_bot` = { uz: { kalit: matn }, ru: {…}, en: {…} }.
+// game.mjs loadGroups bilan BIR so'rovda o'qiladi (isolate keshi, GROUPS_TTL) — har xabarda qo'shimcha D1 o'qish yo'q.
+// Koddagi T doim zaxira: kv bo'sh, buzuq yoki kalit noma'lum bo'lsa — asl matn.
+let OV = {};
+export function setBotTexts(v) {
+  const o = {};
+  if (v && typeof v === 'object') for (const L of LANGS) for (const [k, x] of Object.entries(v[L] || {})) if (typeof x === 'string' && x && T[L]?.[k] !== undefined && !botTextError(L, k, x)) (o[L] ||= {})[k] = x;
+  OV = o;
+}
+export const botDefaults = () => T;
+export const botOverrides = () => OV;
+
+// Tahrir tekshiruvi: {o'rinbosarlar} asl matndagi bilan bir xil, HTML faqat Telegram teglari va juft yopilgan, uzunlik ≤ 3500.
+const TAGS = new Set(['b', 'i', 'u', 's', 'code', 'pre', 'a', 'blockquote', 'tg-spoiler']);
+const ph = s => [...new Set([...String(s).matchAll(/\{(\w+)\}/g)].map(m => m[1]))].sort().join(',');
+export function botTextError(lang, key, v) {
+  const d = T[lang]?.[key];
+  if (d === undefined) return 'kalit';
+  if (typeof v !== 'string' || !v.trim()) return 'bosh';
+  if (v.length > 3500) return 'uzun';
+  if (ph(v) !== ph(d)) return `o'rinbosarlar: kerak {${ph(d) || '—'}}, bor {${ph(v) || '—'}}`;
+  const st = [];
+  for (const m of v.matchAll(/<(\/?)([a-z-]+)(\s[^<>]*)?>|<|>/g)) {
+    if (!m[2]) return 'HTML: yolg\'iz < yoki > (matnda &lt; &gt; yozing)';
+    if (!TAGS.has(m[2])) return `HTML: <${m[2]}> ruxsat etilmagan`;
+    if (!m[1]) st.push(m[2]); else if (st.pop() !== m[2]) return `HTML: <${m[2]}> yopilishi noto'g'ri`;
+  }
+  return st.length ? `HTML: <${st.at(-1)}> yopilmagan` : null;
+}
+
 // t('uz', 'done', {n, g}) — qiymatlar HTML uchun ekranlanadi
 export function t(lang, key, v = {}) {
-  const s = (T[lang] || T.uz)[key] ?? T.uz[key] ?? key;
+  const s = OV[lang]?.[key] ?? (T[lang] || T.uz)[key] ?? OV.uz?.[key] ?? T.uz[key] ?? key;
   return s.replace(/\{(\w+)\}/g, (_, k) => v[k] === undefined ? '' : (k === 'rows' || k === 'proof' ? String(v[k]) : esc(v[k])));
 }
 export { esc as escHtml };

@@ -76,5 +76,13 @@ ok(jl.length === 2 && jl.some(x => x.side === 'aplus' && x.a === 'grantPremium')
   const fj = JSON.parse(db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%' ORDER BY k DESC LIMIT 1").get().v);
   ok(fj.a === 'adm.fan.name' && fj.j.before === 'Jinoyat huquqi' && fj.j.after === 'Jinoyat huquqi (umumiy)', 'fan nomi jurnalda: ' + JSON.stringify(fj.j));
   ok((await rd('adm.fan.name', { id: 'jh', n: '' })).n === 'Jinoyat huquqi', "bo'sh — asl nom");
+  // bot matni: saqlash, jurnal, asl holiga qaytarish, buzilgan matn rad
+  const { t: tt, botDefaults } = await import('../src/i18n.mjs');
+  ok((await rd('adm.bot.set', { lang: 'uz', k: 'menu', v: '📋 Yangi' })).cur === '📋 Yangi' && tt('uz', 'menu') === '📋 Yangi', 'bot matni saqlandi va darhol ishlaydi');
+  ok(/o'rinbosar/.test((await rd('adm.bot.set', { lang: 'uz', k: 'done', v: 'faqat {n}' })).err), "buzilgan o'rinbosar saqlanmaydi");
+  const bj = JSON.parse(db.prepare("SELECT v FROM kv WHERE k LIKE 'aj_%' ORDER BY k DESC LIMIT 1").get().v);
+  ok(bj.a === 'adm.bot.set' && bj.j.before === '(asl matn)' && bj.j.after === '📋 Yangi', 'bot matni jurnalda: ' + JSON.stringify(bj.j));
+  ok((await rd('adm.bot.set', { lang: 'uz', k: 'menu', v: '' })).cur === null && tt('uz', 'menu') === botDefaults().uz.menu, 'asl holiga qaytarish');
+  ok((await rd('adm.bot.list')).list.some(x => x.k === 'menu' && x.uz.def === botDefaults().uz.menu), "ro'yxat: asl va joriy");
   ok((await rd('adm.fan.name', { id: 'yoq', n: 'X Y' })).err === 'fan' && (await rd('adm.fan.name', { id: 'jh', n: 'x' })).err === 'n', "noto'g'ri fan / juda qisqa nom — rad"); }
 console.log(`admingw.unit: ${pass} o'tdi, ${fails.length} yiqildi`); if (fails.length) { console.log(fails.join('\n')); process.exit(1); }

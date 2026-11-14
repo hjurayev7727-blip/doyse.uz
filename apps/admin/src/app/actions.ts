@@ -2,30 +2,16 @@
 // Mijoz komponentlari chaqiradigan server amallari. doyse()/aplus() ichida requireAdmin() va Access JWT uzatiladi.
 import { aplus } from "@/lib/aplus.ts";
 import { doyse, type J } from "@/lib/doyse.ts";
+import { coerceForm } from "@/lib/coerce.ts";
 import { amal, type Side } from "@/lib/sections.ts";
 
 type P = Record<string, unknown>;
-const LIST = new Set(["ids", "users"]);   // har qatorda bitta qiymat → massiv (A+ form.getAll)
-
-// Forma qiymatlari: raqam → son, { yoki [ → JSON, ro'yxat maydoni → massiv, bo'sh → tashlanadi
-export async function coerce(p: Record<string, string>): Promise<P> {
-  const out: P = {};
-  for (const [k, raw] of Object.entries(p)) {
-    const v = raw.trim();
-    if (!v) continue;
-    if (LIST.has(k)) out[k] = v.split(/[\s,]+/).filter(Boolean);
-    else if (/^-?\d+(\.\d+)?$/.test(v) && v.length < 16) out[k] = Number(v);
-    else if (/^[[{]/.test(v)) { try { out[k] = JSON.parse(v); } catch { out[k] = v; } }
-    else out[k] = v;
-  }
-  return out;
-}
 const msg = (e: unknown) => (e instanceof Error ? e.message : "xato");
 
 export async function runAmal(side: Side, a: string, form: Record<string, string>, j?: J) {
   const x = amal(side, a);
   if (!x) return { err: "unknown" };
-  const p = await coerce(form);
+  const p = coerceForm(form);
   try {
     if (side === "doyse") return await doyse(a, p, j);
     const r = await aplus(a, p);
@@ -41,7 +27,7 @@ export async function runAmal(side: Side, a: string, form: Record<string, string
 export async function previewAmal(side: Side, a: string, form: Record<string, string>): Promise<J & { warn?: string }> {
   const x = amal(side, a);
   if (!x) return {};
-  const p = await coerce(form);
+  const p = coerceForm(form);
   const sample = typeof p.text === "string" ? p.text.slice(0, 400) : undefined;
   try {
     if (side === "doyse") {

@@ -1,4 +1,5 @@
 // O'yin mazmuni: savollar banki, dalillar, javobni tekshirish.
+import { setBotTexts } from './i18n.mjs';   // 15.11: admin tahrir qilgan bot matnlari
 import { BANK1, BANK2, BANK3, CASE_EV, CASE_GUMON } from './data.mjs';
 import { TR } from './data_tr.mjs';
 import { MANBA } from './manba_data.mjs';
@@ -22,7 +23,9 @@ let groupsT = 0;
 export const GROUPS_TTL = 60e3;
 export async function loadGroups(S, force = false) {
   if (!force && groupsT && Date.now() - groupsT < GROUPS_TTL) return GROUPS;
+  await S.load(['groups', 'txt_bot']);   // 15.11: admin tahrir qilgan bot matnlari — shu bitta so'rovda (i18n.mjs setBotTexts)
   const g = await S.get('groups', null);
+  setBotTexts(await S.get('txt_bot', null));
   groupsT = Date.now();
   const list = Array.isArray(g) ? g.map(String).filter(x => GROUP_RE.test(x)) : [];
   GROUPS.splice(0, GROUPS.length, ...(list.length ? list : DEFAULT_GROUPS));

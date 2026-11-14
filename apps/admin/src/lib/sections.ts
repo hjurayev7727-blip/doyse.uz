@@ -33,6 +33,8 @@ export const PARAM: Record<string, string> = {
 // Gateway'ning o'z amallari (apps/api/src/admingw.mjs) — inventarda yo'q, yangi
 const GW: DoyseAmal[] = [
   { a: "adm.fan.name", t: "Fan nomini o'zgartirish", s: "kontent", g: "Fanlar", w: 1, x: "yoz", p: ["id", "n"], n: "kv fanlar; bo'sh — asl nom" },
+  { a: "adm.bot.list", t: "Bot matnlari (asl va o'zgartirilgan)", s: "kontent", g: "Bot matnlari", w: 0, x: "", p: [], n: "" },
+  { a: "adm.bot.set", t: "Bot matnini o'zgartirish", s: "kontent", g: "Bot matnlari", w: 1, x: "yoz", p: ["lang", "k", "v"], n: "kv txt_bot; bo'sh — asl matn; o'rinbosar va HTML tekshiriladi" },
   { a: "adm.overview", t: "Bosh sahifa ko'rsatkichlari", s: "nazorat", g: "Statistika", w: 0, x: "", p: [], n: "" },
   { a: "adm.users", t: "Odamni topish (Telegram ID yoki ism)", s: "odamlar", g: "Foydalanuvchilar", w: 0, x: "", p: ["tg", "q"], n: "" },
   { a: "adm.user", t: "Telegram ID bo'yicha holat", s: "odamlar", g: "Foydalanuvchilar", w: 0, x: "", p: ["tg"], n: "" },

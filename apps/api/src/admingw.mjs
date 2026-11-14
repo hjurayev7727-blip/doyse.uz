@@ -5,6 +5,7 @@
 import { DOYSE_AMALLAR } from '@doyse/api/registry';
 import { accessKeys, adminIds, adminOf, verifyAccess } from '@doyse/api/access';
 import { now, rnd } from './util.mjs';
+import { LANGS, botDefaults, botOverrides, botTextError, setBotTexts } from './i18n.mjs';
 
 const ids = adminIds;
 const WRITE = new Set(DOYSE_AMALLAR.filter(x => x.w).map(x => x.a));
@@ -78,6 +79,20 @@ export async function adminCall(S, req, ADMIN, o = {}) {
     return { ok: 1 };
   }
   if (READ[a]) return READ[a](S, p);
+  if (a === 'adm.bot.list') {   // bot matnlari: asl (kod) va admin o'zgartirgani
+    const D = botDefaults(), O = botOverrides();
+    return { ok: 1, langs: LANGS, list: Object.keys(D.uz).map(k => ({ k, ...Object.fromEntries(LANGS.map(L => [L, { def: D[L]?.[k] ?? null, cur: O[L]?.[k] ?? null }])) })) };
+  }
+  if (a === 'adm.bot.set') {   // { lang, k, v } — v bo'sh: asl holiga qaytarish. Buzilgan matn saqlanmaydi.
+    const L = String(p.lang || ''), k = String(p.k || ''), v = p.v == null ? '' : String(p.v).trim();   // forma raqamni son qilib yuborishi mumkin
+    if (!LANGS.includes(L) || botDefaults()[L]?.[k] === undefined) return { err: 'kalit' };
+    if (v) { const e = botTextError(L, k, v); if (e) return { err: e }; }
+    const o = (await S.get('txt_bot')) || {}, before = o[L]?.[k] ?? null;
+    o[L] = { ...(o[L] || {}) }; if (v && v !== botDefaults()[L][k]) o[L][k] = v; else delete o[L][k];
+    await S.set('txt_bot', o); setBotTexts(o);   // shu isolate darhol; boshqalari — loadGroups keshi (≤ 1 daqiqa)
+    await journal(S, { t: now(), side: 'doyse', who, a, p: { lang: L, k }, j: { before: before ?? '(asl matn)', after: o[L][k] ?? '(asl matn)' }, ok: 1 });
+    return { ok: 1, k, lang: L, cur: o[L][k] ?? null };
+  }
   if (a === 'adm.fan.name') {   // 8-poll (3): fan nomi — kv fanlar[id].n (fanList kod qiymatini shu bilan almashtiradi); bo'sh — asl nom
     const L = (await ADMIN['fan.st'](S, { _au: { admin: 1 } })).list || [], f = L.find(x => x.id === String(p.id || ''));
     if (!f) return { err: 'fan' };
