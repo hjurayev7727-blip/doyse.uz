@@ -2,7 +2,7 @@
 import json, pathlib, re
 R = pathlib.Path(__file__).resolve().parents[2]; S = R / 'site'; Z = R / 'dizayn'; H = Z / 'platforma-v6'
 V = '229'   # kesh: fayl o'zgarsa oshir
-css = '\n'.join((S / 'oyin.css').read_text() if False else p.read_text() for p in [S / 'oyin.css', Z / 'platforma-v3/app.css', Z / 'platforma-v4/v4.css', Z / 'platforma-v5/v5.css', H / 'v6.css', H / 'oyin12.css', H / 'ustoz.css', H / 'seminar.css', H / 'admin2.css', H / 'aplusdars.css', H / 'ui.css', H / 'bosh.css', H / 'v8.css', H / 'v9.css', H / 'v10.css', H / 'v12.css', H / 'v13.css', H / 'v17.css', H / 'v18.css', H / 'v19.css', H / 'akademiya.css', H / 'tokens.css', H / 'bosh2.css', H / 'profil2.css', H / 'dars2.css', H / 'st3.css', H / 'st4.css', H / 'st5.css', H / 'st8.css', H / 'st9.css'] + [p for p in (H / f'mn{i}.css' for i in range(1, 5)) if p.exists()] + [H / 'st10.css', H / 'st11.css', H / 'ak2.css', H / 'oyin3.css', H / 'oyin4.css'] + sorted(H.glob('oyin4g_*.css')) + [H / 'shoh.css', H / 'st12.css', H / 'studiya.css', H / 'talaba.css', H / 'abit.css', H / 'mobil.css'])   # 12.11: telefon maketi — oxirgi qatlam
+css = '\n'.join((S / 'oyin.css').read_text() if False else p.read_text() for p in [S / 'oyin.css', Z / 'platforma-v3/app.css', Z / 'platforma-v4/v4.css', Z / 'platforma-v5/v5.css', H / 'v6.css', H / 'oyin12.css', H / 'ustoz.css', H / 'seminar.css', H / 'admin2.css', H / 'aplusdars.css', H / 'ui.css', H / 'bosh.css', H / 'v8.css', H / 'v9.css', H / 'v10.css', H / 'v12.css', H / 'v13.css', H / 'v17.css', H / 'v18.css', H / 'v19.css', H / 'akademiya.css', R.parents[1] / 'packages/ui/tokens.css', H / 'bosh2.css', H / 'profil2.css', H / 'dars2.css', H / 'st3.css', H / 'st4.css', H / 'st5.css', H / 'st8.css', H / 'st9.css'] + [p for p in (H / f'mn{i}.css' for i in range(1, 5)) if p.exists()] + [H / 'st10.css', H / 'st11.css', H / 'ak2.css', H / 'oyin3.css', H / 'oyin4.css'] + sorted(H.glob('oyin4g_*.css')) + [H / 'shoh.css', H / 'st12.css', H / 'studiya.css', H / 'talaba.css', H / 'abit.css', H / 'mobil.css'])   # 12.11: telefon maketi — oxirgi qatlam
 css = css.replace('url(IMG_HERO)', 'url(oyin/hero.webp)').replace('url(IMG_MILL)', 'url(oyin/millioner.webp)')
 css += '\n.nmb{display:none!important}\n'
 # 09.11 (qaror 185–186): zumrad → qora + oltin, butun sayt. To'q yashil qiymatlar neytral qoraga almashtiriladi (yorug' tema o'zgarmaydi).
@@ -127,7 +127,7 @@ for a3, b3 in ATAMA:
 (S / 'index.html').write_text(html)
 # 13.11 (12-poll 12-qaror): O'yinlar v3 dvigateli Mini App (talaba.html) uchun ham — bitta manba. Mini App'da --c-* tokenlar yo'q:
 # ular dvigatel ildizlariga (.o3, .o3ov, .o3play) beriladi; qorong'i — Mini App html.dk sinfi bilan (x.js, Telegram colorScheme).
-TK = (H / 'tokens.css').read_text()
+TK = (R.parents[1] / 'packages/ui/tokens.css').read_text()
 tk_l, tk_d = re.search(r':root\{(.*?)\}', TK, re.S).group(1), re.search(r'html:not\(\[data-theme=light\]\)\{(.*?)\}', TK, re.S).group(1)
 (S / 'oyin3core.js').write_text("/* yig'ilgan: dizayn/platforma-v6/oyin3core.js (build_site.py) — Mini App uchun */\n" + (H / 'oyin4art.js').read_text() + '\n' + (H / 'oyin3core.js').read_text() + ''.join('\n' + p.read_text() for p in sorted(H.glob('oyin4g_*.js'))))
 (S / 'oyin3.css').write_text("/* yig'ilgan: tokens.css + dizayn/platforma-v6/oyin3.css (build_site.py) — Mini App uchun */\n.o3,.o3ov,.o3play{%s}\nhtml.dk .o3,html.dk .o3ov,html.dk .o3play{%s}\n" % (tk_l, tk_d) + (H / 'oyin3.css').read_text() + '\n' + (H / 'oyin4.css').read_text() + ''.join('\n' + p.read_text() for p in sorted(H.glob('oyin4g_*.css'))))
@@ -140,4 +140,4 @@ for f in ['platforma.js', 'platforma.css']:
 print('ok', len(css), sum(len(x) for x in js) + len(player), len(html))
 
 # 14.11 (24-poll 20): statik SEO sahifalar — site/fan/** + sitemap
-subprocess.run(['node', '--import', './test/_cfstub.mjs', 'scripts/seo_sahifalar.mjs'], cwd=str(R), check=True)
+subprocess.run(['node', '--import', './test/_cfstub.mjs', 'scripts/seo_sahifalar.mjs'], cwd=str(R.parent / 'api'), check=True)

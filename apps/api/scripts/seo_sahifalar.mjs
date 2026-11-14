@@ -5,7 +5,7 @@ import { fileURLToPath } from 'node:url';
 import { FAN_DEF } from '../src/fan.mjs';
 import { topics } from '../src/sayt.mjs';
 
-const SITE = fileURLToPath(new URL('../site/', import.meta.url)), U = 'https://doyse.uz';
+const SITE = fileURLToPath(new URL('../../web/site/', import.meta.url)), U = 'https://doyse.uz';
 const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const cut = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length <= n ? s : `${s.slice(0, n - 1).replace(/\s+\S*$/, '')}…`; };
 const APP = 'https://t.me/doyse_uz_bot/app';

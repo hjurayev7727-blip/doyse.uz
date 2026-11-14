@@ -1,4 +1,4 @@
-# huquq-ekotizim — boshlash yo'riqnomasi
+# doyse.uz — boshlash yo'riqnomasi
 
 Bu repo DOYSE va A+ loyihalarining umumiy uyi. Hozir 1-bosqich: DOYSE kodi nusxalangan, prod hali **eski repodan** chiqariladi.
 
@@ -8,7 +8,7 @@ Bu repo DOYSE va A+ loyihalarining umumiy uyi. Hozir 1-bosqich: DOYSE kodi nusxa
 |---|---|---|
 | `apps/doyse/` | DOYSE: Worker API (`src/`), sayt (`site/`, manba `dizayn/platforma-v6/`), testlar (`test/`) | Nusxa, `.manba-commit` da qaysi commitdan olingani yozilgan |
 | `apps/aplus/` | A+ (Next.js, OpenNext, Cloudflare) | 4-bosqichda kiradi. Manba: `aplus-yagona`, branch `yagona-tizim` (prod shu) |
-| `packages/api/` | Umumiy zod sxemalar va TS turlar: DOYSE ↔ A+ kanali (`/api/doyse`) amallari, so'rov va `home` javobi; `TelegramId`, `Rol`, `Tarif` | Ishlaydi. `@huquq/api/actions` — zod'siz yengil qism (Worker uchun) |
+| `packages/api/` | Umumiy zod sxemalar va TS turlar: DOYSE ↔ A+ kanali (`/api/doyse`) amallari, so'rov va `home` javobi; `TelegramId`, `Rol`, `Tarif` | Ishlaydi. `@doyse/api/actions` — zod'siz yengil qism (Worker uchun) |
 | `packages/ui/` | Ranglar va shriftlar (tokenlar) | Keyin |
 | `packages/config/` | Umumiy `tsconfig` | Tayyor |
 
@@ -19,7 +19,7 @@ npm ci
 npx turbo run build test
 ```
 
-`build` saytni yig'adi (`python3 dizayn/platforma-v6/build_site.py`), `test` serversiz testlarni yurgizadi. To'liq darvoza (e2e bilan, lokal port kerak): `npm run test:gate -w @huquq/doyse`.
+`build` saytni yig'adi (`python3 dizayn/platforma-v6/build_site.py`), `test` serversiz testlarni yurgizadi. To'liq darvoza (e2e bilan, lokal port kerak): `npm run test:gate -w @doyse/doyse`.
 
 **Lokal test fayli.** To'liq darvoza `apps/doyse/.dev.vars` ga tayanadi (faqat lokal sinov qiymatlari, gitga kirmaydi). Yangi nusxada u bo'lmasa, Payme testlaridan 2 tasi yolg'on yiqiladi — eski repodan ko'chiring: `cp "…/DOYSE/AKTIV/_doyse_prod19/.dev.vars" apps/doyse/`.
 
@@ -36,9 +36,9 @@ npx turbo run build test
 
 - `dizayn/platforma-v6/build_site.py`: esbuild repo ildizidagi `node_modules` dan ham topiladi.
 - `test/gate.sh`: `GATE_UNIT=1` bo'lsa faqat serversiz testlar yuradi (CI uchun).
-- `package.json`: nom `@huquq/doyse`, `build`/`test` skriptlari, `@anthropic-ai/sdk` 0.133.0 bog'liqlik sifatida yozildi (eski repoda e'lon qilinmagan edi).
+- `package.json`: nom `@doyse/doyse`, `build`/`test` skriptlari, `@anthropic-ai/sdk` 0.133.0 bog'liqlik sifatida yozildi (eski repoda e'lon qilinmagan edi).
 
-- `src/sayt.mjs`: `APLUS_ACTIONS` va uzatiladigan maydonlar ro'yxati endi `@huquq/api/actions` dan olinadi (xatti-harakat o'zgarmagan).
+- `src/sayt.mjs`: `APLUS_ACTIONS` va uzatiladigan maydonlar ro'yxati endi `@doyse/api/actions` dan olinadi (xatti-harakat o'zgarmagan).
 
 Bu to'rt o'zgarishni `scripts/sinx-doyse.sh` avtomatik qayta qo'yadi: eski repodan oxirgi kodni olib keladi (`sh scripts/sinx-doyse.sh`). Manba kodi o'zgarib, joy topilmasa — to'xtaydi; A+ amallari ro'yxati manbada o'zgargan bo'lsa ham to'xtaydi (avval `packages/api` yangilanadi).
 

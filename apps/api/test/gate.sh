@@ -16,7 +16,7 @@ run dosye.unit.mjs node --import ./test/_cfstub.mjs test/dosye.unit.mjs   # 14.1
 run javob.unit.mjs node --import ./test/_cfstub.mjs test/javob.unit.mjs   # 14.11: to'g'ri javob bitta o'ringa yopishmasin
 run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14.11: Google ID token imzosi, aud, iss, muddat
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
-run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" dizayn/platforma-v6/*.js'
+run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 
 # monorepo CI: GATE_UNIT=1 — faqat serversiz testlar (port ochilmaydi)
 [ -z "$GATE_UNIT" ] || { [ "$bad" = 0 ] && echo "✅ Serversiz testlar o'tdi."; exit $bad; }

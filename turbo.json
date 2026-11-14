@@ -1,8 +1,13 @@
 {
   "$schema": "https://turbo.build/schema.json",
   "tasks": {
-    "build": { "dependsOn": ["^build"], "outputs": ["site/platforma.js", "site/platforma.css", "site/index.html", "site/doysecha.js", "site/oyin3core.js", "site/oyin3.css", "site/platforma.js.map", "site/fan/**", "site/sitemap.xml", ".next/**", "!.next/cache/**"] },
+    "build": {
+      "dependsOn": ["^build"],
+      "inputs": ["$TURBO_DEFAULT$", "../api/src/**", "../api/scripts/seo_sahifalar.mjs", "../../packages/ui/tokens.css"],
+      "outputs": ["site/platforma.js", "site/platforma.js.map", "site/platforma.css", "site/index.html", "site/doysecha.js", "site/oyin3core.js", "site/oyin3.css", "site/fan/**", "site/sitemap.xml", ".next/**", "!.next/cache/**"]
+    },
     "test": { "dependsOn": ["build"] },
+    "@doyse/server#test": { "dependsOn": ["@doyse/web#build"], "inputs": ["$TURBO_DEFAULT$", "../web/site/**", "../web/dizayn/platforma-v6/**"] },
     "lint": {}
   }
 }

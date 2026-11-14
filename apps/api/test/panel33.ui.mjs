@@ -5,7 +5,7 @@
 import fs from 'node:fs'; import { spawn } from 'node:child_process'; import { createHmac } from 'node:crypto';
 const PORT = process.argv[2] || '8787', BASE = 'http://127.0.0.1:' + PORT + '/api', O = 'http://127.0.0.1:' + (Number(PORT) + 1);   // O — site/ + /api proksi (test/devserver.mjs kabi)
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const OUT = decodeURIComponent(new URL('../dizayn/v33/c2/', import.meta.url).pathname); fs.mkdirSync(OUT, { recursive: true });
+const OUT = decodeURIComponent(new URL('../../web/dizayn/v33/c2/', import.meta.url).pathname); fs.mkdirSync(OUT, { recursive: true });
 const VARS = Object.fromEntries(fs.readFileSync(new URL('../.dev.vars', import.meta.url), 'utf8').split('\n').filter(l => /^\w+=/.test(l)).map(l => [l.split('=')[0], l.slice(l.indexOf('=') + 1).trim()]));
 let pass = 0; const fails = [], errs = [];
 const ok = (c, m, x) => c ? pass++ : fails.push(m + (x !== undefined ? ' :: ' + JSON.stringify(x).slice(0, 300) : ''));

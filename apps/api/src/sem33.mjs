@@ -11,7 +11,7 @@ import { contestNudge } from './center.mjs';
 //      DO alarm bilan (telefon ekrani o'chsa ham seminar davom etadi). Holat o'zgarishi — ADMIN_ROOM['ses.push'] orqali (ball qoidalari o'sha).
 //   4) Pult: javob bermaganlar, ilovadan chiqqanlar, «👀 Ustoz kuzatyapti», ovoz/musiqa; doska holati (faqat ko'rsatish);
 //      dars hisoboti (bot DM, panel), zaif mavzular xaritasi (mavzu × guruh), talabaga 1 bosishda maqtov/eslatma.
-import '../site/score.js';
+import '../../web/site/score.js';
 import { now, rnd, sha, strML, dayTK, cleanSid } from './util.mjs';
 import { QA, DQA, STAGES, MNOM, GROUPS, publicQuestion, mnomOf, TIME_X } from './game.mjs';
 import { gameIds, tasnifSets, shuf, rng } from './gameq.mjs';

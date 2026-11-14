@@ -14,7 +14,7 @@ import { rl } from './sayt4.mjs';
 import { obGet } from './onboard.mjs';
 import { fioUsed } from './fio.mjs';
 import { stokGet } from './stok.mjs';
-import { APLUS_ACTIONS, APLUS_FORWARD_KEYS } from '@huquq/api/actions';
+import { APLUS_ACTIONS, APLUS_FORWARD_KEYS } from '@doyse/api/actions';
 
 const MIN = 60e3, DAY = 864e5;
 const TYPES = ['quiz', 'tasnif', 'xotira'];

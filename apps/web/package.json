@@ -1,0 +1,14 @@
+{
+  "name": "@doyse/web",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "python3 dizayn/platforma-v6/build_site.py"
+  },
+  "dependencies": {
+    "@doyse/ui": "*"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

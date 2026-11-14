@@ -28,7 +28,7 @@ const ctx = {
   joinRoom: c => joined.push(c), toast() {}, yPrem() { calls.push({ a: 'prem' }); }, Telegram: { WebApp: { initData: 'user=1&hash=x' } }
 };
 ctx.window = ctx; vm.createContext(ctx);
-for (const f of ['site/oyin3core.js', 'site/o3mini.js']) vm.runInContext(readFileSync(new URL('../' + f, import.meta.url), 'utf8'), ctx);
+for (const f of ['../web/site/oyin3core.js', '../web/site/o3mini.js']) vm.runInContext(readFileSync(new URL('../' + f, import.meta.url), 'utf8'), ctx);
 const tick = () => new Promise(r => setTimeout(r, 5));
 const click = async (k, v = '') => { L.click({ target: { closest: () => ({ dataset: { [k]: v } }) } }); await tick(); };
 

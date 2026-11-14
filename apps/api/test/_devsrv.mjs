@@ -2,7 +2,7 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-const ROOT = decodeURIComponent(new URL('../site/', import.meta.url).pathname), API = 8790, PORT = 8791;
+const ROOT = decodeURIComponent(new URL('../../web/site/', import.meta.url).pathname), API = 8790, PORT = 8791;
 const MT = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.json': 'application/json', '.woff2': 'font/woff2', '.webmanifest': 'application/manifest+json' };
 http.createServer((req, res) => {
   if (req.url.startsWith('/sw.js')) { res.writeHead(404); res.end(); return; }   // namunada service worker kerak emas

@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import { createHmac } from 'node:crypto';
 import { execSync } from 'node:child_process';
 import { BANK1 } from '../src/data.mjs';
-import '../site/score.js';
+import '../../web/site/score.js';
 const BASE = 'http://127.0.0.1:8787/api';
 const VARS = Object.fromEntries(fs.readFileSync(new URL('../.dev.vars', import.meta.url), 'utf8').split('\n').filter(l => /^\w+=/.test(l)).map(l => [l.split('=')[0], l.slice(l.indexOf('=') + 1).trim()]));
 let pass = 0; const fails = [];

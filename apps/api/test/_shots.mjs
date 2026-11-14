@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import os from 'node:os';
 const D = JSON.parse(fs.readFileSync(new URL('./_demo.json', import.meta.url), 'utf8')), SITE = 'http://localhost:8791';
-const OUT = decodeURIComponent(new URL('../dizayn/yakuniy/', import.meta.url).pathname); fs.mkdirSync(OUT, { recursive: true });
+const OUT = decodeURIComponent(new URL('../../web/dizayn/yakuniy/', import.meta.url).pathname); fs.mkdirSync(OUT, { recursive: true });
 const CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const T = (s, x = '') => D.prem.replace('%S%', s + x), F = (s, x = '') => D.free.replace('%S%', s + x);
 const api = async o => (await fetch('http://127.0.0.1:8790/api', { method: 'POST', body: JSON.stringify(o), headers: { 'Content-Type': 'text/plain' } })).json();

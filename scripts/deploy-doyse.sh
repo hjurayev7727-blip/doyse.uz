@@ -6,7 +6,7 @@
 # Eski qoidalar saqlangan (DOYSE/CLAUDE.md 3-bo'lim): faqat main, toza papka, test darvozasi, oxirgi prodni o'z ichiga olgan commit.
 set -e
 cd "$(dirname "$0")/.."
-ROOT="$PWD"; APP="$ROOT/apps/doyse"; M="${1:-}"
+ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; M="${1:-}"
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
 ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
@@ -25,14 +25,14 @@ git log --oneline -1
 
 # sayt har deployda qayta yig'iladi (yig'ilgan fayllar gitda yo'q), keyin to'liq darvoza
 npx turbo run build test
-(cd "$APP" && sh test/gate.sh) || { echo "❌ Test darvozasi yiqildi — deploy qilinmaydi."; exit 1; }
+(cd "$API" && sh test/gate.sh) || { echo "❌ Test darvozasi yiqildi — deploy qilinmaydi."; exit 1; }
 toza "Build yoki testlar papkani o'zgartirdi — deploy qilinmaydi"
 if git ls-files | grep -E "(^|/)\.dev\.vars|(^|/)\.env|\.wshim|_demo\.json|cf_token|sinov\.env$"; then echo "❌ Maxfiy fayl gitda — deploy qilinmaydi."; exit 1; fi
 [ -z "$QURUQ" ] || { echo "✅ QURUQ: tekshiruvlar o'tdi, hech narsa chiqarilmadi."; exit 0; }
 
 T="$HOME/.config/doyse/cf_token"
 if [ -f "$T" ]; then export CLOUDFLARE_API_TOKEN="$(tr -d ' \r\n' < "$T")"; else echo "⚠️  Token yo'q ($T) — wrangler login ishlatiladi (1 soat)."; fi
-cd "$APP"
+cd "$API"
 
 if [ "$M" = sinov ]; then
   [ -f "$ROOT/scripts/sinov.env" ] || { echo "❌ scripts/sinov.env yo'q — docs/SINOV-MUHITI.md dagi bir martalik sozlashni bajaring."; exit 1; }
@@ -40,7 +40,7 @@ if [ "$M" = sinov ]; then
   python3 "$ROOT/scripts/sinov-config.py" wrangler.toml .wrangler.sinov.toml "$SINOV_D1_ID"
   ask "Sinov saytiga (sinov.doyse.uz) chiqaraymi? Prod o'zgarmaydi."
   wrangler deploy -c .wrangler.sinov.toml
-  wrangler pages deploy site --project-name dosye --branch sinov --commit-dirty=true
+  wrangler pages deploy "$WEB/site" --project-name dosye --branch sinov --commit-dirty=true
   git tag -f sinov HEAD
   echo "✅ Sinov tayyor: https://sinov.doyse.uz — bosib ko'ring, keyin: sh scripts/deploy-doyse.sh prod"
   exit 0
@@ -55,7 +55,7 @@ if [ -z "$ZAXIRASIZ" ]; then
 fi
 ask "Worker (server) va saytni PRODga (doyse.uz) chiqaraymi?"
 wrangler deploy
-wrangler pages deploy site --project-name dosye --branch main --commit-dirty=true
+wrangler pages deploy "$WEB/site" --project-name dosye --branch main --commit-dirty=true
 git tag -f prod HEAD
 echo "✅ Prod tayyor: https://doyse.uz ($(git rev-parse --short HEAD))"
 if git remote get-url origin > /dev/null 2>&1; then

@@ -1,5 +1,5 @@
 // 22.10 (QARORLAR-REJIM-DUEL): Swiss Duel — sof hisob (server kerak emas). node test/swiss.unit.mjs
-import '../site/score.js';
+import '../../web/site/score.js';
 const SC = globalThis.SEMSCORE;
 let pass = 0; const fails = [];
 const ok = (c, m, x) => c ? pass++ : fails.push(m + (x !== undefined ? ' :: ' + JSON.stringify(x).slice(0, 300) : ''));

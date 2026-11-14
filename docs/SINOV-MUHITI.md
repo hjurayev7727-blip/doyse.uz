@@ -36,7 +36,7 @@ Hammasi `apps/doyse` papkasidan, Cloudflare tokeni bilan.
 
 1. Repo'ni git'ga aylantirish (1-bosqichdan qolgan):
    ```bash
-   cd "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/huquq-ekotizim" && git init -b main && git add -A && git commit -q -m "Monorepo: skelet, DOYSE nusxasi, packages/api, deploy skriptlari" && git log --oneline -1
+   cd "/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/doyse.uz" && git init -b main && git add -A && git commit -q -m "Monorepo: skelet, DOYSE nusxasi, packages/api, deploy skriptlari" && git log --oneline -1
    ```
 2. Sinov bazasi — chiqqan `database_id` ni `scripts/sinov.env` ga yozing (`scripts/sinov.env.namuna` dan nusxa):
    ```bash

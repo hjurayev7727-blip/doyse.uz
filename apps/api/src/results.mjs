@@ -7,7 +7,7 @@
 //   SOYA maslahati, dalil sotib olish, eng yaxshi ishtirokchi, ilovadan chiqishlar (anti-cheat). Formula o'zgarsa — log dan qayta hisoblanadi.
 import { arenaOfFan } from './arena.mjs';
 import { onSeminarEnd } from './learn.mjs';
-import '../site/score.js';
+import '../../web/site/score.js';
 import { now, str } from './util.mjs';
 import { QA as Q, STAGES, isGroup, isMission, MNOM, mnomOf, TIME_X } from './game.mjs';
 export { MNOM };

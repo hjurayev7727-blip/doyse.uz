@@ -246,7 +246,7 @@ ok(to(S.a1[0], 'sendMessage', n0).some(x => /BAYT/.test(x.text) && /eng yaxshi j
 ok(!to(S.b1[0], 'sendMessage', n0).some(x => /diplom/i.test(x.text)), 'diplom: boshqa jamoaga yo‘q');
 const gc = to(-100105, 'sendMessage', n0).pop();
 ok(gc && /yakunlari — 105/.test(gc.text) && /BAYT/.test(gc.text) && /Xolmatov Farrux/.test(gc.text) && gc.reply_markup.inline_keyboard.length === 2, 'diplom: guruh chatiga', gc?.text);
-const page = fs.readFileSync(path.join(ROOT, 'site/diploma.html'), 'utf8');
+const page = fs.readFileSync(path.join(ROOT, '../web/site/diploma.html'), 'utf8');
 ok(/a:'dip\.get'/.test(page) && /@page\{size:A4 landscape/.test(page) && /window\.print/.test(page), 'site/diploma.html: dip.get + chop etish');
 
 // ================= 7. taklif musobaqasi =================
