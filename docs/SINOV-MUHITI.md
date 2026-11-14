@@ -13,7 +13,7 @@ sh scripts/deploy-doyse.sh prod    →  doyse.uz
 
 ## Sinov muhiti proddan nimasi bilan farq qiladi
 
-`scripts/sinov-config.py` prod sozlamasidan (`apps/doyse/wrangler.toml`) sinov sozlamasini har safar qayta yasaydi:
+`scripts/sinov-config.py` prod sozlamasidan (`apps/api/wrangler.toml`) sinov sozlamasini har safar qayta yasaydi:
 
 | Narsa | Prod | Sinov |
 |---|---|---|
@@ -32,7 +32,7 @@ Oqibati: sinov saytida Telegram orqali kirish ishlamaydi (bot kaliti yo'q). Goog
 
 ## Bir martalik sozlash (egasi bajaradi)
 
-Hammasi `apps/doyse` papkasidan, Cloudflare tokeni bilan.
+Hammasi `apps/api` papkasidan, Cloudflare tokeni bilan.
 
 1. Repo'ni git'ga aylantirish (1-bosqichdan qolgan):
    ```bash

@@ -6,10 +6,13 @@ Bu repo DOYSE va A+ loyihalarining umumiy uyi. Hozir 1-bosqich: DOYSE kodi nusxa
 
 | Papka | Nima | Holat |
 |---|---|---|
-| `apps/doyse/` | DOYSE: Worker API (`src/`), sayt (`site/`, manba `dizayn/platforma-v6/`), testlar (`test/`) | Nusxa, `.manba-commit` da qaysi commitdan olingani yozilgan |
-| `apps/aplus/` | A+ (Next.js, OpenNext, Cloudflare) | 4-bosqichda kiradi. Manba: `aplus-yagona`, branch `yagona-tizim` (prod shu) |
-| `packages/api/` | Umumiy zod sxemalar va TS turlar: DOYSE ↔ A+ kanali (`/api/doyse`) amallari, so'rov va `home` javobi; `TelegramId`, `Rol`, `Tarif` | Ishlaydi. `@doyse/api/actions` — zod'siz yengil qism (Worker uchun) |
-| `packages/ui/` | Ranglar va shriftlar (tokenlar) | Keyin |
+| `apps/api/` | DOYSE serveri: Worker (`src/`), baza sxemasi, testlar (`test/`), skriptlar | Eski repodan nusxa; `.manba-commit` da qaysi commitdan |
+| `apps/web/` | doyse.uz sayti: `site/` (chiqadigan fayllar), manba `dizayn/platforma-v6/` | Eski repodan nusxa |
+| `apps/telegram/` | Mini App (`mini.doyse.uz`) | Hali yo'q — hozir `apps/web/site/talaba.html` |
+| `apps/admin/` | Admin (`admin.doyse.uz`) | Hali yo'q — hozir sayt ichida (`#/admin`, `shtab.html`) |
+| `apps/aplus/` | A+ (Next.js, OpenNext, Cloudflare) | Keyin kiradi. Manba: `aplus-yagona`, branch `yagona-tizim` |
+| `packages/api/` | Umumiy zod sxemalar va TS turlar: DOYSE ↔ A+ kanali; `@doyse/api/actions` — zod'siz yengil qism (Worker uchun) | Ishlaydi |
+| `packages/ui/` | `tokens.css` — ranglar va shriftlarning yagona manbasi; sayt build shu yerdan o'qiydi | Ishlaydi |
 | `packages/config/` | Umumiy `tsconfig` | Tayyor |
 
 ## Ishga tushirish
@@ -19,9 +22,9 @@ npm ci
 npx turbo run build test
 ```
 
-`build` saytni yig'adi (`python3 dizayn/platforma-v6/build_site.py`), `test` serversiz testlarni yurgizadi. To'liq darvoza (e2e bilan, lokal port kerak): `npm run test:gate -w @doyse/doyse`.
+`build` saytni yig'adi (`python3 dizayn/platforma-v6/build_site.py`), `test` serversiz testlarni yurgizadi. To'liq darvoza (e2e bilan, lokal port kerak): `npm run test:gate -w @doyse/server`.
 
-**Lokal test fayli.** To'liq darvoza `apps/doyse/.dev.vars` ga tayanadi (faqat lokal sinov qiymatlari, gitga kirmaydi). Yangi nusxada u bo'lmasa, Payme testlaridan 2 tasi yolg'on yiqiladi — eski repodan ko'chiring: `cp "…/DOYSE/AKTIV/_doyse_prod19/.dev.vars" apps/doyse/`.
+**Lokal test fayli.** To'liq darvoza `apps/api/.dev.vars` ga tayanadi (faqat lokal sinov qiymatlari, gitga kirmaydi). Yangi nusxada u bo'lmasa, Payme testlaridan 2 tasi yolg'on yiqiladi — eski repodan ko'chiring: `cp "…/DOYSE/AKTIV/_doyse_prod19/.dev.vars" apps/api/`.
 
 ## Qoidalar
 
@@ -32,15 +35,17 @@ npx turbo run build test
 5. Ma'lumot shakli o'zgarsa — avval `packages/api`, keyin ilovalar.
 6. DOYSE ichki qoidalari: `DOYSE/CLAUDE.md` (API narxi, lokal test, kod uslubi).
 
-## Eski repodan farqlar (nusxada o'zgartirilgan 4 joy)
+## Eski repo bilan aloqa
 
-- `dizayn/platforma-v6/build_site.py`: esbuild repo ildizidagi `node_modules` dan ham topiladi.
-- `test/gate.sh`: `GATE_UNIT=1` bo'lsa faqat serversiz testlar yuradi (CI uchun).
-- `package.json`: nom `@doyse/doyse`, `build`/`test` skriptlari, `@anthropic-ai/sdk` 0.133.0 bog'liqlik sifatida yozildi (eski repoda e'lon qilinmagan edi).
+Prod hali eski repodan (`DOYSE/AKTIV/_doyse_prod19`) chiqariladi. `sh scripts/sinx-doyse.sh` oxirgi kodni olib keladi va monorepo tuzilmasiga keltiradi (`scripts/sinx-patch.py`):
 
-- `src/sayt.mjs`: `APLUS_ACTIONS` va uzatiladigan maydonlar ro'yxati endi `@doyse/api/actions` dan olinadi (xatti-harakat o'zgarmagan).
+- `site/` va `dizayn/` → `apps/web`, qolgani → `apps/api`;
+- `tokens.css` → `packages/ui`; build shu yerdan o'qiydi;
+- server va testlar saytdagi umumiy fayllarni (`score.js` va b.) `../../web/site/` orqali oladi;
+- SEO sahifalar generatori `apps/api` da ishlaydi va `apps/web/site/fan/` ga yozadi;
+- A+ amallari ro'yxati `@doyse/api/actions` dan; `GATE_UNIT=1` — faqat serversiz testlar.
 
-Bu to'rt o'zgarishni `scripts/sinx-doyse.sh` avtomatik qayta qo'yadi: eski repodan oxirgi kodni olib keladi (`sh scripts/sinx-doyse.sh`). Manba kodi o'zgarib, joy topilmasa — to'xtaydi; A+ amallari ro'yxati manbada o'zgargan bo'lsa ham to'xtaydi (avval `packages/api` yangilanadi).
+Manba kodi o'zgarib, biror joy topilmasa — skript to'xtaydi (jim o'tmaydi). `apps/api` va `apps/web` ichidagi fayllarni qo'lda tahrir qilmang: keyingi sinxronlash ustidan yozadi. O'zgarish eski repoda yoki `sinx-patch.py` da qilinadi — prod yangi repoga o'tguncha.
 
 To'liq reja: `EKOTIZIM/docs/MONOREPO-ARXITEKTURA.md`.
 
