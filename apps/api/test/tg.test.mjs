@@ -83,6 +83,10 @@ await say(T1, '/start t_' + r.code); ok(/Kod noto‘g‘ri/.test(lastText(T1)), 
 await say(T1, '/holat'); ok(/Botdagi talabalar: 3/.test(lastText(T1)), '/holat', lastText(T1));
 const nz = CALLS.length; await say(T1, '/zaxira'); ok(CALLS.slice(nz).some(c => c.method === 'sendDocument' && c.p.chat_id === T1), '/zaxira fayl');
 await say(U1, '/holat'); ok(!/Botdagi/.test(lastText(U1)), 'talaba /holat ololmaydi');
+// 15.11: /mini_sinov — mini.doyse.uz tugmasi faqat SAYT_ADMINS ga
+const kbUrl = chat => ((sent(chat).pop() || {}).reply_markup?.inline_keyboard || []).flat().map(b => b.web_app?.url).filter(Boolean);
+await say(T1, '/mini_sinov'); ok(kbUrl(T1).includes('https://mini.doyse.uz'), '/mini_sinov admin', kbUrl(T1));
+await say(U1, '/mini_sinov'); ok(!kbUrl(U1).includes('https://mini.doyse.uz'), 'talaba /mini_sinov ololmaydi', kbUrl(U1));
 // guruh chatini bog'lash
 await hook({ message: { message_id: 1, from: from(U1), chat: { id: -100500, type: 'supergroup', title: '105' }, text: '/bind 105' } });
 ok(/только|o‘qituvchi/.test((sent(-100500).pop() || {}).text || ''), 'talaba chat bog\'lay olmaydi');

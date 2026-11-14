@@ -19,6 +19,7 @@ sub(r'^database_id = "[0-9a-f-]{36}"$', f'database_id = "{d1}"')
 sub(r'^bucket_name = "doyse-video"$', 'bucket_name = "doyse-video-sinov"')
 sub(r'^crons = \[.*\]$', 'crons = []')
 sub(r'^APP_URL = .*$', 'APP_URL = "https://sinov.doyse.uz"\nEXTRA_ORIGIN = "https://sinov.doyse.uz"\nMUTE = "1"\nPAYME_TEST = "1"')
+t = re.sub(r'^MINI_URL = .*\n', '', t, flags=re.M)   # 15.11: sinov boti eskicha sinov.doyse.uz/talaba ni ochadi (mini.doyse.uz — prod)
 for k in ['PAYME_LIVE', 'HAMJAMIYAT_CHAT_ID', 'HUB_URL', 'HUB_ANON_KEY', 'APLUS_URL', 'APLUS_PAYME_URL', 'ILMIY_PAYME_URL']:
     sub(rf'^{k} = .*\n', '')
 assert 'doyse.uz' not in re.sub(r'#.*', '', t).replace('sinov.doyse.uz', '').replace('zone_name = "doyse.uz"', ''), 'sinov sozlamasida prod manzili qoldi'

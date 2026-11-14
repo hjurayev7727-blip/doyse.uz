@@ -2,7 +2,7 @@
 // Fan reestri (rang, belgi, holat), guruh → fan, talabaning har fandagi yozilishi (bitta Telegram — ko'p fan, har fanda o'z guruhi va profili).
 // Seriya/XP/reyting — har fanda alohida (har yozilishning o'z pk si), Premium — bitta obuna barcha fanlarga (premium.mjs: aka-uka pk lar).
 // kv: fanlar (reestr ustidan yozish), en_<tg> [{fan, gr, pk, name, ts}], pkt_<pk> tg (pk → Telegram).
-import { now } from './util.mjs';
+import { now, miniUrl } from './util.mjs';
 import { GROUPS, isGroup } from './game.mjs';
 import { groupCfg } from './group.mjs';
 import { teamOfPk } from './premium.mjs';
@@ -14,7 +14,7 @@ import { arenaOfGr, arenaOfFan, arenaReady } from './arena.mjs';
 import { arenaAutoSetup } from './dhn.mjs';
 import { enqueue } from './outbox.mjs';
 import { fioDone } from './fio.mjs';
-const appUrl = (env, q = '') => (env.APP_URL || 'https://doyse.uz') + '/talaba' + q;
+const appUrl = (env, q = '') => miniUrl(env, q);
 
 export const FAN_DEF = {
   jh: { n: 'Jinoyat huquqi', ic: '⚖', c: ['#F5B83D', '#C98300'], st: 'open', k: 2 },

@@ -1,6 +1,8 @@
 // Umumiy yordamchilar: vaqt, tasodifiy satr, xesh, matnni tozalash.
 
 export const now = () => Date.now();
+// 15.11: Telegram Mini App manzili (web_app tugmalari). MINI_URL bo'lmasa — eskicha doyse.uz/talaba; mini.doyse.uz ga o'tish = wrangler.toml da bitta qator.
+export const miniUrl = (env, q = '') => (env?.MINI_URL || (env?.APP_URL || 'https://doyse.uz') + '/talaba') + q;
 // Veb-hisob (Google bilan ochilgan, Telegramsiz): manfiy ID. 14.11 dan -(3e15+…); undan oldingilari -(1e12…2e12) — superguruh ID lari (-100…, ≥ -1,01e12) bilan to'qnashmaydigan qismi
 export const webTg = tg => { tg = Number(tg); return tg < -1e15 || (tg < -1.01e12 && tg > -2.01e12); };
 
