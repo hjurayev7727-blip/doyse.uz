@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // admin.doyse.uz — hali deploy qilinmagan. Domen va Cloudflare Access ilovasi egasi tomonidan ulanadi (docs/README.md).
+  "name": "doyse-admin",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-10-20",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // Sir bo'lmagan sozlamalar. Sirlar (SUPABASE_SECRET_KEY, DOYSE_ADMIN_KEY) — `wrangler secret put`.
+  "vars": {
+    "CF_ACCESS_TEAM_DOMAIN": "",
+    "CF_ACCESS_AUD": "",
+    "ADMIN_EMAILS": "",
+    "SAYT_ADMINS": "",
+    "DOYSE_API_URL": "https://doyse.uz",
+    "SUPABASE_URL": ""
+  }
+}
