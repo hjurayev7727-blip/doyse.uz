@@ -49,6 +49,8 @@ if [ "$M" = sinov ]; then
   . "$ROOT/scripts/sinov.env"
   python3 "$ROOT/scripts/sinov-config.py" wrangler.toml .wrangler.sinov.toml "$SINOV_D1_ID"
   ask "Sinov saytiga (sinov.doyse.uz) chiqaraymi? Prod o'zgarmaydi."
+  # 14.11 polli: sinov bazasi har chiqarishda prod nusxasi bilan yangilanadi (o'tkazib yuborish: MALUMOTSIZ=1)
+  [ -n "$MALUMOTSIZ" ] || sh "$ROOT/scripts/sinov-malumot.sh"
   wrangler deploy -c .wrangler.sinov.toml
   wrangler pages deploy "$WEB/site" --project-name dosye --branch sinov --commit-dirty=true
   git tag -f sinov HEAD

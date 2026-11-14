@@ -18,7 +18,7 @@ sh scripts/deploy-doyse.sh prod    →  doyse.uz
 | Narsa | Prod | Sinov |
 |---|---|---|
 | Server | `doyse-api` | `doyse-api-sinov` |
-| Baza | `doyse` | `doyse-sinov` (alohida, bo'sh) |
+| Baza | `doyse` | `doyse-sinov` — har sinov chiqarishda prodning to'liq nusxasi (`scripts/sinov-malumot.sh`, 14.11 polli) |
 | Video ombori | `doyse-video` | `doyse-video-sinov` |
 | Jadval bo'yicha vazifalar (cron) | 5 ta | yo'q |
 | Bot xabarlari | yuboradi | jim (`MUTE=1`, bot kaliti berilmaydi) |
@@ -74,3 +74,11 @@ Hammasi `apps/api` papkasidan, Cloudflare tokeni bilan.
 - Xato chiqqanda Telegram'ga avtomatik xabar.
 - Kalitlarning ortiqcha nusxalarini yig'ishtirish (o'chirish — egasi tasdig'i bilan).
 - GitHub'da yopiq repo yaratish va `origin` ulash.
+
+## Sinov ma'lumoti (14.11)
+
+`sh scripts/deploy-doyse.sh sinov` har safar sinov bazasini prodning to'liq nusxasi bilan almashtiradi (`scripts/sinov-malumot.sh`; o'tkazib yuborish: `MALUMOTSIZ=1`).
+
+- Manba: `EKOTIZIM/ZAXIRA` dagi 24 soatdan yangi zaxira; yo'q bo'lsa — prod eksporti (bir necha soniya prod bazasi javob bermaydi).
+- Himoya: maqsad bazasi `sinov.env` dagi ID ga mos va prod ID dan farqli bo'lmasa, Cloudflare'ga buyruq yuborilmasdan to'xtaydi (soxta `wrangler` bilan sinalgan).
+- Nusxada talabalar ma'lumoti ham bor — shuning uchun sinov faqat Access qulfi ortida, bot kaliti va cron yo'q, `MUTE=1`. Video (R2) ko'chirilmaydi.
