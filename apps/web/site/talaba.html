@@ -1545,7 +1545,7 @@ async function webLogin(r){
  const pk=async()=>{if(busy)return;if(Date.now()-r.t>5*60e3)return end('Vaqt tugadi — qayta bosing.');
   busy=1;let x;try{x=await api({a:'web.login.poll',code:r.code},8000,0,true)}catch(e){}busy=0;
   if(x&&x.token){clearInterval(WL_T);sv('wlm',null);webTok(x.token);location.reload()}
-  else if(x&&x.err)end('Kirish bekor qilindi yoki eskirdi — qayta bosing.')};
+  else if(x&&x.err&&x.err!=='slow')end('Kirish bekor qilindi yoki eskirdi — qayta bosing.')};   // 15.11: «slow» — bekor emas, kutish davom etadi
  WL_T=setInterval(pk,2000);pk()}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!webTok()){const w=ld('wlm',null);if(w&&$('wlBtn'))webLogin(w)}});   // Telegramdan qaytganda darhol tekshiradi
 async function tgBoot(){

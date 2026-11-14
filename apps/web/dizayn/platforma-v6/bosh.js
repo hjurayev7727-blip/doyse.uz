@@ -133,5 +133,5 @@ var _rt9=route;route=function(){document.documentElement.dataset.r=(location.has
  if(m)history.replaceState(null,'',location.pathname+location.hash);
  if(!code||sget('dy_web')||Date.now()-t0>10*60e3){if(!m)sset('dy_wl',null);return}
  var busy=0,iv=setInterval(go,2000);function go(){if(busy||SES)return;if(Date.now()-t0>10*60e3){clearInterval(iv);sset('dy_wl',null);return}busy=1;
-  api({a:'web.login.poll',code:code}).then(function(x){busy=0;if(x.token){clearInterval(iv);sset('dy_wl',null);SES=x.token;sset('dy_web',x.token);closeAll();boot(true)}else if(x.err){clearInterval(iv);sset('dy_wl',null)}})}
+  api({a:'web.login.poll',code:code}).then(function(x){busy=0;if(x.token){clearInterval(iv);sset('dy_wl',null);SES=x.token;sset('dy_web',x.token);closeAll();boot(true)}else if(x.err&&x.err!=='slow'){clearInterval(iv);sset('dy_wl',null)}})}
  go();['visibilitychange','focus','pageshow'].forEach(function(ev){(ev=='visibilitychange'?document:window).addEventListener(ev,function(){if(document.visibilityState!='hidden')go()})})})();
