@@ -54,7 +54,11 @@ const fans = await A({ a: 'web.fans', token: S1 }); ok(fans.ok && fans.my?.some(
 // 251–252: ro'yxatsiz kirish — Telegram sessiyasi + bir bosishda fan (web.join)
 { const SN = await login(9106, 'Yangi');
   { const f = await A({ a: 'web.fans', token: SN }); ok(f.noreg === 1 && !f.ob, 'ro‘yxatsiz: noreg, A+ da yo‘q — rol berilmaydi', f); }
-  { const f = await A({ a: 'web.fans', token: await login(9188, 'nik77') }); ok(f.noreg === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi', f); }
+  { const SP = await login(9188, 'nik77'), f = await A({ a: 'web.fans', token: SP }); ok(f.noreg === 1 && f.ob?.b === 'abt' && f.name === 'Aliyev Vali' && f.prem === 1, 'A+ foydalanuvchisi: so‘roqsiz Abituriyent, A+ ismi va obunasi', f);
+    // 14.11 (8-poll): Premium — arizasiz ustoz studiyasi; Premiumsiz — yo'q
+    ok((await A({ a: 'web.ust.prem', token: SN })).err === 'prem', 'Premiumsiz: studiya arizasiz ochilmaydi');
+    const p = await A({ a: 'web.ust.prem', token: SP }), m = await A({ a: 'web.ust.me', token: SP });
+    ok(p.ok === 1 && m.ust?.holat === 'ok' && m.ust.prem === 1 && m.ust.ochiq === 0 && m.ust.ism === 'Aliyev Vali' && m.lim?.cls === 2, 'Premium: bir bosishda ustoz, katalogda yo‘q, cheklov 2 sinf', m); }
   // 13.11: kunlik mukofot fansiz akkauntga ham — hamyon Telegram akkauntida, fanga yozilganda tanga saqlanadi
   const kg = await A({ a: 'web.kb.get', token: SN }); ok(kg.ok && kg.n === 1 && !kg.got && kg.bal === 50, 'kunlik mukofot: fansiz — 1-kun, 50 tanga', kg);
   const ko = await A({ a: 'web.kb.olish', token: SN }); ok(ko.ok && ko.add === 1 && ko.bal === 51, 'kunlik mukofot: olindi (+1)', ko);

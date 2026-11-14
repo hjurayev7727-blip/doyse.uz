@@ -86,7 +86,7 @@ const way = (a, v, c, ic, h, p) => `<button class="stu-card stu-hv stu-way" ${ac
 const mini = l => `<div class="stu-mini">${l.sg.map(s => `<i style="--c:var(--stu-${s.t});flex:${Math.max(1, minOf(s))}"></i>`).join('')}</div>`;
 const tagsOf = l => (l.tags || []).map(t => chip(esc(t), 'sm uni')).join('');
 const lastRun = l => (RUNS || []).find(r => r.les === l.id);   // RUNS — yangisi birinchi
-const back = `<a class="bk10" href="#/ustoz">${I(IC.back, 16)}Ustoz</a>`;
+const back = `<a class="bk10" href="#/ustoz">${I(IC.back, 16)}Studiya</a>`;
 function film(l) {
   const card = (s, i) => `<div class="stu-sg" draggable="true" data-i="${i}"><div class="stu-hd" style="--c:var(--stu-${s.t})">${I(IC[s.t], 17)}${TUR[s.t][0]}<button class="stu-x" ${act('del', i)} aria-label="Olib tashlash">×</button></div>
   <div class="stu-bd"><button class="stu-nm" ${act('sgedit', i)}>${esc(s.name)}</button>${s.t === 'sem' ? '<small>Quiz · Duel · Verdikt · 100 ball</small>' : s.t === 'nazorat' ? '<small>10 savol · baholanadi</small>' : `<div class="stu-cnt"><button ${act('n', `${i}|-1`)} aria-label="Kamaytirish">−</button><b>${s.n}</b><button ${act('n', `${i}|1`)} aria-label="Koʻpaytirish">+</button><span>${TUR[s.t][1]}</span></div>`}
@@ -363,4 +363,7 @@ V.ustoz = a => { const k = a?.[1];
 // tor ekranda sarlavhadagi rol tanlagich faqat faol rolni ko'rsatadi (studiya.css); faol rol bosilsa — qolganlari ochiladi
 document.addEventListener('click', e => { const a = e.target.closest('header.tb .nv4 .rb4.cur4'); if (!a || innerWidth > 520) return; const n = a.closest('.nv4'); if (n.classList.contains('stu-open')) return; e.preventDefault(); n.classList.add('stu-open'); }, true);
 document.addEventListener('click', e => { if (e.target.closest('[data-logout]')) { DR = null; RUNS = null; RM = {}; EF = null; SELL = null; } }, true);
+// 14.11 (8-poll): namuna rejimi (ustozk.js) — ustoz bo'lmaganga studiya namuna ma'lumot bilan chiziladi; holat shu blok ichida, shuning uchun ko'prik
+window.STU14 = { tpl: set => [fit(set, TPL.toliq()), TPL.maruza(), TPL.nazorat()], on: d => { DR = d.dr; RUNS = d.runs; RM = d.rm; },
+  off: d => { if (DR === d.dr) { DR = null; RUNS = null; RM = {}; SELL = null; } }, draw: (k, id) => (k === 'dars' && id ? editor(id) : k === 'xona' && id ? room(id) : home()) };
 }

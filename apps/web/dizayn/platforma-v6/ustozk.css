@@ -1,0 +1,13 @@
+/* 14.11 (8-poll): telefonda pastki panel, Ustoz studiyasining namuna rejimi (ustozk.js) */
+.bb14{display:none}
+@media(max-width:640px){
+ html:root body header.tb .nav8.nv4.nv4{display:none!important}
+ .bb14{position:fixed;left:0;right:0;bottom:0;z-index:80;display:flex;padding:6px 4px calc(6px + env(safe-area-inset-bottom));background:var(--c-bg);border-top:1px solid var(--c-line)}
+ .bb14 a{flex:1;min-width:0;display:grid;justify-items:center;align-content:center;gap:2px;min-height:48px;border-radius:12px;color:var(--c-muted);text-decoration:none;font:600 10.5px/1.2 var(--sans)}
+ .bb14 a.on14{color:var(--c-text);font-weight:800}.bb14 a.on14 svg{color:var(--s3y,#F5B400)}
+ body.nobb14 .bb14{display:none}
+ body:not(.nobb14){padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+ body:not(.nobb14) .ck4{bottom:calc(72px + env(safe-area-inset-bottom))}
+}
+.dmb14{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px;padding:14px 18px;border-radius:16px;border:1px dashed var(--s3y,#F5B400);background:var(--c-surface)}
+.dmb14 p{margin:0;flex:1;min-width:240px;color:var(--c-muted)}.dmb14 p b{color:var(--c-text)}.dmb14>span{display:flex;gap:8px;flex-wrap:wrap}

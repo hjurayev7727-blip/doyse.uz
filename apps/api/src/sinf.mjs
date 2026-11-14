@@ -9,7 +9,7 @@ import { getUser } from './tg.mjs';
 import { now, rnd } from './util.mjs';
 import { rl } from './sayt4.mjs';
 import { gameMeta, kvRange, parse, ugPremium } from './sayt3.mjs';
-import { tchNotify } from './tg.mjs';
+import { tchNotify, notifyTeachers } from './tg.mjs';
 import { planOf } from './premium.mjs';
 import { pulOf, pulList, pulPay, VIP } from './ustpul.mjs';
 import { fioNeed, nameOfTg } from './fio.mjs';
@@ -24,7 +24,7 @@ const ustOk = u => u && u.holat === 'ok';
 
 export async function ustAdd(S, tg, r) {   // admin tasdig'i yoki Premium — ochiq platforma ustozi
   const old = await S.get('ust_' + tg);
-  const u = { tg, ism: str(r.name, 60), ish: str(r.ish, 120), ijt: ijtClean(r.ijt), ochiq: old?.ochiq ?? 1, holat: 'ok', vip_until: old?.vip_until || 0, kod: old?.kod || rnd(6, ABC), ts: old?.ts || now(), ...(r.premOnly ? { prem: 1 } : {}) };   // prem — admin tasdig'isiz, Premium hisobiga ochilgan (Premium tugasa — 'kut')
+  const u = { tg, ism: str(r.name, 60), ish: str(r.ish, 120), ijt: ijtClean(r.ijt), ochiq: old?.ochiq ?? r.ochiq ?? 1, holat: 'ok', vip_until: old?.vip_until || 0, kod: old?.kod || rnd(6, ABC), ts: old?.ts || now(), ...(r.premOnly ? { prem: 1 } : {}) };   // prem — admin tasdig'isiz, Premium hisobiga ochilgan (Premium tugasa — 'kut')
   await S.set('ust_' + tg, u); await S.set('ustk_' + u.kod, tg); await S.del('tq_' + tg);
   return u;
 }
@@ -174,6 +174,17 @@ Object.assign(PUBLIC_SINF, {
     if (await S.get('ust_' + s.tg)) return { ok: 1 };
     const u = await getUser(S, s.tg); if (!u || !['t', 'w'].includes(u.r) || u.st !== 'ok') return { err: 'noust' };
     await ustAdd(S, s.tg, { name: (u.name !== 'Shtab' && u.name) || s.name, ish: '', ijt: [] }); return { ok: 1 };   // «Shtab» — bot admin akkauntiga yozgan texnik nom, ism emas
+  },
+  // 14.11 (8-poll): Premium — arizasiz, bir bosishda ustoz studiyasi (cheklov bepul ustoz bilan bir xil: LIM). Premium tugasa — 'kut' (web.ust.me)
+  async 'web.ust.prem'(S, b) {
+    const s = await who(S, b.token); if (!s) return { err: 'auth' };
+    if (await S.get('ust_' + s.tg)) return { ok: 1 };
+    if (!(await ugPremium(S, s.tg))) return { err: 'prem' };
+    if (!(await rl(S, 'up:' + s.tg, 5, 86400))) return { err: 'slow' };
+    const name = await nameOfTg(S, s.tg, s.name);
+    await ustAdd(S, s.tg, { name, ish: '', ijt: [], premOnly: 1, ochiq: 0 });   // ochiq: 0 — ustozlar katalogiga o'zi yoqmaguncha chiqmaydi
+    await notifyTeachers(S, 'tAlert', { w: 'Ustoz', m: `⭐ Premium ustoz (arizasiz) qo‘shildi: ${name}` });
+    return { ok: 1 };
   },
   async 'web.ust.list'(S) {   // loginsiz va og'ir (har ustoz + sinflari + a'zolari) — 5 daqiqa keshlanadi; ustoz/sinf o'zgarsa tozalanadi
     const K = await S.get(UCAT); if (K && now() - K.ts < 300e3) return { ok: 1, list: K.list };

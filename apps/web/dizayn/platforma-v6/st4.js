@@ -3,12 +3,12 @@
    footer — bir qator, cookie rozilik paneli. Oldingi qatlamlar o'zgarmaydi; bu fayl oxirida turadi. ---------- */
 
 /* ---------- 1. HEADER: 4 rol = 4 bo'lim ---------- */
-const RL4=[['abt','Abituriyent','#/abituriyent'],['tal','Talaba','#/talaba'],['ust','Ustoz','#/ustoz'],['eks','Ekspert','#/ekspert']];
+const RL4=[['abt','Sertifikat','#/abituriyent'],['tal','Fanlar','#/talaba'],['eks','Kurslar','#/ekspert'],['ust','Studiya','#/ustoz']];   // 14.11: bo'lim nomlari — «kim» emas, «nima»; manzillar o'zgarmaydi
 // qaysi sahifa qaysi rolga tegishli — tepada o'sha shisha yonib turadi
 const RLMAP4={abituriyent:'abt',aplus:'abt',talaba:'tal',doyse:'tal',kashf:'tal',kazus:'tal',video:'tal',konspekt:'tal',sim:'tal',yozma:'tal',darslar:'tal',o:'tal',
  ustoz:'ust',sinf:'ust',creator:'ust',yarat:'ust',metodika:'ust',pult:'ust',ekspert:'eks',kurs:'eks',akademiya:'eks'};
 const rlNow4=()=>RLMAP4[location.hash.replace(/^#\/?/,'').split('/')[0]]||'';
-const nav4=()=>{const c=rlNow4();return RL4.map(([k,n,u])=>`<a class="rb4${k===c?' cur4':''}" href="${u}" data-rol3="${k}"${k===c?' aria-current="page"':''}>${n}</a>`).join('')};
+const nav4=()=>{const c=rlNow4(),h=/^#?\/?$/.test(location.hash);return `<a class="rb4${h?' cur4':''}" href="#/"${h?' aria-current="page"':''}>Bosh</a>`+RL4.map(([k,n,u])=>`<a class="rb4${k===c?' cur4':''}" href="${u}" data-rol3="${k}"${k===c?' aria-current="page"':''}>${n}</a>`).join('')};
 function navPaint4(){const n=document.querySelector('header.tb .nav8');if(n){n.classList.add('nv4');n.innerHTML=nav4()}}
 const _sh4=shell;shell=()=>{_sh4();navPaint4();for(const x of document.querySelectorAll('[data-kod2],.srch8'))x.remove()};
 addEventListener('hashchange',navPaint4);
@@ -85,8 +85,8 @@ hero3=()=>{const N=STATS.n||{};
 steps3=()=>{const dz=TP.filter(t=>OPENF.indexOf(t.fan)>=0),mq=dz.reduce((a,t)=>a+t.games.length,0);
  const S=[['01','Vaziyatni o‘qing',`${dz.length} ta doyse`],['02','Javob bering',`${mq} ta mashq`],['03','O‘zingizni sinang','Natija oxirida']];
  return `<section class="sc3">${sh3('Qanday ishlaydi','Har doyse — 3 qadam')}<div class="st3g">${S.map(([n,h,s])=>`<div class="sx3 rv2"><i>${n}</i><h3>${h}</h3><small>${s}</small></div>`).join('')}</div></section>`};
-path3=()=>{const P=[['abt','Abituriyent','#/abituriyent'],['tal','Talaba','#/talaba'],['ust','Ustoz','#/ustoz'],['eks','Ekspert','#/ekspert']];
- return `<section class="sc3">${sh3('Siz kimsiz?','4 rol, 1 profilda','Tepadagi tugmalar bilan istalgan payt almashtirasiz.')}<ol class="pt3 pt4">${P.map(([r,h,u],i)=>`<li class="rv2"><a href="${u}" data-rol3="${r}"><i>${i+1}</i><b>${h}</b></a></li>`).join('')}</ol></section>`};
+path3=()=>{const P=RL4;
+ return `<section class="sc3">${sh3('Bo‘limlar','4 bo‘lim, 1 profilda','Tepadagi menyu bilan istalgan payt almashtirasiz.')}<ol class="pt3 pt4">${P.map(([r,h,u],i)=>`<li class="rv2"><a href="${u}" data-rol3="${r}"><i>${i+1}</i><b>${h}</b></a></li>`).join('')}</ol></section>`};
 free3=()=>`<section class="sc3 fr3"><div class="fx3 rv2">${sh3('Ro‘yxatsiz sinang','3 daqiqada 1 kazus yeching','Javobni tanlang. Adashsangiz, Doysecha ishora beradi, siz yana urinasiz.')}<ul class="ck3"><li>${ic2(I3.ok,15)}Har kazusning 1 daqiqalik qisqasi</li><li>${ic2(I3.ok,15)}Har video ma’ruzaning boshi</li><li>${ic2(I3.ok,15)}Mashqlarning bir qismi va duel</li></ul>${bt3('#/kazus','Kazuslar','g')}</div><div class="rv2">${caseHtml()}</div></section>`;
 const FT4=[['Kazuslar',I3.case,'Fakt, masala, yechim, qoida. Har birida seminar savollari.','#/kazus'],['Video ma’ruzalar',I3.vid,'Ma’ruza xaritasi: kerakli bobga 1 bosishda.','#/video'],
  ['Notes',I3.doc,'Mavzuning qoidasi, misoli va imtihonda qanday so‘ralishi.','#/konspekt'],['Mashqlar',I3.mq,'11 format, aralash rejim, xatolar tahlili.','#/kashf'],

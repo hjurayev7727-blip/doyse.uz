@@ -73,7 +73,7 @@ function shell10(){const v=$('vw'),e=v?.firstElementChild,h=location.hash,off=/^
  if(e.classList.contains('rp4')){e.classList.add('p10');e.querySelector(':scope>.rh4')?.classList.add('tp10')}
  else if(e.classList.contains('v3')||e.classList.contains('v2'))e.classList.add('g10')}
 /* Orqaga: tablar va kicker olib tashlangach ichki sahifada qaytish yo'li — o'z rol bo'limiga; rol noma'lum yoki chuqur sahifada brauzer tarixi bo'yicha */
-const BK10={abt:['#/abituriyent','Abituriyent'],tal:['#/talaba','Talaba'],ust:['#/ustoz','Ustoz'],eks:['#/ekspert','Ekspert']};
+const BK10={abt:['#/abituriyent','Sertifikat'],tal:['#/talaba','Fanlar'],ust:['#/ustoz','Studiya'],eks:['#/ekspert','Kurslar']};
 function back10(){const v=$('vw'),e=v?.firstElementChild,S=location.hash.replace(/^#\/?/,'').split('/').filter(Boolean),k=S[0];
  if(!e||!k||FS10.test(location.hash)||e.querySelector('.bk10,.bc3')||((S.length===1||k==='talaba')&&/^(abituriyent|talaba|ustoz|ekspert|profil|akademiya|kurs)$/.test(k)))return;   // talaba tablari — orqaga tugmasiz
  const r=BK10[RLMAP4[k]],up=S.length>1&&V[k]&&!/^(aplus|ustoz)$/.test(k)?[`#/${k}`,'Orqaga']:S.length>2?null:r;
