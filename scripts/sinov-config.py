@@ -1,4 +1,4 @@
-"""apps/doyse/wrangler.toml dan sinov muhiti sozlamasini yasaydi (alohida fayl saqlanmaydi — prod sozlamasidan orqada qolmasin).
+"""apps/api/wrangler.toml dan sinov muhiti sozlamasini yasaydi (alohida fayl saqlanmaydi — prod sozlamasidan orqada qolmasin).
 Sinov: o'z bazasi va video ombori, cron yo'q, bot jim (MUTE), to'lov sinov rejimida, A+ va umumiy profil bazasiga ulanmaydi."""
 import pathlib, re, sys
 

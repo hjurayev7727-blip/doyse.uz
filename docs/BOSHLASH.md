@@ -31,7 +31,7 @@ npx turbo run build test
 1. **Yig'ilgan fayllar gitga kirmaydi.** `site/platforma.js`, `platforma.css`, `index.html`, `doysecha.js`, `oyin3core.js`, `oyin3.css`, `platforma.js.map`, `site/fan/` — `.gitignore` da. Ularni qo'lda tahrir qilmang: manba `dizayn/platforma-v6/*.js`, keyin build.
 2. **Kalitlar gitga kirmaydi.** `.dev.vars`, `.env*` — faqat lokal va Cloudflare secrets. Kodga token yozmang.
 3. **Prodga faqat egasi chiqaradi.** Dasturchi branch ochadi, taklif (pull request) yuboradi; avtomatik tekshiruv va egasining tasdig'idan keyin qo'shiladi.
-4. **Deploy: `scripts/deploy-doyse.sh sinov|prod`** — tartibi `docs/SINOV-MUHITI.md` da. Prod hali eski repodan chiqariladi; `apps/doyse/deploy.sh` bu yerda ishlatilmaydi.
+4. **Deploy: `scripts/deploy-doyse.sh sinov|prod`** — tartibi `docs/SINOV-MUHITI.md` da. Prod hali eski repodan chiqariladi; `apps/api/deploy.sh` bu yerda ishlatilmaydi.
 5. Ma'lumot shakli o'zgarsa — avval `packages/api`, keyin ilovalar.
 6. DOYSE ichki qoidalari: `DOYSE/CLAUDE.md` (API narxi, lokal test, kod uslubi).
 
