@@ -3,7 +3,7 @@
 // Guruh «bepul» deb belgilansa (cfg.free === true; standart — pullik) guruhning hamma talabasi premium.
 // To'lov: sayt — Click / Payme / qo'lda (o'qituvchi tasdiqlaydi); Telegram Mini App — faqat Telegram Stars (Telegram qoidasi).
 // Muhit: PAYME_MERCHANT_ID, CLICK_SERVICE_ID, CLICK_MERCHANT_ID (vars); PAYME_KEY, CLICK_SECRET (secrets); PAYME_TEST=1 — sinov kassasi.
-import { now, rnd, str, rateOk } from './util.mjs';
+import { now, rnd, str, rateOk, miniUrl } from './util.mjs';
 import { Q, STAGES, isGroup, isMission, localize, langOf , GROUPS } from './game.mjs';
 import { groupCfg, pinCheck, progKeyOf } from './group.mjs';
 import { stokGet } from './stok.mjs';
@@ -701,7 +701,7 @@ export const ADMIN_PREMIUM = {
 export async function freeEndRemind(S) {
   const env = S.env || {}; if (!env.BOT_TOKEN) return [];
   const { capTake } = await import('./engage.mjs'), { enqueue } = await import('./outbox.mjs');
-  const out = [], url = (env.APP_URL || 'https://doyse.uz') + '/talaba?prem=1';
+  const out = [], url = miniUrl(env, '?prem=1');
   for (const g of GROUPS) {
     const c = await groupCfg(S, g), fu = Number(c.freeUntil) || 0, left = fu - now();
     if (!fu || left <= 0 || left > 2.5 * 864e5 || c.free === true) continue;

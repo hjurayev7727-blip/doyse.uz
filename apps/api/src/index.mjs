@@ -17,7 +17,7 @@
  */
 import { PURGE_CRON, purgeDhn, dhnPostOnce, KICK_CRON, kickJob, warnOnce, deleteOnce, annOnce } from './tgmsg.mjs';
 import { Store } from './store.mjs';
-import { rateOk } from './util.mjs';
+import { rateOk, miniUrl } from './util.mjs';
 import { authOf, PUBLIC_AUTH, ADMIN_AUTH } from './auth.mjs';
 import { teacherCall } from './scope.mjs';
 import { announceV20 } from './announce.mjs';
@@ -238,7 +238,7 @@ const app = {
         // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «DOYSE» (rolga qarab panel yoki talaba ilovasi) — bir marta
         try { if (env.BOT_TOKEN && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'mb_v22'").first())) {
           const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
-          for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: (env.APP_URL || 'https://doyse.uz') + '/talaba' } } }).catch(() => {});
+          for (const u of results) await tgApi(env, 'setChatMenuButton', { chat_id: u.tg, menu_button: { type: 'web_app', text: 'DOYSE', web_app: { url: miniUrl(env) } } }).catch(() => {});
           await S.set('mb_v22', { t: Date.now(), n: results.length });
         } } catch (e) { console.error('mb_v22', e?.stack || e); }
         // v20 (06.10): 101 va 102 guruhlari (seminarchi ustoz uchun) — bir martalik; standart 5 jamoa, ro'yxatsiz

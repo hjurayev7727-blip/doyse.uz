@@ -26,7 +26,7 @@
 import { simKey, canonName, translit } from './names.mjs';
 import { QA as Q, GROUPS, isGroup, MNOM, TIME_X } from './game.mjs';
 import { groupCfg, resolveTeam } from './group.mjs';
-import { now, dayTK } from './util.mjs';
+import { now, dayTK, miniUrl } from './util.mjs';
 import { enqueue } from './outbox.mjs';
 import { capTake } from './engage.mjs';
 import { contentGr, grMems, grSql, memCond, legacyName } from './mem.mjs';
@@ -467,7 +467,7 @@ export async function inactiveWeekly(S, { force = false } = {}) {
   if (!force) { const r = await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('inact_sent_' + mon, String(now())).run(); if (!r.meta.changes) return { ok: 1, dup: 1 }; }
   const { results: teachers } = await S.db.prepare("SELECT tg, lang FROM tg_user WHERE r = 't' AND blocked = 0").all();
   const rooms = await roomGroups(S), items = [], rep = {};
-  const app = (S.env.APP_URL || 'https://doyse.uz') + '/talaba?hub=daily';
+  const app = miniUrl(S.env, '?hub=daily');
   for (const g of GROUPS) {
     const R = await groupActivity(S, g, { rooms }), list = inactiveOf(R);
     rep[g] = list.length;

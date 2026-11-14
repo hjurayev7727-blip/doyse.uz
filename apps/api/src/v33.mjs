@@ -13,7 +13,7 @@
 //   ser3_<pk> serial {st — boshlangan kun raqami, d{qism: to'g'ri}}; 13.10: JH — ser4_<pk> (NurPay serial; eski ser3_ arxivda qoladi)
 //   sim_<pk>  simulyator sessiyasi; simr_<pk> oxirgi natija; simw_<hafta>_<pk> bepul haftalik belgi
 //   ji3_<pk> / jc3_<kod> — juft taklif kodi; jr3_<pk> {id, w}; jp3_<id> {a, b, ts, d{kun: bitlar}}  (sr_/pa_ prefikslari band — series.mjs, tg callback)
-import { now, dayTK, rnd, rateOk } from './util.mjs';
+import { now, dayTK, rnd, rateOk, miniUrl } from './util.mjs';
 import { fmtSrc } from './manba.mjs';
 import { KB, kbStep } from './kb.mjs';
 import { rng, shuf, seenOrder, seenAdd } from './gameq.mjs';
@@ -194,7 +194,7 @@ async function pairMark(S, pk, bit, day) {
   const keys = Object.keys(p.d).sort(); if (keys.length > PAIR_DAYS) for (const x of keys.slice(0, keys.length - PAIR_DAYS)) delete p.d[x];
   await S.set(k, p); return p;
 }
-const appUrl = (env, q = '') => (env.APP_URL || 'https://doyse.uz') + '/talaba' + q;
+const appUrl = (env, q = '') => miniUrl(env, q);
 async function pairNotify(S, w, p, t) {
   const other = p.a === w.pk ? p.b : p.a, m = p.d?.[dayTK(t)] || 0, otherDone = p.a === w.pk ? (m & 2) : (m & 1);
   if (otherDone) return 0;

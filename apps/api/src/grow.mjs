@@ -4,7 +4,7 @@
 // Har soatlik cron (growHourly) chaqiradi; xabarlar faqat 08:00–22:00 (Toshkent) oralig'ida yuboriladi.
 import { capTake } from './engage.mjs';
 const marked = async (S, k) => !!(await S.db.prepare('SELECT 1 FROM kv WHERE k = ?').bind(k).first());   // v32: yuborilganmi — limitni behuda olmaslik uchun
-import { now, dayTK } from './util.mjs';
+import { now, dayTK, miniUrl } from './util.mjs';
 import { t } from './i18n.mjs';
 import { learner } from './tg.mjs';
 import { enqueue } from './outbox.mjs';
@@ -14,7 +14,7 @@ import { tgApi } from './outbox.mjs';
 import { planOf, premiumOf, priceFor, manualText, manualOrder, fmtSum, OFFER_PRICE, OFFER_MS, offerOf, offerGive, salePrice, orderGet, orderPaid, orderCancel, planChoice, planPick, ttx, teamPrice, GRACE_DAYS, EARLY_BONUS, PAID_SRC, paymeOn, starsOn, onlineOrder } from './premium.mjs';
 
 const DAY = 864e5, HOUR = 3600e3;
-const appUrl = env => (env.APP_URL || 'https://doyse.uz') + '/talaba?prem=1';
+const appUrl = env => miniUrl(env, '?prem=1');
 const first = n => String(n || '').trim().split(/\s+/)[1] || String(n || '').trim().split(/\s+/)[0] || '';
 const msg = (chat, text, kb) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...(kb ? { reply_markup: kb } : {}) } });
 export const quietNow = (ts = now()) => { const h = new Date(ts + 5 * HOUR).getUTCHours(); return h < 8 || h >= 22; };
@@ -187,7 +187,7 @@ async function camp1018(S, env, n, plan, out, test) {
   for (const x of B) {
     if (!(await mark(S, 'gn_miss_' + CAMP_DAY + '_' + x.pk)) || !(await capTake(S, x.tg, 'imp'))) continue;
     await mark(S, 'wb3_' + wk + '_' + x.pk);
-    out.push(msg(x.tg, t(x.lang, 'campMiss', { n: first(x.name) }), { inline_keyboard: [[{ text: t(x.lang, 'btnSolve'), callback_data: 'sm_mix' }], [{ text: t(x.lang, 'btnContest'), web_app: { url: (env.APP_URL || 'https://doyse.uz') + '/talaba?hub=contest' } }]] })); r.miss++;
+    out.push(msg(x.tg, t(x.lang, 'campMiss', { n: first(x.name) }), { inline_keyboard: [[{ text: t(x.lang, 'btnSolve'), callback_data: 'sm_mix' }], [{ text: t(x.lang, 'btnContest'), web_app: { url: miniUrl(env, '?hub=contest') } }]] })); r.miss++;
   }
   return r;
 }

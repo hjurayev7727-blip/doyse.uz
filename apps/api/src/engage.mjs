@@ -4,7 +4,7 @@
 //  • kechki 20:00 «streak xavf ostida», qaytarish (ro'yxat tugatilmagan, 3 va 7 kun faolsiz), A+ Huquq (sesh/juma)
 //  • referal (ikkalasiga +3 kun), xabar limiti (kuniga 3 ta; seminar/to'lov/muhim xabarlar bundan tashqari)
 import { fmtSrc } from './manba.mjs';
-import { now, dayTK, str } from './util.mjs';
+import { now, dayTK, str, miniUrl } from './util.mjs';
 import { tgApi, enqueue, chatFix, blockVal } from './outbox.mjs';
 import { QZ as QZ0 } from './quiz_data.mjs';
 import { DQ } from './darslik_data.mjs';
@@ -23,7 +23,7 @@ export const tkHour = (ts = now()) => new Date(ts + 5 * HOUR).getUTCHours();
 export const tkDow = (ts = now()) => new Date(ts + 5 * HOUR).getUTCDay();          // 0 = yakshanba
 export const quiet = (ts = now()) => { const h = tkHour(ts); return h < 8 || h >= 22; };
 const FREE_QUIZ = 3, CAP = 2, STREAK_N = 10;   // v16 (05.10): talabaga kuniga ko'pi bilan 2 xabar (bloklashlar ko'paygani uchun)
-const appUrl = (env, q = '') => (env.APP_URL || 'https://doyse.uz') + '/talaba' + q;
+const appUrl = (env, q = '') => miniUrl(env, q);
 export const botName = env => env.BOT_USERNAME || 'doyse_uz_bot';
 
 // ---------- matnlar (uz/ru/en) ----------

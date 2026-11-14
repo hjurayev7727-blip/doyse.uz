@@ -6,7 +6,7 @@
 import { DHN_CHAT_ID, isTechMsg, logDhnMsg, sendDhn } from './tgmsg.mjs';
 import { hubLater, hubResolve } from './people.mjs';
 import { arenaOfGr, isArenaGr } from './arena.mjs';
-import { now, sha, rnd, str, strML, studentName, cleanName, rateOk, dayTK } from './util.mjs';
+import { now, sha, rnd, str, strML, studentName, cleanName, rateOk, dayTK, miniUrl } from './util.mjs';
 import { ustAdd } from './sinf.mjs';
 import { GROUPS, isGroup, isMission, MNOM, loadGroups } from './game.mjs';
 import { hamId, forMe, hamMention, hamJoin } from './hamjamiyat.mjs';   // 08.10: Hamjamiyat guruhi
@@ -34,7 +34,7 @@ const OPTS = ['live', 'res', 'liga', 'mis', 'quiz', 'rem', 'promo'];
 const OPT0 = { live: 1, res: 1, liga: 1, mis: 1, quiz: 1, rem: 1, promo: 1 };
 const optOf = u => { try { return { ...OPT0, ...JSON.parse(u.opt || '{}') }; } catch { return { ...OPT0 }; } };
 const tmpOf = u => { try { return JSON.parse(u.tmp || '{}') || {}; } catch { return {}; } };
-const appUrl = (env, room) => (env.APP_URL || 'https://doyse.uz') + '/talaba' + (room ? '?room=' + room : '');
+const appUrl = (env, room) => miniUrl(env, room ? '?room=' + room : '');
 const mname = (mid, L = 'uz') => mnomOf(mid, L);
 
 // 10.11 (poll): ustoz/admin ham o'quvchi — mashq, seriya, Premium; rol o'zgarmaydi ('w' — kiritilmaydi)
@@ -194,6 +194,9 @@ async function onPrivate(S, env, m) {
       if (!siteAdmin(S, tg, u)) return say(env, chat, '⛔ Bu amal faqat admin uchun.', teacherKb(env, L));
       return text === '/holat' ? say(env, chat, await statusText(S), teacherKb(env, L)) : sendBackup(S, env, chat);
     }
+    // 15.11: yangi Mini App (mini.doyse.uz) ni hammaga ulashdan oldin faqat egasi sinab ko'radi; boshqalar uchun buyruq yo'qdek (pastga o'tadi)
+    if (/^\/mini_sinov(@\w+)?$/.test(text) && siteAdmin(S, tg, u))
+      return say(env, chat, '🧪 <b>Yangi Mini App sinovi</b>\nFaqat sizga ko‘rinadi. Boshqalar hali eski manzilda (' + escHtml(miniUrl(env)) + ').', { inline_keyboard: [[{ text: '📱 mini.doyse.uz', web_app: { url: env.MINI_SINOV_URL || 'https://mini.doyse.uz' } }]] });
     if (u.st === 'ok' && (text === T_SEM || /^\/seminar(@\w+)?$/.test(text))) return tSeminarCmd(S, u, chat);
     if (u.st === 'ok' && (text === T_INV || /^\/taklif(@\w+)?$/.test(text))) return inviteCmd(S, u, chat);   // 06.10
     if (u.st === 'ok' && (text === T_HLP || /^\/yoriqnoma(@\w+)?$/.test(text))) return say(env, chat, T_GUIDE, teacherKb(env, L));

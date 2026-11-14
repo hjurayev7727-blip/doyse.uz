@@ -1,7 +1,7 @@
 // v11: Mini App «Mashg'ulot markazi» API'lari (center.mjs; hub.mjs — RoomHub, boshqa fayl!) — kunlik ish, statistika/unvon/nishonlar, reyting, imtihon rejimi,
 // JK kartochkalari, sertifikat, haftalik musobaqa, jonli duel, referal havolasi.
 import { fmtSrc } from './manba.mjs';
-import { now, rnd, str, dayTK, rateOk } from './util.mjs';
+import { now, rnd, str, dayTK, rateOk, miniUrl } from './util.mjs';
 import { QZ as QZ0, CARDS } from './quiz_data.mjs';
 import { DQ } from './darslik_data.mjs';
 // 13.10 (QARORLAR-QUIZ-NURPAY 15): kunlik ish, duel — eski quiz + darslik banki (manba matni to'liq — fmtSrc emas)
@@ -393,7 +393,7 @@ export async function contestNudge(S, t = now()) {
   if (!env.BOT_TOKEN || !env.OUTBOX) return { err: 'bot' };
   if (t < w.open || t > w.close - 3 * 60e3) return { err: 'time' };
   if ((await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind('ct_nudge_' + cid, '1').run()).meta.changes === 0) return { err: 'done' };
-  const left = Math.max(1, Math.round((w.close - t) / 60e3)), app = (env.APP_URL || 'https://doyse.uz') + '/talaba?hub=contest';
+  const left = Math.max(1, Math.round((w.close - t) / 60e3)), app = miniUrl(env, '?hub=contest');
   const { results } = await S.db.prepare("SELECT u.tg, u.lang FROM tg_user u WHERE u.r = 's' AND u.st = 'ok' AND u.blocked = 0 AND NOT EXISTS (SELECT 1 FROM cres c JOIN mem m ON m.pk = c.pk WHERE m.tg = u.tg AND c.cid >= ? AND c.cid < ?)").bind(cid, cid + '\uffff').all();
   const TX = { uz: ['⏳ <b>Haftalik musobaqa davom etyapti!</b>\nYopilishiga {n} daqiqa qoldi — hali ulgurasiz. Sovrin: TOP-10 ga coin.', '🏁 Musobaqaga kirish'],
     ru: ['⏳ <b>Еженедельный турнир идёт!</b>\nДо закрытия {n} мин. — ещё успеете. Приз: коины для TOP-10.', '🏁 Войти в турнир'],
@@ -407,7 +407,7 @@ export async function contestHourly(S, force = null) {
   if (!env.BOT_TOKEN || !env.OUTBOX) return out;
   const chats = async () => { const { results } = await S.db.prepare('SELECT DISTINCT chat FROM tg_chat').all(); return results.map(r => r.chat); };
   const studs = async () => (await S.db.prepare("SELECT tg, lang FROM tg_user WHERE r = 's' AND st = 'ok' AND blocked = 0").all()).results;
-  const app = (env.APP_URL || 'https://doyse.uz') + '/talaba?hub=contest';
+  const app = miniUrl(env, '?hub=contest');
   // guruh chatlarida web_app tugmasi ishlamaydi — bot havolasi: bosgan zahoti botda «Musobaqaga kirish» tugmasi (A+ dagidek bir bosishda kirish)
   const gkb = { inline_keyboard: [[{ text: '🏁 Musobaqaga kirish', url: 'https://t.me/' + botName(env) + '?startapp=hub_contest' }]] };
   const mark = async k => (await S.db.prepare('INSERT OR IGNORE INTO kv (k, v) VALUES (?, ?)').bind(k, '1').run()).meta.changes > 0;

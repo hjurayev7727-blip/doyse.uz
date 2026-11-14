@@ -29,7 +29,7 @@ Tartib muhim: 1 → 2 → 3, keyin deploy, keyin 4.
    Zero Trust → Access → Applications → Add an application → Self-hosted. Nomi: `admin`. Domen: `admin.doyse.uz` (yo'l bo'sh — butun domen). Policy: mavjud «Faqat egasi» (sinov ilovasidagi bilan bir xil). Saqlang.
    Tekshirish: yangi (inkognito) oynada `https://admin.doyse.uz` — avval Cloudflare Access kirish sahifasi chiqishi kerak.
 4. **Deploy** (`sh scripts/deploy-doyse.sh sinov`, keyin `prod`). Shundan keyin `https://admin.doyse.uz` → Access → admin bo'limi; `https://admin.doyse.uz/api?action=ping` → `{"ok":1,...}` (Access orqali).
-5. **mini.doyse.uz** (Mini App uchun, alohida sessiya tayyorlaydi): server tomoni tayyor (`ORIGINS` va route). Saytning o'zi qayerda turishi (Pages loyihasi, DNS) — Mini App ishida hal qilinadi. DNS yozuvi bo'lmaguncha `mini.doyse.uz/api*` route'i ishlamaydi, lekin zarari yo'q.
+5. **mini.doyse.uz** — alohida Pages loyihasi `doyse-mini`; qadamlar va buyruqlar: `docs/MINI-APP.md`.
 
 ## 2. Xato → egasiga Telegram
 

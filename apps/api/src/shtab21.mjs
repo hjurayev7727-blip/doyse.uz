@@ -1,7 +1,7 @@
 // v21 (08.10 poll #20): shtab — ommaviy xabar (avval o'zimga sinov → «N kishiga», takrorsiz), amallar jurnali, savol shikoyatlari.
 // Hammasi kv da (migratsiyasiz): bc_<id> — xabar va kimga yuborilgani; bct_<hash> — sinovdan o'tgan matn;
 // al_<ts36>_<r> — amal (kim, nima, qachon); qr_<ts36>_<r> — talaba shikoyati.
-import { dayTK } from './util.mjs';
+import { dayTK, miniUrl } from './util.mjs';
 import { now, rnd, str, strML, sha, rateOk } from './util.mjs';
 import { enqueue } from './outbox.mjs';
 import { isGroup } from './game.mjs';
@@ -10,7 +10,7 @@ import { withFooter } from './footer.mjs';   // 21.10: havolalar qatori
 import { whoAuth } from './premium.mjs';
 
 const ts36 = (t = now()) => t.toString(36).padStart(9, '0');
-const appUrl = env => (env.APP_URL || 'https://doyse.uz') + '/talaba';
+const appUrl = env => miniUrl(env);
 const msg = (chat, text, kb) => ({ m: 'sendMessage', p: { chat_id: chat, text, parse_mode: 'HTML', disable_web_page_preview: true, ...(kb ? { reply_markup: kb } : {}) } });
 const optOn = (u, k) => { try { return JSON.parse(u.opt || '{}')[k] !== 0; } catch { return true; } };
 async function kvList(S, pre, limit = 100, before = '') {

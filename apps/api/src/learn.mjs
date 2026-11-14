@@ -18,7 +18,7 @@
 //   mk_<id>, mkd_<kun>_<pk> — sinov imtihoni (kuniga bitta)
 //   goal_<pk>               {n,ts}                                   — haftalik maqsad
 //   lr_* (markOnce)         — eslatmalar bir martalik belgilari
-import { now, rnd, str, dayTK } from './util.mjs';
+import { now, rnd, str, dayTK, miniUrl } from './util.mjs';
 import { QZ } from './quiz_data.mjs';
 import { fmtSrc } from './manba.mjs';
 import { Q, QA, STAGES, GROUPS, isMission, mnomOf, MNOM, localize, publicQuestion, normalizeAnswer, isCorrect, langOf } from './game.mjs';
@@ -36,7 +36,7 @@ export const MOCK_N = 20, MOCK_MIN = 25, NZ_WIN = 7;
 const HW_TYP = new Set(['tf', 'mc', 'multi', 'num']);           // Mini App da oddiy ko'rsatiladigan missiya savollari
 const esc = s => String(s ?? '').replace(/[<>&]/g, c => ({ '<': '&lt;', '>': '&gt;', '&': '&amp;' }[c]));
 const first = n => { const p = String(n || '').trim().split(/\s+/); return p[1] || p[0] || ''; };
-const appUrl = (env, q = '') => (env.APP_URL || 'https://doyse.uz') + '/talaba' + q;
+const appUrl = (env, q = '') => miniUrl(env, q);
 const ddmm = t => { const d = new Date(t + 5 * HOUR); return String(d.getUTCDate()).padStart(2, '0') + '.' + String(d.getUTCMonth() + 1).padStart(2, '0'); };
 const kvRange = async (S, pre) => (await S.db.prepare('SELECT k, v FROM kv WHERE k >= ? AND k < ?').bind(pre, pre.slice(0, -1) + String.fromCharCode(pre.charCodeAt(pre.length - 1) + 1)).all()).results;
 const parse = v => { try { return JSON.parse(v); } catch { return null; } };

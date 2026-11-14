@@ -5,7 +5,7 @@
 //  • Taklif musobaqasi: oy davomida eng ko'p do'st taklif qilgan (do'st ro'yxatdan o'tib 10 ta javob bergan — ref.done) — 30 kun Premium (1-sana 10:00);
 //    shanba 17:00 — guruh chatlarida haftalik holat
 // Guruh chatlari xabar limitidan (cap) tashqari; sovg'a/diplom/g'olib xabarlari — mukofot xabari, limitsiz.
-import { now, dayTK, rnd, str } from './util.mjs';
+import { now, dayTK, rnd, str, miniUrl } from './util.mjs';
 import { tgApi, enqueue } from './outbox.mjs';
 import { GAMES } from './games_data.mjs';
 import { GROUPS, isGroup } from './game.mjs';
@@ -98,7 +98,7 @@ export async function weeklyGift(S, t = now(), dry = false) {
   const out = [];
   for (const [i, w] of win.entries()) {
     const until = await grantDays(S, w.pk, GIFT_DAYS, 'gift');
-    out.push(msg(w.tg, rtx(w.lang, 'gift', { n: first(w.name), N: GIFT_N, k: i + 1, a: w.n, d: GIFT_DAYS }), { inline_keyboard: [[{ text: rtx(w.lang, 'btnApp'), web_app: { url: appUrl(env, '/talaba?prem=1') } }]] }));
+    out.push(msg(w.tg, rtx(w.lang, 'gift', { n: first(w.name), N: GIFT_N, k: i + 1, a: w.n, d: GIFT_DAYS }), { inline_keyboard: [[{ text: rtx(w.lang, 'btnApp'), web_app: { url: miniUrl(env, '?prem=1') } }]] }));
     w.until = until;
   }
   enqueue(S, out);
