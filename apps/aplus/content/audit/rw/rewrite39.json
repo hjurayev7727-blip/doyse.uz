@@ -1,0 +1,1360 @@
+{
+ "batch": 39,
+ "items": [
+  {
+   "id": 340,
+   "action": "rewrite",
+   "reason": "Stem Konstitutsiya moddasi raqamini so‘raydi, hujjat esa Soliq kodeksi; modda qavsi yo‘q, oddiy raqam yodlash. Soliq kodeksining 21-moddasi (soliq to‘lovchilarning huquqlari) bo‘yicha raqamlangan fikrlarga aylantirildi; chalg‘ituvchilar 22-moddadagi majburiyatlardan.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 21-moddasi) Quyidagilardan qaysilari soliq to‘lovchilarning HUQUQLARI sifatida belgilangan?",
+    "payload": {
+     "statements": [
+      "1) soliq organlariga hujjatlarni ko‘rib chiqish zaruriyati to‘g‘risida chaqiruv xati olinganda kelish",
+      "2) soliqlar, penyalar va jarimalarning ortiqcha to‘langan summalarini o‘z vaqtida hisobga o‘tkazish yoki qaytarish",
+      "3) soliq hisobotining va arizalarning shakllari hamda ularni to‘ldirish tartibi haqida tushuntirishlarni bepul olish",
+      "4) soliq stavkasini o‘z faoliyati xususiyatidan kelib chiqib mustaqil tanlash",
+      "5) soliqlarni hisoblab chiqarish va to‘lashda o‘zlari yo‘l qo‘ygan xatolarni mustaqil ravishda tuzatish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: soliq to‘lovchilar «…soliq hisobotining va arizalarning shakllarini, shuningdek ularni to‘ldirish tartibi haqida tushuntirishlarni bepul olish», ortiqcha to‘langan summalarni «o‘z vaqtida hisobga o‘tkazish yoki qaytarish» hamda «o‘zlari yo‘l qo‘ygan xatolarni mustaqil ravishda tuzatish» huquqlariga ega — 2, 3, 5 to‘g‘ri. 1 xato: chaqiruv xati bo‘yicha soliq organiga kelish 22-moddada majburiyat sifatida belgilangan. 4 xato: 72-moddaga ko‘ra soliq stavkalari Kodeks bilan belgilanadi, soliq to‘lovchi ularni tanlamaydi.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 21-modda: «…tushuntirishlarni bepul olish; … ortiqcha to‘langan yoki ortiqcha undirilgan summalarini o‘z vaqtida hisobga o‘tkazish yoki qaytarish; … o‘zlari yo‘l qo‘ygan xatolarni mustaqil ravishda tuzatish»; 22-modda: «…chaqiruv xatini olganida soliq organiga kelishi»"
+  },
+  {
+   "id": 378,
+   "action": "rewrite",
+   "reason": "QQS 12 foiz fakti 424 va boshqa partiyadagi 258-modda savoli bilan takror, izoh bir so‘z. 273-modda (QQS hisobotini taqdim etish muddati) bo‘yicha fill_blank qilib yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 273-moddasi) Qo‘shilgan qiymat solig‘i to‘lovchilari, agar shu bobda boshqacha qoida nazarda tutilmagan bo‘lsa, soliq hisobotini o‘zlari soliq hisobida turgan joydagi soliq organlariga o‘tgan soliq davridan keyingi oyning ___ kunidan kechiktirilmagan muddatda taqdim etishlari shart.",
+    "payload": {
+     "options": [
+      "o‘ninchi",
+      "o‘n beshinchi",
+      "yigirmanchi",
+      "yigirma uchinchi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "273-modda: soliq hisoboti «…o‘tgan soliq davridan keyingi oyning yigirmanchi kunidan kechiktirilmagan muddatda» taqdim etiladi, soliq ham shu muddatdan kechiktirmay to‘lanadi. O‘ninchi kun — aksiz solig‘i hisoboti muddati (292-modda); o‘n beshinchi kun — ijtimoiy soliq bo‘yicha oylik hisobot muddati (407-modda); yigirma uchinchi kun — yirik foyda solig‘i to‘lovchilarining oylik bo‘nak to‘lovlari muddati (340-modda).",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 273-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 273-modda: «…o‘tgan soliq davridan keyingi oyning yigirmanchi kunidan kechiktirilmagan muddatda taqdim etishlari shart»"
+  },
+  {
+   "id": 424,
+   "action": "rewrite",
+   "reason": "Manba yo‘q (source_note null), izoh faqat modda raqamlari; uy-joy solig‘i stavkasi 0,4 % — eskirgan (amaldagi 422-moddada 0,36 %), bank foyda solig‘i 25 % emas, 20 %. Amaldagi stavkalar bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 258, 337, 422-moddalari) Soliq solish obyekti (soliq to‘lovchi) va amaldagi soliq stavkasini moslashtiring. Mahalliy Kengash koeffitsiyent qo‘llamagan deb hisoblang.",
+    "payload": {
+     "left": [
+      "Qo‘shilgan qiymat solig‘ining umumiy stavkasi",
+      "Banklarning foyda solig‘i",
+      "Jismoniy shaxsning shahardagi 120 kv.m kvartirasi uchun mol-mulk solig‘i",
+      "Jismoniy shaxsning normativ muddatda qurilishi tugallanmagan, yashash uchun mo‘ljallanmagan obyekti uchun mol-mulk solig‘i"
+     ],
+     "right": [
+      "0,36 foiz",
+      "12 foiz",
+      "3 foiz",
+      "20 foiz"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    "explanation": "258-modda: QQS stavkasi, agar 36-bobda boshqacha qoida belgilanmagan bo‘lsa, «12 foiz miqdorida belgilanadi». 337-modda jadvali: «Banklar — 20». 422-modda: uy-joylar va kvartiralar (umumiy maydoni 200 kv.m gacha) uchun — 0,36 foiz; «Normativ muddatda qurilishi tugallanmagan yashash uchun mo‘ljallanmagan obyektlarga nisbatan soliq stavkasi 3 foiz». 15 va 25 foiz — eskirgan yoki boshqa toifalar stavkalari; 0,4 foiz — avvalgi tahrirdagi uy-joy stavkasi.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 258, 337, 422-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 258-modda: «…soliq stavkasi 12 foiz…»; 337-modda: «1 Banklar 20»; 422-modda: «Uy-joylar va kvartiralar… 0,36… qurilishi tugallanmagan… 3 foiz»"
+  },
+  {
+   "id": 434,
+   "action": "rewrite",
+   "reason": "Javob “12 % · Pensiya jamg‘armasiga” — ijtimoiy soliqni Pensiya jamg‘armasiga yo‘naltirish Kodeksda belgilanmagan, 411-modda soliq solish obyekti haqida. 405 va 407-moddalar (stavkalar, hisobot muddatlari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 405, 407-moddalari) Ijtimoiy soliqqa oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) budjet tashkilotlari uchun ijtimoiy soliq stavkasi 25 foiz",
+      "2) “SOS — O‘zbekiston Bolalar mahallalari” uyushmalari uchun stavka 12 foiz",
+      "3) umumiy tartibdagi soliq to‘lovchilar uchun stavka 12 foiz",
+      "4) yil yakunlari bo‘yicha soliq hisoboti keyingi yilning 1-martidan kechiktirmay taqdim etiladi",
+      "5) oylik soliq hisoboti hisobot davridan keyingi oyning o‘n beshinchi kunidan kechiktirmay taqdim etiladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "405-modda jadvali: umumiy soliq to‘lovchilar — 12, budjet tashkilotlari — 25, “SOS — O‘zbekiston Bolalar mahallalari” uyushmalari — 7, nogironligi bo‘lgan shaxslar mehnatidan foydalanuvchi ixtisoslashgan korxonalar — 4,7 foiz. 407-modda: hisobot «…har oyda hisobot davridan keyingi oyning o‘n beshinchi kunidan kechiktirmay, yil yakunlari bo‘yicha esa — keyingi yilning 15-fevralidan kechiktirmay taqdim etiladi». Demak, 1, 3, 5 to‘g‘ri. 2 xato: SOS uyushmalari uchun stavka 7 foiz. 4 xato: yillik hisobot muddati 1-mart emas, 15-fevral (1-mart — foyda solig‘i yillik hisoboti muddati, 339-modda).",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 405, 407-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 405-modda: «…12; Budjet tashkilotlari 25; “SOS — O‘zbekiston Bolalar mahallalari” uyushmalari 7…»; 407-modda: «…o‘n beshinchi kunidan kechiktirmay, yil yakunlari bo‘yicha esa — keyingi yilning 15-fevralidan kechiktirmay…»"
+  },
+  {
+   "id": 629,
+   "action": "rewrite",
+   "reason": "To‘g‘ri variant eng uzun va “...kabi tovarlardan” — noaniq; 431-modda boshqa soliqqa (yer solig‘i) tegishli. 283-modda (aksiz solig‘i to‘lovchilari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 283-moddasi) Quyidagi shaxslardan qaysilari aksiz solig‘ini TO‘LOVCHILAR deb e’tirof etiladi?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining bojxona hududi orqali aksiz to‘lanadigan tovarlarni olib o‘tuvchilar",
+      "2) aksiz to‘lanadigan tovarlarni do‘kondan o‘z ehtiyoji uchun sotib oluvchi jismoniy shaxslar",
+      "3) tabiiy gazni iste’molchilarga realizatsiya qilishni amalga oshiruvchilar",
+      "4) O‘zbekiston Respublikasi hududida aksiz to‘lanadigan tovarlarni ishlab chiqaruvchilar",
+      "5) aksiz to‘lanadigan tovarlarni tashuvchi transport-ekspeditorlik tashkilotlari"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "283-modda: aksiz solig‘ini to‘lovchilar — «1) …aksiz to‘lanadigan tovarlarni… ishlab chiqaruvchilar; 2) tabiiy gazni iste’molchilarga realizatsiya qilishni amalga oshiruvchilar; … 5) O‘zbekiston Respublikasining bojxona hududi orqali aksiz to‘lanadigan tovarlarni olib o‘tuvchilar». Shuningdek benzin, dizel yoqilg‘isi va gazni yakuniy iste’molchilarga realizatsiya qiluvchilar va oddiy shirkatning ishonchli shaxsi to‘lovchi hisoblanadi. Demak, 1, 3, 4 to‘g‘ri. 2 xato: tovarni sotib oluvchi yakuniy iste’molchi to‘lovchilar ro‘yxatida yo‘q. 5 xato: tovarni tashish 283-moddada to‘lovchilik asosi sifatida ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 283-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 283-modda: «1) …aksiz solig‘i solinadigan tovarlarni… ishlab chiqaruvchilar; 2) tabiiy gazni iste’molchilarga realizatsiya qilishni amalga oshiruvchilar; … 5) …bojxona hududi orqali aksiz to‘lanadigan tovarlarni olib o‘tuvchilar»"
+  },
+  {
+   "id": 660,
+   "action": "rewrite",
+   "reason": "“Oylik soliq to‘lovlari” — qaysi soliq ekani noaniq, izoh “Kodeksdagi umumiy muddat” (bunday umumiy muddat yo‘q), manba moddasiz. Aksiz solig‘i (291–293-moddalar) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 292, 293-moddalari) “Oqtosh sharobi” MChJ O‘zbekistonda aksiz to‘lanadigan alkogol mahsulotini ishlab chiqaradi va 2026-yil mart oyida uni realizatsiya qildi. Jamiyat mart oyi uchun aksiz solig‘i bo‘yicha soliq hisobotini eng kechi bilan qaysi sanada taqdim etishi va soliqni to‘lashi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 15-aprel",
+      "2026-yil 20-aprel",
+      "2026-yil 10-aprel",
+      "2026-yil 1-may"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "291-modda: aksiz solig‘i bo‘yicha «Bir oy soliq davridir». 292-modda: soliq hisoboti «…har oyda, soliq davridan keyingi oyning o‘ninchi kunidan kechiktirmay taqdim etiladi»; 293-modda: «Soliqni to‘lash soliq hisobotini taqdim etish muddatidan kechiktirmay amalga oshiriladi». Mart uchun — 10-aprel. 15-aprel — ijtimoiy soliq hisobotining muddatiga (407-modda) mos; 20-aprel — QQS hisoboti muddati (273-modda); 1-may Kodeksda aksiz uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 292, 293-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 291-modda: «Bir oy soliq davridir»; 292-modda: «…soliq davridan keyingi oyning o‘ninchi kunidan kechiktirmay taqdim etiladi»; 293-modda: «Soliqni to‘lash soliq hisobotini taqdim etish muddatidan kechiktirmay amalga oshiriladi»"
+  },
+  {
+   "id": 890,
+   "action": "rewrite",
+   "reason": "Jismoniy shaxslar daromad solig‘i 12 foiz fakti 2636 bilan takror, izoh bir so‘z. 398-modda (deklaratsiya bo‘yicha soliqni to‘lash muddati) ga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 398-moddasi) O‘zbekiston Respublikasining rezidenti bo‘lgan jismoniy shaxslar jami yillik daromad to‘g‘risidagi deklaratsiyaning ma’lumotlariga ko‘ra hisoblab chiqarilgan soliqni o‘tgan soliq davridan keyingi yilning ___ kechiktirmay to‘laydi.",
+    "payload": {
+     "options": [
+      "1-martidan",
+      "1-iyunidan",
+      "1-aprelidan",
+      "15-fevralidan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "398-modda: rezident jismoniy shaxslar deklaratsiya bo‘yicha hisoblangan soliqni «…o‘tgan soliq davridan keyingi yilning 1-iyunidan kechiktirmay to‘laydi». 1-aprel — deklaratsiyani taqdim etish muddati (397-modda), to‘lash muddati emas; 1-mart — foyda solig‘i bo‘yicha yillik hisobot muddati (339-modda); 15-fevral — ijtimoiy soliq bo‘yicha yillik hisobot muddati (407-modda).",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 398-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 398-modda: «…hisoblab chiqarilgan soliqni o‘tgan soliq davridan keyingi yilning 1-iyunidan kechiktirmay to‘laydi»"
+  },
+  {
+   "id": 1096,
+   "action": "rewrite",
+   "reason": "“Soliq tizimi darajalari” Soliq kodeksida bunday tasnif yo‘q (23-modda soliq agentlari haqida) — savol asossiz. 18-modda (maxsus soliq rejimlari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 18-moddasi) Quyidagilardan qaysilari O‘zbekiston Respublikasi hududida belgilangan MAXSUS SOLIQ REJIMLARI hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) yagona yer solig‘i",
+      "2) aylanmadan olinadigan soliq",
+      "3) qat’iy belgilangan soliq",
+      "4) mahsulot taqsimotiga oid bitimlar ishtirokchilariga soliq solishning alohida tartibi",
+      "5) islomiy moliya operatsiyalariga soliq solishning o‘ziga xos xususiyatlari"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-modda: maxsus soliq rejimlari — «1) aylanmadan olinadigan soliq; 2) mahsulot taqsimotiga oid bitimlar ishtirokchilariga soliq solishning alohida tartibi; 3) maxsus iqtisodiy zonalar ishtirokchilariga va ayrim toifadagi soliq to‘lovchilarga soliq solishning alohida tartibi; 4) O‘zbekiston Respublikasining ayrim hududlarida soliq solishning alohida tartibi; 5) islomiy moliya operatsiyalariga soliq solishning o‘ziga xos xususiyatlari» (5-band 2026-yil 29-iyundan kuchga kirgan). Demak, 2, 4, 5 to‘g‘ri. Yagona yer solig‘i va qat’iy belgilangan soliq (1, 3) amaldagi 18-moddada sanab o‘tilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 18-modda: «1) aylanmadan olinadigan soliq; 2) mahsulot taqsimotiga oid bitimlar ishtirokchilariga…; 5) islomiy moliya operatsiyalariga soliq solishning o‘ziga xos xususiyatlari» (O‘RQ-1126, kuchga kirish 29.06.2026)"
+  },
+  {
+   "id": 1158,
+   "action": "rewrite",
+   "reason": "Stemda modda qavsi yo‘q, “17-modda” noto‘g‘ri (majburiyatlar 22-moddada), barcha fikrlar to‘g‘ri — chalg‘ituvchi yo‘q, “soliq organida hisobga turish” 22-moddada so‘zma-so‘z yo‘q. 22-modda matni asosida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 22-moddasi) Soliq to‘lovchilarning majburiyatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) soliq hisobotlarini tegishli soliqlarni to‘lash uchun belgilangan kalendar yildan keyingi besh yil mobaynida saqlashi shart",
+      "2) tovarlarni realizatsiya qilishda xaridorga hisobvaraq-fakturalarni, cheklarni yoki ularga tenglashtirilgan hujjatlarni berishi shart",
+      "3) ustav kapitalidagi ulushi 10 foizdan ortiq bo‘lsa, yuridik shaxslardagi ishtiroki to‘g‘risida soliq organini xabardor etishi shart",
+      "4) yuridik shaxs alohida bo‘linma tashkil etilgan kundan e’tiboran o‘n kun ichida bu haqda soliq organiga xabar qilishi shart",
+      "5) soliq organlari mansabdor shaxslarining qonuniy faoliyatiga to‘sqinlik qilmasligi shart"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: soliq to‘lovchilar «…xaridorga hisobvaraq-fakturalarni, cheklarni… berishi», «…ko‘rsatilgan organlarning… qonuniy faoliyatiga to‘sqinlik qilmasligi», «…ustav fondidagi (ustav kapitalidagi) ulushi 10 foizdan ortiq bo‘lsa, xabardor etishi shart» — 2, 3, 5 to‘g‘ri. 1 xato: hujjatlar kalendar yildan keyingi besh emas, uch yil mobaynida saqlanadi. 4 xato: alohida bo‘linma haqida o‘n kun emas, bir oy ichida xabar qilinadi.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 22-modda: «…kalendar yildan keyingi uch yil mobaynida but saqlanishini ta’minlashi; … ulushi 10 foizdan ortiq bo‘lsa, xabardor etishi shart»; «…alohida bo‘linma tashkil etilgan… kundan e’tiboran bir oy ichida xabar qilishi shart»"
+  },
+  {
+   "id": 1486,
+   "action": "rewrite",
+   "reason": "Stavka eskirgan: amaldagi 422-moddada uy-joy uchun 0,36 % (0,4 % emas), modda raqami 455 noto‘g‘ri (455 — yig‘imlar). 422-modda bo‘yicha hisob-kitobli kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 422-moddasi) Malika Toshkent shahrida umumiy maydoni 90 kv.m bo‘lgan kvartiraga mulk huquqi asosida egalik qiladi va undan faqat yashash uchun foydalanadi. Kvartiraning kadastr qiymati 600 000 000 so‘m. Toshkent shahar Kengashi koeffitsiyent belgilamagan, Malikada soliq imtiyozi yo‘q. Malika bir yil uchun qancha mol-mulk solig‘i to‘laydi?",
+    "payload": {
+     "options": [
+      "2 400 000 so‘m",
+      "2 880 000 so‘m",
+      "9 000 000 so‘m",
+      "2 160 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "422-modda: «Uy-joylar va kvartiralar… (umumiy maydoni 200 kv.m gacha bo‘lganlarini qo‘shib hisoblaganda)… — 0,36» foiz. Soliq bazasi — kadastr qiymati (420-modda): 600 000 000 × 0,36 % = 2 160 000 so‘m; u 15-aprel va 15-oktabrga qadar teng ulushlarda to‘lanadi (423-modda). 2 880 000 — 0,48 % stavka, u shahardagi 200 kv.m dan ortiq uy-joylarga qo‘llanadi; 9 000 000 — 1,5 % stavka, tadbirkorlik uchun foydalaniladigan obyektlarga tegishli; 2 400 000 — avvalgi tahrirdagi 0,4 % stavka.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 422-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 422-modda: «Uy-joylar va kvartiralar… (umumiy maydoni 200 kv.m gacha… ) … 0,36; …200 kv.m dan ortiq va 500 kv.m gacha bo‘lgan 0,48; … tadbirkorlik faoliyati uchun… 1,5»"
+  },
+  {
+   "id": 1546,
+   "action": "rewrite",
+   "reason": "To‘g‘ri variant eng uzun va kalit so‘zlar bilan ajralib turadi, “445-modda” yer solig‘iga emas, suv resurslari solig‘iga tegishli. 440-modda (jismoniy shaxslarning yer solig‘ini to‘lash muddatlari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 440-moddasi) Jismoniy shaxslar soliq davri uchun yer solig‘ini qanday muddatlarda to‘laydi?",
+    "payload": {
+     "options": [
+      "har oyda, keyingi oyning 15-kunigacha",
+      "15-aprel va 15-oktabrga qadar teng ulushlarda",
+      "bir yo‘la, keyingi yilning 1-iyunidan kechiktirmay",
+      "har chorakda, keyingi oyning 20-kunigacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "440-modda: «Soliq davri uchun soliqni to‘lash jismoniy shaxslar tomonidan 15-aprel va 15-oktabrga qadar teng ulushlarda amalga oshiriladi». Har oyda 15-kungacha to‘lash — ijtimoiy soliq va ijara daromadi bo‘yicha tartib (407, 398-moddalar); 1-iyun — deklaratsiya bo‘yicha daromad solig‘ini to‘lash muddati (398-modda); choraklik 20-kun — foyda solig‘i hisoboti muddati (339-modda).",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 440-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4674902 440-modda: «Soliq davri uchun soliqni to‘lash jismoniy shaxslar tomonidan 15-aprel va 15-oktabrga qadar teng ulushlarda amalga oshiriladi»"
+  },
+  {
+   "id": 1639,
+   "action": "rewrite",
+   "reason": "Savol Kodeks normasiga bog‘lanmagan (veb-sayt nomi, “2018-yildan” sanasi tekshirib bo‘lmaydi), tirnoq belgisi aralash. 56-modda (soliq to‘lovchining shaxsiy kabineti) normasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 56-moddasi) Soliq organlari bilan axborot almashinuvi faqat soliq to‘lovchining shaxsiy kabineti orqali amalga oshiriladigan, ya’ni kabinetdan foydalanish ixtiyoriy bo‘lmagan soliq to‘lovchilar kimlar?",
+    "payload": {
+     "options": [
+      "yuridik shaxslar va yakka tartibdagi tadbirkorlar",
+      "faqat O‘zbekiston Respublikasining norezident jismoniy shaxslari",
+      "barcha jismoniy shaxslar, shu jumladan pensionerlar",
+      "faqat budjet tashkilotlari va nodavlat notijorat tashkilotlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "56-modda: «Soliq to‘lovchining shaxsiy kabinetidan foydalanish soliq to‘lovchi tomonidan ixtiyoriy tartibda (bundan yuridik shaxslar va yakka tartibdagi tadbirkorlar mustasno) amalga oshiriladi. Bunda soliq organlari hamda soliq to‘lovchilar bo‘lgan yuridik shaxslar va yakka tartibdagi tadbirkorlar o‘rtasidagi axborot almashinuvi faqat soliq to‘lovchining shaxsiy kabineti orqali amalga oshiriladi». Jismoniy shaxslar (pensionerlar ham, norezidentlar ham) uchun kabinet ixtiyoriy; budjet va notijorat tashkilotlari yuridik shaxs sifatida umumiy qoidaga kiradi, ular uchun alohida istisno yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 56-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 56-modda: «…ixtiyoriy tartibda (bundan yuridik shaxslar va yakka tartibdagi tadbirkorlar mustasno) amalga oshiriladi…»"
+  },
+  {
+   "id": 1703,
+   "action": "rewrite",
+   "reason": "Juda oson ta’rif savoli, chalg‘ituvchilar absurd, “3-modda” noto‘g‘ri (ta’rif 16-moddada). 16-modda matni bo‘yicha fill_blank qilib yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 16-moddasi) Soliq deganda Soliq kodeksida belgilangan, O‘zbekiston Respublikasining Davlat budjetiga yoki davlat maqsadli jamg‘armasiga to‘lanadigan majburiy ___ to‘lov tushuniladi.",
+    "payload": {
+     "options": [
+      "qaytariladigan",
+      "maqsadli",
+      "beg‘araz",
+      "shartli"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: «Soliq deganda… budjet tizimi… to‘lanadigan majburiy beg‘araz to‘lov tushuniladi». Soliq qaytarilmaydi va to‘lovchiga aniq bir xizmat ko‘rsatish sharti bilan bog‘lanmaydi. Shartli to‘lov belgisi yig‘imga xos: yig‘imning to‘lanishi vakolatli organ tomonidan yuridik ahamiyatga ega harakatlarni amalga oshirish shartlaridan biri bo‘ladi (16-moddaning ikkinchi qismi). “Maqsadli” so‘zi ta’rifda faqat jamg‘arma nomida keladi, to‘lov belgisi emas.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4674902 16-modda: «Soliq deganda… to‘lanadigan majburiy beg‘araz to‘lov tushuniladi»"
+  },
+  {
+   "id": 1880,
+   "action": "rewrite",
+   "reason": "Savol Ma’muriy javobgarlik kodeksiga havola qiladi, hujjat esa Soliq kodeksi; “ma’muriy tartibda soliq yashirish” noaniq. Soliq kodeksining 223-moddasi (soliq bazasini yashirish uchun moliyaviy sanksiya) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 223-moddasi) Soliq auditi “Nurafshon savdo” MChJ 2025-yilda tovarlarni realizatsiya qilishdan olingan 80 000 000 so‘m tushumni hisobga olish registrlarida aks ettirmaganini aniqladi. Javobgarlikni yengillashtiruvchi yoki og‘irlashtiruvchi holatlar yo‘q. Jamiyatga qancha miqdorda jarima solinadi?",
+    "payload": {
+     "options": [
+      "8 000 000 so‘m",
+      "40 000 000 so‘m",
+      "16 000 000 so‘m",
+      "9 600 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "223-modda: tushum summasini hisobga olish registrlarida aks ettirmaslik soliq bazasini yashirish deb e’tirof etiladi va «…yashirilgan (kamaytirib ko‘rsatilgan) soliq bazasi summasining yigirma foizi miqdorida jarima solishga sabab bo‘ladi»: 80 000 000 × 20 % = 16 000 000 so‘m (soliqlar yashirilgan summadan alohida hisoblanadi). 8 000 000 — jarima yengillashtiruvchi holat bo‘lganda ikki marta kamaytirilgan miqdor (218-modda), shart bo‘yicha bunday holat yo‘q; 40 000 000 — 50 foiz, qonunda yo‘q; 9 600 000 — 12 foiz, QQS stavkasi bilan chalkashtirish.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 223-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 223-modda: «…yashirilgan (kamaytirib ko‘rsatilgan) soliq bazasi summasining yigirma foizi miqdorida jarima…»; «tovarlarni (xizmatlarni) realizatsiya qilishdan olingan tushum summasini hisobga olish registrlarida aks ettirmaslik»"
+  },
+  {
+   "id": 1923,
+   "action": "rewrite",
+   "reason": "Fakt xato: 397-moddaga ko‘ra deklaratsiya 1-apreldan kechiktirmay topshiriladi (31-mart emas); 2017 bilan takror. 397-moddaning boshqa normasiga (chet eldan qaytgan fuqarolarning ixtiyoriy deklaratsiyasi) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 397-moddasi) Har qanday ketma-ketlikdagi o‘n ikki oylik davr ichida jami 183 kun va undan ortiq O‘zbekistondan tashqarida bo‘lgan O‘zbekiston Respublikasi fuqarosi qaytgach, O‘zbekistondagi va uning tashqarisidagi manbalardan olgan daromadlari bo‘yicha deklaratsiyani doimiy yashash joyidagi soliq organiga qaysi muddatda ixtiyoriy ravishda taqdim etishi mumkin?",
+    "payload": {
+     "options": [
+      "qaytgan sanadan e’tiboran o‘n kundan kechiktirmay",
+      "qaytgan sanadan e’tiboran bir oydan kechiktirmay",
+      "qaytgan sanadan e’tiboran uch oydan kechiktirmay",
+      "qaytgan sanadan e’tiboran olti oydan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "397-modda: bunday fuqarolar «…O‘zbekiston Respublikasiga qaytgan sanadan e’tiboran bir oydan kechiktirmay doimiy yashash joyidagi soliq organiga… deklaratsiyani ixtiyoriy ravishda taqdim etishi mumkin»; rezidentlik mezoniga mos kelmagan davr uchun chet eldagi daromaddan soliq to‘lanmaydi. O‘n kun — xato haqida bildirish xati olingach deklaratsiyaga o‘zgartirish kiritish muddati (396-modda); uch va olti oy muddatlari 397-moddada yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 397-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 397-modda: «…O‘zbekiston Respublikasiga qaytgan sanadan e’tiboran bir oydan kechiktirmay… ixtiyoriy ravishda taqdim etishi mumkin»"
+  },
+  {
+   "id": 2017,
+   "action": "rewrite",
+   "reason": "Fakt xato (31-mart emas, 1-aprel — 397-modda), modda raqami 145 noto‘g‘ri, 1923 bilan takror. 396-modda (deklaratsiyadagi xato haqida bildirish xatidan keyingi muddat) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 396-moddasi) Aziz jami yillik daromad to‘g‘risidagi deklaratsiyani topshirdi. Soliq organi deklaratsiyada to‘lanishi lozim bo‘lgan soliq summasining kamayishiga olib keluvchi xato aniqladi va Azizga bildirish xati yubordi. Aziz bildirish xatini olgach, qanday harakat qilishi shart?",
+    "payload": {
+     "options": [
+      "besh kun ichida soliq organiga yozma tushuntirish berishi",
+      "o‘n kun ichida deklaratsiyaga zarur o‘zgartirishlarni kiritishi",
+      "bir oy ichida yangi deklaratsiya topshirib, jarima va penyani to‘lashi",
+      "o‘n besh kun ichida xatoni sud orqali tasdiqlatishi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "396-modda: «Soliq organining xabarnomasini olgan soliq to‘lovchi o‘n kun ichida jami yillik daromadi to‘g‘risidagi deklaratsiyaga zarur bo‘lgan o‘zgartirishlarni kiritishi shart». Xatoni olgan kun soliq organi xatoni aniqlagan kun hisoblanadi. Besh kunlik tushuntirish, bir oylik yangi deklaratsiya va sud orqali tasdiqlash tartiblari 396-moddada nazarda tutilmagan; jarimadan ozod bo‘lish shartlari esa deklaratsiyaga o‘zgartirish kiritilgan vaqtga bog‘liq.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 396-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 396-modda: «Soliq organining xabarnomasini olgan soliq to‘lovchi o‘n kun ichida… deklaratsiyaga zarur bo‘lgan o‘zgartirishlarni kiritishi shart»"
+  },
+  {
+   "id": 2265,
+   "action": "rewrite",
+   "reason": "Savol huquqiy emas (byudjet statistikasi, foizlar tekshirib bo‘lmaydi). 72-modda (soliq stavkasi va aksiz stavkalarini qayta ko‘rib chiqish) normasiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 72-moddasi) Qaysi soliqning stavkalari mahsulot narxi dinamikasidan va uni realizatsiya qilish, shu jumladan import qilish hajmidan kelib chiqib, O‘zbekiston Respublikasi Prezidentining qarorlari bilan yil davomida qayta ko‘rib chiqilishi mumkin?",
+    "payload": {
+     "options": [
+      "qo‘shilgan qiymat solig‘i",
+      "yuridik shaxslarning foyda solig‘i",
+      "aksiz solig‘i",
+      "jismoniy shaxslarning mol-mulk solig‘i"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "72-modda: «Soliq stavkalari ushbu Kodeks bilan belgilanadi. Aksiz solig‘ining stavkalari, mahsulot narxi dinamikasidan va uni realizatsiya qilish, shu jumladan import qilish hajmidan kelib chiqib, O‘zbekiston Respublikasi Prezidentining qarorlari bilan yil davomida qayta ko‘rib chiqilishi mumkin». QQS (258-modda), foyda solig‘i (337-modda) va mol-mulk solig‘i (422-modda) stavkalari faqat Kodeks bilan belgilanadi; mol-mulk solig‘iga mahalliy Kengashlar faqat 0,7–1,3 koeffitsiyent qo‘llashi mumkin.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 72-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 72-modda: «Aksiz solig‘ining stavkalari… O‘zbekiston Respublikasi Prezidentining qarorlari bilan yil davomida qayta ko‘rib chiqilishi mumkin»"
+  },
+  {
+   "id": 2349,
+   "action": "rewrite",
+   "reason": "Foyda solig‘i stavkasi fakti boshqa partiyada (337-modda) va 424 bilan takror; stemda modda qavsi yo‘q. Foyda solig‘ining soliq davri, hisobot va to‘lash muddatlari (338–340-moddalar) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 338–340-moddalari) Foyda solig‘ining soliq davri, hisobot davri va hisobot muddatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) foyda solig‘i bo‘yicha hisobot davri — oy",
+      "2) soliq davri yakunlari bo‘yicha soliq hisoboti soliq davri o‘tgandan keyingi yilning 1-martidan kechiktirmay taqdim etiladi",
+      "3) kalendar yil soliq davridir",
+      "4) jami daromadi yigirma milliard so‘mdan oshadigan soliq to‘lovchilar har oylik bo‘nak to‘lovlarini har oyning o‘n beshinchi kunidan kechiktirmay to‘laydi",
+      "5) hisobot davri yakunlari bo‘yicha soliq hisoboti hisobot davridan keyingi oyning yigirmanchi kunidan kechiktirmay taqdim etiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "338-modda: «Kalendar yil soliq davridir. Yilning choragi hisobot davridir». 339-modda: hisobot «1) hisobot davri yakunlari bo‘yicha — hisobot davridan keyingi oyning yigirmanchi kunidan kechiktirmay; 2) soliq davri yakunlari bo‘yicha — soliq davri o‘tgandan keyingi yilning 1-martidan kechiktirmay» taqdim etiladi. Demak, 2, 3, 5 to‘g‘ri. 1 xato: hisobot davri oy emas, chorak. 4 xato: 340-moddaga ko‘ra bo‘nak to‘lovlari har oyning o‘n beshinchi emas, yigirma uchinchi kunidan kechiktirmay to‘lanadi.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 338–340-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 338-modda: «Kalendar yil soliq davridir. Yilning choragi hisobot davridir»; 339-modda: «…yigirmanchi kunidan kechiktirmay; … 1-martidan kechiktirmay»; 340-modda: «…har oyining yigirma uchinchi kunidan kechiktirmay to‘laydi»"
+  },
+  {
+   "id": 2369,
+   "action": "rewrite",
+   "reason": "“Fuqaroviy javobgarlik” soliq qonunchiligi bo‘yicha javobgarlik turi sifatida Kodeksda yo‘q, 188-modda boshqa masalaga oid; javob talqinli. 210, 211, 217, 218-moddalar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 210, 211, 217, 218-moddalari) Soliqqa oid huquqbuzarlik uchun javobgarlikka oid quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) soliqqa oid huquqbuzarlik — Kodeksda javobgarlik belgilangan g‘ayriqonuniy aybli qilmish (harakat yoki harakatsizlik)",
+      "2) jismoniy shaxs soliqqa oid huquqbuzarlik uchun o‘n sakkiz yoshdan boshlab javobgarlikka tortilishi mumkin",
+      "3) javobgarlikka tortish muddati — uch yil",
+      "4) bir shaxs ikki va undan ortiq huquqbuzarlik sodir etganda, eng og‘iri uchun bitta moliyaviy sanksiya undiriladi",
+      "5) moliyaviy sanksiyalar pul undirish (jarimalar) tarzida qo‘llaniladi"
+     ],
+     "options": [
+      "2, 4",
+      "1, 3",
+      "3, 5",
+      "2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "210-modda: soliqqa oid huquqbuzarlik — «…ushbu Kodeksda javobgarlik belgilangan g‘ayriqonuniy aybli qilmishi (harakati yoki harakatsizligi)» (1 to‘g‘ri). 211-modda: jismoniy shaxs «…o‘n olti yoshdan boshlab javobgarlikka tortilishi mumkin» — 2 xato. 217-modda: uch yil o‘tgan bo‘lsa, javobgarlikka tortilmaydi (3 to‘g‘ri). 218-modda: sanksiyalar «…pul undirish (jarimalar) tarzida qo‘llaniladi» (5 to‘g‘ri) va bir nechta huquqbuzarlikda «…har bir huquqbuzarlik uchun alohida tarzda undiriladi» — 4 xato.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 210, 211, 217, 218-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 211-modda: «…o‘n olti yoshdan boshlab javobgarlikka tortilishi mumkin»; 217-modda: «…uch yil (o‘tish muddati)…»; 218-modda: «…har bir huquqbuzarlik uchun alohida tarzda undiriladi»"
+  },
+  {
+   "id": 2636,
+   "action": "rewrite",
+   "reason": "Stemda modda qavsi yo‘q, 369-modda raqami noto‘g‘ri (stavkalar 381-moddada), dividend stavkasi e’tiborsiz qolgan; 890 bilan takror. 381-modda ikkala stavkasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 381-moddasi) O‘zbekiston Respublikasining rezidenti bo‘lgan jismoniy shaxsning mehnat haqi tarzidagi daromadlariga va dividendlar tarzidagi daromadlariga qanday soliq stavkalari qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "12 foiz va 10 foiz",
+      "15 foiz va 5 foiz",
+      "12 foiz va 5 foiz",
+      "12 foiz va 12 foiz"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "381-modda: rezident jismoniy shaxsning daromadlariga, agar ikkinchi qismda boshqacha qoida nazarda tutilmagan bo‘lsa, «12 foizlik soliq stavkasi bo‘yicha soliq solinadi. Dividendlar va foizlar tarzidagi daromadlarga 5 foizlik soliq stavkasi bo‘yicha soliq solinadi». 10 foiz — norezident jismoniy shaxslarning dividendlariga qo‘llanadigan stavka (382-modda); 15 foiz — yuridik shaxslar foyda solig‘ining umumiy stavkasi (337-modda); dividendlarga 12 foiz qo‘llanmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 381-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4674902 381-modda: «…12 foizlik soliq stavkasi… Dividendlar va foizlar tarzidagi daromadlarga 5 foizlik soliq stavkasi…»"
+  },
+  {
+   "id": 2926,
+   "action": "rewrite",
+   "reason": "Jinoyat kodeksi 184-moddasi bo‘yicha savol Soliq kodeksi hujjatiga bog‘langan, chegara summalari tekshirilmagan va manba moddasiz. Soliq kodeksining 216, 218, 224-moddalari (takroriy huquqbuzarlikda jarimani oshirish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 224-moddasi) “Baraka” MChJ soliqni noto‘g‘ri hisoblab chiqarishi natijasida 30 000 000 so‘m qo‘shilgan qiymat solig‘ini to‘lamadi; qilmishda soliq bazasini yashirish alomatlari yo‘q. Jamiyat sakkiz oy oldin xuddi shunday huquqbuzarlik uchun javobgarlikka tortilgan, yengillashtiruvchi holatlar aniqlanmagan. Jamiyatga qancha jarima solinadi (216 va 218-moddalarni ham hisobga oling)?",
+    "payload": {
+     "options": [
+      "6 000 000 so‘m",
+      "12 000 000 so‘m",
+      "3 000 000 so‘m",
+      "24 000 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "224-modda: soliqni to‘lamaslik «…to‘lanmagan soliq (yig‘im) summasining yigirma foizi miqdorida jarima solishga sabab bo‘ladi»: 30 000 000 × 20 % = 6 000 000. 216-modda: ilgari xuddi shunday huquqbuzarlik uchun javobgarlikka tortilgan shaxs tomonidan sodir etilishi og‘irlashtiruvchi holat (bir yil o‘tmagan); 218-moddaga ko‘ra bunda «…jarima miqdori ikki barobar oshiriladi» — 12 000 000 so‘m. 6 000 000 og‘irlashtiruvchi holatni hisobga olmaydi; 3 000 000 — yengillashtiruvchi holatdagi kamaytirish; 24 000 000 — to‘rt baravar, qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, 216, 218, 224-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4674902 224-modda: «…to‘lanmagan soliq (yig‘im) summasining yigirma foizi miqdorida jarima»; 216-modda: «…ilgari xuddi shunday huquqbuzarlik uchun javobgarlikka tortilgan shaxs tomonidan sodir etilganligi… og‘irlashtiruvchi holat»; 218-modda: «…jarima miqdori ikki barobar oshiriladi»"
+  },
+  {
+   "id": 99,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, “3 soat” fakti 1250 bilan takror. 64-modda bo‘yicha aniq vaqtli kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 64-moddasi) Samarqand viloyati Urgut tuman sudi sudyasi Karimov 2026-yil 12-mart kuni soat 14:00 da huquqbuzarlik sodir etganlikda gumon qilinib ushlab turildi. Bu haqda ushlab turish uchun asos bo‘lgan hujjatlar ko‘chirma nusxalari ilova qilingan holda Sudyalar oliy kengashiga eng kechi bilan qachongacha xabar qilinishi shart?",
+    "payload": {
+     "options": [
+      "12-mart soat 15:00 gacha",
+      "12-mart soat 17:00 gacha",
+      "12-mart soat 20:00 gacha",
+      "13-mart soat 14:00 gacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "64-modda: sudya ushlab turilgan taqdirda, bu haqda «…Sudyalar oliy kengashiga u ushlangan paytdan e’tiboran uch soatdan kechiktirmasdan xabar qilinishi shart». 14:00 + 3 soat = 17:00. 15:00 — bir soat, 20:00 — olti soat, 13-mart 14:00 — yigirma to‘rt soatlik muddat; bular qonunda belgilangan uch soatlik muddatga mos emas.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 64-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 64-modda: «…Sudyalar oliy kengashiga u ushlangan paytdan e’tiboran uch soatdan kechiktirmasdan xabar qilinishi shart»"
+  },
+  {
+   "id": 427,
+   "action": "rewrite",
+   "reason": "35 yosh fakti 596 bilan takror, stemda manba qavsi yo‘q. 62-modda (sudyaning majburiyatlari va taqiqlar) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 62-moddasi) Sudyaning majburiyatlari va unga qo‘yilgan cheklovlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sudya pedagogik va ilmiy faoliyat bilan ham shug‘ullana olmaydi",
+      "2) sudya siyosiy partiya a’zosi bo‘lishga haqli emas",
+      "3) korrupsiya ko‘rinishlari aniqlangan taqdirda sudya bu haqda Oliy sud raisiga xabar qilishi shart",
+      "4) manfaatlar to‘qnashuvi yuzaga kelganda sudya o‘zini o‘zi rad qilishi va sud jarayoni ishtirokchilarini xabardor qilishi shart",
+      "5) sudya sudyalar maslahatlashuvi sirini oshkor qilishga haqli emas"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "62-modda: sudya «…manfaatlar to‘qnashuvi yuzaga kelgan taqdirda o‘zini o‘zi rad qilishi va sud protsessi ishtirokchilarini xabardor qilishi shart»; sudya «sudyalar maslahatlashuvi sirini… oshkor qilishga», «siyosiy partiya a’zosi bo‘lishga» haqli emas — 2, 4, 5 to‘g‘ri. 1 xato: haq to‘lanadigan boshqa faoliyat taqiqlangan, «bundan sudyaning vazifalarini bajarishga to‘sqinlik qilmaydigan pedagogik, ilmiy va boshqa ijodiy faoliyat mustasno». 3 xato: korrupsiya va aralashuvga urinishlar haqida Oliy sud raisiga emas, Sudyalar oliy kengashiga xabar qilinadi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 62-modda: «…bu haqda O‘zbekiston Respublikasi Sudyalar oliy kengashiga xabar qilishi; … manfaatlar to‘qnashuvi yuzaga kelgan taqdirda o‘zini o‘zi rad qilishi…»; «…bundan… pedagogik, ilmiy va boshqa ijodiy faoliyat mustasno»"
+  },
+  {
+   "id": 596,
+   "action": "rewrite",
+   "reason": "35 yosh fakti 427 bilan takror, stemda manba yo‘q, izohda xalq maslahatchilari haqidagi qo‘shimcha ortiqcha. 79-modda (sudya vakolatlarini muddatidan ilgari tugatish) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 79-moddasi) Samarqand viloyati Payariq tuman jinoyat ishlari bo‘yicha sudi sudyasi Rustam O‘zbekiston Respublikasi fuqaroligidan chiqdi. Uning sudyalik vakolatlarini muddatidan ilgari kim tugatadi?",
+    "payload": {
+     "options": [
+      "Prezident taqdimnomasiga binoan Oliy Majlis Senati",
+      "Sudyalar oliy kengashi taqdimnomasiga binoan O‘zbekiston Respublikasi Prezidenti",
+      "tegishli malaka hay’ati xulosasiga ko‘ra Sudyalar oliy kengashi",
+      "Oliy sud raisi taqdimnomasiga binoan Oliy sud Plenumi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "79-modda: sudya «5) …O‘zbekiston Respublikasining fuqaroligidan chiqqan yoki uni yo‘qotgan taqdirda» vakolatlari muddatidan ilgari tugatiladi; «…tumanlararo, tuman, shahar sudlari… sudyasining vakolatlari — tegishli sudyalar malaka hay’ati xulosasiga ko‘ra… Sudyalar oliy kengashi tomonidan» tugatiladi. Senat Prezident taqdimnomasiga binoan Oliy sud sudyasining vakolatlarini, Prezident Sudyalar oliy kengashi taqdimnomasiga binoan viloyat sudlari raislari va rais o‘rinbosarlarining vakolatlarini tugatadi; Oliy sud Plenumiga bunday vakolat berilmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 79-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 79-modda: «5) u O‘zbekiston Respublikasining fuqaroligidan chiqqan yoki uni yo‘qotgan taqdirda; … tuman, shahar sudlari… sudyasining vakolatlari — tegishli sudyalar malaka hay’ati xulosasiga ko‘ra… Sudyalar oliy kengashi tomonidan…»"
+  },
+  {
+   "id": 759,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, 68-modda staj fakti boshqa partiyadagi moslashtirish savoli va 2576 bilan takror. Nomzod stajiga qarab qaysi sudga tayinlanishi mumkinligi haqidagi kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 68-moddasi) Rustam 38 yoshda, oliy yuridik ma’lumotga va yuridik ixtisoslikdagi 8 yillik ish stajiga ega, ilgari sudya bo‘lib ishlamagan, 67-moddadagi cheklovlar unga taalluqli emas. U qaysi sud sudyasi lavozimiga tayinlanishi mumkin?",
+    "payload": {
+     "options": [
+      "Samarqand viloyat sudi",
+      "Samarqand viloyat ma’muriy sudi",
+      "Samarqand shahar jinoyat ishlari sudi",
+      "O‘zbekiston Respublikasining Harbiy sudi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "68-modda: «…o‘ttiz besh yoshga to‘lgan va yuridik ixtisoslik bo‘yicha kamida yetti yillik ish stajiga ega bo‘lgan shaxs tumanlararo, tuman, shahar sudining, hududiy harbiy sudning sudyasi bo‘lishi mumkin». Viloyat sudi, viloyat ma’muriy sudi va O‘zbekiston Respublikasi Harbiy sudi sudyasi uchun kamida o‘n yillik ish staji, shu jumladan, qoida tariqasida, sudya sifatida kamida ikki yillik staj talab qilinadi — Rustamning 8 yillik staji yetarli emas. Shahar sudi esa tuman sudi bilan bir xil talablarga ega.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 68-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 68-modda: «…kamida o‘n yillik ish stajiga… Harbiy sudining… viloyat, Toshkent shahar sudining… sudyasi»; «…kamida yetti yillik ish stajiga ega bo‘lgan shaxs tumanlararo, tuman, shahar sudining… sudyasi bo‘lishi mumkin»"
+  },
+  {
+   "id": 771,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, «toza» so‘zi noaniq. 74-modda bo‘yicha sanali kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 74-moddasi) Sudya Aziz Qodirovga 2025-yil 3-fevralda tegishli malaka hay’ati qarori bilan hayfsan e’lon qilindi. Shundan keyin u bir yil davomida intizomiy javobgarlikka asos bo‘ladigan hech qanday harakat sodir etmadi. 2026-yil 20-martda uning ishi yuzasidan yangi ariza kelib tushdi. Aziz Qodirovning intizomiy jazo bo‘yicha holati qanday baholanadi?",
+    "payload": {
+     "options": [
+      "ilgari intizomiy javobgarlikka tortilgan hisoblanadi, chunki jazodan keyin ikki yil o‘tmagan",
+      "intizomiy javobgarlikka tortilmagan deb hisoblanadi",
+      "hayfsan faqat Sudyalar oliy kengashi qarori bilan olib tashlangandan keyin hisobga olinmaydi",
+      "ilgari intizomiy javobgarlikka tortilgan hisoblanadi, chunki jazodan keyin uch yil o‘tmagan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "74-modda: «Agar intizomiy jazo choralari berilganidan keyin bir yil mobaynida sudya ushbu moddaning birinchi qismida nazarda tutilgan harakatlarni sodir etmasa, u intizomiy javobgarlikka tortilmagan deb hisoblanadi». 2025-yil 3-fevraldan bir yil 2026-yil 3-fevralda tugagan, demak 20-mart holatiga u intizomiy javobgarlikka tortilmagan hisoblanadi. Ikki va uch yillik muddatlar qonunda yo‘q; jazoni olib tashlash uchun Sudyalar oliy kengashining alohida qarori talab qilinmaydi — oqibat qonun kuchi bilan yuzaga keladi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 74-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 74-modda: «Agar intizomiy jazo choralari berilganidan keyin bir yil mobaynida sudya… harakatlarni sodir etmasa, u intizomiy javobgarlikka tortilmagan deb hisoblanadi»"
+  },
+  {
+   "id": 782,
+   "action": "rewrite",
+   "reason": "Modda raqami xato: kvorum 22-moddada (21-modda Plenumni chaqirish haqida); to‘g‘ri variant eng uzun emas, lekin stemda manba yo‘q. Plenum faoliyati (20–23-moddalar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20–23-moddalari) O‘zbekiston Respublikasi Oliy sudi Plenumi faoliyatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Plenum a’zolarining yarmidan ko‘pi hozir bo‘lgan taqdirda vakolatlidir",
+      "2) Plenum Oliy sud sudyalari, Qoraqalpog‘iston Respublikasi sudi va Qoraqalpog‘iston Respublikasi ma’muriy sudi raislaridan iborat tarkibda ish yuritadi",
+      "3) Plenum qarori yashirin ovoz berish orqali qabul qilinadi",
+      "4) Plenum zaruriyatga qarab, lekin to‘rt oyda kamida bir marta chaqiriladi",
+      "5) Plenum qarori Oliy sud raisi va Plenum kotibi tomonidan imzolanadi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: Plenum «…Oliy sudi sudyalari, Qoraqalpog‘iston Respublikasi sudi va Qoraqalpog‘iston Respublikasi ma’muriy sudi raislaridan iborat tarkibda ish yuritadi». 21-modda: «…zaruriyatga qarab, lekin to‘rt oyda kamida bir marta chaqiriladi». 23-modda: qaror «…ko‘pchilik ovozi bilan ochiq ovoz berish orqali qabul qilinadi» va «…Oliy sudi raisi va… Plenumining kotibi tomonidan imzolanadi». Demak, 2, 4, 5 to‘g‘ri. 1 xato: 22-moddaga ko‘ra Plenum a’zolarining kamida uchdan ikki qismi hozir bo‘lsa vakolatli. 3 xato: ovoz berish yashirin emas, ochiq.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20–23-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 22-modda: «…Plenum a’zolarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir»; 23-modda: «…ko‘pchilik ovozi bilan ochiq ovoz berish orqali qabul qilinadi»"
+  },
+  {
+   "id": 961,
+   "action": "rewrite",
+   "reason": "Manba “13-bob” (modda emas), stemda manba qavsi yo‘q. 84-modda bo‘yicha sug‘urta summasini aniqlash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 84-moddasi) Sudya Malika xizmat vazifasini bajarishi munosabati bilan jarohat oldi. Jarohat uning kelgusida kasbiy faoliyat bilan shug‘ullanish imkoniyatini istisno etmaydi va mehnat qobiliyatining doimiy yo‘qolishiga olib kelmadi. Sug‘urtalovchi Malikaga qanday miqdorda sug‘urta summasini to‘laydi?",
+    "payload": {
+     "options": [
+      "sudyaning besh oylik ish haqi miqdorida",
+      "sudyaning o‘n oylik ish haqi miqdorida",
+      "sudyaning yigirma besh oylik ish haqi miqdorida",
+      "sudyaning ellik oylik ish haqi miqdorida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "84-modda: sudya «…kelgusida kasbga doir faoliyat bilan shug‘ullanish imkoniyatini istisno etmaydigan va mehnat qobiliyatining doimiy yo‘qolishiga olib kelmaydigan darajada mayib bo‘lib qolganida… — sudyaning besh oylik ish haqi miqdorida» sug‘urta summasi to‘lanadi. Yigirma besh oylik — kasbiy faoliyat imkoniyatini istisno etadigan mayiblikda; ellik oylik — sudya halok bo‘lganda merosxo‘rlariga to‘lanadi; o‘n oylik miqdor qonunda yo‘q.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 84-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 84-modda: «…istisno etmaydigan va mehnat qobiliyatining doimiy yo‘qolishiga olib kelmaydigan darajada… — sudyaning besh oylik ish haqi miqdorida»"
+  },
+  {
+   "id": 1014,
+   "action": "rewrite",
+   "reason": "Barcha fikrlar to‘g‘ri (chalg‘ituvchi yo‘q), stemda manba qavsi yo‘q, izoh iqtibossiz. 67-modda matni asosida xato fikrlar qo‘shilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 67-moddasi) Quyidagi shaxslardan qaysilari sudyalik lavozimiga NOMZOD BO‘LA OLMAYDI?",
+    "payload": {
+     "statements": [
+      "1) jinoyat sodir etganlikda ayblanayotgan shaxs",
+      "2) ilgari ma’muriy javobgarlikka tortilgan shaxs",
+      "3) ilgari sudlangan shaxs (sudlanganligi tugallangan bo‘lsa ham)",
+      "4) avval chet davlat fuqaroligida bo‘lib, undan chiqqan O‘zbekiston Respublikasi fuqarosi",
+      "5) psixiatriya yoki narkologiya muassasalarida hisobda turgan shaxs"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "67-modda: nomzod bo‘la olmaydi — «jinoyat sodir etganlikda ayblanayotgan shaxs; ilgari sudlangan yoki o‘ziga nisbatan jinoyat ishi reabilitatsiya qilmaydigan asoslar bo‘yicha tugatilgan shaxs; chet davlat fuqaroligiga ega bo‘lgan yoki… doimiy yashash huquqini tasdiqlovchi… hujjatga ega bo‘lgan shaxs; … psixiatriya yoki narkologiya muassasalarida hisobda turgan shaxs». Qonunda “ilgari sudlangan” deyilgan, sudlanganlikning tugallanganligi istisno emas — 1, 3, 5 to‘g‘ri. 2 xato: ma’muriy javobgarlik cheklov sifatida sanalmagan. 4 xato: cheklov hozirda chet davlat fuqaroligiga ega bo‘lishga taalluqli.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 67-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 67-modda: «…jinoyat sodir etganlikda ayblanayotgan shaxs; ilgari sudlangan yoki… reabilitatsiya qilmaydigan asoslar bo‘yicha tugatilgan shaxs; chet davlat fuqaroligiga ega bo‘lgan…; …psixiatriya yoki narkologiya muassasalarida hisobda turgan shaxs»"
+  },
+  {
+   "id": 1055,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, 68-modda staj fakti 759, 2576 bilan takror. 85-modda (vakolat muddati tugagan sudyaga kafolatlar) ga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 85-moddasi) Vakolatlari muddati tugagan sudyaning o‘rtacha oylik ish haqi uni yangi vakolatlar muddatiga qayta saylash yoki qayta tayinlash masalasi hal qilinayotgan davrda yoxud boshqa ish berilgunga qadar, lekin ko‘pi bilan ___ oygacha saqlab qolinadi.",
+    "payload": {
+     "options": [
+      "bir",
+      "olti",
+      "ikki",
+      "uch"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "85-modda: o‘rtacha oylik ish haqi «…yoxud boshqa ish berilgunga qadar, lekin ko‘pi bilan uch oygacha saqlab qolinadi»; shuningdek sudyaga avvalgi ishi (lavozimi) yoki unga teng boshqa ish beriladi. Bir, ikki va olti oylik muddatlar 85-moddada belgilanmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 85-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 85-modda: «…lekin ko‘pi bilan uch oygacha saqlab qolinadi»"
+  },
+  {
+   "id": 1237,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, “eng kam muddat” qat’iy deb berilgan, holbuki qonunda “qoida tariqasida”. 73-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 73-moddasi) Sudyani boshqa sudyalik lavozimiga o‘tkazish tartibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sudya vakolatlari muddati davrida o‘zining roziligi bilan Sudyalar oliy kengashi tomonidan boshqa sudyalik lavozimiga o‘tkazilishi mumkin",
+      "2) o‘tkazish masalasi Oliy sud Plenumining xulosasiga binoan ko‘rib chiqishga kiritiladi",
+      "3) bir sudning o‘zida sudyalik lavozimida bo‘lish muddati, qoida tariqasida, ikki yildan kam bo‘lmasligi kerak",
+      "4) xizmat zaruriyati bo‘lsa, sudya roziligisiz ham boshqa sudga o‘tkazilishi mumkin",
+      "5) Qoraqalpog‘iston Respublikasi sudi sudyasi Sudyalar oliy kengashi taqdimnomasiga binoan Jo‘qorg‘i Kenges tomonidan o‘tkaziladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "73-modda: sudya «…o‘zining roziligi bilan… Sudyalar oliy kengashi tomonidan boshqa sudyalik lavozimiga o‘tkazilishi mumkin»; Qoraqalpog‘iston Respublikasi sudi sudyasi «…Sudyalar oliy kengashi taqdimnomasiga binoan… Jo‘qorg‘i Kengesi tomonidan» o‘tkaziladi; «Bir sudning o‘zida sudyalik lavozimida bo‘lish muddati, qoida tariqasida, ikki yildan kam bo‘lmasligi kerak» — 1, 3, 5 to‘g‘ri. 2 xato: masala Oliy sud Plenumining emas, Sudyalar oliy malaka hay’atining xulosasiga binoan kiritiladi. 4 xato: o‘tkazish faqat sudyaning roziligi bilan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 73-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 73-modda: «…o‘zining roziligi bilan… Sudyalar oliy kengashi tomonidan…»; «…qoida tariqasida, ikki yildan kam bo‘lmasligi kerak»; «…Sudyalar oliy malaka hay’ati xulosasiga binoan… kiritiladi»"
+  },
+  {
+   "id": 1249,
+   "action": "rewrite",
+   "reason": "Bosh prokuror fakti 2216 bilan takror, stemda manba qavsi yo‘q. 64-moddaning boshqa kafolatlarini qamrab olgan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 64-moddasi) Sudyaning daxlsizligi kafolatlariga oid quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) sudyaga nisbatan jinoyat ishi faqat Bosh prokuror tomonidan qo‘zg‘atilishi mumkin",
+      "2) sudyani guvoh sifatida so‘roq qilish uchun chaqirishga Sudyalar oliy kengashi raisining roziligi bilan yo‘l qo‘yiladi",
+      "3) sudya Sudyalar oliy kengashining xulosasi olinmasdan va Oliy sud Plenumining roziligisiz jinoiy javobgarlikka tortilishi mumkin emas",
+      "4) sudyaga nisbatan jinoyat ishi Oliy sud sudloviga tegishlidir",
+      "5) sudyaga nisbatan qamoqqa olish tarzidagi ehtiyot chorasi har qanday jinoyat bo‘yicha ayb qo‘yilganda qo‘llanilishi mumkin"
+     ],
+     "options": [
+      "1, 4",
+      "2, 3",
+      "2, 5",
+      "3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "64-modda: jinoyat ishi «…faqat… Bosh prokurori tomonidan qo‘zg‘atilishi mumkin» (1 to‘g‘ri); sudya «…Sudyalar oliy kengashining xulosasi olinmasdan va… Oliy sudi Plenumining roziligisiz jinoiy javobgarlikka tortilishi, qamoqqa olinishi mumkin emas» (3 to‘g‘ri); «Sudyaga nisbatan jinoyat ishi… Oliy sudi sudloviga tegishlidir» (4 to‘g‘ri). 2 xato: guvoh yoki gumon qilinuvchi sifatida so‘roqqa chaqirishga tegishli sudyalar malaka hay’atining roziligi bilan yo‘l qo‘yiladi. 5 xato: qamoqqa olish faqat og‘ir yoki o‘ta og‘ir jinoyat yoki odam o‘limiga sabab bo‘lgan qasddan boshqa jinoyat bo‘yicha ayb qo‘yilganda qo‘llaniladi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 64-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 64-modda: «Sudyani… guvoh yoki gumon qilinuvchi sifatida so‘roq qilish uchun chaqirishga faqat tegishli sudyalar malaka hay’atining roziligi bilan yo‘l qo‘yiladi»; «…qamoqqa olish… faqat… og‘ir yoki o‘ta og‘ir jinoyat…»"
+  },
+  {
+   "id": 1250,
+   "action": "rewrite",
+   "reason": "“3 soat” fakti 99 bilan takror, qisqartma “SOK” stemda. 64-moddaning ma’muriy javobgarlikka tortish kafolatiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 64-moddasi) Sudya ___ xulosasi olinmasdan ma’muriy javobgarlikka tortilishi mumkin emas.",
+    "payload": {
+     "options": [
+      "Sudyalar oliy kengashining",
+      "tegishli malaka hay’atining",
+      "Oliy sud Plenumining",
+      "Oliy sud Rayosatining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "64-modda: «Sudya tegishli sudyalar malaka hay’atining xulosasi olinmasdan ma’muriy javobgarlikka tortilishi mumkin emas». Sudyalar oliy kengashining xulosasi va Oliy sud Plenumining roziligi jinoiy javobgarlikka tortish va qamoqqa olish uchun talab qilinadi; Oliy sud Rayosatiga bu borada vakolat berilmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 64-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 64-modda: «Sudya tegishli sudyalar malaka hay’atining xulosasi olinmasdan ma’muriy javobgarlikka tortilishi mumkin emas»"
+  },
+  {
+   "id": 1402,
+   "action": "rewrite",
+   "reason": "Fakt xato: 19-moddaga ko‘ra Oliy sud tarkibi — rais, birinchi o‘rinbosar, o‘rinbosarlar (hay’at raislari) va sudyalar; Plenum va Rayosat “tarkib” emas. 19 va 27-moddalar bo‘yicha raqamlangan fikrlar sifatida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19, 27-moddalari) O‘zbekiston Respublikasi Oliy sudining tarkibi va Rayosatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Rayosat majlislari zaruriyatga qarab, lekin har oyda kamida bir marta o‘tkaziladi",
+      "2) Rayosat a’zolarining soni O‘zbekiston Respublikasi Prezidenti tomonidan belgilanadi",
+      "3) Oliy sud raisi, uning birinchi o‘rinbosari va o‘rinbosarlari Rayosat tarkibiga lavozimi bo‘yicha kiradi",
+      "4) Rayosat a’zolarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir",
+      "5) Oliy sud rais, uning birinchi o‘rinbosari va o‘rinbosarlari — ma’muriy, fuqarolik, jinoyat va iqtisodiy ishlar bo‘yicha sudlov hay’atlari raislari hamda sudyalardan iborat"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-modda: Oliy sud «…rais, uning birinchi o‘rinbosari va o‘rinbosarlari — ma’muriy, fuqarolik, jinoyat va iqtisodiy ishlar bo‘yicha sudlov hay’atlari raislari hamda… sudyalaridan iboratdir». 27-modda: Rayosat Oliy sud sudyalaridan «…Plenumi tomonidan belgilanadigan miqdorda tuziladi»; rais, birinchi o‘rinbosar va o‘rinbosarlar unga lavozimi bo‘yicha kiradi; majlislar «…har oyda kamida bir marta o‘tkaziladi va… a’zolarining ko‘pchiligi hozir bo‘lgan taqdirda vakolatlidir». Demak, 1, 3, 5 to‘g‘ri. 2 xato: soni Prezident emas, Plenum tomonidan belgilanadi. 4 xato: uchdan ikki qism — Plenum kvorumi (22-modda), Rayosat uchun a’zolarning ko‘pchiligi yetarli.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19, 27-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 19-modda: «…rais, uning birinchi o‘rinbosari va o‘rinbosarlari — ma’muriy, fuqarolik, jinoyat va iqtisodiy ishlar bo‘yicha sudlov hay’atlari raislari hamda… sudyalaridan iboratdir»; 27-modda: «…Plenumi tomonidan belgilanadigan miqdorda tuziladi… har oyda kamida bir marta… ko‘pchiligi hozir bo‘lgan taqdirda vakolatlidir»"
+  },
+  {
+   "id": 1460,
+   "action": "rewrite",
+   "reason": "Turlar sonini so‘rash talqinga bog‘liq (sanash usuli), stemda manba yo‘q. 2-modda (sud tizimi tarkibi va unga kirmaydigan sud) normasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Quyidagi sudlardan qaysi biri ushbu Qonunda belgilangan O‘zbekiston Respublikasi sud tizimiga KIRMAYDI?",
+    "payload": {
+     "options": [
+      "fuqarolik ishlari bo‘yicha tumanlararo, tuman sudlari",
+      "O‘zbekiston Respublikasining Konstitutsiyaviy sudi",
+      "maxsus huquqiy rejimli hududdagi ixtisoslashgan sud",
+      "viloyatlar va Toshkent shahar ma’muriy sudlari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-modda: sud tizimi Konstitutsiyaviy sud, Oliy sud, harbiy sudlar, Qoraqalpog‘iston Respublikasi sudi va viloyat sudlari, Qoraqalpog‘iston Respublikasi ma’muriy sudi va viloyat ma’muriy sudlari, fuqarolik va jinoyat ishlari bo‘yicha tuman sudlari, tumanlararo iqtisodiy sudlar va tumanlararo ma’muriy sudlardan iborat. Uchinchi qism (2026-yil 25-iyuldan): «…Konstitutsiyaviy Qonuni bilan maxsus huquqiy rejim o‘rnatilgan hududda tashkil etiladigan ixtisoslashgan sud mazkur Qonunda belgilangan sud tizimiga kirmaydi». Qolgan uch sud birinchi qismda bevosita sanab o‘tilgan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 2-modda: «…ixtisoslashgan sud mazkur Qonunda belgilangan sud tizimiga kirmaydi…» (O‘RQ-1158, kuchga kirish 25.07.2026)"
+  },
+  {
+   "id": 1482,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, 70 yosh fakti 2542 kazusi bilan bir moddada takrorlanadi. 71-moddaning bir necha normasini qamrab olgan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 71-moddasi) Sudyaning vakolatlari muddati va lavozimda bo‘lishning eng yuqori yoshiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Oliy sud sudyasi lavozimida bo‘lishning eng yuqori yoshi — oltmish besh yosh",
+      "2) sudya birinchi marta besh yillik, navbatdagi o‘n yillik muddatga va lavozimda bo‘lishning muddatsiz davriga saylanadi yoki tayinlanadi",
+      "3) Oliy sud sudyasi lavozimida bo‘lishning eng yuqori yoshi uning roziligi bilan Prezident tomonidan besh yilgacha uzaytirilishi mumkin",
+      "4) sudyaning vakolatlari muddati uning sudyalik lavozimida bo‘lgan umumiy stajidan kelib chiqqan holda hisoblanadi",
+      "5) sudya vakolatlari muddati tugashi bilan pensiyaga chiqish huquqini yo‘qotadi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "71-modda: «Sudya birinchi marta besh yillik muddatga, navbatdagi o‘n yillik muddatga va lavozimda bo‘lishning muddatsiz davriga… saylanadi yoki tayinlanadi»; vakolatlar muddati «…sudyalik lavozimida bo‘lgan umumiy stajidan kelib chiqqan holda hisoblanadi»; Oliy sud sudyasining eng yuqori yoshi «…o‘zining roziligi bilan… Prezidenti tomonidan besh yilgacha… uzaytirilishi mumkin» — 2, 3, 4 to‘g‘ri. 1 xato: Oliy sud sudyasi uchun chegara yetmish yosh, oltmish besh — boshqa sudlar sudyalari uchun. 5 xato: «Sudya qonunchilikka muvofiq pensiyaga chiqish huquqini saqlab qoladi».",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 71-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 71-modda: «…Oliy sudi sudyasi lavozimida bo‘lishning eng yuqori yoshi yetmish yoshni, boshqa sudlar sudyalari uchun — oltmish besh yoshni tashkil etadi… Sudya… pensiyaga chiqish huquqini saqlab qoladi»"
+  },
+  {
+   "id": 1522,
+   "action": "rewrite",
+   "reason": "5–10–muddatsiz fakti boshqa partiyadagi 71-modda kazusi va 1482 bilan takror, stemda manba qavsi yo‘q. 78-modda (sudya vakolatlarini to‘xtatib turish) ga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 78-moddasi) Quyidagi holatlardan qaysilari tegishli sudyalar malaka hay’ati qarori bilan sudya vakolatlarini TO‘XTATIB TURISH uchun asos bo‘ladi?",
+    "payload": {
+     "statements": [
+      "1) sudya ustidan fuqarodan shikoyat kelib tushgan bo‘lsa",
+      "2) sudya davlat hokimiyati vakillik organlari saylovida deputatlikka nomzod sifatida ishtirok etayotgan bo‘lsa",
+      "3) sudya o‘z lavozimiga zid faoliyat bilan shug‘ullanayotgan bo‘lsa",
+      "4) sudya chet davlatga uzoq muddatli xizmat safariga yuborilgan bo‘lsa",
+      "5) sudyaga nisbatan jinoyat ishi qo‘zg‘atilgan bo‘lsa"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "78-modda: vakolatlar to‘xtatib turiladi, agar «sudya o‘z lavozimiga zid faoliyat bilan shug‘ullanayotgan bo‘lsa; sudyaga nisbatan tibbiy yo‘sindagi majburlov choralari qo‘llanilgan bo‘lsa; sudya… bedarak yo‘qolgan deb topilgan bo‘lsa; sudyaga nisbatan jinoyat ishi qo‘zg‘atilgan bo‘lsa; sudya… deputatlikka nomzod sifatida ishtirok etayotgan bo‘lsa» — 2, 3, 5 to‘g‘ri. Shikoyat kelib tushishi (1) va xizmat safari (4) ro‘yxatda yo‘q. To‘xtatib turish ish haqini to‘lashni to‘xtatishga sabab bo‘lmaydi (qamoqqa olish holati bundan mustasno).",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 78-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 78-modda: «…sudya o‘z lavozimiga zid faoliyat bilan shug‘ullanayotgan bo‘lsa; … sudyaga nisbatan jinoyat ishi qo‘zg‘atilgan bo‘lsa; sudya… deputatlikka nomzod sifatida ishtirok etayotgan bo‘lsa»"
+  },
+  {
+   "id": 1956,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, ikki faktni bitta “·” bilan birlashtirgan variantlar. 59-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 59-moddasi) Xalq maslahatchilariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) har bir sud uchun xalq maslahatchilari soni Sudyalar oliy kengashi tomonidan belgilanadi",
+      "2) xalq maslahatchisi fuqarolarning yashash yoki ish joyidagi yig‘ilishida ochiq ovoz berish yo‘li bilan ikki yarim yil muddatga saylanadi",
+      "3) xalq maslahatchilari sudlardagi vazifalarini bajarishga bir yilda ko‘pi bilan ikki haftaga navbatma-navbat chaqiriladi",
+      "4) sudda vazifani bajarish davrida xalq maslahatchisining ish joyidagi o‘rtacha ish haqi saqlanmaydi",
+      "5) o‘ttiz besh yoshdan kichik bo‘lmagan O‘zbekiston Respublikasi fuqarosi xalq maslahatchisi bo‘lishi mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "59-modda: «O‘ttiz besh yoshdan kichik bo‘lmagan, fuqarolarning yashash yoki ish joyidagi yig‘ilishida ochiq ovoz berish yo‘li bilan ikki yarim yil muddatga saylangan… fuqarosi xalq maslahatchisi bo‘lishi mumkin»; ular «…bir yilda ko‘pi bilan ikki haftaga navbatma-navbat chaqiriladi» — 2, 3, 5 to‘g‘ri. 1 xato: soni Sudyalar oliy kengashi emas, sudyalarning tegishli malaka hay’atlari tomonidan belgilanadi. 4 xato: «Shu davrda ularning ish joyidagi o‘rtacha ish haqi saqlanib qoladi».",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 59-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 59-modda: «O‘ttiz besh yoshdan kichik bo‘lmagan… ikki yarim yil muddatga saylangan…»; «…soni sudyalarning tegishli malaka hay’atlari tomonidan belgilanadi»; «…bir yilda ko‘pi bilan ikki haftaga… Shu davrda… o‘rtacha ish haqi saqlanib qoladi»"
+  },
+  {
+   "id": 2216,
+   "action": "rewrite",
+   "reason": "Bosh prokuror fakti 1249 bilan takror, “Bu qonuniymi?” stemi kontekstsiz va manbasiz. 64-moddaning boshqa kafolati (sudyaning xizmat xonasida tintuv) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 64-moddasi) Tergovchi jinoyat ishi bo‘yicha dalillarni olish uchun Toshkent shahar Yunusobod tuman sudi sudyasi Rahimovning xizmat xonasida tintuv o‘tkazmoqchi. Qaysi holatda tintuv qonuniy bo‘ladi?",
+    "payload": {
+     "options": [
+      "tuman prokurorining sanksiyasi va sud raisining xabardorligi bilan",
+      "sudning qarori bilan yoki Bosh prokurorning ruxsati bilan",
+      "tegishli sudyalar malaka hay’atining roziligi bilan",
+      "Sudyalar oliy kengashi raisining yozma roziligi bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "64-modda: sudyaning «…turar joyiga yoki xizmat xonasiga, foydalanadigan transportiga kirish, ularni ko‘zdan kechirish, ularda tintuv o‘tkazish… faqat sudning qaroriga binoan yoki O‘zbekiston Respublikasi Bosh prokurorining ruxsati bilan amalga oshirilishi mumkin». Tuman prokurorining sanksiyasi yetarli emas; malaka hay’atining roziligi sudyani guvoh yoki gumon qilinuvchi sifatida so‘roqqa chaqirish uchun talab qilinadi; Sudyalar oliy kengashi raisining roziligi bu harakat uchun nazarda tutilmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 64-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 64-modda: «…xizmat xonasiga… kirish… ularda tintuv o‘tkazish… faqat sudning qaroriga binoan yoki O‘zbekiston Respublikasi Bosh prokurorining ruxsati bilan amalga oshirilishi mumkin»"
+  },
+  {
+   "id": 2255,
+   "action": "rewrite",
+   "reason": "Stemda manba (bob, modda yo‘q) qavsi yo‘q, to‘g‘ri javob qisqa va umumiy. 55-modda bo‘yicha sudlovga taalluqlilik kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 55-moddasi) Fuqaro Aziz tuman hokimining unga yer uchastkasi berishni rad etgan qarori ustidan ommaviy-huquqiy munosabatdan kelib chiqqan shikoyat bilan birinchi instansiya sudiga murojaat qilmoqchi. Bu nizo qaysi sud tomonidan ko‘rib chiqiladi?",
+    "payload": {
+     "options": [
+      "fuqarolik ishlari bo‘yicha tumanlararo sud",
+      "tumanlararo iqtisodiy sud",
+      "viloyat sudining fuqarolik ishlari bo‘yicha sudlov hay’ati",
+      "tumanlararo ma’muriy sud"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "55-modda: tumanlararo ma’muriy sud «…davlat organlarining, fuqarolar o‘zini o‘zi boshqarish organlarining qarorlari, ular mansabdor shaxslarining xatti-harakatlari (harakatsizligi) ustidan berilgan, ommaviy-huquqiy munosabatlardan kelib chiqadigan shikoyatlar va arizalar bo‘yicha ma’muriy nizolarni» ko‘rib chiqadi. Hokim qarori ustidan shikoyat — ma’muriy nizo. Fuqarolik va iqtisodiy sudlar xususiy-huquqiy nizolarni ko‘radi; viloyat sudi bu ish bo‘yicha birinchi instansiya emas.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 55-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 55-modda: «Tumanlararo ma’muriy sud davlat organlarining… qarorlari… ustidan berilgan, ommaviy-huquqiy munosabatlardan kelib chiqadigan shikoyatlar va arizalar bo‘yicha ma’muriy nizolarni… ko‘rib chiqadi»"
+  },
+  {
+   "id": 2346,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, chalg‘ituvchilar absurd (“hech qanday majburiyat yo‘q”), to‘g‘ri variant kalit so‘zi stem bilan bog‘liq. 68 va 69-moddalar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 68, 69-moddalari) Ilk bor sudyalik lavozimiga tayinlanadigan nomzodlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) o‘qish davrida nomzodning asosiy ish joyidagi o‘rtacha oylik ish haqi saqlanadi",
+      "2) nomzodlar Sudyalar oliy kengashi huzuridagi Sudyalar oliy maktabida majburiy tartibda o‘qishi shart",
+      "3) Sudyalar oliy maktabi O‘zbekiston Respublikasi Oliy sudi huzurida faoliyat yuritadi",
+      "4) o‘qishning butun davrida nomzodning ish joyi (lavozimi) saqlanadi",
+      "5) Prezident tomonidan tayinlanadigan yoki kelishib olinadigan lavozimlarda ishlayotgan, beg‘ubor obro‘ga ega shaxslar istisno tariqasida Oliy maktabda o‘qitilmasdan tayinlanishi mumkin"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "68-modda: nomzodlar «…Sudyalar oliy kengashi huzuridagi Sudyalar oliy maktabida majburiy tartibda o‘qishi shart. O‘qish davrida ular asosiy ish joyi bo‘yicha o‘rtacha oylik ish haqi saqlanmagan holda… ozod etiladi, biroq o‘qishning butun davrida ish joyi (lavozimi) saqlanadi». 69-modda: Prezident tayinlaydigan yoki kelishib oladigan lavozimlardagi beg‘ubor obro‘li shaxslar «…istisno tariqasida… o‘qitilmagan holda» tayinlanishi mumkin. Demak, 2, 4, 5 to‘g‘ri. 1 xato: o‘rtacha oylik ish haqi saqlanmaydi. 3 xato: Oliy maktab Oliy sud emas, Sudyalar oliy kengashi huzurida.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 68, 69-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 68-modda: «…Sudyalar oliy kengashi huzuridagi Sudyalar oliy maktabida majburiy tartibda o‘qishi shart… o‘rtacha oylik ish haqi saqlanmagan holda… ish joyi (lavozimi) saqlanadi»; 69-modda: «…istisno tariqasida… o‘qitilmagan holda ilk bor sudyalik lavozimlariga tayinlanishi mumkin»"
+  },
+  {
+   "id": 2542,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, “Bu mumkinmi?” savoli ochiq; variantlardagi “3 yil”, “Senat 2 yil” kabi absurd variantlar. 71-modda bo‘yicha aniq kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 71-moddasi) Andijon viloyati Asaka tuman fuqarolik ishlari bo‘yicha sudi sudyasi Nodira 2026-yil sentabrda 65 yoshga to‘ldi va sudyalik faoliyatini davom ettirishni istaydi. Qonunga ko‘ra qaysi yechim to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Prezident tomonidan uning roziligi bilan besh yilgacha uzaytirilishi mumkin",
+      "Sudyalar oliy kengashi tomonidan besh yilgacha uzaytirilishi mumkin",
+      "Sudyalar oliy kengashi tomonidan uch yilgacha uzaytirilishi mumkin",
+      "uzaytirish mumkin emas, chunki chegaraviy yosh qat’iy belgilangan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "71-modda: lavozimda bo‘lishning eng yuqori yoshi «…boshqa sudlar sudyalari uchun — oltmish besh yoshni tashkil etadi»; «…boshqa sudlar sudyasining yoshi esa… Sudyalar oliy kengashi tomonidan xuddi shunday besh yilgacha uzaytirilishi mumkin». Prezident besh yilgacha faqat Oliy sud sudyasining (chegara — yetmish yosh) yoshini uzaytiradi; uch yillik muddat qonunda yo‘q; uzaytirish imkoniyati qonunda bevosita nazarda tutilgan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 71-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 71-modda: «…boshqa sudlar sudyalari uchun — oltmish besh yoshni… boshqa sudlar sudyasining yoshi esa… Sudyalar oliy kengashi tomonidan xuddi shunday besh yilgacha uzaytirilishi mumkin»"
+  },
+  {
+   "id": 2552,
+   "action": "rewrite",
+   "reason": "Modda raqami xato (tushuntirish berish vakolati 22-moddada), to‘g‘ri variant stemdagi “majburiy” so‘zi bilan sizib chiqadi. 23-modda (Plenum qarorining kuchga kirishi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) O‘zbekiston Respublikasi Oliy sudi Plenumining qarori qachondan e’tiboran qonuniy kuchga kiradi?",
+    "payload": {
+     "options": [
+      "rasmiy nashrda e’lon qilingan kundan",
+      "Oliy sud raisi imzolagan kundan keyin o‘n kun o‘tgach",
+      "qabul qilingan kundan",
+      "Adliya vazirligida ro‘yxatdan o‘tkazilgan kundan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-modda: «…Oliy sudi Plenumining qarori qabul qilingan kundan e’tiboran qonuniy kuchga kiradi va… Oliy sudining rasmiy nashrlarida e’lon qilinadi». E’lon qilish — kuchga kirish sharti emas, keyingi harakat; qaror Oliy sud raisi va Plenum kotibi tomonidan imzolanadi, lekin o‘n kunlik muddat yo‘q; Adliya vazirligida ro‘yxatdan o‘tkazish Plenum qarorlariga nisbatan nazarda tutilmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 23-modda: «…Plenumining qarori qabul qilingan kundan e’tiboran qonuniy kuchga kiradi va… rasmiy nashrlarida e’lon qilinadi»"
+  },
+  {
+   "id": 2576,
+   "action": "rewrite",
+   "reason": "Manba yo‘q (source_note null), chap ustunda staj va yosh aralash (bir xil turdagi juftliklar emas), 68-modda fakti 759, 1055 bilan takror. 70-modda (sud raislarini lavozimga saylash/tayinlash) bo‘yicha moslashtirishga ko‘chirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 70-moddasi) Sud raisi lavozimi va uni lavozimga saylovchi (tayinlovchi) organni moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasi Oliy sudi raisi",
+      "Samarqand viloyat sudi raisi",
+      "Urgut tuman jinoyat ishlari bo‘yicha sudi raisi",
+      "Qoraqalpog‘iston Respublikasi sudi raisi"
+     ],
+     "right": [
+      "Prezident (Sudyalar oliy kengashi taqdimnomasiga binoan)",
+      "Sudyalar oliy kengashi",
+      "Oliy Majlis Senati (Prezident taqdimnomasiga binoan)",
+      "Jo‘qorg‘i Kenges (Jo‘qorg‘i Kenges Raisi taqdimnomasiga binoan)"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    "explanation": "70-modda: Oliy sud raisi «…Prezidentining taqdimnomasiga binoan… Senati tomonidan saylanadi»; viloyat sudi raisi «…Sudyalar oliy kengashining taqdimnomasiga binoan… Prezidenti tomonidan lavozimga tayinlanadi»; Qoraqalpog‘iston Respublikasi sudi raisi Sudyalar oliy kengashining Prezident bilan kelishilgan xulosasi asosida «…Jo‘qorg‘i Kengesi Raisining taqdimnomasiga binoan… Jo‘qorg‘i Kengesi tomonidan saylanadi»; tuman sudi raisi «…Sudyalar oliy kengashi tomonidan lavozimga tayinlanadi».",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 70-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 70-modda: «…Oliy sudi raisi… Prezidentining taqdimnomasiga binoan… Senati tomonidan saylanadi. Viloyat… sudi… raisi… Prezidenti tomonidan lavozimga tayinlanadi… Tumanlararo, tuman, shahar sudi… raisi… Sudyalar oliy kengashi tomonidan lavozimga tayinlanadi»"
+  },
+  {
+   "id": 2655,
+   "action": "rewrite",
+   "reason": "Qonun tuzilishi (bob soni) haqidagi texnik savol — huquqiy mazmunsiz, stemda modda yo‘q. 12-modda (sud ishlarini yuritishning oshkoraligi) normasiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Barcha sudlarda ishlar ochiq ko‘riladi. Ishlarni yopiq sud majlisida ko‘rib chiqishga qaysi holatda yo‘l qo‘yiladi?",
+    "payload": {
+     "options": [
+      "faqat qonunda belgilangan hollarda",
+      "sud raisining asoslantirilgan farmoyishi bilan",
+      "ishda ishtirok etuvchi har qanday shaxsning iltimosiga ko‘ra",
+      "prokurorning yozma talabiga binoan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: «Barcha sudlarda ishlar ochiq ko‘riladi. Ishlarni yopiq sud majlisida ko‘rib chiqishga faqat qonunda belgilangan hollarda yo‘l qo‘yiladi». Sud raisining farmoyishi, tarafning iltimosi yoki prokurorning talabi o‘z-o‘zidan yopiq majlis uchun asos bo‘lmaydi — asos faqat qonunda (protsessual kodekslarda) ko‘rsatilgan bo‘lishi kerak. Majlis zalidagi shaxslar va OAV vakillari qonunda belgilangan tartibda foto, video va audio yozuv qilishi mumkin.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 12-modda: «Ishlarni yopiq sud majlisida ko‘rib chiqishga faqat qonunda belgilangan hollarda yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 2700,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, oddiy raqam savoli. 82-modda bo‘yicha qo‘shimcha ta’tilni hisobga oladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 82-moddasi) Sudya Malika 12 yillik sudyalik ish stajiga ega va o‘z xohishiga ko‘ra qo‘shimcha ta’til olmoqchi. U bir yilda jami eng ko‘pi bilan necha kalendar kunlik mehnat ta’tiliga ega bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "30 kalendar kun",
+      "36 kalendar kun",
+      "42 kalendar kun",
+      "45 kalendar kun"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "82-modda: «Sudyalarga har yili o‘ttiz kalendar kunidan iborat mehnat ta’tili beriladi. O‘n yildan ortiq sudyalik ish stajiga ega bo‘lgan sudyalarga o‘z xohishiga ko‘ra olti kalendar kunigacha qo‘shimcha mehnat ta’tili berilishi mumkin». 30 + 6 = 36 kun. 30 kun qo‘shimcha ta’tilni hisobga olmaydi; 42 va 45 kun qonunda belgilanmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 82-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 82-modda: «…o‘ttiz kalendar kunidan iborat mehnat ta’tili… O‘n yildan ortiq sudyalik ish stajiga ega bo‘lgan sudyalarga… olti kalendar kunigacha qo‘shimcha mehnat ta’tili…»"
+  },
+  {
+   "id": 2714,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q; xuddi shu fakt (5 yil, ikki muddat) boshqa partiyadagi 72-modda kazusida bor. 72-moddaning boshqa normalarini ham qamrab olgan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 72-moddasi) Sud raisi, rais o‘rinbosarining vakolatlariga oid quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) sud raisi, rais o‘rinbosarining vakolatlari muddati besh yil",
+      "2) rais vakolatlari muddati o‘tgach, uning sudyalik vakolatlari ham tugaydi",
+      "3) shaxs ayni bir sudda ketma-ket ikki muddatdan ortiq rais, rais o‘rinbosari lavozimini egallab turishi mumkin emas",
+      "4) rais o‘rinbosarining vakolatlari muddati uch yil",
+      "5) sudda bo‘sh sudyalik lavozimi bo‘lmasa, sobiq rais o‘zining roziligi bilan qolgan muddatga boshqa sudga sudyalik lavozimiga o‘tkaziladi"
+     ],
+     "options": [
+      "1, 3",
+      "2, 5",
+      "3, 4",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "72-modda: «Sud raisi, rais o‘rinbosarining vakolatlari muddati besh yil. Shaxs ayni bir sudda ketma-ket ikki muddatdan ortiq… egallab turishi mumkin emas» (1, 3 to‘g‘ri). Vakolat muddati o‘tganda «…uning sudyalik vakolatlari saqlanib qoladi», bo‘sh lavozim bo‘lmasa, roziligi bilan qolgan muddatga boshqa sudga o‘tkaziladi (5 to‘g‘ri). 2 xato: sudyalik vakolatlari tugamaydi. 4 xato: rais o‘rinbosari uchun ham muddat besh yil.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 72-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 72-modda: «Sud raisi, rais o‘rinbosarining vakolatlari muddati besh yil… sudyalik vakolatlari saqlanib qoladi… o‘zining roziligi bilan… boshqa sudga sudyalik lavozimiga o‘tkaziladi»"
+  },
+  {
+   "id": 2744,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, SOK qisqartmasi variantlarda, “67-modda” noto‘g‘ri (tartib 69-moddada). 69-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 69-moddasi) O‘zbekiston Respublikasi Oliy sudining sudyasi qanday tartibda lavozimga keladi?",
+    "payload": {
+     "options": [
+      "Sudyalar oliy kengashining taqdimnomasiga binoan Prezident tomonidan tayinlanadi",
+      "Prezident taqdimnomasiga binoan Oliy Majlis Qonunchilik palatasi tomonidan saylanadi",
+      "malaka hay’ati xulosasiga ko‘ra Sudyalar oliy kengashi tomonidan tayinlanadi",
+      "Prezident taqdimnomasiga binoan Oliy Majlis Senati tomonidan saylanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "69-modda: «O‘zbekiston Respublikasi Oliy sudi sudyasi… Sudyalar oliy kengashining tavsiyasi asosida… Prezidentining taqdimnomasiga binoan… Senati tomonidan saylanadi». Sudyalar oliy kengashi taqdimnomasiga binoan Prezident viloyat sudlari raislari va rais o‘rinbosarlarini tayinlaydi (70-modda); Sudyalar oliy kengashi viloyat, tuman sudlari sudyalarini tayinlaydi; Qonunchilik palatasi sudyalarni saylamaydi. Senat Oliy sud sudyasini Sudyalar oliy kengashining tavsiyasi asosida saylaydi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 69-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 69-modda: «O‘zbekiston Respublikasi Oliy sudi sudyasi… Sudyalar oliy kengashining tavsiyasi asosida… Prezidentining taqdimnomasiga binoan… Senati tomonidan saylanadi»"
+  },
+  {
+   "id": 2754,
+   "action": "rewrite",
+   "reason": "Faqat chora sonini so‘raydi, manba “11-bob”. 76-modda bo‘yicha choralar mazmunini tekshiruvchi raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 76-moddasi) Sudyalarning malaka hay’ati intizomiy javobgarlikka tortilgan sudyaga quyidagi jazo choralaridan qaysilarini qo‘llashi mumkin?",
+    "payload": {
+     "statements": [
+      "1) o‘rtacha oylik ish haqining ellik foizigacha miqdorda jarima",
+      "2) malaka darajasini bir pog‘onaga pasaytirish",
+      "3) roziligisiz boshqa sudga o‘tkazish",
+      "4) hayfsan",
+      "5) vakolatlarini muddatidan ilgari tugatish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "76-modda: malaka hay’ati quyidagi choralardan birini qo‘llashi mumkin: «ogohlantirish; hayfsan; o‘rtacha oylik ish haqining o‘ttiz foizidan ortiq bo‘lmagan miqdorda jarima; malaka darajasini bir pog‘onaga pasaytirish; vakolatlarini muddatidan ilgari tugatish» — 2, 4, 5 to‘g‘ri. 1 xato: jarima ellik emas, o‘ttiz foizdan oshmasligi kerak. 3 xato: boshqa sudga o‘tkazish intizomiy jazo emas va 73-moddaga ko‘ra faqat sudyaning roziligi bilan amalga oshiriladi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 76-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 76-modda: «…ogohlantirish; hayfsan; o‘rtacha oylik ish haqining o‘ttiz foizidan ortiq bo‘lmagan miqdorda jarima; malaka darajasini bir pog‘onaga pasaytirish; vakolatlarini muddatidan ilgari tugatish»"
+  },
+  {
+   "id": 2919,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q; “to‘rt oyda bir marta” fakti 782 dagi fikrlarga kiritildi. 21-moddaning boshqa normasi (qaror loyihalarini yuborish muddati) ga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Qonunchilikni qo‘llash masalalariga doir qarorlar loyihalari O‘zbekiston Respublikasi Oliy sudi Plenumining a’zolariga va boshqa manfaatdor tashkilotlarga majlisdan ___ kun ilgari yuboriladi.",
+    "payload": {
+     "options": [
+      "o‘n",
+      "yigirma",
+      "o‘n besh",
+      "o‘ttiz"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: Plenum «…zaruriyatga qarab, lekin to‘rt oyda kamida bir marta chaqiriladi. Qonunchilikni qo‘llash masalalariga doir qarorlar loyihalari… majlisdan yigirma kun ilgari yuboriladi». O‘n, o‘n besh va o‘ttiz kunlik muddatlar 21-moddada belgilanmagan.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz, “Sudlar to‘g‘risida”gi O‘RQ-703 (28.07.2021) 21-modda: «…qarorlar loyihalari… majlisdan yigirma kun ilgari yuboriladi»"
+  }
+ ]
+}

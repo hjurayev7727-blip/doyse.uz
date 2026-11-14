@@ -1,0 +1,1379 @@
+{
+ "batch": 21,
+ "items": [
+  {
+   "id": 198,
+   "action": "rewrite",
+   "reason": "Asl savolda 1992-yilgi Konstitutsiya raqamlari (44, 35) va noto‘g‘ri bog‘lanish bor edi; 2023-yilgi Konstitutsiya matniga ko‘ra qayta tuzildi, manba qavsi qo‘shildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 40, 48, 49, 55-moddalari) Inson huquqini uni mustahkamlagan Konstitutsiya moddasi bilan moslang (bu huquqlar iste’molchilar huquqlarini himoya qilishning konstitutsiyaviy asosini tashkil etadi).",
+    "payload": {
+     "left": [
+      "davlat organlariga ariza, taklif va shikoyat bilan murojaat qilish huquqi",
+      "sog‘lig‘ini saqlash va malakali tibbiy xizmatdan foydalanish huquqi",
+      "qulay atrof-muhitga va uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqi",
+      "huquq va erkinliklarini sud orqali himoya qilish huquqi"
+     ],
+     "right": [
+      "55-modda",
+      "40-modda",
+      "49-modda",
+      "48-modda"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "Konstitutsiya 40-moddasi: «Har kim … davlat organlariga … arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqiga ega». 48-modda: «Har kim sog‘lig‘ini saqlash va malakali tibbiy xizmatdan foydalanish huquqiga ega». 49-modda: «Har kim qulay atrof-muhitga, uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega». 55-modda: «Har kimga o‘z huquq va erkinliklarini sud orqali himoya qilish … huquqi kafolatlanadi». Iste’molchilar huquqlari to‘g‘risidagi Qonunning 4-moddasidagi sudga murojaat qilish, xavfsiz tovar talab qilish huquqlari shu normalarga tayanadi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 40, 48, 49, 55-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 Konstitutsiya 40-modda: «Har kim … arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqiga ega»; 48-modda: «sog‘lig‘ini saqlash va malakali tibbiy xizmatdan foydalanish»; 49-modda: «qulay atrof-muhitga»; 55-modda: «sud orqali himoya qilish … kafolatlanadi»"
+  },
+  {
+   "id": 249,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «7 kunda pul qaytarish» qoidasi amaldagi qonunda yo‘q; mavzu (pul qaytarish) saqlanib, 28¹-moddadagi neustoyka bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Kamola internet-do‘kondan axborot tizimi orqali 800 000 so‘mlik ko‘ylak buyurtma qildi va to‘lovni amalga oshirdi. Shartnoma bekor qilingach, sotuvchi pulni shartnomada belgilangan muddatdan 6 kun kechiktirib qaytardi. Kamola qonunga ko‘ra qancha neustoyka (penya) talab qilishga haqli?",
+    "payload": {
+     "options": [
+      "48 000 so‘m",
+      "24 000 so‘m",
+      "8 000 so‘m",
+      "96 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28¹-modda: pul shartnomada belgilangan muddatda qaytarilmasa, sotuvchi «har bir kechiktirilgan kun uchun qaytarilishi lozim bo‘lgan pul summasining bir foizi miqdorida neustoyka (penya)» to‘laydi, uning miqdori qaytariladigan summadan oshmasligi kerak. 800 000 × 1% × 6 = 48 000 so‘m. 24 000 so‘m — 12¹-moddadagi 0,5 foizlik stavka bilan hisoblangan; 8 000 so‘m — faqat bir kunlik summa; 96 000 so‘m — stavka ikki baravar oshirilgan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 28¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 28¹-модда: «…ҳар бир кечиктирилган кун учун қайтарилиши лозим бўлган пул суммасининг бир фоизи миқдорида неустойка (пеня) тўлайди. Бунда неустойканинг (пенянинг) миқдори қайтарилиши лозим бўлган пул суммасидан ошиб кетиши мумкин эмас.»"
+  },
+  {
+   "id": 259,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «javob beradimi?» tipidagi bahsli savol edi; import qiluvchi haqidagi ma’lumot talabi (6-modda) bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Tovar haqidagi ma’lumotga qo‘yiladigan talablar to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) import qilinadigan tovarlar uchun ishlab chiqaruvchining hamda import qiluvchining nomi va joylashgan yeri ko‘rsatilishi shart;",
+      "2) tovar kelib chiqqan mamlakatning nomi ko‘rsatilishi shart;",
+      "3) tovar haqidagi ma’lumot iste’molchiga ishlab chiqaruvchi tanlagan istalgan tilda taqdim etiladi;",
+      "4) tovar haqida zarur axborot yo‘qligi uning realizatsiyasini tuman hokimining qarori bilan to‘xtatib turishga asos bo‘ladi;",
+      "5) litsenziyalar va ruxsat etish xususiyatiga ega hujjatlarning QR-kodi ko‘rsatilishi shart."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: ma’lumotda «ishlab chiqaruvchining … to‘liq nomi va joylashgan yeri …, litsenziyalar va ruxsat etish xususiyatiga ega hujjatlarning QR-kodi …, import qilinadigan tovarlar uchun esa ishlab chiqaruvchining hamda import qiluvchining nomi va joylashgan yeri», shuningdek «tovar kelib chiqqan mamlakatning nomi» ko‘rsatilishi shart — 1, 2, 5 to‘g‘ri. Ma’lumot davlat tilida taqdim etiladi, qo‘shimcha ravishda boshqa tillarda ham berilishi mumkin — 3 xato. Zarur axborot yo‘qligi realizatsiyani «tegishli davlat boshqaruvi organining ko‘rsatmasi bo‘yicha» to‘xtatib turishga sabab bo‘ladi, hokim qarori bilan emas — 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 6-модда: «…импорт қилинадиган товарлар учун эса ишлаб чиқарувчининг ҳамда импорт қилувчининг номи ва жойлашган ери…»; «товар келиб чиққан мамлакатнинг номи»; «…тегишли давлат бошқаруви органининг кўрсатмаси бўйича тўхтатиб турилишига сабаб бўлади»"
+  },
+  {
+   "id": 389,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, javob variantlarda sizib chiqar edi; 10-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Tovar uchun haq to‘lash shakli va tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) haq to‘lash shakli va tartibi iste’molchi bilan sotuvchi o‘rtasidagi kelishuvga binoan belgilanadi;",
+      "2) tovarni kassa yoki tovar chekini bermasdan sotish taqiqlanadi;",
+      "3) sotuvchi naqd pulsiz to‘lov uchun tovarning ayni bir modeliga yuqoriroq narx belgilashi mumkin;",
+      "4) naqd pulsiz shaklda haq to‘langanda iste’molchilarga rag‘batlantirishlar berilishi mumkin;",
+      "5) tovarlarni kreditga sotish faqat sotuvchi o‘zi belgilagan tartibda amalga oshiriladi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: haq to‘lash shakli va tartibi «iste’molchi bilan sotuvchi … o‘rtasidagi kelishuvga binoan belgilanadi» (1); «Tovarni kassa yoki tovar chekini bermasdan sotish taqiqlanadi» (2); naqd pulsiz to‘langanda «rag‘batlantirishlar berilishi mumkin» (4). Haq to‘lash shakliga qarab ayni bir modelga har xil narx belgilash taqiqlangan — 3 xato. Kreditga sotish sotuvchi belgilagan emas, «qonunchilikda belgilangan tartibda» amalga oshiriladi — 5 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 10-модда: «Товарни касса ёки товар чекини бермасдан сотиш тақиқланади»; «…ҳақ тўлаш шаклига қараб … ҳар хил нархлар (тарифлар) белгилаши … тақиқланади»; «Товарларни кредитга сотиш қонунчиликда белгиланган тартибда амалга оширилади»"
+  },
+  {
+   "id": 442,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh faqat «29-modda» edi; sudlov va davlat boji bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Samarqandda yashovchi Javlon Toshkentda joylashgan «Smart Savdo» MChJdan telefon sotib oldi. Telefon nuqsoni tufayli Javlonning Samarqanddagi uyida mol-mulkiga zarar yetkazildi. Qonunda boshqacha qoida nazarda tutilmagan deb hisoblang. Javlon da’voni qaysi sudga taqdim etishi mumkin va davlat boji masalasi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Toshkent yoki Samarqanddagi sudga; davlat boji to‘lashdan ozod qilinadi",
+      "faqat Toshkentdagi sudga; davlat boji to‘lashdan ozod qilinadi",
+      "Toshkent yoki Samarqanddagi sudga; davlat bojini umumiy tartibda to‘laydi",
+      "faqat Samarqanddagi sudga; davlat bojini umumiy tartibda to‘laydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda: da’volar «javobgar, iste’molchi joylashgan yerdagi yoki zarar yetkazilgan joydagi sudga taqdim etiladi» — javobgar Toshkentda, iste’molchi va zarar joyi Samarqandda, demak ikkala shahar sudi ham mumkin. Shu moddaga ko‘ra iste’molchilar o‘z huquqlarining buzilishi bilan bog‘liq da’volar bo‘yicha «davlat boji to‘lashdan ozod qilinadilar». Faqat bitta sudni ko‘rsatgan variantlar sudlovni toraytiradi; davlat boji to‘lanadi degan variantlar 29-moddaga zid.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 29-модда: «Даъволар … жавобгар, истеъмолчи жойлашган ердаги ёки зарар етказилган жойдаги судга тақдим этилади»; «Истеъмолчилар … даъволар бўйича … давлат божи тўлашдан озод қилинадилар»"
+  },
+  {
+   "id": 454,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, variantlarda o‘ylab topilgan organlar bor edi; 23-moddadagi ro‘yxat bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Moddada iste’molchilarning huquqlarini himoya qilish uchun maxsus vakolat berilgan davlat organlari sifatida nomma-nom ko‘rsatilganlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) Monopoliyaga qarshi kurashish qo‘mitasi huzuridagi Iste’molchilar huquqlarini himoya qilish agentligi;",
+      "2) Sog‘liqni saqlash vazirligi;",
+      "3) Adliya vazirligi;",
+      "4) Qurilish vazirligi;",
+      "5) Ichki ishlar vazirligi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "23-modda: maxsus vakolat berilgan davlat organlari — «Monopoliyaga qarshi kurashish qo‘mitasi huzuridagi Iste’molchilar huquqlarini himoya qilish agentligi; … O‘zbekiston texnik jihatdan tartibga solish agentligi; Sog‘liqni saqlash vazirligi; Qurilish vazirligi; Ekologiya va atrof-muhitni muhofaza qilish davlat qo‘mitasi» hamda boshqa nazorat organlari. Demak 1, 2, 4 to‘g‘ri. Adliya vazirligi va Ichki ishlar vazirligi bu ro‘yxatda nomma-nom ko‘rsatilmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 23-модда: «…Монополияга қарши курашиш қўмитаси ҳузуридаги Истеъмолчилар ҳуқуқларини ҳимоя қилиш агентлиги; … Соғлиқни сақлаш вазирлиги; Ўзбекистон Республикаси Қурилиш вазирлиги…»"
+  },
+  {
+   "id": 529,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob eng uzun va batafsil variant edi; 19-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Ijrochi shartnoma shartlarini ish sifatini yomonlashtirgan darajada jiddiy buzdi. Iste’molchi o‘z xohishiga ko‘ra qaysi talablarni qo‘yishga haqli?",
+    "payload": {
+     "statements": [
+      "1) nuqsonlarni bepul bartaraf etish;",
+      "2) bajarilgan ish bahosini nuqsonlarga mutanosib ravishda kamaytirish;",
+      "3) ishni boshqa ijrochiga bajartirib, xarajatni ikki baravar undirish;",
+      "4) ish uchun kafolat muddatini ikki baravar uzaytirish;",
+      "5) ishning takroran bajarilishi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-moddaning to‘rtinchi qismi: iste’molchi «nuqsonlar bepul bartaraf etilishini, bajarilgan ish … bahosi nuqsonlarga mutanosib ravishda kamaytirilishini, … boshqa buyum bepul tayyorlab berilishini yoxud ishning takroran bajarilishini yoinki shartnoma bekor qilinib, ko‘rilgan zarar to‘liq qoplanishini» talab qilishga haqli — 1, 2, 5 to‘g‘ri. Boshqa ijrochi xarajatini ikki baravar undirish va kafolat muddatini ikki baravar uzaytirish bu ro‘yxatda yo‘q (ikki baravar qiymat faqat yo‘qotilgan material uchun to‘lanadi).",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 19-модда: «…нуқсонлар бепул бартараф этилишини, бажарилган иш … баҳоси нуқсонларга мутаносиб равишда камайтирилишини, … ёхуд ишнинг такроран бажарилишини ёинки шартнома бекор қилиниб, кўрилган зарар тўлиқ қопланишини талаб қилишга ҳақли»"
+  },
+  {
+   "id": 541,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, variantda xato atama («ish beruvchi») bor edi; 11-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Ishlab chiqaruvchining kafillik majburiyatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) uzoq muddat foydalaniladigan barcha turdagi tovarlarga ishlab chiqaruvchi kafolat muddati belgilashi lozim;",
+      "2) kafolat muddati, tovar sotilgan kunni aniqlash mumkin bo‘lsa ham, tovar ishlab chiqarilgan kundan hisoblanadi;",
+      "3) butlovchi buyumlarning kafolat muddati, qonunchilikda boshqacha qoida bo‘lmasa, asosiy buyumning kafolat muddatidan kam bo‘lmasligi lozim;",
+      "4) kafolat muddati tovar pasportida yoki tovar bilan birga beriladigan boshqa hujjatda ko‘rsatiladi;",
+      "5) xizmat muddati bo‘lmasa, ishlab chiqaruvchi tovar ishlab chiqarishdan olib tashlangach besh yil mobaynida ehtiyot qismlar ishlab chiqarishi shart."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: uzoq muddat foydalaniladigan barcha turdagi tovarlarga ishlab chiqaruvchi «kafolat muddati belgilashi lozim» (1); butlovchi buyumlarning kafolat muddati «asosiy buyumning kafolat muddatidan kam bo‘lmasligi lozim» (3); kafolat muddati «tovarning pasportida yoki … boshqa hujjatda ko‘rsatiladi» (4). Kafolat muddati sotilgan kundan hisoblanadi, ishlab chiqarilgan kundan faqat sotilgan kunni aniqlab bo‘lmaganda — 2 xato. Ehtiyot qismlar xizmat muddati bo‘lmasa o‘n yil mobaynida ishlab chiqariladi — 5 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 11-модда: «Кафолат муддати товар истеъмолчига сотилган … кундан бошлаб ҳисобланади. Агар товар сотилган кунни аниқлашнинг имкони бўлмаса, бу муддат товар ишлаб чиқарилган кундан…»; «…ўн йил мобайнида етарли ҳажмда ва турда эҳтиёт қисмлари ишлаб чиқариши…»"
+  },
+  {
+   "id": 556,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «7 kun ichida sababsiz qaytarish» qoidasi amaldagi qonunda yo‘q; masofadan savdo mavzusi 28¹-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Sherzod veb-sayt orqali tavsif bo‘yicha quloqchin buyurtma qildi. Yetkazilgan tovarni ko‘zdan kechirish uchun qadog‘ini ochganida quloqchin modeli saytdagi tavsifga mos emasligi ma’lum bo‘ldi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "almashtirish yoki pulni qaytarishni talab qila oladi, qaytarish xarajatlari sotuvchi zimmasida",
+      "almashtirish yoki pulni qaytarishni talab qila oladi, qaytarish xarajatlari Sherzod zimmasida",
+      "qadoq ochilgani sababli Sherzod shartnomani bekor qilish huquqidan mahrum bo‘ladi",
+      "Sherzod faqat narxni mutanosib kamaytirishni talab qila oladi, almashtirish mumkin emas"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28¹-modda: tovar tavsifga mos bo‘lmasa, iste’molchi «uni almashtirishni yoki pul summasini qaytarishni talab qilish huquqiga ega»; «Tovarni qaytarib berish bilan bog‘liq barcha xarajatlar sotuvchining (ijrochining) zimmasida bo‘ladi». Tovarni ko‘zdan kechirish maqsadida qadoqni ochish iste’molchini shartnomani bekor qilish huquqidan mahrum etmaydi — 3-variant xato. Xarajatlarni iste’molchiga yuklash va faqat narxni kamaytirish bilan cheklash qonunga zid.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 28¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 28¹-модда: «Товар намунага ва (ёки) тавсифга мувофиқ бўлмаган ҳолларда, истеъмолчи уни алмаштиришни ёки пул суммасини қайтаришни талаб қилиш ҳуқуқига эга. Товарни қайтариб бериш билан боғлиқ барча харажатлар сотувчининг (ижрочининг) зиммасида бўлади.»"
+  },
+  {
+   "id": 597,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «7 kunlik sababsiz qaytarish» qoidasi amaldagi qonunda yo‘q; 28¹-moddaning boshqa normasiga ko‘chirildi, takror fakt olib tashlandi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Axborot tizimlaridan foydalangan holda tuziladigan shartnoma bo‘yicha tovar realizatsiya qilinganda sotuvchi shartnoma tuzilgunga qadar iste’molchiga o‘zining nomi, manzili va shikoyatlarni qabul qilish tartibi haqidagi ma’lumotni qaysi tilda taqdim etishi kerak?",
+    "payload": {
+     "options": [
+      "davlat tilida yoki taraflar kelishuviga ko‘ra boshqa tilda",
+      "faqat davlat tilida, boshqa tilda berish taqiqlanadi",
+      "sotuvchi tanlagan istalgan tilda, kelishuv talab etilmaydi",
+      "faqat iste’molchi fuqarosi bo‘lgan davlatning tilida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28¹-modda: sotuvchi iste’molchiga shartnoma tuzilgunga qadar «davlat tilida yoki taraflarning kelishuviga ko‘ra boshqa tilda» ma’lumotlarni, jumladan sotuvchining nomi, manzili va shikoyatlarni qabul qilish tartibini taqdim etishi kerak. Boshqa tilda berish taqiqlanmagan, lekin bu taraflar kelishuviga bog‘liq; sotuvchi bir tomonlama til tanlay olmaydi; iste’molchi fuqaroligiga bog‘liq qoida qonunda yo‘q.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 28¹-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4704 28¹-модда: «…истеъмолчига шартнома тузилгунига қадар давлат тилида ёки тарафларнинг келишувига кўра бошқа тилда қуйидаги маълумотларни тақдим этиши керак: сотувчининг (ижрочининг) номи, унинг манзили ва шикоятларни қабул қилиш тартиби…»"
+  },
+  {
+   "id": 598,
+   "action": "rewrite",
+   "reason": "Asl savol 29-modda mazmuniga mos emas edi («himoya muddatlarini uzaytirish» qonunda yo‘q); sud orqali himoya mavzusi 27¹-moddadagi ko‘rsatma ustidan shikoyat normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) Nuqtalar o‘rniga mos so‘zlarni qo‘ying: davlat boshqaruvi organining ko‘rsatmasi ustidan sudga shikoyat qilinishi uning ijro etilishini ___ to‘xtatib turadi (favqulodda vaziyatlar, epidemiyalar bilan bog‘liq ko‘rsatmalar bundan mustasno).",
+    "payload": {
+     "options": [
+      "sudning hal qiluv qarori qonuniy kuchga kirgunga qadar",
+      "yuqori turuvchi organ shikoyatni ko‘rib chiqqunga qadar",
+      "sud shikoyatni ish yuritishga qabul qilgunga qadar",
+      "shikoyat berilgan kundan e’tiboran o‘n kun davomida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27¹-modda: «Davlat boshqaruvi organining ko‘rsatmasi ustidan sudga shikoyat qilinishi uning ijro etilishini sudning hal qiluv qarori qonuniy kuchga kirgunga qadar to‘xtatib turadi», favqulodda vaziyatlar, epidemiyalar va aholi hayoti va sog‘lig‘iga xavfning oldini olish bilan bog‘liq ko‘rsatmalar bundan mustasno. Yuqori organga shikoyat qilish sudga shikoyat qilish huquqini istisno etmaydi, lekin ijroni to‘xtatish sud qarori kuchga kirishiga bog‘langan; o‘n kunlik yoki ish yuritishga qabul qilishgacha bo‘lgan muddat qonunda yo‘q.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 27¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 27¹-модда: «Давлат бошқаруви органининг кўрсатмаси устидан судга шикоят қилиниши унинг ижро этилишини суднинг ҳал қилув қарори қонуний кучга киргунига қадар тўхтатиб туради…»"
+  },
+  {
+   "id": 602,
+   "action": "rewrite",
+   "reason": "«Qaysi modda» tipidagi yodlash savoli edi, izohdagi sana ham noto‘g‘ri; 28¹-modda mazmuni bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Axborot tizimlaridan foydalangan holda tuziladigan shartnoma bo‘yicha tovar realizatsiya qilinganda sotuvchi iste’molchiga shartnoma tuzilgunga qadar taqdim etishi kerak bo‘lgan ma’lumotlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) shartnomani bekor qilish tartibi;",
+      "2) sotuvchining o‘tgan yildagi daromadi to‘g‘risidagi ma’lumot;",
+      "3) davriy yetkazib berish nazarda tutilgan bo‘lsa, shartnomaning eng kam amal qilish muddati;",
+      "4) tovarni ishlab chiqarishda foydalanilgan xomashyo yetkazib beruvchilari ro‘yxati;",
+      "5) tegishli shartnomani tuzish uchun takliflarni qabul qilish muddati."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28¹-moddaning ikkinchi qismidagi ro‘yxatga sotuvchining nomi va manzili, tovarning asosiy xususiyatlari, narxi va to‘lov shartlari, kafillik majburiyatlari, «shartnomaning eng kam amal qilish muddati» (davriy yetkazib berishda), «takliflarni qabul qilish muddati» va «shartnomani bekor qilish tartibi» kiradi — 1, 3, 5 to‘g‘ri. Sotuvchining daromadi va xomashyo yetkazib beruvchilari ro‘yxati qonunda nazarda tutilmagan — 2 va 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 28¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 28¹-модда: «…шартноманинг энг кам амал қилиш муддати; тегишли шартномани тузиш учун таклифларни қабул қилиш муддати; шартномани бекор қилиш тартиби.»"
+  },
+  {
+   "id": 656,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, modda raqami noto‘g‘ri (25-modda agentlikka oid); 30-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Iste’molchilarning jamoat birlashmalari huquqlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) vakolatli davlat organlariga qonunchilikni takomillashtirish yuzasidan takliflar kiritish;",
+      "2) iste’molchilarga axborotga oid va maslahat xizmatlari ko‘rsatish;",
+      "3) tadbirkorlik subyektlarida qonunchilik buzilishi yuzasidan tekshirishlar o‘tkazish;",
+      "4) ishlab chiqaruvchiga kamchiliklarni bartaraf etish to‘g‘risida majburiy ko‘rsatma yuborish;",
+      "5) ijtimoiy ahamiyatga molik masalalar yuzasidan jamoatchilik muhokamalarini o‘tkazish."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "30-modda: jamoat birlashmalari «qonunchilikni takomillashtirish yuzasidan takliflar kiritish», «axborotga oid va maslahat xizmatlari ko‘rsatish», «jamoatchilik muhokamalarini o‘tkazish» huquqlariga ega — 1, 2, 5 to‘g‘ri. Tadbirkorlik subyektlarida tekshirish o‘tkazish va ishlab chiqaruvchiga ko‘rsatma yuborish 25-moddaga ko‘ra Iste’molchilar huquqlarini himoya qilish agentligining vakolati — 3 va 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 30-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 30-модда: «…таклифлар киритиш; истеъмолчиларга ахборотга оид ва маслаҳат хизматлари кўрсатиш; … жамоатчилик муҳокамаларини ўтказиш…»; 25-модда: «…текширишларни ўтказади; … кўрсатма юборади»"
+  },
+  {
+   "id": 720,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «sifatli tovarni almashtirish — 14 kun» noto‘g‘ri (18-modda: o‘n kun) va 2053-savol bilan takror edi; 7-moddadagi boshqa muddatga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Nuqtalar o‘rniga mos so‘zni qo‘ying: tovar haqida noto‘g‘ri ma’lumot berilgani sababli iste’molchi sotib olingan tovardan ko‘zlangan maqsadda foydalana olmasa, u tegishli ma’lumot oqilona qisqa — ko‘pi bilan ___ muddatda berilishini talab qilishga haqli.",
+    "payload": {
+     "options": [
+      "uch kunlik",
+      "yetti kunlik",
+      "o‘n kunlik",
+      "yigirma kunlik"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: iste’molchi «tegishli ma’lumot oqilona qisqa (ko‘pi bilan uch kunlik) muddatda berilishini talab qilishga haqlidir. Agar ma’lumot aytilgan muddatda berilmasa, iste’molchi shartnomani bekor qilib, zararning qoplanishini talab qilishga haqlidir». Yetti kun — nuqsonli tovarni almashtirish muddati (14-modda), o‘n kun — maqbul sifatli tovarni almashtirish muddati (18-modda), yigirma kun — sotuvchining nuqsonni bartaraf etish muddati (15-modda).",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 7-модда: «…тегишли маълумот оқилона қисқа (кўпи билан уч кунлик) муддатда берилишини талаб қилишга ҳақлидир»"
+  },
+  {
+   "id": 741,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob 4 raqamli kombinatsiya edi va izoh («beshta tanlov») variantlarga mos emas edi; 13-modda bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Nuqsonli tovar sotilganda iste’molchining huquqlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) moddaning birinchi qismida nazarda tutilgan talablarni iste’molchi sotuvchiga qo‘yadi;",
+      "2) iste’molchi uchinchi shaxsning nuqsonlarni bartaraf etishga qilgan xarajatlarini qoplashni talab qilishi mumkin;",
+      "3) ko‘chmas mulkdagi nuqsonlar bo‘yicha talab muddati, shartnomadagi muddatdan qat’i nazar, bir yil;",
+      "4) garniturning mustaqil narxga ega tarkibiy qismida nuqson bo‘lsa, talab faqat shu qism yuzasidan qo‘yilishi mumkin;",
+      "5) nuqson shartnoma tuzish paytida aytib o‘tilgan bo‘lsa, iste’molchi shu nuqson yuzasidan bu talablarni qo‘ya olmaydi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: iste’molchi talablarni, «agar bu hol shartnoma tuzish paytida aytib o‘tilmagan bo‘lsa», qo‘yadi (5); talablar qatorida «iste’molchining yoxud uchinchi shaxsning nuqsonlarni bartaraf etishga qilgan xarajatlarini qoplash» bor (2); «Ushbu moddaning birinchi qismida bayon etilgan talablarni iste’molchi sotuvchiga qo‘yadi» (1). Ko‘chmas mulk bo‘yicha muddat — ikki yil, shartnomada uzoqroq muddat bo‘lsa — o‘sha muddat (3 xato). Garnitur qismida nuqson bo‘lsa, talab butun garniturga nisbatan ham, qismiga nisbatan ham qo‘yilishi mumkin (4 xato).",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 13-модда: «…агар бу ҳол шартнома тузиш пайтида айтиб ўтилмаган бўлса…»; «…бутун тўплам, гарнитур … га нисбатан ҳам, … мустақил таркибий қисмларига нисбатан ҳам…»; «Ушбу модданинг биринчи қисмида баён этилган талабларни истеъмолчи сотувчига қўяди.»"
+  },
+  {
+   "id": 811,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «fuqarolik, ma’muriy va jinoiy» javobgarlik birlashtirilgan, qonunda aniq yozilmagan javob edi; 27-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunchilikni buzganlik uchun javobgarlik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) mansabdor shaxslar yaroqlilik muddati o‘tgan tovarlarni sotish uchun qabul qilganlik uchun ma’muriy javobgarlikka tortiladi;",
+      "2) mansabdor shaxslar iste’molchilarga tovar to‘g‘risida bila turib noto‘g‘ri ma’lumot taqdim etganlik uchun ma’muriy javobgarlikka tortiladi;",
+      "3) ma’muriy jazo chorasi qo‘llanilishi ishlab chiqaruvchini qoidabuzarlikni bartaraf qilish majburiyatidan ozod etadi;",
+      "4) xavfsizlik talablariga javob bermaydigan tovar tufayli zarar yetkazilsa, nazorat organlarining mansabdor shaxslari ham javobgar bo‘ladi;",
+      "5) yakka tartibdagi tadbirkorlar bu moddada sanab o‘tilgan qoidabuzarliklar uchun javobgarlikka tortilmaydi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-modda: mansabdor shaxslar, shuningdek yakka tartibdagi tadbirkorlar va o‘zini o‘zi band qilgan shaxslar «yaroqlilik muddati o‘tgan tovarlarni realizatsiya qilish va sotish uchun qabul qilganlik», «bila turib noto‘g‘ri ma’lumotlar taqdim etganlik» uchun ma’muriy javobgarlikka tortiladi — 1, 2 to‘g‘ri, 5 xato. «Ma’muriy jazo chorasi qo‘llanilganligi … qoidabuzarliklarni bartaraf qilish majburiyatidan ozod etmaydi» — 3 xato. Xavfsiz bo‘lmagan tovar tufayli zarar yetkazilsa, nazorat organlarining mansabdor shaxslari qonunchilikka muvofiq javobgar bo‘ladi — 4 to‘g‘ri.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 27-модда: «…якка тартибдаги тадбиркорлар ўзини ўзи банд қилган шахслар … яроқлилик муддати ўтган товарларни … сотиш учун қабул қилганлик … била туриб нотўғри маълумотлар тақдим этганлик … учун маъмурий жавобгарликка тортилади»; «Маъмурий жазо чораси қўлланилганлиги … бартараф қилиш мажбуриятидан озод этмайди»"
+  },
+  {
+   "id": 824,
+   "action": "rewrite",
+   "reason": "Asl savol «penya nima» degan ta’rif savoli edi, izohdagi «bir foiz» 12¹-moddaning amaldagi tahririga (0,5 foiz) zid; penya mavzusi 19-moddadagi hisob kazusiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Nilufar «Usta Mebel» MChJ bilan oshxona mebelini yig‘ib o‘rnatish to‘g‘risida shartnoma tuzdi. Ish qiymati — 1 200 000 so‘m, ish 2026-yil 10-iyunda tugallanishi kerak edi. Ijrochi ishni 15-iyunda tugalladi. Shartnomada boshqa neustoyka miqdori nazarda tutilmagan. Nilufar qancha neustoyka (penya) talab qilishga haqli?",
+    "payload": {
+     "options": [
+      "60 000 so‘m",
+      "30 000 so‘m",
+      "12 000 so‘m",
+      "72 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: ish bajarishni tugallash kechiktirilgan taqdirda ijrochi «har bir kechiktirilgan kun … uchun ish (xizmat) qiymatining … bir foizi miqdorida neustoyka (penya)» to‘laydi; neustoyka ish bahosidan ortiq bo‘lishi mumkin emas. Kechikish 11, 12, 13, 14, 15-iyun — 5 kun: 1 200 000 × 1% × 5 = 60 000 so‘m. 30 000 so‘m — 12¹-moddadagi 0,5 foizlik stavka; 12 000 so‘m — bir kunlik summa; 72 000 so‘m — kechikish 6 kun deb noto‘g‘ri hisoblangan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 19-модда: «…иш бажаришни (хизмат кўрсатишни) бошлаш ва тугаллаш кечиктирилган тақдирда, ижрочи истеъмолчи ҳар бир кечиктирилган кун … учун иш (хизмат) қийматининг … бир фоизи миқдорида неустойка (пеня) тўлайди»"
+  },
+  {
+   "id": 845,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «bosqichma-bosqich murojaat» va «majburiy birinchi qadam» qonunda yo‘q edi; 22, 24, 25, 30-moddalar bo‘yicha juftliklar savoliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22, 24, 25, 30-moddalari) Subyekt va uning qonunda belgilangan vakolati (huquqi) juftliklaridan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sud — ma’naviy zarar uchun to‘lanadigan haq miqdorini belgilaydi;",
+      "2) mahalliy hokimiyat organlari — iste’molchilarning shikoyatlari, arizalari va takliflarini ko‘rib chiqadi;",
+      "3) iste’molchilarning jamoat birlashmalari — ishlab chiqaruvchiga kamchiliklarni bartaraf etish to‘g‘risida ko‘rsatma yuboradi;",
+      "4) Iste’molchilar huquqlarini himoya qilish agentligi — sud majlislarida mutaxassis sifatida belgilangan tartibda ishtirok etadi;",
+      "5) mahalliy hokimiyat organlari — iste’molchilar huquqlarini himoya qilish sohasida yagona davlat siyosatini ishlab chiqadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: «Ma’naviy zarar uchun to‘lanadigan haq miqdorini sud belgilaydi» (1). 24-modda: mahalliy hokimiyat organlari «iste’molchilarning shikoyatlari, arizalari va takliflarini ko‘rib chiqadilar» (2). 25-modda: Agentlik «sud majlislarida … mutaxassis sifatida belgilangan tartibda ishtirok etadi» (4), shuningdek ishlab chiqaruvchiga ko‘rsatma yuboradi va yagona davlat siyosatini ishlab chiqadi — shu sababli 3 (jamoat birlashmalari) va 5 (mahalliy hokimiyat) xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 22, 24, 25, 30-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 22-модда: «Маънавий зарар учун тўланадиган ҳақ миқдорини суд белгилайди»; 24-модда: «…шикоятлари, аризалари ва таклифларини кўриб чиқадилар»; 25-модда: «…мутахассис сифатида белгиланган тартибда иштирок этади»"
+  },
+  {
+   "id": 850,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «himoyalanganmi?» tipidagi umumiy savol edi va javob variantdan bilinardi; 28¹-moddadagi aniq majburiyat bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Tovar tavsif bo‘yicha axborot tizimi orqali sotilganda sotuvchi iste’molchiga tovarni qabul qilib olishida nimani tekshirish imkoniyatini berishi shart?",
+    "payload": {
+     "options": [
+      "butligini, yaroqliligini va iste’mol xususiyatlari saqlanganligini",
+      "ishlab chiqaruvchining litsenziyasi va sertifikatining asl nusxasini",
+      "tovar narxining ishlab chiqarish tannarxiga mos kelishini",
+      "tovarning bojxona deklaratsiyasi va kelib chiqish hujjatlarini"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28¹-modda: tovarni namuna va (yoki) tavsif bo‘yicha realizatsiya qilishda sotuvchi tavsifga mos tovarni taqdim etishi, «shuningdek iste’molchiga tovarni qabul qilib olishida uning butligini, yaroqliligini va iste’mol xususiyatlari to‘liq saqlanganligini tekshirish imkoniyatini berishi shart». Litsenziyalar haqida faqat QR-kod ma’lumoti beriladi; tannarx va bojxona deklaratsiyasini tekshirish iste’molchiga ta’minlanishi shart bo‘lgan imkoniyat emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 28¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 28¹-модда: «…истеъмолчига товарни қабул қилиб олишида унинг бутлигини, яроқлилигини ва истеъмол хусусиятлари тўлиқ сақланганлигини текшириш имкониятини бериши шарт»"
+  },
+  {
+   "id": 862,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob «istalgan biriga» deb umumlashtirilgan edi; 20-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Tovar nuqsoni tufayli yetkazilgan zarar uchun mulkiy javobgarlik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sotuvchi bilan shartnoma munosabatlariga kirishmagan iste’molchi ham zarar qoplanishini talab qilishga haqli;",
+      "2) muvofiqlikni baholash qoidalari buzilib hayot va sog‘liqqa zarar yetkazilsa, muvofiqlikni baholash organi sotuvchi bilan birga solidar javobgar bo‘ladi;",
+      "3) xizmat muddati belgilanmagan bo‘lsa, zarar tovar ishlab chiqarilgan paytdan besh yil ichida yuzaga kelgandagina qoplanadi;",
+      "4) sotuvchi zarar yengib bo‘lmaydigan kuch tufayli yetkazilganini isbotlasa, javobgarlikdan ozod qilinadi;",
+      "5) nuqson tasdiqlangan bo‘lsa ham, ekspertiza xarajatlarini uni o‘tkazgan iste’molchi o‘zi qoplaydi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-modda: «shartnoma munosabatlariga kirishgan-kirishmaganidan qat’i nazar, har qanday iste’molchi» zarar qoplanishini talab qilishi mumkin (1); muvofiqlikni baholash organi «sotuvchi … bilan birga solidar javobgar bo‘ladi» (2); zarar «bartaraf qilib bo‘lmaydigan kuch» yoki iste’molchining qoidalarni buzishi tufayli yetkazilganligi isbotlansa, sotuvchi javobgarlikdan ozod (4). Muddat belgilanmagan bo‘lsa, zarar o‘n yil mobaynida yuzaga kelsa qoplanadi — 3 xato. Nuqson tasdiqlansa, ekspertiza xarajatlarini sotuvchi to‘liq qoplaydi — 5 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 20-модда: «…солидар жавобгар бўлади»; «…шартнома муносабатларига киришган-киришмаганидан қатъи назар, ҳар қандай истеъмолчи…»; «…товар ишлаб чиқарилган … пайтдан эътиборан ўн йил мобайнида…»; «…харажатларнинг ўрнини тўлиқ қоплаши керак»"
+  },
+  {
+   "id": 894,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob umumiy ibora edi; 26-moddadagi vakolatlar bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Tovarlar xavfsizligi va sifatini nazorat qiluvchi davlat boshqaruvi organlarining (O‘zbekiston texnik jihatdan tartibga solish agentligi, Sog‘liqni saqlash vazirligi va boshqalar) vakolatlarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) tovarlar xavfsizligi va sifatiga doir majburiy talablarni belgilaydi va ularga rioya etilishini nazorat qiladi;",
+      "2) past sifatli tovarlarni iste’molchilardan qaytarib olish to‘g‘risida ko‘rsatma yo‘llaydi va bu haqda iste’molchilarni xabardor qiladi;",
+      "3) talablar buzilganda ishlab chiqaruvchilar ustidan sudlarga da’vo arizasi beradi;",
+      "4) iste’molchiga yetkazilgan ma’naviy zarar uchun to‘lanadigan haq miqdorini belgilaydi;",
+      "5) normativ-huquqiy hujjatlarning iste’molchilarga tartibga solish ta’sirini baholashdan o‘tkazadi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "26-modda: nazorat organlari «majburiy talablarni belgilaydilar hamda bu talablarga rioya etilishi ustidan nazoratni amalga oshiradilar» (1), tovarlarni iste’molchilardan qaytarib olish to‘g‘risida ko‘rsatmalar yo‘llaydilar va «bu haqda iste’molchilarni xabardor qiladilar» (2), «sudlarga da’vo arizasi beradilar» (3). Ma’naviy zarar miqdorini sud belgilaydi (22-modda) — 4 xato. Tartibga solish ta’sirini baholash — 25-moddaga ko‘ra Iste’molchilar huquqlarini himoya qilish agentligining vakolati — 5 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 26-модда: «…мажбурий талабларни белгилайдилар ҳамда бу талабларга риоя этилиши устидан назоратни амалга оширадилар; … қайтариб олиш тўғрисида … кўрсатмалар йўллайдилар …; … судларга даъво аризаси берадилар»"
+  },
+  {
+   "id": 913,
+   "action": "rewrite",
+   "reason": "Asl savoldagi to‘g‘ri deb belgilangan javob («hech narsa talab qila olmaydi») 15-moddaning ikkinchi qismiga zid edi; kazus shaklida to‘g‘rilandi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Boburning muzlatkichiga 1 yillik kafolat muddati belgilangan, xizmat muddati 7 yil. Kafolat muddati tugaganidan bir yil o‘tib, muzlatkichda ishlab chiqaruvchining aybi bilan yo‘l qo‘yilgan jiddiy nuqson aniqlandi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Bobur ishlab chiqaruvchidan nuqsonni bepul bartaraf etishni talab qila oladi",
+      "Bobur sotuvchidan nuqsonni bepul bartaraf etishni talab qila oladi",
+      "Bobur hech qanday talab qo‘ya olmaydi, chunki kafolat muddati tugagan",
+      "Bobur ishlab chiqaruvchidan faqat muzlatkich narxini qaytarishni talab qiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-moddaning ikkinchi qismi: «Iste’molchi kafolat muddati tugaganidan keyin tovarning nuqsonlarini bepul bartaraf etish to‘g‘risida ishlab chiqaruvchiga talab qo‘yishga haqli», agar ishlab chiqaruvchining aybi bilan jiddiy nuqson aniqlansa — belgilangan xizmat muddati (bu yerda 7 yil) mobaynida. Talab sotuvchiga emas, ishlab chiqaruvchiga qo‘yiladi; kafolat tugagani talabni istisno etmaydi; qonun bu holatda narxni qaytarishni emas, bepul bartaraf etishni nazarda tutadi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 15-модда: «Истеъмолчи кафолат муддати тугаганидан кейин товарнинг нуқсонларини бепул бартараф этиш тўғрисида ишлаб чиқарувчига талаб қўйишга ҳақли. Бундай талаб, башарти … жиддий нуқсонлар аниқланган бўлса, белгиланган хизмат муддати мобайнида…»"
+  },
+  {
+   "id": 929,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «va/yoki» bilan noaniq bo‘shliq edi (12-moddada javobgarlar ro‘yxati kengroq); xavfsizlikni ta’minlash muddati bo‘yicha aniq bo‘shliqqa almashtirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Nuqtalar o‘rniga mos so‘zni qo‘ying: ishlab chiqaruvchi tovarning xizmat muddati yoki yaroqlilik muddati mobaynida, agar bunday muddat belgilanmagan bo‘lsa, tovar iste’molchiga sotilgandan e’tiboran ___ mobaynida uning xavfsiz bo‘lishini ta’minlashi shart.",
+    "payload": {
+     "options": [
+      "o‘n yil",
+      "besh yil",
+      "uch yil",
+      "ikki yil"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: ishlab chiqaruvchi «xizmat muddati yoki yaroqlilik muddati mobaynida, agar bunday muddat belgilanmagan bo‘lsa, tovar iste’molchiga sotilgan … dan e’tiboran o‘n yil mobaynida uning xavfsiz bo‘lishini ta’minlashi shart». Ikki yil — 13-moddadagi ko‘chmas mulk bo‘yicha talab muddati; besh va uch yillik muddat bu norma uchun belgilanmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 12-модда: «…агар бундай муддат белгиланмаган бўлса, товар истеъмолчига сотилган (иш бажарилган) дан эътиборан ўн йил мобайнида унинг хавфсиз бўлишини таъминлаши шарт»"
+  },
+  {
+   "id": 1022,
+   "action": "rewrite",
+   "reason": "«Qaysi modda» tipidagi yodlash savoli edi, izohdagi «maxsus huquqlar» ro‘yxati qonunda yo‘q; 28-modda mazmuni bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Moliyaviy xizmatlar ko‘rsatadigan ijrochi o‘zining tugatilishi yoki to‘lovga qobiliyatsiz bo‘lishi ehtimolini nazarda tutib, iste’molchi talablarini qondirish maqsadida nima qilishi shart?",
+    "payload": {
+     "options": [
+      "o‘z javobgarligini sug‘urta qildirishi shart",
+      "Markaziy bankka kafolat badali kiritishi shart",
+      "iste’molchilardan garov ta’minoti olishi shart",
+      "zaxira jamg‘armasini notarial tasdiqlashi shart"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28-modda: «Moliyaviy xizmatlar ko‘rsatadigan ijrochi o‘zining tugatilishi yoki to‘lovga qobiliyatsiz bo‘lishi ehtimolini nazarda tutgan holda iste’molchining talablarini qondirish maqsadida o‘z javobgarligini sug‘urta qildirishi shart», shuningdek sug‘urta shartnomasi borligi haqida iste’molchiga axborot berishi shart. Kafolat badali, garov va zaxira jamg‘armasini notarial tasdiqlash bu moddada nazarda tutilmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 28-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 28-модда: «Молиявий хизматлар кўрсатадиган ижрочи ўзининг тугатилиши ёки тўловга қобилиятсиз бўлиши эҳтимолини назарда тутган ҳолда … ўз жавобгарлигини суғурта қилдириши шарт»"
+  },
+  {
+   "id": 1059,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, ma’naviy zarar haqidagi fakt 1500 va 1727-savollar bilan takror edi; 21-moddaga (cheklovchi shartlar) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Zafar telefonini «Mobil Servis» MChJga ta’mirga topshirdi. Ijrochi ta’mirni faqat Zafar 50 000 so‘mlik himoya oynasini ham sotib olsa bajarishini aytdi, shartnomaga esa «ta’mirdan keyin aniqlangan nuqsonlar bo‘yicha da’volar qabul qilinmaydi» degan shartni kiritdi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "oyna sotib olishga qistash taqiqlanadi, da’volarni cheklovchi shart haqiqiy emas",
+      "oyna xaridi shartnomaga yozilgan bo‘lsa majburiy, cheklovchi shart esa haqiqiy",
+      "oyna sotib olishga qistash taqiqlanadi, lekin imzolangan cheklovchi shart haqiqiy",
+      "cheklovchi shart haqiqiy emas, lekin oyna xaridi ta’mir uchun majburiy shart"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-modda: «Shartnomaning iste’molchi huquqlarini cheklab qo‘yadigan va qonunchilikka zid bo‘lgan talablari haqiqiy emas deb hisoblanadi»; «Sotuvchi (ijrochi) iste’molchini haq evaziga qo‘shimcha tovarlar sotib olishga … qistashga … haqli emas». Ta’mirdan keyingi nuqsonlar bo‘yicha da’vo qilish huquqi 19-moddada kafolatlangan, shuning uchun uni istisno etuvchi shart haqiqiy emas. Qolgan variantlarda ikki qoidadan kamida biri buzilgan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 21-модда: «Шартноманинг истеъмолчи ҳуқуқларини чеклаб қўядиган ва қонунчиликка зид бўлган талаблари ҳақиқий эмас деб ҳисобланади»; «Сотувчи (ижрочи) истеъмолчини ҳақ эвазига қўшимча товарлар сотиб олишга … қисташга … ҳақли эмас»"
+  },
+  {
+   "id": 1063,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «xavfsizlik huquqi» atamasi 4-moddadagi tartib bilan mos emas va 1070-savol bilan takror edi; 4-moddaning ikkinchi qismiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Iste’molchilarning ijtimoiy himoyaga muhtojlar toifasiga kiritilgan ayrim guruhlari uchun savdo, maishiy xizmat va xizmat ko‘rsatishning boshqa turlari bo‘yicha imtiyozlar va afzalliklar qanday tartibda belgilanishi mumkin?",
+    "payload": {
+     "options": [
+      "qonunchilik bilan",
+      "sotuvchining ichki buyrug‘i bilan",
+      "mahalla fuqarolar yig‘inining qarori bilan",
+      "iste’molchilar jamiyatining qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning ikkinchi qismi: «Iste’molchilarning ijtimoiy himoyaga muhtojlar toifasiga kiritilgan ayrim guruhlari uchun qonunchilik bilan savdo, maishiy xizmat va xizmat ko‘rsatishning boshqa turlari bo‘yicha imtiyozlar va afzalliklar belgilanishi mumkin». Sotuvchi buyrug‘i, mahalla yoki jamoat birlashmasi qarori bilan bunday imtiyozlar qonunda nazarda tutilmagan; jamoat birlashmalari faqat taklif kiritishi mumkin (30-modda).",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4704 4-модда: «Истеъмолчиларнинг ижтимоий ҳимояга муҳтожлар тоифасига киритилган айрим гуруҳлари учун қонунчилик билан … имтиёзлар ва афзалликлар белгиланиши мумкин»"
+  },
+  {
+   "id": 1070,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, qonunda bo‘lmagan «eshitilish huquqi» atamasi ishlatilgan edi; 4-modda matni bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Moddada iste’molchilarning asosiy huquqlari sifatida nazarda tutilganlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) tovar, shuningdek ishlab chiqaruvchi haqida to‘g‘ri va to‘liq ma’lumot olish;",
+      "2) iste’molchilarning jamoat birlashmalarini tuzish;",
+      "3) har qanday tovarni sababsiz qaytarib, uning pulini talab qilish;",
+      "4) tovarni erkin tanlash va uning tegishli darajada sifatli bo‘lishini talab qilish;",
+      "5) tovarni xarid qilishdan oldin bepul sinov muddatiga olish."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: iste’molchilar «tovar … haqida, shuningdek, ishlab chiqaruvchi … haqida to‘g‘ri va to‘liq ma’lumot olish», «tovarni … erkin tanlash va uning tegishli darajada sifatli bo‘lishini talab qilish», xavfsizlikni talab qilish, zararni to‘liq qoplashni talab qilish, sudga murojaat etish va «iste’molchilarning jamoat birlashmalarini tuzish» huquqlariga ega — 1, 2, 4 to‘g‘ri. Sababsiz qaytarish huquqi faqat 18-moddadagi shartlar bilan maqbul sifatli nooziq-ovqat tovariga taalluqli; bepul sinov muddati qonunda yo‘q.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 4-модда: «товар (иш, хизмат) ҳақида, шунингдек, ишлаб чиқарувчи … ҳақида тўғри ва тўлиқ маълумот олиш; товарни … эркин танлаш…; … истеъмолчиларнинг жамоат бирлашмаларини тузиш»"
+  },
+  {
+   "id": 1084,
+   "action": "rewrite",
+   "reason": "Asl matching savolda qonunda yo‘q tasnif («kichik nuqson», «hayotga xavfli nuqson») va bahsli juftliklar bor edi; 1-moddadagi ta’rif bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda «xizmat muddati» tushunchasi qanday ta’riflangan?",
+    "payload": {
+     "options": [
+      "tovardan foydalanishning belgilangan muddati, u tamom bo‘lgach texnik holatidan qat’i nazar foydalanish to‘xtatilishi lozim",
+      "muayyan davr, bu davrda tovar foydalanishga yaroqli, u tamom bo‘lgach odamlar hayoti va sog‘lig‘i uchun xavf tug‘dirishi mumkin",
+      "muddat, uning ichida ishlab chiqaruvchi qoidalarga rioya etilsa tovar sifatiga doir talablar bajarilishini kafolatlaydi",
+      "tovardan belgilangan maqsadda foydalanib bo‘lmaydigan qilib qo‘yadigan kamchilikni bartaraf etishning eng uzoq muddati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: «xizmat muddati — tovardan foydalanishning belgilangan muddati bo‘lib, u tamom bo‘lgach, tovarning texnik holatidan qat’i nazar, undan foydalanish to‘xtatilishi lozim». Ikkinchi variant — «yaroqlilik (saqlash) muddati» ta’rifi; uchinchisi — «kafolat muddati» ta’rifi; to‘rtinchisi «jiddiy nuqson» ta’rifidagi so‘zlardan tuzilgan va qonunda bunday muddat yo‘q.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 1-модда: «хизмат муддати — товардан фойдаланишнинг белгиланган муддати бўлиб, у тамом бўлгач, товарнинг техник ҳолатидан қатьи назар, ундан фойдаланиш тўхтатилиши лозим»"
+  },
+  {
+   "id": 1140,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob «muzokaralar, uyushma yoki sud» degan umumiy ibora edi; 25-moddadagi aniq vakolat bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Monopoliyaga qarshi kurashish qo‘mitasi huzuridagi Iste’molchilar huquqlarini himoya qilish agentligi qaysi vakolatni amalga oshiradi?",
+    "payload": {
+     "options": [
+      "qonunchilikni qo‘llashga doir rasmiy tushuntirishlar beradi",
+      "nizo bo‘yicha majburiy ijro etiladigan hal qiluv qarori chiqaradi",
+      "sotuvchidan iste’molchi foydasiga zararni so‘zsiz undirib oladi",
+      "tadbirkorning moliyaviy-xo‘jalik faoliyatini to‘liq taftish qiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25-modda: Agentlik «iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunchilikning qo‘llanilishiga doir masalalar yuzasidan rasmiy tushuntirishlar beradi», nizolarni sudga qadar hal qilishni tashkil etishga ko‘maklashadi va sudga murojaat etishi mumkin. Majburiy hal qiluv qarori chiqarish va zararni undirish — sud vakolati (29-modda). Tekshirishlar «moliyaviy-xo‘jalik faoliyatiga aralashmagan holda» o‘tkaziladi — to‘liq taftish xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 25-модда: «…қонунчиликнинг қўлланилишига доир масалалар юзасидан расмий тушунтиришлар беради»; «…(молиявий-хўжалик фаолиятига аралашмаган ҳолда) текширишларни ўтказади»"
+  },
+  {
+   "id": 1154,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «almashtirish — 7 kun» fakti 1181-savol bilan takror edi; 17-moddadagi hisob-kitob normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Ulug‘bek muzlatkichni bank krediti hisobiga sotib oldi. Tovarni kreditga sotish to‘g‘risidagi shartnoma bekor qilinib, muzlatkich qaytarildi. Qonunga ko‘ra Ulug‘bekka nima qaytariladi (qoplanadi)?",
+    "payload": {
+     "options": [
+      "to‘lagan summasi, kredit olish xarajatlari va kredit foizlari",
+      "faqat to‘lagan asosiy qarz summasi, kredit foizlari qaytarilmaydi",
+      "faqat kredit foizlari, asosiy qarz bank foydasiga qoladi",
+      "to‘lagan summasining yarmi, qolgani bank xarajatiga o‘tadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: kreditga sotish shartnomasi bekor qilinib tovar qaytarilsa, «tovar qaytarilguniga qadar shartnoma bo‘yicha iste’molchi tomonidan to‘langan pul summasi unga qaytarib beriladi, shuningdek kredit olish bilan bevosita bog‘liq bo‘lgan barcha xarajatlarning hamda kredit bo‘yicha hisoblangan foizlar summasining o‘rni qoplanadi». Foizlarni yoki asosiy summani istisno etuvchi, summani ikkiga bo‘luvchi variantlar qonunga zid.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 17-модда: «…истеъмолчи томонидан тўланган пул суммаси унга қайтариб берилади, шунингдек кредит олиш билан бевосита боғлиқ бўлган барча харажатларнинг ҳамда кредит бўйича ҳисобланган фоизлар суммасининг ўрни қопланади»"
+  },
+  {
+   "id": 1181,
+   "action": "rewrite",
+   "reason": "Javob to‘g‘ri edi, lekin manba qavsi yo‘q va izoh faqat «14-modda» edi; matn aniqlashtirildi, izoh qonun iqtibosi bilan to‘ldirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Nuqsonli tovarni almashtirish holati va qonunda belgilangan eng uzoq muddatni moslang.",
+    "payload": {
+     "left": [
+      "ayni shunday markali tovar bor, sifatni qo‘shimcha tekshirish talab etilmaydi",
+      "sotuvchi tovar sifatini qo‘shimcha tekshirishi zarur",
+      "ayni shunday markali tovar sotuvchida mavjud emas",
+      "cho‘l va olis joylar, tovarlar vaqti-vaqti bilan olib boriladi"
+     ],
+     "right": [
+      "bir oy",
+      "yetti kun",
+      "ikki oy",
+      "yigirma kun"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    "explanation": "14-modda: nuqsonli tovar ayni shunday markali tovarga «yetti kunlik muddatda», sifatni qo‘shimcha tekshirish zarur bo‘lsa — «yigirma kun ichida» almashtiriladi; ayni shunday markali tovar bo‘lmasa, talab «bir oy ichida» qondiriladi; cho‘l va olis joylarda — navbatdagi tovar yetkazib berish muddatida, «lekin ikki oydan kechiktirmay». Muddat o‘tkazilsa, har bir kun uchun tovar bahosining bir foizi miqdorida neustoyka to‘lanadi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 14-модда: «…етти кунлик муддатда, … қўшимча равишда текшириш зарур бўлганида эса, … йигирма кун ичида…»; «…бир ой ичида қондирилиши керак. Чўл ва олис жойларда … лекин икки ойдан кечиктирмай…»"
+  },
+  {
+   "id": 1214,
+   "action": "rewrite",
+   "reason": "Variantlarda ruscha atamalar («srok godnosti») bor edi va savol atamani so‘rar edi; 11-moddadagi taqiq bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) «Sut olami» do‘koniga yaroqlilik muddati ko‘rsatilgan, lekin ishlab chiqarilgan sanasi ko‘rsatilmagan qatiq partiyasi keltirildi. Qonunga ko‘ra qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "sotuvchiga bunday tovarni qabul qilish va realizatsiya qilish man etiladi",
+      "yaroqlilik muddati ko‘rsatilgani uchun tovarni realizatsiya qilish mumkin",
+      "tovarni faqat chegirma narxda realizatsiya qilishga ruxsat beriladi",
+      "tovarni sanitariya organining yozma ruxsati bilan realizatsiya qilish mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-moddaning oxirgi qismi: oziq-ovqat, dori vositalari va maishiy kimyo tovarlarida «ishlab chiqarilgan sanasi, yaroqlilik muddati hamda ularni saqlash shartlari ko‘rsatilgan bo‘lishi lozim. Sotuvchilarga ishlab chiqarilgan sanasi va yaroqlilik muddati ko‘rsatilmagan … tovarlarni qabul qilish hamda realizatsiya qilish man etiladi». Ikkala belgi ham shart, biri yetarli emas; chegirma yoki sanitariya organi ruxsati bilan sotish qonunda nazarda tutilmagan. 27-moddaga ko‘ra bunday tovarni qabul qilgan mansabdor shaxs ma’muriy javobgarlikka tortiladi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 11-модда: «Сотувчиларга ишлаб чиқарилган санаси ва яроқлилик муддати кўрсатилмаган ёки яроқлилик муддати ўтган товарларни қабул қилиш ҳамда реализация қилиш ман этилади.»"
+  },
+  {
+   "id": 1290,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «15 kun» muddati qonunda yo‘q (15-modda: sotuvchi — 20 kun, ishlab chiqaruvchi — 10 kun); kazus shaklida to‘g‘rilandi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Gulnoraning kir yuvish mashinasida kafolat muddatida nuqson topildi. U 2026-yil 3-martda nuqsonni bepul bartaraf etish talabini bevosita ishlab chiqaruvchiga qo‘ydi. Ishlab chiqaruvchi nuqsonni eng kechi bilan qachongacha bartaraf etishi lozim va kafolat muddati qanday o‘zgaradi?",
+    "payload": {
+     "options": [
+      "13-martgacha; kafolat muddati Gulnora tovardan foydalana olmagan davrga uzaytiriladi",
+      "23-martgacha; kafolat muddati Gulnora tovardan foydalana olmagan davrga uzaytiriladi",
+      "13-martgacha; kafolat muddati o‘zgarmaydi, chunki ta’mir bepul amalga oshiriladi",
+      "23-martgacha; kafolat muddati o‘zgarmaydi, chunki ta’mir bepul amalga oshiriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: kafolat muddatida topilgan nuqsonlarni sotuvchi talab qo‘yilgan paytdan «yigirma kun ichida, ishlab chiqaruvchi esa, o‘n kun ichida» bepul bartaraf etishi lozim: 3-mart + 10 kun = 13-mart. 23-mart — sotuvchiga qo‘yilgan talab uchun muddat. Nuqsonni bartaraf etish talabi qo‘yilganda kafolat muddati «iste’molchining tovardan foydalana olmagan davrga teng muddatga uzaytiriladi», shuning uchun «o‘zgarmaydi» degan variantlar xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 15-модда: «…сотувчи … йигирма кун ичида, ишлаб чиқарувчи эса, ўн кун ичида бепул бартараф этиши лозим»; «…кафолат муддати истеъмолчининг товардан фойдалана олмаган даврга тенг муддатга узайтирилади»"
+  },
+  {
+   "id": 1295,
+   "action": "rewrite",
+   "reason": "Moliyaviy xizmatlar haqidagi fakt 1022-savol bilan takror edi va asl izohdagi normalar qonunda yo‘q; 8-moddaga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Iste’molchining shartnoma tuzish va tovar sifatini tekshirish huquqi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) narxnoma bilan qo‘yilgan tovarlar tegishli shartnomani tuzish uchun taklif deb hisoblanadi;",
+      "2) tuzilgan zahoti bajariladigan shartnoma, qoida tariqasida, og‘zaki shaklda tuziladi;",
+      "3) oldindan beriladigan buyurtma bo‘yicha bajariladigan shartnoma og‘zaki shaklda tuziladi;",
+      "4) iste’molchi sotib olingan tovarning butligi, vazni va narxini tekshirish huquqiga ega;",
+      "5) sotuvchi zarurat bo‘lganda ham tovarni ekspertizaga yuborishga majbur emas."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: «Narxnoma bilan qo‘yilgan tovarlar … tegishli shartnomani tuzish uchun taklif deb hisoblanadi» (1); «Tuzilgan zahoti bajariladigan shartnoma, qoida tariqasida, og‘zaki shaklda tuziladi» (2); iste’molchi tovar «sifatini, butligini, vazni va narxini tekshirish huquqiga ega» (4). Oldindan beriladigan buyurtmalar bo‘yicha shartnoma «yozma shaklda tuziladi» — 3 xato. Sotuvchi «zarurat bo‘lsa, tovarni ekspertizaga yuborishi shart» — 5 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 8-модда: «Нархнома билан қўйилган товарлар … таклиф деб ҳисобланади»; «…олдиндан бериладиган буюртмалар бўйича … бажариладиган шартнома ёзма шаклда тузилади»; «…зарурат бўлса, товарни экспертизага юбориши шарт»"
+  },
+  {
+   "id": 1303,
+   "action": "rewrite",
+   "reason": "Asl matching savolda qonunda yo‘q muddatlar («bepul tuzatish — 15 kun», «pul qaytarish — 7 kun») bor edi; 17-moddadagi hisob-kitob qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Jamshid 4 000 000 so‘mga sotib olgan televizorida nuqson aniqlandi va u uni boshqa modeldagi 4 500 000 so‘mlik televizorga almashtirishni talab qildi. Talab qo‘yilgan paytda Jamshid sotib olgan modelning narxi 4 200 000 so‘mga oshgan edi. Qonunga ko‘ra hisob-kitob qanday amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Jamshid 300 000 so‘m qo‘shimcha to‘laydi",
+      "Jamshid 500 000 so‘m qo‘shimcha to‘laydi",
+      "Jamshid qo‘shimcha hech narsa to‘lamaydi",
+      "Jamshidga 200 000 so‘m qaytarib beriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: nuqsonli tovar boshqa markali tovarga almashtirilganda, almashtiriladigan tovar narxi past bo‘lsa, iste’molchi narxlardagi farqni qo‘shimcha to‘laydi; bunda almashtiriladigan tovar narxi oshgan bo‘lsa, «uning talab qo‘yilgan paytdagi narxi» qo‘llaniladi. 4 500 000 − 4 200 000 = 300 000 so‘m. 500 000 so‘m — xarid paytidagi narx bilan hisoblangan (narx pasaygan holat uchun qoida); «hech narsa to‘lamaydi» — ayni shunday markali tovarga almashtirish qoidasi; 200 000 so‘m — narx o‘sishi noto‘g‘ri iste’molchi foydasiga qaytarilgan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 17-модда: «…алмаштирилиши керак бўлган товар нархи унинг ўрнига берилаётган товар нархидан паст бўлса, истеъмолчи нархлардаги фарқни қўшимча равишда тўлаши лозим… нархи ошган тақдирда, унинг талаб қўйилган пайтдаги нархи … қўлланилади»"
+  },
+  {
+   "id": 1327,
+   "action": "rewrite",
+   "reason": "Javob mazmunan to‘g‘ri edi, lekin manba qavsi yo‘q, izoh faqat «1-modda» edi va to‘g‘ri variant qonun matnidan farq qilardi; qonun ta’rifiga moslashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda «iste’molchi» tushunchasi qanday ta’riflangan?",
+    "payload": {
+     "options": [
+      "foyda chiqarib olish bilan bog‘liq bo‘lmagan holda shaxsiy iste’mol yoki boshqa maqsadlarda tovar sotib oluvchi fuqaro",
+      "foyda olish maqsadida tovarni qayta sotish uchun sotib oluvchi yoki shunday niyatda bo‘lgan jismoniy yoki yuridik shaxs",
+      "shaxsiy iste’mol yoki tadbirkorlik maqsadlarida tovar sotib oluvchi har qanday jismoniy yoki yuridik shaxs",
+      "oldi-sotdi shartnomasi bo‘yicha iste’molchiga tovar realizatsiya qiladigan korxona, tashkilot yoki yakka tartibdagi tadbirkor"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: «iste’molchi — foyda chiqarib olish bilan bog‘liq bo‘lmagan holda shaxsiy iste’mol yoki boshqa maqsadlarda tovar sotib oluvchi, ish, xizmatga buyurtma beruvchi yoxud shu niyatda bo‘lgan fuqaro (jismoniy shaxs)». Yuridik shaxs va qayta sotish (foyda) maqsadi ta’rifga zid; to‘rtinchi variant — «sotuvchi» ta’rifi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4704 1-модда: «истеъмолчи — фойда чиқариб олиш билан боғлиқ бўлмаган ҳолда шахсий истеъмол ёки бошқа мақсадларда товар сотиб олувчи, иш, хизматга буюртма берувчи ёхуд шу ниятда бўлган фуқаро (жисмоний шахс)»"
+  },
+  {
+   "id": 1399,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «o‘sib boruvchi pul jazosi» degan noaniq javob edi, 12¹-moddadagi stavka bo‘yicha savol boshqa partiyada bor; moddaning boshqa qoidalari bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12¹-moddasi) Oldi-sotdi shartnomasi bo‘yicha tovarni topshirish muddatini buzish oqibatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) tovarni topshirish uni iste’molchiga yoki u ko‘rsatgan shaxsga topshirish yo‘li bilan amalga oshiriladi;",
+      "2) penya to‘lash sotuvchini iste’molchiga yetkazilgan zararning o‘rnini qoplashdan ozod etmaydi;",
+      "3) penya va zararni to‘lagach, sotuvchi tovarni topshirish majburiyatidan ozod bo‘ladi;",
+      "4) shartnomada penya miqdori qonunda belgilangan miqdordan kam qilib belgilanishi mumkin;",
+      "5) penyaning umumiy summasi topshirilmagan tovar bahosidan oshib ketmasligi kerak."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12¹-modda: tovar «iste’molchiga yoki u ko‘rsatgan shaxsga topshirish yo‘li bilan» topshiriladi (1); «Penyani to‘lash sotuvchini … zararning o‘rnini qoplashdan ozod etmaydi» (2); «penyaning umumiy summasi topshirilmagan tovar bahosidan oshib ketmasligi kerak» (5). Penya va zararni to‘lash «sotuvchini majburiyatlarni asl holida bajarishdan ozod etmaydi» — 3 xato. Penya miqdori shartnomada qonundagidan (0,5 foiz) «kam etib belgilanishi mumkin emas» — 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 12¹-модда: «…пенянинг умумий суммаси топширилмаган товар баҳосидан ошиб кетмаслиги керак»; «…мажбуриятларни асл ҳолида бажаришдан озод этмайди»; «…пеня миқдори … кам этиб белгиланиши мумкин эмас»"
+  },
+  {
+   "id": 1426,
+   "action": "rewrite",
+   "reason": "Asl savolda qonunda yo‘q muddatlar («45 kun», «10 kun») bor edi; 6, 12¹, 14, 19-moddalardagi oqibatlar bo‘yicha moslashtirish savoliga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6, 12¹, 14, 19-moddalari) Holatni qonunda belgilangan huquqiy oqibat bilan moslang.",
+    "payload": {
+     "left": [
+      "sotuvchi shartnomada belgilangan muddatda tovarni topshirmadi",
+      "sotuvchi nuqsonli tovarni qonunda belgilangan muddatda almashtirmadi",
+      "ijrochi iste’molchidan qabul qilgan materialni yo‘qotdi, o‘xshash ashyo bera olmaydi",
+      "tovar haqidagi zarur axborot iste’molchiga berilmayapti"
+     ],
+     "right": [
+      "har bir kun uchun tovar bahosining bir foizi miqdorida neustoyka",
+      "ma’lumot berilgunga qadar realizatsiya ko‘rsatma bo‘yicha to‘xtatiladi",
+      "har bir vaqt birligi uchun bajarilmagan qismning 0,5 foizi miqdorida penya",
+      "materialning talab qo‘yilgan paytdagi qiymatini ikki baravar to‘lash"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "12¹-modda: topshirish muddati buzilsa — «kechiktirilgan har bir vaqt birligi … uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida» penya. 14-modda: almashtirish muddati o‘tkazilsa — har bir kun uchun «tovar bahosining bir foizi miqdorida neustoyka». 19-modda: material yo‘qotilsa va o‘xshash ashyo qaytarib bo‘lmasa — «talab qo‘yilgan paytdagi qiymatini ikki baravar qilib to‘lashi shart». 6-modda: zarur axborot yo‘qligi realizatsiyani «ma’lumot berilgunga qadar tegishli davlat boshqaruvi organining ko‘rsatmasi bo‘yicha» to‘xtatib turishga sabab bo‘ladi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 6, 12¹, 14, 19-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 12¹-модда: «…0,5 фоизи миқдорида … пеня тўлайди»; 14-модда: «…товар баҳосининг бир фоизи миқдорида неустойка (пеня) тўлайди»; 19-модда: «…талаб қўйилган пайтдаги қийматини икки баравар қилиб тўлаши шарт»; 6-модда: «…маълумот берилгунга қадар … кўрсатмаси бўйича тўхтатиб турилишига сабаб бўлади»"
+  },
+  {
+   "id": 1500,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh faqat «22-modda» edi, «mulkiy zarardan alohida» degan ibora noaniq edi; 22-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Iste’molchiga yetkazilgan ma’naviy zarar uchun haq to‘lash haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ma’naviy zarar uchun uni yetkazgan shaxs, agar u aybdor bo‘lsa, haq to‘laydi;",
+      "2) ma’naviy zarar uchun to‘lanadigan haq miqdorini sud belgilaydi;",
+      "3) mulkiy ziyon to‘liq qoplangan bo‘lsa, ma’naviy zarar uchun haq to‘lanmaydi;",
+      "4) ma’naviy zarar uchun haqni faqat ishlab chiqaruvchi to‘laydi, sotuvchi va ijrochi to‘lamaydi."
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: «Iste’molchining huquqlari buzilishi tufayli unga yetkazilgan ma’naviy zarar uchun uni yetkazgan shaxs, basharti u aybdor bo‘lsa, haq to‘lashi lozim. Ma’naviy zarar uchun to‘lanadigan haq miqdorini sud belgilaydi» — 1, 2 to‘g‘ri. Haq «mulkiy ziyon va iste’molchi ko‘rgan zararning o‘rni qoplanishidan qat’i nazar» to‘lanadi — 3 xato. Javobgar — zararni yetkazgan aybdor shaxs (sotuvchi, ijrochi ham bo‘lishi mumkin), faqat ishlab chiqaruvchi emas — 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 22-модда: «…уни етказган шахс, башарти у айбдор бўлса, ҳақ тўлаши лозим. Маънавий зарар учун тўланадиган ҳақ миқдорини суд белгилайди. … мулкий зиён ва истеъмолчи кўрган зарарнинг ўрни қопланишидан қатъи назар, амалга оширилади.»"
+  },
+  {
+   "id": 1553,
+   "action": "rewrite",
+   "reason": "4-moddadagi huquqlar sonini so‘rovchi savol bahsli edi (izohdagi «eshitilish», «ta’lim» huquqlari qonunda yo‘q) va 1070-savol bilan takrorlanardi; 2–3-moddalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 3-moddalari) Iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunchilik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) bu qonunchilik ushbu Qonundan va boshqa qonunchilik hujjatlaridan iborat;",
+      "2) Qoraqalpog‘iston Respublikasida iste’molchilar huquqlarini himoya qilish Qoraqalpog‘iston Respublikasi qonunchiligi bilan ham tartibga solinadi;",
+      "3) qonunchilik hujjatlari, agar Vazirlar Mahkamasi qarori bilan qabul qilingan bo‘lsa, ushbu Qonunda belgilangan iste’molchi huquqlarini cheklashi mumkin;",
+      "4) xalqaro shartnomada boshqacha qoida belgilangan bo‘lsa, O‘zbekiston Respublikasi qonunchiligi qoidalari qo‘llaniladi."
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: qonunchilik «ushbu Qonundan va boshqa qonunchilik hujjatlaridan iboratdir»; Qoraqalpog‘iston Respublikasida u «Qoraqalpog‘iston Respublikasi qonunchiligi bilan ham tartibga solinadi» — 1, 2 to‘g‘ri. «Qonunchilik hujjatlari ushbu Qonunda belgilangan iste’molchilarning huquqlarini cheklab qo‘yishi … mumkin emas» — 3 xato. 3-modda: xalqaro shartnomada boshqacha qoida bo‘lsa, «xalqaro shartnoma yoki bitim qoidalari qo‘llaniladi» — 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 2, 3-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 2-модда: «Қонунчилик ҳужжатлари ушбу Қонунда белгиланган истеъмолчиларнинг ҳуқуқларини чеклаб қўйиши … мумкин эмас»; 3-модда: «…халқаро шартнома ёки битим қоидалари қўлланилади»"
+  },
+  {
+   "id": 1608,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «55-modda» 2023-yilgi Konstitutsiyaga mos emas (55-modda — sud orqali himoya); 65-modda matni bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 65-moddasi) Davlat iqtisodiy faoliyat, tadbirkorlik va mehnat qilish erkinligini nimani hisobga olgan holda kafolatlaydi?",
+    "payload": {
+     "options": [
+      "iste’molchilarning huquqlari ustuvorligini",
+      "davlat mulkining iqtisodiyotdagi ustuvorligini",
+      "yirik ishlab chiqaruvchilar manfaatlari ustuvorligini",
+      "mahalliy ishlab chiqarish ustuvorligini"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 65-moddasi: «Davlat bozor munosabatlarini rivojlantirish va halol raqobat uchun shart-sharoitlar yaratadi, iste’molchilarning huquqlari ustuvorligini hisobga olgan holda iqtisodiy faoliyat, tadbirkorlik va mehnat qilish erkinligini kafolatlaydi». Shu modda iqtisodiyot negizini xilma-xil shakllardagi mulk tashkil etishini belgilaydi — davlat mulki ustuvorligi yo‘q. Ishlab chiqaruvchilar yoki mahalliy ishlab chiqarish ustuvorligi Konstitutsiyada nazarda tutilmagan. Eslatma: 1992-yilgi tahrirdagi raqamlar (55-modda va h.k.) endi qo‘llanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 65-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 Konstitutsiya 65-modda: «…iste’molchilarning huquqlari ustuvorligini hisobga olgan holda iqtisodiy faoliyat, tadbirkorlik va mehnat qilish erkinligini kafolatlaydi»"
+  },
+  {
+   "id": 1662,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «keraksiz ma’lumotni yashirish» degan noaniq stem edi; 5-moddadagi aniq majburiyatlar bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Ishlab chiqaruvchi (sotuvchi) va savdo qoidalari to‘g‘risidagi ma’lumot haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sotuvchi tashkilotining firma nomi, manzili va ish tartibini iste’molchilarga ma’lum qilishi, bu ma’lumot lavhada aks ettirilishi shart;",
+      "2) savdo yarmarka yoki ko‘chma do‘koncha orqali amalga oshirilsa, bu ma’lumotni iste’molchiga yetkazish shart emas;",
+      "3) savdo qoidalari to‘g‘risidagi ma’lumot davlat tilida taqdim etiladi, qo‘shimcha ravishda boshqa tillarda ham berilishi mumkin;",
+      "4) ishlab chiqaruvchi korxonasining nomi va joylashgan manzili haqida iste’molchini xabardor qilishi shart;",
+      "5) sotuvchi savdo qoidalari haqida faqat iste’molchining yozma so‘roviga binoan ma’lumot beradi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: sotuvchi «firma nomi, uning joylashgan manzili va ish tartibini iste’molchilarga ma’lum qilishi shart. Bunday ma’lumot lavhada aks ettirilishi lozim» (1); ma’lumot «davlat tilida taqdim etiladi», boshqa tillarda ham berilishi mumkin (3); ishlab chiqaruvchi «o‘z korxonasining nomi va joylashgan (yuridik) manzili haqida iste’molchini xabardor qilishi shart» (4). Muvaqqat binolar, yarmarkalar, ko‘chma do‘konchalar orqali savdoda ham bu ma’lumot yetkaziladi — 2 xato. Savdo qoidalari haqida to‘liq ma’lumot berish so‘rovga bog‘liq bo‘lmagan majburiyat — 5 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 5-модда: «…фирма номи, унинг жойлашган (юридик) манзили ва иш тартибини истеъмолчиларга маълум қилиши шарт. Бундай маълумот лавҳада акс эттирилиши лозим»; «…ярмаркалар, кўчма дўкончалар орқали амалга оширилган … ҳолларда ҳам истеъмолчилар эътиборига етказилиши керак»"
+  },
+  {
+   "id": 1690,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «xariddan 30 kun» muddati qonunda yo‘q, izoh esa boshqa raqamlarni (14 kun) ko‘rsatardi; 1-moddadagi chek ta’rifiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Nuqtalar o‘rniga mos so‘zlarni qo‘ying: kassa cheki — tovarning sotib olinganligini yoki ish (xizmat) haqi to‘langanligini tasdiqlaydigan, tovar (ish, xizmat)ning bahosi, haq to‘langan sana va ___ ko‘rsatilgan hujjat.",
+    "payload": {
+     "options": [
+      "kassa apparatining nomeri",
+      "sotuvchining nomi va manzili",
+      "xaridorning familiyasi va ismi",
+      "tovarning kafolat muddati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: «kassa cheki — … tovar (ish, xizmat)ning bahosi, haq to‘langan sana va kassa apparatining nomeri ko‘rsatilgan hujjat». «Sotuvchining nomi va joylashgan manzili» — «tovar cheki» ta’rifidagi belgi, uni kassa cheki bilan adashtirmaslik kerak. Xaridor familiyasi va kafolat muddati chek ta’riflariga kirmaydi (kafolat muddati tovar pasportida ko‘rsatiladi — 11-modda).",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 1-модда: «касса чеки — … товар (иш, хизмат)нинг баҳоси, ҳақ тўланган сана ва касса аппаратининг номери кўрсатилган ҳужжат; товар чеки — … сотувчининг номи ва жойлашган манзили ҳақидаги маълумот кўрсатилган ҳужжат»"
+  },
+  {
+   "id": 1727,
+   "action": "rewrite",
+   "reason": "Ma’naviy zarar haqidagi savol 1500-savol bilan takror edi; 16-moddadagi talablar (narxni kamaytirish, shartnomani bekor qilish) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Ravshan sotuvchidan nuqsonli changyutgichni ayni shunday markali changyutgichga almashtirib berishni talab qildi, biroq sotuvchi bu talabni bajarmadi. Endi Ravshan qanday talab qo‘yishga haqli?",
+    "payload": {
+     "options": [
+      "narxni mutanosib kamaytirish yoki shartnomani bekor qilib zararni qoplash",
+      "faqat tovarni boshqa do‘kondan olib, narx farqini sotuvchidan undirish",
+      "faqat sotuvchiga ma’muriy jarima qo‘llashni agentlikdan so‘rash",
+      "faqat almashtirish talabini takroran qo‘yish, boshqa talab qo‘yolmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: sotuvchi almashtirish yoki nuqsonni bartaraf etish talabini bajarmasa, iste’molchi «tovarning xarid narxini nuqsonga mutanosib ravishda kamaytirishni yoki shartnomani bekor qilib yetkazilgan ziyon va ma’naviy zararni ushbu Qonunning 20 va 22-moddalariga muvofiq qoplashni talab qilishga haqli». Boshqa do‘kondagi narx farqini undirish qonunda nazarda tutilmagan; ma’muriy javobgarlik iste’molchining fuqarolik talablarini almashtirmaydi; iste’molchi faqat almashtirish talabi bilan cheklanmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 16-модда: «…истеъмолчи товарнинг харид нархини нуқсонга мутаносиб равишда камайтиришни ёки шартномани бекор қилиб етказилган зиён ва маънавий зарарни ушбу Қонуннинг 20 ва 22-моддаларига мувофиқ қоплашни талаб қилишга ҳақли»"
+  },
+  {
+   "id": 1769,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, umumiy «ha/yo‘q» savoli edi va javob variantdan bilinardi; 6-moddadagi xizmat haqidagi ma’lumot talablaridan biriga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Konsert-tomosha tadbirlari o‘tkazilayotganda tovar (xizmat) haqidagi ma’lumotda yana qaysi axborot ko‘rsatilishi shart?",
+    "payload": {
+     "options": [
+      "fonogrammadan foydalanish to‘g‘risidagi axborot",
+      "ijrochilar gonorari miqdori to‘g‘risidagi axborot",
+      "tadbir homiylarining ro‘yxati to‘g‘risidagi axborot",
+      "sotilgan chiptalar soni to‘g‘risidagi axborot"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-moddaning ikkinchi qismidagi ro‘yxatda «konsert-tomosha tadbirlari o‘tkazilayotganda fonogrammadan foydalanish to‘g‘risidagi axborot» bor; tadbir dasturida ijrochilar va asar mualliflari to‘g‘risidagi ma’lumotlar ham ko‘rsatilishi shart. Shu ro‘yxatda xizmat narxi (tarifi) va sotib olish shartlari ham bor. Gonorar miqdori, homiylar ro‘yxati va sotilgan chiptalar soni qonunda talab qilinmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4704 6-модда: «концерт-томоша тадбирлари ўтказилаётганда фонограммадан фойдаланиш тўғрисидаги ахборот. Концерт-томоша тадбирининг дастурида ижрочилар ва асар муаллифлари тўғрисидаги маълумотлар кўрсатилиши шарт.»"
+  },
+  {
+   "id": 1790,
+   "action": "rewrite",
+   "reason": "Qonun qabul qilingan sana so‘ralgan, stemda modda yo‘q va izohda tasdiqlanmagan tahrir raqami bor edi; 23-moddadagi asosiy qoida bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Sotuvchi (ishlab chiqaruvchi, ijrochi) bilan shartnomaviy munosabatlarda iste’molchi qonunchilikda nazarda tutilgan o‘z talablari qanoatlantirilishi uchun qanday huquqqa ega?",
+    "payload": {
+     "options": [
+      "ustuvor huquqqa ega",
+      "teng huquqqa ega",
+      "ikkinchi darajali huquqqa ega",
+      "cheklangan huquqqa ega"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "23-modda: «Sotuvchi (ishlab chiqaruvchi, ijrochi) bilan shartnomaviy munosabatlarda iste’molchi qonunchilikda nazarda tutilgan o‘z talablari qanoatlantirilishi uchun ustuvor huquqqa ega». Shu modda davlat iste’molchilar huquqlari himoya qilinishini kafolatlashini va uni davlat organlari hamda sudlar ta’minlashini belgilaydi. «Teng», «ikkinchi darajali», «cheklangan» huquq iborasi qonun matniga zid.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4704 23-модда: «Сотувчи (ишлаб чиқарувчи, ижрочи) билан шартномавий муносабатларда истеъмолчи қонунчиликда назарда тутилган ўз талаблари қаноатлантирилиши учун устувор ҳуқуққа эга.»"
+  },
+  {
+   "id": 1884,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh «qonun taqiqlamaydi» deb noaniq edi, to‘g‘ri javob eng uzun variant edi; 13-moddaning beshinchi qismi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Laylo 2026-yil 1-fevralda kafolat muddati belgilanmagan elektr choynak sotib oldi va 20-aprelda unda nuqson aniqladi. Kassa cheki yo‘qolgan, lekin Laylo do‘konga karta orqali to‘lov qilinganini ko‘rsatuvchi bank ko‘chirmasiga ega. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "bank ko‘chirmasi xaridni tasdiqlovchi dalil sifatida qabul qilinadi",
+      "kassa cheki taqdim etilmagani uchun talab ko‘rib chiqilmaydi",
+      "talab faqat notarius tasdiqlagan guvohlar ko‘rsatuvi bilan ko‘riladi",
+      "talab faqat soliq organidan chek dublikati olinganda ko‘riladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: iste’molchining talablari u «kassa yoki tovar chekini yoxud sotib olinganlikni tasdiqlovchi boshqa hujjatlarni (dalillarni)» taqdim etgan taqdirda ko‘rib chiqiladi — bank ko‘chirmasi shunday dalil. Kafolat muddati belgilanmagan tovar bo‘yicha nuqson olti oy ichida aniqlangan (1-fevral — 20-aprel), demak talab muddati o‘tmagan. Chekning yo‘qligi talabni rad etishga asos emas; notarial guvohlik yoki chek dublikati qonunda talab qilinmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 13-модда: «Истеъмолчининг талаблари у касса ёки товар чекини ёхуд сотиб олинганликни тасдиқловчи бошқа ҳужжатларни (далилларни) … тақдим этган тақдирда кўриб чиқилади»"
+  },
+  {
+   "id": 1947,
+   "action": "rewrite",
+   "reason": "«Qaysi modda asosiy» tipidagi yodlash savoli edi; 12-modda mazmuni bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Iste’molchining tovar xavfsiz bo‘lishini talab qilish huquqi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xavfli tovar ishlab chiqarilganlik uchun ishlab chiqaruvchi bilan birga normativ hujjatlarni tasdiqlagan organ ham javobgar bo‘ladi;",
+      "2) ishlab chiqaruvchi xavfli tovarni qaytarib olish choralarini ko‘rgan bo‘lsa ham, iste’molchi undan foydalanishda davom etgani tufayli yetkazilgan zarar uchun javob beradi;",
+      "3) zarar sabablarini bartaraf etib bo‘lmasa, oziq-ovqatga mo‘ljallangan tovarlar sotuvchi yoki ishlab chiqaruvchi tomonidan utilizatsiya qilinishi shart;",
+      "4) xavfli tovarlar partiyalarini muomaladan chiqarish tartibini Iste’molchilar huquqlarini himoya qilish agentligi belgilaydi."
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "1, 2, 3",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: xavfli tovar uchun «ishlab chiqaruvchi (ijrochi); normativ hujjatlarni tasdiqlagan organ; muvofiqlik sertifikati bergan organ» va boshqa organlar javobgar (1); sabablarni bartaraf etib bo‘lmasa, «davolashga, oziq-ovqatga mo‘ljallangan tovarlar va maishiy kimyo tovarlari sotuvchi yoki ishlab chiqaruvchi tomonidan utilizatsiya qilinishi shart» (3). Ishlab chiqaruvchi qaytarib olish choralarini ko‘rgan bo‘lsa, iste’molchi foydalanishni davom ettirgani tufayli yetkazilgan zarar uchun «javobgarlikdan ozod qilinadi» — 2 xato. Partiyalarni muomaladan chiqarish tartibini «O‘zbekiston Respublikasi Hukumati» belgilaydi — 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 12-модда: «…норматив ҳужжатларни тасдиқлаган орган; мувофиқлик сертификати берган орган…»; «…утилизация қилиниши шарт»; «…тартиби Ўзбекистон Республикаси Ҳукумати томонидан белгиланади»; «…жавобгарликдан озод қилинади»"
+  },
+  {
+   "id": 2053,
+   "action": "rewrite",
+   "reason": "Asl savoldagi «14 kun» muddati amaldagi 18-moddaga zid (o‘n kun); kazus shaklida to‘g‘rilandi, pulni qaytarish shakli qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Shahzoda 2026-yil 5-mayda do‘kondan bank kartasi orqali to‘lab ryukzak sotib oldi, lekin uning rangi yoqmadi. Ryukzakdan foydalanilmagan, qadog‘i va yorliqlari saqlangan, u almashtirilmaydigan tovarlar ro‘yxatiga kirmaydi. 12-mayda Shahzoda ayni shunday boshqa rangli ryukzakka almashtirishni so‘radi, ammo bunday tovar sotuvda yo‘q. Taraflar o‘rtasida boshqacha kelishuv yo‘q. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "pul qaytariladi, to‘lov qilingan shaklda — Shahzodaning kartasiga",
+      "talab rad etiladi, chunki yetti kunlik muddat o‘tib ketgan",
+      "pul qaytariladi, lekin qonunga ko‘ra faqat naqd pul shaklida",
+      "talab rad etiladi, chunki ayni shunday tovar sotuvda yo‘q"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-modda: iste’molchi maqbul sifatli nooziq-ovqat tovarini «xarid qilgan kunidan e’tiboran o‘n kun ichida … almashtirib olishga bunday tovar sotuvda bo‘lmasa, pulini qaytarib olishga haqli» — 5-maydan 12-maygacha 7 kun o‘tgan, muddat buzilmagan. Pul, «agar taraflarning kelishuvida boshqacha qoida nazarda tutilmagan bo‘lsa», haq to‘lash qanday shaklda amalga oshirilgan bo‘lsa, shunday shaklda (kartaga) qaytariladi. Yetti kunlik muddat bu norma uchun belgilanmagan; tovar yo‘qligi rad etishga emas, pul qaytarishga asos.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 18-модда: «…харид қилган кунидан эътиборан ўн кун ичида … алмаштириб олишга бундай товар сотувда бўлмаса, пулини қайтариб олишга ҳақли»; «…товар учун ҳақ тўлаш қандай шаклда амалга оширилган бўлса, худди шундай шаклда амалга оширилади»"
+  },
+  {
+   "id": 2061,
+   "action": "rewrite",
+   "reason": "Asl savolda «agentlik», «sud» vazifalari qonunda aniq belgilanmagan iboralar bilan berilgan, juftliklar bahsli edi; 1-moddadagi ta’riflar bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda qo‘llaniladigan tushunchani uning ta’rifi bilan moslang.",
+    "payload": {
+     "left": [
+      "ishlab chiqaruvchi",
+      "ijrochi",
+      "sotuvchi",
+      "shartnoma"
+     ],
+     "right": [
+      "oldi-sotdi shartnomasi bo‘yicha iste’molchiga tovar realizatsiya qiladigan korxona, tashkilot yoki tadbirkor",
+      "sifat, miqdor, muddat, narx va boshqa shartlar to‘g‘risidagi og‘zaki yoki yozma kelishuv",
+      "iste’molchiga realizatsiya qilish uchun tovar ishlab chiqaradigan korxona, tashkilot yoki tadbirkor",
+      "shartnoma bo‘yicha iste’molchi uchun ishlar bajaradigan yoki xizmatlar ko‘rsatadigan korxona, tashkilot yoki tadbirkor"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "1-modda: «ishlab chiqaruvchi — iste’molchiga realizatsiya qilish uchun tovar ishlab chiqaradigan korxona, tashkilot, muassasa, yakka tartibdagi tadbirkor yoki o‘zini o‘zi band qilgan shaxslar»; «ijrochi — … shartnoma bo‘yicha iste’molchi uchun ishlar bajaradigan yoki xizmatlar ko‘rsatadigan» subyekt; «sotuvchi — oldi-sotdi shartnomasi bo‘yicha iste’molchiga tovar realizatsiya qiladigan» subyekt; «shartnoma — … sifat, miqdor, muddat, narx va boshqa shartlar to‘g‘risida iste’molchi bilan sotuvchi (ishlab chiqaruvchi, ijrochi) o‘rtasidagi og‘zaki yoki yozma kelishuv».",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 1-модда: «ишлаб чиқарувчи — истеъмолчига реализация қилиш учун товар ишлаб чиқарадиган…; ижрочи — … шартнома бўйича истеъмолчи учун ишлар бажарадиган ёки хизматлар кўрсатадиган…; сотувчи — олди-сотди шартномаси бўйича истеъмолчига товар реализация қиладиган…; шартнома — … оғзаки ёки ёзма келишув»"
+  }
+ ]
+}

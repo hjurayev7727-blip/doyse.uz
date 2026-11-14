@@ -1,0 +1,1387 @@
+{
+ "batch": 48,
+ "items": [
+  {
+   "id": 687,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; chalg‘ituvchilar shu qonunning boshqa normalariga bog‘landi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Xalq deputatlari viloyat, tuman, shahar Kengashining sessiyasi, basharti unda jami deputatlarning kamida ___ ishtirok etsa, vakolatli hisoblanadi.",
+    "payload": {
+     "options": [
+      "uchdan ikki qismi",
+      "to‘rtdan uch qismi",
+      "yarmidan ko‘prog‘i",
+      "uchdan bir qismi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: «Xalq deputatlari Kengashining sessiyasi, basharti unda jami deputatlarning kamida uchdan ikki qismi ishtirok etsa, vakolatli hisoblanadi». Yarmidan ko‘prog‘i — kvorum emas, oddiy masalalar bo‘yicha qaror qabul qilish uchun zarur ovoz (deputatlar umumiy sonining ko‘pchiligi). Uchdan bir qism — Kengash raisini muddatidan ilgari ozod qilish masalasini qo‘yadigan deputatlar guruhi uchun talab (16⁴-modda). To‘rtdan uch qismi qonunda nazarda tutilmagan.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 17-modda: «Xalq deputatlari Kengashining sessiyasi, basharti unda jami deputatlarning kamida uchdan ikki qismi ishtirok etsa, vakolatli hisoblanadi»"
+  },
+  {
+   "id": 977,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus shakliga o‘tkazildi, fakt 2-moddaning amaldagi matniga moslandi",
+   "new": {
+    "type": "case",
+    "context": "Prezident partiya guruhlari bilan maslahatlashuvlardan so‘ng viloyat hokimi nomzodini viloyat xalq deputatlari Kengashiga taqdim etdi, biroq nomzod deputatlar umumiy sonining ko‘pchilik ovozini ololmadi. Qo‘shimcha maslahatlashuvlardan keyin bir oy ichida yana ikki marta taqdim etilgan nomzodlar ham Kengash tomonidan rad etildi.",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Shu holatda qonun qanday huquqiy oqibatni nazarda tutadi?",
+    "payload": {
+     "options": [
+      "Kengash hokimni o‘z deputatlari orasidan mustaqil saylaydi, Prezident uni bir oy ichida farmon bilan tasdiqlaydi",
+      "Prezident hokim vazifasini bajaruvchini tayinlash va Kengashni tarqatib yuborish huquqiga ega, saylov uch oy ichida o‘tkaziladi",
+      "Prezident nomzodni to‘rtinchi marta taqdim etadi va u hozir bo‘lgan deputatlarning ko‘pchilik ovozi bilan tasdiqlanadi",
+      "Vazirlar Mahkamasi hokim vazifasini bajaruvchini tayinlaydi, Kengashga yangi saylov olti oy ichida o‘tkaziladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: Kengash nomzodlarni «uch marta rad etgan taqdirda, O‘zbekiston Respublikasi Prezidenti viloyat va Toshkent shahar hokimi vazifasini bajaruvchini tayinlash, tegishli xalq deputatlari Kengashini tarqatib yuborish huquqiga ega»; saylov tarqatib yuborish to‘g‘risidagi qaror qabul qilingan kundan e’tiboran uch oy ichida o‘tkaziladi. Kengash hokimni mustaqil saylamaydi — nomzodni faqat Prezident taqdim etadi. To‘rtinchi taqdim etish nazarda tutilmagan, nomzod esa deputatlar umumiy sonining (hozir bo‘lganlarning emas) ko‘pchilik ovozi bilan tasdiqlanadi. Vazirlar Mahkamasi bu masalani hal qilmaydi, olti oylik muddat ham yo‘q.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 2-modda: «...nomzodlarini uch marta rad etgan taqdirda, O‘zbekiston Respublikasi Prezidenti ... hokim vazifasini bajaruvchini tayinlash, tegishli xalq deputatlari Kengashini tarqatib yuborish huquqiga ega. Bunda ... saylov tarqatib yuborish to‘g‘risida qaror qabul qilingan kundan e’tiboran uch oy ichida o‘tkaziladi»"
+  },
+  {
+   "id": 1048,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; manba V bob emas, aniq 21-modda ko‘rsatildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Viloyat, tuman va shahar hokimi o‘z vakolatlarini qaysi asosda amalga oshiradi va o‘zi rahbarlik qilayotgan organlarning qarorlari hamda harakatlari uchun qanday javobgar bo‘ladi?",
+    "payload": {
+     "options": [
+      "Kollegial asosda — hokimlik a’zolari bilan birgalikda javobgar",
+      "Kengash bilan hamkorlikda — Kengash oldida solidar javobgar",
+      "Yakkaboshchilik asosida — shaxsan javobgar",
+      "Hay’at asosida — birinchi o‘rinbosar bilan teng javobgar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21-modda: «Viloyat, tuman va shahar hokimi o‘z vakolatlarini yakkaboshchilik asosida amalga oshiradi hamda o‘zi rahbarlik qilayotgan organlarning qarorlari va harakatlari uchun shaxsan javobgar bo‘ladi». Kollegial (hay’at) asosida qaror qabul qilish — Kengashga xos, hokimga emas. Hokim Kengash bilan solidar yoki o‘rinbosarlar bilan teng javobgarlikni qonun nazarda tutmaydi: o‘rinbosarlar hokim belgilagan vazifalar taqsimotiga ko‘ra ishlaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 21-modda: «Viloyat, tuman va shahar hokimi o‘z vakolatlarini yakkaboshchilik asosida amalga oshiradi hamda o‘zi rahbarlik qilayotgan organlarning qarorlari va harakatlari uchun shaxsan javobgar bo‘ladi»"
+  },
+  {
+   "id": 1285,
+   "action": "rewrite",
+   "reason": "To‘g‘ri javob eskirgan (amaldagi 21-moddada “Prezident bilan kelishilgan holda” emas, “Prezident belgilaydigan tartibda”, Kengash tasdig‘i bilan); manba qavsi qo‘shildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Viloyat hokimining birinchi o‘rinbosari va o‘rinbosarlarini lavozimga tayinlash qanday amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Hokim tomonidan Vazirlar Mahkamasi bilan kelishilgan holda tayinlanadi, Kengash tasdig‘i talab etilmaydi",
+      "Viloyat xalq deputatlari Kengashi tomonidan hokim taqdimiga binoan deputatlar orasidan saylanadi",
+      "Prezident tomonidan hokim taqdimiga binoan tayinlanadi, bu haqda Senat xabardor qilinadi",
+      "Hokim tomonidan Prezident belgilaydigan tartibda tayinlanadi, qaror Kengashning tasdig‘iga kiritiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: «Viloyat va Toshkent shahar hokimining birinchi o‘rinbosari hamda o‘rinbosarlari hokim tomonidan O‘zbekiston Respublikasining Prezidenti tomonidan belgilanadigan tartibda lavozimga tayinlanadi ... bu xususda qabul qilingan qaror tegishli xalq deputatlari Kengashining tasdig‘iga kiritiladi». Vazirlar Mahkamasi bilan kelishish talab qilinmaydi va Kengash tasdig‘i majburiy. O‘rinbosarlarni Kengash saylamaydi, Prezident ham bevosita tayinlamaydi. Tuman, shahar hokimining o‘rinbosarlari esa yuqori turuvchi hokim bilan kelishilgan holda tayinlanadi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 21-modda: «Viloyat va Toshkent shahar hokimining birinchi o‘rinbosari hamda o‘rinbosarlari hokim tomonidan O‘zbekiston Respublikasining Prezidenti tomonidan belgilanadigan tartibda lavozimga tayinlanadi ... qaror tegishli xalq deputatlari Kengashining tasdig‘iga kiritiladi»"
+  },
+  {
+   "id": 1536,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; raqamlangan fikrlar turiga o‘tkazildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16⁴-moddasi) Xalq deputatlari Kengashi raisini muddatidan ilgari lavozimidan ozod qilish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) masala Kengash deputatlari umumiy sonining kamida uchdan bir qismidan iborat deputatlar guruhining taklifiga binoan ko‘rib chiqiladi",
+      "2) qaror Kengash deputatlari umumiy sonining yarmidan ko‘prog‘i ovozi bilan qabul qilinadi",
+      "3) masala ko‘rib chiqilayotganda sessiyada Kengash doimiy komissiyalari raislaridan biri raislik qiladi",
+      "4) ozod qilish to‘g‘risidagi qaror sessiyada raislik qiluvchi tomonidan imzolanadi",
+      "5) masala ko‘rib chiqilayotganda sessiyada tegishli hudud hokimi raislik qiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16⁴-modda: rais «Kengash deputatlari umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan qabul qilingan Kengash qaroriga binoan» ozod qilinishi mumkin; masala deputatlar umumiy sonining kamida uchdan bir qismidan iborat guruh taklifiga binoan ko‘riladi; sessiyada doimiy komissiyalar raislaridan biri raislik qiladi va qarorni u imzolaydi (1, 3, 4 to‘g‘ri). 2-fikr xato: yarmidan ko‘prog‘i emas, uchdan ikki qismidan ko‘prog‘i kerak. 5-fikr xato: hokim bu sessiyada raislik qilmaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 16⁴-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 16⁴-modda: «...Kengash deputatlari umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan qabul qilingan Kengash qaroriga binoan ... ozod qilinishi mumkin»; «...kamida uchdan bir qismidan iborat deputatlar guruhining taklifiga binoan»; «...sessiyada Kengashning doimiy komissiyalari raislaridan biri raislik qiladi»"
+  },
+  {
+   "id": 2131,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; 2498-savol bilan bir moddadagi o‘xshash muddat takrorlanmasligi uchun kazus (organlarni tuzish muddati) shakliga o‘tkazildi",
+   "new": {
+    "type": "case",
+    "context": "Shahar xalq deputatlari Kengashiga navbatdagi saylov 2029-yil 28-oktabrda bo‘lib o‘tdi. Yangi saylangan Kengashning birinchi sessiyasi hokim tomonidan chaqirilib, 2029-yil 14-noyabrda o‘tkazildi.",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Qonunga ko‘ra Kengashning organlari qaysi sanadan kechiktirmay tuzilishi kerak?",
+    "payload": {
+     "options": [
+      "2029-yil 18-noyabrdan",
+      "2029-yil 14-dekabrdan",
+      "2029-yil 28-noyabrdan",
+      "2030-yil 14-fevraldan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: «Yangi saylangan xalq deputatlari viloyat, tuman, shahar Kengashining birinchi sessiyasi o‘tkazilgan kundan e’tiboran bir oydan kechiktirmay Kengashning organlari tuziladi». Birinchi sessiya 14-noyabrda bo‘lgani uchun muddat 14-dekabrda tugaydi. 18-noyabr — birinchi sessiyani chaqirish muddati (saylovdan keyin kechi bilan uch hafta), organlarni tuzish muddati emas. 28-noyabr — bir oyni saylov kunidan hisoblash xatosi. Uch oylik muddat (14-fevral) — Kengash tarqatib yuborilganda yangi saylov muddati (2-modda).",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 17-modda: «...birinchi sessiyasi hokim tomonidan saylovdan keyin kechi bilan uch haftalik muddat ichida chaqiriladi»; «...birinchi sessiyasi o‘tkazilgan kundan e’tiboran bir oydan kechiktirmay Kengashning organlari tuziladi»"
+  },
+  {
+   "id": 2161,
+   "action": "rewrite",
+   "reason": "977-savol bilan takror (Kengash tarqatib yuborilganda uch oylik saylov muddati, 2-modda); shu qonunning boshqa moddasiga — Kengash so‘rovi (25⁶-modda) ga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25⁶-moddasi) Xalq deputatlari Kengashining so‘roviga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kengash so‘rovini yuborish to‘g‘risidagi qaror Kengash deputatlari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi",
+      "2) agar boshqa muddat belgilanmagan bo‘lsa, Kengash so‘roviga yozma javob so‘rov olingan kundan e’tiboran o‘n kundan kechiktirmay yuborilishi kerak",
+      "3) Kengash so‘rovini yuborish to‘g‘risidagi taklif faqat Kengash raisining tashabbusi bilan sessiyada ko‘rib chiqiladi",
+      "4) Kengash so‘roviga yozma javob Kengash sessiyasida raislik qiluvchi tomonidan o‘qib eshittiriladi",
+      "5) Kengash so‘rovi sudlarning ish yurituvidagi muayyan ishlar va materiallarni ko‘rib chiqishga ham taalluqli bo‘lishi mumkin"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25⁶-modda: «Kengash so‘rovini yuborish to‘g‘risidagi qaror Kengash deputatlari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi»; yozma javob, boshqa muddat belgilanmagan bo‘lsa, «so‘rov olingan kundan e’tiboran o‘n kundan kechiktirmay» yuboriladi va sessiyada raislik qiluvchi tomonidan o‘qib eshittiriladi (1, 2, 4 to‘g‘ri). 3-fikr xato: taklif deputatlar, doimiy va muvaqqat komissiyalar, partiya guruhlarining tashabbusi asosida ko‘riladi. 5-fikr xato: so‘rov sudlarning ish yurituvidagi muayyan ishlarga taalluqli bo‘lishi mumkin emas.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 25⁶-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 25⁶-modda: «Kengash so‘rovini yuborish to‘g‘risidagi qaror Kengash deputatlari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi»; «...so‘rov olingan kundan e’tiboran o‘n kundan kechiktirmay yuborishi kerak»; «Kengash so‘rovi ... sudlarning ish yurituvidagi muayyan ishlar va materiallarga ... taalluqli bo‘lishi mumkin emas»"
+  },
+  {
+   "id": 2236,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; oddiy “___ yil” savoli 2-moddaning bir nechta normasi bo‘yicha raqamlangan fikrlarga aylantirildi (rais muddati bilan takrorlanmasligi uchun)",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Hokimni lavozimga tayinlash va uning vakolat muddatiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) viloyat hokimi nomzodi tegishli Kengash deputatlari umumiy sonining uchdan ikki qismidan ko‘prog‘i ovozini olsa, tasdiqlangan hisoblanadi",
+      "2) hokimlarning vakolatlari muddati — besh yil",
+      "3) ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir viloyat, tuman, shahar hokimi etib tayinlanishi mumkin emas",
+      "4) tuman, shahar hokimlari Vazirlar Mahkamasi tomonidan tayinlanadi va lavozimidan ozod etiladi",
+      "5) viloyat, tuman, shahar hokimi tegishli xalq deputatlari Kengashi deputati etib saylanishi mumkin"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "2-modda: «Hokimlarning vakolatlari muddati — besh yil»; «Ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir viloyat, tuman, shahar hokimi etib tayinlanishi mumkin emas»; «Viloyat, tuman, shahar hokimi tegishli xalq deputatlari Kengashi deputati etib saylanishi mumkin» (2, 3, 5 to‘g‘ri). 1-fikr xato: nomzod deputatlar umumiy sonining ko‘pchilik ovozini olsa tasdiqlangan hisoblanadi, uchdan ikki qism talab qilinmaydi. 4-fikr xato: tuman, shahar hokimlarini viloyat (Toshkent shahar) hokimi tayinlaydi, tegishli Kengash tasdiqlaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 2-modda: «Tegishli xalq deputatlari Kengashi deputatlari umumiy sonining ko‘pchilik ovozini olgan ... nomzodi tasdiqlangan hisoblanadi»; «Tuman, shahar hokimlari viloyat, Toshkent shahar hokimi tomonidan tayinlanadi»; «Ayni bir shaxs surunkasiga ikki muddatdan ortiq ...»; «Hokimlarning vakolatlari muddati — besh yil»"
+  },
+  {
+   "id": 2387,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus shakliga o‘tkazildi (26-moddadagi to‘liq tartib: bir oylik muddat va keyingi murojaat yo‘llari)",
+   "new": {
+    "type": "case",
+    "context": "Tuman xalq deputatlari Kengashi tadbirkorlik subyektlariga qonunchilikda nazarda tutilmagan cheklov joriy etuvchi qaror qabul qildi. Tuman hokimi ushbu qarorni qayta ko‘rib chiqish to‘g‘risida taqdimnoma kiritdi. Kengash bir oylik muddatda taqdimnomani ko‘rib chiqib, uni qanoatlantirmadi.",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Qonunga ko‘ra hokim endi nimaga haqli?",
+    "payload": {
+     "options": [
+      "Qarorni bekor qildirish uchun yuqori turuvchi Kengashga, Oliy Majlis Senatiga yoki sudga murojaat etishga",
+      "Kengashning qarorini o‘z qarori bilan bekor qilishga va bu haqda Vazirlar Mahkamasini xabardor qilishga",
+      "Kengash qarorining ijrosini to‘xtatib turib, masalani Konstitutsiyaviy sudning ko‘rib chiqishiga yuborishga",
+      "Kengashni tarqatib yuborish to‘g‘risida Prezidentga taklif kiritishga va qarorni ijro etmaslikka"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "26-modda: Kengash hokimning taqdimnomasini «bir oylik muddatda» ko‘rib chiqadi; taqdimnoma qanoatlantirilmagan taqdirda, «hokim Kengashning tegishli qarorini bekor qilish to‘g‘risida yuqori turuvchi Kengashga, O‘zbekiston Respublikasi Oliy Majlisining Senatiga yoki sudga murojaat qilishga haqli». Hokim Kengash qarorini o‘zi bekor qila olmaydi. Hokim 27-moddaga ko‘ra Konstitutsiyaviy sudga murojaat qilish huquqiga ega subyektlar qatoriga kirmaydi. Kengashni tarqatib yuborish taklifi va qarorni ijro etmaslik qonunda nazarda tutilmagan (Kengash hujjatlari ijrosi majburiy, 6-modda).",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 26-modda: «Kengash hokimning taqdimnomasini bir oylik muddatda ko‘rib chiqib ... qaror qabul qiladi. ... taqdimnomasi qanoatlantirilmagan taqdirda, hokim Kengashning tegishli qarorini bekor qilish to‘g‘risida yuqori turuvchi Kengashga, ... Senatiga yoki sudga murojaat qilishga haqli»"
+  },
+  {
+   "id": 2498,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; 17-moddaning amaldagi tahriri (rais chaqiradi, har chorakda) bo‘yicha raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Xalq deputatlari Kengashi sessiyalarini chaqirish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sessiya, zaruratga qarab, har chorakda kamida bir marta chaqiriladi",
+      "2) sessiyalar Kengash raisi, u yo‘qligida esa hokim tomonidan chaqiriladi",
+      "3) sessiya deputatlarning kamida uchdan ikki qismining tashabbusiga yoki hokimning taklifiga binoan ham chaqirilishi mumkin",
+      "4) sessiyani chaqirish to‘g‘risidagi qarordan deputatlar sessiya ochilishidan kamida o‘n kun oldin xabardor qilinadi"
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: sessiyalar Kengash raisi, u yo‘qligida esa eng ko‘p o‘rin olgan partiya guruhi rahbari tomonidan «zaruratga qarab, har chorakda kamida bir marta chaqiriladi. Sessiya ... deputatlari kamida uchdan ikki qismining tashabbusiga yoki hokimning taklifiga binoan ham chaqirilishi mumkin» (1, 3 to‘g‘ri). 2-fikr xato: rais yo‘qligida sessiyani hokim emas, partiya guruhi rahbari chaqiradi; hokim faqat taklif kiritadi. 4-fikr xato: deputatlar sessiya ochilishidan kamida uch kun oldin xabardor qilinadi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 17-modda: «...sessiyalari tegishli Kengashning ... raisi, u yo‘qligida esa ... partiya guruhi rahbari tomonidan, zaruratga qarab, har chorakda kamida bir marta chaqiriladi. Sessiya ... kamida uchdan ikki qismining tashabbusiga yoki hokimning taklifiga binoan ham chaqirilishi mumkin. ... sessiya ochilishidan kamida uch kun oldin xabardor qilinadi»"
+  },
+  {
+   "id": 2740,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus (kvorum va oddiy qaror uchun ovozlar hisobi) shakliga o‘tkazildi",
+   "new": {
+    "type": "case",
+    "context": "Shahar xalq deputatlari Kengashi 45 nafar deputatdan iborat. Navbatdagi sessiyada 32 nafar deputat ishtirok etdi. Qonunda alohida ko‘pchilik nazarda tutilmagan masala bo‘yicha qaror loyihasini 22 nafar deputat yoqlab ovoz berdi.",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Sessiya vakolatlimi va qaror qabul qilinganmi?",
+    "payload": {
+     "options": [
+      "Sessiya vakolatli va qaror qabul qilingan — hozir bo‘lganlarning ko‘pchiligi yoqlagan",
+      "Sessiya vakolatsiz — kamida 34 nafar deputat ishtirok etishi kerak edi",
+      "Sessiya vakolatli, lekin qaror qabul qilinmagan — kamida 23 ta ovoz kerak edi",
+      "Sessiya vakolatli, lekin qaror qabul qilinmagan — kamida 31 ta ovoz kerak edi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: sessiya «jami deputatlarning kamida uchdan ikki qismi ishtirok etsa, vakolatli hisoblanadi» (45 × 2/3 = 30; 32 nafar ishtirok etgan — kvorum bor); qaror «deputatlar umumiy sonining ko‘pchilik ovozi bilan», qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan masalalar bo‘yicha esa uchdan ikki qismidan ko‘prog‘i ovozi bilan qabul qilinadi. 45 ning ko‘pchiligi — 23 ovoz, 22 ovoz yetarli emas. Hozir bo‘lganlarning ko‘pchiligi mezon emas. 34 nafar (to‘rtdan uch) kvorum qonunda yo‘q. 31 ovoz (uchdan ikkidan ko‘p) faqat qonunda alohida nazarda tutilgan masalalar uchun kerak.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 17-modda: «...kamida uchdan ikki qismi ishtirok etsa, vakolatli hisoblanadi»; «...deputatlar umumiy sonining ko‘pchilik ovozi bilan qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan masalalar bo‘yicha esa ... uchdan ikki qismidan ko‘prog‘ining ovozi bilan qaror qabul qilinadi»"
+  },
+  {
+   "id": 2875,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; ikki fakt (muddat va cheklov) bitta variantda edi — 16¹-modda bo‘yicha raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16¹-moddasi) Xalq deputatlari Kengashining raisi maqomiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kengash raisi Kengashning vakolatlari muddatiga saylanadi",
+      "2) hokim lavozimini egallab turgan shaxs bir vaqtning o‘zida Kengash raisi lavozimini egallashi mumkin",
+      "3) ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas",
+      "4) Kengash raisi o‘z vazifalarini bajarish davrida doimiy komissiyalardan biriga rahbarlik qiladi",
+      "5) Kengash raisi o‘z vazifalarini bajarish davrida siyosiy partiyaga a’zoligini to‘xtatib turadi"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16¹-modda: rais «Kengashning vakolatlari muddatiga saylanadi»; «Ayni bir shaxs surunkasiga ikki muddatdan ortiq ... Kengashining raisi etib saylanishi mumkin emas»; rais «siyosiy partiyaga a’zolikni to‘xtatib turadi» (1, 3, 5 to‘g‘ri). 2-fikr xato: hokim lavozimini egallab turgan shaxs bir vaqtda Kengash raisi bo‘lishi mumkin emas. 4-fikr xato: rais doimiy va boshqa komissiyalar, partiya guruhlari tarkibiga kira olmaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 16¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 16¹-modda: «Viloyat, tuman, shahar hokimi lavozimini egallab turgan shaxs bir vaqtning o‘zida ... raisi lavozimini egallashi mumkin emas»; «...raisi Kengashning vakolatlari muddatiga saylanadi»; «...siyosiy partiyaga a’zolikni to‘xtatib turadi, shuningdek doimiy va boshqa komissiyalar, partiya guruhlari tarkibiga kirishi mumkin emas»"
+  },
+  {
+   "id": 2892,
+   "action": "rewrite",
+   "reason": "687-savol bilan takror (sessiya kvorumi, 17-modda); shu qonunning boshqa moddasiga — Kengash raisini saylash (16³-modda) ga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16³-moddasi) Xalq deputatlari Kengashi raisini saylash tartibi haqidagi qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) Kengashning birinchi sessiyasi Kengash raisini saylashdan boshlanadi",
+      "2) rais lavozimiga nomzodlar hokimning taqdimiga binoan deputatlar orasidan shakllantiriladi",
+      "3) siyosiy partiyalar vakillari guruhining tarkibi to‘g‘risidagi qaror deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi",
+      "4) ayni bir shaxs bir vaqtning o‘zida boshqa tuman Kengashining ham raisi etib saylanishi mumkin",
+      "5) nomzod Kengash deputatlari umumiy sonining ko‘pchilik ovozini olsa, saylangan hisoblanadi"
+     ],
+     "options": [
+      "2, 4",
+      "2, 5",
+      "3, 4",
+      "1, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16³-modda: «Xalq deputatlari Kengashining birinchi sessiyasi xalq deputatlari Kengashi raisini saylashdan boshlanadi»; nomzodlar «siyosiy partiyalar vakillari guruhining tavsiyasi asosida» shakllantiriladi; guruh tarkibi va raisni saylash deputatlar umumiy sonining ko‘pchilik ovozi bilan hal qilinadi (1, 3, 5 to‘g‘ri). XATO fikrlar: 2 — nomzodlarni hokim taqdim etmaydi; 4 — ayni bir shaxs bir vaqtda boshqa Kengashning raisi etib saylanishi mumkin emas.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 16³-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 16³-modda: «Xalq deputatlari Kengashining birinchi sessiyasi ... raisini saylashdan boshlanadi»; «...nomzodlar siyosiy partiyalar vakillari guruhining tavsiyasi asosida deputatlar orasidan shakllantiriladi»; «Ayni bir shaxs bir vaqtning o‘zida boshqa ... Kengashining raisi etib saylanishi mumkin emas»"
+  },
+  {
+   "id": 2923,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; 2236-savol bilan bir xil (2-modda) norma takrorlanmasligi uchun tumanga bo‘ysunadigan shahar hokimi bo‘yicha kazusga o‘tkazildi",
+   "new": {
+    "type": "case",
+    "context": "“Bog‘ishamol” tumani tarkibida tumanga bo‘ysunadigan “Yangiobod” shahri bor. Shahar hokimi o‘z arizasiga ko‘ra lavozimidan ozod etilgach, uning o‘rniga yangi shaxsni tayinlash zarurati tug‘ildi.",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) “Yangiobod” shahrining yangi hokimi qanday tartibda lavozimga tayinlanadi?",
+    "payload": {
+     "options": [
+      "Viloyat hokimi tayinlaydi, viloyat xalq deputatlari Kengashi tasdiqlaydi",
+      "Tuman hokimi tayinlaydi, tuman xalq deputatlari Kengashi tasdiqlaydi",
+      "Tuman xalq deputatlari Kengashi saylaydi, tuman hokimi tasdiqlaydi",
+      "Viloyat hokimi tayinlaydi, shahar xalq deputatlari Kengashi tasdiqlaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: «Tumanga bo‘ysunadigan shahar hokimi tuman hokimi tomonidan tayinlanadi va lavozimidan ozod etiladi hamda xalq deputatlari tuman Kengashi tomonidan tasdiqlanadi». Viloyat hokimi tumanlar va viloyatga bo‘ysunuvchi shaharlar hokimlarini tayinlaydi, tumanga bo‘ysunadigan shahar hokimini emas. Kengash hokimni saylamaydi, faqat tasdiqlaydi. Tumanga bo‘ysunadigan shaharda xalq deputatlari Kengashi tuzilmaydi (1-modda: Kengashlar tumanga bo‘ysunadigan shaharlardan tashqari shaharlarda bo‘ladi).",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/112170 (913-XII, 02.09.1993, joriy tahrir) 2-modda: «Tumanga bo‘ysunadigan shahar hokimi tuman hokimi tomonidan tayinlanadi va lavozimidan ozod etiladi hamda xalq deputatlari tuman Kengashi tomonidan tasdiqlanadi»; 1-modda: «...shaharlarda (tumanga bo‘ysunadigan shaharlardan tashqari) xalq deputatlari Kengashlari...»"
+  },
+  {
+   "id": 38,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; fikrlar 72-modda bo‘yicha qayta tuzildi (javob kombinatsiyasi o‘zgardi)",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 72-moddasi) Konstitutsiyaviy sud qarorlarining e’lon qilinishi va kuchga kirishiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qarorlar va xulosalar qabul qilingan kundan e’tiboran o‘n kun ichida rasmiy e’lon qilinishi lozim",
+      "2) qarorlar va xulosalar rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi",
+      "3) boshqa qarorlar qabul qilingan kundan e’tiboran kuchga kiradi",
+      "4) qarorlar Oliy Majlis palatalari tomonidan tasdiqlanganidan keyin kuchga kiradi",
+      "5) ish yuritishning protsessual masalalari bo‘yicha qabul qilingan qarorlar Konstitutsiyaviy sudning ixtiyoriga ko‘ra e’lon qilinadi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "72-modda: «Konstitutsiyaviy sudning qarorlari va xulosalari qabul qilingan kundan e’tiboran uch kun ichida rasmiy e’lon qilinishi lozim hamda rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi. Boshqa qarorlar qabul qilingan kundan e’tiboran kuchga kiradi»; protsessual va tashkiliy masalalar bo‘yicha qarorlar sudning ixtiyoriga ko‘ra e’lon qilinadi (2, 3, 5 to‘g‘ri). 1-fikr xato: muddat o‘n emas, uch kun. 4-fikr xato: sud qarorlari hech qanday organ tomonidan tasdiqlanmaydi — ular qat’iy (73-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 72-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 72-modda: «...qarorlari va xulosalari qabul qilingan kundan e’tiboran uch kun ichida rasmiy e’lon qilinishi lozim hamda rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi. Boshqa qarorlar qabul qilingan kundan e’tiboran kuchga kiradi»; «...protsessual masalalari ... bo‘yicha qabul qilingan qarorlar Konstitutsiyaviy sudning ixtiyoriga ko‘ra e’lon qilinadi»"
+  },
+  {
+   "id": 73,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Konstitutsiyaviy sud sudyasi etib saylanishi mumkin bo‘lgan O‘zbekiston Respublikasi fuqarosining yoshi kamida qancha bo‘lishi kerak?",
+    "payload": {
+     "options": [
+      "O‘ttiz yosh",
+      "Yigirma besh yosh",
+      "Qirq yosh",
+      "O‘ttiz besh yosh"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-modda: «Siyosat va huquq sohasi mutaxassisi bo‘lgan, yuksak ma’naviy fazilatlarga va zarur malakaga ega bo‘lgan, o‘ttiz besh yoshdan kichik bo‘lmagan O‘zbekiston Respublikasi fuqarosi Konstitutsiyaviy sudning sudyasi etib saylanishi mumkin». O‘ttiz, qirq va yigirma besh yosh bu qonunda Konstitutsiyaviy sud sudyasi uchun belgilanmagan. Yosh bilan bog‘liq boshqa chegara — lavozimda bo‘lishning eng yuqori yoshi (qoida tariqasida yetmish yosh, 7-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 10-modda: «...o‘ttiz besh yoshdan kichik bo‘lmagan O‘zbekiston Respublikasi fuqarosi Konstitutsiyaviy sudning sudyasi etib saylanishi mumkin»"
+  },
+  {
+   "id": 106,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; fikrlar raqamlandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 53-moddasi) Konstitutsiyaviy sud qaysi ishlarni og‘zaki eshituvlar o‘tkazmasdan ko‘rishi mumkin?",
+    "payload": {
+     "statements": [
+      "1) mahalliy davlat hokimiyati organlari qarorlarining Konstitutsiyaga muvofiqligini aniqlash to‘g‘risidagi ishlar",
+      "2) O‘zbekiston Respublikasi qonunlarining normalariga rasmiy sharh berish to‘g‘risidagi ishlar",
+      "3) fuqarolarning konstitutsiyaviy huquqlari buzilganligi ustidan shikoyatlar bo‘yicha ishlar",
+      "4) Qoraqalpog‘iston Respublikasi Konstitutsiyasining O‘zbekiston Respublikasi Konstitutsiyasiga muvofiqligi to‘g‘risidagi ishlar"
+     ],
+     "options": [
+      "1, 2",
+      "2, 4",
+      "1, 3",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "53-modda: «Konstitutsiyaviy sud mahalliy davlat hokimiyati organlari qarorlarining ... Konstitutsiyasiga muvofiqligini aniqlash, ... qonunlarining normalariga rasmiy sharh berish to‘g‘risidagi ishlarni og‘zaki eshituvlar o‘tkazmasdan ko‘rishi mumkin» (1, 2 to‘g‘ri). Bunda ishtirokchilardan biri e’tiroz bildirsa, ish umumiy tartibda ko‘riladi. 3- va 4-fikrlar xato: fuqarolar shikoyatlari va Qoraqalpog‘iston Respublikasi Konstitutsiyasining muvofiqligi to‘g‘risidagi ishlar bu istisnoga kirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 53-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 53-modda: «Konstitutsiyaviy sud mahalliy davlat hokimiyati organlari qarorlarining ... Konstitutsiyasiga muvofiqligini aniqlash, ... qonunlarining normalariga rasmiy sharh berish to‘g‘risidagi ishlarni og‘zaki eshituvlar o‘tkazmasdan ko‘rishi mumkin»"
+  },
+  {
+   "id": 195,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 4-moddasi) Quyidagilardan qaysilari Konstitutsiyaviy sudning vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) qonunlar va Oliy Majlis palatalari qarorlarining Konstitutsiyaga muvofiqligini aniqlash",
+      "2) Konstitutsiya va qonunlar normalariga sharh berish",
+      "3) jinoyat ishlari bo‘yicha kassatsiya shikoyatlarini ko‘rib chiqish",
+      "4) referendumga chiqarilayotgan masalalarning Konstitutsiyaga muvofiqligi to‘g‘risida xulosa berish",
+      "5) Konstitutsiyaviy sud sudyalarini lavozimga saylash"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: Konstitutsiyaviy sud qonunlar va Oliy Majlis palatalari qarorlarining Konstitutsiyaga muvofiqligini aniqlaydi (1-band), «Konstitutsiyasi va qonunlari normalariga sharh beradi» (4-band), referendumga chiqarilayotgan masalalarning Konstitutsiyaga muvofiqligi to‘g‘risida xulosa beradi (2¹-band) — 1, 2, 4 to‘g‘ri. 3-fikr xato: kassatsiya shikoyatlari umumiy yurisdiksiya sudlari vakolatida; sud boshqa sudlar vakolatiga kiradigan holatlarni tekshirishdan o‘zini tiyadi. 5-fikr xato: sudyalarni Prezident taqdimiga binoan Senat saylaydi (6-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 4-modda: «1) ... qonunlarining va ... Oliy Majlisi palatalari qarorlarining ... Konstitutsiyasiga muvofiqligini aniqlaydi; 2¹) ... referendumiga chiqarilayotgan masalalarning ... muvofiqligi to‘g‘risida xulosa beradi; 4) ... Konstitutsiyasi va qonunlari normalariga sharh beradi»; 6-modda: «...Prezidentining taqdimiga binoan ... Senati ... tomonidan ... saylanadi»"
+  },
+  {
+   "id": 265,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; o‘ng ustundagi modda raqamlari (javobga ishora) olib tashlandi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10, 89 va 94-moddasi) Chap ustundagi masalani uni hal qiluvchi subyekt bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Sudyaga oliy malaka darajasini berish",
+      "Sudyaga birinchi malaka darajasini berish",
+      "Sudyalarning maxsus kiyim-boshi tavsifi va namunasi",
+      "Devonning tuzilmasi va shtat birligi",
+      "Devon xodimlariga mansab darajalarini belgilash va berish tartibi to‘g‘risidagi nizom"
+     ],
+     "right": [
+      "Konstitutsiyaviy sud raisi tasdiqlaydi",
+      "Senat tasdiqlaydi",
+      "O‘zbekiston Respublikasi Prezidenti beradi",
+      "Konstitutsiyaviy sudning o‘zi beradi",
+      "Oliy Majlis palatalari tasdiqlaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0,
+      4
+     ]
+    },
+    "explanation": "10-modda: «Oliy malaka darajasi O‘zbekiston Respublikasi Prezidenti tomonidan beriladi. Birinchi malaka darajasi Konstitutsiyaviy sud tomonidan beriladi». 94-modda: maxsus kiyim-boshning «tavsifi va namunasi Senat tomonidan tasdiqlanadi». 89-modda: devonning tuzilmasi va shtat birligi Konstitutsiyaviy sud raisi tomonidan tasdiqlanadi; devon xodimlariga mansab darajalarini berish tartibi Oliy Majlis palatalari tasdiqlaydigan nizomda belgilanadi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 10, 89, 94-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 10-modda: «Oliy malaka darajasi ... Prezidenti tomonidan beriladi. Birinchi malaka darajasi Konstitutsiyaviy sud tomonidan beriladi»; 89-modda: «Devonning tuzilmasi va shtat birligi ... Konstitutsiyaviy sud raisi tomonidan tasdiqlanadi»; «...Oliy Majlisi palatalari tomonidan tasdiqlanadigan nizomda»; 94-modda: «...tavsifi va namunasi Senat tomonidan tasdiqlanadi»"
+  },
+  {
+   "id": 306,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 26-moddasi) Konstitutsiyaviy sud ishlari qaysi tilda yuritiladi?",
+    "payload": {
+     "options": [
+      "Murojaat tuzilgan tilda",
+      "Taraflar kelishgan tilda",
+      "Faqat davlat tilida",
+      "Davlat va rus tillarida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "26-modda: «Konstitutsiyaviy sud ishlari O‘zbekiston Respublikasining davlat tilida yuritiladi». Davlat tilini bilmaydigan sud majlisi ishtirokchisi o‘z ona tilida so‘zga chiqishi va tarjimon xizmatidan foydalanishi mumkin — lekin bu ish yuritish tilini o‘zgartirmaydi. Murojaat tili, taraflar kelishuvi yoki ikki tilda parallel ish yuritish qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 26-modda: «Konstitutsiyaviy sud ishlari O‘zbekiston Respublikasining davlat tilida yuritiladi»"
+  },
+  {
+   "id": 328,
+   "action": "rewrite",
+   "reason": "2510-savol bilan takror (73-moddadagi bir oylik muddatlar); shu qonunning boshqa moddasiga — 31-modda (vakolatga kirmaydigan murojaatlarni yuborish muddati) ga ko‘chirildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 31-moddasi) Hal etilishi Konstitutsiyaviy sud vakolatlariga kirmaydigan masalalar bo‘yicha murojaatlar ularni hal etish o‘z vakolatiga kiritilgan tegishli davlat organlariga, tashkilotlarga va mansabdor shaxslarga ___ muddatdan kechiktirmay yuboriladi.",
+    "payload": {
+     "options": [
+      "yetti kunlik",
+      "uch kunlik",
+      "o‘n kunlik",
+      "besh kunlik"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "31-modda: bunday murojaatlar «Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida»gi Qonunda belgilangan tartibda tegishli organlarga «besh kunlik muddatdan kechiktirmay yuboriladi». Yetti kun — sud murojaatni o‘rganishga kirishadigan muddat (32-modda). Uch kun — murojaatni qabul qilish to‘g‘risidagi ajrim haqida ishtirokchilarni xabardor qilish muddati (33-modda). O‘n kunlik muddat bu holat uchun belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 31-modda: «Hal etilishi Konstitutsiyaviy sud vakolatlariga kirmaydigan masalalar bo‘yicha murojaatlar ... besh kunlik muddatdan kechiktirmay yuboriladi»"
+  },
+  {
+   "id": 345,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; o‘ng ustundagi modda raqamlari (javobga ishora) olib tashlandi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 67 va 69-moddasi) Konstitutsiyaviy sud to‘xtamining turini uning qonundagi mazmuni bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Qaror",
+      "Xulosa",
+      "Ajrim",
+      "Alohida fikr"
+     ],
+     "right": [
+      "Hujjatning Konstitutsiyaga muvofiqligi va normalarga sharh berish to‘g‘risidagi ishning mohiyati bo‘yicha yakuniy to‘xtam; O‘zbekiston Respublikasi nomidan qabul qilinadi",
+      "Ish yuritishning protsessual masalalari bo‘yicha qabul qilinadigan to‘xtam",
+      "Ko‘pchilik fikriga qo‘shilmagan sudyaning yozma bayoni; yopiq konvertda ishga qo‘shiladi va e’lon qilinmaydi",
+      "Sud vakolatiga kiritilgan boshqa masalalar yuzasidan ishning mohiyati bo‘yicha yakuniy to‘xtam"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    "explanation": "67-modda: normativ-huquqiy hujjatning muvofiqligi va sharh berish to‘g‘risidagi ishning mohiyati bo‘yicha yakuniy to‘xtam «qaror deb nomlanadi» va O‘zbekiston Respublikasi nomidan qabul qilinadi; boshqa masalalar bo‘yicha yakuniy to‘xtam — «xulosa»; protsessual masalalar bo‘yicha — «ajrim». 69-modda: ko‘pchilik fikriga qo‘shilmagan sudya qarorga imzo qo‘yishi shart, alohida fikr esa yopiq konvertda ishga qo‘shiladi, lekin e’lon qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 67, 69-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 67-modda: «...yakuniy to‘xtamlari qaror deb nomlanadi. Konstitutsiyaviy sud qarorni O‘zbekiston Respublikasi nomidan qabul qiladi»; «...yakuniy to‘xtami xulosa deb nomlanadi»; «...protsessual masalalari bo‘yicha Konstitutsiyaviy sud ajrim qabul qiladi»; 69-modda: «...alohida fikr yopiq konvertda ishga qo‘shib qo‘yiladi, lekin e’lon qilinmaydi»"
+  },
+  {
+   "id": 465,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 19-moddasi) Quyidagilardan qaysilari Konstitutsiyaviy sud raisining vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) sud majlislarini chaqiradi va ularda raislik qiladi",
+      "2) Konstitutsiyaviy sud sudyalarini lavozimga saylaydi",
+      "3) Konstitutsiyaviy sud sudyalari o‘rtasida vazifalarni taqsimlaydi",
+      "4) o‘z vakolatiga kiradigan masalalar yuzasidan qarorlar chiqaradi",
+      "5) Konstitutsiyaviy sudni saqlash va uning faoliyatini ta’minlash uchun byudjet mablag‘larini taqsimlaydi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "3, 4, 5",
+      "1, 2, 3",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: rais «sud majlisini chaqiradi va ularda raislik qiladi», «sudyalari o‘rtasida vazifalarni taqsimlaydi», «byudjet mablag‘larini taqsimlaydi» (1, 3, 5 to‘g‘ri). 2-fikr xato: sudyalarni Prezident taqdimiga binoan Senat saylaydi (6-modda). 4-fikr xato: rais o‘z vakolatiga kiradigan masalalar yuzasidan qaror emas, farmoyishlar chiqaradi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 19-modda: «...majlislarini ... chaqiradi va ularda raislik qiladi; ... sudyalari o‘rtasida vazifalarni taqsimlaydi; ... byudjet mablag‘larini taqsimlaydi»; «Konstitutsiyaviy sud raisi o‘z vakolatiga kiradigan masalalar yuzasidan farmoyishlar chiqaradi»"
+  },
+  {
+   "id": 779,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 69-moddasi) Konstitutsiyaviy sud qarorini qabul qilish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qaror ochiq ovoz berish yo‘li bilan qabul qilinadi",
+      "2) raislik qiluvchi hammadan keyin ovoz beradi",
+      "3) sudya ovoz berishda betaraf qolishga haqli",
+      "4) qaror, agar sud majlisida hozir bo‘lgan sudyalarning ko‘pchiligi uni yoqlab ovoz bergan bo‘lsa, qabul qilingan hisoblanadi",
+      "5) ko‘pchilik fikriga qo‘shilmagan sudya qarorga imzo qo‘ymaslikka haqli"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "69-modda: «Konstitutsiyaviy sudning qarori ochiq ovoz berish yo‘li bilan qabul qilinadi ... Raislik qiluvchi hammadan keyin ovoz beradi»; qaror majlisda hozir bo‘lgan sudyalarning ko‘pchiligi yoqlasa qabul qilingan hisoblanadi (1, 2, 4 to‘g‘ri). 3-fikr xato: sudya «ovoz berishda betaraf qolishga yoki ishtirok etmaslikka haqli emas». 5-fikr xato: ko‘pchilik fikriga qo‘shilmagan sudya qarorga imzo qo‘yishi shart, u faqat alohida fikrini yozma bayon etishga haqli.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 69-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 69-modda: «...qarori ochiq ovoz berish yo‘li bilan qabul qilinadi. ... Raislik qiluvchi hammadan keyin ovoz beradi»; «...ovoz berishda betaraf qolishga yoki ishtirok etmaslikka haqli emas»; «...ko‘pchilik fikriga qo‘shilmagan sudyasi ... qaroriga imzo qo‘yishi shart»"
+  },
+  {
+   "id": 821,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 7-moddasi) Konstitutsiyaviy sudning sudyasi lavozimida bo‘lishning eng yuqori yoshi, qoida tariqasida, ___ tashkil etadi.",
+    "payload": {
+     "options": [
+      "oltmish besh yoshni",
+      "yetmish besh yoshni",
+      "yetmish yoshni",
+      "oltmish yoshni"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "7-modda: «Konstitutsiyaviy sudning sudyasi lavozimida bo‘lishning eng yuqori yoshi, qoida tariqasida, yetmish yoshni tashkil etadi». Shu moddaga ko‘ra sudyalar qayta saylanish huquqisiz o‘n yillik muddatga saylanadi. Oltmish, oltmish besh va yetmish besh yosh bu qonunda belgilanmagan; quyi chegara — o‘ttiz besh yosh (10-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 7-modda: «Konstitutsiyaviy sudning sudyasi lavozimida bo‘lishning eng yuqori yoshi, qoida tariqasida, yetmish yoshni tashkil etadi»"
+  },
+  {
+   "id": 878,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Konstitutsiyaviy sud kim tomonidan va kimning taqdimiga binoan saylanadi?",
+    "payload": {
+     "options": [
+      "Oliy sudning taqdimiga binoan Vazirlar Mahkamasi tomonidan",
+      "Sudyalar oliy kengashining taqdimiga binoan Qonunchilik palatasi tomonidan",
+      "Senatning taqdimiga binoan Prezident tomonidan",
+      "Prezidentning taqdimiga binoan Oliy Majlis Senati tomonidan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: «Konstitutsiyaviy sud O‘zbekiston Respublikasi Prezidentining taqdimiga binoan O‘zbekiston Respublikasi Oliy Majlisining Senati ... tomonidan O‘zbekiston Respublikasi Sudyalar oliy kengashi tavsiya etgan mutaxassislar orasidan, Qoraqalpog‘iston Respublikasining vakilini qo‘shgan holda saylanadi». Sudyalar oliy kengashi faqat nomzodlarni tavsiya etadi, taqdim etmaydi; Qonunchilik palatasi, Vazirlar Mahkamasi va Oliy sud saylashda ishtirok etmaydi. Prezident saylamaydi, balki taqdim etadi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 6-modda: «Konstitutsiyaviy sud O‘zbekiston Respublikasi Prezidentining taqdimiga binoan ... Senati ... tomonidan ... Sudyalar oliy kengashi tavsiya etgan mutaxassislar orasidan ... saylanadi»"
+  },
+  {
+   "id": 1118,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 27-moddasi) Quyidagilardan qaysilari Konstitutsiyaviy sudga murojaat qilish huquqiga ega?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining Adliya vazirligi",
+      "2) O‘zbekiston Respublikasining Hisob palatasi",
+      "3) O‘zbekiston Respublikasi Markaziy saylov komissiyasi",
+      "4) Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi",
+      "5) Inson huquqlari bo‘yicha O‘zbekiston Respublikasining Milliy markazi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-moddaning birinchi qismida o‘n uchta subyekt sanalgan, ular orasida Hisob palatasi, Jo‘qorg‘i Kenges va Inson huquqlari bo‘yicha Milliy markaz bor (2, 4, 5 to‘g‘ri). 1-fikr xato: Adliya vazirligi ro‘yxatda yo‘q — adliya vaziri faqat sud majlisida ishtirok etishi mumkin (40-modda). 3-fikr xato: Markaziy saylov komissiyasi ham murojaat qilish huquqiga ega subyektlar qatoriga kiritilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 27-modda: «Quyidagilar Konstitutsiyaviy sudga murojaat qilish huquqiga ega: ... Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi; ... Hisob palatasi; Inson huquqlari bo‘yicha O‘zbekiston Respublikasining Milliy markazi; ...» (Adliya vazirligi va MSK sanalmagan)"
+  },
+  {
+   "id": 1221,
+   "action": "rewrite",
+   "reason": "265-savol bilan takror (kiyim-bosh namunasini Senat tasdiqlashi, 94-modda); fikrlar 89, 90, 91, 93, 95-moddalarga qayta tuzildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 89, 90, 91, 93 va 95-moddasi) Konstitutsiyaviy sud faoliyatini tashkiliy va moliyaviy ta’minlashga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiyaviy sud devonining tuzilmasi va shtat birligi Senat tomonidan tasdiqlanadi",
+      "2) Konstitutsiyaviy sud huzurida maslahat organi bo‘lgan va jamoatchilik asosida faoliyat ko‘rsatadigan ilmiy-maslahat kengashi tuziladi",
+      "3) Konstitutsiyaviy sudning faoliyati Davlat byudjeti mablag‘lari hisobidan moliyalashtiriladi va unda alohida satrda nazarda tutiladi",
+      "4) Konstitutsiyaviy sud sudyasiga Senat Raisi tomonidan imzolanadigan guvohnoma beriladi",
+      "5) sudning majlislar zalida Davlat gerbi tasviri, Davlat bayrog‘i va Konstitutsiyaning rasmiy nashri joylashtiriladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "90-modda: sud huzurida «maslahat organi bo‘lgan va jamoatchilik asosida faoliyat ko‘rsatadigan ilmiy-maslahat kengashi tuziladi»; 91-modda: faoliyat «Davlat byudjeti mablag‘lari hisobidan amalga oshiriladi va unda alohida satrda nazarda tutiladi»; 93-modda: majlislar zalida Davlat gerbi tasviri, Davlat bayrog‘i, Konstitutsiyaning rasmiy nashri joylashtiriladi (2, 3, 5 to‘g‘ri). 1-fikr xato: devon tuzilmasi va shtat birligini Konstitutsiyaviy sud raisi tasdiqlaydi (89-modda). 4-fikr xato: guvohnomani O‘zbekiston Respublikasi Prezidenti imzolaydi (95-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 89, 90, 91, 93, 95-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 89-modda: «Devonning tuzilmasi va shtat birligi ... Konstitutsiyaviy sud raisi tomonidan tasdiqlanadi»; 90-modda: «...maslahat organi bo‘lgan va jamoatchilik asosida faoliyat ko‘rsatadigan ilmiy-maslahat kengashi tuziladi»; 91-modda: «...Davlat byudjeti mablag‘lari hisobidan amalga oshiriladi va unda alohida satrda nazarda tutiladi»; 95-modda: «...Prezidenti tomonidan imzolanadigan guvohnoma beriladi»"
+  },
+  {
+   "id": 1223,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; fikrlar raqamlandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 15-moddasi) Konstitutsiyaviy sud sudyasining vakolatlari Konstitutsiyaviy sudning qarori bilan qaysi hollarda to‘xtatib turilishi mumkin?",
+    "payload": {
+     "statements": [
+      "1) sudyaga nisbatan jinoyat ishi qo‘zg‘atilgan bo‘lsa",
+      "2) u sudya lavozimi bilan bir vaqtda shug‘ullanib bo‘lmaydigan faoliyat bilan shug‘ullanganida",
+      "3) u sudning qarori bilan bedarak yo‘qolgan deb topilganida",
+      "4) u yozma ariza berganida"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "1, 2, 3",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: vakolatlar «agar sudyaga nisbatan jinoyat ishi qo‘zg‘atilgan bo‘lsa», sudya bir vaqtda shug‘ullanib bo‘lmaydigan faoliyat bilan shug‘ullanganida yoki «sudning qarori bilan bedarak yo‘qolgan deb topilganida» to‘xtatib turiladi (1, 2, 3 to‘g‘ri). 4-fikr xato: yozma ariza berish 16-moddaga ko‘ra vakolatlarni to‘xtatib turish emas, balki Senat qarori bilan muddatidan ilgari tugatish asosidir.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 15-modda: «...agar sudyaga nisbatan jinoyat ishi qo‘zg‘atilgan bo‘lsa ...; u sudya lavozimi bilan bir vaqtda shug‘ullanib bo‘lmaydigan faoliyat bilan shug‘ullanganida; u sudning qarori bilan bedarak yo‘qolgan deb topilganida»; 16-modda: «u yozma ariza berganida» (Senat qarori bilan tugatish)"
+  },
+  {
+   "id": 1494,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus shakliga o‘tkazildi (14-moddadagi daxlsizlik kafolatlari)",
+   "new": {
+    "type": "case",
+    "context": "Yo‘l harakati xavfsizligi xizmati xodimlari Konstitutsiyaviy sud sudyasi S.ning avtomobilini to‘xtatib, uni ko‘zdan kechirmoqchi bo‘ldi. Bir hafta o‘tib tuman prokurori sudya S.ga nisbatan jinoyat ishi qo‘zg‘atish to‘g‘risida qaror chiqardi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 14-moddasi) Qaysi xulosa qonunga mos keladi?",
+    "payload": {
+     "options": [
+      "Avtomobilni ko‘zdan kechirish mumkin; jinoyat ishini Konstitutsiyaviy sud roziligi bilan tuman prokurori ham qo‘zg‘atishi mumkin",
+      "Avtomobilni ko‘zdan kechirish faqat sudyaning roziligi bilan mumkin; jinoyat ishini Adliya vaziri qo‘zg‘atadi",
+      "Avtomobilni ko‘zdan kechirishga yo‘l qo‘yilmaydi; jinoyat ishini Senat roziligi bilan tuman prokurori qo‘zg‘atadi",
+      "Avtomobilni ko‘zdan kechirishga yo‘l qo‘yilmaydi; jinoyat ishini faqat Bosh prokurorning o‘zi qo‘zg‘atishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "14-modda: «Konstitutsiyaviy sudning sudyasiga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin»; sudyani majburiy keltirish, ushlab turish, uning «transportini ... ko‘zdan kechirishga yo‘l qo‘yilmaydi». Shu sababli tuman prokurorining qarori qonunga zid, avtomobilni ko‘zdan kechirish ham mumkin emas. Konstitutsiyaviy sud roziligi jinoiy javobgarlikka tortish uchun talab qilinadi, lekin ishni qo‘zg‘atuvchi subyektni o‘zgartirmaydi. Senat roziligi va Adliya vaziri bu normada nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 14-modda: «Konstitutsiyaviy sudning sudyasiga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin»; «...transportini, uy-joyini, xizmat xonasini ko‘zdan kechirishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 1532,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus (hisob) shakliga o‘tkazildi",
+   "new": {
+    "type": "case",
+    "context": "Qonunchilik palatasi deputatlarining umumiy soni — 150 nafar. 36 nafar deputatdan iborat guruh bir qonunning Konstitutsiyaga muvofiqligini tekshirish to‘g‘risida Konstitutsiyaviy sudga murojaat yubordi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 27-moddasi) Bu guruh Konstitutsiyaviy sudga murojaat qilish huquqiga egami?",
+    "payload": {
+     "options": [
+      "Yo‘q — guruh kamida 38 nafar deputatdan iborat bo‘lishi kerak",
+      "Yo‘q — guruh kamida 50 nafar deputatdan iborat bo‘lishi kerak",
+      "Ha — guruh kamida 15 nafar deputatdan iborat bo‘lishi kifoya",
+      "Ha — guruh kamida 30 nafar deputatdan iborat bo‘lishi kifoya"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-modda: murojaat huquqiga «Qonunchilik palatasi deputatlari umumiy sonining kamida to‘rtdan bir qismidan iborat deputatlar guruhi» ega. 150 ning to‘rtdan biri — 37,5, ya’ni kamida 38 nafar deputat kerak; 36 nafar yetarli emas, shuning uchun sud murojaatni qabul qilishni rad etadi (34-modda). 30 nafar — beshdan bir, 15 nafar — o‘ndan bir, 50 nafar — uchdan bir qism bo‘lib, ular qonundagi chegaraga mos emas.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 27, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 27-modda: «Qonunchilik palatasi deputatlari umumiy sonining kamida to‘rtdan bir qismidan iborat deputatlar guruhi»; 34-modda: «murojaat ushbu Qonunning 27-moddasida ko‘rsatilmagan ... shaxslardan kelib tushgan bo‘lsa» — rad etiladi"
+  },
+  {
+   "id": 1544,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; fikrlar raqamlandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 39-moddasi) Konstitutsiyaviy sudning sudyasi ishni ko‘rishda ishtirok etishdan qaysi hollarda chetlashtiriladi?",
+    "payload": {
+     "statements": [
+      "1) ko‘rib chiqish predmeti bo‘lgan hujjatni tayyorlashda ilgari xizmat mavqei sababli ishtirok etgan bo‘lsa",
+      "2) sudya ilgari xuddi shunday toifadagi boshqa ishni ko‘rib chiqqan bo‘lsa",
+      "3) ishda ishtirok etayotgan tarafning yoki boshqa shaxsning qarindoshi bo‘lsa",
+      "4) ishning pirovard natijasidan shaxsan, bevosita yoki bilvosita manfaatdor bo‘lsa"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "39-modda: sudya hujjatni tayyorlashda ilgari xizmat mavqei sababli ishtirok etgan, taraf yoki boshqa shaxsning qarindoshi bo‘lgan, ishning pirovard natijasidan «shaxsan, bevosita yoki bilvosita manfaatdor» bo‘lgan hollarda chetlashtiriladi (1, 3, 4 to‘g‘ri). 2-fikr xato: shu toifadagi boshqa ishni ilgari ko‘rgan bo‘lish chetlashtirish asosi emas. Bunday holatlarda sudya ishni eshitish boshlangunga qadar o‘zini o‘zi rad etishi shart.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 39-modda: «...ko‘rib chiqish predmeti bo‘lgan hujjatni tayyorlashda ilgari xizmat mavqei sababli ishtirok etgan bo‘lsa; ishda ishtirok etayotgan tarafning yoki boshqa shaxsning qarindoshi bo‘lsa; ishning pirovard natijasidan shaxsan, bevosita yoki bilvosita manfaatdor bo‘lsa»"
+  },
+  {
+   "id": 1642,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; fikrlar raqamlandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 55-moddasi) Konstitutsiyaviy sud sud majlisini qaysi hollarda keyinga qoldiradi?",
+    "payload": {
+     "statements": [
+      "1) sud majlisida Konstitutsiyaviy sudning vakolatli tarkibi mavjud bo‘lmaganda",
+      "2) ishni hal etish uchun muhim ahamiyatga ega hujjatlar taqdim etilmaganda",
+      "3) murojaat qiluvchi kiritilgan murojaatini qaytarib olganda",
+      "4) sud majlisida tartib buzilganda"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "55-modda: sud majlisi vakolatli tarkib bo‘lmaganda, ishni hal etish uchun muhim hujjatlar taqdim etilmaganda, shuningdek ishni xolisona ko‘rishga monelik qiladigan boshqa holatlarda, «shu jumladan sud majlisida tartib buzilgan taqdirda» keyinga qoldiriladi (1, 2, 4 to‘g‘ri). 3-fikr xato: murojaatning qaytarib olinishi majlisni keyinga qoldirish emas, ish yuritishni tugatish asosidir (35, 56-moddalar).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 55-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 55-modda: «...vakolatli tarkibi mavjud bo‘lmaganda; ... hujjatlar ... taqdim etilmaganda ..., agar ular ishni hal etish uchun muhim ahamiyatga ega bo‘lsa; ... shu jumladan sud majlisida tartib buzilgan taqdirda»; 56-modda: murojaat qaytarib olinsa — ish yuritish tugatiladi"
+  },
+  {
+   "id": 1720,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Konstitutsiyaviy sud rais va uning o‘rinbosarini qo‘shgan holda Konstitutsiyaviy sudning ___ sudyasidan iborat bo‘ladi.",
+    "payload": {
+     "options": [
+      "yetti nafar",
+      "o‘n bir nafar",
+      "besh nafar",
+      "to‘qqiz nafar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: «Konstitutsiyaviy sud rais va uning o‘rinbosarini qo‘shgan holda Konstitutsiyaviy sudning to‘qqiz nafar sudyasidan iborat bo‘ladi». Besh nafar — sud majlisining vakolatli tarkibi (kvorum, 38-modda), umumiy tarkib emas. Yetti va o‘n bir nafarli tarkib qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 6-modda: «Konstitutsiyaviy sud rais va uning o‘rinbosarini qo‘shgan holda Konstitutsiyaviy sudning to‘qqiz nafar sudyasidan iborat bo‘ladi»"
+  },
+  {
+   "id": 1772,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 72-moddasi) Quyidagilardan qaysilari Konstitutsiyaviy sud qarorlari e’lon qilinadigan rasmiy manbalar hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) «O‘zbekiston Respublikasi qonunchilik to‘plami»",
+      "2) «O‘zbekiston Respublikasi Oliy sudi byulleteni»",
+      "3) «Xalq so‘zi» va «Narodnoye slovo» gazetalari",
+      "4) «O‘zbekiston Respublikasi Konstitutsiyaviy sudining Axborotnomasi»",
+      "5) «O‘zbekiston Respublikasi Oliy Majlisining Axborotnomasi»"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "72-modda: «“O‘zbekiston Respublikasi qonunchilik to‘plami”, “Xalq so‘zi” va “Narodnoye slovo” gazetalari, “O‘zbekiston Respublikasi Konstitutsiyaviy sudining Axborotnomasi”, shuningdek O‘zbekiston Respublikasi Qonunchilik ma’lumotlari milliy bazasi Konstitutsiyaviy sudning qarorlari e’lon qilinadigan rasmiy manbalardir» (1, 3, 4 to‘g‘ri). 2- va 5-fikrlar xato: Oliy sud byulleteni va Oliy Majlis Axborotnomasi bu ro‘yxatga kirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 72-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 72-modda: «“O‘zbekiston Respublikasi qonunchilik to‘plami”, “Xalq so‘zi” va “Narodnoe slovo” gazetalari, “O‘zbekiston Respublikasi Konstitutsiyaviy sudining Axborotnomasi”, shuningdek ... Qonunchilik ma’lumotlari milliy bazasi ... rasmiy manbalardir»"
+  },
+  {
+   "id": 1786,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 34-moddasi) Konstitutsiyaviy sud murojaatni ko‘rib chiqish uchun qabul qilishni qaysi hollarda rad etadi?",
+    "payload": {
+     "statements": [
+      "1) murojaat Konstitutsiyaviy sudga taalluqli bo‘lmasa",
+      "2) murojaat qonunning 27-moddasida ko‘rsatilmagan davlat organidan yoki shaxslardan kelib tushgan bo‘lsa",
+      "3) murojaat predmeti yuzasidan Konstitutsiyaviy sud tomonidan ilgari qonuniy kuchga kirgan qaror chiqarilgan bo‘lsa (qarorni qayta ko‘rish asoslari bo‘lmaganda)",
+      "4) murojaat elektron shaklda yuborilgan bo‘lsa",
+      "5) murojaatga sud majlisiga chaqirilishi taklif etilayotgan guvohlar ro‘yxati ilova qilinmagan bo‘lsa"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "34-modda: sud murojaatni qabul qilishni, agar u sudga taalluqli bo‘lmasa, 27-moddada ko‘rsatilmagan organ yoki shaxsdan kelgan bo‘lsa, murojaat predmeti yuzasidan ilgari qonuniy kuchga kirgan qaror bo‘lsa, shuningdek fuqarolar shikoyati 86-modda talablariga mos bo‘lmasa, rad etadi (1, 2, 3 to‘g‘ri). 4-fikr xato: 29-moddaga ko‘ra murojaat yozma yoki elektron shaklda yuboriladi. 5-fikr xato: guvohlar ro‘yxati majburiy emas — 30-moddaga ko‘ra u ilova qilinishi «mumkin».",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 34-modda: «murojaat Konstitutsiyaviy sudga taalluqli bo‘lmasa; murojaat predmeti yuzasidan ... ilgari qonuniy kuchga kirgan qaror chiqarilgan bo‘lsa ...; murojaat ushbu Qonunning 27-moddasida ko‘rsatilmagan davlat organidan yoki shaxslardan kelib tushgan bo‘lsa»; 29-modda: «...yozma yoki elektron shaklda yuboriladi»; 30-modda: «...guvohlar, ekspertlar va mutaxassislarning ro‘yxati ... ilova qilinishi mumkin»"
+  },
+  {
+   "id": 1898,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 47-moddasi) Ishni sud majlisida ko‘rish uchun tayinlash to‘g‘risidagi ajrim qanday muddatda qabul qilinadi?",
+    "payload": {
+     "options": [
+      "Murojaat kelib tushgan kundan e’tiboran o‘n kundan kechiktirmay",
+      "Murojaat ko‘rish uchun qabul qilinganidan so‘ng uch oydan kechiktirmay",
+      "Murojaat ko‘rish uchun qabul qilinganidan so‘ng bir oydan kechiktirmay",
+      "Murojaat kelib tushgan kundan e’tiboran yetti kundan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "47-modda: «Ishni sud majlisida ko‘rish uchun tayinlash to‘g‘risidagi ajrim murojaat ko‘rish uchun qabul qilinganidan so‘ng bir oydan kechiktirmay Konstitutsiyaviy sud tomonidan qabul qilinadi». Uch oy — ish yuzasidan qaror qabul qilish muddati (77-modda). Yetti kun — sud murojaatni o‘rganishga kirishish muddati (32-modda). O‘n kunlik muddat bu holat uchun belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 47-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 47-modda: «Ishni sud majlisida ko‘rish uchun tayinlash to‘g‘risidagi ajrim murojaat ko‘rish uchun qabul qilinganidan so‘ng bir oydan kechiktirmay ... qabul qilinadi»"
+  },
+  {
+   "id": 1915,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus (sanalar bilan hisob) shakliga o‘tkazildi",
+   "new": {
+    "type": "case",
+    "context": "Oliy sud 2026-yil 2-martda Konstitutsiyaviy sudga murojaat yubordi. Konstitutsiyaviy sud murojaatni dastlabki tarzda o‘rganib, 2026-yil 20-martda uni ko‘rib chiqish uchun qabul qilish to‘g‘risida ajrim chiqardi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 77-moddasi) Ish yuzasidan qaror qaysi sanadan kechiktirmay qabul qilinishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 2-iyundan",
+      "2026-yil 20-apreldan",
+      "2026-yil 20-sentyabrdan",
+      "2026-yil 20-iyundan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "77-modda: «Ko‘rib chiqilayotgan ish yuzasidan qaror murojaat ko‘rib chiqishga qabul qilingan paytdan e’tiboran uch oydan kechiktirmay Konstitutsiyaviy sud tomonidan qabul qilinadi». Murojaat 20-martda qabul qilingan, demak muddat 20-iyunda tugaydi. 2-iyun — muddatni murojaat kelib tushgan kundan hisoblash xatosi. 20-aprel — ishni sud majlisida ko‘rish uchun tayinlash ajrimining bir oylik muddati (47-modda). 20-sentyabr — olti oylik muddat, u qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 77-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 77-modda: «Ko‘rib chiqilayotgan ish yuzasidan qaror murojaat ko‘rib chiqishga qabul qilingan paytdan e’tiboran uch oydan kechiktirmay ... qabul qilinadi»"
+  },
+  {
+   "id": 1939,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 32-moddasi) Konstitutsiyaviy sud murojaat olingan kundan e’tiboran ___ kechiktirmay uni o‘rganishga kirishadi.",
+    "payload": {
+     "options": [
+      "yetti kundan",
+      "besh kundan",
+      "uch kundan",
+      "o‘n kundan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "32-modda: «Konstitutsiyaviy sud murojaat olingan kundan e’tiboran yetti kundan kechiktirmay uni o‘rganishga kirishadi»; dastlabki o‘rganish — ish yuritishning majburiy bosqichi. Uch kun — murojaatni qabul qilish to‘g‘risidagi ajrim haqida xabardor qilish muddati (33-modda). Besh kun — vakolatga kirmaydigan murojaatlarni tegishli organlarga yuborish muddati (31-modda). O‘n kunlik muddat bu holat uchun belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 32-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 32-modda: «Konstitutsiyaviy sud murojaat olingan kundan e’tiboran yetti kundan kechiktirmay uni o‘rganishga kirishadi»"
+  },
+  {
+   "id": 1945,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; to‘g‘ri javobdagi kalit so‘z (“saylangan”) stemdan olib tashlandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 11-moddasi) Konstitutsiyaviy sud sudyasi lavozimiga ilk bor kelgan shaxs qasamyodni qayerda qiladi?",
+    "payload": {
+     "options": [
+      "Qonunchilik palatasining yalpi majlisida",
+      "Senatning mazkur sudya saylangan majlisida",
+      "Konstitutsiyaviy sudning birinchi majlisida",
+      "Sudyalar oliy kengashining majlisida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: «Qasamyod Konstitutsiyaviy sudning sudyasi tomonidan Senatning mazkur sudya saylangan majlisida qilinadi». Sudyalarni Senat saylagani uchun (6-modda) qasamyod ham Senat majlisida qilinadi. Qonunchilik palatasi sudyalarni saylashda ishtirok etmaydi; Sudyalar oliy kengashi faqat nomzodlarni tavsiya etadi; sudning birinchi majlisi qasamyod joyi sifatida belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 11-modda: «Qasamyod Konstitutsiyaviy sudning sudyasi tomonidan Senatning mazkur sudya saylangan majlisida qilinadi»"
+  },
+  {
+   "id": 2003,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 58-moddasi) Konstitutsiyaviy sud majlisiga kelgan guvohlarga nisbatan qanday qoida belgilangan?",
+    "payload": {
+     "options": [
+      "Guvohlar faqat yozma ko‘rsatuv beradi va zalga umuman chaqirilmaydi",
+      "Guvohlar shaxsi aniqlangach, butun majlis davomida zalda qolishi shart",
+      "Guvohlar shaxsi aniqlanganidan keyin majlis zalidan chiqarib turiladi",
+      "Guvohlar zalga faqat taraflarning yozma roziligi bilan kiritiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "58-modda: «Sud majlisiga kelgan guvohlar ularning shaxsi aniqlanganidan keyin sud majlisi zalidan chiqarib turiladi». Ularni eshitish navbatini sud belgilaydi (62-modda). Guvohlar og‘zaki ko‘rsatuv beradi (43-modda), shuning uchun faqat yozma ko‘rsatuv haqidagi variant xato; butun majlis davomida zalda qolish va taraflar roziligi bilan kiritish qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 58-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 58-modda: «Sud majlisiga kelgan guvohlar ularning shaxsi aniqlanganidan keyin sud majlisi zalidan chiqarib turiladi»"
+  },
+  {
+   "id": 2305,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 3-moddasi) Konstitutsiyaviy sud qanday organ hisoblanadi?",
+    "payload": {
+     "options": [
+      "Oliy Majlis huzuridagi maslahat organi",
+      "Zarurat bo‘lganda tuziladigan maxsus sud hay’ati",
+      "Prezident huzuridagi konstitutsiyaviy nazorat organi",
+      "Doimiy faoliyat yurituvchi sud hokimiyati organi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasining Konstitutsiyaviy sudi ... doimiy faoliyat yurituvchi sud hokimiyati organi bo‘lib, qonun chiqaruvchi va ijro etuvchi hokimiyat hujjatlarining Konstitutsiyaga muvofiqligi to‘g‘risidagi ishlarni ko‘radi». U Oliy Majlis yoki Prezident huzuridagi organ emas — sud va sudyalar mustaqil (22-modda); vaqtincha tuziladigan hay’at ham emas. Konstitutsiyaviy sud huzuridagi maslahat organi — ilmiy-maslahat kengashi (90-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 3-modda: «O‘zbekiston Respublikasining Konstitutsiyaviy sudi ... doimiy faoliyat yurituvchi sud hokimiyati organi bo‘lib, ...»"
+  },
+  {
+   "id": 2319,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus aniq sana va holat bilan qayta tuzildi, kontekstdagi javobga ishoralar olib tashlandi",
+   "new": {
+    "type": "case",
+    "context": "Fuqaro Akmal sudda ko‘rilgan ishida qo‘llanilgan qonun normasi o‘zining konstitutsiyaviy huquqini buzgan deb hisoblaydi. U sudda himoya qilishning barcha boshqa vositalaridan foydalangan; ishni sudda ko‘rib chiqish 2025-yil 15-mayda tugagan. Akmal Konstitutsiyaviy sudga shikoyatni 2026-yil 10-iyunda yubordi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 86 va 34-moddasi) Konstitutsiyaviy sud Akmalning shikoyati bo‘yicha qanday yo‘l tutadi?",
+    "payload": {
+     "options": [
+      "Shikoyatni qabul qilishni rad etadi — bir yillik muddat o‘tib ketgan",
+      "Shikoyatni ko‘rib chiqish uchun qabul qiladi — shikoyat muddati qonunda cheklanmagan",
+      "Shikoyatni ko‘rib chiqish uchun qabul qiladi — uch yillik muddat o‘tmagan",
+      "Shikoyatni qabul qilishni rad etadi — olti oylik muddat o‘tib ketgan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "86-modda: fuqarolar shikoyatlari, agar sudda himoya qilishning boshqa barcha vositalaridan foydalanib bo‘lingan bo‘lsa, «sudda ishni ko‘rib chiqish tugagan kundan e’tiboran bir yildan kechiktirmay beriladi». Muddat 2026-yil 15-mayda tugagan, shikoyat 10-iyunda berilgan. 34-modda: shikoyat 86-moddaning birinchi qismi talablariga mos bo‘lmasa, sud uni ko‘rib chiqish uchun qabul qilishni rad etadi va ajrim chiqaradi. Uch yillik va olti oylik muddatlar qonunda yo‘q, muddat cheklanmagan degan fikr ham xato.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 86, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 86-modda: «...sudda ishni ko‘rib chiqish tugagan kundan e’tiboran bir yildan kechiktirmay beriladi»; 34-modda: «...murojaati ushbu Qonun 86-moddasining birinchi qismida nazarda tutilgan talablarga muvofiq bo‘lmasa» — rad etiladi"
+  },
+  {
+   "id": 2510,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; beshinchi fikr qo‘shildi, javob kombinatsiyasi yangilandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 73-moddasi) Konstitutsiyaviy sud qarorining yuridik kuchiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiyaviy sudning hujjati qat’iy va uning ustidan shikoyat qilinishi mumkin emas",
+      "2) Konstitutsiyaviy sudning qarori ustidan Oliy sudga shikoyat qilinishi mumkin",
+      "3) Konstitutsiyaga muvofiq emas deb topilgan normativ-huquqiy hujjat yoki uning bir qismi o‘z amal qilishini tugatadi",
+      "4) muvofiq emas deb topilgan hujjat asosida qarorlar qabul qilgan davlat organlari ularni bir oy ichida qaytadan ko‘rib chiqishi kerak",
+      "5) muvofiq emas deb topilgan hujjatni qabul qilgan davlat organi uni uch oydan kechiktirmay Konstitutsiyaga muvofiqlashtirishi kerak"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "73-modda: «Konstitutsiyaviy sudning hujjati qat’iy va uning ustidan shikoyat qilinishi mumkin emas»; muvofiq emas deb topilgan hujjat «o‘zining amal qilishini tugatadi»; shu hujjat asosida qaror qabul qilgan organlar ularni «bir oy ichida qaytadan ko‘rib chiqishi kerak» (1, 3, 4 to‘g‘ri). 2-fikr xato: shikoyat qilish, shu jumladan Oliy sudga, istisno etilgan. 5-fikr xato: hujjatni qabul qilgan organ uni uch oy emas, bir oydan kechiktirmay muvofiqlashtiradi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 73-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 73-modda: «Konstitutsiyaviy sudning hujjati qat’iy va uning ustidan shikoyat qilinishi mumkin emas»; «...bir oydan kechiktirmay ... muvofiqlashtirishi kerak»; «...ularni bir oy ichida qaytadan ko‘rib chiqishi kerak»"
+  },
+  {
+   "id": 2605,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; o‘ng ustundagi modda raqamlari (javobga ishora) olib tashlandi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 43, 44, 45 va 46-moddasi) Konstitutsiyaviy sud ishlarini yuritish ishtirokchisini uning qonundagi ta’rifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Guvoh",
+      "Ekspert",
+      "Mutaxassis",
+      "Tarjimon"
+     ],
+     "right": [
+      "Ishga taalluqli biror-bir holatdan xabardor har qanday shaxs",
+      "Tarjima uchun zarur tillarni biladigan va tarjima qilish uchun jalb etiladigan shaxs",
+      "Maxsus bilimlarga ega bo‘lgan va ekspert xulosasini berish uchun jalb etiladigan shaxs",
+      "Maxsus bilim va ko‘nikmalarga ega bo‘lib, maslahatlar (tushuntirishlar) berish yo‘li bilan ko‘maklashadigan shaxs"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    "explanation": "43-modda: «Ishga taalluqli biror-bir holatdan xabardor har qanday shaxs guvoh bo‘lishi mumkin». 44-modda: ekspert — maxsus bilimlarga ega bo‘lgan va «ekspert xulosasini berish uchun jalb etiladigan shaxs». 45-modda: mutaxassis — dalillarni to‘plash, tekshirish va baholashda «maslahatlar (tushuntirishlar) berish yo‘li bilan ko‘maklashish» uchun jalb etiladi. 46-modda: tarjimon — tarjima uchun zarur tillarni biladigan shaxs. Ekspert xulosa beradi, mutaxassis esa maslahat beradi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 43, 44, 45, 46-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 43-modda: «Ishga taalluqli biror-bir holatdan xabardor har qanday shaxs guvoh bo‘lishi mumkin»; 44-modda: «...ekspert xulosasini berish uchun jalb etiladigan shaxs ekspert hisoblanadi»; 45-modda: «...maslahatlar (tushuntirishlar) berish yo‘li bilan ko‘maklashish ... uchun jalb etiladigan shaxs mutaxassis hisoblanadi»; 46-modda: tarjimon ta’rifi"
+  },
+  {
+   "id": 2631,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 16-moddasi) Konstitutsiyaviy sud sudyasining vakolatlari muddatidan ilgari kimning qarori bilan tugatiladi?",
+    "payload": {
+     "options": [
+      "Konstitutsiyaviy sudning qarori bilan",
+      "Sudyalar oliy kengashining qarori bilan",
+      "Senatning qarori bilan",
+      "Prezidentning farmoni bilan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: sudyaning vakolatlari sakkizta holatda (qasamyodni buzish, yozma ariza, ayblov hukmi kuchga kirishi, fuqarolikni yo‘qotish va boshqalar) «Senatning qarori bilan muddatidan ilgari tugatiladi». Konstitutsiyaviy sudning o‘z qarori bilan vakolatlar faqat to‘xtatib turiladi (15-modda). Sudyalar oliy kengashi va Prezident farmoni bu masalani hal qilmaydi — sudyalarni ham Senat saylaydi (6-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 16-modda: «Konstitutsiyaviy sud sudyasining vakolatlari quyidagi hollarda Senatning qarori bilan muddatidan ilgari tugatiladi»"
+  },
+  {
+   "id": 2777,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kazus (kvorum hisobi, 38 va 39-moddalar) shakliga o‘tkazildi",
+   "new": {
+    "type": "case",
+    "context": "Konstitutsiyaviy sudning to‘qqiz nafar sudyasidan ikki nafari xizmat safarida, bir nafari kasal. Qolgan sudyalardan biri ishda ishtirok etayotgan tarafning qarindoshi ekani sababli ishni ko‘rishda ishtirok etishdan chetlashtirildi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 38 va 39-moddasi) Konstitutsiyaviy sud ushbu ishni sud majlisida ko‘rishga vakolatlimi?",
+    "payload": {
+     "options": [
+      "Yo‘q — kamida yetti nafar sudya ishtirok etishi kerak",
+      "Yo‘q — sudyalarning barchasi ishtirok etishi kerak",
+      "Yo‘q — kamida olti nafar sudya ishtirok etishi kerak",
+      "Ha — kamida besh nafar sudya ishtirok etishi yetarli"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "38-modda: sud ishlarni sud majlisida ko‘rishga «Konstitutsiyaviy sudning kamida besh nafar sudyasi ishtirok etgan taqdirda vakolatli bo‘ladi». 9 − 3 (safarda va kasal) − 1 (39-modda bo‘yicha qarindoshlik sababli chetlashtirilgan) = 5 nafar sudya — kvorum bor. Yetti, olti nafar yoki barcha sudyalar ishtirokini qonun talab qilmaydi. Kvorum bo‘lmaganda majlis keyinga qoldiriladi (55-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 38, 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 38-modda: «...Konstitutsiyaviy sudning kamida besh nafar sudyasi ishtirok etgan taqdirda vakolatli bo‘ladi»; 39-modda: «...ishda ishtirok etayotgan tarafning yoki boshqa shaxsning qarindoshi bo‘lsa» — chetlashtiriladi"
+  },
+  {
+   "id": 2830,
+   "action": "rewrite",
+   "reason": "779-savol bilan takror (69-modda: ovoz berish tartibi); shu qonunning boshqa moddasiga — sud majlisini chaqirish (37-modda) ga ko‘chirildi",
+   "new": {
+    "type": "case",
+    "context": "Konstitutsiyaviy sud raisi xorijiy xizmat safarida, rais o‘rinbosari esa kasallik sababli o‘z vazifalarini bajara olmaydi. Ishni ko‘rish uchun sud majlisini chaqirish zarur bo‘lib qoldi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 37-moddasi) Bu holatda sud majlisini kim chaqiradi?",
+    "payload": {
+     "options": [
+      "Konstitutsiyaviy sudning eng katta yoshli sudyasi",
+      "Konstitutsiyaviy sudning ishga ma’ruzachi qilib tayinlangan sudyasi",
+      "Oliy Majlis Senatining Raisi",
+      "Konstitutsiyaviy sudning devon rahbari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "37-modda: sud majlislari rais tomonidan, u yo‘qligida rais o‘rinbosari tomonidan, «raisi va uning o‘rinbosari yo‘qligida yoki ular o‘z vazifalarini bajarishi mumkin bo‘lmagan taqdirda esa Konstitutsiyaviy sudning eng katta yoshli sudyasi tomonidan chaqiriladi». Ma’ruzachi sudya ishni tayyorlaydi (33-modda), lekin majlisni chaqirmaydi. Senat Raisi va devon xodimlari sud majlisini chaqirish vakolatiga ega emas — bu sudning mustaqilligiga zid bo‘lardi (22-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 37-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 37-modda: «Sud majlislari Konstitutsiyaviy sudning raisi tomonidan, u yo‘qligida ... raisining o‘rinbosari tomonidan, ... raisi va uning o‘rinbosari yo‘qligida yoki ular o‘z vazifalarini bajarishi mumkin bo‘lmagan taqdirda esa Konstitutsiyaviy sudning eng katta yoshli sudyasi tomonidan chaqiriladi»"
+  },
+  {
+   "id": 2831,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; fikrlar raqamlandi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 12-moddasi) Quyidagilardan qaysilari Konstitutsiyaviy sud sudyasi lavozimi bilan bir vaqtda shug‘ullanib bo‘lmaydigan faoliyat hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) senator yoki davlat hokimiyati vakillik organining deputati bo‘lish",
+      "2) siyosiy partiyaning a’zosi bo‘lish va siyosiy harakatlarda ishtirok etish",
+      "3) haq to‘lanadigan pedagogik faoliyat bilan shug‘ullanish",
+      "4) haq to‘lanadigan tadbirkorlik faoliyati bilan shug‘ullanish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-modda: sudya «senator, davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas»; u «siyosiy partiyaning a’zosi bo‘lishi, siyosiy harakatlarda ishtirok etishi, shuningdek ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa biron-bir faoliyat turi bilan shug‘ullanishi mumkin emas» (1, 2, 4 — bir vaqtda shug‘ullanib bo‘lmaydigan faoliyat). 3-fikr bu ro‘yxatga kirmaydi: pedagogik faoliyat haq to‘lansa ham ruxsat etiladi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 12-modda: «...sudyasi senator, davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas»; «...ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa biron-bir faoliyat turi bilan shug‘ullanishi mumkin emas»"
+  },
+  {
+   "id": 2893,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi; kontekstdagi qonun iqtiboslari (javobga ishora) olib tashlanib, ismli kazus qilindi",
+   "new": {
+    "type": "case",
+    "context": "Konstitutsiyaviy sud sudyasi B. Rahimovning sudyalik vakolatlari muddati tugashiga uch yil bor paytda, u Konstitutsiyaviy sud tomonidan sud raisi etib saylandi.",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 18-moddasi) Rahimov rais lavozimiga qancha muddatga saylangan hisoblanadi?",
+    "payload": {
+     "options": [
+      "Besh yilga — rais uchun belgilangan umumiy muddatga",
+      "Besh yilga — sudyalik muddati shunga mos ravishda uzaytiriladi",
+      "Uch yilga — sudyalik vakolatlarining qolgan muddatiga",
+      "Bir yilga — so‘ng rais har yili qayta saylanadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "18-modda: rais va uning o‘rinbosari sudyalar orasidan «besh yil muddatga saylanadi. Agar ularning Konstitutsiyaviy sudning sudyasi sifatidagi vakolatlari muddati tugashiga besh yildan kam qolgan bo‘lsa, ular qolgan muddatga saylanadi». Rahimovda uch yil qolgan — u uch yilga saylanadi. Sudyalik muddati uzaytirilmaydi: sudyalar qayta saylanish huquqisiz o‘n yilga saylanadi (7-modda). Bir yillik muddat qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687, 27.04.2021, joriy tahrir) 18-modda: «...besh yil muddatga saylanadi. Agar ularning ... sudyasi sifatidagi vakolatlari muddati tugashiga besh yildan kam qolgan bo‘lsa, ular qolgan muddatga saylanadi»"
+  }
+ ]
+}

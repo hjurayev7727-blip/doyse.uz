@@ -1,0 +1,46 @@
+{
+  "batch": 4,
+  "checked": 110,
+  "items": [
+    {
+      "id": 3180,
+      "verdict": "fix",
+      "severity": "high",
+      "issue": "Eskirgan: 2026-yil 11-sentabrdagi O‘RQ-1174-son Qonun bilan 24-moddadagi «oilaga tarbiyaga olish (patronat)» shakli «tutingan (foster) oilaga olish» deb qayta nomlangan; amaldagi matnda «patronat» so‘zi umuman yo‘q, to‘g‘ri javob xato bo‘lib qolgan.",
+      "changes": {
+        "stem": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonunning amaldagi tahririga ko‘ra ijtimoiy himoyaga muhtoj bolalarni muqobil joylashtirish shakllaridan biri — ilgari «oilaga tarbiyaga olish (patronat)» deb atalgan shakl hozir qanday nomlanadi?",
+        "answer": {
+          "show": "Tutingan (foster) oilaga olish",
+          "accepted": [
+            "tutingan (foster) oilaga olish",
+            "tutingan oilaga olish",
+            "tutingan oila",
+            "tutingan oilaga",
+            "foster oilaga olish",
+            "foster oila"
+          ]
+        },
+        "explanation": "Qonunning 24-moddasiga (2026-yil 11-sentabrdagi O‘RQ-1174-son Qonun tahririda) ko‘ra muqobil joylashtirish shakllari: vasiylik va homiylikni belgilash, bolani farzandlikka olish, tutingan (foster) oilaga olish, ixtisoslashtirilgan tarbiya, davolash va ijtimoiy himoya muassasalariga joylashtirish. Avvalgi «oilaga tarbiyaga olish (patronat)» shakli shu tahrir bilan almashtirilgan.",
+        "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun, 24-modda (O‘RQ-1174, 11.09.2026 tahririda) · 04.10.2026 holatiga ko‘ra"
+      },
+      "evidence": "lex.uz/docs/-1297315, 24-modda: «tutingan (foster) oilaga olish; (24-modda oltinchi qismining to‘rtinchi xatboshisi ... 2026-yil 11-sentabrdagi O‘RQ-1174-sonli Qonuni tahririda ...)». Matnda «patronat» so‘zi uchramaydi."
+    },
+    {
+      "id": 3097,
+      "verdict": "doubt",
+      "severity": "medium",
+      "issue": "Javob qonunning 12-moddasi to‘rtinchi qismi (1992-yil tahriri) matniga mos, lekin bu norma eskirgan: ayni moddaning uchinchi qismi (2021-yil tahriri) shikoyat «fuqarolik protsessual qonunchiligida» ko‘riladi deydi, MSIYuK 27-moddasi 1-qismi 5-bandiga ko‘ra esa davlat ro‘yxatidan o‘tkazishni rad etish ustidan nizolar ma’muriy sudlarda (28–30-moddalar: tumanlararo ma’muriy sud) ko‘riladi. Amalda Oliy sud birinchi instansiya sifatida bunday ishni ko‘rmaydi — o‘quvchini chalg‘itishi mumkin. Savolni olib tashlash yoki «qonun matniga ko‘ra» degan izoh bilan MSIYuK ziddiyatini ko‘rsatish tavsiya etiladi.",
+      "changes": {},
+      "evidence": "lex.uz/docs/-111825, 12-modda: «...Oliy sudiga, mahalliy jamoat birlashmalari ... tegishli viloyat, Toshkent shahar sudiga shikoyat qilish mumkin» (1992-yil tahriri); 12-modda 3-qismi (O‘RQ-683, 2021): «...fuqarolik protsessual qonunchiligida ko‘zda tutilgan tartibda». lex.uz/docs/-3527353, 27-modda 1-qism 5-band: davlat ro‘yxatidan o‘tkazishni rad etish ustidan shikoyatlar ma’muriy sudda."
+    },
+    {
+      "id": 3405,
+      "verdict": "doubt",
+      "severity": "low",
+      "issue": "Mazmunan 3236-savolning aynan takrori (jamoat birlashmasi kamida 10 nafar fuqaro tashabbusi bilan tuziladi, 8-modda). Bitta sinov variantiga ikkalasi tushsa, takror bo‘ladi; bittasini qoldirish yoki 3405 ni boshqa faktga (masalan, 9-modda: siyosiy partiyaga a’zolik yoshi — bu ham 3237 da bor) almashtirish kerak. Izohdagi «9-sinf darsligi» havolasi ham imtihon izohi uchun ortiqcha.",
+      "changes": {},
+      "evidence": "lex.uz/docs/-111825, 8-modda: «Jamoat birlashmasi kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi.»"
+    }
+  ],
+  "polls": []
+}

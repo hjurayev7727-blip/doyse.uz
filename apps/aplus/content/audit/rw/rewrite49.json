@@ -1,0 +1,1389 @@
+{
+ "batch": 49,
+ "items": [
+  {
+   "id": 3007,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6 va 7-moddalari) Konstitutsiyaviy sud sudyalarini saylash va ularning vakolat muddati haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sudyalar qayta saylanish huquqisiz o‘n yillik muddatga saylanadi",
+      "2) har bir sudya Senat a’zolari umumiy sonining uchdan ikki qismi ovozi bilan saylanadi",
+      "3) sudya lavozimida bo‘lishning eng yuqori yoshi, qoida tariqasida, yetmish yosh",
+      "4) sudyalar Oliy sud tavsiya etgan mutaxassislar orasidan saylanadi",
+      "5) Konstitutsiyaviy sud rais va uning o‘rinbosarini qo‘shgan holda to‘qqiz nafar sudyadan iborat"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: «Konstitutsiyaviy sudning sudyalari qayta saylanish huquqisiz o‘n yillik muddatga saylanadi»; «lavozimida bo‘lishning eng yuqori yoshi, qoida tariqasida, yetmish yoshni tashkil etadi». 6-modda: sud «rais va uning o‘rinbosarini qo‘shgan holda … to‘qqiz nafar sudyasidan iborat bo‘ladi» (1, 3, 5 to‘g‘ri). 2-fikr xato: har bir sudya Senat a’zolari umumiy sonining ko‘pchilik ovozi bilan saylanadi, uchdan ikki qism talab etilmaydi. 4-fikr xato: nomzodlarni Oliy sud emas, Sudyalar oliy kengashi tavsiya etadi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 6, 7-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 (O‘RQ-687) 7-modda: «…qayta saylanish huquqisiz o‘n yillik muddatga saylanadi. … eng yuqori yoshi, qoida tariqasida, yetmish yoshni tashkil etadi»; 6-modda: «…Sudyalar oliy kengashi tavsiya etgan mutaxassislar orasidan…»; «Senat a’zolari umumiy sonining ko‘pchilik ovozini olgan shaxs saylangan hisoblanadi»"
+  },
+  {
+   "id": 16,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 13 va 15-moddalari) Qonunchilik palatasi Spikeri va uning o‘rinbosarlariga BIR XIL tatbiq etiladigan qoidalarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) Prezidentning taqdimiga binoan saylanadi",
+      "2) deputatlar orasidan yashirin ovoz berish orqali deputatlar umumiy sonining ko‘pchilik ovozi bilan saylanadi",
+      "3) vazifasini bajarish davrida siyosiy partiyaga a’zolikni to‘xtatib turadi",
+      "4) palata qo‘mitalari tarkibiga saylanishi mumkin, lekin qo‘mita raisi bo‘la olmaydi",
+      "5) deputatlar umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan muddatidan ilgari chaqirib olinishi mumkin"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13 va 15-moddalar: Spiker ham, o‘rinbosarlar ham «yashirin ovoz berish orqali deputatlar umumiy sonining ko‘pchilik ovozi bilan» saylanadi, vazifasini bajarish davrida «siyosiy partiyaga a’zolikni to‘xtatib turadi» va «uchdan ikki qismidan ko‘prog‘ining ovozi bilan» chaqirib olinishi mumkin (2, 3, 5 to‘g‘ri). 1-fikr xato: Prezident taqdimi Senat Raisini saylashda qo‘llaniladi, Spikerga nisbatan emas. 4-fikr xato: Spiker ham, o‘rinbosarlar ham qo‘mitalar tarkibiga umuman saylanishi mumkin emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 13, 15-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 13-modda: «…yashirin ovoz berish orqali deputatlar umumiy sonining ko‘pchilik ovozi bilan…»; «Spikeri Qonunchilik palatasi qo‘mitalarining tarkibiga saylanishi mumkin emas»; 15-modda: o‘rinbosarlar uchun ham shu qoidalar va «…uchdan ikki qismidan ko‘prog‘ining ovozi bilan … muddatidan ilgari chaqirib olinishi mumkin»"
+  },
+  {
+   "id": 93,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 21-moddasi) Hokimlik qo‘mita qarori bo‘yicha natijalar yoki ko‘rilgan choralar to‘g‘risida qanday muddatda xabar qilishi kerak?",
+    "payload": {
+     "options": [
+      "Uzog‘i bilan o‘n kun ichida",
+      "Uzog‘i bilan bir oy ichida",
+      "Uzog‘i bilan ikki oy ichida",
+      "Uzog‘i bilan o‘n besh kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: qo‘mitalarning davlat organlariga yuborilayotgan qarorlari ular tomonidan ko‘rib chiqilishi shart, natijalari yoki ko‘rilgan choralar to‘g‘risida, «agar qarorda boshqacha qoida belgilangan bo‘lmasa, uzog‘i bilan bir oydan kechiktirmay» xabar qilinishi kerak. Qarorda maxsus muddat yo‘q, shuning uchun umumiy bir oylik muddat qo‘llaniladi. O‘n kun — qonunni Senatga yuborish muddati (29-modda); o‘n besh kun va ikki oy bu holat uchun qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Qonunchilik palatasining qo‘mitasi viloyatda qonun ijrosini o‘rganib chiqib, viloyat hokimligiga aniqlangan kamchiliklarni bartaraf etish to‘g‘risida qaror yubordi. Qarorda javob berish muddati alohida ko‘rsatilmagan."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 21-modda: «…natijalari yoki ko‘rilgan choralar to‘g‘risida, agar qarorda boshqacha qoida belgilangan bo‘lmasa, uzog‘i bilan bir oydan kechiktirmay xabar qilinishi kerak»"
+  },
+  {
+   "id": 155,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 14-moddasi) Qonunchilik palatasi Spikerining vakolatlariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) palata qo‘mitalarining raislarini lavozimga tayinlaydi",
+      "2) palata va uning Kengashi majlislarini chaqiradi hamda ularda raislik qiladi",
+      "3) Kengash bilan kelishilgan holda palata matbuot organlarining bosh muharrirlarini tayinlaydi",
+      "4) palata qabul qilgan qonunlarni imzolash va e’lon qilish uchun Prezidentga yuboradi",
+      "5) Qonunchilik palatasi devoni faoliyatiga rahbarlikni amalga oshiradi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: Spiker «palata va uning Kengashi majlislarini chaqiradi, ularda raislik qiladi», «Kengash bilan kelishilgan holda … matbuot organlarining bosh muharrirlarini tayinlaydi», «devoni faoliyatiga rahbarlikni amalga oshiradi» (2, 3, 5 to‘g‘ri). 1-fikr xato: qo‘mitalar raislari va ularning o‘rinbosarlarini palataning o‘zi saylaydi (9-modda). 4-fikr xato: Spiker qabul qilingan qonunlarni ma’qullash uchun Senatga yuboradi, Prezidentga emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 14-modda: «1) … Kengashi majlislarini chaqiradi, ularda raislik qiladi; 3) … qonunlarni ma’qullash uchun Senatga yuboradi; 9) Kengash bilan kelishilgan holda … bosh muharrirlarini tayinlaydi; 13) … devoni faoliyatiga rahbarlikni amalga oshiradi»; 9-modda 8-band"
+  },
+  {
+   "id": 261,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 11-moddasi) Palatalarning qo‘shma majlisi, agar unda tegishincha Qonunchilik palatasi deputatlari va Senat a’zolari umumiy sonining kamida ___ hozir bo‘lsa, vakolatli hisoblanadi.",
+    "payload": {
+     "options": [
+      "yarmidan ko‘pi",
+      "uchdan ikki qismi",
+      "to‘rtdan uch qismi",
+      "uchdan bir qismi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: qo‘shma majlis, «agar unda tegishincha Qonunchilik palatasi deputatlari va Senat a’zolari umumiy sonining kamida uchdan ikki qismi hozir bo‘lsa, vakolatli hisoblanadi». Kvorum har bir palata bo‘yicha alohida hisoblanadi. Qo‘mita majlisi uchun a’zolarning yarmi yetarli (20-modda) — bu qo‘shma majlisga tegishli emas; uchdan bir va to‘rtdan uch qism qo‘shma majlis uchun belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 11-modda: «Palatalarning qo‘shma majlisi, agar unda tegishincha Qonunchilik palatasi deputatlari va Senat a’zolari umumiy sonining kamida uchdan ikki qismi hozir bo‘lsa, vakolatli hisoblanadi»"
+  },
+  {
+   "id": 486,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 5-moddasi) Besh yillik vakolat muddati tugagach, Qonunchilik palatasi qachongacha o‘z faoliyatini davom ettirib turadi?",
+    "payload": {
+     "options": [
+      "Saylov natijalari rasman e’lon qilingunga qadar",
+      "Yangi chaqiriq palata ish boshlagunga qadar",
+      "Yangi tarkibdagi Senat shakllangunga qadar",
+      "Saylovdan so‘ng ikki oy o‘tgunga qadar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «Vakolat muddati tugagach, Qonunchilik palatasi yangi chaqiriq Qonunchilik palatasi ish boshlagunga qadar o‘z faoliyatini davom ettirib turadi». Saylov natijalarining e’lon qilinishi yoki Senatning shakllanishi palata vakolatini tugatmaydi. Ikki oy — bu birinchi majlisni chaqirishning eng ko‘p muddati (10-modda), faoliyat davomiyligi emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 5-modda: «Qonunchilik palatasining vakolat muddati — besh yil. Vakolat muddati tugagach, Qonunchilik palatasi yangi chaqiriq Qonunchilik palatasi ish boshlagunga qadar o‘z faoliyatini davom ettirib turadi»"
+  },
+  {
+   "id": 504,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 25¹-moddasi) O‘zini parlamentdagi muxolifat deb e’lon qilgan fraksiyaning qo‘shimcha huquqlariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) vakillari bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallaydi",
+      "2) «hukumat soati» doirasida yilning har oyida kamida bitta masala kiritadi",
+      "3) muhokama etilayotgan masala yuzasidan alohida fikrini majlis bayonnomasiga kiritadi",
+      "4) parlament so‘rovini yuborish to‘g‘risida yilning har choragida kamida bitta masala kiritadi",
+      "5) Senat rad etgan qonun bo‘yicha kelishuv komissiyasida vakillari ko‘pchilikni tashkil etadi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25¹-modda: muxolifat fraksiyasi vakillari «bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallashi», alohida fikrini bayonnomaga kiritish, parlament so‘rovi bo‘yicha «yilning har choragida kamida bitta masala kiritish» huquqiga ega (1, 3, 4 to‘g‘ri). 2-fikr xato: «hukumat soati» doirasida ham masala yilning har oyida emas, har choragida kiritiladi. 5-fikr xato: qonun kelishuv komissiyasida muxolifat vakillarining ko‘pchiligini emas, «kafolatli ishtirok etishi»ni belgilaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 25¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 25¹-modda (2025-yil 30-iyuldagi O‘RQ-1077 tahriri): «…«hukumat soati» doirasida yilning har choragida kamida bitta masala kiritish; parlament so‘rovini yuborish to‘g‘risida … yilning har choragida kamida bitta masala kiritish; Senat tomonidan rad etilgan qonun bo‘yicha kelishuv komissiyasida o‘z vakillarining kafolatli ishtirok etishi»"
+  },
+  {
+   "id": 740,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 32-moddasi) Qonunning keyingi taqdiri qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Qonun rad etilgan hisoblanib, Qonunchilik palatasiga qaytariladi",
+      "Senat Raisi qonunni imzolash va e’lon qilish uchun Prezidentga yuboradi",
+      "Quyi palata qonunni imzolash va e’lon qilish uchun Prezidentga yuboradi",
+      "Palatalar qonun bo‘yicha teng asosda kelishuv komissiyasini tuzishi shart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "32-modda: «Agar Senat qonunni ma’qullash yoki rad etish to‘g‘risida u Senatga kelib tushgan kundan e’tiboran oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun imzolanishi va e’lon qilinishi uchun … Prezidentiga yuboriladi». 10-fevraldan boshlab oltmish kun 15-aprelga qadar o‘tib ketgan. Senatning sukuti rad etish hisoblanmaydi; Senat Raisi qonunni Prezidentga faqat Senat ma’qullagan holda yuboradi; kelishuv komissiyasi Senat rad etgan qonun bo‘yicha va ixtiyoriy tuziladi (30-modda).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Qonunchilik palatasi 2026-yil 3-fevralda qonun qabul qildi, qonun 2026-yil 10-fevralda Senatga kelib tushdi. 2026-yil 15-aprelga qadar Senat bu qonunni ma’qullash yoki rad etish to‘g‘risida hech qanday qaror qabul qilmadi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 32-modda: «Agar Senat qonunni ma’qullash yoki rad etish to‘g‘risida u Senatga kelib tushgan kundan e’tiboran oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun imzolanishi va e’lon qilinishi uchun … Prezidentiga yuboriladi»"
+  },
+  {
+   "id": 898,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6 va 9-moddalari) Deputat Sardor Karimovni jinoiy javobgarlikka tortish va qamoqqa olish masalasi qanday tartibda hal etiladi?",
+    "payload": {
+     "options": [
+      "Bosh prokurorning taqdimiga binoan Senat hal etadi",
+      "Prezidentning taqdimiga binoan palata Kengashi hal etadi",
+      "Bosh prokurorning taqdimiga binoan quyi palataning o‘zi hal etadi",
+      "Oliy sud raisining taqdimiga binoan Konstitutsiyaviy sud hal etadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: deputat «Qonunchilik palatasining roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi … mumkin emas». 9-modda 9-band: «Bosh prokurorining taqdimiga binoan Qonunchilik palatasi deputatini daxlsizlik huquqidan mahrum etish to‘g‘risidagi masalalarni hal etish» — palataning mutlaq vakolati. Senat faqat Senat a’zosi daxlsizligi masalasini hal etadi; Kengash, Prezident taqdimi va Konstitutsiyaviy sud bu tartibda ishtirok etmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 6, 9-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Bosh prokuratura tergov materiallariga ko‘ra Qonunchilik palatasi deputati Sardor Karimovga nisbatan jinoyat ishi qo‘zg‘atish va unga qamoqqa olish tarzidagi ehtiyot chorasini qo‘llash zarur deb hisoblaydi. Deputat bunga rozi emas."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 6-modda: «Qonunchilik palatasi deputati daxlsizlik huquqidan foydalanadi. U Qonunchilik palatasining roziligisiz jinoiy javobgarlikka tortilishi … qamoqqa olinishi … mumkin emas»; 9-modda 9-band"
+  },
+  {
+   "id": 903,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 31-moddasi) Kelishuv komissiyasining takliflarini Qonunchilik palatasida ko‘rib chiqish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) palata komissiya xulosasi taqdim etilgan kundan e’tiboran o‘n kun ichida takliflarni ko‘rib chiqishi kerak",
+      "2) takliflar yuzasidan qaror deputatlar umumiy sonining uchdan ikki qismi ovozi bilan qabul qilinadi",
+      "3) takliflar qabul qilinsa, qonun odatdagi tartibda qabul qilinib, ma’qullash uchun Senatga yuboriladi",
+      "4) palata qonunni komissiya tahririda qabul qilmasa va Senat qaroriga rozi bo‘lmasa, qonun avvalgi tahririda ovozga qo‘yiladi",
+      "5) qonun avvalgi tahririda uchdan ikki ko‘pchilik bilan qayta ma’qullansa, Senatga qayta yuboriladi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "31-modda: palata xulosa taqdim etilgan kundan «o‘n kun ichida» takliflarni ko‘rib chiqadi; takliflar qabul qilinsa, qonun «odatdagi tartibda qabul qilinadi va ma’qullash uchun Senatga yuboriladi»; komissiya tahriri qabul qilinmasa, qonun «avvalgi qabul qilingan tahririda ovozga qo‘yiladi» (1, 3, 4 to‘g‘ri). 2-fikr xato: takliflar yuzasidan qaror deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi. 5-fikr xato: uchdan ikki ko‘pchilik bilan qayta ma’qullangan qonun Oliy Majlis qabul qilgan hisoblanadi va Prezidentga yuboriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 31-modda: «…o‘n kun ichida uning takliflarini ko‘rib chiqishi va qaror qabul qilishi kerak»; «…deputatlar umumiy sonining ko‘pchilik ovozi bilan qaror qabul qiladi»; «…qonun … Prezidentiga imzolash va e’lon qilish uchun yuboriladi»"
+  },
+  {
+   "id": 932,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 34-moddasi) Ovoz berish natijasining huquqiy oqibati qanday?",
+    "payload": {
+     "options": [
+      "Qaror qabul qilinmagan — kamida 100 nafar deputat ovozi zarur edi",
+      "Qaror qabul qilingan — yangi saylov ikki oy ichida o‘tkaziladi",
+      "Qaror qabul qilingan — yangi saylov uch oy mobaynida o‘tkaziladi",
+      "Qaror qabul qilinmagan — kamida 113 nafar deputat ovozi zarur edi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "34-modda: «Qonunchilik palatasi o‘zini o‘zi tarqatib yuborish to‘g‘risida deputatlar umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin». 150 nafarning uchdan ikki qismi — 100 nafar; 96 ovoz yetarli emas, qaror qabul qilinmagan. Ikki oylik muddat palata o‘zini o‘zi tarqatib yuborgandagina qo‘llaniladi, uch oy esa Prezident qarori bilan tarqatib yuborilgan holatga tegishli. 113 nafar to‘rtdan uch qismga to‘g‘ri keladi, qonun bunday ko‘pchilikni talab qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Bir yuz ellik nafar deputatdan iborat Qonunchilik palatasi majlisida palatani o‘zini o‘zi tarqatib yuborish to‘g‘risidagi masala ovozga qo‘yildi. Qaror loyihasi uchun 96 nafar deputat ovoz berdi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 34-modda: «…o‘zini o‘zi tarqatib yuborish to‘g‘risida deputatlar umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin. … o‘zini o‘zi tarqatib yuborgan taqdirda yangi saylov ikki oy ichida o‘tkaziladi»; 2-modda: «bir yuz ellik nafar deputatdan iborat»"
+  },
+  {
+   "id": 1043,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 26-moddasi) Qaysi hollarda fraksiya faoliyati tugatiladi (fraksiya tarqatib yuboriladi)?",
+    "payload": {
+     "statements": [
+      "1) fraksiyaning o‘z tashabbusi bilan",
+      "2) fraksiya rahbarining vakolatlari muddatidan ilgari tugatilganda",
+      "3) fraksiyaga kiruvchi deputatlar soni uni tuzish uchun zarur miqdordan kamayib ketganda",
+      "4) fraksiya o‘zini parlamentdagi muxolifat deb e’lon qilganda",
+      "5) tegishli siyosiy partiyaning faoliyati tugatilganda"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "26-modda: fraksiya faoliyati «fraksiyaning o‘z tashabbusi bilan», palataning vakolat muddati tugaganda va «deputatlar soni uni tuzish uchun zarur bo‘lgan miqdor chegarasidan kamayib ketganda» tugatiladi; bundan tashqari, «tegishli siyosiy partiyaning faoliyati tugatilgan taqdirda ham fraksiya tarqatib yuboriladi» (1, 3, 5 to‘g‘ri). 2-fikr xato: fraksiya rahbarining vakolati tugatilsa, fraksiya mazkur qarorni o‘z majlisida qabul qiladi va yangi rahbar saylaydi (24¹-modda). 4-fikr xato: muxolifat deb e’lon qilish fraksiyaga qo‘shimcha huquqlar beradi (25¹-modda), faoliyatini tugatmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 26-modda: «Fraksiya faoliyati quyidagi hollarda tugatiladi: 1) fraksiyaning o‘z tashabbusi bilan; 2) … vakolat muddati tugaganda; 3) … zarur bo‘lgan miqdor chegarasidan kamayib ketganda»; «…tegishli siyosiy partiyaning faoliyati tugatilgan taqdirda ham fraksiya tarqatib yuboriladi»"
+  },
+  {
+   "id": 1085,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 13 va 29-moddalari) Qonunchilik palatasidagi qaror va u qabul qilinishi uchun talab etiladigan ovozlar miqdorini moslashtiring.",
+    "payload": {
+     "left": [
+      "Qonunchilik palatasi Spikerini saylash",
+      "Spikerni muddatidan ilgari chaqirib olish",
+      "Ovoz berishning shakli va usuli to‘g‘risidagi qaror",
+      "Senat rad etgan qonunni qayta ma’qullash"
+     ],
+     "right": [
+      "Deputatlar umumiy sonining uchdan ikki qismidan iborat ko‘pchilik",
+      "Deputatlar umumiy sonining ko‘pchilik ovozi",
+      "Majlisda hozir bo‘lgan deputatlarning ko‘pchilik ovozi",
+      "Deputatlar umumiy sonining uchdan ikki qismidan ko‘prog‘i"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "13-modda: Spiker «deputatlar umumiy sonining ko‘pchilik ovozi bilan» saylanadi va «uchdan ikki qismidan ko‘prog‘ining ovozi bilan» qabul qilingan qarorga binoan chaqirib olinishi mumkin. 29-modda: ovoz berishning shakli va usuli to‘g‘risidagi qaror «majlisida hozir bo‘lgan deputatlarning ko‘pchilik ovozi bilan» qabul qilinadi; Senat rad etgan qonun «uchdan ikki qismidan iborat ko‘pchilik ovozi bilan» yana ma’qullansa, Oliy Majlis qabul qilgan hisoblanadi. «Uchdan ikki qismidan iborat» va «uchdan ikki qismidan ko‘prog‘i» — turli miqdorlar.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 13, 29-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 13-modda: «…deputatlar umumiy sonining ko‘pchilik ovozi bilan…»; «…uchdan ikki qismidan ko‘prog‘ining ovozi bilan … chaqirib olinishi mumkin»; 29-modda: «…majlisida hozir bo‘lgan deputatlarning ko‘pchilik ovozi bilan…»; «…uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qonunni yana ma’qullasa…»"
+  },
+  {
+   "id": 1369,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Qonunchilik palatasi deputatlari o‘z vakolatlari davrida ___ faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas.",
+    "payload": {
+     "options": [
+      "ilmiy, ijodiy va pedagogik",
+      "ilmiy, pedagogik va advokatlik",
+      "ijodiy, sport va pedagogik",
+      "ilmiy, ijodiy va tibbiy"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: deputatlar «ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas». Istisnolar aynan uchta. Advokatlik, tibbiy yoki sport faoliyati istisnolar qatoriga kiritilmagan — ular uchun haq olish deputatga taqiqlanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 6-modda (2024-yil 19-fevraldagi O‘RQ-909 tahriri): «…ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas»"
+  },
+  {
+   "id": 1477,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 16-moddasi) Qonunchilik palatasi Kengashiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kengash har oyda kamida bir marta to‘planadi",
+      "2) Kengash palata majlislari oralig‘ida zaruratga qarab to‘planadi",
+      "3) Kengash tarkibiga Vazirlar Mahkamasining Oliy Majlisdagi vakolatli vakili kiradi",
+      "4) Kengash tarkibiga fraksiyalar rahbarlari kiradi",
+      "5) Kengash qarorlarni a’zolari umumiy sonining ko‘pchilik ovozi bilan qabul qiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-modda: Kengash «palata majlislari oralig‘ida zaruratga qarab to‘planadi»; tarkibiga «Spikeri, uning o‘rinbosarlari, fraksiyalar rahbarlari, … qo‘mitalarining raislari kiradi»; qarorlar «a’zolari umumiy sonining ko‘pchilik ovozi bilan» qabul qilinadi (2, 4, 5 to‘g‘ri). 1-fikr xato: qonunda oylik majburiy davriylik yo‘q. 3-fikr xato: Vazirlar Mahkamasining vakolatli vakili Kengash a’zosi emas — u qo‘mitalar majlislarida ishtirok etishi mumkin (20-modda).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 16-modda: «…palata majlislari oralig‘ida zaruratga qarab to‘planadi»; «Kengashining tarkibiga … Spikeri, uning o‘rinbosarlari, fraksiyalar rahbarlari, … qo‘mitalarining raislari kiradi»; «…a’zolari umumiy sonining ko‘pchilik ovozi bilan qarorlar qabul qiladi»"
+  },
+  {
+   "id": 1499,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 24-moddasi) «Taraqqiyot» partiyasidan saylangan deputatlar fraksiya tuza oladimi?",
+    "payload": {
+     "options": [
+      "Ha — fraksiya tuzish uchun kamida uch nafar deputat yetarli",
+      "Yo‘q — fraksiya tuzish uchun kamida o‘n nafar deputat zarur",
+      "Ha — partiya deputatlari soniga qaramay fraksiya tuzishi mumkin",
+      "Yo‘q — fraksiya tuzish uchun kamida besh nafar deputat zarur"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: «Qonunchilik palatasining kamida besh nafar deputati fraksiya tuzish huquqiga ega». To‘rt nafar deputat bu talabga javob bermaydi. Uch va o‘n nafar degan miqdorlar qonunda yo‘q; partiya deputatlari soniga qaramay fraksiya tuzish mumkin degan fikr minimal son talabiga zid. Fraksiya tuzilgach, u ro‘yxatdan o‘tishi va palata bu haqda qaror qabul qilishi kerak.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Navbatdagi saylovda «Taraqqiyot» siyosiy partiyasidan Qonunchilik palatasiga to‘rt nafar deputat saylandi. Ular partiya manfaatlarini palatada ifodalash uchun o‘z fraksiyasini tuzib, ro‘yxatdan o‘tkazmoqchi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 24-modda (2023-yil 18-dekabrdagi O‘RQ-883 tahriri): «Qonunchilik palatasining kamida besh nafar deputati fraksiya tuzish huquqiga ega»"
+  },
+  {
+   "id": 1505,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 20 va 21-moddalari) Qo‘mita majlisi va qaror qabul qilinishi haqida qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Majlis vakolatli va qaror qabul qilingan",
+      "Majlis vakolatli, ammo qaror qabul qilinmagan",
+      "Majlis vakolatsiz — a’zolarning uchdan ikki qismi hozir emas",
+      "Majlis vakolatsiz — barcha a’zolar hozir bo‘lishi shart"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: qo‘mita majlisi, «agar ularda qo‘mita a’zolarining kamida yarmi hozir bo‘lsa, vakolatli hisoblanadi» — 12 nafardan 6 nafari hozir, majlis vakolatli. 21-modda: qo‘mita qarorlarni «qo‘mita jami a’zolarining ko‘pchilik ovozi bilan» qabul qiladi — 12 nafarning ko‘pchiligi kamida 7 ovoz, 4 ovoz yetarli emas. Uchdan ikki qism — qo‘shma majlis kvorumi (11-modda), barcha a’zolarning hozir bo‘lishi talab etilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 20, 21-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Qonunchilik palatasining qo‘mitasi 12 nafar a’zodan iborat. Qo‘mita majlisida 6 nafar a’zo hozir bo‘ldi. Muhokama qilingan qaror loyihasi uchun 4 nafar a’zo ovoz berdi, 2 nafari qarshi chiqdi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 20-modda: «…agar ularda qo‘mita a’zolarining kamida yarmi hozir bo‘lsa, vakolatli hisoblanadi»; 21-modda: «…qo‘mita jami a’zolarining ko‘pchilik ovozi bilan qarorlar qabul qiladi»"
+  },
+  {
+   "id": 1557,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 17-moddasi) Qonunchilik palatasi qo‘mitalarini saylash va ularning maqomiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qo‘mitalar palataning vakolatlari muddatiga deputatlar orasidan saylanadi",
+      "2) qo‘mita tarkibiga saylanmagan deputat uning ishida hal qiluvchi ovoz huquqi bilan ishtirok etadi",
+      "3) qo‘mita raisi, o‘rinbosari va a’zolari lavozimlari yaxlit (umumiy) qaror bilan belgilanadi",
+      "4) qo‘mitalar palata Kengashi oldida mas’ul va unga hisobdor",
+      "5) qo‘mitalarning barcha a’zolari teng huquqlardan foydalanadi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: qo‘mitalar «Qonunchilik palatasining vakolatlari muddatiga … deputatlari orasidan» saylanadi; lavozimlar «yaxlit (umumiy) qaror bilan belgilanadi»; «barcha a’zolari teng huquqlardan foydalanadilar» (1, 3, 5 to‘g‘ri). 2-fikr xato: qo‘mita tarkibiga saylanmagan deputat faqat «maslahat ovozi huquqi bilan» ishtirok etadi. 4-fikr xato: qo‘mitalar Kengash emas, «Qonunchilik palatasi oldida mas’ul va unga hisobdordir».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 17-modda: «…yaxlit (umumiy) qaror bilan belgilanadi»; «Qo‘mita tarkibiga saylanmagan deputat uning ishida maslahat ovozi huquqi bilan ishtirok etishga haqli»; «…qo‘mitalari Qonunchilik palatasi oldida mas’ul va unga hisobdordir»"
+  },
+  {
+   "id": 1565,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Qonunda Qonunchilik palatasi va uning organlari majlislarida ishtirok etishi mumkin bo‘lgan mansabdor shaxslar sifatida kimlar sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) Senat Raisi",
+      "2) Markaziy bank boshqaruvi raisi",
+      "3) Sudyalar oliy kengashi raisi",
+      "4) Hisob palatasi raisi",
+      "5) Bosh prokuror"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: palata va uning organlari majlislarida «Prezidenti, Senat Raisi, Bosh vazir, Vazirlar Mahkamasining a’zolari, … Konstitutsiyaviy sudi, Oliy sudi, Sudyalar oliy kengashi raislari, Bosh prokuror ishtirok etishlari mumkin» (1, 3, 5 to‘g‘ri). 2-fikr xato: Markaziy bank boshqaruvi raisi bunday ro‘yxatda Senat to‘g‘risidagi qonunning 10-moddasida keltirilgan, Qonunchilik palatasi to‘g‘risidagi qonunda emas. 4-fikr xato: Hisob palatasi raisi bu ro‘yxatda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 10-modda: «Qonunchilik palatasi va uning organlari majlislarida … Prezidenti, Senat Raisi, Bosh vazir, Vazirlar Mahkamasining a’zolari, … Konstitutsiyaviy sudi, Oliy sudi, Sudyalar oliy kengashi raislari, Bosh prokuror ishtirok etishlari mumkin»; lex.uz/docs/51799 10-modda: «…Bosh prokuror, Markaziy bank boshqaruvi raisi…»"
+  },
+  {
+   "id": 1569,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 33-moddasi) Prezident tomonidan qaytarilgan qonunni qayta ko‘rib chiqish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) palata qonunni Prezidentning mulohazalari va takliflarini inobatga olgan holda qabul qilishi mumkin",
+      "2) palata qonunni Konstitutsiyaviy sudga konstitutsiyaviylikni tekshirish uchun yuborishi mumkin",
+      "3) palata qonunni bundan buyon ko‘rib chiqmaslik to‘g‘risida qaror qabul qilishi mumkin",
+      "4) palata qonunni avvalgi qabul qilingan tahririda ma’qullashi mumkin",
+      "5) avvalgi tahririda uchdan ikki ko‘pchilik bilan ma’qullangan qonun Senatni chetlab, bevosita Prezidentga yuboriladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "33-modda: qaytarilgan qonun bo‘yicha palata quyidagi qarorlardan birini qabul qiladi: «1) qonunni … Prezidentining mulohazalari va takliflarini inobatga olgan holda qabul qilish; 2) qonunni bundan buyon ko‘rib chiqmaslik; 3) qonunni avvalgi qabul qilingan tahririda ma’qullash» (1, 3, 4 to‘g‘ri). 2-fikr xato: Konstitutsiyaviy sudga yuborish bu moddada nazarda tutilmagan. 5-fikr xato: avvalgi tahririda kamida uchdan ikki ko‘pchilik bilan ma’qullangan qonun «Senatga ma’qullash uchun yuboriladi».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 33-modda: «…1) qonunni … Prezidentining mulohazalari va takliflarini inobatga olgan holda qabul qilish; 2) qonunni bundan buyon ko‘rib chiqmaslik; 3) qonunni avvalgi qabul qilingan tahririda ma’qullash. Agar qonun avvalgi qabul qilingan tahririda … kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan ma’qullansa, Senatga ma’qullash uchun yuboriladi»"
+  },
+  {
+   "id": 1579,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 34-moddasi) Qonunchilik palatasini tarqatib yuborishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) palata Prezidentning Konstitutsiyaviy sud bilan bamaslahat qabul qilgan qarori asosida tarqatib yuborilishi mumkin",
+      "2) palata o‘zini o‘zi tarqatib yuborgan taqdirda yangi saylov bir oy ichida o‘tkaziladi",
+      "3) palata bilan Senat o‘rtasida hal qilib bo‘lmaydigan ixtiloflar yuz berganda ham palata tarqatib yuborilishi mumkin",
+      "4) palata tarqatib yuborilgan davrda Senat konstitutsiyaviy qonunlarni ham qabul qilish vakolatini bajaradi",
+      "5) palata favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "34-modda: palata «Prezidentining … Konstitutsiyaviy sudi bilan bamaslahat qabul qilgan qarori asosida» tarqatib yuborilishi mumkin, jumladan «Qonunchilik palatasi bilan Senat o‘rtasida … hal qilib bo‘lmaydigan ixtiloflar yuz berganda»; palata «favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas» (1, 3, 5 to‘g‘ri). 2-fikr xato: o‘zini o‘zi tarqatib yuborganda yangi saylov ikki oy ichida o‘tkaziladi (bir oy — Senatning yangi tarkibini shakllantirish muddati). 4-fikr xato: Senat qonunlarni qabul qilish vakolatini bajaradi, «bundan … Konstitutsiyasi va konstitutsiyaviy qonunlari mustasno».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 34-modda: «…Konstitutsiyaviy sudi bilan bamaslahat qabul qilgan qarori asosida…»; «…o‘zini o‘zi tarqatib yuborgan taqdirda yangi saylov ikki oy ichida o‘tkaziladi»; «…favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas»; «…bundan … Konstitutsiyasi va konstitutsiyaviy qonunlari mustasno»"
+  },
+  {
+   "id": 1589,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 33¹-moddasi) Tashabbus guruhi qonunchilik taklifini Qonunchilik palatasiga kiritishga haqlimi?",
+    "payload": {
+     "options": [
+      "Ha — kamida ellik ming nafar fuqaro imzosi yetarli",
+      "Yo‘q — kamida yuz ming nafar fuqaro talab etiladi",
+      "Yo‘q — kamida ikki yuz ming nafar fuqaro talab etiladi",
+      "Ha — fuqarolar sonining eng kam miqdori belgilanmagan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "33¹-modda: «saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan fuqarolari, Senat, … Inson huquqlari bo‘yicha vakili (ombudsman), … Markaziy saylov komissiyasi qonunchilik takliflarini … kiritishga haqli». 85 ming imzo talab etilgan miqdordan kam, shuning uchun taklif kiritilmaydi. Ellik ming va ikki yuz ming nafar degan miqdorlar qonunda belgilanmagan; minimal son qonunda aniq ko‘rsatilgan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 33¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Fuqarolar tashabbus guruhi mahalliy yo‘llarni ta’mirlash bo‘yicha qonunchilik taklifini tayyorladi va uni qo‘llab-quvvatlab, saylov huquqiga ega bo‘lgan 85 ming nafar fuqaroning imzosini to‘pladi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 33¹-modda: «…saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan fuqarolari … qonunchilik takliflarini qonunchilik tashabbusi tartibida Qonunchilik palatasiga kiritishga haqli»"
+  },
+  {
+   "id": 1751,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 5, 10, 32 va 34-moddalari) Qonunchilik palatasi faoliyatiga oid holat va qonunda belgilangan muddatni moslashtiring.",
+    "payload": {
+     "left": [
+      "Qonunchilik palatasining vakolat muddati",
+      "Saylovdan keyingi birinchi majlisni chaqirish",
+      "Prezident qonunni imzolashi va e’lon qilishi",
+      "Prezident qarori bilan tarqatib yuborilgan palataga yangi saylov"
+     ],
+     "right": [
+      "Oltmish kun ichida",
+      "Uch oy mobaynida",
+      "Besh yil",
+      "Saylovdan so‘ng ikki oydan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "5-modda: «vakolat muddati — besh yil». 10-modda: birinchi majlis «saylovdan so‘ng ikki oydan kechiktirmay» Markaziy saylov komissiyasi tomonidan chaqiriladi. 32-modda: «Prezidenti qonunni oltmish kun ichida imzolaydi va e’lon qiladi». 34-modda: palata tarqatib yuborilgan taqdirda «yangi saylov uch oy mobaynida o‘tkaziladi» (o‘zini o‘zi tarqatib yuborganda — ikki oy ichida).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 5, 10, 32, 34-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 5-modda: «…vakolat muddati — besh yil»; 10-modda: «…birinchi majlisi saylovdan so‘ng ikki oydan kechiktirmay … chaqiriladi»; 32-modda: «…qonunni oltmish kun ichida imzolaydi va e’lon qiladi»; 34-modda: «…tarqatib yuborilgan taqdirda yangi saylov uch oy mobaynida o‘tkaziladi»"
+  },
+  {
+   "id": 1784,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2-moddasi) Qonunchilik palatasi (quyi palata) ko‘ppartiyaviylik asosida umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida yashirin ovoz berish yo‘li bilan saylanadigan ___ deputatdan iborat.",
+    "payload": {
+     "options": [
+      "bir yuz nafar",
+      "bir yuz ellik nafar",
+      "ikki yuz nafar",
+      "bir yuz yigirma nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: Qonunchilik palatasi «… yashirin ovoz berish yo‘li bilan saylanadigan bir yuz ellik nafar deputatdan iborat». Bu qism 2023-yil 18-dekabrdagi O‘RQ-883-son Qonun tahririda. Bir yuz, bir yuz yigirma va ikki yuz nafar degan sonlar amaldagi qonunda yo‘q. Palataning ishi barcha deputatlarning professional, doimiy faoliyatiga asoslanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 2-modda: «Qonunchilik palatasi (quyi palata) … yashirin ovoz berish yo‘li bilan saylanadigan bir yuz ellik nafar deputatdan iborat»"
+  },
+  {
+   "id": 1921,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 14, 28 va 36-moddalari) Qonunchilik palatasining organi (subyekti) va unga qonunda biriktirilgan vakolatni moslashtiring.",
+    "payload": {
+     "left": [
+      "Qonunchilik palatasi Spikeri",
+      "Qonunchilik palatasi Kengashi",
+      "Qonunchilik palatasi devoni",
+      "Fraksiya"
+     ],
+     "right": [
+      "Qonun loyihasini dastlabki ko‘rib chiqishda ishtirok etishga haqli",
+      "Spiker o‘rinbosarlari o‘rtasida vazifalarni taqsimlaydi",
+      "Palata faoliyatining moddiy-texnika ta’minotini amalga oshiradi",
+      "Qonun loyihasi bo‘yicha mas’ul qo‘mitani belgilaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "14-modda: Spiker «o‘rinbosarlari o‘rtasida vazifalarni taqsimlaydi». 28-modda: qonun loyihasi kiritilgach, «Kengashi uni dastlabki tarzda ko‘rib chiqishni amalga oshiradigan mas’ul qo‘mitani belgilaydi»; «Qonun loyihasini dastlabki tarzda ko‘rib chiqishda fraksiyalar ishtirok etishga haqli». 36-modda: palata, uning organlari va deputatlar faoliyatining «tashkiliy, axborot, moddiy-texnika ta’minotini Qonunchilik palatasi devoni amalga oshiradi».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 14, 28, 36-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 14-modda 6-band; 28-modda: «…Kengashi … mas’ul qo‘mitani belgilaydi»; «…dastlabki tarzda ko‘rib chiqishda fraksiyalar ishtirok etishga haqli»; 36-modda: «…moddiy-texnika ta’minotini Qonunchilik palatasi devoni amalga oshiradi»"
+  },
+  {
+   "id": 2060,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 30-moddasi) Senat rad etgan qonun yuzasidan tuziladigan kelishuv komissiyasiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) komissiya Prezident e’tirozlari bilan qaytarilgan qonun bo‘yicha tuziladi",
+      "2) komissiya deputatlar va Senat a’zolari orasidan tenglik asosida tuzilishi mumkin",
+      "3) komissiyaning har bir palatadan ko‘rsatilgan a’zolari o‘z tarkibidan hamraisni saylaydi",
+      "4) komissiya Senat e’tiroz bildirmagan moddalar tahririni hech qanday holatda o‘zgartira olmaydi",
+      "5) komissiya Senatning har bir e’tirozini alohida-alohida ko‘rib chiqadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "30-modda: Senat rad etgan qonun yuzasidan palatalar «deputatlari va Senat a’zolari orasidan tenglik asosida kelishuv komissiyasini tuzishi mumkin»; har bir palatadan ko‘rsatilgan a’zolar «komissiyaning hamraisini saylaydi»; komissiya «Senatning har bir e’tirozini alohida-alohida ko‘rib chiqadi» (2, 3, 5 to‘g‘ri). 1-fikr xato: komissiya Prezident qaytargan emas, Senat rad etgan qonun bo‘yicha tuziladi. 4-fikr xato: Senat takliflari asosidagi moddalar tahriri taqozo etsa, komissiya e’tiroz bildirilmagan moddalar tahririni o‘zgartirishga haqli.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 30-modda: «…tenglik asosida kelishuv komissiyasini tuzishi mumkin»; «…ko‘pchilik ovoz bilan komissiyaning hamraisini saylaydi»; «…Senatning har bir e’tirozini alohida-alohida ko‘rib chiqadi. Kelishuv komissiyasi qonunning Senat e’tiroz bildirmagan ayrim moddalari tahririni o‘zgartirish to‘g‘risida … qaror qabul qilishga haqli»"
+  },
+  {
+   "id": 2241,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Qonunchilik palatasining deputati bo‘lishi mumkin bo‘lgan O‘zbekiston Respublikasi fuqarosiga qanday talablar qo‘yiladi?",
+    "payload": {
+     "options": [
+      "Saylov kuni yigirma bir yoshga to‘lgan, kamida besh yil muqim yashayotgan",
+      "Saylov kuni yigirma besh yoshga to‘lgan, kamida o‘n yil muqim yashayotgan",
+      "Saylov kuni yigirma besh yoshga to‘lgan, kamida besh yil muqim yashayotgan",
+      "Saylov kuni o‘ttiz yoshga to‘lgan, kamida o‘n yil muqim yashayotgan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: «Saylov kuni yigirma besh yoshga to‘lgan hamda kamida besh yil O‘zbekiston Respublikasi hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi Qonunchilik palatasining deputati bo‘lishi mumkin». Ikki shart birga qo‘llaniladi: yosh va muqim yashash muddati. Yigirma bir va o‘ttiz yosh, o‘n yillik muddat deputatlik uchun belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 6-modda: «Saylov kuni yigirma besh yoshga to‘lgan hamda kamida besh yil … hududida muqim yashayotgan … fuqarosi Qonunchilik palatasining deputati bo‘lishi mumkin»"
+  },
+  {
+   "id": 2334,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Qonunchilik palatasining saylovdan keyingi birinchi majlisini kim chaqiradi va Spiker saylangunga qadar unda kim raislik qiladi?",
+    "payload": {
+     "options": [
+      "Prezident chaqiradi; Markaziy saylov komissiyasi Raisi raislik qiladi",
+      "Markaziy saylov komissiyasi chaqiradi; uning Raisi raislik qiladi",
+      "Markaziy saylov komissiyasi chaqiradi; yoshi kattaroq deputat raislik qiladi",
+      "Senat Raisi chaqiradi; Senat Raisining o‘zi raislik qiladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: birinchi majlis «saylovdan so‘ng ikki oydan kechiktirmay … Markaziy saylov komissiyasi tomonidan chaqiriladi»; «birinchi majlisini … Markaziy saylov komissiyasining Raisi ochadi va … Spikeri saylangunga qadar unda raislik qiladi». Prezident va Senat Raisi bu bosqichda vakolatga ega emas; yoshi katta deputatning raisligi qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 10-modda: «…birinchi majlisi saylovdan so‘ng ikki oydan kechiktirmay … Markaziy saylov komissiyasi tomonidan chaqiriladi. … birinchi majlisini … Markaziy saylov komissiyasining Raisi ochadi va … Spikeri saylangunga qadar unda raislik qiladi»"
+  },
+  {
+   "id": 2505,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 23-moddasi) Nodir «Yangi avlod» fraksiyasiga ham a’zo bo‘la oladimi?",
+    "payload": {
+     "options": [
+      "Ha — fraksiyalar blokka birlashgan bo‘lsa, ikkalasiga a’zo bo‘la oladi",
+      "Ha — palata Kengashining roziligi olingan taqdirda a’zo bo‘la oladi",
+      "Ha — ikkinchi fraksiya o‘z majlisida qaror qabul qilsa, a’zo bo‘la oladi",
+      "Yo‘q — bir vaqtda faqat bitta fraksiyaga a’zo bo‘lish mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "23-modda: «Qonunchilik palatasining deputati faqat bir fraksiyaning a’zosi bo‘lishi mumkin»; «Siyosiy partiyadan ko‘rsatilgan va … saylangan deputat faqat shu partiya fraksiyasining a’zosi bo‘lishi mumkin». Fraksiya majlisining qarori faqat shu partiyadan saylangan deputatni qabul qilishga tegishli. Blokka birlashish fraksiyalarning mustaqilligini cheklamaydi va qo‘shaloq a’zolikka asos bo‘lmaydi (25¹-modda); Kengash roziligi bilan bunday a’zolik qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Deputat Nodir «Taraqqiyot» siyosiy partiyasidan ko‘rsatilib, Qonunchilik palatasiga saylangan va shu partiya fraksiyasiga kirgan. «Taraqqiyot» va «Yangi avlod» fraksiyalari parlamentda blok tuzgach, Nodir «Yangi avlod» fraksiyasi ishida ham a’zo sifatida qatnashmoqchi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 23-modda: «Qonunchilik palatasining deputati faqat bir fraksiyaning a’zosi bo‘lishi mumkin. Siyosiy partiyadan ko‘rsatilgan va Qonunchilik palatasiga saylangan deputat faqat shu partiya fraksiyasining a’zosi bo‘lishi mumkin»"
+  },
+  {
+   "id": 2588,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 24¹-moddasi) Fraksiya rahbari mehnatga haq to‘lash, tibbiy va transport ta’minoti shart-sharoitlariga ko‘ra kimga tenglashtiriladi?",
+    "payload": {
+     "options": [
+      "Spikerning o‘rinbosariga",
+      "Qo‘mita raisining o‘rinbosariga",
+      "Qonunchilik palatasi Spikeriga",
+      "Qonunchilik palatasi qo‘mitasi raisiga"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "24¹-modda: «Fraksiya rahbari mehnatga haq to‘lash, tibbiy va transport ta’minoti shart-sharoitlariga ko‘ra Spiker o‘rinbosariga tenglashtiriladi». Spikerning o‘ziga, qo‘mita raisi yoki uning o‘rinbosariga tenglashtirish nazarda tutilmagan. Fraksiya rahbari fraksiya tomonidan o‘z tarkibidan saylanadi va fraksiya majlisida saylanadigan o‘rinbosar(lar)ga ega bo‘ladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 24¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 24¹-modda (2024-yil 19-fevraldagi O‘RQ-909 bilan kiritilgan): «Fraksiya rahbari mehnatga haq to‘lash, tibbiy va transport ta’minoti shart-sharoitlariga ko‘ra Spiker o‘rinbosariga tenglashtiriladi»"
+  },
+  {
+   "id": 2627,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 27 va 33¹-moddalari) Quyidagilardan qaysilari qonun loyihasini Qonunchilik palatasiga kiritish orqali qonunchilik tashabbusi huquqini amalga oshiradi?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Prezidenti",
+      "2) Oliy Majlis Senati",
+      "3) Bosh prokuror — o‘z vakolatlari jumlasiga kiritilgan masalalar bo‘yicha",
+      "4) Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman)",
+      "5) O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: «Qonunchilik tashabbusi huquqiga … Prezidenti, davlat hokimiyatining oliy organi orqali Qoraqalpog‘iston Respublikasi, Qonunchilik palatasi deputatlari, … Vazirlar Mahkamasi ega. … Konstitutsiyaviy sudi, Oliy sudi va Bosh prokurori ham o‘z vakolatlari jumlasiga kiritilgan masalalar bo‘yicha» bu huquqqa ega (1, 3, 5 to‘g‘ri). 2 va 4-fikrlar xato: 33¹-moddaga ko‘ra Senat va ombudsman qonun loyihasini emas, qonunchilik taklifini kiritishga haqli.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 27, 33¹-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 27-modda: «Qonunchilik tashabbusi huquqiga … Prezidenti, … Qoraqalpog‘iston Respublikasi, Qonunchilik palatasi deputatlari, … Vazirlar Mahkamasi ega. … Konstitutsiyaviy sudi, Oliy sudi va Bosh prokurori ham …»; 33¹-modda: «…Senat, … ombudsman, … Markaziy saylov komissiyasi qonunchilik takliflarini … kiritishga haqli»"
+  },
+  {
+   "id": 2633,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 25-moddasi) Fraksiyaning vakolatlariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) majlis kun tartibi va masalalarni ko‘rib chiqish tartibi yuzasidan takliflar kiritadi",
+      "2) kelishuv komissiyasini o‘z qarori bilan mustaqil tuzadi",
+      "3) muhokama qilinayotgan har bir masala yuzasidan muzokaralarda vakiliga kafolatlangan tarzda so‘z berilishi huquqidan foydalanadi",
+      "4) hukumat a’zolarini ularning faoliyati masalalari yuzasidan eshitish to‘g‘risida masala qo‘yadi",
+      "5) mansabdor shaxslarga o‘z nomidan parlament so‘rovini yuboradi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25-modda: fraksiya «kun tartibi … yuzasidan takliflar … kiritadi», «har bir masala yuzasidan muzokaralarda fraksiya vakiliga kafolatlangan tarzda so‘z berilishi huquqidan foydalanadi», «hukumat a’zolarini … eshitish to‘g‘risida masala qo‘yadi» (1, 3, 4 to‘g‘ri). 2-fikr xato: fraksiya kelishuv komissiyasini tuzmaydi, faqat uni tuzish «to‘g‘risida masala qo‘yadi». 5-fikr xato: parlament so‘rovini palataning o‘zi yuboradi (12-modda); fraksiya mansabdor shaxslarga tushuntirish talab qilib murojaat etadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 25-modda: «1) … kun tartibi … yuzasidan takliflar … kiritadi; 2) … fraksiya vakiliga kafolatlangan tarzda so‘z berilishi huquqidan foydalanadi; 3) kelishuv komissiyasi va boshqa komissiyalar tuzish to‘g‘risida masala qo‘yadi; … 8) hukumat a’zolarini … eshitish to‘g‘risida masala qo‘yadi»"
+  },
+  {
+   "id": 2658,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 9-moddasi) Quyidagilardan qaysilari Qonunchilik palatasining MUTLAQ vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Bosh prokuror lavozimiga nomzodni ko‘rib chiqish va ma’qullash",
+      "2) Davlat byudjetining ijro etilishi ustidan nazoratni amalga oshirish",
+      "3) Hisob palatasining hisobotini ko‘rib chiqish",
+      "4) davlat mukofotlari va unvonlarini ta’sis etish",
+      "5) Prezidentning taqdimiga binoan Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: palataning mutlaq vakolatlariga «Davlat byudjetining ijro etilishi ustidan nazoratni amalga oshirish», «Hisob palatasining hisobotini ko‘rib chiqish», «Prezidentining taqdimiga binoan … Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash» kiradi (2, 3, 5 to‘g‘ri). 1-fikr xato: Bosh prokuror nomzodini ma’qullash — Senatning mutlaq vakolati. 4-fikr xato: davlat mukofotlari va unvonlarini ta’sis etish — palatalarning birgalikdagi vakolati (8-modda).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 9-modda: «1) … Davlat byudjetining ijro etilishi ustidan nazoratni amalga oshirish; 2) … Hisob palatasining hisobotini ko‘rib chiqish; … 5) … Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash»; 8-modda 14-band; lex.uz/docs/51799 9-modda 2-band"
+  },
+  {
+   "id": 2664,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 13-moddasi) Rustamni yana Qonunchilik palatasi Spikeri etib saylash mumkinmi?",
+    "payload": {
+     "options": [
+      "Ha — deputatlar umumiy sonining uchdan ikki qismi ovoz bersa",
+      "Yo‘q — ketma-ket uchinchi muddat qonun bilan taqiqlangan",
+      "Ha — Spikerlik muddatlari soni qonunda cheklanmagan",
+      "Ha — Prezident taqdimi va Senat roziligi bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: «Ayni bir shaxs surunkasiga ikki muddatdan ortiq Qonunchilik palatasining Spikeri bo‘lishi mumkin emas» (2024-yil 19-fevraldagi O‘RQ-909 bilan kiritilgan). Rustam ketma-ket ikki chaqiriqda Spiker bo‘lgan, uchinchi ketma-ket muddat taqiqlangan. Bu taqiqni kuchaytirilgan ko‘pchilik ovozi yoki boshqa organlarning roziligi bilan chetlab o‘tib bo‘lmaydi; Spiker Prezident taqdimisiz, deputatlar umumiy sonining ko‘pchilik ovozi bilan saylanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Deputat Rustam Qonunchilik palatasining ketma-ket ikki chaqirig‘ida, ularning butun vakolat muddati davomida Spiker lavozimida ishladi. Navbatdagi saylovda u yana deputat etib saylandi va yangi chaqiriq palatasining birinchi majlisida uning nomzodi Spiker lavozimiga ko‘rsatildi."
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 13-modda: «Ayni bir shaxs surunkasiga ikki muddatdan ortiq Qonunchilik palatasining Spikeri bo‘lishi mumkin emas»"
+  },
+  {
+   "id": 2773,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 14 va 29-moddalari) Qonunchilik palatasi qabul qilgan qonun Senatga qanday muddatda va kim tomonidan yuboriladi?",
+    "payload": {
+     "options": [
+      "Besh kundan kechiktirmay — palata Spikeri tomonidan",
+      "O‘n kundan kechiktirmay — palata Kengashi tomonidan",
+      "O‘n kundan kechiktirmay — palata Spikeri tomonidan",
+      "Bir oydan kechiktirmay — mas’ul qo‘mita raisi tomonidan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "29-modda: «Qonunchilik palatasi tomonidan qabul qilingan qonun qabul qilingan kundan e’tiboran o‘n kundan kechiktirmay Senatga yuboriladi». 14-modda 3-band: Spiker «qabul qilingan qonunlarni ma’qullash uchun Senatga yuboradi». Kengash va mas’ul qo‘mita qonunni Senatga yubormaydi; besh kun va bir oy degan muddatlar bu holatga taalluqli emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 14, 29-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 29-modda: «…qabul qilingan kundan e’tiboran o‘n kundan kechiktirmay Senatga yuboriladi»; 14-modda: «3) … qabul qilingan qonunlarni ma’qullash uchun Senatga yuboradi»"
+  },
+  {
+   "id": 2942,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Qonunchilik palatasining navbatdagi sessiyalari, qoida tariqasida, ___ o‘tkaziladi.",
+    "payload": {
+     "options": [
+      "sentyabrning birinchi ish kunidan kelgusi yilning iyun oyi oxirgi ish kuniga qadar",
+      "yanvarning birinchi ish kunidan shu yilning dekabr oyi oxirgi ish kuniga qadar",
+      "sentyabrning birinchi ish kunidan kelgusi yilning may oyi oxirgi ish kuniga qadar",
+      "oktabrning birinchi ish kunidan kelgusi yilning iyul oyi oxirgi ish kuniga qadar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: «Navbatdagi sessiyalar, qoida tariqasida, sentyabrning birinchi ish kunidan boshlab kelgusi yilning iyun oyi oxirgi ish kuniga qadar o‘tkaziladi». Palata faoliyatining tashkiliy shakli — sessiyalar davrida o‘tkaziladigan majlislar. Yanvar–dekabr, sentyabr–may va oktabr–iyul oraliqlari qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 10-modda: «Navbatdagi sessiyalar, qoida tariqasida, sentyabrning birinchi ish kunidan boshlab kelgusi yilning iyun oyi oxirgi ish kuniga qadar o‘tkaziladi»"
+  },
+  {
+   "id": 2964,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 29-moddasi) Konstitutsiyaviy qonunni qabul qilish hamda unga o‘zgartish va qo‘shimchalar kiritish uchun Qonunchilik palatasi deputatlari umumiy sonining ___ iborat ko‘pchilik ovozi talab qilinadi.",
+    "payload": {
+     "options": [
+      "to‘rtdan uch qismidan",
+      "beshdan uch qismidan",
+      "uchdan ikki qismidan",
+      "beshdan to‘rt qismidan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "29-modda: Konstitutsiyani va konstitutsiyaviy qonunni qabul qilish, ularga o‘zgartish va qo‘shimchalar kiritish uchun «deputatlari umumiy sonining uchdan ikki qismidan iborat ko‘pchilik ovozi talab qilinadi». Oddiy qonun deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi. To‘rtdan uch, beshdan uch va beshdan to‘rt qism degan miqdorlar bu qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 29-modda: «…konstitutsiyaviy qonunni qabul qilish hamda unga o‘zgartish va qo‘shimchalar kiritish uchun Qonunchilik palatasi deputatlari umumiy sonining uchdan ikki qismidan iborat ko‘pchilik ovozi talab qilinadi»"
+  },
+  {
+   "id": 3021,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 8-moddasi) Quyidagilardan qaysilari Qonunchilik palatasi va Senatning BIRGALIKDAGI vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Prezidentning taqdimiga binoan Bosh vazir nomzodini ko‘rib chiqish va ma’qullash",
+      "2) Markaziy saylov komissiyasini tuzish",
+      "3) korrupsiyaga qarshi kurashish to‘g‘risidagi har yilgi milliy ma’ruzani eshitish",
+      "4) Konstitutsiyaviy sudni saylash",
+      "5) parlament tekshiruvini o‘tkazish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: birgalikdagi vakolatlarga «Markaziy saylov komissiyasini tuzish» (15-band), «korrupsiyaga qarshi kurashish to‘g‘risidagi har yilgi milliy ma’ruzani eshitish» (19-band), «parlament tekshiruvini o‘tkazish» (20-band) kiradi (2, 3, 5 to‘g‘ri). 1-fikr xato: Bosh vazir nomzodini ma’qullash — Qonunchilik palatasining mutlaq vakolati (9-modda 3-band). 4-fikr xato: Konstitutsiyaviy sudni saylash — Senatning mutlaq vakolati.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 (434-II, 31.07.2025 gacha o‘zgarishlar bilan) 8-modda: «15) … Markaziy saylov komissiyasini tuzish; … 19) … korrupsiyaga qarshi kurashish to‘g‘risidagi har yilgi milliy ma’ruzani eshitish; 20) parlament tekshiruvini o‘tkazish»; 9-modda 3-band; lex.uz/docs/51799 9-modda 1-band"
+  },
+  {
+   "id": 8,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 11-moddasi) Senat va Qonunchilik palatasining qo‘shma majlislariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qo‘shma majlis Prezident qasamyod qilganda o‘tkaziladi",
+      "2) qo‘shma majlisda, qoida tariqasida, faqat Senat Raisi raislik qiladi",
+      "3) qo‘shma majlis chet davlatlarning rahbarlari nutq so‘zlaganda o‘tkaziladi",
+      "4) qo‘shma qaror qabul qilishda ovoz berish, qoida tariqasida, alohida-alohida o‘tkaziladi",
+      "5) qo‘shma majlis, qoida tariqasida, yopiq tarzda o‘tkaziladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: qo‘shma majlislar «Prezidenti qasamyod qilganda, … nutq so‘zlaganda, chet davlatlarning rahbarlari nutq so‘zlaganda o‘tkaziladi»; qo‘shma qaror qabul qilishda «ovoz berish, qoida tariqasida, alohida-alohida o‘tkaziladi» (1, 3, 4 to‘g‘ri). 2-fikr xato: qo‘shma majlislarda Spiker va Senat Raisi «navbatma-navbat raislik qiladi». 5-fikr xato: qo‘shma majlis «ochiq va oshkora o‘tkaziladi».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 11-modda: «…Prezidenti qasamyod qilganda, … chet davlatlarning rahbarlari nutq so‘zlaganda o‘tkaziladi»; «Palatalarning qo‘shma majlisi ochiq va oshkora o‘tkaziladi»; «…Spikeri va Senat Raisi navbatma-navbat raislik qiladi»; «…ovoz berish, qoida tariqasida, alohida-alohida o‘tkaziladi»"
+  },
+  {
+   "id": 19,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 29-moddasi) Ovoz berish natijasi va uning oqibati haqidagi qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Qaror qabul qilingan — yangi tarkib uch oy mobaynida shakllantiriladi",
+      "Qaror qabul qilinmagan — kamida 49 nafar senator ovozi zarur edi",
+      "Qaror qabul qilingan — yangi tarkib bir oy ichida shakllantiriladi",
+      "Qaror qabul qilingan — yangi tarkib ikki oy ichida shakllantiriladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "29-modda: Senat o‘zini o‘zi tarqatib yuborish to‘g‘risida «senatorlar umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan» qaror qabul qiladi; bunda «bir oy ichida uning yangi tarkibi shakllantiriladi». 65 nafarning uchdan ikki qismi 43,3 — demak, kamida 44 ovoz kerak, 45 ovoz yetarli. Uch oy — Prezident qarori bilan tarqatib yuborilgan holatdagi muddat; 49 ovoz to‘rtdan uch qismga mos, qonun buni talab qilmaydi; ikki oy — Qonunchilik palatasi o‘zini o‘zi tarqatib yuborganda yangi saylov muddati.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Senat a’zolarining umumiy soni 65 nafar. Senat majlisida Senatni o‘zini o‘zi tarqatib yuborish to‘g‘risidagi masala ovozga qo‘yildi va qaror loyihasi uchun 45 nafar senator ovoz berdi. Mamlakatda favqulodda holat joriy etilmagan."
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 29-modda: «Senat o‘zini o‘zi tarqatib yuborish to‘g‘risida senatorlar umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin. Senat o‘zini o‘zi tarqatib yuborgan taqdirda bir oy ichida uning yangi tarkibi shakllantiriladi»"
+  },
+  {
+   "id": 111,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Senat a’zolari Senatda doimiy asosda ishlashlari mumkin. Senatda doimiy asosda ishlovchi senatorlarning soni ___ bo‘lgan miqdorda belgilanadi.",
+    "payload": {
+     "options": [
+      "o‘n besh nafargacha",
+      "yigirma besh nafargacha",
+      "o‘ttiz besh nafargacha",
+      "to‘qqiz nafargacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda (2024-yil 19-fevraldagi O‘RQ-909 tahriri): «Senatda doimiy asosda ishlovchi senatorlarning soni yigirma besh nafargacha bo‘lgan miqdorda belgilanadi». Ular ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan faoliyat bilan shug‘ullana olmaydi. To‘qqiz nafar — Prezident tayinlaydigan senatorlar soni (2-modda); o‘n besh va o‘ttiz besh nafar qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 6-modda: «Senat a’zolari Senatda doimiy asosda ishlashlari mumkin. Senatda doimiy asosda ishlovchi senatorlarning soni yigirma besh nafargacha bo‘lgan miqdorda belgilanadi»"
+  },
+  {
+   "id": 121,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Senatning navbatdan tashqari majlisi Prezident, Senat Raisi taklifiga binoan yoki Senat a’zolari umumiy sonining kamida ___ taklifiga binoan chaqirilishi mumkin.",
+    "payload": {
+     "options": [
+      "yarmidan ko‘pi",
+      "uchdan bir qismi",
+      "uchdan ikki qismi",
+      "beshdan bir qismi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «Senatning navbatdan tashqari majlisi … Prezidenti, Senat Raisi taklifiga binoan yoki Senat a’zolari umumiy sonining kamida uchdan bir qismi taklifiga binoan chaqirilishi mumkin». Uchdan ikki qism — qo‘shma majlis kvorumi va konstitutsiyaviy qonunni ma’qullash uchun talab; yarmidan ko‘pi va beshdan bir qism qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 10-modda: «Senatning navbatdan tashqari majlisi … Prezidenti, Senat Raisi taklifiga binoan yoki Senat a’zolari umumiy sonining kamida uchdan bir qismi taklifiga binoan chaqirilishi mumkin»"
+  },
+  {
+   "id": 243,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 9-moddasi) Quyidagilardan qaysilari Senatning MUTLAQ vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Prezidentning taqdimiga binoan Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash",
+      "2) Prezidentning taqdimiga binoan Markaziy bank boshqaruvi raisini tayinlash va lavozimidan ozod etish",
+      "3) Prezidentning taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qilish",
+      "4) Vazirlar Mahkamasining taqdimiga binoan Davlat byudjetini qabul qilish",
+      "5) mahalliy vakillik organlarining qonunchilikka mos bo‘lmagan qarorlarini bekor qilish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: Senatning mutlaq vakolatlariga «Markaziy banki boshqaruvining raisini tayinlash va uni lavozimidan ozod etish» (5-band), «amnistiya to‘g‘risidagi hujjatlarni qabul qilish» (7-band), mahalliy vakillik organlarining qarorlarini, «ular qonunchilik normalariga muvofiq bo‘lmagan taqdirda, bekor qilish» (12-band) kiradi (2, 3, 5 to‘g‘ri). 1-fikr xato: Vazirlar Mahkamasi a’zoligiga nomzodlarni ma’qullash — Qonunchilik palatasining mutlaq vakolati. 4-fikr xato: Davlat byudjetini qabul qilish — palatalarning birgalikdagi vakolati (8-modda 9-band).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 9-modda: «5) … Markaziy banki boshqaruvining raisini tayinlash va uni lavozimidan ozod etish; … 7) … amnistiya to‘g‘risidagi hujjatlarni qabul qilish; … 12) mahalliy davlat hokimiyati vakillik organlarining qarorlarini, ular qonunchilik normalariga muvofiq bo‘lmagan taqdirda, bekor qilish»; 8-modda 9-band"
+  },
+  {
+   "id": 460,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2-moddasi) Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan Senat a’zolari qanday tartibda saylanadi?",
+    "payload": {
+     "options": [
+      "Teng miqdorda — olti kishidan, deputatlarning qo‘shma majlislarida yashirin ovoz berish yo‘li bilan",
+      "Teng miqdorda — to‘rt kishidan, deputatlarning qo‘shma majlislarida yashirin ovoz berish yo‘li bilan",
+      "Teng miqdorda — to‘rt kishidan, saylovchilarning to‘g‘ridan-to‘g‘ri yashirin ovoz berishi yo‘li bilan",
+      "Aholi soniga mutanosib ravishda, deputatlarning qo‘shma majlislarida ochiq ovoz berish yo‘li bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: senatorlar «Jo‘qorg‘i Kengesi, viloyatlar, tumanlar va shaharlar davlat hokimiyati vakillik organlari deputatlarining tegishli qo‘shma majlislarida mazkur deputatlar orasidan yashirin ovoz berish yo‘li bilan … teng miqdorda — to‘rt kishidan saylanadi». Senat — hududiy vakillik palatasi, shuning uchun to‘g‘ridan-to‘g‘ri saylov va aholi soniga mutanosiblik qo‘llanmaydi; olti kishidan degan miqdor qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 2-modda (2024-yil 19-fevraldagi O‘RQ-909 tahriri): «…deputatlarining tegishli qo‘shma majlislarida mazkur deputatlar orasidan yashirin ovoz berish yo‘li bilan Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan teng miqdorda — to‘rt kishidan saylanadi»"
+  },
+  {
+   "id": 551,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2-moddasi) Senatning necha nafar a’zosi O‘zbekiston Respublikasi Prezidenti tomonidan tayinlanadi?",
+    "payload": {
+     "options": [
+      "Yetti nafar",
+      "To‘qqiz nafar",
+      "O‘n olti nafar",
+      "Yigirma besh nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: «Senatning to‘qqiz nafar a’zosi fan, san’at, adabiyot, ishlab chiqarish sohasida hamda davlat va jamiyat faoliyatining boshqa tarmoqlarida katta amaliy tajribaga ega bo‘lgan hamda alohida xizmat ko‘rsatgan eng obro‘li fuqarolar orasidan … Prezidenti tomonidan tayinlanadi». Yigirma besh nafar — doimiy asosda ishlovchi senatorlarning eng ko‘p soni (6-modda); yetti va o‘n olti nafar amaldagi tahrirda yo‘q (2023-yilgacha tayinlanadigan senatorlar o‘n olti nafar edi).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 2-modda (2024-yil 19-fevraldagi O‘RQ-909 tahriri): «Senatning to‘qqiz nafar a’zosi … eng obro‘li fuqarolar orasidan … Prezidenti tomonidan tayinlanadi»"
+  },
+  {
+   "id": 557,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 23-moddasi) Qonun Senatga kelib tushganidan keyin uni dastlabki tarzda ko‘rib chiqadigan mas’ul qo‘mitani kim belgilaydi?",
+    "payload": {
+     "options": [
+      "Senat Kengashi",
+      "Senat Raisi",
+      "Senat majlisi",
+      "Qonunchilik palatasi Spikeri"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: «Qonun Senatga kelib tushganidan keyin Senat Raisi uni dastlabki tarzda ko‘rib chiqishni amalga oshiradigan mas’ul qo‘mitani belgilaydi». Mas’ul qo‘mita qonun yuzasidan xulosa qabul qiladi, Senat esa xulosani olgach, qonunni ma’qullash yoki rad etish to‘g‘risida qaror qabul qiladi. Qonunchilik palatasida qonun loyihasi bo‘yicha mas’ul qo‘mitani palata Kengashi belgilaydi — bu Senatdagi tartibdan farq qiladi; Senat majlisi va Spiker bu masalani hal etmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 23-modda: «Qonun Senatga kelib tushganidan keyin Senat Raisi uni dastlabki tarzda ko‘rib chiqishni amalga oshiradigan mas’ul qo‘mitani belgilaydi»; lex.uz/docs/51961 28-modda"
+  },
+  {
+   "id": 630,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2-moddasi) Senatorlarning bu niyatini amalga oshirish mumkinmi?",
+    "payload": {
+     "options": [
+      "Mumkin — kamida o‘n nafar senator birlashsa, guruh tuzilishi mumkin",
+      "Mumkin — guruh Senat Kengashining qarori bilan ro‘yxatdan o‘tkazilsa",
+      "Mumkin emas — hududiy mansublik asosida guruh tuzish taqiqlangan",
+      "Mumkin — guruh Senat Raisining farmoyishi bilan tasdiqlansa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-modda: «Senatda hududiy mansublikka ko‘ra hamda siyosiy yoki boshqa asosda guruhlar tuzishga yo‘l qo‘yilmaydi». Shu sababli Senatda fraksiyalar ham bo‘lmaydi. Taqiq mutlaq: senatorlar soni, Senat Kengashining qarori yoki Senat Raisining farmoyishi uni bekor qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1,
+    "context": "Farg‘ona, Andijon va Namangan viloyatlaridan saylangan 12 nafar senator o‘z viloyatlarining manfaatlarini birgalikda himoya qilish uchun Senatda «Vodiy» guruhini tuzib, uning rahbarini saylamoqchi."
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 2-modda: «Senatda hududiy mansublikka ko‘ra hamda siyosiy yoki boshqa asosda guruhlar tuzishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 672,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 16-moddasi) Senat Kengashining tarkibiga kimlar kiradi?",
+    "payload": {
+     "options": [
+      "Senat Raisi, uning o‘rinbosarlari va qo‘mitalarning raislari",
+      "Senat Raisi, uning o‘rinbosarlari va fraksiyalar rahbarlari",
+      "Senat Raisi, qo‘mitalar raislari va ularning o‘rinbosarlari",
+      "Senat Raisi, o‘rinbosarlari va har bir hududdan bittadan senator"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: «Senat Kengashining tarkibiga Senat Raisi, uning o‘rinbosarlari va qo‘mitalarning raislari kiradi». Senatda siyosiy asosda guruhlar tuzilmaydi (2-modda), shuning uchun fraksiyalar rahbarlari Kengashda yo‘q — ular faqat Qonunchilik palatasi Kengashi tarkibiga kiradi. Qo‘mita raislarining o‘rinbosarlari va hududlar vakillari Senat Kengashining a’zosi emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 16-modda: «Senat Kengashining tarkibiga Senat Raisi, uning o‘rinbosarlari va qo‘mitalarning raislari kiradi»; lex.uz/docs/51961 16-modda"
+  },
+  {
+   "id": 731,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 13 va 15-moddalari) Senat Raisi va uning o‘rinbosarlariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senat Raisi Prezidentning taqdimiga binoan Senat a’zolari orasidan saylanadi",
+      "2) Senat Raisining o‘rinbosarlari Senat Raisining taqdimiga binoan saylanadi",
+      "3) Senat Raisi o‘rinbosarlaridan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi",
+      "4) ayni bir shaxs surunkasiga ikki muddatdan ortiq Senat Raisi bo‘lishi mumkin emas",
+      "5) Senat Raisi bir vaqtning o‘zida Senat qo‘mitalaridan birining raisi bo‘lishi mumkin"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: Senat Raisi «Prezidentining taqdimiga binoan Senat a’zolari orasidan» saylanadi; «Ayni bir shaxs surunkasiga ikki muddatdan ortiq Senat Raisi bo‘lishi mumkin emas». 15-modda: «Senat Raisining o‘rinbosarlaridan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi» (1, 3, 4 to‘g‘ri). 2-fikr xato: o‘rinbosarlar sayloviga hech kimning taqdimi talab etilmaydi — ular senatorlar umumiy sonining ko‘pchilik ovozi bilan saylanadi. 5-fikr xato: Senat Raisi Senat qo‘mitalarining tarkibiga saylanishi mumkin emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 13, 15-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 13-modda: «…Prezidentining taqdimiga binoan Senat a’zolari orasidan…»; «Ayni bir shaxs surunkasiga ikki muddatdan ortiq Senat Raisi bo‘lishi mumkin emas»; «Senat Raisi Senat qo‘mitalarining tarkibiga saylanishi mumkin emas»; 15-modda: «Senat Raisining o‘rinbosarlaridan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi»"
+  },
+  {
+   "id": 757,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki savol takror/oson/standartga to‘liq mos emas edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6 va 9-moddalari) Senat a’zosining maqomiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senat a’zosi bo‘lish uchun saylov kuni o‘ttiz yoshga to‘lgan bo‘lish kerak",
+      "2) ayni bir shaxs bir paytning o‘zida Senat a’zosi va Qonunchilik palatasi deputati bo‘lishi mumkin emas",
+      "3) Senat a’zosi vakolatlari davrida siyosiy partiyaga a’zolikni to‘xtatib turadi",
+      "4) Senat majlislari oralig‘idagi davrda senatorni jinoiy javobgarlikka tortish uchun Senat Kengashining roziligi talab etiladi",
+      "5) senatorni daxlsizlik huquqidan mahrum etish masalasi Bosh prokurorning taqdimiga binoan Senat tomonidan hal etiladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: «Ayni bir shaxs bir paytning o‘zida Senat a’zosi va Qonunchilik palatasi deputati bo‘lishi mumkin emas»; senator «Senatning roziligisiz, Senat majlislari oralig‘idagi davrda esa, Senat Kengashining roziligisiz jinoiy javobgarlikka tortilishi … mumkin emas». 9-modda 14-band: Bosh prokurorning taqdimiga binoan senatorni daxlsizlikdan mahrum etish — Senatning mutlaq vakolati (2, 4, 5 to‘g‘ri). 1-fikr xato: talab — saylov kuni yigirma besh yosh. 3-fikr xato: partiyaviy a’zolikni to‘xtatish faqat Senat Raisi va uning o‘rinbosarlariga tegishli (13, 15-moddalar).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun (432-II), 6, 9-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51799 (432-II, 19.02.2024 gacha o‘zgarishlar bilan) 6-modda: «Saylov kuni yigirma besh yoshga to‘lgan…»; «Ayni bir shaxs bir paytning o‘zida Senat a’zosi va Qonunchilik palatasi deputati bo‘lishi mumkin emas»; «…Senat majlislari oralig‘idagi davrda esa, Senat Kengashining roziligisiz…»; 9-modda: «14) … Bosh prokurorining taqdimiga binoan Senat a’zosini daxlsizlik huquqidan mahrum etish…»"
+  }
+ ]
+}

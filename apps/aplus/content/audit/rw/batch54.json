@@ -1,0 +1,1369 @@
+{
+ "batch": 54,
+ "questions": [
+  {
+   "id": 2299,
+   "type": "single",
+   "stem": "«Ma'muriy tartib-taomillar to‘g‘risida»gi Qonunning maqsadi nimadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy tartib-taomillarni amalga oshirish sohasidagi munosabatlarni tartibga solish",
+     "Davlat fuqarolik xizmatini o‘tash tartibini tartibga solish",
+     "Sudlarda ma'muriy ishlarni ko‘rib chiqish tartibini belgilash",
+     "Ma'muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritish tartibini belgilash"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1-moddaning birinchi qismi Qonunning maqsadini ma'muriy tartib-taomillarni amalga oshirish sohasidagi munosabatlarni tartibga solish deb belgilaydi; ma'muriy huquqbuzarlik va sud ishlari 3-moddaga ko‘ra bu Qonun doirasidan chiqariladi (O‘RQ-457, 2018 yil 8 yanvar).",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 1,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2340,
+   "type": "single",
+   "stem": "Quyidagi sohalardan qaysilarida yuzaga keladigan munosabatlarga ushbu Qonun tatbiq etilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "soliqlar va boshqa majburiy to‘lovlarni undirish",
+     "sud ishini yuritish",
+     "banklarni sanatsiya qilish va tugatish",
+     "davlat xizmatlarini ko‘rsatish bilan bog‘liq tartib-taomillar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaning uchinchi qismi soliqlarni undirish, sud ishini yuritish hamda banklarni sanatsiya qilish va tugatish sohalarini Qonun doirasidan chiqaradi. Davlat xizmatlarini ko‘rsatish esa aksincha — birinchi qismga ko‘ra aynan shu Qonunga bo‘ysunadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2435,
+   "type": "single",
+   "stem": "Ma'muriy hujjatda quyidagilardan qaysilari ko‘rsatilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ma'muriy hujjat orqali hal qilinadigan masalaning tavsifi (tavsif qismi)",
+     "ma'muriy hujjatning asosi (asoslantiruvchi qismi)",
+     "ma'muriy hujjat ustidan shikoyat qilish muddati va tartibi",
+     "ma'muriy organ xodimlarining shtat jadvali va byudjet smetasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "53-moddaning ikkinchi qismi sakkizta majburiy rekvizitni sanaydi; ular ichida shikoyat qilish muddati va tartibi eng ko‘p unutiladigan band hisoblanadi. Shtat jadvali va smeta hujjat rekviziti emas.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 53-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2478,
+   "type": "single",
+   "stem": "Yuqori turuvchi ma'muriy organ yoki boshqa vakolatli organ ma'muriy shikoyat bo‘yicha qancha muddatda qaror qabul qilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘ttiz ish kuni ichida",
+     "O‘n ish kuni ichida",
+     "Ikki oy ichida",
+     "O‘n besh ish kuni ichida"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "67-moddaning birinchi qismi bu muddatni aynan ish kunlarida belgilaydi; 64-moddadagi shikoyat berish muddati esa oddiy kunlarda hisoblanadi. Muddatda qaror qabul qilinmasa, manfaatdor shaxs sudga murojaat qilishga haqli.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 67-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2493,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ma'muriy ish yuritishni to‘xtatib turish asoslari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "sudning hal qiluv qarori qabul qilinguniga qadar ma'muriy ishni ko‘rish mumkin bo‘lmaganda",
+     "xatolarni to‘g‘rilash va yetishmayotgan hujjatlarni taqdim etish imkoniyati berilganda",
+     "ishtiroki zarur bo‘lgan manfaatdor shaxslar uzrsiz sabablarga ko‘ra kelmaganda",
+     "manfaatdor shaxsning talabiga ko‘ra ma'muriy organ tomonidan ekspertiza tayinlanganda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "37-moddaning birinchi qismi to‘xtatib turishning beshta asosini sanaydi va ular orasida faqat uzrli sabab bilan kelmaslik bor. Uzrsiz sabab bilan kelmaslik esa 39-moddaga ko‘ra ish yuritishni tugatish asosidir.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2502,
+   "type": "single",
+   "stem": "Mutanosiblik prinsipiga ko‘ra jismoniy va yuridik shaxslarga ko‘rsatiladigan ta'sir choralari qanday bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Manfaatdor shaxsning yozma roziligiga bog‘liq bo‘lishi va u rozilik bermagan taqdirda hech qanday ta'sir chorasi qo‘llanilmasligi",
+     "Qonuniy maqsaddan qat'i nazar, faqat ma'muriy organ uchun qulay, tejamli va tez amalga oshiriladigan bo‘lishi",
+     "Ko‘zlangan qonuniy maqsadga erishish uchun mos va yetarli bo‘lishi hamda manfaatdor shaxslarga imkon qadar qiyinchilik tug‘dirmasligi",
+     "Har doim eng qattiq chora tanlanishi va manfaatdor shaxslarga tug‘diriladigan qiyinchiliklar hisobga olinmasligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "7-modda ta'sir choralari uchun ikkita mezonni birga qo‘yadi: maqsadga mos va yetarli bo‘lish hamda imkon qadar kam qiyinchilik tug‘dirish. Bu prinsipga zid hujjat 19-moddaga ko‘ra bekor qilinishi mumkin.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2611,
+   "type": "fill_blank",
+   "stem": "Ma'muriy ish yuritish muddatlari ___ bilan hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "kunlar, oylar va yillar",
+     "soatlar va kunlar",
+     "faqat kalendar kunlar",
+     "faqat ish kunlari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "36-moddaning oltinchi qismi muddatlarning hisoblanish birliklarini belgilaydi. Shu moddaning yettinchi qismiga ko‘ra, muddat dam olish (bayram) kunida tugasa, keyingi ish kuni tugash kuni hisoblanadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 36-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2673,
+   "type": "fill_blank",
+   "stem": "Ma'muriy organga kelib tushgan ariza ___ ro‘yxatdan o‘tkazilishi lozim.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘sha kunning o‘zida",
+     "besh ish kuni ichida",
+     "uch kun ichida",
+     "bir hafta ichida"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "43-moddaning birinchi qismi arizani o‘sha kunning o‘zida ro‘yxatdan o‘tkazishni talab qiladi, ikkinchi qismi esa ro‘yxatdan o‘tkazishni rad etishga umuman yo‘l qo‘ymaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 43-modda",
+   "difficulty": 1,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2785,
+   "type": "single",
+   "stem": "Ma'muriy shikoyat qanday muddatda berilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muddat umuman cheklanmagan",
+     "Xabardor qilingan paytdan e'tiboran o‘n kundan kechiktirmay",
+     "Xabardor qilingan paytdan e'tiboran o‘ttiz kundan kechiktirmay",
+     "Xabardor qilingan paytdan e'tiboran uch oydan kechiktirmay"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "64-moddaning birinchi qismi ma'muriy hujjat yoki protsessual hujjat to‘g‘risida xabardor qilingan paytdan, ma'muriy harakat esa ma'lum bo‘lgan paytdan hisoblanadigan muddatni belgilaydi. Uzrli sabab bilan o‘tkazib yuborilgan muddat tiklanishi mumkin.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 64-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2796,
+   "type": "single",
+   "stem": "Ishonchlilik prinsipiga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "manfaatdor shaxslar taqdim etgan hujjatlar aksi isbotlanmaguniga qadar ishonchli hisoblanadi",
+     "shubha paydo bo‘lganda ma'muriy organ ishonchlilikni mustaqil ravishda va o‘z hisobidan tekshiradi",
+     "qonunda belgilanmagan bo‘lsa ham, ma'muriy organ har doim qo‘shimcha tasdiqlovchi materiallar talab qilishga haqli",
+     "qonunda bunday talab belgilanmagan bo‘lsa, qo‘shimcha tasdiqlovchi materiallar talab qilish taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-moddaning uchta qismi ishonchlilik prezumpsiyasini, tekshiruvning organ hisobidan o‘tkazilishini va qonunda ko‘zda tutilmagan qo‘shimcha materiallarni talab qilish taqiqini belgilaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2899,
+   "type": "case",
+   "stem": "Ariza avval vakolatsiz ma'muriy organga berilib, keyin taalluqliligi bo‘yicha vakolatli organga yuborilgan bo‘lsa, ish yuritish muddati qachondan boshlanadi?",
+   "context": "Ish yuritish muddatining o‘tishi ariza ma'muriy organda ro‘yxatga olingan kundan boshlanadi (36-modda).<br/>Ma'muriy organ ma'muriy ishni ko‘rib chiqib, ma'muriy hujjatni o‘ttiz ish kunidan kechiktirmay qabul qiladi (36-modda).<br/>Xatolarni bartaraf etish vaqtida ish yuritish muddatining o‘tishi to‘xtatib turiladi (45-modda).",
+   "payload": {
+    "options": [
+     "Arizachi arizaning vakolatli organga yuborilgani haqida xabardor qilingan kundan",
+     "Ariza vakolatsiz organ tomonidan vakolatli organga jo‘natilgan kundan",
+     "Ariza birinchi (vakolatsiz) organda ro‘yxatga olingan kundan",
+     "Ma'muriy ish vakolatli organga kelib tushib, ro‘yxatga olingan kundan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "36-moddaning beshinchi qismi aynan shu holatni tartibga soladi: muddat ish vakolatli organga kelib tushib, ro‘yxatga olingan kundan boshlanadi. Bu qoida 46-moddadagi yuborish tartibi bilan birga so‘raladi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2968,
+   "type": "matching",
+   "stem": "Muddatni u belgilangan modda bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ma'muriy ishni ko‘rib chiqish va ma'muriy hujjatni qabul qilish",
+     "Arizani taalluqliligi bo‘yicha vakolatli organga yuborish",
+     "Ma'muriy shikoyatni yuqori turuvchi organga yuborish",
+     "Ma'muriy hujjatni ixtiyoriy ijro etish",
+     "Ijro hujjatini qabul qilish"
+    ],
+    "right": [
+     "O‘ttiz ish kunidan kechiktirmay (36-modda)",
+     "Ixtiyoriy ijro muddati o‘tgach uch ish kuni ichida (76-modda)",
+     "Ko‘pi bilan besh kunlik muddatda (46-modda)",
+     "Uch ish kuni ichida (63-modda)",
+     "Besh kalendar kundan kam emas (72-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     3,
+     4,
+     1
+    ]
+   },
+   "explanation": "Bu beshta muddat imtihonda eng ko‘p aralashtiriladi. Yodda tuting: 36 va 63-moddalar ish kunlarida, 46-modda oddiy kunlarda, 72-modda esa kalendar kunlarda hisoblanadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2973,
+   "type": "single",
+   "stem": "Arizadagi xatolarni bartaraf etish uchun beriladigan muddat va uni uzaytirish qanday qoidaga bo‘ysunadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muddat o‘n ish kunidan kam bo‘lmaydi va arizachining iltimosnomasiga binoan faqat bir marta, yana uch ish kuniga uzaytiriladi",
+     "Muddat besh ish kunidan kam bo‘lmaydi va arizachining iltimosnomasiga binoan yana besh ish kunidan kam bo‘lmagan muddatga uzaytiriladi",
+     "Muddat uch ish kuni bo‘lib, arizachining iltimosnomasidan qat'i nazar umuman uzaytirilmaydi va o‘tkazib yuborilsa ariza qaytariladi",
+     "Muddatni ma'muriy organ o‘z ixtiyoriga ko‘ra belgilaydi va arizachining roziligisiz istalgancha qisqartirishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "45-moddaning uchinchi qismi ikkala muddat uchun ham «kam bo‘lmagan» formulasini ishlatadi. Shu davrda 45-moddaning to‘rtinchi qismiga ko‘ra ish yuritish muddatining o‘tishi to‘xtatib turiladi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 45-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 88,
+   "type": "single",
+   "stem": "Quyidagi qoidalardan qaysilari aynan «Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunda nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "Qoraqalpog‘iston Respublikasida munosabatlarning uning qonunchiligi bilan ham tartibga solinishi",
+     "murojaat etuvchining huquqlari va qonuniy manfaatlariga daxldor axborotning tekinga berilishi",
+     "senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmasligi",
+     "xalqaro shartnoma qoidalarining ustuvorligi to‘g‘risidagi alohida yakuniy modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2 va 4-bandlar mos ravishda 2, 8 va 14-moddalarda belgilangan. Senzura va monopollashtirish taqiqi esa «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 8-moddasida.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 2, 8 va 14-moddalar",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 100,
+   "type": "single",
+   "stem": "Ommaviy axborot vositalari e'lon qilinayotgan axborotning to‘g‘riligi uchun kim bilan birgalikda javobgar bo‘ladilar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Axborotni tarqatgan telekommunikatsiya operatori bilan birgalikda",
+     "Ta'sischi bilan birgalikda",
+     "Faqat o‘zlari yakka tartibda javobgar bo‘ladilar",
+     "Axborot beruvchi bilan birgalikda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-modda (O‘RQ-683 tahriri) ikkita talabni birga qo‘yadi: to‘g‘rilikni tekshirish sharti va axborot beruvchi bilan birgalikdagi javobgarlik.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 158,
+   "type": "single",
+   "stem": "So‘rov va unga javob berish tartibi to‘g‘risidagi quyidagi fikrlardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "so‘rovga javob har doim faqat qog‘oz shaklda beriladi",
+     "so‘rov og‘zaki, yozma va elektron shaklda ifodalanishi mumkin",
+     "yozma so‘rovlar ro‘yxatdan o‘tkazilishi shart",
+     "og‘zaki so‘rovga, imkoniyatga qarab, darhol javob berilishi shart"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2, 3 va 4-bandlar 6-moddaning birinchi, to‘rtinchi va oltinchi qismlariga mos keladi. Javob shakli qonunda qat'iy belgilanmagan: elektron manzil ko‘rsatilgan bo‘lsa, javob elektron shaklda beriladi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 262,
+   "type": "matching",
+   "stem": "Qoidani u belgilangan modda bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "So‘rovga javob qaytarish muddati — o‘n besh kun",
+     "Og‘zaki so‘rovga javob — imkoniyatga qarab darhol",
+     "Axborotga ega emaslik to‘g‘risida xabar — yetti kun",
+     "Axborot manbaini oshkor etish — faqat sud qarori bilan",
+     "Xalqaro shartnoma qoidalarining ustuvorligi"
+    ],
+    "right": [
+     "10-modda",
+     "6-moddaning beshinchi qismi",
+     "6-moddaning oltinchi qismi",
+     "14-modda",
+     "6-moddaning yettinchi qismi"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     4,
+     0,
+     3
+    ]
+   },
+   "explanation": "6-moddaning uchta qismi Qonunning uchta asosiy muddatini saqlaydi; 10 va 14-moddalar esa alohida institutlarni belgilaydi. Qism raqamlarini yodda saqlash tuzoq savollarni ochishga yordam beradi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 445,
+   "type": "single",
+   "stem": "Yozma so‘rovlar, shu jumladan elektron hujjat tarzida yuboriladigan so‘rovlar bo‘yicha qanday talab belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ular ro‘yxatdan o‘tkazilishi shart",
+     "Elektron hujjat tarzidagi so‘rovlar ro‘yxatdan o‘tkazilmaydi",
+     "Faqat qog‘oz shakldagilari ro‘yxatdan o‘tkaziladi",
+     "Ular ro‘yxatdan o‘tkazilishi mumkin, ammo shart emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-moddaning to‘rtinchi qismi yozma so‘rovlarni, shu jumladan elektron hujjat tarzida yuboriladiganlarini ham ro‘yxatdan o‘tkazishni shart qilib qo‘yadi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 474,
+   "type": "single",
+   "stem": "Yozma so‘rovda qanday ma'lumotlar ko‘rsatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "murojaat etuvchining ismi, otasining ismi, familiyasi",
+     "murojaat etuvchining manzili",
+     "murojaat etuvchining pasport seriyasi va raqami",
+     "so‘ralayotgan axborotning nomi yoki xususiyati"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-moddaning ikkinchi qismi beshta rekvizitni sanaydi: ism, otasining ismi, familiya, manzil va so‘ralayotgan axborotning nomi yoki xususiyati. Pasport ma'lumotlari talab qilinmaydi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 479,
+   "type": "fill_blank",
+   "stem": "So‘rovga iloji boricha qisqa muddatda, agar qonunchilikda boshqa hol nazarda tutilgan bo‘lmasa, so‘rov olingan sanadan boshlab ___ kechiktirmay javob qaytarilishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh kundan",
+     "o‘n besh kundan",
+     "yetti kundan",
+     "o‘n kundan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-moddaning beshinchi qismi javob muddatini o‘n besh kun etib belgilaydi (O‘RQ-683, 21.04.2021 tahriri). Yetti kunlik muddat boshqa holatga — organ axborotga ega bo‘lmagan holatga tegishli.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 1,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 491,
+   "type": "single",
+   "stem": "Davlat organlari, tashkilotlar va mansabdor shaxslar qanday axborotni berishlari mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uchinchi shaxslarning ismi tilga olingan har qanday axborotni",
+     "Davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirdan iborat axborotni",
+     "Ommaviy axborot vositalari so‘ragan har qanday axborotni",
+     "Xizmat faoliyatiga oid har qanday axborotni"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "9-modda cheklovning yopiq ro‘yxatini beradi: davlat siri va qonun bilan qo‘riqlanadigan boshqa sir. «Xizmat ehtiyoji» yoki tashkilotning o‘zi belgilagan maxfiylik asos bo‘la olmaydi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 515,
+   "type": "case",
+   "stem": "Davlat korxonasi fuqaroga tegishli hisob-kitob hujjatini «bu bizning ichki tijorat sirimiz» deb bermadi va nusxa uchun haq talab qildi. Fuqaroning huquqiy holati qanday?",
+   "context": "Davlat organlari, korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirdan iborat axborotni berishlari mumkin emas (9-modda).<br/>Murojaat etuvchining huquqlari va qonuniy manfaatlariga daxldor axborot uning so‘roviga binoan tekinga beriladi (8-modda).<br/>Organ va mansabdor shaxslarning xatti-harakatlari yoki harakatsizligi ustidan sudga shikoyat qilinishi mumkin (12-modda).",
+   "payload": {
+    "options": [
+     "Fuqaro avval yuqori turuvchi organga murojaat qilishi shart, sudga esa faqat undan keyin",
+     "Korxona haq: ichki maxfiylik rejimi axborot berishni rad etish uchun mustaqil asosdir",
+     "Fuqaro faqat haq to‘lagandan keyin axborotni olishi mumkin",
+     "Rad etish ham, haq talabi ham asossiz; fuqaro korxonaning xatti-harakati ustidan sudga shikoyat qila oladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "9-modda cheklovning yopiq ro‘yxatini beradi — tashkilotning o‘zi belgilagan maxfiylik unga kirmaydi; 8-modda esa murojaat etuvchining huquqlariga daxldor axborotni tekinga berishni talab qiladi. Himoya yo‘li 12-moddada — bevosita sudga shikoyat.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 8, 9 va 12-moddalar",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 573,
+   "type": "single",
+   "stem": "Axborot olish erkinligining asosiy prinsiplariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "axborotning oshkoraligi",
+     "axborotni hamma olishi mumkinligi",
+     "axborotning albatta haq evaziga berilishi",
+     "axborotning ochiqligi va haqqoniyligi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "4-modda to‘rtta prinsipni belgilaydi: oshkoralik, hamma olishi mumkinligi, ochiqlik va haqqoniylik. Haq evaziga berish prinsip emas, 8-moddadagi istisno qoidadir.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 703,
+   "type": "single",
+   "stem": "Axborot berish va unga haq to‘lash to‘g‘risidagi quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "murojaat etuvchining huquqlari va qonuniy manfaatlariga daxldor axborot tekinga beriladi",
+     "boshqa axborotni berganlik uchun tomonlarning kelishuviga muvofiq haq olinishi mumkin",
+     "har qanday axborotni berish uchun davlat boji undiriladi",
+     "tekin axborot murojaat etuvchining so‘roviga binoan beriladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-moddaning ikkala qismi shu qoidalarni belgilaydi. Davlat boji to‘g‘risida Qonunda hech qanday norma yo‘q — haq faqat kelishuv asosida va faqat «boshqa axborot» uchun olinadi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 885,
+   "type": "single",
+   "stem": "Og‘zaki so‘rovga javob berish qanday tartibda belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Imkoniyatga qarab, darhol javob berilishi shart",
+     "Faqat yozma shaklga aylantirilgandan keyin ko‘rib chiqiladi",
+     "Uch kun ichida albatta yozma javob beriladi",
+     "Og‘zaki so‘rovlar umuman qabul qilinmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-moddaning oltinchi qismi og‘zaki so‘rovga, imkoniyatga qarab, darhol javob berilishini shart qilib qo‘yadi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 1,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 905,
+   "type": "fill_blank",
+   "stem": "Agar so‘rov tushgan organ yoki mansabdor shaxs so‘ralayotgan axborotga ega bo‘lmasa, murojaat etuvchiga bu haqda so‘rov olingan sanadan boshlab ___ kechiktirmay ma'lum qilishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh kundan",
+     "yetti kundan",
+     "o‘n kundan",
+     "uch kundan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-moddaning yettinchi qismi bu muddatni yetti kun etib belgilaydi va imkoniyatga qarab axborotga ega organ nomini ham ma'lum qilishni talab qiladi. «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 9-moddasida esa xuddi shu holat uchun besh kun belgilangan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 989,
+   "type": "single",
+   "stem": "So‘rovga javob qaytarish muddati qaysi paytdan boshlab hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "So‘rov imzolangan sanadan boshlab",
+     "So‘rov ro‘yxatdan o‘tkazilgan sanadan keyingi ish kunidan boshlab",
+     "So‘rov olingan sanadan boshlab",
+     "Rahbarning dastlabki ko‘rib chiqishi tugagan sanadan boshlab"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-moddaning beshinchi qismi muddatning boshlanish nuqtasini aniq belgilaydi — so‘rov olingan sana. Ro‘yxatdan o‘tkazish sanasi yoki rahbar rezolyutsiyasi muddatni suray olmaydi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1167,
+   "type": "single",
+   "stem": "Axborot olish kafolatlari va erkinligi to‘g‘risidagi qonunchilik nimalardan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasining Konstitutsiyasi",
+     "ushbu Qonun",
+     "boshqa qonunchilik hujjatlari",
+     "faqat Vazirlar Mahkamasining sohaviy qarorlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-moddaning birinchi qismi (O‘RQ-683 tahriri) uchta elementni sanaydi: Konstitutsiya, ushbu Qonun va boshqa qonunchilik hujjatlari. Vazirlar Mahkamasi qarorlari alohida ajratilmagan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1269,
+   "type": "single",
+   "stem": "Ommaviy axborot vositalariga nisbatan quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "axborot manbaini uning roziligisiz oshkor etishga haqli emas",
+     "taxallusini qo‘ygan muallifning kimligini uning roziligisiz oshkor etishga haqli emas",
+     "axborotning to‘g‘riligi uchun javobgarlikdan to‘liq ozod etilgan",
+     "e'lon qilinayotgan axborotning to‘g‘riligini tekshirib ko‘rishlari shart"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1 va 2-bandlar 10-moddada, 4-band 11-moddada belgilangan. 3-band noto‘g‘ri: ommaviy axborot vositasi axborot beruvchi bilan birgalikda javobgar bo‘ladi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 10 va 11-moddalar",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1328,
+   "type": "single",
+   "stem": "«Axborot», «maxfiy axborot», «axborot mulkdori» kabi asosiy tushunchalarning qonuniy ta'riflari qaysi hujjatda berilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har ikkala Qonunning 3-moddasida bir xil tarzda",
+     "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunning 3-moddasida",
+     "Hech bir qonunda ta'riflar berilmagan",
+     "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 3-moddasida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunda (400-I) asosiy tushunchalar moddasi umuman yo‘q; ta'riflar «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning (439-II, 12.12.2002) 3-moddasida berilgan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 1–14-moddalar",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1496,
+   "type": "single",
+   "stem": "Qoraqalpog‘iston Respublikasida axborot olish kafolatlari va erkinligi sohasidagi munosabatlar qanday tartibga solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qoraqalpog‘iston Respublikasining qonunchiligi bilan ham",
+     "Faqat ushbu Qonun bilan",
+     "Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesining reglamenti bilan",
+     "Faqat Qoraqalpog‘iston Respublikasining qonunchiligi bilan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2-moddaning ikkinchi qismi (O‘RQ-683 tahriri) bu munosabatlar Qoraqalpog‘iston Respublikasining qonunchiligi bilan ham tartibga solinishini belgilaydi — ya'ni respublika qonunchiligi bilan birgalikda.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1543,
+   "type": "single",
+   "stem": "Axborot olish huquqining buzilishida aybdor bo‘lgan shaxslarga nisbatan qanday chora belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Javobgarlik faqat ommaviy axborot vositalari uchun nazarda tutilgan",
+     "Ular qonunchilikka muvofiq javobgarlikka tortiladi",
+     "Ularga nisbatan faqat ogohlantirish qo‘llaniladi",
+     "Ular faqat intizomiy jazoga tortiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "13-modda (O‘RQ-683 tahriri) blanket norma: javobgarlik turlari boshqa hujjatlarda — Ma'muriy javobgarlik to‘g‘risidagi kodeksning 43-moddasi va Jinoyat kodeksining 144-moddasida belgilangan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1578,
+   "type": "fill_blank",
+   "stem": "Ommaviy axborot vositalarida axborot manbai yoki muallifning kimligi faqat ___ oshkor etiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "tahririyat kengashining qarori bilan",
+     "prokuror sanksiyasi bilan",
+     "sud qarori bilan",
+     "muassisning roziligi bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "10-modda yagona istisnoni ko‘rsatadi — sud qarori. Boshqa har qanday talab, shu jumladan prokuratura talabi, manbani oshkor etish uchun asos bo‘la olmaydi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1730,
+   "type": "matching",
+   "stem": "Qoidani u belgilangan modda bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qonunning maqsadi va tartibga soladigan munosabatlari",
+     "Axborot olish erkinligining asosiy prinsiplari",
+     "Axborot olishni ta'minlash majburiyati va uni amalga oshirish usuli",
+     "Taqdim etilishi mumkin bo‘lmagan axborot",
+     "Sudga shikoyat qilish huquqi"
+    ],
+    "right": [
+     "7-modda",
+     "9-modda",
+     "1-modda",
+     "12-modda",
+     "4-modda"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     4,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "Qonun boblarga bo‘linmagani uchun har bir institut alohida moddaga joylashtirilgan; imtihonda modda raqami bilan mazmunni bog‘lash eng ko‘p uchraydigan topshiriq turlaridan biridir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1750,
+   "type": "single",
+   "stem": "Axborot erkinligining asosiy prinsiplari to‘g‘risidagi quyidagi fikrlardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ushbu Qonunning 4-moddasi prinsiplarni oshkoralik, hamma olishi mumkinligi, ochiqlik va haqqoniylik tarzida sanaydi",
+     "prinsiplar ro‘yxati faqat 2002 yilgi Qonunda mavjud, ushbu Qonunda yo‘q",
+     "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 5-moddasi shu prinsiplarni ochiqlik va oshkoralik, hamma erkin foydalanishi mumkinligi va haqqoniylik tarzida ifodalaydi",
+     "har ikkala Qonun prinsiplar ro‘yxatini o‘z alohida moddasida beradi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Prinsiplar har ikkala hujjatda bor: 400-I ning 4-moddasi va 439-II ning 5-moddasi, faqat ular biroz boshqacha so‘z tartibida berilgan. Shu sababli 2-band noto‘g‘ri.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1860,
+   "type": "matching",
+   "stem": "Qoidani u belgilangan hujjat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "So‘rov tushgan organ axborotga ega bo‘lmasa, yetti kunlik xabar berish",
+     "Murojaat etuvchining huquqlariga daxldor axborotning tekinga berilishi",
+     "Maxfiy axborot tushunchasining qonuniy ta'rifi",
+     "Axborotni taqdim etishni kechiktirish ikki oydan ortmasligi",
+     "Senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmasligi"
+    ],
+    "right": [
+     "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonun, 8-modda",
+     "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonun, 8-modda",
+     "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonun, 6-modda",
+     "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonun, 9-modda",
+     "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonun, 3-modda"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     4,
+     3,
+     0
+    ]
+   },
+   "explanation": "1997 yilgi 400-I sonli Qonun so‘rov mexanizmi va uning muddatlariga, 2002 yilgi 439-II sonli Qonun esa tushunchalar apparati, axborot xavfsizligi va rad etish tartibiga qaratilgan — imtihonda aynan shu chegarani ajratish talab etiladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2072,
+   "type": "single",
+   "stem": "Fuqarolarning axborot olishga doir huquqlarini kamsituvchi xatti-harakatlari yoki harakatsizligi ustidan sudga shikoyat qilinishi mumkin bo‘lgan subyektlar qaysilar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "davlat organlari",
+     "faqat O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "fuqarolar o‘zini o‘zi boshqarish organlari va jamoat birlashmalari",
+     "korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12-modda shikoyat qilinishi mumkin bo‘lgan subyektlar doirasini keng belgilaydi va uni bitta organ bilan cheklamaydi; shikoyat predmeti ham xatti-harakat, ham harakatsizlik bo‘lishi mumkin.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 12-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2093,
+   "type": "single",
+   "stem": "So‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar so‘rov olingan sanadan e'tiboran besh kunlik muddat ichida yuborilishi qaysi hujjatda belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat «Ma'muriy tartib-taomillar to‘g‘risida»gi Qonunda",
+     "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunda",
+     "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunda",
+     "Har ikkala Qonunda bir xil tarzda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Rad etish tartibi va uning muddati «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 10-moddasida belgilangan. 400-I sonli Qonunning 9-moddasi faqat berilishi mumkin bo‘lmagan axborot doirasini ko‘rsatadi, rad etishning rasmiylashtirilishini emas.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2169,
+   "type": "single",
+   "stem": "Ushbu Qonunga muvofiq nima bevosita kafolatlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat organlari xodimlarining xizmat axborotidan foydalanish huquqi",
+     "Har bir fuqaroning axborot olish huquqi",
+     "Faqat jurnalistlarning axborot olish huquqi",
+     "Faqat yuridik shaxslarning axborot so‘rash huquqi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-moddaning birinchi qismi: «Har bir fuqaroning axborot olish huquqi kafolatlanadi». Ikkinchi qism esa kengroq — «har kim»ning huquqi davlat himoyasida ekanini belgilaydi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 1,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2211,
+   "type": "single",
+   "stem": "Har kimga hujjatlar, qarorlar va materiallar bilan tanishib chiqish imkoniyatini yaratib berishga kimlar majbur?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "davlat organlari va fuqarolarning o‘zini o‘zi boshqarish organlari",
+     "jamoat birlashmalari, korxonalar, muassasalar va tashkilotlar",
+     "mansabdor shaxslar",
+     "O‘zbekiston Respublikasi hududida bo‘lgan chet el fuqarolari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7-modda (O‘RQ-683 tahriri) yettita majburiy subyektni sanaydi; chet el fuqarolari majburiyat subyekti emas, aksincha axborot olish huquqidan foydalanuvchi shaxslar qatoriga kiradi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2338,
+   "type": "single",
+   "stem": "Quyidagi muddat va qoidalardan qaysilari aynan ushbu Qonunda belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "yozma so‘rovlar ro‘yxatdan o‘tkazilishi shartligi",
+     "so‘rov tushgan organ axborotga ega bo‘lmasa, yetti kunlik xabar berish majburiyati",
+     "axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan ikki oydan ortib ketmasligi",
+     "axborotga ega bo‘lgan organ yoki mansabdor shaxsning nomini ma'lum qilish majburiyati"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1, 2 va 4-bandlar 6-moddaning to‘rtinchi va yettinchi qismlariga mos keladi. Kechiktirishning ikki oylik chegarasi esa faqat «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 9-moddasida bor.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2373,
+   "type": "single",
+   "stem": "Axborot olishni so‘rab murojaat etish huquqi qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat advokat orqali murojaat etilishi mumkin",
+     "Faqat shaxsan o‘zi murojaat etishi mumkin",
+     "Har kim bevosita o‘zi yoxud qonuniy vakillari orqali murojaat etishi mumkin",
+     "Faqat yashash joyidagi davlat organi vositachiligida murojaat etiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5-modda ikki yo‘lni nazarda tutadi: bevosita o‘zi yoki qonuniy vakillar orqali. E'tibor bering, subyekt «har kim», ya'ni faqat fuqarolar emas.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2375,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ushbu Qonunda emas, balki «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunda belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "maxfiy axborot va hujjatlashtirilgan axborot tushunchalarining ta'riflari",
+     "axborotni taqdim etishni kechiktirish muddati va tartibi",
+     "shaxs, jamiyat va davlatning axborot borasidagi xavfsizligi masalalari",
+     "axborot manbaini muallifning roziligisiz oshkor etmaslik qoidasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Ta'riflar (3-modda), kechiktirish (9-modda) va axborot xavfsizligi (12–15-moddalar) faqat 439-II sonli Qonunda mavjud. Manbani oshkor etmaslik esa har ikkala hujjatda bor: 400-I ning 10-moddasi va 439-II ning 13-moddasi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 1–14-moddalar",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2379,
+   "type": "single",
+   "stem": "Ushbu Qonunga muvofiq davlat tomonidan himoya qilinadigan harakatlar qaysilar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "axborotni majburiy tarzda sotib olish",
+     "axborotni izlash va olish",
+     "axborotni tadqiq etish",
+     "axborotni uzatish va tarqatish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaning ikkinchi qismi beshta harakatni sanaydi: izlash, olish, tadqiq etish, uzatish va tarqatish. Axborotni majburiy sotib olish Qonunda nazarda tutilmagan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2395,
+   "type": "case",
+   "stem": "Fuqaro yozma so‘rovida o‘zining elektron manzilini ko‘rsatgan bo‘lsa, bu qanday huquqiy ma'noga ega?",
+   "context": "So‘rov og‘zaki, yozma shaklda, shu jumladan axborot tizimi orqali elektron shaklda ifodalanishi mumkin (6-modda).<br/>Yozma so‘rovda murojaat etuvchining elektron manzili ko‘rsatilishi mumkin (6-modda).<br/>Yozma so‘rovlar, shu jumladan elektron hujjat tarzida yuboriladigan so‘rovlar ro‘yxatdan o‘tkazilishi shart (6-modda).",
+   "payload": {
+    "options": [
+     "Bu so‘rovni ko‘rib chiqish muddatini ikki barobar qisqartiradi va javob kelib tushgan kunning o‘zida yuboriladi",
+     "Bu so‘rovni ro‘yxatdan o‘tkazish majburiyatini bekor qiladi, chunki elektron so‘rovlar alohida hisobga olinmaydi",
+     "Bu murojaat etuvchining so‘rovga axborot tizimi orqali elektron shaklda javob olishga bo‘lgan roziligidir",
+     "Bu murojaat etuvchining javobni faqat qog‘oz shaklda, pochta orqali olish istagini bildiradi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-moddaning uchinchi qismi bevosita shunday deydi: yozma so‘rovda elektron manzilning ko‘rsatilganligi elektron shaklda javob olishga rozilik hisoblanadi. Muddat va ro‘yxatga olish qoidalari o‘zgarmaydi.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2651,
+   "type": "single",
+   "stem": "So‘rov tushgan organ so‘ralayotgan axborotga ega bo‘lmagan hollarda murojaat etuvchini xabardor qilish muddati ikki qonunda qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunda yetti kun, «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunda besh kun",
+     "Har ikkalasida ham besh kun",
+     "Har ikkalasida ham yetti kun",
+     "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunda besh kun, «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunda yetti kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "400-I sonli Qonunning 6-moddasi yetti kunlik, 439-II sonli Qonunning 9-moddasi esa besh kunlik muddatni belgilaydi — imtihonda eng ko‘p chalkashtiriladigan raqamli farq shu.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2705,
+   "type": "single",
+   "stem": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonun qanday munosabatlarni tartibga soladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ommaviy axborot vositalarini ta'sis etish, ro‘yxatdan o‘tkazish va ularning faoliyatini to‘xtatish jarayonida muassislar, tahririyatlar hamda ro‘yxatdan o‘tkazuvchi organlar o‘rtasida yuzaga keladigan munosabatlarni",
+     "Har kimning axborotni erkin va moneliksiz izlash, olish, tadqiq etish, uzatish hamda tarqatishga doir konstitutsiyaviy huquqini amalga oshirish jarayonida yuzaga keladigan munosabatlarni",
+     "Axborot tizimlari va resurslarini loyihalash, yaratish, ularga texnik xizmat ko‘rsatish hamda axborot-kommunikatsiya texnologiyalarini joriy etish jarayonida yuzaga keladigan munosabatlarni",
+     "Davlat sirlarini muhofaza qilish, maxfiylik rejimini ta'minlash va maxfiy ma'lumotlarga ruxsat berish jarayonida davlat organlari hamda mansabdor shaxslar o‘rtasida yuzaga keladigan munosabatlarni"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1-modda Qonunning predmetini aynan shu tarzda belgilaydi: axborotni izlash, olish, tadqiq etish, uzatish va tarqatishga doir konstitutsiyaviy huquqni amalga oshirish munosabatlari (400-I, 24.04.1997).",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 1,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2782,
+   "type": "fill_blank",
+   "stem": "Axborot olish imkoniyati qonunchilik hujjatlarini va tegishli materiallarni ___ yo‘li bilan ta'minlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "e'lon qilish va tarqatish",
+     "notarial tasdiqlash va ro‘yxatga olish",
+     "arxivga topshirish va saqlash",
+     "muhrlash va tasniflash"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-moddaning ikkinchi jumlasi (O‘RQ-683 tahriri) ta'minlash usulini aniq ko‘rsatadi: e'lon qilish va tarqatish. Bu majburiyat yettita subyekt zimmasiga yuklangan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2792,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasining xalqaro shartnomasida ushbu Qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qanday yo‘l tutiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ushbu Qonun qoidalari qo‘llaniladi",
+     "Masala Konstitutsiyaviy sudga yuboriladi",
+     "Xalqaro shartnoma qoidalari qo‘llaniladi",
+     "Oliy Majlis palatalari qaror qabul qilgunga qadar hech qanday qoida qo‘llanilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "14-modda xalqaro shartnoma qoidalarining ustuvorligini belgilaydi. Bu Qonunda unga alohida, yakuniy modda ajratilgan; №45 Qonunda esa xuddi shu qoida 2-moddaning ikkinchi qismida joylashgan.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2813,
+   "type": "single",
+   "stem": "Axborot olishga doir so‘rov qanday shakllarda ifodalanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "og‘zaki shaklda",
+     "faqat notarial tasdiqlangan shaklda",
+     "yozma shaklda",
+     "axborot tizimi orqali elektron shaklda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-moddaning birinchi qismi uchta shaklni nazarda tutadi: og‘zaki, yozma va axborot tizimi orqali elektron. Notarial tasdiqlash talabi qonunda yo‘q.",
+   "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

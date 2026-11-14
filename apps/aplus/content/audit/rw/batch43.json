@@ -1,0 +1,1260 @@
+{
+ "batch": 43,
+ "questions": [
+  {
+   "id": 2446,
+   "type": "single",
+   "stem": "Maxsus muhofaza etiladigan tabiiy hududlar qanday turlarga bo'linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat qo'riqxonalar, boshqa turlar nazarda tutilmagan",
+     "Qo'riqxona, milliy bog', tabiiy yodgorlik, buyurtmaxona",
+     "Faqat milliy bog'lar va shahar parklari",
+     "Faqat shahar parklari, xiyobonlar va dam olish zonalari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: MTHM (maxsus muhofaza etiladigan tabiiy hududlar) — qo'riqxona, milliy bog', tabiiy yodgorlik, buyurtmaxona turlari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2456,
+   "type": "single",
+   "stem": "O‘zbekiston Parij iqlim shartnomasini qachon ratifikatsiya qilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2019-yil",
+     "2021-yil",
+     "2017-yil",
+     "2015-yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Parij shartnomasi 2015-yilda qabul qilingan, O‘zbekiston 2017-yilda ratifikatsiya qilgan. BMT iqlim o‘zgarishi (UNFCCC) va biologik xilma-xillik konvensiyalariga esa 1995-yilda qo‘shilgan.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2459,
+   "type": "matching",
+   "stem": "4-5: Ekologik javobgarlik",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ma'muriy javobgarlik",
+     "Jinoiy javobgarlik",
+     "Fuqarolik javobgarligi",
+     "Ixtisoslashtirilgan ekologik sud"
+    ],
+    "right": [
+     "Jarima va faoliyatni to'xtatish",
+     "Maxsus toifadagi ishlar",
+     "Katta zarar yoki qasddagi ifloslantirish",
+     "Ekologik zararni qoplash"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   "explanation": "Ekologik huquqbuzarlik uchun javobgarlik turlari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2642,
+   "type": "single",
+   "stem": "Arol dengizi muammosi qaysi ekologik muammoga misol bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Havo ifloslanishi — sanoat chiqindilari misoli",
+     "Tuproq eroziyasi — shamol ta'sirida yer yemirilishi",
+     "Suv havzasining qurishi — ekologik halokatga yaqin misol",
+     "O'rmonlar yo'q qilinishi — daraxt kesish natijasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Arol dengizining qurishishi — dunyodagi eng yirik ekologik halokatlardan biri, O'zbekistonning dolzarb muammosi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2699,
+   "type": "single",
+   "stem": "Ekologik ekspertiza nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Korxonaning moliyaviy auditini va soliq hisobotini tekshirish",
+     "Yangi qurilish yoki loyihaning atrof-muhitga ta'sirini baholash",
+     "Faqat daryo va ko'l suvlari sifatini laboratoriyada tekshirish",
+     "Loyihaning moliyaviy samaradorligini hisob-kitob qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: ekologik ekspertiza — loyiha tabiatga ta'sirini oldindan baholash va ruxsat berish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2715,
+   "type": "single",
+   "stem": "Qonunning asosiy maqsadi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat suv resurslarini tejash va sug‘orish tizimini tartibga solish, boshqa tabiiy obyektlar maxsus qonunlar bilan himoyalanadi",
+     "Faqat sanoat korxonalari faoliyatini tartibga solish va ularning chiqindilari uchun soliq stavkalarini belgilash",
+     "Faqat o‘rmonlarni saqlash va ko‘paytirish, daraxt kesishni taqiqlash, boshqa tabiiy resurslardan foydalanish erkin",
+     "Atrof-tabiiy muhitni muhofaza qilish, biologik xilma-xillik va landshaftlarni saqlash, ekologik xavfsizlikni ta’minlash"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2743,
+   "type": "single",
+   "stem": "Ekologik jinoyat uchun jinoiy javobgarlik qachon qo'llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har qanday kichik qoidabuzarlikda, zarar miqdoridan qat'i nazar darhol",
+     "Katta miqdorda zarar, qo'riqxonalarda ov, nadir turlar yo'q qilinsa",
+     "Har qanday holda, hatto zarar yetkazilmagan bo'lsa ham jinoiy javobgarlik",
+     "Faqat davlat korxonalari uchun, xususiy shaxslar faqat ma'muriy javobgar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: ekologik jinoyatlar — katta miqdorda ifloslanish, qo'riqxona buzilishi, nadir turlar yo'q qilinishi — jinoiy javobgarlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2757,
+   "type": "single",
+   "stem": "Davlat ekologik ekspertizasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ekologik huquqbuzarlik uchun jarima miqdorini hisoblash",
+     "Tabiatni ilmiy o‘rganish va tabiiy resurslarni ro‘yxatga olish",
+     "Loyihalarning ekologik talablarga muvofiqligini tekshirish",
+     "Havo va suv ifloslanishini laboratoriyada o‘lchash"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "17-modda.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2987,
+   "type": "fill_blank",
+   "stem": "Tabiatga ta'sir qiluvchi loyihalar amalga oshirilishidan oldin ___ o'tkazilishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "sud ko'rishi",
+     "ekologik ekspertiza",
+     "davlat auditi",
+     "fuqarolar yig'ilishi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: barcha ekologik ta'sir ko'rsatadigan loyihalar uchun ekologik ekspertiza majburiy.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2991,
+   "type": "matching",
+   "stem": "Tabiiy resurs va boshqaruv organini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Suv resurslari",
+     "O'rmon resurslari",
+     "Yer resurslari",
+     "Umumiy ekologik nazorat"
+    ],
+    "right": [
+     "Yer resurslari va kadastr agentligi",
+     "Suv xo'jaligi vazirligi",
+     "O'rmon xo'jaligi agentligi",
+     "Ekologiya va atrof-muhit qo'mitasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "Har bir tabiiy resurs uchun alohida boshqaruv organi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 10,
+   "type": "single",
+   "stem": "Farmonda qonunlarni tushunarli tarzda tarqatish uchun qanday til ishlatilishi ko'rsatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat yuridik atamalar tili",
+     "Sodda, hammaga tushunarli til",
+     "Faqat rasmiy-idoraviy til",
+     "Faqat xorijiy tillardagi matn"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: qonunlar va huquqiy ma'lumotlar sodda, fuqarolar tushunadigan tilda tarqatilishi lozim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 77,
+   "type": "single",
+   "stem": "Konsepsiyada nechta asosiy yo'nalish belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 ta",
+     "4 ta",
+     "5 ta",
+     "6 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konsepsiya III bobi: 5 ta asosiy yo'nalish belgilangan — oila, mahalla, ta'lim, OAV va boshqalar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 171,
+   "type": "single",
+   "stem": "PF-5618 farmoni davlat huquqiy siyosatining qaysi tarkibiy qismi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Iqtisodiy siyosat",
+     "Huquqiy-ta'lim siyosati",
+     "Harbiy siyosat",
+     "Diplomatik siyosat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618 huquqiy-ta'lim siyosatining muhim hujjati sifatida qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 238,
+   "type": "matching",
+   "stem": "Farmonnning tarkibiy qismini va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Asosiy matn — 19 band",
+     "1-ilova — Konsepsiya",
+     "2-ilova — Yo'l xaritasi",
+     "So'nggi tahriri — PF-107"
+    ],
+    "right": [
+     "2023-yil 3-iyul",
+     "Tadbirlar rejasi va muddatlar",
+     "Maqsad, vazifalar va yo'nalishlar",
+     "Vazirlik va idoralar uchun topshiriqlar"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "PF-5618: asosiy hujjat va 2 ta ilovadan iborat yaxlit tizim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 258,
+   "type": "single",
+   "stem": "Farmonda huquqiy savodxonlik va huquqiy madaniyat bir xilmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, bir xil — ikkalasi ham faqat huquqiy bilimni bildiradi",
+     "Yo'q, savodxonlik bilim, madaniyat esa xulq-atvorda namoyon bo'ladi",
+     "Faqat atama farqi, mazmunan esa ikkalasi bir xil tushuncha",
+     "Faqat darajasi farq qiladi — madaniyat savodxonlikning quyi bosqichi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: huquqiy savodxonlik — qonunni bilish; huquqiy madaniyat — bilimni kundalik hayotda qo'llash va hurmat qilish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 296,
+   "type": "single",
+   "stem": "'Huquq ustuvorligi' deganda nima tushuniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kuchli kishilar qoidasi ustuvor",
+     "Qonun hammaga teng tatbiq etilishi",
+     "Faqat davlat organlari qonunga bo'ysunishi",
+     "Sudning barcha masalada ustuvorligi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Huquq ustuvorligi (rule of law) — qonun hammaga, shu jumladan davlat organlariga ham teng va adolatli tatbiq etilishi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 324,
+   "type": "matching",
+   "stem": "Konsepsiya yo'nalishi va maqsadini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "1-yo'nalish",
+     "2-yo'nalish",
+     "3-yo'nalish",
+     "5-yo'nalish"
+    ],
+    "right": [
+     "Ta'lim muassasalarida huquqiy savodxonlik",
+     "OAV va internet orqali targ'ibot",
+     "Oilada huquqiy tarbiya",
+     "Mahalla institutining roli"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "PF-5618 Konsepsiyasida 5 ta yo'nalish — har biri jamiyatning alohida qatlamiga mo'ljallangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 327,
+   "type": "single",
+   "stem": "Farmonda huquq ustuvorligi prinsipi nima degan ma'noni anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonun hamma narsadan ustun",
+     "Davlat hokimiyati ustuvor",
+     "Diniy qoidalar ustuvor",
+     "Faqat milliy qonunlar ustuvor"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PF-5618: 'huquq ustuvorligi' — davlat, fuqaro va tashkilotlar qonun oldida teng, qonundan hech kim ustun emas.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 332,
+   "type": "single",
+   "stem": "PF-5618 farmoni qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2018-yil 1-yanvar",
+     "2019-yil 9-yanvar",
+     "2020-yil 15-fevral",
+     "2017-yil 10-aprel"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618 — 'Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to'g'risida' farmoni 2019-yil 9-yanvarda qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 336,
+   "type": "single",
+   "stem": "Farmonda qonunchilikni soddalashtirish nima uchun zarur?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organlari hisobot tayyorlashiga qulay bo'lishi uchun",
+     "Fuqarolar qonunlarni oson tushunishi va rioya qilishi uchun",
+     "Faqat tadbirkorlar soliq hisobotini oson topshirishi uchun",
+     "Faqat huquqshunoslar qonunlarni tez topa olishi uchun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: qonunlar sodda va tushunarli bo'lsa, fuqarolar ularni yaxshiroq tushunib rioya qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 342,
+   "type": "fill_blank",
+   "stem": "Farmonda OAV asosiy roli — huquqiy bilimlarni ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ommalashtirish",
+     "yashirish",
+     "siyosiylashtirish",
+     "cheklash"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PF-5618: OAV huquqiy bilimlarni keng jamoatchilikka ommalashtirishga ko'maklashadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 392,
+   "type": "fill_blank",
+   "stem": "PF-5618 farmoni Prezident ___ tomonidan imzolangan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I. Karimov",
+     "Sh. Mirziyoyev",
+     "N. Nazarov",
+     "A. Rahimov"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618 O'zbekiston Respublikasi Prezidenti Sh. Mirziyoyev tomonidan 2019-yil 9-yanvarda imzolangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 406,
+   "type": "single",
+   "stem": "Farmonda Xalq ta'limi vazirligi qaysi vazifani bajarishi belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonunlar loyihasini tayyorlash va ekspertiza",
+     "Maktablarda huquq ta'limini tashkil qilish",
+     "Advokatlarni tayyorlash va malakasini oshirish",
+     "OAVdagi huquqiy materiallarni nazorat qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: Xalq ta'limi vazirligi umumta'lim maktablarida huquqiy tarbiya va bilim berishni tashkil etishi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 419,
+   "type": "single",
+   "stem": "«Huquqiy axborot kuni» qayerda va qanday davriylikda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sudlarda · har chorakda — sudyalar fuqarolarni pullik qabul qiladi",
+     "Mahallalarda · har oy — advokat, notarius va yuridik xodimlar bepul maslahat beradi",
+     "Vazirliklarda · yiliga bir marta — faqat davlat xizmatchilari uchun o‘tkaziladi",
+     "Maktablarda · har hafta — o‘qituvchilar o‘quvchilarga huquq darslari o‘tadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Farmon topshirig‘i.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 495,
+   "type": "single",
+   "stem": "Farmonga nechta ilova biriktirilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 ta — Konsepsiya, Yo‘l xaritasi, Nizom",
+     "1 ta — faqat Konsepsiya, xaritasiz",
+     "4 ta — Konsepsiya, Dastur, Nizom, Reja",
+     "2 ta — Konsepsiya va Yo‘l xaritasi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Konsepsiya — strategiya, Yo‘l xaritasi — aniq tadbirlar.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 499,
+   "type": "single",
+   "stem": "Advice.uz axborot tizimi qachon ishga tushirilgan va uni kim yaratgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2021-yil · Ombudsman",
+     "2019-yil 1-iyul · Adliya vazirligi",
+     "2020-yil · Vazirlar Mahkamasi",
+     "2018-yil · Oliy sud"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Farmon topshirig‘i.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 3,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 505,
+   "type": "single",
+   "stem": "Nogironligi bo‘lgan shaxslar uchun huquqiy axborot qanday formatlarda tayyorlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Format belgilanmagan — oddiy matn, maxsus moslashtirishsiz",
+     "Faqat video formatda, imo-ishora tiliga tarjimasiz",
+     "Brayl shrifti, kattalashtirilgan harflar va audio versiyalar",
+     "Faqat oddiy bosma matn va rasmiy saytdagi PDF versiya"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Keyinchalik PF-26 (2021) bilan kengaytirilgan.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 3,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 574,
+   "type": "single",
+   "stem": "Farmonda yoshlarga huquqiy tarbiyada qaysi metod asosiy hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jazo va qo'rqitish orqali qonunga bo'ysundirish metodi",
+     "Bilim, ko'nikma va munosabat shakllantirish (ta'lim-tarbiya metodi)",
+     "Faqat ommaviy namoyishlar va tadbirlar o'tkazish metodi",
+     "Faqat internet orqali masofaviy ma'lumot tarqatish metodi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: yoshlarga huquqiy tarbiyada bilim berish, ko'nikma shakllantirish va ijobiy munosabat tarbiyalash asosiy yo'l.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 622,
+   "type": "fill_blank",
+   "stem": "Farmonda belgilangan asosiy mas'ul organ — ___ vazirligi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Moliya",
+     "Adliya",
+     "Mudofaa",
+     "Tashqi ishlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: Adliya vazirligi huquqiy tarbiyani muvofiqlashtiruvchi asosiy organ.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 729,
+   "type": "single",
+   "stem": "Farmonda ijro intizomini mustahkamlash nima degani?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qoida buzganlarni jazolash va ishdan bo'shatish",
+     "Qonun va qarorlarga amal qilishni ta'minlash",
+     "Faqat harbiy xizmatchilar uchun harbiy intizom",
+     "Faqat xodimlarning ish vaqtini nazorat qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: ijro intizomi — qonun, farmon va qarorlarga aniq va o'z vaqtida amal qilish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 781,
+   "type": "single",
+   "stem": "Farmonda huquqiy ko'mak markazlari (yuridic aid centers) qanday rol o'ynaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat badavlat fuqarolarga pullik huquqiy xizmat ko'rsatadi",
+     "Fuqarolarga bepul yoki arzon huquqiy maslahat beradi",
+     "Faqat katta kompaniyalarga korporativ maslahat beradi",
+     "Faqat jinoyat ishlari bo'yicha sudda himoya qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: fuqarolarga arzon yoki bepul huquqiy yordam ko'rsatish — farmonda ko'zda tutilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 800,
+   "type": "single",
+   "stem": "Farmonda asosiy g'oya qanday ifodalangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kuchli iqtisodiyot — mamlakat taraqqiyoti kafolati",
+     "Yuksak huquqiy madaniyat — mamlakat taraqqiyoti kafolati",
+     "Bilimli yoshlar — mamlakat kuchi va taraqqiyoti",
+     "Demokratik jamiyat — mamlakat kelajagining asosi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618 asosiy g'oyasi: 'Yuksak huquqiy madaniyat — mamlakat taraqqiyoti kafolati'.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 823,
+   "type": "matching",
+   "stem": "Farmondagi tarkibiy qism va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Asosiy matn",
+     "1-ilova",
+     "2-ilova",
+     "Nazorat mexanizmi"
+    ],
+    "right": [
+     "Konsepsiya (yo'l xaritasi)",
+     "Adliya vazirligi monitoring olib boradi",
+     "Maqsad, vazifalar, yo'nalishlar",
+     "Amalga oshirish rejasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     3,
+     1
+    ]
+   },
+   "explanation": "PF-5618: farmon va uning ilovaları tizimli amal qilishni ta'minlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 825,
+   "type": "single",
+   "stem": "Farmonda Internet va ijtimoiy tarmoqlarning huquqiy savodxonlikdagi roli qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Zararli manba sifatida baholangan, huquqiy ma'lumot tarqatish taqiqlanadi",
+     "Huquqiy ma'lumotlarni tarqatishda kuchli vosita sifatida tan olingan",
+     "Faqat yoshlar uchun vosita, boshqa aholi guruhlari uchun qo'llanmaydi",
+     "Nazorat qilinmaydigan va farmonda umuman ko'rib chiqilmagan manba"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: Internet va ijtimoiy tarmoqlar huquqiy ma'lumotlarni keng tarqatishning zamonaviy vositasi sifatida tan olingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 880,
+   "type": "single",
+   "stem": "Farmonda huquqiy madaniyatni yuksaltirishda qaysi vazirlik asosiy mas'ul sifatida belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ichki ishlar vazirligi",
+     "Adliya vazirligi",
+     "Ta'lim vazirligi",
+     "Bosh prokuratura"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: Adliya vazirligi huquqiy ong va madaniyatni yuksaltirishning asosiy koordinatorisidir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 966,
+   "type": "fill_blank",
+   "stem": "Konsepsiyaning 2-ilovasi — ___ bo'lib, amalga oshirish muddatlarini ko'rsatadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ustav",
+     "Yo'l xaritasi",
+     "Nizom",
+     "Byudjet"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618 ikki ilovadan iborat: 1-ilova — Konsepsiya, 2-ilova — Yo'l xaritasi (tadbirlar rejasi).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1076,
+   "type": "fill_blank",
+   "stem": "Farmonda asosiy maqsad — fuqarolarning huquqiy ___ va madaniyatini yuksaltirish.",
+   "context": null,
+   "payload": {
+    "options": [
+     "savodxonligi",
+     "iqtisodiy bilimi",
+     "siyosiy ongini",
+     "harbiy bilimi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PF-5618: farmoning asosiy maqsadi — huquqiy savodxonlik va madaniyatni yuksaltirish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1110,
+   "type": "single",
+   "stem": "Konsepsiyaning 1-yo'nalishi nimaga bag'ishlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ta'lim muassasalarida huquqiy ta'limga",
+     "Mahalla institutida huquqiy targ'ibotga",
+     "Oilada huquqiy tarbiya va madaniyatga",
+     "OAV rolini kuchaytirish va media savodxonlikka"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konsepsiya 1-yo'nalish: oilada huquqiy tarbiya va madaniyatni yuksaltirish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1121,
+   "type": "single",
+   "stem": "Milliy huquqiy internet portali sifatida qaysi resurs ishlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Lex.uz — barcha normativ-huquqiy hujjatlarning rasmiy bazasi",
+     "My.gov.uz — davlat xizmatlari ko‘rsatish yagona portali",
+     "Gov.uz — hukumat portali, normativ hujjatlar rasmiy bazasi",
+     "Advice.uz — bepul yuridik maslahatlar beruvchi davlat portali"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Lex.uz ishlari 2020-yil 1-yanvarga qadar yakunlanishi belgilangan edi.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1126,
+   "type": "single",
+   "stem": "Farmonda qaysi muassasa huquqiy bilimlarni tarqatishda asosiy platforma hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat internet saytlar va ijtimoiy tarmoqlar",
+     "Mahalla, ta'lim muassasalari, OAV birgalikda",
+     "Faqat banklar va moliya muassasalari",
+     "Faqat harbiy tuzilmalar va huquqni muhofaza organlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: mahalla, ta'lim tizimi va OAV birgalikda huquqiy bilimlar tarqatish platformasi sifatida ko'rsatilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1149,
+   "type": "single",
+   "stem": "Mahalla institutining huquqiy madaniyatdagi roli qaysi yo'nalishda yoritilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1-yo'nalish",
+     "2-yo'nalish",
+     "3-yo'nalish",
+     "4-yo'nalish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konsepsiya 2-yo'nalish: mahalla institutining roli — fuqarolarga huquqiy yordam va tarbiya berish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1212,
+   "type": "fill_blank",
+   "stem": "Farmonda belgilangan maqsadga ko'ra huquqiy madaniyatni yuksaltirish uchun ___ tizimi tashkil qilinishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "yagona monitoring",
+     "ko'p bosqichli ta'lim",
+     "erkin mahkama",
+     "milliy markaz"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PF-5618: huquqiy ong va madaniyatni yuksaltirishning yagona monitoring tizimini tashkil qilish vazifasi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1233,
+   "type": "single",
+   "stem": "PF-5618 farmoni qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2017",
+     "2018",
+     "2019",
+     "2020"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618 farmoni 2018-yilda qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1288,
+   "type": "fill_blank",
+   "stem": "Farmondagi huquqiy madaniyat — bilimni ___ qo'llash demakdir.",
+   "context": null,
+   "payload": {
+    "options": [
+     "kundalik hayotda",
+     "faqat sudda",
+     "faqat ishda",
+     "faqat boshqalarga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PF-5618: huquqiy madaniyat — huquqiy bilimlarni kundalik hayotda amalda qo'llash.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1315,
+   "type": "single",
+   "stem": "PF-5618 farmoni qaysi vakolatli organ nazorati ostida amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi",
+     "Adliya vazirligi",
+     "Oliy sud",
+     "Prokuratura"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: Adliya vazirligi huquqiy tarbiya tadbirlarini muvofiqlashtiruvchi asosiy mas'ul organ.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1380,
+   "type": "single",
+   "stem": "Pro bono nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Lotincha «sud xarajati» — yutqazgan taraf tomonidan to‘lanadigan sud va advokat xarajatlari",
+     "Lotincha «haq evaziga» — advokatlar tomonidan shartnoma asosida ko‘rsatiladigan pullik yuridik xizmat",
+     "Lotincha «davlat foydasiga» — sudga murojaat qilishda undiriladigan davlat boji turi",
+     "Lotincha «jamoat manfaati uchun» — muhtoj fuqarolarga advokatlar tomonidan beriladigan bepul yuridik yordam"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Farmonda pro bono amaliyotini rivojlantirish nazarda tutilgan.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1413,
+   "type": "single",
+   "stem": "PF-5618 farmoni qachon qabul qilingan va nima haqida?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2018-yil 5-oktabr · sud-huquq tizimini isloh qilish va sudlar mustaqilligi",
+     "2019-yil 9-yanvar · jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish",
+     "2021-yil 30-iyun · yoshlar siyosatini takomillashtirish chora-tadbirlari",
+     "2020-yil 29-aprel · ta’lim tizimini isloh qilish va rivojlantirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618, 2019-yil 9-yanvar.",
+   "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1435,
+   "type": "single",
+   "stem": "Farmonda huquqiy tarbiyada natijani o'lchash uchun nima qo'llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat yakuniy imtihon natijasi",
+     "Monitoring va baholash tizimi",
+     "Faqat anonim anketa so'rovi",
+     "Faqat yillik hisobot topshirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: monitoring va baholash tizimi amalga oshirish samaradorligini o'lchaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1447,
+   "type": "single",
+   "stem": "Farmonda tadbirkorlar uchun huquqiy savodxonlikni kim oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat soliq organlari va bojxona xizmati",
+     "Adliya vazirligi, savdo-sanoat palatalari",
+     "Faqat prokuratura va sud organlari",
+     "Faqat moliya organlari va tijorat banklari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PF-5618: tadbirkorlar uchun Adliya vazirligi va Savdo-sanoat palatalari birgalikda ishchi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  },
+  {
+   "id": 1468,
+   "type": "single",
+   "stem": "Farmonda ta'lim muassasalari qaysi yo'nalishda yoritilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1-yo'nalish",
+     "2-yo'nalish",
+     "3-yo'nalish",
+     "5-yo'nalish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konsepsiya 3-yo'nalish: ta'lim muassasalarida huquqiy savodxonlikni yuksaltirish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": false
+  }
+ ]
+}

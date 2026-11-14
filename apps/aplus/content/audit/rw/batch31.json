@@ -1,0 +1,1271 @@
+{
+ "batch": 31,
+ "questions": [
+  {
+   "id": 753,
+   "type": "matching",
+   "stem": "Asar turi va himoya xususiyatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Roman, she'r",
+     "Kompyuter dasturi",
+     "Qonun matni",
+     "Tarjima"
+    ],
+    "right": [
+     "Adabiy asar sifatida himoyalanadi",
+     "Mualliflik huquqidan ozod",
+     "Hosila asar — alohida himoyalanadi",
+     "Adabiy asar — to'liq himoyalanadi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "Qonun turli turdagi asarlarga farqli yondashadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 891,
+   "type": "single",
+   "stem": "Mualliflik huquqi qancha muddat davomida amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 yil",
+     "50 yil",
+     "Muallif hayoti davomida + 70 yil",
+     "Muallif hayoti davomida + 50 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: mualliflik huquqi muallif hayoti davomida va vafotidan keyin 70 yil davomida amal qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 909,
+   "type": "single",
+   "stem": "Mualliflik huquqining nomulkiy (shaxsiy) huquqlari kimga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nashriyotga — nashr shartnomasi asosida o'tadi",
+     "Faqat muallifning o'ziga — begonalashtirib bo'lmaydi",
+     "Davlatga — asar ro'yxatdan o'tkazilgach o'tadi",
+     "Xaridorga — asar nusxasi bilan birga o'tadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: nomulkiy huquqlar — mualliflikni tan olish, asarning daxlsizligi — faqat muallifga tegishli,譲 etib bo'lmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 920,
+   "type": "single",
+   "stem": "Mualliflik huquqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tovar belgisini ro‘yxatdan o‘tkazish huquqi",
+     "Ijodiy asarni yaratgan muallifning huquqi",
+     "Ixtironi ro‘yxatdan o‘tkazgan shaxs huquqi",
+     "Patent egasining ixtirodan foydalanish huquqi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi — yaratilgan adabiy, badiiy, ilmiy asarlar mualliflarining manfaatlarini himoya qiladigan huquq tarmog'i.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 934,
+   "type": "single",
+   "stem": "Xizmat asariga bo‘lgan huquqlar qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxsiy nomulkiy huquqlar muallifga, mulkiy huquqlar ish beruvchiga",
+     "Barcha huquqlar — shaxsiy nomulkiy va mulkiy — faqat muallifga tegishli",
+     "Barcha huquqlar ish beruvchi va muallif o‘rtasida teng taqsimlanadi",
+     "Shaxsiy nomulkiy va mulkiy huquqlarning barchasi ish beruvchiga o‘tadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "34-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 34-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 976,
+   "type": "single",
+   "stem": "O‘zbekiston Jahon intellektual mulk tashkilotiga (JIMT) qachon a’zo bo‘lgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996-yil",
+     "1991-yil",
+     "2006-yil",
+     "1993-yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O‘zbekiston 1991-yilda JIMT ga, 1993-yilda Parij konvensiyasiga, 1996-yilda Bern konvensiyasiga qo‘shilgan.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 998,
+   "type": "single",
+   "stem": "Mualliflik (ism-sharifga) huquqining muddati qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "70 yil",
+     "50 yil",
+     "Muallif hayoti davomida",
+     "Muddatsiz — mangu himoyalanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "35-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 35-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1004,
+   "type": "single",
+   "stem": "Kollektiv asar (bir nechta muallif birgalikda yaratgan) mualliflik huquqi qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat birinchi muallifga, qolganlar hammuallif emas",
+     "Barcha mualliflarga teng yoki kelishuv asosida",
+     "Faqat nashriyotga, mualliflar kelishuvidan qat’i nazar",
+     "Faqat oxirgi muallifga yoki asarni yakunlagan shaxsga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: kollektiv asarda barcha mualliflar teng hissa qo'shuvchi deb hisoblanadi, agar boshqacha kelishilmagan bo'lsa.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1102,
+   "type": "single",
+   "stem": "Mualliflik huquqini buzganlik uchun qanday javobgarlik qo'llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma'muriy — jarima va musodara",
+     "Ma'muriy, fuqarolik va jinoiy javobgarlik",
+     "Faqat fuqarolik — zararni qoplash",
+     "Faqat ogohlantiruv, jarima va tovonsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: buzilishga qarab ma'muriy (jarima), fuqarolik (zarar qoplash) va jinoiy (maxsus holatlarda) javobgarlik qo'llaniladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1128,
+   "type": "single",
+   "stem": "© belgisi (mualliflik huquqi belgisi) nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Asarning davlat reyestrida ro‘yxatdan o‘tganini",
+     "Asarga patent olingani va patent raqamini",
+     "Mualliflik huquqi borligini ogohlantiruvchi belgi",
+     "Faqat tijorat maqsadidagi asarlar belgisi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "© belgisi mualliflik huquqi borligini bildiradi. Muallif nomi va birinchi nashr yili bilan birgalikda ishlatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1145,
+   "type": "single",
+   "stem": "Mualliflik prezumpsiyasi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Asarda muallif sifatida ko‘rsatilgan shaxs, boshqacha isbotlanmasa, muallif hisoblanishini",
+     "Davlat, boshqacha isbotlanmasa, barcha nashr qilingan asarlarning muallifi hisoblanishini",
+     "Nashriyot, boshqacha isbotlanmasa, u chop etgan asarning muallifi hisoblanishini",
+     "Asarni birinchi bo‘lib ro‘yxatdan o‘tkazgan har qanday shaxs muallif deb tan olinishini"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1182,
+   "type": "single",
+   "stem": "Rasmiy davlat hujjatlari (qonunlar, buyruqlar, standartlar) mualliflik huquqi bilan himoyalanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, ular ham mualliflik huquqi bilan himoyalanadi",
+     "Yo'q, ular ochiq foydalanishga mo'ljallangan",
+     "Faqat chop etilgan rasmiy versiyasi himoyalanadi",
+     "Faqat xalqaro shartnomalar himoyalanadi, qonunlar emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: rasmiy davlat hujjatlari (qonunlar, qarorlar, sud aktlari) mualliflik huquqi bilan himoyalanmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1248,
+   "type": "single",
+   "stem": "Mualliflik huquqini buzganlik uchun qanday javobgarlik turlari qo‘llanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Intizomiy, fuqaroviy-huquqiy, ma’muriy yoki jinoiy",
+     "Faqat fuqaroviy-huquqiy — zararni qoplash va tovon",
+     "Faqat ma’muriy — jarima va kontrafaktni musodara qilish",
+     "Faqat jinoiy — ozodlikdan mahrum qilish yoki jarima"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "61-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 61-modda",
+   "difficulty": 3,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1308,
+   "type": "single",
+   "stem": "Mualliflik huquqi nimaga tatbiq etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nomga",
+     "Mavzuga",
+     "G‘oya va konsepsiyalarga",
+     "Faqat asarning ifoda shakliga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "5-modda: g‘oyalar, usullar, konsepsiyalar mualliflik huquqi bilan himoyalanmaydi.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1432,
+   "type": "single",
+   "stem": "Asar muallifi vafot etgandan keyin mualliflik huquqlari kimga o'tadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlatga",
+     "Nashriyotga",
+     "Varislariga (meros orqali)",
+     "Hech kimga, tugatiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: muallif vafotidan so'ng mulkiy mualliflik huquqlari varislariga meros sifatida o'tadi va 70 yil amal qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1463,
+   "type": "matching",
+   "stem": "Mualliflik huquqi turi va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Shaxsiy huquqlar",
+     "Mulkiy huquqlar",
+     "Turdosh huquqlar",
+     "Umumiy mulk (public domain)"
+    ],
+    "right": [
+     "Ko'paytirish, tarqatish, namoyish — boshqaga berish mumkin",
+     "70 yil o'tgandan keyin erkin foydalanish",
+     "Ijrochi, fonogramma, efir tashkilotlari",
+     "Mualliflik, daxlsizlik, oshkor qilish — boshqaga berib bo'lmaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     2,
+     1
+    ]
+   },
+   "explanation": "Mualliflik huquqi tizimi — shaxsiy, mulkiy va turdosh huquqlardan iborat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1547,
+   "type": "single",
+   "stem": "FK X bo'limi (1031–1110-moddalar) nimani tartibga soladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mulk huquqini (egalik va foydalanish)",
+     "Intellektual mulkni (mualliflik va sanoat mulki)",
+     "Shartnomalarni (umumiy va alohida turlari)",
+     "Vorislikni (qonun va vasiyat bo‘yicha)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "FK X bo'lim: intellektual mulk — mualliflik huquqi va sanoat mulki (patent, tovar belgisi) ni tartibga soladi. Mualliflik qonuni FK bilan birgalikda qo'llaniladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1564,
+   "type": "single",
+   "stem": "Mualliflik huquqining ikkita asosiy kategoriyasi qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxsiy va tijorat (savdo) huquqlari",
+     "Mulkiy va nomulkiy (shaxsiy) huquqlar",
+     "Davlat va xususiy (fuqarolik) huquqlar",
+     "Mahalliy va xalqaro (chegaraviy) huquqlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: nomulkiy huquqlar (mualliflik, daxlsizlik) — doimiy; mulkiy huquqlar (ko'paytirish, tarqatish) — muddatli.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1568,
+   "type": "single",
+   "stem": "Mualliflik huquqida 'xususiy foydalanish' istisnosı nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umuman yo‘q — shaxsiy maqsadda ham nusxa olish har doim taqiqlangan",
+     "Shaxsiy foydalanish uchun asardan nusxa olish tijorat maqsadlarsiz ruxsat",
+     "Faqat muallifning rasmiy yozma ruxsati bilan, tijorat maqsadida ham",
+     "Faqat ta’lim muassasalari uchun, jismoniy shaxslarga ruxsat berilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: shaxsiy foydalanish uchun nusxa olish (tijorat maqsadlarsiz) ruxsat etiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1603,
+   "type": "single",
+   "stem": "Turdosh huquqlar kimga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat mualliflarga, ijrochi va efir tashkilotlariga emas",
+     "Ijrochilar, fonogramma ishlab chiqaruvchilar va efir tashkilotlariga",
+     "Faqat nashriyotlarga va kitob tarqatuvchi tashkilotlarga",
+     "Faqat kinostudiyalarga va film prokati tashkilotlariga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: turdosh huquqlar — ijrochilar (aktyorlar, musiqachilar), fonogramma ishlab chiqaruvchilar va efir tashkilotlari (radio, TV).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1609,
+   "type": "single",
+   "stem": "Mualliflik huquqi paydo bo'lishi uchun nima talab qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat ro'yxatidan o'tish — ro'yxatsiz huquq paydo bo'lmaydi",
+     "Notarial tasdiqlash — asar notariusda tasdiqlanishi shart",
+     "Hech narsa — asar yaratilishi bilan avtomatik paydo bo'ladi",
+     "Patent olish — intellektual mulk agentligidan patent kerak"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: mualliflik huquqi asarning yaratilishi bilan avtomatik ravishda paydo bo'ladi — hech qanday ro'yxatga olish talab etilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1704,
+   "type": "single",
+   "stem": "Muallif vafot etgandan keyin mualliflik huquqlari kimga o'tadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlatga",
+     "Qonuniy merosxo'rlariga (70 yil davomida)",
+     "Nashriyotga",
+     "Hech kimga — ijtimoiy mulk bo'ladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: vafotdan keyin 70 yil davomida mulkiy huquqlar merosxo'rlarga o'tadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1718,
+   "type": "single",
+   "stem": "Turdosh huquqlar muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "25 yil",
+     "70 yil",
+     "Muddatsiz",
+     "50 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "54-modda: birinchi marta amalga oshirilgan kundan keyingi 1-yanvardan boshlab 50 yil.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 54-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1763,
+   "type": "single",
+   "stem": "Xizmat asarining (ish beruvchi topshirig'i bilan yaratilgan asar) mulkiy huquqlari kimga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat muallifga, shartnomada nima yozilganidan qat'i nazar",
+     "Qonun yoki shartnomada ko'rsatilmasa — ish beruvchiga",
+     "Davlatga — xizmat asari davlat mulki hisoblanadi",
+     "Teng taqsimlanadi — muallif va ish beruvchi o'rtasida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: xizmat asarining mulkiy huquqlari shartnomaga ko'ra ish beruvchiga o'tishi mumkin; nomulkiy huquqlar — hali ham muallifda.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1853,
+   "type": "single",
+   "stem": "Mualliflik huquqida 'droit de suite' (rivojlanib boruvchi huquq) nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Patent turi — ixtiro muallifining keyingi foydalanishdan haq olishi",
+     "San'at asarlarini keyingi savdolaridan muallif ulushi olishi huquqi",
+     "Litsenziya turi — asardan foydalanish huquqini boshqaga berish",
+     "Turdosh huquq turi — ijrochining har bir efirdan haq olish huquqi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: 'droit de suite' — rassomlar va bastakorlar asarlarining keyingi sotuvlaridan royalti olish huquqi (ba'zi qonunchiliklarda).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1910,
+   "type": "single",
+   "stem": "© belgisi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Patent ro'yxatdan o'tkazilgan",
+     "Mualliflik huquqi bildiruvchi belgi",
+     "Tovar belgisi",
+     "Patentlangan ixtiro"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "© (Copyright) belgisi — asarda mualliflik huquqi borligini bildiruvchi xalqaro belgi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2002,
+   "type": "single",
+   "stem": "Mualliflik huquqi qancha muddat amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 yil",
+     "50 yil",
+     "Muallif hayoti + 70 yil",
+     "Faqat muallif hayotida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Mualliflik huquqi qonuni: muallif hayoti davomida va vafotidan keyin 70 yil (vorislar uchun).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2066,
+   "type": "single",
+   "stem": "© belgisi qanday elementlardan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Aylana ichidagi ©, muallif ismi-sharifi va birinchi chop etilgan yil",
+     "Aylana ichidagi ©, davlat nomi va asar ro‘yxatdan o‘tgan yil",
+     "Faqat aylana ichidagi © belgisi, muallif va yil ko‘rsatilmaydi",
+     "©, nashriyot nomi, tiraj va asar sotuvga chiqarilgan narx"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "11-modda. Fonogramma uchun esa (P) belgisi ishlatiladi.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2097,
+   "type": "case",
+   "stem": "Bu qanday baholanadi?",
+   "context": "Blogger mashhur qo‘shiqchining yangi albomini o‘z kanalida to‘liq joylab qo‘ydi va reklama orqali daromad oldi. Muallif roziligi olinmagan.",
+   "payload": {
+    "options": [
+     "Qonuniy iqtibos keltirish — muallif ruxsati va haq to‘lash talab qilinmaydi, javobgarlik yo‘q",
+     "Erkin foydalanish — shaxsiy maqsadda nusxalash sifatida ruxsat etiladi, javobgarlik kelmaydi",
+     "Ijtimoiy mulk — asar mualliflik huquqi muddati tugagan deb baholanadi, har kim foydalana oladi",
+     "Mualliflik huquqi buzilishi — nusxalar kontrafakt, javobgarlik intizomiydan jinoiygacha bo‘lishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "26-moddadagi iqtibos istisnosi to‘liq asarni tijorat maqsadida joylashtirishni qamramaydi.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 61 va 66-moddalar",
+   "difficulty": 3,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2188,
+   "type": "matching",
+   "stem": "Huquq buzilishi va javobgarlikni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Fuqarolik javobgarlik",
+     "Ma'muriy javobgarlik",
+     "Jinoiy javobgarlik",
+     "Profilaktik chora"
+    ],
+    "right": [
+     "Suddan oldin huquqbuzarlikni to'xtatish",
+     "Zarar va yo'qotilgan daromadni undirib olish",
+     "Jarima va noqonuniy nusxalarni musodara",
+     "Katta miqdordagi zarar uchun hapis"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "Mualliflik huquqini buzish uchun turli darajadagi javobgarlik mavjud.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2192,
+   "type": "fill_blank",
+   "stem": "Rasmiy davlat hujjatlari (qonunlar, qarorlar) mualliflik huquqi bilan ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "himoyalanmaydi",
+     "himoyalanadi",
+     "faqat ma'muriy",
+     "arxivda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Mualliflik huquqi: rasmiy hujjatlar ochiq foydalanishga mo'ljallangan — himoyalanmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2230,
+   "type": "single",
+   "stem": "Mualliflik huquqida 'sitata keltirish' qanday tartibda ruxsat etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ruxsat yo'q — har qanday sitata muallif ruxsatisiz taqiqlanadi",
+     "Manba ko'rsatilgan holda, qisqa va maqsadga muvofiq sitata keltirish ruxsat",
+     "Faqat ta'lim muassasasida, manba ko'rsatish talab qilinmaydi",
+     "Faqat nashriyotning yozma ruxsati bilan, hajmi cheklanmagan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: tanqid, sharhlar, ilmiy maqolalar uchun manba ko'rsatilgan holda sitata keltirish ruxsat etiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2237,
+   "type": "matching",
+   "stem": "Tushuncha va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Muallif",
+     "Fonogramma",
+     "Plagiatorlik",
+     "Litsenziya shartnomasi"
+    ],
+    "right": [
+     "Mualliflik huquqini vaqtincha foydalanishga berish",
+     "Asarni yaratgan shaxs",
+     "Boshqa muallif asarini o'ziniki deb ko'rsatish",
+     "Ovoz yozuvi (CD, mp3, vinyl)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   "explanation": "Mualliflik huquqidagi asosiy terminlar va ularning mazmuni.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2266,
+   "type": "single",
+   "stem": "Mualliflik huquqining qaysi qismi meros bo‘yicha o‘tadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Barchasi — mulkiy va shaxsiy nomulkiy huquqlar to‘liq o‘tadi",
+     "Hech biri — muallif vafotidan so‘ng huquqlar davlatga o‘tadi",
+     "Faqat mulkiy huquqlar — shaxsiy nomulkiy huquqlar o‘tmaydi",
+     "Faqat nomulkiy huquqlar — mulkiy huquqlar merosga o‘tmaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "36-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2279,
+   "type": "matching",
+   "stem": "Muddat va uning obyektini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "70 yil",
+     "50 yil",
+     "Muddatsiz",
+     "30–15 000 BHM"
+    ],
+    "right": [
+     "Turdosh huquqlar va taxallusli asar",
+     "Sud belgilaydigan kompensatsiya doirasi",
+     "Mualliflik huquqining mulkiy qismi (vafotdan keyin)",
+     "Mualliflik (ism-sharifga) huquqi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     3,
+     1
+    ]
+   },
+   "explanation": "35, 54 va 65-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2339,
+   "type": "single",
+   "stem": "Mualliflik huquqining shaxsiy (nomulkiy) huquqlari kimga tegishli bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nashriyotga — shartnoma bilan",
+     "Davlatga — ro'yxatdan so'ng",
+     "Muallifning o'ziga va berilmaydi",
+     "Varislariga — meros sifatida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: mualliflik shaxsiy huquqlari (mualliflik nomi, asarning daxlsizligi) faqat muallifga tegishli va boshqaga berib bo'lmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2400,
+   "type": "fill_blank",
+   "stem": "Mualliflik huquqi asar ___ bilan avtomatik paydo bo'ladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ro'yxatdan o'tishi",
+     "yaratilishi",
+     "nashr qilinishi",
+     "sotilishi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: mualliflik huquqi asarning yaratilishi onidan boshlab avtomatik ravishda paydo bo'ladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2462,
+   "type": "single",
+   "stem": "Mualliflik huquqida litsenziya shartnomasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Asarga mulk huquqini to‘liq sotish shartnomasi",
+     "Asardan foydalanishga ruxsat berish shartnomasi",
+     "Asarni patent reyestriga kiritish to‘g‘risidagi hujjat",
+     "Asarni cheklovsiz ko‘paytirish uchun davlat ruxsati"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: litsenziya — muallif boshqa shaxsga asardan belgilangan maqsad, muddat va shartlarda foydalanish huquqini beradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2469,
+   "type": "single",
+   "stem": "Mualliflik huquqi qaysi asarlarga qo'llanilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Romanlar, she’rlar va boshqa adabiy asarlar",
+     "Rasmiy davlat hujjatlari, qonunlar, standartlar",
+     "Musiqiy asarlar, qo‘shiqlar va fonogrammalar",
+     "Dasturiy ta’minot va ma’lumotlar bazalari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: qonunlar, standartlar, sud qarorlari va boshqa rasmiy hujjatlar mualliflik huquqi bilan himoyalanmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2474,
+   "type": "single",
+   "stem": "Turdosh huquqlar kimga tegishli bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat mualliflarga, ijrochilar va efir tashkilotlariga emas",
+     "Ijrochilar, fonogramma ishlab chiqaruvchilar va efir tashkilotlariga",
+     "Faqat nashriyotlarga va fonogramma tarqatuvchilariga",
+     "Faqat davlatga va davlat teleradiokompaniyalariga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: turdosh huquqlar — ijrochi, fonogramma (ovozli yozuv) ishlab chiqaruvchi va efir (radio, TV) tashkilotlariga tegishli.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2630,
+   "type": "matching",
+   "stem": "Mualliflik huquqi tushunchasi va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Plagiatorlik",
+     "Litsenziya",
+     "Fair use (adolatli foydalanish)",
+     "Public domain"
+    ],
+    "right": [
+     "Ta'lim, tanqid uchun cheklangan foydalanish",
+     "Boshqa muallifning asarini o'ziniki deb taqdim etish",
+     "Asardan foydalanishga ruxsat beruvchi shartnoma",
+     "Mualliflik huquqi muddati o'tgan asar"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "Mualliflik huquqi: asosiy tushunchalar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2730,
+   "type": "single",
+   "stem": "Mualliflik huquqiga oid nizolar qayerda hal qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat arbitrajda",
+     "Sudda (fuqarolik sudi)",
+     "Faqat prokuraturada",
+     "Faqat WIPO da"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: nizolar iqtisodiy sud yoki umumiy sudda hal qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2811,
+   "type": "single",
+   "stem": "Asar muallifi ola biladigan mulkiy huquqlar nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat nashr qilish, tarqatish va tarjima emas",
+     "Ko'paytirish, tarqatish, namoyish etish, tarjima, adaptatsiya",
+     "Faqat tarjima qilish, ko'paytirish va namoyish emas",
+     "Faqat sotish va asar nusxalarini hadya qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: mulkiy huquqlar — ko'paytirish, tarqatish, ommaviy namoyish, efirga uzatish, tarjima, adaptatsiya va boshqalar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2812,
+   "type": "single",
+   "stem": "Xizmat asari (employer's work) mualliflik huquqi kimga tegishli bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muallifga",
+     "Ish beruvchiga",
+     "Ikkalasiga teng",
+     "Davlatga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonun: xizmat asarining mualliflik huquqi muallifga tegishli, lekin iqtisodiy huquqlar (foydalanish) ish beruvchiga o'tishi mumkin — shartnomaga qarab.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2842,
+   "type": "fill_blank",
+   "stem": "Turdosh huquqlar uchta sub'ektga tegishli: ijrochi, fonogramma ishlab chiqaruvchi va ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "mualliflar jamiyati",
+     "efir tashkiloti",
+     "nashriyot",
+     "tarjimon"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: turdosh huquqlar sub'ektlari — ijrochi, fonogramma ishlab chiqaruvchi va efir/kabel tashkilotlari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2845,
+   "type": "single",
+   "stem": "Kompyuter dasturi mualliflik huquqi bilan himoyalanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q",
+     "Ha, adabiy asar sifatida himoyalanadi",
+     "Faqat patent orqali",
+     "Faqat davlat ro'yxatidan o'tsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: kompyuter dasturlari adabiy asar sifatida mualliflik huquqi himoyasiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2870,
+   "type": "single",
+   "stem": "Mualliflik huquqini buzgan shaxsdan zarar undirishda isbotlash yuki kimda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muallifda",
+     "Buzuvchida",
+     "Ikkalasida teng",
+     "Davlatda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: zarar undirishda muallifning huquqi va buzilishini muallif isbotlaydi; buzuvchi aybsizligini isbotlashi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2953,
+   "type": "single",
+   "stem": "Mualliflik huquqini buzganlik qanday javobgarlikka olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ogohlantirishga, jarima yoki tovonsiz",
+     "Fuqarolik, ma'muriy yoki jinoiy javobgarlikka",
+     "Faqat jarima to'lashga, zarar qoplanmaydi",
+     "Hech qanday javobgarlik yo'q — faqat nizo"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: mualliflik huquqini buzish fuqarolik (zarar undirib olish), ma'muriy (jarima) yoki jinoiy (hapis) javobgarlikni keltirib chiqaradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2960,
+   "type": "single",
+   "stem": "O'zbekistonda tovar belgisini ro'yxatdan o'tkazish kimning vakolati?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliq qo‘mitasi qoshidagi davlat reyestri boshqarmasi",
+     "Adliya vazirligi qoshidagi intellektual mulk agentligi",
+     "Bosh prokuratura qoshidagi iqtisodiy nazorat departamenti",
+     "Savdo vazirligi qoshidagi tovarlarni sertifikatlash markazi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'zbekistonda intellektual mulk, shu jumladan tovar belgilarini ro'yxatdan o'tkazish intellektual mulk agentligi tomonidan amalga oshiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2994,
+   "type": "fill_blank",
+   "stem": "Mualliflik huquqi muallif hayoti va vafotidan keyin ___ yil amal qiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "100",
+     "70",
+     "25",
+     "50"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "70 yil.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 35-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

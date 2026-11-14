@@ -1,0 +1,1261 @@
+{
+ "batch": 28,
+ "questions": [
+  {
+   "id": 1378,
+   "type": "fill_blank",
+   "stem": "Yangi Mehnat kodeksi ___ -yildan kuchga kirdi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2023",
+     "2022",
+     "2024",
+     "2020"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK O'RQ-798: 2023-yil 30-aprildan kuchga kirdi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1465,
+   "type": "single",
+   "stem": "MK bo'yicha sinov muddati necha oygacha bo'lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "3 oy",
+     "6 oy",
+     "12 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 83-modda: sinov muddati 3 oydan oshmasligi kerak; ba'zi lavozimlarda 6 oygacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1509,
+   "type": "single",
+   "stem": "Xodimni ishdan bo'shatish uchun asossiz bo'lmagan holatlarda necha kun oldin ogohlantirish kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kun",
+     "14 kun",
+     "1 oy",
+     "2 oy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: qisqartirish yoki likvidatsiya sababi bilan bo'shatilganda xodim kamida 1 oy (30 kun) oldin ogohlantiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1610,
+   "type": "single",
+   "stem": "Mehnat shartnomasini tuzish uchun umumiy yosh chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 yosh",
+     "18 yosh",
+     "14 yosh",
+     "16 yosh"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-modda: umumiy qoida — 16 yosh; yengil ish uchun 15 yosh; ota-ona roziligi bilan ma’rifiy va ijodiy faoliyatda 14 yoshdan.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1651,
+   "type": "matching",
+   "stem": "Ishdan bo'shatish asosi va tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Xodim ixtiyori",
+     "Qisqartirish/likvidatsiya",
+     "Intizom buzilishi",
+     "Sinov davri o'tmasligi"
+    ],
+    "right": [
+     "1 oy oldin ogohlantirish + kompensatsiya",
+     "14 kun oldin yozma ogohlantirish",
+     "Tushuntirish so'rash + hujjat rasmiylashtiruv",
+     "Sinov tugashiga 3 kun oldin ogohlantirish"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   "explanation": "Ishdan bo'shatish turli asoslar bilan bo'ladi, har birining o'z tartibi bor.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1672,
+   "type": "single",
+   "stem": "MK bo'yicha tungi ish vaqti soat nechi — nechi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "22:00 — 06:00",
+     "20:00 — 08:00",
+     "23:00 — 05:00",
+     "21:00 — 07:00"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK: tungi ish vaqti soat 22:00 dan 06:00 gacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1692,
+   "type": "matching",
+   "stem": "Toifa va uning haftalik ish vaqtini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Umumiy qoida",
+     "16–18 yosh",
+     "15–16 yosh",
+     "5 kunlik ish haftasida kunlik norma"
+    ],
+    "right": [
+     "24 soat",
+     "8 soat",
+     "40 soat",
+     "36 soat"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "166-modda.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1741,
+   "type": "fill_blank",
+   "stem": "Mehnat kodeksida xodim ___ yoshdan mehnat shartnomasini mustaqil tuzishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "14",
+     "18",
+     "15"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK: 16 yoshdan to'liq mehnat shartnomasi tuziladi; 15 yoshda ota-ona ruxsati bilan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1779,
+   "type": "fill_blank",
+   "stem": "Tungi vaqt soat ___ dan 06:00 gacha hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "21:00",
+     "20:00",
+     "23:00",
+     "22:00"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "22:00.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 182-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1804,
+   "type": "single",
+   "stem": "MK bo'yicha qaysi ta'til pullik hisoblanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Asosiy yillik ta'til (xodimning mehnat staji uchun)",
+     "Homiladorlik va tug'ish ta'tili (ijtimoiy sug'urtadan)",
+     "O'quv ta'tili (ish beruvchi tomonidan belgilanmagan)",
+     "Kasallik varaqasi (vaqtincha mehnatga layoqatsizlik)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: o'z tashabbusi bilan olingan o'quv ta'tili hamma hollarda pullik emas; ish beruvchi bilan kelishish kerak.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1805,
+   "type": "single",
+   "stem": "Kechqurun (tunda) ish vaqtining tarifi kunduzgi tarifdan qancha foiz yuqori bo'lishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10%",
+     "20%",
+     "50%",
+     "2 baravar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: tunda ishlash (22:00 dan 06:00 gacha) uchun to'lov kunduzgi stavkadan kamida 20% yuqori bo'lishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1841,
+   "type": "case",
+   "stem": "Qanday buzilishlar bor?",
+   "context": "17 yoshli xodim haftasiga 40 soat ishlamoqda va uni tungi smenaga ham chiqarishmoqda.",
+   "payload": {
+    "options": [
+     "Faqat ish vaqti buzilgan: 16–18 yosh uchun norma 40 soat, tungi ish mumkin",
+     "Buzilish yo‘q: 16–18 yosh uchun 42 soat va tungi ishga ruxsat beriladi",
+     "Ikki buzilish: 16–18 yosh uchun norma 36 soat va tungi ish taqiqlangan",
+     "Faqat tungi ish buzilgan: ish vaqti normasi 16–18 yosh uchun 48 soat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "166-modda qisqartirilgan ish vaqtini, 336-modda esa tungi ish taqiqini belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 166 va 336-moddalar",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1889,
+   "type": "single",
+   "stem": "Haftalik normal ish vaqti qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "48 soat",
+     "40 soat",
+     "41 soat",
+     "36 soat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "166-modda: 40 soat; 5 kunlik ish haftasida kuniga 8 soat.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 166-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1892,
+   "type": "single",
+   "stem": "Qaysi xodim toifalari uchun kechasi ishlash taqiqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Barcha xodimlar, kasbidan qat'i nazar",
+     "Faqat erkaklar va 60 yoshdan oshganlar",
+     "18 yoshgacha o'smirlar va homilador ayollar",
+     "Faqat pensionerlar va nogironligi borlar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: 18 yoshgacha bo'lganlar va homilador ayollar tunda (22:00–06:00) ishlashi taqiqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1904,
+   "type": "single",
+   "stem": "Mehnat kodeksiga ko'ra, homilador ayolni ishdan bo'shatish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, har doim — ish beruvchi xohishiga ko'ra, asos ko'rsatmasdan",
+     "Faqat korxona tugatilganda yoki ayolning xohishiga ko'ra",
+     "Ha, agar u bir marta ish joyiga kelmasa, ogohlantirishsiz",
+     "Faqat sud ruxsati bilan, ish beruvchi tashabbusi bo'yicha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: homilador ayollar va 3 yoshgacha bolasi bor onalar maxsus himoyaga ega — faqat korxona tugatilganda yoki o'zi xohlasa ishdan bo'shatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1914,
+   "type": "fill_blank",
+   "stem": "MK bo'yicha asosiy yillik ta'til kamida ___ kalendar kun.",
+   "context": null,
+   "payload": {
+    "options": [
+     "21",
+     "15",
+     "18",
+     "28"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK 147-modda: asosiy yillik mehnat ta'tili kamida 21 KALENDAR KUN.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1999,
+   "type": "single",
+   "stem": "Teng ishga teng haq prinsipi qaysi moddada mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "225-modda",
+     "214-modda",
+     "3-modda",
+     "265-modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "214-modda: erkak va ayolning teng ish uchun ish haqi tengligi kafolatlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2011,
+   "type": "single",
+   "stem": "Bayram va dam olish kunidagi ish qanday to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qo‘shimcha to‘lovsiz, dam olish kuni ham berilmaydi",
+     "Ikki baravar yoki qo‘shimcha dam olish kuni berish yo‘li bilan",
+     "Oddiy tartibda, ish haqi odatdagi stavkada to‘lanadi",
+     "1,5 baravar miqdorda, qo‘shimcha dam olish kunisiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "225-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 225-modda",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2024,
+   "type": "fill_blank",
+   "stem": "Xodim mehnat shartnomasini o'z ixtiyori bilan bekor qilish uchun kamida ___ kun oldin ogohlantiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "14",
+     "30",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: xodimning ixtiyoriy bo'shatish uchun ogohlantiruv muddati — 14 kun (2 hafta).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2042,
+   "type": "fill_blank",
+   "stem": "Intizom jazolari 3 tur: ogohlantiruv, hayfsan va ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "pul jazosi",
+     "ishdan bo'shatish",
+     "ta'tilni bekor qilish",
+     "lavozimdan tushirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: uch turdagi intizom jazosi — ogohlantiruv (eng yengil), hayfsan (o'rta), ishdan bo'shatish (eng og'ir).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2078,
+   "type": "fill_blank",
+   "stem": "Ish beruvchi xodimni ishdan bo'shatishdan ___ kun oldin ogohlantirishi shart (ommaviy qisqartirish).",
+   "context": null,
+   "payload": {
+    "options": [
+     "60",
+     "14",
+     "30",
+     "7"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK: ommaviy qisqartirish bo'lganda 60 kun oldin kasaba uyushmasi va xodimlarga xabar beriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2089,
+   "type": "single",
+   "stem": "Mehnat kodeksi qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2020-yil",
+     "2022-yil 27-sentabr",
+     "2023-yil 30-aprel",
+     "2019-yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Yangi Mehnat kodeksi (O'RQ-798) 2022-yil 27-sentabrda qabul qilinib, 2023-yil 30-aprildan kuchga kirdi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2129,
+   "type": "fill_blank",
+   "stem": "Umumiy mehnat haftasi ___ soatdan oshmasligi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "36",
+     "40",
+     "44",
+     "48"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: umumiy mehnat haftasi — 40 soat. Zararli sharoitlarda — 36 soat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2142,
+   "type": "single",
+   "stem": "MK bo'yicha kasaba uyushmasining asosiy vazifasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliq tekshiruvi va korxonalar hisobotini nazorat qilish",
+     "Xodimlar huquq va manfaatlarini himoya qilish",
+     "Ish beruvchilarga majburiy ko‘rsatmalar va buyruqlar berish",
+     "Davlat boshqaruvi va vazirliklar faoliyatini boshqarish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK va Kasaba uyushmalari qonuni: kasaba uyushmasi xodimlar manfaatlarini himoya qiladi, kollektiv shartnoma tuzadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2203,
+   "type": "single",
+   "stem": "Mehnat muhofazasi bo'yicha xodimning asosiy huquqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ish haqi olish, mehnat sharoitini talab qilmaslik",
+     "Xavfsiz va sog'lom mehnat sharoitiga ega bo'lish",
+     "Faqat yillik ta'til olish, xavfsizlik ish beruvchi ixtiyorida",
+     "Faqat kasaba uyushmasiga kirish va a'zolik badali to'lash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: xodimning mehnat muhofazasi huquqi — xavfsiz ish joyi, himoya vositalari va zarurli ko'rsatmalarni olish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2235,
+   "type": "single",
+   "stem": "Mehnat shartnomasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ish beruvchi tasdiqlagan lavozim tavsifi",
+     "Ish beruvchi va xodim o‘rtasidagi og‘zaki kelishuv",
+     "Ish beruvchining ishga qabul qilish buyrug‘i",
+     "Ish beruvchi va xodim o‘rtasidagi yozma kelishuv"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "63-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 63-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2240,
+   "type": "single",
+   "stem": "Tungi vaqt qaysi soatlar oralig‘i hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "22:00–06:00",
+     "00:00–06:00",
+     "23:00–05:00",
+     "20:00–06:00"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "182-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 182-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2344,
+   "type": "single",
+   "stem": "Xodim o‘z arizasi bilan ishdan ketishda necha kun oldin ogohlantiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kun (1 hafta)",
+     "1 oy (30 kun)",
+     "3 kun (72 soat)",
+     "2 hafta (14 kun)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "117-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 117-modda",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2360,
+   "type": "single",
+   "stem": "Mehnat kodeksiga ko'ra, ish beruvchi xodimga nima berishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ish joyi, mehnat sharoiti va ish haqi xodim o'zi hal qiladi",
+     "Ish joyi, xavfsiz mehnat sharoiti, o'z vaqtida ish haqi",
+     "Faqat ish haqi, xavfsizlik va ish joyi xodim hisobidan ta'minlanadi",
+     "Faqat ish sharoiti, ish haqi muddati ish beruvchi ixtiyorida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: ish beruvchining asosiy majburiyatlariga ish joyi, xavfsiz sharoit va o'z vaqtida to'liq ish haqi kiradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2403,
+   "type": "single",
+   "stem": "Xodimning moddiy javobgarligi qanday turlarga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Cheklangan (o‘rtacha oylik ish haqidan oshmaydigan) va to‘liq javobgarlik",
+     "Faqat cheklangan (o‘rtacha oylik ish haqidan oshmaydigan), to‘liq javobgarlik yo‘q",
+     "Javobgarlik yo‘q — xodim yetkazgan zarar uchun doim ish beruvchi javob beradi",
+     "Faqat to‘liq (yetkazilgan zararning butun miqdori), cheklangan javobgarlik yo‘q"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "294-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 294-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2404,
+   "type": "single",
+   "stem": "Voyaga yetmaganlar uchun qanday ishlar taqiqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Og‘ir va zararli ishlar",
+     "Tungi ishlar",
+     "Qo‘shimcha (ortiqcha) ishlar",
+     "Dam olish va bayram kunlaridagi ishlar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "336-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 336-modda",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2426,
+   "type": "single",
+   "stem": "Sinovdan o'tish muddati (ispytatelnyy srok) maksimal necha oy?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "2 oy",
+     "3 oy",
+     "6 oy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: sinovdan o'tish muddati odatda 3 oydan oshmasligi kerak. Rahbar lavozimlari uchun 6 oyga uzaytirish mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2476,
+   "type": "single",
+   "stem": "Ish beruvchi xodimni intizom jazosiga tortishdan oldin nima qilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa — darhol buyruq chiqarish",
+     "Prokuraturaga yozma xabar berish",
+     "Xodimdan yozma tushuntirish so'rash",
+     "Sudga murojaat qilib ruxsat olish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: intizom jazosi qo'lashdan oldin ish beruvchi albatta xodimdan yozma tushuntirish so'rashi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2489,
+   "type": "single",
+   "stem": "Qaysi holda xodimning ish haqi kamaytirilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ish beruvchi xohlaganda, xodim roziligisiz",
+     "Faqat xodim yozma roziligida va qonun asosida",
+     "Har doim, ish beruvchi buyrug‘i asosida",
+     "Hech qachon, hatto xodim rozi bo‘lsa ham"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: ish haqini kamaytirish faqat xodim roziligida yoki qonunda ko'rsatilgan asoslarda mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2517,
+   "type": "fill_blank",
+   "stem": "Yangi Mehnat kodeksi ___ yildan kuchga kirgan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2022",
+     "2023",
+     "2021",
+     "2024"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Yangi Mehnat kodeksi 2022-yilda qabul qilingan, ammo 2023-yil 30-aprildan kuchga kirgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2519,
+   "type": "single",
+   "stem": "Sinov muddati qancha belgilanadi va kimga qo‘llanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 oygacha; voyaga yetmaganlar va homilador ayollarga belgilanmaydi",
+     "1 oygacha; barcha xodimlarga, jumladan voyaga yetmaganlarga ham",
+     "6 oygacha; homilador ayollarga ham istisnosiz belgilanadi",
+     "3 oygacha; barchaga, voyaga yetmaganlar va homiladorlarga ham"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "83-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 83-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2523,
+   "type": "single",
+   "stem": "Xodim dam olish kunida ishlasa nima to'lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Odatdagi ish haqi, qo‘shimcha dam olish kuni berilmaydi",
+     "Ikki barobar ish haqi yoki keyingi ish kunida dam olish",
+     "Uch barobar ish haqi va qo‘shimcha ravishda dam olish kuni",
+     "Hech qanday qo‘shimcha yo‘q — dam olish kuni ish vaqtiga kiradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: dam olish va bayram kunlarida ish ikki barobar haq yoki qo'shimcha dam olish kuni bilan qoplanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2550,
+   "type": "single",
+   "stem": "Tungi ish haqining kunduzgi ishga nisbatan ortiqcha to'lovi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10%",
+     "20%",
+     "50%",
+     "100%"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: tungi ish kunduzgi ish haqiga nisbatan kamida 20% ortiq to'lanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2562,
+   "type": "single",
+   "stem": "Ayollar uchun qanday ishlar taqiqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Og‘ir ishlar",
+     "Zararli mehnat sharoitidagi ishlar",
+     "Yer osti ishlari",
+     "Har qanday tungi ish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "357-modda uch guruhni taqiqlaydi; tungi ish umumiy taqiq emas.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 357-modda",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2579,
+   "type": "single",
+   "stem": "Xodim kasallik varaqasida bo'lsa ish haqi to'lanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q",
+     "Ha, davlat ijtimoiy sug'urta fondidan",
+     "Ha, faqat ish beruvchidan",
+     "Faqat birinchi 3 kun ish beruvchidan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ijtimoiy sug'urta: vaqtinchalik mehnat qobiliyatini yo'qotish nafaqasi davlat ijtimoiy sug'urta fondi tomonidan to'lanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2606,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "Ish beruvchi 17 yoshli xodimni ikki oylik sinov muddati bilan ishga qabul qildi.",
+   "payload": {
+    "options": [
+     "Ha — muddat 2 oydan oshmagani uchun sinov qonuniy hisoblanadi",
+     "Yo‘q — voyaga yetmaganlarga sinov muddati belgilanmaydi",
+     "Yo‘q — faqat sinov muddati 1 oy bo‘lishi kerak edi, 2 oy emas",
+     "Ha — ota-ona roziligi bilan voyaga yetmaganga sinov belgilanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "83-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 83-modda",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2608,
+   "type": "single",
+   "stem": "Asosiy yillik mehnat ta’tili eng kami qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30 kalendar kun",
+     "21 kalendar kun",
+     "15 kalendar kun",
+     "12 kalendar kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "198-modda: eng kami 21 kalendar kun; voyaga yetmaganlar uchun 30 kun.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 198-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2640,
+   "type": "single",
+   "stem": "Mehnat shartnomasi muddatli bo'lishi uchun maksimal muddat qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "3 yil",
+     "5 yil",
+     "Cheklanmagan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: muddatli mehnat shartnomasi 5 yilgacha tuzilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2641,
+   "type": "single",
+   "stem": "Mehnat straji (ish staji) nima uchun muhim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat nafaqa uchun, ta'til muddatiga ta'sir qilmaydi",
+     "Ta'til muddati, nafaqa, ba'zi imtiyozlar uchun",
+     "Faqat mukofot olish uchun, ta'til va nafaqaga emas",
+     "Ahamiyati yo'q — hech qanday huquqqa ta'sir qilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: mehnat staji ta'til muddati, pensiya, nafaqa va bir qator imtiyozlarni belgilashda asosiy ko'rsatkich.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2654,
+   "type": "single",
+   "stem": "Xotin-qizlar, homilador va bolali onalarning mehnat huquqlari qaysi moddalar bilan himoyalangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umuman himoyalanmaydi — umumiy qoidalar tatbiq etiladi",
+     "Alohida moddalar bilan — qo'shimcha kafolatlar beriladi",
+     "Faqat Konstitutsiya orqali — kodeksda alohida modda yo'q",
+     "Faqat ijtimoiy sug'urta qonuni orqali — kodeksda kafolat yo'q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK: homilador ayollar, 3 yoshgacha bolali onalar va boshqa toifalar uchun qo'shimcha mehnat kafolatlari (ta'til, ishdan bo'shatish cheklovi va h.k.) belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2675,
+   "type": "single",
+   "stem": "16 yoshli xodim haftada necha soatdan ko'p ishlay olmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 soat",
+     "30 soat",
+     "36 soat",
+     "40 soat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: 16-18 yoshli xodimlar uchun qisqartirilgan ish vaqti — haftada 36 soatgacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2677,
+   "type": "single",
+   "stem": "Tungi ish uchun qo‘shimcha haq qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oddiy stavkaning 25 %",
+     "Ikki baravar",
+     "Qo‘shimcha to‘lov yo‘q",
+     "Oddiy stavkaning kamida 50 %"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "225-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 225-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2780,
+   "type": "single",
+   "stem": "Mehnat shartnomasi og'zaki tuzilishi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, har doim",
+     "Faqat qisqa muddatli",
+     "Yo'q, majburiy ravishda yozma shaklda",
+     "Faqat davlat tashkilotlarida yozma"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK 74-modda: mehnat shartnomasi yozma shaklda ikki nusxada tuziladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2803,
+   "type": "matching",
+   "stem": "Mehnat vaqti va ish kuni muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Oddiy ish kuni",
+     "Qisqarilgan ish kuni",
+     "16-18 yosh",
+     "14-16 yosh"
+    ],
+    "right": [
+     "7 soatdan ko'p bo'lmagan ish kuni",
+     "7 soat (zararli sharoit, 36 soatlik hafta)",
+     "4 soatdan ko'p bo'lmagan ish kuni",
+     "8 soat (40 soatlik hafta)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Mehnat kodeksi turli toifalar uchun ish vaqtini alohida tartibga soladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2849,
+   "type": "matching",
+   "stem": "Mehnat nizo turi va hal etish yo'lini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Individual nizo",
+     "Jamoaviy nizo",
+     "Ish haqi nizo",
+     "Xavfsizlik nizo"
+    ],
+    "right": [
+     "Mehnat organlari nazorati va sud",
+     "Xodim va ish beruvchi o'rtasida — sudga murojaat",
+     "Mehnat muhofazasi inspeksiyasi",
+     "Kasaba uyushmasi va ish beruvchi — hakamlik"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     0,
+     2
+    ]
+   },
+   "explanation": "Mehnat nizolari turi va hal qilish organlari Mehnat kodeksida aniq belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  }
+ ]
+}

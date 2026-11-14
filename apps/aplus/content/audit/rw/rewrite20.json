@@ -1,0 +1,1356 @@
+{
+ "batch": 20,
+ "items": [
+  {
+   "id": 2408,
+   "action": "rewrite",
+   "reason": "Ta’rif savoli bahsli edi va izohda modda xato (27 emas, 28-modda — emansipatsiya). Raqamlangan fikrlar turiga o‘tkazildi, manba qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 28-moddasi) Voyaga yetmagan shaxsni to‘la muomalaga layoqatli deb e’lon qilish (emansipatsiya) to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Mehnat shartnomasi bo‘yicha ishlayotgan o‘n olti yoshga to‘lgan shaxs to‘la muomalaga layoqatli deb e’lon qilinishi mumkin.",
+      "2) Ota-onaning roziligi bo‘lsa, emansipatsiya vasiylik va homiylik organining qarori bilan amalga oshiriladi.",
+      "3) Ota-onaning roziligi bo‘lmasa, emansipatsiya notarial tasdiqlangan ariza asosida amalga oshiriladi.",
+      "4) Ota-ona emansipatsiya qilingan voyaga yetmagan yetkazgan zarar uchun u bilan birga javobgar bo‘ladi.",
+      "5) Ota-onasining roziligi bilan tadbirkorlik faoliyati bilan shug‘ullanayotgan o‘n olti yoshli shaxs ham emansipatsiya qilinishi mumkin."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "FK 28-moddasi: «O‘n olti yoshga to‘lgan voyaga yetmagan shaxs mehnat shartnomasi bo‘yicha ishlayotgan bo‘lsa yoki ota-onasi… roziligiga binoan tadbirkorlik faoliyati bilan shug‘ullanayotgan bo‘lsa, u to‘la muomalaga layoqatli deb e’lon qilinishi mumkin». Emansipatsiya ota-ona roziligi bilan vasiylik va homiylik organining qarori bilan, rozilik bo‘lmasa — sud qarori bilan amalga oshiriladi; demak 1, 2, 5 to‘g‘ri. 3-fikr xato: roziliksiz holatda notarius emas, sud hal qiladi. 4-fikr xato: ota-ona emansipatsiya qilingan voyaga yetmaganning majburiyatlari, jumladan u yetkazgan zarar bo‘yicha javobgar bo‘lmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111181 28-modda: «Вояга етмаган шахсни тўла муомалага лаёқатли деб эълон қилиш (эмансипация) ота-онанинг… розилиги билан васийлик ва ҳомийлик органининг қарорига мувофиқ ёхуд, бундай розилик бўлмаган тақдирда, суднинг қарори билан амалга оширилади.»"
+  },
+  {
+   "id": 2609,
+   "action": "rewrite",
+   "reason": "Umumiy ta’rif savoli, variantlarda javob sezilib turardi. Vorislik mavzusi saqlanib, FK 1113-moddasi (meros tarkibi) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1113-moddasi) Quyidagilardan qaysilari meros tarkibiga KIRMAYDI?",
+    "payload": {
+     "statements": [
+      "1) meros qoldiruvchiga tegishli bo‘lgan va uning o‘limidan keyin bekor bo‘lmaydigan mulkiy huquqlar",
+      "2) hayotga yoki sog‘liqqa yetkazilgan zarar uchun tovon undirish huquqi",
+      "3) meros qoldiruvchining qarz shartnomasidan kelib chiqqan majburiyatlari",
+      "4) aliment majburiyatlari tufayli yuzaga kelgan huquq va majburiyatlar",
+      "5) mehnat va ijtimoiy ta’minot to‘g‘risidagi qonunchilik asosida pensiya va nafaqa olish huquqi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "FK 1113-moddasi: meros tarkibiga meros qoldiruvchiga tegishli bo‘lgan, «uning o‘limidan keyin ham bekor bo‘lmaydigan barcha huquq va majburiyatlar» kiradi; shaxsi bilan chambarchas bog‘liq huquqlar — hayot yoki sog‘liqqa yetkazilgan zarar uchun tovon undirish huquqi, aliment majburiyatlari, pensiya va nafaqa olish huquqi meros tarkibiga kirmaydi. Shuning uchun 2, 4, 5 to‘g‘ri. 1-band (mulkiy huquqlar) va 3-band (qarz shartnomasi bo‘yicha majburiyat) meros tarkibiga kiradi — merosga nafaqat huquqlar, balki majburiyatlar ham o‘tadi. Vorislik vasiyat va qonun bo‘yicha amalga oshiriladi (1112-modda).",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 1113-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1113-modda: «Мерос очилган пайтда мерос қолдирувчига тегишли бўлган, унинг ўлимидан кейин ҳам бекор бўлмайдиган барча ҳуқуқ ва мажбуриятлар мерос таркибига киради.»"
+  },
+  {
+   "id": 2648,
+   "action": "rewrite",
+   "reason": "Oddiy savol, izoh faqat modda raqamidan iborat edi. FK 281-moddasi (garov narsasi yetmay qolganda) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 281-moddasi) Bank “Baraka” MChJga 200 mln so‘m kredit berdi, ta’minot sifatida jamiyatning jihozlari garovga olindi. Qarz qaytarilmagach, garov narsasi kimoshdi savdosida 150 mln so‘mga sotildi. Qonunda ham, shartnomada ham boshqacha qoida yo‘q. Bankning qolgan 50 mln so‘mlik talabi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Bank qolgan summani qarzdorning boshqa mol-mulkidan boshqa kreditorlardan oldin, imtiyozli tartibda oladi",
+      "Bank qolgan summani qarzdorning boshqa mol-mulkidan, imtiyozdan foydalanmagan holda undirishga haqli",
+      "Garov narsasi sotilgach bankning talabi to‘liq qanoatlantirilgan hisoblanadi, qolgan qarz bekor bo‘ladi",
+      "Bank qolgan summani faqat qarzdordan yangi garov talab qilish orqali undirishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "FK 281-moddasi: agar garovga qo‘yilgan mol-mulkni realizatsiya qilishda tushgan summa yetarli bo‘lmasa, garovga oluvchi «yetishmayotgan summani garovga asoslangan imtiyozdan foydalanmagan holda, qarzdorning boshqa mol-mulkidan olish huquqiga ega». Demak, 50 mln so‘m qarzdorning boshqa mol-mulkidan umumiy tartibda undiriladi. Imtiyozli (navbatdan tashqari) qanoatlantirish faqat garov narsasining qiymatiga nisbatan amal qiladi (264-modda), boshqa mol-mulkka emas. Qarz sotuv bilan bekor bo‘lmaydi, yangi garov talab qilish esa qonunda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 281-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111181 281-modda: «…етишмаётган суммани гаровга асосланган имтиёздан фойдаланмаган ҳолда, қарздорнинг бошқа мол-мулкидан олиш ҳуқуқига эга.»"
+  },
+  {
+   "id": 2660,
+   "action": "rewrite",
+   "reason": "Faktni yodlashga oid savol (navbatlar soni) 2822-savol bilan takrorlanardi. FK 1134–1138-moddalari bo‘yicha navbatni aniqlash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1137-moddasi) Anvar vasiyatnoma qoldirmay vafot etdi. Uning bolalari, xotini, ota-onasi, aka-uka va opa-singillari, bobo-buvilari yo‘q. Tirik qarindoshlari: tog‘asi Salim, xolasi Nodira va onasining amakivachchasi Karim. Meros qanday taqsimlanadi?",
+    "payload": {
+     "options": [
+      "Salim, Nodira va Karim uchinchi navbat vorislari sifatida teng ulushlarda oladi",
+      "Salim va Nodira ikkinchi navbat vorislari sifatida teng ulushlarda oladi",
+      "Salim va Nodira uchinchi navbat vorislari sifatida teng ulushlarda oladi",
+      "Vorislar yo‘q deb hisoblanib, meros davlat mulkiga o‘tadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "FK 1137-moddasi: «Meros qoldiruvchining tug‘ishgan amakisi, tog‘asi, ammasi va xolasi teng ulushlarda qonun bo‘yicha uchinchi navbatdagi vorislik huquqiga ega bo‘ladilar». Birinchi va ikkinchi navbat vorislari yo‘qligi sababli (1134-modda) Salim va Nodira chaqiriladi va teng oladi. Karim — oltinchi darajagacha bo‘lgan boshqa qarindosh, ya’ni to‘rtinchi navbat vorisi (1138-modda); u uchinchi navbat vorislari bor ekan, merosga chaqirilmaydi. Tog‘a va xola ikkinchi navbatga kirmaydi (1136-modda — aka-uka, opa-singil, bobo-buvi), meros esa vorislar mavjud bo‘lgani uchun davlatga o‘tmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 1137-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1137-modda: «Мерос қолдирувчининг туғишган амакиси, тоғаси, аммаси ва холаси тенг улушларда қонун бўйича учинчи навбатдаги ворислик ҳуқуқига эга бўладилар.»"
+  },
+  {
+   "id": 2822,
+   "action": "rewrite",
+   "reason": "Modda raqami eskirgan (1146 emas, amaldagi 1135-modda); variantlarda javob ko‘rinib turardi. Raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1135-moddasi) Qonun bo‘yicha birinchi navbatdagi vorislarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) meros qoldiruvchining farzandlikka olingan bolalari",
+      "2) meros qoldiruvchining tug‘ishgan aka-ukalari va opa-singillari",
+      "3) meros qoldiruvchining vafotidan keyin tug‘ilgan bolalari",
+      "4) meros qoldiruvchining eri (xotini) va ota-onasi",
+      "5) meros qoldiruvchining ota va ona tarafdan bobosi va buvisi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "FK 1135-moddasi: «Meros qoldiruvchining bolalari (shu jumladan farzandlikka olingan bolalari), eri (xotini) va ota-onasi (farzandlikka oluvchilar) teng ulushlarda… birinchi navbatdagi vorislik huquqiga ega»; vafotidan keyin tug‘ilgan bolalari ham birinchi navbatga kiradi. Demak 1, 3, 4 to‘g‘ri. Tug‘ishgan aka-uka, opa-singillar (2-band) va ota hamda ona tarafdan bobo-buvilar (5-band) 1136-moddaga ko‘ra ikkinchi navbatdagi vorislardir.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 1135-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 1135-modda: «Мерос қолдирувчининг болалари (шу жумладан фарзандликка олинган болалари), эри (хотини) ва ота-онаси (фарзандликка олувчилар) тенг улушларда қонун бўйича биринчи навбатдаги ворислик ҳуқуқига эга бўладилар.»"
+  },
+  {
+   "id": 2858,
+   "action": "rewrite",
+   "reason": "Modda raqami xato edi (qarz shartnomasi shakli — 732 emas, 733-modda). Kazusga aylantirildi, chalg‘ituvchilar aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 733-moddasi) Aziz do‘sti Sardorga bazaviy hisoblash miqdorining (BHM) 12 baravariga teng pulni qarzga berdi. Hech qanday yozma hujjat, jumladan tilxat ham tuzilmadi. Ushbu qarz shartnomasining shakli to‘g‘risida qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Og‘zaki shakl yetarli, chunki shartnomaning ikkala tarafi ham jismoniy shaxslardir",
+      "Shartnoma notarial tasdiqlanishi shart edi, chunki summa BHMning besh baravaridan ortiq",
+      "Og‘zaki shakl yetarli, chunki yozma shakl BHMning yigirma baravaridan ortiq qarzga talab etiladi",
+      "Shartnoma oddiy yozma shaklda tuzilishi shart edi, chunki summa BHMning o‘n baravaridan ortiq"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "FK 733-moddasi: «Fuqarolar o‘rtasida qarz shartnomasi, agar bu qarzning summasi bazaviy hisoblash miqdorining o‘n baravaridan ortiq bo‘lsa, oddiy yozma shaklda tuzilishi shart». 12 BHM bu chegaradan ortiq, demak oddiy yozma shakl (masalan, tilxat) majburiy edi. Taraflarning jismoniy shaxs ekanligi yozma shakldan ozod qilmaydi; notarial tasdiqlash qarz shartnomasi uchun talab qilinmaydi; «besh» va «yigirma» baravar chegaralari qonunda yo‘q. Yozma shaklga rioya qilmaslik FK 109-moddasida nazarda tutilgan oqibatlarga olib keladi.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 733-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 733-modda: «Фуқаролар ўртасида қарз шартномаси, агар бу қарзнинг суммаси базавий ҳисоблаш миқдорининг ўн бараваридан ортиқ бўлса, оддий ёзма шаклда тузилиши шарт»"
+  },
+  {
+   "id": 2913,
+   "action": "rewrite",
+   "reason": "Modda raqami xato edi (25 emas, 27-modda). Kazus aniqlashtirildi, javob stemdagi so‘z bilan takrorlanmaydigan qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 27-moddasi) 15 yoshli Saidaxon kollejdan oladigan stipendiyasi hisobidan 800 ming so‘mga qo‘l soati sotib oldi. Onasi bitimga oldindan rozilik bermaganini aytib, do‘kondan bitimni haqiqiy emas deb topishni talab qilmoqda. Onaning talabi to‘g‘risida qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Talab asossiz: o‘n to‘rt yoshga to‘lgan shaxs bunday daromadini ota-ona roziligisiz mustaqil tasarruf etadi",
+      "Talab asosli: bunday bitim ota-onaning oldindan berilgan yozma roziligisiz haqiqiy emas",
+      "Talab asosli: bunday bitim uchun vasiylik va homiylik organining ruxsati olinishi kerak edi",
+      "Talab asossiz: o‘n to‘rt yoshga to‘lgan shaxs har qanday bitimni ota-ona roziligisiz tuzadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "FK 27-moddasining ikkinchi qismi: o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan voyaga yetmaganlar ota-onasining roziligisiz «o‘z ish haqi, stipendiyasi va boshqa daromadlarini tasarruf etish»ga haqli. Saidaxon xaridni o‘z stipendiyasi hisobidan qilgani uchun onaning roziligi talab etilmaydi, talab asossiz. Yozma rozilik qoidasi (27-moddaning birinchi qismi) boshqa bitimlarga taalluqli, shuning uchun «har qanday bitimni roziliksiz tuzadi» degan variant ham xato. Vasiylik organining ruxsati bu holatda qonunda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111181 27-modda: «Ўн тўрт ёшдан ўн саккиз ёшгача бўлган вояга етмаганлар ота-оналари, фарзандликка олувчилар ва ҳомийларининг розилигисиз қуйидагиларни мустақил равишда амалга оширишга ҳақли: 1) ўз иш ҳақи, стипендияси ва бошқа даромадларини тасарруф этиш»"
+  },
+  {
+   "id": 45,
+   "action": "rewrite",
+   "reason": "Stem noaniq edi («qaysi sana asosiy»), manba qavsi yo‘q edi. 5-modda mazmuni to‘liq berilib, aniq savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qaysi sana holatiga ko‘ra O‘zbekiston Respublikasida doimiy yashagan, chet davlat fuqarosi bo‘lmagan va O‘zbekiston fuqarosi bo‘lish istagini bildirgan shaxs O‘zbekiston Respublikasining fuqarosi hisoblanadi?",
+    "payload": {
+     "options": [
+      "1991-yil 31-avgust",
+      "1992-yil 28-iyul",
+      "2005-yil 1-yanvar",
+      "1992-yil 8-dekabr"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda «a» bandi: «1992 yil 28 iyul holatiga ko‘ra O‘zbekiston Respublikasida doimiy yashagan, chet davlat fuqarosi bo‘lmagan va O‘zbekiston Respublikasining fuqarosi bo‘lish istagini bildirgan shaxs» fuqaro hisoblanadi. 1991-yil 31-avgust — mustaqillik e’lon qilingan kun, 1992-yil 8-dekabr — Konstitutsiya qabul qilingan kun. 2005-yil 1-yanvar esa 6-moddadagi fuqaroligi bo‘lmagan shaxsni fuqaro deb tan olish sanasidir.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4761984 5-modda: «а) 1992 йил 28 июль ҳолатига кўра Ўзбекистон Республикасида доимий яшаган, чет давлат фуқароси бўлмаган ва Ўзбекистон Республикасининг фуқароси бўлиш истагини билдирган шахс»"
+  },
+  {
+   "id": 52,
+   "action": "rewrite",
+   "reason": "Izohda 14-modda noto‘g‘ri bayon qilingan (ikki xil holat aralashtirilgan). 14-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Tug‘ilganlik bo‘yicha O‘zbekiston Respublikasi fuqaroligini olish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston hududida turgan, ota-onasi noma’lum bola O‘zbekiston fuqarosidir.",
+      "2) Ota-onasidan biri O‘zbekiston fuqarosi, boshqasi chet davlat fuqarosi bo‘lsa, bola fuqarolikni fuqaro bo‘lgan ota-onasi yoki boshqa qonuniy vakilining iltimosnomasiga binoan oladi.",
+      "3) O‘zbekiston hududida tug‘ilgan, ota-onasi fuqaroligi bo‘lmagan shaxslar bo‘lgan bola O‘zbekiston fuqaroligini faqat 18 yoshga to‘lganda oladi.",
+      "4) Ota-onasidan biri O‘zbekiston fuqarosi, boshqasi bedarak yo‘qolgan deb topilgan bo‘lsa, bola tug‘ilgan joyidan qat’i nazar fuqarolikni oladi.",
+      "5) Ota-onasi O‘zbekiston fuqarolari bo‘lsa ham, chet elda tug‘ilgan bola tug‘ilganlik bo‘yicha fuqarolikni olmaydi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda: «O‘zbekiston Respublikasi hududida turgan, ota-onasi noma’lum bo‘lgan bola O‘zbekiston Respublikasi fuqarosidir» (1-fikr). Ota-onadan biri fuqaro, boshqasi chet davlat fuqarosi bo‘lsa, bola fuqarolikni faqat fuqaro bo‘lgan ota-onasi yoki boshqa qonuniy vakilining iltimosnomasiga binoan oladi (2-fikr); boshqasi bedarak yo‘qolgan deb topilgan bo‘lsa — tug‘ilgan joyidan qat’i nazar oladi (4-fikr). 3-fikr xato: O‘zbekistonda tug‘ilgan, ota-onasi fuqaroligi bo‘lmagan bola fuqarolikni tug‘ilganlik bo‘yicha darhol oladi, 18 yoshni kutmaydi. 5-fikr xato: ota-onasi fuqaro bo‘lsa, bola tug‘ilgan joyidan qat’i nazar fuqarolikni oladi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 14-modda: «Ўзбекистон Республикаси ҳудудида турган, ота-онаси номаълум бўлган бола Ўзбекистон Республикаси фуқаросидир.»"
+  },
+  {
+   "id": 128,
+   "action": "rewrite",
+   "reason": "4-modda (yagona fuqarolik) 1160-savol bilan takrorlanardi; variantlar absurd edi. 13-modda (fuqarolikni olish asoslari) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Qonunga ko‘ra, O‘zbekiston Respublikasi fuqaroligini olish asoslarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) tug‘ilganlik bo‘yicha",
+      "2) O‘zbekiston fuqarosi bilan nikohdan o‘tganlik",
+      "3) bola farzandlikka olinganda",
+      "4) fuqarolikka qabul qilish va uni tiklash natijasida",
+      "5) O‘zbekiston hududida o‘n yildan ortiq yashaganlik"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: «O‘zbekiston Respublikasining fuqaroligi quyidagi hollarda olinadi: tug‘ilganlik bo‘yicha; bola farzandlikka olinganda; O‘zbekiston Respublikasining fuqaroligiga qabul qilish va uni tiklash natijasida»; xalqaro shartnomalar va Qonunda nazarda tutilgan boshqa asoslar ham bo‘lishi mumkin. Demak 1, 3, 4 to‘g‘ri. 2-fikr xato: 8-moddaga ko‘ra chet el fuqarosi bilan nikohdan o‘tish fuqarolikni o‘zgartirmaydi. 5-fikr xato: shunchaki o‘n yil yashash asos emas; 6-modda bo‘yicha fuqaroligi bo‘lmagan shaxs kamida o‘n besh yil yashaganda fuqaro deb tan olinadi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 13-modda: «Ўзбекистон Республикасининг фуқаролиги қуйидаги ҳолларда олинади: туғилганлик бўйича; бола фарзандликка олинганда; Ўзбекистон Республикасининг фуқаролигига қабул қилиш ва уни тиклаш натижасида.»"
+  },
+  {
+   "id": 154,
+   "action": "rewrite",
+   "reason": "Modda raqami–mazmun moslashtirishi faqat yodlashga asoslangan va manbasiz edi. 3-modda (asosiy tushunchalar) bo‘yicha atama–ta’rif jadvaliga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunda qo‘llaniladigan tushunchalarni ularning ta’riflari bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "bola",
+      "vatandosh",
+      "fuqaroligi bo‘lmagan shaxs",
+      "chet davlat fuqarosi"
+     ],
+     "right": [
+      "O‘zbekiston fuqaroligiga ega bo‘lmagan, boshqa davlat fuqaroligiga va unga mansubligiga doir dalilga ega bo‘lgan shaxs",
+      "o‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs",
+      "O‘zbekiston hududida doimiy yashab turgan, uning fuqarosi bo‘lmagan va chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs",
+      "O‘zbekiston hududida tug‘ilgan yoki ilgari unda yashagan, uning fuqaroligiga ega bo‘lmagan, O‘zbekistondan tashqarida yashaydigan shaxs"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "3-modda: «bola — o‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs». Vatandosh — O‘zbekiston hududida tug‘ilgan yoki ilgari unda yashagan, fuqaroligiga ega bo‘lmagan va undan tashqarida yashaydigan shaxs (va uning to‘g‘ri tutashgan avlodlari). Fuqaroligi bo‘lmagan shaxs O‘zbekistonda doimiy yashaydi va chet davlat fuqaroligiga mansubligi haqida dalilga ega emas; chet davlat fuqarosida esa aynan shunday dalil bor — ikki ta’rif shu belgisi bilan farqlanadi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 3-modda: «бола — ўн саккиз ёшга тўлгунга (вояга етгунга) қадар бўлган шахс; … фуқаролиги бўлмаган шахс — Ўзбекистон Республикаси ҳудудида доимий яшаб турган, Ўзбекистон Республикасининг фуқароси бўлмаган ва ўзининг чет давлат фуқаролигига мансублигига доир далилга эга бўлмаган шахс»"
+  },
+  {
+   "id": 173,
+   "action": "rewrite",
+   "reason": "Oddiy savol, faqat bitta holat so‘ralgan. 16-moddaning uch qismi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Bola farzandlikka olinganda O‘zbekiston fuqaroligini olishi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston fuqarolari farzandlikka olayotgan chet davlat fuqarosi bo‘lgan bola O‘zbekiston fuqaroligini oladi.",
+      "2) Biri O‘zbekiston fuqarosi, boshqasi fuqaroligi bo‘lmagan shaxs bo‘lgan er-xotin farzandlikka olayotgan bola O‘zbekiston fuqaroligini oladi.",
+      "3) Biri O‘zbekiston fuqarosi, boshqasi chet davlat fuqarosi bo‘lgan er-xotin farzandlikka olayotgan bola fuqarolikni ularning o‘zaro kelishuviga ko‘ra oladi.",
+      "4) O‘zbekiston fuqarolari farzandlikka olayotgan fuqaroligi bo‘lmagan bola O‘zbekiston fuqaroligini faqat sud qarori bilan oladi.",
+      "5) Biri O‘zbekiston fuqarosi, boshqasi chet davlat fuqarosi bo‘lgan er-xotin farzandlikka olayotgan bola O‘zbekiston fuqaroligini avtomatik ravishda oladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 2, 3",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: O‘zbekiston fuqarolari tomonidan, shuningdek biri fuqaro, boshqasi fuqaroligi bo‘lmagan shaxs bo‘lgan er-xotin tomonidan farzandlikka olinayotgan chet davlat fuqarosi yoki fuqaroligi bo‘lmagan bola O‘zbekiston fuqaroligini oladi (1, 2-fikrlar). Biri fuqaro, boshqasi chet davlat fuqarosi bo‘lgan er-xotin farzandlikka olsa, bola fuqarolikni «farzandlikka oluvchilarning o‘zaro kelishuviga ko‘ra» oladi (3-fikr). Shu sababli 5-fikrdagi «avtomatik ravishda» xato; 4-fikr ham xato — sud qarori talab etilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 16-modda: «Бири Ўзбекистон Республикаси фуқароси, бошқаси эса чет давлат фуқароси бўлган эр-хотин томонидан фарзандликка олинаётган… бола фарзандликка олувчиларнинг ўзаро келишувига кўра Ўзбекистон Республикаси фуқаролигини олади.»"
+  },
+  {
+   "id": 425,
+   "action": "rewrite",
+   "reason": "36-modda (14–18 yosh, yozma rozilik) 1280 va 1478-savollar bilan takrorlanardi. 35-modda (ota-onadan biri fuqarolikdan chiqqanda) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Akmal va Zuhra — O‘zbekiston fuqarolari, ularning 10 yoshli o‘g‘li bor. Akmal O‘zbekiston fuqaroligidan chiqmoqda va o‘g‘lini ham fuqarolikdan chiqarishni so‘ramoqda; Zuhra O‘zbekiston fuqarosi bo‘lib qoladi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Bolaning fuqaroligi otasi bilan birga avtomatik tugatiladi, onaning roziligi talab qilinmaydi",
+      "Bola fuqarolikni saqlaydi; uni 18 yoshga to‘lgunga qadar fuqarolikdan chiqarib bo‘lmaydi",
+      "Masalani vasiylik va homiylik organi hal qiladi, ota-onaning roziligi talab qilinmaydi",
+      "Bola fuqarolikni saqlaydi; chiqishiga faqat Zuhraning yozma roziligi bo‘lsa ruxsat berilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "35-modda: ota-onadan biri fuqarolikdan chiqayotgan, boshqasi fuqaro bo‘lib qolayotgan bo‘lsa, «bola O‘zbekiston Respublikasining fuqaroligini saqlab qoladi»; chiqayotgan ota yoki onaning iltimosnomasiga ko‘ra bolaga chiqishga fuqarolikni saqlab qolgan ota yoki onaning yozma roziligi mavjud bo‘lgan taqdirda ruxsat berilishi mumkin. Shuning uchun fuqarolik avtomatik tugatilmaydi va chiqish mutlaqo taqiqlanmagan — Zuhraning yozma roziligi hal qiluvchi. Vasiylik organining qarori bu holatda nazarda tutilmagan; bola 14 yoshga to‘lmagani uchun uning o‘z roziligi (36-modda) talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 35-modda: «…бола Ўзбекистон Республикасининг фуқаролигини сақлаб қолади. … болага Ўзбекистон Республикасининг фуқаролигидан чиқишга Ўзбекистон Республикасининг фуқаролигини сақлаб қолган отасининг ёки онасининг ёзма розилиги мавжуд бўлган тақдирда рухсат берилиши мумкин.»"
+  },
+  {
+   "id": 531,
+   "action": "rewrite",
+   "reason": "Savolda kontekst yetarli emas edi, manba qavsi yo‘q. 15-modda bo‘yicha aniq kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Qozog‘iston fuqarolari Yerlan va Aliya Samarqandda yashab, u yerda farzand ko‘rishdi. Bola tug‘ilgan paytda ota-onasining ikkalasi ham Qozog‘iston fuqarosi edi. Bola tug‘ilganlik bo‘yicha O‘zbekiston fuqaroligini oladimi?",
+    "payload": {
+     "options": [
+      "Yo‘q — bunday holatda O‘zbekiston hududida tug‘ilish fuqarolik bermaydi",
+      "Ha — O‘zbekiston hududida tug‘ilgani uchun avtomatik ravishda oladi",
+      "Ha — ota-onasining birgalikdagi iltimosnomasiga binoan tug‘ilganlik bo‘yicha oladi",
+      "Ha — ota-onasi O‘zbekistonda doimiy yashasa, tug‘ilganlik bo‘yicha oladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: O‘zbekiston hududida tug‘ilgan, ota-onasi «u tug‘ilgan paytda chet davlat fuqarolari bo‘lgan… bola tug‘ilganlik bo‘yicha O‘zbekiston Respublikasi fuqaroligini olmaydi». O‘zbekiston «tuproq huquqi»ni faqat ota-onasi fuqaroligi bo‘lmagan yoki noma’lum bolalarga nisbatan qo‘llaydi (14-modda). Ota-onaning iltimosnomasi yoki doimiy yashashi tug‘ilganlik bo‘yicha fuqarolik bermaydi; ular keyinchalik umumiy tartibda qabul qilish masalasini ko‘tarishi mumkin.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 15-modda: «Ўзбекистон Республикаси ҳудудида туғилган, ота-онаси (ёлғиз отаси ёки онаси) у туғилган пайтда чет давлат фуқаролари бўлган… бола туғилганлик бўйича Ўзбекистон Республикаси фуқаролигини олмайди.»"
+  },
+  {
+   "id": 548,
+   "action": "rewrite",
+   "reason": "Stemda modda raqami bor-u, savol shakli noaniq edi («aniqlang»); fikrlar raqamlanmagan. 19-modda shartlari bo‘yicha XATO fikrlarni topish turiga aylantirildi, chalg‘ituvchi 20-moddadan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Quyidagilardan qaysilari fuqarolikka UMUMIY tartibda qabul qilish shartlariga KIRMAYDI?",
+    "payload": {
+     "statements": [
+      "1) chet davlat fuqaroligidan chiqishni rasmiylashtirgan bo‘lishi",
+      "2) yashash guvohnomasi olingan kundan e’tiboran kamida yetti yil uzluksiz doimiy yashab kelayotgani",
+      "3) tirikchilikning qonuniy manbaiga ega bo‘lishi",
+      "4) O‘zbekistonda yashaydigan, O‘zbekiston fuqarosi bo‘lgan to‘g‘ri tutashgan qarindoshga ega bo‘lishi",
+      "5) davlat tilini muloqot qilish uchun zarur darajada bilishi"
+     ],
+     "options": [
+      "1, 4",
+      "2, 4",
+      "2, 3",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-moddaga ko‘ra umumiy tartibda qabul qilish uchun shaxs: chet davlat fuqaroligidan chiqishni rasmiylashtirgan bo‘lishi; yashash guvohnomasi olingan kundan e’tiboran «uzluksiz besh yil davomida» doimiy yashab kelayotgan bo‘lishi; tirikchilikning qonuniy manbaiga ega bo‘lishi; Konstitutsiyaga rioya etish majburiyatini olishi; davlat tilini muloqot uchun zarur darajada bilishi kerak. 2-fikrda muddat buzilgan (yetti emas, besh yil). 4-fikr — 20-moddadagi soddalashtirilgan tartib (vatandoshlar uchun) sharti. 1, 3, 5-fikrlar umumiy tartib shartlariga kiradi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 19-modda: «б) … Ўзбекистон Республикаси ҳудудида узлуксиз беш йил давомида доимий яшаб келаётган бўлса; в) тирикчиликнинг қонуний манбаига эга бўлса»"
+  },
+  {
+   "id": 728,
+   "action": "rewrite",
+   "reason": "25-modda (yo‘qotish) bo‘yicha 5 ta savol bor edi. 8-modda (nikoh va uning bekor qilinishi) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) O‘zbekiston fuqarosi Madina Turkiya fuqarosi Mehmetga turmushga chiqdi; ikki yildan keyin ular ajrashishdi. Ushbu nikohda tug‘ilgan o‘g‘illari O‘zbekiston fuqarosi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Madina nikohdan o‘tgan paytdan boshlab erining davlati fuqaroligini oladi",
+      "Ajrashgandan so‘ng o‘g‘ilning fuqaroligini otasi yashaydigan davlat belgilaydi",
+      "Madina ham, o‘g‘li ham avvalgi fuqaroligini saqlab qoladi",
+      "Ajrashgandan so‘ng o‘g‘il 14 yoshga to‘lganda fuqaroligini o‘zi tanlaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: O‘zbekiston fuqarosining chet davlat fuqarosi bilan nikohdan o‘tishi, shuningdek bunday nikohning bekor qilinishi «er-xotinning fuqaroligi o‘zgarishiga sabab bo‘lmaydi»; nikohning bekor qilinishi shu nikohda tug‘ilgan bolaning fuqaroligi o‘zgarishiga ham sabab bo‘lmaydi. Demak Madina ham, o‘g‘li ham O‘zbekiston fuqaroligini saqlaydi. Er davlatining fuqaroligi avtomatik o‘tmaydi, bolaning fuqaroligini chet davlat belgilamaydi, 14 yoshda «tanlash» qoidasi esa qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 8-modda: «Никоҳнинг бекор қилиниши ушбу никоҳда туғилган ёки никоҳ бекор қилингунига қадар фарзандликка олинган боланинг фуқаролиги ўзгаришига сабаб бўлмайди.»"
+  },
+  {
+   "id": 785,
+   "action": "rewrite",
+   "reason": "Qabul qilingan sana 807-savol bilan takrorlanardi. 55-modda (o‘z kuchini yo‘qotgan hujjatlar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 55-moddasi) Amaldagi Qonun qabul qilinishi munosabati bilan quyidagi qonunlardan qaysi biri to‘liq o‘z kuchini yo‘qotgan deb topilgan?",
+    "payload": {
+     "options": [
+      "1992-yil 2-iyuldagi 632-XII-son Qonun",
+      "2020-yil 6-yanvardagi O‘RQ-600-son Qonun",
+      "2021-yil 14-iyundagi O‘RQ-696-son Qonun",
+      "2023-yil 28-noyabrdagi O‘RQ-880-son Qonun"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "55-moddaning 2-bandi: o‘z kuchini yo‘qotgan deb topilganlar qatorida «O‘zbekiston Respublikasining 1992 yil 2 iyulda qabul qilingan «O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi 632-XII-sonli Qonuni» bor. «Davlat boji to‘g‘risida»gi O‘RQ-600-son Qonun bekor qilinmagan, unga faqat o‘zgartish kiritilgan (55-moddaning 1-bandi). O‘RQ-696 (2021) va O‘RQ-880 (2023) — amaldagi Qonunga keyinchalik o‘zgartish kiritgan qonunlar, ular bekor qilinmagan.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 55-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 55-modda: «2. Қуйидагилар ўз кучини йўқотган деб топилсин: 1) Ўзбекистон Республикасининг 1992 йил 2 июлда қабул қилинган «Ўзбекистон Республикасининг фуқаролиги тўғрисида»ги 632-XII-сонли Қонуни»"
+  },
+  {
+   "id": 807,
+   "action": "rewrite",
+   "reason": "Qabul qilingan yil 785-savol bilan takrorlanardi, manba yo‘q edi. 3-moddadagi ta’rif bo‘yicha «nuqtalar o‘rniga» savoliga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Fuqaroligi bo‘lmagan shaxsning yoki chet davlat fuqarosining shaxsini tasdiqlaydigan, O‘zbekiston hududida doimiy turishga ruxsat berilganini tasdiqlovchi hujjat ___ deb ataladi.",
+    "payload": {
+     "options": [
+      "kafolat xati",
+      "identifikatsiyalovchi ID-karta",
+      "yashash guvohnomasi",
+      "mansub emaslik ma’lumotnomasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «yashash guvohnomasi — fuqaroligi bo‘lmagan shaxsning yoki chet davlat fuqarosining shaxsini tasdiqlaydigan, O‘zbekiston Respublikasi hududida doimiy yashashga ruxsat etilganligining tasdig‘i sifatida berilgan hujjat». Kafolat xati — soddalashtirilgan tartibda fuqarolik berilishini kafolatlovchi hujjat (20-modda). ID-karta fuqaroning shaxsi va fuqaroligini tasdiqlaydi, mansub emaslik ma’lumotnomasi esa 44-moddaga ko‘ra shaxs O‘zbekiston fuqarosi emasligini tasdiqlaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4761984 3-modda: «яшаш гувоҳномаси — фуқаролиги бўлмаган шахснинг ёки чет давлат фуқаросининг шахсини тасдиқлайдиган, Ўзбекистон Республикаси ҳудудида доимий яшашга рухсат этилганлигининг тасдиғи сифатида берилган ҳужжат.»"
+  },
+  {
+   "id": 834,
+   "action": "rewrite",
+   "reason": "32-modda 1781-savol bilan takrorlanardi. 33-modda (vasiylik yoki homiylik belgilangan bola) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Toshkentda yashovchi 9 yoshli Sardorga nisbatan vasiylik belgilangan, ota-onasi uning tarbiyasida ishtirok etmaydi. Ota-onasi O‘zbekiston fuqaroligidan chiqmoqda. Vasiy Sardor O‘zbekiston fuqarosi bo‘lib qolishini istaydi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Bolaning fuqaroligi ota-onasi bilan birga albatta o‘zgaradi",
+      "Vasiyning iltimosnomasiga ko‘ra bola fuqarolikni saqlab qoladi",
+      "Bola fuqarolikni faqat sud qarori bilan saqlab qolishi mumkin",
+      "Bola fuqarolikni faqat 14 yoshga to‘lgach saqlab qolishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "33-modda: O‘zbekiston hududida yashab turgan bolaning ota-onasi fuqarolikdan chiqsa va ular vasiylik yoki homiylik belgilangan bolaning tarbiyasida ishtirok etmasa, «ota-onasining notarial tartibda tasdiqlangan arizasiga, vasiyning yoxud homiyning iltimosnomasiga ko‘ra bola O‘zbekiston Respublikasining fuqaroligini saqlab qoladi». Demak, vasiyning iltimosnomasi yetarli, sud qarori talab etilmaydi. Fuqarolik ota-ona bilan «albatta» o‘zgarmaydi, 14 yosh chegarasi esa bu moddada nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 33-modda: «…ота-онасининг нотариал тартибда тасдиқланган аризасига, васийнинг ёхуд ҳомийнинг илтимосномасига кўра бола Ўзбекистон Республикасининг фуқаролигини сақлаб қолади.»"
+  },
+  {
+   "id": 854,
+   "action": "rewrite",
+   "reason": "25-moddadagi «21 yosh» fakti 2253-savol bilan takrorlanardi. 31-modda (bunday fuqarolarni aniqlash tartibi) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Chet davlat fuqaroligini voyaga yetmagan yoshida tug‘ilganlik bo‘yicha olgan O‘zbekiston fuqarolarini aniqlash tartibi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Bunday fuqarolarni aniqlash uchun ichki ishlar organlari va konsullik muassasalari manfaatdor vazirlik va idoralarning ma’lumotlarini tekshiradi.",
+      "2) Shaxs 18 yoshga to‘lgunga qadar chet davlat fuqaroligini tugatganligi haqida axborot bermasa, xulosa tayyorlanadi.",
+      "3) Fakt aniqlanganda fuqaroga yoki uning qonuniy vakiliga Qonunning 25-moddasi qoidalari tushuntiriladi.",
+      "4) Fuqarolikni yo‘qotish to‘g‘risidagi xulosani Davlat xavfsizlik xizmati tayyorlaydi.",
+      "5) Xulosa materiallar bilan birga Prezident huzuridagi Fuqarolik masalalari komissiyasiga yuboriladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "3, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "31-modda: bunday fuqarolarni aniqlash uchun «ichki ishlar organlari va konsullik muassasalari manfaatdor vazirliklar va idoralarning ma’lumotlarini tekshiradi» (1-fikr); fakt aniqlanganda fuqaroga yoki uning qonuniy vakiliga 25-modda qoidalari tushuntiriladi (3-fikr); shaxs yigirma bir yoshga to‘lgunga qadar axborot taqdim etmasa, Ichki ishlar vazirligi yoki Tashqi ishlar vazirligi xulosa tayyorlab, uni Prezident huzuridagi Fuqarolik masalalari komissiyasiga yuboradi (5-fikr). 2-fikr xato: chegara 18 emas, 21 yosh. 4-fikr xato: xulosani Davlat xavfsizlik xizmati emas, IIV yoki TIV tayyorlaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 31-modda: «Агар шахс йигирма бир ёшга тўлгунига қадар чет давлатнинг фуқаролигини тугатиш тўғрисида ахборот тақдим этмаса, Ички ишлар вазирлиги ёки Ташқи ишлар вазирлиги хулоса тайёрлайди»"
+  },
+  {
+   "id": 1056,
+   "action": "rewrite",
+   "reason": "Stemda qaysi qonun ekani va modda ko‘rsatilmagan edi; variantlar uzunligi teng emas edi. 58-modda bo‘yicha aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 58-moddasi) Qonun (uning 6, 45-moddalari va 55-moddasining 1-bandidan tashqari) qachon kuchga kirgan?",
+    "payload": {
+     "options": [
+      "rasmiy e’lon qilinganidan uch oy o‘tgach",
+      "Prezident imzolagan kundan e’tiboran",
+      "2020-yil 1-apreldan e’tiboran",
+      "rasmiy e’lon qilinganidan olti oy o‘tgach"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "58-modda: «Ushbu Qonun rasmiy e’lon qilingan kundan e’tiboran olti oy o‘tgach kuchga kiradi»; 6, 45-moddalari va 55-moddasining 1-bandi esa «2020 yil 1 apreldan e’tiboran amalga kiritiladi». Shuning uchun 2020-yil 1-aprel — faqat istisno qilingan normalar uchun sana. «Uch oy» qonunda yo‘q; imzolangan kundan kuchga kirish qoidasi 4-moddaga ko‘ra Prezidentning fuqarolik masalalari bo‘yicha farmonlariga taalluqli.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 58-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 58-modda: «Ушбу Қонун расмий эълон қилинган кундан эътиборан олти ой ўтгач кучга киради. Ушбу Қонуннинг 6, 45-моддалари ва 55-моддасининг 1-банди 2020 йил 1 апрелдан эътиборан амалга киритилади.»"
+  },
+  {
+   "id": 1077,
+   "action": "rewrite",
+   "reason": "Manbasiz, izoh umumiy edi; «18 yoshdan — o‘zi hal qiladi» qatori qonunda alohida norma emas. 7, 25, 32, 36-moddalardagi aniq yosh chegaralari bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7, 25, 32 va 36-moddalari) Qonundagi yosh chegaralarini ularning huquqiy ahamiyati bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "14 yoshga to‘lmagan bola",
+      "14 yoshdan 18 yoshgacha bo‘lgan bola",
+      "16 yoshga to‘lmagan bola",
+      "21 yoshga to‘lgunga qadar"
+     ],
+     "right": [
+      "chet davlat fuqaroligini tug‘ilganlik bo‘yicha olgan shaxs undan chiqishni rasmiylashtirishi kerak bo‘lgan muddat",
+      "ota-onasi fuqarolikni olsa yoki undan chiqsa, uning fuqaroligi ham o‘zgarishi mumkin",
+      "fuqaroligi tug‘ilganlik to‘g‘risidagi guvohnoma (ota-onaning hujjati bilan) orqali tasdiqlanadi",
+      "fuqaroligi faqat uning yozma roziligi bilan o‘zgartirilishi mumkin"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "32-modda: «o‘n to‘rt yoshga to‘lmagan bolaning ota-onasi… fuqarolikni olsa yoki undan chiqsa, ushbu bolaning fuqaroligi o‘zgarishi mumkin». 36-modda: o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolaning fuqaroligi faqat uning yozma roziligi bilan o‘zgartiriladi. 7-modda: o‘n olti yoshga to‘lmagan bolaning fuqaroligini tug‘ilganlik to‘g‘risidagi guvohnoma (ota-onaning tegishli hujjati ko‘rsatilganda) tasdiqlaydi. 25-modda «e» bandi: chet davlat fuqaroligini voyaga yetmagan yoshida olgan shaxs yigirma bir yoshga to‘lgunga qadar undan chiqishni rasmiylashtirmasa, fuqarolikni yo‘qotadi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 7, 25, 32, 36-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 36-modda: «…ўн тўрт ёшдан ўн саккиз ёшгача бўлган боланинг фуқаролиги фақат унинг ёзма розилиги билан ўзгартирилиши мумкин.»"
+  },
+  {
+   "id": 1099,
+   "action": "rewrite",
+   "reason": "7 yillik muddat fakti 2541-savol bilan takrorlanardi. 27-modda (uzrli sabablar va hisobga qo‘yish) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) O‘zbekiston fuqarosi Jasur 2016-yildan beri xorijda doimiy yashaydi. U yashayotgan mamlakatda O‘zbekiston konsullik muassasasi bo‘lmagani sababli Jasur yetti yildan ortiq doimiy konsullik hisobiga turmagan. 2026-yilda u qo‘shni davlatdagi konsullik muassasasiga hisobga turish haqida ariza berdi. Konsullik muassasasi qanday harakat qilishga haqli?",
+    "payload": {
+     "options": [
+      "Arizani rad etishi shart, chunki yetti yil hisobga turmaslik fuqarolikni avtomatik tugatadi",
+      "Sababni uzrli deb topib, uni hisobga qo‘yish uchun hujjatlarni qabul qilish haqida qaror chiqarishi mumkin",
+      "Arizani faqat sudning sababni uzrli deb topgan hal qiluv qarori taqdim etilsa ko‘rib chiqadi",
+      "Arizani Fuqarolik masalalari komissiyasiga yuborib, uning ruxsatini kutishi shart"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "27-modda: «Uzrli sabablar mavjud bo‘lganda konsullik muassasasi O‘zbekiston Respublikasi fuqarosini doimiy konsullik hisobiga qo‘yish uchun hujjatlarni qabul qilish to‘g‘risida qaror qabul qilishi mumkin. Kasallik, yashab turilgan mamlakatda konsullik muassasasi mavjud emasligi… uzrli sabablar hisoblanadi». 25-modda «b» bandi faqat uzrli sabablarsiz hisobga turmaslikni yo‘qotish asosi deb biladi va fuqarolik avtomatik emas, Prezident qarori bilan yo‘qotiladi. Sud qarori yoki Komissiya ruxsati hisobga qo‘yish uchun talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 27-modda: «Узрли сабаблар мавжуд бўлганда консуллик муассасаси Ўзбекистон Республикаси фуқаросини доимий консуллик ҳисобига қўйиш учун ҳужжатларни қабул қилиш тўғрисида қарор қабул қилиши мумкин. Касаллик, яшаб турилган мамлакатда консуллик муассасаси мавжуд эмаслиги ва фуқарога боғлиқ бўлмаган бошқа сабаблар узрли сабаблар ҳисобланади.»"
+  },
+  {
+   "id": 1112,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q edi; 3 oylik muddat 2231-savol bilan takrorlanardi. 45-modda bo‘yicha sanani hisoblash kazusiga aylantirildi (2231 boshqa moddaga ko‘chirildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Fuqaroligi bo‘lmagan shaxs Rustam 2026-yil 2-martda doimiy yashash joyidagi ichki ishlar organiga o‘zini O‘zbekiston fuqarosi deb tan olish to‘g‘risida ariza topshirdi. Ichki ishlar organlari arizani ko‘rib chiqishining umumiy muddati qaysi sanada tugaydi?",
+    "payload": {
+     "options": [
+      "2026-yil 2-aprel",
+      "2026-yil 2-sentyabr",
+      "2026-yil 2-iyun",
+      "2027-yil 2-mart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "45-modda: fuqaroligi bo‘lmagan shaxsni fuqaro deb tan olish to‘g‘risidagi arizani ichki ishlar organlari tomonidan ko‘rib chiqishning umumiy muddati «ariza topshirilgan kundan e’tiboran uch oyni tashkil etadi». 2-martdan uch oy — 2-iyun. Bir oy (2-aprel) — 44-moddadagi mansub emaslik ma’lumotnomasi muddati; olti oy (2-sentyabr) qonunda bu holat uchun yo‘q; bir yil (2027-yil 2-mart) — 41-moddadagi qabul qilish va chiqish materiallarini ko‘rib chiqishning umumiy muddati.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 45-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 45-modda: «Фуқаролиги бўлмаган шахсни Ўзбекистон Республикасининг фуқароси деб тан олиш тўғрисидаги аризани ички ишлар органлари томонидан кўриб чиқишнинг умумий муддати ариза топширилган кундан эътиборан уч ойни ташкил этади.»"
+  },
+  {
+   "id": 1115,
+   "action": "rewrite",
+   "reason": "19-moddadagi 5 yillik muddat 548, 1796, 2927-savollar bilan takrorlanardi. 49-modda (Komissiya majlisining vakolatliligi) bo‘yicha «nuqtalar o‘rniga» savoliga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 49-moddasi) Prezident huzuridagi Fuqarolik masalalari komissiyasining majlislari uning a’zolari umumiy sonining kamida ___ qismi hozir bo‘lganda vakolatlidir.",
+    "payload": {
+     "options": [
+      "uchdan ikki",
+      "yarmidan ko‘p",
+      "to‘rtdan uch",
+      "uchdan bir"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: «Komissiyaning majlislari uning a’zolari umumiy sonining kamida uchdan ikki qismi hozir bo‘lganda vakolatlidir». Qarorlar esa majlisda hozir bo‘lgan a’zolarning ko‘pchilik ovozi bilan qabul qilinadi, ovozlar teng bo‘lsa raislik qiluvchining ovozi hal qiluvchi. «Yarmidan ko‘p» — kvorum emas, qaror qabul qilish qoidasiga o‘xshatilgan chalg‘ituvchi; «to‘rtdan uch» va «uchdan bir» qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 49-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 49-modda: «Комиссиянинг мажлислари унинг аъзолари умумий сонининг камида учдан икки қисми ҳозир бўлганда ваколатлидир.»"
+  },
+  {
+   "id": 1160,
+   "action": "rewrite",
+   "reason": "Fikrlar «1) …» shaklida raqamlanmagan, «hamma uchun teng» fikri qisqartirilgan edi. 4-modda bo‘yicha 5 ta fikr bilan qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Fuqarolikka qabul qilish va undan chiqish to‘g‘risidagi qarorlar Vazirlar Mahkamasining qarorlari tarzida qabul qilinadi.",
+      "2) O‘zbekiston Respublikasining butun hududi uchun yagona fuqarolik o‘rnatiladi.",
+      "3) Qoraqalpog‘iston Respublikasining fuqarosi ayni bir vaqtda O‘zbekiston Respublikasining fuqarosi hisoblanadi.",
+      "4) Fuqarolik masalalari bo‘yicha Prezident farmonlari rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi.",
+      "5) Fuqarolik, qanday asoslarda olinganidan qat’i nazar, hamma uchun tengdir."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: O‘zbekistonda «butun hududi uchun yagona fuqarolik o‘rnatiladi. Qoraqalpog‘iston Respublikasining fuqarosi ayni bir vaqtda O‘zbekiston Respublikasining fuqarosi hisoblanadi» (2, 3-fikrlar); fuqarolik «qanday asoslarda olinganligidan qat’i nazar, hamma uchun tengdir» (5-fikr). 1-fikr xato: qabul qilish, tiklash, chiqish va yo‘qotish to‘g‘risidagi qarorlar Vazirlar Mahkamasi emas, Prezident tomonidan farmonlar tarzida qabul qilinadi. 4-fikr xato: bu farmonlar rasmiy e’lon qilingan kundan emas, imzolangan kundan e’tiboran kuchga kiradi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 4-modda: «…қарорлар Ўзбекистон Республикаси Президенти томонидан фармонлар тарзида қабул қилинади ва имзоланган кундан эътиборан кучга киради.»"
+  },
+  {
+   "id": 1193,
+   "action": "rewrite",
+   "reason": "Stemda modda va kontekst yo‘q edi; variantlarda javob uzunligi bilan ajralib turardi. 12-modda bo‘yicha aniq savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) O‘zbekiston fuqarosi bir vaqtning o‘zida chet davlat fuqaroligiga ham ega bo‘lsa, uning chet davlat fuqaroligiga mansubligi O‘zbekistonda qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Prezidentning alohida farmoni bilan tan olinadi",
+      "O‘zbekistonda tan olinmaydi",
+      "MDH davlatlari fuqaroligi bo‘lsa tan olinadi",
+      "O‘zbekistonda besh yil yashagach tan olinadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-modda: «O‘zbekiston Respublikasi fuqarolarining chet davlat fuqaroligiga mansubligi O‘zbekiston Respublikasida tan olinmaydi». Prezidentning fuqarolikdan chiqish yoki uni yo‘qotish to‘g‘risidagi qarori qabul qilingunga qadar bunday shaxs O‘zbekiston fuqaroligidan kelib chiqadigan majburiyatlarni bajarishdan bosh tortishi yoki javobgarlikdan ozod etilishi mumkin emas. Prezident farmoni, MDH davlatlari yoki yashash muddati bo‘yicha istisnolar qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4761984 12-modda: «Ўзбекистон Республикаси фуқароларининг чет давлат фуқаролигига мансублиги Ўзбекистон Республикасида тан олинмайди.»"
+  },
+  {
+   "id": 1280,
+   "action": "rewrite",
+   "reason": "36-modda (14 yosh) 425 va 1478-savollar bilan takrorlanardi. 17-modda (farzandlikka olinganda fuqarolikni saqlab qolish) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) O‘zbekiston fuqarosi bo‘lgan bola O‘zbekiston Respublikasida farzandlikka olinsa, uning O‘zbekiston fuqaroligi qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "farzandlikka oluvchilar fuqaroligiga o‘zgaradi",
+      "bola 14 yoshga to‘lganda u tomonidan tanlanadi",
+      "vasiylik organining qarori bilan tugatiladi",
+      "saqlanib qoladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-moddaning birinchi qismi: «O‘zbekiston Respublikasi fuqarosi bo‘lgan, O‘zbekiston Respublikasida farzandlikka olingan bola O‘zbekiston Respublikasi fuqaroligini saqlab qoladi». Faqat biri chet davlat fuqarosi, boshqasi O‘zbekiston fuqarosi bo‘lgan er-xotin farzandlikka olgan bolaga ularning iltimosnomasiga ko‘ra fuqarolikdan chiqishga ruxsat berilishi mumkin (ikkinchi qism) — bu avtomatik o‘zgarish emas. 14 yoshda tanlash yoki vasiylik organi qarori bilan tugatish qoidasi qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4761984 17-modda: «Ўзбекистон Республикаси фуқароси бўлган, Ўзбекистон Республикасида фарзандликка олинган бола Ўзбекистон Республикаси фуқаролигини сақлаб қолади.»"
+  },
+  {
+   "id": 1478,
+   "action": "rewrite",
+   "reason": "Kazusda manba qavsi yo‘q edi, izohda 32-moddaga noaniq havola bor edi. 36-modda bo‘yicha aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) 16 yoshli Nodiraning ota-onasi O‘zbekiston fuqaroligidan chiqish to‘g‘risida iltimosnoma bermoqda va qizini ham unga kiritmoqchi. Nodira bunga qarshi ekanini yozma bildirdi. Nodiraning fuqaroligi o‘zgartirilishi mumkinmi?",
+    "payload": {
+     "options": [
+      "Yo‘q — 14 yoshdan 18 yoshgacha bo‘lgan bolaning fuqaroligi faqat uning roziligi bilan o‘zgaradi",
+      "Ha — 18 yoshga to‘lmagan bolaning fuqaroligi ota-onasining qarori bilan o‘zgaradi",
+      "Ha — vasiylik va homiylik organi rozilik bersa, bolaning fikridan qat’i nazar o‘zgaradi",
+      "Faqat sud bolaning manfaatlaridan kelib chiqib fuqaroligini o‘zgartirishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "36-modda: «Ota-onasining fuqaroligi o‘zgarganda yoki bola farzandlikka olingan taqdirda o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolaning fuqaroligi faqat uning yozma roziligi bilan o‘zgartirilishi mumkin». Nodira 16 yoshda va rozilik bermagan, demak uning fuqaroligi o‘zgarmaydi. Ota-onaning qarori faqat 14 yoshga to‘lmagan bolaga nisbatan ahamiyatli (32-modda); vasiylik organi yoki sud bolaning roziligi o‘rnini bosa olmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 36-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 36-modda: «Ота-онасининг фуқаролиги ўзгарганда ёки бола фарзандликка олинган тақдирда ўн тўрт ёшдан ўн саккиз ёшгача бўлган боланинг фуқаролиги фақат унинг ёзма розилиги билан ўзгартирилиши мумкин.»"
+  },
+  {
+   "id": 1586,
+   "action": "rewrite",
+   "reason": "6-moddadagi 15 yillik muddat 2866-savol bilan takrorlanardi. 44-modda (mansub emaslik ma’lumotnomasi muddati) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) O‘zbekiston fuqaroligiga mansub emaslik to‘g‘risidagi ma’lumotnomani rasmiylashtirish haqidagi so‘rovnomani ichki ishlar organlari ko‘rib chiqishining umumiy muddati talabnoma idoralararo ma’lumotlar bazasiga kiritilgan paytdan e’tiboran ___ ni tashkil etadi.",
+    "payload": {
+     "options": [
+      "uch oy",
+      "bir oy",
+      "o‘n besh kun",
+      "bir yil"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "44-modda: so‘rovnomani ko‘rib chiqishning umumiy muddati idoralararo ma’lumotlar bazasiga talabnoma kiritilgan paytdan e’tiboran «bir oyni tashkil etadi»; yakunida ichki ishlar organi mansub emaslik to‘g‘risidagi ma’lumotnomani beradi. Uch oy — fuqaro deb tan olish arizasini ko‘rib chiqish muddati (45-modda); o‘n besh kun — qaror haqida xabardor qilish muddati (50-modda); bir yil — qabul qilish va chiqish materiallarini ko‘rib chiqishning umumiy muddati (41-modda). Ko‘rib chiqish jarayonida shaxsning O‘zbekiston fuqaroligiga mansubligi yoki mansub emasligi tekshiriladi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 44-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 44-modda: «…сўровномани ички ишлар органлари томонидан кўриб чиқишнинг умумий муддати… талабнома киритилган пайтдан эътиборан бир ойни ташкил этади.»"
+  },
+  {
+   "id": 1757,
+   "action": "rewrite",
+   "reason": "Variantlar uzunligi bilan javob sezilib turardi, «nima va qancha» ikki savol bitta stemda edi. 20-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Soddalashtirilgan tartibda fuqarolikka qabul qilishda beriladigan kafolat xati to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kafolat xati shaxs fuqarosi bo‘lgan davlat fuqaroligidan chiqadigan bo‘lsa, unga O‘zbekiston fuqaroligini berish to‘g‘risida beriladi.",
+      "2) Kafolat xatining amal qilish muddati bir yil.",
+      "3) Kafolat xatining muddati Ichki ishlar vazirligining qaroriga binoan yana olti oyga uzaytirilishi mumkin.",
+      "4) Kafolat xati ichki ishlar organi yoki konsullik muassasasi tomonidan topshiriladi yoxud pochta orqali yuboriladi.",
+      "5) Fuqarolikka qabul qilish ariza beruvchi chet davlat fuqaroligidan chiqqanlik haqida hujjat taqdim etgunga qadar amalga oshiriladi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-modda: kafolat xati shaxs fuqarosi bo‘lgan davlat fuqaroligidan chiqadigan bo‘lsa, unga O‘zbekiston fuqaroligini berish to‘g‘risida beriladi (1-fikr); «Kafolat xatining amal qilish muddati bir yil» (2-fikr); u ichki ishlar organi yoki konsullik muassasasi tomonidan topshiriladi yoxud pochta orqali yuboriladi (4-fikr). 3-fikr xato: muddat Prezident huzuridagi Fuqarolik masalalari komissiyasining qaroriga binoan yana bir yilga uzaytiriladi, IIV qarori bilan olti oyga emas. 5-fikr xato: fuqarolikka qabul qilish chet davlat fuqaroligidan chiqqanlik haqida hujjat taqdim etilganidan keyin amalga oshiriladi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 20-modda: «Кафолат хатининг амал қилиш муддати бир йил. Ўзбекистон Республикаси Президенти ҳузуридаги Фуқаролик масалалари комиссиясининг қарорига биноан кафолат хатининг амал қилиш муддати яна бир йилга узайтирилиши мумкин.»"
+  },
+  {
+   "id": 1781,
+   "action": "rewrite",
+   "reason": "Bitta raqam so‘ralgan oddiy savol edi, 834-savol bilan bir moddadan. 32-moddaning barcha qismlari bo‘yicha XATO fikrlarni topish turiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Ota-onasining fuqaroligi o‘zgarganda bolaning fuqaroligi to‘g‘risidagi qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) 14 yoshga to‘lmagan bolaning ota-onasi O‘zbekiston fuqaroligini olsa yoki undan chiqsa, bolaning fuqaroligi o‘zgarishi mumkin.",
+      "2) Ota-onasi fuqaroligini o‘zgartirganda bolaning fuqaroligi, u fuqaroligi bo‘lmagan shaxs bo‘lib qolsa ham, o‘zgarishi mumkin.",
+      "3) Ota-onalik huquqidan mahrum etilgan ota-onaning fuqaroligi o‘zgarganda bolaning fuqaroligi ham o‘zgaradi.",
+      "4) Bolaning fuqaroligi o‘zgarganda ota-onalik huquqidan mahrum etilgan ota-onaning roziligi talab qilinmaydi."
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "2, 3",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "32-modda: «o‘n to‘rt yoshga to‘lmagan bolaning ota-onasi… fuqarolikni olsa yoki undan chiqsa, ushbu bolaning fuqaroligi o‘zgarishi mumkin» (1-fikr to‘g‘ri). Fuqaro bo‘lgan bolaning fuqaroligi ota-ona bilan o‘zgarishi mumkin, «basharti bola fuqaroligi bo‘lmagan shaxs bo‘lib qolmasa» — shuning uchun 2-fikr xato. «Ota-onalik huquqlaridan mahrum etilgan ota-onasining fuqaroligi o‘zgarganda, bolaning fuqaroligi o‘zgarmaydi» — 3-fikr xato; bola fuqaroligi o‘zgarganda bunday ota-onaning roziligi talab qilinmaydi — 4-fikr to‘g‘ri.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 32-modda: «Ота-оналик ҳуқуқларидан маҳрум этилган ота-онасининг фуқаролиги ўзгарганда, боланинг фуқаролиги ўзгармайди. Боланинг фуқаролиги ўзгарган тақдирда, ота-оналик ҳуқуқларидан маҳрум этилган ота-онасининг розилиги талаб қилинмайди.»"
+  },
+  {
+   "id": 1796,
+   "action": "rewrite",
+   "reason": "Kazusda manba qavsi yo‘q edi va to‘g‘ri variantdagi «uzluksiz yashash» stemdagi so‘zlar bilan sezilib turardi; boshqa shartlar to‘liq ko‘rsatilmagan edi. 19-modda bo‘yicha aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Chet davlat fuqarosi Li Vey yashash guvohnomasini olganiga 4 yil bo‘ldi va shu davrda O‘zbekistondan chiqmadi. U davlat tilini muloqot uchun zarur darajada biladi, tirikchilikning qonuniy manbaiga ega, Konstitutsiyaga rioya etish majburiyatini oldi va chet davlat fuqaroligidan chiqishni rasmiylashtirdi. U O‘zbekistonda tug‘ilmagan va O‘zbekiston fuqarosi bilan nikohda emas. Uni umumiy tartibda fuqarolikka qabul qilish mumkinmi?",
+    "payload": {
+     "options": [
+      "Ha — to‘rt yillik uzluksiz yashash umumiy tartib uchun yetarli",
+      "Ha — davlat tilini bilishi yashash muddati talabining o‘rnini bosadi",
+      "Ha — chet davlat fuqaroligidan chiqqani uchun muddat talab qilinmaydi",
+      "Yo‘q — kamida besh yillik uzluksiz doimiy yashash sharti hali bajarilmagan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "19-modda «b» bandi: shaxs yashash guvohnomasi olingan kundan e’tiboran va iltimosnoma bilan murojaat qilgan kunga qadar O‘zbekiston hududida «uzluksiz besh yil davomida doimiy yashab kelayotgan» bo‘lishi kerak. Qolgan shartlar bajarilgan, lekin 4 yil yetarli emas. Davlat tilini bilish va chet fuqarolikdan chiqish — muddatdan tashqari alohida shartlar, ular muddat o‘rnini bosmaydi. Besh yillik shart faqat O‘zbekistonda tug‘ilgan yoki fuqaro bilan nikohda uch yil birga yashagan shaxslarga tatbiq etilmaydi (19-moddaning ikkinchi qismi).",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 19-modda: «б) … яшаш гувоҳномаси олинган кундан эътиборан ва Ўзбекистон Республикасининг фуқаролигига қабул қилиш тўғрисидаги илтимоснома билан мурожаат қилган кунга қадар Ўзбекистон Республикаси ҳудудида узлуксиз беш йил давомида доимий яшаб келаётган бўлса»"
+  },
+  {
+   "id": 1815,
+   "action": "rewrite",
+   "reason": "Prezident farmoni fakti 4-modda bo‘yicha 1160-savol bilan takrorlanardi. 50-modda (qarorlarni ijro etuvchi organlar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 50-moddasi) Xorijda yashaydigan shaxslarga nisbatan fuqarolik masalalariga oid qarorlarni ijro etish kimning zimmasiga yuklatiladi?",
+    "payload": {
+     "options": [
+      "Ichki ishlar vazirligi va uning tegishli bo‘linmalari",
+      "Prezident Administratsiyasining tegishli tarkibiy bo‘linmasi",
+      "Tashqi ishlar vazirligi va tegishli konsullik muassasalari",
+      "Prezident huzuridagi Fuqarolik masalalari komissiyasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "50-modda: O‘zbekistonda doimiy yashovchi shaxslarga nisbatan qarorlarni ijro etish «Ichki ishlar vazirligi va uning tegishli bo‘linmalari zimmasiga, xorijda yashaydigan shaxslarga nisbatan esa Tashqi ishlar vazirligi va tegishli konsullik muassasalari zimmasiga yuklatiladi». IIV — ichki hududdagi ijrochi. Prezident Administratsiyasi bo‘linmasi Komissiyaga kiritiladigan materiallarni tayyorlaydi (49-modda), Komissiya esa maslahat-ko‘maklashuvchi organ bo‘lib, qarorlarni ijro etmaydi (46-modda).",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 50-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 50-modda: «…хорижда яшайдиган шахсларга нисбатан эса Ташқи ишлар вазирлиги ва тегишли консуллик муассасалари зиммасига юклатилади.»"
+  },
+  {
+   "id": 1881,
+   "action": "rewrite",
+   "reason": "Variantlarda «To‘rtta — … uchta nom» kabi ichki ziddiyat bor edi, manba qavsi yo‘q edi. 18-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Qonunga ko‘ra O‘zbekiston fuqaroligiga qabul qilish qaysi tartiblarda amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "umumiy va soddalashtirilgan tartibda",
+      "umumiy, soddalashtirilgan va alohida tartibda",
+      "umumiy, imtiyozli va maxsus tartibda",
+      "faqat umumiy tartibda, imtiyozlarsiz"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-modda: O‘zbekiston Respublikasining fuqaroligiga qabul qilish «umumiy tartibda; soddalashtirilgan tartibda; alohida tartibda amalga oshiriladi». Umumiy tartib 19-moddada, soddalashtirilgan tartib (vatandoshlar uchun) 20-moddada, alohida tartib (Prezident milliy manfaatlardan kelib chiqib) 21-moddada tartibga solinadi. «Imtiyozli» va «maxsus» tartiblar qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4761984 18-modda: «Ўзбекистон Республикасининг фуқаролигига қабул қилиш: умумий тартибда; соддалаштирилган тартибда; алоҳида тартибда амалга оширилади.»"
+  },
+  {
+   "id": 2231,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q edi; «fuqaro deb tan olish — 3 oy» fakti 1112-savol bilan takrorlanardi. 41-modda (materiallarni ko‘rib chiqish muddatlari) bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Fuqarolik masalalariga oid materiallarni ko‘rib chiqish muddatlari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qo‘shimcha hujjatlar zarur bo‘lganda talabnomani ko‘rib chiqish muddati uch oygacha uzaytirilishi mumkin.",
+      "2) Ichki ishlar organi yoki konsullik muassasasi talabnomani idoralararo ma’lumotlar bazasiga uch ish kuni ichida kiritadi.",
+      "3) Talabnomani ko‘rib chiqish, tekshiruv o‘tkazish va xulosa tayyorlash muddati bir oy.",
+      "4) Materiallarni ko‘rib chiqishning umumiy muddati olti oydan oshmasligi kerak.",
+      "5) Komissiyaga yuborish uchun materiallarni IIV yoki TIV tomonidan tayyorlash muddati bir oydan oshmasligi kerak."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "41-modda: ichki ishlar organi yoki konsullik muassasasi talabnomani idoralararo ma’lumotlar bazasiga «uch ish kuni ichida» kiritadi (2-fikr); talabnomani ko‘rib chiqish va xulosa tayyorlash muddati bir oy (3-fikr); Komissiyaga yuborish uchun materiallarni IIV yoki TIV tayyorlash muddati bir oydan oshmasligi kerak (5-fikr). 1-fikr xato: qo‘shimcha hujjatlar zarur bo‘lsa, muddat uch oyga emas, «bir oygacha» uzaytiriladi. 4-fikr xato: umumiy muddat olti oy emas, «bir yildan oshmasligi kerak».",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 41-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 41-modda: «Талабномани кўриб чиқиш, текширув ўтказиш ва хулоса тайёрлаш муддати бир ойни ташкил этади. … умумий муддати … бир йилдан ошмаслиги керак.»"
+  },
+  {
+   "id": 2238,
+   "action": "rewrite",
+   "reason": "Oddiy savol, variantlar faqat lavozimlar ro‘yxati edi. 37-modda bo‘yicha iltimosnoma berish tartibi haqida raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Fuqarolikka qabul qilish, uni tiklash yoki undan chiqish to‘g‘risidagi iltimosnoma berish tartibi bo‘yicha qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Iltimosnoma O‘zbekiston Respublikasi Prezidenti nomiga ariza beruvchi tomonidan shaxsan beriladi.",
+      "2) O‘zbekiston hududida yashab turgan shaxs iltimosnomani doimiy yashash yoki vaqtincha turgan joyidagi ichki ishlar organiga beradi.",
+      "3) Xorijda yashayotgan shaxs iltimosnomani bevosita Tashqi ishlar vazirligiga yuboradi.",
+      "4) Iltimosnoma va unga ilova qilinadigan hujjatlarda ularning tuzilish sanasi ko‘rsatilishi shart emas.",
+      "5) Uzrli sabablar bo‘lganda notarial tasdiqlangan iltimosnoma ishonchli shaxslar orqali berilishi mumkin."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "37-modda: iltimosnoma «O‘zbekiston Respublikasi Prezidenti nomiga ariza beruvchi tomonidan shaxsan beriladi» (1-fikr); O‘zbekiston hududida yashab turgan shaxs uni doimiy yashash yoki vaqtincha turgan joyidagi ichki ishlar organiga beradi (2-fikr); uzrli sabablar bo‘lganda (kasallik, konsullik muassasasi yo‘qligi) notarial tasdiqlangan iltimosnoma ishonchli shaxslar orqali berilishi mumkin (5-fikr). 3-fikr xato: xorijda yashayotgan shaxs iltimosnomani Tashqi ishlar vazirligiga emas, konsullik muassasasiga beradi. 4-fikr xato: iltimosnoma va hujjatlar tuzilish sanasi ko‘rsatilgan holda imzolanishi shart.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 37-modda: «…илтимоснома Ўзбекистон Республикаси Президенти номига ариза берувчи томонидан шахсан берилади. Ўзбекистон Республикаси ҳудудида яшаб турган шахс илтимосномани доимий яшаш ёки вақтинча турган жойидаги ички ишлар органига, хорижда яшаётган шахс эса консуллик муассасасига беради.»"
+  },
+  {
+   "id": 2253,
+   "action": "rewrite",
+   "reason": "Kazus 25-moddaning «e» bandiga mos emas edi: 19 yoshda ixtiyoriy olingan fuqarolik «d» bandiga taalluqli, «21 yosh» qoidasi esa voyaga yetmagan yoshda olinganiga tegishli. Kazus to‘g‘ri holatga moslab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Ravshan Germaniyada O‘zbekiston fuqarosi bo‘lgan ona va Germaniya fuqarosi bo‘lgan otadan tug‘ildi. Onasining iltimosnomasiga binoan u O‘zbekiston fuqaroligini oldi, otasining fuqaroligi asosida esa tug‘ilganda Germaniya fuqaroligini ham oldi. 2026-yilda Ravshan 22 yoshga to‘ldi, lekin Germaniya fuqaroligidan hali chiqmagan. Uning O‘zbekiston fuqaroligi qonunga ko‘ra qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Saqlanadi — chet davlat fuqaroligini ixtiyoriy ravishda emas, tug‘ilganlik bo‘yicha olgan",
+      "Saqlanadi — u 25 yoshga to‘lgunga qadar chet davlat fuqaroligidan chiqishga haqli",
+      "Yo‘qotiladi — 18 yoshga to‘lgan kundan e’tiboran chet davlat fuqaroligi saqlanmaydi",
+      "Yo‘qotiladi — 21 yoshga to‘lgunga qadar chet davlat fuqaroligidan chiqishni rasmiylashtirmagan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "25-modda «e» bandi: agar shaxs chet davlat fuqaroligini «tug‘ilganlik bo‘yicha yoxud chet davlat fuqarosi bo‘lgan otasining yoki onasining fuqaroligi asosida, voyaga yetmagan yoshida olgan bo‘lsa va yigirma bir yoshga to‘lgunga qadar chet davlat fuqaroligidan chiqishni rasmiylashtirmagan bo‘lsa» fuqarolik yo‘qotiladi. Ravshan 22 yoshda va chiqmagan — asos mavjud (yakuniy qaror Prezident farmoni bilan qabul qilinadi, 4-modda). Tug‘ilganlik bo‘yicha olinganlik uni himoya qilmaydi; «25 yosh» qonunda yo‘q; 18 yosh chegarasi ham noto‘g‘ri — qonun 21 yoshgacha muhlat beradi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 25-modda: «е) агар шахс чет давлатнинг фуқаролигини туғилганлик бўйича ёхуд чет давлат фуқароси бўлган отасининг ёки онасининг фуқаролиги асосида, вояга етмаган ёшида олган бўлса ва йигирма бир ёшга тўлгунига қадар чет давлат фуқаролигидан чиқишни расмийлаштирмаган бўлса.»"
+  },
+  {
+   "id": 2511,
+   "action": "rewrite",
+   "reason": "Stemda modda va subyekt noaniq edi («qanday?»), izohda 19–20-moddalar aralashtirilgan. 19-moddaning ikkinchi qismi bo‘yicha aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) O‘zbekiston fuqarosi bilan nikohda bo‘lgan fuqaroligi bo‘lmagan shaxsga nisbatan besh yillik uzluksiz yashash sharti qaysi holatda tatbiq etilmaydi?",
+    "payload": {
+     "options": [
+      "nikoh tuzilganidan keyin turmush o‘rtog‘i bilan O‘zbekistonda uzluksiz bir yil birga yashab kelayotgan bo‘lsa",
+      "nikohda kamida bitta umumiy farzand tug‘ilgan bo‘lsa, yashash muddatidan qat’i nazar",
+      "nikoh tuzilganidan keyin turmush o‘rtog‘i bilan O‘zbekistonda uzluksiz uch yil birga yashab kelayotgan bo‘lsa",
+      "nikoh qayd etilgan bo‘lsa va er-xotin chet elda kamida besh yil birga yashagan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-moddaning ikkinchi qismi: besh yillik yashash sharti «O‘zbekiston Respublikasi fuqarosi bilan nikohda bo‘lgan va nikoh tuzilganidan keyin O‘zbekiston Respublikasi hududida turmush o‘rtog‘i bilan birgalikda uzluksiz uch yil davomida yashab kelayotgan fuqaroligi bo‘lmagan shaxsga nisbatan tatbiq etilmaydi». Bir yil yetarli emas; umumiy farzand yoki chet elda birga yashash qonunda imtiyoz asosi sifatida ko‘rsatilmagan. Yashash O‘zbekiston hududida bo‘lishi shart.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 19-modda: «…Ўзбекистон Республикаси фуқароси билан никоҳда бўлган ва никоҳ тузилганидан кейин Ўзбекистон Республикаси ҳудудида турмуш ўртоғи билан биргаликда узлуксиз уч йил давомида яшаб келаётган фуқаролиги бўлмаган шахсга нисбатан татбиқ этилмайди.»"
+  },
+  {
+   "id": 2541,
+   "action": "rewrite",
+   "reason": "Fikrlar raqamlanmagan, «uzoq muddat chet elda yashash» fikri noaniq edi. 25-modda bo‘yicha bitta so‘z/raqam bilan buzilgan fikrlar bilan qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Quyidagilardan qaysilari O‘zbekiston fuqaroligini yo‘qotish asoslari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) chet davlatning harbiy xizmatiga yoki xavfsizlik organlariga xizmatga kirganlik",
+      "2) xorijda doimiy yashovchi shaxsning uch yil mobaynida uzrli sabablarsiz doimiy konsullik hisobiga turmaganligi",
+      "3) fuqarolikka qabul qilish bila turib yolg‘on ma’lumotlar yoki soxta hujjatlar taqdim etish natijasida amalga oshirilganligi",
+      "4) O‘zbekiston fuqarosining chet davlat fuqarosi bilan nikohdan o‘tganligi",
+      "5) shaxsning ixtiyoriy ravishda chet davlat fuqaroligini olganligi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25-moddaga ko‘ra fuqarolik, jumladan, quyidagi hollarda yo‘qotiladi: chet davlatning harbiy xizmatiga, xavfsizlik organlariga… xizmatga kirganlik (1-fikr); fuqarolikka qabul qilish bila turib yolg‘on ma’lumotlar yoki soxta hujjatlar taqdim etish natijasida amalga oshirilganlik (3-fikr); shaxs ixtiyoriy ravishda chet davlat fuqaroligini olganligi (5-fikr). 2-fikr xato: muddat uch yil emas, «yetti yil mobaynida uzrli sabablarsiz» konsullik hisobiga turmaslik. 4-fikr xato: 8-moddaga ko‘ra chet el fuqarosi bilan nikohdan o‘tish fuqarolikni o‘zgartirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 25-modda: «б) агар хорижда доимий яшовчи шахс етти йил мобайнида узрли сабабларсиз доимий консуллик ҳисобига турмаган бўлса; … д) агар шахс ихтиёрий равишда чет давлатнинг фуқаролигини олган бўлса»"
+  },
+  {
+   "id": 2557,
+   "action": "rewrite",
+   "reason": "Moslashtirishdagi barcha muddatlar (5, 3, 15, 7 yil) partiyadagi boshqa savollar bilan takrorlanardi, manba yo‘q edi. 19, 40, 42, 50-moddalardagi boshqa muddatlar bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19, 40, 42 va 50-moddalari) Qonunda belgilangan muddatlarni ular bilan bog‘liq harakatlar bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "3 ish kuni",
+      "15 kun",
+      "183 kun",
+      "1 yil"
+     ],
+     "right": [
+      "fuqarolikka qabul qilingan shaxs Prezident qarori kuchga kirgan kundan e’tiboran bu haqda xabardor qilinadigan muddat",
+      "Komissiya ko‘rib chiqishni tugatish haqida qaror qabul qilganidan keyin takroriy murojaat qabul qilinadigan muddat",
+      "iltimosnomani qabul qilgan organ hujjatlarning to‘g‘ri rasmiylashtirilganini tekshiradigan muddat",
+      "bir yil ichida chet elga chiqilganda O‘zbekistonda yashash uzluksiz hisoblanadigan eng ko‘p jami muddat"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "40-modda: iltimosnomani qabul qilgan organ hujjatlarning to‘g‘ri rasmiylashtirilganligini «uch ish kuni ichida» tekshiradi. 50-modda: shaxs Prezident qarori kuchga kirgan kundan e’tiboran «o‘n besh kunlik muddatda» xabardor qilinadi. 19-modda: fuqaroligi bo‘lmagan shaxs bir yil ichida jami 183 kundan ortiq bo‘lmagan muddatga chet elga chiqqan bo‘lsa, yashash uzluksiz hisoblanadi. 42-modda: ko‘rib chiqish tugatilgach takroriy murojaat bir yil o‘tgach qabul qilinadi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 19, 40, 42, 50-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 40-modda: «Илтимосномани қабул қилган ички ишлар органи ёки консуллик муассасаси ариза берувчи томонидан тақдим этилган ҳужжатларнинг тўғри расмийлаштирилганлигини уч иш куни ичида текширади.»"
+  },
+  {
+   "id": 2568,
+   "action": "rewrite",
+   "reason": "Qonun tuzilishi (bob/modda soni) bo‘yicha yodlash savoli edi, norma mazmuni so‘ralmagan. 46-modda (Fuqarolik masalalari komissiyasi) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 46-moddasi) Prezident huzuridagi Fuqarolik masalalari komissiyasi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Komissiya tarkibini Oliy Majlis Senati tasdiqlaydi.",
+      "2) Komissiya besh yil muddatga tuziladi.",
+      "3) Komissiya Prezident huzuridagi maslahat-ko‘maklashuvchi organdir.",
+      "4) Komissiya raisi, rais o‘rinbosari va boshqa a’zolari uning ishida jamoatchilik asosida ishtirok etadi.",
+      "5) Majlisda rais bo‘lmaganda uning vazifalari Komissiya kotibiga yuklatiladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "46-modda: Komissiya «besh yil muddatga» tuziladi (2-fikr); u «Prezident huzuridagi maslahat-ko‘maklashuvchi organdir» (3-fikr); raisi, rais o‘rinbosari va boshqa a’zolari uning ishida jamoatchilik asosida ishtirok etadi (4-fikr). 1-fikr xato: Komissiya tarkibini Senat emas, Prezident tasdiqlaydi. 5-fikr xato: rais bo‘lmaganda uning vazifalari kotibga emas, rais o‘rinbosariga yuklatiladi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 46-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 46-modda: «…беш йил муддатга Ўзбекистон Республикаси Президенти ҳузуридаги Фуқаролик масалалари комиссияси… тузилади. Комиссия Ўзбекистон Республикаси Президенти ҳузуридаги маслаҳат-кўмаклашувчи органдир. Комиссия таркиби Ўзбекистон Республикаси Президенти томонидан тасдиқланади.»"
+  },
+  {
+   "id": 2844,
+   "action": "rewrite",
+   "reason": "Stemda sana nimaga nisbatan so‘ralayotgani to‘liq emas edi va manba qavsi yo‘q. 6-moddaning birinchi qismi bo‘yicha aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qaysi sanaga qadar O‘zbekistonda doimiy yashash joyi bo‘yicha ro‘yxatga olingan hamda muqaddam chet davlat fuqaroligida bo‘lmagan shaxs xohish bildirgan taqdirda O‘zbekiston fuqarosi deb tan olinadi?",
+    "payload": {
+     "options": [
+      "1992-yil 28-iyul",
+      "2020-yil 1-aprel",
+      "2000-yil 1-yanvar",
+      "2005-yil 1-yanvar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-moddaning birinchi qismi: «2005 yil 1 yanvarga qadar O‘zbekiston Respublikasida doimiy yashash joyi bo‘yicha ro‘yxatga olingan hamda muqaddam chet davlat fuqaroligida bo‘lmagan shaxs xohish bildirgan taqdirda, O‘zbekiston Respublikasining fuqarosi deb tan olinadi». 1992-yil 28-iyul — 5-moddadagi fuqarolikka mansublik sanasi; 2020-yil 1-aprel — 6 va 45-moddalar amalga kiritilgan sana (58-modda); 2000-yil qonunda yo‘q. Bunday faktlarni tasdiqlovchi hujjatlar bo‘lmasa, ariza beruvchi ularni sud tartibida aniqlashi mumkin.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 6-modda: «2005 йил 1 январга қадар Ўзбекистон Республикасида доимий яшаш жойи бўйича рўйхатга олинган ҳамда муқаддам чет давлат фуқаролигида бўлмаган шахс хоҳиш билдирган тақдирда, Ўзбекистон Республикасининг фуқароси деб тан олинади.»"
+  },
+  {
+   "id": 2866,
+   "action": "rewrite",
+   "reason": "1586-savol bilan bir xil fakt (15 yil). 6-moddaning ikkinchi qismi bo‘yicha hisob-kitobli kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqaroligi bo‘lmagan shaxs Karina O‘zbekistonga 2013-yil mart oyida kelib, shu vaqtdan beri doimiy yashaydi va bu davrda hech qaysi davlat fuqaroligida bo‘lmagan. U 2005-yil 1-yanvarga qadar ro‘yxatga olinmagan. 2026-yil oktyabrda u o‘zini O‘zbekiston fuqarosi deb tan olish to‘g‘risida ariza berdi. Arizasi qonun bo‘yicha qanoatlantirilishi mumkinmi?",
+    "payload": {
+     "options": [
+      "Yo‘q — ariza berilgan kunga qadar kamida o‘n besh yil doimiy yashash talab etiladi",
+      "Ha — kamida o‘n yil doimiy yashash fuqaro deb tan olish uchun yetarli",
+      "Ha — fuqaroligi bo‘lmagan shaxs yashash muddatidan qat’i nazar tan olinadi",
+      "Yo‘q — kamida yigirma yil doimiy yashash talab etiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-moddaning ikkinchi qismi: ariza bilan murojaat qilgan kunga qadar O‘zbekistonda «kamida o‘n besh yil doimiy yashab kelayotgan» va bu davrda chet davlat fuqaroligida bo‘lmagan shaxs fuqaro deb tan olinadi. Karina 2013-yil martdan 2026-yil oktyabrgacha taxminan 13 yil 7 oy yashagan — 15 yil to‘lmagan. 2005-yil 1-yanvargacha ro‘yxatga olinmagani uchun birinchi qism ham qo‘llanilmaydi. O‘n va yigirma yillik muddatlar qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 6-modda: «…мурожаат қилган кунга қадар Ўзбекистон Республикасида камида ўн беш йил доимий яшаб келаётган ва мазкур давр мобайнида чет давлат фуқаролигида бўлмаган шахс Ўзбекистон Республикасининг фуқароси деб тан олинади.»"
+  },
+  {
+   "id": 2927,
+   "action": "rewrite",
+   "reason": "19-moddadagi 5 yillik muddat partiyada 4 marta takrorlanardi. 21-modda (alohida tartibda qabul qilish) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Fuqarolikka qabul qilish to‘g‘risidagi quyidagi fikrlardan qaysi biri TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Fuqarolik masalalari komissiyasi o‘z qarori bilan 19-modda talablarisiz fuqarolik berishi mumkin",
+      "Vatandoshlarga fuqarolik faqat 19-moddadagi besh yillik yashash sharti bajarilganda beriladi",
+      "Kamida uch yil uzluksiz yashagan har qanday shaxsga 19-modda talablarisiz fuqarolik beriladi",
+      "Prezident milliy manfaatlardan kelib chiqib, 19 va 20-moddalar talablarisiz fuqarolik berishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: «O‘zbekiston Respublikasi Prezidenti milliy manfaatlardan kelib chiqib, chet davlatlarning fuqarolariga va fuqaroligi bo‘lmagan shaxslarga ushbu Qonunning 19 va 20-moddalari talablari qo‘llanilmagan holda O‘zbekiston Respublikasining fuqaroligini berishi mumkin» — bu alohida tartib. Komissiya maslahat-ko‘maklashuvchi organ, fuqarolikni o‘zi bermaydi (46-modda). Vatandoshlar uchun 20-moddadagi soddalashtirilgan tartibda besh yillik yashash sharti yo‘q. Uch yillik muddat faqat fuqaro bilan nikohdagi shaxslarga (19-moddaning ikkinchi qismi) taalluqli va u boshqa shartlarni bekor qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 21-modda: «Ўзбекистон Республикаси Президенти миллий манфаатлардан келиб чиқиб, чет давлатларнинг фуқароларига ва фуқаролиги бўлмаган шахсларга ушбу Қонуннинг 19 ва 20-моддалари талаблари қўлланилмаган ҳолда Ўзбекистон Республикасининг фуқаролигини бериши мумкин.»"
+  },
+  {
+   "id": 2975,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q edi, faktni to‘g‘ridan-to‘g‘ri so‘raydigan oson savol edi. 22-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Bahrom 2015-yilda O‘zbekiston fuqaroligidan chiqqan, 2021-yilda iltimosnomasi asosida fuqaroligini tikladi, 2024-yilda esa yana fuqarolikdan chiqdi. 2026-yilda u fuqarolikni yana tiklash to‘g‘risida iltimosnoma bermoqchi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Iltimosnoma umumiy tartibda ko‘rib chiqiladi — qayta tiklashlar soni qonunda cheklanmagan",
+      "Iltimosnoma qanoatlantirilmaydi — qayta tiklash huquqidan faqat bir marta foydalanish mumkin",
+      "Ikkinchi marta qayta tiklash faqat Konstitutsiyaviy sudning ruxsati bilan amalga oshiriladi",
+      "Ikkinchi marta qayta tiklash fuqarolikdan chiqqanidan keyin besh yil o‘tgach mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: «O‘zbekiston Respublikasining fuqaroligini bir martadan ortiq tiklashga yo‘l qo‘yilmaydi». Bahrom 2021-yilda bu huquqdan foydalangan, shuning uchun yangi tiklash iltimosnomasi qanoatlantirilmaydi (u boshqa asoslar, masalan, umumiy tartibda qabul qilish orqali murojaat qilishi mumkin). Tiklash 25-moddaning «a» va «g» bandlari bo‘yicha fuqarolikni yo‘qotganlarga ham taqiqlangan. Konstitutsiyaviy sud ruxsati yoki besh yillik kutish muddati qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun (O‘RQ-610), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 22-modda: «Ўзбекистон Республикасининг фуқаролигини бир мартадан ортиқ тиклашга йўл қўйилмайди.»"
+  },
+  {
+   "id": 61,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, variantlar absurd, kirill tutuq belgisi o‘rniga oddiy apostrof ishlatilgan edi. 7-moddaning oxirgi qismi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Malika televizordagi reklamada «suv o‘tkazmaydi» deb e’lon qilingan soatni sotib oldi. Birinchi yuvinishdayoq soat ishdan chiqdi va reklama noto‘g‘ri ekani aniqlandi. Qonunga ko‘ra Malikaga yetkazilgan zarar qanday qoplanadi?",
+    "payload": {
+     "options": [
+      "sotuvchi tomonidan tovar narxining yarmi miqdorida",
+      "faqat reklama tarqatuvchi tomonidan, narxi doirasida",
+      "ishlab chiqaruvchi (sotuvchi) tomonidan to‘liq hajmda",
+      "faqat ma’naviy zarar qismida, mulkiy zarar qoplanmaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "7-moddaning oxirgi qismi: «Noto‘g‘ri reklama oqibatida sotib olingan tovar (ish, xizmat) tufayli iste’molchiga yetkazilgan zarar ishlab chiqaruvchi (ijrochi, sotuvchi) tomonidan to‘liq hajmda qoplanishi lozim». Shuning uchun qisman (yarmi miqdorida) yoki faqat narx doirasida qoplash xato. Qonun javobgar sifatida ishlab chiqaruvchi, ijrochi va sotuvchini ko‘rsatadi; ma’naviy zarar esa alohida (22-modda) undiriladi va mulkiy zarar qoplanishini istisno qilmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 7-modda: «Нотўғри реклама оқибатида сотиб олинган товар (иш, хизмат) туфайли истеъмолчига етказилган зарар ишлаб чиқарувчи (ижрочи, сотувчи) томонидан тўлиқ ҳажмда қопланиши лозим.»"
+  },
+  {
+   "id": 117,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, oddiy apostrof ishlatilgan, variantlar «faqat …» shablonida edi. 30-modda (iste’molchilarning jamoat birlashmalari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Iste’molchilarning jamoat birlashmalari huquqlariga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) vakolatli davlat organlariga qonunchilikni takomillashtirish yuzasidan takliflar kiritish",
+      "2) sotuvchilarga nisbatan jarima qo‘llash to‘g‘risida majburiy ko‘rsatma berish",
+      "3) iste’molchilarga axborotga oid va maslahat xizmatlari ko‘rsatish",
+      "4) aholining iste’molchilikka oid savodxonligini oshirish bo‘yicha ma’rifiy ishlarni amalga oshirish",
+      "5) tovarlar sotilishini to‘xtatib turish to‘g‘risida qaror qabul qilish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "30-modda: iste’molchilarning jamoat birlashmalari «vakolatli davlat organlariga iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunchilikni takomillashtirish yuzasidan takliflar kiritish», iste’molchilarga axborotga oid va maslahat xizmatlari ko‘rsatish, aholining iste’molchilikka oid savodxonligini oshirish bo‘yicha ma’rifiy ishlarni amalga oshirish huquqiga ega (1, 3, 4). Jarima qo‘llash bo‘yicha majburiy ko‘rsatma berish (2) va tovar sotilishini to‘xtatish to‘g‘risida qaror qabul qilish (5) — jamoat birlashmalariga emas, davlat organlariga (25–26-moddalar) tegishli vakolatlar. Birlashmalar qonunchilikka muvofiq boshqa huquqlarga ham ega bo‘lishi mumkin, ammo hokimiyat vakolatlari ular uchun nazarda tutilmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 30-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 30-modda: «Истеъмолчиларнинг жамоат бирлашмалари қуйидаги ҳуқуқларга эга: ваколатли давлат органларига истеъмолчиларнинг ҳуқуқларини ҳимоя қилиш тўғрисидаги қонунчиликни такомиллаштириш юзасидан таклифлар киритиш; истеъмолчиларга ахборотга оид ва маслаҳат хизматлари кўрсатиш»"
+  },
+  {
+   "id": 127,
+   "action": "rewrite",
+   "reason": "Javob amaldagi qonunga zid edi: tovarni topshirish muddati buzilganda penya 1 emas, 0,5 foiz (12¹-modda, 2025-yil 31-iyuldagi O‘RQ-1078 tahririda). Manba qo‘shildi, 1 foizli penyalar bilan farq izohlandi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12¹-moddasi) Sotuvchi oldi-sotdi shartnomasida ko‘rsatilgan muddatda tovarni iste’molchiga topshirmasa, kechiktirilgan har bir vaqt birligi uchun majburiyatning bajarilmagan qismining ___ miqdorida iste’molchiga penya to‘laydi.",
+    "payload": {
+     "options": [
+      "0,5 foizi",
+      "1 foizi",
+      "0,1 foizi",
+      "3 foizi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12¹-modda: sotuvchi tovarni topshirish majburiyatini bajarmasa, «kechiktirilgan har bir vaqt birligi… uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida» penya to‘laydi, penyaning umumiy summasi topshirilmagan tovar bahosidan oshmasligi kerak. 1 foiz — nuqsonli tovarni almashtirish (14-modda) va nuqsonni bartaraf etish (15-modda) muddatlari buzilganda tovar narxidan to‘lanadigan penya, u bu holatga tegishli emas. 0,1 va 3 foiz qonunda nazarda tutilmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 12¹-modda: «…сотувчи кечиктирилган ҳар бир вақт бирлиги (шартномада кўрсатилган дақиқа, соат, кун) учун мажбуриятнинг бажарилмаган қисмининг 0,5 фоизи миқдорида истеъмолчига пеня тўлайди»"
+  },
+  {
+   "id": 178,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q edi, izohdagi «1 yilgacha» qonunga zid (kafolat belgilanmagan tovar bo‘yicha — olti oy). 13-modda muddatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Iste’molchi nuqsonli tovar bo‘yicha talablarini qaysi muddatlarda aniqlangan nuqsonlar uchun qo‘yishi mumkin?",
+    "payload": {
+     "statements": [
+      "1) kafolat va yaroqlilik muddati belgilanmagan tovarlar bo‘yicha — bir yil mobaynida",
+      "2) tovarning kafolat muddati yoxud yaroqlilik muddati mobaynida",
+      "3) ko‘chmas mulk bo‘yicha — iste’molchiga o‘tkazilgan kundan e’tiboran ikki yil mobaynida (shartnomada uzoqroq muddat bo‘lmasa)",
+      "4) ko‘chmas mulk bo‘yicha — iste’molchiga o‘tkazilgan kundan e’tiboran besh yil mobaynida",
+      "5) mavsumiy tovarlar bo‘yicha — Hukumat belgilagan muddat mobaynida"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: iste’molchi o‘z huquqlarini nuqsonlar «tovarning kafolat muddati yoxud yaroqlilik muddati mobaynida» (2-fikr); kafolat va yaroqlilik muddati belgilanmagan tovarlar bo‘yicha «olti oy mobaynida»; ko‘chmas mulk bo‘yicha iste’molchiga o‘tkazilgan kundan e’tiboran ikki yil mobaynida (agar shartnomada uzoqroq muddat bo‘lmasa) (3-fikr); mavsumiy tovarlar uchun Hukumat belgilagan muddat mobaynida (5-fikr) aniqlanganda ro‘yobga chiqarishi mumkin. 1-fikr xato: bir yil emas, olti oy. 4-fikr xato: ko‘chmas mulk uchun besh emas, ikki yil.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 13-modda: «кафолат муддати ва яроқлилик муддати белгиланмаган товарлар бўйича олти ой мобайнида; кўчмас мулк истеъмолчига ўтказилган кундан эътиборан икки йил мобайнида»"
+  }
+ ]
+}

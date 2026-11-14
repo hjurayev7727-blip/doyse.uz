@@ -1,0 +1,1424 @@
+{
+ "batch": 58,
+ "items": [
+  {
+   "id": 130,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 15, 18, 25-moddalari) Moddani uning nomi bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "context": null,
+    "payload": {
+     "left": [
+      "9-modda",
+      "15-modda",
+      "18-modda",
+      "25-modda"
+     ],
+     "right": [
+      "Bolaning o‘z fikrini ifoda etish huquqi kafolatlari",
+      "Ijtimoiy himoyaga muhtoj bolalarning jamiyatga uyg‘unlashish huquqi kafolatlari",
+      "Bolaning individuallikka va uni saqlab qolishga bo‘lgan huquqi kafolatlari",
+      "Bolaning turar joyga bo‘lgan huquqlari kafolatlari",
+      "Bolaning xususiy mulkka bo‘lgan huquqi kafolatlari"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      4,
+      1
+     ]
+    },
+    "explanation": "Qonunda moddalar nomi: 9-modda — «Bolaning individuallikka va uni saqlab qolishga bo‘lgan huquqi kafolatlari», 15-modda — «Bolaning o‘z fikrini ifoda etish huquqi kafolatlari», 18-modda — «Bolaning xususiy mulkka bo‘lgan huquqi kafolatlari», 25-modda — «Ijtimoiy himoyaga muhtoj bolalarning jamiyatga uyg‘unlashish huquqi kafolatlari». Ortiqcha variant — turar joyga bo‘lgan huquqlar kafolatlari — 19-moddaning nomi bo‘lib, jadvalning chap ustunida bunday modda yo‘q.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 9, 15, 18, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 9, 15, 18, 25-modda: «9-modda. Bolaning individuallikka va uni saqlab qolishga bo‘lgan huquqi kafolatlari … 25-modda. Ijtimoiy himoyaga muhtoj bolalarning jamiyatga uyg‘unlashish huquqi kafolatlari»"
+  },
+  {
+   "id": 357,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10, 14, 19-moddalari) Organni Qonunda unga yuklatilgan vazifa bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "context": null,
+    "payload": {
+     "left": [
+      "Sud",
+      "Vasiylik va homiylik organi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasining diplomatik vakolatxonalari"
+     ],
+     "right": [
+      "Chet elda qonuniy vakillari hamrohligisiz turgan bolalar — O‘zbekiston fuqarolarining hisobini yuritadi",
+      "Bolaning chet elga safari bo‘yicha ota va ona o‘rtasidagi kelishmovchilikni hal qiladi",
+      "Vasiylik belgilangan bolaning mulkidagi turar joyni o‘zga shaxsga o‘tkazishga rozilik beradi",
+      "Bolalar bilan ishlashi taqiqlangan shaxslar reyestrini yuritish tartibini belgilaydi",
+      "Bola huquqlariga oid xalqaro shartnomalarni ratifikatsiya qiladi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    "explanation": "14-modda: chet elga safar masalasi bo‘yicha «ota va ona … o‘rtasidagi har qanday kelishmovchilik sud tomonidan hal qilinadi»; diplomatik vakolatxonalar «chet elda qonuniy vakillari hamrohligisiz turgan bolalarning … hisobini yuritadi». 19-modda: vasiylik yoki homiylik belgilangan bolaning turar joyini o‘zga shaxsga o‘tkazish uchun «vasiylik yoki homiylik organining roziligi talab qilinadi». 10-modda yettinchi qismi: oltinchi qismda ko‘rsatilgan (bolalar bilan ishlashi taqiqlangan) shaxslar reyestrini yuritish tartibi «Vazirlar Mahkamasi tomonidan belgilanadi». Xalqaro shartnomalarni ratifikatsiya qilish bu Qonunda chap ustundagi organlarning birortasiga yuklatilmagan — bu ortiqcha variant.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 10, 14, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 10, 14, 19-modda: «Ushbu masala bo‘yicha ota va ona yoki ota-onaning o‘rnini bosuvchi shaxslar o‘rtasidagi har qanday kelishmovchilik sud tomonidan hal qilinadi»"
+  },
+  {
+   "id": 416,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) 9 yoshli Dilnozaning ota-onasi ota-onalik huquqidan mahrum qilindi. Qizning buvisi Karima opa uni o‘z tarbiyasiga olishga tayyor va bu vazifani bajarishga qodir. Tuman vasiylik va homiylik organi esa bolani darhol ixtisoslashtirilgan muassasaga joylashtirishni taklif qildi. Qonunga ko‘ra qaysi yondashuv to‘g‘ri?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Karima opa boshqa nomzodlar bilan teng asosda, umumiy navbat tartibida ko‘riladi",
+      "Muassasaga joylashtirish ustuvor, chunki u to‘liq davlat ta’minotini kafolatlaydi",
+      "Karima opaga imtiyozli huquq beriladi, muassasaga joylashtirish esa oxirgi chora",
+      "Karima opa faqat bola o‘n to‘rt yoshga to‘lgach g‘amxo‘rlikni o‘z zimmasiga ola oladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "24-modda: «Ota-ona qaramog‘idan mahrum bo‘lgan bola to‘g‘risida g‘amxo‘rlik qilishda imtiyozli huquq bu vazifani bajarishga qodir bo‘lgan qarindoshlariga beriladi»; «Bolani oilaga joylashtirishning imkoniyati bo‘lmagan taqdirda, uni ixtisoslashtirilgan muassasalarga joylashtirish oxirgi choradir». Buvi qodir bo‘lgani uchun unga ustunlik beriladi. Muassasa ustuvor emas, balki oxirgi chora. O‘n to‘rt yosh — vasiylik va homiylik chegarasi (3-modda), u qarindoshning g‘amxo‘rlik qilishini cheklamaydi. Qarindosh boshqa nomzodlar bilan teng emas, imtiyozga ega.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 24-modda: «Bolani oilaga joylashtirishning imkoniyati bo‘lmagan taqdirda, uni ixtisoslashtirilgan muassasalarga joylashtirish oxirgi choradir»"
+  },
+  {
+   "id": 420,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Bolaning axborot olish huquqi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) har bir bola o‘zining sog‘lig‘i, axloqiy va ma’naviy kamol topishiga ziyon yetkazmaydigan axborotni olish huquqiga ega",
+      "2) huquqbuzarliklar sodir etilishiga sabab bo‘luvchi ommaviy axborot vositalaridan foydalanish taqiqlanadi",
+      "3) bolaning axborot izlash, olish va tarqatish huquqi hech qanday holatda cheklanmaydi",
+      "4) inson qadr-qimmatini tahqirlovchi filmlarni namoyish etish taqiqlanadi",
+      "5) bola axborot izlash huquqini faqat qonuniy vakilining yozma roziligi bilan amalga oshiradi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda: «Har bir bola har qanday axborotni izlash, olish va tarqatish huquqiga ega, qonunda nazarda tutilgan cheklashlar bundan mustasno». 1-fikr to‘g‘ri: bu 16-moddaning birinchi qismi. 2-fikr to‘g‘ri: uchinchi qism shunday OAVdan foydalanishni taqiqlaydi. 3-fikr xato: ikkinchi qism bu huquqni «qonunda nazarda tutilgan cheklashlar bundan mustasno» deb beradi. 4-fikr to‘g‘ri: uchinchi qismda filmlarni namoyish etish taqiqi bor. 5-fikr xato: 16-moddada bunday rozilik sharti yo‘q. Demak, to‘g‘ri fikrlar — 1, 2, 4.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 16-modda: «Har bir bola har qanday axborotni izlash, olish va tarqatish huquqiga ega, qonunda nazarda tutilgan cheklashlar bundan mustasno»"
+  },
+  {
+   "id": 455,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilari Qonunda davlat hokimiyati va boshqaruvi organlarining bola huquqlarini ta’minlash bo‘yicha vakolatlari sifatida sanab o‘tilgan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) bola huquqlarini ta’minlash bo‘yicha ustuvor yo‘nalishlarni belgilash",
+      "2) bolani farzandlikka olish to‘g‘risidagi ishlarni ko‘rib chiqish va hal etish",
+      "3) davlatga qarashli bolalar muassasalarining moddiy-texnika bazasini mustahkamlash chora-tadbirlarini ko‘rish",
+      "4) voyaga yetmaganlarga nisbatan jinoyat ishlari bo‘yicha hukm chiqarish",
+      "5) ijtimoiy himoyaga muhtoj bolalarni qo‘llab-quvvatlash masalalarini hal etish"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda birinchi qismi: davlat hokimiyati va boshqaruvi organlari «o‘z vazifalari doirasida» yagona davlat siyosatini shakllantirish, ustuvor yo‘nalishlarni belgilash, qonunchilikni ijro etish va boshqa vakolatlarni amalga oshiradi. 1-fikr to‘g‘ri: 5-modda birinchi qismining uchinchi xatboshisi. 2-fikr xato: 5-moddadagi ro‘yxatda bunday vakolat yo‘q. 3-fikr to‘g‘ri: ro‘yxatda aynan shunday xatboshi bor. 4-fikr xato: bu sud odil sudlovi funksiyasi, 5-moddada sanalmagan. 5-fikr to‘g‘ri: ro‘yxatning oxirgi xatboshisi. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 5-modda: «bola huquqlarini ta’minlash bo‘yicha ustuvor yo‘nalishlarni belgilash; … ijtimoiy himoyaga muhtoj bolalarni qo‘llab-quvvatlash masalalarini hal etish»"
+  },
+  {
+   "id": 507,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11¹-moddasi) Jinoyat protsessining ishtirokchisi bo‘lgan bola huquqlarini himoya qilish kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlat sudga qadar ish yuritishning va sud muhokamasining barcha bosqichlarida bolalarning protsessual huquqlariga rioya etilishi bo‘yicha choralar ko‘radi",
+      "2) bolaga ruhiy ta’sir o‘tkazishga prokurorning yozma ruxsati bilan yo‘l qo‘yiladi",
+      "3) sud muhokamasida bolaga nisbatan protsessual harakatlar qonuniy vakili ishtirokisiz bajarilishi mumkin",
+      "4) qonunchilikda nazarda tutilgan hollarda protsessual harakatlar bolaning katta yoshdagi yaqin qarindoshi yoki pedagog ishtirokida bajarilishi mumkin",
+      "5) qonunchilikda jinoyat protsessi ishtirokchilari bo‘lgan bolalar uchun boshqa kafolatlar ham nazarda tutilishi mumkin"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 2, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11¹-modda: «Sudga qadar ish yuritish va sud muhokamasi jarayonida bolalarga nisbatan ular qonuniy vakillarining ishtirokisiz amalga oshiriladigan protsessual harakatlarni bajarish taqiqlanadi». 1-fikr to‘g‘ri: bu 11¹-moddaning birinchi qismi. 2-fikr xato: ikkinchi qism bolaga «har qanday ruhiy yoki jismoniy ta’sir o‘tkazish»ni istisnosiz taqiqlaydi. 3-fikr xato: uchinchi qism bunday harakatlarni sudga qadar ish yuritishda ham, sud muhokamasida ham taqiqlaydi. 4-fikr to‘g‘ri: uchinchi qismning ikkinchi gapi. 5-fikr to‘g‘ri: beshinchi qism. Demak, to‘g‘ri fikrlar — 1, 4, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 11¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 11¹-modda: «Bolaga har qanday ruhiy yoki jismoniy ta’sir o‘tkazish, uni ko‘rsatmalar berishga yoki aybini tan olishga majburlash taqiqlanadi»"
+  },
+  {
+   "id": 606,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Davlat ___ to‘lmagan ishlovchi shaxslarga ishni ta’lim bilan qo‘shib olib borishi uchun zarur sharoitlarni yaratib berish orqali bolaning mehnat qilish huquqi ta’minlanishini kafolatlaydi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "yigirma bir yoshga",
+      "o‘n besh yoshga",
+      "o‘n olti yoshga",
+      "o‘n sakkiz yoshga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "20-moddaning to‘rtinchi qismi: «Davlat o‘n sakkiz yoshga to‘lmagan ishlovchi shaxslarga ishni ta’lim bilan qo‘shib olib borishi uchun zarur sharoitlarni yaratib berish … orqali bolaning mehnat qilish huquqi ta’minlanishini kafolatlaydi». Kafolat butun «bola» doirasini — voyaga yetmaganlarni qamraydi. O‘n olti yosh — ishga qabul qilishning umumiy yoshi, o‘n besh yosh — o‘quvchilarni yengil ishga qabul qilish yoshi; yigirma bir yosh bu Qonunda umuman qo‘llanilmaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 20-modda: «Davlat o‘n sakkiz yoshga to‘lmagan ishlovchi shaxslarga ishni ta’lim bilan qo‘shib olib borishi uchun zarur sharoitlarni yaratib berish»"
+  },
+  {
+   "id": 923,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) 15 yoshli Bekzod maktabni tashlab ketgan va hech qaysi ta’lim tashkilotida o‘qimaydi. “Baraka” MChJ otasining yozma roziligini olib, uni to‘liq ish kuni asosida sotuvchi lavozimiga ishga qabul qilmoqchi. Qonunga ko‘ra bunga yo‘l qo‘yiladimi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Yo‘l qo‘yiladi, faqat vasiylik va homiylik organining ruxsati kerak",
+      "Yo‘l qo‘yiladi, chunki otasining yozma roziligi olingan",
+      "Yo‘l qo‘yilmaydi, ishga qabul qilish umumiy qoidaga ko‘ra o‘n olti yoshdan",
+      "Yo‘l qo‘yilmaydi, ishga qabul qilish faqat o‘n sakkiz yoshdan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "20-moddaning ikkinchi qismi: «Ishga qabul qilishga o‘n olti yoshdan yo‘l qo‘yiladi». O‘n besh yoshdan ota-onadan birining yozma roziligi bilan ishga olish faqat ta’lim tashkilotlari o‘quvchilarining o‘qishdan bo‘sh vaqtidagi yengil ishi uchun istisno (uchinchi qism); Bekzod o‘quvchi emas va to‘liq ish kunida ishlamoqchi. Shuning uchun otaning roziligi yetarli emas, vasiylik organining ruxsati bilan ham bu istisno vujudga kelmaydi. O‘n sakkiz yosh esa ishga qabul qilish yoshi emas.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 20-modda: «Ishga qabul qilishga o‘n olti yoshdan yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 1025,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Ijtimoiy himoyaga muhtoj bolalarning ta’lim olish huquqi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlat maxsus pedagogik yondashuvga ehtiyoji bo‘lgan ijtimoiy himoyaga muhtoj bolalarning bilim olishini kafolatlovchi zarur mablag‘lar ajratadi",
+      "2) ijtimoiy himoyaga muhtoj bolalar oliy ta’lim tashkilotlariga imtihonsiz qabul qilinadi",
+      "3) psixologik-tibbiy-pedagogik komissiyaning tavsiyasi bo‘lgan taqdirda ota-onalar ta’lim muassasasi turini tanlash huquqiga ega",
+      "4) ta’lim muassasasi turini ota-onalarning xohishidan qat’i nazar vasiylik va homiylik organi belgilaydi",
+      "5) ijtimoiy himoyaga muhtoj bolalarga o‘rta maxsus, professional va oliy ta’lim tashkilotlariga o‘qishga kirishda qonunchilik bilan imtiyozlar belgilanishi mumkin"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "29-modda: «Ijtimoiy himoyaga muhtoj bolalarga o‘rta maxsus, professional va oliy ta’lim tashkilotlariga o‘qishga kirishda qonunchilik bilan imtiyozlar belgilanishi mumkin». 1-fikr to‘g‘ri: 29-moddaning birinchi qismi. 2-fikr xato: to‘rtinchi qism imtihonsiz qabulni emas, qonunchilik bilan imtiyozlar belgilanishi mumkinligini nazarda tutadi. 3-fikr to‘g‘ri: uchinchi qism (2026-yil 11-sentabrdagi tahrir). 4-fikr xato: uchinchi qismga ko‘ra turni ota-onalar o‘z xohish-istagiga ko‘ra tanlaydi. 5-fikr to‘g‘ri: to‘rtinchi qism. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 29-modda: «Psixologik-tibbiy-pedagogik komissiyaning tavsiyasi bo‘lgan taqdirda, … ota-onalari o‘z xohish-istagiga ko‘ra … ta’lim … muassasasi turini tanlash huquqiga ega»"
+  },
+  {
+   "id": 1138,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilari Qonunga ko‘ra bolaning qonuniy vakillari hisoblanadi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) farzandlikka oluvchilar",
+      "2) bolaning katta yoshdagi aka-ukalari va opa-singillari",
+      "3) “Inson” ijtimoiy xizmatlar markazlari",
+      "4) bola o‘qiyotgan umumiy o‘rta ta’lim tashkilotining direktori",
+      "5) vasiylar va homiylar"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «bolaning qonuniy vakillari — ota-onalar, farzandlikka oluvchilar, vasiylar, homiylar, shuningdek “Inson” ijtimoiy xizmatlar markazlari». 1-fikr to‘g‘ri: 3-moddadagi ro‘yxatda bor. 2-fikr xato: ular qonuniy vakillar ro‘yxatiga kiritilmagan. 3-fikr to‘g‘ri: 2026-yil 11-sentabrdagi O‘RQ-1174-son Qonun bilan ro‘yxatga qo‘shilgan. 4-fikr xato: ta’lim tashkiloti rahbari qonuniy vakil sifatida sanalmagan. 5-fikr to‘g‘ri: 3-moddadagi ro‘yxatda bor. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 3-modda: «bolaning qonuniy vakillari — ota-onalar, farzandlikka oluvchilar, vasiylar, homiylar, shuningdek “Inson” ijtimoiy xizmatlar markazlari»"
+  },
+  {
+   "id": 1296,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) 15 yoshli Nodira shifokordan rejali jarrohlik operatsiyasi, uning foydasi va xavflari haqida to‘liq ma’lumot oldi hamda operatsiyadan voz kechishini bildirdi. Qonunga ko‘ra Nodira tibbiy aralashuvni rad etish huquqiga egami?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ega emas, bu huquq faqat voyaga yetgan shaxsga beriladi",
+      "Ega, chunki u o‘n to‘rt yoshdan katta va xabardor holda qaror qilmoqda",
+      "Ega emas, bu huquq faqat o‘n olti yoshdan katta bolaga beriladi",
+      "Ega, lekin faqat vasiylik va homiylik organining ruxsati bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: «O‘n to‘rt yoshdan katta yoshdagi bola ma’lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqiga ega». Nodira 15 yoshda va to‘liq ma’lumot olgan, demak huquq unga tegishli. O‘n olti yosh va voyaga yetish sharti Qonunda yo‘q; vasiylik organining ruxsati ham talab qilinmaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 22-modda: «O‘n to‘rt yoshdan katta yoshdagi bola ma’lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqiga ega»"
+  },
+  {
+   "id": 1663,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunga ko‘ra bola (bolalar) deb kim tushuniladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘n olti yoshga to‘lgunga qadar bo‘lgan shaxs",
+      "O‘n to‘rt yoshga to‘lgunga qadar bo‘lgan shaxs",
+      "Yigirma bir yoshga to‘lgunga qadar bo‘lgan shaxs",
+      "O‘n sakkiz yoshga to‘lgunga qadar bo‘lgan shaxs"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: «bola (bolalar) — o‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs (shaxslar)». O‘n to‘rt yosh — vasiylik va homiylik chegarasi, o‘n olti yosh — ishga qabul qilishning umumiy yoshi; ular bola tushunchasini belgilamaydi. Yigirma bir yosh bu Qonunda qo‘llanilmaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 3-modda: «bola (bolalar) — o‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs (shaxslar)»"
+  },
+  {
+   "id": 1695,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) 10 yoshli Sardorning ota-onasi avtohalokatda vafot etdi. 2026-yil 3-martda tuman vasiylik va homiylik organi uni hisobga oldi, 2026-yil 20-martda esa Sardor davlat tarbiya muassasasiga tarbiyaga berildi. Qonunga ko‘ra Sardor qaysi kundan e’tiboran to‘liq davlat ta’minotida bo‘ladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘n to‘rt yoshga to‘lgan kundan",
+      "2026-yil 3-martdan",
+      "Ota-onasi vafot etgan kundan",
+      "2026-yil 20-martdan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "27¹-moddaning birinchi qismi: yetim bolalar «davlat tarbiya, davolash-sog‘lomlashtirish, tibbiy-ijtimoiy muassasalariga, o‘rta maxsus, ta’lim muassasalariga tarbiyaga berilgan kundan e’tiboran to‘liq davlat ta’minotida bo‘ladi». Sardor muassasaga 20-martda berilgan. Vasiylik organida hisobga olingan kun ham, ota-ona vafot etgan kun ham bu muddatni boshlamaydi. O‘n to‘rt yosh — vasiylik va homiylik chegarasi, ta’minot bilan bog‘liq emas.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 27¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 27¹-modda: «… tarbiyaga berilgan kundan e’tiboran to‘liq davlat ta’minotida bo‘ladi»"
+  },
+  {
+   "id": 1722,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) Ushbu nafaqani to‘lash tartibi qaysi organ tomonidan belgilanadi?",
+    "context": "Mehribonlik uyida to‘liq davlat ta’minotida tarbiyalanayotgan 17 yoshli Zarina kollejni bitirib, ishga qabul qilinmoqda. Unga kiyim-bosh, poyabzal va boshqa ashyoviy ta’minot buyumlari sotib olish uchun nafaqa to‘lanishi kerak.",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+      "O‘zbekiston Respublikasi Moliya vazirligi",
+      "Tuman vasiylik va homiylik organi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27¹-moddaning ikkinchi qismi: to‘liq davlat ta’minotidagi bolalarga «ta’lim muassasalarini bitirayotganda, ishga qabul qilinayotganda kiyim-bosh, poyabzal va boshqa ashyoviy ta’minot buyumlari sotib olish uchun nafaqa to‘lash O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilangan tartibda amalga oshiriladi». Moliya vazirligi, Senat va vasiylik organiga Qonun bu vakolatni bermagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 27¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 27¹-modda: «… nafaqa to‘lash O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilangan tartibda amalga oshiriladi»"
+  },
+  {
+   "id": 1734,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Bolaning manfaatlariga taalluqli masalani hal qilayotgan vakolatli organ bolaning fikrini qaysi holatda ko‘rib chiqishi kerak?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat qonuniy vakili rozi bo‘lsa",
+      "Faqat bola o‘n to‘rt yoshga to‘lgan bo‘lsa",
+      "Faqat bola o‘n olti yoshga to‘lgan bo‘lsa",
+      "Uning yoshidan qat’i nazar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "15-modda (2026-yil 1-iyuldagi tahrir): vakolatli organlar va mansabdor shaxslar «bolaning fikrini, uning yoshidan qat’i nazar, ko‘rib chiqishi hamda bolaning eng ustun manfaatlaridan kelib chiqqan holda qarorlar qabul qilishi kerak». Qonun yosh chegarasini (o‘n to‘rt yoki o‘n olti) ham, qonuniy vakilning roziligini ham shart qilib qo‘ymaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 15-modda: «… bolaning fikrini, uning yoshidan qat’i nazar, ko‘rib chiqishi hamda bolaning eng ustun manfaatlaridan kelib chiqqan holda qarorlar qabul qilishi kerak»"
+  },
+  {
+   "id": 1778,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilari Qonunda ijtimoiy himoyaga muhtoj bolalar toifasiga kiritilgan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) muayyan yashash joyiga ega bo‘lmagan bolalar",
+      "2) chet el fuqaroligiga ega bo‘lgan bolalar",
+      "3) jinoiy javobgarlikka tortilgan va jazoni ijro etish muassasalarida turgan bolalar",
+      "4) ko‘p bolali oilalardagi bolalar",
+      "5) qurolli mojarolar va tabiiy ofatlar natijasida jabrlangan bolalar"
+     ],
+     "options": [
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: ijtimoiy himoyaga muhtoj bolalar — «yuzaga kelgan holatlar sababli og‘ir turmush sharoitida qolgan, davlat va jamiyat tomonidan alohida himoya qilishga hamda qo‘llab-quvvatlashga muhtoj bolalar». 1-fikr to‘g‘ri: 3-moddadagi ro‘yxatda bor. 2-fikr xato: fuqarolik belgisi ro‘yxatda yo‘q. 3-fikr to‘g‘ri: ro‘yxatda bor. 4-fikr xato: Qonunda «kam ta’minlangan oilalardagi bolalar» deyilgan, ko‘p bolalilik toifa emas. 5-fikr to‘g‘ri: ro‘yxatning oxirgi bandi. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 3-modda: «muayyan yashash joyiga ega bo‘lmagan bolalar; kam ta’minlangan oilalardagi bolalar; jinoiy javobgarlikka tortilgan va jazoni ijro etish muassasalarida turgan bolalar»"
+  },
+  {
+   "id": 1858,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Bolalar sog‘lomlashtirish, sport, ijodiy tashkilotlari hamda dam olishni va bo‘sh vaqtni uyushtiruvchi boshqa tashkilotlar qonunchilikka muvofiq ___ tomonidan ta’sis etiladi va qo‘llab-quvvatlanadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "davlat organlari",
+      "ota-onalar kengashlari",
+      "nodavlat notijorat tashkilotlari",
+      "mahalla fuqarolar yig‘inlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-moddaning uchinchi qismi: bunday tashkilotlar «qonunchilikka muvofiq davlat organlari tomonidan ta’sis etiladi va qo‘llab-quvvatlanadi». Ota-onalar kengashlari, nodavlat notijorat tashkilotlari va mahalla fuqarolar yig‘inlari bu normada ta’sischi sifatida ko‘rsatilmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 21-modda: «Bolalar sog‘lomlashtirish, sport, ijodiy tashkilotlari … qonunchilikka muvofiq davlat organlari tomonidan ta’sis etiladi va qo‘llab-quvvatlanadi»"
+  },
+  {
+   "id": 1918,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Bolaning g‘ayriqonuniy ko‘chirilishdan himoyalanish huquqi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) har bir bola g‘ayriqonuniy ko‘chirilishdan va chet eldan qaytarilmaslikdan himoyalanish huquqiga ega",
+      "2) ota-ona bolaning yo‘qolganligi haqida tegishli organlarga uch kun ichida xabar berishi shart",
+      "3) ota-ona hamrohligida bo‘lmagan bolalar ularning yoniga kafolatli qaytarilish huquqiga ega",
+      "4) ota-onasi vafot etgan deb e’lon qilingan, chet eldan qaytarilgan bolani joylashtirish choralarini diplomatik vakolatxona ko‘radi",
+      "5) qonuniy vakillari hamrohligisiz chet elda turgan bolalarni qaytarish masalalari O‘zbekiston Respublikasining xalqaro shartnomalari asosida hal qilinadi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 5",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda: «Ota-ona yoki ota-onaning o‘rnini bosuvchi shaxslar bolaning yo‘qolganligi haqida tegishli organlarga darhol xabar berishlari shart». 1-fikr to‘g‘ri: 14-moddaning birinchi qismi. 2-fikr xato: Qonunda «darhol xabar berishlari shart» deyilgan. 3-fikr to‘g‘ri: to‘rtinchi qism. 4-fikr xato: bu choralarni vasiylik va homiylik organi ko‘radi. 5-fikr to‘g‘ri: oltinchi qism. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 14-modda: «Qonuniy vakillari hamrohligisiz chet elda turgan bolalarni qaytarish masalalari O‘zbekiston Respublikasining xalqaro shartnomalari asosida hal qilinadi»"
+  },
+  {
+   "id": 1942,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Bolaning oilaviy muhitga bo‘lgan huquqi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) ota-onasining nikohdan ajralishi bolaning huquqlariga ta’sir qilmaydi",
+      "2) bola bobosi, buvisi, aka-ukalari va opa-singillari bilan ko‘rishish huquqiga ega",
+      "3) ota va ona turli davlatlarda yashasa, bola faqat O‘zbekistonda yashovchi ota (ona) bilan ko‘rishish huquqiga ega",
+      "4) ota-onasi bo‘lmagan bolaning oilada yashash huquqini fuqarolarning o‘zini o‘zi boshqarish organi ta’minlaydi",
+      "5) davolash muassasasida bo‘lgan bola ota-onasi bilan qonunchilikda belgilangan tartibda ko‘rishish huquqiga ega"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 2, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: «Ota va ona turli davlatlarda yashagan taqdirda ham bola ular bilan ko‘rishish huquqiga ega». 1-fikr to‘g‘ri: 13-moddaning uchinchi qismi. 2-fikr to‘g‘ri: uchinchi qism. 3-fikr xato: to‘rtinchi qismga ko‘ra bola bu holda ham ikkalasi bilan ko‘rishish huquqiga ega. 4-fikr xato: ikkinchi qismga ko‘ra bu huquqni vasiylik va homiylik organi ta’minlaydi. 5-fikr to‘g‘ri: beshinchi qism ekstremal vaziyatlar qatorida davolash muassasasida bo‘lishni ham sanaydi. Demak, to‘g‘ri fikrlar — 1, 2, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 13-modda: «Ota-onasining nikohdan ajralishi, nikohning haqiqiy emas deb topilishi yoki ota va onaning boshqa-boshqa yashashi bolaning huquqlariga ta’sir qilmaydi»"
+  },
+  {
+   "id": 1991,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) 12 yoshli Azizning otasi vafot etgan, onasi esa sud qarori bilan bedarak yo‘qolgan deb topilgan. Qonundagi tushunchalarga ko‘ra Aziz qaysi toifaga kiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Yetim bola, chunki bedarak yo‘qolish vafot etish bilan tenglashtiriladi",
+      "Ota-ona qaramog‘idan mahrum bo‘lgan bola, lekin yetim bola emas",
+      "Yetim bola, chunki u ikkala ota-onasining qaramog‘idan ham mahrum",
+      "Hech bir toifaga kirmaydi, chunki onasi rasman tirik hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «yetim bola — otasi ham, onasi ham vafot etgan yoki ular sud qaroriga binoan vafot etgan deb e’lon qilingan bola». Onasi vafot etgan deb e’lon qilinmagan, faqat bedarak yo‘qolgan deb topilgan, shuning uchun Aziz yetim emas. Shu moddaga ko‘ra ota-ona «bedarak yo‘qolgan … deb topilganligi» sababli «ota-ona yoki yagona ota (ona) qaramog‘idan mahrum bo‘lgan bola» — ota-ona qaramog‘idan mahrum bola. Bedarak yo‘qolganlik vafot etganlikka tenglashtirilmaydi, Aziz esa toifasiz ham qolmaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 3-modda: «yetim bola — otasi ham, onasi ham vafot etgan yoki ular sud qaroriga binoan vafot etgan deb e’lon qilingan bola»"
+  },
+  {
+   "id": 1996,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Qonunda bola hayotiga suiqasd qilish qanday baholangan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Eng og‘ir jinoyat",
+      "Og‘ir jinoyat",
+      "O‘ta og‘ir jinoyat",
+      "Ijtimoiy xavfli qilmish"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: «Yashash huquqi har bir bolaning uzviy huquqidir. Bola hayotiga suiqasd qilish eng og‘ir jinoyatdir». «O‘ta og‘ir», «og‘ir jinoyat» va «ijtimoiy xavfli qilmish» iboralari bu normada qo‘llanilmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 8-modda: «Yashash huquqi har bir bolaning uzviy huquqidir. Bola hayotiga suiqasd qilish eng og‘ir jinoyatdir»"
+  },
+  {
+   "id": 2044,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Kollej o‘quvchisi 15 yoshli Madina yozgi ta’til paytida “Baraka” MChJda yengil ishda ishlamoqchi. Ish uning sog‘lig‘iga zarar yetkazmaydi va o‘qishiga xalaqit bermaydi. Otasi uzoq muddatli xizmat safarida bo‘lgani sababli faqat onasi yozma rozilik berdi. Qonunga ko‘ra Madinani ishga qabul qilishga yo‘l qo‘yiladimi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Yo‘l qo‘yiladi, lekin vasiylik organining ruxsati ham shart",
+      "Yo‘l qo‘yilmaydi, ikkala ota-onaning yozma roziligi kerak",
+      "Yo‘l qo‘yilmaydi, yengil ishga faqat o‘n olti yoshdan olinadi",
+      "Yo‘l qo‘yiladi, ota-onadan birining yozma roziligi yetarli"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "20-moddaning uchinchi qismi: o‘quvchilarni yengil ishni o‘qishdan bo‘sh vaqtida bajarishi uchun «ular o‘n besh yoshga to‘lganidan keyin ota-onasidan birining yoki ota-onasining o‘rnini bosuvchi shaxslardan birining yozma roziligi bilan ishga qabul qilishga yo‘l qo‘yiladi». Madina 15 yoshda, kollej o‘quvchisi, ish yengil va ta’til vaqtida. Ikkala ota-onaning roziligi talab qilinmaydi; o‘n olti yosh — umumiy tartibdagi ishga qabul yoshi; vasiylik organining ruxsati bu normada yo‘q.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 20-modda: «… ular o‘n besh yoshga to‘lganidan keyin ota-onasidan birining yoki ota-onasining o‘rnini bosuvchi shaxslardan birining yozma roziligi bilan ishga qabul qilishga yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 2059,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11¹-moddasi) 16 yoshli Javohirga nisbatan o‘g‘rilik bo‘yicha jinoyat ishi tergov qilinmoqda. Tergov bosqichida Javohir va uning otasi himoyachidan yozma ravishda voz kechdi. Qonunga ko‘ra bu voz kechish qanday oqibatga olib keladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Prokurorning roziligi bilan haqiqiy deb tan olinadi",
+      "Haqiqiy hisoblanadi, himoyachi faqat sud muhokamasida qatnashadi",
+      "Haqiqiy emas deb hisoblanadi, himoyachi ishtiroki shartligicha qoladi",
+      "Otasining voz kechishi haqiqiy, Javohirniki esa haqiqiy emas"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11¹-modda: «Voyaga yetmagan shaxsning jinoyatlari to‘g‘risidagi ishlar bo‘yicha sudga qadar ish yuritishning va sud muhokamasining barcha bosqichlarida himoyachining ishtirok etishi shart. Bolaning va uning qonuniy vakillarining himoyachidan voz kechishi haqiqiy emas deb hisoblanadi». Demak, voz kechish tergovda ham, sudda ham kuchga ega emas. Prokuror roziligi bilan tan olish yoki faqat qonuniy vakilning voz kechishini haqiqiy deb hisoblash Qonunda nazarda tutilmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 11¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 11¹-modda: «Bolaning va uning qonuniy vakillarining himoyachidan voz kechishi haqiqiy emas deb hisoblanadi»"
+  },
+  {
+   "id": 2187,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Qonunga ko‘ra bolaning sog‘lig‘ini saqlash huquqi davlat tomonidan qaysi yo‘llar bilan ta’minlanadi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) malakali tibbiy xizmat ko‘rsatilishini tashkil qilish",
+      "2) kasbga yaroqlilikni aniqlashda ota-onalar hisobidan pullik tibbiy maslahat berish",
+      "3) talab darajasidagi sifatga ega oziq-ovqat mahsulotlari ishlab chiqarilishi va sotilishini nazorat qilish",
+      "4) sog‘lig‘ining holati to‘g‘risida bola uchun qulay tarzda zarur axborotni taqdim etish",
+      "5) bolalarni faqat ixtisoslashtirilgan bolalar shifoxonalarida davolash"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 3, 5",
+      "1, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: «Bolaning sog‘lig‘ini saqlash huquqi davlat tomonidan quyidagi yo‘llar bilan ta’minlanadi: malakali tibbiy xizmat ko‘rsatilishini tashkil qilish; …». 1-fikr to‘g‘ri: 22-moddaning to‘rtinchi qismidagi ro‘yxatda bor. 2-fikr xato: Qonunda Davlat budjeti mablag‘lari hisobidan bepul tibbiy maslahat berish deyilgan. 3-fikr to‘g‘ri: ro‘yxatda bor. 4-fikr to‘g‘ri: ro‘yxatning oxirgi bandi. 5-fikr xato: bunday cheklov ro‘yxatda yo‘q. Demak, to‘g‘ri fikrlar — 1, 3, 4.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 22-modda: «kasbga yaroqlilikni aniqlashda O‘zbekiston Respublikasining Davlat budjeti mablag‘lari hisobidan bepul tibbiy maslahat berish»"
+  },
+  {
+   "id": 2354,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Davlat bolaning qaysi ta’lim turlarini bepul va majburiy olishini kafolatlaydi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat umumiy o‘rta va o‘rta maxsus ta’lim",
+      "Umumiy o‘rta, o‘rta maxsus va oliy ta’lim (bakalavriat)",
+      "Umumiy o‘rta, o‘rta maxsus va boshlang‘ich professional ta’lim",
+      "Umumiy o‘rta, o‘rta professional va oliy ta’lim"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-moddaning ikkinchi qismi (2026-yil 5-fevraldagi O‘RQ-1117-son Qonun tahririda): «Davlat bolaning bepul majburiy umumiy o‘rta ta’lim, o‘rta maxsus ta’lim va boshlang‘ich professional ta’lim olishini kafolatlaydi». Oliy ta’lim bepul majburiy ta’lim qatoriga kirmaydi; boshlang‘ich professional ta’limni chiqarib tashlash ham amaldagi tahrirga zid.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 23-modda: «Davlat bolaning bepul majburiy umumiy o‘rta ta’lim, o‘rta maxsus ta’lim va boshlang‘ich professional ta’lim olishini kafolatlaydi»"
+  },
+  {
+   "id": 2364,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Vasiylik ___ bolalarga nisbatan belgilanadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "o‘n to‘rt yoshga to‘lmagan, homiylik esa o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan",
+      "o‘n ikki yoshga to‘lmagan, homiylik esa o‘n ikki yoshdan o‘n sakkiz yoshgacha bo‘lgan",
+      "o‘n besh yoshga to‘lmagan, homiylik esa o‘n besh yoshdan o‘n sakkiz yoshgacha bo‘lgan",
+      "o‘n olti yoshga to‘lmagan, homiylik esa o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: «Vasiylik o‘n to‘rt yoshga to‘lmagan, homiylik esa o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi». Chegara o‘n to‘rt yosh; o‘n ikki, o‘n besh va o‘n olti yosh bu ta’rifda qo‘llanilmaydi (o‘n besh va o‘n olti yosh 20-moddada mehnat bilan bog‘liq).",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 3-modda: «Vasiylik o‘n to‘rt yoshga to‘lmagan, homiylik esa o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi»"
+  },
+  {
+   "id": 2386,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Bolaning erkinlik va shaxsiy daxlsizlik huquqi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) bola qonunga asoslanmagan holda ushlab turilishi, hibsga olinishi, qamoqqa olinishi mumkin emas",
+      "2) bolaning xat-xabarlari vasiylik va homiylik organi tomonidan nazorat qilinadi",
+      "3) qasddan odam o‘ldirganlik uchun sudlangan shaxs sudlanganligi olib tashlangach bolalar bilan bevosita ishlashi mumkin",
+      "4) davlat ekspluatatsiya va zo‘ravonlikka duchor bo‘lgan bolalarga pedagogik, psixologik, tibbiy, yuridik yordam ko‘rsatish choralarini ko‘radi",
+      "5) terrorizm uchun ilgari hukm qilingan shaxslarning bolalar sog‘lomlashtirish va sport tashkilotlarida ishlashi taqiqlanadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 4, 5",
+      "1, 2, 3",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «Bola qonunga asoslanmagan holda ushlab turilishi, hibsga olinishi, qamoqqa olinishi mumkin emas». 1-fikr to‘g‘ri: 10-moddaning uchinchi qismi. 2-fikr xato: to‘rtinchi qismga ko‘ra davlat xat-xabarlar sir tutilishini ta’minlaydi. 3-fikr xato: oltinchi qism taqiqni «sudlanganlik holati tugatilganligidan yoki olib tashlanganligidan … qat’i nazar» belgilaydi. 4-fikr to‘g‘ri: beshinchi qism. 5-fikr to‘g‘ri: oltinchi qism. Demak, to‘g‘ri fikrlar — 1, 4, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 10-modda: «Qo‘llanilgan jazo chorasidan, sudlanganlik holati tugatilganligidan yoki olib tashlanganligidan … qat’i nazar, qasddan odam o‘ldirganlik … terrorizm uchun ilgari hukm qilingan shaxslarning … ishlashi … taqiqlanadi»"
+  },
+  {
+   "id": 2396,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Bolaning turar joyga bo‘lgan huquqlari kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) har bir bola turar joyli bo‘lish huquqiga ega",
+      "2) turar joy mulkdorining oila a’zosi bo‘lgan bola boshqa joyda yashasa, bu turar joyga nisbatan huquqini yo‘qotadi",
+      "3) tarbiya va davolash muassasalarida bo‘lgan yetim bolalar turar joydan foydalanish huquqini saqlab qoladi",
+      "4) turar joyni ijaraga oluvchining oila a’zosi bo‘lgan bola ijaraga olingan turar joyga nisbatan huquqqa ega bo‘lmaydi",
+      "5) vasiylari qaramog‘idagi ota-ona qaramog‘idan mahrum bolalar turar joyga bo‘lgan mulk huquqini saqlab qoladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: «Turar joy mulkdorining yoki turar joyni ijaraga oluvchining oila a’zolari bo‘lgan bolalar ular qayerda bo‘lishlaridan qat’i nazar … turar joyga nisbatan huquqqa ega bo‘ladi». 1-fikr to‘g‘ri: 19-moddaning birinchi qismi. 2-fikr xato: ikkinchi qismga ko‘ra bunday bolalar «qayerda bo‘lishlaridan qat’i nazar» huquqqa ega. 3-fikr to‘g‘ri: uchinchi qism. 4-fikr xato: ikkinchi qism ijaraga oluvchining oila a’zosi bo‘lgan bolalarga ham huquq beradi. 5-fikr to‘g‘ri: uchinchi qism. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 19-modda: «Turar joy mulkdorining yoki turar joyni ijaraga oluvchining oila a’zolari bo‘lgan bolalar ular qayerda bo‘lishlaridan qat’i nazar … huquqqa ega bo‘ladi»"
+  },
+  {
+   "id": 2419,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tushunchani uning Qonundagi ta’rifi bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "context": null,
+    "payload": {
+     "left": [
+      "Jismoniy va (yoki) ruhiy rivojlanishida nuqsonlari bo‘lgan bola",
+      "Nogironligi bo‘lgan bola",
+      "Ota-onaning o‘rnini bosuvchi shaxslar",
+      "Vasiylik va homiylik"
+     ],
+     "right": [
+      "Barqaror nuqsonlar oqibatida hayot faoliyati cheklanganligi munosabati bilan ijtimoiy yordamga muhtoj bola",
+      "Ota-ona qaramog‘idan mahrum bolalarni ta’minot, tarbiya va ta’lim berish maqsadida joylashtirishning huquqiy shakli",
+      "Nogironlikni belgilash uchun yetarli bo‘lmagan jismoniy, aqliy, sensor va (yoki) ruhiy nuqsonlari bo‘lgan bola",
+      "Yuzaga kelgan holatlar sababli og‘ir turmush sharoitida qolgan, alohida himoyaga muhtoj bolalar",
+      "Ota-onalik huquqini amalga oshiruvchi, lekin bolaning ota-onasi bo‘lmagan shaxslar — farzandlikka oluvchilar, vasiylar va homiylar"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      4,
+      1
+     ]
+    },
+    "explanation": "3-modda: nuqsonlari bo‘lgan bola — «nogironlikni belgilash uchun yetarli bo‘lmagan … nuqsonlari bo‘lgan bola»; nogironligi bo‘lgan bola — «barqaror … nuqsonlari mavjudligi oqibatida hayot faoliyati cheklanganligi munosabati bilan» yordamga muhtoj bola; ota-onaning o‘rnini bosuvchi shaxslar — «farzandlikka oluvchilar, vasiylar va homiylar»; vasiylik va homiylik — ota-ona qaramog‘idan mahrum bolalarni «joylashtirishning huquqiy shakli». Ortiqcha ta’rif «ijtimoiy himoyaga muhtoj bolalar» tushunchasiga tegishli, u chap ustunda yo‘q.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 3-modda: «jismoniy va (yoki) ruhiy rivojlanishida nuqsonlari bo‘lgan bola — nogironlikni belgilash uchun yetarli bo‘lmagan jismoniy, aqliy, sensor (sezgi) va (yoki) ruhiy nuqsonlari bo‘lgan bola»"
+  },
+  {
+   "id": 2689,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Davlat bolalarga qonunchilikka muvofiq hajmda ___ tibbiy yordamni kafolatlaydi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "imtiyozli",
+      "qisman to‘lanadigan",
+      "sug‘urta asosidagi",
+      "bepul"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "22-moddaning uchinchi qismi: «Davlat bolalarga qonunchilikka muvofiq hajmda bepul tibbiy yordamni kafolatlaydi». Imtiyozli, qisman to‘lanadigan yoki sug‘urta asosidagi yordam haqida bu normada so‘z yuritilmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 22-modda: «Davlat bolalarga qonunchilikka muvofiq hajmda bepul tibbiy yordamni kafolatlaydi»"
+  },
+  {
+   "id": 2696,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari Qonunda bola huquqlarini himoya qilish bo‘yicha davlat siyosatining asosiy yo‘nalishlari sifatida ko‘rsatilgan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) bolaning kamsitilishiga yo‘l qo‘ymaslik",
+      "2) bola huquqlarini himoya qilish sohasida faoliyatni amalga oshiruvchi kadrlar tayyorlash",
+      "3) bolalarni majburiy harbiy tayyorgarlikdan o‘tkazish",
+      "4) voyaga yetmaganlarning siyosiy partiyalarga a’zo bo‘lishini rag‘batlantirish",
+      "5) bolada huquqiy ong va huquqiy madaniyatni shakllantirish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: davlat siyosatining asosiy yo‘nalishlari qatorida «bolaning kamsitilishiga yo‘l qo‘ymaslik», «bolada huquqiy ong va huquqiy madaniyatni shakllantirish» sanab o‘tilgan. 1-fikr to‘g‘ri: 4-moddadagi ro‘yxatda bor. 2-fikr to‘g‘ri: ro‘yxatda bor. 3-fikr xato: bunday yo‘nalish ro‘yxatda yo‘q. 4-fikr xato: bunday yo‘nalish ro‘yxatda yo‘q. 5-fikr to‘g‘ri: ro‘yxatda bor. Demak, to‘g‘ri fikrlar — 1, 2, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 4-modda: «bolaning kamsitilishiga yo‘l qo‘ymaslik; … bolada huquqiy ong va huquqiy madaniyatni shakllantirish»"
+  },
+  {
+   "id": 2727,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Qonunga ko‘ra ushbu tashkilot bu xizmatga qanday asosda jalb etilishi mumkin?",
+    "context": "“Mehr ko‘prigi” nodavlat notijorat tashkiloti viloyatdagi yetim bolalar va ota-ona qaramog‘idan mahrum bo‘lgan bolalarga g‘amxo‘rlik ko‘rsatish hamda ularni tarbiyalash xizmatini taklif qildi.",
+    "payload": {
+     "options": [
+      "Davlat ijtimoiy buyurtmasi, autsorsing yoki boshqa turdagi shartnomalar asosida",
+      "Faqat bolalarning qonuniy vakillari bilan tuzilgan hadya shartnomasi asosida",
+      "Faqat O‘zbekiston Respublikasi Prezidentining alohida qarori asosida",
+      "Jalb etilishi mumkin emas, bu xizmat faqat davlat muassasalariga tegishli"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "24-moddaning sakkizinchi qismi (2026-yil 11-sentabrdagi O‘RQ-1174-son Qonun bilan kiritilgan): «Yetim bolalarga va ota-ona qaramog‘idan mahrum bo‘lgan bolalarga g‘amxo‘rlik ko‘rsatish hamda ularni tarbiyalash xizmatiga nodavlat tashkilotlar davlat ijtimoiy buyurtmasi, autsorsing yoki boshqa turdagi shartnomalar asosida jalb etilishi mumkin». Prezident qarori sharti, taqiq yoki faqat hadya shartnomasi Qonunda nazarda tutilmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 24-modda: «… nodavlat tashkilotlar davlat ijtimoiy buyurtmasi, autsorsing yoki boshqa turdagi shartnomalar asosida jalb etilishi mumkin»"
+  },
+  {
+   "id": 2888,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Otasi 12 yoshli Jasur bilan Dubayga sayohatga bordi, so‘ng bolani mehmonxonada yolg‘iz qoldirib, uni yaqin qarindoshlariga yoki vakolatli tashkilotga topshirmasdan O‘zbekistonga qaytib ketdi. Qonunga ko‘ra otaning bu harakati qanday oqibatga sabab bo‘ladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Nazoratsiz tashlab ketish sifatida qonunchilikka muvofiq javobgarlikka",
+      "Faqat bola mustaqil ravishda qaytib kelmagan taqdirdagina javobgarlikka",
+      "Bola o‘n to‘rt yoshga to‘lmagani uchun faqat vasiylik organining ogohlantirishiga",
+      "Faqat chet davlat qonunchiligi bo‘yicha javobgarlikka, O‘zbekistonda esa oqibatsiz"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-moddaning beshinchi qismi: bolani ota yoki ona tomonidan chet davlat hududida nazoratsiz qoldirish, «shu jumladan bolani o‘z ota-onasiga yoki yaqin qarindoshlariga yoxud … vakolatlarga ega bo‘lgan tashkilotga topshirmasdan qoldirish qonunchilikka muvofiq javobgarlikka sabab bo‘ladi». Otaning harakati aynan shu holat. Qonun javobgarlikni bolaning yoshiga, chet davlat qonunchiligiga yoki bolaning qaytib kelish-kelmasligiga bog‘lamaydi (JK 122¹-moddasiga havola bor).",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 14-modda: «… bolani o‘z ota-onasiga yoki yaqin qarindoshlariga yoxud … tashkilotga topshirmasdan qoldirish qonunchilikka muvofiq javobgarlikka sabab bo‘ladi»"
+  },
+  {
+   "id": 2944,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Quyidagilardan qaysilari Qonunda ijtimoiy himoyaga muhtoj bolalarni muqobil joylashtirish shakllari sifatida sanab o‘tilgan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) vasiylik va homiylikni belgilash",
+      "2) bolani vaqtincha mahalla fuqarolar yig‘ini qaramog‘iga topshirish",
+      "3) tutingan (foster) oilaga olish",
+      "4) bolani chet eldagi qarindoshlari hamrohligiga vaqtincha topshirish",
+      "5) ixtisoslashtirilgan tarbiya, davolash muassasalariga, ijtimoiy himoya muassasalariga joylashtirish"
+     ],
+     "options": [
+      "1, 4, 5",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: «Ijtimoiy himoyaga muhtoj bolalarni muqobil joylashtirishning shakllari quyidagilardir: vasiylik va homiylikni belgilash; bolani farzandlikka olish; tutingan (foster) oilaga olish; ixtisoslashtirilgan … muassasalariga joylashtirish». 1-fikr to‘g‘ri: 24-moddaning oltinchi qismidagi ro‘yxatda bor. 2-fikr xato: bunday shakl ro‘yxatda yo‘q. 3-fikr to‘g‘ri: 2026-yil 11-sentabrdagi tahrirda ro‘yxatga kiritilgan. 4-fikr xato: bunday shakl ro‘yxatda yo‘q. 5-fikr to‘g‘ri: ro‘yxatning oxirgi bandi. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 24-modda: «vasiylik va homiylikni belgilash; bolani farzandlikka olish; tutingan (foster) oilaga olish; ixtisoslashtirilgan tarbiya, davolash muassasalariga, ijtimoiy himoya muassasalariga joylashtirish»"
+  },
+  {
+   "id": 2995,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) 13 yoshli Aziza tug‘ilgan kunida buvisidan hadya tariqasida noutbuk oldi. Otasi esa noutbukni oilaning umumiy mol-mulki deb hisoblaydi. Qonunga ko‘ra noutbuk kimning mulki hisoblanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Barcha oila a’zolarining umumiy mulki",
+      "Ota-onasining birgalikdagi mulki",
+      "Azizaning xususiy mulki",
+      "Aziza voyaga yetguncha buvisining mulki"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "18-modda: «Bolaning shaxsiy foydalanishida bo‘lgan, bola tomonidan hadya, meros tariqasida olingan, shaxsiy mehnati evaziga yoki boshqa qonuniy usulda olingan buyumlar, mol-mulk uning xususiy mulkidir». Hadya qilingan noutbuk Azizaga tegishli. Ota-onaning yoki oilaning umumiy mulki deb hisoblash, mulk voyaga yetguncha hadya qiluvchida qolishi Qonunda nazarda tutilmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 18-modda: «Bolaning shaxsiy foydalanishida bo‘lgan, bola tomonidan hadya, meros tariqasida olingan … buyumlar, mol-mulk uning xususiy mulkidir»"
+  },
+  {
+   "id": 3000,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Bolaning himoyaga bo‘lgan huquqi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) har bir bolaga o‘z huquqlarini sud orqali himoya qilish huquqi kafolatlanadi",
+      "2) bolaning vasiylik organiga murojaati u to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ko‘rib chiqilmasdan qoldiriladi",
+      "3) emansipatsiya qilingan bola himoyaga bo‘lgan huquqini mustaqil amalga oshirishga haqli",
+      "4) bola hayotiga xavf tug‘ilganini bilgan shaxs bu haqda faqat ichki ishlar organiga xabar qilishi shart",
+      "5) bola ota-ona va ota-onaning o‘rnini bosuvchi shaxslar tomonidan qilinadigan suiiste’molliklardan himoyalanish huquqiga ega"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 3, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: bolaning murojaatlarini «bola to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ko‘rib chiqmasdan qoldirishga yo‘l qo‘yilmaydi». 1-fikr to‘g‘ri: 11-moddaning birinchi qismi. 2-fikr xato: beshinchi qism bunday qoldirishga «yo‘l qo‘yilmaydi» deydi. 3-fikr to‘g‘ri: uchinchi qism. 4-fikr xato: oltinchi qismga ko‘ra bola haqiqatda turgan joydagi vasiylik va homiylik organiga ma’lum qilinadi. 5-fikr to‘g‘ri: to‘rtinchi qism. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun (O‘RQ-139), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1297318 (O‘RQ-139, 07.01.2008, 12.09.2026 gacha tahrirlar bilan) 11-modda: «Bunday murojaatlarni bola to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ko‘rib chiqmasdan qoldirishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 108,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) O‘zbekiston Respublikasining davlat chegarasi va hududi ___ bo‘lib, uning xalqi o‘z xohish-irodasini erkin bildirmasdan turib o‘zgartirilishi mumkin emas.",
+    "context": null,
+    "payload": {
+     "options": [
+      "yagona va markazlashgan",
+      "daxlsiz va bo‘linmas",
+      "muqaddas va abadiy",
+      "suveren va mustaqil"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: «O‘zbekiston Respublikasining davlat chegarasi va hududi daxlsiz va bo‘linmas bo‘lib, uning xalqi o‘z xohish-irodasini erkin bildirmasdan turib o‘zgartirilishi mumkin emas». «Muqaddas» sifati Qonunda davlat ramzlariga (16-modda) nisbatan ishlatiladi; «suveren» — xalqqa (2-modda); «yagona va markazlashgan» iborasi Qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 4-modda: «O‘zbekiston Respublikasining davlat chegarasi va hududi daxlsiz va bo‘linmas bo‘lib, uning xalqi o‘z xohish-irodasini erkin bildirmasdan turib o‘zgartirilishi mumkin emas»"
+  },
+  {
+   "id": 167,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 3, 5-moddalari) Quyidagi fikrlardan qaysilari Qonunning ko‘rsatilgan moddalariga mos keladi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) xalq o‘z hokimiyatini ham bevosita, ham vakillik idoralari tizimi orqali amalga oshiradi",
+      "2) respublika hududida SSSR qonunlari O‘zbekiston Respublikasi qonunlaridan ustun turadi",
+      "3) O‘zbekiston Respublikasi o‘zining milliy-davlat va ma’muriy-hududiy tuzilishini mustaqil belgilaydi",
+      "4) davlat hokimiyati vakolatlari ittifoq organlari bilan teng taqsimlanadi",
+      "5) O‘zbekiston Respublikasida uning Konstitutsiyasi va qonunlari ustundir"
+     ],
+     "options": [
+      "1, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasi to‘la davlat hokimiyatiga ega, o‘zining milliy-davlat va ma’muriy-hududiy tuzilishini, hokimiyat va boshqaruv idoralari tizimini mustaqil belgilaydi». 1-fikr to‘g‘ri: 2-moddaning ikkinchi gapi. 2-fikr xato: 5-moddaga ko‘ra O‘zbekiston Respublikasining Konstitutsiyasi va qonunlari ustundir. 3-fikr to‘g‘ri: 3-modda. 4-fikr xato: 3-modda aksincha respublikaning to‘la davlat hokimiyatiga egaligini belgilaydi. 5-fikr to‘g‘ri: 5-moddaning birinchi gapi. Demak, to‘g‘ri fikrlar — 1, 3, 5.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 2, 3, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 2, 3, 5-modda: «O‘zbekiston Respublikasi to‘la davlat hokimiyatiga ega … O‘zbekiston Respublikasida O‘zbekiston Respublikasining Konstitutsiyasi va uning qonunlari ustundir»"
+  },
+  {
+   "id": 187,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qonunga ko‘ra suveren O‘zbekiston Respublikasi o‘z hududida SSSR Qurolli Kuchlarini shakllantirish va ularga rahbarlik qilish masalalarida qaysi huquqni o‘zida saqlab qoladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ittifoq harbiy budjetini tasdiqlash huquqini",
+      "Harbiy siyosatni amalga oshirish huquqini",
+      "Faqat maslahat ovozi berish huquqini",
+      "Ittifoq organlari qarorlarini to‘xtatish huquqini"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-moddaning ikkinchi qismi: «Suveren O‘zbekiston Respublikasi hududida SSSR Qurolli Kuchlarini shakllantirish va ularga rahbarlik qilish masalalarida harbiy siyosatni amalga oshirish huquqini o‘zida saqlab qoladi». Maslahat ovozi, Ittifoq qarorlarini to‘xtatish yoki Ittifoq harbiy budjetini tasdiqlash huquqlari Qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 6-modda: «Suveren O‘zbekiston Respublikasi hududida SSSR Qurolli Kuchlarini shakllantirish va ularga rahbarlik qilish masalalarida harbiy siyosatni amalga oshirish huquqini o‘zida saqlab qoladi»"
+  },
+  {
+   "id": 350,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga qanday davlat hisoblanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Demokratik, ittifoqdosh davlat",
+      "Mustaqil, federativ davlat",
+      "Mustaqil, demokratik davlat",
+      "Suveren, sotsialistik davlat"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-modda: «O‘zbekiston Respublikasi, o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlatdir». Federativ, sotsialistik yoki ittifoqdosh davlat degan tavsif Qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 1-modda: «O‘zbekiston Respublikasi, o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlatdir»"
+  },
+  {
+   "id": 410,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Qonunga ko‘ra quyidagilardan qaysilari O‘zbekiston Respublikasining milliy boyligi, mulki hisoblanadi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) respublika hududidagi yer va yer osti boyliklari",
+      "2) respublika fuqarolarining shaxsiy omonatlari",
+      "3) suv va o‘rmonlar, o‘simlik va hayvonot dunyosi",
+      "4) respublikaning ma’naviy boyliklari",
+      "5) chet el investorlarining respublikadagi xususiy mol-mulki"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: «O‘zbekiston Respublikasi Davlat mustaqilligining moddiy asosi uning mulkidir»; «yer, yer osti boyliklari, suv va o‘rmonlar, o‘simlik va hayvonot dunyosi, tabiiy va boshqa resurslar, respublikaning ma’naviy boyliklari … milliy boyligi, mulki hisoblanadi». 1-fikr to‘g‘ri: 7-moddaning ikkinchi qismi. 2-fikr xato: fuqarolarning shaxsiy mablag‘lari 7-moddadagi ro‘yxatda yo‘q. 3-fikr to‘g‘ri: ikkinchi qismda sanalgan. 4-fikr to‘g‘ri: ikkinchi qismda sanalgan. 5-fikr xato: bunday mol-mulk 7-moddada milliy boylik sifatida ko‘rsatilmagan. Demak, to‘g‘ri fikrlar — 1, 3, 4.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 7-modda: «Respublika hududidagi yer, yer osti boyliklari, suv va o‘rmonlar, o‘simlik va hayvonot dunyosi, tabiiy va boshqa resurslar, respublikaning ma’naviy boyliklari O‘zbekiston Respublikasining milliy boyligi, mulki hisoblanadi»"
+  },
+  {
+   "id": 449,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi pul sohasida nimaga haqli?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat mahalliy to‘lov vositalarini umumittifoq valyutasi bilan parallel joriy etishga",
+      "Faqat chet el valyutasi kursini belgilashga, emissiya hajmi esa markazdan belgilanadi",
+      "Milliy valyutani joriy etishga, pul emissiyasi hajmlarini o‘zi belgilashga",
+      "Pul emissiyasini mustaqil belgilashga, milliy valyutani esa Ittifoq bilan kelishib joriy etishga"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: «O‘zbekiston Respublikasi o‘z pul birligi — milliy valyutasini joriy etishga, jami pul oboroti, pul va boshqa davlat qimmatli qog‘ozlari emissiyasi hajmlarini mustaqil belgilashga haqli». Milliy valyutani Ittifoq bilan kelishib joriy etish, emissiyani markazdan belgilash yoki umumittifoq valyutasi bilan parallel muomala Qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 11-modda: «O‘zbekiston Respublikasi o‘z pul birligi — milliy valyutasini joriy etishga, jami pul oboroti, pul va boshqa davlat qimmatli qog‘ozlari emissiyasi hajmlarini mustaqil belgilashga haqli»"
+  },
+  {
+   "id": 452,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Rustamning fikri Qonunning amaldagi tahririga mosmi?",
+    "context": "Talaba Rustam referatida shunday yozdi: «Qonunda Qoraqalpog‘iston Respublikasining O‘zbekiston Respublikasi tarkibidan chiqish masalasi umuman tartibga solinmagan».",
+    "payload": {
+     "options": [
+      "Mos emas: Qoraqalpog‘iston Respublikasi qonunchilikka asosan erkin chiqish huquqini saqlab qoladi",
+      "Mos: chiqish masalasi faqat ikki tomonlama shartnomalar bilan hal etiladi",
+      "Mos: Qonun Qoraqalpog‘iston Respublikasining faqat hududiy butunligini e’tirof etadi",
+      "Mos emas: chiqish uchun O‘zbekiston Respublikasi Oliy Kengashining roziligi talab etiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-moddaning ikkinchi qismi (2021-yil 21-apreldagi O‘RQ-683-son Qonun tahririda): «Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan qonunchilikka asosan erkin chiqish huquqini saqlab qoladi». Demak, chiqish masalasi Qonunda tartibga solingan va Rustam xato qilgan. Oliy Kengash roziligi sharti Qonunda yo‘q; ikki tomonlama shartnomalar birinchi qismga ko‘ra umumiy munosabatlarni quradi, chiqish masalasini emas; hududiy butunlikni e’tirof etish ham chiqish huquqini istisno qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 17-modda: «Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan qonunchilikka asosan erkin chiqish huquqini saqlab qoladi»"
+  },
+  {
+   "id": 462,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) O‘zbekiston Respublikasi SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ___ ega.",
+    "context": null,
+    "payload": {
+     "options": [
+      "boshqaruv vakolatiga",
+      "veto huquqiga",
+      "nazorat huquqiga",
+      "ulushiga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-moddaning ikkinchi qismi: «O‘zbekiston Respublikasi SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ulushiga ega». Birinchi qismga ko‘ra nazoratni respublika o‘z hududidagi oltin va qimmatbaho toshlarni qazib chiqarish ustidan amalga oshiradi, Ittifoq zaxiralari ustidan emas; boshqaruv vakolati va veto huquqi Qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 10-modda: «O‘zbekiston Respublikasi SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ulushiga ega»"
+  },
+  {
+   "id": 468,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Qonunga ko‘ra quyidagilardan qaysilari O‘zbekiston Respublikasining mulkidir?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) chet davlatlar diplomatik vakolatxonalarining respublikadagi binolari",
+      "2) ichki kommunikatsiya, transport, aloqa va energetika tizimlari",
+      "3) respublika kartografiyasi va geodeziyasi",
+      "4) xorijiy investorlar respublikada tashkil etgan korxonalarning mol-mulki",
+      "5) Ittifoq qaramog‘ida bo‘lib kelgan korxonalar, muassasalar va tashkilotlarning mol-mulki"
+     ],
+     "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "2, 3, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: davlat korxonalari, muassasalari va tashkilotlarining, «shu jumladan Ittifoq qaramog‘ida bo‘lib kelgan korxonalar … mol-mulki», «ichki kommunikatsiya, transport, aloqa va energetika tizimlari, respublika kartografiyasi va geodeziyasi O‘zbekiston Respublikasining mulkidir». 1-fikr xato: bunday obyektlar 8-moddada sanalmagan. 2-fikr to‘g‘ri: 8-moddada sanalgan. 3-fikr to‘g‘ri: 8-moddada sanalgan. 4-fikr xato: bunday mol-mulk 8-moddada ko‘rsatilmagan. 5-fikr to‘g‘ri: 8-moddada aynan ko‘rsatilgan. Demak, to‘g‘ri fikrlar — 2, 3, 5.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 8-modda: «… shu jumladan Ittifoq qaramog‘ida bo‘lib kelgan korxonalar … mol-mulki, … ichki kommunikatsiya, transport, aloqa va energetika tizimlari, respublika kartografiyasi va geodeziyasi O‘zbekiston Respublikasining mulkidir»"
+  },
+  {
+   "id": 477,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) O‘zbekiston Respublikasi va Qoraqalpog‘iston Respublikasi o‘rtasidagi munosabatlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) munosabatlar O‘zbekiston Respublikasi markaziy organlarining bir tomonlama qarorlari bilan tartibga solinadi",
+      "2) O‘zbekiston Respublikasi Qoraqalpog‘iston Respublikasining hududiy butunligini va mustaqilligini e’tirof etadi",
+      "3) ular o‘rtasidagi o‘zaro munosabatlar teng huquqlilik asosida quriladi",
+      "4) Qoraqalpog‘iston Respublikasi o‘z davlat ramzlarini O‘zbekiston Oliy Kengashining roziligi bilan ta’sis etadi",
+      "5) munosabatlar ikki tomonlama shartnomalar va bitimlar vositasida quriladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «O‘zbekiston Respublikasi bilan Qoraqalpog‘iston Respublikasi o‘rtasidagi o‘zaro munosabatlar teng huquqlilik asosida, ular o‘rtasidagi ikki tomonlama shartnomalar va bitimlar vositasida quriladi». 1-fikr xato: 17-modda munosabatlarni ikki tomonlama shartnomalar va bitimlar vositasida quradi. 2-fikr to‘g‘ri: 17-moddaning birinchi gapi. 3-fikr to‘g‘ri: birinchi qismning ikkinchi gapi. 4-fikr xato: bunday qoida 17-moddada yo‘q. 5-fikr to‘g‘ri: birinchi qismning ikkinchi gapi. Demak, to‘g‘ri fikrlar — 2, 3, 5.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 17-modda: «O‘zbekiston Respublikasi bilan Qoraqalpog‘iston Respublikasi o‘rtasidagi o‘zaro munosabatlar teng huquqlilik asosida, ular o‘rtasidagi ikki tomonlama shartnomalar va bitimlar vositasida quriladi»"
+  },
+  {
+   "id": 562,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi quyidagilardan qaysilarini tuzish yoki tashkil etish huquqiga ega?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) Mudofaa ishlari vazirligini tuzish",
+      "2) xalqaro harbiy ittifoqning yagona qo‘mondonligini tuzish",
+      "3) milliy gvardiya tashkil etish",
+      "4) noharbiy (muqobil) xizmat tashkil etish",
+      "5) chet davlatlarning harbiy bazalarini joylashtirish"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-moddaning birinchi qismi: «O‘zbekiston Respublikasi Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega». 1-fikr to‘g‘ri: 6-moddaning birinchi qismi. 2-fikr xato: 6-moddada bunday huquq yo‘q. 3-fikr to‘g‘ri: birinchi qism. 4-fikr to‘g‘ri: birinchi qism. 5-fikr xato: 6-moddada bunday huquq ko‘rsatilmagan. Demak, to‘g‘ri fikrlar — 1, 3, 4.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 6-modda: «O‘zbekiston Respublikasi Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega»"
+  },
+  {
+   "id": 568,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi davlat idoralarining tizimi qanday asosda quriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ittifoq organlari qarorlarini so‘zsiz ijro etish tamoyili asosida",
+      "Barcha idoralarning Oliy Kengashga bo‘ysunishi va markazlashuv asosida",
+      "Hududiy va tarmoq boshqaruvini yagona hokimiyatda birlashtirish asosida",
+      "Hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish asosida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: «O‘zbekiston Respublikasi davlat idoralarning tizimi hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish tartibi asosida quriladi». Oliy Kengashga yagona bo‘ysunish, Ittifoq qarorlarini so‘zsiz ijro etish va hokimiyatni bir joyda birlashtirish bu tamoyilga zid.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 5-modda: «O‘zbekiston Respublikasi davlat idoralarning tizimi hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish tartibi asosida quriladi»"
+  },
+  {
+   "id": 647,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qonunga ko‘ra respublikada davlat hokimiyatining birdan-bir sohibi kim?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasining xalqi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Oliy Kengashi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: «O‘zbekiston Respublikasining xalqi suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir». Prezident, Oliy Kengash va Vazirlar Mahkamasi xalq hokimiyatini amalga oshiruvchi idoralar bo‘lishi mumkin, lekin hokimiyat sohibi emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 2-modda: «O‘zbekiston Respublikasining xalqi suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir»"
+  },
+  {
+   "id": 843,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va/yoki fakt partiyada takrorlangan yoki standart turiga mos emas edi; amaldagi lex.uz matni asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi davlat mustaqilligining ramzlariga nisbatan qaysi qoida belgilangan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ular davlat mulki bo‘lib, tasarruf etilishi mumkin",
+      "Ular faqat rasmiy tadbirlarda qo‘llanilishi mumkin",
+      "Ular har o‘n yilda Oliy Kengash tomonidan qayta ko‘riladi",
+      "Ular muqaddasdir va har qanday tahqirlash qonun bilan jazolanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-moddaning ikkinchi qismi: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi» (JK 215-moddasiga havola). Faqat rasmiy tadbirlarda qo‘llash, davriy qayta ko‘rib chiqish yoki ularni tasarruf etish haqida Qonunda qoida yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, 17.03.2026 gacha tahrirlar bilan) 16-modda: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi»"
+  }
+ ]
+}

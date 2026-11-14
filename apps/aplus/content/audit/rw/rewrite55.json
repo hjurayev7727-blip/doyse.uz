@@ -1,0 +1,1426 @@
+{
+ "batch": 55,
+ "items": [
+  {
+   "id": 2931,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, kontekstda javob deyarli berilgan; 400-I-son Qonun 6-moddasi bo‘yicha sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Nodira tuman hokimligiga yozma so‘rov yubordi; so‘rov 2026-yil 2-martda olindi. Hokimlik so‘ralayotgan axborotga ega emasligini aniqladi. Ushbu Qonunga ko‘ra hokimlik bu haqda Nodiraga eng kechi bilan qaysi sanagacha ma’lum qilishi shart?",
+    "context": null,
+    "payload": {
+     "options": [
+      "2026-yil 9-martgacha",
+      "2026-yil 7-martgacha",
+      "2026-yil 17-martgacha",
+      "2026-yil 2-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Agar so‘rov tushgan organ yoki mansabdor shaxs so‘ralayotgan axborotga ega bo‘lmasa, murojaat etuvchiga bu haqda so‘rov olingan sanadan boshlab yetti kundan kechiktirmay ma’lum qilishi… shart». 2-mart + 7 kun = 9-mart. 7-mart — besh kunlik muddat, u «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 9-moddasida belgilangan. 17-mart — yozma so‘rovga javob berishning o‘n besh kunlik umumiy muddati. 2-may — ikki oy, bu 439-II-son Qonundagi kechiktirish chegarasi.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1319 6-modda: «…so‘rov olingan sanadan boshlab yetti kundan kechiktirmay ma’lum qilishi… shart.»"
+  },
+  {
+   "id": 229,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 3-moddadagi ta’riflar bo‘yicha bitta so‘z bilan buzilgan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Asosiy tushunchalarga oid quyidagi ta’riflardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) axborot — manbalari va taqdim etilish shaklidan qat’i nazar shaxslar, predmetlar, faktlar, voqealar, hodisalar va jarayonlar to‘g‘risidagi ma’lumotlar",
+      "2) maxfiy axborot — foydalanilishi axborot mulkdorining xohishiga ko‘ra cheklab qo‘yiladigan har qanday axborot",
+      "3) axborot borasidagi xavfsizlik — axborot sohasida shaxs, jamiyat va davlat manfaatlarining himoyalanganlik holati",
+      "4) axborotni muhofaza etish — axborot borasidagi xavfsizlikka tahdidlarning oldini olish va ularning oqibatlarini bartaraf etish chora-tadbirlari",
+      "5) ommaviy axborot — faqat davlat ro‘yxatidan o‘tgan ommaviy axborot vositalari tarqatadigan hujjatlashtirilgan axborot"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: «maxfiy axborot — foydalanilishi qonunchilikka muvofiq cheklab qo‘yiladigan hujjatlashtirilgan axborot»; «ommaviy axborot — cheklanmagan doiradagi shaxslar uchun mo‘ljallangan hujjatlashtirilgan axborot, bosma, audio, audiovizual hamda boshqa xabarlar va materiallar». 1, 3, 4-ta’riflar modda matniga aynan mos. 2-fikr xato: cheklash asosi mulkdorning xohishi emas, qonunchilik, va gap hujjatlashtirilgan axborot haqida. 5-fikr xato: ommaviy axborot tarqatuvchisiga qarab emas, cheklanmagan doiradagi shaxslarga mo‘ljallanganligiga qarab ta’riflanadi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 3-modda: «maxfiy axborot — foydalanilishi qonunchilikka muvofiq cheklab qo‘yiladigan hujjatlashtirilgan axborot»; «axborot borasidagi xavfsizlik — axborot sohasida shaxs, jamiyat va davlat manfaatlarining himoyalanganlik holati»."
+  },
+  {
+   "id": 1313,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri variant boshqalardan ancha uzun edi; teskari shaklda (ta’rif → atama) qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Cheklanmagan doiradagi shaxslar uchun mo‘ljallangan hujjatlashtirilgan axborot, bosma, audio, audiovizual hamda boshqa xabarlar va materiallar qanday ataladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ommaviy axborot",
+      "Axborot resurslari",
+      "Ochiq axborot",
+      "Axborot sohasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: «ommaviy axborot — cheklanmagan doiradagi shaxslar uchun mo‘ljallangan hujjatlashtirilgan axborot, bosma, audio, audiovizual hamda boshqa xabarlar va materiallar». Axborot resurslari — alohida hujjatlar va axborot tizimlaridagi hujjatlar to‘plamlari. Axborot sohasi — subyektlarning axborotni yaratish, qayta ishlash va undan foydalanish bilan bog‘liq faoliyati sohasi. «Ochiq axborot» atamasi 3-moddada ta’riflanmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-52268 3-modda: «ommaviy axborot — cheklanmagan doiradagi shaxslar uchun mo‘ljallangan hujjatlashtirilgan axborot, bosma, audio, audiovizual hamda boshqa xabarlar va materiallar»."
+  },
+  {
+   "id": 1370,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q; 229 va 1313 bilan takrorlanmasligi uchun boshqa tushunchalar to‘plami (resurslar, soha) olindi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tushunchani uning Qonunda berilgan ta’rifi bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Axborot mulkdori",
+      "Axborot egasi",
+      "Axborot resurslari",
+      "Axborot sohasi",
+      "Hujjatlashtirilgan axborot"
+     ],
+     "right": [
+      "Qonunda yoki axborot mulkdori tomonidan belgilangan huquqlar doirasida axborotga egalik qiluvchi, undan foydalanuvchi va uni tasarruf etuvchi shaxs",
+      "Subyektlarning axborotni yaratish, qayta ishlash va undan foydalanish bilan bog‘liq faoliyati sohasi",
+      "O‘z mablag‘iga yoki boshqa qonuniy yo‘l bilan olingan axborotga egalik qiluvchi, undan foydalanuvchi va uni tasarruf etuvchi shaxs",
+      "Identifikatsiya qilish imkonini beruvchi rekvizitlari qo‘yilgan holda moddiy jismda qayd etilgan axborot",
+      "Alohida hujjatlar, hujjatlarning alohida to‘plamlari, axborot tizimlaridagi hujjatlar va hujjatlarning to‘plamlari"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      4,
+      1,
+      3
+     ]
+    },
+    "explanation": "3-modda: «axborot mulkdori — o‘z mablag‘iga yoki boshqa qonuniy yo‘l bilan olingan axborotga egalik qiluvchi… shaxs»; «axborot egasi — qonunda yoki axborot mulkdori tomonidan belgilangan huquqlar doirasida axborotga egalik qiluvchi… shaxs». Mulkdor va egani ajratuvchi belgi — huquqning manbai: mulkdor axborotni o‘z mablag‘i yoki qonuniy yo‘l bilan olgan, ega esa mulkdor yoki qonun bergan huquqlar doirasida ish ko‘radi. Axborot resurslari — hujjatlar va ularning to‘plamlari, axborot sohasi — faoliyat sohasi, hujjatlashtirilgan axborot — rekvizitlari bilan moddiy jismda qayd etilgan axborot.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 3-modda: «axborot egasi — qonunda yoki axborot mulkdori tomonidan belgilangan huquqlar doirasida axborotga egalik qiluvchi, undan foydalanuvchi va uni tasarruf etuvchi yuridik yoki jismoniy shaxs»."
+  },
+  {
+   "id": 2565,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 6-moddadagi fakt 1637/2862 da so‘ralgani uchun 4-moddaning birinchi qismiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Konstitutsiyaga muvofiq har kim axborotga nisbatan qaysi harakatni moneliksiz amalga oshirish huquqiga ega ekanligi ushbu moddada bevosita sanab o‘tilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Tekshirish",
+      "Tahrirlash",
+      "Tasniflash",
+      "Sertifikatlash"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «…har kim axborotni moneliksiz izlash, olish, tekshirish, tarqatish, undan foydalanish va uni saqlash huquqiga ega». Ro‘yxatda oltita harakat bor, ular orasida tekshirish ham mavjud. Tahrirlash, tasniflash va sertifikatlash bu ro‘yxatga kirmaydi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-52268 4-modda: «…har kim axborotni moneliksiz izlash, olish, tekshirish, tarqatish, undan foydalanish va uni saqlash huquqiga ega.»"
+  },
+  {
+   "id": 1788,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oson va 2565 bilan bir xil fakt; 4-moddaning ikkinchi qismi (cheklash sharti) bo‘yicha bo‘sh joy to‘ldirishga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Axborot olish faqat ___ hamda inson huquq va erkinliklari, konstitutsiyaviy tuzum asoslari, jamiyatning axloqiy qadriyatlari, mamlakatning ma’naviy, madaniy va ilmiy salohiyatini muhofaza qilish, xavfsizligini ta’minlash maqsadida cheklanishi mumkin.",
+    "context": null,
+    "payload": {
+     "options": [
+      "qonunga muvofiq",
+      "sud qaroriga muvofiq",
+      "hukumat qaroriga muvofiq",
+      "mulkdor qaroriga muvofiq"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «Axborot olish faqat qonunga muvofiq hamda inson huquq va erkinliklari… muhofaza qilish, xavfsizligini ta’minlash maqsadida cheklanishi mumkin». Demak, cheklash uchun ikki shart birga bo‘lishi kerak: qonunda nazarda tutilganlik va muhofaza maqsadi. Sud qarori bu Qonunda faqat axborot manbaini oshkor etish uchun talab qilinadi (13-modda). Hukumat yoki axborot mulkdorining qarori cheklashning mustaqil asosi sifatida ko‘rsatilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 4-modda: «Axborot olish faqat qonunga muvofiq hamda inson huquq va erkinliklari, konstitutsiyaviy tuzum asoslari… muhofaza qilish, xavfsizligini ta’minlash maqsadida cheklanishi mumkin.»"
+  },
+  {
+   "id": 1440,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 4-modda bo‘yicha huquqiy oqibatni aniqlaydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Viloyat boshqarmasi boshlig‘i hech bir qonunda nazarda tutilmagan holda, faqat o‘z ichki buyrug‘i bilan boshqarma faoliyatiga oid barcha hisobotlarni fuqarolarga berishni cheklab qo‘ydi. Buyruqda cheklashning maqsadi «jamoat tartibini saqlash» deb ko‘rsatilgan. Bu cheklov qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Qonunga zid, chunki axborot olish faqat qonunga muvofiq cheklanishi mumkin",
+      "Qonuniy, chunki cheklash xavfsizlikni ta’minlash maqsadida joriy etilgan",
+      "Qonuniy, chunki boshqarma o‘z hisobotlarining mulkdori hisoblanadi",
+      "Qonunga zid, chunki axborot olish hech qanday asosda cheklanmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «Axborot olish faqat qonunga muvofiq hamda… xavfsizligini ta’minlash maqsadida cheklanishi mumkin». Cheklashning ikki sharti bor — shakl (qonun) va maqsad; ichki buyruq qonun emas, shuning uchun maqsad ko‘rsatilgani cheklovni qonuniy qilmaydi. Mulkdor maqomi ham cheklashga asos emas: cheklov qonunchilikka muvofiq bo‘lishi kerak (3-moddadagi maxfiy axborot ta’rifi). To‘rtinchi variant xato: Qonun cheklashni umuman taqiqlamaydi, balki uni qonun bilan va muayyan maqsadlarda bo‘lishini talab qiladi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 4-modda: «Axborot olish faqat qonunga muvofiq hamda… xavfsizligini ta’minlash maqsadida cheklanishi mumkin.»"
+  },
+  {
+   "id": 2160,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 5-modda bo‘yicha yagona takrorlanmaydigan savol sifatida oddiy shaklga keltirildi, chalg‘ituvchilar 8-modda kafolatlaridan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysi biri ushbu moddada axborot erkinligining asosiy prinsiplaridan biri sifatida sanab o‘tilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Haqqoniylik",
+      "Senzuraga yo‘l qo‘yilmasligi",
+      "Monopollashtirishning taqiqlanishi",
+      "Tezkorlik"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: «Ochiqlik va oshkoralik, hamma erkin foydalanishi mumkinligi va haqqoniylik axborot erkinligining asosiy prinsiplaridir». Senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmasligi prinsip emas, 8-moddadagi axborot erkinligi kafolatlaridan biri. Tezkorlik bu Qonunda prinsip sifatida nazarda tutilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-52268 5-modda: «Ochiqlik va oshkoralik, hamma erkin foydalanishi mumkinligi va haqqoniylik axborot erkinligining asosiy prinsiplaridir.»"
+  },
+  {
+   "id": 1274,
+   "action": "rewrite",
+   "reason": "5-moddadagi prinsiplar 2160 va 1103 da so‘ralgani uchun takror; 13-moddaning birinchi qismiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Shaxsning axborot borasidagi xavfsizligi uning axborotdan erkin foydalanishi zarur sharoitlari va kafolatlarini yaratish, shaxsiy hayotiga taalluqli sirlarini saqlash, axborot vositasida qonunga xilof ravishda ___ ko‘rsatilishidan himoya qilish yo‘li bilan ta’minlanadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "ruhiy ta’sir",
+      "ma’muriy bosim",
+      "iqtisodiy ta’sir",
+      "mafkuraviy tazyiq"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-moddaning birinchi qismi: «…axborot vositasida qonunga xilof ravishda ruhiy ta’sir ko‘rsatilishidan himoya qilish yo‘li bilan ta’minlanadi». Xuddi shu atama 14-moddada jamiyat xavfsizligiga nisbatan ham ishlatiladi: «ijtimoiy ongga axborot vositasida ruhiy ta’sir ko‘rsatishga… yo‘l qo‘ymaslik». Ma’muriy bosim, iqtisodiy ta’sir va mafkuraviy tazyiq bu moddada ko‘rsatilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 13-modda: «Shaxsning axborot borasidagi xavfsizligi… axborot vositasida qonunga xilof ravishda ruhiy ta’sir ko‘rsatilishidan himoya qilish yo‘li bilan ta’minlanadi.»"
+  },
+  {
+   "id": 330,
+   "action": "rewrite",
+   "reason": "5-moddadagi prinsiplar soni bo‘yicha takror savol; 7-moddaning uchinchi qismi bo‘yicha javobgarlik kazusiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) “Yangi tong” gazetasi jurnalist Akmal tayyorlagan maqolani e’lon qildi; maqoladagi ma’lumotlarni Akmalga Bekzod bergan. Keyinchalik ma’lumotlar haqqoniy emasligi aniqlandi. Ushbu Qonunga ko‘ra tarqatilgan axborotning haqqoniyligi uchun kim javobgar bo‘ladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Gazeta — axborot manbai Bekzod va muallif Akmal bilan birgalikda",
+      "Faqat maqola muallifi Akmal — gazeta va manba javobgar emas",
+      "Faqat gazeta tahririyati — muallif va manba javobgar emas",
+      "Faqat axborot manbai Bekzod — gazeta va muallif javobgar emas"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-moddaning uchinchi qismi: «Ommaviy axborot vositalari o‘zlari tarqatayotgan axborotning haqqoniyligi uchun axborot manbai va muallifi bilan birgalikda qonunda belgilangan tartibda javobgar bo‘ladilar». Demak, javobgarlik uch subyekt o‘rtasida birgalikda bo‘ladi va ulardan birortasi alohida ozod etilmaydi. Qolgan variantlarning har biri javobgarlikni faqat bitta subyektga yuklaydi, bu modda matniga zid.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 7-modda: «Ommaviy axborot vositalari o‘zlari tarqatayotgan axborotning haqqoniyligi uchun axborot manbai va muallifi bilan birgalikda qonunda belgilangan tartibda javobgar bo‘ladilar.»"
+  },
+  {
+   "id": 1719,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 7-modda bo‘yicha XATO fikrlarni topish shakliga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Axborotdan hamma erkin foydalanishi mumkinligi va uning haqqoniyligiga oid quyidagi fikrlardan qaysilari XATO?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) axborot undan hamma erkin foydalanishi mumkinligi ta’minlangan va haqqoniy bo‘lishi kerak",
+      "2) axborotni buzib talqin etish faqat davlat organlari uchun taqiqlanadi",
+      "3) axborot mulkdori, egasi axborot berishni rad etganligi ustidan sudga shikoyat qilinishi mumkin",
+      "4) axborot mulkdori, egasi axborot berishni rad etganligi ustidan faqat yuqori turuvchi organga shikoyat qilinishi mumkin",
+      "5) axborotni soxtalashtirish taqiqlanadi"
+     ],
+     "options": [
+      "2, 4",
+      "1, 3",
+      "2, 5",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: «Axborotni buzib talqin etish va soxtalashtirish taqiqlanadi»; «Axborot mulkdori, egasi axborot berishni rad etganligi ustidan sudga shikoyat qilinishi mumkin». 2-fikr xato: taqiq subyektlar doirasini cheklamaydi, u hamma uchun amal qiladi. 4-fikr xato: modda rad etish ustidan sudga shikoyat qilishni nazarda tutadi, «faqat yuqori turuvchi organ» degan cheklov yo‘q. 1, 3, 5-fikrlar modda matniga mos.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 7-modda: «Axborotni buzib talqin etish va soxtalashtirish taqiqlanadi.» «Axborot mulkdori, egasi axborot berishni rad etganligi ustidan sudga shikoyat qilinishi mumkin.»"
+  },
+  {
+   "id": 1637,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 6-moddaning ikkinchi qismi bo‘yicha rad etish asosini baholaydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Shahar hokimligi tumandagi ichimlik suvi bilan bog‘liq yuqumli kasallik tarqalishi to‘g‘risidagi sanitariya-epidemiologik ma’lumotlarni o‘z buyrug‘i bilan «xizmat doirasida foydalanish uchun» deb belgiladi. Fuqaro Jasurning yozma so‘roviga «axborot maxfiy» degan asos bilan rad javobi berildi. Hokimlik ko‘rsatgan asos qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Asossiz, chunki bu toifadagi axborot maxfiy axborotga kirmaydi",
+      "Asosli, chunki hokimlik o‘z hujjatini maxfiy deb belgilashga haqli",
+      "Asosli, chunki favqulodda vaziyatda axborot maxfiy hisoblanadi",
+      "Asossiz, chunki axborotni faqat sud maxfiy deb topishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-moddaning ikkinchi qismi: «Maxfiy axborotga quyidagilar kirmaydi: …ekologik, meteorologik, demografik, sanitariya-epidemiologik, favqulodda vaziyatlar to‘g‘risidagi ma’lumotlar…». Demak, bunday ma’lumotlarni buyruq bilan maxfiy deb belgilash ularni maxfiy axborotga aylantirmaydi. Ikkinchi va uchinchi variantlar xato: Qonun bu ma’lumotlar toifasini to‘g‘ridan to‘g‘ri maxfiylikdan chiqargan. To‘rtinchi variant xato: Qonunda axborotni sud maxfiy deb topishi haqida qoida yo‘q; sud qarori faqat manbani oshkor etish uchun kerak (13-modda).",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 6-modda: «Maxfiy axborotga quyidagilar kirmaydi: …ekologik, meteorologik, demografik, sanitariya-epidemiologik, favqulodda vaziyatlar to‘g‘risidagi ma’lumotlar…»"
+  },
+  {
+   "id": 2862,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob eng uzun va «shart» so‘zi izohda; 6-moddaning uchala qismi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Axborotning ochiqligi va oshkoraligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) axborot ochiq va oshkora bo‘lishi kerak, maxfiy axborot bundan mustasno",
+      "2) arxivlar va idoraviy arxivlarning ochiq fondlaridagi ma’lumotlar maxfiy axborot toifasiga kiradi",
+      "3) nodavlat notijorat tashkilotlarining huquqiy maqomini belgilovchi qonunchilik hujjatlari maxfiy axborotga kirmaydi",
+      "4) aholi punktlarining xavfsizligini ta’minlash uchun zarur bo‘lgan axborotlar maxfiy axborot toifasiga kiritilishi mumkin",
+      "5) jamoat birlashmalari jamiyat manfaatlariga taalluqli voqealar to‘g‘risida qonunchilikda belgilangan tartibda ommaviy axborot vositalariga xabar berishi shart"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Axborot ochiq va oshkora bo‘lishi kerak, maxfiy axborot bundan mustasno»; maxfiy axborotga davlat organlari, jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlarining huquqiy maqomini belgilovchi qonunchilik hujjatlari, aholi punktlarining xavfsizligini ta’minlash uchun zarur axborotlar hamda arxivlarning ochiq fondlaridagi ma’lumotlar kirmaydi. Uchinchi qismga ko‘ra jamoat birlashmalari va boshqa subyektlar ommaviy axborot vositalariga «xabar berishi shart». Shuning uchun 1, 3, 5 to‘g‘ri. 2 va 4-fikrlar xato: bu ma’lumotlar Qonun bilan maxfiy axborotdan chiqarilgan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 6-modda: «Davlat hokimiyati va boshqaruv organlari, fuqarolarning o‘zini o‘zi boshqarish organlari, jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari… ommaviy axborot vositalariga xabar berishi shart.»"
+  },
+  {
+   "id": 1122,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar, absurd chalg‘ituvchi; 8-moddaning barcha qismlari bo‘yicha bitta so‘z bilan buzilgan fikrlar tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Axborot erkinligi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlat har kimning axborotni izlash, olish, tekshirish, tarqatish, undan foydalanish va uni saqlash huquqini himoya qiladi",
+      "2) davlat organlari maqbul axborot resurslari yaratishga haqli, lekin majbur emas",
+      "3) foydalanuvchilarni jamiyat manfaatlariga taalluqli masalalar yuzasidan axborot bilan ommaviy tarzda ta’minlash majburiyati faqat davlat organlariga yuklatilgan",
+      "4) fuqarolarning o‘zini o‘zi boshqarish organlari har kimga uning huquqlari, erkinliklari va qonuniy manfaatlariga daxldor axborot bilan tanishib chiqish imkoniyatini ta’minlab berishga majbur",
+      "5) O‘zbekiston Respublikasida senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmaydi"
+     ],
+     "options": [
+      "1, 4, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: davlat organlari, fuqarolarning o‘zini o‘zi boshqarish organlari, jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari hamda mansabdor shaxslar «…tanishib chiqish imkoniyatini ta’minlab berishga, maqbul axborot resurslari yaratishga, foydalanuvchilarni… axborot bilan ommaviy tarzda ta’minlashga majburdirlar»; «O‘zbekiston Respublikasida senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmaydi». 1, 4, 5 to‘g‘ri. 2-fikr xato: axborot resurslari yaratish huquq emas, majburiyat. 3-fikr xato: majburiyat faqat davlat organlariga emas, o‘zini o‘zi boshqarish organlari va nodavlat tashkilotlarga ham yuklatilgan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 8-modda: «…maqbul axborot resurslari yaratishga, foydalanuvchilarni… axborot bilan ommaviy tarzda ta’minlashga majburdirlar.» «O‘zbekiston Respublikasida senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmaydi.»"
+  },
+  {
+   "id": 2711,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; senzura taqiqi 1122 va 1833 da so‘ralgani uchun 8-moddaning birinchi qismi (kamsitish taqiqi) ga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Ushbu moddada axborot olish huquqi qaysi belgiga qarab cheklanishiga yo‘l qo‘yilmasligi bevosita ko‘rsatilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "E’tiqodiga qarab",
+      "Yoshiga qarab",
+      "Ma’lumot darajasiga qarab",
+      "Yashash joyiga qarab"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-moddaning birinchi qismi: «Jinsi, irqi, millati, tili, dini, ijtimoiy kelib chiqishi, e’tiqodi, shaxsiy va ijtimoiy mavqeyiga qarab axborot olish huquqi cheklanishiga yo‘l qo‘yilmaydi». Ro‘yxatda e’tiqod bor. Yosh, ma’lumot darajasi va yashash joyi bu moddada sanab o‘tilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 8-modda: «Jinsi, irqi, millati, tili, dini, ijtimoiy kelib chiqishi, e’tiqodi, shaxsiy va ijtimoiy mavqeyiga qarab axborot olish huquqi cheklanishiga yo‘l qo‘yilmaydi.»"
+  },
+  {
+   "id": 699,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 9-moddaning ikkinchi qismi bo‘yicha oddiy savolga aylantirildi (raqamlangan shakl 1556 da).",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Yozma so‘rovda quyidagi ma’lumotlardan qaysi biri ko‘rsatilishi lozim?",
+    "context": null,
+    "payload": {
+     "options": [
+      "So‘ralayotgan axborotning nomi yoki xususiyati",
+      "So‘ralayotgan axborotdan foydalanish maqsadi",
+      "Murojaat etuvchining ish joyi va lavozimi",
+      "Murojaat etuvchining pasport ma’lumotlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-moddaning ikkinchi qismi: «Yozma so‘rovda murojaat etuvchining ismi, otasining ismi, familiyasi, manzili (yuridik shaxslarning esa rekvizitlari) hamda so‘ralayotgan axborotning nomi yoki xususiyati ko‘rsatilishi lozim». Axborotdan foydalanish maqsadi, ish joyi va lavozimi, pasport ma’lumotlari bu ro‘yxatga kirmaydi; Qonun bunday talablarni nazarda tutmaydi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «Yozma so‘rovda murojaat etuvchining ismi, otasining ismi, familiyasi, manzili (yuridik shaxslarning esa rekvizitlari) hamda so‘ralayotgan axborotning nomi yoki xususiyati ko‘rsatilishi lozim.»"
+  },
+  {
+   "id": 1556,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy savol; og‘zaki so‘rov muddati 2616 da so‘ralgani uchun 9-moddaning so‘rov rasmiylashtirish va haq olish qoidalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Axborot olish tartibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) yozma so‘rovda murojaat etuvchining elektron manzili ko‘rsatilishi shart",
+      "2) so‘rovlar belgilangan tartibda ro‘yxatdan o‘tkazilishi kerak",
+      "3) yozma so‘rovda elektron manzilning ko‘rsatilganligi murojaat etuvchining axborot tizimi orqali elektron shaklda javob olishga roziligidir",
+      "4) axborot berganlik uchun haq olish taqiqlanadi",
+      "5) axborot berganlik uchun belgilangan tartibda haq olinishi mumkin"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: «Yozma so‘rovda murojaat etuvchining elektron manzili ko‘rsatilishi mumkin. Yozma so‘rovda elektron manzilning ko‘rsatilganligi murojaat etuvchining… elektron shaklda javob olishga bo‘lgan roziligidir»; «Axborot berganlik uchun belgilangan tartibda haq olinishi mumkin». So‘rovlar belgilangan tartibda ro‘yxatdan o‘tkazilishi kerak. 1-fikr xato: elektron manzil ko‘rsatish shart emas, ixtiyoriy («mumkin»). 4-fikr xato: haq olish taqiqlanmagan, belgilangan tartibda olinishi mumkin.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «Yozma so‘rovda murojaat etuvchining elektron manzili ko‘rsatilishi mumkin.» «Axborot berganlik uchun belgilangan tartibda haq olinishi mumkin.»"
+  },
+  {
+   "id": 2079,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; o‘n besh kunlik muddat 2616 va 1512 da so‘ralgani uchun 9-moddaning birinchi qismiga (murojaat etish usuli) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Har kim axborot olish uchun bevosita yoxud o‘z ___ orqali og‘zaki, yozma shakldagi, shu jumladan axborot tizimi orqali elektron shakldagi so‘rov bilan murojaat etish huquqiga ega.",
+    "context": null,
+    "payload": {
+     "options": [
+      "vakillari",
+      "advokatlari",
+      "ish beruvchisi",
+      "mahalla fuqarolar yig‘ini"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-moddaning birinchi qismi: «Har kim axborot olish uchun bevosita yoxud o‘z vakillari orqali og‘zaki, yozma shakldagi… so‘rov bilan murojaat etish huquqiga ega». Qonun umumiy «vakillar» tushunchasini qo‘llaydi; advokat faqat vakillardan biri bo‘lishi mumkin, uni yagona yo‘l sifatida ko‘rsatish xato. Ish beruvchi va mahalla fuqarolar yig‘ini orqali murojaat etish bu moddada nazarda tutilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «Har kim axborot olish uchun bevosita yoxud o‘z vakillari orqali og‘zaki, yozma shakldagi, shu jumladan axborot tizimi orqali elektron shakldagi so‘rov bilan murojaat etish huquqiga ega.»"
+  },
+  {
+   "id": 868,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, kontekstda javob to‘g‘ridan to‘g‘ri berilgan edi; kontekst olib tashlanib, sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Fuqaro Sardor tuman hokimligiga yozma so‘rov yubordi; so‘rov 2026-yil 3-martda olindi. Hokimlik so‘ralayotgan axborotga ega emasligini aniqladi. Ushbu Qonunga ko‘ra hokimlik bu haqda Sardorga eng kechi bilan qaysi sanagacha ma’lum qilishi shart?",
+    "context": null,
+    "payload": {
+     "options": [
+      "2026-yil 8-martgacha",
+      "2026-yil 10-martgacha",
+      "2026-yil 18-martgacha",
+      "2026-yil 3-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: «Agar so‘rov tushgan organ yoki mansabdor shaxs so‘ralayotgan axborotga ega bo‘lmasa, axborot so‘rab murojaat etgan shaxsga so‘rov olingan sanadan e’tiboran besh kundan kechiktirmay bu haqda ma’lum qilishi shart». 3-mart + 5 kun = 8-mart. 10-mart — yetti kunlik muddat, u «Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunning 6-moddasida belgilangan. 18-mart — yozma so‘rovga javob berishning o‘n besh kunlik muddati, 3-may — kechiktirishning ikki oylik chegarasi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «…so‘rov olingan sanadan e’tiboran besh kundan kechiktirmay bu haqda ma’lum qilishi shart.»"
+  },
+  {
+   "id": 3005,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 9-moddaning yettinchi–sakkizinchi qismlari bo‘yicha sana va xabar mazmunini aniqlaydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) “Obod hudud” davlat unitar korxonasi Malikaning yozma so‘rovini 2026-yil 2-fevralda oldi. So‘ralayotgan axborotni belgilangan muddatda taqdim etishning iloji yo‘qligi aniqlandi. Kechiktirish to‘g‘risidagi xabar qachongacha yuborilishi kerak va unda nimalar ko‘rsatiladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "9-fevralgacha; kechiktirish sabablari va axborot taqdim etiladigan sana ko‘rsatiladi",
+      "17-fevralgacha; kechiktirish sabablari va axborot taqdim etiladigan sana ko‘rsatiladi",
+      "9-fevralgacha; faqat kechiktirish sabablari ko‘rsatiladi, sana ko‘rsatilmaydi",
+      "7-fevralgacha; faqat axborot taqdim etiladigan sana ko‘rsatiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: «Taqdim etish kechiktirilganligi to‘g‘risidagi xabar… so‘rov olingan sanadan e’tiboran bir hafta muddat ichida yuboriladi»; xabarda «so‘ralayotgan axborotni vaqtida taqdim eta olmaslik sabablari» va «so‘ralayotgan axborot taqdim etiladigan sana» ko‘rsatilishi kerak. 2-fevral + bir hafta = 9-fevral. 17-fevral — o‘n besh kunlik javob muddati, 7-fevral — besh kunlik muddat (axborotga ega emaslik yoki rad etish xabari). Xabarda ikkala element ham majburiy, shuning uchun uchinchi va to‘rtinchi variantlar xato.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «Taqdim etish kechiktirilganligi to‘g‘risidagi xabar… so‘rov olingan sanadan e’tiboran bir hafta muddat ichida yuboriladi.»"
+  },
+  {
+   "id": 2616,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q, o‘ng ustunda modda raqamlari javobni sizdirardi; 4 juftlikka qisqartirildi, kechiktirish xabari 3005 da so‘ralgani uchun chiqarildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9 va 10-moddalari) Har bir holatni ushbu Qonunda belgilangan muddat bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Yozma so‘rovga javob berish",
+      "Og‘zaki so‘rovga javob berish",
+      "Axborotni taqdim etishni kechiktirishning eng ko‘p muddati",
+      "Axborot berish rad etilganligi to‘g‘risidagi xabarni yuborish"
+     ],
+     "right": [
+      "So‘rov olingan sanadan e’tiboran besh kunlik muddat ichida",
+      "So‘rov berilgan sanadan e’tiboran ikki oydan ortmasligi lozim",
+      "So‘rov olingan sanadan e’tiboran o‘n besh kundan kechiktirmay",
+      "Imkoniyatga qarab, darhol"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    "explanation": "9-modda: yozma so‘rovga «…so‘rov olingan sanadan e’tiboran o‘n besh kundan kechiktirmay javob berilishi kerak»; «Og‘zaki so‘rovga, imkoniyatga qarab, darhol javob berilishi kerak»; kechiktirish «…so‘rov berilgan sanadan e’tiboran ikki oydan ortib ketmasligi lozim». 10-modda: rad etish to‘g‘risidagi xabar «…so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi». Ikki oy — kechiktirishning yuqori chegarasi, javob muddati emas.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9, 10-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «…o‘n besh kundan kechiktirmay javob berilishi kerak»; 10-modda: «…besh kunlik muddat ichida yuboriladi.»"
+  },
+  {
+   "id": 2662,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob eng uzun edi; 10-moddaning birinchi–uchinchi qismlari bo‘yicha sana va xabar mazmuni kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Tuman bo‘limiga Olimjonning yozma so‘rovi 2026-yil 10-aprelda keldi. So‘ralayotgan axborot maxfiy ekanligi sababli bo‘lim uni berishni rad etdi. Rad etish to‘g‘risidagi xabar qanday tartibda yuborilishi kerak?",
+    "context": null,
+    "payload": {
+     "options": [
+      "15-aprelgacha, axborotni berish mumkin emasligi sababi ko‘rsatilgan holda",
+      "25-aprelgacha, axborotni berish mumkin emasligi sababi ko‘rsatilgan holda",
+      "15-aprelgacha, hech qanday sabab ko‘rsatilmagan holda",
+      "17-aprelgacha, hech qanday sabab ko‘rsatilmagan holda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: rad etish to‘g‘risidagi xabar «…so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi»; «Rad etish to‘g‘risidagi xabarda so‘ralayotgan axborotni berish mumkin emasligi sababi ko‘rsatilishi kerak». 10-aprel + 5 kun = 15-aprel. 25-aprel — o‘n besh kunlik javob muddati, 17-aprel — yetti kun. Sababni ko‘rsatish majburiy, shuning uchun sababsiz xabar haqidagi variantlar xato.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 10-modda: «…so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi. Rad etish to‘g‘risidagi xabarda so‘ralayotgan axborotni berish mumkin emasligi sababi ko‘rsatilishi kerak.»"
+  },
+  {
+   "id": 1444,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar, xato fikr absurd edi; 10-modda bo‘yicha bitta so‘z bilan buzilgan fikrlar tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Axborot berishni rad etishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) axborotni oshkor etish natijasida jamiyat va davlat manfaatlariga zarar yetishi mumkin bo‘lsa, uni berish rad etilishi mumkin",
+      "2) so‘rovda axborotdan foydalanish maqsadi asoslantirilmagan bo‘lsa, axborotni berish rad etilishi mumkin",
+      "3) maxfiy axborot mulkdori, egasi axborotni so‘rayotgan shaxslarni bu axborotni olishning amaldagi cheklovlari to‘g‘risida xabardor etishi shart",
+      "4) o‘z so‘roviga haqqoniy bo‘lmagan axborot olgan shaxs ma’naviy ziyon kompensatsiya qilinishini talab qila olmaydi",
+      "5) axborot berilishi qonunga xilof ravishda rad etilgan shaxs moddiy zararning o‘rni qoplanishi huquqiga ega"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: axborot «maxfiy bo‘lsa yoki uni oshkor etish natijasida shaxsning huquqlari va qonuniy manfaatlariga, jamiyat va davlat manfaatlariga zarar yetishi mumkin bo‘lsa», berish rad etilishi mumkin; maxfiy axborot mulkdori, egasi cheklovlar to‘g‘risida xabardor etishi shart; qonunga xilof rad etilgan shaxslar, «shuningdek o‘z so‘roviga haqqoniy bo‘lmagan axborot olgan shaxslar» moddiy zarar qoplanishi yoki ma’naviy ziyon kompensatsiya qilinishi huquqiga ega. 1, 3, 5 to‘g‘ri. 2-fikr xato: foydalanish maqsadi rad etish asoslari qatorida yo‘q. 4-fikr xato: bunday shaxs ham kompensatsiya huquqiga ega.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 10-modda: «Axborot berilishi qonunga xilof ravishda rad etilgan shaxslar, shuningdek o‘z so‘roviga haqqoniy bo‘lmagan axborot olgan shaxslar… ma’naviy ziyon kompensatsiya qilinishi huquqiga ega.»"
+  },
+  {
+   "id": 973,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 11-moddaning ikkala qismi (muhofaza mezoni va maqsadlari) bo‘yicha fikrlar tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Axborotni muhofaza etishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) faqat maxfiy deb belgilangan axborot muhofaza etilishi kerak",
+      "2) har qanday axborot, agar u bilan qonunga xilof ravishda muomalada bo‘lish axborot mulkdori, egasi, foydalanuvchi va boshqa shaxsga zarar yetkazishi mumkin bo‘lsa, muhofaza etilmog‘i kerak",
+      "3) axborotni muhofaza etish axborotning buzib talqin etilishi va soxtalashtirilishining oldini olish maqsadida amalga oshiriladi",
+      "4) axborotni muhofaza etish axborotning ommaviy axborot vositalarida tarqatilishini ta’minlash maqsadida amalga oshiriladi",
+      "5) axborotni muhofaza etish axborotning o‘g‘irlanishi va yo‘qotilishining oldini olish maqsadida amalga oshiriladi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: «Har qanday axborot, agar u bilan qonunga xilof ravishda muomalada bo‘lish… zarar yetkazishi mumkin bo‘lsa, muhofaza etilmog‘i kerak»; muhofaza tahdidlarning oldini olish, «axborotning maxfiyligini ta’minlash, tarqalishi, o‘g‘irlanishi, yo‘qotilishining oldini olish», «buzib talqin etilishi va soxtalashtirilishining oldini olish maqsadida amalga oshiriladi». 2, 3, 5 to‘g‘ri. 1-fikr xato: mezon maxfiylik emas, zarar yetkazish ehtimoli. 4-fikr xato: aksincha, muhofaza tarqalishning oldini olishga qaratilgan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 11-modda: «Har qanday axborot, agar u bilan qonunga xilof ravishda muomalada bo‘lish axborot mulkdori, egasi, axborotdan foydalanuvchi va boshqa shaxsga zarar yetkazishi mumkin bo‘lsa, muhofaza etilmog‘i kerak.»"
+  },
+  {
+   "id": 489,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob eng uzun va boshqalardan keskin farq qilardi; 12-modda bo‘yicha bo‘sh joy to‘ldirishga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Axborot xavfsizligini ta’minlash sohasidagi davlat siyosati axborot sohasidagi ___ tartibga solishga qaratilgan bo‘ladi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "ijtimoiy munosabatlarni",
+      "mulkiy munosabatlarni",
+      "tadbirkorlik faoliyatini",
+      "telekommunikatsiya xizmatlarini"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: «Axborot xavfsizligini ta’minlash sohasidagi davlat siyosati axborot sohasidagi ijtimoiy munosabatlarni tartibga solishga qaratilgan bo‘ladi hamda… davlat hokimiyati va boshqaruv organlarining asosiy vazifalari hamda faoliyat yo‘nalishlarini… belgilaydi». Siyosat faqat mulkiy munosabatlar, tadbirkorlik yoki telekommunikatsiya bilan cheklanmaydi; modda keng — ijtimoiy munosabatlar tushunchasini qo‘llaydi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 12-modda: «Axborot xavfsizligini ta’minlash sohasidagi davlat siyosati axborot sohasidagi ijtimoiy munosabatlarni tartibga solishga qaratilgan bo‘ladi…»"
+  },
+  {
+   "id": 492,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 13-modda bo‘yicha bitta so‘z bilan buzilgan beshta fikr tuzildi (ruhiy ta’sir 1274 ga ko‘chirildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Shaxsning axborot borasidagi xavfsizligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) jismoniy shaxslarga taalluqli shaxsiy ma’lumotlar ochiq axborot toifasiga kiradi",
+      "2) shaxsning axborot borasidagi xavfsizligi uning shaxsiy hayotiga taalluqli sirlarini saqlash yo‘li bilan ta’minlanadi",
+      "3) fuqarolar to‘g‘risidagi axborotdan foydalanish tartibini buzganlik uchun faqat mansabdor shaxslar javobgar bo‘ladi",
+      "4) jismoniy shaxslar to‘g‘risidagi axborotdan ularning huquqlari ro‘yobga chiqarilishiga to‘sqinlik qilish maqsadida foydalanish taqiqlanadi",
+      "5) shaxsning axborot borasidagi xavfsizligi uning axborotdan erkin foydalanishi zarur sharoitlari va kafolatlarini yaratish yo‘li bilan ta’minlanadi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: xavfsizlik «axborotdan erkin foydalanishi zarur sharoitlari va kafolatlarini yaratish, shaxsiy hayotiga taalluqli sirlarini saqlash… yo‘li bilan ta’minlanadi»; «Jismoniy shaxslarga taalluqli shaxsiy ma’lumotlar maxfiy axborot toifasiga kiradi»; bunday axborotdan foydalanish tartibini buzgan «yuridik va jismoniy shaxslar» javobgar bo‘ladi. 2, 4, 5 to‘g‘ri. 1-fikr xato: shaxsiy ma’lumotlar maxfiy axborotdir. 3-fikr xato: javobgarlik faqat mansabdor shaxslar bilan cheklanmaydi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 13-modda: «Jismoniy shaxslarga taalluqli shaxsiy ma’lumotlar maxfiy axborot toifasiga kiradi.»"
+  },
+  {
+   "id": 1886,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, kontekst javobni to‘g‘ridan to‘g‘ri berardi, to‘g‘ri variant eng uzun; kontekstsiz, mulkdor maqomi chalg‘ituvchisi bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) “Salomat” MChJ xususiy klinikasi bemorlarning kasalliklari haqidagi ma’lumotlarni ularning roziligisiz dori-darmon reklamasi bilan shug‘ullanuvchi kompaniyaga uzatdi. Bu holatni qonunda belgilangan istisno qamrab olmaydi. Klinikaning harakati qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Qonunga zid, chunki shaxsiy hayotga oid axborotni egasining ruxsatisiz tarqatishga yo‘l qo‘yilmaydi",
+      "Qonuniy, chunki klinika bu ma’lumotlarning mulkdori sifatida ularni tasarruf etishga haqli",
+      "Qonuniy, chunki roziliksiz tarqatish taqiqi faqat davlat organlariga nisbatan qo‘llaniladi",
+      "Qonunga zid, chunki tibbiy ma’lumotlarni faqat sud qarori bilan tarqatish mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: «Jismoniy shaxsning roziligisiz uning shaxsiy hayotiga taalluqli axborotni… to‘plashga, saqlashga, qayta ishlashga, tarqatishga va undan foydalanishga yo‘l qo‘yilmaydi, qonunchilikda belgilangan hollar bundan mustasno». Klinika ma’lumotlarga egalik qilsa ham, mulkdor maqomi bu taqiqni bekor qilmaydi. Taqiq barcha yuridik va jismoniy shaxslarga tegishli, faqat davlat organlariga emas. Sud qarori bu Qonunda faqat axborot manbaini oshkor etish uchun nazarda tutilgan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 13-modda: «Jismoniy shaxsning roziligisiz uning shaxsiy hayotiga taalluqli axborotni… tarqatishga va undan foydalanishga yo‘l qo‘yilmaydi, qonunchilikda belgilangan hollar bundan mustasno.»"
+  },
+  {
+   "id": 2602,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob eng uzun edi; 13-moddaning oxirgi qismi bo‘yicha qisqa variantli kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Tergov organi “Tong” gazetasidan taxallus bilan maqola yozgan muallifning haqiqiy ismini so‘radi. Muallif ismini oshkor qilishga rozi emas. Ushbu Qonunga ko‘ra gazeta muallifning ismini qaysi holda oshkor etishi mumkin?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Sud qarori bo‘lgan taqdirda",
+      "Prokurorning yozma talabi bo‘lgan taqdirda",
+      "Bosh muharrir shunday qaror qilgan taqdirda",
+      "Tergovchining yozma so‘rovi bo‘lgan taqdirda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: «Ommaviy axborot vositalari axborot manbaini yoki taxallusini qo‘ygan muallifni ularning roziligisiz oshkor etishga haqli emas. Axborot manbai yoki muallif nomi faqat sud qarori bilan oshkor etilishi mumkin». Rozilik bo‘lmaganda yagona asos — sud qarori. Prokuror talabi, tergovchi so‘rovi yoki bosh muharrir qarori bunday asos bo‘la olmaydi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 13-modda: «Axborot manbai yoki muallif nomi faqat sud qarori bilan oshkor etilishi mumkin.»"
+  },
+  {
+   "id": 1882,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 14-modda yo‘llari 15-moddadagi yo‘llar bilan aralashtirilgan beshta fikrga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Quyidagilardan qaysilari ushbu moddaga ko‘ra jamiyatning axborot borasidagi xavfsizligiga erishish yo‘llari hisoblanadi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining jahon axborot makoniga va zamonaviy telekommunikatsiyalar tizimlariga integratsiyalashuvi",
+      "2) demokratik fuqarolik jamiyati asoslari rivojlantirilishini, ommaviy axborot erkinligini ta’minlash",
+      "3) davlat sirlarini saqlash va davlat axborot resurslarini ruxsatsiz foydalanishdan muhofaza qilish",
+      "4) jamiyatning ma’naviy, madaniy va tarixiy boyliklarini, mamlakatning ilmiy va ilmiy-texnikaviy salohiyatini asrash hamda rivojlantirish",
+      "5) jamiyatni tarixiy va milliy an’analardan uzoqlashtirishga qaratilgan axborot ekspansiyasiga qarshi harakat tizimini barpo etish"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda jamiyat xavfsizligining to‘rt yo‘lini sanaydi: «demokratik fuqarolik jamiyati asoslari rivojlantirilishini, ommaviy axborot erkinligini ta’minlash», ijtimoiy ongga ruhiy ta’sirga yo‘l qo‘ymaslik, «jamiyatning ma’naviy, madaniy va tarixiy boyliklarini… asrash» va «axborot ekspansiyasiga qarshi harakat tizimini barpo etish». 2, 4, 5 to‘g‘ri. 1 va 3-fikrlar 15-moddada — davlatning axborot borasidagi xavfsizligi yo‘llari sifatida belgilangan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 14-modda: «Jamiyatning axborot borasidagi xavfsizligiga quyidagi yo‘llar bilan erishiladi: demokratik fuqarolik jamiyati asoslari rivojlantirilishini, ommaviy axborot erkinligini ta’minlash…»"
+  },
+  {
+   "id": 1146,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar; 15-moddaga 13 va 14-moddalardagi yo‘llar aralashtirilgan beshta fikr tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Quyidagilardan qaysilari ushbu moddaga ko‘ra davlatning axborot borasidagi xavfsizligini ta’minlash yo‘llari hisoblanadi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) axborot sohasidagi xavfsizlikka tahdidlarga qarshi iqtisodiy, siyosiy, tashkiliy va boshqa tusdagi chora-tadbirlarni amalga oshirish",
+      "2) shaxsning shaxsiy hayotiga taalluqli sirlarini saqlash",
+      "3) konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishga ochiqdan-ochiq da’vat etishni o‘z ichiga olgan axborot tarqatilishidan himoya qilish",
+      "4) qonunga xilof ravishda ijtimoiy ongga axborot vositasida ruhiy ta’sir ko‘rsatishga yo‘l qo‘ymaslik",
+      "5) urushni va zo‘ravonlikni targ‘ib qilishni o‘z ichiga olgan axborot tarqatilishiga qarshi harakatlar qilish"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: davlatning axborot borasidagi xavfsizligi «…iqtisodiy, siyosiy, tashkiliy va boshqa tusdagi chora-tadbirlarni amalga oshirish», davlat sirlarini saqlash, jahon axborot makoniga integratsiyalashuv, konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishga da’vatni o‘z ichiga olgan axborotdan himoya qilish va «urushni va zo‘ravonlikni… targ‘ib qilishni o‘z ichiga olgan axborot tarqatilishiga qarshi harakatlar qilish» yo‘llari bilan ta’minlanadi. 1, 3, 5 to‘g‘ri. 2-fikr 13-moddaga (shaxs xavfsizligi), 4-fikr 14-moddaga (jamiyat xavfsizligi) tegishli.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 15-modda: «Davlatning axborot borasidagi xavfsizligi quyidagi yo‘llar bilan ta’minlanadi: axborot sohasidagi xavfsizlikka tahdidlarga qarshi harakatlar yuzasidan iqtisodiy, siyosiy, tashkiliy va boshqa tusdagi chora-tadbirlarni amalga oshirish…»"
+  },
+  {
+   "id": 810,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javobda «aybdor» va «belgilangan tartibda» stemdan sizardi; variantlar qisqartirildi va bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Axborot erkinligi prinsiplari va kafolatlari to‘g‘risidagi qonunchilikni buzgan shaxslarning javobgarligi ushbu moddada qanday hal qilingan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Aybdor shaxslar belgilangan tartibda javobgar bo‘ladi",
+      "Faqat mansabdor shaxslar intizomiy javobgar bo‘ladi",
+      "Faqat ommaviy axborot vositalari javobgar bo‘ladi",
+      "Javobgarlik turlari shu Qonunda sanab o‘tilgan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risidagi qonunchilikni buzganlikda aybdor shaxslar belgilangan tartibda javobgar bo‘ladilar». Modda havola (blanket) xususiyatiga ega: javobgarlik turlari va choralari boshqa qonun hujjatlarida (masalan, Ma’muriy javobgarlik to‘g‘risidagi kodeks, Jinoyat kodeksi) belgilanadi. Subyektlar doirasi mansabdor shaxslar yoki ommaviy axborot vositalari bilan cheklanmagan, Qonunning o‘zida javobgarlik turlari sanab o‘tilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 16-modda: «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risidagi qonunchilikni buzganlikda aybdor shaxslar belgilangan tartibda javobgar bo‘ladilar.»"
+  },
+  {
+   "id": 582,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri variant uzunligi va kalit so‘zlari stemdagi qonun nomi bilan sizardi; 1-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Quyidagilardan qaysilari ushbu Qonunning asosiy vazifalari sifatida belgilangan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) ommaviy axborot vositalarini davlat ro‘yxatidan o‘tkazish tartibini belgilash",
+      "2) har kimning axborotni erkin va moneliksiz izlash, olish, tekshirish, tarqatish, foydalanish va saqlash huquqlari ro‘yobga chiqarilishini ta’minlash",
+      "3) axborotning muhofaza qilinishini ta’minlash",
+      "4) davlat sirlarini tashkil etuvchi ma’lumotlar ro‘yxatini tasdiqlash",
+      "5) shaxs, jamiyat va davlatning axborot borasidagi xavfsizligini ta’minlash"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: Qonunning asosiy vazifalari «…har kimning axborotni erkin va moneliksiz izlash, olish, tekshirish, tarqatish, foydalanish va saqlash huquqlari ro‘yobga chiqarilishini, shuningdek axborotning muhofaza qilinishini hamda shaxs, jamiyat va davlatning axborot borasidagi xavfsizligini ta’minlashdan iborat». 2, 3, 5 to‘g‘ri. 1-fikr xato: ro‘yxatdan o‘tkazish «Ommaviy axborot vositalari to‘g‘risida»gi Qonun (19-modda) bilan tartibga solinadi. 4-fikr xato: davlat sirlari ro‘yxati bu Qonunning vazifasi emas.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 1-modda: «Ushbu Qonunning asosiy vazifalari… axborotning muhofaza qilinishini hamda shaxs, jamiyat va davlatning axborot borasidagi xavfsizligini ta’minlashdan iborat.»"
+  },
+  {
+   "id": 2452,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javobning kalit so‘zi (xalqaro shartnoma) stemda edi; 2-moddaning ikkala qismi va 400-I-son Qonun bilan farqi bo‘yicha fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Axborot erkinligi prinsiplari va kafolatlari to‘g‘risidagi qonunchilikka oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) bu qonunchilik ushbu Qonun va boshqa qonunchilik hujjatlaridan iborat",
+      "2) xalqaro shartnomada qonunchilikdagidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi",
+      "3) Qoraqalpog‘iston Respublikasida bu sohadagi munosabatlar Qoraqalpog‘iston Respublikasi qonunchiligi bilan ham tartibga solinishi ushbu moddada belgilangan",
+      "4) xalqaro shartnoma bilan ziddiyat bo‘lsa, ushbu Qonun qoidalari ustun turadi"
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: qonunchilik «ushbu Qonun va boshqa qonunchilik hujjatlaridan iboratdir»; «Agar… xalqaro shartnomasida… boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi». 1 va 2 to‘g‘ri. 3-fikr xato: Qoraqalpog‘iston Respublikasi qonunchiligi haqidagi qoida «Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunning 2-moddasida bor, bu Qonunda yo‘q. 4-fikr xato: ustunlik xalqaro shartnomaga beriladi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 2-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida… boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi.»; lex.uz/docs/-1319 2-modda: «Qoraqalpog‘iston Respublikasida… Qoraqalpog‘iston Respublikasining qonunchiligi bilan ham tartibga solinadi.»"
+  },
+  {
+   "id": 1103,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, harfli variantlar, xato fikrlar talqinga bog‘liq edi; 400-I-son Qonun 4-moddasidagi prinsiplar soni bo‘yicha aniq savolga aylantirildi (439-II dagi uchta prinsip bilan chalkashtiriladigan fakt).",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Ushbu moddada axborot olish erkinligining nechta asosiy prinsipi sanab o‘tilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "To‘rtta",
+      "Uchta",
+      "Ikkita",
+      "Beshta"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «Axborot olish erkinligining asosiy prinsiplari axborotning oshkoraligi, hamma olishi mumkinligi, ochiqligi va haqqoniyligidan iboratdir» — to‘rtta prinsip. Uchta prinsip «Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 5-moddasida bor: u yerda ochiqlik va oshkoralik bitta prinsip sifatida birga berilgan. Ikkita va beshta prinsip hech qaysi qonunda yo‘q.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1319 4-modda: «Axborot olish erkinligining asosiy prinsiplari axborotning oshkoraligi, hamma olishi mumkinligi, ochiqligi va haqqoniyligidan iboratdir.»"
+  },
+  {
+   "id": 1189,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «batafsil tartibga solingan institut» talqinga bog‘liq; ikki qonun farqi 1512 va 1833 da so‘ralgani uchun 400-I-son Qonun 8-moddasi (tekin berish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Malika tuman hokimligidan o‘ziga yer uchastkasi ajratish to‘g‘risidagi hokim qarorining nusxasini so‘radi. Bu axborot uning huquqlari va qonuniy manfaatlariga bevosita daxldor. Hokimlik nusxa berish uchun haq to‘lashni talab qildi. Talab qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Asossiz, chunki bunday axborot uning so‘roviga binoan tekinga beriladi",
+      "Asosli, chunki axborot berganlik uchun tomonlarning kelishuviga muvofiq haq olinadi",
+      "Asosli, chunki haq miqdorini axborot mulkdori bir tomonlama belgilaydi",
+      "Asossiz, chunki har qanday axborot faqat tekinga beriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: «Murojaat etuvchining huquqlari va qonuniy manfaatlariga daxldor axborot uning so‘roviga binoan tekinga beriladi. Boshqa axborotni berganlik uchun tomonlarning kelishuviga muvofiq haq olinishi mumkin». Malika so‘ragan qaror uning huquqlariga daxldor, shuning uchun haq olinmaydi. Kelishuv bo‘yicha haq faqat «boshqa axborot» uchun mumkin, mulkdorning bir tomonlama belgilashi esa nazarda tutilmagan. To‘rtinchi variant xato: Qonun boshqa axborot uchun haq olishga yo‘l qo‘yadi.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1319 8-modda: «Murojaat etuvchining huquqlari va qonuniy manfaatlariga daxldor axborot uning so‘roviga binoan tekinga beriladi.»"
+  },
+  {
+   "id": 1512,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, kontekst javobni to‘g‘ridan to‘g‘ri berardi; ikki qonundagi umumiy normalarni ajratadigan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 8, 9, 13-moddalari va “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 6, 10, 14-moddalari) Quyidagi qoidalardan qaysilari IKKALA qonunda ham belgilangan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) so‘rov tushgan organ so‘ralayotgan axborotga ega bo‘lmasa, bu haqda besh kundan kechiktirmay ma’lum qiladi",
+      "2) yozma so‘rovga, agar qonunchilikda boshqacha qoida nazarda tutilmagan bo‘lsa, o‘n besh kundan kechiktirmay javob beriladi",
+      "3) ommaviy axborot vositalari axborot manbaini uning roziligisiz oshkor etishga haqli emas, manba faqat sud qarori bilan oshkor etiladi",
+      "4) senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmaydi",
+      "5) xalqaro shartnomada boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "O‘n besh kunlik muddat ikkala qonunda bor: 439-II-son Qonun 9-moddasi va 400-I-son Qonun 6-moddasi. Manbani oshkor etmaslik: 13-modda va 10-modda («…faqat sud qarori bilan oshkor etiladi»). Xalqaro shartnoma ustuvorligi: 2-modda va 14-modda. 1-fikr xato: besh kunlik muddat faqat 439-II-son Qonunda, 400-I-son Qonunning 6-moddasida esa «yetti kundan kechiktirmay». 4-fikr xato: senzura taqiqi faqat 439-II-son Qonunning 8-moddasida bor.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 2, 8, 9, 13-moddalar; “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 2, 6, 10, 14-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «…besh kundan kechiktirmay…»; lex.uz/docs/-1319 6-modda: «…yetti kundan kechiktirmay ma’lum qilishi…»; 10-modda: «Axborot manbai yoki muallifning kimligi faqat sud qarori bilan oshkor etiladi.»"
+  },
+  {
+   "id": 1833,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q, chap ustunda prinsiplar soni javobni osonlashtirardi; stemga ikkala qonun moddalari qo‘shildi, «tekin berish» juftligi kiritildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5, 8-moddalari va “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4, 8, 9-moddalari) Har bir qoidani u belgilangan qonun moddasi bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Ochiqlik va oshkoralik, hamma erkin foydalanishi mumkinligi va haqqoniylik prinsiplari",
+      "Oshkoralik, hamma olishi mumkinligi, ochiqlik va haqqoniylik prinsiplari",
+      "Davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirdan iborat axborotni berish mumkin emasligi",
+      "Senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmasligi",
+      "Murojaat etuvchining huquqlariga daxldor axborotning tekinga berilishi"
+     ],
+     "right": [
+      "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunning 9-moddasi",
+      "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 8-moddasi",
+      "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunning 4-moddasi",
+      "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunning 5-moddasi",
+      "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunning 8-moddasi"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      2,
+      0,
+      1,
+      4
+     ]
+    },
+    "explanation": "439-II-son Qonun 5-moddasi: «Ochiqlik va oshkoralik, hamma erkin foydalanishi mumkinligi va haqqoniylik…» — uchta prinsip; 400-I-son Qonun 4-moddasi: «…oshkoraligi, hamma olishi mumkinligi, ochiqligi va haqqoniyligidan iboratdir» — to‘rtta prinsip. 400-I-son Qonun 9-moddasi davlat siri yoki boshqa sirdan iborat axborotni berishni taqiqlaydi, 8-moddasi esa huquqlarga daxldor axborot tekinga berilishini belgilaydi. Senzura va monopollashtirish taqiqi 439-II-son Qonunning 8-moddasida.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 5, 8-moddalar; “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 4, 8, 9-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 8-modda: «O‘zbekiston Respublikasida senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmaydi.»; lex.uz/docs/-1319 9-modda: «…davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirdan iborat axborotni berishlari mumkin emas.»"
+  },
+  {
+   "id": 12,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan (savol «Ommaviy axborot vositalari to‘g‘risida»gi Qonunga oid), manba qavsi yo‘q, oson; 8-moddadagi muassis bo‘la olmaydigan shaxslar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Quyidagilardan qaysilari ommaviy axborot vositasining muassisi bo‘lishi mumkin emas?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) o‘n sakkiz yoshga to‘lmagan shaxs",
+      "2) ustav fondida chet el investitsiyalarining ulushi yigirma foizni tashkil etgan yuridik shaxs",
+      "3) qasddan sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan shaxs",
+      "4) ehtiyotsizlik oqibatida sodir etgan jinoyati uchun ilgari sudlangan va sudlanganligi tugallangan shaxs",
+      "5) faoliyati qonun bilan taqiqlangan nodavlat notijorat tashkiloti"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: muassis bo‘lishi mumkin emas: «o‘n sakkiz yoshga to‘lmagan shaxs; qasddan sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan… shaxs; faoliyati qonun bilan taqiqlangan nodavlat notijorat tashkiloti». To‘rtinchi qism: chet el investitsiyalari ulushi «o‘ttiz va undan ortiq foizni» tashkil etgan yuridik shaxslarga ta’sis etish taqiqlanadi. 1, 3, 5 to‘g‘ri. 2-fikr xato: yigirma foiz chegaradan past. 4-fikr xato: taqiq faqat qasddan sodir etilgan jinoyat bo‘yicha tugallanmagan sudlanganlikka tegishli.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 8-modda: «Quyidagilar ommaviy axborot vositasining muassisi… bo‘lishi mumkin emas: o‘n sakkiz yoshga to‘lmagan shaxs; qasddan sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan…»"
+  },
+  {
+   "id": 72,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, to‘g‘ri javob eng uzun va «domen» kalit so‘zi stemda; 20-moddaning to‘rtinchi qismi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Internet jahon axborot tarmog‘idagi veb-sayt ommaviy axborot vositasi sifatida ro‘yxatdan o‘tkazilganda arizada quyidagi ma’lumotlardan qaysilarini taqdim etish talab qilinmaydi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) tarqatilish hududi",
+      "2) moliyalashtirish manbalari",
+      "3) hajmi",
+      "4) maqsad va vazifalari",
+      "5) davriyligi"
+     ],
+     "options": [
+      "1, 3",
+      "2, 5",
+      "1, 4",
+      "3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-modda: veb-sayt ro‘yxatdan o‘tkazilganda «veb-saytning domen nomi ko‘rsatiladi, bunda ushbu modda birinchi qismining oltinchi va o‘ninchi xatboshilarida nazarda tutilgan ma’lumotlarni taqdim etish talab qilinmaydi». Birinchi qismning oltinchi xatboshisi — «tarqatilish hududi», o‘ninchi xatboshisi — «hajmi» (birinchi xatboshi — kirish jumlasi). Moliyalashtirish manbalari, maqsad va vazifalari hamda davriyligi veb-sayt uchun ham ko‘rsatiladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 20-modda: «…veb-saytning domen nomi ko‘rsatiladi, bunda ushbu modda birinchi qismining oltinchi va o‘ninchi xatboshilarida nazarda tutilgan ma’lumotlarni taqdim etish talab qilinmaydi.»"
+  },
+  {
+   "id": 95,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q; chalg‘ituvchilar shu Qonunning boshqa foizlaridan (8-moddadagi o‘ttiz foiz) olindi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Bironta ham yuridik yoki jismoniy shaxs ommaviy axborot vositalarining tegishli markaziy yoki mahalliy bozoriga chiqariladigan ommaviy axborot vositalarining ___ ortig‘iga muassis (hammuassis) bo‘lishga haqli emas.",
+    "context": null,
+    "payload": {
+     "options": [
+      "yigirma besh foizidan",
+      "o‘ttiz foizidan",
+      "ellik foizidan",
+      "o‘n besh foizidan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "30-modda: «Bironta ham yuridik yoki jismoniy shaxs… ommaviy axborot vositalarining yigirma besh foizidan ortig‘iga muassis (hammuassis) bo‘lishga… haqli emas»; taqiq bevosita yoki affillangan shaxslar orqali egalik qilishga ham tatbiq etiladi. O‘ttiz foiz — 8-moddadagi boshqa chegara: ustav fondida chet el investitsiyalari ulushi o‘ttiz va undan ortiq foiz bo‘lgan yuridik shaxslar OAV ta’sis eta olmaydi. Ellik va o‘n besh foiz Qonunda nazarda tutilmagan.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 30-modda: «…ommaviy axborot vositalarining yigirma besh foizidan ortig‘iga muassis (hammuassis) bo‘lishga… haqli emas.»"
+  },
+  {
+   "id": 244,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, harfli variantlar; 10 va 11-moddalar (ta’sis shartnomasi va ustav) aralashtirilgan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Quyidagilardan qaysilari ta’sis shartnomasida nazarda tutiladi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) ustavni (nizomni) qabul qilish va unga o‘zgartishlar kiritish tartibi",
+      "2) muassislarning nomi (familiyasi, ismi, otasining ismi) va joylashgan yeri (pochta manzili)",
+      "3) tahririyatning tashkiliy-huquqiy shakli",
+      "4) bosh muharrirni lavozimga tayinlash muddati",
+      "5) foydani taqsimlash va zararlarning o‘rnini qoplash tartibi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: ta’sis shartnomasi bir nechta muassis o‘rtasida tuziladi va unda «muassislarning nomi… va joylashgan yeri», «tahririyatning tashkiliy-huquqiy shakli», «foydani taqsimlash va zararlarning o‘rnini qoplash tartibi» va boshqa shartlar nazarda tutiladi. 2, 3, 5 to‘g‘ri. 1-fikr xato: ustavni qabul qilish va o‘zgartirish tartibi 11-moddaga ko‘ra tahririyat ustavida belgilanadi. 4-fikr xato: bunday shart 10-moddada yo‘q; 16-moddaga ko‘ra bosh muharrirni muassis tayinlaydi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 10-modda: «Ta’sis shartnomasida quyidagilar nazarda tutiladi: muassislarning nomi… tahririyatning tashkiliy-huquqiy shakli… foydani taqsimlash va zararlarning o‘rnini qoplash tartibi…»"
+  },
+  {
+   "id": 277,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, to‘g‘ri variantning kalit so‘zlari stemda edi; 5-modda bo‘yicha qisqa bir xil shakldagi variantlarga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Ushbu moddaga ko‘ra davlat ommaviy axborot vositalariga nisbatan quyidagilardan qaysi birini kafolatlaydi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ularning mulk huquqini",
+      "Ularning reklama daromadini",
+      "Ularning davlat buyurtmasi olishini",
+      "Ularning nashr adadini"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: «Davlat ommaviy axborot vositalari faoliyatining erkinligini, ularning axborotni izlash, olish, undan foydalanish va uni tarqatishga bo‘lgan huquqlari amalga oshirilishini, ommaviy axborot vositalarining mulk huquqini… kafolatlaydi». Reklama daromadi, davlat buyurtmasi va nashr adadi kafolatlanmaydi; davlat qo‘llab-quvvatlashi (51-modda) ham kafolat emas, balki «mumkin» bo‘lgan choralardir.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 5-modda: «Davlat ommaviy axborot vositalari faoliyatining erkinligini… ommaviy axborot vositalarining mulk huquqini… kafolatlaydi.»"
+  },
+  {
+   "id": 311,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q; 27-moddaning uchinchi–beshinchi qismlari bo‘yicha (mazmun bir xilligi buzilmaydigan holatlar) kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) “Sharq ufqi” gazetasi tahririyati gazetaning elektron shaklini o‘z saytida joylashtira boshladi. Elektron shaklda bosma shakldagi reklamalar olib tashlangan va ayrim materiallar qisqartirilgan, boshqa mazmuni aynan bir xil. Tahririyat qanday harakat qilishi kerak?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Elektron shaklni alohida ro‘yxatdan o‘tkazmaydi, lekin ro‘yxatdan o‘tkazuvchi organni yozma xabardor qiladi",
+      "Elektron shaklni mustaqil ommaviy axborot vositasi sifatida ro‘yxatdan o‘tkazishi shart, chunki reklamalar olib tashlangan",
+      "Elektron shaklni mustaqil ommaviy axborot vositasi sifatida ro‘yxatdan o‘tkazishi shart, chunki materiallar qisqartirilgan",
+      "Hech qanday harakat talab etilmaydi — na ro‘yxatdan o‘tkazish, na organni xabardor qilish"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-modda: mazmun aynan bir xil bo‘lsa, tahririyat elektron shaklni «mustaqil ommaviy axborot vositasi sifatida ro‘yxatdan o‘tkazmasdan tarqatishga haqlidir»; «reklama xabarlarining elektron shakldan olib tashlanishi… shuningdek… materiallar hajmining… qisqartirilishi mazmunning aynan bir xilligi buzilishi deb qaralmaydi»; tahririyat «ro‘yxatdan o‘tkazuvchi organni yozma shaklda xabardor qilishi shart». Shuning uchun ro‘yxatdan o‘tkazish talab etilmaydi, ammo xabardor qilish majburiy.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 27-modda: «…mazmunning aynan bir xilligi buzilishi deb qaralmaydi. Davriy bosma nashr tahririyati davriy bosma nashrning elektron shakli tarqatilishi to‘g‘risida ro‘yxatdan o‘tkazuvchi organni yozma shaklda xabardor qilishi shart.»"
+  },
+  {
+   "id": 525,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, harfli variantlar; 13-moddadagi huquqlar bitta so‘z bilan buzilgan beshta fikrga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Muassisning huquqlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) muassis ommaviy axborot vositasining ro‘yxatda qayd etilgan nomidan foydalanish va uni tasarruf etish huquqiga ega",
+      "2) muassis bosh muharrirning ommaviy axborot vositasini chiqarish to‘g‘risidagi qarorlarini bekor qilish huquqiga ega",
+      "3) muassis foydani taqsimlashda va zararlarning o‘rnini qoplashda ishtirok etish huquqiga ega",
+      "4) muassis reklama tusida bo‘lmagan xabar yoki materialni o‘z nomidan ommaviy axborot vositasida bepul joylashtirish huquqiga ega",
+      "5) tahririyat tugatilganda muassis mol-mulkni kreditorlar bilan hisob-kitob qilinishidan oldin olish huquqiga ega"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: muassis ro‘yxatda qayd etilgan nomdan foydalanish va uni tasarruf etish, foydani taqsimlash va zararlarni qoplashda ishtirok etish, reklama tusida bo‘lmagan materialni bepul joylashtirish hamda tahririyat tugatilganda «kreditorlar bilan hisob-kitob qilinganidan keyin qolgan mol-mulkni» olish huquqiga ega. 1, 3, 4 to‘g‘ri. 2-fikr xato: 16-moddaga ko‘ra chiqarish to‘g‘risida bosh muharrir qaror qabul qiladi, tahririyat esa o‘z kasb faoliyatida mustaqil (15-modda). 5-fikr xato: mol-mulk kreditorlar bilan hisob-kitobdan keyin olinadi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 13-modda: «…tahririyatning faoliyati tugatilgan taqdirda, kreditorlar bilan hisob-kitob qilinganidan keyin qolgan mol-mulkni… olish huquqiga ega.»"
+  },
+  {
+   "id": 590,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, harfli variantlar; 14-modda oxirgi xatboshisi va 8-moddaning to‘rtinchi qismi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) “Media Plus” MChJ “Kun.Info” ommaviy axborot vositasining muassisi. MChJ ustav fondida chet el investitsiyalarining ulushi 20 foizdan 35 foizga oshdi. Ushbu moddaga ko‘ra muassis zimmasida qanday majburiyat yuzaga keladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ustav fondi o‘zgarganligi haqida ro‘yxatdan o‘tkazuvchi organni xabardor etish",
+      "Tashqi ishlar vazirligida akkreditatsiyadan o‘tish",
+      "Ommaviy axborot vositasi faoliyatini to‘xtatish haqida sudga ariza berish",
+      "Hech qanday majburiyat yuzaga kelmaydi, chunki ulush ellik foizdan oshmagan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda: muassis «muassisning ustav fondi o‘zgarganligi haqida, agar ustav fondida chet el investitsiyalari ulushi ushbu Qonun 8-moddasining to‘rtinchi qismida nazarda tutilgan chegaradan ortib ketgan bo‘lsa… ro‘yxatdan o‘tkazuvchi organ… xabardor etishi shart». 8-moddaning to‘rtinchi qismidagi chegara — o‘ttiz foiz; 35 foiz undan oshadi. Akkreditatsiya (38-modda) faqat chet davlatlar OAV vakolatxonalariga tegishli. Sudga ariza berish bu holat uchun muassis majburiyati sifatida belgilanmagan, ellik foiz chegarasi esa Qonunda yo‘q.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 14-modda: «…agar ustav fondida chet el investitsiyalari ulushi ushbu Qonun 8-moddasining to‘rtinchi qismida nazarda tutilgan chegaradan ortib ketgan bo‘lsa… xabardor etishi shart»; 8-modda: «…o‘ttiz va undan ortiq foizni…»"
+  },
+  {
+   "id": 637,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, harfli variantlar, absurd chalg‘ituvchi; 22-modda bo‘yicha bitta so‘z/raqam bilan buzilgan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Ommaviy axborot vositasini ro‘yxatdan o‘tkazishni rad etishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) ommaviy axborot vositasining maqsad va vazifalari qonunchilikka zid bo‘lsa, ro‘yxatdan o‘tkazish rad etilishi mumkin",
+      "2) muassis boshqa ommaviy axborot vositasining ham muassisi bo‘lsa, ro‘yxatdan o‘tkazish rad etilishi mumkin",
+      "3) bundan avval aynan bir xil yoki adashtirib yuborish darajasida o‘xshash nomdagi ommaviy axborot vositasi ro‘yxatdan o‘tkazilgan bo‘lsa, ro‘yxatdan o‘tkazish rad etilishi mumkin",
+      "4) rad etilgan taqdirda arizachiga bildirish qaror chiqarilgandan keyin uch kun ichida yuboriladi",
+      "5) muassis rad etish to‘g‘risidagi qaror ustidan sudga shikoyat qilishi mumkin"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: rad etish asoslari — maqsad va vazifalar qonunchilikka zid bo‘lishi, ariza huquqqa ega bo‘lmagan shaxs nomidan berilishi, ma’lumotlarning haqiqatga mos kelmasligi va «aynan bir xil yoki adashtirib yuborish darajasida o‘xshash nomdagi» OAV ilgari ro‘yxatdan o‘tganligi. Bildirish «qaror chiqarilgandan keyin bir kun ichida» yuboriladi; muassis qaror ustidan sudga shikoyat qilishi mumkin. 1, 3, 5 to‘g‘ri. 2-fikr xato: bunday asos ro‘yxatda yo‘q. 4-fikr xato: muddat uch kun emas, bir kun.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 22-modda: «…qaror chiqarilgandan keyin bir kun ichida arizachiga yozma shaklda… bildirish yuboriladi…»"
+  },
+  {
+   "id": 806,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q; chalg‘ituvchilar shu Qonundagi boshqa muddatlardan (24-moddadagi uch kun, 20-moddadagi bir oy, 35¹-moddadagi yetti kun) olindi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Muassisning ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi arizasi ro‘yxatdan o‘tkazuvchi organ tomonidan ___ ko‘rib chiqilishi kerak.",
+    "context": null,
+    "payload": {
+     "options": [
+      "o‘n kunlik muddatda",
+      "uch kunlik muddatda",
+      "bir oylik muddatda",
+      "yetti kunlik muddatda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: «Muassisning ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi arizasi ro‘yxatdan o‘tkazuvchi organ tomonidan o‘n kunlik muddatda ko‘rib chiqilishi kerak». Uch kun — muassis chiqarishni to‘xtatish haqidagi qarori to‘g‘risida organni xabardor qilish muddati (24-modda). Bir oy — ma’lumotlar o‘zgarganda organni xabardor qilish muddati (20-modda). Yetti kun — OAV so‘rovini ko‘rib chiqish muddati (35¹-modda).",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-1106870 19-modda: «Muassisning ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi arizasi ro‘yxatdan o‘tkazuvchi organ tomonidan o‘n kunlik muddatda ko‘rib chiqilishi kerak.»"
+  },
+  {
+   "id": 931,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, harfli variantlar; 20-moddaning oltinchi qismi (qayta ro‘yxatdan o‘tish yoki xabardor qilish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) “Bilim” jurnali ro‘yxatdan o‘tkazilganidan so‘ng muassis jurnalni moliyalashtirish manbalarini o‘zgartirdi; jurnalning nomi, muassisi, maqsadi va ixtisoslashuvi o‘zgarmadi. Muassis qanday harakat qilishi shart?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ro‘yxatdan o‘tkazuvchi organni bir oy muddatda yozma shaklda xabardor qilishi",
+      "Jurnalni belgilangan tartibda qayta ro‘yxatdan o‘tkazishi",
+      "Ro‘yxatdan o‘tkazuvchi organni uch kun ichida yozma shaklda xabardor qilishi",
+      "Hech qanday harakat qilmaydi, chunki bu ma’lumot ro‘yxatdan o‘tkazishda talab etilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-modda: birinchi qismning ikkinchi—beshinchi xatboshilaridagi ma’lumotlar (muassis, nomi, tili va turi, maqsad va vazifalari, ixtisoslashuvi) yoki ta’sis hujjatlari o‘zgarsa, OAV «belgilangan tartibda qayta ro‘yxatdan o‘tishi shart. Qolgan hollarda muassis yoki tahririyat kiritilgan o‘zgartishlar to‘g‘risida ro‘yxatdan o‘tkazuvchi organni bir oy muddatda yozma shaklda xabardor qilishi shart». Moliyalashtirish manbalari arizada ko‘rsatiladi, lekin ikkinchi—beshinchi xatboshilarga kirmaydi, shuning uchun qayta ro‘yxatdan o‘tish emas, bir oy ichida xabardor qilish talab etiladi. Uch kun — 24-moddadagi boshqa holat uchun muddat.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 20-modda: «Qolgan hollarda muassis yoki tahririyat kiritilgan o‘zgartishlar to‘g‘risida ro‘yxatdan o‘tkazuvchi organni bir oy muddatda yozma shaklda xabardor qilishi shart.»"
+  },
+  {
+   "id": 1005,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, harfli variantlarda harf tartibi buzilgan; 11 va 10-moddalar aralashtirilgan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Quyidagilardan qaysilari tahririyat ustavida (nizomida) belgilanadi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) ommaviy axborot vositasining turi, nomi, tili, maqsadi, ixtisoslashuvi, davriyligi va hajmi",
+      "2) muassislarning familiyasi, ismi, otasining ismi va pochta manzili",
+      "3) tahririyatni qayta tashkil etish va tugatish tartibi",
+      "4) ro‘yxatdan o‘tkazish yig‘imining miqdori",
+      "5) ustavni (nizomni) qabul qilish va unga o‘zgartishlar kiritish tartibi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: ustavda «ommaviy axborot vositasining turi, nomi, tili, maqsadi, ixtisoslashuvi, davriyligi va hajmi», «tahririyatni qayta tashkil etish va tugatish tartibi», «ustavni (nizomni) qabul qilish va unga o‘zgartishlar kiritish tartibi» va boshqa qoidalar belgilanadi. 1, 3, 5 to‘g‘ri. 2-fikr xato: muassislarning nomi va joylashgan yeri 10-moddaga ko‘ra ta’sis shartnomasida nazarda tutiladi. 4-fikr xato: ro‘yxatdan o‘tkazish yig‘imi 19-moddaga ko‘ra qonunchilikda belgilangan miqdorda olinadi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 11-modda: «Tahririyat ustavida (nizomida) quyidagilar belgilanadi: ommaviy axborot vositasining turi, nomi, tili, maqsadi, ixtisoslashuvi, davriyligi va hajmi…»"
+  },
+  {
+   "id": 1129,
+   "action": "rewrite",
+   "reason": "Hujjat noto‘g‘ri belgilangan, manba qavsi yo‘q, kontekst zanjiri javobni yo‘naltirardi; 24-modda bo‘yicha sana va vakolatli organni aniqlaydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Ro‘yxatdan o‘tkazuvchi organ “Yangi davr” gazetasi tahririyatiga qonunchilik buzilishi yuzasidan yozma ogohlantirish, so‘ng 2026-yil 5-mayda takroriy yozma ogohlantirish yubordi. Buzilish bartaraf etilmadi. Gazeta chiqarilishini to‘xtatib turish qachondan va qanday tartibda mumkin bo‘ladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "5-iyundan keyin, ro‘yxatdan o‘tkazuvchi organ arizasi asosida sud qarori bilan",
+      "5-iyundan keyin, ro‘yxatdan o‘tkazuvchi organning o‘z qarori bilan",
+      "15-maydan keyin, ro‘yxatdan o‘tkazuvchi organ arizasi asosida sud qarori bilan",
+      "5-noyabrdan keyin, ro‘yxatdan o‘tkazuvchi organ arizasi asosida sud qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "24-modda: chiqarishni to‘xtatib turish «ro‘yxatdan o‘tkazuvchi organning arizasi asosida sudning qaroriga ko‘ra amalga oshiriladi»; sud qaroriga ko‘ra to‘xtatib turish buzilish «takroriy yozma ogohlantirishdan keyin bir oy ichida bartaraf etilmagan taqdirda amalga oshiriladi». 5-may + bir oy = 5-iyun. Organning o‘zi to‘xtatib turish huquqiga ega emas. 15-may — o‘n kun, 5-noyabr — olti oy; olti oy chiqarilmaslik esa tugatish asoslaridan biri.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 24-modda: «Ommaviy axborot vositasining chiqarilishini sud qaroriga ko‘ra to‘xtatib turish… takroriy yozma ogohlantirishdan keyin bir oy ichida bartaraf etilmagan taqdirda amalga oshiriladi.»"
+  }
+ ]
+}

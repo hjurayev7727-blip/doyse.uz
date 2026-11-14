@@ -1,0 +1,1299 @@
+{
+ "batch": 21,
+ "questions": [
+  {
+   "id": 198,
+   "type": "matching",
+   "stem": "Huquq turi va Konstitutsiyaviy asosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Iste'molchi himoyasi",
+     "Murojaat qilish",
+     "Sud himoyasi",
+     "Atrof-muhit xavfsizligi"
+    ],
+    "right": [
+     "Konstitutsiya 35-modda",
+     "Konstitutsiya 55-modda",
+     "Konstitutsiya 44-modda",
+     "Konstitutsiya 49-modda"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   "explanation": "Iste'molchi qonuni Konstitutsiyaning 55-moddasiga asoslanadi — davlat himoyasi kafolati.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 249,
+   "type": "single",
+   "stem": "Iste'molchi to'langan pulni qaytarishni talab qilsa, sotuvchi necha kunda qaytarishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 kun",
+     "5 kun",
+     "7 kun",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: pul kaytarish talabi qanoatlantirilganda 7 kun ichida to'liq miqdor qaytarilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 259,
+   "type": "single",
+   "stem": "Iste'molchi qonunida 'tovarni import qiluvchi' iste'molchi oldida javob beradimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, faqat chet eldagi ishlab chiqaruvchi javob beradi",
+     "Ha, import qiluvchi iste'molchi oldida javobgar",
+     "Faqat bojxona javob beradi",
+     "Faqat davlat javob beradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: chet eldan import qilingan tovarda nuqson bo'lsa, import qiluvchi javobgar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 389,
+   "type": "single",
+   "stem": "Iste'molchi qonunida tovar sotib olinganda chek berish majburiyati kimda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Iste'molchida — chekni talab qilish",
+     "Sotuvchida — chek berish majburiy",
+     "Davlatda — soliq organi beradi",
+     "Bankda — to'lov kartasi orqali"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: sotuvchi har bir xarid uchun to'lov hujjati (chek, kvitansiya) berish majburiyatida.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 442,
+   "type": "single",
+   "stem": "Iste’molchi sudga murojaat qilganda davlat boji to‘laydimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yarmini to‘laydi — imtiyoz sifatida",
+     "Sud belgilaydi — da’vo summasiga qarab",
+     "Yo‘q — to‘lashdan ozod qilingan",
+     "Ha, to‘liq — umumiy tartibda to‘laydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "29-modda.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 29-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 454,
+   "type": "single",
+   "stem": "Iste'molchi qonunini nazorat qiluvchi asosiy davlat organi qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Moliya vazirligi huzuridagi iste'molchilar bozori departamenti",
+     "Adliya vazirligi huzuridagi huquqiy targ'ibot agentligi",
+     "Monopoliyaga qarshi kurashish qo'mitasi huzuridagi agentlik",
+     "Investitsiyalar va savdo vazirligi huzuridagi savdo inspeksiyasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Iste'molchilar huquqlarini himoya qilish agentligi — Monopoliyaga qarshi kurashish qo'mitasi huzurida faoliyat ko'rsatadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 529,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, xizmat noto'g'ri bajarilsa iste'molchi qanday talablardan birini qo'yishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat pul qaytarish — xizmatni qayta bajarish yoki narxni kamaytirishni talab qilib bo'lmaydi",
+     "Xizmatni qayta bajarish, narxni kamaytirish, zarar qoplash, rad etish va to'liq pul qaytarish",
+     "Faqat ijrochiga jarima solishni talab qilish, zarar va pul qaytarilmaydi",
+     "Faqat yozma kechirim so'rash va keyingi xizmatda chegirma berishni talab qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: noto'g'ri xizmat uchun iste'molchi bir nechta alternativ talabdan birini tanlash huquqiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 541,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, kafolat muddati nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sotuvchi o'z xohishiga ko'ra belgilagan har qanday muddat, qonuniy minimumsiz",
+     "Tovar uchun ish beruvchi belgilagan muddat — kamida qonunda ko'rsatilgan minimum",
+     "Barcha tovarlar uchun qonunda qat'iy belgilangan yagona muddat — faqat 1 yil",
+     "Hech qanday muddat yo'q — kafolat faqat shartnomada bo'lsa amal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: kafolat muddati ishlab chiqaruvchi yoki sotuvchi belgilaydi; qonun minimumni kafolatlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 556,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, internet orqali xarid qilingan tovarni qaytarish huquqi bormi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q — masofadan sotib olingan tovar sababsiz qaytarilmaydi",
+     "Ha, tovar olgandan keyin 7 kun ichida sababsiz qaytarish mumkin",
+     "Faqat tovar buzilgan yoki nuqsonli bo'lsa, sababli qaytariladi",
+     "Ha, tovar olgandan keyin faqat 3 kun ichida sababsiz qaytarish mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: masofadan (internet, katalog) xarid qilingan tovarni olganidan keyin 7 kun ichida qaytarish huquqi bor.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 597,
+   "type": "fill_blank",
+   "stem": "Internet orqali xarid qilingan tovarni olganidan ___ kun ichida sababsiz qaytarish mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "7",
+     "14",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: masofadan savdo — 7 kunlik qaytarish huquqi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 598,
+   "type": "fill_blank",
+   "stem": "Qonunning 29-moddasi iste'molchiga ___ orqali himoya muddatlarini uzaytirish imkonini beradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "prokuratura",
+     "sud",
+     "agentlik",
+     "mahalla"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "29-modda: iste'molchi sudga murojaat qilib pul qaytarish, zarar va ma'naviy zararni undirib olishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 602,
+   "type": "single",
+   "stem": "Online savdoda iste'molchi huquqlari qaysi modda bilan tartibga solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "12-modda",
+     "22-modda",
+     "28¹-modda",
+     "30-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "28¹-modda 2021-yil yangilanishida qo'shilgan — elektron savdo va masofaviy xizmat ko'rsatish tartibini belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 656,
+   "type": "fill_blank",
+   "stem": "Iste'molchilar jamiyatlari qonuning ___ moddasiga ko'ra davlat tomonidan qo'llab-quvvatlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "23-modda",
+     "25-modda",
+     "27-modda",
+     "30-modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "25-modda: iste'molchilar jamiyatlari va uyushmalari huquqlarini belgilaydi va davlat qo'llab-quvvatlashini kafolatlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 720,
+   "type": "fill_blank",
+   "stem": "Sifatli tovarni almashtirish muddati ___ kun.",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "10",
+     "7",
+     "20"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "14 kun.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 741,
+   "type": "single",
+   "stem": "Nuqsonli tovar olgan iste’molchining tanlov huquqlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Ayni markadagi tovarga almashtirish",
+     "Nuqsonlarni bepul bartaraf etish",
+     "Narxni mutanosib kamaytirish",
+     "Shartnomani bekor qilib pulni qaytarish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "13-modda beshta tanlovni beradi.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 811,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, sotuvchi tovar sifati haqida yolg'on ma'lumot bersa qanday javob beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday javobgarlik belgilanmagan",
+     "Fuqarolik, ma'muriy va jinoiy javobgarlik",
+     "Faqat yozma ogohlantiruv beriladi",
+     "Faqat chek summasini qaytaradi xolos"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: yolg'on ma'lumot berish fuqarolik (zarar qoplash), ma'muriy (jarima) va jinoiy (aldov) javobgarligiga olib keladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 824,
+   "type": "single",
+   "stem": "Iste'molchi qonunida 'penya' nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnoma buzilgani uchun bir martalik qat'iy summadagi jarima turi",
+     "Kechiktirilgan yetkazib berish uchun kunlik foiz shaklidagi jarima",
+     "Nuqsonli tovar tufayli yetkazilgan real zararni to'lash majburiyati",
+     "Tovar sifatini kafolatlovchi va ta'mirlashni ta'minlovchi kafolat turi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: sotuvchi tovarni o'z vaqtida yetkazib bermasa, kechiktirilgan har kun uchun tovar narxidan bir foiz miqdorida penya to'laydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 845,
+   "type": "matching",
+   "stem": "Murojaat shakli va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Yozma da'vo sotuvchiga",
+     "Agentlikka shikoyat",
+     "Sudga ariza",
+     "Jamoa murojaat"
+    ],
+    "right": [
+     "Ko'pchilik zarar ko'rsa",
+     "Sotuvchi rad etsa",
+     "Birinchi qadam — majburiy",
+     "Barcha zarar va ma'naviy zarar"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   "explanation": "Iste'molchi himoya mexanizmi bosqichma-bosqich: sotuvchi → agentlik → sud.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 850,
+   "type": "single",
+   "stem": "Internet do‘konlar orqali savdoda iste’molchi huquqlari himoyalanganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat qisman — internet do‘konlar faqat yetkazib berishga javobgar",
+     "Faqat yozma shartnoma tuzilgan bo‘lsa, aks holda himoyalanmaydi",
+     "Ha, to‘liq — internet do‘konlar ham sotuvchi sifatida javobgar",
+     "Yo‘q — internet savdo iste’molchi huquqlari qonuniga tatbiq etilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "28¹-modda.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 28¹-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 862,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, iste'molchi tovar xavfsizligi talabini buzganlik uchun kimga da'vo qo'yadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ishlab chiqaruvchiga — sotuvchi va import qiluvchi javob bermaydi",
+     "Ishlab chiqaruvchi, sotuvchi yoki import qiluvchiga (istalgan biriga)",
+     "Faqat davlatga — sertifikat bergan nazorat organiga",
+     "Faqat sug'urta kompaniyasiga — tovar sug'urtalangan bo'lsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: tovar xavfsizligi buzilganda ishlab chiqaruvchi, sotuvchi yoki import qiluvchiga da'vo qo'yish mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 894,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, davlat tovar sifatini qanday ta'minlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Barcha tovarlarni sotuvdan oldin davlat laboratoriyalarida sinovdan o'tkazib",
+     "Standartlar, sertifikatlashtirish va nazorat organlari orqali",
+     "Faqat sifatsiz tovar sotgan sotuvchilarga jarima qo'llash orqali",
+     "Faqat tovar reklamasini cheklash va oldindan tekshirish orqali"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: standartlashtirish, sertifikatlashtirish va davlat nazorati tovar sifatini ta'minlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 913,
+   "type": "single",
+   "stem": "Kafolat muddati tugagandan keyin tovar nuqsoni aniqlansa nima bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Iste'molchi hech narsa talab qila olmaydi",
+     "2 yil ichida da'vo qo'yishi mumkin",
+     "5 yil ichida da'vo qo'yishi mumkin",
+     "Ishlab chiqaruvchiga murojaat qilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Kafolat muddati tugagandan keyin sotuvchi javobgarligi tugaydi, agar maxsus shartlar ko'rsatilmagan bo'lsa.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 929,
+   "type": "fill_blank",
+   "stem": "Tovar xavfsizligini ta'minlashga javobgar tomon — ___ va/yoki sotuvchi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ishlab chiqaruvchi",
+     "davlat",
+     "iste'molchi",
+     "mahkama"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Iste'molchi qonuni: xavfsizlik uchun ishlab chiqaruvchi va/yoki sotuvchi javobgar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1022,
+   "type": "single",
+   "stem": "Moliyaviy xizmatlar sohasida iste'molchi huquqlari qaysi modda bilan tartibga solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4-modda",
+     "15-modda",
+     "28-modda",
+     "30-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "28-modda: bank, sug'urta va boshqa moliyaviy xizmatlardan foydalanuvchi iste'molchilarning maxsus huquqlari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1059,
+   "type": "single",
+   "stem": "Iste'molchiga ma'naviy zarar yetkazilganda kim to'laydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat — maxsus jamg'arma hisobidan",
+     "Sug'urta kompaniyasi — polis bo'yicha",
+     "Sotuvchi yoki ishlab chiqaruvchi",
+     "Mahalla — xayriya mablag'lari hisobidan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: ma'naviy zarar uchun sotuvchi yoki ishlab chiqaruvchi moddiy javobgarlik ko'radi, lekin miqdorini sud belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1063,
+   "type": "fill_blank",
+   "stem": "Iste'molchining ___ huquqi — xavfsiz va sifatli tovar (xizmat) olish kafolatini bildiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "xavfsizlik",
+     "tanlov",
+     "ma'lumot",
+     "eshitilish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-modda birinchi huquq: xavfsizlik — tovar hayot va sog'liqqa xavf tug'dirmasligi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1070,
+   "type": "matching",
+   "stem": "Iste'molchi huquqi va misolini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Xavfsizlik huquqi",
+     "Ma'lumot huquqi",
+     "Tanlash huquqi",
+     "Eshitilish huquqi"
+    ],
+    "right": [
+     "Tarkib, narx, ishlatish shartlari",
+     "Xavfli tovarni qaytarish va zarar qoplash",
+     "Shikoyat va da'vo huquqi",
+     "Raqobat, tanlov imkoniyati"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "Iste'molchi qonuni: 4-modda asosiy huquqlarni belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1084,
+   "type": "matching",
+   "stem": "Tovar nuqsoni turi va iste'molchi tanlovini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Kichik nuqson",
+     "Tuzatib bo'lmaydigan nuqson",
+     "Hayotga xavfli nuqson",
+     "Noto'g'ri ma'lumot"
+    ],
+    "right": [
+     "Bepul tuzatish yoki narx kamaytirish",
+     "Zudlik bilan qaytarish va zarar undirib olish",
+     "Almashtirish yoki pul qaytarish",
+     "Ma'naviy zarar da'vosi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "Nuqson turiga qarab iste'molchi o'z huquqlaridan eng mos kelganini tanlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1140,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, tovarning sifatiga oid nizo qanday hal qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sudda — sudgacha tartib qo'llanilmaydi",
+     "Muzokaralar, iste'molchilar uyushmasi yoki sudda",
+     "Faqat prokuraturada — protest keltirish orqali",
+     "Faqat xalqaro tijorat arbitrajida, sudsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: tovar nizo muzokaralar, iste'molchilar uyushmalari yoki sud orqali hal qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1154,
+   "type": "fill_blank",
+   "stem": "Iste'molchi qonuniga ko'ra, tovarni almashtirish talabini sotuvchi ___ kun ichida bajarishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "7",
+     "15",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: almashtirish muddati — 7 kun.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1181,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "7 kun",
+     "20 kun",
+     "1 oy",
+     "2 oy"
+    ],
+    "right": [
+     "Nuqsonli tovarni oddiy tartibda almashtirish",
+     "Cho‘l va olis joylarda almashtirish",
+     "Ayni markali tovar bo‘lmaganda almashtirish",
+     "Sifat tekshirish bilan almashtirish"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "14-modda.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1214,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, oziq-ovqat tovarlari uchun kafolat muddati nima deyiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kafolat muddati (garantiyniy srok)",
+     "Yaroqlilik muddati (srok godnosti)",
+     "Sotish muddati (srok realizatsii)",
+     "Xizmat muddati (srok slujby)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: oziq-ovqat uchun yaroqlilik muddati (srok godnosti) belgilanadi; bu muddat tugagandan keyin sotish taqiqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1290,
+   "type": "single",
+   "stem": "Tovarni bepul tuzatish muddati belgilanmagan bo'lsa, qonun nimani ko'rsatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 kun",
+     "15 kun",
+     "20 kun",
+     "30 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: tuzatish muddati belgilanmagan holda maksimal 15 kun ichida bajarilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1295,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, moliyaviy xizmat (kredit, sug'urta) sohasida iste'molchi maxsus himoyaga ega bo'ladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q — moliyaviy xizmatlarga faqat umumiy qoidalar qo'llaniladi",
+     "Ha, qonunda moliyaviy xizmat uchun maxsus qoidalar belgilangan",
+     "Faqat bank kreditlari uchun, sug'urta xizmatlari himoyalanmaydi",
+     "Faqat sug'urta xizmatlari uchun, bank kreditlari himoyalanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: moliyaviy xizmatlar uchun alohida normalar: shartnoma shartlarini to'liq oshkor qilish, muddatli bekor qilish huquqi va boshqalar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1303,
+   "type": "matching",
+   "stem": "Iste'molchi talabi va muddat/shartni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Bepul tuzatish",
+     "Tovar almashtirish",
+     "Pul qaytarish",
+     "Narxni kamaytirish"
+    ],
+    "right": [
+     "7 kun ichida",
+     "Kelishuv asosida",
+     "15 kun ichida",
+     "7 kun ichida (omborda bo'lsa)"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "Qonun 13-17-moddalar: har bir talab uchun alohida muddat va shart belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1327,
+   "type": "single",
+   "stem": "Iste’molchi tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tovarni foyda olish maqsadida iste’molchilarga chakana yoki ulgurji sotuvchi jismoniy yoki yuridik shaxs",
+     "Tovar ishlab chiqaruvchi va uni sotish uchun bozorga chiqaruvchi korxona yoki yakka tartibdagi tadbirkor",
+     "Har qanday xaridor, shu jumladan tovarni qayta sotish maqsadida sotib oluvchi yuridik shaxs ham",
+     "Foyda olish maqsadida emas, shaxsiy iste’mol uchun tovar yoki xizmat sotib oladigan jismoniy shaxs"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1399,
+   "type": "single",
+   "stem": "Penya — tovar o'z vaqtida topshirilmasa qo'llaniladigan qanday chora?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir martalik qat'iy summadagi jarima",
+     "Har kungi o'sib boruvchi pul jazosi",
+     "Tovarni davlat foydasiga musodara qilish",
+     "Sotuvchining litsenziyasini bekor qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "12¹-modda: tovar o'z vaqtida topshirilmasa sotuvchi iste'molchiga har kun uchun penya to'laydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1426,
+   "type": "matching",
+   "stem": "Iste'molchi talabi va muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Tovarni almashtirish",
+     "Pul qaytarish",
+     "Tuzatish (ta'mirlash)",
+     "Narxni kamaytirish"
+    ],
+    "right": [
+     "Belgilangan muddat yoki 45 kun",
+     "Muzokaralar asosida",
+     "7 kun ichida",
+     "10 kun ichida"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "Iste'molchi qonuni: har bir talabni bajarish uchun qonunda alohida muddat belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1500,
+   "type": "single",
+   "stem": "Ma’naviy zarar uchun tovon qanday belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud tomonidan, mulkiy zarardan alohida",
+     "Sotuvchi tomonidan, mulkiy zarar tarkibida",
+     "Agentlik tomonidan, jarima bilan birga",
+     "Belgilanmaydi — faqat mulkiy zarar qoplanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "22-modda.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1553,
+   "type": "single",
+   "stem": "Iste'molchi qonunining 4-moddasiga ko'ra iste'molchining asosiy huquqlari nechta?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 ta",
+     "5 ta",
+     "6 ta",
+     "7 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "4-modda: iste'molchining 6 ta asosiy huquqi — xavfsizlik, ma'lumot, tanlov, eshitilish, himoya va ta'lim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1608,
+   "type": "single",
+   "stem": "Qonunning Konstitutsiyaviy asosi qaysi modda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaning 29-moddasi",
+     "Konstitutsiyaning 55-moddasi",
+     "Konstitutsiyaning 44-moddasi",
+     "Konstitutsiyaning 37-moddasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 55-moddasi: davlat iste'molchilar huquqlarini himoya qilishni kafolatlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1662,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, sotuvchi tovar haqida keraksiz ma'lumotni yashirishga haqqimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — tovar haqidagi ma'lumotni tijorat siri sifatida yashira oladi",
+     "Yo'q, iste'molchiga to'liq va aniq ma'lumot berish shart",
+     "Faqat narx bo'yicha ma'lumot berish shart, qolganini yashirish mumkin",
+     "Faqat tarkib bo'yicha ma'lumot berish shart, narxni yashirish mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: xavfsizlik, tarkib va sifatga oid muhim ma'lumotlarni yashirish taqiqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1690,
+   "type": "fill_blank",
+   "stem": "Iste'molchining tovar qaytarish uchun asosiy muddati — xariddan necha kun?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30",
+     "7",
+     "14",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Iste'molchi qonuni: sifatli tovarni almashtirish uchun 14 kun, nuqsonli tovarni qaytarish uchun maxsus muddatlar belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1727,
+   "type": "single",
+   "stem": "Iste'molchi qonunida 'ma'naviy zarar' uchun kim to'laydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat — byudjet hisobidan",
+     "Sotuvchi yoki ishlab chiqaruvchi",
+     "Iste'molchining o'zi — o'z hisobidan",
+     "Sud — davlat boji hisobidan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: nuqsonli tovar yoki noto'g'ri xizmat natijasida yetkazilgan ma'naviy zarar uchun sotuvchi/ishlab chiqaruvchi to'laydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1769,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, xizmat narxi oldindan ma'lum qilinishi shartmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q — narx xizmat ko'rsatib bo'lingandan keyin aytilishi mumkin",
+     "Ha, xizmat boshlashdan oldin narxni xabardor qilish shart",
+     "Faqat katta summadagi xizmatlar uchun, kichiklari uchun shart emas",
+     "Faqat yozma shartnoma tuzilganda, og'zaki kelishuvda shart emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: xizmat ko'rsatishdan avval narx to'liq va aniq xabar qilinishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1790,
+   "type": "single",
+   "stem": "Iste'molchilarning huquqlarini himoya qilish to'g'risidagi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1994-yil 12-aprel",
+     "1996-yil 26-aprel",
+     "1998-yil 30-aprel",
+     "2000-yil 15-may"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 1996-yil 26-aprelda 221-I-son bilan qabul qilingan va 2025-yil 23-yanvar (O'RQ-1021) tahririgacha bir necha bor yangilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1884,
+   "type": "single",
+   "stem": "Kassa cheki yo‘qolgan bo‘lsa, xarid qanday isbotlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Isbotlab bo‘lmaydi — kassa chekisiz xarid faktini tasdiqlashning boshqa yo‘li yo‘q",
+     "Texnik pasport, bank ko‘chirmasi, do‘kon videoyozuvi kabi boshqa hujjatlar bilan",
+     "Faqat guvohlar ko‘rsatuvi bilan, boshqa hujjatlar dalil sifatida qabul qilinmaydi",
+     "Faqat sud ekspertizasi xulosasi bilan, iste’molchi hisobidan o‘tkaziladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun boshqa isbot vositalarini taqiqlamaydi.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1947,
+   "type": "single",
+   "stem": "Tovar xavfsizligi talabiga oid qonunning qaysi moddasi asosiy hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4-modda",
+     "8-modda",
+     "12-modda",
+     "20-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "12-modda: tovar, ish va xizmat iste'molchining hayoti, sog'lig'i va mol-mulkiga zarar yetkazmasligi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2053,
+   "type": "single",
+   "stem": "Sifatli, ammo yoqmagan tovarni almashtirish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 kun",
+     "1 oy",
+     "7 kun",
+     "20 kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "18-modda: 14 kun ichida, tovar foydalanilmagan bo‘lsa.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2061,
+   "type": "matching",
+   "stem": "Javobgar tomon va vazifasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ishlab chiqaruvchi",
+     "Sotuvchi",
+     "Agentlik",
+     "Sud"
+    ],
+    "right": [
+     "Tovar xavfsizligi va sifati",
+     "Ma'lumot berish va kafolat",
+     "Nizoni hal etish va zarar undirish",
+     "Nazorat va tekshiruv"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "Iste'molchi qonunida har bir tomon o'z vazifasi va javobgarligiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+import { NextResponse, type NextRequest } from "next/server";
+import { cronSecret } from "@/lib/env";
+import { runTick } from "@/lib/guruh";
+import { sendAdsNurture } from "@/lib/ads-nurture";
+import { remindNoDiagnostic, remindUnfinishedDiagnostics } from "@/lib/diag-remind";
+import { sendDiscountEndingReminders, sendPaymentNudges } from "@/lib/payment-nudges";
+import { secretEquals } from "@/lib/secure-compare";
+import { runOpsChecks } from "@/lib/ops";
+import { recordFailure } from "@/lib/ops-log";
+import { createSupabaseAdmin } from "@/lib/supabase/server";
+import { botApi } from "@/lib/bot/server";
+import { sendDueChannelPosts } from "@/lib/channel";
+import { runWeeklyReports } from "@/lib/weekly";
+import { runReengage } from "@/lib/reengage";
+import { paused } from "@/lib/bot-pause";
+import { processScheduled } from "@/lib/broadcast-server";
+
+export const maxDuration = 60;
+
+/** Har daqiqalik tick (Supabase pg_cron → pg_net): 06:00 kun posti, 12:00 havolalar, 20:00 ro'yxat/qarzlar/juma reytingi, 21:00 jonli quiz */
+export async function POST(request: NextRequest) {
+  const secret = cronSecret();
+  if (!secret) return new NextResponse("sozlanmagan", { status: 503 });
+  if (!secretEquals(request.headers.get("authorization")?.replace(/^Bearer /, ""), secret)) return new NextResponse("forbidden", { status: 403 });
+  const tick = await runTick().catch(async (e) => (await recordFailure("tick", e), { error: true }));
+  // 11.10: rejalashtirilgan kanal postlari daqiqasida chiqsin (kanal cron’i faqat 12:00/13:00 da edi)
+  const api = botApi(); if (api) await sendDueChannelPosts(api).catch((e) => recordFailure("kanal", e));
+  // 11.11: rejalashtirilgan ommaviy xabar bot trafigini kutmasin (22:30 dagi eslatma shu sabab ketmagan)
+  const broadcasts = await processScheduled(20_000).catch((e) => recordFailure("cron broadcast", e));
+  // Har 10 daqiqada: diagnostikani tashlab ketganlarga bir martalik eslatma
+  const diag = new Date().getMinutes() % 10 === 0 && !(await paused("diag")) ? await remindUnfinishedDiagnostics().catch(() => 0) : 0;
+  // 09.10: diagnostikani umuman boshlamaganlarga — ro'yxatdan 24 soat o'tgach bir marta (har 10 daqiqada ko'pi bilan 30 kishi)
+  const diag0 = new Date().getMinutes() % 10 === 5 && !(await paused("diag")) ? await remindNoDiagnostic().catch(() => 0) : 0;
+  // 10.10 (Ads voronka): reklama/hamkor kogortasiga 10 kunlik isitish — har 10 daqiqada, kuniga 1 xabar
+  const ads = new Date().getMinutes() % 10 === 8 && !(await paused("ads")) ? await sendAdsNurture().catch((e) => recordFailure("adsNurture", e)) : null;
+  // Har 5 daqiqada: to'lovni boshlab to'lamaganlarga (1 soat / 24 soat + QAYT10) va chegirmasi tugayotganlarga eslatma (08–22)
+  const nudge = new Date().getMinutes() % 5 === 2 && !(await paused("payNudge")) ? { pay: await sendPaymentNudges().catch((e) => recordFailure("payNudge", e)), ending: await sendDiscountEndingReminders().catch((e) => recordFailure("discountEnding", e)) } : null;
+  // Har 5 daqiqada: ops ogohlantirishlari (cheklar, xatolar, quiz, Mini App xatolari) — admin chatiga
+  const ops = new Date().getMinutes() % 5 === 0 ? await runOpsChecks().catch((e) => recordFailure("ops", e)) : null;
+  // Har soatda: o'tgan haftalik liga yakunlanadi (takroriy chaqiruv xavfsiz; my_league() ham dangasa yakunlaydi). Migratsiya 098 bo'lmasa — jim.
+  const league = new Date().getMinutes() === 7 ? (await createSupabaseAdmin().rpc("league_rollover", { p_week: null })).data ?? null : null;
+  // v7: yakshanba 20:00–22:00 — haftalik shaxsiy tahlil (har daqiqada ≤ 6 talaba)
+  const weekly = await runWeeklyReports().catch((e) => recordFailure("weekly", e));
+  // v7 AI sotuvchi: 11:00–11:20 — sovigan talabalarga 1/3/7-kun qaytarish (1-kun avtomatik, 3/7 — qoralama, operator tasdiqlaydi)
+  const reengage = (await paused("reengage")) ? null : await runReengage().catch((e) => recordFailure("reengage", e));
+  return NextResponse.json({ ...(typeof tick === "object" && tick ? tick : { tick }), diag, diag0, ads, ...(nudge ? { nudge } : {}), ops, league, weekly, reengage, broadcasts });
+}

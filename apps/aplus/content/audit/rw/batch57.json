@@ -1,0 +1,1377 @@
+{
+ "batch": 57,
+ "questions": [
+  {
+   "id": 2019,
+   "type": "fill_blank",
+   "stem": "Ushbu Qonun ___ kundan e'tiboran kuchga kiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Senat tomonidan ma'qullangan",
+     "Qonunchilik palatasi qabul qilgan",
+     "rasmiy e'lon qilingan",
+     "Prezident imzolagan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "21-modda Qonunning kuchga kirishini rasmiy e'lon qilingan kun bilan bog‘laydi; hujjat 13.04.2018 da Qonun hujjatlari ma'lumotlari milliy bazasida e'lon qilingan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 1,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2090,
+   "type": "matching",
+   "stem": "Modda raqamini uning mazmuni bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "3-modda",
+     "4-modda",
+     "5-modda",
+     "14-modda",
+     "18-modda"
+    ],
+    "right": [
+     "Fuqarolar yig‘inida mansabdor shaxslarning hisobotlari va axborotini eshitish",
+     "Qonunchilikni buzganlik uchun javobgarlik",
+     "Jamoatchilik nazoratining asosiy prinsiplari",
+     "Jamoatchilik nazorati sub'yektlari",
+     "Jamoatchilik nazoratining ob'yekti"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     4,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "Qonun boblarga bo‘linmagani uchun imtihonda modda raqami bevosita so‘raladi: 3 — kim nazorat qiladi, 4 — nima nazorat qilinadi, 5 — qanday prinsiplar asosida, 14 — hisobot eshitish, 18 — javobgarlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2156,
+   "type": "single",
+   "stem": "Jamoatchilik nazorati natijalariga ko‘ra yakuniy hujjat qanday shakllarda tayyorlanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma'lumotnoma shaklida, qonunchilikda boshqa shakllar nazarda tutilmaganligi sababli",
+     "Bayonnoma, xulosa, ma'lumotnoma shaklida yoxud qonunchilikda nazarda tutilgan boshqa shaklda",
+     "Faqat bayonnoma shaklida, jamoatchilik nazorati sub'yekti rahbari imzosi bilan tasdiqlangan",
+     "Faqat xulosa shaklida, davlat organi bilan oldindan kelishilgan holda tayyorlanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-moddaning birinchi qismi uchta shaklni nomma-nom sanab, ro‘yxatni «qonunchilikda nazarda tutilgan boshqa shakl» iborasi bilan ochiq qoldiradi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2281,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari jamoatchilik nazoratining asosiy prinsiplariga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "qonuniylik",
+     "jamoatchilik nazoratini amalga oshirishda ishtirok etishning ixtiyoriyligi",
+     "jamoatchilik nazorati natijalarining maxfiyligi",
+     "jamoatchilik nazorati sub'yektlarining xolisligi va beg‘arazligi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-moddadagi yettita prinsip orasida natijalarning maxfiyligi emas, balki ularning ishonchliligi hamda nazoratning ommaviyligi va ochiqligi mustahkamlangan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2323,
+   "type": "single",
+   "stem": "Quyidagilardan qaysi biri jamoatchilik nazorati shakli hisoblanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoatchilik monitoringi (muntazam kuzatuvi)",
+     "Jamoatchilik eshituvi (ochiq muhokamasi)",
+     "Jamoatchilik ekspertizasi (loyihalar bahosi)",
+     "Jamoatchilik reviziyasi (moliyaviy tekshiruvi)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-modda sakkizta shaklni sanaydi va ular orasida reviziya yo‘q; moliyaviy tekshiruv davlat moliyaviy nazorati organlarining vakolatiga kiradi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 1,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2458,
+   "type": "matching",
+   "stem": "Ko‘rsatkichni uning qonundagi qiymati bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Yakuniy hujjatni ko‘rib chiqish muddati",
+     "Qo‘shimcha o‘rganish to‘g‘risida xabar qilish muddati",
+     "Yakuniy hujjatning xususiyati",
+     "Qonunning kuchga kirishi",
+     "Qonunchilikni buzganlik oqibati"
+    ],
+    "right": [
+     "Axborot va tavsiya xususiyati (17-modda)",
+     "Aybdor shaxslar belgilangan tartibda javobgar bo‘ladi (18-modda)",
+     "O‘n kunlik muddat, yozma shaklda (17-modda)",
+     "Kelib tushgan kundan e'tiboran bir oygacha bo‘lgan muddat (17-modda)",
+     "Rasmiy e'lon qilingan kundan e'tiboran (21-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     4,
+     1
+    ]
+   },
+   "explanation": "17-modda ikkita muddat va bitta xususiyatni jamlaydi; 21-modda kuchga kirishni, 18-modda esa javobgarlikni belgilaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2561,
+   "type": "single",
+   "stem": "Jamoatchilik eshituvi to‘g‘risida qaysi hukmlar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "eshituvni nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin",
+     "eshituv ommaviy va ochiq o‘tkaziladi",
+     "eshituv ishtirokchilari kiritilgan masalalar yuzasidan o‘z fikrini erkin bildirishga va takliflar kiritishga haqli",
+     "eshituv natijalari davlat organi uchun bevosita majburiy hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10-moddaning ikkinchi, to‘rtinchi qismlari birinchi uchta hukmni tasdiqlaydi; nazorat natijalari esa 17-moddaga ko‘ra tavsiya xususiyatiga ega bo‘lib, majburiy tartibda faqat ko‘rib chiqiladi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2615,
+   "type": "fill_blank",
+   "stem": "Jamoatchilik nazorati natijalariga ko‘ra tayyorlangan yakuniy hujjat ___ xususiyatiga ega bo‘ladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "majburiy ijro",
+     "axborot va tavsiya",
+     "normativ-huquqiy hujjat",
+     "sud qarori kuchiga ega hujjat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-moddaning ikkinchi qismi yakuniy hujjatning axborot va tavsiya xususiyatiga ega ekanligini belgilaydi; ayni paytda uchinchi qism uni majburiy tartibda ko‘rib chiqishni talab qiladi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2911,
+   "type": "single",
+   "stem": "Jamoatchilik nazorati to‘g‘risidagi qonunchilikni buzganlik uchun javobgarlik qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat nodavlat notijorat tashkilotlari javobgar bo‘ladi",
+     "Faqat davlat organlarining mansabdor shaxslari javobgar bo‘ladi",
+     "Aybdor shaxslar belgilangan tartibda javobgar bo‘ladi",
+     "Javobgarlik ushbu Qonunda nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "18-modda javobgarlikni umumiy tarzda «aybdor shaxslar» uchun belgilaydi — bu norma ham nazorat sub'yektiga, ham mansabdor shaxsga baravar taalluqli.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2936,
+   "type": "single",
+   "stem": "Jamoatchilik muhokamasi to‘g‘risida qaysi qoidalar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 3, 4",
+     "B) 2, 3, 4",
+     "D) 1, 2, 3",
+     "C) 1, 2, 4"
+    ],
+    "statements": [
+     "muhokama ommaviy va ochiq o‘tkaziladi",
+     "tashkilotchi muhokamaga kiritilayotgan masalalar, o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e'lon qiladi",
+     "muhokama faqat davlat organining binosida o‘tkazilishi mumkin",
+     "muhokama ommaviy axborot vositalari orqali va axborot-kommunikatsiya texnologiyalaridan foydalangan holda ham o‘tkazilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "9-moddaning to‘rtinchi va beshinchi qismlari ommaviylik, ochiqlik, oldindan e'lon qilish va masofaviy shaklda o‘tkazish imkonini belgilaydi; muhokama joyi bo‘yicha hech qanday cheklov yo‘q.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2955,
+   "type": "case",
+   "stem": "Davlat organi jamoatchilik nazorati sub'yektining so‘rovi bo‘yicha axborot berishdan qaysi holatda voz kechishi mumkin?",
+   "context": "Ikki tomonning majburiyatlari:<br/>1) sub'yekt davlat organlarining vakolatlari doirasidagi faoliyatiga aralashmasligi shart (15-modda)<br/>2) sub'yekt davlat organlarining faoliyati uchun to‘siqlar yaratmasligi shart (15-modda)<br/>3) davlat organi murojaat va so‘rovlarni belgilangan tartibda va muddatlarda ko‘rib chiqishi shart (16-modda)<br/>4) davlat organi takliflar, tavsiyalar va yakuniy hujjatlarni ko‘rib chiqishi shart (16-modda)",
+   "payload": {
+    "options": [
+     "So‘rovda jamoatchilik nazoratining shakli, so‘ralayotgan axborotdan foydalanish maqsadi va uni tayyorlash muddati ko‘rsatilmagan bo‘lsa yoxud so‘rov jamoatchilik nazorati sub'yekti rahbari tomonidan imzolanmagan bo‘lsa",
+     "So‘ralayotgan axborot boshqa davlat organi ixtiyorida bo‘lsa yoki uni tayyorlash davlat organidan qo‘shimcha xarajat, vaqt va xodimlarni jalb qilishni talab etadigan hajmdagi ma'lumotlardan iborat bo‘lsa",
+     "So‘rovni nodavlat notijorat tashkiloti yoki fuqarolarning o‘zini o‘zi boshqarish organi yuborgan bo‘lsa va unda so‘ralayotgan axborot davlat organining ichki hujjat aylanishiga taalluqli ma'lumotlar bo‘lsa",
+     "Axborot davlat sirlarini yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma'lumotlar yoxud topshirilishi jamoat tartibiga va fuqarolarning hayotiga tahdid solishi mumkin bo‘lgan ma'lumotlar bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "16-moddaning uchinchi qismi javob berish majburiyatini belgilab, undan faqat sir tashkil etuvchi hamda jamoat tartibiga va fuqarolar hayotiga tahdid solishi mumkin bo‘lgan ma'lumotlarni mustasno qiladi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 118,
+   "type": "single",
+   "stem": "Ushbu Qonun quyidagi qaysi hollarda tillarning qo‘llanishini tartibga solmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 3",
+     "A) 1, 2, 4"
+    ],
+    "statements": [
+     "turmushda",
+     "shaxslararo muomalada",
+     "davlat hokimiyati va boshqaruv organlarida ish yuritishda",
+     "diniy va ibodat bilan bog‘liq udumlarni ado etishda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3-moddaning to‘rtinchi qismi uchta sohani Qonun doirasidan chiqaradi; davlat organlaridagi ish yuritish esa, aksincha, 9-modda bilan qat'iy tartibga solingan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 160,
+   "type": "single",
+   "stem": "24-moddaga muvofiq quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "davlat tiliga mensimay qarash taqiqlanadi",
+     "boshqa tillarga xusumat bilan qarash taqiqlanadi",
+     "taqiq faqat davlat tiliga nisbatan amal qiladi",
+     "davlat tiliga xusumat bilan qarash ham taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "24-modda (2021 yilgi tahrir) taqiqni ikki tomonlama belgilaydi: u davlat tiliga ham, boshqa tillarga ham teng ravishda tegishli.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 283,
+   "type": "case",
+   "stem": "Muayyan millat vakillari zich yashaydigan joylarda mahalliy hokimiyat va boshqaruv organlarining hujjatlari qaysi tillarda qabul qilinadi va e'lon etiladi?",
+   "context": "8-moddaning birinchi qismi: qonun hujjatlari, davlat hokimiyati va boshqaruv organlarining boshqa hujjatlari davlat tilida qabul qilinadi va e'lon etiladi.<br/>Shu qismga ko‘ra bu hujjatlarning tarjimalari boshqa tillarda ham e'lon qilinadi.<br/>8-moddaning ikkinchi qismi mahalliy hokimiyat va boshqaruv organlari hujjatlariga alohida qoida belgilaydi.",
+   "payload": {
+    "options": [
+     "Faqat mazkur millat tilida",
+     "Respublika davlat tilida va majburiy ravishda rus tilida",
+     "Faqat respublika davlat tilida",
+     "Respublika davlat tilida hamda mazkur millat tilida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-moddaning ikkinchi qismi ikkinchi jumlasi ikki tilli qabul qilishni talab qiladi — bu Qonundagi yagona shunday majburiy qoida.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 518,
+   "type": "single",
+   "stem": "Milliy guruhlar zich yashaydigan joylarda maktabgacha ta'lim tashkilotlari qaysi tilda faoliyat ko‘rsatishi ta'minlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mazkur milliy guruhlarning tillarida",
+     "Ota-onalar umumiy yig‘ilishi har yili belgilaydigan tilda",
+     "Faqat davlat tilida",
+     "Faqat rus tilida"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-modda (2020 yilgi tahrirda) davlat tilidagi tashkilotlar bilan bir qatorda milliy guruhlar zich yashaydigan joylarda ularning tillaridagi tashkilotlarni tashkil etishni ta'minlaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 612,
+   "type": "fill_blank",
+   "stem": "Sudlov ishlarini yuritish davlat tilida yoki ___ olib boriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "sud tomonidan tayinlangan tilda",
+     "o‘sha joydagi ko‘pchilik aholi tilida",
+     "ishtirokchilar kelishgan istalgan tilda",
+     "rus tilida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11-moddaning birinchi qismi ikkita muqobilni beradi: davlat tili yoki o‘sha joydagi ko‘pchilik aholi tili.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 614,
+   "type": "single",
+   "stem": "Qonun hujjatlarining hamda davlat hokimiyati va boshqaruv organlari boshqa hujjatlarining tarjimalari bo‘yicha qanday qoida belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tarjimalar faqat xalqaro shartnomalar bo‘yicha e'lon qilinadi",
+     "Tarjimalar faqat Qoraqalpog‘iston Respublikasi hududida e'lon qilinadi",
+     "Tarjimalar umuman e'lon qilinmaydi",
+     "Bu hujjatlarning tarjimalari boshqa tillarda ham e'lon qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-moddaning birinchi qismi (2021 yilgi tahrir) ikkinchi jumlasida tarjimalarni boshqa tillarda e'lon qilish nazarda tutilgan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 652,
+   "type": "single",
+   "stem": "Ish yuritish tiliga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 1, 2, 4",
+     "A) 1, 2, 3",
+     "B) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "davlat hokimiyati va boshqaruv organlarida ish davlat tilida yuritiladi",
+     "bunday ish zaruriyatga qarab boshqa tillarga tarjima qilinishi ta'minlanadi",
+     "korxonalarda hisob-kitob, statistika va moliya hujjatlari faqat chet tilida yuritiladi",
+     "korxonalarda ish yuritish davlat tilida, ishlovchilarining ko‘pchiligi o‘zbek tilini bilmaydigan jamoalarda esa davlat tili bilan bir qatorda boshqa tillarda ham amalga oshirilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "9-modda davlat organlariga, 10-modda esa korxona va tashkilotlarga nisbatan davlat tilini asosiy qilib belgilaydi va istisnoni «davlat tili bilan bir qatorda» shaklida beradi; chet tilining majburiyligi haqidagi qoida Qonunda yo‘q.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 9 va 10-moddalar",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 689,
+   "type": "single",
+   "stem": "Davlat tashkilotlari va muassasalariga, jamoat birlashmalariga arizalar, takliflar, shikoyatlar bilan murojaat qilish qaysi tilda ta'minlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat murojaat qiluvchining ona tilida",
+     "Faqat davlat tilida",
+     "Davlat tilida va boshqa tillarda",
+     "Faqat davlat tilida va rus tilida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "14-modda murojaat tilini cheklamaydi: davlat tili bilan bir qatorda boshqa tillar ham bevosita ruxsat etilgan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 737,
+   "type": "single",
+   "stem": "O‘zbekistonda o‘tkaziladigan xalqaro anjumanlarda qaysi tillar anjumanning ish tili hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat tili, shuningdek qatnashchilarning o‘zlari tanlagan tillar",
+     "Faqat davlat tili va rus tili",
+     "Tashkilotchi tomonidan oldindan belgilangan yagona til",
+     "Faqat davlat tili"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "9-moddaning ikkinchi qismi xalqaro anjumanlar uchun ochiq rejim belgilaydi: davlat tili bilan bir qatorda qatnashchilar tanlagan tillar ham ish tili hisoblanadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 978,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasida yashovchi shaxslar o‘z ismini, ota ismi va familiyasini qanday yozish huquqiga egadirlar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat rus tili imlo qoidalariga muvofiq",
+     "Fuqarolik holati dalolatnomalarini qayd etish organi belgilagan namunaga muvofiq",
+     "Faqat o‘zbek tili imlo qoidalariga muvofiq",
+     "Milliy-tarixiy an'analarga muvofiq, o‘z millatidan qat'i nazar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "15-modda huquqni «o‘z millatidan qat'i nazar» degan izoh bilan beradi, ya'ni u respublikada yashovchi barcha shaxslarga tegishli.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 987,
+   "type": "single",
+   "stem": "Davlat tilining maqomi va Qonunning amal qilish doirasiga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 2, 3, 4",
+     "C) 1, 2, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "o‘zbek tilining davlat tili sifatida amal qilishining huquqiy asoslari ushbu Qonun va boshqa qonun hujjatlari bilan belgilab beriladi",
+     "tilning Qoraqalpog‘iston Respublikasida amal qilishiga bog‘liq masalalar shu Respublikaning qonunchiligi bilan ham belgilanadi",
+     "davlat tili maqomining berilishi millat va elatlarning ona tilini qo‘llash huquqini bekor qiladi",
+     "maxsus huquqiy rejim o‘rnatilgan hududda boshqacha rasmiy hujjatlarni qabul qilish tili belgilanishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-moddaning birinchi, ikkinchi va uchinchi qismlari mos keladi; 2-modda esa, aksincha, ona tilini qo‘llash huquqiga monelik qilinmasligini belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 2 va 3-moddalar",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1027,
+   "type": "matching",
+   "stem": "Har bir hujjat yoki obyektni unga nisbatan belgilangan til rejimi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Fuqarolik holatini qayd etuvchi hujjatlar",
+     "Muassasa muhri va ish qog‘ozlari matni",
+     "Qo‘shma korxonaning ish qog‘ozlari matni",
+     "Lavhalar, e'lonlar va narxnomalar",
+     "Geografik ob'yektlarning nomlari"
+    ],
+    "right": [
+     "Davlat tilida bo‘ladi (19-moddaning birinchi qismi)",
+     "Tarjimasi davlat tilida takrorlanadi (19-moddaning ikkinchi qismi)",
+     "Davlat tilida rasmiylashtiriladi, zaruriyatga qarab tarjimasi takrorlanishi mumkin (13-modda)",
+     "Davlat tilida aks ettiriladi (22-modda)",
+     "Davlat tilida rasmiylashtiriladi, boshqa tillarda tarjimasi berilishi mumkin (20-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     4,
+     3
+    ]
+   },
+   "explanation": "13, 19, 20 va 22-moddalar to‘rt xil rejimni beradi: tarjima takrorlanishi mumkin, davlat tilida bo‘ladi, tarjima davlat tilida takrorlanadi va istisnosiz davlat tilida.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1050,
+   "type": "single",
+   "stem": "Ko‘rgazmali axborot va mahsulotga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 2, 4",
+     "A) 1, 3, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 3"
+    ],
+    "statements": [
+     "lavhalar, e'lonlar, narxnomalar va boshqa ko‘rgazmali axborot matnlari davlat tilida rasmiylashtiriladi va e'lon qilinadi",
+     "ko‘rgazmali axborot matnlarining boshqa tillarda tarjimasi berilishi taqiqlanadi",
+     "korxonalarda ishlab chiqariladigan mahsulot davlat tilidagi yorliqlar, yo‘riqnomalar va etiketkalar bilan ta'minlanadi",
+     "mahsulot boshqa tillardagi yorliqlar, yo‘riqnomalar va etiketkalar bilan ham ta'minlanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "20-modda tarjimani taqiqlamaydi, aksincha, uni berish mumkinligini belgilaydi; 21-modda esa ikki tilli ta'minotni talab qiladi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 20 va 21-moddalar",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1052,
+   "type": "single",
+   "stem": "Notarial harakatlar hamda shaxsga oid hujjatlarning tiliga doir quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 2, 3, 4",
+     "C) 1, 2, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasida notarial harakatlar davlat tilida amalga oshiriladi",
+     "davlat tilini bilmaydigan shaxs uchun notarial harakat to‘xtatib turiladi",
+     "fuqarolik holatini qayd etuvchi hujjatlar davlat tilida rasmiylashtiriladi",
+     "shaxsning kim ekanligini va uning huquqlarini tasdiqlovchi hujjatlar davlat tilida rasmiylashtiriladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "12-moddaning birinchi jumlasi va 13-modda davlat tilini asos qilib beradi; notarial harakatni to‘xtatib turish haqidagi qoida Qonunda umuman nazarda tutilmagan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 12 va 13-moddalar",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1194,
+   "type": "single",
+   "stem": "Qonunga muvofiq tilni erkin tanlash huquqiga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "A) 1, 2, 3",
+     "C) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "fuqarolar millatlararo muomala tilini o‘z xohishlariga ko‘ra tanlash huquqiga egadirlar",
+     "fuqarolar sudlov ishlari yuritiladigan tilni o‘zlari tanlash huquqiga egadirlar",
+     "O‘zbekiston Respublikasida yashovchi shaxslarga ta'lim olish tilini erkin tanlash huquqi beriladi",
+     "o‘zaro muomala, tarbiya va ta'lim olish tilini erkin tanlash huquqiga to‘sqinlik qiluvchi shaxslar javobgar bo‘ladilar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3-moddaning beshinchi qismi, 6-moddaning birinchi qismi va 24-moddaning ikkinchi jumlasi mos keladi; sudlov ishlari tili esa 11-modda bilan sudga, taraflarga emas, bog‘langan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 3, 6 va 24-moddalar",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1239,
+   "type": "single",
+   "stem": "Davlat tilini rivojlantirishga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 3"
+    ],
+    "statements": [
+     "davlat tili rasmiy amal qiladigan doiralarda o‘zbek adabiy tilining amaldagi ilmiy qoidalari va normalariga rioya etiladi",
+     "davlat o‘zbek tilining boyitilishi va takomillashtirilishini ta'minlaydi",
+     "yangi atamalar hech qanday muhokamasiz, bevosita joriy etiladi",
+     "yangi ilmiy asoslangan atamalar Oliy Majlis palatalari tegishli qo‘mitalarining roziligi bilan joriy etiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7-moddaning uchala qismi ham tilni rivojlantirish tartibini bosqichma-bosqich belgilaydi; muhokamasiz joriy etish qoidasi Qonunga zid.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1257,
+   "type": "case",
+   "stem": "3-moddaning uchinchi qismiga ko‘ra, boshqacha ish yuritish va rasmiy hujjatlarni qabul qilish tili belgilanishi mumkin bo‘lgan maxsus huquqiy rejim qaysi hujjat bilan o‘rnatiladi?",
+   "context": "3-moddaning birinchi qismi: o‘zbek tilining davlat tili sifatida amal qilishining huquqiy asoslari ushbu Qonun va boshqa qonun hujjatlari bilan belgilab beriladi.<br/>3-moddaning ikkinchi qismi tilning Qoraqalpog‘iston Respublikasida amal qilishiga bog‘liq masalalarni shu Respublika qonunchiligiga ham havola qiladi.<br/>3-modda uchinchi qism bilan to‘ldirilgan — bu hujjatning eng so‘nggi o‘zgarishi.",
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan",
+     "Mahalliy davlat hokimiyati organining qarori bilan",
+     "O‘zbekiston Respublikasi Prezidentining farmoni bilan",
+     "Vazirlar Mahkamasining qarori bilan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaning uchinchi qismi rejimni faqat Konstitutsiyaviy Qonun darajasidagi hujjatga bog‘laydi — bu istisnoning qo‘llanish doirasini keskin toraytiradi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1311,
+   "type": "single",
+   "stem": "Fuqarolarning talabiga ko‘ra notarial tartibda rasmiylashtirilgan hujjat matni qaysi tilda beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqaro ko‘rsatgan istalgan tilda, hech qanday istisnosiz",
+     "Faqat davlat tilida",
+     "Faqat ingliz tilida",
+     "Rus tilida yoki imkoniyat bo‘lgan taqdirda — boshqa maqbul tilda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12-moddaning matni (2010 yilgi tahrir) rus tilini nomma-nom ko‘rsatadi, boshqa maqbul til esa imkoniyat bo‘lgan taqdirda beriladi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 12-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1333,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi davlat tilida, shuningdek boshqa tillarda ham qaysi ma'lumot turlarini olishni ta'minlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "D) 1, 2, 4",
+     "C) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "umumiy ma'lumot",
+     "hunar-texnika ma'lumoti",
+     "maktabgacha ta'lim",
+     "o‘rta maxsus va oliy ma'lumot"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-moddaning ikkinchi qismi to‘rtta darajani sanaydi: umumiy, hunar-texnika, o‘rta maxsus va oliy; maktabgacha ta'lim esa alohida — 5-modda bilan tartibga solingan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1371,
+   "type": "single",
+   "stem": "Sud ishlari yuritilayotgan tilni bilmaydigan, ishda ishtirok etayotgan shaxsga nimalar ta'minlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 2, 4",
+     "C) 2, 3, 4",
+     "B) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "sudda faqat davlat tilida so‘zlash majburiyati",
+     "tarjimon orqali ishga oid materiallar bilan tanishish huquqi",
+     "sud jarayonida ishtirok etish huquqi",
+     "sudda ona tilida so‘zlash huquqi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11-moddaning birinchi qismi ikkinchi jumlasi uchta huquqni birga kafolatlaydi; majburiyat emas, aynan huquq nazarda tutilgan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1484,
+   "type": "case",
+   "stem": "Davlat o‘zbek tilining boyitilishini va takomillashtirilishini, jumladan, nimalar hisobiga ta'minlaydi?",
+   "context": "Davlat tili rasmiy amal qiladigan doiralarda o‘zbek adabiy tilining amaldagi ilmiy qoidalari va normalariga rioya etiladi (7-modda).<br/>Davlat o‘zbek tilining boyitilishi va takomillashtirilishini ta'minlaydi (7-modda).<br/>Yangi ilmiy asoslangan atamalar jamoatchilik muhokamasidan keyin joriy etiladi (7-modda).",
+   "payload": {
+    "options": [
+     "Hamma e'tirof qilgan ilmiy-texnikaviy va ijtimoiy-siyosiy atamalarni joriy etish hisobiga",
+     "Faqat sheva so‘zlarini adabiy tilga kiritish va ularni izohli lug‘atlarga qo‘shish hisobiga",
+     "Chet tillardan tarjima qilingan badiiy adabiyotni ommaviy nashr etish hisobiga",
+     "Qadimgi yozma yodgorliklarni qayta nashr etish va eskirgan so‘zlarni tiklash hisobiga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-moddaning ikkinchi qismi tilni boyitish vositasini aniq ko‘rsatadi: hamma e'tirof qilgan ilmiy-texnikaviy va ijtimoiy-siyosiy atamalarni joriy etish.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1516,
+   "type": "single",
+   "stem": "Pochta-telegraf jo‘natmalari qaysi tilda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat tilida, fuqarolarning xohishidan qat'i nazar",
+     "Faqat rus tilida — xalqaro pochta qoidalariga muvofiq",
+     "Pochta aloqasi tashkiloti o‘z ichki qoidalarida belgilagan tilda",
+     "Davlat tilida yoki fuqarolarning xohishiga ko‘ra — boshqa tilda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18-modda tanlovni to‘liq fuqaroning xohishiga bog‘laydi — bu Qonundagi eng erkin rejimlardan biri.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1591,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi hududida joylashgan xalqaro tashkilotlar, qo‘shma korxonalar hamda milliy madaniyat jamiyatlari va markazlarining muhrlari, tamg‘alari va ish qog‘ozlari matnlari bo‘yicha qanday talab belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ularning matnlari faqat ahdlashuvchi tomon tilida rasmiylashtiriladi",
+     "Ularning matnlarining tarjimasi davlat tilida takrorlanadi",
+     "Ularning matnlari faqat ingliz tilida bo‘lishi shart",
+     "Ularga hech qanday til talabi qo‘yilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "19-moddaning ikkinchi qismi chet el ishtirokidagi subyektlarni talabdan ozod qilmaydi, balki ular uchun ikki tilli rejim o‘rnatadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1802,
+   "type": "single",
+   "stem": "Qonun hujjatlari va hokimiyat organlari hujjatlarining tiliga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "B) 1, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 2, 4"
+    ],
+    "statements": [
+     "qonun hujjatlari davlat tilida qabul qilinadi va e'lon etiladi",
+     "mahalliy hokimiyat va boshqaruv organlarining hujjatlari faqat rus tilida e'lon etiladi",
+     "davlat hokimiyati va boshqaruv organlarining boshqa hujjatlari ham davlat tilida qabul qilinadi",
+     "mahalliy hokimiyat va boshqaruv organlarining hujjatlari davlat tilida qabul qilinadi va e'lon etiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-moddaning birinchi va ikkinchi qismlari barcha darajadagi hujjatlar uchun davlat tilini belgilaydi; rus tilining majburiyligi haqidagi qoida Qonunda umuman yo‘q.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1810,
+   "type": "single",
+   "stem": "Muhrlar, tamg‘alar va ish qog‘ozlari matnlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "muassasalar muhrlarining matnlari davlat tilida bo‘ladi",
+     "tashkilotlar tamg‘alarining matnlari davlat tilida bo‘ladi",
+     "ish qog‘ozlari matni tashkilot rahbari tanlagan tilda bo‘lishi mumkin",
+     "jamoat birlashmalari ish qog‘ozlarining matnlari davlat tilida bo‘ladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "19-moddaning birinchi qismi muhr, tamg‘a va ish qog‘ozi matnlarini istisnosiz davlat tiliga bog‘laydi; rahbarning tanlovi haqidagi qoida Qonunda yo‘q.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1885,
+   "type": "fill_blank",
+   "stem": "Geografik ob'yektlarning nomlari ___ aks ettiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ahdlashuvchi tomon tilida",
+     "o‘sha joydagi ko‘pchilik aholi tilida",
+     "davlat tilida",
+     "davlat tilida va majburiy ravishda rus tilida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "22-modda 2011 yilgi tahrirda bitta jumlaga qisqartirilgan va istisnosiz qoida sifatida berilgan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 1,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2016,
+   "type": "single",
+   "stem": "O‘zbek tiliga davlat tili maqomining berilishi respublika hududida yashovchi millat va elatlar uchun qanday oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ularning tillari alohida ro‘yxatdan o‘tkazilishi shart bo‘ladi",
+     "Ularning o‘z ona tilini qo‘llash imkoniyati cheklanadi",
+     "Ularning o‘z ona tilini qo‘llashdan iborat konstitutsiyaviy huquqlariga monelik qilmaydi",
+     "Ular rasmiy bo‘lmagan muomalada ham faqat davlat tilidan foydalanishga majbur bo‘ladilar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-modda davlat tili maqomi millat va elatlarning ona tilini qo‘llash konstitutsiyaviy huquqiga monelik qilmasligini bevosita belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2246,
+   "type": "single",
+   "stem": "Televideniye, radio va noshirlik faoliyatining tiliga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 2, 4",
+     "C) 1, 3, 4",
+     "B) 2, 3, 4"
+    ],
+    "statements": [
+     "televideniye eshittirishlari davlat tilida, shuningdek boshqa tillarda olib boriladi",
+     "radio eshittirishlari davlat tilida, shuningdek boshqa tillarda olib boriladi",
+     "noshirlik faoliyati faqat davlat tilida amalga oshiriladi",
+     "noshirlik faoliyati ehtiyojlarni hisobga olgan holda boshqa tillarda ham amalga oshiriladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "16-modda eshittirishlar uchun shartsiz ochiq rejim beradi, 17-modda esa noshirlikda boshqa tillarni «ehtiyojlarni hisobga olgan holda» ruxsat etadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 16 va 17-moddalar",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2254,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan maxsus huquqiy rejim o‘rnatilgan hududda nima belgilanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ushbu Qonunda belgilanganidan boshqacha ish yuritish va rasmiy hujjatlarni qabul qilish tili",
+     "Faqat ta'lim olish tilining o‘zgacha tartibi, ish yuritish tili esa o‘zgarishsiz qoladi",
+     "Davlat tili maqomini butunlay bekor qilish va boshqa tilni rasmiy til deb e'lon qilish",
+     "Faqat sudlov ishlarini yuritishning o‘zgacha tili, boshqa sohalarda esa davlat tili"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaning uchinchi qismi 2026 yil 13 iyuldagi O‘RQ-1158-sonli Qonun bilan qo‘shilgan va 2026 yil 25 iyulda kuchga kirgan; istisno faqat ish yuritish va rasmiy hujjatlarni qabul qilish tiliga taalluqli.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2351,
+   "type": "fill_blank",
+   "stem": "Davlat hokimiyati va boshqaruv organlarida ish ___ yuritiladi va zaruriyatga qarab boshqa tillarga tarjima qilinishi ta'minlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘sha joydagi ko‘pchilik aholi tilida",
+     "xodimlarning ko‘pchiligi tanlagan tilda",
+     "davlat tilida",
+     "rus tilida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "9-moddaning birinchi qismi davlat organlarida ish yuritishni davlat tiliga bog‘laydi; tarjima esa zaruriyatga qarab ta'minlanadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2432,
+   "type": "single",
+   "stem": "Korxonalar, tashkilotlar va muassasalar o‘rtasidagi iqtisodiy nizolar qaysi shart bilan davlat tilidan boshqa tilda ko‘rib chiqilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday holatda mumkin emas",
+     "Sud raisining ruxsati bilan",
+     "Taraflarning roziligi bilan",
+     "Faqat da'vogarning talabi bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "11-moddaning ikkinchi qismi (2017 yilgi tahrir) dispozitiv qoida beradi: asosiy til — davlat tili, ammo taraflar rozi bo‘lsa, boshqa til qo‘llanishi mumkin.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2486,
+   "type": "single",
+   "stem": "Yangi ilmiy asoslangan atamalar o‘zbek tiliga qanday tartibda joriy etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoatchilik muhokamasidan keyin va Oliy Majlis palatalari tegishli qo‘mitalarining roziligi bilan",
+     "Vazirlar Mahkamasining qarori bilan, jamoatchilik muhokamasi o‘tkazilmasdan joriy etiladi",
+     "Oliy Majlis palatalarining qo‘shma qarori bilan, Prezident tasdiqlaganidan keyin",
+     "Fanlar akademiyasining qarori bilan darhol, qo‘mitalar roziligi talab etilmagan holda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-moddaning uchinchi qismi (2004 yilgi tahrir) ikki bosqichli tartibni belgilaydi: avval jamoatchilik muhokamasi, so‘ngra tegishli qo‘mitalarning roziligi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2725,
+   "type": "fill_blank",
+   "stem": "Fuqarolarga davlat tilini o‘qitish ___ amalga oshiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "faqat davlat xizmatchilari uchun imtiyozli",
+     "bepul",
+     "qisman haq evaziga",
+     "to‘liq haq evaziga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-moddaning ikkinchi qismi qisqa va shartsiz: fuqarolarga davlat tilini o‘qitish bepul amalga oshiriladi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 1,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2739,
+   "type": "matching",
+   "stem": "Har bir masalani Qonun belgilagan yechim yoki shart bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ta'lim olish tilini tanlash",
+     "Millatlararo muomala tilini tanlash",
+     "Iqtisodiy nizoni boshqa tilda ko‘rish",
+     "Yangi ilmiy asoslangan atamani joriy etish",
+     "Maxsus huquqiy rejim o‘rnatish"
+    ],
+    "right": [
+     "Shaxsning o‘zi erkin tanlaydi (6-modda)",
+     "Taraflarning roziligi bilan (11-modda)",
+     "O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan (3-modda)",
+     "Fuqaro o‘z xohishiga ko‘ra tanlaydi (3-modda)",
+     "Jamoatchilik muhokamasi va qo‘mitalar roziligi bilan (7-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     1,
+     4,
+     2
+    ]
+   },
+   "explanation": "Qonunda tanlov huquqi shaxsga (6-modda) yoki fuqaroga (3-modda) beriladi, ba'zi masalalar esa qo‘shimcha shartga — rozilikka yoki maxsus darajadagi hujjatga — bog‘lanadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2778,
+   "type": "single",
+   "stem": "4-moddaga muvofiq O‘zbekiston Respublikasida nimalar ta'minlanadi yoki yaratiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 1, 3, 4",
+     "B) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 2, 4"
+    ],
+    "statements": [
+     "barcha fuqarolarga davlat tilini o‘rganish uchun shart-sharoit",
+     "davlat tilini o‘qitishning fuqarolar uchun haq evaziga amalga oshirilishi",
+     "hududda yashovchi millatlar va elatlarning tillariga izzat-hurmat bilan munosabatda bo‘lish",
+     "bu tillarni rivojlantirish uchun shart-sharoit"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-moddaning birinchi qismi shart-sharoit, izzat-hurmat va tillarni rivojlantirishni birga sanaydi; ikkinchi qism esa o‘qitishni bepul deb belgilaydi, shu sababli 2-band noto‘g‘ri.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2824,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasining xalqaro shartnomasi matnlari qaysi tillarda yoziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har doim faqat ingliz tilida, chunki u xalqaro muomalada keng qo‘llaniladigan til hisoblanadi",
+     "Faqat ahdlashuvchi tomonning (tomonlarning) tilida, davlat tilidagi matn esa norasmiy tarjima hisoblanadi",
+     "Davlat tilida va ahdlashuvchi tomonning (tomonlarning) tilida, agar shartnomaning o‘zida boshqacha qoida nazarda tutilmagan bo‘lsa",
+     "Har doim faqat davlat tilida, shartnomada boshqacha qoida nazarda tutilganidan qat'i nazar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "23-modda dispozitiv norma: umumiy qoida — ikki tilli matn, ammo shartnomaning o‘zi boshqacha tartib belgilashi mumkin.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3018,
+   "type": "matching",
+   "stem": "Har bir masalani u tartibga solingan modda bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Sudlov ishlarini yuritish tili",
+     "Notarial harakatlar tili",
+     "Pochta-telegraf jo‘natmalari",
+     "Mahsulot yorliqlari va etiketkalari",
+     "Xalqaro shartnoma matnlari"
+    ],
+    "right": [
+     "23-modda",
+     "11-modda",
+     "21-modda",
+     "12-modda",
+     "18-modda"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     4,
+     2,
+     0
+    ]
+   },
+   "explanation": "Qonun boblarga bo‘linmagani uchun modda raqamini mavzu bilan bog‘lash — imtihonga tayyorgarlikning eng samarali usuli.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 40,
+   "type": "single",
+   "stem": "Bolaga ta'sir ko‘rsatadigan masala hal qilinayotganda vakolatli organlar va mansabdor shaxslar bolaning fikrini qanday hisobga oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat bola o‘n yoshga to‘lgan bo‘lsa hisobga oladi, undan kichik bolaning fikri esa qonuniy vakili orqali bildiriladi",
+     "Faqat bola o‘n to‘rt yoshga to‘lgan bo‘lsa hisobga oladi va qarorni bolaning roziligisiz qabul qila olmaydi",
+     "Bolaning yoshidan qat'i nazar ko‘rib chiqadi va qarorni bolaning eng ustun manfaatlaridan kelib chiqqan holda qabul qiladi",
+     "Faqat sud muhokamasi jarayonida, bolaning ota-onasi yoki boshqa qonuniy vakili iltimosnomasiga binoan hisobga oladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "15-modda (2026 yil 1 iyuldagi tahrir) bolaning fikrini uning yoshidan qat'i nazar ko‘rib chiqishni va bolaning eng ustun manfaatlaridan kelib chiqqan holda qaror qabul qilishni talab qiladi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 65,
+   "type": "case",
+   "stem": "Davlat o‘n sakkiz yoshga to‘lmagan ishlovchi shaxslarga nimani kafolatlaydi?",
+   "context": "Mehnatga oid yosh chegaralari:<br/>1) ishga qabul qilishning umumiy chegarasi — o‘n olti yosh (20-modda)<br/>2) yengil ish — o‘n besh yoshdan, ota-onasidan birining yozma roziligi bilan (20-modda)<br/>3) yengil ish o‘qishdan bo‘sh vaqtda bajariladi va ta'lim jarayonini buzmasligi kerak (20-modda)<br/>4) bola mehnati uning yoshi, sog‘lig‘i holati va kasbiy tayyorgarligiga muvofiq bo‘lishi shart (20-modda)",
+   "payload": {
+    "options": [
+     "Ishni ta'lim bilan qo‘shib olib borishi uchun zarur sharoitlar yaratib berilishini",
+     "Ish haqining eng kam miqdoridan ikki barobar ko‘p to‘lanishini va qo‘shimcha ta'tilni",
+     "Har qanday mehnat majburiyatidan to‘liq ozod etilishini va ish haqi saqlanishini",
+     "Faqat yozgi ta'til davrida, ota-onaning roziligi bilan ishlash imkoniyatini"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "20-moddaning to‘rtinchi qismi: davlat o‘n sakkiz yoshga to‘lmagan ishlovchi shaxslarga ishni ta'lim bilan qo‘shib olib borishi uchun zarur sharoitlarni yaratib berish orqali mehnat huquqini kafolatlaydi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

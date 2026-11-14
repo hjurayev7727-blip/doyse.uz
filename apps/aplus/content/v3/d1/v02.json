@@ -1,0 +1,182 @@
+{
+  "domain": "d1",
+  "variant": 2,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Qonunchilik palatasiga saylov 25-oktabrga tayinlangan. Quyidagi harakatlardan qaysilari Saylov kodeksiga MUVOFIQ?",
+      "statements": [
+        "1) saylovchi 14-oktabr kuni muddatidan oldin ovoz berdi",
+        "2) saylovchilar ro‘yxati 10-oktabr kuni hamma tanishib chiqishi uchun taqdim etildi",
+        "3) uchastka komissiyasi 21-oktabr kuni saylovchilar ro‘yxatiga o‘zgartish kiritdi",
+        "4) nomzod 23-oktabr kuni saylovchilar bilan tashviqot uchrashuvi o‘tkazdi"
+      ],
+      "options": ["2, 4", "1, 2, 4", "2, 3", "1, 3"],
+      "answer": {"index": 0},
+      "explanation": "Muddatidan oldin ovoz berish saylovga 10 kun qolganida (15-oktabr) boshlanadi, shuning uchun 14-oktabr — xato (SK 57-m.). Ro‘yxat 15 kun qolganida (10-oktabr) taqdim etiladi, o‘zgartishlar esa 5 kun qolganida (20-oktabr) to‘xtatiladi — 21-oktabr kechikkan (29-m.). Tashviqot faqat saylov kuni va undan bir kun oldin taqiqlanadi, 23-oktabr mumkin (44-m.).",
+      "source": "Saylov kodeksi, 29, 44, 57-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Saylov kalendari muddatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri qonunosti hujjati hisoblanadi?",
+      "options": [
+        "Qonunchilik palatasining qarori",
+        "O‘zbekiston Respublikasi Prezidentining farmoni",
+        "O‘zbekiston Respublikasining konstitutsiyaviy qonuni",
+        "Oliy Majlis Senatining qarori"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Qonunning 7-moddasiga ko‘ra Konstitutsiya, qonunlar va Oliy Majlis palatalarining qarorlari qonun hujjatlari, Prezident farmonlari va qarorlari, hukumat qarorlari, vazirlik hujjatlari va mahalliy organlar qarorlari esa qonunosti hujjatlaridir. Konstitutsiyaviy qonun qonunning bir shakli (9-m.), palatalar qarorlari ham qonun hujjati hisoblanadi.",
+      "source": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun, 7, 9-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 19,
+      "topic": "Normativ-huquqiy hujjatlar turlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra fuqarolarning o‘zini o‘zi boshqarish organlari davlat hokimiyati organlari tizimiga kiradimi?",
+      "options": [
+        "kiradi va tuman hokimiga to‘liq bo‘ysunadi",
+        "kiradi va Kengashga hisobdor bo‘ladi",
+        "kirmaydi, masalalarni mustaqil hal etadi",
+        "kirmaydi, lekin raisini hokim tayinlaydi"
+      ],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaning 127-moddasiga ko‘ra fuqarolar yig‘inlari o‘zini o‘zi boshqarish organlari bo‘lib, ular davlat hokimiyati organlari tizimiga kirmaydi va mahalliy ahamiyatga molik masalalarni qonunga muvofiq mustaqil hal etadi. Raisni hokim tayinlamaydi — yig‘inlar raisni o‘zlari saylaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 127-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "O‘zini o‘zi boshqarish organlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Prezident Oliy Majlis palatalari organlari shakllangach, siyosiy partiyalar fraksiyalari bilan maslahatlashib, Bosh vazir nomzodini Qonunchilik palatasiga taqdim etdi. Qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) Qonunchilik palatasi nomzodni taqdimnoma kiritilgan kundan e’tiboran o‘n kun ichida ko‘rib chiqadi",
+        "2) nomzod ma’qullanishi uchun kamida 76 nafar deputat ovozi kerak",
+        "3) nomzod ikki marta rad etilsa, Prezident Qonunchilik palatasini tarqatib yuborishga haqli",
+        "4) Bosh vazirga ishonchsizlik votumi deputatlar umumiy sonining uchdan bir qismi ovozi bilan qabul qilinadi"
+      ],
+      "options": ["1, 2, 3", "1, 2", "2, 4", "1, 3, 4"],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 118-moddasiga ko‘ra QP nomzodni 10 kun ichida ko‘rib chiqadi va u deputatlar umumiy sonining yarmidan ko‘pi (150 dan — kamida 76) ovoz bersa ma’qullanadi. Tarqatib yuborish huquqi nomzod uch marta rad etilganda paydo bo‘ladi. 119-moddaga ko‘ra uchdan bir qism faqat votum masalasini kiritadi, votum esa kamida uchdan ikki qism ovozi bilan qabul qilinadi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 118, 119-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Bosh vazirni tayinlash va ishonchsizlik votumi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Yashil vodiy» siyosiy partiyasini tuzish jarayonida quyidagi harakatlar amalga oshirildi. Qaysilari «Siyosiy partiyalar to‘g‘risida»gi Qonunga MUVOFIQ?",
+      "statements": [
+        "1) 60 nafar tashabbuskor tashkiliy qo‘mita tuzdi",
+        "2) tashkiliy qo‘mita tuzilganidan 10 kun o‘tib Adliya vazirligiga xabar qildi",
+        "3) 20 500 imzo Qoraqalpog‘iston Respublikasi, Toshkent shahri va yana oltita viloyatda to‘plandi",
+        "4) tashkiliy qo‘mita tuzilgan kundan boshlab to‘rt oy faoliyat yuritdi"
+      ],
+      "options": ["1, 2, 3", "3, 4", "1, 3", "1, 4"],
+      "answer": {"index": 2},
+      "explanation": "Qonunning 6-moddasiga ko‘ra tashabbuskorlar kamida 50 kishi bo‘lishi, kamida 8 ta hududiy subyektda (shu jumladan QR va Toshkent shahrida) kamida 20 ming imzo to‘planishi kerak: 2 + 6 = 8, shart bajarilgan. Tashkiliy qo‘mita Adliya vazirligiga 7 kundan kechiktirmay xabar qilishi va ko‘pi bilan 3 oy faoliyat ko‘rsatishi mumkin, shuning uchun 2 va 4-harakatlar qonunga zid.",
+      "source": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 6-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 6,
+      "topic": "Siyosiy partiyani tuzish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Davlat mustaqilligi asoslari to‘g‘risida»gi Qonunga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) O‘zbekiston Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega",
+        "2) davlat mustaqilligining moddiy asosi uning mulkidir",
+        "3) Qoraqalpog‘iston Respublikasi O‘zbekiston tarkibidan qonunchilikka asosan erkin chiqish huquqini saqlab qoladi",
+        "4) O‘zbekiston SSSRning oltin zaxirasida ulushga ega emas"
+      ],
+      "options": ["1, 2, 3", "1, 4", "2, 3, 4", "1, 3"],
+      "answer": {"index": 0},
+      "explanation": "Qonunning 6-moddasi mudofaa vazirligi, milliy gvardiya va muqobil xizmat, 7-moddasi mulkni mustaqillikning moddiy asosi sifatida, 17-moddasi Qoraqalpog‘istonning erkin chiqish huquqini belgilaydi. 10-moddaga ko‘ra esa O‘zbekiston SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ulushiga ega, shuning uchun 4-fikr xato.",
+      "source": "«Davlat mustaqilligi asoslari to‘g‘risida»gi Qonun, 6, 7, 10, 17-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 49,
+      "topic": "Davlat mustaqilligi asoslari"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Samarqand viloyati bo‘yicha Senat a’zolarini saylash uchun qo‘shma majlisga deputatlar umumiy soni 420 nafar, majlisda 284 nafari hozir. 4 o‘ringa nomzodlar olgan ovozlar: A — 250, B — 190, C — 143, D — 142, E — 101. Natija qanday?",
+      "options": [
+        "A, B, C, D saylanadi — eng ko‘p ovoz olgan to‘rt nomzod",
+        "Majlis vakolatsiz — deputatlarning 3/4 qismi hozir emas",
+        "Faqat A va B saylanadi; 2 o‘ringa 15 kunda takroriy saylov",
+        "A, B, C saylanadi; 1 o‘ringa shu majlisda takroriy ovoz"
+      ],
+      "answer": {"index": 3},
+      "explanation": "Kvorum — 420 × 2/3 = 280, 284 hozir — majlis vakolatli (SK 78-m.). Saylanish uchun hozir bo‘lganlarning 50 foizidan ko‘prog‘i, ya’ni kamida 143 ovoz kerak (83-m.): A, B, C o‘tadi, D ning 142 ovozi yetmaydi. Bo‘sh qolgan 1 o‘rin uchun ana shu qo‘shma majlisning o‘zida takroriy ovoz beriladi (84-m.); 15 kunlik takroriy saylov faqat takroriy ovoz berish ham natija bermasa o‘tkaziladi.",
+      "source": "Saylov kodeksi, 78, 83, 84-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Senat a’zolarini saylash"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Konstitutsiyaga ko‘ra quyidagilardan qaysilari Qonunchilik palatasi va Senatning BIRGALIKDAGI vakolatlariga kiradi? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Markaziy saylov komissiyasini tuzish",
+        "Bosh prokuror nomzodini ma’qullash",
+        "davlat qarzining eng yuqori miqdorini belgilash",
+        "Hisob palatasi hisobotini ko‘rib chiqish",
+        "korrupsiyaga qarshi kurashish bo‘yicha milliy ma’ruzani eshitish",
+        "Senat Raisini saylash"
+      ],
+      "answer": {"indexes": [0, 2, 4]},
+      "explanation": "93-moddaga ko‘ra MSKni tuzish (15-band), davlat qarzining eng yuqori miqdorini belgilash (10-band) va korrupsiyaga qarshi kurashish to‘g‘risidagi har yilgi milliy ma’ruzani eshitish (19-band) birgalikdagi vakolatlardir. Bosh prokuror nomzodini ma’qullash va Senat Raisini saylash Senatning (95-m.), Hisob palatasi hisobotini ko‘rib chiqish esa QPning (94-m.) mutlaq vakolati.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 93, 94, 95-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Palatalarning birgalikdagi vakolatlari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 24,
+      "topic": "Fuqarolarning referendum tashabbusi",
+      "a": {
+        "stem": "Fuqarolar referendum o‘tkazish tashabbusini amalga oshirishi uchun referendumda ishtirok etish huquqiga ega fuqarolar umumiy sonining kamida necha foizi imzosi to‘planishi kerak?",
+        "kind": "number",
+        "accepted": ["5", "5%", "besh", "5 foiz"],
+        "show": "5 foiz",
+        "explanation": "Referendum to‘g‘risidagi qonunning 12-moddasiga ko‘ra kamida 5 foiz fuqaro imzosi, imzolar har bir ma’muriy-hududiy tuzilma bo‘yicha bir tekis va mutanosib taqsimlangan holda to‘planishi kerak.",
+        "source": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Imzo to‘plash uchun tuziladigan fuqarolar tashabbuskor guruhi kamida necha kishidan iborat bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": ["100", "yuz"],
+        "show": "100 kishi",
+        "explanation": "12-moddaga ko‘ra imzolar to‘plash uchun kamida yuz kishidan iborat tashabbuskor guruh tuziladi va u MSKda ro‘yxatdan o‘tkaziladi.",
+        "source": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 27,
+      "topic": "Sudyalarning vakolat muddati",
+      "a": {
+        "stem": "«Sudlar to‘g‘risida»gi Qonunga ko‘ra sudya birinchi marta necha yillik muddatga saylanadi yoki tayinlanadi?",
+        "kind": "number",
+        "accepted": ["5", "besh"],
+        "show": "5 yil",
+        "explanation": "Qonunning 71-moddasiga ko‘ra sudya birinchi marta besh yillik muddatga, navbatdagi o‘n yillik muddatga va lavozimda bo‘lishning muddatsiz davriga saylanadi yoki tayinlanadi.",
+        "source": "«Sudlar to‘g‘risida»gi Qonun, 71-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Oliy sud sudyasi lavozimida bo‘lishning eng yuqori yoshi necha yosh?",
+        "kind": "number",
+        "accepted": ["70", "yetmish"],
+        "show": "70 yosh",
+        "explanation": "71-moddaga ko‘ra Oliy sud sudyasi uchun eng yuqori yosh 70, boshqa sudlar sudyalari uchun 65 yosh; sudyaning roziligi bilan besh yilgacha uzaytirilishi mumkin.",
+        "source": "«Sudlar to‘g‘risida»gi Qonun, 71-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

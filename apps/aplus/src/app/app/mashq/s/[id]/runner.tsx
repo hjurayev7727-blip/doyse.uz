@@ -1,0 +1,297 @@
+"use client";
+import Link from "next/link";
+import { useEffect, useRef, useState, useTransition } from "react";
+import { initialResponse, isComplete, QuestionView } from "@/components/question/question-view";
+import type { SubmitResult } from "@/lib/practice";
+import type { ClientQuestion, Response } from "@/lib/questions";
+import { ReportButton } from "@/components/question/report-button";
+import { answerQuestion, finishPractice } from "../../actions";
+import { AiPanel } from "./ai-panel";
+import { BookOpen } from "lucide-react";
+import { Alobek } from "@/components/v6/alobek";
+import { I } from "@/components/v6/ui";
+import { haptic } from "@/lib/haptic";
+import { decodeTextDraft, draftKey, encodeTextDraft } from "@/lib/miniapp";
+import { useHideTabs, useTelegramWebApp } from "@/components/mini-app/main-button";
+import { cloudGet, cloudRemove, cloudSet } from "@/components/mini-app/cloud";
+import { ChannelGate } from "@/components/v7/channel";
+import { PremiumNudge } from "@/components/v7/premium-nudge";
+
+type Props = {
+  attemptId: string;
+  topicTitle: string;
+  questions: ClientQuestion[];
+  answeredIds: number[];
+  premium: boolean;
+  aiEnabled: boolean;
+  /** Blits: har savolga soniya (vaqt tugasa — tanlangan javob yuboriladi, tanlanmagan bo'lsa savol o'tkaziladi) */
+  secondsPerQuestion?: number;
+  /** urinish rejimi: "assignment" — Dars topshirig'i (pastga yopishgan tugma, yozma javob qoralamasi) */
+  mode?: string;
+  /** v7: kanalga a'zo emas (Premium emas) — 3-savoldan keyin darvoza */
+  channelGate?: boolean;
+  /** faqat /dev/v6 namunasi: tayyor javob holati (tanlangan variant, server natijasi, kombo) */
+  demo?: { pick: number; result: SubmitResult; combo: number };
+};
+
+const REASON_TEXT: Record<string, string> = {
+  finished: "Bu mashq allaqachon yakunlangan.",
+  duplicate: "Bu savolga javob berilgan.",
+  invalid: "Javob noto'g'ri shaklda yuborildi.",
+  not_found: "Savol topilmadi.",
+  not_in_attempt: "Savol bu mashqqa tegishli emas.",
+};
+
+export function PracticeRunner({ attemptId, topicTitle, questions, answeredIds, premium, aiEnabled, secondsPerQuestion, mode, channelGate, demo }: Props) {
+  const [gate, setGate] = useState(false);
+  const [gatePassed, setGatePassed] = useState(!channelGate);
+  const [done, setDone] = useState(() => new Set(answeredIds));
+  const firstOpen = questions.findIndex((q) => !answeredIds.includes(q.id));
+  const [pos, setPos] = useState(firstOpen === -1 ? questions.length - 1 : firstOpen);
+  const q = questions[pos];
+  const [response, setResponse] = useState<Response | null>(() => (demo ? { index: demo.pick } : q ? initialResponse(q) : null));
+  const [result, setResult] = useState<SubmitResult | null>(demo?.result ?? null);
+  // Ketma-ket to'g'ri javoblar (kombo): 5/10/15 da qo'shimcha kuchli tebranish (TOKENS.md, haptik)
+  const [combo, setCombo] = useState(demo?.combo ?? 0);
+  const [pending, startTransition] = useTransition();
+  const shownAt = useRef(0);
+  // Sekin internet: javob 10 soniyadan ko'p kutilsa — ogohlantirish
+  const [slow, setSlow] = useState(false);
+  useEffect(() => {
+    if (!pending) return;
+    const t = window.setTimeout(() => setSlow(true), 10_000);
+    return () => {
+      window.clearTimeout(t);
+      setSlow(false);
+    };
+  }, [pending]);
+  const allDone = done.size >= questions.length;
+
+  useEffect(() => {
+    shownAt.current = performance.now();
+  }, [pos]);
+
+  // Blits taymeri: har savolga muddat (deadline); vaqt tugasa — tanlangan javob yuboriladi, aks holda savol o'tkaziladi
+  const [deadline, setDeadline] = useState(() => (secondsPerQuestion ? Date.now() + secondsPerQuestion * 1000 : 0));
+  const [now, setNow] = useState(() => Date.now());
+  const [timedOut, setTimedOut] = useState(false);
+  const live = useRef({ deadline, result, timedOut, pending, q, response, submit: () => {} });
+  useEffect(() => {
+    live.current = { deadline, result, timedOut, pending, q, response, submit };
+  });
+  useEffect(() => {
+    if (!secondsPerQuestion) return;
+    const id = window.setInterval(() => {
+      const t = Date.now();
+      setNow(t);
+      const l = live.current;
+      if (!l.q || l.result || l.timedOut || l.pending || t < l.deadline) return;
+      if (isComplete(l.q, l.response)) l.submit();
+      else {
+        const qid = l.q.id;
+        setTimedOut(true);
+        setDone((d) => new Set(d).add(qid));
+      }
+    }, 250);
+    return () => window.clearInterval(id);
+  }, [secondsPerQuestion]);
+  const secLeft = secondsPerQuestion ? Math.max(0, Math.ceil((deadline - now) / 1000)) : 0;
+
+  function submit() {
+    if (!q || !isComplete(q, response) || pending) return;
+    const elapsed = performance.now() - shownAt.current;
+    haptic.tap();
+    startTransition(async () => {
+      const r = await answerQuestion(attemptId, q.id, response, elapsed);
+      setResult(r);
+      if (r.ok) {
+        setDone((d) => new Set(d).add(q.id));
+        if (r.correct) {
+          const c = combo + 1;
+          setCombo(c);
+          haptic.success();
+          if (c % 5 === 0 && c <= 15) haptic.heavy();
+        } else {
+          setCombo(0);
+          haptic.error();
+        }
+        if (q.type === "open") cloudRemove(draftKey(attemptId, q.id)); // qoralama endi kerak emas
+      } else haptic.warning();
+    });
+  }
+
+  function next(force = false) {
+    const n = questions.findIndex((x, i) => i > pos && !done.has(x.id));
+    // v7: 3 ta javobdan keyin kanal darvozasi (keyingi savolga o'tishda)
+    if (!force && !gatePassed && n !== -1 && done.size >= 3) return setGate(true);
+    if (n === -1) {
+      haptic.success(); // test yakunlandi
+      return startTransition(() => finishPractice(attemptId));
+    }
+    setPos(n);
+    setResponse(initialResponse(questions[n]));
+    setResult(null);
+    setTimedOut(false);
+    if (secondsPerQuestion) setDeadline(Date.now() + secondsPerQuestion * 1000);
+  }
+
+  // Klaviatura: 1–4 / A–D — variant, Enter — yuborish / keyingi
+  useEffect(() => {
+    function onKey(e: KeyboardEvent) {
+      if (!q || e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) {
+        if (e.key === "Enter" && e.target instanceof HTMLInputElement) (result?.ok ? next : submit)();
+        return;
+      }
+      if (e.key === "Enter") return (result?.ok ? next : submit)();
+      if (result || !("options" in q.payload)) return;
+      const i = "1234".indexOf(e.key) >= 0 ? "1234".indexOf(e.key) : "abcd".indexOf(e.key.toLowerCase());
+      if (i >= 0 && i < q.payload.options.length) setResponse({ index: i });
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
+
+  // ── Dars topshirig'i: yozma javob qoralamasi (CloudStorage / localStorage, 7 kun) ──
+  const dars = mode === "assignment";
+  const written = dars && q?.type === "open" && !result?.ok && !timedOut;
+  const app = useTelegramWebApp();
+  const qid = q?.id;
+  const typed = response && "text" in response ? response.text : "";
+  useEffect(() => {
+    if (!written || qid == null) return;
+    let alive = true;
+    void cloudGet(draftKey(attemptId, qid)).then((raw) => {
+      const text = decodeTextDraft(raw);
+      if (!alive || !text) return;
+      setResponse((cur) => (cur && "text" in cur && cur.text.trim() ? cur : { text }));
+    });
+    return () => {
+      alive = false;
+    };
+  }, [written, qid, attemptId, app]);
+  useEffect(() => {
+    if (!written || qid == null) return;
+    const key = draftKey(attemptId, qid);
+    const t = window.setTimeout(() => (typed.trim() ? cloudSet(key, encodeTextDraft(typed)) : cloudRemove(key)), 800);
+    return () => window.clearTimeout(t);
+  }, [written, qid, attemptId, typed]);
+
+  // Dars topshirig'i: sahifa tugmasi pastga yopishadi, menyu yashiriladi. Telegram MainButton ishlatilmaydi:
+  // 06.11 ba'zi mijozlarda u chiqmay, talabalar javob bera olmadi (ko'rinmasligini JS bilib bo'lmaydi)
+  useHideTabs(dars);
+
+  if (!q) return null;
+  if (gate) {
+    return (
+      <div className="A sec-tay mx-auto max-w-2xl" data-live>
+        <ChannelGate onPass={() => { setGatePassed(true); setGate(false); next(true); }} />
+      </div>
+    );
+  }
+  const locked = pending || Boolean(result?.ok) || timedOut;
+  const progress = Math.round((done.size / questions.length) * 100);
+  const ok = result?.ok ? result : null;
+  const correctText = ok && !ok.correct && "options" in q.payload && ok.answer && "index" in ok.answer ? q.payload.options[ok.answer.index] : null;
+
+  return (
+    <div className="A sec-tay mx-auto max-w-2xl" data-live>
+      <div className="qtop">
+        <Link href="/app/mashq" className="x" aria-label={`${topicTitle} — chiqish`}><I id="close" /></Link>
+        <div className="bar" role="progressbar" aria-valuenow={progress} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${progress}%` }} /></div>
+        <span className={`streak ${combo ? "" : "off"}`} aria-label={`${combo} tasi ketma-ket to'g'ri`}><I id={combo ? "flame" : "flame-off"} />{combo}</span>
+      </div>
+      <div className="mb-1 flex flex-wrap items-center">
+        {combo >= 3 && <span key={combo} className="combo"><I id="flame" />{combo} tasi ketma-ket!</span>}
+        <span className={`tag ${combo >= 3 ? "" : "solo"} num`}>{Math.min(pos + 1, questions.length)} / {questions.length}</span>
+        {secondsPerQuestion ? (
+          <span className={`tag ${combo >= 3 ? "" : "solo"} num ${secLeft <= 5 && !result && !timedOut ? "bg-no-soft! text-no!" : ""}`} style={{ marginLeft: 8 }}>⏱ {result || timedOut ? "—" : secLeft}</span>
+        ) : null}
+        <span className="mb-3 ml-auto truncate pl-2 text-[12.5px] font-bold text-mute">{topicTitle}</span>
+      </div>
+
+      {/* Bosilgan zahoti: tanlangan javob «tekshirilmoqda» to'lqini bilan; to'g'ri/xato — faqat server javobidan */}
+      <div className={pending ? "q-pending" : undefined}>
+        <QuestionView question={q} response={response} onChange={setResponse} reveal={ok ? ok.answer : null} disabled={locked} />
+      </div>
+
+      {result && !result.ok && result.reason === "limit" && <><PremiumNudge kind="limit" /><LimitCard onFinish={() => startTransition(() => finishPractice(attemptId))} /></>}
+      {result && !result.ok && result.reason !== "limit" && (
+        <p role="alert" className="notice err mt-4">{REASON_TEXT[result.reason]}</p>
+      )}
+      {timedOut && <p role="status" className="mt-4 rounded-xl bg-amber-soft px-4 py-3 text-sm font-semibold text-amber">⏱ Vaqt tugadi — bu savol hisobga olinmadi.</p>}
+
+      {!(result && !result.ok && result.reason === "limit") && !ok && (
+        <div className={dars ? "test-cta" : "mt-5"}>
+          {timedOut ? (
+            <button type="button" onClick={() => next()} disabled={pending} className="btn acc">{allDone ? "Natijani ko'rish" : "Keyingi savol"}</button>
+          ) : (
+            <button type="button" onClick={submit} disabled={!isComplete(q, response) || pending} aria-busy={pending} className="btn acc">{dars && q.type === "open" ? "Javobni yuborish" : dars ? "Javobni tekshirish" : "Tekshirish"}</button>
+          )}
+          {slow && <p role="status" className="mt-2 text-center text-sm font-semibold text-amber">Internet sekin — javob yuborilmoqda, biroz kuting.</p>}
+        </div>
+      )}
+
+      {ok && (
+        <>
+          <div className="sheet-pad" aria-hidden />
+          <div className={`sheet ${ok.correct ? "" : "bad"}`} role="status">
+            <Alobek mood={ok.correct ? "joy" : "sad"} className="mas" />
+            <div className="sheet-in">
+            <h3>
+              <i><I id={ok.correct ? "check" : "x3"} style={{ color: "#fff" }} /></i>
+              {ok.correct ? "Barakalla! To‘g‘ri" : ok.score > 0 ? `Qisman to‘g‘ri (${Math.round(ok.score * 100)}%)` : "Hechqisi yo‘q!"}
+            </h3>
+            {correctText && <p>To‘g‘ri javob — <b>{correctText}</b>.</p>}
+            {ok.explanation && <p>{ok.explanation}</p>}
+            <small>
+              {!ok.correct && "Savol xatolar ro‘yxatiga qo‘shildi"}
+              {!ok.correct && ok.sourceNote && " · "}
+              {ok.sourceNote && <><BookOpen size={12} className="mr-1 inline align-[-1px]" aria-hidden />{ok.sourceNote}</>}
+            </small>
+            {ok.limit != null && ok.usedToday >= ok.limit - 3 && (
+              <p className="warn">Bugungi bepul limitdan {ok.usedToday}/{ok.limit} ishlatildi.</p>
+            )}
+            <div className="extra">
+              <AiPanel
+                key={q.id}
+                attemptId={attemptId}
+                questionId={q.id}
+                premium={premium}
+                enabled={aiEnabled}
+                canRegrade={!ok.correct && q.type === "open" && (q.payload as { kind?: string }).kind === "text"}
+                onRegraded={() => {
+                  setResult({ ...ok, correct: true, score: 1 });
+                }}
+              />
+              <ReportButton questionId={q.id} />
+            </div>
+            </div>
+            {/* Oyna ichidagi aylanishdan tashqarida: kichik ekranda ham doim ko'rinadi */}
+            <button type="button" onClick={() => next()} disabled={pending} className={`btn ${ok.correct ? "green" : "red"}`}>
+              {allDone ? (pending ? "Natija hisoblanmoqda…" : "Natijani ko‘rish") : ok.correct ? "Davom etish" : "Tushundim"}
+            </button>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
+
+function LimitCard({ onFinish }: { onFinish: () => void }) {
+  return (
+    <div className="mt-5 overflow-hidden rounded-[18px] border-2 border-gold/70 bg-gold-soft p-4">
+      <p className="text-[17px] font-extrabold">Bugungi 10 ta bepul savol tugadi</p>
+      <p className="mt-1 text-sm">Imtihonga tayyorlanayotganlar kuniga 40–60 savol yechadi. Premium bilan to‘xtamasdan davom eting:</p>
+      <ul className="mt-2 space-y-0.5 text-sm font-semibold">
+        <li>✓ Cheksiz aqlli mashq — zaif mavzularingizdan</li>
+        <li>✓ 10 ta sertifikat formatidagi sinov varianti</li>
+        <li>✓ Har javobga izoh va qonun moddasi</li>
+      </ul>
+      <div className="mt-3 flex flex-wrap gap-2">
+        <Link href="/app/premium" className="btn gold flex-1" style={{ height: 50, fontSize: 15 }}>Premium — 49 000 so‘mdan</Link>
+        <button type="button" onClick={onFinish} className="btn-ghost">Natijani ko&apos;rish</button>
+      </div>
+      <p className="mt-2 text-xs text-mute">Yoki ertaga yana 10 ta bepul savol · kunlik test har kuni bepul</p>
+    </div>
+  );
+}

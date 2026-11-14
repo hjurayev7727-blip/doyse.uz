@@ -1,0 +1,130 @@
+{
+  "domain": "d5",
+  "variant": 2,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Vaziyat: zavod xodimi Anvar bir hafta ichida uch marta uzrli sababsiz ishga kelmadi. Ish beruvchi unga hayfsan e’lon qildi. 8-sinf darsligiga ko‘ra Anvar huquqbuzarlikning qaysi turini sodir etgan?",
+      "options": ["ma’muriy huquqbuzarlik", "fuqaroviy (mulkiy) huquqbuzarlik", "intizomiy huquqbuzarlik", "jinoiy huquqbuzarlik"],
+      "answer": {"index": 2},
+      "explanation": "Darslikka ko‘ra intizomiy huquqbuzarlik — xizmat burchini bajarishda mehnat tartib-qoidalari va rahbarlikka bo‘ysunish tamoyillarining buzilishi; ishga sababsiz kelmaslik bunga aniq misol, jazoni esa ish beruvchi qo‘llaydi. Ma’muriy huquqbuzarlik jamoat tartibi, mulkchilik va boshqalarga tajovuz qiluvchi, Ma’muriy javobgarlik to‘g‘risidagi kodeksda nazarda tutilgan qilmish; fuqaroviy huquqbuzarlik — mulkiy zarar yoki majburiyatni bajarmaslik, jinoiy huquqbuzarlik — Jinoyat kodeksida taqiqlangan qilmish.",
+      "source": "8-sinf «Davlat va huquq asoslari», 19–20-dars (Huquqbuzarlik)",
+      "document_number": null,
+      "topic": "Huquqbuzarlik turlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Quyidagi davlatlardan qaysi biri BMT Xavfsizlik kengashining doimiy a’zosi EMAS?",
+      "options": ["Germaniya", "Fransiya", "Xitoy", "Buyuk Britaniya"],
+      "answer": {"index": 0},
+      "explanation": "Xavfsizlik kengashining beshta doimiy a’zosi bor: AQSH, Rossiya, Xitoy, Buyuk Britaniya va Fransiya. Germaniya doimiy a’zo emas — u kengashda faqat Bosh assambleya muayyan muddatga saylaydigan nodoimiy a’zo sifatida qatnashishi mumkin.",
+      "source": "10-sinf «Davlat va huquq asoslari», 30-dars (BMTning organlari)",
+      "document_number": null,
+      "topic": "BMT Xavfsizlik kengashi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Davlatlarni tuzilish shakliga ko‘ra moslashtiring: I — federativ davlat; II — unitar davlat.",
+      "statements": ["a) Hindiston", "b) Portugaliya", "c) Nigeriya", "d) Finlandiya", "e) Avstraliya", "f) Vengriya"],
+      "options": ["I – a, b, e; II – c, d, f", "I – a, c, d; II – b, e, f", "I – c, e; II – a, b, d, f", "I – a, c, e; II – b, d, f"],
+      "answer": {"index": 3},
+      "explanation": "Hindiston va Nigeriya shtatlardan, Avstraliya shtatlar va hududlardan tashkil topgan federativ davlatlardir: federatsiya subyektlari o‘z konstitutsiyasi va organlariga ega. Portugaliya, Finlandiya va Vengriyada butun mamlakat uchun yagona konstitutsiya, yagona qonunchilik, ijro va sud tizimi amal qiladi — ular unitar davlatlar. Boshqa variantlarda Hindiston, Portugaliya yoki Finlandiya noto‘g‘ri guruhga kiritilgan.",
+      "source": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari)",
+      "document_number": null,
+      "topic": "Davlat tuzilishi shakli: federativ va unitar davlatlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Huquqiy xulq-atvor shakllarini misollar bilan moslashtiring: I — faol huquqiy xulq-atvor; II — odatiy huquqiy xulq-atvor; III — sust huquqiy xulq-atvor.",
+      "statements": ["1) Fuqaro o‘z tashabbusi bilan mahalladagi noqonuniy qurilish haqida hokimlikka murojaat qilib, uni to‘xtatishga erishdi.", "2) Haydovchi har kuni svetofor ishoralariga rioya qilib harakatlanadi.", "3) Fuqaro saylov huquqiga ega bo‘lsa-da, saylovlarda qatnashmaydi.", "4) Xaridor har safar do‘kondan olgan mahsuloti uchun belgilangan narxni to‘laydi."],
+      "options": ["I – 1, 2; II – 4; III – 3", "I – 1; II – 2, 4; III – 3", "I – 1; II – 3; III – 2, 4", "I – 2; II – 1, 4; III – 3"],
+      "answer": {"index": 1},
+      "explanation": "Faol huquqiy xulq-atvor — shaxsning tashabbuskorlik bilan amalga oshiradigan, ma’lum maqsadga qaratilgan qonuniy harakati (1). Odatiy xulq-atvor — huquq normalarida belgilangan huquq va majburiyatlarni kundalik hayotda takroriy bajarish (2, 4). Sust xulq-atvor harakatsizlikda, o‘z huquq va erkinliklaridan foydalanmaslikda namoyon bo‘ladi; darslikda saylovda qatnashmaslik aynan shunga misol qilingan (3).",
+      "source": "8-sinf «Davlat va huquq asoslari», 17–18-dars (Huquqiy xulq-atvor)",
+      "document_number": null,
+      "topic": "Huquqiy xulq-atvor shakllari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Misollarni huquq manbalarining turlari bilan moslashtiring.",
+      "statements": ["1) BMT Nizomi", "2) AQSH Oliy sudining «Miranda» ishi bo‘yicha qarori", "3) Uzoq vaqt amal qilib, davlat tomonidan umummajburiy qoida sifatida tan olingan savdo odati", "4) «Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun", "a) normativ-huquqiy hujjat", "b) huquqiy odat", "c) yuridik pretsedent", "d) xalqaro shartnoma"],
+      "options": ["1–d, 2–b, 3–c, 4–a", "1–a, 2–c, 3–b, 4–d", "1–d, 2–c, 3–b, 4–a", "1–c, 2–d, 3–b, 4–a"],
+      "answer": {"index": 2},
+      "explanation": "BMT Nizomi — davlatlar o‘rtasida tuzilgan ko‘p tomonlama xalqaro shartnoma. Sudning aniq ish bo‘yicha qarori keyinchalik shunga o‘xshash ishlar uchun umummajburiy namunaga aylansa, yuridik pretsedent hisoblanadi (u AQSH huquq tizimida qo‘llanadi). Uzoq amal qilib, davlat tan olgan xulq-atvor qoidasi — huquqiy odat; qonun esa normativ-huquqiy hujjatning asosiy turi.",
+      "source": "8-sinf «Davlat va huquq asoslari», 11–12-dars (Huquq manbalari)",
+      "document_number": null,
+      "topic": "Huquq manbalari"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Huquqiy ong va huquqiy madaniyat haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+      "statements": ["I. Huquqiy ong — kishilarning qonunlar va boshqa huquqiy hodisalar haqidagi bilimlari, tasavvurlari yig‘indisi.", "II. Huquqiy nigilizm — kishilarning huquqiy bilim darajasi, huquqqa nisbatan ongli munosabati, huquqni hurmat qilishi va unga rioya qilishi.", "III. Barcha qonunlarni yoddan bilish shart bo‘lmagani uchun qonunni bilmaslik shaxsni javobgarlikdan ozod etadi.", "IV. Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi Prezidentning 2019-yil 9-yanvardagi farmoni bilan tasdiqlangan."],
+      "options": ["I – to‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri", "I – to‘g‘ri, II – noto‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri", "I – noto‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – to‘g‘ri", "I – to‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri"],
+      "answer": {"index": 1},
+      "explanation": "I va IV to‘g‘ri: huquqiy ong ta’rifi hamda huquqiy madaniyatni yuksaltirish konsepsiyasini tasdiqlagan 2019-yil 9-yanvardagi farmon darslikda aynan shunday berilgan. II noto‘g‘ri — bu huquqiy madaniyat ta’rifi; huquqiy nigilizm esa huquqqa, qonunlarga salbiy, ularni inkor qiluvchi, hurmatsiz munosabat. III noto‘g‘ri: darslikda «Qonunni bilmaslik javobgarlikdan ozod etmaydi!» deb alohida ta’kidlangan.",
+      "source": "9-sinf «Davlat va huquq asoslari», 3-dars (Huquqiy davlat va huquqiy madaniyat)",
+      "document_number": null,
+      "topic": "Huquqiy ong, huquqiy madaniyat va huquqiy nigilizm"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Protsessual huquq sohalarini ularning 8-sinf darsligida ko‘rsatilgan xususiyatlari bilan moslashtiring.",
+      "statements": ["1) Fuqarolik protsessual huquqi", "2) Iqtisodiy protsessual huquq", "3) Jinoyat-protsessual huquqi", "4) Ma’muriy protsessual huquq", "a) sudlov, tergov va prokuratura organlarining jinoyat ishlarini tergov qilish va sudda ko‘rib chiqish faoliyatini tartibga soladi", "b) asosan yuridik shaxslar o‘rtasidagi nizolarni sud tartibida hal qilishni nazarda tutadi", "c) davlat boshqaruvi sohasidagi ishlarni hal qilishda ijro etuvchi hokimiyat organlari faoliyatini tartibga soladi", "d) oilaviy, mehnat, yer bilan bog‘liq va boshqa ishlar bo‘yicha sud faoliyatini tartibga soladi; ishtirokchilari asosan jismoniy shaxslar"],
+      "options": ["1–d, 2–b, 3–a, 4–c", "1–b, 2–d, 3–a, 4–c", "1–d, 2–c, 3–a, 4–b", "1–d, 2–b, 3–c, 4–a"],
+      "answer": {"index": 0},
+      "explanation": "Darslikka ko‘ra fuqarolik protsessual huquqi sudlarning fuqarolik, oilaviy, mehnat, yer bilan bog‘liq va moliyaviy munosabatlar sohasidagi faoliyatini tartibga soladi, ishtirokchilari asosan jismoniy shaxslar. Iqtisodiy protsessual huquqda asosan yuridik shaxslar nizolari, jinoyat-protsessual huquqida jinoyat ishlarini tergov qilish va sudda ko‘rish, ma’muriy protsessual huquqda davlat boshqaruvi sohasidagi ishlar hal qilinadi. B variantda fuqarolik va iqtisodiy protsess almashgan, C va D da ma’muriy protsess boshqa soha bilan chalkashtirilgan.",
+      "source": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+      "document_number": null,
+      "topic": "Protsessual huquq sohalari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 1,
+      "topic": "Konstitutsiyaning tuzilishi va asosiy prinsiplari",
+      "a": {
+        "stem": "2023-yil 30-aprelda qabul qilingan yangi tahrirdagi O‘zbekiston Respublikasi Konstitutsiyasi nechta bobdan iborat?",
+        "kind": "number",
+        "accepted": ["27"],
+        "show": "27 bob",
+        "explanation": "Yangi tahrirdagi Konstitutsiya muqaddima, 6 bo‘lim, 27 bob va 155 moddadan iborat: I bob «Davlat suvereniteti»dan XXVII bob «Mudofaa va xavfsizlik»gacha.",
+        "source": "Konstitutsiya (tuzilishi) · 01.09.2026 holatiga ko‘ra; 9-sinf darsligi, 2-dars"
+      },
+      "b": {
+        "stem": "9-sinf darsligiga ko‘ra diniy tashkilot va birlashmalar davlatdan, davlat hokimiyati esa dindan ajratilgan, boshqaruvi diniy qoidalar bilan emas, Konstitutsiya va qonunlar bilan tartibga solinadigan davlat qanday ataladi?",
+        "kind": "text",
+        "accepted": ["dunyoviy davlat", "dunyoviy"],
+        "show": "Dunyoviy davlat",
+        "explanation": "Konstitutsiyaning 1-moddasiga ko‘ra O‘zbekiston — suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat. Darslikda dunyoviy davlat diniy tashkilotlar davlatdan, davlat hokimiyati dindan ajratilgan davlat sifatida ta’riflangan.",
+        "source": "Konstitutsiya, 1-modda · 01.09.2026 holatiga ko‘ra; 9-sinf darsligi, 2-dars"
+      }
+    },
+    {
+      "document_number": null,
+      "topic": "Yuridik javobgarlik va jazo turlari",
+      "a": {
+        "stem": "8-sinf darsligiga ko‘ra ma’muriy qamoq umumiy qoidaga ko‘ra ko‘pi bilan necha sutka muddatga qo‘llaniladi (ayrim hollardagi 30 sutkagacha bo‘lgan istisnoni hisobga olmaganda)?",
+        "kind": "number",
+        "accepted": ["15"],
+        "show": "15 sutka",
+        "explanation": "Darslikdagi ma’muriy jazolar ro‘yxatida ma’muriy qamoq 3 sutkadan 15 sutkagacha, ayrim hollarda 30 sutkagacha muddatga qo‘llanilishi ko‘rsatilgan. Ma’muriy qamoq jinoiy jazo bo‘lgan ozodlikdan mahrum qilishdan farq qiladi.",
+        "source": "8-sinf «Davlat va huquq asoslari», 21–22-dars (Yuridik javobgarlik)"
+      },
+      "b": {
+        "stem": "Mahkumni haq to‘lanmaydigan foydali jamoat ishlarini ishdan yoki o‘qishdan bo‘sh vaqtda bajarishga majburiy tarzda jalb qilishdan iborat jinoiy jazo turi qanday ataladi?",
+        "kind": "text",
+        "accepted": ["majburiy jamoat ishlari", "majburiy jamoat ishi"],
+        "show": "Majburiy jamoat ishlari",
+        "explanation": "Darslikka ko‘ra majburiy jamoat ishlari mahkumni haq to‘lanmaydigan foydali jamoat ishlariga majburiy jalb qilishdan iborat; mahkum ishlayotgan yoki o‘qiyotgan bo‘lsa, ular bo‘sh vaqtda o‘taladi. Axloq tuzatish ishlaridan farqi — unda ish haqidan ushlab qolish emas, bepul mehnat nazarda tutiladi.",
+        "source": "8-sinf «Davlat va huquq asoslari», 23–24-dars (Yuridik javobgarlikning oqibatlari)"
+      }
+    }
+  ]
+}

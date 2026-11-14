@@ -1,0 +1,173 @@
+{
+  "domain": "d1",
+  "variant": 9,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "O‘zbekistonda saylovchilarning umumiy soni 21 400 000 kishi. Siyosiy partiya Prezidentlikka nomzodni qo‘llab-quvvatlovchi imzolarni qonunda talab qilinadigan eng kam miqdorda — aynan shuncha to‘pladi. Partiya bitta viloyatda ko‘pi bilan nechta imzo to‘plashi mumkin edi?",
+      "options": ["21 400", "3 200", "17 120", "214 000"],
+      "answer": {"index": 2},
+      "explanation": "Saylov kodeksining 64-moddasiga ko‘ra imzo varaqalarida saylovchilar umumiy sonining kamida 1 foizi — 214 000 imzo bo‘lishi kerak, bitta ma’muriy-hududiy tuzilmada esa imzolar umumiy sonining ko‘pi bilan 8 foizi to‘planadi: 214 000 × 0,08 = 17 120. 3 200 — QP saylovidagi 40 000 imzo uchun cheklov (68-m.), 214 000 — umumiy minimal miqdor.",
+      "source": "Saylov kodeksi, 64, 68-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Prezidentlikka nomzod uchun imzolar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Tuman Kengashi deputatligiga quyidagi shaxslar nomzod qilib ko‘rsatildi (barchasi kamida besh yil O‘zbekistonda muqim yashaydi, sudlanmagan). Qaysilari nomzod etib ro‘yxatga olinishi MUMKIN?",
+      "statements": [
+        "1) saylov kuni 21 yoshga to‘ladigan fuqaro",
+        "2) tuman prokuraturasi mansabdor shaxsi — saylansa, lavozimidan bo‘shash to‘g‘risida ariza berish sharti bilan",
+        "3) Ichki ishlar vazirligi xodimi",
+        "4) tuman hokimi — lavozimidan bo‘shash to‘g‘risida ariza bermasdan",
+        "5) diniy tashkilotning professional xizmatchisi"
+      ],
+      "options": ["1, 2, 4", "1, 3, 4", "2, 5", "1, 4"],
+      "answer": {"index": 0},
+      "explanation": "SK 90-moddasiga ko‘ra saylov kuni 21 yoshga to‘lgan fuqaro mahalliy Kengashga saylanishi mumkin; IIV xodimlari va diniy xizmatchilar ro‘yxatga olinmaydi. Sudyalar, prokuratura va ijro etuvchi hokimiyat mansabdorlari lavozimidan bo‘shash haqida ariza berish sharti bilan ro‘yxatga olinadi, viloyat, tuman va shahar hokimlari esa bu shartdan mustasno (MDH to‘g‘risidagi qonun 2-m.: hokim Kengash deputati etib saylanishi mumkin).",
+      "source": "Saylov kodeksi, 90-modda; «Mahalliy davlat hokimiyati to‘g‘risida»gi Qonun, 2-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Mahalliy Kengashlarga nomzodlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaning «Prokuratura» bobiga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) Qoraqalpog‘iston Respublikasi prokurori Bosh prokuror bilan kelishilgan holda Qoraqalpog‘iston Respublikasining oliy vakillik organi tomonidan tayinlanadi",
+        "2) viloyatlar, tumanlar va shaharlar prokurorlarini Bosh prokuror tayinlaydi",
+        "3) tuman prokurorining vakolat muddati uch yil",
+        "4) prokurorlar o‘z vakolatlari davrida siyosiy partiyalarga a’zolikni to‘xtatib turadilar"
+      ],
+      "options": ["2, 3", "1, 3, 4", "1, 4", "1, 2, 4"],
+      "answer": {"index": 3},
+      "explanation": "Konstitutsiyaning 144-moddasiga ko‘ra Qoraqalpog‘iston prokurori Bosh prokuror bilan kelishilgan holda Jo‘qorg‘i Kenges tomonidan, viloyat, tuman va shahar prokurorlari esa Bosh prokuror tomonidan tayinlanadi; barcha prokurorlarning vakolat muddati besh yil, uch yil emas. 145-moddaga ko‘ra prokurorlar vakolatlari davrida siyosiy partiyalarga a’zolikni to‘xtatib turadi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 144, 145-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Prokuratura organlari tizimi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Referendumni o‘tkazish va uning natijalari haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) MSK referendum yakunlari bo‘yicha qarorni referendumdan keyin ko‘pi bilan o‘n besh kun ichida e’lon qiladi",
+        "2) ovoz beruvchi fuqarolar ro‘yxati, qoida tariqasida, ovoz berish kuniga o‘n kun qolganda hamma tanishishi uchun taqdim etiladi",
+        "3) kasalxonalarda tuzilgan uchastkalarda ro‘yxat ovoz berish kuniga yetti kun qolganida taqdim etiladi",
+        "4) qarorni amalga oshirish uchun normativ hujjat kerak bo‘lsa, organ qaror kuchga kirgan kundan o‘n kun ichida hujjatlar ro‘yxati va tayyorlash muddatini belgilaydi"
+      ],
+      "options": ["1, 2, 3", "2, 3, 4", "1, 4", "2, 4"],
+      "answer": {"index": 1},
+      "explanation": "Referendum to‘g‘risidagi qonunning 27-moddasiga ko‘ra ro‘yxatlar ovoz berishga 10 kun, maxsus uchastkalarda (kasalxona, sanatoriy, xorijdagi vakolatxona va h.k.) 7 kun qolganda taqdim etiladi. 41-moddaga ko‘ra organ 10 kun ichida zarur hujjatlar ro‘yxati va muddatini belgilaydi. 39-moddaga ko‘ra MSK yakunlarni ko‘pi bilan 10 kun ichida e’lon qiladi, 15 kun emas.",
+      "source": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 27, 39, 41-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 24,
+      "topic": "Referendumni o‘tkazish va natijalari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Siyosiy partiyalar to‘g‘risida»gi Qonunga ko‘ra partiyani ro‘yxatga olish, faoliyatini to‘xtatib turish va tugatish haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) partiyani ro‘yxatga olish rad etilishi ustidan Oliy sudga shikoyat qilinishi mumkin",
+        "2) partiya o‘z ustaviga ko‘ra tarqalib ketsa, oliy organi o‘n kun ichida Adliya vazirligiga xabar qiladi",
+        "3) faoliyati to‘xtatib turilgan partiya shu muddat davomida saylovlarda ishtirok eta olmaydi",
+        "4) partiya faoliyati majburiy tugatilganda qaror Adliya vazirligi yoki Bosh prokuror taqdimnomasiga binoan Oliy sud tomonidan qabul qilinadi"
+      ],
+      "options": ["1, 3, 4", "1, 2, 3", "2, 4", "3, 4"],
+      "answer": {"index": 0},
+      "explanation": "Qonunning 9-moddasiga ko‘ra ro‘yxatga olish rad etilishi ustidan Oliy sudga shikoyat qilinadi; 10-moddaga ko‘ra faoliyati to‘xtatilgan partiya OAVdan foydalana olmaydi, tashviqot qila olmaydi va saylovlarda ishtirok etmaydi. 11-moddaga ko‘ra majburiy tugatish Adliya vazirligi yoki Bosh prokuror taqdimnomasiga binoan Oliy sud qarori bilan amalga oshiriladi, o‘z-o‘zini tarqatishda esa xabar uch kun ichida beriladi.",
+      "source": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 9, 10, 11-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 6,
+      "topic": "Partiya faoliyatini to‘xtatish va tugatish"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi qanday ma’muriy-hududiy birliklardan iborat?",
+      "options": [
+        "viloyatlar, tumanlar, shaharlar va avtonom Qoraqalpog‘iston Respublikasi",
+        "viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar va QR",
+        "viloyatlar, Toshkent shahri, tumanlar va avtonom okruglar",
+        "viloyatlar, tumanlar, shaharlar, mahallalar va ovullar"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 83-moddasiga ko‘ra O‘zbekiston viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar, shuningdek Qoraqalpog‘iston Respublikasidan (QR) iborat. Qoraqalpog‘iston «avtonom» emas, suveren respublika sifatida tarkibga kiradi (85-m.); mahallalar ma’muriy-hududiy birlik emas, avtonom okruglar esa yo‘q.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 83, 85-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Ma’muriy-hududiy tuzilish"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra Oliy Majlis Qonunchilik palatasi va Senatining vakolat muddati necha yil?",
+      "options": ["7 yil", "4 yil", "5 yil", "6 yil"],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaning 91-moddasiga ko‘ra Qonunchilik palatasi va Senatning vakolat muddati — besh yil. Yetti yil — Prezidentning vakolat muddati (106-m.), boshqa variantlar Konstitutsiyada yo‘q.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 91-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Oliy Majlisning vakolat muddati"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Konstitutsiyaga ko‘ra quyidagi qaysi siyosiy partiyalarning tashkil etilishi va faoliyati TAQIQLANADI? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilgan partiya",
+        "milliy va diniy belgilariga ko‘ra tuzilgan partiya",
+        "o‘zini parlamentdagi muxolifat deb e’lon qilgan partiya",
+        "a’zolari soni 20 mingdan ortiq bo‘lgan partiya",
+        "urushni, ijtimoiy, milliy, irqiy yoki diniy adovatni targ‘ib qiluvchi partiya",
+        "ekologik yo‘nalishdagi dasturga ega partiya"
+      ],
+      "answer": {"indexes": [0, 1, 4]},
+      "explanation": "Konstitutsiyaning 71-moddasiga (Siyosiy partiyalar to‘g‘risidagi qonunning 3-moddasiga) ko‘ra konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilgan, urush va adovatni targ‘ib qiluvchi, shuningdek milliy va diniy belgilariga ko‘ra tuzilgan partiyalar taqiqlanadi. Muxolifat maqomi qonun bilan kafolatlangan, a’zolar soni va ekologik dastur taqiq asosi emas.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 71-modda; «Siyosiy partiyalar to‘g‘risida»gi Qonun, 3-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Taqiqlangan siyosiy partiyalar"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 37,
+      "topic": "Fraksiyalar va kelishuv tartib-taomillari",
+      "a": {
+        "stem": "«Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra fraksiya tuzish uchun Qonunchilik palatasining kamida nechta deputati kerak?",
+        "kind": "number",
+        "accepted": ["5", "besh"],
+        "show": "5 nafar deputat",
+        "explanation": "Qonunning 24-moddasiga (2023-yil 18-dekabrdagi O‘RQ-883 tahririda) ko‘ra Qonunchilik palatasining kamida besh nafar deputati fraksiya tuzish huquqiga ega.",
+        "source": "«Oliy Majlisning Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, 24-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Qonunchilik palatasi kelishuv komissiyasining xulosasi taqdim etilgan kundan e’tiboran necha kun ichida uning takliflarini ko‘rib chiqib, qaror qabul qilishi kerak?",
+        "kind": "number",
+        "accepted": ["10", "o‘n", "o'n", "on"],
+        "show": "10 kun",
+        "explanation": "Qonunning 31-moddasiga ko‘ra QP kelishuv komissiyasi takliflarini o‘n kun ichida ko‘rib chiqadi va deputatlar umumiy sonining ko‘pchilik ovozi bilan qaror qabul qiladi.",
+        "source": "«Oliy Majlisning Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, 31-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 49,
+      "topic": "Davlat ramzlarining ta’sis etilishi",
+      "a": {
+        "stem": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi Qonun qaysi yilda qabul qilingan?",
+        "kind": "number",
+        "accepted": ["1991", "1991-yil", "1991 yil"],
+        "show": "1991-yil (31-avgust)",
+        "explanation": "Qonun 1991-yil 31-avgustda 336-XII-son bilan qabul qilingan.",
+        "source": "«Davlat mustaqilligi asoslari to‘g‘risida»gi Qonun (31.08.1991, 336-XII) · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ushbu Qonunning qaysi moddasida O‘zbekiston o‘z davlat ramzlari — gerbi, bayrog‘i, madhiyasini ta’sis etishi va ularni tahqirlash qonun bilan jazolanishi belgilangan (modda raqamini yozing)?",
+        "kind": "article",
+        "accepted": ["16", "16-modda", "16 modda"],
+        "show": "16-modda",
+        "explanation": "Qonunning 16-moddasiga ko‘ra O‘zbekiston o‘z taraqqiyot yo‘lini, nomini aniqlaydi, davlat ramzlarini ta’sis etadi, davlat tilini belgilaydi; mustaqillik ramzlari muqaddas bo‘lib, ularni tahqirlash qonun bilan jazolanadi.",
+        "source": "«Davlat mustaqilligi asoslari to‘g‘risida»gi Qonun, 16-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "domain": "d3",
+  "variant": 6,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Telekanal 10 yoshli Amir bilan teleserialda rol ijro etishi uchun mehnat shartnomasi tuzmoqchi (ish uning sog‘lig‘i va ma’naviy kamoloti uchun zararsiz). Mehnat kodeksiga ko‘ra bu qanday shartda mumkin?",
+      "options": [
+        "Mumkin emas — shartnoma kamida 15 yoshdan tuziladi",
+        "Ota-onadan birining yozma roziligi yetarli",
+        "Faqat sudning ruxsati va ota-onadan birining arizasi bilan tuziladi",
+        "Ota-onaning ikkalasi roziligi va vasiylik organi ruxsati bilan"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "MK 118-moddasiga ko‘ra madaniy-tomosha tashkilotlari, televideniye va boshqa OAVda asarlar yaratish yoki ijro etishda ishtirok etish uchun 15 yoshga to‘lmagan shaxslar bilan ota-onaning har ikkisining roziligi hamda vasiylik va homiylik organining ruxsati bilan shartnoma tuzishga yo‘l qo‘yiladi. Ota-onadan birining roziligi 15 yoshdan o‘quvchilarni yengil ishga olish uchun talab qilinadi.",
+      "source": "Mehnat kodeksi, 118-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "15 yoshga to‘lmaganlar bilan mehnat shartnomasi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Mehnat kodeksiga ko‘ra qaysi vaqt tungi vaqt hisoblanadi va vaqtbay ishlovchining tungi ishi uchun haq qanday miqdorda to‘lanadi?",
+      "options": [
+        "22:00–06:00; kamida 2 baravar",
+        "22:00–06:00; kamida 1,5 baravar",
+        "23:00–07:00; kamida 1,5 baravar",
+        "21:00–06:00; kamida 1,2 baravar"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "MK 188-moddasiga ko‘ra soat 22:00 dan 6:00 gacha bo‘lgan vaqt tungi vaqt hisoblanadi. 264-moddaga ko‘ra tungi ish uchun haq kamida bir yarim baravar miqdorida (vaqtbay tizimda 1,5 yoki undan ortiq koeffitsiyent bilan) to‘lanadi; ikki hissa — dam olish va bayram kunlaridagi ish uchun.",
+      "source": "Mehnat kodeksi, 188, 264-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Tungi ish"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Ota-onalik huquqidan mahrum qilish haqidagi qaysi fikrlar Oila kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Ota-onalik huquqidan mahrum qilish faqat sud tartibida amalga oshiriladi",
+        "Mahrum qilingan ota (ona) bolaga ta’minot berish majburiyatidan ozod bo‘ladi",
+        "Ota-onalik huquqini tiklash vasiylik va homiylik organining qarori bilan amalga oshiriladi",
+        "Bola mahrum qilingan ota-onasidan meros olish huquqini saqlab qoladi",
+        "Huquq cheklangach, vasiylik organi bir yil o‘tgach mahrum qilish haqida da’vo qo‘zg‘atishi shart",
+        "Bolani farzandlikka olishga mahrum qilish haqidagi qarordan kamida olti oy o‘tgach yo‘l qo‘yiladi"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          3,
+          5
+        ]
+      },
+      "explanation": "OK 80-moddasiga ko‘ra mahrum qilish sud tartibida (A); 81-moddaga ko‘ra bola meros huquqini saqlab qoladi (D) va farzandlikka olishga qaror chiqarilgan kundan kamida olti oy o‘tgach yo‘l qo‘yiladi (F). 81-moddaga ko‘ra mahrum qilish ta’minot majburiyatidan ozod qilmaydi (B xato); 82-moddaga ko‘ra tiklash ham faqat sudda (C xato); 83-moddaga ko‘ra cheklashdan keyin da’vo olti oy o‘tgach qo‘zg‘atiladi (E xato).",
+      "source": "Oila kodeksi, 80–83-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Ota-onalik huquqidan mahrum qilish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Ota-ona birgalikda 12 yoshli qizi Malikaning ismini o‘zgartirish uchun FHDYo organiga ariza berdi. Oila kodeksiga ko‘ra qaysi xulosa TO‘G‘RI?",
+      "options": [
+        "Ismni faqat vasiylik organining ruxsati bilan o‘zgartirish mumkin",
+        "Malika 16 yoshga to‘lmaguncha ismni o‘zgartirish mumkin emas",
+        "Ism faqat Malikaning roziligi bilan o‘zgartirilishi mumkin",
+        "Ismni faqat sud qarori bilan o‘zgartirish mumkin"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "OK 70-moddasiga ko‘ra FHDYo organi ota-onaning birgalikdagi arizasiga binoan bola o‘n olti yoshga to‘lgunga qadar uning ismini o‘zgartirishga haqli, lekin o‘n yoshga to‘lgan bolaning ismi yoki familiyasi faqat uning roziligi bilan o‘zgartiriladi. Vasiylik organi faqat ota-ona alohida yashagan va familiya bo‘yicha nizo bo‘lgan hollarda qatnashadi.",
+      "source": "Oila kodeksi, 70-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Bolaning ismini o‘zgartirish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Nodir akasi Bahodirga uy hadya qildi. Keyinroq Bahodir Nodirning xotinini qasddan jismoniy shikastlab, uning sog‘lig‘iga qarshi jinoyat sodir etdi. Fuqarolik kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+      "options": [
+        "Nodir hadyani sud tartibida bekor qilishni talab qilishga haqli",
+        "Hadya faqat hadya qiluvchining o‘ziga qarshi jinoyatda bekor qilinadi",
+        "Nodir hadyani bir tomonlama notarial ariza bilan bekor qiladi",
+        "Ko‘chmas mulk hadyasi hech qanday holatda bekor qilinmaydi"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "FK 507-moddasiga ko‘ra hadya oluvchi hadya qiluvchining, uning oila a’zolari yoki yaqin qarindoshlarining hayoti yoki sog‘lig‘iga qarshi atayin jinoyat sodir qilganda hadyani bekor qilishga sud tartibida yo‘l qo‘yiladi. Xotin hadya qiluvchining oila a’zosi, bekor qilish esa bir tomonlama emas, sud orqali amalga oshiriladi.",
+      "source": "Fuqarolik kodeksi, 507-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Hadyani bekor qilish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Soliq to‘lovchilarni Soliq kodeksidagi foyda solig‘i stavkalari bilan moslashtiring: I — banklar; II — asosiy faoliyati mobil aloqa xizmatlari bo‘lgan soliq to‘lovchilar; III — umumiy tartibdagi qolgan soliq to‘lovchilar; IV — dividendlar tarzidagi daromadlar.",
+      "options": [
+        "I – 25; II – 20; III – 15; IV – 5",
+        "I – 20; II – 15; III – 12; IV – 10",
+        "I – 22; II – 20; III – 15; IV – 5",
+        "I – 20; II – 20; III – 15; IV – 5"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "SK 337-moddasiga ko‘ra banklar va mobil aloqa xizmatlari asosiy faoliyati bo‘lgan soliq to‘lovchilar uchun stavka 20 foiz, dividendlar tarzidagi daromadlar uchun 5 foiz, qolgan soliq to‘lovchilar uchun 15 foiz. 25 va 22 foizlik bank stavkalari amaldagi tahrirga mos emas, 12 foiz — QQS va jismoniy shaxslar daromad solig‘i stavkasi.",
+      "source": "Soliq kodeksi, 337-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 26,
+      "topic": "Foyda solig‘i stavkalari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Toshkentda tug‘ilgan bolaning ota-onasi uning tug‘ilgan paytida Qozog‘iston fuqarolari edi. Qonunga ko‘ra bola tug‘ilganlik bo‘yicha O‘zbekiston fuqaroligini oladimi?",
+      "options": [
+        "Ha, O‘zbekiston hududida tug‘ilgani uchun",
+        "Yo‘q, ota-onasi chet davlat fuqarolari bo‘lgani uchun",
+        "Ha, agar ota-onasi 5 yil O‘zbekistonda yashagan bo‘lsa",
+        "Ha, u 18 yoshga to‘lganda avtomatik oladi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Qonunning 15-moddasiga ko‘ra O‘zbekiston hududida tug‘ilgan, ota-onasi tug‘ilgan paytda chet davlat fuqarolari bo‘lgan bola tug‘ilganlik bo‘yicha O‘zbekiston fuqaroligini olmaydi. Hududda tug‘ilish faqat ota-onasi fuqaroligi bo‘lmagan shaxslar bo‘lsa yoki ular noma’lum bo‘lsa ahamiyatga ega (14-modda).",
+      "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 14–15-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 11,
+      "topic": "Tug‘ilganlik bo‘yicha fuqarolik"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 21,
+      "topic": "Mulkni bo‘lish va ajralish",
+      "a": {
+        "stem": "Nikohdan ajralgan er-xotinning umumiy mol-mulkni bo‘lish to‘g‘risidagi talablariga necha yillik da’vo muddati qo‘llaniladi?",
+        "kind": "number",
+        "accepted": [
+          "3",
+          "uch"
+        ],
+        "show": "3 yil",
+        "explanation": "OK 27-moddasining oxirgi qismiga ko‘ra nikohdan ajralgan er-xotinning umumiy mol-mulkni bo‘lish talablariga uch yillik da’vo muddati qo‘llaniladi (12-moddaga ko‘ra oilaviy talablarga odatda da’vo muddati qo‘llanilmaydi).",
+        "source": "Oila kodeksi, 12, 27-moddalar · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Sud nikohdan ajratish ishini kechiktirib, er-xotinga yarashish uchun necha oygacha muhlat tayinlashga haqli?",
+        "kind": "number",
+        "accepted": [
+          "6",
+          "olti"
+        ],
+        "show": "6 oy",
+        "explanation": "OK 40-moddasiga ko‘ra sud yarashish uchun olti oygacha muhlat tayinlashi mumkin; oilaviy (maishiy) zo‘ravonlikdan jabrlangan shaxsning talabi bilan esa muhlat tayinlanmaydi.",
+        "source": "Oila kodeksi, 40-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 10,
+      "topic": "Xazina va qarovsiz hayvonlar",
+      "a": {
+        "stem": "Moddiy madaniy meros obyekti bo‘lgan xazina davlat mulkiga topshirilganda, yer egasi va uni topgan shaxs birgalikda xazina qiymatining necha foizi miqdorida mukofot oladi?",
+        "kind": "number",
+        "accepted": [
+          "50",
+          "50%",
+          "ellik"
+        ],
+        "show": "50 foiz",
+        "explanation": "FK 196-moddasiga ko‘ra madaniy meros obyekti bo‘lgan xazina davlatga topshiriladi, mulk egasi va topuvchi birgalikda uning qiymatining ellik foizi miqdorida mukofot oladi (kelishuv bo‘lmasa teng bo‘linadi).",
+        "source": "Fuqarolik kodeksi, 196-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Qarovsiz qoramolni tutib olgan shaxs, egasi noma’lum bo‘lsa, tutib olgan paytdan necha kundan kechiktirmay ichki ishlar organi (tegishli davlat organi yoki FO‘ZBO)ga xabar qilishi shart?",
+        "kind": "number",
+        "accepted": [
+          "3",
+          "uch"
+        ],
+        "show": "3 kun",
+        "explanation": "FK 195-moddasiga ko‘ra qarovsiz hayvonlarni tutib olgan shaxs egasi noma’lum bo‘lsa, uch kundan kechiktirmay tegishli organga xabar qilishi shart.",
+        "source": "Fuqarolik kodeksi, 195-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

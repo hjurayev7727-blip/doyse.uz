@@ -1,0 +1,1499 @@
+{
+ "batch": 70,
+ "questions": [
+  {
+   "id": 2247,
+   "type": "open",
+   "stem": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "58",
+    "accepted": [
+     "58"
+    ]
+   },
+   "explanation": "Qonun 8 bob va 58 moddadan iborat (O‘RQ-682-son, 20.04.2021).",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2313,
+   "type": "open",
+   "stem": "Davlat organi va tashkilotning maqomi, vazifalari, huquq va majburiyatlarini qaysi hujjat belgilaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Nizom",
+    "accepted": [
+     "nizom"
+    ]
+   },
+   "explanation": "Nizom — organ yoki tashkilotning maqomi, vazifalari va faoliyat tartibini belgilaydi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2420,
+   "type": "open",
+   "stem": "NHH samaradorligini uning amal qilishini muayyan hudud yoki shaxslar doirasi bilan cheklab o‘rganish nima deyiladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Huquqiy eksperiment",
+    "accepted": [
+     "huquqiy eksperiment",
+     "eksperiment"
+    ]
+   },
+   "explanation": "34-modda — huquqiy eksperiment.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 34-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2742,
+   "type": "open",
+   "stem": "Prezident farmoni va VM qarorlari loyihalarini kelishish muddati necha ish kuni?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3",
+    "accepted": [
+     "3"
+    ]
+   },
+   "explanation": "30-modda: qonun hujjatlari — 7, Prezident/VM — 3, vazirliklar — 5, mahalliy — 3 ish kuni.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 30-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 605,
+   "type": "ordering",
+   "stem": "Referendum tayinlash bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Oliy Majlis palatalari 2 hafta ichida ko‘rib chiqadi",
+     "Fuqarolarning kamida 5 foizi imzosi to‘planadi",
+     "Kamida 100 kishidan iborat tashabbuskor guruh tuziladi",
+     "MSK imzo varaqalarini 10 kun ichida tekshiradi",
+     "Referendum sanasi tayinlanadi va e’lon qilinadi",
+     "MSK guruhni 5 kun ichida ro‘yxatdan o‘tkazadi"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     5,
+     1,
+     3,
+     0,
+     4
+    ]
+   },
+   "explanation": "Qonunning 2-bobidagi ketma-ketlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1151,
+   "type": "ordering",
+   "stem": "Saylov jarayoni bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Saylov kampaniyasi boshlanganligi e’lon qilinadi",
+     "Nomzodlar ro‘yxatga olinadi",
+     "Nomzod ko‘rsatish boshlanadi",
+     "Hududiy va okrug komissiyalari tuziladi",
+     "Ovoz berish o‘tkaziladi",
+     "MSK yakunlarni e’lon qiladi",
+     "Saylovoldi tashviqoti o‘tkaziladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     3,
+     2,
+     1,
+     6,
+     4,
+     5
+    ]
+   },
+   "explanation": "Kodeksdagi umumiy ketma-ketlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 6,
+   "type": "ordering",
+   "stem": "Sudyalik vakolat muddatlarini to‘g‘ri ketma-ketlikda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Navbatdagi muddat — 10 yil",
+     "Undan keyingi davr — muddatsiz",
+     "Birinchi marta — 5 yil"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "71-moddadagi uch bosqich.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2140,
+   "type": "ordering",
+   "stem": "Sud muhokamasi bosqichlarini Konstitutsiyaviy qonunda belgilangan ketma-ketlikda joylashtiring (60–66-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Taraflarning tushuntirishlari va ularga savollar berish",
+     "Ish hujjatlari va boshqa yozma materiallarni tekshirish",
+     "Ma'ruzachi sudyaning ma'ruzasi",
+     "Guvohlarni eshitish",
+     "Konstitutsiyaviy sudning qaror qabul qilish uchun maslahatxonaga kirishi",
+     "Ishning mohiyati bo‘yicha muhokamani tamomlash",
+     "Sud muzokaralari"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     0,
+     1,
+     3,
+     5,
+     6,
+     4
+    ]
+   },
+   "explanation": "60-modda ma'ruza va tushuntirishlarni, 61-modda hujjatlarni tekshirishni, 62-modda guvohlarni eshitishni, 63-modda muhokamani tamomlashni, 64-modda sud muzokaralarini, 66-modda esa maslahatxonaga kirishni belgilaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 36,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2196,
+   "type": "ordering",
+   "stem": "Konstitutsiyaviy sud qarorining tarkibiy qismlarini qonunda belgilangan ketma-ketlikda joylashtiring (70-modda).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Xulosa qismi",
+     "Kirish qismi",
+     "Tavsif qismi",
+     "Asoslantiruvchi qism"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "70-moddaning birinchi qismi qarorni kirish, tavsif, asoslantiruvchi va xulosa qismlaridan iborat deb belgilaydi; qarorning kuchga kirish va ijro tartibi aynan xulosa qismida ko‘rsatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 36,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1824,
+   "type": "ordering",
+   "stem": "Senat tomonidan rad etilgan qonun bo‘yicha tartib-taomilni ketma-ketlikda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Rad etilgan qonun Qonunchilik palatasiga qaytariladi",
+     "Kelishuv komissiyasi kelishmovchiliklarni bartaraf etish bo‘yicha xulosa qabul qiladi",
+     "Palata xulosani o‘n kun ichida ko‘rib chiqadi va qaror qabul qiladi",
+     "Senat qonunni rad etish to‘g‘risida qaror qabul qiladi",
+     "Palatalar tenglik asosida kelishuv komissiyasini tuzishi mumkin",
+     "Uchdan ikki ko‘pchilik ovoz bilan ma'qullangan qonun Prezidentga yuboriladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     0,
+     4,
+     1,
+     2,
+     5
+    ]
+   },
+   "explanation": "29, 30 va 31-moddalar: rad etish — qaytarish — kelishuv komissiyasi — xulosa — o‘n kunlik muddat — uchdan ikki ovoz.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2164,
+   "type": "ordering",
+   "stem": "Qonun loyihasining Qonunchilik palatasidagi yo‘lini to‘g‘ri ketma-ketlikda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Mas'ul qo‘mita loyihani dastlabki tarzda ko‘rib chiqadi va xulosa beradi",
+     "Loyiha palata majlisining kun tartibiga kiritiladi va o‘qishlarda ko‘riladi",
+     "Kengash loyihani dastlabki tarzda ko‘rib chiqadigan mas'ul qo‘mitani belgilaydi",
+     "Qabul qilingan qonun o‘n kundan kechiktirmay Senatga yuboriladi",
+     "Qonunchilik tashabbusi huquqi sub'yekti loyihani Qonunchilik palatasiga kiritadi"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "27, 28 va 29-moddalar: kiritish — mas'ul qo‘mita — dastlabki ko‘rib chiqish — o‘qishlar — Senat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1245,
+   "type": "ordering",
+   "stem": "Qonunning Senatdagi yo‘lini to‘g‘ri ketma-ketlikda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Prezident qonunni oltmish kun ichida imzolaydi va e'lon qiladi",
+     "Senat Raisi qonunni dastlabki tarzda ko‘rib chiqadigan mas'ul qo‘mitani belgilaydi",
+     "Qonunchilik palatasi qabul qilgan qonun Senatga kelib tushadi",
+     "Senat qonunni muhokama qiladi va uni ma'qullash to‘g‘risida qaror qabul qiladi",
+     "Mas'ul qo‘mita qonun yuzasidan xulosa qabul qiladi",
+     "Ma'qullangan qonun o‘n kun ichida Prezidentga yuboriladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     1,
+     4,
+     3,
+     5,
+     0
+    ]
+   },
+   "explanation": "23 va 27-moddalar: kelib tushish — mas'ul qo‘mita — xulosa — ma'qullash — o‘n kun — oltmish kun.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2096,
+   "type": "ordering",
+   "stem": "Senatning shakllanishi va ish boshlashini to‘g‘ri ketma-ketlikda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Markaziy saylov komissiyasi tarkib topganidan keyin bir oydan kechiktirmay birinchi majlisni chaqiradi",
+     "Markaziy saylov komissiyasining Raisi birinchi majlisni ochadi va unda raislik qiladi",
+     "Prezidentning taqdimiga binoan Senat Raisi yashirin ovoz berish orqali saylanadi",
+     "Mahalliy vakillik organlari deputatlarining qo‘shma majlislarida senatorlar yashirin ovoz berish yo‘li bilan saylanadi",
+     "Prezident to‘qqiz nafar senatorni tayinlaydi"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     4,
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "2, 10 va 13-moddalar: saylash — tayinlash — majlisni chaqirish — majlisni ochish — Raisni saylash.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1746,
+   "type": "ordering",
+   "stem": "5-moddadagi ta'minot normalarini Qonun matnidagi ketma-ketlikda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Prezidentga Toshkent shahrida va Toshkent viloyatida qarorgohlar berilishi",
+     "Eks-Prezidentga ikkita haydovchisi bo‘lgan avtomobil birkitib qo‘yilishi",
+     "Prezidentning barcha aloqa turlari bilan ta'minlanishi",
+     "Prezidentga va u bilan birga yashayotgan oila a'zolariga bepul tibbiy xizmat ko‘rsatilishi",
+     "Prezidentga maxsus maqsaddagi avtotransport, samolyot va vertolyot berilishi",
+     "Tibbiy va sanatoriy-kurort imtiyozlarining umrbod saqlanib qolishi",
+     "Eks-Prezidentning aloqa turlaridan O‘zbekiston Respublikasi hududida bepul foydalanish huquqi",
+     "Eks-Prezidentga xizmat kvartirasi va Toshkent viloyatidagi qarorgohning mulk qilib berilishi"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     2,
+     4,
+     3,
+     7,
+     6,
+     1,
+     5
+    ]
+   },
+   "explanation": "5-modda sakkizta qismdan iborat: dastlabki to‘rttasi amaldagi Prezidentga, keyingi to‘rttasi eks-Prezidentga tegishli bo‘lib, ikkala blokda ham tartib bir xil — uy-joy, aloqa, transport, tibbiyot.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 39,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2470,
+   "type": "ordering",
+   "stem": "4-moddada kafolatlar qanday ketma-ketlikda bayon etilgan? Qonun matnidagi tartibni tiklang.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Prezidentning qonuniy faoliyatiga to‘sqinlik qilinishi va sha'niga putur yetkazilishining taqiqlanishi",
+     "Prezidentning mehnatiga haq to‘lash",
+     "Eks-Prezident hayoti va sog‘lig‘ining majburiy davlat sug‘urtasi",
+     "Yillik haq to‘lanadigan ta'til",
+     "Eks-Prezidentning umrbod Senat a'zosi lavozimini egallashi",
+     "Qonunchilikda boshqa kafolatlarning nazarda tutilishi mumkinligi",
+     "Eks-Prezidentning umrbod oylik pul ta'minoti",
+     "Eks-Prezident bevasining boquvchisini yo‘qotganlik pensiyasi"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     1,
+     3,
+     4,
+     6,
+     2,
+     7,
+     5
+    ]
+   },
+   "explanation": "4-modda sakkizta qismdan iborat bo‘lib, avval amaldagi Prezidentga oid uchta norma, so‘ngra eks-Prezidentga oid to‘rtta norma, oxirida esa umumiy blanket qoida keladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 39,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 443,
+   "type": "ordering",
+   "stem": "Sudyaning vakolatlari muddati tugaganidan keyin uni yangi muddatga tayinlash bosqichlarini qonunda belgilangan ketma-ketlikda joylashtiring (24¹-modda).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Sudyalar oliy malaka hay'ati sudyani yangi muddatga tayinlash mumkinligi haqida Kengashga xulosa taqdim etadi",
+     "Kengash nomzod bo‘yicha jamoatchilik fikrini o‘zi tasdiqlagan tartibga ko‘ra o‘rganadi",
+     "Kengash vakolat muddati tugaganidan keyin uch oy ichida nomzodning munosibligi haqidagi masalani ko‘rib chiqadi",
+     "Sudya vakolatlari muddati tugashiga kamida olti oy qolganda arizani va zarur hujjatlarni tegishli sudyalarning malaka hay'atiga beradi",
+     "Nomzod lavozim talablariga javob bermasa, Kengash uni quyi turuvchi sudyalik lavozimiga ko‘rib chiqish masalasini kun tartibiga kiritishga haqli"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     0,
+     1,
+     2,
+     4
+    ]
+   },
+   "explanation": "24¹-moddaning birinchi, uchinchi, to‘rtinchi, beshinchi va oltinchi qismlari aynan shu ketma-ketlikni belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 40,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1078,
+   "type": "ordering",
+   "stem": "Qonunda belgilangan muddatlarni eng qisqasidan eng uzunigacha bo‘lgan tartibda joylashtiring (18, 24 va 24¹-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Nomunosiblik tufayli rad etilgan nomzodning takroriy tanlovda ishtirok etishi uchun kutish muddati",
+     "Sudya ushlab turilganda Kengashga xabar berish muddati",
+     "Yangi vakolat muddatiga ariza berish uchun belgilangan oldindan davr",
+     "Huquqni muhofaza qiluvchi organlarning xulosa taqdim etish muddati",
+     "Kengash a'zosining vakolatlari muddati",
+     "Vakolat muddati tugagan sudyaning munosibligi masalasini ko‘rib chiqish muddati"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     3,
+     5,
+     2,
+     0,
+     4
+    ]
+   },
+   "explanation": "Muddatlar zanjiri: uch soat (18-modda) — bir oy (18-modda) — uch oy (24¹-modda) — olti oy (24¹-modda) — bir yil (24-modda) — besh yil (27-modda).",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 40,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1774,
+   "type": "ordering",
+   "stem": "Qoraqalpog‘iston Respublikasida tumanni tuzish tartibidagi bosqichlarni qonunda belgilangan ketma-ketlikda joylashtiring (19-modda).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Qoraqalpog‘iston Respublikasi Vazirlar Kengashi taklifni va unga ilova hujjatlarni Jo‘qorg‘i Kengesga taqdim etadi",
+     "Jo‘qorg‘i Kenges rozilik qarorlari kelib tushgandan keyin o‘n kun ichida tumanni tuzish to‘g‘risida qaror qabul qiladi",
+     "Jo‘qorg‘i Kenges raisi o‘n kun ichida masalani Prezidium qaroriga muvofiq Oliy Majlis palatalariga yuboradi",
+     "Oliy Majlis palatalari o‘ttiz kun ichida masalani ko‘rib chiqadi",
+     "Oliy Majlis palatalari tumanni tuzishga rozilik berish to‘g‘risida qarorlar qabul qiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     2,
+     3,
+     4,
+     1
+    ]
+   },
+   "explanation": "19-modda muddatlar zanjirini o‘n kun — o‘ttiz kun — o‘n kun tarzida belgilaydi; yakuniy qarorni Jo‘qorg‘i Kenges chiqaradi, ammo Oliy Majlis roziligisiz bu mumkin emas.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 41,
+   "pool": "practice",
+   "doc": "“O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risida”gi NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2271,
+   "type": "ordering",
+   "stem": "Viloyat tumanini tuzish tartibidagi bosqichlarni qonunda belgilangan ketma-ketlikda joylashtiring (18-modda).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Vazirlar Mahkamasi iltimosnomani kelib tushganidan keyin o‘ttiz kun ichida ko‘rib chiqadi va uni ma'qullaydi yoki rad etadi",
+     "Viloyat hokimi asoslantirilgan iltimosnomani va unga ilova hujjatlarni Vazirlar Mahkamasiga taqdim etadi",
+     "Oliy Majlis tumanni tuzish to‘g‘risida qaror qabul qiladi",
+     "Ma'qullangan taqdirda Vazirlar Mahkamasi o‘n kun ichida taklifni hamda Qonunchilik palatasi va Senat qarorlari loyihalarini tayyorlaydi",
+     "Taklif va boshqa hujjatlar Oliy Majlisga ko‘rib chiqish uchun kiritiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     0,
+     3,
+     4,
+     2
+    ]
+   },
+   "explanation": "18-moddaning ikkinchi qismi hujjatlar to‘plamini, uchinchi qismi o‘ttiz kunlik, to‘rtinchi qismi esa o‘n kunlik muddatni belgilaydi; yakuniy qaror har doim Oliy Majlisga tegishli.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 41,
+   "pool": "practice",
+   "doc": "“O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risida”gi NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 916,
+   "type": "ordering",
+   "stem": "Sudning hal qiluv qarori tarkibiy qismlarini qonunda belgilangan ketma-ketlikda joylashtiring (158-modda).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Xulosa qismi",
+     "Asoslantiruvchi qism",
+     "Bayon qismi",
+     "Kirish qismi"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "158-moddaning birinchi qismi hal qiluv qarorini kirish, bayon, asoslantiruvchi va xulosa qismlaridan iborat deb belgilaydi; sud xarajatlarini taqsimlash va shikoyat qilish tartibi aynan xulosa qismida ko‘rsatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2312,
+   "type": "ordering",
+   "stem": "Birinchi instansiya sudida ish yuritish bosqichlarini Kodeksda belgilangan ketma-ketlikda joylashtiring (132–159-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Arizani ish yuritishga qabul qilish va ish qo‘zg‘atish",
+     "Sud muzokaralari",
+     "Dastlabki eshituvni o‘tkazish",
+     "Sud hujjatini qabul qilish uchun alohida xonaga (maslahatxonaga) kirish",
+     "Sud majlisida dalillarni tekshirish",
+     "Ishni sud muhokamasiga tayyorlash to‘g‘risida ajrim chiqarish",
+     "Hal qiluv qarorining xulosa qismini o‘qib eshittirish"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     5,
+     2,
+     4,
+     1,
+     3,
+     6
+    ]
+   },
+   "explanation": "Ketma-ketlik 132-modda (qabul qilish), 139-modda (tayyorlash ajrimi), 140¹-modda (dastlabki eshituv), 146-modda (dalillarni tekshirish), 151-modda (muzokaralar), 153-modda (maslahatxona) va 159-modda (o‘qib eshittirish) bilan belgilangan.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 300,
+   "type": "ordering",
+   "stem": "Ariza bo‘yicha ma'muriy ish yuritishning bosqichlarini to‘g‘ri ketma-ketlikda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Zarur bo‘lsa, arizachiga xatolarni tuzatish uchun kamida besh ish kunlik muddat beriladi va ish yuritish muddati to‘xtatib turiladi (45-modda)",
+     "Ma'muriy organ o‘ttiz ish kunidan kechiktirmay ma'muriy ishni ko‘rib chiqadi va ma'muriy hujjatni qabul qiladi (36-modda)",
+     "Ma'muriy hujjat adresat tegishli tarzda xabardor qilingan paytdan e'tiboran kuchga kiradi (55-modda)",
+     "Ariza o‘sha kunning o‘zida ro‘yxatdan o‘tkaziladi va shu paytdan ish yuritish boshlangan hisoblanadi (43 va 41-moddalar)",
+     "Manfaatdor shaxs ma'muriy organga ariza beradi (41-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "Zanjir 41-moddadan boshlanib 55-modda bilan yakunlanadi. Diqqat: ish yuritish arizani berish emas, uni ro‘yxatdan o‘tkazish paytidan boshlangan hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2879,
+   "type": "ordering",
+   "stem": "Ma'muriy shikoyat yo‘lining bosqichlarini to‘g‘ri ketma-ketlikda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Shikoyatni olgan ma'muriy organ uni uch ish kuni ichida ma'muriy ish bilan birga yuqori turuvchi organga yuboradi (63-modda)",
+     "Yuqori turuvchi ma'muriy organ shikoyat bo‘yicha o‘ttiz ish kuni ichida qaror qabul qiladi (67-modda)",
+     "Shikoyat ro‘yxatdan o‘tkazilgan paytdan ma'muriy hujjatning amal qilishi va ijro etilishi to‘xtatib turiladi (70-modda)",
+     "Manfaatdor shaxs ma'muriy hujjat to‘g‘risida xabardor qilingan paytdan o‘ttiz kundan kechiktirmay ma'muriy shikoyat beradi (64-modda)",
+     "Qarordan norozi manfaatdor shaxs o‘ttiz kalendar kun ichida sud tartibida shikoyat qiladi (69-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     0,
+     2,
+     1,
+     4
+    ]
+   },
+   "explanation": "Uchta «o‘ttiz» bir zanjirda uchraydi, ammo birliklari har xil: shikoyat berish — oddiy kunlar, ko‘rib chiqish — ish kunlari, sudga murojaat — kalendar kunlar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 550,
+   "type": "ordering",
+   "stem": "Yozma so‘rov bo‘yicha ish yuritishning qonunda belgilangan bosqichlarini ketma-ketlikda joylashtiring (5 va 6-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Yozma so‘rovda ism, otasining ismi, familiya, manzil va so‘ralayotgan axborotning nomi ko‘rsatiladi",
+     "Axborot olishga doir so‘rov og‘zaki, yozma yoki elektron shaklda ifodalanadi",
+     "So‘rov olingan sanadan boshlab o‘n besh kundan kechiktirmay javob qaytariladi",
+     "Yozma so‘rov, shu jumladan elektron hujjat tarzidagisi ham ro‘yxatdan o‘tkaziladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "5-modda murojaat huquqini, 6-modda esa shakl, rekvizit, ro‘yxatga olish va muddat ketma-ketligini belgilaydi; ro‘yxatdan o‘tkazish javob muddatining boshlanishiga ta'sir qilmaydi — muddat so‘rov olingan sanadan hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2558,
+   "type": "ordering",
+   "stem": "Axborot olish huquqi buzilganda yuzaga keladigan bosqichlarni qonunda belgilangan mantiqiy ketma-ketlikda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Har kim axborot olishni so‘rab bevosita o‘zi yoki qonuniy vakili orqali murojaat etadi (5-modda)",
+     "So‘rov ro‘yxatdan o‘tkaziladi va belgilangan muddatda ko‘rib chiqiladi (6-modda)",
+     "Organ davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirga tayanmagan holda axborotni bermaydi (9-modda)",
+     "Axborot olish huquqining buzilishida aybdor shaxslar qonunchilikka muvofiq javobgarlikka tortiladi (13-modda)",
+     "Murojaat etuvchi organning xatti-harakati yoki harakatsizligi ustidan sudga shikoyat qiladi (12-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     1,
+     2,
+     4,
+     3
+    ]
+   },
+   "explanation": "Qonun himoyaning yagona zanjirini belgilaydi: so‘rov (5-modda) — ko‘rib chiqish (6-modda) — cheklovning asosliligi (9-modda) — sudga shikoyat (12-modda) — javobgarlik (13-modda).",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 44,
+   "pool": "practice",
+   "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 547,
+   "type": "ordering",
+   "stem": "Qonunda belgilangan muddatlarni eng qisqasidan eng uzunigacha bo‘lgan tartibda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Yozma so‘rovga javob — o‘n besh kun (9-modda)",
+     "Kechiktirish to‘g‘risidagi xabar — bir hafta (9-modda)",
+     "Axborotni taqdim etishni kechiktirishning chegarasi — ikki oy (9-modda)",
+     "Og‘zaki so‘rovga javob — imkoniyatga qarab darhol (9-modda)",
+     "Organ so‘ralayotgan axborotga ega emasligi to‘g‘risidagi xabar — besh kun (9-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     4,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Muddatlar zanjiri: darhol → besh kun → bir hafta → o‘n besh kun → ikki oy. Barchasi 9-moddada belgilangan, rad etish xabarining besh kunlik muddati esa 10-moddada.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 45,
+   "pool": "practice",
+   "doc": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2945,
+   "type": "ordering",
+   "stem": "Yozma so‘rov bo‘yicha ish yuritish bosqichlarini qonunda nazarda tutilgan ketma-ketlikda joylashtiring (9 va 10-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Axborotni belgilangan muddatda berish imkoni bo‘lmasa, kechiktirilganligi to‘g‘risida xabar yuboriladi",
+     "Rad etish ustidan sudga shikoyat qilinadi",
+     "Murojaat etuvchi bevosita yoki vakili orqali yozma so‘rov bilan murojaat qiladi",
+     "So‘rov belgilangan tartibda ro‘yxatdan o‘tkaziladi",
+     "Axborot taqdim etiladi yoki asos bo‘lganda berish rad etilib, xabarda rad etish sababi ko‘rsatiladi",
+     "Organ so‘rovni ko‘rib chiqadi va so‘ralayotgan axborotga ega yoki ega emasligini aniqlaydi"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     3,
+     5,
+     0,
+     4,
+     1
+    ]
+   },
+   "explanation": "Ketma-ketlik 9-moddaning birinchi, ikkinchi, oltinchi va to‘qqizinchi qismlari hamda 10-modda mantiqidan kelib chiqadi; sudga shikoyat qilish imkoniyati 7-moddaning oxirgi qismida nazarda tutilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 45,
+   "pool": "practice",
+   "doc": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 816,
+   "type": "ordering",
+   "stem": "Ommaviy axborot vositasini tashkil etishdan tahririyat faoliyatini boshlashigacha bo‘lgan bosqichlarni to‘g‘ri ketma-ketlikda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Ommaviy axborot vositasini davlat ro‘yxatidan o‘tkazish va guvohnoma berish (19 va 23-moddalar)",
+     "Tahririyatning o‘z faoliyatini boshlashi (15-modda)",
+     "Tahririyat ustavini (nizomini) muassis tomonidan tasdiqlash (11 va 14-moddalar)",
+     "Arizani ro‘yxatdan o‘tkazuvchi organ tomonidan o‘n kunlik muddatda ko‘rib chiqish (19-modda)",
+     "Ro‘yxatdan o‘tkazish to‘g‘risidagi arizani ta'sis hujjatlari bilan taqdim etish (20-modda)",
+     "Muassislar o‘rtasida ta'sis shartnomasini tuzish (10-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     5,
+     2,
+     4,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "15-moddaning beshinchi qismi kalit: tahririyat faoliyatni faqat ommaviy axborot vositasi davlat ro‘yxatidan o‘tkazilganidan keyin boshlashi mumkin.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1000,
+   "type": "ordering",
+   "stem": "Ommaviy axborot vositasi chiqarilishini to‘xtatib turishdan uni tugatishgacha bo‘lgan bosqichlarni to‘g‘ri ketma-ketlikda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Buzilishning bir oy ichida bartaraf etilmasligi (24-modda)",
+     "Sud qarori bajarilmaganda chiqarilishni tugatish to‘g‘risidagi sud qarori (24-modda)",
+     "Ro‘yxatdan o‘tkazuvchi organning sudga arizasi (24-modda)",
+     "Ro‘yxatdan o‘tkazuvchi organning tahririyatga nisbatan yozma ogohlantirishi (24-modda)",
+     "Sudning chiqarilishni to‘xtatib turish to‘g‘risidagi qarori (24-modda)",
+     "Takroriy yozma ogohlantirish berilishi (24-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     5,
+     0,
+     2,
+     4,
+     1
+    ]
+   },
+   "explanation": "24-modda butun zanjirni bir moddada jamlaydi: ogohlantirish — takroriy ogohlantirish — bir oy — sud arizasi — to‘xtatib turish — tugatish. Tugatish guvohnomaning amal qilishi tugatilishiga olib keladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 194,
+   "type": "ordering",
+   "stem": "Jamoatchilik muhokamasini tashkil etish va o‘tkazish bosqichlarini qonunda belgilangan ketma-ketlikda joylashtiring (9 va 17-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Nazorat natijalariga ko‘ra bayonnoma, xulosa yoki ma'lumotnoma shaklida yakuniy hujjat tayyorlanadi",
+     "Tashkilotchi muhokamaga kiritilayotgan masalalar, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e'lon qiladi",
+     "Muhokama ommaviy va ochiq tarzda o‘tkaziladi, unda turli ijtimoiy guruhlar vakillari ishtirok etadi",
+     "Ishtirokchilar kiritilgan masalalar yuzasidan o‘z fikrini erkin bildiradi va takliflar kiritadi",
+     "Tashkilotchi o‘z ixtiyoridagi tegishli materiallardan barcha ishtirokchilar erkin foydalanishini ta'minlaydi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     4,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "9-moddaning beshinchi qismi tayyorgarlik bosqichini (oldindan e'lon qilish va materiallardan foydalanishni ta'minlash), to‘rtinchi qismi muhokamaning o‘zini, 17-moddaning birinchi qismi esa yakuniy hujjatni rasmiylashtirishni belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2623,
+   "type": "ordering",
+   "stem": "Yakuniy hujjatning yo‘lini qonunda belgilangan ketma-ketlikda joylashtiring (15, 16 va 17-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Davlat organi yakuniy hujjatni kelib tushgan kundan e'tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqadi",
+     "Yakuniy hujjat ko‘rib chiqish uchun tegishli davlat organiga yuboriladi",
+     "Yakuniy hujjatda bayon etilgan tavsiya va takliflar yuzasidan qonuniy qarorlar qabul qilinadi",
+     "Natijalarga ko‘ra bayonnoma, xulosa yoki ma'lumotnoma shaklida yakuniy hujjat tayyorlanadi",
+     "Jamoatchilik nazorati o‘tkaziladi va uning natijalari umumlashtiriladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "15-moddaning birinchi qismi takliflar va tavsiyalarni tayyorlab yuborish huquqini, 17-moddaning birinchi, uchinchi va to‘rtinchi qismlari esa yakuniy hujjatni rasmiylashtirish, ko‘rib chiqish muddati hamda qonuniy qaror qabul qilish bosqichlarini belgilaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1231,
+   "type": "ordering",
+   "stem": "Quyidagi masalalarni ular tartibga solingan moddalarning Qonundagi joylashuv tartibi bo‘yicha to‘g‘ri ketma-ketlikka keltiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Davlat tilini o‘rganish shart-sharoiti va bepul o‘qitish (4-modda)",
+     "Sudlov ishlarini yuritish tili (11-modda)",
+     "Qonun hujjatlarining qabul qilinishi va e'lon etilishi tili (8-modda)",
+     "Ism, ota ismi va familiyani yozish huquqi (15-modda)",
+     "Tilga mensimay qarashning taqiqlanishi va javobgarlik (24-modda)",
+     "Davlat tili o‘zbek tili ekanligi (1-modda)",
+     "Muhrlar, tamg‘alar va ish qog‘ozlari matnlari (19-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     5,
+     0,
+     2,
+     1,
+     3,
+     6,
+     4
+    ]
+   },
+   "explanation": "Qonunning mantiqiy izchilligi: maqom — ta'lim — rasmiy hujjatlar — sud — shaxs huquqlari — yozuvlar — javobgarlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2118,
+   "type": "ordering",
+   "stem": "Axborot, yozuvlar va nomlarga oid moddalarni Qonundagi joylashuv tartibi bo‘yicha to‘g‘ri ketma-ketlikka keltiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Xalqaro shartnoma matnlari (23-modda)",
+     "Noshirlik faoliyati (17-modda)",
+     "Mahsulot yorliqlari, yo‘riqnomalari va etiketkalari (21-modda)",
+     "Geografik ob'yektlarning nomlari (22-modda)",
+     "Lavhalar, e'lonlar va narxnomalar (20-modda)",
+     "Pochta-telegraf jo‘natmalari (18-modda)",
+     "Televideniye va radio eshittirishlari (16-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     6,
+     1,
+     5,
+     4,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "16–23-moddalar ommaviy muhitni ketma-ket qamrab oladi: eshittirish, nashr, aloqa, ko‘cha yozuvlari, mahsulot, toponimika va xalqaro hujjatlar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2821,
+   "type": "ordering",
+   "stem": "Ijtimoiy himoyaga muhtoj bolani joylashtirish bo‘yicha qonunda belgilangan ustuvorlik ketma-ketligini tiklang.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Bolani muqobil shaklda — vasiylik, homiylik, farzandlikka olish yoki patronat orqali joylashtirish",
+     "G‘amxo‘rlikni bu vazifani bajarishga qodir bo‘lgan qarindoshlariga topshirish",
+     "Ixtisoslashtirilgan muassasaga joylashtirish — oxirgi chora sifatida",
+     "Bolaning oilada bo‘lishiga to‘sqinlik qiluvchi sharoitlarni bartaraf etish",
+     "Oiladan ajratilgan bolani oilasiga tezroq qaytarish"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     4,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "24-moddaning birinchi, uchinchi, to‘rtinchi va oltinchi qismlari shu ustuvorlikni belgilaydi: avval oila, keyin qarindoshlar, so‘ngra muqobil shakllar, eng oxirida esa ixtisoslashtirilgan muassasa.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2895,
+   "type": "ordering",
+   "stem": "Quyidagi yosh chegaralarini o‘sish tartibida joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "O‘n sakkiz yosh — voyaga yetish va bolalik davrining tugashi (3-modda)",
+     "O‘n olti yosh — ishga qabul qilishning umumiy chegarasi (20-modda)",
+     "O‘n besh yosh — ota-onaning yozma roziligi bilan yengil ishga qabul qilish (20-modda)",
+     "O‘n to‘rt yosh — vasiylik tugab, homiylik belgilanadigan chegara (3-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "To‘rtta yosh chegarasi 3 va 20-moddalarda belgilangan; o‘n to‘rt yosh bir vaqtning o‘zida tibbiy aralashuvga rozilik berish chegarasi hamdir (22-modda).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 386,
+   "type": "ordering",
+   "stem": "Qonunning dastlabki beshta moddasi mavzularini hujjatdagi ketma-ketlikda joylashtiring (1–5-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Davlat chegarasi va hududining daxlsizligi hamda bo‘linmasligi (4-modda)",
+     "To‘la davlat hokimiyati va tuzilishni mustaqil belgilash (3-modda)",
+     "Konstitutsiya va qonunlar ustunligi, hokimiyatning bo‘linishi (5-modda)",
+     "Mustaqil, demokratik davlat maqomi (1-modda)",
+     "Xalq suvereniteti va hokimiyatni amalga oshirish shakllari (2-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     4,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Qonunning mantig‘i davlat maqomidan xalq suverenitetiga, undan hokimiyat hajmiga, hudud daxlsizligiga va nihoyat qonun ustunligiga o‘tadi — shu ketma-ketlik 1–5-moddalarda saqlangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2707,
+   "type": "ordering",
+   "stem": "Qonundagi iqtisodiy va tashqi siyosiy blok moddalarining mavzularini hujjatdagi ketma-ketlikda joylashtiring (9–14-moddalar).",
+   "context": null,
+   "payload": {
+    "items": [
+     "Mulkni tasarruf etish va Ittifoq korxonalarini o‘zgartirish tartibi (9-modda)",
+     "Mustaqil moliya va kredit siyosati, soliqlarning byudjetlarga tushishi (12-modda)",
+     "Oltin, qimmatbaho metall va toshlar ustidan mustaqil faoliyat va nazorat (10-modda)",
+     "Xalqaro iqtisodiy munosabatlarning mustaqil sub'yekti sifatidagi vakolatlar (14-modda)",
+     "Milliy valyutani joriy etish va emissiya hajmlarini belgilash (11-modda)",
+     "Chet davlatlar bilan diplomatik, konsullik va savdo aloqalari (13-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     2,
+     4,
+     1,
+     5,
+     3
+    ]
+   },
+   "explanation": "Qonunda iqtisodiy blok mulk masalasidan boshlanib, resurslar, pul, moliya va tashqi aloqalar orqali xalqaro iqtisodiy munosabatlarga o‘tadi; shu mantiq 9–14-moddalar ketma-ketligida saqlangan.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1422,
+   "type": "ordering",
+   "stem": "Tajovuzdan safarbarlikkacha bo‘lgan huquqiy zanjirni Qonun mantiqi bo‘yicha to‘g‘ri tartibda joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Umumiy yoki qisman safarbarlik e'lon qilinadi (8 va 20-moddalar)",
+     "Konstitutsiyada belgilangan tartibda Prezident urush holatini e'lon qiladi (8 va 18-moddalar)",
+     "O‘zbekiston Respublikasiga hujum qilinadi yoki mudofaa shartnomasi majburiyatlarini bajarish zaruriyati tug‘iladi (18-modda)",
+     "Urush holati e'lon qilingan vaqtdan e'tiboran urush davri boshlanadi (19-modda)",
+     "Urush davri sharoitida Oliy bosh qo‘mondon tomonidan vakolatli organ tuzilishi mumkin (19-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     1,
+     3,
+     0,
+     4
+    ]
+   },
+   "explanation": "18-modda asosni, 8-modda e'lon qilish vakolatini, 19-modda urush davrining boshlanishini, 20-modda safarbarlikni, 19-moddaning ikkinchi qismi esa vakolatli organ tuzilishini belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2986,
+   "type": "ordering",
+   "stem": "Qurolli Kuchlarga rahbarlik pog‘onalarini eng yuqoridan quyiga qarab joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Mudofaa vaziri: urush davrida Oliy bosh qo‘mondon o‘rinbosari (7-modda)",
+     "Harbiy okrug qo‘shinlarining qo‘mondonligi: operatsion yo‘nalishdagi harakatlar (12 va 18-moddalar)",
+     "Harbiy tuzilmalari bo‘lgan vazirlik va idoralar rahbarlari: kundalik faoliyatga rahbarlik (7-modda)",
+     "Bosh shtab boshlig‘i: Qurolli Kuchlarga tezkor rahbarlik (7-modda)",
+     "Prezident — Qurolli Kuchlar Oliy bosh qo‘mondoni: mudofaa va Qurolli Kuchlarga umumiy rahbarlik (7-modda)"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "7-modda uch pog‘onani (umumiy, tezkor va kundalik rahbarlik) belgilaydi, 12 va 18-moddalar esa harbiy okrug qo‘shinlari qo‘mondonligining o‘rnini ko‘rsatadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1782,
+   "type": "ordering",
+   "stem": "Ilova jadvalidagi o‘g‘il bolalar uchun belgilangan norma chegaralarini kichigidan kattasiga qarab joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "Vagonetkalarda — 405 kg gacha",
+     "Uch va to‘rt g‘ildirakli aravachada — 67 kg gacha",
+     "Ikki g‘ildirakli aravachada — 47 kg gacha",
+     "Qo‘lda — 13 kg gacha",
+     "Bir g‘ildirakli aravachada — 39 kg gacha"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     4,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "Jadval qatorlari aynan shu tartibda joylashgan va normalar ham shu tartibda ortib boradi: 13 — 39 — 47 — 67 — 405 kg gacha.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2141,
+   "type": "ordering",
+   "stem": "Nizom matnida (ilovasiz) belgilangan yuk normalarini kichigidan kattasiga qarab joylashtiring.",
+   "context": null,
+   "payload": {
+    "items": [
+     "6,5 kg — o‘n olti yoshgacha o‘g‘il bolalar, ish vaqtining uchdan bir qismi (5-band)",
+     "2 kg — o‘n olti yoshgacha, ish vaqti faqat qo‘lda ko‘tarishdan iborat (6-band)",
+     "4,1 kg — o‘n olti yoshdan o‘n sakkiz yoshgacha, ish vaqti faqat qo‘lda ko‘tarishdan iborat (4-band)",
+     "3,5 kg — o‘n olti yoshgacha qiz bolalar, ish vaqtining uchdan bir qismi (5-band)"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   "explanation": "Nizom matnining o‘zida to‘rtta raqamli norma bor: 2 kg (6-band), 3,5 kg va 6,5 kg (5-band) hamda 4,1 kg (4-band). Ilovadagi ko‘rsatkichlar bulardan alohida turadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 103,
+   "type": "open",
+   "stem": "«Suverenitet» tushunchasini fanga kiritgan fransiyalik olim kim?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Jan Boden",
+    "accepted": [
+     "jan boden",
+     "boden",
+     "j boden",
+     "j. boden"
+    ]
+   },
+   "explanation": "Jan Boden (1530–1596), fransiyalik huquqshunos.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 4-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 201,
+   "type": "open",
+   "stem": "2023-yilgi yangi tahrirgacha Konstitutsiyaga necha marta o‘zgartirish va qo‘shimcha kiritilgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "16",
+    "accepted": [
+     "16"
+    ]
+   },
+   "explanation": "16 marta; asosan davlat boshqaruvi, Prezident, hukumat va saylov tizimiga oid.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 247,
+   "type": "open",
+   "stem": "Zamonaviy hokimiyatlar bo‘linishi nazariyasining ilk muallifi sifatida e’tirof etilgan angliyalik olim kim?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Jon Lokk",
+    "accepted": [
+     "jon lokk",
+     "lokk",
+     "j lokk",
+     "j. lokk",
+     "jon lok",
+     "lok"
+    ]
+   },
+   "explanation": "Jon Lokk (1632–1704) hokimiyatni qonun chiqaruvchi va ijro etuvchi tarmoqlarga bo‘lgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 5-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 347,
+   "type": "ordering",
+   "stem": "Yuridik javobgarlikka tortish bosqichlarini tartibga soling",
+   "context": null,
+   "payload": {
+    "items": [
+     "Huquqbuzarlik sodir etiladi",
+     "Huquqbuzarlik tarkibi belgilanadi",
+     "Vakolatli organ javobgarlik chorasini qo‘llaydi",
+     "Huquqbuzarlik aniqlanadi va tekshiriladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "explanation": "21–22-dars: javobgarlik faqat huquqbuzarlik tarkibi aniqlangandan keyin qo‘llanadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 394,
+   "type": "open",
+   "stem": "Sud hokimiyatini ilk bor alohida tarmoq sifatida ko‘rsatgan fransiyalik olim kim?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Sharl Lui de Monteskyo",
+    "accepted": [
+     "monteskyo",
+     "sharl monteskyo",
+     "sharl lui de monteskyo",
+     "monteskye",
+     "monteske",
+     "montesquieu"
+    ]
+   },
+   "explanation": "Sharl Lui de Monteskyo (1689–1755) — hokimiyatlar taqsimlanishining tugal ta’limoti muallifi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 5-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 446,
+   "type": "open",
+   "stem": "2023-yil 30-apreldagi referendumda ishtirok etgan fuqarolarning necha foizi ijobiy javob bergan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "90,21",
+    "accepted": [
+     "90.21"
+    ]
+   },
+   "explanation": "90,21 foizi ijobiy javob bergan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 5-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 519,
+   "type": "open",
+   "stem": "O‘zbekiston tashqi siyosatining bosh ustuvor yo‘nalishi qaysi mintaqa?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Markaziy Osiyo",
+    "accepted": [
+     "markaziy osiyo",
+     "markaziy osiyo mintaqasi",
+     "o‘rta osiyo"
+    ]
+   },
+   "explanation": "Tashqi siyosatning bosh ustuvor yo‘nalishi — Markaziy Osiyo.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 7-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 675,
+   "type": "open",
+   "stem": "«Demokratiya» so‘zi qaysi tildan olingan?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Yunon tili (demos + kratos)",
+    "accepted": [
+     "yunon",
+     "yunoncha",
+     "yunon tili",
+     "yunon tilidan",
+     "grekcha"
+    ]
+   },
+   "explanation": "Yunoncha demos — xalq, kratos — hokimiyat; xalq hokimiyati.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 5-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 840,
+   "type": "open",
+   "stem": "Yangi tahrirda asosiy qonun matni qariyb necha foizga yangilandi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "65",
+    "accepted": [
+     "65"
+    ]
+   },
+   "explanation": "Qariyb 65 foizga; moddalar soni 128 tadan 155 taga oshdi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  }
+ ]
+}

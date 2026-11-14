@@ -1,0 +1,290 @@
+{
+ "items": [
+  {
+   "id": 700,
+   "from_batch": "62",
+   "why_rejected": "tekshiruvchi: Javob savol matnidan topiladi: kodeks nomlari o‘ng ustundagi so‘zlar bilan bevosita mos (Mehnat–mehnatga oid, Jinoyat–jinoiy tajovuz, Oila–oilaviy munosabatlar, qolgani Fuqarolik); qonunni bilmasdan yechiladi.",
+   "lockType": false,
+   "original": {
+    "id": 700,
+    "type": "matching",
+    "stem": "Huquq tarmog‘i va u tartibga soladigan munosabatni moslashtiring",
+    "context": null,
+    "payload": {
+     "left": [
+      "Konstitutsiyaviy huquq",
+      "Fuqarolik huquqi",
+      "Jinoyat huquqi",
+      "Mehnat huquqi"
+     ],
+     "right": [
+      "Jinoyat va jazo masalalari",
+      "Mulkiy va shaxsiy nomulkiy munosabatlar",
+      "Davlat qurilishi va inson huquqlari",
+      "Xodim va ish beruvchi munosabatlari"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      1,
+      0,
+      3
+     ]
+    },
+    "explanation": "14-dars: har tarmoq o‘z tartibga solish predmetiga ega.",
+    "source_note": null,
+    "difficulty": 3,
+    "document_id": null,
+    "pool": "practice",
+    "doc": null,
+    "lockType": false
+   },
+   "draft": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 2-moddasi, Mehnat kodeksining 1-moddasi, Jinoyat kodeksining 2-moddasi, Oila kodeksining 1-moddasi) Kodeksni u tartibga soladigan munosabatlar yoki vazifalari bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Fuqarolik kodeksi",
+      "Mehnat kodeksi",
+      "Jinoyat kodeksi",
+      "Oila kodeksi"
+     ],
+     "right": [
+      "Shaxsni, jamiyat va davlat manfaatlarini, mulkni jinoiy tajovuzlardan qo‘riqlash",
+      "Mulk huquqi, shartnoma majburiyatlari va boshqa mulkiy munosabatlar",
+      "Yakka tartibdagi mehnatga oid va ular bilan bevosita bog‘liq munosabatlar",
+      "Oilani mustahkamlash, oilaviy munosabatlarni muhabbat va hurmat asosida qurish"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      2,
+      0,
+      3
+     ]
+    },
+    "explanation": "FK 2-modda: fuqarolik qonunchiligi «mulk huquqi va boshqa ashyoviy huquqlarning … vujudga kelish asoslarini … belgilaydi, shartnoma majburiyatlari va o‘zga majburiyatlarni, shuningdek boshqa mulkiy hamda u bilan bog‘liq shaxsiy nomulkiy munosabatlarni tartibga soladi». MK 1-modda: Kodeks «yakka tartibdagi mehnatga oid munosabatlarni va ular bilan bevosita bog‘liq bo‘lgan ijtimoiy munosabatlarni tartibga soladi». JK 2-modda: vazifa — shaxsni, jamiyat va davlat manfaatlarini, mulkni «jinoiy tajovuzlardan qo‘riqlash». OK 1-modda: vazifa — «oilani mustahkamlash, oilaviy munosabatlarni o‘zaro muhabbat, ishonch va hurmat … asosida qurish».",
+    "source_note": "Fuqarolik kodeksi 2-modda; Mehnat kodeksi 1-modda; Jinoyat kodeksi 2-modda; Oila kodeksi 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 895,
+   "from_batch": "62",
+   "why_rejected": "to'g'ri javob eng uzun (sizish)",
+   "lockType": false,
+   "original": {
+    "id": 895,
+    "type": "single",
+    "stem": "Himoya tomoniga kimlar kiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat advokat; gumon qilinuvchi va ayblanuvchi himoya tomoniga kirmaydi",
+      "Ayblanuvchi, sudlanuvchi, jabrlanuvchi va uning vakili hamda fuqaroviy da’vogar",
+      "Himoyachi, qonuniy vakil, tergovchi va surishtiruvchi hamda guvohlar",
+      "Gumon qilinuvchi, ayblanuvchi, sudlanuvchi, ularning himoyachisi va qonuniy vakili"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "27-§.",
+    "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 27-§",
+    "difficulty": 2,
+    "document_id": null,
+    "pool": "practice",
+    "doc": null,
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 49-moddasi) Ayblanuvchi Bobur ishda advokat bilan bir qatorda akasi Shavkat ham himoyachi sifatida qatnashishini so‘radi. Shavkat advokat emas. Uning himoyachi sifatida ishtirok etishiga qanday asosda yo‘l qo‘yilishi mumkin?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Boburning iltimosnomasi bo‘yicha tergovchining qarori asosida",
+      "Prokurorning yozma ko‘rsatmasi asosida",
+      "Advokatlar palatasi beradigan order asosida",
+      "Hech qanday asosda — himoyachi faqat advokat bo‘ladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: ishda himoyachilar sifatida advokatlar ishtirok etadi; «Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yaqin qarindoshlari yoki qonuniy vakillaridan birining advokat bilan bir qatorda himoyachi sifatida ishtirok etishiga … iltimosnomasi bo‘yicha surishtiruvchining, tergovchining qarori yoki sud ajrimiga binoan yo‘l qo‘yilishi mumkin». Prokuror ko‘rsatmasi asos emas. Order va advokat guvohnomasi faqat advokatning ishtirokiga asos bo‘ladi. «Faqat advokat» degan variant xato, chunki qonun yaqin qarindoshga ham advokat bilan birga ishtirok etishga ruxsat beradi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2872,
+   "from_batch": "67",
+   "why_rejected": "tekshiruvchi: Matn noaniq: 1–3-fikrlar to‘liq gap emas (faqat predmetlar sanalgan), stemda ular «kontrabanda predmeti» ekani aytilmagan; 4-fikr esa harakat, 5-fikr sanksiya — bir xil turdagi fikrlar emas. Faktlar lex.uz bilan to‘g‘ri (JK 246(1): «...diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallarni... — besh yildan o‘n yilgacha ozodlikdan mahrum qilish»), lekin fikrlarni «1) ... kontrabanda predmeti hisoblanadi» shaklida qayta yozish kerak.",
+   "lockType": false,
+   "original": {
+    "id": 2872,
+    "type": "single",
+    "stem": "Kontrabanda nima?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Bojxona chegarasi orqali tovarlarni noqonuniy olib o‘tish",
+      "Soliq to‘lamaslik yoki soliqdan bo‘yin tovlash",
+      "Litsenziyasiz noqonuniy savdo faoliyati",
+      "Qalbaki hujjat tayyorlash va undan foydalanish"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-§.",
+    "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 14-§",
+    "difficulty": 2,
+    "document_id": null,
+    "pool": "practice",
+    "doc": null,
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 246-moddasi) Kontrabanda (246-moddaning birinchi qismi) to‘g‘risidagi quyidagi fikrlardan qaysilari XATO?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) qurol-yarog‘, o‘qotar qurol va o‘q-dorilar",
+      "2) giyohvandlik vositalari va psixotrop moddalar",
+      "3) diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallar",
+      "4) har qanday tovarni deklaratsiyasiz olib o‘tish, tovarning turi va qiymatidan qat’i nazar",
+      "5) birinchi qism uchun sanksiya — uch yildan besh yilgacha ozodlikdan mahrum qilish"
+     ],
+     "options": [
+      "1, 4",
+      "2, 3",
+      "3, 5",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "246-modda 1-qism: kontrabanda — bojxona nazoratini chetlab yoki undan yashirib… «kuchli ta’sir qiluvchi, zaharli… portlovchi moddalar, radioaktiv materiallar, portlatish qurilmalari, qurol-yarog‘, o‘qotar qurolni, o‘q-dorilarni…, shuningdek giyohvandlik vositalarini, psixotrop moddalarni… yoki diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallarni» bojxona chegarasidan o‘tkazish; sanksiya — «besh yildan o‘n yilgacha ozodlikdan mahrum qilish». Demak 1, 2, 3 to‘g‘ri. 4-fikr xato: jinoyat predmeti qonundagi ro‘yxat bilan cheklangan, har qanday tovar emas. 5-fikr xato: sanksiya besh yildan o‘n yilgacha.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 246-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3004,
+   "from_batch": "68",
+   "why_rejected": "tekshiruvchi: 3-fikr Konstitutsiyaning 11-moddasidan emas, darslik nazariyasiga tayanadi va tarixan noaniq: Jon Lokk hokimiyatni qonun chiqaruvchi, ijro etuvchi va federativ (ittifoq) tarmoqlarga bo‘lgan; bilimli talaba 3-fikrni xato deb hisoblasa to‘g‘ri variant qolmaydi — javob faqat 4-fikrni chiqarib tashlash orqali topiladi.",
+   "lockType": false,
+   "original": {
+    "id": 3004,
+    "type": "single",
+    "stem": "Hokimiyatlar bo‘linishi nazariyasining ilk muallifi kim hisoblanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Sharl Monteskyo",
+      "Jan Boden",
+      "Jan-Jak Russo",
+      "Jon Lokk"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-dars: angliyalik olim Jon Lokk (1632–1704) zamonaviy nazariyaning ilk muallifi sifatida e’tirof etiladi; u hokimiyatni qonun chiqaruvchi va ijro etuvchi tarmoqlarga bo‘lgan.",
+    "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 5-dars",
+    "difficulty": 2,
+    "document_id": null,
+    "pool": "practice",
+    "doc": null,
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 11-moddasi) Hokimiyatlar bo‘linishi prinsipi va uning Konstitutsiyada mustahkamlanishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi davlat hokimiyatining tizimi hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi",
+      "2) qonun chiqaruvchi hokimiyatni O‘zbekiston Respublikasi Oliy Majlisi amalga oshiradi",
+      "3) darslikka ko‘ra hokimiyatlar bo‘linishi zamonaviy nazariyasining ilk muallifi Jon Lokk hokimiyatni qonun chiqaruvchi va ijro etuvchi tarmoqlarga bo‘lgan",
+      "4) ijro etuvchi hokimiyatni O‘zbekiston Respublikasi Oliy Majlisi Senati amalga oshiradi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: «O‘zbekiston Respublikasi davlat hokimiyatining tizimi — hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi» (1 to‘g‘ri). 91-moddaga ko‘ra Oliy Majlis qonun chiqaruvchi hokimiyatni amalga oshiradi (2 to‘g‘ri). Darslikka ko‘ra («Davlat va huquq asoslari», 9-sinf, 5-dars) angliyalik olim Jon Lokk zamonaviy nazariyaning ilk muallifi sifatida e’tirof etiladi va u hokimiyatni qonun chiqaruvchi va ijro etuvchi tarmoqlarga bo‘lgan (3 to‘g‘ri). 4 xato: 114-moddaga ko‘ra ijro etuvchi hokimiyatni Senat emas, Vazirlar Mahkamasi amalga oshiradi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 11, 91, 114-moddalar · 01.10.2026 holatiga; «Davlat va huquq asoslari», 9-sinf darsligi, 5-dars",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 194,
+   "from_batch": "70",
+   "why_rejected": "to'g'ri javob eng uzun (sizish)",
+   "lockType": false,
+   "original": {
+    "id": 194,
+    "type": "ordering",
+    "stem": "Jamoatchilik muhokamasini tashkil etish va o‘tkazish bosqichlarini qonunda belgilangan ketma-ketlikda joylashtiring (9 va 17-moddalar).",
+    "context": null,
+    "payload": {
+     "items": [
+      "Nazorat natijalariga ko‘ra bayonnoma, xulosa yoki ma'lumotnoma shaklida yakuniy hujjat tayyorlanadi",
+      "Tashkilotchi muhokamaga kiritilayotgan masalalar, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e'lon qiladi",
+      "Muhokama ommaviy va ochiq tarzda o‘tkaziladi, unda turli ijtimoiy guruhlar vakillari ishtirok etadi",
+      "Ishtirokchilar kiritilgan masalalar yuzasidan o‘z fikrini erkin bildiradi va takliflar kiritadi",
+      "Tashkilotchi o‘z ixtiyoridagi tegishli materiallardan barcha ishtirokchilar erkin foydalanishini ta'minlaydi"
+     ]
+    },
+    "answer": {
+     "order": [
+      1,
+      4,
+      2,
+      3,
+      0
+     ]
+    },
+    "explanation": "9-moddaning beshinchi qismi tayyorgarlik bosqichini (oldindan e'lon qilish va materiallardan foydalanishni ta'minlash), to‘rtinchi qismi muhokamaning o‘zini, 17-moddaning birinchi qismi esa yakuniy hujjatni rasmiylashtirishni belgilaydi.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 47,
+    "pool": "practice",
+    "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "fill_blank",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ___ o‘tkazishi mumkin.",
+    "payload": {
+     "options": [
+      "davlat organlari",
+      "ommaviy axborot vositalari",
+      "prokuratura organlari",
+      "mahalliy hokimliklar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-moddaning ikkinchi qismi: «Jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin». Davlat organlari, jumladan prokuratura va hokimliklar, jamoatchilik nazoratining sub’ekti emas, balki uning ob’ekti hisoblanadi (4-modda), shuning uchun ular jamoatchilik muhokamasining tashkilotchisi sifatida ko‘rsatilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun (O‘RQ-474), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  }
+ ]
+}

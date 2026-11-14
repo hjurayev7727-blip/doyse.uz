@@ -1,0 +1,205 @@
+{
+  "domain": "d3",
+  "variant": 2,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "16 yoshli Laylo kafeda ofitsiant bo‘lib ishlaydi (besh kunlik ish haftasi, o‘quvchi emas). Ish beruvchi uni har kuni 10:00 dan 18:30 gacha, 1 soatlik tushlik tanaffusi bilan (sof 7,5 soat) ishlatmoqda. Qaysi xulosa TO‘G‘RI?",
+      "options": [
+        "Buzilish yo‘q: kunlik 7 soat 30 daqiqalik chegaraga rioya qilingan",
+        "Kunlik chegara buzilgan: bu yoshda kuniga 5 soatdan ortiq ishlatilmaydi",
+        "Buzilish yo‘q: haftalik 40 soatlik normal ish vaqti oshmagan",
+        "Kunlik chegara buzilmagan, lekin haftalik 36 soatlik chegara buzilgan"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "MK 416-moddasiga ko‘ra 16–18 yoshli xodim uchun besh kunlik haftada kunlik ish 7 soat 30 daqiqadan oshmaydi — bu chegara buzilmagan. Ammo 415-moddaga ko‘ra ular uchun haftalik ish vaqti 36 soatdan oshmasligi kerak, Laylo esa 7,5 × 5 = 37,5 soat ishlamoqda. 5 soatlik chegara 15–16 yoshlilarga tegishli, 40 soat esa kattalar normasi.",
+      "source": "Mehnat kodeksi, 415–416-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Voyaga yetmaganlarning ish vaqti"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Maosh oluvchi buxgalter Rustam 21-mart (Navro‘z) kuni ish beruvchining buyrug‘i bilan 8 soat ishladi. Uning kunbay stavkasi 300 000 so‘m; u boshqa dam olish kunini so‘ramadi, jamoa shartnomasida yuqoriroq miqdor yo‘q. Oylik maoshidan tashqari bu kun uchun kamida qancha to‘lanishi shart?",
+      "options": [
+        "300 000 so‘m",
+        "600 000 so‘m",
+        "450 000 so‘m",
+        "Hech narsa — maosh uni qoplaydi"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "MK 208-moddasiga ko‘ra 21-mart ishlanmaydigan bayram kuni. 263-moddaga ko‘ra maosh oluvchi xodimga bunday kundagi ish uchun maoshdan tashqari kunbay stavkaning kamida bir hissasi to‘lanadi — shu tarzda jami ikki hissa ta’minlanadi. 600 000 so‘m kunbay (ishbay) ishlovchilar uchun hisoblash, 450 000 esa tungi ish koeffitsiyenti bilan chalkashtirish.",
+      "source": "Mehnat kodeksi, 208, 263-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Bayram kunidagi ish uchun haq"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "17 yoshli homilador Nigora 20 yoshli Anvar bilan nikohdan o‘tmoqchi. Oila kodeksiga ko‘ra nikoh yoshini kim va ko‘pi bilan qanchaga kamaytirishi mumkin?",
+      "options": [
+        "Sud — ko‘pi bilan bir yilga",
+        "FHDYo organi mudiri — ikki yilgacha",
+        "Tuman (shahar) hokimi — ko‘pi bilan bir yilga",
+        "Vasiylik va homiylik organi — ikki yilgacha"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "OK 15-moddasiga ko‘ra nikoh yoshi erkak va ayol uchun 18 yosh; uzrli sabablar bo‘lganda, alohida hollarda (homiladorlik, bola tug‘ilishi, emansipatsiya) nikoh ro‘yxatga olinadigan joydagi tuman, shahar hokimi uni ko‘pi bilan bir yilga kamaytirishi mumkin. Sud, FHDYo organi yoki vasiylik organi bu vakolatga ega emas.",
+      "source": "Oila kodeksi, 15-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Nikoh yoshi"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Nikohni haqiqiy emas deb topish haqidagi qaysi fikrlar Oila kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Sud haqiqiy emas deb topgan nikoh u tuzilgan vaqtdan boshlab haqiqiy emas hisoblanadi",
+        "Majburlab tuzilgan nikohni vasiylik va homiylik organi FHDYo organida bekor qildiradi",
+        "Soxta nikohni haqiqiy emas deb topishni prokuror talab qilishga haqli",
+        "Nikoh FHDYo organining xulosasi bilan ham haqiqiy emas deb topilishi mumkin",
+        "Bunday nikoh ishtirokchilarining mulkiy munosabatlari faqat Oila kodeksi bilan tartibga solinadi",
+        "Sud qarori kuchga kirgach, 10 kun ichida ko‘chirma FHDYo organiga yuboriladi"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          2,
+          5
+        ]
+      },
+      "explanation": "OK 55-moddasiga ko‘ra nikoh tuzilgan vaqtidan boshlab haqiqiy emas hisoblanadi (A), 54-moddaga ko‘ra soxta nikoh bo‘yicha prokuror talab qila oladi (C), 50-moddaga ko‘ra qaror kuchga kirgach 10 kun ichida ko‘chirma FHDYo organiga yuboriladi (F). Nikoh faqat sud tartibida haqiqiy emas deb topiladi (D xato), majburlab tuzilgan nikoh jabrlanuvchi yoki prokuror arizasi bilan sudda ko‘riladi (B xato), mulkiy munosabatlar esa 56-moddaga ko‘ra Fuqarolik kodeksi bilan tartibga solinadi (E xato).",
+      "source": "Oila kodeksi, 50, 53–56-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Nikohning haqiqiy emasligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Talaba Otabek bog‘da qimmatbaho soat topib, shu kuni ichki ishlar organiga xabar berdi va soatni o‘zida saqladi. Egasi aniqlanmadi va o‘z huquqi haqida arz qilmadi. Otabek soatga qachon mulk huquqini oladi?",
+      "options": [
+        "Xabar qilinganidan bir oy o‘tgach",
+        "Xabar qilinganidan olti oy o‘tgach",
+        "Xabar qilinganidan bir yil o‘tgach",
+        "Hech qachon — ashyo davlatga o‘tadi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "FK 193-moddasiga ko‘ra topilma haqida ichki ishlar organiga xabar qilingan paytdan olti oy mobaynida egasi aniqlanmasa va arz qilmasa, topuvchi mulk huquqini oladi. Ashyo davlat mulkiga faqat topuvchi uni mulk qilib olishdan bosh tortsa o‘tadi.",
+      "source": "Fuqarolik kodeksi, 193-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Topilma"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Budjet kodeksiga ko‘ra navbatdagi yil Davlat budjeti loyihasini tayyorlash bosqichlarini joriy yil ichida ERTAROG‘IDAN KECHROG‘IGA tartiblang.",
+      "statements": [
+        "1) Hisob palatasi VMga qonun loyihasi va fiskal strategiya bo‘yicha xulosa taqdim etadi",
+        "2) birinchi darajali budjet mablag‘larini taqsimlovchilar IMVga budjet so‘rovlarini taqdim etadi",
+        "3) VM qonun loyihasini Oliy Majlis Qonunchilik palatasiga kiritadi",
+        "4) Iqtisodiyot va moliya vazirligi qonun loyihasi va budjetnomani VMga kiritadi",
+        "5) IMV makroiqtisodiy ko‘rsatkichlarning aniqlashtirilgan prognozini ishlab chiqadi"
+      ],
+      "options": [
+        "5, 2, 4, 1, 3",
+        "2, 5, 1, 4, 3",
+        "2, 5, 4, 1, 3",
+        "2, 4, 5, 1, 3"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "BK 92-moddasiga ko‘ra budjet so‘rovlari 1-avgustgacha, aniqlashtirilgan makroiqtisodiy prognoz 15-avgustgacha tayyorlanadi. 97-moddaga ko‘ra IMV loyihani VMga 15-sentabrgacha kiritadi, Hisob palatasi xulosasini 5-oktabrdan kechiktirmay beradi, VM esa loyihani qoida tariqasida 15-oktabrdan kechiktirmay Qonunchilik palatasiga kiritadi: 2 → 5 → 4 → 1 → 3.",
+      "source": "Budjet kodeksi, 92, 97-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 9,
+      "topic": "Budjet jarayoni muddatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "15 yoshli Sevara shifokordan tish operatsiyasi haqida to‘liq ma’lumot oldi va unga rozilik bildirdi, ota-onasi esa qarshi. «Bola huquqlarining kafolatlari to‘g‘risida»gi qonunga ko‘ra qaysi fikr TO‘G‘RI?",
+      "options": [
+        "Rozilikni faqat ota-onasi beradi, chunki Sevara 16 yoshga to‘lmagan",
+        "Rozilik masalasini vasiylik va homiylik organi hal qiladi",
+        "Sevara 18 yoshga to‘lgunga qadar bunday huquqqa ega emas",
+        "Sevara 14 yoshdan katta, shu bois rozilik berish yoki rad etishga haqli"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "Qonunning 22-moddasiga ko‘ra o‘n to‘rt yoshdan katta yoshdagi bola ma’lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy rozilik berish yoki uni rad etish huquqiga ega. 16 va 18 yosh chegaralari qonunda belgilanmagan, vasiylik organi esa bu masalani hal qilmaydi.",
+      "source": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun, 22-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 47,
+      "topic": "Tibbiy aralashuvga rozilik"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 21,
+      "topic": "Farzandlikka olish",
+      "a": {
+        "stem": "Farzandlikka oluvchi va farzandlikka olinuvchi o‘rtasidagi yosh farqi (o‘gay ota-ona va yaqin qarindoshlar bundan mustasno) kamida necha yil bo‘lishi shart?",
+        "kind": "number",
+        "accepted": [
+          "15",
+          "o‘n besh"
+        ],
+        "show": "15 yil",
+        "explanation": "OK 152-moddasining oxirgi qismiga ko‘ra yosh farqi o‘n besh yoshdan kam bo‘lmasligi shart; o‘gay ota-ona yoki yaqin qarindoshlar farzandlikka olganda bu talab qo‘llanilmaydi.",
+        "source": "Oila kodeksi, 152-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Farzandlikka olingan bola necha yoshga to‘lgach farzandlikka olishni sud tartibida bekor qilishni o‘zi talab qilishga haqli?",
+        "kind": "number",
+        "accepted": [
+          "16",
+          "o‘n olti"
+        ],
+        "show": "16 yosh",
+        "explanation": "OK 170-moddasiga ko‘ra ota-ona, prokuror, vasiylik va homiylik organlari, bolalar masalalari bo‘yicha komissiyalar hamda o‘n olti yoshga to‘lgan farzandlikka olingan bola bekor qilishni talab qila oladi.",
+        "source": "Oila kodeksi, 170-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 26,
+      "topic": "Jismoniy shaxslardan olinadigan daromad solig‘i",
+      "a": {
+        "stem": "O‘zbekiston soliq rezidenti bo‘lgan jismoniy shaxs 2026-yilda 40 000 000 so‘m dividend oldi. Bu daromaddan necha so‘m soliq ushlanadi?",
+        "kind": "number",
+        "accepted": [
+          "2000000",
+          "2 000 000",
+          "2 mln"
+        ],
+        "show": "2 000 000 so‘m",
+        "explanation": "SK 381-moddasining ikkinchi qismiga ko‘ra dividend va foizlar tarzidagi daromadlarga 5 foizlik stavka qo‘llaniladi: 40 000 000 × 5% = 2 000 000 so‘m.",
+        "source": "Soliq kodeksi, 381-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Jami yillik daromad to‘g‘risidagi deklaratsiya hisobot yilidan keyingi yilning qaysi sanasidan kechiktirmay topshiriladi? (kun va oy, masalan: 15-mart)",
+        "kind": "text",
+        "accepted": [
+          "1-aprel",
+          "1 aprel",
+          "1-aprelgacha",
+          "1 aprelgacha",
+          "01.04",
+          "1-apreldan",
+          "aprelning 1-kuni"
+        ],
+        "show": "1-aprel",
+        "explanation": "SK 397-moddasiga ko‘ra deklaratsiya doimiy yashash joyidagi soliq organiga hisobot yilidan keyingi yilning 1-aprelidan kechiktirmay taqdim etiladi.",
+        "source": "Soliq kodeksi, 397-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

@@ -1,0 +1,708 @@
+{
+ "items": [
+  {
+   "id": 3554,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 36-moddasi) Faraz qilaylik, xalq deputatlari viloyat Kengashi deputatlarining vakolat muddati 2029-yil 20-dekabrda tugaydi va muddatidan ilgari saylov o‘tkazish holati yo‘q. Markaziy saylov komissiyasi ushbu Kengashga saylov kampaniyasi boshlanganligini ommaviy axborot vositalarida eng kechi bilan qaysi sanada e’lon qilishi kerak? (Javobni kun va oy bilan yozing, masalan: 15-mart.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3555,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 103-moddasi) Saylov kuni va ovoz berish boshlanishidan necha kun oldin jamoatchilik fikri so‘rovlari natijalarini, saylov natijalari prognozlarini va o‘tkazilayotgan saylov bilan bog‘liq boshqa tadqiqotlarni e’lon qilish, shu jumladan Internet jahon axborot tarmog‘iga joylashtirish taqiqlanadi? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3051,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 69-moddasi) Soliq to‘g‘risidagi qonunchilikda aniqlab qo‘yilgandagina soliq belgilangan deb hisoblanishi uchun zarur bo‘lgan soliq ELEMENTLARINI aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) soliq solish obyekti",
+     "2) soliq imtiyozlari va ularni qo‘llash asoslari",
+     "3) soliq davri",
+     "4) soliq hisobotini taqdim etish tartibi",
+     "5) soliq nazoratini o‘tkazish shakllari"
+    ],
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3124,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 381-moddasi) O‘zbekiston Respublikasining soliq rezidenti Aziz 2026-yilda mehnat shartnomasi bo‘yicha ish haqi tarzida jami 60 000 000 so‘m va «Baraka» MChJdan dividend tarzida 40 000 000 so‘m daromad oldi. Imtiyoz va chegirmalar yo‘q deb hisoblang. Ushbu daromadlardan jami necha so‘m jismoniy shaxslardan olinadigan daromad solig‘i to‘lanadi? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3125,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 397-moddasi) O‘zbekiston Respublikasining soliq rezidenti Malika 2026-yilda O‘zbekiston hududidan tashqaridagi manbadan daromad oldi va bu daromaddan soliq agenti soliq ushlab qolmadi. Malika jami yillik daromad to‘g‘risidagi deklaratsiyani doimiy yashash joyidagi soliq organiga eng kechi bilan qaysi sanada taqdim etishi kerak? (Javobni kun, oy va yil bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3161,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 17-moddasi) Quyidagi to‘lovlardan qaysilari O‘zbekiston Respublikasi hududida belgilanadigan SOLIQLAR ro‘yxatiga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ijtimoiy soliq",
+     "2) davlat boji",
+     "3) foydali qazilmalarni qazib olganlik uchun maxsus renta solig‘i",
+     "4) sud tomonidan solingan jarima",
+     "5) aksiz solig‘i"
+    ],
+    "options": [
+     "1, 2, 3, 5",
+     "2, 3, 4",
+     "1, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3325,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 337-moddasi) Foyda solig‘i stavkalarini moslashtiring: I — banklar; II — bozor va savdo komplekslarida xizmat ko‘rsatishdan olingan foyda; III — ijtimoiy sohada faoliyatni amalga oshiruvchi soliq to‘lovchilar; IV — dividendlar tarzidagi daromadlar.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 20; II – 15; III – 0; IV – 10",
+     "I – 20; II – 20; III – 0; IV – 5",
+     "I – 15; II – 20; III – 12; IV – 5",
+     "I – 20; II – 15; III – 15; IV – 5"
+    ]
+   }
+  },
+  {
+   "id": 3381,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 87, 94-moddalari) Yakka tartibdagi tadbirkor Rasul mol-mulk solig‘i va yer solig‘i bo‘yicha 45 000 000 so‘m soliq qarzi (penya va jarimalarsiz) bilan vafot etdi. Uning yagona merosxo‘ri hujjatlar bilan tasdiqlangan 30 000 000 so‘mlik mol-mulkni meros qilib oldi. Soliq organi merosxo‘rdan ko‘pi bilan qancha summani undirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "45 000 000 so‘m",
+     "15 000 000 so‘m",
+     "30 000 000 so‘m",
+     "22 500 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 3454,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 30-moddasi) Chet el fuqarosi Jon O‘zbekistonda ishlaydi. Unga nisbatan soliq davri boshlanadigan yoki tugaydigan ketma-ket o‘n ikki oylik davr davomida u O‘zbekistonda haqiqatda kamida necha kalendar kun bo‘lsa, ushbu moddaning ikkinchi qismiga ko‘ra soliq rezidenti deb e’tirof etiladi? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3455,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 382-moddasi) O‘zbekiston Respublikasining soliq norezidenti bo‘lgan jismoniy shaxs O‘zbekistondagi «Yangi davr» AJ aksiyalari bo‘yicha 30 000 000 so‘m dividend oldi. Xalqaro shartnomada boshqacha qoida yo‘q. Bu daromaddan necha so‘m soliq solinadi? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3486,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 258-moddasi) Qo‘shilgan qiymat solig‘ining umumiy stavkasi va Kodeksning 36-bobida nazarda tutilgan hollardagi stavkasi qaysi javobda to‘g‘ri ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 foiz va 0 foiz",
+     "12 foiz va 0 foiz",
+     "12 foiz va 5 foiz",
+     "20 foiz va 12 foiz"
+    ]
+   }
+  },
+  {
+   "id": 3498,
+   "type": "multi",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 7, 13, 16-moddalari) Soliq kodeksining umumiy qoidalariga oid qaysi fikrlar TO‘G‘RI? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliq — budjet tizimiga to‘lanadigan majburiy va qaytariladigan to‘lov",
+     "Soliq qonunchiligidagi bartaraf etib bo‘lmaydigan qarama-qarshiliklar va noaniqliklar soliq to‘lovchi foydasiga talqin etiladi",
+     "Yig‘imning to‘lanishi vakolatli organ yuridik ahamiyatga ega harakatlarni amalga oshirishining shartlaridan biri bo‘ladi",
+     "Soliq solish prinsiplari qatoriga progressivlik prinsipi ham kiradi",
+     "Soliq organlarining soliq to‘lovchilar bilan hamkorligi soliq solish prinsiplaridan biridir",
+     "Sud tartibida yuklatilgan jarimalar yig‘imlar jumlasiga kiradi"
+    ]
+   }
+  },
+  {
+   "id": 3544,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 33-moddasi) Quyidagilardan qaysilari O‘zbekiston Respublikasining soliq rezidenti bo‘lgan YURIDIK SHAXSLAR hisoblanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasining yuridik shaxslari",
+     "2) O‘zbekistonda vakolatxona orqali faoliyat yurituvchi har qanday chet el kompaniyasi",
+     "3) haqiqatdagi boshqaruv joyi O‘zbekiston bo‘lgan chet el yuridik shaxslari (xalqaro shartnomada boshqacha qoida bo‘lmasa)",
+     "4) boshqaruvchi kompaniyasi O‘zbekiston soliq rezidenti bo‘lgan chet el investitsiya fondi",
+     "5) soliq solish masalalari bo‘yicha xalqaro shartnomaga muvofiq O‘zbekiston rezidenti deb e’tirof etilgan chet el yuridik shaxslari"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "3, 4, 5",
+     "1, 2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3116,
+   "type": "open",
+   "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 71-moddasi) Nodira 2020-yilda birinchi marta tuman sudi sudyasi etib tayinlandi va keyingi muddatga ham uzluksiz qayta tayinlandi. Sudyaning vakolat muddatlari uzilishsiz o‘tgan deb hisoblasak, Nodira eng erta qaysi yilda lavozimda bo‘lishning muddatsiz davriga tayinlanishi mumkin? (Javobni yil bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3117,
+   "type": "open",
+   "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 72-moddasi) Akmal Rahimov 2016-yilda Samarqand viloyati Urgut tuman sudi raisi etib tayinlandi va ikki muddat ketma-ket shu lavozimda ishladi. Qonunga ko‘ra bir shaxs ayni bir sudda ketma-ket eng ko‘pi bilan necha yil rais lavozimini egallab turishi mumkin? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3318,
+   "type": "single",
+   "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 68-moddasi) Sudyalik lavozimiga nomzodning yuridik ixtisoslik bo‘yicha ish stajiga qo‘yiladigan talablarni moslashtiring: I — O‘zbekiston Respublikasi Oliy sudi sudyasi; II — viloyat, Toshkent shahar sudi sudyasi; III — tuman, shahar sudi sudyasi.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) kamida yetti yillik ish staji",
+     "2) kamida o‘n yillik ish staji, shu jumladan, qoida tariqasida, sudya sifatida kamida ikki yil",
+     "3) kamida o‘n besh yillik ish staji, shu jumladan, qoida tariqasida, sudya sifatida kamida yetti yil"
+    ],
+    "options": [
+     "I – 2; II – 3; III – 1",
+     "I – 3; II – 2; III – 1",
+     "I – 3; II – 1; III – 2",
+     "I – 1; II – 2; III – 3"
+    ]
+   }
+  },
+  {
+   "id": 3047,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Quyidagi shaxslardan qaysilari vakolatlarini ko‘rsatish zaruratisiz O‘zbekiston Respublikasining xalqaro shartnomalarini IMZOLASHGA haqli?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi Prezidenti",
+     "2) Bosh vazir — Hukumat nomidan tuziladigan shartnomalarni",
+     "3) tashqi ishlar vaziri",
+     "4) chet davlatdagi diplomatik vakolatxona boshlig‘i — shu davlat bilan tuziladigan shartnomani",
+     "5) davlat organi rahbari — o‘z vakolati doirasidagi idoralararo shartnomalarni"
+    ],
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4, 5",
+     "1, 2, 3, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 3183,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Xalqaro shartnoma loyihasi ekspertlar darajasida ishlab chiqilgach, Tashqi ishlar vazirligiga majburiy huquqiy ekspertiza uchun kiritiladi. Bunda ekspertlar darajasida ishlab chiqish natijalari to‘g‘risidagi ma’lumotlar bilan birga qaysi vazirlikning huquqiy ekspertizasi natijalari qiyosiy jadval tarzida taqdim etiladi? (Vazirlik nomini yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3184,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Xalqaro shartnomani ratifikatsiya qilish to‘g‘risidagi qonunga asosan ratifikatsiya yorlig‘ini O‘zbekiston Respublikasi Prezidenti imzolaydi va u muhr bilan tasdiqlanadi. Yorliq yana qaysi mansabdor shaxsning imzosi bilan tasdiqlanadi? (Lavozimni yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3199,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Quyidagi xalqaro shartnomalardan qaysilari ratifikatsiya qilinishi SHART?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekistonning boshqa davlat bilan hududiy chegaralanishi to‘g‘risidagi shartnoma",
+     "2) davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi kredit shartnomasi",
+     "3) bajarilishi amaldagi qonunlarni o‘zgartirishni talab etadigan shartnoma",
+     "4) xalqaro kafolat shartnomasi",
+     "5) O‘zbekistonning xalqaro tashkilotdagi ishtiroki to‘g‘risidagi shartnoma"
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 3, 5",
+     "1, 2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3326,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) O‘zbekiston Respublikasining xalqaro shartnomaga qo‘shilishi to‘g‘risida qaror qabul qiluvchi organni moslashtiring: I — ratifikatsiya qilinadigan shartnomalar; II — ratifikatsiya qilinmaydigan, qo‘shilish Hukumat nomidan amalga oshiriladigan shartnomalar; III — idoralararo shartnomalar.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "a) O‘zbekiston Respublikasi Oliy Majlisi",
+     "b) O‘zbekiston Respublikasi Prezidenti",
+     "c) Prezident yoki Vazirlar Mahkamasi",
+     "d) Tashqi ishlar vazirligi"
+    ],
+    "options": [
+     "I – b; II – a; III – c",
+     "I – a; II – c; III – d",
+     "I – d; II – b; III – a",
+     "I – a; II – b; III – c"
+    ]
+   }
+  },
+  {
+   "id": 3470,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi va Qozog‘iston Respublikasi Sog‘liqni saqlash vazirligi o‘z vakolatlari doirasida tibbiy kadrlar malakasini oshirish bo‘yicha hamkorlik shartnomasini tuzdi. Ushbu shartnoma qaysi turdagi xalqaro shartnomaga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlatlararo shartnoma",
+     "hukumatlararo shartnoma",
+     "idoralararo shartnoma",
+     "parlamentlararo shartnoma"
+    ]
+   }
+  },
+  {
+   "id": 3198,
+   "type": "single",
+   "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Ifloslanishdan, buzilishdan, zararlanishdan, nooqilona foydalanishdan muhofaza etilishi lozim bo‘lgan tabiatni muhofaza qilish OBYEKTLARI to‘liq va to‘g‘ri sanalgan javobni belgilang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "yer, suv, o‘simlik va hayvonot dunyosi, atmosfera havosi, milliy bog‘lar",
+     "yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi, atmosfera havosi",
+     "yer, suv, o‘rmon fondi, atmosfera havosi, madaniy meros obyektlari",
+     "yer osti boyliklari, suv, atmosfera havosi, muhofaza etiladigan landshaftlar"
+    ]
+   }
+  },
+  {
+   "id": 3417,
+   "type": "single",
+   "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Quyidagilardan qaysilari muhofaza etiladigan tabiiy hududlar jumlasiga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat qo‘riqxonalari",
+     "2) davlat biosfera rezervatlari",
+     "3) ov xo‘jaliklari",
+     "4) milliy bog‘lar",
+     "5) dam olish (rekreatsiya) zonalari"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 4",
+     "1, 2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 3032,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining «Ta’lim muassasalarida huquqiy savodxonlikni oshirish» yo‘nalishi 7-bandi) Respublika miqyosida o‘tkaziladigan tanlovlarni ta’lim bosqichlariga moslashtiring: I — umumta’lim maktablari o‘quvchilari; II — o‘rta maxsus, kasb-hunar ta’limi tizimi; III — oliy ta’lim muassasalari.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "a) «Siz qonunni bilasizmi?» ko‘rik-tanlovi",
+     "b) «Huquq bilimdonlari» ko‘rik-tanlovi",
+     "c) «Mening huquq va majburiyatlarim» ko‘rik-tanlovi",
+     "d) «Huquq — bu to‘g‘rilikdir» rasmlar tanlovi"
+    ],
+    "options": [
+     "I – d; II – a; III – b",
+     "I – c; II – a; III – b",
+     "I – c; II – b; III – a",
+     "I – a; II – c; III – b"
+    ]
+   }
+  },
+  {
+   "id": 3214,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 3-bandi) Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimli va uzviy tashkil etiladigan prinsip elementlarini to‘g‘ri ketma-ketlikda joylashtiring: 1) mahalla; 2) shaxs; 3) jamiyat; 4) oila; 5) tashkilot; 6) ta’lim muassasasi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 4, 6, 1, 5, 3",
+     "4, 2, 1, 6, 5, 3",
+     "2, 4, 1, 6, 5, 3",
+     "2, 1, 4, 6, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 3366,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 12-bandi) Adliya vazirligi zimmasiga yuklangan vazifalarni ularning ijro muddatlari bilan moslashtiring: I — Advice.uz huquqiy axborot tizimini ishlab chiqish va ishga tushirish; II — Milliy huquqiy internet portalini yaratishni to‘liq yakunlash; III — mahallalarda «Huquqiy axborot kuni» loyihasini joriy etish.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "a) 2019-yil 1-iyulga qadar",
+     "b) 2020-yil 1-yanvarga qadar",
+     "c) bir oy muddatda",
+     "d) ikki oy muddatda"
+    ],
+    "options": [
+     "I – a; II – b; III – c",
+     "I – b; II – a; III – c",
+     "I – a; II – b; III – d",
+     "I – c; II – b; III – a"
+    ]
+   }
+  },
+  {
+   "id": 3458,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 5-bandi) Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish sohasida muvofiqlashtiruvchi davlat organi etib qaysi vazirlik belgilangan? (Vazirlik nomini yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3459,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 7-bandi) Farmon bilan «Huquqiy targ‘ibot ishlari a’lochisi» ko‘krak nishonini ta’sis etish to‘g‘risidagi taklif ma’qullangan. Vazirlar Mahkamasiga ushbu ko‘krak nishoni to‘g‘risidagi nizomni tasdiqlash haqida Hukumat qarorini necha oy muddatda qabul qilish topshirilgan? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3531,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining «Davlat organlari va tashkilotlar xodimlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi 5-bandi) Har bir davlat organi va muassasasida qaysi «oylik» tadbirlarni tashkil qilish nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) «Huquqiy madaniyat oyligi»",
+     "2) «Odob-axloq oyligi»",
+     "3) «Korrupsiyaga qarshi kurashish oyligi»",
+     "4) «Qonun ustuvorligi oyligi»",
+     "5) «Davlat ramzlarini e’zozlash oyligi»"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 3035,
+   "type": "single",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Murojaatlarni ko‘rib chiqish muddatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) qo‘shimcha o‘rganish talab etilmasa, ariza yoki shikoyat tegishli organga kelib tushgan kundan e’tiboran o‘n besh kun ichida ko‘rib chiqiladi",
+     "2) taklif davlat organiga kelib tushgan kundan e’tiboran o‘n besh kun ichida ko‘rib chiqiladi",
+     "3) qo‘shimcha o‘rganishni talab etadigan taklif haqida uni kiritgan shaxsga o‘n kunlik muddatda yozma shaklda xabar qilinadi",
+     "4) ariza va shikoyatni ko‘rib chiqish muddatini organ rahbari istisno tariqasida uzog‘i bilan ikki oyga uzaytirishi mumkin",
+     "5) taklif kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "3, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 3126,
+   "type": "open",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Jasur 2026-yil 10-martda tuman hokimligi bo‘limi qarori bilan o‘z huquqi buzilganini bildi. U bo‘ysunuv tartibida yuqori turuvchi organga shikoyat berish uchun uzrli sababsiz eng kechi bilan qaysi sanagacha murojaat qilishi mumkin? (Javobni kun, oy va yil bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3127,
+   "type": "open",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Qo‘yilgan masalani hal etish o‘z vakolatiga kirmaydigan davlat organiga kelib tushgan murojaat necha kunlik muddatdan kechiktirmay tegishli organga yuborilib, bu haqda murojaat etuvchiga xabar qilinadi? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3141,
+   "type": "single",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Quyidagilardan qaysi biri murojaatni KO‘RMAY QOLDIRISH asosi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "murojaat qiluvchining murojaatni chaqirib olgani",
+     "chaqirilgan murojaat qiluvchining kelmay qolgani",
+     "murojaatning anonim ekanligi",
+     "takroriy murojaatda yangi vajlar keltirilmagani"
+    ]
+   }
+  },
+  {
+   "id": 3267,
+   "type": "single",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23, 24, 30, 31-moddalari) Murojaatlar bilan ishlash tartibiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) murojaatga javobni tushuntirish va tuzatish to‘g‘risidagi iltimos u kelib tushgan kundan e’tiboran o‘n kun ichida ko‘rib chiqiladi",
+     "2) chaqirib olish to‘g‘risidagi ariza bo‘yicha ko‘rib chiqish tugatilganda murojaat uch kun ichida qaytariladi",
+     "3) murojaatni ko‘rayotgan organ so‘ragan axborotni boshqa davlat organi o‘n besh kun ichida taqdim etishi shart",
+     "4) murojaatni ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3368,
+   "type": "single",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24¹, 25, 27, 35-moddalari) Murojaatlarni ko‘rib chiqishga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 16 yoshli o‘quvchining o‘z huquqlari yuzasidan bergan murojaatini u to‘liq muomala layoqatiga ega emasligi sababli ko‘rmay qoldirishga yo‘l qo‘yilmaydi",
+     "2) jamoaviy murojaatga javob, boshqa shaxsga yuborish talab etilmagan bo‘lsa, ro‘yxatda birinchi ko‘rsatilgan shaxsga yuboriladi",
+     "3) ommaviy qabulda kelib tushib, joyida hal etilgan og‘zaki murojaatga yozma javob berilishi shart",
+     "4) davlat organlari kelib tushgan murojaatlarni har yili bir marta umumlashtiradi va tahlil qiladi",
+     "5) tashakkurnoma va tabriknomalarni ko‘rib chiqish davlat organining o‘z ixtiyoriga ko‘ra amalga oshiriladi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 2, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 3471,
+   "type": "single",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Murojaatlarning TURLARI to‘g‘ri ko‘rsatilgan javobni belgilang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "og‘zaki, yozma va elektron",
+     "ariza, iltimosnoma va da’vo",
+     "ariza, taklif va shikoyat",
+     "taklif, talabnoma va shikoyat"
+    ]
+   }
+  },
+  {
+   "id": 3566,
+   "type": "open",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Murojaat tuman hokimligiga 2026-yil 6-oktabr, seshanba kuni ish vaqti tugaganidan keyin elektron pochta orqali kelib tushdi. Bu murojaat eng kechi bilan qaysi sanada ro‘yxatdan o‘tkazilishi kerak? (Javobni kun va oy bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3567,
+   "type": "open",
+   "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Viloyat hokimligining murojaatlar bilan ishlovchi xodimlari malakasi oxirgi marta 2024-yilda oshirilgan. Qonunga ko‘ra ularning malakasi eng kechi bilan qaysi yilda navbatdagi marta oshirilishi kerak? (Javobni yil bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3097,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Jamoat birlashmasi ustavini ro‘yxatdan o‘tkazish rad etilganda shikoyat qilinadigan sudni moslashtiring: I — respublika jamoat birlashmasi; II — mahalliy jamoat birlashmasi.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "a) O‘zbekiston Respublikasi Oliy sudi",
+     "b) tegishli viloyat, Toshkent shahar sudi",
+     "c) O‘zbekiston Respublikasi Adliya vazirligi",
+     "d) tegishli tuman (shahar) sudi"
+    ],
+    "options": [
+     "I – b; II – a",
+     "I – c; II – b",
+     "I – a; II – d",
+     "I – a; II – b"
+    ]
+   }
+  },
+  {
+   "id": 3236,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Sakkiz nafar talaba «Yosh kitobxonlar» jamoat birlashmasini tuzish tashabbusi bilan chiqdi. Qonunga ko‘ra ta’sis yig‘ilishini chaqirish uchun tashabbuskorlar qatoriga yana kamida necha nafar fuqaro qo‘shilishi kerak? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3237,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) 17 yoshli Dilshod siyosiy partiya a’zoligiga qabul qilinishini so‘rab ariza berdi. Qonunga ko‘ra O‘zbekiston Respublikasi fuqarolari necha yoshga to‘lgach respublika siyosiy partiyalarining a’zolari bo‘lishlari mumkin? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3257,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Faqat Samarqand viloyati hududida faoliyat yuritadigan «Yosh ekologlar» jamoat birlashmasining ustavi 2026-yil 6-aprelda ta’sis yig‘ilishida qabul qilindi. Qaysi fikr TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ariza 2026-yil 6-iyulgacha Adliya vazirligiga topshiriladi va bir oyda ko‘rib chiqiladi",
+     "ariza 2026-yil 6-maygacha viloyat hokimligi adliya boshqarmasiga topshiriladi va bir oyda ko‘rib chiqiladi",
+     "ariza 2026-yil 6-maygacha Adliya vazirligiga topshiriladi va uch oyda ko‘rib chiqiladi",
+     "ariza 2026-yil 21-aprelgacha viloyat sudiga topshiriladi va sud uni bir oyda ko‘rib chiqadi"
+    ]
+   }
+  },
+  {
+   "id": 3359,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilarini tashkil etish TAQIQLANADI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) harbiylashtirilgan jamoat birlashmalari",
+     "2) diniy xarakterga ega partiyalar va ularning filiallari",
+     "3) a’zolari orasida chet el fuqarolari bo‘lgan ijodiy uyushmalar",
+     "4) qurolli tuzilmalar",
+     "5) nogironligi bo‘lgan shaxslarning jamoat birlashmalari"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3405,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) «Yangi ufq» siyosiy partiyasi respublika jamoat birlashmasi sifatida faoliyat yuritmoqchi. Partiyaning Qoraqalpog‘iston Respublikasi, Toshkent shahri va yana oltita viloyatda yashovchi jami 18 500 nafar a’zosi bor. Qonunga ko‘ra partiyaga yana kamida necha nafar a’zo kerak? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3406,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Jamoat birlashmasini tuzish tashabbuskorlari ta’sis syezdini (konferensiyasini) yoki umumiy yig‘ilishini chaqiradilar. Unda ustav (nizom, o‘zga asosiy hujjat) qabul qilinishi bilan bir qatorda yana nima tuziladi? (Qisqa javob yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3513,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) «Ma’rifat nuri» jamoat birlashmasi ustavida belgilangan maqsadlar doirasidan chetga chiqqani uchun uning rahbar idorasi prokuror tomonidan yozma ravishda ogohlantirildi, so‘ng birlashma xuddi shunday harakatni takroran sodir etdi. Qonunga ko‘ra bunday harakatlar necha yil davomida takroran sodir etilganda sud jamoat birlashmasini tugatishi mumkin? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3514,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Siyosiy yoki o‘zga maqsadlarni ko‘zlaydigan, lekin ro‘yxatga olingan a’zolari bo‘lmaydigan jamoat birlashmasi turi qanday ataladi? (Atamani yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3537,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Siyosiy partiyalar va siyosiy maqsadlarni ko‘zlovchi ommaviy harakatlarning qaysi manbalardan moliyaviy yoki o‘zgacha moddiy yordam olishi MAN ETILADI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) chet davlatlar va xalqaro tashkilotlar",
+     "2) diniy tashkilotlar",
+     "3) partiya a’zolarining a’zolik badallari",
+     "4) nomi yashirilgan yoki faqat taxallusi ko‘rsatilgan shaxslar",
+     "5) fuqarolarning o‘zini o‘zi boshqarish organlari"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 4, 5",
+     "1, 2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 3154,
+   "type": "single",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Prezident partiya guruhlari bilan maslahatlashib, Buxoro viloyati hokimi lavozimiga nomzodni xalq deputatlari viloyat Kengashiga taqdim etdi. Kengash taqdim etilgan nomzodlarni uch marta rad etdi. Qaysi huquqiy oqibat Qonunga muvofiq?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident hokim vazifasini bajaruvchini tayinlab, Kengashni tarqatishi mumkin; yangi saylov uch oy ichida o‘tkaziladi",
+     "Prezident hokim vazifasini bajaruvchini tayinlab, Kengashni tarqatishi mumkin; yangi saylov olti oy ichida o‘tkaziladi",
+     "Prezident bir oy ichida nomzodni partiya guruhlari bilan qayta maslahatlashib yana ikki marta taqdim etadi",
+     "viloyat hokimini Kengashning o‘zi deputatlar orasidan deputatlar umumiy sonining ko‘pchilik ovozi bilan saylaydi"
+    ]
+   }
+  }
+ ]
+}

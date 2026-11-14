@@ -1,0 +1,249 @@
+@import "tailwindcss";
+@import "./v6.css";
+@import "./kristall.css";
+
+/*
+ * A+ Huquq v3 — jiddiy-premium: to'q ko'k (navy) + oltin, "qog'oz" fon.
+ * Eski token nomlari (cyan, graf) saqlangan — ular endi yangi palitraga ishora qiladi:
+ *   cyan   = oltin urg'u, cyan-2 = matndagi urg'u (yorug'da navy, tungi rejimda oltin), cyan-soft = oltin yumshoq.
+ */
+:root {
+  /* A+ v6g «O'yin» — dizayn/v6g/TOKENS.md. Eski nomlar saqlangan, qiymatlar yangi. */
+  --navy: #1f5bff;  --navy-2: #0e3fc0;  --navy-3: #002c86;
+  --gold: #ffc94d;  --gold-2: #f6c163;  --gold-soft: #fff4cc;
+  --graf: var(--navy);  --graf-2: #002c86;  --graf-3: var(--navy-3);
+  --cyan: #1f5bff;  --cyan-2: #1747d6;  --cyan-soft: #e3ebff;  --cyan-line: #9db8ff;
+  --accent: #00eafc;  --on-navy: #eaf1ff;
+  --ok: #0a7549;  --ok-soft: #e2f6ec;  --ok-fill: #19c37d;  --ok-edge: #0e9460;
+  --ok-btn: #0e9460;  --ok-btn-edge: #0a6b45;  --ok-ink: #053d27;
+  --ok-sheet: #d7f5e5;  --ok-sheet-ink: #145a3c;  --ok-sheet-mute: #2c7255;
+  --no: #c8303f;  --no-soft: #ffe8ea;  --no-fill: #ff5a6a;  --no-edge: #d23a4a;
+  --no-btn: #e5394b;  --no-btn-edge: #b02232;  --no-ink: #4a0710;
+  --no-sheet: #ffe3e6;  --no-sheet-ink: #7a1b27;  --no-sheet-mute: #9e3a47;
+  --amber: #8a3d00;  --amber-soft: #ffebd6;
+  --gold-edge: #d9921a;  --gold-ink: #4a2c00;  --gold-text: #8f5a00;
+  --fire: #c2410c;  --fire-edge: #9a3412;
+  --t1: #ffe3e6;  --t1-edge: #ffb9c0;  --t1-ink: #9e1b2b;
+  --t2: #ffebd6;  --t2-edge: #ffc994;  --t2-ink: #8a3d00;
+  --t3: #fff4cc;  --t3-edge: #f6d772;  --t3-ink: #6e5100;
+  --bg: #ffffff;  --card: #ffffff;  --ink: #0a1a3a;  --mute: #55617e;  --hint: #6b7790;
+  --line: #e3e9f5;  --line-2: #cbd5e8;
+  --skel: #edf1f8;  --skel-hi: #f8fafd;  --tg-link: #1f5bff;
+  --heading: var(--ink);
+  --shadow: 0 12px 24px -18px rgba(10, 26, 58, .38);  --hi: inset 0 1px 0 rgba(255, 255, 255, .9);
+  color-scheme: light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --navy: #2a63f0;  --navy-2: #1b4bc4;  --navy-3: #173c9e;
+    --gold-soft: #352f15;  --graf-2: #0f171f;
+    --cyan: #9dbbff;  --cyan-2: #9dbbff;  --cyan-soft: #1e3358;  --cyan-line: #3d64b8;
+    --on-navy: #e3ecff;
+    --ok: #4fe0a2;  --ok-soft: #123327;  --ok-fill: #22cc86;  --ok-edge: #0f8a57;
+    --ok-btn: #13a36a;  --ok-btn-edge: #0b6a45;  --ok-ink: #03301e;
+    --ok-sheet: #13301f;  --ok-sheet-ink: #bff0d8;  --ok-sheet-mute: #7fc4a3;
+    --no: #ff8c98;  --no-soft: #3a1c24;  --no-fill: #ff6b7a;  --no-edge: #c2394a;
+    --no-btn: #f04a5b;  --no-btn-edge: #a82636;  --no-ink: #3d0610;
+    --no-sheet: #36191f;  --no-sheet-ink: #ffd3d8;  --no-sheet-mute: #e59aa4;
+    --amber: #ffc994;  --amber-soft: #3a2818;
+    --gold-edge: #c7841a;  --gold-text: #f6c163;
+    --fire: #ff7a3d;  --fire-edge: #b8480f;
+    --t1: #3a1d25;  --t1-edge: #5e2733;  --t1-ink: #ffb3bc;
+    --t2: #3a2818;  --t2-edge: #5e3d1d;  --t2-ink: #ffc994;
+    --t3: #352f15;  --t3-edge: #5a4c1c;  --t3-ink: #f6d772;
+    --bg: #17212b;  --card: #1e2a36;  --ink: #f2f6fb;  --mute: #94a6bc;  --hint: #8093a8;
+    --line: #2a3a4b;  --line-2: #0f171f;
+    --skel: #223040;  --skel-hi: #2b3b4d;  --tg-link: #6ab3f3;
+    --shadow: 0 12px 24px -16px rgba(0, 0, 0, .7);  --hi: inset 0 1px 0 rgba(255, 255, 255, .04);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --navy: #2a63f0;  --navy-2: #1b4bc4;  --navy-3: #173c9e;
+  --gold-soft: #352f15;  --graf-2: #0f171f;
+  --cyan: #9dbbff;  --cyan-2: #9dbbff;  --cyan-soft: #1e3358;  --cyan-line: #3d64b8;
+  --on-navy: #e3ecff;
+  --ok: #4fe0a2;  --ok-soft: #123327;  --ok-fill: #22cc86;  --ok-edge: #0f8a57;
+  --ok-btn: #13a36a;  --ok-btn-edge: #0b6a45;  --ok-ink: #03301e;
+  --ok-sheet: #13301f;  --ok-sheet-ink: #bff0d8;  --ok-sheet-mute: #7fc4a3;
+  --no: #ff8c98;  --no-soft: #3a1c24;  --no-fill: #ff6b7a;  --no-edge: #c2394a;
+  --no-btn: #f04a5b;  --no-btn-edge: #a82636;  --no-ink: #3d0610;
+  --no-sheet: #36191f;  --no-sheet-ink: #ffd3d8;  --no-sheet-mute: #e59aa4;
+  --amber: #ffc994;  --amber-soft: #3a2818;
+  --gold-edge: #c7841a;  --gold-text: #f6c163;
+  --fire: #ff7a3d;  --fire-edge: #b8480f;
+  --t1: #3a1d25;  --t1-edge: #5e2733;  --t1-ink: #ffb3bc;
+  --t2: #3a2818;  --t2-edge: #5e3d1d;  --t2-ink: #ffc994;
+  --t3: #352f15;  --t3-edge: #5a4c1c;  --t3-ink: #f6d772;
+  --bg: #17212b;  --card: #1e2a36;  --ink: #f2f6fb;  --mute: #94a6bc;  --hint: #8093a8;
+  --line: #2a3a4b;  --line-2: #0f171f;
+  --skel: #223040;  --skel-hi: #2b3b4d;  --tg-link: #6ab3f3;
+  --shadow: 0 12px 24px -16px rgba(0, 0, 0, .7);  --hi: inset 0 1px 0 rgba(255, 255, 255, .04);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-navy: var(--navy);
+  --color-navy-2: var(--navy-2);
+  --color-navy-3: var(--navy-3);
+  --color-gold: var(--gold);
+  --color-gold-2: var(--gold-2);
+  --color-gold-soft: var(--gold-soft);
+  --color-graf: var(--graf);
+  --color-graf-2: var(--graf-2);
+  --color-graf-3: var(--graf-3);
+  --color-cyan: var(--cyan);
+  --color-cyan-2: var(--cyan-2);
+  --color-cyan-soft: var(--cyan-soft);
+  --color-ok: var(--ok);
+  --color-ok-soft: var(--ok-soft);
+  --color-no: var(--no);
+  --color-no-soft: var(--no-soft);
+  --color-amber: var(--amber);
+  --color-amber-soft: var(--amber-soft);
+  --color-bg: var(--bg);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-mute: var(--mute);
+  --color-line: var(--line);
+  --color-hint: var(--hint);
+  --color-line-2: var(--line-2);
+  --color-cyan-line: var(--cyan-line);
+  --color-accent: var(--accent);
+  --color-on-navy: var(--on-navy);
+  --color-gold-edge: var(--gold-edge);
+  --color-gold-ink: var(--gold-ink);
+  --color-gold-text: var(--gold-text);
+  --color-ok-fill: var(--ok-fill);
+  --color-ok-edge: var(--ok-edge);
+  --color-no-fill: var(--no-fill);
+  --color-no-edge: var(--no-edge);
+  --color-fire: var(--fire);
+  --color-skel: var(--skel);
+  --font-sans: var(--font-onest), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-display: var(--font-unbounded), var(--font-onest), -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sarlavhalar va matn — Onest (900); raqamlar — Unbounded (font-display, .num). Base qatlamida — utility klasslar ustun. */
+@layer base {
+  h1,
+  h2 {
+    font-family: var(--font-sans);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    color: var(--heading);
+  }
+  /* To'q fonli bloklarda sarlavha ota blok rangini oladi (oq) */
+  .bg-hero :is(h1, h2),
+  .text-white :is(h1, h2) {
+    color: inherit;
+  }
+}
+
+@utility bg-hero {
+  background: linear-gradient(160deg, #1f5bff 0%, #0e3fc0 100%);
+}
+@utility bg-accent {
+  background: linear-gradient(160deg, #1f5bff, #0e3fc0);
+}
+@utility bg-foil {
+  background: linear-gradient(135deg, #8c6a1e 0%, #e8cc77 32%, #b8902f 52%, #f5e3a2 72%, #9e7b2b 100%);
+}
+@utility bg-royal {
+  background: radial-gradient(120% 120% at 100% 0%, #3d74ff 0%, transparent 55%), linear-gradient(160deg, #1f5bff, #002c86);
+}
+@utility chip-icon {
+  @apply grid h-10 w-10 shrink-0 place-items-center rounded-[11px] bg-gold-soft text-gold-text;
+}
+@utility bg-gold-grad {
+  background: linear-gradient(135deg, #ffc94d, #f6c163);
+}
+
+@utility card {
+  @apply rounded-[18px] border border-line bg-card p-5 shadow-[0_1px_2px_rgba(11,31,58,.04),0_8px_24px_-16px_rgba(11,31,58,.18)];
+}
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-[14px] px-5 py-3.5 text-[15px] font-semibold
+    tracking-tight transition duration-150 active:scale-[.985] disabled:opacity-50;
+}
+@utility btn-primary {
+  @apply btn bg-accent text-white shadow-[0_10px_24px_-14px_rgba(0,44,134,.9)] hover:brightness-110;
+}
+@utility btn-gold {
+  @apply btn bg-gold-grad text-gold-ink shadow-[0_10px_24px_-14px_rgba(217,146,26,.9)] hover:brightness-105;
+}
+@utility btn-ghost {
+  @apply btn border border-line bg-card text-ink hover:border-gold;
+}
+/* Kichik bo'lim yorlig'i — rangli "pill" emas, oltin rangli ustki yozuv */
+@utility tag {
+  @apply inline-block text-[11px] font-semibold uppercase tracking-[.14em] text-gold-text;
+}
+@utility eyebrow {
+  @apply text-[11px] font-semibold uppercase tracking-[.14em] text-gold-text;
+}
+
+/* Ko'chirishga qarshi himoya (sinov/musobaqa): ilovadan chiqqanda savol yashiriladi, matnni belgilab bo'lmaydi */
+[data-exam] { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+[data-exam] textarea, [data-exam] input { -webkit-user-select: text; user-select: text; }
+.exam-away [data-exam] { filter: blur(28px); }
+
+/* Vazifa/sinov ishlanayotganda pastki menyu yashiriladi (useHideTabs) */
+html[data-tg-focus] nav.tab { display: none !important; }
+
+/* Sekin internet: yuborilgan tugma — aylanuvchi belgi va qayta bosish yo'q (PendingGuard) */
+button[aria-busy="true"] { position: relative; pointer-events: none; opacity: .75; }
+button[aria-busy="true"]::after {
+  content: ""; display: inline-block; width: 1em; height: 1em; margin-left: .5em; vertical-align: -0.15em;
+  border: 2px solid currentColor; border-right-color: transparent; border-radius: 9999px; animation: spin .7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Mashq: javob yuborilgach, server javobigacha tanlangan variant(lar) yumshoq «nafas oladi» */
+.q-pending [aria-checked="true"] { animation: q-wait .9s ease-in-out infinite alternate; }
+@keyframes q-wait { to { transform: scale(.985); box-shadow: 0 0 0 6px rgb(31 91 255 / .25); } }
+@media (prefers-reduced-motion: reduce) { .q-pending [aria-checked="true"] { animation: none; } }
+
+/* Tanishtiruv (2 sahifa) — dizayn/miniapp-v4/kirish.html */
+.onb { --foil: linear-gradient(110deg, #8c6a1e 0%, #e8cc77 30%, #fff1bf 45%, #b8902f 60%, #f5e3a2 80%, #9e7b2b 100%); font-variant-numeric: tabular-nums; }
+.onb-mesh { position: fixed; inset: -40%; opacity: .85; filter: blur(30px); animation: onb-drift 14s ease-in-out infinite alternate;
+  background: radial-gradient(35% 30% at 30% 30%, #2e5bd0 0%, transparent 60%), radial-gradient(30% 30% at 75% 25%, #6a3fd1 0%, transparent 60%), radial-gradient(40% 35% at 60% 75%, #0f3c8c 0%, transparent 65%); }
+@keyframes onb-drift { to { transform: translate(8%, -6%) rotate(20deg); } }
+.onb-qc { position: absolute; left: 50%; top: 50%; width: 200px; height: 132px; margin: -66px 0 0 -100px; border-radius: 16px; background: #fff; color: #0e2340; padding: 13px; box-shadow: 0 20px 40px rgba(0,0,0,.35); animation: onb-float 6s ease-in-out infinite; }
+.onb-qc p { font-family: var(--font-playfair), Georgia, serif; font-size: 13px; line-height: 1.35; margin-bottom: 8px; }
+.onb-qc i { display: block; height: 9px; border-radius: 5px; background: #edf0f5; margin-bottom: 6px; }
+.onb-qc i.g { background: #cde8da; width: 70%; }
+.onb-a { transform: rotate(-14deg) translate(-46px, 18px); opacity: .55; animation-delay: -2s; }
+.onb-b { transform: rotate(10deg) translate(46px, 6px); opacity: .75; animation-delay: -4s; }
+.onb-c { z-index: 2; }
+.onb-qc.onb-c { transform: rotate(-2deg) translateY(-10px); }
+@keyframes onb-float { 50% { margin-top: -74px; } }
+.onb-seal { position: absolute; z-index: 3; right: 26px; top: calc(50% - 116px); width: 92px; height: 92px; border-radius: 50%; box-shadow: 0 10px 24px rgba(0,0,0,.45); animation: onb-stamp 1.1s .6s cubic-bezier(.2, 1.6, .4, 1) both; }
+@keyframes onb-stamp { from { transform: scale(2.6) rotate(-30deg); opacity: 0; } to { transform: scale(1) rotate(-12deg); opacity: 1; } }
+.onb-ring { position: absolute; z-index: 3; right: 26px; top: calc(50% - 116px); width: 92px; height: 92px; border-radius: 50%; border: 2px solid #e5c46e; animation: onb-pulse 1.1s 1.4s ease-out both; }
+@keyframes onb-pulse { from { transform: scale(1); opacity: .9; } to { transform: scale(1.9); opacity: 0; } }
+.onb-foil { background: var(--foil); background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: onb-shine 4s linear infinite; }
+@keyframes onb-shine { to { background-position: -200% 0; } }
+.onb-cta { display: block; width: 100%; text-align: center; border-radius: 15px; padding: 15px; font-weight: 800; font-size: 15.5px; color: #1a1405; background: var(--foil); background-size: 200% 100%; animation: onb-shine 3.5s linear infinite; box-shadow: 0 10px 24px rgba(197,150,52,.35); }
+.onb-cta small { display: block; font-size: 11.5px; font-weight: 600; opacity: .75; margin-top: 1px; }
+.onb-op { display: flex; width: 100%; gap: 11px; align-items: center; text-align: left; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.16); border-radius: 14px; padding: 12px; margin-bottom: 8px; font-size: 14px; color: #eef2fa; backdrop-filter: blur(6px); transition: .2s; }
+.onb-op .onb-c { width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.5); display: grid; place-items: center; font-size: 11px; font-weight: 800; flex: none; }
+.onb-op.ok { background: rgba(47,170,110,.22); border-color: #47c08a; } .onb-op.ok .onb-c { background: #47c08a; border-color: #47c08a; }
+.onb-op.no { background: rgba(220,70,90,.2); border-color: #e06878; } .onb-op.no .onb-c { background: #e06878; border-color: #e06878; }
+.onb-pill { flex: 1; text-align: center; font-size: 12.5px; font-weight: 700; padding: 9px 0; border-radius: 11px; border: 1px solid rgba(255,255,255,.2); color: #eef2fa; }
+.onb-pill.on { background: #fff; color: #0e2340; border-color: #fff; }
+.onb-pill.gold { background: #e5c46e; color: #1a1405; border-color: #e5c46e; }
+.onb-emblem { position: relative; z-index: 2; width: min(62vw, 250px); height: auto; filter: drop-shadow(0 18px 30px rgba(0,0,0,.45)); animation: onb-stamp2 1.1s .3s cubic-bezier(.2, 1.5, .4, 1) both, onb-hover 6s 1.6s ease-in-out infinite; }
+@keyframes onb-stamp2 { from { transform: scale(2.2) rotate(-18deg); opacity: 0; } to { transform: scale(1) rotate(0); opacity: 1; } }
+@keyframes onb-hover { 50% { transform: translateY(-8px); } }
+.onb-glow { position: absolute; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(0,234,252,.28) 0%, rgba(246,193,99,.12) 40%, transparent 70%); filter: blur(10px); }
+.onb-ring2 { position: absolute; z-index: 1; width: 230px; height: 230px; border-radius: 50%; border: 2px solid #e5c46e; animation: onb-pulse 1.2s 1.1s ease-out both; }
+.onb-rise { animation: onb-rise .35s ease-out both; }
+@keyframes onb-rise { from { transform: translateY(14px); opacity: 0; } }

@@ -1,0 +1,149 @@
+{
+  "domain": "d4",
+  "variant": 8,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "2024-yil 15-noyabrdagi O‘RQ-1002-son «Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonunda qaysi institut va mexanizmlar nazarda tutilgan?",
+      "statements": [
+        "1) hududlarda doimiy asosda faoliyat yurituvchi ombudsmanning mintaqaviy vakillari",
+        "2) qiynoqqa solish hollarini aniqlash va oldini olish bo‘yicha jamoatchilik guruhlari",
+        "3) ozodlikdan mahrum etilgan shaxslar murojaat qilishi uchun «Ombudsman qutisi»",
+        "4) ombudsmanning sudlarga ish bo‘yicha majburiy ko‘rsatma berish huquqi"
+      ],
+      "options": ["1, 2, 3", "1, 2, 4", "2, 3, 4", "1, 3"],
+      "answer": {"index": 0},
+      "explanation": "Yangi Qonun doimiy faoliyat yurituvchi mintaqaviy vakillarni, qiynoqlarni aniqlash va oldini olish bo‘yicha jamoatchilik guruhlarini hamda mahkumlar uchun «Ombudsman qutisi» mexanizmini joriy etgan (1, 2, 3 to‘g‘ri). Ombudsman sudlarga ko‘rsatma bermaydi va sud vakolatiga kiradigan masalalarni ko‘rib chiqmaydi; u fuqarolar manfaatini ko‘zlab sudga ariza va da’vo bilan murojaat qilishi mumkin, xolos (4 xato).",
+      "source": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun (O‘RQ-1002), 24, 43, 48-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 22,
+      "topic": "Mintaqaviy vakillar va qiynoqlarning oldini olish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Jamoatchilik nazorati to‘g‘risida»gi Qonunga ko‘ra qaysi sohalarda jamoatchilik nazoratini amalga oshirish shu Qonun bilan emas, ALOHIDA qonunchilik bilan tartibga solinadi?",
+      "statements": [
+        "1) saylovlarga tayyorgarlik ko‘rish va ularni o‘tkazish",
+        "2) dastlabki tergov",
+        "3) davlat xizmatlarini ko‘rsatish",
+        "4) jazolarni ijro etish",
+        "5) ijtimoiy sheriklik doirasidagi loyihalarni bajarish"
+      ],
+      "options": ["1, 3, 5", "2, 3, 4", "1, 2, 4, 5", "1, 2, 4"],
+      "answer": {"index": 3},
+      "explanation": "2-moddaning uchinchi qismiga ko‘ra referendum va saylovlar, mudofaa, jamoat xavfsizligi va huquq-tartibot, tezkor-qidiruv faoliyati, surishtiruv, dastlabki tergov, sud ishlarini yuritish va jazolarni ijro etish sohasidagi jamoatchilik nazorati alohida qonunchilik bilan tartibga solinadi. Davlat xizmatlarini ko‘rsatish va ijtimoiy sheriklik loyihalarini bajarish esa 4-moddaga ko‘ra aynan shu Qonun bo‘yicha jamoatchilik nazorati obyekti hisoblanadi.",
+      "source": "«Jamoatchilik nazorati to‘g‘risida»gi Qonun, 2, 4-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 46,
+      "topic": "Jamoatchilik nazorati qonunining qo‘llanish doirasi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Mudofaa to‘g‘risida»gi Qonunga ko‘ra vakolatlarni moslashtiring: I — O‘zbekiston Respublikasi Prezidenti — Qurolli Kuchlar Oliy bosh qo‘mondoni; II — O‘zbekiston Respublikasi Vazirlar Mahkamasi.",
+      "statements": [
+        "1) urush holati, umumiy yoki qisman safarbarlik e’lon qiladi",
+        "2) qurol-yarog‘ va harbiy texnika eksporti hamda importi ustidan nazorat olib boradi",
+        "3) harbiy oliy ta’lim muassasalarini tashkil etadi, qayta tashkil etadi va tugatadi",
+        "4) harbiy xizmatchilarning moddiy va ijtimoiy-maishiy ta’minoti masalalarini hal etadi",
+        "5) oliy harbiy unvonlarni beradi"
+      ],
+      "options": ["I – 1, 2, 5; II – 3, 4", "I – 1, 3, 5; II – 2, 4", "I – 1, 5; II – 2, 3, 4", "I – 3, 5; II – 1, 2, 4"],
+      "answer": {"index": 1},
+      "explanation": "8-moddaga ko‘ra Prezident Konstitutsiyada belgilangan tartibda urush holati va safarbarlik e’lon qiladi, harbiy oliy va o‘rta maxsus ta’lim muassasalarini tashkil etadi va tugatadi, oliy harbiy unvonlarni beradi. 9-moddaga ko‘ra Vazirlar Mahkamasi qurol-yarog‘ eksporti va importini nazorat qiladi hamda harbiy xizmatchilarning moddiy va ijtimoiy-maishiy ta’minoti masalalarini hal etadi.",
+      "source": "«Mudofaa to‘g‘risida»gi Qonun, 8, 9-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 50,
+      "topic": "Prezident va Vazirlar Mahkamasining mudofaa sohasidagi vakolatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«Iste’molchilarning huquqlarini himoya qilish to‘g‘risida»gi Qonunga ko‘ra iste’molchi o‘z huquqlarining buzilishi bilan bog‘liq da’vo bilan sudga murojaat qilganda davlat boji masalasi qanday hal etiladi?",
+      "options": ["davlat bojining yarmini to‘laydi", "faqat birinchi instansiyada ozod qilinadi", "davlat boji to‘lashdan ozod qilinadi", "da’vo qanoatlantirilgach bojni to‘laydi"],
+      "answer": {"index": 2},
+      "explanation": "29-moddaga ko‘ra iste’molchilar o‘z huquqlarining buzilishi bilan bog‘liq da’volar bo‘yicha davlat boji to‘lashdan ozod qilinadi; nazorat organlari va iste’molchilarning jamoat birlashmalari ham iste’molchilar manfaatini ko‘zlab qo‘zg‘atgan da’volar bo‘yicha ozod. Da’vo javobgar, iste’molchi joylashgan yoki zarar yetkazilgan joydagi sudga taqdim etiladi.",
+      "source": "«Iste’molchilarning huquqlarini himoya qilish to‘g‘risida»gi Qonun, 29-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 12,
+      "topic": "Iste’molchi huquqlarini sud orqali himoya qilish"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunga ko‘ra asoslarni moslashtiring: I — ma’muriy organ ish yuritishni TO‘XTATIB TURISHGA haqli bo‘lgan hollar; II — ma’muriy organ ish yuritishni TUGATISHI SHART bo‘lgan hollar.",
+      "statements": [
+        "1) ishtiroki zarur bo‘lgan manfaatdor shaxslarning uzrli sabablarga ko‘ra kelmaganligi",
+        "2) ishtiroki zarur bo‘lgan manfaatdor shaxslarning uzrsiz sabablarga ko‘ra kelmaganligi",
+        "3) ariza uni bergan shaxs tomonidan chaqirib olinganligi",
+        "4) manfaatdor shaxsning talabiga ko‘ra ekspertiza tayinlanganligi",
+        "5) ayni ish ayni ishtirokchilar bilan sudning ish yurituvida bo‘lishi",
+        "6) xatolarni to‘g‘rilash va yetishmayotgan hujjatlarni taqdim etish imkoniyati berilganligi"
+      ],
+      "options": ["I – 1, 4, 6; II – 2, 3, 5", "I – 1, 2, 4; II – 3, 5, 6", "I – 4, 6; II – 1, 2, 3, 5", "I – 1, 3, 4; II – 2, 5, 6"],
+      "answer": {"index": 0},
+      "explanation": "37-moddaga ko‘ra ish yuritish manfaatdor shaxslar uzrli sabab bilan kelmaganda, ularning talabi bilan ekspertiza tayinlanganda va xatolarni tuzatish imkoniyati berilganda to‘xtatib turiladi. 39-moddaga ko‘ra uzrsiz kelmaslik, ariza yoki shikoyatning chaqirib olinishi hamda ayni ishning yuqori organ yoki sud ish yurituvida bo‘lishi ish yuritishni tugatish asoslaridir. Asosiy farq «uzrli» va «uzrsiz» kelmaslikda.",
+      "source": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun, 37, 39-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 52,
+      "topic": "Ma’muriy ish yuritishni to‘xtatib turish va tugatish"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«Tabiatni muhofaza qilish to‘g‘risida»gi Qonunga ko‘ra alohida muhofaza etiladigan tabiiy hududlar va obyektlar qatoriga qaysilari kiradi?",
+      "statements": [
+        "1) davlat qo‘riqxonalari",
+        "2) buyurtmaxonalar (zakazniklar)",
+        "3) sanoat zonalari",
+        "4) O‘zbekiston Respublikasi Qizil kitobiga kiritilgan hayvonlar va o‘simliklar",
+        "5) qishloq xo‘jaligi ekin maydonlari"
+      ],
+      "options": ["1, 3, 4", "2, 4, 5", "1, 2, 5", "1, 2, 4"],
+      "answer": {"index": 3},
+      "explanation": "2-moddaga ko‘ra alohida muhofaza etiladigan tabiiy hududlar va obyektlarga davlat qo‘riqxonalari, milliy bog‘lar, buyurtmaxonalar (zakazniklar), tabiat yodgorliklari, botanika va zoologiya bog‘lari, dendrariylar, shuningdek Xalqaro Qizil kitobga va O‘zbekiston Qizil kitobiga kiritilgan hayvonlar va o‘simliklar kiradi. Sanoat zonalari va ekin maydonlari bu toifaga kiritilmagan.",
+      "source": "«Tabiatni muhofaza qilish to‘g‘risida»gi Qonun, 2-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 30,
+      "topic": "Alohida muhofaza etiladigan tabiiy hududlar"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 45,
+      "topic": "Axborot berishni rad etish va asosiy tushunchalar",
+      "a": {
+        "stem": "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonunga ko‘ra so‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar so‘rov olingan sanadan e’tiboran necha kunlik muddat ichida yuboriladi?",
+        "kind": "number",
+        "accepted": ["5", "besh"],
+        "show": "5 kun",
+        "explanation": "10-moddaga ko‘ra rad etish haqidagi xabar besh kunlik muddat ichida yuboriladi va unda rad etish sababi ko‘rsatiladi; qonunga xilof rad etilgan shaxs zararni qoplashni talab qilishga haqli.",
+        "source": "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonun, 10-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Identifikatsiya qilish imkonini beruvchi rekvizitlari qo‘yilgan holda moddiy jismda qayd etilgan axborot shu Qonunda qanday ataladi?",
+        "kind": "text",
+        "accepted": ["hujjatlashtirilgan axborot", "hujjatlashtirilgan"],
+        "show": "Hujjatlashtirilgan axborot",
+        "explanation": "3-moddaga ko‘ra bunday axborot hujjatlashtirilgan axborotdir; maxfiy axborot va ommaviy axborot ham aynan hujjatlashtirilgan axborotning turlari sifatida ta’riflangan.",
+        "source": "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi Qonun, 3-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 31,
+      "topic": "Huquqiy madaniyatni yuksaltirishni muvofiqlashtirish",
+      "a": {
+        "stem": "PF-5618-son Farmonga ko‘ra jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish sohasida muvofiqlashtiruvchi davlat organi etib qaysi vazirlik belgilangan?",
+        "kind": "text",
+        "accepted": ["adliya vazirligi", "o‘zbekiston respublikasi adliya vazirligi", "o'zbekiston respublikasi adliya vazirligi", "adliya"],
+        "show": "Adliya vazirligi",
+        "explanation": "Farmonning 5-bandiga ko‘ra Adliya vazirligi muvofiqlashtiruvchi davlat organi etib belgilangan va unga qonunchilik mazmunini aholiga yetkazish sifatini oshirish kabi qo‘shimcha vazifalar yuklatilgan.",
+        "source": "PF-5618-son Farmon (09.01.2019), 5-band · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Aholining huquqiy savodxonligini oshirishga munosib hissa qo‘shgan davlat organlari va tashkilotlar xodimlari uchun Farmon bilan qanday ko‘krak nishonini ta’sis etish taklifi ma’qullangan?",
+        "kind": "text",
+        "accepted": ["huquqiy targ‘ibot ishlari a’lochisi", "huquqiy targ'ibot ishlari a'lochisi", "huquqiy targʻibot ishlari aʼlochisi", "huquqiy targ‘ibot ishlari a'lochisi", "huquqiy targibot ishlari alochisi"],
+        "show": "«Huquqiy targ‘ibot ishlari a’lochisi»",
+        "explanation": "Farmonning 6-bandida «Huquqiy targ‘ibot ishlari a’lochisi» ko‘krak nishonini ta’sis etish taklifi ma’qullangan, 7-bandida esa Vazirlar Mahkamasiga ikki oyda uning nizomini tasdiqlash topshirilgan.",
+        "source": "PF-5618-son Farmon (09.01.2019), 6, 7-bandlar · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

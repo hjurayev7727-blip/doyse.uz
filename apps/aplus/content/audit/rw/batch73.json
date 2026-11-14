@@ -1,0 +1,596 @@
+{
+ "batch": 73,
+ "questions": [
+  {
+   "id": 2333,
+   "type": "single",
+   "stem": "Ijro xati taqdim etish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 yil",
+     "1 yil",
+     "5 yil",
+     "2 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "80-modda: ijro xati yozilgan kundan boshlab 3 yil.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 80-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2442,
+   "type": "single",
+   "stem": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonunning 7-moddasiga muvofiq quyidagilardan qaysilari O‘zbekiston Respublikasining milliy boyligi, mulki hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "yer va yer osti boyliklari",
+     "suv va o‘rmonlar, o‘simlik va hayvonot dunyosi",
+     "chet el investorlariga tegishli ulushlar",
+     "respublikaning ma'naviy boyliklari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7-moddaning ikkinchi qismi yer, yer osti boyliklari, suv va o‘rmonlar, o‘simlik va hayvonot dunyosi, tabiiy va boshqa resurslar hamda ma'naviy boyliklarni milliy boylik deb sanaydi; chet el investorlarining ulushlari bu ro‘yxatga kirmaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2668,
+   "type": "single",
+   "stem": "Qonunchilik palatasi deputatiga nisbatan qaysi cheklovlar belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Bir paytning o‘zida Senat a'zosi bo‘lishi mumkin emas",
+     "Jo‘qorg‘i Kenges, viloyat, tuman va shahar vakillik organlarining deputati bo‘lishi mumkin emas",
+     "Ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan faoliyat bilan shug‘ullanishi mumkin emas",
+     "Siyosiy partiyaga a'zo bo‘lishi mumkin emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-modda uchta cheklovni belgilaydi. Partiyaviy a'zolikni to‘xtatib turish talabi esa 13 va 15-moddalarga ko‘ra faqat Spiker va uning o‘rinbosarlariga taalluqli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 6 va 13-moddalar",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": true
+  },
+  {
+   "id": 3014,
+   "type": "single",
+   "stem": "Nikoh tuzish yoshi va uni kamaytirish tartibi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16 yosh · FHDY uzrli sabablarda 2 yilga kamaytiradi",
+     "20 yosh · kamaytirish mumkin emas",
+     "17 yosh · sud 1 yilga kamaytiradi",
+     "18 yosh · hokim uzrli sabablarda ko‘pi bilan 1 yilga kamaytiradi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Oila kodeksining 15-moddasi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 3-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 957,
+   "type": "single",
+   "stem": "Fuqaroning huquq layoqati qachon vujudga keladi va qachon tugaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolik olingan paytdan chiqqan paytgacha",
+     "18 yoshga to‘lgan paytdan vafot etgunga qadar",
+     "14 yoshga to‘lgandan 60 yoshga to‘lguncha",
+     "Tug‘ilgan paytdan vafot etgan paytgacha"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "17-modda: huquq layoqati tug‘ilgan paytdan boshlab vujudga keladi va vafot etganda tugaydi; u barcha fuqarolar uchun teng.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 837,
+   "type": "single",
+   "stem": "Jinoyat huquqining maqsadi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jinoyatlarni tergov qilish va dalillarni to‘plash, jinoyatlarning oldini olish esa boshqa sohalar vazifasi",
+     "Faqat aybdorlarni jazolash orqali qasos olish, shaxs va jamiyat manfaatlarini muhofaza qilish bu maqsadga kirmaydi",
+     "Shaxs, jamiyat va davlat manfaatlarini jinoiy tajovuzlardan muhofaza qilish hamda huquqbuzarliklarning oldini olish",
+     "Faqat sud jarayonini tashkil etish va hukm chiqarish tartibini belgilash, moddiy normalarni belgilash emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "7-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 7-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 919,
+   "type": "single",
+   "stem": "Nikoh shartnomasi qachon tuzilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat nikoh ro‘yxatga olinishidan oldin",
+     "Nikohgacha ham, nikoh davomida ham",
+     "Faqat nikohdan keyin, bir yil o‘tgach",
+     "Faqat ajrashish arizasi berilishidan oldin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Oila kodeksining 30-moddasi: nikoh shartnomasi nikoh davlat ro‘yxatiga olingunga qadar ham, nikoh davrida ham tuzilishi mumkin; nikohgacha tuzilgan shartnoma nikoh qayd etilgan kundan kuchga kiradi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 6-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1464,
+   "type": "single",
+   "stem": "Farmonda OAV (ommaviy axborot vositalari) ning roli nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolarga bevosita huquqiy maslahat berish",
+     "Qonun buzilishlarini xabar qilib, tergov olib borish",
+     "Huquqiy bilimlarni ommalashtirishga ko'maklashish",
+     "Davlat buyurtmalarini bajarish va reklama qilish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PF-5618: OAV huquqiy bilimlarni keng jamoatchilikka yetkazishda muhim vositachi.",
+   "source_note": "O‘zbekiston Respublikasi Prezidentining 09.01.2019 yildagi PF-5618-son Farmoni, 1-ilova (Konsepsiya), 3-bob",
+   "difficulty": 2,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": true
+  },
+  {
+   "id": 179,
+   "type": "single",
+   "stem": "JPKga ko‘ra dastlabki tergov muddati qancha va u qanday uzaytiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy; viloyat prokurori 2 oygacha uzaytirishi mumkin",
+     "3 oy; viloyat prokurori 5 oygacha, Bosh prokuror 7 oygacha uzaytiradi",
+     "2 oy; murakkab ishlarda 3, 6 va 12 oygacha uzaytiriladi",
+     "6 oy; Bosh prokuror 24 oygacha uzaytirishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK 351-modda: dastlabki tergov jinoyat ishi qo‘zg‘atilgan kundan boshlab uch oydan oshmagan muddatda tamomlanadi; bu muddat Qoraqalpog‘iston Respublikasi, viloyat, Toshkent shahar prokurori tomonidan besh oygacha, keyinchalik faqat Bosh prokuror yoki uning o‘rinbosarlari tomonidan yetti oygacha uzaytirilishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 351-modda",
+   "difficulty": 3,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 166,
+   "type": "single",
+   "stem": "MJtK 21-moddasiga ko‘ra kam ahamiyatli ma'muriy huquqbuzarlik sodir etilganda qanday choralar ko‘rilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har doim eng kam jarima qo‘llanadi, ish sudga yuborilmaydi",
+     "Sud huquqbuzarni javobgarlikdan ozod etib, ogohlantirish bilan kifoyalanishi mumkin",
+     "Jinoyat sifatida ko‘riladi va ish prokurorga yuboriladi",
+     "Hech qanday chora ko‘rilmaydi, protokol ham tuzilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJtK 21-modda: kam ahamiyatli huquqbuzarlikda sud huquqbuzarni ma'muriy javobgarlikdan ozod etib, ogohlantirish bilan kifoyalanishi mumkin. Ishni ko‘rayotgan boshqa organ (mansabdor shaxs) bunday xulosaga kelsa, ish 308¹-moddadagi tartibda sudga yuboriladi.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 1183,
+   "type": "single",
+   "stem": "Fuqarolikka qabul qilish, uni tiklash yoki undan chiqish to‘g‘risidagi iltimosnomani O‘zbekistonda yashovchi shaxs qaysi organga topshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konsullik muassasasiga",
+     "Hokimlikka",
+     "Adliya vazirligiga",
+     "Ichki ishlar organiga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "37-modda: O‘zbekistonda yashayotgan shaxs ichki ishlar organiga, xorijda yashovchi esa konsullik muassasasiga topshiradi.",
+   "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2733,
+   "type": "single",
+   "stem": "Mansabdor shaxs oddiy fuqarodan farqli ravishda ma'muriy javobgarlikda qanday munosabatda bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir xil — mansabdor va fuqaro uchun jarima miqdori farq qilmaydi",
+     "Mansabdor shaxs uchun jarima miqdori ko'proq bo'lishi mumkin",
+     "Mansabdor shaxs ma'muriy javobgarlikka umuman tortilmaydi",
+     "Mansabdor shaxs har doim faqat jinoiy javobgarlikka tortiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJtK 15-modda mansabdor shaxslarning ma'muriy javobgarligini alohida belgilaydi; Maxsus qism sanksiyalarida mansabdor shaxslar uchun jarima miqdori odatda fuqarolarnikidan yuqori belgilanadi.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 15-modda va Maxsus qism",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 338,
+   "type": "single",
+   "stem": "Er-xotinning umumiy mulki nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nikohgacha har biriga tegishli bo‘lgan mulk",
+     "Nikoh davridagi birgalikda orttirilgan mulk",
+     "Faqat nikoh davrida olingan uy-joy mulki",
+     "Faqat nikoh davridagi bankdagi pul mablag‘lari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Oila kodeksi 23-modda: er va xotinning nikoh davomida orttirgan mol-mulklari, agar qonun yoki nikoh shartnomasida boshqacha ko‘rsatilmagan bo‘lsa, ularning birgalikdagi umumiy mulki hisoblanadi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 202,
+   "type": "single",
+   "stem": "Soliq to‘lovchining huquqlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Soliq qonunchiligi haqida axborot olish",
+     "Ortiqcha to‘langan summani qaytarib olish",
+     "Soliq organi qarori ustidan shikoyat qilish",
+     "Sud orqali himoyalanish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Soliq kodeksining 21-moddasi: soliq to‘lovchilar soliq qonunchiligi haqida bepul axborot olish, ortiqcha to‘langan yoki undirilgan summalarni qaytarib olish, soliq organlari qarorlari va harakatlari ustidan belgilangan tartibda (shu jumladan sudga) shikoyat qilish huquqiga ega.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 2256,
+   "type": "matching",
+   "stem": "Muhofaza etiladigan tabiiy hudud toifasi va uning asosiy vazifasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Davlat qo'riqxonasi",
+     "Milliy bog'",
+     "Buyurtma qo'riqxona",
+     "Davlat tabiat yodgorligi"
+    ],
+    "right": [
+     "Muhofaza bilan birga cheklangan turizm va rekreatsiya",
+     "Noyob yakka tabiiy obyektni (g'or, sharshara, qadimiy daraxt) saqlash",
+     "Tabiiy majmuani qat'iy muhofaza qilish — xo'jalik faoliyati taqiqlanadi",
+     "Muayyan tabiiy resurs yoki turlarni saqlash va tiklash"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     3,
+     1
+    ]
+   },
+   "explanation": "“Muhofaza etiladigan tabiiy hududlar to‘g‘risida”gi qonun: davlat qo‘riqxonalari (18–20-moddalar) — qat'iy muhofaza rejimi; buyurtma qo‘riqxonalar (30–32-moddalar) — ayrim tabiiy resurslarni saqlash/tiklash; davlat tabiat yodgorliklari (26–28-moddalar) — noyob tabiiy obyektlar; milliy bog‘lar (45-modda) — muhofaza va cheklangan rekreatsiya.",
+   "source_note": "“Muhofaza etiladigan tabiiy hududlar to‘g‘risida”gi qonun (710-II, 03.12.2004), 5, 18–32, 45-moddalar",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2885,
+   "type": "matching",
+   "stem": "PF-5618 Farmonida tilga olingan loyiha (resurs)ni uning mazmuni bilan moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Advice.uz",
+     "Lex.uz",
+     "Huquqiy axborot kuni",
+     "Street law"
+    ],
+    "right": [
+     "Mahallalarda mutaxassislarning aholiga huquqiy tushuntirishlari",
+     "Yoshlarga o‘z huquqlarini himoya qilishni amaliy o‘rgatish",
+     "Onlayn huquqiy axborot va maslahat tizimi",
+     "Qonunchilik ma'lumotlari milliy bazasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "PF-5618: Advice.uz huquqiy axborot tizimini ishga tushirish; mahallalarda «Huquqiy axborot kuni» — advokat, notarius va boshqa mutaxassislar tomonidan aholiga huquqiy tushuntirishlar; «Street law» (Ko‘cha huquqi) — yoshlarga huquqlarini himoya qilishning amaliy mexanizmlarini o‘rgatish (huquqshunos talabalar jalb qilinadi). Lex.uz — qonunchilik ma'lumotlari milliy bazasi.",
+   "source_note": "O‘zbekiston Respublikasi Prezidentining 09.01.2019 yildagi PF-5618-son Farmoni va 1-ilovasi",
+   "difficulty": 3,
+   "document_id": 31,
+   "pool": "practice",
+   "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+   "lockType": true
+  },
+  {
+   "id": 2566,
+   "type": "matching",
+   "stem": "Ro'yxatdan o'tish bosqichlari va tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ariza berish",
+     "Ko'rib chiqish",
+     "Ro'yxatdan o'tganlik guvohnomasi",
+     "Rad etish"
+    ],
+    "right": [
+     "Ijobiy qaror bilan beriladi",
+     "Bir oy ichida adliya organi tomonidan",
+     "Ustav, ta'sis yig'ilishi bayonnomasi va boshqa hujjatlar bilan",
+     "Asoslantirilgan bo'ladi — ustidan sudga shikoyat qilish mumkin"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "explanation": "NNT (jamoat birlashmasi)ni davlat ro‘yxatidan o‘tkazish: ariza ustav, ta'sis yig‘ilishi bayonnomasi va boshqa hujjatlar bilan beriladi; adliya organi hujjatlarni bir oy ichida ko‘rib chiqadi; ijobiy qarorda guvohnoma beriladi; rad etishda sabab ko‘rsatiladi va u ustidan sudga shikoyat qilish mumkin.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun; VMning 10.03.2014 yildagi 57-son qarori bilan tasdiqlangan Nizom",
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1310,
+   "type": "single",
+   "stem": "Bolaning huquqlarini ta’minlash kimning majburiyati?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlatning",
+     "Faqat mahalla fuqarolar yig‘inining",
+     "Faqat ta’lim muassasasining",
+     "Faqat ota-onaning"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 78-moddasi: bolaning huquqlari, erkinliklari va qonuniy manfaatlarini ta’minlash hamda himoya qilish, uning to‘laqonli rivojlanishi uchun eng yaxshi shart-sharoitlarni yaratish davlatning majburiyatidir.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 10-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 969,
+   "type": "single",
+   "stem": "Eks-Prezidentning hayoti va sog‘lig‘i qanday summada va qaysi hisobdan majburiy davlat sug‘urtasidan o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalliy byudjet hisobidan, eng kam ish haqining yuz baravari miqdorida",
+     "Eks-Prezidentning o‘z mablag‘lari hisobidan, kelishilgan summada",
+     "Amaldagi Prezidentning oylik mansab maoshiga teng summada, sug‘urta tashkiloti hisobidan",
+     "Davlat byudjeti mablag‘lari hisobidan, amaldagi Prezidentning yillik mansab maoshiga teng summada"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "4-moddaning oltinchi qismi sug‘urta bazasini amaldagi Prezidentning yillik mansab maoshi bilan, manbani esa davlat byudjeti mablag‘lari bilan bog‘laydi.",
+   "source_note": "«O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 40,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 31,
+   "type": "single",
+   "stem": "“Davlat tili haqida”gi qonunga muvofiq O‘zbekiston Respublikasining davlat tili qaysi til hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbek va rus tillari teng maqomda",
+     "Rus tili",
+     "O‘zbek tili",
+     "Har bir hududda ko‘pchilik aholi so‘zlashadigan til"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1-modda yagona jumladan iborat: O‘zbekiston Respublikasining davlat tili o‘zbek tilidir (167-I, 21.12.1995).",
+   "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 1,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2398,
+   "type": "single",
+   "stem": "“Ommaviy axborot vositalari to‘g‘risida”gi qonunning 5¹-moddasiga ko‘ra quyidagilardan qaysilari OAVni davlat tomonidan qo‘llab-quvvatlash yo‘llari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "soliqlar hamda boshqa majburiy to‘lovlar va tariflar bo‘yicha imtiyozlar berish",
+     "davlat subsidiyalari, grantlari va ijtimoiy buyurtmalari orqali moliyaviy qo‘llab-quvvatlash",
+     "tahririyat bosh muharrirlarini davlat organi tomonidan tayinlash",
+     "tahririyatlar xodimlarini tayyorlash va malakasini oshirishga ko‘maklashish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5¹-modda oltita yo‘lni sanaydi; bosh muharrirni tayinlash ular orasida yo‘q — 16-moddaga ko‘ra bu muassisning vakolati.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 5¹-modda",
+   "difficulty": 3,
+   "document_id": 48,
+   "pool": "practice",
+   "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1814,
+   "type": "single",
+   "stem": "“Jamoatchilik nazorati to‘g‘risida”gi qonunga ko‘ra jamoatchilik nazorati subyektlarining zimmasida qanday majburiyatlar bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 4",
+     "1, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "davlat organlarining va ular mansabdor shaxslarining o‘z vakolatlari doirasidagi faoliyatiga aralashmaslik",
+     "fuqarolarning sha'ni va qadr-qimmati kamsitilishiga, shaxsiy hayotiga aralashishga yo‘l qo‘ymaslik",
+     "nazorat natijalarini faqat davlat organining roziligi bilan e'lon qilish",
+     "tarqatilishi qonun bilan cheklangan axborotning maxfiyligiga rioya etish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15-moddaning uchinchi qismi oltita majburiyatni belgilaydi. Natijalarni e'lon qilish esa majburiyat emas, balki shu moddaning birinchi qismidagi huquq bo‘lib, davlat organi roziligi talab etilmaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": true
+  }
+ ]
+}

@@ -1,0 +1,864 @@
+{
+ "items": [
+  {
+   "id": 2276,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 80-moddasi) Ota-onalik huquqidan mahrum qilish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ota-onalik huquqidan mahrum qilish sud tartibida amalga oshiriladi",
+     "2) bunday ishlar faqat ota yoki onaning da’vosiga binoan ko‘riladi, prokuror da’vo qo‘zg‘ata olmaydi",
+     "3) ish prokuror hamda vasiylik va homiylik organi ishtirokida ko‘rib chiqiladi",
+     "4) sud ishni ko‘rishda mahrum qilinayotgan ota-onadan bolaga aliment undirish masalasini ham hal qiladi",
+     "5) hal qiluv qarori kuchga kirgach, sud uning ko‘chirmasini o‘n kun ichida FHDYo organiga yuboradi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3, 5",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2277,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 61-moddasi) Lola va Sardor o‘zaro nikohda emas; ularning o‘g‘li 2026-yil 2-fevralda tug‘ildi va tug‘ruqdan so‘ng Lola vafot etdi. Sardor o‘zini bolaning otasi deb tan oladi. Kodeksga ko‘ra Sardorning otaligi qaysi tartibda belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sud tartibida, Sardorning otalikni belgilash haqidagi da’vosiga binoan",
+     "Sardorning arizasiga binoan, vasiylik va homiylik organi bilan kelishilgan holda",
+     "Sardorning arizasiga binoan, tuman prokurori bilan kelishilgan holda",
+     "Bolaning buvisi va Sardorning FHDYo organiga bergan birgalikdagi arizasiga binoan"
+    ]
+   }
+  },
+  {
+   "id": 2287,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 120-moddasi) Sud qaysi hollarda er (xotin)ni yordamga muhtoj mehnatga layoqatsiz xotin (er)ga ta’minot berish majburiyatidan ozod qilishi yoxud bu majburiyatni muayyan muddat bilan cheklashi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ta’minot talab qilayotgan tomon nikohdan ajralgan paytdan boshlab bir yil ichida mehnatga layoqatsiz bo‘lib qolgan",
+     "2) er-xotin nikohda qisqa vaqt mobaynida bo‘lgan",
+     "3) nikohdan ajratish ta’minot talab qilayotgan tomonning noloyiq xulq-atvori tufayli bo‘lgan",
+     "4) ta’minot talab qilayotgan tomon nikohdan ajralgan paytdan boshlab besh yil ichida pensiya yoshiga yetgan",
+     "5) mehnatga layoqatsizlik spirtli ichimliklarni suiiste’mol qilish oqibatida yuz bergan"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2322,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 218-moddasi) Er-xotinning o‘zaro roziligi bo‘lganda nikohdan ajralish fuqarolik holati dalolatnomalarini yozish organiga ariza berilgan kundan boshlab ___ muddat o‘tgach qayd etiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir oy",
+     "uch oy",
+     "olti oy",
+     "o‘n kun"
+    ]
+   }
+  },
+  {
+   "id": 2366,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 40, 42, 43 va 55-moddalari) Holatni Oila kodeksida unga nisbatan belgilangan tartib (oqibat) bilan moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Farzandsiz er-xotin ajralishga o‘zaro rozi, mulkiy nizo yo‘q",
+     "Eri 4 yilga ozodlikdan mahrum qilingan, 2 bolasi bor, nizo yo‘q; xotini ariza berdi",
+     "Voyaga yetmagan bolasi bor er-xotindan biri ajralishga qarshi",
+     "Er-xotin oila qurish maqsadisiz soxta nikoh qayd qildirgan"
+    ],
+    "right": [
+     "Sudda ko‘riladi; sud yarashish uchun olti oygacha muhlat tayinlashi mumkin",
+     "FHDYo organida er-xotindan birining arizasiga ko‘ra ajratiladi",
+     "Sud qarori bilan nikoh tuzilgan vaqtidan boshlab haqiqiy emas hisoblanadi",
+     "FHDYo organida er-xotinning o‘zaro roziligiga ko‘ra ajratiladi"
+    ]
+   }
+  },
+  {
+   "id": 2393,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 50, 81 va 203-moddalari) Organni Oila kodeksida unga yuklatilgan vakolat bilan moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Fuqarolik holati dalolatnomalarini yozish bo‘limi",
+     "Vasiylik va homiylik organi",
+     "Sud",
+     "Fuqarolar yig‘ini raisi"
+    ],
+    "right": [
+     "Nikohni haqiqiy emas deb topish",
+     "Shaharcha, qishloq va ovullarda o‘limni qayd etish",
+     "Tuman va shaharlarda nikoh tuzilishini qayd etish",
+     "Ota-onasi huquqdan mahrum qilingan bolani qaramog‘iga olish"
+    ]
+   }
+  },
+  {
+   "id": 2464,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 17-moddasi) 56 yoshli Rustam va 53 yoshli Zuhra FHDYo organiga nikoh tuzish haqida ariza berdi. Ularning nikohdan oldingi tibbiy ko‘rigi qanday tartibda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Majburiy tarzda, davlat sog‘liqni saqlash muassasasida bepul",
+     "O‘z roziligi bilan, davlat sog‘liqni saqlash muassasasida bepul",
+     "Majburiy tarzda, o‘zlari tanlagan xususiy klinikada pullik",
+     "O‘tkazilmaydi, FHDYo organi faqat ma’lumotnoma talab qiladi"
+    ]
+   }
+  },
+  {
+   "id": 2518,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 82-moddasi) Ota-onalik huquqini tiklashga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ota-ona o‘z xulq-atvorini, turmush tarzini va (yoki) bola tarbiyasiga munosabatini o‘zgartirgan hollarda huquq tiklanishi mumkin",
+     "2) huquq vasiylik va homiylik organining qarori bilan tiklanadi",
+     "3) o‘n yoshga to‘lgan bolaga nisbatan huquqni tiklashga faqat uning roziligi bilan yo‘l qo‘yiladi",
+     "4) bola farzandlikka olingan va farzandlikka olish bekor qilinmagan bo‘lsa ham huquq tiklanishi mumkin",
+     "5) tiklash haqidagi da’vo bilan birga bolani ota-onaga qaytarish talabi ham ko‘rib chiqilishi mumkin"
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 2, 5",
+     "3, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2659,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 24-moddasi) Sardor nikoh davomida umumiy mablag‘ga olingan va o‘z nomiga rasmiylashtirilgan kvartirani xotini Feruzaning notarial tartibda tasdiqlangan roziligini olmay sotdi. Feruza bitim haqida 2026-yil 10-martda bildi. Feruza qanday huquqqa ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bitimni sud tartibida haqiqiy emas deb topishni 2027-yil 10-martgacha talab qilish",
+     "Bitimni sud tartibida haqiqiy emas deb topishni 2029-yil 10-martgacha talab qilish",
+     "Bitimni FHDYo organi orqali bekor qildirish; buning uchun muddat belgilanmagan",
+     "Faqat Sardordan pul kompensatsiyasi talab qilish; bitim haqiqiy bo‘lib qoladi"
+    ]
+   }
+  },
+  {
+   "id": 2695,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 15-moddasi) 16 yosh 8 oylik homilador Lola va 19 yoshli Bekzod nikohdan o‘tmoqchi. Ular nikoh davlat ro‘yxatidan o‘tkaziladigan joydagi tuman hokimiga nikoh yoshini kamaytirish haqida iltimos bilan murojaat qildi. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamaytiriladi: homiladorlik bo‘lsa, hokim yoshni ikki yilgacha kamaytiradi",
+     "Kamaytiriladi: vasiylik va homiylik organining roziligi bilan kamaytirish yetarli",
+     "Kamaytirib bo‘lmaydi: hokim yoshni ko‘pi bilan bir yilga kamaytirishi mumkin",
+     "Kamaytirib bo‘lmaydi: nikoh yoshini faqat sud kamaytirish huquqiga ega"
+    ]
+   }
+  },
+  {
+   "id": 2761,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 119-moddasi) Er-xotin (sobiq er-xotin) o‘rtasida aliment to‘lash haqida kelishuv bo‘lmaganda er yoki xotinga sud tartibida undiriladigan aliment qanday belgilanadi? (Eng kam miqdor — qonunchilikda belgilangan mehnatga haq to‘lash eng kam miqdori.)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Daromadga nisbatan ulushda — eng kam miqdorning 26,5 foizidan kam emas",
+     "Daromadga nisbatan ulushda — eng kam miqdorning 11,75 foizidan kam emas",
+     "Har oyda qat’iy pul summasida — eng kam miqdorning 26,5 foizidan kam emas",
+     "Har oyda qat’iy pul summasida — eng kam miqdorning 11,75 foizidan kam emas"
+    ]
+   }
+  },
+  {
+   "id": 2771,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 212 va 213-moddalari) Nikohni qayd etish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) nikoh nikohlanuvchilarning doimiy yashash yoki vaqtincha turgan joyi bo‘yicha ro‘yxatdan o‘tgan joyidan qat’i nazar qayd etiladi",
+     "2) alohida hollarda nikohni qayd etish kasalxona yoki uyda amalga oshiriladi",
+     "3) nikohlanuvchilar nikoh qayd etilishidan ikki oy ilgari ariza beradilar",
+     "4) ilgari nikohda bo‘lgan shaxs avvalgi nikoh tugatilganligi haqidagi hujjatni ham taqdim etadi",
+     "5) nikohni qayd etish albatta tantanali vaziyatda o‘tkazilishi shart"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2836,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 151-moddasi) Kodeksga ko‘ra farzandlikka olish qaysi organ tomonidan va nimani hisobga olgan holda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vasiylik va homiylik organi tomonidan — prokurorning xulosasi hisobga olinib",
+     "FHDYo organi tomonidan — vasiylik va homiylik organining xulosasi hisobga olinib",
+     "Sud tomonidan — vasiylik va homiylik organlarining xulosasi hisobga olinib",
+     "Tuman hokimi tomonidan — fuqarolar yig‘inining xulosasi hisobga olinib"
+    ]
+   }
+  },
+  {
+   "id": 2859,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 205-moddasi) Namangan shahrida doimiy ro‘yxatda turgan Dilnoza va Javlonning farzandi 2026-yil 3-avgustda Toshkent shahridagi tug‘ruqxonada tug‘ildi. Tug‘ilishni qayd etish bo‘yicha qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch oy ichida; faqat ota-onaning Namangandagi doimiy ro‘yxat joyidagi FHDYo organida",
+     "Bir oy ichida; faqat bola tug‘ilgan Toshkent shahridagi FHDYo organida",
+     "O‘n kun ichida; faqat tug‘ruqxona joylashgan tumandagi FHDYo organida",
+     "Bir oy ichida; bola tug‘ilgan joy va ro‘yxat joyidan qat’i nazar FHDYo organida"
+    ]
+   }
+  },
+  {
+   "id": 2904,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 16 va 52-moddalari) Nikoh tuzishga monelik qiladigan holatlar mavjud bo‘lganda tuzilgan nikohga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) bunday nikohni haqiqiy emas deb topishni faqat er-xotinning o‘zi talab qila oladi",
+     "2) loaqal bittasi ro‘yxatga olingan boshqa nikohda turgan shaxslar o‘rtasidagi nikoh haqiqiy emas deb topiladi",
+     "3) amakivachcha yigit va qiz o‘rtasidagi nikoh 16-moddaga ko‘ra monelik sababli haqiqiy emas",
+     "4) ish hal qilinguniga qadar monelik tugagan bo‘lsa, sud nikohni o‘sha paytdan boshlab haqiqiy deb topishga haqli",
+     "5) muomalaga layoqatsiz deb topilgan shaxs bilan tuzilgan nikoh haqidagi ish vasiylik va homiylik organi ishtirokida ko‘riladi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2962,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 31-moddasi) Nikoh shartnomasida quyidagi shartlardan qaysilarini nazarda tutish MUMKIN?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) er-xotinning barcha mol-mulkiga nisbatan alohida egalik qilish tartibini o‘rnatish",
+     "2) nikohdan ajralganda er va xotindan har biriga beriladigan mulkni aniqlab olish",
+     "3) er-xotin o‘rtasidagi shaxsiy nomulkiy munosabatlarni tartibga solish",
+     "4) er-xotinning bolalarga nisbatan huquq va majburiyatlarini belgilash",
+     "5) bo‘lg‘usi mol-mulkka nisbatan ulushli egalik qilish tartibini o‘rnatish",
+     "6) er yoki xotinning sudga murojaat qilish huquqini cheklash"
+    ],
+    "options": [
+     "2, 3, 6",
+     "1, 4, 5",
+     "1, 2, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3009,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 30-moddasi) Aziz va Malika 2026-yil 5-iyunda yozma shaklda nikoh shartnomasi tuzib, uni notarial tartibda tasdiqlatdi. Ularning nikohi 2026-yil 20-iyulda davlat ro‘yxatiga olindi. Nikoh shartnomasi qaysi kundan boshlab kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 5-iyundan",
+     "2026-yil 5-iyuldan",
+     "2026-yil 20-iyuldan",
+     "2026-yil 20-avgustdan"
+    ]
+   }
+  },
+  {
+   "id": 3019,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 63-moddasi) 30 yoshli Bekzod tug‘ilishni yozish daftarida o‘zi bolaning otasi deb yozilganini 2026-yil 10-fevralda bildi (bundan oldin bilishi mumkin emas edi) va bu yozuvga e’tiroz bildirmoqchi. U qaysi tartibda va qachongacha e’tiroz bildirishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "FHDYo organida, 2026-yil 10-avgustgacha",
+     "Sud tartibida, 2027-yil 10-fevralgacha",
+     "Sud tartibida, 2029-yil 10-fevralgacha",
+     "FHDYo organida, 2026-yil 10-martgacha"
+    ]
+   }
+  },
+  {
+   "id": 86,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14, 16, 33 va 35-moddalari) Ombudsmanning hujjati (taklifi)ni u taqdim etiladigan (kiritiladigan) subyekt bilan moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Faoliyati to‘g‘risidagi yillik ma’ruza",
+     "Xalqaro majburiyatlar bajarilishi yuzasidan muqobil ma’ruza",
+     "Qonunchilik tashabbusi tartibidagi qonunchilik takliflari",
+     "Davlat organlari rahbarlarining axborotini eshitish haqidagi taklif"
+    ],
+    "right": [
+     "Oliy Majlis Qonunchilik palatasi",
+     "Oliy Majlis palatalarining qo‘mitalari",
+     "Oliy Majlisning har ikkala palatasi",
+     "Tegishli xalqaro tashkilotlar"
+    ]
+   }
+  },
+  {
+   "id": 109,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Ombudsmanga shikoyat berish huquqiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston hududida turgan chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar ham shikoyat berishi mumkin",
+     "2) yuridik shaxslar Ombudsmanga shikoyat bilan murojaat qila olmaydi",
+     "3) nodavlat notijorat tashkilotining muayyan shaxs huquqi buzilgani haqidagi shikoyati o‘sha shaxsning roziligi bo‘lsa qabul qilinadi",
+     "4) shikoyat og‘zaki, yozma yoki elektron shaklda berilishi mumkin",
+     "5) jismoniy shaxsning boshqa jismoniy shaxs harakatlari ustidan shikoyati ham ko‘rib chiqiladi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 114,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Anonim murojaatlar Ombudsman tomonidan ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ko‘rib chiqilmaydi",
+     "bir oy ichida ko‘rib chiqiladi",
+     "mintaqaviy vakilga yuboriladi",
+     "prokuraturaga yuboriladi"
+    ]
+   }
+  },
+  {
+   "id": 129,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Ombudsman jismoniy va yuridik shaxslarning murojaatlarini ko‘rib chiqish chog‘ida quyidagilardan qaysi huquqlarga ega?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mansabdor shaxsga ma’muriy jarima solish",
+     "2) mansabdor shaxslardan tushuntirishlar olish (qonunda nazarda tutilgan hollar bundan mustasno)",
+     "3) aniqlanishi lozim bo‘lgan masalalar yuzasidan tashkilotlar va mutaxassislarga xulosalar tayyorlashni topshirish",
+     "4) tashkilot qarorining ijrosini to‘xtatib turish",
+     "5) murojaatni ko‘rib chiqishni sababini ko‘rsatgan holda rad etish"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 193,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Ombudsman lavozimiga nomzodni kim kiritadi va Oliy Majlis palatalari uni qanday ovoz bilan saylaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident; palatalar a’zolari umumiy sonining uchdan ikki qismi ovozi bilan",
+     "Qonunchilik palatasi Spikeri; palatalar a’zolari umumiy sonining ko‘pchilik ovozi bilan",
+     "Senat Raisi; palatalar a’zolari umumiy sonining uchdan ikki qismi ovozi bilan",
+     "Prezident; palatalar a’zolari umumiy sonining ko‘pchilik ovozi bilan"
+    ]
+   }
+  },
+  {
+   "id": 236,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 11, 18 va 51-moddalari) Ombudsman faoliyatining mustaqilligi va kafolatlariga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ombudsman o‘z faoliyatini tashkilotlar va mansabdor shaxslardan mustaqil ravishda, faqat qonunga bo‘ysungan holda amalga oshiradi",
+     "2) Ombudsmanga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin",
+     "3) Ombudsman faoliyati Adliya vazirligi smetasi hisobidan moliyalashtiriladi",
+     "4) Ombudsman Oliy Majlis palatalarining roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi yoki qamoqqa olinishi mumkin emas",
+     "5) Oliy Majlis Qonunchilik palatasi tarqatib yuborilsa, Ombudsman faoliyati to‘xtatib turiladi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 415,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Ombudsmanga beriladigan shikoyatga qo‘yiladigan talablar va uni chaqirib olishga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) shikoyatlar davlat tilida yoki boshqa tillarda berilishi mumkin",
+     "2) Ombudsmanga berilgan shikoyat uchun davlat boji undiriladi",
+     "3) murojaat etuvchi shikoyat yuzasidan qaror qabul qilinguniga qadar uni yozma yoki elektron ariza berib chaqirib olishi mumkin",
+     "4) shikoyat chaqirib olinsa, Ombudsman aniqlangan qonun buzilishlarini bartaraf etish choralarini ko‘ra olmaydi",
+     "5) shikoyatga ilova qilingan hujjatlar, murojaat etuvchi ularni qaytarish haqida yozma ariza bermagan bo‘lsa, qaytarilmaydi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 433,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Ombudsman talabnomasi tezkorlik bilan ko‘rib chiqilishi lozim va ko‘rilgan choralar to‘g‘risida Ombudsmanga, agar boshqa muddat belgilanmagan bo‘lsa, ___ kundan kechiktirmay yozma shaklda xabar qilinishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n",
+     "o‘n besh",
+     "o‘ttiz",
+     "besh"
+    ]
+   }
+  },
+  {
+   "id": 437,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Quyidagi hollardan qaysilarida Ombudsman Oliy Majlis palatalari tomonidan lavozimidan muddatidan ilgari ozod qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) unga nisbatan Bosh prokuror jinoyat ishi qo‘zg‘atgan",
+     "2) u o‘z vakolatlarini zimmasidan soqit qilish to‘g‘risida ariza bergan",
+     "3) u oliy ta’lim muassasasida haq to‘lanadigan pedagogik faoliyat bilan shug‘ullangan",
+     "4) unga nisbatan sudning ayblov hukmi qonuniy kuchga kirgan",
+     "5) u O‘zbekiston Respublikasi fuqaroligini yo‘qotgan"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 4, 5",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 467,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 52-moddasi) Ombudsman va uning o‘rinbosari O‘zbekiston Respublikasi hududida quyidagi transport turlaridan qaysi birida imtiyozli yurish huquqiga EGA EMAS?",
+   "context": null,
+   "payload": {
+    "options": [
+     "havo transporti",
+     "temir yo‘l transporti",
+     "taksi",
+     "shaharlararo avtobus"
+    ]
+   }
+  },
+  {
+   "id": 561,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Ombudsmanning shikoyatni ko‘rib chiqish natijalari yuzasidan beradigan xulosasiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) xulosa harakatida (harakatsizligida) inson huquqlari buzilganligi aniqlangan tashkilot yoki mansabdor shaxsga yuboriladi",
+     "2) xulosada tashkilot qarorini o‘zgartirish yoxud bekor qilish kerakligi haqida tavsiya bo‘lishi mumkin",
+     "3) xulosani olgan tashkilot uni o‘n besh kun ichida ko‘rib chiqib, javob yuborishi shart",
+     "4) xulosa sudning hal qiluv qarori kabi majburiy ijro etiladi",
+     "5) xulosani olgan mansabdor shaxs bir oydan kechiktirmay asoslantirilgan javob yuborishi shart"
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 616,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29, 30, 31 va 32-moddalari) Ombudsmanning ta’sir chorasini uning mazmuni bilan moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ogohlantirish",
+     "Taqdimnoma",
+     "Iltimosnoma",
+     "Talabnoma"
+    ],
+    "right": [
+     "Qonunchilik buzilishiga yo‘l qo‘ymaslik haqida yozma ravishda e’lon qilinadi",
+     "Huquq buzilishida aybdor shaxslarni javobgarlikka tortish to‘g‘risida kiritiladi",
+     "Aniqlangan buzilishlarni, ularning sabab va shart-sharoitlarini bartaraf etish haqida kiritiladi",
+     "Monitoring tashrifida aniqlangan qiynoqqa solish hollarini bartaraf etish uchun kiritiladi"
+    ]
+   }
+  },
+  {
+   "id": 617,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Ombudsman tuman ichki ishlar bo‘limi boshlig‘iga fuqaro huquqlarining aniqlangan buzilishini va unga imkon bergan sabablarni bartaraf etish haqida taqdimnoma kiritdi. Taqdimnoma 2026-yil 2-martda olingan, unda boshqa muddat belgilanmagan. Bo‘lim boshlig‘i ko‘rilgan choralar haqida Ombudsmanga qachongacha va qanday shaklda xabar qilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 12-martgacha, yozma shaklda",
+     "2026-yil 17-martgacha, yozma shaklda",
+     "2026-yil 2-aprelgacha, yozma shaklda",
+     "2026-yil 17-martgacha, og‘zaki yoki yozma shaklda"
+    ]
+   }
+  },
+  {
+   "id": 669,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qonunga ko‘ra Ombudsman kim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud jarayonida fuqarolarning buzilgan huquqlarini himoya qiluvchi va manfaatlarini ifodalovchi advokat",
+     "Inson huquqlari buzilishiga oid ishlarni birinchi instansiyada ko‘rib, majburiy qaror chiqaruvchi sudya",
+     "Inson huquqlariga oid qonunchilikka rioya etilishi ustidan parlament nazoratini olib boruvchi mansabdor shaxs",
+     "Qonunlarning bir xilda ijro etilishi ustidan nazoratni amalga oshiruvchi va ayblovni quvvatlovchi prokuror"
+    ]
+   }
+  },
+  {
+   "id": 679,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) Ombudsman inson huquqlari va erkinliklari sohasida xalqaro hamkorlikni rivojlantirish doirasida nimaga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi nomidan xalqaro shartnomalarni ratifikatsiya qilishga",
+     "Inson huquqlarini himoya qilish bo‘yicha xalqaro tashkilotlarga a’zo bo‘lishga",
+     "Xalqaro sudlarda inson huquqlari bo‘yicha O‘zbekiston nomidan vakillik qilishga",
+     "Chet davlatlar bilan O‘zbekiston nomidan davlatlararo shartnomalar imzolashga"
+    ]
+   }
+  },
+  {
+   "id": 733,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43 va 46-moddalari) Ombudsmanning Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridagi mintaqaviy vakillariga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mintaqaviy vakil bevosita Ombudsmanga hisobdor",
+     "2) mintaqaviy vakilni viloyat hokimi Ombudsman bilan kelishgan holda tayinlaydi",
+     "3) mintaqaviy vakil har yili Ombudsman bilan kelishilgan holda tegishincha Jo‘qorg‘i Kenges, xalq deputatlari viloyat va Toshkent shahar Kengashlariga ma’ruza taqdim etadi",
+     "4) mintaqaviy vakilning faoliyati Oliy Majlis palatalari tasdiqlaydigan nizom bilan tartibga solinadi",
+     "5) mintaqaviy vakil murojaat etuvchiga uning murojaatini ko‘rib chiqish natijalarini xabar qilishi shart"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 764,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Insonning konstitutsiyaviy huquqlari va erkinliklariga rioya etilishi bo‘yicha komissiya kim tomonidan va nimaning asosida tuzilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ombudsman tomonidan — Oliy Majlis palatalari Kengashlarining qaroriga asosan",
+     "Prezident tomonidan — Ombudsmanning taqdimnomasiga asosan",
+     "Vazirlar Mahkamasi tomonidan — Oliy Majlis palatalarining qo‘shma qaroriga asosan",
+     "Oliy Majlis palatalarining Kengashlari tomonidan — Ombudsmanning taqdimnomasiga asosan"
+    ]
+   }
+  },
+  {
+   "id": 787,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Qonunda Ombudsman o‘z faoliyatida hamkorlik qiladigan inson huquqlari bo‘yicha milliy institutlar sifatida xususan qaysilar ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Oliy Majlisning Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani)",
+     "2) Korrupsiyaga qarshi kurashish agentligi",
+     "3) Prezident huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil",
+     "4) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi",
+     "5) O‘zbekiston Respublikasi Bosh prokuraturasi"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 4, 5",
+     "1, 2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 860,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 54-moddasi) Qonunning 54-moddasiga ko‘ra quyidagi hujjatlardan qaysi biri o‘z kuchini yo‘qotgan deb topilgan (qolganlariga esa o‘zgartirish va qo‘shimchalar kiritilgan)?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1997-yil 25-apreldagi 409-I-son Qonun bilan tasdiqlangan kodeks",
+     "2003-yil 29-avgustdagi 523-II-sonli Qonun",
+     "1997-yil 24-apreldagi 392-I-sonli Qonun",
+     "2020-yil 6-yanvardagi O‘RQ-600-sonli Qonun"
+    ]
+   }
+  },
+  {
+   "id": 874,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 57-moddasi) Qonun Senat tomonidan 2024-yil 23-oktabrda ma’qullangan, Prezident tomonidan 2024-yil 15-noyabrda imzolangan va Qonunchilik ma’lumotlari milliy bazasida 2024-yil 18-noyabrda rasmiy e’lon qilingan. Qonun qaysi kundan kuchga kirgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2024-yil 23-oktabrdan",
+     "2024-yil 15-noyabrdan",
+     "2024-yil 18-noyabrdan",
+     "2025-yil 1-yanvardan"
+    ]
+   }
+  },
+  {
+   "id": 882,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Ombudsman inson huquqlarini himoya qilish yuzasidan huquqiy, tashkiliy va boshqa chora-tadbirlar ko‘rishga qaratilgan maxsus ma’ruzani qaysi subyektlarga taqdim etishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentga, Oliy Majlis palatalariga va Vazirlar Mahkamasiga",
+     "Faqat Oliy Majlis Qonunchilik palatasining Spikeriga",
+     "Konstitutsiyaviy sudga, Oliy sudga va Bosh prokurorga",
+     "Faqat Birlashgan Millatlar Tashkilotining qo‘mitalariga"
+    ]
+   }
+  },
+  {
+   "id": 893,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36 va 37-moddalari) Ombudsmanning sudlar bilan hamkorligiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ombudsman Konstitutsiyaviy sud qarorlarining ijrosini to‘xtatib turishga haqli",
+     "2) Ombudsman qonunga muvofiq Konstitutsiyaviy sudga murojaat qilish huquqiga ega",
+     "3) Ombudsman Konstitutsiyaviy sud majlislarida ishtirok etib, ko‘rilayotgan barcha masalalar yuzasidan o‘z nuqtai nazarini bayon etishga haqli",
+     "4) Oliy sud Plenumi qarorlarining loyihalari Ombudsman bilan majburiy kelishiladi",
+     "5) Ombudsman Oliy sud Plenumining inson huquqlari masalalari bo‘yicha majlislarida ishtirok etishga haqli"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 935,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Ombudsman qaysi sifatda inson huquqlari va erkinliklarini himoya qilishning mavjud shakllari hamda vositalarini to‘ldiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi huzuridagi inson huquqlari bo‘yicha kengash sifatida",
+     "Inson huquqlari bo‘yicha milliy institut sifatida",
+     "Adliya vazirligining tarkibiy bo‘linmasi sifatida",
+     "Oliy Majlis palatalarining inson huquqlari bo‘yicha qo‘mitasi sifatida"
+    ]
+   }
+  },
+  {
+   "id": 992,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysilari Ombudsmanning huquqlari jumlasiga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tashkilotlarga va mansabdor shaxslar huzuriga moneliksiz kirish",
+     "2) inson huquqlarini buzgan mansabdor shaxsni lavozimidan chetlatish",
+     "3) fuqarolarning buzilgan huquqlarini himoya qilish to‘g‘risidagi arizalar hamda da’volar bilan sudlarga murojaat etish",
+     "4) Prezidentga, Oliy Majlis palatalariga va Vazirlar Mahkamasiga maxsus ma’ruzalar taqdim etish",
+     "5) harakatlanish erkinligi cheklangan shaxslar saqlanadigan joylarda saqlanayotganlar bilan uchrashuvlar va suhbatlar o‘tkazish"
+    ],
+    "options": [
+     "1, 3, 4, 5",
+     "1, 2, 3, 5",
+     "3, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1044,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Tergov hibsxonasida saqlanayotgan Akmal 2026-yil 5-may kuni soat 10:00 da Ombudsman nomiga yozma shikoyat topshirdi. Qonunga ko‘ra hibsxona ma’muriyati shikoyatni qanday yuborishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Senzurasiz, muhrlangan holda, 6-may soat 10:00 dan kechiktirmay",
+     "Ma’muriyat mazmunini ko‘zdan kechirgach, 8-maydan kechiktirmay",
+     "Senzurasiz, muhrlangan holda, 15-maydan kechiktirmay",
+     "Prokuror ruxsati bilan, 6-may soat 10:00 dan kechiktirmay"
+    ]
+   }
+  },
+  {
+   "id": 1057,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari Ombudsman faoliyatining asosiy prinsiplari sifatida qonunda ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) qonuniylik va mustaqillik",
+     "2) jamoaviylik va yakkaboshchilik",
+     "3) adolatlilik va insonparvarlik",
+     "4) kamsitishga yo‘l qo‘ymaslik",
+     "5) tezkorlik va maxfiylik",
+     "6) xolislik va ochiqlik"
+    ],
+    "options": [
+     "1, 2, 3, 6",
+     "3, 4, 5, 6",
+     "1, 3, 4, 6",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1064,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Quyidagilardan qaysilari Ombudsmanning asosiy vazifalari jumlasiga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) inson huquqlarini buzganlikda gumon qilinganlarga nisbatan jinoyat ishlarini tergov qilish",
+     "2) tashkilotlar va mansabdor shaxslar tomonidan inson huquqlari to‘g‘risidagi qonunchilikka rioya etilishi ustidan parlament nazoratini amalga oshirish",
+     "3) fuqarolik ishlari bo‘yicha sud qarorlarini qayta ko‘rib chiqish",
+     "4) harakatlanish erkinligi cheklangan shaxslar saqlanadigan joylarda qiynoqqa solish hollarining oldini olish bo‘yicha choralar ko‘rish",
+     "5) inson huquqlari va erkinliklari sohasidagi xalqaro hamkorlikni rivojlantirish"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 4, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1094,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Ombudsman jismoniy va yuridik shaxslarning murojaatlarini ko‘rib chiqish, inson huquqlari buzilganligi hollarini o‘z tashabbusiga ko‘ra tekshirish bilan bog‘liq materiallarni har ___ umumlashtirib boradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "olti oyda",
+     "chorakda",
+     "yarim yilda",
+     "ikki yilda"
+    ]
+   }
+  },
+  {
+   "id": 1164,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Davlat poliklinikasi hamshirasi Nodira bosh shifokorning harakatlari ustidan Ombudsmanga shikoyat qildi. Bosh shifokor shundan keyin Nodirani aynan Ombudsmanga murojaat qilgani uchun intizomiy jazoga tortdi. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazo qonuniy: shikoyat avval yuqori turuvchi rahbarga berilmagani uchun javobgarlik qo‘llanadi",
+     "Jazo qonuniy, agar Ombudsman tekshiruvi natijasida shikoyat asossiz deb topilsa",
+     "Jazo faqat Ombudsmanning yozma roziligi olingandagina qo‘llanishi mumkin bo‘lgan",
+     "Jazo qonunga zid: shikoyat bergani uchun shaxs ta’qib qilinishi mumkin emas"
+    ]
+   }
+  },
+  {
+   "id": 1172,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 48-moddasi) Ombudsman huzurida 15 a’zodan iborat qiynoqqa solish hollarining oldini olish bo‘yicha jamoatchilik guruhi shakllantirilmoqda. Qonun talabiga ko‘ra guruh tarkibida kamida necha nafar ayol bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 nafar",
+     "6 nafar",
+     "8 nafar",
+     "3 nafar"
+    ]
+   }
+  },
+  {
+   "id": 1216,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 47-moddasi) Ombudsmanning harakatlanish erkinligi cheklangan shaxslar saqlanadigan joylarga monitoring tashriflariga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) monitoring tashrifi istalgan vaqtda, moneliksiz va dastlab xabar bermasdan amalga oshiriladi",
+     "2) tashrif uchun hududiy prokurorning oldindan yozma ruxsati talab qilinadi",
+     "3) tashrif chog‘ida shaxsning saqlanishi qonuniyligini tasdiqlovchi hujjatlar bilan tanishib, zarur bo‘lganda ulardan ko‘chirma nusxalar olinadi",
+     "4) saqlanayotgan shaxslar bilan suhbatlar faqat ma’muriyat xodimi eshitib turgan holda o‘tkaziladi",
+     "5) saqlanayotgan shaxsni tibbiy tekshiruvdan o‘tkazish yuzasidan ma’muriyatga talabnoma kiritiladi",
+     "6) monitoring tashrifini Ombudsman o‘rinbosari va mintaqaviy vakillar ham amalga oshiradi"
+    ],
+    "options": [
+     "1, 2, 3, 5",
+     "1, 3, 5, 6",
+     "3, 4, 5, 6",
+     "1, 3, 6"
+    ]
+   }
+  },
+  {
+   "id": 1260,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Shahar hokimligi mansabdor shaxsining qarori bilan Sanjarning huquqlari buzildi. Sanjar bu haqda 2025-yil 1-martda bildi va boshqa himoya vositalaridan foydalanmadi. U og‘ir kasallik tufayli kasalxonada uzoq davolanib, Ombudsmanga shikoyatni faqat 2026-yil 20-aprelda berdi. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muddat o‘tmagan, chunki shikoyat huquq buzilgan kundan boshlab uch yil ichida beriladi",
+     "Bir yillik muddat o‘tgan va u hech qanday holatda tiklanmaydi, shikoyat ko‘rilmaydi",
+     "Bir yillik muddat o‘tgan, biroq uzrli sabab bo‘lgani uchun Ombudsman uni tiklashi mumkin",
+     "Bir yillik muddat o‘tgan; uni faqat sud tiklay oladi, Ombudsman bunga vakolatli emas"
+    ]
+   }
+  }
+ ]
+}

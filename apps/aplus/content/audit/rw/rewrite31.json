@@ -1,0 +1,1379 @@
+{
+ "batch": 31,
+ "items": [
+  {
+   "id": 753,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «qonun matni — himoyadan ozod», «kompyuter dasturi — adabiy asar» kabi qonunda yo‘q ta’riflar bor. 6–7-moddalar bo‘yicha aniq moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6, 7-moddalari) Obyektni uning qonundagi huquqiy tavsifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "EHM uchun dastur",
+      "Asar tarjimasi",
+      "Asarning nomi",
+      "Ma’lumotlar bazasi"
+     ],
+     "right": [
+      "Mustaqil foydalanish mumkin bo‘lgan asar qismi",
+      "Jamlama asar (to‘plam)",
+      "6-moddada nomlangan mustaqil obyekt",
+      "Hosila asar"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "6-modda mualliflik huquqi obyektlari qatorida «barcha turdagi EHM uchun dasturlar»ni bevosita sanaydi. 7-moddaga ko‘ra «asarning mustaqil ravishda foydalanilishi mumkin bo‘lgan qismlari (shu jumladan uning nomi)», hosila asarlar («tarjimalar, ishlanma asarlar…») va to‘plamlar («ensiklopediyalar, antologiyalar, ma’lumotlar bazalari») ham obyekt hisoblanadi. Tarjima jamlama emas — u mavjud asarni qayta ishlash natijasi; ma’lumotlar bazasi hosila emas — u materiallarni tanlash yoki joylashtirish natijasi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6, 7-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 7-modda: «hosila asarlar (tarjimalar, ishlanma asarlar, annotatsiyalar…); to‘plamlar (ensiklopediyalar, antologiyalar, ma’lumotlar bazalari)»"
+  },
+  {
+   "id": 891,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «70 yil» fakti 2002, 2994 bilan takror. Hammualliflik va 1-yanvar qoidasi bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Aziz va Malika romanni hammualliflikda yozgan. Aziz 2010-yil 3-fevralda, Malika 2018-yil 5-mayda vafot etdi. Romanga bo‘lgan mualliflik huquqi qaysi sanagacha amal qiladi?",
+    "payload": {
+     "options": [
+      "2080-yil 31-dekabrgacha",
+      "2088-yil 5-maygacha",
+      "2088-yil 31-dekabrgacha",
+      "2089-yil 31-dekabrgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "35-modda: hammualliflikdagi asarga huquq «hammualliflar orasida eng uzoq umr ko‘rgan oxirgi shaxs vafot etganidan keyin yetmish yil davomida amal qiladi», muddat esa «yuridik fakt yuz bergan yildan keyingi yilning birinchi yanvaridan e’tiboran» hisoblanadi. Malika 2018-yilda vafot etgani uchun hisob 2019-yil 1-yanvardan boshlanadi va 70 yil 2088-yil 31-dekabrda tugaydi. 2080-yil — birinchi vafot etgan Aziz bo‘yicha hisob (xato); 2088-yil 5-may — 1-yanvar qoidasi hisobga olinmagan; 2089-yil — bir yil ortiqcha qo‘shilgan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 35-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 35-modda: «Hammualliflikda yaratilgan asarga bo‘lgan mualliflik huquqi … oxirgi shaxs vafot etganidan keyin yetmish yil davomida amal qiladi»"
+  },
+  {
+   "id": 909,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; nomulkiy huquqlar fakti 2339 bilan takror, izohda begona belgi bor. 18-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Muallifning shaxsiy nomulkiy huquqlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Asarni oshkor qilishga bo‘lgan huquq asarni chaqirib olish huquqini ham o‘z ichiga oladi.",
+      "2) Muallif asarni chaqirib olganda foydalanish huquqini olgan shaxslarga yetgan zararni qoplamaydi.",
+      "3) Muallifning roziligisiz uning asarini so‘zboshi yoki sharhlar bilan nashr etish taqiqlanadi.",
+      "4) Asardan foydalanishga bo‘lgan mutlaq huquqlar boshqa shaxsga o‘tkazilsa, shaxsiy nomulkiy huquqlar ham unga o‘tadi.",
+      "5) Asarning nomiga o‘zgartish kiritishga faqat muallifning roziligi bilan yo‘l qo‘yiladi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-modda: oshkor qilishga bo‘lgan huquq «shu jumladan chaqirib olish huquqi»; asarga, «nomiga va muallifning ismi-sharifi ko‘rsatilishiga» o‘zgartish faqat muallif roziligi bilan; roziligisiz asarni «bezaklar, so‘zboshi, xotima, sharhlar» bilan nashr etish taqiqlanadi — 1, 3, 5 to‘g‘ri. 2-fikr xato: chaqirib olish zararlarning o‘rnini, «shu jumladan boy berilgan foydani qoplash sharti bilan» amalga oshiriladi. 4-fikr xato: nomulkiy huquqlar mutlaq huquqlar boshqa shaxsga o‘tkazilgan taqdirda ham «uning o‘zida saqlanib qoladi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 18-modda: «Muallifning roziligisiz uning asarini bezaklar, so‘zboshi, xotima, sharhlar yoki biron-bir tushuntirishlar bilan nashr etish taqiqlanadi»"
+  },
+  {
+   "id": 920,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; variantlar boshqa sohalardan (tovar belgisi, patent), javob stemdan bilinadi. 3-moddadagi «muallif» ta’rifiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Ushbu Qonunga ko‘ra kim muallif hisoblanadi?",
+    "payload": {
+     "options": [
+      "Asar yaratilishini moliyalashtirgan yuridik shaxs",
+      "Asarga mutlaq huquqlarni shartnoma bo‘yicha olgan shaxs",
+      "Asarni birinchi marta chop etgan noshir",
+      "Ijodiy mehnati bilan asar yaratgan jismoniy shaxs"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: «muallif — ijodiy mehnati bilan asar yaratgan jismoniy shaxs». Asar yaratilishini tashkil etuvchi yoki moliyalashtiruvchi shaxslar 17-moddaga ko‘ra muallif deb e’tirof etilmaydi; noshir imzosiz asarda faqat muallifning vakili hisoblanadi (10-modda); shartnoma bo‘yicha huquq olgan shaxs — huquq egasi, lekin muallif emas.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 3-modda: «muallif — ijodiy mehnati bilan asar yaratgan jismoniy shaxs»"
+  },
+  {
+   "id": 934,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; xizmat asari fakti 1763, 2812 bilan takror. 34-moddaning boshqa qismlari bilan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Xizmat asariga bo‘lgan huquqlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Xizmat asariga bo‘lgan shaxsiy nomulkiy huquqlar muallifda saqlanib qoladi.",
+      "2) Shartnomada boshqacha qoida bo‘lmasa, xizmat asaridan foydalanishga bo‘lgan mutlaq huquqlar ish beruvchiga tegishli.",
+      "3) Muallifning xizmat asaridan topshiriq maqsadi taqozo etmaydigan usulda foydalanish huquqini ish beruvchi cheklashi mumkin.",
+      "4) Xizmat asaridan foydalanishning har bir turi uchun mualliflik haqi miqdorini Vazirlar Mahkamasi belgilaydi.",
+      "5) Ish beruvchi xizmat asaridan foydalanishda o‘z nomini ko‘rsatishni talab qilishga haqli."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: nomulkiy huquqlar «asar muallifida saqlanib qoladi»; mutlaq huquqlar, shartnomada boshqacha qoida bo‘lmasa, «ish beruvchiga tegishlidir»; ish beruvchi «o‘z nomini ko‘rsatishga yoxud uni ko‘rsatishni talab qilishga haqlidir» — 1, 2, 5 to‘g‘ri. 3-fikr xato: topshiriq maqsadi taqozo etmaydigan usulda foydalanish huquqi «cheklanmaydi». 4-fikr xato: haq miqdori va to‘lash tartibi «muallif bilan ish beruvchi o‘rtasidagi shartnomada belgilanadi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 34-modda: «Xizmat asaridan foydalanishga bo‘lgan mutlaq huquqlar, agar muallif bilan ish beruvchi o‘rtasidagi shartnomada boshqacha qoida nazarda tutilgan bo‘lmasa, ish beruvchiga tegishlidir»"
+  },
+  {
+   "id": 976,
+   "action": "rewrite",
+   "reason": "Savol (JIMTga a’zolik yili) qonun matniga bog‘lanmagan, manba yo‘q. Qonunning amal qilish sohasi (4-modda, 30 kunlik qoida) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Fransiya fuqarosi Jan (O‘zbekistonda doimiy turish joyi yo‘q) o‘z romanini 2025-yil 1-martda Parijda chop etdi. Roman 2025-yil 20-martda Toshkentda ham chop etildi. Xalqaro shartnomalarni hisobga olmaganda, ushbu Qonun romanga tatbiq etiladimi?",
+    "payload": {
+     "options": [
+      "Ha — 30 kun ichida chop etilgani uchun O‘zbekistonda ham birinchi marta chop etilgan hisoblanadi",
+      "Yo‘q — muallif O‘zbekiston fuqarosi ham, doimiy yashovchisi ham emas",
+      "Yo‘q — asar avval chet elda chop etilgani uchun O‘zbekistonda birinchi nashr hisoblanmaydi",
+      "Ha — lekin faqat roman O‘zbekistonda davlat ro‘yxatidan o‘tkazilgan taqdirda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «Agar asar O‘zbekiston Respublikasi hududidan tashqarida birinchi marta chop etilgan sanadan so‘ng o‘ttiz kun ichida O‘zbekiston Respublikasi hududida chop etilgan bo‘lsa, O‘zbekiston Respublikasida ham birinchi marta chop etilgan deb hisoblanadi». Oraliq 19 kun, shuning uchun Qonun tatbiq etiladi — O‘zbekistonda birinchi chop etilgan asarlarga u «mualliflarining fuqaroligi va doimiy turish joyidan qat’i nazar» tatbiq etiladi. Ro‘yxatdan o‘tkazish talab qilinmaydi (10-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 4-modda: «…o‘ttiz kun ichida O‘zbekiston Respublikasi hududida chop etilgan bo‘lsa, O‘zbekiston Respublikasida ham birinchi marta chop etilgan deb hisoblanadi»"
+  },
+  {
+   "id": 998,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «muddatsiz» fakti boshqa savollar bilan takror. 16-modda (intervyudan foydalanish) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Jurnalist Bekzod taniqli olim bilan intervyu o‘tkazdi; ular o‘rtasida boshqacha kelishuv yo‘q. Intervyudan foydalanishga kimning roziligi bilan yo‘l qo‘yiladi?",
+    "payload": {
+     "options": [
+      "Faqat intervyu olgan jurnalistning",
+      "Faqat intervyu bergan olimning",
+      "Intervyuni e’lon qiladigan tahririyatning",
+      "Hech kimning — intervyu erkin foydalaniladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda: intervyuga mualliflik huquqi intervyu bergan va olgan shaxslarga hammualliflar sifatida tegishli, biroq «Intervyudan foydalanishga faqat intervyu bergan shaxsning roziligi bilan yo‘l qo‘yiladi». Jurnalist hammuallif bo‘lsa ham rozilik beruvchi shaxs emas; tahririyat huquq egasi emas; intervyu 25–33-moddalardagi erkin foydalanish holatlari qatorida yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 16-modda: «Intervyudan foydalanishga faqat intervyu bergan shaxsning roziligi bilan yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 1004,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «kollektiv asar» atamasi qonunda yo‘q, variantlar absurd. 12-modda (hammualliflik) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Hammualliflikka oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Asar bo‘linmas bir butun yoki mustaqil qismlardan iboratligidan qat’i nazar, mualliflik huquqi hammualliflarga birgalikda tegishli.",
+      "2) Kelishuv bo‘lmagan taqdirda mualliflik haqi hammualliflar o‘rtasida teng taqsimlanadi.",
+      "3) Bo‘linmas asardan foydalanishni har bir hammuallif o‘z xohishiga ko‘ra asoslarsiz taqiqlashi mumkin.",
+      "4) Kelishuvda boshqacha qoida bo‘lmasa, hammuallif o‘zi yaratgan mustaqil mazmunli qismdan o‘z xohishiga ko‘ra foydalanishi mumkin.",
+      "5) Kelishuv bo‘lmasa, mualliflik haqi har bir hammuallif yozgan hajmga mutanosib taqsimlanadi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-modda: huquq, asar «bo‘linmas bir butun yoki … mustaqil mazmunga ega qismlardan iborat ekanligidan qat’i nazar, hammualliflarga birgalikda tegishli»; kelishuv bo‘lmasa «mualliflik haqi esa ular o‘rtasida teng taqsimlanadi»; har biri o‘zi yaratgan mustaqil qismdan o‘z xohishiga ko‘ra foydalanishga haqli — 1, 2, 4 to‘g‘ri. 3-fikr xato: bo‘linmas asardan foydalanishni «yetarli asoslar bo‘lmay turib taqiqlab qo‘yishga hammualliflardan hech biri haqli emas». 5-fikr xato: hajmga mutanosiblik emas, teng taqsimlash.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 12-modda: «Bunday kelishuv bo‘lmagan taqdirda, asarga bo‘lgan mualliflik huquqi barcha mualliflar tomonidan birgalikda amalga oshiriladi, mualliflik haqi esa ular o‘rtasida teng taqsimlanadi»"
+  },
+  {
+   "id": 1102,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; javobgarlik turlari fakti 1248, 2953, 2188 bilan takror. 62-modda (buzish turlari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 62-moddasi) Quyidagi harakatlardan qaysilari mualliflik huquqi va turdosh huquqlarni buzish hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) Muallifning shaxsiy nomulkiy huquqlarini buzish.",
+      "2) Huquq egasi bilan tuzilgan shartnoma bo‘yicha olingan huquqlarni oshirib yuborgan holda asardan foydalanish.",
+      "3) Oshkor qilingan asardan ilmiy maqsadda, muallif va manbani ko‘rsatib, maqsadga mos hajmda iqtibos olish.",
+      "4) Qonunda nazarda tutilgan hollarda haq to‘lash to‘g‘risidagi talablarni buzish.",
+      "5) Asardan sud ishini yuritish maqsadida, shu maqsadga mos hajmda foydalanish."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "62-modda buzish turlari qatorida «mualliflarning shaxsiy nomulkiy huquqlarini buzish», «haq to‘lash to‘g‘risidagi talablarni buzish» va shartnoma bo‘yicha «olingan huquqlarni oshirib yuborgan holda foydalanish»ni sanaydi — 1, 2, 4 to‘g‘ri. 3-fikr — 26-moddaga ko‘ra erkin foydalanish (iqtibos). 5-fikr — 30-moddaga ko‘ra sudlov ishlarini yuritish maqsadida roziligisiz va haqsiz foydalanishga yo‘l qo‘yiladi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 62-modda: «asarlardan yoki turdosh huquqlar obyektlaridan … shartnoma bo‘yicha olingan huquqlarni oshirib yuborgan holda foydalanish»"
+  },
+  {
+   "id": 1128,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; © belgisi 1910, 2066 bilan takror. 46-modda (turdosh huquqlar belgisi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 46-moddasi) Fonogrammaga bo‘lgan turdosh huquqlarning muhofaza belgisi tarkibiga qaysi unsur kiradi?",
+    "payload": {
+     "options": [
+      "Aylana ichidagi lotincha “C” harfi",
+      "Aylana ichidagi lotincha “P” harfi",
+      "Aylana ichidagi lotincha “R” harfi",
+      "Kvadrat ichidagi lotincha “P” harfi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "46-modda: belgi «aylana ichidagi lotincha “P” harfi», mutlaq turdosh huquqlar egasining ismi-sharifi (nomi) va fonogramma birinchi marta chop etilgan yildan iborat. Aylana ichidagi “C” — mualliflik huquqining muhofaza belgisi (11-modda). “R” harfi va kvadrat shakli bu Qonunda nazarda tutilmagan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 46-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 46-modda: «aylana ichidagi lotincha “P” harfi»"
+  },
+  {
+   "id": 1145,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; prezumpsiya ta’rifi stemdan topiladi. 10-moddaning imzosiz asar haqidagi qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) “Ijod” nashriyoti muallif ismi ko‘rsatilmagan she’rlar to‘plamini chop etdi; nashriyot nomi kitobda ko‘rsatilgan, muallif o‘z shaxsini oshkor qilmagan. “Sahifa” MChJ to‘plamni ruxsatsiz ko‘paytirdi. Boshqa dalillar bo‘lmasa, kim muallifning huquqlarini himoya qilishga haqli?",
+    "payload": {
+     "options": [
+      "Jamoaviy boshqaruv tashkiloti — muallifning nomidan",
+      "Maxsus vakolatli davlat organi — muallifning shaxsi noma’lumligi sababli",
+      "Hech kim — imzosiz asar muallifning huquqlari muhofazasidan chiqadi",
+      "Kitobni chiqargan noshir — muallifning vakili sifatida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-modda: asar imzosiz chop etilgan taqdirda «asarni chop etgan, asarda ismi-sharifi yoki nomi ko‘rsatilgan noshir, agar boshqa dalillar bo‘lmasa, muallifning vakili hisoblanadi hamda muallifning huquqlarini himoya qilish … huquqiga egadir»; bu qoida muallif o‘z shaxsini oshkor etguniga qadar amal qiladi. Davlat organi faqat merosxo‘rlar bo‘lmaganda nomulkiy huquqlarni himoya qiladi (36-modda); imzosiz asar ham muhofaza qilinadi (35-modda); jamoaviy tashkilot faqat unga vakolat berilgan huquqlarni boshqaradi (57-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 10-modda: «asarni chop etgan, asarda ismi-sharifi yoki nomi ko‘rsatilgan noshir, agar boshqa dalillar bo‘lmasa, muallifning vakili hisoblanadi»"
+  },
+  {
+   "id": 1182,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; rasmiy hujjatlar fakti 2192, 2469 bilan takror. 8-moddaning boshqa bandlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Quyidagilardan qaysilari mualliflik huquqi obyekti HISOBLANMAYDI?",
+    "payload": {
+     "statements": [
+      "1) Davlat gerbi va pul belgilari.",
+      "2) Aniq muallifi bo‘lmagan xalq ertaklari va qo‘shiqlari.",
+      "3) Geologiya xaritalari.",
+      "4) Oddiy matbuot axboroti tusidagi kundalik yangiliklar haqidagi xabarlar.",
+      "5) Fotografiya asarlari."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda obyekt bo‘lmaydiganlar qatorida «rasmiy ramzlar va belgilar (bayroqlar, gerblar, ordenlar, pul belgilari…)», «xalq ijodiyoti asarlari» va «oddiy matbuot axboroti tusidagi kundalik yangiliklarga doir … xabarlar»ni sanaydi — 1, 2, 4. Geologiya xaritalari va fotografiya asarlari esa 6-moddaga ko‘ra mualliflik huquqi obyektlaridir.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 8-modda: «rasmiy ramzlar va belgilar (bayroqlar, gerblar, ordenlar, pul belgilari va shu kabilar); xalq ijodiyoti asarlari»"
+  },
+  {
+   "id": 1248,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; javobgarlik turlari 1102, 2953 bilan takror. 62-moddadagi kontrafakt nusxa tushunchasiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 62-moddasi) Quyidagi nusxalardan qaysi biri kontrafakt nusxa hisoblanadi?",
+    "payload": {
+     "options": [
+      "Muallif roziligi bilan chop etilib, do‘kondan olingan va keyin qayta sotilgan kitob",
+      "Muhofaza hech qachon berilmagan davlatdan huquq egasining roziligisiz import qilingan nusxa",
+      "Kutubxona yo‘qolgan nusxani tiklash uchun reprografik usulda daromadsiz tayyorlagan nusxa",
+      "Ko‘zi ojizlar uchun qabariq nuqtali harflarda daromadsiz tayyorlangan nusxa"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "62-modda: muhofaza qilinadigan asarlarning «muhofaza qilish to‘xtatilgan yoki hech qachon muhofaza qilinmagan davlatlardan huquq egalarining roziligisiz import qilinadigan nusxalari ham kontrafakt nusxalardir». Qonuniy sotilgan nusxani qayta sotish 19-moddaga ko‘ra ruxsat etiladi; kutubxonaning reprografik takrorlashi (27-modda) va ko‘zi ojizlar uchun daromadsiz takrorlash (26-modda) erkin foydalanish hollaridir.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 62-modda: «…hech qachon muhofaza qilinmagan davlatlardan huquq egalarining roziligisiz import qilinadigan nusxalari ham kontrafakt nusxalardir»"
+  },
+  {
+   "id": 1308,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, variantlar grammatik jihatdan bir xil emas. 5-modda uchinchi qismi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Mualliflik huquqi quyidagilardan qaysi biriga nisbatan tatbiq etiladi?",
+    "payload": {
+     "options": [
+      "Asarda ilgari surilgan g‘oya va konsepsiyalarga",
+      "Asarda tasvirlangan jarayon va tizimlarga",
+      "Asarda qo‘llangan uslub va usullarga",
+      "Asarning ifoda shakliga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: «Mualliflik huquqi g‘oyalar, prinsiplar, uslublar, jarayonlar, tizimlar, usullar yoki konsepsiyalarga emas, balki ifoda shakliga nisbatan tatbiq etiladi». Qolgan uchta variant aynan shu moddada himoyadan chiqarilgan narsalarni sanaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 5-modda: «Mualliflik huquqi g‘oyalar, prinsiplar, uslublar, jarayonlar, tizimlar, usullar yoki konsepsiyalarga emas, balki ifoda shakliga nisbatan tatbiq etiladi»"
+  },
+  {
+   "id": 1432,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; meros fakti 1704, 2266 bilan takror. 23-modda (ergashma huquq) bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Rassom Malika o‘z kartinasini birinchi marta 10 000 000 so‘mga sotdi. Keyinchalik xaridor kartinani badiiy salon orqali oshkora 15 000 000 so‘mga qayta sotdi. Malika kimdan va qancha haq olish huquqiga ega?",
+    "payload": {
+     "options": [
+      "Sotuvchidan — 3 000 000 so‘m",
+      "Sotuvchidan — 250 000 so‘m",
+      "Xaridordan — 750 000 so‘m",
+      "Sotuvchidan — 750 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "23-modda: asarni «oldingi narxdan kamida yigirma foiz yuqori narx bo‘yicha oshkora qayta sotishning … har bir holatida muallif sotuvchidan qayta sotish narxining besh foizi miqdorida haq olish huquqiga ega». 15 mln so‘m 10 mln so‘mdan 50 foiz yuqori — shart bajarilgan; 15 000 000 × 5% = 750 000 so‘m. 250 000 — narxlar farqidan hisoblangan (xato); haq xaridordan emas, sotuvchidan olinadi; 3 000 000 — 20 foizli chegara stavka deb olingan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 23-modda: «muallif sotuvchidan qayta sotish narxining besh foizi miqdorida haq olish huquqiga ega (ergashma huquq)»"
+  },
+  {
+   "id": 1463,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «public domain», «70 yil» kabi qonunda yo‘q ta’riflar va boshqa savollar bilan takror. Qonundagi turli muddatlar bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31, 35, 39, 59-moddalari) Muddatlarni ular belgilangan holatlar bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "6 oy",
+      "3 yil",
+      "5 yil",
+      "50 yil"
+     ],
+     "right": [
+      "Taxallus ostida qonuniy oshkor qilingan asarga mualliflik huquqining oshkor qilingandan keyingi amal qilish muddati",
+      "Efir tashkiloti qisqa muddat foydalanish uchun yozib olgan asar yozuvini yo‘q qilishi kerak bo‘lgan muddat",
+      "Foydalanish muddati ko‘rsatilmagan mualliflik shartnomasini muallif bekor qila olishi uchun tuzilgan sanadan o‘tishi kerak bo‘lgan muddat",
+      "Jamoaviy boshqaruv tashkiloti talab qilib olinmagan haqni saqlab turishi shart bo‘lgan muddat"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "31-modda: efir tashkiloti yozuvni «tayyorlanganidan keyin olti oy ichida yo‘q qilib yuborishi shart». 59-modda: talab qilib olinmagan haq «uch yil mobaynida» saqlanadi. 39-modda: muddat ko‘rsatilmagan bo‘lsa, shartnoma «tuzilgan sanadan boshlab besh yil o‘tganidan keyin» (olti oy oldin yozma ogohlantirib) muallif tomonidan bekor qilinishi mumkin. 35-modda: taxallus ostidagi asarga huquq «oshkor qilinganidan keyin ellik yil davomida amal qiladi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 31, 35, 39, 59-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 31-modda: «tashkilot uni tayyorlanganidan keyin olti oy ichida yo‘q qilib yuborishi shart»; 59-modda: «uch yil mobaynida saqlab turishi shart»"
+  },
+  {
+   "id": 1547,
+   "action": "rewrite",
+   "reason": "Savol Fuqarolik kodeksi bo‘limiga oid, modda raqamlari tekshirilmagan va hujjatga mos emas. Qonunning 29-moddasi (omma oldida erkin ijro) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Chop etilgan musiqa asarini muallif roziligisiz va haq to‘lamagan holda omma oldida ijro etishga qaysi tadbirda yo‘l qo‘yiladi?",
+    "payload": {
+     "options": [
+      "Korporativ bayram kechasida",
+      "Dafn marosimida",
+      "Tijorat konsertida",
+      "Restorandagi kechada"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "29-modda: chop etilgan musiqa asarlarini «rasmiy, diniy va dafn marosimlarida bunday marosimlarning xususiyatiga mos hajmda» roziligisiz va haq to‘lamasdan omma oldida ijro etishga yo‘l qo‘yiladi. Korporativ bayram, tijorat konserti va restorandagi kecha bu ro‘yxatga kirmaydi — ularda ijro uchun huquq egasi bilan shartnoma kerak (19-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 29-modda: «Chop etilgan musiqa asarlarini rasmiy, diniy va dafn marosimlarida … roziligisiz hamda haq to‘lamagan holda omma oldida ijro etishga yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 1564,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «mulkiy va nomulkiy» fakti bir nechta savolda takror. 19-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Muallifning mulkiy huquqlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Tarqatish maqsadida asar nusxalarini import qilish muallifning mutlaq huquqlari qatoriga kiradi.",
+      "2) Asardan daromad olish maqsadida foydalanilmagan bo‘lsa, u asardan foydalanish hisoblanmaydi.",
+      "3) Muallif o‘z asaridan foydalanishning har bir turi uchun haq olish huquqiga ega.",
+      "4) Asar mazmunini tashkil etuvchi ixtirolarni amaliy qo‘llash asardan mualliflik huquqi ma’nosida foydalanish hisoblanadi.",
+      "5) Asarni tarjima qilish va qayta ishlash muallifning mutlaq huquqlariga kiradi."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-moddada mutlaq huquqlar qatorida «import qilish huquqi», «qayta ishlash huquqi», «tarjima qilish huquqi» sanalgan; «Muallif o‘z asaridan foydalanishning har bir turi uchun haq olish huquqiga … ega» — 1, 3, 5 to‘g‘ri. 2-fikr xato: daromad olish maqsadidan «qat’i nazar, asardan foydalanilgan deb hisoblanadi». 4-fikr xato: ixtirolar va boshqa yechimlarni amaliy qo‘llash «foydalanganlik deb hisoblanmaydi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 19-modda: «Asarning mazmunini tashkil etuvchi qoidalarni (ixtirolarni …) amaliy qo‘llash asardan mualliflik huquqi ma’nosida foydalanganlik deb hisoblanmaydi»"
+  },
+  {
+   "id": 1568,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «xususiy foydalanish» atamasi qonunda yo‘q, kirill harfi bor. 33-modda (shaxsiy takrorlash uchun haq) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Audiovizual asar va fonogrammani shaxsiy maqsadlarda takrorlaganlik uchun haq to‘lashga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Bunday takrorlashga huquq egalarining roziligisiz, lekin ularga haq to‘lagan holda yo‘l qo‘yiladi.",
+      "2) Haqni takrorlash uchun foydalaniladigan uskunalar va moddiy jismlarni tayyorlovchilar hamda import qiluvchilar to‘laydi.",
+      "3) Kelishuvda boshqacha qoida bo‘lmasa, haqning qirq foizi mualliflarga, o‘ttiz foizi ijrochilarga, o‘ttiz foizi tayyorlovchilarga taqsimlanadi.",
+      "4) Eksport qilinadigan uskunalar uchun ham haq to‘lanadi.",
+      "5) Haq stavkalarini mulkiy huquqlarni jamoaviy boshqaruvchi tashkilot belgilaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "33-modda: takrorlashga «roziligisiz, lekin ularga haq to‘lagan holda yo‘l qo‘yiladi»; haq uskunalar va moddiy jismlarni «tayyorlovchilar va import qiluvchilar tomonidan to‘lanadi»; kelishuv bo‘lmasa «qirq foizi — mualliflarga, o‘ttiz foizi — ijrochilarga, o‘ttiz foizi — … tayyorlovchilarga» — 1, 2, 3 to‘g‘ri. 4-fikr xato: eksport narsasi bo‘lgan uskunalarga «yig‘im amalga oshirilmaydi». 5-fikr xato: stavkalarni Vazirlar Mahkamasi belgilaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 33-modda: «qirq foizi — mualliflarga, o‘ttiz foizi — ijrochilarga, o‘ttiz foizi — fonogrammalar va (yoki) audiovizual asarlarni tayyorlovchilarga»"
+  },
+  {
+   "id": 1603,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; turdosh huquq subyektlari fakti 2474, 2842 bilan takror. 3-moddadagi «ijrochi» ta’rifi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagi shaxslardan qaysilari ushbu Qonun ma’nosida ijrochi hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) Spektaklni sahnalashtiruvchi rejissor.",
+      "2) Orkestr dirijori.",
+      "3) Ijroning birinchi ovozli yozuvini tashkil etgan yuridik shaxs.",
+      "4) Xalq qo‘shig‘ini kuylagan xonanda.",
+      "5) Film ssenariysining muallifi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: ijrochi — «aktyor, xonanda, sozanda, raqqos … yoxud adabiyot yoki san’at asarini (shu jumladan xalq ijodiyoti asarini) o‘zgacha tarzda ijro etadigan boshqa jismoniy shaxs, shuningdek spektaklning sahnalashtiruvchi rejissori va dirijor» — 1, 2, 4. 3-band — fonogrammani tayyorlovchi (3-modda), u ijrochi emas; 5-band — audiovizual asar muallifi (15-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 3-modda: «shuningdek spektaklning sahnalashtiruvchi rejissori va dirijor»"
+  },
+  {
+   "id": 1609,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «yaratilishi bilan paydo bo‘ladi» fakti 2400 bilan takror. 5-modda (obyektiv shakllar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Mualliflik huquqining tatbiq etilishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Mualliflik huquqi oshkor qilinmagan asarlarga ham tatbiq etiladi.",
+      "2) Omma oldida so‘zlangan nutq kabi og‘zaki shakldagi asar ham muhofaza qilinadi.",
+      "3) Mualliflik huquqi faqat qadr-qimmati vakolatli organ tomonidan e’tirof etilgan asarlarga tatbiq etiladi.",
+      "4) Haykal va maket kabi hajmli-fazoviy shakldagi asarlar ham muhofaza qilinadi.",
+      "5) Mualliflik huquqi faqat yozma yoki ovozli yozuv shaklidagi asarlarga tatbiq etiladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: huquq asarlarga «ularning maqsadi va qadr-qimmati, shuningdek ifodalanish usulidan qat’i nazar» tatbiq etiladi; u «oshkor qilingan asarlarga ham, oshkor qilinmagan asarlarga ham» tatbiq etiladi va obyektiv shakllar qatorida og‘zaki («omma oldida so‘zlash…») hamda hajmli-fazoviy («haykal, model, maket…») shakllar bor — 1, 2, 4. 3-fikr xato: qadr-qimmatdan qat’i nazar. 5-fikr xato: shakllar ro‘yxati yozma va ovozli yozuv bilan cheklanmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 5-modda: «Mualliflik huquqi quyidagi biron-bir obyektiv shaklda bo‘lgan oshkor qilingan asarlarga ham, oshkor qilinmagan asarlarga ham tatbiq etiladi»"
+  },
+  {
+   "id": 1704,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «70 yil davomida merosxo‘rlarga» noaniq, meros fakti 1432, 2266 bilan takror. 37-modda (ijtimoiy mulk) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Yozuvchi 1950-yilda vafot etgan. 2025-yilda “Ilm” nashriyoti uning romanini merosxo‘rlarga haq to‘lamasdan qayta nashr etdi, biroq muqovaga muallif o‘rniga o‘z muharririning ism-familiyasini yozdi. Nashriyot harakati qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Nashr uchun maxsus vakolatli davlat organining ruxsati olinishi shart edi",
+      "Merosxo‘rlarga haq to‘lash shart edi, chunki mualliflik huquqi 2030-yilgacha amal qiladi",
+      "To‘liq qonuniy — ijtimoiy mulkdagi asardan har kim har qanday tarzda foydalanishi mumkin",
+      "Haq to‘lanmagani qonuniy, ammo mualliflikni boshqa shaxsga nisbat berish shaxsiy nomulkiy huquqlarni buzadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "35-moddaga ko‘ra huquq vafotdan keyingi yilning 1-yanvaridan 70 yil amal qiladi — 2020-yil oxirida tugagan. 37-modda: muddat tugashi asarning ijtimoiy mulkka aylanishini bildiradi; bunday asardan «har qanday shaxs mualliflik haqini to‘lamagan holda erkin foydalanishi mumkin. Bunda muallifning shaxsiy nomulkiy huquqlariga rioya etilishi kerak». Mualliflik huquqi muddatsiz muhofaza qilinadi (35-modda), shuning uchun boshqa shaxsni muallif deb ko‘rsatish buzilishdir. 2030-yil — xato hisob; davlat organi ruxsati talab qilinmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 37-modda: «Ijtimoiy mulk bo‘lgan asarlardan har qanday shaxs mualliflik haqini to‘lamagan holda erkin foydalanishi mumkin. Bunda muallifning shaxsiy nomulkiy huquqlariga rioya etilishi kerak»"
+  },
+  {
+   "id": 1718,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; javob («50 yil») kim va qaysi momentdan ekanini ko‘rsatmaydi. 54-modda bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 54-moddasi) Xonanda Sevara qo‘shiqni birinchi marta 2000-yil 10-mayda konsertda ijro etdi. Ushbu Qonunda ijrochiga nisbatan nazarda tutilgan huquqlar (muddatsiz muhofaza qilinadiganlardan tashqari) qaysi sanagacha amal qiladi?",
+    "payload": {
+     "options": [
+      "2050-yil 10-maygacha",
+      "2050-yil 31-dekabrgacha",
+      "2070-yil 31-dekabrgacha",
+      "2025-yil 31-dekabrgacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "54-modda: ijrochi huquqlari «ijro birinchi marta ijro etilgandan keyin ellik yil mobaynida amal qiladi»; muddat «yuridik fakt ro‘y bergan yildan keyingi yilning birinchi yanvaridan e’tiboran» hisoblanadi. 2001-yil 1-yanvardan 50 yil — 2050-yil 31-dekabr. 10-may — 1-yanvar qoidasi hisobga olinmagan; 70 yil — mualliflik huquqi muddati (35-modda); 25 yil qonunda yo‘q. Ismi-sharifga va ijroni buzib ko‘rsatishdan himoya huquqlari muddatsiz.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 54-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 54-modda: «Ushbu Qonunda ijrochiga nisbatan nazarda tutilgan huquqlar ijro birinchi marta ijro etilgandan keyin ellik yil mobaynida amal qiladi»"
+  },
+  {
+   "id": 1763,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; xizmat asari fakti 934, 2812 bilan takror. 34-moddadagi o‘n yillik muddat bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Dasturchi Jasur “Baraka” MChJ xizmat topshirig‘i bilan dastur yaratdi; dastur 2015-yil 1-martda oshkor qilindi. Shartnomada boshqacha qoida yo‘q, ish beruvchi oldinroq rozilik bermagan. Jasur qachondan boshlab dasturdan foydalanish va mualliflik haqini olish huquqini to‘liq hajmda qo‘lga kiritadi?",
+    "payload": {
+     "options": [
+      "2020-yil 1-martdan",
+      "2025-yil 1-martdan",
+      "2026-yil 1-yanvardan",
+      "Hech qachon — huquqlar ish beruvchida qoladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "34-modda: «Ish beruvchi bilan tuzilgan shartnomadan qat’i nazar, muallif asar oshkor qilingan vaqtdan e’tiboran o‘n yil o‘tganidan keyin, ish beruvchining roziligi bilan esa undan ham oldinroq asardan foydalanish va mualliflik haqini olish huquqini to‘liq hajmda qo‘lga kiritadi». 2015-yil 1-mart + 10 yil = 2025-yil 1-mart. 1-yanvar qoidasi faqat 35-moddadagi muddatlarga tegishli; besh yil qonunda yo‘q; «hech qachon» — 34-moddaga zid.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 34-modda: «muallif asar oshkor qilingan vaqtdan e’tiboran o‘n yil o‘tganidan keyin … asardan foydalanish va mualliflik haqini olish huquqini to‘liq hajmda qo‘lga kiritadi»"
+  },
+  {
+   "id": 1853,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «droit de suite» qonun atamasi emas («ergashma huquq»), variantlar absurd. 23-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Tasviriy san’at asari muallifining huquqlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Muallif asar mulkdoridan asarni takrorlash huquqini amalga oshirish imkoniyatini berishni talab qilishi mumkin.",
+      "2) Muallif asar mulkdoridan asarni o‘ziga yetkazib berishni talab qilishga haqli.",
+      "3) Ergashma huquq boshqa shaxsga o‘tkazilmaydi.",
+      "4) Asarga mulk huquqining muallifdan tekin o‘tishi dastlabki sotish hisoblanmaydi.",
+      "5) Ergashma huquq faqat muallifning qonun bo‘yicha merosxo‘rlariga mualliflik huquqi amal qiladigan muddatga o‘tadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-modda: muallif mulkdordan takrorlash huquqini amalga oshirish imkoniyatini talab qilishga haqli, «Bunda asar mulkdoridan asarni muallifga yetkazib berishni talab qilish mumkin emas»; ergashma huquq «boshqa shaxsga o‘tkazilmaydi va faqat muallifning qonun bo‘yicha merosxo‘rlariga mualliflik huquqining amal qilish muddatiga o‘tadi» — 1, 3, 5. 4-fikr xato: mulk huquqining o‘tishi «haq evaziga yoki tekin» bo‘lsa ham dastlabki sotilish hisoblanadi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 23-modda: «Mazkur huquq boshqa shaxsga o‘tkazilmaydi va faqat muallifning qonun bo‘yicha merosxo‘rlariga mualliflik huquqining amal qilish muddatiga o‘tadi»"
+  },
+  {
+   "id": 1910,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; © belgisi 1128, 2066 bilan takror. 9-modda (rasmiy hujjat loyihasiga huquq) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Huquqshunos Dilshod vazirlik topshirig‘i bilan qonun loyihasini ishlab chiqib, vazirlikka yubordi. Vakolatli organ loyihadan Dilshoddan so‘ramay foydalandi va unga o‘zgartishlar kiritdi; qabul qilingan qonun Dilshodning ism-sharifi ko‘rsatilmagan holda e’lon qilindi. Bu holat qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Qonuniy — organga yuborilgan loyiha roziligisiz ishlatilishi va o‘zgartirilishi mumkin",
+      "Noqonuniy — loyihaga o‘zgartish kiritish uchun ishlab chiquvchining roziligi kerak edi",
+      "Noqonuniy — qabul qilingan qonunda loyiha muallifining ism-sharifi ko‘rsatilishi shart",
+      "Qonuniy, ammo vazirlik Dilshodga loyiha uchun mualliflik haqini to‘lashi shart"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: vakolatli organ loyihadan, «agar loyiha uni ishlab chiqqan shaxs tomonidan chop etilgan yoki tegishli organga yuborilgan bo‘lsa, mazkur shaxsning roziligisiz foydalanishi mumkin»; loyihaga organning xohishiga ko‘ra «o‘zgartishlar va qo‘shimchalar kiritilishi mumkin»; qabul qilingan hujjatdan «loyihani ishlab chiqqan shaxsning ismi-sharifini ko‘rsatmagan holda foydalaniladi». Qonunning o‘zi mualliflik huquqi obyekti emas (8-modda), haq to‘lash nazarda tutilmagan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 9-modda: «Vakolatli organ … loyihasidan, agar loyiha uni ishlab chiqqan shaxs tomonidan chop etilgan yoki tegishli organga yuborilgan bo‘lsa, mazkur shaxsning roziligisiz foydalanishi mumkin»"
+  },
+  {
+   "id": 2002,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «70 yil» fakti 891, 2994 bilan takror. 27–28-moddalar (erkin foydalanish) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27, 28-moddalari) Asarlardan erkin foydalanishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kutubxona asarning yo‘qolgan nusxasini tiklash uchun chop etilgan asarni muallif ismi va manbani ko‘rsatib, roziligisiz reprografik takrorlashi mumkin.",
+      "2) Ta’lim muassasasi auditoriya mashg‘ulotlari uchun jurnalda chop etilgan alohida maqolani muallif ismi va manbani ko‘rsatib, bir nusxada reprografik takrorlashi mumkin.",
+      "3) Reprografik takrorlashga daromad olish maqsadida ham muallif roziligisiz yo‘l qo‘yiladi.",
+      "4) Maydonda doimiy o‘rnatilgan haykal tasviridan tijorat maqsadida muallif roziligisiz foydalanish mumkin.",
+      "5) Hamma bemalol bora oladigan joydagi bino tasviri asosiy obyekt bo‘lmagan holda ko‘rsatuvda efirga uzatilishi mumkin."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: «daromad olishni ko‘zlamagan holda», muallif ismi va manbani ko‘rsatib, kutubxonalar yo‘qolgan nusxalarni tiklash uchun, ta’lim muassasalari esa auditoriya mashg‘ulotlari uchun ayrim maqolalarni bir nusxada reprografik takrorlashi mumkin — 1, 2 to‘g‘ri, 3 xato. 28-modda: hamma bora oladigan joydagi arxitektura va tasviriy san’at asarlarini roziligisiz efirga uzatishga yo‘l qo‘yiladi (5 to‘g‘ri), lekin bu qoida asar tasviri asosiy obyekt bo‘lgan yoki «tijorat maqsadlarida foydalaniladigan hollarga» tatbiq etilmaydi (4 xato).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 27, 28-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 28-modda: «Bu qoida asarning tasviri shunday takrorlash … asosiy obyekti bo‘lgan hollarga, shuningdek asarning tasviridan tijorat maqsadlarida foydalaniladigan hollarga nisbatan tatbiq etilmaydi»"
+  },
+  {
+   "id": 2066,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; © belgisi 1128, 1910 bilan takror, birinchi variant eng batafsil. 11-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Mualliflik huquqining muhofaza belgisiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Belgi tarkibiga aylana ichidagi lotincha “C” harfi kiradi.",
+      "2) Belgida mutlaq mualliflik huquqlari egasining ismi-sharifi (nomi) ko‘rsatiladi.",
+      "3) Belgida asar yaratilgan yil ko‘rsatiladi.",
+      "4) Mualliflik huquqi muhofazasi uchun belgini qo‘yish majburiy.",
+      "5) Belgida ko‘rsatilgan shaxs, boshqacha hol isbotlanmagan bo‘lsa, mutlaq mualliflik huquqlari egasi hisoblanadi."
+     ],
+     "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11-modda: huquq egasi belgidan «foydalanishi mumkin»; belgi «aylana ichidagi lotincha “C” harfi», mutlaq huquqlar egasining ismi-sharifi (nomi) va «asar birinchi marta chop etilgan yil»dan iborat; belgida ko‘rsatilgan shaxs, boshqacha hol isbotlanmasa, mutlaq huquqlar egasi hisoblanadi — 1, 2, 5. 3-fikr xato: yaratilgan emas, birinchi chop etilgan yil. 4-fikr xato: belgi ixtiyoriy, huquq yaratish faktidan yuzaga keladi (10-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 11-modda: «aylana ichidagi lotincha “C” harfi; mutlaq mualliflik huquqlari egasining ismi-sharifi (nomi); asar birinchi marta chop etilgan yil»"
+  },
+  {
+   "id": 2097,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q (kazus contextda), to‘g‘ri variant eng batafsil va «intizomiydan jinoiygacha» qonun matnida yo‘q. 19 va 62-moddalar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19, 62-moddalari) Bloger Sardor mashhur xonandaning yangi albomidagi barcha qo‘shiqlarni huquq egalaridan ruxsat olmasdan o‘z internet kanaliga joylab, reklamadan daromad oldi. Bu harakat qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Erkin foydalanish — shaxsiy maqsadda takrorlash sifatida ruxsat etiladi",
+      "Huquqbuzarlik — asar va fonogrammadan shartnoma tuzmasdan foydalanilgan",
+      "Qonuniy iqtibos — muallif ismi ko‘rsatilgan bo‘lsa, ruxsat va haq talab qilinmaydi",
+      "Huquqbuzarlik emas — daromad faqat reklamadan olingani uchun bu asardan foydalanish sanalmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: asarni «barchaning e’tiboriga yetkazish» muallifning mutlaq huquqi; asardan daromad olish maqsadidan «qat’i nazar, asardan foydalanilgan deb hisoblanadi». 62-modda: huquq egasi bilan «shartnoma tuzmasdan asarlar yoki turdosh huquqlar obyektini takrorlash, tarqatish yoki undan boshqacha tarzda foydalanish» buzishdir; albom fonogramma sifatida turdosh huquqlar obyekti ham (44-modda). 25-modda faqat shaxsiy maqsadda takrorlashga ruxsat beradi, barchaga yetkazishga emas; iqtibos (26-modda) maqsadga mos hajmda bo‘ladi, butun albom emas.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19, 62-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 62-modda: «huquq egasi yoki mulkiy huquqlarni jamoaviy asosda boshqaruvchi tashkilot bilan shartnoma tuzmasdan asarlar yoki turdosh huquqlar obyektini takrorlash, tarqatish yoki undan boshqacha tarzda foydalanish»"
+  },
+  {
+   "id": 2188,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «hapis», «profilaktik chora» kabi qonunda yo‘q tushunchalar; javobgarlik fakti 1102, 1248, 2953 bilan takror. 65–66-moddalar (himoya usullari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 65, 66-moddalari) Vaziyatni qonunda nazarda tutilgan huquqiy oqibat bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Huquqbuzar huquqbuzarlik natijasida daromad olgan",
+      "Muallif yoki ijrochining huquqi buzilgan",
+      "Kontrafakt nusxalar musodara qilingan",
+      "Huquqlari jamoaviy boshqarilayotgan shaxsning huquqi buzilgan"
+     ],
+     "right": [
+      "Ma’naviy ziyon qoplanishini talab qilish mumkin",
+      "Jamoaviy boshqaruv tashkiloti o‘z nomidan sudga ariza bilan murojaat etishi mumkin",
+      "Boy berilgan foyda shu daromaddan kam bo‘lmagan miqdorda qoplanishi talab qilinishi mumkin",
+      "Nusxalar yo‘q qilinadi, huquq egasining iltimosiga binoan unga topshirish hollari bundan mustasno"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "65-modda: huquqbuzar daromad olgan bo‘lsa, huquq egalari boy berilgan foydani «bunday daromadlardan kam bo‘lmagan miqdorda» qoplashni talab qiladi; «Muallif va ijrochi … ma’naviy ziyon qoplanishini talab qilishga haqlidir»; jamoaviy boshqaruv tashkiloti «o‘z nomidan ariza bilan sudga murojaat etishga haqlidir». 66-modda: musodara qilingan kontrafakt nusxalar «yo‘q qilinishi kerak, ularni huquq egasiga uning iltimosiga binoan topshirish hollari bundan mustasno».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 65, 66-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 65-modda: «Muallif va ijrochi o‘z huquqlari buzilgan taqdirda, huquqbuzardan ma’naviy ziyon qoplanishini talab qilishga haqlidir»"
+  },
+  {
+   "id": 2192,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; variantlar bir xil grammatik shaklda emas, fakt 1182, 2469 bilan takror. 8-moddadagi «rasmiy tarjimalari» so‘ziga qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Rasmiy hujjatlar (qonunlar, qarorlar, to‘xtamlar va shu kabilar), shuningdek ularning rasmiy ___ mualliflik huquqi obyektlari bo‘lmaydi.",
+    "payload": {
+     "options": [
+      "loyihalari",
+      "tarjimalari",
+      "sharhlari",
+      "to‘plamlari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: obyekt bo‘lmaydiganlar — «rasmiy hujjatlar (qonunlar, qarorlar, to‘xtamlar va shu kabilar), shuningdek ularning rasmiy tarjimalari». Loyihalarga huquq ularni ishlab chiqqan shaxsga tegishli (9-modda); sharhlar hosila asar, to‘plamlar jamlama asar sifatida muhofaza qilinishi mumkin (7-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 8-modda: «rasmiy hujjatlar (qonunlar, qarorlar, to‘xtamlar va shu kabilar), shuningdek ularning rasmiy tarjimalari»"
+  },
+  {
+   "id": 2230,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «qisqa» mezoni qonunda yo‘q. 26-modda (iqtibos) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Talaba Malika kurs ishida professor Karimovning kitobidan ikki xatboshini o‘z xulosalarini asoslash uchun keltirdi, muallif ismi va manbani ko‘rsatdi. Professor ruxsat olinmagani uchun Malikadan haq talab qildi. Talab asoslimi?",
+    "payload": {
+     "options": [
+      "Asossiz — talabalar ilmiy ishlarida asardan istalgan hajmda foydalanishi mumkin",
+      "Asosli — har qanday iqtibos uchun muallifning yozma ruxsati talab qilinadi",
+      "Asosli — erkin iqtibos faqat ta’lim muassasalarining rasmiy nashrlarida mumkin",
+      "Asossiz — ilmiy maqsadda, maqsadga mos hajmda iqtibos olish erkin foydalanishdir"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "26-modda: muallif ismi va manbani albatta ko‘rsatgan holda «oshkor qilingan asarlardan asl nusxada va tarjimada ilmiy, tadqiqiy, munozaraviy, tanqidiy … maqsadlarida ko‘zlangan maqsadga mos hajmda iqtibos olish»ga roziligisiz va haqsiz yo‘l qo‘yiladi. Ikki xatboshi va manba ko‘rsatilgani shartga mos. Yozma ruxsat talab qilinmaydi; erkin iqtibos rasmiy nashrlar bilan cheklanmagan; «istalgan hajmda» emas — faqat maqsadga mos hajmda.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 26-modda: «oshkor qilingan asarlardan … ilmiy, tadqiqiy, munozaraviy, tanqidiy … maqsadlarida ko‘zlangan maqsadga mos hajmda iqtibos olish»"
+  },
+  {
+   "id": 2237,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «plagiatorlik», «litsenziya» qonundagi ta’riflar emas. 3-moddadagi rasmiy ta’riflar bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tushunchani uning qonundagi ta’rifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Fonogramma",
+      "Prokatga berish",
+      "Retranslyatsiya",
+      "Asar nusxasi"
+     ],
+     "right": [
+      "Asarning har qanday moddiy shaklda tayyorlangan ko‘chirmasi",
+      "Ijro yoki boshqa ovozlarning har qanday mutlaqo ovozli yozuvi (audiovizual asarga kiritilgani bundan mustasno)",
+      "Asl nusxa yoki nusxalarni daromad olish maqsadida vaqtinchalik foydalanish uchun berish",
+      "Bir tashkilot ko‘rsatuvini boshqa tashkilot tomonidan bir vaqtda efirga uzatish yoki kabel orqali yuborish"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    "explanation": "3-modda: fonogramma — «biron-bir ijroning, boshqa ovozlarning har qanday mutlaqo ovozli yozuvi, audiovizual asarga kiritilgan ovozli yozuv bundan mustasno»; prokatga berish — asl nusxa yoki nusxalarni «daromad olish maqsadida vaqtinchalik foydalanish uchun berish»; retranslyatsiya — bir tashkilotning ko‘rsatuvini boshqa tashkilot tomonidan «bir vaqtda efirga uzatish yoki kabel orqali yuborish»; asar nusxasi — «asarning har qanday moddiy shaklda tayyorlangan ko‘chirmasi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 3-modda: «asar nusxasi — asarning har qanday moddiy shaklda tayyorlangan ko‘chirmasi»"
+  },
+  {
+   "id": 2266,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; meros fakti 1432, 1704 bilan takror. 36-moddaning barcha qismlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Mualliflik huquqining meros bo‘yicha o‘tishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Muallifning mulkiy huquqlari meros bo‘yicha o‘tadi.",
+      "2) Muallifning shaxsiy nomulkiy huquqlari ham merosxo‘rlarga o‘tadi.",
+      "3) Merosxo‘rlar muallifning shaxsiy nomulkiy huquqlarini himoya qilishga haqli va bu huquq muddat bilan cheklanmaydi.",
+      "4) Merosxo‘rlar bo‘lmasa, muallifning shaxsiy nomulkiy huquqlarini prokuratura organlari himoya qiladi.",
+      "5) Huquq bir necha merosxo‘rga tegishli bo‘lsa, ulardan har biri boshqalarning asardan foydalanishini o‘z xohishiga ko‘ra taqiqlay oladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3",
+      "1, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "36-modda: «Muallifning mulkiy huquqlari meros bo‘yicha o‘tadi»; nomulkiy huquqlar «meros bo‘yicha o‘tmaydi», lekin merosxo‘rlar ularni himoya qilishga haqli va bu huquq «muddat bilan cheklanmaydi» — 1, 3 to‘g‘ri. 2-fikr xato. 4-fikr xato: merosxo‘rlar bo‘lmasa himoya «maxsus vakolatli davlat organi zimmasiga yuklanadi». 5-fikr xato: hech bir merosxo‘r boshqalarning foydalanishini «yetarli asoslarsiz taqiqlashga haqli emas».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 36-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 36-modda: «Muallifning shaxsiy nomulkiy huquqlari meros bo‘yicha o‘tmaydi. Muallifning merosxo‘rlari ko‘rsatilgan huquqlarni himoya qilishga haqlidir. Merosxo‘rlarning ushbu huquqlari muddat bilan cheklanmaydi»"
+  },
+  {
+   "id": 2279,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «30–15 000 BHM» amaldagi 65-moddaga zid (20–1000 BHM), muddatlar boshqa savollar bilan takror. 39-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 39-moddasi) Mualliflik shartnomasi shartlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Shartnomada asardan foydalanish usullari va har bir usul uchun to‘lanadigan haq miqdori (yoki uni belgilash tartibi) nazarda tutilishi kerak.",
+      "2) Hudud doirasi ko‘rsatilmagan bo‘lsa, o‘tkazilgan huquq O‘zbekiston Respublikasi hududi bilan cheklanadi.",
+      "3) Shartnoma tuzilgan paytda hali ma’lum bo‘lmagan foydalanish usullariga huquqlar ham shartnoma mavzusi bo‘lishi mumkin.",
+      "4) Haq qat’iy summa tarzida belgilansa, shartnomada asarning eng ko‘p adadi belgilanishi shart.",
+      "5) Muallifning kelgusida shu mavzuda asar yaratishini cheklovchi shart muallif rozi bo‘lsa haqiqiy hisoblanadi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "39-modda: shartnomada foydalanish usullari va har bir usul uchun haq miqdori yoki uni belgilash tartibi «nazarda tutilishi kerak»; hudud ko‘rsatilmasa, huquq «O‘zbekiston Respublikasi hududi bilan cheklanadi»; haq qat’iy summa bo‘lsa, «asarning eng ko‘p adadi belgilab qo‘yilishi shart» — 1, 2, 4. 3-fikr xato: hali ma’lum bo‘lmagan huquqlar «mualliflik shartnomasi mavzusi bo‘lishi mumkin emas». 5-fikr xato: bunday cheklovchi shart «o‘z-o‘zidan haqiqiy emas».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 39-modda: «Shartnoma tuzilgan paytda asardan foydalanish haqida hali ma’lum bo‘lmagan huquqlar mualliflik shartnomasi mavzusi bo‘lishi mumkin emas»"
+  },
+  {
+   "id": 2339,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; nomulkiy huquqlar fakti 909 bilan takror. 18-moddadagi voz kechish taqiqi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Shoir Aziz “Navo” nashriyoti bilan shartnoma tuzdi. Shartnomada “muallif asarga nisbatan barcha shaxsiy nomulkiy huquqlaridan, shu jumladan muallif deb e’tirof etilish huquqidan voz kechadi” degan shart bor. Keyinroq Aziz kitobda muallif sifatida ko‘rsatilishini talab qildi. Vaziyat qanday hal qilinadi?",
+    "payload": {
+     "options": [
+      "Shart faqat notarial tasdiqlanmagani sababli haqiqiy emas",
+      "Shart haqiqiy — u yozma shartnomada erkin iroda bilan kelishilgan",
+      "Shart haqiqiy, ammo Aziz nashriyotga zararni qoplasa, undan voz kechishi mumkin",
+      "Shart o‘z-o‘zidan haqiqiy emas — Aziz o‘z talabiga haqli"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "18-modda: «Muallifning o‘z shaxsiy nomulkiy huquqlarini amalga oshirishdan voz kechish to‘g‘risida biron-bir shaxs bilan kelishuvi va bu haqdagi arizasi o‘z-o‘zidan haqiqiy emas». Shart shartnoma shaklidan qat’i nazar haqiqiy emas, shuning uchun yozma shakl ham, notarial tasdiq ham ahamiyatsiz; zararni qoplash sharti bu yerda qo‘llanmaydi (u asarni chaqirib olishga tegishli).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 18-modda: «Muallifning o‘z shaxsiy nomulkiy huquqlarini amalga oshirishdan voz kechish to‘g‘risida biron-bir shaxs bilan kelishuvi va bu haqdagi arizasi o‘z-o‘zidan haqiqiy emas»"
+  },
+  {
+   "id": 2400,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «avtomatik» so‘zi javobga ishora qiladi. 10-modda matniga aynan moslashtirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Fan, adabiyot va san’at asariga mualliflik huquqi uni ___ fakti bo‘yicha yuzaga keladi.",
+    "payload": {
+     "options": [
+      "chop etish",
+      "yaratish",
+      "ro‘yxatdan o‘tkazish",
+      "oshkor qilish"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «Fan, adabiyot va san’at asariga mualliflik huquqi uni yaratish fakti bo‘yicha yuzaga keladi. Mualliflik huquqining yuzaga kelishi va amalga oshirilishi uchun asarni ro‘yxatdan o‘tkazish yoki biron-bir boshqa rasmiyatchilikka rioya etish talab qilinmaydi». Chop etish yoki oshkor qilish shart emas — huquq oshkor qilinmagan asarlarga ham tatbiq etiladi (5-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 10-modda: «Fan, adabiyot va san’at asariga mualliflik huquqi uni yaratish fakti bo‘yicha yuzaga keladi»"
+  },
+  {
+   "id": 2462,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «litsenziya shartnomasi» bu Qonun atamasi emas. 38-modda (mutlaq bo‘lmagan huquqlar prezumpsiyasi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Mualliflik shartnomasi bo‘yicha boshqa shaxslarga o‘tkaziladigan huquqlar, agar shartnomada bevosita boshqacha qoida bo‘lmasa, qanday huquqlar hisoblanadi?",
+    "payload": {
+     "options": [
+      "Mutlaq huquqlar",
+      "Mutlaq bo‘lmagan huquqlar",
+      "Shaxsiy nomulkiy huquqlar",
+      "Muddatsiz huquqlar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "38-modda: «Mualliflik shartnomasi bo‘yicha boshqa shaxslarga o‘tkaziladigan huquqlar, agar shartnomada bevosita boshqacha qoida nazarda tutilgan bo‘lmasa, mutlaq bo‘lmagan huquqlar hisoblanadi». Mutlaq huquqlar faqat shartnomada aniq ko‘rsatilganda o‘tadi; shaxsiy nomulkiy huquqlar o‘tkazilmaydi (18-modda); o‘tkazilgan huquqlar muddatsiz emas (39-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 38-modda: «agar shartnomada bevosita boshqacha qoida nazarda tutilgan bo‘lmasa, mutlaq bo‘lmagan huquqlar hisoblanadi»"
+  },
+  {
+   "id": 2469,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; rasmiy hujjatlar fakti 1182, 2192 bilan takror. 25-moddadagi istisnolar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Oshkor qilingan asarni shaxsiy maqsadlarda muallif roziligisiz va haq to‘lamasdan takrorlashga ruxsat beruvchi qoida quyidagilardan qaysilariga TATBIQ ETILMAYDI?",
+    "payload": {
+     "statements": [
+      "1) Binolar va inshootlar shaklidagi arxitektura asarlarini takrorlash.",
+      "2) Ma’lumotlar bazalarini yoki ularning muhim qismlarini takrorlash.",
+      "3) Gazetadagi maqolani bir nusxada ko‘chirib olish.",
+      "4) Kitobni to‘laligicha reprografik takrorlash.",
+      "5) Fotosuratni shaxsiy albom uchun chop etish."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: birinchi qism qoidalari «binolar va inshootlar shaklidagi arxitektura asarlarini takrorlashga; ma’lumotlar bazalarini yoki ularning muhim qismlarini takrorlashga; … EHM uchun dasturlarni takrorlashga; kitoblarni (to‘laligicha) va notali matnlarni reprografik takrorlashga nisbatan tatbiq etilmaydi» — 1, 2, 4. Gazeta maqolasini yoki fotosuratni shaxsiy maqsadda nusxalash istisnolar qatorida yo‘q, ya’ni umumiy qoida bo‘yicha ruxsat etiladi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 25-modda: «kitoblarni (to‘laligicha) va notali matnlarni reprografik takrorlashga nisbatan tatbiq etilmaydi»"
+  },
+  {
+   "id": 2474,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; turdosh huquq subyektlari fakti 1603, 2842 bilan takror. 51-modda (fonogrammadan haq to‘lab foydalanish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 51-moddasi) “Lazzat” restorani tijorat maqsadida chop etilgan fonogrammalarni zalda doimiy ijro etadi. Restoran fonogramma tayyorlovchisi va ijrochidan ruxsat olmagan, ammo jamoaviy boshqaruv tashkiloti bilan kelishilgan haqni to‘lab boradi. Fonogramma tayyorlovchisi va ijrochi huquqlari nuqtai nazaridan restoran harakati qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Noqonuniy — fonogrammadan haq to‘lab faqat efirga uzatishda foydalanish mumkin",
+      "Noqonuniy — har bir fonogramma uchun tayyorlovchining yozma ruxsati zarur",
+      "Qonuniy — omma oldida ijro etish uchun haq to‘lash ham talab qilinmaydi",
+      "Qonuniy — bunday ijroga ruxsatsiz, lekin haq to‘lagan holda yo‘l qo‘yiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "51-modda: «Tijorat maqsadida chop etilgan fonogrammani tayyorlovchining va ijrosi shunday fonogrammaga yozilgan ijrochining roziligisiz, lekin ularga haq to‘lagan holda: fonogrammani omma oldida ijro etishga; fonogrammani efirga uzatish yoki kabel orqali yuborish … yo‘l qo‘yiladi». Haq miqdori haqni yig‘uvchi tashkilot bilan kelishuvda belgilanadi. Yozma ruxsat talab qilinmaydi; haq to‘lash majburiy; qoida faqat efir bilan cheklanmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 51-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 51-modda: «Tijorat maqsadida chop etilgan fonogrammani tayyorlovchining va ijrosi shunday fonogrammaga yozilgan ijrochining roziligisiz, lekin ularga haq to‘lagan holda: fonogrammani omma oldida ijro etishga … yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 2630,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «fair use», «public domain» — bu Qonun atamalari emas. 13, 15, 16, 17-moddalar bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13, 15, 16, 17-moddalari) Asar turini unga bo‘lgan huquqlar haqidagi qonun qoidasi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Intervyu",
+      "Audiovizual asar",
+      "Davriy nashr (gazeta, jurnal)",
+      "Hosila asar"
+     ],
+     "right": [
+      "Foydalanishga bo‘lgan mutlaq huquqlar noshirga tegishli",
+      "Qayta ishlovchi asl asar muallifi huquqlariga rioya etgan holda mualliflik huquqidan foydalanadi",
+      "Huquq suhbat bergan va olgan shaxslarga hammualliflar sifatida tegishli",
+      "Mualliflari — sahnalashtiruvchi rejissor, ssenariy muallifi, maxsus yaratilgan musiqa muallifi, operator va rassom"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "16-modda: intervyuga huquq «intervyu bergan shaxsga va intervyu olgan shaxsga … hammualliflar sifatida tegishlidir». 15-modda audiovizual asar mualliflari sifatida sahnalashtiruvchi rejissor, ssenariy muallifi, maxsus yaratilgan musiqa asari muallifi, sahnalashtiruvchi operator va rassomni sanaydi. 17-modda: gazetalar, jurnallar va boshqa davriy nashrlardan foydalanishga mutlaq huquqlar «ularning noshiriga tegishlidir». 13-modda: hosila asar muallifi «qayta ishlangan asar muallifi huquqlariga rioya etgan taqdirda» mualliflik huquqidan foydalanadi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 13, 15, 16, 17-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 17-modda: «gazetalar, jurnallar hamda boshqa davriy nashrlardan foydalanishga bo‘lgan mutlaq huquqlar ularning noshiriga tegishlidir»"
+  },
+  {
+   "id": 2730,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «WIPO», «fuqarolik sudi» kabi noaniq variantlar; 67-modda faqat umumiy havola beradi. 66-modda (musodara tartibi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 66-moddasi) Asarlarning kontrafakt nusxalari hamda ularni tayyorlashda foydalanilgan asbob-uskunalar qanday tartibda musodara qilinadi?",
+    "payload": {
+     "options": [
+      "Ichki ishlar organining bayonnomasi asosida",
+      "Huquq egasining yozma talabi bilan",
+      "Maxsus vakolatli davlat organining qarori bilan",
+      "Sud tartibida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "66-modda: «Asarlarning va turdosh huquqlar obyektlarining kontrafakt nusxalari, shuningdek ularni tayyorlash va takrorlashda foydalaniladigan materiallar va asbob-uskunalar … qonunchilikka muvofiq sud tartibida musodara qilinadi». Huquq egasi, davlat organi yoki ichki ishlar organi musodara to‘g‘risida qaror qabul qilmaydi; huquq egasi faqat musodara qilingan nusxalarni o‘ziga topshirishni so‘rashi mumkin.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 66-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 66-modda: «…sodir etilgan huquqbuzarlikning boshqa vositalari qonunchilikka muvofiq sud tartibida musodara qilinadi»"
+  },
+  {
+   "id": 2811,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; mulkiy huquqlar ro‘yxati 1564 bilan takror, variantlar mantiqsiz. 19-modda (nusxa sotilgandan keyin tarqatish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Aziz do‘kondan qonuniy chop etilgan romanning nusxasini sotib oldi va o‘qib bo‘lgach, uni tanishi Boburga sotdi. Roman muallifi Azizdan ruxsat olinmagani uchun haq talab qildi. Talab asoslimi?",
+    "payload": {
+     "options": [
+      "Asosli — asar nusxasini har qanday tarqatish uchun muallif roziligi kerak",
+      "Asossiz — kitob nusxalariga mualliflik huquqi umuman tatbiq etilmaydi",
+      "Asosli — muallif nusxaning qayta sotuv narxidan besh foiz haq olishga haqli",
+      "Asossiz — fuqarolik muomalasiga kiritilgan nusxani keyin roziligisiz va haqsiz tarqatishga yo‘l qo‘yiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "19-modda: «Agar chop etilgan asarning nusxalari ularni sotish … orqali fuqarolik muomalasiga qonuniy kiritilgan bo‘lsa, ularni kelgusida muallifning roziligisiz va unga haq to‘lamasdan tarqatishga yo‘l qo‘yiladi». Besh foizli ergashma huquq faqat tasviriy san’at asarlariga tegishli (23-modda). Kitoblar mualliflik huquqi bilan muhofaza qilinadi (6-modda), lekin qonuniy sotilgan nusxani qayta sotish buzilish emas.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 19-modda: «…fuqarolik muomalasiga qonuniy kiritilgan bo‘lsa, ularni kelgusida muallifning roziligisiz va unga haq to‘lamasdan tarqatishga yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 2812,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; xizmat asari fakti 934, 1763 bilan takror; javob («muallifga») to‘liq emas. 41-modda (buyurtma shartnomasi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Buyurtmaning mualliflik shartnomasi bo‘yicha yaratilgan asarga bo‘lgan shaxsiy nomulkiy huquqlar kimga tegishli?",
+    "payload": {
+     "options": [
+      "Buyurtmachiga",
+      "Muallifga",
+      "Muallif va buyurtmachiga teng ulushda",
+      "Asar topshirilgunga qadar muallifga, keyin buyurtmachiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "41-modda: «Buyurtmaning mualliflik shartnomasi bo‘yicha yaratilgan asarga bo‘lgan shaxsiy nomulkiy huquqlar muallifga tegishlidir». Mulkiy huquqlar buyurtmachiga o‘tkazilsa, 38, 39 va 42-moddalar qoidalariga rioya qilinadi, lekin nomulkiy huquqlar hech qachon buyurtmachiga o‘tmaydi va ulushlarga bo‘linmaydi (18-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 41-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 41-modda: «Buyurtmaning mualliflik shartnomasi bo‘yicha yaratilgan asarga bo‘lgan shaxsiy nomulkiy huquqlar muallifga tegishlidir»"
+  },
+  {
+   "id": 2842,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «sub'ekt» yozuvi qonunga mos emas. 45-modda matniga aynan moslashtirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Ijrochilar, fonogrammalarni tayyorlovchilar, ___ turdosh huquqlar subyektlaridir.",
+    "payload": {
+     "options": [
+      "mualliflarning mulkiy huquqlarini jamoaviy asosda boshqaruvchi tashkilotlar",
+      "efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotlar",
+      "audiovizual asarlar va kinofilmlarni tayyorlovchi yuridik shaxslar",
+      "ensiklopediya va davriy nashrlarning noshirlari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "45-modda: «Ijrochilar, fonogrammalarni tayyorlovchilar, efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotlar turdosh huquqlar subyektlaridir». Jamoaviy boshqaruv tashkilotlari huquq egalari nomidan ish ko‘radi (58-modda); audiovizual asarni tayyorlovchi va ensiklopediya noshiri — asar yaratilishini tashkil etuvchi shaxslar (17-modda), turdosh huquq subyekti emas.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 45-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 45-modda: «Ijrochilar, fonogrammalarni tayyorlovchilar, efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotlar turdosh huquqlar subyektlaridir»"
+  },
+  {
+   "id": 2845,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «adabiy asar sifatida» qonunda yo‘q (6-moddada EHM dasturlari alohida obyekt), fakt 753 bilan takror. 21-modda (prokat uchun haq) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Fonogramma nusxalarini prokatga berish huquqi fonogrammani tayyorlovchiga o‘tkazilgan. Bunday nusxalar prokatga berilganda fonogrammaga yozilgan asar muallifida qaysi huquq saqlanib qoladi?",
+    "payload": {
+     "options": [
+      "Prokatni taqiqlash huquqi",
+      "Prokat uchun haq olish huquqi",
+      "Nusxalarni muomaladan olib qo‘yish huquqi",
+      "Prokat haqining eng kam miqdorini belgilash huquqi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: fonogramma nusxalarini prokatga berishda muallif, prokatga berish huquqi fonogrammani tayyorlovchiga o‘tkazilganligiga qaramay, «nusxalarining prokati uchun haq olish huquqini saqlab qoladi». Prokatni taqiqlash huquqi tayyorlovchiga o‘tgan; nusxalarni muomaladan olib qo‘yish chaqirib olish huquqiga tegishli (18-modda); haqning eng kam miqdorini Vazirlar Mahkamasi belgilaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 21-modda: «muallif … fonogramma yoki audiovizual asar nusxalarining prokati uchun haq olish huquqini saqlab qoladi. Mazkur haqning eng kam miqdori … Vazirlar Mahkamasi tomonidan belgilanadi»"
+  },
+  {
+   "id": 2870,
+   "action": "rewrite",
+   "reason": "Savol (isbotlash yuki) bu Qonunda tartibga solinmagan, manba yo‘q. 47-modda (ijrochi huquqlari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 47-moddasi) Ijrochining huquqlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ijrochiga ismi-sharifga bo‘lgan huquq tegishli.",
+      "2) Ilgari yozilmagan ijroni yozib olish ijrochining mutlaq huquqlariga kiradi.",
+      "3) Fuqarolik muomalasiga qonuniy kiritilgan ijro yozuvi nusxalarini keyin tarqatish uchun ham ijrochining roziligi talab qilinadi.",
+      "4) Xizmat topshirig‘ini bajarish tartibida amalga oshirilgan ijrolarga xizmat asari haqidagi qoidalar tegishincha qo‘llaniladi.",
+      "5) Ijrochi o‘z huquqlarini ijro etilayotgan asar mualliflarining huquqlaridan qat’i nazar amalga oshiradi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "47-modda: ijrochiga «ismi-sharifga bo‘lgan huquq» tegishli; mutlaq huquqlar qatorida «ilgari yozilmagan ijrolarni yozib olish (yozib olish huquqi)» bor; xizmat ijrolariga «34-moddasi qoidalari qo‘llaniladi» — 1, 2, 4. 3-fikr xato: qonuniy muomalaga kiritilgan nusxalarning keyingi tarqatilishiga «ijrochining roziligisiz va unga haq to‘lamagan holda» yo‘l qo‘yiladi. 5-fikr xato: ijrochilar huquqlarini «asarlar mualliflarining huquqlariga rioya etgan holda» amalga oshiradi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 47-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 47-modda: «Ijrochilar o‘z huquqlarini ijro etiladigan asarlar mualliflarining huquqlariga rioya etgan holda amalga oshirishlari kerak»"
+  },
+  {
+   "id": 2953,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; javobgarlik turlari 1102, 1248 bilan takror. 65-moddadagi tovon (kompensatsiya) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 65-moddasi) Fotograf Jasurning suratidan “Nur” MChJ reklama bannerida ruxsatsiz foydalandi. Sudda “Nur” MChJ Jasur zarar miqdorini isbotlamaganini aytdi. Jasur zarar o‘rniga tovon to‘lashni talab qilmoqda. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Tovon zararlar yetkazilganidan qat’i nazar BHMning 10 baravaridan 500 baravarigacha undiriladi",
+      "Zarar miqdori isbotlanmagani uchun tovon undirilmaydi, faqat ogohlantirish beriladi",
+      "Tovon faqat zarar isbotlangan taqdirda BHMning 30 baravaridan 15 000 baravarigacha undiriladi",
+      "Tovon zararlar yetkazilganidan qat’i nazar BHMning 20 baravaridan 1000 baravarigacha undirilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "65-modda: huquq egasi «zararlar yetkazilishi faktidan qat’i nazar, … zarar qoplanishi o‘rniga bazaviy hisoblash miqdorining yigirma baravaridan ming baravarigacha miqdorda» tovon to‘lashni talab qilishga haqli (2021-yil 20-avgustdagi O‘RQ-709 tahriri). Shuning uchun zararni isbotlash shart emas. 30–15 000 va 10–500 BHM chegaralari amaldagi matnda yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 65-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 65-modda: «zararlar yetkazilishi faktidan qat’i nazar … bazaviy hisoblash miqdorining yigirma baravaridan ming baravarigacha miqdorda to‘lanishi lozim bo‘lgan tovonni to‘lashini»"
+  },
+  {
+   "id": 2960,
+   "action": "rewrite",
+   "reason": "Savol tovar belgisi haqida — bu Qonun predmetiga kirmaydi, manba yo‘q. 56–57-moddalar (jamoaviy boshqaruv) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 56, 57-moddalari) Mulkiy huquqlarni jamoaviy asosda boshqaruvchi tashkilotlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Bunday tashkilotlar notijorat tashkilotlari hisoblanadi va o‘z ustavi asosida faoliyat ko‘rsatadi.",
+      "2) Muallif tegishli toifadagi huquqlar bo‘yicha vakolatlarini faqat bitta shunday tashkilotga berishga haqli.",
+      "3) Tashkilot jamoaviy boshqarish uchun olingan asarlardan o‘zi foydalanishga haqli.",
+      "4) Haq miqdori va uni taqsimlash usuli to‘g‘risidagi qarorlar huquq egalarining umumiy yig‘ilishida kollegial tarzda qabul qilinadi.",
+      "5) Huquq egalari bilan tuzilgan vakolat shartnomalari mualliflik shartnomasi hisoblanadi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "56-modda: tashkilotlar «notijorat tashkilotlari hisoblanadi va o‘z ustavi asosida faoliyat ko‘rsatadi». 57-modda: muallif vakolatlarni tegishli toifadagi huquqlar bo‘yicha «faqat bitta tashkilotga berishga haqlidir»; haq miqdori va taqsimlash bo‘yicha qarorlar «umumiy yig‘ilishda kollegial tarzda» qabul qilinadi — 1, 2, 4. 3-fikr xato: tashkilotlar olingan asarlardan «foydalanishni amalga oshirishga haqli emas». 5-fikr xato: bunday shartnomalar «mualliflik shartnomasi hisoblanmaydi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 56, 57-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 57-modda: «Bunday shartnomalar mualliflik shartnomasi hisoblanmaydi va ushbu Qonunning 38—42-moddalari qoidalari ularga nisbatan tatbiq etilmaydi»"
+  },
+  {
+   "id": 2994,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy/darslik uslubida; «70 yil» fakti 891, 2002 bilan takror. 35-moddaning to‘rtinchi qismi (vafotdan keyin e’lon qilingan asar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Muallifning vafotidan keyin birinchi marta e’lon qilingan asarga bo‘lgan mualliflik huquqi asar e’lon qilinganidan keyin ___ yil davomida amal qiladi.",
+    "payload": {
+     "options": [
+      "25",
+      "50",
+      "70",
+      "100"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "35-modda: «Muallifning vafotidan keyin birinchi marta e’lon qilingan asarga bo‘lgan mualliflik huquqi asar e’lon qilinganidan keyin yetmish yil davomida amal qiladi». 50 yil — taxallus ostidagi yoki imzosiz asar (35-modda 3-qism) va turdosh huquqlar (54-modda) muddati; 25 va 100 yil qonunda yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 35-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 35-modda: «Muallifning vafotidan keyin birinchi marta e’lon qilingan asarga bo‘lgan mualliflik huquqi asar e’lon qilinganidan keyin yetmish yil davomida amal qiladi»"
+  }
+ ]
+}

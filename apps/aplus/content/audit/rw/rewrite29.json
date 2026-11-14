@@ -1,0 +1,1368 @@
+{
+ "batch": 29,
+ "items": [
+  {
+   "id": 2877,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 218-moddasi) 17 yoshli Malika 2025-yil sentabrdan “Baraka” MChJda kotiba bo‘lib ishlamoqda. Mehnat shartnomasida ta’til haqida alohida shart yo‘q. Malikaga beriladigan har yilgi asosiy ta’tilning qonunda kafolatlangan davomiyligi qancha?",
+    "payload": {
+     "options": [
+      "30 kalendar kun",
+      "21 kalendar kun",
+      "27 kalendar kun",
+      "24 kalendar kun"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "218-modda: «o‘n sakkiz yoshgacha bo‘lgan shaxslarga — o‘ttiz kalendar kun» har yilgi asosiy uzaytirilgan ta’til beriladi. Malika 17 yoshda bo‘lgani uchun unga 30 kalendar kun kafolatlangan. 21 kalendar kun — 217-moddadagi umumiy eng kam ta’til, voyaga yetmaganlarga uzaytirilgan ta’til qo‘llaniladi. 27 kalendar kun — davlat hokimiyati organlari xodimlari uchun belgilangan muddat, xususiy MChJ xodimiga taalluqli emas. 24 kalendar kun qonunda belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 218-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6257288 (Mehnat kodeksi) 218-modda: «o‘n sakkiz yoshgacha bo‘lgan shaxslarga — o‘ttiz kalendar kun»; 217-modda: «yigirma bir kalendar kunni tashkil etadi»"
+  },
+  {
+   "id": 2884,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 245-moddasi) Mehnatga haq to‘lashning eng kam miqdori haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) u O‘zbekiston Respublikasi Prezidenti tomonidan belgilanadi",
+      "2) u mulkchilik shaklidan qat’i nazar, barcha ish beruvchilar uchun majburiydir",
+      "3) u Vazirlar Mahkamasi tomonidan har bir viloyat uchun alohida belgilanadi",
+      "4) tungi vaqtdagi ish uchun to‘lovlar eng kam miqdorga kiritiladi",
+      "5) oylik normani ishlab bergan xodimning oylik ish haqi eng kam miqdordan kam bo‘lishi mumkin emas"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "245-modda: eng kam miqdor «Prezidenti tomonidan … butun hududida bir vaqtning o‘zida belgilanadi hamda … barcha ish beruvchilar uchun majburiydir». Ikkinchi qismga ko‘ra oylik normani ishlab bergan xodimning haqi bu miqdordan kam bo‘lishi mumkin emas (1, 2, 5 to‘g‘ri). 3-fikr xato: miqdorni Vazirlar Mahkamasi emas, Prezident butun respublika uchun bir vaqtda belgilaydi. 4-fikr xato: oxirgi qismga ko‘ra tungi vaqtdagi ish uchun to‘lovlar eng kam miqdorga kiritilmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 245-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6257288 (Mehnat kodeksi) 245-modda: «… Prezidenti tomonidan … butun hududida bir vaqtning o‘zida belgilanadi hamda … barcha ish beruvchilar uchun majburiydir»; «… tungi vaqtdagi ish … uchun to‘lovlar … eng kam miqdoriga kiritilmaydi»"
+  },
+  {
+   "id": 2886,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 4-moddasi) Quyidagi holatlardan qaysilari mehnat sohasida kamsitish HISOBLANADI?",
+    "payload": {
+     "statements": [
+      "1) nomzodni dinga bo‘lgan munosabatiga qarab ishga qabul qilmaslik",
+      "2) voyaga yetmagan xodimlarga alohida g‘amxo‘rlik bilan bog‘liq asoslangan imtiyoz berish",
+      "3) xodimning yashash joyiga qarab uning ish haqini kamaytirish",
+      "4) homilador ayollarga alohida g‘amxo‘rlik bilan bog‘liq asoslangan afzallik berish",
+      "5) qarindoshida sudlanganlik borligi sababli xodimni lavozimga tayinlamaslik"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 5",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: «dinga bo‘lgan munosabati … yashash joyi … qarindoshlarida sudlanganlikning mavjudligi … ga qarab … cheklovlar belgilash … kamsitishdir». Shuning uchun 1, 3, 5 kamsitish hisoblanadi. 2 va 4-holatlar kamsitish emas: moddaning uchinchi qismiga ko‘ra «voyaga yetmaganlar … homilador ayollar» to‘g‘risidagi alohida g‘amxo‘rlik bilan bog‘liq asoslangan afzallik berish kamsitish deb hisoblanmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6257288 (Mehnat kodeksi) 4-modda: «… yashash joyi, dinga bo‘lgan munosabati … qarindoshlarida sudlanganlikning mavjudligi …»; «… voyaga yetmaganlar … homilador ayollar … afzallik berish … kamsitish deb hisoblanmaydi»"
+  },
+  {
+   "id": 2912,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 560-moddasi) “Nur Savdo” MChJ Aziz bilan mehnat shartnomasini 2026-yil 10-martda bekor qildi; buyruqning ko‘chirma nusxasi Azizga 2026-yil 12-martda topshirildi. Aziz ishga tiklash to‘g‘risidagi nizo bo‘yicha sudga eng kech qaysi sanagacha murojaat qilishi mumkin?",
+    "payload": {
+     "options": [
+      "2026-yil 10-iyungacha",
+      "2026-yil 12-iyungacha",
+      "2026-yil 12-sentabrgacha",
+      "2027-yil 12-martgacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "560-modda: ishga tiklash to‘g‘risidagi nizolar bo‘yicha — «buyrug‘ining ko‘chirma nusxasi topshirilgan kundan e’tiboran uch oy». Muddat 12-martdan hisoblanadi, shuning uchun 12-iyunda tugaydi. 10-iyun xato — muddat bekor qilish sanasidan emas, ko‘chirma topshirilgan kundan boshlanadi. 12-sentabr (olti oy) boshqa mehnat nizolari uchun, 2027-yil 12-mart (bir yil) esa ish beruvchining moddiy zararni undirish nizolari uchun belgilangan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 560-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6257288 (Mehnat kodeksi) 560-modda: «ishga tiklash to‘g‘risidagi nizolar bo‘yicha — … ko‘chirma nusxasi topshirilgan kundan e’tiboran uch oy»"
+  },
+  {
+   "id": 2992,
+   "action": "rewrite",
+   "reason": "Eski javob kaliti xato edi (jarima amaldagi MK 312-moddasiga ko‘ra intizomiy jazo turi); manba qo‘shildi, raqamlangan fikrlar sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 312-moddasi) Ish beruvchi mehnat intizomini buzgan xodimga qo‘llashi mumkin bo‘lgan intizomiy jazo choralari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) hayfsan intizomiy jazo chorasi hisoblanadi",
+      "2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima qo‘llanilishi mumkin",
+      "3) so‘nggi ogohlantirish bilan hayfsan Kodeksda nazarda tutilgan alohida jazo chorasidir",
+      "4) mehnat shartnomasini bekor qilish intizomiy jazo chorasi hisoblanadi",
+      "5) ichki mehnat tartibi qoidalarida jarima o‘rtacha oylik ish haqining yetmish foizigacha nazarda tutilishi mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "312-modda: ish beruvchi «1) hayfsan; 2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima … 3) mehnat shartnomasini bekor qilish» choralarini qo‘llashga haqli (1, 2, 4 to‘g‘ri). 3-fikr xato: «so‘nggi ogohlantirish bilan hayfsan» amaldagi Kodeksda yo‘q, nazarda tutilmagan choralarni qo‘llash taqiqlanadi. 5-fikr xato: ichki mehnat tartibi qoidalarida jarima ko‘pi bilan ellik foizgacha nazarda tutilishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 312-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6257288 (Mehnat kodeksi) 312-modda: «1) hayfsan; 2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima. … ellik foizidan ko‘p bo‘lmagan …; 3) mehnat shartnomasini bekor qilish»"
+  },
+  {
+   "id": 3010,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 174-moddasi) “Sharq” MChJ Dilshod bilan mehnat shartnomasini bekor qildi, keyin bekor qilish qonunga xilof bo‘lganini o‘zi e’tirof etib, uni avvalgi lavozimiga tikladi. Taraflar moddiy zararni qoplash miqdori bo‘yicha kelishuvga erisha olmadi. Bu holda ish beruvchi qanday yo‘l tutishi shart?",
+    "payload": {
+     "options": [
+      "faqat ma’naviy ziyon uchun kompensatsiya to‘lashi",
+      "nizo sudda hal etilguncha hech qanday to‘lov qilmasligi",
+      "summani mehnat inspeksiyasi depozitiga o‘tkazishi",
+      "Dilshodga shak-shubhasiz tegadigan summani to‘lashi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "174-modda: kelishuvga erishilmagan bo‘lsa, «ish beruvchi xodimga shak-shubhasiz tegadigan summani to‘lashi shart», nizo esa mediatsiya yoki sud tartibida hal etiladi. Demak, to‘lovni nizo tugaguncha kechiktirish mumkin emas. Ish beruvchi ma’naviy ziyon bilan cheklanmaydi — moddiy zararni ham qoplashi shart, uning miqdori Kodeksdagi miqdordan kam bo‘lmasligi kerak. Summani mehnat inspeksiyasi depozitiga o‘tkazish tartibi moddada nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 174-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6257288 (Mehnat kodeksi) 174-modda: «… kelishuvga erisha olmagan bo‘lsa, ish beruvchi xodimga shak-shubhasiz tegadigan summani to‘lashi shart …»"
+  },
+  {
+   "id": 20,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra Markaz noshirlik faoliyatini olib boradi, ___ ilmiy-davriy nashrini hamda inson huquqlari bo‘yicha boshqa bosma mahsulotlarni chop etadi.",
+    "payload": {
+     "options": [
+      "“Huquq va burch”",
+      "“Adolat va inson huquqlari himoyasi”",
+      "“Demokratlashtirish va inson huquqlari”",
+      "“Inson huquqlari va qonun ustuvorligi”"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 11-bandi (e kichik bandi): Markaz «noshirlik faoliyatini olib boradi, “Demokratlashtirish va inson huquqlari” ilmiy-davriy nashrini … chop etadi». Shu jurnal tahririyati qarorning 1-ilovasidagi tuzilmada ham ko‘rsatilgan. Qolgan nomlar Nizomda Markaz nashri sifatida qayd etilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band: «noshirlik faoliyatini olib boradi, “Demokratlashtirish va inson huquqlari” ilmiy-davriy nashrini … chop etadi»"
+  },
+  {
+   "id": 41,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 8-bandi) Nizomga ko‘ra Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazining ingliz tilidagi qisqartirilgan rasmiy nomi — ___.",
+    "payload": {
+     "options": [
+      "Uzbek Centre on Human Rights",
+      "National Centre for Human Rights",
+      "Human Rights Centre of Uzbekistan",
+      "National Human Rights Institution"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 8-bandi: ingliz tilida «to‘liq — National Centre of the Republic of Uzbekistan for Human Rights, qisqartirilgani — National Centre for Human Rights». Davlat tilidagi qisqartirilgan nomi — «Inson huquqlari bo‘yicha Milliy markaz». Qolgan variantlar Nizomda rasmiy nom sifatida belgilanmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 8-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 8-band: «ingliz tilida: to‘liq — National Centre of the Republic of Uzbekistan for Human Rights, qisqartirilgani — National Centre for Human Rights»"
+  },
+  {
+   "id": 56,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 2-bandi) Nizomga ko‘ra Markaz inson huquqlari sohasidagi xalqaro majburiyatlarni bajarish bo‘yicha idoralararo hamkorlikni, milliy ma’ruzalar tayyorlanishini ta’minlovchi ___ hisoblanadi.",
+    "payload": {
+     "options": [
+      "davlat organi",
+      "nodavlat notijorat tashkiloti",
+      "davlat unitar korxonasi",
+      "jamoat birlashmasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Nizomning 2-bandi: Markaz «… xalqaro tashkilotlar bilan hamkorlikni kengaytirishni ta’minlovchi davlat organi hisoblanadi». 9-bandga ko‘ra u yuridik shaxs ham hisoblanadi. Nodavlat notijorat tashkiloti, jamoat birlashmasi yoki unitar korxona maqomi Nizomda nazarda tutilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 2-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 2-band: «Markaz … hamkorlikni kengaytirishni ta’minlovchi davlat organi hisoblanadi»"
+  },
+  {
+   "id": 71,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra aholining huquqiy savodxonligini oshirish va ilmiy tadqiqotlar sohasida Markaz bajaradigan funksiyalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) davlat organlari xodimlarini inson huquqlari masalalari bo‘yicha o‘qitish mexanizmlari va tartibini shakllantiradi",
+      "2) inson huquqlari bo‘yicha adabiyotlar, teleko‘rsatuv va radioeshittirishlar tayyorlaydi",
+      "3) o‘qitishga faqat Markaz shtatidagi xodimlarni jalb etadi, xorijiy mutaxassislarni jalb eta olmaydi",
+      "4) oliy ta’lim muassasalari uchun inson huquqlari fanidan davlat ta’lim standartlarini tasdiqlaydi",
+      "5) axborot-ma’rifiy kampaniyalar, seminarlar, treninglar va jamoat maslahatlashuvlarini o‘tkazadi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 4",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 11-bandi (e): Markaz «davlat organlari xodimlarini o‘qitish va ularning malakasini oshirishning samarali mexanizmlarini va tartibini shakllantiradi», «adabiyotlar, teleko‘rsatuv va radioeshittirishlar tayyorlaydi», «seminarlar, treninglar, davra suhbatlari … o‘tkazadi» (1, 2, 5 to‘g‘ri). 3-fikr xato: o‘qitish uchun «oliy ta’lim muassasalari o‘qituvchilari, amaliyotchi mutaxassislar, xorijiy mutaxassislarni jalb etadi». 4-fikr xato: davlat ta’lim standartlarini tasdiqlash Markaz funksiyalari qatorida yo‘q.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (e): «… o‘qitishni tashkil etish uchun oliy ta’lim muassasalari o‘qituvchilari, amaliyotchi mutaxassislar, xorijiy mutaxassislarni jalb etadi»"
+  },
+  {
+   "id": 146,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra Markaz funksiyalarining sohasi va shu soha doirasidagi funksiyani moslashtiring.",
+    "payload": {
+     "left": [
+      "Inson huquqlariga rioya qilish holatini o‘rganish va tavsiyalar bajarilishini monitoring qilish",
+      "Milliy ma’ruzalar tayyorlash va “yo‘l xaritalari”ni ishlab chiqish",
+      "Normativ-huquqiy hujjatlarni takomillashtirish bo‘yicha takliflar tayyorlash",
+      "Xalqaro va mintaqaviy tashkilotlar bilan hamkorlik"
+     ],
+     "right": [
+      "Xalqaro tadbirlarda O‘zbekiston Respublikasi nomidan ish ko‘radi",
+      "Jismoniy shaxslar va yuridik shaxslarning vakillarini qabul qiladi",
+      "Inson huquqlari ta’minlanishi holati to‘g‘risidagi hisobotlarni har yili chop etadi",
+      "Xalqaro shartnomalarni ratifikatsiya qilish bo‘yicha takliflar tayyorlaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    "explanation": "Nizomning 11-bandi: «b» kichik bandida (monitoring) Markaz «jismoniy shaxslar va yuridik shaxslarning vakillarini qabul qiladi»; «v» kichik bandida (milliy ma’ruzalar) «hisobotlarni har yili chop etadi»; «g» kichik bandida (normativ hujjatlar) «xalqaro shartnomalarni ratifikatsiya qilish … bo‘yicha takliflar tayyorlaydi»; «j» kichik bandida (xalqaro hamkorlik) «xalqaro va mintaqaviy tadbirlarda O‘zbekiston Respublikasi nomidan ish ko‘radi». Har bir funksiya faqat bitta sohada sanalgan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band b), v), g), j) kichik bandlari"
+  },
+  {
+   "id": 253,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 10-bandi) Nizomga ko‘ra quyidagilardan qaysilari Markazning asosiy vazifalari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) inson huquqlari bo‘yicha milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqish",
+      "2) inson huquqlari to‘g‘risidagi xalqaro shartnomalarni ratifikatsiya qilish",
+      "3) aholining inson huquqlari sohasidagi huquqiy savodxonligini oshirishga ko‘maklashish",
+      "4) inson huquqlari buzilishi bilan bog‘liq jinoyat ishlarini tergov qilish",
+      "5) xorijiy mamlakatlar milliy institutlari bilan hamkorlikni amalga oshirish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 10-bandida yettita asosiy vazifa sanalgan, jumladan «milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqish», «aholi huquqiy savodxonligini oshirishga ko‘maklashish» va «xorijiy mamlakatlar milliy institutlari bilan hamkorlikni amalga oshirish» (1, 3, 5 to‘g‘ri). 2-fikr xato: Markaz shartnomalarni o‘zi ratifikatsiya qilmaydi, faqat bu bo‘yicha takliflar tayyorlaydi (11-band). 4-fikr xato: jinoyat ishlarini tergov qilish Markaz vakolatiga kirmaydi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 10-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 10-band: «… milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqish; … aholi huquqiy savodxonligini oshirishga ko‘maklashish …; … xorijiy mamlakatlar milliy institutlari bilan hamkorlikni amalga oshirish»"
+  },
+  {
+   "id": 260,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 7-bandi) Qarorning 1-ilovasi bilan tasdiqlangan tuzilmaga ko‘ra Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi boshqaruv xodimlarining umumiy cheklangan soni qancha?",
+    "payload": {
+     "options": [
+      "35 nafar",
+      "41 nafar",
+      "45 nafar",
+      "51 nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qarorning 7-bandi (PQ-180 tahriri): «boshqaruv xodimlarining umumiy cheklangan soni 41 nafar kishidan iborat … tashkiliy tuzilmasi». 1-ilovada ham «Boshqaruv xodimlarining cheklangan soni — 41 nafar» deyilgan, texnik va xizmat ko‘rsatuvchi xodimlar soni me’yorlar bo‘yicha alohida belgilanadi. 35, 45 va 51 nafar raqamlari qarorda yo‘q.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 7-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 7-band: «boshqaruv xodimlarining umumiy cheklangan soni 41 nafar kishidan iborat»"
+  },
+  {
+   "id": 266,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 9-bandi) Nizomga ko‘ra Markaz yuridik shaxs hisoblanib, O‘zbekiston Respublikasi ___ tasviri tushirilgan, o‘z nomi yozilgan muhrga va mustaqil balansga ega bo‘ladi.",
+    "payload": {
+     "options": [
+      "Davlat gerbi",
+      "Konstitutsiyasi matni",
+      "Davlat madhiyasi",
+      "Davlat bayrog‘i"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Nizomning 9-bandi: Markaz «Davlat gerbi tasviri tushirilgan, o‘z nomi yozilgan muhrga, mustaqil balansga … ega bo‘ladi». 26-bandga ko‘ra Markazning blanki ham Davlat gerbi tasviri bilan bo‘ladi. Bayroq, Konstitutsiya matni yoki madhiya muhrda tasvirlanishi Nizomda nazarda tutilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 9-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 9-band: «Markaz yuridik shaxs hisoblanib, … Davlat gerbi tasviri tushirilgan, o‘z nomi yozilgan muhrga, mustaqil balansga … ega bo‘ladi»"
+  },
+  {
+   "id": 273,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 7-bandi) Qarorning 1-ilovasi (Markazning tashkiliy tuzilmasi) bo‘yicha tarkibiy bo‘linma va unga ajratilgan shtat birliklari sonini moslashtiring.",
+    "payload": {
+     "left": [
+      "Inson huquqlari bo‘yicha xalqaro hamkorlik bo‘limi",
+      "Matbuot xizmati",
+      "Tahririyat-nashriyot bo‘limi",
+      "Bosh yuriskonsult"
+     ],
+     "right": [
+      "2 ta",
+      "5 ta",
+      "1 ta",
+      "3 ta"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    "explanation": "Qarorning 1-ilovasiga (PQ-180 tahriri) ko‘ra: xalqaro hamkorlik bo‘limi — 5, Matbuot xizmati — 3, Tahririyat-nashriyot bo‘limi — 2, Bosh yuriskonsult — 1 shtat birligi. Tahlil va tadqiqotlar, implementatsiya, murojaatlar hamda ta’lim va ma’rifat bo‘limlariga 4 tadan birlik ajratilgan. Jami boshqaruv xodimlari 41 nafar.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 7-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 1-ilova: «Inson huquqlari bo‘yicha xalqaro hamkorlik bo‘limi 5 … Bosh yuriskonsult 1 … Matbuot xizmati 3 … Tahririyat-nashriyot bo‘limi 2»"
+  },
+  {
+   "id": 360,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 21-bandi) Nizomga ko‘ra Markaz lavozimi va unga beriladigan eng yuqori maxsus unvon — martaba darajasini moslashtiring.",
+    "payload": {
+     "left": [
+      "Markaz direktori",
+      "Direktorning birinchi o‘rinbosari",
+      "Markazning bo‘lim boshliqlari",
+      "Markazning bosh yuriskonsulti"
+     ],
+     "right": [
+      "1-darajali davlat adliya maslahatchisi",
+      "3-darajali adliya maslahatchisi",
+      "O‘zbekiston Respublikasi Haqiqiy davlat adliya maslahatchisi",
+      "2-darajali adliya maslahatchisi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "Nizomning 21-bandi: «Haqiqiy davlat adliya maslahatchisi — Markaz direktoriga; 1-darajali davlat adliya maslahatchisi — … birinchi o‘rinbosariga; … 2-darajali adliya maslahatchisi — Markazning bo‘lim boshliqlariga …; 3-darajali adliya maslahatchisi — … bosh yuriskonsultiga». Direktor o‘rinbosariga esa 2-darajali davlat adliya maslahatchisi beriladi. Martaba darajalari adliya organlari xodimlari uchun nazarda tutilgan unvonlardir.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 21-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 21-band: «Haqiqiy davlat adliya maslahatchisi — Markaz direktoriga; 1-darajali davlat adliya maslahatchisi — Markaz direktorining birinchi o‘rinbosariga; …»"
+  },
+  {
+   "id": 368,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 7-bandi) Qarorning 3-ilovasiga ko‘ra Markaz lavozimi va Yagona tarif setkasi bo‘yicha mehnatga haq to‘lash razryadini moslashtiring.",
+    "payload": {
+     "left": [
+      "Direktor",
+      "Direktorning birinchi o‘rinbosari",
+      "Matbuot kotibi",
+      "Bosh yuriskonsult"
+     ],
+     "right": [
+      "14-razryad",
+      "19-razryad",
+      "17-razryad",
+      "18-razryad"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "Qarorning 7-bandi bilan tasdiqlangan 3-ilova (PQ-180 tahriri): Direktor — 19, Direktorning birinchi o‘rinbosari — 18, Direktor o‘rinbosari va Matbuot kotibi — 17, Bosh yuriskonsult — 14-razryad. Nizomning 24-bandiga ko‘ra lavozim maoshini aniqlashda bu razryadlarning tarif koeffitsiyentlari 2 baravar ko‘paytiriladi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 7-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 3-ilova: «Direktor 19; Direktorning birinchi o‘rinbosari 18; Direktor o‘rinbosari 17; Matbuot kotibi 17; … Bosh yuriskonsult 14»"
+  },
+  {
+   "id": 408,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 14-bandi) Nizomga ko‘ra Markazning asosiy tarkibiy bo‘linmalari muayyan muammolarni hal etish uchun tuzilgan ___ hisoblanadi.",
+    "payload": {
+     "options": [
+      "departamentlar",
+      "hududiy filiallar",
+      "boshqarmalar",
+      "bo‘limlar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 14-bandi: «Markazning asosiy tarkibiy bo‘linmalari muayyan muammolarni hal etish uchun tuzilgan bo‘limlar hisoblanadi». 1-ilovadagi tuzilmada ham tahlil, xalqaro hamkorlik, ta’lim va boshqa bo‘limlar sanalgan. Boshqarma, departament yoki hududiy filial Markaz tuzilmasida nazarda tutilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 14-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 14-band: «Markazning asosiy tarkibiy bo‘linmalari muayyan muammolarni hal etish uchun tuzilgan bo‘limlar hisoblanadi»"
+  },
+  {
+   "id": 471,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra milliy ma’ruzalar tayyorlash sohasida Markaz bajaradigan funksiyalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) BMTning ustav va shartnomaviy organlari uchun asosiy, milliy va davriy ma’ruzalarni o‘z vaqtida tayyorlashni ta’minlaydi",
+      "2) ma’ruzalar loyihalari muhokamasi yuzasidan muntazam muvofiqlashtiruvchi kengashlar o‘tkazadi",
+      "3) milliy ma’ruzalar loyihalari muhokamasini Konstitutsiyaviy sudda o‘tkazishni ta’minlaydi",
+      "4) BMT organlari tavsiyalarini bajarish to‘g‘risida oraliq axborotlar taqdim qiladi",
+      "5) BMT organlarining yakuniy tavsiyalarini rus tiliga tarjima qilishni ta’minlaydi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 11-bandi (v): Markaz «asosiy, milliy va davriy ma’ruzalarini o‘z vaqtida va sifatli tayyorlashni ta’minlaydi», «muntazam muvofiqlashtiruvchi kengashlar o‘tkazadi», «oraliq axborotlar taqdim qiladi» (1, 2, 4 to‘g‘ri). 3-fikr xato: loyihalar muhokamasi «Oliy Majlisi palatalarida» o‘tkaziladi. 5-fikr xato: yakuniy tavsiyalar «davlat tiliga» tarjima qilinadi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (v): «… Oliy Majlisi palatalarida … milliy ma’ruzalari loyihalarining muhokamasini … ta’minlaydi»; «… tavsiyalarini davlat tiliga tarjima qilish …»"
+  },
+  {
+   "id": 521,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 11-bandi) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi Toshkent shahar, Islom Karimov ko‘chasi, 15-uyga qanday huquq asosida joylashtirilgan?",
+    "payload": {
+     "options": [
+      "uzoq muddatli ijara shartnomasi asosida",
+      "bepul foydalanish huquqi asosida",
+      "operativ boshqaruv huquqi asosida",
+      "xo‘jalik yuritish huquqi asosida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qarorning 11-bandi: «Markaz Toshkent shahar, Islom Karimov ko‘chasi, 15-uyga bepul foydalanish huquqi asosida joylashtirilsin». Ijara, operativ boshqaruv yoki xo‘jalik yuritish huquqi qarorda ko‘rsatilmagan. Binoni ta’mirlash uchun mablag‘ ajratish esa 10-band bilan Moliya vazirligiga yuklatilgan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 11-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 11-band: «Markaz Toshkent shahar, Islom Karimov ko‘chasi, 15-uyga bepul foydalanish huquqi asosida joylashtirilsin»"
+  },
+  {
+   "id": 635,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 7-bandi) Nizomga ko‘ra Markaz O‘zbekiston Respublikasi Davlat budjeti mablag‘lari, xalqaro tashkilotlar va boshqa institutlar, xorijiy tashkilotlarning grantlari hamda ___ hisobidan moliyalashtiriladi.",
+    "payload": {
+     "options": [
+      "qonun hujjatlarida taqiqlanmagan boshqa manbalar",
+      "mahalliy budjetlardan majburiy ajratmalar",
+      "fuqarolarning ixtiyoriy a’zolik badallari",
+      "Vazirlar Mahkamasi ruxsat bergan boshqa manbalar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Nizomning 7-bandi: Markaz «Davlat budjeti mablag‘lari, … xorijiy tashkilotlarning grantlari hamda qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan moliyalashtiriladi». A’zolik badallari Markazga xos emas — u a’zolikka asoslangan tashkilot emas, davlat organi. Vazirlar Mahkamasi ruxsati yoki mahalliy budjetdan majburiy ajratma Nizomda nazarda tutilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 7-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 7-band: «… hamda qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan moliyalashtiriladi»"
+  },
+  {
+   "id": 732,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomda Markaz inson huquqlari masalalari bo‘yicha hamkorlik qiladigan tashkilotlar qatorida nomma-nom ko‘rsatilganlarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) Inson huquqlari bo‘yicha BMT Oliy komissari boshqarmasi",
+      "2) Shanxay hamkorlik tashkiloti",
+      "3) Yevropada xavfsizlik va hamkorlik tashkiloti",
+      "4) Islom hamkorlik tashkiloti",
+      "5) Jahon banki"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 11-bandi (j): Markaz «Inson huquqlari bo‘yicha BMT Oliy komissari boshqarmasi, BMT tizimidagi dasturlar, fondlar …, Yevropa Ittifoqi, Yevropada xavfsizlik va hamkorlik tashkiloti, Islom hamkorlik tashkiloti va boshqa … tashkilotlar bilan … hamkorlik qiladi» (1, 3, 4 to‘g‘ri). Shanxay hamkorlik tashkiloti va Jahon banki bu ro‘yxatda nomma-nom ko‘rsatilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (j): «Inson huquqlari bo‘yicha BMT Oliy komissari boshqarmasi, … Yevropa Ittifoqi, Yevropada xavfsizlik va hamkorlik tashkiloti, Islom hamkorlik tashkiloti …»"
+  },
+  {
+   "id": 760,
+   "action": "rewrite",
+   "reason": "Savol Nizomga emas, Parij prinsiplari yiliga oid edi (Nizomda yo‘q); Nizomning 12-bandiga bog‘langan kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 12-bandi) Markaz bosh mutaxassisi Jasur tergov hibsxonasidagi sharoitni o‘rganish uchun hibsxonaga keldi. Ma’muriyat kirish uchun prokurorning yozma ruxsatini talab qildi. Nizomga ko‘ra vaziyatni baholang.",
+    "payload": {
+     "options": [
+      "Kirish uchun prokurorning yozma ruxsati zarur",
+      "Kirish uchun Ichki ishlar vazirligi ruxsati zarur",
+      "Jasur qamoqda saqlash joyiga moneliksiz kirishga haqli",
+      "Kirish faqat ombudsman vakili bilan birga mumkin"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 12-bandi: Markaz «jazoni ijro etish muassasalariga, qamoqda saqlash joylariga va maxsus qabulxonalarga moneliksiz kirish» huquqiga ega. Shuning uchun prokuror yoki Ichki ishlar vazirligining ruxsati talab qilinmaydi. Ombudsman bilan birgalikda kirish sharti ham Nizomda yo‘q — 12-band ombudsman bilan faqat hamkorlik qilishni nazarda tutadi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 12-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 12-band: «jazoni ijro etish muassasalariga, qamoqda saqlash joylariga va maxsus qabulxonalarga moneliksiz kirish»"
+  },
+  {
+   "id": 867,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 18-bandi) Nizomning 18 va 20-bandlariga ko‘ra Markaz rahbariyatining maqomi va ta’minoti haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) direktor maqomi, tibbiy va transport ta’minoti sharoitlari bo‘yicha vazirga tenglashtiriladi",
+      "2) direktorning birinchi o‘rinbosari vazirning birinchi o‘rinbosariga tenglashtiriladi",
+      "3) direktor o‘rinbosari vazirning birinchi o‘rinbosariga tenglashtiriladi",
+      "4) direktor, uning o‘rinbosarlari va bo‘lim boshliqlariga tibbiy xizmat Prezident Administratsiyasi huzuridagi Bosh tibbiy boshqarma muassasalarida ko‘rsatiladi",
+      "5) Markazning barcha xodimlariga tibbiy xizmat Bosh tibbiy boshqarma muassasalarida ko‘rsatiladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-band: «direktori maqomi, tibbiy va transport ta’minoti sharoitlari bo‘yicha vazirga, direktorning birinchi o‘rinbosari vazirning birinchi o‘rinbosariga, direktor o‘rinbosari vazirning o‘rinbosariga tenglashtiriladi» (1, 2 to‘g‘ri, 3 xato). 20-band: tibbiy xizmat «direktori, uning birinchi o‘rinbosari va o‘rinbosari, shuningdek, … bo‘limlari boshliqlariga» Bosh tibbiy boshqarma muassasalarida ko‘rsatiladi (4 to‘g‘ri). 5-fikr xato: bu tartib barcha xodimlarga emas, faqat sanab o‘tilgan lavozimlarga tatbiq etiladi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 18-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 18-band: «… direktor o‘rinbosari vazirning o‘rinbosariga tenglashtiriladi»; 20-band: «… bo‘limlari boshliqlariga tibbiy xizmat ko‘rsatish … Bosh tibbiy boshqarmasining muassasalarida amalga oshiriladi»"
+  },
+  {
+   "id": 873,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 12-bandi) Nizomga ko‘ra quyidagilardan qaysilari Markazning huquqlari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiyaviy sud ko‘rib chiqishi uchun qonunga muvofiq masalalar kiritish",
+      "2) huquqni buzgan mansabdor shaxslarga intizomiy jazo qo‘llash",
+      "3) inson huquqlari masalalari bo‘yicha Oliy sud Plenumi yig‘ilishlarida ishtirok etish",
+      "4) davlat organlariga ijrosi majburiy bo‘lgan ko‘rsatmalar berish",
+      "5) O‘zbekiston Respublikasi banklarida hisob raqamlar ochish"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Nizomning 12-bandida Markaz huquqlari qatorida «Konstitutsiyaviy sudi ko‘rib chiqishi uchun qonunga muvofiq masalalar kiritish», «Oliy sud Plenumi … yig‘ilishlarida ishtirok etish» va «banklarida hisob raqamlar ochish» ko‘rsatilgan (1, 3, 5 to‘g‘ri). 2-fikr xato: boshqa organ mansabdor shaxslariga intizomiy jazo qo‘llash huquqi yo‘q. 4-fikr xato: Markaz davlat organlariga majburiy ko‘rsatma emas, tavsiyalar kiritadi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 12-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 12-band: «Konstitutsiyaviy sudi ko‘rib chiqishi uchun qonunga muvofiq masalalar kiritish»; «… Oliy sud Plenumi … yig‘ilishlarida ishtirok etish»; «… banklarida hisob raqamlar ochish …»"
+  },
+  {
+   "id": 911,
+   "action": "rewrite",
+   "reason": "Eski kalit Nizomga zid edi (Markaz jismoniy shaxslar murojaatlarini ham ko‘radi); Nizomning 11-bandiga bog‘langan kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Fuqaro Nodira o‘z huquqlari buzilgani haqida Markazga shaxsan murojaat qilish uchun keldi. Nizomga ko‘ra Markaz qanday yo‘l tutadi?",
+    "payload": {
+     "options": [
+      "Jismoniy shaxsni qabul qilmaydi, murojaatni faqat ombudsmanga yuboradi",
+      "Faqat yuridik shaxslar vakillarini qabul qiladi, Nodirani rad etadi",
+      "Faqat xalqaro tuzilmalar orqali kelgan murojaatni ko‘rib chiqadi",
+      "Nodirani qabul qiladi, murojaatini ko‘rib chiqadi va hal qilinishini monitoring qiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 11-bandi (b): Markaz «jismoniy shaxslar va yuridik shaxslarning vakillarini qabul qiladi, ularning murojaatlarini ko‘rib chiqadi, shuningdek, ularning hal qilinishi monitoringi va tahlilini o‘tkazishni amalga oshiradi». 1-ilovada «Jismoniy va yuridik shaxslarning murojaatlari bilan ishlash bo‘limi» ham bor. Shuning uchun murojaatni faqat ombudsmanga yuborish yoki faqat xalqaro tuzilmalar orqali keluvchi murojaatlarni ko‘rish to‘g‘risidagi variantlar xato.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (b): «jismoniy shaxslar va yuridik shaxslarning vakillarini qabul qiladi, ularning murojaatlarini ko‘rib chiqadi …»"
+  },
+  {
+   "id": 982,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 10-bandi) Qarorga ko‘ra O‘zbekiston Respublikasi Moliya vazirligi Markazga xizmat ko‘rsatish uchun qanday avtomobillarni ta’minlab turish uchun zarur limitlar ajratishi kerak?",
+    "payload": {
+     "options": [
+      "bitta shaxsan biriktirilgan va uchta navbatchi avtomobil",
+      "ikkita shaxsan biriktirilgan va ikkita navbatchi avtomobil",
+      "uchta shaxsan biriktirilgan va bitta navbatchi avtomobil",
+      "to‘rtta shaxsan biriktirilgan avtomobil, navbatchisiz"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Qarorning 10-bandi: Moliya vazirligi «Markazga xizmat ko‘rsatish uchun uchta shaxsan biriktirilgan va bitta navbatchi avtomobilni ta’minlab turish uchun zarur limitlar ajratsin». Shu band bilan vazirlikka xodimlar ish haqini oshirilgan miqdorda moliyalashtirish hamda moddiy-texnik baza uchun mablag‘ ajratish ham yuklatilgan. Qolgan sonlar qarorda yo‘q.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 10-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 10-band: «… uchta shaxsan biriktirilgan va bitta navbatchi avtomobilni ta’minlab turish uchun zarur limitlar ajratsin»"
+  },
+  {
+   "id": 1024,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 12-bandi) Nizomga ko‘ra Markaz inson huquqlari masalalari bo‘yicha hamkorlik qiladigan organlar qatorida nomma-nom ko‘rsatilganlarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) Oliy Majlisning Inson huquqlari bo‘yicha vakili (Ombudsman)",
+      "2) Hisob palatasi",
+      "3) Konstitutsiyaviy sud",
+      "4) Markaziy saylov komissiyasi",
+      "5) Prezident huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 12-bandi (PF-168 tahriri): Markaz «Oliy Majlis palatalari, Vazirlar Mahkamasi, Konstitutsiyaviy sudi, Oliy sudi, Bosh prokuraturasi, … Inson huquqlari bo‘yicha vakili (Ombudsman), … Tadbirkorlik subyektlarining huquqlari … himoya qilish bo‘yicha vakil bilan hamkorlik qilish» huquqiga ega (1, 3, 5 to‘g‘ri). Hisob palatasi va Markaziy saylov komissiyasi bu ro‘yxatda nomma-nom ko‘rsatilmagan. Bu hamkorlik Markaz va Ombudsman alohida muassasalar ekanini ham ko‘rsatadi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 12-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 12-band: «… Konstitutsiyaviy sudi, … Inson huquqlari bo‘yicha vakili (Ombudsman), … Tadbirkorlik subyektlarining huquqlari … bo‘yicha vakil bilan hamkorlik qilish»"
+  },
+  {
+   "id": 1083,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 21-bandi) Nizomga ko‘ra Markaz xodimlariga martaba darajalarini berish tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Haqiqiy davlat adliya maslahatchisi martaba darajasi Prezident tomonidan beriladi",
+      "2) 1-darajali yurist martaba darajasi direktor taqdimnomasi asosida adliya vaziri tomonidan beriladi",
+      "3) 2-darajali davlat adliya maslahatchisi martaba darajasi adliya vaziri tomonidan beriladi",
+      "4) martaba darajalarini berish tartibi adliya vaziri va Markaz direktorining qo‘shma buyrug‘i bilan tasdiqlanadi",
+      "5) 3-darajali adliya maslahatchisi martaba darajasini Markaz direktori mustaqil ravishda beradi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-band: «Haqiqiy davlat adliya maslahatchisi, 1 va 2-darajali davlat adliya maslahatchilari martaba darajalari … Prezidenti tomonidan beriladi», «2 va 3-darajali adliya maslahatchilari, shuningdek, 1-darajali yurist … direktori taqdimnomasi asosida … adliya vaziri tomonidan beriladi», tartib «adliya vaziri va Markaz direktorining qo‘shma buyrug‘i bilan tasdiqlanadi» (1, 2, 4 to‘g‘ri). 3-fikr xato: 2-darajali davlat adliya maslahatchisini Prezident beradi. 5-fikr xato: 3-darajali adliya maslahatchisini direktor emas, adliya vaziri beradi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 21-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 21-band: «… 1 va 2-darajali davlat adliya maslahatchilari martaba darajalari … Prezidenti tomonidan beriladi. 2 va 3-darajali adliya maslahatchilari, shuningdek, 1-darajali yurist … adliya vaziri tomonidan beriladi»"
+  },
+  {
+   "id": 1153,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 12-bandi) Markaz jazoni ijro etish muassasasidagi amaliyotni o‘rganish chog‘ida mahkumning huquqi buzilganini aniqladi. Nizomga ko‘ra Markaz bu holatda qanday huquqqa ega?",
+    "payload": {
+     "options": [
+      "Aybdor mansabdor shaxsni lavozimidan chetlatish",
+      "O‘zi jinoyat ishi qo‘zg‘atib, tergov o‘tkazish",
+      "Aybdor mansabdor shaxsga ma’muriy jarima solish",
+      "Vakolatli davlat organlari tomonidan tekshiruv uyushtirish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 12-bandi: Markaz «inson huquqlarining buzilishi aniqlangan holatlarda vakolatli davlat organlari tomonidan inson huquqlari buzilganligi haqidagi ma’lumotlar tekshiruvini uyushtirish» huquqiga ega. Markaz huquqni muhofaza qiluvchi organ emas: jinoyat ishi qo‘zg‘atish, jarima solish yoki mansabdor shaxsni chetlatish uning huquqlari qatorida yo‘q. U davlat organlariga buzilishlarni bartaraf etish to‘g‘risida tavsiyalar kiritishi mumkin.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 12-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 12-band: «inson huquqlarining buzilishi aniqlangan holatlarda vakolatli davlat organlari tomonidan … tekshiruvini uyushtirish»"
+  },
+  {
+   "id": 1236,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 4-bandi) Vazirliklardan birining mansabdor shaxsi Markazga tayyorlanayotgan milliy ma’ruza loyihasidagi xulosani o‘zgartirish haqida ko‘rsatma yubordi. Nizomga ko‘ra vaziyatni baholang.",
+    "payload": {
+     "options": [
+      "Ko‘rsatma faqat Senat ma’qullasa bajarilishi shart",
+      "Ko‘rsatma bajarilishi shart, chunki Markaz Adliya vazirligi tarkibida",
+      "Ko‘rsatma bajarilishi shart emas, Markaz vakolatlarini mustaqil amalga oshiradi",
+      "Ko‘rsatma bajarilishi shart, chunki Markaz Vazirlar Mahkamasiga bo‘ysunadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 4-bandi: «Markaz o‘z vakolatlarini barcha davlat organlari va tashkilotlar, ularning mansabdor shaxslaridan mustaqil ravishda amalga oshiradi». Shu sababli vazirlik mansabdor shaxsining ko‘rsatmasi Markaz uchun majburiy emas. Markaz Vazirlar Mahkamasi yoki Adliya vazirligi tarkibiga kirmaydi; 2-bandga ko‘ra u alohida davlat organi. Senat ma’qullashi sharti Nizomda yo‘q.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 4-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 4-band: «Markaz o‘z vakolatlarini barcha davlat organlari va tashkilotlar, ularning mansabdor shaxslaridan mustaqil ravishda amalga oshiradi»"
+  },
+  {
+   "id": 1307,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 5-bandi) Nizomga ko‘ra Markaz har yili inson huquqlari sohasidagi xalqaro majburiyatlarga rioya etilishi holati to‘g‘risidagi axborotni qaysi organlarga taqdim etadi?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi va Adliya vazirligiga",
+      "Prezident, Oliy Majlis palatalari va Vazirlar Mahkamasiga",
+      "Prezident, Konstitutsiyaviy sud va Bosh prokuraturaga",
+      "Oliy Majlis Senati va Tashqi ishlar vazirligiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 5-bandi: «Markaz har yili … Prezidenti, … Oliy Majlisi palatalari, … Vazirlar Mahkamasiga … axborot taqdim etadi». Konstitutsiyaviy sud, Bosh prokuratura, Tashqi ishlar va Adliya vazirliklari axborot oluvchilar qatorida yo‘q. Faqat Senatga yoki faqat Vazirlar Mahkamasiga taqdim etish ro‘yxatni to‘liq aks ettirmaydi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 5-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 5-band: «Markaz har yili O‘zbekiston Respublikasi Prezidenti, … Oliy Majlisi palatalari, … Vazirlar Mahkamasiga … axborot taqdim etadi»"
+  },
+  {
+   "id": 1325,
+   "action": "rewrite",
+   "reason": "Takror fakt (Markaz manzili 521-savolda); qarorning 13-bandiga ko‘chirilib raqamlangan fikrlar sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 13-bandi) Markaz qaysi organlarning statistik axborotlari majburiy jo‘natmalar reyestriga kiritilishi belgilangan?",
+    "payload": {
+     "statements": [
+      "1) Bosh prokuratura",
+      "2) Kambag‘allikni qisqartirish va bandlik vazirligi",
+      "3) Mudofaa vazirligi",
+      "4) Ichki ishlar vazirligi",
+      "5) Davlat soliq qo‘mitasi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Qarorning 13-bandi (PF-27 tahriri): Markaz «Milliy statistika qo‘mitasi, Kambag‘allikni qisqartirish va bandlik vazirligi, Ichki ishlar vazirligi, Bosh prokuraturasi, Oliy sudining statistik axborotlari majburiy jo‘natmalar reyestriga» kiritiladi (1, 2, 4 to‘g‘ri). Mudofaa vazirligi va Davlat soliq qo‘mitasi bu ro‘yxatda yo‘q.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 13-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 13-band: «… Milliy statistika qo‘mitasi, Kambag‘allikni qisqartirish va bandlik vazirligi, Ichki ishlar vazirligi, Bosh prokuraturasi, Oliy sudining statistik axborotlari majburiy jo‘natmalar reyestriga»"
+  },
+  {
+   "id": 1359,
+   "action": "rewrite",
+   "reason": "Savol Nizomda yo‘q faktga (Parij prinsiplari) tayangan; Nizomning 3-bandiga bog‘lab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 3-bandi) Nizomga ko‘ra Markaz o‘z faoliyatida amal qiladigan hujjatlar qatorida nomma-nom ko‘rsatilganlarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Konstitutsiyasi va qonunlari",
+      "2) Oliy Majlis palatalarining qarorlari",
+      "3) Prezidentning farmon va qarorlari",
+      "4) BMT Bosh assambleyasining rezolyutsiyalari",
+      "5) O‘zbekiston Respublikasining xalqaro shartnomalari"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4, 5",
+      "1, 3, 4",
+      "1, 2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 3-bandi: Markaz «Konstitutsiyasi va qonunlariga, … Oliy Majlisi palatalarining qarorlari, … Prezidentining farmon va qarorlariga, … xalqaro shartnomalariga, shuningdek, mazkur Nizomga hamda boshqa qonun hujjatlariga amal qiladi» (1, 2, 3, 5 to‘g‘ri). BMT Bosh assambleyasining rezolyutsiyalari bu ro‘yxatda nomma-nom ko‘rsatilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 3-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 3-band: «… Konstitutsiyasi va qonunlariga, … Oliy Majlisi palatalarining qarorlari, … Prezidentining farmon va qarorlariga, … xalqaro shartnomalariga …»"
+  },
+  {
+   "id": 1492,
+   "action": "rewrite",
+   "reason": "Takror fakt (direktor maqomi 867-savolda); Nizomning 17-bandiga ko‘chirilib kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 17-bandi) Markaz direktori xorijiy xizmat safarida, direktorning birinchi o‘rinbosari esa kasallik sababli ishda yo‘q. Nizomga ko‘ra bu davrda direktor vakolatlarini kim bajaradi?",
+    "payload": {
+     "options": [
+      "Prezident tayinlagan vaqtincha o‘rinbosar",
+      "Direktor buyrug‘iga muvofiq bo‘lim boshlig‘i",
+      "Direktor buyrug‘iga muvofiq boshqa o‘rinbosar",
+      "Adliya vaziri tayinlagan vaqtincha rahbar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 17-bandi: «Direktor joyida bo‘lmagan davrda uning vakolatlarini bajarish Direktorning birinchi o‘rinbosari tomonidan, u bo‘lmaganida esa direktorning buyrug‘iga muvofiq boshqa o‘rinbosar tomonidan amalga oshiriladi». Birinchi o‘rinbosar ham yo‘qligi sababli vakolatlar boshqa o‘rinbosarga o‘tadi. Prezident farmoyishi, Adliya vazirligi yoki bo‘lim boshlig‘i orqali almashtirish Nizomda nazarda tutilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 17-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 17-band: «… u bo‘lmaganida esa direktorning buyrug‘iga muvofiq boshqa o‘rinbosar tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 1515,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra Markaz BMTning ustav va shartnomaviy organlari tavsiyalarini bajarish bo‘yicha ishlab chiqqan milliy harakat rejalarini (“yo‘l xaritalari”ni) tasdiqlash uchun qaysi organga taqdim qiladi?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasiga",
+      "Oliy Majlis palatalariga",
+      "Tashqi ishlar vazirligiga",
+      "Prezident Administratsiyasiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 11-bandi (v): Markaz milliy harakat rejalarini «ishlab chiqadi va O‘zbekiston Respublikasi Oliy Majlisi palatalariga tasdiqlash uchun taqdim qiladi». Qarorning 5-bandi ham Qonunchilik palatasi va Senatga ularni tasdiqlashni tavsiya qilgan. Vazirlar Mahkamasi, Prezident Administratsiyasi va Tashqi ishlar vazirligi tasdiqlovchi organ sifatida ko‘rsatilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (v): «… milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqadi va … Oliy Majlisi palatalariga tasdiqlash uchun taqdim qiladi»"
+  },
+  {
+   "id": 1530,
+   "action": "rewrite",
+   "reason": "Markazning tashkil etilgan yili Nizomda yo‘q va takror (266, 41-savollar); qarorning 4–6-bandlariga bog‘lab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 6-bandi) Qarorning 4, 5 va 6-bandlariga ko‘ra Markaz faoliyatini ta’minlash bo‘yicha qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xorijiy milliy institutlar bilan memorandumlar tuzish rejasini Markaz Adliya vazirligi bilan birgalikda ishlab chiqadi",
+      "2) xalqaro majburiyatlarga aloqador vazirliklar Markaz so‘roviga ko‘ra axborot taqdim etish uchun mas’ul mansabdor shaxslarni belgilaydi",
+      "3) Markazning xalqaro hamkorligini rivojlantirish chora-tadbirlari rejasi Tashqi ishlar vazirligi bilan birgalikda ishlab chiqiladi",
+      "4) milliy ma’ruzalarni BMT organlarida ko‘rib chiqish yakunlarini eshitish Konstitutsiyaviy sudga tavsiya qilingan",
+      "5) Oliy Majlis palatalariga milliy ma’ruzalar loyihalarini o‘z qo‘mita va komissiyalarida muhokama qilish tavsiya qilingan"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-band: vazirliklar Markaz «so‘roviga ko‘ra … axborot va statistik ma’lumotlarni taqdim etish uchun mas’ul tuzilmalar va mansabdor shaxslarni belgilasin» (2 to‘g‘ri). 6-band: reja Markaz tomonidan «Tashqi ishlar vazirligi bilan birgalikda» ishlab chiqiladi (3 to‘g‘ri, 1 xato — Adliya vazirligi emas). 5-band: Qonunchilik palatasi va Senatga ma’ruzalar loyihalarini qo‘mita va komissiyalarida muhokama qilish hamda BMT organlarida ko‘rib chiqish yakunlarini eshitish tavsiya qilingan (5 to‘g‘ri, 4 xato — Konstitutsiyaviy sud emas).",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 6-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 6-band: «Markaz … Tashqi ishlar vazirligi bilan birgalikda … xalqaro hamkorligini rivojlantirish chora-tadbirlari rejasini ishlab chiqsin»; 5-band: «… milliy ma’ruzalar loyihalarining muhokamalarini o‘zlarining qo‘mita va komissiyalarida o‘tkazish»"
+  },
+  {
+   "id": 1558,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 16-bandi) Markaz direktori direktor o‘rinbosari lavozimiga Kamolani, bo‘lim boshlig‘i lavozimiga esa Botirni tavsiya qilmoqchi. Nizomning 16 va 19-bandlariga ko‘ra ularni kim lavozimga tayinlaydi?",
+    "payload": {
+     "options": [
+      "Ikkalasini ham direktor taqdimnomasi asosida Prezident tayinlaydi",
+      "Ikkalasini ham Markaz direktori o‘z buyrug‘i bilan tayinlaydi",
+      "Kamolani — Oliy Majlis Senati, Botirni — Markaz direktori tayinlaydi",
+      "Kamolani — direktor taqdimiga ko‘ra Prezident, Botirni — direktor"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-band: «Direktorning birinchi o‘rinbosari va o‘rinbosari Markaz direktori taqdimnomasi asosida … Prezidenti tomonidan lavozimga tayinlanadi». 19-band: «Markaz xodimlari Markaz direktori tomonidan lavozimga tayinlanadi». Demak, o‘rinbosarni Prezident, bo‘lim boshlig‘ini direktor tayinlaydi. Senat Markaz rahbariyatini tayinlashda ishtirok etmaydi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 16-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 16-band: «… o‘rinbosari Markaz direktori taqdimnomasi asosida … Prezidenti tomonidan lavozimga tayinlanadi»; 19-band: «Markaz xodimlari Markaz direktori tomonidan lavozimga tayinlanadi»"
+  },
+  {
+   "id": 1560,
+   "action": "rewrite",
+   "reason": "Mavzu Nizomdan tashqari (xalqaro hamkorlik atamalari, manbasiz); Nizomning 23¹-bandiga bog‘lab kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 23¹-bandi) Markaz yetakchi mutaxassisi Sardor davlat organlarida jami 12 yil ishlagan. Nizomga ko‘ra unga ko‘p yillik mehnati uchun har oylik ustama qanday koeffitsiyentda to‘lanadi?",
+    "payload": {
+     "options": [
+      "0,2",
+      "0,4",
+      "0,3",
+      "0,5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 23¹-bandi: ko‘p yillik mehnat uchun «2 yildan 5 yilgacha — 0,1; 5 yildan 10 yilgacha — 0,2; 10 yildan 15 yilgacha — 0,3; 15 yildan 20 yilgacha — 0,4; 20 yildan ortiq — 0,5» koeffitsiyentlarda ustama to‘lanadi. 12 yil 10–15 yil oralig‘iga tushadi, shuning uchun koeffitsiyent 0,3. 0,2 — 5–10 yil, 0,4 — 15–20 yil, 0,5 — 20 yildan ortiq staj uchun.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 23¹-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 23¹-band: «… 10 yildan 15 yilgacha — 0,3; 15 yildan 20 yilgacha — 0,4; 20 yildan ortiq — 0,5 …»"
+  },
+  {
+   "id": 1613,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 13-bandi) Nizomga ko‘ra Markaz quyidagilardan qaysi biri uchun mas’ul hisoblanadi?",
+    "payload": {
+     "options": [
+      "“yo‘l xaritalari”ning qonuniyligini sud tartibida tekshirish",
+      "“yo‘l xaritalari”ni amalga oshirishni tashkil qilish",
+      "“yo‘l xaritalari”ni bajarmagan organlarni jarimaga tortish",
+      "“yo‘l xaritalari”ni Oliy Majlis nomidan tasdiqlash"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 13-bandi: Markaz «… xalqaro majburiyatlarini bajarish bo‘yicha dasturlar, tadbir rejalari, “yo‘l xaritalari” va boshqa hujjatlarni amalga oshirishni tashkil qilish» uchun mas’ul. “Yo‘l xaritalari”ni tasdiqlash Oliy Majlis palatalari vakolati (11 va qarorning 5-bandi). Sud tekshiruvi yoki jarima qo‘llash Markaz vakolatiga kirmaydi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 13-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 13-band: «… “yo‘l xaritalari” va boshqa hujjatlarni amalga oshirishni tashkil qilish»"
+  },
+  {
+   "id": 1643,
+   "action": "rewrite",
+   "reason": "Savol Nizomga bog‘lanmagan (Ombudsman bilan qiyos, manbasiz); Nizomning 23²-bandiga bog‘lab kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 23²-bandi) Markaz bosh mutaxassisi Laylo falsafa doktori (PhD) ilmiy darajasiga ega, uning lavozim maoshi 8 000 000 so‘m. Nizomga ko‘ra unga ilmiy darajasi uchun to‘lanishi mumkin bo‘lgan qo‘shimcha haqning eng ko‘p miqdori qancha?",
+    "payload": {
+     "options": [
+      "2 400 000 so‘m",
+      "1 600 000 so‘m",
+      "4 800 000 so‘m",
+      "1 200 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Nizomning 23²-bandi: «fan nomzodi yoki falsafa doktori (PhD) … — lavozim maoshining 30 foizigacha, fan doktori (Doctor of Science) … — 60 foizigacha qo‘shimcha haq to‘lanadi». 8 000 000 × 30% = 2 400 000 so‘m. 4 800 000 so‘m (60%) fan doktori uchun; 1 600 000 (20%) va 1 200 000 (15%) Nizomdagi ilmiy daraja foizlariga mos emas.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 23²-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 23²-band: «… falsafa doktori (PhD) ilmiy darajasiga ega shaxslar uchun — lavozim maoshining 30 foizigacha …»"
+  },
+  {
+   "id": 1686,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi yoki fakt manbaga bog‘lanmagan/eskirgan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra davlat siyosatining amalga oshirilishiga ko‘maklashish sohasida Markaz bajaradigan funksiyalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xorijiy davlatlarning inson huquqlari to‘g‘risidagi hisobotlaridagi ma’lumotlarga sharhlar tayyorlaydi",
+      "2) davlat organlarining inson huquqlari sohasidagi qarorlarini bekor qiladi",
+      "3) xalqaro tuzilmalardan kelib tushadigan individual murojaatlar bo‘yicha tegishli choralar ko‘radi",
+      "4) davlat organlari va fuqarolik jamiyati institutlarining axborotlarini tinglaydi",
+      "5) xorijiy davlatlar hisobotlariga javoban ularga diplomatik nota yuboradi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 11-bandi (a): Markaz «xorijiy davlatlarning inson huquqlari to‘g‘risidagi hisobotlarida taqdim etilgan ma’lumotlarga sharhlar tayyorlaydi», «individual murojaatlar bo‘yicha tegishli choralar ko‘radi», «davlat organlari, fuqarolik jamiyati institutlarining axborotlarini tinglaydi» (1, 3, 4 to‘g‘ri). 2-fikr xato: Markaz davlat organlari qarorlarini bekor qila olmaydi. 5-fikr xato: diplomatik nota yuborish Markaz funksiyasi emas.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (a): «… hisobotlarida taqdim etilgan ma’lumotlarga sharhlar tayyorlaydi»; «… individual murojaatlar bo‘yicha tegishli choralar ko‘radi»"
+  },
+  {
+   "id": 1693,
+   "action": "rewrite",
+   "reason": "Takror mavzu (ta’lim shakllari 71-savolda); Nizomning 22-bandiga ko‘chirilib kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 22-bandi) Rustam prokuratura organlaridan Markazga ishga o‘tdi; avvalgi ish joyida u maxsus unvon uchun ustama olardi. Nizomga ko‘ra uning holati qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Ustama saqlab qolinadi, Markazdagi davr stajga qo‘shilmaydi",
+      "Ustama saqlanmaydi, Markazdagi davr stajga qo‘shiladi",
+      "Ustama saqlab qolinadi, Markazdagi davr stajga qo‘shiladi",
+      "Ustama saqlanmaydi, Markazdagi davr stajga qo‘shilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 22-bandi: «avvalgi ish joyida harbiy va maxsus unvonlar … uchun berilgan ustamalar va qo‘shimcha to‘lovlar saqlab qolinadi» va «Markazda ishlangan davr harbiy va maxsus unvonlarni … olish uchun zarur bo‘lgan ish stajiga qo‘shiladi». Shuning uchun ikkala jihat ham Rustam foydasiga hal bo‘ladi. Ustamani bekor qilish yoki stajni hisobga olmaslik haqidagi variantlar 22-bandga zid.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 22-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 22-band: «… ustamalar va qo‘shimcha to‘lovlar saqlab qolinadi»; «Markazda ishlangan davr … ish stajiga qo‘shiladi»"
+  },
+  {
+   "id": 1761,
+   "action": "rewrite",
+   "reason": "GANHRI akkreditatsiyasi Nizomda yo‘q va tasdiqlanmagan fakt; Nizomning 21¹-bandiga bog‘lab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 21¹-bandi) Nizomga ko‘ra Markaz xodimlarini moddiy rag‘batlantirish maxsus fondi Adliya organlari va muassasalarini rivojlantirish jamg‘armasi mablag‘lari hisobidan qanday miqdorda tashkil etiladi?",
+    "payload": {
+     "options": [
+      "yillik mehnatga haq to‘lash fondining 30 foizi",
+      "yillik mehnatga haq to‘lash fondining 50 foizi",
+      "yillik mehnatga haq to‘lash fondining 15 foizi",
+      "yillik mehnatga haq to‘lash fondining 100 foizi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 21¹-bandi (PQ-180 bilan kiritilgan): «… jamg‘armasi mablag‘lari hisobidan yillik mehnatga haq to‘lash fondining 50 foizi miqdorida … Maxsus fond … tashkil etiladi». 100 foiz — Maxsus fonddan belgilanadigan har oylik ustamaning yuqori chegarasi; 15 foiz — 23-banddagi boshqa rag‘batlantirish fondi. 30 foiz bu fond uchun belgilanmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 21¹-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 21¹-band: «… yillik mehnatga haq to‘lash fondining 50 foizi miqdorida … Maxsus fond … tashkil etiladi»"
+  },
+  {
+   "id": 1799,
+   "action": "rewrite",
+   "reason": "Eski savol noaniq va manbasiz edi (muqobil ma’ruzalar Markaz funksiyasi sifatida noto‘g‘ri berilgan); Nizomning 11-bandiga bog‘lab kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Markaz inson huquqlari masalasi bo‘yicha qonun loyihasini o‘zi tayyorladi va uni davlat organlari hamda fuqarolik jamiyati institutlari bilan keng muhokama qildi. Nizomga ko‘ra Markaz loyihani keyin qayerga kiritadi?",
+    "payload": {
+     "options": [
+      "Qonunchilik tashabbusi huquqi subyektlariga",
+      "Prezidentga imzolash uchun bevosita",
+      "Adliya vazirligiga davlat ro‘yxatidan o‘tkazish uchun",
+      "Markaziy saylov komissiyasiga referendum uchun"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Nizomning 11-bandi (g): Markaz «qonun loyihalarini tayyorlash tashabbuslari bilan chiqadi va ularning … keng muhokamasini o‘tkazadi, shuningdek, ularni qonunchilik tashabbusi huquqi subyektlariga kiritadi». Markazning o‘zi qonunchilik tashabbusi huquqiga ega emas, shuning uchun loyihani Prezidentga bevosita imzolashga yuborolmaydi. Referendum yoki Adliya vazirligida ro‘yxatdan o‘tkazish bu bosqichga taalluqli emas.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 11-band (g): «… shuningdek, ularni qonunchilik tashabbusi huquqi subyektlariga kiritadi»"
+  },
+  {
+   "id": 1803,
+   "action": "rewrite",
+   "reason": "Takror fakt (Markaz maqomi 56 va 266-savollarda); Nizomning 24-bandiga ko‘chirilib kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 24-bandi) Markaz bosh mutaxassisining lavozimi Yagona tarif setkasi bo‘yicha 12-razryadga to‘g‘ri keladi. Nizomga ko‘ra uning lavozim maoshini aniqlashda tarif koeffitsiyenti qanday qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "1,5 baravar ko‘paytirilgan miqdorda",
+      "3 baravar ko‘paytirilgan miqdorda",
+      "o‘zgartirilmagan miqdorda",
+      "2 baravar ko‘paytirilgan miqdorda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 24-bandi (PF-6012 tahriri): «… Markaz xodimlari lavozim maoshini aniqlashda tarif koeffitsiyentlari 2 baravar ko‘paytirilgan miqdorda qo‘llaniladi». Qarorning 8-bandida ham xuddi shu qoida mavjud. 1,5 yoki 3 baravar ko‘paytirish va o‘zgartirilmagan koeffitsiyent Nizomga zid.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 24-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 24-band: «… tarif koeffitsiyentlari 2 baravar ko‘paytirilgan miqdorda qo‘llaniladi»"
+  },
+  {
+   "id": 1843,
+   "action": "rewrite",
+   "reason": "Qaror tahrirlari haqidagi savol imtihon standartiga mos emas va noaniq; qarorning 9-bandiga bog‘lab raqamlangan fikrlar sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 9-bandi) Qarorga ko‘ra Markaz direktoriga berilgan huquqlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) zarur hollarda Markaz tuzilmasiga boshqaruv xodimlarining umumiy belgilangan soni doirasida o‘zgartirish kiritish",
+      "2) tasdiqlangan shtat birliklari to‘ldirilmagani sababli bo‘shab qolgan mablag‘larni xodimlarni moddiy rag‘batlantirishga sarflash",
+      "3) boshqaruv xodimlarining umumiy cheklangan sonini o‘z buyrug‘i bilan oshirish",
+      "4) belgilangan tartibda xalqaro va xorijiy tashkilotlar ekspertlarini maslahatchi sifatida jalb etish",
+      "5) Markaz xodimlari uchun Yagona tarif setkasi razryadlarini o‘zi tasdiqlash"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Qarorning 9-bandi: direktorga «tuzilmasiga boshqaruv xodimlarining umumiy belgilangan soni doirasida o‘zgartirish kiritish», «… bo‘shab qolgan mablag‘larni … moddiy rag‘batlantirish uchun sarflash» va «xalqaro va xorijiy tashkilotlar ekspertlarini jalb etish huquqi berilsin» (1, 2, 4 to‘g‘ri). 3-fikr xato: o‘zgartirish faqat belgilangan umumiy son doirasida mumkin, son 7-band va 1-ilova bilan cheklangan. 5-fikr xato: razryadlar qarorning 3-ilovasi bilan tasdiqlangan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 9-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056) 9-band: «zarur hollarda, Markaz tuzilmasiga boshqaruv xodimlarining umumiy belgilangan soni doirasida o‘zgartirish kiritish; … ekspertlarini jalb etish huquqi berilsin»"
+  },
+  {
+   "id": 1953,
+   "action": "rewrite",
+   "reason": "GANHRI akkreditatsiyasi Nizomda yo‘q va takror (1761); Nizomning 23-bandiga ko‘chirib qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 23-bandi) Nizomga ko‘ra Markaz xodimlariga Vazirlar Mahkamasining 1997-yil 3-iyuldagi 339-son qarori bilan belgilangan lavozim maoshlariga qanday qo‘shimcha haq saqlab qolinadi?",
+    "payload": {
+     "options": [
+      "15 foizli qo‘shimcha haq",
+      "20 foizli qo‘shimcha haq",
+      "30 foizli qo‘shimcha haq",
+      "50 foizli qo‘shimcha haq"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomning 23-bandi: Markaz xodimlariga «… 339-son … qarori bilan belgilangan lavozim maoshlariga 20 foizli qo‘shimcha haq» saqlab qolinadi. 15 foiz — shu banddagi PF-1213 farmoni bilan belgilangan moddiy rag‘batlantirish maxsus fondi miqdori. 30 va 50 foiz bu qo‘shimcha haq uchun belgilanmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 23-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 23-band: «… 339-son … qarori bilan belgilangan lavozim maoshlariga 20 foizli qo‘shimcha haq»"
+  },
+  {
+   "id": 1954,
+   "action": "rewrite",
+   "reason": "Eski kalit xato edi (7 nafar; qarorga ko‘ra 41 nafar) va takror (260); Nizomning 21¹-bandiga ko‘chirib qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 21¹-bandi) Nizomga ko‘ra Markaz xodimlarini moddiy rag‘batlantirish maxsus fondi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Maxsus fond mablag‘lari direktor buyrug‘iga binoan har oylik ustamalar belgilashga yo‘naltiriladi",
+      "2) Maxsus fonddan ustamalar faqat boshqaruv xodimlariga belgilanadi, texnik xodimlarga belgilanmaydi",
+      "3) har oylik ustama xodimning mehnatga haq to‘lash fondining 100 foizigacha bo‘lgan miqdorda belgilanadi",
+      "4) Maxsus fond mablag‘laridan foydalanish tartibini Moliya vazirligi belgilaydi",
+      "5) ustamalar belgilash mezonlari Markaz direktori tomonidan belgilanadi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21¹-band: Maxsus fond mablag‘lari «direktorining buyrug‘iga binoan Markazning boshqaruv, texnik va xizmat ko‘rsatuvchi xodimlariga … 100 foizigacha bo‘lgan miqdorda har oylik ustamalar belgilash uchun yo‘naltiriladi»; foydalanish tartibi va mezonlar «Markaz direktori tomonidan belgilanadi» (1, 3, 5 to‘g‘ri). 2-fikr xato: ustama texnik va xizmat ko‘rsatuvchi xodimlarga ham belgilanadi. 4-fikr xato: tartibni Moliya vazirligi emas, direktor belgilaydi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 21¹-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 21¹-band: «… boshqaruv, texnik va xizmat ko‘rsatuvchi xodimlariga … 100 foizigacha … ustamalar …»; «… mezonlari Markaz direktori tomonidan belgilanadi»"
+  },
+  {
+   "id": 1959,
+   "action": "rewrite",
+   "reason": "Takror fakt (Markaz mustaqilligi 1236-savolda); Nizomning 12-bandiga ko‘chirilib kazus sifatida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 12-bandi) Markaz o‘z vakolatiga kiruvchi masala bo‘yicha davlat statistika organidan statistik axborot so‘radi. Statistika organi axborot uchun xizmat haqi to‘lashni talab qildi. Nizomga ko‘ra vaziyatni baholang.",
+    "payload": {
+     "options": [
+      "Markaz belgilangan xizmat haqini to‘lashi shart",
+      "Axborot faqat Vazirlar Mahkamasi ruxsati bilan beriladi",
+      "Axborot faqat sud qarori asosida beriladi",
+      "Markaz axborotni bepul asosda olish huquqiga ega"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Nizomning 12-bandi: Markaz «davlat statistika organlaridan Markaz vakolatiga kiruvchi masalalar bo‘yicha zarur statistik axborotni bepul asosda olish» huquqiga ega. Shu sababli xizmat haqi talab qilinishi asossiz. Vazirlar Mahkamasi ruxsati yoki sud qarori talab etilishi Nizomda nazarda tutilmagan; boshqa organlardan ham Markaz axborotni belgilangan tartibda so‘rash va olish huquqiga ega.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 12-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 (PQ-4056, 2-ilova — Nizom) 12-band: «davlat statistika organlaridan … zarur statistik axborotni bepul asosda olish»"
+  }
+ ]
+}

@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A+ Premium — namuna 2</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{--royal:radial-gradient(120% 120% at 100% 0%,#2A56A8 0%,transparent 55%),linear-gradient(160deg,#16367A,#0A1C36);--navy:#0A1C36;--navy2:#10284A;--paper:#F6F3EB;--card:#fff;--ink:#0E2340;--ink2:#5D6676;--line:#E9E2D2;
+  --foil:linear-gradient(135deg,#8C6A1E 0%,#E8CC77 32%,#B8902F 52%,#F5E3A2 72%,#9E7B2B 100%);
+  --gold:#C9A043;--green:#2F6B4F;--bordo:#8A1C2B;
+  --sh:0 1px 2px rgba(14,35,64,.06),0 6px 18px rgba(14,35,64,.08),0 18px 40px rgba(14,35,64,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;background:#dfdbd2;color:#1b2232;padding:24px 12px 60px;font-variant-numeric:tabular-nums}
+h1{font-family:"Playfair Display",serif;text-align:center;font-size:28px}
+.lead{text-align:center;color:#5b6474;max-width:780px;margin:8px auto 22px;line-height:1.5;font-size:14px}
+.phones{display:flex;flex-wrap:wrap;gap:22px;justify-content:center}
+.phone{width:320px;height:670px;border-radius:38px;padding:9px;background:#0b0d12;box-shadow:0 18px 36px #0004}
+.cap{text-align:center;font-size:12.5px;color:#4b5563;margin-top:8px;font-weight:600}
+.scr{height:100%;border-radius:30px;overflow:hidden;position:relative;display:flex;flex-direction:column;background:var(--paper);color:var(--ink)}
+.scroll{flex:1;overflow:auto;padding-bottom:92px}
+/* hero */
+.hero{background:radial-gradient(120% 90% at 100% 0%,#1E3F74 0%,transparent 60%),var(--navy);color:#F2EEE3;padding:16px 16px 22px;position:relative;overflow:hidden}
+.hero .crest{position:absolute;right:-26px;top:-12px;width:150px;opacity:.09;color:#E8CC77}
+.trial{display:flex;justify-content:space-between;align-items:center;font-size:11.5px;margin:-4px -4px 12px;padding:6px 10px;border-radius:10px;background:rgba(232,204,119,.12);border:1px solid rgba(232,204,119,.35);color:#F0D88E}
+.trial b{font-weight:700}
+.kick{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#C9A043;font-weight:600}
+.hello{font-family:"Playfair Display";font-size:24px;font-weight:700;margin:3px 0 12px}
+.hrow{display:flex;align-items:flex-end;gap:16px}
+.big{font-family:"Playfair Display";font-size:48px;font-weight:700;line-height:.9;background:var(--foil);-webkit-background-clip:text;color:transparent}
+.hrow small{display:block;color:#AEB9CB;font-size:12px}.hrow b{font-size:15px}
+.foil{display:block;text-align:center;background:var(--foil);color:#1A1405;font-weight:700;border-radius:13px;padding:13px;font-size:14.5px;box-shadow:0 6px 16px rgba(140,106,30,.35),inset 0 1px 0 rgba(255,255,255,.5);margin-top:14px;letter-spacing:.01em}
+.wrap{padding:0 14px;margin-top:-10px;position:relative}
+.card{background:var(--card);border-radius:16px;padding:14px;margin-bottom:12px;box-shadow:var(--sh)}
+.sec{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.sec h3{font-family:"Playfair Display";font-size:16.5px;font-weight:700}.sec h3 b{color:var(--gold);margin-right:5px;font-family:"Source Serif 4"}
+.sec span{font-size:12px;color:var(--ink2)}
+.tl{position:relative;margin-left:5px}.tl:before{content:"";position:absolute;left:6px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.ti{display:flex;align-items:center;gap:12px;padding:8px 0;font-size:14px;position:relative}
+.ti i{width:13px;height:13px;border-radius:50%;border:1.5px solid #9AA3B2;background:#fff;z-index:1;flex:none}
+.ti.done i{background:var(--green);border-color:var(--green)}.ti.now i{background:var(--ink);border-color:var(--ink);box-shadow:0 0 0 4px #E9DDBB}
+.ti.done span{color:var(--ink2)}.ti em{margin-left:auto;font-style:normal;font-size:12.5px;color:var(--ink2)}.ti.now em{color:var(--ink);font-weight:700}
+.prem{border-radius:18px;padding:16px;color:#EEF2FA;background:radial-gradient(120% 120% at 100% 0%,#2A56A8 0%,transparent 55%) padding-box,linear-gradient(160deg,#16367A,#0A1C36) padding-box,var(--foil) border-box;border:1.5px solid transparent;box-shadow:0 10px 26px rgba(10,28,54,.28);position:relative;overflow:hidden;margin-bottom:12px}
+.prem .crest{position:absolute;right:-20px;bottom:-26px;width:130px;opacity:.13;color:#E8CC77}
+.prem h3{font-family:"Playfair Display";font-size:20px;background:var(--foil);-webkit-background-clip:text;color:transparent}
+.prem ul{list-style:none;margin:10px 0 2px;font-size:13px;line-height:1.75;color:#DCE4F3}
+.prem ul li:before{content:"✦ ";color:#E8CC77}
+.price{font-size:12.5px;color:#AFC0DD;margin-top:4px}.price s{opacity:.7}.price b{color:#F5E3A2;font-size:15px}
+.trust{text-align:center;font-size:11.5px;color:var(--ink2);margin:4px 0 8px;letter-spacing:.02em}
+/* nav */
+.nav{position:absolute;left:10px;right:10px;bottom:10px;height:64px;background:#fff;border-radius:22px;box-shadow:0 8px 24px rgba(10,28,54,.18),0 1px 2px rgba(10,28,54,.08);display:grid;grid-template-columns:repeat(5,1fr);align-items:center;text-align:center;font-size:10.5px;color:#6B7486}
+.nav span{display:flex;flex-direction:column;align-items:center;gap:3px}
+.nav svg{width:20px;height:20px}
+.nav span>svg,.nav span>.mono{width:34px;height:34px;padding:7px;border-radius:50%}
+.nav .on{color:var(--ink);font-weight:700}
+.nav .on>svg{background:var(--navy);color:#E8CC77}
+.mono{display:grid;place-items:center;font:700 11px "Playfair Display";color:#9E7B2B;border:1.5px solid #C9A043;box-sizing:border-box;padding:0!important;width:30px!important;height:30px!important;margin:2px}
+.nav .on .mono{background:var(--navy);color:#E8CC77;border-color:#E8CC77}
+/* tayyorlov */
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{background:#fff;border-radius:14px;padding:12px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:12px;min-height:84px;position:relative}
+.tile svg{width:21px;height:21px;color:var(--ink)}
+.tile .t{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:13.5px}.tile .t span{font-weight:500;font-size:12.5px;color:var(--ink2)}
+.tile.lk:after{content:"";position:absolute;inset:0;border-radius:14px;background:linear-gradient(180deg,transparent 30%,rgba(246,243,235,.55))}
+.lock{position:absolute;top:9px;right:9px;font-size:10px;font-weight:700;padding:2px 7px;border-radius:7px;background:var(--foil);color:#1A1405;z-index:1}
+.tile.wide{grid-column:span 2;flex-direction:row;align-items:center;justify-content:space-between;background:radial-gradient(120% 120% at 100% 0%,#2A56A8 0%,transparent 55%) padding-box,linear-gradient(160deg,#16367A,#0A1C36) padding-box,var(--foil) border-box;border:1.5px solid transparent;color:#F2EEE3;margin-top:4px}
+.tile.wide svg{color:#E8CC77}
+/* savol */
+.qbar{background:var(--navy);color:#DCE3EE;padding:14px 16px 12px;font-size:12px;display:flex;justify-content:space-between;align-items:center}
+.qbar b{color:#E8CC77;font-family:"Playfair Display";font-size:15px}
+.prog{height:3px;background:#1C3355}.prog i{display:block;height:100%;width:40%;background:var(--foil)}
+.qa{padding:16px}
+.q{font-family:"Source Serif 4";font-size:17px;line-height:1.5}
+.cite{font-size:12px;color:var(--gold);margin:6px 0 14px}
+.op{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:12px;padding:11px 12px;margin-bottom:8px;font-size:14px;box-shadow:0 1px 2px rgba(14,35,64,.06),0 3px 10px rgba(14,35,64,.05);cursor:pointer;line-height:1.4}
+.op .c{width:22px;height:22px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:11px;font-weight:700;flex:none}
+.op.ok{outline:1.5px solid var(--green)}.op.ok .c{background:var(--green);border-color:var(--green);color:#fff}
+.op.no{outline:1.5px solid var(--bordo)}.op.no .c{background:var(--bordo);border-color:var(--bordo);color:#fff}
+.quote{border-left:2px solid var(--gold);padding:2px 0 2px 12px;font-family:"Source Serif 4";font-size:14.5px;line-height:1.5;margin:4px 0 8px;display:none}
+.why{font-size:13px;line-height:1.5;color:var(--ink2);display:none}
+.blur{position:relative;display:none;margin-top:8px}
+.blur p{filter:blur(4px);font-size:13px;line-height:1.5;color:var(--ink2);user-select:none}
+.blur a{position:absolute;inset:0;display:grid;place-items:center;font-size:12.5px;font-weight:700;color:var(--ink)}
+.blur a span{background:#fff;border-radius:999px;padding:6px 12px;box-shadow:var(--sh)}
+/* natija */
+.seal{width:138px;height:138px;margin:4px auto 6px;border-radius:50%;display:grid;place-items:center;position:relative;background:var(--foil);box-shadow:0 10px 26px rgba(140,106,30,.4)}
+.seal:before{content:"";position:absolute;inset:7px;border-radius:50%;border:1.5px dashed rgba(26,20,5,.45)}
+.seal b{font-family:"Playfair Display";font-size:50px;color:#1A1405;line-height:1}
+.seal small{position:absolute;bottom:24px;font-size:8.5px;letter-spacing:.22em;font-weight:700;color:#3A2C0A}
+.three{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+.three div{padding:6px 0;font-size:11px;color:var(--ink2)}.three div+div{border-left:1px solid var(--line)}.three b{display:block;font-size:17px;color:var(--ink)}
+.up{display:flex;gap:10px;align-items:center}
+/* profil */
+.mcard{border-radius:18px;padding:16px;height:170px;position:relative;overflow:hidden;color:#EEF2FA;background:radial-gradient(120% 120% at 100% 0%,#2A56A8 0%,transparent 55%) padding-box,linear-gradient(160deg,#16367A,#0A1C36) padding-box,var(--foil) border-box;border:1.5px solid transparent;box-shadow:0 14px 30px rgba(10,28,54,.35)}
+.mcard .crest{position:absolute;right:-14px;top:-10px;width:120px;opacity:.16;color:#E8CC77}
+.mcard .nm{position:absolute;bottom:16px;left:16px}.mcard .nm b{display:block;font-family:"Playfair Display";font-size:18px}.mcard .nm small{font-size:11px;color:#AFC0DD;letter-spacing:.08em}
+.mcard .ex{position:absolute;bottom:16px;right:16px;text-align:right;font-size:11px;color:#AFC0DD}.mcard .ex b{display:block;color:#F5E3A2;font-size:13px}
+.mcard .logo{font-family:"Playfair Display";font-size:22px;background:var(--foil);-webkit-background-clip:text;color:transparent;font-weight:800}
+.list .r{display:flex;justify-content:space-between;padding:11px 0;border-top:1px solid var(--line);font-size:13.5px}.list .r:first-child{border:0}.list .r small{color:var(--ink2)}
+/* premium page */
+.plan{border-radius:16px;padding:14px;background:#fff;box-shadow:var(--sh);margin-bottom:10px;position:relative;border:1.5px solid transparent}
+.plan.best{border-color:#C9A043}
+.plan .tag{position:absolute;top:-9px;right:12px;background:var(--foil);color:#1A1405;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:7px}
+.plan h4{font-family:"Playfair Display";font-size:17px}.plan .p{font-size:22px;font-weight:700;margin-top:4px}.plan .p small{font-size:12px;color:var(--ink2);font-weight:500}
+/* modal */
+.dim{position:absolute;inset:0;background:rgba(6,14,28,.55);z-index:5;display:flex;align-items:flex-end}
+.sheet{background:var(--paper);width:100%;border-radius:22px 22px 0 0;padding:20px 18px 22px;text-align:center}
+.ringL{width:96px;height:96px;margin:0 auto 10px;border-radius:50%;background:conic-gradient(#C9A043 0 100%,#E9E2D2 0);display:grid;place-items:center}
+.ringL i{width:80px;height:80px;border-radius:50%;background:var(--paper);display:grid;place-items:center;font-style:normal;font-family:"Playfair Display";font-size:22px;font-weight:700}
+.sheet h3{font-family:"Playfair Display";font-size:20px}
+.sheet p{font-size:13.5px;color:var(--ink2);line-height:1.5;margin:6px 0 4px}
+.ghost{display:block;font-size:13px;color:var(--ink2);margin-top:10px}
+</style>
+</head>
+<body>
+<h1>A+ Premium — sodda, lekin premium va ilmiy</h1>
+<p class="lead">Tepada chuqur ko'k blok va metall oltin, ostida o'qishli qog'oz kontent. A+ gerbi, «…» iqtiboslar, §. Sotuv oqimi: sinov taymeri → Premium kartasi → yopiq kontent → natijadan keyingi taklif → limit oynasi → tariflar. Savolda javobni bosing.</p>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="crest" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M60 18v70M38 30h44M38 30l-14 30M38 30l14 30M82 30l-14 30M82 30l14 30"/><path d="M22 60a16 8 0 0 0 32 0M66 60a16 8 0 0 0 32 0"/><path d="M44 92h32"/><path d="M28 98c-14-14-16-40-4-60M92 98c14-14 16-40 4-60"/><path d="M22 84l-8-3M18 72l-9-1M18 60l-8 2M22 48l-7 4M98 84l8-3M102 72l9-1M102 60l8 2M98 48l7 4"/></g></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M4 11l8-6 8 6v8.5a.5.5 0 0 1-.5.5H15v-5H9v5H4.5a.5.5 0 0 1-.5-.5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="prep" viewBox="0 0 24 24"><path d="M6 3.5h9l3.5 3.5v13.5H6zM14.5 3.5V7.5h4M9 11h6M9 14h6M9 17h4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="dars" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M5 20c1.4-3.6 4-5.3 7-5.3s5.6 1.7 7 5.3" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="smart" viewBox="0 0 24 24"><path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M4 5h6a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4zM20 5h-6a2 2 0 0 0-2 2v12a2 2 0 0 1 2-2h6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+<symbol id="loop" viewBox="0 0 24 24"><path d="M5 12a7 7 0 0 1 12-5l2 2M19 12a7 7 0 0 1-12 5l-2-2M19 4v5h-5M5 20v-5h5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M9.5 9.5l5 5M14.5 9.5l-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 8h7M8.5 11.5h7M8.5 15h4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+<symbol id="bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6l-1 7.5 8-10.5h-6z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+</defs></svg>
+
+<div class="phones">
+
+<!-- 1 BOSH bepul -->
+<div><div class="phone"><div class="scr"><div class="scroll">
+  <div class="hero"><svg class="crest"><use href="#crest"/></svg>
+    <div class="trial"><span>✦ Premium sinov</span><b>2 kun 4 soat</b></div>
+    <div class="kick">Chorshanba · 7-oktabr</div>
+    <div class="hello">Salom, Nodira</div>
+    <div class="hrow"><span class="big">78</span><div><small>kun imtihongacha</small><b>Kutilayotgan baho B+</b></div></div>
+    <a class="foil">Davom etish · Kunlik test</a></div>
+  <div class="wrap">
+    <div class="card"><div class="sec"><h3>Bugungi reja</h3><span>2 / 4</span></div>
+      <div class="tl"><div class="ti done"><i></i><span>O'qish: №34, №35</span><em>✓</em></div><div class="ti now"><i></i><span>Kunlik test</span><em>14 / 35</em></div><div class="ti"><i></i><span>Uy vazifasi</span><em>ertaga</em></div><div class="ti"><i></i><span>Jonli quiz</span><em>21:00</em></div></div></div>
+    <div class="prem"><svg class="crest"><use href="#crest"/></svg><h3>A+ Premium</h3>
+      <ul><li>10 ta sertifikat varianti</li><li>Har savolga modda bilan izoh</li><li>Cheksiz mashq va AI ustoz</li></ul>
+      <div class="price">Sinovdan keyin <s>49 000</s> <b>29 000 so'm</b> · 24 soat</div>
+      <a class="foil" style="margin-top:10px">Premium'ni ochish</a></div>
+    <div class="trust">3 500+ tekshirilgan savol · 52 hujjat · 9–11-sinf darsliklari</div>
+  </div></div>
+  <div class="nav"><span class="on"><svg><use href="#home"/></svg>Bosh</span><span><svg><use href="#prep"/></svg>Tayyorlov</span><span><i class="mono">A+</i>A+</span><span><svg><use href="#dars"/></svg>Dars</span><span><svg><use href="#user"/></svg>Profil</span></div>
+</div></div><div class="cap">1 · Bosh — bepul/sinov holati</div></div>
+
+<!-- 2 BOSH premium -->
+<div><div class="phone"><div class="scr"><div class="scroll">
+  <div class="hero"><svg class="crest"><use href="#crest"/></svg>
+    <div class="kick">Chorshanba · 7-oktabr</div>
+    <div class="hello">Salom, Nodira <span style="font-size:12px;vertical-align:middle;background:var(--foil);color:#1A1405;border-radius:6px;padding:2px 7px;font-family:Inter;font-weight:700">PREMIUM</span></div>
+    <div class="hrow"><span class="big">78</span><div><small>kun imtihongacha</small><b>Kutilayotgan baho B+</b></div></div>
+    <a class="foil">Davom etish · Kunlik test</a></div>
+  <div class="wrap">
+    <div class="card"><div class="sec"><h3>Bugungi reja</h3><span>2 / 4</span></div>
+      <div class="tl"><div class="ti done"><i></i><span>O'qish: №34, №35</span><em>✓</em></div><div class="ti now"><i></i><span>Kunlik test</span><em>14 / 35</em></div><div class="ti"><i></i><span>Uy vazifasi</span><em>ertaga</em></div><div class="ti"><i></i><span>Jonli quiz</span><em>21:00</em></div></div></div>
+    <div class="card"><div class="sec"><h3>Haftaning sinovi</h3><span>Juma</span></div>
+      <div style="font-size:14px">2-modul testi · 45 topshiriq · 90 daq</div></div>
+  </div></div>
+  <div class="nav"><span class="on"><svg><use href="#home"/></svg>Bosh</span><span><svg><use href="#prep"/></svg>Tayyorlov</span><span><i class="mono">A+</i>A+</span><span><svg><use href="#dars"/></svg>Dars</span><span><svg><use href="#user"/></svg>Profil</span></div>
+</div></div><div class="cap">2 · Bosh — Premium a'zo</div></div>
+
+<!-- 3 TAYYORLOV -->
+<div><div class="phone"><div class="scr"><div class="scroll">
+  <div class="hero" style="padding:16px 16px 24px;display:flex;justify-content:space-between;align-items:center"><div class="hello" style="margin:0">Tayyorlov</div><span style="font-size:12.5px;color:#E8CC77">Bugun 14 / 20</span></div>
+  <div class="wrap">
+    <div class="g2">
+      <div class="tile wide"><div class="t" style="font-size:15px">Aqlli mashq</div><svg><use href="#smart"/></svg></div>
+      <div class="tile"><svg><use href="#book"/></svg><div class="t">Mavzular <span>52</span></div></div>
+      <div class="tile"><svg><use href="#loop"/></svg><div class="t">Takrorlash <span>12</span></div></div>
+      <div class="tile"><svg><use href="#x"/></svg><div class="t">Xatolar <span>38</span></div></div>
+      <div class="tile"><svg><use href="#bolt"/></svg><div class="t">Blits <span>30 s</span></div></div>
+      <div class="tile"><svg><use href="#doc"/></svg><div class="t">Kunlik test <span>10</span></div></div>
+      <div class="tile"><svg><use href="#smart"/></svg><div class="t">Diagnostika <span>20</span></div></div>
+      <div class="tile"><svg><use href="#doc"/></svg><div class="t">1-variant <span>bepul</span></div></div>
+      <div class="tile lk"><span class="lock">PREMIUM</span><svg><use href="#doc"/></svg><div class="t">2–10-variant <span>9</span></div></div>
+    </div>
+  </div></div>
+  <div class="nav"><span><svg><use href="#home"/></svg>Bosh</span><span class="on"><svg><use href="#prep"/></svg>Tayyorlov</span><span><i class="mono">A+</i>A+</span><span><svg><use href="#dars"/></svg>Dars</span><span><svg><use href="#user"/></svg>Profil</span></div>
+</div></div><div class="cap">3 · Tayyorlov — bitta to'r</div></div>
+
+<!-- 4 SAVOL + IZOH -->
+<div><div class="phone"><div class="scr" id="qs"><div class="scroll">
+  <div class="qbar"><b>Kunlik test</b><span>14 / 35</span><span>⏱ 08:12</span></div><div class="prog"><i></i></div>
+  <div class="qa">
+    <div class="q">Viloyat hokimining qonunga zid qarorini qaysi organ bekor qiladi?</div>
+    <div class="cite">§ 26 · “Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun</div>
+    <div class="op" data-k="no"><span class="c">A</span>Viloyat xalq deputatlari Kengashi</div>
+    <div class="op" data-k="ok"><span class="c">B</span>O‘zbekiston Respublikasi Prezidenti</div>
+    <div class="op" data-k="no"><span class="c">C</span>Vazirlar Mahkamasi</div>
+    <div class="op" data-k="no"><span class="c">D</span>Bosh prokuror</div>
+    <div class="card" style="margin-top:10px">
+      <div class="quote">«…modda matnidan qisqa iqtibos…» <span style='font-family:Inter;font-size:11px;color:#9AA3B2'>(namuna — haqiqiy izoh bazadan olinadi)</span></div>
+      <div class="why">Kengash o‘z qarorlarini o‘zgartiradi, hokim qarorini emas.</div>
+      <div class="blur"><p>Nega C va D xato: Vazirlar Mahkamasi va prokuror hokim qarorini bekor qilmaydi; prokuror faqat protest keltiradi…</p><a><span>🔒 To‘liq izoh — Premium</span></a></div>
+    </div>
+  </div></div>
+</div></div><div class="cap">4 · Savol + iqtibosli izoh (javobni bosing)</div></div>
+
+<!-- 5 NATIJA -->
+<div><div class="phone"><div class="scr"><div class="scroll">
+  <div class="hero" style="text-align:center;padding-bottom:30px"><div class="kick">1-variant · natija</div>
+    <div class="seal" style="margin-top:12px"><b>B+</b><small>A+ HUQUQ</small></div>
+    <div style="font-size:14px;color:#AEB9CB"><b style="font-family:'Playfair Display';font-size:24px;color:#fff">58</b> / 75 ball</div></div>
+  <div class="wrap">
+    <div class="card"><div class="three"><div><b>24/32</b>1–32</div><div><b>2/3</b>33–35</div><div><b>13/20</b>36–45</div></div></div>
+    <div class="prem" style="padding:14px"><svg class="crest"><use href="#crest"/></svg>
+      <div style="font-size:13.5px;line-height:1.5">A darajasigacha <b style="color:#F5E3A2">6 ball</b>. Zaif mavzular: Mahalliy hokimiyat, Sudlar.</div>
+      <a class="foil" style="margin-top:10px">Premium bilan 9 variantni ochish</a></div>
+    <a class="foil" style="background:#fff;color:var(--ink);box-shadow:var(--sh)">Xatolar · 14</a>
+  </div></div>
+  <div class="nav"><span><svg><use href="#home"/></svg>Bosh</span><span class="on"><svg><use href="#prep"/></svg>Tayyorlov</span><span><i class="mono">A+</i>A+</span><span><svg><use href="#dars"/></svg>Dars</span><span><svg><use href="#user"/></svg>Profil</span></div>
+</div></div><div class="cap">5 · Natija — oltin muhr + eng issiq taklif</div></div>
+
+<!-- 6 PROFIL -->
+<div><div class="phone"><div class="scr"><div class="scroll">
+  <div class="hero" style="padding-bottom:18px"><div class="kick">Profil</div><div class="hello" style="margin-bottom:0">Nodira A.</div></div>
+  <div class="wrap" style="margin-top:12px">
+    <div class="mcard"><svg class="crest"><use href="#crest"/></svg><div class="logo">A+ Premium</div><div style="font-size:11px;color:#AFC0DD;letter-spacing:.14em;margin-top:2px">A'ZOLIK KARTASI</div>
+      <div class="nm"><b>Nodira Abdihamidovna</b><small>№ 000618</small></div><div class="ex">amal qiladi<b>23.12.2026</b></div></div>
+    <div class="card" style="margin-top:12px"><div class="three"><div><b>B+</b>daraja</div><div><b>6</b>kun seriya</div><div><b>420</b>ball</div></div></div>
+    <div class="card list"><div class="r"><span>Mavzular bo'yicha tayyorlik</span><small>64% ›</small></div><div class="r"><span>Natijalar tarixi</span><small>4 ›</small></div><div class="r"><span>Sertifikat kartochkasi</span><small>›</small></div><div class="r"><span>Do'st taklifi</span><small>+3 kun ›</small></div><div class="r"><span>Sozlamalar</span><small>›</small></div></div>
+  </div></div>
+  <div class="nav"><span><svg><use href="#home"/></svg>Bosh</span><span><svg><use href="#prep"/></svg>Tayyorlov</span><span><i class="mono">A+</i>A+</span><span><svg><use href="#dars"/></svg>Dars</span><span class="on"><svg><use href="#user"/></svg>Profil</span></div>
+</div></div><div class="cap">6 · Profil — qora-oltin a'zolik kartasi</div></div>
+
+<!-- 7 PREMIUM -->
+<div><div class="phone"><div class="scr"><div class="scroll">
+  <div class="hero" style="text-align:center;padding-bottom:26px"><svg class="crest" style="position:static;width:64px;opacity:.9;margin:4px auto 6px;display:block"><use href="#crest"/></svg>
+    <div class="hello" style="margin:0;font-size:25px">A+ Premium</div><div style="font-size:13px;color:#AEB9CB;margin-top:4px">Sertifikatga to'liq tayyorgarlik</div></div>
+  <div class="wrap">
+    <div class="card" style="font-size:13.5px;line-height:1.85"><div>✦ 10 ta sertifikat varianti</div><div>✦ Izoh + modda iqtibosi</div><div>✦ Cheksiz mashq, AI ustoz</div><div>✦ Mavzular tahlili, reja</div></div>
+    <div class="plan best"><span class="tag">ENG FOYDALI</span><h4>Sertifikatgacha</h4><div class="p">99 000 <small>so'm · imtihon kunigacha</small></div></div>
+    <div class="plan"><h4>1 oy</h4><div class="p">49 000 <small>so'm</small></div></div>
+    <a class="foil">Davom etish</a>
+    <div class="trust" style="margin-top:8px">Click, Payme yoki karta orqali · YURISTIM TEAM MChJ</div>
+  </div></div>
+</div></div><div class="cap">7 · Premium sahifasi</div></div>
+
+<!-- 8 LIMIT -->
+<div><div class="phone"><div class="scr"><div class="scroll" style="filter:blur(1.5px)">
+  <div class="qbar"><b>Mashq</b><span>20 / 20</span><span></span></div>
+  <div class="qa"><div class="q">Fuqarolar yig‘inining raisi necha yil muddatga saylanadi?</div></div></div>
+  <div class="dim"><div class="sheet">
+    <div class="ringL"><i>20/20</i></div>
+    <h3>Bugungi bepul savollar tugadi</h3>
+    <p>Ertaga yana 20 ta ochiladi. Hozir davom etish uchun — Premium.</p>
+    <a class="foil">Premium · 29 000 so'm</a>
+    <a class="ghost">Ertaga davom etaman</a>
+  </div></div>
+</div></div><div class="cap">8 · Kunlik limit oynasi</div></div>
+</div>
+
+<script>
+const s=document.getElementById('qs');let done=false;
+s.querySelectorAll('.op').forEach(o=>o.onclick=()=>{if(done)return;done=true;const ok=o.dataset.k==='ok';o.classList.add(ok?'ok':'no');if(!ok)s.querySelector('[data-k=ok]').classList.add('ok');
+  ['.quote','.why'].forEach(q=>s.querySelector(q).style.display='block');s.querySelector('.blur').style.display='block';});
+</script>
+</body>
+</html>

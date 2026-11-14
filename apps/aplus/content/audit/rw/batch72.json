@@ -1,0 +1,569 @@
+{
+ "batch": 72,
+ "questions": [
+  {
+   "id": 482,
+   "type": "fill_blank",
+   "stem": "Murojaatlarning uchta turi: ariza, shikoyat va ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "taklif",
+     "da'vo",
+     "xat",
+     "bayonnoma"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi qonunning 5-moddasi: murojaatlar ariza, taklif va shikoyat turlarida bo‘ladi.",
+   "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 32,
+   "pool": "practice",
+   "doc": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 75,
+   "type": "single",
+   "stem": "Aholisi 100–300 ming nafar bo‘lgan tuman Kengashida nechta deputatlik o‘rni bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20–25",
+     "15–20",
+     "10–15",
+     "25–30"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Tuman va shahar Kengashlari: 30 minggacha — 10–15; 30–100 ming — 15–20; 100–300 ming — 20–25; 300 mingdan ortiq — 25–30.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 15-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 2112,
+   "type": "single",
+   "stem": "Nikoh qayerda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla fuqarolar yig‘inida",
+     "Masjidda diniy marosim orqali",
+     "Sudda sudya qarori bilan",
+     "Faqat FHDY organlarida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Oila kodeksining 13-moddasi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 3-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 497,
+   "type": "single",
+   "stem": "Xalqaro huquq subyektlari kimlar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlatlar, xalqaro tashkilotlar, millatlar va ayrim hollarda jismoniy shaxslar",
+     "Faqat hukumatlar va ular tomonidan vakolat berilgan diplomatik vakolatxonalar",
+     "Faqat suveren davlatlar — xalqaro tashkilotlar va millatlar subyekt emas",
+     "Faqat BMT va uning ixtisoslashgan muassasalari, davlatlar esa emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "28-dars.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 28-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 241,
+   "type": "single",
+   "stem": "Fuqarolik masalalarini kim hal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Oliy Majlisi",
+     "Ichki ishlar vazirligi migratsiya xizmati",
+     "O‘zbekiston Respublikasi Prezidenti",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 109-moddasi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 32-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 380,
+   "type": "fill_blank",
+   "stem": "So‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar so‘rov olingan sanadan e'tiboran ___ muddat ichida yuboriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n kunlik",
+     "besh kunlik",
+     "yetti kunlik",
+     "uch kunlik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "10-moddaning ikkinchi qismi rad etish xabarining muddatini shu tarzda belgilaydi va uchinchi qism xabarda rad etish sababini ko‘rsatishni talab qiladi.",
+   "source_note": "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 45,
+   "pool": "practice",
+   "doc": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 724,
+   "type": "case",
+   "stem": "Sud majlisi haqidagi xabarnoma va Konstitutsiyaviy sudga kelib tushgan murojaatning ko‘chirma nusxasi taraflarga qancha muddatda yuborilishi kerak?",
+   "context": "Ishni sud majlisida ko‘rishga tayinlash to‘g‘risidagi ajrim murojaat qabul qilinganidan so‘ng bir oydan kechiktirmay chiqariladi (47-modda).<br/>Ko‘rib chiqilayotgan ish yuzasidan qaror murojaat ko‘rib chiqishga qabul qilingan paytdan e'tiboran uch oydan kechiktirmay qabul qilinadi (77-modda).<br/>Sud majlisining vaqti va joyi haqidagi axborot Konstitutsiyaviy sudning rasmiy veb-saytiga joylashtiriladi (48-modda).",
+   "payload": {
+    "options": [
+     "Sud majlisi boshlanguniga qadar kamida uch kundan kechiktirmay",
+     "Sud majlisi boshlanguniga qadar kamida o‘n kundan kechiktirmay",
+     "Sud majlisi boshlanguniga qadar kamida bir haftadan kechiktirmay",
+     "Sud majlisi boshlanguniga qadar kamida bir oydan kechiktirmay"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "48-moddaning ikkinchi qismi taraflar uchun kamida o‘n kunlik, 40-moddaning ikkinchi qismida ko‘rsatilgan ishtirokchilar uchun esa kamida bir haftalik muddatni belgilaydi — ikkalasini adashtirmaslik kerak.",
+   "source_note": "«O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 48-modda",
+   "difficulty": 3,
+   "document_id": 36,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": true
+  },
+  {
+   "id": 1042,
+   "type": "single",
+   "stem": "Huquqbuzarlikning majburiy belgilarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Jamiyat uchun xavflilik (zararlilik)",
+     "Huquqqa ziddilik",
+     "Aybdorlik va javobgarlikka tortish imkoni",
+     "Jamoatchilik qoralashi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "19–20-dars: huquqbuzarlikning belgilari — jamiyat uchun xavflilik, huquqqa ziddilik, aybdorlik va yuridik javobgarlikka tortilishi. Jamoatchilik qoralashi axloqiy tushuncha, huquqiy belgi emas.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, III bob (17–24-dars), 19–20-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1100,
+   "type": "single",
+   "stem": "Ekologik ekspertiza nima uchun o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Korxonalarning chiqindilari bo‘yicha statistik ma’lumotlarni yig‘ish va hisobot uchun",
+     "Tabiiy resurslardan foydalanganlik uchun soliq miqdorini hisoblash uchun",
+     "Xo‘jalik faoliyati va loyihalarning ekologik talablarga muvofiqligini aniqlash uchun",
+     "Faoliyat turiga litsenziya berish yoki uni bekor qilish masalasini hal etish uchun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "23-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 23-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1156,
+   "type": "single",
+   "stem": "Xalqaro huquqning asosiy manbalari qaysilar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat xalqaro shartnomalar, odat normalari emas",
+     "Xalqaro shartnomalar va xalqaro odat normalari",
+     "Faqat BMT Bosh Assambleyasi rezolyutsiyalari",
+     "Faqat milliy sudlar amaliyoti va pretsedentlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "28-dars.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 28-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1276,
+   "type": "fill_blank",
+   "stem": "O‘zbekiston Respublikasi o‘z davlat ramzlarini: gerbi, bayrog‘i, ___ ta'sis etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "shiorini",
+     "madhiyasini",
+     "ordenini",
+     "muhrini"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "16-moddaning birinchi qismida davlat ramzlari uchligi — gerb, bayroq va madhiya sanab o‘tilgan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 1,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1396,
+   "type": "single",
+   "stem": "Oliy Majlis qanday organ hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Maslahat organi — Prezidentga qonun loyihalari bo‘yicha tavsiyalar beradi",
+     "Oliy sud organi — konstitutsiyaviy nazorat va odil sudlovni amalga oshiradi",
+     "Oliy ijro etuvchi organ — iqtisodiyot va ijtimoiy sohani boshqaradi",
+     "Oliy davlat vakillik organi — qonun chiqaruvchi hokimiyatni amalga oshiradi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "91-modda: Oliy Majlis oliy davlat vakillik organi bo‘lib, qonun chiqaruvchi hokimiyatni amalga oshiradi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 28-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1443,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar qaysi bazada hisobga olinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BMT kotibiyatining xalqaro shartnomalar ma’lumotlar bazasi",
+     "Adliya vazirligining normativ-huquqiy hujjatlar reyestri",
+     "Lex.uz milliy qonunchilik ma’lumotlari bazasi",
+     "O‘zbekiston Respublikasi xalqaro shartnomalari davlat reyestri"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "31-modda.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 31-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1487,
+   "type": "single",
+   "stem": "Konstitutsiyaning oliy yuridik kuchga ega ekani nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sudlar uchun majburiyligini, boshqa davlat organlari va fuqarolar uchun esa tavsiyaviy ekanini",
+     "Qonunchilik hujjatlari iyerarxiyasida eng yuqori o‘rinda turishi va boshqa barcha NHH lardan ustunligini",
+     "Uni faqat Prezident talqin qilishini va Prezident farmonlari Konstitutsiyadan ustun turishini",
+     "Uning har yili Oliy Majlis tomonidan qayta ko‘rib chiqilishi va yangi tahrirda qabul qilinishini"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-dars: oliy yuridik kuch — hujjatlar iyerarxiyasida eng yuqori o‘rin va boshqa har qanday normativ-huquqiy hujjatdan ustunlik.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 6-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1623,
+   "type": "fill_blank",
+   "stem": "Voyaga yetmaganlarga jarima bazaviy hisoblash miqdorining ikki baravaridan ___ baravarigacha miqdorda tayinlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n",
+     "yigirma",
+     "o‘ttiz",
+     "ellik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 82-moddasining birinchi qismi (2019-yil 3-dekabrdagi O‘RQ-586 tahririda): voyaga yetmaganlarga jarima BHMning ikki baravaridan yigirma baravarigacha miqdorda tayinlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 82-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 1648,
+   "type": "single",
+   "stem": "Referendum uchastka komissiyasi necha nafar a’zodan iborat bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10–20 nafar",
+     "5–19 nafar",
+     "7–15 nafar",
+     "3–9 nafar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "5 dan 19 nafargacha.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 4-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1681,
+   "type": "fill_blank",
+   "stem": "Ma'muriy javobgarlik yoshi — ___ yoshdan boshlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "16",
+     "18",
+     "21"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJtK 13-modda: huquqbuzarlik sodir etilgan paytda o‘n olti yoshga to‘lgan shaxslar, agar Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma'muriy javobgarlikka tortiladi.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 1739,
+   "type": "single",
+   "stem": "Ishdan bo‘shatishda nafaqa qanday hollarda to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonunda sanab o‘tilgan asoslarda — stajga qarab o‘rtacha oylikning 50–200 foizi",
+     "Faqat pensiyaga chiqishda — ikki haftalik o‘rtacha ish haqi miqdorida",
+     "Har doim, bo‘shatish asosidan qat’i nazar — uch oylik ish haqi miqdorida",
+     "To‘lanmaydi — qonunda ishdan bo‘shatish nafaqasi nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK 173-modda: nafaqa ish beruvchi tashabbusi bilan (xodimning aybli harakatlari va bank sanatsiyasi bundan mustasno), taraflar irodasiga bog‘liq bo‘lmagan holatlarda hamda xodim yangi mehnat shartlarida ishlash, boshqa joyga ko‘chish va h.k.ni rad etganda to‘lanadi. Miqdori: 3 yilgacha staj — o‘rtacha oylikning kamida 50%, 3–5 yil — 75%, 5–10 yil — 100%, 10–15 yil — 150%, 15 yildan ortiq — 200%.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 173-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 1964,
+   "type": "single",
+   "stem": "Mualliflik huquqi va turdosh huquqlar qonuni qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2000-yil 15-aprel",
+     "2006-yil 20-iyul",
+     "2008-yil 1-yanvar",
+     "2021-yil 20-avgust"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Amaldagi “Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun 2006-yil 20-iyulda O‘RQ-42-son bilan qabul qilingan (u 1996-yildagi 272-I-son qonun o‘rniga kelgan). Keyinchalik unga o‘zgartishlar kiritilgan, jumladan 2021-yil 20-avgustdagi O‘RQ-709-son qonun bilan.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun (O‘RQ-42, 20.07.2006)",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2117,
+   "type": "single",
+   "stem": "“Ma'muriy-hududiy tuzilish to‘g‘risida”gi qonunga ko‘ra ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiyalarning asosiy vazifalariga qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "takliflar va iltimosnomalarni davlat ekspertizasidan o‘tkazish",
+     "hududning ijtimoiy-iqtisodiy rivojlanish darajasi hisobga olinishini ta'minlash",
+     "xizmat mavqeini suiiste'mol qilish va boshqa huquqbuzarliklar oldini olish",
+     "ma'muriy-hududiy birliklar chegaralarini joyida marza belgilari bilan belgilash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "13-modda komissiyalarga to‘rtta ekspertiza-nazorat vazifasini yuklaydi. Chegaralarni joyida marza belgilari bilan belgilash bo‘yicha yer tuzish, geodeziya va kartografiya ishlari esa Kadastr agentligi zimmasida (11-modda).",
+   "source_note": "«O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida»gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 39,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2177,
+   "type": "single",
+   "stem": "Imzolangan xalqaro shartnoma ratifikatsiya qilinmasdan O‘zbekiston uchun majburiy bo‘lishi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘q — har qanday xalqaro shartnoma ratifikatsiya qilinishi shart",
+     "Ha — agar u ratifikatsiya qilinadigan shartnomalar toifasiga kirmasa",
+     "Faqat imzolangan kundan 30 kun o‘tgach kuchga kiradi",
+     "Faqat BMT kotibiyatida ro‘yxatdan o‘tkazilgach"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonunning 17-moddasiga ko‘ra O‘zbekistonning shartnoma o‘zi uchun majburiyligiga roziligi imzolash, hujjatlar almashish, ratifikatsiya, tasdiqlash, qabul qilish yoki qo‘shilish orqali bildiriladi. Ratifikatsiya faqat 18-moddada sanalgan shartnomalar (davlatlararo munosabatlar asoslari, mudofaa, chegaralar, xalqaro tashkilotlarda ishtirok, qonunlarni o‘zgartirishni talab etadiganlar va h.k.) uchun majburiy.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 17, 18-moddalar",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2301,
+   "type": "fill_blank",
+   "stem": "So‘ralayotgan axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan e'tiboran ___ ortib ketmasligi lozim.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ikki oydan",
+     "olti oydan",
+     "bir oydan",
+     "uch oydan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "9-moddaning yettinchi qismi kechiktirishning eng uzoq muddatini belgilaydi; kechiktirish to‘g‘risidagi xabarning o‘zi esa bir hafta ichida yuboriladi.",
+   "source_note": "«Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 45,
+   "pool": "practice",
+   "doc": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2315,
+   "type": "single",
+   "stem": "Huquqbuzarliklar og‘irligiga ko‘ra qanday ikki guruhga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxsiy va mulkiy huquqbuzarliklar",
+     "Katta va kichik huquqbuzarliklar",
+     "Ongli va ehtiyotsiz huquqbuzarliklar",
+     "Jinoyat va nojo‘ya xatti-harakat (prostupok)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "19–20-dars: huquqbuzarliklar jinoyatlarga va nojo‘ya xatti-harakatlarga (ma’muriy, intizomiy, fuqarolik-huquqiy) bo‘linadi.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, III bob (17–24-dars), 19–20-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  }
+ ]
+}

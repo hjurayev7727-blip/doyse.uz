@@ -1,0 +1,1394 @@
+{
+ "batch": 52,
+ "items": [
+  {
+   "id": 105,
+   "action": "rewrite",
+   "reason": "Aholi soni mezoni (3-modda) 747, 570, 1234, 1902 bilan takrorlangan, stemda manba yo‘q. 34-moddadagi toifaga kiritish tartibi bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Farg‘ona viloyati hokimi tuman bo‘ysunuvidagi “Navbahor” shahrini viloyat bo‘ysunuvidagi shaharlar toifasiga kiritish haqidagi iltimosnomani Vazirlar Mahkamasiga kiritdi. Iltimosnoma 2026-yil 1-sentyabrda kelib tushdi va Vazirlar Mahkamasi uni 2026-yil 20-sentyabrda ma'qulladi. Qonunga ko‘ra keyingi bosqich qanday?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi o‘ttiz kun ichida o‘z qarori bilan shaharni viloyat bo‘ysunuvidagi shaharlar toifasiga kiritadi",
+      "iltimosnoma xalq deputatlari viloyat Kengashiga yuboriladi va u o‘ttiz kun ichida yakuniy qaror qabul qiladi",
+      "Vazirlar Mahkamasi o‘n kun ichida taklif va palatalar qarorlari loyihalarini tayyorlab, Oliy Majlisga kiritadi",
+      "Vazirlar Mahkamasi o‘n kun ichida materiallarni davlat reyestriga kiritish uchun Kadastr agentligiga yuboradi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: shaharlarni viloyat bo‘ysunuvidagi shaharlar toifasiga kiritish «Vazirlar Mahkamasining taklifiga ko‘ra Oliy Majlisi tomonidan tegishli viloyatlar hokimlarining iltimosnomalari asosida amalga oshiriladi»; iltimosnoma ma'qullansa, Vazirlar Mahkamasi taklifni va palatalar qarorlari loyihalarini «o‘n kun ichida tayyorlaydi» hamda Oliy Majlisga kiritadi. Vazirlar Mahkamasi bu masalada yakuniy qaror qabul qilmaydi — o‘ttiz kun iltimosnomani ko‘rib chiqish muddati, xolos. Viloyat Kengashi faqat qishloq va ovulni shaharcha toifasiga kiritadi (38-modda). Kadastr agentligiga hujjatlar ijobiy qaror qabul qilingandan keyin topshiriladi (15-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 34-modda: «Shaharlarni viloyat bo‘ysunuvidagi shaharlar toifasiga kiritish … Vazirlar Mahkamasining taklifiga ko‘ra … Oliy Majlisi tomonidan tegishli viloyatlar hokimlarining iltimosnomalari asosida amalga oshiriladi … qarorlari loyihalarini o‘n kun ichida tayyorlaydi»"
+  },
+  {
+   "id": 275,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, fikrlar raqamlanmagan, variantlarda harf belgilari. 5 ta fikrli standart shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Oliy Majlis palatalarining ma'muriy-hududiy tuzilish sohasidagi vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi masalalariga doir qarorlar qabul qiladi",
+      "2) Vazirlar Mahkamasining ma'muriy-hududiy tuzilish masalalariga doir takliflarini ko‘rib chiqadi",
+      "3) ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiya tashkil etadi",
+      "4) Jo‘qorg‘i Kengesning Qoraqalpog‘iston Respublikasi ma'muriy-hududiy tuzilishiga doir takliflarini kelishadi",
+      "5) ma'muriy-hududiy tuzilish masalalarini Vazirlar Mahkamasi tasdiqlagan tartib asosida ko‘rib chiqadi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: palatalar «…masalalariga doir qarorlar qabul qiladi; … Vazirlar Mahkamasining … takliflarini ko‘rib chiqadi; … Jo‘qorg‘i Kengesining … takliflarini kelishadi» (1, 2, 4 to‘g‘ri). 3 xato: komissiyani Vazirlar Mahkamasi, Vazirlar Kengashi va hokimlar tashkil etadi (7, 9, 10-moddalar). 5 xato: masalalarni ko‘rib chiqish palatalarning reglamentlari asosida amalga oshiriladi, Vazirlar Mahkamasi tasdiqlagan tartib asosida emas.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 6-modda: «…qarorlar qabul qiladi; … Vazirlar Mahkamasining … takliflarini ko‘rib chiqadi; … Jo‘qorg‘i Kengesining … takliflarini kelishadi. … ko‘rib chiqish … palatalari tomonidan ularning reglamentlari asosida amalga oshiriladi»"
+  },
+  {
+   "id": 289,
+   "action": "rewrite",
+   "reason": "Komissiyaning bir oylik muddati 2524 kazusida ham so‘ralgan (takror). Savol 26-moddaga — Qoraqalpog‘istondagi tuman chegaralarini o‘zgartirish tartibiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Qoraqalpog‘iston Respublikasidagi tumanning chegaralarini o‘zgartirish qaysi organ tomonidan va qanday asosda amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis tomonidan, tuman hokimi iltimosnomasi asosida",
+      "Oliy Majlis roziligi bilan Jo‘qorg‘i Kenges tomonidan, Vazirlar Kengashi taklifiga ko‘ra",
+      "Jo‘qorg‘i Kenges qarori asosida, Qoraqalpog‘iston roziligi bilan Oliy Majlis tomonidan",
+      "Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges tomonidan, tuman hokimi iltimosnomasi asosida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "26-modda: bunday chegaralarni o‘zgartirish «Qoraqalpog‘iston Respublikasi Vazirlar Kengashining taklifiga ko‘ra Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan tegishli tumanlar va shaharlar hokimlarining iltimosnomalari asosida» amalga oshiriladi. Vazirlar Mahkamasi taklifi va Oliy Majlis qarori — viloyat tumanlari chegaralari uchun (25-modda). Oliy Majlis roziligi Qoraqalpog‘istonda tuman tuzish va tugatishda talab qilinadi (19-modda), chegaralarni o‘zgartirishda emas. Qoraqalpog‘istonning roziligi va Oliy Majlis qarori — Qoraqalpog‘iston Respublikasining o‘z chegaralarini o‘zgartirish tartibi (22-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 26-modda: «…chegaralarini o‘zgartirish Qoraqalpog‘iston Respublikasi Vazirlar Kengashining taklifiga ko‘ra Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan tegishli tumanlar va shaharlar hokimlarining iltimosnomalari asosida amalga oshiriladi»"
+  },
+  {
+   "id": 292,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, fikrlar raqamlanmagan. Ishonarli chalg‘ituvchilar bilan 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunda berilgan “ma'muriy-hududiy tuzilish masalalari” tushunchasiga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) ma'muriy-hududiy birliklarni tuzish va tugatish",
+      "2) ma'muriy-hududiy birliklarga geografik nom berish",
+      "3) ma'muriy-hududiy birliklarning ma'muriy markazlarini belgilash va ko‘chirish",
+      "4) mahalliy davlat hokimiyati organlarining tuzilmasini belgilash",
+      "5) ma'muriy-hududiy birliklarning bo‘ysunuvini o‘zgartirish"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «ma'muriy-hududiy tuzilish masalalari — ma'muriy-hududiy birliklarni tuzish, tugatish va ularning chegaralarini o‘zgartirish, … ma'muriy markazlarini belgilash va ko‘chirish, … bo‘ysunuvini o‘zgartirish» (1, 3, 5 to‘g‘ri). 2 xato: geografik obyektlarga nom berish alohida qonun bilan tartibga solinadi va bu ta'rifga kirmaydi. 4 xato: hokimiyat organlarining tuzilmasi ma'muriy-hududiy tuzilish masalasi emas.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 3-modda: «ma'muriy-hududiy tuzilish masalalari — ma'muriy-hududiy birliklarni tuzish, tugatish va ularning chegaralarini o‘zgartirish, ma'muriy-hududiy birliklarning ma'muriy markazlarini belgilash va ko‘chirish, ma'muriy-hududiy birliklarning bo‘ysunuvini o‘zgartirish»"
+  },
+  {
+   "id": 383,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari. 18-moddaning hujjatlar ro‘yxati bo‘yicha organ almashtirilgan fikrlar bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Viloyat tumanini tuzish masalasida viloyat hokimi Vazirlar Mahkamasiga taqdim etadigan hujjatlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) tumanni tuzish zarurligi va maqsadga muvofiqligi asoslantirilgan iltimosnoma taqdim etiladi",
+      "2) viloyat xalq deputatlari Kengashining shu masalaga doir qarori taqdim etiladi",
+      "3) Vazirlar Mahkamasi tomonidan tashkil etilgan komissiya xulosasi taqdim etiladi",
+      "4) Qonunchilik palatasi va Senat qarorlarining loyihalarini viloyat hokimi tayyorlab taqdim etadi",
+      "5) tumanni tuzish bilan bog‘liq hisob-kitoblar va xarajatlarni moliyalashtirish manbalari taqdim etiladi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-moddaning ikkinchi qismiga ko‘ra viloyat hokimi iltimosnomani, «viloyat xalq deputatlari Kengashining qarorini», «viloyat … hokimi tomonidan tashkil etilgan komissiya xulosasi»ni, kartografik chizmani va moliyalashtirish manbalarini taqdim etadi (1, 2, 5 to‘g‘ri). 3 xato: xulosa Vazirlar Mahkamasi emas, viloyat hokimi tashkil etgan komissiyadan olinadi. 4 xato: palatalar qarorlari loyihalarini iltimosnoma ma'qullangandan keyin Vazirlar Mahkamasi o‘n kun ichida tayyorlaydi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 18-modda: «…viloyat xalq deputatlari Kengashining qarorini …; viloyat yoki Toshkent shahar hokimi tomonidan tashkil etilgan komissiya xulosasi; … xarajatlarni moliyalashtirish manbalari»"
+  },
+  {
+   "id": 417,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; javobdagi organ nomi stemdagi “Kadastr agentligi” bilan oson topilardi. 15-moddaning ro‘yxatdan o‘tkazish normasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Ma'muriy-hududiy birliklarni davlat ro‘yxatidan o‘tkazish qaysi organ tomonidan amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi huzuridagi Kadastr agentligi",
+      "O‘zbekiston Respublikasi Davlat soliq qo‘mitasi huzuridagi Kadastr agentligi",
+      "O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligi",
+      "O‘zbekiston Respublikasi Adliya vazirligi huzuridagi Kadastr agentligi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: «Ma'muriy-hududiy birliklarni davlat ro‘yxatidan o‘tkazish … Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligi tomonidan ularni … davlat reyestriga kiritish yo‘li bilan amalga oshiriladi». Agentlik 2025-yil 5-maydagi O‘RQ-1062-son Qonun bilan Iqtisodiyot va moliya vazirligi huzuridagi organ sifatida ko‘rsatilgan; Davlat soliq qo‘mitasi huzuridagi nom eskirgan. Vazirlar Mahkamasi huzurida bunday agentlik qonunda nazarda tutilmagan. Adliya vazirligi huzurida bunday agentlik nazarda tutilmagan — Adliya vazirligi rahbari faqat Vazirlar Mahkamasi komissiyasi tarkibiga kiradi (12-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 15-modda: «Ma'muriy-hududiy birliklarni davlat ro‘yxatidan o‘tkazish O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligi tomonidan ularni Ma'muriy-hududiy birliklarning davlat reyestriga kiritish yo‘li bilan amalga oshiriladi»"
+  },
+  {
+   "id": 570,
+   "action": "rewrite",
+   "reason": "Tuman bo‘ysunuvidagi shahar aholisi mezoni 747 matching savolida ham bor (takror). 19-moddadagi Oliy Majlis palatalarining rozilik berish muddatiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Qoraqalpog‘iston Respublikasida tuman tuzishga rozilik berish masalasi kelib tushgach, O‘zbekiston Respublikasi Oliy Majlisi palatalari ___ ichida ushbu masalani ko‘rib chiqadi va qarorlar qabul qiladi.",
+    "payload": {
+     "options": [
+      "o‘ttiz kun",
+      "o‘n kun",
+      "yigirma kun",
+      "oltmish kun"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: «O‘zbekiston Respublikasi Oliy Majlisi palatalari o‘ttiz kun ichida ushbu masalani ko‘rib chiqadi va … rozilik berish masalasi bo‘yicha qarorlar qabul qiladi». O‘n kun — Jo‘qorg‘i Kenges raisining taklifni palatalarga yuborish muddati va palatalar qarori kelgach Jo‘qorg‘i Kengesning yakuniy qaror qabul qilish muddati (shu modda). Yigirma va oltmish kunlik muddatlar bu Qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 19-modda: «O‘zbekiston Respublikasi Oliy Majlisi palatalari o‘ttiz kun ichida ushbu masalani ko‘rib chiqadi va tuman yoki shaharni tuzish yoki tugatishga rozilik berish masalasi bo‘yicha qarorlar qabul qiladi»"
+  },
+  {
+   "id": 591,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, oddiy savol. 14-moddaning xulosaga oid bir necha normasi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiya xulosasiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xulosada hududning joriy va istiqboldagi demografik ko‘rsatkichlari hisobga olinishi kerak",
+      "2) ijobiy xulosa qaror qabul qilishga vakolatli davlat organiga taqdim etiladi",
+      "3) salbiy xulosa chiqarilsa, materiallar xulosa bilan birga Oliy Majlisga kiritiladi",
+      "4) salbiy xulosa chiqarilsa, materiallar taklif yoki iltimosnoma tayyorlagan organga maromiga yetkazish uchun qaytariladi",
+      "5) ijobiy xulosa davlat reyestriga kiritish uchun to‘g‘ridan to‘g‘ri Kadastr agentligiga yuboriladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda: xulosada «…joriy va istiqboldagi demografik ko‘rsatkichlarini … hisobga olgan holda» tahlil aks ettiriladi; «Komissiyaning ijobiy xulosasi … qaror qabul qilishga vakolatli bo‘lgan davlat organiga taqdim etiladi»; «Salbiy xulosa chiqarilgan taqdirda, taqdim etilgan materiallar … tayyorlagan davlat organiga maromiga yetkazish uchun qaytariladi» (1, 2, 4 to‘g‘ri). 3 xato: salbiy xulosa bilan materiallar Oliy Majlisga kiritilmaydi. 5 xato: Kadastr agentligiga hujjatlar vakolatli organ ijobiy qaror qabul qilgandan keyin topshiriladi (15-modda), xulosaning o‘zi esa vakolatli organga beriladi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 14-modda: «Komissiyaning ijobiy xulosasi … qaror qabul qilishga vakolatli bo‘lgan davlat organiga taqdim etiladi. Salbiy xulosa chiqarilgan taqdirda, taqdim etilgan materiallar … taklif yoki iltimosnoma tayyorlagan davlat organiga maromiga yetkazish uchun qaytariladi»"
+  },
+  {
+   "id": 609,
+   "action": "rewrite",
+   "reason": "“case” turidagi kontekstda javobga ishora bor edi (38-modda iqtibosi), stemda manba yo‘q. Aniq kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Navoiy viloyati Karmana tumani hokimi “Bo‘ston” qishlog‘ini shaharchalar toifasiga kiritish haqidagi iltimosnomani tayyorladi va unga tuman xalq deputatlari Kengashining qarorini ilova qildi. Iltimosnoma qaysi organga kiritiladi va u qancha muddatda ko‘rib chiqilishi kerak?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasiga; o‘ttiz kun ichida ko‘rib chiqiladi",
+      "xalq deputatlari tuman Kengashiga; o‘n kun ichida ko‘rib chiqiladi",
+      "xalq deputatlari viloyat Kengashiga; o‘ttiz kun ichida ko‘rib chiqiladi",
+      "Navoiy viloyati hokimiga; bir oy ichida ko‘rib chiqiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "38-modda: qishloq va ovullarni shaharchalar toifasiga kiritish «xalq deputatlari viloyat Kengashi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi»; Kengash iltimosnomani «o‘ttiz kun ichida ko‘rib chiqadi». Vazirlar Mahkamasi bu masalada ishtirok etmaydi — u shaharlar toifasini o‘zgartirishda iltimosnomalarni ko‘rib chiqadi (34, 36-moddalar). Tuman Kengashi faqat iltimosnomaga ilova qilinadigan qarorni qabul qiladi. Viloyat hokimi bu masalada vakolatli organ emas.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 38-modda: «Qishloqlar va ovullarni shaharchalar toifasiga kiritish xalq deputatlari viloyat Kengashi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi … o‘ttiz kun ichida ko‘rib chiqadi»"
+  },
+  {
+   "id": 747,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, o‘ng ustunda har qatorda modda raqami takrorlanib, respublika bo‘ysunuvidagi shahar varianti uzunligi bilan ajralib turardi. Manba qo‘shildi, variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Aholi punkti yoki birlik toifasini qonunda belgilangan aholi soni mezoni (qoida tariqasida) bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Viloyat (Qoraqalpog‘iston Respublikasi) bo‘ysunuvidagi shahar",
+      "Shahardagi tuman",
+      "Tuman bo‘ysunuvidagi shahar",
+      "Shaharcha",
+      "Respublika bo‘ysunuvidagi shahar"
+     ],
+     "right": [
+      "kamida yetti ming kishi",
+      "kamida o‘ttiz ming kishi",
+      "aholi soni mezoni ko‘rsatilmagan",
+      "kamida yigirma ming kishi",
+      "kamida ikki ming kishi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      0,
+      4,
+      2
+     ]
+    },
+    "explanation": "3-modda: viloyat bo‘ysunuvidagi shaharlar — «kamida o‘ttiz ming kishi», shaharlardagi tumanlar — «kamida yigirma ming kishi», tuman bo‘ysunuvidagi shaharlar — «kamida yetti ming kishi», shaharchalar — «kamida ikki ming kishi». Respublika bo‘ysunuvidagi shaharlar ta'rifida aholi soni ko‘rsatilmagan: ular Oliy Majlis palatalarining qarorlari bilan aniqlanadigan, strategik ahamiyatga ega aholi punktlaridir.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 3-modda: «viloyat bo‘ysunuvidagi shaharlar … kamida o‘ttiz ming kishi; tuman bo‘ysunuvidagi shaharlar … kamida yetti ming kishi; shaharlardagi tumanlar … kamida yigirma ming kishi; shaharchalar … kamida ikki ming kishi»"
+  },
+  {
+   "id": 761,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 5 ta fikrli standart shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Ma'muriy-hududiy tuzilish sohasidagi asosiy prinsiplarga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi hududining yaxlitligi va bo‘linmasligi",
+      "2) ma'muriy-hududiy birliklarning moliyaviy mustaqilligi",
+      "3) qonuniylik",
+      "4) ma'muriy-hududiy birliklarning ijtimoiy-iqtisodiy rivojlantirilishi",
+      "5) ma'muriy-hududiy birliklar aholisining milliy tarkibini hisobga olish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda to‘rtta prinsipni sanaydi: «O‘zbekiston Respublikasi hududining yaxlitligi va bo‘linmasligi; qonuniylik; ma'muriy-hududiy birliklardagi davlat boshqaruvining samaradorligi; ma'muriy-hududiy birliklarning ijtimoiy-iqtisodiy rivojlantirilishi» (1, 3, 4 to‘g‘ri). 2 xato: birliklarning moliyaviy mustaqilligi prinsiplar qatorida yo‘q. 5 xato: aholining milliy tarkibini hisobga olish ham bu ro‘yxatga kirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 4-modda: «O‘zbekiston Respublikasi hududining yaxlitligi va bo‘linmasligi; qonuniylik; ma'muriy-hududiy birliklardagi davlat boshqaruvining samaradorligi; ma'muriy-hududiy birliklarning ijtimoiy-iqtisodiy rivojlantirilishi»"
+  },
+  {
+   "id": 857,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari. 5 ta fikrli shaklga keltirildi; chalg‘ituvchilar 18-moddadagi hujjatlardan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Viloyatni tuzish yoki tugatish masalasida Vazirlar Mahkamasi Oliy Majlisga taqdim etadigan hujjatlarga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) tegishli viloyat hokimining iltimosnomasi",
+      "2) Qonunchilik palatasi va Senat qarorlarining loyihalari",
+      "3) Vazirlar Mahkamasi tomonidan tashkil etilgan komissiya xulosasi",
+      "4) xalq deputatlari viloyat Kengashining shu masalaga doir qarori",
+      "5) viloyatni tuzish yoki tugatish bilan bog‘liq xarajatlarni moliyalashtirish manbalari"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: Vazirlar Mahkamasi «…asoslantirilgan taklif; … Qonunchilik palatasining va Senatining qarorlari loyihalari; … Vazirlar Mahkamasi tomonidan tashkil etilgan komissiya xulosasi», kartografik chizma va moliyalashtirish manbalarini taqdim etadi (2, 3, 5 to‘g‘ri). 1 va 4 xato: hokim iltimosnomasi va viloyat Kengashining qarori shahar va tumanlarni tuzishda talab qilinadi (18-modda); viloyat masalasida tashabbus Vazirlar Mahkamasi taklifidan boshlanadi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 16-modda: «…asoslantirilgan taklif; O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining va Senatining qarorlari loyihalari; O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tashkil etilgan komissiya xulosasi; … xarajatlarni moliyalashtirish manbalari»"
+  },
+  {
+   "id": 879,
+   "action": "rewrite",
+   "reason": "Viloyatni tuzish tartibi 1321 matching va 857 savollarida takrorlangan, stemda manba yo‘q. 30-moddadagi viloyat ma'muriy markazini ko‘chirish tartibiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Viloyatning ma'muriy markazini boshqa shaharga ko‘chirish qaysi organ tomonidan va qanday asosda amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Xalq deputatlari viloyat Kengashi tomonidan, tumanlar hokimlarining iltimosnomalari asosida",
+      "Oliy Majlis roziligi bilan Vazirlar Mahkamasi tomonidan, viloyat hokimi iltimosnomasi asosida",
+      "Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis tomonidan, viloyat hokimi iltimosnomasi asosida",
+      "Vazirlar Mahkamasi tomonidan, xalq deputatlari viloyat Kengashining qarori asosida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "30-modda: viloyatlarning ma'muriy markazlarini belgilash va ko‘chirish «Vazirlar Mahkamasining taklifiga ko‘ra … Oliy Majlisi tomonidan tegishli viloyatlar hokimlarining iltimosnomalari asosida amalga oshiriladi». Viloyat Kengashi tuman ma'muriy markazini belgilaydi (31-modda), viloyat markazini emas. Vazirlar Mahkamasi bu masalada iltimosnomani ko‘rib chiqadi va taklif kiritadi, lekin o‘zi hal qilmaydi. Viloyat Kengashining qarori faqat iltimosnomaga ilova qilinadigan hujjat.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 30-modda: «Viloyatlarning ma'muriy markazlarini belgilash va ko‘chirish O‘zbekiston Respublikasi Vazirlar Mahkamasining taklifiga ko‘ra O‘zbekiston Respublikasi Oliy Majlisi tomonidan tegishli viloyatlar hokimlarining iltimosnomalari asosida amalga oshiriladi»"
+  },
+  {
+   "id": 1234,
+   "action": "rewrite",
+   "reason": "Shaharcha aholi soni mezoni 747 matching savolida takrorlangan, stemda manba yo‘q. 39-moddadagi Qoraqalpog‘istonda ovulni shaharcha toifasiga kiritish tartibi bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 39-moddasi) Qoraqalpog‘iston Respublikasi Qo‘ng‘irot tumani hokimining “Oqtepa” ovulini shaharchalar toifasiga kiritish haqidagi iltimosnomasi Vazirlar Kengashiga kelib tushdi va ma'qullandi. Bu masalada yakuniy qarorni qaysi organ qabul qiladi va Vazirlar Kengashi tegishli taklifni qancha muddatda tayyorlaydi?",
+    "payload": {
+     "options": [
+      "Oliy Majlis palatalari; taklif o‘ttiz kun ichida tayyorlanadi",
+      "xalq deputatlari tuman Kengashi; taklif o‘n kun ichida tayyorlanadi",
+      "Jo‘qorg‘i Kenges; taklif o‘ttiz kun ichida tayyorlanadi",
+      "Jo‘qorg‘i Kenges; taklif o‘n kun ichida tayyorlanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "39-modda: bu masala «Vazirlar Kengashining taklifiga ko‘ra … Jo‘qorg‘i Kengesi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi»; iltimosnoma ma'qullansa, Vazirlar Kengashi taklifni «o‘n kun ichida tayyorlaydi» va Jo‘qorg‘i Kengesga kiritadi. O‘ttiz kun — Vazirlar Kengashining iltimosnomani ko‘rib chiqish muddati, taklif tayyorlash muddati emas. Oliy Majlis palatalari bu masalada ishtirok etmaydi. Tuman Kengashi faqat iltimosnomaga ilova qilinadigan qarorni qabul qiladi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 39-modda: «…Vazirlar Kengashining taklifiga ko‘ra Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi … taklifni o‘n kun ichida tayyorlaydi»"
+  },
+  {
+   "id": 1272,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q. Manba qo‘shildi, variantlar bir xil qisqa shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonundagi ta'rifga ko‘ra respublika bo‘ysunuvidagi shaharlar qaysi hujjatlar bilan aniqlanishi mumkin bo‘lgan aholi punktlaridir?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasining qarorlari",
+      "Prezidentning farmonlari",
+      "viloyat Kengashlarining qarorlari",
+      "Oliy Majlis palatalarining qarorlari"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: «respublika bo‘ysunuvidagi shaharlar — O‘zbekiston Respublikasi Oliy Majlisi palatalarining qarorlari bilan aniqlanishi mumkin bo‘lgan, strategik ahamiyatga … ega … aholi punktlari». Vazirlar Mahkamasi bu masalada faqat taklif kiritadi (33-modda). Prezident farmonlari ta'rifda ko‘rsatilmagan. Viloyat Kengashlari qishloq va ovullarni shaharcha toifasiga kiritadi (38-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 3-modda: «respublika bo‘ysunuvidagi shaharlar — O‘zbekiston Respublikasi Oliy Majlisi palatalarining qarorlari bilan aniqlanishi mumkin bo‘lgan … aholi punktlari»"
+  },
+  {
+   "id": 1321,
+   "action": "rewrite",
+   "reason": "O‘ng ustunda ikki variant (16 va 17-moddalar) faqat modda raqami bilan farq qilardi — javob raqamdan topilardi, Qoraqalpog‘iston qatori 19-moddaga noto‘g‘ri bog‘langan edi. Har bir qator alohida tartibga ega bo‘ladigan qilib qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16, 18, 19, 20, 21-moddalari) Ma'muriy-hududiy birlikni tuzish masalasini hal qiluvchi organ va tartibni moslashtiring.",
+    "payload": {
+     "left": [
+      "Viloyatni tuzish",
+      "Viloyat tumanini tuzish",
+      "Qoraqalpog‘iston Respublikasida tuman tuzish",
+      "Viloyatda shaharcha, qishloq yoki ovul tuzish",
+      "Qoraqalpog‘iston Respublikasida shaharcha, qishloq yoki ovul tuzish"
+     ],
+     "right": [
+      "Tuman hokimi iltimosnomasi asosida, Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges",
+      "Faqat Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis",
+      "Vazirlar Kengashi taklifiga ko‘ra, Oliy Majlis roziligi bilan Jo‘qorg‘i Kenges",
+      "Tuman hokimi iltimosnomasi asosida xalq deputatlari viloyat Kengashi",
+      "Viloyat hokimi iltimosnomasi asosida, Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      4,
+      2,
+      3,
+      0
+     ]
+    },
+    "explanation": "16-modda: viloyatlar «Vazirlar Mahkamasining taklifiga ko‘ra … Oliy Majlisi tomonidan» tuziladi. 18-modda: viloyat tumanlari — xuddi shunday, lekin «tegishli viloyatlar hokimlarining iltimosnomalari asosida». 19-modda: Qoraqalpog‘istonda tumanlar Vazirlar Kengashi taklifiga ko‘ra «Oliy Majlisining roziligi bilan … Jo‘qorg‘i Kengesi tomonidan» tuziladi. 20-modda: shaharcha, qishloq va ovullar tuman hokimi iltimosnomasi asosida viloyat Kengashi tomonidan tuziladi. 21-modda: Qoraqalpog‘istonda ular Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges tomonidan tuman hokimi iltimosnomasi asosida tuziladi — Oliy Majlis roziligi talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16, 18, 19, 20, 21-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 19-modda: «…Vazirlar Kengashining taklifiga ko‘ra O‘zbekiston Respublikasi Oliy Majlisining roziligi bilan Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan amalga oshiriladi»; 20-modda: «…tegishli tumanlar hokimlarining iltimosnomalari asosida xalq deputatlari viloyat Kengashi tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 1383,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, to‘g‘ri variant savol matnidagi “viloyat” va “tuman” so‘zlari orqali taxmin qilinardi. Ilova hujjati va vakolatli organni birga so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Buxoro viloyati Jondor tumani hokimi tumanning ma'muriy markazini boshqa aholi punktiga ko‘chirish haqidagi iltimosnomani tayyorlamoqda. Iltimosnomaga qaysi organning hujjati ilova qilinadi va masalani qaysi organ hal qiladi?",
+    "payload": {
+     "options": [
+      "tuman xalq deputatlari Kengashining qarori; masalani xalq deputatlari viloyat Kengashi hal qiladi",
+      "viloyat xalq deputatlari Kengashining qarori; masalani Oliy Majlis hal qiladi",
+      "tuman xalq deputatlari Kengashining qarori; masalani Vazirlar Mahkamasi hal qiladi",
+      "Vazirlar Mahkamasi komissiyasining xulosasi; masalani xalq deputatlari viloyat Kengashi hal qiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "31-modda: viloyat tumanlarining ma'muriy markazlarini belgilash va ko‘chirish «xalq deputatlari viloyat Kengashi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi»; tuman hokimi «tegishli tuman xalq deputatlari Kengashining … qarori»ni va o‘zi tashkil etgan komissiya xulosasini taqdim etadi. Viloyat Kengashining qarori va Oliy Majlis — viloyat ma'muriy markazini ko‘chirish tartibi (30-modda). Vazirlar Mahkamasi tuman markazi masalasini hal qilmaydi. Komissiya xulosasini Vazirlar Mahkamasi emas, tuman hokimi tashkil etgan komissiya beradi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 31-modda: «Viloyat tumanlarining ma'muriy markazlarini belgilash va ko‘chirish xalq deputatlari viloyat Kengashi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi … tegishli tuman xalq deputatlari Kengashining … qarori; tuman hokimi tomonidan tashkil etilgan komissiya xulosasi»"
+  },
+  {
+   "id": 1455,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari; xato fikr (qaror qabul qilish) juda oson edi. Boshqa organlarning vakolatlari bilan almashtirilgan fikrlar bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligining ma'muriy-hududiy tuzilish sohasidagi vakolatlariga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) ma'muriy-hududiy tuzilish masalalari bo‘yicha iltimosnomalarning davlat ekspertizasidan o‘tkazilishini ta'minlash",
+      "2) Vazirlar Mahkamasining topshirig‘iga ko‘ra chegaralar nuqtalari koordinatalarining katalogini tuzish",
+      "3) ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiya tashkil etish",
+      "4) nashr qilinadigan xaritalarda chegaralarning to‘g‘ri aks ettirilishi ustidan nazoratni amalga oshirish",
+      "5) Ma'muriy-hududiy birliklarning davlat reyestrini yuritish"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: agentlik «…chegaralar nuqtalari koordinatalarining katalogini tuzadi», «nashr qilinadigan (tarqatiladigan) xaritalarda … chegaralarining to‘g‘ri aks ettirilishi ustidan nazoratni amalga oshiradi», davlat reyestrini «…yuritadi» (2, 4, 5 to‘g‘ri). 1 xato: iltimosnomalarning davlat ekspertizasidan o‘tkazilishini hokimlar ta'minlaydi (10-modda). 3 xato: komissiyani Vazirlar Mahkamasi, Vazirlar Kengashi va hokimlar tashkil etadi (7, 9, 10-moddalar).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 11-modda: «…chegaralar nuqtalari koordinatalarining katalogini tuzadi; … nashr qilinadigan (tarqatiladigan) xaritalarda ma'muriy-hududiy birliklar chegaralarining to‘g‘ri aks ettirilishi ustidan nazoratni amalga oshiradi; Ma'muriy-hududiy birliklarning davlat reyestrini … yuritadi»"
+  },
+  {
+   "id": 1489,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, fikrlar guruhlab berilgan. Alohida fikrlarga ajratilib, 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunga ko‘ra quyidagilardan qaysilari O‘zbekiston Respublikasining ma'muriy-hududiy birliklari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) ovullar",
+      "2) fuqarolar yig‘inlari (mahallalar)",
+      "3) Qoraqalpog‘iston Respublikasi",
+      "4) erkin iqtisodiy zonalar",
+      "5) shaharchalar"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasining ma'muriy-hududiy birliklari — viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar, shuningdek Qoraqalpog‘iston Respublikasi» (1, 3, 5 to‘g‘ri). 2 xato: fuqarolar yig‘inlari (mahallalar) alohida birlik emas — shaharcha, qishloq va ovullar ulardan iborat bo‘ladi. 4 xato: erkin iqtisodiy zonalar maxsus iqtisodiy rejimli hudud bo‘lib, ma'muriy-hududiy birliklar ro‘yxatida yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 3-modda: «O‘zbekiston Respublikasining ma'muriy-hududiy birliklari — viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar, shuningdek Qoraqalpog‘iston Respublikasi»"
+  },
+  {
+   "id": 1529,
+   "action": "rewrite",
+   "reason": "Shaharchani tuzuvchi organ 1321 matching savolida takrorlangan, stemda manba yo‘q. 20-moddadagi iltimosnomaga ilova qilinadigan hujjatga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Viloyat tarkibidagi tumanda yangi shaharcha tuzish uchun tuman hokimi xalq deputatlari viloyat Kengashiga taqdim etadigan hujjatlar qatorida qaysi organning shu masalaga doir qarori bo‘lishi kerak?",
+    "payload": {
+     "options": [
+      "viloyat xalq deputatlari Kengashining",
+      "tuman xalq deputatlari Kengashining",
+      "Vazirlar Mahkamasining",
+      "shu hududdagi fuqarolar yig‘inining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: tuman hokimi iltimosnoma bilan birga «tegishli tuman xalq deputatlari Kengashining shaharcha, qishloq yoki ovulni tuzish yoki tugatish masalasiga doir qarori»ni taqdim etadi. Viloyat Kengashining qarori shahar va tumanlarni tuzishda viloyat hokimi iltimosnomasiga ilova qilinadi (18-modda); shaharcha masalasida esa viloyat Kengashining o‘zi qaror qabul qiluvchi organ. Vazirlar Mahkamasi bu masalada ishtirok etmaydi. Fuqarolar yig‘inining qarori hujjatlar ro‘yxatida nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 20-modda: «…tegishli tuman xalq deputatlari Kengashining shaharcha, qishloq yoki ovulni tuzish yoki tugatish masalasiga doir qarori; tuman hokimi tomonidan tashkil etilgan komissiya xulosasi»"
+  },
+  {
+   "id": 1773,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; to‘g‘ri variant boshqalaridan ancha uzun edi (“Faqat …” chalg‘ituvchilari). Bo‘sh joyni to‘ldirish shakliga o‘tkazildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) Ma'muriy-hududiy tuzilish sohasidagi ishlarni moliyalashtirish O‘zbekiston Respublikasining ___ va qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan amalga oshiriladi.",
+    "payload": {
+     "options": [
+      "mahalliy budjetlari mablag‘lari",
+      "Kadastr agentligining jamg‘armasi",
+      "Davlat budjeti mablag‘lari",
+      "Tiklanish va taraqqiyot jamg‘armasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "40-modda: «Ma'muriy-hududiy tuzilish sohasidagi ishlarni moliyalashtirish O‘zbekiston Respublikasining Davlat budjeti mablag‘lari va qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan amalga oshiriladi». Mahalliy budjetlar, Kadastr agentligi jamg‘armasi va Tiklanish va taraqqiyot jamg‘armasi bu moddada manba sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 40-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4973063 40-modda: «Ma'muriy-hududiy tuzilish sohasidagi ishlarni moliyalashtirish O‘zbekiston Respublikasining Davlat budjeti mablag‘lari va qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan amalga oshiriladi»"
+  },
+  {
+   "id": 1902,
+   "action": "rewrite",
+   "reason": "Shahardagi tuman aholi soni mezoni 747 matching savolida takrorlangan, stemda manba yo‘q. 13-moddadagi komissiyalarning asosiy vazifalariga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiyalarning asosiy vazifalariga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) takliflar va iltimosnomalarni davlat ekspertizasidan o‘tkazish",
+      "2) ma'muriy-hududiy tuzilish masalalari bo‘yicha yakuniy qaror qabul qilish",
+      "3) masalalarni hal qilishda xizmat mavqeyini suiiste'mol qilish holatlarining oldini olish",
+      "4) masalalarni ko‘rib chiqishda asossiz qarorlar qabul qilinishiga yo‘l qo‘ymaslik",
+      "5) birliklar chegaralarini joyida marza belgilari bilan belgilash bo‘yicha geodeziya ishlarini bajarish"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda komissiyalar vazifalari qatorida takliflar va iltimosnomalarni «davlat ekspertizasidan o‘tkazish», «xizmat mavqeyini suiiste'mol qilish va boshqa huquqbuzarliklar holatlarining oldini olish» va «asossiz qarorlar qabul qilinishiga yo‘l qo‘ymaslik»ni sanaydi (1, 3, 4 to‘g‘ri). 2 xato: komissiya faqat xulosa tayyorlaydi, qarorni vakolatli davlat organi qabul qiladi (14-modda). 5 xato: marza belgilari bilan belgilash bo‘yicha ishlarni Kadastr agentligi bajaradi (11-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 13-modda: «…takliflar va iltimosnomalarni … davlat ekspertizasidan o‘tkazish; … xizmat mavqeyini suiiste'mol qilish va boshqa huquqbuzarliklar holatlarining oldini olish; … asossiz qarorlar qabul qilinishiga yo‘l qo‘ymaslik»"
+  },
+  {
+   "id": 2107,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; chalg‘ituvchilar qo‘shni moddalardagi tartiblarga moslab qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Qoraqalpog‘iston Respublikasining chegaralari qanday tartibda o‘zgartirilishi mumkin?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasining taklifiga ko‘ra, Oliy Majlis palatalarining qarorlari bilan",
+      "faqat uning roziligi bilan, Jo‘qorg‘i Kenges qarori asosida Oliy Majlis tomonidan",
+      "Oliy Majlisning roziligi bilan Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan",
+      "Vazirlar Kengashi taklifiga ko‘ra Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: «Qoraqalpog‘iston Respublikasining chegaralari faqat uning roziligi bilan Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesining qarori asosida O‘zbekiston Respublikasi Oliy Majlisi tomonidan o‘zgartirilishi mumkin». Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis — viloyatlar va Toshkent shahri chegaralarini o‘zgartirish tartibi (23-modda). Oliy Majlis roziligi bilan Jo‘qorg‘i Kenges — Qoraqalpog‘istonda tuman tuzish va poytaxtni ko‘chirish tartibi (19, 29-moddalar). Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges — Qoraqalpog‘iston ichidagi tumanlar chegaralari uchun (26-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 22-modda: «Qoraqalpog‘iston Respublikasining chegaralari faqat uning roziligi bilan Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesining qarori asosida O‘zbekiston Respublikasi Oliy Majlisi tomonidan o‘zgartirilishi mumkin»"
+  },
+  {
+   "id": 2110,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari. 5 ta fikrli shaklga keltirildi; chalg‘ituvchilar boshqa organlar vakolatlaridan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Vazirlar Mahkamasining ma'muriy-hududiy tuzilish sohasidagi vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ma'muriy-hududiy tuzilish masalalariga doir takliflar tayyorlaydi",
+      "2) shu masalalarga doir takliflarni Oliy Majlisga ko‘rib chiqish uchun kiritadi",
+      "3) Ma'muriy-hududiy birliklarning davlat reyestrini yuritadi",
+      "4) viloyatlar va Toshkent shahar hokimlarining iltimosnomalarini ko‘rib chiqadi",
+      "5) Jo‘qorg‘i Kengesning takliflarini Oliy Majlis bilan kelishadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: Vazirlar Mahkamasi «…takliflar tayyorlaydi; … takliflarni … Oliy Majlisiga ko‘rib chiqish uchun kiritadi; viloyatlar va Toshkent shahar hokimlarining … iltimosnomalarini ko‘rib chiqadi; … komissiya tashkil etadi» (1, 2, 4 to‘g‘ri). 3 xato: davlat reyestrini Kadastr agentligi yuritadi (11, 15-moddalar). 5 xato: Jo‘qorg‘i Kenges takliflarini Oliy Majlis palatalari kelishadi (6-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 7-modda: «…takliflar tayyorlaydi; … takliflarni O‘zbekiston Respublikasi Oliy Majlisiga ko‘rib chiqish uchun kiritadi; viloyatlar va Toshkent shahar hokimlarining … iltimosnomalarini ko‘rib chiqadi; … komissiya tashkil etadi»"
+  },
+  {
+   "id": 2124,
+   "action": "rewrite",
+   "reason": "Variantlarda harf belgilari, 4 ta fikr. Standart 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40¹-moddasi) Ma'muriy-hududiy tuzilish masalalari hal etilayotganda saylov okruglariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) birlik tashkil etilganda uning hududidagi saylov okruglarini tegishli birlik tarkibiga o‘tkazish masalasi ko‘rib chiqiladi",
+      "2) birlik tugatilganda saylov okruglarini o‘tkazish masalasi ko‘rib chiqilmaydi",
+      "3) birlikning chegaralari o‘zgartirilganda ham saylov okruglarini o‘tkazish masalasi ko‘rib chiqiladi",
+      "4) saylov okruglari masalasi takliflar Oliy Majlis palatalariga kiritilgunga qadar ko‘rib chiqiladi",
+      "5) saylov okruglari masalasi palatalar birlikni tashkil etish haqida qaror qabul qilganidan keyin ko‘rib chiqiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "40¹-modda: «Ma'muriy-hududiy birlik tashkil etilgan, tugatilgan yoki uning chegaralari o‘zgartirilgan taqdirda … saylov okruglarini … o‘tkazish to‘g‘risidagi masala ko‘rib chiqiladi»; bu masala takliflar «Oliy Majlisining palatalari ko‘rib chiqishi uchun kiritilguniga qadar» ko‘rib chiqiladi (1, 3, 4 to‘g‘ri). 2 xato: birlik tugatilganda ham masala ko‘rib chiqiladi. 5 xato: masala palatalar qaroridan keyin emas, takliflar kiritilgunga qadar hal etiladi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 40¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 40¹-modda: «Ma'muriy-hududiy birlik tashkil etilgan, tugatilgan yoki uning chegaralari o‘zgartirilgan taqdirda … saylov okruglarini … o‘tkazish to‘g‘risidagi masala ko‘rib chiqiladi … palatalari ko‘rib chiqishi uchun kiritilguniga qadar … ko‘rib chiqiladi»"
+  },
+  {
+   "id": 2306,
+   "action": "rewrite",
+   "reason": "Nazariy ta'rif savoli, stemda manba yo‘q, javobni so‘z ma'nosidan topish oson edi. 3-moddadagi “tumanlar” ta'rifi bo‘yicha bo‘sh joyni to‘ldirish shakliga o‘tkazildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tumanlar — viloyatlar, Qoraqalpog‘iston Respublikasi tarkibidagi, qoida tariqasida, ___ iborat bo‘lgan ma'muriy-hududiy birliklar.",
+    "payload": {
+     "options": [
+      "faqat fuqarolar yig‘inlaridan (mahallalardan)",
+      "viloyat bo‘ysunuvidagi shaharlar va tumanlardan",
+      "shaharlar, shaharchalar, qishloqlar va ovullardan",
+      "shaharlardagi tumanlar va shaharchalardan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «tumanlar — viloyatlar, Qoraqalpog‘iston Respublikasi tarkibidagi, qoida tariqasida, shaharlar, shaharchalar, qishloqlar va ovullardan iborat bo‘lgan ma'muriy hududiy birliklar». Fuqarolar yig‘inlaridan iborat bo‘lish — shaharlardagi tumanlar, shaharchalar, qishloqlar va ovullarning belgisi. Tuman tarkibida viloyat bo‘ysunuvidagi shaharlar va shaharlardagi tumanlar bo‘lmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4973063 3-modda: «tumanlar — viloyatlar, Qoraqalpog‘iston Respublikasi tarkibidagi, qoida tariqasida, shaharlar, shaharchalar, qishloqlar va ovullardan iborat bo‘lgan ma'muriy hududiy birliklar»"
+  },
+  {
+   "id": 2324,
+   "action": "rewrite",
+   "reason": "Toshkent shahri tarkibi 2692 savolida ham so‘ralgan (takror), stemda manba yo‘q. 8-moddadagi Jo‘qorg‘i Kenges vakolatiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi Qoraqalpog‘iston Respublikasining ma'muriy-hududiy tuzilishi masalalariga doir takliflarni qaysi organga ko‘rib chiqish uchun kiritadi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasiga",
+      "O‘zbekiston Respublikasi Oliy Majlisiga",
+      "O‘zbekiston Respublikasi Prezidentiga",
+      "Qoraqalpog‘iston Respublikasi Vazirlar Kengashiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: Jo‘qorg‘i Kenges «Qoraqalpog‘iston Respublikasining ma'muriy-hududiy tuzilishi masalalariga doir takliflarni O‘zbekiston Respublikasi Oliy Majlisiga ko‘rib chiqish uchun kiritadi». Oliy Majlis palatalari bu takliflarni kelishadi (6-modda). Vazirlar Mahkamasi va Prezident bu bosqichda ishtirok etmaydi. Vazirlar Kengashi aksincha o‘z takliflarini Jo‘qorg‘i Kengesga kiritadi (9-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4973063 8-modda: «Qoraqalpog‘iston Respublikasining ma'muriy-hududiy tuzilishi masalalariga doir takliflarni O‘zbekiston Respublikasi Oliy Majlisiga ko‘rib chiqish uchun kiritadi»"
+  },
+  {
+   "id": 2336,
+   "action": "rewrite",
+   "reason": "Qonunning kuchga kirishi haqidagi formal savol (47-modda), imtihon ahamiyati past. 12-moddadagi komissiyalar faoliyati tartibini tasdiqlovchi organga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiyalarning ishlash va ularning faoliyatini tugatish tartibi ___ tomonidan tasdiqlanadi.",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+      "komissiyani tashkil etgan hokim",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-modda: «Komissiyalarning ishlash va ularning faoliyatini tugatish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tasdiqlanadi». Hokimlar o‘z komissiyalarini tashkil etadi (10-modda), lekin ishlash tartibini tasdiqlamaydi. Adliya vazirligi rahbari faqat Vazirlar Mahkamasi komissiyasi tarkibiga kiradi. Senat bu tartibni tasdiqlash vakolatiga ega emas.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 12-modda: «Komissiyalarning ishlash va ularning faoliyatini tugatish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tasdiqlanadi»"
+  },
+  {
+   "id": 2402,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q. Manba qo‘shildi, chalg‘ituvchilar Qonundagi boshqa muddatlarga moslandi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Ma'muriy-hududiy tuzilish masalalari bo‘yicha takliflar yoki iltimosnomalar taqdim etgan davlat organlari vakolatli organ ijobiy qaror qabul qilganidan keyin ___ ichida tegishli hujjatlarni davlat reyestriga kiritish uchun Kadastr agentligiga kiritishi shart.",
+    "payload": {
+     "options": [
+      "besh ish kuni",
+      "o‘ttiz kun",
+      "o‘n ish kuni",
+      "bir oy"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: davlat organlari ijobiy qaror qabul qilinganidan keyin «o‘n ish kuni ichida» hujjatlarni Kadastr agentligiga kiritishi shart. O‘ttiz kun — Vazirlar Mahkamasi va viloyat Kengashining iltimosnomani ko‘rib chiqish muddati (18, 20-moddalar). Bir oy — komissiyaning taklif yoki iltimosnomani ko‘rib chiqish muddati (14-modda). Besh ish kuni Qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 15-modda: «…ijobiy qaror qabul qilinganidan keyin o‘n ish kuni ichida tegishli hujjatlarni … davlat reyestriga kiritish uchun … Kadastr agentligiga kiritishi shart»"
+  },
+  {
+   "id": 2524,
+   "action": "rewrite",
+   "reason": "“case” kontekstida 14-modda iqtiboslari javobga yaqinlashtirardi, stemda manba yo‘q. Muddatni hisoblashni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Samarqand viloyati hokimi tomonidan tashkil etilgan komissiyaga tuman chegaralarini o‘zgartirish haqidagi iltimosnoma 2026-yil 2-martda kelib tushdi. Masala murakkab bo‘lgani uchun xulosa tayyorlash muddatini uzaytirish zarurati tug‘ildi. Muddatni kim uzaytiradi va xulosa eng kechi bilan qachongacha tayyorlanishi mumkin?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi; 2026-yil 2-iyungacha",
+      "viloyat hokimi; 2026-yil 2-iyungacha",
+      "komissiya raisi; 2026-yil 2-maygacha",
+      "viloyat hokimi; 2026-yil 2-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "14-modda: komissiya iltimosnomani «bir oy ichida ko‘rib chiqadi»; «Alohida hollarda xulosani tayyorlash muddati komissiyani tashkil etgan davlat organlarining qarori bilan bir oydan ko‘p bo‘lmagan muddatga uzaytirilishi mumkin». Komissiyani viloyat hokimi tashkil etgan, shuning uchun muddatni u uzaytiradi; 2-aprelgacha bo‘lgan asosiy muddat ko‘pi bilan bir oyga — 2-maygacha uzayadi. Vazirlar Mahkamasi bu komissiyani tashkil etmagan; komissiya raisiga uzaytirish vakolati berilmagan. 2-iyun ikki oylik uzaytirishni bildiradi, bu Qonundan oshib ketadi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 14-modda: «…bir oy ichida ko‘rib chiqadi … Alohida hollarda xulosani tayyorlash muddati komissiyani tashkil etgan davlat organlarining qarori bilan bir oydan ko‘p bo‘lmagan muddatga uzaytirilishi mumkin»"
+  },
+  {
+   "id": 2549,
+   "action": "rewrite",
+   "reason": "O‘ng ustundagi ikki variant (34 va 36-moddalar) mazmunan bir xil bo‘lib, faqat modda raqami bilan farqlanardi; stemda manba yo‘q. Har bir qatorga alohida tartib mos keladigan qilib qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33, 34, 35, 37, 38-moddalari) Aholi punktini yuqori toifaga kiritish masalasini hal qiluvchi organ va tartibni moslashtiring.",
+    "payload": {
+     "left": [
+      "Shaharni respublika bo‘ysunuvidagi shaharlar toifasiga kiritish",
+      "Shaharni viloyat bo‘ysunuvidagi shaharlar toifasiga kiritish",
+      "Qoraqalpog‘istonda tuman bo‘ysunuvidagi shaharni Qoraqalpog‘iston Respublikasi bo‘ysunuvidagi shaharlar toifasiga kiritish",
+      "Viloyatda qishloq yoki ovulni shaharchalar toifasiga kiritish",
+      "Qoraqalpog‘istonda shaharchani tuman bo‘ysunuvidagi shaharlar toifasiga kiritish"
+     ],
+     "right": [
+      "Tuman hokimi iltimosnomasi asosida xalq deputatlari viloyat Kengashi",
+      "Faqat Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges",
+      "Viloyat hokimi iltimosnomasi asosida, Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis",
+      "Faqat Vazirlar Mahkamasi taklifiga ko‘ra Oliy Majlis",
+      "Tuman hokimi iltimosnomasi asosida, Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      2,
+      1,
+      0,
+      4
+     ]
+    },
+    "explanation": "33-modda: shaharni respublika bo‘ysunuviga kiritish «Vazirlar Mahkamasining taklifiga ko‘ra … Oliy Majlisi tomonidan» — hokim iltimosnomasi nazarda tutilmagan. 34-modda: viloyat bo‘ysunuviga kiritish — xuddi shunday, lekin «tegishli viloyatlar hokimlarining iltimosnomalari asosida». 35-modda: Qoraqalpog‘iston bo‘ysunuviga kiritish Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges tomonidan, hokim iltimosnomasisiz. 37-modda: Qoraqalpog‘istonda shaharchani tuman bo‘ysunuvidagi shaharga aylantirish tuman hokimi iltimosnomasi asosida, Vazirlar Kengashi taklifiga ko‘ra Jo‘qorg‘i Kenges tomonidan. 38-modda: qishloq va ovullarni shaharcha toifasiga viloyat Kengashi tuman hokimi iltimosnomasi asosida kiritadi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 33, 34, 35, 37, 38-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 35-modda: «…Qoraqalpog‘iston Respublikasi bo‘ysunuvidagi shaharlar toifasiga kiritish Qoraqalpog‘iston Respublikasi Vazirlar Kengashining taklifiga ko‘ra Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan amalga oshiriladi»; 37-modda: «…Vazirlar Kengashining taklifiga ko‘ra … Jo‘qorg‘i Kengesi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi»"
+  },
+  {
+   "id": 2612,
+   "action": "rewrite",
+   "reason": "To‘g‘ri javob “1, 2, 3, 4” — barcha fikrlar to‘g‘ri bo‘lgan variant (standartga zid), stemda manba yo‘q. Ikkita xato fikr qo‘shilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Viloyat va tuman hokimlarining ma'muriy-hududiy tuzilish sohasidagi vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ma'muriy-hududiy tuzilish masalalariga doir qarorlar qabul qiladi",
+      "2) ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiyalar tashkil etadi",
+      "3) iltimosnomalarning davlat ekspertizasidan o‘tkazilishini ta'minlaydi",
+      "4) Ma'muriy-hududiy birliklarning davlat reyestrini yuritadi",
+      "5) birliklarning chegaralovchi marza belgilari o‘rnatilishini ta'minlaydi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-moddaning ikkinchi qismiga ko‘ra hokimlar «iltimosnomalar kiritadi; … komissiyalar tashkil etadi; … iltimosnomalarning davlat ekspertizasidan o‘tkazilishini ta'minlaydi; … chegaralovchi marza belgilari o‘rnatilishini ta'minlaydi» (2, 3, 5 to‘g‘ri). 1 xato: qarorlarni hokimlar emas, xalq deputatlari Kengashlari qabul qiladi (shu moddaning birinchi qismi). 4 xato: davlat reyestrini Kadastr agentligi yuritadi (11, 15-moddalar).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 10-modda: «…hokimlari o‘z vakolatlari doirasida: … iltimosnomalar kiritadi; … komissiyalar tashkil etadi; … davlat ekspertizasidan o‘tkazilishini ta'minlaydi; … chegaralovchi marza belgilari o‘rnatilishini ta'minlaydi»"
+  },
+  {
+   "id": 2625,
+   "action": "rewrite",
+   "reason": "“case” turidagi kontekst javobsiz faqat qo‘shimcha ma'lumot berardi, to‘g‘ri variant eng uzun edi. Raqamlangan fikrlar shakliga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Vazirlar Mahkamasi tomonidan tashkil etiladigan ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiya tarkibiga quyidagi organlardan qaysilarining rahbarlari kiritilishi qonunda belgilangan?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Adliya vazirligi",
+      "2) O‘zbekiston Respublikasi Bosh prokuraturasi",
+      "3) O‘zbekiston Respublikasi Milliy statistika qo‘mitasi",
+      "4) Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligi",
+      "5) O‘zbekiston Respublikasi Hisob palatasi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: komissiya tarkibiga «Adliya vazirligi, … Iqtisodiyot va moliya vazirligi, … Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligi, … Milliy statistika qo‘mitasi rahbarlari kiritiladi» (1, 3, 4 to‘g‘ri). 2 va 5 xato: Bosh prokuratura va Hisob palatasi bu ro‘yxatda yo‘q; masala mazmuniga qarab boshqa davlat organlari mansabdor shaxslari kiritilishi mumkin, lekin bu majburiy tarkib emas.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 12-modda: «…komissiya tarkibiga O‘zbekiston Respublikasi Adliya vazirligi, O‘zbekiston Respublikasi Iqtisodiyot va moliya vazirligi, … Kadastr agentligi, O‘zbekiston Respublikasi Milliy statistika qo‘mitasi rahbarlari kiritiladi»"
+  },
+  {
+   "id": 2692,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 5-moddaning boshqa qismlari (Toshkent shahri, shahardagi tumanlar) ham qamrab olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Viloyatlar va Toshkent shahrining tarkibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) viloyatlar tumanlardan, shuningdek viloyat va tuman bo‘ysunuvidagi shaharlardan iborat",
+      "2) viloyat tarkibiga shaharchalar, qishloqlar va ovullar ham kiradi",
+      "3) viloyat bo‘ysunuvidagi shaharlar doirasida tumanlar tashkil qilinishi mumkin emas",
+      "4) viloyatlarning ma'muriy-hududiy chegaralari doirasida respublika bo‘ysunuvidagi shaharlar bo‘lishi mumkin",
+      "5) Toshkent shahri tumanlar va shaharchalardan iborat"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: «Viloyatlar tumanlardan, shuningdek viloyat va tuman bo‘ysunuvidagi shaharlardan, shaharchalar, qishloqlar hamda ovullardan iborat. Viloyat bo‘ysunuvidagi shaharlar doirasida ham tumanlar tashkil qilinishi mumkin. Viloyatlarning … chegaralari doirasida respublika bo‘ysunuvidagi shaharlar bo‘lishi mumkin. Toshkent shahri tumanlardan iborat» (1, 2, 4 to‘g‘ri). 3 xato: viloyat bo‘ysunuvidagi shaharlar doirasida tumanlar tashkil qilinishi mumkin. 5 xato: Toshkent shahri faqat tumanlardan iborat.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 5-modda: «Viloyatlar tumanlardan, shuningdek viloyat va tuman bo‘ysunuvidagi shaharlardan, shaharchalar, qishloqlar hamda ovullardan iborat. Viloyat bo‘ysunuvidagi shaharlar doirasida ham tumanlar tashkil qilinishi mumkin. … Toshkent shahri tumanlardan iborat»"
+  },
+  {
+   "id": 2805,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, oddiy muddat savoli. Muddat va vakolatli organni birga so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Toshkent shahar hokimi xalq deputatlari Toshkent shahar Kengashining qarorini ilova qilib, yangi tuman tuzish haqidagi iltimosnomani Vazirlar Mahkamasiga kiritdi. Vazirlar Mahkamasi iltimosnomani u kelib tushganidan keyin qancha muddatda ko‘rib chiqib, ma'qullashi yoki rad etishi kerak va tuman tuzish to‘g‘risida yakuniy qarorni qaysi organ qabul qiladi?",
+    "payload": {
+     "options": [
+      "o‘n kun ichida; yakuniy qarorni Oliy Majlis qabul qiladi",
+      "o‘ttiz kun ichida; yakuniy qarorni Toshkent shahar Kengashi qabul qiladi",
+      "bir oy ichida; yakuniy qarorni Vazirlar Mahkamasi qabul qiladi",
+      "o‘ttiz kun ichida; yakuniy qarorni Oliy Majlis qabul qiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "18-modda: Toshkent shahar tumanlarini tuzish «Vazirlar Mahkamasining taklifiga ko‘ra … Oliy Majlisi tomonidan … Toshkent shahar hokimining iltimosnomalari asosida» amalga oshiriladi; Vazirlar Mahkamasi iltimosnomani «o‘ttiz kun ichida ko‘rib chiqadi va uni ma'qullaydi yoki rad etadi». O‘n kun — ma'qullangandan keyin taklif va qarorlar loyihalarini tayyorlash muddati. Toshkent shahar Kengashi faqat iltimosnomaga ilova qilinadigan qarorni qabul qiladi. Vazirlar Mahkamasi yakuniy qaror qabul qilmaydi, faqat taklif kiritadi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 18-modda: «…Toshkent shahri tumanlariga nisbatan esa — Toshkent shahar hokimining iltimosnomalari asosida amalga oshiriladi … iltimosnoma kelib tushganidan keyin o‘ttiz kun ichida ko‘rib chiqadi va uni ma'qullaydi yoki rad etadi»"
+  },
+  {
+   "id": 2921,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Ma'muriy-hududiy birliklarning davlat reyestri quyidagilardan qaysilari to‘g‘risidagi axborotni o‘z ichiga oladi?",
+    "payload": {
+     "statements": [
+      "1) ma'muriy-hududiy birliklarning toifalari va nomlari",
+      "2) birlik hokimining ismi-sharifi va vakolat muddati",
+      "3) obyektni ma'muriy-hududiy belgilashning tizimli kodi",
+      "4) birlik hududidagi saylov okruglarining raqamlari",
+      "5) birliklar maydoni va ularning hududida yashaydigan aholi soni"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-moddaning uchinchi qismi reyestr mazmunini sanaydi, jumladan: «ma'muriy-hududiy birliklarning toifalari va nomlari; obyektni ma'muriy-hududiy belgilashning tizimli kodi; … maydoni va ularning hududida yashaydigan aholi soni» (1, 3, 5 to‘g‘ri). 2 xato: mansabdor shaxslar haqidagi ma'lumot reyestr tarkibida yo‘q. 4 xato: saylov okruglari masalasi 40¹-moddada tartibga solinadi, reyestrda ularning raqamlari aks ettirilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4973063 15-modda: «ma'muriy-hududiy birliklarning toifalari va nomlari; obyektni ma'muriy-hududiy belgilashning tizimli kodi …; ma'muriy-hududiy birliklar maydoni va ularning hududida yashaydigan aholi soni»"
+  },
+  {
+   "id": 2990,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 5 ta fikrli shaklga keltirildi; chalg‘ituvchilar Jo‘qorg‘i Kenges vakolatlaridan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Qoraqalpog‘iston Respublikasi Vazirlar Kengashining ma'muriy-hududiy tuzilish sohasidagi vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qoraqalpog‘iston Respublikasining ma'muriy-hududiy tuzilishiga doir takliflar tayyorlaydi",
+      "2) tumanlar va shaharlar hokimlarining iltimosnomalarini ko‘rib chiqadi",
+      "3) takliflarni bevosita Oliy Majlisga ko‘rib chiqish uchun kiritadi",
+      "4) Qoraqalpog‘iston Respublikasining poytaxtini ko‘chirish to‘g‘risida qaror qabul qiladi",
+      "5) ma'muriy-hududiy tuzilish masalalari bo‘yicha komissiya tashkil etadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: Vazirlar Kengashi «…takliflar tayyorlaydi; tumanlar va shaharlar hokimlarining … iltimosnomalarini ko‘rib chiqadi; … takliflarni … Jo‘qorg‘i Kengesiga ko‘rib chiqish uchun kiritadi; … komissiya tashkil etadi» (1, 2, 5 to‘g‘ri). 3 xato: Vazirlar Kengashi takliflarni Oliy Majlisga emas, Jo‘qorg‘i Kengesga kiritadi; Oliy Majlisga Jo‘qorg‘i Kenges kiritadi (8-modda). 4 xato: poytaxt haqidagi qarorni Oliy Majlis roziligi bilan Jo‘qorg‘i Kenges qabul qiladi (29-modda).",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4973063 9-modda: «…takliflar tayyorlaydi; tumanlar va shaharlar hokimlarining … iltimosnomalarini ko‘rib chiqadi; … takliflarni Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesiga ko‘rib chiqish uchun kiritadi; … komissiya tashkil etadi»"
+  },
+  {
+   "id": 113,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; savol modda matnining birinchi gapini so‘zma-so‘z ko‘chirardi. 7-moddaning ajrimlar haqidagi qismiga o‘tkazildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 7-moddasi) Ish mazmunan hal etilmasdan qabul qilinadigan sud hujjatlari ___ shaklida chiqariladi.",
+    "payload": {
+     "options": [
+      "hal qiluv qarorlari",
+      "sud buyruqlari",
+      "qarorlar",
+      "ajrimlar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: «Ish mazmunan hal etilmasdan qabul qilinadigan sud hujjatlari ajrimlar shaklida chiqariladi». Hal qiluv qarori birinchi instansiyada ishni mazmunan ko‘rish natijasida qabul qilinadi. Qarorlar apellyatsiya, kassatsiya, taftish instansiyalari tomonidan va ma'muriy huquqbuzarlik ishlari bo‘yicha qabul qilinadi. Sud buyrug‘i bu Kodeksda sud hujjati shakli sifatida nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3527353 7-modda: «Ish mazmunan hal etilmasdan qabul qilinadigan sud hujjatlari ajrimlar shaklida chiqariladi»"
+  },
+  {
+   "id": 221,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, oddiy muddat savoli. Umumiy va qisqartirilgan muddatni farqlashni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 186-moddasi) Aziz tuman hokimining qarori bilan huquqi buzilganini 2026-yil 10-fevralda bildi. Shuningdek, davlat ijrochisining uning mol-mulkini xatlash harakati qonunga xilof ekanini 2026-yil 2-martda bildi. Aziz har bir ariza (shikoyat)ni sudga qanday muddatda berishi mumkin (har biri huquq buzilgani ma'lum bo‘lgan paytdan e'tiboran)?",
+    "payload": {
+     "options": [
+      "hokim qarori — uch oy ichida; davlat ijrochisining harakati — o‘n kun ichida",
+      "hokim qarori — olti oy ichida; davlat ijrochisining harakati — bir oy ichida",
+      "hokim qarori — olti oy ichida; davlat ijrochisining harakati — o‘n kun ichida",
+      "hokim qarori — bir yil ichida; davlat ijrochisining harakati — olti oy ichida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "186-modda: ma'muriy organ qarori ustidan ariza «…ma'lum bo‘lgan paytdan e'tiboran olti oy ichida sudga berilishi mumkin»; davlat ijrochisining qarori, harakatlari ustidan ariza esa «…o‘n kun ichida sudga berilishi mumkin». Uch oy va bir yil hokim qarori uchun belgilanmagan; bir oy va olti oy davlat ijrochisi ustidan shikoyat uchun xato. Uzrli sabab bilan o‘tkazib yuborilgan muddat sud tomonidan tiklanishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 186-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 186-modda: «…olti oy ichida sudga berilishi mumkin. Davlat ijrochisining qarorini haqiqiy emas, harakatlarini (harakatsizligini) qonunga xilof deb topish to‘g‘risidagi ariza (shikoyat) … o‘n kun ichida sudga berilishi mumkin»"
+  },
+  {
+   "id": 239,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, faqat birinchi instansiya tarkibi so‘ralgan. Birinchi va apellyatsiya instansiyalarini birga so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 17-moddasi) Malika tuman hokimligining qurilishga ruxsat berishni rad etish to‘g‘risidagi qarori ustidan tumanlararo ma'muriy sudga ariza berdi. Hal qiluv qaroridan norozi bo‘lgan hokimlik apellyatsiya shikoyati keltirdi. Ish birinchi instansiyada va apellyatsiya instansiyasida qanday tarkibda ko‘riladi?",
+    "payload": {
+     "options": [
+      "birinchi instansiyada ham, apellyatsiyada ham sudya tomonidan yakka tartibda",
+      "birinchi instansiyada — sudya yakka tartibda; apellyatsiyada — uch nafar sudya hay'atida",
+      "birinchi instansiyada — uch nafar sudya hay'atida; apellyatsiyada — besh nafar sudya hay'atida",
+      "birinchi instansiyada — sudya va ikki xalq maslahatchisi; apellyatsiyada — uch nafar sudya hay'atida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: birinchi instansiya bo‘yicha ishlar tumanlararo ma'muriy sudida «sudya tomonidan yakka tartibda», «Ishni apellyatsiya, kassatsiya va taftish tartibida ko‘rish uch nafar sudyadan iborat tarkibda hay'atda amalga oshiriladi». Apellyatsiya yakka tartibda ko‘rilmaydi. Uch nafar sudya hay'ati birinchi instansiyada faqat Oliy sudda qo‘llanadi; besh nafar sudya tarkibi nazarda tutilmagan. Xalq maslahatchilari ma'muriy sud ishlarida ishtirok etmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3527353 17-modda: «…tumanlararo ma'muriy sudida … sudya tomonidan yakka tartibda … Ishni apellyatsiya, kassatsiya va taftish tartibida ko‘rish uch nafar sudyadan iborat tarkibda hay'atda amalga oshiriladi»"
+  },
+  {
+   "id": 274,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 5 ta fikrli standart shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 2-moddasi) Quyidagilardan qaysilari ma'muriy sud ishlarini yuritish vazifalariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) ma'muriy organlar bilan munosabatlarda qonun ustuvorligini ta'minlash",
+      "2) jinoyat sodir etgan shaxslarni aniqlash va ularga jazo tayinlash",
+      "3) ommaviy huquqiy munosabatlar sohasida buzilgan yoki nizolashilayotgan huquqlarni himoya qilish",
+      "4) ma'muriy organlarning moliyaviy-xo‘jalik faoliyatini taftish qilish",
+      "5) qonunga va sudga nisbatan hurmat munosabatini shakllantirish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda vazifalar qatorida «ma'muriy organlar bilan munosabatlarda qonun ustuvorligini … ta'minlash», ommaviy huquqiy munosabatlar sohasida «buzilgan yoki nizolashilayotgan huquqlari … himoya qilish» va «qonunga va sudga nisbatan hurmat munosabatini shakllantirish»ni sanaydi (1, 3, 5 to‘g‘ri). 2 xato: jinoyat sodir etgan shaxslarni jazolash jinoyat sud ishlarini yuritish vazifasi. 4 xato: moliyaviy-xo‘jalik faoliyatini taftish qilish nazorat organlarining ishi, ma'muriy sud ishlarini yuritish vazifasi emas.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3527353 2-modda: «ma'muriy organlar bilan munosabatlarda qonun ustuvorligini … ta'minlash; … buzilgan yoki nizolashilayotgan huquqlari … himoya qilish; … qonunga va sudga nisbatan hurmat munosabatini shakllantirish»"
+  },
+  {
+   "id": 329,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q. Bo‘sh joyli shakldan oddiy savolga o‘tkazilib, variantlar bir xil grammatik shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 15-moddasi) Ma'muriy ishlarni ko‘rib chiqishda qonunchilikdagi barcha bartaraf etib bo‘lmaydigan ziddiyatlar va noaniqliklar kimning foydasiga talqin etiladi?",
+    "payload": {
+     "options": [
+      "ma'muriy organ va uning mansabdor shaxslari",
+      "fuqarolar va yuridik shaxslar",
+      "ishda ishtirok etuvchi prokuror",
+      "davlat va davlat budjeti"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «Ma'muriy ishlarni ko‘rib chiqishda qonunchilikdagi barcha bartaraf etib bo‘lmaydigan ziddiyatlar va noaniqliklar fuqarolar va yuridik shaxslarning foydasiga talqin etiladi». Ma'muriy organ ishda kuchli taraf bo‘lgani uchun noaniqlik uning foydasiga talqin qilinmaydi. Prokuror va davlat budjeti manfaatlari bu qoidada ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3527353 15-modda: «Ma'muriy ishlarni ko‘rib chiqishda qonunchilikdagi barcha bartaraf etib bo‘lmaydigan ziddiyatlar va noaniqliklar fuqarolar va yuridik shaxslarning foydasiga talqin etiladi»"
+  },
+  {
+   "id": 418,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 108-moddadagi ish yuritishni tugatish asoslari chalg‘ituvchi sifatida qo‘shilib, 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 105-moddasi) Sud quyidagi hollardan qaysilarida arizani (shikoyatni) ko‘rmasdan qoldiradi?",
+    "payload": {
+     "statements": [
+      "1) ariza (shikoyat) imzolanmagan bo‘lsa",
+      "2) arizachi birinchi sud majlisiga kelmagan va ishni o‘z ishtirokisiz ko‘rish to‘g‘risida arz qilmagan bo‘lsa",
+      "3) ish ma'muriy sudga, fuqarolik ishlari bo‘yicha sudga yoki iqtisodiy sudga taalluqli bo‘lmasa",
+      "4) arizachi bo‘lgan yuridik shaxs tugatilgan bo‘lsa",
+      "5) ariza (shikoyat) sud muomalaga layoqatsiz deb topgan shaxs tomonidan berilgan bo‘lsa"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "105-modda: sud arizani ko‘rmasdan qoldiradi, agar «ariza (shikoyat) imzolanmagan bo‘lsa», «arizachi birinchi sud majlisiga kelmagan va ishni o‘zining ishtirokisiz ko‘rilishi to‘g‘risida arz qilmagan bo‘lsa», «ariza (shikoyat) sud muomalaga layoqatsiz deb topgan shaxs tomonidan berilgan bo‘lsa» (1, 2, 5 to‘g‘ri). 3 va 4 xato: ishning sudga taalluqli emasligi va arizachi yuridik shaxsning tugatilishi ish yuritishni tugatish asoslari (108-moddaning 1 va 3-bandlari).",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 105-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 105-modda: «…ariza (shikoyat) imzolanmagan bo‘lsa …; arizachi birinchi sud majlisiga kelmagan va ishni o‘zining ishtirokisiz ko‘rilishi to‘g‘risida arz qilmagan bo‘lsa; … ariza (shikoyat) sud muomalaga layoqatsiz deb topgan shaxs tomonidan berilgan bo‘lsa»; 108-modda: «1) ish ma'muriy sudga … taalluqli bo‘lmasa; … 3) arizachi bo‘lgan yuridik shaxs tugatilgan bo‘lsa»"
+  },
+  {
+   "id": 535,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. Fuqarolik sudiga taalluqli ishlar chalg‘ituvchi sifatida qo‘shilib, 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 27-moddasi) Quyidagi ishlardan qaysilari ma'muriy sud tomonidan hal etiladi?",
+    "payload": {
+     "statements": [
+      "1) mehnat shartnomasini bekor qilishni noqonuniy deb topish to‘g‘risidagi ishlar",
+      "2) idoraviy normativ-huquqiy hujjatlar yuzasidan nizolashish to‘g‘risidagi ishlar",
+      "3) notarial harakatni amalga oshirish rad etilganligi yuzasidan nizolashish to‘g‘risidagi ishlar",
+      "4) nikohdan ajratish to‘g‘risidagi ishlar",
+      "5) davlat ro‘yxatidan o‘tkazishni rad etish ustidan shikoyat qilish to‘g‘risidagi ishlar"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "27-modda sud hal etadigan ishlar qatorida «idoraviy normativ-huquqiy hujjatlar yuzasidan nizolashish», «notarial harakatni amalga oshirish … rad etilganligi … yuzasidan nizolashish» va «davlat ro‘yxatidan o‘tkazishni rad etish … ustidan shikoyat qilish» to‘g‘risidagi ishlarni sanaydi (2, 3, 5 to‘g‘ri). 1 va 4 xato: mehnat va oilaviy nizolar ommaviy huquqiy munosabatlardan kelib chiqmaydi, ular fuqarolik ishlari bo‘yicha sudga taalluqli (26-modda).",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 27-modda: «1) idoraviy normativ-huquqiy hujjatlar yuzasidan nizolashish to‘g‘risidagi; … 4) notarial harakatni amalga oshirish … rad etilganligi … yuzasidan nizolashish to‘g‘risidagi; 5) davlat ro‘yxatidan o‘tkazishni rad etish … ustidan shikoyat qilish to‘g‘risidagi»"
+  },
+  {
+   "id": 555,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; to‘g‘ri variantning boshlanish nuqtasi stemdagi so‘zlar bilan bilinib qolardi. Muddat va uzaytiruvchi shaxsni so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 141-moddasi) Ma'muriy sudda ishni sud muhokamasiga tayyorlash to‘g‘risidagi ajrim 2026-yil 4-mayda chiqarildi. Ish murakkab bo‘lgani sababli muhokamani belgilangan muddatda tugatish qiyinligi ma'lum bo‘ldi. Kodeksda boshqacha tartib nazarda tutilmagan bo‘lsa, sud muhokamasi muddati va uni uzaytirish tartibi qanday?",
+    "payload": {
+     "options": [
+      "ajrimdan e'tiboran bir oy; ishni ko‘rayotgan sudya o‘zi uch oygacha uzaytiradi",
+      "ariza kelib tushgan kundan e'tiboran ikki oy; bu muddat uzaytirilmaydi",
+      "ajrimdan e'tiboran uch oy; sud raisi yana bir oyga uzaytirishi mumkin",
+      "ajrimdan e'tiboran bir oy; sud raisi bir oydan oshmagan muddatga uzaytirishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "141-modda: sud muhokamasi «ishni sud muhokamasiga tayyorlash to‘g‘risidagi ajrim chiqarilgan kundan e'tiboran bir oydan oshmagan muddatda tugallanishi kerak»; «Alohida hollarda, sud muhokamasining muddati sud raisi tomonidan bir oydan oshmagan muddatga uzaytirilishi mumkin». Uzaytirish vakolati ishni ko‘rayotgan sudyaga emas, sud raisiga berilgan. Ikki va uch oylik muddatlar bu moddada belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 141-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 141-modda: «…sud muhokamasi ishni sud muhokamasiga tayyorlash to‘g‘risidagi ajrim chiqarilgan kundan e'tiboran bir oydan oshmagan muddatda tugallanishi kerak. Alohida hollarda, sud muhokamasining muddati sud raisi tomonidan bir oydan oshmagan muddatga uzaytirilishi mumkin»"
+  },
+  {
+   "id": 576,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; to‘g‘ri variant stemdagi so‘zlarni takrorlardi, chalg‘ituvchilar uzun izohli edi. Isbotlash majburiyati taqsimlanishini so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 67-moddasi) Malika tuman hokimligining unga turar joy qurish uchun ruxsatnoma berishni rad etish to‘g‘risidagi qarori ustidan ma'muriy sudga murojaat qildi. U loyiha hujjatlariga sarflangan 12 mln so‘mni zarar sifatida undirishni ham so‘radi. Bu ishda isbotlash majburiyati qanday taqsimlanadi?",
+    "payload": {
+     "options": [
+      "qarorning g‘ayriqonuniyligini ham, zarar miqdorini ham Malika isbotlaydi",
+      "qarorning qonuniyligini ham, zarar miqdorini ham hokimlik isbotlaydi",
+      "qarorning qonuniyligini hokimlik, zarar miqdorini esa Malika isbotlaydi",
+      "dalillarni sudning o‘zi to‘playdi, taraflar isbotlash majburiyatiga ega emas"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "67-modda: «Isbotlash majburiyati qarorlari, harakatlari (harakatsizligi) yuzasidan nizolashilayotgan ma'muriy organlarning va mansabdor shaxslarning zimmasiga yuklatiladi»; shu bilan birga «Arizachi o‘ziga yetkazilgan zararning miqdorini isbotlashi shart». Shuning uchun qarorning g‘ayriqonuniyligini isbotlash Malikaning zimmasida emas, zarar miqdorini esa hokimlik isbotlamaydi. Sud dalillarni to‘plashda faol bo‘lsa ham, taraflar isbotlash majburiyatidan ozod qilinmaydi; arizachi dalillarni yig‘ishda o‘z imkoniyatlari doirasida ishtirok etishi shart.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 67-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3527353 67-modda: «Arizachi o‘ziga yetkazilgan zararning miqdorini isbotlashi shart. Isbotlash majburiyati qarorlari, harakatlari (harakatsizligi) yuzasidan nizolashilayotgan ma'muriy organlarning va mansabdor shaxslarning zimmasiga yuklatiladi»"
+  },
+  {
+   "id": 649,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 134-moddadagi qaytarish asoslari chalg‘ituvchi sifatida qo‘shilib, 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 133-moddasi) Sudya quyidagi hollardan qaysilarida arizani (shikoyatni) ish yuritishga qabul qilishni rad etadi?",
+    "payload": {
+     "statements": [
+      "1) ish ma'muriy sudga, fuqarolik ishlari bo‘yicha sudga yoki iqtisodiy sudga taalluqli bo‘lmasa",
+      "2) ayni bir nizo yuzasidan qonuniy kuchga kirgan hal qiluv qarori mavjud bo‘lsa",
+      "3) davlat boji to‘langanligini tasdiqlovchi hujjat taqdim etilmagan bo‘lsa",
+      "4) sudning ish yuritishida ayni bir shaxslar o‘rtasidagi ayni bir nizo yuzasidan ish mavjud bo‘lsa",
+      "5) ariza (shikoyat) imzolanmagan bo‘lsa"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "133-modda uchta asosni belgilaydi: ish «ma'muriy sudga, fuqarolik ishlari bo‘yicha sudga yoki iqtisodiy sudga taalluqli bo‘lmasa», ayni bir nizo yuzasidan «qonuniy kuchga kirgan hal qiluv qarori» yoki tegishli ajrim mavjud bo‘lsa, «sudning ish yuritishida … nizo yuzasidan ish mavjud bo‘lsa» (1, 2, 4 to‘g‘ri). 3 va 5 xato: davlat boji to‘langanini tasdiqlovchi hujjat yo‘qligi va arizaning imzolanmaganligi arizani qaytarish asoslari (134-moddaning 6 va 3-bandlari).",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 133-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 133-modda: «1) ish ma'muriy sudga, fuqarolik ishlari bo‘yicha sudga yoki iqtisodiy sudga taalluqli bo‘lmasa; 2) … qonuniy kuchga kirgan hal qiluv qarori … mavjud bo‘lsa; 3) sudning ish yuritishida … nizo yuzasidan ish mavjud bo‘lsa»; 134-modda: «3) ariza (shikoyat) imzolanmagan bo‘lsa …; 6) davlat boji … to‘langanligini tasdiqlovchi hujjatlar taqdim etilmagan bo‘lsa»"
+  },
+  {
+   "id": 944,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, oddiy muddat savoli. Ijro to‘xtatilgan vaqtni hisobga olishni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 280-moddasi) Ma'muriy sudning hal qiluv qarori 2026-yil 15-yanvarda qonuniy kuchga kirdi. Keyinchalik sud hujjatining ijrosi to‘rt oyga to‘xtatib qo‘yildi. Undiruvchi Aziz ijro varaqasini eng kechi bilan qaysi sanagacha ijroga taqdim etishi mumkin (muddat uzilmagan deb hisoblang)?",
+    "payload": {
+     "options": [
+      "2029-yil 15-yanvargacha",
+      "2027-yil 15-yanvargacha",
+      "2028-yil 15-maygacha",
+      "2029-yil 15-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "280-modda: ijro varaqasi «sud hujjati qonuniy kuchga kirgan kundan e'tiboran uch yil ichida … ijroga taqdim etilishi mumkin»; «…ijrosi to‘xtatib qo‘yilgan vaqt ijro varaqasini ijroga taqdim etish uchun belgilangan muddatga qo‘shib hisoblanmaydi». Uch yil 2029-yil 15-yanvarda tugaydi, ijro to‘xtatilgan to‘rt oy hisobga olinmagani uchun muddat 2029-yil 15-maygacha davom etadi. 15-yanvar to‘xtatish davrini e'tiborsiz qoldiradi; 2027 va 2028-yillar bir va ikki yillik muddatlarga asoslangan.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 280-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 280-modda: «Ijro varaqasi sud hujjati qonuniy kuchga kirgan kundan e'tiboran uch yil ichida … ijroga taqdim etilishi mumkin. Agar sud hujjatining ijrosi to‘xtatib qo‘yilgan bo‘lsa, uning ijrosi to‘xtatib qo‘yilgan vaqt … muddatga qo‘shib hisoblanmaydi»"
+  },
+  {
+   "id": 1001,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, oddiy miqdor savoli. Jarima miqdorini hisoblash va undirish manbasini so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 122-moddasi) Tuman hokimligi ma'muriy sudning hal qiluv qarorini ijro etmadi va hokimlik bo‘lim boshlig‘i Sanjarovga bazaviy hisoblash miqdorining (BHM) to‘rt baravari miqdorida sud jarimasi solindi. Sud hujjati takroran ijro etilmadi. Sanjarovga qanday miqdorda sud jarimasi solinadi va u qaysi mablag‘dan undiriladi?",
+    "payload": {
+     "options": [
+      "8 BHM; Sanjarovning shaxsiy mablag‘laridan",
+      "40 BHM; Sanjarovning shaxsiy mablag‘laridan",
+      "40 BHM; hokimlikning budjet mablag‘laridan",
+      "5 BHM; hokimlikning budjet mablag‘laridan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "122-modda: «Sud hujjati takroran ijro etilmagan taqdirda, dastlabki solingan jarimaning o‘n baravari miqdorida sud jarimasi solinadi» — 4 BHM × 10 = 40 BHM; mansabdor shaxslarga solingan sud jarimalari «ularning shaxsiy mablag‘laridan undiriladi». 8 BHM dastlabki jarimaning ikki baravari, 5 BHM esa birinchi ijro etmaslik uchun yuqori chegara. Jarima hokimlik budjetidan to‘lanmaydi; u respublika budjeti daromadiga undiriladi.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 122-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 122-modda: «Sud hujjati takroran ijro etilmagan taqdirda, dastlabki solingan jarimaning o‘n baravari miqdorida sud jarimasi solinadi … mansabdor shaxslariga solingan sud jarimalari ularning shaxsiy mablag‘laridan undiriladi»"
+  },
+  {
+   "id": 1019,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda harf belgilari, 4 ta fikr. 5 ta fikrli shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 93-moddasi) Quyidagilardan qaysilari ma'muriy sud ishlarini yuritishdagi dastlabki himoya choralari bo‘lishi mumkin?",
+    "payload": {
+     "statements": [
+      "1) mansabdor shaxsni egallab turgan lavozimidan chetlashtirish",
+      "2) javobgarga muayyan harakatlarni amalga oshirishni taqiqlash",
+      "3) javobgarning mol-mulkini yoki pul mablag‘larini xatlash",
+      "4) javobgarning chet elga chiqishini vaqtincha cheklash",
+      "5) ma'muriy organning nizolashilayotgan hujjati ijrosini to‘liq yoki qisman to‘xtatib turish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "93-modda: dastlabki himoya choralari — «javobgarga muayyan harakatlarni amalga oshirishni taqiqlash», boshqa shaxslarga harakatlarni taqiqlash, «mol-mulkni realizatsiya qilishni to‘xtatib turish», «nizolashilayotgan hujjati ijrosini to‘liq yoki qisman to‘xtatib turish», «javobgarning mol-mulkini yoki pul mablag‘larini xatlash» (2, 3, 5 to‘g‘ri). 1 va 4 xato: mansabdor shaxsni lavozimdan chetlashtirish va chet elga chiqishni cheklash bu ro‘yxatda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 93-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 93-modda: «1) javobgarga muayyan harakatlarni amalga oshirishni taqiqlash; … 4) ma'muriy organning … nizolashilayotgan hujjati ijrosini to‘liq yoki qisman to‘xtatib turish; 5) javobgarning mol-mulkini yoki pul mablag‘larini xatlash»"
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><title>A+ Huquq — dizayn v3</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1f3a;--navy2:#132d52;--navy3:#1d3f6e;--gold:#c9a227;--gold2:#e2c15a;--goldsoft:#f7eed2;--paper:#faf8f3;--card:#ffffff;--ink:#0f172a;--mute:#5b6477;--line:#e7e1d3;--ok:#1f7a4d;--oksoft:#e6f4ec;--no:#b42318;--nosoft:#fdecea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1440px;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;padding:56px 64px 72px}
+h1,h2,h3,.serif{font-family:'Playfair Display',Georgia,serif}
+.sec{margin-top:52px}.sec>h2{font-size:30px;color:var(--navy);display:flex;align-items:baseline;gap:14px}.sec>h2 small{font-family:Inter;font-size:14px;color:var(--mute);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.row{display:flex;gap:28px;margin-top:22px;align-items:flex-start}
+header.top{display:flex;justify-content:space-between;align-items:center}
+header.top h1{font-size:44px;color:var(--navy)}header.top p{color:var(--mute);margin-top:6px;font-size:16px}
+/* palette */
+.sw{width:160px}.sw i{display:block;height:92px;border-radius:14px;border:1px solid rgba(0,0,0,.06)}.sw b{display:block;margin-top:10px;font-size:14px}.sw span{font-size:12px;color:var(--mute);font-family:ui-monospace,monospace}
+/* type */
+.type{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 32px;flex:1}
+.type .h{font-family:'Playfair Display';font-size:40px;color:var(--navy);line-height:1.1}
+.type .b{font-size:17px;line-height:1.6;color:#334155;margin-top:12px;max-width:560px}
+.type .l{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+/* logo */
+.logos{display:flex;gap:18px}.lg{width:210px;height:150px;border-radius:18px;display:grid;place-items:center;border:1px solid var(--line)}
+/* illus */
+.ill{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;flex:1}.ill h3{font-size:20px;color:var(--navy)}.ill p{font-size:13px;color:var(--mute);margin-top:4px}
+.ill .set{display:flex;gap:18px;margin-top:16px}.ill .set>div{flex:1;border-radius:14px;background:var(--paper);display:grid;place-items:center;height:150px}
+/* phone */
+.phone{width:390px;border-radius:44px;background:#0a0f1a;padding:12px;box-shadow:0 30px 70px -25px rgba(11,31,58,.45)}
+.scr{border-radius:34px;overflow:hidden;background:var(--paper);height:820px;position:relative}
+.stat{height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 26px;font-size:14px;font-weight:600}
+.nav{position:absolute;left:0;right:0;bottom:0;height:78px;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:flex-start;padding-top:12px}
+.nav div{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:600;color:var(--mute)}.nav div.on{color:var(--navy)}.nav div.on svg{stroke:var(--navy)}
+.nav svg{width:22px;height:22px;stroke:#8a93a6;fill:none;stroke-width:1.8}
+.pad{padding:8px 20px}
+.hero{background:linear-gradient(160deg,var(--navy),var(--navy3));color:#fff;border-radius:22px;padding:20px;position:relative;overflow:hidden}
+.hero .k{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:700}
+.hero .d{font-family:'Playfair Display';font-size:46px;line-height:1;margin-top:6px}.hero .d small{font-size:18px;font-family:Inter;color:#c9d4e6;font-weight:500}
+.hero .bar{height:6px;border-radius:6px;background:rgba(255,255,255,.15);margin-top:14px}.hero .bar i{display:block;height:100%;width:38%;border-radius:6px;background:linear-gradient(90deg,var(--gold),var(--gold2))}
+.hero .m{display:flex;justify-content:space-between;font-size:12px;color:#c9d4e6;margin-top:8px}
+.plan h4{font-family:'Playfair Display';font-size:21px;color:var(--navy);margin:18px 0 10px}
+.step{display:flex;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px}
+.step .n{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:14px;border:1.5px solid var(--gold);color:var(--gold)}
+.step.done .n{background:var(--ok);border-color:var(--ok);color:#fff}
+.step .t{flex:1}.step .t b{display:block;font-size:15px}.step .t span{font-size:12.5px;color:var(--mute)}
+.step .go{font-size:13px;font-weight:700;color:var(--navy)}
+.cta{display:block;text-align:center;background:var(--navy);color:#fff;border-radius:14px;padding:15px;font-weight:700;font-size:15px;margin-top:6px}
+.cta.gold{background:linear-gradient(135deg,var(--gold),var(--gold2));color:var(--navy)}
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}.mini>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}.mini .l{font-size:11px;color:var(--mute);font-weight:600;text-transform:uppercase;letter-spacing:.08em}.mini .v{font-family:'Playfair Display';font-size:26px;color:var(--navy);margin-top:2px}
+/* question paper */
+.paper{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.qh{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--mute);font-weight:600}
+.timer{font-family:ui-monospace,monospace;font-weight:700;color:var(--navy);font-size:15px}
+.qn{font-family:'Playfair Display';font-size:15px;color:var(--gold);margin-top:14px}
+.qt{font-size:15.5px;line-height:1.55;margin-top:4px}
+.qt ol{margin:10px 0 0 0;padding-left:0;list-style:none}.qt li{font-size:14.5px;margin-top:5px}
+.src{display:inline-block;margin-top:10px;font-size:11.5px;color:var(--mute);border-top:1px dashed var(--line);padding-top:8px}
+.opt{display:flex;gap:12px;align-items:center;border:1.5px solid var(--line);border-radius:14px;padding:12px 14px;margin-top:9px;font-size:14.5px;background:#fff}
+.opt .L{width:28px;height:28px;border-radius:8px;display:grid;place-items:center;font-weight:700;font-size:13px;background:var(--paper);color:var(--navy)}
+.opt.sel{border-color:var(--navy);box-shadow:0 0 0 3px rgba(11,31,58,.08)}.opt.sel .L{background:var(--navy);color:#fff}
+.opt.ok{border-color:var(--ok);background:var(--oksoft)}.opt.ok .L{background:var(--ok);color:#fff}
+.opt.no{border-color:var(--no);background:var(--nosoft)}.opt.no .L{background:var(--no);color:#fff}
+.dots{display:flex;gap:5px;flex-wrap:wrap;margin-top:14px}.dots i{width:22px;height:6px;border-radius:4px;background:var(--line)}.dots i.a{background:var(--navy)}.dots i.c{background:var(--gold)}
+.exp{margin-top:12px;border-left:3px solid var(--gold);background:var(--goldsoft);border-radius:0 12px 12px 0;padding:12px 14px;font-size:13.5px;line-height:1.55;color:#3b3321}
+.exp b{color:var(--navy)}
+/* result */
+.res{background:linear-gradient(160deg,var(--navy),var(--navy3));color:#fff;border-radius:22px;padding:22px;text-align:center}
+.res .g{font-family:'Playfair Display';font-size:74px;color:var(--gold2);line-height:1}
+.res .s{font-size:15px;color:#c9d4e6;margin-top:6px}
+.lad{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:16px}.lad div{border-radius:9px;padding:7px 0;font-size:12px;font-weight:700;background:rgba(255,255,255,.08);color:#c9d4e6}.lad div small{display:block;font-weight:500;font-size:10px}.lad div.on{background:var(--gold);color:var(--navy)}
+.tp{margin-top:14px}.tp .r{display:flex;justify-content:space-between;font-size:13.5px;margin-top:10px}.tp .tr{height:7px;border-radius:5px;background:var(--line);margin-top:5px}.tp .tr i{display:block;height:100%;border-radius:5px;background:var(--navy)}.tp .tr.w i{background:var(--no)}.tp .tr.m i{background:var(--gold)}
+.lock{margin-top:12px;border:1.5px dashed var(--gold);border-radius:14px;padding:14px;text-align:center;font-size:13.5px;color:#5b4a14;background:var(--goldsoft)}
+.cap{font-size:13px;color:var(--mute);margin-top:12px;text-align:center;font-weight:600}
+</style></head><body>
+
+<header class="top">
+ <div><h1>A+ Huquq — yangi dizayn (v3)</h1><p>Jiddiy-premium uslub: to'q ko'k va oltin · sarlavhalar serif, matn Inter · chiziqli ikonkalar · avtomatik tungi rejim</p></div>
+ <svg width="86" height="86" viewBox="0 0 96 96"><rect width="96" height="96" rx="24" fill="#0b1f3a"/><path d="M28 30h40" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/><path d="M48 24v8" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/><path d="M32 30l-6 11a7 4 0 0 0 12 0z M64 30l-6 11a7 4 0 0 0 12 0z" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round"/><text x="48" y="76" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="34" fill="#e2c15a">A+</text></svg>
+</header>
+
+<section class="sec"><h2>Ranglar <small>palitra</small></h2>
+ <div class="row">
+  <div class="sw"><i style="background:#0b1f3a"></i><b>To'q ko'k</b><span>#0B1F3A · asosiy</span></div>
+  <div class="sw"><i style="background:#1d3f6e"></i><b>Ko'k 2</b><span>#1D3F6E · gradient</span></div>
+  <div class="sw"><i style="background:linear-gradient(135deg,#c9a227,#e2c15a)"></i><b>Oltin</b><span>#C9A227 · urg'u</span></div>
+  <div class="sw"><i style="background:#f7eed2"></i><b>Oltin yumshoq</b><span>#F7EED2 · izohlar</span></div>
+  <div class="sw"><i style="background:#faf8f3"></i><b>Qog'oz</b><span>#FAF8F3 · fon</span></div>
+  <div class="sw"><i style="background:#1f7a4d"></i><b>To'g'ri</b><span>#1F7A4D</span></div>
+  <div class="sw"><i style="background:#b42318"></i><b>Xato</b><span>#B42318</span></div>
+  <div class="sw"><i style="background:#0a1628"></i><b>Tungi fon</b><span>#0A1628 · dark</span></div>
+ </div>
+</section>
+
+<section class="sec"><h2>Shriftlar va logotip <small>tipografiya</small></h2>
+ <div class="row">
+  <div class="type"><div class="l">Playfair Display — sarlavhalar</div><div class="h">Imtihongacha 84 kun qoldi</div>
+   <div class="l" style="margin-top:22px">Inter — matn</div>
+   <div class="b">Saylov 22-dekabrga tayinlangan. Quyidagi harakatlardan qaysilari Saylov kodeksiga MUVOFIQ? Matn uzun bo'lsa ham oson o'qiladi — imtihon qog'ozidek.</div></div>
+  <div class="logos">
+   <div class="lg" style="background:#0b1f3a"><svg width="96" height="96" viewBox="0 0 96 96"><path d="M28 30h40" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/><path d="M48 24v8" stroke="#c9a227" stroke-width="2.5" stroke-linecap="round"/><path d="M32 30l-6 11a7 4 0 0 0 12 0z M64 30l-6 11a7 4 0 0 0 12 0z" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round"/><text x="48" y="76" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="34" fill="#e2c15a">A+</text></svg></div>
+   <div class="lg" style="background:#fff"><svg width="190" height="60" viewBox="0 0 190 60"><rect x="4" y="6" width="48" height="48" rx="12" fill="#0b1f3a"/><path d="M16 21h24M28 17v5" stroke="#c9a227" stroke-width="1.8" stroke-linecap="round"/><text x="28" y="46" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="19" fill="#e2c15a">A+</text><text x="64" y="38" font-family="Playfair Display" font-weight="700" font-size="26" fill="#0b1f3a">Huquq</text></svg></div>
+  </div>
+ </div>
+</section>
+
+<section class="sec"><h2>Illyustratsiyalar <small>ikki uslub — birini tanlang</small></h2>
+ <div class="row">
+  <div class="ill"><h3>1-uslub: chiziqli, bir rangli</h3><p>Ko'k chiziq + oltin urg'u. Yengil, jiddiy, tez yuklanadi.</p>
+   <div class="set">
+    <div><svg width="120" height="110" viewBox="0 0 120 110" fill="none" stroke="#0b1f3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M60 14v78M34 92h52M24 30h72"/><circle cx="60" cy="12" r="4" stroke="#c9a227"/><path d="M30 30l-12 26h24zM90 30l-12 26h24z"/><path d="M18 56a12 6 0 0 0 24 0M78 56a12 6 0 0 0 24 0" stroke="#c9a227"/></svg></div>
+    <div><svg width="130" height="110" viewBox="0 0 130 110" fill="none" stroke="#0b1f3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M65 28c-14-8-32-9-48-6v62c16-3 34-2 48 6 14-8 32-9 48-6V22c-16-3-34-2-48 6z"/><path d="M65 28v62"/><path d="M28 40h24M28 50h24M78 40h24M78 50h16" stroke="#c9a227"/></svg></div>
+    <div><svg width="120" height="110" viewBox="0 0 120 110" fill="none" stroke="#0b1f3a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="22" width="80" height="72" rx="10"/><path d="M20 42h80M40 14v16M80 14v16"/><text x="60" y="80" text-anchor="middle" font-family="Playfair Display" font-weight="700" font-size="28" fill="#c9a227" stroke="none">84</text></svg></div>
+   </div></div>
+  <div class="ill"><h3>2-uslub: rangli flat</h3><p>To'ldirilgan shakllar, ko'k-oltin-krem. Jonliroq, ko'zga tashlanadi.</p>
+   <div class="set">
+    <div><svg width="120" height="110" viewBox="0 0 120 110"><rect x="56" y="14" width="8" height="78" rx="3" fill="#1d3f6e"/><rect x="30" y="88" width="60" height="10" rx="5" fill="#0b1f3a"/><rect x="20" y="26" width="80" height="7" rx="3.5" fill="#0b1f3a"/><circle cx="60" cy="14" r="7" fill="#c9a227"/><path d="M14 56a16 9 0 0 0 32 0z M74 56a16 9 0 0 0 32 0z" fill="#e2c15a"/><path d="M30 33l-14 23M30 33l14 23M90 33l-14 23M90 33l14 23" stroke="#1d3f6e" stroke-width="2"/></svg></div>
+    <div><svg width="130" height="110" viewBox="0 0 130 110"><path d="M65 28c-14-8-32-9-48-6v62c16-3 34-2 48 6z" fill="#1d3f6e"/><path d="M65 28c14-8 32-9 48-6v62c-16-3-34-2-48 6z" fill="#0b1f3a"/><path d="M28 42h24M28 52h24M28 62h16" stroke="#f7eed2" stroke-width="3" stroke-linecap="round"/><path d="M78 42h24M78 52h24" stroke="#e2c15a" stroke-width="3" stroke-linecap="round"/></svg></div>
+    <div><svg width="120" height="110" viewBox="0 0 120 110"><rect x="20" y="22" width="80" height="72" rx="12" fill="#f7eed2"/><rect x="20" y="22" width="80" height="22" rx="12" fill="#0b1f3a"/><rect x="36" y="12" width="8" height="18" rx="4" fill="#c9a227"/><rect x="76" y="12" width="8" height="18" rx="4" fill="#c9a227"/><text x="60" y="82" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="30" fill="#0b1f3a">84</text></svg></div>
+   </div></div>
+ </div>
+</section>
+
+<section class="sec"><h2>Asosiy ekranlar <small>telefon</small></h2>
+ <div class="row" style="gap:36px">
+
+  <!-- BUGUN -->
+  <div><div class="phone"><div class="scr">
+   <div class="stat"><span>9:41</span><span>● ● ●</span></div>
+   <div class="pad" style="display:flex;justify-content:space-between;align-items:center">
+    <svg width="120" height="34" viewBox="0 0 190 60"><rect x="4" y="6" width="48" height="48" rx="12" fill="#0b1f3a"/><path d="M16 21h24M28 17v5" stroke="#c9a227" stroke-width="1.8" stroke-linecap="round"/><text x="28" y="46" text-anchor="middle" font-family="Playfair Display" font-weight="800" font-size="19" fill="#e2c15a">A+</text><text x="64" y="38" font-family="Playfair Display" font-weight="700" font-size="26" fill="#0b1f3a">Huquq</text></svg>
+    <span style="font-size:13px;color:var(--mute);font-weight:600">🔥 12 kun</span></div>
+   <div class="pad"><div class="hero"><div class="k">Imtihongacha</div><div class="d">84 <small>kun · 23-dekabr</small></div><div class="bar"><i></i></div><div class="m"><span>Reja bajarilishi: 38%</span><span>Maqsad: A+</span></div></div></div>
+   <div class="pad plan"><h4>Bugungi reja</h4>
+    <div class="step done"><div class="n">✓</div><div class="t"><b>Takrorlash</b><span>6 ta xato savol · 4 daqiqa</span></div></div>
+    <div class="step"><div class="n">2</div><div class="t"><b>Aqlli mashq: Saylov kodeksi</b><span>15 savol · zaif mavzu</span></div><div class="go">Boshlash →</div></div>
+    <div class="step"><div class="n">3</div><div class="t"><b>Kunlik test</b><span>10 savol · hamma uchun bir xil</span></div><div class="go">→</div></div>
+    <div class="mini"><div><div class="l">Taxminiy daraja</div><div class="v">B+</div></div><div><div class="l">Keyingi sinov</div><div class="v" style="font-size:20px">Shanba</div></div></div>
+   </div>
+   <div class="nav"><div class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Bugun</div><div><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2zM8 7h6M8 11h6"/></svg>Mashq</div><div><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>Sinov</div><div><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Natijalar</div></div>
+  </div></div><div class="cap">Bugun — keyingi qadam doim aniq</div></div>
+
+  <!-- SAVOL -->
+  <div><div class="phone"><div class="scr">
+   <div class="stat"><span>9:41</span><span>● ● ●</span></div>
+   <div class="pad"><div class="paper">
+    <div class="qh"><span>2-VARIANT · 6 / 35</span><span class="timer">⏱ 71:08</span></div>
+    <div class="qn">6-topshiriq · 2,2 ball</div>
+    <div class="qt">Qonunchilik palatasiga yagona saylov okrugi bo'yicha saylovda 10 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: A — 4 000 000; B — 2 500 000; C — 2 000 000; D — 900 000; E — 600 000. <b>C partiyasi nechta deputatlik o'rni oladi?</b></div>
+    <div class="src">Saylov kodeksi, 96¹-modda · 01.09.2026 holatiga ko'ra</div>
+    <div class="opt"><span class="L">A</span>16</div>
+    <div class="opt sel"><span class="L">B</span>15</div>
+    <div class="opt"><span class="L">C</span>17</div>
+    <div class="opt"><span class="L">D</span>14</div>
+    <div class="dots"><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="a"></i><i class="c"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+   </div>
+   <a class="cta" style="margin-top:14px">Keyingi topshiriq →</a>
+   </div>
+  </div></div><div class="cap">Savol — imtihon qog'ozidek, modda va sana bilan</div></div>
+
+  <!-- NATIJA -->
+  <div><div class="phone"><div class="scr">
+   <div class="stat"><span>9:41</span><span>● ● ●</span></div>
+   <div class="pad"><div class="res"><div style="font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:700">2-variant natijasi</div><div class="g">B+</div><div class="s">61,4 / 75 ball · 38 / 45 topshiriq</div>
+    <div class="lad"><div>C<small>46</small></div><div>C+<small>50</small></div><div>B<small>55</small></div><div class="on">B+<small>60</small></div><div>A<small>65</small></div><div>A+<small>70</small></div></div></div>
+   <div class="paper tp" style="margin-top:12px"><div style="font-family:'Playfair Display';font-size:18px;color:var(--navy)">Mavzular bo'yicha</div>
+    <div class="r"><span>Konstitutsiya</span><b>88%</b></div><div class="tr"><i style="width:88%"></i></div>
+    <div class="r"><span>Saylov kodeksi</span><b>62%</b></div><div class="tr m"><i style="width:62%"></i></div>
+    <div class="r"><span>Jinoyat kodeksi</span><b>41%</b></div><div class="tr w"><i style="width:41%"></i></div>
+   </div>
+   <div class="paper" style="margin-top:12px"><div class="qn" style="margin-top:0">6-topshiriq · sizning javobingiz B</div>
+    <div class="opt no"><span class="L">B</span>15</div><div class="opt ok"><span class="L">A</span>16 — to'g'ri</div>
+    <div class="exp"><b>Izoh.</b> E (6%) 7% chegarasidan o'tmaydi. 9 400 000 : 75 = 125 333. C = 15,96 → 15; qolgan o'rinlar eng katta qoldiqlarga: C, B, A. C — <b>16</b> (SK 96¹-m.).</div>
+   </div>
+   </div>
+  </div></div><div class="cap">Natija — ball, daraja, mavzular, izohlar</div></div>
+
+ </div>
+</section>
+</body></html>

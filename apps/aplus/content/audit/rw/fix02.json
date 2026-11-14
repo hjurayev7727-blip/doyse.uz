@@ -1,0 +1,964 @@
+{
+ "items": [
+  {
+   "id": 633,
+   "from_batch": "12",
+   "why_rejected": "kalit so'z sizishi: mafkura",
+   "lockType": false,
+   "original": {
+    "id": 633,
+    "type": "single",
+    "stem": "Mafkura masalasida Konstitutsiya qanday qoida belgilagan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Bitta milliy mafkura davlat mafkurasi sifatida Konstitutsiyada belgilanadi",
+      "Hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emas",
+      "Davlat mafkurasi masalasi Oliy Majlis qabul qiladigan qonun bilan hal qilinadi",
+      "Davlat mafkurasi Prezident taqdimiga binoan Oliy Majlis tomonidan tasdiqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-modda: ijtimoiy hayot siyosiy institutlar, mafkuralar va fikrlarning xilma-xilligi asosida rivojlanadi; hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 12-modda",
+    "difficulty": 2,
+    "document_id": 1,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 12-moddasi) Konstitutsiyaga ko‘ra davlat mafkurasi masalasida qanday qoida belgilangan?",
+    "payload": {
+     "options": [
+      "Milliy g‘oya davlat mafkurasi sifatida Konstitutsiyada mustahkamlanadi",
+      "Davlat mafkurasi Prezident taqdimiga binoan referendumda tasdiqlanadi",
+      "Davlat mafkurasi Oliy Majlis qabul qiladigan qonun bilan belgilanadi",
+      "Hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emas"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-modda: «Ijtimoiy hayot siyosiy institutlar, mafkuralar va fikrlarning xilma-xilligi asosida rivojlanadi. Hech qaysi mafkura davlat mafkurasi sifatida o‘rnatilishi mumkin emas». Shu sababli davlat mafkurasini Konstitutsiya, qonun yoki referendum orqali o‘rnatish nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": 835,
+   "from_batch": "12",
+   "why_rejected": "kalit so'z sizishi: palata",
+   "lockType": false,
+   "original": {
+    "id": 835,
+    "type": "single",
+    "stem": "Senat qonunni qancha muddat ichida ko‘rib chiqadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "30 kun",
+      "10 kun",
+      "90 kun",
+      "60 kun"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "99-modda: qonun Senat tomonidan oltmish kun ichida ko‘rib chiqiladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 99-modda",
+    "difficulty": 2,
+    "document_id": 1,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 99-moddasi) Qonunchilik palatasi qonunni 2026-yil 5-yanvarda qabul qildi va 12-yanvarda Senatga yubordi. Senat oltmish kun ichida qonunni ma’qullash yoki rad etish to‘g‘risida qaror qabul qilmadi. Konstitutsiyaga ko‘ra keyingi bosqich qanday?",
+    "payload": {
+     "options": [
+      "Qonun palatalarning kelishuv komissiyasiga yuboriladi",
+      "Senatga qonunni ko‘rib chiqish uchun yana o‘ttiz kun beriladi",
+      "Qonun Senat tomonidan rad etilgan hisoblanadi",
+      "Palata qonunni imzolash uchun Prezidentga yuboradi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "99-modda: «Agar Senat qonunni ma’qullash yoki rad etish to‘g‘risida oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun imzolanishi va e’lon qilinishi uchun Prezidentiga yuboriladi». Sukut rad etish deb hisoblanmaydi. Kelishuv komissiyasi Senat qonunni rad etgan holda tuziladi. Muddatni uzaytirish nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 99-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 1161,
+   "from_batch": "12",
+   "why_rejected": "tekshiruvchi: Stemda imlo xatosi: 'har tarafloma' (to‘g‘risi: 'har taraflama', 155-modda matnida shunday). Javob (olti oy) to‘g‘ri.",
+   "lockType": false,
+   "original": {
+    "id": 1161,
+    "type": "fill_blank",
+    "stem": "Konstitutsiya joriy tahrirda ___ moddadan iborat.",
+    "context": null,
+    "payload": {
+     "options": [
+      "135",
+      "150",
+      "128",
+      "155"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Joriy tahrirda moddalar soni 155 ta.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+    "difficulty": 2,
+    "document_id": 1,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "lockType": false
+   },
+   "draft": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 155-moddasi) Oliy Majlis tegishli taklif kiritilgandan keyin ___ mobaynida Konstitutsiyaga o‘zgartish va qo‘shimchalar kiritish to‘g‘risida keng va har tarafloma muhokamani hisobga olgan holda konstitutsiyaviy qonun qabul qilishi mumkin.",
+    "payload": {
+     "options": [
+      "bir yil",
+      "uch oy",
+      "olti oy",
+      "ikki oy"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "155-modda: «Oliy Majlisi tegishli taklif kiritilgandan keyin olti oy mobaynida Konstitutsiyaga o‘zgartish va qo‘shimchalar kiritish to‘g‘risida ... konstitutsiyaviy qonun qabul qilishi mumkin». Bir yil — rad etilgan taklifni qayta kiritish uchun o‘tishi kerak bo‘lgan muddat. Uch oy va ikki oy bu moddada belgilanmagan (uch oy — palata tarqatilganda yangi saylov muddati, 111-modda).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 155-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 2215,
+   "from_batch": "13",
+   "why_rejected": "tekshiruvchi: Stemda '2029-yil 21-oktabr yakshanba' deb aytilgani sababli to'g'ri javob (21-oktabr) savol matnidan sezilib qoladi; 128-modda qoidasini bilmasdan topiladi.",
+   "lockType": false,
+   "original": {
+    "id": 2215,
+    "type": "single",
+    "stem": "Saylovlar qaysi kunda o‘tkaziladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Saylov yilining 1-may kunidan keyingi birinchi yakshanbasida",
+      "Oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida",
+      "Sentabr oyi uchinchi o‘n kunligining oxirgi yakshanbasida",
+      "Dekabr oyi birinchi o‘n kunligining birinchi yakshanbasida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "128-modda: saylovlar konstitutsiyaviy vakolat muddati tugaydigan yilda — oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida o‘tkaziladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 128-modda",
+    "difficulty": 2,
+    "document_id": 1,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 128-moddasi) Qonunchilik palatasining konstitutsiyaviy vakolat muddati 2029-yilda tugaydi, muddatidan ilgari saylov tayinlanmagan. 2029-yil 21-oktabr yakshanba kuniga to‘g‘ri keladi. Qonunchilik palatasiga navbatdagi saylov qaysi kuni o‘tkaziladi?",
+    "payload": {
+     "options": [
+      "2029-yil 28-oktabrda",
+      "2029-yil 7-oktabrda",
+      "2029-yil 21-oktabrda",
+      "2029-yil 4-noyabrda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "128-modda: saylov «konstitutsiyaviy vakolat muddati tugaydigan yilda — oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida o‘tkaziladi». Uchinchi o‘n kunlik 21-oktabrdan boshlanadi; 2029-yil 21-oktabr yakshanba bo‘lgani uchun saylov aynan shu kuni. 28-oktabr — uchinchi o‘n kunlikning ikkinchi yakshanbasi, 7-oktabr — oyning birinchi yakshanbasi, 4-noyabr — boshqa oy.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 128-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 1219,
+   "from_batch": "19",
+   "why_rejected": "kalit so'z sizishi: tuzilishi",
+   "lockType": false,
+   "original": {
+    "id": 1219,
+    "type": "single",
+    "stem": "Vasiyatnomani vakil orqali tuzish mumkinmi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat notarius ruxsati bilan",
+      "Yo‘q — faqat shaxsan tuziladi",
+      "Ha, ishonchnoma bilan",
+      "Ha, ikki guvoh bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Vasiyatnoma — qat’iy shaxsiy bitim; vakil orqali tuzish taqiqlanadi.",
+    "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+    "difficulty": 2,
+    "document_id": 10,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1120-moddasi) Kasal bo‘lib qolgan Karim notarial tasdiqlangan ishonchnoma asosida o‘g‘liga o‘z nomidan vasiyatnoma tuzib, uni notariusga tasdiqlatishni topshirdi. Bunday vasiyatnoma tuzilishiga yo‘l qo‘yiladimi?",
+    "payload": {
+     "options": [
+      "Yo‘q — vasiyatnoma shaxsan tuzilishi lozim",
+      "Ha — ishonchnoma notarial tasdiqlangani uchun",
+      "Ha — agar vasiyatnoma ikki guvoh ishtirokida tuzilsa",
+      "Yo‘q — vakil faqat er yoki xotin bo‘lishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1120-modda: «Vasiyatnoma shaxsan tuzilishi lozim. Vasiyatnomaning vakil orqali tuzilishiga yo‘l qo‘yilmaydi». Shuning uchun ishonchnomaning notarial tasdiqlangani ham, guvohlar ishtiroki ham ahamiyatga ega emas. Er yoki xotin ham vakil sifatida vasiyatnoma tuza olmaydi. Agar Karim kasalligi tufayli imzolay olmasa, 1124-moddaga ko‘ra uning iltimosiga binoan boshqa shaxs imzo qo‘yishi mumkin, lekin vasiyatnomani baribir Karimning o‘zi tuzadi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1120-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 1884,
+   "from_batch": "21",
+   "why_rejected": "kalit so'z sizishi: chirmasi",
+   "lockType": false,
+   "original": {
+    "id": 1884,
+    "type": "single",
+    "stem": "Kassa cheki yo‘qolgan bo‘lsa, xarid qanday isbotlanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Isbotlab bo‘lmaydi — kassa chekisiz xarid faktini tasdiqlashning boshqa yo‘li yo‘q",
+      "Texnik pasport, bank ko‘chirmasi, do‘kon videoyozuvi kabi boshqa hujjatlar bilan",
+      "Faqat guvohlar ko‘rsatuvi bilan, boshqa hujjatlar dalil sifatida qabul qilinmaydi",
+      "Faqat sud ekspertizasi xulosasi bilan, iste’molchi hisobidan o‘tkaziladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qonun boshqa isbot vositalarini taqiqlamaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir",
+    "difficulty": 2,
+    "document_id": 12,
+    "pool": "practice",
+    "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Laylo 2026-yil 1-fevralda kafolat muddati belgilanmagan elektr choynak sotib oldi va 20-aprelda unda nuqson aniqladi. Kassa cheki yo‘qolgan, lekin Laylo do‘konga karta orqali to‘lov qilinganini ko‘rsatuvchi bank ko‘chirmasiga ega. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "bank ko‘chirmasi xaridni tasdiqlovchi dalil sifatida qabul qilinadi",
+      "kassa cheki taqdim etilmagani uchun talab ko‘rib chiqilmaydi",
+      "talab faqat notarius tasdiqlagan guvohlar ko‘rsatuvi bilan ko‘riladi",
+      "talab faqat soliq organidan chek dublikati olinganda ko‘riladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: iste’molchining talablari u «kassa yoki tovar chekini yoxud sotib olinganlikni tasdiqlovchi boshqa hujjatlarni (dalillarni)» taqdim etgan taqdirda ko‘rib chiqiladi — bank ko‘chirmasi shunday dalil. Kafolat muddati belgilanmagan tovar bo‘yicha nuqson olti oy ichida aniqlangan (1-fevral — 20-aprel), demak talab muddati o‘tmagan. Chekning yo‘qligi talabni rad etishga asos emas; notarial guvohlik yoki chek dublikati qonunda talab qilinmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2134,
+   "from_batch": "22",
+   "why_rejected": "tekshiruvchi: Javob qonunni bilmasdan topiladi: 4 variantdan uchtasi «Qonuniy:» bilan boshlanadi, yagona «Qonuniy emas» varianti — to‘g‘ri javob (odd-one-out). Kalitning o‘zi to‘g‘ri (21-modda ikkinchi qismi: sotuvchi «iste’molchini haq evaziga qo‘shimcha tovarlar sotib olishga ... qistashga ... haqli emas»), ammo distraktorlarni ikki «Qonuniy emas» / ikki «Qonuniy» shaklida muvozanatlash kerak.",
+   "lockType": false,
+   "original": {
+    "id": 2134,
+    "type": "single",
+    "stem": "Iste'molchi qonuniga ko'ra, sotuvchi iste'molchidan 'majburiy' xizmat yoki qo'shimcha buyum sotib olishni talab qilishi mumkinmi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ha, paket taklif qilishi mumkin",
+      "Yo'q, bu taqiqlanadi",
+      "Faqat elektr jihozlar uchun",
+      "Faqat sug'urta bilan birga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Iste'molchi qonuni: asosiy tovar bilan birga majburiy qo'shimcha xizmat sotib olishni talab qilish taqiqlanadi.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 12,
+    "pool": "practice",
+    "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Dilnoza “Smart Mobile” MChJ do‘konidan 4 500 000 so‘mlik smartfon sotib olmoqchi bo‘ldi. Sotuvchi smartfonni faqat 350 000 so‘mlik g‘ilof va pullik “kengaytirilgan sozlash” xizmati bilan birga sotishini aytdi. Sotuvchining talabi qonuniymi?",
+    "payload": {
+     "options": [
+      "Qonuniy: narxnomada ko‘rsatilgan bo‘lsa, sotuvchi tovarlarni faqat to‘plam holida sotishi mumkin",
+      "Qonuniy: qo‘shimcha xizmat narxi smartfon narxining o‘ndan biridan oshmagani uchun",
+      "Qonuniy: bunday cheklov faqat ijtimoiy himoyaga muhtoj xaridorlarga nisbatan amal qiladi",
+      "Qonuniy emas: sotuvchi iste’molchini haq evaziga qo‘shimcha tovar yoki xizmat olishga qistashga haqli emas"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: «Sotuvchi (ijrochi) iste’molchini haq evaziga qo‘shimcha tovarlar sotib olishga yoki qo‘shimcha xizmatlardan foydalanishga qistashga, shuningdek ko‘rsatilmagan xizmatlar uchun haq olishga haqli emas». Narxnomada ko‘rsatilgan tovar faqat shartnoma tuzish uchun taklif hisoblanadi (8-modda) va majburiy to‘plamga asos bo‘lmaydi. Qo‘shimcha xizmat narxining «o‘ndan bir» kabi chegarasi qonunda yo‘q. Taqiq barcha iste’molchilarga nisbatan amal qiladi, faqat imtiyozli toifalarga emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 20,
+   "from_batch": "29",
+   "why_rejected": "to'g'ri javob eng uzun (sizish)",
+   "lockType": false,
+   "original": {
+    "id": 20,
+    "type": "single",
+    "stem": "Markaz qaysi jurnalni chiqaradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "«Adolat va inson huquqlari himoyasi»",
+      "«Demokratlashtirish va inson huquqlari»",
+      "«Qonunchilik va demokratik islohotlar»",
+      "«Huquq va burch» ilmiy-amaliy jurnali"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Markaz nashriyot faoliyati bilan ham shug‘ullanadi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+    "difficulty": 2,
+    "document_id": 17,
+    "pool": "practice",
+    "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+    "lockType": false
+   },
+   "draft": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarori bilan tasdiqlangan Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi Nizomning 11-bandi) Nizomga ko‘ra Markaz noshirlik faoliyatini olib boradi, ___ ilmiy-davriy nashrini hamda inson huquqlari bo‘yicha boshqa bosma mahsulotlarni chop etadi.",
+    "payload": {
+     "options": [
+      "“Huquq va burch”",
+      "“Adolat va inson huquqlari himoyasi”",
+      "“Demokratlashtirish va inson huquqlari”",
+      "“Inson huquqlari va qonun ustuvorligi”"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Nizomning 11-bandi (e kichik bandi): Markaz «noshirlik faoliyatini olib boradi, “Demokratlashtirish va inson huquqlari” ilmiy-davriy nashrini … chop etadi». Shu jurnal tahririyati qarorning 1-ilovasidagi tuzilmada ham ko‘rsatilgan. Qolgan nomlar Nizomda Markaz nashri sifatida qayd etilmagan.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori bilan tasdiqlangan Milliy markaz to‘g‘risidagi Nizom, 11-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": 2758,
+   "from_batch": "30",
+   "why_rejected": "kalit so'z sizishi: rinbosar",
+   "lockType": false,
+   "original": {
+    "id": 2758,
+    "type": "single",
+    "stem": "Milliy markazning direktori maqomi nimaga tenglashtiriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Bosh vazir o'rinbosariga",
+      "Vazirga",
+      "Hokim yordamchisiga",
+      "Departament boshlig'iga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "PQ-4056: Milliy markaz direktori maqomi vazirga tenglashtirilgan.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 17,
+    "pool": "practice",
+    "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 17-bandi) Inson huquqlari bo‘yicha Milliy markaz direktori xizmat safari tufayli ikki hafta joyida bo‘lmaydi; direktorning birinchi o‘rinbosari ham shu davrda kasallik ta’tilida. Nizomga ko‘ra bu davrda direktor vakolatlarini kim bajaradi?",
+    "payload": {
+     "options": [
+      "Prezident tayinlagan vaqtincha bajaruvchi",
+      "bo‘lim boshliqlaridan biri navbat bilan",
+      "adliya vaziri belgilagan mansabdor shaxs",
+      "rahbar buyrug‘iga ko‘ra boshqa o‘rinbosar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-band: «Direktor joyida bo‘lmagan davrda uning vakolatlarini bajarish Direktorning birinchi o‘rinbosari tomonidan, u bo‘lmaganida esa direktorning buyrug‘iga muvofiq boshqa o‘rinbosar tomonidan amalga oshiriladi». Birinchi o‘rinbosar ham yo‘qligi sababli vakolatlar direktor buyrug‘i bilan ikkinchi o‘rinbosarga o‘tadi. Vaqtincha bajaruvchini Prezident yoki adliya vaziri tayinlashi, bo‘lim boshliqlarining navbatchiligi Nizomda nazarda tutilmagan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 17-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 2939,
+   "from_batch": "30",
+   "why_rejected": "kalit so'z sizishi: markaz",
+   "lockType": false,
+   "original": {
+    "id": 2939,
+    "type": "single",
+    "stem": "Inson huquqlari Milliy markazi qachon tashkil etilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "1992",
+      "1996",
+      "2001",
+      "2008"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "PQ-4056: Milliy markaz 1996-yilda O'zbekiston Respublikasi Prezidentining qarori bilan tashkil etilgan.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 17,
+    "pool": "practice",
+    "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 19-bandi) Malika Inson huquqlari bo‘yicha Milliy markazning Matbuot xizmatiga bosh mutaxassis lavozimiga ishga kirmoqchi. Nizomga ko‘ra uni lavozimga kim tayinlaydi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "Markaz direktori",
+      "O‘zbekiston Respublikasi adliya vaziri",
+      "Direktorning birinchi o‘rinbosari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-band: «Markaz xodimlari Markaz direktori tomonidan lavozimga tayinlanadi va lavozimdan ozod qilinadi». Prezident faqat direktorni (15-band) va uning birinchi o‘rinbosari hamda o‘rinbosarini (16-band) tayinlaydi. Adliya vaziri xodimlarni tayinlamaydi, balki 2–3-darajali adliya maslahatchisi va 1-darajali yurist martaba darajalarini beradi (21-band). Birinchi o‘rinbosar direktor yo‘qligida uning vakolatlarini bajaradi, lekin tayinlash vakolati Nizomda unga berilmagan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 19-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 191,
+   "from_batch": "30",
+   "why_rejected": "kalit so'z sizishi: lmagan",
+   "lockType": false,
+   "original": {
+    "id": 191,
+    "type": "single",
+    "stem": "Mualliflik shartnomasining ikki turi qanday?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Milliy va xalqaro — tuzilgan joyi va tomonlar fuqaroligiga ko‘ra",
+      "Pullik va bepul — muallifga haq to‘lanishi yoki to‘lanmasligiga ko‘ra",
+      "Muddatli va muddatsiz — huquqlar berilgan muddatning bor-yo‘qligiga ko‘ra",
+      "Mutlaq huquqlarni o‘tkazish va mutlaq bo‘lmagan huquqlarni o‘tkazish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "38-modda.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+    "difficulty": 2,
+    "document_id": 18,
+    "pool": "practice",
+    "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Yozuvchi Aziz o‘z qissasini nashr etish huquqini mualliflik shartnomasi asosida “Baraka” MChJ ga berdi. Shartnomada berilayotgan huquqning mutlaqligi yoki mutlaq emasligi haqida hech narsa yozilmagan. Endi Aziz qissani nashr etish huquqini “Nur” nashriyotiga ham bermoqchi. Qonunga ko‘ra bu holat qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Aziz haqli emas: shartnomada ko‘rsatilmasa, huquqlar mutlaq huquq sifatida o‘tadi",
+      "Aziz haqli emas: bunday shartnoma tuzilmagan deb hisoblanadi",
+      "Aziz faqat “Baraka” MChJ ning yozma roziligini olgan taqdirdagina haqli bo‘ladi",
+      "Aziz haqli: shartnoma bo‘yicha o‘tkazilgan huquqlar mutlaq bo‘lmagan huquqlar hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "38-modda: «Mualliflik shartnomasi bo‘yicha boshqa shaxslarga o‘tkaziladigan huquqlar, agar shartnomada bevosita boshqacha qoida nazarda tutilgan bo‘lmasa, mutlaq bo‘lmagan huquqlar hisoblanadi». Mutlaq bo‘lmagan huquqlar shartnomasi foydalanuvchiga asardan huquq egasi va shunday ruxsat olgan boshqa shaxslar bilan «teng ravishda» foydalanishga ijozat beradi. Shuning uchun Aziz “Nur” nashriyotiga ham huquq bera oladi va buning uchun “Baraka” MChJ ning roziligi talab qilinmaydi. Shartnomaning haqiqiyligiga bu holat ta’sir qilmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 1338,
+   "from_batch": "37",
+   "why_rejected": "kalit so'z sizishi: prokuratura",
+   "lockType": false,
+   "original": {
+    "id": 1338,
+    "type": "single",
+    "stem": "Prokuratura qanday tizim sifatida ta’riflangan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Sud hokimiyati tarkibiga kiruvchi, Oliy sudga bo‘ysunuvchi tizim",
+      "Hududiy mustaqil organlar to‘plami, har biri alohida hisobdor",
+      "Bosh prokuror rahbarlik qiladigan yagona markazlashtirilgan tizim",
+      "Vazirlar Mahkamasiga bo‘ysunuvchi ijro hokimiyati organlari tizimi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-modda: prokuratura — Bosh prokuror rahbarlik qiladigan prokuratura organlarining yagona markazlashtirilgan tizimidir.",
+    "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+    "difficulty": 2,
+    "document_id": 23,
+    "pool": "practice",
+    "doc": "“Prokuratura to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi prokuraturasi qanday tizimdan iborat?",
+    "payload": {
+     "options": [
+      "Oliy sud rahbarlik qiladigan huquqni muhofaza qiluvchi organlarning tizimi",
+      "Bosh prokuror rahbarlik qiladigan prokuratura organlarining yagona markazlashtirilgan tizimi",
+      "Adliya vaziri rahbarlik qiladigan nazorat organlarining markazlashtirilgan tizimi",
+      "Senat rahbarlik qiladigan hududiy prokuraturalarning bir-biridan mustaqil tizimlari majmui"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-modda: «O‘zbekiston Respublikasi prokuraturasi O‘zbekiston Respublikasi Bosh prokurori rahbarlik qiladigan prokuratura organlarining yagona markazlashtirilgan tizimidir». Oliy sud sud hokimiyatiga rahbarlik qiladi, prokuratura unga bo‘ysunmaydi. Adliya vaziri prokuratura tizimiga rahbarlik qilmaydi. Senat Bosh prokuror tayinlanishini ma’qullaydi va u Senat oldida hisobdor, ammo hududiy prokuraturalar mustaqil tizimlar emas — ular yagona markazlashgan tizimning qismi.",
+    "source_note": "“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": 2940,
+   "from_batch": "38",
+   "why_rejected": "kalit so'z sizishi: imzosi",
+   "lockType": false,
+   "original": {
+    "id": 2940,
+    "type": "case",
+    "stem": "Bu mumkinmi?",
+    "context": "Siyosiy partiya Adliya vazirligida saylov kampaniyasi boshlanganligi e’lon qilingan kundan 3 oy oldin ro‘yxatga olindi va nomzod ko‘rsatmoqchi.",
+    "payload": {
+     "options": [
+      "Ha — nomzod ko‘rsatish kunigacha ro‘yxatdan o‘tgan bo‘lsa yetarli",
+      "Yo‘q — kamida 4 oy oldin ro‘yxatga olingan bo‘lishi shart",
+      "Ha — MSK ruxsati bilan, ro‘yxatga olish muddatidan qat’i nazar",
+      "Faqat mahalliy kengashlar saylovida, 2 oy oldin ro‘yxatda bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Kodeks kamida to‘rt oylik muddatni talab qiladi — 3 oy yetarli emas.",
+    "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 62 va 68-moddalar",
+    "difficulty": 3,
+    "document_id": 25,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 68-moddasi) Siyosiy partiya Adliya vazirligida 2028-yil 1-iyunda ro‘yxatga olingan. Qonunchilik palatasiga saylov kampaniyasi boshlanganligi 2029-yil 20-iyulda e’lon qilindi. Partiya o‘zining saylovda ishtirok etishini qo‘llab-quvvatlovchi 38 500 saylovchi imzosini to‘pladi (hech bir viloyatdan 3 000 tadan ko‘p emas). Partiya deputatlikka nomzodlar ko‘rsata oladimi?",
+    "payload": {
+     "options": [
+      "Ha — u kampaniya e’lonidan kamida to‘rt oy oldin ro‘yxatga olingan",
+      "Ha — Qonunchilik palatasi saylovi uchun imzo to‘plash talab qilinmaydi",
+      "Yo‘q — partiya kamida ikki yil oldin ro‘yxatga olingan bo‘lishi kerak",
+      "Yo‘q — kamida qirq ming saylovchining imzosi to‘plangan bo‘lishi kerak"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "68-modda: partiya «…kamida to‘rt oy oldin… Adliya vazirligi tomonidan ro‘yxatga olingan va… kamida qirq ming saylovchining imzosini to‘plagan taqdirdagina deputatlikka nomzodlar ko‘rsatishi mumkin». Ro‘yxatga olish sharti bajarilgan (13 oydan ortiq), lekin 38 500 < 40 000 — imzo sharti bajarilmagan. Bitta hududdan imzo 40 000 ning 8 foizi, ya’ni 3 200 dan oshmasligi kerak — bu yerda buzilmagan. Ikki yil talabi Kodeksda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Saylov kodeksi, 68-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2661,
+   "from_batch": "40",
+   "why_rejected": "kalit so'z sizishi: rinbosar",
+   "lockType": false,
+   "original": {
+    "id": 2661,
+    "type": "single",
+    "stem": "Vazir bo‘lmagan vaqtda uning vakolatlarini kim amalga oshiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi tomonidan vaqtincha tayinlangan vakil, Bosh vazir farmoyishiga asosan",
+      "Vazirning birinchi o‘rinbosari, u ham bo‘lmasa — vazir buyrug‘iga asosan boshqa o‘rinbosar",
+      "Eng katta hududiy boshqarma rahbari, u ham bo‘lmasa — Hayat raisi o‘rinbosari",
+      "Hayat raisi, u ham bo‘lmasa — Vazirlar Mahkamasi belgilagan boshqa mansabdor shaxs"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Nizomga ko‘ra vakolatlar birinchi o‘rinbosarga o‘tadi.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 14–18-bandlar",
+    "difficulty": 2,
+    "document_id": 28,
+    "pool": "practice",
+    "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 18-bandi) Adliya vaziri xorijiy xizmat safarida, vazirning birinchi o‘rinbosari esa mehnat ta’tilida. Shu davrda vazir vakolatlarini kim amalga oshiradi?",
+    "payload": {
+     "options": [
+      "Vazir buyrug‘iga asosan boshqa o‘rinbosar",
+      "Vazirlar Mahkamasi tayinlagan vaqtincha vakil",
+      "Hay’at qaroriga ko‘ra hay’at a’zolaridan biri",
+      "Toshkent shahar adliya boshqarmasi boshlig‘i"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-band: «Vazir bo‘lmagan vaqtda uning vakolatlari vazirning birinchi o‘rinbosari tomonidan, u bo‘lmagan vaqtda esa vazir buyrug‘iga asosan boshqa o‘rinbosar tomonidan amalga oshiriladi». Birinchi o‘rinbosar ham yo‘qligi sababli vakolatlar vazir buyrug‘i bilan belgilangan boshqa o‘rinbosarga o‘tadi. Vazirlar Mahkamasi vakili, hay’at a’zosi yoki hududiy boshqarma boshlig‘i bu tartibda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 18-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 69,
+   "from_batch": "40",
+   "why_rejected": "kalit so'z sizishi: xalqaro, shartnoma",
+   "lockType": false,
+   "original": {
+    "id": 69,
+    "type": "single",
+    "stem": "Xalqaro shartnoma va milliy qonun ziddiyatida nima qo‘llaniladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Xalqaro shartnoma qoidalari",
+      "Sud tanlaydi",
+      "Milliy qonun",
+      "Prezident hal qiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 15-moddasi va qonunning umumiy qoidalari.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir",
+    "difficulty": 2,
+    "document_id": 29,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Agar O‘zbekiston Respublikasi tomonidan chet davlat bilan tuzilgan kelishuvda O‘zbekiston Respublikasining qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qaysi qoidalar qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "Xalqaro shartnoma qoidalari",
+      "Milliy qonunchilik qoidalari",
+      "Ikkalasidan sud tanlagan qoidalar",
+      "Oliy Majlis qarori bilan tanlangan qoidalar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi». Xuddi shu qoida Konstitutsiyaning 15-moddasida ham mustahkamlangan. Milliy qonunchilik bu holatda ustun bo‘lmaydi. Qonun qoidani sud yoki parlament tanlashiga emas, to‘g‘ridan-to‘g‘ri xalqaro shartnomaga ustunlik beradi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": 2529,
+   "from_batch": "41",
+   "why_rejected": "kalit so'z sizishi: vakolatlar",
+   "lockType": false,
+   "original": {
+    "id": 2529,
+    "type": "single",
+    "stem": "Kimlarga vakolatlar guvohnomasi talab qilinmaydi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Barcha vazirlar va davlat qo‘mitalari raislariga",
+      "Prezident, Bosh vazir va Tashqi ishlar vaziriga",
+      "Faqat Prezidentga, Bosh vazir va vazirga talab qilinadi",
+      "Senat Raisi va Qonunchilik palatasi Spikeriga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 16-modda",
+    "difficulty": 2,
+    "document_id": 29,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Prezident qarori asosida Energetika vaziri o‘rinbosari Qozog‘iston bilan davlatlararo bitimni imzolash uchun Ostonaga yuborildi. Uning muzokaralar olib borish va bitimni imzolash vakolatlari qanday tasdiqlanadi?",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vaziri rasmiylashtirgan vakolatlar to‘g‘risidagi guvohnoma bilan",
+      "Energetika vaziri imzolagan va vazirlik muhri bilan tasdiqlangan ishonchnoma bilan",
+      "Hech qanday hujjat talab qilinmaydi — Prezident qarorining o‘zi yetarli",
+      "Adliya vazirligi tasdiqlagan va notarial tartibda guvohlantirilgan ishonchnoma bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: muzokaralar olib borish va imzolash vakolatlari 14-moddaga muvofiq qabul qilingan qarorlar asosida «tashqi ishlar vaziri tomonidan vakolatlar to‘g‘risidagi guvohnomani rasmiylashtirish orqali tasdiqlanadi», guvohnoma shaklini Tashqi ishlar vazirligi tasdiqlaydi. Vakolatlarini ko‘rsatish zaruratisiz imzolash huquqi 16-moddada faqat Prezident, Bosh vazir va tashqi ishlar vaziriga berilgan, vazir o‘rinbosariga emas. Vazirlik ishonchnomasi yoki notarial ishonchnoma Qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 1938,
+   "from_batch": "42",
+   "why_rejected": "kalit so'z sizishi: chiqindi",
+   "lockType": false,
+   "original": {
+    "id": 1938,
+    "type": "single",
+    "stem": "Tabiatni muhofaza qonuniga ko'ra, qaysi harakat taqiqlangan hududlarda ruxsat etilmaydi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Sayr qilish va piyoda yurish — har doim taqiqlangan",
+      "Ov, o'simlik terish, qurilish — qo'riqxona qoidalariga bog'liq",
+      "Fotosurat va video olish — hamma joyda taqiqlangan",
+      "Ilmiy kuzatish — har qanday holatda taqiqlangan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Tabiatni muhofaza qonuni: qo'riqxonalarda ov, o'simlik terish va qurilish qat'iyan taqiqlangan.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 30,
+    "pool": "practice",
+    "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) “Saroy qurilish” MChJ qurilish chiqindilarini shahar chetidagi rekreatsiya maqsadlariga mo‘ljallangan yerda vaqtincha saqlashni rejalashtirdi. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "rekreatsiya yerida hokim ruxsati bilan saqlash mumkin",
+      "rekreatsiya yerida chiqindi saqlash taqiqlanadi",
+      "rekreatsiya yerida olti oygacha saqlash mumkin",
+      "rekreatsiya yerida faqat ko‘mish taqiqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "45-modda: «Chiqindilarni aholi punktlari yerlarida, tabiatni muhofaza qilish, sog‘lomlashtirish, rekreatsiya maqsadlariga mo‘ljallangan yerlarda … saqlash va bunday joylarga ko‘mib tashlash taqiqlanadi». Taqiq ham saqlashga, ham ko‘mishga tegishli; hokim ruxsati yoki vaqtinchalik (olti oylik) saqlash istisnosi moddada yo‘q.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 45-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 574,
+   "from_batch": "43",
+   "why_rejected": "tekshiruvchi: Javob savol matnidan topiladi: stemdagi «noqonuniy avtopoyga» yagona haydovchilikka oid variant «Eng tartibli yosh haydovchi»ga to‘g‘ridan-to‘g‘ri ishora qiladi, qolgan distraktorlar avtomobil/yo‘l harakati bilan bog‘liq emas — Konsepsiyani bilmasdan ham yechiladi.",
+   "lockType": false,
+   "original": {
+    "id": 574,
+    "type": "single",
+    "stem": "Farmonda yoshlarga huquqiy tarbiyada qaysi metod asosiy hisoblanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat jazo va qo'rqitish orqali qonunga bo'ysundirish metodi",
+      "Bilim, ko'nikma va munosabat shakllantirish (ta'lim-tarbiya metodi)",
+      "Faqat ommaviy namoyishlar va tadbirlar o'tkazish metodi",
+      "Faqat internet orqali masofaviy ma'lumot tarqatish metodi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "PF-5618: yoshlarga huquqiy tarbiyada bilim berish, ko'nikma shakllantirish va ijobiy munosabat tarbiyalash asosiy yo'l.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 31,
+    "pool": "practice",
+    "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining III bo‘limi 1-bobi, «Ta’lim muassasalarida huquqiy savodxonlikni oshirish» yo‘nalishi 17-bandi) Kollej o‘quvchisi 17 yoshli Jasur do‘stlari bilan tunda shahar ko‘chasida noqonuniy avtopoyga uyushtirdi. Kollej rahbariyati yoshlar o‘rtasida bunday noxush hodisalarning oldini olish uchun Konsepsiyada nazarda tutilgan loyihani joriy etmoqchi. Bu qaysi loyiha?",
+    "payload": {
+     "options": [
+      "«Eng tartibli yosh haydovchi»",
+      "«Fidokor yoshlar» jamoatchilik patruli",
+      "«Street law» (Ko‘cha huquqi)",
+      "«Huquq bilimdonlari» klubi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-band: «Yoshlar tomonidan sodir etilayotgan yo‘l harakati qoidalarini buzish, noqonuniy avtopoygalar o‘tkazish va boshqa noxush hodisalarning oldini olish maqsadida “Eng tartibli yosh haydovchi” loyihasini tashkil etish». «Fidokor yoshlar» — mahallalardagi jamoatchilik patrul guruhlari; «Street law» — yoshlarga o‘z huquqlarini himoya qilish mexanizmlarini o‘rgatish loyihasi; «Huquq bilimdonlari» — o‘rta maxsus ta’limdagi yoshlar huquqiy klublari va oliy ta’limdagi ko‘rik-tanlov nomi.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, ta’lim muassasalari yo‘nalishi, 17-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 1447,
+   "from_batch": "43",
+   "why_rejected": "tekshiruvchi: Javob savol matnidan topiladi: stemda aholi «...tushuntirish berilishini so‘rab murojaat qildi» va «qiziqtirgan mavzular» deyilgan, bu to‘g‘ridan-to‘g‘ri «So‘rov bo‘yicha huquqiy targ‘ibot» nomini beradi (kalit lex.uz bo‘yicha to‘g‘ri — III bo‘lim 1-bob 5-yo‘nalish 6-band, lekin so‘z sizishi bor).",
+   "lockType": false,
+   "original": {
+    "id": 1447,
+    "type": "single",
+    "stem": "Farmonda tadbirkorlar uchun huquqiy savodxonlikni kim oshiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat soliq organlari va bojxona xizmati",
+      "Adliya vazirligi, savdo-sanoat palatalari",
+      "Faqat prokuratura va sud organlari",
+      "Faqat moliya organlari va tijorat banklari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "PF-5618: tadbirkorlar uchun Adliya vazirligi va Savdo-sanoat palatalari birgalikda ishchi.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 31,
+    "pool": "practice",
+    "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining III bo‘limi 1-bobi, «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi 6-bandi) Andijon tumanidagi «Yangi hayot» mahallasi aholisi, jumladan tadbirkor Sherzod, yer olish va ijara masalalari bo‘yicha aynan o‘zlarini qiziqtirgan mavzularda huquqiy tushuntirish berilishini so‘rab murojaat qildi. Konsepsiyaning aholining kundalik ehtiyojidan kelib chiqib, ularni qiziqtirgan mavzular bo‘yicha amalga oshiriladigan loyihasini belgilang.",
+    "payload": {
+     "options": [
+      "«So‘rov bo‘yicha huquqiy targ‘ibot»",
+      "«Huquqiy axborot kuni»",
+      "«Eng yaxshi huquq targ‘ibotchisi»",
+      "«Jinoyat olamidan qaytish»"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-band: «Aholining kundalik ehtiyojidan kelib chiqib, ularni qiziqtirgan huquqiy mavzular bo‘yicha “So‘rov bo‘yicha huquqiy targ‘ibot” loyihasini amalga oshirish». «Huquqiy axborot kuni» — mahallada rejalashtirilgan yo‘nalish bo‘yicha aniq bir kunda mutaxassislar tushuntirish beradigan loyiha; «Eng yaxshi huquq targ‘ibotchisi» — huquq targ‘ibotchilarini rag‘batlantirish tanlovi (7-band); «Jinoyat olamidan qaytish» — jazoni ijro etish muassasalaridagi ma’rifiy-huquqiy mashg‘ulot (19-band).",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi, 6-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 2693,
+   "from_batch": "44",
+   "why_rejected": "tekshiruvchi: Javob stemning o‘zidan topiladi: «Oliy Majlis palatalariga ... ___ nazoratini» — Oliy Majlis parlament ekanini bilgan har kim «parlament»ni tanlaydi (8-band matni to‘g‘ri, lekin savol qonunni bilmasdan yechiladi).",
+   "lockType": false,
+   "original": {
+    "id": 2693,
+    "type": "fill_blank",
+    "stem": "PF-5618 farmoni ___-yil 9-yanvarda qabul qilingan.",
+    "context": null,
+    "payload": {
+     "options": [
+      "2019",
+      "2018",
+      "2020",
+      "2017"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2019-yil.",
+    "source_note": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+    "difficulty": 2,
+    "document_id": 31,
+    "pool": "practice",
+    "doc": "“Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimini tubdan takomillashtirish to‘g‘risida”gi Prezident farmoni",
+    "lockType": false
+   },
+   "draft": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 8-bandi) Oliy Majlis palatalariga davlat organlari va tashkilotlarining huquqiy targ‘ibotni amalga oshirish hamda aholining huquqiy savodxonligini oshirish bo‘yicha faoliyati ustidan ta’sirchan ___ nazoratini yo‘lga qo‘yish tavsiya etilgan.",
+    "payload": {
+     "options": [
+      "jamoatchilik",
+      "parlament",
+      "prokuror",
+      "idoraviy"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-band: «O‘zbekiston Respublikasi Oliy Majlis palatalariga davlat organlari va tashkilotlarining huquqiy targ‘ibotni amalga oshirish... faoliyati ustidan ta’sirchan parlament nazoratini yo‘lga qo‘yish tavsiya etilsin». Jamoatchilik nazoratini ta’minlashda OAV rolini oshirish 17-bandda boshqa organlarga yuklangan; prokuror va idoraviy nazorat 8-bandda tilga olinmagan.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 8-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "items": [
+  {
+   "id": 700,
+   "type": "single",
+   "stem": "Kodekslarda belgilangan normalarga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Fuqarolik kodeksining 2 va 150-moddalari, Oila kodeksining 15-moddasi, Jinoyat kodeksining 17-moddasi)",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Oila kodeksiga ko‘ra nikoh yoshi erkaklar va ayollar uchun o‘n sakkiz yosh etib belgilanadi",
+     "2) Fuqarolik kodeksiga ko‘ra soliq munosabatlariga, qonunchilikda boshqacha hol nazarda tutilmagan bo‘lsa, fuqarolik qonunchiligi qo‘llaniladi",
+     "3) Jinoyat kodeksiga ko‘ra jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladi",
+     "4) Fuqarolik kodeksiga ko‘ra umumiy da’vo muddati besh yil",
+     "5) Fuqarolik kodeksiga ko‘ra fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 895,
+   "type": "single",
+   "stem": "Ayblanuvchi Bobur advokat bilan bir qatorda akasi Shavkatning ham himoyachi sifatida ishda qatnashishini so‘radi. Shavkat advokat emas, ish sudgacha bo‘lgan bosqichda. Shavkatning himoyachi sifatida ishtirok etishiga qanday asosda yo‘l qo‘yiladi? (O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 49-moddasi)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bobur iltimosnomasi bo‘yicha prokurorning roziligi asosida",
+     "Bobur iltimosnomasi bo‘yicha tergovchining qarori asosida",
+     "Advokatlar palatasi hududiy boshqarmasining orderi asosida",
+     "Shavkatning notarial tasdiqlangan ishonchnomasi asosida"
+    ]
+   }
+  },
+  {
+   "id": 2872,
+   "type": "single",
+   "stem": "Jinoyat kodeksi 246-moddasining birinchi qismiga ko‘ra kontrabanda predmetiga oid quyidagi fikrlardan qaysilari XATO? (O‘zbekiston Respublikasi Jinoyat kodeksining 246-moddasi)",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) portlatish qurilmalari kontrabanda predmeti hisoblanadi",
+     "2) katta miqdordagi chet el valyutasi kontrabanda predmeti hisoblanadi",
+     "3) psixotrop moddalar va ularning analoglari kontrabanda predmeti hisoblanadi",
+     "4) aksiz to‘lanadigan tamaki va alkogol mahsulotlari kontrabanda predmeti hisoblanadi",
+     "5) diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallar kontrabanda predmeti hisoblanadi"
+    ],
+    "options": [
+     "1, 4",
+     "2, 4",
+     "3, 5",
+     "2, 3"
+    ]
+   }
+  },
+  {
+   "id": 3004,
+   "type": "single",
+   "stem": "Hokimiyatlar bo‘linishi prinsipi va uning Konstitutsiyada mustahkamlanishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Konstitutsiyasining 11, 91, 114 va 130-moddalari)",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat hokimiyatining tizimi hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi",
+     "2) qonun chiqaruvchi hokimiyatni O‘zbekiston Respublikasi Oliy Majlisi amalga oshiradi",
+     "3) ijro etuvchi hokimiyatni O‘zbekiston Respublikasi Oliy Majlisi Senati amalga oshiradi",
+     "4) sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatdan, siyosiy partiyalardan mustaqil holda ish yuritadi",
+     "5) odil sudlovni sudlar va prokuratura organlari amalga oshiradi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 3",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 194,
+   "type": "fill_blank",
+   "stem": "Jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ___ o‘tkazishi mumkin. (“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi)",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat boshqaruvi organlari",
+     "ommaviy axborot vositalari",
+     "xalq deputatlari Kengashlari",
+     "huquqni muhofaza qiluvchi organlar"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1314 @@
+{
+ "batch": 3,
+ "items": [
+  {
+   "id": 3052,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; kazus ismli qilindi, beshinchi fikr (berib turiladigan tovar — 3 kun) qo‘shildi, kombinatsiyalar yangilandi; fakt 15-moddaga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Malika kafolat muddati tugamagan televizoridagi nuqsonni bepul bartaraf etishni 2026-yil 1-aprelda sotuvchidan talab qildi. Ushbu holatga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sotuvchi nuqsonni talab qo‘yilgan paytdan e’tiboran yigirma kun ichida bepul bartaraf etishi lozim;",
+      "2) agar talab ishlab chiqaruvchiga qo‘yilganida, u nuqsonni o‘n kun ichida bepul bartaraf etishi lozim bo‘lardi;",
+      "3) kafolat muddati Malika tovardan foydalana olmagan davrga uzaytiriladi va bu davr televizor ta’mirdan qaytarilgan kundan hisoblanadi;",
+      "4) ta’mir vaqtida shunday tovarni berib turish talabi kechiktirilgan har bir kun uchun sotuvchi tovar narxining 0,5 foizi miqdorida penya to‘laydi;",
+      "5) Malikaning talabiga ko‘ra ta’mir vaqtida foydalanish uchun ayni shunday markali televizor nuqsonli tovar qaytarilganidan keyin uch kun ichida berib turiladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: «Tovarda kafolat muddatida topilgan nuqsonlarni sotuvchi … yigirma kun ichida, ishlab chiqaruvchi esa, o‘n kun ichida bepul bartaraf etishi lozim» — 1 va 2 to‘g‘ri. Ta’mir vaqtida foydalanish uchun ayni shunday tovar nuqsonli tovar qaytarilganidan keyin uch kun ichida berib turiladi — 5 to‘g‘ri. Kafolat muddati uzaytiriladigan davr ta’mirdan qaytarilgan kundan emas, iste’molchi nuqsonni bartaraf etish talabi bilan murojaat etgan kundan hisoblanadi — 3 xato. Berib turish talabi kechiktirilganda penya tovar narxining 0,5 emas, bir foizi miqdorida — 4 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 15-modda: «…сотувчи … йигирма кун ичида, ишлаб чиқарувчи эса, ўн кун ичида бепул бартараф этиши лозим»; «…қайтариб берилганидан кейин уч кун ичида … бериб турилади»; «…товар нархининг бир фоизи миқдорида … неустойка (пеня)»"
+  },
+  {
+   "id": 3105,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; ism qo‘shildi, chalg‘ituvchilar 14-moddaning boshqa muddatlari (20 kun, bir oy) va 12¹-moddadagi 0,5 foizdan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Aziz sotib olgan changyutgichda ishlab chiqarish nuqsoni aniqlandi va u 2026-yil 4-mayda sotuvchidan uni ayni shunday markali changyutgichga almashtirishni talab qildi. Sotuvchida bunday model bor, tovar sifatini qo‘shimcha tekshirish zarurati yo‘q. Sotuvchi almashtirishni eng kech qachongacha amalga oshirishi shart va muddatni o‘tkazib yuborsa, qancha neustoyka (penya) to‘laydi?",
+    "payload": {
+     "options": [
+      "11-maygacha; har bir kun uchun tovar bahosining 1 foizi",
+      "24-maygacha; har bir kun uchun tovar bahosining 1 foizi",
+      "11-maygacha; har bir kun uchun tovar bahosining 0,5 foizi",
+      "4-iyungacha; har bir kun uchun tovar bahosining 1 foizi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda: sotuvchi nuqsonli tovarni ayni shunday markali tovarga «yetti kunlik muddatda», qo‘shimcha tekshirish zarur bo‘lsa — yigirma kun ichida almashtirib berishi shart; muddatning o‘tkazib yuborilgan har bir kuni uchun «tovar bahosining bir foizi» miqdorida neustoyka to‘lanadi. 4-may + 7 kun = 11-may. 24-may — qo‘shimcha tekshiruv uchun 20 kunlik muddat; 4-iyun — bunday tovar bo‘lmaganda qo‘llanadigan bir oylik muddat. 0,5 foiz — 12¹-moddadagi tovarni topshirish muddati buzilganidagi penya.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 14-modda: «…етти кунлик муддатда, … қўшимча равишда текшириш зарур бўлганида эса … йигирма кун ичида алмаштириб бериши шарт»; «…товар баҳосининг бир фоизи миқдорида неустойка (пеня) тўлайди»"
+  },
+  {
+   "id": 3218,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; «A.» va «B.» o‘rniga ismlar, sanalar saqlandi; 13 va 19-moddalarga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13, 19-moddalari) Anvar 2026-yil 10-fevralda kafolat muddati va yaroqlilik muddati belgilanmagan elektr choynak sotib oldi. Bahodir ustaxonada kostyum tiktirib, bajarilgan ishni 2026-yil 15-yanvarda qabul qilib oldi; ish uchun kafolat muddati belgilanmagan. Ikkala holatda ham nuqson 2026-yil 25-iyulda aniqlandi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "ikkalasi ham nuqsonni bepul bartaraf etishni talab qilishga haqli, chunki nuqson bir yil ichida aniqlangan",
+      "faqat Anvar talab qo‘yishga haqli, chunki kafolatsiz tovar bo‘yicha nuqson olti oy ichida aniqlangan",
+      "faqat Bahodir talab qo‘yishga haqli, chunki bajarilgan ish bo‘yicha talab muddati ikki yil",
+      "hech biri haqli emas, chunki kafolat muddati belgilanmagan bo‘lsa, talab qo‘yib bo‘lmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: nuqsonlar «kafolat muddati va yaroqlilik muddati belgilanmagan tovarlar bo‘yicha olti oy mobaynida» aniqlansa, iste’molchi talab qo‘yadi: 10-fevraldan olti oy 10-avgustda tugaydi, 25-iyul shu davrga kiradi. 19-modda: kafolat muddati bo‘lmasa, ish qabul qilingan kundan olti oy — 15-yanvardan 15-iyulgacha, ya’ni Bahodirning muddati o‘tgan. Bir yillik muddat qonunda yo‘q; ikki yillik muddat faqat ko‘chmas mulkka (imoratga) taalluqli. Kafolat yo‘qligi talabni istisno qilmaydi — qonun aynan shu holat uchun olti oy belgilagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13, 19-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 13-modda: «кафолат муддати ва яроқлилик муддати белгиланмаган товарлар бўйича олти ой мобайнида»; 19-модда: «кафолат муддати бўлмаган тақдирда эса, иш (хизмат) қабул қилиб олинган кундан эътиборан олти ой давомида»"
+  },
+  {
+   "id": 3291,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; qisqa kazus shakliga keltirildi (open turi saqlandi).",
+   "new": {
+    "type": "open",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Dilnoza 2026-yil 2-martda do‘kondan maqbul sifatli sport sumkasi sotib oldi, lekin sumka rangi unga yoqmadi. Sumkadan foydalanilmagan, qadog‘i va cheki saqlangan. Dilnoza sumkani shu sotuvchidan ayni shunday tovarga almashtirib olishga xarid qilgan kunidan e’tiboran necha kun ichida haqli? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "10 kun",
+      "o‘n",
+      "o‘n kun",
+      "o'n",
+      "o'n kun"
+     ]
+    },
+    "explanation": "18-modda: «Iste’molchi maqbul sifatli nooziq-ovqat tovarini xarid qilgan kunidan e’tiboran o‘n kun ichida … almashtirib olishga … haqli». Talab tovardan foydalanilmagan, qadog‘i bilan qaytarilgan va xarid tasdiqlangan bo‘lsa qanoatlantiriladi; bunday tovar sotuvda bo‘lmasa, pul qaytariladi. Yetti kun — nuqsonli tovarni almashtirish muddati (14-modda), u maqbul sifatli tovarga taalluqli emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4704 18-модда: «…мақбул сифатли ноозиқ-овқат товарини харид қилган кунидан эътиборан ўн кун ичида … алмаштириб олишга … ҳақли»"
+  },
+  {
+   "id": 3292,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; kazusga aylantirildi, open (raqam) turi saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Sardorga sotilgan muzlatkichda nuqson aniqlandi va u tovarni almashtirishni talab qildi. Qonunga ko‘ra vazni necha kilogrammdan ziyod bo‘lgan tovarni almashtirish uchun eltish va iste’molchiga qaytarib keltirish sotuvchi (ishlab chiqaruvchi) kuchi va hisobidan amalga oshiriladi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "5",
+     "accepted": [
+      "5",
+      "5 kg",
+      "besh",
+      "besh kilogramm",
+      "5 kilogramm"
+     ]
+    },
+    "explanation": "17-modda: «Hajmi katta yoki vazni besh kilogrammdan ziyod tovarni ta’mirlash, narxini tushirish, almashtirish uchun eltish va … qaytarib keltirib berish sotuvchining (ishlab chiqaruvchining) kuchi bilan va uning hisobidan amalga oshiriladi». Bu majburiyat bajarilmasa, iste’molchi tovarni o‘zi eltishi mumkin, xarajatlarini esa sotuvchi (ishlab chiqaruvchi) qoplaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 17-модда: «Ҳажми катта ёки вазни беш килограммдан зиёд товарни … элтиш … сотувчининг (ишлаб чиқарувчининг) кучи билан ва унинг ҳисобидан амалга оширилади»"
+  },
+  {
+   "id": 3321,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; ism qo‘shildi, hisob va chalg‘ituvchilar 12¹ hamda 14–15-moddalarga solishtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12¹-moddasi) Rustam onlayn do‘kondan bahosi 2 000 000 so‘m bo‘lgan kir yuvish mashinasini sotib oldi. Oldi-sotdi shartnomasida topshirish sanasi belgilangan, vaqt birligi sifatida kun ko‘rsatilgan edi. Sotuvchi tovarni shartnomadagi sanadan 4 kun kechiktirib topshirdi. Rustam qonunga ko‘ra qancha penya talab qilishga haqli?",
+    "payload": {
+     "options": [
+      "40 000 so‘m",
+      "80 000 so‘m",
+      "100 000 so‘m",
+      "400 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12¹-modda: sotuvchi «kechiktirilgan har bir vaqt birligi … uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida» penya to‘laydi, uning umumiy summasi topshirilmagan tovar bahosidan oshmasligi kerak: 2 000 000 × 0,5% × 4 = 40 000 so‘m. 80 000 so‘m — 14–15-moddalardagi bir foizlik neustoyka stavkasi bilan hisoblangan; 100 000 va 400 000 so‘m — stavka yoki kunlar soni noto‘g‘ri olingan. Penya to‘lash zararni qoplashdan ozod etmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 12¹-модда: «…ҳар бир вақт бирлиги … учун мажбуриятнинг бажарилмаган қисмининг 0,5 фоизи миқдорида истеъмолчига пеня тўлайди…» (2025-yil 2-noyabrdan kuchga kirgan)"
+  },
+  {
+   "id": 3415,
+   "action": "rewrite",
+   "reason": "Oddiy savol va manba qavsi yo‘q edi; 29-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi (sudlov va davlat boji normalari).",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Iste’molchilarning huquqlarini sud orqali himoya qilish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) iste’molchi o‘z huquqlarining buzilishi bilan bog‘liq da’vo bo‘yicha davlat boji to‘lashdan ozod qilinadi;",
+      "2) iste’molchilarning jamoat birlashmasi iste’molchilarning noma’lum doirasi manfaatlarini ko‘zlab qo‘zg‘atgan da’vo bo‘yicha davlat boji to‘lamaydi;",
+      "3) iste’molchining da’vosi, agar qonunchilikda boshqacha qoida belgilanmagan bo‘lsa, faqat javobgar joylashgan yerdagi sudga taqdim etiladi;",
+      "4) tovar xavfsizligi ustidan nazoratni amalga oshiruvchi davlat organi iste’molchi manfaatini ko‘zlab da’vo qo‘zg‘atsa, davlat bojini umumiy tartibda to‘laydi."
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda: «Iste’molchilar o‘z huquqlarining buzilishi bilan bog‘liq da’volar bo‘yicha, shuningdek, … nazoratni amalga oshiruvchi davlat organlari, iste’molchilarning jamoat birlashmalari … da’volar bo‘yicha davlat boji to‘lashdan ozod qilinadilar» — 1 va 2 to‘g‘ri, 4 xato (nazorat organlari ham ozod). Da’vo faqat javobgar joylashgan yerdagi sudga emas: javobgar, iste’molchi joylashgan yoki zarar yetkazilgan joydagi sudga taqdim etiladi — 3 xato.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4704 29-модда: «Даъволар … жавобгар, истеъмолчи жойлашган ердаги ёки зарар етказилган жойдаги судга тақдим этилади»; «…давлат божи тўлашдан озод қилинадилар»"
+  },
+  {
+   "id": 3511,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; kazusga aylantirildi, open (raqam) turi saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Nodiraga kvartira 2025-yil 1-iyulda o‘tkazildi; oldi-sotdi shartnomasida nuqsonlarni aniqlash uchun alohida muddat nazarda tutilmagan. Kvartiradagi nuqsonlar kvartira o‘tkazilgan kundan e’tiboran necha yil mobaynida aniqlansa, Nodira 13-moddaning birinchi qismidagi talablarni qo‘yishga haqli? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2",
+     "accepted": [
+      "2",
+      "2 yil",
+      "ikki",
+      "ikki yil"
+     ]
+    },
+    "explanation": "13-moddaning ikkinchi qismi: nuqsonlar «ko‘chmas mulk iste’molchiga o‘tkazilgan kundan e’tiboran ikki yil mobaynida, agar shartnomada bundan uzoqroq muddat nazarda tutilmagan bo‘lsa» aniqlansa, iste’molchi talab qo‘yishi mumkin. Olti oy — kafolat va yaroqlilik muddati belgilanmagan tovarlar uchun; mavsumiy tovarlar uchun muddatni Hukumat belgilaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 13-модда: «кўчмас мулк истеъмолчига ўтказилган кундан эътиборан икки йил мобайнида, агар шартномада бундан узоқроқ муддат назарда тутилмаган бўлса»"
+  },
+  {
+   "id": 3512,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; kazusga aylantirildi, open (raqam) turi saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) «Texnomash» MChJ ishlab chiqargan kir yuvish mashinasi uchun xizmat muddati belgilanmagan. Korxona 2026-yil 1-martda bu modelni ishlab chiqarishdan olib tashladi. Qonunga ko‘ra korxona shu paytdan e’tiboran necha yil mobaynida mazkur model uchun yetarli hajmda ehtiyot qismlar ishlab chiqarishi va savdo hamda ta’mirlash tashkilotlariga yetkazib berishi shart? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "10 yil",
+      "o‘n",
+      "o‘n yil",
+      "o'n",
+      "o'n yil"
+     ]
+    },
+    "explanation": "11-modda: ishlab chiqaruvchi ehtiyot qismlarni «tovarning xizmat muddati mobaynida, bunday muddat bo‘lmagan taqdirda esa, tovar ishlab chiqarishdan olib tashlangan paytdan e’tiboran o‘n yil mobaynida» ishlab chiqarishi va yetkazib berishi shart. Xizmat muddati belgilanmagani uchun o‘n yillik muddat qo‘llanadi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4704 11-модда: «…бундай муддат бўлмаган тақдирда эса, товар ишлаб чиқаришдан олиб ташланган пайтдан эътиборан ўн йил мобайнида етарли ҳажмда ва турда эҳтиёт қисмлари ишлаб чиқариши…»"
+  },
+  {
+   "id": 3025,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda faqat izohda); ism va yosh saqlandi, 17-moddaning amaldagi ro‘yxatiga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) Jinoyat sodir etgan paytda 15 yoshga to‘lgan Sardor 2026-yil 3-avgustda bir necha qilmish sodir etdi. U quyidagi qilmishlardan qaysi biri uchun jinoiy javobgarlikka tortilishi MUMKIN?",
+    "payload": {
+     "options": [
+      "bezorilik (277-moddaning birinchi qismi)",
+      "badanga yengil shikast (109-modda)",
+      "o‘g‘rilik (169-moddaning birinchi qismi)",
+      "o‘zlashtirish yo‘li bilan talon-toroj (167-modda)"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-moddaning ikkinchi qismi: o‘n to‘rt yoshga to‘lgan shaxslar faqat sanab o‘tilgan jinoyatlar uchun javob beradi, ro‘yxatda «164 — 166, 169-moddalari» bor — o‘g‘rilik uchun javobgarlik 14 yoshdan. 277-moddaning faqat ikkinchi va uchinchi qismlari ro‘yxatga kiradi, oddiy bezorilik (birinchi qism) kirmaydi. 109 va 167-moddalar ro‘yxatda yo‘q — ular uchun javobgarlik umumiy qoidaga ko‘ra 16 yoshdan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111457 17-модда 2-қисм: «…104 — 106, 118, 119-моддалари, … 164 — 166, 169-моддалари, … 277-моддасининг иккинчи ва учинчи қисмларида назарда тутилган жиноятлар учун жавобгарликка тортиладилар»"
+  },
+  {
+   "id": 3037,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; kazus va hisob saqlandi, 64-moddaning to‘rtinchi qismiga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 64-moddasi) Bobur 2017-yil 10-martda qasddan og‘ir jinoyat sodir etdi (moddada 8 yilgacha ozodlikdan mahrum qilish nazarda tutilgan); u tergov va suddan yashirinmagan. 2020-yil 15-iyunda u qasddan uncha og‘ir bo‘lmagan yangi jinoyat sodir etdi. Birinchi (og‘ir) jinoyat uchun javobgarlikka tortish muddati qachon o‘tadi?",
+    "payload": {
+     "options": [
+      "2025-yil 10-martda",
+      "2028-yil 15-iyunda",
+      "2024-yil 15-iyunda",
+      "2031-yil 10-martda"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "64-modda: og‘ir jinoyat uchun muddat — sakkiz yil («v» band). «Agar og‘ir yoki o‘ta og‘ir jinoyat sodir etgan shaxs … muddatlar o‘tmasdan qasddan yangi jinoyat sodir etsa, muddatning o‘tishi uziladi» va muddat yangi jinoyat sodir etilgan kundan hisoblanadi: 15.06.2020 + 8 yil = 15.06.2028. 2025-yil — uzilish hisobga olinmagan; 2024-yil — yangi (uncha og‘ir) jinoyatning to‘rt yillik muddati; 2031-yil — o‘ta og‘ir jinoyat muddati (14 yil).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 64-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 64-модда: «в) оғир жиноят … — саккиз йил»; «Агар оғир ёки ўта оғир жиноят содир этган шахс … муддатлар ўтмасдан қасддан янги жиноят содир этса, муддатнинг ўтиши узилади»"
+  },
+  {
+   "id": 3057,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; mazmun 72-moddaning amaldagi oxirgi qismiga tekshirildi, stem aniqlashtirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 72-moddasi) Sud ozodlikdan mahrum qilish jazosini tayinlamoqda. Quyidagi shaxslardan qaysilariga shartli hukm qo‘llanishi MUMKIN? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "o‘ta og‘ir jinoyat uchun hukm qilinayotgan 45 yoshli erkak",
+      "o‘ta og‘ir jinoyat uchun hukm qilinayotgan 17 yoshli o‘smir",
+      "ilgari qasddan jinoyati uchun ozodlikdan mahrum etilgan, endi uncha og‘ir bo‘lmagan jinoyat uchun hukm qilinayotgan 30 yoshli erkak",
+      "ilgari qasddan jinoyati uchun ozodlikdan mahrum etilgan 52 yoshli ayol",
+      "o‘ta og‘ir jinoyat uchun hukm qilinayotgan 58 yoshli erkak",
+      "o‘ta og‘ir jinoyat uchun hukm qilinayotgan, ikkinchi guruh nogironligi bo‘lgan erkak"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      1,
+      3,
+      5
+     ]
+    },
+    "explanation": "72-modda: «Shartli hukm o‘ta og‘ir jinoyati uchun hukm qilinganlarga, shuningdek ilgari qasddan sodir etgan jinoyati uchun ozodlikdan mahrum etish jazosiga hukm qilingan shaxslarga nisbatan qo‘llanilmaydi, o‘n sakkiz yoshga to‘lmagan shaxslar, birinchi va ikkinchi guruh nogironligi bo‘lgan shaxslar, ayollar, shuningdek oltmish yoshdan oshgan shaxslar bundan mustasno». Shuning uchun 17 yoshli o‘smir, 52 yoshli ayol va II guruh nogironligi bo‘lgan erkakka shartli hukm qo‘llanishi mumkin. 45 va 30 yoshli erkaklarga istisno tatbiq etilmaydi; 58 yoshli erkak hali 60 yoshdan oshmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 72-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 72-модда: «Шартли ҳукм ўта оғир жинояти учун ҳукм қилинганларга, шунингдек илгари қасддан содир этган жинояти учун озодликдан маҳрум этиш жазосига ҳукм қилинган шахсларга нисбатан қўлланилмайди, ўн саккиз ёшга тўлмаган шахслар, биринчи ва иккинчи гуруҳ ногиронлиги бўлган шахслар, аёллар, шунингдек олтмиш ёшдан ошган шахслар бундан мустасно»"
+  },
+  {
+   "id": 3063,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda faqat stem ichida); kazus saqlandi, 78-modda «e» bandiga tekshirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 78-moddasi) Jahongir 6 yil ozodlikdan mahrum qilishga hukm qilingan, qo‘shimcha jazo tayinlanmagan. U jazoni to‘liq o‘tab, 2024-yil 14-mayda ozod bo‘ldi va keyin jinoyat sodir etmadi. Jazo o‘talganidan keyin necha yil o‘tgach uning sudlanganlik holati tugallanadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "7",
+     "accepted": [
+      "7",
+      "7 yil",
+      "yetti",
+      "yetti yil"
+     ]
+    },
+    "explanation": "78-modda «e» bandi: «besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi o‘talganidan keyin — yetti yil o‘tgach». Muddat jazo o‘talgan kundan hisoblanadi (80-modda). To‘rt yil — besh yilgacha bo‘lgan ozodlikdan mahrum qilish uchun («d» band), o‘n yil — 10–15 yillik jazo uchun («j» band).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 78, 80-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 78-модда: «е) беш йилдан ортиқ, лекин ўн йилдан кўп бўлмаган муддатга озодликдан маҳрум қилиш жазоси ўталганидан кейин — етти йил ўтгач»"
+  },
+  {
+   "id": 3064,
+   "action": "rewrite",
+   "reason": "Oldingi savolga (3063) bog‘liq edi va manba qavsi yo‘q edi; mustaqil kazusga aylantirildi, takrorni oldini olish uchun boshqa jazo muddati (78-m. «d» band) olindi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 79-moddasi) Sherzod 4 yil ozodlikdan mahrum qilish jazosini to‘liq o‘tab ozod bo‘ldi. Shundan keyin unga nisbatan ma’muriy jazo yoki intizomiy ta’sir choralari qo‘llanilmadi. Sud Sherzodning iltimosnomasiga ko‘ra uning sudlanganligini jazo o‘talganidan kamida necha yil o‘tgach olib tashlashi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2",
+     "accepted": [
+      "2",
+      "2 yil",
+      "ikki",
+      "ikki yil"
+     ]
+    },
+    "explanation": "79-moddaning birinchi qismi: sud «78-moddasida nazarda tutilgan muddatlarning kamida yarmi o‘tganidan keyin» sudlanganlikni olib tashlashi mumkin. 78-modda «d» bandi: besh yildan ko‘p bo‘lmagan ozodlikdan mahrum qilish uchun sudlanganlik to‘rt yil o‘tgach tugallanadi. 4 : 2 = 2 yil. Choraklik (to‘rtdan bir) qoida faqat 79-moddaning ikkinchi qismidagi iqtisodiy jinoyatlarga tegishli.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 78, 79-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 79-модда: «…суд ушбу Кодекснинг 78-моддасида назарда тутилган муддатларнинг камида ярми ўтганидан кейин унинг судланганлигини олиб ташлаши мумкин»; 78-модда «д»: «беш йилдан кўп бўлмаган муддатга … — тўрт йил ўтгач»"
+  },
+  {
+   "id": 3082,
+   "action": "rewrite",
+   "reason": "Oddiy savol va manba qavsi yo‘q edi; 43-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 43-moddasi) Jazo tizimi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) harbiy yoki maxsus unvondan mahrum qilish faqat qo‘shimcha jazo sifatida qo‘llaniladi;",
+      "2) muayyan huquqdan mahrum qilish ham asosiy, ham qo‘shimcha jazo sifatida qo‘llanilishi mumkin;",
+      "3) xizmat bo‘yicha cheklash faqat harbiy xizmatchilarga nisbatan qo‘llaniladi;",
+      "4) intizomiy qismga jo‘natish harbiy xizmatchi bo‘lmagan mahkumga ham tayinlanishi mumkin;",
+      "5) jarima faqat qo‘shimcha jazo sifatida qo‘llaniladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "43-modda: «Mahkumlarga asosiy jazolardan tashqari harbiy yoki maxsus unvondan mahrum qilish tarzidagi qo‘shimcha jazo ham qo‘llanilishi mumkin» — 1 to‘g‘ri. «Muayyan huquqdan mahrum qilish faqat asosiy jazo sifatidagina emas, balki qo‘shimcha jazo tariqasida ham qo‘llanilishi mumkin» — 2 to‘g‘ri. «Xizmat bo‘yicha cheklash yoki intizomiy qismga jo‘natish tariqasidagi jazolar faqat harbiy xizmatchilarga nisbatan qo‘llaniladi» — 3 to‘g‘ri, 4 xato. Jarima asosiy jazolar ro‘yxatida («a» band) — 5 xato.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 43-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 43-модда: «Маҳкумларга асосий жазолардан ташқари ҳарбий ёки махсус унвондан маҳрум қилиш тарзидаги қўшимча жазо ҳам қўлланилиши мумкин. Хизмат бўйича чеклаш ёки интизомий қисмга жўнатиш тариқасидаги жазолар фақат ҳарбий хизматчиларга нисбатан қўлланилади»"
+  },
+  {
+   "id": 3092,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus va hisob 62-modda «v» bandiga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 62-moddasi) Nodir tergov davomida 40 kun qamoqda saqlandi. Sud unga 480 soat majburiy jamoat ishlari tayinladi va qamoqda saqlangan vaqtni hisobga oldi. Nodir yana necha soat majburiy jamoat ishlarini o‘tashi kerak?",
+    "payload": {
+     "options": [
+      "440 soat",
+      "360 soat",
+      "320 soat",
+      "160 soat"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "62-modda «v» bandi: qamoqqa olishning har bir kuni «majburiy jamoat ishlarining to‘rt soatiga» tenglashtiriladi. 40 × 4 = 160 soat hisobga olinadi; 480 − 160 = 320 soat. 440 soat — bir kunni bir soat deb olish; 360 soat — uch soat deb olish (uch kunlik nisbat axloq tuzatish ishlariga tegishli); 160 soat — hisobga olingan qismning o‘zi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 62-модда: «в) мажбурий жамоат ишларининг тўрт соатига тенглаштириб ҳисоблайди»"
+  },
+  {
+   "id": 3112,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; noaniq variant (17 yoshdagi sudlanganlik — 77-moddaning oxirgi qismiga ko‘ra ikki xil talqin) aniq kazus bilan almashtirildi (jarima ijro etilganidan keyin bir yil — 78-m. «v»).",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 34-moddasi) Quyidagi holatlardan qaysilari retsidiv jinoyat hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "qasddan jinoyati uchun sudlangan, sudlanganlik holati tugallanmagan shaxs qasddan yangi jinoyat sodir etdi",
+      "ehtiyotsizlik orqasida sodir etgan jinoyati uchun sudlangan shaxs qasddan yangi jinoyat sodir etdi",
+      "qasddan jinoyati uchun sudlangan shaxs ehtiyotsizlik orqasida yangi jinoyat sodir etdi",
+      "hech qachon sudlanmagan shaxs turli vaqtlarda ikki marta o‘g‘rilik sodir etdi",
+      "qasddan jinoyati uchun jarimaga hukm qilingan shaxs jarima to‘langach olti oy o‘tib qasddan jinoyat qildi",
+      "sudlanganligi sud tomonidan olib tashlangan shaxs qasddan yangi jinoyat sodir etdi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      4
+     ]
+    },
+    "explanation": "34-modda: «Shaxsning ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etishi retsidiv jinoyat deb topiladi» — ikkala jinoyat ham qasddan bo‘lishi shart, shuning uchun 2 va 3-holatlar retsidiv emas. Jarima jazosida sudlanganlik jarima ijro etilgan kundan keyin bir yil o‘tgach tugallanadi (78-m. «v»), olti oyda shaxs hali sudlangan — retsidiv bor. Sudlanmagan shaxsning ikki o‘g‘riligi — takroran jinoyat (32-modda). Sudlanganlik olib tashlansa, uning barcha huquqiy oqibatlari bekor bo‘ladi (77-modda).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 34, 77, 78-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 34-модда: «Шахснинг илгари қасддан содир этган жинояти учун судланганидан кейин қасддан янги жиноят содир этиши рецидив жиноят деб топилади»; 78-модда «в»: «жарима жазоси ижро этилган кундан кейин … бир йил ўтгач»"
+  },
+  {
+   "id": 3118,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus saqlandi, 44-moddaning uchinchi qismiga tekshirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 44-moddasi) Mahkum Otabek jazo sifatida tayinlangan BHMning 160 baravari miqdoridagi jarimani majburiy ijro uchun belgilangan muddatlarda to‘lashdan bo‘yin tovladi. Sud to‘lanmagan jarimani majburiy jamoat ishlari bilan almashtirsa, necha soat majburiy jamoat ishlari tayinlanadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "400",
+     "accepted": [
+      "400",
+      "400 soat"
+     ]
+    },
+    "explanation": "44-moddaning uchinchi qismi: «majburiy jamoat ishlarining ikki yarim soati bazaviy hisoblash miqdorining bir baravari miqdoridagi jarimaga tenglashtirilib, to‘rt yuz sakson soatdan ko‘p bo‘lmagan muddatga» tayinlanadi: 160 × 2,5 = 400 soat — 480 soatlik chegaradan oshmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 44-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 44-модда: «…мажбурий жамоат ишларининг икки ярим соати базавий ҳисоблаш миқдорининг бир баравари миқдоридаги жаримага тенглаштирилиб, тўрт юз саксон соатдан кўп бўлмаган муддатга…»"
+  },
+  {
+   "id": 3119,
+   "action": "rewrite",
+   "reason": "Oldingi savolga (3118) bog‘liq edi («o‘sha jarima») va manba qavsi yo‘q edi; mustaqil kazusga aylantirildi, boshqa summa va ozodlikdan mahrum qilish bilan almashtirish olindi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 44-moddasi) Mahkum Bekzod jazo sifatida tayinlangan BHMning 96 baravari miqdoridagi jarimani majburiy ijro uchun belgilangan muddatlarda to‘lashdan bo‘yin tovladi. Sud to‘lanmagan jarimani ozodlikdan mahrum qilish bilan almashtirdi. Necha oy ozodlikdan mahrum qilish tayinlanadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "6",
+     "accepted": [
+      "6",
+      "6 oy",
+      "olti",
+      "olti oy"
+     ]
+    },
+    "explanation": "44-moddaning uchinchi qismi: «axloq tuzatish ishlarining, xizmat bo‘yicha cheklashning, ozodlikni cheklashning yoki ozodlikdan mahrum qilishning har bir oyi bazaviy hisoblash miqdorining o‘n olti baravari miqdoridagi jarimaga tenglashtirilib, uch yildan ko‘p bo‘lmagan muddatga» tayinlanadi: 96 : 16 = 6 oy.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 44-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 44-модда: «…озодликдан маҳрум қилишнинг ҳар бир ойи базавий ҳисоблаш миқдорининг ўн олти баравари миқдоридаги жаримага тенглаштирилиб, уч йилдан кўп бўлмаган муддатга тайинланади»"
+  },
+  {
+   "id": 3135,
+   "action": "rewrite",
+   "reason": "Oddiy ta’rif savoli, manba qavsi yo‘q edi; 28-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi (barcha ishtirokchi turlari).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 28-moddasi) Jinoyat ishtirokchilarining turlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jinoyat sodir etilishiga qiziqtiruvchi shaxs dalolatchi deb topiladi;",
+      "2) jinoyatga tayyorgarlik ko‘rilishiga rahbarlik qilgan shaxs tashkilotchi deb topiladi;",
+      "3) jinoyat qurolini yashirishga oldindan va’da bergan shaxs tashkilotchi deb topiladi;",
+      "4) jinoiy javobgarlikka tortilishi mumkin bo‘lmagan shaxsdan foydalanib jinoyat sodir etgan shaxs yordamchi deb topiladi;",
+      "5) jinoyat sodir etilishiga o‘z maslahatlari va ko‘rsatmalari bilan ko‘maklashgan shaxs yordamchi deb topiladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28-modda: «Jinoyat sodir etilishiga qiziqtiruvchi shaxs dalolatchi deb topiladi» — 1 to‘g‘ri; «Jinoyatga tayyorgarlik ko‘rilishiga yoki jinoyat sodir etilishiga rahbarlik qilgan shaxs tashkilotchi» — 2 to‘g‘ri; maslahat va ko‘rsatmalar bilan ko‘maklashgan shaxs — yordamchi, 5 to‘g‘ri. Jinoyat qurolini yashirishga oldindan va’da bergan shaxs ham yordamchi hisoblanadi, tashkilotchi emas — 3 xato. Javobgarlikka tortilishi mumkin bo‘lmagan shaxsdan foydalanib jinoyat sodir etgan shaxs — bajaruvchi, yordamchi emas — 4 xato.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 28-модда: «Жиноят содир этилишига қизиқтирувчи шахс далолатчи деб топилади»; «…жавобгарликка тортилиши мумкин бўлмаган шахслардан … фойдаланиб, жиноят содир этган шахс бажарувчи деб топилади»"
+  },
+  {
+   "id": 3148,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; ayol va 60 yoshdan oshgan erkak uchun 50-moddadagi 2/3 cheklov aralashmasligi uchun yosh/jins aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 58-moddasi) Avval sudlanmagan 35 yoshli Alisher ko‘p miqdordagi mulkni yashirincha talon-toroj qilmoqchi bo‘ldi, lekin qo‘riqchi uni ushlab oldi va jinoyat oxiriga yetmadi. 169-moddaning uchinchi qismida besh yildan sakkiz yilgacha ozodlikdan mahrum qilish nazarda tutilgan. Alisherga tayinlanishi mumkin bo‘lgan ozodlikdan mahrum qilishning eng ko‘p muddati qancha?",
+    "payload": {
+     "options": [
+      "5 yil 4 oy",
+      "6 yil",
+      "4 yil",
+      "8 yil"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qilmish — jinoyat sodir etishga suiqasd (25-modda). 58-modda: «Jinoyatga tayyorgarlik ko‘rganlik hamda jinoyat sodir etishga suiqasd qilganlik uchun jazoning muddati … eng ko‘p jazoning to‘rtdan uch qismidan oshmasligi kerak»: 8 × 3/4 = 6 yil. 5 yil 4 oy — uchdan ikki qism (57¹-modda, amalda pushaymonlik); 4 yil — yarmi (57²-modda, aybga iqrorlik kelishuvi); 8 yil — tamom bo‘lgan jinoyat uchun maksimum.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 25, 58-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 58-модда: «Жиноятга тайёргарлик кўрганлик ҳамда жиноят содир этишга суиқасд қилганлик учун жазонинг муддати ёки миқдори … энг кўп жазонинг тўртдан уч қисмидан ошмаслиги керак»"
+  },
+  {
+   "id": 3167,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; variantlar 55 va 56-moddalarga tekshirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 55, 56-moddalari) Sud Rustamga jazo tayinlamoqda. Quyidagi holatlardan qaysilari jazoni OG‘IRLASHTIRUVCHI holat hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "jinoyatni mastlik holatida sodir etish",
+      "jinoyatni voyaga yetmagan shaxs sodir etganligi",
+      "jinoyatni g‘arazli niyatda sodir etish",
+      "jinoyatni jabrlanuvchining axloqqa zid xulq-atvori ta’siri ostida sodir etish",
+      "jinoyatni umumiy ofat sharoitidan foydalanib sodir etish",
+      "sudlanuvchining jinoyat sodir etilgan paytda ishsiz bo‘lganligi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      2,
+      4
+     ]
+    },
+    "explanation": "56-moddaning birinchi qismida mastlik holatida («o» band), g‘arazli yoki boshqacha past niyatlarda («k» band) va umumiy ofat sharoitidan foydalangan holda («i» band) jinoyat sodir etish og‘irlashtiruvchi holat sifatida ko‘rsatilgan. Voyaga yetmaganning jinoyat sodir etishi va jabrlanuvchining axloqqa zid xulq-atvori ta’siri — yengillashtiruvchi holatlar (55-modda «j», «i» bandlari). Ishsizlik ro‘yxatda yo‘q: «Sud jazo tayinlashda ushbu moddada nazarda tutilmagan holatlarni og‘irlashtiruvchi holat deb topishi mumkin emas».",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 55, 56-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 56-модда: «и) умумий офат шароитидан фойдаланган ҳолда …; к) ғаразли ёки бошқача паст ниятларда; … о) мастлик ҳолатида …»; «Суд … ушбу моддада назарда тутилмаган ҳолатларни оғирлаштирувчи ҳолат деб топиши мумкин эмас»"
+  },
+  {
+   "id": 3173,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus aniqlashtirildi (yosh jinoyat sodir etilgan paytga bog‘landi).",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 85-moddasi) Asror og‘ir jinoyatni 15 yoshida sodir etdi; hukm chiqarilgan paytda u 16 yoshga to‘lgan edi. Unga ozodlikdan mahrum qilish ko‘pi bilan necha yilga tayinlanishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "6",
+     "accepted": [
+      "6",
+      "6 yil",
+      "olti",
+      "olti yil"
+     ]
+    },
+    "explanation": "85-modda: ozodlikdan mahrum qilish «jinoyat sodir etish paytida o‘n to‘rt yoshdan o‘n olti yoshgacha bo‘lgan shaxslarga nisbatan: … b) og‘ir jinoyat uchun — olti yilgacha» tayinlanadi. Yosh hukm paytiga emas, jinoyat sodir etilgan paytga qarab olinadi. Yetti yil — 16–18 yoshdagilar uchun og‘ir jinoyatda; o‘n yil — o‘ta og‘ir jinoyatda.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 85-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 85-модда: «Озодликдан маҳрум қилиш жиноят содир этиш пайтида ўн тўрт ёшдан ўн олти ёшгача бўлган шахсларга нисбатан: … б) оғир жиноят учун — олти йилгача»"
+  },
+  {
+   "id": 3174,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus ism bilan aniqlashtirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 86-moddasi) Shohruh 17 yoshida bir necha jinoyat sodir etdi, ulardan biri o‘ta og‘ir jinoyat. Sud unga jinoyatlar majmui bo‘yicha jazo tayinlamoqda. Ozodlikdan mahrum qilish ko‘pi bilan necha yilga tayinlanishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15",
+     "accepted": [
+      "15",
+      "15 yil",
+      "o‘n besh",
+      "o‘n besh yil",
+      "o'n besh"
+     ]
+    },
+    "explanation": "86-modda: «O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga nisbatan jinoyatlar majmui tariqasida ozodlikdan mahrum qilish jazosi — o‘n ikki yilgacha muddatga, agar sodir etgan jinoyatlarining bittasi o‘ta og‘ir jinoyat bo‘lsa, o‘n besh yilgacha muddatga tayinlanishi mumkin». O‘n ikki yil — o‘ta og‘ir jinoyat bo‘lmaganda yoki 14–16 yoshdagilarda o‘ta og‘ir jinoyat bo‘lganda.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 86-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 86-модда: «Ўн олти ёшдан ўн саккиз ёшгача … жиноятлар мажмуи тариқасида озодликдан маҳрум қилиш жазоси — ўн икки йилгача муддатга, агар … биттаси ўта оғир жиноят бўлса, ўн беш йилгача муддатга тайинланиши мумкин»"
+  },
+  {
+   "id": 3190,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); variantlar bir xil shaklga keltirildi, 31-moddaga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 31-moddasi) Olim ukasining og‘ir jinoyat sodir etganini bildi va oldindan va’da bermagan holda uni o‘z uyida yashirdi. Olimning javobgarligi masalasi qanday hal qilinadi?",
+    "payload": {
+     "options": [
+      "yordamchi sifatida jinoyatda ishtirokchilik uchun javob beradi",
+      "241-modda bo‘yicha jinoyatni yashirganlik uchun javob beradi",
+      "yaqin qarindosh bo‘lgani uchun javobgarlikka tortilmaydi",
+      "jinoyat haqida xabar bermaganlik uchun ma’muriy javob beradi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "31-moddaning uchinchi qismi: «Oldindan va’da bermagan holda jinoyat haqida xabar bermaganlik yoki jinoyatni yashirganlik uchun gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining yaqin qarindoshlari javobgarlikka tortilmaydi»; aka-uka yaqin qarindosh. Yordamchilik yashirishga oldindan va’da berishni talab qiladi (28-modda). 241-modda bo‘yicha javobgarlik yaqin qarindoshlarga tatbiq etilmaydi; ma’muriy javobgarlik haqida 31-moddada so‘z yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 31-модда: «Олдиндан ваъда бермаган ҳолда жиноят ҳақида хабар бермаганлик ёки жиноятни яширганлик учун гумон қилинувчи, айбланувчи ёки судланувчининг яқин қариндошлари жавобгарликка тортилмайди»"
+  },
+  {
+   "id": 3200,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); hisob va chalg‘ituvchilar 73–74-moddalarga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 73-moddasi) Birinchi marta sudlangan Farhod og‘ir jinoyat uchun 6 yil ozodlikdan mahrum qilindi; jazo muddati 2023-yil 1-fevraldan hisoblanadi. U tartib-qoida talablarini bajarib, mehnatga halol munosabatda bo‘lmoqda. Farhodni jazodan muddatidan ilgari shartli ozod qilish eng erta qachondan mumkin?",
+    "payload": {
+     "options": [
+      "2025-yil 1-fevraldan",
+      "2027-yil 1-fevraldan",
+      "2027-yil 1-avgustdan",
+      "2026-yil 1-fevraldan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "73-modda «b» bandi: og‘ir jinoyat uchun «jazo muddatining kamida uchdan ikki qismini» haqiqatda o‘tagach qo‘llaniladi: 6 × 2/3 = 4 yil → 2027-yil 1-fevral. Uchdan bir (2025-yil) — ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan jinoyatlar uchun; to‘rtdan uch (2027-yil 1-avgust) — o‘ta og‘ir jinoyatlar uchun; yarmi (2026-yil) — og‘ir jinoyatda jazoni yengilrog‘i bilan almashtirish ulushi (74-modda).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 73-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 73-модда: «б) оғир жинояти учун … суд тайинлаган жазо муддатининг камида учдан икки қисмини»"
+  },
+  {
+   "id": 3222,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; variantlar 50-moddaning amaldagi uchinchi–to‘rtinchi qismlariga tekshirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 50-moddasi) Uzoq muddatli ozodlikdan mahrum qilish haqidagi qaysi fikrlar TO‘G‘RI? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "u yigirma yildan ortiq, lekin yigirma besh yildan ko‘p bo‘lmagan muddatga belgilanadi",
+      "u faqat og‘irlashtiruvchi holatlardagi qasddan odam o‘ldirish va terrorizm uchun tayinlanadi",
+      "u 61 yoshli erkakka tayinlanishi mumkin",
+      "u ayolga tayinlanishi mumkin emas",
+      "bir necha hukm bo‘yicha jazolarni qo‘shishda ozodlikdan mahrum qilish o‘ttiz yilgacha tayinlanishi mumkin",
+      "jinoyatni 17 yoshida sodir etib, hukm paytida 19 yoshga to‘lgan shaxsga u tayinlanishi mumkin"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      1,
+      3
+     ]
+    },
+    "explanation": "50-modda: «Uzoq muddatli ozodlikdan mahrum qilish yigirma yildan ortiq, lekin yigirma besh yildan ko‘p bo‘lmagan muddatga belgilanadi va faqat … qasddan odam o‘ldirish (97-moddaning ikkinchi qismi) va terrorizm (155-moddaning uchinchi qismi) uchun tayinlanishi mumkin. … ayolga, o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxsga va oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas». Hukm paytidagi yosh ahamiyatsiz — muhimi, jinoyat 18 yoshga to‘lmasdan sodir etilgan. 60-modda bo‘yicha jazolarni qo‘shishda ham chegara o‘ttiz emas, yigirma besh yil.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 50-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 50-модда: «Узоқ муддатли озодликдан маҳрум қилиш йигирма йилдан ортиқ, лекин йигирма беш йилдан кўп бўлмаган муддатга белгиланади…»; «…60-моддасида назарда тутилган … қўшиш тартибида тайинланганда, унинг муддати йигирма беш йилгача белгиланиши мумкин»"
+  },
+  {
+   "id": 3228,
+   "action": "rewrite",
+   "reason": "Modda emas, faqat «Atamalarning huquqiy ma’nosi» bo‘limiga havola edi (stemda modda yo‘q). Shu atama qo‘llanadigan 173-moddaga kazus sifatida qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 173-moddasi) Bekzod qo‘shnisi bilan janjallashib, uning avtomobiliga qasddan zarar yetkazdi; boshqa og‘irlashtiruvchi belgilar yo‘q. 173-moddaning birinchi qismi bo‘yicha jinoiy javobgarlik kelib chiqishi uchun yetkazilgan zarar bazaviy hisoblash miqdorining kamida necha baravari bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "100",
+     "accepted": [
+      "100",
+      "100 baravar",
+      "yuz",
+      "yuz baravar"
+     ]
+    },
+    "explanation": "173-moddaning birinchi qismi: o‘zganing mulkini qasddan nobud qilish yoki unga zarar yetkazish «ancha miqdorni tashkil etsa» jazolanadi. Kodeksning «Atamalarning huquqiy ma’nosi» bo‘limiga ko‘ra ancha miqdor — «bazaviy hisoblash miqdorining yuz baravaridan uch yuz baravarigacha bo‘lgan miqdor». Uch yuz BHMdan ortiq zarar — ko‘p miqdor, u 173-moddaning ikkinchi qismi «v» bandiga kiradi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 173-modda; «Atamalarning huquqiy ma’nosi» bo‘limi · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 173-модда: «Ўзганинг мулкини қасддан нобуд қилиш ёки унга зарар етказиш анча миқдорни ташкил этса»; саккизинчи бўлим: «Анча миқдор — базавий ҳисоблаш миқдорининг юз бараваридан уч юз бараваригача бўлган миқдор»"
+  },
+  {
+   "id": 3229,
+   "action": "rewrite",
+   "reason": "Oldingi savolga bog‘liq edi («Shu bo‘limga ko‘ra») va stemda modda yo‘q edi; «ko‘p bo‘lmagan zarar» atamasi Kodeks moddalarida qo‘llanmaydi. 173-moddaning oxirgi qismiga (zararni uch karra qoplash) kazus sifatida qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 173-moddasi) Jasur ko‘p miqdorda zarar yetkazgan holda o‘zganing mulkiga qasddan zarar yetkazdi (173-moddaning ikkinchi qismi). Sud jazo tayinlashdan oldin u yetkazilgan moddiy zararni qopladi. Zarar necha karra miqdorida qoplangan taqdirda Jasurga ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "3",
+     "accepted": [
+      "3",
+      "3 karra",
+      "uch",
+      "uch karra"
+     ]
+    },
+    "explanation": "173-moddaning oxirgi qismi: «Yetkazilgan moddiy zarar uch karra miqdorida qoplangan taqdirda, ozodlikni cheklash va ozodlikdan mahrum qilish tariqasidagi jazo qo‘llanilmaydi». Demak, zararni bir yoki ikki karra qoplash bu imtiyozni bermaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 173-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 173-модда: «Етказилган моддий зарар уч карра миқдорида қопланган тақдирда, озодликни чеклаш ва озодликдан маҳрум қилиш тариқасидаги жазо қўлланилмайди»"
+  },
+  {
+   "id": 3244,
+   "action": "rewrite",
+   "reason": "Oddiy ta’rif savoli, manba qavsi yo‘q edi; 29-modda bo‘yicha XATO fikrlarni topish turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 29-moddasi) Ishtirokchilik shakllari haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) ikki yoki undan ortiq shaxsning oldindan til biriktirmay jinoyat sodir etishda qatnashishi oddiy ishtirokchilik deb topiladi;",
+      "2) ikki yoki undan ortiq shaxsning oldindan til biriktirib jinoyat sodir etilishida ishtirok qilishi murakkab ishtirokchilik deb topiladi;",
+      "3) ikki yoki undan ortiq uyushgan guruhning jinoiy faoliyat bilan shug‘ullanish uchun oldindan birlashishi uyushgan guruh deb topiladi;",
+      "4) ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borish uchun oldindan bir guruhga birlashishi jinoiy uyushma deb topiladi;",
+      "5) jinoyatda ishtirokchilik to‘rt shaklda — oddiy, murakkab ishtirokchilik, uyushgan guruh va jinoiy uyushma shaklida bo‘ladi."
+     ],
+     "options": [
+      "3, 4",
+      "1, 3",
+      "2, 4, 5",
+      "1, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda: «Ikki yoki undan ortiq shaxsning oldindan til biriktirmay jinoyat sodir etishda qatnashishi oddiy ishtirokchilik», «oldindan til biriktirib … — murakkab ishtirokchilik» — 1 va 2 to‘g‘ri. «Ikki yoki undan ortiq shaxsning birgalikda jinoiy faoliyat olib borish uchun oldindan bir guruhga birlashishi uyushgan guruh», «ikki yoki undan ortiq uyushgan guruhning … oldindan birlashishi jinoiy uyushma» deb topiladi — 3 va 4-fikrlarda atamalar almashtirilgan, ular XATO. Moddada to‘rt shakl sanalgan — 5 to‘g‘ri.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 29-модда: «Икки ёки ундан ортиқ уюшган гуруҳнинг жиноий фаолият билан шуғулланиш учун олдиндан бирлашиши жиноий уюшма деб топилади»"
+  },
+  {
+   "id": 3258,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; xato tuzatildi — 109-moddada endi qismlar yo‘q (yagona qism, eng ko‘p jazo 1 yil), stemdagi «109-moddaning 2-qismi» olib tashlandi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 59-moddasi) Avval sudlanmagan Farruh ikki jinoyat sodir etdi: o‘g‘rilik (169-moddaning ikkinchi qismi, eng ko‘p jazo — 5 yil ozodlikdan mahrum qilish) uchun unga 4 yil 6 oy, qasddan badanga yengil shikast yetkazish (109-modda, eng ko‘p jazo — 1 yil ozodlikdan mahrum qilish) uchun 1 yil ozodlikdan mahrum qilish tayinlandi. Jinoyatlar majmui bo‘yicha uzil-kesil jazo ko‘pi bilan qancha bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "5 yil 6 oy",
+      "4 yil 6 oy",
+      "5 yil",
+      "6 yil"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-moddaga ko‘ra 109-modda — ijtimoiy xavfi katta bo‘lmagan (3 yilgacha), 169-moddaning ikkinchi qismi — uncha og‘ir bo‘lmagan (3–5 yil) jinoyat. 59-moddaning ikkinchi qismi: majmuini faqat shunday jinoyatlar tashkil etsa, «uzil-kesil tayinlangan jazo sodir etilgan jinoyatlardan eng og‘iri uchun nazarda tutilgan eng ko‘p jazo muddatidan … ortiq bo‘lmasligi lozim» — 5 yil. 5 yil 6 oy — cheklovsiz to‘la qo‘shish; 4 yil 6 oy — faqat qoplash natijasi, maksimum emas; 6 yil — asossiz.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 15, 59-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 59-модда 2-қисм: «Бунда узил-кесил тайинланган жазо содир этилган жиноятлардан энг оғири учун назарда тутилган энг кўп жазо муддатидан ёки меъёридан ортиқ бўлмаслиги лозим»; 109-модда: «…бир йилгача озодликдан маҳрум қилиш билан жазоланади» (қисмларга бўлинмаган)"
+  },
+  {
+   "id": 3269,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); 66¹-moddaning amaldagi ro‘yxatiga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 66¹-moddasi) Avval sudlanmagan 20 yoshli Dilshod aybiga iqror bo‘ldi, jabrlanuvchi bilan yarashdi va yetkazilgan zararni to‘liq bartaraf etdi. Quyidagi qaysi jinoyat bo‘yicha u yarashilganligi munosabati bilan jinoiy javobgarlikdan ozod etilishi mumkin?",
+    "payload": {
+     "options": [
+      "o‘g‘rilik — 169-moddaning birinchi qismi",
+      "o‘g‘rilik — 169-moddaning ikkinchi qismi",
+      "talonchilik — 166-moddaning birinchi qismi",
+      "badanga og‘ir shikast — 104-moddaning birinchi qismi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "66¹-modda ro‘yxatida «169-moddasining birinchi qismida (o‘g‘rilik)» nazarda tutilgan jinoyat bor; shaxs aybiga iqror bo‘lsa, jabrlanuvchi bilan yarashsa va zararni bartaraf etsa, javobgarlikdan ozod etilishi mumkin. 169-moddaning ikkinchi qismi, 166-modda (talonchilik) va 104-moddaning birinchi qismi ro‘yxatga kiritilmagan (badanga shikast yetkazishdan ro‘yxatda 105-moddaning birinchi qismi, 106–109-moddalar bor).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 66¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 66¹-модда: «…169-моддасининг биринчи қисмида (ўғрилик) … назарда тутилган жиноятларни содир этган шахс, агар у ўз айбига иқрор бўлса, жабрланувчи билан ярашса ва етказилган зарарни бартараф этса, жиноий жавобгарликдан озод этилиши мумкин»"
+  },
+  {
+   "id": 3283,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 82-moddasi) 17 yoshli Ulug‘bekka sud jarima tayinlamoqda. Jinoyat sodir etish paytida o‘n sakkiz yoshga to‘lmagan shaxsga jarima bazaviy hisoblash miqdorining ko‘pi bilan necha baravari miqdorida tayinlanishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "20",
+     "accepted": [
+      "20",
+      "20 baravar",
+      "yigirma",
+      "yigirma baravar"
+     ]
+    },
+    "explanation": "82-modda: «Jarima bazaviy hisoblash miqdorining ikki baravaridan yigirma baravarigacha miqdorda tayinlanadi». Kattalarga jarima BHMning besh baravaridan olti yuz baravarigacha belgilanadi (44-modda) — bu voyaga yetmaganlarga qo‘llanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 82-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 82-модда: «Жарима базавий ҳисоблаш миқдорининг икки бараваридан йигирма бараваригача миқдорда тайинланади»"
+  },
+  {
+   "id": 3284,
+   "action": "rewrite",
+   "reason": "3173 bilan deyarli bir fakt (85-modda, og‘ir jinoyat) edi va manba qavsi yo‘q edi; shu moddaning boshqa normasiga (16–18 yosh, o‘ta og‘ir jinoyat) ko‘chirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 85-moddasi) Kamol 17 yoshida bitta o‘ta og‘ir jinoyat sodir etdi; boshqa jinoyati yo‘q. Unga ozodlikdan mahrum qilish ko‘pi bilan necha yilga tayinlanishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "10 yil",
+      "o‘n",
+      "o‘n yil",
+      "o'n",
+      "o'n yil"
+     ]
+    },
+    "explanation": "85-moddaning uchinchi qismi: ozodlikdan mahrum qilish jinoyat sodir etish paytida o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga «v) o‘ta og‘ir jinoyat uchun — o‘n yilgacha» tayinlanadi. Yetti yil — shu yoshda og‘ir jinoyat uchun; o‘n besh yil — jinoyatlar majmui bo‘yicha, ulardan biri o‘ta og‘ir bo‘lganda (86-modda), bu kazusda majmui yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 85-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 85-модда 3-қисм: «в) ўта оғир жиноят учун — ўн йилгача муддатга тайинланади»"
+  },
+  {
+   "id": 3300,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus saqlandi, 21–22-moddalarga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 21, 22-moddalari) Anvar qo‘shnisining uyiga o‘t qo‘ydi. U uyda odam bo‘lishi mumkinligini anglagan, odamning o‘limiga ko‘zi yetgan, uni istamagan, lekin bunga ongli ravishda yo‘l qo‘ygan. Anvarning aybi qaysi shaklda?",
+    "payload": {
+     "options": [
+      "to‘g‘ri qasd",
+      "o‘z-o‘ziga ishonish",
+      "beparvolik",
+      "egri qasd"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: shaxs qilmishining ijtimoiy xavfli xususiyatini anglagan, oqibatlariga ko‘zi yetgan va «ularning yuz berishiga ongli ravishda yo‘l qo‘ygan» bo‘lsa — egri qasd; oqibat yuz berishini istagan bo‘lsa — to‘g‘ri qasd. O‘z-o‘ziga ishonish va beparvolik — ehtiyotsizlik shakllari (22-modda): birinchisida shaxs oqibat kelib chiqmasligiga asossiz umid qiladi, ikkinchisida oqibatga ko‘zi yetmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 21, 22-moddalar · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111457 21-модда: «…ижтимоий хавфли оқибатларига кўзи етган ва уларнинг юз беришига онгли равишда йўл қўйган бўлса, бундай жиноят эгри қасддан содир этилган деб топилади»"
+  },
+  {
+   "id": 3312,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; ekspertiza ko‘rsatkichlari 104, 105, 109-moddalarga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 104, 105, 109-moddalari) Ziyoda qasddan Nigoraga shikast yetkazdi. Ekspertiza xulosasi: shikast yetkazilgan paytda hayot uchun xavfli bo‘lmagan, sog‘liq 30 kun yomonlashgan, umumiy mehnat qobiliyati 15 foizga yo‘qolgan. Oilaviy (maishiy) zo‘ravonlik alomatlari yo‘q. Qilmish qaysi modda bilan kvalifikatsiya qilinadi?",
+    "payload": {
+     "options": [
+      "104-modda — badanga qasddan og‘ir shikast",
+      "105-modda — badanga qasddan o‘rtacha og‘ir shikast",
+      "109-modda — badanga qasddan yengil shikast",
+      "110-modda — qiynash yoki muntazam do‘pposlash"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "105-modda: hayot uchun xavfli bo‘lmagan, lekin «sog‘liqning uzoq vaqt, ya’ni kamida yigirma bir kun, ammo to‘rt oydan ko‘p bo‘lmagan davrda yomonlashuviga yoki umumiy mehnat qobiliyatining o‘n foizidan o‘ttiz uch foizigacha yo‘qolishiga» sabab bo‘lgan shikast — o‘rtacha og‘ir. Og‘ir shikastda (104-modda) umumiy mehnat qobiliyatining kamida o‘ttiz uch foizi doimiy yo‘qoladi; yengil shikastda (109-modda) sog‘liq olti kundan ortiq, yigirma bir kungacha yomonlashadi. Qiynash muntazam do‘pposlash bilan bog‘liq bo‘lib, shikast og‘irligiga qarab belgilanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 104, 105, 109-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 105-модда: «…соғлиқнинг узоқ вақт, яъни камида йигирма бир кун, аммо тўрт ойдан кўп бўлмаган даврда ёмонлашувига ёки умумий меҳнат қобилиятининг ўн фоизидан ўттиз уч фоизигача йўқолишига сабаб бўлган…»"
+  },
+  {
+   "id": 3332,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); variantlar 45¹-moddaning amaldagi ro‘yxatiga tekshirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 45¹-moddasi) Majburiy jamoat ishlari quyidagi shaxslardan qaysilariga QO‘LLANILMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "pensiya yoshiga yetgan shaxs",
+      "o‘n olti yoshga to‘lmagan shaxs",
+      "ikki yoshli bolasi bor ayol",
+      "o‘qishdan bo‘sh vaqtida ishlaydigan 19 yoshli talaba",
+      "uchinchi guruh nogironligi bo‘lgan shaxs",
+      "O‘zbekistonda doimiy yashovchi 40 yoshli erkak"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      1,
+      2
+     ]
+    },
+    "explanation": "45¹-modda: «Majburiy jamoat ishlari pensiya yoshiga yetgan shaxslarga, o‘n olti yoshga to‘lmagan shaxslarga, homilador ayollarga, uch yoshga to‘lmagan bolalari bor ayollarga, birinchi va ikkinchi guruh nogironligi bo‘lgan shaxslarga, harbiy xizmatchilarga, chet el fuqarolariga va O‘zbekiston Respublikasida doimiy yashamaydigan shaxslarga nisbatan qo‘llanilmaydi». Talaba jazoni o‘qishdan bo‘sh vaqtda o‘taydi; III guruh nogironligi va doimiy yashovchi erkak istisnolar ro‘yxatida yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 45¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 45¹-модда: «Мажбурий жамоат ишлари пенсия ёшига етган шахсларга, ўн олти ёшга тўлмаган шахсларга, ҳомиладор аёлларга, уч ёшга тўлмаган болалари бор аёлларга, биринчи ва иккинчи гуруҳ ногиронлиги бўлган шахсларга … нисбатан қўлланилмайди»"
+  },
+  {
+   "id": 3338,
+   "action": "rewrite",
+   "reason": "Manba qavsi stem oxirida qavs ichida edi; standart shaklga keltirildi, kazus qo‘shildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 76-moddasi) Umrbod ozodlikdan mahrum qilishga hukm etilgan Rahim jazoni o‘tash davrida tartibni bir necha marta buzib, intizomiy jazo olgan. U jazoning kamida necha yilini haqiqatda o‘tab bo‘lgach afv etish to‘g‘risida iltimosnoma berishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "25",
+     "accepted": [
+      "25",
+      "25 yil",
+      "yigirma besh",
+      "yigirma besh yil"
+     ]
+    },
+    "explanation": "76-moddaning uchinchi qismi: afv etish to‘g‘risidagi iltimosnoma umrbod ozodlikdan mahrum qilishga hukm etilgan shaxs tomonidan «tayinlangan jazoning yigirma besh yilini haqiqatda o‘tab bo‘lganidan keyin» beriladi; yigirma yillik imtiyozli muddat faqat mahkum qat’iy tuzalish yo‘liga o‘tgan va intizomiy jazo olmagan bo‘lsa qo‘llanadi — Rahim intizomiy jazo olgani uchun unga umumiy muddat tatbiq etiladi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 76-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 76-модда: «Афв этиш тўғрисидаги илтимоснома умрбод озодликдан маҳрум қилишга ҳукм этилган шахс томонидан у тайинланган жазонинг йигирма беш йилини ҳақиқатда ўтаб бўлганидан кейин…»"
+  },
+  {
+   "id": 3339,
+   "action": "rewrite",
+   "reason": "Oldingi savolga bog‘liq edi («bu mahkum»), manba qavsi yo‘q edi va 3338 bilan bir moddaning yonma-yon normasi edi; mustaqil kazusga aylantirildi va shu moddaning uzoq muddatli ozodlikdan mahrum qilishga oid to‘rtinchi qismiga ko‘chirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 76-moddasi) Uzoq muddatli (22 yil) ozodlikdan mahrum qilishga hukm etilgan Doniyor jazoni o‘tash davrida qat’iy tuzalish yo‘liga o‘tgan, tartibni buzganlik uchun intizomiy jazo olmagan, mehnat va o‘qishga vijdonan munosabatda bo‘lib, tarbiyaviy tadbirlarda faol qatnashmoqda. U jazoning kamida necha yilini haqiqatda o‘tab bo‘lgach afv etish to‘g‘risida iltimosnoma berishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15",
+     "accepted": [
+      "15",
+      "15 yil",
+      "o‘n besh",
+      "o‘n besh yil",
+      "o'n besh"
+     ]
+    },
+    "explanation": "76-moddaning to‘rtinchi qismi: uzoq muddatga ozodlikdan mahrum qilishga hukm etilgan shaxs iltimosnomani umumiy qoidaga ko‘ra jazoning yigirma yilini o‘tagach, ko‘rsatilgan shartlar bajarilganda esa «tayinlangan jazoning o‘n besh yilini haqiqatda o‘tab bo‘lganidan keyin» berishi mumkin. Yigirma besh va yigirma yil — umrbod ozodlikdan mahrum qilinganlar uchun muddatlar (uchinchi qism).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 76-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 76-модда: «Афв этиш тўғрисидаги илтимоснома узоқ муддатга озодликдан маҳрум қилишга ҳукм этилган шахс томонидан у тайинланган жазо муддатининг йигирма йилини …, агар … маҳкум қатъий тузалиш йўлига ўтган … тақдирда эса, тайинланган жазонинг ўн беш йилини ҳақиқатда ўтаб бўлганидан кейин берилиши мумкин»"
+  },
+  {
+   "id": 3354,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); variantlar bir xil grammatik shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 44-moddasi) Sud 25 yoshli Murodga asosiy jazo sifatida jarima tayinlamoqda. Jarima qanday miqdor doirasida belgilanadi?",
+    "payload": {
+     "options": [
+      "BHMning besh baravaridan olti yuz baravarigacha",
+      "BHMning bir baravaridan besh yuz baravarigacha",
+      "BHMning o‘n baravaridan bir ming baravarigacha",
+      "BHMning ikki baravaridan yigirma baravarigacha"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "44-moddaning ikkinchi qismi: «Jarima bazaviy hisoblash miqdorining besh baravaridan olti yuz baravarigacha miqdorda belgilanadi». BHMning ikki baravaridan yigirma baravarigacha bo‘lgan jarima faqat voyaga yetmaganlarga tayinlanadi (82-modda), Murod esa 25 yoshda. Qolgan ikki doira Kodeksda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 44-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111457 44-модда: «Жарима базавий ҳисоблаш миқдорининг беш бараваридан олти юз бараваригача миқдорда белгиланади»"
+  },
+  {
+   "id": 3369,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); hisob 69-moddaga tekshirildi, variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 69-moddasi) Jasurga nisbatan hukm 2015-yil 1-iyulda qonuniy kuchga kirdi: u 4 yil ozodlikdan mahrum qilindi, lekin jazoni o‘tashga kirishmay, 2016-yil 1-martdan boshlab yashirinib yurdi va boshqa jinoyat sodir etmadi. U 2026-yil 15-avgustda ushlandi. Hukm ijro etiladimi?",
+    "payload": {
+     "options": [
+      "ijro etiladi — 25 yillik umumiy chegara hali o‘tmagan",
+      "ijro etilmaydi — 10 yillik muddat 2026-yil 1-martda o‘tgan",
+      "ijro etiladi — bo‘yin tovlanganda muddatlar qo‘llanilmaydi",
+      "ijro etilmaydi — 5 yillik muddat 2020-yil 1-iyulda o‘tgan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "69-modda: besh yildan ortiq bo‘lmagan ozodlikdan mahrum qilish uchun ijro muddati — besh yil («b» band). «Agar mahkum … jazoni o‘tashdan bo‘yin tovlasa, jazoni ijro etish muddati ikki baravar ko‘payadi va jazoni o‘tashdan bo‘yin tovlagan kundan boshlab hisoblanadi, lekin yigirma besh yildan oshmasligi kerak»: 01.03.2016 + 10 yil = 01.03.2026 — ushlanishdan oldin o‘tgan. 25 yil — eng yuqori chegara, u muddatni almashtirmaydi; bo‘yin tovlashda muddat bekor bo‘lmaydi, balki ikki baravar uzayadi, shuning uchun besh yillik muddat ham qo‘llanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 69-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 69-модда: «Агар маҳкум … жазони ўташдан бўйин товласа, жазони ижро этиш муддати икки баравар кўпаяди ва жазони ўташдан бўйин товлаган кундан бошлаб ҳисобланади, лекин йигирма беш йилдан ошмаслиги керак»"
+  },
+  {
+   "id": 3379,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); chalg‘ituvchilar 73–74-moddalardagi ulushlardan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 74-moddasi) Og‘ir jinoyat uchun birinchi marta 8 yil ozodlikdan mahrum qilingan Sanjar tartib-qoida talablarini bajarib, mehnatga halol munosabatda bo‘lmoqda. Jazoning o‘talmagan qismini yengilroq jazo bilan almashtirish u kamida qancha muddatni haqiqatda o‘taganidan keyin mumkin?",
+    "payload": {
+     "options": [
+      "2 yil",
+      "5 yil 4 oy",
+      "4 yil",
+      "6 yil"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "74-modda «b» bandi: og‘ir jinoyat uchun jazoni yengilrog‘i bilan almashtirish «sud tayinlagan jazo muddatining kamida yarmini» o‘tagach mumkin: 8 : 2 = 4 yil. 2 yil (to‘rtdan bir) — ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan jinoyatlar uchun; 5 yil 4 oy (uchdan ikki) — o‘ta og‘ir jinoyatda almashtirish yoki og‘ir jinoyatda muddatidan ilgari shartli ozod qilish (73-modda); 6 yil (to‘rtdan uch) — o‘ta og‘ir jinoyatda shartli ozod qilish.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 74-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 74-модда: «б) оғир жинояти учун … суд тайинлаган жазо муддатининг камида ярмини»"
+  },
+  {
+   "id": 3393,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); kazus saqlandi, 62-moddaning ikkinchi qismiga tekshirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 62-moddasi) Ravshan tergov davomida 30 kun qamoqda saqlandi, so‘ng sud unga jarima tayinladi. Qamoqda saqlangan muddat bazaviy hisoblash miqdorining necha baravariga tenglashtirilib hisobga olinadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15",
+     "accepted": [
+      "15",
+      "15 baravar",
+      "15 bhm",
+      "o‘n besh",
+      "o'n besh"
+     ]
+    },
+    "explanation": "62-moddaning ikkinchi qismi: sud jarima tayinlashda «ushlab turishning, qamoqda yoki uy qamog‘ida saqlashning bir kunini bazaviy hisoblash miqdorining ikkidan bir qismiga tenglashtirib hisobga oladi»: 30 × 0,5 = 15 BHM.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 62-модда: «…бир кунини базавий ҳисоблаш миқдорининг иккидан бир қисмига тенглаштириб ҳисобга олади»"
+  },
+  {
+   "id": 3394,
+   "action": "rewrite",
+   "reason": "Oddiy yodlash savoli, manba qavsi yo‘q edi; shu normaga (62-m. «b») hisob-kitobli kazus sifatida qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 62-moddasi) Sevara tergov davomida 20 kun uy qamog‘ida saqlandi. Sud unga axloq tuzatish ishlari tayinladi va uy qamog‘ida bo‘lgan vaqtni hisobga oldi. Axloq tuzatish ishlarining necha kuni o‘talgan deb hisoblanadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "60",
+     "accepted": [
+      "60",
+      "60 kun",
+      "oltmish",
+      "oltmish kun"
+     ]
+    },
+    "explanation": "62-modda «b» bandi: ushlab turish, qamoqqa olish yoki uy qamog‘ining har bir kuni «axloq tuzatish ishlarining yoki xizmat bo‘yicha cheklashning uch kuniga» tenglashtiriladi: 20 × 3 = 60 kun. Bir kunga bir kun nisbati ozodlikni cheklash va ozodlikdan mahrum qilishga tegishli («a» band).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 62-модда: «б) ахлоқ тузатиш ишларининг ёки хизмат бўйича чеклашнинг уч кунига»"
+  },
+  {
+   "id": 3409,
+   "action": "rewrite",
+   "reason": "Oddiy savol, manba qavsi yo‘q edi; 38-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 38-moddasi) Oxirgi zarurat haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xavfni o‘sha holatda boshqa choralar bilan qaytarishning iloji bo‘lmagan bo‘lishi kerak;",
+      "2) keltirilgan zarar oldi olingan zarardan kamroq bo‘lishi kerak;",
+      "3) keltirilgan zarar oldi olingan zarardan oshib ketsa, bu oxirgi zarurat chegarasidan chetga chiqish deb topiladi;",
+      "4) oxirgi zarurat faqat davlat manfaatlariga tahdid solayotgan xavfni qaytarishda qo‘llanadi;",
+      "5) shaxs xavf haqida hokimiyat organlariga oldindan xabar bergan bo‘lishi shart."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "38-modda: qilmish, «basharti, shu xavfni o‘sha holatda boshqa choralar bilan qaytarishning iloji bo‘lmasa hamda keltirilgan zarar oldi olingan zararga qaraganda kamroq bo‘lsa, jinoyat deb topilmaydi» — 1 va 2 to‘g‘ri. Zarar oldi olingan zarardan oshib ketsa — oxirgi zarurat chegarasidan chetga chiqish, 3 to‘g‘ri. Xavf shaxsga, boshqa fuqarolarga, jamiyat yoki davlat manfaatlariga tahdid solishi mumkin — 4 xato. Hokimiyat organlariga oldindan xabar berish sharti moddada yo‘q — 5 xato.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 38-модда: «…башарти, шу хавфни ўша ҳолатда бошқа чоралар билан қайтаришнинг иложи бўлмаса ҳамда келтирилган зарар олди олинган зарарга қараганда камроқ бўлса, жиноят деб топилмайди»"
+  },
+  {
+   "id": 3424,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); 78-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi (Laylo kazusi saqlandi), 3063 bilan bir xil «e» band so‘ralmaydi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 78-moddasi) Laylo 2 yil ozodlikni cheklash jazosini o‘tab, uni 2025-yil 5-martda tugatdi (qo‘shimcha jazo tayinlanmagan). Sudlanganlik holatining tugallanishi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Layloning sudlanganlik holati 2027-yil 5-martda tugallanadi;",
+      "2) majburiy jamoat ishlariga hukm qilingan shaxsning sudlanganligi jazoni o‘tab chiqqach tugallanadi;",
+      "3) besh yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish o‘talganidan keyin sudlanganlik uch yil o‘tgach tugallanadi;",
+      "4) axloq tuzatish ishlari o‘talganidan keyin sudlanganlik bir yil o‘tgach tugallanadi;",
+      "5) shartli hukm qilingan shaxsning sudlanganligi hukm qonuniy kuchga kirgan kundan boshlab tugallanadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "78-modda: «g) ozodlikni cheklash jazosi o‘talganidan keyin — ikki yil o‘tgach» — Layloning sudlanganligi 05.03.2027 da tugallanadi, 1 to‘g‘ri. «b) majburiy jamoat ishlari, xizmat bo‘yicha cheklash yoki intizomiy qismga jo‘natish tarzidagi jazolarini o‘tab chiqqach» — 2 to‘g‘ri. Axloq tuzatish ishlari o‘talganidan keyin — bir yil o‘tgach («v» band), 4 to‘g‘ri. Besh yilgacha ozodlikdan mahrum qilishda muddat uch emas, to‘rt yil («d» band) — 3 xato. Shartli hukmda sudlanganlik hukm kuchga kirgan kundan emas, sinov muddati tugagan kundan tugallanadi («a» band) — 5 xato.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 78, 80-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 78-модда: «а) шартли ҳукм қилинганларга нисбатан — синов муддати тугаган кундан бошлаб; б) мажбурий жамоат ишлари … ўтаб чиққач; в) … ахлоқ тузатиш ишлари жазолари ўталганидан кейин бир йил ўтгач; г) озодликни чеклаш жазоси ўталганидан кейин — икки йил ўтгач; д) беш йилдан кўп бўлмаган … — тўрт йил ўтгач»"
+  },
+  {
+   "id": 3431,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); variantlar bir xil shaklga keltirildi, 87–88-moddalarga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 88-moddasi) 16 yoshli Temur birinchi marta ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etib, qo‘shnisiga BHMning 8 baravari miqdorida zarar yetkazdi. Sud unga majburlov choralarini qo‘llamoqchi. Temur zimmasiga zararni o‘z mablag‘i yoki mehnati bilan to‘lash majburiyatini yuklash mumkinmi?",
+    "payload": {
+     "options": [
+      "mumkin — u 16 yoshga to‘lgan, zarar esa 10 BHMdan oshmaydi",
+      "mumkin emas — bu chora faqat 18 yoshdan qo‘llaniladi",
+      "mumkin emas — zarar 5 BHMdan oshib ketgan",
+      "mumkin — zarar miqdori va yoshdan qat’i nazar qo‘llaniladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "88-modda «b» bandi: «o‘n olti yoshga to‘lgan shaxs zimmasiga yetkazilgan zararni o‘z mablag‘i hisobidan yoki mehnati bilan to‘lash» majburiyati, agar zarar «bazaviy hisoblash miqdorining o‘n baravaridan oshib ketmagan bo‘lsa» qo‘llaniladi; boshqa hollarda zarar fuqaroviy-huquqiy tartibda undiriladi. 8 BHM < 10 BHM va Temur 16 yoshda — chora qo‘llanishi mumkin. 18 yosh va 5 BHM chegarasi qonunda yo‘q; miqdor cheklovi borligi uchun oxirgi variant ham xato.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 87, 88-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 88-модда: «б) ўн олти ёшга тўлган шахс зиммасига етказилган зарарни ўз маблағи ҳисобидан ёки меҳнати билан тўлаш … Ушбу чора агар етказилган зарар … базавий ҳисоблаш миқдорининг ўн бараваридан ошиб кетмаган бўлса қўлланилади»"
+  },
+  {
+   "id": 3442,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; variantlar 36–41-moddalarga tekshirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 36, 37, 39, 40, 41-moddalari) Quyidagi holatlardan qaysilarida qilmishning jinoiyligi ISTISNO qilinadi? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "Sobir hokimiyatga murojaat qilish imkoni bo‘lsa-da, pichoq bilan hujum qilgan shaxsga tajovuzga mos zarar yetkazdi",
+      "Ulug‘bek zarar yetkazish maqsadida Akmalni o‘ziga hujum qilishga ataylab qo‘zg‘atdi, so‘ng unga shikast yetkazdi",
+      "askar jinoiyligi oldindan ayon bo‘lgan qo‘mondon buyrug‘ini bajarib, tinch fuqaroga zarar yetkazdi",
+      "fuqaro o‘g‘rini ichki ishlar organiga topshirish uchun ushlab, zarur choralar chegarasidan chiqmay unga zarar yetkazdi",
+      "muhandis odamlar halok bo‘lishi mumkinligini bila turib tavakkal tajriba o‘tkazdi va zarar yetkazdi",
+      "JKdagi alomatlarga ega bo‘lsa-da, kam ahamiyatliligi tufayli ijtimoiy xavfli bo‘lmagan harakat sodir etildi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      3,
+      5
+     ]
+    },
+    "explanation": "Zaruriy mudofaa huquqi «boshqa shaxslarga yoki hokimiyat organlariga yordam so‘rab murojaat qilish … imkoniyati bor-yo‘qligidan qat’i nazar» shaxsga tegishli (37-modda); hujumni ataylab qo‘zg‘atish esa zaruriy mudofaa deb topilmaydi. Jabrlanuvchi va boshqa fuqarolar ham ijtimoiy xavfli qilmish sodir etgan shaxsni chegaradan chiqmay ushlash huquqiga ega (39-modda). Kam ahamiyatli qilmish jinoyat deb topilmaydi (36-modda). Jinoiyligi oldindan ayon buyruqni bajargan shaxs umumiy asoslarda javob beradi (40-modda); odamlarning halok bo‘lish xavfini bila turib qilingan tavakkalchilik asosli emas (41-modda).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 36, 37, 39, 40, 41-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 37-модда: «…ҳокимият органларига ёрдам сўраб мурожаат қилиш ёхуд тажовуздан ўзга йўсинда қутулиш имконияти бор-йўқлигидан қатъи назар, зарурий мудофаа ҳуқуқи шахсга тегишлидир»; 41-модда: «Таваккалчилик одамларнинг ҳалок бўлиш хавфи … мумкинлигини била туриб қилинган бўлса, асосли деб топилмайди»"
+  },
+  {
+   "id": 3464,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (modda stem ichida); variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 26-moddasi) Jahongir o‘g‘irlik qilish uchun do‘kon eshigini ochdi, lekin jinoyatni oxiriga yetkazish mumkinligini anglagan holda o‘z xohishi bilan to‘xtab, ketib qoldi. Amalda sodir etgan qilmishida boshqa jinoyat alomatlari yo‘q. Huquqiy oqibat qanday?",
+    "payload": {
+     "options": [
+      "jinoyat sodir etishga suiqasd uchun javob beradi",
+      "jinoyatga tayyorgarlik ko‘rganlik uchun javob beradi",
+      "javobgarlik istisno qilinadi — ixtiyoriy qaytish bor",
+      "jazo eng ko‘p jazoning to‘rtdan uch qismigacha cheklanadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "26-modda: shaxs harakatlarni «oxiriga yetkazish mumkinligini anglagan holda» to‘xtatsa, bu jinoyat sodir etishdan ixtiyoriy qaytish bo‘lib, «javobgarlikni istisno qiladi»; faqat amalda sodir etilgan qilmishda boshqa jinoyat tarkibi bo‘lsa, shu uchun javob beradi. Suiqasd va tayyorgarlik (25-modda) shaxsga bog‘liq bo‘lmagan holatlarga ko‘ra to‘xtatilganda bo‘ladi; to‘rtdan uch qism cheklovi esa (58-modda) tamom bo‘lmagan jinoyat uchun jazo tayinlashga tegishli.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 25, 26-moddalar · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111457 26-модда: «Шахс … ҳаракатларни охирига етказиш мумкинлигини англаган ҳолда тўхтатса, … жиноят содир этишдан ихтиёрий қайтиш деб топилади. Жиноят содир этишдан ихтиёрий қайтиш жавобгарликни истисно қилади»"
+  },
+  {
+   "id": 3478,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; miqdor chegaralari Kodeksning «Atamalarning huquqiy ma’nosi» bo‘limiga, qism raqamlari 169-moddaga tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 169-moddasi) Avval sudlanmagan Akbar do‘stining taklifi bilan uning uyida mehmon bo‘lib turganida stol tortmasidan yashirincha BHMning 350 baravariga teng pulni olib ketdi. Boshqa kvalifikatsiya qiluvchi belgilar yo‘q. Qilmish 169-moddaning qaysi qismi bilan kvalifikatsiya qilinadi?",
+    "payload": {
+     "options": [
+      "birinchi qismi bilan",
+      "uchinchi qismi bilan",
+      "ikkinchi qismi bilan",
+      "to‘rtinchi qismi bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Kodeksning «Atamalarning huquqiy ma’nosi» bo‘limiga ko‘ra ancha miqdor — BHMning 100–300 baravari, ko‘p miqdor — «uch yuz baravaridan besh yuz baravarigacha», juda ko‘p miqdor — 500 baravar va undan ortiq. 350 BHM — ko‘p miqdor: 169-moddaning uchinchi qismi «v» bandi (besh yildan sakkiz yilgacha ozodlikdan mahrum qilish). Ikkinchi qism ancha miqdor uchun, to‘rtinchi qism juda ko‘p miqdor uchun. Uyga egasining taklifi bilan kirilgani uchun «uy-joyga g‘ayriqonuniy kirib» belgisi yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 169-modda; «Atamalarning huquqiy ma’nosi» bo‘limi · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 169-модда 3-қисм: «в) кўп миқдорда … — беш йилдан саккиз йилгача озодликдан маҳрум қилиш»; саккизинчи бўлим: «Кўп миқдор — базавий ҳисоблаш миқдорининг уч юз бараваридан беш юз бараваригача бўлган миқдор»"
+  }
+ ]
+}

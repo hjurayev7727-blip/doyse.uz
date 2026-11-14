@@ -1,0 +1,1377 @@
+{
+ "batch": 46,
+ "items": [
+  {
+   "id": 2880,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, 'mumkinmi?' ko‘rinishidagi oddiy savol; 32-modda huquqlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Murojaatlar ko‘rib chiqilayotganda jismoniy va yuridik shaxslarga tegishli huquqlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaat qiluvchi advokat yordamidan foydalanishga haqli",
+      "2) murojaat qiluvchi o‘z murojaatini faqat og‘zaki ariza berish yo‘li bilan chaqirib olishi mumkin",
+      "3) murojaat qiluvchi murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishishga haqli",
+      "4) murojaatni qabul qilishni qonunga xilof rad etganlik ustidan avval yuqori turuvchi organga shikoyat qilinmasa, sudga shikoyat qilib bo‘lmaydi",
+      "5) murojaat qiluvchi qo‘shimcha materiallarni boshqa organlardan talab qilib olish to‘g‘risida iltimos qilishga haqli"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Qonunning 32-moddasida: «advokat yordamidan foydalanish», «murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishish», «qo‘shimcha materiallar taqdim etish yoki bunday materiallarni boshqa organlardan talab qilib olish to‘g‘risida iltimos qilish» huquqlari sanab o‘tilgan — 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: murojaat «yozma yoki elektron shaklda ariza berish yo‘li bilan» chaqirib olinadi. 4-fikr xato: qonunga xilof rad etish ustidan «bo‘ysunuv tartibida yuqori turuvchi organga yoki bevosita sudga» shikoyat qilish mumkin.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 32-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 32-modda: «…advokat yordamidan foydalanish; … yozma yoki elektron shaklda ariza berish yo‘li bilan chaqirib olish; … yuqori turuvchi organga yoki bevosita sudga shikoyat qilish»"
+  },
+  {
+   "id": 2905,
+   "action": "rewrite",
+   "reason": "Stemda qonun va modda ko‘rsatilmagan, kontekstsiz; 31-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Tuman hokimligi Malikaning arizasiga javob yubordi. Javobda arifmetik xato borligini ko‘rgan Malika 2026-yil 12-oktabrda javobni izohlab berish va xatoni to‘g‘rilashni so‘rab hokimlikka iltimos bilan murojaat qildi. Qonunga ko‘ra bu iltimos qanday muddatda va qanday tartibda ko‘rib chiqiladi?",
+    "payload": {
+     "options": [
+      "besh kun ichida; zarur bo‘lsa, javobning mazmuni ham qayta ko‘rib chiqiladi",
+      "o‘n besh kun ichida; javob mazmuniga daxl qilinmagan holda to‘g‘rilanadi",
+      "bir oy ichida; avvalgi javob bekor qilinib, yangi javob tayyorlanadi",
+      "o‘n kun ichida; javob mazmuniga daxl qilinmagan holda to‘g‘rilanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "31-moddaga ko‘ra organ «murojaatga javobni uning mazmunini o‘zgartirmasdan tushuntirishi, shuningdek … arifmetik xatolarni … javobning mazmuniga daxl qilmagan holda tuzatishi shart»; bunday iltimos «u kelib tushgan kundan e’tiboran o‘n kun ichida ko‘rib chiqiladi». Besh kun — vakolatga kirmaydigan murojaatni yuborish muddati (25-modda), o‘n besh kun — ariza va shikoyatni ko‘rib chiqish muddati (28-modda). Javob mazmunini qayta ko‘rib chiqish yoki javobni bekor qilish 31-modda doirasidan tashqarida.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 31-modda: «…iltimosi u kelib tushgan kundan e’tiboran o‘n kun ichida ko‘rib chiqiladi.»"
+  },
+  {
+   "id": 2906,
+   "action": "rewrite",
+   "reason": "'2016-yildan' sanasi qonun matnida yo‘q (talqin/tashqi fakt); 10-moddadagi Virtual qabulxona ta’rifiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi Prezidentining Virtual qabulxonasi nima hisoblanadi?",
+    "payload": {
+     "options": [
+      "Prezident Administratsiyasi huzuridagi, yuridik shaxs maqomiga ega davlat muassasasi",
+      "murojaatlarni qabul qilish va ko‘rib chiqilishini nazorat qilish imkonini beruvchi axborot tizimi",
+      "murojaatlar bo‘yicha barcha organlar uchun majburiy qarorlar chiqaruvchi davlat organi",
+      "Vazirlar Mahkamasi tuzadigan, murojaatlar bo‘yicha jamoatchilik maslahat kengashi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-moddaga ko‘ra Virtual qabulxona «kelib tushayotgan murojaatlarni axborot-kommunikatsiya texnologiyalari yordamida qabul qilish, to‘plash, tasniflash va tizimlashtirish, shuningdek … monitoring va nazoratni amalga oshirish imkonini beruvchi axborot tizimi hisoblanadi». Xalq qabulxonalari va Virtual qabulxona Prezident tomonidan tuziladi (Vazirlar Mahkamasi emas), Xalq qabulxonalari esa «yuridik shaxs maqomiga ega bo‘lmaydi». Qabulxona murojaatlarni o‘zi hal etuvchi organ emas — u ularning ko‘rib chiqilishini tashkil etadi va nazorat qiladi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 10-modda: «Virtual qabulxonasi … monitoring va nazoratni amalga oshirish imkonini beruvchi axborot tizimi hisoblanadi.»"
+  },
+  {
+   "id": 2916,
+   "action": "rewrite",
+   "reason": "Qonun qabul qilingan sana — tarixiy fakt, normaga bog‘lanmagan; 1-modda (qo‘llanilish sohasi) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunning qo‘llanilish sohasiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonunning amal qilishi davlat ishtirokidagi tashkilotlarga nisbatan ham tatbiq etiladi",
+      "2) Qonunning amal qilishi fuqarolarning o‘zini o‘zi boshqarish organlariga nisbatan tatbiq etilmaydi",
+      "3) ko‘rib chiqish tartibi jinoyat-protsessual qonunchilik bilan belgilangan murojaatlarga Qonun tatbiq etilmaydi",
+      "4) davlat organlari tarkibiy bo‘linmalarining o‘zaro yozishmalariga Qonun tatbiq etilmaydi",
+      "5) ko‘rib chiqish tartibi iqtisodiy protsessual qonunchilik bilan belgilangan murojaatlarga ham Qonun to‘liq tatbiq etiladi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-moddaga ko‘ra «Qonunning amal qilishi davlat ishtirokidagi tashkilotlarga va fuqarolarning o‘zini o‘zi boshqarish organlariga … nisbatan ham tatbiq etiladi», lekin u «ko‘rib chiqish tartibi … jinoyat-protsessual, … iqtisodiy protsessual qonunchilik … bilan belgilangan murojaatlarga» va davlat organlari hamda «ular tarkibiy bo‘linmalarining o‘zaro yozishmalariga nisbatan tatbiq etilmaydi». Shu sababli 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato — o‘zini o‘zi boshqarish organlariga Qonun tatbiq etiladi. 5-fikr xato — iqtisodiy protsessual tartibdagi murojaatlar Qonun doirasidan chiqarilgan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 1-modda: «Ushbu Qonunning amal qilishi davlat ishtirokidagi tashkilotlarga va fuqarolarning o‘zini o‘zi boshqarish organlariga … nisbatan ham tatbiq etiladi.»"
+  },
+  {
+   "id": 2924,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, oddiy muddat savoli; 28-moddadagi taklif bo‘yicha alohida qoida asosida kazus tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Aziz 2026-yil 1-sentabrda viloyat qishloq xo‘jaligi boshqarmasiga sug‘orish tizimini takomillashtirishga doir tavsiyalardan iborat murojaat yubordi. Boshqarma murojaatni qo‘shimcha o‘rganish zarur, deb topdi. Qonunga ko‘ra boshqarma qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "murojaatni o‘n besh kun ichida ko‘rib chiqishi, muddatni rahbar ikki oyga uzaytirishi mumkin",
+      "bu haqda Azizga besh kunlik muddatda og‘zaki yoki elektron shaklda xabar qilishi",
+      "bu haqda Azizga o‘n kunlik muddatda yozma shaklda xabar qilishi",
+      "murojaatni ko‘rib chiqmasdan, uni besh kun ichida tegishli vazirlikka yuborishi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Tavsiyalarni o‘z ichiga olgan murojaat — taklif (3-modda). 28-moddaga ko‘ra «taklif … kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi, qo‘shimcha o‘rganishni talab etadigan takliflar bundan mustasno bo‘lib, bu haqda taklifni kiritgan … shaxsga o‘n kunlik muddatda yozma shaklda xabar qilinadi». O‘n besh kun va uzaytirish qoidasi ariza va shikoyatlarga tegishli (uzaytirish ham uzog‘i bilan bir oyga). Besh kunlik muddat — vakolatga kirmaydigan murojaatni yuborish muddati (25-modda), bu yerda masala boshqarma vakolatida.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 28-modda: «…qo‘shimcha o‘rganishni talab etadigan takliflar bundan mustasno bo‘lib, bu haqda … o‘n kunlik muddatda yozma shaklda xabar qilinadi.»"
+  },
+  {
+   "id": 2963,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; ta’rif qonun matniga moslashtirilib, 3-modda tushunchalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunda berilgan tushunchalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) taklif — buzilgan huquqlarni, erkinliklarni tiklash to‘g‘risidagi talab bayon etilgan murojaat",
+      "2) ariza — huquqlarni, erkinliklarni va qonuniy manfaatlarni amalga oshirishda yordam ko‘rsatish to‘g‘risidagi iltimos bayon etilgan murojaat",
+      "3) shikoyat — buzilgan huquqlarni, erkinliklarni tiklash va qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat",
+      "4) anonim murojaat — imzo bilan tasdiqlangan, lekin elektron pochta manzili ko‘rsatilmagan yozma murojaat",
+      "5) murojaatning dublikati — ayni bir jismoniy yoki yuridik shaxs murojaatining ko‘chirma nusxasi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-moddada: ariza — «yordam ko‘rsatish to‘g‘risidagi iltimos bayon etilgan murojaat», shikoyat — «buzilgan huquqlarni, erkinliklarni tiklash va qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat», dublikat — «murojaatining ko‘chirma nusxasi». Demak 2, 3, 5-fikrlar to‘g‘ri. 1-fikr xato: taklif — «davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat». 4-fikr xato: anonim murojaat — familiyasi, yashash joyi ko‘rsatilmagan yoki «imzo bilan tasdiqlanmagan yozma murojaat»; elektron pochta ko‘rsatish ixtiyoriy (6-modda).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «shikoyat — buzilgan huquqlarni, erkinliklarni tiklash va qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat»"
+  },
+  {
+   "id": 2979,
+   "action": "rewrite",
+   "reason": "Davlat boji haqida qonunda to‘g‘ridan-to‘g‘ri norma yo‘q (talqin); 6-modda talablari bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Murojaatlarga qo‘yiladigan talablar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaatlar faqat davlat tilida berilishi mumkin",
+      "2) jismoniy shaxsning murojaatida uning familiyasi (ismi, otasining ismi) va yashash joyi to‘g‘risidagi ma’lumotlar ko‘rsatilishi kerak",
+      "3) murojaatda murojaat etuvchining elektron pochta manzili va telefon raqami ko‘rsatilishi shart",
+      "4) yozma murojaatni imzolash imkoni bo‘lmasa, u uni yozib bergan shaxsning imzosi bilan tasdiqlanib, uning familiyasi ham yozib qo‘yiladi",
+      "5) vakil orqali berilgan murojaatga vakolatni tasdiqlovchi hujjatlar ilova qilinadi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-moddaga ko‘ra jismoniy shaxs murojaatida «familiyasi (ismi, otasining ismi), uning yashash joyi to‘g‘risidagi ma’lumotlar ko‘rsatilgan bo‘lishi kerak»; imzolash imkoni bo‘lmasa, murojaat «uni yozib bergan shaxsning imzosi bilan tasdiqlanib, uning familiyasi … ham qo‘shimcha ravishda yozib qo‘yilishi kerak»; vakil orqali berilganda «vakolatlarini tasdiqlovchi hujjatlar ilova qilinadi». 1-fikr xato — murojaatlar «davlat tilida va boshqa tillarda berilishi mumkin». 3-fikr xato — elektron pochta va telefon raqami «ko‘rsatilishi mumkin», shart emas.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 6-modda: «Murojaatlar davlat tilida va boshqa tillarda berilishi mumkin.»"
+  },
+  {
+   "id": 161,
+   "action": "rewrite",
+   "reason": "Ro‘yxatga oluvchi organ haqidagi fakt partiyada takrorlanadi (373, 1526); 11-moddadagi ariza talablari bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Jamoat birlashmasi ustavini ro‘yxatga olish uchun topshiriladigan ariza haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ariza jamoat birlashmasi rahbar idorasi a’zolari tomonidan imzolanadi",
+      "2) arizada rahbar idorasi har bir a’zosining familiyasi, ismi, otasining ismi, tug‘ilgan yili, istiqomat joyi ko‘rsatiladi",
+      "3) arizaga ustavni qabul qilgan ta’sis syezdi (konferensiyasi) yoki umumiy yig‘ilish protokoli ilova qilinadi",
+      "4) ariza tashabbuskor fuqarolardan biri tomonidan imzolanib, notarial tasdiqlanadi",
+      "5) ariza ustav qabul qilingan kundan boshlab uch oy ichida topshiriladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-moddaga ko‘ra «ustav qabul qilingan kundan boshlab bir oy muddat ichida mazkur jamoat birlashmasi rahbar idorasi a’zolari tomonidan imzolangan va shu a’zolar har birining familiyasi, ismi, otasining ismi, tug‘ilgan yili, istiqomat joyi ko‘rsatilgan ariza topshiriladi. Arizaga ustav, … protokoli … ilova qilinadi». Shuning uchun 1, 2, 3-fikrlar to‘g‘ri. 4-fikr xato — arizani rahbar idora a’zolari imzolaydi, notarial tasdiq talab qilinmagan. 5-fikr xato — muddat uch oy emas, bir oy.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 11-modda: «…bir oy muddat ichida mazkur jamoat birlashmasi rahbar idorasi a’zolari tomonidan imzolangan … ariza topshiriladi.»"
+  },
+  {
+   "id": 224,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddasi raqami 1421-savol bilan takrorlanadi; Konstitutsiyaning 73–74-moddalari mazmuni bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 73 va 74-moddalari) Kasaba uyushmalari va siyosiy partiyalarning konstitutsiyaviy maqomiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) kasaba uyushmalari xodimlarning ijtimoiy-iqtisodiy huquqlarini va manfaatlarini ifoda etadi va himoya qiladi",
+      "2) kasaba uyushmasiga a’zo bo‘lish mehnat shartnomasi tuzilgan xodim uchun majburiydir",
+      "3) siyosiy partiyalar moliyalashtirish manbalari haqida Oliy Majlis Qonunchilik palatasiga yoki u vakolat bergan organga oshkora hisobotlar taqdim etadi",
+      "4) siyosiy partiyalar moliyalashtirish manbalari haqida faqat Oliy Majlis Senatiga yopiq hisobot taqdim etadi"
+     ],
+     "options": [
+      "1, 4",
+      "2, 3",
+      "1, 3",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Konstitutsiyaning 73-moddasi: «Kasaba uyushmalari xodimlarning ijtimoiy-iqtisodiy huquqlarini va manfaatlarini ifoda etadilar va himoya qiladilar. Kasaba uyushmalariga a’zo bo‘lish ixtiyoriydir». 74-modda: siyosiy partiyalar moliyalashtirish manbalari haqida «Qonunchilik palatasiga yoki u vakolat bergan organga belgilangan tartibda oshkora hisobotlar taqdim etadilar». Shu sababli 1 va 3-fikrlar to‘g‘ri; 2-fikr a’zolikning ixtiyoriyligiga, 4-fikr hisobot oluvchi organ va oshkoralik talabiga zid.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 73, 74-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6445145 (Konstitutsiya, 2023) 73-modda: «Kasaba uyushmalariga a’zo bo‘lish ixtiyoriydir.»"
+  },
+  {
+   "id": 322,
+   "action": "rewrite",
+   "reason": "Stemda qonun nomi yo‘q, '1, 2, 3, 4' (hammasi) javobli; 3-moddaning boshqa qismlari bilan fikrlar qayta tuzilib, aniq kombinatsiya berildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Jamoat birlashmalarini tuzish va ularning faoliyatiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qonuniy shakllantirilgan hokimiyat va boshqaruv idoralariga g‘ayridemokratik tarzda kuch ishlatib tazyiq o‘tkazish taqiqlanadi",
+      "2) aholining salomatligi va axloqiga tajovuz qiladigan jamoat birlashmalarini tuzish va ularning faoliyati qonunga muvofiq ta’qib qilinadi",
+      "3) diniy xarakterga ega partiyalarning faqat filiallarini tuzish taqiqlanadi, partiyaning o‘zini tuzish esa mumkin",
+      "4) jamiyatning axloqiy negizlarini buzishga qaratilgan jamoat birlashmalarining tuzilishiga yo‘l qo‘yilmaydi",
+      "5) qurolli tuzilmalarni Adliya vazirligi ruxsati bilan tuzish mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-moddaga ko‘ra «faoliyati jamiyatning axloqiy negizlarini … buzishga qaratilgan … jamoat birlashmalarining tuzilishiga yo‘l qo‘ymaydi», hokimiyat idoralariga «g‘ayridemokratik tarzda kuch ishlatib tazyiq o‘tkazish taqiqlanadi», aholi salomatligi va axloqiga tajovuz qiladigan birlashmalar «qonunga muvofiq ta’qib qilinadi» — 1, 2, 4-fikrlar to‘g‘ri. 3-fikr xato: «diniy xarakterga ega partiyalar, ularning filiallari va boshqa struktura bo‘laklari» tashkil etish taqiqlanadi. 5-fikr xato: qurolli tuzilmalar tashkil etish hech qanday ruxsat bilan ham mumkin emas.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 3-modda: «Harbiylashtirilgan jamoat birlashmalari va qurolli tuzilmalar, shuningdek diniy xarakterga ega partiyalar, ularning filiallari va boshqa struktura bo‘laklari tashkil etish taqiqlanadi.»"
+  },
+  {
+   "id": 373,
+   "action": "rewrite",
+   "reason": "Moslashtiriladigan 'bosqichlar' qonun matnida yo‘q, '5 nafar' fakti xato (8-moddada o‘n nafar); 11–12-moddalardagi organlar bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11 va 12-moddalari) Vakolatni uni amalga oshiruvchi organ bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "xalqaro jamoat tashkiloti ustavini ro‘yxatga olish",
+      "viloyat jamoat birlashmasi ustavini ro‘yxatga olish",
+      "jumhuriyat jamoat birlashmasi ustavini ro‘yxatga olish rad etilganligi ustidan shikoyatni ko‘rish",
+      "mahalliy jamoat birlashmasi ustavini ro‘yxatga olish rad etilganligi ustidan shikoyatni ko‘rish"
+     ],
+     "right": [
+      "tegishli viloyat, Toshkent shahar sudi",
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "O‘zbekiston Respublikasi Oliy sudi",
+      "viloyat, Toshkent shahar hokimligining adliya boshqarmasi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "11-moddaga ko‘ra «xalqaro jamoat tashkilotlarining, jumhuriyat, viloyatlararo birlashmalarining ustavlari … Adliya vazirligi tomonidan ro‘yxatga olinadi», viloyat va undan quyi hududda faoliyat yurituvchi birlashmalar ustavlari esa «viloyatlar, Toshkent shahar hokimliklarining adliya boshqarmalari tomonidan» ro‘yxatga olinadi. 12-moddaga ko‘ra rad etish ustidan xalqaro, jumhuriyat va viloyatlararo birlashmalar «Oliy sudiga», mahalliy birlashmalar «tegishli viloyat, Toshkent shahar sudiga» shikoyat qiladi. Adliya organlari ro‘yxatga oladi, sudlar esa rad etish ustidan shikoyatni ko‘radi — vazifalarni almashtirish xato.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 11, 12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 11-modda: «…ustavlari viloyatlar, Toshkent shahar hokimliklarining adliya boshqarmalari tomonidan ro‘yxatga olinadi.»"
+  },
+  {
+   "id": 396,
+   "action": "rewrite",
+   "reason": "Ro‘yxatga olish organi haqidagi savol partiyada 3 marta takrorlangan; 12-modda (rad etish asoslari) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Jamoat birlashmasi ustavini ro‘yxatga olishni rad etishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ustav Qonunning 3, 4 yoki 10-moddalari qoidalariga zid bo‘lsa, ustavni ro‘yxatga olish rad etilishi mumkin",
+      "2) ilgari xuddi shu nomdagi jamoat birlashmasi ro‘yxatga olingan bo‘lsa, ustavni ro‘yxatga olish rad etilishi mumkin",
+      "3) rad etilgani haqida ariza beruvchiga og‘zaki xabar qilinadi",
+      "4) rad etish ustidan shikoyat jinoyat-protsessual qonunchilikda ko‘zda tutilgan tartibda qarab chiqiladi",
+      "5) rad etish haqidagi xabarda ustav qaysi qonunchilik qoidalariga zid ekanligi ko‘rsatiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-moddaga ko‘ra ustav «3, 4 yoki 10-moddalari qoidalariga zid bo‘lsa, yoxud ilgari xuddi shu nomdagi jamoat birlashmasi ro‘yxatga olingan bo‘lsa» ro‘yxatga olish rad etilishi mumkin; bunda «ustav qaysi qonunchilik qoidalariga zid ekanligi ko‘rsatilib, ariza beruvchiga yozma ravishda xabar qilinadi». Demak 1, 2, 5-fikrlar to‘g‘ri. 3-fikr xato — xabar yozma beriladi. 4-fikr xato — shikoyat «fuqarolik protsessual qonunchiligida ko‘zda tutilgan tartibda» ko‘riladi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 12-modda: «…ustav qaysi qonunchilik qoidalariga zid ekanligi ko‘rsatilib, ariza beruvchiga yozma ravishda xabar qilinadi.»"
+  },
+  {
+   "id": 400,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob ('xorijiy mamlakat qonunchiligiga muvofiq') qonun matniga mos emas; 24-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Toshkent shahrida tuzilgan «Ma’rifat ko‘prigi» jamoat birlashmasi ustavga o‘zgartish kiritib, faoliyatini O‘zbekistondan tashqari Qozog‘iston va Qirg‘iziston hududida ham amalga oshirishga qaror qildi. Qonunga ko‘ra qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "birlashma respublika birlashmasi bo‘lib qoladi va ustavini qayta ro‘yxatdan o‘tkazish uchun Tashqi ishlar vazirligiga taqdim etadi",
+      "birlashma xorijda faoliyat yurita olmaydi, chunki jamoat birlashmasining faoliyati faqat O‘zbekiston hududi bilan cheklanadi",
+      "birlashma xalqaro jamoat birlashmasi deb e’tirof etiladi va ustavini qayta ro‘yxatdan o‘tkazish uchun Adliya vazirligiga taqdim etadi",
+      "birlashma xalqaro jamoat birlashmasi deb e’tirof etiladi va ustavini qayta ro‘yxatdan o‘tkazish uchun shahar adliya boshqarmasiga taqdim etadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "24-moddaga ko‘ra faoliyati «O‘zbekiston Respublikasi hududida va bitta yoki undan ko‘proq xorijiy davlat hududida amal qilsa, u xalqaro jamoat birlashmasi deb e’tirof etiladi»; bunday birlashma «zarur o‘zgartishlar va qo‘shimchalar kiritilgan ustavini qayta ro‘yxatdan o‘tkazish uchun O‘zbekiston Respublikasi Adliya vazirligiga taqdim etadi». Tashqi ishlar vazirligi va shahar adliya boshqarmasi bu vakolatga ega emas. Qonun xorijda faoliyat yuritishni taqiqlamaydi (23-modda xalqaro aloqalarga ham ruxsat beradi).",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 24-modda: «O‘z faoliyatini xorijiy davlat hududida ham amalga oshiradigan jamoat birlashmasi … ustavini qayta ro‘yxatdan o‘tkazish uchun O‘zbekiston Respublikasi Adliya vazirligiga taqdim etadi.»"
+  },
+  {
+   "id": 403,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, to‘g‘ri javob umumlashtirilgan va eng batafsil variant; 10-modda bandlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Jamoat birlashmasining ustavida ko‘zda tutilishi KERAK bo‘lgan qoidalarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) ta’sischilarning shaxsiy mol-mulki ro‘yxati",
+      "2) jamoat birlashmasi rahbar idorasining qayerda joylashganligi",
+      "3) ishlab chiqarish faoliyatidan olingan daromadni a’zolar o‘rtasida taqsimlash tartibi",
+      "4) jamoat birlashmasi a’zolari (qatnashchilari)ning huquqlari va burchlari",
+      "5) jamoat birlashmasi faoliyatini to‘xtatish tartibi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-moddada ustavda ko‘zda tutilishi kerak bo‘lgan to‘qqizta band bor, jumladan: «4) jamoat birlashmasi a’zolari (qatnashchilari)ning huquqlari va burchlari», «7) jamoat birlashmasining rahbar idorasi qayerda joylashganligi», «9) jamoat birlashmasi faoliyatini to‘xtatish tartibi» — 2, 4, 5-fikrlar to‘g‘ri. Ta’sischilarning shaxsiy mol-mulki ro‘yxati ustav bandlari qatorida yo‘q. Daromadni a’zolar o‘rtasida taqsimlash esa 17-moddaga ko‘ra umuman taqiqlangan.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 10-modda: «7) jamoat birlashmasining rahbar idorasi qayerda joylashganligi; … 9) jamoat birlashmasi faoliyatini to‘xtatish tartibi.»"
+  },
+  {
+   "id": 475,
+   "action": "rewrite",
+   "reason": "'30 kun' fakti 1228-savol bilan takror va stemda modda yo‘q; 11-moddadagi ustav o‘zgarishlarini ro‘yxatga olish qoidasi bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) «Yashil vodiy» jamoat birlashmasining umumiy yig‘ilishi ustavga a’zolik badallari to‘g‘risidagi qo‘shimchani qabul qildi. Qonunga ko‘ra ushbu qo‘shimchaga nisbatan qanday tartib qo‘llanadi?",
+    "payload": {
+     "options": [
+      "umumiy yig‘ilish qaror qabul qilgan kundan kuchga kiradi, alohida rasmiylashtirish talab qilinmaydi",
+      "ustavlarni ro‘yxatga olish tartibi va muddatlariga muvofiq ro‘yxatga olinishi lozim",
+      "faqat prokuror bilan kelishilganidan keyin kuchga kiradi va prokuraturada qayd etiladi",
+      "keyingi ta’sis syezdida tasdiqlanganidan keyingina kuchga kiradi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-moddaga ko‘ra «jamoat birlashmalari ustavlariga kiritilgan o‘zgarishlar, qo‘shimchalar ham ustavlarni ro‘yxatga olish tartibi va muddatlariga muvofiq ro‘yxatga olinishi lozim». Demak qo‘shimcha ham ariza asosida ro‘yxatga olinadi va ariza bir oy muddatda ko‘rib chiqiladi; buning uchun davlat boji ham undiriladi. Prokuratura qonunlar ijrosini nazorat qiladi (20-modda), lekin ustav o‘zgarishlarini kelishmaydi. Ta’sis syezdi birlashmani tuzishda chaqiriladi (8-modda), keyingi o‘zgarishlar uchun shart emas.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 11-modda: «Jamoat birlashmalari ustavlariga kiritilgan o‘zgarishlar, qo‘shimchalar ham ustavlarni ro‘yxatga olish tartibi va muddatlariga muvofiq ro‘yxatga olinishi lozim.»"
+  },
+  {
+   "id": 571,
+   "action": "rewrite",
+   "reason": "Stem noaniq ('chegarasi qancha muddat bilan bog‘liq'), modda qavsda yo‘q; 21-modda (ogohlantirish) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) «Navro‘z» jamoat birlashmasi ustavida belgilangan maqsadlar va vazifalar doirasidan chetga chiqadigan xatti-harakat sodir etdi. Qonunga ko‘ra uning rahbar idorasini yozma ravishda ogohlantirishga kimlar haqli?",
+    "payload": {
+     "options": [
+      "ustavni ro‘yxatga olgan idora yoki prokuror",
+      "faqat viloyat sudi yoki Oliy sud",
+      "moliya idoralari yoki soliq organlari",
+      "faqat birlashma a’zolarining umumiy yig‘ilishi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-moddaga ko‘ra jamoat birlashmasi ustavida belgilangan maqsadlar doirasidan chetga chiqsa yoki qonunni buzsa, «rahbar idorasi jamoat birlashmasi ustavini ro‘yxatga olgan idora yoki prokuror tomonidan yozma ravishda ogohlantirilishi mumkin». Sud ogohlantirmaydi, balki 22-moddaga ko‘ra bunday harakatlar bir yil davomida takrorlansa birlashmani tugatishi mumkin. Moliya idoralari mablag‘ manbalari va soliqni nazorat qiladi (20-modda). Umumiy yig‘ilish — birlashmaning ichki organi, ogohlantirish vakolatiga ega emas.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 21-modda: «…rahbar idorasi jamoat birlashmasi ustavini ro‘yxatga olgan idora yoki prokuror tomonidan yozma ravishda ogohlantirilishi mumkin.»"
+  },
+  {
+   "id": 579,
+   "action": "rewrite",
+   "reason": "Stemda qonun va modda yo‘q, distraktorlar ('davlat', 'tijorat') grammatik va mazmunan mos emas; 1-modda matniga moslab qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) O‘z huquqlari, erkinliklari va qonuniy manfaatlarini birgalikda ro‘yobga chiqarish uchun birlashgan fuqarolarning xohish-irodalarini erkin bildirishlari natijasida vujudga kelgan ___ tuzilma jamoat birlashmasidir.",
+    "payload": {
+     "options": [
+      "ixtiyoriy",
+      "vakillik",
+      "ijroiya",
+      "maslahat"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: «…fuqarolarning xohish-irodalarini erkin bildirishlari natijasida vujudga kelgan ixtiyoriy tuzilma jamoat birlashmasidir». Ixtiyoriylik 4-moddada ham birlashma tuzilishi va faoliyatining asosiy qoidasi sifatida qayd etilgan. Vakillik va ijroiya tuzilmalar — davlat hokimiyati organlari belgisi. Maslahat tuzilmasi atamasi Qonunda jamoat birlashmasi ta’rifida qo‘llanmagan.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 1-modda: «…erkin bildirishlari natijasida vujudga kelgan ixtiyoriy tuzilma jamoat birlashmasidir.»"
+  },
+  {
+   "id": 641,
+   "action": "rewrite",
+   "reason": "Yosh (18) fakti 1538/rewrite07 da bor, stemda modda yo‘q; 9-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Jamoat birlashmasiga a’zolikka oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) bir siyosiy partiyaning a’zosi ayni vaqtda boshqa siyosiy partiyaning a’zosi bo‘la olmaydi",
+      "2) siyosiy partiya ustavida korxonalar mehnat jamoalarining partiya faoliyatida jamoa a’zosi sifatida ishtirok etishi ko‘zda tutilishi mumkin",
+      "3) kasaba uyushmasi ustavida fuqarolarning birlashmalari jamoa a’zosi sifatida ishtirok etishi ko‘zda tutilishi mumkin",
+      "4) O‘zbekiston Respublikasi fuqarolari jamoat birlashmasi a’zolari (qatnashchilari) bo‘ladi",
+      "5) ijodiy uyushma ustavida korxonalar mehnat jamoalarining jamoa a’zosi sifatida ishtirok etishi ko‘zda tutilishi mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 4, 5",
+      "3, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-moddaga ko‘ra «O‘zbekiston Respublikasi fuqarolari jamoat birlashmasi a’zolari (qatnashchilari) bo‘ladilar», «bir siyosiy partiyaning a’zosi ayni vaqtda boshqa siyosiy partiyaning a’zosi bo‘la olmaydi». Jamoa a’zolari (mehnat jamoalari, fuqarolarning birlashmalari) esa «siyosiy partiyalar va kasaba uyushmalaridan tashqari» jamoat birlashmalarining faoliyatida ustavda ko‘zda tutilgan hollarda ishtirok etishi mumkin. Shuning uchun ijodiy uyushma bo‘yicha 5-fikr to‘g‘ri, siyosiy partiya (2) va kasaba uyushmasi (3) bo‘yicha fikrlar xato.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 9-modda: «Siyosiy partiyalar va kasaba uyushmalaridan tashqari jamoat birlashmalarining faoliyatida ularning ustavlarida ko‘zda tutilgan hollarda jamoa a’zolari … ishtirok etishlari mumkin.»"
+  },
+  {
+   "id": 655,
+   "action": "rewrite",
+   "reason": "'Shaffoflik (transparency)' talabi va 'yillik hisobotni ommaga e’lon qilish' qonun matnida bunday shaklda yo‘q; 18-modda bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) «Taraqqiyot» siyosiy partiyasi saylovoldi tadbirlari uchun chet el fuqarosidan 50 mln so‘m moliyaviy yordam oldi. Qonunga ko‘ra bu mablag‘ bilan qanday yo‘l tutiladi?",
+    "payload": {
+     "options": [
+      "mablag‘ partiya ustavida ko‘rsatilgan maqsadlar yo‘lida sarflanishi lozim",
+      "mablag‘ qaytarilishi, qaytarish imkoni bo‘lmasa, davlat daromadiga o‘tkazilishi lozim",
+      "mablag‘ Adliya vazirligi ruxsati bilan partiya hisobida qoldirilishi mumkin",
+      "mablag‘ teng ulushlarda partiyaning hududiy bo‘linmalariga taqsimlanishi lozim"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-moddaga ko‘ra siyosiy partiyalarning chet el fuqarolaridan va boshqa sanab o‘tilgan manbalardan «moliyaviy va o‘zgacha moddiy yordam olishi man etiladi. Bunday yordam olingan taqdirda mazkur mablag‘lar qaytarilishi, qaytarish imkoniyati bo‘lmagan taqdirda esa, davlat daromadiga o‘tkazilishi lozim». Taqiqlangan mablag‘ni ustav maqsadlariga sarflash yoki bo‘linmalarga taqsimlash qonunda nazarda tutilmagan, Adliya vazirligi bunday ruxsat bera olmaydi. Bu harakat uchun partiya 22-moddaga ko‘ra sud qarori bilan tugatilishi ham mumkin.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 18-modda: «Bunday yordam olingan taqdirda mazkur mablag‘lar qaytarilishi, qaytarish imkoniyati bo‘lmagan taqdirda esa, davlat daromadiga o‘tkazilishi lozim.»"
+  },
+  {
+   "id": 661,
+   "action": "rewrite",
+   "reason": "Bandlar sonini so‘rash mexanik, stemda qonun nomi yo‘q; 10 va 12-moddalar bo‘yicha amaliy kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10 va 12-moddalari) «Kitobxon» jamoat birlashmasi ustavida birlashmaning nomi, maqsadi, a’zolik shartlari va boshqa qoidalar bor, ammo rahbar idorasining qayerda joylashganligi ko‘rsatilmagan. Qonunga ko‘ra ro‘yxatga oluvchi idora qanday yo‘l tutadi?",
+    "payload": {
+     "options": [
+      "ustavni ro‘yxatga oladi, chunki rahbar idora manzili ixtiyoriy qoidalar qatoriga kiradi",
+      "ustavni ro‘yxatga oladi va kamchilikni bir yil ichida bartaraf etishni talab qiladi",
+      "ro‘yxatga olishni rad etishi mumkin va bu haqda ariza beruvchiga yozma xabar qiladi",
+      "masalani hal etish uchun ishni viloyat sudiga yuboradi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-moddaga ko‘ra ustavda «7) jamoat birlashmasining rahbar idorasi qayerda joylashganligi» ko‘zda tutilishi kerak. 12-moddaga ko‘ra ustav 10-modda qoidalariga zid bo‘lsa, ro‘yxatga olishni rad etish mumkin va bu haqda «ariza beruvchiga yozma ravishda xabar qilinadi». Rahbar idora joylashuvi majburiy band, ixtiyoriy emas; Qonunda ustavni kamchilik bilan ro‘yxatga olib, keyin tuzattirish tartibi yo‘q. Sud faqat rad etish ustidan shikoyat bo‘yicha ishni ko‘radi, ro‘yxatga oluvchi idora ishni sudga yubormaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 10, 12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 12-modda: «Agar jamoat birlashmasining ustavi ushbu Qonunning 3, 4 yoki 10-moddalari qoidalariga zid bo‘lsa … ro‘yxatga olishni rad etish mumkin.»"
+  },
+  {
+   "id": 677,
+   "action": "rewrite",
+   "reason": "Xorijiy tashkilotlar 'akkreditatsiyasi' bu Qonun matnida yo‘q (855 bilan takror); 19-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Qonunga ko‘ra jamoat birlashmalari axborot sohasida qanday huquqqa ega?",
+    "payload": {
+     "options": [
+      "faqat davlat ommaviy axborot vositalarida o‘z materiallarini e’lon qilishga haqli",
+      "ommaviy axborot vositasini faqat Vazirlar Mahkamasi ruxsati bilan ta’sis etishga haqli",
+      "ommaviy axborot vositalarini ta’sis eta olmaydi, faqat ichki axborot byulleteni chiqaradi",
+      "ommaviy axborot vositalarini ta’sis etishga va noshirlik faoliyati bilan shug‘ullanishga haqli"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "19-modda: «Jamoat birlashmalari ommaviy axborot vositalarini ta’sis etishga hamda … qonunchilikka muvofiq noshirlik faoliyati bilan shug‘ullanishga haqlidirlar». Qonunda Vazirlar Mahkamasining alohida ruxsati yoki faqat davlat OAVidan foydalanish sharti belgilanmagan. 15-moddaga ko‘ra jamoat birlashmalari o‘z maqsadlari va faoliyati to‘g‘risidagi axborotni erkin tarqatadi, shuning uchun ularni faqat ichki byulleten bilan cheklash Qonunga zid.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 19-modda: «Jamoat birlashmalari ommaviy axborot vositalarini ta’sis etishga hamda … noshirlik faoliyati bilan shug‘ullanishga haqlidirlar.»"
+  },
+  {
+   "id": 738,
+   "action": "rewrite",
+   "reason": "'Jamoat birlashmasi siyosiy partiya faoliyati bilan shug‘ullanishi taqiqlangan' degan norma Qonunda yo‘q (1-moddada partiyalar jamoat birlashmasi turi); 16-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Siyosiy partiyalar deputatlikka nomzodlar ko‘rsatish, saylovoldi tashviqot ishlarini olib borish, O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasida ___ tuzish huquqiga egadir.",
+    "payload": {
+     "options": [
+      "fraksiyalar",
+      "partiya guruhlari",
+      "deputatlik komissiyalari",
+      "qo‘mitalar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-moddaga ko‘ra siyosiy partiyalar «Oliy Majlisining Qonunchilik palatasida fraksiyalar va Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi hamda mahalliy davlat hokimiyati vakillik organlarida partiya guruhlari tuzish huquqiga egadir». Demak partiya guruhlari Qonunchilik palatasida emas, Jo‘qorg‘i Kenges va mahalliy Kengashlarda tuziladi. Qo‘mitalar va komissiyalar palataning o‘z organlari bo‘lib, partiyalar tomonidan tuzilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 16-modda: «…Qonunchilik palatasida fraksiyalar va Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi hamda mahalliy davlat hokimiyati vakillik organlarida partiya guruhlari tuzish huquqiga egadir.»"
+  },
+  {
+   "id": 828,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob eng uzun va umumlashtirilgan variant; 18-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Qonunga ko‘ra jamoat birlashmalarining pul mablag‘lari qaysi manbalardan tashkil topadi?",
+    "payload": {
+     "statements": [
+      "1) ustavda ko‘zda tutilgan bo‘lsa, birlashmaga kirish va a’zolik badallari",
+      "2) ixtiyoriy ravishda o‘tkazilgan pul va xayriyalar",
+      "3) ustavga muvofiq o‘tkazilgan lotereyalar tushumlari",
+      "4) davlat organlari tomonidan aholidan undiriladigan maqsadli yig‘imlar",
+      "5) a’zolarning ish haqidan ularning roziligisiz ushlab qolinadigan ulushlar"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-moddaga ko‘ra pul mablag‘lari «agar ustavda ko‘zda tutilgan bo‘lsa, birlashmaga kirish va a’zolik badallarini to‘lashdan; ixtiyoriy ravishda o‘tkazilgan pul va xayriyalardan; ustavga muvofiq o‘tkazilgan … lotereyalar tushumlaridan, ishlab chiqarish, xo‘jalik va noshirlik faoliyatidan olinadigan daromadlardan; qonun bilan taqiqlanmagan boshqa tushumlardan tashkil topadi». 1, 2, 3-fikrlar shu ro‘yxatga mos. Davlat yig‘imlari va ish haqidan majburan ushlab qolish manba sifatida nazarda tutilmagan — jamoat birlashmasi ixtiyoriylik asosida ishlaydi (4-modda).",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 18-modda: «…ixtiyoriy ravishda o‘tkazilgan pul va xayriyalardan; … lotereyalar tushumlaridan … tashkil topadi.»"
+  },
+  {
+   "id": 829,
+   "action": "rewrite",
+   "reason": "Ikki partiyaga a’zolik fakti 641-savolda bor, stemda qonun nomi yo‘q; 16-moddaning yakka a’zolik qoidasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Qonunga ko‘ra qaysi jamoat birlashmalarining faqat yakka tartibda ro‘yxatga olinadigan a’zolari bo‘ladi?",
+    "payload": {
+     "options": [
+      "siyosiy partiyalar va ommaviy jamoat harakatlarining",
+      "siyosiy partiyalar va kasaba uyushmalarining",
+      "kasaba uyushmalari va ijodiy uyushmalarning",
+      "ommaviy jamoat harakatlari va yoshlar tashkilotlarining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda: «Siyosiy partiyalar va kasaba uyushmalarining faqat yakka tartibda ro‘yxatga olinadigan a’zolari bo‘ladi». Ommaviy jamoat harakatlarining esa «ro‘yxatga olingan a’zolari bo‘lmaydi», shuning uchun ular ishtirok etgan variantlar xato. Ijodiy uyushmalar va boshqa jamoat birlashmalari faoliyatida 9-moddaga ko‘ra jamoa a’zolari ham ishtirok etishi mumkin, ya’ni ular uchun yakka a’zolik majburiy qoida emas.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 16-modda: «Siyosiy partiyalar va kasaba uyushmalarining faqat yakka tartibda ro‘yxatga olinadigan a’zolari bo‘ladi.»"
+  },
+  {
+   "id": 841,
+   "action": "rewrite",
+   "reason": "Javob ('siyosiy faoliyat faqat partiyalarga xos') qonun matnida bunday yozilmagan (talqin); 16-moddaning aniq qoidalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Siyosiy partiyalar, ommaviy jamoat harakatlari va kasaba uyushmalariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) partiyalarning dasturiy hujjatlari ommaning e’tibori uchun matbuotda e’lon qilinadi",
+      "2) harbiy xizmatchilar o‘z xizmat faoliyatida siyosiy partiyalarning qarorlari bilan bog‘liq bo‘lmaydi",
+      "3) ommaviy jamoat harakatlari faqat siyosiy maqsadlarni ko‘zlashi mumkin",
+      "4) huquqni muhofaza qilish idoralari xodimlari xizmat faoliyatida siyosiy maqsadli ommaviy harakatlarning qarorlariga amal qilishi shart",
+      "5) kasaba uyushmalari a’zolarining ishlab chiqarish, ijtimoiy-iqtisodiy va madaniy sohadagi manfaatlarini himoya qiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-moddaga ko‘ra «partiyalarning dasturiy hujjatlari bo‘ladi, ular ommaning e’tibori uchun matbuotda e’lon qilinadi»; harbiy xizmatchilar va huquqni muhofaza qilish idoralari xodimlari xizmatda «siyosiy partiyalar hamda siyosiy maqsadlarni ko‘zlovchi ommaviy jamoat harakatlarining qarorlari bilan bog‘liq bo‘lmaydilar»; kasaba uyushmalari a’zolarining «ishlab chiqarish, ijtimoiy-iqtisodiy va madaniy sohadagi manfaatlarini» himoya qiladi. Demak 1, 2, 5-fikrlar to‘g‘ri. 3-fikr xato — ommaviy harakatlar «siyosiy yoki o‘zga maqsadlarni» ko‘zlaydi. 4-fikr xato — bu xodimlar bunday qarorlar bilan bog‘liq emas.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 16-modda: «Harbiy xizmatchilar va huquqni muhofaza qilish idoralarida lavozimni egallab turgan shaxslar … siyosiy partiyalar hamda … ommaviy jamoat harakatlarining qarorlari bilan bog‘liq bo‘lmaydilar.»"
+  },
+  {
+   "id": 855,
+   "action": "rewrite",
+   "reason": "'Adliya vazirligi akkreditatsiyasi' bu Qonunda nazarda tutilmagan (talqin, 677 bilan takror); 23-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Qonunga ko‘ra jamoat birlashmalari xalqaro hamkorlik sohasida nima qilishi mumkin?",
+    "payload": {
+     "options": [
+      "faqat Tashqi ishlar vazirligi orqali xorijiy tashkilotlar bilan aloqalar o‘rnatishi",
+      "xalqaro jamoat tashkilotlariga faqat kuzatuvchi sifatida qo‘shilishi, bitim tuzmasligi",
+      "xalqaro jamoat (nohukumat) birlashmalariga qo‘shilishi, bevosita xalqaro aloqalar o‘rnatishi, bitimlar tuzishi",
+      "faqat Vazirlar Mahkamasi ruxsati bilan xalqaro bitimlar tuzishi va ularni ro‘yxatdan o‘tkazishi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-modda: «Jamoat birlashmalari O‘zbekiston Respublikasi qonunchiligiga va o‘z ustavlariga muvofiq xalqaro jamoat (nohukumat) birlashmalariga qo‘shilishi, bevosita xalqaro aloqalar o‘rnatishlari, tegishli bitimlar tuzishlari mumkin». Qonunda Tashqi ishlar vazirligi vositachiligi yoki Vazirlar Mahkamasi ruxsati talab qilinmagan; «bevosita» so‘zi aloqalar to‘g‘ridan-to‘g‘ri o‘rnatilishini bildiradi. Kuzatuvchi maqomi bilan cheklash ham Qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 23-modda: «Jamoat birlashmalari … xalqaro jamoat (nohukumat) birlashmalariga qo‘shilishi, bevosita xalqaro aloqalar o‘rnatishlari, tegishli bitimlar tuzishlari mumkin.»"
+  },
+  {
+   "id": 859,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, to‘g‘ri javob eng umumiy variant (1203 bilan takror); 3-modda matnidagi aniq maqsad bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysi biri Qonunda jamoat birlashmalarini tuzish maqsadlaridan biri sifatida ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "ishlab chiqarishdan olingan daromadni a’zolar o‘rtasida taqsimlash",
+      "hokimiyat idoralariga ommaviy tazyiq o‘tkazish yo‘li bilan ta’sir qilish",
+      "tabiatni, madaniy meros obyektlarini muhofaza qilish",
+      "jamoat tartibini saqlash uchun qurolli tuzilmalar tashkil etish"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-moddaga ko‘ra jamoat birlashmalari, jumladan, «tabiatni, madaniy meros obyektlarini muhofaza qilish» maqsadida tuziladi. Daromadni a’zolar o‘rtasida taqsimlash 17-moddaga ko‘ra taqiqlangan. Hokimiyat idoralariga g‘ayridemokratik tazyiq o‘tkazish va qurolli tuzilmalar tashkil etish shu 3-moddaning o‘zida taqiqlangan.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 3-modda: «…tabiatni, madaniy meros obyektlarini muhofaza qilish; … qonunda taqiqlanmagan boshqa faoliyatni amalga oshirish maqsadida tuziladi.»"
+  },
+  {
+   "id": 861,
+   "action": "rewrite",
+   "reason": "Moliyalashtirish manbalari 828-savol bilan takror, stemda modda yo‘q; 5-moddadagi tadbirlarni moliyalash qoidasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qonunga ko‘ra jamoat birlashmalari tashkilotlarining tadbirlari qanday amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "a’zolarning ish vaqtida va ish beruvchi mablag‘i hisobidan",
+      "a’zolarning asosan ishdan bo‘sh vaqtida va davlat budjeti hisobidan",
+      "a’zolarning ish vaqtida va mahalliy budjet mablag‘i hisobidan",
+      "a’zolarning asosan ishdan bo‘sh vaqtida va birlashma mablag‘i hisobidan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: «Jamoat birlashmalari tashkilotlarining tadbirlari ular a’zolarining (qatnashchilarning) asosan ishdan bo‘sh vaqtida va mazkur birlashmalar mablag‘i hisobidan amalga oshiriladi». Davlat budjeti yoki ish beruvchi hisobidan o‘tkazish umumiy qoida sifatida nazarda tutilmagan. Davlat moddiy madadni Qonunda alohida ko‘rsatilgan holatlarda (masalan, yoshlar va bolalar tashkilotlariga) beradi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 5-modda: «Jamoat birlashmalari tashkilotlarining tadbirlari ular a’zolarining (qatnashchilarning) asosan ishdan bo‘sh vaqtida va mazkur birlashmalar mablag‘i hisobidan amalga oshiriladi.»"
+  },
+  {
+   "id": 912,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; partiyalar uchun alohida qonunlarga havolalar (14, 18-moddalar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14 va 18-moddalari) Siyosiy partiyalarga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) siyosiy partiyalar o‘z budjetlarini ommaning e’tibori uchun har yili e’lon qiladi",
+      "2) siyosiy partiyaning faoliyati faqat Adliya vazirligi qarori bilan tugatiladi",
+      "3) siyosiy partiyaning faoliyatini tugatish yoki to‘xtatib turish “Siyosiy partiyalar to‘g‘risida”gi Qonunga muvofiq amalga oshiriladi",
+      "4) siyosiy partiyalar diniy tashkilotlardan moliyaviy yordam olishi mumkin",
+      "5) siyosiy partiyalarni moliyalashtirish “Siyosiy partiyalarni moliyalashtirish to‘g‘risida”gi Qonunga muvofiq amalga oshiriladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-moddaga ko‘ra «siyosiy partiyaning faoliyatini tugatish yoki to‘xtatib turish “Siyosiy partiyalar to‘g‘risida”gi … Qonuniga muvofiq amalga oshiriladi». 18-moddaga ko‘ra moliyalashtirish «“Siyosiy partiyalarni moliyalashtirish to‘g‘risida”gi … Qonuniga muvofiq amalga oshiriladi», partiyalar «o‘z budjetlarini ommaning e’tibori uchun har yili e’lon qiladilar». 2-fikr xato — tugatish alohida qonun bilan tartibga solinadi, Adliya vazirligining yakka qarori bilan emas. 4-fikr xato — diniy tashkilotlardan yordam olish 18-moddada man etilgan.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 14, 18-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 14-modda: «Siyosiy partiyaning faoliyatini tugatish yoki to‘xtatib turish “Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuniga muvofiq amalga oshiriladi.»"
+  },
+  {
+   "id": 943,
+   "action": "rewrite",
+   "reason": "Stemda qonun nomi yo‘q, faqat '14-modda' izohi; 14-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Jamoat birlashmalari faoliyatining to‘xtatilishiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jamoat birlashmasi Adliya vazirligining qarori bilan qaytadan tashkil etiladi",
+      "2) jamoat birlashmalarining faoliyati ularni qayta tashkil etish yoki tugatish yo‘li bilan to‘xtatilishi mumkin",
+      "3) qayta tashkil etish qo‘shilish, birlashish yoki ajralish yo‘li bilan amalga oshiriladi",
+      "4) qayta tashkil etilgan birlashmada eski ustav amal qilaveradi, yangi ustavni ro‘yxatga olish talab qilinmaydi",
+      "5) qayta tashkil etilgandan so‘ng yangidan tuzilgan birlashmaning ustavi Qonunning 11-moddasida ko‘zda tutilgan tartibda ro‘yxatga olinadi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-moddaga ko‘ra faoliyat «qayta tashkil etish (qo‘shilish, birlashish, ajralish) yoki tugatish yo‘li bilan to‘xtatilishi mumkin»; jamoat birlashmalari «syezdlari (konferensiyalari) yoki umumiy yig‘ilishlari qarori bilan qaytadan tashkil etiladi», yangi birlashma ustavi esa «11-moddasida ko‘zda tutilgan tartibda ro‘yxatga olinadi». Demak 2, 3, 5-fikrlar to‘g‘ri. 1-fikr xato — qayta tashkil etish to‘g‘risidagi qarorni birlashmaning o‘z organi qabul qiladi. 4-fikr xato — yangi ustav ro‘yxatga olinishi shart.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 14-modda: «Jamoat birlashmalari ularning syezdlari (konferensiyalari) yoki umumiy yig‘ilishlari qarori bilan qaytadan tashkil etiladi.»"
+  },
+  {
+   "id": 947,
+   "action": "rewrite",
+   "reason": "Stemda qonun nomi yo‘q, to‘g‘ri javob mazmunan to‘g‘ri, lekin 'mumkinmi?' shaklida; 17-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) «Mehr» jamoat birlashmasi tuzgan bosmaxona yil davomida 200 mln so‘m daromad oldi. Umumiy yig‘ilishda bir guruh a’zolar daromadni a’zolar o‘rtasida bo‘lib olishni, boshqalari esa ustavda ko‘rsatilmagan bo‘lsa-da, uning bir qismini bolalar uyiga xayriya qilishni taklif qildi. Qonunga ko‘ra qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "daromad a’zolar o‘rtasida teng taqsimlanadi, xayriyaga esa faqat ustavda nazarda tutilgan bo‘lsa yo‘l qo‘yiladi",
+      "daromad a’zolar o‘rtasida taqsimlanmaydi, uni xayriya maqsadida sarflashga ham yo‘l qo‘yiladi",
+      "daromad a’zolar o‘rtasida taqsimlanmaydi, xayriya ham ustavda ko‘rsatilmagani sababli taqiqlanadi",
+      "daromad a’zolarning badallariga mutanosib taqsimlanadi, xayriyaga Adliya vazirligi ruxsati kerak"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-moddaga ko‘ra tadbirkorlik faoliyatidan olingan daromadlar «birlashmalar a’zolari (qatnashchilari) o‘rtasida qayta taqsimlanmaydi va undan faqat ustav vazifalarini bajarish uchun foydalaniladi; jamoat birlashmalari o‘z mablag‘laridan hatto o‘z ustavida ko‘rsatilmagan bo‘lsa ham, xayriya maqsadlari yo‘lida foydalanishlariga yo‘l qo‘yiladi». Shuning uchun daromadni bo‘lib olish (teng yoki mutanosib) taqiqlangan, xayriya esa ustavda bo‘lmasa ham mumkin. Adliya vazirligining ruxsati talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 17-modda: «…hatto o‘z ustavida ko‘rsatilmagan bo‘lsa ham, xayriya maqsadlari yo‘lida foydalanishlariga yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 1017,
+   "action": "rewrite",
+   "reason": "Ta’sischilar soni bo‘yicha savol partiyada 3 marta takrorlangan va '5 kishi' javobi xato (8-modda: o‘n nafar); 7-modda (ittifoqlar) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Uchta viloyat ekologik jamoat birlashmalari o‘zaro ittifoq tuzishga qaror qildi. Qonunga ko‘ra bu ittifoq qanday tuziladi?",
+    "payload": {
+     "options": [
+      "Adliya vazirligining taqdimnomasiga ko‘ra, Vazirlar Mahkamasi qarori bilan",
+      "ixtiyoriylik asosida, Qonunda jamoat birlashmalari uchun belgilangan tartibda",
+      "ixtiyoriylik asosida, lekin faqat Oliy sud ruxsatnomasi bilan",
+      "majburiy tartibda, jamoat birlashmalari joylashgan viloyat hokimi qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "7-moddaga ko‘ra «jamoat birlashmalari ixtiyoriylik asosida jamoat birlashmalarining ittifoqlariga uyushishga haqlidirlar» va ittifoqlar «ushbu Qonunda jamoat birlashmalari uchun belgilab qo‘yilgan tartibda tuziladi, amal qiladi va o‘z faoliyatini to‘xtatadi». Demak ittifoq ustavi ham 11-modda tartibida ro‘yxatga olinadi. Vazirlar Mahkamasi qarori, Oliy sud ruxsatnomasi yoki hokim qarori Qonunda nazarda tutilmagan; majburiy birlashtirish 4-moddadagi ixtiyoriylik qoidasiga zid.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 7-modda: «Jamoat birlashmalari ixtiyoriylik asosida jamoat birlashmalarining ittifoqlariga uyushishga haqlidirlar.»"
+  },
+  {
+   "id": 1041,
+   "action": "rewrite",
+   "reason": "Ta’sischilar soni bo‘yicha takror savol, '5 nafar' javobi 8-moddaga zid; 20-modda (nazorat) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Jamoat birlashmalari faoliyatini nazorat qilishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) moliya idoralari jamoat birlashmalari daromadlarining manbalarini va soliq to‘lanishini nazorat qiladi",
+      "2) ro‘yxatga oluvchi idora birlashma rahbar organining qarorlarini bekor qilishga haqli",
+      "3) jamoat birlashmalarining qonunlarni bajarishini prokuratura idoralari nazorat qiladi",
+      "4) ro‘yxatga oluvchi idora birlashma o‘tkazadigan tadbirlarda qatnashish uchun o‘z vakillarini yuborishga haqli",
+      "5) jamoat birlashmasi ustaviga rioya etilishini faqat Oliy sud nazorat qiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-moddaga ko‘ra moliya idoralari mablag‘ bilan ta’minlash, «daromadlarining manbalarini … soliq to‘lanishini nazorat qilib boradilar»; «qonunlarni bajarishini prokuratura idoralari nazorat qilib boradilar»; ro‘yxatga oluvchi idora «qabul qilingan qarorlarni taqdim etishni talab qilishga, … tadbirlarda qatnashish uchun o‘z vakillarini yuborishga … haqlidir». Demak 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato — idora qarorlarni taqdim etishni talab qiladi, ularni bekor qilmaydi. 5-fikr xato — ustav qoidalariga rioya etilishini ro‘yxatga olgan Adliya vazirligi va uning joylardagi idoralari nazorat qiladi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 20-modda: «Ro‘yxatga oluvchi idora … qabul qilingan qarorlarni taqdim etishni talab qilishga, … tadbirlarda qatnashish uchun o‘z vakillarini yuborishga … haqlidir.»"
+  },
+  {
+   "id": 1095,
+   "action": "rewrite",
+   "reason": "Ta’sischilar soni fakti partiyada takror (1538 da qoldirildi); 8-moddaning ikkinchi qismi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Jamoat birlashmasini tuzish tashabbuskorlari chaqiradigan ta’sis syezdida (konferensiyasida) yoki umumiy yig‘ilishida nima amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "ustav qabul qilinadi va Adliya vazirligi vakili rais etib tayinlanadi",
+      "faqat ta’sischilar ro‘yxati tuziladi, ustav esa adliya organida tasdiqlanadi",
+      "ustav loyihasi muhokama qilinib, prokuror bilan kelishiladi",
+      "ustav (nizom) qabul qilinadi va rahbar idoralar tuziladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-moddaga ko‘ra jamoat birlashmasi «kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi», tashabbuskorlar ta’sis syezdini yoki umumiy yig‘ilishini chaqiradilar, «unda ustav (nizom, o‘zga asosiy hujjat) qabul qilinadi va rahbar idoralar tuziladi». Adliya organi ustavni tasdiqlamaydi, balki 11-moddaga ko‘ra ro‘yxatga oladi; uning vakili birlashma raisi etib tayinlanmaydi. Ustavni prokuror bilan kelishish talabi Qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 8-modda: «…unda ustav (nizom, o‘zga asosiy hujjat) qabul qilinadi va rahbar idoralar tuziladi.»"
+  },
+  {
+   "id": 1105,
+   "action": "rewrite",
+   "reason": "NNT va jamoat birlashmasi nisbati Qonun matnida bunday ta’riflanmagan (talqin), 1155 bilan takror; 24–25-moddalar bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24 va 25-moddalari) Xalqaro jamoat birlashmalari va xalqaro shartnomalarga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) chet elda tuzilgan xalqaro jamoat birlashmasi tarkibiga respublika jamoat birlashmasi kollektiv a’zo sifatida kirsa, uning ustavi ham Qonunga muvofiq ro‘yxatga olinishi kerak",
+      "2) Qonun qoidalari xorijiy davlatlar jamoat birlashmalarining O‘zbekistonda tuzilgan filiallari faoliyatiga nisbatan qo‘llanmaydi",
+      "3) tinchlikni mustahkamlash, xalqaro hamkorlikni rivojlantirishni maqsad qilgan jamoat birlashmalari qonunchilikda belgilangan imtiyozlardan foydalanishi mumkin",
+      "4) O‘zbekiston xalqaro shartnomasida Qonundagidan o‘zga qoidalar belgilangan bo‘lsa, xalqaro shartnomadagi qoidalar qo‘llanadi",
+      "5) O‘zbekiston xalqaro shartnomasida o‘zga qoidalar belgilangan bo‘lsa ham, Qonun qoidalari ustun turadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-moddaga ko‘ra respublika jamoat birlashmasi chet eldagi xalqaro birlashmaga kollektiv a’zo sifatida kirsa, «ustavi ham ushbu Qonunga muvofiq ro‘yxatga olinishi kerak»; tinchlik va xalqaro hamkorlikni maqsad qilgan birlashmalar «qonunchilikda belgilangan imtiyozlardan foydalanishlari mumkin»; Qonun qoidalari xorijiy jamoat birlashmalarining O‘zbekistondagi bo‘limlari (filiallari) faoliyatiga «nisbatan qo‘llanadi» — shuning uchun 2-fikr xato. 25-moddaga ko‘ra xalqaro shartnomada o‘zga qoidalar bo‘lsa, «xalqaro shartnomadagi qoidalar qo‘llanadi» — 4-fikr to‘g‘ri, 5-fikr xato.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 24, 25-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 25-modda: «Agar O‘zbekiston Respublikasi xalqaro shartnomasida ushbu Qonundagidan o‘zga qoidalar belgilangan bo‘lsa, xalqaro shartnomadagi qoidalar qo‘llanadi.»"
+  },
+  {
+   "id": 1120,
+   "action": "rewrite",
+   "reason": "'Maxsus dasturlar doirasida grant' qonun matnida yo‘q (talqin); 5-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Davlat va jamoat birlashmalari o‘rtasidagi munosabatlarga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) davlat yoshlar va bolalar tashkilotlariga nisbatan imtiyozli soliq siyosati o‘tkazilishini ta’minlaydi",
+      "2) bolalar tashkilotlariga maktab binolari, sport inshootlaridan bepul yoki imtiyozli shartlar bilan foydalanish huquqi beriladi",
+      "3) davlat idoralarining jamoat birlashmalari faoliyatiga aralashishiga Qonunda ko‘zda tutilgan hollarda ham yo‘l qo‘yilmaydi",
+      "4) jamoat birlashmalari manfaatlariga daxldor masalalar qonunchilikda ko‘zda tutilgan hollarda ular ishtirokida yoki ular bilan kelishilgan holda hal qilinadi",
+      "5) davlat barcha jamoat birlashmalarini doimiy ravishda davlat budjetidan moliyalashtiradi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-moddaga ko‘ra davlat «yoshlar va bolalar tashkilotlariga moddiy va ma’naviy madad beradi, ularga nisbatan imtiyozli soliq siyosati o‘tkazilishini ta’minlaydi, bolalar tashkilotlariga, maktab … sport inshootlari va boshqa inshootlardan bepul yoki imtiyozli shartlar bilan foydalanish huquqini beradi»; daxldor masalalar «tegishli jamoat birlashmalari ishtirokida yoki ular bilan kelishilgan holda» hal qilinadi — 1, 2, 4-fikrlar to‘g‘ri. 3-fikr xato: aralashuvga «Qonunda ko‘zda tutilgan hollardan tashqari» yo‘l qo‘yilmaydi, ya’ni qonunda nazarda tutilgan holatlar istisno. 5-fikr xato: tadbirlar birlashmalar mablag‘i hisobidan o‘tkaziladi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 5-modda: «Davlat yoshlar va bolalar tashkilotlariga moddiy va ma’naviy madad beradi, ularga nisbatan imtiyozli soliq siyosati o‘tkazilishini ta’minlaydi…»"
+  },
+  {
+   "id": 1152,
+   "action": "rewrite",
+   "reason": "A’zolarning 'yig‘ilish, hisobot, audit orqali' nazorati qonun matnida yo‘q (talqin); 4-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Jamoat birlashmalari tuzilishi va faoliyatining qoidalariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) fuqaroning jamoat birlashmasi faoliyatida qatnashmasligi uning huquqlari va erkinliklarini cheklash uchun asos bo‘la olmaydi",
+      "2) jamoat birlashmasida qatnashish davlat tashkilotida lavozimni egallash sharti sifatida belgilanishi mumkin",
+      "3) mehnat to‘g‘risidagi qonunlar jamoat birlashmalari apparati xodimlariga nisbatan joriy etiladi",
+      "4) jamoat birlashmalari ustavda nazarda tutilgan vazifalarni bajarishda Konstitutsiya va boshqa qonunlar doirasida ish ko‘radi",
+      "5) jamoat birlashmasida qatnashish Qonunda ko‘zda tutilgan majburiyatlarni bajarmaslik uchun asos bo‘ladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaga ko‘ra birlashmalar vazifalarni bajarishda «Konstitutsiyasi, … boshqa qonunlari doirasida ish ko‘radilar»; fuqaroning jamoat birlashmasida «qatnashishi yoki qatnashmasligi uning huquqlari va erkinliklarini cheklash yoki unga imtiyozlar berish uchun, shu jumladan davlat tashkilotida lavozimni egallash sharti yoki Qonunda ko‘zda tutilgan majburiyatlarni bajarmaslik uchun asos bo‘la olmaydi»; mehnat to‘g‘risidagi qonunlar «jamoat birlashmalari apparati xodimlariga nisbatan joriy etiladi». Demak 1, 3, 4-fikrlar to‘g‘ri, 2 va 5-fikrlar shu taqiqqa zid.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 4-modda: «Fuqaroning jamoat birlashmasi faoliyatida qatnashishi yoki qatnashmasligi … davlat tashkilotida lavozimni egallash sharti … uchun asos bo‘la olmaydi.»"
+  },
+  {
+   "id": 1155,
+   "action": "rewrite",
+   "reason": "NNT va jamoat birlashmasi farqi qonunda ta’riflanmagan (talqin), 1105 bilan takror; Konstitutsiyaning 70–71-moddalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 70 va 71-moddalari) Jamoat birlashmalarining konstitutsiyaviy-huquqiy maqomiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qo‘yish faqat sud qarori asosidagina amalga oshiriladi",
+      "2) maxfiy jamiyatlar va birlashmalar tashkil etish taqiqlanadi",
+      "3) olimlarning jamiyatlari jamoat birlashmasi sifatida e’tirof etilmaydi",
+      "4) jamoat birlashmasining faoliyati Adliya vazirligi qarori bilan cheklab qo‘yilishi mumkin",
+      "5) milliy va diniy belgilariga ko‘ra siyosiy partiyalarning tashkil etilishi va faoliyati taqiqlanadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 70-moddasiga ko‘ra kasaba uyushmalari, siyosiy partiyalar, «olimlarning jamiyatlari» va boshqa birlashmalar jamoat birlashmalari sifatida e’tirof etiladi hamda ularni «tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qo‘yish faqat sud qarori asosidagina amalga oshiriladi». 71-moddaga ko‘ra «milliy va diniy belgilariga ko‘ra siyosiy partiyalarning … tashkil etilishi va faoliyati taqiqlanadi», «maxfiy jamiyatlar va birlashmalar tashkil etish taqiqlanadi». Demak 1, 2, 5-fikrlar to‘g‘ri; 3-fikr 70-moddaga, 4-fikr faqat sud qarori talabiga zid.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 70, 71-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6445145 (Konstitutsiya, 2023) 70-modda: «Jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qo‘yish faqat sud qarori asosidagina amalga oshiriladi.»"
+  },
+  {
+   "id": 1203,
+   "action": "rewrite",
+   "reason": "Maqsad bo‘yicha savol 859 bilan takror, stemda modda yo‘q; 13-modda (ramzlar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Qonunga ko‘ra jamoat birlashmalarining qaysi ramzlari belgilangan tartibda davlat ro‘yxatidan o‘tkazilishi lozim?",
+    "payload": {
+     "options": [
+      "timsollar va muhrlar",
+      "bayroqlar va vimpellar",
+      "faqat timsollar",
+      "madhiyalar va shiorlar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-moddaga ko‘ra jamoat birlashmalari ramz sifatida «o‘z timsoliga, bayrog‘iga va vimpeliga ega bo‘lishi mumkin», timsollar esa «ustavga muvofiq, ularning rahbar idoralari tomonidan tasdiqlanadi». Davlat ro‘yxatidan o‘tkazish talabi bayroq va vimpelga tegishli: «Bayroqlar va vimpellar belgilangan tartibda davlat ro‘yxatidan o‘tkazilishi lozim». Muhr, madhiya va shior 13-moddada ramz sifatida sanalmagan.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 13-modda: «Bayroqlar va vimpellar belgilangan tartibda davlat ro‘yxatidan o‘tkazilishi lozim.»"
+  },
+  {
+   "id": 1205,
+   "action": "rewrite",
+   "reason": "Tugatish haqidagi savol 1358 bilan takror, stemda modda yo‘q; 4-modda tamoyillari bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Jamoat birlashmalari o‘z a’zolari (qatnashchilari)ning ixtiyoriyligi, teng huquqliligi, o‘zini o‘zi boshqarish, qonuniylik va ___ asosida tuziladi va harakat qiladi.",
+    "payload": {
+     "options": [
+      "oshkoralik",
+      "bo‘ysunuv",
+      "mutanosiblik",
+      "markazlashuv"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «Jamoat birlashmalari o‘z a’zolari (qatnashchilari)ning ixtiyoriyligi, teng huquqliligi, o‘zini o‘zi boshqarish, qonuniylik va oshkoralik asosida tuziladi va harakat qiladi». Bo‘ysunuv va markazlashuv o‘zini o‘zi boshqarish tamoyiliga zid. Mutanosiblik bu moddada sanalgan tamoyillar qatorida yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 4-modda: «…ixtiyoriyligi, teng huquqliligi, o‘zini o‘zi boshqarish, qonuniylik va oshkoralik asosida tuziladi va harakat qiladi.»"
+  },
+  {
+   "id": 1208,
+   "action": "rewrite",
+   "reason": "Diniy partiya taqiqi 322-savol (3-modda) bilan takror; 9-moddadagi chet el fuqarolari a’zoligi bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Germaniya fuqarosi Hans Toshkent shahrida doimiy yashaydi. U «Ezgu maqsad» siyosiy partiyasiga hamda ustavida chet el fuqarolarining a’zoligi ko‘zda tutilgan «Yosh ornitologlar» jamoat birlashmasiga a’zo bo‘lmoqchi. Qonunga ko‘ra qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "u ikkala birlashmaga ham a’zo bo‘lishi mumkin, chunki O‘zbekistonda doimiy yashaydi",
+      "u partiyaga a’zo bo‘lishi mumkin, «Yosh ornitologlar»ga esa a’zo bo‘la olmaydi",
+      "u ikkala birlashmaga ham faqat Adliya vazirligi ruxsati bilan a’zo bo‘lishi mumkin",
+      "u partiyaga a’zo bo‘la olmaydi, «Yosh ornitologlar»ga esa a’zo bo‘lishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "9-moddaga ko‘ra «Siyosiy partiyalardan tashqari jamoat birlashmalarining ustavida chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning birlashmaga a’zo bo‘lishlari ko‘zda tutilishi mumkin». Demak ustavda shunday qoida bo‘lgani uchun Hans «Yosh ornitologlar»ga a’zo bo‘la oladi, siyosiy partiyaga esa a’zo bo‘la olmaydi — partiya a’zolari faqat 18 yoshga to‘lgan O‘zbekiston fuqarolari bo‘ladi. Doimiy yashash joyi yoki Adliya vazirligi ruxsati bu qoidani o‘zgartirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 9-modda: «Siyosiy partiyalardan tashqari jamoat birlashmalarining ustavida chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning birlashmaga a’zo bo‘lishlari ko‘zda tutilishi mumkin.»"
+  },
+  {
+   "id": 1228,
+   "action": "rewrite",
+   "reason": "'30 kun' muddati 475-savol bilan takror va qonunda 'bir oy' deb yozilgan; 2-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Jamoat birlashmalari to‘g‘risidagi qonunchilik ushbu Qonundan, ___ jamoat birlashmalari to‘g‘risidagi Qonunidan va boshqa qonunchilik hujjatlaridan iborat bo‘ladi.",
+    "payload": {
+     "options": [
+      "Qoraqalpog‘iston Respublikasining",
+      "Vazirlar Mahkamasining",
+      "Xalq deputatlari viloyat Kengashining",
+      "Toshkent shahar Kengashining"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: qonunchilik «ushbu Qonundan, Qoraqalpog‘iston Respublikasining jamoat birlashmalari to‘g‘risidagi Qonunidan, O‘zbekiston Respublikasining boshqa qonunchilik hujjatlaridan iborat bo‘ladi». Qonun chiqarish huquqi Qoraqalpog‘iston Respublikasiga tegishli; shu sababli 11-moddaga ko‘ra Qoraqalpog‘istonda ustavni ro‘yxatga olish tartibi ham uning qonunchiligi bilan belgilanadi. Vazirlar Mahkamasi va mahalliy Kengashlar «qonun» qabul qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 2-modda: «…ushbu Qonundan, Qoraqalpog‘iston Respublikasining jamoat birlashmalari to‘g‘risidagi Qonunidan, O‘zbekiston Respublikasining boshqa qonunchilik hujjatlaridan iborat bo‘ladi.»"
+  },
+  {
+   "id": 1358,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob umumiy ('a’zolar ixtiyori yoki sud'); ixtiyoriy va sud tartibida tugatishdagi mol-mulk taqdiri bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14 va 22-moddalari) «Bahor» jamoat birlashmasining umumiy yig‘ilishi birlashmani tugatish to‘g‘risida qaror qabul qildi. Birlashmaning 80 mln so‘mlik mol-mulki bor. Qonunga ko‘ra bu mol-mulk qanday taqdirlanadi?",
+    "payload": {
+     "options": [
+      "qaytarib bermaslik sharti bilan davlat mulkiga aylantiriladi",
+      "a’zolar o‘rtasida badallariga mutanosib ravishda taqsimlanadi",
+      "uning ustavida ko‘zda tutilgan maqsad yo‘lida sarflanadi",
+      "tegishli tuman hokimligi balansiga o‘tkaziladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-moddaga ko‘ra «syezd (konferensiya) yoki umumiy yig‘ilish qaroriga muvofiq tugatilgan jamoat birlashmasining mol-mulki uning ustavida ko‘zda tutilgan maqsad yo‘lida sarflanadi». Davlat mulkiga aylantirish 22-moddaga ko‘ra faqat «sud qarori bilan tugatilgan» birlashmaga nisbatan qo‘llanishi mumkin. Mol-mulkni a’zolar o‘rtasida taqsimlash 17-moddadagi daromadni taqsimlamaslik qoidasi ruhiga zid va Qonunda nazarda tutilmagan; hokimlikka o‘tkazish ham belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 14, 22-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 14-modda: «Syezd (konferensiya) yoki umumiy yig‘ilish qaroriga muvofiq tugatilgan jamoat birlashmasining mol-mulki uning ustavida ko‘zda tutilgan maqsad yo‘lida sarflanadi.»"
+  },
+  {
+   "id": 1384,
+   "action": "rewrite",
+   "reason": "Stemda qonun nomi yo‘q, oddiy savol; 22-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Jamoat birlashmasini tugatishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jumhuriyat jamoat birlashmasi Oliy sud qaroriga muvofiq tugatiladi va bu qaror ustidan shikoyat qilinmaydi",
+      "2) mahalliy jamoat birlashmasini tugatish to‘g‘risidagi viloyat sudi qarori ustidan Oliy sudga shikoyat qilinishi mumkin",
+      "3) xalqaro jamoat birlashmasini tugatish to‘g‘risida Oliy sudga faqat Adliya vazirligi murojaat qila oladi",
+      "4) birlashma Qonun 18-moddasining to‘rtinchi qismida ko‘zda tutilgan xatti-harakatlarni sodir etsa, sud qaroriga binoan tugatilishi mumkin",
+      "5) mahalliy jamoat birlashmalari tuman (shahar) sudlari tomonidan tugatiladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "22-moddaga ko‘ra xalqaro, jumhuriyat va viloyatlararo birlashmalar «prokurorining, … Adliya vazirligining, Bosh Davlat soliq boshqarmasining, shuningdek … vakolat berilgan boshqa idoralari» taqdimi bilan «Oliy sudi chiqargan qarorga muvofiq tugatiladi, … qarori ustidan shikoyat qilinmaydi»; «mahalliy jamoat birlashmalari tegishli viloyat, Toshkent shahar sudlari tomonidan tugatiladi. Bunda sudning qarori ustidan … Oliy sudiga shikoyat qilinishi mumkin»; 18-moddaning to‘rtinchi qismidagi harakatlar ham tugatish asosi. Demak 1, 2, 4-fikrlar to‘g‘ri. 3-fikr xato — murojaat qila oladigan organlar bir nechta. 5-fikr xato — tuman sudlari tugatmaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 22-modda: «Mahalliy jamoat birlashmalari tegishli viloyat, Toshkent shahar sudlari tomonidan tugatiladi. Bunda sudning qarori ustidan O‘zbekiston Respublikasi Oliy sudiga shikoyat qilinishi mumkin.»"
+  },
+  {
+   "id": 1403,
+   "action": "rewrite",
+   "reason": "Stemda qonun nomi yo‘q, variantlar grammatik turli shaklda; 15-modda bo‘yicha bir xil shakldagi variantlar bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Jamoat birlashmalarining huquqlariga oid qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "respublika jamoat birlashmalari qonun oldida mahalliy birlashmalardan ustun turadi",
+      "jamoat birlashmalari qonun oldida teng, ularning huquqlari ustavlarida qayd etiladi",
+      "jamoat birlashmalarining huquqlari Adliya vazirligining qarorlarida qayd etiladi",
+      "siyosiy partiyalar va kasaba uyushmalari qonun oldida imtiyozli maqomga ega"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «Jamoat birlashmalari qonun oldida tengdirlar. Jamoat birlashmalarining huquqlari ularning ustavlarida qayd etiladi». Faoliyat hududi (respublika yoki mahalliy) yoki birlashma turi qonun oldida ustunlik yoki imtiyoz bermaydi. Adliya vazirligi ustavni ro‘yxatga oladi va ustav qoidalariga rioya etilishini nazorat qiladi (11, 20-moddalar), lekin huquqlarni o‘z qarori bilan belgilamaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 15-modda: «Jamoat birlashmalari qonun oldida tengdirlar. Jamoat birlashmalarining huquqlari ularning ustavlarida qayd etiladi.»"
+  },
+  {
+   "id": 1421,
+   "action": "rewrite",
+   "reason": "Modda raqamlari eskirgan (1992-yilgi Konstitutsiya: 29, 33, 34, 35); 2023-yilgi Konstitutsiyaga moslab qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 33, 38, 39 va 40-moddalari) Konstitutsiya moddasini unda mustahkamlangan huquq bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "33-modda",
+      "38-modda",
+      "39-modda",
+      "40-modda"
+     ],
+     "right": [
+      "kasaba uyushmalari, siyosiy partiyalar va boshqa jamoat birlashmalariga uyushish huquqi",
+      "davlat organlariga arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqi",
+      "fikrlash, so‘z va e’tiqod erkinligi huquqi",
+      "mitinglar, yig‘ilishlar va namoyishlar shaklida ijtimoiy faollikni amalga oshirish huquqi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "2023-yilgi Konstitutsiyada: 33-modda — «Har kim fikrlash, so‘z va e’tiqod erkinligi huquqiga ega»; 38-modda — fuqarolar ijtimoiy faolliklarini «mitinglar, yig‘ilishlar va namoyishlar shaklida amalga oshirish huquqiga ega»; 39-modda — «kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish» huquqi; 40-modda — «arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqi». Eski (1992-yilgi) Konstitutsiyadagi modda raqamlari bilan aralashtirish xato.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 33, 38, 39, 40-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6445145 (Konstitutsiya, 2023) 39-modda: «O‘zbekiston Respublikasi fuqarolari kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish, ommaviy harakatlarda ishtirok etish huquqiga egadirlar.»"
+  },
+  {
+   "id": 1442,
+   "action": "rewrite",
+   "reason": "Siyosiy partiya a’zolari soni 1538-savol bilan takror, stemda qonun nomi yo‘q; 6-moddadagi mahalliy birlashmalar tushunchasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Viloyat, nohiya, shahar, posyolka va qishloq jamoat birlashmalari ___ jamoat birlashmalariga kiradi.",
+    "payload": {
+     "options": [
+      "mahalliy",
+      "hududlararo",
+      "jumhuriyat",
+      "xalqaro"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Viloyat, nohiya, shahar, posyolka va qishloq jamoat birlashmalari mahalliy jamoat birlashmalariga kiradi». Jumhuriyat birlashmalari — faoliyati butun respublika hududida amalga oshiriladiganlar; xalqaro birlashma 24-moddaga ko‘ra xorijiy davlat hududida ham faoliyat yuritadi. «Hududlararo» atamasi Qonunda qo‘llanmaydi, faqat viloyatlararo va nohiyalararo tashkilotlar tilga olinadi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 6-modda: «Viloyat, nohiya, shahar, posyolka va qishloq jamoat birlashmalari mahalliy jamoat birlashmalariga kiradi.»"
+  },
+  {
+   "id": 1473,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, to‘g‘ri javob 'va boshqalar' bilan tugaydigan umumiy variant; 1-modda ro‘yxati va istisnolari asosida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Quyidagilardan qaysi biri Qonunda jamoat birlashmalari deb e’tirof etiladigan tashkilotlar qatorida ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "diniy tashkilotlar",
+      "fuqarolarning o‘zini o‘zi boshqarish organlari",
+      "yurtdoshlar uyushmalari",
+      "tijorat maqsadidagi kooperativlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-moddaga ko‘ra «siyosiy partiyalar, ommaviy harakatlar, kasaba uyushmalari, … ijodiy uyushmalar, yurtdoshlar uyushmalari, assotsiatsiyalar va fuqarolarning boshqa birlashmalari jamoat birlashmalari deb e’tirof etiladi». Shu moddaning keyingi qismiga ko‘ra Qonun «tijorat maqsadlarini ko‘zlaydigan … kooperativ tashkilotlarga …, diniy tashkilotlarga, fuqarolarning o‘zini o‘zi boshqarish organlariga … nisbatan tatbiq etilmaydi». Shu sababli qolgan uch variant xato.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 1-modda: «…ijodiy uyushmalar, yurtdoshlar uyushmalari, assotsiatsiyalar va fuqarolarning boshqa birlashmalari jamoat birlashmalari deb e’tirof etiladi.»"
+  },
+  {
+   "id": 1526,
+   "action": "rewrite",
+   "reason": "Ro‘yxatdan o‘tish joyi 396, 161 bilan takror; 11-moddadagi faoliyat boshlanish payti bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Qonunga ko‘ra jamoat birlashmasi o‘z faoliyatini qachondan boshlab amalga oshiradi?",
+    "payload": {
+     "options": [
+      "ta’sis yig‘ilishida ustav qabul qilingan kundan boshlab",
+      "ro‘yxatga olish haqidagi ariza topshirilgan kundan boshlab",
+      "ustavi ro‘yxatga olingan kundan boshlab",
+      "davlat boji to‘langan kundan boshlab"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-moddaga ko‘ra jamoat birlashmasi yoki uning tashkilotlari «ularning ustavlari ro‘yxatga olingan kundan boshlab ushbu Qonunda belgilab qo‘yilgan tartibda o‘z faoliyatlarini amalga oshiradilar». Shuningdek ustavini ro‘yxatdan o‘tkazmagan birlashmalarning O‘zbekiston hududida faoliyat ko‘rsatishiga yo‘l qo‘yilmaydi. Ustav qabul qilish, ariza topshirish va davlat boji to‘lash ro‘yxatga olishdan oldingi bosqichlar bo‘lib, faoliyat huquqini bermaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 11-modda: «Jamoat birlashmasi yoki uning tashkilotlari (idoralari) ularning ustavlari ro‘yxatga olingan kundan boshlab … o‘z faoliyatlarini amalga oshiradilar.»"
+  },
+  {
+   "id": 1538,
+   "action": "rewrite",
+   "reason": "Kasaba uyushmasi uchun '3 000 nafar' va '8 ta viloyat' moslashuvi xato (6-moddada kasaba uyushmasi uchun — kamida besh yuz a’zo, hudud talabi faqat partiyaga); amaldagi tahrir bo‘yicha tuzatildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6 va 8-moddalari) Qonunda belgilangan eng kam miqdorni tegishli talab bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "jamoat birlashmasini tuzish tashabbuskorlari",
+      "jumhuriyat siyosiy partiyasining a’zolari",
+      "jumhuriyat kasaba uyushmasining a’zolari",
+      "siyosiy partiya a’zolari yashashi kerak bo‘lgan hududiy subyektlar (viloyatlar)"
+     ],
+     "right": [
+      "kamida sakkizta",
+      "kamida yigirma ming",
+      "kamida o‘n nafar",
+      "kamida besh yuz"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    "explanation": "8-modda: «Jamoat birlashmasi kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi». 6-moddaga ko‘ra jumhuriyat birlashmasi bo‘lishi uchun «siyosiy partiyaning kamida sakkizta hududiy subyektda (viloyatda), shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahrida yashayotgan kamida yigirma ming, kasaba uyushmasining esa, kamida besh yuz a’zosi bo‘lishi kerak». Kasaba uyushmasi uchun «8 ta viloyat» yoki «3 000 nafar» talabi Qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 6, 8-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111825 (223-XII, 11.06.2026 tahriri) 6-modda: «…siyosiy partiyaning kamida sakkizta hududiy subyektda … yashayotgan kamida yigirma ming, kasaba uyushmasining esa, kamida besh yuz a’zosi bo‘lishi kerak.»"
+  }
+ ]
+}

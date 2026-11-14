@@ -1,0 +1,178 @@
+{
+  "domain": "d1",
+  "variant": 8,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Siyosiy partiya Qonunchilik palatasi saylovida ishtirok etish uchun qonunda talab qilinadigan eng kam miqdordagi imzoni to‘plamoqchi va har bir ma’muriy-hududiy tuzilmada ruxsat etilgan eng ko‘p miqdorda imzo yig‘adi. Imzolar eng kamida nechta ma’muriy-hududiy tuzilmada (Qoraqalpog‘iston Respublikasi, viloyat, Toshkent shahri) to‘planishi kerak?",
+      "options": ["13", "12", "14", "8"],
+      "answer": {"index": 0},
+      "explanation": "Saylov kodeksining 68-moddasiga ko‘ra partiya kamida 40 000 saylovchi imzosini to‘plashi, bitta ma’muriy-hududiy tuzilmada esa 40 000 ning ko‘pi bilan 8 foizini — 3 200 ta imzo to‘plashi mumkin. 40 000 : 3 200 = 12,5, ya’ni 12 ta tuzilma yetmaydi — kamida 13 ta kerak. 14 — tuzilmalarning umumiy soni, 8 — foiz ko‘rsatkichi bilan adashtirish.",
+      "source": "Saylov kodeksi, 68-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Imzo to‘plash talablari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonunga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) viloyatlarni tuzish va tugatish Vazirlar Mahkamasining taklifiga ko‘ra Oliy Majlis tomonidan amalga oshiriladi",
+        "2) viloyatlarning ma’muriy-hududiy chegaralari doirasida respublika bo‘ysunuvidagi shaharlar bo‘lishi mumkin",
+        "3) shaharlardagi tuman aholisining soni, qoida tariqasida, kamida yigirma ming kishi bo‘ladi",
+        "4) Toshkent shahri tumanlar va shaharchalardan iborat"
+      ],
+      "options": ["1, 2, 3", "1, 4", "2, 3, 4", "1, 3"],
+      "answer": {"index": 0},
+      "explanation": "Qonunning 16-moddasiga ko‘ra viloyatlar VM taklifiga ko‘ra Oliy Majlis tomonidan tuziladi va tugatiladi, 5-moddasiga ko‘ra viloyatlar chegaralari doirasida respublika bo‘ysunuvidagi shaharlar bo‘lishi mumkin, 3-moddasiga ko‘ra shahardagi tuman aholisi qoida tariqasida kamida 20 ming kishi. 5-moddaga ko‘ra Toshkent shahri faqat tumanlardan iborat, shuning uchun 4-fikr xato.",
+      "source": "«O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonun, 3, 5, 16-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 39,
+      "topic": "Ma’muriy-hududiy birliklar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaga ko‘ra Oliy sud va Sudyalar oliy kengashi rahbarlari haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) Oliy sud raisi va uning o‘rinbosarlari Prezident taqdimiga binoan Senat tomonidan besh yillik muddatga saylanadi",
+        "2) ayni bir shaxs surunkasiga ikki muddatdan ortiq Sudyalar oliy kengashining raisi etib saylanishi mumkin emas",
+        "3) Sudyalar oliy kengashi raisini Qonunchilik palatasi saylaydi",
+        "4) Oliy sud raisining o‘rinbosari surunkasiga uch muddat saylanishi mumkin"
+      ],
+      "options": ["1, 2, 4", "1, 2", "2, 3", "1, 3"],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 134-moddasiga ko‘ra Oliy sud raisi va o‘rinbosarlari Prezident taqdimiga binoan Senat tomonidan 5 yilga saylanadi va surunkasiga ikki muddatdan ortiq saylanmaydi. 135-moddaga ko‘ra SOK raisi va o‘rinbosari ham Senat tomonidan 5 yilga saylanadi, ikki muddat cheklovi ularga ham tatbiq etiladi; QP bu lavozimlarga saylamaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 134, 135-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Sud tizimi rahbarlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti qaysi paytdan boshlab o‘z lavozimiga kirishgan hisoblanadi?",
+      "options": [
+        "MSK saylov natijalarini rasman e’lon qilgan kundan",
+        "Oliy Majlis yig‘ilishida qasamyod qilgan paytdan",
+        "saylov kunidan keyingi dastlabki ish kunidan boshlab",
+        "Konstitutsiyaviy sud natijani tasdiqlagan kundan"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 108-moddasiga ko‘ra Prezident Oliy Majlis yig‘ilishida qasamyod qabul qilgan paytdan lavozimiga kirishgan hisoblanadi. Saylov kodeksining 65-moddasiga ko‘ra qasamyod natijalar rasman e’lon qilingan kundan kechi bilan ikki oy ichida palatalarning qo‘shma majlisida qilinadi; natijalarni Konstitutsiyaviy sud tasdiqlamaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 108-modda; Saylov kodeksi, 65-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Prezidentning lavozimga kirishishi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Mahalliy Kengashlar deputatlik o‘rinlari sonini belgilash bo‘yicha qaysi variantlar Saylov kodeksiga MUVOFIQ?",
+      "statements": [
+        "1) aholisi 2 600 000 kishi bo‘lgan viloyat Kengashi — 45 o‘rin",
+        "2) aholisi 3 400 000 kishi bo‘lgan viloyat Kengashi — 48 o‘rin",
+        "3) aholisi 120 000 kishi bo‘lgan tuman Kengashi — 22 o‘rin",
+        "4) aholisi 25 000 kishi bo‘lgan tuman Kengashi — 18 o‘rin"
+      ],
+      "options": ["1, 2, 3", "2, 4", "1, 3", "3, 4"],
+      "answer": {"index": 2},
+      "explanation": "SK 88-moddasiga ko‘ra aholisi 2–3 mln bo‘lgan viloyatda 40–50, 3 mln dan ortiq viloyatda 50–60 o‘rin belgilanadi, shuning uchun 48 o‘rin 3,4 mln aholiga to‘g‘ri kelmaydi. Aholisi 100–300 ming tumanda 20–25, 30 minggacha tumanda 10–15 o‘rin bo‘ladi: 22 — to‘g‘ri, 18 — xato.",
+      "source": "Saylov kodeksi, 88-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Mahalliy Kengashlar tarkibi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekistonning davlat chegarasi va hududi qanday xususiyatga ega?",
+      "options": [
+        "referendum orqali o‘zgartirilishi mumkin",
+        "Oliy Majlis qarori bilan o‘zgartiriladi",
+        "daxlsiz va bo‘linmasdir",
+        "Prezident farmoni bilan belgilanadi"
+      ],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaning 3-moddasiga ko‘ra O‘zbekistonning davlat chegarasi va hududi daxlsiz va bo‘linmasdir. Referendum to‘g‘risidagi qonunning 2-moddasiga ko‘ra hududiy yaxlitlikni o‘zgartirish referendum predmeti ham bo‘la olmaydi; ichki (viloyatlar) chegaralarini o‘zgartirish masalasi bilan davlat chegarasini adashtirmaslik kerak.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 3-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Davlat suvereniteti va hududi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaning «Sud hokimiyati» bobiga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) sudyalar senator bo‘lishi mumkin emas",
+        "2) sudyalar pedagogik faoliyat bilan haq evaziga shug‘ullanishi mumkin",
+        "3) sudning qayta tashkil etilishi sudyani lavozimidan ozod etish uchun asos bo‘ladi",
+        "4) sud ishlari o‘zbek, qoraqalpoq tilida yoki muayyan joydagi ko‘pchilik aholi tilida yoxud qonunga muvofiq boshqa tilda yuritiladi",
+        "5) sudyalar muayyan ishlar bo‘yicha hisobdordir"
+      ],
+      "options": ["1, 3, 5", "2, 4, 5", "1, 4", "1, 2, 4"],
+      "answer": {"index": 3},
+      "explanation": "136-moddaga ko‘ra sudyalar senator va deputat bo‘la olmaydi, ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan faoliyat bilan shug‘ullanmaydi, muayyan ishlar bo‘yicha hisobdor emas; sudning qayta tashkil etilishi yoki tugatilishi ozod etish uchun asos bo‘la olmaydi. 139-moddaga ko‘ra sud ishlari o‘zbek, qoraqalpoq, joydagi ko‘pchilik aholi tilida yoki qonunga muvofiq boshqa tilda yuritiladi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 136, 139-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Sudyalar maqomi"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Konstitutsiyaga ko‘ra quyidagilardan qaysilari xalq deputatlari Kengashlarining (hokimlarning emas) vakolatlariga kiradi? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "tegishli mahalliy budjetni ko‘rib chiqish va qabul qilish, ijrosini nazorat qilish",
+        "hokimni lavozimga tasdiqlash, uning faoliyati to‘g‘risidagi hisobotlarini eshitish",
+        "mahalliy budjetni shakllantirish va ijro etish",
+        "hududlarni ijtimoiy-iqtisodiy rivojlantirish dasturlarini tasdiqlash",
+        "viloyat prokurorini lavozimga tayinlash",
+        "tuman hokimini lavozimga tayinlash"
+      ],
+      "answer": {"indexes": [0, 1, 3]},
+      "explanation": "Konstitutsiyaning 122-moddasiga ko‘ra Kengashlar mahalliy budjetni qabul qiladi va ijrosini nazorat qiladi, ijtimoiy-iqtisodiy rivojlantirish va ijtimoiy himoya dasturlarini tasdiqlaydi, hokimni tasdiqlaydi va hisobotlarini eshitadi. Mahalliy budjetni shakllantirish va ijro etish hokimning vakolati (123-m.), tuman hokimini viloyat hokimi tayinlaydi (124-m.), viloyat prokurorini Bosh prokuror tayinlaydi (144-m.).",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 122, 123, 124, 144-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Mahalliy vakillik organlari vakolatlari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 51,
+      "topic": "Sudyalar oliy kengashi a’zolari",
+      "a": {
+        "stem": "Sudyalar oliy kengashi a’zosi necha yil muddatga saylanadi?",
+        "kind": "number",
+        "accepted": ["5", "besh"],
+        "show": "5 yil",
+        "explanation": "«Sudyalar oliy kengashi to‘g‘risida»gi Qonunning 27-moddasiga ko‘ra Kengash a’zosi besh yil muddatga saylanadi; doimiy asosda ishlovchi a’zo surunkasiga ikki muddatdan ortiq saylanmaydi.",
+        "source": "«Sudyalar oliy kengashi to‘g‘risida»gi Qonun, 27-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Sudyalik lavozimiga nomunosibligi tufayli rad etilgan nomzod necha yil o‘tgach tanlovda ishtirok etish uchun Kengashga takroran murojaat qilishi mumkin?",
+        "kind": "number",
+        "accepted": ["1", "bir", "bir yil", "1 yil"],
+        "show": "1 yil",
+        "explanation": "Qonunning 24-moddasiga ko‘ra nomunosibligi tufayli rad etilgan nomzod bir yil o‘tgach bo‘sh sudyalik lavozimiga e’lon qilingan tanlovda ishtirok etish uchun takroran murojaat qilishi mumkin.",
+        "source": "«Sudyalar oliy kengashi to‘g‘risida»gi Qonun, 24-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 25,
+      "topic": "Saylov nizolarini hal etish",
+      "a": {
+        "stem": "Saylov kodeksiga ko‘ra saylov komissiyasining qarori ustidan qaror qabul qilinganidan keyin necha kun ichida sudga shikoyat qilinishi mumkin?",
+        "kind": "number",
+        "accepted": ["5", "besh"],
+        "show": "5 kun",
+        "explanation": "SK 102-moddasiga ko‘ra partiya organlari, nomzodlar, ishonchli vakillar, kuzatuvchilar va saylovchilar komissiya qarori ustidan besh kun ichida sudga shikoyat qiladi; shikoyat uch kun ichida, saylovga olti kundan kam qolganda esa darhol ko‘rib chiqiladi.",
+        "source": "Saylov kodeksi, 102-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Markaziy saylov komissiyasining qarorlari ustidan qaysi sudga shikoyat qilinadi?",
+        "kind": "text",
+        "accepted": ["oliy sud", "oliy sudga", "o‘zbekiston respublikasi oliy sudi", "o'zbekiston respublikasi oliy sudi", "ozbekiston respublikasi oliy sudi", "o‘zr oliy sudi", "o'zr oliy sudi"],
+        "show": "O‘zbekiston Respublikasi Oliy sudi",
+        "explanation": "SK 102-moddasiga ko‘ra MSK qarorlari ustidan qaror qabul qilinganidan keyin besh kun ichida O‘zbekiston Respublikasi Oliy sudiga shikoyat qilinadi.",
+        "source": "Saylov kodeksi, 102-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}
