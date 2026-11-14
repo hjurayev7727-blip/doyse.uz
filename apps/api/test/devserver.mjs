@@ -1,6 +1,6 @@
 // E2E uchun mahalliy server: site/ fayllari + /api (HTTP va WebSocket) -> wrangler dev (8787)
 import http from 'node:http'; import net from 'node:net'; import fs from 'node:fs'; import path from 'node:path';
-const SITE = decodeURIComponent(new URL('../../web/site', import.meta.url).pathname), PORT = Number(process.env.PORT || 8788), UP = Number(process.env.UP || 8787);
+const SITE = process.env.SITE || decodeURIComponent(new URL('../../web/site', import.meta.url).pathname), PORT = Number(process.env.PORT || 8788), UP = Number(process.env.UP || 8787);
 const MIME = { '.html': 'text/html; charset=utf-8', '.js': 'application/javascript', '.json': 'application/json', '.png': 'image/png', '.jpg': 'image/jpeg', '.txt': 'text/plain', '.xml': 'application/xml', '.css': 'text/css', '.svg': 'image/svg+xml' };
 export const stats = { st: 0, api: 0, ws: 0 };
 const srv = http.createServer((req, res) => {

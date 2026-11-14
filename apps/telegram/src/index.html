@@ -1559,7 +1559,7 @@ async function tgBoot(){
  else{if(!await loadTgJs())return false;
  TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
  if(!TGW.initData)return false;
- let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000)}catch(e){return false}
+ BM('tgjs '+IN_TG);let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000)}catch(e){return false}
  if(r&&r.err==='init'&&TGW.web){webTok(null);sv('me',null);location.reload();return 'stop'}   // sayt sessiyasi eskirgan — keshdagi bosh sahifa emas, kirish ekrani
  if(r&&r.err==='noreg'){TG.bot=r.bot||TG.bot;return 'reg'}   // v21: ro'yxat ilova ichida (botga chiqmasdan)
  if(!r||!r.ok)return false;
@@ -1664,8 +1664,9 @@ function bootMain(){
   if(!progId())setTimeout(()=>{if(!ld('pinAsk',0)&&!CR&&!LEC){sv('pinAsk',1);profileForm()}},1500)}
  else show('onb');
 }
+const BM=m=>{if(location.hostname==='mini.doyse.uz')cerr('boot',m+' '+Math.round(performance.now()))};   // 15.11 vaqtinchalik: mini.doyse.uz Telegramda qotishi — qaysi bosqichda (cerr jurnali)
 (async()=>{
- await BIG_READY;if(document.readyState==="loading")await new Promise(r=>document.addEventListener("DOMContentLoaded",r));   // v6 X: xt.js (sahifa oxirida) yuklangach; tezlik-v6: bank IndexedDB dan (≤1,5 s)
+ BM('start');await BIG_READY;BM('big');if(document.readyState==="loading")await new Promise(r=>document.addEventListener("DOMContentLoaded",r));   // v6 X: xt.js (sahifa oxirida) yuklangach; tezlik-v6: bank IndexedDB dan (≤1,5 s)
  // v14: ?cert=ID — sertifikatni tekshirish profilsiz ham; &print=1 — chop etiladigan sahifa (Telegramdan tashqi brauzerda ochiladi)
  const CP=new URLSearchParams(location.search),CID=(CP.get('cert')||'').replace(/[^A-Za-z0-9]/g,'');
  if(CID&&CP.get('print'))return certPage(CID);
@@ -1677,7 +1678,7 @@ function bootMain(){
  const G0=ME&&ME.gr,FAST=!!(ME&&ME.stok&&!ROOMP&&!/[?&](hub|duel|cert|prem|sp|paid|pay)=/.test(location.search));
  try{if(typeof dhInstall==='function')dhInstall()}catch(e){}   // arena o'ramlari bosh sahifa chizilishidan OLDIN (aks holda JH oynalari chiqadi)
  if(FAST){try{bootMain();ownSwitch();cBootOnce()}catch(e){console.error(e)}}
- const tb=await tgBoot();
+ const tb=await tgBoot();BM('tb:'+tb);
  if(tb==='stop')return;
  if(tb==='team'){teamStart(TGP);setTimeout(()=>{if(TEAM_MODE)cerr('onb','60 s jamoa tanlash ekranida')},60000);return}
  if(tb==='reg'){if(await lecGuest())return;regStart();return}
