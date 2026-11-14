@@ -65,7 +65,7 @@ Ko'rib chiqilgan variantlar:
 
 Manbalar: Cloudflare hujjatlari — D1 Limits va Time Travel sahifalari (Time Travel: 30 kun Workers Paid, 7 kun Free).
 
-**Nima qiladi:** har kuni 12:30 da prod `doyse` bazasini `EKOTIZIM/ZAXIRA/doyse-d1-kunlik-YYYY-MM-DD.sql.gz` ga saqlaydi; fayl bo'sh yoki buzuq bo'lsa saqlamaydi va Mac'da bildirishnoma chiqaradi. 30 kundan eski **faqat shu nomdagi** fayllarni o'chiradi (deploy oldidan olinadigan zaxiralarga tegmaydi). Jurnal: `EKOTIZIM/ZAXIRA/zaxira-d1.log`.
+**Nima qiladi:** har kuni 04:30 da (eksport paytida baza bir necha soniya javob bermaydi) prod `doyse` bazasini `EKOTIZIM/ZAXIRA/doyse-d1-kunlik-YYYY-MM-DD.sql.gz` ga saqlaydi; fayl bo'sh yoki buzuq bo'lsa saqlamaydi va Mac'da bildirishnoma chiqaradi. 30 kundan eski **faqat shu nomdagi** fayllarni o'chiradi (deploy oldidan olinadigan zaxiralarga tegmaydi). Jurnal: `EKOTIZIM/ZAXIRA/zaxira-d1.log`.
 
 **O'rnatish (bir marta, Terminalda):**
 
