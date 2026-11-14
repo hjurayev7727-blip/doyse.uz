@@ -27,3 +27,24 @@ export function aplusUser(tg: number): AplusUserStatus | null {
     groups: [{ id: 12, name: "Huquq 11-sinf", paid_until: "2026-12-05" }],
     payments: [{ id: "a1f0c2d4-0000-4000-8000-000000000001", amount_uzs: 149_000, status: "paid", provider: "payme", created_at: "2026-10-15" }, { id: "a1f0c2d4-0000-4000-8000-000000000002", amount_uzs: 149_000, status: "pending", provider: "manual", created_at: "2026-11-13" }] } : null;
 }
+
+// Gateway o'rinbosari: adm.* — yuqoridagi ma'lumot; boshqa amallar — namunaviy jadval (ekranni ko'rish uchun)
+export function doyseCall(a: string, p: Record<string, unknown>): Record<string, unknown> {
+  if (a === "adm.overview") return { ok: 1, ...doyseOverview };
+  if (a === "adm.users") return { ok: 1, list: doyseSearch(p.tg ? { tg: Number(p.tg) } : { name: String(p.q ?? "") }) };
+  if (a === "adm.user") return { ok: 1, user: doyseUser(Number(p.tg)) };
+  if (a === "adm.journal") return { ok: 1, list: journal };
+  if (a === "bc.count") return { ok: 1, n: 1834, off: 112 };
+  if (a === "plan.get") return { ok: 1, plan: { price: 99000, days: 30, methods: ["payme", "click", "manual"] }, stat: { act: 1204, tri: 88, sum: 41250000, stars: 12 } };
+  if (a === "pay.list") return { ok: 1, list: [
+    { id: "m81", gr: "101", name: "Madina Yusupova", method: "manual", amount: 99000, days: 30, status: "pending", note: "chek", ts: 1794600000000, done: null },
+    { id: "m80", gr: "dhn", name: "Sardor Karimov", method: "payme", amount: 99000, days: 30, status: "paid", note: "", ts: 1794500000000, done: 1794500100000 },
+  ] };
+  return { ok: 1, mock: 1, a, list: [{ id: 1, nomi: "Namuna yozuv", holat: "faol" }, { id: 2, nomi: "Ikkinchi yozuv", holat: "o'chiq" }] };
+}
+
+const journal = [
+  { k: "aj_2", t: 1794673900000, side: "doyse", who: { email: "egasi@doyse.uz", tg: 1912830573 }, a: "sub.grant", p: { pk: "a:101:Madina", days: 30 }, j: { before: { until: null }, after: { days: 30 } }, ok: 1 },
+  { k: "aj_1", t: 1794670000000, side: "aplus", who: { email: "egasi@doyse.uz", tg: 1912830573 }, a: "approvePayment", p: { id: "a1f0…" }, ok: 1 },
+  { k: "aj_0", t: 1794660000000, side: "doyse", who: { email: "egasi@doyse.uz", tg: 1912830573 }, a: "bc.send", p: { aud: "prem", text: "Ertaga 10:00 da jonli seminar…" }, j: { n: 1204, sample: "Ertaga 10:00 da jonli seminar…" }, ok: 1 },
+];

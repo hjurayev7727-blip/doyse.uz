@@ -1,27 +1,27 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { getAdmin } from "@/lib/session.ts";
+import { BOLIMLAR, bolimAmallari } from "@/lib/sections.ts";
+import { Nav } from "./_c/Nav.tsx";
 import "./globals.css";
 
 export const metadata: Metadata = { title: "DOYSE · Shtab", robots: { index: false, follow: false } };
 
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   const admin = await getAdmin();
+  const items = [
+    { href: "/", t: "Bosh sahifa" },
+    { href: "/foydalanuvchi", t: "Foydalanuvchini topish" },
+    ...BOLIMLAR.map((b) => ({ href: `/b/${b.s}`, t: b.t, n: bolimAmallari(b.s).length })),
+    { href: "/jurnal", t: "Jurnal" },
+  ];
   return (
     <html lang="uz" data-theme="light">
       <body>
         {admin ? (
-          <>
-            <header className="top">
-              <Link href="/" className="brand">DOYSE<i>shtab</i></Link>
-              <nav>
-                <Link href="/">Ko&apos;rsatkichlar</Link>
-                <Link href="/foydalanuvchi">Foydalanuvchi</Link>
-              </nav>
-              <span className="who">{admin.email}{admin.dev && <span className="dev">DEV</span>}</span>
-            </header>
+          <div className="app">
+            <Nav items={items} who={admin.email} dev={admin.dev} />
             <main>{children}</main>
-          </>
+          </div>
         ) : (
           <main className="denied">
             <h1>Ruxsat yo&apos;q</h1>

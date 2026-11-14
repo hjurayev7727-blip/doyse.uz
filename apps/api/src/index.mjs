@@ -66,6 +66,7 @@ import { PUBLIC_SHARE, shareImg } from './share.mjs';
 import { PUBLIC_GAMES } from './games.mjs';   // v30: fan o'yinlari (docs/QARORLAR-OYINLAR.md)   // v30: natija kartochkasi va Story   // 09.10: ko'p fanli — fan tanlash, qo'shilish   // DHN Arena: 2-fan «Davlat va huquq nazariyasi»
 import { ADMIN_SHTAB21, PUBLIC_SHTAB21, logAdmin } from './shtab21.mjs';   // v21: ommaviy xabar, jurnal, shikoyatlar
 import { ADMIN_PANEL } from './panel.mjs';
+import { adminCall } from './admingw.mjs';   // 15.11: admin.doyse.uz yagona kirishi
 import { PUBLIC_A31, ADMIN_A31 } from './a31.mjs';   // v31: a'zolik
 import { PUBLIC_G31, ADMIN_G31, newsHourly } from './g31.mjs';   // v32: o'yinlar, yangilik qoralamalari   // v22: telefon paneli (Admin / Ustoz), «Talaba ko'zi»
 import { PUBLIC_DOSKA, ADMIN_DOSKA, dkGate } from './doska.mjs';   // 09.10: Doska (proyektor) — juftlash, pult; v33: QR — faqat ko'rish kaliti
@@ -204,6 +205,10 @@ const app = {
       return reply(req, ping ? { ok: 1, v: 10, q: Object.keys(Q).length, ws: 1 } : { err: 'post only' });
     }
     if (req.method !== 'POST') return reply(req, { err: 'method' }, 405);
+    if (u.pathname === '/api/admin/call') {   // 15.11 (8-poll): admin.doyse.uz — Access JWT + SAYT_ADMINS, ADMIN amallari + jurnal (admingw.mjs)
+      try { await loadGroups(S); return reply(req, await adminCall(S, req, ADMIN, { log: logAdmin })); }
+      catch (e) { console.error(e?.stack || e); count('err'); ctx.waitUntil(logErr(S, 'admin', e)); return reply(req, { err: 'srv' }); }
+    }
 
     const raw = await req.text();
     if (raw.length > MAX_ADMIN_BODY) return reply(req, { err: 'big' });

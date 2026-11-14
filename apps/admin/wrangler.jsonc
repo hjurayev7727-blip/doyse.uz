@@ -6,13 +6,14 @@
   "compatibility_date": "2026-10-20",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // DOYSE Worker'ga to'g'ridan-to'g'ri (internet orqali emas): /api/admin/call (apps/api/src/admingw.mjs)
+  "services": [{ "binding": "DOYSE", "service": "doyse-api" }],
   // Sir bo'lmagan sozlamalar. Sirlar (SUPABASE_SECRET_KEY, DOYSE_ADMIN_KEY) — `wrangler secret put`.
   "vars": {
     "CF_ACCESS_TEAM_DOMAIN": "",
     "CF_ACCESS_AUD": "",
     "ADMIN_EMAILS": "",
     "SAYT_ADMINS": "",
-    "DOYSE_API_URL": "https://doyse.uz",
     "SUPABASE_URL": ""
   }
 }

@@ -15,6 +15,7 @@ run dars.unit.mjs node --import ./test/_cfstub.mjs test/dars.unit.mjs   # 14.11:
 run dosye.unit.mjs node --import ./test/_cfstub.mjs test/dosye.unit.mjs   # 14.11: Talaba dosye stoli — o'z qatori, shohsupa, bosqich ko'rinishi
 run javob.unit.mjs node --import ./test/_cfstub.mjs test/javob.unit.mjs   # 14.11: to'g'ri javob bitta o'ringa yopishmasin
 run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14.11: Google ID token imzosi, aud, iss, muddat
+run admingw.unit.mjs node --import ./test/_cfstub.mjs test/admingw.unit.mjs   # 15.11: admin.doyse.uz — Access JWT, SAYT_ADMINS, jurnal
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
 # 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan

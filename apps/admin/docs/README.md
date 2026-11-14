@@ -1,7 +1,7 @@
 # @doyse/admin — admin.doyse.uz
 
 DOYSE shtabi va A+ admini bitta ilovada (Next.js 16, Cloudflare Workers + OpenNext). Hozir — 1-bosqich: faqat o'qish.
-Funksiyalar ro'yxati va ko'chirish tartibi: [INVENTAR.md](INVENTAR.md). Skrinshotlar (mock ma'lumot): [skrinshot/](skrinshot/).
+Funksiyalar ro'yxati va ko'chirish tartibi: [docs/ADMIN-INVENTAR.md](../../../docs/ADMIN-INVENTAR.md). Skrinshotlar (mock ma'lumot): [skrinshot/](skrinshot/).
 
 ## Ekranlar
 | Yo'l | Nima |
@@ -28,4 +28,4 @@ ADMIN_DEV=1 ADMIN_MOCK=1 SAYT_ADMINS=1912830573 npx next dev apps/admin -p 3030
 ```bash
 cd apps/admin && npx opennextjs-cloudflare build && npx wrangler deploy
 ```
-Oldin: `wrangler secret put SUPABASE_SECRET_KEY`, `wrangler secret put DOYSE_ADMIN_KEY`; domen `admin.doyse.uz` ni Worker'ga ulash; Worker'da `/api/admin/*` (INVENTAR.md, 4-bo'lim) tayyor bo'lishi.
+Oldin: `wrangler secret put SUPABASE_SECRET_KEY`, `wrangler secret put DOYSE_ADMIN_KEY`; domen `admin.doyse.uz` ni Worker'ga ulash; Worker'da `/api/admin/*` (docs/ADMIN-INVENTAR.md) tayyor bo'lishi.

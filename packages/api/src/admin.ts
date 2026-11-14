@@ -2,7 +2,7 @@ import { z } from "zod";
 import { Rol, Tarif, TelegramId } from "./core.ts";
 
 // admin.doyse.uz (apps/admin) ishlatadigan umumiy shakllar. 1-bosqich: faqat o'qish.
-// DOYSE tomoni — Worker'ning yangi /api/admin/* yo'llari (hali yo'q, docs/INVENTAR.md 4-bo'lim);
+// DOYSE tomoni — Worker gateway POST /api/admin/call (apps/api/src/admingw.mjs: adm.overview, adm.users, adm.user);
 // A+ tomoni — Supabase (admin_stats() RPC va profiles/subscriptions/payments/group_members jadvallari).
 
 const Num = z.number().int().nonnegative();

@@ -5,11 +5,11 @@ import {
 } from "@doyse/api";
 import { createClient } from "@supabase/supabase-js";
 import { z } from "zod";
+import { doyse, useMock } from "./doyse.ts";
 import * as mock from "./mock.ts";
 import { requireAdmin } from "./session.ts";
 
 const env = process.env;
-const useMock = () => env.ADMIN_MOCK === "1" && env.NODE_ENV !== "production";
 
 async function side<T>(f: () => Promise<T>): Promise<Side<T>> {
   try {
@@ -20,12 +20,11 @@ async function side<T>(f: () => Promise<T>): Promise<Side<T>> {
   }
 }
 
-// ── DOYSE: Worker'ning /api/admin/* yo'llari (yangi, apps/api da hali yo'q) ──
-async function doyse<T extends z.ZodType>(path: string, schema: T): Promise<z.infer<T>> {
-  if (!env.DOYSE_API_URL || !env.DOYSE_ADMIN_KEY) throw new Error("DOYSE_API_URL / DOYSE_ADMIN_KEY sozlanmagan");
-  const r = await fetch(new URL(path, env.DOYSE_API_URL), { headers: { "x-admin-key": env.DOYSE_ADMIN_KEY }, cache: "no-store" });
-  if (!r.ok) throw new Error(`DOYSE ${path}: HTTP ${r.status}`);
-  return schema.parse(await r.json());
+// ── DOYSE: gateway (/api/admin/call) ──
+async function dy<T extends z.ZodType>(a: string, p: Record<string, unknown>, pick: (r: Record<string, unknown>) => unknown, schema: T): Promise<z.infer<T>> {
+  const r = await doyse(a, p);
+  if (r.err) throw new Error(`DOYSE ${a}: ${r.err}`);
+  return schema.parse(pick(r));
 }
 
 // ── A+: Supabase, service role (RLS chetlab o'tiladi — shuning uchun faqat server tomonda) ──
@@ -47,7 +46,7 @@ export async function overview() {
   await requireAdmin();
   if (useMock()) return { doyse: { ok: true, data: mock.doyseOverview }, aplus: { ok: true, data: mock.aplusOverview } } as const;
   const [d, a] = await Promise.all([
-    side(() => doyse("/api/admin/overview", DoyseOverview)),
+    side(() => dy("adm.overview", {}, (r) => r, DoyseOverview)),
     side(async () => {
       const c = sb();
       const [stats, groups] = await Promise.all([
@@ -64,9 +63,8 @@ export async function overview() {
 export async function search(q: UserQuery) {
   await requireAdmin();
   if (useMock()) return { doyse: { ok: true, data: mock.doyseSearch(q) }, aplus: { ok: true, data: mock.aplusSearch(q) } } as const;
-  const qs = "tg" in q ? `tg=${q.tg}` : `q=${encodeURIComponent(q.name)}`;
   const [d, a] = await Promise.all([
-    side(() => doyse(`/api/admin/users?${qs}`, z.array(DoyseUserHit))),
+    side(() => dy("adm.users", "tg" in q ? { tg: q.tg } : { q: q.name }, (r) => r.list, z.array(DoyseUserHit))),
     side(async () => {
       let r = sb().from("profiles").select("id, telegram_id, full_name, telegram_username").limit(20);
       r = "tg" in q ? r.eq("telegram_id", q.tg) : r.or(`full_name.ilike.${like(q.name)},telegram_username.ilike.${like(q.name)}`);
@@ -80,7 +78,7 @@ export async function userByTg(tg: number) {
   await requireAdmin();
   if (useMock()) return { doyse: { ok: true, data: mock.doyseUser(tg) }, aplus: { ok: true, data: mock.aplusUser(tg) } } as const;
   const [d, a] = await Promise.all([
-    side(() => doyse(`/api/admin/user?tg=${tg}`, DoyseUserStatus.nullable())),
+    side(() => dy("adm.user", { tg }, (r) => r.user, DoyseUserStatus.nullable())),
     side(async () => {
       const c = sb();
       const p = must(await c.from("profiles").select("id, telegram_id, full_name, telegram_username, role, blocked_at, created_at").eq("telegram_id", tg).maybeSingle()) as
