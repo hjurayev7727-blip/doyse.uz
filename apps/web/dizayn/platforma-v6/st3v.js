@@ -18,11 +18,12 @@ const tLinks3=(k,cur)=>{const t=TPK[k],L=[[`#/darslar/m/${k}`,'Mashq'],...(hasV(
 function vOutline(k){const t=TPK[k];const L=fanTopics(t.fan);
  return `<aside class="vo3"><b>${esc(fanN3(t.fan))}</b><ol>${L.map((x,i)=>[x,i]).filter(([x])=>hasV(x.k)||x.k===k).map(([x,i])=>{const on=x.k===k,has=hasV(x.k),d=VD3[x.k]?.dur||'Video';return `<li><${has?`a href="#/video/${x.k}"`:'span'} class="${on?'on':''}${has?'':' soon'}"><i>${i+1}</i><span>${esc(x.title)}</span>${has?`<small>${d}</small>`:'<small>Tez kunda</small>'}</${has?'a':'span'}></li>`}).join('')}</ol></aside>`}
 /* DOYSE video qatlami (ustoz.js): Creator qo'shgan YouTube videolari va video ichidagi savollar — shu sahifada ham */
-const ytV=k=>VID?.[k];const hasV=k=>!!(VD3[k]||ytV(k));
-function vLoad(){if(VID)return;VID={};fetch('/api?action=video').then(r=>r.json()).then(x=>{VID=x.v||{};if(/^#\/video/.test(location.hash))route()}).catch(()=>{})}
-function ytPage(k,t){const y=ytV(k);setTimeout(()=>vidInit(y),0);
+// 15.11: Creator videosi (guruhiga) — umumiydan ustun
+const ytV=k=>VIDM?.[k]||VID?.[k];const hasV=k=>!!(VD3[k]||ytV(k));
+function vLoad(){if(SES&&!VIDM){VIDM={};api({a:'web.vid.my',token:SES}).then(r=>{VIDM=r.v||{};return api({a:'web.vid.mine',token:SES})}).then(m=>{for(const v of m?.list||[])VIDM[v.key]=VIDM[v.key]||v;if(/^#\/video/.test(location.hash))route()})}if(VID)return;VID={};fetch('/api?action=video').then(r=>r.json()).then(x=>{VID=x.v||{};if(/^#\/video/.test(location.hash))route()}).catch(()=>{})}
+function ytPage(k,t){const y=ytV(k);setTimeout(()=>vidInit(y,k),0);
  return `<div class="v3 vp3">${vOutline(k)}<div class="vm3"><nav class="bc3"><a href="#/video">Video ma’ruzalar</a><span>/</span><a href="#/doyse" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
-  `<div class="vw3"><div id="ytp"></div></div><div id="vq" class="vq" hidden></div><div class="vb3"><div><h1>${esc(t.title)}</h1><small>${y.qs?.length?`${y.qs.length} ta savol video ichida`:''}${y.by?` · ${esc(y.by)}`:''}</small></div></div>${tLinks3(k,'Video')}</div></div>`}
+  `<div class="vw3"><div id="ytp"></div></div><div id="vq" class="vq" hidden></div><div class="vb3"><div><h1>${esc(t.title)}</h1><small>${y.qs?.length?`${y.qs.length} ta savol video ichida`:''}${y.by?` · ${esc(y.by)}`:''}</small></div>${y.id&&WHO?.creator?`<button class="ghost" style="min-height:36px" data-vstat="${esc(y.id)}">Natijalar</button>`:''}</div>${tLinks3(k,'Video')}</div></div>`}
 function vPage(k){vLoad();const v=VD3[k],t=TPK[k];if(!v&&t&&ytV(k))return ytPage(k,t);if(!v||!t)return `<div class="v3 kz3"><p>Video topilmadi. <a href="#/video">Ro‘yxatga qaytish</a></p></div>`;
  const lock=!vFullOk(),p=vPos(k);vFull(k);const src=VFULL[k]&&VFULL[k]!=='…'?VFULL[k]:v.src;
  return `<div class="v3 vp3" data-vk="${k}">${vOutline(k)}<div class="vm3"><nav class="bc3"><a href="#/video">Video ma’ruzalar</a><span>/</span><a href="#/doyse" data-df="${t.fan}">${esc(fanN3(t.fan))}</a></nav>`+
@@ -68,3 +69,4 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-ko3]');if(
 
 /* mavzu (doyse) sahifasi tepasida — shu mavzuning hamma materiallari */
 const _lp3=lessonPage;lessonPage=k=>tLinks3(k,'Mashq')+_lp3(k);
+

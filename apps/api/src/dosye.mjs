@@ -7,6 +7,7 @@ import { who } from './sayt.mjs';
 import { kvRange, parse } from './sayt3.mjs';
 import { rl } from './sayt4.mjs';
 import { now } from './util.mjs';
+import { ansKey } from './taqdim.mjs';
 
 const RUN_RE = /^[a-z0-9]{8}$/, digits = c => String(c || '').replace(/\D/g, '').slice(0, 6);
 const VOTERS = 400;
@@ -19,10 +20,14 @@ export function myRow(run, tg) {
 // doskadagi bosqichning talabaga ko'rinadigan qismi: javob kaliti yo'q, faqat tur, nom, kazus matni va metodika havolasi
 export function stageView(les, i) {
   const s = les?.sg?.[i]; if (!s) return null;
-  return { t: s.t, name: s.name, n: s.n, ...(s.txt ? { txt: s.txt } : {}), ...(s.ref ? { ref: s.ref } : {}), ...(s.k ? { k: s.k } : {}), ...(s.yt ? { yt: s.yt } : {}) };
+  const o = { t: s.t, name: s.name, n: s.n, ...(s.txt ? { txt: s.txt } : {}), ...(s.ref ? { ref: s.ref } : {}), ...(s.k ? { k: s.k } : {}), ...(s.yt ? { yt: s.yt } : {}) };
+  // 15.11: javob turlari — savol va variantlar ko'rinadi, kalitlar (c, ok, it[].c) yo'q
+  if (s.q != null) o.q = s.q; if (s.o) o.o = s.o; if (s.cats) o.cats = s.cats; if (s.it) o.it = s.it.map(y => y.x);
+  if (s.sl) o.sl = s.sl.map(({ c, ...y }) => y);
+  return o;
 }
 // kod → shu kod ochilgan xonaning ustozi va doskadagi dars (kod darsning kodlaridan biri bo'lishi shart)
-async function liveOf(S, code) {
+export async function liveOf(S, code) {
   const R = code ? await S.get('lr_' + code) : null; if (!R?.host) return null;
   const L = await S.get('drsl_' + R.host); if (!L || (L.code !== code && !(L.codes || []).includes(code))) return null;
   const les = ((await S.get('drs_' + R.host)) || []).find(x => x.id === L.id); return les ? { host: R.host, L, les } : null;
@@ -55,7 +60,8 @@ export const PUBLIC_DOSYE = {
   async 'web.dosye.live'(S, b) {
     const code = digits(b.code), x = await liveOf(S, code); if (!x) return { ok: 1, off: 1 };
     const { host, L, les } = x, V = (await S.get(voteKey(host, les.id, L.i))) || { v: [0, 0], p: [] };
-    return { ok: 1, nm: les.nm, i: L.i, n: les.sg.length, sg: stageView(les, L.i), code: L.code || '', v: V.v, voted: b.pid ? V.p.includes(String(b.pid)) : false };
+    const j = L.j || 0, A = b.pid && les.sg[L.i]?.t && (await S.get(ansKey(host, les.id, L.i, les.sg[L.i].t === 'taqdim' ? j : 0)));   // 15.11: javob berganmi
+    return { ok: 1, nm: les.nm, i: L.i, j, n: les.sg.length, sg: stageView(les, L.i), code: L.code || '', v: V.v, voted: b.pid ? V.p.includes(String(b.pid)) : false, ans: A?.a?.[String(b.pid)] !== undefined ? 1 : 0 };
   },
   // kazus bosqichida ovoz: faqat xonaga kirgan o'yinchi (pid), bir bosqichda bir marta
   async 'web.dosye.vote'(S, b) {

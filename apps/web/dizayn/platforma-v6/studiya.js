@@ -15,9 +15,11 @@ const IC = { play: '<path d="M7 4l13 8-13 8z" fill="currentColor"/>', plus: '<pa
   uy: '<path d="M3 11l9-8 9 8M5 10v10h14V10M10 20v-6h4v6"/>', sem: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/>',
   ai: '<path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/>', tpl: '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M3 10h18M9 10v10"/>',
   back: '<path d="M15 5l-7 7 7 7"/>', bolt: '<path d="M13 2L4 14h7l-1 8 9-12h-7z"/>', door: '<path d="M5 21V4h10v17M3 21h18M12 12h.01"/>', uyb: '<path d="M3 11l9-8 9 8M5 10v10h14V10"/>',
-  csv: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>', bin: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>' };
-const TUR = { zanjir: ['Oʻyin', 'savol'], sorov: ['Soʻrov', 'savol'], nazorat: ['Nazorat', 'savol'], kazus: ['Kazus', 'daq'], metod: ['Metodika', 'daq'], video: ['Video', 'daq'], notes: ['Notes', 'daq'], uy: ['Vazifa', 'savol'], sem: ['Seminar', ''] };
-const LIM = { zanjir: [1, 30], sorov: [1, 10], nazorat: [10, 10], kazus: [3, 40], metod: [3, 60], video: [1, 60], notes: [3, 40], uy: [1, 30], sem: [1, 1] };
+  csv: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>', bin: '<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>' };   // 15.11: javob turlari ikonkalari taqdim.js dan (STU15.IC)
+const TUR = { zanjir: ['Oʻyin', 'savol'], sorov: ['Soʻrov', 'savol'], nazorat: ['Nazorat', 'savol'], kazus: ['Kazus', 'daq'], metod: ['Metodika', 'daq'], video: ['Video', 'daq'], notes: ['Notes', 'daq'], uy: ['Vazifa', 'savol'], sem: ['Seminar', ''],
+  taqdim: ['Taqdimot', 'daq'], ochiq: ['Ochiq javob', 'daq'], ovoz: ['Soʻrovnoma', 'daq'], bulut: ['Soʻz buluti', 'daq'], belgi: ['Belgilash', 'daq'], jadval: ['Jadval', 'daq'] };
+const LIM = { zanjir: [1, 30], sorov: [1, 10], nazorat: [10, 10], kazus: [3, 40], metod: [3, 60], video: [1, 60], notes: [3, 40], uy: [1, 30], sem: [1, 1], taqdim: [3, 60], ochiq: [1, 20], ovoz: [1, 10], bulut: [1, 10], belgi: [1, 15], jadval: [1, 15] };
+const ANS = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'];   // taqdim.js tahrirlaydi va doskada chizadi
 const QA = ['zanjir', 'sorov'];   // ketma-ket savol-javob bosqichlari — bitta zanjir xonasi
 const ERR = { busy: 'Bu guruhda seminar ochiq. Avval uni yakunlang.', role: 'Bu guruh sizga biriktirilmagan.', type: 'Bu mavzuda savollar yetarli emas.', slow: 'Juda koʻp urinish. Birozdan keyin.', max: 'Chegaraga yetdi.',
   month: 'Bu oygi AI limiti tugadi.', budget: 'AI byudjeti bu oy uchun tugadi.', limit: 'AI: biroz kuting.', off: 'AI hozircha oʻchiq.', goal: 'Maqsadni toʻliqroq yozing.', id: 'Topilmadi.',
@@ -194,10 +196,14 @@ ${R.cols.length ? `<div class="stu-hm"><table><tr><th class="stu-l">Talaba</th>$
 function mTopic(fan) { const l = QK.newL ? null : cur(), F = fans7(), f = fan || TPK[l?.set]?.fan || F[0]?.id, T = TP.filter(t => t.fan === f);
   M(`<h3>Mavzu</h3><div class="stu-tabs">${F.map(x => tab(esc(x.n), x.id === f, act('tfan', x.id))).join('')}</div><div class="stu-tl">${T.map(t => `<button class="${t.k === l?.set ? 'stu-on' : ''}" ${act('tset', t.k)}>${esc(t.title)}</button>`).join('') || '<p class="stu-mu">Bu fanda mavzular hali yoʻq.</p>'}</div>`); }
 const D = { zanjir: () => sg('zanjir', 'Viktorina', 10, { k: 'quiz' }), sorov: () => sg('sorov', 'Chiqish chiptasi', 3), nazorat: () => sg('nazorat', 'Nazorat testi', 10), kazus: () => sg('kazus', 'Kazus muhokamasi', 12), metod: () => sg('metod', 'Metodika', 15),
-  video: () => sg('video', 'Video', 15), notes: () => sg('notes', 'Qoidalar', 10), uy: () => sg('uy', 'Uyga vazifa', 10), sem: () => sg('sem', 'Klassik seminar', 1) };
+  video: () => sg('video', 'Video', 15), notes: () => sg('notes', 'Qoidalar', 10), uy: () => sg('uy', 'Uyga vazifa', 10), sem: () => sg('sem', 'Klassik seminar', 1),
+  taqdim: () => sg('taqdim', 'Taqdimot', 10, { sl: [] }), ochiq: () => sg('ochiq', 'Ochiq javob', 5, { q: '' }), ovoz: () => sg('ovoz', 'Soʻrovnoma', 3, { q: '', o: ['Ayblov', 'Himoya'] }),
+  bulut: () => sg('bulut', 'Soʻz buluti', 3, { q: '' }), belgi: () => sg('belgi', 'Matndan belgilash', 5, { q: '', txt: '', ok: [] }), jadval: () => sg('jadval', 'Jadval', 5, { q: '', cats: ['Ha', 'Yoʻq'], it: [] }) };
 function mAdd() { M(`<h3>Bosqich</h3><div class="stu-kg">${[['zanjir', 'Oʻyin', '20 mexanika'], ['sorov', 'Soʻrov', 'Isitish yoki chiqish chiptasi'], ['nazorat', 'Nazorat', '10 savol, baholanadi'], ['kazus', 'Kazus', 'Oʻzingizniki yoki DOYSE'], ['metod', 'Metodika', 'Qadamlar va taymer'],
-  ['video', 'Video', 'Mavzu videosi yoki YouTube'], ['notes', 'Notes', 'Mavzu qoidalari'], ['uy', 'Vazifa', 'Qatnashganlarga'], ['sem', 'Klassik seminar', '100 ballik baho']].map(([t, h, p]) => `<button class="stu-card stu-hv" ${act('addt', t)}><span class="stu-ki" style="color:var(--stu-${t})">${I(IC[t], 30)}</span><b>${h}</b><small>${p}</small></button>`).join('')}</div>`); }
-function mStage(l, i) { const s = l.sg[i]; if (s.t === 'sem' || s.t === 'nazorat') return;
+  ['video', 'Video', 'Mavzu videosi yoki YouTube'], ['notes', 'Notes', 'Mavzu qoidalari'], ['uy', 'Vazifa', 'Qatnashganlarga'], ['sem', 'Klassik seminar', '100 ballik baho'],
+  ['taqdim', 'Taqdimot', 'Slaydlar, PDF, tekshiruv savoli'], ['ochiq', 'Ochiq javob', 'Dalil kartochkalari, muhr'], ['ovoz', 'Soʻrovnoma', 'Tarozi pallalari'], ['bulut', 'Soʻz buluti', 'Devordagi yozuvlar'],
+  ['belgi', 'Matndan belgilash', 'Kazus yoki moddada gap tanlash'], ['jadval', 'Jadval', 'Bandlarni ustunlarga ajratish']].map(([t, h, p]) => `<button class="stu-card stu-hv" ${act('addt', t)}><span class="stu-ki" style="color:var(--stu-${t})">${I(IC[t], 30)}</span><b>${h}</b><small>${p}</small></button>`).join('')}</div>`); }
+function mStage(l, i) { const s = l.sg[i]; if (s.t === 'sem' || s.t === 'nazorat') return; if (ANS.includes(s.t)) return window.TQ.edit(l, i);
   if (s.t === 'zanjir') return M(`<h3>Oʻyin</h3><div class="stu-kg">${kinds().filter(t => !l.set || kindOk(l.set, t[0])).map(t => `<button class="stu-card stu-hv" ${act('kind', `${i}|${t[0]}`)}><span class="stu-ki">${t[1]}</span><b>${esc(t[2])}</b><small>${esc(t[3])}</small></button>`).join('')}</div>`);
   if (s.t === 'metod') { mkLoad(); return M(`<h3>Metodika</h3><div class="stu-kg">${(MK?.metod || []).map(m => `<button class="stu-card stu-hv" ${act('metod', `${i}|${m.id}`)}><b>${esc(m.nom)}</b><small>${esc(m.vaqt || '')}</small></button>`).join('') || '<p class="stu-mu">Yuklanmoqda…</p>'}</div>`); }
   const nm = `<label>Nomi<input name="name" maxlength="60" value="${esc(s.name)}" required></label>`;
@@ -229,14 +235,14 @@ const mMsg = c => { QK = { c }; M(`<h3>Xabar · ${esc(clsOf(c)?.nom || '')}</h3>
 
 /* ----- DOSKA (dars paytida): bosqichlar ketma-ket; o'yin va so'rovlar — zanjir xonasi, nazorat — savol-javob xonasi ----- */
 const grp = (l, i) => { let j = i; while (j < l.sg.length && QA.includes(l.sg[j].t)) j++; return j; };
-const liveSet = () => api({ a: 'web.dars.live', token: SES, id: EF.id, i: EF.i, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0 }).then(r => { if (r.ok) DR.live = r.live; return r; });
+const liveSet = () => api({ a: 'web.dars.live', token: SES, id: EF.id, i: EF.i, j: EF.j || 0, code: EF.code || '', codes: EF.codes, v: EF.v, t0: EF.t0 }).then(r => { if (r.ok) DR.live = r.live; return r; });
 // xona: eski dvigatel; doska #/live/<kod>, yopilganda darsga qaytadi (STU_BACK: zanjir.js va ustoz.js)
 function openRoom(o) { return api({ a: 'web.live.new', token: SES, teams: 0, ...o }).then(r => { if (!r.ok) { toast(ERR[r.err] || 'Xona ochilmadi.'); return null; }
   window.STU_BACK = `#/ustoz/efir/${EF.id}`; sset(`lh_${r.code}`, '1'); LVG = {}; LV = { code: r.code, host: 1 }; EF.code = r.code; EF.codes = [...EF.codes, r.code]; return liveSet().then(() => { location.hash = `#/live/${r.code}`; }); }); }
 function efStart(auto) { const l = cur(); if (!l) return; if (!l.sg.length) return toast('Tasma boʻsh.');
   clearTimeout(SVT); save(l).then(x => { if (!x) return; const k = DR.live?.id === l.id ? DR.live : null;
     EF = { id: l.id, i: k?.i || 0, code: k?.code || '', codes: k?.codes || [], v: k?.v || [0, 0], t0: k?.t0 || Date.now() }; liveSet(); location.hash = `#/ustoz/efir/${l.id}`; if (auto) ACT.efroom(); }); }
-function efGo(i) { const l = lesOf(EF.id); EF.i = Math.max(0, Math.min(l.sg.length - 1, i)); EF.code = ''; EF.v = [0, 0]; EF.sv = null; EF.t0 = Date.now(); EF.run = 0; EF.rv = 0; liveSet(); route(); }
+function efGo(i) { const l = lesOf(EF.id); EF.i = Math.max(0, Math.min(l.sg.length - 1, i)); EF.j = 0; EF.code = ''; EF.v = [0, 0]; EF.sv = null; EF.t0 = Date.now(); EF.run = 0; EF.rv = 0; liveSet(); route(); }
 // xonadan qaytilganda: xona tugagan bo'lsa keyingi bosqich (xona natijasi yakunda serverda yig'iladi)
 function efCheck() { if (!EF?.code || EF.chk) return; EF.chk = 1; api({ a: 'live.state', code: EF.code, host: 1, token: SES }).then(r => { EF.chk = 0; if (!r.ok || r.ph !== 'end') return;
   const l = lesOf(EF.id), j = EF.code && QA.includes(l.sg[EF.i].t) ? grp(l, EF.i) : EF.i + 1; EF.code = ''; if (j >= l.sg.length) efEnd(); else efGo(j); }); }
@@ -265,19 +271,19 @@ const EB = {
 };
 EB.sorov = EB.zanjir;
 function efir(id) { const l = lesOf(id);
-  if (l && (!EF || EF.id !== id) && DR.live?.id === id) { const k = DR.live; EF = { id, i: k.i, code: k.code, codes: k.codes || [], v: k.v, t0: k.t0 }; }   // sahifa yangilangan — o'sha bosqichdan
+  if (l && (!EF || EF.id !== id) && DR.live?.id === id) { const k = DR.live; EF = { id, i: k.i, j: k.j || 0, code: k.code, codes: k.codes || [], v: k.v, t0: k.t0 }; }   // sahifa yangilangan — o'sha bosqichdan
   if (!l || !EF || EF.id !== id) { setTimeout(() => { location.hash = '#/ustoz'; }, 0); return ''; }
   window.STU_BACK = ''; efCheck(); const s = l.sg[EF.i], last = EF.i >= l.sg.length - 1, timed = ['kazus', 'metod', 'notes'].includes(s.t);
   return `<div class="stu stu-ef"><header><div><small>${EF.i + 1} / ${l.sg.length}${(l.tags || []).length ? ` · ${l.tags.map(esc).join(', ')}` : ''}</small><h1>${esc(l.nm)}</h1></div><span class="stu-sp"></span>${timed ? `<span class="stu-clock" id="stu-clk">${clock(s, EF.t0, EF.run)}</span>${B('wh sm', act('timer'), EF.run ? 'Pauza' : 'Taymer')}` : ''}${B('wh sm', act('fs'), 'Toʻliq ekran')}${last ? '' : B('wh sm', act('efend'), 'Yakunlash')}<a class="stu-b stu-wh stu-sm" href="#/ustoz">Chiqish</a></header>
 <nav class="stu-rail">${l.sg.map((x, i) => `<button class="${i === EF.i ? 'stu-on' : i < EF.i ? 'stu-done' : ''}" style="--c:var(--stu-${x.t})" ${act('efgo', i)}>${I(IC[x.t], 16)}<span>${esc(x.name)}</span></button>`).join('')}</nav>
-<main>${EB[s.t](l, s)}</main><footer>${B('wh', act('efgo', EF.i - 1), '‹ Oldingi')}<span class="stu-sp"></span>${last ? (s.t === 'uy' ? '' : B('lg gr', act('efend'), 'Yakunlash')) : B('lg', act('efgo', EF.i + 1), 'Keyingi ›')}</footer></div>`;
+<main>${(EB[s.t] || window.TQ.board)(l, s)}</main><footer>${B('wh', act('efgo', EF.i - 1), '‹ Oldingi')}<span class="stu-sp"></span>${last ? (s.t === 'uy' ? '' : B('lg gr', act('efend'), 'Yakunlash')) : B('lg', act('efgo', EF.i + 1), 'Keyingi ›')}</footer></div>`;
 }
 function efVotes(l) {
   const i = EF.i; api({ a: 'web.dars.votes', token: SES, id: l.id, i }).then(r => { if (!r.ok || !EF || EF.i !== i) return; const sv = r.v || [0, 0]; if (String(sv) !== String(EF.sv || [0, 0])) { EF.sv = sv; route(); } });
 }
 function tick() { if (!on(/^#\/ustoz\/efir/)) { clearInterval(TKT); TKT = 0; return; }
   const c = document.getElementById('stu-clk'), l = EF && lesOf(EF.id); if (c && l) c.textContent = clock(l.sg[EF.i], EF.t0, EF.run);
-  if (!(++tick.n % 4)) efCheck(); if (!(tick.n % 2) && l?.sg[EF.i]?.t === 'kazus') efVotes(l); }
+  if (!(++tick.n % 4)) efCheck(); if (!(tick.n % 2) && l?.sg[EF.i]?.t === 'kazus') efVotes(l); if (!(tick.n % 2) && l) window.TQ.poll(l, EF); }
 tick.n = 0;
 
 /* ----- amallar ----- */
@@ -292,7 +298,7 @@ const ACT = {
   air: () => efStart(), addm: () => mAdd(),
   aigo: () => { const l = cur(), goal = document.getElementById('stu-aiq')?.value.trim() || ''; if (!l) return; if (goal.length < 10) return toast(ERR.goal); toast('AI ssenariy tuzmoqda…');
     api({ a: 'web.dars.ai', token: SES, goal, title: setN(l.set) }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'AI javob bermadi.'); if (DR.ai) DR.ai.used = r.used; ed(x => { x.sg = fit(x.set, r.sg.length ? r.sg : TPL.toliq()); }); }); },
-  addt: v => { const l = cur(), i = l.sg.length; closeAll(); ed(x => x.sg.push(D[v]())); if (['zanjir', 'kazus', 'metod', 'video'].includes(v)) mStage(l, i); },
+  addt: v => { const l = cur(), i = l.sg.length; closeAll(); ed(x => x.sg.push(D[v]())); if (['zanjir', 'kazus', 'metod', 'video', ...ANS].includes(v)) mStage(l, i); },
   addlib: v => { const [t, k, name, n] = v.split('|'), l = cur(); if (!l) return toast('Avval dars tuzing.'); ed(x => { const i = x.sg.findIndex(y => y.t === 'uy'); x.sg.splice(i < 0 ? x.sg.length : i, 0, sg(t, name.slice(0, 60), +n, t === 'zanjir' ? { k } : k ? { ref: k } : {})); }); toast(`«${l.nm}» tasmasiga qoʻshildi`); },
   tplset: v => { if (!cur()) return; closeAll(); ed(l => { l.sg = fit(l.set, TPL[v]()); }); },
   sgedit: v => mStage(cur(), +v),
@@ -364,6 +370,9 @@ V.ustoz = a => { const k = a?.[1];
 // tor ekranda sarlavhadagi rol tanlagich faqat faol rolni ko'rsatadi (studiya.css); faol rol bosilsa — qolganlari ochiladi
 document.addEventListener('click', e => { const a = e.target.closest('header.tb .nv4 .rb4.cur4'); if (!a || innerWidth > 520) return; const n = a.closest('.nv4'); if (n.classList.contains('stu-open')) return; e.preventDefault(); n.classList.add('stu-open'); }, true);
 document.addEventListener('click', e => { if (e.target.closest('[data-logout]')) { DR = null; RUNS = null; RM = {}; EF = null; SELL = null; } }, true);
+// 15.11: taqdimot va javob turlari (taqdim.js) — studiya holatiga ko'prik; pult — javob bosqichi uchun telefonlar ulanadigan bo'sh xona (o'yin boshlanmaydi)
+window.STU15 = { IC, EF: () => EF, lesOf, cur, ed, M, liveSet, route: () => route(),
+  pult: l => api({ a: 'web.live.new', token: SES, teams: 0, sets: [l.set], chain: [{ k: 'quiz', n: 1 }] }).then(r => { if (!r.ok) return toast(ERR[r.err] || 'Kod ochilmadi.'); EF.code = r.code; EF.codes = [...EF.codes, r.code]; liveSet(); route(); }) };
 // 14.11 (8-poll): namuna rejimi (ustozk.js) — ustoz bo'lmaganga studiya namuna ma'lumot bilan chiziladi; holat shu blok ichida, shuning uchun ko'prik
 // cls / room / reroom — telefonsiz dars (tlf.js): guruhlar, guruh ro'yxati, davomatdan keyin jurnalni yangilash
 window.STU14 = { cls: clsAll, room: id => (RM[id]?.rows ? Promise.resolve(RM[id]) : api({ a: 'web.dars.room', token: SES, c: id }).then(r => (r.ok ? (RM[id] = r.room) : null))), reroom: id => { delete RM[id]; if (on(/^#\/ustoz\/xona/)) rmLoad(id, 1); },

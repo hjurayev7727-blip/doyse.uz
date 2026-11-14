@@ -2,7 +2,7 @@
 // Bu fayl — sof mantiq (bazasiz). Saqlash va amallar — sayt3.mjs (live.hit, live.fin, web.live.next).
 // O'yin mijozda o'ynaladi (oyin3core.js mexanikalari), server faqat hisobni yuritadi.
 // shortcut: to'g'ri/xato belgisi mijozdan keladi (18 mexanikaning javobini server tekshira olmaydi) — baho jiddiy nazoratga ishlatilsa, savol-javob xonasi (live.ans) kerak.
-export const ZK = ['quiz', 'juft', 'xot', 'tas', 'ana', 'mill', 'mole', 'bal', 'plane', 'maze', 'hang', 'ord', 'norma', 'gold', 'race', 'byuro', 'tower', 'fish', 'court', 'surv'];
+export const ZK = ['quiz', 'juft', 'xot', 'tas', 'ana', 'mill', 'mole', 'bal', 'plane', 'maze', 'hang', 'ord', 'norma', 'gold', 'race', 'byuro', 'tower', 'fish', 'court', 'surv', 'yol', 'dalil', 'kodeks'];   // 15.11: +3 (oyin4g_e.js)
 export const GAP = 60e3, HIT_MAX = 90, AWAY = 120e3;   // oraliq reyting; bir bosqichda qabul qilinadigan javoblar chegarasi; shuncha jim turgan o'yinchi kutilmaydi
 const PUK = ['ff', 'x2', 'sc'];   // 50/50, ikki karra, ikkinchi imkon
 

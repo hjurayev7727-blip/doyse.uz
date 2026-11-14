@@ -34,7 +34,9 @@ import { PUBLIC_KAZUS } from './kazus.mjs';
 import { PUBLIC_ONBOARD } from './onboard.mjs';
 import { PUBLIC_ARIZA } from './ariza.mjs';
 import { PUBLIC_SINF, ADMIN_SINF } from './sinf.mjs';
-import { PUBLIC_DARS } from './dars.mjs';   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
+import { PUBLIC_DARS } from './dars.mjs';
+import { PUBLIC_TAQDIM, tqUp, tqGet } from './taqdim.mjs';   // 15.11: interaktiv taqdimot va yangi javob turlari
+import { PUBLIC_YENGIL } from './yengil.mjs';   // 15.11: yengilliklar va video savollar   // 14.11 24-poll: Ustoz studiyasi — dars ssenariylari
 import { PUBLIC_DOSYE } from './dosye.mjs';   // 14.11: Talaba «Dosye stoli» — ustoz darsi talaba tomonidan
 import { PUBLIC_AKKURS } from './akkurs.mjs';
 import { PUBLIC_AKPROG, ADMIN_AKPROG } from './akprog.mjs';   // 12.11 (qaror 26): kurs progressi, yakuniy test, sertifikat, so'rovlar
@@ -84,7 +86,7 @@ export { RoomHub } from './hub.mjs';
 export { TgOutbox } from './outbox.mjs';
 export { QuizTimer } from './series.mjs';
 
-const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_DOSYE, ...PUBLIC_G31, ...PUBLIC_A31, ...PUBLIC_AUTH, ...PUBLIC_GROUP, ...PUBLIC_ROOM, ...PUBLIC_NAMES, ...PUBLIC_TG, ...PUBLIC_PREMIUM, ...PUBLIC_HUB, ...PUBLIC_LEARN, ...PUBLIC_RETAIN, ...PUBLIC_MODES, ...PUBLIC_NP, ...PUBLIC_QVZ, ...PUBLIC_DHN, ...PUBLIC_FAN, ...PUBLIC_SHARE, ...PUBLIC_GAMES, ...PUBLIC_DOSKA, ...PUBLIC_SHTAB21, ...PUBLIC_V33, ...PUBLIC_S33, ...PUBLIC_OD, ...PUBLIC_SAYT, ...PUBLIC_SAYT3, ...PUBLIC_GOOGLE, ...PUBLIC_SAYT4, ...PUBLIC_OYIN3, ...PUBLIC_KAZUS, ...PUBLIC_ONBOARD, ...PUBLIC_AKKURS, ...PUBLIC_USTPUL, ...PUBLIC_VIDEO };
+const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_TAQDIM, ...PUBLIC_YENGIL, ...PUBLIC_DOSYE, ...PUBLIC_G31, ...PUBLIC_A31, ...PUBLIC_AUTH, ...PUBLIC_GROUP, ...PUBLIC_ROOM, ...PUBLIC_NAMES, ...PUBLIC_TG, ...PUBLIC_PREMIUM, ...PUBLIC_HUB, ...PUBLIC_LEARN, ...PUBLIC_RETAIN, ...PUBLIC_MODES, ...PUBLIC_NP, ...PUBLIC_QVZ, ...PUBLIC_DHN, ...PUBLIC_FAN, ...PUBLIC_SHARE, ...PUBLIC_GAMES, ...PUBLIC_DOSKA, ...PUBLIC_SHTAB21, ...PUBLIC_V33, ...PUBLIC_S33, ...PUBLIC_OD, ...PUBLIC_SAYT, ...PUBLIC_SAYT3, ...PUBLIC_GOOGLE, ...PUBLIC_SAYT4, ...PUBLIC_OYIN3, ...PUBLIC_KAZUS, ...PUBLIC_ONBOARD, ...PUBLIC_AKKURS, ...PUBLIC_USTPUL, ...PUBLIC_VIDEO };
 const ADMIN = { ...ADMIN_SINF, ...ADMIN_QVZ, ...ADMIN_G31, ...ADMIN_A31, ...ADMIN_AUTH, ...ADMIN_GROUP, ...ADMIN_ROOM, ...ADMIN_OPS, ...ADMIN_RESULTS, ...ADMIN_NAMES, ...ADMIN_TG, ...ADMIN_PREMIUM, ...ADMIN_GROW, ...ADMIN_LEADS, ...ADMIN_ROSTER, ...ADMIN_ACTIVITY, ...ADMIN_LEARN, ...ADMIN_TEACHER, ...ADMIN_RETAIN, ...ADMIN_FIXV3, ...ADMIN_HAM, ...ADMIN_DHNGP, ...ADMIN_SHTAB21, ...ADMIN_PANEL, ...ADMIN_DHN, ...ADMIN_DOSKA, ...ADMIN_FAN, ...ADMIN_S33, ...ADMIN_SAYT3, ...ADMIN_SAYT4 };
 Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB); Object.assign(ADMIN, ADMIN_AKPROG);
 const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev', 'https://admin.doyse.uz', 'https://mini.doyse.uz'];   // 14.11: admin (Access qulfi ostida), Mini App
@@ -170,6 +172,8 @@ const app = {
     if (req.method === 'GET' && u.pathname.startsWith('/api/img/')) return (await shareImg(S, u.pathname)) || new Response('nf', { status: 404 });
     if (req.method === 'GET' && u.searchParams.get('action') === 'oyinlar') return new Response(JSON.stringify({ ok: 1, list: oyinList() }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Content-Type-Options': 'nosniff' } });   // sayt platformasi: katalog (bank xotirada, D1 yo'q)
     if (req.method === 'GET' && u.searchParams.get('action') === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return reply(req, g || { err: 'id' }, g ? 200 : 404); }   // har chaqiruvda tasodifiy to'plam
+    if (req.method === 'POST' && u.pathname === '/api/tq/up') return tqUp(req, env, S);   // 15.11: taqdimot PDF/rasm yuklash (R2)
+    if (req.method === 'GET' && u.pathname.startsWith('/api/tq/')) return tqGet(req, env, u.pathname.slice(8));
     if (req.method === 'GET' && u.pathname.startsWith('/api/ugm/')) return (await ugImg(S, u.pathname.slice(9))) || new Response('nf', { status: 404 });   // o'yin rasmi
     for (const [act, fn, age] of [['jonli', jonli, 60], ['video', videos, 60], ['hamjamiyat', hamjamiyat, 60], ['akst', akStats, 300]]) if (req.method === 'GET' && u.searchParams.get('action') === act) {   // 3-bosqich: lenta/hisoblagichlar, mavzu videolari — edge keshi
       const key = new Request(u.origin + '/api?action=' + act), hit = await caches.default.match(key);

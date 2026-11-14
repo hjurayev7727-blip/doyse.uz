@@ -25,7 +25,10 @@ const G = [
   ['tower', '#2E9E4F', 'field', '<path d="M5 21V9H3V4h3v2h3V4h6v2h3V4h3v5h-2v12zM10 21v-5a2 2 0 0 1 4 0v5"/>'],
   ['fish', '#0E8FB8', 'sea', '<path d="M3 12s4-6 10-6 8 6 8 6-2 6-8 6-10-6-10-6zM3 7v10M16 11h.01"/>'],
   ['court', '#B4231B', 'std', '<path d="M12 4v16M6 20h12M5 8h14M5 8l-3 6a3 3 0 0 0 6 0zM19 8l-3 6a3 3 0 0 0 6 0z"/>'],
-  ['surv', '#374151', 'night', '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>']
+  ['surv', '#374151', 'night', '<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>'],
+  ['yol', '#B9773A', 'town', '<path d="M5 21L9 3M19 21L15 3M12 5v2M12 10v3M12 16v3"/>'],   // 15.11 (12-poll 2–4): oyin4g_e.js
+  ['dalil', '#5B6B8C', 'desk', '<circle cx="10" cy="10" r="6"/><path d="M14.5 14.5L21 21"/>'],
+  ['kodeks', '#C2410C', 'sky', '<path d="M4 21h16M5 17h14v4H5zM6 13h12v4H6zM7 9h10v4H7zM12 3v6"/>']
 ];
 const ic = {}, col = {}, world = {};
 for (const [k, c, w, p] of G) { ic[k] = I(p); col[k] = c; world[k] = w; }

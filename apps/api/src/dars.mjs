@@ -15,7 +15,8 @@ import { ZK, hard } from './zanjir.mjs';
 
 export const MAX = 120, SG_MAX = 20, DAY = 864e5, RUNS = 80;
 // bosqich turlari: n — o'yin, so'rov va nazoratda savol soni; kazus, metodika, video va notesda daqiqa
-export const TUR = { zanjir: [1, 30], sorov: [1, 10], nazorat: [10, 10], kazus: [3, 40], metod: [3, 60], video: [1, 60], notes: [3, 40], uy: [1, 30], sem: [1, 1] };
+export const TUR = { zanjir: [1, 30], sorov: [1, 10], nazorat: [10, 10], kazus: [3, 40], metod: [3, 60], video: [1, 60], notes: [3, 40], uy: [1, 30], sem: [1, 1],
+  taqdim: [3, 60], ochiq: [1, 20], ovoz: [1, 10], bulut: [1, 10], belgi: [1, 15], jadval: [1, 15] };   // 15.11: taqdimot va yangi javob turlari — n daqiqa
 const str = (v, n) => Array.from(String(v ?? ''), c => (c < ' ' && c !== '\n' ? ' ' : c)).join('').trim().slice(0, n);
 const SET_RE = /^[a-z0-9]{1,12}-[a-z0-9]{1,12}$/, CLS_RE = /^(g:[A-Za-z0-9_-]{1,16}|c:[a-z0-9]{8})$/, ID_RE = /^[a-z0-9]{8}$/, ABC = 'abcdefghijkmnpqrstuvwxyz23456789';
 
@@ -27,8 +28,29 @@ export function cleanSg(L) {
     if (t === 'kazus' && x.txt) o.txt = str(x.txt, 1500);
     if ((t === 'metod' || t === 'kazus') && x.ref) o.ref = str(x.ref, 24).replace(/[^\w-]/g, '');   // metodika yoki DOYSE kazusi
     if (t === 'video' && /^[A-Za-z0-9_-]{11}$/.test(String(x.yt || ''))) o.yt = String(x.yt);
+    if (ANS_T.includes(t)) Object.assign(o, cleanAnsSg(t, x));
     return o;
   }).filter(Boolean);
+}
+// 15.11: taqdimot (slaydlar: t — matn/rasm, q — tekshiruv savoli, p — PDF) va javob turlari; javob kalitlari (c, ok, it[].c) talabaga ko'rsatilmaydi (dosye stageView)
+export const ANS_T = ['taqdim', 'ochiq', 'ovoz', 'bulut', 'belgi', 'jadval'], FILE_RE = /^\d{1,15}\/[a-z0-9]{12}\.(pdf|png|jpg|webp)$/, SL_MAX = 30;
+const opts = (L, a, b, n) => { const o = (Array.isArray(L) ? L : []).map(v => str(v, n)).filter(Boolean).slice(0, b); return o.length >= a ? o : []; };   // a tadan kam bo'lsa — bo'sh
+const idx = (v, n) => { const k = Math.round(Number(v)); return Number.isInteger(k) && k >= 0 && k < n ? k : 0; };
+export const sents = t => String(t || '').split(/(?<=[.!?;])\s+/).map(x => x.trim()).filter(Boolean).slice(0, 30);   // matndan belgilash: gaplar
+function cleanSl(x) {
+  const k = x?.k;
+  if (k === 'q') { const o = opts(x.o, 2, 4, 80); return o.length ? { k, q: str(x.q, 300) || 'Savol', o, c: idx(x.c, o.length) } : null; }
+  if (k === 'p') return FILE_RE.test(String(x.f || '')) && String(x.f).endsWith('.pdf') ? { k, f: String(x.f), h: str(x.h, 80) } : null;
+  const o = { k: 't', h: str(x?.h, 120), txt: str(x?.txt, 900) }; if (FILE_RE.test(String(x?.img || '')) && !String(x.img).endsWith('.pdf')) o.img = String(x.img);
+  return o.h || o.txt || o.img ? o : null;
+}
+export function cleanAnsSg(t, x) {
+  if (t === 'taqdim') return { sl: (Array.isArray(x.sl) ? x.sl : []).slice(0, SL_MAX).map(cleanSl).filter(Boolean) };
+  const q = str(x.q, 300);
+  if (t === 'ovoz') { const o = opts(x.o, 2, 6, 80); return { q, o: o.length ? o : ['Ha', 'Yoʻq'] }; }
+  if (t === 'belgi') { const txt = str(x.txt, 1200), n = sents(txt).length; return { q, txt, ok: [...new Set((Array.isArray(x.ok) ? x.ok : []).map(Number).filter(v => Number.isInteger(v) && v >= 0 && v < n))].slice(0, 20) }; }
+  if (t === 'jadval') { const cats = opts(x.cats, 2, 4, 40), C = cats.length ? cats : ['Ha', 'Yoʻq']; return { q, cats: C, it: (Array.isArray(x.it) ? x.it : []).slice(0, 12).map(y => ({ x: str(y?.x, 80), c: idx(y?.c, C.length) })).filter(y => y.x) }; }
+  return { q };   // ochiq, bulut
 }
 // daqiqa: savol-javob bosqichi — savoliga ~0,8 daq; klassik seminar — 80 daq; vazifa darsdan tashqari
 export const minOf = s => ['zanjir', 'sorov', 'nazorat'].includes(s.t) ? Math.ceil(s.n * 0.8) : s.t === 'uy' ? 0 : s.t === 'sem' ? 80 : s.n;
@@ -118,7 +140,7 @@ export const PUBLIC_DARS = {
       return { ok: 1, run };
     }
     const v = Array.isArray(b.v) ? b.v.slice(0, 2).map(x => Math.max(0, Math.min(999, Number(x) | 0))) : [0, 0];
-    const live = { id: les.id, i: Math.max(0, Math.min(les.sg.length - 1, Number(b.i) | 0)), code: String(b.code || '').replace(/\D/g, '').slice(0, 6), codes, v, t0: Number(b.t0) || now(), ts: now() };
+    const live = { id: les.id, i: Math.max(0, Math.min(les.sg.length - 1, Number(b.i) | 0)), j: Math.max(0, Math.min(SL_MAX - 1, Number(b.j) | 0)), code: String(b.code || '').replace(/\D/g, '').slice(0, 6), codes, v, t0: Number(b.t0) || now(), ts: now() };
     await S.set(k, live); return { ok: 1, live };
   },
   // natijalar: o'tkazilgan darslar (yangi birinchi); id bilan — bitta yozuv va uning vazifalari (kim bajardi)

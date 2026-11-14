@@ -1,0 +1,13 @@
+/* 15.11.2026: YENGILLIKLAR (yengil.js) — yirik shrift, ovoz tugmasi, Profil kartasi */
+html.yng-big body{zoom:1.14}
+.yng-say{display:inline-grid;place-items:center;vertical-align:middle;margin-left:10px;width:38px;height:38px;border-radius:12px;border:3px solid #0B1B3A;background:#F5B400;color:#0B1B3A;box-shadow:0 3px 0 #0B1B3A;cursor:pointer;flex:none}
+.yng-say:active{transform:translateY(3px);box-shadow:none}
+.yng-card{max-width:760px;margin:22px auto 40px;padding:20px;border:3px solid var(--c-text,#0B1B3A);border-radius:24px;box-shadow:0 6px 0 var(--c-text,#0B1B3A);background:var(--c-surface,#fff);color:var(--c-text,#0B1B3A);display:flex;flex-direction:column;gap:10px}
+.yng-hd{display:flex;align-items:center;gap:14px}.yng-hd h2{margin:0;font-size:22px;font-weight:900}.yng-hd p{margin:2px 0 0;color:var(--c-muted,#4A5468);font-size:14px}
+.yng-row{display:flex;align-items:center;gap:14px;text-align:left;width:100%;background:none;border:2px solid var(--c-line,rgba(11,27,58,.12));border-radius:16px;padding:12px 14px;color:inherit;font:inherit;cursor:pointer}
+.yng-row b{display:block;font-weight:800}.yng-row small{color:var(--c-muted,#4A5468);font-size:13px}.yng-row span{flex:1}
+.yng-sw{flex:none;width:48px;height:28px;border-radius:999px;background:var(--c-surface-3,#E7E1D4);position:relative;transition:background .2s}
+.yng-sw::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.yng-row[aria-pressed=true]{border-color:#F5B400}.yng-row[aria-pressed=true] .yng-sw{background:#F5B400}.yng-row[aria-pressed=true] .yng-sw::after{transform:translateX(20px)}
+.yng-k{margin:0;padding:10px 12px;border-radius:12px;background:rgba(245,180,0,.16);font-weight:700}
+@media (prefers-reduced-motion:reduce){.yng-sw,.yng-sw::after{transition:none}}

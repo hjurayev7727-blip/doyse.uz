@@ -5,6 +5,7 @@ import { cleanChain, teamsOf, total, zfresh, sync, zhit, zpu, stageDone, advance
 assert.deepEqual(cleanChain([{ k: 'quiz', n: 7 }, { k: 'yoq', n: 3 }, { k: 'bal' }, { k: 'fish', n: 99 }, { k: 'juft', n: 0 }]), [{ k: 'quiz', n: 7 }, { k: 'bal', n: 5 }, { k: 'fish', n: 30 }, { k: 'juft', n: 5 }]);
 assert.equal(cleanChain(Array.from({ length: 60 }, () => ({ k: 'quiz', n: 1 }))).length, 40, 'zanjir uzunligi cheklangan (suiiste’moldan)');
 assert.deepEqual(cleanChain('x'), []);
+assert.deepEqual(cleanChain([{ k: 'yol', n: 8 }, { k: 'dalil', n: 6 }, { k: 'kodeks', n: 8 }]).map(x => x.k), ['yol', 'dalil', 'kodeks'], '15.11: yangi o‘yinlar jonli zanjirda qabul qilinadi');
 assert.deepEqual([teamsOf(2), teamsOf(4), teamsOf(3), teamsOf()], [2, 4, 0, 0]);
 assert.equal(total({ chain: [{ n: 3 }, { n: 4 }] }), 7);
 

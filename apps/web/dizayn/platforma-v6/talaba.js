@@ -17,9 +17,9 @@ const IC = { play: '<path d="M7 4l13 8-13 8z" fill="currentColor"/>', back: '<pa
   rep: '<path d="M4 12a8 8 0 0 1 14-5l2-2v6h-6l2-2a5 5 0 1 0 1 6"/>', blits: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>', brain: '<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 6 1V5a3 3 0 0 0-3-1zM15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-6 1"/>',
   duel: '<path d="M5 3l7 7M19 3l-7 7M7 14l-3 3 3 3 3-3M17 14l3 3-3 3-3-3"/>', all: '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
   hand: '<path d="M8 12V5a1.5 1.5 0 0 1 3 0v6V3.5a1.5 1.5 0 0 1 3 0V11V5a1.5 1.5 0 0 1 3 0v9c0 4-2.5 7-6.5 7S5 18 4 15l-1-3a1.5 1.5 0 0 1 3-1z"/>' };
-const ic = (k, s) => svg(IC[k] || IC.zanjir, s);
+const ic = (k, s) => svg(IC[k] || window.TQ?.IC[k] || IC.zanjir, s);
 const GN = { quiz: 'Viktorina', tasnif: 'Tasnif', xotira: 'Xotira' };   // 14.11: kartada xom «quiz» chiqardi — O'yinlar oynasidagi nomlar
-const T = { tanish: 'Tanishish', zanjir: 'Oʻyin', nazorat: 'Nazorat', sorov: 'Soʻrov', kazus: 'Kazus', metod: 'Metodika', video: 'Video', notes: 'Notes', uy: 'Uyga vazifa', sem: 'Seminar' };
+const T = { tanish: 'Tanishish', zanjir: 'Oʻyin', nazorat: 'Nazorat', sorov: 'Soʻrov', kazus: 'Kazus', metod: 'Metodika', video: 'Video', notes: 'Notes', uy: 'Uyga vazifa', sem: 'Seminar', taqdim: 'Taqdimot', ochiq: 'Ochiq javob', ovoz: 'Soʻrovnoma', bulut: 'Soʻz buluti', belgi: 'Belgilash', jadval: 'Jadval' };
 const RK = ['Bronza', 'Kumush', 'Oltin', 'Olmos'];
 let DY = null, SEEN = null, XUL = {}, EFT = 0, EFS = null;
 const rkI = () => Math.max(0, Math.min(3, RANKS.indexOf(rankOf(ME.xp || 0))));
@@ -189,6 +189,7 @@ const efBox = () => document.getElementById('dsy-ef') || Object.assign(document.
 function efDraw(s, L) {
   const box = efBox(), g = s.sg, team = (parseInt(String(L.pid || '0').slice(-3), 36) || 0) % 2;
   if (!g || GAME.includes(g.t)) { box.hidden = true; return; }
+  const tq = window.TQ?.T[g.t] ? window.TQ.phone(s, L) : undefined; if (tq === null && !box.hidden) return;   // 15.11: javob turlari (taqdim.js); null — o'zgarmagan
   box.hidden = false; box.style.setProperty('--c', `var(--dsy-${g.t})`);
   const head = `<div class="dsy-phb">${ic(g.t, 17)} ${esc(g.name)}<b>${s.i + 1} / ${s.n}</b></div>`;
   let c;
@@ -196,6 +197,7 @@ function efDraw(s, L) {
     c = `<div class="dsy-sc" style="--tilt:${tilt}deg">${A.prop?.scales ? A.prop.scales() : ic('kazus', 120)}</div>${g.txt ? `<div class="dsy-txt">${esc(g.txt)}</div>` : ''}<h2>Qaysi tomon haq?</h2>
      ${s.voted || EFS?.voted ? `<div class="dsy-tal">${['Ayblov', 'Himoya'].map((o, k) => `<div><span>${o}</span><i><u style="--c:var(--dsy-${k ? 'metod' : 'kazus'});width:${Math.round(v[k] / Math.max(1, v[0] + v[1]) * 100)}%"></u></i><b>${v[k]}</b></div>`).join('')}</div><p class="dsy-mu">Ovozingiz doskaga tushdi. Asosni ogʻzaki aytishga tayyorlaning.</p>`
       : `<div class="dsy-vt">${['Ayblov', 'Himoya'].map((o, k) => `<button data-dsy="vote" data-v="${k}">${o}</button>`).join('')}</div>`}`; }
+  else if (tq) c = tq;
   else if (g.t === 'metod') c = `<span class="dsy-tmr">${esc(g.name)}</span><div class="dsy-role"><span class="dsy-mu">Sizning rolingiz</span><b>${team ? 'Himoya' : 'Ayblov'}</b></div><div class="dsy-txt">Jamoangiz bilan 2 ta dalil tayyorlang. Soʻz navbati ustozda.</div><button class="dsy-b dsy-lg${EFS?.hand ? ' dsy-gr' : ''}" data-dsy="hand">${ic('hand')} ${EFS?.hand ? 'Navbatdasiz' : 'Soʻz olaman'}</button>`;
   else c = `<div class="dsy-wait">${A.per(ME.name || 'Doysecha', 'oylayapti', 120, 1)}<h2>Doskaga qarang</h2><p class="dsy-mu">${esc(T[g.t] || '')} — ustoz doskada koʻrsatadi.</p></div>`;
   box.innerHTML = `<div class="dsy-ph">${head}<div class="dsy-phc">${c}</div></div>`;

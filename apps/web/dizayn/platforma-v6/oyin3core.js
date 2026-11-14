@@ -26,7 +26,9 @@ const T3 = [['quiz', 'Viktorina', 'Teleshou studiyasi: tez javob — ko‘proq b
   ['norma', 'Normani to‘ldir', 'So‘zni izohdagi bo‘sh joyga qoʻying', 'q', 2], ['gold', 'Oltin qidiruv', 'Javob → sandiq: oltin, ×2, o‘g‘irla', 'q', 5],
   ['race', 'Poyga', 'Har to‘g‘ri javob — mashinangiz oldinga', 'q', 8], ['byuro', 'Yuridik byuro', 'Mijozga to‘g‘ri javob bering, sabri tugamasin', 'q', 4],
   ['tower', 'Qal’a himoyasi', 'Javob = coin, qo‘riqchi qo‘yib tajovuzni to‘xtating', 'q', 8], ['fish', 'Baliq ovi', 'Javob = qarmoq; eng og‘ir baliqni tuting', 'q', 6],
-  ['court', 'Sud zali', 'Ayblov va Himoya — tarozi kimga og‘adi', 'q', 6], ['surv', 'Omon qolish', '3 ta jon — xato javob bittasini oladi', 'q', 8]].map(t => [t[0], A.ic[t[0]], ...t.slice(1)]);
+  ['court', 'Sud zali', 'Ayblov va Himoya — tarozi kimga og‘adi', 'q', 6], ['surv', 'Omon qolish', '3 ta jon — xato javob bittasini oladi', 'q', 8],
+  ['yol', 'Ish yoʻli', 'Har javob — yoʻl boʻlagi: arizadan hukmgacha ulang', 'q', 8], ['dalil', 'Yashirin dalil', 'Plitkalarni oching, holatni erta toping', 'q', 6],
+  ['kodeks', 'Kodekslar minorasi', 'Javob — kitob: vaqtini topib tashlang, qulatmang', 'q', 8]].map(t => [t[0], A.ic[t[0]], ...t.slice(1)]);
 const T3i = k => T3.find(t => t[0] === k);
 const PRE3 = { Avto: ['quiz', 'mole', 'gold'], Klassik: ['quiz', 'juft', 'mill'], Qiziqarli: ['race', 'bal', 'fish'], 'Tezkor': ['quiz', 'plane', 'juft'] };
 const SOZ = { jh: 1, dhn: 1 };
@@ -109,13 +111,13 @@ let P3, stg, CURQ = null;   // CURQ — kuchaytirgichlar (50/50, 2-imkon) qo'lla
 function playEl() {
   if (P3) return;
   P3 = document.createElement('div'); P3.id = 'o3play'; P3.className = 'o3play';
-  P3.innerHTML = '<div class="o3bg" id="o3bg"></div><div class="o3pt"><button class="o3xx" data-o3exit aria-label="Chiqish">✕</button><span class="o3rk" id="o3rk" hidden></span><div class="o3dots" id="o3dots"></div><span class="o3cmb" id="o3cmb"><i></i><i></i><i></i><i></i><i></i></span><span class="o3sc" id="o3sc">0</span></div><div class="o3stg" id="o3stg"></div><div class="o3pu" id="o3pu" hidden></div><div class="o3mas" id="o3mas" hidden></div><i class="o3fx" id="o3fx"></i>';
+  P3.innerHTML = `<div class="o3bg" id="o3bg"></div><div class="o3pt"><button class="o3xx" data-o3exit aria-label="Chiqish">✕</button><span class="o3rk" id="o3rk" hidden></span><div class="o3dots" id="o3dots"></div><span class="o3cmb" id="o3cmb"><i></i><i></i><i></i><i></i><i></i></span><span class="o3qt" id="o3qt" hidden>${A.prop.folder()}<b>0</b></span><span class="o3sc" id="o3sc">0</span></div><div class="o3stg" id="o3stg"></div><div class="o3pu" id="o3pu" hidden></div><div class="o3mas" id="o3mas" hidden></div><i class="o3fx" id="o3fx"></i>`;
   document.body.appendChild(P3); stg = P3.querySelector('#o3stg');
   P3.addEventListener('pointerdown', e => { O3.xy = [e.clientX, e.clientY]; }, true);
 }
 // har o'yin o'z dunyosi va rangi (24-poll 9–10); k berilmasa — oraliq ekranlar foni
 function world(k) { P3.className = 'o3play on w-' + (k ? A.world[k] : 'town') + (LITE ? ' lite' : ''); P3.style.setProperty('--a', k ? A.col[k] : '#F5B400'); $o('#o3bg').innerHTML = k ? A.bg(k) : A.town(); CURQ = null; puDraw(); }
-function tick(f, ms) { const i = setInterval(f, ms); O3.tk.push(i); return i; }
+function tick(f, ms) { const i = setInterval(f, ms * (window.YNG?.k || 1)); O3.tk.push(i); return i; }   // YNG.k — yengillik: qo'shimcha vaqt (yengil.js)
 function later(f, ms) { const i = setTimeout(f, ms); O3.tk.push(i); return i; }
 function stopAll() { for (const i of O3.tk) { clearInterval(i); clearTimeout(i); } O3.tk = []; document.onkeydown = null; }
 function mascot(mood, txt) {
@@ -130,11 +132,11 @@ function countUp(el, to) {   // ball sanab chiqadi
   const from = Number(el.textContent) || 0, t0 = Date.now(); el.dataset.to = to;
   const step = () => { if (el.dataset.to !== String(to)) return; const k = Math.min(1, (Date.now() - t0) / 450); el.textContent = Math.round(from + (to - from) * (1 - (1 - k) ** 3)); if (k < 1) requestAnimationFrame(step); }; step();
 }
-function dots() { const R = O3.run, d = $o('#o3dots'); if (d) d.innerHTML = R.ch.map((c, j) => `<i class="${j < R.k ? 'dn' : j === R.k ? 'cur' : ''}">${T3i(c.k)[1]}</i>`).join(''); countUp($o('#o3sc'), R.sc); }
+function dots() { qtBump(0); const R = O3.run, d = $o('#o3dots'); if (d) d.innerHTML = R.ch.map((c, j) => `<i class="${j < R.k ? 'dn' : j === R.k ? 'cur' : ''}">${T3i(c.k)[1]}</i>`).join(''); countUp($o('#o3sc'), R.sc); }
 // javob: ball (server bilan bir xil formula — src/zanjir.mjs zhit), seriya, effektlar
 function hit(ok, q) {
   const R = O3.run; if (!R) return; let d = 0;
-  const wq = q?.q ? q : CURQ; if (!ok && wq?.q && !R.wr.includes(wq)) R.wr.push(wq);
+  const wq = q?.q ? q : CURQ; if (!ok && wq?.q && !R.wr.includes(wq)) { R.wr.push(wq); qtBump(1); }
   if (R.x && wq?.id && !R.ans.some(a => a.q === wq.id)) R.ans.push({ q: wq.id, ok: !!ok, k: R.ch[R.k]?.k });   // tashqi to'plam: har javob manbaga (A+) yoziladi   // ba'zi o'yinlar savolni bermaydi — joriy savol (CURQ) olinadi
   if (ok) { R.ok++; R.st++; d = 100 + 10 * Math.min(R.st - 1, 5); if (R.x2) { d *= 2; R.x2 = 0; } R.sc += d; if (!R.live && R.st % 3 === 0) R.pu[['ff', 'x2', 'sc'][rnd(0, 2)]]++; }
   else { R.st = 0; R.x2 = 0; }
@@ -242,13 +244,37 @@ function after3() {
   stg.innerHTML = `<div class="o3c o3pop o3intro">${s == null ? '<h2>Bu to‘plamda yetarli ma’lumot yo‘q — keyingisiga o‘tamiz</h2>' : `<div class="o3stars">${starRow(s)}</div><h2>${s >= 2 ? 'Ajoyib!' : 'Davom etamiz'}</h2>`}</div>`;
   mascot(s >= 2 ? 'golib' : 'togri'); later(next3, 1300);
 }
+/* ---------- «Qayta tergov» (15.11, 12-poll 10): yakka o'yinda xato savollar papkaga tushadi va zanjir oxirida qaytadi; har savol ko'pi bilan 2 marta ---------- */
+function qtBump(fly) { const e = $o('#o3qt'), R = O3.run; if (!e) return; e.hidden = !R || R.live || !R.wr.length; e.querySelector('b').textContent = R?.wr.length || 0;
+  if (fly && !e.hidden) { e.classList.remove('bump'); void e.offsetWidth; e.classList.add('bump'); } }
+function qt3() {
+  const R = O3.run; R.qt = R.wr.filter(q => Array.isArray(q.o)).map(q => ({ q, n: 0, ok: 0 })); if (!R.qt.length) return summary3();
+  world(); dots(); mascot('oylayapti', 'Ochiq ishlar bor');
+  stg.innerHTML = `<div class="o3c o3pop o3intro o3qtin">${A.prop.folder('o3qtf')}<h1>Qayta tergov</h1><p>${R.qt.length} ta ish qayta koʻrib chiqiladi — toʻgʻri javob ishni yopadi</p><button class="o3b o3lg" data-o3qtgo>Boshlash</button></div>`;
+  later(qtAsk, 2600);
+}
+function qtAsk() {
+  stopAll(); const R = O3.run; if (!R?.qt) return;
+  const L = R.qt.filter(x => !x.ok && x.n < 2).sort((a, b) => a.n - b.n), it = L[0];
+  if (!it) return summary3();
+  const q = it.q, shut = R.qt.filter(x => x.ok).length;
+  stg.innerHTML = `<div class="o3qtb">${A.prop.folder()}<span>Qayta tergov · ${shut} / ${R.qt.length} ish yopildi${it.n ? ' · oxirgi imkon' : ''}</span></div><div class="o3q">${h(q.q)}</div>${optsHtml(q)}`;
+  stg.querySelectorAll('[data-o3o]').forEach(b => { b.onclick = () => {
+    const j = +b.dataset.o3o; if (again(q, j)) return; mark(stg, q, j); const g = j === q.c; it.n++; CURQ = null; puDraw();
+    if (g) { it.ok = 1; R.wr = R.wr.filter(x => x !== q); R.sc += 50; countUp($o('#o3sc'), R.sc); }
+    stg.insertAdjacentHTML('beforeend', `<div class="o3stamp ${g ? 'ok' : 'no'}">${g ? 'Ish yopildi' : it.n < 2 ? 'Ochiq qoldi' : 'Ish ochiq'}</div>`);
+    qtBump(0); mascot(g ? 'golib' : 'hechqisi', g ? '+50 ball' : 'Toʻgʻri javob belgilandi');
+    later(qtAsk, g ? 1300 : 2200); }; });
+}
 function summary3() {
-  const R = O3.run, got = R.res.filter(x => x != null), avg = got.length ? got.reduce((a, b) => a + b, 0) / got.length : 0, s = stars(avg);
+  const R = O3.run; if (!R.live && !R.qt && R.wr.length) return qt3();
+  const qd = R.qt?.length ? `<p class="o3mu o3w">Qayta tergov: ${R.qt.filter(x => x.ok).length} / ${R.qt.length} ish yopildi</p>` : '';
+  const got = R.res.filter(x => x != null), avg = got.length ? got.reduce((a, b) => a + b, 0) / got.length : 0, s = stars(avg);
   world(); dots(); mascot(s >= 2 ? 'golib' : s ? 'togri' : 'hechqisi', s === 3 ? 'Mukammal!' : 'Yaxshi!');
   const X = R.x, wr = X ? R.wr.slice(0, 5).map((q, j) => `<li><b>${h(q.q)}</b><span>${h(q.o?.[q.c] ?? '')}</span><button class="o3lk" data-o3ai="${j}">AI tushuntirsin</button></li>`).join('') : '';
   if (X) X.on?.end?.({ avg, ok: R.ok, all: R.all, wr: R.wr });
   const nx = X?.on?.next?.();
-  stg.innerHTML = `<div class="o3c o3pop">${X ? `<div class="o3vst">${XDm('golib', 150)}${A.podium}</div>` : ''}<h1>Zanjir tugadi!</h1><div class="o3stars">${starRow(s)}</div><ul class="o3res">${R.ch.map((c, j) => `<li><span class="o3ri">${T3i(c.k)[1]} ${T3i(c.k)[2]}</span><span>${R.res[j] == null ? '—' : '⭐'.repeat(stars(R.res[j])) || '·'}</span></li>`).join('')}</ul>` +
+  stg.innerHTML = `<div class="o3c o3pop">${X ? `<div class="o3vst">${XDm('golib', 150)}${A.podium}</div>` : ''}<h1>Zanjir tugadi!</h1><div class="o3stars">${starRow(s)}</div>${qd}<ul class="o3res">${R.ch.map((c, j) => `<li><span class="o3ri">${T3i(c.k)[1]} ${T3i(c.k)[2]}</span><span>${R.res[j] == null ? '—' : '⭐'.repeat(stars(R.res[j])) || '·'}</span></li>`).join('')}</ul>` +
     `<div class="o3gain"><div>${R.sc}<small>ball</small></div><div>+${R.ok * 2}<small>XP</small></div><div>+${R.ok} 🪙<small>coin</small></div></div>${env.authed() ? '' : '<p class="o3mu o3w">Natija saqlanishi uchun kiring.</p>'}` +
     (wr ? `<ul class="o3wr">${wr}</ul>` : '') +
     `<div class="o3row"><button class="o3b wh" data-o3again>↻ Qayta</button>${X ? `${R.wr.length ? '<button class="o3b wh" data-o3wrp>Xatolarni oʻynash</button>' : ''}${X.opt?.ex ? '<button class="o3b wh" data-o3xe>Mini-imtihon</button>' : ''}${nx ? `<button class="o3b" data-o3nx>Keyingi: ${h(nx)}</button>` : '<button class="o3b" data-o3exit>Tayyor</button>'}` : '<button class="o3b" data-o3exit>Boshqa to‘plam</button>'}</div></div>`;
@@ -345,7 +371,8 @@ const MECH3 = { quiz: gQuiz, court: gQuiz, bal: gBal };
 const graph = w => String(w).toUpperCase().replace(/[ʻ’'`]/g, '‘').match(/[OG]‘|[A-Z]/g) || [];   // O‘ va G‘ — bitta harf
 const GX = { get stg() { return stg; }, h, shuf, rnd, take, graph, hit, mini, optsHtml, mark, again, later, tick, mascot, XDm, A, lite: LITE,
   per: (m, z, l) => A.per(O3.lv?.n || 'Siz', m, z, l), solo: () => !O3.run?.live, streak: () => O3.run?.st || 0,
-  key: f => { document.onkeydown = f; }, setQ: q => { CURQ = q; puDraw(); } };
+  key: f => { document.onkeydown = f; }, setQ: q => { CURQ = q; puDraw(); },
+  bonus: d => { const R = O3.run; if (!R || R.live || !d) return; R.sc += d; countUp($o('#o3sc'), R.sc); } };   // qo'shimcha ball faqat yakkada (jonlida ball serverda)
 
 /* ---------- bosishlar ---------- */
 const ACT3 = {
@@ -373,6 +400,7 @@ const ACT3 = {
   o3pu: v => pu3(v),
   o3prem: () => { close3(); env.premium(); },
   o3now: () => play3(),
+  o3qtgo: () => qtAsk(),
   o3again: () => { O3.ch = O3.run.ch.slice(); exit3(); start3(); },
   o3exit: () => exit3(),
   o3cont: () => { const l = lastGet(); if (!l) return; O3.cur = sets3().filter(s => l.ids.includes(s.id)); O3.ch = chN(l.ch).filter(c => avail3(T3i(c.k))); if (O3.cur.length && O3.ch.length) start3(); },
