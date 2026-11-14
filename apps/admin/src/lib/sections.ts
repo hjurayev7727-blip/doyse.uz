@@ -1,4 +1,7 @@
-import { DOYSE_AMALLAR, type DoyseAmal } from "@doyse/api/registry";
+import { APLUS_AMALLAR, DOYSE_AMALLAR, type AplusAmal, type DoyseAmal } from "@doyse/api/registry";
+
+export type Side = "doyse" | "aplus";
+export type Amal = (DoyseAmal | AplusAmal) & { side: Side };
 
 export const BOLIMLAR = [
   { s: "odamlar", t: "Foydalanuvchilar va to'lovlar" },
@@ -22,10 +25,13 @@ export const PARAM: Record<string, string> = {
   gr: "Guruh", g: "Guruh", pk: "Profil (pk)", tg: "Telegram ID", name: "Ism", days: "Kunlar", note: "Izoh", text: "Matn", id: "ID",
   ok: "Tasdiqlash (1) / rad (0)", aud: "Kimga (all, gr, prem, free, inc)", btn: "Tugma matni", on: "Yoqilgan (1/0)", q: "Qidiruv",
   status: "Holat", room: "Xona", fan: "Fan", list: "Ro'yxat (JSON)", plan: "Tarif (JSON)", off: "Boshlanish (sahifa)", from: "Dan", to: "Gacha",
+  user: "Foydalanuvchi (uuid)", group: "Guruh (raqam)", amount: "Miqdor", unit: "Birlik (kun/oy)", reason: "Sabab", role: "Rol", months: "Oylar",
+  code: "Kod", active: "Faol (1/0)", decision: "Qaror", ids: "Tanlanganlar (har qatorda bitta)", at: "Vaqt (YYYY-MM-DDTHH:MM)", filter: "Filtr", offset: "Boshlanish",
   team: "Jamoa", title: "Sarlavha", url: "Havola", price: "Narx", n: "Soni", k: "Kalit", v: "Qiymat", st: "Holat", send: "Yuborish (1)",
 };
 
-export const amal = (a: string) => DOYSE_AMALLAR.find((x) => x.a === a);
-export const bolimAmallari = (s: string) => DOYSE_AMALLAR.filter((x) => x.s === s);
+const ALL: Amal[] = [...DOYSE_AMALLAR.map((x) => ({ ...x, side: "doyse" as const })), ...APLUS_AMALLAR.map((x) => ({ ...x, side: "aplus" as const }))];
+export const amal = (side: string, a: string) => ALL.find((x) => x.side === side && x.a === a);
+export const bolimAmallari = (s: string) => ALL.filter((x) => x.s === s);
 // Tasdiq oynasi majburiy: har yozuv amali va shaxsiy ma'lumot o'qilishi (8-poll, 5-qaror)
 export const needsConfirm = (x: Pick<DoyseAmal, "w" | "x">) => x.w === 1 || x.x === "pii";

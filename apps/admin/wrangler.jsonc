@@ -6,14 +6,12 @@
   "compatibility_date": "2026-10-20",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
-  // DOYSE Worker'ga to'g'ridan-to'g'ri (internet orqali emas): /api/admin/call (apps/api/src/admingw.mjs)
-  "services": [{ "binding": "DOYSE", "service": "doyse-api" }],
-  // Sir bo'lmagan sozlamalar. Sirlar (SUPABASE_SECRET_KEY, DOYSE_ADMIN_KEY) — `wrangler secret put`.
+  // DOYSE va A+ Worker'lariga to'g'ridan-to'g'ri (internet orqali emas): /api/admin/call (apps/api/src/admingw.mjs), /api/admin/* (apps/aplus/src/app/api/admin)
+  "services": [{ "binding": "DOYSE", "service": "doyse-api" }, { "binding": "APLUS", "service": "aplus" }],
   "vars": {
     "CF_ACCESS_TEAM_DOMAIN": "",
     "CF_ACCESS_AUD": "",
     "ADMIN_EMAILS": "",
-    "SAYT_ADMINS": "",
-    "SUPABASE_URL": ""
+    "SAYT_ADMINS": ""
   }
 }

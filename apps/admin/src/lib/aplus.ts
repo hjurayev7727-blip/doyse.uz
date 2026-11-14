@@ -1,0 +1,34 @@
+// A+ ichki yo'li (POST /api/admin/<amal>, apps/aplus/src/app/api/admin) — faqat serverda. Access JWT uzatiladi; A+ o'zi tekshiradi.
+// Prod: Service Binding (env.APLUS). Lokal: APLUS_API_URL yoki ADMIN_MOCK=1. Supabase kaliti bu ilovada YO'Q.
+import { headers } from "next/headers";
+import { useMock } from "./doyse.ts";
+import * as mock from "./mock.ts";
+import { requireAdmin } from "./session.ts";
+
+type Res = Record<string, unknown> & { err?: string };
+
+async function binding(): Promise<{ fetch: typeof fetch } | null> {
+  try {
+    const { getCloudflareContext } = await import("@opennextjs/cloudflare");
+    return ((await getCloudflareContext({ async: true })).env as { APLUS?: { fetch: typeof fetch } }).APLUS ?? null;
+  } catch {
+    return null;
+  }
+}
+
+export async function aplus(amal: string, p: Record<string, unknown> = {}): Promise<Res> {
+  await requireAdmin();
+  if (useMock()) return mock.aplusCall(amal, p);
+  const init: RequestInit = {
+    method: "POST",
+    headers: { "content-type": "application/json", "cf-access-jwt-assertion": (await headers()).get("cf-access-jwt-assertion") ?? "" },
+    body: JSON.stringify({ p }),
+    cache: "no-store",
+  };
+  const url = process.env.APLUS_API_URL, b = url ? null : await binding();
+  if (!url && !b) throw new Error("A+ ulanmagan (APLUS_API_URL yoki APLUS service binding)");
+  const path = `/api/admin/${encodeURIComponent(amal)}`;
+  const r = url ? await fetch(new URL(path, url), init) : await b!.fetch(new Request(`https://aplus${path}`, init));
+  const body = (await r.json().catch(() => ({ err: `HTTP ${r.status}` }))) as Res;
+  return r.ok || body.err ? body : { err: `A+: HTTP ${r.status}` };
+}

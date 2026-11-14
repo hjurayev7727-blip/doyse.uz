@@ -6,7 +6,8 @@
   "exports": {
     ".": "./src/index.ts",
     "./actions": "./src/aplus-actions.ts",
-    "./registry": "./src/admin-registry.ts"
+    "./registry": "./src/admin-registry.ts",
+    "./access": "./src/admin-access.ts"
   },
   "scripts": {
     "test": "node --test src/*.test.ts"

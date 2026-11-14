@@ -48,3 +48,16 @@ const journal = [
   { k: "aj_1", t: 1794670000000, side: "aplus", who: { email: "egasi@doyse.uz", tg: 1912830573 }, a: "approvePayment", p: { id: "a1f0…" }, ok: 1 },
   { k: "aj_0", t: 1794660000000, side: "doyse", who: { email: "egasi@doyse.uz", tg: 1912830573 }, a: "bc.send", p: { aud: "prem", text: "Ertaga 10:00 da jonli seminar…" }, j: { n: 1204, sample: "Ertaga 10:00 da jonli seminar…" }, ok: 1 },
 ];
+
+export function aplusCall(a: string, p: Record<string, unknown>): Record<string, unknown> {
+  if (a === "r.overview") return { ok: 1, ...aplusOverview };
+  if (a === "r.find") return { ok: 1, list: aplusSearch(p.tg ? { tg: Number(p.tg) } : { name: String(p.q ?? "") }) };
+  if (a === "r.bytg") return { ok: 1, user: aplusUser(Number(p.tg)) };
+  if (a === "r.payments") return { ok: 1, list: [
+    { id: 412, provider: "manual", amount_uzs: 149000, months: 1, status: "pending", plan_code: "oy", created_at: "2026-11-14T09:12:00Z", profiles: { full_name: "Madina Yusupova", telegram_username: "madina_y" } },
+    { id: 411, provider: "manual", amount_uzs: 399000, months: 3, status: "pending", plan_code: "3oy", created_at: "2026-11-13T18:40:00Z", profiles: { full_name: "Jasur Toshev", telegram_username: null } },
+  ] };
+  if (a === "r.broadcasts") return { ok: 1, list: [{ id: 7, title: "Imtihon oldidan", text: "Ertaga sinov imtihoni — 10:00 da boshlanadi.", status: "draft", target_count: 2140 }] };
+  if (a.startsWith("r.")) return { ok: 1, mock: 1, list: [{ id: 1, nomi: "A+ namuna", holat: "faol" }] };
+  return { ok: 1, result: null };
+}

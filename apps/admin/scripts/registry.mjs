@@ -51,3 +51,62 @@ export const DOYSE_AMALLAR: DoyseAmal[] = ${JSON.stringify(rows, null, 0).replac
 `;
 writeFileSync(new URL("packages/api/src/admin-registry.ts", R), out);
 console.log(rows.length, "amal;", rows.filter((r) => r.w).length, "yozadi;", rows.filter((r) => !r.p.length).length, "parametrsiz");
+
+// ---------- A+ : apps/aplus admin server-action'lari (yozuv) ----------
+import { readdirSync, existsSync } from "node:fs";
+const ap = md.slice(md.indexOf("## 6. A+"));
+const apLabel = {}, apNote = {};
+for (const ln of ap.split("\n")) {
+  const c = ln.split("|").map((x) => x.trim());
+  if (c.length < 8 || c[5] !== "W") continue;
+  for (const m of `${c[3]} ${c[4]}`.matchAll(/`(?:[\w./-]+ )?(?:→ )?(\w+)`/g)) if (/^[a-z]+[A-Z]\w*$/.test(m[1]) && !apLabel[m[1]]) { apLabel[m[1]] = c[2]; apNote[m[1]] = c[7]; }
+}
+const AP_SEC = { foydalanuvchilar: "odamlar", tolovlar: "odamlar", promo: "odamlar", tariflar: "odamlar", sozlamalar: "odamlar",
+  elonlar: "kontent", musobaqalar: "kontent", "bot-matnlar": "kontent", kontent: "kontent", guruhlar: "xabar", xabar: "xabar", lidlar: "xabar", manbalar: "nazorat" };
+const AP_G = { foydalanuvchilar: "Foydalanuvchilar", tolovlar: "To'lovlar", promo: "Promo-kodlar", tariflar: "Tariflar", sozlamalar: "To'lov sozlamalari",
+  elonlar: "E'lonlar", musobaqalar: "Musobaqalar", "bot-matnlar": "Bot matnlari", kontent: "Shikoyatlar", guruhlar: "Guruhlar", xabar: "Ommaviy xabar", lidlar: "Lidlar", manbalar: "Manbalar va hamkorlar" };
+const apDanger = (s) => /pul|premium|to.lov|narx|karta|payme|hamkor/i.test(s) ? "pul" : /xabar|e.lon|broadcast|ommaviy/i.test(s) ? "xabar" : /o.chir|delete|blok|bekor|arxiv|qaytar/i.test(s) ? "ochir" : "yoz";
+const apRows = [];
+const apFiles = [...readdirSync(new URL("apps/aplus/src/app/admin/", R)).map((d) => [d, `apps/aplus/src/app/admin/${d}/actions.ts`]), ["kontent", "apps/aplus/src/app/app/kontent/actions.ts"]];
+for (const [dir, rel] of apFiles) {
+  if (!AP_SEC[dir] || !existsSync(new URL(rel, R))) continue;
+  const code = readFileSync(new URL(rel, R), "utf8");
+  const fns = [...code.matchAll(/^export async function (\w+)\(([^)]*)\)/gm)];
+  for (const [i, m] of fns.entries()) {
+    const name = m[1];
+    if (dir === "kontent" && !/Report$/.test(name)) continue;   // app/kontent — faqat shikoyat amallari admin'ga tegishli
+    const sig = m[2].replace(/\s/g, "");
+    const k = /^_\w*:\w+,form:FormData$/.test(sig) ? "prev" : /^form:FormData$/.test(sig) ? "form" : !sig ? "none" : /^id:number,at:/.test(sig) ? "idAt" : /^id:number$/.test(sig) ? "id" : "?";
+    const body = code.slice(m.index, fns[i + 1]?.index ?? code.length);
+    const f = new Set([...body.matchAll(/\.get(?:All)?\("([a-z_]+)"\)/g)].map((x) => x[1]));
+    for (const u of body.matchAll(/\buuid\(form(?:, "([a-z_]+)")?\)/g)) f.add(u[1] ?? "user");
+    for (const h of body.matchAll(/\b(\w+)\(form\b/g)) { const hb = code.match(new RegExp(`const ${h[1]} = \\([^)]*\\) =>[^\\n]*`)); if (hb) for (const x of hb[0].matchAll(/\.get\("([a-z_]+)"\)/g)) f.add(x[1]); }
+    if (k === "id" || k === "idAt") f.add("id"); if (k === "idAt") f.add("at");
+    const t = apLabel[name] ?? name;
+    apRows.push({ a: name, t, s: AP_SEC[dir], g: AP_G[dir], w: 1, x: apDanger(`${t} ${apNote[name] ?? ""} ${name}`), p: [...f], n: apNote[name] ?? "", k, d: dir });
+  }
+}
+// O'qish amallari — A+ ichki route'idagi READ (apps/aplus/src/app/api/admin/[amal]/reads.ts) bilan bir xil nomlar
+const apReads = [
+  ["r.overview", "Bosh sahifa ko'rsatkichlari", "nazorat", "Statistika", []], ["r.find", "Odamni topish (Telegram ID yoki ism)", "odamlar", "Foydalanuvchilar", ["tg", "q"]],
+  ["r.bytg", "Telegram ID bo'yicha holat", "odamlar", "Foydalanuvchilar", ["tg"]],
+  ["r.counts", "Kutilayotgan ishlar soni", "nazorat", "Statistika", []], ["r.stats", "Umumiy statistika (admin_stats)", "nazorat", "Statistika", []],
+  ["r.users", "Foydalanuvchilar ro'yxati (filtr, qidiruv)", "odamlar", "Foydalanuvchilar", ["filter", "q", "offset"]], ["r.user", "Profil kartasi", "odamlar", "Foydalanuvchilar", ["id"]],
+  ["r.staff", "Xodimlar", "odamlar", "Foydalanuvchilar", []], ["r.payments", "To'lovlar (holat bo'yicha)", "odamlar", "To'lovlar", ["status"]],
+  ["r.requests", "Guruhga yozilish so'rovlari", "xabar", "Guruhlar", ["status"]], ["r.groups", "Guruhlar ro'yxati", "xabar", "Guruhlar", ["archived"]],
+  ["r.group", "Guruh a'zolari", "xabar", "Guruhlar", ["id"]], ["r.reports", "Shikoyatlar", "kontent", "Shikoyatlar", ["status"]],
+  ["r.leads", "Lidlar", "xabar", "Lidlar", []], ["r.support", "Yordam suhbatlari", "xabar", "Lidlar", []],
+  ["r.broadcasts", "Ommaviy xabarlar (qoralama va yuborilgan)", "xabar", "Ommaviy xabar", []], ["r.announcements", "E'lonlar", "kontent", "E'lonlar", []],
+  ["r.contests", "Musobaqalar", "kontent", "Musobaqalar", []], ["r.promo", "Promo-kodlar", "odamlar", "Promo-kodlar", []],
+  ["r.plans", "Tariflar", "odamlar", "Tariflar", []], ["r.settings", "To'lov va ilova sozlamalari", "odamlar", "To'lov sozlamalari", []],
+  ["r.bottexts", "Bot matnlari", "kontent", "Bot matnlari", []], ["r.partners", "Manbalar va hamkorlar", "nazorat", "Manbalar va hamkorlar", []],
+  ["r.shares", "Ustozlar ulushi (oyma-oy)", "odamlar", "To'lovlar", ["month"]], ["r.log", "A+ admin jurnali", "nazorat", "Statistika", ["before"]],
+  ["r.export", "Foydalanuvchilar eksporti (telefonlar bilan)", "odamlar", "Foydalanuvchilar", ["filter", "q"]],
+].map(([a, t, s, g, p]) => ({ a, t, s, g, w: 0, x: a === "r.export" || a === "r.user" ? "pii" : "", p, n: "", k: "read", d: "" }));
+apRows.push(...apReads);
+writeFileSync(new URL("packages/api/src/admin-registry.ts", R), readFileSync(new URL("packages/api/src/admin-registry.ts", R), "utf8") + `
+// A+ admin amallari (apps/aplus): w=1 — server-action (k: chaqirish shakli, d: papka), w=0 — ichki route o'qishi
+export type AplusAmal = Omit<DoyseAmal, "a"> & { a: string; k: "form" | "prev" | "none" | "id" | "idAt" | "read" | "?"; d: string };
+export const APLUS_AMALLAR: AplusAmal[] = ${JSON.stringify(apRows, null, 0).replace(/\},\{/g, "},\n  {").replace(/^\[\{/, "[\n  {").replace(/\}\]$/, "},\n]")};
+`);
+console.log("A+:", apRows.length, "amal;", apRows.filter((r) => r.w).length, "yozadi;", apRows.filter((r) => r.k === "?").map((r) => r.a));

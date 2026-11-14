@@ -1,6 +1,7 @@
 import "server-only";
 import { redirect } from "next/navigation";
 import { cache } from "react";
+import { adminAls } from "@/lib/admin-als";
 import { createSupabase } from "@/lib/supabase/server";
 
 export type Profile = {
@@ -33,6 +34,8 @@ export type Profile = {
  * proxy.ts dagi tekshiruv optimistik — haqiqiy tekshiruv shu yerda (JWT imzosi bilan).
  */
 export const requireUser = cache(async () => {
+  const gw = adminAls.getStore();   // admin.doyse.uz ichki route'i (src/app/api/admin) — Access JWT bilan tekshirilgan egasi
+  if (gw) return gw as { supabase: Awaited<ReturnType<typeof createSupabase>>; userId: string; email: string | null; profile: Profile };
   const supabase = await createSupabase();
   const { data } = await supabase.auth.getClaims();
   const userId = data?.claims?.sub;

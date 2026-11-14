@@ -3,41 +3,12 @@
 // Keyin mavjud ADMIN[a] chaqiriladi (188 amal qayta yozilmaydi). Har yozuv amali jurnalga: aj_<vaqt> — kim (email+tg), qachon, amal, parametrlar, oldin/keyin, natija.
 // Env: CF_ACCESS_TEAM_DOMAIN (masalan doyse.cloudflareaccess.com), CF_ACCESS_AUD_ADMIN (admin ilovasi AUD tegi), ADMIN_EMAILS ("a@b.uz=1912830573").
 import { DOYSE_AMALLAR } from '@doyse/api/registry';
+import { accessKeys, adminIds, adminOf, verifyAccess } from '@doyse/api/access';
 import { now, rnd } from './util.mjs';
 
-const b64u = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/') + '==='.slice((s.length + 3) % 4)), c => c.charCodeAt(0));
-const json64 = s => JSON.parse(new TextDecoder().decode(b64u(s)));
-const ids = s => new Set(String(s || '').split(/[\s,]+/).filter(Boolean).map(Number).filter(n => Number.isSafeInteger(n) && n > 0));
+const ids = adminIds;
 const WRITE = new Set(DOYSE_AMALLAR.filter(x => x.w).map(x => x.a));
-
-let JW = null;   // { team, keys, exp } — izolyat xotirasida 1 soat
-async function accessKeys(team) {
-  if (JW?.team === team && JW.exp > Date.now()) return JW.keys;
-  const r = await fetch(`https://${team}/cdn-cgi/access/certs`); if (!r.ok) throw new Error('access_certs');
-  JW = { team, keys: (await r.json()).keys || [], exp: Date.now() + 3600e3 }; return JW.keys;
-}
-
-// Sof tekshiruv (testda keys tashqaridan): to'g'ri bo'lsa — payload, aks holda null
-export async function verifyAccess(tok, team, aud, keys, t = Math.floor(now() / 1000)) {
-  const p = String(tok || '').split('.'); if (p.length !== 3 || !team || !aud) return null;
-  let h, pl; try { h = json64(p[0]); pl = json64(p[1]); } catch { return null; }
-  const k = h.alg === 'RS256' && keys.find(x => x.kid === h.kid); if (!k) return null;
-  const key = await crypto.subtle.importKey('jwk', { kty: k.kty, n: k.n, e: k.e, alg: 'RS256', ext: true }, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['verify']);
-  if (!(await crypto.subtle.verify('RSASSA-PKCS1-v1_5', key, b64u(p[2]), new TextEncoder().encode(`${p[0]}.${p[1]}`)))) return null;
-  const auds = Array.isArray(pl.aud) ? pl.aud : [pl.aud];
-  if (pl.iss !== `https://${team}` || !auds.includes(aud) || !(pl.exp > t) || typeof pl.email !== 'string') return null;
-  return pl;
-}
-
-// email → tg, faqat SAYT_ADMINS dagilar
-export function adminOf(env, email) {
-  const allowed = ids(env.SAYT_ADMINS), e = String(email || '').toLowerCase();
-  for (const pair of String(env.ADMIN_EMAILS || '').split(/[\s,]+/)) {
-    const i = pair.lastIndexOf('='), tg = Number(pair.slice(i + 1));
-    if (i > 0 && pair.slice(0, i).toLowerCase() === e && allowed.has(tg)) return { email: e, tg };
-  }
-  return null;
-}
+export { verifyAccess, adminOf };
 
 // ---------- admin paneli uchun yangi o'qish amallari (packages/api/src/admin.ts sxemalari) ----------
 const iso = t => (t ? new Date(Number(t) < 1e12 ? Number(t) * 1000 : Number(t)).toISOString() : null);   // tg_user.ts eski yozuvlarda soniya
