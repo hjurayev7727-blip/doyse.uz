@@ -211,6 +211,7 @@ const app = {
     if (!b || typeof b !== 'object' || Array.isArray(b)) return reply(req, { err: 'bad' });
     if (raw.length > MAX_BODY && b.a !== 'bk.import' && b.a !== 'pay.receipt' && !(b.a === 'shr.put' && raw.length < 800000) && !(b.a === 'web.ug.img' && raw.length < 300000) && !(b.a === 'web.aplus' && b.x === 'dars.join' && raw.length < 1990000)) return reply(req, { err: 'big' });   // v30: ulashish rasmi (≤ ~600 KB, share.mjs tekshiradi)   // v21: chek rasmi (≤ 2 MB)
     b._ip = req.headers.get('CF-Connecting-IP') || '';          // mijoz yuborgan _ip e'tiborga olinmaydi
+    { const o = req.headers.get('Origin') || ''; b._origin = ORIGINS.includes(o) ? o : ''; }   // 15.11: kirish qaysi domendan boshlangani (admin.doyse.uz) — faqat ruxsat etilgan ro'yxatdan
     // Mini App brauzerda: init = 'ws:<sayt sessiyasi>' → shu odam nomidan imzolangan initData (sessiya eskirgan bo'lsa — bo'sh → err:'init')
     if (typeof b.init === 'string' && b.init.startsWith('ws:')) { const s = await who(S, b.init.slice(3)); b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : ''; }
     try { return reply(req, await handle(S, b)); }

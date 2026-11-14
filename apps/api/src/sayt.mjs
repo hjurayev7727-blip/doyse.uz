@@ -114,7 +114,8 @@ async function tgWidgetOk(env, d) {
 
 // monorepo: ro'yxatlar bitta joyda — packages/api/src/aplus-actions.ts (A+ ham shuni ishlatadi)
 export const PUBLIC_SAYT = {
-  async 'web.login.start'(S, b) { if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' }; const code = rnd(10), num = 10 + (crypto.getRandomValues(new Uint8Array(1))[0] % 90); await S.set('wl_' + code, { st: 'wait', t: now(), num }); return { ok: 1, code, num, bot: S.env?.BOT_USERNAME || 'doyse_uz_bot' }; },
+  // 15.11: `o` — kirish boshlangan domen; botdagi «Saytga qaytish» o'sha yerga (admin.doyse.uz dan kirganda doyse.uz ga otib yuborardi)
+  async 'web.login.start'(S, b) { if (b?._ip && !(await rl(S, 'wl:' + b._ip, 30, 600))) return { err: 'slow' }; const code = rnd(10), num = 10 + (crypto.getRandomValues(new Uint8Array(1))[0] % 90); await S.set('wl_' + code, { st: 'wait', t: now(), num, o: b?._origin || '' }); return { ok: 1, code, num, bot: S.env?.BOT_USERNAME || 'doyse_uz_bot' }; },
   async 'web.login.poll'(S, b) {
     const code = String(b.code || '').replace(/[^a-z0-9]/g, '').slice(0, 12), r = code && await S.get('wl_' + code);
     if (!r || now() - r.t > 10 * MIN) return { err: 'expired' };

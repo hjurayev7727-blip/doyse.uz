@@ -392,7 +392,7 @@ async function onCallback(S, env, q) {
   const tg = q.from.id, chat = q.message?.chat?.id, d = String(q.data || '');
   await tgApi(env, 'answerCallbackQuery', { callback_query_id: q.id });
   if (d.startsWith('wl:')) { const [code, n] = d.slice(3).split(':'); const okk = await webLoginConfirm(S, code, tg, [q.from.first_name, q.from.last_name].filter(Boolean).join(' '), n);   // sayt platformasi (08.11)
-    if (okk === true) return say(env, chat, '✅ Tayyor. Brauzerga qayting — sayt o‘zi kiradi. Agar kirmasa, pastdagi tugmani bosing.', { inline_keyboard: [[{ text: '↩️ Saytga qaytish', url: (env.APP_URL || 'https://doyse.uz').replace(/\/$/, '') + '/?wl=' + String(code).replace(/[^a-z0-9]/g, '').slice(0, 12) }]] });   // 09.11: iPhone yangi tab ochadi — kod bilan qaytish
+    if (okk === true) return say(env, chat, '✅ Tayyor. Brauzerga qayting — sayt o‘zi kiradi. Agar kirmasa, pastdagi tugmani bosing.', { inline_keyboard: [[{ text: '↩️ Saytga qaytish', url: ((await S.get('wl_' + String(code).replace(/[^a-z0-9]/g, '').slice(0, 12)))?.o || env.APP_URL || 'https://doyse.uz').replace(/\/$/, '') + '/?wl=' + String(code).replace(/[^a-z0-9]/g, '').slice(0, 12) }]] });   // 09.11: iPhone yangi tab ochadi — kod bilan qaytish
     return say(env, chat, okk === true ? '' : okk === 'num' ? '⛔ Raqam mos kelmadi — kirish bekor qilindi. Saytda «Kirish» ni qaytadan bosing.' : '⌛ Bu havola eskirgan. Saytda «Kirish» ni qaytadan bosing.'); }
   if (!rateOk('cb:' + tg, 20)) return;                      // eski tugmalarni ketma-ket bosib faollik yig'ish
   let u = await getUser(S, tg); if (!u || !chat) return;
