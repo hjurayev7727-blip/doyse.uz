@@ -1,0 +1,1286 @@
+{
+ "batch": 16,
+ "questions": [
+  {
+   "id": 1461,
+   "type": "single",
+   "stem": "Diniy tashkilot rahbariga qanday talab qo‘yiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tegishli diniy professional ta’limga ega bo‘lishi",
+     "Chet eldagi diniy o‘quv yurtida o‘qigan bo‘lishi",
+     "Kamida besh yil davlat xizmatida ishlagan bo‘lishi",
+     "Yoshi 40 dan katta va oliy ma’lumotli bo‘lishi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "11-modda: rahbar tegishli diniy professional ta’limga ega bo‘lishi kerak (ta’limotida bunday tizim nazarda tutilmagan konfessiyalar bundan mustasno).",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1475,
+   "type": "single",
+   "stem": "Diniy tashkilotni ro‘yxatdan o‘tkazish uchun hujjatlar necha kun ichida ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch oy",
+     "Ikki oy",
+     "O‘n besh kun",
+     "Bir oy"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "21-modda: ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran bir oylik muddatda.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1717,
+   "type": "single",
+   "stem": "Diniy tashkilot qaysi paytdan tashkil etilgan hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ro‘yxatdan o‘tkazilgan paytdan",
+     "Birinchi marosim o‘tkazilgan paytdan",
+     "Ustav qabul qilingan paytdan",
+     "Ta’sis yig‘ilishi o‘tkazilgan paytdan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "11-modda: diniy tashkilot ro‘yxatdan o‘tkazilgan paytdan e’tiboran tashkil etilgan hisoblanadi va yuridik shaxs bo‘ladi.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1742,
+   "type": "fill_blank",
+   "stem": "Diniy tashkilotni ro‘yxatdan o‘tkazish uchun hujjatlar ___ muddatda ko‘rib chiqiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir oylik",
+     "uch oylik",
+     "o‘n besh kunlik",
+     "ikki oylik"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "21-modda: bir oylik muddat.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1767,
+   "type": "single",
+   "stem": "Ta’sis yig‘ilishi o‘tkazilgan kundan boshlab ro‘yxatdan o‘tkazish uchun murojaat qancha muddat ichida yuboriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch oy ichida",
+     "Bir yil ichida",
+     "Olti oy ichida",
+     "Bir oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "17-modda: ta’sis yig‘ilishi (konferensiyasi) o‘tkazilgan kundan e’tiboran olti oy ichida elektron murojaat yuboriladi.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2009,
+   "type": "case",
+   "stem": "Ro‘yxatdan o‘tkazishga to‘sqinlik qiladigan asosiy sabab nima?",
+   "context": "Bir tuman hududida doimiy yashovchi 45 nafar fuqaro mahalliy diniy tashkilot tuzish uchun ta’sis yig‘ilishini o‘tkazdi. Barchasi 25 yoshdan katta. Hujjatlar viloyat adliya boshqarmasiga topshirildi.",
+   "payload": {
+    "options": [
+     "Ta’sischilar soni yetarli emas — kamida 50 nafar kerak",
+     "Hujjatlar noto‘g‘ri organga — hokimlikka topshirilgan",
+     "Ta’sischilar yosh talabiga javob bermaydi — 21 yosh kerak",
+     "To‘siq yo‘q — 20 nafar ta’sischi yetarli, ro‘yxatdan o‘tadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Yosh talabi (18+) bajarilgan, organ ham to‘g‘ri tanlangan (mahalliy tashkilot — viloyat adliya boshqarmasi). Yagona muammo — 45 nafar talab etilgan 50 nafardan kam.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2045,
+   "type": "matching",
+   "stem": "Modda va uning mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "7-modda",
+     "8-modda",
+     "11-modda",
+     "21-modda"
+    ],
+    "right": [
+     "Diniy tashkilotni tashkil etish",
+     "Dinning davlatdan ajratilganligi",
+     "Ta’lim tizimi va din",
+     "Hujjatlarni ko‘rib chiqish muddatlari"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "Modda raqami va mazmunini bog‘lash — imtihonda tez-tez uchraydigan topshiriq.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2286,
+   "type": "case",
+   "stem": "Qanday muammo yuzaga keladi?",
+   "context": "Diniy tashkilot ta’sis yig‘ilishini 2026-yil 10-yanvarda o‘tkazdi, ammo ro‘yxatdan o‘tkazish to‘g‘risidagi murojaatni faqat 2026-yil 20-avgustda yubordi.",
+   "payload": {
+    "options": [
+     "Muammo yo‘q — murojaat qilish muddati qonunda cheklanmagan",
+     "Olti oylik muddat o‘tib ketgan — murojaat qabul qilinmaydi",
+     "Uch oylik muddat buzilgan — murojaat qaytarib yuboriladi",
+     "Bir oylik muddat buzilgan — murojaat ko‘rilmasdan qoldiriladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-modda: murojaat ta’sis yig‘ilishidan keyin olti oy ichida yuborilishi kerak. 10-yanvardan 20-avgustgacha 7 oydan ko‘proq vaqt o‘tgan.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2423,
+   "type": "single",
+   "stem": "11-moddaga ko‘ra diniy tashkilot qanday shakllarda tashkil etilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Markaziy boshqaruv organi",
+     "Diniy ta’lim muassasasi",
+     "Mahalliy diniy tashkilot",
+     "Diniy siyosiy partiya"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Diniy siyosiy partiya tuzish “Siyosiy partiyalar to‘g‘risida”gi qonunning 3-moddasi bilan taqiqlangan.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2468,
+   "type": "single",
+   "stem": "Mahalliy diniy tashkilot ta’sischilari uchun yosh talabi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21 yoshdan",
+     "16 yoshdan",
+     "18 yoshga to‘lgan bo‘lishi",
+     "Yosh chegarasi yo‘q"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-modda: ta’sischilar 18 yoshga to‘lgan, tegishli tuman (shahar) hududida doimiy yashovchi fuqarolar bo‘lishi shart.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2504,
+   "type": "single",
+   "stem": "Diniy tashkilot faoliyatini to‘xtatib turish qaysi organ tomonidan amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prokuratura qarori bilan",
+     "Adliya vazirligi buyrug‘i bilan",
+     "Sud tomonidan",
+     "Hokim farmoyishi bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda: diniy tashkilot faoliyati Konstitutsiya va qonunchilik buzilgan taqdirda SUD tomonidan to‘xtatib turilishi mumkin.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2683,
+   "type": "single",
+   "stem": "Qayta ro‘yxatdan o‘tkazish uchun hujjatlar qancha muddatda ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n besh kun",
+     "Yetti kun",
+     "Bir oy",
+     "Ikki oy"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "21-modda: qayta ro‘yxatdan o‘tkazish — o‘n besh kunlik muddatda.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2795,
+   "type": "single",
+   "stem": "Qonunning yangi tahriridagi asosiy o‘zgarishlardan biri qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Diniy tashkilotlarni ro‘yxatga olish bekor qilinib, xabardor qilish tartibi joriy etilgani",
+     "Moddalar soni 23 tadan 30 taga oshirilgani va ta’sischilar soni 50 dan 100 ga oshirilgani",
+     "Moddalar soni 23 tadan 35 taga oshirilgani va ta’sischilar soni 100 dan 50 ga tushirilgani",
+     "Diniy ta’lim to‘liq taqiqlangani va ta’sischilar soni 100 dan 200 ga oshirilgani"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2021-yilgi tahrirda moddalar soni 23 → 35 ga oshgan, mahalliy diniy tashkilot ta’sischilari soni 100 → 50 ga tushirilgan.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2860,
+   "type": "fill_blank",
+   "stem": "Diniy tashkilot faoliyati ___ tomonidan to‘xtatib turiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "hokimlik",
+     "prokuratura",
+     "sud",
+     "Adliya vazirligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda: faqat sud.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2902,
+   "type": "single",
+   "stem": "Diniy ta’lim muassasasi qachondan faoliyat yuritish huquqini oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Rahbar tayinlangan va ustav imzolanganidan keyin",
+     "Ustav tasdiqlangan va bino ajratilganidan keyin",
+     "Ro‘yxatdan o‘tgan va litsenziya olganidan keyin",
+     "Ta’sis yig‘ilishi o‘tkazilgan kundan boshlab"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "11-modda: diniy ta’lim muassasasi ro‘yxatdan o‘tkazilgandan VA vakolatli organning litsenziyasini olganidan keyin faoliyat huquqini oladi.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2956,
+   "type": "single",
+   "stem": "23-moddaga ko‘ra ro‘yxatdan o‘tkazishni rad etish asoslarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirish maqsadi",
+     "Diniy adovatni targ‘ib qilish maqsadi",
+     "Tuzish tartibining buzilishi yoki hujjatlarda nomuvofiqlik",
+     "Ta’sischilar sonining 100 nafardan kam bo‘lishi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. 4 noto‘g‘ri: joriy tahrirda talab 50 nafar, 100 emas.",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2967,
+   "type": "single",
+   "stem": "Ta’lim tizimi va din munosabati qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har maktab o‘zi hal qiladi",
+     "Ta’lim tizimi dinga asoslangan",
+     "Faqat oliy ta’limda ajratilgan",
+     "Ta’lim tizimi dindan ajratilgan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-modda: ta’lim tizimi dindan ajratilgan; o‘quv dasturlariga diniy fanlar kiritilishiga yo‘l qo‘yilmaydi (diniy ta’lim muassasalari bundan mustasno).",
+   "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 24,
+   "type": "fill_blank",
+   "stem": "Siyosiy partiyalar ___ vazirligi tomonidan ro‘yxatga olinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya",
+     "Iqtisodiyot",
+     "Moliya",
+     "Ichki ishlar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "8-modda: Adliya vazirligi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 29,
+   "type": "matching",
+   "stem": "Modda va uning mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "3-modda",
+     "4-modda",
+     "6-modda",
+     "8-modda"
+    ],
+    "right": [
+     "Partiyani ro‘yxatdan o‘tkazish",
+     "Siyosiy partiyani tuzish tartibi",
+     "Tuzish prinsiplari va taqiqlangan partiyalar",
+     "Partiyaga a’zolik va cheklovlar"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   "explanation": "Modda raqami va mazmuni bog‘lanishi imtihonda ko‘p so‘raladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 34,
+   "type": "single",
+   "stem": "3-moddaga ko‘ra tuzilishi va faoliyati taqiqlangan partiyalarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilgan",
+     "Urushni, ijtimoiy, milliy, irqiy va diniy adovatni targ‘ib qiluvchi",
+     "Milliy va diniy ruhdagi partiyalar",
+     "Ekologik masalalarni ko‘taruvchi partiyalar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Ekologik yo‘nalishdagi partiya taqiqlanmaydi — aksincha, O‘zbekistonda Ekologik partiya faoliyat yuritadi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 68,
+   "type": "single",
+   "stem": "Chet davlatlarning siyosiy partiyalarini O‘zbekiston hududida tashkil etish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi ruxsati bilan",
+     "Faqat ilmiy maqsadda",
+     "Ha, akkreditatsiya bilan",
+     "Yo‘q, yo‘l qo‘yilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-modda (2024-yil o‘zgartirishi): O‘zbekiston hududida xorijiy davlatlarning siyosiy partiyalarini va ularning bo‘linmalarini tashkil etishga yo‘l qo‘yilmaydi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 89,
+   "type": "matching",
+   "stem": "Raqam va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "20 000",
+     "8",
+     "50",
+     "3 oy"
+    ],
+    "right": [
+     "Tashkiliy qo‘mita faoliyat muddati",
+     "Kamida shuncha hududiy subyekt",
+     "Tashabbuskorlar soni",
+     "Talab etiladigan imzolar soni"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "Bu to‘rt ko‘rsatkich — qonunning kalit raqamlari; ularni chalkashtirmaslik kerak.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 325,
+   "type": "single",
+   "stem": "Siyosiy partiyani tuzish uchun kamida nechta hududiy subyektdan imzo talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sakkizta",
+     "To‘rtta",
+     "O‘n to‘rttta",
+     "Oltita"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-modda: kamida sakkizta hududiy subyektda (viloyatda), shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahrida yashovchi fuqarolar imzosi talab etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 351,
+   "type": "single",
+   "stem": "6-moddaga ko‘ra partiya tuzishga oid to‘g‘ri raqamlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Kamida 20 000 fuqaro imzosi",
+     "Kamida 8 ta hududiy subyekt",
+     "Tashabbuskorlar kamida 50 kishi",
+     "Tashabbuskorlar kamida 100 kishi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Tashabbuskorlar soni 50 kishi (100 emas).",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 628,
+   "type": "fill_blank",
+   "stem": "Tashkiliy qo‘mita uzog‘i bilan ___ faoliyat ko‘rsatishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir yil",
+     "uch oy",
+     "bir oy",
+     "olti oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda: uch oy.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 665,
+   "type": "single",
+   "stem": "8-moddaga ko‘ra ro‘yxatdan o‘tkazish uchun taqdim etiladigan hujjatlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Rahbar organning kamida uch a’zosi imzolagan ariza",
+     "Ustav va dastur",
+     "Ta’sis s’ezdi yoki konferensiyasining bayoni",
+     "Barcha a’zolarning pasport nusxalari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Barcha a’zolarning pasport nusxasi talab etilmaydi; 20 000 fuqaroning imzolangan ro‘yxati taqdim etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 725,
+   "type": "single",
+   "stem": "Partiyaga mansubligiga ko‘ra fuqaroga imtiyoz berish qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Taqiqlanadi",
+     "Faqat davlat xizmatida mumkin",
+     "Ruxsat etiladi",
+     "Partiya ustaviga bog‘liq"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-modda: partiyaga mansubligiga ko‘ra fuqaroning huquqlarini cheklash ham, unga imtiyoz yoki ustunlik berish ham taqiqlanadi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 883,
+   "type": "case",
+   "stem": "Bu talab qonuniymi?",
+   "context": "Xususiy korxona rahbari xodimlaridan ish vaqtida partiya nomidan siyosiy tashviqot olib borishni talab qildi.",
+   "payload": {
+    "options": [
+     "Yo‘q — bunday talab qonun bilan man etilgan",
+     "Ha — ish beruvchi bunday talab qo‘yishga haqli",
+     "Ha — faqat saylov kampaniyasi davrida mumkin",
+     "Ha — agar xodimlar yozma rozilik bergan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-modda: xususiy ish beruvchilarning o‘z xodimlaridan mehnat vazifalarini bajarayotgan paytda partiya nomidan siyosiy faoliyat bilan shug‘ullanishni talab qilishi man etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1028,
+   "type": "fill_blank",
+   "stem": "Imzolar kamida ___ ta hududiy subyektdan yig‘ilishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "to‘rt",
+     "olti",
+     "o‘n to‘rt",
+     "sakkiz"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-modda: kamida sakkizta viloyat, shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahri.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1116,
+   "type": "single",
+   "stem": "Hisob palatasi mansabdor shaxslariga partiya a’zoligi bo‘yicha qanday cheklov bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Cheklov yo‘q",
+     "Faqat bitta partiyaga a’zo bo‘lishadi",
+     "Adliya vazirligi ruxsati bilan a’zo bo‘lishadi",
+     "Ular partiyaga a’zo bo‘la olmaydilar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "4-modda 2020-yilgi o‘zgartirish bilan Hisob palatasi mansabdor shaxslari ham a’zo bo‘la olmaydiganlar ro‘yxatiga kiritilgan.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1127,
+   "type": "single",
+   "stem": "Qaror qabul qilingandan keyin u qancha muddat ichida partiyaga beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir oy",
+     "O‘n kun",
+     "Yetti kun",
+     "Uch kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-modda: qaror qabul qilingach, uzog‘i bilan uch kun muddat ichida partiya rahbar organiga beriladi yoki pochta orqali jo‘natiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1173,
+   "type": "single",
+   "stem": "Ustav qabul qilingan kundan boshlab hujjatlar qancha muddat ichida topshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch oy",
+     "O‘n kun",
+     "Olti oy",
+     "Bir oy"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-modda: ustav qabul qilingan kundan e’tiboran bir oy muddat ichida hujjatlar taqdim etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1224,
+   "type": "single",
+   "stem": "Ro‘yxatdan o‘tkazish to‘g‘risidagi ariza qancha muddatda ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n kun",
+     "Bir oy",
+     "Yigirma kun",
+     "Uch oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-modda: ariza u tushgan kundan boshlab bir oy muddat ichida ko‘rib chiqiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1501,
+   "type": "single",
+   "stem": "Bir fuqaro bir vaqtning o‘zida nechta siyosiy partiyaga a’zo bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat bittaga",
+     "Cheklov yo‘q",
+     "Ikkita",
+     "Uchtagacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-modda: O‘zbekiston Respublikasi fuqarosi bir paytning o‘zida faqat bitta siyosiy partiyaga a’zo bo‘lishi mumkin.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1666,
+   "type": "single",
+   "stem": "Tashkiliy qo‘mita eng ko‘pi bilan qancha muddat faoliyat ko‘rsatish huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir oy",
+     "Uch oy",
+     "Olti oy",
+     "Bir yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda: tashkiliy qo‘mita tuzilgan kundan boshlab uzog‘i bilan uch oy faoliyat ko‘rsatish huquqiga ega.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1738,
+   "type": "single",
+   "stem": "Diniy asosda siyosiy partiya tuzish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat referendum orqali",
+     "Ha, Adliya vazirligi ruxsati bilan",
+     "Ha, cheklovsiz",
+     "Yo‘q, taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3-modda: milliy va diniy ruhdagi partiyalarni tuzish va ularning faoliyat ko‘rsatishi taqiqlanadi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1840,
+   "type": "single",
+   "stem": "Siyosiy partiyani qaysi organ davlat ro‘yxatidan o‘tkazadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi",
+     "Markaziy saylov komissiyasi",
+     "Adliya vazirligi",
+     "Oliy Majlis"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "8-modda: siyosiy partiyalar O‘zbekiston Respublikasi Adliya vazirligi tomonidan ro‘yxatga olinadi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1857,
+   "type": "case",
+   "stem": "Ro‘yxatdan o‘tkazishga to‘sqinlik qiladigan sabab nima?",
+   "context": "Bir guruh fuqarolar yangi partiya tuzmoqchi. Tashabbuskorlar 45 kishi. Ular 22 000 imzo yig‘ishdi, imzolar 10 ta hududdan olingan. Ta’sis s’ezdi o‘tkazildi.",
+   "payload": {
+    "options": [
+     "Hech qanday to‘siq yo‘q — 20 nafar tashabbuskor yetarli",
+     "Tashabbuskorlar soni yetarli emas — kamida 50 kishi kerak",
+     "Hududlar soni yetarli emas — kamida 8 ta hudud kerak",
+     "To‘siq yo‘q — ro‘yxatdan o‘tish uchun ustav va dastur yetarli"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Imzolar (22 000 > 20 000) va hududlar (10 > 8) talabga javob beradi. Muammo — tashabbuskorlar: 45 kishi qonundagi 50 kishidan kam.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1950,
+   "type": "single",
+   "stem": "5-moddaga ko‘ra davlat organlarining partiya ichki ishlariga aralashuvi qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ruxsat etiladi",
+     "Faqat saylov davrida mumkin",
+     "Man etiladi",
+     "Prokuratura ruxsati bilan mumkin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5-modda: davlat hokimiyati va boshqaruv organlari, korxona va tashkilotlarning partiya ichki ishlariga aralashishi man etiladi. Ayni paytda partiyalarning davlat organlari faoliyatiga aralashuviga ham yo‘l qo‘yilmaydi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1975,
+   "type": "single",
+   "stem": "4-moddaga ko‘ra siyosiy partiyaga a’zo bo‘la olmaydigan shaxslarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Sudyalar",
+     "Prokurorlar va prokuratura tergovchilari",
+     "Harbiy xizmatchilar",
+     "Oliy ta’lim muassasasi o‘qituvchilari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. O‘qituvchilarga cheklov yo‘q. Ro‘yxatga yana Hisob palatasi mansabdorlari, ichki ishlar, Milliy gvardiya, davlat xavfsizlik xizmati xodimlari, chet el fuqarolari kiradi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1981,
+   "type": "single",
+   "stem": "Tashkiliy qo‘mita Adliya vazirligiga qanday ma’lumotlarni xabar qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "O‘z tashabbusi va qo‘mita tarkibi",
+     "Rahbari (yetakchisi) va joylashgan manzili",
+     "Ta’sis s’ezdi chaqiriladigan sana",
+     "Partiya moliyaviy hisoboti"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Moliyaviy hisobot bu bosqichda talab etilmaydi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2029,
+   "type": "single",
+   "stem": "“Siyosiy partiyalar to‘g‘risida”gi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996-yil 26-dekabr",
+     "2003-yil 12-dekabr",
+     "1998-yil 1-may",
+     "1991-yil 15-fevral"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonun 577-I raqami bilan 1996-yil 26-dekabrda qabul qilingan; keyinchalik bir necha bor o‘zgartirilgan.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2074,
+   "type": "single",
+   "stem": "Tashkiliy qo‘mita tuzilgan kundan boshlab necha kun ichida Adliya vazirligiga xabar qilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n kun",
+     "O‘ttiz kun",
+     "Uch kun",
+     "Yetti kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-modda: tashkiliy qo‘mita o‘zi tuzilgan kundan boshlab yetti kunlik muddatdan kechiktirmay Adliya vazirligiga yozma ravishda xabar qiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2133,
+   "type": "single",
+   "stem": "Siyosiy partiya qayerda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis palatalari majlisida",
+     "Adliya vazirligi hay’at majlisida",
+     "Ta’sis s’ezdi yoki konferensiyasida",
+     "Mahalla fuqarolar yig‘inida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-modda: siyosiy partiya ta’sis s’ezdida yoki konferensiyasida tuziladi; unda ustav va dastur qabul qilinadi, saylab qo‘yiladigan organlar tuziladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2248,
+   "type": "fill_blank",
+   "stem": "Partiya tuzish tashabbuskorlari kamida ___ kishidan iborat bo‘lishi lozim.",
+   "context": null,
+   "payload": {
+    "options": [
+     "50",
+     "20",
+     "100",
+     "200"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-modda: kamida ellik kishi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2343,
+   "type": "single",
+   "stem": "Partiya tadbirlari qachon va qanday mablag‘ hisobidan o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A’zolarning ishdan tashqari vaqtida, partiya mablag‘i hisobidan",
+     "Istalgan vaqtda, shu jumladan ish vaqtida, homiylar hisobidan",
+     "A’zolarning ish vaqtida, davlat budjeti mablag‘lari hisobidan",
+     "A’zolarning ish vaqtida, partiyaning o‘z mablag‘i hisobidan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-modda: partiya tadbirlari asosan a’zolarning ishdan tashqari vaqtida va partiya mablag‘i hisobidan amalga oshiriladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2389,
+   "type": "single",
+   "stem": "Siyosiy partiya tuzish tashabbuskorlari kamida nechta shaxsdan iborat bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "100 kishi",
+     "50 kishi",
+     "20 kishi",
+     "500 kishi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda: tashabbuskorlar kamida ellik kishidan iborat bo‘lib, tashkiliy qo‘mita tuzishlari lozim. Bu 20 000 imzo talabidan alohida ko‘rsatkich.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2467,
+   "type": "case",
+   "stem": "Qanday qoida buzildi?",
+   "context": "Amaldagi sudya siyosiy partiyaga a’zo bo‘lish uchun ariza topshirdi. Partiya raisi uni qabul qildi.",
+   "payload": {
+    "options": [
+     "Sudya faqat bitta partiyaga a’zo bo‘lishi mumkin edi",
+     "Faqat Adliya vazirligi ruxsati kerak edi",
+     "Sudyalar siyosiy partiyaga a’zo bo‘la olmaydi",
+     "Qoida buzilmadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "4-modda: sudyalar siyosiy partiyalarga a’zo bo‘la olmaydigan shaxslar ro‘yxatining birinchi bandida keltirilgan.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2477,
+   "type": "single",
+   "stem": "Partiya apparati xodimlariga qanday qonunchilik tatbiq etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday qonunchilik tatbiq etilmaydi — faqat partiya qarorlari",
+     "Davlat fuqarolik xizmati to‘g‘risidagi qonunchilik va unga oid nizomlar",
+     "Mehnat, ijtimoiy ta’minot va ijtimoiy sug‘urta to‘g‘risidagi qonunchilik",
+     "Faqat partiya ustavi va ichki nizomlar, mehnat qonunchiligisiz"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5-modda: partiya apparati xodimlariga mehnat to‘g‘risidagi, ijtimoiy ta’minot va ijtimoiy sug‘urta haqidagi qonunchilik tatbiq etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2555,
+   "type": "single",
+   "stem": "3-moddaga ko‘ra siyosiy partiyalar qanday prinsiplar asosida tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Xohish-irodani erkin bildirish",
+     "Partiyaga ixtiyoriy kirish va undan chiqish",
+     "A’zolarning teng huquqliligi, o‘zini o‘zi boshqarish",
+     "Davlat organlariga bo‘ysunish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Partiyalar davlat organlariga bo‘ysunmaydi; aksincha, 5-moddaga ko‘ra davlat organlarining partiya ichki ishlariga aralashishi man etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

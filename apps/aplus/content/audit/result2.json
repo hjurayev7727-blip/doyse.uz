@@ -1,0 +1,60 @@
+{
+  "batch": 2,
+  "checked": 110,
+  "items": [
+    {
+      "id": 3258,
+      "verdict": "fix",
+      "severity": "medium",
+      "issue": "JK 109-moddasining 1-qismi 2024-yil ZRU-972 bilan chiqarilgan; qasddan yengil shikast (sog‘liqning qisqa muddatga buzilishi, eng ko‘p 1 yil) endi 109-moddaning 2-qismida. Javob o‘zgarmaydi.",
+      "changes": {
+        "stem": "Avval sudlanmagan Farruh ikki jinoyat sodir etdi: o‘g‘rilik (JK 169-moddasi 2-qismi, eng ko‘p jazo — 5 yil ozodlikdan mahrum qilish) uchun unga 4 yil 6 oy, qasddan badanga yengil shikast yetkazish (109-moddaning 2-qismi, eng ko‘p jazo — 1 yil) uchun 1 yil ozodlikdan mahrum qilish tayinlandi. JK 59-moddasiga ko‘ra uzil-kesil jazo ko‘pi bilan qancha bo‘lishi mumkin?",
+        "explanation": "Ikkala jinoyat ham ijtimoiy xavfi katta bo‘lmagan (109-2) va uncha og‘ir bo‘lmagan (169-2) toifaga kiradi (JK 15-m.). JK 59-moddasining ikkinchi qismiga ko‘ra bunday majmuida uzil-kesil jazo eng og‘ir jinoyat uchun nazarda tutilgan eng ko‘p jazodan — 5 yildan ortiq bo‘lmasligi kerak. 5 yil 6 oy — cheklovsiz to‘la qo‘shish; 4 yil 6 oy — faqat qoplash natijasi, maksimum emas."
+      },
+      "evidence": "lex.uz/docs/111457, 109-modda: «(109-moddaning birinchi qismi 2024-yil 7-oktyabrdagi ZRU-972-son Qonun bilan chiqarilgan)»; 2-qism sanksiyasi — «bir yilgacha ozodlikdan mahrum qilish»."
+    },
+    {
+      "id": 3176,
+      "verdict": "fix",
+      "severity": "medium",
+      "issue": "Qoida JPK 243-moddasida emas, 226-moddasida (ushlab turish muddati); 10 kun qamoqqa olingan kundan emas, gumon qilinuvchi USHLANGAN kundan hisoblanadi. Javob (10) to‘g‘ri.",
+      "changes": {
+        "stem": "Ushlab turilgan gumon qilinuvchiga nisbatan sud alohida hollarda qamoqqa olish tarzidagi ehtiyot chorasini qo‘llagan bo‘lsa, JPK 226-moddasiga ko‘ra unga ushlangan kundan e’tiboran necha kun ichida ayblov e’lon qilinishi kerak?",
+        "explanation": "JPK 226-moddasi: alohida hollarda ushlab turilgan gumon qilinuvchiga nisbatan sud qamoqqa olish, uy qamog‘i yoki garov tarzidagi ehtiyot chorasini qo‘llashi mumkin; bunda unga ushlangan kundan e’tiboran o‘n kun ichida ayblov e’lon qilinishi kerak, aks holda ehtiyot chorasi bekor qilinadi va shaxs ozod etiladi.",
+        "source_note": "Jinoyat-protsessual kodeksi, 226-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "evidence": "lex.uz/uz/docs/111460, 226-modda: «...гумон қилинувчига у ушланган кундан эътиборан ўн кун ичида айблов эълон қилиниши керак»; 243-moddada bunday qoida yo‘q."
+    },
+    {
+      "id": 3068,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Imlo xatosi: «stavi» → «staji».",
+      "changes": {
+        "stem": "Agar shu xodimning ushbu ish beruvchidagi staji 4 yil bo‘lganida, nafaqa o‘rtacha oylik ish haqining kamida necha foizini tashkil etardi?"
+      },
+      "evidence": "MK 173-modda (lex.uz/uz/docs/6257288): 3–5 yil stajda — kamida 75 foiz; javob to‘g‘ri."
+    },
+    {
+      "id": 3029,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Ish beruvchi turi ko‘rsatilmagan: mikrofirma (MK 506) va yakka tartibdagi tadbirkor (MK 511) xodimlari uchun ogohlantirish muddati 7 kalendar kun — bunda boshqa javob chiqadi. Kontekst aniqlashtirildi.",
+      "changes": {
+        "stem": "Muddatsiz mehnat shartnomasi bo‘yicha ishlayotgan dasturchi Jasur ishdan ketish to‘g‘risidagi yozma arizasini 2026-yil 3-martda ish beruvchi — «Soft-Line» MChJga (mikrofirma emas) topshirdi va u shu kuni qabul qilindi. Tomonlar ogohlantirish muddatini qisqartirish haqida kelishmagan. Ogohlantirish muddatining oxirgi kuni qaysi?"
+      },
+      "evidence": "MK 160-modda: «...ўн тўрт календарь кун олдин...», muddat ariza olinganidan keyingi kundan boshlanadi; 506, 511-moddalar: «етти календарь кун олдин»."
+    },
+    {
+      "id": 3474,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "MK 408-moddasining 3-qismidagi istisno (shartnoma vaqtincha yo‘q xodim o‘rniga tuzilgan bo‘lsa, boshqa ishga o‘tkazish imkoni bo‘lmaganda bekor qilish mumkin) inobatga olinmagan — kontekstga shart qo‘shildi.",
+      "changes": {
+        "stem": "Muddatli mehnat shartnomasi 2026-yil 30-iyunda tugaydigan laborant Nargiza (shartnoma vaqtincha yo‘q xodim o‘rniga tuzilmagan) yozma ariza va homiladorligini tasdiqlovchi tibbiy ma’lumotnoma taqdim etdi. Mehnat kodeksiga ko‘ra ish beruvchi qanday yo‘l tutishi SHART?"
+      },
+      "evidence": "lex.uz/uz/docs/6257288, 408-modda 2–3-qismlar: muddat homiladorlik (ta’til) tugaguncha uzaytiriladi; vaqtincha yo‘q xodim o‘rniga tuzilgan shartnoma bundan mustasno."
+    }
+  ],
+  "polls": []
+}

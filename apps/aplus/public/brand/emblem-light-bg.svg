@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 190" width="404" height="380"><defs>
+  <linearGradient id="dBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#8BE6FF"/><stop offset=".3" stop-color="#3CC8F0"/><stop offset="1" stop-color="#1F7AE0"/></linearGradient>
+  <linearGradient id="dBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F94EC"/><stop offset="1" stop-color="#1450B8"/></linearGradient>
+  <linearGradient id="dGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E7AE"/><stop offset=".45" stop-color="#E5C46E"/><stop offset="1" stop-color="#B8902F"/></linearGradient>
+  <linearGradient id="lBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#3CC8F0"/><stop offset=".4" stop-color="#1F7AE0"/><stop offset="1" stop-color="#1450B8"/></linearGradient>
+  <linearGradient id="lBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F7AE0"/><stop offset="1" stop-color="#0F3F96"/></linearGradient>
+  <linearGradient id="lGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2BC57"/><stop offset=".5" stop-color="#C9A043"/><stop offset="1" stop-color="#8C6A1E"/></linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3CC8F0" stop-opacity=".5"/><stop offset="1" stop-color="#3CC8F0" stop-opacity="0"/></radialGradient>
+
+  <!-- Shakllar (bitta joyda — har versiya faqat bo'yoqni almashtiradi) -->
+  <path id="legL" d="M98 22 L46 170 L68 170 L102 70 Z"/>
+  <path id="legR" d="M98 22 L120 22 L174 170 L146 170 L106 52 Z"/>
+  <path id="hiR"  d="M110 26 L118 26 L164 160 L158 160 Z"/>
+  <path id="star" d="M101 64 C103 79 105 81 119 83 C105 85 103 87 101 103 C99 87 97 85 83 83 C97 81 99 79 101 64 Z"/>
+  <path id="beam" d="M24 112 C52 95 75 95 101 111 C127 127 150 127 178 111"/>
+  <path id="strings" d="M31 109 L19 142 M31 109 L43 142 M171 109 L159 142 M171 109 L183 142"/>
+  <path id="pans" d="M12 142 L50 142 C48 155 40 161 31 161 C22 161 14 155 12 142 Z M152 142 L190 142 C188 155 180 161 171 161 C162 161 154 155 152 142 Z"/>
+
+  
+  
+  
+  
+</defs>
+    <use href="#legL" fill="url(#lBlueIn)"/><use href="#legR" fill="url(#lBlue)"/>
+    <use href="#hiR" fill="#FFFFFF" opacity=".28"/>
+    <use href="#star" fill="url(#lGold)"/>
+    <use href="#beam" fill="none" stroke="url(#lGold)" stroke-width="10" stroke-linecap="round"/>
+    <use href="#beam" fill="none" stroke="#FFF1C2" stroke-width="2" stroke-linecap="round" opacity=".5" transform="translate(0 -2.5)"/>
+    <use href="#strings" stroke="url(#lGold)" stroke-width="1.8" fill="none"/>
+    <use href="#pans" fill="url(#lGold)"/>
+  </svg>

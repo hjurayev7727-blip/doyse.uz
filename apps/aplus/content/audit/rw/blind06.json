@@ -1,0 +1,742 @@
+{
+ "items": [
+  {
+   "id": 3065,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11, 12-moddalari) Ayni bir shaxs O‘zbekiston Respublikasi Bosh prokurori lavozimini surunkasiga eng ko‘pi bilan necha yil egallashi mumkin? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3066,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Yunusobod tumani prokurori Jasur Karimov 2026-yil noyabr oyining ish rejasini tuzmoqda. Qonunga ko‘ra u sodir etilgan yoki tayyorlanayotgan jinoyatlar haqidagi arizalar va xabarlarni qabul qilish, ro‘yxatdan o‘tkazish hamda hal etish to‘g‘risidagi qonun talablarining ijrosini noyabr oyi davomida kamida necha marta tekshirishi shart? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3096,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) O‘zbekiston Respublikasi Bosh prokurorining axborot va hisobot taqdim etish davriyligini moslashtiring: I — Prezidentga qonuniylik hamda jinoyatchilikka qarshi kurashning holati to‘g‘risida; II — Prezidentga o‘ta og‘ir jinoyatlar va favqulodda hodisalar to‘g‘risida; III — Prezidentga prokuratura organlari amalga oshirgan ishlar to‘g‘risida; IV — Oliy Majlis Senatiga o‘z faoliyati haqida hisobot.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) muntazam ravishda",
+     "2) zudlik bilan",
+     "3) har olti oyda",
+     "4) har chorakda"
+    ],
+    "options": [
+     "I – 1; II – 2; III – 4; IV – 3",
+     "I – 4; II – 2; III – 3; IV – 1",
+     "I – 1; II – 2; III – 3; IV – 1",
+     "I – 1; II – 4; III – 3; IV – 3"
+    ]
+   }
+  },
+  {
+   "id": 3139,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Quyidagilardan qaysilari Qonunda prokuror nazorati hujjatlari sifatida nomlangan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) protest",
+     "2) ajrim",
+     "3) taqdimnoma",
+     "4) ariza",
+     "5) ogohlantiruv"
+    ],
+    "options": [
+     "1, 3, 4, 5",
+     "1, 2, 3, 5",
+     "1, 3, 5",
+     "2, 3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3158,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43¹-moddasi) Tuman prokuraturasi tergovchisi Sherzod Aliyev bir necha rejani ko‘rib chiqmoqda. Ulardan qaysi biri Qonunda belgilangan cheklovlarga ZID EMAS?",
+   "context": null,
+   "payload": {
+    "options": [
+     "xorijda stajirovka o‘tash uchun chet el bankida hisobvaraq ochish",
+     "do‘stining mas’uliyati cheklangan jamiyatiga muassis bo‘lib kirish",
+     "chet davlatda doimiy yashash huquqini beruvchi hujjat olishga murojaat qilish",
+     "haq evaziga yuridik konsalting xizmatlarini ko‘rsatib borish"
+    ]
+   }
+  },
+  {
+   "id": 3204,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15, 16, 18-moddalari) Lavozimga tayinlash tartibini moslashtiring: I — O‘zbekiston Respublikasi Harbiy prokurori; II — Qoraqalpog‘iston Respublikasi prokurori; III — Toshkent shahar prokurori; IV — Iqtisodiy jinoyatlarga qarshi kurashish departamenti boshlig‘ining o‘rinbosari.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Bosh prokuror tomonidan",
+     "2) Bosh prokurorning taqdimiga binoan Prezident tomonidan",
+     "3) departament boshlig‘ining taqdimnomasiga binoan Bosh prokuror tomonidan",
+     "4) Bosh prokuror bilan kelishilgan holda Jo‘qorg‘i Kenges tomonidan"
+    ],
+    "options": [
+     "I – 1; II – 4; III – 2; IV – 3",
+     "I – 2; II – 4; III – 1; IV – 3",
+     "I – 2; II – 1; III – 1; IV – 3",
+     "I – 2; II – 4; III – 1; IV – 1"
+    ]
+   }
+  },
+  {
+   "id": 3261,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38, 41-moddalari) Chilonzor tumani prokurori tuman hokimining qarori ustidan hokimning o‘ziga protest keltirdi, biroq hokim protestni rad etdi. Ushbu holat bo‘yicha quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) prokuror qarorni g‘ayriqonuniy deb e’tirof etish to‘g‘risidagi ariza bilan sudga murojaat etishga haqli",
+     "2) ariza protest rad etilganligi haqidagi xabar olingan paytdan boshlab bir oylik muddat ichida berilishi mumkin",
+     "3) sudga ariza berilishi protest keltirilgan qarorning amal qilishini to‘xtatmaydi",
+     "4) prokurorning arizasidan umumiy tartibda davlat boji undiriladi",
+     "5) protest kelib tushgan vaqtdan boshlab o‘n kunlik muddatdan kechiktirmay ko‘rib chiqilishi shart edi"
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 3285,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43-moddasi) O‘zbekiston Respublikasi Transport prokurori lavozimiga tayinlanadigan shaxs kamida necha yoshda bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3286,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Farg‘ona viloyati prokurori besh yillik vakolat muddatiga tayinlandi. Uning faoliyati shu vakolat muddati ichida yuqori turuvchi prokuror tomonidan kamida necha marta kompleks o‘rganib chiqilishi kerak? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3319,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 50-moddasi) Prokuratura xodimi Dilnoza Rahimovaning ish staji 2026-yil 1-oktabr holatiga roppa-rosa 20 yil. Shu kuni beriladigan haq to‘lanadigan yillik ta’tilining (asosiy va qo‘shimcha) jami davomiyligi necha kalendar kun?",
+   "context": null,
+   "payload": {
+    "options": [
+     "35 kun",
+     "45 kun",
+     "30 kun",
+     "40 kun"
+    ]
+   }
+  },
+  {
+   "id": 3376,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Prokuratura organlari tizimida qaysi prokuraturalar viloyat prokuraturalariga tenglashtirilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Harbiy va Transport prokuraturalari",
+     "hududiy harbiy, transport va ixtisoslashtirilgan prokuraturalar",
+     "Qoraqalpog‘iston Respublikasi va Toshkent shahar prokuraturalari",
+     "tuman va shahar prokuraturalari hamda hududiy transport prokuraturalari"
+    ]
+   }
+  },
+  {
+   "id": 3411,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Tuman prokurori «Bahor» MChJning xo‘jalik faoliyatiga bevosita aralashib, ishlab chiqarish rejasini o‘zgartirishni buyurdi. Prokurorning bu harakati qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "qonuniy — prokuror talablari hamma uchun majburiy",
+     "qonuniy — agar korxonada davlat ulushi bo‘lsa",
+     "yo‘l qo‘yilmaydi — bunday aralashuv taqiqlangan",
+     "yo‘l qo‘yiladi — faqat Bosh prokuror roziligi bilan"
+    ]
+   }
+  },
+  {
+   "id": 3448,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Samarqand viloyati prokuraturasi hay’atining tarkibi viloyat prokurorining taqdimnomasiga binoan kim tomonidan tasdiqlanadi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3449,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18¹-moddasi) Bosh prokuratura huzuridagi Majburiy ijro byurosining direktori lavozimiga ko‘ra kim hisoblanadi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3466,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) «Zarafshon» AJ rahbari prokurorning hujjatlarni taqdim etish haqidagi talabi ustidan yuqori turuvchi prokurorga shikoyat qildi. Shikoyat berilishi talab ijrosiga qanday ta’sir qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "shikoyat ko‘rib chiqilgunga qadar talab ijrosi to‘xtatiladi",
+     "ijro faqat sud ajrimi bilan to‘xtatilishi mumkin",
+     "talab shikoyat berilgan paytdan bekor bo‘ladi",
+     "shikoyat qilinishi talab ijrosini to‘xtatib qo‘ymaydi"
+    ]
+   }
+  },
+  {
+   "id": 3505,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) Qonunda belgilangan qasamyod matniga ko‘ra prokuror yoki tergovchi lavozimiga birinchi marta tayinlanayotgan shaxs o‘z xizmat vazifalarini qanday bajarishga qasamyod qiladi? (Matndagi ikki so‘zni yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3506,
+   "type": "open",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) Prokuror yoki tergovchi lavozimiga birinchi marta tayinlanayotgan shaxs tomonidan qasamyod qabul qilish tartibini kim belgilaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3536,
+   "type": "single",
+   "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34, 36-moddalari) Prokurorning sudlardagi vakolatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ayblov xulosasini tasdiqlagan prokuror jinoyat ishi sudda ko‘rish uchun tayinlanguniga qadar uni suddan chaqirib olishga haqli",
+     "2) prokuror sud qarori qonuniy kuchga kirgan har qanday ishni o‘z vakolatlari doirasida suddan talab qilib olishga haqli",
+     "3) keltirilgan protestni faqat protest keltirgan prokurorning o‘zi chaqirib olishi mumkin",
+     "4) protest ishni sudda ko‘rish boshlanganidan keyin ham to‘ldirilishi mumkin",
+     "5) prokuror sudlarda qonuniy kuchga kirgan ishlarning faqat jinoyat ishlari toifasini o‘rganib chiqishga haqli"
+    ],
+    "options": [
+     "1, 2",
+     "1, 3, 5",
+     "2, 4",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 3036,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 3-moddalari) Referendum o‘tkazish chegaralari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) amnistiya va afv etish masalasi referendum predmeti bo‘la olmaydi",
+     "2) butun hududda joriy etilgan favqulodda holat bekor qilinganidan keyin uch oy davomida referendum o‘tkazilmaydi",
+     "3) Davlat budjeti va soliqlar masalasi referendumga qo‘yilishi mumkin",
+     "4) natijalar rasman e’lon qilinganidan olti oy o‘tgach xuddi shunday savolli referendum o‘tkazish mumkin"
+    ],
+    "options": [
+     "1, 3",
+     "1, 2, 4",
+     "1, 2",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3114,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Fuqarolar referendum o‘tkazish tashabbusi huquqini amalga oshirishi uchun referendumda ishtirok etish huquqiga ega fuqarolar umumiy sonining kamida necha foizi imzosi to‘planishi kerak? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3115,
+   "type": "open",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Referendum o‘tkazish tashabbusini qo‘llab-quvvatlovchi imzolarni to‘plash uchun tuziladigan fuqarolar tashabbuskor guruhi kamida necha kishidan iborat bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3273,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Referendumda ovoz beruvchi fuqarolar ro‘yxatiga 22 000 000 kishi kiritilgan. Ovoz berishda 10 800 000 kishi qatnashdi: «ha» — 5 500 000, «yo‘q» — 5 100 000, haqiqiy emas deb topilgan byulletenlar — 200 000. Referendum natijasi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "qaror qabul qilingan — ishtirokchilarning yarmidan ko‘pi yoqlagan",
+     "o‘tmagan deb topiladi — ro‘yxatdagilarning yarmidan kami qatnashgan",
+     "qaror qabul qilinmagan — ro‘yxatdagilarning yarmi yoqlamagan",
+     "ikki hafta ichida takroriy ovoz berish o‘tkazilishi lozim"
+    ]
+   }
+  },
+  {
+   "id": 3323,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12, 14-moddalari) Fuqarolar tashabbuskor guruhi to‘plangan imzo varaqalarini Markaziy saylov komissiyasiga topshirdi. Keyingi bosqichlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) MSK imzo varaqalari tushgan kundan e’tiboran o‘n kun ichida Qonunchilik palatasiga o‘z xulosasini yuboradi",
+     "2) Qonunchilik palatasi materiallarni va mas’ul qo‘mita xulosasini ikki hafta ichida ko‘rib chiqadi",
+     "3) Qonunchilik palatasi tashabbusni rad etsa, xuddi shu mazmundagi masala olti oydan keyin qayta kiritilishi mumkin",
+     "4) ovoz berish palatalar qarorlari e’lon qilinganidan bir oydan ikki oygacha bo‘lgan davrga tayinlanadi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3",
+     "1, 2",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3480,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27, 39, 41-moddalari) Referendumni o‘tkazish va uning natijalari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) MSK referendum yakunlari bo‘yicha qarorni referendumdan keyin ko‘pi bilan o‘n besh kun ichida e’lon qiladi",
+     "2) ovoz beruvchi fuqarolar ro‘yxati, qoida tariqasida, ovoz berish kuniga o‘n kun qolganda hamma tanishishi uchun taqdim etiladi",
+     "3) kasalxonalarda tuzilgan uchastkalarda ro‘yxat ovoz berish kuniga yetti kun qolganida taqdim etiladi",
+     "4) qarorni amalga oshirish uchun normativ-huquqiy hujjat kerak bo‘lsa, davlat hokimiyati organi qaror kuchga kirgan kundan o‘n kun ichida hujjatlar ro‘yxati va tayyorlash muddatini belgilaydi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 4",
+     "2, 4"
+    ]
+   }
+  },
+  {
+   "id": 3041,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 19, 23, 40, 70, 91-moddalari) Qonunchilik palatasi va mahalliy Kengashlarga saylovga tayyorgarlik bosqichlarini Kodeksda belgilangan muddatlarga ko‘ra saylov kunidan eng uzoqdagisidan eng yaqinigacha tartiblang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) uchastka saylov komissiyalari tuziladi",
+     "2) hududiy saylov komissiyalari tuziladi",
+     "3) nomzodlarni ro‘yxatga olish tugallanadi",
+     "4) tuman, shahar saylov komissiyalari tuziladi",
+     "5) deputatlikka nomzodlar ko‘rsatish boshlanadi"
+    ],
+    "options": [
+     "2, 4, 5, 1, 3",
+     "4, 2, 5, 1, 3",
+     "2, 4, 1, 5, 3",
+     "2, 5, 4, 1, 3"
+    ]
+   }
+  },
+  {
+   "id": 3054,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 96¹-moddasi) Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 12 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: K — 4 800 000; L — 2 640 000; M — 1 800 000; N — 1 200 000; O — 900 000; P — 660 000. Yagona saylov okrugi bo‘yicha 75 ta deputatlik o‘rni qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "K — 32, L — 17, M — 12, N — 8, O — 6",
+     "K — 32, L — 18, M — 12, N — 8, O — 5",
+     "K — 31, L — 18, M — 12, N — 8, O — 6",
+     "K — 32, L — 17, M — 11, N — 8, O — 7"
+    ]
+   }
+  },
+  {
+   "id": 3059,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 12-moddasi) Markaziy saylov komissiyasi Oliy Majlis palatalari tomonidan necha nafar a’zodan iborat tarkibda tuziladi? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3060,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 12-moddasi) Markaziy saylov komissiyasi Raisining va uning o‘rinbosarining guvohnomasini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3089,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 29, 44, 57-moddalari) Qonunchilik palatasiga saylov 25-oktabrga tayinlangan. Quyidagi harakatlardan qaysilari Kodeksga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) saylovchi 14-oktabr kuni muddatidan oldin ovoz berdi",
+     "2) saylovchilar ro‘yxati 10-oktabr kuni hamma tanishib chiqishi uchun taqdim etildi",
+     "3) uchastka komissiyasi 21-oktabr kuni saylovchilar ro‘yxatiga o‘zgartish kiritdi",
+     "4) nomzod 23-oktabr kuni saylovchilar bilan tashviqot uchrashuvi o‘tkazdi"
+    ],
+    "options": [
+     "2, 4",
+     "1, 2, 4",
+     "2, 3",
+     "1, 3"
+    ]
+   }
+  },
+  {
+   "id": 3109,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 78, 83, 84-moddalari) Samarqand viloyati bo‘yicha Senat a’zolarini saylash uchun o‘tkazilgan qo‘shma majlisga tegishli Kengashlar deputatlarining umumiy soni 420 nafar, ulardan 284 nafari hozir. 4 o‘ringa nomzodlar olgan ovozlar: A — 250, B — 190, C — 143, D — 142, E — 101. Natija qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A, B, C, D saylanadi — eng ko‘p ovoz olgan to‘rt nomzod",
+     "majlis vakolatsiz — deputatlarning 3/4 qismi hozir emas",
+     "faqat A va B saylanadi; 2 o‘ringa 15 kunda takroriy saylov",
+     "A, B, C saylanadi; 1 o‘ringa shu majlisda takroriy ovoz"
+    ]
+   }
+  },
+  {
+   "id": 3203,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 44-moddasi) Saylov kampaniyasi davomida quyidagi shaxslardan qaysilarining saylovoldi tashviqotini olib borishi TAQIQLANADI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tuman hokimi",
+     "2) viloyat sudi sudyasi",
+     "3) davlat universiteti o‘qituvchisi",
+     "4) uchastka saylov komissiyasi a’zosi",
+     "5) deputatlikka nomzodning ishonchli vakili"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 3217,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 59, 96-moddalari) Prezident saylovi 20-oktabrda o‘tkazildi. Saylovchilar ro‘yxatiga 21 000 000 kishi kiritilgan, ovoz berishda 7 350 000 kishi ishtirok etdi. Uch nomzod olgan ovozlar: A — 3 600 000; B — 2 900 000; C — 850 000. Huquqiy oqibat qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A saylangan — u eng ko‘p ovoz to‘plagan",
+     "A va B o‘rtasida takroriy ovoz berish, eng erta 4-noyabrda",
+     "saylov o‘tmagan — ishtirok 50 foizdan kam",
+     "A va B o‘rtasida takroriy ovoz berish, eng erta 20-noyabrda"
+    ]
+   }
+  },
+  {
+   "id": 3224,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 51-moddasi) O‘zbekiston hududidagi saylov uchastkalarida ovoz berish saylov kuni soat nechada tugaydi? (Soatni son bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3225,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 32-moddasi) Uchastka saylov komissiyasi oladigan saylov byulletenlarining soni saylov uchastkasi bo‘yicha ro‘yxatga kiritilgan saylovchilar sonidan ko‘pi bilan necha foiz ortiq bo‘lishi mumkin? (Javobni son bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3254,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 61, 64-moddalari) Siyosiy partiya Prezidentlikka nomzod ko‘rsatish uchun quyidagi shaxslarni ko‘rib chiqmoqda (barchasi yosh, davlat tilini bilish va muqim yashash talablariga javob beradi). Ulardan qaysilari nomzod etib ro‘yxatga olinishi MUMKIN?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 15 yil oldin qasddan sodir etgan jinoyati uchun sudlangan, sudlanganligi olib tashlangan fuqaro",
+     "2) ilgari ehtiyotsizlik oqibatida sodir etilgan jinoyat uchun sudlangan, sudlanganlik holati tugallangan fuqaro",
+     "3) diniy tashkilotning professional xizmatchisi",
+     "4) hech bir partiyaga a’zo bo‘lmagan (partiyasiz) fuqaro"
+    ],
+    "options": [
+     "1, 2, 4",
+     "faqat 4",
+     "2, 4",
+     "2, 3"
+    ]
+   }
+  },
+  {
+   "id": 3256,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 33-moddasi) Saylov 25-oktabrga tayinlangan. Kuzatuvchilar bilan bog‘liq quyidagi harakatlardan qaysilari Kodeksga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) siyosiy partiya o‘z kuzatuvchisi to‘g‘risida komissiyaga 13-oktabr kuni ariza bilan ma’lum qildi",
+     "2) komissiya arizani olganidan 7 kun o‘tib kuzatuvchiga mandat berdi",
+     "3) xalqaro tashkilot kuzatuvchisiga mandatni hududiy saylov komissiyasi berdi",
+     "4) kuzatuvchi harbiy qismdagi uchastkaga borishi haqida uchastka komissiyasini 3 kun oldin xabardor qildi"
+    ],
+    "options": [
+     "1, 4",
+     "1, 2, 4",
+     "3, 4",
+     "1, 3"
+    ]
+   }
+  },
+  {
+   "id": 3276,
+   "type": "multi",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 71, 72-moddalari) Quyidagilardan qaysilari Qonunchilik palatasi deputatligiga nomzod etib RO‘YXATGA OLINMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Milliy gvardiya xodimi",
+     "Davlat bojxona qo‘mitasi xodimi",
+     "uncha og‘ir bo‘lmagan jinoyat uchun sudlanganligi tugallanmagan fuqaro",
+     "saylov kunigacha so‘nggi besh yilning ikki yilini chet davlatda muqim yashagan fuqaro",
+     "saylov kuni 25 yoshga to‘ladigan fuqaro",
+     "davlat oliy ta’lim muassasasi rektori"
+    ]
+   }
+  },
+  {
+   "id": 3299,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 43-moddasi) Nomzod ega bo‘lishi mumkin bo‘lgan ishonchli vakillarning eng ko‘p sonini moslashtiring: I — Prezidentlikka nomzod; II — Qonunchilik palatasi deputatligiga nomzod; III — viloyat Kengashi deputatligiga nomzod; IV — tuman Kengashi deputatligiga nomzod.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 10; II – 15; III – 5; IV – 3",
+     "I – 15; II – 10; III – 5; IV – 3",
+     "I – 15; II – 10; III – 3; IV – 5",
+     "I – 15; II – 5; III – 10; IV – 3"
+    ]
+   }
+  },
+  {
+   "id": 3329,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 70-moddasi) Siyosiy partiya Qonunchilik palatasi saylovida bir mandatli okruglar bo‘yicha 75 nafar va partiya ro‘yxati bo‘yicha 90 nafar nomzod ko‘rsatmoqchi. Quyidagi fikrlardan qaysilari Kodeksga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) partiya ko‘rsatgan nomzodlar orasida jami kamida 66 nafar ayol bo‘lishi shart",
+     "2) partiya ro‘yxatining 1–5-o‘rinlarida bitta ayol bo‘lishi kifoya",
+     "3) partiya ro‘yxatiga 105 nafargacha nomzod kiritish mumkin",
+     "4) bir mandatli okrugdan ko‘rsatilgan nomzod partiya ro‘yxatiga ham kiritilishi mumkin",
+     "5) partiya ro‘yxatiga partiyasiz shaxs kiritilishi mumkin"
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 5",
+     "3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 3364,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 74, 74²-moddalari) Qonunchilik palatasidagi bo‘shab qolgan o‘rinlarni to‘ldirish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) bir mandatli okrugdan saylangan deputat vakolati muddatidan oldin tugasa, shu okrugda yangi saylov o‘tkaziladi",
+     "2) Qonunchilik palatasi vakolat muddati tugashiga olti oydan kam qolganda o‘rin bo‘shasa, yangi saylov o‘tkazilmasligi mumkin",
+     "3) partiya ro‘yxati bo‘yicha o‘rin bo‘shasa, MSK o‘n kun ichida navbatdagi nomzodga xabarnoma yuboradi",
+     "4) partiya ro‘yxati bo‘yicha bo‘shagan o‘rin shu partiya ro‘yxatidagi mandat olmagan nomzodlar hisobidan to‘ldiriladi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3",
+     "2, 3, 4",
+     "1, 4"
+    ]
+   }
+  },
+  {
+   "id": 3382,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 96¹-moddasi) Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 10 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: X — 5 800 000; Y — 660 000; Z — 620 000; qolgan partiyalarning har biri 500 000 dan kam. Yagona saylov okrugi bo‘yicha 75 ta o‘rin qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "X — 75",
+     "X — 67, Y — 8",
+     "X — 68, Y — 7",
+     "X — 66, Y — 7, Z — 2"
+    ]
+   }
+  },
+  {
+   "id": 3430,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 88-moddasi) Mahalliy Kengashlardagi deputatlik o‘rinlari sonini belgilash bo‘yicha quyidagi variantlardan qaysilari Kodeksga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) aholisi 2 600 000 kishi bo‘lgan viloyat Kengashi — 45 o‘rin",
+     "2) aholisi 3 400 000 kishi bo‘lgan viloyat Kengashi — 48 o‘rin",
+     "3) aholisi 120 000 kishi bo‘lgan tuman Kengashi — 22 o‘rin",
+     "4) aholisi 25 000 kishi bo‘lgan tuman Kengashi — 18 o‘rin"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4",
+     "1, 3",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3437,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 68-moddasi) Siyosiy partiya Qonunchilik palatasi saylovida ishtirok etish uchun Kodeksda talab qilinadigan eng kam miqdordagi imzoni to‘plamoqchi va har bir ma’muriy-hududiy tuzilmada ruxsat etilgan eng ko‘p miqdorda imzo yig‘adi. Imzolar eng kamida nechta ma’muriy-hududiy tuzilmada (Qoraqalpog‘iston Respublikasi, viloyat, Toshkent shahri) to‘planishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "13",
+     "12",
+     "14",
+     "8"
+    ]
+   }
+  },
+  {
+   "id": 3446,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 102-moddasi) Saylovchi uchastka saylov komissiyasining qarori ustidan sudga shikoyat qilmoqchi. U buni qaror qabul qilinganidan keyin necha kun ichida qilishi mumkin? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 3447,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 102-moddasi) Markaziy saylov komissiyasining qarorlari ustidan qaysi sudga shikoyat qilinadi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   }
+  },
+  {
+   "id": 3475,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 90-moddasi) Tuman Kengashi deputatligiga quyidagi shaxslar nomzod qilib ko‘rsatildi (barchasi kamida besh yil O‘zbekistonda muqim yashaydi, sudlanmagan). Ulardan qaysilari nomzod etib ro‘yxatga olinishi MUMKIN?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) saylov kuni 21 yoshga to‘ladigan fuqaro",
+     "2) tuman prokuraturasi mansabdor shaxsi — saylansa, lavozimidan bo‘shash to‘g‘risida ariza berish sharti bilan",
+     "3) Ichki ishlar vazirligi xodimi",
+     "4) tuman hokimi — lavozimidan bo‘shash to‘g‘risida ariza bermasdan",
+     "5) diniy tashkilotning professional xizmatchisi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 4",
+     "2, 5",
+     "1, 4"
+    ]
+   }
+  },
+  {
+   "id": 3492,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 64-moddasi) O‘zbekistonda saylovchilarning umumiy soni 21 400 000 kishi. Siyosiy partiya Prezidentlikka nomzodni qo‘llab-quvvatlovchi imzolarni Kodeksda talab qilinadigan eng kam miqdorda — aynan shuncha to‘pladi. Partiya bitta viloyatda ko‘pi bilan nechta imzo to‘plashi mumkin edi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21 400",
+     "3 200",
+     "17 120",
+     "214 000"
+    ]
+   }
+  },
+  {
+   "id": 3528,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 54-moddasi) Ovoz berish kuni soat 8.00 da saylov uchastkasida nima amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat bayrog‘i tantanali ko‘tariladi",
+     "Davlat madhiyasi yangraydi",
+     "Konstitutsiyadan parcha o‘qiladi",
+     "MSK murojaati o‘qib eshittiriladi"
+    ]
+   }
+  },
+  {
+   "id": 3547,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 66, 74¹, 87¹-moddalari) Muddatidan ilgari saylovlarni o‘tkazish muddatlarini moslashtiring: I — Prezident muddatidan ilgari Prezident saylovini tayinlagan; II — Qonunchilik palatasi Prezident tomonidan tarqatib yuborilgan; III — Qonunchilik palatasi o‘zini o‘zi tarqatib yuborgan; IV — Senat o‘zini o‘zi tarqatib yuborgan.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) bir oy ichida",
+     "2) ikki oy ichida",
+     "3) uch oy ichida"
+    ],
+    "options": [
+     "I – 3; II – 3; III – 2; IV – 1",
+     "I – 2; II – 3; III – 2; IV – 1",
+     "I – 2; II – 2; III – 3; IV – 1",
+     "I – 2; II – 3; III – 1; IV – 2"
+    ]
+   }
+  },
+  {
+   "id": 3551,
+   "type": "multi",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 50-moddasi) Uchastka saylov komissiyasi joylashgan bino quyidagilardan qaysilariga ega bo‘lishi SHART? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat bayrog‘i (bino ustida va ichida)",
+     "Davlat gerbi (bino ichida)",
+     "O‘zbekiston Respublikasi Prezidentining portreti",
+     "kuzatuvchilar uchun alohida joylar",
+     "Konstitutsiyaning rasmiy nashri",
+     "nomzodlarning tashviqot plakatlari"
+    ]
+   }
+  }
+ ]
+}

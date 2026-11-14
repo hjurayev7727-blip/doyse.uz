@@ -1,0 +1,904 @@
+{
+ "doc": 35,
+ "title": "“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (02.09.1993, 913-XII; 14.08.2026 gacha kiritilgan o‘zgartishlar bilan)",
+ "lex_url": "https://lex.uz/docs/-112170",
+ "items": [
+  {
+   "key": "35-001",
+   "new": {
+    "type": "single",
+    "stem": "Xalq deputatlari Kengashi va hokim qabul qiladigan hujjatlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Xalq deputatlari viloyat, tuman, shahar Kengashi qarorlar qabul qiladi.",
+      "2) Hokim faqat farmoyishlar chiqaradi, qarorlarni esa faqat tegishli Kengash qabul qiladi.",
+      "3) Normativ-huquqiy tusdagi hujjatlar, agar ularda kechroq muddat ko‘rsatilmagan bo‘lsa, Yagona elektron tizimda ro‘yxatga olingan paytdan kuchga kiradi.",
+      "4) Viloyat, tuman, shahar hokimi qarorlar qabul qiladi va farmoyishlar chiqaradi.",
+      "5) Yagona elektron tizimda ro‘yxatdan o‘tkazilmagan hujjatlar, qonunda nazarda tutilgan hollar bundan mustasno, huquqiy oqibatlarga olib kelmaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: «Viloyat, tuman, shahar hokimi qarorlar qabul qiladi va farmoyishlar chiqaradi»; normativ-huquqiy tusdagi hujjatlar «rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi». Shuning uchun 1, 4, 5-fikrlar to‘g‘ri. 2-fikr xato: hokim farmoyishlardan tashqari qarorlar ham qabul qiladi. 3-fikr xato: Yagona elektron tizimda ro‘yxatdan o‘tkazilgan paytdan normativ tusga ega bo‘lmagan hujjatlar kuchga kiradi, normativ-huquqiy hujjatlar esa rasmiy e’lon qilingan kundan kuchga kiradi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 6-modda: «Xalq deputatlari Kengashining va hokimning normativ-huquqiy tusdagi hujjatlari, agar hujjatlarning o‘zida kechroq muddat ko‘rsatilmagan bo‘lsa, rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi.»"
+  },
+  {
+   "key": "35-002",
+   "new": {
+    "type": "single",
+    "stem": "Quyidagilardan qaysilari xalq deputatlari Kengashi raisining vakolatlariga kiradi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16²-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Kengash Kotibiyati mudiri va xodimlarini lavozimga tayinlaydi hamda lavozimidan ozod qiladi.",
+      "2) Hokimning o‘rinbosarlarini lavozimga tayinlaydi va lavozimidan ozod etadi.",
+      "3) Kengashning qarorlarini va Kengash sessiyasi bayonnomalarini imzolaydi.",
+      "4) Mahalliy budjet loyihasini va uning ijrosi to‘g‘risidagi hisobotni Kengashga taqdim etadi.",
+      "5) Kengashning navbatdan tashqari sessiyasini chaqirish to‘g‘risida qaror qabul qiladi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16²-modda: Kengash raisi «xalq deputatlari Kengashi Kotibiyati mudiri va xodimlarini lavozimga tayinlaydi», «qarorlarini va Kengash sessiyasi bayonnomalarini imzolaydi», «navbatdan tashqari sessiyasini chaqirish to‘g‘risida qaror qabul qiladi». Demak, 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: o‘rinbosarlarni hokimning o‘zi tayinlaydi (21-modda). 4-fikr xato: budjet loyihasi va ijro hisobotini Kengashga hokim taqdim etadi (21¹-modda).",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 16²-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 16²-modda: «xalq deputatlari Kengashining qarorlarini va Kengash sessiyasi bayonnomalarini imzolaydi, shuningdek ularning ijrosi ustidan nazoratni tashkil etadi»"
+  },
+  {
+   "key": "35-003",
+   "new": {
+    "type": "single",
+    "stem": "Xalq deputatlari Kengashlarida, qoida tariqasida, tuziladigan doimiy komissiyalar qaysi qatorda to‘g‘ri ko‘rsatilgan? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi)",
+    "payload": {
+     "statements": [
+      "1) mudofaa, favqulodda vaziyatlar va fuqaro muhofazasi masalalari bo‘yicha",
+      "2) korrupsiyaga qarshi kurashish, davlat organlarida ochiqlikni ta’minlash va huquqiy masalalar bo‘yicha",
+      "3) xalqaro hamkorlik va hududlararo aloqalar masalalari bo‘yicha",
+      "4) mahalliy budjet, tadbirkorlikni rivojlantirish va iqtisodiy islohotlar bo‘yicha",
+      "5) reglament va deputatlik odob-axloqi masalalari bo‘yicha"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-moddada qoida tariqasida tuziladigan beshta doimiy komissiya sanalgan: mahalliy budjet, tadbirkorlik va iqtisodiy islohotlar; korrupsiyaga qarshi kurashish, ochiqlik va huquqiy masalalar; ijtimoiy soha, yoshlar siyosati, madaniyat va sport; agrar, qurilish, kommunal sohalar, ekologiya, sanoat va transport; «reglament va deputatlik odob-axloqi masalalari bo‘yicha». Shu sababli 2, 4, 5-fikrlar to‘g‘ri. Mudofaa va favqulodda vaziyatlar (1) hamda xalqaro hamkorlik (3) bo‘yicha komissiyalar ro‘yxatda yo‘q.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 19-modda: «reglament va deputatlik odob-axloqi masalalari bo‘yicha»"
+  },
+  {
+   "key": "35-004",
+   "new": {
+    "type": "single",
+    "stem": "Xalq deputatlari viloyat, tuman, shahar Kengashi kotibiyatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Kotibiyat mudiri tegishli Kengash deputatlari orasidan Kengash raisi tomonidan tayinlanadi va doimiy asosda faoliyat yuritadi.",
+      "2) Kotibiyat xodimlari mehnatiga haq to‘lash miqdori tegishli hokim tomonidan tasdiqlanadi.",
+      "3) Kotibiyat yuridik shaxs bo‘lib, uning faoliyati tegishli mahalliy budjet hisobidan moliyalashtiriladi.",
+      "4) Kotibiyat mudiri o‘z vakolatlari davrida pedagogik faoliyat bilan ham shug‘ullanishi mumkin emas.",
+      "5) Kotibiyat xodimlarining mehnatga oid munosabatlari, mudir bundan mustasno, Kengash vakolatlari muddatiga bog‘liq bo‘lmaydi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: kotibiyat «yuridik shaxs bo‘lib, uning faoliyati tegishli mahalliy budjet hisobidan moliyalashtiriladi»; mudir «deputatlari orasidan Kengash raisi tomonidan tayinlanadi va doimiy asosda faoliyat yuritadi»; xodimlarning mehnat munosabatlari Kengash vakolatlari muddatiga bog‘liq emas, mudir bundan mustasno. Shuning uchun 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: kotibiyatning shtatlari, haq to‘lash miqdori va saqlash xarajatlarini tegishli Kengash tasdiqlaydi. 4-fikr xato: mudirga ilmiy, ijodiy va pedagogik faoliyat bilan shug‘ullanish ruxsat etilgan.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 20-modda: «Xalq deputatlari viloyat, tuman, shahar Kengashi kotibiyatining mudiri tegishli xalq deputatlari Kengashi deputatlari orasidan Kengash raisi tomonidan tayinlanadi va doimiy asosda faoliyat yuritadi.»"
+  },
+  {
+   "key": "35-005",
+   "new": {
+    "type": "single",
+    "stem": "Viloyat, tuman, shahar hokimining vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21¹-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Quyi turuvchi xalq deputatlari Kengashlarining hujjatlarini o‘z qarori bilan bekor qiladi.",
+      "2) Respublikada va xorijda viloyat, tuman hamda shaharning rasmiy vakili sifatida ish yuritadi.",
+      "3) Davlat mukofotlari bilan taqdirlash to‘g‘risida o‘z farmoyishi bilan qaror chiqaradi.",
+      "4) Hokimlik apparati bo‘linmalari rahbarlarini lavozimga tayinlaydi va lavozimidan ozod etadi.",
+      "5) Viloyat hokimi mahalliy budjet loyihasini xulosa olish uchun Hisob palatasiga yuboradi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21¹-modda: hokim «respublikada va xorijda viloyat, tuman hamda shaharning rasmiy vakili sifatida ish yuritadi», «hokimlik apparati bo‘linmalari rahbarlarini lavozimga tayinlaydi», viloyat hokimlari esa mahalliy budjet loyihalarini xulosa uchun Hisob palatasiga yuboradi. Demak, 2, 4, 5-fikrlar to‘g‘ri. 1-fikr xato: quyi Kengash hujjatlarini hokim bekor qilmaydi, balki ularni bekor qilish to‘g‘risida Kengashga taqdimnoma kiritadi. 3-fikr xato: hokim davlat mukofotlari bo‘yicha iltimosnomalarni ko‘rib chiqadi va takliflar kiritadi, xolos.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 21¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 21¹-modda: «respublikada va xorijda viloyat, tuman hamda shaharning rasmiy vakili sifatida ish yuritadi»"
+  },
+  {
+   "key": "35-006",
+   "new": {
+    "type": "single",
+    "stem": "Mahalliy ijro etuvchi hokimiyat organlarining tuzilmasi va shtatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Hokimliklarning tuzilmasi, ularni tashkil etish tartibi va faoliyati Prezident tomonidan belgilanadi.",
+      "2) Tuman ijro etuvchi hokimiyat organlarining tuzilmasi va shtatlari tuman hokimi tomonidan Vazirlar Mahkamasi bilan kelishilgan holda belgilanadi.",
+      "3) Viloyat ijro etuvchi hokimiyat organlarining tuzilmasi va shtatlari hokim tomonidan Vazirlar Mahkamasi bilan kelishilgan holda belgilanadi.",
+      "4) Viloyat, tuman, shahar hokimliklari apparatining tuzilmasi va shtatlari tegishli hokim tomonidan Kengash tasdiqlagan budjet doirasida belgilanadi.",
+      "5) Qoraqalpog‘iston Respublikasida tuman hokimligi apparatining namunaviy tuzilmasi Jo‘qorg‘i Kenges tomonidan belgilanadi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: hokimliklarning tuzilmasi va faoliyati «O‘zbekiston Respublikasi Prezidenti tomonidan belgilanadi»; viloyatlarda tuzilma va shtatlar hokim tomonidan Vazirlar Mahkamasi bilan kelishilgan holda, apparat tuzilmasi esa hokim tomonidan Kengash tasdiqlagan budjet doirasida belgilanadi. Shu sababli 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato: tuman organlari tuzilmasi yuqori turuvchi hokim bilan kelishiladi. 5-fikr xato: Qoraqalpog‘istonda namunaviy tuzilma Vazirlar Kengashi tomonidan belgilanadi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 22-modda: «Tuman, shahar ijro etuvchi hokimiyat organlarining tuzilmasi va shtatlari hokim tomonidan yuqori turuvchi hokim bilan kelishilgan holda tegishli xalq deputatlari Kengashi tasdiqlagan budjet doirasida belgilanadi va o‘zgartiriladi.»"
+  },
+  {
+   "key": "35-007",
+   "new": {
+    "type": "single",
+    "stem": "Xalq deputatlari viloyat, tuman, shahar Kengashining asosiy vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Mahalliy soliqlar va boshqa majburiy to‘lovlarning stavkalarini qonunchilikda belgilangan miqdorlar doirasida belgilaydi.",
+      "2) Prezident Xalq qabulxonalarining murojaatlar bilan ishlash holati to‘g‘risidagi axborotini har yili eshitadi.",
+      "3) Tegishli prokurorlarning faoliyati to‘g‘risidagi axborotini har yili eshitadi.",
+      "4) Hokimlikning tuzilmasi va shtatlarini hokimning taqdimiga binoan tasdiqlaydi.",
+      "5) Yoshlar ishlari agentligi hududiy rahbarlarining hisobotlarini har chorakda eshitadi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "24-modda Kengash vakolatlariga «mahalliy soliqlar va boshqa majburiy to‘lovlarning stavkalarini… belgilash», «tegishli prokurorlarning faoliyati to‘g‘risidagi axborotini har yili eshitish» va «hokimning taqdimiga binoan hokimlikning tuzilmasini, shtatlarini… tasdiqlash»ni kiritadi. Shuning uchun 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato: Xalq qabulxonalarining axboroti har chorakda eshitiladi. 5-fikr xato: Yoshlar ishlari agentligi hududiy rahbarlarining hisobotlari har olti oyda eshitiladi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 24-modda: «O‘zbekiston Respublikasi Prezidentining tegishli Xalq qabulxonalarining tegishli hududdagi davlat organlari va tashkilotlar rahbarlari faoliyati hamda murojaatlar bilan ishlash holati to‘g‘risidagi axborotini har chorakda eshitish»"
+  },
+  {
+   "key": "35-008",
+   "new": {
+    "type": "single",
+    "stem": "Quyidagilardan qaysilari faqat xalq deputatlari viloyatlar va Toshkent shahar Kengashlariga berilgan vakolatlar sifatida qonunda alohida ko‘rsatilgan? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Bolalar ombudsmani mintaqaviy vakilining ma’ruzasini har olti oyda eshitish",
+      "2) viloyat budjetidan tumanlar va shaharlar budjetlariga ajratiladigan tartibga soluvchi budjetlararo transfertlarning cheklangan miqdorlarini tasdiqlash",
+      "3) tuman (shahar) adliya bo‘limlari boshliqlarining axborotini har olti oyda eshitish",
+      "4) tegishli hududda mahalliy ahamiyatga molik monumental yodgorliklarni o‘rnatish va buzish (ko‘chirish) to‘g‘risida qaror qabul qilish",
+      "5) Inson huquqlari bo‘yicha vakil (ombudsman) mintaqaviy vakilining ma’ruzasini har yili eshitish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-moddaning ikkinchi qismi viloyatlar va Toshkent shahar Kengashlari tartibga soluvchi budjetlararo transfertlarning cheklangan miqdorlarini tasdiqlashi, Inson huquqlari bo‘yicha vakil (ombudsman) mintaqaviy vakilining ma’ruzasini «har yili eshitadi» va mahalliy ahamiyatga molik monumental yodgorliklar to‘g‘risida qaror qabul qilishini belgilaydi. Shu sababli 2, 4, 5-fikrlar to‘g‘ri. 1-fikr xato: Bolalar ombudsmani mintaqaviy vakilining ma’ruzasi ham har yili eshitiladi. 3-fikr xato: tuman (shahar) adliya bo‘limlari boshliqlari axborotni tuman (shahar) Kengashlariga beradi (25³-modda).",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 24-modda: «tegishli hududda mahalliy ahamiyatga molik monumental yodgorliklarni qonunchilikda belgilangan tartibda o‘rnatish va buzish (ko‘chirish) to‘g‘risida qarorlar qabul qiladi»"
+  },
+  {
+   "key": "35-009",
+   "new": {
+    "type": "single",
+    "stem": "Xalq deputatlari Kengashi tomonidan Ichki ishlar vazirligi hududiy bo‘linmalari rahbarlarining hisobotlarini eshitishga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25²-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Viloyat ichki ishlar boshqarmasi boshlig‘i jamoat xavfsizligi to‘g‘risida viloyat Kengashiga har olti oyda hisobot taqdim etadi.",
+      "2) Tuman ichki ishlar bo‘limi boshlig‘i jamoat xavfsizligi to‘g‘risida tuman Kengashiga har olti oyda hisobot taqdim etadi.",
+      "3) Hisobot yakunlari bo‘yicha Kengash ichki ishlar organi rahbarini lavozimidan ozod qiladi.",
+      "4) Viloyat ichki ishlar boshqarmasi boshlig‘i huquqbuzarliklar profilaktikasi holati to‘g‘risida har chorakda hisobot taqdim etadi.",
+      "5) Hisobotni eshitishda rahbarning egallab turgan lavozimiga muvofiqligi yoki muvofiq emasligi to‘g‘risida tavsiyalar qabul qilinadi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25²-modda: viloyat ichki ishlar boshqarmalari boshliqlari profilaktika holati to‘g‘risida «har chorakda, jamoat xavfsizligi to‘g‘risida esa har olti oyda» hisobot beradi; hisobotni eshitishda lavozimga muvofiqligi yoki muvofiq emasligi to‘g‘risida tavsiyalar qabul qilinadi. Demak, 1, 4, 5-fikrlar to‘g‘ri. 2-fikr xato: tuman (shahar) boshliqlari jamoat xavfsizligi bo‘yicha ham har chorakda hisobot beradi. 3-fikr xato: Kengash rahbarni ozod qilmaydi, faqat tavsiya qabul qiladi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 25²-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 25²-modda: «Tuman (shahar) ichki ishlar boshqarmalarining (bo‘limlarining) boshliqlari huquqbuzarliklarning oldini olish va ularning profilaktikasi holati to‘g‘risida, shuningdek jamoat xavfsizligi to‘g‘risida har chorakda xalq deputatlari tuman (shahar) Kengashlariga hisobot taqdim etadi.»"
+  },
+  {
+   "key": "35-010",
+   "new": {
+    "type": "single",
+    "stem": "Kengash tekshiruviga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25⁷ va 25⁸-moddalari)",
+    "payload": {
+     "statements": [
+      "1) Notarial ish yuritishning muayyan materiallarini ko‘rib chiqish bilan bog‘liq faoliyat ham Kengash tekshiruvining obyekti bo‘lishi mumkin.",
+      "2) Kengash tekshiruvini o‘tkazish to‘g‘risidagi qaror deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi.",
+      "3) Tekshiruv komissiyasi fuqarolarni tushuntirishlar berish uchun taklif qilishga haqli.",
+      "4) Tekshiruv komissiyasining yakuniy hisoboti Oliy Majlis Senatiga ko‘rib chiqish uchun yuboriladi.",
+      "5) Kengash tekshiruvini o‘tkazish uchun komissiya Kengash deputatlari orasidan tuziladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25⁷-modda: tekshiruv to‘g‘risidagi qaror «deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi»; 25⁸-modda: komissiya «Kengash deputatlari orasidan» tuziladi va fuqarolarni tushuntirishlar berish uchun taklif qilishga haqli. Shuning uchun 2, 3, 5-fikrlar to‘g‘ri. 1-fikr xato: notarial ish yuritishning muayyan materiallari tekshiruv obyekti bo‘lishi mumkin emas. 4-fikr xato: yakuniy hisobot Kengash sessiyasida ko‘rib chiqish uchun Kengashga kiritiladi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 25⁷, 25⁸-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 25⁸-modda: «Kengash tekshiruvini o‘tkazish uchun Kengash deputatlari orasidan Kengash tekshiruvini o‘tkazish bo‘yicha komissiya tuziladi.»"
+  },
+  {
+   "key": "35-011",
+   "new": {
+    "type": "case",
+    "stem": "Qonunga ko‘ra Urganch tumani hokimining hisobotini eshitishga bag‘ishlangan tuman Kengashi sessiyasi eng kechi bilan qaysi sanada o‘tkazilishi kerak? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25¹-moddasi)",
+    "context": "Xorazm viloyatida viloyatning o‘tgan yildagi ijtimoiy-iqtisodiy rivojlanishi yakunlariga bag‘ishlangan tegishli majlis 2027-yil 3-martda o‘tkazildi. Endi Urganch tumani hokimi xalq deputatlari tuman Kengashiga tumanning ijtimoiy-iqtisodiy rivojlanishining eng muhim va dolzarb masalalari yuzasidan yillik hisobotini taqdim etishi kerak.",
+    "payload": {
+     "options": [
+      "2027-yil 10-martda",
+      "2027-yil 13-martda",
+      "2027-yil 17-martda",
+      "2027-yil 3-aprelda"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25¹-modda: tumanlar va shaharlarda hokim hisobotiga bag‘ishlangan sessiya «viloyatlarda va Toshkent shahrida tegishli majlislar o‘tkazilganidan keyin o‘n kundan kechiktirmay» o‘tkaziladi. Viloyatdagi majlis 3-martda bo‘lgani uchun oxirgi sana — 13-mart. 10-mart yetti kunlik, 17-mart ikki haftalik, 3-aprel bir oylik muddatga asoslangan; qonun esa o‘n kunni belgilaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 25¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 25¹-modda: «tumanlar va shaharlarda esa viloyatlarda va Toshkent shahrida tegishli majlislar o‘tkazilganidan keyin o‘n kundan kechiktirmay o‘tkaziladi»"
+  },
+  {
+   "key": "35-012",
+   "new": {
+    "type": "case",
+    "stem": "Qonunga ko‘ra Kengash hokimning taqdimnomasini ko‘rib chiqib, qaror qabul qilishi kerak bo‘lgan muddat qaysi qatorda to‘g‘ri ko‘rsatilgan? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi)",
+    "context": "Navoiy viloyati hokimi xalq deputatlari viloyat Kengashining bozorlarda savdo qilish tartibiga oid qarori qonunchilikka zid deb hisobladi va 2027-yil 12-mayda Kengashga ushbu qarorni qayta ko‘rib chiqish to‘g‘risida taqdimnoma kiritdi. Qaror xususiy mulk huquqi yoki yer uchastkasiga bo‘lgan huquq yuzaga kelishi uchun asos bo‘lmagan.",
+    "payload": {
+     "options": [
+      "2027-yil 22-maygacha",
+      "2027-yil 2-iyungacha",
+      "2027-yil 12-iyungacha",
+      "2027-yil 12-avgustgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "26-modda: «Kengash hokimning taqdimnomasini bir oylik muddatda ko‘rib chiqib, Kengash qarorini o‘zgartirish yoki bekor qilish to‘g‘risida qaror qabul qiladi». Taqdimnoma 12-mayda kiritilgani uchun muddat 12-iyunda tugaydi. 22-may o‘n kunlik, 2-iyun uch haftalik, 12-avgust uch oylik muddatga to‘g‘ri keladi — bunday muddatlar 26-moddada yo‘q.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 26-modda: «Kengash hokimning taqdimnomasini bir oylik muddatda ko‘rib chiqib, Kengash qarorini o‘zgartirish yoki bekor qilish to‘g‘risida qaror qabul qiladi.»"
+  },
+  {
+   "key": "35-013",
+   "new": {
+    "type": "case",
+    "stem": "Ushbu Kengashning birinchi sessiyasini kim chaqiradi va buni eng kechi bilan qaysi sanagacha amalga oshirishi kerak? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+    "context": "Xalq deputatlari Kitob tumani Kengashiga saylov 2034-yil 22-oktabrda bo‘lib o‘tdi. Yangi saylangan deputatlar hali Kengash raisini saylamagan.",
+    "payload": {
+     "options": [
+      "tuman saylov komissiyasi raisi — 2034-yil 12-noyabrgacha",
+      "tuman hokimi — 2034-yil 22-noyabrgacha",
+      "eng keksa deputat — 2034-yil 29-oktabrgacha",
+      "tuman hokimi — 2034-yil 12-noyabrgacha"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-modda: yangi saylangan Kengashning birinchi sessiyasi «hokim tomonidan saylovdan keyin kechi bilan uch haftalik muddat ichida chaqiriladi». 22-oktabrdan uch hafta — 12-noyabr. Saylov komissiyasi raisi sessiyani chaqirmaydi, balki uni ochib beradi va rais saylanguncha raislik qiladi. 22-noyabr bir oylik muddatga asoslangan. Eng keksa deputat tomonidan ochish qoidasi amaldagi tahrirda yo‘q.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 17-modda: «Yangi saylangan xalq deputatlari viloyat, tuman, shahar Kengashining birinchi sessiyasi hokim tomonidan saylovdan keyin kechi bilan uch haftalik muddat ichida chaqiriladi.»"
+  },
+  {
+   "key": "35-014",
+   "new": {
+    "type": "case",
+    "stem": "Qonunga ko‘ra Jasurning niyati qanday baholanadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+    "context": "Chiroqchi tumani hokimining o‘rinbosari Jasur Karimov ish vaqtidan tashqari “Ziyo Invest” MChJda haq to‘lanadigan bosh maslahatchi lavozimini egallashni rejalashtirmoqda. Tuman hokimi bunga yozma rozilik berdi.",
+    "payload": {
+     "options": [
+      "mumkin — hokimning yozma roziligi olinganligi yetarli asos bo‘ladi",
+      "mumkin emas — bunday mansabdorga boshqa haq to‘lanadigan lavozim taqiqlangan",
+      "mumkin — faqat tuman Kengashi buni o‘z qarori bilan tasdiqlasa",
+      "mumkin — ish vaqtidan tashqari haq to‘lanadigan ishga cheklov qo‘yilmagan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: «Hokim, uning o‘rinbosarlari, hokimlikning boshqa xodimlari va mahalliy davlat hokimiyati organlarining mansabdor shaxslari boshqa haq to‘lanadigan lavozimni egallashlari mumkin emas». Taqiq mutlaq bo‘lib, hokimning roziligi, Kengash tasdig‘i yoki ish vaqtidan tashqari bajarish bilan bog‘liq istisno nazarda tutilmagan. Shu sababli qolgan uch variant xato.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 21-modda: «Hokim, uning o‘rinbosarlari, hokimlikning boshqa xodimlari va mahalliy davlat hokimiyati organlarining mansabdor shaxslari boshqa haq to‘lanadigan lavozimni egallashlari mumkin emas.»"
+  },
+  {
+   "key": "35-015",
+   "new": {
+    "type": "case",
+    "stem": "Vazirlar Mahkamasining harakati qonunga ko‘ra qanday baholanadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi)",
+    "context": "Vazirlar Mahkamasi Zomin tumani hokimining fermer xo‘jaligiga yer uchastkasiga bo‘lgan huquq yuzaga kelishi uchun asos bo‘lgan qarorini davlat manfaatlariga zid deb topib, uni bekor qildi.",
+    "payload": {
+     "options": [
+      "to‘g‘ri — hokimlarning barcha hujjatlarini faqat Vazirlar Mahkamasi bekor qiladi",
+      "noto‘g‘ri — Vazirlar Mahkamasi bunday qarorni faqat to‘xtatib turishi mumkin edi",
+      "noto‘g‘ri — bunday turdagi hujjatlar Vazirlar Mahkamasi vakolatidan istisno etilgan",
+      "to‘g‘ri — biroq bekor qilish tuman Kengashi tasdig‘idan o‘tishi lozim"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "26-modda: hokimlarning qonunchilikka va davlat manfaatlariga zid hujjatlari Vazirlar Mahkamasi tomonidan to‘xtatiladi yoki bekor qilinadi, «bundan xususiy mulk huquqining, shuningdek yer uchastkasiga bo‘lgan huquqning yuzaga kelishi uchun asos bo‘lgan hujjatlar mustasno». Istisno ham to‘xtatishga, ham bekor qilishga tegishli, shuning uchun «faqat to‘xtatib turishi mumkin edi» degan variant xato. Hokim hujjatlarini Prezident ham to‘xtatadi yoki bekor qiladi, demak «faqat Vazirlar Mahkamasi» degan fikr noto‘g‘ri. Kengash tasdig‘i talabi 26-moddada yo‘q.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 26-modda: «Hokimlarning qonunchilikka, shuningdek O‘zbekiston Respublikasining davlat manfaatlariga zid bo‘lgan hujjatlari O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan to‘xtatiladi yoki bekor qilinadi, bundan xususiy mulk huquqining, shuningdek yer uchastkasiga bo‘lgan huquqning yuzaga kelishi uchun asos bo‘lgan hujjatlar mustasno.»"
+  },
+  {
+   "key": "35-016",
+   "new": {
+    "type": "case",
+    "stem": "Protest bildirilgan ushbu qarorni qonunga ko‘ra kim qayta ko‘rib chiqadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi)",
+    "context": "Paxtachi tumani prokurori tuman hokimining qonunga zid qaroriga protest keltirdi.",
+    "payload": {
+     "options": [
+      "tuman Kengashi sessiyasi, Kengash rad etsa — Oliy Majlis Senati yoki sud",
+      "hokimning o‘zi, yuqori turuvchi hokim yoki Vazirlar Mahkamasi, zarurat bo‘lsa Prezident",
+      "viloyat prokurori, uning roziligi bilan esa tuman ma’muriy sudi",
+      "faqat viloyat Kengashi, viloyat hokimining taqdimnomasiga binoan sessiyada"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "29-modda: hokimning prokuror protest bildirgan qarorlari «shu hokimning o‘zi tomonidan yoki yuqori turuvchi hokim yoinki Vazirlar Mahkamasi, zaruratiga qarab esa Prezident tomonidan qayta ko‘rib chiqiladi». Tuman Kengashi va Senat hokim qarorlarini protest tartibida qayta ko‘rib chiqmaydi. Prokuror protest keltiradi, lekin qarorni o‘zi qayta ko‘rib chiqmaydi. Viloyat Kengashining taqdimnoma asosidagi tartibi 26-moddadagi Kengash qarorlariga oid.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 29-modda: «prokuror protest bildirgan qarorlari shu hokimning o‘zi tomonidan yoki yuqori turuvchi hokim yoinki O‘zbekiston Respublikasi Vazirlar Mahkamasi, zaruratiga qarab esa O‘zbekiston Respublikasi Prezidenti tomonidan qayta ko‘rib chiqiladi»"
+  },
+  {
+   "key": "35-017",
+   "new": {
+    "type": "single",
+    "stem": "Xalq deputatlari Kengashi va hokim viloyat, tuman, shahar mulkida bo‘lgan obyektlarni qonunchilikda nazarda tutilgan tartibda qanday shaklda berishga haqli? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi)",
+    "payload": {
+     "options": [
+      "faqat davlat korxonalariga xo‘jalik yuritish uchun",
+      "vaqtincha yoki doimiy egalik qilish va foydalanish uchun",
+      "faqat besh yilgacha bo‘lgan muddatga ijaraga",
+      "faqat davlat-xususiy sheriklik shartnomasi asosida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: Kengash va hokim «tegishli viloyat, tuman, shahar mulkida bo‘lgan obyektlarni… vaqtincha yoki doimiy egalik qilish va foydalanish uchun berishga haqlidir». Qonun berishni faqat davlat korxonalari, besh yillik ijara yoki davlat-xususiy sheriklik bilan cheklamaydi. Shuning uchun boshqa variantlar xato.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 9-modda: «tegishli viloyat, tuman, shahar mulkida bo‘lgan obyektlarni O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan tartibda va doirada vaqtincha yoki doimiy egalik qilish va foydalanish uchun berishga haqlidir»"
+  },
+  {
+   "key": "35-018",
+   "new": {
+    "type": "single",
+    "stem": "Qoraqalpog‘iston Respublikasida xalq deputatlari tuman, shahar Kengashlari va tegishli hokimlarning faoliyati qaysi hujjatlar bilan tartibga solinadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi)",
+    "payload": {
+     "options": [
+      "faqat Qoraqalpog‘iston Respublikasining Konstitutsiyasi va qonunlari bilan",
+      "Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi va Vazirlar Kengashi hujjatlari bilan",
+      "O‘zbekiston Konstitutsiyasi, ushbu Qonun va Qoraqalpog‘iston Respublikasi qonunchiligi bilan",
+      "ushbu Qonun va O‘zbekiston Respublikasi Vazirlar Mahkamasining nizomi bilan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: Qoraqalpog‘istonda tuman, shahar Kengashlari va hokimlarning faoliyati «O‘zbekiston Respublikasining Konstitutsiyasi, ushbu Qonun va Qoraqalpog‘iston Respublikasining qonunchiligi bilan tartibga solinadi». Faqat Qoraqalpog‘iston qonunlari yoki faqat uning organlari hujjatlari bilan tartibga solish O‘zbekiston Konstitutsiyasi va ushbu Qonunni chetlab o‘tadi. To‘rtinchi variantda Konstitutsiya va Qoraqalpog‘iston qonunchiligi tushib qolgan, Vazirlar Mahkamasi nizomi esa 3-moddada ko‘rsatilmagan.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 3-modda: «Qoraqalpog‘iston Respublikasida xalq deputatlari tuman, shahar Kengashlari va tegishli hokimlarning faoliyati O‘zbekiston Respublikasining Konstitutsiyasi, ushbu Qonun va Qoraqalpog‘iston Respublikasining qonunchiligi bilan tartibga solinadi.»"
+  },
+  {
+   "key": "35-019",
+   "new": {
+    "type": "single",
+    "stem": "Qonunda nazarda tutilgan hollarda yer uchastkasini yoki uning bir qismini kompensatsiya evaziga jamoat ehtiyojlari uchun olib qo‘yish to‘g‘risidagi qarorni qaysi organ qabul qiladi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi)",
+    "payload": {
+     "options": [
+      "viloyatlar va Toshkent shahar hokimlari",
+      "tuman, shahar xalq deputatlari Kengashlari",
+      "viloyatlar va Toshkent shahar Kengashlari",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: «Qonunda nazarda tutilgan hollarda, xalq deputatlari viloyatlar va Toshkent shahar Kengashlari yer uchastkasini yoki uning bir qismini kompensatsiya evaziga jamoat ehtiyojlari uchun olib qo‘yish to‘g‘risida qarorlar qabul qiladi». Viloyat va Toshkent shahar hokimi yer uchastkalarini doimiy foydalanishga beradi, tuman, shahar hokimi esa ijara shartnomasini tuzadi. Tuman, shahar Kengashlariga ham, Vazirlar Mahkamasiga ham 10-modda bu vakolatni bermaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 10-modda: «Qonunda nazarda tutilgan hollarda, xalq deputatlari viloyatlar va Toshkent shahar Kengashlari yer uchastkasini yoki uning bir qismini kompensatsiya evaziga jamoat ehtiyojlari uchun olib qo‘yish to‘g‘risida qarorlar qabul qiladi.»"
+  },
+  {
+   "key": "35-020",
+   "new": {
+    "type": "single",
+    "stem": "Mahalliy hokimiyat organlarining viloyat, tuman, shahar budjetdan tashqari jamg‘armalari mablag‘lari qayerda turadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8¹-moddasi)",
+    "payload": {
+     "options": [
+      "tijorat banklaridagi depozit hisobvaraqlarida",
+      "shaxsiy g‘azna hisobvaraqlarida",
+      "respublika budjetining yagona hisobvarag‘ida",
+      "Moliya vazirligining maxsus jamg‘armasida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8¹-modda: jamg‘arma mablag‘lari «shaxsiy g‘azna hisobvaraqlarida turadi, olib qo‘yilmaydi hamda tegishli xalq deputatlari Kengashi va hokimning qaroriga ko‘ra sarflanadi». Qonun tijorat banki depozitlari, respublika budjeti hisobvarag‘i yoki Moliya vazirligi jamg‘armasini nazarda tutmaydi. Mablag‘lar olib qo‘yilmasligi ham ular mahalliy darajada qolishini bildiradi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 8¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 8¹-modda: «Mahalliy hokimiyat organlari viloyat, tuman, shahar budjetdan tashqari jamg‘armalarining mablag‘lari shaxsiy g‘azna hisobvaraqlarida turadi, olib qo‘yilmaydi»"
+  },
+  {
+   "key": "35-021",
+   "new": {
+    "type": "single",
+    "stem": "Favqulodda holat joriy etilgan hududda mahalliy davlat hokimiyati organlarining vakolatlarini to‘liq yoki qisman to‘xtatib turish qaysi hujjatda nazarda tutilishi mumkin? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26¹-moddasi)",
+    "payload": {
+     "options": [
+      "Prezidentning favqulodda holatni joriy etish to‘g‘risidagi farmonida",
+      "Oliy Majlis Senatining favqulodda holatni tasdiqlash to‘g‘risidagi qarorida",
+      "Vazirlar Mahkamasining favqulodda vaziyatlar to‘g‘risidagi qarorida",
+      "yuqori turuvchi hokimning favqulodda holat to‘g‘risidagi qarorida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "26¹-modda: «Prezidentining favqulodda holatni joriy etish to‘g‘risidagi farmonida… mahalliy davlat hokimiyati organlarining vakolatlarini to‘liq yoki qisman to‘xtatib turish nazarda tutilishi mumkin». Senat qarori, Vazirlar Mahkamasi qarori yoki yuqori turuvchi hokim qarori bunday asos sifatida qonunda ko‘rsatilmagan.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 26¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 26¹-modda: «O‘zbekiston Respublikasi Prezidentining favqulodda holatni joriy etish to‘g‘risidagi farmonida favqulodda holat joriy etilgan hududda favqulodda holatning amal qilish davrida mahalliy davlat hokimiyati organlarining vakolatlarini to‘liq yoki qisman to‘xtatib turish nazarda tutilishi mumkin.»"
+  },
+  {
+   "key": "35-022",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Hududiy adliya boshqarmalarining boshliqlari ___ tegishincha xalq deputatlari viloyatlar va Toshkent shahar Kengashlariga joylardagi norma ijodkorligi faoliyati hamda huquqni qo‘llash amaliyoti, huquqiy targ‘ibot va ma’rifatning holati to‘g‘risida axborot taqdim etadi. (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25³-moddasi)",
+    "payload": {
+     "options": [
+      "har chorakda",
+      "har olti oyda",
+      "har yili",
+      "har ikki yilda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25³-modda: «Hududiy adliya boshqarmalarining boshliqlari har yili… axborot taqdim etadi». Har olti oylik davriylik tuman (shahar) adliya bo‘limlari boshliqlariga tegishli. Har chorakda hisobotni ichki ishlar organlari rahbarlari profilaktika bo‘yicha beradi (25²-modda). Ikki yillik muddat qonunda yo‘q.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 25³-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 25³-modda: «Hududiy adliya boshqarmalarining boshliqlari har yili tegishincha xalq deputatlari viloyatlar va Toshkent shahar Kengashlariga joylardagi norma ijodkorligi faoliyati hamda huquqni qo‘llash amaliyoti, huquqiy targ‘ibot va ma’rifatning holati to‘g‘risida axborot taqdim etadi.»"
+  },
+  {
+   "key": "35-023",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Viloyatlar sog‘liqni saqlash boshqarmalari rahbarlari har ___ yakunlari bo‘yicha xalq deputatlari viloyatlar Kengashlariga hududda sog‘liqni saqlashni rivojlantirishga oid davlat dasturlarining bajarilishi to‘g‘risida hisobot taqdim etadi. (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25⁵-moddasi)",
+    "payload": {
+     "options": [
+      "chorak",
+      "yarim yillik",
+      "to‘qqiz oylik",
+      "ikki yillik"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25⁵-modda: sog‘liqni saqlash boshqarmalari rahbarlari «har yarim yillik yakunlari bo‘yicha» hisobot taqdim etadi; tuman (shahar) tibbiyot birlashmalari rahbarlari uchun ham shu davriylik belgilangan. Choraklik davriylik ichki ishlar organlari profilaktika hisobotiga xos. To‘qqiz oylik va ikki yillik davriylik 25⁵-moddada nazarda tutilmagan.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 25⁵-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 25⁵-modda: «Viloyatlar sog‘liqni saqlash boshqarmalari va Toshkent shahar sog‘liqni saqlash bosh boshqarmasi rahbarlari har yarim yillik yakunlari bo‘yicha»"
+  },
+  {
+   "key": "35-024",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Viloyat, tuman, shahar hokimi zarur bo‘lgan hollarda o‘z faoliyati to‘g‘risida ___ hisobot taqdim etadi. (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi)",
+    "payload": {
+     "options": [
+      "Oliy Majlis Senatining Kengashiga",
+      "fuqarolarning o‘zini o‘zi boshqarish organlariga",
+      "Vazirlar Mahkamasining hududiy kotibiyatiga",
+      "tegishli hududiy saylov komissiyasiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: «Viloyat, tuman, shahar hokimi zarur bo‘lgan hollarda o‘z faoliyati to‘g‘risida fuqarolarning o‘zini o‘zi boshqarish organlariga hisobot taqdim etadi». Shu moddaga ko‘ra Kengash va hokim o‘zini o‘zi boshqarishni rivojlantirishga ko‘maklashadi. Senat Kengashi, Vazirlar Mahkamasi kotibiyati va saylov komissiyasiga hisobot berish 4-moddada nazarda tutilmagan.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 4-modda: «Viloyat, tuman, shahar hokimi zarur bo‘lgan hollarda o‘z faoliyati to‘g‘risida fuqarolarning o‘zini o‘zi boshqarish organlariga hisobot taqdim etadi.»"
+  },
+  {
+   "key": "35-025",
+   "new": {
+    "type": "matching",
+    "stem": "Hujjat yoki tuzilmani uni tasdiqlaydigan (belgilaydigan) subyekt bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor). (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19, 20 va 22-moddalari)",
+    "payload": {
+     "left": [
+      "Kengash kotibiyatining namunaviy tuzilmasi va namunaviy nizomi",
+      "Viloyat hokimligi apparatining namunaviy tuzilmasi va shtatlari",
+      "Tuman hokimligi apparatining namunaviy tuzilmasi va shtatlari",
+      "Kengash doimiy va muvaqqat komissiyalari to‘g‘risidagi nizomlar"
+     ],
+     "right": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "tegishli xalq deputatlari Kengashi",
+      "Oliy Majlis Senatining Kengashi",
+      "Vazirlar Mahkamasi",
+      "yuqori turuvchi hokim"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      4,
+      1
+     ]
+    },
+    "explanation": "20-modda: kotibiyatning namunaviy tuzilmasi va namunaviy nizomi «Oliy Majlisi Senatining Kengashi tomonidan tasdiqlanadi». 22-modda: viloyat hokimligi apparatining namunaviy tuzilmasi va shtatlari Prezident tomonidan, tuman va shahar hokimligi apparatiniki esa «yuqori turuvchi hokim tomonidan belgilab qo‘yiladi». 19-modda: komissiyalar to‘g‘risidagi nizomlar tegishli Kengash tomonidan tasdiqlanadi. Vazirlar Mahkamasi ortiqcha variant: u viloyat ijro etuvchi organlari tuzilmasini kelishadi, lekin namunaviy tuzilmalarni tasdiqlamaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 19, 20, 22-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 20-modda: «Xalq deputatlari viloyat, tuman, shahar Kengashi kotibiyatining namunaviy tuzilmasi va namunaviy nizomi O‘zbekiston Respublikasi Oliy Majlisi Senatining Kengashi tomonidan tasdiqlanadi.»"
+  },
+  {
+   "key": "35-026",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari Kengashi va hokim boshqa viloyatlar, shaharlar va tumanlarning davlat hokimiyati va boshqaruvi organlari bilan o‘zaro munosabatlarni qanday asosda o‘rnatishga haqli? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "shartnomalar asosida",
+     "accepted": [
+      "shartnomalar asosida",
+      "shartnoma asosida",
+      "shartnomalar",
+      "shartnoma",
+      "shartnomaviy asosda",
+      "shartnomalar asosida o‘rnatadi",
+      "shartnomalar asosida o'rnatadi",
+      "shartnomalar asosida oʻrnatadi",
+      "shartnoma tuzish asosida"
+     ]
+    },
+    "explanation": "5-modda: Kengash va hokim umum manfaatni ifodalovchi tadbirlar o‘tkazish, qo‘shimcha korxonalar tuzish va faoliyatni uyg‘unlashtirish maqsadida boshqa hududlar organlari bilan «shartnomalar asosida o‘zaro munosabatlar o‘rnatishga haqlidirlar». Bu munosabatlar bo‘ysunishga emas, tenglik va kelishuvga asoslanadi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 5-modda: «davlat hokimiyati va boshqaruvi organlari bilan shartnomalar asosida o‘zaro munosabatlar o‘rnatishga haqlidirlar»"
+  },
+  {
+   "key": "35-027",
+   "new": {
+    "type": "open",
+    "stem": "Mahalliy davlat hokimiyati faoliyatining iqtisodiy asosini tashkil etuvchi ma’muriy-hududiy tuzilmalarning davlat mulki qonunda qavs ichida qanday nomlangan? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "kommunal mulk",
+     "accepted": [
+      "kommunal mulk",
+      "kommunal",
+      "kommunal mulki",
+      "kommunal mulkdir",
+      "kommunal mulk deb",
+      "kommunal mulk deb nomlangan",
+      "kommunal mulk deyiladi"
+     ]
+    },
+    "explanation": "7-modda: iqtisodiy asosni «ma’muriy-hududiy tuzilmalarning davlat mulki (kommunal mulk)» hamda iqtisodiy va ijtimoiy rivojlanishga xizmat qiluvchi boshqa mulk tashkil etadi. Mutloq respublika mulkidagi obyektlarga nisbatan Kengash va hokim faqat nazoratni amalga oshiradi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 7-modda: «faoliyatining iqtisodiy asosini ma’muriy-hududiy tuzilmalarning davlat mulki (kommunal mulk) hamda»"
+  },
+  {
+   "key": "35-028",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari Kengashining mol-mulki, mahalliy budjetlarning mablag‘lari va budjetdan tashqari jamg‘armalarning mablag‘lari qonunga ko‘ra kimning mulki hisoblanadi? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "viloyat, tuman, shahar mulki",
+     "accepted": [
+      "viloyat, tuman, shahar mulki",
+      "viloyat tuman shahar mulki",
+      "viloyat, tuman, shahar mulkidir",
+      "viloyat, tuman va shahar mulki",
+      "viloyat, tuman, shaharning mulki",
+      "tegishli viloyat, tuman, shahar mulki",
+      "viloyat, tuman, shahar"
+     ]
+    },
+    "explanation": "8-modda: «Xalq deputatlari viloyat, tuman, shahar Kengashining mol-mulki, mahalliy budjetlarning mablag‘lari va budjetdan tashqari jamg‘armalarning mablag‘lari viloyat, tuman, shahar mulkidir». Kengash bunday obyektlarga nisbatan mulkdor vakolatlarini to‘liq amalga oshiradi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 8-modda: «budjetdan tashqari jamg‘armalarning mablag‘lari viloyat, tuman, shahar mulkidir»"
+  },
+  {
+   "key": "35-029",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari Kengashining doimiy va muvaqqat komissiyalari tuzadigan, tarkibiga ilmiy muassasalar vakillari, mutaxassislar va olimlar jalb etiladigan guruhlar qonunda qanday ataladi? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19¹-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "ishchi guruhlar",
+     "accepted": [
+      "ishchi guruhlar",
+      "ishchi guruh",
+      "ishchi guruhlari",
+      "ishchi guruhlarni",
+      "ishchi guruhlar tuzadi"
+     ]
+    },
+    "explanation": "19¹-modda: komissiyalar «ishchi guruhlar tuzadi, ularning tarkibiga davlat organlari va nodavlat notijorat tashkilotlarining, ilmiy muassasalarning vakillarini, mutaxassislar va olimlarni jalb etadi». Bu komissiyalarning masalalarni chuqur o‘rganish vositasidir.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 19¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 19¹-modda: «ishchi guruhlar tuzadi, ularning tarkibiga davlat organlari va nodavlat notijorat tashkilotlarining, ilmiy muassasalarning vakillarini, mutaxassislar va olimlarni jalb etadi»"
+  },
+  {
+   "key": "35-030",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari Kengashlari hududiy dasturlar va Kengash qarorlari loyihalarini ishlab chiqishda nodavlat notijorat tashkilotlaridan tashqari yana qaysi subyektlar bilan hamkorlik qiladi? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20¹-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "fuqarolik jamiyatining boshqa institutlari",
+     "accepted": [
+      "fuqarolik jamiyatining boshqa institutlari",
+      "fuqarolik jamiyati institutlari",
+      "fuqarolik jamiyatining institutlari",
+      "fuqarolik jamiyati institutlari bilan",
+      "fuqarolik jamiyatining boshqa institutlari bilan",
+      "fuqarolik jamiyati"
+     ]
+    },
+    "explanation": "20¹-modda: Kengashlar hududiy dasturlar, qarorlar loyihalarini ishlab chiqish va ularning ijrosi ustidan nazorat borasida «nodavlat notijorat tashkilotlari va fuqarolik jamiyatining boshqa institutlari bilan hamkorlikni amalga oshiradi». Shuningdek ularning faoliyatini qonunchilikka muvofiq qo‘llab-quvvatlaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 20¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 20¹-modda: «nodavlat notijorat tashkilotlari va fuqarolik jamiyatining boshqa institutlari bilan hamkorlikni amalga oshiradi»"
+  },
+  {
+   "key": "35-031",
+   "new": {
+    "type": "open",
+    "stem": "Agar qonunchilikda boshqacha tartib belgilanmagan bo‘lsa, ijro etuvchi hokimiyat tarkibiy bo‘linmalarining rahbarlari hokim tomonidan qaysi organlar bilan kelishilgan holda tayinlanadi? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "respublika ijro etuvchi hokimiyatining yuqori turuvchi organlari",
+     "accepted": [
+      "respublika ijro etuvchi hokimiyatining yuqori turuvchi organlari",
+      "respublika ijro etuvchi hokimiyatining yuqori turuvchi organlari bilan",
+      "respublika ijro etuvchi hokimiyati yuqori turuvchi organlari",
+      "yuqori turuvchi respublika ijro etuvchi hokimiyat organlari",
+      "respublika yuqori turuvchi organlari",
+      "yuqori turuvchi organlar",
+      "yuqori turuvchi organlari bilan"
+     ]
+    },
+    "explanation": "23-modda: tarkibiy bo‘linmalar rahbarlari «respublika ijro etuvchi hokimiyatining yuqori turuvchi organlari bilan kelishilgan holda hokim tomonidan lavozimga tayinlanadi va lavozimidan ozod etiladi». Xuddi shu qoida tumanga bo‘ysunadigan shahar tarkibiy bo‘linmalari rahbarlariga ham tatbiq etiladi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-112170 23-modda: «ijro etuvchi hokimiyat tarkibiy bo‘linmalarining rahbarlari respublika ijro etuvchi hokimiyatining yuqori turuvchi organlari bilan kelishilgan holda hokim tomonidan lavozimga tayinlanadi»"
+  },
+  {
+   "key": "35-032",
+   "new": {
+    "type": "open",
+    "stem": "Yuqori turuvchi davlat hokimiyati organlari o‘z vakolatlari doirasida qabul qilgan qarorlar quyi organlar uchun qanday ahamiyatga ega? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "ijrosi uchun majburiy",
+     "accepted": [
+      "ijrosi uchun majburiy",
+      "ijro uchun majburiy",
+      "majburiy",
+      "majburiydir",
+      "ijrosi uchun majburiydir",
+      "bajarilishi majburiy",
+      "ijro etilishi majburiy"
+     ]
+    },
+    "explanation": "27-modda: «Yuqori turuvchi davlat hokimiyati organlari o‘z vakolatlari doirasida qabul qilgan qarorlar quyi organlarning ijrosi uchun majburiydir». Bu mahalliy hokimiyat tizimidagi vertikal bo‘ysunuvni ifodalaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 27-modda: «Yuqori turuvchi davlat hokimiyati organlari o‘z vakolatlari doirasida qabul qilgan qarorlar quyi organlarning ijrosi uchun majburiydir.»"
+  },
+  {
+   "key": "35-033",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari Kengashi va hokim qabul qilgan hujjatlar ustidan fuqarolar va tashkilotlar sud tartibida shikoyat qilishi mumkin; bu hujjatlarga qaysi mansabdor shaxs protest keltirishi mumkin? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "prokuror",
+     "accepted": [
+      "prokuror",
+      "prokuror tomonidan",
+      "prokurorlar",
+      "tegishli prokuror",
+      "prokuratura"
+     ]
+    },
+    "explanation": "28-modda: Kengash va hokim hujjatlari ustidan «sud tartibida shikoyat qilinishi, shuningdek prokuror tomonidan protest keltirilishi mumkin». 29-moddaga ko‘ra hokimning prokuror protest bildirgan qarorlari qayta ko‘rib chiqilishi majburiy.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 28-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 28-modda: «sud tartibida shikoyat qilinishi, shuningdek prokuror tomonidan protest keltirilishi mumkin»"
+  },
+  {
+   "key": "35-034",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari Kengashi sessiyalarini chaqirish va o‘tkazish, ovoz berish, qarorlarni o‘qib eshittirish tartibi hamda deputatlarning mas’uliyati qaysi hujjatga muvofiq belgilanadi? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Kengash reglamenti",
+     "accepted": [
+      "kengash reglamenti",
+      "reglament",
+      "reglamenti",
+      "kengashning reglamenti",
+      "xalq deputatlari kengashining reglamenti",
+      "reglamentga muvofiq",
+      "kengash reglamentiga muvofiq",
+      "xalq deputatlari kengashi reglamenti"
+     ]
+    },
+    "explanation": "18-modda: sessiyalarni chaqirish va o‘tkazish, ovoz berish, qarorlarni o‘qib eshittirish, deputatlarning mas’uliyati va boshqa masalalar «xalq deputatlari Kengashining reglamentiga muvofiq belgilanadi». 24-moddaga ko‘ra Kengash o‘z Ish tartibini tasdiqlaydi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 18-modda: «shuningdek deputatlarning mas’uliyati va sessiya ishini tashkil etishga doir boshqa masalalar xalq deputatlari Kengashining reglamentiga muvofiq belgilanadi»"
+  },
+  {
+   "key": "35-035",
+   "new": {
+    "type": "open",
+    "stem": "Xalq deputatlari viloyat, tuman, shahar Kengashlarining qonunchilik normalariga muvofiq bo‘lmagan qarorlari belgilangan tartibda qaysi organ tomonidan bekor qilinadi? (Qisqa javob yozing.) (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Oliy Majlis Senati",
+     "accepted": [
+      "oliy majlis senati",
+      "senat",
+      "oliy majlis senati tomonidan",
+      "senat tomonidan",
+      "o‘zbekiston respublikasi oliy majlisi senati",
+      "o'zbekiston respublikasi oliy majlisi senati",
+      "oʻzbekiston respublikasi oliy majlisi senati",
+      "oliy majlisning senati"
+     ]
+    },
+    "explanation": "26-modda: Kengashlarning qonunchilik normalariga muvofiq bo‘lmagan qarorlari «belgilangan tartibda O‘zbekiston Respublikasi Oliy Majlisi Senati tomonidan bekor qilinadi»; Senat qarori bilan bekor qilingan Kengash qarorlari o‘z amal qilishini tugatadi. Hokimlarning hujjatlari esa Prezident yoki Vazirlar Mahkamasi tomonidan to‘xtatiladi yoki bekor qilinadi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun (913-XII), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-112170 26-modda: «Xalq deputatlari viloyat, tuman, shahar Kengashlarining qonunchilik normalariga muvofiq bo‘lmagan qarorlari belgilangan tartibda O‘zbekiston Respublikasi Oliy Majlisi Senati tomonidan bekor qilinadi.»"
+  }
+ ]
+}

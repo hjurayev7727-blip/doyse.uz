@@ -1,0 +1,1283 @@
+{
+ "batch": 26,
+ "questions": [
+  {
+   "id": 365,
+   "type": "single",
+   "stem": "Ma'muriy huquqbuzarlik yuzasidan ishni ko'rib chiqish vakolati kimga berilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sudga — boshqa organlar ishni ko'rmaydi",
+     "Faqat prokuraturaga, protest tartibida ko'riladi",
+     "Hakim (ma'muriy), idoralar, maxsus komissiyalar",
+     "Faqat politsiyaga — IIB boshlig'i yakka o'zi ko'radi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MJK: ma'muriy ishni ko'rish vakolati — hakim, mansabdor shaxslar va maxsus komissiyalar (masalan, voyaga yetmaganlar komissiyasi)ga berilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 563,
+   "type": "matching",
+   "stem": "Jarayon bosqichi va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Protokol tuzish",
+     "Ko'rib chiqish",
+     "Ijro",
+     "E'tiroz"
+    ],
+    "right": [
+     "Vakolatli organ tomonidan qaror qabul qilish",
+     "Jarimani to'lash yoki boshqa jazo bajarish",
+     "Huquqbuzarlikni rasmiylashtirish",
+     "Qarorni yuqori organ yoki sudda shikoyat qilish"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "Ma'muriy huquqbuzarlik ishi 4 bosqichdan iborat jarayon.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 564,
+   "type": "single",
+   "stem": "'Qasd bilan sodir etilgan huquqbuzarlik' va 'ehtiyotsizlik' o'rtasidagi farq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo‘q — ikkalasida ham shaxs oqibatni kutgan va istagan hisoblanadi",
+     "Qasdda shaxs oqibatni kutgan; ehtiyotsizlikda kutmagan yoki hisoblamagan",
+     "Ehtiyotsizlikda shaxs oqibatni kutgan; qasdda kutmagan va hisoblamagan",
+     "Faqat jinoyatlarda farq bor; ma’muriy huquqbuzarlikda shakl ahamiyatsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ayb shakllari — qasd (oqibatni bilgan va istagan/bilgan lekin istamagan) va ehtiyotsizlik (bilmagan yoki hisoblamagan).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 636,
+   "type": "single",
+   "stem": "Ma'muriy huquqbuzarlik uchun qo'llaniladigan asosiy jazo nomi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hapis",
+     "Jarima (shtraf)",
+     "Ijtimoiy ish",
+     "Maktab"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: asosiy ma'muriy jazo — pul jarima (shtraf). Boshqa jazolar: ogohlantiruv, haydovchilik guvohnomasi olish, mulk musodara.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 642,
+   "type": "single",
+   "stem": "Aybsizlik prezumpsiyasi qaysi hujjatlarda mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyada va Ma’muriy javobgarlik kodeksining 28-moddasida",
+     "Faqat Ma’muriy javobgarlik kodeksida, Konstitutsiyada nazarda tutilmagan",
+     "Faqat Jinoyat-protsessual kodeksida va Oliy sud Plenumi qarorida",
+     "Faqat Konstitutsiyada, Ma’muriy javobgarlik kodeksida esa mavjud emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "28-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 28-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 742,
+   "type": "single",
+   "stem": "Ma'muriy huquqbuzarlik uchun asosiy jazo nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qamoq va musodara",
+     "Jarima va ogohlantirishlar",
+     "O‘lim jazosi yoki surgun",
+     "Majburiy mehnat va qamoq"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: asosiy jazo — jarima (pul jarimasi) va ogohlantirish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 805,
+   "type": "matching",
+   "stem": "Huquqbuzarlik va javobgarlik turi moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Kichik o'g'irlik (BHM 5 baravar)",
+     "Katta o'g'irlik",
+     "Mehnat intizomini buzish",
+     "Mulkiy zarar yetkazish"
+    ],
+    "right": [
+     "Intizom javobgarligi",
+     "Jinoiy javobgarlik",
+     "Fuqarolik javobgarligi",
+     "Ma'muriy javobgarlik"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Bir xil ko'rinadigan xatti-harakatlar turli javobgarlikka olib kelishi mumkin — miqdor va og'irlik asosiy mezon.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 904,
+   "type": "single",
+   "stem": "Ma’muriy jazoning oltita turiga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Jarima",
+     "Musodara va maxsus huquqdan mahrum qilish",
+     "Ma’muriy qamoq",
+     "Chet elliklarni chiqarib yuborish va faoliyatni to‘xtatish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "21-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 925,
+   "type": "fill_blank",
+   "stem": "Ma'muriy javobgarlik ___ yoshdan boshlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "14",
+     "18",
+     "12"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MJK: 16 yoshdan ma'muriy javobgarlikka tortiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 927,
+   "type": "single",
+   "stem": "Kichik yoshdagi shaxs (14-16 yosh) huquqbuzarlik qilsa javobgarlik kimga yuklatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat o‘ziga — ota-onaga hech qachon",
+     "Ota-onasiga yoki qonuniy vakillariga",
+     "Maktab ma’muriyati va sinf rahbariga",
+     "Mahalla fuqarolar yig‘iniga yoki raisiga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: 16 yoshgacha bo'lgan shaxsning huquqbuzarligi uchun ota-onalar yoki qonuniy vakillar ma'muriy javobgar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 946,
+   "type": "single",
+   "stem": "MJK bo'yicha 'yengillashtiruvchi holat' misoli qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Retsidiv — takroran sodir etish",
+     "Nogiron yoki homilador bo'lish",
+     "Mansab mavqeidan foydalanish",
+     "Yashirin, oldindan kelishib harakat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: nogiron, homilador yoki kichik bolali bo'lish — yengillashtiruvchi holat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 965,
+   "type": "matching",
+   "stem": "Huquqbuzarlik sohasi va nazorat organini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Yo'l harakati",
+     "Sanitariya",
+     "Soliq",
+     "Mehnat huquqi"
+    ],
+    "right": [
+     "San-epidemiologiya xizmati",
+     "Soliq organlari",
+     "YPX (yo'l-patrul xizmati) va hakim",
+     "Mehnat inspeksiyasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "MJK bo'yicha har bir soha uchun protokol tuzish vakolati belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1037,
+   "type": "single",
+   "stem": "'Ma'muriy huquqbuzarlik' tushunchasining asosiy belgilari qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat qasddan sodir etilgan, ehtiyotsizlikda javobgarlik keltirib chiqarmaydigan harakat",
+     "Ijtimoiy xavfli, aybdor, ma'muriy javobgarlikni keltirib chiqaradigan harakat",
+     "Faqat jinoiy harakat, Jinoyat kodeksida nazarda tutilgan va hukm bilan jazolanadigan",
+     "Faqat mansabdorlar tomonidan sodir etilgan, fuqarolarga taalluqli bo'lmagan harakat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy huquqbuzarlik — ijtimoiy xavfli, aybdor harakat (harakat yoki harakatsizlik) bo'lib, ma'muriy javobgarlikni keltirib chiqaradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1047,
+   "type": "single",
+   "stem": "Murojaatlar to‘g‘risidagi qonunchilikni buzganlik uchun mansabdor shaxsga jazo qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "50–100 BHM jarima, takror sodir etilganda 200 BHM",
+     "1–5 BHM jarima, takror sodir etilganda 5–10 BHM",
+     "Ishdan bo‘shatish, takror sodir etilganda sudlanish",
+     "Ogohlantirish, takror sodir etilganda ham ogohlantirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "321-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 321-modda",
+   "difficulty": 3,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1069,
+   "type": "single",
+   "stem": "Ma'muriy javobgarlik yoshining quyi chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 yosh",
+     "16 yosh",
+     "18 yosh",
+     "21 yosh"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy javobgarlik 16 yoshdan boshlanadi. 16 yoshgacha bo'lganlar uchun maxsus komissiyalar qaror qabul qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1071,
+   "type": "single",
+   "stem": "Davlat ramzlarini bulg‘ash uchun javobgarlik qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yuridik shaxsga 50–100 BHM, mansabdor shaxsga 10–30 BHM",
+     "Yuridik shaxsga musodara, mansabdor shaxsga ishdan bo‘shatish",
+     "Yuridik va mansabdor shaxsga faqat og‘zaki ogohlantirish",
+     "Yuridik shaxsga 5–10 BHM, mansabdor shaxsga 15 sutka qamoq"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "241-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 241-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1098,
+   "type": "single",
+   "stem": "'Recidiv' (takroriy huquqbuzarlik) qanday ta'sir qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazo kamayadi",
+     "Jazo og'irlashadi",
+     "Ta'sir qilmaydi",
+     "Faqat birinchi marta jazolanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: takroriy huquqbuzarlik — og'irlashtiruvchi holat, jazo kuchaytiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1141,
+   "type": "matching",
+   "stem": "Jazo turi va og'irlik darajasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ogohlantiruv",
+     "Jarima",
+     "Maxsus huquqni olish",
+     "Ma'muriy hapis"
+    ],
+    "right": [
+     "Eng yengil — birinchi marta, yengil buzilish",
+     "Eng og'ir — 15 kungacha (alohida hollarda)",
+     "Haydovchilik, ov, qurol — muddatga olish",
+     "Asosiy jazo — miqdori buzilish og'irligiga qarab"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "MJK bo'yicha jazolar og'irlik darajasi bo'yicha tartibda.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1159,
+   "type": "single",
+   "stem": "Maxsus huquqdan mahrum qilishning eng uzoq muddati va uni kim belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil · IIB",
+     "2 yil · prokuror",
+     "5 yil · vazirlik",
+     "3 yilgacha · faqat sud"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "26-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 26-modda",
+   "difficulty": 3,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1199,
+   "type": "single",
+   "stem": "Alkogol mast holda transport boshqarish uchun qanday ma'muriy jazo qo'llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jarima, guvohnoma saqlanadi",
+     "Jarima + haydovchilik guvohnomasini olish",
+     "Faqat ogohlantiruv, guvohnoma saqlanadi",
+     "Faqat hibs, jarima qo‘llanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: alkogol mast holda transport boshqarish uchun — jarima va haydovchilik guvohnomasini ma'lum muddatga olish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1222,
+   "type": "matching",
+   "stem": "Jazo miqdori va sub'ektini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Oddiy fuqaro",
+     "Mansabdor shaxs",
+     "Yuridik shaxs",
+     "Voyaga yetmagan"
+    ],
+    "right": [
+     "Standart jarima miqdori",
+     "Ko'paytma jarima (2-5 baravar)",
+     "Maxsus komissiya qaroriga ko'ra",
+     "Eng yuqori jarima miqdori"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "MJK sub'ektga qarab turli jazo miqdorlarini belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1225,
+   "type": "single",
+   "stem": "Mehnat qonunchiligini buzgan ish beruvchiga qanday jarima qo‘llanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yuridik shaxsga 1–5 BHM, mansabdor shaxsga 1–3 BHM",
+     "Yuridik shaxsga 30–100 BHM, mansabdor shaxsga 10–50 BHM",
+     "Yuridik va mansabdor shaxsga faqat ogohlantirish beriladi",
+     "Yuridik shaxsga 500–1000 BHM, mansabdor shaxsga 300 BHM"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "49-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 49-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1386,
+   "type": "single",
+   "stem": "Sanitariya qoidalarini buzganlik uchun kim protokol tuzadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ichki ishlar organlari (politsiya)",
+     "Sanitar-epidemiologiya xizmati",
+     "Tuman sudi (ma’muriy ishlar sudyasi)",
+     "Prokuratura (tuman yoki shahar prokurori)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: sanitariya qoidalarini buzganlik uchun — Sanitariya-epidemiologiya xizmati xodimlari protokol tuzadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1406,
+   "type": "single",
+   "stem": "Ma'muriy huquqbuzarlik ishini ko'rib chiqish vakolati kimda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sudda — komissiya va inspeksiyalar ko‘rmaydi",
+     "Vakolatli organlarda (komisssiya, inspeksiya) yoki sudda",
+     "Faqat prokuraturada — protest tartibida ko‘riladi",
+     "Faqat politsiyada — IIB boshlig‘i yakka ko‘radi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ishlar turi va og'irligiga qarab vakolatli ma'muriy organ yoki sud ko'rib chiqadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1423,
+   "type": "single",
+   "stem": "Ma'muriy hibsga olish maksimal muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 kun",
+     "15 kun",
+     "30 kun",
+     "1 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy hibsga olish muddati odatda 15 kungacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1425,
+   "type": "fill_blank",
+   "stem": "Ma'muriy jazoning eng og'ir turi qisqa muddatli ___ hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ma'muriy hibsga olish",
+     "jarima",
+     "ogohlantirish",
+     "chiqarib yuborish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MJK: ma'muriy hibsga olish (15 kungacha) eng og'ir ma'muriy jazo.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1518,
+   "type": "single",
+   "stem": "Ma’muriy qamoq kimlarga qo‘llanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Homilador ayollar",
+     "12 yoshgacha bolasi bor onalar",
+     "18 yoshgacha bo‘lgan shaxslar",
+     "I va II guruh nogironlari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "27-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 27-modda",
+   "difficulty": 3,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1561,
+   "type": "single",
+   "stem": "Voyaga yetmagan (16-18 yosh) ma'muriy huquqbuzarchi uchun kim javob beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat o‘zi, ota-onasi hech qachon javobgar emas",
+     "Ota-onasi ham javobgarlikka tortilishi mumkin",
+     "Davlat — voyaga yetmagan uchun byudjetdan to‘lanadi",
+     "Maktab yoki o‘quv muassasasi rahbari javob beradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: 16-18 yoshli voyaga yetmagan huquqbuzarchi o'zi javob beradi, ammo ota-onalar ham (tarbiya vazifalari bilan) alohida javobgarlikka tortilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1580,
+   "type": "single",
+   "stem": "Jarima to'lanmasa nima bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa bo'lmaydi — jarima avtomatik bekor bo'ladi",
+     "Majburiy undirib olish yoki ma'muriy hibsga olish",
+     "Faqat qayta ogohlantirish beriladi, undirish yo'q",
+     "Sud aralashmaydi, jarima miqdori o'z-o'zidan kamayadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: jarimani to'lamaslik majburiy ijro (mol-mulk hisobidan undirish) yoki yordamchi jazo sifatida hibsga olishga olib keladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1593,
+   "type": "single",
+   "stem": "Ma'muriy hujjat tuzish (protokol) vakolati kimga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuraturaga — boshqa organlar tuza olmaydi",
+     "Politsiya, nazorat organlari va vakolatli mansabdor shaxslarga",
+     "Faqat sudga — sudya protokolni o‘zi tuzadi",
+     "Faqat Adliya vazirligi va uning hududiy boshqarmalariga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy huquqbuzarlik protokolini politsiya, soliq, sanitar, texnik va boshqa vakolatli mansabdor shaxslar tuzishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1619,
+   "type": "fill_blank",
+   "stem": "Ma’muriy organ qarori ustidan ___ kun ichida shikoyat qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "10",
+     "15",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "10 kun.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 459-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1650,
+   "type": "single",
+   "stem": "Ma'muriy javobgarlik kodeksi qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1991-yil",
+     "1994-yil",
+     "1998-yil",
+     "2005-yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK 1994-yilda qabul qilingan. 600 dan ortiq moddadan iborat va o'sha paytdan buyon bir necha bor yangilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1654,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "17 yoshli shaxs mayda bezorilik sodir etdi. Organ unga 10 sutka ma’muriy qamoq qo‘llamoqchi.",
+   "payload": {
+    "options": [
+     "Yo‘q — 18 yoshgacha bo‘lgan shaxslarga ma’muriy qamoq qo‘llanmaydi",
+     "Faqat sud ruxsati bilan qonuniy — sud qamoq tayinlashi mumkin",
+     "Ha, 15 sutkadan kam muddatga qamoq qo‘llash qonuniy hisoblanadi",
+     "Faqat ota-ona roziligi bilan qonuniy — rozilik bo‘lsa qo‘llanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "27-modda bu toifani istisno qiladi.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 27-modda",
+   "difficulty": 3,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1673,
+   "type": "single",
+   "stem": "Ma'muriy jarima to'lanmasa nima bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Avf etiladi — muddati o‘tgach jarima o‘z-o‘zidan bekor bo‘ladi",
+     "Ikki baravar ko‘payadi — qarz avtomatik oshiriladi va qamoq beriladi",
+     "Majburiy ijro — mulkni tortib olish yoki ish haqi ushlab qolish",
+     "Jinoiy ishga o‘tkaziladi — to‘lamaslik jinoyat deb qo‘zg‘atiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MJK: ma'muriy jarima belgilangan muddatda to'lanmasa — majburiy ijro chiqariladi (mulk tortib olish yoki ish haqidan ushlab qolish).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1768,
+   "type": "single",
+   "stem": "Ma’muriy javobgarlikka necha yoshdan tortiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "18",
+     "21",
+     "14",
+     "16"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-modda: 16 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1797,
+   "type": "single",
+   "stem": "Soliqdan bo‘yin tovlaganlik uchun ma’muriy jazo qanday hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Summadan qat’i nazar qat’iy 50 BHM jarima",
+     "Faoliyatni 6 oygacha to‘xtatish, jarimasiz",
+     "Yashirilgan summaning 20 foizi miqdorida jarima",
+     "Yashirilgan summaning 200 foizi miqdorida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "280-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 280-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1808,
+   "type": "fill_blank",
+   "stem": "Ma'muriy jazoni qo'llash davri — buzilishdan ___ yil o'tgach qo'llanilmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "0.5 (6 oy)",
+     "1",
+     "2",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: aniqlangandan maksimal 1 yil ichida ma'muriy jazo qo'llanishi shart, aks holda muddat o'tgan hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1809,
+   "type": "single",
+   "stem": "BHM nima va u nima uchun ishlatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bank hisob miqdori — kredit foizlarini hisoblash birligi",
+     "Bojxona miqdori — boj to‘lovlarini hisoblash birligi",
+     "Bazaviy hisoblash miqdori — jarimalarni hisoblash birligi",
+     "Byudjet hisob mezoni — davlat xarajatlarini rejalash birligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2026-yilda BHM 412 500 so‘mni tashkil etadi.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1817,
+   "type": "single",
+   "stem": "Ma’muriy javobgarlikka tortish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "6 oy",
+     "3 yil",
+     "1 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "36-modda: huquqbuzarlik sodir etilgan kundan boshlab 1 yil.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1933,
+   "type": "fill_blank",
+   "stem": "Ma’muriy qamoq eng ko‘pi bilan ___ sutka.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "20",
+     "15",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "15 sutka.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 27-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1967,
+   "type": "single",
+   "stem": "Ma'muriy huquqbuzarlik va jinoyat o'rtasidagi asosiy farq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ijtimoiy xavfi va jazosi bir xil darajada",
+     "Ma'muriy huquqbuzarlik — ijtimoiy xavfi kam, jazosi yengil",
+     "Jinoyat har doim og'ir; ma'muriy — faqat mansabdorlar uchun",
+     "Ma'muriy huquqbuzarlik uchun ozodlikdan mahrum qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy huquqbuzarlik ijtimoiy xavfi jihatidan jinoyatdan farq qiladi — og'irroq va davlatga qarshi harakatlar jinoyat, yengillari ma'muriy javobgarlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2034,
+   "type": "matching",
+   "stem": "4-2: Huquqbuzarlik va javobgar",
+   "context": null,
+   "payload": {
+    "left": [
+     "16 yosh va undan katta",
+     "14-16 yosh",
+     "Mansabdor shaxs",
+     "Yuridik shaxs"
+    ],
+    "right": [
+     "Alohida miqdorda jarima",
+     "To'liq ma'muriy javobgar",
+     "Yuqori jarima",
+     "Ota-onalar javobgar"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   "explanation": "MJK: shaxs toifasiga ko'ra javobgarlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2049,
+   "type": "fill_blank",
+   "stem": "Ma'muriy huquqbuzarlik uchun asosiy jazo turi — ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "hapis",
+     "jarima",
+     "ijtimoiy ish",
+     "haydovchilik guvohnomasi olish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Pul jarima (shtraf) — MJK bo'yicha eng keng qo'llaniladigan asosiy jazo.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2111,
+   "type": "single",
+   "stem": "Ma'muriy javobgarlik — bu qanday javobgarlik turi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyat uchun sud hukmi bilan belgilanadigan javobgarlik",
+     "Huquqbuzarlik uchun davlat tomonidan belgilangan sanksiya",
+     "Fuqarolik zarari uchun shartnoma asosidagi javobgarlik",
+     "Mehnat intizomi buzilishi uchun ish beruvchi javobgarligi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy javobgarlik — ma'muriy huquqbuzarliklar uchun belgilangan huquqiy sanksiya.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2137,
+   "type": "single",
+   "stem": "Ma’muriy huquqbuzarlik nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jinoyat — Jinoyat kodeksida nazarda tutilgan va sud hukmi bilan jazolanadigan ijtimoiy xavfli qilmish",
+     "Aybi bilan sodir etilgan, ma’muriy javobgarlikka olib keladigan g‘ayriqonuniy harakat yoki harakatsizlik",
+     "Fuqarolik huquqbuzarligi — shartnoma majburiyatini buzish, zarar yetkazish va tovon undirilishiga olib keluvchi harakat",
+     "Har qanday qonunbuzarlik — aybdan qat’i nazar, oqibat keltirib chiqargan har qanday harakat yoki harakatsizlik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2224,
+   "type": "single",
+   "stem": "Ma'muriy jazoni qo'llash muddati — buzilishdan necha yil o'tgach qo'llanilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "1 yil",
+     "2 yil",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy jazo qo'llash muddati — umumiy holda buzilishdan 2 oy; huquqbuzarlik aniqlanganda — maksimal 1 yil.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2304,
+   "type": "single",
+   "stem": "MJK bo'yicha qaysi yosh chegarasidan ma'muriy javobgarlikka tortiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 yosh",
+     "16 yosh",
+     "18 yosh",
+     "12 yosh"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: 16 yoshdan ma'muriy javobgarlikka tortiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2377,
+   "type": "single",
+   "stem": "Ma'muriy huquqbuzarlik bo'yicha qaror e'tiroziga qayerga murojaat qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuraturaga",
+     "Yuqori organga yoki sudga",
+     "Faqat politsiyaga",
+     "Adliya vazirligi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: ma'muriy qarordan yuqori organga yoki sudga e'tiroz bildirish mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2380,
+   "type": "single",
+   "stem": "MJK bo'yicha o'zbekistonda alkogol ichib haydash qanday jazo ko'radi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ogohlantiriladi, guvohnoma qoldiriladi",
+     "Haydovchilik guvohnomasi olinadi va jarima solinadi",
+     "Faqat jarima solinadi, guvohnoma saqlanadi",
+     "Hech narsa — faqat avtomobil to‘xtatiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJK: mastlik holatida transport vositasini boshqarish — haydovchilik huquqidan mahrum qilish va jarima.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2411,
+   "type": "single",
+   "stem": "Iste’molchi huquqlari buzilganda jarima qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jarima yo‘q — faqat tovar yoki xizmat almashtiriladi",
+     "Yuridik shaxsga 50–100 BHM, mansabdor shaxsga 7–15 BHM",
+     "Faqat tovar qaytariladi, yuridik shaxsga jarima yo‘q",
+     "Yuridik shaxsga 1000 BHM, mansabdor shaxsga 500 BHM"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "60-modda.",
+   "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, joriy tahrir, 60-modda",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": false
+  }
+ ]
+}

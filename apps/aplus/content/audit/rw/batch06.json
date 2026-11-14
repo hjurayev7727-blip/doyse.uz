@@ -1,0 +1,1338 @@
+{
+ "batch": 6,
+ "questions": [
+  {
+   "id": 3065,
+   "type": "open",
+   "stem": "Ayni bir shaxs O‘zbekiston Respublikasi Bosh prokurori lavozimini surunkasiga ko‘pi bilan necha muddat egallashi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2 muddat",
+    "accepted": [
+     "2",
+     "ikki",
+     "2 muddat",
+     "ikki muddat"
+    ]
+   },
+   "explanation": "Qonunning 12-moddasiga ko‘ra ayni bir shaxs surunkasiga ikki muddatdan ortiq Bosh prokuror lavozimini egallashi mumkin emas (har bir muddat — 5 yil, 11-m.).",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3066,
+   "type": "open",
+   "stem": "Prokuror sodir etilgan yoki tayyorlanayotgan jinoyatlar haqidagi arizalar va xabarlarni qabul qilish, ro‘yxatdan o‘tkazish hamda hal etish to‘g‘risidagi qonun talablarining ijrosini har oyda kamida necha marta tekshiradi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 marta",
+    "accepted": [
+     "1",
+     "bir",
+     "1 marta",
+     "bir marta"
+    ]
+   },
+   "explanation": "Qonunning 28-moddasiga ko‘ra prokuror bu talablarning ijrosini har oyda kamida bir marta tekshiradi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 28-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3096,
+   "type": "single",
+   "stem": "Bosh prokurorning O‘zbekiston Respublikasi Prezidentiga axborot taqdim etish davriyligini moslashtiring: I — qonuniylik hamda jinoyatchilikka qarshi kurashning holati; II — o‘ta og‘ir jinoyatlar va favqulodda hodisalar; III — prokuratura organlari amalga oshirgan ishlar.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 1; II – 4; III – 3",
+     "I – 3; II – 2; III – 1",
+     "I – 2; II – 1; III – 4",
+     "I – 1; II – 2; III – 3"
+    ],
+    "statements": [
+     "1) muntazam ravishda",
+     "2) zudlik bilan",
+     "3) har olti oyda",
+     "4) har chorakda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning 14-moddasiga ko‘ra Bosh prokuror Prezidentga qonuniylik va jinoyatchilikka qarshi kurash holati to‘g‘risida — muntazam ravishda, o‘ta og‘ir jinoyatlar va favqulodda hodisalar to‘g‘risida — zudlik bilan, prokuratura organlari amalga oshirgan ishlar to‘g‘risida — har olti oyda axborot beradi. Har chorakda axborot berish nazarda tutilmagan.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 14-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3139,
+   "type": "single",
+   "stem": "«Prokuratura to‘g‘risida»gi Qonunning 37-moddasiga ko‘ra quyidagilardan qaysi biri prokuror nazorati hujjati HISOBLANMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ajrim",
+     "taqdimnoma",
+     "ogohlantiruv",
+     "protest"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "37-moddaga ko‘ra prokuror nazorati hujjatlari: protest, qaror, taqdimnoma, ariza va ogohlantiruv. Ajrim — sudning protsessual hujjati, prokuror hujjati emas.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 37-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3158,
+   "type": "single",
+   "stem": "Tuman prokuraturasi tergovchisi Sherzod bir necha rejani ko‘rib chiqmoqda. «Prokuratura to‘g‘risida»gi Qonunga ko‘ra ulardan qaysi biriga u HAQLI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "do‘stining mas’uliyati cheklangan jamiyatiga muassis bo‘lib kirishga",
+     "chet davlatda doimiy yashash huquqini beruvchi hujjat olishga murojaat qilishga",
+     "universitetda haq evaziga pedagogik faoliyat bilan shug‘ullanishga",
+     "internet orqali tavakkalchilikka asoslangan o‘yinlarda ishtirok etishga"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunning 43¹-moddasiga ko‘ra prokuratura xodimlari ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishga haqli emas — demak, pedagogik faoliyatga ruxsat bor. Tadbirkorlik subyekti muassisi bo‘lish, chet davlatda doimiy yashash huquqini beruvchi hujjat olishga murojaat qilish va qimor, tavakkalchilikka asoslangan o‘yinlarda (shu jumladan AKT orqali) ishtirok etish taqiqlangan.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 43¹-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3204,
+   "type": "single",
+   "stem": "Lavozimga tayinlash tartibini moslashtiring: I — O‘zbekiston Respublikasi Harbiy prokurori; II — Qoraqalpog‘iston Respublikasi prokurori; III — Toshkent shahar prokurori; IV — Iqtisodiy jinoyatlarga qarshi kurashish departamenti boshlig‘ining o‘rinbosari.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 3; II – 2; III – 1; IV – 4",
+     "I – 1; II – 3; III – 2; IV – 4",
+     "I – 1; II – 2; III – 4; IV – 3",
+     "I – 1; II – 2; III – 3; IV – 4"
+    ],
+    "statements": [
+     "1) Bosh prokurorning taqdimiga binoan Prezident tomonidan",
+     "2) Bosh prokuror bilan kelishilgan holda Jo‘qorg‘i Kenges tomonidan",
+     "3) Bosh prokuror tomonidan",
+     "4) departament boshlig‘ining taqdimnomasiga binoan Bosh prokuror tomonidan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Harbiy prokurorni Bosh prokuror taqdimiga binoan Prezident tayinlaydi (16-m.). Qoraqalpog‘iston Respublikasi prokurorini Bosh prokuror bilan kelishilgan holda Jo‘qorg‘i Kenges tayinlaydi (15-m.). Viloyatlar va Toshkent shahar prokurorlarini Bosh prokuror tayinlaydi (16-m.). Departament boshlig‘ining o‘rinbosarlari departament boshlig‘ining taqdimnomasiga binoan Bosh prokuror tomonidan tayinlanadi (18-m.).",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 15, 16, 18-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3261,
+   "type": "single",
+   "stem": "Hokim qarori ustidan prokuror protest keltirdi, biroq protest rad etildi. «Prokuratura to‘g‘risida»gi Qonunga ko‘ra qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3",
+     "2, 4",
+     "1, 2, 3",
+     "1, 2"
+    ],
+    "statements": [
+     "1) prokuror hujjatni g‘ayriqonuniy deb topish to‘g‘risida ariza bilan sudga murojaat etishga haqli",
+     "2) ariza protest rad etilganligi haqidagi xabar olingan paytdan e’tiboran bir oylik muddat ichida berilishi mumkin",
+     "3) sudga ariza berilishi protest keltirilgan hujjatning amal qilishini to‘xtatmaydi",
+     "4) prokurorning arizasidan umumiy tartibda davlat boji undiriladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning 38-moddasiga ko‘ra protest rad etilsa, prokuror hujjatni g‘ayriqonuniy deb topish haqida sudga ariza bilan murojaat etishga haqli; ariza rad etilganlik haqidagi xabar olingan paytdan e’tiboran bir oy ichida beriladi va sud ko‘rib chiqquniga qadar hujjat amalini to‘xtatib qo‘yadi. 41-moddaga ko‘ra prokuror arizasidan davlat boji olinmaydi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 38, 41-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3285,
+   "type": "open",
+   "stem": "Tuman prokurori lavozimiga tayinlanadigan shaxs kamida necha yoshda bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "25 yosh",
+    "accepted": [
+     "25",
+     "yigirma besh",
+     "25 yosh",
+     "yigirma besh yosh"
+    ]
+   },
+   "explanation": "Qonunning 43-moddasi: Bosh prokuror, Harbiy, Transport prokurorlari, Qoraqalpog‘iston Respublikasi, viloyatlar, Toshkent shahar, tumanlar va shaharlar prokurorlari lavozimiga yigirma besh yoshdan kichik bo‘lmagan shaxslar tayinlanadi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 43-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3286,
+   "type": "open",
+   "stem": "Tuman prokurorining faoliyati uning vakolat muddati ichida yuqori turuvchi prokuror tomonidan kamida necha marta kompleks o‘rganib chiqiladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2 marta",
+    "accepted": [
+     "2",
+     "ikki",
+     "2 marta",
+     "ikki marta"
+    ]
+   },
+   "explanation": "Qonunning 45-moddasi: prokurorlar faoliyati vakolat muddati ichida yuqori turuvchi prokurorlar tomonidan kamida ikki marta kompleks o‘rganib chiqiladi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 45-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3319,
+   "type": "single",
+   "stem": "Prokuratura xodimi Dilnozaning ish staji 16 yil. «Prokuratura to‘g‘risida»gi Qonunga ko‘ra uning haq to‘lanadigan yillik ta’tili (asosiy va qo‘shimcha) jami necha kalendar kun?",
+   "context": null,
+   "payload": {
+    "options": [
+     "35 kun",
+     "45 kun",
+     "30 kun",
+     "40 kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning 50-moddasi: asosiy ta’til — 30 kalendar kun; qo‘shimcha ta’til o‘n yildan ortiq stajda 5 kun, o‘n besh yildan ortiq stajda 10 kun, yigirma yildan ortiq stajda 15 kun. 16 yillik staj: 30 + 10 = 40 kun. 35 — 10 yillik, 45 — 20 yillik stajga to‘g‘ri keladi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 50-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3376,
+   "type": "single",
+   "stem": "«Prokuratura to‘g‘risida»gi Qonunning 10-moddasiga ko‘ra qaysi prokuraturalar viloyat prokuraturalariga tenglashtirilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Harbiy prokuraturasi va Transport prokuraturasi",
+     "hududiy harbiy, transport va ixtisoslashtirilgan prokuraturalar",
+     "Iqtisodiy jinoyatlarga qarshi kurashish departamenti va Majburiy ijro byurosi",
+     "tuman va shahar prokuraturalari hamda hududiy transport prokuraturalari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10-moddaga ko‘ra viloyat prokuraturalariga O‘zbekiston Respublikasi Harbiy prokuraturasi va Transport prokuraturasi tenglashtirilgan. Hududiy harbiy, transport va ixtisoslashtirilgan prokuraturalar tuman prokuraturalariga tenglashtirilgan. Departament va Majburiy ijro byurosi prokuratura tizimidagi prokuratura emas, Bosh prokuratura huzuridagi tuzilmalar.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 10-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3411,
+   "type": "single",
+   "stem": "Tuman prokurori korxonaning xo‘jalik faoliyatiga bevosita aralashib, ishlab chiqarish rejasini o‘zgartirishni buyurdi. «Prokuratura to‘g‘risida»gi Qonunga ko‘ra bu qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "qonuniy — prokuror talablari hamma uchun majburiy",
+     "qonuniy — agar korxonada davlat ulushi bo‘lsa",
+     "yo‘l qo‘yilmaydi — bunday aralashuv taqiqlangan",
+     "yo‘l qo‘yiladi — faqat Bosh prokuror roziligi bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunning 23-moddasi: xo‘jalik faoliyatiga va boshqa faoliyatga prokurorning bevosita aralashuviga, shuningdek idoraviy boshqaruv va tekshiruv organlari vazifalarini bajarishiga yo‘l qo‘yilmaydi. Prokuror talablarining majburiyligi (6-m.) faqat uning vakolatlari doirasidagi talablarga taalluqli.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 6, 23-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3448,
+   "type": "open",
+   "stem": "«Prokuratura to‘g‘risida»gi Qonunga ko‘ra O‘zbekiston Respublikasi Bosh prokuraturasi hay’atining tarkibini kim tasdiqlaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "O‘zbekiston Respublikasi Prezidenti",
+    "accepted": [
+     "prezident",
+     "o‘zbekiston respublikasi prezidenti",
+     "o'zbekiston respublikasi prezidenti",
+     "respublika prezidenti"
+    ]
+   },
+   "explanation": "Qonunning 19-moddasi: Bosh prokuratura hay’ati Bosh prokuror (rais), birinchi o‘rinbosar, o‘rinbosarlar, Qoraqalpog‘iston Respublikasi prokurori va boshqa xodimlardan iborat, tarkibi Prezident tomonidan tasdiqlanadi (Bosh prokuror taklifi bilan, 13-m.). Hay’at — maslahat organi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 13, 19-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3449,
+   "type": "open",
+   "stem": "Bosh prokuratura huzuridagi Majburiy ijro byurosining direktori lavozimiga ko‘ra kim hisoblanadi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "O‘zbekiston Respublikasi Bosh davlat ijrochisi",
+    "accepted": [
+     "bosh davlat ijrochisi",
+     "o‘zbekiston respublikasi bosh davlat ijrochisi",
+     "o'zbekiston respublikasi bosh davlat ijrochisi"
+    ]
+   },
+   "explanation": "Qonunning 18¹-moddasi: Byuro direktori Bosh prokuror taqdimnomasiga binoan Prezident tomonidan tayinlanadi va lavozimiga ko‘ra O‘zbekiston Respublikasi Bosh davlat ijrochisi hisoblanadi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 18¹-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3466,
+   "type": "single",
+   "stem": "Korxona rahbari prokurorning hujjatlarni taqdim etish haqidagi talabi ustidan yuqori turuvchi prokurorga shikoyat qildi. «Prokuratura to‘g‘risida»gi Qonunning 6-moddasiga ko‘ra shikoyat berilishi talab ijrosiga qanday ta’sir qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "shikoyat ko‘rib chiqilgunga qadar talab ijrosi to‘xtatiladi",
+     "ijro faqat sud ajrimi bilan to‘xtatilishi mumkin",
+     "talab shikoyat berilgan paytdan bekor bo‘ladi",
+     "shikoyat qilinishi talab ijrosini to‘xtatib qo‘ymaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning 6-moddasi: prokurorning o‘z vakolatlari doirasidagi talablari barcha fuqarolar va yuridik shaxslar uchun majburiy; talab ustidan shikoyat qilinishi uning ijrosini to‘xtatib qo‘ymaydi. Zarur axborot va hujjatlar prokuraturaga bepul beriladi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 6-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3505,
+   "type": "open",
+   "stem": "Prokuror yoki tergovchi lavozimiga birinchi marta tayinlanayotgan shaxs «Prokuratura to‘g‘risida»gi Qonunning 44-moddasiga ko‘ra nima qabul qiladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Qasamyod",
+    "accepted": [
+     "qasamyod",
+     "qasamyod qabul qiladi",
+     "tantanali qasamyod"
+    ]
+   },
+   "explanation": "Qonunning 44-moddasi: prokuror yoki tergovchi lavozimiga birinchi marta tayinlanayotgan shaxs xizmat vazifalarini halol va vijdonan bajarishga, qonun buzilishiga qarshi murosasiz kurashishga qasamyod qiladi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 44-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3506,
+   "type": "open",
+   "stem": "«Prokuratura to‘g‘risida»gi Qonunga ko‘ra prokuror yoki tergovchi lavozimiga birinchi marta tayinlanayotgan shaxs tomonidan qasamyod qabul qilish tartibini kim belgilaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "O‘zbekiston Respublikasi Bosh prokurori",
+    "accepted": [
+     "bosh prokuror",
+     "o‘zbekiston respublikasi bosh prokurori",
+     "o'zbekiston respublikasi bosh prokurori"
+    ]
+   },
+   "explanation": "Qonunning 44-moddasi: qasamyod qabul qilish tartibi O‘zbekiston Respublikasi Bosh prokurori tomonidan belgilanadi.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 44-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3536,
+   "type": "single",
+   "stem": "Prokurorning sudlardagi vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3, 4",
+     "1, 3",
+     "1, 2",
+     "2, 4"
+    ],
+    "statements": [
+     "1) ayblov xulosasini tasdiqlagan prokuror jinoyat ishi sudda ko‘rish uchun tayinlanguniga qadar uni suddan chaqirib olishga haqli",
+     "2) prokuror sud qarori qonuniy kuchga kirgan har qanday ishni o‘z vakolatlari doirasida suddan talab qilib olishga haqli",
+     "3) keltirilgan protestni faqat protest keltirgan prokurorning o‘zi chaqirib olishi mumkin",
+     "4) protest ishni sudda ko‘rish boshlanganidan keyin ham to‘ldirilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunning 34-moddasi: sud qarori qonuniy kuchga kirgan har qanday ishni prokuror o‘z vakolatlari doirasida suddan talab qilib olishga haqli; ayblov xulosasini tasdiqlagan yoki yuqori turuvchi prokuror ish sudda ko‘rish uchun tayinlanguniga qadar uni chaqirib olishi mumkin. 36-modda: protest ishni sudda ko‘rish boshlanguniga qadar protest keltirgan prokuror, shuningdek yuqori turuvchi prokuror tomonidan o‘zgartirilishi, to‘ldirilishi yoki chaqirib olinishi mumkin.",
+   "source_note": "«Prokuratura to‘g‘risida»gi Qonun, 34, 36-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "variant",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3036,
+   "type": "single",
+   "stem": "Referendum o‘tkazish chegaralari haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3",
+     "1, 2, 4",
+     "1, 2",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "1) amnistiya va afv etish masalasi referendum predmeti bo‘la olmaydi",
+     "2) butun hududda joriy etilgan favqulodda holat bekor qilinganidan keyin uch oy davomida referendum o‘tkazilmaydi",
+     "3) Davlat budjeti va soliqlar masalasi referendumga qo‘yilishi mumkin",
+     "4) natijalar rasman e’lon qilinganidan olti oy o‘tgach xuddi shunday savolli referendum o‘tkazish mumkin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Referendum to‘g‘risidagi qonunning 2-moddasiga ko‘ra amnistiya va afv etish, shuningdek Davlat budjeti va soliqlar referendum predmeti bo‘la olmaydi (3-fikr xato). 3-moddaga ko‘ra harbiy vaqt yoki favqulodda holat tugaganidan keyin uch oy davomida referendum o‘tkazilmaydi; xuddi shunday savolli referendum esa natijalar e’lon qilinganidan keyin bir yil davomida o‘tkazilmaydi, olti oy emas (4-fikr xato).",
+   "source_note": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 2, 3-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3114,
+   "type": "open",
+   "stem": "Fuqarolar referendum o‘tkazish tashabbusini amalga oshirishi uchun referendumda ishtirok etish huquqiga ega fuqarolar umumiy sonining kamida necha foizi imzosi to‘planishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5 foiz",
+    "accepted": [
+     "5",
+     "5%",
+     "besh",
+     "5 foiz"
+    ]
+   },
+   "explanation": "Referendum to‘g‘risidagi qonunning 12-moddasiga ko‘ra kamida 5 foiz fuqaro imzosi, imzolar har bir ma’muriy-hududiy tuzilma bo‘yicha bir tekis va mutanosib taqsimlangan holda to‘planishi kerak.",
+   "source_note": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3115,
+   "type": "open",
+   "stem": "Imzo to‘plash uchun tuziladigan fuqarolar tashabbuskor guruhi kamida necha kishidan iborat bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "100 kishi",
+    "accepted": [
+     "100",
+     "yuz"
+    ]
+   },
+   "explanation": "12-moddaga ko‘ra imzolar to‘plash uchun kamida yuz kishidan iborat tashabbuskor guruh tuziladi va u MSKda ro‘yxatdan o‘tkaziladi.",
+   "source_note": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3273,
+   "type": "single",
+   "stem": "Referendumda ishtirok etish huquqiga ega fuqarolar ro‘yxatiga 22 000 000 kishi kiritilgan. Ovoz berishda 10 800 000 kishi qatnashdi: «ha» — 5 500 000, «yo‘q» — 5 100 000, haqiqiy emas — 200 000 byulleten. Natija qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "qaror qabul qilingan — ishtirokchilarning yarmidan ko‘pi yoqlagan",
+     "referendum o‘tmagan — ro‘yxatdagilarning yarmidan kami qatnashgan",
+     "qaror qabul qilinmagan — ro‘yxatdagilarning yarmi yoqlamagan",
+     "ikki hafta ichida takroriy ovoz berish o‘tkaziladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Referendum to‘g‘risidagi qonunning 38-moddasiga ko‘ra ro‘yxatga kiritilganlarning yarmidan kami qatnashsa, MSK referendumni o‘tmagan deb topadi: 10,8 : 22 ≈ 49,1%. Shu sababli «ha» ovozlari ishtirokchilarning 50,9 foizini tashkil etgani ahamiyatsiz; qonunda takroriy ovoz berish nazarda tutilmagan.",
+   "source_note": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 38-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3323,
+   "type": "single",
+   "stem": "Fuqarolar tashabbuskor guruhi to‘plangan imzo varaqalarini Markaziy saylov komissiyasiga topshirdi. Keyingi bosqichlar haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3",
+     "1, 2",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "1) MSK imzo varaqalari tushgan kundan e’tiboran o‘n kun ichida Qonunchilik palatasiga o‘z xulosasini yuboradi",
+     "2) Qonunchilik palatasi materiallarni ikki hafta ichida ko‘rib chiqadi",
+     "3) QP tashabbusni rad etsa, xuddi shu mazmundagi masala olti oydan keyin qayta kiritilishi mumkin",
+     "4) ovoz berish palatalar qarorlari e’lon qilinganidan bir oydan ikki oygacha bo‘lgan davrga tayinlanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Referendum to‘g‘risidagi qonunning 12-moddasiga ko‘ra MSK 10 kun ichida xulosasini QPga yuboradi, 14-moddasiga ko‘ra QP (va Senat) ikki hafta ichida ko‘rib chiqadi. Rad etilgan masala bir yil o‘tgach qayta kiritiladi, ovoz berish esa palatalar qarorlari e’lon qilinganidan bir yarim oydan uch oygacha bo‘lgan davrga tayinlanadi.",
+   "source_note": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 12, 14-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3480,
+   "type": "single",
+   "stem": "Referendumni o‘tkazish va uning natijalari haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 4",
+     "2, 4"
+    ],
+    "statements": [
+     "1) MSK referendum yakunlari bo‘yicha qarorni referendumdan keyin ko‘pi bilan o‘n besh kun ichida e’lon qiladi",
+     "2) ovoz beruvchi fuqarolar ro‘yxati, qoida tariqasida, ovoz berish kuniga o‘n kun qolganda hamma tanishishi uchun taqdim etiladi",
+     "3) kasalxonalarda tuzilgan uchastkalarda ro‘yxat ovoz berish kuniga yetti kun qolganida taqdim etiladi",
+     "4) qarorni amalga oshirish uchun normativ hujjat kerak bo‘lsa, organ qaror kuchga kirgan kundan o‘n kun ichida hujjatlar ro‘yxati va tayyorlash muddatini belgilaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Referendum to‘g‘risidagi qonunning 27-moddasiga ko‘ra ro‘yxatlar ovoz berishga 10 kun, maxsus uchastkalarda (kasalxona, sanatoriy, xorijdagi vakolatxona va h.k.) 7 kun qolganda taqdim etiladi. 41-moddaga ko‘ra organ 10 kun ichida zarur hujjatlar ro‘yxati va muddatini belgilaydi. 39-moddaga ko‘ra MSK yakunlarni ko‘pi bilan 10 kun ichida e’lon qiladi, 15 kun emas.",
+   "source_note": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 27, 39, 41-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3041,
+   "type": "single",
+   "stem": "Qonunchilik palatasi va mahalliy Kengashlarga saylovga tayyorgarlik bosqichlarini Saylov kodeksida belgilangan muddatlariga ko‘ra saylov kunidan eng uzoqdagisidan eng yaqinigacha tartiblang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 4, 5, 1, 3",
+     "4, 2, 5, 1, 3",
+     "2, 4, 1, 5, 3",
+     "2, 5, 4, 1, 3"
+    ],
+    "statements": [
+     "1) uchastka saylov komissiyalari tuziladi",
+     "2) hududiy saylov komissiyalari tuziladi",
+     "3) nomzodlarni ro‘yxatga olish tugallanadi",
+     "4) tuman, shahar saylov komissiyalari tuziladi",
+     "5) deputatlikka nomzodlar ko‘rsatish boshlanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Hududiy komissiyalar saylovga kamida 80 kun, tuman va shahar komissiyalari kamida 75 kun qolganida tuziladi (SK 19-m.). Nomzod ko‘rsatish 65 kun qolganida boshlanadi (70-m.), uchastka komissiyalari kamida 40 kun qolganida tuziladi (23-m.), ro‘yxatga olish esa 35 kun qolganida tugallanadi (40-m.). Shuning uchun tartib: 2, 4, 5, 1, 3.",
+   "source_note": "Saylov kodeksi, 19, 23, 40, 70-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3054,
+   "type": "single",
+   "stem": "Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 12 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: K — 4 800 000; L — 2 640 000; M — 1 800 000; N — 1 200 000; O — 900 000; P — 660 000. 75 ta mandat qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "K — 32, L — 17, M — 12, N — 8, O — 6",
+     "K — 32, L — 18, M — 12, N — 8, O — 5",
+     "K — 31, L — 18, M — 12, N — 8, O — 6",
+     "K — 32, L — 17, M — 11, N — 8, O — 7"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "P (5,5%) 7 foizlik to‘siqdan o‘tmaydi (SK 96¹-m.). Qolganlarning ovozi 11 340 000 : 75 = 151 200 (koeffitsiyent); butun qismlar K 31 (qoldiq 0,746), L 17 (0,460), M 11 (0,905), N 7 (0,937), O 5 (0,952) — jami 71. Qolgan 4 mandat qoldig‘i eng katta O, N, M, K ga beriladi: K 32, L 17, M 12, N 8, O 6.",
+   "source_note": "Saylov kodeksi, 96, 96¹-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3059,
+   "type": "open",
+   "stem": "Saylov kodeksiga ko‘ra Markaziy saylov komissiyasi Oliy Majlis palatalari tomonidan necha nafar a’zodan iborat tarkibda tuziladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "9 nafar",
+    "accepted": [
+     "9",
+     "to‘qqiz",
+     "to'qqiz",
+     "toqqiz"
+    ]
+   },
+   "explanation": "SK 12-moddasiga ko‘ra MSK palatalar tomonidan to‘qqiz nafar a’zodan iborat tarkibda tuziladi va doimiy asosda ishlaydi; a’zolardan biri Qoraqalpog‘iston Respublikasi vakili bo‘ladi.",
+   "source_note": "Saylov kodeksi, 12-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3060,
+   "type": "open",
+   "stem": "MSK Raisi va Rais o‘rinbosarining guvohnomasini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "O‘zbekiston Respublikasi Prezidenti",
+    "accepted": [
+     "prezident",
+     "o‘zbekiston respublikasi prezidenti",
+     "o'zbekiston respublikasi prezidenti",
+     "ozbekiston respublikasi prezidenti",
+     "respublika prezidenti",
+     "o‘zr prezidenti",
+     "o'zr prezidenti"
+    ]
+   },
+   "explanation": "SK 12-moddasiga ko‘ra Rais va uning o‘rinbosari guvohnomasini Prezident imzolaydi; MSKning boshqa a’zolari guvohnomasini esa Qonunchilik palatasi Spikeri va Senat Raisi imzolaydi.",
+   "source_note": "Saylov kodeksi, 12-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3089,
+   "type": "single",
+   "stem": "Qonunchilik palatasiga saylov 25-oktabrga tayinlangan. Quyidagi harakatlardan qaysilari Saylov kodeksiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 4",
+     "1, 2, 4",
+     "2, 3",
+     "1, 3"
+    ],
+    "statements": [
+     "1) saylovchi 14-oktabr kuni muddatidan oldin ovoz berdi",
+     "2) saylovchilar ro‘yxati 10-oktabr kuni hamma tanishib chiqishi uchun taqdim etildi",
+     "3) uchastka komissiyasi 21-oktabr kuni saylovchilar ro‘yxatiga o‘zgartish kiritdi",
+     "4) nomzod 23-oktabr kuni saylovchilar bilan tashviqot uchrashuvi o‘tkazdi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Muddatidan oldin ovoz berish saylovga 10 kun qolganida (15-oktabr) boshlanadi, shuning uchun 14-oktabr — xato (SK 57-m.). Ro‘yxat 15 kun qolganida (10-oktabr) taqdim etiladi, o‘zgartishlar esa 5 kun qolganida (20-oktabr) to‘xtatiladi — 21-oktabr kechikkan (29-m.). Tashviqot faqat saylov kuni va undan bir kun oldin taqiqlanadi, 23-oktabr mumkin (44-m.).",
+   "source_note": "Saylov kodeksi, 29, 44, 57-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3109,
+   "type": "single",
+   "stem": "Samarqand viloyati bo‘yicha Senat a’zolarini saylash uchun qo‘shma majlisga deputatlar umumiy soni 420 nafar, majlisda 284 nafari hozir. 4 o‘ringa nomzodlar olgan ovozlar: A — 250, B — 190, C — 143, D — 142, E — 101. Natija qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A, B, C, D saylanadi — eng ko‘p ovoz olgan to‘rt nomzod",
+     "Majlis vakolatsiz — deputatlarning 3/4 qismi hozir emas",
+     "Faqat A va B saylanadi; 2 o‘ringa 15 kunda takroriy saylov",
+     "A, B, C saylanadi; 1 o‘ringa shu majlisda takroriy ovoz"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Kvorum — 420 × 2/3 = 280, 284 hozir — majlis vakolatli (SK 78-m.). Saylanish uchun hozir bo‘lganlarning 50 foizidan ko‘prog‘i, ya’ni kamida 143 ovoz kerak (83-m.): A, B, C o‘tadi, D ning 142 ovozi yetmaydi. Bo‘sh qolgan 1 o‘rin uchun ana shu qo‘shma majlisning o‘zida takroriy ovoz beriladi (84-m.); 15 kunlik takroriy saylov faqat takroriy ovoz berish ham natija bermasa o‘tkaziladi.",
+   "source_note": "Saylov kodeksi, 78, 83, 84-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3203,
+   "type": "single",
+   "stem": "Saylov kampaniyasi davomida quyidagi shaxslardan qaysilarining saylovoldi tashviqotini olib borishi TAQIQLANADI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 4, 5",
+     "1, 2, 5"
+    ],
+    "statements": [
+     "1) tuman hokimi",
+     "2) viloyat sudi sudyasi",
+     "3) davlat universiteti o‘qituvchisi",
+     "4) uchastka saylov komissiyasi a’zosi",
+     "5) deputatlikka nomzodning ishonchli vakili"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Saylov kodeksining 44-moddasiga ko‘ra davlat hokimiyati va boshqaruvi, mahalliy davlat hokimiyati organlari rahbarlari, sudyalar, saylov komissiyalari a’zolari, harbiy xizmatchilar va diniy tashkilotlar professional xizmatchilari tashviqot olib bora olmaydi. Ishonchli vakil esa aynan tashviqot uchun tayinlanadi (43-m.), o‘qituvchiga taqiq yo‘q.",
+   "source_note": "Saylov kodeksi, 43, 44-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3217,
+   "type": "single",
+   "stem": "Prezident saylovi 20-oktabrda o‘tkazildi. Saylovchilar ro‘yxatiga 21 000 000 kishi kiritilgan, ovoz berishda 7 350 000 kishi ishtirok etdi. Uch nomzod olgan ovozlar: A — 3 600 000; B — 2 900 000; C — 850 000. Huquqiy oqibat qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A saylangan — u eng ko‘p ovoz to‘plagan",
+     "A va B o‘rtasida takroriy ovoz berish, eng erta 4-noyabrda",
+     "Saylov o‘tmagan — MSK 70 kun ichida takroriy saylov tayinlaydi",
+     "A va B o‘rtasida takroriy ovoz berish, eng erta 20-noyabrda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ishtirok 7,35 : 21 = 35% — 33 foizdan ko‘p, saylov o‘tgan (SK 96-m.). A ning ulushi 3,6 : 7,35 ≈ 48,98% — yarmidan ko‘p emas, shuning uchun eng ko‘p ovoz olgan A va B o‘rtasida takroriy ovoz berish o‘tkaziladi (59-m.). U saylovdan bir oy ichida, lekin kamida 15 kun keyin, ya’ni 4-noyabrdan 20-noyabrgacha bo‘lgan davrda o‘tkaziladi.",
+   "source_note": "Saylov kodeksi, 59, 96-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3224,
+   "type": "open",
+   "stem": "Saylov kodeksiga ko‘ra O‘zbekiston hududidagi saylov uchastkalarida ovoz berish saylov kuni soat nechada tugaydi (soatni son bilan yozing)?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "soat 20.00",
+    "accepted": [
+     "20",
+     "20.00",
+     "20:00",
+     "yigirma"
+    ]
+   },
+   "explanation": "SK 51-moddasiga ko‘ra ovoz berish saylov kuni soat 8.00 dan 20.00 gacha o‘tkaziladi; soat 20.00 dan oldin saylov qutilarini ochish taqiqlanadi.",
+   "source_note": "Saylov kodeksi, 51-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3225,
+   "type": "open",
+   "stem": "Uchastka saylov komissiyasi oladigan byulletenlar soni ro‘yxatdagi saylovchilar sonidan ko‘pi bilan necha foiz ortiq bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "0,5 foiz",
+    "accepted": [
+     "0,5",
+     "0.5",
+     "0,5%",
+     "0.5%",
+     "yarim"
+    ]
+   },
+   "explanation": "SK 32-moddasiga ko‘ra uchastka komissiyasi oladigan byulletenlar soni ro‘yxatdagi saylovchilar sonidan yarim foizdan ortiq bo‘lishi mumkin emas.",
+   "source_note": "Saylov kodeksi, 32-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3254,
+   "type": "single",
+   "stem": "Siyosiy partiya Prezidentlikka nomzod ko‘rsatish uchun quyidagi shaxslarni ko‘rib chiqmoqda (ularning barchasi yosh, davlat tilini bilish va muqim yashash talablariga javob beradi). Qaysilari nomzod sifatida ro‘yxatga olinishi MUMKIN?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "faqat 4",
+     "2, 4",
+     "2, 3"
+    ],
+    "statements": [
+     "1) 15 yil oldin qasddan sodir etgan jinoyati uchun sudlangan, sudlanganligi olib tashlangan fuqaro",
+     "2) ilgari ehtiyotsizlik oqibatida sodir etilgan jinoyat uchun sudlangan, sudlanganlik holati tugallangan fuqaro",
+     "3) diniy tashkilotning professional xizmatchisi",
+     "4) hech bir partiyaga a’zo bo‘lmagan (partiyasiz) fuqaro"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Saylov kodeksining 61-moddasiga ko‘ra qasddan sodir etilgan jinoyati uchun ilgari sudlangan fuqarolar (sudlanganlik olib tashlangan bo‘lsa ham) va diniy tashkilotlarning professional xizmatchilari ro‘yxatga olinmaydi. Ehtiyotsizlik jinoyati uchun sudlanganlik bu to‘siqqa kirmaydi, 64-moddaga ko‘ra partiya partiyasiz shaxsni ham nomzod qilib ko‘rsatishi mumkin.",
+   "source_note": "Saylov kodeksi, 61, 64-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3256,
+   "type": "single",
+   "stem": "Saylov 25-oktabrga tayinlangan. Kuzatuvchilar bilan bog‘liq qaysi harakatlar Saylov kodeksiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 4",
+     "1, 2, 4",
+     "3, 4",
+     "1, 3"
+    ],
+    "statements": [
+     "1) siyosiy partiya o‘z kuzatuvchisi to‘g‘risida komissiyaga 13-oktabr kuni ariza bilan ma’lum qildi",
+     "2) komissiya arizani olganidan 7 kun o‘tib kuzatuvchiga mandat berdi",
+     "3) xalqaro tashkilot kuzatuvchisiga mandatni hududiy saylov komissiyasi berdi",
+     "4) kuzatuvchi harbiy qismdagi uchastkaga borishi haqida uchastka komissiyasini 3 kun oldin xabardor qildi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "SK 33-moddasiga ko‘ra manfaatdor tashkilot saylovdan kamida 10 kun oldin (15-oktabrgacha) ariza beradi — 13-oktabr to‘g‘ri; mandat ariza olinganidan keyin 5 kun ichida beriladi, 7 kun — kechikish. Chet davlatlar va xalqaro tashkilotlar kuzatuvchilariga mandatni faqat MSK beradi; harbiy qism uchastkasiga borish haqida kamida 3 kun oldin xabar qilinadi.",
+   "source_note": "Saylov kodeksi, 33-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3276,
+   "type": "multi",
+   "stem": "Saylov kodeksiga ko‘ra quyidagilardan qaysilari Qonunchilik palatasi deputatligiga nomzod etib RO‘YXATGA OLINMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Milliy gvardiya xodimi",
+     "Davlat bojxona qo‘mitasi xodimi",
+     "uncha og‘ir bo‘lmagan jinoyat uchun sudlanganligi tugallanmagan fuqaro",
+     "saylov kunigacha so‘nggi besh yilning ikki yilini chet davlatda muqim yashagan fuqaro",
+     "saylov kuni 25 yoshga to‘ladigan fuqaro",
+     "davlat oliy ta’lim muassasasi rektori"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "SK 71-moddasiga ko‘ra harbiy xizmatchilar, DXX, Milliy gvardiya, IIV, Davlat bojxona qo‘mitasi xodimlari, so‘nggi 5 yil davomida muqim yashamaganlar va diniy xizmatchilar ro‘yxatga olinmaydi. Sudlanganlik faqat og‘ir yoki o‘ta og‘ir jinoyat bo‘yicha to‘siq bo‘ladi; saylov kuni 25 yoshga to‘lish yetarli, rektor esa saylansa lavozimidan bo‘shash haqida ariza beradi (72-m.).",
+   "source_note": "Saylov kodeksi, 71, 72-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3299,
+   "type": "single",
+   "stem": "Nomzod ega bo‘lishi mumkin bo‘lgan ishonchli vakillarning eng ko‘p sonini moslashtiring: I — Prezidentlikka nomzod; II — Qonunchilik palatasi deputatligiga nomzod; III — viloyat Kengashi deputatligiga nomzod; IV — tuman Kengashi deputatligiga nomzod.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 10; II – 15; III – 5; IV – 3",
+     "I – 15; II – 10; III – 5; IV – 3",
+     "I – 15; II – 10; III – 3; IV – 5",
+     "I – 15; II – 5; III – 10; IV – 3"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Saylov kodeksining 43-moddasiga ko‘ra Prezidentlikka nomzod 15 nafargacha, QP deputatligiga nomzod 10 nafargacha, viloyat Kengashiga nomzod 5 nafargacha, tuman va shahar Kengashiga nomzod 3 nafargacha ishonchli vakilga ega bo‘ladi. Ishonchli vakil saylov komissiyasi a’zosi bo‘la olmaydi.",
+   "source_note": "Saylov kodeksi, 43-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3329,
+   "type": "single",
+   "stem": "Siyosiy partiya Qonunchilik palatasi saylovida bir mandatli okruglar bo‘yicha 75 nafar va partiya ro‘yxati bo‘yicha 90 nafar nomzod ko‘rsatmoqchi. Qaysi fikrlar Saylov kodeksiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 5",
+     "1, 5",
+     "3, 5",
+     "1, 4, 5"
+    ],
+    "statements": [
+     "1) partiya ko‘rsatgan nomzodlar orasida jami kamida 66 nafar ayol bo‘lishi shart",
+     "2) partiya ro‘yxatining 1–5-o‘rinlarida bitta ayol bo‘lishi kifoya",
+     "3) partiya ro‘yxatiga 105 nafargacha nomzod kiritish mumkin",
+     "4) bir mandatli okrugdan ko‘rsatilgan nomzod partiya ro‘yxatiga ham kiritilishi mumkin",
+     "5) partiya ro‘yxatiga partiyasiz shaxs kiritilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "SK 70-moddasiga ko‘ra ayollar nomzodlar sonining kamida 40 foizi bo‘lishi kerak: (75 + 90) × 0,4 = 66 (alohida hisoblaganda ham 30 + 36 = 66), ro‘yxatda har besh nomzoddan kamida ikkitasi ayol bo‘lishi lozim. Ro‘yxatda 75 tadan 100 tagacha nomzod bo‘ladi; bir mandatli okrug nomzodi ro‘yxatga kiritilmaydi, partiyasizlarni kiritish esa mumkin.",
+   "source_note": "Saylov kodeksi, 70-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3364,
+   "type": "single",
+   "stem": "Qonunchilik palatasidagi bo‘shab qolgan o‘rinlarni to‘ldirish haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 3",
+     "2, 3, 4",
+     "1, 4"
+    ],
+    "statements": [
+     "1) bir mandatli okrugdan saylangan deputat vakolati muddatidan oldin tugasa, shu okrugda yangi saylov o‘tkaziladi",
+     "2) QP vakolat muddati tugashiga olti oydan kam qolganda o‘rin bo‘shasa, yangi saylov o‘tkazilmasligi mumkin",
+     "3) partiya ro‘yxati bo‘yicha o‘rin bo‘shasa, MSK o‘n kun ichida navbatdagi nomzodga xabarnoma yuboradi",
+     "4) partiya ro‘yxati bo‘yicha bo‘shagan o‘rin shu partiya ro‘yxatidagi mandat olmagan nomzodlar hisobidan to‘ldiriladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Saylov kodeksining 74-moddasiga ko‘ra bir mandatli okrugda yangi saylov o‘tkaziladi, vakolat tugashiga olti oydan kam qolganda esa u o‘tkazilmasligi mumkin. 74²-moddaga ko‘ra ro‘yxat bo‘yicha bo‘shagan o‘rin shu partiyaning mandat olmagan nomzodlari hisobidan to‘ldiriladi, MSK xabarnomani o‘n emas, besh kun ichida yuboradi.",
+   "source_note": "Saylov kodeksi, 74, 74²-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3382,
+   "type": "single",
+   "stem": "Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 10 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: X — 5 800 000; Y — 660 000; Z — 620 000; qolgan partiyalarning har biri 500 000 dan kam. 75 ta mandat qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "X — 75",
+     "X — 67, Y — 8",
+     "X — 68, Y — 7",
+     "X — 66, Y — 7, Z — 2"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7 foizli to‘siqdan faqat X (58%) o‘tgan, shuning uchun mandatlar eng ko‘p ovoz olgan ikkinchi partiya Y ga ham beriladi (SK 96¹-m. uchinchi qismi); Z (6,2%) mandat olmaydi. Koeffitsiyent: 6 460 000 : 75 ≈ 86 133,33; X — 67,3375, Y — 7,6625; butun qismlar 67 + 7 = 74, qolgan 1 mandat qoldig‘i katta Y ga beriladi: X 67, Y 8.",
+   "source_note": "Saylov kodeksi, 96¹-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3430,
+   "type": "single",
+   "stem": "Mahalliy Kengashlar deputatlik o‘rinlari sonini belgilash bo‘yicha qaysi variantlar Saylov kodeksiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 4",
+     "1, 3",
+     "3, 4"
+    ],
+    "statements": [
+     "1) aholisi 2 600 000 kishi bo‘lgan viloyat Kengashi — 45 o‘rin",
+     "2) aholisi 3 400 000 kishi bo‘lgan viloyat Kengashi — 48 o‘rin",
+     "3) aholisi 120 000 kishi bo‘lgan tuman Kengashi — 22 o‘rin",
+     "4) aholisi 25 000 kishi bo‘lgan tuman Kengashi — 18 o‘rin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "SK 88-moddasiga ko‘ra aholisi 2–3 mln bo‘lgan viloyatda 40–50, 3 mln dan ortiq viloyatda 50–60 o‘rin belgilanadi, shuning uchun 48 o‘rin 3,4 mln aholiga to‘g‘ri kelmaydi. Aholisi 100–300 ming tumanda 20–25, 30 minggacha tumanda 10–15 o‘rin bo‘ladi: 22 — to‘g‘ri, 18 — xato.",
+   "source_note": "Saylov kodeksi, 88-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3437,
+   "type": "single",
+   "stem": "Siyosiy partiya Qonunchilik palatasi saylovida ishtirok etish uchun qonunda talab qilinadigan eng kam miqdordagi imzoni to‘plamoqchi va har bir ma’muriy-hududiy tuzilmada ruxsat etilgan eng ko‘p miqdorda imzo yig‘adi. Imzolar eng kamida nechta ma’muriy-hududiy tuzilmada (Qoraqalpog‘iston Respublikasi, viloyat, Toshkent shahri) to‘planishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "13",
+     "12",
+     "14",
+     "8"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Saylov kodeksining 68-moddasiga ko‘ra partiya kamida 40 000 saylovchi imzosini to‘plashi, bitta ma’muriy-hududiy tuzilmada esa 40 000 ning ko‘pi bilan 8 foizini — 3 200 ta imzo to‘plashi mumkin. 40 000 : 3 200 = 12,5, ya’ni 12 ta tuzilma yetmaydi — kamida 13 ta kerak. 14 — tuzilmalarning umumiy soni, 8 — foiz ko‘rsatkichi bilan adashtirish.",
+   "source_note": "Saylov kodeksi, 68-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3446,
+   "type": "open",
+   "stem": "Saylov kodeksiga ko‘ra saylov komissiyasining qarori ustidan qaror qabul qilinganidan keyin necha kun ichida sudga shikoyat qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5 kun",
+    "accepted": [
+     "5",
+     "besh"
+    ]
+   },
+   "explanation": "SK 102-moddasiga ko‘ra partiya organlari, nomzodlar, ishonchli vakillar, kuzatuvchilar va saylovchilar komissiya qarori ustidan besh kun ichida sudga shikoyat qiladi; shikoyat uch kun ichida, saylovga olti kundan kam qolganda esa darhol ko‘rib chiqiladi.",
+   "source_note": "Saylov kodeksi, 102-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3447,
+   "type": "open",
+   "stem": "Markaziy saylov komissiyasining qarorlari ustidan qaysi sudga shikoyat qilinadi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "O‘zbekiston Respublikasi Oliy sudi",
+    "accepted": [
+     "oliy sud",
+     "oliy sudga",
+     "o‘zbekiston respublikasi oliy sudi",
+     "o'zbekiston respublikasi oliy sudi",
+     "ozbekiston respublikasi oliy sudi",
+     "o‘zr oliy sudi",
+     "o'zr oliy sudi"
+    ]
+   },
+   "explanation": "SK 102-moddasiga ko‘ra MSK qarorlari ustidan qaror qabul qilinganidan keyin besh kun ichida O‘zbekiston Respublikasi Oliy sudiga shikoyat qilinadi.",
+   "source_note": "Saylov kodeksi, 102-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3475,
+   "type": "single",
+   "stem": "Tuman Kengashi deputatligiga quyidagi shaxslar nomzod qilib ko‘rsatildi (barchasi kamida besh yil O‘zbekistonda muqim yashaydi, sudlanmagan). Qaysilari nomzod etib ro‘yxatga olinishi MUMKIN?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 3, 4",
+     "2, 5",
+     "1, 4"
+    ],
+    "statements": [
+     "1) saylov kuni 21 yoshga to‘ladigan fuqaro",
+     "2) tuman prokuraturasi mansabdor shaxsi — saylansa, lavozimidan bo‘shash to‘g‘risida ariza berish sharti bilan",
+     "3) Ichki ishlar vazirligi xodimi",
+     "4) tuman hokimi — lavozimidan bo‘shash to‘g‘risida ariza bermasdan",
+     "5) diniy tashkilotning professional xizmatchisi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "SK 90-moddasiga ko‘ra saylov kuni 21 yoshga to‘lgan fuqaro mahalliy Kengashga saylanishi mumkin; IIV xodimlari va diniy xizmatchilar ro‘yxatga olinmaydi. Sudyalar, prokuratura va ijro etuvchi hokimiyat mansabdorlari lavozimidan bo‘shash haqida ariza berish sharti bilan ro‘yxatga olinadi, viloyat, tuman va shahar hokimlari esa bu shartdan mustasno (MDH to‘g‘risidagi qonun 2-m.: hokim Kengash deputati etib saylanishi mumkin).",
+   "source_note": "Saylov kodeksi, 90-modda; «Mahalliy davlat hokimiyati to‘g‘risida»gi Qonun, 2-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3492,
+   "type": "single",
+   "stem": "O‘zbekistonda saylovchilarning umumiy soni 21 400 000 kishi. Siyosiy partiya Prezidentlikka nomzodni qo‘llab-quvvatlovchi imzolarni qonunda talab qilinadigan eng kam miqdorda — aynan shuncha to‘pladi. Partiya bitta viloyatda ko‘pi bilan nechta imzo to‘plashi mumkin edi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21 400",
+     "3 200",
+     "17 120",
+     "214 000"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Saylov kodeksining 64-moddasiga ko‘ra imzo varaqalarida saylovchilar umumiy sonining kamida 1 foizi — 214 000 imzo bo‘lishi kerak, bitta ma’muriy-hududiy tuzilmada esa imzolar umumiy sonining ko‘pi bilan 8 foizi to‘planadi: 214 000 × 0,08 = 17 120. 3 200 — QP saylovidagi 40 000 imzo uchun cheklov (68-m.), 214 000 — umumiy minimal miqdor.",
+   "source_note": "Saylov kodeksi, 64, 68-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3528,
+   "type": "single",
+   "stem": "Saylov kodeksiga ko‘ra ovoz berish kuni soat 8.00 da saylov uchastkasida nima amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat bayrog‘i tantanali ko‘tariladi",
+     "Davlat madhiyasi yangraydi",
+     "Konstitutsiyadan parcha o‘qiladi",
+     "MSK murojaati o‘qib eshittiriladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Saylov kodeksining 54-moddasiga ko‘ra ovoz berish kuni soat 8.00 da saylov uchastkasida O‘zbekiston Respublikasining Davlat madhiyasi yangraydi. Bayroq esa binoning ustida va ichida doimiy bo‘lishi shart (50-m.), tantanali ko‘tarish, Konstitutsiya yoki murojaat o‘qish tartibi kodeksda yo‘q.",
+   "source_note": "Saylov kodeksi, 50, 54-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3547,
+   "type": "single",
+   "stem": "Muddatidan ilgari saylovlarni o‘tkazish muddatlarini moslashtiring: I — Prezident muddatidan ilgari Prezident saylovini tayinlagan; II — Qonunchilik palatasi Prezident tomonidan tarqatib yuborilgan; III — Qonunchilik palatasi o‘zini o‘zi tarqatib yuborgan; IV — Senat o‘zini o‘zi tarqatib yuborgan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 3; II – 3; III – 2; IV – 1",
+     "I – 2; II – 3; III – 2; IV – 1",
+     "I – 2; II – 2; III – 3; IV – 1",
+     "I – 2; II – 3; III – 1; IV – 2"
+    ],
+    "statements": [
+     "1) bir oy ichida",
+     "2) ikki oy ichida",
+     "3) uch oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Saylov kodeksining 66-moddasiga ko‘ra Prezident muddatidan ilgari saylov tayinlasa, u ikki oy ichida o‘tkaziladi (uch oy — Prezident vazifalarini bajara olmaydigan holat uchun). 74¹-moddaga ko‘ra QP Prezident tomonidan tarqatilsa — uch oy (Konstitutsiya 111-m. ham), o‘zini o‘zi tarqatsa — ikki oy ichida; 87¹-moddaga ko‘ra Senat o‘zini o‘zi tarqatsa, saylov bir oy ichida o‘tkaziladi.",
+   "source_note": "Saylov kodeksi, 66, 74¹, 87¹-moddalar; Konstitutsiya, 111-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3551,
+   "type": "multi",
+   "stem": "Saylov kodeksiga ko‘ra uchastka saylov komissiyasi joylashgan bino qaysilar bilan jihozlangan bo‘lishi SHART? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat bayrog‘i (bino ustida va ichida)",
+     "Davlat gerbi (bino ichida)",
+     "O‘zbekiston Respublikasi Prezidentining portreti",
+     "kuzatuvchilar uchun alohida joylar",
+     "Konstitutsiyaning rasmiy nashri",
+     "nomzodlarning tashviqot plakatlari"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "SK 50-moddasiga ko‘ra binoda Davlat bayrog‘i (ustida va ichida), Davlat gerbi (ichida), uchastka raqami ko‘rsatilgan peshlavha, yashirin ovoz berish kabinalari, saylov qutilari, kuzatuvchilar uchun alohida joylar, saylov sanasiga bag‘ishlangan plakatlar va boshqalar bo‘lishi kerak. Prezident portreti va Konstitutsiya nashri ro‘yxatda yo‘q, ovoz berish binosida esa siyosiy tadbirlar va saylov kuni tashviqot taqiqlanadi (44, 49-m.).",
+   "source_note": "Saylov kodeksi, 44, 49, 50-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": true
+  }
+ ]
+}

@@ -1,0 +1,1277 @@
+{
+ "batch": 29,
+ "questions": [
+  {
+   "id": 2877,
+   "type": "single",
+   "stem": "Xodim 1 yil ishlagan bo'lsa necha kun ta'tilga chiqishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kun",
+     "14 kun",
+     "21 kun",
+     "28 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK 147-modda: 1 yil ishlagan xodim kamida 21 kalendar kun asosiy ta'tilga haqli.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2884,
+   "type": "single",
+   "stem": "Minimal ish haqi (MISH/MZOT) kimlar uchun majburiy?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat xodimlari",
+     "Faqat xususiy sektor",
+     "Barcha ish beruvchilar uchun",
+     "Faqat sog'liqni saqlash sektori"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: minimal ish haqi davlat tomonidan belgilanadi va barcha ish beruvchilar (davlat va xususiy) uchun majburiy hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2886,
+   "type": "single",
+   "stem": "Mehnatda kamsitishga yo‘l qo‘yiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ish beruvchi hal qiladi",
+     "Yo‘q — taqiqlanadi",
+     "Faqat yosh bo‘yicha mumkin",
+     "Ha, ayrim hollarda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-modda.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2912,
+   "type": "single",
+   "stem": "Xodim qancha muddatda kompensatsiya talab qilib sudga murojaat qila oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "3 oy",
+     "1 yil",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK: mehnat nizolari bo'yicha sudga murojaat qilish muddati odatda 1 yil.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2992,
+   "type": "single",
+   "stem": "Intizomiy jazo turlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Hayfsan",
+     "So‘nggi ogohlantirish bilan hayfsan",
+     "Mehnat shartnomasini bekor qilish",
+     "Jarima"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "271-modda uch turni belgilaydi; jarima intizomiy jazo turi emas.",
+   "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, joriy tahrir, 271-modda",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 3010,
+   "type": "single",
+   "stem": "Ish beruvchi xodimni yashirin sababsiz ishdan bo'shatsa nima bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xodim yangi ish qidirishi kerak, ish beruvchi hech qanday javob bermaydi",
+     "Ish beruvchi jarima to'lashi va xodimni qayta tiklashi shart bo'lishi mumkin",
+     "Hech narsa bo'lmaydi — ish beruvchi sababsiz bo'shatishga to'liq haqli",
+     "Xodim faqat sudga murojaat qila oladi, lekin qayta tiklanishi mumkin emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK va Ish haqi to'g'risidagi qonun: asossiz ishdan bo'shatish kompensatsiya va qayta tiklash huquqini beradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 20,
+   "type": "single",
+   "stem": "Markaz qaysi jurnalni chiqaradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "«Adolat va inson huquqlari himoyasi»",
+     "«Demokratlashtirish va inson huquqlari»",
+     "«Qonunchilik va demokratik islohotlar»",
+     "«Huquq va burch» ilmiy-amaliy jurnali"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Markaz nashriyot faoliyati bilan ham shug‘ullanadi.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 41,
+   "type": "fill_blank",
+   "stem": "Milliy markaz 1996-yilda tashkil etilgandan beri ___ sohasida faoliyat yuritadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "iqtisodiyot",
+     "inson huquqlari",
+     "adliya",
+     "ekologiya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Milliy markaz 1996-yildan beri inson huquqlari sohasida faoliyat yuritadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 56,
+   "type": "fill_blank",
+   "stem": "Markaz Parij Prinsiplari talablariga muvofiq ___ muassasasidir.",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat nazorat va boshqaruv",
+     "mustaqil milliy inson huquqlari",
+     "tijorat asosidagi xususiy",
+     "siyosiy partiyaga qarashli"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Milliy markaz Parij Prinsiplari (1993) ga muvofiq mustaqil milliy inson huquqlari muassasasidir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 71,
+   "type": "single",
+   "stem": "Milliy markaz inson huquqlari ta'limini qaysi guruhlarga yo'naltiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat huquqshunoslar va sudyalar, boshqa aholi emas",
+     "Barcha aholi — yoshlar, kattalar, davlat xodimlari",
+     "Faqat xorijiy fuqarolar va fuqaroligi yo‘q shaxslar",
+     "Faqat biznes vakillari va tadbirkorlar uyushmalari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: ta'lim va targ'ibot barcha aholi qatlamlariga yo'naltirilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 146,
+   "type": "matching",
+   "stem": "Markazning asosiy vazifasi va natijasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Xalqaro majburiyatlarni bajarish",
+     "Monitoring",
+     "Ta'lim va targ'ibot",
+     "Hamkorlik"
+    ],
+    "right": [
+     "Xalqaro tashkilotlar bilan aloqa",
+     "BMT ma'ruzalari tayyorlash",
+     "Inson huquqlari holati tahlili",
+     "Huquqiy madaniyatni oshirish"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "PQ-4056: Markazning vazifasi kompleks — monitoring, ta'lim, hamkorlik va hisobot.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 253,
+   "type": "single",
+   "stem": "Markazning nechta asosiy vazifasi belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 ta",
+     "9 ta",
+     "13 ta",
+     "5 ta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "NIZOM 10-band: 7 vazifa; 12-band esa 9 ta huquqni belgilaydi.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM, 10-band",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 260,
+   "type": "single",
+   "stem": "Markazning boshqaruv xodimlari soni qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "25 nafar",
+     "33 nafar",
+     "41 nafar",
+     "55 nafar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056: Markazda 41 nafar boshqaruv xodimi (direktor, 2 o'rinbosar, 13 bo'lim).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 266,
+   "type": "fill_blank",
+   "stem": "Milliy markaz ___ yilda tashkil etilgan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996",
+     "2005",
+     "1992",
+     "2018"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1996-yil.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 273,
+   "type": "matching",
+   "stem": "Markazning tarkibiy bo'linmalari va vazifasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ta'lim bo'limi",
+     "Monitoring bo'limi",
+     "Xalqaro hamkorlik bo'limi",
+     "Huquqiy yordam bo'limi"
+    ],
+    "right": [
+     "Konsultatsiya, targ'ibot",
+     "Huquq holati kuzatish, hisobot",
+     "BMT, xorijiy NHRIlar bilan aloqa",
+     "Seminarlar, darsliklar, treninglar"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "PQ-4056: tarkibiy bo'linmalar Milliy markazning samarali ishlashini ta'minlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 360,
+   "type": "matching",
+   "stem": "Markazning tarkibiy bo'linmalarini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Direktor",
+     "2 o'rinbosar",
+     "13 bo'lim",
+     "Jami 41 xodim"
+    ],
+    "right": [
+     "Ixtisoslashgan faoliyat yo'nalishlari",
+     "Boshqaruv xodimlari soni",
+     "Yo'nalishlar bo'yicha rahbarlik",
+     "Vazirga teng maqom"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "PQ-4056 1-ilova: Markazning tashkiliy tuzilmasi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 368,
+   "type": "matching",
+   "stem": "Inson huquqlari muassasasi va asosiy funksiyasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Milliy markaz",
+     "Ombudsman",
+     "Prokuratura",
+     "Adliya vazirligi"
+    ],
+    "right": [
+     "Jinoiy ta'qib, qonun ustuvorligi",
+     "Ta'lim, targ'ibot, BMT monitoring",
+     "Huquqiy siyosat, qonunchilik",
+     "Individual shikoyatlar, taqdirnoma"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     0,
+     2
+    ]
+   },
+   "explanation": "PQ-4056: O'zbekistonda inson huquqlarini himoya qiluvchi bir nechta muassasa mavjud.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 408,
+   "type": "single",
+   "stem": "Markazning strukturasida nechta bo'lim bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "9 ta",
+     "11 ta",
+     "13 ta",
+     "15 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056 1-ilova: Markazda 13 ta bo'lim bor (direktor va 2 o'rinbosar bilan birga 41 nafar xodim).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 471,
+   "type": "single",
+   "stem": "Markaz qanday ma'ruzalar tayyorlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat moliyaviy hisobotlar",
+     "BMT konventsiyalari bo'yicha milliy ma'ruzalar",
+     "Faqat prezident uchun ma'ruzalar",
+     "Vazirliklar uchun statistik ma'ruzalar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Markaz BMT inson huquqlari konventsiyalari bo'yicha O'zbekistonning milliy ma'ruzalarini tayyorlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 521,
+   "type": "single",
+   "stem": "Markaz qayerda joylashgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Samarqand shahar",
+     "Toshkent, Mirzo Ulug'bek ko'chasi",
+     "Toshkent, Islom Karimov ko'chasi, 15",
+     "Nukus shahar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056: Milliy markaz Toshkent shahar, Islom Karimov ko'chasi, 15-uyda joylashgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 635,
+   "type": "single",
+   "stem": "Markaz qanday moliyalashtiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat budjetidan, grant va boshqa manbalar taqiqlangan",
+     "Davlat budjeti, xalqaro grantlar va boshqa qonuniy manbalardan",
+     "A’zolik badallari va tijorat faoliyatidan olinadigan daromadlar",
+     "Faqat xalqaro grantlar hisobidan, davlat budjetidan emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "NIZOM.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 732,
+   "type": "single",
+   "stem": "Milliy markazning xalqaro hamkorlikdagi asosiy hamkori kim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "NATO va uning inson huquqlari bo‘yicha qo‘mitasi",
+     "BMT inson huquqlari idoralari (OHCHR, Komitetlar)",
+     "Jahon Banki va Xalqaro valyuta jamg‘armasi (XVJ)",
+     "G7 davlatlari va Yevropa Ittifoqi Komissiyasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz BMT tizimining inson huquqlari organlari — OHCHR va uning komitetlari bilan hamkorlik qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 760,
+   "type": "single",
+   "stem": "Parij Prinsiplari qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1988",
+     "1991",
+     "1993",
+     "2000"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Parij Prinsiplari — 1993-yil BMT Bosh Assambleyasi tomonidan tasdiqlangan NHRI standartlari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 867,
+   "type": "single",
+   "stem": "Markazning direktori maqomi nimaga tenglashtiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hokim maqomiga",
+     "Vazir maqomiga",
+     "Prokuror maqomiga",
+     "Sudya maqomiga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Markazning direktori maqomi vazirga tenglashtiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 873,
+   "type": "single",
+   "stem": "Milliy markazning strukturasida nechta bo'lim bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2",
+     "3",
+     "4",
+     "5"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056: Milliy markaz tarkibida bir nechta (asosan 4 ta) asosiy bo'lim mavjud.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 911,
+   "type": "single",
+   "stem": "Milliy markazning asosiy farqi Ombudsmanidan nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham individual shikoyatlar va ta'lim bilan shug'ullanadi",
+     "Markaz targ'ibot va ta'lim bilan, Ombudsman individual shikoyatlar bilan",
+     "Markaz jinoiy ishlarni ko'radi, Ombudsman targ'ibot va ta'lim bilan",
+     "Ombudsman ta'lim beradi, Markaz individual shikoyatlarni hal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz umumiy huquqiy targ'ibot, ta'lim, monitoring; Ombudsman individual shikoyatlar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 982,
+   "type": "fill_blank",
+   "stem": "Milliy markaz ___ byudjetidan moliyalanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "xususiy",
+     "davlat",
+     "xorijiy grant",
+     "xalqaro tashkilot"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz davlat byudjetidan moliyalanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1024,
+   "type": "single",
+   "stem": "Markaz Ombudsmandan qanday farq qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farqi yo‘q — ikkalasi bir xil organ, faqat nomi boshqa",
+     "Ombudsman parlament vakili, Markaz — mustaqil milliy muassasa",
+     "Ombudsman kattaroq organ, Markaz uning tarkibiy bo‘linmasi",
+     "Markaz — parlament vakili, Ombudsman — hukumat idorasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ombudsman — Oliy Majlisning parlamentar vakili; Milliy markaz — mustaqil davlat muassasasi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1083,
+   "type": "matching",
+   "stem": "Milliy muassasa va vakolat sohasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ombudsman",
+     "Milliy markaz",
+     "Bolalar ombudsmani",
+     "Biznes-ombudsman"
+    ],
+    "right": [
+     "Bola huquqlarini maxsus himoya",
+     "Davlat organlariga shikoyat ko'rib chiqish",
+     "Tadbirkorlik huquqlarini himoya",
+     "Xalqaro ma'ruzalar va hamkorlik"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     0,
+     2
+    ]
+   },
+   "explanation": "O'zbekistonda milliy institutlar tizimi — har biri o'z ixtisosligi bilan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1153,
+   "type": "single",
+   "stem": "Milliy markazning vositachilik (mediatsiya) vakolati bormi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, keng vositachilik — barcha nizolarda majburiy",
+     "Cheklangan — asosan targ'ibot va ta'limga yo'naltirilgan",
+     "Yo'q, umuman — faqat sudga yo'llanma beradi",
+     "Faqat tijorat nizolarida vositachi sifatida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz individual nizolar bilan emas, balki umumiy targ'ibot va ta'lim bilan shug'ullanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1236,
+   "type": "single",
+   "stem": "Markaz qaysi organga bo‘ysunadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasiga — hukumat tarkibida ishlaydi",
+     "Adliya vazirligiga — uning tarkibiy bo‘linmasi sifatida",
+     "Hech kimga — barcha davlat organlaridan mustaqil ishlaydi",
+     "Oliy Majlisga — Senat qo‘mitasiga hisobdor bo‘ysunadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "NIZOM 4-band.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM, 4-band",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1307,
+   "type": "single",
+   "stem": "Markaz har yili kimlarga axborot taqdim etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jamoatchilikka — ommaviy axborot vositalari orqali",
+     "Faqat BMTga — Inson huquqlari kengashi va komitetlarga",
+     "Prezident, Oliy Majlis palatalari va Vazirlar Mahkamasiga",
+     "Faqat Oliy Majlis Qonunchilik palatasiga, boshqalarga emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "NIZOM 5-band.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM, 5-band",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1325,
+   "type": "single",
+   "stem": "Milliy markaz qayerda joylashgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Samarqandda",
+     "Toshkentda",
+     "Andijonda",
+     "Navoiyda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz Toshkent shahrida joylashgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1359,
+   "type": "single",
+   "stem": "Milliy markaz Parij Prinsiplariga muvofiq tashkil etilganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, o'z prinsiplariga asoslanadi",
+     "Ha, Parij Prinsiplari (1993) ga muvofiq",
+     "Ha, lekin faqat mintaqaviy prinsiplariga",
+     "Noma'lum"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Milliy markaz Parij Prinsiplari (1993) talablariga muvofiq tashkil etilgan — mustaqil milliy inson huquqlari muassasasi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1492,
+   "type": "fill_blank",
+   "stem": "PQ-4056-son qarorga ko‘ra Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi direktorining maqomi ___ ga tenglashtirilgan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "hukumat a’zosiga",
+     "vazirga",
+     "hokim o‘rinbosariga",
+     "prokurorga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Markazning direktori maqomi vazirga tenglashtiriladi.",
+   "source_note": "«Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi faoliyatini takomillashtirish to‘g‘risida»gi PQ-4056-son qaror",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1515,
+   "type": "single",
+   "stem": "«Yo‘l xaritasi» hujjati nima uchun tayyorlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Markazning yillik byudjetini taqsimlash va xarajatlarni rejalashtirish uchun moliyaviy hujjat sifatida",
+     "Davlat xizmatchilari uchun inson huquqlari bo‘yicha ta’lim dasturi va o‘quv kurslari rejasi sifatida",
+     "Sudlar uchun inson huquqlari bo‘yicha ishlarni ko‘rib chiqish tartibi va sud amaliyoti qo‘llanmasi sifatida",
+     "Xalqaro tavsiyalarni bajarish uchun aniq tadbirlar, muddatlar va mas’ul organlar belgilangan amaliy reja sifatida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "NIZOM.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1530,
+   "type": "single",
+   "stem": "Milliy markaz qaysi yilda tashkil etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1991-yil",
+     "1993-yil",
+     "1996-yil",
+     "2000-yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Inson huquqlari bo'yicha O'zbekiston Respublikasi Milliy markazi dastlab 1996-yilda tashkil etilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1558,
+   "type": "single",
+   "stem": "Markaz direktorini kim tayinlaydi va uning maqomi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vaziri · departament boshlig‘i maqomi",
+     "Bosh vazir · vazir o‘rinbosari maqomi",
+     "Prezident · vazirga tenglashtirilgan maqom",
+     "Oliy Majlis Senati · deputat maqomi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Direktor Prezident tomonidan tayinlanadi, maqomi vazirga teng.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1560,
+   "type": "matching",
+   "stem": "Markaz va xalqaro hamkorlikni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "BMT OHCHR",
+     "Parij Prinsiplari",
+     "UPR jarayoni",
+     "Shartnoma organlari"
+    ],
+    "right": [
+     "BMT Universal Davriy Ko'rib Chiqish",
+     "CCPR, CEDAW, CAT va boshqalar",
+     "Milliy institutlar mustaqilligi standarti",
+     "Inson huquqlari yuksak komissari idorasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "Milliy markaz BMT tizimidagi inson huquqlari organlari bilan doimiy hamkorlik qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1613,
+   "type": "single",
+   "stem": "Markazning asosiy vazifasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonun loyihalari tayyorlash va ularni parlamentga kiritish",
+     "Xalqaro majburiyatlarni bajarish va milliy ma'ruzalar tayyorlash",
+     "Sud ishlarini ko'rish va inson huquqlari buzilishini hal qilish",
+     "Soliqlarni yig'ish va davlat byudjetini ijro etishni nazorat qilish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Markazning asosiy maqsadi — inson huquqlari sohasida xalqaro majburiyatlarni bajarish va milliy ma'ruzalar tayyorlash.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1643,
+   "type": "single",
+   "stem": "Milliy markaz Ombudsman muassasasini o'zida mujassamlashtirganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, bir tashkilot",
+     "Yo'q, ikki alohida muassasa",
+     "Ba'zan birgalikda",
+     "Faqat xorijiy mamlakatlarda birgalikda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: O'zbekistonda Milliy markaz va Ombudsman ikki alohida muassasa sifatida faoliyat ko'rsatadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1686,
+   "type": "single",
+   "stem": "Milliy ma’ruza nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekistondagi inson huquqlari holati to‘g‘risida BMT va xalqaro tashkilotlarga taqdim etiladigan rasmiy hisobot",
+     "Markazning yillik byudjeti va xarajatlari to‘g‘risida Moliya vazirligiga taqdim etiladigan moliyaviy hisobot",
+     "Markaz xodimlari faoliyati bo‘yicha faqat ichki foydalanish uchun tayyorlanadigan ma’muriy hisobot",
+     "Sudlar tomonidan ko‘rilgan ishlar soni to‘g‘risida Oliy sudga taqdim etiladigan sud statistikasi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Markazning asosiy mahsulotlaridan biri.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1693,
+   "type": "single",
+   "stem": "Milliy markazning ta'lim faoliyatida qanday shakl qo'llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma’ruzalar, boshqa shakllar qo‘llanmaydi",
+     "Seminarlar, treninglar, darsliklar, konferentsiyalar",
+     "Faqat internet orqali onlayn kurslar va veb-sayt",
+     "Faqat radio va televideniye eshittirishlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: ta'lim faoliyatida turli shakl va vositalar qo'llaniladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1761,
+   "type": "single",
+   "stem": "Milliy markaz GANHRI tizimida qanday o'rin egallaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A statusli akkreditatsiya",
+     "B statusli akkreditatsiya",
+     "Akkreditatsiya yo'q",
+     "Faqat kuzatuvchi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PQ-4056: O'zbekiston Milliy markazi GANHRI (Milliy institutlar global tarmog'i) da A statusli akkreditatsiyaga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1799,
+   "type": "single",
+   "stem": "Milliy markaz inson huquqlari bo'yicha qanday hisobot chiqaradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yiliga bir marta faqat moliyaviy davlat hisoboti",
+     "Turli BMT Komitetlari uchun muqobil/shadow ma'ruzalar",
+     "Faqat ichki hisobot, xalqaro organlarga yuborilmaydi",
+     "Faqat media uchun press-relizlar, BMTga emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz BMT konventsiyalar Komitetlari uchun independent ma'ruzalar tayyorlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1803,
+   "type": "single",
+   "stem": "Markaz qanday maqomga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligining tarkibiy bo‘linmasi — mustaqil balans va muhrga ega emas",
+     "Nodavlat notijorat jamoat tashkiloti — a’zolik asosida faoliyat yuritadi",
+     "Fanlar akademiyasi tizimidagi ilmiy-tadqiqot muassasasi va o‘quv markazi",
+     "Davlat organi va yuridik shaxs — o‘z muhri, balansi va hisob raqamlariga ega"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "NIZOM 3-band.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1843,
+   "type": "single",
+   "stem": "PQ-4056 ning so'nggi yangilangan tahriri qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2021-yil PQ-120 va 2024-yil PF-15",
+     "2022-yil PQ-180 va 2025-yil PF-27",
+     "2023-yil PF-150 va 2024-yil PQ-90",
+     "2020-yil PQ-200 va 2021-yil PF-6"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056 so'nggi tahrirlari: 2022-yil 25-mart PQ-180 va 2025-yil 24-fevral PF-27.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1953,
+   "type": "fill_blank",
+   "stem": "Milliy markaz GANHRI da ___ statusli akkreditatsiyaga ega.",
+   "context": null,
+   "payload": {
+    "options": [
+     "A",
+     "B",
+     "C",
+     "D"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Milliy markaz GANHRI da A statusli (eng yuqori daraja) akkreditatsiyaga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1954,
+   "type": "single",
+   "stem": "Milliy markazning boshqaruv xodimlari soni qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 nafar",
+     "7 nafar",
+     "10 nafar",
+     "15 nafar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz boshqaruvida 7 nafar xodim ishlaydigan kichik va samarali tuzilma.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1959,
+   "type": "single",
+   "stem": "Milliy markaz mustaqillik darajasi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlatga to'la bo'ysunadi, mustaqil faoliyat yuritmaydi",
+     "Parij Prinsiplari bo'yicha mustaqil faoliyat yuritadi",
+     "Faqat parlament nazoratida, Parij Prinsiplariga zid",
+     "Faqat xalqaro tashkilot nazoratida, BMT boshqaradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Parij Prinsiplari NHRI mustaqilligini talab qiladi — Milliy markaz ham shu tamoyil asosida tashkil etilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  }
+ ]
+}

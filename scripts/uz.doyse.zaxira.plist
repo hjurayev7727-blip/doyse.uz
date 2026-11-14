@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- DOYSE kunlik D1 zaxirasi (scripts/zaxira-d1.sh). O'rnatish: docs/ADMIN-DOMEN.md → «Kunlik zaxira».
+     Yo'l — asosiy nusxa (worktree emas). Jurnal: EKOTIZIM/ZAXIRA/zaxira-d1.log -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>uz.doyse.zaxira</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/sh</string>
+    <string>/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/doyse.uz/scripts/zaxira-d1.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict><key>Hour</key><integer>12</integer><key>Minute</key><integer>30</integer></dict>
+  <key>StandardOutPath</key><string>/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/ZAXIRA/zaxira-d1.log</string>
+  <key>StandardErrorPath</key><string>/Users/sultan/CLAUDE AI/AI STARTUPS/EKOTIZIM/ZAXIRA/zaxira-d1.log</string>
+</dict>
+</plist>

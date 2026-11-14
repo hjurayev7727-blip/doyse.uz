@@ -1,0 +1,173 @@
+{
+ "items": [
+  {
+   "id": 37,
+   "type": "open",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 121-moddasi) Shahzod Usmonov tuman hokimi etib tayinlandi va vakolat muddatini to‘liq o‘tadi, so‘ng shu tumanga yana hokim etib tayinlandi. Konstitutsiyaga ko‘ra Shahzod Usmonov ayni shu tumanda surunkasiga eng ko‘pi bilan necha yil hokim bo‘lib ishlashi mumkin? (Javobni raqam bilan yozing.)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   }
+  },
+  {
+   "id": 134,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) O‘zbekiston Respublikasi Davlat gerbining rangli ko‘rinishida Humo qushi va daryolar ___ rangida tasvirlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "oltin",
+     "kumush",
+     "havo",
+     "oq"
+    ]
+   }
+  },
+  {
+   "id": 364,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22⁶-moddasi) Notarial palata konferensiyasi xususiy amaliyot bilan shug‘ullanuvchi notarius Jasur Toshmatovni Notarial palata boshqaruvi a’zosi etib sayladi. Shu konferensiyada bir guruh delegatlar o‘z tashabbusi bilan uning nomzodini palata raisi lavozimiga ko‘rsatdi va u ko‘pchilik ovoz bilan besh yil muddatga rais etib saylandi. Ushbu saylov qonunga muvofiqmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muvofiq: rais konferensiya delegatlarining tashabbusi bilan saylanadi",
+     "Muvofiq emas: raisni konferensiya emas, palata boshqaruvi saylaydi",
+     "Muvofiq emas: rais Adliya vazirligining taqdimnomasiga binoan saylanadi",
+     "Muvofiq emas: rais uch yil muddatga saylanishi lozim edi"
+    ]
+   }
+  },
+  {
+   "id": 594,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat gerbining tasviri quyidagi mansabdor shaxslardan qaysilarining xizmat xonalariga doimiy ravishda joylashtiriladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi Hisob palatasi raisining;",
+     "2) O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakilining (ombudsmanning);",
+     "3) O‘zbekiston Respublikasi Markaziy saylov komissiyasi raisining;",
+     "4) xususiy amaliyot bilan shug‘ullanuvchi notariusning;",
+     "5) tuman hokimining."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 739,
+   "type": "single",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16¹-moddasi) Xalq deputatlari viloyat, tuman, shahar Kengashining raisi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengash raisi shu Kengash deputatlari orasidan saylanadi.",
+     "2) Ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas.",
+     "3) Tuman hokimi bir vaqtning o‘zida xalq deputatlari tuman Kengashining raisi bo‘lishi mumkin.",
+     "4) Kengash raisi o‘z vazifalarini bajarish davrida siyosiy partiyaga a’zolikni to‘xtatib turadi.",
+     "5) Kengash raisi ikki yarim yil muddatga saylanadi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 964,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 106, 132, 134-moddalari) Mansabdor shaxs va uning vakolat muddati hamda lavozimga kelish tartibini moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Konstitutsiyaviy sud sudyasi",
+     "Konstitutsiyaviy sud raisi",
+     "Oliy sud raisi"
+    ],
+    "right": [
+     "besh yil — Prezident taqdimiga binoan Senat tomonidan saylanadi",
+     "yetti yil — fuqarolar tomonidan to‘g‘ridan-to‘g‘ri saylanadi",
+     "o‘n yil — qayta saylanish huquqisiz saylanadi",
+     "besh yil — Konstitutsiyaviy sud o‘z tarkibidan saylaydi",
+     "besh yil — Senat ma’qullaganidan keyin Prezident tayinlaydi"
+    ]
+   }
+  },
+  {
+   "id": 1192,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Quyidagi xalqaro shartnomalardan qaysilari ratifikatsiya qilinishi shart?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi shartnoma;",
+     "2) bajarilishi amaldagi qonunlarni o‘zgartirishni talab etadigan shartnoma;",
+     "3) O‘zbekistonning boshqa davlatlar bilan hududiy chegaralanishi to‘g‘risidagi shartnoma;",
+     "4) xalqaro kafolat shartnomasi;",
+     "5) O‘zbekiston qonunlarida nazarda tutilganidan boshqacha qoidalarni belgilaydigan shartnoma."
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 4, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1267,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Tumandagi to‘rt mahalla fuqarolar yig‘ini raislari bilan quyidagi holatlar yuz berdi. Qaysi holatda raisning vakolatlari muddatidan ilgari tugatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "“Bahor” mahallasi raisi Anvar Rasulov kasalligi sababli ikki oy davomida vazifalarini bajara olmadi",
+     "“Tinchlik” mahallasi raisi Sanjar Qodirovga nisbatan jinoyat ishi qo‘zg‘atildi, hukm hali chiqmagan",
+     "“Guliston” mahallasi raisi Feruza Aliyevani tuman hokimi o‘z qarori bilan lavozimidan ozod qildi",
+     "“Navro‘z” mahallasi raisi Dilshod Karimov O‘zbekiston Respublikasi fuqaroligini yo‘qotdi"
+    ]
+   }
+  },
+  {
+   "id": 1302,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1¹-moddasi) Prezidentning rasmiy ramzlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi Prezidenti Prezident belgisi va shtandartiga (bayrog‘iga) ega bo‘ladi.",
+     "2) Prezident belgisi va shtandartining tavsifi Vazirlar Mahkamasi tomonidan belgilanadi.",
+     "3) Prezident belgisi va shtandartidan rasmiy foydalanish tartibi Prezident tomonidan belgilanadi.",
+     "4) Prezident belgisi va shtandartining tavsifi Oliy Majlis Senati tomonidan tasdiqlanadi."
+    ],
+    "options": [
+     "1, 3",
+     "1, 2",
+     "2, 4",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1653,
+   "type": "fill_blank",
+   "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 18-bandi) Markaz direktori o‘rinbosarining (birinchi o‘rinbosar bundan mustasno) maqomi, tibbiy va transport ta’minoti sharoitlari bo‘yicha ___ tenglashtiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "vazirga",
+     "vazirning birinchi o‘rinbosariga",
+     "Bosh vazir o‘rinbosariga",
+     "vazirning o‘rinbosariga"
+    ]
+   }
+  }
+ ]
+}

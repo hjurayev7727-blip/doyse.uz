@@ -1,0 +1,1359 @@
+{
+ "batch": 19,
+ "items": [
+  {
+   "id": 2091,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh bir so‘z; «1-noyabrgacha» amaldagi 97-moddaga zid (Qonunchilik palatasiga 15-oktabrgacha). 97-modda muddatlari bo‘yicha raqamlangan fikrlar savoliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 97-moddasi) Davlat budjeti to‘g‘risidagi qonun loyihasi va budjetnomani kiritish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Iqtisodiyot va moliya vazirligi ularni Vazirlar Mahkamasiga joriy yilning 15-sentabriga qadar kiritadi",
+      "2) Hisob palatasi o‘z xulosasini Vazirlar Mahkamasiga joriy yilning 15-oktabridan kechiktirmay taqdim etadi",
+      "3) Vazirlar Mahkamasi ularni Prezident Administratsiyasiga joriy yilning 20-sentabriga qadar kiritadi",
+      "4) Vazirlar Mahkamasi qonun loyihasini Qonunchilik palatasiga, qoida tariqasida, joriy yilning 15-oktabridan kechiktirmay kiritadi",
+      "5) qonun loyihasi Qonunchilik palatasiga yuborilganidan keyin jamoatchilik muhokamasiga qo‘yiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "97-modda: loyiha «Vazirlar Mahkamasi tomonidan ... Qonunchilik palatasiga, qoida tariqasida, joriy yilning 15 oktabridan kechiktirmay Hisob palatasining xulosasi bilan kiritiladi». Vazirlikdan Vazirlar Mahkamasiga — 15-sentabrgacha (1 to‘g‘ri), Vazirlar Mahkamasidan Prezident Administratsiyasiga — 20-sentabrgacha (3 to‘g‘ri), Qonunchilik palatasiga — 15-oktabrgacha (4 to‘g‘ri). 2 xato: Hisob palatasi xulosani 15-oktabrdan emas, «5 oktabridan kechiktirmay» taqdim etadi. 5 xato: loyiha Qonunchilik palatasiga yuborilishidan OLDIN majburiy ravishda jamoatchilik muhokamasiga qo‘yiladi.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 97-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/2304138 97-модда: «Вазирлар Маҳкамаси томонидан ... Қонунчилик палатасига, қоида тариқасида, жорий йилнинг 15 октябридан кечиктирмай Ҳисоб палатасининг хулосаси билан киритилади»"
+  },
+  {
+   "id": 2114,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh bir so‘z. 3-moddadagi ta’riflar asosida aniq farqlovchi belgi so‘raladigan qilib qayta yozildi; chalg‘ituvchilar shu moddadagi boshqa ta’riflardan (budjet ssudasi, dotatsiya, o‘tkazib beriladigan daromadlar).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 3-moddasi) Budjet kodeksidagi ta’riflarga ko‘ra yuqori turuvchi budjetdan quyi turuvchi budjetga ajratiladigan subvensiyani dotatsiyadan qaysi belgi farqlaydi?",
+    "payload": {
+     "options": [
+      "qaytarish sharti bilan ajratilishi",
+      "muayyan maqsadlarga sarflash sharti bilan ajratilishi",
+      "faqat davlat maqsadli jamg‘armalariga ajratilishi",
+      "keyinchalik shu hududga qaytarib o‘tkazilishi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: subvensiya — «muayyan maqsadlarga sarflash sharti bilan yuqori turuvchi budjetdan quyi turuvchi budjetga qaytarmaslik sharti bilan ajratiladigan pul mablag‘lari»; dotatsiya esa «o‘z daromadlari yetishmagan taqdirda daromadlar bilan xarajatlar o‘rtasidagi farqni qoplash uchun» qaytarmaslik sharti bilan ajratiladi, ya’ni maqsadli emas. Qaytarish sharti — budjet ssudasining belgisi. Faqat maqsadli jamg‘armalarga ajratish ikkala transfertning ham belgisi emas. Hududga qaytarib o‘tkazish — «o‘tkazib beriladigan daromadlar» ta’rifi.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/2304138 3-модда: «субвенция — муайян мақсадларга сарфлаш шарти билан юқори турувчи бюджетдан қуйи турувчи бюджетга қайтармаслик шарти билан ажратиладиган пул маблағлари»"
+  },
+  {
+   "id": 2197,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, ta’rif savoli oson edi. Davlat budjeti tuzilmasi (34-modda) bo‘yicha qayta yozildi; chalg‘ituvchilar 3-moddadagi «budjet tizimi budjetlari» tarkibidan.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 34-moddasi) O‘zbekiston Respublikasining Davlat budjeti qaysi darajadagi budjetlardan iborat?",
+    "payload": {
+     "options": [
+      "respublika budjeti, davlat maqsadli jamg‘armalari budjetlari va mahalliy budjetlar",
+      "respublika budjeti va budjet tashkilotlarining budjetdan tashqari jamg‘armalari",
+      "respublika budjeti hamda Qoraqalpog‘iston, viloyatlar va Toshkent shahar budjetlari",
+      "respublika budjeti, Tiklanish va taraqqiyot jamg‘armasi hamda mahalliy budjetlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: «Davlat budjeti quyidagi darajadagi budjetlardan iborat: O‘zbekiston Respublikasining respublika budjeti; Qoraqalpog‘iston Respublikasi budjeti, viloyatlar va Toshkent shahar mahalliy budjetlari». Davlat maqsadli jamg‘armalari budjetlari va budjet tashkilotlarining budjetdan tashqari jamg‘armalari Davlat budjeti emas, balki kengroq tushuncha — «budjet tizimi budjetlari» tarkibiga kiradi (3-modda). Tiklanish va taraqqiyot jamg‘armasi alohida (47–49-moddalar) tartibga solinadi va Davlat budjeti darajasi hisoblanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/2304138 34-модда: «Давлат бюджети қуйидаги даражадаги бюджетлардан иборат: Ўзбекистон Республикасининг республика бюджети; Қорақалпоғистон Республикаси бюджети, вилоятлар ва Тошкент шаҳар маҳаллий бюджетлари»"
+  },
+  {
+   "id": 2267,
+   "action": "rewrite",
+   "reason": "«Budjet jarayonining 4 ta bosqichi» Budjet kodeksida bunday raqam bilan belgilanmagan (3-moddadagi ta’rif harakatlarni sanaydi) — bahsli. 98-moddadagi aniq muddat bo‘yicha fill_blank qilib qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 98-moddasi) Qonunchilik palatasi tomonidan qabul qilingan Davlat budjeti to‘g‘risidagi Qonun Senatga ko‘rib chiqish uchun qabul qilingan kundan e’tiboran ___ kun ichida yuboriladi.",
+    "payload": {
+     "options": [
+      "o‘n",
+      "uch",
+      "o‘n besh",
+      "besh"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "98-modda: Qonunchilik palatasi qabul qilgan Davlat budjeti to‘g‘risidagi Qonun «Senatiga ko‘rib chiqish uchun qabul qilingan kundan e’tiboran besh kun ichida yuboriladi». O‘n va uch kun bu moddada yo‘q. «O‘n besh» — moddadagi sana bilan adashtirish: Qonunchilik palatasi loyihani, qoida tariqasida, 15-noyabrgacha ko‘rib chiqadi, Senat esa Qonunni 15-dekabrdan kechiktirmay ma’qullaydi.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 98-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/2304138 98-модда: «...Сенатига кўриб чиқиш учун қабул қилинган кундан эътиборан беш кун ичида юборилади»"
+  },
+  {
+   "id": 2399,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, manba ko‘rsatilmagan, oson. Molia yili ta’rifi (3-modda) va qo‘shimcha vaqt davri (110-modda) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 3 va 110-moddalari) Viloyat moliya bo‘limi 2026-yil uchun tasdiqlangan mahalliy budjet ijrosi bo‘yicha ayrim operatsiyalarni o‘z vaqtida yakunlay olmadi. Budjet kodeksiga ko‘ra 2026-yilgi budjet ijrosi qaysi davrda ham amalga oshirilishi mumkin?",
+    "payload": {
+     "options": [
+      "2027-yilning yanvar oyida",
+      "2027-yilning birinchi choragida",
+      "2027-yilning fevral oyida",
+      "2026-yilning dekabr oyidan keyin hech qachon"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: molia yili — «birinchi yanvardan o‘ttiz birinchi dekabr kuni oxirigacha bo‘lgan vaqtni o‘z ichiga oluvchi davr». 110-modda: «Keyingi yilning yanvar oyi molia yiliga qo‘shimcha vaqt davri bo‘lib, bu davr mobaynida o‘tgan yil uchun budjet tizimi budjetlarining ijrosi amalga oshiriladi». Demak, 2026-yil budjeti ijrosi 2027-yil yanvarida ham davom etishi mumkin. Birinchi chorak yoki fevral — qonunda belgilangan qo‘shimcha davrdan uzun; «hech qachon» degan variant 110-moddadagi qo‘shimcha vaqt davrini inkor etadi.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 3, 110-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/2304138 110-модда: «Кейинги йилнинг январь ойи молия йилига қўшимча вақт даври бўлиб, бу давр мобайнида ўтган йил учун бюджет тизими бюджетларининг ижроси амалга оширилади»"
+  },
+  {
+   "id": 27,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; izohda modda raqami noto‘g‘ri (1120 emas, 1116-modda). Vafot etgan deb e’lon qilish holatidagi meros ochilish vaqti bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1116-moddasi) Rustam oxirgi marta 2021-yil 12-fevralda ko‘rilgan. Sud 2026-yil 5-mayda uni vafot etgan deb e’lon qilish to‘g‘risida hal qiluv qarori chiqardi; qaror 2026-yil 5-iyun kuni qonuniy kuchga kirdi, qarorda boshqa sana ko‘rsatilmagan. Meros qaysi kuni ochilgan hisoblanadi?",
+    "payload": {
+     "options": [
+      "2026-yil 5-mayda",
+      "2026-yil 5-iyunda",
+      "2021-yil 12-fevralda",
+      "merosxo‘rlar notariusga murojaat qilgan kunda"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1116-modda: fuqaro vafot etgan deb e’lon qilinganda, «agar sudning qarorida boshqa muddat ko‘rsatilgan bo‘lmasa, vafot etgan deb e’lon qilish to‘g‘risidagi sudning qarori kuchga kiradigan kun meros ochilgan vaqt deb hisoblanadi». Qaror 5-iyunda kuchga kirgan, boshqa sana yo‘q — demak, meros 2026-yil 5-iyunda ochilgan. 5-may — qaror chiqarilgan, lekin hali kuchga kirmagan kun. 12-fevral — oxirgi marta ko‘rilgan kun; u faqat sud qarorida alohida ko‘rsatilgandagina ahamiyatga ega bo‘lardi. Notariusga murojaat kuni meros ochilish vaqtiga ta’sir qilmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1116-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1116-модда: «...вафот этган деб эълон қилиш тўғрисидаги суднинг қарори кучга кирадиган кун мерос очилган вақт деб ҳисобланади»"
+  },
+  {
+   "id": 133,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; 16 yosh fakti 390-savol bilan takrorlanadi. 28-moddaning boshqa normasi — emansipatsiyani qaysi organ amalga oshirishi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 28-moddasi) Voyaga yetmagan shaxsni to‘la muomalaga layoqatli deb e’lon qilish ota-onaning, farzandlikka oluvchilarning yoki homiyning roziligi bo‘lsa, ___ qaroriga muvofiq amalga oshiriladi.",
+    "payload": {
+     "options": [
+      "fuqarolik ishlari bo‘yicha sudning",
+      "mahalla fuqarolar yig‘inining",
+      "vasiylik va homiylik organining",
+      "tuman (shahar) hokimining"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "28-modda: emansipatsiya «ota-onaning, farzandlikka oluvchilarning yoki homiyning roziligi bilan vasiylik va homiylik organining qaroriga muvofiq yoxud, bunday rozilik bo‘lmagan taqdirda, sudning qarori bilan amalga oshiriladi». Sud qarori faqat rozilik bo‘lmaganda kerak. Mahalla fuqarolar yig‘ini va tuman (shahar) hokimi emansipatsiya to‘g‘risida qaror qabul qilmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 28-модда: «...розилиги билан васийлик ва ҳомийлик органининг қарорига мувофиқ ёхуд, бундай розилик бўлмаган тақдирда, суднинг қарори билан амалга оширилади»"
+  },
+  {
+   "id": 212,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (208 emas, 207-modda), stemda manba yo‘q, variant «qonundagi ayrim hollardan tashqari» noaniq. Xususiy mulk huquqi (207–209-moddalar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 207, 208, 209-moddalari) Xususiy mulk huquqi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jamoat birlashmalari va ijtimoiy fondlar xususiy mulk huquqining subyektlari hisoblanadi",
+      "2) ko‘chmas mulk bo‘yicha xususiy mulkning eng yuqori miqdori qonun bilan belgilanadi",
+      "3) xususiy mulk bo‘lgan mol-mulkning miqdori va qiymati cheklanmaydi",
+      "4) davlatga qarashli yuridik shaxslar xususiy mulk huquqining subyektlari hisoblanadi",
+      "5) qonun bilan man etilgan ayrim ashyolardan tashqari har qanday mol-mulk xususiy mulk bo‘lishi mumkin"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "207-modda: «Xususiy mulk bo‘lgan mol-mulkning miqdori va qiymati cheklanmaydi» (3 to‘g‘ri, 2 xato — eng yuqori miqdor belgilanmaydi). 208-modda: fuqarolar, xo‘jalik shirkatlari va jamiyatlari, kooperativlar, jamoat birlashmalari, ijtimoiy fondlar va «davlatga qarashli bo‘lmagan boshqa yuridik shaxslar» xususiy mulk subyektlari (1 to‘g‘ri, 4 xato — davlatga qarashli yuridik shaxslar bu ro‘yxatga kirmaydi). 209-modda: «Qonun bilan man etilgan ayrim ashyolardan tashqari har qanday mol-mulk xususiy mulk bo‘lishi mumkin» (5 to‘g‘ri).",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 207, 208, 209-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 207-модда: «Хусусий мулк бўлган мол-мулкнинг миқдори ва қиймати чекланмайди»; 208-модда: «...давлатга қарашли бўлмаган бошқа юридик шахслар хусусий мулк ҳуқуқининг субъектлари ҳисобланадилар»"
+  },
+  {
+   "id": 271,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh bir gap; to‘g‘ri javob matni qonun ta’rifini so‘zma-so‘z takrorlagan. 234-modda (tushuncha va vujudga kelish asoslari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 234-moddasi) Majburiyat haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) majburiyat fuqarolik huquqiy munosabati hisoblanadi",
+      "2) majburiyatlar faqat shartnomadan kelib chiqadi",
+      "3) kreditor qarzdordan o‘z majburiyatlarini bajarishni talab qilish huquqiga ega bo‘ladi",
+      "4) qarzdorning muayyan harakatdan o‘zini saqlash vazifasi ham majburiyat mazmuni bo‘lishi mumkin",
+      "5) majburiyat bo‘yicha qarzdor faqat pul to‘lashga majbur bo‘lishi mumkin"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "234-modda: majburiyat — «fuqarolik huquqiy munosabati bo‘lib, unga asosan bir shaxs (qarzdor) boshqa shaxs (kreditor) foydasiga muayyan harakatni amalga oshirishga ... yoki muayyan harakatdan o‘zini saqlashga majbur bo‘ladi, kreditor esa — qarzdordan o‘zining majburiyatlarini bajarishni talab qilish huquqiga ega bo‘ladi» (1, 3, 4 to‘g‘ri). 2 xato: majburiyatlar «shartnomadan, ziyon yetkazish natijasida hamda ushbu Kodeksda ko‘rsatilgan boshqa asoslardan kelib chiqadi». 5 xato: moddada mol-mulkni topshirish, ishni bajarish, xizmat ko‘rsatish, pul to‘lash va boshqalar sanalgan.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 234-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 234-модда: «Мажбуриятлар шартномадан, зиён етказиш натижасида ҳамда ушбу Кодексда кўрсатилган бошқа асослардан келиб чиқади»"
+  },
+  {
+   "id": 390,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q, izohdagi moddalar noto‘g‘ri (25-modda emas, 27/29-moddalar). Yoshlar bo‘yicha faktlar 1300, 1949, 2166-savollar bilan takrorlanardi — 22, 28, 30, 31-moddalardagi huquqiy holat va oqibatlarni moslashtirishga ko‘chirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 22, 28, 30, 31-moddalari) Holat va Fuqarolik kodeksida nazarda tutilgan huquqiy oqibatni moslashtiring.",
+    "payload": {
+     "left": [
+      "Ruhiy kasalligi tufayli o‘z harakatlarining ahamiyatini tushuna olmaydigan fuqaro",
+      "Spirtli ichimliklarni suiiste’mol qilib, oilasini og‘ir moddiy ahvolga solayotgan fuqaro",
+      "Ota-onasining roziligi bilan tadbirkorlik faoliyati bilan shug‘ullanayotgan 16 yoshli shaxs",
+      "Qonuniy asosda 17 yoshida nikohdan o‘tgan fuqaro"
+     ],
+     "right": [
+      "nikohdan o‘tgan vaqtdan e’tiboran to‘la hajmda muomala layoqatiga ega bo‘ladi",
+      "sud uni muomalaga layoqatsiz deb topishi mumkin, unga vasiylik belgilanadi",
+      "to‘la muomalaga layoqatli deb e’lon qilinishi mumkin",
+      "sud uning muomala layoqatini cheklashi mumkin, unga homiylik belgilanadi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "30-modda: ruhiy kasalligi yoki aqli zaifligi oqibatida o‘z harakatlarining ahamiyatini tushuna olmaydigan fuqaroni sud muomalaga layoqatsiz deb topishi mumkin «va bunday fuqaroga vasiylik belgilanadi». 31-modda: spirtli ichimliklarni yoki giyohvandlik vositalarini suiiste’mol qilib oilasini og‘ir moddiy ahvolga solayotgan fuqaroning muomala layoqati sud tomonidan cheklanadi, «unga homiylik belgilanadi». 28-modda: o‘n olti yoshga to‘lgan, mehnat shartnomasi bo‘yicha ishlayotgan yoki ota-ona roziligi bilan tadbirkorlik bilan shug‘ullanayotgan voyaga yetmagan to‘la muomalaga layoqatli deb e’lon qilinishi (emansipatsiya) mumkin. 22-modda: voyaga yetgunga qadar qonuniy asosda nikohdan o‘tgan fuqaro nikohdan o‘tgan vaqtdan e’tiboran to‘la muomala layoqatiga ega bo‘ladi. Vasiylik (layoqatsizlik) va homiylik (cheklash) o‘rnini almashtirish — keng tarqalgan xato.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 22, 28, 30, 31-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 30-модда: «...бундай фуқарога васийлик белгиланади»; 31-модда: «...Унга ҳомийлик белгиланади»"
+  },
+  {
+   "id": 391,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; barcha to‘rt fikr to‘g‘ri bo‘lib, javob trivial edi. 259-moddadagi ro‘yxat bo‘yicha chalg‘ituvchi (bo‘nak, sug‘urta) qo‘shilgan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 259-moddasi) Quyidagilardan qaysilari Fuqarolik kodeksida majburiyat bajarilishini ta’minlash usuli sifatida nomma-nom sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) neustoyka",
+      "2) bo‘nak",
+      "3) qarzdorning mol-mulkini ushlab qolish",
+      "4) zakalat",
+      "5) majburiyatni sug‘urta qilish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "259-modda: «Majburiyatning bajarilishi neustoyka, garov, qarzdorning mol-mulkini ushlab qolish, kafillik, kafolat, zakalat hamda qonunchilik yoki shartnomada nazarda tutilgan boshqacha usullar bilan ta’minlanishi mumkin» — demak 1, 3, 4 to‘g‘ri. Bo‘nak ta’minlash usuli emas: 311-moddaga ko‘ra to‘langan summa zakalat ekanligiga shubha tug‘ilsa, u «bo‘nak sifatida to‘langan deb hisoblanadi», ya’ni zakalatdan farqli to‘lov. Sug‘urta 259-moddada sanalmagan.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 259-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 259-модда: «Мажбуриятнинг бажарилиши неустойка, гаров, қарздорнинг мол-мулкини ушлаб қолиш, кафиллик, кафолат, закалат ҳамда ... бошқача усуллар билан таъминланиши мумкин»"
+  },
+  {
+   "id": 472,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh bir so‘z; to‘g‘ri variant eng uzun va batafsil edi. 354-modda qismlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 354-moddasi) Shartnoma tuzish erkinligi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) taraflar turli shartnomalarning elementlarini o‘z ichiga oladigan aralash shartnoma tuzishi mumkin emas",
+      "2) taraflar qonunchilikda nazarda tutilmagan shartnomani ham tuzishlari mumkin",
+      "3) shartnoma shartlari taraflar yoki dispozitiv norma bilan belgilanmagan bo‘lsa, ularni sud o‘z ixtiyoriga ko‘ra belgilaydi",
+      "4) shartnoma tuzishga majbur qilishga, Kodeksda, boshqa qonunda yoki olingan majburiyatda nazarda tutilgan hollardan tashqari, yo‘l qo‘yilmaydi",
+      "5) taraflar o‘zaro kelishib dispozitiv normaning qo‘llanishini bekor qilishlari mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "354-modda: «Shartnoma tuzishga majbur qilishga yo‘l qo‘yilmaydi, shartnoma tuzish burchi ushbu Kodeksda, boshqa qonunda yoki olingan majburiyatda nazarda tutilgan hollar bundan mustasno»; «Taraflar qonunchilikda nazarda tutilmagan shartnomani ham tuzishlari mumkin» (2, 4 to‘g‘ri). Dispozitiv norma bo‘yicha taraflar o‘zaro kelishib uning qo‘llanishini bekor qilishlari yoki boshqacha shart belgilashlari mumkin (5 to‘g‘ri). 1 xato: modda aralash shartnoma tuzishga to‘g‘ridan-to‘g‘ri ruxsat beradi. 3 xato: bunday hollarda shartlar sud ixtiyori bilan emas, «ish muomalasi odatlari bilan belgilanadi».",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 354-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 354-модда: «Тарафлар қонунчиликда назарда тутилмаган шартномани ҳам тузишлари мумкин»; «...иш муомаласи одатлари билан белгиланади»"
+  },
+  {
+   "id": 580,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (412-modda — «Butlik», sifatsiz tovar uchun talablar 434-moddada); stemda manba yo‘q; barcha fikrlar to‘g‘ri bo‘lib javob trivial edi. 434-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 434-moddasi) Malika do‘kondan kir yuvish mashinasi sotib oldi. Mashinaning kamchiligi shartnoma tuzish paytida unga aytilmagan edi, bir haftadan so‘ng mashina ishlamay qoldi. Malikaning huquqlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Malika xarid narxini mutanosib ravishda kamaytirishni talab qilishi mumkin",
+      "2) Malika faqat sotuvchi roziligi bilan mashinani boshqasiga almashtirishni talab qila oladi",
+      "3) Malika kamchiliklarni tekinga bartaraf etishni talab qilishi mumkin",
+      "4) shartnoma bekor qilinsa, sotuvchi mashinadan foydalanilgani sababli qiymat pasayishini qaytariladigan summadan ushlab qolishga haqli",
+      "5) Malika ko‘rilgan zarar o‘rnini qoplagan holda shartnoma bekor qilinishini talab qilishi mumkin"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "434-modda: sifati tegishli darajada bo‘lmagan tovar sotilganda, kamchiliklari aytilmagan bo‘lsa, sotib oluvchi «o‘z xohishiga ko‘ra» almashtirishni, kamchiliklarni tekinga bartaraf etishni, xarid narxini mutanosib kamaytirishni yoki ko‘rilgan zarar o‘rnini qoplagan holda shartnoma bekor qilinishini talab qilish huquqiga ega (1, 3, 5 to‘g‘ri). 2 xato: tanlov sotib oluvchining o‘zida, sotuvchi roziligi talab qilinmaydi. 4 xato: moddaning ikkinchi qismiga ko‘ra sotuvchi tovardan foydalanilgani yoki ko‘rinishi yo‘qolgani sababli qiymat pasayishi summasini «ushlab qolishga haqli emas».",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 434-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 434-модда: «...сотувчи ундан товардан тўлиқ ёки қисман фойдаланганлиги ... туфайли товар қиймати қанча пасайган бўлса, шунча суммани ушлаб қолишга ҳақли эмас»"
+  },
+  {
+   "id": 775,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh bir so‘z, to‘g‘ri variant boshqalardan uzunroq va batafsil. 353-moddadagi ta’rif bo‘yicha fill_blank qilib qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 353-moddasi) Ikki yoki bir necha shaxsning fuqarolik huquqlari va burchlarini vujudga keltirish, o‘zgartirish yoki bekor qilish haqidagi ___ shartnoma deyiladi.",
+    "payload": {
+     "options": [
+      "kelishuvi",
+      "bir tomonlama harakati",
+      "ma’muriy hujjati",
+      "da’vo arizasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "353-modda: «Ikki yoki bir necha shaxsning fuqarolik huquqlari va burchlarini vujudga keltirish, o‘zgartirish yoki bekor qilish haqidagi kelishuvi shartnoma deyiladi». Bir tomonlama harakat — shartnoma emas, bir taraflama bitim (102-modda). Ma’muriy hujjat va da’vo arizasi fuqarolik-huquqiy kelishuv emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 353-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111189 353-модда: «Икки ёки бир неча шахснинг ... ҳақидаги келишуви шартнома дейилади»"
+  },
+  {
+   "id": 789,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; to‘g‘ri variant ta’rifni so‘zma-so‘z takrorlagan. 101–102-moddalar asosida qaysi harakatlar bitim ekanini aniqlash savoliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 101 va 102-moddalari) Quyidagi harakatlardan qaysilari Fuqarolik kodeksiga ko‘ra bitim hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) Aziz o‘z uyini o‘g‘liga qoldirish to‘g‘risida vasiyatnoma tuzdi",
+      "2) Dilshod sud majlisida guvoh sifatida ko‘rsatuv berdi",
+      "3) Ra’no do‘kondan non sotib oldi",
+      "4) Bobur kutubxonadan olgan kitobini o‘qib chiqdi",
+      "5) Sardor qo‘shnisiga 2 mln so‘m qarz berdi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "101-modda: «Bitimlar deb fuqarolar va yuridik shaxslarning fuqarolik huquq va burchlarini belgilash, o‘zgartirish yoki bekor qilishga qaratilgan harakatlariga aytiladi». 102-moddaga ko‘ra bir tarafning xohishi yetarli bo‘lsa — bir taraflama bitim (vasiyatnoma, 1), ikki taraf kelishsa — shartnoma (oldi-sotdi 3, qarz 5). 2 xato: guvohlik — protsessual harakat, fuqarolik huquq va burchlarini vujudga keltirishga qaratilmagan. 4 xato: kitobni o‘qish huquqiy oqibatga qaratilgan harakat emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 101, 102-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 101-модда: «Битимлар деб фуқаролар ва юридик шахсларнинг фуқаролик ҳуқуқ ва бурчларини белгилаш, ўзгартириш ёки бекор қилишга қаратилган ҳаракатларига айтилади»"
+  },
+  {
+   "id": 849,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh bir so‘z, birinchi variant absurd. 292-moddadagi kafillik shartnomasi shakli bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 292-moddasi) “Baraka” MChJ bankdan kredit oldi. MChJ direktorining do‘sti Aziz bank xodimi bilan og‘zaki kelishib, MChJ qarzi uchun bank oldida javob berishga rozi bo‘ldi, biroq hech qanday hujjat imzolanmadi. MChJ kreditni qaytarmadi. Bank Azizdan qarzni undira oladimi?",
+    "payload": {
+     "options": [
+      "Ha — Aziz va MChJ bank oldida solidar javob beradi",
+      "Ha — agar bank kelishuvni guvohlar ko‘rsatuvi bilan isbotlasa",
+      "Yo‘q — yozma shakl buzilgani uchun kafillik shartnomasi haqiqiy emas",
+      "Yo‘q — Aziz faqat MChJ bankrot deb topilganidan keyin javob beradi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "292-modda: «Kafillik shartnomasi yozma shaklda tuzilishi kerak. Yozma shaklga rioya qilmaslik kafillik shartnomasining haqiqiy bo‘lmasligiga olib keladi». Shartnoma haqiqiy bo‘lmagani uchun Aziz kafil bo‘lmaydi. Solidar javobgarlik (293-modda) faqat haqiqiy kafillik shartnomasi bo‘lganda qo‘llanadi. Guvohlar bilan isbotlash yordam bermaydi — bu yerda oqibat 109-moddadagi umumiy qoidadan farqli: shartnomaning o‘zi haqiqiy emas. Bankrotlik sharti kafillik qoidalarida nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 292-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 292-модда: «Кафиллик шартномаси ёзма шаклда тузилиши керак. Ёзма шаклга риоя қилмаслик кафиллик шартномасининг ҳақиқий бўлмаслигига олиб келади»"
+  },
+  {
+   "id": 937,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (1135 emas, 1142-modda); stemda manba yo‘q; xotinning mehnatga layoqati ko‘rsatilmagani sababli javob noaniq edi. Majburiy ulushni hisoblash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1135 va 1142-moddalari) Toshboy o‘ziga shaxsan tegishli 120 mln so‘mlik barcha mol-mulkini singlisiga vasiyat qildi. Vafot etganida undan 14 yoshli o‘g‘li va mehnatga layoqatli 40 yoshli xotini qoldi; ota-onasi ilgari vafot etgan. O‘g‘li majburiy ulush sifatida kamida qancha mol-mulk oladi?",
+    "payload": {
+     "options": [
+      "60 mln so‘m",
+      "40 mln so‘m",
+      "20 mln so‘m",
+      "30 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "1142-modda: voyaga yetmagan bolalar «vasiyatnomaning mazmunidan qat’i nazar, qonun bo‘yicha voris bo‘lganlarida ulardan har biriga tegishi lozim bo‘lgan ulushning kamida yarmini (majburiy ulush) meros qilib oladilar». 1135-moddaga ko‘ra birinchi navbatda bolalar, er (xotin) va ota-ona teng ulushda meros oladi: bu yerda o‘g‘il va xotin — har biri 60 mln. O‘g‘ilning majburiy ulushi — 60 mlnning yarmi, 30 mln so‘m. 60 mln — qonun bo‘yicha to‘liq ulush, majburiy ulush emas. 40 mln — merosni uch kishiga (singlisini ham qo‘shib) bo‘lish xatosi. 20 mln — ulushning uchdan biri, qonunda bunday me’yor yo‘q. Xotin mehnatga layoqatli bo‘lgani uchun majburiy ulush olmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1135, 1142-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1142-модда: «...васиятноманинг мазмунидан қатъи назар, қонун бўйича ворис бўлганларида улардан ҳар бирига тегиши лозим бўлган улушнинг камида ярмини (мажбурий улуш) мерос қилиб оладилар»"
+  },
+  {
+   "id": 940,
+   "action": "rewrite",
+   "reason": "To‘g‘ri javob amaldagi 167-moddaga to‘liq mos emas («umumiy mulk» mulk shakli emas), izoh boshqa qoidani keltirgan, stemda manba yo‘q. 167-modda matniga moslab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 167-moddasi) Fuqarolik kodeksiga ko‘ra O‘zbekiston Respublikasida mulk qaysi shakllarda bo‘ladi?",
+    "payload": {
+     "options": [
+      "xususiy mulk va ommaviy mulk",
+      "xususiy, davlat va jamoa mulki",
+      "xususiy mulk va umumiy mulk",
+      "davlat mulki va munitsipal mulk"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "167-modda: «O‘zbekiston Respublikasida mulk xususiy mulk va ommaviy mulk shakllarida bo‘ladi». Jamoa mulki alohida shakl sifatida nazarda tutilmagan. Umumiy mulk (216-modda) — bir mol-mulkning bir necha shaxsga tegishli bo‘lishi, mulk shakli emas. Respublika va munitsipal mulk — ommaviy mulkning tarkibiy qismlari (213-modda), alohida shakllar emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 167-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 167-модда: «Ўзбекистон Республикасида мулк хусусий мулк ва оммавий мулк шаклларида бўлади»"
+  },
+  {
+   "id": 952,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (1042 emas, 1033-modda); stemda manba yo‘q; savol noaniq (mualliflik huquqining mulkiy qismi ham bor). 1033-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1033-moddasi) Intellektual mulk obyektlariga bo‘lgan huquqlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) muallif mulkiy huquqlarini boshqa shaxsga o‘tkazsa, uning shaxsiy nomulkiy huquqlari ham o‘sha shaxsga o‘tadi",
+      "2) intellektual faoliyat natijasining muallifi deb e’tirof etilish huquqi shaxsiy nomulkiy huquq hisoblanadi",
+      "3) firma nomi va tovar belgisi egalariga bu vositalar borasida shaxsiy nomulkiy huquqlar tegishli bo‘ladi",
+      "4) mualliflik huquqi boshqa shaxsga o‘tkazilmaydi va berilmaydi",
+      "5) natija ikki yoki undan ortiq shaxsning birgalikdagi ijodiy mehnati bilan yaratilgan bo‘lsa, ular hammualliflar hisoblanadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1033-modda: «Mualliflik huquqi (intellektual faoliyat natijasining muallifi deb e’tirof etilish huquqi) shaxsiy nomulkiy huquq hisoblanadi»; «Mualliflik huquqi boshqa shaxsga o‘tkazilmaydi va berilmaydi»; birgalikdagi ijodiy mehnat mualliflari hammualliflar hisoblanadi (2, 4, 5 to‘g‘ri). 1 xato: shaxsiy nomulkiy huquqlar mulkiy huquqlar boshqa shaxsga o‘tgan taqdirda ham «uning o‘zida saqlanib qoladi». 3 xato: xususiy alomatlarni aks ettiruvchi vositalar (firma nomi, tovar belgisi) egalariga «mulkiy huquqlar» tegishli bo‘ladi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1033-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1033-модда: «Муаллифлик ҳуқуқи бошқа шахсга ўтказилмайди ва берилмайди»"
+  },
+  {
+   "id": 956,
+   "action": "rewrite",
+   "reason": "Barcha to‘rt fikr to‘g‘ri bo‘lib, javob trivial edi; stemda kodeks nomi yo‘q. 1-moddadagi negizlar bo‘yicha chalg‘ituvchili raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1-moddasi) Quyidagilardan qaysilari fuqarolik qonunchiligining asosiy negizlari sifatida bevosita sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) davlat manfaatlarining fuqarolar manfaatlaridan ustuvorligi",
+      "2) mulkning daxlsizligi",
+      "3) shartnomaning erkinligi",
+      "4) fuqarolik huquqlarining faqat ma’muriy tartibda himoya qilinishi",
+      "5) xususiy ishlarga biron-bir kishining o‘zboshimchalik bilan aralashishiga yo‘l qo‘yilmasligi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "2, 3, 5",
+      "1, 2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-modda: fuqarolik qonunchiligi «munosabatlar ishtirokchilarining tengligini e’tirof etishga, mulkning daxlsizligiga, shartnomaning erkinligiga, xususiy ishlarga biron-bir kishining o‘zboshimchalik bilan aralashishiga yo‘l qo‘yilmasligiga, ... buzilgan huquqlar tiklanishini, ularning sud orqali himoya qilinishini ta’minlash zarurligiga asoslanadi» (2, 3, 5 to‘g‘ri). 1 xato: modda davlat ustuvorligini emas, ishtirokchilarning tengligini nazarda tutadi. 4 xato: negiz sifatida sud orqali himoya ko‘rsatilgan; ma’muriy tartib faqat qonunda nazarda tutilgan hollarda qo‘llanadi (10-modda).",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 1-модда: «...иштирокчиларининг тенглигини эътироф этишга, мулкнинг дахлсизлигига, шартноманинг эркинлигига...»"
+  },
+  {
+   "id": 967,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, savol oson va noto‘g‘ri variantlar absurd. 164-moddaning boshqa normasi — mulk huquqining muddati bo‘yicha qayta yozildi (uch vakolat 1188 va boshqa savollarda takrorlanmasin).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 164-moddasi) Fuqarolik kodeksiga ko‘ra mulk huquqi qancha muddat amal qiladi?",
+    "payload": {
+     "options": [
+      "mulk davlat ro‘yxatidan o‘tkazilgan muddat davomida",
+      "mulkdor vafotidan keyin yetmish yil davomida",
+      "ko‘chmas mulkka qirq to‘qqiz yil, ko‘char mulkka muddatsiz",
+      "muddatsiz"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "164-modda: mulk huquqi — shaxsning o‘ziga qarashli mol-mulkka egalik qilish, undan foydalanish va uni tasarruf etish, shuningdek mulk huquqini har qanday buzishni bartaraf etishni talab qilish huquqi; «Mulk huquqi muddatsizdir». Davlat ro‘yxatidan o‘tkazish (111-modda) bitimga taalluqli, mulk huquqini muddat bilan cheklamaydi. Yetmish yil — mualliflik huquqining amal qilish muddati (1065-modda). Qirq to‘qqiz yil — ijara kabi munosabatlardan olingan ishonarli, lekin 164-moddada yo‘q raqam.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 164-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 164-модда: «Мулк ҳуқуқи муддатсиздир»"
+  },
+  {
+   "id": 1018,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (notarial tasdiqlash holatlari 110-moddada); stemda manba yo‘q; savol mazmunan noaniq. 110-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 110-moddasi) Ravshan va Dilnoza (ikkalasi fuqaro) noutbuk oldi-sotdisi bo‘yicha shartnoma tuzmoqda. Qonunda bu bitim uchun notarial shakl talab qilinmagan, biroq Dilnoza shartnomani notarial tasdiqlatishni talab qildi. Bu holatda notarial tasdiqlash shartmi?",
+    "payload": {
+     "options": [
+      "Ha — taraflardan birining talabi bo‘lgani uchun shart",
+      "Yo‘q — notarial tasdiqlash faqat qonunda ko‘rsatilgan hollarda shart",
+      "Yo‘q — bunday bitim uchun oddiy yozma shakl yetarli",
+      "Ha — lekin faqat ikkala taraf ham shuni talab qilsa"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "110-modda: «Quyidagi hollarda bitimlarni notarial tasdiqlash shart: 1) qonunda ko‘rsatilgan hollarda; 2) taraflardan birining talabi bo‘yicha». Dilnozaning talabi o‘zi yetarli asos. «Faqat qonunda ko‘rsatilgan hollarda» degan variant ikkinchi asosni e’tiborsiz qoldiradi. Oddiy yozma shakl yetarliligi taraf notarial shaklni talab qilmagan holatga taalluqli. Ikkala taraf talabi shart emas — bitta tarafning talabi kifoya.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 110-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 110-модда: «Қуйидаги ҳолларда битимларни нотариал тасдиқлаш шарт: 1) қонунда кўрсатилган ҳолларда; 2) тарафлардан бирининг талаби бўйича»"
+  },
+  {
+   "id": 1045,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; savol keng va to‘g‘ri variant soddalashtirilgan. 2-moddaning qismlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 2-moddasi) Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) fuqarolik qonunchiligi oilaviy va mehnat munosabatlariga hech qanday holatda qo‘llanilmaydi",
+      "2) fuqarolik qonunchiligi shartnoma majburiyatlari va o‘zga majburiyatlarni tartibga soladi",
+      "3) fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladi",
+      "4) fuqarolik qonunchiligi chet ellik fuqarolar ishtirokidagi munosabatlarga qo‘llanilmaydi",
+      "5) ma’muriy bo‘ysunishga asoslangan soliq munosabatlariga, qonunchilikda nazarda tutilgan hollardan tashqari, fuqarolik qonunchiligi qo‘llanilmaydi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: fuqarolik qonunchiligi «shartnoma majburiyatlari va o‘zga majburiyatlarni ... tartibga soladi» (2); «Fuqarolar, yuridik shaxslar va davlat ... munosabatlarning ishtirokchilari bo‘ladilar» (3); ma’muriy bo‘ysunishga asoslangan mulkiy munosabatlarga, «shu jumladan soliq, moliyaviy va boshqa ma’muriy munosabatlarga» fuqarolik qonunchiligi qo‘llanilmaydi, qonunchilikda nazarda tutilgan hollar mustasno (5). 1 xato: oilaviy va mehnat munosabatlariga fuqarolik qonunchiligi ular maxsus qonun hujjatlari bilan tartibga solinmaydigan hollarda qo‘llaniladi. 4 xato: qonunda boshqacha tartib bo‘lmasa, uning qoidalari chet ellik fuqarolar ishtirokidagi munosabatlarga ham qo‘llaniladi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 2-модда: «...оилавий муносабатларга, меҳнат муносабатларига ... фуқаролик қонунчилиги бу муносабатлар махсус қонун ҳужжатлари билан тартибга солинмайдиган ҳолларда қўлланилади»"
+  },
+  {
+   "id": 1134,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (oddiy yozma shakl talabi 108-moddada, 107-modda emas); stemda manba yo‘q; 1816-savol bilan bir xil fakt. 108-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 108-moddasi) Quyidagi bitimlardan qaysilari oddiy yozma shaklda tuzilishi SHART? (Bitimlar notarial tasdiqni talab qilmaydi, qonunda maxsus qoida yo‘q deb hisoblang.)",
+    "payload": {
+     "statements": [
+      "1) “Baraka” MChJ bilan fuqaro Aziz o‘rtasidagi, keyingi oyda bajariladigan xizmat ko‘rsatish bitimi",
+      "2) ikki fuqaro o‘rtasidagi bazaviy hisoblash miqdorining 8 baravari summasidagi, keyinroq bajariladigan bitim",
+      "3) ikki fuqaro o‘rtasidagi bazaviy hisoblash miqdorining 15 baravari summasidagi, keyinroq bajariladigan bitim",
+      "4) fuqaroning do‘kondan non sotib olib, shu zahoti haqini to‘lashi"
+     ],
+     "options": [
+      "1, 2",
+      "2, 3, 4",
+      "1, 3",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "108-modda: oddiy yozma shaklda «1) yuridik shaxslarning o‘zaro va fuqarolar bilan bitimlari; 2) fuqarolar o‘rtasidagi belgilangan bazaviy hisoblash miqdorining o‘n baravaridan ortiq summadagi bitimlar» tuziladi (1, 3 to‘g‘ri). 2 xato: 8 baravar o‘n baravardan oshmaydi. 4 xato: 108-moddaning ikkinchi qismiga ko‘ra 106-moddaga muvofiq og‘zaki tuzilishi mumkin bo‘lgan, tuzilayotgan vaqtning o‘zidayoq bajariladigan bitimlar uchun yozma shakl talab qilinmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 108-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 108-модда: «...2) фуқаролар ўртасидаги белгиланган базавий ҳисоблаш миқдорининг ўн бараваридан ортиқ суммадаги битимлар»"
+  },
+  {
+   "id": 1188,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q va noto‘g‘ri modda (167 emas, 215-modda), to‘g‘ri variant eng uzun. 215 va 214-moddalarni farqlash bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 214 va 215-moddalari) Quyidagilardan qaysilari Fuqarolik kodeksiga ko‘ra munitsipal mulk hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) mahalliy budjet mablag‘lari",
+      "2) yer osti boyliklari",
+      "3) munitsipal uy-joy fondi va kommunal xo‘jalik",
+      "4) davlatning oltin zaxirasi",
+      "5) mahalliy davlat hokimiyati organlarining mol-mulki"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "215-modda: «Mahalliy davlat hokimiyati organlarining mol-mulki, mahalliy budjet mablag‘lari, munitsipal uy-joy fondi va kommunal xo‘jalik ... munitsipal mulk bo‘ladi» (1, 3, 5 to‘g‘ri). 2 va 4 xato: 214-moddaga ko‘ra yer osti boyliklari va oltin zaxirasi respublika mulkidir.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 214, 215-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 215-модда: «Маҳаллий давлат ҳокимияти органларининг мол-мулки, маҳаллий бюджет маблағлари, муниципал уй-жой фонди ва коммунал хўжалик ... муниципал мулк бўлади»"
+  },
+  {
+   "id": 1219,
+   "action": "rewrite",
+   "reason": "Stemda manba va modda yo‘q (source_note ham moddasiz). 1120-modda (vasiyatnomani shaxsan tuzish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1120-moddasi) Kasal bo‘lib qolgan Karim notarial tasdiqlangan ishonchnoma asosida o‘g‘liga o‘z nomidan vasiyatnoma tuzib, uni notariusga tasdiqlatishni topshirdi. Bunday vasiyatnoma tuzilishiga yo‘l qo‘yiladimi?",
+    "payload": {
+     "options": [
+      "Yo‘q — vasiyatnoma shaxsan tuzilishi lozim",
+      "Ha — ishonchnoma notarial tasdiqlangani uchun",
+      "Ha — agar vasiyatnoma ikki guvoh ishtirokida tuzilsa",
+      "Yo‘q — vakil faqat er yoki xotin bo‘lishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1120-modda: «Vasiyatnoma shaxsan tuzilishi lozim. Vasiyatnomaning vakil orqali tuzilishiga yo‘l qo‘yilmaydi». Shuning uchun ishonchnomaning notarial tasdiqlangani ham, guvohlar ishtiroki ham ahamiyatga ega emas. Er yoki xotin ham vakil sifatida vasiyatnoma tuza olmaydi. Agar Karim kasalligi tufayli imzolay olmasa, 1124-moddaga ko‘ra uning iltimosiga binoan boshqa shaxs imzo qo‘yishi mumkin, lekin vasiyatnomani baribir Karimning o‘zi tuzadi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1120-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 1120-модда: «Васиятнома шахсан тузилиши лозим. Васиятноманинг вакил орқали тузилишига йўл қўйилмайди»"
+  },
+  {
+   "id": 1291,
+   "action": "rewrite",
+   "reason": "Stemda manba va modda yo‘q, izoh bir so‘z. 1137-modda (uchinchi navbat vorislari) bo‘yicha fill_blank qilib qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1137-moddasi) Meros qoldiruvchining tug‘ishgan amakisi, tog‘asi, ammasi va xolasi teng ulushlarda qonun bo‘yicha ___ navbatdagi vorislik huquqiga ega bo‘ladilar.",
+    "payload": {
+     "options": [
+      "ikkinchi",
+      "uchinchi",
+      "to‘rtinchi",
+      "beshinchi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1137-modda: «Meros qoldiruvchining tug‘ishgan amakisi, tog‘asi, ammasi va xolasi teng ulushlarda qonun bo‘yicha uchinchi navbatdagi vorislik huquqiga ega bo‘ladilar». Ikkinchi navbat — aka-ukalar, opa-singillar, bobo va buvilar (1136-modda). To‘rtinchi navbat — oltinchi darajagacha bo‘lgan boshqa qarindoshlar (1138-modda). Beshinchi navbat — mehnatga qobiliyatsiz boqimlar (1139-modda).",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1137-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 1137-модда: «Мерос қолдирувчининг туғишган амакиси, тоғаси, аммаси ва холаси тенг улушларда қонун бўйича учинчи навбатдаги ворислик ҳуқуқига эга бўладилар»"
+  },
+  {
+   "id": 1300,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (25 emas, 27-modda); stemda manba yo‘q. 27-modda bo‘yicha 16 yoshli talaba haqidagi raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 27-moddasi) 16 yoshli talaba Jasur nikohdan o‘tmagan va emansipatsiya qilinmagan. U haqdagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Jasur ota-onasining roziligisiz o‘z stipendiyasini tasarruf etishga haqli",
+      "2) Jasur ota-onasining roziligisiz buvisidan meros qolgan kvartirasini sotish shartnomasini tuzishga haqli",
+      "3) Jasur qonunga muvofiq kredit muassasasiga mustaqil ravishda omonat qo‘yishi va uni tasarruf etishi mumkin",
+      "4) Jasur o‘zi tuzgan bitimlar bo‘yicha mulkiy javobgarlikka tortilmaydi, javobgarlik faqat ota-onaga yuklanadi",
+      "5) yetarli asoslar bo‘lsa, sud vasiylik va homiylik organining iltimosnomasiga ko‘ra Jasurning stipendiyani mustaqil tasarruf etish huquqini cheklashi mumkin"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: 14–18 yoshdagilar ota-ona roziligisiz «o‘z ish haqi, stipendiyasi va boshqa daromadlarini tasarruf etish», «qonunga muvofiq kredit muassasalariga omonatlar qo‘yish va ularni tasarruf etish» huquqiga ega (1, 3); sud ota-onalar yoki vasiylik va homiylik organining iltimosnomasiga ko‘ra bu huquqni cheklashi yoki undan mahrum qilishi mumkin (5). 2 xato: kvartirani sotish kabi boshqa bitimlar (27-moddaning ikkinchi qismida sanalganlardan tashqari) ota-ona, farzandlikka oluvchilar yoki homiyning yozma roziligi bilan tuziladi. 4 xato: bunday voyaga yetmaganlar o‘zlari tuzgan bitimlar bo‘yicha «mustaqil ravishda mulkiy javobgar bo‘ladilar».",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 27-модда: «...ўз иш ҳақи, стипендияси ва бошқа даромадларини тасарруф этиш; ... кредит муассасаларига омонатлар қўйиш ва уларни тасарруф этиш»"
+  },
+  {
+   "id": 1339,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; izohdagi «isbot yuki» qoidasi variantlarda tekshirilmagan; oddiy savol. 100-modda bo‘yicha kazusli raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 100-moddasi) “Tong” gazetasi Aziz haqida uning sha’ni va qadr-qimmatiga putur yetkazuvchi ma’lumot e’lon qildi. Gazeta bu ma’lumotning haqiqatga to‘g‘ri kelishini isbotlay olmadi. Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ma’lumot haqiqatga to‘g‘ri kelmasligini isbotlash majburiyati Azizning o‘zida",
+      "2) raddiya aynan “Tong” gazetasida berilishi lozim",
+      "3) Aziz raddiya bilan bir qatorda zarar va ma’naviy ziyon o‘rnini qoplashni talab qilishga haqli",
+      "4) gazeta sud jarimasini to‘lasa, raddiya berish vazifasidan ozod bo‘ladi",
+      "5) sudning hal qiluv qarori bajarilmasa, sud qoidabuzarga jarima solishga haqli"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 3, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "100-modda: ma’lumot ommaviy axborot vositalarida tarqatilgan bo‘lsa, «aynan shu ommaviy axborot vositalarida raddiya berilishi lozim» (2); fuqaro raddiya bilan bir qatorda zararlar va ma’naviy ziyon o‘rnini qoplashni talab qilishga haqli (3); sud qarori bajarilmasa, sud qoidabuzarga jarima solishga haqli (5). 1 xato: raddiya talab qilinadi, «basharti bunday ma’lumotlarni tarqatgan shaxs ularning haqiqatga to‘g‘ri kelishini isbotlay olmasa» — isbot yuki tarqatgan shaxsda. 4 xato: «Jarimani to‘lash qoidabuzarni sudning hal qiluv qarorida nazarda tutilgan harakatlarni bajarish vazifasidan ozod etmaydi».",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 100-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 100-модда: «...айни шу оммавий-ахборот воситаларида раддия берилиши лозим»; «Жаримани тўлаш қоидабузарни ... вазифасидан озод этмайди»"
+  },
+  {
+   "id": 1363,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; variantlar bir xil shaklda emas (shakl bo‘yicha tasnif aralashgan). 102-modda bo‘yicha aniq holatga oid oddiy savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 102-moddasi) Uch yoki undan ko‘p tomon kelishib xohish bildirishi zarur bo‘lgan shartnoma Fuqarolik kodeksiga ko‘ra qanday bitim hisoblanadi?",
+    "payload": {
+     "options": [
+      "ko‘p taraflama bitim",
+      "bir taraflama bitim",
+      "ikki taraflama bitim",
+      "aralash bitim"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "102-modda: «Shartnoma tuzish uchun ikki taraf (ikki taraflama bitim) yoki uch yoxud undan ko‘p taraf (ko‘p taraflama bitim) kelishib xohish bildirgan bo‘lishi kerak». Bir taraflama bitimda bir tarafning xohishi yetarli bo‘ladi; ikki taraflama bitim — ikki taraf. «Aralash» tushunchasi 354-moddada turli shartnomalar elementlarini o‘z ichiga olgan shartnomaga nisbatan qo‘llanadi, taraflar soniga emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 102-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111189 102-модда: «...уч ёхуд ундан кўп тараф (кўп тарафлама битим) келишиб хоҳиш билдирган бўлиши керак»"
+  },
+  {
+   "id": 1392,
+   "action": "rewrite",
+   "reason": "234-modda 271-savol bilan takrorlanardi; stemda manba yo‘q. Majburiyat ta’minoti — ushlab qolish (290-modda) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 290-moddasi) Bobur Azizga velosiped sotdi. Shartnomaga ko‘ra Aziz velosiped haqini 1-mayda to‘lab, uni Boburning do‘konidan olib ketishi kerak edi. Aziz haqni muddatida to‘lamadi, velosiped hali Boburning do‘konida turibdi. Boburning huquqi qanday?",
+    "payload": {
+     "options": [
+      "velosipedni zudlik bilan Azizga topshirib, haqni sud orqali undirishi shart",
+      "velosipedni Aziz pulini to‘laguncha o‘zida saqlab turishga haqli",
+      "sudga murojaat qilmasdan velosipedni boshqa shaxsga sotib, pulini olishga haqli",
+      "velosipedga bo‘lgan mulk huquqi Azizga o‘tgani sababli unga hech qanday da’vo qila olmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "290-modda: qarzdorga topshirilishi lozim bo‘lgan ashyoni saqlayotgan kreditor «ushbu ashyo haqini ... to‘lash majburiyatlari qarzdor tomonidan muddatida bajarilmagan taqdirda uni tegishli majburiyat bajarilgunga qadar ushlab qolishga haqli». Ushlab qolish — 259-moddada sanalgan ta’minot usuli, shuning uchun Bobur velosipedni darhol topshirishga majbur emas. Sudsiz sotib yuborish huquqi berilmagan — ushlab qolingan ashyodan talab qondirilishi alohida tartibda amalga oshiriladi. Haq to‘lanmagan bo‘lsa ham kreditor himoyasiz qolmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 290-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 290-модда: «...қарздор томонидан муддатида бажарилмаган тақдирда уни тегишли мажбурият бажарилгунга қадар ушлаб қолишга ҳақли»"
+  },
+  {
+   "id": 1433,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q va 1188-savol bilan respublika/munitsipal mulk fakti takrorlanadi. 214-moddaning ikkinchi qismi — respublika mulkini tasarruf etuvchi organlar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 214-moddasi) Respublika mulki bo‘lgan mol-mulkni, agar qonunda boshqacha tartib nazarda tutilmagan bo‘lsa, kimlar tasarruf qiladi?",
+    "payload": {
+     "options": [
+      "mahalliy davlat hokimiyati organlari yoki ular vakil qilgan organlar",
+      "faqat Iqtisodiyot va moliya vazirligi va uning hududiy organlari",
+      "Oliy Majlis, Prezident, Hukumat yoki ular maxsus vakil qilgan organlar",
+      "mol-mulk biriktirilgan davlat yuridik shaxslari mustaqil ravishda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "214-modda: «Respublika mulki bo‘lgan mol-mulkni O‘zbekiston Respublikasi Oliy Majlisi, O‘zbekiston Respublikasi Prezidenti, O‘zbekiston Respublikasi Hukumati yoki ular maxsus vakil qilgan organlar, agar qonunda boshqacha tartib nazarda tutilgan bo‘lmasa, tasarruf qiladilar». Mahalliy davlat hokimiyati organlari munitsipal mulkni tasarruf etadi (215-modda). Iqtisodiyot va moliya vazirligi alohida tasarruf etuvchi sifatida ko‘rsatilmagan. Davlat yuridik shaxslariga respublika mulki faqat operativ boshqarish huquqi asosida biriktiriladi, ular mustaqil tasarruf etuvchi emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 214-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 214-модда: «Республика мулки бўлган мол-мулкни Ўзбекистон Республикаси Олий Мажлиси, ... Президенти, ... Ҳукумати ёки улар махсус вакил қилган органлар ... тасарруф қиладилар»"
+  },
+  {
+   "id": 1622,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh bir so‘z; 391-savol bilan bir fakt (ta’minot usullari soni). Neustoyka shakllari (261-modda) bo‘yicha fill_blank qilib qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 261-moddasi) Qarzdor majburiyatlarning bajarilishini kechiktirganida to‘laydigan va o‘tkazib yuborilgan muddatning har bir kuni uchun majburiyatning bajarilmagan qismiga nisbatan foiz bilan hisoblanadigan neustoyka ___ hisoblanadi.",
+    "payload": {
+     "options": [
+      "jarima",
+      "zakalat",
+      "bo‘nak",
+      "penya"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "261-modda: «Neustoyka jarima yoki penya shaklida bo‘ladi»; kechiktirilgan har bir kun uchun bajarilmagan qismga nisbatan foiz bilan hisoblanadigan neustoyka — penya. Jarima esa, qoida tariqasida, qat’iy pul summasida hisoblanadi. Zakalat (311-modda) — shartnoma tuzilganini isbotlash va ijrosini ta’minlash uchun oldindan beriladigan summa, neustoyka emas. Bo‘nak — oldindan to‘lov, ta’minot usuli emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 261-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 261-модда: «...ўтказиб юборилган муддатнинг ҳар бир куни учун мажбуриятнинг бажарилмаган қисмига нисбатан фоиз билан ҳисобланадиган неустойка пеня ҳисобланади»"
+  },
+  {
+   "id": 1668,
+   "action": "rewrite",
+   "reason": "1949-savol bilan bir xil fakt (18 yosh, 22-modda); stemda manba yo‘q. Huquq layoqati (17-modda) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 17-moddasi) Fuqaroning fuqarolik huquq va burchlarga ega bo‘lish layoqati (huquq layoqati) qachon vujudga keladi?",
+    "payload": {
+     "options": [
+      "tug‘ilgan paytdan e’tiboran",
+      "olti yoshga to‘lgan paytdan e’tiboran",
+      "o‘n to‘rt yoshga to‘lgan paytdan e’tiboran",
+      "o‘n sakkiz yoshga to‘lgan paytdan e’tiboran"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: «Fuqaroning huquq layoqati u tug‘ilgan paytdan e’tiboran vujudga keladi va vafot etishi bilan tugaydi». Olti, o‘n to‘rt va o‘n sakkiz yosh — muomala layoqatining bosqichlari (29, 27, 22-moddalar), huquq layoqati bilan adashtirilmasligi kerak.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111189 17-модда: «Фуқаронинг ҳуқуқ лаёқати у туғилган пайтдан эътиборан вужудга келади ва вафот этиши билан тугайди»"
+  },
+  {
+   "id": 1677,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (1042 emas, 1041-modda); stemda manba yo‘q. 1041-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1041-moddasi) Mualliflik huquqi obyekti haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) mualliflik huquqi faqat oshkor qilingan asarlarga tatbiq etiladi",
+      "2) mualliflik huquqi asarning maqsadi va qadr-qimmatidan qat’i nazar tatbiq etiladi",
+      "3) mualliflik huquqi g‘oyalar, prinsiplar va konsepsiyalarga tatbiq etiladi",
+      "4) omma oldida so‘zlash kabi og‘zaki shakldagi asar ham mualliflik huquqi bilan qo‘riqlanadi",
+      "5) mualliflik huquqi asarning ifoda shakliga nisbatan tatbiq etiladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1041-modda: mualliflik huquqi ijodiy faoliyat natijasi bo‘lmish asarlarga «ularning maqsadi va qadr-qimmati, shuningdek ifodalanish usulidan qat’i nazar» tatbiq etiladi (2); og‘zaki (omma oldida so‘zlash, ijro etish) shakldagi asarlarga ham tatbiq etiladi (4); u «ifoda shakliga nisbatan tatbiq etiladi» (5). 1 xato: «oshkor qilingan asarlarga ham, oshkor qilinmagan asarlarga ham» tatbiq etiladi. 3 xato: mualliflik huquqi «g‘oyalar, prinsiplar, uslublar ... yoki konsepsiyalarga emas» tatbiq etiladi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1041-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1041-модда: «Муаллифлик ҳуқуқи ғоялар, принциплар ... ёки концепцияларга эмас, балки ифода шаклига нисбатан татбиқ этилади»"
+  },
+  {
+   "id": 1816,
+   "action": "rewrite",
+   "reason": "1134-savol bilan bir xil fakt (BHMning 10 baravari, 108-modda) va izohdagi modda xato. Hadya shartnomasi shakli (504-modda) bo‘yicha fill_blank qilib ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 504-moddasi) Ko‘chmas mulkni hadya qilish shartnomasi ___ lozim.",
+    "payload": {
+     "options": [
+      "faqat davlat ro‘yxatidan o‘tkazilishi",
+      "ikki guvoh ishtirokida yozma shaklda tuzilishi",
+      "notarial tasdiqlanishi va ro‘yxatdan o‘tkazilishi",
+      "faqat oddiy yozma shaklda tuzilib, imzolanishi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "504-modda: «Ko‘chmas mulkni hadya qilish shartnomasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi lozim». Faqat ro‘yxatdan o‘tkazish yetarli emas — notarial tasdiq ham talab qilinadi. Oddiy yozma shakl ko‘char mulkni hadya qilishning ayrim hollariga (yuridik shaxs hadya qilganda, BHMning o‘n baravaridan ortiq summa, kelajakda hadya va’dasi) taalluqli. Guvohlar ishtiroki hadya shakliga qo‘yiladigan talab emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 504-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 504-модда: «Кўчмас мулкни ҳадя қилиш шартномаси нотариал тасдиқланиши ва давлат рўйхатидан ўтказилиши лозим»"
+  },
+  {
+   "id": 1820,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (oferta ta’rifi 367-moddada, 369-modda — ofertaga taklif va ommaviy oferta); stemda manba yo‘q. 367 va 369-moddalarni farqlash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 367 va 369-moddalari) “Baraka” MChJ gazetada mebel narxlari ko‘rsatilgan reklama e’lon qildi. Reklama noma’lum shaxslar doirasiga qaratilgan, unda har bir murojaat qilgan shaxs bilan shartnoma tuzish niyati to‘g‘ridan-to‘g‘ri ko‘rsatilmagan. Fuqarolik kodeksiga ko‘ra bu reklama nima deb qaraladi?",
+    "payload": {
+     "options": [
+      "ommaviy oferta",
+      "muayyan shaxsga oferta",
+      "shartli aksept",
+      "ofertaga taklif etish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "369-modda: «Nomuayyan shaxslar doirasiga yo‘llangan reklama va boshqa takliflar, agar taklifda boshqacha hol to‘g‘ridan-to‘g‘ri ko‘rsatilgan bo‘lmasa, ofertaga taklif etish deb qaraladi». Ommaviy oferta bo‘lishi uchun taklif barcha asosiy shartlarni o‘z ichiga olishi va javob qaytargan har qanday shaxs bilan shartnoma tuzish xohishi bilinib turishi kerak edi. Oferta (367-modda) — bir yoki bir necha muayyan shaxsga yuborilgan taklif. Aksept (370-modda) — oferta yuborilgan shaxsning javobi bo‘lib, u «to‘liq va so‘zsiz» bo‘lishi kerak; reklama esa hech kimning javobi emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 367, 369-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 369-модда: «Номуайян шахслар доирасига йўлланган реклама ва бошқа таклифлар, агар таклифда бошқача ҳол тўғридан-тўғри кўрсатилган бўлмаса, офертага таклиф этиш деб қаралади»"
+  },
+  {
+   "id": 1831,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q; izohdagi moddalar umumiy («259–326»); ta’rif juftliklari noaniq («ta’minlash usuli» bir nechta tushunchaga mos). 264, 292, 311, 370-moddalardagi aniq ta’riflar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 264, 292, 311, 370-moddalari) Tushuncha va uning Fuqarolik kodeksidagi ta’rifini moslashtiring.",
+    "payload": {
+     "left": [
+      "Aksept",
+      "Zakalat",
+      "Kafillik",
+      "Garov"
+     ],
+     "right": [
+      "shartnoma tuzilganligini isbotlash va uning ijrosini ta’minlash yuzasidan beriladigan pul summasi",
+      "oferta yuborilgan shaxsning uni qabul qilganligi haqidagi javobi",
+      "bir shaxsning boshqa shaxsga mol-mulkni yoki unga bo‘lgan huquqni majburiyatlarni ta’minlash uchun berishi",
+      "boshqa shaxs o‘z majburiyatini bajarishi uchun uning kreditori oldida javob berishni o‘z zimmasiga olish"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      0,
+      3,
+      2
+     ]
+    },
+    "explanation": "370-modda: «Oferta yuborilgan shaxsning uni qabul qilganligi haqidagi javobi aksept hisoblanadi». 311-modda: shartnoma tuzayotgan taraflardan biri «shartnoma tuzilganligini isbotlash va uning ijrosini ta’minlash yuzasidan beradigan pul summasi zakalat hisoblanadi». 292-modda: kafil «boshqa shaxs o‘z majburiyatini to‘la yoki qisman bajarishi uchun uning kreditori oldida javob berishni o‘z zimmasiga oladi». 264-modda: «Bir shaxsning boshqa shaxsga mol-mulkni yoki unga bo‘lgan huquqni majburiyatlarni ta’minlash uchun berishi garov hisoblanadi». Zakalat — pul summasi, garov esa mol-mulk yoki huquq; kafillikda mol-mulk berilmaydi, shaxs javobgarlikni o‘z zimmasiga oladi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 264, 292, 311, 370-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 311-модда: «...шартнома тузилганлигини исботлаш ва унинг ижросини таъминлаш юзасидан берадиган пул суммаси закалат ҳисобланади»"
+  },
+  {
+   "id": 1949,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh bir so‘z. 22-modda bo‘yicha manba va to‘liq izoh bilan qayta yozildi (1668-savol huquq layoqatiga ko‘chirildi).",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 22-moddasi) Fuqaroning o‘z harakatlari bilan fuqarolik huquqlariga ega bo‘lish va ularni amalga oshirish layoqati (muomala layoqati) u voyaga yetgach, ya’ni ___ yoshga to‘lgach to‘la hajmda vujudga keladi.",
+    "payload": {
+     "options": [
+      "o‘n sakkiz",
+      "o‘n olti",
+      "o‘n to‘rt",
+      "yigirma bir"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: muomala layoqati «u voyaga yetgach, ya’ni o‘n sakkiz yoshga to‘lgach to‘la hajmda vujudga keladi». O‘n olti yosh — emansipatsiya mumkin bo‘lgan yosh (28-modda). O‘n to‘rt yosh — qisman muomala layoqati boshlanadigan yosh (27-modda). Yigirma bir yosh Fuqarolik kodeksida muomala layoqati uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111189 22-модда: «...у вояга етгач, яъни ўн саккиз ёшга тўлгач тўла ҳажмда вужудга келади»"
+  },
+  {
+   "id": 1979,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; variantlar oson, «tekin» so‘zi to‘g‘ri javobni bevosita ko‘rsatgan. 502-modda qismlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 502-moddasi) Hadya shartnomasi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) hadyani hadya qiluvchi vafot etganidan keyin topshirishni nazarda tutuvchi shartnoma haqiqiy bo‘lib, unga hadya qoidalari qo‘llanadi",
+      "2) ashyo yoki huquq muqobil berilganida yoki muqobil majburiyat mavjud bo‘lganida shartnoma hadya deb tan olinmaydi",
+      "3) shaxsni mulkiy majburiyatdan ozod qilish hadya bo‘la olmaydi",
+      "4) hadya predmetini aniq ko‘rsatmasdan o‘z mol-mulkining bir qismini hadya etishni va’da qilish o‘z-o‘zidan haqiqiy emas",
+      "5) ashyoni kelajakda aniq shaxsga tekinga berish va’dasi tegishli shaklda berilgan bo‘lsa, hadya shartnomasi deb tan olinadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "3, 4, 5",
+      "1, 2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "502-modda: muqobil berish yoki muqobil majburiyat mavjud bo‘lsa «shartnoma hadya deb tan olinmaydi» (2); hadya predmetini aniq ko‘rsatmasdan mol-mulkni hadya etishni va’da qilish «o‘z-o‘zidan haqiqiy emas» (4); tegishli shaklda berilgan va kelajakda aniq shaxsga tekinga berish maqsadi aniq bo‘lgan va’da hadya shartnomasi deb tan olinadi (5). 1 xato: bunday shartnoma «o‘z-o‘zidan haqiqiy emas», unga vorislik qoidalari qo‘llanadi. 3 xato: moddaga ko‘ra hadya qiluvchi hadya oluvchini mulkiy majburiyatdan ozod qilishi ham hadya hisoblanadi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 502-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 502-модда: «Ҳадяни ҳадя олувчига ҳадя қилувчининг вафотидан кейин топширишни назарда тутувчи шартнома ўз-ўзидан ҳақиқий эмас»"
+  },
+  {
+   "id": 1989,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; to‘g‘ri variantdagi «jarima yoki penya» 261-moddaga, ta’rif esa 260-moddaga tegishli — aralash. 1622-savol shakllarga ko‘chirilgani uchun 260-moddaning ikkinchi qismi (zararni isbotlamaslik) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 260-moddasi) “Baraka” MChJ va “Tong” MChJ o‘rtasidagi shartnomada kechiktirilgan har bir kun uchun neustoyka belgilangan. “Tong” MChJ tovarni 20 kun kechiktirib yetkazdi va o‘zining aybsizligini isbotlay olmadi. Sudda “Tong” MChJ “Baraka” hech qanday zarar ko‘rmaganini aytib, neustoyka to‘lashdan bosh tortmoqda. Bu dalil qanday baholanadi?",
+    "payload": {
+     "options": [
+      "asosli — “Baraka” zarar miqdorini isbotlamaguncha neustoyka undirilmaydi",
+      "asosli — neustoyka faqat yetkazilgan zarar doirasida undiriladi",
+      "asossiz — neustoyka talab qilinganda kreditor zararni isbotlashga majbur emas",
+      "asosli — shartnomaviy neustoyka faqat qonunda ham belgilangan bo‘lsa undiriladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "260-modda: «Neustoyka to‘lash haqidagi talab bo‘yicha kreditor o‘ziga yetkazilgan zararni isbotlashga majbur emas». Qarzdor aybsizligini isbotlamagan, demak u javobgar va neustoyka undiriladi. Zarar doirasida undirish qoidasi yo‘q — 325-moddaga ko‘ra aksincha, zararning neustoyka bilan qoplanmagan qismi qo‘shimcha to‘lanadi. Neustoyka qonun yoki shartnoma bilan belgilanishi mumkin, shartnomaviy neustoyka uchun qonunda ham belgilanishi shart emas. Sud faqat neustoyka oqibatlarga nomutanosib bo‘lsa uni kamaytirishi mumkin (326-modda).",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 260-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 260-модда: «Неустойка тўлаш ҳақидаги талаб бўйича кредитор ўзига етказилган зарарни исботлашга мажбур эмас»"
+  },
+  {
+   "id": 1992,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q (Kodeks qabul qilingan sanalar — modda bilan bog‘lanmagan tarixiy fakt). Fuqarolik kodeksining amaldagi normasi — mualliflik huquqi muddati va uni hisoblash (1065-modda) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1065-moddasi) Shoir Anvar 2010-yil 5-mayda vafot etgan, uning she’rlari hayotligida o‘z ismi bilan nashr etilgan. Qonunda boshqacha qoida yo‘q deb hisoblang. Anvarning asarlariga mualliflik huquqi (moddaning birinchi qismi bo‘yicha) qaysi kuni tugaydi?",
+    "payload": {
+     "options": [
+      "2080-yil 5-mayda",
+      "2060-yil 31-dekabrda",
+      "2085-yil 31-dekabrda",
+      "2080-yil 31-dekabrda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "1065-modda: mualliflik huquqi «muallifning butun hayoti davomida va uning vafotidan keyin yetmish yil davomida amal qiladi»; muddat «yuridik fakt yuz bergan yildan keyingi yilning birinchi yanvaridan e’tiboran» hisoblanadi. Demak hisob 2011-yil 1-yanvardan boshlanadi va 70 yil 2080-yil 31-dekabrda tugaydi. 2080-yil 5-may — muddatni vafot kunidan hisoblash xatosi. 2060-yil — ellik yillik muddat (u taxallus ostidagi yoki imzosiz asarlarga, oshkor qilingan kundan, qo‘llanadi). 2085-yil — yetmish besh yil, qonunda bunday muddat yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1065-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1065-модда: «...вафотидан кейин етмиш йил давомида амал қилади»; «...асос бўладиган юридик факт юз берган йилдан кейинги йилнинг биринчи январидан эътиборан бошланади»"
+  },
+  {
+   "id": 2050,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh bir so‘z, chalg‘ituvchilar absurd. Kredit shartnomasi shakli (745-modda) bo‘yicha kazusga aylantirildi; 744-moddadagi ta’rif izohda keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 744 va 745-moddalari) Bank “Baraka” MChJga kredit berishga og‘zaki kelishdi va pulni MChJ hisobvarag‘iga o‘tkazdi; hech qanday hujjat imzolanmadi. Bu kredit shartnomasining huquqiy holati qanday?",
+    "payload": {
+     "options": [
+      "shartnoma yozma shaklga rioya qilinmagani uchun o‘z-o‘zidan haqiqiy emas",
+      "shartnoma haqiqiy, faqat taraflar guvohlar ko‘rsatuviga tayana olmaydi",
+      "shartnoma haqiqiy, chunki bank pul mablag‘larini o‘tkazib bergan",
+      "shartnoma sud uni haqiqiy emas deb topgan kundan boshlab bekor bo‘ladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "745-modda: «Kredit shartnomasi yozma shaklda tuzilishi shart. Yozma shaklga rioya qilmaslik kredit shartnomasining haqiqiy bo‘lmasligiga olib keladi. Bunday shartnoma o‘z-o‘zidan haqiqiy bo‘lmaydi». Guvohlar ko‘rsatuviga tayanish taqiqi (109-modda) shakl buzilishi haqiqiysizlikka olib kelmaydigan umumiy hollar uchun. Pul o‘tkazilgani shakl talabini almashtirmaydi (744-moddaga ko‘ra kredit shartnomasida qarz oluvchi pulni qaytarish va foiz to‘lash majburiyatini oladi, lekin shartnoma yozma bo‘lishi shart). O‘z-o‘zidan haqiqiy bo‘lmagan bitim sud qaroridan qat’i nazar haqiqiy emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 744, 745-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 745-модда: «Ёзма шаклга риоя қилмаслик кредит шартномасининг ҳақиқий бўлмаслигига олиб келади. Бундай шартнома ўз-ўзидан ҳақиқий бўлмайди»"
+  },
+  {
+   "id": 2062,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (1135 emas, 1142-modda) va 937-savol bilan bir fakt (majburiy ulush). Vasiyatnoma shakli va imzolash (1124-modda) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1124-moddasi) Vasiyatnoma shakli va uni imzolash haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) vasiyatnoma yozilgan joyi va vaqti ko‘rsatilgan holda yozma shaklda tuzilishi lozim",
+      "2) vasiyat qiluvchi kasalligi tufayli imzolay olmasa, uning o‘rniga vasiyatnomani tasdiqlayotgan notarius imzolashi mumkin",
+      "3) vasiyat qiluvchining qonun bo‘yicha merosxo‘ri uning o‘rniga vasiyatnomani imzolashi mumkin emas",
+      "4) yolg‘on guvohlik berganlik uchun muqaddam sudlangan shaxs vasiyat qiluvchi o‘rniga imzo qo‘yishi mumkin",
+      "5) to‘liq muomala layoqatiga ega bo‘lmagan fuqaro vasiyat qiluvchi o‘rniga vasiyatnomani imzolay olmaydi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1124-modda: «Vasiyatnoma yozilgan joyi va vaqti ko‘rsatilgan holda yozma shaklda tuzilishi lozim» (1). Vasiyat qiluvchi o‘rniga imzolay olmaydiganlar: «notarius yoki vasiyatnomani tasdiqlovchi boshqa shaxs», vasiyatnoma kimning foydasiga tuzilgan bo‘lsa o‘sha shaxs va uning yaqinlari, «shuningdek vasiyat qiluvchining qonun bo‘yicha merosxo‘rlari» (3), «to‘liq muomala layoqatiga ega bo‘lmagan fuqarolar» (5), savodsizlar, «yolg‘on guvohlik berganlik uchun muqaddam sudlangan shaxslar». Shuning uchun 2 (notarius) va 4 (sudlangan shaxs) xato.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1124-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/180552 1124-модда: «Қуйидагилар васият қилувчининг ўрнига васиятномани имзолаши мумкин эмас: нотариус ёки васиятномани тасдиқловчи бошқа шахс; ...»"
+  },
+  {
+   "id": 2070,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (oqibat 109-moddada, 107-moddada emas); BHM ko‘rsatilmagan holda «7 mln» summasi BHM o‘zgarishiga bog‘liq va noaniq edi. Qarz shartnomasi shakli (733-modda) va 109-modda bo‘yicha kazusli raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 109 va 733-moddalari) Botir do‘sti Ulug‘bekdan bazaviy hisoblash miqdorining 20 baravariga teng summada qarz oldi. Faqat og‘zaki kelishuv bo‘ldi, tilxat yozilmadi. Qarz qaytarilmagach, Ulug‘bek ikki guvoh va Botirning qarzni tan olgan SMS-xabarlari bilan sudga murojaat qildi. Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qarz shartnomasi oddiy yozma shaklda tuzilishi shart edi",
+      "2) yozma shaklga rioya qilinmagani qarz shartnomasini o‘z-o‘zidan haqiqiy emas qiladi",
+      "3) Ulug‘bek qarz berilganini guvohlarning ko‘rsatuvlari bilan tasdiqlay olmaydi",
+      "4) Ulug‘bek qarz berilganini yozma yoki boshqa dalillar bilan tasdiqlashga haqli",
+      "5) guvohlar ikki nafar bo‘lgani uchun ularning ko‘rsatuvi yozma shakl o‘rnini bosadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "733-modda: fuqarolar o‘rtasida qarz summasi «bazaviy hisoblash miqdorining o‘n baravaridan ortiq bo‘lsa, oddiy yozma shaklda tuzilishi shart» (1); shaklga rioya qilmaslik 109-moddadagi oqibatlarga olib keladi. 109-modda: bu «uning haqiqiy emasligiga olib kelmaydi, biroq ... taraflarni bitimning tuzilganligini ... guvohlarning ko‘rsatuvlari bilan tasdiqlash huquqidan mahrum qiladi» (3), taraflar esa «yozma yoki boshqa dalillar bilan tasdiqlashga haqlidirlar» (4). 2 xato: qarz shartnomasi uchun haqiqiysizlik oqibati nazarda tutilmagan (kredit shartnomasidan farqli). 5 xato: guvohlar soni ahamiyatga ega emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 109, 733-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 733-модда: «...қарзнинг суммаси базавий ҳисоблаш миқдорининг ўн бараваридан ортиқ бўлса, оддий ёзма шаклда тузилиши шарт»; lex.uz/docs/111189 109-модда"
+  },
+  {
+   "id": 2071,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh bir so‘z; to‘g‘ri variant eng uzun. 386-modda bo‘yicha manba va to‘liq izoh bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 386-moddasi) Oldi-sotdi shartnomasi bo‘yicha taraflar qanday asosiy majburiyatlarni oladi?",
+    "payload": {
+     "options": [
+      "sotuvchi tovarni bepul topshiradi, sotib oluvchi faqat uni qabul qiladi",
+      "sotuvchi tovarni ijaraga beradi, sotib oluvchi muntazam ijara haqi to‘laydi",
+      "sotuvchi tovarni boshqa tovarga ayirboshlaydi, sotib oluvchi farqni to‘laydi",
+      "sotuvchi tovarni mulk qilib topshiradi, sotib oluvchi uni qabul qilib, narxini to‘laydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "386-modda: «bir taraf (sotuvchi) tovarni boshqa taraf (sotib oluvchi)ga mulk qilib topshirish majburiyatini, sotib oluvchi esa bu tovarni qabul qilish va uning uchun belgilangan pul summasi (bahosi)ni to‘lash majburiyatini oladi». Bepul topshirish — hadya (502-modda). Ijara haqi evaziga vaqtincha berish — ijara. Tovarni tovarga almashtirish — ayirboshlash shartnomasi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 386-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/180552 386-модда: «...сотувчи товарни ... мулк қилиб топшириш мажбуриятини, сотиб олувчи эса бу товарни қабул қилиш ва ... пул суммаси (баҳоси)ни тўлаш мажбуриятини олади»"
+  },
+  {
+   "id": 2136,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; javob savolning o‘zida modda raqami sifatida berilgan (faqat modda raqamini yodlash). 1031-moddadagi intellektual mulk obyektlari tasnifi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1031-moddasi) Quyidagilardan qaysi biri intellektual mulk obyektlari ichida fuqarolik muomalasi ishtirokchilarining, tovarlar, ishlar va xizmatlarning xususiy alomatlarini aks ettiruvchi vositalarga kiradi?",
+    "payload": {
+     "options": [
+      "geografik ko‘rsatkichlar",
+      "sanoat namunalari",
+      "EHM uchun dasturlar",
+      "ishlab chiqarish sirlari (nou-xau)"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1031-moddaga ko‘ra xususiy alomatlarni aks ettiruvchi vositalar: «firma nomlari; tovar belgilari (xizmat ko‘rsatish belgilari); geografik ko‘rsatkichlar; tovarlar chiqarilgan joy nomi». Sanoat namunalari, EHM uchun dasturlar va ishlab chiqarish sirlari (nou-xau) — intellektual faoliyat natijalari guruhiga kiradi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1031-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1031-модда: «2) ... хусусий аломатларини акс эттирувчи воситалар: фирма номлари; товар белгилари ...; географик кўрсаткичлар; товарлар чиқарилган жой номи»"
+  },
+  {
+   "id": 2166,
+   "action": "rewrite",
+   "reason": "Stemda manba va modda yo‘q; 390-matching bilan takrorlanuvchi fakt. 29-moddaning ikkinchi qismidagi uch toifa bo‘yicha kazusli raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 29-moddasi) 10 yoshli Kamola qaysi bitimlarni mustaqil ravishda amalga oshirishga haqli?",
+    "payload": {
+     "statements": [
+      "1) maktab oshxonasidan bulochka sotib olish (mayda maishiy bitim)",
+      "2) bankka omonat qo‘yish va uni tasarruf etish",
+      "3) buvisidan notarial tasdiq va ro‘yxatdan o‘tkazishni talab qilmaydigan sovg‘a qabul qilish",
+      "4) o‘zi yozgan hikoyaga muallif huquqini amalga oshirish bo‘yicha shartnoma tuzish",
+      "5) onasi erkin tasarruf etish uchun bergan pulga kitob sotib olish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "29-modda: olti yoshdan o‘n to‘rt yoshgacha bo‘lgan bolalar mustaqil ravishda «1) mayda maishiy bitimlar; 2) tekin manfaat ko‘rishga qaratilgan, notarial tasdiqlashni yoki davlat ro‘yxatidan o‘tkazishni talab qilmaydigan bitimlar; 3) qonuniy vakil yoki uning roziligi bilan uchinchi shaxs tomonidan ... erkin tasarruf etish uchun berilgan mablag‘larni tasarruf etish borasidagi bitimlar»ni amalga oshirishga haqli (1, 3, 5). 2 va 4 xato: kredit muassasalariga omonat qo‘yish va muallif huquqini amalga oshirish 27-moddaga ko‘ra 14–18 yoshdagilarga berilgan huquqlar; 14 yoshgacha bunday bitimlarni ota-ona yoki vasiy tuzadi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 29-модда: «Олти ёшдан ўн тўрт ёшгача бўлган кичик ёшдаги болалар қуйидагиларни мустақил равишда амалга оширишга ҳақлидирлар: 1) майда маиший битимлар; 2) текин манфаат кўришга қаратилган...»"
+  },
+  {
+   "id": 2303,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (109 emas, 107-modda) va 2070-savol bilan bir fakt (guvohlar ko‘rsatuvi). Notarial shaklga rioya qilmaslik oqibatlari (112-modda) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 112-moddasi) Aziz qonunga ko‘ra notarial tasdiqlanishi shart bo‘lgan avtomobil oldi-sotdisi shartnomasini Sardor bilan oddiy yozma shaklda tuzdi. Sardor narxni to‘liq to‘ladi, Aziz esa shartnomani notarial rasmiylashtirishdan bosh tortmoqda. Sardorning huquqi qanday?",
+    "payload": {
+     "options": [
+      "bitim o‘z-o‘zidan haqiqiy emas, Sardor faqat pulni qaytarib olishi mumkin",
+      "bitim haqiqiy, faqat Sardor guvohlar ko‘rsatuviga tayana olmaydi",
+      "sud xaridorning talabi bilan bitimni haqiqiy deb topishi mumkin",
+      "sud bitimni haqiqiy deb topadi, lekin keyin baribir notarial tasdiq shart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "112-modda: «Agar taraflardan biri notarial tasdiqlash talab qilinadigan bitimni to‘la yoki qisman bajargan bo‘lsa, ikkinchi taraf esa — bitimni notarial rasmiylashtirishdan bosh tortsa, sud bitimni bajargan tarafning talabi bo‘yicha uni haqiqiy deb hisoblashga haqlidir. Bu holda bitimni keyinchalik notarial rasmiylashtirish talab qilinmaydi». Umumiy qoida (birinchi qism) — notarial shaklga rioya qilmaslik haqiqiysizlikka olib keladi, lekin bajargan taraf uchun istisno bor. Guvohlar ko‘rsatuvi taqiqi oddiy yozma shaklga (109-modda) taalluqli. Sud qaroridan keyin notarial tasdiq talab qilinmaydi; bosh tortgan taraf kechiktirish tufayli yetkazilgan zararni to‘laydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 112-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 112-модда: «...суд битимни бажарган тарафнинг талаби бўйича уни ҳақиқий деб ҳисоблашга ҳақлидир. Бу ҳолда битимни кейинчалик нотариал расмийлаштириш талаб қилинмайди»"
+  },
+  {
+   "id": 2383,
+   "action": "rewrite",
+   "reason": "Izohdagi modda xato (sud orqali himoya 10-moddada); stemda manba yo‘q; noto‘g‘ri variantlar absurd. 10-moddaning ikkinchi qismi — ma’muriy tartibda himoya chegarasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 10-moddasi) Fuqarolik huquqlari qaysi hollarda ma’muriy tartibda himoya qilinadi?",
+    "payload": {
+     "options": [
+      "jabrlanuvchi sudga murojaat qilishni xohlamagan barcha hollarda",
+      "nizo summasi BHMning o‘n baravaridan oshmagan hollarda",
+      "ikkinchi taraf davlat organi bo‘lgan barcha hollarda",
+      "faqat qonunda nazarda tutilgan hollarda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-modda: fuqarolik huquqlari sud, iqtisodiy sud yoki hakamlik sudi tomonidan himoya qilinadi; «Qonunda nazarda tutilgan hollardagina fuqarolik huquqlari ma’muriy tartibda himoya qilinadi. Ma’muriy tartibda qabul qilingan qaror ustidan sudga shikoyat qilish mumkin». Jabrlanuvchining xohishi, nizo summasi yoki taraf davlat organi ekanligi ma’muriy tartibni qo‘llash uchun asos emas. BHMning o‘n baravari — bitimning yozma shakli bilan bog‘liq raqam (108-modda).",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111189 10-модда: «Қонунда назарда тутилган ҳоллардагина фуқаролик ҳуқуқлари маъмурий тартибда ҳимоя қилинади»"
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "aplus",
+  "main": "cf-worker.ts",
+  "compatibility_date": "2026-10-20",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "triggers": { "crons": ["0 1 * * *", "0 15 * * *", "0 3 * * *", "0 7 * * *", "0 8 * * *", "30 15 * * *", "45 16 * * *"] },
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // preview: prod bazasi, lekin cron yo'q va bot/Payme sirlari berilmaydi (EKOTIZIM/migratsiya/preview-deploy.sh)
+  "env": { "preview": { "name": "aplus-preview", "triggers": { "crons": [] } } }
+}

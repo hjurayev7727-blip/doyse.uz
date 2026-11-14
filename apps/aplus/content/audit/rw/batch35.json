@@ -1,0 +1,1277 @@
+{
+ "batch": 35,
+ "questions": [
+  {
+   "id": 2276,
+   "type": "single",
+   "stem": "Ota-onalik huquqidan mahrum etishni kim qaror qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla",
+     "Prokuratura",
+     "Sud",
+     "Vasiylik organi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: ota-onalik huquqidan mahrum etish faqat sud tomonidan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2277,
+   "type": "single",
+   "stem": "Oila kodeksida nikohdan tashqari tug'ilgan bola otasini qanday aniqlash mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat onaning arizasi bilan, ota roziligisiz",
+     "Ota ixtiyoriy tan olishi yoki sud orqali",
+     "Faqat FHDY qarori bilan, sud orqali emas",
+     "Faqat ota ixtiyoriy tan olsa, sudsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: ota rozilik bilan FHDYga murojaat qilishi yoki ona sudga murojaat qilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2287,
+   "type": "single",
+   "stem": "Oila kodeksiga ko'ra, nafaqa olish huquqi bo'lgan ajrashgan turmush o'rtoq qanday shartda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har doim, nikoh muddatidan qat'i nazar",
+     "Ishsiz va nikoh 3 yildan ortiq bo'lsa",
+     "Faqat ajrashgandan keyin 1 yil ichida",
+     "Mehnatga layoqatli va ishsiz bo'lsa ham"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: ajrashgandan keyin nafaqa olish: ishsiz, nikoh davomida boquvchi bo'lgan yoki bola qarab turgan hollarda.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2322,
+   "type": "fill_blank",
+   "stem": "Nikoh tuzish yoshi ___ yosh.",
+   "context": null,
+   "payload": {
+    "options": [
+     "20",
+     "16",
+     "17",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2366,
+   "type": "matching",
+   "stem": "Nikoh holatini tugatish asosi va tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Vafot",
+     "O'zaro rozi, farzandsiz",
+     "Farzandli yoki nizo",
+     "Nikohni haqiqiy emas topish"
+    ],
+    "right": [
+     "FHDY da qayd etish",
+     "Aldov, majburlash, layoqatsizlik asosida sud",
+     "FHDY da ajrashish",
+     "Sudda ajrashish"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   "explanation": "OK: nikoh turli asoslarda turli tartibda tugatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2393,
+   "type": "matching",
+   "stem": "Oila qonunchiligi organi va vazifasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "FHDY organi",
+     "Vasiylik va homiylik organi",
+     "Sud",
+     "Prokuratura"
+    ],
+    "right": [
+     "Asrab olishni nazorat qilish",
+     "Nikoh va tug'ilishni ro'yxatga olish",
+     "Ota-onalik huquqidan mahrum qilish",
+     "Qonuniylik ustidan nazorat"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   "explanation": "OK: har bir oilaviy munosabat alohida organ tomonidan tartibga solinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2464,
+   "type": "single",
+   "stem": "Nikohdan oldingi tibbiy ko‘rik qanday tartibda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ayollar uchun majburiy va pullik tartibda",
+     "Majburiy va bepul (50 yoshdan oshganlar uchun ixtiyoriy)",
+     "O‘tkazilmaydi — faqat ariza bilan ma’lumotnoma beriladi",
+     "Ixtiyoriy va pullik (faqat 18 yoshgacha bo‘lganlar uchun majburiy)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-modda: tibbiy ko‘rik majburiy va bepul.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2518,
+   "type": "single",
+   "stem": "Oila kodeksida 'ota-onalik huquqini tiklash' mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qachon, mahrum etish qarori qat'iy va qaytarilmaydi",
+     "Ha, qonunda belgilangan shartlar bajarilsa sudda",
+     "Faqat 5 yil o'tgach, FHDY organi qarori bilan",
+     "Faqat bola rozi bo'lsa, sudga murojaat qilmasdan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: ota-onalik huquqidan mahrum etilgan shaxsning turmush tarzi o'zgarsa, sud huquqni tiklashi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2659,
+   "type": "single",
+   "stem": "Oila kodeksida er-xotin birgalikda orttirilgan mulk nima deyiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxsiy alohida mulk",
+     "Umumiy birgalikdagi mulk",
+     "Ulushli alohida mulk",
+     "Ijaraga olingan mulk"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikoh davomida olingan mol-mulk er-xotinning umumiy birgalikdagi mulki hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2695,
+   "type": "single",
+   "stem": "O'zbekistonda nikoh tuzish uchun eng kam yosh qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16 yosh",
+     "17 yosh",
+     "18 yosh",
+     "21 yosh"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: umumiy qoida bo'yicha nikoh 18 yoshdan tuziladi. Istisno holatlarda qizlar uchun 17 yosh ruxsat etiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2761,
+   "type": "fill_blank",
+   "stem": "Bir bola uchun aliment daromadning ___ qismini tashkil etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1/3",
+     "1/2",
+     "1/4",
+     "1/6"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1/4 qism.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 99-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2771,
+   "type": "single",
+   "stem": "Nikoh qayd etilganda guvohlar zarurmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida 4 ta guvoh",
+     "Yo‘q, guvoh talab qilinmaydi",
+     "Ha, kamida 2 ta guvoh bo‘lishi shart",
+     "Faqat qishloqda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Nikoh qayd etishda kamida ikki nafar guvoh ishtirok etadi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2836,
+   "type": "single",
+   "stem": "Adoptatsiya kimlar tomonidan amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "FHDY organi bevosita qayd etish orqali",
+     "Prokuratura ruxsatiga asoslanib hokimlik",
+     "Vasiylik organi va sud qaroriga asoslanib",
+     "Mahalla qo'mitasi va notarius tasdig'i bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: adoptatsiya faqat sud qaroriga asoslanadi; vasiylik organi tayyorlov olib boradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2859,
+   "type": "single",
+   "stem": "Tug'ilish guvohnomasini kim beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud",
+     "FHDY",
+     "Mahalla",
+     "Hokimiyat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: tug'ilish guvohnomasi FHDY tomonidan beriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2904,
+   "type": "single",
+   "stem": "Oila kodeksiga ko'ra nikohga to'sqinlik qiladigan holatlar orasida qaysi biri bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yosh farqi 10 yildan ko'p",
+     "Yaqin qon-qarindoshlik",
+     "Turli dindan bo'lish",
+     "Turli viloyatda yashash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: aka-uka, opa-singil va boshqa yaqin qon-qarindoshlar o'rtasida nikoh taqiqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2962,
+   "type": "single",
+   "stem": "Nikoh shartnomasi qanday rasmiylashtiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yozma shaklda tuzilib notariusda tasdiqlanadi",
+     "Og‘zaki kelishuv yetarli, ikki guvoh bo‘lsa",
+     "FHDY organida nikoh bilan birga qayd etiladi",
+     "Sud tomonidan alohida qaror bilan tasdiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "29 va 30-moddalar: nikoh shartnomasi er-xotinning mulkiy huquq va majburiyatlarini belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 29 va 30-moddalar",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 3009,
+   "type": "single",
+   "stem": "Nikoh shartnomasi qaysi shaklda tuzilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Og'zaki, ikki guvoh ishtirokida",
+     "Oddiy yozma, notariussiz",
+     "Notarial tasdiqlangan yozma",
+     "Elektron shaklda, FHDYda qayd"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: nikoh shartnomasi notarial tasdiqlangan yozma shaklda tuzilishi shart. Aks holda haqiqiy emas.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 3019,
+   "type": "single",
+   "stem": "Oila kodeksi qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1995-yil 21-dekabr",
+     "1997-yil 15-aprel",
+     "1998-yil 30-aprel",
+     "2000-yil 1-yanvar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Oila kodeksi 1998-yil 30-aprelda qabul qilinib, 1998-yil 1-sentyabrdan kuchga kirgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 86,
+   "type": "matching",
+   "stem": "Qonun boblari va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "1-bob",
+     "2-bob",
+     "3-bob",
+     "4-bob"
+    ],
+    "right": [
+     "Murojaatlarni ko'rib chiqish tartibi",
+     "Ta'sir choralari — taqdirnoma, ogohlantirish",
+     "Umumiy qoidalar — ta'rif, saylash, talablar",
+     "7 vazifa, 13 huquq va kafolatlar"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "O'RQ-1002 8 bob — har bir bob Ombudsmanining faoliyatining alohida sohasini tartibga soladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 109,
+   "type": "single",
+   "stem": "Ombudsmanga kim murojaat qila oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat yuridik shaxslar, jismoniy shaxslar sud orqali",
+     "Faqat davlat organlari va ularning mansabdor shaxslari",
+     "Faqat O‘zbekiston fuqarolari, chet elliklar bundan mustasno",
+     "Jismoniy va yuridik shaxslar, shu jumladan chet elliklar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "19-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 114,
+   "type": "fill_blank",
+   "stem": "Ombudsmainga shikoyat berilganda anonimlik ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "tavsiya etiladi",
+     "majburiy",
+     "taqiqlanadi",
+     "ixtiyoriy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: anonimlik taqiqlangan — shikoyatchi o'z ismini ko'rsatishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 129,
+   "type": "single",
+   "stem": "Ombudsman murojaat bo'yicha tekshiruv olib borishda qanday huquqqa ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat so'rov yo'llash, binolarga kirish huquqisiz",
+     "Hujjat talash, binolarga kirish, mansabdorlarni so'roq qilish",
+     "Faqat hisobot so'rash va mansabdorlarni jarimaga tortish",
+     "Faqat pochta yuborish, hujjat talab qilish huquqi yo'q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman hujjat va ma'lumot talab qilish, mansabdorlarni so'roq qilish va tegishli binolarga kirish huquqiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 193,
+   "type": "single",
+   "stem": "Ombudsmanni kim va qanday tartibda saylaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident taqdimiga binoan Oliy Majlisning ikkala palatasi saylaydi",
+     "Prezident Oliy Majlis palatalari bilan kelishmasdan tayinlaydi",
+     "Faqat Senat Vazirlar Mahkamasi taqdimiga binoan saylaydi",
+     "Vazirlar Mahkamasi Adliya vazirligi taqdimiga binoan tayinlaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 236,
+   "type": "single",
+   "stem": "Ombudsman o'z faoliyatida mustaqillikni qanday ta'minlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hukumatga bo'ysunish va Adliya vazirligi nazorati orqali",
+     "Davlatdan mustaqil byudjet va kafolatlangan vakolat orqali",
+     "Faqat parlament ruxsati bilan har bir ishni tekshirish orqali",
+     "Faqat xalqaro tashkilotlar moliyaviy yordamiga tayangan holda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsmanining mustaqilligi alohida byudjet va konstitutsiyaviy kafolatlar bilan ta'minlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 415,
+   "type": "single",
+   "stem": "Ombudsman takroriy murojaatni qachon ko'rib chiqmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qachon — har bir takroriy murojaat qayta ko'rib chiqiladi",
+     "Avvalgi murojaat to'la ko'rib chiqilgan va yangi dalil yo'q bo'lsa",
+     "Har doim ko'radi, faqat anonim murojaatlar bundan mustasno",
+     "Faqat avvalgi murojaatdan 1 yil o'tgach qayta ko'rib chiqadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: bir xil asosda avval ko'rib chiqilgan va yangi holat bo'lmasa takroriy murojaat ko'rib chiqilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 433,
+   "type": "fill_blank",
+   "stem": "Ombudsman taqdirnomasi ___ kun ichida ko'rib chiqilishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "20",
+     "30",
+     "60"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: taqdirnoma 30 kun ichida ko'rib chiqilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 437,
+   "type": "single",
+   "stem": "Ombudsman yillik ma'ruzasini kimga taqdim etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentga",
+     "Oliy Majlisga",
+     "Vazirlar Mahkamasiga",
+     "Konstitutsiyaviy sudga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman har yil Oliy Majlisga yillik ma'ruza taqdim etadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 467,
+   "type": "single",
+   "stem": "Yangi Ombudsman qonuni qancha bob va moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 bob, 40 modda",
+     "8 bob, 57 modda",
+     "6 bob, 45 modda",
+     "10 bob, 70 modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: 8 bob, 57 moddadan iborat. Eski 1997-yilgi qonun bekor qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 561,
+   "type": "matching",
+   "stem": "Murojaat asosi va Ombudsmanining javobi moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Huquq buzilishi aniqlansa",
+     "Murojaat asossiz bo'lsa",
+     "Boshqa organ vakolatida",
+     "Shoshilinch holat"
+    ],
+    "right": [
+     "Taqdirnoma organga yuboriladi",
+     "Tegishli organga yo'naltiriladi",
+     "Asoslantirilgan rad javobi",
+     "Darhol chora ko'rilishi so'raladi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "O'RQ-1002: Ombudsman har bir murojaatga qonunda belgilangan tartibda javob qaytaradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 616,
+   "type": "matching",
+   "stem": "Ombudsman ta'sir chorasi va qo'llanishini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ogohlantirish",
+     "Taqdirnoma",
+     "Iltimosnoma",
+     "Talabnoma"
+    ],
+    "right": [
+     "Qonunni o'zgartirish bo'yicha taklif",
+     "Engil huquq buzilishi uchun birinchi chora",
+     "15 kun ichida ko'rib chiqilishi shart",
+     "Hujjatlar va ma'lumot talab qilish"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "O'RQ-1002 4-bob: Ombudsmanining ta'sir choralari ta'sir darajasiga ko'ra farqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 617,
+   "type": "single",
+   "stem": "Ombudsman taqdirnomasi qabul qilingandan necha kun ichida ko'rib chiqilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kun",
+     "10 kun",
+     "15 kun",
+     "30 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: Ombudsman taqdirnomasi 15 kun ichida ko'rib chiqilishi va javob berilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 669,
+   "type": "single",
+   "stem": "Ombudsman kim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud jarayonida fuqarolarning buzilgan huquqlarini himoya qiluvchi va ularning manfaatlarini ifodalovchi advokat",
+     "Inson huquqlari buzilishi bo‘yicha ishlarni birinchi instansiyada ko‘rib, majburiy qaror chiqaruvchi sudya",
+     "Qonunlarning aniq va bir xilda ijro etilishi ustidan nazoratni amalga oshiruvchi va ayblovni quvvatlovchi prokuror",
+     "Inson huquqlariga rioya etilishi ustidan parlament nazoratini amalga oshiruvchi mansabdor shaxs"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 679,
+   "type": "single",
+   "stem": "Ombudsman xalqaro hamkorlikda qaysi tashkilot bilan bevosita ishlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "NATO va Yevropada xavfsizlik va hamkorlik tashkiloti",
+     "BMT Inson huquqlari idorasi (OHCHR) va NHRI tarmog'i",
+     "G8 guruhi va Xalqaro Valyuta Jamg'armasi (XVJ)",
+     "Jahon Banki va Osiyo taraqqiyot banki (OTB)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman BMT, OHCHR va xalqaro NHRI tarmoqlari bilan hamkorlik qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 733,
+   "type": "single",
+   "stem": "Ombudsmanning mintaqaviy vakillari qayerlarda faoliyat yuritadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har bir tuman va shaharda, mahalla darajasida ham",
+     "Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahrida",
+     "Mintaqaviy vakillar yo‘q, barcha ishlar markazda ko‘riladi",
+     "Faqat Toshkent shahrida va Toshkent viloyatida faoliyat yuritadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "43–46-moddalar.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 43–46-moddalar",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 764,
+   "type": "fill_blank",
+   "stem": "Ombudsman inson huquqlari bo'yicha ___ ga yillik ma'ruza taqdim etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentga",
+     "Oliy Majlisga",
+     "Vazirlar Mahkamasiga",
+     "Sudga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman har yil Oliy Majlisga yillik ma'ruza taqdim etadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 787,
+   "type": "matching",
+   "stem": "Ombudsman va boshqa milliy institutlar farqini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ombudsman",
+     "Milliy markaz",
+     "Bolalar ombudsmani",
+     "Biznes-ombudsman"
+    ],
+    "right": [
+     "Tadbirkorlik huquqlarini himoya",
+     "Bola huquqlarini maxsus himoya",
+     "Parlament vakili — inson huquqlari",
+     "Xalqaro majburiyatlarni bajarish"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     1,
+     0
+    ]
+   },
+   "explanation": "O'zbekistonda inson huquqlarini himoya qiluvchi milliy institutlar tizimi: har biri o'z ixtisoslik sohasiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 860,
+   "type": "single",
+   "stem": "Eski Ombudsman qonuni qaysi yilda qabul qilingan va bekor qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1995-yil qabul, 2022-yil bekor",
+     "1997-yil qabul, 2024-yil bekor",
+     "2000-yil qabul, 2023-yil bekor",
+     "1999-yil qabul, 2024-yil bekor"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1997-yilgi 392-I-sonli qonun 27 yil amal qilgandan keyin 2024-yilda yangi qonun bilan bekor qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 874,
+   "type": "fill_blank",
+   "stem": "Yangi Ombudsman qonuni raqami ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "O'RQ-698",
+     "O'RQ-1002",
+     "O'RQ-798",
+     "O'RQ-500"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002 — 2021-yilda qabul qilingan yangi Ombudsman qonunining raqami.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 882,
+   "type": "fill_blank",
+   "stem": "Ombudsman yillik ma'ruzasini ___ taqdim etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentga",
+     "Oliy Majlisga",
+     "Bosh vazirga",
+     "Sudga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman Oliy Majlisga yillik hisobot taqdim etadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 893,
+   "type": "single",
+   "stem": "Ombudsman bilan boshqa inson huquqlari muassasalari (masalan, Milliy markaz) o'rtasidagi asosiy farq?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham individual shikoyatlarni ko'rib chiqadi va bir xil vakolatga ega",
+     "Ombudsman individual shikoyatlar bilan shug'ullanadi; Milliy markaz umumiy siyosatni targ'ib qiladi",
+     "Milliy markaz individual shikoyatlar bilan shug'ullanadi; Ombudsman umumiy siyosatni targ'ib qiladi",
+     "Ombudsman faqat davlat organlari ustidan, Milliy markaz esa faqat xususiy shaxslar ustidan nazorat qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman — individual huquq buzilishlariga qaraydigan qvoziudi organ; Milliy markaz — umumiy targ'ibot va monitoring.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 935,
+   "type": "single",
+   "stem": "Ombudsman Milliy institutlar tizimida nimani ifodalaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hukumatga bo'ysunuvchi davlat nazorat organi",
+     "Inson huquqlarini himoya qiluvchi mustaqil milliy muassasa",
+     "Ijtimoiy xizmat ko'rsatuvchi vazirlik tarkibidagi organ",
+     "Qonun loyihalarini ishlab chiquvchi qonunchilik organi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ombudsman — inson huquqlarini himoya qiluvchi mustaqil milliy muassasa, Parij Prinsiplariga muvofiq tashkil etilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 992,
+   "type": "single",
+   "stem": "Qonun bo'yicha Ombudsman nechta huquqqa ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 ta",
+     "9 ta",
+     "13 ta",
+     "15 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002 2-bob: Ombudsmanining 13 ta huquqi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1044,
+   "type": "single",
+   "stem": "Ombudsman qaysi murojaat turlarini qabul qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat shikoyatlarni",
+     "Faqat arizalarni",
+     "Har qanday murojaatlarni",
+     "Faqat yozma murojaatlarni"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "O'RQ-1002: Ombudsman asosan davlat organlari faoliyati haqidagi shikoyatlarni ko'rib chiqadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1057,
+   "type": "single",
+   "stem": "Ombudsman faoliyatining prinsiplariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Qonuniylik va mustaqillik",
+     "Adolatlilik va insonparvarlik",
+     "Kamsitishga yo‘l qo‘ymaslik",
+     "Xolislik va ochiqlik"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "4-modda yettita prinsipni belgilaydi.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1064,
+   "type": "single",
+   "stem": "Qonun bo'yicha Ombudsman nechta asosiy vazifalarga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 ta",
+     "5 ta",
+     "7 ta",
+     "10 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002 2-bob: Ombudsmanining 7 ta asosiy vazifasi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1094,
+   "type": "fill_blank",
+   "stem": "Ombudsman yillik ma’ruzani har yili ___-fevralgacha taqdim etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "15",
+     "28",
+     "1",
+     "10"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "15-fevral.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1164,
+   "type": "single",
+   "stem": "Ombudsman lavozimga kimga o'xshab faoliyat yuritadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ayblov quvvatlab chiquvchi prokurorga",
+     "Majburiy qaror chiqaruvchi sudyaga",
+     "Mustaqil tekshiruvchiga va vositachiga",
+     "Bir tomonni himoya qiluvchi advokatga"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: Ombudsman fuqaro va davlat organlari o'rtasida vositachi, mustaqil tekshiruvchi sifatida faoliyat yuritadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1172,
+   "type": "single",
+   "stem": "Monitoring jamoatchilik guruhi tarkibida ayollar ulushi qancha bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida 40 %",
+     "Kamida 50 %",
+     "Talab yo‘q",
+     "20 % dan kam emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "48-modda — gender tengligi prinsipi.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 48-modda",
+   "difficulty": 3,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1216,
+   "type": "single",
+   "stem": "Qiynoqqa qarshi milliy preventiv monitoring nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qamoqxonalardagi jinoyatchilik holatining statistik tahlilini yuritish",
+     "Sud majlislarini kuzatish va sudyalar faoliyatini baholab borish",
+     "Qamoqxona, tergov hibsxonasi va yopiq muassasalarga oldindan xabarsiz tashrif buyurish",
+     "Yopiq muassasalar faqat oldindan kelishilgan holda tekshiriladigan yillik hisobot"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "47-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 47-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1260,
+   "type": "fill_blank",
+   "stem": "Ombudsmainga shikoyat ___ yil ichida berilishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "1",
+     "5",
+     "2"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: shikoyat huquq buzilgandan 1 yil ichida berilishi lozim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

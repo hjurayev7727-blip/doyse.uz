@@ -1,0 +1,63 @@
+{
+  "batch": 1,
+  "checked": 110,
+  "items": [
+    {
+      "id": 3388,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Izohda harf xatosi: notarial ishonchnoma haqidagi variant D, lekin izohda «C xato» deb ikki marta yozilgan.",
+      "changes": {
+        "explanation": "FK 139-moddasiga ko‘ra berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas (A), 141-moddaga ko‘ra ishonch bildiruvchi uni istalgan vaqtda bekor qiladi va bu huquqdan voz kechish haqiqiy emas (B), 137-moddaga ko‘ra ish haqini olish ishonchnomasini ish joyi tasdiqlashi mumkin (E). Vakil vafot etsa, ishonchnoma bekor bo‘ladi (141-modda, C xato), notarial shaklni talab qiluvchi bitim uchun ishonchnoma ham notarial tasdiqlanishi kerak (135-modda, D xato), eng uzoq muddat esa besh emas, uch yil (139-modda, F xato)."
+      },
+      "evidence": "lex.uz/docs/111181 (FK 1-qism, rus tilidagi matn): 135-m. «Доверенность на совершение сделок, требующих нотариальной формы … должна быть нотариально удостоверена»; 139-m. «на срок не более трех лет»; 141-m. 7-band — vakil vafoti bilan ishonchnoma bekor bo‘ladi."
+    },
+    {
+      "id": 3493,
+      "verdict": "fix",
+      "severity": "medium",
+      "issue": "4-fikr qonundagi ta’rifni toraytirib beradi: qonunga xilof faoliyat — diniy ta’lim muassasalaridan tashqarida XUSUSIY TARTIBDA diniy ta’lim berish (ota-ona va h.k. holatlari bilan chalkashadi). Izohda taqiq 3-moddaga noto‘g‘ri bog‘langan — missionerlik va prozelitizmni taqiqlash 7-moddada.",
+      "changes": {
+        "payload": {
+          "options": [
+            "1, 2, 3",
+            "2, 3, 4",
+            "1, 2, 4",
+            "1, 4"
+          ],
+          "statements": [
+            "1) missionerlik — aniq maqsadga qaratilgan mafkuraviy ta’sir o‘tkazish orqali shaxsni o‘z diniga kiritish maqsadida unga diniy qarashlarni majburan singdirishga qaratilgan faoliyat",
+            "2) prozelitizm — bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyaga o‘tkazishga qaratilgan missionerlik shakli",
+            "3) jamoat joylarida ibodat libosida yurish yangi tahrirda ham taqiqlangan",
+            "4) diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim faoliyati bilan shug‘ullanish qonunga xilof diniy faoliyat hisoblanadi"
+          ]
+        },
+        "explanation": "Qonunning 3-moddasida missionerlik, prozelitizm va «qonunga xilof diniy faoliyat» tushunchalari berilgan: diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim faoliyati bilan shug‘ullanish qonunga xilof diniy faoliyat hisoblanadi (1, 2, 4 to‘g‘ri). 7-moddaga ko‘ra missionerlik va prozelitizmga yo‘l qo‘yilmaydi. Jamoat joylarida ibodat libosida yurish taqig‘i 2021-yilgi yangi tahrirga kiritilmagan (3 xato).",
+        "source_note": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun (O‘RQ-699, 05.07.2021), 3, 7-moddalar · 01.09.2026 holatiga ko‘ra"
+      },
+      "evidence": "lex.uz/docs/5491534, 3-modda: «қонунга хилоф диний фаолият — … диний таълим муассасаларидан ташқарида хусусий тартибда диний таълим фаолияти билан шуғулланиш»; 7-modda: «Миссионерлик ва прозелитизмни амалга оширишга йўл қўйилмайди»."
+    },
+    {
+      "id": 3146,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Izohdagi «avvalgi tahrirda uch oylik muddat bir oyga qisqartirilgan» degan tarixiy da’vo manba bilan tasdiqlanmadi (eski tahrirlarda ham bir oylik muddat uchraydi) — chalg‘itmaslik uchun olib tashlandi.",
+      "changes": {
+        "explanation": "Qonunning 21-moddasiga ko‘ra diniy tashkilotni ro‘yxatdan o‘tkazish uchun hujjatlar murojaat olingan kundan e’tiboran bir oy, qayta ro‘yxatdan o‘tkazish uchun esa o‘n besh kun ichida ko‘rib chiqiladi (1, 2 to‘g‘ri). 23-moddaga ko‘ra rad etish qarori ustidan sudga shikoyat qilinadi (3 xato), 25-moddaga ko‘ra faoliyat sud qarori bilan bir yilgacha emas, olti oygacha to‘xtatib turiladi (4 xato)."
+      },
+      "evidence": "lex.uz/docs/5491534: 21-m. «бир ойлик муддатда … ўн беш кунлик муддатда»; 23-m. «… қарори устидан судга шикоят қилиниши мумкин»; 25-m. «суд қарори билан олти ойгача бўлган муддатга тўхтатиб турилади». Eski qonun (lex.uz/docs/65044, 1991-yil) ham «бир ой ичида» deydi."
+    },
+    {
+      "id": 3074,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Stem ta’rifni noaniq beradi: qonunga ko‘ra markaziy boshqaruv organi kamida sakkizta ma’muriy-hududiy birlikda ro‘yxatdan o‘tgan mahalliy diniy tashkilotlar TOMONIDAN tashkil etiladi.",
+      "changes": {
+        "stem": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonunga ko‘ra diniy tashkilotlarning markaziy boshqaruv organi O‘zbekistonning kamida nechta ma’muriy-hududiy birligida (Qoraqalpog‘iston Respublikasi, viloyat, Toshkent shahri) ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan bir konfessiyaga mansub mahalliy diniy tashkilotlar tomonidan tashkil etiladi?",
+        "explanation": "Qonunning 3-moddasiga ko‘ra markaziy boshqaruv organi — bir konfessiyaning mahalliy diniy tashkilotlari va diniy ta’lim muassasalari faoliyatini muvofiqlashtirish maqsadida O‘zbekistonning kamida sakkizta ma’muriy-hududiy birligida ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan mahalliy diniy tashkilotlar tomonidan tashkil etilgan diniy tashkilot."
+      },
+      "evidence": "lex.uz/docs/5491534, 3-modda: «… камида саккизта маъмурий-ҳудудий бирлигида (Қорақалпоғистон Республикасида, вилоятда, Тошкент шаҳрида) рўйхатдан ўтиб фаолият кўрсатаётган маҳаллий диний ташкилотлар томонидан ташкил этилган диний ташкилот»."
+    }
+  ],
+  "polls": []
+}

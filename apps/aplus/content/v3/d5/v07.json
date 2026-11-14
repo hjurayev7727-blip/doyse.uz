@@ -1,0 +1,130 @@
+{
+  "domain": "d5",
+  "variant": 7,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "8-sinf darsligiga ko‘ra quyidagilardan qaysi biri huquq normalariga emas, balki axloq normalariga xos xususiyat?",
+      "options": ["davlat majburlov kuchi bilan ta’minlanadi", "normativ hujjatlarda aniq ifodalanadi", "buzilganda aniq jazo belgilangan bo‘ladi", "«yaxshi–yomon» mezoni bilan baholanadi"],
+      "answer": {"index": 3},
+      "explanation": "Darslikka ko‘ra huquqda xatti-harakat «qonuniy–noqonuniy», axloqda esa «yaxshi–yomon» mezoni bilan baholanadi. Davlat majburlov kuchi, normativ-huquqiy hujjatlarda aniq ifodalanish va jazo tartibining qat’iy belgilanishi huquq normalariga xos; axloq jamoatchilik fikriga tayanadi va unga zid harakat uchun aniq jazo chorasi ko‘zda tutilmaydi.",
+      "source": "8-sinf «Davlat va huquq asoslari», 10-dars (Axloq va huquq)",
+      "document_number": null,
+      "topic": "Axloq va huquqning farqlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "8-sinf darsligidagi huquq tizimi chizmasiga ko‘ra quyidagilardan qaysi biri xalqaro huquq tizimi tarmoqlariga KIRMAYDI?",
+      "options": ["diplomatik va konsullik huquqi", "xalqaro dengiz huquqi", "ma’muriy protsessual huquq", "xalqaro xavfsizlik huquqi"],
+      "answer": {"index": 2},
+      "explanation": "Darslikka ko‘ra xalqaro huquq tizimi xalqaro tashkilotlar huquqi, xalqaro xavfsizlik huquqi, diplomatik va konsullik huquqi, xalqaro dengiz huquqi va boshqa tarmoqlarni o‘z ichiga oladi. Ma’muriy protsessual huquq esa mamlakat ichki huquq tizimining protsessual tarmoqlaridan biri.",
+      "source": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+      "document_number": null,
+      "topic": "Xalqaro huquq tarmoqlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Iqtiboslarni ularning mualliflari bilan moslashtiring.",
+      "statements": ["1) «Haq olinur, berilmas»", "2) «Odamiy ersang, demagil odami, / Onikim, yo‘q xalq g‘amidin g‘ami»", "3) «Suverenitet — davlatning mutlaq va doimiy hokimiyatidir»", "a) Alisher Navoiy", "b) Jan Boden", "c) Mahmudxo‘ja Behbudiy", "d) Abu Nasr Forobiy"],
+      "options": ["1–c, 2–d, 3–b", "1–c, 2–a, 3–b", "1–a, 2–c, 3–b", "1–c, 2–a, 3–d"],
+      "answer": {"index": 1},
+      "explanation": "«Haq olinur, berilmas» — jadid ma’rifatparvari Mahmudxo‘ja Behbudiyning mashhur hikmati (8-sinf, «Huquq normasi» mavzusi epigrafi). Xalq g‘amini yemaydigan kishini odam demaslik haqidagi bayt Alisher Navoiyga tegishli (8-sinf, «Shaxs» mavzusi epigrafi). Suverenitetni davlatning mutlaq va doimiy hokimiyati deb ta’riflagan — fransuz mutafakkiri Jan Boden (9-sinf, 4-dars epigrafi).",
+      "source": "8-sinf «Davlat va huquq asoslari», 1–2- va 13-darslar; 9-sinf darsligi, 4-dars (Davlat suvereniteti)",
+      "document_number": null,
+      "topic": "Mutafakkirlar iqtiboslari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "8-sinf darsligiga ko‘ra yuridik shaxslarni tijorat (I) va notijorat (II) tashkilotlariga ajrating.",
+      "statements": ["1) xayriya jamg‘armasi", "2) quruvchi tashkilot", "3) shifoxona", "4) ulgurji savdo do‘koni", "5) maktab", "6) sotuv bo‘limi"],
+      "options": ["I – 2, 4, 6; II – 1, 3, 5", "I – 1, 2, 4; II – 3, 5, 6", "I – 2, 4; II – 1, 3, 5, 6", "I – 2, 3, 6; II – 1, 4, 5"],
+      "answer": {"index": 0},
+      "explanation": "Darslikka ko‘ra tijorat tashkilotlari foyda olishni o‘z faoliyatining asosiy maqsadi qilib olgan korxona va tashkilotlar: sotuv bo‘limlari, quruvchi tashkilotlar, ulgurji savdo do‘konlari. Notijorat tashkilotlar foyda olishni maqsad qilmaydi: maktablar, shifoxonalar, xayriya jamg‘armalari.",
+      "source": "8-sinf «Davlat va huquq asoslari», 1–2-dars (Shaxs: jismoniy va yuridik shaxs)",
+      "document_number": null,
+      "topic": "Yuridik shaxslarning turlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Huquq institutlarini ular mansub bo‘lgan huquq sohalari bilan moslashtiring (8-sinf darsligi misollari asosida).",
+      "statements": ["1) mulk huquqi instituti", "2) nikoh instituti", "3) prezidentlik instituti", "4) davlatga qarshi jinoyatlar instituti", "a) konstitutsiyaviy huquq", "b) jinoyat huquqi", "c) fuqarolik huquqi", "d) oila huquqi"],
+      "options": ["1–c, 2–a, 3–d, 4–b", "1–a, 2–d, 3–c, 4–b", "1–c, 2–d, 3–a, 4–b", "1–b, 2–d, 3–a, 4–c"],
+      "answer": {"index": 2},
+      "explanation": "Huquq instituti — bir turdagi ijtimoiy munosabatlarni tartibga soluvchi huquq normalari guruhi; institutlar huquq sohalariga birlashadi. Darslikda mulk huquqi instituti fuqarolik huquqiga, nikoh instituti oila huquqiga, prezidentlik instituti konstitutsiyaviy huquqqa, davlatga qarshi jinoyatlar instituti jinoyat huquqiga misol qilingan.",
+      "source": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+      "document_number": null,
+      "topic": "Huquq instituti va huquq sohasi"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Quyidagi davlatlardan boshqaruv shakli monarxiya, davlat tuzilishi shakli esa federativ bo‘lganlarini aniqlang.",
+      "statements": ["1) Belgiya", "2) Kanada", "3) Avstriya", "4) Malayziya", "5) Daniya", "6) Hindiston", "7) Avstraliya"],
+      "options": ["1, 3, 4, 7", "2, 4, 5, 6", "1, 2, 5, 7", "1, 2, 4, 7"],
+      "answer": {"index": 3},
+      "explanation": "Belgiya (1993-yildan federatsiya) va Malayziya — federativ monarxiyalar; Kanada va Avstraliya ham federatsiya bo‘lib, ularda davlat boshlig‘i — Britaniya monarxi, ya’ni boshqaruv shakli monarxiya. Avstriya va Hindiston federativ, lekin respublika; Daniya esa monarxiya, lekin unitar davlat.",
+      "source": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari)",
+      "document_number": null,
+      "topic": "Boshqaruv va tuzilish shakllarining uyg‘unligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "10-sinf darsligiga ko‘ra xalqaro huquq haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+      "statements": ["I. Xalqaro huquq XVII asrda Yevropada vujudga kelgan.", "II. «Xalqaro huquq otasi» nomi bilan mashhur Hyugo Grotsiy «Urush va tinchlik huquqi» asarining muallifi.", "III. Xalqaro huquq asosan yuridik kuchi teng bo‘lgan ikki manba — xalqaro shartnomalar va xalqaro odat huquqi qoidalaridan tashkil topadi.", "IV. Xalqaro huquqda ham milliy huquqdagi kabi qoidalarni majburan ijro ettiruvchi markazlashgan ijro organlari mavjud."],
+      "options": ["I – to‘g‘ri, II – to‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri", "I – to‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri", "I – noto‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri", "I – to‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri"],
+      "answer": {"index": 0},
+      "explanation": "I–III darslikka mos: xalqaro huquq XVII asrda Yevropada shakllangan, niderlandiyalik huquqshunos Hyugo Grotsiy (1583–1645) «Urush va tinchlik huquqi» asarida uning asoslarini ishlab chiqqan, manbalari — yuridik kuchi teng xalqaro shartnomalar va xalqaro odat huquqi. IV noto‘g‘ri: xalqaro huquqda milliy huquqdagidek ijro organlari yo‘q, shu sababli davlatlar qoidani buzgan davlatga birgalikda sanksiyalar qo‘llaydi.",
+      "source": "10-sinf «Davlat va huquq asoslari», 28-dars (Xalqaro huquq)",
+      "document_number": null,
+      "topic": "Xalqaro huquqning vujudga kelishi va manbalari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 33,
+      "topic": "Jamoat birlashmalari",
+      "a": {
+        "stem": "Jamoat birlashmasi kamida necha nafar fuqaroning tashabbusi bilan tuziladi?",
+        "kind": "number",
+        "accepted": ["10", "o‘n"],
+        "show": "Kamida 10 nafar fuqaro",
+        "explanation": "Jamoat birlashmasi kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi; tashabbuskorlar ta’sis syezdini (konferensiyasini) yoki umumiy yig‘ilishini chaqiradilar. Bu qoida 9-sinf darsligida ham keltirilgan.",
+        "source": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi qonun, 8-modda · 01.09.2026 holatiga ko‘ra; 9-sinf darsligi, 27-dars"
+      },
+      "b": {
+        "stem": "Jamoat birlashmasini tuzish tashabbuskorlari chaqirgan ta’sis syezdida (konferensiyasida) yoki umumiy yig‘ilishida qabul qilinadigan va keyinchalik ro‘yxatdan o‘tkaziladigan asosiy hujjat qanday ataladi?",
+        "kind": "text",
+        "accepted": ["ustav", "nizom", "ustav (nizom)", "ustavi"],
+        "show": "Ustav (nizom)",
+        "explanation": "Ta’sis syezdida (konferensiyasida) yoki umumiy yig‘ilishda ustav (nizom, o‘zga asosiy hujjat) qabul qilinadi va rahbar idoralar tuziladi; ro‘yxatga olish uchun ariza bilan birga ustav topshiriladi.",
+        "source": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi qonun, 8, 11-moddalar · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": null,
+      "topic": "Hokimiyatlar bo‘linishi prinsipi",
+      "a": {
+        "stem": "9-sinf darsligiga ko‘ra hokimiyatlar bo‘linishi nazariyasining amaliy ifodasi aks etgan Amerika Qo‘shma Shtatlari konstitutsiyasi qaysi yilda qabul qilingan?",
+        "kind": "number",
+        "accepted": ["1787"],
+        "show": "1787-yil",
+        "explanation": "Darslikka ko‘ra hokimiyatlar bo‘linishi nazariyasining amaliy ifodasi 1787-yilda qabul qilingan AQSH konstitutsiyasida aks etgan.",
+        "source": "9-sinf «Davlat va huquq asoslari», 5-dars (Xalq hokimiyatchiligining konstitutsiyaviy asoslari)"
+      },
+      "b": {
+        "stem": "Davlat hokimiyati vakolatlarini bir-biridan mustaqil qonun chiqaruvchi, ijro etuvchi va sud tarmoqlari o‘rtasida taqsimlab, ularning muvozanati orqali hokimiyatni suiiste’mol qilishning oldini oluvchi prinsip qanday ataladi?",
+        "kind": "text",
+        "accepted": ["hokimiyatlar bo‘linishi", "hokimiyatlar bo‘linishi prinsipi", "hokimiyatning bo‘linishi", "hokimiyatlar taqsimlanishi", "hokimiyat bo‘linishi"],
+        "show": "Hokimiyatlar bo‘linishi prinsipi",
+        "explanation": "Darslikka ko‘ra hokimiyatlar bo‘linishi davlat hokimiyati tizimi faoliyatining asosiy prinsipi bo‘lib, vakolatlar mustaqil tarmoqlar orasida taqsimlanadi va ularning o‘zaro hamkorlik va muvozanati hokimiyat suiiste’molining oldini oladi. Konstitutsiyaga ko‘ra davlat hokimiyati qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linadi.",
+        "source": "9-sinf «Davlat va huquq asoslari», 5-dars; Konstitutsiya, 11-modda"
+      }
+    }
+  ]
+}

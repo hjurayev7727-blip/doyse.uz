@@ -1,0 +1,1375 @@
+{
+ "batch": 60,
+ "questions": [
+  {
+   "id": 2229,
+   "type": "fill_blank",
+   "stem": "Urush davri urush holati e'lon qilingan vaqtdan yoki ___ e'tiboran boshlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "harbiy harakatlar amalda boshlanib ketgan paytdan",
+     "safarbarlik e'lon qilingan paytdan",
+     "favqulodda holat joriy etilgan paytdan",
+     "Bosh shtab direktivasi chiqqan paytdan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "19-moddaning birinchi qismi urush davrining boshlanishini ikki holat bilan bog‘laydi: urush holati e'lon qilinishi yoki harbiy harakatlarning amalda boshlanishi.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2428,
+   "type": "single",
+   "stem": "Mudofaani tashkil etish quyidagilardan qaysilarini qamrab oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 4",
+     "D) 1, 3, 4",
+     "C) 1, 2, 3",
+     "B) 2, 3, 4"
+    ],
+    "statements": [
+     "harbiy-siyosiy vaziyat va milliy xavfsizlikka bo‘lgan tahdidlar monitoringini yuritish",
+     "Qurolli Kuchlar qo‘llanilishini rejalashtirish",
+     "aholini ma'naviy-axloqiy va harbiy-vatanparvarlik ruhida tarbiyalash",
+     "davlat byudjeti daromadlari va soliq stavkalarini belgilash"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1, 2 va 3-bandlar 5-moddaning yo‘nalishlari qatorida bor; soliq stavkalarini belgilash esa byudjet-soliq qonunchiligi predmeti bo‘lib, bu moddaga kirmaydi.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2577,
+   "type": "matching",
+   "stem": "Mudofaa qonunchiligidagi tushunchalarni ularning qonuniy ta'riflari bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Mudofaa",
+     "Urush davri",
+     "Hududiy mudofaa",
+     "Qurolli mojaro",
+     "Harbiy okrug"
+    ],
+    "right": [
+     "Urush holati e'lon qilingan yoki harbiy harakatlar amalda boshlangan paytdan boshlanadigan vaqt oralig‘i (19-modda)",
+     "Suverenitet, hududiy yaxlitlik, aholining tinch hayoti va xavfsizligini himoya qilishni ta'minlash tadbirlari majmui (2-modda)",
+     "Cheklangan doiradagi harbiy nizolar, bunda urush holati e'lon qilinmaydi (22-modda)",
+     "Operatsion yo‘nalishlarda xavfsizlik va hududiy yaxlitlikni ta'minlovchi asosiy harbiy-ma'muriy birlik (12-modda)",
+     "Davlat chegarasini himoyalash, aholi, ob'yekt va kommunikatsiyalarni dushman xurujlaridan himoya qilish maqsadidagi tadbirlar (21-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     4,
+     2,
+     3
+    ]
+   },
+   "explanation": "Ta'riflar 2, 12, 19, 21 va 22-moddalarda berilgan. Urush holati (huquqiy rejim) va urush davrini (vaqt oralig‘i) adashtirmaslik kerak.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2670,
+   "type": "single",
+   "stem": "Fuqarolarning o‘zini o‘zi boshqarish organlari mudofaani ta'minlashda nima qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 1, 3, 4",
+     "D) 1, 2, 4",
+     "A) 1, 2, 3",
+     "B) 2, 3, 4"
+    ],
+    "statements": [
+     "harbiy xizmatga majburlarni va chaqiriluvchilarni xabardor etish va mudofaa ishlari bo‘limlariga chaqirishni tashkil etishda ko‘maklashadilar",
+     "fuqaro muhofazasi va hududiy mudofaa tadbirlarida qatnashadilar",
+     "harbiy okruglar qo‘shinlariga tezkor rahbarlikni amalga oshiradilar",
+     "o‘z mulkidagi mol-mulkni urush davrida mudofaa ehtiyojlari uchun qonunda belgilangan tartibda berib turadilar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2 va 4-bandlar 15-moddada berilgan; tezkor rahbarlik esa 7-moddaga ko‘ra Bosh shtab boshlig‘i zimmasidadir.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2756,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari O‘zbekiston Respublikasi Prezidentining mudofaa sohasidagi vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 1, 2, 4",
+     "B) 2, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "mudofaa siyosati va harbiy qurilishining asosiy yo‘nalishlarini belgilash",
+     "Qurolli Kuchlarning oliy qo‘mondonlarini tayinlash va oliy harbiy unvonlar berish",
+     "qurol-yarog‘lar va strategik materiallar eksporti hamda importi ustidan nazorat olib borish",
+     "Qurolli Kuchlarni qurish, qo‘llash va rivojlantirish rejalarini tasdiqlash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2 va 4-bandlar 8-moddada Prezident vakolati sifatida sanab o‘tilgan. Eksport-import ustidan nazorat esa 9-moddaga ko‘ra Vazirlar Mahkamasining vakolatidir.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2766,
+   "type": "single",
+   "stem": "Hududga qo‘shinlar to‘satdan hujum qilgan yoki bostirib kirgan taqdirda kim urush holati e'lon qilinishini kutmay chora-tadbirlar ko‘rishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Mudofaa vazirligi va Vazirlar Mahkamasi, Prezidentning alohida farmoyishi asosida",
+     "Harbiy okruglar qo‘shinlarining qo‘mondonligi va mahalliy ijro etuvchi hokimiyat organlari",
+     "Faqat Qurolli Kuchlarning Bosh shtabi, harbiy okruglar va mahalliy organlar ishtirokisiz",
+     "Fuqarolarning o‘zini o‘zi boshqarish organlari va korxonalar, harbiy qo‘mondonlik ko‘rsatmasi bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "18-moddaning ikkinchi qismi (joriy tahrir) aynan shu ikki subyektga urush holati e'lon qilinishini kutmasdan hujumni daf etish majburiyatini yuklaydi.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2787,
+   "type": "single",
+   "stem": "Qurolli Kuchlarning Bosh shtabi qanday organ hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mudofaa vazirligining tarkibiy bo‘linmasi maqomidagi tahliliy markaz bo‘lib, faqat harbiy xavfsizlikka oid axborotni to‘plash va tahlil qilish bilan shug‘ullanadi",
+     "Vazirlar Mahkamasi huzuridagi maslahat organi bo‘lib, mudofaa masalalari bo‘yicha hukumatga tavsiyalar tayyorlaydi va qarorlar qabul qilmaydi",
+     "Harbiy okruglar qo‘mondonlari kengashi bo‘lib, okruglar faoliyatini muvofiqlashtiradi va Mudofaa vaziriga bo‘ysunuvchi maslahat organi hisoblanadi",
+     "Suverenitet va hududiy yaxlitlikni qurolli himoya qilish sohasidagi qarorlarni ishlab chiquvchi va amalga oshiruvchi yagona qo‘mondonlik organi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-moddaning birinchi qismi Bosh shtabni «yagona qo‘mondonlik organi» deb ta'riflaydi — bu imtihonda kalit ibora.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2809,
+   "type": "single",
+   "stem": "Quyidagilardan qaysi biri mudofaani tashkil etish yo‘nalishlariga KIRMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat chegarasining qo‘riqlanishi va himoyalanishini ta'minlash",
+     "Davlat va safarbarlik zaxiralari uchun moddiy boyliklar zaxiralarini vujudga keltirish",
+     "Aholini va hududni mudofaaga tayyorlash",
+     "Sud tizimini isloh qilish va sudyalar korpusini shakllantirish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "5-modda mudofaani tashkil etishning o‘n yettita yo‘nalishini sanaydi; sud tizimini isloh qilish ular orasida yo‘q va mudofaa qonunchiligi predmetiga kirmaydi.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2852,
+   "type": "single",
+   "stem": "Vazirliklar va idoralarning mudofaa sohasidagi maqomi haqidagi quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "mamlakat mudofaa qobiliyatini va Qurolli Kuchlarning jangovar hamda safarbarlik tayyorgarligini ta'minlashda qatnashadilar",
+     "zimmalariga yuklangan vazifalar bajarilishi uchun mas'uldirlar",
+     "harbiy buyurtmalarni bajaruvchilari tarmoqning urush davrida barqaror ishlashini ta'minlashga doir chora-tadbirlarni amalga oshiradilar",
+     "harbiy okruglarni tuzish va tugatish to‘g‘risida qaror qabul qiladilar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-moddaning ikkala qismi 1, 2 va 3-bandlarni qamrab oladi; harbiy tuzilmalarning tarkibi va joylashuvini esa 8-moddaga ko‘ra Prezident tasdiqlaydi.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2988,
+   "type": "single",
+   "stem": "Mahalliy ijro etuvchi hokimiyat organlarining vakolatlari haqidagi quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 3"
+    ],
+    "statements": [
+     "hududlaridagi korxonalarda safarbarlik rejalari bajarilishi ustidan nazorat olib boradilar",
+     "safarbarlik va urush davrida fuqarolarga bron berishda qatnashadilar",
+     "hududiy mudofaa tadbirlarini rejalashtirishda va bajarilishini ta'minlashda qatnashadilar",
+     "mudofaa ehtiyojlari uchun berilgan mol-mulk xarajatlarini qoplash tartibini belgilaydilar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1, 2 va 3-bandlar 14-moddada sanalgan. Xarajatlarni qoplash tartibini esa 9 va 16-moddalarga ko‘ra faqat Vazirlar Mahkamasi belgilaydi.",
+   "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 51,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 49,
+   "type": "single",
+   "stem": "Vagonetkalarda yuk tashish bo‘yicha quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "o‘g‘il bolalar uchun norma — 405 kg gacha",
+     "qizlar uchun norma — 224 kg gacha",
+     "harakatlanish qiyalik balandligi 0,02 dan yuqori bo‘lmagan yo‘lda ruxsat etiladi",
+     "harakatlanish qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llarda ruxsat etiladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Jadvalda vagonetkalar uchun 405 kg va 224 kg normalari hamda 0,01 dan yuqori bo‘lmagan temir yo‘l sharti belgilangan; 0,02 boshqa turlarga tegishli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 145,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, quyidagi turlardan qaysilari uchun qiyalik balandligining chegarasi 0,01 etib belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "qo‘lda ko‘tarish va tashish",
+     "uch va to‘rt g‘ildirakli aravachada tekis yo‘lda tashish",
+     "ikki g‘ildirakli aravachada notekis yo‘lda va ko‘priklarda tashish",
+     "vagonetkalarda temir yo‘llarda tashish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "0,01 chegarasi qo‘lda ko‘tarishga, ikki g‘ildirakli aravachada notekis yo‘l va ko‘priklarga hamda vagonetkalardagi temir yo‘llarga qo‘yilgan. Uch va to‘rt g‘ildirakli aravachada tekis yo‘l uchun 0,02 belgilangan.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 177,
+   "type": "single",
+   "stem": "Nizomda nazarda tutilgan quyidagi taqiq va cheklovlardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ish vaqti faqat qo‘lda ko‘tarishdan iborat bo‘lgan o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimni aravachada yuk tashishga jalb etib bo‘lmaydi",
+     "ish vaqti faqat qo‘lda ko‘tarishdan iborat bo‘lgan o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimni vagonetkada yuk tashishga jalb etib bo‘lmaydi",
+     "o‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashishga ruxsat etilmaydi",
+     "o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan qizlarga vagonetkada yuk tashish taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-band aravacha va vagonetkaga jalb etmaslikni, 7-band esa o‘n olti yoshgacha bo‘lganlar uchun mutlaq taqiqni belgilaydi. To‘rtinchi band noto‘g‘ri: ilovaga ko‘ra qizlarga vagonetkada 224 kg gacha ruxsat etiladi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 4 va 7-bandlar hamda ilova",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 203,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan o‘g‘il bolalar uchun yukni qo‘lda ko‘tarish va tashish normasining chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "13 kg gacha",
+     "47 kg gacha",
+     "7 kg gacha",
+     "39 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ilova jadvalining birinchi qatoriga ko‘ra qo‘lda ko‘tarish va tashishda o‘g‘il bolalar uchun 13 kg gacha, qizlar uchun 7 kg gacha norma belgilangan.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 245,
+   "type": "matching",
+   "stem": "Ilovadagi ko‘tarish va tashish turini qizlar uchun belgilangan norma hamda shart bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qo‘lda — qizlar",
+     "Bir g‘ildirakli aravachada — qizlar",
+     "Ikki g‘ildirakli aravachada — qizlar",
+     "Uch va to‘rt g‘ildirakli aravachada — qizlar",
+     "Vagonetkalarda — qizlar"
+    ],
+    "right": [
+     "224 kg gacha, qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llarda",
+     "Ruxsat etilmaydi (o‘g‘il bolalar uchun 39 kg gacha)",
+     "Ruxsat etilmaydi (o‘g‘il bolalar uchun 47 kg gacha)",
+     "7 kg gacha, qiyalik balandligi 0,01 dan yuqori bo‘lmaganda",
+     "52 kg gacha, qiyalik balandligi 0,02 dan yuqori bo‘lmagan tekis yo‘lda"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     4,
+     0
+    ]
+   },
+   "explanation": "Qizlar uchun jadvalda faqat uchta norma ochiq: qo‘lda 7 kg gacha, uch va to‘rt g‘ildirakli aravachada 52 kg gacha va vagonetkalarda 224 kg gacha; bir va ikki g‘ildirakli aravachalar esa qizlarga umuman ruxsat etilmaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 278,
+   "type": "single",
+   "stem": "Nizomning umumiy qoidalariga ko‘ra quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "Nizom mulkchilik shaklidan qat'i nazar barcha korxonalar, tashkilotlar va muassasalarda qo‘llaniladi",
+     "Nizom ayrim fuqarolar ixtiyorida mehnat shartnomasi (kontrakt) bo‘yicha ishlayotgan xodimlarga ham tatbiq etiladi",
+     "Nizom faqat o‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga nisbatan qo‘llaniladi",
+     "Nizom talablari ta'lim tizimidagi uslubiy qo‘llanmalarni ishlab chiqishda e'tiborga olinishi lozim"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1-band qo‘llanish doirasini o‘n sakkiz yoshgacha bo‘lgan barcha xodimlar bilan belgilaydi, ya'ni uchinchi band noto‘g‘ri; 2-band esa uslubiy qo‘llanmalar va ishlab chiqarish amaliyotini ko‘rsatadi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 1 va 2-bandlar",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 302,
+   "type": "single",
+   "stem": "Nizom qaysi xodimlarning mehnatga oid munosabatlarida qo‘llanishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat korxonalarida ishlayotgan o‘n sakkiz yoshgacha bo‘lgan xodimlarning, xususiy korxonalar va ayrim fuqarolar ixtiyorida mehnat shartnomasi bo‘yicha ishlayotganlar bundan mustasno",
+     "Yoshidan qat'i nazar, mulkchilik shaklidan qat'i nazar barcha korxona va tashkilotlarda og‘ir jismoniy mehnat hamda yuk ko‘tarish ishlari bilan band bo‘lgan barcha xodimlarning",
+     "Faqat umumiy o‘rta va o‘rta maxsus ta'lim muassasalarida o‘qib, korxona va tashkilotlarda ishlab chiqarish amaliyotini o‘tayotgan o‘n sakkiz yoshgacha bo‘lgan o‘quvchilarning",
+     "Mulkchilik shaklidan qat'i nazar barcha korxona, tashkilot va muassasalarda, shuningdek ayrim fuqarolar ixtiyorida mehnat shartnomasi (kontrakt) bo‘yicha ishlayotgan o‘n sakkiz yoshgacha bo‘lgan xodimlarning"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-band qo‘llanish doirasini mulkchilik shaklidan qat'i nazar barcha korxonalar, tashkilotlar va muassasalar, shuningdek ayrim fuqarolar ixtiyorida mehnat shartnomasi (kontrakt) bo‘yicha ishlayotgan o‘n sakkiz yoshgacha bo‘lgan xodimlar bilan belgilaydi (Adliya vazirligida 2009 yil 12 mayda 1954-son bilan ro‘yxatdan o‘tkazilgan; joriy tahrir — 1954-1, 11.03.2023 y.).",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 1-band",
+   "difficulty": 1,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 359,
+   "type": "single",
+   "stem": "Nizomning ikkinchi bo‘limi bo‘yicha quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimlar uchun ish vaqtining uchdan bir qismi yuk bilan bog‘liq bo‘lsa, ilovadagi normalar qo‘llaniladi",
+     "o‘n olti yoshgacha bo‘lgan voyaga yetmaganlar aravacha va vagonetka yordamida yuk tashishlari mumkin",
+     "ish vaqti faqat qo‘lda ko‘tarishdan iborat bo‘lgan o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodim aravacha va vagonetkada yuk tashishga jalb etilmaydi",
+     "o‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetkada yuk tashishga ruxsat etilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-band ilovani qo‘llash asosini, 4-band jalb etmaslik qoidasini, 7-band esa mutlaq taqiqni belgilaydi. Ikkinchi band 7-bandga to‘g‘ridan to‘g‘ri zid.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 3, 4 va 7-bandlar",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 374,
+   "type": "single",
+   "stem": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashish qanday tartibga solingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qiyalik balandligi 0,01 dan yuqori bo‘lmaganda ruxsat etiladi",
+     "Ish vaqtining uchdan bir qismidan oshmasa ruxsat etiladi",
+     "Faqat o‘g‘il bolalarga ruxsat etiladi",
+     "Ruxsat etilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "7-band mutlaq taqiq o‘rnatadi: o‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashishga ruxsat etilmaydi, yukning og‘irligi bunda ahamiyatga ega emas.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 7-band",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 414,
+   "type": "single",
+   "stem": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashish bilan bog‘liq ishlardan iborat bo‘lganda, yuk normasining chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6,5 kg dan og‘ir bo‘lmasligi lozim",
+     "4,1 kg dan og‘ir bo‘lmasligi lozim",
+     "3,5 kg dan og‘ir bo‘lmasligi lozim",
+     "2 kg dan og‘ir bo‘lmasligi lozim"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-band bu holat uchun 4,1 kg lik chegarani belgilaydi; 2 kg va 6,5 kg o‘n olti yoshgacha bo‘lganlarga, ya'ni 6 va 5-bandlarga tegishli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 4-band",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 440,
+   "type": "matching",
+   "stem": "Yosh va ish rejimini unga mos keladigan yuk normasi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha, ish vaqti faqat qo‘lda ko‘tarishdan iborat",
+     "O‘n olti yoshgacha, ish vaqtining uchdan bir qismi qo‘lda — o‘g‘il bolalar",
+     "O‘n olti yoshgacha, ish vaqtining uchdan bir qismi qo‘lda — qiz bolalar",
+     "O‘n olti yoshgacha, ish vaqti faqat qo‘lda ko‘tarishdan iborat",
+     "O‘n olti yoshgacha, aravacha va vagonetkada yuk tashish"
+    ],
+    "right": [
+     "3,5 kg dan og‘ir bo‘lmasligi lozim (5-band)",
+     "4,1 kg dan og‘ir bo‘lmasligi lozim (4-band)",
+     "6,5 kg dan og‘ir bo‘lmasligi lozim (5-band)",
+     "2 kg dan og‘ir bo‘lmasligi lozim (6-band)",
+     "Ruxsat etilmaydi (7-band)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3,
+     4
+    ]
+   },
+   "explanation": "Nizom matnidagi to‘rtta raqamli norma 4, 5 va 6-bandlarda, mutlaq taqiq esa 7-bandda joylashgan. Yosh guruhini va «uchdan bir qism — faqat» farqini adashtirmaslik kerak.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 453,
+   "type": "single",
+   "stem": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganlarning ish vaqtining uchdan bir qismi yuklarni qo‘lda ko‘tarish va tashish bilan bog‘liq bo‘lganda quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "o‘g‘il bolalar uchun norma 13 kg dan og‘ir bo‘lmasligi lozim",
+     "o‘g‘il bolalar uchun norma 6,5 kg dan og‘ir bo‘lmasligi lozim",
+     "qiz bolalar uchun norma 3,5 kg dan og‘ir bo‘lmasligi lozim",
+     "bu norma yukni qo‘lda ko‘tarish va tashishga nisbatan belgilangan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-band o‘g‘il bolalar uchun 6,5 kg, qiz bolalar uchun 3,5 kg normasini aynan qo‘lda ko‘tarish va tashishga nisbatan belgilaydi; 13 kg esa ilovadagi katta yosh guruhining normasi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 5-band",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 572,
+   "type": "single",
+   "stem": "Nizom ilovasidagi normalar qaysi holatda qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimlarning ish vaqtining uchdan bir qismi yuk ko‘tarish va tashish bilan bog‘liq ishlardan iborat bo‘lganda",
+     "Xodimning yoshi va jinsidan qat'i nazar, korxonada amalga oshiriladigan har qanday yuk ko‘tarish va tashish ishlarida, ish vaqtining davomiyligidan qat'i nazar",
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimlarning ish vaqti to‘liq faqat qo‘lda yuk ko‘tarish bilan bog‘liq bo‘lganda, aravachada tashish bundan mustasno",
+     "O‘n olti yoshgacha bo‘lgan voyaga yetmaganlarning ish vaqtining uchdan bir qismi yuk ko‘tarish va tashish bilan bog‘liq ishlardan iborat bo‘lganda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-band ilovani qo‘llash uchun ikkita shartni birga talab qiladi: xodim o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lishi va ish vaqtining uchdan bir qismi yuk ko‘tarish va tashish bilan bog‘liq bo‘lishi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 3-band",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 585,
+   "type": "single",
+   "stem": "Aravachalarda yuk tashish normalari bo‘yicha quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "bir g‘ildirakli aravachada o‘g‘il bolalar uchun — 39 kg gacha",
+     "ikki g‘ildirakli aravachada qizlar uchun — 47 kg gacha",
+     "uch va to‘rt g‘ildirakli aravachada o‘g‘il bolalar uchun — 67 kg gacha",
+     "uch va to‘rt g‘ildirakli aravachada qizlar uchun — 52 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Ikki g‘ildirakli aravachada qizlarga umuman ruxsat etilmaydi, 47 kg gacha norma faqat o‘g‘il bolalarga tegishli; qolgan uchta ko‘rsatkich jadvalga mos.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 839,
+   "type": "case",
+   "stem": "O‘n besh yoshli xodimning ish vaqti to‘liq yuklarni qo‘lda ko‘tarish va tashishdan iborat. Uning uchun yuk normasining chegarasi qancha?",
+   "context": "Yosh va ish rejimi bo‘yicha to‘rtta holat:<br/>1) 16–18 yosh, ish vaqtining uchdan bir qismi yuk bilan bog‘liq — ilovadagi normalar (3-band)<br/>2) 16–18 yosh, ish vaqti faqat qo‘lda ko‘tarishdan iborat — 4,1 kg (4-band)<br/>3) 16 yoshgacha, ish vaqtining uchdan bir qismi qo‘lda — o‘g‘il bolalar 6,5 kg, qizlar 3,5 kg (5-band)<br/>4) 16 yoshgacha, ish vaqti faqat qo‘lda ko‘tarishdan iborat — 2 kg (6-band)",
+   "payload": {
+    "options": [
+     "2 kg",
+     "6,5 kg",
+     "4,1 kg",
+     "3,5 kg"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-band o‘n olti yoshgacha bo‘lgan voyaga yetmaganning ish vaqti faqat qo‘lda ko‘tarish va tashishdan iborat bo‘lganda normani 2 kg dan og‘ir bo‘lmasligi deb belgilaydi; 6,5 va 3,5 kg esa 5-bandga, ya'ni ish vaqtining uchdan bir qismi holatiga tegishli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 6-band",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 941,
+   "type": "case",
+   "stem": "O‘n yetti yoshli qizni ish vaqtining uchdan bir qismida bir g‘ildirakli aravachada 30 kg yuk tashishga jalb etish mumkinmi?",
+   "context": "Ilova jadvali — 16–18 yosh, ish vaqtining uchdan bir qismi:<br/>Qo‘lda — o‘g‘il bolalar 13 kg gacha, qizlar 7 kg gacha<br/>Bir g‘ildirakli aravachada — o‘g‘il bolalar 39 kg gacha, qizlarga ruxsat etilmaydi<br/>Ikki g‘ildirakli aravachada — o‘g‘il bolalar 47 kg gacha, qizlarga ruxsat etilmaydi<br/>Uch va to‘rt g‘ildirakli aravachada — o‘g‘il bolalar 67 kg gacha, qizlar 52 kg gacha<br/>Vagonetkalarda — o‘g‘il bolalar 405 kg gacha, qizlar 224 kg gacha",
+   "payload": {
+    "options": [
+     "Ha, agar yukning og‘irligi aravacha bilan birga 13 kg dan oshmasa",
+     "Ha, agar qiyalik balandligi 0,01 dan oshmasa va yo‘l tekis bo‘lsa",
+     "Ha, chunki 30 kg jadvaldagi 39 kg lik ruxsat etilgan normadan kam",
+     "Yo‘q, bir g‘ildirakli aravachada tashish qizlarga umuman ruxsat etilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Jadvalda bir g‘ildirakli aravacha qatorining qizlar ustunida «qizlarga ruxsat etilmaydi» deb yozilgan, shu sababli yukning og‘irligi ham, qiyalik ham ahamiyatga ega emas; 39 kg gacha norma faqat o‘g‘il bolalarga tegishli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 983,
+   "type": "single",
+   "stem": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashish bilan bog‘liq ishlardan iborat bo‘lganda, yuk normasining chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 kg dan og‘ir bo‘lmasligi lozim",
+     "3,5 kg dan og‘ir bo‘lmasligi lozim",
+     "6,5 kg dan og‘ir bo‘lmasligi lozim",
+     "4,1 kg dan og‘ir bo‘lmasligi lozim"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-band Nizomdagi eng kichik normani — 2 kg ni belgilaydi va bu yerda o‘g‘il bolalar hamda qizlar uchun farq nazarda tutilmagan.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 6-band",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 997,
+   "type": "single",
+   "stem": "Ilovaga muvofiq o‘g‘il bolalar uchun belgilangan quyidagi norma chegaralaridan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "qo‘lda — 7 kg gacha",
+     "ikki g‘ildirakli aravachada — 47 kg gacha",
+     "uch va to‘rt g‘ildirakli aravachada — 67 kg gacha",
+     "vagonetkalarda — 405 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "O‘g‘il bolalar uchun qo‘lda ko‘tarish normasi 13 kg gacha, 7 kg gacha esa qizlarga tegishli. Qolgan uchta ko‘rsatkich — 47, 67 va 405 kg — jadvalga to‘liq mos keladi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1006,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, vagonetkalarda yuk tashishga qanday shartda ruxsat etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qiyalik balandligi 0,02 dan yuqori bo‘lmagan tekis yo‘lda",
+     "Qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llarda",
+     "Qiyalik balandligi 0,02 dan yuqori bo‘lmagan taxtali yo‘lakda",
+     "Qiyalik balandligi 0,01 dan yuqori bo‘lmagan notekis yo‘lda va ko‘priklarda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ilovada vagonetkalar uchun harakatlanish sharti — qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llar; qolgan variantlar boshqa aravacha turlariga tegishli shartlardir.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1318,
+   "type": "matching",
+   "stem": "Ilovadagi ko‘tarish va tashish turini o‘g‘il bolalar uchun belgilangan norma chegarasi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qo‘lda",
+     "Bir g‘ildirakli aravachada",
+     "Ikki g‘ildirakli aravachada",
+     "Uch va to‘rt g‘ildirakli aravachada",
+     "Vagonetkalarda"
+    ],
+    "right": [
+     "47 kg gacha",
+     "39 kg gacha",
+     "405 kg gacha",
+     "67 kg gacha",
+     "13 kg gacha"
+    ]
+   },
+   "answer": {
+    "map": [
+     4,
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "Ilova jadvalining o‘g‘il bolalar ustuni to‘liq shu beshta ko‘rsatkichdan iborat: 13, 39, 47, 67 va 405 kg gacha.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1366,
+   "type": "single",
+   "stem": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashish bilan bog‘liq bo‘lganda quyidagilardan qaysilari amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "yuk normasining chegarasi 4,1 kg dan og‘ir bo‘lmasligi lozim",
+     "ular aravacha yordamida yuk tashishga jalb etilmasligi lozim",
+     "ular vagonetka yordamida yuk tashishga jalb etilmasligi lozim",
+     "ular uchun ilovadagi 13 kg lik norma qo‘llaniladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "4-bandda uchta qoida birga berilgan: 4,1 kg lik chegara hamda aravacha va vagonetkaga jalb etmaslik. Ilovadagi 13 kg lik norma esa 3-bandga ko‘ra ish vaqtining uchdan bir qismi yuk bilan bog‘liq bo‘lgan holatga tegishli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 4-band",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1456,
+   "type": "case",
+   "stem": "Ikki g‘ildirakli aravachada ko‘prik ustidan yuk tashishda qiyalik balandligining chegarasi qanday?",
+   "context": "Qiyalik shartlari (ilova):<br/>Qo‘lda — 0,01 dan yuqori bo‘lmaganda<br/>Bir g‘ildirakli aravachada — 0,02 dan yuqori bo‘lmagan faqat taxtali yo‘lakda<br/>Ikki g‘ildirakli aravachada — tekis yo‘lda 0,02, notekis yo‘lda va ko‘priklarda 0,01<br/>Uch va to‘rt g‘ildirakli aravachada — tekis yo‘lda 0,02<br/>Vagonetkalarda — temir yo‘llarda 0,01",
+   "payload": {
+    "options": [
+     "0,05 dan yuqori bo‘lmasligi kerak",
+     "Ko‘priklarda yuk tashishga umuman ruxsat etilmaydi",
+     "0,01 dan yuqori bo‘lmasligi kerak",
+     "0,02 dan yuqori bo‘lmasligi kerak"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Ikki g‘ildirakli aravacha uchun jadvalda ikkita alohida shart berilgan: tekis yo‘lda 0,02, notekis yo‘lda va ko‘priklarda esa 0,01 dan yuqori bo‘lmagan qiyalik.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1583,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, ikki g‘ildirakli aravachada yuk tashish qizlar uchun qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 kg gacha (qizlar uchun)",
+     "47 kg gacha (qizlar uchun)",
+     "Qizlarga ruxsat etilmaydi",
+     "52 kg gacha (qizlar uchun)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Ilovada ikki g‘ildirakli aravacha qatorining qizlar ustunida «qizlarga ruxsat etilmaydi» deb ko‘rsatilgan; 47 kg gacha norma faqat o‘g‘il bolalarga taalluqli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1749,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, bir g‘ildirakli aravachada yuk tashishda o‘g‘il bolalar uchun norma chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "39 kg gacha",
+     "47 kg gacha",
+     "13 kg gacha",
+     "24 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Bir g‘ildirakli aravachada o‘g‘il bolalar uchun 39 kg gacha norma belgilangan; 47 kg gacha esa ikki g‘ildirakli aravachaga tegishli.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1792,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, bir g‘ildirakli aravachada yuk tashishga qanday shartda ruxsat etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qiyalik balandligi 0,02 dan yuqori bo‘lmagan tekis yo‘lda",
+     "Qiyalik balandligi 0,01 dan yuqori bo‘lmagan notekis yo‘lda va ko‘priklarda",
+     "Qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llarda",
+     "Qiyalik balandligi 0,02 dan yuqori bo‘lmagan faqat taxtali yo‘lakda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Ilovada bir g‘ildirakli aravacha uchun yagona shart belgilangan: qiyalik balandligi 0,02 dan yuqori bo‘lmagan faqat taxtali yo‘lakda harakatlanish.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2391,
+   "type": "single",
+   "stem": "Nizomning yakuniy qoidasi va rasmiy rekvizitlariga oid quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "Nizom O‘zbekiston kasaba uyushmalari Federatsiyasi Kengashi bilan kelishilgan",
+     "Nizom O‘zbekiston Respublikasi Savdo-sanoat palatasi bilan kelishilgan",
+     "Nizom uchta bo‘limdan va ilovadan iborat",
+     "Nizom faqat Sog‘liqni saqlash vazirligining qarori bilan tasdiqlangan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Yakuniy qoida kasaba uyushmalari Federatsiyasi Kengashi va Savdo-sanoat palatasi bilan kelishuvni tasdiqlaydi; Nizom esa Mehnat va aholini ijtimoiy muhofaza qilish vazirligining 17/QQ-son hamda Sog‘liqni saqlash vazirligining 8-son qarori bilan birgalikda tasdiqlangan (2009 yil 21 aprel).",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, III bo‘lim — yakuniy qoida",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2409,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, qiyalik balandligi 0,02 dan yuqori bo‘lmagan taqdirda quyidagi qaysi harakatlanishlarga ruxsat etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "bir g‘ildirakli aravachada faqat taxtali yo‘lakda",
+     "ikki g‘ildirakli aravachada tekis yo‘lda",
+     "vagonetkalarda temir yo‘llarda",
+     "uch va to‘rt g‘ildirakli aravachada tekis yo‘lda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "0,02 chegarasi bir g‘ildirakli aravachadagi taxtali yo‘lakka hamda ikki, uch va to‘rt g‘ildirakli aravachadagi tekis yo‘lga tegishli. Vagonetkalar uchun esa 0,01 dan yuqori bo‘lmagan temir yo‘l talab etiladi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2532,
+   "type": "fill_blank",
+   "stem": "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimlarning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashish bilan bog‘liq bo‘lgan ishlardan iborat bo‘lganda, ular uchun yuk ko‘tarish va tashish normasining chegarasi ___ dan og‘ir bo‘lmasligi lozim.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3,5 kg",
+     "4,1 kg",
+     "6,5 kg",
+     "2 kg"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-bandda aynan 4,1 kg ko‘rsatilgan; shu bandning o‘zi bunday xodimlarni aravacha va vagonetkada yuk tashishga jalb etishni ham taqiqlaydi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 4-band",
+   "difficulty": 1,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2546,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, vagonetkalarda yuk tashishda qizlar uchun norma chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "224 kg gacha",
+     "52 kg gacha",
+     "Qizlarga umuman ruxsat etilmaydi",
+     "405 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ilova jadvalining oxirgi qatori: vagonetkalarda o‘g‘il bolalar uchun 405 kg gacha, qizlar uchun 224 kg gacha. 52 kg esa uch va to‘rt g‘ildirakli aravachadagi qizlar normasi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2586,
+   "type": "fill_blank",
+   "stem": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganlar ish vaqtining uchdan bir qismi yuklarni qo‘lda ko‘tarish va tashish bilan bog‘liq bo‘lganda, o‘g‘il bolalar uchun norma chegarasi ___ dan og‘ir bo‘lmasligi lozim.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 kg",
+     "4,1 kg",
+     "6,5 kg",
+     "3,5 kg"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5-band o‘g‘il bolalar uchun 6,5 kg, qiz bolalar uchun esa 3,5 kg normasini belgilaydi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 5-band",
+   "difficulty": 1,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2601,
+   "type": "single",
+   "stem": "Ilovaga berilgan izohga ko‘ra, ruxsat etilgan qiyalikning balandligi deganda nima tushuniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qiyalikning eng yuqori balandligini yo‘lning uzunligiga nisbati",
+     "Yo‘lning uzunligini qiyalikning eng yuqori balandligiga nisbati",
+     "Yuk ko‘tariladigan joyning yer sathidan balandligi",
+     "Qiyalikning eng yuqori nuqtasi bilan eng past nuqtasi orasidagi masofa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ilovaning 2-izohi qiyalik balandligini qiyalikning eng yuqori balandligini yo‘lning uzunligiga nisbati sifatida ta'riflaydi; masalan, 3 metr balandlik va 200 metr uzunlikda ko‘rsatkich 0,015 ni tashkil etadi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVAga 2-izoh",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2634,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan qizlar uchun quyidagi turlardan qaysilarida norma belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "bir g‘ildirakli aravachada tashish — 39 kg gacha",
+     "qo‘lda ko‘tarish va tashish — 7 kg gacha",
+     "uch va to‘rt g‘ildirakli aravachada tashish — 52 kg gacha",
+     "vagonetkalarda tashish — 224 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qizlar uchun jadvalda uchta norma bor: qo‘lda 7 kg gacha, uch va to‘rt g‘ildirakli aravachada 52 kg gacha, vagonetkalarda 224 kg gacha. Bir g‘ildirakli aravachadagi 39 kg esa faqat o‘g‘il bolalarga tegishli, qizlarga bu tur ruxsat etilmaydi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2737,
+   "type": "fill_blank",
+   "stem": "Ilovaga muvofiq, vagonetkalarda yuk tashishda o‘g‘il bolalar uchun norma chegarasi ___ ni tashkil etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "47 kg gacha",
+     "67 kg gacha",
+     "405 kg gacha",
+     "224 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Jadvalning oxirgi qatorida vagonetkalar uchun o‘g‘il bolalarga 405 kg gacha, qizlarga 224 kg gacha norma berilgan — bular Nizomdagi eng yuqori ko‘rsatkichlar.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2818,
+   "type": "single",
+   "stem": "Ilovaga berilgan izohlarga va uning qo‘llanilishiga oid quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "barcha yuk normalari yukning og‘irligi bilan birgalikda ko‘tariladigan moslamalarni ham o‘z ichiga oladi",
+     "ruxsat etilgan qiyalikning balandligi — qiyalikning eng yuqori balandligini yo‘lning uzunligiga nisbati",
+     "ilovadagi normalar o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan xodimlarga taalluqli",
+     "moslamalarning og‘irligi umumiy norma hisobiga kiritilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1-izoh moslamalar og‘irligini normaga qo‘shishni talab qiladi, shu sababli to‘rtinchi band unga zid. 2-izoh qiyalik balandligining hisoblanishini, 3-band esa ilovaning qo‘llanish doirasini to‘g‘ri aks ettiradi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA va unga izohlar",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2826,
+   "type": "single",
+   "stem": "Ilovaga muvofiq, uch va to‘rt g‘ildirakli aravachada yuk tashishda qizlar uchun norma chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qizlarga ruxsat etilmaydi",
+     "52 kg gacha",
+     "67 kg gacha",
+     "224 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Uch va to‘rt g‘ildirakli aravachada o‘g‘il bolalar uchun 67 kg gacha, qizlar uchun 52 kg gacha norma belgilangan — bu qizlarga aravachada ruxsat etilgan yagona aravacha turi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 3,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2934,
+   "type": "single",
+   "stem": "Nizom talablari qayerda e'tiborga olinishi lozim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ish beruvchilarning ichki mehnat tartibi qoidalarini va lavozim yo‘riqnomalarini tasdiqlashda",
+     "Faqat jamoa shartnomalari va kelishuvlarini tuzishda hamda ularga o‘zgartishlar kiritishda",
+     "Ta'lim tizimidagi uslubiy qo‘llanmalarni ishlab chiqishda va ishlab chiqarish amaliyotida",
+     "Faqat davlat mehnat inspeksiyasining rejali va rejadan tashqari tekshiruvlarini o‘tkazishda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-band ikkita manzilni aniq ko‘rsatadi: ta'lim tizimidagi uslubiy qo‘llanmalarni ishlab chiqish va ishlab chiqarish amaliyoti.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 2-band",
+   "difficulty": 1,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2947,
+   "type": "fill_blank",
+   "stem": "Ilovaga muvofiq, yukni qo‘lda ko‘tarish va tashishda qizlar uchun norma chegarasi ___ ni tashkil etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "52 kg gacha",
+     "3,5 kg gacha",
+     "7 kg gacha",
+     "13 kg gacha"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Jadvalning birinchi qatori: qo‘lda ko‘tarish va tashishda qizlar uchun 7 kg gacha, o‘g‘il bolalar uchun 13 kg gacha. 3,5 kg esa 5-banddagi o‘n olti yoshgacha bo‘lgan qizlar normasi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2997,
+   "type": "single",
+   "stem": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganlar uchun belgilangan quyidagi normalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ish vaqtining uchdan bir qismi qo‘lda ko‘tarish bilan bog‘liq bo‘lganda o‘g‘il bolalar uchun — 6,5 kg",
+     "ish vaqtining uchdan bir qismi qo‘lda ko‘tarish bilan bog‘liq bo‘lganda qiz bolalar uchun — 3,5 kg",
+     "ish vaqtining uchdan bir qismi qo‘lda ko‘tarish bilan bog‘liq bo‘lganda qiz bolalar uchun — 7 kg",
+     "ish vaqti faqat qo‘lda ko‘tarish va tashishdan iborat bo‘lganda — 2 kg"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5-band 6,5 kg va 3,5 kg ni, 6-band esa 2 kg ni belgilaydi. 7 kg — bu ilovadagi o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan qizlarning qo‘lda ko‘tarish normasi.",
+   "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 5 va 6-bandlar",
+   "difficulty": 2,
+   "document_id": 52,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 4,
+   "type": "single",
+   "stem": "Sudyalar qanday faoliyat bilan shug‘ullanishi mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat xizmati; siyosiy partiya a’zoligi va har qanday haq to‘lanadigan faoliyatga esa ruxsat etiladi",
+     "Faqat tadbirkorlik; siyosiy partiya a’zoligi, ilmiy, ijodiy va pedagogik faoliyat esa cheklanmaydi",
+     "Siyosiy partiya a’zoligi, siyosiy harakatlar hamda ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan faoliyat",
+     "Har qanday faoliyat, shu jumladan ilmiy, ijodiy va pedagogik faoliyat ham, sudyalik lavozimidan tashqari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "136-modda cheklovlarni aniq belgilaydi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 32-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 18,
+   "type": "single",
+   "stem": "BMT Kotibiyatiga kim boshchilik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh Assambleya raisi",
+     "Xalqaro sud raisi",
+     "Bosh kotib",
+     "Xavfsizlik Kengashi raisi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "30-dars.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 30-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  }
+ ]
+}

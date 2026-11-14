@@ -1,0 +1,1365 @@
+{
+ "batch": 15,
+ "items": [
+  {
+   "id": 2710,
+   "action": "rewrite",
+   "reason": "Qonun matnida daryolar nomi ko‘rsatilmagan (faqat «daryolar»), javob qonunga tayanmagan; manba qavsi yo‘q. 3-moddadagi rang tavsifi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat gerbining rangli ko‘rinishida Humo qushi va daryolar qaysi rangda tasvirlanadi?",
+    "payload": {
+     "options": [
+      "oltin rangida",
+      "havo rangida",
+      "kumush rangida",
+      "yashil rangda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «Humo qushi va daryolar — kumush rangida; quyosh, boshoqlar, paxta chanoqlari va “O‘zbekiston” yozuvi — oltin rangida». Demak, to‘g‘ri javob — kumush rang. Oltin rang quyosh, boshoqlar va yozuvga tegishli; havo rangda sakkizburchak tasvirlanadi; yashil rangda g‘o‘za shoxlari, barglar, tog‘lar va vodiy beriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/17260 3-modda: «Humo qushi va daryolar — kumush rangida; ... sakkizburchak — oltin zarhal bilan hoshiyalangan holda havo rangda»"
+  },
+  {
+   "id": 2954,
+   "action": "rewrite",
+   "reason": "«Lentada mamlakat nomi bosh harflar bilan» va «lenta bandlarni bog‘laydi» qonunda aniq yozilmagan; manba yo‘q. 3-modda matni bo‘yicha raqamlangan fikrlar qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat gerbining tasviriga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Gerbning pastki qismida chambar lentasining bantida “O‘zbekiston” deb yozilgan.",
+      "2) Lenta Davlat bayrog‘ining ranglarini aks ettiruvchi uch xil rangda tasvirlanadi.",
+      "3) Gerbning yuqori qismidagi sakkizburchak ichida yarim oy va yulduz tasvirlangan.",
+      "4) Chambarning so‘l tomoni g‘o‘za shoxlaridan, o‘ng tomoni bug‘doy boshoqlaridan iborat.",
+      "5) Yarim oy va yulduzlar oltin rangida tasvirlanadi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: chambarning «so‘l tomoni bug‘doy boshoqlaridan, o‘ng tomoni esa chanoqlari ochilgan g‘o‘za shoxlaridan iborat»; «sakkizburchak ... ichki qismida yarim oy va yulduz»; lenta bantida «“O‘zbekiston” deb yozib qo‘yilgan»; lenta bayroq ranglarini aks ettiruvchi uch xil rangda. Demak, 1, 2, 3 to‘g‘ri. 4-fikr xato — tomonlar almashtirilgan. 5-fikr xato — yarim oy va yulduzlar oq rangda tasvirlanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/17260 3-modda: «yarim oy va yulduzlar — oq rangida tasvirlangan»"
+  },
+  {
+   "id": 2983,
+   "action": "rewrite",
+   "reason": "Juda oddiy, manba moddasi yo‘q, «Faqat Prezident farmonida», «Nizomda» kabi absurd variantlar. 5¹-modda (gerb elementlarini reklama va rekvizitlarda taqiqlash) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) “Baraka” MChJ direktori Aziz kompaniya mahsulotlarining reklama bannerida va firma blankasining rekvizitlarida Davlat gerbidagi Humo qushi va sakkizburchak tasvirlaridan foydalanishni buyurdi. Ushbu qaror qonunga ko‘ra qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Yo‘l qo‘yiladi, agar tasvirlar oq-qora ko‘rinishda bo‘lsa",
+      "Yo‘l qo‘yiladi, agar ichki ishlar organi rozilik bersa",
+      "Yo‘l qo‘yilmaydi, nodavlat tashkilot uchun bu taqiqlangan",
+      "Yo‘l qo‘yiladi, agar tovar O‘zbekistonda ishlab chiqarilsa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5¹-modda: «Davlat gerbining elementlarini nodavlat tashkilotlari hujjatlarining rekvizitlari yoki reklama materiallariga kiritilishiga yo‘l qo‘yilmaydi»; tijorat maqsadida gerb tasviri tushirilgan belgilardan foydalanish ham mumkin emas. MChJ — nodavlat tashkilot, shuning uchun qaror qonunga zid. Oq-qora tasvir hech qanday istisno bermaydi; ichki ishlar organlari faqat qonun ijrosini nazorat qiladi (7-modda), ruxsat bermaydi; tovarning O‘zbekistonda ishlab chiqarilgani ham taqiqni bekor qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 5¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/17260 5¹-modda: «Davlat gerbining elementlarini nodavlat tashkilotlari hujjatlarining rekvizitlari yoki reklama materiallariga kiritilishiga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 147,
+   "action": "rewrite",
+   "reason": "Madhiya tuzilishi (kuplet/naqarot) qonun moddasida emas, ilovada; 900-savol bilan takror. 5-modda (ijro shakllari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Davlat madhiyasini ijro etish shakllariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Madhiya orkestr, xor, ham orkestr, ham xor tomonidan yoki o‘zga vokal va cholg‘u asboblari bilan ijro etilishi mumkin.",
+      "2) Madhiyani ijro etishda ovoz yozib olish vositalaridan foydalanish taqiqlanadi.",
+      "3) Madhiya vokal-cholg‘u asboblari bilan ijro etilganda to‘liq ijro etiladi.",
+      "4) Faqat cholg‘u asboblarida ijro etilganda ashulaning boshlanishi va naqarot bir martadan aytilib, madhiya qisman ijro etilishiga yo‘l qo‘yiladi.",
+      "5) Vokal ijrosida ham madhiyani faqat naqarot bilan qisman ijro etishga yo‘l qo‘yiladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: madhiya «orkestr, xor, ham orkestr ham xor tomonidan yoki o‘zga vokal va cholg‘u asboblari bilan ijro etilishi mumkin. Bunda ovoz yozib olish vositalaridan foydalanilishi mumkin»; vokal va vokal-cholg‘u ijrosida «to‘liq ijro etiladi», faqat cholg‘u ijrosida esa qisman — «ashulaning boshlanishi va naqarot bir martadan aytiladi». Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato — yozib olish vositalaridan foydalanishga ruxsat bor. 5-fikr xato — qisman ijro faqat cholg‘u ijrosida mumkin.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 5-modda: «Bunda ovoz yozib olish vositalaridan foydalanilishi mumkin»"
+  },
+  {
+   "id": 503,
+   "action": "rewrite",
+   "reason": "Sana xatosi haqidagi savol 710, 1162, 1202 bilan takror. 13-modda (hurmat qilish majburiyati boshqa shaxslarga ham tegishli) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Germaniya fuqarosi Markus Toshkentda bo‘lib o‘tgan tantanali tadbirda Davlat madhiyasi ijro etilayotganda uni masxara qilib, videoga oldi. Tanbeh berilganda u: «Men O‘zbekiston fuqarosi emasman, bu qonun menga taalluqli emas», dedi. Markusning e’tirozi qonunga ko‘ra qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Asosli — madhiyani hurmat qilish majburiyati faqat O‘zbekiston fuqarolariga yuklatilgan",
+      "Asossiz — madhiyani hurmat qilish majburiyati O‘zbekistonda turgan boshqa shaxslarga ham tegishli",
+      "Asosli — chet el fuqarosi faqat o‘z davlati qonunchiligi bo‘yicha javob beradi",
+      "Asossiz — lekin unga nisbatan faqat diplomatik choralar ko‘rilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: «O‘zbekiston Respublikasining fuqarolari, shuningdek O‘zbekistonda turgan boshqa shaxslar ... Davlat madhiyasini hurmat qilishi shart»; qonunchilikni buzganlikda aybdor shaxslar belgilangan tartibda javobgar bo‘ladi. Demak, Markusning e’tirozi asossiz. Majburiyat faqat fuqarolarga yuklatilgan, chet el fuqarosi faqat o‘z qonuni bo‘yicha javob beradi degan variantlar 13-modda matniga zid; «faqat diplomatik choralar» qonunda nazarda tutilmagan — u umumiy tartibda javob beradi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 13-modda: «...фуқаролари, шунингдек Ўзбекистонда турган бошқа шахслар ... Давлат мадҳиясини ҳурмат қилиши шарт»"
+  },
+  {
+   "id": 584,
+   "action": "rewrite",
+   "reason": "Kazusda faqat «tik turish» so‘ralgan, qonundagi to‘liq talab (qo‘l holati, maxsus kiyimdagilar) ko‘rsatilmagan; manba yo‘q. 7-moddaning birinchi qismi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Toshkentdagi stadionda O‘zbekiston chempionati o‘yini oldidan Davlat madhiyasi ijro etildi. Tribunada talaba Malika va harbiy formadagi leytenant Sardor bor edi. Qonunchilikda boshqacha qoida belgilanmagan bo‘lsa, ular madhiyani qanday tinglashi kerak?",
+    "payload": {
+     "options": [
+      "Malika — tik turib, chap qo‘l kaftini ko‘kragining o‘ng tomoniga qo‘yadi; Sardor — qo‘lini bosh kiyimiga qo‘yadi",
+      "Malika — tik turib, o‘ng qo‘l kaftini ko‘kragining chap tomoniga qo‘yadi; Sardor — ham xuddi shunday qiladi",
+      "Malika — tik turib, qo‘llarini tushirgan holda tinglaydi; Sardor — qo‘lini bosh kiyimiga qo‘yadi",
+      "Malika — tik turib, o‘ng qo‘l kaftini ko‘kragining chap tomoniga qo‘yadi; Sardor — qo‘lini bosh kiyimiga qo‘yadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-moddaning birinchi qismi: hozir bo‘lganlar madhiyani «tik turib va o‘ng qo‘l kaftini ko‘krakning chap tomoniga qo‘yib, harbiy yoki davlatning boshqa xizmatidagi maxsus kiyimdagi shaxslar esa qo‘lini bosh kiyimiga qo‘yib tinglaydi». Demak, Malika o‘ng qo‘l kaftini ko‘kragining chap tomoniga qo‘yadi, Sardor esa qo‘lini bosh kiyimiga qo‘yadi. Chap qo‘lni o‘ng tomonga qo‘yish — qo‘l va tomon almashtirilgan; harbiy formadagi shaxs uchun alohida qoida bor; qo‘llarni tushirib turish qonun talabiga mos emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 7-modda: «ҳозир бўлган кишилар мадҳияни тик туриб ва ўнг қўл кафтини кўкракнинг чап томонига қўйиб, ҳарбий ёки давлатнинг бошқа хизматидаги махсус кийимдаги шахслар эса қўлини бош кийимига қўйиб тинглайди»"
+  },
+  {
+   "id": 710,
+   "action": "rewrite",
+   "reason": "Qabul yili 1162, 1202 bilan takror; manba yo‘q. 7-moddaning ikkinchi qismi (bayroq ko‘tarilganda yuzlanish) bo‘yicha fill_blank sifatida qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Agar Davlat madhiyasining ijro etilishi Davlat bayrog‘ining ko‘tarilishi bilan birgalikda amalga oshirilsa, hozir bo‘lgan kishilar unga ___ buriladi.",
+    "payload": {
+     "options": [
+      "yuzi bilan",
+      "o‘ng yoni bilan",
+      "chap yoni bilan",
+      "yarim burilib"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-moddaning ikkinchi qismi: «Agar ... Davlat madhiyasining ijro etilishi ... Davlat bayrog‘ining ko‘tarilishi bilan birgalikda amalga oshirilsa, hozir bo‘lgan kishilar unga yuzi bilan buriladi». Demak, to‘g‘ri javob — «yuzi bilan». O‘ng yoki chap yon bilan burilish, yarim burilish qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 7-modda ikkinchi qismi: «ҳозир бўлган кишилар унга юзи билан бурилади»"
+  },
+  {
+   "id": 734,
+   "action": "rewrite",
+   "reason": "Musiqa muallifi savoli 2520, 2801, 2814 bilan takror va qonun moddasida yo‘q. 12-modda (ijroni ta’minlash) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Davlat madhiyasi to‘g‘risidagi Qonun ijrosini ta’minlash tegishli davlat organlari va boshqa tashkilotlar ___ zimmasiga yuklatiladi.",
+    "payload": {
+     "options": [
+      "kadrlar bo‘limlari",
+      "yuridik xizmatlari",
+      "rahbarlari",
+      "kasaba uyushmalari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "12-moddaning birinchi qismi: «Ushbu Qonunning ijrosini ta’minlash tegishli davlat organlari va boshqa tashkilotlar rahbarlari zimmasiga yuklatiladi». Demak, to‘g‘ri javob — rahbarlari. Kadrlar bo‘limi, yuridik xizmat yoki kasaba uyushmasiga bu vazifa qonunda yuklatilmagan; ijro ustidan nazoratni esa ichki ishlar organlari amalga oshiradi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 12-modda: «Ушбу Қонуннинг ижросини таъминлаш тегишли давлат органлари ва бошқа ташкилотлар раҳбарлари зиммасига юклатилади»"
+  },
+  {
+   "id": 870,
+   "action": "rewrite",
+   "reason": "«Davlat ramzlari qonunlarini kim qabul qilgan» 1326, 2264 bilan takror. 13-moddaning ikkinchi qismi bilan bog‘liq Jinoyat kodeksining 215-moddasi (sanksiya) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 215-moddasi) Davlat madhiyasiga hurmatsizlik qilganlik uchun Jinoyat kodeksida nazarda tutilgan jazolarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Bazaviy hisoblash miqdorining yigirma besh baravarigacha miqdorda jarima.",
+      "2) Uch yuz oltmish soatgacha majburiy jamoat ishlari.",
+      "3) Uch yilgacha ozodlikdan mahrum qilish.",
+      "4) Uch yilgacha axloq tuzatish ishlari.",
+      "5) Ikki yilgacha ozodlikni cheklash."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "JK 215-modda: Davlat bayrog‘i, Davlat gerbi yoxud Davlat madhiyasiga hurmatsizlik qilish «bazaviy hisoblash miqdorining yigirma besh baravarigacha miqdorda jarima yoki uch yuz oltmish soatgacha majburiy jamoat ishlari yoxud uch yilgacha axloq tuzatish ishlari bilan jazolanadi». Demak, 1, 2, 4 to‘g‘ri. Ozodlikdan mahrum qilish (3) va ozodlikni cheklash (5) bu modda sanksiyasida nazarda tutilmagan. Madhiya qonunining 13-moddasi buzuvchilar «belgilangan tartibda javobgar bo‘lishini» belgilaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 215-modda; “Davlat madhiyasi to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111453 215-modda: «...базавий ҳисоблаш миқдорининг йигирма беш бараваригача миқдорда жарима ёки уч юз олтмиш соатгача мажбурий жамоат ишлари ёхуд уч йилгача ахлоқ тузатиш ишлари билан жазоланади»"
+  },
+  {
+   "id": 899,
+   "action": "rewrite",
+   "reason": "Javob xato: Konstitutsiyada Davlat ramzlarini hurmat qilish «konstitutsiyaviy burch» sifatida yozilmagan; madhiya qonunining 2-moddasida bu «vatanparvarlik burchi» deyilgan. fill_blank sifatida qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) O‘zbekiston Respublikasining Davlat madhiyasiga zo‘r ehtirom bilan qarash O‘zbekiston Respublikasi har bir fuqarosining ___ burchidir.",
+    "payload": {
+     "options": [
+      "konstitutsiyaviy",
+      "vatanparvarlik",
+      "ma’naviy",
+      "fuqarolik"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-moddaning ikkinchi qismi: «Davlat madhiyasiga zo‘r ehtirom bilan qarash O‘zbekiston Respublikasi har bir fuqarosining vatanparvarlik burchidir». Konstitutsiyaning fuqarolar burchlari bobida (59–64-moddalar) davlat ramzlarini hurmat qilish alohida konstitutsiyaviy burch sifatida sanab o‘tilmagan, shuning uchun «konstitutsiyaviy» xato. «Ma’naviy» va «fuqarolik» so‘zlari qonun matnida qo‘llanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/38608 2-modda: «...Давлат мадҳиясига зўр эҳтиром билан қараш Ўзбекистон Республикаси ҳар бир фуқаросининг ватанпарварлик бурчидир»"
+  },
+  {
+   "id": 900,
+   "action": "rewrite",
+   "reason": "Madhiya tuzilishi (ikki naqarot) bahsli: ilovada bitta naqarot ikki marta takrorlanadi; 147 bilan takror. 2-modda (madhiya — suverenitet ramzi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) O‘zbekiston Respublikasining Davlat madhiyasi O‘zbekiston Respublikasi Davlat ___ ramzidir.",
+    "payload": {
+     "options": [
+      "mustaqilligining",
+      "hokimiyatining",
+      "birligining",
+      "suverenitetining"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "2-moddaning birinchi qismi: «O‘zbekiston Respublikasining Davlat madhiyasi O‘zbekiston Respublikasi Davlat suverenitetining ramzidir». «Mustaqilligining» — chalg‘ituvchi: “Davlat gerbi to‘g‘risida”gi Qonunning 2-moddasida gerb davlat mustaqilligining ramzi deyilgan. «Hokimiyat» va «birlik» qonunda madhiyaga nisbatan qo‘llanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 2-modda: «Ўзбекистон Республикасининг Давлат мадҳияси Ўзбекистон Республикаси Давлат суверенитетининг рамзидир»; lex.uz/docs/17260 2-modda: «Davlat gerbi ... davlat mustaqilligining ramzidir»"
+  },
+  {
+   "id": 1162,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «yodlash» tavsiyasi. Konstitutsiyaning 5-moddasiga bog‘landi, chap ustun hujjatlar nomi bilan aniqlashtirildi, izoh to‘ldirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 5-moddasi) Konstitutsiyaga ko‘ra davlat ramzlari qonun bilan tasdiqlanadi. Hujjat va uning qabul qilingan sanasini moslashtiring.",
+    "payload": {
+     "left": [
+      "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun",
+      "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun",
+      "O‘zbekiston Respublikasi Konstitutsiyasi (dastlabki tahriri)",
+      "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun"
+     ],
+     "right": [
+      "1992-yil 10-dekabr",
+      "1991-yil 18-noyabr",
+      "1992-yil 8-dekabr",
+      "1992-yil 2-iyul"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "Konstitutsiyaning 5-moddasi: O‘zbekiston «qonun bilan tasdiqlanadigan ... bayrog‘i, gerbi va madhiyasiga ega». Bayroq to‘g‘risidagi Qonun — 1991-yil 18-noyabr (407-XII), gerb to‘g‘risidagi Qonun — 1992-yil 2-iyul (616-XII), Konstitutsiya dastlab 1992-yil 8-dekabrda qabul qilingan, madhiya to‘g‘risidagi Qonun — 1992-yil 10-dekabr (768-XII), ya’ni Konstitutsiyadan ikki kun keyin. Ramzlar orasida eng birinchisi bayroq, eng oxirgisi madhiya.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 5-modda; Davlat ramzlari to‘g‘risidagi qonunlar rekvizitlari · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/100122 (407-XII, 18.11.1991); lex.uz/docs/17260 (616-XII, 02.07.1992); lex.uz/docs/38608 (768-XII, 10.12.1992); Konstitutsiya 5-modda: «қонун билан тасдиқланадиган ўз давлат рамзлари — байроғи, герби ва мадҳиясига эга»"
+  },
+  {
+   "id": 1202,
+   "action": "rewrite",
+   "reason": "Qabul sanasi 710, 1162 bilan takror. 4-modda (umummilliy bayram va tantanali tadbirlarda ijro) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) “Navro‘z” mahalla fuqarolar yig‘ini Mustaqillik kuniga bag‘ishlangan tantanali tadbir o‘tkazmoqda. Tashkilotchi Dilnoza tadbirni Davlat madhiyasi bilan boshlamoqchi, ammo bir faol «Mahalla tadbiri 3-moddadagi ro‘yxatda yo‘q, madhiyani ijro etish mumkin emas», deb e’tiroz bildirdi. Qonunga ko‘ra qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Ijro etish mumkin emas — madhiya faqat 3-moddada sanab o‘tilgan hollarda yangraydi",
+      "Ijro etish mumkin — lozim darajadagi hurmat ta’minlansa, umummilliy bayramlarda yangrashi mumkin",
+      "Ijro etish mumkin — faqat ichki ishlar organining yozma ruxsati olingan bo‘lsa",
+      "Ijro etish mumkin emas — mahalla tadbirlarida faqat Davlat bayrog‘i ko‘tariladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: «Davlat madhiyasi unga nisbatan lozim darajadagi hurmat ta’minlangan holda umummilliy bayramlar va tantanali tadbirlar vaqtida ijro etilishi mumkin». 3-modda madhiya albatta ijro etiladigan hollarni sanaydi, lekin boshqa tantanali tadbirlarda ijroni taqiqlamaydi. Shuning uchun faolning e’tirozi asossiz. Ichki ishlar organlari faqat qonun ijrosini nazorat qiladi (12-modda), ruxsat bermaydi; «faqat bayroq» haqidagi cheklov qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 4-modda: «...лозим даражадаги ҳурмат таъминланган ҳолда умуммиллий байрамлар ва тантанали тадбирлар вақтида ижро этилиши мумкин»"
+  },
+  {
+   "id": 1251,
+   "action": "rewrite",
+   "reason": "Mualliflar va sana fikrlari 1162, 2520 bilan takror. 9-modda (xalqaro sport musobaqalarida ijro marosimi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Toshkentda o‘tkazilgan xalqaro dzyudo turnirida O‘zbekiston terma jamoasi a’zosi Diyora oltin medalni qo‘lga kiritdi. Mukofotlash chog‘ida Davlat madhiyasini ijro etish marosimi qanday belgilanadi?",
+    "payload": {
+     "options": [
+      "Faqat Sport vazirligi qoidalari bilan, xalqaro amaliyot inobatga olinmaydi",
+      "Tashqi ishlar vazirligi qoidalariga muvofiq, mahalliy urf-odatlar asosida",
+      "Xalqaro sport tashkilotlarining mavjud amaliyotini inobatga olgan holda",
+      "Turnir tashkilotchisining xohishiga ko‘ra, ijro etish majburiy emas"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "9-moddaning ikkinchi qismi: «Xalqaro sport musobaqalarini o‘tkazish vaqtida ... Davlat madhiyasini ijro etish marosimi xalqaro sport tashkilotlarining mavjud amaliyotini inobatga olgan holda belgilanadi». Sport vazirligi qoidalari (9-moddaning birinchi qismi) amal qiladi, ammo xalqaro amaliyot inobatga olinmaydi degan fikr xato. Tashqi ishlar vazirligi qoidalari xorijdagi tadbirlarga tegishli (10-modda). Mukofotlash marosimida madhiya ijrosi 3-moddaning 10-bandida nazarda tutilgan, ixtiyoriy emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 9-modda ikkinchi qismi: «...ижро этиш маросими халқаро спорт ташкилотларининг мавжуд амалиётини инобатга олган ҳолда белгиланади»"
+  },
+  {
+   "id": 1326,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; qonun raqami va sanasi ko‘rsatilmagan. Stem aniqlashtirildi, izohda Oliy Kengash Axborotnomasiga havola berildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Davlat madhiyasi to‘g‘risidagi 1992-yil 10-dekabrdagi 768-XII-son Qonun qaysi organ tomonidan qabul qilingan?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Oliy Kengashi",
+      "O‘zbekiston Respublikasi Oliy Majlisi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Konstitutsiyaviy sudi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "768-XII-son Qonun 1992-yil 10-dekabrda qabul qilingan va «O‘zbekiston Respublikasi Oliy Kengashining Axborotnomasi»da (1993-y., 1-son, 52-modda) e’lon qilingan; o‘sha paytda qonun chiqaruvchi organ Oliy Kengash edi. Oliy Majlis 1994-yil dekabrdagi saylovlardan keyin tuzilgan. Vazirlar Mahkamasi — ijroiya organi, Konstitutsiyaviy sud esa qonun qabul qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 Rasmiy nashr: «Ўзбекистон Республикаси Олий Кенгашининг Ахборотномаси, 1993 й., 1-сон, 52-модда»; «1992 йил 10 декабрь, № 768-XII»"
+  },
+  {
+   "id": 1503,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, oddiy savol. Konstitutsiyaning 5-moddasi matni bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 5-moddasi) Davlat ramzlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Davlat ramzlari — Davlat bayrog‘i, Davlat gerbi va Davlat madhiyasi.",
+      "2) Davlat ramzlari Vazirlar Mahkamasi qarori bilan tasdiqlanadi.",
+      "3) Davlat ramzlari davlat himoyasidadir.",
+      "4) Poytaxt — Toshkent shahri ham davlat ramzlari jumlasiga kiradi.",
+      "5) O‘zbekiston Respublikasi Konstitutsiyasi ham davlat ramzi hisoblanadi."
+     ],
+     "options": [
+      "1, 3",
+      "1, 4",
+      "2, 3",
+      "3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 5-moddasi: «O‘zbekiston Respublikasi qonun bilan tasdiqlanadigan o‘z davlat ramzlari — bayrog‘i, gerbi va madhiyasiga ega. Davlat ramzlari davlat himoyasidadir». Demak, 1 va 3 to‘g‘ri. 2-fikr xato — ramzlar qonun bilan tasdiqlanadi. 4-fikr xato — poytaxt alohida, 6-moddada belgilangan. 5-fikr xato — Konstitutsiya asosiy qonun, ramzlar qatoriga kiritilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 5-modda: «...қонун билан тасдиқланадиган ўз давлат рамзлари — байроғи, герби ва мадҳиясига эга. Давлат рамзлари давлат ҳимоясидадир»"
+  },
+  {
+   "id": 1965,
+   "action": "rewrite",
+   "reason": "Fikrlar qonun matnidan uzoq: «xalqaro musobaqada g‘alaba» (aslida — mukofotlash marosimi), «o‘quv haftasi boshlanishi» (aslida — o‘quv yili boshlanishi va tugashi); kalit xato. 3-modda bandlari bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat madhiyasi ijro etiladigan hollarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonunchilik palatasi sessiyalari va Senat yalpi majlislarining ochilishi hamda yopilishi chog‘ida.",
+      "2) Atoqli arboblar sharafiga o‘rnatilgan haykallar, monumentlar va yodgorliklarning ochilishi chog‘ida.",
+      "3) Davlat organlari o‘tkazadigan marosimlarda Davlat bayrog‘ini ko‘tarish chog‘ida.",
+      "4) Qonunchilik palatasi qo‘mitalari majlislarining ochilishi chog‘ida.",
+      "5) Xususiy korxonalar umumiy yig‘ilishlarining ochilishi chog‘ida."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: madhiya «Qonunchilik palatasi sessiyalarining va ... Senati yalpi majlislarining ochilishi hamda yopilishi chog‘ida» (2-band), haykallar, monumentlar, yodgorliklar «ochilishi chog‘ida» (5-band), davlat organlari, boshqa tashkilotlar o‘tkazadigan marosimlarda «Davlat bayrog‘ini ko‘tarish chog‘ida» (6-band) ijro etiladi. Demak, 1, 2, 3 to‘g‘ri. 4-fikr xato — qonunda palata sessiyalari ko‘rsatilgan, qo‘mita majlislari emas. 5-fikr xato — xususiy korxonalar yig‘ilishlari 3-moddada sanab o‘tilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 3-modda 2, 5, 6-bandlar"
+  },
+  {
+   "id": 2165,
+   "action": "rewrite",
+   "reason": "Javob («ijro shakli qonunda cheklanmagan») noaniq; 147 bilan takror. 6-modda (matn va musiqiy tahririga aynan muvofiqlik) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Estrada xonandasi Shohruh konsertda Davlat madhiyasini o‘zining zamonaviy aranjirovkasida, kupletlardagi ayrim so‘zlarni almashtirib kuyladi. Qonunning qaysi talabi buzilgan?",
+    "payload": {
+     "options": [
+      "Madhiya faqat davlat organlari tadbirlarida ijro etilishi talabi",
+      "Madhiya faqat orkestr va xor birgalikda ijro etishi talabi",
+      "Madhiya ovoz yozish vositalarisiz, jonli ijro etilishi talabi",
+      "Madhiya tasdiqlangan matni va musiqiy tahririga aynan mos ijro etilishi talabi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: «Davlat madhiyasi madhiyaning ushbu Qonun bilan tasdiqlangan matni va musiqiy tahririga aynan muvofiq holda ijro etilmog‘i lozim». So‘zlarni almashtirish va o‘zgacha aranjirovka shu talabni buzadi. Madhiya umummilliy bayramlar va tantanali tadbirlarda ham ijro etilishi mumkin (4-modda); ijro orkestr, xor yoki boshqa vokal va cholg‘u vositalarida bo‘lishi, ovoz yozib olish vositalaridan foydalanish ham mumkin (5-modda) — shuning uchun boshqa variantlar xato.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/38608 6-modda: «...тасдиқланган матни ва мусиқавий таҳририга айнан мувофиқ ҳолда ижро этилмоғи лозим»"
+  },
+  {
+   "id": 2208,
+   "action": "rewrite",
+   "reason": "Javob («barcha tik turadi») 584 bilan takror va qonundagi to‘liq talabni bermaydi. 10-modda (xorijdagi tadbirlarda ijro qoidalari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) O‘zbekistonning xorijiy davlatdagi elchixonasi Mustaqillik kuni munosabati bilan qabul marosimi o‘tkazmoqda. Ushbu tadbirda Davlat madhiyasi qaysi organ belgilagan qoidalarga muvofiq ijro etiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Ichki ishlar vazirligi",
+      "O‘zbekiston Respublikasi Madaniyat vazirligi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "O‘zbekiston Respublikasi Sport vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: xorijiy davlatlar hududida O‘zbekiston muassasalari va tashkilotlari o‘tkazadigan tadbirlarda madhiya «o‘sha mamlakat tajribasi va mahalliy urf-odatlarini inobatga olgan holda ... Tashqi ishlar vazirligi belgilab qo‘yadigan qoidalarga muvofiq ijro etiladi». Ichki ishlar vazirligi ichki ishlar organlarida ijro qoidalarini belgilaydi va qonun ijrosini nazorat qiladi (8, 12-moddalar); Sport vazirligi — sport musobaqalari uchun (9-modda); Madaniyat vazirligi qonunda tilga olinmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 10-modda: «...Ўзбекистон Республикаси Ташқи ишлар вазирлиги белгилаб қўядиган қоидаларга мувофиқ ижро этилади»"
+  },
+  {
+   "id": 2264,
+   "action": "rewrite",
+   "reason": "«Oliy Kengash qabul qilgan» savoli 870, 1326 bilan takror. 3-moddaning ta’lim va sport bandlari bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat madhiyasi ijro etiladigan hollarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sport maydonlarida — O‘zbekiston Respublikasi chempionatlarini o‘tkazish vaqtida.",
+      "2) Umumiy o‘rta, o‘rta maxsus, professional va oliy ta’lim tashkilotlarida — yangi o‘quv yili boshlanishi va o‘quv yili tugashi marosimlari chog‘ida.",
+      "3) Davlat organlarining har bir yig‘ilishi boshlanishida.",
+      "4) Xalqaro sport musobaqalarining O‘zbekiston terma jamoalari vakillari bo‘lgan g‘oliblarini mukofotlash marosimlarida."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-moddaning 9-bandi: ta’lim tashkilotlarida — «yangi o‘quv yili boshlanishi va o‘quv yili tugashi marosimlari chog‘ida»; 10-bandi: sport maydonlarida — «chempionatlarini, milliy terma komandalar ishtirokida xalqaro sport musobaqalarini o‘tkazish vaqtida hamda ... g‘oliblarini mukofotlash marosimlarini o‘tkazish vaqtida». Demak, 1, 2, 4 to‘g‘ri. 3-fikr xato — davlat organlarining har bir yig‘ilishi 3-moddada sanab o‘tilmagan (faqat parlament sessiyalari va yalpi majlislari, tantanali yig‘ilishlar va h.k.).",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 3-modda 9-band (2024-yil 7-sentabrdagi O‘RQ-957 tahririda) va 10-band"
+  },
+  {
+   "id": 2348,
+   "action": "rewrite",
+   "reason": "Matn muallifi savoli 2520, 2554 bilan takror, qonun moddasida yo‘q. 3-moddaning 8-bandi (harbiy marosimlar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Harbiy marosimlarni o‘tkazish vaqtida Davlat madhiyasi nimaga muvofiq ijro etiladi?",
+    "payload": {
+     "options": [
+      "Mudofaa vazirining alohida buyruqlariga",
+      "Qurolli Kuchlarning umumharbiy ustavlariga",
+      "Harbiy prokuratura ko‘rsatmalariga",
+      "Ichki ishlar vazirining buyruqlariga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-moddaning 8-bandi: madhiya «harbiy marosimlarni o‘tkazish vaqtida — O‘zbekiston Respublikasi Qurolli Kuchlarining umumharbiy ustavlariga muvofiq» ijro etiladi. Ichki ishlar vazirining buyruqlari faqat ichki ishlar organlaridagi ijroga tegishli (8-modda). Mudofaa vazirining alohida buyruqlari yoki harbiy prokuratura ko‘rsatmalari qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 3-modda 8-band: «ҳарбий маросимларни ўтказиш вақтида — Ўзбекистон Республикаси Қуролли Кучларининг умумҳарбий уставларига мувофиқ»"
+  },
+  {
+   "id": 2454,
+   "action": "rewrite",
+   "reason": "Fikrlar asosan sanalar (1162 bilan takror). 11-modda (maxsus ijro qoidalarining asosi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Ichki ishlar organlarida, ta’lim muassasalarida, sport musobaqalari vaqtida hamda xorijda O‘zbekiston muassasalari tadbirlarida Davlat madhiyasini ijro etish qoidalari nimaga asoslanib belgilanadi?",
+    "payload": {
+     "options": [
+      "Xalqaro sport tashkilotlari qoidalariga",
+      "Mahalliy urf-odat va an’analarga",
+      "Ushbu Qonun talablariga",
+      "Vazirlar Mahkamasi tavsiyalariga"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: ichki ishlar organlarida, ta’lim muassasalarida, sport musobaqalari vaqtida va xorijdagi tadbirlarda «Davlat madhiyasini ijro etish qoidalari ushbu Qonun talablariga asoslanib belgilanadi». Xalqaro sport tashkilotlarining amaliyoti (9-modda) va mahalliy urf-odatlar (10-modda) faqat inobatga olinadi, qoidalarning asosi emas. Vazirlar Mahkamasi tavsiyalari qonunda tilga olinmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 11-modda: «...ижро этиш қоидалари ушбу Қонун талабларига асосланиб белгиланади»"
+  },
+  {
+   "id": 2520,
+   "action": "rewrite",
+   "reason": "Manba ko‘rsatilmagan. AUTHOR.md 8-bandiga ko‘ra 1-modda (matn va musiqiy tahrir tasdiqlanishi) va darslik manba qilib ko‘rsatildi; izoh chalg‘ituvchilar bilan to‘ldirildi. Mualliflar haqidagi boshqa takror savollar (734, 2348, 2554, 2801, 2814) boshqa moddalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi; “Davlat va huquq asoslari” darsligi) Qonunning 1-moddasi bilan tasdiqlangan Davlat madhiyasi matni va musiqasining mualliflari qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "Matn — Erkin Vohidov; musiqa — Mutal Burhonov",
+      "Matn — Abdulla Oripov; musiqa — Tolibjon Sodiqov",
+      "Matn — Mutal Burhonov; musiqa — Abdulla Oripov",
+      "Matn — Abdulla Oripov; musiqa — Mutal Burhonov"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "1-modda: «Davlat madhiyasining matni va musiqiy tahriri tasdiqlansin (ilova qilinadi)». Darslikka ko‘ra madhiya matni — O‘zbekiston xalq shoiri Abdulla Oripov, musiqasi — bastakor Mutal Burhonov qalamiga mansub. Erkin Vohidov madhiya matni muallifi emas; Tolibjon Sodiqov musiqa muallifi emas; uchinchi variantda mualliflarning hissasi almashtirilgan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 1-modda · 01.10.2026 holatiga; “Davlat va huquq asoslari” darsligi",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/38608 1-modda: «Давлат мадҳиясининг матни ва мусиқавий таҳрири тасдиқлансин (илова қилинади)»; mualliflar — darslik ma’lumoti (qonun matnida nomlar yo‘q)"
+  },
+  {
+   "id": 2533,
+   "action": "rewrite",
+   "reason": "«Konstitutsiya va maxsus qonunda» savoli 1503, 2983 bilan takror. 8, 9, 12-moddalar (ijro qoidalarini belgilovchi organlar, nazorat) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-, 9- va 12-moddalari) Davlat madhiyasini ijro etish qoidalari va qonun ijrosi ustidan nazoratga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ichki ishlar organlarida madhiyani ijro etish Ichki ishlar vazirining buyruqlari bilan belgilanadigan qoidalar bilan tartibga solinadi.",
+      "2) Ta’lim tashkilotlarida madhiyani ijro etish Vazirlar Mahkamasining qarori bilan tartibga solinadi.",
+      "3) O‘zbekiston hududidagi respublika va xalqaro sport musobaqalarida madhiya Sport vazirligi manfaatdor tashkilotlar bilan kelishib belgilaydigan qoidalarga muvofiq ijro etiladi.",
+      "4) Qonun ijro etilishi ustidan nazoratni ichki ishlar organlari amalga oshiradi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: ichki ishlar organlarida ijro — «ichki ishlar vazirining buyruqlari bilan belgilanadigan qoidalar bilan»; ta’lim tashkilotlarida — «Oliy ta’lim, fan va innovatsiyalar vazirligi hamda Maktabgacha va maktab ta’limi vazirligi manfaatdor tashkilotlar bilan kelishib belgilab qo‘yadigan qoidalar bilan». 9-modda: sport musobaqalarida — Sport vazirligi qoidalari. 12-modda: «Qonunning ijro etilishi ustidan nazorat ichki ishlar organlari tomonidan amalga oshiriladi». Demak, 1, 3, 4 to‘g‘ri; 2-fikr xato — ta’lim tashkilotlari uchun qoidalarni Vazirlar Mahkamasi emas, ikki vazirlik belgilaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 8, 9, 12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 8-modda 4-xatboshi (O‘RQ-957, 07.09.2024 tahriri); 12-modda: «Ушбу Қонуннинг ижро этилиши устидан назорат ички ишлар органлари томонидан амалга оширилади»"
+  },
+  {
+   "id": 2554,
+   "action": "rewrite",
+   "reason": "Matn muallifi savoli 2520 bilan takror. 3-moddaning 1-bandi (Prezident lavozimiga kirishishi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Saylovda g‘olib bo‘lgan nomzodning O‘zbekiston Respublikasi Prezidenti lavozimiga kirishish marosimi tayyorlanmoqda. Marosim ssenariysiga ko‘ra Davlat madhiyasi qaysi paytda ijro etilishi kerak?",
+    "payload": {
+     "options": [
+      "Prezident qasamyod qabul qilishidan oldin",
+      "Markaziy saylov komissiyasi raisi so‘zga chiqqanda",
+      "Marosim yakunida Davlat bayrog‘i tushirilganda",
+      "Prezident qasamyod qabul qilganidan so‘ng"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-moddaning 1-bandi: madhiya «O‘zbekiston Respublikasi Prezidenti lavozimiga kirishish chog‘ida — u qasamyod qabul qilganidan so‘ng» ijro etiladi. Qasamyoddan oldin ijro etish qonun matnidagi tartibni teskarisiga o‘zgartiradi. Markaziy saylov komissiyasi raisining nutqi yoki bayroqni tushirish bilan ijroni bog‘lovchi qoida qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/38608 3-modda 1-band: «Ўзбекистон Республикаси Президенти лавозимига киришиш чоғида — у қасамёд қабул қилганидан сўнг»"
+  },
+  {
+   "id": 2801,
+   "action": "rewrite",
+   "reason": "Mualliflar va sana moslashtirish 1162, 2520 bilan takror; izoh mazmunsiz. 3-modda bandlari (ijro paytlari) bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Holat va Davlat madhiyasining ijro etilish paytini moslashtiring.",
+    "payload": {
+     "left": [
+      "Umummilliy bayramlarga bag‘ishlangan tantanali yig‘ilishlar va majlislar",
+      "Davlat tele-radio kompaniyalarining kechayu kunduz olib boriladigan ko‘rsatuv va eshittirishlari",
+      "Saylov kunlari ovoz berish o‘tkaziladigan binolar",
+      "Rasmiy safar bilan kelgan xorijiy davlat boshlig‘ini kutib olish"
+     ],
+     "right": [
+      "soat 8.00 da",
+      "tegishli xorijiy davlat madhiyasi ijro qilib bo‘linganidan keyin",
+      "ochilishi chog‘ida",
+      "soat 6 da va soat 24 da"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "3-modda: umummilliy bayramlarga bag‘ishlangan tantanali yig‘ilishlar va majlislarning «ochilishi chog‘ida» (3-band); ko‘rsatuvlar kechayu kunduz olib borilganda «soat 6 da va soat 24 da» (4-band); saylov yoki referendum kunlari ovoz berish binolarida «soat 8.00 da» (11-band); xorijiy davlat boshlig‘ini kutib olishda — «tegishli xorijiy davlatning davlat madhiyasi ijro qilib bo‘linganidan keyin» (7-band). Parlament sessiyalaridan farqli o‘laroq, bayram yig‘ilishlarida madhiya faqat ochilishda ijro etiladi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi Qonun (768-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/38608 3-modda 3, 4, 7, 11-bandlar"
+  },
+  {
+   "id": 2814,
+   "action": "rewrite",
+   "reason": "Musiqa muallifi savoli 2520 bilan takror. Madhiya qonunining 13-moddasi bilan bog‘liq JK 215-moddasining qamrovi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 215-moddasi) Jinoyat kodeksining 215-moddasiga ko‘ra qaysi ramzlarga hurmatsizlik qilish jinoiy javobgarlikka sabab bo‘ladi?",
+    "payload": {
+     "options": [
+      "Faqat O‘zbekiston Respublikasining Davlat bayrog‘i, Davlat gerbi va Davlat madhiyasiga",
+      "O‘zbekiston yoki Qoraqalpog‘iston Respublikasining Davlat bayrog‘i, gerbi, madhiyasiga",
+      "O‘zbekiston Respublikasining davlat ramzlari hamda viloyatlar va shaharlarning gerblariga",
+      "Faqat O‘zbekiston Respublikasining Davlat madhiyasi va Davlat gerbiga, bayroqdan tashqari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "JK 215-modda: «O‘zbekiston Respublikasi yoki Qoraqalpog‘iston Respublikasining Davlat bayrog‘i, Davlat gerbi yoxud Davlat madhiyasiga hurmatsizlik qilish» jinoyat hisoblanadi. Demak, Qoraqalpog‘iston Respublikasi ramzlari ham himoyalanadi — «faqat O‘zbekiston» variantlari xato. Bayroq ham qamrab olingan, shuning uchun «madhiya va gerb» varianti to‘liq emas. Viloyatlar gerblari moddada ko‘rsatilmagan. Madhiya qonunining 13-moddasi buzuvchilar belgilangan tartibda javobgar bo‘lishini belgilaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 215-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111453 215-modda: «Ўзбекистон Республикаси ёки Қорақалпоғистон Республикасининг Давлат байроғи, Давлат герби ёхуд Давлат мадҳиясига ҳурматсизлик қилиш»"
+  },
+  {
+   "id": 3,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, variantlar absurd («Din davlat tarkibiga kiradi»). 7-moddaning birinchi qismi (o‘zaro aralashmaslik asosi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) O‘zbekiston Respublikasida diniy tashkilotlar va davlat organlarining faoliyati qanday asosda amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Davlat nazorati va moliyaviy ko‘magi asosida",
+      "Diniy tashkilotlarning davlat organlariga bo‘ysunishi asosida",
+      "Davlat organlari bilan birgalikdagi boshqaruv asosida",
+      "O‘zaro aralashmaslik asosida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: «O‘zbekiston Respublikasida din davlatdan ajratilgan. ... diniy tashkilotlar va davlat organlarining faoliyati o‘zaro aralashmaslik asosida amalga oshiriladi». Davlat diniy tashkilotlar faoliyatini moliyalashtirmaydi va ularning qonunchilikka zid bo‘lmagan faoliyatiga aralashmaydi, shuning uchun moliyaviy ko‘mak, bo‘ysunish yoki birgalikdagi boshqaruv haqidagi variantlar xato.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5491534 7-modda: «...диний ташкилотлар ва давлат органларининг фаолияти ўзаро аралашмаслик асосида амалга оширилади»"
+  },
+  {
+   "id": 141,
+   "action": "rewrite",
+   "reason": "Moddalar soni haqidagi savol huquqiy ahamiyatga ega emas, manba moddasi yo‘q. 5-modda (vijdon erkinligini ta’minlash ustuvorliklari, vakolatli organ) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Vijdon erkinligini ta’minlashning asosiy ustuvorliklari va vakolatli organga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Fuqarolarning dinga munosabatidan qat’i nazar, vijdon erkinligiga bo‘lgan huquqlarini amalga oshirishi uchun teng shart-sharoitlar yaratish ustuvorlik hisoblanadi.",
+      "2) Vijdon erkinligini ta’minlash uchun mas’ul vakolatli davlat organi — O‘zbekiston Respublikasi Adliya vazirligi.",
+      "3) Konfessiyalar o‘rtasidagi tinchlik va totuvlikni mustahkamlash, jamiyatda diniy bag‘rikenglikni ta’minlash ustuvorlik hisoblanadi.",
+      "4) Vijdon erkinligini ta’minlashda dunyoviy davlat qurilishini saqlab qolish ustuvorlik hisoblanadi.",
+      "5) Diniy tashkilotlar sonini ko‘paytirishni davlat tomonidan rag‘batlantirish ustuvorlik hisoblanadi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda ustuvorliklar qatorida «teng shart-sharoitlar yaratish», «konfessiyalar o‘rtasidagi tinchlik va totuvlikni mustahkamlash, jamiyatda diniy bag‘rikenglikni ta’minlash», «dunyoviy davlat qurilishini saqlab qolish»ni sanaydi. Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato — vakolatli organ: «Vazirlar Mahkamasi huzuridagi Din ishlari bo‘yicha qo‘mita»; Adliya vazirligi diniy tashkilotlarni ro‘yxatdan o‘tkazadi (16-modda). 5-fikr xato — bunday ustuvorlik qonunda yo‘q.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 5-modda: «Ўзбекистон Республикаси Вазирлар Маҳкамаси ҳузуридаги Дин ишлари бўйича қўмита ... ваколатли давлат органидир»"
+  },
+  {
+   "id": 197,
+   "action": "rewrite",
+   "reason": "Ro‘yxatdan o‘tkazuvchi organlar 1143 bilan takror; o‘ng ustun 3 ta element bilan noaniq. 29-modda (tugatilgan diniy tashkilot mol-mulki) bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Faoliyati tugatilgan diniy tashkilotning mol-mulki bo‘yicha holat va qonunda belgilangan oqibatni moslashtiring.",
+    "payload": {
+     "left": [
+      "Diniy tashkilotga foydalanib turish uchun berilgan mol-mulk",
+      "Huquqiy vorislar mavjud bo‘lmagandagi mol-mulk",
+      "Kreditorlar undiruv qarata olmaydigan ibodat mol-mulkining ro‘yxati",
+      "Tashkilot tasarrufidagi mol-mulkka egalik qilish"
+     ],
+     "right": [
+      "davlat mulkiga o‘tadi",
+      "ustav va qonunchilikka muvofiq amalga oshiriladi",
+      "avvalgi egasiga qaytariladi",
+      "Vazirlar Mahkamasi tomonidan belgilanadi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "29-modda: foydalanib turish uchun berilgan mol-mulk «faoliyati tugatilganidan keyin avvalgi egasiga qaytariladi»; tasarrufdagi mol-mulkka egalik «uning ustaviga va qonunchilikka muvofiq amalga oshiriladi»; kreditorlar undiruv qarata olmaydigan, ibodat uchun mo‘ljallangan mol-mulk ro‘yxati «Vazirlar Mahkamasi tomonidan belgilanadi»; «huquqiy vorislar mavjud bo‘lmaganda mol-mulk davlat mulkiga o‘tadi».",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 29-modda: «Ҳуқуқий ворислар мавжуд бўлмаганда мол-мулк давлат мулкига ўтади»"
+  },
+  {
+   "id": 225,
+   "action": "rewrite",
+   "reason": "Qabul yili 756 bilan takror. 12-modda (diniy tashkilot majburiyatlari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Diniy tashkilotning adliya organlari oldidagi majburiyatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Konferensiyalar, seminarlar kabi tadbirlar o‘tkazilishi to‘g‘risida adliya organlarini xabardor qilishi shart.",
+      "2) Adliya organlariga har chorakda moliyaviy hisobot taqdim etishi shart.",
+      "3) Rahbar organ tarkibi o‘zgarganligi to‘g‘risida qaror qabul qilingan kundan e’tiboran bir oy ichida adliya organlarini xabardor qilishi shart.",
+      "4) Har bir diniy marosim o‘tkazilishi haqida adliya organlarini oldindan xabardor qilishi shart.",
+      "5) Adliya organlariga o‘tgan yilgi faoliyati to‘g‘risida belgilangan shaklda har yili axborot taqdim etishi shart."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-moddaga ko‘ra diniy tashkilot adliya organlarini tadbirlar (konferensiyalar, seminarlar va boshqalar, «bundan diniy rasm-rusumlar va marosimlar mustasno») o‘tkazilishi to‘g‘risida xabardor etishi, rahbar organ tarkibi o‘zgarganligi to‘g‘risida «bir oy ichida» xabardor qilishi va «o‘tgan yilgi faoliyati to‘g‘risida belgilangan shaklda har yili axborot» taqdim etishi shart. Demak, 1, 3, 5 to‘g‘ri. 2-fikr xato — hisobot har chorakda emas, har yili. 4-fikr xato — diniy marosimlar xabardor qilish majburiyatidan istisno qilingan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 12-modda: «адлия органларига ўзининг ўтган йилги фаолияти тўғрисида белгиланган шаклда ҳар йили ахборот тақдим этиши шарт»"
+  },
+  {
+   "id": 295,
+   "action": "rewrite",
+   "reason": "3-fikr («tegishli tuman hududida doimiy yashashi») amaldagi 17-modda matnida yo‘q — kalit xato; 318, 438 bilan takror. 17-modda (mahalliy diniy tashkilotni ro‘yxatdan o‘tkazish hujjatlari) bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Mahalliy diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaatga ilova qilinadigan hujjatlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Tashkilotni o‘z tashabbusiga ko‘ra tuzayotgan, o‘n sakkiz yoshga to‘lgan, kamida ellik nafar O‘zbekiston Respublikasi fuqarosi imzolarini o‘z ichiga olgan hujjat.",
+      "2) Mahalliy diniy tashkilotning davlat tilidagi ustavi.",
+      "3) Tashabbuskorlarning har birida diniy professional ma’lumot mavjudligini tasdiqlovchi hujjat.",
+      "4) Tashkilot joylashadigan tuman (shahar) hokimining xulosasi.",
+      "5) Vakolatli organning xulosasi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-moddaga ko‘ra mahalliy diniy tashkilot murojaatiga «o‘n sakkiz yoshga to‘lgan, ellik nafardan kam bo‘lmagan ... fuqarolari imzolarini o‘z ichiga olgan hujjat», «davlat tilidagi ustav», «vakolatli organ xulosasi» ilova qilinadi. Demak, 1, 2, 5 to‘g‘ri. 3-fikr xato — diniy professional ma’lumot tashabbuskorlardan emas, tashkilot rahbaridan talab qilinadi. 4-fikr xato — xulosani tuman hokimi emas, Qoraqalpog‘iston Respublikasi Vazirlar Kengashi, viloyatlar va Toshkent shahar hokimliklari beradi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 17-modda: «...ўн саккиз ёшга тўлган, эллик нафардан кам бўлмаган Ўзбекистон Республикаси фуқаролари имзоларини ўз ичига олган ҳужжатнинг»"
+  },
+  {
+   "id": 318,
+   "action": "rewrite",
+   "reason": "«50 nafar» fakti 295, 438 bilan takror; izohdagi «ilgari 100 nafar» tekshirilmagan. 20-modda (xatolarni tuzatish muddati) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Agar diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risidagi murojaatda to‘g‘rilash mumkin bo‘lgan xatolar bo‘lsa yoki zarur hujjatlar yetishmasa, ro‘yxatdan o‘tkazuvchi organ murojaat yuboruvchiga ularni tuzatish uchun ___ ish kuni ichida imkon beradi.",
+    "payload": {
+     "options": [
+      "uch",
+      "besh",
+      "o‘n",
+      "o‘n besh"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: ro‘yxatdan o‘tkazuvchi organ murojaat yuboruvchiga «besh ish kuni ichida xatolarni tuzatish va yetishmayotgan hujjatlarni yuborish uchun imkon beradi»; iltimosnomaga ko‘ra bu muddat besh ish kunidan kam bo‘lmagan muddatga uzaytirilishi mumkin. Uch ish kuni — ro‘yxatdan o‘tkazilgach ma’lumotlarni reestrga kiritish muddati (22-modda); o‘n besh kun — qayta ro‘yxatdan o‘tkazish hujjatlarini ko‘rib chiqish muddati (21-modda).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 20-modda: «...рўйхатдан ўтказувчи орган унга беш иш куни ичида хатоларни тузатиш ва етишмаётган ҳужжатларни юбориш учун имкон беради»"
+  },
+  {
+   "id": 370,
+   "action": "rewrite",
+   "reason": "Faqat bitta fakt, manba qavsi yo‘q. 3- va 8-moddalar (diniy ta’lim) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3- va 8-moddalari) Diniy ta’limga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Har kim diniy ta’lim muassasalarida professional diniy ta’lim olish huquqiga ega.",
+      "2) Diniy ta’lim muassasalarida diniy fanlarni oliy dunyoviy ma’lumotga ega har qanday shaxs o‘qitishi mumkin.",
+      "3) Diniy ta’lim muassasalariga fuqarolar umumiy o‘rta, o‘rta maxsus ta’lim yoki professional ta’lim olganidan keyin qabul qilinadi.",
+      "4) Fuqarolarning dunyoviy ta’lim olish huquqi dinga munosabatidan qat’i nazar ta’minlanadi.",
+      "5) Diniy ta’lim muassasasini mahalliy diniy tashkilot tashkil etadi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: «Har kim diniy ta’lim muassasalarida professional diniy ta’lim olish huquqiga ega»; ularga «umumiy o‘rta, o‘rta maxsus ta’lim yoki professional ta’lim olganidan keyin qabul qilinadi»; dunyoviy ta’lim olish huquqi dinga munosabatidan qat’i nazar ta’minlanadi. Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato — diniy fanlarni o‘qitish huquqi «diniy professional ta’lim olgan shaxslar»ga berilgan. 5-fikr xato — 3-moddaga ko‘ra diniy ta’lim muassasasini diniy tashkilotlarning markaziy boshqaruv organi tashkil etadi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 3, 8-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 8-modda: «Диний профессионал таълим олган шахслар диний таълим муассасаларида диний фанларни ўқитиш фаолияти билан шуғулланиш ҳуқуқига эгадир»"
+  },
+  {
+   "id": 405,
+   "action": "rewrite",
+   "reason": "1450 bilan takror (taqdimnoma kiritish). 25-modda bo‘yicha faoliyatni to‘xtatib turish tartibi va muddati so‘raladigan kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) “Ziyo” mahalliy diniy tashkiloti ustav maqsadlariga zid harakatlar sodir etdi. Viloyat adliya boshqarmasi tashkilot rahbar organlariga taqdimnoma kiritib, qoidabuzarlikni bir oy ichida bartaraf etishni talab qildi, ammo muddat ichida bartaraf etilmadi. Tashkilot faoliyati qanday tartibda to‘xtatib turilishi mumkin?",
+    "payload": {
+     "options": [
+      "Adliya boshqarmasining qarori bilan olti oygacha bo‘lgan muddatga",
+      "Taqdimnoma asosida sud qarori bilan olti oygacha bo‘lgan muddatga",
+      "Taqdimnoma asosida sud qarori bilan bir yilgacha bo‘lgan muddatga",
+      "Prokurorning qarori bilan uch oygacha bo‘lgan muddatga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda: qoidabuzarliklar belgilangan muddatda bartaraf etilmasa, «diniy tashkilot faoliyati prokuratura organlarining yoki ro‘yxatdan o‘tkazuvchi organning taqdimnomasi asosida sud qarori bilan olti oygacha bo‘lgan muddatga to‘xtatib turiladi». Adliya boshqarmasi yoki prokuror faqat taqdimnoma kiritadi, o‘zi to‘xtata olmaydi. Bir yil yoki uch oy muddatlari qonunda nazarda tutilmagan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 25-modda: «...суд қарори билан олти ойгача бўлган муддатга тўхтатиб турилади»"
+  },
+  {
+   "id": 411,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, variantlar absurd. 4-modda (voyaga yetmaganlarni jalb etish taqiqi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) 15 yoshli Malikaning tog‘asi uni ota-onasining roziligisiz va Malikaning o‘zi istamasa-da, mahalliy diniy tashkilot mashg‘ulotlariga muntazam olib bormoqda. Bu holat qonunga ko‘ra qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Yo‘l qo‘yiladi — diniy tashkilot belgilangan tartibda ro‘yxatdan o‘tgan bo‘lsa",
+      "Yo‘l qo‘yiladi — tog‘a qarindosh sifatida tarbiyada ishtirok etishga haqli",
+      "Yo‘l qo‘yilmaydi — faqat 18 yoshga to‘lgan shaxslar mashg‘ulotlarga qatnasha oladi",
+      "Yo‘l qo‘yilmaydi — voyaga yetmaganni irodasiga zid jalb etish taqiqlangan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: «Voyaga yetmaganlarni ularning xohish-irodasiga, ota-onasining yoki qonuniy vakillarining xohish-irodasiga zid tarzda diniy tashkilotlarga jalb etishga yo‘l qo‘yilmaydi». Malika ham, ota-onasi ham rozi emas, shuning uchun bu holat qonunga zid. Tashkilotning ro‘yxatdan o‘tgani yoki tog‘aning qarindoshligi taqiqni bekor qilmaydi; tog‘a qonuniy vakil hisoblanmaydi. Qonunda «faqat 18 yoshdan» degan cheklov yo‘q — voyaga yetmagan o‘z va ota-onasining xohishi bilan qatnashishi mumkin.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 4-modda: «Вояга етмаганларни уларнинг хоҳиш-иродасига, ота-онасининг ёки қонуний вакилларининг хоҳиш-иродасига зид тарзда диний ташкилотларга жалб этишга йўл қўйилмайди»"
+  },
+  {
+   "id": 438,
+   "action": "rewrite",
+   "reason": "«50 nafar» fakti 295, 318 bilan takror; izohdagi «3-modda» xato (bu fakt 17-moddada). 19-modda (qayta ro‘yxatdan o‘tkazish murojaati muddati) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) “Nur” mahalliy diniy tashkilotining rahbar organi 3-mart kuni ustavga o‘zgartishlar kiritish to‘g‘risida qaror qabul qildi. Qayta ro‘yxatdan o‘tkazish haqidagi elektron murojaat ro‘yxatdan o‘tkazuvchi organga eng kechi bilan qachongacha yuborilishi kerak?",
+    "payload": {
+     "options": [
+      "18-martgacha",
+      "3-aprelgacha",
+      "3-iyungacha",
+      "3-sentabrgacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-moddaning uchinchi qismi: qayta ro‘yxatdan o‘tkazish haqidagi elektron murojaat ustavga o‘zgartishlar kiritish to‘g‘risida «qaror qabul qilingan kundan e’tiboran bir oy ichida yuboriladi». 3-martdan bir oy — 3-aprelgacha. 18-mart (o‘n besh kun) — qayta ro‘yxatdan o‘tkazish hujjatlarini ko‘rib chiqish muddatiga o‘xshatilgan chalg‘ituvchi (21-modda); 3-sentabr (olti oy) — ta’sis yig‘ilishidan keyin ro‘yxatdan o‘tkazish murojaatini yuborish muddati (17-modda).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 19-modda: «...раҳбар органи томонидан қарор қабул қилинган кундан эътиборан бир ой ичида юборилади»"
+  },
+  {
+   "id": 607,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; kazus aniqlashtirildi, variantlar qayta tuzildi (8-modda).",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Umumta’lim maktabi direktori Sherzod o‘quv rejasiga diniy fanni majburiy predmet sifatida kiritishni taklif qildi, ota-onalar yig‘ilishi ham buni qo‘llab-quvvatladi. Taklif qonunga mosmi?",
+    "payload": {
+     "options": [
+      "Mos — ota-onalarning roziligi bo‘lsa, kiritilishi mumkin",
+      "Mos — tanlov fani sifatida kiritilsa, yo‘l qo‘yiladi",
+      "Mos emas — bunday fanlar faqat diniy ta’lim muassasalarida o‘tiladi",
+      "Mos — Din ishlari bo‘yicha qo‘mita ruxsati bilan kiritiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: «O‘zbekiston Respublikasida ta’lim tizimi dindan ajratilgandir. Ta’lim tizimining o‘quv dasturlariga diniy fanlar kiritilishiga (bundan diniy ta’lim muassasalari mustasno) yo‘l qo‘yilmaydi». Umumta’lim maktabi diniy ta’lim muassasasi emas, shuning uchun taklif qonunga zid. Ota-onalar roziligi, tanlov fani shakli yoki qo‘mita ruxsati bu taqiqdan istisno sifatida qonunda nazarda tutilmagan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 8-modda: «Таълим тизимининг ўқув дастурларига диний фанлар киритилишига (бундан диний таълим муассасалари мустасно) йўл қўйилмайди»"
+  },
+  {
+   "id": 664,
+   "action": "rewrite",
+   "reason": "Stemda kalit so‘z («7-moddaga ko‘ra ... taqiqlanadi») va variantlar juda oson. 7-modda (missionerlik va prozelitizm) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Chet el fuqarosi Jon Toshkentda bir dinga e’tiqod qiluvchi fuqarolarni boshqa dinga o‘tkazish maqsadida uyma-uy yurib targ‘ibot olib bordi. Uning faoliyati qonunga ko‘ra qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Vijdon erkinligi doirasida ruxsat etiladi",
+      "Ro‘yxatdan o‘tgan diniy tashkilot topshirig‘i bilan bo‘lsa, ruxsat etiladi",
+      "Din ishlari bo‘yicha qo‘mitaning ruxsati bilan amalga oshirilishi mumkin",
+      "Prozelitizm sifatida yo‘l qo‘yilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-moddaning uchinchi qismi: «Davlat konfessiyalarning tinch-totuv yashashiga kafil bo‘ladi. Missionerlik va prozelitizmni amalga oshirishga yo‘l qo‘yilmaydi». Bir dinga e’tiqod qiluvchilarni boshqa dinga o‘tkazishga qaratilgan harakat — prozelitizm. Bu taqiq hech qanday ruxsat yoki topshiriq bilan bekor qilinmaydi, shuning uchun vijdon erkinligi, diniy tashkilot topshirig‘i yoki qo‘mita ruxsati haqidagi variantlar xato.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 7-modda: «Миссионерлик ва прозелитизмни амалга оширишга йўл қўйилмайди»"
+  },
+  {
+   "id": 756,
+   "action": "rewrite",
+   "reason": "Qabul sanasi 225 bilan takror; manba moddasi yo‘q. 35-modda (kuchga kirish) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) 2021-yil 5-iyuldagi O‘RQ-699-son “Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun qachondan e’tiboran kuchga kirgan?",
+    "payload": {
+     "options": [
+      "Rasmiy e’lon qilingan kundan e’tiboran",
+      "Rasmiy e’lon qilinganidan uch oy o‘tgach",
+      "2022-yil 1-yanvardan e’tiboran",
+      "Prezident imzolagan kundan e’tiboran"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "35-modda: «Ushbu Qonun rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi». Qonun 2021-yil 5-iyulda imzolangan va Qonunchilik ma’lumotlari milliy bazasida 2021-yil 6-iyulda e’lon qilingan, ya’ni imzolangan kun va kuchga kirgan kun bir xil emas. Uch oylik muddat yoki 2022-yil 1-yanvar sanasi qonunda belgilanmagan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 35-modda: «Ушбу Қонун расмий эълон қилинган кундан эътиборан кучга киради»; «Қонунчилик маълумотлари миллий базаси, 06.07.2021 й., 03/21/699/0635-сон»"
+  },
+  {
+   "id": 763,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin 4 ta fikr va oson; 5-fikr qo‘shildi, xato fikr qonun matnidan bitta element bilan buzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Davlatning dinga munosabatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Davlat konfessiyalarning tinch-totuv yashashiga kafil bo‘ladi.",
+      "2) Davlat diniy tashkilotlar faoliyatini moliyalashtiradi.",
+      "3) Davlat diniy aqidaparastlik va ekstremizmga yo‘l qo‘ymaydi.",
+      "4) Davlat diniy tashkilotlar zimmasiga ayrim davlat vazifalarini yuklaydi.",
+      "5) Davlat turli dinlarga mansub diniy tashkilotlar o‘rtasida o‘zaro murosa va hurmat o‘rnatilishiga ko‘maklashadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "7-modda: davlat «o‘zaro murosa va hurmat o‘rnatilishiga ko‘maklashadi, diniy aqidaparastlik hamda ekstremizmga ... yo‘l qo‘ymaydi», «konfessiyalarning tinch-totuv yashashiga kafil bo‘ladi». Demak, 1, 3, 5 to‘g‘ri. 2-fikr xato — «Davlat diniy tashkilotlarning faoliyatini moliyalashtirmaydi». 4-fikr xato — «Davlat diniy tashkilotlar zimmasiga davlatning biror-bir vazifalarini bajarishni yuklamaydi».",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 7-modda: «Давлат диний ташкилотларнинг фаолиятини молиялаштирмайди»"
+  },
+  {
+   "id": 975,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, ta’rif savoli juda oson. 4-modda (vijdon erkinligi ta’rifi va kafolatlari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Vijdon erkinligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Vijdon erkinligi — fuqarolarning xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik bo‘yicha kafolatlangan konstitutsiyaviy huquqidir.",
+      "2) Diniy tashkilot a’zosi bo‘lgan fuqaroni ibodatlarda ishtirok etishga majburlash mumkin.",
+      "3) O‘z diniga e’tiqod qilish erkinligiga faqat qonunda nazarda tutilgan cheklovlar tatbiq etiladi.",
+      "4) Konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirish maqsadida dindan foydalanish vijdon erkinligi doirasida himoya qilinadi."
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "3, 4",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: vijdon erkinligi — «fuqarolarning xohlagan dinga e’tiqod qilish yoki hech qaysi dinga e’tiqod qilmaslik bo‘yicha kafolatlangan konstitutsiyaviy huquqidir» (Konstitutsiyaning 35-moddasi ham shunday); «faqat qonunda nazarda tutilgan cheklovlar tatbiq etiladi». Demak, 1 va 3 to‘g‘ri. 2-fikr xato — ibodatlarda ishtirok etish yoki etmaslikka nisbatan «uni u yoki bu tarzda majburlashga yo‘l qo‘yilmaydi». 4-fikr xato — konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirish maqsadida dindan foydalanishga yo‘l qo‘yilmaydi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 4-modda: «Виждон эркинлиги — бу фуқароларнинг хоҳлаган динга эътиқод қилиш ёки ҳеч қайси динга эътиқод қилмаслик бўйича кафолатланган конституциявий ҳуқуқидир»"
+  },
+  {
+   "id": 1143,
+   "action": "rewrite",
+   "reason": "Stem «moslashtiring» deydi, lekin tur — raqamlangan fikrlar; 197 bilan takror. 16-modda bo‘yicha qayta tuzildi, nazorat vakolati qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Diniy tashkilotlarni ro‘yxatdan o‘tkazishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Diniy ta’lim muassasalarini viloyat adliya boshqarmalari ro‘yxatdan o‘tkazadi.",
+      "2) Markaziy boshqaruv organlarini O‘zbekiston Respublikasi Adliya vazirligi ro‘yxatdan o‘tkazadi.",
+      "3) Toshkent shahridagi mahalliy diniy tashkilotni Toshkent shahar adliya boshqarmasi ro‘yxatdan o‘tkazadi.",
+      "4) Diniy tashkilotni ro‘yxatdan o‘tkazgan organ uning faoliyati ustav maqsadlariga muvofiqligini nazorat qilmaydi.",
+      "5) Qoraqalpog‘iston Respublikasidagi mahalliy diniy tashkilotni Qoraqalpog‘iston Respublikasi Adliya vazirligi ro‘yxatdan o‘tkazadi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: «Markaziy boshqaruv organlarini va diniy ta’lim muassasalarini ro‘yxatdan o‘tkazish O‘zbekiston Respublikasi Adliya vazirligi tomonidan, mahalliy diniy tashkilotlarni ... Qoraqalpog‘iston Respublikasi Adliya vazirligi, viloyatlar va Toshkent shahar adliya boshqarmalari tomonidan amalga oshiriladi». Demak, 2, 3, 5 to‘g‘ri. 1-fikr xato — diniy ta’lim muassasalarini respublika Adliya vazirligi ro‘yxatdan o‘tkazadi. 4-fikr xato — ro‘yxatdan o‘tkazgan organ «faoliyatining ustav maqsadlariga va qonunchilikka muvofiqligi ustidan nazoratni amalga oshiradi».",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 16-modda ikkinchi va beshinchi qismlari"
+  },
+  {
+   "id": 1180,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin oddiy; oila a’zolari akkreditatsiyasi qo‘shilib kazusga aylantirildi (16-modda).",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Mahalliy diniy tashkilot Misr fuqarosi Ahmadni xodim sifatida ishga olmoqchi; Ahmad bilan birga uning qaramog‘idagi rafiqasi va farzandlari ham O‘zbekistonga keladi. Ahmad va uning oila a’zolarini akkreditatsiya qilishni qaysi organ amalga oshiradi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "Vazirlar Mahkamasi huzuridagi Din ishlari bo‘yicha qo‘mita",
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "Tegishli viloyat adliya boshqarmasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-moddaning uchinchi qismi: «O‘zbekiston Respublikasi Adliya vazirligi diniy tashkilotlarning chet el fuqarolari bo‘lgan xodimlarini (rahbarlarini), shuningdek ularning o‘z qaramog‘ida bo‘lgan oila a’zolarini akkreditatsiya qilishni amalga oshiradi». Viloyat adliya boshqarmasi mahalliy diniy tashkilotni ro‘yxatdan o‘tkazadi, lekin akkreditatsiya qilmaydi. Din ishlari bo‘yicha qo‘mita — vakolatli organ (5-modda), Tashqi ishlar vazirligi bu vakolatga ega emas.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 16-modda: «Ўзбекистон Республикаси Адлия вазирлиги диний ташкилотларнинг чет эл фуқаролари бўлган ходимларини (раҳбарларини), шунингдек уларнинг ўз қарамоғида бўлган оила аъзоларини аккредитация қилишни амалга оширади»"
+  },
+  {
+   "id": 1190,
+   "action": "rewrite",
+   "reason": "1243 bilan takror va oson. 21-modda bo‘yicha sana hisoblanadigan kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Toshkent shahar adliya boshqarmasi “Saodat” mahalliy diniy tashkilotini ro‘yxatdan o‘tkazish to‘g‘risidagi murojaatni 2-fevral kuni oldi. Qonunga ko‘ra hujjatlar eng kechi bilan qachongacha ko‘rib chiqilishi kerak?",
+    "payload": {
+     "options": [
+      "17-fevralgacha",
+      "2-martgacha",
+      "2-aprelgacha",
+      "2-avgustgacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: hujjatlar «diniy tashkilotni ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran bir oylik muddatda», «qayta ro‘yxatdan o‘tkazish uchun — ... o‘n besh kunlik muddatda» ko‘rib chiqiladi. Bu birinchi marta ro‘yxatdan o‘tkazish, shuning uchun muddat 2-fevraldan bir oy — 2-martgacha. 17-fevral — qayta ro‘yxatdan o‘tkazishning o‘n besh kunlik muddati; 2-aprel (ikki oy) va 2-avgust (olti oy) qonunda bu holat uchun belgilanmagan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 21-modda: «диний ташкилотни рўйхатдан ўтказиш учун — мурожаат олинган кундан эътиборан бир ойлик муддатда»"
+  },
+  {
+   "id": 1196,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin bitta fakt va oson. 6-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqarolarning dinga munosabatidan qat’i nazar teng huquqliligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Rasmiy hujjatlarda fuqaroning dinga munosabati, agar u rozi bo‘lsa, ko‘rsatilishi mumkin.",
+      "2) O‘zbekiston Respublikasi fuqarolari dinga munosabatidan qat’i nazar qonun oldida tengdir.",
+      "3) Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar vijdon erkinligi huquqidan O‘zbekiston fuqarolari bilan teng foydalanadi.",
+      "4) Aholining ko‘pchiligi e’tiqod qiladigan dinga ayrim ustunliklar belgilanishi mumkin.",
+      "5) Hech kim diniy e’tiqodini sabab qilib qonunda belgilangan majburiyatlarni bajarishdan bo‘yin tovlashi mumkin emas."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: fuqarolar «dinga munosabatidan qat’i nazar, qonun oldida tengdir»; chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar vijdon erkinligidan «teng ravishda» foydalanadi; «qonunda belgilangan majburiyatlarni bajarishdan hech kim o‘z diniy e’tiqodlarini sabab qilib bo‘yin tovlashi mumkin emas». Demak, 2, 3, 5 to‘g‘ri. 1-fikr xato — «rasmiy hujjatlarda fuqarolarning dinga nisbatan munosabatini ko‘rsatishga yo‘l qo‘yilmaydi», rozilik istisnosi yo‘q. 4-fikr xato — bir dinga boshqalariga nisbatan ustunlik belgilashga yo‘l qo‘yilmaydi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 6-modda: «Расмий ҳужжатларда фуқароларнинг динга нисбатан муносабатини кўрсатишга йўл қўйилмайди»"
+  },
+  {
+   "id": 1243,
+   "action": "rewrite",
+   "reason": "1 oy, 15 kun, 6 oy, 50 nafar faktlari 1190, 1389, 295 bilan takror; izoh mazmunsiz. 22, 27, 28-moddalardagi ish kunlari muddatlari bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-, 27- va 28-moddalari) Ro‘yxatdan o‘tkazuvchi organning harakati va uni bajarish muddatini moslashtiring.",
+    "payload": {
+     "left": [
+      "Ro‘yxatdan o‘tkazish to‘g‘risidagi qarordan keyin diniy tashkilot ma’lumotlarini reestrga kiritish",
+      "Ro‘yxatdan o‘tkazish rad etilganda murojaat yuboruvchiga xabarnoma yuborish",
+      "Tugatuvchining elektron murojaatidan keyin reestrga tugatilganlik haqidagi yozuvni kiritish",
+      "Tugatuvchi haqidagi ma’lumot va tugatish qarori olingach, reestrga tugatish jarayonidaligi haqida ma’lumot kiritish"
+     ],
+     "right": [
+      "ikki ish kuni ichida",
+      "besh ish kuni ichida",
+      "uch ish kuni ichida",
+      "bir ish kuni ichida"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    "explanation": "22-modda: ro‘yxatdan o‘tkazish to‘g‘risida qaror qabul qilingach, organ «uch ish kuni ichida» ma’lumotlarni reestrga kiritadi; rad etilganda «bir ish kuni ichida» xabarnoma yuboriladi. 27-modda: tugatuvchi haqidagi ma’lumot va qaror olingach, «ikki ish kuni ichida» reestrga tugatish jarayonida ekanligi haqida ma’lumot kiritiladi. 28-modda: tugatuvchining murojaati olingach, reestrga tugatilganlik haqida «besh ish kuni ichida» yozuv kiritiladi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 22, 27, 28-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 22-modda: «уч иш куни ичида», «бир иш куни ичида»; 27-modda: «икки иш куни ичида»; 28-modda: «беш иш куни ичида ёзув киритади»"
+  },
+  {
+   "id": 1382,
+   "action": "rewrite",
+   "reason": "3-fikr juda oson (diniy tashkilot davlat vazifasini bajarmaydi — absurd); 11-modda bo‘yicha fikrlar qonun matnidan bitta element bilan buzildi, litsenziya va rahbar talabi qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Diniy tashkilotni tashkil etishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Diniy tashkilot yuridik shaxsdir.",
+      "2) Diniy tashkilot ta’sis yig‘ilishi o‘tkazilgan kundan e’tiboran tashkil etilgan deb hisoblanadi.",
+      "3) Ta’sis yig‘ilishida (konferensiyasida) ustav qabul qilinadi va rahbar organlar tuziladi.",
+      "4) Diniy ta’lim muassasasi ro‘yxatdan o‘tkazilganidan va vakolatli organning litsenziyasini olganidan keyin faoliyat yuritish huquqini oladi.",
+      "5) Diniy tashkilot rahbari uchun diniy professional ta’lim barcha konfessiyalarda istisnosiz talab etiladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: «Diniy tashkilot ro‘yxatdan o‘tkazilgan paytdan e’tiboran tashkil etilgan deb hisoblanadi. Diniy tashkilot yuridik shaxsdir»; ta’sis yig‘ilishida «ustav qabul qilinadi va rahbar organlar tuziladi»; diniy ta’lim muassasasi «ro‘yxatdan o‘tkazilganidan va vakolatli organning tegishli litsenziyasini olganidan keyin» faoliyat huquqini oladi. Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato — tashkil etilgan payt ta’sis yig‘ilishi emas, ro‘yxatdan o‘tkazilgan payt. 5-fikr xato — diniy ta’limotida professional ta’lim tizimi nazarda tutilmagan konfessiyalar istisno qilingan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 11-modda: «Диний ташкилот рўйхатдан ўтказилган пайтдан эътиборан ташкил этилган деб ҳисобланади. Диний ташкилот юридик шахсдир»"
+  },
+  {
+   "id": 1389,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, stem qisqa va noaniq («murojaat»). 17-moddaning birinchi qismi bo‘yicha aniqlashtirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Diniy tashkilotni tashkil etish bo‘yicha ta’sis yig‘ilishi (konferensiyasi) o‘tkazilgan kundan e’tiboran ___ ichida uni ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaat ro‘yxatdan o‘tkazuvchi organga yuboriladi.",
+    "payload": {
+     "options": [
+      "bir oy",
+      "uch oy",
+      "olti oy",
+      "bir yil"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-moddaning birinchi qismi: ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaat ta’sis yig‘ilishi (konferensiyasi) o‘tkazilgan kundan e’tiboran «olti oy ichida» yuboriladi. Bir oy — ro‘yxatdan o‘tkazish hujjatlarini ko‘rib chiqish (21-modda) va ustav o‘zgarganda qayta ro‘yxatdan o‘tkazish murojaatini yuborish muddati (19-modda); uch oy va bir yil qonunda bu holat uchun belgilanmagan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5491534 17-modda: «...таъсис йиғилиши (конференцияси) ўтказилган кундан эътиборан олти ой ичида ... электрон мурожаат ... юборилади»"
+  },
+  {
+   "id": 1450,
+   "action": "rewrite",
+   "reason": "405 bilan takror (25-modda, taqdimnoma). 26-modda (faoliyatni to‘xtatib turish oqibatlari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Diniy tashkilot faoliyati sud qarori bilan to‘xtatib turilganining oqibatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Tashkilotning hayriya fondlari muassisi sifatidagi huquqlari ham to‘xtatib turiladi.",
+      "2) Mehnat shartnomalari bo‘yicha xarajatlar uchun ham bank omonatlaridan foydalanish taqiqlanadi.",
+      "3) Tashkilotga tadbirlar tashkil etish taqiqlanadi.",
+      "4) Qoidabuzarlik bartaraf etilmasa, ro‘yxatdan o‘tkazuvchi organ tashkilotni o‘z qarori bilan tugatadi.",
+      "5) Belgilangan muddat davomida qoidabuzarlik bartaraf etilsa, muddat tugaganidan keyin tashkilot faoliyatini qaytadan boshlashi mumkin."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "26-modda: faoliyat to‘xtatib turilganda «hayriya fondlari muassisi sifatidagi huquqlari ham to‘xtatib turiladi, unga tadbirlar tashkil etish, bank omonatlaridan foydalanish taqiqlanadi, bundan xo‘jalik faoliyati, mehnat shartnomalari bo‘yicha xarajatlar ... mustasno»; qoidabuzarlik muddat ichida bartaraf etilsa, muddat tugagach faoliyat qaytadan boshlanishi mumkin. Demak, 1, 3, 5 to‘g‘ri. 2-fikr xato — mehnat shartnomalari bo‘yicha xarajatlar istisno qilingan. 4-fikr xato — organ tugatish haqida faqat sudga taqdimnoma kiritishi mumkin; tugatish sud tartibida amalga oshiriladi (27-modda).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 26-modda: «...бундан хўжалик фаолияти, меҳнат шартномалари бўйича харажатлар ... мустасно»"
+  }
+ ]
+}

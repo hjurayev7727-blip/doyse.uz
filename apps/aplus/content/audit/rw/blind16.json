@@ -1,0 +1,851 @@
+{
+ "items": [
+  {
+   "id": 1461,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Namangan viloyatidagi “Nurafshon” mahalliy diniy tashkilotining rahbar organi tashkilot rahbarligiga Ikrom Sobirovni tavsiya qildi. Ikrom oliy yuridik ma’lumotga ega, ammo biror diniy o‘quv yurtini tamomlamagan. Tashkilot mansub bo‘lgan konfessiya ta’limotida ruhoniylarni maxsus tayyorlash tizimi mavjud. Ikrom tashkilot rahbari bo‘la oladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bo‘la oladi — rahbarga faqat oliy ma’lumot talabi qo‘yiladi",
+     "Bo‘la olmaydi — tegishli diniy professional ta’lim talab etiladi",
+     "Bo‘la oladi — Din ishlari bo‘yicha qo‘mita rozilik bersa",
+     "Bo‘la olmaydi — rahbar kamida besh yil imom bo‘lib ishlagan bo‘lishi kerak"
+    ]
+   }
+  },
+  {
+   "id": 1475,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Ro‘yxatdan o‘tkazuvchi organ diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risida qaror qabul qilgach, tashkilot haqidagi ma’lumotlarni diniy tashkilotlar reyestriga qaror qabul qilingan sanadan e’tiboran qancha muddatda kiritadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch ish kuni ichida",
+     "bir ish kuni ichida",
+     "besh ish kuni ichida",
+     "o‘n besh kun ichida"
+    ]
+   }
+  },
+  {
+   "id": 1717,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Diniy tashkilotni tashkil etish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Diniy tashkilot ro‘yxatdan o‘tkazilgan paytdan e’tiboran tashkil etilgan deb hisoblanadi.",
+     "2) Ta’sis yig‘ilishida (konferensiyasida) ustav qabul qilinadi va rahbar organlar tuziladi.",
+     "3) Diniy ta’lim muassasasi ro‘yxatdan o‘tkazilgan kundan boshlab litsenziyasiz faoliyat yuritishi mumkin.",
+     "4) Diniy tashkilot belgilangan tartibda taqdim etiladigan yer uchastkalarida vakolatli organ bilan kelishuvga ko‘ra tashkil etiladi.",
+     "5) Diniy tashkilotni qayta tashkil etish adliya organining qaroriga ko‘ra amalga oshiriladi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 1742,
+   "type": "fill_blank",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Ro‘yxatdan o‘tkazuvchi organ diniy tashkilotni ro‘yxatdan o‘tkazish uchun taqdim etilgan hujjatlarni murojaat olingan kundan e’tiboran ___ muddatda ko‘rib chiqadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh kunlik",
+     "olti oylik",
+     "bir oylik",
+     "ikki oylik"
+    ]
+   }
+  },
+  {
+   "id": 1767,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Diniy tashkilotni qayta ro‘yxatdan o‘tkazish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ustavga o‘zgartish va (yoki) qo‘shimchalar kiritilgan taqdirda diniy tashkilot qayta ro‘yxatdan o‘tkazilishi lozim.",
+     "2) Elektron murojaat rahbar organ ustavga o‘zgartish kiritish to‘g‘risida qaror qabul qilgan kundan e’tiboran bir oy ichida yuboriladi.",
+     "3) Diniy tashkilotning nomi o‘zgarganda murojaatga muhr va shtamp yo‘q qilinganligi to‘g‘risidagi dalolatnoma ilova qilinadi.",
+     "4) Pochta manzili o‘zgarganda diniy tashkilot ro‘yxatdan o‘tkazuvchi organni olti oy ichida xabardor qiladi.",
+     "5) Ro‘yxatdan o‘tkazish to‘g‘risidagi talablar qayta ro‘yxatdan o‘tkazishga nisbatan tatbiq etilmaydi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "1, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2009,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Samarqand viloyati Urgut tumanida doimiy yashovchi, yoshi 25 dan 60 gacha bo‘lgan 45 nafar O‘zbekiston Respublikasi fuqarosi tumanda masjid (mahalliy diniy tashkilot) tuzish tashabbusi bilan chiqdi va hujjatlarni Samarqand viloyati adliya boshqarmasiga yubordi. Qonunning qaysi talabi bajarilmagan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yosh talabi — ta’sischilar yigirma bir yoshga to‘lgan bo‘lishi kerak",
+     "Organ talabi — murojaat Adliya vazirligiga yuborilishi kerak",
+     "Son talabi — ta’sischilar kamida ellik nafar bo‘lishi kerak",
+     "Yashash joyi talabi — ta’sischilar viloyat markazida yashashi kerak"
+    ]
+   }
+  },
+  {
+   "id": 2045,
+   "type": "matching",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Atamani uning qonundagi ta’rifi bilan moslashtiring (o‘ng ustunda bitta ortiqcha ta’rif bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "missionerlik",
+     "prozelitizm",
+     "diniy professional ta’lim",
+     "qonunga xilof diniy faoliyat"
+    ],
+    "right": [
+     "diniy ta’lim muassasalarida o‘quvchilarga muayyan konfessiyaga oid diniy bilimlar berish jarayoni",
+     "ro‘yxatdan o‘tmasdan faoliyat ko‘rsatish yoki diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim berish",
+     "shaxsni o‘z diniga kiritish maqsadida unga diniy qarashlarni majburan singdirish va diniy ta’limotni tarqatish faoliyati",
+     "bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyalarga o‘tkazishga qaratilgan faoliyat shakli",
+     "bir konfessiyaning mahalliy tashkilotlari faoliyatini muvofiqlashtirish uchun tuzilgan diniy tashkilot"
+    ]
+   }
+  },
+  {
+   "id": 2286,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) “Mehr” mahalliy diniy tashkilotining ta’sis yig‘ilishi 2026-yil 10-yanvarda o‘tkazildi, ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaat esa 2026-yil 20-avgustda yuborildi. Qonunning qaysi talabi buzilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Murojaatni ta’sis yig‘ilishidan keyin bir oy ichida yuborish talabi",
+     "Murojaatni ta’sis yig‘ilishidan keyin uch oy ichida yuborish talabi",
+     "Murojaatni ta’sis yig‘ilishidan keyin olti oy ichida yuborish talabi",
+     "Hech qaysi talab buzilmagan — murojaat yuborish muddati qonunda belgilanmagan"
+    ]
+   }
+  },
+  {
+   "id": 2423,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Diniy tashkilotlarni ro‘yxatdan o‘tkazish va akkreditatsiya qilish vakolati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Markaziy boshqaruv organlarini O‘zbekiston Respublikasi Adliya vazirligi ro‘yxatdan o‘tkazadi.",
+     "2) Diniy ta’lim muassasalarini viloyatlar adliya boshqarmalari ro‘yxatdan o‘tkazadi.",
+     "3) Toshkent shahridagi mahalliy diniy tashkilotni Toshkent shahar adliya boshqarmasi ro‘yxatdan o‘tkazadi.",
+     "4) Diniy tashkilotlarning chet el fuqarosi bo‘lgan xodimlarini Adliya vazirligi akkreditatsiya qiladi.",
+     "5) Qoraqalpog‘iston Respublikasidagi mahalliy diniy tashkilotlarni Din ishlari bo‘yicha qo‘mita ro‘yxatdan o‘tkazadi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "1, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2468,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Diniy tashkilotlarning O‘zbekiston Respublikasi bo‘yicha markaziy boshqaruv organi qonunga ko‘ra kamida nechta ma’muriy-hududiy birlikda (Qoraqalpog‘iston Respublikasida, viloyatda, Toshkent shahrida) ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan mahalliy diniy tashkilotlar tomonidan tashkil etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "beshta",
+     "o‘n to‘rtta",
+     "o‘nta",
+     "sakkizta"
+    ]
+   }
+  },
+  {
+   "id": 2504,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) “Ehson” mahalliy diniy tashkiloti tuman hokimligidan shartnoma asosida foydalanib turish uchun bino olgan edi. Keyinchalik tashkilot rahbar organining qarori bilan ixtiyoriy ravishda tugatildi. Bu bino bilan qanday yo‘l tutiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bino avvalgi egasiga qaytariladi",
+     "Bino davlat mulkiga o‘tadi",
+     "Bino markaziy boshqaruv organiga o‘tadi",
+     "Bino ta’sischilar o‘rtasida taqsimlanadi"
+    ]
+   }
+  },
+  {
+   "id": 2683,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) “Iymon” diniy tashkilotining qayta ro‘yxatdan o‘tkazish to‘g‘risidagi murojaati ro‘yxatdan o‘tkazuvchi organga 2026-yil 2-fevralda kelib tushdi. Organ hujjatlarni eng kechi bilan qaysi sanagacha ko‘rib chiqishi lozim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 12-fevral",
+     "2026-yil 2-aprel",
+     "2026-yil 2-mart",
+     "2026-yil 17-fevral"
+    ]
+   }
+  },
+  {
+   "id": 2795,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Sud qarori bilan faoliyati to‘xtatib turilgan diniy tashkilot haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Tashkilotning xayriya fondlari muassisi sifatidagi huquqlari ham to‘xtatib turiladi.",
+     "2) Tashkilotga tadbirlar tashkil etish taqiqlanadi.",
+     "3) Tashkilot bank omonatlaridan mehnat shartnomalari bo‘yicha xarajatlar uchun ham foydalana olmaydi.",
+     "4) Tashkilot bank omonatlaridan jarimalar to‘lash uchun foydalanishi mumkin.",
+     "5) Qoidabuzarlik bartaraf etilmasa, ro‘yxatdan o‘tkazuvchi organ tashkilotni o‘z qarori bilan tugatadi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2860,
+   "type": "fill_blank",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Diniy tashkilot qoidabuzarliklarni taqdimnomada belgilangan muddatda bartaraf etmasa, uning faoliyati prokuratura organlarining yoki ro‘yxatdan o‘tkazuvchi organning taqdimnomasi asosida sud qarori bilan ___ bo‘lgan muddatga to‘xtatib turiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch oygacha",
+     "bir yilgacha",
+     "olti oygacha",
+     "ikki yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 2902,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysilari qonunda diniy tashkilotning majburiyati emas, balki HUQUQI sifatida nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) xayriya faoliyatini amalga oshirish;",
+     "2) adliya organlariga o‘tgan yilgi faoliyati to‘g‘risida har yili axborot taqdim etish;",
+     "3) ustavda ko‘rsatilgan vazifalarni bajarish uchun tadbirkorlik tuzilmalarini tashkil etish;",
+     "4) ziyoratlarni tashkil etish maqsadida xalqaro aloqalar o‘rnatish;",
+     "5) ibodat qilish uchun mo‘ljallangan joylarda qulay shart-sharoitlar yaratish."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2956,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Quyidagi holatlardan qaysilari diniy tashkilotni ro‘yxatdan o‘tkazishni rad etish uchun qonunda nazarda tutilgan asos hisoblanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tashkilot tuzilishidan maqsad konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirish bo‘lsa;",
+     "2) shu tumanda ayni konfessiyaning boshqa mahalliy diniy tashkiloti allaqachon ro‘yxatdan o‘tgan bo‘lsa;",
+     "3) taqdim etilgan ta’sis hujjatlarida atayin noto‘g‘ri axborot mavjudligi aniqlangan bo‘lsa;",
+     "4) ta’sischilarning birortasi ham oliy ma’lumotga ega bo‘lmasa;",
+     "5) tuzilayotgan tashkilot diniy tashkilot sifatida e’tirof etilmagan bo‘lsa."
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "3, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2967,
+   "type": "single",
+   "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Ta’lim tizimi va din munosabatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasida ta’lim tizimi dindan ajratilgan.",
+     "2) Diniy ta’lim muassasalarida o‘qishga fuqarolar umumiy o‘rta, o‘rta maxsus yoki professional ta’lim olganidan keyin qabul qilinadi.",
+     "3) Ota-onalarning roziligi bilan maktablarning o‘quv dasturlariga diniy fanlar kiritilishi mumkin.",
+     "4) Diniy professional ta’lim olgan shaxslar diniy ta’lim muassasalarida diniy fanlarni o‘qitish huquqiga ega.",
+     "5) Diniy ta’lim muassasalariga faqat oliy ta’lim olgan fuqarolar qabul qilinadi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 24,
+   "type": "fill_blank",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Siyosiy partiyalar O‘zbekiston Respublikasi ___ tomonidan ro‘yxatga olinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi",
+     "Markaziy saylov komissiyasi",
+     "Vazirlar Mahkamasi",
+     "Oliy Majlisi Senati"
+    ]
+   }
+  },
+  {
+   "id": 1840,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Siyosiy partiyani ro‘yxatga olish rad etilgan taqdirda bu qaror ustidan belgilangan tartibda qaysi organga shikoyat qilish mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Konstitutsiyaviy sudiga",
+     "O‘zbekiston Respublikasi Bosh prokuraturasiga",
+     "Toshkent shahar sudiga",
+     "O‘zbekiston Respublikasi Oliy sudiga"
+    ]
+   }
+  },
+  {
+   "id": 29,
+   "type": "matching",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 11 va 14-moddalari) Holatni qonunda belgilangan muddat yoki ko‘rsatkich bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ro‘yxatga olish rad etilgach, hujjatlarni muvofiqlashtirib Adliya vazirligiga takror murojaat qilish",
+     "Partiya ustaviga muvofiq tarqalib ketganda oliy organning Adliya vazirligiga xabar qilishi",
+     "Faoliyat to‘xtatib qo‘yilganidan so‘ng taqiqlangan harakatlar takrorlansa, Oliy sud qarori bilan tugatish",
+     "Xalq deputatlari Kengashida partiya guruhini tuzish"
+    ],
+    "right": [
+     "kamida uch nafar deputat birlashganda",
+     "uch kunlik muddat ichida",
+     "xabarnoma olingan kundan bir oy ichida",
+     "olti oy ichida",
+     "bir yil muddat ichida"
+    ]
+   }
+  },
+  {
+   "id": 34,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagi siyosiy partiyalardan qaysilarini tuzish va ularning faoliyat ko‘rsatishi qonunda taqiqlangan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilib qo‘yuvchi;",
+     "2) o‘zini parlamentdagi muxolifat deb e’lon qilgan;",
+     "3) xalqning sog‘lig‘i va ma’naviyatiga tajovuz qiluvchi;",
+     "4) Qonunchilik palatasida fraksiyaga ega bo‘lmagan;",
+     "5) milliy va diniy ruhdagi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 68,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qo‘shni davlatda ro‘yxatdan o‘tgan siyosiy partiya Toshkent shahrida o‘z vakolatxonasini ochib, O‘zbekistonda faoliyat yuritmoqchi. Qonunga ko‘ra bu masala qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bunday bo‘linmani ochishga yo‘l qo‘yilmaydi",
+     "Adliya vazirligida ro‘yxatdan o‘tsa, ochishi mumkin",
+     "Vazirlar Mahkamasi akkreditatsiyasi bilan ochishi mumkin",
+     "Kamida ellik nafar fuqaro qo‘llasa, ochishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 89,
+   "type": "matching",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13, 13¹ va 14-moddalari) Tushunchani uning qonundagi tavsifi bilan moslashtiring (o‘ng ustunda bitta ortiqcha tavsif bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "parlamentdagi ko‘pchilik",
+     "parlamentdagi muxolifat",
+     "partiya guruhi",
+     "siyosiy partiya fraksiyasi"
+    ],
+    "right": [
+     "partiya siyosatini uyushqoqlik bilan o‘tkazish uchun Qonunchilik palatasida partiyadan ko‘rsatilgan deputatlar tuzgan birlashma",
+     "Qonunchilik palatasidagi o‘rinlarning ko‘p qismini egallagan fraksiya (yoki fraksiyalar bloki)",
+     "Senatda viloyat Kengashlari tomonidan saylangan senatorlarning birlashmasi",
+     "Jo‘qorg‘i Kenges yoki xalq deputatlari Kengashida partiyadan ko‘rsatilgan deputatlarning ro‘yxatdan o‘tkazilgan birlashmasi",
+     "yangi shakllantirilgan hukumatning yo‘li va dasturiga qo‘shilmaydigan fraksiyalar"
+    ]
+   }
+  },
+  {
+   "id": 325,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Siyosiy partiya faoliyatini to‘xtatib turish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Qonun buzilganda Adliya vazirligi partiya rahbar organlariga yozma xabar qilib, buzilishlarni bartaraf etish muddatini belgilaydi.",
+     "2) Faoliyatni to‘xtatib turish Adliya vazirligi yoki Bosh prokurorning taqdimnomasiga binoan amalga oshiriladi.",
+     "3) Faoliyatni Konstitutsiyaviy sud uch oygacha muddatga to‘xtatib turishi mumkin.",
+     "4) To‘xtatib turilgan davrda partiyaga tashviqot man qilinadi, biroq u saylovlarda ishtirok etishi mumkin.",
+     "5) To‘xtatib turilgan davrda partiyaga ommaviy axborot vositalaridan foydalanish man qilinadi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 351,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Siyosiy partiyani tuzish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Partiyaga birlashish istagidagi kamida yigirma ming fuqaroning imzosi talab etiladi.",
+     "2) Imzolar kamida beshta hududiy subyektdan yig‘ilishi kifoya.",
+     "3) Partiya tuzish tashabbuskorlari kamida ellik kishidan iborat bo‘lishi lozim.",
+     "4) Ta’sis s’ezdi (konferensiyasi) partiya ustavi va dasturini qabul qiladi, uning saylab qo‘yiladigan organlarini tuzadi.",
+     "5) Tashkiliy qo‘mita o‘z tashabbusi to‘g‘risida Oliy Majlis Qonunchilik palatasiga xabar qiladi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 628,
+   "type": "fill_blank",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Siyosiy partiya tuzish bo‘yicha tashkiliy qo‘mita o‘zi tuzilgan kundan boshlab uzog‘i bilan ___ faoliyat ko‘rsatish huquqiga ega.",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir oy",
+     "uch oy",
+     "olti oy",
+     "bir yil"
+    ]
+   }
+  },
+  {
+   "id": 665,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Siyosiy partiyani ro‘yxatdan o‘tkazish uchun Adliya vazirligiga taqdim etiladigan hujjatlar qatoriga quyidagilardan qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) partiya rahbar organining kamida uch a’zosi imzolagan ariza;",
+     "2) partiyaning barcha a’zolari pasportlarining nusxalari;",
+     "3) ta’sis s’ezdi yoki konferensiyasining bayoni;",
+     "4) partiyaga birlashish istagini bildirgan ellik ming fuqaroning imzolangan ro‘yxati;",
+     "5) ustav va dastur."
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 725,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Siyosiy partiyaga a’zolik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Fuqaro bir paytning o‘zida faqat bitta siyosiy partiyaga a’zo bo‘lishi mumkin.",
+     "2) Partiyaga mansubligiga ko‘ra fuqaroga imtiyoz yoki ustunlik berish taqiqlanadi.",
+     "3) Partiyaga a’zolik jamoaviy tartibda — boshlang‘ich tashkilot ro‘yxati bo‘yicha qayd etiladi.",
+     "4) Prezident vakolat muddati davomida partiyaga a’zolikni to‘xtatib turishi yoki butunlay to‘xtatishi shart.",
+     "5) Prezident vakolat muddati davomida partiya raisi lavozimini saqlab qolishi mumkin."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 883,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) “Baraka” MChJ direktori xodimlarga ish vaqtida o‘zi a’zo bo‘lgan partiya nomidan aholi o‘rtasida siyosiy tashviqot o‘tkazishni topshirdi. Direktorning bu talabiga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy — agar xodimlar bunga oldindan yozma rozilik bergan bo‘lsa",
+     "Qonuniy — faqat rasmiy saylov kampaniyasi davomida o‘tkazilsa",
+     "Qonuniy — agar bu ish uchun xodimlarga alohida haq to‘lansa",
+     "Qonunga zid — xususiy ish beruvchiga bunday talab man etiladi"
+    ]
+   }
+  },
+  {
+   "id": 1028,
+   "type": "fill_blank",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Siyosiy partiya fraksiyasining rahbari O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi ___ tarkibiga kiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "devoni",
+     "Kengashi",
+     "kelishuv komissiyasi",
+     "Hisob palatasi"
+    ]
+   }
+  },
+  {
+   "id": 1116,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Siyosiy partiyalar faoliyatining Konstitutsiyaga, qonunchilikka va o‘z ustavlariga muvofiqligini qaysi organ nazorat qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi",
+     "O‘zbekiston Respublikasi Markaziy saylov komissiyasi",
+     "O‘zbekiston Respublikasi Adliya vazirligi",
+     "O‘zbekiston Respublikasi Hisob palatasi"
+    ]
+   }
+  },
+  {
+   "id": 1127,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Adliya vazirligi “Yangi avlod” siyosiy partiyasini ro‘yxatga olish to‘g‘risidagi qarorni 2026-yil 14-aprelda qabul qildi. Qaror partiya rahbar organiga eng kechi bilan qaysi sanagacha berilishi yoki pochta orqali jo‘natilishi lozim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 15-aprel",
+     "2026-yil 14-may",
+     "2026-yil 24-aprel",
+     "2026-yil 17-aprel"
+    ]
+   }
+  },
+  {
+   "id": 1173,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) “Taraqqiyot” siyosiy partiyasining ta’sis s’ezdi 2026-yil 15-mayda partiya ustavini qabul qildi. Ro‘yxatdan o‘tkazish uchun hujjatlar Adliya vazirligiga eng kechi bilan qaysi sanagacha taqdim etilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 22-may",
+     "2026-yil 15-avgust",
+     "2026-yil 15-iyun",
+     "2026-yil 15-noyabr"
+    ]
+   }
+  },
+  {
+   "id": 1224,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Siyosiy partiyani ro‘yxatga olish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ro‘yxatdan o‘tkazish to‘g‘risidagi ariza u tushgan kundan boshlab bir oy muddat ichida ko‘rib chiqiladi.",
+     "2) Partiya ta’sis s’ezdi o‘tkazilgan kundan e’tiboran yuridik shaxs maqomini oladi.",
+     "3) Ustavga kiritilgan o‘zgartish va qo‘shimchalar ham ustavni ro‘yxatga olish uchun nazarda tutilgan tartib va muddatlarda ro‘yxatdan o‘tkaziladi.",
+     "4) Partiya ro‘yxatga olinganligi to‘g‘risidagi xabar ommaviy axborot vositalarida e’lon qilinadi.",
+     "5) Ro‘yxatga olish to‘g‘risidagi qaror Oliy Majlis Senati tomonidan tasdiqlanadi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1501,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunga ko‘ra siyosiy partiya kimlarning qarashlar, manfaatlar va maqsadlar mushtarakligi asosida tuzilgan ko‘ngilli birlashmasi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "fuqarolar va yuridik shaxslarning",
+     "fuqarolar va chet el fuqarolarining",
+     "faqat respublika fuqarolarining",
+     "O‘zbekistonda yashovchi barcha shaxslarning"
+    ]
+   }
+  },
+  {
+   "id": 1666,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Siyosiy partiyaning faoliyati qaysi paytdan boshlab tugaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy sud qarori qonuniy kuchga kirgan kundan",
+     "partiya oliy organi tarqalish haqida qaror qabul qilgan kundan",
+     "Adliya vazirligining rasmiy xabari OAVda e’lon qilingan kundan",
+     "partiya barcha a’zolari a’zolikdan chiqqan kundan"
+    ]
+   }
+  },
+  {
+   "id": 1738,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Quyidagi ma’lumotlardan qaysi biri qonunga ko‘ra siyosiy partiya ustavida ko‘rsatilishi lozim bo‘lgan ma’lumotlar qatoriga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "partiya rahbar organi joylashgan manzil",
+     "partiya a’zolarining to‘liq ro‘yxati va manzillari",
+     "partiya homiylarining ro‘yxati",
+     "partiya a’zolarining ish joylari"
+    ]
+   }
+  },
+  {
+   "id": 1857,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) 60 nafar tashabbuskor “Mehnat va adolat” partiyasini tuzish uchun tashkiliy qo‘mita tuzdi. Partiyaga birlashish istagini bildirgan 21 500 fuqaroning imzosi Toshkent shahri va sakkizta viloyatdan yig‘ildi, Qoraqalpog‘iston Respublikasidan esa birorta ham imzo yig‘ilmadi. Ta’sis s’ezdi o‘tkazildi. Qonunning qaysi talabi bajarilmagan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tashabbuskorlar soniga oid talab",
+     "Imzolar soniga oid talab",
+     "Imzolarning hududiy tarkibiga oid talab",
+     "Hech qaysi talab buzilmagan — partiya ro‘yxatga olinadi"
+    ]
+   }
+  },
+  {
+   "id": 1950,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Siyosiy partiyalar faoliyatining kafolatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Davlat partiyalarga ustavdagi maqsad va vazifalarini bajarishlari uchun teng huquqiy imkoniyatlar yaratib beradi.",
+     "2) Davlat organlari va mansabdor shaxslarning partiyalar ichki ishlariga aralashishi man etiladi.",
+     "3) Siyosiy partiyalarning davlat organlari faoliyatiga aralashuviga yo‘l qo‘yiladi.",
+     "4) Partiya tashkilotlarining tadbirlari asosan a’zolarning ishdan tashqari vaqtida va partiya mablag‘i hisobidan o‘tkaziladi.",
+     "5) Partiya tadbirlari asosan davlat budjeti mablag‘lari hisobidan moliyalashtiriladi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "1, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1975,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari qonunga ko‘ra siyosiy partiyalarga a’zo bo‘la olmaydi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi Hisob palatasining mansabdor shaxslari;",
+     "2) oliy ta’lim muassasalarining professor-o‘qituvchilari;",
+     "3) O‘zbekiston Respublikasi Milliy gvardiyasi organlari xodimlari;",
+     "4) xususiy korxonalar rahbarlari;",
+     "5) fuqaroligi bo‘lmagan shaxslar."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1981,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Tashkiliy qo‘mita O‘zbekiston Respublikasi Adliya vazirligiga yozma ravishda xabar qilishi lozim bo‘lgan ma’lumotlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) o‘z tashabbusi va qo‘mitaning tarkibi;",
+     "2) partiyaga birlashish istagini bildirgan fuqarolarning imzolangan ro‘yxati;",
+     "3) qo‘mitaning rahbari (yetakchisi) va joylashgan manzili;",
+     "4) partiya dasturining loyihasi;",
+     "5) ta’sis s’ezdi yoki konferensiyasi chaqiriladigan sana."
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2029,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Siyosiy partiyalar o‘z faoliyatini qaysi hujjatlarga muvofiq amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "faqat Konstitutsiya va Adliya vazirligining ko‘rsatma hamda buyruqlari",
+     "Konstitutsiya, ushbu Qonun va Markaziy saylov komissiyasining qaror hamda yo‘riqnomalari",
+     "faqat partiya s’ezdi qabul qilgan ustav va dasturlar",
+     "Konstitutsiya, ushbu Qonun, boshqa qonunchilik hujjatlari va o‘z ustavlari"
+    ]
+   }
+  },
+  {
+   "id": 2074,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) “Ilg‘or avlod” partiyasini tuzish bo‘yicha tashkiliy qo‘mita 2026-yil 2-martda tuzildi va bu haqda Adliya vazirligiga 12-martda yozma xabar berdi. Xabar berish muddati bo‘yicha qonun talabi bajarilganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bajarilgan — xabar o‘n kun ichida berilishi kerak",
+     "Bajarilmagan — xabar yetti kun ichida berilishi kerak edi",
+     "Bajarilgan — xabar bir oy ichida berilishi kerak, muddat o‘tmagan",
+     "Bajarilmagan — xabar uch kun ichida berilishi kerak edi"
+    ]
+   }
+  },
+  {
+   "id": 2133,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) “Yashil vodiy” siyosiy partiyasi barcha hujjatlarni o‘z vaqtida taqdim etdi, ammo xuddi shunday nomdagi jamoatchilik harakati avvalroq ro‘yxatga olingani aniqlandi. Qonunga ko‘ra qanday qaror qabul qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Partiya nomiga tartib raqami qo‘shilgan holda ro‘yxatga olinadi",
+     "Partiya Oliy sud roziligi bilan ro‘yxatga olinadi",
+     "Partiya harakat bilan birlashtirilib ro‘yxatga olinadi",
+     "Ro‘yxatga olish rad etiladi — nom takrorlanmasligi kerak"
+    ]
+   }
+  },
+  {
+   "id": 2248,
+   "type": "fill_blank",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13¹-moddasi) O‘zini parlamentdagi muxolifat deb e’lon qilgan siyosiy partiya fraksiyasining vakillari Qonunchilik palatasining bir nafar qo‘mita raisi va ___ qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir nafar",
+     "ikki nafar",
+     "uch nafar",
+     "to‘rt nafar"
+    ]
+   }
+  },
+  {
+   "id": 2343,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Siyosiy partiyalar mulki va moliyaviy faoliyati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Binolar, nashriyotlar va transport vositalari partiya mulki bo‘lishi mumkin.",
+     "2) Tadbirkorlik faoliyatidan olingan daromadlar partiya a’zolari o‘rtasida taqsimlanishi mumkin.",
+     "3) Tadbirkorlik faoliyati natijalari partiyaning moliyaviy hisobotida aks ettirilishi kerak.",
+     "4) Partiyalar har yili barchaning e’tibori uchun o‘z budjetlarini e’lon qilib boradi.",
+     "5) Partiyalar moliyalashtirish manbalari to‘g‘risida faqat Vazirlar Mahkamasiga hisobot beradi."
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2389,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysi biri qonunda siyosiy partiyaning huquqi sifatida nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "mamlakatdagi boshqa partiya bilan ittifoq (blok) tuzish",
+     "davlat organlari qarorlarining ijrosini to‘xtatib turish",
+     "xorijiy partiyaning bo‘linmasini O‘zbekistonda ochish",
+     "sudyalar va prokurorlarni partiya a’zoligiga qabul qilish"
+    ]
+   }
+  },
+  {
+   "id": 2467,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Viloyat sudining amaldagi sudyasi Aziz Rahimov siyosiy partiyaga a’zo bo‘lish uchun ariza berdi va partiyaning boshlang‘ich tashkiloti uni a’zolikka qabul qildi. Bu holatga qanday huquqiy baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy — fuqaro bir vaqtda bitta partiyaga a’zo bo‘lishi mumkin",
+     "Qonuniy — taqiq faqat Oliy sud sudyalariga nisbatan qo‘yilgan",
+     "Qonunga zid — sudyalar hech qaysi partiyaga a’zo bo‘la olmaydi",
+     "Qonunga zid — buning uchun Adliya vazirligi ruxsati kerak edi"
+    ]
+   }
+  },
+  {
+   "id": 2477,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Siyosiy partiyalar apparati xodimlariga nisbatan qaysi qonunchilik tatbiq etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat fuqarolik xizmati va davlat ijtimoiy ta’minoti to‘g‘risidagi qonunchilik",
+     "harbiy xizmat va unga tenglashtirilgan xizmat to‘g‘risidagi qonunchilik",
+     "faqat partiya ustavi va uning ichki nizomlari",
+     "mehnat, ijtimoiy ta’minot va ijtimoiy sug‘urta to‘g‘risidagi qonunchilik"
+    ]
+   }
+  },
+  {
+   "id": 2555,
+   "type": "single",
+   "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Siyosiy partiyalar qaysi prinsiplar asosida tuziladi va faoliyat ko‘rsatadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) xohish-irodani erkin bildirish;",
+     "2) davlat organlariga bo‘ysunish;",
+     "3) qonuniylik va oshkoralik;",
+     "4) a’zolarning teng huquqliligi va o‘zini o‘zi boshqarish;",
+     "5) partiyaga a’zolikning majburiyligi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  }
+ ]
+}

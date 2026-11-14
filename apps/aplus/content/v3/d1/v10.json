@@ -1,0 +1,186 @@
+{
+  "domain": "d1",
+  "variant": 10,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Muddatidan ilgari saylovlarni o‘tkazish muddatlarini moslashtiring: I — Prezident muddatidan ilgari Prezident saylovini tayinlagan; II — Qonunchilik palatasi Prezident tomonidan tarqatib yuborilgan; III — Qonunchilik palatasi o‘zini o‘zi tarqatib yuborgan; IV — Senat o‘zini o‘zi tarqatib yuborgan.",
+      "statements": [
+        "1) bir oy ichida",
+        "2) ikki oy ichida",
+        "3) uch oy ichida"
+      ],
+      "options": [
+        "I – 3; II – 3; III – 2; IV – 1",
+        "I – 2; II – 3; III – 2; IV – 1",
+        "I – 2; II – 2; III – 3; IV – 1",
+        "I – 2; II – 3; III – 1; IV – 2"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Saylov kodeksining 66-moddasiga ko‘ra Prezident muddatidan ilgari saylov tayinlasa, u ikki oy ichida o‘tkaziladi (uch oy — Prezident vazifalarini bajara olmaydigan holat uchun). 74¹-moddaga ko‘ra QP Prezident tomonidan tarqatilsa — uch oy (Konstitutsiya 111-m. ham), o‘zini o‘zi tarqatsa — ikki oy ichida; 87¹-moddaga ko‘ra Senat o‘zini o‘zi tarqatsa, saylov bir oy ichida o‘tkaziladi.",
+      "source": "Saylov kodeksi, 66, 74¹, 87¹-moddalar; Konstitutsiya, 111-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Muddatidan ilgari saylovlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Muayyan masala bo‘yicha O‘zbekiston qonunida bir qoida, O‘zbekiston Respublikasining xalqaro shartnomasida esa boshqacha qoida belgilangan. Konstitutsiyaga ko‘ra qaysi qoida qo‘llaniladi?",
+      "options": [
+        "xalqaro shartnoma qoidalari",
+        "O‘zbekiston qonuni qoidalari",
+        "taraflar tanlagan qoida",
+        "keyinroq qabul qilingan hujjat qoidasi"
+      ],
+      "answer": {"index": 0},
+      "explanation": "Konstitutsiyaning 15-moddasiga ko‘ra xalqaro shartnomalar huquqiy tizimning tarkibiy qismi bo‘lib, agar xalqaro shartnomada qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi. «Keyinroq qabul qilingan» qoidasi teng kuchli milliy hujjatlar uchun ishlaydi, taraflar tanlovi esa bu ziddiyatni hal qilmaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Xalqaro shartnomalar va qonun nisbati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaga ko‘ra Vazirlar Mahkamasi haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i Vazirlar Mahkamasi tarkibiga o‘z lavozimi bo‘yicha kiradi",
+        "2) Vazirlar Mahkamasi o‘z faoliyatida faqat Prezident oldida javobgar",
+        "3) amaldagi Vazirlar Mahkamasi yangi saylangan Oliy Majlis oldida vakolatlarini soqit qiladi, lekin yangi tarkib shakllanguncha Prezident qaroriga ko‘ra faoliyatini davom ettiradi",
+        "4) Vazirlar Mahkamasining qarorlari faqat davlat organlari uchun majburiy"
+      ],
+      "options": ["1, 2, 3", "3, 4", "1, 3", "1, 4"],
+      "answer": {"index": 2},
+      "explanation": "114-moddaga ko‘ra QR hukumati boshlig‘i VM tarkibiga o‘z lavozimi bo‘yicha kiradi; 116-moddaga ko‘ra VM yangi saylangan Oliy Majlis oldida vakolatlarini soqit qiladi, biroq yangi tarkib shakllanguncha Prezident qaroriga ko‘ra ishlaydi. Shu moddaga ko‘ra VM Oliy Majlis va Prezident oldida javobgar, uning qarorlari esa butun hududdagi barcha organlar, tashkilotlar, mansabdor shaxslar va fuqarolar uchun majburiy.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 114, 116-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Vazirlar Mahkamasining konstitutsiyaviy maqomi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«O‘zbekiston Respublikasining Davlat tili haqida»gi Qonunga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) sudlov ishlarini yuritish davlat tilida yoki o‘sha joydagi ko‘pchilik aholi tilida olib boriladi",
+        "2) xalqaro shartnoma matni, shartnomada boshqacha qoida bo‘lmasa, faqat davlat tilida yoziladi",
+        "3) korxonalar o‘rtasidagi iqtisodiy nizolar taraflarning roziligi bilan boshqa tilda ham ko‘rib chiqilishi mumkin",
+        "4) muayyan millat vakillari zich yashaydigan joylarda mahalliy organlar hujjatlari davlat tilida hamda shu millat tilida qabul qilinadi"
+      ],
+      "options": ["1, 3, 4", "1, 2, 3", "2, 4", "3, 4"],
+      "answer": {"index": 0},
+      "explanation": "Qonunning 11-moddasiga ko‘ra sudlov davlat tilida yoki joydagi ko‘pchilik aholi tilida olib boriladi, iqtisodiy nizolar taraflar roziligi bilan boshqa tilda ko‘rilishi mumkin; 8-moddaga ko‘ra zich yashash joylarida mahalliy hujjatlar ikki tilda qabul qilinadi. 23-moddaga ko‘ra xalqaro shartnoma matni davlat tilida va ahdlashuvchi tomon tilida yoziladi, shuning uchun 2-fikr xato.",
+      "source": "«O‘zbekiston Respublikasining Davlat tili haqida»gi Qonun, 8, 11, 23-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 42,
+      "topic": "Davlat tilining huquqiy tartibi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaviy sud sudyasining daxlsizligi haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) sudya Konstitutsiyaviy sudning roziligisiz jinoiy yoki ma’muriy javobgarlikka tortilishi mumkin emas",
+        "2) sudyaga nisbatan jinoyat ishi faqat Bosh prokuror tomonidan qo‘zg‘atilishi mumkin",
+        "3) sudyaga nisbatan qamoqqa olish ehtiyot chorasi har qanday qasddan jinoyat bo‘yicha qo‘llanilishi mumkin",
+        "4) sudyaning vakolatlari to‘xtatib turilganda unga ish haqi to‘lash ham to‘xtatiladi"
+      ],
+      "options": ["1, 2, 3", "2, 4", "1, 3, 4", "1, 2"],
+      "answer": {"index": 3},
+      "explanation": "Konstitutsiyaviy sud to‘g‘risidagi qonunning 14-moddasiga ko‘ra sudya sudning roziligisiz jinoiy yoki ma’muriy javobgarlikka tortilmaydi, jinoyat ishini faqat Bosh prokuror qo‘zg‘atadi, qamoqqa olish esa faqat o‘ta og‘ir jinoyat yoki odam o‘limiga sabab bo‘lgan boshqa qasddan jinoyat ayblovida mumkin. 15-moddaga ko‘ra vakolatlarni to‘xtatib turish ish haqi to‘lashni to‘xtatmaydi.",
+      "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 14, 15-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 36,
+      "topic": "Konstitutsiyaviy sud sudyasining daxlsizligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekistonda davlat hokimiyatining birdan-bir manbai kim?",
+      "options": [
+        "Oliy Majlis",
+        "Prezident",
+        "xalq",
+        "Konstitutsiya"
+      ],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaning 7-moddasiga ko‘ra xalq davlat hokimiyatining birdan-bir manbaidir. Oliy Majlis va Prezident xalq nomidan ish olib boradigan organlar (10-m.), Konstitutsiya esa oliy yuridik kuchga ega hujjat (15-m.), hokimiyat manbai emas.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 7-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Xalq hokimiyatchiligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Saylov kodeksiga ko‘ra ovoz berish kuni soat 8.00 da saylov uchastkasida nima amalga oshiriladi?",
+      "options": [
+        "Davlat bayrog‘i tantanali ko‘tariladi",
+        "Davlat madhiyasi yangraydi",
+        "Konstitutsiyadan parcha o‘qiladi",
+        "MSK murojaati o‘qib eshittiriladi"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Saylov kodeksining 54-moddasiga ko‘ra ovoz berish kuni soat 8.00 da saylov uchastkasida O‘zbekiston Respublikasining Davlat madhiyasi yangraydi. Bayroq esa binoning ustida va ichida doimiy bo‘lishi shart (50-m.), tantanali ko‘tarish, Konstitutsiya yoki murojaat o‘qish tartibi kodeksda yo‘q.",
+      "source": "Saylov kodeksi, 50, 54-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Davlat ramzlari va ovoz berish tartibi"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Saylov kodeksiga ko‘ra uchastka saylov komissiyasi joylashgan bino qaysilar bilan jihozlangan bo‘lishi SHART? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Davlat bayrog‘i (bino ustida va ichida)",
+        "Davlat gerbi (bino ichida)",
+        "O‘zbekiston Respublikasi Prezidentining portreti",
+        "kuzatuvchilar uchun alohida joylar",
+        "Konstitutsiyaning rasmiy nashri",
+        "nomzodlarning tashviqot plakatlari"
+      ],
+      "answer": {"indexes": [0, 1, 3]},
+      "explanation": "SK 50-moddasiga ko‘ra binoda Davlat bayrog‘i (ustida va ichida), Davlat gerbi (ichida), uchastka raqami ko‘rsatilgan peshlavha, yashirin ovoz berish kabinalari, saylov qutilari, kuzatuvchilar uchun alohida joylar, saylov sanasiga bag‘ishlangan plakatlar va boshqalar bo‘lishi kerak. Prezident portreti va Konstitutsiya nashri ro‘yxatda yo‘q, ovoz berish binosida esa siyosiy tadbirlar va saylov kuni tashviqot taqiqlanadi (44, 49-m.).",
+      "source": "Saylov kodeksi, 44, 49, 50-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Saylov uchastkasini jihozlash"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 25,
+      "topic": "Saylov kampaniyasi muddatlari",
+      "a": {
+        "stem": "Saylov kampaniyasi boshlanganligi tegishli organlar vakolatlari muddati tugashidan kamida necha oy oldin MSK tomonidan e’lon qilinadi?",
+        "kind": "number",
+        "accepted": ["3", "uch", "uch oy", "3 oy"],
+        "show": "3 oy",
+        "explanation": "SK 36-moddasiga ko‘ra saylov kampaniyasi boshlanganligi vakolatlar muddati tugashidan kamida uch oy oldin MSK tomonidan OAVda e’lon qilinadi (muddatidan ilgari saylovlar bundan mustasno).",
+        "source": "Saylov kodeksi, 36-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Jamoatchilik fikri so‘rovlari natijalari va saylov natijalari prognozlarini e’lon qilish saylov kuni va ovoz berish boshlanishidan necha kun oldin taqiqlanadi?",
+        "kind": "number",
+        "accepted": ["1", "bir", "bir kun", "1 kun"],
+        "show": "1 kun",
+        "explanation": "SK 103-moddasiga ko‘ra saylov kuni va ovoz berish boshlanishidan bir kun oldin so‘rovlar natijalari, prognozlar va boshqa tadqiqotlarni, shu jumladan Internetda e’lon qilish taqiqlanadi.",
+        "source": "Saylov kodeksi, 103-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 1,
+      "topic": "Konstitutsiyaviy organlar rahbarlarining muddatlari",
+      "a": {
+        "stem": "Konstitutsiyaga ko‘ra Konstitutsiyaviy sud o‘z tarkibidan raisini va uning o‘rinbosarini necha yillik muddatga saylaydi?",
+        "kind": "number",
+        "accepted": ["5", "besh"],
+        "show": "5 yil",
+        "explanation": "Konstitutsiyaning 132-moddasiga ko‘ra Konstitutsiyaviy sud o‘z tarkibidan raisini va o‘rinbosarini besh yillik muddatga saylaydi (sudyalarning o‘zlari esa 10 yilga saylanadi).",
+        "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 132-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ayni bir shaxs surunkasiga necha muddatdan ortiq Markaziy saylov komissiyasining raisi etib saylanishi mumkin emas?",
+        "kind": "number",
+        "accepted": ["2", "ikki", "ikkita"],
+        "show": "2 muddat",
+        "explanation": "Konstitutsiyaning 129-moddasiga ko‘ra MSK raisi Prezident taqdimiga binoan besh yilga saylanadi va ayni bir shaxs surunkasiga ikki muddatdan ortiq rais etib saylanishi mumkin emas.",
+        "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 129-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1228 @@
+{
+ "batch": 61,
+ "questions": [
+  {
+   "id": 21,
+   "type": "single",
+   "stem": "Xalqaro huquqning asosiy prinsiplariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Davlatlarning suveren tengligi",
+     "Kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik",
+     "Ichki ishlarga aralashmaslik",
+     "Xalqaro majburiyatlarni vijdonan bajarish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 17-moddasi ham shu prinsiplarni takrorlaydi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 28-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 32,
+   "type": "case",
+   "stem": "Bu qanday boshqaruv shakli?",
+   "context": "Bir davlatda hokimiyat merosiy tarzda o‘tadi, ammo hukmdor vakolatlari konstitutsiya bilan cheklangan va parlament mavjud.",
+   "payload": {
+    "options": [
+     "Konstitutsiyaviy monarxiya",
+     "Mutlaq monarxiya",
+     "Prezident respublikasi",
+     "Parlament respublikasi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Meros yo‘li bilan o‘tadigan, lekin konstitutsiya bilan cheklangan hokimiyat — konstitutsiyaviy monarxiya.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 7–8-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 47,
+   "type": "fill_blank",
+   "stem": "Oila qonunchiligida bolaning fikri ___ yoshdan hisobga olinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "14",
+     "16",
+     "7"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10 yosh.",
+   "source_note": "8-sinf darsligi, IV bob (27–33-dars), 31–32-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 57,
+   "type": "single",
+   "stem": "Farzandlarning ota-onasi oldidagi majburiyati konstitutsiyaviy darajada mustahkamlanganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — 80-modda: voyaga yetgan mehnatga layoqatli farzandlar ota-onasi haqida g‘amxo‘rlik qilishga majbur",
+     "Yo‘q — farzandlarning ota-ona haqida g‘amxo‘rlik qilishi faqat axloqiy majburiyat hisoblanadi",
+     "Yo‘q — Konstitutsiyada faqat ota-onalarning farzandlar oldidagi majburiyatlari nazarda tutilgan",
+     "Faqat Oila kodeksida — voyaga yetgan farzandlarning majburiyati Konstitutsiyada nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 80-moddasi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 13-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 59,
+   "type": "single",
+   "stem": "Majburiyatni lozim darajada bajarish nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qarzdor tomonidan har qanday bajarish, shartnoma shartlari va muddatga rioya qilinishidan qat'i nazar",
+     "Qisman bajarish, agar kreditor qolgan qismini talab qilmagan bo‘lsa va muddat o‘tmagan bo‘lsa",
+     "Faqat o‘z vaqtida bajarish, bajarish joyi, usuli va sifati ahamiyatga ega bo‘lmagan holda",
+     "Shartnoma shartlariga, qonun talablariga, muddat, joy va usulga to‘liq muvofiq bajarishni"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Fuqarolik kodeksining majburiyatlarni bajarish bo‘limi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 21-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 60,
+   "type": "single",
+   "stem": "Davlat shakli elementlari va ularning turlarini to‘g‘ri moslashtirgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Boshqaruv shakli — monarxiya, respublika",
+     "Davlat tuzilishi — unitar, federativ",
+     "Siyosiy rejim — demokratik, antidemokratik",
+     "Boshqaruv shakli — unitar, federativ"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. 4 noto‘g‘ri: unitar va federativ — davlat tuzilishi, boshqaruv shakli emas. Bu ikkisini chalkashtirish eng ko‘p uchraydigan xato.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 7–8-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 78,
+   "type": "single",
+   "stem": "Shaxsning huquqiy maqomi nimalardan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqlar, erkinliklar, majburiyatlar va javobgarlik majmuidan",
+     "Faqat majburiyatlar va ularni buzganlik uchun javobgarlikdan",
+     "Faqat huquq va erkinliklardan, majburiyatlar bundan mustasno",
+     "Faqat fuqarolik va unga bog‘liq siyosiy huquqlar majmuidan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3–4-dars: huquqiy maqom — shaxsning huquq, erkinlik, majburiyat va javobgarligi yig‘indisi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 3–4-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 84,
+   "type": "single",
+   "stem": "Birlashish huquqi qanday tashkilotlarga uyushishni qamrab oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat diniy tashkilotlar va ular huzuridagi xayriya jamg‘armalari",
+     "Kasaba uyushmalari, siyosiy partiyalar va boshqa jamoat birlashmalari",
+     "Faqat kasaba uyushmalari, siyosiy partiyalar bundan mustasno",
+     "Faqat siyosiy partiyalar va ular tuzgan saylov bloklari hamda harakatlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 39-moddasi kasaba uyushmalari, siyosiy partiyalar va boshqa jamoat birlashmalariga uyushish huquqini belgilaydi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 19-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 85,
+   "type": "single",
+   "stem": "Birlashgan Millatlar Tashkiloti qachon tashkil etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1966-yil",
+     "1948-yil",
+     "1919-yil",
+     "1945-yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "BMT 1945-yilda tashkil etilgan; undan oldin Millatlar Ligasi (1919) faoliyat yuritgan.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 27-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 87,
+   "type": "matching",
+   "stem": "Soha va voyaga yetmaganlar uchun asosiy yosh chegarasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Jinoiy javobgarlik",
+     "Ma’muriy javobgarlik",
+     "Mehnat shartnomasi",
+     "Nikoh"
+    ],
+    "right": [
+     "18 yosh",
+     "16 yosh",
+     "16 yosh (istisno holatda 15)",
+     "16 yosh (ayrim jinoyatlarda 13–14)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "27–33-darslar: turli sohalarda yosh chegaralari farqlanadi — ularni chalkashtirmaslik kerak.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 98,
+   "type": "single",
+   "stem": "Referendumda ishtirok etgan fuqarolarning necha foizi ijobiy javob berdi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "75,4 %",
+     "90,21 %",
+     "97,3 %",
+     "82,6 %"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "5-dars: referendumda ovoz berishda ishtirok etgan fuqarolarning 90,21 foizi masalaga ijobiy javob berdi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 5-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 137,
+   "type": "single",
+   "stem": "Dalillarni baholash qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ichki ishonch asosida — hech bir dalil oldindan belgilangan kuchga ega emas",
+     "Faqat guvohlar soniga ko‘ra — ko‘proq guvoh tasdiqlagan holat isbotlangan hisoblanadi",
+     "Faqat ekspert xulosasiga ko‘ra — u boshqa dalillardan ustun kuchga ega",
+     "Oldindan belgilangan kuch bo‘yicha — iqror boshqa dalillardan ustun turadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "28-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 28-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 144,
+   "type": "single",
+   "stem": "Jinoyat tushunchasi qanday ta’riflanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonun hujjatlarini har qanday buzish, uning ijtimoiy xavfliligi va aybdan qat’i nazar",
+     "Faqat zo‘ravonlik bilan bog‘liq, shaxsga jismoniy zarar yetkazgan qilmish",
+     "Ma’muriy javobgarlik to‘g‘risidagi kodeks bilan taqiqlangan, jarimaga sazovor qilmish",
+     "Jinoyat kodeksi bilan taqiqlangan, ijtimoiy xavfli, aybli va jazoga sazovor qilmish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 8-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 150,
+   "type": "single",
+   "stem": "Jamiyat tushunchasi nimani bildiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zaro ijtimoiy munosabatlar bilan bog‘langan odamlar birligi",
+     "Faqat qon-qarindoshlik rishtalari bilan bog‘langan oila a’zolari birligi",
+     "Davlat organlari va mansabdor shaxslarning ierarxik tizimi",
+     "Bir hududda yashovchi, o‘zaro aloqasi bo‘lmagan odamlar to‘plami"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-dars: jamiyat — tarixan shakllangan, o‘zaro ijtimoiy munosabatlar bilan bog‘langan odamlar birligi.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 3-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 165,
+   "type": "single",
+   "stem": "Hisob palatasi qanday organ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat byudjeti ijrosi ustidan nazoratni amalga oshiruvchi organ",
+     "Davlat mablag‘larini saqlovchi va kredit beruvchi markaziy bank",
+     "Byudjet nizolarini ko‘rib chiquvchi ixtisoslashtirilgan sud organi",
+     "Davlat byudjetini ijro etuvchi va mablag‘ taqsimlovchi ijro organi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 94-moddasi: Qonunchilik palatasi Hisob palatasi hisobotini ko‘rib chiqadi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 19-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 176,
+   "type": "single",
+   "stem": "O‘zbekiston davlat tuzilishiga ko‘ra qanday davlat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Federativ",
+     "Unitar",
+     "Monarxiya",
+     "Konfederatsiya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O‘zbekiston — unitar davlat: yagona Konstitutsiya, yagona hokimiyat va qonunchilik tizimi.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 7–8-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 204,
+   "type": "single",
+   "stem": "Nikohgacha bo‘lgan mulk va meros tariqasida olingan mulk kimniki?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud har bir holatda belgilaydi",
+     "Shaxsiy mulk bo‘lib qoladi",
+     "Er-xotin o‘rtasida teng bo‘linadi",
+     "Er-xotinning umumiy mulki bo‘ladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Oila kodeksining 25-moddasi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 5-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 210,
+   "type": "single",
+   "stem": "Mayda bezorilik va jinoiy bezorilik qanday farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ikkalasi ham ma’muriy huquqbuzarlik — farq faqat solinadigan jarima miqdorida namoyon bo‘ladi",
+     "Ikkalasi ham jinoyat — mayda bezorilik jinoiy bezorilikning yengil turi sifatida JKda nazarda tutilgan",
+     "Farqi yo‘q — mayda bezorilik va jinoiy bezorilik bir xil qilmishning turli nomlari",
+     "Mayda bezorilik — ma’muriy huquqbuzarlik (MJK 184-modda); jinoiy bezorilik esa ijtimoiy xavfliligi yuqori qilmish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "16-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 16-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 230,
+   "type": "single",
+   "stem": "Aliment to‘lash kelishuvi qanday rasmiylashtiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla fuqarolar yig‘inida yozma dalolatnoma bilan",
+     "Sud qarori bilan, tomonlarning arizasi asosida",
+     "Og‘zaki shaklda, ikki guvoh ishtirokida",
+     "Yozma shaklda notarial tasdiqlangan holda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Oila kodeksi: aliment to‘lash to‘g‘risidagi kelishuv notarial tasdiqdan o‘tadi va ijro hujjati kuchiga ega.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 15-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 232,
+   "type": "single",
+   "stem": "“Individ”, “shaxs” va “fuqaro” tushunchalari qanday farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Individ — biologik mavjudot; shaxs — ijtimoiylashgan inson; fuqaro — davlat bilan huquqiy aloqadagi shaxs",
+     "Ular bir xil ma’noda ishlatiladi — uchala atama ham davlat fuqarosi bo‘lgan insonni bildiradi",
+     "Individ — voyaga yetgan inson; shaxs — bola; fuqaro — muomalaga layoqatli har qanday odam",
+     "Individ — chet el fuqarosi; shaxs — yuridik shaxs; fuqaro — faqat davlat xizmatchisi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1–2-dars: individ biologik, shaxs ijtimoiy, fuqaro esa huquqiy tushuncha.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 1–2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 246,
+   "type": "single",
+   "stem": "Markaziy bank o‘z vazifalarini bajarishda qanday maqomga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident tarkibida",
+     "Oliy Majlisga bo‘ysunadi",
+     "Hukumatga bo‘ysunadi",
+     "Mustaqil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Konstitutsiyaning 151-moddasi: Markaziy bank o‘z vazifalarini bajarishda mustaqildir.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 18-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 248,
+   "type": "single",
+   "stem": "Ikki yoki undan ortiq davlat fuqaroligiga ega chet ellik O‘zbekistonda qaysi davlat fuqarosi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ikkala davlatning ham, fuqarolikdan qat’i nazar teng ravishda",
+     "Tug‘ilgan davlatining, qaysi hujjat bilan kirganidan qat’i nazar",
+     "Qaysi davlat hujjatlari bilan kirgan bo‘lsa, o‘shaning",
+     "O‘zi tanlagan davlatning, yozma ariza berish orqali"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2021-yil 4-iyundagi «Chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarning huquqiy holati to‘g‘risida»gi qonun.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 33-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 251,
+   "type": "single",
+   "stem": "Ma’muriy javobgarlik necha yoshdan boshlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16 yosh",
+     "18 yosh",
+     "21 yosh",
+     "14 yosh"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "29–30-dars: ma’muriy javobgarlik 16 yoshdan boshlanadi.",
+   "source_note": "8-sinf darsligi, IV bob (27–33-dars), 29–30-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 256,
+   "type": "single",
+   "stem": "Soliqning asosiy belgilari qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnomaviylik, ixtiyoriylik va hukumat qarori bilan belgilanishi",
+     "Ixtiyoriylik, qaytariluvchanlik va maqsadli sarflanishi",
+     "Vaqtinchalik, ekvivalentlik va to‘lovchi bilan kelishilishi",
+     "Majburiylik, qaytarilmaslik va qonun bilan belgilanishi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "21-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 21-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 272,
+   "type": "single",
+   "stem": "Nechta davlat O‘zbekistonni mustaqil davlat sifatida tan olgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "150 ga yaqin",
+     "193 ta",
+     "100 ga yaqin",
+     "180 ga yaqin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "31-dars.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 31-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 288,
+   "type": "single",
+   "stem": "Mahalliy davlat hokimiyati vakillik organi qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xalq deputatlari Kengashi",
+     "Fuqarolar yig‘ini Kengashi",
+     "Mahalla oqsoqollar kengashi",
+     "Viloyat (tuman) hokimligi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "120-modda: viloyatlar, tumanlar va shaharlarda xalq deputatlari Kengashlari davlat hokimiyatining vakillik organlaridir.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 31-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 290,
+   "type": "single",
+   "stem": "Yangi tahrirdagi Konstitutsiya qanday yo‘l bilan qabul qilindi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2023-yil 30-aprelda o‘tkazilgan referendum yo‘li bilan",
+     "2023-yil 30-aprelda imzolangan Prezident farmoni bilan",
+     "Konstitutsiyaviy komissiyaning 2023-yil martdagi qarori bilan",
+     "Oliy Majlis palatalarining qo‘shma majlisi qarori bilan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2-dars: 2023-yil 30-aprelda «O‘zbekiston Respublikasi Konstitutsiyasi to‘g‘risida»gi Konstitutsiyaviy qonun loyihasi bo‘yicha referendum o‘tkazildi va Konstitutsiya bevosita fuqarolar tomonidan qabul qilindi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 294,
+   "type": "fill_blank",
+   "stem": "Huquq normasining javobgarlik chorasini belgilovchi elementi — ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "gipoteza",
+     "preambula",
+     "dispozitsiya",
+     "sanksiya"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Sanksiya.",
+   "source_note": "8-sinf darsligi, II bob (10–15-dars), 13-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 298,
+   "type": "single",
+   "stem": "Iste’molchining sud himoyasi qanday imtiyoz bilan ta’minlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Imtiyoz yo‘q",
+     "Sud xarajatlari davlat zimmasida",
+     "Sudsiz hal qilinadi",
+     "Davlat bojini to‘lashdan ozod qilingan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning 29-moddasi va Konstitutsiyaning 55-moddasi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 23-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 303,
+   "type": "single",
+   "stem": "Jamoat xavfsizligiga qarshi jinoyatlarga nimalar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat terrorizm va terrorchilik faoliyatini moliyalashtirish, boshqa qilmishlar bundan mustasno",
+     "Faqat bezorilik va jamoat tartibini buzish, qurol-yarog‘ bilan bog‘liq jinoyatlar esa kirmaydi",
+     "Faqat o‘g‘irlik, talonchilik va bosqinchilik kabi mulkka qarshi qaratilgan jinoyatlar",
+     "Terrorizm, qurol-yarog‘ni noqonuniy saqlash, bezorilik, giyohvand moddalar bilan bog‘liq jinoyatlar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "16-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 16-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 304,
+   "type": "single",
+   "stem": "Voyaga yetmaganlarga nisbatan qanday tarbiyaviy ta’sir choralari qo‘llanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ogohlantirish, nazoratga berish, zararni qoplashni yuklash",
+     "Hech qanday chora — voyaga yetmaganlar javobgarlikdan ozod",
+     "Faqat ozodlikdan mahrum qilish, tarbiya koloniyasida o‘tash bilan",
+     "Faqat jarima va axloq tuzatish ishlari, ota-ona hisobidan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "29–30-dars: ogohlantirish, ota-ona yoki maxsus organ nazoratiga berish, yetkazilgan zararni qoplash majburiyati va shu kabi choralar.",
+   "source_note": "8-sinf darsligi, IV bob (27–33-dars), 29–30-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 307,
+   "type": "single",
+   "stem": "Quyidagilardan qaysi biri davlatning TASHQI funksiyasi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliq yig‘ish",
+     "Xalqaro hamkorlik va mudofaa",
+     "Ekologik nazorat",
+     "Ta’limni rivojlantirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-dars: tashqi funksiyalar — mamlakat mudofaasi, xalqaro hamkorlik, tashqi savdo.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 6-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 321,
+   "type": "single",
+   "stem": "Alimentdan bo‘yin tovlash qanday javobgarlikka olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat intizomiy javobgarlik — ish joyida hayfsan berilishi",
+     "Javobgarlik yo‘q — faqat qarz sud orqali undiriladi",
+     "Faqat fuqaroviy javobgarlik — neustoyka va zarar undirilishi",
+     "Ma’muriy, og‘irlashtiruvchi holatlarda jinoiy javobgarlik"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 12-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 323,
+   "type": "single",
+   "stem": "Atrof-muhitni ifloslantirganlik uchun jinoiy javobgarlik qaysi moddalarda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "JK 242–244",
+     "JK 184–186",
+     "JK 196–199",
+     "JK 97–99"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Jinoyat kodeksining 196–199-moddalari.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 24-§",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 333,
+   "type": "single",
+   "stem": "Dam olish huquqi qanday kafolat bilan mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat xizmatchilariga haq to‘lanadigan har yilgi mehnat ta’tili",
+     "Barcha fuqarolarga yiliga 100 kunlik haq to‘lanadigan ta’til",
+     "Yollanib ishlovchilarga haq to‘lanadigan har yilgi mehnat ta’tili",
+     "Haftada bir kun dam olish, har yilgi ta’til kafolatlanmagan holda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "45-modda: har kim dam olish huquqiga ega; yollanib ishlovchilarga haq to‘lanadigan yillik mehnat ta’tili kafolatlanadi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 20-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 339,
+   "type": "single",
+   "stem": "Yangi tahrirgacha Konstitutsiyaga necha marta o‘zgartirish va qo‘shimcha kiritilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 marta",
+     "12 marta",
+     "8 marta",
+     "16 marta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-dars: 2023-yil 30-aprelgacha Konstitutsiyaga 16 marta o‘zgartirish va qo‘shimcha kiritilgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 349,
+   "type": "single",
+   "stem": "Jinoyat-protsessual qonunchilikning asosiy manbai qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyat kodeksi",
+     "Jinoyat-protsessual kodeksi",
+     "Sudlar to‘g‘risidagi qonun",
+     "Prokuratura to‘g‘risidagi qonun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "25–26-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 25–26-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 361,
+   "type": "single",
+   "stem": "Nomoddiy ne’matlarga nimalar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hayot, sog‘liq, sha’n, qadr-qimmat, ishchanlik obro‘si, ism kabi shaxsiy ne’matlar",
+     "Uy-joy, yer uchastkasi va boshqa ko‘chmas mulk kabi ashyoviy ne’matlar",
+     "Avtomobil, transport vositalari va boshqa ko‘char mulk kabi moddiy ne’matlar",
+     "Aksiya, obligatsiya va boshqa qimmatli qog‘ozlar kabi mulkiy huquqlar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Nomoddiy ne’matlar shaxsdan ajralmas va o‘tkazilmaydi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 18–19-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 366,
+   "type": "single",
+   "stem": "Ekologik huquqbuzarlik uchun javobgarlik qanday turlarga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jinoiy javobgarlik — Jinoyat kodeksining ekologik bobi bo‘yicha",
+     "Faqat ma’muriy javobgarlik va tabiatga yetkazilgan zararni qoplash",
+     "Faqat jarima — ekologik nazorat organlari tomonidan solinadi",
+     "Intizomiy, ma’muriy, fuqaroviy-huquqiy va jinoiy javobgarlik"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "24-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 24-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 369,
+   "type": "single",
+   "stem": "Ariza berilgandan nikoh tuzilishigacha muddat qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "2 oy",
+     "3 oy",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Oila kodeksining 13-moddasi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 3-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 371,
+   "type": "single",
+   "stem": "Oila qonunchiligida bola necha yoshdan o‘z fikrini bildirish huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16 yoshdan",
+     "14 yoshdan",
+     "10 yoshdan",
+     "7 yoshdan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "31–32-dars: 10 yoshga to‘lgan bolaning fikri o‘ziga tegishli masalalarda hisobga olinadi.",
+   "source_note": "8-sinf darsligi, IV bob (27–33-dars), 31–32-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 375,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi qanday organ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nazorat organi — qonunlar ijrosini kuzatuvchi yakkaboshchi organ",
+     "Sud organi — ma’muriy nizolarni hal qiluvchi kollegial organ",
+     "Vakillik organi — xalq tomonidan saylanadigan kollegial organ",
+     "Ijro etuvchi hokimiyatning oliy organi — kollegial organ"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "30-dars: Vazirlar Mahkamasi — Hukumat, ijro etuvchi hokimiyatni amalga oshiradi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 30-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 377,
+   "type": "single",
+   "stem": "Yuridik shaxs deb nimaga aytiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘z mulkiga ega bo‘lgan, o‘z nomidan huquq va majburiyat oladigan, sudda da’vogar va javobgar bo‘la oladigan tashkilotga",
+     "Faqat davlat mulki negizida tuzilgan va davlat nomidan huquq hamda majburiyatlar oladigan davlat korxonasiga",
+     "Har qanday tashkilotga, uning alohida mol-mulki bo‘lishi va sudda da’vogar bo‘la olishidan qat’i nazar",
+     "Faqat foyda olishni asosiy maqsad qilgan, o‘z nomidan bitim tuzadigan tijorat tashkilotiga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Fuqarolik kodeksi: yuridik shaxsning to‘rt belgisi — mulkiy alohidalik, mustaqil javobgarlik, o‘z nomidan ish yuritish, protsessual mustaqillik.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 17-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 385,
+   "type": "single",
+   "stem": "Qonun buzib olingan dalil qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yuridik kuchga ega emas va hukm asosiga qo‘yilishi mumkin emas",
+     "Qisman qabul qilinadi — agar boshqa dalillar bilan tasdiqlansa",
+     "Baribir qabul qilinadi, agar u ish uchun muhim ahamiyatga ega bo‘lsa",
+     "Sud o‘z ixtiyoriga ko‘ra uni qabul qilish yoki qilmaslikni tanlaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Jinoyat-protsessual kodeksining dalillar bo‘limi.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 28-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 387,
+   "type": "single",
+   "stem": "Davlat hokimiyati qanday tarmoqlarga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Rasmiy, norasmiy va jamoatchilik hokimiyati",
+     "Markaziy, mahalliy va o‘zini o‘zi boshqarish",
+     "Ichki, tashqi va xalqaro-huquqiy hokimiyat",
+     "Qonun chiqaruvchi, ijro etuvchi va sud"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Hokimiyatlar bo‘linishi prinsipi: qonun chiqaruvchi, ijro etuvchi va sud hokimiyati.",
+   "source_note": "8-sinf “Davlat va huquq asoslari” darsligi, I bob (1–8-dars), 4–5-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 404,
+   "type": "single",
+   "stem": "Inson huquqlari darslikda qanday tavsiflanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat xalqaro shartnomalarda mustahkamlangan, davlat ratifikatsiya qilgandan keyingina amal qiladigan normalar",
+     "Davlat tomonidan fuqarolarga beriladigan va davlat xohishiga ko‘ra cheklanishi yoki bekor qilinishi mumkin bo‘lgan imtiyozlar",
+     "Qonunda sanab o‘tilgan va insonning jamiyat oldidagi burchlarini belgilovchi majburiyatlar yig‘indisi",
+     "Insonning jamiyatda mavjudligi bilan belgilanadigan, huquqiy jihatdan mustahkamlangan tabiiy va buzilmas erkinliklari"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "17-dars: inson huquqlari — tabiiy va buzilmas erkinliklar, yuridik imkoniyatlar.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 17-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 423,
+   "type": "single",
+   "stem": "Dalil nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har qanday ma’lumot, u qanday tartibda olinganligi va ish uchun ahamiyatidan qat’i nazar",
+     "Qonunda belgilangan tartibda olingan va ish uchun ahamiyatli holatlarni aniqlashga xizmat qiladigan ma’lumotlar",
+     "Faqat guvoh ko‘rsatuvi, u sud majlisida qasamyod ostida berilgan bo‘lsa va boshqa ma’lumotlar bundan mustasno",
+     "Faqat ekspert xulosasi, u ishni hal qilish uchun ahamiyatli holatlarni aniqlashga xizmat qilsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "28-§.",
+   "source_note": "11-sinf «Davlat va huquq asoslari» darsligi, 28-§",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 447,
+   "type": "single",
+   "stem": "BMT Nizomi qaysi yilda imzolangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1966-yil",
+     "1945-yil",
+     "1919-yil",
+     "1948-yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "BMT 1945-yilda tashkil etilgan.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 29-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 457,
+   "type": "single",
+   "stem": "Bolaning ustun manfaati prinsipi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bolaga ota-ona mulkidan alohida ulush ajratilishi va uning mulkiy huquqlari himoyasi",
+     "Bola har qanday masalada mustaqil ravishda sudga murojaat qila olishi",
+     "Bolaga taalluqli har qanday qarorda uning manfaatlari birinchi o‘ringa qo‘yilishi",
+     "Bolaning xohishi har qanday qarorda so‘zsiz va doim bajarilishi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Bola huquqlari konvensiyasi (1989) va Oila kodeksining 68-moddasi shu prinsipga asoslanadi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari» darsligi, 13-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 458,
+   "type": "single",
+   "stem": "Fuqarolarning konstitutsiyaviy burchlari qaysi moddalarda belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "36–40-moddalar",
+     "65–68-moddalar",
+     "19–24-moddalar",
+     "59–64-moddalar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "59–64-moddalar: Konstitutsiya va qonunlarga rioya, meros va tabiatni asrash, soliq to‘lash, Vatanni himoya qilish.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 24-dars",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  }
+ ]
+}

@@ -1,0 +1,1262 @@
+{
+ "batch": 38,
+ "questions": [
+  {
+   "id": 2706,
+   "type": "single",
+   "stem": "Bir xil mazmundagi qayta referendum qachon o‘tkazilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Natijalar e’lonidan 1 yil o‘tgach",
+     "Natijalar e’lonidan 6 oy o‘tgach",
+     "Qayta o‘tkazilmaydi — natija qat’iy",
+     "Natijalar e’lonidan 3 yil o‘tgach"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-modda: bir xil mazmundagi referendum natijalar e’lon qilinganidan keyin bir yil o‘tgach o‘tkazilishi mumkin.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2825,
+   "type": "single",
+   "stem": "Referendum kunida ovoz berish vaqti qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "06:00–22:00",
+     "07:00–19:00",
+     "08:00–20:00",
+     "09:00–21:00"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Rasmiy ovoz berish vaqti — 08:00 dan 20:00 gacha.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 6-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3015,
+   "type": "single",
+   "stem": "Oliy Majlis palatalari referendum tashabbusini qancha muddatda ko‘rib chiqadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 hafta",
+     "2 oy",
+     "1 oy",
+     "1 hafta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonunchilik palatasi va Senat tashabbusni 2 hafta ichida ko‘rib chiqadi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 15,
+   "type": "matching",
+   "stem": "Lavozim va unga saylanish uchun eng kam yoshni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘zbekiston Prezidenti",
+     "Qonunchilik palatasi deputati",
+     "Mahalliy Kengash deputati",
+     "Saylovchi (saylash huquqi)"
+    ],
+    "right": [
+     "35 yosh",
+     "18 yosh",
+     "21 yosh",
+     "25 yosh"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "Yosh chegaralari imtihonda eng ko‘p adashiladigan raqamlar qatoriga kiradi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 46,
+   "type": "single",
+   "stem": "Kim MSK a’zosi bo‘la OLMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Og‘ir va o‘ta og‘ir jinoyat uchun sudlangan shaxslar",
+     "Harbiy xizmatchilar",
+     "Diniy tashkilotlarning professional xizmatchilari",
+     "Nomzod yoki ishonchli vakil sifatida ro‘yxatga olinganlar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "To‘rt toifa ham MSK a’zosi bo‘la olmaydi; shuningdek boshqa saylov komissiyasi yoki siyosiy partiya a’zolari ham.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 3-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 51,
+   "type": "fill_blank",
+   "stem": "Partiya ro‘yxati bo‘yicha mandat olish uchun kamida ___ foiz ovoz kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "7",
+     "3",
+     "5"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7 foiz to‘siq.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 96¹-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 153,
+   "type": "single",
+   "stem": "Senat a’zosining takroriy saylovi qancha muddat ichida o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "15 kun",
+     "2 oy",
+     "7 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Takroriy saylov asosiy saylovdan keyin ko‘pi bilan 15 kunlik muddat ichida o‘tkaziladi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 14-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 352,
+   "type": "single",
+   "stem": "Qaysi saylov to‘g‘ridan-to‘g‘ri emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident saylovi",
+     "Qonunchilik palatasi saylovi",
+     "Senatni shakllantirish",
+     "Mahalliy Kengashlar saylovi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Senat a’zolari mahalliy Kengashlar deputatlari orasidan qo‘shma majlisda saylanadi — bu bilvosita saylov. Qolgan uchtasi bevosita fuqarolar tomonidan amalga oshiriladi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 524,
+   "type": "single",
+   "stem": "Agar faqat bitta partiya 7 % to‘sig‘idan o‘tsa, mandatlar qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Barcha mandatlar o‘sha yagona to‘siqdan o‘tgan partiyaga beriladi",
+     "Mandatlar bo‘sh qoladi va keyingi saylovgacha taqsimlanmaydi",
+     "Saylov o‘tmagan deb topilib, 3 oy ichida qayta o‘tkaziladi",
+     "Eng ko‘p ovoz to‘plagan ikkinchi partiyaga ham taqsimlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Istisno qoidasi: bunday holatda mandatlar ikkinchi o‘rindagi partiyaga ham taqsimlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 96¹-modda",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 554,
+   "type": "single",
+   "stem": "Mahalliy Kengash deputatligiga nomzod uchun eng kam yosh qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "18",
+     "30",
+     "21",
+     "25"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "90-modda: mahalliy Kengash deputatligiga 21 yoshdan kichik bo‘lmagan fuqaro saylanishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 90-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 604,
+   "type": "single",
+   "stem": "Saylov kampaniyasi davrida kim nomzod bo‘la olmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "1, 2, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Harbiy xizmatchilar",
+     "Davlat xavfsizlik xizmati xodimlari",
+     "Diniy tashkilot professional xizmatchilari",
+     "Pensionerlar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Pensionerlarga hech qanday cheklov yo‘q — to‘rtinchi band noto‘g‘ri.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 8-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 648,
+   "type": "single",
+   "stem": "Saylovchilar ro‘yxati umumiy tanishish uchun qachon taqdim etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Saylovga 10 kun qolganida",
+     "Saylov kuni",
+     "Saylovga 30 kun qolganida",
+     "Saylovga 15 kun qolganida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "29-modda: ro‘yxat saylovga 15 kun qolganida hamma tanishib chiqishi uchun taqdim etiladi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 29-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 694,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "65 kun",
+     "45 kun",
+     "35 kun",
+     "15 kun"
+    ],
+    "right": [
+     "Nomzod ko‘rsatish tugallanadi",
+     "Nomzodlarni ro‘yxatga olish tugallanadi",
+     "Nomzod ko‘rsatish boshlanadi",
+     "Saylovchilar ro‘yxati taqdim etiladi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "Barcha muddatlar saylov kunigacha qolgan kunlar bilan hisoblanadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 897,
+   "type": "single",
+   "stem": "Prezidentlikka nomzod uchun qanday talablar belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "35 yoshdan kichik bo‘lmaslik · davlat tilini yaxshi bilish · bevosita saylovgacha kamida 10 yil yashash",
+     "40 yoshdan kichik bo‘lmaslik · davlat tilini yaxshi bilish · bevosita saylovgacha kamida 15 yil yashash",
+     "30 yoshdan kichik bo‘lmaslik · oliy ma’lumotga ega bo‘lish · bevosita saylovgacha kamida 5 yil yashash",
+     "35 yoshdan kichik bo‘lmaslik · davlat tilini bilish talab qilinmaydi · yashash muddati talabi yo‘q"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "61-modda: 35 yosh, davlat tilini yaxshi bilish, kamida 10 yil muqim yashash; vakolat muddati 7 yil, ketma-ket ikki muddatdan ortiq bo‘lmaslik.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 61-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 906,
+   "type": "single",
+   "stem": "Markaziy saylov komissiyasi necha nafar a’zodan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "12",
+     "15",
+     "9"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "MSK 9 nafar a’zodan iborat bo‘lib, doimiy asosda faoliyat yuritadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 3-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1015,
+   "type": "single",
+   "stem": "Saylov uchastkalari saylovga kamida necha kun qolganida tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "60 kun",
+     "70 kun",
+     "40 kun",
+     "80 kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10-modda: kamida 60 kun qolganida. Alohida hollarda (harbiy qism, chet eldagi vakolatxona, olis hudud, qamoqxona) kamida 7 kun qolganida tuzilishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1054,
+   "type": "single",
+   "stem": "Partiya ro‘yxati bo‘yicha mandat olish uchun qancha ovoz to‘plash kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 %",
+     "10 %",
+     "3 %",
+     "5 %"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Yagona saylov okrugi bo‘yicha saylovda ishtirok etganlarning kamida 7 foizi ovozini olgan partiyalar mandatga ega bo‘ladi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 96¹-modda",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1292,
+   "type": "single",
+   "stem": "Partiya nomzod ko‘rsatishi uchun u qachon ro‘yxatga olingan bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Saylov kuni e’lon qilingan kundan kamida 1 yil oldin",
+     "Muddat belgilanmagan — nomzod ko‘rsatish kunigacha yetarli",
+     "Kampaniya boshlanganligi e’lon qilingan kundan kamida 4 oy oldin",
+     "Kampaniya boshlanganligi e’lon qilingan kundan kamida 6 oy oldin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Kampaniya boshlanganligi e’lon qilingan kundan kamida to‘rt oy oldin Adliya vazirligi tomonidan ro‘yxatga olingan partiya nomzod ko‘rsatishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 62 va 68-moddalar",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1364,
+   "type": "fill_blank",
+   "stem": "Saylov kodeksi ___ bob va 103 moddadan iborat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "18",
+     "12",
+     "15",
+     "20"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "18 bob.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1400,
+   "type": "single",
+   "stem": "Saylov o‘tmagan deb qaysi holatda topiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ro‘yxatga kiritilganlarning 33 % dan kami ishtirok etsa",
+     "Ro‘yxatga kiritilganlarning 25 % dan kami ishtirok etsa",
+     "Bunday qoida yo‘q — ishtirok darajasi ahamiyatsiz",
+     "Ro‘yxatga kiritilganlarning 50 % dan kami ishtirok etsa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "96-modda: saylovchilar ro‘yxatiga kiritilganlarning 33 foizdan kami ishtirok etsa, saylov o‘tmagan hisoblanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 96-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1401,
+   "type": "single",
+   "stem": "MSK raisi va o‘rinbosarining guvohnomasini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Senat Raisi",
+     "Adliya vaziri",
+     "Qonunchilik palatasi Spikeri",
+     "Prezident"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Rais va o‘rinbosarining guvohnomasini Prezident imzolaydi; boshqa a’zolarniki esa Qonunchilik palatasi Spikeri va Senat Raisi tomonidan imzolanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 3-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1409,
+   "type": "single",
+   "stem": "Uchastka saylov komissiyasi necha nafar a’zodan iborat bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3–9 nafar",
+     "6–8 nafar",
+     "5–19 nafar",
+     "12–18 nafar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Uchastka komissiyasi rais, o‘rinbosar va kotib bilan birga 5–19 nafar a’zodan iborat bo‘ladi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1410,
+   "type": "single",
+   "stem": "Ayollar kvotasi bo‘yicha nomzodlarning kamida necha foizi ayol bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "50 %",
+     "30 %",
+     "40 %",
+     "20 %"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "70-modda: partiyadan ko‘rsatilgan deputatlikka nomzodlar sonining kamida 40 foizi ayollar bo‘lishi kerak; partiya ro‘yxatida har 5 nafar nomzodning kamida 2 nafari ayol bo‘lishi lozim.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 70-modda",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1427,
+   "type": "single",
+   "stem": "Nomzodlarni ro‘yxatga olish qachon tugallanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Saylovga 45 kun qolganida",
+     "Saylovga 65 kun qolganida",
+     "Saylovga 25 kun qolganida",
+     "Saylovga 35 kun qolganida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Nomzod ko‘rsatish saylovga 65 kun qolganida boshlanib 45 kun qolganida tugaydi; ro‘yxatga olish esa 35 kun qolganida tugallanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1429,
+   "type": "fill_blank",
+   "stem": "Qonunchilik palatasiga ___ ta bir mandatli saylov okrugi tuziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "100",
+     "50",
+     "150",
+     "75"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "75 ta okrug.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 2-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1449,
+   "type": "single",
+   "stem": "Kim nomzod ko‘rsatish huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoat birlashmalari",
+     "Mehnat jamoalari",
+     "Faqat siyosiy partiyalar",
+     "Fuqarolarning tashabbuskor guruhlari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Faqat siyosiy partiyalar nomzod ko‘rsatish huquqiga ega.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 7-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1457,
+   "type": "single",
+   "stem": "MSK a’zosi bo‘lish uchun eng kam yosh va yashash talabi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "18 yosh · O‘zbekistonda yashash talabi qo‘yilmaydi",
+     "21 yosh · oxirgi 3 yil O‘zbekistonda doimiy yashash",
+     "30 yosh · oxirgi 10 yil O‘zbekistonda doimiy yashash",
+     "25 yosh · oxirgi 5 yil O‘zbekistonda doimiy yashash"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "MSK a’zosi 25 yoshdan kichik bo‘lmasligi, qoida tariqasida oliy ma’lumotli, saylovlarni tashkil etish tajribasiga ega va kamida oxirgi besh yil O‘zbekistonda doimiy yashagan bo‘lishi kerak.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 3-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1618,
+   "type": "single",
+   "stem": "Saylov kodeksi nechta bob va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 bob · 110 modda",
+     "15 bob · 96 modda",
+     "18 bob · 103 modda",
+     "12 bob · 85 modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Saylov kodeksi 18 bob va 103 moddadan iborat (2019-yil 25-iyun).",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1629,
+   "type": "single",
+   "stem": "Saylov uchastkasida qancha saylovchi bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida 50, ko‘pi bilan 5000",
+     "Kamida 20, ko‘pi bilan 3000",
+     "Cheklov yo‘q",
+     "Kamida 100, ko‘pi bilan 2000"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qoida tariqasida kamida 20 nafardan ko‘pi bilan 3000 nafargacha saylovchi; uchastkalar saylovga kamida 60 kun qolganida tuziladi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1647,
+   "type": "case",
+   "stem": "Bu talabga javob beradimi?",
+   "context": "Partiya deputatlikka 20 nafar nomzod ko‘rsatdi, ulardan 6 nafari ayol.",
+   "payload": {
+    "options": [
+     "Ha — ayol nomzod ro‘yxat boshida bo‘lsa, soni muhim emas",
+     "Ha — kvota bajarilgan, kamida 30 foiz ayol bo‘lsa yetarli",
+     "Kvota faqat partiya ro‘yxatiga emas, okrugga taalluqli",
+     "Yo‘q — kamida 40 foiz, ya’ni 8 nafar ayol bo‘lishi kerak"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "70-modda: kamida 40 foiz — 20 nafardan 8 nafari ayol bo‘lishi kerak. 6 nafar — 30 foiz, yetarli emas.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 70-modda",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1675,
+   "type": "single",
+   "stem": "Muddatidan oldin ovoz berish qachon boshlanadi va tugaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Saylovga 10 kun qolganda boshlanib 3 kun qolganda tugaydi",
+     "Muddatidan oldin ovoz berish yo‘q",
+     "Saylovga 7 kun qolganda boshlanib 1 kun qolganda tugaydi",
+     "Saylovga 15 kun qolganda boshlanib 5 kun qolganda tugaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "57-modda: muddatidan oldin ovoz berish saylovga 10 kun qolganida boshlanadi va 3 kun qolganida tugaydi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 57-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1712,
+   "type": "case",
+   "stem": "Natija qanday bo‘ladi?",
+   "context": "Saylovda ro‘yxatga kiritilgan saylovchilarning 30 foizi ishtirok etdi. Bir nomzod eng ko‘p ovoz to‘pladi.",
+   "payload": {
+    "options": [
+     "Saylov o‘tmagan deb topiladi — ishtirok 33 foizdan kam",
+     "Takroriy ovoz berish o‘tkaziladi — ikki nomzod o‘rtasida",
+     "MSK natijani o‘zi belgilaydi — ko‘p ovoz olgan g‘olib",
+     "Nomzod saylangan hisoblanadi — ishtirok talabi qo‘yilmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "96-modda: ishtirok 33 foizdan kam bo‘lsa, saylov o‘tmagan hisoblanadi va takroriy saylov tayinlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 96-modda",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1819,
+   "type": "single",
+   "stem": "Kim saylanishi mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar",
+     "Og‘ir va o‘ta og‘ir jinoyat uchun ozodlikdan mahrum etish joylarida saqlanayotgan shaxslar",
+     "Chet el fuqarolari",
+     "Barcha sudlanganlar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "To‘rtinchisi noto‘g‘ri: har qanday sudlangan emas, balki og‘ir va o‘ta og‘ir jinoyat uchun ozodlikdan mahrum etilganlar cheklanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 1-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1822,
+   "type": "single",
+   "stem": "Prezident saylovi uchun saylov okrugi qanday tashkil etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 ta hududiy saylov okrugi — har viloyatda bittadan",
+     "Butun O‘zbekiston hududi — yagona saylov okrugi",
+     "75 ta bir mandatli okrug — Qonunchilik palatasi okruglari",
+     "Har viloyat alohida okrug, Toshkent shahri alohida okrug"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Prezident saylovida butun mamlakat hududi yagona saylov okrugi hisoblanadi. Partiya ro‘yxati bo‘yicha saylovda ham shunday.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 2-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2330,
+   "type": "single",
+   "stem": "Bir mandatli okrugda kim saylangan deb hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Partiya ko‘rsatgan birinchi nomzod",
+     "Eng ko‘p ovoz olgan nomzod",
+     "Qur’a bo‘yicha",
+     "50 % dan ortiq ovoz olgan nomzod"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Har bir bir mandatli okrugdan eng ko‘p ovoz olgan nomzod saylangan deb hisoblanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 13-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2433,
+   "type": "fill_blank",
+   "stem": "Saylov o‘tmagan hisoblanadi, agar ishtirok ___ foizdan kam bo‘lsa.",
+   "context": null,
+   "payload": {
+    "options": [
+     "33",
+     "40",
+     "50",
+     "25"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "33 foiz.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 96-modda",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2535,
+   "type": "single",
+   "stem": "Aholisi 3 million nafardan ortiq viloyat Kengashida nechta deputatlik o‘rni bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "40–50",
+     "50–60",
+     "60–70",
+     "30–40"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Norma: 2 mln gacha — 30–40; 2–3 mln — 40–50; 3 mln dan ortiq — 50–60 o‘rin.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 15-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2643,
+   "type": "single",
+   "stem": "MSK raisi qanday tartibda saylanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident farmoni bilan komissiya majlisisiz 5 yillik muddatga tayinlanadi",
+     "Prezident taqdimnomasiga binoan komissiya majlisida 5 yillik muddatga saylanadi",
+     "Oliy Majlis palatalari qo‘shma majlisida 7 yillik muddatga saylanadi",
+     "Senat Prezident taqdimiga binoan 3 yillik muddatga tasdiqlaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MSK raisi Prezident taqdimnomasiga binoan komissiya a’zolari orasidan besh yillik muddatga komissiya majlisida saylanadi; ayni bir shaxs surunkasiga ikki muddatdan ortiq rais bo‘la olmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 3-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2665,
+   "type": "single",
+   "stem": "MSK saylov yakunlari to‘g‘risidagi qarorni qancha muddatda qabul qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 kundan kechiktirmay",
+     "10 kundan kechiktirmay",
+     "3 kundan kechiktirmay",
+     "5 kundan kechiktirmay"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "97-modda: saylovdan keyin o‘n kundan kechiktirmay.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 97-modda",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2820,
+   "type": "matching",
+   "stem": "Komissiya va uni tuzish muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Hududiy saylov komissiyasi",
+     "Tuman, shahar saylov komissiyasi",
+     "Okrug saylov komissiyasi",
+     "Uchastka saylov komissiyasi"
+    ],
+    "right": [
+     "Saylovga 80 kun qolganida",
+     "Saylovga 70 kun qolganida",
+     "Saylovga 40 kun qolganida",
+     "Saylovga 75 kun qolganida"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "explanation": "Komissiyalar tuzilish muddati bo‘yicha yuqoridan quyiga qarab qisqaradi: 80 → 75 → 70 → 40 kun.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2840,
+   "type": "single",
+   "stem": "Qonunchilik palatasiga saylovda nechta bir mandatli okrug tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "150",
+     "50",
+     "100",
+     "75"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "75 ta hududiy bir mandatli saylov okrugi MSK tomonidan har besh yilda bir marta tuziladi; qolgan 75 mandat partiya ro‘yxati bo‘yicha taqsimlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 2-bob",
+   "difficulty": 2,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2841,
+   "type": "single",
+   "stem": "Qonunchilik palatasi deputati va Senat a’zosi uchun yosh va yashash talabi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "25 yosh · talab yo‘q",
+     "25 yosh · kamida 5 yil",
+     "30 yosh · 10 yil",
+     "21 yosh · 3 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Saylov kuni 25 yoshga to‘lgan va kamida besh yil O‘zbekistonda muqim yashagan fuqaro.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 71 va 77-moddalar",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2940,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Siyosiy partiya Adliya vazirligida saylov kampaniyasi boshlanganligi e’lon qilingan kundan 3 oy oldin ro‘yxatga olindi va nomzod ko‘rsatmoqchi.",
+   "payload": {
+    "options": [
+     "Ha — nomzod ko‘rsatish kunigacha ro‘yxatdan o‘tgan bo‘lsa yetarli",
+     "Yo‘q — kamida 4 oy oldin ro‘yxatga olingan bo‘lishi shart",
+     "Ha — MSK ruxsati bilan, ro‘yxatga olish muddatidan qat’i nazar",
+     "Faqat mahalliy kengashlar saylovida, 2 oy oldin ro‘yxatda bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Kodeks kamida to‘rt oylik muddatni talab qiladi — 3 oy yetarli emas.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 62 va 68-moddalar",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 3001,
+   "type": "single",
+   "stem": "Saylov tizimining asosiy prinsiplariga qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Umumiy saylov huquqi",
+     "Teng saylov huquqi",
+     "To‘g‘ridan-to‘g‘ri saylov",
+     "Yashirin ovoz berish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Saylovlar umumiy, teng va to‘g‘ridan-to‘g‘ri saylov huquqi asosida yashirin ovoz berish yo‘li bilan o‘tkaziladi; ochiqlik va oshkoralik ham prinsip sifatida belgilangan.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 1-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 3003,
+   "type": "single",
+   "stem": "Senat necha nafar hududiy vakildan iborat va nechtasini Prezident tayinlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "36 saylanadi · 9 tayinlanadi",
+     "45 saylanadi · tayinlanmaydi",
+     "30 saylanadi · 10 tayinlanadi",
+     "40 saylanadi · 5 tayinlanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qoraqalpog‘iston, 12 viloyat va Toshkent shahridan 4 nafardan — jami 36 nafar saylanadi; 9 nafarni Prezident tayinlaydi.",
+   "source_note": "O‘zbekiston Respublikasining Saylov kodeksi, joriy tahrir, 14-bob",
+   "difficulty": 3,
+   "document_id": 25,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 124,
+   "type": "case",
+   "stem": "Qanday javobgarlik yuzaga keladi?",
+   "context": "Tadbirkor yillik daromadining bir qismini yashirdi. Yashirilgan summa 1 500 BHM ni tashkil etdi.",
+   "payload": {
+    "options": [
+     "Faqat ogohlantirish — birinchi marta sodir etilgani uchun jinoiy javobgarlik qo‘llanmaydi",
+     "Katta miqdor bo‘lgani uchun jinoiy javobgarlik — 3 yilgacha ozodlikdan mahrum qilish",
+     "Faqat yashirilgan summaning 20 % miqdorida jarima — ma’muriy javobgarlik, jinoiy emas",
+     "Javobgarlik yo‘q — summa to‘langach barcha javobgarlikdan to‘liq ozod qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Jinoyat kodeksining 184-moddasi 1 000 BHM dan ortiq miqdorni jinoiy javobgarlik ostonasi deb belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 188-modda",
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 149,
+   "type": "single",
+   "stem": "Bank va sug‘urta tashkilotlari uchun foyda solig‘i stavkasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 %",
+     "30 %",
+     "20 %",
+     "25 %"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "336-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 336-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 181,
+   "type": "single",
+   "stem": "Soliq tekshiruvining nechta turi mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 ta: kameral, sayyor va mavzuli tekshiruv",
+     "5 ta: kameral, sayyor, mavzuli, audit va xronometraj",
+     "2 ta: kameral va sayyor tekshiruv, mavzuli yo‘q",
+     "4 ta: kameral, sayyor, mavzuli va qarshi tekshiruv"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "167-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 167-modda",
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 182,
+   "type": "single",
+   "stem": "Qo‘shilgan qiymat solig‘i (QQS) asosiy stavkasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 %",
+     "12 %",
+     "15 %",
+     "10 %"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "258-modda: 12 %. Yangi kodeksda 20 % dan 12 % ga pasaytirilgan.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 258-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 301,
+   "type": "single",
+   "stem": "Yangi Soliq kodeksi qachon kuchga kirgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2020-yil 1-yanvar",
+     "2022-yil 1-yanvar",
+     "2018-yil 1-yanvar",
+     "2019-yil 1-iyul"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "O‘RQ-599 bilan 2020-yil 1-yanvardan.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  }
+ ]
+}

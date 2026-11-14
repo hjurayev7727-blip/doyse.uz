@@ -1,0 +1,1340 @@
+{
+ "batch": 49,
+ "questions": [
+  {
+   "id": 3007,
+   "type": "single",
+   "stem": "Konstitutsiyaviy sud sudyalari qancha muddatga saylanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yetti yillik muddatga, bir marta qayta saylanish huquqi bilan",
+     "O‘n yillik muddatga, qayta saylanish huquqisiz",
+     "Muddat cheklanmagan holda, umrbod",
+     "Besh yillik muddatga, qayta saylanish huquqi bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7-moddaning birinchi qismi (2024 yil 12 yanvardagi O‘RQ-895 tahriri): sudyalar qayta saylanish huquqisiz o‘n yillik muddatga saylanadi.",
+   "source_note": "«O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 36,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 16,
+   "type": "single",
+   "stem": "Spiker va uning o‘rinbosarlariga nisbatan qanday umumiy qoidalar amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Deputatlar orasidan yashirin ovoz berish orqali saylanadi",
+     "Vazifasini bajarish davrida siyosiy partiyaga a'zolikni to‘xtatib turadi",
+     "Fraksiya tarkibiga kirishi mumkin emas",
+     "Qonunchilik palatasi qo‘mitalari tarkibiga saylanishi mumkin emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "13 va 15-moddalar Spiker hamda uning o‘rinbosarlariga bir xil talab va taqiqlarni belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 13 va 15-moddalar",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 93,
+   "type": "single",
+   "stem": "Qo‘mitaning davlat organiga yuborilgan qarori bo‘yicha natijalar yoki ko‘rilgan choralar haqida qancha muddatda xabar qilinishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonunda muddat belgilanmagan",
+     "Uzog‘i bilan o‘n kundan kechiktirmay",
+     "Uzog‘i bilan bir oydan kechiktirmay",
+     "Uzog‘i bilan ikki oydan kechiktirmay"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "21-moddaning ikkinchi qismi: agar qarorda boshqacha qoida belgilanmagan bo‘lsa, uzog‘i bilan bir oydan kechiktirmay xabar qilinishi kerak.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 155,
+   "type": "single",
+   "stem": "Qonunchilik palatasi Spikeri quyidagi vakolatlardan qaysilarini amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Palata va uning Kengashi majlislarini chaqiradi hamda ularda raislik qiladi",
+     "Palata qabul qilgan qonunlarni ma'qullash uchun Senatga yuboradi",
+     "Qo‘mitalar va komissiyalar faoliyatini muvofiqlashtirib boradi",
+     "Qonunchilik palatasi devoni faoliyatiga rahbarlikni amalga oshiradi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "14-moddaning 1, 3, 4 va 13-bandlari: sanab o‘tilgan to‘rt vakolatning barchasi Spikerga tegishli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 261,
+   "type": "fill_blank",
+   "stem": "Palatalarning qo‘shma majlisi, agar unda Qonunchilik palatasi deputatlari va Senat a'zolari umumiy sonining kamida ___ hozir bo‘lsa, vakolatli hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "to‘rtdan uch qismi",
+     "uchdan ikki qismi",
+     "uchdan bir qismi",
+     "yarmi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11-moddaning uchinchi qismi: kvorum har bir palata uchun alohida — umumiy sonning kamida uchdan ikki qismi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 486,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi qanday nom bilan ham yuritiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Quyi palata",
+     "Hududiy palata",
+     "Yuqori palata",
+     "Oliy palata"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2-moddada palataga to‘g‘ridan-to‘g‘ri «quyi palata» ta'rifi berilgan; Senat esa yuqori palata hisoblanadi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 504,
+   "type": "single",
+   "stem": "O‘zini parlamentdagi muxolifat deb e'lon qilgan fraksiya qanday qo‘shimcha huquqlarga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Bir nafar qo‘mita raisi va ikki nafar rais o‘rinbosari lavozimini kafolatli egallash",
+     "Muhokama etilayotgan masala yuzasidan alohida fikrini majlis bayonnomasiga kiritish",
+     "«Hukumat soati» doirasida yilning har choragida kamida bitta masala kiritish",
+     "Senat rad etgan qonun bo‘yicha kelishuv komissiyasida kafolatli ishtirok etish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "25¹-moddaning beshinchi qismi muxolifat fraksiyasining oltita kafolatlangan huquqini sanaydi; keltirilgan to‘rttasi ular qatorida.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 25¹-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 740,
+   "type": "case",
+   "stem": "Qonunning taqdiri qanday bo‘ladi?",
+   "context": "Qonunchilik palatasi qabul qilgan qonun belgilangan muddatda Senatga yuborildi. Senatga kelib tushgan kundan e'tiboran oltmish kun o‘tdi, ammo Senat qonunni ma'qullash yoki rad etish to‘g‘risida hech qanday qaror qabul qilmadi.",
+   "payload": {
+    "options": [
+     "Qonun Senat tomonidan ma'qullangan hisoblanib, rasmiy nashrda e'lon qilingan kundan kuchga kiradi",
+     "Qonun qabul qilinmagan hisoblanadi va Qonunchilik palatasi uni qayta ko‘rib chiqishi talab etiladi",
+     "Qonun ikkala palata deputatlari va senatorlaridan teng asosda tuziladigan kelishuv komissiyasiga yuboriladi",
+     "Qonun Qonunchilik palatasi tomonidan imzolanishi va e'lon qilinishi uchun Prezidentga yuboriladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "32-moddaning ikkinchi qismi: Senat belgilangan muddat ichida qaror qabul qilmasa, qonunni Prezidentga Qonunchilik palatasining o‘zi yuboradi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 32-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 898,
+   "type": "case",
+   "stem": "Bu masala qanday tartibda hal etiladi?",
+   "context": "Bosh prokuror Qonunchilik palatasi deputati X.ga nisbatan jinoyat ishi qo‘zg‘atib, uni qamoqqa olishni ko‘zlamoqda. Tergov materiallari tayyor, ammo deputat qarshilik ko‘rsatmoqda.",
+   "payload": {
+    "options": [
+     "Senatning taqdimiga binoan Konstitutsiyaviy sud deputatni daxlsizlik huquqidan mahrum etish to‘g‘risidagi masalani hal etadi",
+     "Bosh prokurorning taqdimiga binoan Qonunchilik palatasi deputatni daxlsizlik huquqidan mahrum etish to‘g‘risidagi masalani hal etadi",
+     "Prokuror jinoyat ishini umumiy tartibda yuritadi, bunda Qonunchilik palatasining roziligi yoki xabardor qilinishi talab etilmaydi",
+     "Adliya vazirining taqdimiga binoan Senat deputatni daxlsizlik huquqidan mahrum etish to‘g‘risidagi masalani hal etadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda deputat daxlsizligini belgilaydi: palataning roziligisiz jinoiy javobgarlikka tortib, qamoqqa olib bo‘lmaydi. 9-moddaning 9-bandi bu masalani hal etishni Qonunchilik palatasining mutlaq vakolatiga kiritadi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 6 va 9-moddalar",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 903,
+   "type": "single",
+   "stem": "Kelishuv komissiyasining xulosasi taqdim etilganidan keyin Qonunchilik palatasi uning takliflarini qancha muddatda ko‘rib chiqishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n kun ichida",
+     "Yigirma kun ichida",
+     "O‘n besh kun ichida",
+     "Besh kun ichida"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "31-moddaning birinchi qismi: xulosa taqdim etilgan kundan e'tiboran o‘n kun ichida ko‘rib chiqilishi va qaror qabul qilinishi kerak.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 31-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 932,
+   "type": "case",
+   "stem": "Palatani tarqatib yuborish mumkinmi?",
+   "context": "Mamlakatda favqulodda holat joriy etilgan. Shu davrda Qonunchilik palatasi tarkibida uning normal faoliyatiga tahdid soluvchi jiddiy ixtiloflar yuzaga keldi.",
+   "payload": {
+    "options": [
+     "Ha — faqat palataning o‘z qarori bilan, deputatlarning uchdan ikki qismi ovozi bilan",
+     "Yo‘q — palata favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas",
+     "Ha — Senat rozilik bergan taqdirda favqulodda holat davrida ham tarqatilishi mumkin",
+     "Ha — Prezident qarori bilan, Konstitutsiyaviy sud bilan maslahatlashgan holda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "34-modda favqulodda holat amal qilayotgan davrda palatani tarqatib yuborishni to‘g‘ridan-to‘g‘ri taqiqlaydi — ixtiloflar bo‘lgan taqdirda ham.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 34-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1043,
+   "type": "single",
+   "stem": "Fraksiya faoliyati qaysi hollarda tugatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Fraksiyaning o‘z tashabbusi bilan",
+     "Qonunchilik palatasining vakolat muddati tugaganda",
+     "Fraksiyaga kiruvchi deputatlar soni uni tuzish uchun zarur miqdordan kamayib ketganda",
+     "Tegishli siyosiy partiyaning faoliyati tugatilganda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "26-moddaning birinchi qismida uchta asos ko‘rsatilgan, ikkinchi qismida esa partiya faoliyati tugatilishi ham fraksiyani tarqatib yuborish asosi sifatida belgilangan.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 26-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1085,
+   "type": "matching",
+   "stem": "Ovozlar miqdorini u talab etiladigan qaror bilan moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Deputatlar umumiy sonining ko‘pchilik ovozi",
+     "Umumiy sonning uchdan ikki qismidan iborat ko‘pchilik",
+     "Umumiy sonning uchdan ikki qismidan ko‘prog‘i",
+     "Qo‘mita jami a'zolarining ko‘pchilik ovozi"
+    ],
+    "right": [
+     "Qo‘mita qarorining qabul qilinishi",
+     "Konstitutsiyaviy qonunning qabul qilinishi",
+     "Spikerni muddatidan ilgari chaqirib olish",
+     "Oddiy qonunning qabul qilinishi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "29, 13 va 21-moddalar. «Uchdan ikki qism» bilan «uchdan ikki qismdan ko‘p» — bir xil emas.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1369,
+   "type": "fill_blank",
+   "stem": "Qonunchilik palatasi deputatlari o‘z vakolatlari davrida ___ faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ilmiy, ijodiy va pedagogik",
+     "ijtimoiy va siyosiy",
+     "tadbirkorlik va xayriya",
+     "davlat va jamoat"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-moddaning to‘rtinchi qismi aynan uchta istisnoni belgilaydi: ilmiy, ijodiy va pedagogik faoliyat.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1477,
+   "type": "single",
+   "stem": "Qonunchilik palatasi Kengashi tarkibiga kimlar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Qonunchilik palatasi Spikeri",
+     "Spikerning o‘rinbosarlari",
+     "Fraksiyalar rahbarlari",
+     "Qonunchilik palatasi qo‘mitalarining raislari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "16-moddaning uchinchi qismi Kengash tarkibini to‘rt toifadan iborat qilib belgilaydi — barcha javoblar to‘g‘ri.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 16-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1499,
+   "type": "single",
+   "stem": "Fraksiya tuzish huquqiga Qonunchilik palatasining kamida necha nafar deputati ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida o‘n besh nafar",
+     "Kamida uch nafar",
+     "Kamida o‘n nafar",
+     "Kamida besh nafar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "24-moddaning birinchi qismi: kamida besh nafar deputat fraksiya tuzish huquqiga ega.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 24-modda",
+   "difficulty": 1,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1505,
+   "type": "single",
+   "stem": "Qonunchilik palatasi qo‘mitasining majlisi qachon vakolatli hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qo‘mita a'zolarining kamida uchdan bir qismi hozir bo‘lsa",
+     "Qo‘mita a'zolarining kamida uchdan ikki qismi hozir bo‘lsa",
+     "Qo‘mitaning barcha a'zolari hozir bo‘lsa",
+     "Qo‘mita a'zolarining kamida yarmi hozir bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "20-modda: qo‘mita majlisi a'zolarning kamida yarmi hozir bo‘lganda vakolatli. Bu palatalarning qo‘shma majlisi kvorumidan (uchdan ikki qism) farq qiladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 20-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1557,
+   "type": "single",
+   "stem": "Qonunchilik palatasi qo‘mitalari to‘g‘risidagi qaysi qoidalar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Qo‘mitalar palataning vakolatlari muddatiga saylanadi",
+     "Qo‘mita raisi, uning o‘rinbosari va a'zolari lavozimlari yaxlit (umumiy) qaror bilan belgilanadi",
+     "Bir nafar qo‘mita raisi va ikki nafar rais o‘rinbosari lavozimi muxolifat fraksiyasi uchun ajratiladi",
+     "Qo‘mita tarkibiga saylanmagan deputat uning ishida maslahat ovozi huquqi bilan ishtirok etishga haqli"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "17-modda barcha to‘rt qoidani belgilaydi; ikkinchi qism 2025-yilgi tahrirda yangilangan.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1565,
+   "type": "single",
+   "stem": "Qonunchilik palatasi va uning organlari majlislarida qaysi mansabdor shaxslar ishtirok etishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Senat Raisi va Bosh vazir",
+     "Konstitutsiyaviy sud, Oliy sud va Sudyalar oliy kengashi raislari",
+     "Bosh prokuror"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "10-moddaning beshinchi qismi sanab o‘tilgan barcha mansabdor shaxslarning ishtirok etishi mumkinligini belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1569,
+   "type": "single",
+   "stem": "Prezident tomonidan qaytarilgan qonun qayta ko‘rib chiqilganda Qonunchilik palatasi qaysi qarorlardan birini qabul qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Qonunni Prezidentning mulohazalari va takliflarini inobatga olgan holda qabul qilish",
+     "Qonunni bundan buyon ko‘rib chiqmaslik",
+     "Qonunni avvalgi qabul qilingan tahririda ma'qullash",
+     "Qonunni Konstitutsiyaviy sudga yuborish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "33-modda aynan uchta variantni belgilaydi; qonunni Konstitutsiyaviy sudga yuborish bu moddada nazarda tutilmagan.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 33-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1579,
+   "type": "single",
+   "stem": "Qonunchilik palatasini tarqatib yuborish to‘g‘risidagi qaysi qoidalar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Qaror Prezident tomonidan Konstitutsiyaviy sud bilan bamaslahat qabul qilinadi",
+     "Palata tarqatib yuborilgan taqdirda yangi saylov uch oy mobaynida o‘tkaziladi",
+     "Palata favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas",
+     "Tarqatib yuborilgan davrda qonunlarni qabul qilishga doir vakolatlarni Senat bajaradi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "34-modda to‘rt qoidaning barchasini belgilaydi; Senat bunda Konstitutsiya va konstitutsiyaviy qonunlarni qabul qila olmaydi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 34-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1589,
+   "type": "single",
+   "stem": "Qonunchilik taklifini qonunchilik tashabbusi tartibida kiritish uchun fuqarolarning kamida qanday soni talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ellik ming nafar",
+     "Ikki yuz ming nafar",
+     "Yuz ming nafar",
+     "Uch yuz ming nafar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "33¹-modda: saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan fuqarolar qonunchilik taklifi kiritishga haqli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 33¹-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1751,
+   "type": "matching",
+   "stem": "Ko‘rsatkichni unga mos muddat bilan moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qonunchilik palatasining vakolat muddati",
+     "Qabul qilingan qonunni Senatga yuborish",
+     "Senat qonunni ko‘rib chiqishi",
+     "Saylovdan keyingi birinchi majlisni chaqirish"
+    ],
+    "right": [
+     "O‘n kundan kechiktirmay",
+     "Besh yil",
+     "Saylovdan so‘ng ikki oydan kechiktirmay",
+     "Oltmish kun ichida"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "5, 29, 32 va 10-moddalar. Bu to‘rt muddat imtihonda eng ko‘p chalkashtiriladigan raqamlar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1784,
+   "type": "single",
+   "stem": "Qonunchilik palatasi necha nafar deputatdan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir yuz nafar",
+     "Bir yuz oltmish nafar",
+     "Ikki yuz nafar",
+     "Bir yuz ellik nafar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-modda: palata bir yuz ellik nafar deputatdan iborat. Bu son 2023-yilgi tahrirda tasdiqlangan.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 1921,
+   "type": "matching",
+   "stem": "Organ yoki mansabdor shaxsni uning vakolati bilan moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Markaziy saylov komissiyasining Raisi",
+     "Qonunchilik palatasi Spikeri",
+     "Qonunchilik palatasi Kengashi",
+     "Qonunchilik palatasi devoni"
+    ],
+    "right": [
+     "Palataning birinchi majlisini ochadi",
+     "Qabul qilingan qonunni Senatga yuboradi",
+     "Palata faoliyatining moddiy-texnika ta'minotini amalga oshiradi",
+     "Qonun loyihasi bo‘yicha mas'ul qo‘mitani belgilaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "10, 14, 28 va 36-moddalar: har bir organ o‘z bosqichida ishtirok etadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2060,
+   "type": "single",
+   "stem": "Qonun Senat tomonidan qancha muddat ichida ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oltmish kun ichida",
+     "Qirq besh kun ichida",
+     "O‘ttiz kun ichida",
+     "To‘qson kun ichida"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "32-modda: Senat qonunni oltmish kun ichida ko‘rib chiqadi; Prezident ham qonunni oltmish kun ichida imzolaydi va e'lon qiladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 32-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2241,
+   "type": "single",
+   "stem": "Qonunchilik palatasi deputati bo‘lish uchun saylov kuni necha yoshga to‘lgan bo‘lish kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yigirma bir yosh",
+     "Yigirma besh yosh",
+     "Yigirma uch yosh",
+     "O‘ttiz yosh"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda: saylov kuni yigirma besh yoshga to‘lgan va kamida besh yil respublika hududida muqim yashayotgan fuqaro deputat bo‘lishi mumkin.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 6-modda",
+   "difficulty": 1,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2334,
+   "type": "single",
+   "stem": "Qonunchilik palatasining saylovdan keyingi birinchi majlisini kim ochadi va Spiker saylangunga qadar unda raislik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Senat Raisi",
+     "Markaziy saylov komissiyasining Raisi",
+     "Deputatlarning eng yoshi ulug‘i"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "10-modda: birinchi majlisni MSK Raisi ochadi va Spiker saylangunga qadar unda raislik qiladi; majlisning o‘zini esa MSK chaqiradi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 10-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2505,
+   "type": "fill_blank",
+   "stem": "Qonunchilik palatasining deputati faqat ___ fraksiyaning a'zosi bo‘lishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir",
+     "ikki",
+     "uch",
+     "istalgan sondagi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "23-modda: deputat faqat bir fraksiyaning a'zosi bo‘ladi va u faqat o‘zini ko‘rsatgan partiya fraksiyasiga kirishi mumkin.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2588,
+   "type": "single",
+   "stem": "Qonunchilik palatasi tarqatib yuborilgan taqdirda yangi saylov qancha muddatda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir oy mobaynida",
+     "Uch oy mobaynida",
+     "Ikki oy mobaynida",
+     "Olti oy mobaynida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "34-modda: tarqatib yuborilganda saylov uch oy mobaynida, palata o‘zini o‘zi tarqatib yuborganda esa ikki oy ichida o‘tkaziladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 34-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2627,
+   "type": "single",
+   "stem": "Qonunchilik tashabbusi huquqiga kimlar ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Davlat hokimiyatining oliy organi orqali Qoraqalpog‘iston Respublikasi",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "27-modda qonunchilik tashabbusi subyektlarini sanaydi. Ombudsman esa 33¹-moddaga ko‘ra faqat qonunchilik taklifini kiritishga haqli, qonun loyihasini emas.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 27 va 33¹-moddalar",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2633,
+   "type": "single",
+   "stem": "Fraksiyaning vakolatlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Majlis kun tartibi va masalalarni ko‘rib chiqish tartibi yuzasidan takliflar kiritish",
+     "Har bir masala yuzasidan muzokaralarda kafolatlangan tarzda so‘z olish huquqidan foydalanish",
+     "Kelishuv komissiyasi va boshqa komissiyalar tuzish to‘g‘risida masala qo‘yish",
+     "Hukumat a'zolarini ularning faoliyati masalalari yuzasidan eshitish to‘g‘risida masala qo‘yish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "25-moddaning 1, 2, 3 va 8-bandlari: keltirilgan to‘rt vakolatning barchasi fraksiyaga tegishli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 25-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2658,
+   "type": "single",
+   "stem": "Qonunchilik palatasining MUTLAQ vakolatlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Davlat byudjetining ijro etilishi ustidan nazoratni amalga oshirish",
+     "Hisob palatasining hisobotini ko‘rib chiqish",
+     "Spiker va uning o‘rinbosarlarini saylash",
+     "Davlat mukofotlari va unvonlarini ta'sis etish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "9-moddaning 1, 2 va 8-bandlari mutlaq vakolatlar. Davlat mukofotlari va unvonlarini ta'sis etish esa 8-moddaga ko‘ra birgalikdagi vakolat.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 8 va 9-moddalar",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2664,
+   "type": "single",
+   "stem": "Ayni bir shaxs surunkasiga necha muddatdan ortiq Qonunchilik palatasining Spikeri bo‘lishi mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir muddatdan ortiq",
+     "Uch muddatdan ortiq",
+     "Cheklov belgilanmagan",
+     "Ikki muddatdan ortiq"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-moddaning ikkinchi qismi (2024-yilgi tahrirda kiritilgan): surunkasiga ikki muddatdan ortiq Spiker bo‘lish taqiqlanadi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2773,
+   "type": "single",
+   "stem": "Qonunchilik palatasi tomonidan qabul qilingan qonun Senatga qancha muddatda yuboriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir oydan kechiktirmay",
+     "Besh kundan kechiktirmay",
+     "O‘n kundan kechiktirmay",
+     "Yigirma kundan kechiktirmay"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "29-modda: qabul qilingan kundan e'tiboran o‘n kundan kechiktirmay Senatga yuboriladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 29-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2942,
+   "type": "single",
+   "stem": "Navbatdagi sessiyalar, qoida tariqasida, qachondan boshlab o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yanvarning birinchi ish kunidan",
+     "Dekabrning birinchi ish kunidan",
+     "Oktabrning birinchi ish kunidan",
+     "Sentyabrning birinchi ish kunidan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "10-modda: navbatdagi sessiyalar sentyabrning birinchi ish kunidan kelgusi yilning iyun oyi oxirgi ish kuniga qadar o‘tkaziladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 2964,
+   "type": "fill_blank",
+   "stem": "Konstitutsiyaviy qonunni qabul qilish hamda unga o‘zgartish va qo‘shimchalar kiritish uchun Qonunchilik palatasi deputatlari umumiy sonining ___ iborat ko‘pchilik ovozi talab qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "to‘rtdan uch qismidan",
+     "uchdan ikki qismidan",
+     "yarmidan ortig‘idan",
+     "uchdan bir qismidan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "29-moddaning uchinchi qismi: Konstitutsiya va konstitutsiyaviy qonunlar uchun kuchaytirilgan ko‘pchilik talab etiladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 29-modda",
+   "difficulty": 3,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 3021,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari Qonunchilik palatasi va Senatning BIRGALIKDAGI vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Konstitutsiyani qabul qilish, unga o‘zgartirish va qo‘shimchalar kiritish",
+     "Xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish",
+     "Markaziy saylov komissiyasini tuzish",
+     "Bosh vazir nomzodini ko‘rib chiqish va ma'qullash"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "8-modda birgalikdagi vakolatlarni sanaydi (1, 3 va 15-bandlar). Bosh vazir nomzodini ma'qullash esa 9-moddaga ko‘ra Qonunchilik palatasining mutlaq vakolati.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 8 va 9-moddalar",
+   "difficulty": 2,
+   "document_id": 37,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 8,
+   "type": "single",
+   "stem": "Palatalarning qo‘shma majlislari qaysi hollarda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "1, 2, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasi Prezidenti qasamyod qilganda",
+     "Prezident mamlakat ijtimoiy-iqtisodiy hayotining, ichki va tashqi siyosatining muhim masalalari yuzasidan nutq so‘zlaganda",
+     "Chet davlatlarning rahbarlari nutq so‘zlaganda",
+     "O‘zbekiston Respublikasining Davlat byudjeti qabul qilinganda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "11-moddaning birinchi qismi aynan uchta holatni sanaydi; byudjet qabul qilish qo‘shma majlis sababi emas. Boshqa masalalar bo‘yicha qo‘shma majlis faqat palatalarning kelishuviga muvofiq o‘tkaziladi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 19,
+   "type": "single",
+   "stem": "Senat o‘zini o‘zi tarqatib yuborgan taqdirda uning yangi tarkibi qancha muddatda shakllantiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir oy ichida",
+     "Uch oy ichida",
+     "To‘rt oy ichida",
+     "Ikki oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "29-moddaning to‘rtinchi qismi: o‘zini o‘zi tarqatib yuborgan taqdirda bir oy ichida yangi tarkib shakllantiriladi — Qonunchilik palatasida bu muddat ikki oyni tashkil etadi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 29-modda",
+   "difficulty": 3,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 111,
+   "type": "fill_blank",
+   "stem": "Senatda doimiy asosda ishlovchi senatorlar senatorlik vakolatlari davrida ___ faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas.",
+   "context": null,
+   "payload": {
+    "options": [
+     "tadbirkorlik va xayriya",
+     "davlat va jamoat",
+     "ilmiy, ijodiy va pedagogik",
+     "ijtimoiy va siyosiy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-moddaning oltinchi qismi aynan uchta istisnoni belgilaydi: ilmiy, ijodiy va pedagogik faoliyat.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 121,
+   "type": "fill_blank",
+   "stem": "Palatalarning qo‘shma majlisi, agar unda tegishincha Senat a'zolari va Qonunchilik palatasi deputatlari umumiy sonining kamida ___ hozir bo‘lsa, vakolatli hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uchdan bir qismi",
+     "to‘rtdan uch qismi",
+     "yarmi",
+     "uchdan ikki qismi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-moddaning uchinchi qismi: kvorum har bir palata uchun alohida — umumiy sonning kamida uchdan ikki qismi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 243,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari Senat va Qonunchilik palatasining BIRGALIKDAGI vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish",
+     "Davlat mukofotlari va unvonlarini ta'sis etish",
+     "O‘zbekiston Respublikasi Markaziy saylov komissiyasini tuzish",
+     "Bosh prokuror lavozimiga nomzodni ko‘rib chiqish va ma'qullash"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "8-moddaning 3, 14 va 15-bandlari birgalikdagi vakolatlardir. Bosh prokuror nomzodini ma'qullash esa 9-moddaning 2-bandiga ko‘ra Senatning mutlaq vakolati.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 8 va 9-moddalar",
+   "difficulty": 2,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 460,
+   "type": "single",
+   "stem": "Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan Senatga teng miqdorda necha kishidan saylanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "To‘rt kishidan",
+     "Uch kishidan",
+     "Olti kishidan",
+     "Ikki kishidan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2-moddaning ikkinchi qismi: deputatlarning qo‘shma majlislarida yashirin ovoz berish yo‘li bilan har bir hududdan to‘rt kishidan saylanadi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 551,
+   "type": "single",
+   "stem": "Senatning necha nafar a'zosi O‘zbekiston Respublikasi Prezidenti tomonidan tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Besh nafar",
+     "Yetti nafar",
+     "To‘qqiz nafar",
+     "O‘n olti nafar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-moddaning uchinchi qismi: alohida xizmat ko‘rsatgan eng obro‘li fuqarolar orasidan to‘qqiz nafar senator Prezident tomonidan tayinlanadi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 557,
+   "type": "fill_blank",
+   "stem": "Konstitutsiyaviy qonunlarni hamda ularga kiritilgan o‘zgartirish va qo‘shimchalarni ma'qullash uchun senatorlar umumiy sonining ___ iborat ko‘pchilik ovozi talab qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uchdan bir qismidan",
+     "uchdan ikki qismidan",
+     "to‘rtdan uch qismidan",
+     "yarmidan ortig‘idan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "23-moddaning beshinchi qismi: Konstitutsiya va konstitutsiyaviy qonunlar uchun kuchaytirilgan ko‘pchilik talab etiladi, oddiy qonun uchun esa oddiy ko‘pchilik yetarli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 630,
+   "type": "single",
+   "stem": "Senatda hududiy mansublikka ko‘ra hamda siyosiy asosda nima tuzishga yo‘l qo‘yilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Komissiyalar",
+     "Guruhlar",
+     "Qo‘mitalar",
+     "Ishchi guruhlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-moddaning oxirgi qismi Senatda guruh tuzishni taqiqlaydi — shu sababli Senatda fraksiya bo‘lmaydi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 672,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi Oliy Majlisining Senati qanday palata hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kasbiy vakillik palatasi",
+     "Quyi palata",
+     "Partiyaviy vakillik palatasi",
+     "Hududiy vakillik palatasi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-moddaning birinchi qismi Senatni Oliy Majlisning yuqori palatasi — hududiy vakillik palatasi deb ta'riflaydi.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 731,
+   "type": "single",
+   "stem": "Senat Raisi va uning o‘rinbosarlariga nisbatan qaysi qoidalar bir xil amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Har ikkalasi ham Prezidentning taqdimiga binoan saylanadi",
+     "Yashirin ovoz berish orqali senatorlar umumiy sonining ko‘pchilik ovozi bilan saylanadi",
+     "Vazifasini bajarish davrida siyosiy partiya va harakatlarga a'zolikni to‘xtatib turadi",
+     "Senatorlar umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan muddatidan ilgari chaqirib olinishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-moddaga ko‘ra Prezidentning taqdimi faqat Senat Raisiga nisbatan qo‘llaniladi; 15-moddada o‘rinbosarlar uchun bunday talab yo‘q. Qolgan uch qoida ikkalasiga ham bir xil tegishli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 13 va 15-moddalar",
+   "difficulty": 3,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  },
+  {
+   "id": 757,
+   "type": "single",
+   "stem": "Senat a'zosining maqomiga oid qaysi qoidalar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Ayni bir shaxs bir paytning o‘zida Senat a'zosi va Qonunchilik palatasi deputati bo‘lishi mumkin emas",
+     "Senat a'zosi daxlsizlik huquqidan foydalanadi",
+     "Senat a'zosiga senatorlik faoliyati bilan bog‘liq xarajatlar belgilangan tartibda qoplanadi",
+     "Senat a'zosi vakolatlari davrida siyosiy partiyaga a'zolikni to‘xtatib turadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-modda dastlabki uch qoidani belgilaydi. Partiyaviy a'zolikni to‘xtatib turish talabi esa 13 va 15-moddalarga ko‘ra faqat Senat Raisi va uning o‘rinbosarlariga taalluqli.",
+   "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 38,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun",
+   "lockType": false
+  }
+ ]
+}

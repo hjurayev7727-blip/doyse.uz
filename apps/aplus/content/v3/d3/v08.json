@@ -1,0 +1,197 @@
+{
+  "domain": "d3",
+  "variant": 8,
+  "closed": [
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "O‘n sakkiz yoshga to‘lmagan xodimlarga oid qaysi fikrlar Mehnat kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "17 yoshli xodimni xizmat safariga yuborish taqiqlanadi",
+        "17 yoshli xodim ehtiyotsizlik bilan yetkazgan zarar uchun to‘liq moddiy javobgar bo‘ladi",
+        "17 yoshli xodimni uning yozma roziligi bilan dam olish kunida ishlatish mumkin",
+        "17 yoshli xodim bilan mehnat shartnomasi ota-onasining roziligisiz haqiqiy emas",
+        "18 yoshgacha bo‘lganlarni tungi kafe va klublardagi ishlarda ishlatish taqiqlanadi",
+        "17 yoshli xodimni yillik mehnat ta’tilidan chaqirib olishga yo‘l qo‘yilmaydi"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          4,
+          5
+        ]
+      },
+      "explanation": "MK 417-moddasiga ko‘ra 18 yoshgacha xodimlarni xizmat safariga yuborish, ish vaqtidan tashqari, tungi, dam olish va bayram kunlaridagi ishlarga jalb qilish taqiqlanadi — rozilik ham buni o‘zgartirmaydi (A to‘g‘ri, C xato). 412-moddaga ko‘ra tungi kafe va klublardagi ishlar taqiqlanadi (E), 418-moddaga ko‘ra ta’tildan chaqirib olish mumkin emas (F). 341-moddaga ko‘ra ular faqat qasd, mastlik, jinoyat yoki ma’muriy huquqbuzarlik holatida to‘liq javobgar (B xato), 118-moddaga ko‘ra 16 yoshdan ota-ona roziligisiz ishga qabul qilinadi (D xato).",
+      "source": "Mehnat kodeksi, 118, 341, 412, 417–418-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "18 yoshgacha xodimlar mehnati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Kompaniya ichki hujjatida ish haqini oyiga bir marta — keyingi oyning 10-kunida to‘lash belgilangan; xodimlar Vazirlar Mahkamasi belgilagan maxsus toifalarga kirmaydi. Mehnat kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+      "options": [
+        "Qonuniy — to‘lov muddatini ichki hujjat erkin belgilaydi",
+        "Noqonuniy — ish haqi har yarim oyda kamida bir marta to‘lanishi kerak",
+        "Noqonuniy — ish haqi har hafta, kamida besh kun oralig‘ida to‘lanishi shart",
+        "Qonuniy, agar kasaba uyushmasi qo‘mitasi bunga rozi bo‘lsa"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "MK 253-moddasiga ko‘ra ish haqi har yarim oyda bir martadan kam bo‘lmagan holda, qoida tariqasida o‘n olti kundan ko‘p bo‘lmagan tanaffus bilan ikki qismga bo‘lib to‘lanadi. Oyiga bir marta to‘lash faqat Vazirlar Mahkamasi belgilagan ayrim toifalar uchun mumkin; kasaba uyushmasi roziligi bu talabni o‘zgartirmaydi.",
+      "source": "Mehnat kodeksi, 253-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Ish haqini to‘lash muddatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Ota-ona o‘rtasida aliment to‘lash haqida kelishuv yo‘q, aliment ixtiyoriy to‘lanmayapti va ota-onadan hech biri sudga murojaat qilmayapti. Oila kodeksiga ko‘ra yana kimlar voyaga yetmagan bolaning ta’minoti uchun aliment undirish haqida da’vo qo‘zg‘atishga haqli?",
+      "options": [
+        "Faqat tuman prokurori",
+        "Mahalla raisi va maktab direktori",
+        "Vasiylik organi va 14 yoshga to‘lgan bola",
+        "Faqat 18 yoshga to‘lgan bolaning o‘zi"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "OK 96-moddasiga ko‘ra ota-onadan hech biri sudga murojaat qilmagan hollarda vasiylik va homiylik organlari, shuningdek o‘n to‘rt yoshga to‘lgan bola voyaga yetmagan bolaning ta’minoti uchun aliment undirish haqida da’vo qo‘zg‘atishga haqli.",
+      "source": "Oila kodeksi, 96-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Voyaga yetmaganlar uchun aliment undirish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Qurilishchi Abdulla 2025-yil martida xorijga ishga ketgan; shu oydan beri undan xabar yo‘q, oxirgi ma’lumot olingan kunni aniqlab bo‘lmaydi, oyi esa ma’lum. Uni bedarak yo‘qolgan deb topish uchun bir yillik muddat qachondan hisoblanadi?",
+      "options": [
+        "2025-yil 1-martdan",
+        "2026-yil 1-yanvardan",
+        "Sudga ariza berilgan kundan",
+        "2025-yil 1-apreldan"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "FK 33-moddasiga ko‘ra oxirgi ma’lumot olingan kunni aniqlab bo‘lmasa, muddat oxirgi ma’lumot olingan oydan keyingi oyning birinchi kunidan, oyni ham aniqlab bo‘lmasa — keyingi yilning 1-yanvaridan boshlanadi. Mart oyi ma’lum, shuning uchun muddat 2025-yil 1-apreldan hisoblanadi.",
+      "source": "Fuqarolik kodeksi, 33-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Bedarak yo‘qolgan deb topish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Hamid vasiyatnomasiz vafot etdi; meros 1,2 mlrd so‘m. Birinchi navbat vorislari — xotini va bitta o‘g‘li. Bundan tashqari vafotiga qadar 3 yil uning qaramog‘ida bo‘lgan va u bilan birga yashagan mehnatga qobiliyatsiz jiyani bor. Jiyanga qancha tegadi?",
+      "options": [
+        "400 mln so‘m",
+        "0 — jiyan birinchi navbatga kirmaydi",
+        "300 mln so‘m",
+        "240 mln so‘m"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "FK 1141-moddasiga ko‘ra meros qoldiruvchining kamida bir yil qaramog‘ida bo‘lib, u bilan birga yashagan mehnatga qobiliyatsiz shaxslar chaqirilgan navbat vorislari bilan birga meros oladi, lekin boshqa vorislar bo‘lsa, ular jami merosning ko‘pi bilan to‘rtdan bir qismini oladi. Teng taqsimlanganda 400 mln bo‘lardi, ammo 1/4 chegarasi tufayli jiyanga 300 mln, xotin va o‘g‘ilga 450 mln so‘mdan tegadi.",
+      "source": "Fuqarolik kodeksi, 1141-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Mehnatga qobiliyatsiz boqimlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Ota-onasi O‘zbekiston fuqaroligidan chiqib, boshqa davlat fuqaroligini olmoqda va 15 yoshli o‘g‘li Timurning fuqaroligini ham o‘zgartirmoqchi. Qonunga ko‘ra bu qanday shartda mumkin?",
+      "options": [
+        "Faqat Timurning yozma roziligi bilan",
+        "Ota-onaning qarori bilan, Timurning roziligisiz",
+        "Faqat Timur 18 yoshga to‘lganda",
+        "Faqat vasiylik organining ruxsati bilan"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "Qonunning 36-moddasiga ko‘ra ota-onasining fuqaroligi o‘zgarganda yoki bola farzandlikka olinganda o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolaning fuqaroligi faqat uning yozma roziligi bilan o‘zgartirilishi mumkin.",
+      "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 32, 36-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 11,
+      "topic": "Bolaning fuqaroligini o‘zgartirishda rozilik"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "17 yoshli Sherzodning ish vaqtining uchdan bir qismi yuk tashishdan iborat. U qiyaligi 0,01 dan oshmaydigan notekis yo‘lda ikki g‘ildirakli aravachada eng ko‘pi bilan qancha yuk tashishi mumkin?",
+      "options": [
+        "39 kg",
+        "47 kg",
+        "67 kg",
+        "13 kg"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Nizom ilovasiga ko‘ra ikki g‘ildirakli aravachada o‘g‘il bolalar uchun norma 47 kg gacha (tekis yo‘lda qiyalik 0,02 gacha, notekis yo‘l va ko‘priklarda 0,01 gacha); qizlarga bunday aravacha ruxsat etilmaydi. 39 kg — bir g‘ildirakli, 67 kg — uch va to‘rt g‘ildirakli aravacha, 13 kg — qo‘lda tashish normasi.",
+      "source": "18 yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi Nizom, 3-band va ilova · 01.09.2026 holatiga ko‘ra",
+      "document_number": 41,
+      "topic": "Aravachada yuk tashish normasi"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 10,
+      "topic": "Topilma",
+      "a": {
+        "stem": "Topilmani uni olishga haqli shaxsga qaytargan topuvchi ashyo qiymatining necha foizigacha miqdorda mukofot talab qilishga haqli?",
+        "kind": "number",
+        "accepted": [
+          "20",
+          "20%",
+          "yigirma"
+        ],
+        "show": "20 foiz",
+        "explanation": "FK 194-moddasiga ko‘ra topuvchi ashyo qiymatining yigirma foizigacha mukofot talab qilishi mumkin; topilma haqida xabar qilmagan yoki uni yashirishga uringan shaxsda bu huquq vujudga kelmaydi.",
+        "source": "Fuqarolik kodeksi, 194-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ashyo binoda yoki transportda topilgan bo‘lsa, u kimga topshirilishi lozim? (2–5 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "bino yoki transport egasiga",
+          "bino yoki transport vositasi egasiga",
+          "binoning yoki transport vositasining egasiga",
+          "bino egasiga",
+          "transport vositasi egasiga",
+          "bino yoki transport vositasining egasi",
+          "bino yoki transport egasi"
+        ],
+        "show": "Bino yoki transport vositasining egasiga",
+        "explanation": "FK 192-moddasiga ko‘ra binoda yoki transportda topilgan ashyo shu bino yoki transport vositasining egasi bo‘lmish shaxsga topshiriladi va u topuvchining huquq va majburiyatlarini oladi.",
+        "source": "Fuqarolik kodeksi, 192-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 26,
+      "topic": "Jismoniy shaxslarning soliq rezidentligi",
+      "a": {
+        "stem": "Jismoniy shaxs O‘zbekistonning soliq rezidenti deb e’tirof etilishi uchun ketma-ket 12 oylik davrda O‘zbekistonda jami necha kalendar kundan KO‘PROQ bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": [
+          "183"
+        ],
+        "show": "183 kun",
+        "explanation": "SK 30-moddasiga ko‘ra soliq davri boshlanadigan yoki tugaydigan istalgan ketma-ket o‘n ikki oylik davrda jami bir yuz sakson uch kalendar kundan ko‘proq O‘zbekistonda bo‘lgan jismoniy shaxs soliq rezidenti hisoblanadi.",
+        "source": "Soliq kodeksi, 30-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Rezident jismoniy shaxsning ish haqi tarzidagi daromadiga necha foizlik stavkada soliq solinadi?",
+        "kind": "number",
+        "accepted": [
+          "12",
+          "12%"
+        ],
+        "show": "12 foiz",
+        "explanation": "SK 381-moddasiga ko‘ra rezident jismoniy shaxsning daromadlariga 12 foizlik stavka qo‘llaniladi; dividend va foizlar esa 5 foizda soliqqa tortiladi.",
+        "source": "Soliq kodeksi, 381-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

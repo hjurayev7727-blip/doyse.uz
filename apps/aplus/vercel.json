@@ -1,0 +1,36 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": [
+    "fra1"
+  ],
+  "crons": [
+    {
+      "path": "/api/cron/kurs",
+      "schedule": "0 1 * * *"
+    },
+    {
+      "path": "/api/cron/eslatma?slot=morning",
+      "schedule": "0 3 * * *"
+    },
+    {
+      "path": "/api/cron/eslatma?slot=evening",
+      "schedule": "0 15 * * *"
+    },
+    {
+      "path": "/api/cron/kanal",
+      "schedule": "0 7 * * *"
+    },
+    {
+      "path": "/api/cron/kanal",
+      "schedule": "0 8 * * *"
+    },
+    {
+      "path": "/api/cron/natija",
+      "schedule": "30 15 * * *"
+    },
+    {
+      "path": "/api/cron/natija",
+      "schedule": "45 16 * * *"
+    }
+  ]
+}

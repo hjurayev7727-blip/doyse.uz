@@ -1,0 +1,1294 @@
+{
+ "batch": 36,
+ "questions": [
+  {
+   "id": 1273,
+   "type": "single",
+   "stem": "Ombudsmainga murojaat etish uchun davlat boji to'lanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, belgilangan miqdorda",
+     "Yo'q, bepul",
+     "Faqat yuridik shaxslar uchun",
+     "Faqat xorijiy fuqarolar uchun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsmainga murojaat bepul; davlat boji talab qilinmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1286,
+   "type": "fill_blank",
+   "stem": "Ombudsman ___ yil muddatga saylanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "7",
+     "4",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5 yil.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1309,
+   "type": "matching",
+   "stem": "Ombudsman vakolati va uni qo'llash sohasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Huquq buzilishini tekshirish",
+     "Tavsiya berish",
+     "Yillik hisobot",
+     "Xalqaro hamkorlik"
+    ],
+    "right": [
+     "Davlat organlari va mansabdor shaxslar",
+     "Oliy Majlisga taqdim",
+     "Qonunchilikni yaxshilash bo'yicha",
+     "BMT va NHRI tarmog'i bilan"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "O'RQ-1002: Ombudsmanining vakolatlari keng, ammo majburiy emas (kvazijuditsial).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1379,
+   "type": "matching",
+   "stem": "Ombudsmanining kafolati va huquqiy asosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Daxlsizlik kafolati",
+     "Mustaqillik kafolati",
+     "Sirlilik kafolati",
+     "Vakolat kafolati"
+    ],
+    "right": [
+     "Murojaat egasi ma'lumotlari himoyasi",
+     "Alohida byudjet, davlatdan mustaqillik",
+     "Lavozimda jinoiy ta'qibdan himoya",
+     "Qonunda belgilangan cheksiz tekshiruv huquqi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "explanation": "O'RQ-1002: Ombudsmanining samarali ishlashi uchun qonuniy kafolatlar muhim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1390,
+   "type": "single",
+   "stem": "Ombudsman Parij Prinsiplari talabiga muvofiq akkreditlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q",
+     "Ha",
+     "Faqat 2023-yildan",
+     "Akkreditatsiya kerak emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: O'zbekiston Ombudsmani Parij Prinsiplari asosida faoliyat ko'rsatadi — BMT tomonidan tan olingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1453,
+   "type": "matching",
+   "stem": "Ombudsmanning kafolati va huquqiy asosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Daxlsizlik",
+     "Lavozimdan chetlatish",
+     "Mustaqillik",
+     "Moliyaviy ta'minot"
+    ],
+    "right": [
+     "Davlat byudjeti hisobidan",
+     "Faqat Oliy Majlis qarori bilan",
+     "Deputatlarga tenglashtirilgan",
+     "Hech bir organiga bo'ysunmaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   "explanation": "O'RQ-1002: Ombudsman mustaqilligi ta'minlash uchun bir qator kafolatlar belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1483,
+   "type": "single",
+   "stem": "Ombudsmainga anonimlik shart qo'yiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, murojaat faqat anonim tarzda qabul qilinadi",
+     "Yo'q, murojaat esa egasi ko'rsatilishi kerak",
+     "Ixtiyoriy — anonim murojaat ham to'liq ko'riladi",
+     "Faqat elektron murojaatda egasi ko'rsatilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: murojaatda murojaat egasining ismi ko'rsatilishi shart; anonim murojaatlar ko'rib chiqilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1507,
+   "type": "single",
+   "stem": "Ombudsmaniga anonimlik shart qo'yiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, barcha shikoyatlar anonimlik bilan",
+     "Yo'q, shikoyatchi o'z ismini ko'rsatishi shart",
+     "Ha, faqat davlat sirlariga oid",
+     "Yo'q, faqat elektron shaklda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: anonimlik taqiqlangan — shikoyatchi o'z ismini ko'rsatishi shart, aks holda shikoyat ko'rib chiqilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1531,
+   "type": "single",
+   "stem": "Ombudsmanining daxlsizlik kafolati nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday kafolat yo'q, umumiy tartibda javobgar",
+     "Lavozimda bo'lgan paytda jinoiy javobgarlikdan ozod",
+     "Faqat deputatlar bilan teng ma'muriy daxlsizlik",
+     "Faqat ma'muriy javobgarlikdan umrbod himoya qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman lavozimida bo'lgan paytda deputatlarga tenglashtirilgan daxlsizlik kafolatiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1567,
+   "type": "case",
+   "stem": "Murojaat ko‘rib chiqiladimi?",
+   "context": "Fuqaro huquqi buzilganidan 14 oy o‘tgach Ombudsmanga shikoyat bilan murojaat qildi.",
+   "payload": {
+    "options": [
+     "Ha — murojaat berish muddati qonun bilan cheklanmagan",
+     "Yo‘q — murojaat huquq buzilganidan 1 yil ichida berilishi kerak",
+     "Ha — uzrli sabab bo‘lsa, huquq buzilganidan 2 yilgacha ko‘riladi",
+     "Faqat sud orqali — Ombudsman bu turdagi murojaatni qabul qilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "20-modda 1 yillik muddatni belgilaydi.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 3,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1585,
+   "type": "matching",
+   "stem": "Ta’sir chorasi va javob muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Xulosa",
+     "Taqdimnoma",
+     "Talabnoma",
+     "Ogohlantirish"
+    ],
+    "right": [
+     "15 kun ichida javob",
+     "10 kun ichida javob",
+     "Huquqbuzarlikning oldini olish",
+     "1 oy ichida javob"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "27, 29 va 32-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1636,
+   "type": "single",
+   "stem": "Ombudsmanning ta’sir choralariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Ogohlantirish",
+     "Taqdimnoma",
+     "Iltimosnoma",
+     "Talabnoma"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "To‘rt turdagi ta’sir chorasi mavjud.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 28–32-moddalar",
+   "difficulty": 3,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1696,
+   "type": "single",
+   "stem": "Ombudsman yillik ma’ruzani qachon taqdim etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har chorakda Vazirlar Mahkamasiga",
+     "Yiliga ikki marta Prezidentga taqdim etadi",
+     "Har yili 15-fevralgacha Oliy Majlisga",
+     "Har yili 1-yanvargacha Senat Kengashiga"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "14-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1736,
+   "type": "single",
+   "stem": "Yangi Ombudsman qonuni qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2020-yil 1-yanvar",
+     "2022-yil 15-may",
+     "2024-yil 15-noyabr",
+     "2023-yil 10-iyun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Yangi Ombudsman to'g'risidagi qonun (O'RQ-1002) 2024-yil 15-noyabrda qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1865,
+   "type": "single",
+   "stem": "Ombudsmanning vakolat muddati va cheklovi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 yil; ayni bir shaxs necha marta bo‘lsa ham qayta saylanishi mumkin",
+     "7 yil; ayni bir shaxs faqat bir muddatga saylanadi, qayta saylanmaydi",
+     "5 yil; ayni bir shaxs surunkasiga ikki muddatdan ortiq bo‘la olmaydi",
+     "5 yil; ayni bir shaxs surunkasiga uch muddatgacha saylanishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1876,
+   "type": "single",
+   "stem": "Ombudsman kim tomonidan saylanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident tomonidan",
+     "Vazirlar Mahkamasi tomonidan",
+     "Oliy Majlis tomonidan",
+     "Sud tomonidan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Ombudsman Oliy Majlis (Qonunchilik palatasi va Senat) tomonidan saylanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1887,
+   "type": "fill_blank",
+   "stem": "Yangi Ombudsman qonuni raqami ___ .",
+   "context": null,
+   "payload": {
+    "options": [
+     "O'RQ-445",
+     "O'RQ-798",
+     "O'RQ-1002",
+     "O'RQ-518"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Yangi Ombudsman to'g'risidagi qonun raqami O'RQ-1002-son.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1977,
+   "type": "single",
+   "stem": "Ombudsmaiga qanday murojaat turlari qabul qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat yozma, notarial tasdiqlangan shaklda",
+     "Faqat elektron, yagona portal orqali",
+     "Yozma, elektron, og'zaki qabul (turli shakl)",
+     "Faqat pochta orqali, buyurtma xat bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: murojaatlar yozma, elektron va bevosita qabul orqali berilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2001,
+   "type": "single",
+   "stem": "Eski Ombudsman qonuni qaysi yilda bekor qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2019",
+     "2020",
+     "2021",
+     "2022"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: eski 1995-yilgi qonun 2021-yilda yangi O'RQ-1002 bilan bekor qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2008,
+   "type": "single",
+   "stem": "Ombudsmainga shikoyat qilish uchun qanday muddat belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "1 yil",
+     "3 yil",
+     "Muddat belgilanmagan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsmainga shikoyat huquq buzilgandan 1 yil ichida berilishi kerak.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2108,
+   "type": "single",
+   "stem": "Ombudsman qanday davlat organidir?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident tomonidan tayinlanadigan ijroiya hokimiyat organi",
+     "Qonun chiqaruvchi organ — Oliy Majlisning uchinchi palatasi",
+     "Parlament tomonidan saylangan mustaqil inson huquqlari himoyachisi",
+     "Bosh prokuratura tizimiga kiruvchi inson huquqlari boshqarmasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: Ombudsman — Oliy Majlis tomonidan saylangan, davlat va fuqarolar o'rtasida inson huquqlari himoyasi bilan shug'ullanadigan mustaqil organ.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2151,
+   "type": "single",
+   "stem": "Ombudsman mas'ul organga taqdirnoma yuborsa, organ bunga amal qilmasa nima bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa — taqdimnoma faqat tavsiyaviy va oqibatsiz",
+     "Ombudsman Oliy Majlisga va jamoatchilikka ma'lum qilishi mumkin",
+     "Ombudsman organ rahbariga o'zi ma'muriy jarima qo'llaydi",
+     "Ombudsman o'zi jinoiy ish qo'zg'atib, prokurorga yuboradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: organ taqdirnomaga amal qilmasa, Ombudsman bu haqida Oliy Majlisga yillik hisobotda va jamoatchilikka ma'lum qilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2167,
+   "type": "single",
+   "stem": "Eng kuchli ta’sir chorasi qaysi va u qanday holatda qo‘llanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Talabnoma — qiynoqqa qarshi monitoringda kiritiladi, 10 kun ichida javob talab qilinadi",
+     "Ogohlantirish — har qanday murojaat bo‘yicha kiritiladi, 30 kun ichida javob talab qilinadi",
+     "Taqdimnoma — faqat sud qarorlari ustidan kiritiladi, 1 oy ichida javob talab qilinadi",
+     "Iltimosnoma — Prezidentga yuboriladi, javob muddati qonunda belgilanmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "32-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 32-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2184,
+   "type": "single",
+   "stem": "Ombudsman institutining asosiy afzalligi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Suddan tezroq, lekin pullik va rasmiy tartibda",
+     "Bepul, rasmiyatchiliksiz, davlatdan mustaqil manzil",
+     "Jinoiy jazo va jarima qo'llash vakolatiga egaligi",
+     "Suddan ko'proq vakolat — qarorlari majburiy ijroda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman — bepul, sodda tartibda, davlatdan mustaqil ravishda inson huquqlarini himoya qiluvchi organ.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2302,
+   "type": "matching",
+   "stem": "Ombudsmainga murojaat bosqichlari va tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Murojaat berish",
+     "Ro'yxatga olish",
+     "Ko'rib chiqish",
+     "Javob berish"
+    ],
+    "right": [
+     "5 kun ichida",
+     "Murojaat egasiga yozma xabar",
+     "30 kun (uzaytirish mumkin)",
+     "Yozma yoki elektron shakl"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     2,
+     1
+    ]
+   },
+   "explanation": "O'RQ-1002: murojaatni ko'rib chiqish jarayoni qat'iy tartibda amalga oshiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2317,
+   "type": "single",
+   "stem": "Qonun bo'yicha Ombudsmanining ta'sir choralariga nima kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma'lumot so'rash",
+     "Taqdirnoma, xulosa, tavsiya, so'rov",
+     "Jinoiy ish qo'zg'atish",
+     "Mansabdorni lavozimidan olib tashlash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: ta'sir choralari — taqdirnoma (predstavlenie), xulosa, tavsiya va so'rov (zapros).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2359,
+   "type": "matching",
+   "stem": "Ombudsmaiga murojaat va natijasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Shikoyat qabul qilinadi",
+     "Taqdirnoma yuboriladi",
+     "Shikoyat rad etiladi",
+     "Yillik ma'ruza"
+    ],
+    "right": [
+     "Mas'ul organ 15 kunda ko'radi",
+     "Anonimlik yoki muddatdan o'tish",
+     "Huquq buzilishi aniqlanadi",
+     "Oliy Majlisga taqdim etiladi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "O'RQ-1002: shikoyatdan tortib yakuniy ma'ruzagacha bo'lgan izchil jarayon.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2361,
+   "type": "fill_blank",
+   "stem": "Ombudsman qonuniga ko'ra taqdirnoma berilgandan keyin ___ kun ichida javob berilishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "10",
+     "15",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002: taqdirnoma 15 kun ichida ko'rib chiqilib, javob berilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2371,
+   "type": "fill_blank",
+   "stem": "Ombudsman lavozimida daxlsizlik kafolati jihatidan ___ ga tenglashtiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentga",
+     "deputatlarga",
+     "sudyalarga",
+     "prokurorlarga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman deputatlarga tenglashtirilgan daxlsizlik kafolatiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2406,
+   "type": "single",
+   "stem": "Ombudsmanga shikoyat qilish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "1 yil",
+     "2 yil",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: shikoyat huquq buzilgandan so'ng 1 yil ichida berilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2414,
+   "type": "single",
+   "stem": "Ombudsman saylanishi uchun eng kam yosh va yashash talabi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "35 yosh · kamida 10 yil muqim yashash",
+     "40 yosh · kamida 15 yil muqim yashash",
+     "25 yosh · kamida 3 yil muqim yashash",
+     "30 yosh · kamida 5 yil muqim yashash"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "5-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2451,
+   "type": "single",
+   "stem": "Ombudsmanning ta'sir choralariga nima kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoiy javobgarlikka tortish va ma'muriy jarima solish",
+     "Jarima solish, mol-mulkni xatlash, faoliyatni to'xtatish",
+     "Taqdimnoma, iltimosnoma, talabnoma, ogohlantirish",
+     "Sud orqali da'vo qo'zg'atish va hibsga olishga sanksiya"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'RQ-1002 4-bob: Ombudsmanining ta'sir choralari — ogohlantirish, taqdirnoma, iltimosnoma va talabnomadan iborat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2752,
+   "type": "single",
+   "stem": "Ombudsmanga murojaat qilish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "3 oy",
+     "1 yil",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "20-modda: huquq buzilganidan boshlab 1 yil ichida. Anonim murojaat ko‘rilmaydi.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2767,
+   "type": "single",
+   "stem": "Ombudsman qanday organdir?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi huzuridagi ijro hokimiyati organi",
+     "Oliy Majlisning inson huquqlari bo'yicha vakili",
+     "Oliy sud tarkibidagi inson huquqlari bo'yicha sud organi",
+     "Adliya vazirligiga qarashli inson huquqlari organi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ombudsman — Oliy Majlisning Inson huquqlarini himoya qilish bo'yicha vakili (parlament ombudsmani).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2784,
+   "type": "single",
+   "stem": "Ombudsmainga nima uchun murojaat qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliq to'lash va soliq imtiyozlarini olish masalalarida",
+     "Davlat organlari tomonidan inson huquqlari buzilganda",
+     "Tadbirkorlar o'rtasidagi tijorat nizolarini hal qilishda",
+     "Fuqarolar o'rtasidagi shartnomaviy nizolarni hal qilishda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsmanga davlat organlari, mansabdor shaxslar tomonidan inson huquqlari buzilganda murojaat qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2851,
+   "type": "single",
+   "stem": "Ombudsman fuqaro emas, faqat davlat xodimining huquqini himoya qiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, faqat davlat xodimlarining mehnat huquqlari buzilgandagina murojaat qilinadi",
+     "Yo'q, barcha fuqarolar, shu jumladan xorijiy fuqarolar ham murojaat qila oladi",
+     "Yo'q, lekin faqat O'zbekiston fuqarolari murojaat qila oladi, xorijliklar mustasno",
+     "Yo'q, lekin faqat voyaga yetgan va muomalaga layoqatli fuqarolar murojaat qila oladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsmanga O'zbekiston fuqarolari, xorijiy fuqarolar va fuqaroligi bo'lmaganlar ham murojaat qila oladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2900,
+   "type": "single",
+   "stem": "Ombudsmanning daxlsizligi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Lavozimda bo‘lgan davrda hech qanday javobgarlikka, shu jumladan ma’muriyga ham tortilmaydi",
+     "Parlament roziligisiz hibsga olish, qamoqqa solish va sudga tortish mumkin emas",
+     "Faqat Oliy sud roziligisiz hibsga olish mumkin emas, sudga tortish esa umumiy tartibda",
+     "Prezident roziligisiz hibsga olish mumkin emas, jinoiy ish esa umumiy tartibda qo‘zg‘atiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11-modda.",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2941,
+   "type": "fill_blank",
+   "stem": "Ombudsman Oliy Majlisning ___ palatasi tomonidan saylanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Senati",
+     "Qonunchilik palatasi",
+     "Konstitutsiyaviy",
+     "Oliy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'RQ-1002: Ombudsman Qonunchilik palatasi tomonidan saylanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2977,
+   "type": "single",
+   "stem": "Taqdimnomaga javob berish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "15 kun",
+     "1 oy",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "29-modda: 15 kun. Xulosaga javob esa 1 oy (27-modda), talabnomaga — 10 kun (32-modda).",
+   "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun, joriy tahrir, 29-modda",
+   "difficulty": 2,
+   "document_id": 22,
+   "pool": "practice",
+   "doc": "“Oliy Majlisning inson huquqlari bo‘yicha vakili (Ombudsman) to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 172,
+   "type": "single",
+   "stem": "Iqtisodiy jinoyatlarga qarshi kurashish departamenti boshlig‘i qanday maqomga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh prokuror o‘rinbosariga tenglashtirilgan",
+     "Bosh prokuratura boshqarma boshlig‘iga tenglashtirilgan",
+     "Viloyat hokimi maqomiga tenglashtirilgan",
+     "Vazir maqomiga tenglashtirilgan, Prezidentga hisobdor"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "18-modda: departament boshlig‘i Bosh prokuror taqdimnomasiga binoan Prezident tomonidan tayinlanadi, maqomi Bosh prokuror o‘rinbosariga tenglashtirilgan.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 208,
+   "type": "single",
+   "stem": "Harbiy prokuror qanday tartibda tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh prokurorning taqdimi asosida Prezident tayinlaydi",
+     "Mudofaa vazirining taqdimi asosida Senat saylaydi",
+     "Bosh prokuror bilan kelishgan holda Mudofaa vaziri tayinlaydi",
+     "Mudofaa vaziri bilan kelishmasdan Bosh prokuror yakka tayinlaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Harbiy prokuror — Bosh prokurorning taqdimi asosida Prezident tomonidan tayinlanadi. Viloyat, tuman va transport prokurorlarini esa Bosh prokuror tayinlaydi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 287,
+   "type": "single",
+   "stem": "Kasbiy faoliyatni istisno etuvchi mayiblik uchun sug‘urta to‘lovi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 oylik ish haqi",
+     "25 oylik ish haqi",
+     "50 oylik ish haqi",
+     "5 oylik ish haqi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "51-modda: kasbiy faoliyatni istisno etuvchi mayiblikda — 25 oylik, istisno etmaydigan shikastda — 5 oylik ish haqi miqdorida.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 51-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 382,
+   "type": "single",
+   "stem": "Prokuratura organlari xodimlarining yillik ta’tili qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21 kalendar kun",
+     "36 kalendar kun",
+     "30 kalendar kun",
+     "45 kalendar kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "50-modda: 30 kalendar kun; 10 yildan ortiq stajga +5, 15 yildan ortiq +10, 20 yildan ortiq +15 kun qo‘shiladi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 50-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 690,
+   "type": "single",
+   "stem": "Bosh prokurorning qonunga zid buyrug‘i qanday bekor qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Senat qarori bilan, Prezident taqdimiga ko‘ra",
+     "Prezident farmoni bilan, Senat tasdiqlagach",
+     "Oliy sud Plenumining qarori asosida",
+     "Konstitutsiyaviy sud qarori asosida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-modda: Bosh prokurorning buyruqlari qonunga zid bo‘lsa, Konstitutsiyaviy sud qarori asosida bekor qilinadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 701,
+   "type": "single",
+   "stem": "Qamoqxonalar va jazoni ijro etish nazoratida prokuror qanday vakolatlarga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Istalgan vaqtda moneliksiz kirish",
+     "Noqonuniy saqlanayotgan shaxslarni darhol ozod qilish",
+     "Intizomiy jazo choralarini bekor qilish",
+     "Jazo muddatini o‘zi qisqartirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "To‘rtinchisi noto‘g‘ri: jazo muddatini o‘zgartirish sud vakolati.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 30–32-moddalar",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 844,
+   "type": "single",
+   "stem": "Bosh prokuror Prezidentga prokuratura organlari ishlari haqida qanday davriylikda hisobot beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har 6 oyda",
+     "Har chorakda",
+     "Har oyda",
+     "Yiliga bir marta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "14-modda: har olti oyda hisobot beradi; o‘ta og‘ir jinoyatlar va favqulodda hodisalar haqida esa zudlik bilan xabar qiladi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 939,
+   "type": "single",
+   "stem": "Taqdimnoma bo‘yicha javob berish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "10 kun",
+     "15 kun",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "40-modda: ko‘rilgan chora-tadbirlar to‘g‘risida bir oylik muddat ichida yozma xabar beriladi; natija haqida esa 3 kun ichida.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 980,
+   "type": "single",
+   "stem": "Prokuror sudga ariza bilan murojaat qilganda davlat boji qanday hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "50 foiz to‘lanadi",
+     "Olinmaydi",
+     "Sud belgilaydi",
+     "To‘liq to‘lanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "41-modda: prokurorning arizasi bo‘yicha davlat boji olinmaydi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 41-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1106,
+   "type": "matching",
+   "stem": "Lavozim va uni tayinlash tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Bosh prokuror",
+     "Qoraqalpog‘iston Respublikasi prokurori",
+     "Viloyat prokurori",
+     "Harbiy prokuror"
+    ],
+    "right": [
+     "Senat ma’qullagach Prezident tayinlaydi",
+     "Bosh prokuror tayinlaydi",
+     "Bosh prokuror bilan kelishilgan holda Jo‘qorg‘i Kenges tayinlaydi",
+     "Bosh prokuror taqdimi asosida Prezident tayinlaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "10 va 12-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1108,
+   "type": "single",
+   "stem": "Prokuror jinoyatlar haqidagi arizalarni qabul qilish tartibini qanday davriylikda tekshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har oyda kamida bir marta",
+     "Yiliga kamida ikki marta",
+     "Har chorakda kamida bir marta",
+     "Har haftada kamida bir marta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "28-modda: har oyda kamida bir marta arizalar va xabarlarni qabul qilish, ro‘yxatga olish hamda hal etish tartibi ijrosini tekshiradi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 28-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

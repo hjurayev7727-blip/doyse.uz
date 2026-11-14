@@ -1,0 +1,868 @@
+{
+ "items": [
+  {
+   "id": 1262,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Fuqaro Anvar Qodirov «Sharq yulduzi» gazetasi tahririyatiga nisbatan da’vo bilan sudga murojaat qildi. Ta’sis hujjatlarida bu masalada alohida qoida yo‘q. Qonunga ko‘ra sudda tahririyat nomidan kim ish yuritadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh muharrir",
+     "Gazeta muassisi",
+     "Ro‘yxatdan o‘tkazuvchi organ vakili",
+     "Gazeta tarqatuvchisi"
+    ]
+   }
+  },
+  {
+   "id": 1397,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) O‘zbekiston Respublikasi ishtirok etgan ko‘p tomonlama bitimda ommaviy axborot vositalari to‘g‘risidagi milliy qonunchilikdagidan boshqacha qoidalar belgilangan. Bunday holda qaysi qoidalar qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ushbu Qonun qoidalari",
+     "Vazirlar Mahkamasi qarori qoidalari",
+     "Xalqaro shartnoma qoidalari",
+     "Konstitutsiyaviy sud xulosasi qoidalari"
+    ]
+   }
+  },
+  {
+   "id": 1452,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) Quyidagilardan qaysilari davlat ommaviy axborot vositalarini qo‘llab-quvvatlashi mumkin bo‘lgan yo‘llar sifatida qonunga MOS keladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) soliqlar hamda boshqa majburiy to‘lovlar va tariflar bo‘yicha imtiyozlar va preferensiyalar berish",
+     "2) davlat subsidiyalari, davlat grantlari va davlat ijtimoiy buyurtmalari tizimi orqali moliyaviy qo‘llab-quvvatlash",
+     "3) materiallarni e’lon qilishdan oldin davlat organi bilan kelishib olish sharti bilan tahririyatni moliyalashtirish",
+     "4) ommaviy axborot vositalarini qo‘llab-quvvatlash jamg‘armalari faoliyatini tashkil etish"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 1555,
+   "type": "fill_blank",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Muassisning ustav fondida chet el investitsiyalari ulushi ushbu Qonun 8-moddasining to‘rtinchi qismida nazarda tutilgan chegaradan ortib ketgan bo‘lsa, muassis bu haqda ___ xabardor etishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tashqi ishlar vazirligini",
+     "ro‘yxatdan o‘tkazuvchi organni",
+     "Vazirlar Mahkamasini",
+     "Adliya vazirligining hududiy organini"
+    ]
+   }
+  },
+  {
+   "id": 1800,
+   "type": "matching",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19, 22 va 24-moddalari) Har bir harakat yoki holatni qonunda belgilangan muddat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Muassisning ro‘yxatdan o‘tkazish to‘g‘risidagi arizasini ko‘rib chiqish",
+     "Ro‘yxatdan o‘tkazish rad etilganda arizachiga bildirish yuborish",
+     "Muassisning chiqarishni to‘xtatib turish yoki tugatish qarori haqida organni xabardor etishi",
+     "Takroriy yozma ogohlantirishga sabab bo‘lgan buzilishni bartaraf etish (aks holda sud chiqarishni to‘xtatib turadi)",
+     "Chiqarilmaganligi chiqarishni tugatish uchun asos bo‘ladigan davr"
+    ],
+    "right": [
+     "uch kun ichida",
+     "olti oydan ziyod vaqt",
+     "o‘n kunlik muddatda",
+     "bir oy ichida",
+     "qaror chiqarilgandan keyin bir kun ichida"
+    ]
+   }
+  },
+  {
+   "id": 1821,
+   "type": "matching",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16, 19, 23 va 38-moddalari) Har bir vakolatni uni amalga oshiruvchi subyekt bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ommaviy axborot vositalarini ro‘yxatdan o‘tkazish tartibini belgilash",
+     "Ommaviy axborot vositasini davlat ro‘yxatidan o‘tkazish",
+     "Ro‘yxatdan o‘tkazilganlik to‘g‘risidagi guvohnomani haqiqiy emas deb topish",
+     "Bosh muharrirni lavozimga tayinlash va lavozimdan ozod qilish",
+     "Chet davlatlar ommaviy axborot vositalarining vakillarini akkreditatsiya qilish"
+    ],
+    "right": [
+     "Muassis",
+     "Sud",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+     "Ro‘yxatdan o‘tkazuvchi organ"
+    ]
+   }
+  },
+  {
+   "id": 1870,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Quyidagilardan qaysilari ommaviy axborot vositasining muassisi bo‘la OLMAYDI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) o‘n sakkiz yoshga to‘lmagan shaxs",
+     "2) ehtiyotsizlik oqibatida sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan shaxs",
+     "3) sud tomonidan muomalaga layoqatsiz deb topilgan shaxs",
+     "4) faoliyati qonun bilan taqiqlangan nodavlat notijorat tashkiloti",
+     "5) chet elda vaqtincha yashayotgan O‘zbekiston Respublikasi fuqarosi"
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1908,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) «Zamon» jurnali tahririyati nazorat nusxalarini muassis va ro‘yxatdan o‘tkazuvchi organga haq evaziga yubormoqchi, majburiy nusxalar jo‘natiladigan tashkilotlar ro‘yxatini esa o‘zi tuzib oldi. Vaziyatga to‘g‘ri huquqiy baho bering.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nazorat nusxalari haq evaziga yuborilishi mumkin, majburiy nusxalar ro‘yxatini tahririyat belgilaydi",
+     "Nazorat nusxalari bepul yuboriladi, majburiy nusxalar ro‘yxatini muassis belgilaydi",
+     "Nazorat nusxalari haq evaziga yuborilishi mumkin, majburiy nusxalar ro‘yxatini ro‘yxatdan o‘tkazuvchi organ belgilaydi",
+     "Nazorat nusxalari bepul yuboriladi, majburiy nusxalar ro‘yxatini Vazirlar Mahkamasi belgilaydi"
+    ]
+   }
+  },
+  {
+   "id": 1940,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) Internet jahon axborot tarmog‘idagi veb-sayt tarzidagi ommaviy axborot vositasining bosh sahifasida quyidagi ma’lumotlardan qaysilari bo‘lishi SHART?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) veb-saytga kunlik tashriflar soni",
+     "2) davriy nashrning nomi",
+     "3) davlat ro‘yxatidan o‘tkazilgan sanasi va guvohnoma raqami",
+     "4) veb-sayt joylashgan serverning manzili",
+     "5) indeks, tahririyatning joylashgan yeri (pochta va elektron manzili)"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 1976,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Ommaviy axborot vositasi tushunchasi to‘g‘risidagi quyidagi fikrlardan qaysilari qonunga MOS keladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) u ommaviy axborotni davriy tarqatishning doimiy nomga ega bo‘lgan shaklidir",
+     "2) u uch oyda kamida bir marta nashr etilishi yoki efirga berilishi talab etiladigan shakldir",
+     "3) Internet jahon axborot tarmog‘idagi veb-saytlar elektron tarzdagi shakl sifatida sanab o‘tilgan",
+     "4) faqat bosma tarzda chiqariladigan nashrlar ommaviy axborot vositasi bo‘la oladi",
+     "5) u qonunchilikda belgilangan tartibda ro‘yxatga olingan shakldir"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2077,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) «Yangi kun» gazetasi jurnalisti Dilshod vazirlikning veb-portalida e’lon qilingan statistik ko‘rsatkichlarni maqolasiga kiritdi. Keyinroq bu ko‘rsatkichlar haqiqatga mos kelmasligi ma’lum bo‘ldi. Jurnalistning javobgarligi masalasi qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Javobgar bo‘ladi, chunki materialni tarqatishdan oldin tekshirishi shart edi",
+     "Javobgar bo‘ladi, chunki u gazeta tahririyatining shtatdagi xodimi",
+     "Javobgar bo‘lmaydi, buning uchun faqat bosh muharrir javob beradi",
+     "Javobgar bo‘lmaydi, chunki ma’lumot davlat organi saytidan olingan"
+    ]
+   }
+  },
+  {
+   "id": 2263,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35¹-moddasi) «Mezon» telekanali tuman hokimligiga viloyat sog‘liqni saqlash boshqarmasining faoliyati to‘g‘risida axborot olishga doir so‘rov yubordi. So‘rovni ko‘rib chiqish hokimlik vakolatiga kirmaydi. Hokimlik qanday yo‘l tutishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch ish kuni ichida vakolatli organga yuborib, telekanalni xabardor qilishi",
+     "Yetti kun ichida o‘zi ko‘rib chiqib, rad javobini berishi",
+     "O‘n kun ichida vakolatli organga yuborib, telekanalni xabardor qilishi",
+     "Bir oy ichida vakolatli organga yuborishi, telekanalni xabardor qilmasligi"
+    ]
+   }
+  },
+  {
+   "id": 2272,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Ommaviy axborot vositalaridan quyidagilarning qaysilari uchun foydalanish TAQIQLANADI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat organlari faoliyatini tanqidiy tahlil qilish",
+     "2) davlat siri bo‘lgan ma’lumotlarni oshkor etish",
+     "3) prokurorning yozma ruxsati bilan dastlabki tergov materiallarini e’lon qilish",
+     "4) milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atuvchi axborot tarqatish",
+     "5) pornografiyani targ‘ib etish"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 4, 5",
+     "2, 3, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2347,
+   "type": "case",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) «Ziyo» radiokanali efirida tadbirkor Jasur Aliyevning ishchanlik obro‘sini tahqirlovchi, haqiqatga mos kelmaydigan ma’lumot tarqatildi. Aliyev tahririyatga raddiya matnini yubordi. Raddiya qanday tartibda efirga berilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Istalgan dasturda, kelgan kunidan e’tiboran o‘n kundan kechiktirmay",
+     "Istalgan dasturda, faqat sud qarori qonuniy kuchga kirganidan keyin",
+     "Aynan o‘sha dastur yoki turkumda, kelgan kunidan e’tiboran bir oydan kechiktirmay",
+     "Aynan o‘sha dastur yoki turkumda, navbatdagi efir kunida"
+    ]
+   }
+  },
+  {
+   "id": 2473,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) «Haqiqat» jurnalida korxona faoliyati tanqid qilindi. Korxona direktori tahririyatdan maqola uchun ma’lumot bergan, ismini sir tutishni so‘ragan shaxsning kimligini aytishni yozma ravishda talab qildi. Tahririyat qanday yo‘l tutishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh muharrirning yozma ruxsati bilan manba nomini oshkor etishi shart",
+     "Muassisning roziligi bilan manba nomini oshkor etishga haqli",
+     "Talab yozma berilgani uchun manba nomini oshkor etishi shart",
+     "Manbaning yozma roziligisiz uning nomini oshkor etishga haqli emas"
+    ]
+   }
+  },
+  {
+   "id": 2560,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Qonunga ko‘ra e’lon qilinayotgan xabarlar va materiallarga nisbatan quyidagi talablardan qaysi birini qo‘yishga hech kim haqli emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ularda muassis nomini ko‘rsatishni",
+     "Ularda bosh muharrir ismini ko‘rsatishni",
+     "Ularni e’londan oldin kelishib olishni",
+     "Ularni davriy nashr nomi bilan chiqarishni"
+    ]
+   }
+  },
+  {
+   "id": 2599,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Quyidagi nashr va dasturlardan qaysilarining ro‘yxatdan o‘tkazilishi TALAB ETILMAYDI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) universitet o‘z ehtiyojlari uchun 90 nusxada chop etadigan oylik byulleten",
+     "2) zavod o‘z ehtiyojlari uchun 300 nusxada chop etadigan haftalik gazeta",
+     "3) vazirlik faqat o‘z normativ-huquqiy hujjatlarini e’lon qilish uchun ta’sis etgan nashr",
+     "4) kabel tarmoqlari orqali ko‘rsatiladigan teledastur",
+     "5) davriy bosma nashrning alohida nomga ega bo‘lgan ilovasi"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2604,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Ommaviy axborot vositasining chiqarilishini to‘xtatib turish, qayta boshlash va tugatish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) chiqarishni qayta boshlash ro‘yxatdan o‘tkazuvchi organning qaroriga asosan amalga oshiriladi",
+     "2) chiqarishni to‘xtatib turish ro‘yxatdan o‘tkazuvchi organning arizasi asosida sud qaroriga ko‘ra amalga oshiriladi",
+     "3) muassis tahririyat ustavida yoki tahririyat bilan shartnomada nazarda tutilgan hollarda chiqarishni to‘xtatib turishga haqli",
+     "4) muassis chiqarishni tugatgan taqdirda tahririyat xuddi shunday nomdagi OAVni muassisning ruxsatisiz ta’sis etishga haqli",
+     "5) chiqarishni tugatish ro‘yxatdan o‘tkazilganlik to‘g‘risidagi guvohnomaning amal qilishi tugatilishiga sabab bo‘ladi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 2649,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Tahririyat to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tahririyat — ommaviy axborot vositasining chiqarilishini amalga oshiruvchi yuridik shaxs yoki yuridik shaxsning tarkibiy bo‘linmasi",
+     "2) tahririyat o‘z kasb faoliyatida muassisning ko‘rsatmalariga bo‘ysunadi",
+     "3) tahririyat bosh muharrir va tahririyat xodimlaridan iborat bo‘lishi mumkin",
+     "4) tahririyat ommaviy axborot vositasi davlat ro‘yxatidan o‘tkazilishidan oldin ham faoliyat boshlashi mumkin",
+     "5) tahririyat qonunchilikda nazarda tutilgan har qanday tashkiliy-huquqiy shaklda tashkil etilishi mumkin"
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 2, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2656,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) «Bilim» MChJ yagona muassis sifatida «Fan va hayot» jurnalini ro‘yxatdan o‘tkazish to‘g‘risida ariza bermoqda. Arizaga qaysi hujjat ilova qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat tahririyat ustavi (nizomi)",
+     "Ta’sis shartnomasi va tahririyat ustavi (nizomi)",
+     "Faqat ta’sis shartnomasi",
+     "Muassis va tahririyat o‘rtasidagi shartnoma"
+    ]
+   }
+  },
+  {
+   "id": 2688,
+   "type": "fill_blank",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Ommaviy axborot vositasining har bir alohida chiqarilishining tarqatilishiga ___ uning chiqarilishi uchun ruxsat berganidan keyingina yo‘l qo‘yiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ro‘yxatdan o‘tkazuvchi organ",
+     "muassis",
+     "bosh muharrir",
+     "tarqatuvchi"
+    ]
+   }
+  },
+  {
+   "id": 2832,
+   "type": "matching",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10, 11, 12, 20 va 27-moddalari) Hujjatni unga oid qonun qoidasi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ta’sis shartnomasi",
+     "Tahririyat ustavi (nizomi)",
+     "Muassis va tahririyat o‘rtasidagi shartnoma",
+     "Ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi ariza",
+     "Davriy bosma nashrning elektron shakli"
+    ],
+    "right": [
+     "Mazmuni bosma shakl bilan aynan bir xil bo‘lsa, alohida ro‘yxatdan o‘tkazmasdan tarqatilishi mumkin",
+     "Bir nechta muassis o‘rtasida tuziladi",
+     "Muassis tomonidan tasdiqlanadi",
+     "Unga ommaviy axborot vositasining ta’sis hujjatlari ilova qilinadi",
+     "Muassis va tahririyat sifatida bir shaxs ish yuritsa, tuzish talab etilmaydi"
+    ]
+   }
+  },
+  {
+   "id": 2865,
+   "type": "single",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Har bir davriy nashrning chiqarilishida quyidagi ma’lumotlardan qaysilari ko‘rsatilishi SHART?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) muassisning nomi (familiyasi, ismi, otasining ismi)",
+     "2) tahririyat xodimlarining umumiy soni",
+     "3) davriy bosma nashrlar uchun — indeksi, adadi, bahosi yoki «Kelishilgan narxda», «Bepul» degan yozuvlar",
+     "4) bosh muharrir o‘rinbosarlarining familiyasi, ismi, otasining ismi",
+     "5) nashr chiqarilishi uchun mas’ul bo‘lgan tahririyat xodimining familiyasi, ismi, otasining ismi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2974,
+   "type": "case",
+   "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) «Media Plus» MChJ «Tong yulduzi» nomli yangi gazetani ro‘yxatdan o‘tkazish uchun ariza berdi. Ro‘yxatdan o‘tkazuvchi organ xuddi shunday nom bilan ataladigan gazeta bir necha yildan beri reyestrda turganini aniqladi. Organ qanday qaror qabul qilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ro‘yxatdan o‘tkazishi shart, chunki nom bir xilligi rad etish asosi emas",
+     "Arizani ko‘rib chiqmay, uni hal qilish uchun sudga yuborishi lozim",
+     "Ro‘yxatdan o‘tkazib, avvalgi gazeta guvohnomasini bekor qilishi mumkin",
+     "Rad etishi mumkin, chunki bunday nomdagi OAV avval ro‘yxatdan o‘tgan"
+    ]
+   }
+  },
+  {
+   "id": 163,
+   "type": "case",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) «Ochiq jamiyat» nodavlat notijorat tashkiloti viloyat hokimligining ochiq hay’at majlisida qatnashish istagini bildirdi. Qonunga ko‘ra hokimlik zimmasida qanday vazifa bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ishtirok uchun Adliya vazirligi ruxsatini olish",
+     "Ishtirokchilar ro‘yxatini prokuror bilan kelishish",
+     "Uning ishtiroki uchun sharoitlar yaratish",
+     "Ishtirokni faqat kuzatuvchi maqomida cheklash"
+    ]
+   }
+  },
+  {
+   "id": 293,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilari jamoatchilik nazoratining asosiy prinsiplari sifatida qonunda nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) qonuniylik",
+     "2) jamoatchilik nazoratini amalga oshirishda ishtirok etishning majburiyligi",
+     "3) jamoatchilik nazorati natijalarining ishonchliligi",
+     "4) jamoatchilik nazoratini amalga oshirishning yopiqligi va maxfiyligi",
+     "5) jamoatchilik nazorati subyektlarining xolisligi va beg‘arazligi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 363,
+   "type": "fill_blank",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Jamoatchilik nazorati jamoatchilik ___, komissiyalari va boshqa jamoatchilik tashkiliy tuzilmalari tomonidan ham qonunchilikka muvofiq amalga oshirilishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "hay’atlari",
+     "kengashlari",
+     "inspeksiyalari",
+     "palatalari"
+    ]
+   }
+  },
+  {
+   "id": 376,
+   "type": "fill_blank",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Qo‘shimcha o‘rganishni talab etadigan yakuniy hujjatlar to‘g‘risida ularni kiritgan jamoatchilik nazorati subyektiga ___ yozma shaklda xabar qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch kunlik muddatda",
+     "besh kunlik muddatda",
+     "o‘n kunlik muddatda",
+     "bir oylik muddatda"
+    ]
+   }
+  },
+  {
+   "id": 539,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) «Sog‘lom avlod» nodavlat notijorat tashkiloti jamoatchilik monitoringi uchun tuman tibbiyot birlashmasidan bemorlarning ism-shariflari va manzillari ko‘rsatilgan ro‘yxatni so‘radi. Tibbiyot birlashmasi uni taqdim etishni cheklashi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mumkin emas, chunki NNT jamoatchilik nazorati subyekti hisoblanadi",
+     "Mumkin, chunki bu shaxsga doir ma’lumotlar jumlasiga kiradi",
+     "Mumkin emas, chunki monitoring ommaviy va ochiq o‘tkaziladi",
+     "Mumkin, lekin faqat tuman hokimining yozma roziligi bilan"
+    ]
+   }
+  },
+  {
+   "id": 575,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Jamoatchilik muhokamasi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jamoatchilik muhokamasini ommaviy axborot vositalari orqali o‘tkazish mumkin emas",
+     "2) jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin",
+     "3) tashkilotchi muhokamaga kiritilayotgan masalalar, muhokamani o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e’lon qiladi",
+     "4) muhokama ishtirokchilari faqat yozma shaklda fikr bildirishga haqli",
+     "5) tashkilotchi o‘z ixtiyoridagi tegishli materiallardan barcha ishtirokchilar erkin foydalanishini ta’minlaydi"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 583,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Qonunda jamoatchilik fikrini o‘rganishni o‘tkazishi mumkin bo‘lgan subyektlar qatorida quyidagilardan qaysi biri nomma-nom ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat statistika organlari",
+     "Ommaviy axborot vositalari",
+     "Tuman (shahar) hokimliklari",
+     "Oliy ta’lim muassasalari"
+    ]
+   }
+  },
+  {
+   "id": 621,
+   "type": "fill_blank",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qonunchilikda ___ tomonidan jamoatchilik nazoratini amalga oshirishning o‘ziga xos xususiyatlari belgilanishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "siyosiy partiyalar",
+     "kasaba uyushmalari",
+     "xayriya jamg‘armalari",
+     "diniy tashkilotlar"
+    ]
+   }
+  },
+  {
+   "id": 684,
+   "type": "case",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) «Ta’lim sifati» nodavlat notijorat tashkiloti jamoatchilik monitoringi natijasida tayyorlangan yakuniy hujjatni tuman maktabgacha va maktab ta’limi bo‘limiga kiritdi. Hujjat bo‘limga 2026-yil 2-martda kelib tushdi va qo‘shimcha o‘rganishni talab etmaydi. Bo‘lim uni qaysi sanagacha ko‘rib chiqishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 12-martgacha",
+     "2026-yil 2-aprelgacha",
+     "2026-yil 2-maygacha",
+     "2026-yil 2-iyungacha"
+    ]
+   }
+  },
+  {
+   "id": 790,
+   "type": "fill_blank",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Jamoatchilik monitoringining tashkilotchisi jamoatchilik monitoringining ___, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e’lon qiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "natijalari",
+     "obyekti",
+     "ishtirokchilari",
+     "moliyaviy manbalari"
+    ]
+   }
+  },
+  {
+   "id": 970,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati sohasida davlat organlarining MAJBURIYATLARIGA kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jamoatchilik manfaatiga daxldor o‘z faoliyati to‘g‘risidagi axborotni qonunchilikda belgilangan hollarda va tartibda taqdim etish",
+     "2) jamoatchilik nazorati subyektlarining faoliyatini o‘z mablag‘lari hisobidan moliyalashtirish",
+     "3) subyektlar yuborgan takliflar va tavsiyalarni, yakuniy hujjatlar va materiallarni ko‘rib chiqish",
+     "4) subyektlar yuborgan murojaatlar va so‘rovlarni belgilangan tartibda va muddatlarda ko‘rib chiqish",
+     "5) jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqish"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1065,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Quyidagilardan qaysilari jamoatchilik nazoratining shakllari sifatida qonunda bevosita sanab o‘tilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jamoatchilik eshituvi",
+     "2) jamoatchilik tergovi",
+     "3) jamoatchilik ekspertizasi",
+     "4) davlat organi hujjatining amal qilishini jamoatchilik tomonidan to‘xtatib turish",
+     "5) fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan davlat organlari mansabdor shaxslarining hisobotlari va axborotini eshitish"
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1137,
+   "type": "fill_blank",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Ushbu Qonunning maqsadi davlat organlari va ___ faoliyati ustidan jamoatchilik nazoratini tashkil etish hamda amalga oshirish sohasidagi munosabatlarni tartibga solishdan iborat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "nodavlat notijorat tashkilotlari",
+     "muassasalari",
+     "xo‘jalik jamiyatlari",
+     "siyosiy partiyalari"
+    ]
+   }
+  },
+  {
+   "id": 1348,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) «Ekologik nazorat» nodavlat notijorat tashkiloti tuman ekologiya bo‘limining faoliyati yuzasidan jamoatchilik monitoringini o‘tkazmoqchi va bu haqda oldindan e’lon berdi. Bo‘lim boshlig‘i monitoring faqat davlat organining roziligi bilan o‘tkaziladi, deb e’tiroz bildirdi. Vaziyatga huquqiy baho bering.",
+   "context": null,
+   "payload": {
+    "options": [
+     "E’tiroz asosli: monitoringni faqat davlat organlari idoraviy tartibda o‘tkazadi",
+     "E’tiroz asosli: monitoring faqat fuqarolar yig‘inining qarori bilan o‘tkaziladi",
+     "E’tiroz asossiz, ammo monitoring faqat yopiq tarzda o‘tkazilishi shart",
+     "E’tiroz asossiz: NNT qonunchilikda nazarda tutilgan hollarda monitoringni o‘tkazishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 1451,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Jamoatchilik nazorati natijalari bo‘yicha tayyorlanadigan yakuniy hujjat to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) u bayonnoma, xulosa, ma’lumotnoma yoxud qonunchilikda nazarda tutilgan boshqa shaklda tayyorlanishi mumkin",
+     "2) u axborot va tavsiya xususiyatiga ega bo‘ladi",
+     "3) u davlat organi uchun ijrosi majburiy bo‘lgan hujjat hisoblanadi",
+     "4) undagi axborot, tavsiya va takliflar davlat organlari tomonidan majburiy tartibda ko‘rib chiqiladi",
+     "5) davlat organi uni o‘z xohishiga ko‘ra ko‘rib chiqmasligi mumkin"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1525,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Fuqarolar yig‘ini quyidagi rahbarlardan qaysi birining hisobotini emas, balki AXBOROTINI eshitadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ichki ishlar organlari profilaktika inspektori",
+     "Joylardagi ta’lim muassasasi rahbari",
+     "Qishloq vrachlik punkti rahbari",
+     "Tuman ijro etuvchi hokimiyat organi rahbari"
+    ]
+   }
+  },
+  {
+   "id": 1541,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Quyidagilardan qaysilariga jamoatchilik nazorati subyektlari HAQLI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jamoatchilik nazorati uchun zarur axborotni qonunchilikka muvofiq davlat organlaridan so‘rab olishga",
+     "2) huquqbuzarlik aniqlanganda davlat organi mansabdor shaxsini lavozimidan chetlashtirishga",
+     "3) huquqlar buzilganligi faktlari aniqlanganda materiallarni huquqni muhofaza qiluvchi organlarga yuborishga",
+     "4) davlat organining qonunga xilof qarorini o‘zi bekor qilishga",
+     "5) jamoatchilik nazorati natijalarini e’lon qilishga"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1575,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Ushbu Qonunning ijrosini, ijrochilarga yetkazilishini hamda mohiyati va ahamiyati aholi o‘rtasida tushuntirilishini ta’minlash kimlar zimmasiga yuklatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh prokuratura va uning hududiy organlari",
+     "Oliy sud va boshqa manfaatdor tashkilotlar",
+     "Vazirlar Mahkamasi va boshqa manfaatdor tashkilotlar",
+     "Adliya vazirligi va fuqarolar yig‘inlari"
+    ]
+   }
+  },
+  {
+   "id": 1604,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat organlari va ular mansabdor shaxslarining quyidagi faoliyatlaridan qaysilari 4-moddada jamoatchilik nazoratining OBYEKTI sifatida sanab o‘tilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat xizmatlarini ko‘rsatishga doir faoliyat",
+     "2) ijtimoiy sheriklik doirasida amalga oshiriladigan bitimlar, shartnomalar, loyihalar va dasturlarni bajarishga doir faoliyat",
+     "3) davlat organlari xodimlarining shaxsiy hayoti va oilaviy munosabatlari",
+     "4) qabul qilinayotgan normativ-huquqiy hujjatlarda jamoatchilik manfaatlarini, jamoatchilik fikrini hisobga olishga doir faoliyat",
+     "5) tezkor-qidiruv faoliyati"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "1, 4, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1607,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Ushbu Qonun bilan O‘zbekiston Respublikasi Vazirlar Mahkamasi zimmasiga qaysi topshiriq yuklatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoatchilik eshituvlari nizomini tasdiqlash",
+     "Nazorat subyektlari reyestrini yuritish",
+     "Yakuniy hujjatlar reyestrini yuritish",
+     "Hukumat qarorlarini ushbu Qonunga muvofiqlashtirish"
+    ]
+   }
+  },
+  {
+   "id": 1644,
+   "type": "matching",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 10, 11, 12 va 13-moddalari) Jamoatchilik nazorati shaklini uning qonundagi ta’rifi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Jamoatchilik muhokamasi",
+     "Jamoatchilik eshituvi",
+     "Jamoatchilik monitoringi",
+     "Jamoatchilik ekspertizasi",
+     "Jamoatchilik fikrini o‘rganish"
+    ],
+    "right": [
+     "Davlat organlari faoliyatini jamoatchilik manfaatiga daxldor axborotni yig‘ish, umumlashtirish va tahlil etish orqali kuzatish",
+     "Ijtimoiy ahamiyatga ega masalalarni muhokama qilish uchun tashkil etiladigan yig‘ilish",
+     "Hujjat loyihalarining huquq va qonuniy manfaatlarga muvofiqligini aniqlash uchun ularni o‘rganish va baholash",
+     "Ijtimoiy guruhlarning fikrini baholash maqsadida axborotni yig‘ish, umumlashtirish va tahlil etish",
+     "Ijtimoiy ahamiyatga molik masalalarni va hujjat loyihalarini ommaviy muhokama qilish"
+    ]
+   }
+  },
+  {
+   "id": 1659,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati subyektlarining qonunda belgilangan MAJBURIYATLARIGA kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat organlarining, ular mansabdor shaxslarining o‘z vakolatlari doirasida amalga oshiradigan faoliyatiga aralashmaslik",
+     "2) jamoatchilik nazorati natijalarini e’lon qilish",
+     "3) fuqarolarning shaxsiy hayotiga aralashishga yo‘l qo‘ymaslik",
+     "4) tarqatilishi qonun bilan cheklangan axborotning maxfiyligiga rioya etish",
+     "5) yakuniy hujjatni davlat organi bilan oldindan kelishib olish"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1713,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati SUBYEKTLARI sifatida qonunda sanab o‘tilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi fuqarolari",
+     "2) O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "3) ommaviy axborot vositalari",
+     "4) davlat organlarining hay’atlari",
+     "5) qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "3, 4, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1715,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati sohasida davlat organlarining HUQUQLARIGA kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) yakuniy hujjatdagi takliflar va tavsiyalarga nisbatan asoslantirilgan e’tirozlarini subyektlarga yuborish",
+     "2) yakuniy hujjatni ko‘rib chiqmasdan subyektga qaytarish",
+     "3) o‘z faoliyati ustidan jamoatchilik nazorati masalalariga doir axborotni rasmiy veb-saytida joylashtirish",
+     "4) jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqish",
+     "5) jamoatchilik nazorati subyektining faoliyatini to‘xtatib turish"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1812,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Tuman gazetasi tahririyati ko‘p qavatli uylarni ta’mirlash bo‘yicha tuman hokimligi faoliyatiga oid, aholi manfaatlariga daxldor masalani muhokama qilish uchun yig‘ilish o‘tkazmoqchi; unda aholi va hokimlik vakillari ishtirok etadi. Qonunga ko‘ra bu tadbir haqidagi qaysi fikr TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bu jamoatchilik eshituvi, ammo uni faqat nodavlat notijorat tashkiloti o‘tkazishi mumkin",
+     "Bu jamoatchilik ekspertizasi bo‘lib, u yopiq tarzda o‘tkaziladi",
+     "Bu jamoatchilik eshituvi bo‘lib, uni ommaviy axborot vositasi o‘tkazishi mumkin",
+     "Bu jamoatchilik monitoringi bo‘lib, uni faqat fuqarolar yig‘ini o‘tkazadi"
+    ]
+   }
+  },
+  {
+   "id": 1890,
+   "type": "single",
+   "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Viloyat teleradiokompaniyasi viloyat hokimi qarorining loyihasi yuzasidan jamoatchilik ekspertizasini tashkil etib, unga tegishli sohada tajribaga ega mutaxassislarni jamoatchilik asosida jalb qildi. Bu harakatlarga huquqiy baho bering.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Noqonuniy: ekspertizani faqat nodavlat notijorat tashkilotlari va fuqarolar yig‘inlari o‘tkazadi",
+     "Noqonuniy: ekspertiza faqat qabul qilinib, kuchga kirgan hujjatlarga nisbatan o‘tkazilishi mumkin",
+     "Qonuniy, lekin ekspertizaga jalb qilinadigan mutaxassislarni faqat viloyat hokimligi tayinlaydi",
+     "Qonuniy: ekspertizani ommaviy axborot vositalari ham o‘tkazadi, mutaxassislarni jalb etish mumkin"
+    ]
+   }
+  }
+ ]
+}

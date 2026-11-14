@@ -1,0 +1,1361 @@
+{
+ "batch": 40,
+ "items": [
+  {
+   "id": 2958,
+   "action": "rewrite",
+   "reason": "Bob/modda sonini so‘rash — standartga zid (norma emas, statistika), stemda modda yo‘q. 22-moddadagi Plenum kvorumi normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) O‘zbekiston Respublikasi Oliy sudi Plenumi Plenum a’zolarining kamida ___ qismi hozir bo‘lgan taqdirda vakolatlidir.",
+    "payload": {
+     "options": [
+      "to‘rtdan uch",
+      "uchdan ikki",
+      "uchdan bir",
+      "beshdan uch"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: «O‘zbekiston Respublikasi Oliy sudi Plenumi Plenum a’zolarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir». To‘rtdan uch va beshdan uch — qonunda Plenum uchun belgilanmagan ulushlar. Uchdan bir esa kvorum uchun juda kam; qonun «kamida uchdan ikki qismi»ni talab qiladi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-703), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-5534923 22-modda: «…Plenumi Plenum a’zolarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir.»"
+  },
+  {
+   "id": 2969,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; 4 fikrning hammasi to‘g‘ri bo‘lgan kombinatsiya (1, 2, 3, 4) — standartga zid. 64-moddaning boshqa kafolatlari asosida xato fikrlar raqam/organ bilan buzilib qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 64-moddasi) Sudyaning daxlsizligi kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sudyaga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin",
+      "2) sudya tegishli sudyalar malaka hay’atining xulosasi olinmasdan ma’muriy javobgarlikka tortilishi mumkin emas",
+      "3) sudya ushlab turilgan taqdirda bu haqda Sudyalar oliy kengashiga u ushlangan paytdan e’tiboran yigirma to‘rt soatdan kechiktirmasdan xabar qilinadi",
+      "4) sudyaga nisbatan jinoyat ishi viloyat sudi sudloviga tegishlidir",
+      "5) sudyani huquqni muhofaza qiluvchi organlarga guvoh sifatida so‘roq qilish uchun chaqirishga faqat tegishli sudyalar malaka hay’atining roziligi bilan yo‘l qo‘yiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "64-modda: «Sudyaga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin»; «Sudya tegishli sudyalar malaka hay’atining xulosasi olinmasdan ma’muriy javobgarlikka tortilishi mumkin emas»; guvoh yoki gumon qilinuvchi sifatida chaqirish faqat malaka hay’atining roziligi bilan (1, 2, 5 to‘g‘ri). 3 xato: Sudyalar oliy kengashiga «uch soatdan kechiktirmasdan» xabar qilinadi, yigirma to‘rt soat emas. 4 xato: «Sudyaga nisbatan jinoyat ishi O‘zbekiston Respublikasi Oliy sudi sudloviga tegishlidir».",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-703), 64-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-5534923 64-modda: «…uch soatdan kechiktirmasdan xabar qilinishi shart»; «Sudyaga nisbatan jinoyat ishi O‘zbekiston Respublikasi Oliy sudi sudloviga tegishlidir.»"
+  },
+  {
+   "id": 3012,
+   "action": "rewrite",
+   "reason": "Stemda qonun/modda yo‘q, oddiy raqam savoli. 21-modda bo‘yicha sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) O‘zbekiston Respublikasi Oliy sudi Plenumining majlisi 2026-yil 25-noyabrga belgilandi. Qonunchilikni qo‘llash masalalariga doir qaror loyihasi Plenum a’zolariga va boshqa manfaatdor tashkilotlarga eng kechi bilan qaysi sanada yuborilishi lozim?",
+    "payload": {
+     "options": [
+      "2026-yil 15-noyabr",
+      "2026-yil 5-noyabr",
+      "2026-yil 25-oktabr",
+      "2026-yil 18-noyabr"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: qaror loyihalari «Plenumining a’zolariga va boshqa manfaatdor tashkilotlarga majlisdan yigirma kun ilgari yuboriladi». 25-noyabrdan yigirma kun oldin — 5-noyabr. 15-noyabr (o‘n kun) va 18-noyabr (yetti kun) — muddat qisqa olingan; 25-oktabr bir oy oldin, bu qonunda belgilanmagan. Shu moddaga ko‘ra Plenum zaruriyatga qarab, lekin to‘rt oyda kamida bir marta chaqiriladi.",
+    "source_note": "“Sudlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-703), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-5534923 21-modda: «…qarorlar loyihalari … Plenumining a’zolariga va boshqa manfaatdor tashkilotlarga majlisdan yigirma kun ilgari yuboriladi.»"
+  },
+  {
+   "id": 79,
+   "action": "rewrite",
+   "reason": "Bob/band sonini so‘rash — norma emas; manba qavsi yo‘q. 14-banddagi vazir vakolatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 14-bandi) Adliya vazirining vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) adliya organlari va muassasalari hamda ularning xodimlari tomonidan bajarilishi majburiy bo‘lgan buyruqlar chiqaradi",
+      "2) oliy martaba darajalari berish uchun adliya organlari va muassasalari xodimlarini O‘zbekiston Respublikasi Prezidentiga taqdim etadi",
+      "3) Vazirlik markaziy apparatining tuzilmasi va shtat birliklarini tasdiqlash uchun Vazirlar Mahkamasiga kiritadi, o‘zi tasdiqlamaydi",
+      "4) moliyaviy mutanosiblikni ta’minlash uchun adliya organlari va muassasalarining budjetdan tashqari mablag‘larini qayta taqsimlaydi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3",
+      "1, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-band: vazir «adliya organlari va muassasalari hamda ularning xodimlari tomonidan bajarilishi majburiy bo‘lgan buyruqlar chiqaradi» (3-kichik band), oliy martaba darajalari berish uchun xodimlarni Prezidentga taqdim etadi (13-kichik band) va budjetdan tashqari mablag‘larni qayta taqsimlaydi (14-kichik band) — 1, 2, 4 to‘g‘ri. 3 xato: 15-kichik bandga ko‘ra vazir «ajratilgan mablag‘lar doirasida… markaziy apparat va hududiy bo‘linmalarning tuzilmasi va shtat birliklarini tasdiqlaydi», ya’ni buni o‘zi tasdiqlaydi.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 14-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 14-band: «3) … bajarilishi majburiy boʻlgan buyruqlar chiqaradi…; 14) … budjetdan tashqari mablagʻlarini qayta taqsimlaydi; 15) … tuzilmasi va shtat birliklarini tasdiqlaydi»."
+  },
+  {
+   "id": 227,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri javob eng uzun va o‘ziga xos so‘zi («umumiy rahbarlik») ochiq. 2 va 6-bandlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 2 va 6-bandlari) Vazirlikning maqomi, bo‘ysunishi va nomiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Vazirlik adliya organlari va muassasalari faoliyatiga umumiy rahbarlik qiluvchi va uni muvofiqlashtiruvchi respublika ijro etuvchi hokimiyat organi hisoblanadi",
+      "2) Vazirlik Vazirlar Mahkamasiga, faoliyatining ayrim masalalari bo‘yicha esa bevosita O‘zbekiston Respublikasi Prezidentiga bo‘ysunadi",
+      "3) Vazirlik O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasiga bo‘ysunadigan nazorat organi hisoblanadi",
+      "4) Vazirlikning ingliz tilidagi qisqartirilgan nomi — Ministry of Justice yoki Minjust"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3",
+      "2, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-band: «Vazirlik adliya organlari va muassasalari faoliyatiga umumiy rahbarlik qiluvchi va uni muvofiqlashtiruvchi respublika ijro etuvchi hokimiyat organi hisoblanadi»; u «Vazirlar Mahkamasiga…, faoliyatining ayrim masalalari bo‘yicha esa bevosita O‘zbekiston Respublikasi Prezidentiga bo‘ysunadi». 6-band: ingliz tilidagi qisqartirilgan nomi — «Ministry of Justice yoki Minjust» (1, 2, 4 to‘g‘ri). 3 xato: Vazirlik parlament palatasiga bo‘ysunmaydi va nazorat organi emas, balki ijro etuvchi hokimiyat organidir.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 2 va 6-bandlar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 2-band: «…umumiy rahbarlik qiluvchi va uni muvofiqlashtiruvchi respublika ijro etuvchi hokimiyat organi hisoblanadi. Vazirlik … Vazirlar Mahkamasiga…, faoliyatining ayrim masalalari boʻyicha esa bevosita … Prezidentiga boʻysunadi»; 6-band: «…Ministry of Justice yoki Minjust»."
+  },
+  {
+   "id": 335,
+   "action": "rewrite",
+   "reason": "Javob eskirgan muhitda; 2985 bilan bir xil fakt (30 foiz). 33-bandning 2026-yil 6-maydagi PF-78 tahririga ko‘ra kengash raisi masalasiga ko‘chirildi (raisi — vazir o‘rinbosari).",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 33-bandi) Intellektual mulk obyektlarining huquqiy muhofazasi bilan bog‘liq apellyatsiyalarni sudgacha ko‘rib chiquvchi kengashda kim rais hisoblanadi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi adliya vaziri",
+      "Adliya vazirining o‘rinbosari",
+      "“Intellektual mulk markazi” davlat muassasasi direktori",
+      "Oliy sudning iqtisodiy ishlar bo‘yicha sudlov hay’ati raisi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "33-band (PF-78, 06.05.2026 tahririda): «Vazirlik huzurida O‘zbekiston Respublikasi adliya vaziri o‘rinbosari rais hisoblangan intellektual mulk obyektlarining huquqiy muhofazasi bilan bog‘liq bo‘lgan apellyatsiyalarni sudgacha ko‘rib chiquvchi Apellyatsiya kengashi tashkil etiladi». Adliya vaziri — avvalgi tahrirdagi javob, hozir eskirgan. “Intellektual mulk markazi” Vazirlik tizimidagi muassasa (8-band), lekin kengashga raislik qilmaydi. Oliy sud sudlov hay’ati sud tizimiga tegishli, kengash esa sudgacha ko‘rib chiquvchi organ.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 33-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 33-band: «Vazirlik huzurida Oʻzbekiston Respublikasi adliya vaziri oʻrinbosari rais hisoblangan … Apellyatsiya kengashi tashkil etiladi» (PF-78, 07.05.2026 tahriri)."
+  },
+  {
+   "id": 493,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; bo‘ysunish fakti 227 bilan takrorlangan. 25-banddagi mutasaddilik normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 25-bandi) Vazirlikning faoliyatiga O‘zbekiston Respublikasi ___ning tegishli tarkibiy bo‘linmalari tomonidan mutasaddilik qilinadi.",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi Kotibiyati",
+      "Prezidenti Administratsiyasi",
+      "Oliy Majlisi Qonunchilik palatasi",
+      "Bosh prokuraturasi markaziy apparati"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-band: «Vazirlikning faoliyatiga O‘zbekiston Respublikasi Prezidenti Administratsiyasining tegishli tarkibiy bo‘linmalari tomonidan mutasaddilik qilinadi». Vazirlik Vazirlar Mahkamasiga bo‘ysunadi (2-band), lekin mutasaddilik normasi Prezident Administratsiyasiga tegishli, Vazirlar Mahkamasi Kotibiyatiga emas. Qonunchilik palatasi va Bosh prokuratura bu bandda ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 25-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 25-band: «Vazirlikning faoliyatiga Oʻzbekiston Respublikasi Prezidenti Administratsiyasining tegishli tarkibiy boʻlinmalari tomonidan mutasaddilik qilinadi»."
+  },
+  {
+   "id": 626,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «hayati» imlo xatosi; band oralig‘i (26–32) noaniq. 29-band bo‘yicha kvorum va ovoz berish kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 29-bandi) Adliya vazirligi hay’ati 11 nafar a’zodan iborat. Hay’at majlisida 7 nafar a’zo qatnashdi; muhokamadagi buyruq loyihasini 6 nafar a’zo yoqlab, 1 nafari qarshi ovoz berdi. Majlis va qaror holatini aniqlang.",
+    "payload": {
+     "options": [
+      "Majlis vakolatli, qaror qabul qilingan",
+      "Majlis vakolatsiz — a’zolarning uchdan ikki qismi qatnashmagan",
+      "Majlis vakolatli, ammo qaror bir ovozdan qabul qilinmagani uchun o‘tmagan",
+      "Majlis vakolatsiz — hay’atning barcha a’zolari qatnashmagan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-band: «Hay’at, agar uning majlisida hay’at tarkibining yarmidan ko‘pi qatnashsa, vakolatli hisoblanadi. Ko‘rib chiqilayotgan masalalar yuzasidan qarorlar oddiy ko‘pchilik ovoz bilan qabul qilinadi». 11 a’zodan 7 nafari qatnashgan — yarmidan ko‘pi, majlis vakolatli; 6 ovoz ham qatnashganlarning, ham butun tarkibning ko‘pchiligi, qaror qabul qilingan. Uchdan ikki (Oliy sud Plenumi kvorumi) va barcha a’zolar ishtiroki hay’at uchun talab qilinmaydi; bir ovozdan qabul qilish ham shart emas.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 29-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 29-band: «Hayʼat, agar uning majlisida hayʼat tarkibining yarmidan koʻpi qatnashsa, vakolatli hisoblanadi. … qarorlar oddiy koʻpchilik ovoz bilan qabul qilinadi»."
+  },
+  {
+   "id": 654,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; izohda «oltin qoidalari» kabi norasmiy ibora; to‘g‘ri javob kalit so‘zi («mustaqil») ochiq. 2 va 8-bandlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 2 va 8-bandlari) Adliya organlarining tizimdagi o‘rni va mahalliy hokimiyat organlari bilan munosabatiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) adliya organlari va muassasalari mahalliy davlat hokimiyati organlaridan mustaqil bo‘lib, bevosita Vazirlikka bo‘ysunadi",
+      "2) tumanlar (shaharlar) adliya bo‘limlari huquqni muhofaza qiluvchi organlar hisoblanadi",
+      "3) viloyat adliya boshqarmasi ham Vazirlikka, ham viloyat hokimiga bo‘ysunadi",
+      "4) Qoraqalpog‘iston Respublikasi Adliya vazirligi Vazirlik tizimiga kirmaydi"
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-band: «Adliya organlari va muassasalari mahalliy davlat hokimiyati organlaridan mustaqildir va bevosita Vazirlikka bo‘ysunadilar». 2-band: «Vazirlik markaziy apparati, Qoraqalpog‘iston Respublikasi Adliya vazirligi, hududiy adliya boshqarmalari, tumanlar (shaharlar) adliya bo‘limlari huquqni muhofaza qiluvchi organlar hisoblanadi» (1, 2 to‘g‘ri). 3 xato: ikki tomonlama bo‘ysunish yo‘q, boshqarma faqat Vazirlikka bo‘ysunadi. 4 xato: 8-bandga ko‘ra Qoraqalpog‘iston Respublikasi Adliya vazirligi Vazirlik tizimiga kiradi.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 2 va 8-bandlar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 8-band: «Adliya organlari va muassasalari mahalliy davlat hokimiyati organlaridan mustaqildir va bevosita Vazirlikka boʻysunadilar»; 2-band: «…tumanlar (shaharlar) adliya boʻlimlari huquqni muhofaza qiluvchi organlar hisoblanadi»."
+  },
+  {
+   "id": 921,
+   "action": "rewrite",
+   "reason": "Manba qavsi va band yo‘q; o‘rinbosarlar soni 1445 bilan takror. 40-banddagi shaxsiy ustama normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 40-bandi) Xizmat vazifasini sidqidildan va samarali bajarib kelayotgan Vazirlikning yuqori malakali, tashabbuskor xodimlariga vazir tomonidan budjetdan tashqari mablag‘lar hisobidan lavozim maoshining ___ foizi miqdoridan ko‘p bo‘lmagan shaxsiy ustamalar belgilanishi mumkin.",
+    "payload": {
+     "options": [
+      "100",
+      "150",
+      "200",
+      "300"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "40-band: yuqori malakali xodimlarga «vazir tomonidan adliya organlari va muassasalarining budjetdan tashqari mablag‘lari hisobidan lavozim maoshining 200 foizi miqdoridan ko‘p bo‘lmagan shaxsiy ustamalar belgilanishi mumkin». 100, 150 va 300 foiz nizomda belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 40-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 40-band: «…lavozim maoshining 200 foizi miqdoridan koʻp boʻlmagan shaxsiy ustamalar belgilanishi mumkin»."
+  },
+  {
+   "id": 1040,
+   "action": "rewrite",
+   "reason": "Javob eskirgan: 33-band PF-78 (06.05.2026) tahririga ko‘ra kengash raisi — vazir o‘rinbosari, vazir emas. Rais masalasi 335 da; bu savol 30 foizlik cheklov bo‘yicha hisob kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 33-bandi) Intellektual mulk obyektlarining huquqiy muhofazasi bilan bog‘liq apellyatsiyalarni sudgacha ko‘rib chiquvchi Apellyatsiya kengashi 20 nafar a’zodan iborat qilib tuzilmoqda. Kengash tarkibiga adliya organlari va muassasalarining ko‘pi bilan nechta xodimi kiritilishi mumkin?",
+    "payload": {
+     "options": [
+      "10 nafar",
+      "6 nafar",
+      "5 nafar",
+      "8 nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "33-band: «Apellyatsiya kengashi tarkibida adliya organlari va muassasalarining xodimlari soni Apellyatsiya kengashi a’zolari umumiy sonining o‘ttiz foizidan oshmasligi lozim». 20 × 30% = 6 nafar — eng ko‘p ruxsat etilgan son. 10 nafar (50%) va 8 nafar (40%) cheklovdan oshadi. 5 nafar ruxsat etiladi, lekin savol eng ko‘p sonni so‘raydi. Kengash tarkibiga intellektual mulk sohasidagi mustaqil olimlar va mutaxassislar kiradi.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 33-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 33-band: «…adliya organlari va muassasalarining xodimlari soni Apellyatsiya kengashi aʼzolari umumiy sonining oʻttiz foizidan oshmasligi lozim»."
+  },
+  {
+   "id": 1215,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba qavsi yo‘q; vazir tayinlanishi 1377 bilan takror; o‘ng ustunda 3 ta element ikki marta ishlatilgan. 17, 19, 26, 32-bandlar bo‘yicha 4×4 moslashtirishga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 17, 19, 26 va 32-bandlari) Lavozim yoki tarkibni uni tayinlash (tasdiqlash) tartibi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Vazirning birinchi o‘rinbosari",
+      "Vazirlikning hududiy tuzilmalari rahbarlari",
+      "Vazirlik hay’atining soni va shaxsiy tarkibi",
+      "Hay’at faoliyati tartibini belgilovchi reglament"
+     ],
+     "right": [
+      "Hay’atning o‘zi tasdiqlaydi",
+      "Vazir tayinlaydi (qonunchilikda belgilangan hollar bundan mustasno)",
+      "Vazir taqdimnomasiga binoan Vazirlar Mahkamasi tasdiqlaydi",
+      "Prezident tayinlaydi va lavozimdan ozod etadi"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      1,
+      2,
+      0
+     ]
+    },
+    "explanation": "17-band: «Vazirning birinchi o‘rinbosari va boshqa o‘rinbosarlari O‘zbekiston Respublikasi Prezidenti tomonidan lavozimga tayinlanadi va lavozimdan ozod etiladi». 19-band: hududiy tuzilmalar rahbarlari «vazir tomonidan lavozimga tayinlanadi…, qonunchilik hujjatlari bilan belgilangan hollar bundan mustasno». 26-band: «Hay’at tarkibining soni va shaxsiy tarkibi vazirning taqdimnomasiga binoan Vazirlar Mahkamasi tomonidan tasdiqlanadi». 32-band: «Hay’at faoliyati tartibi hay’at tomonidan tasdiqlanadigan reglament bilan belgilanadi».",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 17, 19, 26 va 32-bandlar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 17-band: «…Prezidenti tomonidan lavozimga tayinlanadi»; 19-band: «…vazir tomonidan lavozimga tayinlanadi»; 26-band: «…Vazirlar Mahkamasi tomonidan tasdiqlanadi»; 32-band: «…hayʼat tomonidan tasdiqlanadigan reglament…»"
+  },
+  {
+   "id": 1298,
+   "action": "rewrite",
+   "reason": "Manba bandi noto‘g‘ri (majburiylik 11-band emas, 4-bandda); to‘g‘ri javob eng uzun variantlardan. 4-band bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 4-bandi) Vazirlikning o‘z vakolatlari doirasida qabul qilgan qarorlarining majburiyligi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qarorlar mahalliy ijro etuvchi hokimiyat organlari tomonidan bajarilishi majburiy",
+      "2) qarorlar jismoniy shaxslar uchun faqat tavsiyaviy xususiyatga ega",
+      "3) qarorlar xo‘jalik birlashmalari va ularning mansabdor shaxslari tomonidan bajarilishi majburiy",
+      "4) qarorlar faqat adliya tizimidagi muassasalar uchun majburiy, boshqa respublika ijro etuvchi hokimiyat organlari uchun esa majburiy emas",
+      "5) qarorlar yuridik shaxslar tomonidan bajarilishi majburiy"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-band: «Vazirlikning o‘z vakolatlari doirasida qabul qilgan qarorlari respublika ijro etuvchi hokimiyat organlari, xo‘jalik birlashmalari, mahalliy ijro etuvchi hokimiyat organlari, boshqa tashkilotlar va ularning mansabdor shaxslari, shuningdek yuridik va jismoniy shaxslar tomonidan bajarilishi majburiy hisoblanadi» (1, 3, 5 to‘g‘ri). 2 xato: jismoniy shaxslar uchun ham majburiy. 4 xato: qarorlar respublika ijro etuvchi hokimiyat organlari uchun ham majburiy, faqat adliya tizimi bilan cheklanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 4-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 4-band: «…respublika ijro etuvchi hokimiyat organlari, xoʻjalik birlashmalari, mahalliy ijro etuvchi hokimiyat organlari, boshqa tashkilotlar va ularning mansabdor shaxslari, shuningdek yuridik va jismoniy shaxslar tomonidan bajarilishi majburiy hisoblanadi»."
+  },
+  {
+   "id": 1345,
+   "action": "rewrite",
+   "reason": "Stemda nizom bandi yo‘q; ekspertiza markazi fakti 2018 (8-band, tizim tarkibi) bilan yaqin. 10-banddagi Vazirlik funksiyalari bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 10-bandi) Quyidagilardan qaysilari Nizomda Vazirlikning funksiyalari sifatida nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining xalqaro shartnomalariga muvofiq tegishli rasmiy hujjatlarga apostil qo‘yish",
+      "2) advokatlarga litsenziyalar va advokatlik guvohnomalarini berish hamda ularning reyestrini yuritish",
+      "3) Professional mediatorlar reyestrini yuritish va mediatorlarni tayyorlash dasturini tasdiqlash",
+      "4) xususiy amaliyot bilan shug‘ullanuvchi notariuslarni litsenziyalash vakolatini Notarial palataga o‘tkazish",
+      "5) nodavlat notijorat tashkilotlarni ro‘yxatdan o‘tkazishni faqat soliq organlariga topshirish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-band: Vazirlik «…tegishli rasmiy hujjatlarga apostil qo‘yadi», «advokatlarga litsenziyalar va advokatlik guvohnomalarini beradi, shuningdek ularning reyestrini yuritadi», «Professional mediatorlar reyestrini yuritadi va mediatorlarni tayyorlash dasturini tasdiqlaydi» (1, 2, 3 to‘g‘ri). 4 xato: Vazirlikning o‘zi «xususiy amaliyot bilan shug‘ullanuvchi notariuslar faoliyatini litsenziyalaydi». 5 xato: Vazirlik «nodavlat notijorat tashkilotlarni va ularning ramziy belgilarini davlat ro‘yxatidan o‘tkazishni amalga oshiradi».",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 10-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 10-band: «…rasmiy hujjatlarga apostil qoʻyadi»; «advokatlarga litsenziyalar va advokatlik guvohnomalarini beradi»; «Professional mediatorlar reyestrini yuritadi»; «…notariuslar faoliyatini litsenziyalaydi»; «nodavlat notijorat tashkilotlarni … davlat roʻyxatidan oʻtkazishni amalga oshiradi»."
+  },
+  {
+   "id": 1377,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; kazus javobi noaniq tuzilgan. 15-band bo‘yicha kazus qayta yozildi (Senat va Qonunchilik palatasi chalkashtirilgan holat).",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 15-bandi) Bosh vazir adliya vaziri lavozimiga nomzodni Prezidentga taqdim etdi. Nomzod Oliy Majlis Senatining ma’qullashidan o‘tkazilgach, Prezident uni lavozimga tasdiqladi. Tartibga baho bering.",
+    "payload": {
+     "options": [
+      "Tartib buzilgan — nomzodni Senat emas, Qonunchilik palatasi ma’qullashi lozim edi",
+      "Tartib to‘g‘ri — adliya vaziri Senat ma’qullaganidan so‘ng tasdiqlanadi",
+      "Tartib buzilgan — nomzodni Bosh vazir emas, Senat raisi taqdim etishi lozim edi",
+      "Tartib buzilgan — parlament ma’qullashi talab etilmaydi, Prezident o‘zi tayinlaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-band: «Vazirlikka O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi ma’qullaganidan so‘ng O‘zbekiston Respublikasining Bosh vaziri taqdimnomasiga binoan O‘zbekiston Respublikasi Prezidenti tomonidan lavozimga tasdiqlanadigan… Vazir boshchilik qiladi». Kazusda Bosh vazir taqdimnomasi to‘g‘ri, lekin ma’qullash Senatdan emas, Qonunchilik palatasidan olinishi kerak edi. Taqdimnoma kiritish Senat raisining vakolati emas; parlament ma’qullashi esa majburiy.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 15-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 15-band: «Vazirlikka … Oliy Majlisi Qonunchilik palatasi maʼqullaganidan soʻng … Bosh vaziri taqdimnomasiga binoan … Prezidenti tomonidan lavozimga tasdiqlanadigan … Vazir boshchilik qiladi»."
+  },
+  {
+   "id": 1438,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, band oralig‘i noaniq; to‘g‘ri javob kalit so‘zi stem bilan bog‘liq. 28, 30, 31-bandlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 28, 30 va 31-bandlari) Vazirlik hay’ati faoliyatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) hay’at qarorlari hay’at raisi tomonidan imzolanadi",
+      "2) hay’at qarorlari Vazirlar Mahkamasi tasdiqlaganidan keyingina kuchga kiradi",
+      "3) vazir va hay’at a’zolari o‘rtasida kelishmovchilik yuzaga kelsa, vazir Vazirlar Mahkamasi va Prezident Administratsiyasiga axborot bergan holda mustaqil ravishda qaror qabul qiladi",
+      "4) kelishmovchilik yuzaga kelganda hay’at a’zolari o‘z fikrini faqat vazirning o‘ziga bildirishi mumkin",
+      "5) hay’at majlisiga respublika ijro etuvchi hokimiyat organlari rahbarlari ularning vakolatiga kiradigan masalalar yuzasidan taklif etilishi mumkin"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "30-band: «Hay’at qarorlari hay’at raisi tomonidan imzolanadi». 31-band: kelishmovchilikda «vazir… Vazirlar Mahkamasiga va O‘zbekiston Respublikasi Prezidenti Administratsiyasiga axborot bergan holda mustaqil ravishda qaror qabul qiladi. Hay’at a’zolari ham Vazirlar Mahkamasiga va… Prezidenti Administratsiyasiga o‘z fikrini bildirishi mumkin». 28-band: hay’at majlisiga ijro etuvchi hokimiyat organlari rahbarlari taklif etilishi mumkin (1, 3, 5 to‘g‘ri). 2 xato: hay’at qarorlarini Vazirlar Mahkamasi tasdiqlashi nazarda tutilmagan. 4 xato: a’zolar fikrini Vazirlar Mahkamasi va Prezident Administratsiyasiga ham bildira oladi.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 28, 30 va 31-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 30-band: «Hayʼat qarorlari hayʼat raisi tomonidan imzolanadi»; 31-band: «…vazir … axborot bergan holda mustaqil ravishda qaror qabul qiladi. Hayʼat aʼzolari ham … oʻz fikrini bildirishi mumkin»."
+  },
+  {
+   "id": 1445,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; fakt 921 bilan takrorlangan. 14 va 16-bandlar asosida o‘rinbosarlar haqidagi raqamlangan fikrlarga aylantirildi (16-bandning 2025-yil PQ-358 bilan qo‘shilgan xatboshisi kiritildi).",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 14 va 16-bandlari) Adliya vazirining o‘rinbosarlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) vazir to‘rt nafar o‘rinbosarga ega",
+      "2) vazir o‘rinbosarlari orasida ikki nafar birinchi o‘rinbosar nazarda tutilgan",
+      "3) intellektual mulk sohasiga javobgar vazir o‘rinbosari xalqaro hamkorlik amalga oshirilayotganda lavozimi bo‘yicha intellektual mulk masalalari bo‘yicha maxsus milliy organ rahbari hisoblanadi",
+      "4) vazir o‘z o‘rinbosarlarining vakolatlari va majburiyatlarini belgilaydi, ular o‘rtasida vazifalarni taqsimlaydi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-band: «Vazir to‘rt nafar o‘rinbosarga, shu jumladan, bir nafar birinchi o‘rinbosarga ega bo‘ladi»; intellektual mulk sohasiga javobgar o‘rinbosar xalqaro hamkorlikda «lavozimi bo‘yicha O‘zbekiston Respublikasining intellektual mulk masalalari bo‘yicha maxsus milliy organi rahbari hisoblanadi». 14-band 5-kichik bandi: vazir «o‘z o‘rinbosarlari… vakolatlari va majburiyatlarini belgilaydi, ular o‘rtasida vazifalarni taqsimlaydi» (1, 3, 4 to‘g‘ri). 2 xato: birinchi o‘rinbosar bir nafar.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 14 va 16-bandlar · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 16-band: «Vazir toʻrt nafar oʻrinbosarga, shu jumladan, bir nafar birinchi oʻrinbosarga ega boʻladi» (PF-80, 2024 tahriri); «…maxsus milliy organi rahbari hisoblanadi» (PQ-358, 2025)."
+  },
+  {
+   "id": 1765,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; FHDY maqomi bitta variantda, boshqa yuridik shaxs maqomidagi tuzilmalar qamrab olinmagan. 5-band bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 5-bandi) Adliya tizimidagi tuzilmalarning yuridik shaxs maqomiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) viloyatlar va Toshkent shahar adliya boshqarmalari yuridik shaxs hisoblanadi",
+      "2) tuman (shahar) adliya bo‘limlari mustaqil balansga ega yuridik shaxs hisoblanadi",
+      "3) FHDY organlari yuridik shaxs hisoblanmaydi, lekin Davlat gerbi tasviri tushirilgan muhr va blankalarga ega",
+      "4) davlat xizmatlari markazlari mustaqil balansga ega yuridik shaxs hisoblanadi",
+      "5) Qoraqalpog‘iston Respublikasi Adliya vazirligi yuridik shaxs hisoblanadi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-band: «Vazirlik, Qoraqalpog‘iston Respublikasi Adliya vazirligi, viloyatlar va Toshkent shahar adliya boshqarmalari yuridik shaxs hisoblanadi»; «Tuman (shahar) adliya bo‘limlari, yuridik xizmat ko‘rsatish markazlari, davlat xizmatlari markazlari va… FHDY organlari yuridik shaxs hisoblanmaydi»; «FHDY organlari… Davlat gerbi tasviri tushirilgan muhr va blankalarga ega bo‘ladilar» (1, 3, 5 to‘g‘ri). 2 va 4 xato: tuman bo‘limlari va davlat xizmatlari markazlari yuridik shaxs emas.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 5-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 5-band: «…viloyatlar va Toshkent shahar adliya boshqarmalari yuridik shaxs hisoblanadi…»; «Tuman (shahar) adliya boʻlimlari, … davlat xizmatlari markazlari va … FHDY organlari yuridik shaxs hisoblanmaydi»."
+  },
+  {
+   "id": 2018,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri javob («O‘zarxiv» — arxiv) stemdagi «arxiv» so‘zidan bilinib qoladi. 8-band bo‘yicha tizim tarkibi haqidagi raqamlangan fikrlarga aylantirildi (2026-yil PF-78 bilan qo‘shilgan agentlik kiritildi).",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 8-bandi) Quyidagi tashkilotlardan qaysilari Adliya vazirligi tizimiga KIRADI?",
+    "payload": {
+     "statements": [
+      "1) “O‘zarxiv” agentligi",
+      "2) Ichki ishlar vazirligi huzuridagi Ekspert-kriminalistika bosh markazi",
+      "3) Toshkent davlat yuridik universiteti",
+      "4) Sudyalar oliy kengashi huzuridagi Sudyalar oliy maktabi",
+      "5) To‘lovga qobiliyatsizlik ishlari agentligi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-band: Vazirlik tizimiga «“O‘zarxiv” agentligi…», «To‘lovga qobiliyatsizlik ishlari agentligi va uning hududiy bo‘limlari» (PF-78, 06.05.2026 bilan qo‘shilgan), «Toshkent davlat yuridik universiteti va uning huzuridagi akademik litseylar» kiradi (1, 3, 5 to‘g‘ri). 2 xato: Vazirlik tizimidagi ekspertiza muassasasi — X. Sulaymonova nomidagi Respublika sud ekspertiza markazi; Ekspert-kriminalistika bosh markazi Ichki ishlar vazirligiga tegishli. 4 xato: Sudyalar oliy maktabi 8-bandda sanalmagan, u sud tizimiga tegishli.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 8-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 8-band: «“Oʻzarxiv” agentligi…»; «Toʻlovga qobiliyatsizlik ishlari agentligi va uning hududiy boʻlimlari»; «Toshkent davlat yuridik universiteti va uning huzuridagi akademik litseylar»."
+  },
+  {
+   "id": 2661,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, band oralig‘i noaniq; izoh to‘liq emas. 18-band bo‘yicha kazusga aylantirildi (birinchi o‘rinbosar ham yo‘q holat).",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 18-bandi) Adliya vaziri xorijiy xizmat safarida, vazirning birinchi o‘rinbosari esa mehnat ta’tilida. Shu davrda vazir vakolatlarini kim amalga oshiradi?",
+    "payload": {
+     "options": [
+      "Vazir buyrug‘iga asosan boshqa o‘rinbosar",
+      "Vazirlar Mahkamasi tayinlagan vaqtincha vakil",
+      "Hay’at qaroriga ko‘ra hay’at a’zolaridan biri",
+      "Toshkent shahar adliya boshqarmasi boshlig‘i"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-band: «Vazir bo‘lmagan vaqtda uning vakolatlari vazirning birinchi o‘rinbosari tomonidan, u bo‘lmagan vaqtda esa vazir buyrug‘iga asosan boshqa o‘rinbosar tomonidan amalga oshiriladi». Birinchi o‘rinbosar ham yo‘qligi sababli vakolatlar vazir buyrug‘i bilan belgilangan boshqa o‘rinbosarga o‘tadi. Vazirlar Mahkamasi vakili, hay’at a’zosi yoki hududiy boshqarma boshlig‘i bu tartibda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 18-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 18-band: «Vazir boʻlmagan vaqtda uning vakolatlari vazirning birinchi oʻrinbosari tomonidan, u boʻlmagan vaqtda esa vazir buyrugʻiga asosan boshqa oʻrinbosar tomonidan amalga oshiriladi»."
+  },
+  {
+   "id": 2867,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; vazirni tayinlash tartibi 1377 bilan takrorlangan. 34-banddagi kengash, maslahat va ekspertlik organlarini tasdiqlash normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 34-bandi) Vazirlik huzurida tuziladigan kengash, maslahat va ekspertlik organlarining tarkibi va ular to‘g‘risidagi nizomlar, agar Prezident hujjatlari yoki Hukumat qarorlarida boshqacha tartib belgilanmagan bo‘lsa, kim tomonidan tasdiqlanadi?",
+    "payload": {
+     "options": [
+      "vazir",
+      "Vazirlik hay’ati",
+      "Vazirlar Mahkamasi",
+      "Prezident Administratsiyasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "34-band: «Vazirlik huzurida tuziladigan kengash, maslahat va ekspertlik organlari tarkibi va ular to‘g‘risidagi nizomlar vazir tomonidan tasdiqlanadi, ularning tarkibi va nizomlari O‘zbekiston Respublikasi Prezidenti hujjatlari va Vazirlar Mahkamasi qarorlari bilan tasdiqlanadigan hollar bundan mustasno». Hay’at o‘z reglamentini tasdiqlaydi (32-band), boshqa organlar tarkibini emas. Vazirlar Mahkamasi faqat hay’at tarkibini tasdiqlaydi (26-band). Prezident Administratsiyasi Vazirlik faoliyatiga mutasaddilik qiladi (25-band).",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 34-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 34-band: «…kengash, maslahat va ekspertlik organlari tarkibi va ular toʻgʻrisidagi nizomlar vazir tomonidan tasdiqlanadi…»"
+  },
+  {
+   "id": 2932,
+   "action": "rewrite",
+   "reason": "Manba qavsi va band yo‘q; variantlar grammatik jihatdan bir xil emas. 15, 36, 42, 44-bandlar bo‘yicha rahbariyat maqomi va hisobdorligi haqidagi raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 15, 36, 42 va 44-bandlari) Vazirlik rahbariyatining maqomi va hisobdorligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) adliya vaziri o‘z maqomiga ko‘ra Vazirlar Mahkamasi a’zosi hisoblanadi",
+      "2) Vazirlik rahbarlari o‘z faoliyati to‘g‘risida Prezidentga, Prezident Administratsiyasining tegishli tarkibiy bo‘linmalariga, Vazirlar Mahkamasiga hamda jamoatchilikka muntazam hisobot beradi",
+      "3) Vazirlik rahbarlari faqat Oliy Majlis Qonunchilik palatasiga hisobot beradi",
+      "4) monitoring va baholash yakunlari bo‘yicha jiddiy kamchiliklar uchun Vazirlik rahbarlari egallab turgan lavozimidan ozod etishgacha bo‘lgan javobgarlikka tortiladi",
+      "5) vazir maqsadli ko‘rsatkichlarga erishish bo‘yicha harakatlar dasturini faqat Vazirlar Mahkamasiga taqdim etadi, u jamoatchilikka e’lon qilinmaydi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-band: «Vazir o‘z maqomiga ko‘ra Vazirlar Mahkamasi a’zosi hisoblanadi». 42-band: rahbarlar «Prezidentiga, … Prezidenti Administratsiyasining tegishli tarkibiy bo‘linmalariga va Vazirlar Mahkamasiga hamda jamoatchilikka muntazam ravishda hisobot beradi». 44-band: jiddiy kamchiliklar uchun «egallab turgan lavozimidan ozod etishgacha bo‘lgan javobgarlikka tortiladi» (1, 2, 4 to‘g‘ri). 3 xato: hisobot Qonunchilik palatasiga emas, 42-bandda sanalgan subyektlarga beriladi. 5 xato: 36-bandga ko‘ra vazir harakatlar dasturini ishlab chiqib, «jamoatchilikka taqdim qiladi».",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 15, 36, 42 va 44-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 15-band: «Vazir oʻz maqomiga koʻra Vazirlar Mahkamasi aʼzosi hisoblanadi»; 36-band: «…harakatlar dasturini ishlab chiqib, jamoatchilikka taqdim qiladi»; 42-band: «…muntazam ravishda hisobot beradi»."
+  },
+  {
+   "id": 2985,
+   "action": "rewrite",
+   "reason": "30 foiz fakti 335 va 1040 bilan takrorlangan. 22-banddagi tarkibiy tuzilmalar o‘rtasidagi kelishmovchiliklarni hal qilish normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(Prezidentning 2018-yil 13-apreldagi PQ-3666-son qarori bilan tasdiqlangan O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizomning 22-bandi) Vazirlik markaziy apparati tarkibiy tuzilmalari va uning hududiy tuzilmalari o‘rtasidagi o‘zaro hamkorlik jarayonida yuzaga keladigan kelishmovchiliklar vazirning topshirig‘iga binoan uning tegishli ___ tomonidan ko‘rib chiqiladi; buning imkoni bo‘lmasa, so‘nggi qarorni bevosita vazir qabul qiladi.",
+    "payload": {
+     "options": [
+      "hay’ati",
+      "o‘rinbosari",
+      "yordamchisi",
+      "maslahatchisi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-band: kelishmovchiliklar «vazirning topshirig‘iga binoan uning tegishli o‘rinbosari tomonidan ko‘rib chiqiladi. Agar vazir o‘rinbosari tomonidan kelishmovchiliklarni tartibga solishning imkoniyati bo‘lmasa, so‘nggi qaror bevosita vazir tomonidan qabul qilinadi». Hay’at Vazirlik faoliyatining asosiy masalalarini ko‘radi (27-band), lekin bu kelishmovchiliklarni hal qilmaydi. Yordamchi va maslahatchi bandda ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi nizom (PQ-3666 ga 1-ilova), 22-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3681790 (PQ-3666, 1-ilova) 22-band: «…kelishmovchiliklar vazirning topshirigʻiga binoan uning tegishli oʻrinbosari tomonidan koʻrib chiqiladi…»"
+  },
+  {
+   "id": 69,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; «Sud tanlaydi», «Prezident hal qiladi» kabi absurd chalg‘ituvchilar; izoh umumiy. 2-moddaning uchinchi qismi (va Konstitutsiyaning 15-moddasi) asosida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Agar O‘zbekiston Respublikasi tomonidan chet davlat bilan tuzilgan kelishuvda O‘zbekiston Respublikasining qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qaysi qoidalar qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "Xalqaro shartnoma qoidalari",
+      "Milliy qonunchilik qoidalari",
+      "Ikkalasidan sud tanlagan qoidalar",
+      "Oliy Majlis qarori bilan tanlangan qoidalar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi». Xuddi shu qoida Konstitutsiyaning 15-moddasida ham mustahkamlangan. Milliy qonunchilik bu holatda ustun bo‘lmaydi. Qonun qoidani sud yoki parlament tanlashiga emas, to‘g‘ridan-to‘g‘ri xalqaro shartnomaga ustunlik beradi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4193761 2-modda: «Agar Oʻzbekiston Respublikasining xalqaro shartnomasida … qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan boʻlsa, … xalqaro shartnomasi qoidalari qoʻllaniladi.» Konstitutsiya (lex.uz/docs/-6445145) 15-modda — xuddi shunday."
+  },
+  {
+   "id": 96,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh; bosqichlar ta’rifi qonundan emas (ratifikatsiya = «qonun chiqarish», imzolash = «autentifikatsiya» — noaniq). 14-modda bo‘yicha qaror qabul qiluvchi organlarni moslashtirishga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Boshqa qonunchilik hujjatlarida o‘zgacha qoida nazarda tutilmagan bo‘lsa, muzokaralar olib borish va xalqaro shartnomalarni imzolash to‘g‘risidagi qarorni qabul qiluvchi organni (mansabdor shaxsni) shartnoma turi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasi nomidan tuziladigan shartnomalar",
+      "O‘zbekiston Respublikasi Hukumati nomidan tuziladigan shartnomalar",
+      "Idoralararo shartnomalar"
+     ],
+     "right": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "Prezident yoki Vazirlar Mahkamasi bilan kelishilgan holda tegishli davlat organi rahbari",
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      1
+     ]
+    },
+    "explanation": "14-modda: qarorlar «O‘zbekiston Respublikasi nomidan tuziladigan shartnomalarga nisbatan — O‘zbekiston Respublikasi Prezidenti tomonidan; … Hukumati nomidan tuziladigan shartnomalarga nisbatan — … Vazirlar Mahkamasi tomonidan; … idoralararo shartnomalariga nisbatan — … Prezidenti yoki … Vazirlar Mahkamasi bilan kelishilgan holda… davlat organlari rahbarlari tomonidan qabul qilinadi». Senat muzokara va imzolash to‘g‘risida qaror qabul qilmaydi — u ortiqcha variant.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 14-modda: «…Oʻzbekiston Respublikasi nomidan tuziladigan shartnomalarga nisbatan — … Prezidenti tomonidan; … Hukumati nomidan … — … Vazirlar Mahkamasi tomonidan; … idoralararo shartnomalariga nisbatan — … kelishilgan holda, … davlat organlari rahbarlari tomonidan qabul qilinadi.»"
+  },
+  {
+   "id": 123,
+   "action": "rewrite",
+   "reason": "«Parafo» tushunchasi qonunda yo‘q — savol qonun normasiga bog‘lanmagan (8-qoida). 17-moddadagi rozilik bildirish usullari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) O‘zbekiston Respublikasining xalqaro shartnoma o‘zi uchun majburiy ekanligiga roziligini bildirish usullariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) rozilik xalqaro shartnomani imzolash orqali bildirilishi mumkin",
+      "2) rozilik notalar yoki xatlar almashish orqali bildirilishi mumkin",
+      "3) rozilik xalqaro shartnomaga qo‘shilish orqali bildirilishi mumkin",
+      "4) rozilik bildirish usulini har bir holatda Adliya vazirligi aniqlaydi",
+      "5) rozilik faqat ratifikatsiya orqali bildirilishi mumkin, boshqa usullarga yo‘l qo‘yilmaydi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: rozilik «xalqaro shartnomani imzolash, notalar, xatlar yoki xalqaro shartnomani tashkil etuvchi boshqa hujjatlar almashish, xalqaro shartnomani ratifikatsiya qilish, tasdiqlash, qabul qilish, unga qo‘shilish orqali yoki ahdlashuvchi tomonlar kelishib olgan boshqa har qanday usulda bildirilishi mumkin» (1, 2, 3 to‘g‘ri). 4 xato: rozilik bildirish usulini Tashqi ishlar vazirligi aniqlaydi. 5 xato: ratifikatsiya usullardan faqat biri.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 17-modda: «…roziligi xalqaro shartnomani imzolash, notalar, xatlar … almashish, … ratifikatsiya qilish, tasdiqlash, qabul qilish, unga qoʻshilish orqali…»; «…Tashqi ishlar vazirligi … roziligini bildirish usulini aniqlaydi.»"
+  },
+  {
+   "id": 148,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; ratifikatsiya organi fakti 711, 818, 1031 bilan takrorlangan. 19-moddadagi ratifikatsiya to‘g‘risidagi taklifni kiritish tartibi bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) O‘zbekiston Respublikasi Hukumatining qaroriga muvofiq O‘zbekiston Respublikasi Hukumati va Qozog‘iston Respublikasi Hukumati o‘rtasida bitim imzolandi. Bitimning bajarilishi amaldagi qonunlarga o‘zgartish kiritishni talab qiladi, shu sababli u ratifikatsiya qilinishi kerak. Ratifikatsiya qilish to‘g‘risidagi taklifni Oliy Majlis Qonunchilik palatasiga kim kiritadi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "O‘zbekiston Respublikasi Adliya vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: «O‘zbekiston Respublikasi Vazirlar Mahkamasining qarorlariga muvofiq imzolangan xalqaro shartnomalarni ratifikatsiya qilish to‘g‘risidagi takliflar… Qonunchilik palatasiga O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan kiritiladi». Prezident o‘z qarorlariga muvofiq imzolangan shartnomalar bo‘yicha taklif kiritadi. Tashqi ishlar vazirligi taklifni Qonunchilik palatasiga emas, Prezident yoki Vazirlar Mahkamasiga kiritadi. Adliya vazirligi huquqiy ekspertiza o‘tkazadi, taklif kiritmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 19-modda: «… Vazirlar Mahkamasining qarorlariga muvofiq imzolangan xalqaro shartnomalarni ratifikatsiya qilish toʻgʻrisidagi takliflar … Qonunchilik palatasiga … Vazirlar Mahkamasi tomonidan kiritiladi.»"
+  },
+  {
+   "id": 157,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri javob eng uzun va batafsil, boshqalari «faqat» bilan absurd; izohdagi «o‘rinbosar huquqlar» xato ibora. 13-moddadagi shartnoma tuzish taklifini kiritish tartibi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Qishloq xo‘jaligi vazirligi o‘z vakolatiga kiradigan masala bo‘yicha O‘zbekiston Respublikasi nomidan (davlatlararo) xalqaro shartnoma tuzishni taklif qilmoqchi. Qonunga ko‘ra bu taklif qanday tartibda kiritiladi?",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligi bilan birga yoki u bilan kelishgan holda Prezidentga taqdim etiladi",
+      "Adliya vazirligi bilan kelishgan holda Vazirlar Mahkamasiga kiritiladi",
+      "Vazirlikning o‘zi bevosita Oliy Majlis Qonunchilik palatasiga kiritadi",
+      "Tashqi ishlar vazirligi orqali Oliy Majlis Senatiga ma’qullash uchun yuboriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: «Boshqa davlat organlari o‘z vakolatiga kiradigan masalalar bo‘yicha O‘zbekiston Respublikasi nomidan xalqaro shartnoma tuzish haqidagi taklifni O‘zbekiston Respublikasi Tashqi ishlar vazirligi bilan birga yoki u bilan kelishgan holda O‘zbekiston Respublikasi Prezidentiga taqdim etadi». Vazirlar Mahkamasiga Hukumat nomidan tuziladigan shartnomalar bo‘yicha takliflar kiritiladi. Shartnoma tuzish taklifi parlament palatalariga kiritilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 13-modda: «Boshqa davlat organlari … Oʻzbekiston Respublikasi nomidan xalqaro shartnoma tuzish haqidagi taklifni … Tashqi ishlar vazirligi bilan birga yoki u bilan kelishgan holda … Prezidentiga taqdim etadi.»"
+  },
+  {
+   "id": 200,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; izohda Konstitutsiya moddasi noto‘g‘ri (17-modda emas); ustuvorlik fakti 69 bilan takror. 51-moddadagi xalqaro shartnoma bo‘lmagan hujjatlar normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 51-moddasi) O‘zbekiston Respublikasining xalqaro shartnoma bo‘lmagan xalqaro hujjatlariga (masalan, anglashuv memorandumlariga) oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) bunday hujjatlar yuridik majburiyat yuklovchi qoidalarni o‘z ichiga olmasligi kerak",
+      "2) bunday hujjatlarda xalqaro shartnomalardan kelib chiqadigan majburiyatlarga havola qilishga yo‘l qo‘yilmaydi",
+      "3) deklaratsiyalar, kommyunike, ahdlashuv bayonnomalari, hamkorlik rejalari va dasturlari, qoida tariqasida, shunday hujjatlar shaklida qabul qilinadi",
+      "4) Qonunning tashabbus bilan chiqish va imzolashga oid qoidalari bunday hujjatlarga nisbatan qo‘llanilmaydi"
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "1, 2, 3",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "51-modda: xalqaro shartnoma bo‘lmagan hujjatlar «yuridik majburiyat yuklovchi qoidalarni o‘z ichiga olmasligi hamda… xalqaro shartnomalariga, Konstitutsiyasiga va boshqa qonunchiligiga zid bo‘lmasligi kerak»; ular «qoida tariqasida, deklaratsiyalar, bayonotlar, kommyunike, anglashuv memorandumlari, ahdlashuv bayonnomalari, hamkorlik rejalari va dasturlari shaklida qabul qilinadi» (1, 3 to‘g‘ri). 2 xato: «shunday xalqaro hujjatlarda… xalqaro shartnomalaridan kelib chiqadigan majburiyatlarga havola qilishga yo‘l qo‘yiladi». 4 xato: tashabbus va imzolashga oid qoidalar bunday hujjatlarga ham qo‘llaniladi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 51-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 51-modda: «…yuridik majburiyat yuklovchi qoidalarni oʻz ichiga olmasligi…»; «…majburiyatlarga havola qilishga yoʻl qoʻyiladi»; «…qoidalarining xalqaro shartnomalar tuzish tashabbusi bilan chiqishga va ularni imzolashga oid qismi … nisbatan ham qoʻllaniladi.»"
+  },
+  {
+   "id": 242,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q («Depozitariy kim?» — kontekstsiz); ta’rif 1082 moslashtirishida ham bor. 32-moddadagi depozitariy vazifalarini bajaruvchi organ normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Ko‘p tomonlama (idoralararo bo‘lmagan) xalqaro shartnoma shartlariga ko‘ra depozitariy vazifalari O‘zbekiston Respublikasi zimmasiga yuklatilgan. Bu vazifalarni qaysi organ amalga oshiradi?",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligi",
+      "Adliya vazirligi",
+      "Investitsiyalar, sanoat va savdo vazirligi",
+      "Oliy Majlis Senati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "32-modda: «O‘zbekiston Respublikasi Tashqi ishlar vazirligi ko‘p tomonlama xalqaro shartnomalarning depozitariysi vazifalarini, agar ushbu shartnomalar shartlariga muvofiq bunday vazifalar O‘zbekiston Respublikasining zimmasiga yuklatilgan bo‘lsa, amalga oshiradi». Ko‘p tomonlama idoralararo shartnomalar bo‘yicha esa bu vazifani shartnoma nomidan tuzilgan davlat organi bajaradi. Adliya vazirligi, Investitsiyalar, sanoat va savdo vazirligi va Senatga depozitariy vazifasi yuklanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 32-modda: «Oʻzbekiston Respublikasi Tashqi ishlar vazirligi koʻp tomonlama xalqaro shartnomalarning depozitariysi vazifalarini … amalga oshiradi.»"
+  },
+  {
+   "id": 268,
+   "action": "rewrite",
+   "reason": "Savol qonun normasiga umuman bog‘lanmagan (JST a’zoligi — siyosiy fakt, tez eskiradi). 29 va 30-moddalardagi e’lon qilish va ro‘yxatdan o‘tkazish normalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29 va 30-moddalari) Xalqaro shartnomalarni e’lon qilish va xalqaro tashkilotlarda ro‘yxatdan o‘tkazishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) kuchga kirgan xalqaro shartnomalar Tashqi ishlar vazirligining taqdimnomasiga binoan Qonunchilik ma’lumotlari milliy bazasida e’lon qilinadi",
+      "2) Qonunchilik ma’lumotlari milliy bazasi xalqaro shartnomalar e’lon qilinadigan rasmiy manba hisoblanadi",
+      "3) autentik matnlari chet tillarda tuzilgan shartnomalar faqat o‘sha chet tilda e’lon qilinadi",
+      "4) shartnomalarni Birlashgan Millatlar Tashkiloti Kotibiyatida ro‘yxatdan o‘tkazishni Adliya vazirligi amalga oshiradi",
+      "5) idoralararo shartnomalarni xalqaro tashkilotlarda ro‘yxatdan o‘tkazishni shartnoma nomidan tuzilgan davlat organi Tashqi ishlar vazirligi bilan kelishilgan holda amalga oshiradi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda: kuchga kirgan shartnomalar «Tashqi ishlar vazirligining taqdimnomasiga binoan… qonunchiligi ma’lumotlari milliy bazasida… e’lon qilinadi»; milliy baza «rasmiy manbadir»; «Autentik matnlari chet tillarda tuzilgan… xalqaro shartnomalari davlat tilida e’lon qilinadi». 30-modda: BMT Kotibiyatida ro‘yxatdan o‘tkazish «Tashqi ishlar vazirligi tomonidan yoki u bilan kelishilgan holda boshqa davlat organlari tomonidan» amalga oshiriladi; idoralararo shartnomalarni esa tegishli davlat organi TIV bilan kelishgan holda ro‘yxatdan o‘tkazadi (1, 2, 5 to‘g‘ri; 3 va 4 xato).",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 29 va 30-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 29-modda: «…davlat tilida eʼlon qilinadi»; 30-modda: «…Birlashgan Millatlar Tashkiloti Kotibiyatida … roʻyxatdan oʻtkazish Oʻzbekiston Respublikasi Tashqi ishlar vazirligi tomonidan…»"
+  },
+  {
+   "id": 314,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; jarayon ta’rifi umumiy, «faqat»li absurd chalg‘ituvchilar. 10 va 12-moddalardagi ekspertlar darajasida ishlab chiqish va ekspertiza normalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10 va 12-moddalari) Xalqaro shartnoma loyihasini ekspertlar darajasida ishlab chiqish va ekspertizadan o‘tkazishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Adliya vazirligi shartnoma loyihasini O‘zbekiston Respublikasi qonunchiligiga muvofiqligi borasida huquqiy ekspertizadan o‘tkazadi",
+      "2) iqtisodiy, moliyaviy yoki ekologik ekspertiza bo‘yicha ekspertlarning xulosalari majburiy xususiyatga ega",
+      "3) ekspertlar darajasida ishlab chiqishda bevosita ishtirok etmagan tashkilotlar va shaxslar ekspert sifatida jalb qilinishi mumkin",
+      "4) loyihani ekspertlar darajasida ishlab chiqishning butun jarayoni uchun tashqi ishlar vaziri shaxsan javobgar bo‘ladi"
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "1, 2, 3",
+      "1, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: «O‘zbekiston Respublikasi Adliya vazirligi xalqaro shartnoma loyihasini… O‘zbekiston Respublikasi qonunchiligiga muvofiqligi borasida huquqiy ekspertizadan o‘tkazadi». 12-modda: «Ekspertlar darajasida ishlab chiqishda bevosita ishtirok etmagan tashkilotlar va (yoki) shaxslar ekspertlar sifatida jalb qilinishi mumkin» (1, 3 to‘g‘ri). 2 xato: «Ekspertlarning xulosalari tavsiya xususiyatiga ega bo‘ladi». 4 xato: butun jarayon uchun masala o‘z vakolatiga kiradigan davlat organining rahbari javobgar (10-modda).",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 10 va 12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 10-modda: «…Adliya vazirligi … huquqiy ekspertizadan oʻtkazadi»; «…davlat organining rahbari … butun jarayoni uchun javobgar boʻladi»; 12-modda: «Ekspertlarning xulosalari tavsiya xususiyatiga ega boʻladi»."
+  },
+  {
+   "id": 334,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javob qonun matniga to‘liq mos emas («ikki tilda», «muzokaralar tili» — qonunda boshqacha); «faqat»li chalg‘ituvchilar. 5-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) O‘zbekiston Respublikasi va Yaponiya o‘rtasida madaniy hamkorlik to‘g‘risidagi shartnoma tayyorlanmoqda. Qonunga ko‘ra shartnoma tili haqidagi qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "O‘zbek va yapon tillari; tomonlar kelishuviga ko‘ra o‘zga til ham tanlanishi mumkin",
+      "Faqat o‘zbek tili; boshqa tildagi matn rasmiy kuchga ega bo‘lmaydi",
+      "Faqat ingliz tili, chunki u xalqaro muzokaralarning umumiy tili hisoblanadi",
+      "O‘zbek va rus tillari; boshqa til tanlanishiga yo‘l qo‘yilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: «O‘zbekiston Respublikasining davlat tili va boshqa ahdlashuvchi tomonning tili O‘zbekiston Respublikasi xalqaro shartnomasining tilidir. Boshqa ahdlashuvchi tomon bilan kelishuvga ko‘ra o‘zga til… shartnomasining tili deb tanlanishi mumkin». Demak, o‘zbek va yapon tillari, kelishuvga ko‘ra uchinchi til ham. «Faqat o‘zbek» yoki «faqat ingliz» varianti boshqa tomon tilini inkor qiladi; rus tili bu holatda ahdlashuvchi tomon tili emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 5-modda: «Oʻzbekiston Respublikasining davlat tili va boshqa ahdlashuvchi tomonning tili … xalqaro shartnomasining tilidir. … kelishuvga koʻra oʻzga til … tanlanishi mumkin.»"
+  },
+  {
+   "id": 354,
+   "action": "rewrite",
+   "reason": "Izoh faqat «15-modda»; variantlarda «·» bilan qo‘shma shakl, grammatik bir xil emas. 15-modda bo‘yicha guvohnomani rasmiylashtiruvchi mansabdor shaxs haqidagi oddiy savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Muzokaralar olib borish va xalqaro shartnomalarni imzolash vakolatlari 14-moddaga muvofiq qabul qilingan qarorlar asosida qaysi mansabdor shaxs tomonidan vakolatlar to‘g‘risidagi guvohnomani rasmiylashtirish orqali tasdiqlanadi?",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vaziri",
+      "Adliya vaziri",
+      "Bosh vazir",
+      "Prezident Administratsiyasi rahbari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: vakolatlar «…O‘zbekiston Respublikasi tashqi ishlar vaziri tomonidan vakolatlar to‘g‘risidagi guvohnomani rasmiylashtirish orqali tasdiqlanadi. Vakolatlar to‘g‘risidagi guvohnomaning shakli… Tashqi ishlar vazirligi tomonidan tasdiqlanadi». Bosh vazir Hukumat nomidan shartnomalarni vakolatlarni ko‘rsatmasdan imzolaydi (16-modda), lekin guvohnoma bermaydi. Adliya vaziri va Prezident Administratsiyasi rahbari bu vakolatga ega emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 15-modda: «…Oʻzbekiston Respublikasi tashqi ishlar vaziri tomonidan vakolatlar toʻgʻrisidagi guvohnomani rasmiylashtirish orqali tasdiqlanadi.»"
+  },
+  {
+   "id": 422,
+   "action": "rewrite",
+   "reason": "Stemda qonun nomi yo‘q; shartnoma turlari (7-modda) fakti oldingi partiyalarda bir necha bor so‘ralgan. 41-moddadagi denonsatsiya to‘g‘risida xabardor qilish muddatiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Tugatish to‘g‘risidagi qoidalar mavjud bo‘lmagan, biroq denonsatsiya qilish imkoniyati istisno etilmagan xalqaro shartnoma bo‘yicha O‘zbekiston Respublikasi uni denonsatsiya qilish yoki undan chiqish niyati haqida kamida ___ oy avval xabardor qiladi.",
+    "payload": {
+     "options": [
+      "olti",
+      "uch",
+      "o‘n ikki",
+      "yigirma to‘rt"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "41-modda: «O‘zbekiston Respublikasi o‘zining… xalqaro shartnomasini denonsatsiya qilish yoki undan chiqish niyati haqida kamida o‘n ikki oy avval xabardor qiladi». Olti, uch va yigirma to‘rt oy qonunda belgilanmagan. Shu moddaga ko‘ra, agar ishtirokchilar denonsatsiya imkoniyatini qoldirish niyatida bo‘lmagan yoki shartnoma o‘z xususiyatiga ko‘ra buni nazarda tutmasa, denonsatsiyaga yo‘l qo‘yilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 41-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 41-modda: «…denonsatsiya qilish yoki undan chiqish niyati haqida kamida oʻn ikki oy avval xabardor qiladi.»"
+  },
+  {
+   "id": 544,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javob («TIV arxivi») qonun atamasiga mos emas (qonunda — davlat reyestri), Lex.uz varianti ham qisman to‘g‘ri — ikki ma’noli. 31-moddadagi davlat reyestri normasiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) O‘zbekiston Respublikasi xalqaro shartnomalarining davlat reyestri qaysi organ tasarrufida bo‘ladi?",
+    "payload": {
+     "options": [
+      "Adliya vazirligi",
+      "Tashqi ishlar vazirligi",
+      "Investitsiyalar, sanoat va savdo vazirligi",
+      "Oliy Majlis Senati"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "31-modda: «O‘zbekiston Respublikasi xalqaro shartnomalarining davlat reyestri O‘zbekiston Respublikasi Tashqi ishlar vazirligi tasarrufida bo‘ladi»; u shartnomalarni ro‘yxatdan o‘tkazish, hisobga olish va elektron nusxalarini saqlashning yagona davlat tizimidir. Adliya vazirligi idoraviy normativ-huquqiy hujjatlar reyestrini yuritadi, xalqaro shartnomalar reyestrini emas. Investitsiyalar, sanoat va savdo vazirligi va Senat bu reyestrni yuritmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 31-modda: «…xalqaro shartnomalarining davlat reyestri Oʻzbekiston Respublikasi Tashqi ishlar vazirligi tasarrufida boʻladi…»"
+  },
+  {
+   "id": 618,
+   "action": "rewrite",
+   "reason": "Qabul qilingan sana — norma emas; izohda O‘RQ-880 «yangi tahriri» haqidagi tekshirilmagan da’vo. 31-moddadagi asl nusxani topshirish muddati bo‘yicha sana hisoblash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) O‘zbekiston Respublikasi Hukumati nomidan tuzilgan bitim 2026-yil 3-martda imzolandi. Bitimning asl nusxasi Tashqi ishlar vazirligiga saqlash uchun eng kechi bilan qaysi sanagacha topshirilishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 10-martgacha",
+      "2026-yil 17-martgacha",
+      "2026-yil 3-aprelgacha",
+      "2026-yil 3-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "31-modda: Respublika va Hukumat nomidan tuzilgan shartnomalarning asl nusxalari «ular imzolangan… kundan e’tiboran ikki haftalik muddat ichida O‘zbekiston Respublikasi Tashqi ishlar vazirligiga saqlash uchun topshiriladi». 3-martdan ikki hafta — 17-mart. 10-mart (bir hafta) muddatni qisqartiradi; 3-aprel (bir oy) va 3-may (ikki oy) qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 31-modda: «…asl nusxalari … ular imzolangan … kundan eʼtiboran ikki haftalik muddat ichida … Tashqi ishlar vazirligiga saqlash uchun topshiriladi…»"
+  },
+  {
+   "id": 640,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «muzokaralarda qatnashmaydi» kabi absurd chalg‘ituvchilar. 34-moddadagi bajarilishni ta’minlash normalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Xalqaro shartnomalar bajarilishini ta’minlashga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Prezidenti Konstitutsiyaga muvofiq xalqaro shartnomalarga va qabul qilingan majburiyatlarga rioya etilishini ta’minlaydi",
+      "2) Vazirlar Mahkamasi shartnomalar bajarilishini ta’minlash yuzasidan amaliy choralar ko‘radi",
+      "3) Vazirlar Mahkamasi shartnomalar bajarilishi ustidan o‘z vakolatlari doirasida nazoratni amalga oshiradi",
+      "4) shartnomalar bajarilishi ustidan nazorat faqat Oliy Majlis Senatining mutlaq vakolati hisoblanadi",
+      "5) masala ikki yoki undan ortiq davlat organlari vakolatiga kirsa, muvofiqlashtiruvchi organni Adliya vazirligi belgilaydi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "34-modda: Prezident «…xalqaro shartnomalariga va… qabul qilingan majburiyatlarga rioya etilishini ta’minlaydi»; Vazirlar Mahkamasi «bajarilishini ta’minlash yuzasidan amaliy choralar ko‘radi» va «bajarilishi ustidan o‘z vakolatlari doirasida nazoratni amalga oshiradi» (1, 2, 3 to‘g‘ri). 4 xato: nazorat Senatning mutlaq vakolati emas. 5 xato: muvofiqlashtiruvchi organni Tashqi ishlar vazirligining taklifiga ko‘ra Prezident yoki Vazirlar Mahkamasi belgilaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 34-modda: «…Vazirlar Mahkamasi … amaliy choralar koʻradi…»; «…Prezidenti yoki … Vazirlar Mahkamasi … davlat organini belgilaydi»; «…Vazirlar Mahkamasi … bajarilishi ustidan … nazoratni amalga oshiradi.»"
+  },
+  {
+   "id": 711,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; ratifikatsiya organi fakti 148, 818, 1031 bilan takror. 21-moddadagi ratifikatsiya yorliqlarini almashish normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Ratifikatsiya yorliqlarini almashish yoki ularni saqlash uchun depozitariyga topshirish O‘zbekiston Respublikasi ___ tomonidan yoxud uning topshirig‘iga binoan chet davlatdagi diplomatik vakolatxona, konsullik muassasasi yoki xalqaro tashkilot huzuridagi vakolatxona tomonidan amalga oshiriladi.",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligi",
+      "Adliya vazirligi",
+      "Investitsiyalar, sanoat va savdo vazirligi",
+      "Oliy Majlisi Senati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-modda: yorliqlarni almashish yoki depozitariyga topshirish «O‘zbekiston Respublikasi Tashqi ishlar vazirligi tomonidan yoxud uning topshirig‘iga binoan… diplomatik vakolatxonasi, konsullik muassasasi yoki… xalqaro tashkilot huzuridagi vakolatxonasi tomonidan amalga oshiriladi». Diplomatik vakolatxonalar va konsulliklar Adliya vazirligi yoki Senatga emas, Tashqi ishlar vazirligiga bo‘ysunadi. Investitsiyalar, sanoat va savdo vazirligi bu moddada ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4193761 21-modda: «Ratifikatsiya yorliqlarini almashish yoki … depozitariyga topshirish … Tashqi ishlar vazirligi tomonidan yoxud uning topshirigʻiga binoan … amalga oshiriladi.»"
+  },
+  {
+   "id": 748,
+   "action": "rewrite",
+   "reason": "Vena konvensiyasi haqidagi savol qonun normasiga bog‘lanmagan (8-qoida), «konventsiya» imlosi. 36-moddadagi monitoring muddatlari normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Xalqaro shartnomalar bilan tartibga solinadigan masalalar o‘z vakolatiga kiradigan davlat organlari har yili ___ga qadar Tashqi ishlar vazirligiga shartnomalarning yil davomidagi bajarilishi to‘g‘risida axborot yuboradi.",
+    "payload": {
+     "options": [
+      "1-mart",
+      "31-dekabr",
+      "15-yanvar",
+      "1-fevral"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "36-modda: davlat organlari «har yili 31-dekabrga qadar O‘zbekiston Respublikasi Tashqi ishlar vazirligiga… xalqaro shartnomalarining yil davomidagi bajarilishi to‘g‘risida… axborot yuboradi». 1-mart — Tashqi ishlar vazirligi umumlashtirilgan axborotni Vazirlar Mahkamasiga kiritadigan muddat, davlat organlari uchun emas. 15-yanvar va 1-fevral qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 36-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 36-modda: «…har yili 31-dekabrga qadar … axborot yuboradi»; «…har yili 1-martga qadar boʻlgan muddatda … Vazirlar Mahkamasiga … umumlashtirilgan axborotni … kiritadi.»"
+  },
+  {
+   "id": 765,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; tamoyillar Konstitutsiya 17-moddasidan, qonun normasi emas; «faqat»li absurd variantlar. 4 va 26-moddalardagi qo‘shimcha shartlar normasi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4 va 26-moddalari) Xalqaro shartnomalarga doir qo‘shimcha shartlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qo‘shimcha shartlar shartnomani imzolash, ratifikatsiya qilish, tasdiqlash, qabul qilish yoki unga qo‘shilish chog‘ida qo‘yilishi mumkin",
+      "2) bir marta qo‘yilgan qo‘shimcha shart keyinchalik olib tashlanishi mumkin emas",
+      "3) boshqa ahdlashuvchi tomon qo‘ygan qo‘shimcha shartga e’tirozni rozilik to‘g‘risida qaror qabul qiladigan organ (mansabdor shaxs) bildiradi",
+      "4) qo‘shimcha shart — tomonlarning ikki tomonlama yozma kelishuvi"
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "1, 2, 3",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "26-modda: qo‘shimcha shartlar «imzolash, ratifikatsiya qilish, tasdiqlash, qabul qilish yoki ularga qo‘shilish chog‘ida… qo‘yilishi mumkin»; boshqa tomon qo‘ygan shartni qabul qilish yoki e’tiroz bildirish rozilik «to‘g‘risida qaror qabul qiladigan organ (mansabdor shaxs) tomonidan amalga oshiriladi» (1, 3 to‘g‘ri). 2 xato: shartlar «qanday tartibda qo‘yilgan bo‘lsa, xuddi shunday tartibda istalgan vaqtda olib tashlanishi mumkin». 4 xato: 4-moddaga ko‘ra qo‘shimcha shart — «bir tomonlama rasmiy yozma bayonot».",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 4 va 26-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 26-modda: «…qoʻshimcha shartlar qanday tartibda qoʻyilgan boʻlsa, xuddi shunday tartibda istalgan vaqtda olib tashlanishi mumkin»; 4-modda: «qoʻshimcha shart — … bir tomonlama rasmiy yozma bayonoti…»"
+  },
+  {
+   "id": 818,
+   "action": "rewrite",
+   "reason": "Ratifikatsiya organi fakti 148, 711, 1031 bilan takrorlangan; to‘g‘ri javobda «ratifikatsiya qilish» so‘zi stemdan takror. 4-moddadagi «ratifikatsiya yorlig‘i» ta’rifiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Qonunda belgilangan asosiy tushunchalarga ko‘ra ratifikatsiya yorlig‘i qanday hujjat?",
+    "payload": {
+     "options": [
+      "Shartnoma Oliy Majlis palatalari tomonidan ko‘rib chiqilganini tasdiqlovchi va uning majburiyligiga rozilikni ifodalovchi maxsus hujjat",
+      "Tashqi ishlar vazirligi beradigan, muzokaralar olib borish va shartnomani imzolash huquqini tasdiqlovchi hujjat",
+      "Depozitariy tomonidan shartnomaning asl nusxasi saqlash uchun qabul qilinganini tasdiqlab beriladigan ma’lumotnoma",
+      "Shartnoma matnining autentikligi va rasmiyligini belgilovchi, matnga ilova qilinadigan lingvistik ekspertiza xulosasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «ratifikatsiya yorlig‘i — xalqaro shartnoma O‘zbekiston Respublikasi Oliy Majlisi palatalari tomonidan ko‘rib chiqilganligi to‘g‘risida guvohlik beruvchi va xalqaro shartnomaning O‘zbekiston Respublikasi uchun majburiy ekanligiga bo‘lgan rozilikni ifodalovchi maxsus hujjat». Muzokara va imzolash huquqini tasdiqlovchi hujjat — vakolatlar to‘g‘risidagi guvohnoma (15-modda). Depozitariy ma’lumotnomasi va lingvistik ekspertiza xulosasi ratifikatsiya yorlig‘i emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 4-modda: «ratifikatsiya yorligʻi — xalqaro shartnoma … Oliy Majlisi palatalari tomonidan koʻrib chiqilganligi toʻgʻrisida guvohlik beruvchi va … rozilikni ifodalovchi maxsus hujjat»."
+  },
+  {
+   "id": 1026,
+   "action": "rewrite",
+   "reason": "Ratifikatsiya va tasdiqlash farqi variantlarda «—»li qo‘shma shaklda, izoh faqat «22-modda». 22-moddadagi Hukumat nomidan tuzilgan ratifikatsiya qilinmaydigan shartnomani tasdiqlash bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) O‘zbekiston Respublikasi Hukumati nomidan tuzilgan bitim ratifikatsiya qilinmaydi, biroq uning kuchga kirishi uchun davlat ichki tartib-taomillarini o‘tkazish nazarda tutilgan. Bunday bitimni kim tasdiqlaydi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: ratifikatsiya qilinmaydigan, lekin ichki tartib-taomillar talab qilinadigan shartnomalarni tasdiqlash va qabul qilish «O‘zbekiston Respublikasi nomidan yoki O‘zbekiston Respublikasi Hukumati nomidan tuziladigan xalqaro shartnomalarga nisbatan — O‘zbekiston Respublikasi Prezidenti tomonidan; idoralararo shartnomalarga nisbatan — o‘z nomidan bunday shartnomalar imzolangan davlat organlari tomonidan amalga oshiriladi». Hukumat bitimi bo‘lsa ham uni Vazirlar Mahkamasi emas, Prezident tasdiqlaydi. Senat ratifikatsiyada qatnashadi, tasdiqlashda emas; Tashqi ishlar vazirligi tasdiqlovchi organ emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 22-modda: «…Hukumati nomidan tuziladigan xalqaro shartnomalarga nisbatan — Oʻzbekiston Respublikasi Prezidenti tomonidan; idoralararo shartnomalarga nisbatan — … davlat organlari tomonidan amalga oshiriladi.»"
+  },
+  {
+   "id": 1031,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «Ikkala modda ham» variant tuzilishi standartga zid; 93-modda Prezident vakolati emas (2023 Konstitutsiya). Konstitutsiyaning 93-moddasi bo‘yicha ratifikatsiya va denonsatsiya vakolati haqidagi savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 93-moddasi) Xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish qaysi organ(lar) vakolatiga kiradi?",
+    "payload": {
+     "options": [
+      "Qonunchilik palatasi va Senatning birgalikdagi vakolatiga",
+      "Faqat Senatning mutlaq vakolatiga, Qonunchilik palatasisiz",
+      "Prezidentning yakka vakolatiga, farmon chiqarish orqali",
+      "Vazirlar Mahkamasining vakolatiga, qaror qabul qilish orqali"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 93-moddasi: «O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi va Senatining birgalikdagi vakolatlari quyidagilardan iborat: … 3) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish». Qonunning 18-moddasiga ko‘ra ratifikatsiya palatalar tomonidan ratifikatsiya to‘g‘risida qonun qabul qilish orqali amalga oshiriladi. Senat yakka o‘zi, Prezident farmon bilan yoki Vazirlar Mahkamasi qaror bilan ratifikatsiya qilmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 93-modda; “O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6445145 93-modda: «…Qonunchilik palatasi va Senatining birgalikdagi vakolatlari …: 3) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish»."
+  },
+  {
+   "id": 1072,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javob qonunga to‘liq mos emas (denonsatsiya qonun bilan qabul qilinadi, «qaror» emas); «xohlagan vaqtda» kabi absurd variant; 1086 bilan takror. 47-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 47-moddasi) O‘zbekiston Respublikasi nomidan tuzilgan va parlament tomonidan ratifikatsiya qilingan shartnomani denonsatsiya qilish zarurati tug‘ildi. Denonsatsiya to‘g‘risidagi qaror qanday qabul qilinadi?",
+    "payload": {
+     "options": [
+      "Prezident kiritgan qonun loyihasi asosida Oliy Majlis palatalari tomonidan",
+      "Vazirlar Mahkamasi kiritgan qonun loyihasi asosida faqat Senat tomonidan",
+      "Tashqi ishlar vazirligi taklifiga binoan Prezident farmoni bilan",
+      "Adliya vazirligi xulosasi asosida Vazirlar Mahkamasi qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "47-modda: «O‘zbekiston Respublikasi nomidan tuzilgan… xalqaro shartnomasini denonsatsiya qilish to‘g‘risidagi qaror O‘zbekiston Respublikasi Prezidenti tomonidan kiritilgan qonun loyihasi asosida O‘zbekiston Respublikasi Oliy Majlisi palatalari tomonidan qabul qilinadi». Vazirlar Mahkamasi qonun loyihasini Hukumat nomidan tuzilgan shartnomalar bo‘yicha kiritadi va qarorni baribir ikki palata qabul qiladi. Ratifikatsiya qilingan shartnomani Prezident farmoni yoki Hukumat qarori bilan denonsatsiya qilib bo‘lmaydi (48-modda — ratifikatsiya qilinganlari mustasno).",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 47-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 47-modda: «…denonsatsiya qilish toʻgʻrisidagi qaror … Prezidenti tomonidan kiritilgan qonun loyihasi asosida … Oliy Majlisi palatalari tomonidan qabul qilinadi.»"
+  },
+  {
+   "id": 1082,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh; izohda moddalar noto‘g‘ri (33, 41-moddalar ta’rif emas); «Pacta sunt servanda» qonunda yo‘q; depozitariy 242 bilan yaqin. 4-moddadagi ta’riflar bo‘yicha moslashtirish qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Tushunchani uning qonundagi ta’rifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Denonsatsiya",
+      "Ahdlashuvchi tomon",
+      "Xalqaro shartnoma ishtirokchisi",
+      "Muzokaralarda ishtirok etayotgan tomon"
+     ],
+     "right": [
+      "Shartnoma kuchga kirgan-kirmaganidan qat’i nazar, uni o‘zi uchun majburiy deb rozilik bildirgan davlat yoki tashkilot",
+      "Shartnoma matnini tuzish va qabul qilishda ishtirok etayotgan davlat yoki tashkilot",
+      "O‘zi tuzgan shartnomani rasmiylashtirilgan holda rad etish — shartnomani tugatish usullaridan biri",
+      "Rozilik bildirgan va o‘zi uchun shartnoma kuchga kirgan davlat yoki tashkilot"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "4-modda: «denonsatsiya — O‘zbekiston Respublikasining o‘zi tuzgan xalqaro shartnomani tegishli tarzda rasmiylashtirilgan holda rad etishi va… tugatish usullaridan biri»; «ahdlashuvchi tomon — … u kuchga kirganligidan yoki kirmaganligidan qat’i nazar, ushbu xalqaro shartnoma o‘zi uchun majburiy ekanligiga rozilik bildirgan davlat…»; «xalqaro shartnoma ishtirokchisi — … rozilik bildirgan va o‘zi uchun xalqaro shartnoma kuchga kirgan davlat…»; «muzokaralarda ishtirok etayotgan tomon — xalqaro shartnomaning matnini tuzish va qabul qilishda ishtirok etayotgan davlat…». Ahdlashuvchi tomon va ishtirokchining farqi — shartnoma u uchun kuchga kirganmi-yo‘qmi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 4-modda: «ahdlashuvchi tomon — … kuchga kirganligidan yoki kirmaganligidan qatʼi nazar…»; «xalqaro shartnoma ishtirokchisi — … oʻzi uchun xalqaro shartnoma kuchga kirgan…»; «muzokaralarda ishtirok etayotgan tomon — … matnini tuzish va qabul qilishda ishtirok etayotgan…»"
+  },
+  {
+   "id": 1086,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; denonsatsiya fakti 1072 bilan takror va javob umumlashtirilgan (barcha shartnomalarga emas). 48-moddadagi ratifikatsiya qilinmagan shartnomalarni tugatish/denonsatsiya qilish normasi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 48-moddasi) Ratifikatsiya qilinmagan xalqaro shartnomalarni tugatish yoki denonsatsiya qilish to‘g‘risidagi qarorlarga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi nomidan tuzilgan shartnoma bo‘yicha qarorni O‘zbekiston Respublikasi Prezidenti qabul qiladi",
+      "2) Hukumat nomidan tuzilgan shartnoma bo‘yicha qarorni Vazirlar Mahkamasi, alohida hollarda esa Prezident qabul qiladi",
+      "3) idoralararo shartnoma bo‘yicha qarorni uni imzolagan vazirlikning o‘zi mustaqil qabul qiladi",
+      "4) Hukumat nomidan tuzilgan shartnoma bo‘yicha qarorni faqat Oliy Majlis Senati qabul qiladi"
+     ],
+     "options": [
+      "1, 2",
+      "1, 3",
+      "2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "48-modda: Respublika nomidan tuzilgan shartnomalarni (ratifikatsiya qilinganlari mustasno) tugatish yoki denonsatsiya qilish to‘g‘risidagi qaror «O‘zbekiston Respublikasi Prezidenti tomonidan qabul qilinadi»; Hukumat nomidan tuzilganlari bo‘yicha — «Vazirlar Mahkamasi tomonidan, alohida hollarda esa… Prezidenti tomonidan»; idoralararo shartnomalar bo‘yicha — «Prezidenti yoki… Vazirlar Mahkamasi tomonidan qabul qilinadi» (1, 2 to‘g‘ri). 3 xato: vazirlik faqat taklif kiritadi (45-modda), qarorni Prezident yoki Vazirlar Mahkamasi qabul qiladi. 4 xato: ratifikatsiya qilinmagan shartnoma bo‘yicha Senat qaror qabul qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 48-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 48-modda: «…(bundan … ratifikatsiya qilinganlari mustasno) tugatish yoki denonsatsiya qilish toʻgʻrisidagi qaror … Prezidenti tomonidan qabul qilinadi»; «…idoralararo shartnomalarini tugatish yoxud denonsatsiya qilish toʻgʻrisidagi qaror … Prezidenti yoki … Vazirlar Mahkamasi tomonidan qabul qilinadi.»"
+  },
+  {
+   "id": 1107,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddasi xato ko‘rsatilgan (xalqaro shartnomalar va qonun nisbati 2023 Konstitutsiyada 15-moddada); manba qavsi yo‘q. Qonunning 3-moddasi bo‘yicha fill_blank qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) O‘zbekiston Respublikasining xalqaro shartnomalari xalqaro huquqning umum e’tirof etilgan prinsiplari va normalari bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining ___ qismidir.",
+    "payload": {
+     "options": [
+      "yordamchi",
+      "tarkibiy",
+      "ustuvor",
+      "alohida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasining xalqaro shartnomalari xalqaro huquqning umum e’tirof etilgan prinsiplari va normalari bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining tarkibiy qismidir». Konstitutsiyaning 15-moddasida ham xuddi shu ifoda bor. «Yordamchi», «ustuvor», «alohida» so‘zlari qonun matnida yo‘q: shartnoma qonundan farqli qoida belgilasa, shartnoma qo‘llaniladi (2-modda), lekin 3-modda uni «tarkibiy qism» deb ataydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4193761 3-modda: «…xalqaro shartnomalari xalqaro huquqning umum eʼtirof etilgan prinsiplari va normalari bilan bir qatorda … huquqiy tizimining tarkibiy qismidir.»"
+  },
+  {
+   "id": 1111,
+   "action": "rewrite",
+   "reason": "«Preamble» savoli qonun normasiga bog‘lanmagan (8-qoida); «Hech uchun» kabi absurd variant. 46, 49, 50-moddalardagi to‘xtatib turish va tugatish oqibatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 46, 49 va 50-moddalari) Xalqaro shartnomaning amal qilishini to‘xtatib turish va uni tugatish oqibatlariga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) amal qilishning to‘xtatib turilishi O‘zbekiston Respublikasini shu muddat davomida shartnomani bajarish majburiyatidan ozod qiladi",
+      "2) shartnomaning tugatilishi u tugatilguniga qadar bajarilishi natijasida yuzaga kelgan huquq va majburiyatlarga ta’sir qilmaydi",
+      "3) denonsatsiya avval bajarilgan barcha majburiyatlarning natijalarini bekor qiladi",
+      "4) to‘xtatib turish, tugatish yoki denonsatsiya to‘g‘risidagi rasmiy xabarlar shartnomalarni e’lon qilish uchun belgilangan tartibda e’lon qilinadi",
+      "5) amal qilishni to‘xtatib turish to‘g‘risidagi qarorni har doim Oliy Majlis palatalari qabul qiladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: to‘xtatib turish «ushbu shartnomaning amal qilishi to‘xtatib turilgan muddat davomida uni bajarish majburiyatidan ozod qiladi»; tugatish yoki denonsatsiya «shartnoma tugatilguniga qadar uni bajarish natijasida yuzaga kelgan… huquqlari, majburiyatlari yoki yuridik holatiga ta’sir qilmaydi» (shu sababli 3 xato). 50-modda: rasmiy xabarlar «29-moddasida nazarda tutilgan tartibda e’lon qilinadi» (1, 2, 4 to‘g‘ri). 5 xato: 46-moddaga ko‘ra to‘xtatib turish to‘g‘risidagi qarorni shartnomani imzolash haqidagi qarorni qabul qilgan organ (mansabdor shaxs) qabul qiladi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 46, 49 va 50-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 49-modda: «…toʻxtatib turilgan muddat davomida uni bajarish majburiyatidan ozod qiladi»; «…huquqlari, majburiyatlari yoki yuridik holatiga taʼsir qilmaydi»; 46-modda: «…imzolash haqidagi qarorni qabul qilgan organ (mansabdor shaxs) tomonidan qabul qilinadi»."
+  },
+  {
+   "id": 1207,
+   "action": "rewrite",
+   "reason": "Izoh faqat «25-modda»; to‘g‘ri javob eng uzun va o‘ziga xos so‘zlari bilan ajralib turadi, qolganlari «qat’i nazar» shablonida absurd. 14 va 24-moddalar bo‘yicha vaqtincha qo‘llash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14 va 24-moddalari) O‘zbekiston Respublikasi Hukumati nomidan imzolangan bitimda u kuchga kirgunga qadar vaqtincha qo‘llanilishi mumkinligi nazarda tutilgan. Bitimni vaqtincha qo‘llash to‘g‘risidagi qarorni kim qabul qiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Oliy Majlisi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "O‘zbekiston Respublikasi Adliya vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-modda: vaqtincha qo‘llash to‘g‘risidagi qaror «xalqaro shartnomani imzolash haqida qaror qabul qilgan organ (mansabdor shaxs) tomonidan qabul qilinadi». 14-moddaga ko‘ra Hukumat nomidan tuziladigan shartnomalarni imzolash to‘g‘risidagi qarorni Vazirlar Mahkamasi qabul qiladi. Demak, vaqtincha qo‘llash haqida ham Vazirlar Mahkamasi qaror qiladi. Oliy Majlis ratifikatsiya qiladi, Tashqi ishlar va Adliya vazirliklari imzolash haqida qaror qabul qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (O‘RQ-518), 14 va 24-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 24-modda: «…vaqtincha qoʻllash toʻgʻrisidagi … qaror xalqaro shartnomani imzolash haqida qaror qabul qilgan organ (mansabdor shaxs) tomonidan qabul qilinadi»; 14-modda: «…Hukumati nomidan tuziladigan shartnomalarga nisbatan — … Vazirlar Mahkamasi tomonidan»."
+  }
+ ]
+}

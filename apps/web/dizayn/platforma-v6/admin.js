@@ -1,5 +1,6 @@
 /* doyse.uz — admin bo'limi #/admin (QARORLAR-SAYT-v2 128–132) va AI bilan yaratish oynasi (133–137). Server: src/sayt4.mjs, src/sayt3.mjs.
    Kirish: admin Telegram akkaunti bilan kirgan sayt sessiyasi → web.admtok → panel tokeni (ADMIN amallari). */
+if(/^admin\./.test(location.hostname)&&!location.hash)history.replaceState(null,'','#/admin');   // 14.11: admin.doyse.uz — darhol admin bo'limi
 var AK=null,AKL=false,ATAB='navbat',AD={};
 function aapi(a,o){var b={a:a,tok:AK&&AK.tok};for(var k in o||{})b[k]=o[k];return api(b).then(function(r){if(r&&r.err==='auth'&&AK&&AK.tok){AK=null;AKL=false;akSave(null);akLoad()}return r})}
 (function(){try{var t=JSON.parse(localStorage.getItem('dy_adm')||'null');if(t&&t.exp>Date.now()){AK=t;AKL=true}}catch(e){}})();

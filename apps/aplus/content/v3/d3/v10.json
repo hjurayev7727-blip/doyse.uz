@@ -1,0 +1,201 @@
+{
+  "domain": "d3",
+  "variant": 10,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Shtat qisqarishida malakasi va mehnat unumdorligi bir xil bo‘lgan ikki xodimdan biri bo‘shatilishi kerak. Xodim X: qaramog‘ida ikki kishi bor, shu ish beruvchida uzoq stajga ega, mehnatdagi yutuqlari uchun rag‘batlantirilgan va intizomiy jazosi yo‘q. Xodim Y: nogironligi bor. Mehnat kodeksiga ko‘ra kim ishda qoladi?",
+      "options": [
+        "Y — nogironlik ro‘yxatdagi boshqa holatlardan ustun turadi",
+        "Ikkalasi ham — ular teng huquqqa ega",
+        "Ish beruvchi o‘z xohishiga ko‘ra tanlaydi",
+        "X — hisobga olinadigan holatlar soni ko‘proq"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "MK 167-moddasiga ko‘ra malaka va unumdorlik teng bo‘lsa, hisobga olinadigan holatlar soni ko‘proq bo‘lgan xodim ishda qoladi, holatlarning ro‘yxatdagi ketma-ketligi esa ahamiyatga ega emas. X uchta holatga (qaramog‘ida ikki kishi, uzoq staj, rag‘batlantirish va jazosizlik), Y esa bittasiga ega.",
+      "source": "Mehnat kodeksi, 167-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Ishda qolishga imtiyozli huquq"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Nodira eri vafot etganidan 250 kun o‘tib o‘g‘il tug‘di; bu davrda u qayta turmushga chiqmagan. Oila kodeksiga ko‘ra bola qanday hisoblanadi?",
+      "options": [
+        "Nikohsiz tug‘ilgan bola",
+        "Marhum eri bilan nikohda tug‘ilgan bola",
+        "Otalik faqat sud orqali belgilanadigan bola",
+        "Ota-onasi noma’lum bola"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "OK 60-moddasiga ko‘ra erining o‘limi, nikohdan ajralish yoki nikoh haqiqiy emas deb topilishi sababli nikoh tugaganidan keyin uch yuz kun ichida tug‘ilgan bola nikohda tug‘ilgan hisoblanadi. 250 kun bu muddat ichida, ona esa yangi nikohga kirmagan.",
+      "source": "Oila kodeksi, 60-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Bolaning nasl-nasabi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "16 yoshli talaba Kamron quyidagilardan qaysi birini ota-onasining yozma roziligisiz mustaqil amalga oshirishga HAQLI?",
+      "options": [
+        "O‘z stipendiyasini tasarruf etish",
+        "Avtomobil uchun bank kredit shartnomasini tuzish",
+        "Qimmatbaho noutbukini do‘stiga hadya qilish",
+        "O‘ziga meros qolgan kvartirani sotish"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "FK 27-moddasiga ko‘ra 14–18 yoshlilar o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etadi, mualliflik huquqlarini amalga oshiradi, kredit muassasalariga omonat qo‘yadi va mayda maishiy bitimlarni tuzadi. Boshqa bitimlar — kvartira sotish, kredit olish, qimmatbaho mulkni hadya qilish — ota-ona (homiy)ning yozma roziligini talab qiladi.",
+      "source": "Fuqarolik kodeksi, 27-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "14–18 yoshlilarning muomala layoqati"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "O‘zbekiston fuqaroligiga qabul qilish haqidagi qaysi fikrlar Qonunga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Fuqarolikka qabul qilish to‘g‘risidagi qarorlar Oliy Majlis Senati qarori bilan qabul qilinadi",
+        "Fuqarolikka qabul qilish umumiy, soddalashtirilgan va alohida tartibda amalga oshiriladi",
+        "Soddalashtirilgan tartibdagi kafolat xati bir yil amal qiladi va yana bir yilga uzaytirilishi mumkin",
+        "Fuqaroligi bo‘lmagan ota-onadan O‘zbekistonda tug‘ilgan bola fuqarolikni faqat 18 yoshda oladi",
+        "Ota-onalik huquqidan mahrum etilgan ota (ona)ning fuqaroligi o‘zgarsa, bolaning fuqaroligi ham o‘zgaradi",
+        "Fuqarolikka qabul qilish haqidagi Prezident farmoni imzolangan kundan e’tiboran kuchga kiradi"
+      ],
+      "answer": {
+        "indexes": [
+          1,
+          2,
+          5
+        ]
+      },
+      "explanation": "Qonunning 18-moddasiga ko‘ra qabul qilish umumiy, soddalashtirilgan va alohida tartibda (B); 20-moddaga ko‘ra kafolat xati bir yil amal qiladi va komissiya qarori bilan yana bir yilga uzaytiriladi (C); 4-moddaga ko‘ra qarorlar Prezident farmonlari bilan qabul qilinib, imzolangan kundan kuchga kiradi (F, A xato). 14-moddaga ko‘ra bunday bola fuqarolikni tug‘ilganlik bo‘yicha oladi (D xato), 32-moddaga ko‘ra mahrum etilgan ota-onaning fuqaroligi o‘zgarishi bolaning fuqaroligini o‘zgartirmaydi (E xato).",
+      "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 4, 14, 18, 20, 32-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 11,
+      "topic": "Fuqarolikka qabul qilish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Fuqaroligi bo‘lmagan Viktor hech qachon chet davlat fuqaroligida bo‘lmagan; u O‘zbekistonda doimiy yashash joyi bo‘yicha 2008-yilda ro‘yxatga olingan va shundan beri shu yerda doimiy yashaydi. 2026-yil sentabrida u o‘zini fuqaro deb tan olishni so‘rab murojaat qildi. Qonunga ko‘ra qaysi fikr TO‘G‘RI?",
+      "options": [
+        "Tan olinmaydi — faqat 2005-yil 1-yanvargacha ro‘yxatga olinganlar tan olinadi",
+        "Tan olinmaydi — u faqat umumiy tartibda fuqarolikka qabul qilinishi mumkin",
+        "Tan olinadi, lekin faqat 20 yil doimiy yashagach",
+        "Tan olinadi — kamida 15 yil doimiy yashagan va chet fuqaroligida bo‘lmagan"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "Qonunning 6-moddasiga ko‘ra 2005-yil 1-yanvarga qadar ro‘yxatga olinganlardan tashqari, murojaat qilgan kungacha O‘zbekistonda kamida o‘n besh yil doimiy yashab kelayotgan va bu davrda chet davlat fuqaroligida bo‘lmagan shaxs ham fuqaro deb tan olinadi. Viktor 18 yil yashagan, shuning uchun umumiy tartibga murojaat qilishi shart emas.",
+      "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 6-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 11,
+      "topic": "Fuqaro deb tan olish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Soliq kodeksiga ko‘ra quyidagilardan qaysi biri O‘zbekistonning soliq rezidenti bo‘lgan YURIDIK SHAXS hisoblanadi (xalqaro shartnomada boshqacha qoida yo‘q)?",
+      "options": [
+        "Haqiqiy boshqaruv joyi O‘zbekistonda bo‘lgan chet el yuridik shaxsi",
+        "O‘zbekistonda vakolatxonasi bo‘lgan har qanday chet el kompaniyasi",
+        "Ta’sischisi O‘zbekiston fuqarosi bo‘lgan har qanday chet el kompaniyasi",
+        "O‘zbekiston bilan eksport-import qiluvchi chet el kompaniyasi"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "SK 33-moddasiga ko‘ra O‘zbekiston yuridik shaxslari, xalqaro shartnomalar bo‘yicha rezident deb tan olingan chet el yuridik shaxslari va haqiqiy boshqaruv joyi O‘zbekistonda bo‘lgan chet el yuridik shaxslari soliq rezidentidir. Vakolatxona, ta’sischining fuqaroligi yoki savdo aloqalari rezidentlik mezoni emas.",
+      "source": "Soliq kodeksi, 33-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 26,
+      "topic": "Yuridik shaxslarning soliq rezidentligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Budjet kodeksiga ko‘ra Davlat budjeti taqchilligini qoplash manbalari tasnifi ularni qanday guruhlashdan iborat?",
+      "options": [
+        "Soliqli va soliqsiz manbalar",
+        "Respublika va mahalliy manbalar",
+        "Ichki va tashqi manbalar",
+        "Joriy va kapital manbalar"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "BK 24-moddasiga ko‘ra Davlat budjeti taqchilligini qoplash manbalari tasnifi ularni ichki va tashqi manbalar bo‘yicha guruhlashdan iborat. Boshqa javoblar daromadlar tasnifi (21-modda) yoki budjet darajalari bilan bog‘liq tushunchalarni chalkashtiradi.",
+      "source": "Budjet kodeksi, 24-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 9,
+      "topic": "Budjet taqchilligini qoplash manbalari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 16,
+      "topic": "Bolani ovqatlantirish tanaffuslari",
+      "a": {
+        "stem": "Ikki yoshga to‘lmagan bolaning ota-onasidan biriga (vasiysiga) bolani ovqatlantirish uchun qo‘shimcha tanaffuslar kamida har necha soatda beriladi?",
+        "kind": "number",
+        "accepted": [
+          "3",
+          "uch"
+        ],
+        "show": "Har 3 soatda",
+        "explanation": "MK 407-moddasiga ko‘ra bolani ovqatlantirish uchun tanaffuslar kamida har uch soatda, har biri kamida o‘ttiz daqiqa davomiylikda beriladi, ish vaqtiga kiritiladi va o‘rtacha ish haqi bo‘yicha to‘lanadi.",
+        "source": "Mehnat kodeksi, 407-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ikki yoshga to‘lmagan ikki yoki undan ortiq farzandi bo‘lganda bitta ovqatlantirish tanaffusining davomiyligi kamida necha daqiqa bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": [
+          "60",
+          "oltmish"
+        ],
+        "show": "60 daqiqa (1 soat)",
+        "explanation": "MK 407-moddasiga ko‘ra ikki yoshga to‘lmagan ikki va undan ortiq farzand bo‘lganda tanaffus davomiyligi kamida bir soat qilib belgilanadi.",
+        "source": "Mehnat kodeksi, 407-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 11,
+      "topic": "Fuqarolik bo‘yicha hujjatlar",
+      "a": {
+        "stem": "Fuqarolikdan chiqish iltimosnomasiga O‘zbekistonda doimiy yashovchi eri (xotini) va ota-onasining ariza beruvchiga mulkiy e’tirozlari yo‘qligi haqidagi arizalari qanday tartibda tasdiqlangan holda ilova qilinadi? (1 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "notarial",
+          "notarial tartibda",
+          "notarius",
+          "notarial tasdiqlangan",
+          "notarial tartibda tasdiqlangan"
+        ],
+        "show": "Notarial tartibda",
+        "explanation": "Qonunning 39-moddasiga ko‘ra ariza beruvchining O‘zbekistonda doimiy yashovchi eri (xotini), ota-onasi va qaramog‘idagi shaxslarning mulkiy e’tirozlari yo‘qligi haqidagi arizalari notarial tartibda tasdiqlangan bo‘lishi shart.",
+        "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 39-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ota-onadan birining fuqaroligini ko‘rsatuvchi pasporti taqdim etilganda, 16 yoshga to‘lmagan bolaning O‘zbekiston fuqaroligini qaysi hujjat tasdiqlaydi? (2–4 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "tug‘ilganlik to‘g‘risidagi guvohnoma",
+          "tug'ilganlik to'g'risidagi guvohnoma",
+          "tug‘ilganlik haqida guvohnoma",
+          "tug'ilganlik haqida guvohnoma",
+          "tug‘ilganlik guvohnomasi",
+          "tug'ilganlik guvohnomasi",
+          "tug‘ilganlik to‘g‘risidagi guvohnoma yoki ma’lumotnoma",
+          "metrika"
+        ],
+        "show": "Tug‘ilganlik to‘g‘risidagi guvohnoma (yoki ma’lumotnoma)",
+        "explanation": "Qonunning 7-moddasiga ko‘ra 16 yoshga to‘lmagan bolaning fuqaroligini tug‘ilganlik to‘g‘risidagi guvohnoma yoki ma’lumotnoma (ota-onadan birining fuqaroligini ko‘rsatuvchi hujjat bilan birga) tasdiqlaydi.",
+        "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 7-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

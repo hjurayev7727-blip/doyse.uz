@@ -27,6 +27,7 @@ import { ADMIN_OPS, count, flush, logErr, daily, pubStats } from './ops.mjs';
 import { PUBLIC_SAYT, oyinList, oyinGet, who } from './sayt.mjs';
 import { PUBLIC_SAYT3, ADMIN_SAYT3, jonli, videos, hamjamiyat, ugImg } from './sayt3.mjs';
 import { PUBLIC_GOOGLE } from './google.mjs';
+import { xatoTg } from './xato.mjs';   // 14.11: ushlanmagan xato → egasiga Telegram
 import { PUBLIC_SAYT4, ADMIN_SAYT4 } from './sayt4.mjs';
 import { PUBLIC_OYIN3 } from './oyin3.mjs';
 import { PUBLIC_KAZUS } from './kazus.mjs';
@@ -85,7 +86,7 @@ export { QuizTimer } from './series.mjs';
 const PUBLIC = { ...PUBLIC_ARIZA, ...PUBLIC_SINF, ...PUBLIC_DARS, ...PUBLIC_DOSYE, ...PUBLIC_G31, ...PUBLIC_A31, ...PUBLIC_AUTH, ...PUBLIC_GROUP, ...PUBLIC_ROOM, ...PUBLIC_NAMES, ...PUBLIC_TG, ...PUBLIC_PREMIUM, ...PUBLIC_HUB, ...PUBLIC_LEARN, ...PUBLIC_RETAIN, ...PUBLIC_MODES, ...PUBLIC_NP, ...PUBLIC_QVZ, ...PUBLIC_DHN, ...PUBLIC_FAN, ...PUBLIC_SHARE, ...PUBLIC_GAMES, ...PUBLIC_DOSKA, ...PUBLIC_SHTAB21, ...PUBLIC_V33, ...PUBLIC_S33, ...PUBLIC_OD, ...PUBLIC_SAYT, ...PUBLIC_SAYT3, ...PUBLIC_GOOGLE, ...PUBLIC_SAYT4, ...PUBLIC_OYIN3, ...PUBLIC_KAZUS, ...PUBLIC_ONBOARD, ...PUBLIC_AKKURS, ...PUBLIC_USTPUL, ...PUBLIC_VIDEO };
 const ADMIN = { ...ADMIN_SINF, ...ADMIN_QVZ, ...ADMIN_G31, ...ADMIN_A31, ...ADMIN_AUTH, ...ADMIN_GROUP, ...ADMIN_ROOM, ...ADMIN_OPS, ...ADMIN_RESULTS, ...ADMIN_NAMES, ...ADMIN_TG, ...ADMIN_PREMIUM, ...ADMIN_GROW, ...ADMIN_LEADS, ...ADMIN_ROSTER, ...ADMIN_ACTIVITY, ...ADMIN_LEARN, ...ADMIN_TEACHER, ...ADMIN_RETAIN, ...ADMIN_FIXV3, ...ADMIN_HAM, ...ADMIN_DHNGP, ...ADMIN_SHTAB21, ...ADMIN_PANEL, ...ADMIN_DHN, ...ADMIN_DOSKA, ...ADMIN_FAN, ...ADMIN_S33, ...ADMIN_SAYT3, ...ADMIN_SAYT4 };
 Object.assign(PUBLIC, PUBLIC_AKPROG, PUBLIC_AKEXTRA, PUBLIC_KBWEB); Object.assign(ADMIN, ADMIN_AKPROG);
-const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev'];
+const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev', 'https://admin.doyse.uz', 'https://mini.doyse.uz'];   // 14.11: admin (Access qulfi ostida), Mini App
 const CRON_DAILY = '0 19 * * *', CRON_WEEKLY = '0 4 * * MON';   // Cloudflare: '1' = yakshanba! shuning uchun MON     // wrangler.toml dagi bilan bir xil
 const MAX_BODY = 30000, MAX_ADMIN_BODY = 2e6;           // katta tana faqat zaxirani tiklash (bk.import) uchun
 
@@ -142,7 +143,7 @@ async function ws(req, env, ctx) {
   return env.HUB.get(env.HUB.idFromName(room)).fetch(new Request('https://hub/ws?' + q, req));
 }
 
-export default {
+const app = {
   async fetch(req, env, ctx) {
     if (env.EXTRA_ORIGIN && !ORIGINS.includes(env.EXTRA_ORIGIN)) ORIGINS.push(env.EXTRA_ORIGIN);   // v31: sinov serveri (wrangler.v31.toml) — prodda yo'q
     count('req');
@@ -164,7 +165,7 @@ export default {
     try {
       if (u.pathname === '/api/pay/payme' && req.method === 'POST') { await loadGroups(S); return await paymeHandler(req, env, S); }
       if (u.pathname === '/api/pay/click' && req.method === 'POST') { await loadGroups(S); return await clickHandler(req, env, S); }
-    } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'pay', e)); return new Response(JSON.stringify({ error: -8, error_note: 'server' }), { status: 200, headers: { 'Content-Type': 'application/json' } }); }
+    } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'pay', e)); ctx.waitUntil(xatoTg(env, 'fetch', u.pathname, e)); return new Response(JSON.stringify({ error: -8, error_note: 'server' }), { status: 200, headers: { 'Content-Type': 'application/json' } }); }
     if (req.method === 'GET' && u.pathname.startsWith('/api/img/')) return (await shareImg(S, u.pathname)) || new Response('nf', { status: 404 });
     if (req.method === 'GET' && u.searchParams.get('action') === 'oyinlar') return new Response(JSON.stringify({ ok: 1, list: oyinList() }), { headers: { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'public, max-age=3600', 'X-Content-Type-Options': 'nosniff' } });   // sayt platformasi: katalog (bank xotirada, D1 yo'q)
     if (req.method === 'GET' && u.searchParams.get('action') === 'oyin') { const g = oyinGet(u.searchParams.get('id')); return reply(req, g || { err: 'id' }, g ? 200 : 404); }   // har chaqiruvda tasodifiy to'plam
@@ -210,7 +211,7 @@ export default {
     // Mini App brauzerda: init = 'ws:<sayt sessiyasi>' → shu odam nomidan imzolangan initData (sessiya eskirgan bo'lsa — bo'sh → err:'init')
     if (typeof b.init === 'string' && b.init.startsWith('ws:')) { const s = await who(S, b.init.slice(3)); b.init = s && env.BOT_TOKEN ? await signInitData(env.BOT_TOKEN, { id: s.tg, first_name: s.name }) : ''; }
     try { return reply(req, await handle(S, b)); }
-    catch (e) { console.error(e?.stack || e); count('err'); ctx.waitUntil(logErr(S, String(b.a || '?'), e)); return reply(req, { err: 'srv' }); }
+    catch (e) { console.error(e?.stack || e); count('err'); ctx.waitUntil(logErr(S, String(b.a || '?'), e)); ctx.waitUntil(xatoTg(env, 'fetch', String(b.a || '?'), e)); return reply(req, { err: 'srv' }); }
   },
 
   async scheduled(event, env, ctx) {
@@ -282,7 +283,18 @@ export default {
         for (const [k, f] of [['grow', growHourly], ['engage', engageHourly], ['news', newsHourly], ['contest', contestHourly], ['learn', learnHourly], ['retain', retainHourly], ['teacher', teacherDaily], ['ham', hamDaily], ['dhngp', dhnGroupPosts], ['dhn', dhnAutoSetup], ['arena', arenaAutoSetup], ['v33', v33Hourly]]) { try { await f(S); } catch (e) { console.error(k, e?.stack || e); } }
       }
     };
-    ctx.waitUntil(job().catch(e => logErr(S, 'cron', e)));
+    ctx.waitUntil(job().catch(e => Promise.all([logErr(S, 'cron', e), xatoTg(env, 'cron', event.cron, e)])));
   }
 };
 
+// 14.11: hech qayerda ushlanmagan xato — javob 500, egasiga Telegram (src/xato.mjs; 1 soatda 1 marta, MUTE/BOT_TOKENsiz jim)
+export default {
+  async fetch(req, env, ctx) {
+    try { return await app.fetch(req, env, ctx); }
+    catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'fetch', new URL(req.url).pathname, e)); return new Response(JSON.stringify({ err: 'srv' }), { status: 500, headers: { 'Content-Type': 'application/json; charset=utf-8' } }); }
+  },
+  async scheduled(event, env, ctx) {
+    try { return await app.scheduled(event, env, ctx); }
+    catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'cron', event.cron, e)); }
+  }
+};

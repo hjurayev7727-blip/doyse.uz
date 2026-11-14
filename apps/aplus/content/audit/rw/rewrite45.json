@@ -1,0 +1,1372 @@
+{
+ "batch": 45,
+ "items": [
+  {
+   "id": 528,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit (30 kun) amaldagi 28-moddaga zid — umumiy muddat o‘n besh kun. Qonun matniga yaqin fill_blank qilib qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Ariza yoki shikoyat masalani mazmunan hal etishi shart bo‘lgan davlat organiga kelib tushgan kundan e’tiboran ___ ichida, qo‘shimcha o‘rganish va (yoki) tekshirish talab etilganda esa bir oygacha bo‘lgan muddatda ko‘rib chiqiladi.",
+    "payload": {
+     "options": [
+      "o‘n kun",
+      "o‘n besh kun",
+      "besh kun",
+      "yigirma kun"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "28-modda: ariza yoki shikoyat «…kelib tushgan kundan e’tiboran o‘n besh kun ichida, qo‘shimcha o‘rganish va (yoki) tekshirish, qo‘shimcha hujjatlarni so‘rab olish talab etilganda esa, bir oygacha bo‘lgan muddatda ko‘rib chiqiladi». O‘n kun — 24-moddadagi so‘ralgan axborotni taqdim etish va 31-moddadagi javobni tushuntirish iltimosini ko‘rib chiqish muddati. Besh kun — 25-moddadagi murojaatni vakolatli organga yuborish muddati. Yigirma kunlik muddat qonunda yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 28-modda: «Ariza yoki shikoyat … kelib tushgan kundan e’tiboran o‘n besh kun ichida … bir oygacha bo‘lgan muddatda ko‘rib chiqiladi»"
+  },
+  {
+   "id": 565,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 2619-savol bilan bir xil fakt (1 yil) — takrorni yo‘qotish uchun 22-moddaning uchinchi qismi (muddatni tiklash) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Jasur tuman hokimligi bo‘limining qarori uning huquqini buzganini 2025-yil 1-avgustda bildi. U og‘ir kasallik sababli uzoq vaqt kasalxonada davolanib, viloyat hokimligiga shikoyatni faqat 2026-yil 20-sentabrda berdi va kasallik hujjatlarini ilova qildi. O‘tkazib yuborilgan muddat masalasi qonunga ko‘ra qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Muddatni faqat qarorni chiqargan tuman hokimligi bo‘limining o‘zi tiklay oladi",
+      "Uzrli sabab bo‘lsa, shikoyatni ko‘rib chiquvchi viloyat hokimligi muddatni tiklaydi",
+      "Muddat faqat sud qarori bilan tiklanadi, viloyat hokimligi shikoyatni ko‘rmay qoldiradi",
+      "Muddat tiklanmaydi, chunki bir yillik muddat har qanday holatda ham qat’iy hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: yuqori turuvchi organga shikoyat «…ma’lum bo‘lgan paytdan e’tiboran uzog‘i bilan bir yildan kechiktirmay beriladi» va «Ariza yoki shikoyat berishning uzrli sababga ko‘ra o‘tkazib yuborilgan muddati arizani yoki shikoyatni ko‘rib chiquvchi davlat organi… tomonidan tiklanadi». Jasur bir yillik muddatni kasallik (uzrli sabab) tufayli o‘tkazgan, muddatni shikoyatni ko‘rib chiquvchi viloyat hokimligi tiklaydi. Sud qarori talab etilmaydi; muddat qat’iy emas; qarorni chiqargan bo‘lim emas, shikoyatni ko‘rib chiquvchi organ tiklaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 22-modda: «Ariza yoki shikoyat berishning uzrli sababga ko‘ra o‘tkazib yuborilgan muddati arizani yoki shikoyatni ko‘rib chiquvchi davlat organi, tashkilot yoki ularning vakolat berilgan mansabdor shaxsi tomonidan tiklanadi»"
+  },
+  {
+   "id": 623,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “taklif” ta’rifi 1353-savolda ham so‘ralgani uchun takror — 3-moddadagi “anonim murojaat” ta’rifi bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagi murojaatlardan qaysilari qonundagi ta’rifga ko‘ra ANONIM murojaat hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) imzo bilan tasdiqlanmagan yozma murojaat",
+      "2) murojaat etuvchining elektron pochta manzili va telefon raqami ko‘rsatilmagan murojaat",
+      "3) jismoniy shaxsning familiyasi va yashash joyi haqida yolg‘on ma’lumotlar ko‘rsatilgan murojaat",
+      "4) yuridik shaxsning to‘liq nomi va pochta manzili ko‘rsatilgan, ammo mansabdor shaxsning lavozimi xato yozilgan murojaat",
+      "5) murojaat etuvchini identifikatsiya qilish imkoniyatini bermaydigan elektron murojaat"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: anonim murojaat — «…ular haqida yolg‘on ma’lumotlar ko‘rsatilgan murojaat, shuningdek uni identifikatsiya qilish imkoniyatini bermaydigan elektron murojaat yoxud imzo bilan tasdiqlanmagan yozma murojaat». Shuning uchun 1, 3 va 5 to‘g‘ri. 2 xato: 6-moddaga ko‘ra elektron pochta va telefon raqami ko‘rsatilishi «mumkin», majburiy rekvizit emas. 4 xato: yuridik shaxsning to‘liq nomi va pochta manzili ko‘rsatilgan, mansabdor shaxs lavozimidagi xato murojaatni anonim qilmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «anonim murojaat — … yolg‘on ma’lumotlar ko‘rsatilgan murojaat, shuningdek uni identifikatsiya qilish imkoniyatini bermaydigan elektron murojaat yoxud imzo bilan tasdiqlanmagan yozma murojaat»"
+  },
+  {
+   "id": 686,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “jamoaviy murojaat” qanday belgilanishi qonunda ta’rif sifatida yo‘q (javob bahsli) — 27-modda uchinchi qismi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) “Bog‘bon” mahallasining 12 nafar aholisi tuman hokimligiga ko‘chani ta’mirlash haqida jamoaviy ariza berdi. Imzolar ro‘yxatini Malika Karimova boshlagan, oxirida mahalla raisi imzo qo‘ygan; arizada javobni boshqa shaxsga yuborish talab etilmagan. Hokimlik javobni kimga yuborishi kerak?",
+    "payload": {
+     "options": [
+      "Imzo qo‘ygan o‘n ikki fuqaroning har biriga alohida",
+      "Ro‘yxatda eng oxirida imzo qo‘ygan shaxsga",
+      "Mahalla raisiga — u fuqarolar yig‘ini vakili bo‘lgani uchun",
+      "M. Karimovaga — ro‘yxatda birinchi turgan shaxsga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "27-modda: «Jamoaviy murojaatlarga javob, agar murojaatda javobni boshqa shaxsga yuborish talab etilmagan bo‘lsa, murojaat qiluvchilarning ro‘yxatida birinchi ko‘rsatilgan shaxsga yuboriladi». Ro‘yxatni Malika Karimova boshlagan, shuning uchun javob unga yuboriladi. Mahalla raisining lavozimi yoki oxirgi imzo ahamiyatga ega emas; har bir imzochiga alohida javob yuborish qonunda nazarda tutilmagan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 27-modda: «Jamoaviy murojaatlarga javob, agar murojaatda javobni boshqa shaxsga yuborish talab etilmagan bo‘lsa, murojaat qiluvchilarning ro‘yxatida birinchi ko‘rsatilgan shaxsga yuboriladi»"
+  },
+  {
+   "id": 796,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; savol faqat umumiy qoidani so‘rab, 8-moddaning uchinchi qismidagi istisnoni e’tiborsiz qoldirgan — istisno bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Tuman hokimining shaxsiy qabuliga kelgan Aziz yer uchastkasi masalasini qo‘ydi. Aynan shu xususdagi oldingi murojaati yuzasidan qaror qabul qilinib, bu haqda Azizga qonunda belgilangan tartibda xabar qilingan edi. Hokim Azizni qabul qilishni rad etdi. Hokimning harakatiga baho bering.",
+    "payload": {
+     "options": [
+      "Qonuniy — ilgari xuddi shunday talab bo‘yicha qaror chiqarilib, unga ma’lum qilingani uchun",
+      "Noqonuniy — shaxsiy qabulni hech qaysi holatda rad etishga yo‘l qo‘yilmaydi",
+      "Qonuniy, lekin faqat Aziz bunga yozma ravishda rozilik bildirgan bo‘lsa",
+      "Noqonuniy — rad etish uchun yuqori turuvchi organ ruxsati talab qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: shaxsiy qabulni o‘tkazuvchi rahbarlar «…har qanday masalalar, shu jumladan o‘z vakolatlariga kirmaydigan masalalar bo‘yicha murojaat etilganda qabulni rad etishga haqli emas», biroq qabul «…agar ularning shunday xususiyatga ega bo‘lgan avvalgi murojaati bo‘yicha qaror qabul qilingan va bu haqda ularga… xabar qilingan bo‘lsa, rad etilishi mumkin». Azizning holati aynan shu istisnoga to‘g‘ri keladi. Qabulni rad etish hech qachon mumkin emas degan fikr istisnoni hisobga olmaydi; Azizning roziligi yoki yuqori organ ruxsati qonunda talab qilinmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 8-modda: «Jismoniy shaxslarni va yuridik shaxslarning vakillarini qabul qilish, agar ularning shunday xususiyatga ega bo‘lgan avvalgi murojaati bo‘yicha qaror qabul qilingan va bu haqda ularga ushbu Qonunda belgilangan tartibda xabar qilingan bo‘lsa, rad etilishi mumkin»"
+  },
+  {
+   "id": 803,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; izohdagi modda raqami bilan javob mazmuni mos emas edi — 23-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Murojaatlar bo‘yicha ish yuritish haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ommaviy qabulda tushgan va joyida hal etilgan og‘zaki murojaatlar ham murojaatlarni ro‘yxatdan o‘tkazish daftariga albatta kiritiladi",
+      "2) ish vaqti tugaganidan keyin kelib tushgan murojaat keyingi ish kuni ro‘yxatdan o‘tkaziladi",
+      "3) murojaatni ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi",
+      "4) murojaatlar bilan ishlashda elektron hujjat aylanishi tizimini joriy etish barcha tashkilotlar uchun majburiy",
+      "5) ommaviy qabulda joyida hal etilgan og‘zaki murojaatning qisqacha mazmuni va uni ko‘rib chiqish natijasi ommaviy qabul bayonnomasida ko‘rsatiladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: murojaat «…o‘sha kunning o‘zida, ish vaqti tugaganidan keyin kelib tushgan taqdirda esa, keyingi ish kuni ro‘yxatdan o‘tkazilishi kerak. Murojaatni ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi» (2 va 3 to‘g‘ri). Ommaviy qabulda joyida hal etilgan og‘zaki murojaatlarni ro‘yxatdan o‘tkazish talab qilinmaydi, ularning qisqacha mazmuni va natijasi ommaviy qabul bayonnomasida ko‘rsatiladi (1 xato, 5 to‘g‘ri). Elektron hujjat aylanishi tizimini organlar «joriy etishi mumkin» — majburiy emas (4 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 23-modda: «kelib tushgan murojaat o‘sha kunning o‘zida, ish vaqti tugaganidan keyin kelib tushgan taqdirda esa, keyingi ish kuni ro‘yxatdan o‘tkazilishi kerak. Murojaatni ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 901,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javobgarlik turi (ma’muriy va jinoiy) Murojaatlar qonunida emas, boshqa kodekslarda belgilangan va izohdagi da’vo tasdiqlanmaydi — 20-moddadagi himoyalangan shaxslar doirasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Quyidagilardan qaysilari murojaat etganligi, murojaatda o‘z fikrini bildirganligi va tanqid qilganligi munosabati bilan ta’qib etilishi man etilgan shaxslar sifatida qonunda bevosita sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) murojaat etgan jismoniy shaxsning oila a’zolari",
+      "2) murojaatda tanqid qilingan mansabdor shaxs",
+      "3) murojaat etgan yuridik shaxs vakilining oila a’zolari",
+      "4) murojaatda guvoh sifatida ko‘rsatilgan qo‘shni",
+      "5) murojaat etgan jismoniy shaxsning vakili"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-modda: «Jismoniy shaxsni, uning vakilini, ularning oila a’zolarini, yuridik shaxsni, uning vakilini va yuridik shaxs vakilining oila a’zolarini… murojaat etganligi, shuningdek murojaatlarda o‘z fikrini bildirganligi va tanqid qilganligi munosabati bilan ta’qib etish man etiladi». Demak, jismoniy shaxsning oila a’zolari, yuridik shaxs vakilining oila a’zolari va jismoniy shaxsning vakili (1, 3, 5) himoyalangan. Murojaatda tanqid qilingan mansabdor shaxs (2) va murojaatda guvoh sifatida ko‘rsatilgan qo‘shni (4) bu ro‘yxatda yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 20-modda: «Jismoniy shaxsni, uning vakilini, ularning oila a’zolarini, yuridik shaxsni, uning vakilini va yuridik shaxs vakilining oila a’zolarini … ta’qib etish man etiladi»"
+  },
+  {
+   "id": 994,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 528-savol bilan bir xil fakt (ariza va shikoyat — 15 kun) — takrorni yo‘qotish uchun 31-moddaga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Murojaat qiluvchining murojaatga javobni tushuntirish va uni tuzatish to‘g‘risidagi iltimosi u kelib tushgan kundan e’tiboran ___ ichida ko‘rib chiqiladi.",
+    "payload": {
+     "options": [
+      "o‘n besh kun",
+      "uch kun",
+      "besh kun",
+      "o‘n kun"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "31-modda: «Murojaat qiluvchining murojaatga javobni tushuntirish va uni tuzatish to‘g‘risidagi iltimosi u kelib tushgan kundan e’tiboran o‘n kun ichida ko‘rib chiqiladi». Besh kun — 25-moddadagi murojaatni vakolatli organga yuborish muddati; o‘n besh kun — 28-moddadagi ariza va shikoyatni ko‘rib chiqish muddati; uch kun — 30-moddadagi chaqirib olingan murojaatni qaytarish muddati.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 31-modda: «Murojaat qiluvchining murojaatga javobni tushuntirish va uni tuzatish to‘g‘risidagi iltimosi u kelib tushgan kundan e’tiboran o‘n kun ichida ko‘rib chiqiladi»"
+  },
+  {
+   "id": 1204,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1597, 2251, 2405, 2657-savollar bilan bir xil fakt (shaxsiy ma’lumot sir) — bu savol 19-moddaning bir necha qismi bo‘yicha raqamlangan fikrlarga qayta yozildi, qolganlari boshqa moddalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Murojaatlar munosabati bilan ayon bo‘lib qolgan ma’lumotlarning oshkor etilmasligi kafolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jismoniy shaxsning shaxsiy hayoti to‘g‘risidagi ma’lumotlar uning roziligisiz oshkor etilishiga yo‘l qo‘yilmaydi",
+      "2) yuridik shaxsning faoliyati to‘g‘risidagi ma’lumotlar organ rahbarining ruxsati bilan uning roziligisiz ham oshkor etilishi mumkin",
+      "3) jismoniy va yuridik shaxs to‘g‘risidagi, murojaatga taalluqli bo‘lmagan ma’lumotlarni aniqlashga yo‘l qo‘yilmaydi",
+      "4) davlat sirini tashkil etuvchi ma’lumotlar murojaat etuvchining roziligi bo‘lsa oshkor etilishi mumkin"
+     ],
+     "options": [
+      "1, 3",
+      "1, 2, 3",
+      "3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: «…jismoniy shaxslarning shaxsiy hayoti, yuridik shaxslarning faoliyati to‘g‘risidagi ma’lumotlar ularning roziligisiz, shuningdek davlat sirini yoxud qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma’lumotlarning… oshkor etilishiga yo‘l qo‘yilmaydi» (1 to‘g‘ri). Yuridik shaxs faoliyati haqidagi ma’lumot ham uning roziligisiz oshkor etilmaydi — rahbar ruxsati asos emas (2 xato). Davlat siri rozilikka bog‘liq bo‘lmagan holda oshkor etilmaydi (4 xato). «Jismoniy va yuridik shaxs to‘g‘risidagi, murojaatga taalluqli bo‘lmagan ma’lumotlarni aniqlashga yo‘l qo‘yilmaydi» (3 to‘g‘ri).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 19-modda: «jismoniy shaxslarning shaxsiy hayoti, yuridik shaxslarning faoliyati to‘g‘risidagi ma’lumotlar ularning roziligisiz, shuningdek davlat sirini … tashkil etuvchi ma’lumotlarning … oshkor etilishiga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 1322,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “Ha, to‘liq” javobi davlat siri va boshqa cheklovlarni inobatga olmaydi — 32-moddadagi huquqlar ro‘yxati bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Murojaatlar ko‘rib chiqilayotganda jismoniy va yuridik shaxslarga berilgan huquqlar qaysi fikrlarda to‘g‘ri ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) murojaatni ko‘rib chiqishni o‘zi tanlagan boshqa davlat organiga o‘tkazishni talab qilish",
+      "2) murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishish",
+      "3) murojaat bo‘yicha qaror qabul qilinganidan keyin ham uni og‘zaki bayonot bilan chaqirib olish",
+      "4) advokat yordamidan foydalanish",
+      "5) o‘z murojaatini u bo‘yicha qaror qabul qilinguniga qadar yozma yoki elektron shaklda ariza berish yo‘li bilan chaqirib olish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "32-modda jismoniy va yuridik shaxslarga «murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishish», «advokat yordamidan foydalanish», «o‘z murojaatini… murojaat bo‘yicha qaror qabul qilinguniga qadar yozma yoki elektron shaklda ariza berish yo‘li bilan chaqirib olish» huquqlarini beradi (2, 4, 5 to‘g‘ri). Murojaatni o‘zi tanlagan boshqa organga o‘tkazishni talab qilish huquqi yo‘q (1 xato). Qaror qabul qilinganidan keyin va og‘zaki bayonot bilan chaqirib olish nazarda tutilmagan (3 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 32-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 32-modda: «murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishish; … advokat yordamidan foydalanish; … qaror qabul qilinguniga qadar yozma yoki elektron shaklda ariza berish yo‘li bilan chaqirib olish»"
+  },
+  {
+   "id": 1353,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “anonim murojaat — ko‘rmay qoldiriladi” juftligi ta’rif emas, oqibat — matching aralash mezonli edi. 3-moddadagi ta’riflar bo‘yicha “MOS EMAS juftliklar” turiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Atama va uning qonundagi ta’rifi o‘rtasidagi qaysi juftliklar MOS EMAS?",
+    "payload": {
+     "statements": [
+      "1) ariza — huquqlarni, erkinliklarni va qonuniy manfaatlarni amalga oshirishda yordam ko‘rsatish to‘g‘risidagi iltimos bayon etilgan murojaat",
+      "2) taklif — buzilgan huquqlarni, erkinliklarni tiklash va qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat",
+      "3) shikoyat — davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat",
+      "4) murojaatning dublikati — ayni bir jismoniy yoki yuridik shaxs murojaatining ko‘chirma nusxasi"
+     ],
+     "options": [
+      "1, 4",
+      "2, 3",
+      "2, 4",
+      "1, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «taklif — davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat»; «shikoyat — buzilgan huquqlarni, erkinliklarni tiklash va qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat». 2 va 3-juftliklarda bu ta’riflar o‘rin almashtirilgan, shuning uchun ular mos emas. Ariza (1) — yordam ko‘rsatish to‘g‘risidagi iltimos, murojaatning dublikati (4) — ayni bir shaxs murojaatining ko‘chirma nusxasi; bu juftliklar to‘g‘ri.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «taklif — davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat; shikoyat — buzilgan huquqlarni, erkinliklarni tiklash … to‘g‘risidagi talab bayon etilgan murojaat»"
+  },
+  {
+   "id": 1398,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “Ha, fuqarolar qachon murojaat qilishini bilishi uchun” — javob savolning o‘zidan topiladi. 9-moddaning bir necha qismi bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Jismoniy shaxslarni va yuridik shaxslarning vakillarini qabul qilish tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qabul qilish jadvali davlat organining rasmiy veb-saytida e’lon qilinadi va ma’muriy binodagi hamma kirishi mumkin bo‘lgan joylardagi stendlarga joylashtiriladi",
+      "2) sayyor shaxsiy qabullar va ommaviy qabullar zarur hollarda qabul qilish jadvallaridan tashqari o‘tkazilishi mumkin",
+      "3) ommaviy qabul vaqtida kelib tushgan og‘zaki murojaatlarda ham shaxsni tasdiqlovchi hujjat ko‘rsatilishi shart",
+      "4) videokonferensaloqa vositasida qabul qilish tartibi Adliya vazirligi tomonidan belgilanadi",
+      "5) shaxsiy qabul davomida audio- va videoyozuv rahbarning qaroriga ko‘ra va murojaat etuvchiga xabar bergan holda qo‘llanilishi mumkin"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "9-modda: qabul qilish jadvali «…davlat organlarining rasmiy veb-saytlarida e’lon qilish, shuningdek ularning ma’muriy binosida hamma kirishi mumkin bo‘lgan joylardagi stendlarga… joylashtirish orqali» yetkaziladi (1 to‘g‘ri); sayyor va ommaviy qabullar «zarur bo‘lgan hollarda, qabul qilish jadvallaridan tashqari o‘tkazilishi mumkin» (2 to‘g‘ri); maxsus texnika vositalari rahbar qaroriga ko‘ra va murojaat etuvchiga xabar bergan holda qo‘llanilishi mumkin (5 to‘g‘ri). Shaxsni tasdiqlovchi hujjat ko‘rsatish talabi ommaviy qabul vaqtida kelib tushgan murojaatlarga taalluqli emas (3 xato). Videokonferensaloqa vositasida qabul tartibini Vazirlar Mahkamasi belgilaydi, Adliya vazirligi emas (4 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 9-modda: «Qabul qilish jadvali … davlat organlarining rasmiy veb-saytlarida e’lon qilish, shuningdek … stendlarga yoki boshqa texnik vositalarga joylashtirish orqali manfaatdor shaxslar e’tiboriga yetkaziladi»"
+  },
+  {
+   "id": 1415,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski variantlar 1992-yilgi Konstitutsiya raqamlashiga asoslangan (35-modda) — 2023-yilgi Konstitutsiyaning 40-moddasi mazmuni bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 40-moddasi) Konstitutsiyaga ko‘ra davlat organlariga hamda tashkilotlariga, mansabdor shaxslarga yoki xalq vakillariga arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqi kimga tegishli?",
+    "payload": {
+     "options": [
+      "Faqat O‘zbekiston Respublikasi fuqarolariga",
+      "Faqat o‘n sakkiz yoshga to‘lgan fuqarolarga",
+      "Faqat saylov huquqiga ega bo‘lgan shaxslarga",
+      "Har kimga — bevosita o‘zi va boshqalar bilan birgalikda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Konstitutsiyaning 40-moddasi: «Har kim bevosita o‘zi va boshqalar bilan birgalikda davlat organlariga hamda tashkilotlariga, fuqarolarning o‘zini o‘zi boshqarish organlariga, mansabdor shaxslarga yoki xalq vakillariga arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqiga ega». Huquq fuqarolik, yosh yoki saylov huquqi bilan cheklanmagan; Murojaatlar qonunining 15-moddasi xorijiy shaxslar va fuqaroligi bo‘lmagan shaxslarga ham bu huquqni beradi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 40-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 (Konstitutsiya, 2023) 40-modda: «Har kim bevosita o‘zi va boshqalar bilan birgalikda davlat organlariga hamda tashkilotlariga… arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqiga ega»"
+  },
+  {
+   "id": 1597,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1204-savol bilan bir xil fakt — 19-moddaning uchinchi qismi (iltimosga ko‘ra oshkor etmaslik) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Nodira tuman hokimligiga qo‘shnisining noqonuniy qurilishi haqida shikoyat berib, o‘z shaxsiga doir ma’lumotlarni qo‘shnisiga oshkor qilmaslikni so‘radi. Hokimlik xodimi joyida o‘rganish vaqtida qo‘shniga shikoyatchining kimligini aytib berdi. Xodimning harakatiga baho bering.",
+    "payload": {
+     "options": [
+      "Qonunga zid faqat Nodiraga moddiy zarar yetkazilgan bo‘lsa, aks holda qonuniy",
+      "Qonunga zid — Nodiraning so‘roviga ko‘ra uni tanituvchi har qanday ma’lumot sir tutilishi kerak edi",
+      "Qonuniy — tekshiruv o‘tkazish uchun shikoyatchining kimligini ochish talab etiladi",
+      "Qonuniy — shikoyat obyekti bo‘lgan shaxs uni kim berganini bilish huquqiga ega"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: «Jismoniy shaxsning iltimosiga ko‘ra uning shaxsiga doir biron-bir ma’lumot oshkor etilmasligi kerak». Nodira bunday iltimos bildirgan, demak xodim uning kimligini oshkor qilishga haqli emas edi. Qonunda tekshiruv yoki shikoyat obyektining “bilish huquqi” bu taqiqdan istisno sifatida nazarda tutilmagan; taqiq zarar yetkazilganiga bog‘liq emas.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 19-modda: «Jismoniy shaxsning iltimosiga ko‘ra uning shaxsiga doir biron-bir ma’lumot oshkor etilmasligi kerak»"
+  },
+  {
+   "id": 1645,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “Elektron — davlat portali yoki e-pochta orqali” kabi juftliklar qonun matnida yo‘q, “kollektiv yozma — bir nechta imzo” talqinga asoslangan; 5-moddadagi shakllar 1766-savolda ham bor. 2-bobdagi tuzilmalar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 10 va 14-moddalari) Murojaatlar bilan ishlovchi tuzilma va uning qonundagi tavsifini moslashtiring.",
+    "payload": {
+     "left": [
+      "Prezidentning Xalq qabulxonalari",
+      "Prezidentning Virtual qabulxonasi",
+      "Davlat organining virtual qabulxonasi",
+      "Koll-markaz"
+     ],
+     "right": [
+      "Uni tuzgan organ yoki mansabdor shaxs nomidan faoliyat ko‘rsatadi",
+      "Ishonch telefoni orqali kelgan murojaatlarni markazlashtirilgan holda qabul qiladi",
+      "Yuridik shaxs maqomiga ega bo‘lmaydi",
+      "Murojaatlarni qabul qilish, tasniflash va ko‘rib chiqilishi ustidan monitoringni ta’minlovchi axborot tizimi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "10-modda: «Prezidentining Xalq qabulxonalari yuridik shaxs maqomiga ega bo‘lmaydi»; Virtual qabulxona — murojaatlarni «…qabul qilish, to‘plash, tasniflash va tizimlashtirish, shuningdek… monitoring va nazoratni amalga oshirish imkonini beruvchi axborot tizimi». 14-modda: virtual qabulxonalar «…qaysi davlat organi… tomonidan tuzilgan bo‘lsa, o‘sha… nomidan faoliyat ko‘rsatadi». 9-modda: ishonch telefoni orqali kelgan murojaatlarni markazlashtirilgan holda qabul qilish uchun koll-markazlar faoliyati yo‘lga qo‘yilishi mumkin.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9, 10, 14-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 10-modda: «Prezidentining Xalq qabulxonalari yuridik shaxs maqomiga ega bo‘lmaydi»; 14-modda: «…o‘sha davlat organi, tashkilot yoki ularning mansabdor shaxslari nomidan faoliyat ko‘rsatadi»; 9-modda: «…koll-markazlar faoliyati yo‘lga qo‘yilishi mumkin»"
+  },
+  {
+   "id": 1652,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; savol 15-moddaning bitta qismiga tayangan va javob variant uzunligidan bilinardi — 15-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Murojaat etish huquqini amalga oshirish kafolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xorijiy davlatlarning jismoniy va yuridik shaxslari, fuqaroligi bo‘lmagan shaxslar O‘zbekiston Respublikasi davlat organlariga ushbu Qonunga muvofiq murojaat etish huquqiga ega",
+      "2) murojaat etish huquqi faqat yakka tartibda amalga oshiriladi, jamoa bo‘lib murojaat etish nazarda tutilmagan",
+      "3) murojaat etish huquqi ixtiyoriy amalga oshiriladi",
+      "4) mehnat jamoasi a’zosi jamoa nomidan berilgan murojaatni himoya qilishda ishtirok etishga majbur qilinishi mumkin",
+      "5) murojaat etish huquqining amalga oshirilishi jamiyat va davlat manfaatlarini buzmasligi kerak"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «Xorijiy davlatlarning jismoniy va yuridik shaxslari, fuqaroligi bo‘lmagan shaxslar… ushbu Qonunga muvofiq murojaat etish huquqiga ega» (1 to‘g‘ri); «Murojaat etish huquqi ixtiyoriy amalga oshiriladi. Hech kim biron-bir murojaatni himoya qilishga… majbur qilinishi mumkin emas» (3 to‘g‘ri, 4 xato); huquqni amalga oshirish «…jamiyat va davlat manfaatlarini buzmasligi kerak» (5 to‘g‘ri). Murojaat etish huquqi «yakka tartibda yoki jamoa bo‘lib» kafolatlanadi (2 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 15-modda: «Xorijiy davlatlarning jismoniy va yuridik shaxslari, fuqaroligi bo‘lmagan shaxslar O‘zbekiston Respublikasi davlat organlariga … murojaat etish huquqiga ega»"
+  },
+  {
+   "id": 1701,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1353-savol bilan bir xil atamalar (ariza, shikoyat, taklif) — takrorni yo‘qotish uchun 3-moddadagi boshqa atamalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Atama va uning qonundagi ta’rifi o‘rtasidagi qaysi juftliklar MOS?",
+    "payload": {
+     "statements": [
+      "1) ommaviy qabul — davlat organi rahbarining yoki vakolat berilgan mansabdor shaxsining jismoniy shaxslar va yuridik shaxslarning vakillari bilan ommaviy uchrashuvlarida murojaatlarni qabul qilishga doir harakati",
+      "2) ishonch telefoni — jismoniy va yuridik shaxslarning murojaatlarini qabul qilish uchun mo‘ljallangan maxsus telefon aloqa tizimi",
+      "3) davlat ishtirokidagi tashkilot — faqat ustav fondining 50 foizidan ortig‘i davlatga tegishli bo‘lgan tijorat tashkiloti",
+      "4) videokonferensaloqa — uzoqda joylashgan abonentlarning real vaqt rejimida faqat audioaxborot almashish imkoniyati bilan hamkorlik qilishi"
+     ],
+     "options": [
+      "2, 3",
+      "1, 4",
+      "3, 4",
+      "1, 2"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: «ommaviy qabul — davlat organi rahbarining yoki bu borada vakolat berilgan mansabdor shaxsining jismoniy shaxslar va yuridik shaxslarning vakillari bilan ommaviy uchrashuvlarida murojaatlarni qabul qilishga doir harakati»; «ishonch telefoni — … murojaatlarini qabul qilish uchun mo‘ljallangan maxsus telefon aloqa tizimi» (1 va 2 mos). Davlat ishtirokidagi tashkilot — «ustav fondida davlat ulushi mavjud bo‘lgan tijorat tashkiloti yoxud… notijorat tashkiloti», ulush miqdori 50 foiz bilan cheklanmagan (3 mos emas). Videokonferensaloqa — «audio- va videoaxborot almashish» imkoniyati bilan hamkorlik, faqat audio emas (4 mos emas).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «ommaviy qabul — … ommaviy uchrashuvlarida murojaatlarni qabul qilishga doir harakati; … davlat ishtirokidagi tashkilot — ustav fondida davlat ulushi mavjud bo‘lgan tijorat tashkiloti …»"
+  },
+  {
+   "id": 1709,
+   "action": "rewrite",
+   "reason": "Eski kalit 1992-yilgi Konstitutsiya raqamlashiga asoslangan (35-modda — murojaat, 19, 44-moddalar mazmuni amaldagi tahrirga mos emas) — 2023-yilgi Konstitutsiya bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 29, 33, 35 va 40-moddalari) Konstitutsiya moddasi va unda mustahkamlangan huquqni moslashtiring.",
+    "payload": {
+     "left": [
+      "29-modda",
+      "33-modda",
+      "35-modda",
+      "40-modda"
+     ],
+     "right": [
+      "Vijdon erkinligi",
+      "Arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqi",
+      "Malakali yuridik yordam olish huquqi",
+      "Fikrlash, so‘z va e’tiqod erkinligi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "Konstitutsiya (2023): 29-modda — «Har kimga malakali yuridik yordam olish huquqi kafolatlanadi»; 33-modda — «Har kim fikrlash, so‘z va e’tiqod erkinligi huquqiga ega»; 35-modda — «Hamma uchun vijdon erkinligi kafolatlanadi»; 40-modda — har kim «…arizalar, takliflar va shikoyatlar bilan murojaat qilish huquqiga ega». Eski variant 1992-yilgi Konstitutsiya raqamlariga (35-modda — murojaat) asoslangan edi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 29, 33, 35, 40-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 (Konstitutsiya, 2023): 29-modda «Har kimga malakali yuridik yordam olish huquqi kafolatlanadi»; 33-modda «Har kim fikrlash, so‘z va e’tiqod erkinligi huquqiga ega»; 35-modda «Hamma uchun vijdon erkinligi kafolatlanadi»; 40-modda «…murojaat qilish huquqiga ega»"
+  },
+  {
+   "id": 1766,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1929, 2234, 2702-savollar bilan bir xil fakt (murojaat turlari) — bu savol 5-modda bo‘yicha raqamlangan fikrlarga qayta yozildi, qolganlari boshqa moddalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Murojaatlarning shakllari va turlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaatlar og‘zaki, yozma yoxud elektron shaklda bo‘lishi mumkin",
+      "2) arizalar, takliflar va shikoyatlar murojaatlarning turlari hisoblanadi",
+      "3) yozma murojaat og‘zaki murojaatga nisbatan ustun ahamiyatga ega",
+      "4) da’vo arizasi ham murojaatning alohida turi sifatida belgilangan",
+      "5) murojaatlar shakli va turidan qat’i nazar bir xil ahamiyatga ega bo‘ladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: «Murojaatlar og‘zaki, yozma yoxud elektron shaklda bo‘lishi mumkin. Arizalar, takliflar va shikoyatlar murojaatlarning turlari hisoblanadi. Murojaatlar, ularning shakli va turidan qat’i nazar, bir xil ahamiyatga ega bo‘ladi» (1, 2, 5 to‘g‘ri). Yozma murojaat og‘zakidan ustun emas (3 xato). Da’vo arizasi murojaat turlari qatoriga kirmaydi — uning tartibi protsessual qonunchilik bilan belgilanadi (4 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 5-modda: «Murojaatlar og‘zaki, yozma yoxud elektron shaklda bo‘lishi mumkin. Arizalar, takliflar va shikoyatlar murojaatlarning turlari hisoblanadi. Murojaatlar, ularning shakli va turidan qat’i nazar, bir xil ahamiyatga ega bo‘ladi»"
+  },
+  {
+   "id": 1775,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 2531-savol bilan bir xil fakt — 30-moddadagi tugatish tartibi va xabardor qilish bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Bahodir tuman hokimligiga ayni bir masala bo‘yicha uchinchi marta murojaat qildi. Unda yangi vajlar yoki yangidan ochilgan holatlar keltirilmagan, ilgarigi murojaat materiallarida to‘la-to‘kis tekshiruv materiallari mavjud va unga belgilangan tartibda javoblar berilgan. Hokimlik qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "Murojaatni umumiy asoslarda o‘n besh kun ichida qayta ko‘rib chiqib, mazmunan javob yuboradi",
+      "Murojaatni anonim deb hisoblab, rahbar tasdiqlagan xulosa asosida ko‘rmay qoldiradi",
+      "Murojaatni besh kun ichida viloyat hokimligiga yuborib, Bahodirni bu haqda xabardor qiladi",
+      "Ko‘rib chiqishni tugatadi va Bahodirga murojaatining asossizligi hamda yozishmalar tugatilishi haqida yozma xabar beradi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "30-modda: ko‘rib chiqish «…agar takroriy murojaatlarda yangi vajlar yoki yangidan ochilgan holatlar keltirilmagan bo‘lsa, ilgarigi murojaat materiallarida esa tekshiruvlarning to‘la-to‘kis materiallari mavjud bo‘lsa va murojaat qiluvchiga belgilangan tartibda javoblar berilgan bo‘lsa» tugatiladi; bunda murojaat qiluvchi «…takroriy murojaatning asossizligi va ushbu masala yuzasidan u bilan yozishmalar tugatilishi to‘g‘risida yozma ravishda xabardor qilinadi». Umumiy asoslarda ko‘rib chiqish (25-modda) aynan shu holatda istisno qilinadi; murojaat anonim emas; boshqa organga yuborish uchun asos yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 30-modda: «murojaat qiluvchi takroriy murojaatning asossizligi va ushbu masala yuzasidan u bilan yozishmalar tugatilishi to‘g‘risida yozma ravishda xabardor qilinadi»"
+  },
+  {
+   "id": 1785,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “taklif — 1 oy” fakti 2868-savoldagi muddatlar bilan ham kesishardi — 28-modda uchinchi qismidagi istisno bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Sardor 2026-yil 1-sentabrda vazirlikka sohani isloh qilish bo‘yicha taklif kiritdi. Vazirlik taklif qo‘shimcha o‘rganishni talab etishini aniqladi. Qonunga ko‘ra vazirlik qanday harakat qilishi kerak?",
+    "payload": {
+     "options": [
+      "Bu haqda Sardorga bir oylik muddatda og‘zaki tarzda xabar qiladi",
+      "Bu haqda Sardorga o‘n kunlik muddatda yozma shaklda xabar qiladi",
+      "Taklifni o‘n besh kun ichida ko‘rib chiqib, rad javobini yuboradi",
+      "Taklifni besh kun ichida boshqa vakolatli organga yuboradi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "28-modda: «Taklif… kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi, qo‘shimcha o‘rganishni talab etadigan takliflar bundan mustasno bo‘lib, bu haqda taklifni kiritgan jismoniy yoki yuridik shaxsga o‘n kunlik muddatda yozma shaklda xabar qilinadi». O‘n besh kun — ariza va shikoyat muddati; besh kun — vakolatsiz organning murojaatni yuborish muddati (25-modda); xabar og‘zaki emas, yozma shaklda beriladi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 28-modda: «qo‘shimcha o‘rganishni talab etadigan takliflar bundan mustasno bo‘lib, bu haqda taklifni kiritgan jismoniy yoki yuridik shaxsga o‘n kunlik muddatda yozma shaklda xabar qilinadi»"
+  },
+  {
+   "id": 1863,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “ta’qib taqiqlanadi” fakti 901-savolda ham so‘ralgan — takrorni yo‘qotish uchun 38-moddaga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Qonunga ko‘ra murojaat etuvchining qaysi xatti-harakati belgilangan tartibda javobgarlikka sabab bo‘ladi?",
+    "payload": {
+     "options": [
+      "Bir masala bo‘yicha bir necha organga murojaat qilganlik",
+      "Murojaatni rus yoki boshqa tilda yozib berganlik",
+      "Murojaatni ko‘rib chiqilguniga qadar chaqirib olganlik",
+      "Tuhmat va haqoratdan iborat murojaat berganlik"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "38-modda: «Murojaatlar to‘g‘risidagi qonunchilikni buzganlik, xuddi shuningdek tuhmat va haqoratdan iborat murojaat berganlik belgilangan tartibda javobgarlikka sabab bo‘ladi». Murojaatni boshqa tilda berish 6-moddaga ko‘ra ruxsat etilgan; ko‘rib chiqilguniga qadar chaqirib olish 32-moddadagi huquq; bir necha organga murojaat qilish uchun javobgarlik nazarda tutilmagan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 38-modda: «Murojaatlar to‘g‘risidagi qonunchilikni buzganlik, xuddi shuningdek tuhmat va haqoratdan iborat murojaat berganlik belgilangan tartibda javobgarlikka sabab bo‘ladi»"
+  },
+  {
+   "id": 1873,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit (“Ha, agar jinoyat bo‘lsa”) 29-moddaga zid — anonim murojaatlar ko‘rib chiqilmaydi. 29-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Murojaatlarni ko‘rmay qoldirish haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) anonim murojaatlar ko‘rib chiqilmaydi",
+      "2) anonim murojaat organ rahbarining qaroriga ko‘ra umumiy asoslarda ko‘rib chiqilishi mumkin",
+      "3) vakil orqali berilgan murojaatga vakolatni tasdiqlovchi hujjat mavjud bo‘lmasa, u ko‘rib chiqilmaydi",
+      "4) murojaat ko‘rmay qoldirilganda xulosa tuziladi va u organ rahbari yoki vakolat berilgan mansabdor shaxs tomonidan tasdiqlanadi",
+      "5) vakolatni tasdiqlovchi hujjat yo‘qligi sababli ko‘rmay qoldirilgan murojaat haqida murojaat qiluvchi xabardor qilinmaydi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "3, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "29-modda: «Quyidagi murojaatlar ko‘rib chiqilmaydi: anonim murojaatlar; jismoniy va yuridik shaxslarning vakillari orqali berilgan murojaatlar, ularning vakolatini tasdiqlovchi hujjatlar mavjud bo‘lmagan taqdirda…» (1, 3 to‘g‘ri). «Murojaatlar ko‘rmay qoldirilganda tegishli xulosa tuziladi, u davlat organining, tashkilotning rahbari yoki ularning vakolat berilgan mansabdor shaxsi tomonidan tasdiqlanadi» (4 to‘g‘ri). Anonim murojaatni rahbar qarori bilan ko‘rib chiqish qonunda nazarda tutilmagan (2 xato). Vakolat hujjati yo‘qligi sababli ko‘rmay qoldirilganda murojaat qiluvchi xabardor qilinadi (5 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 29-modda: «Quyidagi murojaatlar ko‘rib chiqilmaydi: anonim murojaatlar; … Murojaatlar ko‘rmay qoldirilganda tegishli xulosa tuziladi, u davlat organining, tashkilotning rahbari … tomonidan tasdiqlanadi»"
+  },
+  {
+   "id": 1922,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “kvitansiya yoki elektron xabar” berish qonun matnida nazarda tutilmagan (javob tasdiqlanmaydi) — 27-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Murojaatlarga javoblar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaatga javobni davlat organining, tashkilotning rahbari yoki ularning mansabdor shaxsi imzolaydi",
+      "2) murojaat, agar unda qo‘yilgan masalalardan kamida bittasi ko‘rib chiqilib, javob yuborilgan bo‘lsa, ko‘rib chiqilgan hisoblanadi",
+      "3) murojaatlarga javoblar mumkin qadar murojaat etilgan tilda bayon qilinadi",
+      "4) murojaat bo‘yicha qaror qabul qilingani haqida murojaat qiluvchiga bir oy ichida xabar qilinadi",
+      "5) javob murojaatda ko‘rsatilgan har bir masala bo‘yicha vajlarni inkor etuvchi yoki tasdiqlovchi aniq asoslarni o‘z ichiga olishi kerak"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: «Murojaatga javobni davlat organining, tashkilotning rahbari yoki ularning mansabdor shaxsi imzolaydi» (1 to‘g‘ri); «Murojaatlarga javoblar mumkin qadar murojaat etilgan tilda bayon qilinadi, javoblar… har bir masala bo‘yicha vajlarni inkor etuvchi yoki tasdiqlovchi aniq asoslarni… o‘z ichiga olgan bo‘lishi kerak» (3 va 5 to‘g‘ri). Murojaat «…unda qo‘yilgan barcha masalalar… ko‘rib chiqilgan» taqdirda ko‘rib chiqilgan hisoblanadi, bitta masala yetarli emas (2 xato). Qaror haqida murojaat qiluvchiga «darhol» xabar qilinadi, bir oy ichida emas (4 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 27-modda: «Murojaatga javobni davlat organining, tashkilotning rahbari yoki ularning mansabdor shaxsi imzolaydi. … Murojaatlarga javoblar mumkin qadar murojaat etilgan tilda bayon qilinadi»"
+  },
+  {
+   "id": 1929,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1766 bilan bir xil fakt (murojaat turlari) — takrorni yo‘qotish uchun 25-moddadagi dublikat qoidasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Agar murojaatni ko‘rib chiqish davomida murojaatning dublikati kelib tushsa, mazkur murojaat ___ ko‘rib chiqiladi.",
+    "payload": {
+     "options": [
+      "faqat murojaat etuvchining roziligi bilan",
+      "alohida yangi murojaat sifatida mustaqil ravishda",
+      "avval kelib tushgan murojaat bilan birgalikda",
+      "takroriy murojaat sifatida umumiy asoslarda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: «Agar murojaatni ko‘rib chiqish davomida murojaatning dublikati kelib tushsa, mazkur murojaat avval kelib tushgan murojaat bilan birgalikda ko‘rib chiqiladi». Dublikat — 3-moddaga ko‘ra ayni bir shaxs murojaatining ko‘chirma nusxasi, u alohida yoki takroriy murojaat hisoblanmaydi. Ko‘rmay qoldirish asoslari 29-moddada sanalgan va dublikat ular qatorida yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «Agar murojaatni ko‘rib chiqish davomida murojaatning dublikati kelib tushsa, mazkur murojaat avval kelib tushgan murojaat bilan birgalikda ko‘rib chiqiladi»"
+  },
+  {
+   "id": 1932,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “Murojaatlar qonunining konstitutsiyaviy asosi” savoli 1415 va 1709-savollar bilan takror, kalit (35-modda) 2023-yilgi Konstitutsiyaga mos emas — 16-moddaga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Murojaat etish huquqidan foydalanilayotganda yuridik shaxslarga nisbatan qaysi holatga qarab kamsitishga yo‘l qo‘yilmasligi qonunda alohida ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "Ijtimoiy mavqeyiga",
+      "Mulk shakliga",
+      "Irqi va millatiga",
+      "Dini va tiliga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda: kamsitishga «…jismoniy shaxsning jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeyiga, shuningdek yuridik shaxslarning mulk shakli, joylashgan yeri (pochta manzili), tashkiliy-huquqiy shakllariga… qarab» yo‘l qo‘yilmaydi. Mulk shakli — yuridik shaxslar uchun nomlangan mezon. Ijtimoiy mavqe, irq, millat, din va til — qonunda jismoniy shaxsga nisbatan sanalgan mezonlar.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 16-modda: «yuridik shaxslarning mulk shakli, joylashgan yeri (pochta manzili), tashkiliy-huquqiy shakllariga va boshqa holatlariga qarab kamsitishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 1934,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 2501, 2854-savollar bilan bir xil fakt (5 kunda yo‘naltirish) — 25-moddaning to‘rtinchi qismi (qaytarish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Viloyat hokimligiga kelib tushgan murojaatdagi masalani hal etish hokimlik vakolatiga kirmaydi, ammo murojaatda uni qaysi organga yuborish kerakligini aniqlash uchun zarur ma’lumotlar yo‘q. Hokimlik qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "Murojaatni o‘n besh kun ichida o‘zi mazmunan ko‘rib chiqib, javob yuboradi",
+      "Murojaatni besh kunlik muddatda yuqori turuvchi organga yuborib, xabar qiladi",
+      "Besh kunlik muddatdan kechiktirmay uni asoslantirilgan tushuntirish bilan muallifiga qaytaradi",
+      "Murojaatni anonim deb hisoblab, ko‘rmay qoldirish to‘g‘risida xulosa tuzadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: «Agar murojaatlarda ularni tegishli davlat organlariga… yuborish uchun zarur ma’lumotlar mavjud bo‘lmasa, bu murojaatlar murojaat etuvchiga besh kunlik muddatdan kechiktirmay asoslantirilgan tushuntirish bilan qaytariladi». Murojaat muallifi ma’lum, shuning uchun u anonim emas; masala hokimlik vakolatiga kirmagani uchun uni o‘zi mazmunan ko‘rib chiqa olmaydi; yuqori organga asossiz yuborish 25-moddaning uchinchi qismida taqiqlangan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «Agar murojaatlarda ularni tegishli davlat organlariga … yuborish uchun zarur ma’lumotlar mavjud bo‘lmasa, bu murojaatlar murojaat etuvchiga besh kunlik muddatdan kechiktirmay asoslantirilgan tushuntirish bilan qaytariladi»"
+  },
+  {
+   "id": 2128,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “asosli sabab va yozma xabardorlik” javobi qonundagi aniq shartlarni (rahbar, uzog‘i bilan bir oy) ko‘rsatmaydi — kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Kamola 2026-yil 2-martda tuman hokimligiga shikoyat berdi. Shikoyatni ko‘rib chiqish uchun tekshirish o‘tkazish zarur bo‘lib, bir oylik muddat yetarli bo‘lmadi. Ko‘rib chiqish muddatini uzaytirish qanday amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Tuman hokimi istisno tariqasida uzog‘i bilan bir oyga uzaytiradi va Kamolaga xabar qilinadi",
+      "Viloyat hokimi uzog‘i bilan ikki oyga uzaytiradi, Kamolaga xabar berish shart emas",
+      "Muddat avtomatik ravishda o‘n besh kunga uzayadi, hech qanday qaror talab etilmaydi",
+      "Prokuror ruxsati bilan uzog‘i bilan bir oyga uzaytiriladi va Kamolaga xabar qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28-modda: «…tekshirish o‘tkazish, qo‘shimcha materiallarni so‘rab olish yoxud boshqa chora-tadbirlar ko‘rish zarur bo‘lgan hollarda, ularni ko‘rib chiqish muddatlari tegishli davlat organining, tashkilotning rahbari tomonidan istisno tariqasida uzog‘i bilan bir oyga uzaytirilishi mumkin, bu haqda murojaat etuvchiga xabar qilinadi». Tuman hokimligining rahbari — tuman hokimi. Viloyat hokimi yoki prokuror ruxsati talab etilmaydi, ikki oyga uzaytirish mumkin emas, muddat avtomatik uzaymaydi va Kamolaga xabar berish shart.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 28-modda: «ularni ko‘rib chiqish muddatlari tegishli davlat organining, tashkilotning rahbari tomonidan istisno tariqasida uzog‘i bilan bir oyga uzaytirilishi mumkin, bu haqda murojaat etuvchiga xabar qilinadi»"
+  },
+  {
+   "id": 2153,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “murojaatlar bepul” degan qoida Murojaatlar qonunida bevosita yozilmagan (kalit tasdiqlanmaydi) — 37-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Rustamning shikoyati ana shu murojaat bo‘yicha qonunga xilof qaror qabul qilgan tuman bo‘limi tomonidan qanoatlantirildi. Shikoyatni ko‘rib chiqish uchun bo‘lim talabiga ko‘ra Rustam ikki marta joyga borgan va shu kunlarda ish haqini yo‘qotgan. Bu xarajatlar va yo‘qotilgan ish haqi masalasi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Qoplanmaydi, chunki murojaat etish ixtiyoriy huquq hisoblanadi",
+      "Sud tartibida qoplanadi, ma’naviy ziyon ham kompensatsiya qilinishi mumkin",
+      "Bo‘lim rahbarining buyrug‘i bilan qoplanadi, ma’naviy ziyon qoplanmaydi",
+      "Faqat yo‘l xarajatlari qoplanadi, yo‘qotilgan ish haqi qoplanmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "37-modda: shikoyat qonunga xilof qaror qabul qilgan organ tomonidan qanoatlantirilgan taqdirda «…joylarga borish munosabati bilan qilingan xarajatlarning hamda ana shu vaqt ichida yo‘qotilgan ish haqining o‘rni murojaat etuvchiga sud tartibida qoplanadi. Sud tartibida ma’naviy ziyon ham kompensatsiya qilinishi mumkin». Bo‘lim rahbarining buyrug‘i asos emas; ish haqi ham qoplanadi; murojaat etishning ixtiyoriyligi qoplashni istisno qilmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 37-modda: «ana shu vaqt ichida yo‘qotilgan ish haqining o‘rni murojaat etuvchiga sud tartibida qoplanadi. Sud tartibida ma’naviy ziyon ham kompensatsiya qilinishi mumkin»"
+  },
+  {
+   "id": 2234,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “murojaat necha turga bo‘linadi” 1766 va 1929-savollar bilan takror — 21-moddadagi ilovalar qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Dilshod tuman hokimligiga ariza bilan birga avval qabul qilingan qarorlarning nusxalarini ilova qildi, ammo ularni qaytarish to‘g‘risida yozma ariza bermadi. Ariza ko‘rib chiqilgach, ilova qilingan hujjatlar taqdiri qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Hujjatlar o‘n kun ichida yo‘q qilinib, bu haqda dalolatnoma tuziladi",
+      "Hujjatlar faqat sud qarori asosida qaytarilishi mumkin",
+      "Hujjatlar qaytarilmaydi — buning uchun yozma ariza zarur edi",
+      "Hujjatlar javob xati bilan birga Dilshodga albatta qaytariladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21-modda: murojaatga ilova qilingan hujjatlar haqida «…mazkur hujjatlar qaytarilmaydi, murojaat etuvchi ularni qaytarish haqida yozma ariza bergan hollar bundan mustasno». Dilshod bunday ariza bermagan, shuning uchun hujjatlar qaytarilmaydi. Avtomatik qaytarish, yo‘q qilish yoki sud qarori qonunda nazarda tutilmagan; dalolatnoma faqat pochta konvertida murojaat yoki ilova yo‘q bo‘lsa tuziladi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 21-modda: «mazkur hujjatlar qaytarilmaydi, murojaat etuvchi ularni qaytarish haqida yozma ariza bergan hollar bundan mustasno»"
+  },
+  {
+   "id": 2251,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1204 va 2405-savollar bilan bir xil fakt (shaxsiy ma’lumot sir) — 7-moddaga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Ommaviy axborot vositalari tahririyatlaridan davlat organiga kelib tushgan murojaatlar qanday tartibda ko‘rib chiqiladi?",
+    "payload": {
+     "options": [
+      "Ommaviy axborot vositalari to‘g‘risidagi qonunchilikdagi maxsus tartibda",
+      "Tahririyat bilan kelishilgan muddatda, lekin uzog‘i bilan uch kunda",
+      "Organ rahbarining ixtiyoriga ko‘ra, tashakkurnomalar singari",
+      "Ushbu Qonunda nazarda tutilgan tartibda va muddatlarda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: «Ommaviy axborot vositalari tahririyatlaridan kelib tushgan murojaatlar ushbu Qonunda nazarda tutilgan tartibda va muddatlarda ko‘rib chiqiladi». OAV to‘g‘risidagi qonunchilik OAVga yo‘llangan murojaatlardan jamoatchilik fikrini o‘rganish uchun foydalanish bilan bog‘liq; uch kunlik maxsus muddat yo‘q; o‘z ixtiyoriga ko‘ra faqat murojaat turlariga kirmagan xatlar (25-modda) ko‘rib chiqiladi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 7-modda: «Ommaviy axborot vositalari tahririyatlaridan kelib tushgan murojaatlar ushbu Qonunda nazarda tutilgan tartibda va muddatlarda ko‘rib chiqiladi»"
+  },
+  {
+   "id": 2275,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “ariza” ta’rifi 1353-savolda ham bor (takror) — 26-moddadagi eshitish instituti bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Dilnoza vazirlikka shikoyat berib, uni ko‘rib chiqishda o‘z fikrini shaxsan bayon etish uchun eshitish tashkil etilishini so‘radi. Vazirlik eshitishga sohaga oid mutaxassisni ham jalb etmoqchi. Vazirlikning harakatlariga baho bering.",
+    "payload": {
+     "options": [
+      "Noqonuniy — eshitish faqat organning o‘z tashabbusiga ko‘ra tashkil etiladi",
+      "Noqonuniy — eshitishga organ xodimi bo‘lmagan mutaxassislarni jalb etish taqiqlangan",
+      "Qonuniy, ammo eshitish faqat sud ruxsati bilan o‘tkazilishi mumkin",
+      "Qonuniy — eshitish uning iltimosiga ko‘ra o‘tkazilishi, unga mutaxassislar jalb qilinishi ham mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "26-modda: organ «…o‘z tashabbusiga ko‘ra yoxud murojaat etuvchining iltimosiga ko‘ra uni eshitishni tashkil etishi mumkin»; «…murojaat etuvchini eshitishga ekspertlarni, mutaxassislarni va manfaatdor tashkilotlarning vakillarini jalb etishi mumkin». Demak, Dilnozaning iltimosi asos bo‘ladi va mutaxassisni jalb etish ruxsat etilgan. Sud ruxsati talab qilinmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 26-modda: «o‘z tashabbusiga ko‘ra yoxud murojaat etuvchining iltimosiga ko‘ra uni eshitishni tashkil etishi mumkin. … ekspertlarni, mutaxassislarni va manfaatdor tashkilotlarning vakillarini jalb etishi mumkin»"
+  },
+  {
+   "id": 2335,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 901-savol bilan bir xil mavzu (ta’qib uchun javobgarlik) va izohdagi javobgarlik turi Murojaatlar qonunida yo‘q — 33-moddaning birinchi qismi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Murojaatlarni ko‘rib chiqishda davlat organi va uning mansabdor shaxslariga qonun bilan berilgan HUQUQLAR qaysi fikrlarda to‘g‘ri ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) murojaatni ko‘rib chiqish uchun zarur bo‘lgan axborotni belgilangan tartibda so‘rash va olish",
+      "2) bila turib yolg‘on ma’lumot ko‘rsatgan murojaat qiluvchiga o‘zi jarima qo‘llash",
+      "3) murojaat qiluvchi yo‘qligida murojaatni ko‘rib chiqish mumkin bo‘lmaganda uni chaqirish",
+      "4) murojaat qiluvchi chaqiruvga kelmagan barcha hollarda murojaatni ko‘rmay qoldirish",
+      "5) bila turib yolg‘on ma’lumotlar ko‘rsatilgan murojaatni tekshirish sababli yetkazilgan xarajatlarning o‘rnini qoplash to‘g‘risida sudga murojaat qilish"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "33-modda: organ «murojaatni ko‘rib chiqish uchun zarur bo‘lgan axborotni belgilangan tartibda so‘rash va olish», «murojaat qiluvchi… yo‘qligida murojaatni ko‘rib chiqish mumkin bo‘lmaganda… uni chaqirish», «bila turib yolg‘on ma’lumotlar ko‘rsatilgan murojaatni tekshirish sababli yetkazilgan xarajatlarning o‘rnini qoplash to‘g‘risida sudga murojaat qilish» huquqlariga ega (1, 3, 5 to‘g‘ri). Organ murojaat qiluvchiga o‘zi jarima qo‘llay olmaydi — xarajat faqat sud orqali undiriladi (2 xato). Murojaat qiluvchi kelmay qolganda 30-moddaga ko‘ra ko‘rib chiqish tugatilishi mumkin, “ko‘rmay qoldirish” asoslari esa 29-moddada cheklangan (4 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 33-modda: «murojaatni ko‘rib chiqish uchun zarur bo‘lgan axborotni belgilangan tartibda so‘rash va olish; … bila turib yolg‘on ma’lumotlar ko‘rsatilgan murojaatni tekshirish sababli yetkazilgan xarajatlarning o‘rnini qoplash to‘g‘risida sudga murojaat qilish»"
+  },
+  {
+   "id": 2378,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “elektron tizim va shaxsan” javobi qonun matnida bunday ko‘rinishda yo‘q; murojaat holati bilan tanishish huquqi 1322-savolda ham bor — 34-moddaga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Qaysi murojaatlar nazoratdan olinmaydi?",
+    "payload": {
+     "options": [
+      "Barcha masalalari ko‘rib chiqilib, javob yuborilgan murojaatlar",
+      "Ommaviy qabulda joyida hal etilgan og‘zaki murojaatlar",
+      "Oraliq javoblar berilgan va to‘liq ko‘rib chiqilmagan murojaatlar",
+      "Nazoratga olgan rahbar tomonidan ijrodan olingan murojaatlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: «Murojaat u qaysi rahbar yoki vakolat berilgan boshqa mansabdor shaxs tomonidan nazoratga olingan bo‘lsa, o‘sha shaxs tomonidan nazoratdan va ijrodan olinadi. Oraliq javoblar berilgan va to‘liq ko‘rib chiqilmagan murojaatlar nazoratdan olinmaydi». Barcha masalalari ko‘rib chiqilib javob yuborilgan murojaat 27-moddaga ko‘ra ko‘rib chiqilgan hisoblanadi va nazoratdan olinishi mumkin; joyida hal etilgan og‘zaki murojaatlar ro‘yxatdan o‘tkazishni ham talab qilmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 34-modda: «Oraliq javoblar berilgan va to‘liq ko‘rib chiqilmagan murojaatlar nazoratdan olinmaydi»"
+  },
+  {
+   "id": 2405,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1204 va 2251-savollar bilan bir xil fakt (shaxsiy ma’lumot sir) — 33-moddadagi majburiyatlar bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Davlat organi va uning mansabdor shaxslarining murojaatlarni ko‘rib chiqishdagi MAJBURIYATLARI haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qaror ustidan, agar shaxs unga rozi bo‘lmasa, shikoyat berish tartibini tushuntirishi",
+      "2) murojaat qiluvchiga davlat siri bo‘lgan ma’lumotlarni o‘z ichiga olgan materiallar bilan ham tanishish imkoniyatini ta’minlashi",
+      "3) murojaatni ko‘rib chiqish natijalariga ko‘ra qabul qilingan qarorning ijrosini nazorat qilishi",
+      "4) murojaat qiluvchining murojaatlari sababli ta’qib etilishini belgilangan tartibda bartaraf etishi",
+      "5) qonunga xilof harakatlarni bartaraf etish choralarini faqat murojaat qiluvchining yozma talabi bo‘lgandagina ko‘rishi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "33-modda: organ «murojaat yuzasidan qabul qilingan qaror ustidan, agar… shaxs ushbu qarorga rozi bo‘lmasa, shikoyat berish tartibini tushuntirishi», «…qabul qilingan qarorning ijrosini nazorat qilishi», «…murojaatlari sababli ta’qib etilishini belgilangan tartibda bartaraf etishi» shart (1, 3, 4 to‘g‘ri). Materiallar bilan tanishish imkoniyati, agar ular davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirni o‘z ichiga olmasa, ta’minlanadi (2 xato). Qonunga xilof harakatlarni bartaraf etish choralari «darhol» ko‘riladi, yozma talabni kutmasdan (5 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 33-modda: «murojaat yuzasidan qabul qilingan qaror ustidan, agar jismoniy yoki yuridik shaxs ushbu qarorga rozi bo‘lmasa, shikoyat berish tartibini tushuntirishi; murojaatni ko‘rib chiqish natijalariga ko‘ra qabul qilingan qarorning ijrosini nazorat qilishi»"
+  },
+  {
+   "id": 2481,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit (“Faqat rasmiy tilda”) 6-moddaga zid — murojaatlar boshqa tillarda ham berilishi mumkin. Kazus shaklida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Gulnora davlat organiga murojaatini rus tilida yozib yubordi. Qonunga ko‘ra bu murojaat qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Faqat Gulnora chet el fuqarosi bo‘lgandagina qabul qilinadi",
+      "Qabul qilinadi — murojaat davlat tilida va boshqa tillarda berilishi mumkin",
+      "Ko‘rmay qoldiriladi — murojaat faqat davlat tilida berilishi shart",
+      "Notarial tasdiqlangan tarjimasi ilova qilingandagina qabul qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: «Murojaatlar davlat tilida va boshqa tillarda berilishi mumkin». Shuning uchun rus tilidagi murojaat qabul qilinadi va ko‘rib chiqiladi. Qonunda tarjima ilova qilish yoki murojaat etuvchining fuqaroligiga bog‘liq shart yo‘q; til murojaatni ko‘rmay qoldirish asoslari (29-modda) qatorida emas.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 6-modda: «Murojaatlar davlat tilida va boshqa tillarda berilishi mumkin»"
+  },
+  {
+   "id": 2499,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 2540-savol bilan bir xil fakt (jismoniy va yuridik shaxslar teng) — 24¹-modda bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24¹-moddasi) 15 yoshli Sevara maktabda o‘z huquqi buzilgani haqida tuman maktabgacha va maktab ta’limi bo‘limiga mustaqil ravishda shikoyat berdi. Bo‘lim shikoyatni “Sevara to‘liq muomala layoqatiga ega emas” degan asos bilan ko‘rib chiqmasdan qoldirdi. Bo‘limning qaroriga baho bering.",
+    "payload": {
+     "options": [
+      "Qonuniy — voyaga yetmagan shaxs murojaatni faqat qonuniy vakili orqali berishi mumkin",
+      "Qonuniy — o‘n olti yoshga to‘lmaganlarning murojaati faqat vasiylik organi orqali qabul qilinadi",
+      "Qonunga zid, chunki bo‘lim shikoyatni besh kun ichida prokuraturaga yuborishi shart edi",
+      "Qonunga zid — voyaga yetmaganning murojaatini shu asos bilan ko‘rmasdan qoldirishga yo‘l qo‘yilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24¹-modda: «Voyaga yetmagan shaxslar o‘z huquqlari, erkinliklari va qonuniy manfaatlariga rioya etilishi masalalari yuzasidan… mustaqil ravishda murojaat berishga haqli… Voyaga yetmagan shaxslar to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ularning murojaatlarini ko‘rib chiqmasdan qoldirishga yo‘l qo‘yilmaydi». Qonuniy vakil va vasiylik organi ko‘rib chiqishda ishtirok etishi «mumkin», lekin murojaat ular orqali berilishi shart emas; prokuraturaga yuborish talabi yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 24¹-modda: «Voyaga yetmagan shaxslar to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ularning murojaatlarini ko‘rib chiqmasdan qoldirishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 2501,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1934 va 2854-savollar bilan bir xil fakt — bu savol 25-moddaning ikkinchi qismi bo‘yicha kazus sifatida qoldirildi, qolganlari boshqa qismlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Tuman soliq inspeksiyasiga pensiya tayinlash masalasi bo‘yicha elektron murojaat 2026-yil 5-oktabr kuni kelib tushdi. Masalani hal etish inspeksiya vakolatiga kirmaydi. Inspeksiya qanday harakat qilishi kerak?",
+    "payload": {
+     "options": [
+      "O‘n kunlik muddatda vakolatli organga yuboradi, murojaat etuvchini xabardor qilmaydi",
+      "Besh kunlik muddatdan kechiktirmay vakolatli organga yuborib, murojaat etuvchiga yozma yoki elektron xabar qiladi",
+      "Elektron murojaatni o‘n besh kun ichida o‘zi ko‘rib chiqib, rad javobini yuboradi",
+      "Murojaatni ko‘rmay qoldirib, bu haqda rahbar tasdiqlagan xulosa tuzadi va arxivga topshiradi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda: vakolatiga kirmaydigan murojaatlar «…besh kunlik muddatdan kechiktirmay tegishli organlarga… yuborilib, bu haqda murojaat etuvchiga yozma yoxud elektron shaklda xabar qilinadi. Bunda kelib tushgan elektron murojaat elektron shaklda yuborilishi mumkin». Inspeksiya masalani o‘zi ko‘rib chiqa olmaydi; ko‘rmay qoldirish asoslari 29-moddada sanalgan va vakolatsizlik ular qatorida yo‘q; muddat o‘n kun emas va murojaat etuvchi xabardor qilinishi shart.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «besh kunlik muddatdan kechiktirmay tegishli organlarga, boshqa tashkilotlarga va mansabdor shaxslarga yuborilib, bu haqda murojaat etuvchiga yozma yoxud elektron shaklda xabar qilinadi»"
+  },
+  {
+   "id": 2522,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “qonuniy asos bo‘lsa, bir nechtaga” javobi qonun matnida yo‘q va bahsli — 24-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Murojaatlarni ko‘rib chiqish tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaatda bir nechta tarkibiy bo‘linmaga taalluqli masalalar bo‘lsa, ularning barchasi ijrochi etib belgilanadi",
+      "2) ijrochilar o‘rtasida oxirgi ko‘rsatilgan tarkibiy bo‘linma murojaatning ko‘rib chiqilishini boshqalar bilan birgalikda ta’minlaydi",
+      "3) davlat organiga kelib tushgan murojaatlar bo‘ysunuv tartibida quyi turuvchi bo‘linmalarga ham yuborilishi mumkin",
+      "4) masala xo‘jalik yurituvchi subyekt faoliyatiga daxldor bo‘lsa, uning vakillari ko‘rib chiqishda ishtirok etish uchun jalb etiladi",
+      "5) murojaatni joyning o‘ziga borib ko‘rib chiqish faqat prokuror ishtirokida amalga oshiriladi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-modda: «Agar murojaatda… bir nechta tarkibiy bo‘linmalariga taalluqli masalalar mavjud bo‘lsa, ularning barchasi… ijrochilar etib belgilanadi. Ijrochilar o‘rtasida birinchi ko‘rsatilgan tarkibiy bo‘linma murojaatning ko‘rib chiqilishini… ta’minlaydi» (1 to‘g‘ri, 2 xato — oxirgi emas). Murojaatlar «…bo‘ysunuv tartibida quyi turuvchi bo‘linmalarga ham yuborilishi mumkin» (3 to‘g‘ri). Masala xo‘jalik yurituvchi subyektlar faoliyatiga daxldor bo‘lsa, «ularning vakillari… jalb etiladi» (4 to‘g‘ri). Joyning o‘ziga borib ko‘rib chiqish uchun prokuror ishtiroki talab etilmaydi (5 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 24-modda: «Ijrochilar o‘rtasida birinchi ko‘rsatilgan tarkibiy bo‘linma murojaatning ko‘rib chiqilishini boshqa tarkibiy bo‘linmalar bilan birgalikda ta’minlaydi»"
+  },
+  {
+   "id": 2531,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1775-savol bilan bir xil fakt — 3-moddadagi ta’rif va 25-moddadagi umumiy qoida bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3 va 25-moddalari) Takroriy murojaatlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) boshqa shaxs tomonidan avvalgi murojaatdagi masala bo‘yicha yuborilgan murojaat takroriy murojaat hisoblanadi",
+      "2) avvalgi murojaati yuzasidan qabul qilingan qaror ustidan shikoyat qilinayotgan murojaat takroriy murojaat hisoblanadi",
+      "3) takroriy murojaatlar, qoida tariqasida, umumiy asoslarda ko‘rib chiqiladi",
+      "4) takroriy murojaatlar har qanday holda ko‘rib chiqilmasdan, avtomatik ravishda tugatiladi",
+      "5) ko‘rib chiqish muddati tugagach, ilgarigi murojaati o‘z vaqtida ko‘rib chiqilmaganligi haqida xabar qilinayotgan murojaat ham takroriy hisoblanadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: takroriy murojaat — «ayni bir jismoniy yoki yuridik shaxsdan kelib tushgan, uning avvalgi murojaati yuzasidan qabul qilingan qaror ustidan shikoyat qilinayotgan… shuningdek, agar… ko‘rib chiqish muddati tugagan bo‘lsa, ilgarigi murojaati o‘z vaqtida ko‘rib chiqilmaganligi to‘g‘risida xabar qilinayotgan murojaat» (2 va 5 to‘g‘ri; 1 xato — boshqa shaxsning murojaati takroriy emas). 25-modda: «Takroriy murojaatlar umumiy asoslarda ko‘rib chiqiladi, ushbu Qonunning 30-moddasida ko‘rsatilgan hollar bundan mustasno» (3 to‘g‘ri, 4 xato — avtomatik tugatilmaydi).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3 va 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3 va 25-modda: «takroriy murojaat — ayni bir jismoniy yoki yuridik shaxsdan kelib tushgan, uning avvalgi murojaati yuzasidan qabul qilingan qaror ustidan shikoyat qilinayotgan …; 25-modda: Takroriy murojaatlar umumiy asoslarda ko‘rib chiqiladi»"
+  },
+  {
+   "id": 2540,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 2499-savol bilan bir xil savol (jismoniy va yuridik shaxs farqi) — 1-moddadagi qo‘llanilish sohasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Ushbu Qonunning amal qilish doirasi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonun davlat ulushi bo‘lmagan xususiy tijorat tashkilotlariga ham tatbiq etiladi",
+      "2) Qonun fuqarolarning o‘zini o‘zi boshqarish organlariga ham tatbiq etiladi",
+      "3) ko‘rib chiqish tartibi jinoyat-protsessual qonunchiligi bilan belgilangan murojaatlarga ham ushbu Qonun tatbiq etiladi",
+      "4) davlat organlari tarkibiy bo‘linmalarining o‘zaro yozishmalariga ushbu Qonun tatbiq etilmaydi",
+      "5) Qonun faqat jismoniy shaxslarning murojaatlarini tartibga soladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3",
+      "2, 4",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-modda: «Ushbu Qonunning amal qilishi davlat ishtirokidagi tashkilotlarga va fuqarolarning o‘zini o‘zi boshqarish organlariga… nisbatan ham tatbiq etiladi» (2 to‘g‘ri); u «…ko‘rib chiqish tartibi… jinoyat-protsessual… qonunchilik… bilan belgilangan murojaatlarga» va «davlat organlarining, shuningdek ular tarkibiy bo‘linmalarining o‘zaro yozishmalariga nisbatan tatbiq etilmaydi» (3 xato, 4 to‘g‘ri). Davlat ulushi bo‘lmagan xususiy tijorat tashkilotlari qonun doirasiga kirmaydi (1 xato). Qonun jismoniy va yuridik shaxslarning murojaatlarini tartibga soladi (5 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 1-modda: «Ushbu Qonunning amal qilishi davlat ishtirokidagi tashkilotlarga va fuqarolarning o‘zini o‘zi boshqarish organlariga … nisbatan ham tatbiq etiladi … davlat organlarining, shuningdek ular tarkibiy bo‘linmalarining o‘zaro yozishmalariga nisbatan tatbiq etilmaydi»"
+  },
+  {
+   "id": 2619,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh juda qisqa — 22-modda matniga yaqin fill_blank qilib qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Bo‘ysunuv tartibida yuqori turuvchi organga ariza yoki shikoyat huquqni buzuvchi harakat sodir etilgani yoxud qaror qabul qilingani ma’lum bo‘lgan paytdan e’tiboran uzog‘i bilan ___ kechiktirmay beriladi.",
+    "payload": {
+     "options": [
+      "bir yildan",
+      "uch oydan",
+      "ikki yildan",
+      "olti oydan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: «Bo‘ysunuv tartibida yuqori turuvchi organga ariza yoki shikoyat… qaror qabul qilinganligi ma’lum bo‘lgan paytdan e’tiboran uzog‘i bilan bir yildan kechiktirmay beriladi». Olti oy, uch oy yoki ikki yillik muddat bu moddada belgilanmagan; murojaatlarni berish muddatlari, qoida tariqasida, umuman belgilanmaydi (22-moddaning birinchi qismi).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 22-modda: «Bo‘ysunuv tartibida yuqori turuvchi organga ariza yoki shikoyat … uzog‘i bilan bir yildan kechiktirmay beriladi»"
+  },
+  {
+   "id": 2657,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1204, 2251, 2405-savollar bilan bir xil fakt (ma’lumot sir) — 37-moddaning ikkinchi qismiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Arizani ko‘rib chiqishda qonun talablari buzilganligi munosabati bilan moddiy zararning o‘rnini qoplash va ma’naviy ziyonni kompensatsiya qilish sifatida davlat organi to‘lagan mablag‘lar aybdor shaxsdan ___ tartibida undirib olinishi mumkin.",
+    "payload": {
+     "options": [
+      "novatsiya",
+      "subrogatsiya",
+      "regress",
+      "buyruq"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "37-modda: «…davlat organi, tashkilot tomonidan to‘langan mablag‘lar aybdor shaxsdan regress tartibida undirib olinishi mumkin». Subrogatsiya — kreditor huquqlarining boshqa shaxsga o‘tishi, novatsiya — majburiyatni yangilash, buyruq tartibi — protsessual tartib; ular bu moddada nazarda tutilmagan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 37-modda: «davlat organi, tashkilot tomonidan to‘langan mablag‘lar aybdor shaxsdan regress tartibida undirib olinishi mumkin»"
+  },
+  {
+   "id": 2672,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “teng yuridik kuch” fakti 1766-savoldagi 5-modda (bir xil ahamiyat) bilan takror — 3-moddadagi elektron murojaat ta’rifidagi istisno bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qaysi murojaat qonundagi ta’rifga ko‘ra elektron murojaat HISOBLANMAYDI?",
+    "payload": {
+     "options": [
+      "Ishonch telefoni orqali real vaqt rejimida berilgan og‘zaki murojaat",
+      "Davlat organining rasmiy veb-saytiga joylashtirilgan murojaat",
+      "Elektron pochta orqali belgilangan tartibda yuborilgan murojaat",
+      "Yagona interaktiv davlat xizmatlari portali orqali berilgan murojaat"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: elektron murojaat — «belgilangan tartibda axborot-kommunikatsiya texnologiyalari vositasida berilgan, shu jumladan davlat organining, tashkilotning rasmiy veb-saytiga joylashtirilgan murojaat, real vaqt rejimida axborot-kommunikatsiya texnologiyalaridan foydalangan holda berilgan og‘zaki murojaatlar bundan mustasno». Ishonch telefoni orqali real vaqtda berilgan murojaat 9-moddaga ko‘ra og‘zaki murojaat hisoblanadi. Veb-sayt, elektron pochta va portal orqali berilgan murojaatlar AKT vositasida berilgan elektron murojaatdir.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «elektron murojaat — belgilangan tartibda axborot-kommunikatsiya texnologiyalari vositasida berilgan … murojaat, real vaqt rejimida axborot-kommunikatsiya texnologiyalaridan foydalangan holda berilgan og‘zaki murojaatlar bundan mustasno»"
+  },
+  {
+   "id": 2676,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variant eng uzun va qonun matnidagi prinsiplar ro‘yxatiga to‘liq mos emas edi — 4-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari murojaatlarni ko‘rib chiqishning qonunda nomma-nom ko‘rsatilgan asosiy prinsiplari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) murojaatlarni ko‘rib chiqishning maxfiyligi",
+      "2) qonuniylik",
+      "3) davlat manfaatlarining ustuvorligi",
+      "4) murojaatlarga nisbatan talablarning bir xilligi",
+      "5) murojaatlarni ko‘rib chiqishda byurokratizm va sansalorlikka yo‘l qo‘yilmasligi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda asosiy prinsiplar qatorida «qonuniylik», «murojaatlarga nisbatan talablarning bir xilligi», «murojaatlarni ko‘rib chiqishda byurokratizm va sansalorlikka yo‘l qo‘yilmasligi»ni sanaydi (2, 4, 5 to‘g‘ri). Qonunda maxfiylik emas, aksincha davlat organlari faoliyatining «shaffofligi» prinsipi belgilangan (1 xato). Davlat manfaatlarining ustuvorligi prinsiplar qatorida yo‘q — qonun jismoniy va yuridik shaxslarning huquqlari va qonuniy manfaatlariga rioya etishni prinsip sifatida belgilaydi (3 xato).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 4-modda: «qonuniylik; murojaatlarni o‘z vaqtida va to‘liq ko‘rib chiqish; murojaatlarga nisbatan talablarning bir xilligi; … byurokratizm va sansalorlikka yo‘l qo‘yilmasligi; … shaffofligi»"
+  },
+  {
+   "id": 2702,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; murojaat shakllari 1766-savolda ham so‘ralgan (takror) — 25-moddaning oxirgi qismiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Davlat organiga kelib tushgan tashakkurnoma, tabriknoma va taklifnoma kabi xatlarni ko‘rib chiqish masalasi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Taklif kabi bir oygacha bo‘lgan muddatda majburiy ko‘rib chiqiladi",
+      "Faqat Prezident Xalq qabulxonasi orqali ko‘rib chiqiladi",
+      "Organning o‘z ixtiyoriga ko‘ra ko‘rib chiqiladi",
+      "Ariza kabi o‘n besh kun ichida majburiy ko‘rib chiqiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: «Murojaatlarning turlariga kiritilmagan xatlarni (tashakkurnomalar, tabriknomalar, taklifnomalar, fikr-mulohazalarni) ko‘rib chiqish davlat organlari, tashkilotlar va ularning mansabdor shaxslari tomonidan ularning o‘z ixtiyoriga ko‘ra amalga oshiriladi». Bunday xatlar ariza, taklif yoki shikoyat hisoblanmaydi, shuning uchun 28-moddadagi majburiy muddatlar ularga qo‘llanilmaydi; Xalq qabulxonasi orqali ko‘rib chiqish talabi yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «Murojaatlarning turlariga kiritilmagan xatlarni (tashakkurnomalar, tabriknomalar, taklifnomalar, fikr-mulohazalarni) ko‘rib chiqish … ularning o‘z ixtiyoriga ko‘ra amalga oshiriladi»"
+  },
+  {
+   "id": 2769,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “Bepullik — to‘lov yo‘q” juftligi qonun matnida yo‘q, “Ma’lumot — holat bilan tanishish” kafolat emas, huquq (32-modda) — 3-bobdagi kafolatlar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16, 17, 18 va 20-moddalari) Murojaat etish huquqining kafolati va uning qonundagi mazmunini moslashtiring.",
+    "payload": {
+     "left": [
+      "Kamsitishga yo‘l qo‘yilmasligi (16-modda)",
+      "Huquq va manfaatlarga rioya etilishi (17-modda)",
+      "Qabul qilish va ko‘rib chiqish (18-modda)",
+      "Xavfsizlik (20-modda)"
+     ],
+     "right": [
+      "Murojaatda tanqid qilganligi munosabati bilan ta’qib etish man etiladi",
+      "Jinsi, irqi yoki tiliga qarab cheklashga yo‘l qo‘yilmaydi",
+      "Murojaat qabul qilinishi va ko‘rib chiqilishi shart, 29 va 30-moddalardagi hollar bundan mustasno",
+      "Organ murojaatni to‘liq, xolisona va o‘z vaqtida ko‘rib chiqish uchun choralar ko‘rishi shart"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "16-modda: kamsitishga jismoniy shaxsning «jinsi, irqi, millati, tili…» va boshqa holatlariga qarab yo‘l qo‘yilmaydi. 17-modda: organlar murojaatlarning «…to‘liq, xolisona va o‘z vaqtida ko‘rib chiqilishi uchun choralar ko‘rishi… shart». 18-modda: «Murojaatlar… qabul qilinishi va ko‘rib chiqilishi shart, ushbu Qonunning 29 va 30-moddalarida nazarda tutilgan hollar bundan mustasno». 20-modda: murojaatlarda «…o‘z fikrini bildirganligi va tanqid qilganligi munosabati bilan ta’qib etish man etiladi».",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16, 17, 18, 20-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 18-modda: «Murojaatlar … qabul qilinishi va ko‘rib chiqilishi shart, ushbu Qonunning 29 va 30-moddalarida nazarda tutilgan hollar bundan mustasno»; 20-modda: «…tanqid qilganligi munosabati bilan ta’qib etish man etiladi»"
+  },
+  {
+   "id": 2774,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit (mas’ul shaxs ma’muriy javobgarlikka tortiladi) Murojaatlar qonunida bevosita yozilmagan — 32-moddadagi shikoyat qilish huquqi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Tuman hokimligi Zafarning arizasini qabul qilish va ko‘rib chiqishni qonunga xilof ravishda rad etdi. Zafar bu rad etish ustidan qayerga shikoyat qilishi mumkin?",
+    "payload": {
+     "options": [
+      "Faqat yuqori turuvchi organga, sudga murojaat qilish mumkin emas",
+      "Faqat Prezident Xalq qabulxonasiga, boshqa organga emas",
+      "Bo‘ysunuv tartibida yuqori turuvchi organga yoki bevosita sudga",
+      "Faqat sudga, yuqori turuvchi organga shikoyat qilish mumkin emas"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "32-modda: jismoniy va yuridik shaxslar «murojaatni qabul qilishni yoki ko‘rib chiqishni qonunga xilof ravishda rad etganlik ustidan bo‘ysunuv tartibida yuqori turuvchi organga yoki bevosita sudga shikoyat qilish» huquqiga ega. Qonun ikki yo‘lni ham beradi va ularni bir-biridan istisno qilmaydi; Xalq qabulxonasi yagona yo‘l sifatida belgilanmagan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 32-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 32-modda: «murojaatni qabul qilishni yoki ko‘rib chiqishni qonunga xilof ravishda rad etganlik ustidan bo‘ysunuv tartibida yuqori turuvchi organga yoki bevosita sudga shikoyat qilish»"
+  },
+  {
+   "id": 2854,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “7 kun” kaliti 25-moddaga zid (besh kun), fakt 2501-savolda ham bor — 25-moddaning uchinchi qismidagi taqiq bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Murojaatlarni yo‘naltirishda davlat organi uchun qaysi harakat TAQIQLANADI?",
+    "payload": {
+     "options": [
+      "Vakolatiga kirmaydigan murojaatni besh kun ichida vakolatli organga yuborish",
+      "Kelib tushgan elektron murojaatni vakolatli organga elektron shaklda yuborish",
+      "Murojaatni qarori ustidan shikoyat qilinayotgan organning o‘ziga yuborish",
+      "Murojaatni bo‘ysunuv tartibida quyi turuvchi bo‘linmaga yuborish"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: «Murojaatlarni ko‘rib chiqish uchun asossiz ravishda boshqa davlat organlariga, tashkilotlarga o‘tkazish yoxud qarorlari yoki harakatlari (harakatsizligi) ustidan shikoyat qilinayotgan organlarga, tashkilotlarga yoki mansabdor shaxslarga yuborish taqiqlanadi». Quyi bo‘linmalarga yuborish 24-moddada ruxsat etilgan; vakolatli organga besh kun ichida yuborish va elektron murojaatni elektron shaklda yuborish 25-moddaning ikkinchi qismida nazarda tutilgan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «qarorlari yoki harakatlari (harakatsizligi) ustidan shikoyat qilinayotgan organlarga, tashkilotlarga yoki mansabdor shaxslarga yuborish taqiqlanadi»"
+  },
+  {
+   "id": 2868,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; “30 kun — umumiy muddat”, “5-7 kun”, “0 kun (darhol)” juftliklari amaldagi qonunga zid yoki noaniq (umumiy muddat 15 kun) — qonundagi aniq muddatlar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24, 30, 33 va 35-moddalari) Qonunda belgilangan muddat (davriylik) va u qo‘llaniladigan holatni moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘n kun",
+      "Uch kun",
+      "Uch yil",
+      "Har chorak"
+     ],
+     "right": [
+      "Chaqirib olingan murojaatni organ xati bilan birga qaytarish muddati",
+      "Davlat organlari murojaatlarni umumlashtirib, tahlil qiladigan davriylik",
+      "Boshqa organ so‘ralgan qo‘shimcha axborotni taqdim etishi kerak bo‘lgan muddat",
+      "Murojaatlar bilan ishlovchi xodimlar malakasini kamida bir marta oshirish davri"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "24-modda: organlar «…o‘zlaridan so‘ralayotgan axborotni o‘n kun ichida taqdim etishi shart». 30-modda: chaqirib olingan murojaat «…xati bilan birga uch kun ichida qaytariladi». 33-modda: davlat organlari xodimlarining «…uch yilda kamida bir marta… malakasini oshiradi». 35-modda: «…har chorakda murojaatlarni umumlashtiradi va tahlil qiladi».",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24, 30, 33, 35-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 24-modda: «…axborotni o‘n kun ichida taqdim etishi shart»; 30-modda: «…uch kun ichida qaytariladi»; 33-modda: «…uch yilda kamida bir marta… malakasini oshiradi»; 35-modda: «…har chorakda murojaatlarni umumlashtiradi va tahlil qiladi»"
+  }
+ ]
+}

@@ -1,0 +1,1400 @@
+{
+ "batch": 50,
+ "items": [
+  {
+   "id": 815,
+   "action": "rewrite",
+   "reason": "Oddiy savol, stemda manba yo‘q, javob osongina topilardi. 15-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 15-moddasi) Senat Raisining o‘rinbosarlari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘rinbosarlardan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi.",
+      "2) O‘rinbosarlar Senat qo‘mitalarining tarkibiga saylanishi mumkin.",
+      "3) O‘rinbosarlar Senat Raisi yo‘qligida uning vazifasini bajarib turadi.",
+      "4) O‘rinbosarlar o‘z vazifalarini bajarish davrida siyosiy partiyalar va harakatlarga a’zolikni to‘xtatib turadi.",
+      "5) O‘rinbosarlar Senat majlisida ochiq ovoz berish orqali saylanadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «Senat Raisining o‘rinbosarlaridan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi». Shu moddaga ko‘ra o‘rinbosarlar Raisi yo‘qligida uning vazifasini bajarib turadi va partiyalarga a’zolikni to‘xtatib turadi — 1, 3, 4 to‘g‘ri. 2-fikr xato: o‘rinbosarlar «Senat qo‘mitalarining tarkibiga saylanishi mumkin emas». 5-fikr xato: ular yashirin ovoz berish orqali senatorlar umumiy sonining ko‘pchilik ovozi bilan saylanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 15-modda: «Senat Raisining oʻrinbosarlari Senat qoʻmitalarining tarkibiga saylanishi mumkin emas… Senat Raisining oʻrinbosarlaridan biri Qoraqalpogʻiston Respublikasining vakili boʻladi.»"
+  },
+  {
+   "id": 1114,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, 4-modda faqat havola normasi (bahsli emas, lekin sayoz). 2-moddaning 2024-yilgi tahriri bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2-moddasi) Senat a’zolari Qoraqalpog‘iston Respublikasi, 12 ta viloyat va Toshkent shahridan saylanadi, bir qism senatorlarni esa O‘zbekiston Respublikasi Prezidenti tayinlaydi. Senat a’zolarining umumiy soni necha nafar bo‘ladi?",
+    "payload": {
+     "options": [
+      "56 nafar",
+      "65 nafar",
+      "84 nafar",
+      "100 nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: senatorlar «Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan teng miqdorda — to‘rt kishidan saylanadi»; «Senatning to‘qqiz nafar a’zosi … Prezidenti tomonidan tayinlanadi». Hisob: 14 hudud × 4 = 56, 56 + 9 = 65. 56 — faqat saylanadigan senatorlar soni (tayinlanganlar qo‘shilmagan). 84 va 100 — har bir hududdan olti kishi saylanib, 16 nafar tayinlangan eski tartibdagi hisob; u 2024-yil 19-fevraldagi tahrirdan keyin amal qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 2-modda (OʻRQ-909): «…teng miqdorda — toʻrt kishidan saylanadi»; «Senatning toʻqqiz nafar aʼzosi … Oʻzbekiston Respublikasi Prezidenti tomonidan tayinlanadi.»"
+  },
+  {
+   "id": 1289,
+   "action": "rewrite",
+   "reason": "To‘rt fikrning barchasi to‘g‘ri edi (javob «1, 2, 3, 4» — standartga zid), manba yo‘q. Ikki buzilgan fikr bilan 5 fikrli qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 17-moddasi) Senat qo‘mitalarini saylash va ularning maqomi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qo‘mitalar Senat shakllanganidan keyin uning vakolatlari muddatiga saylanadi.",
+      "2) Qo‘mita tarkibiga saylanmagan senator qo‘mita ishida hal qiluvchi ovoz huquqi bilan ishtirok etadi.",
+      "3) Qo‘mitalar senatorlar orasidan rais, uning o‘rinbosari va a’zolardan iborat tarkibda saylanadi.",
+      "4) Senat qo‘mitalari Senat Raisi oldida mas’ul va unga hisobdordir.",
+      "5) Senat qo‘mitalarining barcha a’zolari teng huquqlardan foydalanadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Qo‘mita tarkibiga saylanmagan senator uning ishida maslahat ovozi huquqi bilan ishtirok etishga haqli»; «Senat qo‘mitalari Senat oldida mas’ul va unga hisobdordir». Qo‘mitalar Senat shakllanganidan keyin vakolat muddatiga rais, o‘rinbosar va a’zolardan iborat tarkibda saylanadi, a’zolari teng huquqli — 1, 3, 5 to‘g‘ri. 2-fikr xato: ovoz huquqi hal qiluvchi emas, maslahat ovozi. 4-fikr xato: qo‘mitalar Senat Raisi oldida emas, Senat oldida hisobdor.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 17-modda: «Qoʻmita tarkibiga saylanmagan senator uning ishida maslahat ovozi huquqi bilan ishtirok etishga haqli. Senat qoʻmitalari Senat oldida masʼul va unga hisobdordir.»"
+  },
+  {
+   "id": 1446,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, 4 ta fikr. 5 fikrli, chalg‘ituvchilar 8-moddadan olingan holda qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 8 va 9-moddalari) Quyidagilardan qaysilari Senatning MUTLAQ vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Vazirlar Mahkamasining taqdimiga binoan Davlat budjetini qabul qilish",
+      "2) Prezident taqdimiga binoan Konstitutsiyaviy sudni, Oliy sudni va Sudyalar oliy kengashini saylash",
+      "3) Prezident taqdimiga binoan Markaziy bank boshqaruvining raisini tayinlash va lavozimidan ozod etish",
+      "4) Markaziy saylov komissiyasini tuzish",
+      "5) Prezident taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qilish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: Senatning mutlaq vakolatlariga «…Konstitutsiyaviy sudini, Oliy sudini, Sudyalar oliy kengashini … saylash», Markaziy bank boshqaruvi raisini tayinlash va ozod etish hamda «amnistiya to‘g‘risidagi hujjatlarni qabul qilish» kiradi — 2, 3, 5 to‘g‘ri. 1-fikr xato: Davlat budjetini qabul qilish 8-moddaning 9-bandiga ko‘ra palatalarning birgalikdagi vakolati. 4-fikr xato: Markaziy saylov komissiyasini tuzish ham 8-moddaning 15-bandidagi birgalikdagi vakolat.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 8 va 9-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 9-modda: «1) …Konstitutsiyaviy sudini, Oliy sudini, Sudyalar oliy kengashini … saylash; 5) …Markaziy banki boshqaruvining raisini tayinlash…; 7) …amnistiya toʻgʻrisidagi hujjatlarni qabul qilish»; 8-modda 9, 15-bandlar — birgalikdagi vakolatlar."
+  },
+  {
+   "id": 1469,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; 10-modda bo‘yicha 4 ta savol takrorlanardi. Sana va organni birga so‘raydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Oliy Majlis Senati 2026-yil 20-yanvarda to‘liq tarkib topdi. Senatning birinchi majlisi kim tomonidan va qaysi sanadan kechiktirmay chaqirilishi kerak?",
+    "payload": {
+     "options": [
+      "Markaziy saylov komissiyasi tomonidan, 2026-yil 20-fevraldan kechiktirmay",
+      "Markaziy saylov komissiyasi tomonidan, 2026-yil 20-martdan kechiktirmay",
+      "O‘zbekiston Respublikasi Prezidenti tomonidan, 2026-yil 20-fevraldan kechiktirmay",
+      "Qonunchilik palatasi Spikeri tomonidan, 2026-yil 30-yanvardan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: «Senatning birinchi majlisi Senat tarkib topganidan keyin bir oydan kechiktirmay O‘zbekiston Respublikasi Markaziy saylov komissiyasi tomonidan chaqiriladi». 20-yanvardan bir oy — 20-fevral. Ikki oylik muddat (20-mart) qonunda yo‘q. Prezident navbatdan tashqari majlisni chaqirishi mumkin, birinchi majlisni emas. Qonunchilik palatasi Spikeri Senat majlisini chaqirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 10-modda: «Senatning birinchi majlisi Senat tarkib topganidan keyin bir oydan kechiktirmay Oʻzbekiston Respublikasi Markaziy saylov komissiyasi tomonidan chaqiriladi.»"
+  },
+  {
+   "id": 1554,
+   "action": "rewrite",
+   "reason": "Barcha 4 fikr to‘g‘ri edi (javob «1, 2, 3, 4»), manba yo‘q. Bir oy/uch oy farqi va tarqatish asosi bilan buzilgan fikrlar qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 29-moddasi) Senatni tarqatib yuborish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senat Prezidentning Konstitutsiyaviy sud bilan bamaslahat qabul qilgan qarori asosida tarqatib yuborilishi mumkin.",
+      "2) Senat tarqatib yuborilgan taqdirda uch oy mobaynida uning yangi tarkibi shakllantiriladi.",
+      "3) Senat o‘zini o‘zi tarqatib yuborgan taqdirda uch oy ichida uning yangi tarkibi shakllantiriladi.",
+      "4) Senat favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas.",
+      "5) Senat bir necha marta Konstitutsiyaga zid qarorlar qabul qilgan taqdirda ham tarqatib yuborilishi mumkin emas."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "29-modda: Senat «Prezidentining … Konstitutsiyaviy sudi bilan bamaslahat qabul qilgan qarori asosida» tarqatib yuborilishi mumkin; «Senat favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas»; tarqatib yuborilganda yangi tarkib uch oy mobaynida shakllantiriladi — 1, 2, 4 to‘g‘ri. 3-fikr xato: Senat o‘zini o‘zi tarqatib yuborgan taqdirda yangi tarkib bir oy ichida shakllantiriladi. 5-fikr xato: Konstitutsiyaga bir necha marta zid qarorlar qabul qilish aynan tarqatib yuborish asoslaridan biri.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 29-modda: «Senat tarqatib yuborilgan taqdirda uch oy mobaynida uning yangi tarkibi shakllantiriladi… Senat oʻzini oʻzi tarqatib yuborgan taqdirda bir oy ichida uning yangi tarkibi shakllantiriladi. Senat favqulodda holat amal qilib turgan davrda tarqatib yuborilishi mumkin emas.»"
+  },
+  {
+   "id": 1955,
+   "action": "rewrite",
+   "reason": "Kazusda javob variantdan sezilardi (to‘g‘ri variant eng uzuni, qonun matni deyarli takrorlangan), manba yo‘q; favqulodda holat fakti 1554 bilan takrorlanardi. O‘zini o‘zi tarqatish uchun ovozlar hisobi kazusiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 29-moddasi) Senat 65 nafar a’zodan iborat. Senat majlisida o‘zini o‘zi tarqatib yuborish to‘g‘risidagi qaror loyihasi uchun 43 nafar senator ovoz berdi, qolganlar qarshi chiqdi. Ushbu ovoz berishning huquqiy natijasi qanday?",
+    "payload": {
+     "options": [
+      "Qaror qabul qilinmadi: buning uchun kamida 44 ta ovoz kerak",
+      "Qaror qabul qilindi: buning uchun 33 ta ovoz yetarli",
+      "Qaror qabul qilindi, yangi tarkib uch oy ichida shakllanadi",
+      "Qaror qabul qilindi, yangi tarkib bir oy ichida shakllanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda: «Senat o‘zini o‘zi tarqatib yuborish to‘g‘risida senatorlar umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qaror qabul qilishi mumkin». 65 ning uchdan ikki qismi 43,3 ga teng, demak kamida 44 ta ovoz zarur; 43 ta ovoz yetarli emas. 33 ta ovoz — oddiy ko‘pchilik, bu qaror uchun qo‘llanmaydi. Qaror qabul qilinmagani uchun yangi tarkibni shakllantirish muddatlari (o‘zini o‘zi tarqatganda bir oy, tarqatib yuborilganda uch oy) bu holatda qo‘llanmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 29-modda: «Senat oʻzini oʻzi tarqatib yuborish toʻgʻrisida senatorlar umumiy sonining kamida uchdan ikki qismidan iborat koʻpchilik ovozi bilan qaror qabul qilishi mumkin.»"
+  },
+  {
+   "id": 1733,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, faqat yosh so‘ralgan. Yosh va muqim yashash muddati birga tekshiriladigan qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Senat a’zosi bo‘lishi uchun fuqaroga qo‘yiladigan yosh va muqim yashash talablari qaysi javobda to‘g‘ri ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "Saylov kuni 25 yoshga to‘lgan, kamida 10 yil muqim yashagan",
+      "Saylov kuni 30 yoshga to‘lgan, kamida 5 yil muqim yashagan",
+      "Saylov kuni 25 yoshga to‘lgan, kamida 5 yil muqim yashagan",
+      "Saylov kuni 21 yoshga to‘lgan, kamida 5 yil muqim yashagan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: «Saylov kuni yigirma besh yoshga to‘lgan hamda kamida besh yil O‘zbekiston Respublikasi hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi Senat a’zosi bo‘lishi mumkin». O‘n yillik muqim yashash talabi Senat a’zosiga qo‘yilmaydi; 30 va 21 yosh qonunda belgilangan yoshga mos emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 6-modda: «Saylov kuni yigirma besh yoshga toʻlgan hamda kamida besh yil Oʻzbekiston Respublikasi hududida muqim yashayotgan Oʻzbekiston Respublikasi fuqarosi Senat aʼzosi boʻlishi mumkin.»"
+  },
+  {
+   "id": 1811,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba yo‘q; birinchi majlis, yiliga uch marta va o‘n kun faktlari boshqa savollarda takrorlanardi. Boshqa moddalar (13, 20, 21) ko‘rsatkichlariga ko‘chirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 5, 13, 20 va 21-moddalari) Ko‘rsatkichni qonunda belgilangan qiymat bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Senatning vakolat muddati",
+      "Senat qo‘mitasi majlisi vakolatli bo‘lishi uchun zarur hozir bo‘lish",
+      "Senat qo‘mitasi qarori bo‘yicha davlat organining natija haqida xabar berish muddati",
+      "Ayni bir shaxsning Senat Raisi lavozimini egallashi"
+     ],
+     "right": [
+      "qo‘mita a’zolarining kamida yarmi",
+      "surunkasiga ikki muddatdan ortiq emas",
+      "besh yil",
+      "uzog‘i bilan bir oy (qarorda boshqacha qoida bo‘lmasa)"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "5-modda: «Senatning vakolat muddati — besh yil». 20-modda: qo‘mita majlisi «a’zolarining kamida yarmi hozir bo‘lsa, vakolatli hisoblanadi». 21-modda: qo‘mita qarori natijalari to‘g‘risida «uzog‘i bilan bir oydan kechiktirmay» xabar qilinadi. 13-modda (2024-yil tahriri): «Ayni bir shaxs surunkasiga ikki muddatdan ortiq Senat Raisi bo‘lishi mumkin emas». Qo‘shma majlisdagi «uchdan ikki qism» talabini qo‘mita majlisi kvorumiga aralashtirmang.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 5, 13, 20 va 21-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 5-modda: «Senatning vakolat muddati — besh yil»; 13-modda: «Ayni bir shaxs surunkasiga ikki muddatdan ortiq Senat Raisi boʻlishi mumkin emas»; 20-modda: «…qoʻmita aʼzolarining kamida yarmi hozir boʻlsa, vakolatli hisoblanadi»; 21-modda: «…uzogʻi bilan bir oydan kechiktirmay xabar qilinishi kerak»."
+  },
+  {
+   "id": 1899,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, 4 fikrdan biri 26-moddaga oid edi. 25-modda doirasida 5 fikrli qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 25-moddasi) Kelishuv komissiyasi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kelishuv komissiyasi Senat a’zolari va Qonunchilik palatasi deputatlari orasidan tenglik asosida tuziladi.",
+      "2) Komissiyaning hamraisi ikkala palata a’zolarining qo‘shma majlisida saylanadi.",
+      "3) Komissiya qonunning yagona matnini ishlab chiqish maqsadida Senatning har bir e’tirozini alohida-alohida ko‘rib chiqadi.",
+      "4) Komissiya ishining natijalari yuzasidan kelishmovchiliklarni bartaraf etish bo‘yicha takliflarni o‘z ichiga olgan xulosa qabul qilinadi.",
+      "5) Komissiya Senat e’tiroz bildirmagan moddalar tahririni hech qanday holatda o‘zgartira olmaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: komissiya «Senat a’zolari va Qonunchilik palatasi deputatlari orasidan tenglik asosida» tuziladi, «Senatning har bir e’tirozini alohida-alohida ko‘rib chiqadi» va natijalar bo‘yicha xulosa qabul qiladi — 1, 3, 4 to‘g‘ri. 2-fikr xato: hamraisni har bir palatadan ko‘rsatilgan a’zolar o‘z tarkibidan ko‘pchilik ovoz bilan saylaydi. 5-fikr xato: agar Senat takliflari asosidagi moddalar tahriri taqozo etsa, komissiya e’tiroz bildirilmagan moddalar tahririni o‘zgartirishga haqli.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 25-modda: «Kelishuv komissiyasining har bir palatadan koʻrsatilgan aʼzolari oʻz tarkibidan koʻpchilik ovoz bilan komissiyaning hamraisini saylaydi… Senat eʼtiroz bildirmagan ayrim moddalari tahririni oʻzgartirish toʻgʻrisida … qaror qabul qilishga haqli.»"
+  },
+  {
+   "id": 1937,
+   "action": "rewrite",
+   "reason": "Barcha 4 fikr to‘g‘ri edi (javob «1, 2, 3, 4»), manba yo‘q. Buzilgan fikrlar (qo‘mita raislarini saylash, qo‘mita qarorlarini imzolash) bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 14-moddasi) Quyidagilardan qaysilari Senat Raisining vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Senat va uning Kengashi majlislarini chaqiradi, ularda raislik qiladi.",
+      "2) Kengash bilan kelishilgan holda Senat matbuot organlarining bosh muharrirlarini tayinlaydi.",
+      "3) Senat qo‘mitalarining raislarini saylaydi.",
+      "4) Senat Raisining o‘rinbosarlari o‘rtasida vazifalarni taqsimlaydi.",
+      "5) Senat va uning qo‘mitalari qarorlarini imzolaydi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "14-modda: Senat Raisi «Senat va uning Kengashi majlislarini chaqiradi, ularda raislik qiladi», Kengash bilan kelishgan holda matbuot organlarining bosh muharrirlarini tayinlaydi va o‘rinbosarlari o‘rtasida vazifalarni taqsimlaydi — 1, 2, 4 to‘g‘ri. 3-fikr xato: qo‘mitalar raislarini 9-moddaning 13-bandiga ko‘ra Senatning o‘zi saylaydi. 5-fikr xato: Senat Raisi «Senat va uning Kengashi qarorlarini imzolaydi», qo‘mitalar qarorlarini emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 14-modda: «1) Senat va uning Kengashi majlislarini chaqiradi…; 6) Senat Raisining oʻrinbosarlari oʻrtasida vazifalarni taqsimlaydi; 9) Kengash bilan kelishilgan holda Senat matbuot organlarining bosh muharrirlarini tayinlaydi…; 12) Senat va uning Kengashi qarorlarini imzolaydi»."
+  },
+  {
+   "id": 2075,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; «o‘n kun» fakti matching (1811) bilan takrorlanardi. Shu moddaning boshqa qismi — imzolash muddatiga ko‘chirildi, o‘n kun chalg‘ituvchiga aylandi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 27-moddasi) Senat ma’qullagan qonun Prezidentga yuborilgach, Prezident uni qancha muddatda imzolaydi va e’lon qiladi?",
+    "payload": {
+     "options": [
+      "o‘n kun ichida",
+      "o‘n to‘rt kun ichida",
+      "o‘ttiz kun ichida",
+      "oltmish kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "27-modda: «O‘zbekiston Respublikasi Prezidenti tomonidan qonun oltmish kun ichida imzolanadi va e’lon qilinadi». O‘n kun — Senat ma’qullagan qonunni Prezidentga yuborish muddati (27-moddaning birinchi qismi). O‘n to‘rt kun — Prezident qaytargan qonun Senatda uchdan ikki ko‘pchilik bilan avvalgi tahririda ma’qullangandagi muddat (28-modda). O‘ttiz kunlik muddat qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 27-modda: «Senat maʼqullagan qonun … Prezidentiga oʻn kun ichida yuboriladi. Oʻzbekiston Respublikasi Prezidenti tomonidan qonun oltmish kun ichida imzolanadi va eʼlon qilinadi.»"
+  },
+  {
+   "id": 2149,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; ro‘yxat 2024-yilgi tahrirdagi Bosh prokuror va Markaziy bank raisini qamramas edi. 5 fikrli, nomma-nom ro‘yxatga bog‘langan qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Senat va uning organlari majlislarida ishtirok etishi mumkin bo‘lgan mansabdor shaxslar sifatida moddada nomma-nom sanab o‘tilganlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) Markaziy saylov komissiyasining Raisi",
+      "2) O‘zbekiston Respublikasi Prezidenti",
+      "3) Hisob palatasining raisi",
+      "4) Bosh prokuror",
+      "5) Markaziy bank boshqaruvining raisi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: «Senat va uning organlari majlislarida O‘zbekiston Respublikasi Prezidenti, Qonunchilik palatasi Spikeri, Bosh vazir, Vazirlar Mahkamasining a’zolari, … Konstitutsiyaviy sudi, Oliy sudi, Sudyalar oliy kengashi raislari, Bosh prokuror, Markaziy bank boshqaruvi raisi ishtirok etishlari mumkin» — 2, 4, 5 to‘g‘ri. 1-fikr xato: Markaziy saylov komissiyasi Raisi faqat Senatning birinchi majlisini ochadi va Senat Raisi saylangunga qadar raislik qiladi, bu ro‘yxatda u yo‘q. 3-fikr xato: Hisob palatasi raisi ro‘yxatda ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 10-modda (OʻRQ-909 tahriri): «Senat va uning organlari majlislarida Oʻzbekiston Respublikasi Prezidenti, Qonunchilik palatasi Spikeri, Bosh vazir, Vazirlar Mahkamasining aʼzolari, … Bosh prokuror, Markaziy bank boshqaruvi raisi ishtirok etishlari mumkin.»"
+  },
+  {
+   "id": 2182,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, oddiy raqam savoli; 6-modda boshqa savollarda ham takrorlanardi. Moddaning boshqa qismlarini qamraydigan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Senat a’zosining maqomi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senat a’zosining maqomi Senat Reglamenti bilan belgilanadi.",
+      "2) Ayni bir shaxs bir paytning o‘zida Senat a’zosi va Qonunchilik palatasi deputati bo‘lishi mumkin emas.",
+      "3) Senat a’zosiga senatorlik faoliyati bilan bog‘liq xarajatlar belgilangan tartibda qoplanadi.",
+      "4) Senatda doimiy asosda ishlovchi senatorlarning soni o‘n besh nafargacha bo‘lgan miqdorda belgilanadi.",
+      "5) Doimiy asosda ishlovchi senator ilmiy, ijodiy va pedagogik faoliyat bilan shug‘ullanishi mumkin."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: «Senatda doimiy asosda ishlovchi senatorlarning soni yigirma besh nafargacha bo‘lgan miqdorda belgilanadi. Ular … ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas». Shuningdek, senator bir vaqtda deputat bo‘la olmaydi, xarajatlari belgilangan tartibda qoplanadi — 2, 3, 5 to‘g‘ri. 1-fikr xato: «Senat a’zosining maqomi qonun bilan belgilanadi», Reglament bilan emas. 4-fikr xato: chegaraviy son o‘n besh emas, yigirma besh nafar (2024-yil tahriri).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 6-modda: «Ayni bir shaxs bir paytning oʻzida Senat aʼzosi va Qonunchilik palatasi deputati boʻlishi mumkin emas… Senatda doimiy asosda ishlovchi senatorlarning soni yigirma besh nafargacha… Senat aʼzosining maqomi qonun bilan belgilanadi.»"
+  },
+  {
+   "id": 2217,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba yo‘q; birinchi majlis, mas’ul qo‘mita va Kengash roziligi faktlari boshqa savollarda takrorlanardi. 12, 13, 31-moddalardagi vakolatlarga ko‘chirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 12, 13 va 31-moddalari) Organ yoki mansabdor shaxsni qonunda unga yuklangan vakolat bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Senat Raisi",
+      "Senat Kengashi",
+      "Vazirlar Mahkamasining Oliy Majlisdagi vakolatli vakili",
+      "Senat devoni"
+     ],
+     "right": [
+      "Senat devonining tashkil etilishi va faoliyati tartibini belgilovchi Nizomni tasdiqlaydi",
+      "Senat va senatorlar faoliyatining tashkiliy, axborot, moddiy-texnika ta’minotini amalga oshiradi",
+      "O‘z vakolatiga kiradigan masalalar yuzasidan farmoyishlar chiqaradi",
+      "Parlament so‘roviga va senator so‘roviga o‘z vaqtida javob yuborilishini ta’minlashga ko‘maklashadi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "13-modda: «Senat Raisi o‘z vakolatiga kiradigan masalalar yuzasidan farmoyishlar chiqaradi». 31-modda: Senat devoni Senat, uning organlari va senatorlar faoliyatining «tashkiliy, axborot, moddiy-texnika ta’minotini» amalga oshiradi; devon faoliyati tartibi «Senat Kengashi tomonidan tasdiqlanadigan Nizomda belgilanadi». 12-modda: Vazirlar Mahkamasining Oliy Majlisdagi vakolatli vakili parlament so‘roviga, senator so‘roviga «o‘z vaqtida javob yuborilishini ta’minlashga ko‘maklashadi». Devon Nizomini Raisi emas, Kengash tasdiqlaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 12, 13 va 31-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 12-modda: «…vakolatli vakili … parlament soʻroviga, shuningdek senatorning soʻroviga oʻz vaqtida javob yuborilishini taʼminlashga koʻmaklashadi»; 13-modda: «Senat Raisi … farmoyishlar chiqaradi»; 31-modda: «…Senat Kengashi tomonidan tasdiqlanadigan Nizomda belgilanadi»."
+  },
+  {
+   "id": 2341,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, 4 fikrli; monitoring fakti boshqa savol bilan kesishardi. 18-moddaning boshqa bandlari asosida 5 fikrli qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 18-moddasi) Senat qo‘mitalarining vakolatlariga qaysilar kiradi?",
+    "payload": {
+     "statements": [
+      "1) Davlat budjeti loyihasi yuzasidan xulosalar va takliflar beradi.",
+      "2) Senat a’zosini daxlsizlik huquqidan mahrum etish to‘g‘risidagi masalani hal etadi.",
+      "3) Qonunlarni ko‘rib chiqish bo‘yicha ishchi guruhlar tuzib, ularga olimlar va xo‘jalik yurituvchi subyektlar rahbarlarini jalb etadi.",
+      "4) Davlat organlari tomonidan qonunlarning ijro etilishi holatini vaqti-vaqti bilan joylarga chiqib o‘rganadi.",
+      "5) Senat Raisining o‘rinbosarlarini saylaydi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "18-modda: Senat qo‘mitalari «Davlat budjeti loyihasi yuzasidan xulosalar va takliflar beradi», ishchi guruhlar tuzib, ularga «mutaxassislar va olimlarni, xo‘jalik yurituvchi subyektlarning rahbarlarini jalb etadi», qonunlar ijrosini «vaqti-vaqti bilan joylarga chiqib o‘rganadi» — 1, 3, 4 to‘g‘ri. 2-fikr xato: daxlsizlikdan mahrum etish masalasini Bosh prokuror taqdimiga binoan Senatning o‘zi hal etadi (9-moddaning 14-bandi). 5-fikr xato: Raisning o‘rinbosarlarini ham Senat saylaydi (9-moddaning 13-bandi).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 18-modda: «4) … Davlat budjeti loyihasi yuzasidan xulosalar va takliflar beradi; 6) … ishchi guruhlari tuzadi, … xoʻjalik yurituvchi subyektlarning rahbarlarini jalb etadi; 9) … vaqti-vaqti bilan joylarga chiqib oʻrganadi»."
+  },
+  {
+   "id": 2376,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, savol shartida «uchdan ikki ko‘pchilik» sharti tushib qolgan edi. Ovozlar hisobi bilan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 28-moddasi) Prezident 2026-yil 2-martda qonunni o‘z e’tirozlari bilan Oliy Majlisga qaytardi. Qonunchilik palatasi qonunni avvalgi tahririda qayta ma’qullab, Senatga kiritdi. Senat majlisida 65 nafar senatordan 46 nafari qonunni avvalgi tahririda ma’qullash uchun ovoz berdi. Qanday huquqiy oqibat yuzaga keladi?",
+    "payload": {
+     "options": [
+      "Prezident qonunni o‘n to‘rt kun ichida imzolashi va e’lon qilishi kerak",
+      "Prezident qonunni oltmish kun ichida imzolashi yoki yana qaytarishi mumkin",
+      "Qonun rad etilgan hisoblanib, kelishuv komissiyasiga yuboriladi",
+      "Qonun Senat Raisining imzosi bilan Prezidentsiz kuchga kiradi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28-modda: «Agar qonun avvalgi qabul qilingan tahririda Senat a’zolari umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan ma’qullansa, … Prezidenti tomonidan o‘n to‘rt kun ichida imzolanishi va e’lon qilinishi kerak». 65 ning uchdan ikki qismi ≈ 43,3; 46 ta ovoz yetarli. Oltmish kunlik muddat odatdagi tartib uchun (27-modda), bu holatda qaytarish huquqi qo‘llanmaydi. Talab qilingan ko‘pchilik to‘plangani uchun qonun rad etilmagan; Senat Raisi qonunni imzolab kuchga kiritmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 28-modda: «Agar qonun avvalgi qabul qilingan tahririda Senat aʼzolari umumiy sonining kamida uchdan ikki qismidan iborat koʻpchilik ovozi bilan maʼqullansa, … oʻn toʻrt kun ichida imzolanishi va eʼlon qilinishi kerak.»"
+  },
+  {
+   "id": 2583,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba yo‘q; qo‘mita qarori fakti boshqa savol bilan kesishardi. «Hozir bo‘lganlar ko‘pchiligi» chalg‘ituvchisi (ovoz berish shakli) qo‘shildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 13 va 23-moddalari) Senat qarorini uni qabul qilish uchun talab etiladigan ovozlar miqdori bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Oddiy qonunni ma’qullash",
+      "Konstitutsiyaviy qonunni ma’qullash",
+      "Senat Raisini muddatidan ilgari chaqirib olish",
+      "Ovoz berishning shakli va usuli to‘g‘risida qaror qabul qilish"
+     ],
+     "right": [
+      "majlisda hozir bo‘lgan senatorlarning ko‘pchilik ovozi",
+      "senatorlar umumiy sonining ko‘pchilik ovozi",
+      "umumiy sonning uchdan ikki qismidan ko‘prog‘ining ovozi",
+      "umumiy sonning uchdan ikki qismidan iborat ko‘pchilik ovozi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "23-modda: qonun «senatorlar umumiy sonining ko‘pchilik ovozi bilan ma’qullanadi»; konstitutsiyaviy qonunlarni ma’qullash uchun «uchdan ikki qismidan iborat ko‘pchilik ovozi talab qilinadi»; ovoz berish shakli va usuli «majlisda hozir bo‘lgan senatorlarning ko‘pchilik ovozi bilan» belgilanadi. 13-modda: Senat Raisi «uchdan ikki qismidan ko‘prog‘ining ovozi bilan» qabul qilingan qaror bilan chaqirib olinadi. «Uchdan ikki qism» va «uchdan ikki qismidan ko‘p» — turli talablar.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 13 va 23-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 13-modda: «…senatorlar umumiy sonining uchdan ikki qismidan koʻprogʻining ovozi bilan … chaqirib olinishi mumkin»; 23-modda: «…uchdan ikki qismidan iborat koʻpchilik ovozi talab qilinadi… Senat majlisida hozir boʻlgan senatorlarning koʻpchilik ovozi bilan ochiq ovoz berish orqali qabul qilinadi»."
+  },
+  {
+   "id": 2594,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, 4 fikr. 2, 3, 7-moddalar asosida 5 fikrli qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2, 3 va 7-moddalari) Senat hujjatlari va faoliyati to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senat qarorlari, qonunda nazarda tutilgan hollarni istisno etganda, majlisda hozir bo‘lgan senatorlarning ko‘pchilik ovozi bilan qabul qilinadi.",
+      "2) Senat o‘z vakolatlariga kiritilgan masalalar hamda palataning ichki faoliyatini tashkil etish masalalari yuzasidan qarorlar qabul qiladi.",
+      "3) Senat faoliyatining tartibi faqat Senat Reglamenti bilan belgilanadi.",
+      "4) Senatning bayonotlari va murojaatlari palataning qarori bilan rasmiylashtiriladi.",
+      "5) Senatda hududiy mansublikka ko‘ra hamda siyosiy asosda guruhlar tuzishga yo‘l qo‘yilmaydi."
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: Senat «o‘zining vakolatlariga kiritilgan masalalar yuzasidan, shuningdek palataning ichki faoliyatini tashkil etish masalalari yuzasidan qarorlar qabul qiladi»; bayonot va murojaatlar «palataning qarori bilan rasmiylashtiriladi». 2-modda: «Senatda hududiy mansublikka ko‘ra hamda siyosiy yoki boshqa asosda guruhlar tuzishga yo‘l qo‘yilmaydi» — 2, 4, 5 to‘g‘ri. 1-fikr xato: qarorlar Senat a’zolari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi. 3-fikr xato: 3-moddaga ko‘ra Senat faoliyati tartibi Konstitutsiya, ushbu Qonun va boshqa qonun hujjatlari bilan belgilanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 2, 3 va 7-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 2-modda: «Senatda hududiy mansublikka koʻra hamda siyosiy yoki boshqa asosda guruhlar tuzishga yoʻl qoʻyilmaydi»; 3-modda: «…Konstitutsiyasi, ushbu Qonun va boshqa qonun hujjatlari bilan belgilanadi»; 7-modda: «…Senat aʼzolari umumiy sonining koʻpchilik ovozi bilan qabul qilinadi»."
+  },
+  {
+   "id": 2596,
+   "action": "rewrite",
+   "reason": "29-moddadagi «uch oy» fakti 1554 bilan takrorlanardi, manba yo‘q. 32-modda bo‘yicha «nuqtalar o‘rniga» savoliga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 32-moddasi) Senat faoliyatini moliyalashtirish O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan amalga oshiriladi va ushbu budjetda ___ nazarda tutiladi.",
+    "payload": {
+     "options": [
+      "Oliy Majlis xarajatlari tarkibida",
+      "alohida satrda",
+      "Vazirlar Mahkamasi zaxira jamg‘armasida",
+      "Qonunchilik palatasi smetasi bilan birga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "32-modda: «Senat faoliyatini moliyalashtirish O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan amalga oshiriladi va ushbu budjetda alohida satrda nazarda tutiladi». Senat xarajatlari Oliy Majlisning umumiy xarajatlari yoki Qonunchilik palatasi smetasi tarkibida birlashtirilmaydi; Vazirlar Mahkamasi zaxira jamg‘armasi moliyalashtirish manbai sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 32-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 32-modda: «Senat faoliyatini moliyalashtirish Oʻzbekiston Respublikasi Davlat budjeti mablagʻlari hisobidan amalga oshiriladi va ushbu budjetda alohida satrda nazarda tutiladi.»"
+  },
+  {
+   "id": 2678,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q; kazus to‘g‘ri, lekin chalg‘ituvchilar zaif («avtomatik qabul»). Shu qonun normalariga asoslangan chalg‘ituvchilar bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 26-moddasi) Senat Qonunchilik palatasi qabul qilgan qonunni rad etdi. Palatalar kelishuv komissiyasini tuzdi, uning takliflari qabul qilindi va Qonunchilik palatasi qonunni komissiya tahririda qayta ko‘rib chiqib, Senatga yubordi. Senat qayta ko‘rib chiqishda qonunni kelishuv komissiyasining tahririda ma’qullamadi. Qonunning keyingi taqdiri qanday?",
+    "payload": {
+     "options": [
+      "Qonun Prezidentga o‘n kun ichida imzolash uchun yuboriladi",
+      "Qonun rad etilgan hisoblanadi va Qonunchilik palatasiga qaytariladi",
+      "Qonunchilik palatasi uni ikkinchi kelishuv komissiyasiga majburiy yuboradi",
+      "Qonun Konstitutsiyaviy sudga xulosa olish uchun yuboriladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "26-modda: «Agar Senat ilgari rad etilgan qonunni qayta ko‘rib chiqishda uni kelishuv komissiyasining tahririda ma’qullamasa, qonun rad etilgan hisoblanadi va u Qonunchilik palatasiga qaytarilishi kerak». Prezidentga faqat Senat ma’qullagan qonun yuboriladi (27-modda). Qonunchilik palatasi ikkinchi kelishuv komissiyasiga yuborishga majbur emas — 25-moddaga ko‘ra komissiya tuzish palatalarning huquqi («tuzishi mumkin»). Konstitutsiyaviy sudga yuborish bu bosqichda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 26-modda: «Agar Senat ilgari rad etilgan qonunni qayta koʻrib chiqishda uni kelishuv komissiyasining tahririda maʼqullamasa, qonun rad etilgan hisoblanadi va u Qonunchilik palatasiga qaytarilishi kerak.»"
+  },
+  {
+   "id": 2717,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, «Rozilik talab etilmaydi» kabi zaif variant bor edi. Ism va aniq holat bilan kazus qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6-moddasi) Bosh prokuror senator Botir Qodirovga nisbatan jinoyat ishi qo‘zg‘atib, uni qamoqqa olish masalasini qo‘ymoqchi. Hozir Senat majlislari oralig‘idagi davr bo‘lib, navbatdagi majlisga ikki oy qolgan. Senatorni qamoqqa olish uchun qaysi organning roziligi talab etiladi?",
+    "payload": {
+     "options": [
+      "Senat Kengashining",
+      "Senat Raisining",
+      "Qonunchilik palatasi Kengashining",
+      "Oliy sud Plenumining"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: senator «Senatning roziligisiz, Senat majlislari oralig‘idagi davrda esa, Senat Kengashining roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi … mumkin emas». Senat Raisining yakka o‘zi rozilik bermaydi; Qonunchilik palatasi organlari va Oliy sud Plenumi senator daxlsizligi masalasini hal etmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 6-modda: «U Senatning roziligisiz, Senat majlislari oraligʻidagi davrda esa, Senat Kengashining roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi … mumkin emas.»"
+  },
+  {
+   "id": 2791,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, faqat tarkib so‘ralgan edi. 16-moddaning barcha qismlarini qamraydigan 5 fikrli savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 16-moddasi) Senat Kengashi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kengash Senat faoliyatini samarali tashkil etish maqsadida tuziladi.",
+      "2) Kengash palata majlislari oralig‘ida zaruratga qarab to‘planadi.",
+      "3) Kengash tarkibiga Qonunchilik palatasi Spikeri ham kiradi.",
+      "4) Kengash qarorlarni majlisda hozir bo‘lgan a’zolarining ko‘pchilik ovozi bilan qabul qiladi.",
+      "5) Kengash tarkibiga Senat Raisi, uning o‘rinbosarlari va qo‘mitalarning raislari kiradi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: «Senat Kengashining tarkibiga Senat Raisi, uning o‘rinbosarlari va qo‘mitalarning raislari kiradi»; Kengash «palata majlislari oralig‘ida zaruratga qarab to‘planadi» va Senat faoliyatini samarali tashkil etish maqsadida tuziladi — 1, 2, 5 to‘g‘ri. 3-fikr xato: Qonunchilik palatasi Spikeri Senat Kengashiga kirmaydi. 4-fikr xato: Kengash qarorlari a’zolari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 16-modda: «Senat Kengashi palata majlislari oraligʻida zaruratga qarab toʻplanadi. Senat Kengashining tarkibiga Senat Raisi, uning oʻrinbosarlari va qoʻmitalarning raislari kiradi. Senat Kengashi … aʼzolari umumiy sonining koʻpchilik ovozi bilan qarorlar qabul qiladi.»"
+  },
+  {
+   "id": 2837,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q (faqat manba qo‘shilsa ham rewrite).",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Senat majlislari zaruratga qarab, lekin yiliga kamida ___ o‘tkaziladi.",
+    "payload": {
+     "options": [
+      "ikki marta",
+      "uch marta",
+      "to‘rt marta",
+      "olti marta"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «Senat majlislari zaruratga qarab, lekin yiliga kamida uch marta o‘tkaziladi». Ikki, to‘rt yoki olti martalik talab qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 10-modda: «Senat majlislari zaruratga qarab, lekin yiliga kamida uch marta oʻtkaziladi.»"
+  },
+  {
+   "id": 2856,
+   "action": "rewrite",
+   "reason": "10-modda bo‘yicha to‘rtinchi savol edi (takror), manba yo‘q. 11-modda — qo‘shma majlislarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 11-moddasi) Senat va Qonunchilik palatasining qo‘shma majlislari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qo‘shma majlis Prezident qasamyod qilganda o‘tkaziladi.",
+      "2) Qo‘shma majlislarda faqat Senat Raisi raislik qiladi.",
+      "3) Qo‘shma majlis tegishincha Senat a’zolari va Qonunchilik palatasi deputatlari umumiy sonining kamida uchdan ikki qismi hozir bo‘lsa, vakolatli hisoblanadi.",
+      "4) Palatalarning qo‘shma qarori bo‘yicha ovoz berish, qoida tariqasida, alohida-alohida o‘tkaziladi.",
+      "5) Chet davlatlar rahbarlarining nutqi uchun qo‘shma majlis o‘tkazilmaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: qo‘shma majlislar «Prezidenti qasamyod qilganda, … chet davlatlarning rahbarlari nutq so‘zlaganda o‘tkaziladi»; qo‘shma majlis tegishincha senatorlar va deputatlar «umumiy sonining kamida uchdan ikki qismi hozir bo‘lsa, vakolatli hisoblanadi»; qo‘shma qaror bo‘yicha «ovoz berish, qoida tariqasida, alohida-alohida o‘tkaziladi» — 1, 3, 4 to‘g‘ri. 2-fikr xato: Qonunchilik palatasi Spikeri va Senat Raisi navbatma-navbat raislik qiladi. 5-fikr xato: chet davlat rahbarlarining nutqi — qo‘shma majlis o‘tkaziladigan holatlardan biri.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 11-modda: «Palatalarning qoʻshma majlisi, agar unda tegishincha Senat aʼzolari va Qonunchilik palatasi deputatlari umumiy sonining kamida uchdan ikki qismi hozir boʻlsa, vakolatli hisoblanadi… Qonunchilik palatasi Spikeri va Senat Raisi navbatma-navbat raislik qiladi.»"
+  },
+  {
+   "id": 2943,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; ovozlar soni faktlari matching (2583) bilan takrorlanardi. 23-moddaning protsedura qismlariga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 23-moddasi) Qonunning Senat tomonidan ko‘rib chiqilishi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senat ovoz berishni faqat yashirin tarzda o‘tkazadi.",
+      "2) Qonun Senatga kelib tushganidan keyin Senat Raisi mas’ul qo‘mitani belgilaydi.",
+      "3) Mas’ul qo‘mita qonunni dastlabki tarzda ko‘rib chiqish natijalari asosida xulosa qabul qiladi.",
+      "4) Senat tomonidan rad etilgan qonun imzolash uchun Prezidentga yuboriladi.",
+      "5) Senat mas’ul qo‘mitaning xulosasini olganidan keyin qonunni muhokama qiladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "3, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: «Qonun Senatga kelib tushganidan keyin Senat Raisi uni dastlabki tarzda ko‘rib chiqishni amalga oshiradigan mas’ul qo‘mitani belgilaydi»; mas’ul qo‘mita xulosa qabul qiladi, Senat xulosani olganidan keyin qonunni muhokama qiladi — 2, 3, 5 to‘g‘ri. 1-fikr xato: «Ovoz berish ochiq yoki yashirin bo‘lishi mumkin». 4-fikr xato: «Senat tomonidan rad etilgan qonun Qonunchilik palatasiga qaytariladi».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-51799 (19.02.2024 tahriri) 23-modda: «Qonunni dastlabki tarzda koʻrib chiqish natijalari asosida masʼul qoʻmita qonun yuzasidan xulosa qabul qiladi… Ovoz berish ochiq yoki yashirin boʻlishi mumkin… Senat tomonidan rad etilgan qonun Qonunchilik palatasiga qaytariladi.»"
+  },
+  {
+   "id": 17,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, variantlarda «A) B)» harflari aralashgan. 5 fikrli, buzilgan fikrlar bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Prezident faoliyatini himoya qilish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Prezidentning qonuniy faoliyatiga to‘sqinlik qilinishiga yo‘l qo‘yilmaydi.",
+      "2) Prezidentning sha’ni va qadr-qimmatiga putur yetkazuvchi harakatlar faqat intizomiy tartibda ta’qib qilinadi.",
+      "3) To‘sqinlik qilish va sha’nga putur yetkazishga yo‘l qo‘yilmasligi to‘g‘risidagi qoida eks-Prezidentga nisbatan ham o‘z kuchini saqlab qoladi.",
+      "4) Bu qoida faqat Prezidentning rasmiy xizmat safarlari davrida amal qiladi.",
+      "5) Prezidentning sha’ni va qadr-qimmatiga putur yetkazilishiga yo‘l qo‘yilmaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: «Prezidentining qonuniy faoliyatiga to‘sqinlik qilinishiga, shuningdek uning sha’ni va qadr-qimmatiga putur yetkazilishiga yo‘l qo‘yilmaydi hamda bunday harakatlar qonun bilan ta’qib qilinadi. Bu qoida … eks-Prezidentiga nisbatan ham o‘z kuchini saqlab qoladi» — 1, 3, 5 to‘g‘ri. 2-fikr xato: bunday harakatlar intizomiy tartibda emas, qonun bilan ta’qib qilinadi. 4-fikr xato: qoida xizmat safarlari bilan cheklanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 4-modda: «…sha'ni va qadr-qimmatiga putur yetkazilishiga yoʻl qoʻyilmaydi hamda bunday harakatlar qonun bilan taʼqib qilinadi. Bu qoida Oʻzbekiston Respublikasining eks-Prezidentiga nisbatan ham oʻz kuchini saqlab qoladi.»"
+  },
+  {
+   "id": 48,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, raqamlangan fikrlar 94-savol bilan bir xil shaklda edi. Kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Tergovchi Prezidentlik davrida qabul qilingan qarorlar bilan bog‘liq jinoyat ishi bo‘yicha eks-Prezidentni guvoh sifatida so‘roq qilish va uning turar joyida tintuv o‘tkazishni rejalashtirdi. Bu harakatlarning qonuniyligi qanday baholanadi?",
+    "payload": {
+     "options": [
+      "So‘roq qilish ham, tintuv ham mumkin emas",
+      "So‘roq qilish mumkin, tintuv esa mumkin emas",
+      "Tintuv sud ruxsati bilan mumkin, so‘roq esa mumkin emas",
+      "Ikkalasi ham Bosh prokuror sanksiyasi bilan mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: eks-Prezidentga «nisbatan ushlab turish, so‘roq qilish, tintuv o‘tkazilishi yoki uning shaxsi ko‘zdan kechirilishi mumkin emas». Taqiq so‘zsiz: guvoh maqomi, sud ruxsati yoki Bosh prokuror sanksiyasi uni bekor qilmaydi. Shu sababli so‘roqni yoki tintuvni alohida ruxsat etuvchi variantlar xato.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 2-modda: «Unga nisbatan ushlab turish, soʻroq qilish, tintuv oʻtkazilishi yoki uning shaxsi koʻzdan kechirilishi mumkin emas.»"
+  },
+  {
+   "id": 94,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, variantlarda «A) B)» harflari, 4 fikr. 5 fikrli qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Prezidentning daxlsizligi quyidagilardan qaysilariga tatbiq etiladi?",
+    "payload": {
+     "statements": [
+      "1) Prezident a’zo bo‘lgan siyosiy partiyaning mol-mulkiga",
+      "2) Prezidentning turar joy va xizmat xonalariga",
+      "3) Prezidentning bagajiga hamda shaxsiy va xizmat transport vositalariga",
+      "4) Prezidentning oila a’zolari egallab turgan alohida turar joylarga",
+      "5) Prezidentning yozishmalariga va u foydalanadigan aloqa vositalariga"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-modda: «Prezidentining daxlsizligi uning turar joy va xizmat xonalariga, bagajiga, shaxsiy va xizmat transport vositalariga, yozishmalariga, foydalanadigan aloqa vositalariga, shuningdek unga tegishli hujjatlarga tatbiq etiladi» — 2, 3, 5 to‘g‘ri. 1-fikr xato: siyosiy partiya mol-mulki bu ro‘yxatda yo‘q. 4-fikr xato: oila a’zolarining alohida turar joylari ro‘yxatga kirmaydi; oila a’zolariga 3-moddaga ko‘ra davlat muhofazasi beriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 2-modda: «Oʻzbekiston Respublikasi Prezidentining daxlsizligi uning turar joy va xizmat xonalariga, bagajiga, shaxsiy va xizmat transport vositalariga, yozishmalariga, foydalanadigan aloqa vositalariga, shuningdek unga tegishli hujjatlarga tatbiq etiladi.»"
+  },
+  {
+   "id": 255,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, moliyalashtirish fakti 847 va 1813 bilan takrorlanardi. 4-moddaning boshqa qismlariga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Prezident va eks-Prezidentning moddiy va ijtimoiy ta’minoti to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Eks-Prezidentning hayoti va sog‘lig‘i uning shaxsiy mablag‘lari hisobidan sug‘urta qilinadi.",
+      "2) Prezidentning mehnatiga haq to‘lash qonunchilikda belgilangan tartibda amalga oshiriladi.",
+      "3) Eks-Prezidentning bevasi boquvchisini yo‘qotganlik pensiyasini faqat boshqa daromad manbalari bo‘lmagan taqdirda oladi.",
+      "4) Qonunchilikda Prezident va eks-Prezident faoliyatining boshqa kafolatlari ham nazarda tutilishi mumkin.",
+      "5) Eks-Prezident oylik pul ta’minotini yoshidan qat’i nazar oladi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: «Prezidentining mehnatiga haq to‘lash qonunchilikda belgilangan tartibda amalga oshiriladi»; eks-Prezident «yoshidan qat’i nazar» umrbod oylik pul ta’minoti oladi; «Qonunchilikda … boshqa kafolatlari ham nazarda tutilishi mumkin» — 2, 4, 5 to‘g‘ri. 1-fikr xato: eks-Prezidentning hayoti va sog‘lig‘i «davlat budjeti mablag‘lari hisobidan» sug‘urta qilinadi. 3-fikr xato: bevasi pensiyani «hayot kechirishning boshqa manbalari borligidan qat’i nazar» oladi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 4-modda: «…yoshidan qatʼi nazar … umrbod oylik pul taminoti olish huquqiga ega… hayoti va sogʻligʻi davlat budjeti mablagʻlari hisobidan … sugʻurtasidan oʻtkaziladi. Eks-Prezidentning bevasi, hayot kechirishning boshqa manbalari borligidan qatʼi nazar…»"
+  },
+  {
+   "id": 476,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; joy (476) va huquq (1571) bitta jumladagi faktni ikki savolda takrorlardi. Ikkalasi bitta savolga birlashtirildi, 1571 boshqa moddaga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Eks-Prezidentga davlat hisobidan beriladigan shahar tashqarisidagi qarorgoh qayerda joylashgan va u qanday huquqda beriladi?",
+    "payload": {
+     "options": [
+      "Toshkent viloyatining Qaynarsoy tabiiy chegarasida; umrbod foydalanishga",
+      "Toshkent viloyatining Qaynarsoy tabiiy chegarasida; mulk qilib",
+      "Toshkent shahrining Yunusobod tumanida; mulk qilib",
+      "Jizzax viloyatining Zomin tumanida; umrbod foydalanishga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: eks-Prezidentga «davlat hisobidan xizmat kvartirasi (turar joyi) va shahar tashqarisidagi – Toshkent viloyatidagi (Toshkent viloyatining Qaynarsoy tabiiy chegarasida joylashgan) qarorgohi mulk qilib berilib», xizmat ko‘rsatiladi va muhofaza qilinadi. Umrbod foydalanish mulk huquqi emas, shuning uchun 1 va 4-variantlar xato. Toshkent shahridagi qarorgohlar amaldagi Prezidentga beriladi, Zomin esa qonunda tilga olinmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «…shahar tashqarisidagi – Toshkent viloyatidagi (Toshkent viloyatining Qaynarsoy tabiiy chegarasida joylashgan) qarorgohi mulk qilib berilib, tegishli xizmatlar koʻrsatiladi va muhofaza qilinadi.»"
+  },
+  {
+   "id": 613,
+   "action": "rewrite",
+   "reason": "Davlat muhofazasi fakti 707, 1097, 1571, 1574 bilan takrorlanardi, manba yo‘q. 1¹-modda — rasmiy ramzlarga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1¹-moddasi) O‘zbekiston Respublikasi Prezidenti rasmiy ramzlar sifatida ___ ega bo‘ladi.",
+    "payload": {
+     "options": [
+      "gerb va davlat muhriga",
+      "belgi va shtandartga (bayroqqa)",
+      "belgi va shaxsiy muhrga",
+      "gerb va shtandartga (bayroqqa)"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1¹-modda: «O‘zbekiston Respublikasi Prezidenti O‘zbekiston Respublikasi Prezidentining belgisi va shtandartiga (bayrog‘iga) ega bo‘ladi». Gerb — davlat ramzi, Prezidentning rasmiy ramzi emas; muhr ham qonunda Prezident ramzi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 1¹-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 1¹-modda: «Oʻzbekiston Respublikasi Prezidenti Oʻzbekiston Respublikasi Prezidentining belgisi va shtandartiga (bayrogʻiga) ega boʻladi.»"
+  },
+  {
+   "id": 696,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, to‘g‘ri variant ta’rifni deyarli so‘zma-so‘z takrorlardi. Uch holatli kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Shartli misol: A shaxs Prezidentning konstitutsiyaviy vakolat muddati tugashi bilan lavozimini topshirdi; B shaxs sog‘lig‘i holatiga ko‘ra iste’foga chiqdi; C shaxs — Senat Raisi — Prezident vazifasini vaqtincha bajarib turdi. Qonunga ko‘ra ulardan qaysilari «eks-Prezident» deb yuritiladi?",
+    "payload": {
+     "options": [
+      "Faqat A",
+      "A va B",
+      "A, B va C",
+      "B va C"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-modda: eks-Prezident — «konstitutsiyaviy vakolat muddati tugab yoki sog‘lig‘i holatiga ko‘ra iste’foga chiqqan O‘zbekiston Respublikasi Prezidenti». Demak, A va B. C Prezident lavozimini egallamagan, faqat vazifani vaqtincha bajargan, shuning uchun eks-Prezident maqomini olmaydi. «Faqat A» javobi sog‘liq bo‘yicha iste’foni e’tiborsiz qoldiradi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 1-modda: «…konstitutsiyaviy vakolat muddati tugab yoki sogʻligʻi holatiga koʻra isteʼfoga chiqqan Oʻzbekiston Respublikasi Prezidentiga (bundan buyon matnda Oʻzbekiston Respublikasining eks-Prezidenti deb yuritiladi)…»"
+  },
+  {
+   "id": 707,
+   "action": "rewrite",
+   "reason": "Kontekst maydonida qonun matni berilgan, javob undan sezilardi; manba yo‘q. Vafotdan keyingi holat bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Eks-Prezident vafot etdi. Uning rafiqasi Malika va o‘g‘li Sardor eks-Prezident hayotligida oila a’zolari sifatida davlat muhofazasi ostida edi. Ushbu Qonunga ko‘ra ularning davlat muhofazasi bundan keyin qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Muhofaza eks-Prezident hayotligi davri bilan cheklangan",
+      "Ularga ham umrbod davlat muhofazasi saqlanib qoladi",
+      "Muhofaza eks-Prezident vafotidan keyin besh yil davom etadi",
+      "Muhofaza faqat Malikaga umrbod saqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasi eks-Prezidentining butun hayoti davrida uning oila a’zolariga ham davlat muhofazasi beriladi». Umrbod muhofaza qonunda faqat eks-Prezidentning o‘ziga belgilangan; oila a’zolari muhofazasining muddati eks-Prezidentning hayoti bilan bog‘langan. Vafotdan keyingi besh yillik muddat va faqat rafiqaga saqlanadigan muhofaza qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 3-modda: «Oʻzbekiston Respublikasi eks-Prezidentining butun hayoti davrida uning oila aʼzolariga ham davlat muhofazasi beriladi.»"
+  },
+  {
+   "id": 798,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, to‘g‘ri variant boshqalardan farqli uslubda edi. Variantlar uzunligi va shakli tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Eks-Prezident qanday harakatlari uchun jinoiy va boshqa xil javobgarlikka tortilishi mumkin emas?",
+    "payload": {
+     "options": [
+      "Senat a’zosi sifatida amalga oshirgan barcha harakatlari uchun",
+      "Vakolat davridagi faqat moliyaviy-xo‘jalik harakatlari uchun",
+      "Prezident vakolatlarini bajarish bilan bog‘liq harakatlar uchun",
+      "Prezident vakolati tugaganidan keyingi barcha harakatlari uchun"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-modda: «eks-Prezidenti O‘zbekiston Respublikasi Prezidenti vakolatlarini bajarish bilan bog‘liq harakatlar uchun jinoiy va boshqa xil javobgarlikka tortilishi mumkin emas». Himoya doirasi aynan vakolatlarni bajarish bilan bog‘liq harakatlar bilan belgilangan: Senat a’zosi sifatidagi faoliyat, faqat moliyaviy-xo‘jalik harakatlari yoki vakolat tugaganidan keyingi barcha harakatlar qonunda ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 2-modda: «Oʻzbekiston Respublikasining eks-Prezidenti Oʻzbekiston Respublikasi Prezidenti vakolatlarini bajarish bilan bogʻliq harakatlar uchun jinoiy va boshqa xil javobgarlikka tortilishi mumkin emas.»"
+  },
+  {
+   "id": 847,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q; homiylik varianti absurd edi. Shu sohadagi ishonarli chalg‘ituvchilar bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qonunda nazarda tutilgan xarajatlarni moliyalashtirish qaysi manba hisobidan amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Mahalliy budjetlar mablag‘lari hisobidan",
+      "Davlat budjeti mablag‘lari hisobidan",
+      "Budjetdan tashqari jamg‘armalar hisobidan",
+      "Prezident zaxira jamg‘armasi hisobidan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: «Ushbu Qonunda nazarda tutilgan xarajatlarni moliyalashtirish davlat budjeti mablag‘lari hisobidan amalga oshiriladi». Mahalliy budjetlar, budjetdan tashqari jamg‘armalar yoki zaxira jamg‘armasi manba sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 6-modda: «Ushbu Qonunda nazarda tutilgan xarajatlarni moliyalashtirish davlat budjeti mablagʻlari hisobidan amalga oshiriladi.»"
+  },
+  {
+   "id": 856,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, fikrlar uch moddaga tarqoq va boshqa savollar (94, 928) bilan takrorlanardi. Eks-Prezident immuniteti muddati bo‘yicha «nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) O‘zbekiston Respublikasining eks-Prezidenti ham ___ daxlsizlik va immunitetga ega bo‘ladi.",
+    "payload": {
+     "options": [
+      "Senat a’zosi bo‘lib turgan davrda",
+      "butun hayoti mobaynida",
+      "vakolati tugaganidan keyin o‘n yil davomida",
+      "vakolati tugaganidan keyin besh yil davomida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: «O‘zbekiston Respublikasining eks-Prezidenti ham butun hayoti mobaynida daxlsizlik va immunitetga ega bo‘ladi». Immunitet Senat a’zoligi davri yoki besh/o‘n yillik muddat bilan cheklanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 2-modda: «Oʻzbekiston Respublikasining eks-Prezidenti ham butun hayoti mobaynida daxlsizlik va immunitetga ega boʻladi.»"
+  },
+  {
+   "id": 928,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, «A) B)» harflari, 4 fikr. 5 fikrli qilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilari amaldagi Prezidentning transport ta’minotiga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Maxsus maqsaddagi avtotransport",
+      "2) Yo‘lovchi tashish uchun mo‘ljallangan maxsus temir yo‘l tarkibi",
+      "3) Mamlakat ichkarisidagi va chet ellarga qilinadigan safarlar uchun maxsus jihozlangan samolyot",
+      "4) Safarlar uchun maxsus jihozlangan vertolyot",
+      "5) Prezident oila a’zolarining maxsus jihozlangan samolyotdan mustaqil foydalanish huquqi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: «Prezidentiga maxsus maqsaddagi avtotransport, shuningdek mamlakat ichkarisidagi va chet ellarga qilinadigan safarlar uchun maxsus jihozlangan samolyot va vertolyot beriladi» — 1, 3, 4 to‘g‘ri. 2-fikr xato: temir yo‘l tarkibi qonunda ko‘rsatilmagan. 5-fikr xato: oila a’zolariga faqat xizmat avtotransportidan foydalanish huquqi beriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «Oʻzbekiston Respublikasi Prezidentiga maxsus maqsaddagi avtotransport, shuningdek mamlakat ichkarisidagi va chet ellarga qilinadigan safarlar uchun maxsus jihozlangan samolyot va vertolyot beriladi.»"
+  },
+  {
+   "id": 933,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; samolyot/vertolyot fakti 928 bilan takrorlanardi. Amaldagi Prezident qarorgohlari faktiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Amaldagi O‘zbekiston Respublikasi Prezidentiga qarorgohlar qayerda beriladi?",
+    "payload": {
+     "options": [
+      "Faqat Toshkent viloyatining Qaynarsoy hududida",
+      "Toshkent shahrida va Toshkent viloyatida",
+      "Toshkent shahrida va Samarqand viloyatida",
+      "Har bir viloyatning ma’muriy markazida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «O‘zbekiston Respublikasi Prezidentiga Toshkent shahrida va Toshkent viloyatida qarorgohlar beriladi». Qarorgoh faqat poytaxt bilan cheklanmagan; Samarqand viloyati va viloyat markazlari qonunda tilga olinmagan. Qaynarsoydagi qarorgoh esa eks-Prezidentga mulk qilib beriladi, amaldagi Prezidentga yagona qarorgoh sifatida emas.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «Oʻzbekiston Respublikasi Prezidentiga Toshkent shahrida va Toshkent viloyatida qarorgohlar beriladi.»"
+  },
+  {
+   "id": 953,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, fikrlar 3 va 5-moddalarga tarqoq, muhofaza fakti boshqa savollar bilan takrorlanardi. Eks-Prezident oila a’zolarining transport huquqi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Eks-Prezidentning rafiqasi Nodira u bilan birga yashaydi. O‘g‘li Jasur boshqa uyda alohida yashaydi va safarlarda unga hamrohlik qilmaydi. Qizi Dilnoza ham alohida yashaydi, lekin Xiva shahriga safarda otasiga hamrohlik qilmoqda. Safar davomida oila a’zolaridan kimlar xizmat transportidan foydalanish huquqiga ega?",
+    "payload": {
+     "options": [
+      "Faqat Nodira",
+      "Nodira va Dilnoza",
+      "Nodira, Dilnoza va Jasur",
+      "Dilnoza va Jasur"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «eks-Prezidentining u bilan birga yashayotgan yoki unga hamrohlik qilayotgan oila a’zolari ham xizmat transportidan foydalanish huquqiga ega». Nodira birga yashaydi, Dilnoza hamrohlik qilmoqda — ikkalasi huquqqa ega. Jasur na birga yashaydi, na hamrohlik qiladi, shuning uchun bu huquqqa ega emas.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «Oʻzbekiston Respublikasi eks-Prezidentining u bilan birga yashayotgan yoki unga hamrohlik qilayotgan oila aʼzolari ham xizmat transportidan foydalanish huquqiga ega.»"
+  },
+  {
+   "id": 1097,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, oddiy savolda chalg‘ituvchilar zaif («Senat majlislariga borish yo‘lida»). Kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Eks-Prezident Samarqand viloyatidagi sanatoriyda uch hafta davolanmoqda. Uning doimiy turar joyi Toshkent viloyatida. Sanatoriyda bo‘lgan davrda unga davlat muhofazasi beriladimi?",
+    "payload": {
+     "options": [
+      "Yo‘q, muhofaza faqat doimiy turar joyida beriladi",
+      "Ha, muhofaza vaqtincha turgan joylarida ham beriladi",
+      "Yo‘q, muhofaza faqat Toshkent viloyati hududida beriladi",
+      "Ha, lekin faqat vakolati tugaganidan keyin besh yil ichida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasining eks-Prezidentiga doimiy yoki vaqtincha turgan joylarida umrbod davlat muhofazasi beriladi». Sanatoriy — vaqtincha turgan joy, shuning uchun muhofaza beriladi. Muhofaza doimiy turar joy yoki Toshkent viloyati bilan cheklanmagan va besh yillik muddat bilan emas, umrbod beriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 3-modda: «Oʻzbekiston Respublikasining eks-Prezidentiga doimiy yoki vaqtincha turgan joylarida umrbod davlat muhofazasi beriladi.»"
+  },
+  {
+   "id": 1213,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba yo‘q; 5 ta chap qatorga 4 ta o‘ng qator to‘g‘ri kelardi (takroriy moslik), Senat a’zoligi normasi 2023-yilgi Konstitutsiya bilan bahsli. Bir ma’noli 4×4 moslashtirishga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4 va 5-moddalari) Shaxsni qonunda unga beriladigan kafolat bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Amaldagi Prezidentning oila a’zolari",
+      "Eks-Prezidentning bevasi",
+      "Eks-Prezident",
+      "Eks-Prezident va uning oila a’zolari"
+     ],
+     "right": [
+      "boquvchisini yo‘qotganlik pensiyasi olish huquqi",
+      "davlat hisobidan ikkita haydovchisi bo‘lgan avtomobil",
+      "xizmat avtotransportidan foydalanish huquqi",
+      "tibbiy xizmat bo‘yicha imtiyozlarning umrbod saqlanishi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    "explanation": "4-modda: «Eks-Prezidentning bevasi, hayot kechirishning boshqa manbalari borligidan qat’i nazar, boquvchisini yo‘qotganlik pensiyasi olishga haqli». 5-modda: «Prezidentining oila a’zolariga ham xizmat avtotransportidan foydalanish huquqi beriladi»; eks-Prezidentga «davlat hisobidan ikkita haydovchisi bo‘lgan avtomobil birkitib qo‘yiladi»; eks-Prezident va uning oila a’zolarining tibbiy xizmat hamda sanatoriy-kurort imtiyozlari «umrbod saqlanib qoladi». Avtomobil faqat eks-Prezidentning o‘ziga birkitiladi, shuning uchun u «eks-Prezident va oila a’zolari» qatoriga mos emas.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 4 va 5-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 4-modda: «Eks-Prezidentning bevasi … boquvchisini yoʻqotganlik pensiyasi olishga haqli»; 5-modda: «…oila aʼzolariga ham xizmat avtotransportidan foydalanish huquqi beriladi… ikkita haydovchisi boʻlgan avtomobil birkitib qoʻyiladi… imtiyozlar va afzalliklar ularda umrbod saqlanib qoladi»."
+  },
+  {
+   "id": 1439,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; eks-Prezidentning umrbod Senat a’zoligi (4-modda) 2024-yilgi Senat qonuni 2-moddasi va 2023-yilgi Konstitutsiyadagi Senat tarkibi bilan ziddiyatli — bahsli fakt. 5-modda (bepul tibbiy xizmat) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Prezidentning rafiqasi u bilan birga yashaydi. Prezidentning onasi Samarqand shahrida alohida yashaydi, o‘g‘li esa xorijda o‘qib, alohida yashaydi. Qonunga ko‘ra kimlarga bepul tibbiy xizmat ko‘rsatiladi va sanatoriy-kurortda davolanish ta’minlanadi?",
+    "payload": {
+     "options": [
+      "Faqat Prezidentning o‘ziga",
+      "Prezident va uning rafiqasiga",
+      "Prezident, rafiqasi va onasiga",
+      "Prezident, rafiqasi, onasi va o‘g‘liga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «Prezidentiga va u bilan birga yashayotgan oila a’zolariga bepul tibbiy xizmat ko‘rsatiladi hamda sanatoriy-kurortda davolanish ta’min etiladi». Rafiqa birga yashaydi — huquqqa ega. Onasi va o‘g‘li alohida yashagani sababli bu normaning amal doirasiga kirmaydi; huquq faqat Prezidentning o‘zi bilan ham cheklanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «Oʻzbekiston Respublikasi Prezidentiga va u bilan birga yashayotgan oila aʼzolariga bepul tibbiy xizmat koʻrsatiladi hamda sanatoriy-kurortda davolanish taʼmin etiladi.»"
+  },
+  {
+   "id": 1527,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba yo‘q; 6×6 jadvalda 4 va 5-moddalar mazmuni aralashgan edi. 5×5 aniq jadvalga keltirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1, 1¹, 2, 3 va 6-moddalari) Qonun moddasini u tartibga soladigan masala bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "1-modda",
+      "1¹-modda",
+      "2-modda",
+      "3-modda",
+      "6-modda"
+     ],
+     "right": [
+      "Prezidentning davlat muhofazasi",
+      "Xarajatlarni moliyalashtirish",
+      "Qonunning maqsadi va eks-Prezident tushunchasi",
+      "Prezidentning daxlsizligi va immuniteti",
+      "Prezidentning rasmiy ramzlari"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      4,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "Moddalar nomlari: 1-modda «Ushbu Qonunning maqsadi» (eks-Prezident tushunchasi shu yerda beriladi), 1¹-modda «Prezidentining rasmiy ramzlari», 2-modda «Prezidentining daxlsizligi», 3-modda «Prezidentining muhofazasi», 6-modda «Xarajatlarni moliyalashtirish». Moddiy-ijtimoiy ta’minot (4-modda) hamda uy-joy, aloqa, transport va tibbiy ta’minot (5-modda) bu jadvalga kiritilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 1, 1¹, 2, 3 va 6-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) Moddalar sarlavhalari: «1-modda. Ushbu Qonunning maqsadi», «1¹-modda. … Prezidentining rasmiy ramzlari», «2-modda. … Prezidentining daxlsizligi», «3-modda. … Prezidentining muhofazasi», «6-modda. Xarajatlarni moliyalashtirish»."
+  },
+  {
+   "id": 1571,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; qarorgoh mulk qilib berilishi fakti 476 bilan bir jumlada takrorlanardi. 3-moddaning birinchi qismiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunga ko‘ra amaldagi Prezident bilan bir qatorda yana kimga davlat muhofazasi beriladi?",
+    "payload": {
+     "options": [
+      "Prezident Administratsiyasi rahbariga",
+      "Prezidentning oila a’zolariga",
+      "Prezidentning davlat maslahatchilariga",
+      "Oliy Majlis palatalari rahbarlariga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasi Prezidenti va uning oila a’zolariga davlat muhofazasi beriladi». Qonun bundan tashqari faqat eks-Prezident va uning oila a’zolarini nazarda tutadi; Prezident Administratsiyasi rahbari, davlat maslahatchilari yoki palatalar rahbarlari bu Qonunda muhofaza oluvchi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 3-modda: «Oʻzbekiston Respublikasi Prezidenti va uning oila azolariga davlat muhofazasi beriladi.»"
+  },
+  {
+   "id": 1574,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q; «Prezident devoni» chalg‘ituvchisi o‘rniga nomi yaqin «Davlat xavfsizlik xizmati» qo‘yildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Prezident va eks-Prezidentning davlat muhofazasi hamda xavfsizligini ta’minlash qaysi organ zimmasiga yuklanadi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Milliy gvardiyasi qo‘mondonligi",
+      "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati",
+      "O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati",
+      "O‘zbekiston Respublikasi Ichki ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: davlat muhofazasi va xavfsizligini ta’minlash «O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati zimmasiga yuklanadi» (2021-yil 21-apreldagi tahrir). Davlat xavfsizlik xizmati — boshqa organ; Milliy gvardiya va Ichki ishlar vazirligi bu vazifani bajaruvchi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 3-modda (OʻRQ-683 tahriri): «…davlat muhofazasi va xavfsizligini taʼminlash … Oʻzbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati zimmasiga yuklanadi.»"
+  },
+  {
+   "id": 1600,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q; «Senat a’zosi sifatida limit» chalg‘ituvchisi qonunga aloqasiz edi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) O‘zbekiston Respublikasining eks-Prezidenti maxsus, hukumat aloqalari hamda davlat organlari ixtiyoridagi boshqa aloqa turlaridan ___ foydalanish huquqiga ega.",
+    "payload": {
+     "options": [
+      "chet ellarda ham cheklanmagan tarzda bepul",
+      "O‘zbekiston Respublikasi hududida haq evaziga",
+      "O‘zbekiston Respublikasi hududida bepul",
+      "faqat Toshkent shahrida bepul"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: eks-Prezident bu aloqa turlaridan «O‘zbekiston Respublikasi hududida bepul foydalanish huquqiga ega». Imtiyoz hudud bilan cheklangan (chet el emas), bepul (haq evaziga emas) va Toshkent shahri bilan cheklanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «…eks-Prezidenti maxsus, hukumat aloqalari hamda davlat organlari ixtiyoridagi boshqa aloqa turlaridan Oʻzbekiston Respublikasi hududida bepul foydalanish huquqiga ega.»"
+  },
+  {
+   "id": 1758,
+   "action": "rewrite",
+   "reason": "Kontekstda qonun matni berilgan, javob undan sezilardi; manba yo‘q. Sana va keyingi o‘zgarish bilan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Prezidentning konstitutsiyaviy vakolatlarini ijro etish 2026-yil 1-avgustda tugallandi. O‘sha kuni u va uning oila a’zolari tibbiy xizmat va sanatoriy-kurortda davolanish bo‘yicha muayyan imtiyozlarga ega edi. 2028-yilda amaldagi Prezident uchun bunday imtiyozlar hajmi qisqartirildi. Eks-Prezident va oila a’zolarining imtiyozlari qanday hajmda bo‘ladi?",
+    "payload": {
+     "options": [
+      "2028-yildagi qisqartirilgan hajmda",
+      "2026-yil 1-avgustdagi hajmda, umrbod",
+      "2026-yil 1-avgustdagi hajmda, besh yil davomida",
+      "Faqat eks-Prezidentning o‘ziga, oila a’zolarisiz"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «Prezidentining konstitutsiyaviy vakolatlarini ijro etish tugallangan kunda … eks-Prezidenti va uning oila a’zolari tibbiy xizmat hamda sanatoriy-kurortda davolanish bo‘yicha ega bo‘lgan imtiyozlar va afzalliklar ularda umrbod saqlanib qoladi». Shuning uchun 1-avgust holatidagi hajm umrbod saqlanadi; keyingi qisqartirish ularga ta’sir qilmaydi, muddat besh yil bilan cheklanmagan va imtiyoz oila a’zolariga ham tegishli.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 5-modda: «…konstitutsiyaviy vakolatlarini ijro etish tugallangan kunda … eks-Prezidenti va uning oila aʼzolari tibbiy xizmat hamda sanatoriy-kurortda davolanish boʻyicha ega boʻlgan imtiyozlar va afzalliklar ularda umrbod saqlanib qoladi.»"
+  },
+  {
+   "id": 1813,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; muhofaza (1574) va moliyalashtirish (847) faktlari takrorlanardi. 1 va 1¹-moddalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1 va 1¹-moddalari) Qonunning maqsadi va Prezidentning rasmiy ramzlari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonunning maqsadi Prezident o‘z vakolatlarini Konstitutsiyaga muvofiq samarali amalga oshirishi uchun zarur sharoitlar yaratish sohasidagi munosabatlarni tartibga solishdan iborat.",
+      "2) Prezident belgisi va shtandarti tavsifini Oliy Majlis Senati tasdiqlaydi.",
+      "3) Qonun eks-Prezidentga zarur sharoitlar va kafolatlar yaratib berishni ham maqsad qilib qo‘yadi.",
+      "4) Prezident belgisi va shtandartidan rasmiy foydalanish tartibini Prezidentning o‘zi belgilaydi.",
+      "5) Qonun Prezident saylovini o‘tkazish tartibini belgilashni maqsad qiladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-modda: Qonunning maqsadi Prezident vakolatlarini samarali amalga oshirishi uchun sharoit yaratish sohasidagi munosabatlarni tartibga solish, «shuningdek … eks-Prezidenti … zarur sharoitlar va kafolatlar yaratib berishdan iborat». 1¹-modda: belgi va shtandart «tavsifi, ulardan rasmiy foydalanish tartibi O‘zbekiston Respublikasi Prezidenti tomonidan belgilanadi» — 1, 3, 4 to‘g‘ri. 2-fikr xato: tavsifni Senat emas, Prezident belgilaydi. 5-fikr xato: Prezident saylovi bu Qonunning tartibga solish predmetiga kirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 1 va 1¹-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 1-modda: «Ushbu Qonunning maqsadi … zarur sharoitlar yaratish sohasidagi munosabatlarni tartibga solishdan, shuningdek … eks-Prezidentiga … zarur sharoitlar va kafolatlar yaratib berishdan iborat»; 1¹-modda: «…tavsifi, ulardan rasmiy foydalanish tartibi Oʻzbekiston Respublikasi Prezidenti tomonidan belgilanadi»."
+  },
+  {
+   "id": 1872,
+   "action": "rewrite",
+   "reason": "source_note bo‘sh, manba yo‘q; haydovchilar va ramzlar faktlari boshqa savollar bilan takrorlanardi. 4-moddaning to‘rt ko‘rsatkichiga keltirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Kafolatni Qonunda belgilangan miqdor yoki muddat bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Prezidentning yillik haq to‘lanadigan ta’tili",
+      "Eks-Prezidentning oylik pul ta’minoti miqdori",
+      "Eks-Prezident hayoti va sog‘lig‘ining majburiy davlat sug‘urtasi summasi",
+      "Eks-Prezidentning oylik pul ta’minoti olish muddati"
+     ],
+     "right": [
+      "umrbod",
+      "amaldagi Prezident yillik mansab maoshiga teng summa",
+      "o‘ttiz olti ish kuni",
+      "amaldagi Prezident oylik mansab maoshining 70 foizi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    "explanation": "4-modda: Prezidentga «muddati o‘ttiz olti ish kunidan iborat yillik haq to‘lanadigan ta’til beriladi»; eks-Prezident «amaldagi … Prezidenti oylik mansab maoshining 70 foizi miqdorida umrbod oylik pul taminoti olish huquqiga ega»; uning hayoti va sog‘lig‘i «yillik mansab maoshiga teng summada» sug‘urta qilinadi. Oylik ta’minot oylik maoshdan, sug‘urta yillik maoshdan hisoblanadi — ularni chalkashtirmang.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-32913 (26.10.2021 tahriri) 4-modda: «…muddati oʻttiz olti ish kunidan iborat yillik haq toʻlanadigan taʼtil beriladi… oylik mansab maoshining 70 foizi miqdorida umrbod oylik pul taminoti… yillik mansab maoshiga teng summada majburiy davlat sugʻurtasidan oʻtkaziladi.»"
+  }
+ ]
+}

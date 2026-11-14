@@ -1,0 +1,188 @@
+{
+  "domain": "d1",
+  "variant": 7,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Qonunchilik palatasidagi bo‘shab qolgan o‘rinlarni to‘ldirish haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) bir mandatli okrugdan saylangan deputat vakolati muddatidan oldin tugasa, shu okrugda yangi saylov o‘tkaziladi",
+        "2) QP vakolat muddati tugashiga olti oydan kam qolganda o‘rin bo‘shasa, yangi saylov o‘tkazilmasligi mumkin",
+        "3) partiya ro‘yxati bo‘yicha o‘rin bo‘shasa, MSK o‘n kun ichida navbatdagi nomzodga xabarnoma yuboradi",
+        "4) partiya ro‘yxati bo‘yicha bo‘shagan o‘rin shu partiya ro‘yxatidagi mandat olmagan nomzodlar hisobidan to‘ldiriladi"
+      ],
+      "options": ["1, 2, 4", "1, 3", "2, 3, 4", "1, 4"],
+      "answer": {"index": 0},
+      "explanation": "Saylov kodeksining 74-moddasiga ko‘ra bir mandatli okrugda yangi saylov o‘tkaziladi, vakolat tugashiga olti oydan kam qolganda esa u o‘tkazilmasligi mumkin. 74²-moddaga ko‘ra ro‘yxat bo‘yicha bo‘shagan o‘rin shu partiyaning mandat olmagan nomzodlari hisobidan to‘ldiriladi, MSK xabarnomani o‘n emas, besh kun ichida yuboradi.",
+      "source": "Saylov kodeksi, 74, 74²-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Bo‘shab qolgan deputatlik o‘rinlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaviy sudning yakuniy va protsessual hujjatlarini ularning shakli bilan moslashtiring: I — qaror; II — xulosa; III — ajrim.",
+      "statements": [
+        "1) Konstitutsiya normasiga rasmiy sharh berish to‘g‘risidagi ish bo‘yicha yakuniy to‘xtam",
+        "2) referendumga chiqarilayotgan masalaning Konstitutsiyaga muvofiqligi to‘g‘risidagi to‘xtam",
+        "3) murojaatni ko‘rib chiqish uchun qabul qilish to‘g‘risidagi to‘xtam",
+        "4) Qoraqalpog‘iston Respublikasi qonunining O‘zbekiston qonuniga muvofiqligi to‘g‘risidagi to‘xtam",
+        "5) Prezident farmonining Konstitutsiyaga muvofiqligi to‘g‘risidagi yakuniy to‘xtam"
+      ],
+      "options": [
+        "I – 1, 5; II – 2, 4; III – 3",
+        "I – 1, 2; II – 4, 5; III – 3",
+        "I – 5; II – 1, 2, 4; III – 3",
+        "I – 1, 5; II – 4; III – 2, 3"
+      ],
+      "answer": {"index": 0},
+      "explanation": "Qonunning 67-moddasiga ko‘ra normativ-huquqiy hujjatning Konstitutsiyaga muvofiqligi va normalarga sharh berish bo‘yicha yakuniy to‘xtam — qaror, boshqa masalalar bo‘yicha — xulosa, protsessual masalalar bo‘yicha — ajrim. Referendum masalalari (83¹-m.) va Qoraqalpog‘iston qonunlari (84-m.) bo‘yicha xulosa beriladi, murojaatni qabul qilish esa ajrim bilan rasmiylashtiriladi (33-m.).",
+      "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 33, 67, 83¹, 84, 85-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 36,
+      "topic": "Konstitutsiyaviy sud hujjatlari turlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 10 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: X — 5 800 000; Y — 660 000; Z — 620 000; qolgan partiyalarning har biri 500 000 dan kam. 75 ta mandat qanday taqsimlanadi?",
+      "options": [
+        "X — 75",
+        "X — 67, Y — 8",
+        "X — 68, Y — 7",
+        "X — 66, Y — 7, Z — 2"
+      ],
+      "answer": {"index": 1},
+      "explanation": "7 foizli to‘siqdan faqat X (58%) o‘tgan, shuning uchun mandatlar eng ko‘p ovoz olgan ikkinchi partiya Y ga ham beriladi (SK 96¹-m. uchinchi qismi); Z (6,2%) mandat olmaydi. Koeffitsiyent: 6 460 000 : 75 ≈ 86 133,33; X — 67,3375, Y — 7,6625; butun qismlar 67 + 7 = 74, qolgan 1 mandat qoldig‘i katta Y ga beriladi: X 67, Y 8.",
+      "source": "Saylov kodeksi, 96¹-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Mandatlarni taqsimlash"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Bir xil maqomdagi ikki vazirlik bir-biriga zid normativ-huquqiy hujjat qabul qildi: «Alfa» vazirligi — 2024-yilda, «Beta» vazirligi — 2025-yilda. «Alfa» ushbu sohani huquqiy tartibga solishga maxsus vakolatli organ. Qaysi hujjat qo‘llaniladi?",
+      "options": [
+        "«Beta» hujjati, chunki u keyinroq qabul qilingan",
+        "«Alfa» hujjati, chunki u maxsus vakolatli organniki",
+        "ikkalasi ham qo‘llanilmaydi, nizoni sud hal qiladi",
+        "Adliya vazirligi tanlagan hujjat qo‘llaniladi"
+      ],
+      "answer": {"index": 1},
+      "explanation": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunning 18-moddasiga ko‘ra teng kuchli hujjatlar ziddiyatida odatda keyinroq qabul qilingani amal qiladi, biroq bir xil maqomdagi vazirliklardan qaysi biri sohani tartibga solishga maxsus vakolatli bo‘lsa, uning hujjati yuqoriroq yuridik kuchga ega. Shu istisno tufayli «keyinroq qabul qilingan» qoidasi bu yerda qo‘llanilmaydi.",
+      "source": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun, 18-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 19,
+      "topic": "Normativ-huquqiy hujjatlar nisbati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaning 109-moddasiga ko‘ra Prezident vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) urush holati e’lon qilsa, qarorini uch kun ichida Oliy Majlis palatalari tasdig‘iga kiritadi",
+        "2) viloyatlar hokimlarini va Toshkent shahar hokimini tayinlaydi hamda lavozimidan ozod etadi",
+        "3) sudlar tomonidan hukm qilingan shaxslarni afv etadi",
+        "4) amnistiya to‘g‘risidagi hujjatni o‘zi qabul qiladi",
+        "5) o‘z vakolatlarini bajarishni Bosh vazirga topshirishi mumkin"
+      ],
+      "options": ["1, 3, 5", "2, 4, 5", "1, 2, 3", "1, 2, 4"],
+      "answer": {"index": 2},
+      "explanation": "109-moddaning 15, 18 va 23-bandlariga ko‘ra Prezident hokimlarni tayinlaydi, urush holati haqidagi qarorini 3 kun ichida palatalar tasdig‘iga kiritadi va hukm qilinganlarni afv etadi. Amnistiya hujjatini u faqat taqdim etadi, qabul qilish esa Senatning vakolati (95-m. 7-band); vakolatlarni boshqa organ yoki shaxsga topshirish taqiqlanadi (109-m. oxirgi qismi).",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 95, 109-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Prezident vakolatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra qaysi biri Markaziy saylov komissiyasi faoliyatining asosiy prinsiplari qatoriga KIRMAYDI?",
+      "options": [
+        "mustaqillik",
+        "kollegiallik",
+        "partiyaviy vakillik",
+        "adolatlilik"
+      ],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaning 129-moddasiga ko‘ra MSK faoliyatining asosiy prinsiplari — mustaqillik, qonuniylik, kollegiallik, oshkoralik va adolatlilik. Partiyaviy vakillik prinsipi yo‘q; aksincha, MSK a’zosi siyosiy partiya a’zosi bo‘la olmaydi (SK 13-m.).",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 129-modda; Saylov kodeksi, 13-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Markaziy saylov komissiyasi prinsiplari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra Senat Raisi o‘rinbosarlaridan biri kim bo‘lishi shart?",
+      "options": [
+        "Toshkent shahridan saylangan senator",
+        "Prezident tayinlagan senatorlardan biri",
+        "senatorlar orasidagi eng keksa a’zo",
+        "Qoraqalpog‘iston Respublikasi vakili"
+      ],
+      "answer": {"index": 3},
+      "explanation": "Konstitutsiyaning 101-moddasiga (Senat to‘g‘risidagi qonunning 15-moddasiga) ko‘ra Senat Raisi o‘rinbosarlaridan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi. Toshkent shahri vakili, tayinlangan senator yoki yosh mezoni bo‘yicha qoida yo‘q.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 101-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Senat Raisi o‘rinbosarlari"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "«Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra quyidagilardan qaysilari Bosh vazirni Prezident tomonidan lavozimidan ozod etish asoslari hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Bosh vazirning iste’foga chiqish to‘g‘risidagi arizasi",
+        "QPdagi siyosiy partiyalar fraksiyalarining Prezidentga taqdim etgan tashabbusi",
+        "Senatning Bosh vazir faoliyatini qoniqarsiz deb topgan qarori",
+        "QP tomonidan Bosh vazirga ishonchsizlik votumi bildirilishi",
+        "Konstitutsiyaviy sudning Bosh vazir faoliyati haqidagi xulosasi",
+        "Bosh vazirning uch oydan ortiq ta’tilda bo‘lishi"
+      ],
+      "answer": {"indexes": [0, 1, 3]},
+      "explanation": "Konstitutsiyaviy qonunning 8-moddasiga ko‘ra Bosh vazir ariza, vakolatlarini bajara olmay qolishi, VM tarkibidagi bartaraf etib bo‘lmaydigan ixtiloflar, QPdagi fraksiyalar tashabbusi va ishonchsizlik votumi asosida ozod etiladi; bu hukumatning iste’fosiga olib keladi. Senat qarori, Konstitutsiyaviy sud xulosasi yoki ta’til muddati asos sifatida nazarda tutilmagan.",
+      "source": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonun (O‘RQ-982), 8-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 7,
+      "topic": "Bosh vazirni lavozimidan ozod etish"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 36,
+      "topic": "Konstitutsiyaviy sud qarorlari muddatlari",
+      "a": {
+        "stem": "Prezident imzolaguniga qadar konstitutsiyaviy qonunning Konstitutsiyaga muvofiqligi to‘g‘risidagi ishda Konstitutsiyaviy sud tegishli hujjatlar olingan kundan e’tiboran necha kundan kechiktirmay qaror qabul qiladi?",
+        "kind": "number",
+        "accepted": ["15", "o‘n besh", "o'n besh", "on besh"],
+        "show": "15 kun",
+        "explanation": "Konstitutsiyaviy sud to‘g‘risidagi qonunning 83-moddasiga ko‘ra bunday ishlar bo‘yicha qaror hujjatlar olingan kundan e’tiboran o‘n besh kundan kechiktirmay qabul qilinadi.",
+        "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 83-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Konstitutsiyaga muvofiq emas deb topilgan hujjatni qabul qilgan davlat organi uni sud qarori asosida necha oydan kechiktirmay Konstitutsiyaga muvofiqlashtirishi kerak?",
+        "kind": "number",
+        "accepted": ["1", "bir", "bir oy", "1 oy"],
+        "show": "1 oy",
+        "explanation": "Qonunning 73-moddasiga ko‘ra hujjatni qabul qilgan organ uni bir oydan kechiktirmay muvofiqlashtiradi; shu hujjat asosida qarorlar qabul qilgan organlar ham ularni bir oy ichida qayta ko‘rib chiqadi.",
+        "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 73-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 39,
+      "topic": "Tuman va shaharlarni tuzish tartibi",
+      "a": {
+        "stem": "Vazirlar Mahkamasi viloyat hokimining tuman yoki shaharni tuzish haqidagi iltimosnomasini kelib tushganidan keyin necha kun ichida ko‘rib chiqadi?",
+        "kind": "number",
+        "accepted": ["30", "o‘ttiz", "o'ttiz", "ottiz"],
+        "show": "30 kun",
+        "explanation": "«Ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonunning 18-moddasiga ko‘ra VM iltimosnomani o‘ttiz kun ichida ko‘rib chiqadi va uni ma’qullaydi yoki rad etadi.",
+        "source": "«O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonun, 18-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Iltimosnoma ma’qullangan taqdirda Vazirlar Mahkamasi taklif hamda Oliy Majlis palatalari qarorlari loyihalarini necha kun ichida tayyorlaydi?",
+        "kind": "number",
+        "accepted": ["10", "o‘n", "o'n", "on"],
+        "show": "10 kun",
+        "explanation": "18-moddaga ko‘ra VM taklif va palatalar qarorlari loyihalarini o‘n kun ichida tayyorlab, Oliy Majlisga kiritadi.",
+        "source": "«O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonun, 18-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

@@ -1,0 +1,453 @@
+{
+ "doc": 21,
+ "items": [
+  {
+   "key": "21-W01",
+   "verdict": "pass",
+   "reason": "Blind: emansipatsiya. 15-modda ikkinchi qismi qavs ichida «(emansipatsiya)» deydi; modda oxirida, javob stemda yo‘q, accepted yetarli."
+  },
+  {
+   "key": "21-W02",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (217-modda: «ushbu muassasa joylashgan yerdagi FHDYo organlarida»), lekin accepted juda tor: «tergov hibsxonasi joylashgan yerdagi FHDYo organida», «hibsxona joylashgan joydagi FHDYo», «...hududdagi...» kabi tabiiy javoblar grader (aniq moslik + 2 xato) bo‘yicha rad etilardi. Accepted kengaytirildi; show qisqartirildi.",
+   "fix": {
+    "answer": {
+     "show": "hibsxona joylashgan yerdagi FHDYo organida",
+     "accepted": [
+      "muassasa joylashgan yerdagi",
+      "hibsxona joylashgan yerdagi",
+      "tergov hibsxonasi joylashgan yerdagi",
+      "muassasa joylashgan joydagi",
+      "hibsxona joylashgan joydagi",
+      "tergov hibsxonasi joylashgan joydagi",
+      "hibsxona joylashgan hududdagi",
+      "muassasa joylashgan hududdagi",
+      "hibsxona joylashgan yerdagi fhdyo organida",
+      "muassasa joylashgan yerdagi fhdyo organida",
+      "tergov hibsxonasi joylashgan yerdagi fhdyo organida",
+      "hibsxona joylashgan joydagi fhdyo organida",
+      "muassasa joylashgan joydagi fhdyo organida",
+      "tergov hibsxonasi joylashgan joydagi fhdyo organida",
+      "hibsxona joylashgan hududdagi fhdyo organida",
+      "hibsxona joylashgan yerdagi fhdyo",
+      "hibsxona joylashgan joydagi fhdyo",
+      "tergov hibsxonasi joylashgan joydagi fhdyo",
+      "muassasa joylashgan joydagi fhdyo"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W03",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (35-modda: «o‘z kreditorini (kreditorlarini) xabardor qilishi shart»). Ammo eng tabiiy javob «o‘z kreditorini» va «kreditorlarini (kreditorini)» accepted bo‘yicha rad etilardi (lev 3). Qo‘shildi.",
+   "fix": {
+    "answer": {
+     "show": "o‘z kreditorini (kreditorlarini)",
+     "accepted": [
+      "kreditorlarini",
+      "o‘z kreditorlarini",
+      "o'z kreditorlarini",
+      "kreditorini",
+      "o‘z kreditorini",
+      "o'z kreditorini",
+      "kreditorini kreditorlarini",
+      "o‘z kreditorini kreditorlarini",
+      "o'z kreditorini kreditorlarini",
+      "kreditorlar",
+      "kreditor",
+      "kreditorlarni",
+      "kreditorlarga",
+      "kreditorlarini xabardor qilishi",
+      "kreditorini xabardor qilishi",
+      "kreditorlarini kreditorini",
+      "o‘z kreditorlarini kreditorini",
+      "o'z kreditorlarini kreditorini"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W04",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (37-modda: vasiysi bergan arizaga muvofiq). «vasiysi bergan arizaga», «vasiy arizasiga» kabi javoblar rad etilardi — accepted kengaytirildi. Noto‘g‘ri «homiysi» qabul qilinmasligi tekshirildi.",
+   "fix": {
+    "answer": {
+     "show": "uning vasiysining",
+     "accepted": [
+      "vasiysi",
+      "vasiy",
+      "uning vasiysi",
+      "vasiysining",
+      "vasiyning",
+      "vasiysining arizasiga",
+      "vasiyning arizasiga",
+      "vasiy arizasiga",
+      "vasiysi bergan arizaga",
+      "vasiysi bergan ariza",
+      "layoqatsiz shaxsning vasiysi",
+      "layoqatsiz er yoki xotinning vasiysi"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W05",
+   "verdict": "fail",
+   "reason": "Fakt to‘g‘ri (44-modda oxirgi qismi), lekin javob inkor fe’li: grader Levenshtein ≤2 tolerantligi tufayli aynan TESKARI javoblar «qanoatlantiradi» (lev 2 «qanoatlantirmaydi»dan) va «qanoatlantiriladi» (lev 2 «qanoatlantirilmaydi»dan) TO‘G‘RI deb baholanadi (portlangan grading-open.ts bilan tekshirildi). Accepted bilan tuzatib bo‘lmaydi — boshqa faktga yoki javobi inkor bo‘lmagan stemga qayta yozish kerak."
+  },
+  {
+   "key": "21-W06",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (47-modda: nikohdan ajratilganlik ro‘yxatga olingan kundan). «qayd etilgan kundan», «ajralish qayd etilgan kun», «...ro‘yxatga olingan kun» kabi javoblar rad etilardi — accepted kengaytirildi; «ariza berilgan kundan» qabul qilinmaydi.",
+   "fix": {
+    "answer": {
+     "show": "nikohdan ajratilganlik ro‘yxatga olingan kundan",
+     "accepted": [
+      "nikohdan ajratilganlik ro‘yxatga olingan kundan",
+      "nikohdan ajratilganlik ro'yxatga olingan kundan",
+      "ajralish ro‘yxatga olingan kundan",
+      "ajralish ro'yxatga olingan kundan",
+      "ajratilganlik ro‘yxatga olingan kundan",
+      "ajratilganlik ro'yxatga olingan kundan",
+      "ro‘yxatga olingan kundan",
+      "ro'yxatga olingan kundan",
+      "ajralish qayd etilgan kundan",
+      "nikohdan ajralish qayd etilgan kundan",
+      "ajralish ro‘yxatdan o‘tkazilgan kundan",
+      "ajralish ro'yxatdan o'tkazilgan kundan",
+      "qayd etilgan kundan",
+      "ajralish qayd etilgan kun",
+      "nikohdan ajralish ro‘yxatga olingan kundan",
+      "nikohdan ajralish ro'yxatga olingan kundan",
+      "nikohdan ajralish ro‘yxatga olingan kun",
+      "nikohdan ajralish ro'yxatga olingan kun",
+      "ajralish ro‘yxatga olingan kun",
+      "ajralish ro'yxatga olingan kun",
+      "ro‘yxatga olingan kun",
+      "ro'yxatga olingan kun",
+      "fhdyo organida ro‘yxatga olingan kundan",
+      "fhdyo organida ro'yxatga olingan kundan",
+      "fhdyo organida qayd etilgan kundan",
+      "nikohdan ajratilganlik qayd etilgan kundan"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W07",
+   "verdict": "pass",
+   "reason": "Blind: FHDYo organi (48-modda). Stemda organ nomi yo‘q, Lola yangi nikohga kirmagan sharti to‘g‘ri berilgan; accepted yetarli («FHDYo organlari» ham lev bilan o‘tadi)."
+  },
+  {
+   "key": "21-W08",
+   "verdict": "pass",
+   "reason": "Blind: OIV kasalligi (49-modda). Bir ma’noli, accepted yetarli; OITS kabi noaniq javob qabul qilinmaydi — to‘g‘ri."
+  },
+  {
+   "key": "21-W09",
+   "verdict": "fail",
+   "reason": "Fakt to‘g‘ri (58-modda: ota bir ona boshqa → yot aralashgan; o‘gay). Ammo jiddiy grader tuzog‘i: TESKARI javob «yot aralashmagan» / «yot aralashmagan qarindoshlik» accepted «yot aralashgan…» dan lev=2 bo‘lgani uchun TO‘G‘RI deb baholanadi (tekshirildi). «yot aralashgan» variantlari qolguncha accepted bilan tuzatib bo‘lmaydi. Taklif: stemni «Kodeksga ko‘ra yot aralashgan qarindoshlikda bunday aka-ukalar qanday ataladi?» shaklida qayta yozib, javobni «o‘gay» qilish (teskarisi «tug‘ishgan» uzoq), yoki boshqa fakt. Muallifning o‘gay bo‘yicha shubhasi o‘rinli: kodeksda ikkala atama ham bor."
+  },
+  {
+   "key": "21-W10",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (59-modda). Atamalar teskari tartibda yozilsa («quda-andachilik va qayin-bo‘yinchilik») rad etilardi — qo‘shildi. Stem moddani deyarli iqtibos qiladi, lekin javob (qavs ichidagi atama) stemda yo‘q.",
+   "fix": {
+    "answer": {
+     "show": "qayin-bo‘yinchilik va quda-andachilik",
+     "accepted": [
+      "qayin-bo‘yinchilik va quda-andachilik",
+      "qayin-bo'yinchilik va quda-andachilik",
+      "qayin-bo‘yinchilik",
+      "qayin-bo'yinchilik",
+      "quda-andachilik",
+      "qayin bo‘yinchilik",
+      "qayin bo'yinchilik",
+      "quda andachilik",
+      "qayin bo‘yinchilik va quda andachilik",
+      "qayin bo'yinchilik va quda andachilik",
+      "qayinbo‘yinchilik",
+      "qayinbo'yinchilik",
+      "quda-andachilik va qayin-bo‘yinchilik",
+      "quda-andachilik va qayin-bo'yinchilik",
+      "quda andachilik va qayin bo‘yinchilik",
+      "quda andachilik va qayin bo'yinchilik",
+      "qayin-bo‘yinchilik va quda-andachilik munosabatlari",
+      "qayin-bo'yinchilik va quda-andachilik munosabatlari"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W11",
+   "verdict": "pass",
+   "reason": "Blind: vasiylik va homiylik organi (69-modda, 13.08.2026 tahririda ham shunday). Bir ma’noli, accepted yetarli."
+  },
+  {
+   "key": "21-W12",
+   "verdict": "pass",
+   "reason": "Blind: mediatsiya (76-modda uchinchi qismi). Bir ma’noli, accepted yetarli."
+  },
+  {
+   "key": "21-W13",
+   "verdict": "pass",
+   "reason": "Blind: davlat ijrochisi (89-modda birinchi qismi). Bir ma’noli; «sud ijrochisi» kabi xato javob lev bo‘yicha o‘tmaydi."
+  },
+  {
+   "key": "21-W14",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (90-modda: «otasi yoki onasi tasarrufida»). «ota-onasining tasarrufida», «otasi yoki onasining tasarrufida» rad etilardi (qo‘shimcha so‘z) — qo‘shildi.",
+   "fix": {
+    "answer": {
+     "show": "otasi yoki onasining",
+     "accepted": [
+      "otasi yoki onasi",
+      "otasi yoki onasining",
+      "ota yoki ona",
+      "ota yoki onaning",
+      "ota-onasi",
+      "ota-ona",
+      "ota-onaning",
+      "ota-onasining",
+      "otasi yoki onasining tasarrufida",
+      "ota yoki onaning tasarrufida",
+      "ota-onasining tasarrufida",
+      "ota-onaning tasarrufida"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W15",
+   "verdict": "pass",
+   "reason": "Blind: 14 (92-modda). kind number; grader faqat accepted[0]=14 ni ishlatadi — to‘g‘ri."
+  },
+  {
+   "key": "21-W16",
+   "verdict": "pass",
+   "reason": "Blind: bola nomiga ochilgan bank hisobvarag‘ida (107-modda). Bir ma’noli, accepted yetarli («bank hisob varag‘ida» ham lev 1 bilan o‘tadi)."
+  },
+  {
+   "key": "21-W17",
+   "verdict": "pass",
+   "reason": "Blind: ajrim (112-modda). Bir ma’noli, accepted yetarli."
+  },
+  {
+   "key": "21-W18",
+   "verdict": "fail",
+   "reason": "117-modda matnida faqat «bolalikdan I guruh nogironligi bo‘lgan o‘rtadagi bolani parvarishlash» deyilgan; stemdagi «bola o‘n sakkiz yoshga to‘lganidan keyin ham» sharti matnda yozilmagan — u birinchi holatdagi yosh chegarasi bilan qarama-qarshi qo‘yishdan chiqariladigan talqin (mantiqan kuchli, lekin standartga ko‘ra matnda aniq yozilmagan fakt). Taklif: «18 yoshdan keyin ham» iborasini olib tashlab, «o‘rtadagi bolalikdan qaysi guruh nogironligi bo‘lgan bolani parvarishlayotgan yordamga muhtoj er (xotin) … aliment olish huquqiga ega?» deb qayta yozish. Javob I guruh to‘g‘ri, accepted yaxshi."
+  },
+  {
+   "key": "21-W19",
+   "verdict": "fail",
+   "reason": "Javob bir ma’noli emas: 121-modda «ta’minot olish uchun asos bo‘lgan shartlar tugagan taqdirda, shuningdek … yangi nikohga kirganda» tugaydi deydi; 147-modda ham «mehnatga layoqati tiklangan yoki … yordamga muhtoj bo‘lmay qolgan» holatni sanaydi. «Malikaning o‘ziga bog‘liq qaysi holat» degan savolga «mehnatga layoqati tiklanganda» / «muhtoj bo‘lmay qolganda» ham qonuniy to‘g‘ri javob, lekin rad etiladi. Stemda boshqa shartlarni istisno qilish kerak (masalan, «Malika hamon mehnatga layoqatsiz va muhtoj; qaysi xatti-harakati bilan…»)."
+  },
+  {
+   "key": "21-W20",
+   "verdict": "pass",
+   "reason": "Blind: 5 (126-modda ikkinchi qismi). Kazus to‘g‘ri (vasiy emas, 4 yil < 5), kind number."
+  },
+  {
+   "key": "21-W21",
+   "verdict": "pass",
+   "reason": "Blind: ijro varaqasi (131-modda). Bir ma’noli, accepted yetarli."
+  },
+  {
+   "key": "21-W22",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (136-modda: buyruq tartibida ish yuritish). «sud buyrug‘i», «buyruq» javoblari rad etilardi — qo‘shildi; «da’vo tartibida» qabul qilinmaydi.",
+   "fix": {
+    "answer": {
+     "show": "buyruq tartibida ish yuritish",
+     "accepted": [
+      "buyruq tartibida",
+      "buyruq tartibida ish yuritish",
+      "buyruq tartibidagi ish yuritish",
+      "buyruq tartibida ish yuritish tarzida",
+      "buyruq ish yuritish",
+      "buyruq tartibi",
+      "sud buyrug‘i tartibida",
+      "sud buyrug'i tartibida",
+      "buyruq",
+      "sud buyrug‘i",
+      "sud buyrug'i",
+      "sud buyrug‘i orqali",
+      "sud buyrug'i orqali",
+      "buyruq tartibidagi",
+      "buyruq ish yuritish tarzida"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W23",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (140-modda ikkinchi qismi). «o‘rtacha oylik ish haqi miqdori bo‘yicha» (modda iborasi) rad etilardi — qo‘shildi; «eng kam oylik ish haqi» qabul qilinmaydi.",
+   "fix": {
+    "answer": {
+     "show": "O‘zbekiston Respublikasidagi o‘rtacha oylik ish haqi",
+     "accepted": [
+      "o‘rtacha oylik ish haqi",
+      "o'rtacha oylik ish haqi",
+      "o‘zbekiston respublikasidagi o‘rtacha oylik ish haqi",
+      "o'zbekiston respublikasidagi o'rtacha oylik ish haqi",
+      "o‘zbekistondagi o‘rtacha oylik ish haqi",
+      "o'zbekistondagi o'rtacha oylik ish haqi",
+      "respublikadagi o‘rtacha oylik ish haqi",
+      "respublikadagi o'rtacha oylik ish haqi",
+      "o‘rtacha oylik ish haqi miqdori",
+      "o'rtacha oylik ish haqi miqdori",
+      "o‘rtacha oylik ish haqi bo‘yicha",
+      "o'rtacha oylik ish haqi bo'yicha",
+      "o‘rtacha ish haqi",
+      "o'rtacha ish haqi",
+      "o‘rtacha oylik ish haqi miqdori bo‘yicha",
+      "o'rtacha oylik ish haqi miqdori bo'yicha",
+      "o‘zbekiston respublikasidagi o‘rtacha oylik ish haqi miqdori",
+      "o'zbekiston respublikasidagi o'rtacha oylik ish haqi miqdori",
+      "o‘zbekiston respublikasidagi o‘rtacha oylik ish haqi miqdori bo‘yicha",
+      "o'zbekiston respublikasidagi o'rtacha oylik ish haqi miqdori bo'yicha",
+      "o‘zbekistondagi o‘rtacha oylik ish haqi miqdori",
+      "o'zbekistondagi o'rtacha oylik ish haqi miqdori",
+      "respublikadagi o‘rtacha oylik ish haqi miqdori",
+      "respublikadagi o'rtacha oylik ish haqi miqdori"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W24",
+   "verdict": "pass",
+   "reason": "Blind: 24 (149-modda, 11.09.2026 tahririda ham «yigirma to‘rt soat ichida»). kind number. Eslatma: accepted dagi «bir sutka» number grader uchun foydasiz (1 deb o‘qiladi), lekin zarar qilmaydi."
+  },
+  {
+   "key": "21-W25",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (159-modda to‘rtinchi qismi). Uzun javob: «sud hal qiluv qarori chiqarguncha», «hal qiluv qarori chiqarilguncha», «farzandlikka olish to‘g‘risidagi hal qiluv qarori chiqarilguniga qadar» kabi variantlar rad etilardi — qo‘shildi; «qonuniy kuchga kirgunga qadar» (xato) qabul qilinmasligi tekshirildi.",
+   "fix": {
+    "answer": {
+     "show": "sud farzandlikka olish to‘g‘risida hal qiluv qarori chiqargunga qadar",
+     "accepted": [
+      "sud hal qiluv qarori chiqarilguniga qadar",
+      "hal qiluv qarori chiqarilguniga qadar",
+      "sud hal qiluv qarori chiqarilgunga qadar",
+      "hal qiluv qarori chiqarilgunga qadar",
+      "sud qarori chiqarilguncha",
+      "sud qarori chiqqunga qadar",
+      "sud qaror chiqarguncha",
+      "sud qarori chiqarilgunga qadar",
+      "sud hal qiluv qarori chiqarguncha",
+      "sud hal qiluv qarori chiqargunga qadar",
+      "hal qiluv qarori chiqarilguncha",
+      "hal qiluv qarori chiqqunga qadar",
+      "sud qaror chiqargunga qadar",
+      "sud qaror chiqarguniga qadar",
+      "sud qarori chiqqunicha",
+      "farzandlikka olish to‘g‘risida hal qiluv qarori chiqarilgunga qadar",
+      "farzandlikka olish to'g'risida hal qiluv qarori chiqarilgunga qadar",
+      "farzandlikka olish to‘g‘risida hal qiluv qarori chiqarilguniga qadar",
+      "farzandlikka olish to'g'risida hal qiluv qarori chiqarilguniga qadar",
+      "farzandlikka olish to‘g‘risidagi hal qiluv qarori chiqarilguniga qadar",
+      "farzandlikka olish to'g'risidagi hal qiluv qarori chiqarilguniga qadar",
+      "sud farzandlikka olish to‘g‘risida qaror chiqargunga qadar",
+      "sud farzandlikka olish to'g'risida qaror chiqargunga qadar"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W26",
+   "verdict": "pass",
+   "reason": "Blind: bir yildan ortiq (160-modda). Bir ma’noli, accepted yetarli; 81-moddadagi olti oy haqidagi izoh to‘g‘ri."
+  },
+  {
+   "key": "21-W27",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (167-modda); izohdagi 164-modda (o‘n kun) to‘g‘ri. Uzun javob: «tug‘ilish daftariga o‘zgartirish kiritilgan kun», «tug‘ilish qayd etilgan daftarga…» kabi tabiiy variantlar rad etilardi — qo‘shildi; «qaror qonuniy kuchga kirgan kun» qabul qilinmaydi.",
+   "fix": {
+    "answer": {
+     "show": "tug‘ilishni qayd etish daftariga zarur o‘zgartirishlar kiritilgan kun",
+     "accepted": [
+      "tug‘ilishni qayd etish daftariga o‘zgartirish kiritilgan kun",
+      "tug'ilishni qayd etish daftariga o'zgartirish kiritilgan kun",
+      "tug‘ilishni qayd etish daftariga zarur o‘zgartirishlar kiritilgan kun",
+      "tug'ilishni qayd etish daftariga zarur o'zgartirishlar kiritilgan kun",
+      "daftarga o‘zgartirish kiritilgan kun",
+      "daftarga o'zgartirish kiritilgan kun",
+      "o‘zgartirish kiritilgan kun",
+      "o'zgartirish kiritilgan kun",
+      "o‘zgartirishlar kiritilgan kun",
+      "o'zgartirishlar kiritilgan kun",
+      "daftarga o‘zgartirishlar kiritilgan kun",
+      "daftarga o'zgartirishlar kiritilgan kun",
+      "tug‘ilish yozuviga o‘zgartirish kiritilgan kun",
+      "tug'ilish yozuviga o'zgartirish kiritilgan kun",
+      "tug‘ilish daftariga o‘zgartirish kiritilgan kun",
+      "tug'ilish daftariga o'zgartirish kiritilgan kun",
+      "tug‘ilish daftariga o‘zgartirishlar kiritilgan kun",
+      "tug'ilish daftariga o'zgartirishlar kiritilgan kun",
+      "tug‘ilganlik daftariga o‘zgartirish kiritilgan kun",
+      "tug'ilganlik daftariga o'zgartirish kiritilgan kun",
+      "tug‘ilish qayd etilgan daftarga o‘zgartirish kiritilgan kun",
+      "tug'ilish qayd etilgan daftarga o'zgartirish kiritilgan kun",
+      "tug‘ilish qayd etilgan daftarga zarur o‘zgartirishlar kiritilgan kun",
+      "tug'ilish qayd etilgan daftarga zarur o'zgartirishlar kiritilgan kun",
+      "tug‘ilish yozuviga o‘zgartirishlar kiritilgan kun",
+      "tug'ilish yozuviga o'zgartirishlar kiritilgan kun",
+      "dalolatnoma yozuviga o‘zgartirish kiritilgan kun",
+      "dalolatnoma yozuviga o'zgartirish kiritilgan kun",
+      "fhdyo daftariga o‘zgartirish kiritilgan kun",
+      "fhdyo daftariga o'zgartirish kiritilgan kun",
+      "daftarga zarur o‘zgartirishlar kiritilgan kun",
+      "daftarga zarur o'zgartirishlar kiritilgan kun"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W28",
+   "verdict": "fix",
+   "reason": "Fakt to‘g‘ri (174-modda, 11.09.2026 tahriri: voyaga yetganlarga — tuman, shahar hokimining qarori). «tuman (shahar) hokimining qarori», «hokimi qarori bilan» rad etilardi — qo‘shildi.",
+   "fix": {
+    "answer": {
+     "show": "tuman, shahar hokimi",
+     "accepted": [
+      "tuman, shahar hokimi",
+      "tuman hokimi",
+      "shahar hokimi",
+      "tuman yoki shahar hokimi",
+      "tuman (shahar) hokimi",
+      "hokim",
+      "tuman hokimining qarori bilan",
+      "shahar hokimining qarori bilan",
+      "hokimning qarori bilan",
+      "tuman, shahar hokimining qarori",
+      "tuman (shahar) hokimining qarori",
+      "tuman yoki shahar hokimining qarori",
+      "tuman hokimining qarori",
+      "shahar hokimining qarori",
+      "hokim qarori",
+      "hokimning qarori",
+      "tuman, shahar hokimining",
+      "hokimning",
+      "tuman shahar hokimi qarori",
+      "tuman hokimi qarori",
+      "shahar hokimi qarori",
+      "tuman yoki shahar hokimi qarori"
+     ]
+    }
+   }
+  },
+  {
+   "key": "21-W29",
+   "verdict": "pass",
+   "reason": "Blind: 75 (204-modda). kind number, bir ma’noli."
+  },
+  {
+   "key": "21-W30",
+   "verdict": "pass",
+   "reason": "Blind: 3 (223-modda beshinchi qismi). kind number; izohdagi 15-mart va 205-modda (bir oy) to‘g‘ri."
+  }
+ ]
+}

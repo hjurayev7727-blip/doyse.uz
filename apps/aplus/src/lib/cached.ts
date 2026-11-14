@@ -1,0 +1,41 @@
+import "server-only";
+import { unstable_cache } from "next/cache";
+import { createSupabaseAdmin } from "@/lib/supabase/server";
+
+/** Mavzular bo'yicha savollar soni — deyarli o'zgarmaydi; 10 daqiqa keshlanadi (har sahifada 3 600+ savolni sanamaslik uchun) */
+export const topicQuestionCounts = unstable_cache(
+  async (): Promise<{ topic_id: number; total: number }[]> => {
+    const { data } = await createSupabaseAdmin().rpc("topic_question_counts");
+    return ((data ?? []) as { topic_id: number; total: number }[]).map((r) => ({ topic_id: Number(r.topic_id), total: Number(r.total) }));
+  },
+  ["topic_question_counts"],
+  { revalidate: 600 },
+);
+
+/** Premium sahifasidagi ishonch bloki: haqiqiy raqamlar (1 soat keshlanadi) */
+export const platformStats = unstable_cache(
+  async (): Promise<{ users: number; answers: number; questions: number; variants: number }> => {
+    const admin = createSupabaseAdmin();
+    const head = { count: "exact" as const, head: true };
+    const [u, a, q, v] = await Promise.all([
+      admin.from("profiles").select("*", head),
+      admin.from("attempt_answers").select("*", { count: "estimated", head: true }),
+      admin.from("questions").select("*", head).eq("status", "published"),
+      admin.from("mock_variants").select("*", head),
+    ]);
+    return { users: u.count ?? 0, answers: a.count ?? 0, questions: q.count ?? 0, variants: v.count ?? 0 };
+  },
+  ["platform_stats"],
+  { revalidate: 3600 },
+);
+
+/** Haftalik reytingning umumiy qismi: user_id → o'rin/ball, 60 s keshlanadi (migratsiya 097). null — RPC hali yo'q, chaqiruvchi eski yo'lga o'tadi. */
+export const weekRanks = unstable_cache(
+  async (): Promise<Record<string, { rank: number; score: number }> | null> => {
+    const { data, error } = await createSupabaseAdmin().rpc("leaderboard_ranks", { p_period: "week" });
+    if (error) return null;
+    return Object.fromEntries(((data ?? []) as { user_id: string; rank: number; score: number }[]).map((r) => [r.user_id, { rank: r.rank, score: Number(r.score) }]));
+  },
+  ["leaderboard_ranks_week"],
+  { revalidate: 60 },
+);

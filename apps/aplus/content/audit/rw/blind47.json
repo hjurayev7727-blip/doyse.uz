@@ -1,0 +1,873 @@
+{
+ "items": [
+  {
+   "id": 1562,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 33, 36, 39 va 81-moddalari) Konstitutsiya moddasini unda mustahkamlangan huquq yoki kafolat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "33-modda",
+     "36-modda",
+     "39-modda",
+     "81-modda"
+    ],
+    "right": [
+     "Fuqarolarning kasaba uyushmalariga, siyosiy partiyalarga va boshqa jamoat birlashmalariga uyushish huquqi",
+     "Har kimning fikrlash, so‘z va e’tiqod erkinligi huquqi",
+     "Ommaviy axborot vositalarining erkinligi va ularning qonunga muvofiq ish olib borishi",
+     "Fuqarolarning jamiyat va davlat ishlarini boshqarishda bevosita va vakillari orqali ishtirok etish huquqi"
+    ]
+   }
+  },
+  {
+   "id": 1572,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunga ko‘ra jamoat birlashmalari deb e’tirof etiladigan tuzilmalarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) kasaba uyushmalari",
+     "2) diniy tashkilotlar",
+     "3) ijodiy uyushmalar",
+     "4) fuqarolarning o‘zini o‘zi boshqarish organlari",
+     "5) yurtdoshlar uyushmalari"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 5",
+     "1, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1588,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Jamoat birlashmalari ___ ta’sis etishga hamda amaldagi qonunchilikka muvofiq noshirlik faoliyati bilan shug‘ullanishga haqlidirlar.",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat unitar korxonalarini",
+     "ommaviy axborot vositalarini",
+     "chet el vakolatxonalarini",
+     "tijorat banklarini"
+    ]
+   }
+  },
+  {
+   "id": 1598,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) «Ilm ziyo» jamoat birlashmasi ustav vazifalarini bajarish uchun tuzgan nashriyotidan 2026-yilda 120 mln so‘m daromad oldi. Birlashma kengashi daromadning yarmini a’zolarga teng bo‘lib berishni, qolganini ustavda ko‘rsatilmagan xayriya tadbiriga yo‘naltirishni taklif qildi. Qonunga ko‘ra qaysi xulosa to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Daromad a’zolarga berilmaydi; xayriya maqsadida foydalanishga yo‘l qo‘yiladi",
+     "Daromad yig‘ilish qarori bilan bo‘linadi; xayriya Adliya organi roziligi bilan qilinadi",
+     "Daromad to‘liq budjetga o‘tkaziladi; xayriya maqsadida foydalanish taqiqlanadi",
+     "Daromad a’zolarga berilishi mumkin; xayriya faqat ustavda bo‘lsa mumkin"
+    ]
+   }
+  },
+  {
+   "id": 1747,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Jamoat birlashmalarining huquqlariga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Jamoat birlashmalari qonun oldida tengdirlar.",
+     "2) Jamoat birlashmalarining huquqlari Adliya vazirligining ro‘yxatga olish to‘g‘risidagi qarorida qayd etiladi.",
+     "3) Jamoat birlashmalari o‘z maqsadlari va faoliyati to‘g‘risidagi axborotni erkin tarqatadi.",
+     "4) Qonunchilikda ko‘zda tutilgan hollarda davlat hokimiyati va boshqaruv idoralarining qarorlarini tayyorlashda ishtirok etadi.",
+     "5) Davlat va jamoat idoralarida faqat ro‘yxatga olingan rahbarlari nomidan ish yuritadi."
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 2, 5",
+     "3, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1789,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda jamoat birlashmasi qanday tuzilma sifatida ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organi tashabbusi bilan tuzilgan va unga hisobdor jamoatchilik maslahat tuzilmasi",
+     "Mahalliy ahamiyatga molik masalalarni hal etuvchi aholining hududiy o‘zini o‘zi boshqarish tuzilmasi",
+     "Foyda olishni asosiy maqsad qilib qo‘ygan fuqarolarning tijorat tashkiloti sifatidagi tuzilma",
+     "Fuqarolarning xohish-irodalarini erkin bildirishlari natijasida vujudga kelgan ixtiyoriy tuzilma"
+    ]
+   }
+  },
+  {
+   "id": 1850,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) O‘zbekiston Respublikasida tuzilgan jamoat birlashmasi qaysi holatda xalqaro jamoat birlashmasi deb e’tirof etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ustavga ko‘ra rahbar idorasi xorijiy davlatning poytaxtida joylashgan bo‘lsa",
+     "xalqaro tashkilotlardan grant olib, ular hisobidan o‘z dasturlarini amalga oshirsa",
+     "faoliyati ustavga muvofiq respublika hududida va bitta yoki undan ko‘proq chet davlat hududida amal qilsa",
+     "ustavga muvofiq a’zolari orasida chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar bo‘lsa"
+    ]
+   }
+  },
+  {
+   "id": 1907,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Viloyat, nohiya, shahar, posyolka, qishloq hududida yoki ikki va undan ortiq nohiya, shahar, posyolka, qishloq hududida faoliyatini amalga oshiradigan jamoat birlashmalarining ustavlari ___ tomonidan ro‘yxatga olinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "tuman (shahar) hokimliklarining yuridik bo‘limlari",
+     "O‘zbekiston Respublikasi Adliya vazirligining markaziy apparati",
+     "viloyatlar, Toshkent shahar hokimliklarining adliya boshqarmalari",
+     "tegishli tuman (shahar) fuqarolik ishlari bo‘yicha sudlari"
+    ]
+   }
+  },
+  {
+   "id": 1919,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Quyidagi holatlardan qaysilarida jamoat birlashmasiga a’zolik Qonun talabiga ZID?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 17 yoshli Aziz respublika siyosiy partiyasiga a’zo bo‘lib kirdi.",
+     "2) Qozog‘iston fuqarosi Erlan ustavida chet el fuqarolari a’zoligi nazarda tutilgan ekologik jamoat birlashmasiga a’zo bo‘ldi.",
+     "3) «A» siyosiy partiyasi a’zosi Malika undan chiqmasdan «B» siyosiy partiyasiga ham a’zo bo‘ldi.",
+     "4) Fuqaroligi bo‘lmagan shaxs Oleg partiya ustavi asosida siyosiy partiyaga a’zo bo‘ldi.",
+     "5) 19 yoshli Dilshod bir vaqtda siyosiy partiya va ijodiy uyushmaga a’zo bo‘ldi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "3, 4, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2046,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) «Yangi avlod quruvchilari» kasaba uyushmasi butun respublika hududida faoliyat yuritadigan jumhuriyat jamoat birlashmasi sifatida ustavini ro‘yxatdan o‘tkazmoqchi. Uning 9 ta viloyatda yashovchi 430 nafar a’zosi bor. 2026-yil 1-oktabr holatiga ko‘ra kasaba uyushmasiga yana kamida necha nafar a’zo kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "570 nafar",
+     "19 570 nafar",
+     "2 570 nafar",
+     "70 nafar"
+    ]
+   }
+  },
+  {
+   "id": 2063,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) «Taraqqiyot» siyosiy partiyasi saylovoldi tadbirlari uchun chet el investitsiyalari ishtirokidagi «Global Trade» MChJdan 300 mln so‘m homiylik yordami oldi. Tekshiruvda mablag‘ to‘liq sarflangani va uni qaytarish imkoni yo‘qligi aniqlandi. Qonunga ko‘ra bu mablag‘ bo‘yicha qanday choralar ko‘riladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shu miqdordagi mablag‘ davlat daromadiga o‘tkazilishi lozim",
+     "Mablag‘ Markaziy saylov komissiyasi depozitiga kiritiladi",
+     "Mablag‘ teng ulushda saylov okruglariga taqsimlanadi",
+     "Mablag‘ partiyada qoladi, chunki u saylovga sarflangan"
+    ]
+   }
+  },
+  {
+   "id": 2087,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Jamoat birlashmasi turi yoki shaxslar toifasini Qonunda belgilangan xususiyati bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Siyosiy partiyalar",
+     "Ommaviy jamoat harakatlari",
+     "Kasaba uyushmalari",
+     "Harbiy xizmatchilar"
+    ],
+    "right": [
+     "Ro‘yxatga olingan a’zolari bo‘lmaydi",
+     "Xizmat faoliyatida siyosiy partiyalar qarorlari bilan bog‘liq bo‘lmaydi",
+     "Qonunchilik palatasida fraksiyalar tuzish huquqiga ega",
+     "A’zolarining ishlab chiqarish, ijtimoiy-iqtisodiy va madaniy sohadagi manfaatlarini himoya qiladi"
+    ]
+   }
+  },
+  {
+   "id": 2116,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Xorijiy davlatda tuzilgan «Green Planet» xalqaro jamoat birlashmasi Samarqand shahrida filial ochib, ustavini ro‘yxatdan o‘tkazmasdan ekologik aksiyalar o‘tkaza boshladi. Qonunga ko‘ra bu holat qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘l qo‘yilmaydi: ustav avval Adliya vazirligida ro‘yxatga olinishi shart",
+     "Samarqand viloyati hokimi ruxsat bersa, yo‘l qo‘yiladi",
+     "Qonuniy: xalqaro birlashmalar xabarnoma tartibida ishlay oladi",
+     "Bosh prokuratura ruxsatnomasi olingan bo‘lsa, yo‘l qo‘yiladi"
+    ]
+   }
+  },
+  {
+   "id": 2143,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Jamoat birlashmalari tuzilishi va faoliyatining Qonunda sanab o‘tilgan asoslarini aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ixtiyoriylik",
+     "2) markazlashtirilgan rahbarlik",
+     "3) teng huquqlilik",
+     "4) oshkoralik",
+     "5) davlat tomonidan moliyalashtirish"
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 5",
+     "3, 4, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2189,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20 va 22-moddalari) Organni jamoat birlashmalariga nisbatan Qonunda belgilangan vakolati bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Moliya idoralari",
+     "Prokuratura idoralari",
+     "Adliya vazirligi va uning joylardagi idoralari",
+     "Sud"
+    ],
+    "right": [
+     "Jamoat birlashmalarining qonunlarni bajarishini nazorat qiladi",
+     "Mablag‘ bilan ta’minlanish, daromad manbalari va soliq to‘lanishini nazorat qiladi",
+     "Faoliyat maqsadlariga taalluqli ustav qoidalariga rioya etilishini nazorat qiladi",
+     "Qonunda ko‘zda tutilgan asoslarda jamoat birlashmasini tugatadi"
+    ]
+   }
+  },
+  {
+   "id": 2368,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Jamoat birlashmalarining mulki va mablag‘lariga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Jamoat birlashmalari intellektual mulk obyektlariga egalik qilishi mumkin.",
+     "2) Jamoat birlashmalari aksiyalar va boshqa qimmatli qog‘ozlarga egalik qila olmaydi.",
+     "3) Siyosiy partiyalar o‘z budjetlarini ommaning e’tibori uchun har yili e’lon qiladilar.",
+     "4) Siyosiy partiyalarni moliyalashtirish Saylov kodeksiga muvofiq amalga oshiriladi.",
+     "5) Kirish va a’zolik badallari, agar ustavda ko‘zda tutilgan bo‘lsa, birlashma pul mablag‘larining manbai bo‘ladi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2384,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Jamoat birlashmasining ustavda belgilangan faoliyat hududini uning turi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Butun respublika hududi",
+     "Butun viloyat hududi yoki butun Toshkent shahri hududi",
+     "Butun nohiya (shahar) hududi",
+     "Posyolka, qishloq hududi"
+    ],
+    "right": [
+     "Nohiya (shahar) jamoat birlashmasi",
+     "Posyolka, qishloq jamoat birlashmasi",
+     "Jumhuriyat jamoat birlashmasi",
+     "Viloyat, Toshkent shahar jamoat birlashmasi"
+    ]
+   }
+  },
+  {
+   "id": 2447,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Jamoat birlashmalari ramz sifatida o‘z timsoliga, bayrog‘iga va ___ ega bo‘lishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "vimpeliga",
+     "shtandartiga",
+     "madhiyasiga",
+     "gerbiga"
+    ]
+   }
+  },
+  {
+   "id": 2448,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Jamoat birlashmasi ustavida belgilangan maqsad va vazifalar doirasidan chetga chiqadigan xatti-harakatlar sodir etsa, uning rahbar idorasini kim yozma ravishda ogohlantirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ustavni ro‘yxatga olgan idora yoki prokuror",
+     "Moliya idoralari yoki davlat soliq xizmati",
+     "Hududdagi fuqarolar yig‘ini yoki uning raisi",
+     "Tegishli hokim yoki xalq deputatlari Kengashi"
+    ]
+   }
+  },
+  {
+   "id": 2500,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) «Kamalak» mahalliy jamoat birlashmasining umumiy yig‘ilishi birlashmani tugatish to‘g‘risida qaror qabul qildi. Birlashma hisobida 40 mln so‘m pul mablag‘i va jihozlar qoldi. Qonunga ko‘ra bu mol-mulk qanday tasarruf etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ustavda ko‘zda tutilgan maqsad yo‘lida sarflanadi",
+     "Qaytarib bermaslik sharti bilan davlat mulkiga aylantiriladi",
+     "A’zolar o‘rtasida ularning badallariga mutanosib bo‘linadi",
+     "Hududdagi fuqarolar yig‘ini mulkiga bepul o‘tkaziladi"
+    ]
+   }
+  },
+  {
+   "id": 2547,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Jamoat birlashmasining ustavida ko‘zda tutilishi SHART bo‘lgan ma’lumotlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) barcha a’zolarning familiyasi, ismi va yashash joyi ro‘yxati",
+     "2) jamoat birlashmasining nomi, maqsadi va vazifasi",
+     "3) jamoat birlashmasining rahbar idorasi qayerda joylashganligi",
+     "4) bayroq va vimpelning davlat ro‘yxatidan o‘tkazilgan tasviri",
+     "5) jamoat birlashmasi faoliyatini to‘xtatish tartibi"
+    ],
+    "options": [
+     "2, 4, 5",
+     "2, 3, 5",
+     "1, 2, 4",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2559,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 70-moddasi) Konstitutsiyaga ko‘ra jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qo‘yish qanday asosda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sud qarori asosida",
+     "Adliya vazirligining qarori asosida",
+     "Oliy Majlis Senatining qarori asosida",
+     "Bosh prokurorning taqdimnomasi asosida"
+    ]
+   }
+  },
+  {
+   "id": 2728,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Davlat va jamoat birlashmalari o‘rtasidagi munosabatlarga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Jamoat birlashmalarining tadbirlari asosan a’zolarining ish vaqtida va davlat budjeti mablag‘i hisobidan o‘tkaziladi.",
+     "2) Qonunda ko‘zda tutilgan hollardan tashqari davlat idoralarining jamoat birlashmalari faoliyatiga aralashishiga yo‘l qo‘yilmaydi.",
+     "3) Jamoat birlashmalarining davlat idoralari va mansabdor shaxslar faoliyatiga aralashishiga ham yo‘l qo‘yilmaydi.",
+     "4) Jamoat birlashmalari manfaatlariga daxldor barcha masalalar faqat ularning yozma roziligi bilan hal qilinadi.",
+     "5) Davlat yoshlar va bolalar tashkilotlariga nisbatan imtiyozli soliq siyosati o‘tkazilishini ta’minlaydi."
+    ],
+    "options": [
+     "3, 4, 5",
+     "1, 4, 5",
+     "1, 2, 3",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2794,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Jamoat birlashmasini sud tartibida tugatishga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Jumhuriyat jamoat birlashmasi Oliy sud qaroriga muvofiq tugatiladi va bu qaror ustidan shikoyat qilinmaydi.",
+     "2) Mahalliy jamoat birlashmalari tegishli tuman (shahar) sudlari tomonidan tugatiladi.",
+     "3) Sud qarori bilan tugatilgan birlashmaning mol-mulki qaytarib bermaslik sharti bilan davlat mulkiga aylantirilishi mumkin.",
+     "4) Birlashma yozma ogohlantirishga sabab bo‘lgan harakatlarni olti oy davomida takroran sodir etsa, sud uni tugatishi mumkin.",
+     "5) Mahalliy jamoat birlashmasini tugatish to‘g‘risidagi sud qarori ustidan Oliy sudga shikoyat qilinishi mumkin."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 2855,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) «Ilm nuri» jamoat birlashmasi ustavini ro‘yxatdan o‘tkazish uchun ariza topshirdi. Tekshiruvda ustav mazmunan Qonunga mos ekani, biroq ilgari xuddi shu nomdagi jamoat birlashmasi ro‘yxatga olingani aniqlandi. Ro‘yxatga oluvchi idora qanday harakat qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Birlashma faoliyatini sud qarorisiz olti oyga to‘xtatib qo‘yadi",
+     "Ro‘yxatga olishni rad etib, buni arizachiga yozma ravishda xabar qiladi",
+     "Ikkala birlashmani qo‘shib yuborish to‘g‘risida o‘zi qaror chiqaradi",
+     "Ustavni ro‘yxatga olishi shart, chunki u mazmunan Qonunga mos"
+    ]
+   }
+  },
+  {
+   "id": 2922,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) O‘zbekiston Respublikasining xalqaro shartnomasida xorijiy jamoat birlashmalari filiallari faoliyatiga oid ushbu Qonundagidan o‘zgacha qoidalar belgilangan. Bunday holatda qaysi qoidalar qo‘llanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ushbu Qonunda belgilangan qoidalar",
+     "Shartnomada belgilangan qoidalar",
+     "Vazirlar Mahkamasi tanlagan qoidalar",
+     "Adliya vazirligi tanlagan qoidalar"
+    ]
+   }
+  },
+  {
+   "id": 2965,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Jamoat birlashmalarining ittifoqlari ___ tuziladi, amal qiladi va o‘z faoliyatini to‘xtatadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolik kodeksida jamoat fondlari uchun belgilangan tartibda",
+     "ushbu Qonunda jamoat birlashmalari uchun belgilab qo‘yilgan tartibda",
+     "Vazirlar Mahkamasining nodavlat birlashmalari to‘g‘risidagi nizomiga muvofiq",
+     "Adliya vazirligi buyrug‘i bilan tasdiqlangan reglamentga muvofiq"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) «Navbahor» mahalla fuqarolar yig‘ini kengashi 15 a’zodan iborat. Kengash majlisida 10 nafar a’zo qatnashdi, qaror loyihasini ochiq ovoz berishda 6 nafar a’zo yoqladi. Qonunga ko‘ra natija qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Majlis vakolatsiz, qaror haqiqiy emas",
+     "Majlis vakolatli, qaror yashirin ovozda qayta ko‘riladi",
+     "Majlis vakolatli, qaror qabul qilingan",
+     "Majlis vakolatli, qaror qabul qilinmagan"
+    ]
+   }
+  },
+  {
+   "id": 174,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Fuqarolar yig‘ini kimlarning tashabbusi bilan ham chaqirilishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) xalq deputatlari tuman, shahar Kengashining",
+     "2) tuman, shahar prokurorining",
+     "3) fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatini muvofiqlashtirish bo‘yicha tuman, shahar hududiy kengashining",
+     "4) hududdagi ichki ishlar organi profilaktika inspektorining",
+     "5) o‘n sakkiz yoshga to‘lgan va tegishli hududda doimiy yashovchi fuqarolarning kamida uchdan bir qismining"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 226,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatining Qonunda belgilangan asosiy prinsiplarini aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) demokratik markazchilik",
+     "2) ijtimoiy adolat",
+     "3) jamoatchilik asosidagi o‘zaro yordam",
+     "4) yuqori turuvchi hokimga bo‘ysunish",
+     "5) mahalliy urf-odatlar va an’analarni hisobga olish"
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 3, 5",
+     "2, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 593,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Qonunga ko‘ra fuqarolar yig‘inining raisi belgilangan tartibda quyidagi harakatlardan qaysi birini amalga oshirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘limni qayd etish",
+     "notarial vasiyatnomani tasdiqlash",
+     "nikohni davlat ro‘yxatidan o‘tkazish",
+     "voyaga yetmaganga vasiy tayinlash"
+    ]
+   }
+  },
+  {
+   "id": 1033,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) «Bog‘ishamol» mahallasida o‘tkaziladigan fuqarolar yig‘inida quyidagi shaxslardan qaysilari qatnashadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mahallada doimiy yashovchi, 18 yoshga to‘lgan Malika",
+     "2) mahallada doimiy yashovchi, 17 yoshli Sardor",
+     "3) mahallada doimiy yashovchi, 65 yoshli nafaqaxo‘r Karim ota",
+     "4) mahallada bir oydan beri mehmon bo‘lib turgan, boshqa viloyatda yashovchi 45 yoshli Bahodir",
+     "5) mahallada doimiy yashovchi, 30 yoshli Nodira"
+    ],
+    "options": [
+     "1, 4, 5",
+     "1, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1038,
+   "type": "matching",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatini muvofiqlashtirish bo‘yicha kengashni unda jamoatchilik asosida raislik qiluvchi shaxs bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Respublika kengashi",
+     "Qoraqalpog‘iston Respublikasi hududiy kengashi",
+     "Viloyat hududiy kengashi",
+     "Tuman hududiy kengashi"
+    ],
+    "right": [
+     "Viloyat hokimi",
+     "Tuman hokimi",
+     "O‘zbekiston Respublikasi Bosh vaziri",
+     "Jo‘qorg‘i Kengesning Raisi"
+    ]
+   }
+  },
+  {
+   "id": 1185,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Fuqarolarning o‘zini o‘zi boshqarish organlari tashkil etadigan maslahat markazlariga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Maslahat markazi to‘g‘risidagi nizom tuman (shahar) hokimi tomonidan tasdiqlanadi.",
+     "2) Maslahat markazlari yuridik shaxs bo‘lmaydi.",
+     "3) Ularning xarajatlari yuridik va jismoniy shaxslarning homiylik xayriyalari hisobidan ham qoplanishi mumkin.",
+     "4) Maslahat markazlari tadbirkorlik subyektlarini davlat ro‘yxatidan o‘tkazadi.",
+     "5) Ta’lim muassasalari yig‘in so‘roviga binoan qisqa muddatli kurslar uchun bo‘sh o‘quv xonalarini berib turishi mumkin."
+    ],
+    "options": [
+     "1, 2, 4",
+     "3, 4, 5",
+     "2, 3, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1264,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) «Do‘stlik» mahallasida fuqarolar yig‘inida qatnashish huquqiga ega aholi soni 1 200 nafar. Yig‘inga 590 nafar fuqaro keldi. Yig‘in vakolatli bo‘lishi uchun yana kamida necha nafar fuqaro kelishi kerak edi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "610 nafar",
+     "10 nafar",
+     "210 nafar",
+     "11 nafar"
+    ]
+   }
+  },
+  {
+   "id": 1829,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Fuqarolar yig‘inida Qonunga ko‘ra tuziladigan faoliyatning asosiy yo‘nalishlari bo‘yicha komissiyalarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) huquqbuzarliklar profilaktikasi bo‘yicha komissiya",
+     "2) yarashtirish komissiyasi",
+     "3) diniy ma’rifat va targ‘ibot bo‘yicha komissiya",
+     "4) ma’rifat va ma’naviyat masalalari bo‘yicha komissiya",
+     "5) jamoatchilik nazorati va iste’molchilarning huquqlarini himoya qilish bo‘yicha komissiya"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "2, 4, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1911,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Fuqarolar yig‘ini kengashi tarkibiga kiradigan shaxslarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mahalla xotin-qizlar faoli",
+     "2) tuman hokimining mahalla masalalari bo‘yicha o‘rinbosari",
+     "3) hududdagi profilaktika inspektorlari",
+     "4) tuman (shahar) prokurorining yordamchisi",
+     "5) hududdagi ta’lim muassasalarining rahbarlari"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 2198,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4 va 19-moddalari) Tuman hokimi «Guliston» mahalla fuqarolar yig‘inining hovlilarni obodonlashtirish uchun ixtiyoriy mablag‘ yig‘ish to‘g‘risidagi qarorini bekor qilish haqida farmoyish chiqardi. Qonunga ko‘ra yig‘in qarori qanday tartibda o‘z kuchini yo‘qotishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yig‘inning o‘zi bekor qiladi yoki sud haqiqiy emas deb topadi",
+     "Xalq deputatlari tuman Kengashining qarori bilan bekor qilinadi",
+     "Tuman adliya bo‘limining xulosasi asosida bekor qilinadi",
+     "Tuman hokimining farmoyishi bilan bekor qilinadi"
+    ]
+   }
+  },
+  {
+   "id": 2445,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Fuqarolar yig‘ini taftish komissiyasiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Taftish komissiyasi fuqarolar yig‘inining moliya-xo‘jalik faoliyatini tekshirish uchun tuziladi.",
+     "2) Taftish komissiyasi fuqarolar yig‘ini kengashiga hisobdor bo‘ladi.",
+     "3) Taftish komissiyasi a’zolari bir vaqtning o‘zida fuqarolar yig‘ini boshqa organining a’zosi bo‘la olmaydi.",
+     "4) Taftish komissiyasining raisi tuman (shahar) hokimi tomonidan tayinlanadi.",
+     "5) Taftish komissiyasi to‘g‘risidagi namunaviy nizom Vazirlar Mahkamasi tomonidan tasdiqlanadi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2503,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Akmal Karimov 2024-yil 15-martda «Yangiobod» mahalla fuqarolar yig‘inining raisi etib saylandi. Uning vakolatlari muddatidan ilgari tugatilmasa, Qonunda belgilangan vakolat muddati qachon tugaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil sentabrida",
+     "2031-yil martida",
+     "2029-yil martida",
+     "2027-yil martida"
+    ]
+   }
+  },
+  {
+   "id": 2513,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Shaharlardagi, shaharchalardagi, qishloqlardagi va ovullardagi mahallalarni tuzish, birlashtirish, bo‘lish va tugatish qanday tartibda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Respublika kengashining taqdimnomasi asosida Oliy Majlis Senati qarori bilan",
+     "Fuqarolar yig‘inlari iltimosnomasi asosida mahalliy davlat hokimiyati tomonidan",
+     "Tuman adliya bo‘limi xulosasi asosida xalq deputatlari viloyat Kengashi tomonidan",
+     "Hudud aholisi o‘rtasida o‘tkazilgan referendum natijalariga ko‘ra Vazirlar Mahkamasi tomonidan"
+    ]
+   }
+  },
+  {
+   "id": 2537,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Fuqarolar yig‘ini raisining vakolatlarini muddatidan ilgari tugatish asoslarini aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) u O‘zbekiston Respublikasi fuqaroligini yo‘qotganda",
+     "2) unga nisbatan sudning ayblov hukmi qonuniy kuchga kirganda",
+     "3) u sog‘lig‘i holati sababli bir oy davomida o‘z vazifalarini bajara olmay qolganda",
+     "4) u belgilangan tartibda muomalaga layoqatsiz deb topilganda",
+     "5) tuman hokimi uning faoliyatini qoniqarsiz deb baholaganda"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2762,
+   "type": "fill_blank",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Fuqarolarning o‘zini o‘zi boshqarishi fuqarolarning mahalliy ahamiyatga molik masalalarni o‘z manfaatlaridan, rivojlanishning tarixiy xususiyatlaridan, milliy va ma’naviy qadriyatlardan, mahalliy urf-odatlar va an’analardan kelib chiqqan holda hal qilish borasidagi Konstitutsiya va qonunlar bilan kafolatlanadigan ___ faoliyatidir.",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat-boshqaruv",
+     "majburiy jamoatchilik",
+     "hokimlikka hisobdor",
+     "mustaqil"
+    ]
+   }
+  },
+  {
+   "id": 2827,
+   "type": "fill_blank",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Fuqarolar yig‘inining kengashi moliyaviy mablag‘lardan foydalanish to‘g‘risida har ___ fuqarolar yig‘ini oldida hisob beradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "oyda",
+     "yilda",
+     "yarim yilda",
+     "chorakda"
+    ]
+   }
+  },
+  {
+   "id": 2838,
+   "type": "single",
+   "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Fuqarolarning o‘zini o‘zi boshqarish organlarining maqomiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ular davlat hokimiyati organlari tizimining quyi bo‘g‘ini hisoblanadi.",
+     "2) Ular yuridik shaxs huquqlaridan foydalanadi.",
+     "3) Ular Vazirlar Mahkamasi tomonidan belgilangan tartibda hisobga olinishi lozim.",
+     "4) Ular O‘zbekiston Respublikasi Davlat gerbi tasviri tushirilgan muhrga ega bo‘ladi.",
+     "5) Ular mahalliy ahamiyatga molik masalalarni qonunga muvofiq mustaqil ravishda hal etishga haqli."
+    ],
+    "options": [
+     "3, 4, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 156,
+   "type": "matching",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2 va 21-moddalari) Lavozimni unga tayinlash tartibi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Viloyat hokimi",
+     "Tuman hokimi",
+     "Tumanga bo‘ysunadigan shahar hokimi",
+     "Tuman hokimining o‘rinbosari"
+    ],
+    "right": [
+     "Tuman hokimi tayinlaydi, xalq deputatlari tuman Kengashi tasdiqlaydi",
+     "Prezident tayinlaydi, xalq deputatlari viloyat Kengashi tasdiqlaydi",
+     "Tuman hokimi yuqori turuvchi hokim bilan kelishib tayinlaydi, qaror tuman Kengashi tasdig‘iga kiritiladi",
+     "Viloyat hokimi tayinlaydi, xalq deputatlari tuman Kengashi tasdiqlaydi"
+    ]
+   }
+  },
+  {
+   "id": 205,
+   "type": "single",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Viloyat hokimi uzoq muddatli davolanishda bo‘lgani sababli o‘z vazifalarini vaqtincha bajara olmay qoldi. Qonunga ko‘ra bu davrda hokimning vakolatlarini kim bajaradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident tayinlagan hokim vazifasini bajaruvchi shaxs",
+     "Xalq deputatlari viloyat Kengashining raisi yoki uning o‘rinbosari",
+     "Birinchi o‘rinbosar yoki topshiriq bilan o‘rinbosarlardan biri",
+     "Viloyat hokimligi apparati rahbari yoki uning o‘rinbosari"
+    ]
+   }
+  },
+  {
+   "id": 341,
+   "type": "single",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16 va 16¹-moddalari) Xalq deputatlari Kengashi va uning raisiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Xalq deputatlari Kengashlarining vakolatlari muddati — besh yil.",
+     "2) Favqulodda holat amal qilishining butun muddati ichida xalq deputatlari Kengashlariga saylovlar o‘tkazilmaydi.",
+     "3) Ayni bir shaxs surunkasiga uch muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas.",
+     "4) Kengash raisi o‘z vazifalarini bajarish davrida siyosiy partiyaga a’zolikni to‘xtatib turadi.",
+     "5) Kengash raisi bir vaqtda doimiy komissiyalardan biriga raislik qilishi mumkin."
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 538,
+   "type": "single",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Xalq deputatlari Samarqand viloyati Kengashining raisi 2026-yil 20-oktabrda Kengash sessiyasini 2026-yil 30-oktabrda ochish to‘g‘risida qaror qabul qildi. Qonunga ko‘ra deputatlar bu qarordan eng kechi bilan qaysi sanada xabardor qilinishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 27-oktabrda",
+     "2026-yil 29-oktabrda",
+     "2026-yil 23-oktabrda",
+     "2026-yil 25-oktabrda"
+    ]
+   }
+  },
+  {
+   "id": 595,
+   "type": "single",
+   "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Viloyat va Toshkent shahar hokimini lavozimga tayinlash tartibiga oid qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Hokimlarning vakolatlari muddati — yetti yil.",
+     "2) Nomzod Prezident tomonidan Kengashdagi partiya guruhlarining har biri bilan maslahatlashuvlardan so‘ng taqdim etiladi.",
+     "3) Nomzod Kengash deputatlari umumiy sonining ko‘pchilik ovozini olsa, tasdiqlangan hisoblanadi.",
+     "4) Kengash nomzodni rad etsa, Prezident bir oy ichida yana faqat bir marta nomzod taqdim etish huquqiga ega.",
+     "5) Nomzod Kengashda ko‘rib chiqilayotganda korrupsiyaga qarshi kurashish rejasini taqdim etadi."
+    ],
+    "options": [
+     "3, 4, 5",
+     "1, 3, 5",
+     "2, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  }
+ ]
+}

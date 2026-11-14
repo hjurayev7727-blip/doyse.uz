@@ -1,0 +1,848 @@
+{
+ "items": [
+  {
+   "id": 2015,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1¹-moddasi) O‘zbekiston Respublikasi Prezidentining belgisi va shtandarti (bayrog‘i) tavsifi hamda ulardan rasmiy foydalanish tartibi kim tomonidan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "O‘zbekiston Respublikasi Prezidenti Administratsiyasi",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "O‘zbekiston Respublikasi Oliy Majlisi Senati"
+    ]
+   }
+  },
+  {
+   "id": 2028,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Eks-Prezident vafot etdi. Uning 52 yoshli bevasi xususiy klinikada shifokor bo‘lib ishlaydi va muntazam ish haqi oladi. U boquvchisini yo‘qotganlik pensiyasi olishga haqlimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Haqli, hayot kechirishning boshqa manbalari borligidan qat’i nazar",
+     "Haqli emas, chunki u mehnat faoliyati bilan band va ish haqi oladi",
+     "Haqli, lekin faqat umumbelgilangan pensiya yoshiga yetgan taqdirda",
+     "Haqli emas, chunki bu pensiya faqat voyaga yetmagan farzandlarga tayinlanadi"
+    ]
+   }
+  },
+  {
+   "id": 2150,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) O‘zbekiston Respublikasi Prezidentiga muddati ___ iborat yillik haq to‘lanadigan ta’til beriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘ttiz olti ish kunidan",
+     "qirq besh ish kunidan",
+     "o‘ttiz ish kunidan",
+     "yigirma to‘rt ish kunidan"
+    ]
+   }
+  },
+  {
+   "id": 2170,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Amaldagi Prezidentning uy-joy, aloqa, transport va tibbiy ta’minoti haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Prezidentga Toshkent shahrida va Toshkent viloyatida qarorgohlar beriladi",
+     "2) Prezident barcha aloqa turlari bilan ta’minlanadi",
+     "3) Prezidentning oila a’zolariga xizmat avtotransportidan foydalanish huquqi berilmaydi",
+     "4) Prezidentga va u bilan birga yashayotgan oila a’zolariga bepul tibbiy xizmat ko‘rsatiladi hamda sanatoriy-kurortda davolanish ta’min etiladi",
+     "5) Prezidentga maxsus jihozlangan samolyot va vertolyot faqat chet ellarga qilinadigan safarlar uchun beriladi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 2222,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 3, 4 va 5-moddalari) Eks-Prezidentga beriladigan kafolatlarning amal qilish muddati haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) eks-Prezident butun hayoti mobaynida daxlsizlik va immunitetga ega bo‘ladi",
+     "2) eks-Prezidentga doimiy yoki vaqtincha turgan joylarida umrbod davlat muhofazasi beriladi",
+     "3) eks-Prezident va uning oila a’zolarining tibbiy xizmat hamda sanatoriy-kurortda davolanish bo‘yicha imtiyozlari umrbod saqlanib qoladi",
+     "4) eks-Prezidentning oila a’zolariga davlat muhofazasi faqat eks-Prezident vakolatlari tugaganidan keyingi besh yil davomida beriladi",
+     "5) eks-Prezident Oliy Majlis Senati a’zosi lavozimini o‘n yil muddatga egallaydi"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 4, 5",
+     "1, 2, 3",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2545,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Ushbu Qonunda konstitutsiyaviy vakolat muddati tugab yoki ___ iste’foga chiqqan O‘zbekiston Respublikasi Prezidenti eks-Prezident deb yuritiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "sog‘lig‘i holatiga ko‘ra",
+     "o‘z xohishiga ko‘ra",
+     "Oliy Majlis qaroriga ko‘ra",
+     "Konstitutsiyaviy sud xulosasiga ko‘ra"
+    ]
+   }
+  },
+  {
+   "id": 2687,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4 va 5-moddalari) Quyidagilardan qaysilari Qonunda aynan eks-Prezident uchun belgilangan kafolatlarga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) umrbod O‘zbekiston Respublikasi Oliy Majlisi Senati a’zosi lavozimini egallash",
+     "2) hayoti va sog‘lig‘ining amaldagi Prezident yillik mansab maoshiga teng summada majburiy davlat sug‘urtasidan o‘tkazilishi",
+     "3) muddati o‘ttiz olti ish kunidan iborat yillik haq to‘lanadigan ta’til",
+     "4) davlat hisobidan xizmat kvartirasi va Toshkent viloyatidagi qarorgohning mulk qilib berilishi",
+     "5) maxsus va hukumat aloqalaridan O‘zbekiston Respublikasi hududida pullik asosda foydalanish"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 2763,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) O‘zbekiston Respublikasining eks-Prezidentiga davlat hisobidan ___ haydovchisi bo‘lgan avtomobil birkitib qo‘yiladi, xizmat transporti bilan xizmat ko‘rsatish ham ta’minlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uchta",
+     "to‘rtta",
+     "bitta",
+     "ikkita"
+    ]
+   }
+  },
+  {
+   "id": 2873,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Faraz qilaylik, amaldagi Prezidentning oylik mansab maoshi 100 mln so‘mni tashkil etadi. Vakolat muddati tugab, 58 yoshda lavozimdan ketgan eks-Prezidentga oyiga qancha miqdorda umrbod pul ta’minoti to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "70 mln so‘m",
+     "50 mln so‘m",
+     "100 mln so‘m",
+     "60 mln so‘m"
+    ]
+   }
+  },
+  {
+   "id": 2894,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Tergovchi jinoyat ishi bo‘yicha eks-Prezidentni so‘roq qilish uchun chaqiruv qog‘ozi yubordi. Tergovchining harakati Qonun talabiga mosmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mos emas: eks-Prezidentga nisbatan so‘roq qilish umuman mumkin emas",
+     "Mos: Qonun faqat eks-Prezidentni ushlab turish va tintuvni taqiqlaydi",
+     "Mos: Bosh prokurorning sanksiyasi bilan so‘roq qilish mumkin",
+     "Mos: vakolatlar tugaganidan besh yil o‘tgach so‘roq qilish mumkin"
+    ]
+   }
+  },
+  {
+   "id": 2999,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Eks-Prezidentning turmushga chiqib alohida yashayotgan qizi otasi bilan birga Samarqandga safarga jo‘nadi. U xizmat transportidan foydalanish huquqiga egami?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, hamroh bo‘lgan oila a’zosi sifatida",
+     "Yo‘q, u eks-Prezident bilan birga yashamaydi",
+     "Yo‘q, bu huquq faqat amaldagi Prezident oilasiga berilgan",
+     "Ha, lekin faqat Toshkent viloyati hududida"
+    ]
+   }
+  },
+  {
+   "id": 3006,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Amaldagi Prezidentning va eks-Prezidentning davlat muhofazasi hamda xavfsizligini ta’minlash qaysi organ zimmasiga yuklanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati",
+     "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati",
+     "O‘zbekiston Respublikasi Prezidenti Administratsiyasi",
+     "O‘zbekiston Respublikasi Ichki ishlar vazirligi"
+    ]
+   }
+  },
+  {
+   "id": 76,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Kengashning ijro etuvchi devoni tuzilmasi va xodimlari soni kim tomonidan tasdiqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Sudyalar oliy kengashining raisi",
+     "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+     "Sudyalar oliy kengashining majlisi"
+    ]
+   }
+  },
+  {
+   "id": 101,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysilari Kengash a’zosining huquqlariga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengashga ko‘rib chiqish uchun taqdim etilgan materiallar bilan tanishish va ularni o‘rganish",
+     "2) elektron reyting dasturi orqali sudyalar faoliyatining samaradorligini monitoring qilish",
+     "3) zarur axborot va hujjatlarni davlat organlaridan so‘rash hamda ularni haq to‘lash asosida olish",
+     "4) Kengashning qarorlarini qabul qilishda ishtirok etish va o‘zining alohida fikrini bayon etish",
+     "5) sudyaga nisbatan intizomiy ta’sir chorasini yakka tartibda qo‘llash"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 142,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5 va 14-moddalari) Sudyalar oliy kengashi to‘liq tarkibda shakllantirilgan. Navbatdagi majlisga uning 13 nafar a’zosi keldi. Majlis vakolatli hisoblanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vakolatli emas: kamida 14 nafar a’zo ishtirok etishi kerak",
+     "Vakolatli: a’zolarning yarmidan ko‘pi ishtirok etmoqda",
+     "Vakolatli emas: kamida 16 nafar a’zo ishtirok etishi kerak",
+     "Vakolatli: kvorum faqat doimiy a’zolardan hisoblanadi"
+    ]
+   }
+  },
+  {
+   "id": 162,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Quyidagilardan qaysilari Kengashning vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sudyalik lavozimlariga nomzodlarni tanlov asosida tanlashni tashkil etadi",
+     "2) Oliy sudning raisi, rais o‘rinbosarlari va sudyalari lavozimlariga tavsiya etiladigan nomzodlar bo‘yicha Prezidentga takliflar kiritadi",
+     "3) sudyalarni davlat mukofotlari bilan o‘zi taqdirlaydi",
+     "4) qonunchilikni qo‘llash masalalari yuzasidan tushuntirishlar berish to‘g‘risidagi takliflarni Oliy sud Plenumi ko‘rib chiqishi uchun kiritadi",
+     "5) Sudyalar odobi kodeksini Oliy sud Plenumi bilan birgalikda tasdiqlaydi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 183,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Kengash majlisida quyidagi qarorlardan qaysilari qabul qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) nomzodning ko‘rsatilgan sudyalik lavozimiga munosibligi yoki munosib emasligi haqida",
+     "2) sudyaga nisbatan intizomiy ta’sir choralarini qo‘llash to‘g‘risida",
+     "3) sudyaning vakolatlarini to‘xtatib turish yoki muddatidan ilgari tugatish to‘g‘risida",
+     "4) sudyaga nisbatan jinoyat ishini qo‘zg‘atish to‘g‘risida",
+     "5) sudya chiqargan hal qiluv qarorini bekor qilish to‘g‘risida"
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 3",
+     "1, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 218,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Samarqand viloyat sudining sudyasi Bahodir sudyalik lavozimida bo‘lishning eng yuqori yoshiga yetmoqda va lavozimda qolishga roziligini bildirdi. Bu yosh chegarasini kim va qancha muddatgacha uzaytirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kengash; besh yilgacha",
+     "Kengash taqdimnomasiga binoan Prezident; besh yilgacha",
+     "Kengash; uch yilgacha",
+     "Oliy sud raisi; besh yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 432,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11, 23 va 24¹-moddalari) Chap ustundagi masalani uni hal qiluvchi subyekt yoki tartib bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Odil sudlovni amalga oshirishga to‘sqinlik qiladigan kasalliklar va jismoniy nuqsonlar ro‘yxati",
+     "Kasalliklar va jismoniy nuqsonlar yo‘qligi haqidagi hujjatning shakli",
+     "Sudyani yangi muddatga yoki boshqa sudyalik lavozimiga tayinlash mumkinligi haqidagi xulosa",
+     "Kengash kotibi yo‘qligida uning vazifalarini bajarish"
+    ],
+    "right": [
+     "Sudyalar oliy malaka hay’ati Kengashga taqdim etadi",
+     "Kengash raisining topshirig‘iga binoan doimiy asosdagi a’zolardan biriga yuklatiladi",
+     "Kengash va Sog‘liqni saqlash vazirligining qo‘shma qarori bilan tasdiqlanadi",
+     "Sog‘liqni saqlash vazirligi tomonidan tasdiqlanadi"
+    ]
+   }
+  },
+  {
+   "id": 500,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9 va 11-moddalari) Quyidagilardan qaysilari Kengash kotibining vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengash a’zolarini majlislar o‘tkaziladigan sana va vaqt to‘g‘risida xabardor qiladi",
+     "2) Kengash majlislarining bayonnomasini yuritadi",
+     "3) davlat organlari, jamoat tashkilotlari va xalqaro tashkilotlar bilan munosabatlarda Kengash nomidan ish ko‘radi",
+     "4) Kengash qarorlarining ko‘chirma nusxalari manfaatdor shaxslarga va tashkilotlarga yuborilishini ta’minlaydi",
+     "5) Kengash nomidan qarorlarni, taqdimnomalarni va majlislar bayonnomalarini imzolaydi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 588,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32, 33 va 35-moddalari) Chap ustundagi harakatni uni amalga oshiruvchi subyekt bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Kengash raisi va uning o‘rinbosariga guvohnoma berish",
+     "Kengashning boshqa a’zolari va ijro etuvchi devoni xodimlariga guvohnoma berish",
+     "Devon xodimlariga mansab darajalarini berish tartibi to‘g‘risidagi nizomni tasdiqlash",
+     "Sudyalar oliy kengashining Reglamentini tasdiqlash"
+    ],
+    "right": [
+     "Sudyalar oliy kengashining o‘zi",
+     "O‘zbekiston Respublikasi Oliy Majlisi",
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Sudyalar oliy kengashining raisi"
+    ]
+   }
+  },
+  {
+   "id": 877,
+   "type": "matching",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18, 24 va 24¹-moddalari) Chap ustundagi harakatga Qonunda belgilangan muddatni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Sudya ushlab turilganda bu haqda Kengashga xabar qilish",
+     "Yangi vakolat muddatiga ariza va hujjatlarni malaka hay’atiga berish",
+     "Vakolat muddati tugagan sudyaning munosibligi masalasini Kengash tomonidan ko‘rib chiqish",
+     "Nomunosibligi tufayli rad etilgan nomzodning Kengashga takroran murojaat qilishi"
+    ],
+    "right": [
+     "vakolat muddati tugaganidan keyin uch oy ichida",
+     "bir yil o‘tgach",
+     "ushlangan paytdan e’tiboran uch soatdan kechiktirmasdan",
+     "vakolat muddati tugashiga kamida olti oy qolganda"
+    ]
+   }
+  },
+  {
+   "id": 884,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Sudyalar korpusini shakllantirish sudyalik lavozimlariga nomzodlarning quyidagi belgilaridan qaysilaridan qat’i nazar, huquqlar tengligi asosida amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jinsi va irqi",
+     "2) tili va dini",
+     "3) ijtimoiy kelib chiqishi va ijtimoiy mavqeyi",
+     "4) kasbiy layoqatliligi",
+     "5) sudyalik faoliyati davridagi obro‘-e’tibori"
+    ],
+    "options": [
+     "1, 4, 5",
+     "1, 2, 3",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1016,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Sudyalar oliy kengashi faoliyatini moliyalashtirish tartibi qanday hujjat bilan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Alohida qonun bilan",
+     "Prezident qarori bilan",
+     "Vazirlar Mahkamasi qarori bilan",
+     "Kengash Reglamenti bilan"
+    ]
+   }
+  },
+  {
+   "id": 1079,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Kengash faoliyatining asosiy prinsiplari mazmuni haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengash qarorlari uning majlisida kollegial ravishda qabul qilinadi",
+     "2) Kengashning barcha a’zolari teng huquqli va qaror qabul qilishda bittadan ovozga ega",
+     "3) Kengash faoliyatiga aralashish qonunga muvofiq javobgarlikka sabab bo‘ladi",
+     "4) Kengash o‘z faoliyatini Oliy sudga bo‘ysungan holda amalga oshiradi",
+     "5) Kengash o‘z faoliyatini ommaviy axborot vositalari ishtirokisiz, yopiq tarzda amalga oshiradi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 4",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 1104,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Kengashning tarkibi va uni shakllantirish tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengashning o‘n bir nafar a’zosi sudyalar orasidan saylanadi, ulardan bir nafari Qoraqalpog‘iston Respublikasi sudlarining sudyalari orasidan bo‘ladi",
+     "2) Kengashning kotibi va yetti nafar a’zosi fuqarolik jamiyati institutlari vakillari hamda huquq sohasidagi yuqori malakali mutaxassislar orasidan saylanadi",
+     "3) Kengash tarkibi Prezident taqdimiga binoan Oliy Majlis Qonunchilik palatasi tomonidan saylanadi",
+     "4) Kengash raisi va rais o‘rinbosari o‘z faoliyatini jamoatchilik asosida amalga oshiradi",
+     "5) ayni bir shaxs surunkasiga ikki muddatdan ortiq Kengash raisi etib saylanishi mumkin emas"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1355,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 10 va 11-moddalari) Quyidagilardan qaysilari Kengash raisining vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengashning majlislarini chaqiradi va unda raislik qiladi",
+     "2) Kengash a’zolarini majlis kun tartibiga kiritilgan masalalar bo‘yicha zarur hujjatlar bilan ta’minlaydi",
+     "3) Kengashning ijro etuvchi devoni xodimlarini lavozimga tayinlaydi va lavozimidan ozod qiladi",
+     "4) Kengashning xarajatlar smetasini tasdiqlaydi",
+     "5) Sudyalar daxlsizligini ta’minlash va korrupsiyaning oldini olish bo‘yicha sud inspeksiyasining faoliyatiga rahbarlik qiladi"
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1459,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Sudyalar oliy kengashi raisi uzoq muddatli xizmat safariga jo‘nab ketdi. Bu davrda uning vazifasini Qonunga ko‘ra kim bajaradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kengash raisining o‘rinbosari",
+     "Sudyalar oliy kengashi kotibi",
+     "Kengashning eng keksa a’zosi",
+     "Sud inspeksiyasining rahbari"
+    ]
+   }
+  },
+  {
+   "id": 1513,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Sudyalar oliy kengashining necha nafar a’zosi (rahbariyat bilan birga) o‘z faoliyatini doimiy asosda amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n to‘rt nafari",
+     "O‘n bir nafari",
+     "O‘n uch nafari",
+     "Yetti nafari"
+    ]
+   }
+  },
+  {
+   "id": 1584,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24¹-moddasi) Toshkent shahridagi tuman sudi sudyasi Kamola vakolat muddati davomida viloyat sudidagi bo‘sh sudyalik lavozimiga o‘z nomzodini ko‘rsatmoqchi. U arizani qaysi tartibda va kimga beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sabab va asoslarini ko‘rsatib, Kengashga",
+     "Tegishli sudyalar malaka hay’atiga",
+     "O‘zbekiston Respublikasi Oliy sudi raisiga",
+     "Sudyalar oliy malaka hay’atiga"
+    ]
+   }
+  },
+  {
+   "id": 1753,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Kengash a’zosining mustaqilligi quyidagilarning qaysilari orqali ta’minlanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) uning qonunda belgilangan tartibda saylanishi",
+     "2) uning daxlsizligi",
+     "3) Kengash majlislari maslahatlashuvining sir tutilishi",
+     "4) uning har yili majburiy attestatsiyadan o‘tkazilishi",
+     "5) uning Oliy sud raisining roziligisiz lavozimidan ozod etilmasligi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1793,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Quyidagi hollarning qaysilarida Kengash a’zosining vakolatlari muddatidan ilgari tugatiladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi fuqaroligini yo‘qotganda",
+     "2) unga nisbatan sudning ayblov hukmi qonuniy kuchga kirganda",
+     "3) Kengash majlislarida ketma-ket uch marta ishtirok etmaganda",
+     "4) o‘zining sha’ni va qadr-qimmatiga putur yetkazadigan xatti-harakatlar sodir etganda",
+     "5) unga nisbatan jinoyat ishi qo‘zg‘atilganda"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1972,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Sudyalar oliy kengashining a’zosi qancha muddatga saylanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch yil muddatga",
+     "O‘n yil muddatga",
+     "Besh yil muddatga",
+     "Yetti yil muddatga"
+    ]
+   }
+  },
+  {
+   "id": 2115,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Kengash raisi sudya faoliyatiga aralashish holati yuzasidan Toshkent shahar prokuraturasiga taqdimnoma kiritdi. Taqdimnoma qancha muddatda ko‘rib chiqilishi kerak va jinoyat ishi qo‘zg‘atilgani yoki rad etilgani haqida Kengashni qaysi organ xabardor qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir oy; O‘zbekiston Respublikasi Bosh prokuraturasi",
+     "Bir oy; Toshkent shahar prokuraturasi",
+     "O‘n kun; O‘zbekiston Respublikasi Bosh prokuraturasi",
+     "Uch oy; Toshkent shahar prokuraturasi"
+    ]
+   }
+  },
+  {
+   "id": 2220,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Kengash a’zolarining ovoz berishi ___ o‘tkaziladi; ovoz berish chog‘ida Kengash a’zolaridan boshqa shaxslarning hozir bo‘lishiga yo‘l qo‘yilmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "yopiq majlisda",
+     "ochiq majlisda",
+     "sirtdan so‘rov yo‘li bilan",
+     "videokonferensaloqa rejimida"
+    ]
+   }
+  },
+  {
+   "id": 2283,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Kengash a’zosini rad etish va uning o‘zini o‘zi rad etishi haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Kengash a’zosi nomzodning yaqin qarindoshi bo‘lsa, o‘zini o‘zi rad etishi shart",
+     "2) a’zo o‘zini o‘zi rad etmasa, uni Kengashning boshqa a’zolari yoki sudyalik lavozimiga nomzodning o‘zi rad etishi mumkin",
+     "3) rad etish haqidagi bayonot asoslantirilishi talab etilmaydi",
+     "4) rad etish to‘g‘risidagi masala rad qilinayotgan a’zo ishtirokida hal etiladi",
+     "5) rad etish bildirilgan a’zo masala ko‘rilishidan oldin o‘z tushuntirishlarini berishga haqli"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 2295,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Kengash rais, rais o‘rinbosari, uning a’zolari va kotibidan — jami ___ nafar kishidan iborat tarkibda shakllantiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "yigirma bir",
+     "o‘n to‘qqiz",
+     "o‘n yetti",
+     "yigirma uch"
+    ]
+   }
+  },
+  {
+   "id": 2298,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Bo‘sh sudyalik lavozimlari to‘g‘risidagi axborot Kengashning rasmiy veb-saytiga joylashtiriladi. Sudyalik lavozimiga birinchi marta tayinlanadigan nomzodlarni ko‘rib chiqish ___ asosida amalga oshiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "muqobillik",
+     "navbatlilik",
+     "ustuvorlik",
+     "tavsiyanoma"
+    ]
+   }
+  },
+  {
+   "id": 2381,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Sudyalar orasidan saylangan Kengash a’zolarining sudyalik maqomi va sudyalar uchun belgilangan imtiyozlari qanday holatda bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kengash a’zosi lavozimida bo‘lish davrida saqlanib qoladi",
+     "Kengash a’zosi lavozimida bo‘lish davrida to‘xtatib turiladi",
+     "Kengashga saylangan kundan e’tiboran tugatiladi",
+     "faqat Kengash raisining qaroriga binoan saqlanadi"
+    ]
+   }
+  },
+  {
+   "id": 2450,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Nomzodlarni tanlashda Kengash belgilaydigan tartibda quyidagi o‘rganish usullaridan qaysilari qo‘llanilishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) suhbat o‘tkazish",
+     "2) mustaqil ekspertlar tomonidan test sinovidan o‘tkazish",
+     "3) berilgan muammolar bo‘yicha mavzuga oid referatlar tayyorlash",
+     "4) nomzodning yaqin qarindoshlaridan yozma tavsifnoma olish",
+     "5) Kengash a’zolari tomonidan yozma imtihon o‘tkazish"
+    ],
+    "options": [
+     "1, 4, 5",
+     "2, 3, 5",
+     "1, 2, 3",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2516,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Quyidagilardan qaysilari Kengash a’zosining majburiyatlari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sudyalik lavozimlariga nomzodlarni xolis o‘rganishi",
+     "2) manfaatlar to‘qnashuvi yuzaga kelganda ovoz berishda betaraf qolishi",
+     "3) Kengash majlislari maslahatlashuvini sir tutishi",
+     "4) Kengash tomonidan ko‘rilayotgan masalalar bo‘yicha ovoz berishi",
+     "5) har chorakda Kengash raisiga shaxsiy faoliyati haqida hisobot berishi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2632,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Kengash majlisida 16 nafar a’zo ishtirok etdi. Ochiq ovoz berishda 8 nafari «yoqlab», 8 nafari «qarshi» ovoz berdi; majlisni olib borgan Kengash raisi eng oxirida «yoqlab» ovoz bergan (u ham 8 nafar ichida). Qaror qabul qilinganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qabul qilingan: ovozlar tengligida raislik qiluvchining ovozi hal qiluvchi",
+     "Qabul qilinmagan: oddiy ko‘pchilik ovoz to‘planmagan",
+     "Qabul qilinmagan: masala takroran ovozga qo‘yilishi shart",
+     "Qabul qilingan, lekin faqat Senat tasdiqlaganidan keyin kuchga kiradi"
+    ]
+   }
+  },
+  {
+   "id": 2679,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Kengash kotibi etib saylanishidan oldin Sardor universitetda kafedra mudiri bo‘lib ishlagan. Kotiblik vakolatlari tugaganida bu kafedra tugatilgan edi. Sardorni ish bilan ta’minlash qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Avvalgisiga teng boshqa ish (lavozim) beriladi",
+     "Unga bir yillik o‘rtacha ish haqi miqdorida kompensatsiya to‘lanadi",
+     "U Kengash ijro etuvchi devoniga tayinlanadi",
+     "Unga ish bilan ta’minlash kafolati berilmaydi"
+    ]
+   }
+  },
+  {
+   "id": 2694,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21 va 22-moddalari) Quyidagilardan qaysilari aynan birinchi marta tayinlanadigan sudyalarni tanlashning asosiy mezonlari sifatida belgilangan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) benuqson obro‘-e’tibor",
+     "2) adolatlilik va xolislik",
+     "3) yetarli hayotiy tajribaga egalik",
+     "4) nomzod qabul qilgan sud qarorlarining barqarorligi",
+     "5) odil sudlovni amalga oshirishga to‘sqinlik qiladigan kasalliklarning yoki jismoniy nuqsonlarning mavjud emasligi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2738,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Sudyalar oliy kengashining jamoatchilik asosida ishlovchi a’zosi Nodir yo‘l harakati qoidalarini buzdi. YHXB inspektori uni ma’muriy javobgarlikka tortmoqchi. Nodirni ma’muriy javobgarlikka tortish qanday tartibda mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Kengashning roziligi bilan",
+     "Faqat Bosh prokurorning roziligi bilan",
+     "Umumiy tartibda, rozilik talab etilmaydi",
+     "Faqat Senat Kengashining roziligi bilan"
+    ]
+   }
+  },
+  {
+   "id": 2789,
+   "type": "fill_blank",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) O‘zbekiston Respublikasi Sudyalar oliy kengashi ___ organi bo‘lib, u O‘zbekiston Respublikasida sud hokimiyatining mustaqilligi konstitutsiyaviy prinsipiga rioya etilishini ta’minlashga ko‘maklashadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "sudyalar hamjamiyatining",
+     "sud hokimiyatining oliy",
+     "Oliy sud huzuridagi maslahat",
+     "sudyalar malaka hay’atlari tizimidagi"
+    ]
+   }
+  },
+  {
+   "id": 2881,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14 va 16-moddalari) Kengash a’zosi Anvar majlisda nomzodi ko‘rilayotgan shaxsga xizmat jihatidan qaram. Nomzodning o‘zi asoslantirilgan rad etish bildirdi. Masalani hal qilishda qolgan a’zolarning 9 nafari «yoqlab», 9 nafari «qarshi» ovoz berdi. Natija qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Anvar rad etilgan hisoblanadi",
+     "Raislik qiluvchining ovozi hal qiluvchi bo‘ladi",
+     "Masala keyingi majlisga qoldiriladi",
+     "Rad etish qanoatlantirilmagan hisoblanadi"
+    ]
+   }
+  },
+  {
+   "id": 2898,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Kengashning o‘z vakolatlari doirasida qabul qiladigan qarorlari kimlar uchun majburiy hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organlari va boshqa tashkilotlar uchun",
+     "Faqat sudyalarning malaka hay’atlari uchun",
+     "Faqat sudyalar va sud raislari uchun",
+     "Faqat Kengash a’zolari va devon xodimlari uchun"
+    ]
+   }
+  },
+  {
+   "id": 2949,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24¹-moddasi) Vakolat muddati tugagan sudya o‘zi da’vogar bo‘lgan lavozim talablariga javob bermasa, Kengash nima qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uni quyi turuvchi sudyalik lavozimiga ko‘rib chiqish masalasini kun tartibiga kiritishga",
+     "Uning vakolatlarini muddatidan ilgari tugatish to‘g‘risida darhol qaror qabul qilishga",
+     "Uni intizomiy javobgarlikka tortish uchun materiallarni malaka hay’atiga yuborishga",
+     "Uni bir yil davomida boshqa tanlovlarda ishtirok etishdan mahrum qilishga"
+    ]
+   }
+  },
+  {
+   "id": 1393,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Quyidagilardan qaysilari Kengashning asosiy vazifalari sifatida belgilangan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sudyalik lavozimlariga nomzodlarni tanlov asosida tanlash, tayyorlash orqali sudyalar korpusini shakllantirish",
+     "2) jinoyat ishlari bo‘yicha sud hukmlarini apellyatsiya tartibida qayta ko‘rib chiqish",
+     "3) sud tizimida aniqlangan har bir korrupsiya holatini ko‘rib chiqish va prinsipial baholash",
+     "4) Oliy sud Plenumi qarorlarining ijrosi ustidan nazoratni amalga oshirish",
+     "5) sudyalarni intizomiy javobgarlikka tortish to‘g‘risidagi masalani ko‘rib chiqish"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  }
+ ]
+}

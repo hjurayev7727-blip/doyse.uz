@@ -1,0 +1,1415 @@
+{
+ "batch": 36,
+ "items": [
+  {
+   "id": 1273,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Ombudsmanga beriladigan shikoyatlarga qo‘yiladigan talablar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) shikoyat davlat tilida yoki boshqa tillarda berilishi mumkin",
+      "2) shikoyat uchun bazaviy hisoblash miqdorining 10 foizi miqdorida davlat boji undiriladi",
+      "3) shikoyatga ilova qilingan hujjatlar, murojaat etuvchi yozma ariza bergan hollar bundan mustasno, qaytarilmaydi",
+      "4) shikoyatni chaqirib olish to‘g‘risidagi ariza Ombudsman tomonidan qonun buzilishlarini bartaraf etish choralari ko‘rilishini istisno etadi",
+      "5) muomalaga layoqatsiz shaxslarning manfaatlarini ko‘zlab shikoyat ularning qonuniy vakillari tomonidan berilishi mumkin"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21-modda: «Shikoyatlar davlat tilida yoki boshqa tillarda berilishi mumkin»; «Ombudsmanga berilgan shikoyat uchun davlat boji undirilmaydi». Ilova qilingan hujjatlar qaytarilmaydi, murojaat etuvchi ularni qaytarish haqida yozma ariza bergan hollar bundan mustasno; muomalaga layoqatsiz shaxslar manfaatini ko‘zlab shikoyatni qonuniy vakillari beradi (1, 3, 5 to‘g‘ri). 2-fikr xato: shikoyat uchun davlat boji umuman undirilmaydi. 4-fikr xato: shikoyatni chaqirib olish haqidagi ariza Ombudsman tomonidan choralar ko‘rilishini istisno etmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 21-modda: «Shikoyatlar davlat tilida yoki boshqa tillarda berilishi mumkin»; «Shikoyatni chaqirib olish to‘g‘risidagi ariza … Ombudsman tomonidan choralar ko‘rilishini istisno etmaydi»; «Ombudsmanga berilgan shikoyat uchun davlat boji undirilmaydi»"
+  },
+  {
+   "id": 1286,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Ombudsman O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati tomonidan ___ muddatga saylanadi.",
+    "payload": {
+     "options": [
+      "besh yil",
+      "uch yil",
+      "yetti yil",
+      "to‘rt yil"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Ombudsman … Qonunchilik palatasi va Senati tomonidan besh yil muddatga saylanadi». Xuddi shu muddat 8-moddada Ombudsman o‘rinbosari uchun ham belgilangan. Yetti yil — Konstitutsiyaga ko‘ra Prezidentning vakolat muddati, Ombudsmanga taalluqli emas. To‘rt va uch yillik muddatlar Ombudsman to‘g‘risidagi qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 6-modda: «Ombudsman O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati tomonidan besh yil muddatga saylanadi»"
+  },
+  {
+   "id": 1309,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14, 15, 16 va 43-moddalari) Ma’ruza turi va u taqdim etiladigan subyektni moslashtiring.",
+    "payload": {
+     "left": [
+      "Ombudsmanning faoliyati to‘g‘risidagi har yilgi ma’ruza",
+      "Ombudsmanning maxsus ma’ruzasi",
+      "Ombudsmanning muqobil ma’ruzasi",
+      "Mintaqaviy vakilning hududdagi holat to‘g‘risidagi ma’ruzasi"
+     ],
+     "right": [
+      "Tegishli xalqaro tashkilotlar",
+      "Jo‘qorg‘i Kenges, xalq deputatlari viloyat va Toshkent shahar Kengashlari",
+      "Oliy Majlis palatalari",
+      "Prezident, Oliy Majlis palatalari va Vazirlar Mahkamasi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "14-modda: Ombudsman har yili «Oliy Majlisining palatalariga o‘z faoliyati to‘g‘risida ma’ruza taqdim etadi». 15-modda: maxsus ma’ruza «Prezidentiga, … Oliy Majlisi palatalariga, shuningdek … Vazirlar Mahkamasiga» taqdim etiladi. 16-modda: muqobil ma’ruza xalqaro majburiyatlar bajarilishi yuzasidan «tegishli xalqaro tashkilotlarga» taqdim etiladi. 43-modda: mintaqaviy vakil Ombudsman bilan kelishgan holda har yili Jo‘qorg‘i Kengesga, xalq deputatlari viloyat va Toshkent shahar Kengashlariga ma’ruza taqdim etadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 14, 15, 16, 43-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 14-modda: «…Oliy Majlisining palatalariga o‘z faoliyati to‘g‘risida ma’ruza taqdim etadi»; 15-modda: «Prezidentiga, … palatalariga, shuningdek … Vazirlar Mahkamasiga … maxsus ma’ruza»; 16-modda: «muqobil ma’ruza … tegishli xalqaro tashkilotlarga»; 43-modda: «…Jo‘qorg‘i Kengesiga, xalq deputatlari viloyatlar va Toshkent shahar Kengashlariga ma’ruza»"
+  },
+  {
+   "id": 1379,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8, 18, 25 va 49-moddalari) Holat va qonunda unga nisbatan belgilangan kafolatni moslashtiring.",
+    "payload": {
+     "left": [
+      "Ombudsman muddatidan ilgari ozod qilingach, o‘rinbosar uning vazifasini bajarib turgan davr",
+      "Respublika hududida favqulodda holat joriy etilishi",
+      "Jismoniy shaxsning Ombudsmanga murojaat qilgani",
+      "Jamoatchilik guruhi a’zosiga vazifasini bajarish chog‘ida ma’lum bo‘lgan holatlar"
+     ],
+     "right": [
+      "Bu holatlar haqida guvohlik berishga majbur qilinmaydi, guruhdan chiqqach ham",
+      "Shu harakati uchun ta’qib qilinishi yoki huquqlari cheklanishi mumkin emas",
+      "Ombudsman uchun belgilangan kafolatlar o‘rinbosarga tatbiq etiladi",
+      "Ombudsman faoliyatini to‘xtatib turishga yoki tugatishga olib kelmaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    "explanation": "8-modda: o‘rinbosar yangi Ombudsman saylanguniga qadar uning vazifasini bajaradi va «Ombudsman uchun belgilangan kafolatlar ana shu davrda unga nisbatan tatbiq etiladi». 18-modda: favqulodda holat joriy etilishi yoki palatalarning tarqatib yuborilishi «Ombudsman faoliyatini to‘xtatib turishga yoki tugatishga olib kelmaydi». 25-modda: Ombudsmanga murojaat qilgan shaxs «bunday harakat uchun ta’qib qilinishi … mumkin emas». 49-modda: Jamoatchilik guruhi a’zolari ma’lum bo‘lgan holatlar haqida guvohlik berishga majbur qilinmaydi va bu kafolat guruhdan chiqqanidan keyin ham amal qiladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 8, 18, 25, 49-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 8-modda: «Ombudsman uchun belgilangan kafolatlar ana shu davrda unga nisbatan tatbiq etiladi»; 18-modda: «…Ombudsman faoliyatini to‘xtatib turishga yoki tugatishga olib kelmaydi»; 25-modda: «…bunday harakat uchun ta’qib qilinishi yoki ularning huquqlari boshqacha tarzda cheklanishi mumkin emas»; 49-modda: «…guvohlik berishga … majbur qilinishi mumkin emas. Bu kafolat shaxs Jamoatchilik guruhi tarkibidan chiqqanidan keyin ham amal qiladi»"
+  },
+  {
+   "id": 1390,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari qonunda Ombudsman faoliyatining asosiy prinsiplari sifatida nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) xolislik",
+      "2) konfidensiallik",
+      "3) insonparvarlik",
+      "4) ochiqlik",
+      "5) tezkorlik"
+     ],
+     "options": [
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 2, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: «Ombudsman faoliyatining asosiy prinsiplari qonuniylik, mustaqillik, adolatlilik, insonparvarlik, kamsitishga yo‘l qo‘ymaslik, xolislik, ochiqlikdan iboratdir». Demak xolislik, insonparvarlik va ochiqlik prinsip sifatida sanalgan (1, 3, 4). Konfidensiallik prinsiplar ro‘yxatida yo‘q — shaxsga doir ma’lumotlarni oshkor qilmaslik 25-moddada kafolat sifatida belgilangan. Tezkorlik ham 4-moddada prinsip sifatida nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 4-modda: «…qonuniylik, mustaqillik, adolatlilik, insonparvarlik, kamsitishga yo‘l qo‘ymaslik, xolislik, ochiqlikdan iboratdir»"
+  },
+  {
+   "id": 1453,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24, 41 va 51-moddalari) Masala va uni tasdiqlaydigan subyektni moslashtiring.",
+    "payload": {
+     "left": [
+      "Ombudsman Devonining tuzilmasi va xodimlarining shtat birligi",
+      "Ombudsman Devoni to‘g‘risidagi nizom",
+      "Insonning konstitutsiyaviy huquqlari va erkinliklariga rioya etilishi bo‘yicha komissiya nizomi",
+      "Ombudsman qutisini o‘rnatish va undan foydalanish tartibi"
+     ],
+     "right": [
+      "Ombudsman",
+      "Ombudsman va Ichki ishlar vazirligi",
+      "Oliy Majlis palatalarining qo‘shma qarori",
+      "Oliy Majlis palatalarining Kengashlari"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "51-modda: «Ombudsman Devonining tuzilmasi va uning xodimlarining shtat birligi … Oliy Majlisi palatalarining qo‘shma qarori bilan tasdiqlanadi», «Ombudsman Devoni to‘g‘risidagi nizom Ombudsman tomonidan tasdiqlanadi». 41-modda: komissiyaning faoliyati palatalarning Kengashlari tasdiqlaydigan Nizom bilan belgilanadi. 24-modda: Ombudsman qutisini o‘rnatish, undan foydalanish tartibi «Ombudsman va … Ichki ishlar vazirligi tomonidan tasdiqlanadi».",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 24, 41, 51-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 51-modda: «…palatalarining qo‘shma qarori bilan tasdiqlanadi. Ombudsman Devoni to‘g‘risidagi nizom Ombudsman tomonidan tasdiqlanadi»; 41-modda: «…palatalarining Kengashlari tomonidan tasdiqlanadigan Nizom»; 24-modda: «…tartibi Ombudsman va … Ichki ishlar vazirligi tomonidan tasdiqlanadi»"
+  },
+  {
+   "id": 1483,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Ombudsman tomonidan murojaatlarni ko‘rib chiqish haqidagi qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) shikoyatlar og‘zaki, yozma yoki elektron shaklda berilishi mumkin",
+      "2) anonim murojaatlar Ombudsman tomonidan ko‘rib chiqilmaydi",
+      "3) arizalar va takliflar ham ushbu Qonunda shikoyatlar uchun nazarda tutilgan tartibda ko‘rib chiqiladi",
+      "4) nodavlat notijorat tashkilotining muayyan shaxs huquqlari buzilgani haqidagi shikoyati o‘sha shaxsning roziligisiz ham qabul qilinadi",
+      "5) Ombudsman sudning vakolatlari doirasiga kiradigan masalalarni ko‘rib chiqmaydi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "3, 4",
+      "1, 3",
+      "1, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: «Shikoyatlar og‘zaki, yozma yoki elektron shaklda berilishi mumkin», «Anonim murojaatlar Ombudsman tomonidan ko‘rib chiqilmaydi», Ombudsman «sudning vakolatlari doirasiga kiradigan masalalarni … ko‘rib chiqmaydi» (1, 2, 5 to‘g‘ri). 3-fikr xato: shikoyatlar ushbu Qonun tartibida, arizalar va takliflar esa “Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonunda belgilangan tartibda ko‘rib chiqiladi. 4-fikr xato: uchinchi shaxslarning, shu jumladan NNTlarning shikoyati huquqi buzilgan shaxsning roziligi bo‘lsagina qabul qilinadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 19-modda: «…shikoyatlarni ushbu Qonunda nazarda tutilgan tartibda, arizalar hamda takliflarni “Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi … Qonunida belgilangan tartibda ko‘rib chiqadi»; «…basharti ularning bunga roziligi bo‘lsa, qabul qiladi»; «Anonim murojaatlar … ko‘rib chiqilmaydi»"
+  },
+  {
+   "id": 1507,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Tergov hibsxonasida saqlanayotgan Rustam 2026-yil 12-mart kuni soat 10:00 da Ombudsman nomiga yozma shikoyat topshirdi. Hibsxona ma’muriyati bu murojaatni qanday tartibda yuborishi shart?",
+    "payload": {
+     "options": [
+      "Ko‘zdan kechirmay, muhrlangan holda, 22-mart soat 10:00 dan kechiktirmay",
+      "Muhrlangan holda, prokuror roziligi bilan, 17-mart soat 10:00 dan kechiktirmay",
+      "Ko‘zdan kechirmay, muhrlangan holda, 13-mart soat 10:00 dan kechiktirmay",
+      "Senzuradan o‘tkazib, ochiq holda, 15-mart soat 10:00 dan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-modda: «Ombudsman nomiga yuboriladigan murojaatlar senzuradan o‘tkazilmaydi»; ma’muriyat murojaatlarni «yigirma to‘rt soatdan kechiktirmay, muhrlangan tarzda yuboradi». Shikoyat 12-mart soat 10:00 da topshirilgani uchun eng kechi 13-mart soat 10:00 gacha yuborilishi kerak. Senzuradan o‘tkazish va ochiq yuborish qonunga zid. Prokuror roziligi talab qilinmaydi, 5 yoki 10 kunlik muddatlar esa 24 soatlik muddatdan uzun.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 23-modda: «Ombudsman nomiga yuboriladigan murojaatlar senzuradan o‘tkazilmaydi»; «…murojaatlarini Ombudsmanga yigirma to‘rt soatdan kechiktirmay, muhrlangan tarzda yuboradi»"
+  },
+  {
+   "id": 1531,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Toshkent shahar prokurori Ombudsmanning mansab vakolatini suiiste’mol qilgani haqidagi ma’lumotni tekshirib, unga nisbatan jinoyat ishi qo‘zg‘atish to‘g‘risida qaror chiqardi. Bu qaror haqida qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Qonunga zid: bunday ishni faqat Bosh prokuror qo‘zg‘atishi mumkin",
+      "Qonunga zid: bunday ishni faqat Oliy sud raisi qo‘zg‘atishi mumkin",
+      "Qonuniy: ish hodisa sodir bo‘lgan hududdagi prokuror tomonidan qo‘zg‘atiladi",
+      "Qonuniy: faqat Senat Raisini oldindan xabardor qilish talab etiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: «Ombudsmanga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin». Shu sababli shahar prokurorining qarori qonunga zid. Hududiy prokuror vakolati haqidagi variant 11-moddadagi maxsus qoidani inobatga olmaydi. Oliy sud raisi jinoyat ishi qo‘zg‘atmaydi. Senat Raisini xabardor qilish emas, jinoiy javobgarlikka tortish uchun Oliy Majlis palatalarining roziligi talab qilinadi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 11-modda: «Ombudsmanga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin»"
+  },
+  {
+   "id": 1567,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Ombudsman Dilnozaning shikoyatini ko‘rib chiqadimi?",
+    "payload": {
+     "options": [
+      "Yo‘q — shikoyat oxirgi qarordan keyin olti oy ichida berilishi kerak edi",
+      "Yo‘q — bir yillik muddat huquq buzilganini bilgan paytdan hisoblanadi",
+      "Ha — Ombudsmanga shikoyat berish muddati qonunda cheklanmagan",
+      "Ha — bir yillik muddat oxirgi qaror qabul qilingan paytdan hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "20-modda: Ombudsman shikoyatni huquq buzilgani ma’lum bo‘lgan paytdan yoki, agar murojaat etuvchi himoyaning boshqa vositalaridan foydalangan va qarorlardan qanoatlanmagan bo‘lsa, «oxirgi qaror qabul qilingan paytdan e’tiboran bir yil ichida» berilgan shikoyatlarni ko‘rib chiqadi. Dilnoza avval hokimlikka murojaat qilgan, oxirgi qaror 2025-yil 20-martda qabul qilingan; 2026-yil 10-fevralgacha bir yil o‘tmagan. Muddatni huquq buzilganini bilgan kundan hisoblash bu holatga mos emas. Olti oylik muddat qonunda yo‘q, muddat cheklanmagan degan fikr ham xato.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Dilnoza o‘z huquqi buzilganini 2024-yil 5-yanvarda bildi va avval tuman hokimligiga shikoyat qildi. Hokimlikning shikoyat bo‘yicha oxirgi qarori 2025-yil 20-martda qabul qilindi va Dilnozani qanoatlantirmadi. Dilnoza 2026-yil 10-fevralda Ombudsmanga shikoyat berdi."
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 20-modda: «…uning shikoyati bo‘yicha oxirgi qaror qabul qilingan paytdan e’tiboran bir yil ichida berilgan shikoyatlarni ko‘rib chiqadi»"
+  },
+  {
+   "id": 1585,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27, 29, 30 va 32-moddalari) Ombudsman hujjati va unga javob berish (xabar qilish) tartibini moslashtiring.",
+    "payload": {
+     "left": [
+      "Xulosa",
+      "Taqdimnoma",
+      "Talabnoma",
+      "Ogohlantirish"
+     ],
+     "right": [
+      "Ko‘rilgan choralar haqida, boshqa muddat belgilanmagan bo‘lsa, o‘n besh kundan kechiktirmay yozma xabar qilinadi",
+      "Ko‘rilgan choralar haqida, boshqa muddat belgilanmagan bo‘lsa, o‘n kundan kechiktirmay yozma xabar qilinadi",
+      "Uni olgan tashkilot bir oydan kechiktirmay asoslantirilgan javob yuboradi",
+      "E’lon qilingani haqida mansabdor shaxsning yuqori turuvchi organiga xabar qilinishi mumkin"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    "explanation": "27-modda: xulosani olgan tashkilot «bir oydan kechiktirmay asoslantirilgan javob yuborishi shart». 30-modda: taqdimnoma bo‘yicha ko‘rilgan choralar haqida «o‘n besh kundan kechiktirmay» xabar qilinadi. 32-modda: talabnoma bo‘yicha — «o‘n kundan kechiktirmay». 29-modda: Ombudsman mansabdor shaxsga ogohlantirish e’lon qilingani to‘g‘risida «uning yuqori turuvchi organiga (mansabdor shaxsiga) xabar qilishga haqli»; ogohlantirish uchun javob muddati belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 27, 29, 30, 32-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 27-modda: «…bir oydan kechiktirmay asoslantirilgan javob yuborishi shart»; 29-modda: «…yuqori turuvchi organiga (mansabdor shaxsiga) xabar qilishga haqli»; 30-modda: «…o‘n besh kundan kechiktirmay yozma shaklda xabar qilinishi kerak»; 32-modda: «…o‘n kundan kechiktirmay yozma shaklda xabar qilinishi kerak»"
+  },
+  {
+   "id": 1636,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Quyidagilardan qaysilari qonunda Ombudsmanning ta’sir choralari sifatida sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) ogohlantirish",
+      "2) taqdimnoma",
+      "3) protest",
+      "4) iltimosnoma",
+      "5) xulosa"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "28-modda: «Ogohlantirish, taqdimnoma, iltimosnoma va talabnoma Ombudsmanning ta’sir choralaridir». Shuning uchun ogohlantirish, taqdimnoma va iltimosnoma to‘g‘ri (1, 2, 4). Protest — “Prokuratura to‘g‘risida”gi Qonunning 37-moddasiga ko‘ra prokuror nazorati hujjati, Ombudsmanniki emas. Xulosa 27-moddada shikoyat natijalari bo‘yicha hujjat sifatida nazarda tutilgan, lekin 28-moddadagi ta’sir choralari ro‘yxatiga kirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 28-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 28-modda: «Ogohlantirish, taqdimnoma, iltimosnoma va talabnoma Ombudsmanning ta’sir choralaridir»"
+  },
+  {
+   "id": 1696,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Ombudsman 2026-yildagi faoliyati to‘g‘risidagi ma’ruzani Oliy Majlis palatalariga ko‘pi bilan qaysi sanagacha taqdim etishi kerak?",
+    "payload": {
+     "options": [
+      "2027-yil 31-yanvar",
+      "2027-yil 1-aprel",
+      "2027-yil 15-fevral",
+      "2027-yil 1-mart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: «Ombudsman har yili, hisobot yilidan keyingi yilning 15-fevralidan kechiktirmay … palatalariga o‘z faoliyati to‘g‘risida ma’ruza taqdim etadi». Hisobot yili 2026-yil bo‘lgani uchun ma’ruza 2027-yil 15-fevraldan kechiktirilmaydi. 1-mart va 1-aprel bu muddatdan kech. 31-yanvar qonunda belgilanmagan sana.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 14-modda: «Ombudsman har yili, hisobot yilidan keyingi yilning 15-fevralidan kechiktirmay … ma’ruza taqdim etadi»"
+  },
+  {
+   "id": 1736,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 57-moddasi) O‘RQ-1002-son Qonun qachondan e’tiboran kuchga kirgan?",
+    "payload": {
+     "options": [
+      "Rasmiy e’lon qilingan kundan e’tiboran",
+      "Senat ma’qullagan kundan e’tiboran",
+      "Keyingi yilning 1-yanvaridan e’tiboran",
+      "Rasmiy e’lon qilinganidan uch oy o‘tgach"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "57-modda: «Ushbu Qonun rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi». Qonun 2024-yil 15-noyabrda imzolangan va Qonunchilik ma’lumotlari milliy bazasida 18.11.2024 da e’lon qilingan. Uch oylik kechiktirish yoki keyingi yilning 1-yanvari qonunda belgilanmagan. Senat ma’qullashi qonunning kuchga kirish sanasi emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 57-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 57-modda: «Ushbu Qonun rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi»"
+  },
+  {
+   "id": 1865,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Ombudsmanni saylash tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) palatalarning saylash to‘g‘risidagi qarori deputatlar va senatorlar umumiy sonining uchdan ikki qismi ovozi bilan qabul qilinadi",
+      "2) Ombudsman lavozimiga nomzod palatalar ko‘rib chiqishi uchun Prezident tomonidan kiritiladi",
+      "3) vakolat muddati tugagan Ombudsman yangi Ombudsman saylanguniga qadar vazifasini bajarishni davom ettiradi",
+      "4) nomzod ko‘rib chiqilgach, palatalarning qarorlari Konstitutsiyaviy sudga yuboriladi",
+      "5) ayni bir shaxs Ombudsman lavozimiga surunkasiga ikki muddatdan ortiq saylanishi mumkin emas"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: nomzod palatalar ko‘rib chiqishi uchun «Prezidenti tomonidan kiritiladi»; Ombudsman «yangi Ombudsman saylanguniga qadar o‘z vazifasini bajarishni davom ettirib turadi»; «Ayni bir shaxs … surunkasiga ikki muddatdan ortiq saylanishi mumkin emas» (2, 3, 5 to‘g‘ri). 1-fikr xato: qaror deputatlar va senatorlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi, uchdan ikki qism emas. 4-fikr xato: palatalarning qarorlari Konstitutsiyaviy sudga emas, Prezidentga yuboriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 6-modda: «…Prezidenti tomonidan kiritiladi»; «…umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi»; «…qarorlari O‘zbekiston Respublikasi Prezidentiga yuboriladi»; «Ayni bir shaxs Ombudsman lavozimiga surunkasiga ikki muddatdan ortiq saylanishi mumkin emas»"
+  },
+  {
+   "id": 1876,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Ombudsman o‘rinbosari lavozimiga nomzodni palatalar ko‘rib chiqishi uchun kim kiritadi va o‘rinbosar qancha muddatga saylanadi?",
+    "payload": {
+     "options": [
+      "Senat Raisi taqdim etadi; yetti yil muddatga",
+      "Ombudsman taqdim etadi; besh yil muddatga",
+      "Prezident taqdim etadi; besh yil muddatga",
+      "Ombudsman taqdim etadi; Ombudsman vakolati tugaguncha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: «Ombudsman o‘rinbosari … Qonunchilik palatasi va Senati tomonidan besh yil muddatga saylanadi»; nomzod «Ombudsman tomonidan taqdim etiladi». Prezident nomzodni Ombudsmanning o‘zi uchun kiritadi (6-modda), o‘rinbosar uchun emas. O‘rinbosarning muddati Ombudsman vakolatiga bog‘lanmagan, alohida besh yil qilib belgilangan. Senat Raisi nomzod kiritmaydi, yetti yillik muddat ham yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 8-modda: «Ombudsman o‘rinbosari … besh yil muddatga saylanadi. Ombudsman o‘rinbosari lavozimiga nomzod … Ombudsman tomonidan taqdim etiladi»"
+  },
+  {
+   "id": 1887,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 54-moddasi) Ushbu Qonun bilan O‘zbekiston Respublikasining ___ qabul qilingan “Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi 392-I-sonli Qonuni o‘z kuchini yo‘qotgan deb topilgan.",
+    "payload": {
+     "options": [
+      "1995-yil 6-mayda",
+      "2001-yil 29-avgustda",
+      "1997-yil 24-aprelda",
+      "2000-yil 25-mayda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "54-modda: o‘z kuchini yo‘qotgan hujjatlar orasida «O‘zbekiston Respublikasining 1997-yil 24-aprelda qabul qilingan “Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi 392-I-sonli Qonuni» ko‘rsatilgan. Uning o‘rniga 2024-yil 15-noyabrdagi O‘RQ-1002-son Qonun qabul qilingan. Qolgan sanalarda 392-I-sonli Qonun qabul qilinmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 54-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 54-modda: «Quyidagilar o‘z kuchini yo‘qotgan deb topilsin: 1) O‘zbekiston Respublikasining 1997-yil 24-aprelda qabul qilingan “Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi 392-I-sonli Qonuni»"
+  },
+  {
+   "id": 1977,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Ombudsman jismoniy va yuridik shaxslarning murojaatlarini ko‘rib chiqish chog‘ida qaysi huquqlarga ega?",
+    "payload": {
+     "statements": [
+      "1) aniqlanishi lozim bo‘lgan masalalar yuzasidan tashkilotlar va mutaxassislarga xulosalar tayyorlashni topshirish",
+      "2) murojaatni mohiyatan hal qilishga vakolatli tashkilot yoki mansabdor shaxsga yuborish",
+      "3) murojaatni ko‘rib chiqishni sababini ko‘rsatmagan holda rad etish",
+      "4) mansabdor shaxslardan tushuntirishlar olish, qonunda nazarda tutilgan hollar bundan mustasno",
+      "5) murojaat bo‘yicha aybdor deb topilgan mansabdor shaxsga intizomiy jazo qo‘llash"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: Ombudsman «aniqlanishi lozim bo‘lgan masalalar yuzasidan tashkilotlar va mutaxassislarga xulosalar tayyorlashni topshirish», «murojaatni … vakolatli bo‘lgan tashkilotga yoki mansabdor shaxsga yuborish», «mansabdor shaxslardan tushuntirishlar olish» huquqiga ega (1, 2, 4 to‘g‘ri). 3-fikr xato: murojaatni ko‘rib chiqishni faqat «sababini ko‘rsatgan holda» rad etish mumkin. 5-fikr xato: Ombudsman intizomiy jazo qo‘llamaydi, u javobgarlikka tortish haqida faqat iltimosnoma kiritadi (31-modda).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 22-modda: «…xulosalar tayyorlashni topshirish; murojaatni uning mohiyatiga ko‘ra hal qilishga vakolatli bo‘lgan tashkilotga yoki mansabdor shaxsga yuborish; murojaatni ko‘rib chiqishni sababini ko‘rsatgan holda rad etish»"
+  },
+  {
+   "id": 2001,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Ombudsman Konstitutsiyaga muvofiq o‘zining qonun loyihalari bo‘yicha takliflarini tashabbus tartibida qaysi organga kiritishga haqli?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidentiga",
+      "Oliy Majlisning Senatiga",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasiga",
+      "Oliy Majlisning Qonunchilik palatasiga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "33-modda: «Ombudsman … qonunchilik takliflarini qonunchilik tashabbusi tartibida O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga kiritishga haqli». Qonun loyihalari Senatga emas, Qonunchilik palatasiga kiritiladi. Prezident va Vazirlar Mahkamasiga Ombudsman maxsus ma’ruza taqdim etishi mumkin (15-modda), lekin qonunchilik tashabbusi ularga yo‘naltirilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 33-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 33-modda: «…qonunchilik takliflarini qonunchilik tashabbusi tartibida O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasiga kiritishga haqli»"
+  },
+  {
+   "id": 2008,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Jazoni ijro etish muassasalarida o‘rnatilgan Ombudsman qutisi kim tomonidan va qanday davriylikda ochiladi?",
+    "payload": {
+     "options": [
+      "Hududiy prokuror yoki uning yordamchisi, bir oyda kamida bir marta",
+      "Faqat Ombudsman yoki uning Devoni xodimlari, bir oyda kamida bir marta",
+      "Faqat Ombudsman yoki uning Devoni xodimlari, har chorakda kamida bir marta",
+      "Muassasa ma’muriyati Ombudsman vakili ishtirokida, haftada bir marta"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-modda: «Ombudsman qutisi faqat Ombudsman yoki uning Devoni xodimlari tomonidan bir oyda kamida bir marta ochiladi». Muassasa ma’muriyati va prokuror qutini ochish huquqiga ega emas. Haftalik yoki choraklik davriylik qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 24-modda: «Ombudsman qutisi faqat Ombudsman yoki uning Devoni xodimlari tomonidan bir oyda kamida bir marta ochiladi»"
+  },
+  {
+   "id": 2108,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Ombudsmanning huquqiy maqomi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ombudsman mansabdor shaxs hisoblanadi",
+      "2) Ombudsman o‘z faoliyatida Oliy Majlis Senatiga bo‘ysunadi",
+      "3) Ombudsman inson huquqlari to‘g‘risidagi qonunchilikka rioya etilishi ustidan parlament nazoratini amalga oshiradi",
+      "4) Ombudsman nazorati faqat davlat organlariga tatbiq etiladi, korxona va muassasalar undan tashqarida",
+      "5) Ombudsman milliy institut sifatida huquqlarni himoya qilishning mavjud shakllari va vositalarini to‘ldiradi"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-modda: Ombudsman «mansabdor shaxs bo‘lib», inson huquqlari to‘g‘risidagi qonunchilikka rioya etilishi ustidan «parlament nazoratini amalga oshiradi», «inson huquqlari bo‘yicha milliy institut sifatida … himoya qilishning mavjud shakllari hamda vositalarini to‘ldiradi» (1, 3, 5 to‘g‘ri). 2-fikr xato: Ombudsman faoliyatini «faqat qonunga bo‘ysungan holda» amalga oshiradi. 4-fikr xato: nazorat davlat organlari bilan birga korxonalar, muassasalar, tashkilotlar va mansabdor shaxslarga ham tatbiq etiladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 2-modda: «…mansabdor shaxs bo‘lib, u davlat organlari, … korxonalar, muassasalar, tashkilotlar … tomonidan … parlament nazoratini amalga oshiradi»; «…faqat qonunga bo‘ysungan holda amalga oshiradi»"
+  },
+  {
+   "id": 2151,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 42-moddasi) Ombudsman fuqaroning uy-joy huquqi buzilgani haqidagi shikoyat bo‘yicha tuman hokimligidan hujjatlarni so‘radi. Hokim o‘rinbosari hujjatlarni “ichki foydalanish uchun” degan bahona bilan bermadi va Ombudsmanni qabul qilishni ikki haftaga keyinga surdi. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Hujjatlar taqdim etilishi va u darhol qabul qilinishi shart edi",
+      "Hujjatlar faqat sud so‘rovi bilan beriladi, qabul umumiy navbatda bo‘ladi",
+      "Hujjatlar taqdim etilishi shart, ammo qabul vaqtini rahbar o‘zi belgilaydi",
+      "Hujjatlar faqat prokuror roziligi bilan, qabul esa yozma so‘rov asosida beriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "42-modda: tashkilotlar va mansabdor shaxslar Ombudsman so‘ragan hujjatlar va materiallarni «taqdim etishi shart»; Ombudsman rahbarlar tomonidan «darhol qabul qilinish huquqidan foydalanadi»; uning faoliyatiga to‘sqinlik qilish javobgarlikka sabab bo‘ladi. “Ichki foydalanish uchun” belgisi davlat siri yoki qonun bilan qo‘riqlanadigan sir hisoblanmaydi. Sud so‘rovi yoki prokuror roziligi talabi qonunda yo‘q, qabul vaqtini rahbar o‘z xohishiga ko‘ra belgilay olmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 42-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 42-modda: «Tashkilotlar va mansabdor shaxslar … Ombudsman tomonidan so‘ralgan hujjatlarni … taqdim etishi shart. Ombudsman … darhol qabul qilinish huquqidan foydalanadi»; «Ombudsmanning faoliyatiga to‘sqinlik qilish belgilangan tartibda javobgarlikka sabab bo‘ladi»"
+  },
+  {
+   "id": 2167,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 47-moddasi) Ombudsman o‘rinbosari 2026-yil 14-may kuni soat 23:00 da tergov hibsxonasiga avvaldan ogohlantirmay monitoring tashrifi bilan keldi. Hibsxona boshlig‘i “tashrif kelishilmagan, ish vaqti tugagan” deb uni ichkariga kiritmadi. Boshliqning harakati qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Qonuniy — tungi tashrifga faqat Ombudsmanning shaxsan o‘ziga ruxsat berilgan",
+      "Qonuniy — tashrif haqida ma’muriyatga kamida bir sutka oldin xabar berilishi kerak",
+      "Qonunga zid — biroq o‘rinbosar faqat prokuror hamrohligida kira olardi",
+      "Qonunga zid — tashrif istalgan vaqtda, dastlab xabar bermasdan amalga oshiriladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "47-modda: «Ombudsman, uning o‘rinbosari va mintaqaviy vakillari harakatlanish erkinligi cheklangan shaxslar saqlanadigan joylarga istalgan vaqtda, moneliksiz va dastlab xabar bermasdan monitoring tashriflarini amalga oshiradi». Tergov hibsxonasi bunday joylar qatoriga kiradi (10-modda). Oldindan xabar berish, faqat Ombudsmanning o‘ziga tungi tashrif huquqi yoki prokuror hamrohligi talablari qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 47-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 47-modda: «…harakatlanish erkinligi cheklangan shaxslar saqlanadigan joylarga istalgan vaqtda, moneliksiz va dastlab xabar bermasdan monitoring tashriflarini amalga oshiradi»"
+  },
+  {
+   "id": 2184,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43-moddasi) Ombudsmanning viloyatdagi mintaqaviy vakili kim tomonidan tayinlanadi va kimga hisobdor?",
+    "payload": {
+     "options": [
+      "Ombudsman taqdimiga ko‘ra hokim tayinlaydi; hokimga hisobdor",
+      "Ombudsman tayinlaydi; bevosita Ombudsmanga hisobdor",
+      "Senat Kengashi tayinlaydi; bevosita Senatga hisobdor",
+      "Viloyat Kengashi tayinlaydi; Ombudsmanga va hokimga hisobdor"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "43-modda: «Mintaqaviy vakil Ombudsman tomonidan tayinlanadi»; «Mintaqaviy vakil bevosita Ombudsmanga hisobdordir». Mahalliy davlat hokimiyati organlari uning faoliyatiga faqat ko‘maklashadi, ular tayinlamaydi va hisob olmaydi. Senat Kengashi mintaqaviy vakilni tayinlamaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 43-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 43-modda: «Mintaqaviy vakil Ombudsman tomonidan tayinlanadi. … Mintaqaviy vakil bevosita Ombudsmanga hisobdordir. Mahalliy davlat hokimiyati organlari mintaqaviy vakil faoliyatiga ko‘maklashadi»"
+  },
+  {
+   "id": 2302,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35, 36, 37 va 40-moddalari) Ombudsmanning hamkorlik subyekti va qonunda nazarda tutilgan hamkorlik shaklini moslashtiring.",
+    "payload": {
+     "left": [
+      "Oliy Majlis palatalarining qo‘mitalari",
+      "O‘zbekiston Respublikasi Konstitutsiyaviy sudi",
+      "O‘zbekiston Respublikasi Oliy sudi Plenumi",
+      "Inson huquqlarini himoya qilish bo‘yicha xalqaro tashkilotlar"
+     ],
+     "right": [
+      "Ularga a’zo bo‘lib kirishga haqli",
+      "Inson huquqlari masalalari bo‘yicha majlislarida qatnashib, qonunchilikni qo‘llash yuzasidan fikr bildiradi",
+      "Davlat organlari rahbarlarining axborotini eshitish taklifi bilan murojaat qiladi",
+      "Unga qonunga muvofiq murojaat qiladi, majlislarida barcha masalalar yuzasidan fikr bildiradi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    "explanation": "35-modda: Ombudsman «davlat organlari rahbarlarining axborotini eshitish masalasini ko‘rib chiqish to‘g‘risidagi taklif bilan» palatalar qo‘mitalariga murojaat qilishi mumkin. 36-modda: Konstitutsiyaviy sudga murojaat qilish huquqiga ega va uning majlislarida «barcha masalalar yuzasidan» nuqtai nazarini bayon etadi. 37-modda: Oliy sud Plenumining inson huquqlarini himoya qilish masalalari bo‘yicha majlislarida qatnashib, qonunchilikning qo‘llanilishi yuzasidan fikr bildiradi. 40-modda: xalqaro tashkilotlarga «a’zo bo‘lib kirishga» haqli.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 35, 36, 37, 40-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 35-modda: «…davlat organlari rahbarlarining axborotini eshitish masalasini ko‘rib chiqish to‘g‘risidagi taklif bilan … qo‘mitalariga murojaat qilishi mumkin»; 36-modda: «…Konstitutsiyaviy sudiga murojaat qilish huquqiga ega»; 37-modda: «…Oliy sudi Plenumining inson huquqlari … masalalari bo‘yicha majlislarida ishtirok etishga»; 40-modda: «…xalqaro tashkilotlarga a’zo bo‘lib kirishga … haqli»"
+  },
+  {
+   "id": 2317,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Quyidagilardan qaysilari qonunda Ombudsmanning majburiyatlari sifatida belgilangan?",
+    "payload": {
+     "statements": [
+      "1) tashkilotlar va mansabdor shaxslarning o‘z vakolatlari doirasidagi faoliyatiga aralashmaslik",
+      "2) har bir shikoyat bo‘yicha sudga da’vo bilan murojaat qilish",
+      "3) murojaat etuvchiga murojaatini ko‘rib chiqish natijalarini ma’lum qilish",
+      "4) har chorakda Prezidentga o‘z faoliyati haqida hisobot berish",
+      "5) davlat sirlari va qonun bilan qo‘riqlanadigan boshqa sirni muhofaza qilish talablariga rioya etish"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: Ombudsman «tashkilotlar va mansabdor shaxslarning o‘z vakolatlari doirasida amalga oshirilayotgan faoliyatiga aralashmasligi», «davlat sirlarini yoki … boshqa sirni … muhofaza qilish to‘g‘risidagi qonunchilik talablariga rioya etishi», «murojaat etuvchiga uning murojaatini ko‘rib chiqish natijalarini ma’lum qilishi shart» (1, 3, 5 to‘g‘ri). 2-fikr xato: sudga murojaat qilish 12 va 26-moddalarga ko‘ra Ombudsmanning huquqi, har bir shikoyat bo‘yicha majburiyati emas. 4-fikr xato: Ombudsman har yili Oliy Majlis palatalariga ma’ruza taqdim etadi (14-modda), Prezidentga choraklik hisobot berish qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 13-modda: «…faoliyatiga aralashmasligi; davlat sirlarini yoki qonun bilan qo‘riqlanadigan boshqa sirni … rioya etishi; murojaat etuvchiga uning murojaatini ko‘rib chiqish natijalarini ma’lum qilishi shart»"
+  },
+  {
+   "id": 2359,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29, 30, 31 va 32-moddalari) Ombudsmanning ta’sir chorasi va uning mazmunini moslashtiring.",
+    "payload": {
+     "left": [
+      "Ogohlantirish",
+      "Taqdimnoma",
+      "Iltimosnoma",
+      "Talabnoma"
+     ],
+     "right": [
+      "Harakatida huquq buzilishi aniqlangan shaxslarni javobgarlikka tortish haqida tashkilotlarga kiritiladi",
+      "Monitoring tashriflarida aniqlangan qiynoqqa solish hollarini bartaraf etish va oldini olish uchun kiritiladi",
+      "Qonunchilik buzilishiga yo‘l qo‘ymaslik haqida tashkilot va mansabdor shaxslarga yozma e’lon qilinadi",
+      "Aniqlangan buzilishlar, ularning sabablari va shart-sharoitlarini bartaraf etish haqida rahbarga kiritiladi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "29-modda: ogohlantirish qonunchilik buzilishiga yo‘l qo‘ymaslik haqida «yozma ravishda e’lon qilinadi». 30-modda: taqdimnoma «aniqlangan buzilishlarini, ularga imkon beruvchi sabablar va shart-sharoitlarni bartaraf etish haqida» tashkilot rahbarlariga kiritiladi. 31-modda: iltimosnoma huquq buzilishi aniqlangan shaxslarni «javobgarlikka tortish to‘g‘risida» kiritiladi. 32-modda: talabnoma monitoring tashriflarida aniqlangan qiynoqqa solish hollarini bartaraf etish va oldini olish maqsadida kiritiladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 29–32-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 29-modda: «…ogohlantirish … yozma ravishda e’lon qilinadi»; 30-modda: «…sabablar va shart-sharoitlarni bartaraf etish haqidagi … taqdimnoma»; 31-modda: «…javobgarlikka tortish to‘g‘risida … iltimosnoma kiritiladi»; 32-modda: «…monitoring tashriflari davomida aniqlangan qiynoqqa solish hollarini bartaraf etish … talabnoma kiritiladi»"
+  },
+  {
+   "id": 2361,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 48-moddasi) Qiynoqqa solish hollarining oldini olish bo‘yicha Jamoatchilik guruhi a’zolarining kamida ___ foizini ayollar tashkil etishi kerak.",
+    "payload": {
+     "options": [
+      "qirq",
+      "yigirma besh",
+      "o‘ttiz",
+      "ellik"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "48-modda: «Bunda Jamoatchilik guruhi a’zolarining kamida qirq foizini ayollar tashkil etishi kerak». Guruhlar Ombudsman tomonidan tashkil etiladi va, qoida tariqasida, milliy institutlar ekspertlari, NNT va fuqarolik jamiyati institutlari vakillaridan shakllantiriladi. O‘ttiz, ellik va yigirma besh foizlik ulushlar qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 48-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 48-modda: «…Jamoatchilik guruhi a’zolarining kamida qirq foizini ayollar tashkil etishi kerak»"
+  },
+  {
+   "id": 2371,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 52-moddasi) Ombudsman va uning o‘rinbosari O‘zbekiston Respublikasi hududida havo, temir yo‘l va avtomobil transportida (bundan ___ mustasno) imtiyozli yurish huquqiga ega.",
+    "payload": {
+     "options": [
+      "shaharlararo avtobuslar va daryo transporti",
+      "xalqaro aviareyslar va tezyurar poyezdlar",
+      "metropoliten va shahar elektr transporti",
+      "taksi va shahar yo‘lovchilar transporti"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "52-modda: Ombudsman va uning o‘rinbosari «havo, temir yo‘l, avtomobil yo‘lovchilar transportida (bundan taksi va shahar yo‘lovchilar transporti mustasno) imtiyozli yurish huquqiga ega». Istisno faqat taksi va shahar yo‘lovchilar transportiga taalluqli. Xalqaro aviareyslar, tezyurar poyezdlar yoki shaharlararo avtobuslar alohida istisno qilinmagan; metropoliten esa “shahar yo‘lovchilar transporti” tushunchasidan tashqari alohida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 52-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 52-modda: «…havo, temir yo‘l, avtomobil yo‘lovchilar transportida (bundan taksi va shahar yo‘lovchilar transporti mustasno) imtiyozli yurish huquqiga ega»"
+  },
+  {
+   "id": 2406,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Quyidagi holatlardan qaysilari Ombudsmanni lavozimidan muddatidan ilgari ozod qilish uchun asos bo‘ladi?",
+    "payload": {
+     "statements": [
+      "1) unga nisbatan sudning ayblov hukmi qonuniy kuchga kirgani",
+      "2) unga nisbatan Bosh prokuror tomonidan jinoyat ishi qo‘zg‘atilgani",
+      "3) sog‘lig‘i barqaror buzilgani tibbiyot muassasasining xulosasi bilan tasdiqlangani",
+      "4) O‘zbekiston Respublikasi fuqaroligini yo‘qotgani",
+      "5) Oliy Majlis palatalari uning yillik ma’ruzasini qoniqarsiz deb topgani"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "3, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: Ombudsman palatalar tomonidan muddatidan ilgari ozod qilinishi mumkin, jumladan «unga nisbatan sudning ayblov hukmi qonuniy kuchga kirgan», «sog‘lig‘i holati barqaror tarzda buzilgan va bu tibbiyot muassasasi … xulosa bilan tasdiqlangan», «O‘zbekiston Respublikasi fuqaroligini yo‘qotgan» taqdirda (1, 3, 4 to‘g‘ri). 2-fikr xato: jinoyat ishining qo‘zg‘atilishi emas, ayblov hukmining qonuniy kuchga kirishi asos bo‘ladi. 5-fikr xato: ma’ruzaning qoniqarsiz deb topilishi 9-moddadagi asoslar ro‘yxatida yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 9-modda: «unga nisbatan sudning ayblov hukmi qonuniy kuchga kirgan taqdirda; … sog‘lig‘i holati barqaror tarzda buzilgan …; u O‘zbekiston Respublikasi fuqaroligini yo‘qotgan taqdirda»"
+  },
+  {
+   "id": 2414,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagi O‘zbekiston Respublikasi fuqarolaridan qaysi biri saylanish kunidagi holatiga ko‘ra Ombudsman lavozimiga saylanishi mumkin?",
+    "payload": {
+     "options": [
+      "Nodira — 28 yosh, respublika hududida so‘nggi 3 yil muqim yashaydi",
+      "Jasur — 45 yosh, respublika hududida so‘nggi 4 yil muqim yashaydi",
+      "Aziz — 31 yosh, respublika hududida so‘nggi 6 yil muqim yashaydi",
+      "Malika — 29 yosh, respublika hududida so‘nggi 9 yil muqim yashaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: «Saylanish kuni o‘ttiz yoshga to‘lgan, kamida besh yil O‘zbekiston Respublikasi hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi Ombudsman lavozimiga saylanishi mumkin». Aziz ikkala shartga javob beradi. Malika 30 yoshga to‘lmagan, Jasur besh yil muqim yashamagan, Nodira esa ikkala talabga ham javob bermaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 5-modda: «Saylanish kuni o‘ttiz yoshga to‘lgan, kamida besh yil O‘zbekiston Respublikasi hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi Ombudsman lavozimiga saylanishi mumkin»"
+  },
+  {
+   "id": 2451,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Ombudsmanning huquqlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) inson huquqlarini buzgan mansabdor shaxsni lavozimidan chetlashtirish",
+      "2) tashkilotlarga va mansabdor shaxslar huzuriga moneliksiz kirish",
+      "3) tashkilot rahbarlariga ko‘rib chiqilishi majburiy bo‘lgan taqdimnomalar kiritish",
+      "4) inson huquqlari buzilishi faktlari bo‘yicha jinoyat ishi qo‘zg‘atish",
+      "5) fuqarolarning buzilgan huquqlarini himoya qilish to‘g‘risidagi arizalar va da’volar bilan sudlarga murojaat etish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: Ombudsman «tashkilotlarga va mansabdor shaxslar huzuriga moneliksiz kirish», tashkilotlar rahbarlariga «ko‘rib chiqilishi majburiy bo‘lgan taqdimnomalar kiritish», «arizalar hamda da’volar bilan sudlarga murojaat etish» huquqiga ega (2, 3, 5 to‘g‘ri). 1-fikr xato: Ombudsman mansabdor shaxsni lavozimidan chetlashtira olmaydi, faqat javobgarlikka tortish haqida iltimosnoma kiritadi. 4-fikr xato: Ombudsman jinoyat ishi qo‘zg‘atish vakolatiga ega emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 12-modda: «tashkilotlarga va mansabdor shaxslar huzuriga moneliksiz kirish; … ko‘rib chiqilishi majburiy bo‘lgan taqdimnomalar kiritish; … javobgarlikka tortish to‘g‘risida … iltimosnoma kiritish; … arizalar hamda da’volar bilan sudlarga murojaat etish»"
+  },
+  {
+   "id": 2752,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Ombudsman lavozimiga saylangan Bahodir quyidagi faoliyatni davom ettirmoqchi. Ulardan qaysilari qonunga ko‘ra Ombudsman lavozimiga nomuvofiq?",
+    "payload": {
+     "statements": [
+      "1) universitetda haq evaziga ma’ruzalar o‘qish",
+      "2) “Baraka” MChJda haq evaziga yuridik maslahatchi bo‘lish",
+      "3) siyosiy partiya a’zoligini to‘xtatmay, partiya kengashi ishida qatnashish",
+      "4) haq evaziga ilmiy monografiya yozib nashr ettirish"
+     ],
+     "options": [
+      "3, 4",
+      "1, 2",
+      "1, 4",
+      "2, 3"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: Ombudsman «siyosiy partiyaga a’zolikni yoki unda ishtirok etishni o‘z vakolatlari muddatiga to‘xtatib turishi yoxud tugatishi shart» va «ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishi mumkin emas». MChJda haq evaziga maslahatchilik (2) va partiya ishida qatnashish (3) nomuvofiq. Universitetda dars berish — pedagogik (1), monografiya yozish — ilmiy faoliyat (4), ular haq evaziga bo‘lsa ham ruxsat etiladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 7-modda: «Ombudsman siyosiy partiyaga a’zolikni yoki unda ishtirok etishni … to‘xtatib turishi yoxud tugatishi shart. Ombudsman ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishi mumkin emas»"
+  },
+  {
+   "id": 2767,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Ombudsman faoliyatining ochiqligini ta’minlash doirasida qonun unga qanday imkoniyat beradi?",
+    "payload": {
+     "options": [
+      "Ommaviy axborot vositalariga litsenziya berish va uni bekor qilish",
+      "O‘z matbuot organini ta’sis etish va boshqa nashrlarga hammuassis bo‘lish",
+      "Davlat telekanallarida har oy majburiy efir vaqtiga ega bo‘lish",
+      "Ommaviy axborot vositalari materiallarini nashrdan oldin ko‘rib chiqish"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: «Ombudsman o‘z matbuot organini ta’sis etishi va boshqa matbuot nashrlarining hammuassisi bo‘lishi mumkin»; u faoliyati haqidagi axborotni rasmiy veb-saytiga joylashtiradi va ma’ruzani OAVda e’lon qiladi. OAVga litsenziya berish yoki materiallarni oldindan ko‘rib chiqish Ombudsman vakolatiga kirmaydi. Majburiy efir vaqti qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 17-modda: «Ombudsman o‘z matbuot organini ta’sis etishi va boshqa matbuot nashrlarining hammuassisi bo‘lishi mumkin»"
+  },
+  {
+   "id": 2784,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Quyidagilardan qaysilari qonunda Ombudsmanning asosiy vazifalari sifatida belgilangan?",
+    "payload": {
+     "statements": [
+      "1) jismoniy va yuridik shaxslarning huquqlari buzilishi to‘g‘risidagi murojaatlarini ko‘rib chiqish",
+      "2) tadbirkorlik subyektlari o‘rtasidagi iqtisodiy nizolarni hal qilish",
+      "3) harakatlanish erkinligi cheklangan shaxslar saqlanadigan joylarda qiynoqqa solish hollarining oldini olish choralarini ko‘rish",
+      "4) inson huquqlari va erkinliklari sohasidagi xalqaro hamkorlikni rivojlantirish",
+      "5) sud hujjatlarining qonuniyligini tekshirish va ularni bekor qilish"
+     ],
+     "options": [
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 3, 4",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: asosiy vazifalar qatorida «jismoniy va yuridik shaxslarning … murojaatlarini ko‘rib chiqish», harakatlanish erkinligi cheklangan joylarda «qiynoqqa solish … hollarining oldini olish bo‘yicha tegishli choralar ko‘rish», «inson huquqlari va erkinliklari sohasidagi xalqaro hamkorlikni rivojlantirish» bor (1, 3, 4 to‘g‘ri). 2-fikr xato: tijorat nizolarini hal qilish Ombudsman vazifasi emas, sud vakolatidagi masalalarni u ko‘rmaydi (19-modda). 5-fikr xato: Ombudsman sud hujjatlarini bekor qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 10-modda: «…murojaatlarini ko‘rib chiqish; … qiynoqqa solish … hollarining oldini olish bo‘yicha tegishli choralar ko‘rish; … inson huquqlari va erkinliklari sohasidagi xalqaro hamkorlikni rivojlantirish»"
+  },
+  {
+   "id": 2851,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Toshkentda vaqtincha turgan Qozog‘iston fuqarosi Erlan va fuqaroligi bo‘lmagan shaxs Anvar tuman ichki ishlar bo‘limi xodimlarining harakatlari ustidan Ombudsmanga shikoyat berdi. Ombudsman bu shikoyatlar bo‘yicha qanday yo‘l tutadi?",
+    "payload": {
+     "options": [
+      "Ikkala shikoyatni ham ko‘rib chiqadi va o‘z tekshiruvini o‘tkazishga haqli",
+      "Faqat Qozog‘iston elchixonasi orqali kelsa, Erlanning shikoyatini ko‘radi",
+      "Faqat Erlanning shikoyatini ko‘radi, Anvarnikini qabul qilmaydi",
+      "Ikkala shikoyatni qabul qilmay, Tashqi ishlar vazirligiga yuboradi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: Ombudsman O‘zbekiston fuqarolarining, «O‘zbekiston Respublikasi hududida turgan chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning» tashkilotlar yoki mansabdor shaxslarning harakatlari ustidan bergan shikoyatlarini ko‘rib chiqadi va o‘z tekshiruvini o‘tkazishga haqli. Ichki ishlar bo‘limi xodimlari mansabdor shaxslar bo‘lgani uchun ikkala shikoyat ham ko‘riladi. Fuqaroligi bo‘lmagan shaxsni istisno qilish, TIVga yuborish yoki elchixona orqali murojaat talabi qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 19-modda: «Ombudsman O‘zbekiston Respublikasi fuqarolarining, O‘zbekiston Respublikasi hududida turgan chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning … shikoyatlarini ko‘rib chiqadi hamda o‘z tekshiruvini o‘tkazish huquqiga ega»"
+  },
+  {
+   "id": 2900,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Ombudsmanning daxlsizlik huquqi haqidagi qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) Ombudsman Oliy Majlis palatalarining roziligisiz ushlab turilishi yoki qamoqqa olinishi mumkin emas",
+      "2) Ombudsmanni sud tartibida beriladigan ma’muriy jazoga tortish uchun Prezidentning roziligi talab etiladi",
+      "3) Ombudsmanning yukini va shaxsiy transport vositasini ko‘zdan kechirishga yo‘l qo‘yilmaydi",
+      "4) daxlsizlik huquqi Ombudsmanning vakolat muddati tugaganidan keyin ham umrbod saqlanadi",
+      "5) Ombudsmanni majburiy keltirishga yo‘l qo‘yilmaydi"
+     ],
+     "options": [
+      "1, 4",
+      "1, 3",
+      "3, 5",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11-modda: Ombudsman «o‘z vakolatlari muddati mobaynida daxlsizlik huquqidan foydalanadi», palatalarning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi yoki sud tartibida beriladigan ma’muriy jazoga tortilishi mumkin emas; uni majburiy keltirish, yukini va transport vositalarini ko‘zdan kechirishga yo‘l qo‘yilmaydi (1, 3, 5 to‘g‘ri). 2-fikr xato: rozilikni Prezident emas, Oliy Majlis palatalari beradi. 4-fikr xato: daxlsizlik umrbod emas, faqat vakolat muddati mobaynida amal qiladi.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 11-modda: «Ombudsman o‘z vakolatlari muddati mobaynida daxlsizlik huquqidan foydalanadi va u … Oliy Majlisi palatalarining roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi yoki unga sud tartibida beriladigan ma’muriy jazoga tortilishi mumkin emas»; «Ombudsmanni majburiy keltirishga … yukini, shaxsiy va xizmat transport vositalarini … ko‘zdan kechirishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 2941,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Ombudsmanga O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Spikeri va ___ tomonidan imzolanadigan guvohnoma beriladi.",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "Senatining Raisi",
+      "Vazirlar Mahkamasi raisi",
+      "Konstitutsiyaviy sud raisi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: «Ombudsmanga … Qonunchilik palatasining Spikeri va … Oliy Majlisi Senatining Raisi tomonidan imzolanadigan guvohnoma beriladi». Ombudsman guvohnomadan vakolatlari muddati mobaynida foydalanadi. Prezident nomzodni kiritadi (6-modda), lekin guvohnomani imzolamaydi. Konstitutsiyaviy sud raisi va Vazirlar Mahkamasi raisi bu jarayonda ishtirok etmaydi. Mintaqaviy vakilning guvohnomasini esa Ombudsman imzolaydi (43-modda).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 2-modda: «Ombudsmanga O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasining Spikeri va O‘zbekiston Respublikasi Oliy Majlisi Senatining Raisi tomonidan imzolanadigan guvohnoma beriladi»"
+  },
+  {
+   "id": 2977,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Ombudsman murojaatlarni ko‘rib chiqish va huquq buzilishi hollarini o‘z tashabbusiga ko‘ra tekshirish bilan bog‘liq materiallarni qanday davriylikda umumlashtirib boradi?",
+    "payload": {
+     "options": [
+      "Har yili",
+      "Har oyda",
+      "Har chorakda",
+      "Har yarim yilda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "35-modda: Ombudsman shu materiallarni «har chorakda umumlashtirib boradi». Umumlashtirish natijalariga ko‘ra u palatalar qo‘mitalariga davlat organlari rahbarlarining axborotini eshitish taklifi bilan murojaat qilishi mumkin. Har yili esa faoliyati to‘g‘risidagi ma’ruza taqdim etiladi (14-modda), oylik yoki yarim yillik umumlashtirish qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/7172667 (O‘RQ-1002, 15.11.2024) 35-modda: «…tekshirish bilan bog‘liq materiallarni har chorakda umumlashtirib boradi»"
+  },
+  {
+   "id": 172,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Bosh prokuratura huzuridagi Iqtisodiy jinoyatlarga qarshi kurashish departamenti haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Departament boshlig‘i maqomi va mehnatga haq to‘lash shartlari bo‘yicha Bosh prokuror o‘rinbosariga tenglashtirilgan",
+      "2) Departament boshlig‘ini Bosh prokuror o‘z buyrug‘i bilan lavozimga tayinlaydi",
+      "3) Departament boshlig‘ining o‘rinbosarlarini Departament boshlig‘ining taqdimnomasiga binoan Bosh prokuror tayinlaydi",
+      "4) Departamentning hududiy boshqarmalari boshliqlarini Departament boshlig‘i Bosh prokuror ishtirokisiz tayinlaydi",
+      "5) Departament boshlig‘i Bosh prokurorning taqdimnomasiga binoan Prezident tomonidan lavozimidan ozod etiladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "3, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-modda: Departament boshlig‘i maqomi, mehnatga haq to‘lash shartlari bo‘yicha «Bosh prokurori o‘rinbosariga tenglashtirilgan», u «Bosh prokurorining taqdimnomasiga binoan … Prezidenti tomonidan lavozimga tayinlanadi va lavozimidan ozod etiladi»; o‘rinbosarlarini Departament boshlig‘i taqdimnomasiga binoan Bosh prokuror tayinlaydi (1, 3, 5 to‘g‘ri). 2-fikr xato: boshliqni Bosh prokuror emas, Prezident tayinlaydi. 4-fikr xato: hududiy boshqarmalar boshliqlarini Departament boshlig‘ining taqdimnomasiga binoan Bosh prokuror tayinlaydi.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 18-modda: «…Bosh prokurori o‘rinbosariga tenglashtirilgan, … Bosh prokurorining taqdimnomasiga binoan … Prezidenti tomonidan lavozimga tayinlanadigan va lavozimidan ozod etiladigan Departament boshlig‘i rahbarlik qiladi»; «Departament boshlig‘ining o‘rinbosarlari Departament boshlig‘ining taqdimnomasiga binoan … Bosh prokurori tomonidan lavozimga tayinlanadi»"
+  },
+  {
+   "id": 208,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Harbiy va Transport prokuraturalari rahbarlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Harbiy prokurorni Bosh prokuror o‘z buyrug‘i bilan lavozimga tayinlaydi",
+      "2) Harbiy prokuror lavozimiga ko‘ra Bosh prokurorning o‘rinbosari hisoblanadi",
+      "3) Transport prokurorini Bosh prokuror lavozimga tayinlaydi va lavozimdan ozod etadi",
+      "4) Harbiy prokuror Oliy Majlis Senatiga bo‘ysunadi va uning oldida hisobdor",
+      "5) Harbiy prokurorning birinchi o‘rinbosari va o‘rinbosarlarini Bosh prokuror tayinlaydi"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-modda: Harbiy prokuraturaga «lavozimiga ko‘ra … Bosh prokurorining o‘rinbosari bo‘lgan … Harbiy prokurori boshchilik qiladi»; Transport prokurori Bosh prokuror tomonidan tayinlanadi va ozod etiladi; Harbiy prokurorning birinchi o‘rinbosari va o‘rinbosarlarini Bosh prokuror tayinlaydi (2, 3, 5 to‘g‘ri). 1-fikr xato: Harbiy prokuror «Bosh prokurorining taqdimiga binoan … Prezidenti tomonidan» tayinlanadi. 4-fikr xato: bu prokurorlar Senatga emas, Bosh prokurorga bo‘ysunadi va uning oldida hisobdor.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 16-modda: «…Harbiy prokuraturasiga lavozimiga ko‘ra … Bosh prokurorining o‘rinbosari bo‘lgan … Harbiy prokurori boshchilik qiladi. Mazkur prokurorlar … Bosh prokuroriga bo‘ysunadi»; «…Transport prokurori … Bosh prokurori tomonidan lavozimga tayinlanadi … Harbiy prokurori … Bosh prokurorining taqdimiga binoan … Prezidenti tomonidan lavozimga tayinlanadi»"
+  },
+  {
+   "id": 287,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 51-moddasi) Prokuratura tergovchisi Aziz xizmat vazifasini bajarish chog‘ida olgan jarohati tufayli kelgusida kasbiga doir faoliyat bilan shug‘ullanish imkoniyatini istisno etadigan darajada mayib bo‘lib qoldi. Uning oylik ish haqi 12 mln so‘m. Davlat sug‘urta organlari Azizga qancha sug‘urta summasini to‘laydi?",
+    "payload": {
+     "options": [
+      "120 mln so‘m",
+      "300 mln so‘m",
+      "60 mln so‘m",
+      "600 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "51-modda: kasbiga doir faoliyatni istisno etadigan mayiblikda sug‘urta summasi «oylik ish haqi yigirma besh karrasi miqdorida» to‘lanadi: 12 mln × 25 = 300 mln so‘m. 60 mln so‘m (5 karra) — kasbiy faoliyatni istisno etmaydigan va mehnat qobiliyatini doimiy yo‘qotishga olib kelmaydigan shikast uchun. 120 mln (10 karra) va 600 mln (50 karra) miqdorlari qonunda belgilanmagan.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 51-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 51-modda: «…kasbiga doir faoliyat bilan shug‘ullanish imkoniyatini istisno etadigan darajada mayib bo‘lib qolganida … — uning oylik ish haqi yigirma besh karrasi miqdorida; … istisno etmaydigan … — uning oylik ish haqi besh karrasi miqdorida»"
+  },
+  {
+   "id": 382,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 50-moddasi) 16 yillik ish stajiga ega bo‘lgan prokuratura organi xodimi Malikaga beriladigan haq to‘lanadigan yillik ta’til (asosiy va qo‘shimcha ta’til birgalikda) necha kalendar kunni tashkil etadi?",
+    "payload": {
+     "options": [
+      "30 kalendar kun",
+      "45 kalendar kun",
+      "40 kalendar kun",
+      "35 kalendar kun"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "50-modda: xodimlarga «o‘ttiz kalendar kundan iborat haq to‘lanadigan yillik ta’til» beriladi; «o‘n besh yildan ortiq ish stajiga ega bo‘lganlarga davomiyligi o‘n kalendar kun» qo‘shimcha ta’til beriladi. Malikaning staji 16 yil: 30 + 10 = 40 kalendar kun. 35 kun — 10 yildan ortiq staj (+5) uchun, 45 kun — 20 yildan ortiq staj (+15) uchun. 30 kun — qo‘shimcha ta’tilsiz asosiy ta’til.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 50-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 50-modda: «…o‘ttiz kalendar kundan iborat haq to‘lanadigan yillik ta’til beriladi. O‘n yildan ortiq … besh kalendar kun, o‘n besh yildan ortiq … o‘n kalendar kun, yigirma yildan ortiq … o‘n besh kalendar kun qo‘shimcha ta’til beriladi»"
+  },
+  {
+   "id": 690,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Bosh prokurorning vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Oliy Majlis Qonunchilik palatasiga o‘z vakolatlari doirasida qonunchilik tashabbusi bilan murojaat etishi mumkin",
+      "2) Bosh prokuratura hay’atining tarkibini o‘z buyrug‘i bilan tasdiqlaydi",
+      "3) prokuratura xodimlariga oliy darajali unvonlarni o‘zi beradi",
+      "4) uning Konstitutsiya va qonunlarga zid buyruqlari Konstitutsiyaviy sud qarori asosida bekor qilinadi",
+      "5) chet el davlatlarining tegishli organlari bilan hamkorlik to‘g‘risidagi bitimlar tuzadi"
+     ],
+     "options": [
+      "1, 4, 5",
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: Bosh prokuror Qonunchilik palatasiga «qonunchilik tashabbusi bilan murojaat etishi mumkin», «chet el davlatlarining tegishli organlari bilan hamkorlik to‘g‘risidagi bitimlar tuzadi»; uning buyruqlari Konstitutsiya va qonunlarga zid bo‘lsa, «Konstitutsiyaviy sudining qarori asosida bekor qilinadi» (1, 4, 5 to‘g‘ri). 2-fikr xato: hay’at tarkibini tasdiqlash haqida u faqat Prezidentga takliflar kiritadi. 3-fikr xato: oliy darajali unvonlar berish haqida u Prezidentga taqdimnoma bilan murojaat etadi, o‘zi bermaydi.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 13-modda: «…Qonunchilik palatasiga … qonunchilik tashabbusi bilan murojaat etishi mumkin; … hay’atining tarkibini tasdiqlash to‘g‘risidagi takliflarni … Prezidentiga kiritadi; … oliy darajali unvonlar … berish to‘g‘risidagi taqdimnoma bilan … Prezidentiga murojaat etadi; … chet el davlatlarining tegishli organlari bilan hamkorlik to‘g‘risidagi bitimlar tuzadi»; «…Konstitutsiyaviy sudining qarori asosida bekor qilinadi»"
+  },
+  {
+   "id": 701,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Ushlab turilganlarni, qamoqqa olinganlarni saqlash joylarida va jazoni ijro etishda qonunlarga rioya etilishi ustidan nazorat qiluvchi prokurorning vakolatlari haqidagi qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) bunday muassasalarga moneliksiz va istalgan vaqtda kirish",
+      "2) mahkumni amnistiya aktiga asosan o‘z qarori bilan jazodan ozod qilish",
+      "3) muassasada noqonuniy saqlab turilgan shaxslarni darhol ozod qilish",
+      "4) mahkumga alohida holatlarda muassasa tashqarisiga chiqishga o‘zi ruxsat berish",
+      "5) qonunga nomuvofiq qo‘llanilgan intizomiy jazo choralarini bekor qilish"
+     ],
+     "options": [
+      "1, 3",
+      "3, 5",
+      "1, 5",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "31-modda: prokuror bu muassasalarga «moneliksiz va istalgan vaqtda» kirishga, noqonuniy saqlab turilgan shaxslarni «darhol ozod qilishga», qonunga nomuvofiq intizomiy jazo choralarini bekor qilishga haqli (1, 3, 5 to‘g‘ri). 2-fikr xato: mahkumni amnistiya aktiga asosan jazodan ozod qilish to‘g‘risida prokuror faqat sudga iltimosnoma kiritadi. 4-fikr xato: mahkumga muassasa tashqarisiga chiqishga ruxsat berish haqidagi qarorni muassasa boshlig‘i qabul qiladi, prokuror esa uni tasdiqlaydi.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 31-modda: «…moneliksiz va istalgan vaqtda hamma xonalar bilan tanishish sharti bilan kirishga»; «…noqonuniy saqlab turilgan shaxslarni darhol ozod qilishga, mahkumni amnistiya aktiga asosan jazodan ozod qilish to‘g‘risida sudga iltimosnoma kiritishga»; «…jazoni ijro etuvchi muassasa boshlig‘ining mahkumlarga alohida holatlarda muassasa tashqarisiga chiqishga ruxsat berish to‘g‘risidagi … qarorlarini tasdiqlashga haqli»"
+  },
+  {
+   "id": 844,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Bosh prokurorning hisobdorligi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) prokuratura organlari amalga oshirgan ishlar to‘g‘risida Prezidentga har chorakda axborot taqdim etadi",
+      "2) Prezident va Oliy Majlis Senati oldida hisobdordir",
+      "3) Oliy Majlis Qonunchilik palatasi oldida hisobdordir",
+      "4) o‘ta og‘ir jinoyatlar va favqulodda hodisalar to‘g‘risida Prezidentga zudlik bilan axborot beradi",
+      "5) Senatga o‘z faoliyati haqida muntazam ravishda hisobot beradi"
+     ],
+     "options": [
+      "1, 4, 5",
+      "2, 4, 5",
+      "1, 2, 3",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-modda: Bosh prokuror «Prezidenti va … Oliy Majlisining Senati oldida hisobdordir»; Prezidentga «o‘ta og‘ir jinoyatlar va favqulodda hodisalar to‘g‘risida — zudlik bilan» axborot beradi; Senatga «o‘z faoliyati haqida muntazam ravishda hisobot beradi» (2, 4, 5 to‘g‘ri). 1-fikr xato: prokuratura amalga oshirgan ishlar haqida axborot har chorakda emas, «har olti oyda» taqdim etiladi. 3-fikr xato: qonunda Qonunchilik palatasi oldida hisobdorlik nazarda tutilmagan.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 14-modda: «…Prezidenti va … Senati oldida hisobdordir»; «…o‘ta og‘ir jinoyatlar va favqulodda hodisalar to‘g‘risida — zudlik bilan; prokuratura organlari amalga oshirgan ishlar to‘g‘risida — har olti oyda axborot taqdim etadi»; «…Senatiga o‘z faoliyati haqida muntazam ravishda hisobot beradi»"
+  },
+  {
+   "id": 939,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) Tuman prokurori 2026-yil 3-mart kuni “Baraka” MChJ direktoriga mehnat qonunchiligi buzilishini va uning sabablarini bartaraf etish haqida taqdimnoma kiritdi. Direktor ko‘rilgan chora-tadbirlar to‘g‘risida prokurorga qaysi muddatda yozma xabar berishi lozim?",
+    "payload": {
+     "options": [
+      "O‘n besh kun ichida",
+      "Uch kunlik muddat ichida",
+      "Bir oylik muddat ichida",
+      "O‘n kunlik muddat ichida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "40-modda: taqdimnoma «darhol ko‘rib chiqilishi va ko‘rilgan chora-tadbirlar to‘g‘risida bir oylik muddat ichida prokurorga yozma ravishda ma’lum qilinishi lozim». O‘n kunlik muddat — protestni ko‘rib chiqish uchun (38-modda), uch kun — protest natijalari haqida xabar berish uchun (38-modda). O‘n besh kun — ma’muriy yoki intizomiy ish qo‘zg‘atish haqidagi prokuror qarorini ko‘rib chiqish muddati (39-modda).",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 40-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 40-modda: «Taqdimnoma darhol ko‘rib chiqilishi va ko‘rilgan chora-tadbirlar to‘g‘risida bir oylik muddat ichida prokurorga yozma ravishda ma’lum qilinishi lozim»; 38-modda: «…o‘n kunlik muddatdan kechiktirmay … uch kunlik muddat ichida»; 39-modda: «…o‘n besh kun ichida»"
+  },
+  {
+   "id": 980,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Shahar prokurori yolg‘iz keksa fuqaro Karim otaning uy-joy huquqlarini himoya qilish uchun sudga ariza bilan murojaat qildi. Ushbu ariza bo‘yicha davlat boji masalasi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Bunday arizadan davlat boji olinmaydi",
+      "Davlat boji umumiy tartibda to‘liq to‘lanadi",
+      "Davlat boji prokuratura budjetidan to‘lanadi",
+      "Davlat boji belgilangan miqdorning yarmida olinadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "41-modda: prokuror fuqarolar, yuridik shaxslar va davlatning huquqlarini himoya qilish uchun sudga ariza bilan murojaat qilish huquqiga ega; «Prokuror arizasidan davlat boji olinmaydi». Shu sababli bojni to‘liq yoki yarim miqdorda to‘lash talab qilinmaydi. Prokuratura budjetidan boj to‘lash qoidasi ham qonunda yo‘q.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 41-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 41-modda: «Prokuror arizasidan davlat boji olinmaydi»"
+  },
+  {
+   "id": 1106,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12, 15, 16 va 17-moddalari) Lavozim va unga tayinlash tartibini moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasi Bosh prokurori",
+      "Qoraqalpog‘iston Respublikasi prokurori",
+      "Viloyat prokurori",
+      "Tuman prokurorining o‘rinbosari"
+     ],
+     "right": [
+      "Bosh prokuror tayinlaydi",
+      "Bosh prokuror bilan kelishilgan holda viloyat prokurori tayinlaydi",
+      "Senat ma’qullaganidan keyin Prezident tayinlaydi",
+      "Bosh prokuror bilan kelishilgan holda Jo‘qorg‘i Kenges tayinlaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "12-modda: Prezident Bosh prokurorni «Senati ma’qullaganidan keyin lavozimga tayinlaydi». 15-modda: Qoraqalpog‘iston Respublikasi prokurori «Bosh prokurori bilan kelishilgan holda … Jo‘qorg‘i Kengesi tomonidan» tayinlanadi. 16-modda: viloyat prokurorlari Bosh prokuror tomonidan tayinlanadi. 17-modda: tuman prokurorlarining o‘rinbosarlari Bosh prokuror bilan kelishilgan holda tegishincha viloyat (Toshkent shahar, Harbiy, Transport, Qoraqalpog‘iston) prokurori tomonidan tayinlanadi.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 12, 15, 16, 17-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 12-modda: «…Bosh prokurorini … Senati ma’qullaganidan keyin lavozimga tayinlaydi»; 15-modda: «…Bosh prokurori bilan kelishilgan holda Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi tomonidan lavozimiga tayinlanadi»; 16-modda: «Viloyatlar, Toshkent shahar prokurorlari … Bosh prokurori tomonidan lavozimga tayinlanadi»; 17-modda: «…o‘rinbosarlari … Bosh prokurori bilan kelishilgan holda … viloyatlar va Toshkent shahar prokurorlari tomonidan lavozimga tayinlanadigan»"
+  },
+  {
+   "id": 1108,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt qonun matniga bog‘lanmagan/takror/noaniq edi; amaldagi matn asosida standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Jinoyatchilikka qarshi kurashni amalga oshiruvchi organlar tomonidan qonunlar ijrosi ustidan nazoratda prokurorning vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qamoqqa olish tarzidagi ehtiyot chorasini o‘z qarori bilan qo‘llaydi",
+      "2) jinoyatlar haqidagi arizalar va xabarlarni qabul qilish, ro‘yxatga olish va hal etish tartibi ijrosini har oyda kamida bir marta tekshiradi",
+      "3) tergovchi va surishtiruvchilarning qonunga xilof hamda asossiz qarorlarini bekor qiladi",
+      "4) ayblov xulosasini tasdiqlaydi va ishni sudga yuboradi",
+      "5) qonun buzilishiga yo‘l qo‘ygan surishtiruvchini tergovdan chetlatishga haqli emas"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "28-modda: prokuror jinoyatlar haqidagi arizalar va xabarlarni qabul qilish, ro‘yxatdan o‘tkazish va hal etish to‘g‘risidagi qonun talablarining ijrosini «har oyda kamida bir marta tekshiradi», tergovchi va surishtiruvchilarning qonunga xilof hamda asossiz qarorlarini bekor qiladi, «ayblov xulosasini … tasdiqlaydi, ishni sudga yuboradi» (2, 3, 4 to‘g‘ri). 1-fikr xato: qamoqqa olish tarzidagi ehtiyot chorasini prokuror o‘zi qo‘llamaydi, bu haqda sudga iltimosnoma kiritadi yoki iltimosnomaga rozilik beradi. 5-fikr xato: qonun buzilishiga yo‘l qo‘ygan surishtiruvchi yoki tergovchini prokuror tergovdan chetlatadi.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 (“Prokuratura to‘g‘risida”gi Qonun) 28-modda: «…arizalar va xabarlarni qabul qilish, ro‘yxatdan o‘tkazish hamda hal etish to‘g‘risidagi qonun talablarining ijrosini har oyda kamida bir marta tekshiradi»; «…qonunga xilof hamda asossiz qarorlarini bekor qiladi»; «…qamoqqa olish … tarzidagi ehtiyot chorasini qo‘llash to‘g‘risida … sudga iltimosnoma kiritadi»; «ayblov xulosasini … tasdiqlaydi, ishni sudga yuboradi»"
+  }
+ ]
+}

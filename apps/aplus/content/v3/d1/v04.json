@@ -1,0 +1,183 @@
+{
+  "domain": "d1",
+  "variant": 4,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekiston xalqi nomidan kim ish olib borishi mumkin?",
+      "options": [
+        "Oliy Majlis, Prezident va Vazirlar Mahkamasi",
+        "Prezident va Konstitutsiyaviy sud",
+        "faqat xalq saylagan Oliy Majlis va Prezident",
+        "saylovda g‘olib chiqqan siyosiy partiya"
+      ],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaning 10-moddasiga ko‘ra O‘zbekiston xalqi nomidan faqat u saylagan Oliy Majlis va Prezident ish olib borishi mumkin. Jamiyatning biron-bir qismi, siyosiy partiya, jamoat birlashmasi yoki alohida shaxs xalq nomidan ish olib borishga haqli emas; hukumat va sudlar ham xalq tomonidan bevosita saylanmaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 10-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Xalq hokimiyatchiligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Amaldagi Prezident o‘z vazifalarini bajara olmaydigan holatlarda uning vazifa va vakolatlari kimga yuklatiladi va Prezident saylovi qaysi muddatda o‘tkaziladi?",
+      "options": [
+        "Senat Raisiga; 3 oy ichida saylov",
+        "QP Spikeriga; 2 oy ichida saylov",
+        "Bosh vazirga; 3 oy ichida saylov",
+        "Senat Raisiga; 2 oy ichida saylov"
+      ],
+      "answer": {"index": 0},
+      "explanation": "Konstitutsiyaning 112-moddasiga (Saylov kodeksi 66-moddasining birinchi qismiga) ko‘ra vazifalar vaqtincha Senat Raisiga yuklatiladi va uch oy ichida saylov o‘tkaziladi. Ikki oylik muddat Prezident o‘zi muddatidan ilgari saylov tayinlagan holatga tegishli; Spiker yoki Bosh vazirga vakolat o‘tmaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 112-modda; Saylov kodeksi, 66-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Prezident vakolatlarini vaqtincha bajarish"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Prezident saylovi 20-oktabrda o‘tkazildi. Saylovchilar ro‘yxatiga 21 000 000 kishi kiritilgan, ovoz berishda 7 350 000 kishi ishtirok etdi. Uch nomzod olgan ovozlar: A — 3 600 000; B — 2 900 000; C — 850 000. Huquqiy oqibat qanday?",
+      "options": [
+        "A saylangan — u eng ko‘p ovoz to‘plagan",
+        "A va B o‘rtasida takroriy ovoz berish, eng erta 4-noyabrda",
+        "Saylov o‘tmagan — MSK 70 kun ichida takroriy saylov tayinlaydi",
+        "A va B o‘rtasida takroriy ovoz berish, eng erta 20-noyabrda"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Ishtirok 7,35 : 21 = 35% — 33 foizdan ko‘p, saylov o‘tgan (SK 96-m.). A ning ulushi 3,6 : 7,35 ≈ 48,98% — yarmidan ko‘p emas, shuning uchun eng ko‘p ovoz olgan A va B o‘rtasida takroriy ovoz berish o‘tkaziladi (59-m.). U saylovdan bir oy ichida, lekin kamida 15 kun keyin, ya’ni 4-noyabrdan 20-noyabrgacha bo‘lgan davrda o‘tkaziladi.",
+      "source": "Saylov kodeksi, 59, 96-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Prezident saylovi natijalari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Saylov kampaniyasi davomida quyidagi shaxslardan qaysilarining saylovoldi tashviqotini olib borishi TAQIQLANADI?",
+      "statements": [
+        "1) tuman hokimi",
+        "2) viloyat sudi sudyasi",
+        "3) davlat universiteti o‘qituvchisi",
+        "4) uchastka saylov komissiyasi a’zosi",
+        "5) deputatlikka nomzodning ishonchli vakili"
+      ],
+      "options": ["1, 2, 4", "2, 3, 4", "1, 4, 5", "1, 2, 5"],
+      "answer": {"index": 0},
+      "explanation": "Saylov kodeksining 44-moddasiga ko‘ra davlat hokimiyati va boshqaruvi, mahalliy davlat hokimiyati organlari rahbarlari, sudyalar, saylov komissiyalari a’zolari, harbiy xizmatchilar va diniy tashkilotlar professional xizmatchilari tashviqot olib bora olmaydi. Ishonchli vakil esa aynan tashviqot uchun tayinlanadi (43-m.), o‘qituvchiga taqiq yo‘q.",
+      "source": "Saylov kodeksi, 43, 44-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Saylovoldi tashviqoti"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Fuqaro S. ishi bo‘yicha sudda ko‘rib chiqish tugagan, himoyaning barcha vositalaridan foydalanilgan. U o‘ziga nisbatan qo‘llanilgan qonun Konstitutsiyaga zid deb hisoblaydi. Qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) S. shikoyatni sudda ish ko‘rib chiqilishi tugagan kundan e’tiboran bir yildan kechiktirmay beradi",
+        "2) sud majlisi Konstitutsiyaviy sudning kamida besh nafar sudyasi ishtirok etsa vakolatli",
+        "3) qaror qabul qilingan kundan uch kun ichida rasmiy e’lon qilinishi va e’lon qilingan kundan kuchga kirishi lozim",
+        "4) ko‘pchilikka qo‘shilmagan sudyaning alohida fikri qaror bilan birga e’lon qilinadi"
+      ],
+      "options": ["1, 4", "2, 3, 4", "1, 2, 3", "1, 3"],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaviy sud to‘g‘risidagi qonunning 86-moddasiga ko‘ra shikoyat bir yildan kechiktirmay beriladi, 38-moddasiga ko‘ra kamida 5 sudya ishtirokida majlis vakolatli, 72-moddasiga ko‘ra qarorlar 3 kun ichida e’lon qilinadi va e’lon qilingan kundan kuchga kiradi. 69-moddaga ko‘ra alohida fikr yopiq konvertda ishga qo‘shiladi va e’lon qilinmaydi.",
+      "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 38, 69, 72, 86-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 36,
+      "topic": "Konstitutsiyaviy sudda ish yuritish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Oliy Majlisning Senati to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) Senatda doimiy asosda ishlovchi senatorlar soni yigirma besh nafargacha bo‘lgan miqdorda belgilanadi",
+        "2) Senatning navbatdan tashqari majlisi senatorlar umumiy sonining kamida uchdan bir qismi taklifiga binoan chaqirilishi mumkin",
+        "3) Senatda hududiy mansublikka ko‘ra guruhlar tuzishga yo‘l qo‘yiladi",
+        "4) majlislar oralig‘ida senatorni jinoiy javobgarlikka tortishga Senat Raisi yakka o‘zi rozilik beradi"
+      ],
+      "options": ["1, 2, 4", "2, 3", "1, 3, 4", "1, 2"],
+      "answer": {"index": 3},
+      "explanation": "Qonunning 6-moddasiga ko‘ra doimiy asosda ishlovchi senatorlar 25 nafargacha, 10-moddasiga ko‘ra navbatdan tashqari majlis Prezident, Senat Raisi yoki senatorlarning kamida 1/3 qismi taklifi bilan chaqiriladi. 2-moddaga ko‘ra hududiy, siyosiy yoki boshqa asosda guruhlar tuzish taqiqlanadi; majlislar oralig‘ida roziligi Senat Raisi emas, Senat Kengashi beradi (6-m.).",
+      "source": "«Oliy Majlisning Senati to‘g‘risida»gi Konstitutsiyaviy qonun, 2, 6, 10-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 38,
+      "topic": "Senat faoliyatini tashkil etish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonunga ko‘ra xalq deputatlari Kengashi haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) tuman hokimi bir vaqtning o‘zida tuman Kengashining raisi bo‘lishi mumkin",
+        "2) yangi saylangan Kengashning birinchi sessiyasi hokim tomonidan saylovdan keyin kechi bilan uch hafta ichida chaqiriladi",
+        "3) sessiya jami deputatlarning kamida uchdan ikki qismi ishtirok etsa vakolatli",
+        "4) Kengash raisini muddatidan ilgari ozod qilish masalasi deputatlarning kamida to‘rtdan bir qismi taklifi bilan ko‘riladi"
+      ],
+      "options": ["1, 2, 3", "2, 3", "3, 4", "1, 2"],
+      "answer": {"index": 1},
+      "explanation": "Qonunning 17-moddasiga ko‘ra birinchi sessiya hokim tomonidan saylovdan keyin uch hafta ichida chaqiriladi va sessiya deputatlarning kamida 2/3 qismi ishtirokida vakolatli. 16¹-moddaga (Konstitutsiya 120-m.) ko‘ra hokim bir vaqtda Kengash raisi bo‘la olmaydi; 16⁴-moddaga ko‘ra raisni ozod qilish masalasi kamida 1/3 deputatlar guruhi taklifi bilan ko‘riladi.",
+      "source": "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonun, 16¹, 16⁴, 17-moddalar; Konstitutsiya, 120-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 35,
+      "topic": "Xalq deputatlari Kengashi sessiyalari"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "«Siyosiy partiyalar to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysilari siyosiy partiyaga a’zo bo‘la OLMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "sudyalar",
+        "Hisob palatasining mansabdor shaxslari",
+        "davlat maktabi o‘qituvchilari",
+        "prokuratura tergovchilari",
+        "mahalliy Kengash deputatlari",
+        "18 yoshga to‘lgan talabalar"
+      ],
+      "answer": {"indexes": [0, 1, 3]},
+      "explanation": "Qonunning 4-moddasiga ko‘ra sudyalar, Hisob palatasining mansabdor shaxslari, prokurorlar va prokuratura tergovchilari, ichki ishlar, Milliy gvardiya, davlat xavfsizlik xizmati xodimlari, harbiy xizmatchilar, chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar partiyaga a’zo bo‘la olmaydi. O‘qituvchilar, deputatlar va voyaga yetgan talabalar uchun bunday taqiq yo‘q.",
+      "source": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 4-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 6,
+      "topic": "Siyosiy partiyalarga a’zolik"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 25,
+      "topic": "Ovoz berishni tashkil etish",
+      "a": {
+        "stem": "Saylov kodeksiga ko‘ra O‘zbekiston hududidagi saylov uchastkalarida ovoz berish saylov kuni soat nechada tugaydi (soatni son bilan yozing)?",
+        "kind": "number",
+        "accepted": ["20", "20.00", "20:00", "yigirma"],
+        "show": "soat 20.00",
+        "explanation": "SK 51-moddasiga ko‘ra ovoz berish saylov kuni soat 8.00 dan 20.00 gacha o‘tkaziladi; soat 20.00 dan oldin saylov qutilarini ochish taqiqlanadi.",
+        "source": "Saylov kodeksi, 51-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Uchastka saylov komissiyasi oladigan byulletenlar soni ro‘yxatdagi saylovchilar sonidan ko‘pi bilan necha foiz ortiq bo‘lishi mumkin?",
+        "kind": "number",
+        "accepted": ["0,5", "0.5", "0,5%", "0.5%", "yarim"],
+        "show": "0,5 foiz",
+        "explanation": "SK 32-moddasiga ko‘ra uchastka komissiyasi oladigan byulletenlar soni ro‘yxatdagi saylovchilar sonidan yarim foizdan ortiq bo‘lishi mumkin emas.",
+        "source": "Saylov kodeksi, 32-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 19,
+      "topic": "Normativ-huquqiy hujjat loyihasi va ro‘yxatdan o‘tkazish",
+      "a": {
+        "stem": "Normativ-huquqiy hujjat loyihasini portalda jamoatchilik muhokamasidan o‘tkazish muddati joylashtirilgan kundan e’tiboran kamida necha kun bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": ["15", "o‘n besh", "o'n besh", "on besh"],
+        "show": "15 kun",
+        "explanation": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonunning 24-moddasiga ko‘ra muhokama muddatini ishlab chiquvchi belgilaydi, biroq u o‘n besh kundan kam bo‘lishi mumkin emas.",
+        "source": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun, 24-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Vazirlik o‘zi qabul qilgan normativ-huquqiy hujjatni qabul qilingan kundan e’tiboran necha kun ichida davlat ro‘yxatidan o‘tkazish uchun Adliya vazirligiga taqdim etadi?",
+        "kind": "number",
+        "accepted": ["10", "o‘n", "o'n", "on"],
+        "show": "10 kun",
+        "explanation": "Qonunning 37-moddasiga ko‘ra vazirlik va idoralar hujjatlarni qabul qilingan kundan e’tiboran o‘n kun ichida Adliya vazirligiga taqdim etadi; ro‘yxatdan o‘tmagan hujjat huquqiy oqibat keltirib chiqarmaydi.",
+        "source": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi Qonun, 37-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

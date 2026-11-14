@@ -1,0 +1,215 @@
+{
+  "domain": "d3",
+  "variant": 4,
+  "closed": [
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Homilador ayollar va bola tarbiyalayotgan xodimlarga oid qaysi fikrlar Mehnat kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Tug‘ruqqacha 70, tug‘ruqdan keyin 56 kalendar kun ta’til beriladi, egizaklar tug‘ilganda keyingi qism 70 kun",
+        "Bolani parvarishlash ta’tilining barcha davri cheklovsiz mehnat stajiga qo‘shiladi",
+        "Ikki yoshgacha bolani parvarishlash ta’tilidan faqat bolaning onasi foydalana oladi",
+        "Homiladorlik va tug‘ish nafaqasi o‘rtacha oylik ish haqining kamida 75 foizi miqdorida to‘lanadi",
+        "Homilador ayol bilan shartnoma ish beruvchi tashabbusi bilan faqat tashkilot tugatilganda bekor qilinadi",
+        "Homilador ayolni yillik mehnat ta’tilidan uning roziligi bilan chaqirib olish mumkin"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          3,
+          4
+        ]
+      },
+      "explanation": "MK 404-moddasiga ko‘ra ta’til 70 + 56 kun (qiyin tug‘ish yoki ikki va undan ortiq bola tug‘ilganda keyingi qism 70 kun), nafaqa kamida 75 foiz (A, D); 408-moddaga ko‘ra homilador ayol faqat tashkilot yoki YaTT faoliyati tugatilganda ish beruvchi tashabbusi bilan bo‘shatiladi (E). 405-moddaga ko‘ra parvarish ta’tilidan ota, buvi, buva va vasiy ham foydalana oladi, stajga esa ko‘pi bilan olti yili qo‘shiladi (B, C xato); 400-moddaga ko‘ra homilador ayolni ta’tildan chaqirib olishga yo‘l qo‘yilmaydi (F xato).",
+      "source": "Mehnat kodeksi, 400, 404–405, 408-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Ayollar va oilaviy vazifali xodimlar kafolatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Ziyoda va Botir 2026-yil 4-mayda FHDYo organiga nikoh tuzish haqida ariza berdi. Homiladorlik, bola tug‘ilishi yoki boshqa uzrli sabab yo‘q. Umumiy qoidaga ko‘ra nikoh qachon tuziladi?",
+      "options": [
+        "Ariza berilgan kuni",
+        "Ariza berilganidan 10 kun o‘tgach",
+        "Ariza berilganidan uch oy o‘tgach",
+        "Ariza berilganidan bir oy o‘tgach"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "OK 13-moddasiga ko‘ra nikoh ariza berilganidan keyin bir oy o‘tgach, nikohlanuvchilarning shaxsan ishtirokida tuziladi. Uzrli sabablar bo‘lsa muddat qisqartirilishi, alohida hollarda (homiladorlik, bola tug‘ilishi va boshqalar) esa nikoh ariza berilgan kuni tuzilishi mumkin.",
+      "source": "Oila kodeksi, 13-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Nikoh tuzish muddati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Olimovlar nikohdan ajralmoqda; nikoh shartnomasi yo‘q. Quyidagi mol-mulkdan qaysilari er-xotinning UMUMIY mulki hisoblanadi?",
+      "statements": [
+        "1) nikoh davomida ish haqi hisobidan olinib, xotin nomiga rasmiylashtirilgan avtomobil",
+        "2) erning nikohdan oldin sotib olgan kvartirasi",
+        "3) nikoh davomida xotinga onasidan meros qolgan uy",
+        "4) nikoh davomida umumiy mablag‘ga olingan xotinning oltin zirak va uzuklari",
+        "5) erning nikoh davomidagi pensiyasidan jamg‘arilgan omonat",
+        "6) nikoh davomida umumiy mablag‘ga sotib olingan erning kiyim-kechagi"
+      ],
+      "options": [
+        "1, 5, 6",
+        "1, 4, 5",
+        "1, 3, 4, 5",
+        "1, 4"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "OK 23-moddasiga ko‘ra nikoh davomida orttirilgan mol-mulk, kimning nomiga rasmiylashtirilganidan qat’i nazar, shuningdek pensiyalar hisobidan jamg‘arilgan mablag‘ umumiy mulkdir (1, 5). 26-moddaga ko‘ra shaxsiy foydalanishdagi kiyim-kechak foydalanuvchining mulki, lekin qimmatbaho buyumlar va zeb-ziynatlar bu istisnoga kirmaydi (4 — umumiy, 6 — shaxsiy). 25-moddaga ko‘ra nikohgacha olingan va meros qilib olingan mulk shaxsiy (2, 3).",
+      "source": "Oila kodeksi, 23, 25–26-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Er-xotinning umumiy mulki"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "13 yoshli Aziza quyidagilardan qaysi birini ota-onasining roziligisiz mustaqil amalga oshirishga HAQLI?",
+      "options": [
+        "Maktab oshxonasidan tushlik sotib olish",
+        "Buvisidan uyni notarial hadya shartnomasi bilan olish",
+        "O‘zi yozgan hikoyaga mualliflik huquqini sotish",
+        "Bankka omonat qo‘yish va uni tasarruf etish"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "FK 29-moddasiga ko‘ra 6–14 yoshli bolalar mayda maishiy bitimlarni, notarial tasdiqlash yoki davlat ro‘yxatidan o‘tkazishni talab qilmaydigan tekin manfaat bitimlarini mustaqil tuzadi. Mualliflik huquqini amalga oshirish va omonat qo‘yish 27-moddaga ko‘ra faqat 14–18 yoshlilarga mustaqil ruxsat etilgan, uy hadyasi esa notarial shaklni talab qiladi.",
+      "source": "Fuqarolik kodeksi, 27, 29-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Kichik yoshdagi bolalarning muomala layoqati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Rahim aka butun mol-mulkini (900 mln so‘m) vasiyatnoma bo‘yicha do‘stiga qoldirdi. Undan mehnatga qobiliyatsiz xotini, voyaga yetgan mehnatga layoqatli o‘g‘li va 15 yoshli qizi qoldi; ota-onasi avvalroq vafot etgan. Majburiy ulush bo‘yicha xotini va qiziga JAMI qancha tegadi?",
+      "options": [
+        "300 mln so‘m",
+        "450 mln so‘m",
+        "150 mln so‘m",
+        "600 mln so‘m"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "FK 1142-moddasiga ko‘ra voyaga yetmagan yoki mehnatga qobiliyatsiz bolalar va mehnatga qobiliyatsiz er (xotin) qonun bo‘yicha tegadigan ulushning kamida yarmini oladi. Qonun bo‘yicha vorislar uch kishi (900 : 3 = 300 mln), majburiy ulush — 150 mln; xotin va qizga jami 300 mln so‘m. Mehnatga layoqatli voyaga yetgan o‘g‘il majburiy ulush olmaydi.",
+      "source": "Fuqarolik kodeksi, 1135, 1142-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Majburiy ulush"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Budjet kodeksi tushunchalarini ularning belgilari bilan moslashtiring: I — subvensiya; II — dotatsiya; III — budjet ssudasi.",
+      "statements": [
+        "1) qaytarish sharti bilan ajratiladi",
+        "2) muayyan maqsadlarga sarflash sharti bilan, qaytarmaslik sharti asosida beriladi",
+        "3) o‘z daromadlari yetishmaganda daromad va xarajat farqini qoplash uchun qaytarmaslik sharti bilan beriladi",
+        "4) foydalanilmagan qismi joriy molia yili oxirida yuqori turuvchi budjetga qaytarilishi kerak"
+      ],
+      "options": [
+        "I – 3; II – 2, 4; III – 1",
+        "I – 2; II – 3, 4; III – 1",
+        "I – 2, 4; II – 3; III – 1",
+        "I – 1, 2; II – 3; III – 4"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "BK 3-moddasiga ko‘ra subvensiya — muayyan maqsadlarga sarflash sharti bilan qaytarmaslik sharti asosida ajratiladigan mablag‘; 135-moddaga ko‘ra foydalanilmagan subvensiyalar yil oxirida yuqori turuvchi budjetga qaytariladi (2, 4). Dotatsiya — o‘z daromadlari yetishmaganda farqni qoplash uchun qaytarmaslik sharti bilan beriladi (3); budjet ssudasi esa qaytarish sharti bilan ajratiladi (1).",
+      "source": "Budjet kodeksi, 3, 135, 137-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 9,
+      "topic": "Budjetlararo transfertlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "17 yoshli Jahongir va 17 yoshli Zulfiyaning butun ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat. Nizomga ko‘ra ular uchun yuk normasining chegarasi qanday?",
+      "options": [
+        "Jahongir — 13 kg gacha, Zulfiya — 7 kg gacha",
+        "Ikkalasiga 4,1 kg; aravacha va vagonetka taqiq",
+        "Ikkalasi uchun ham 2 kg gacha, aravacha ham mumkin",
+        "Jahongir — 6,5 kg gacha, Zulfiya — 3,5 kg gacha"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Nizomning 4-bandiga ko‘ra 16–18 yoshli xodimlarning ish vaqti faqat qo‘lda yuk ko‘tarish va tashishdan iborat bo‘lsa, norma 4,1 kg dan oshmaydi va ular aravacha hamda vagonetkada yuk tashishga jalb etilmaydi. 13/7 kg — ish vaqtining uchdan bir qismi uchun, 6,5/3,5 kg va 2 kg — 16 yoshgacha bo‘lganlar uchun normalar.",
+      "source": "18 yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi Nizom, 4-band · 01.09.2026 holatiga ko‘ra",
+      "document_number": 41,
+      "topic": "Faqat yuk tashishdan iborat ish"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 10,
+      "topic": "Hadya shartnomasining shakli",
+      "a": {
+        "stem": "Fuqarolar o‘rtasida ko‘char mulkni hadya qilish shartnomasi bazaviy hisoblash miqdorining necha baravaridan ortiq summaga tuzilayotgan bo‘lsa, oddiy yozma shaklda tuzilishi shart?",
+        "kind": "number",
+        "accepted": [
+          "10",
+          "o‘n"
+        ],
+        "show": "10 baravar",
+        "explanation": "FK 504-moddasiga ko‘ra fuqarolar o‘rtasida BHMning o‘n baravaridan ortiq summaga tuzilayotgan ko‘char mulk hadyasi oddiy yozma shaklda tuziladi; og‘zaki tuzilsa, o‘z-o‘zidan haqiqiy emas.",
+        "source": "Fuqarolik kodeksi, 504-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ko‘chmas mulkni hadya qilish shartnomasi notarial tasdiqlanishdan tashqari yana qanday rasmiylashtirilishi lozim? (2–4 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "davlat ro‘yxatidan o‘tkazilishi",
+          "davlat ro‘yxatidan o‘tkazish",
+          "davlat ro'yxatidan o'tkazilishi",
+          "davlat ro'yxatidan o'tkazish",
+          "davlat ro‘yxatiga olinishi",
+          "davlat ro'yxatiga olinishi",
+          "davlat ro‘yxatidan o‘tishi",
+          "davlat ro'yxatidan o'tishi",
+          "davlat ro‘yxatidan o‘tkaziladi"
+        ],
+        "show": "Davlat ro‘yxatidan o‘tkazilishi",
+        "explanation": "FK 504-moddasiga ko‘ra ko‘chmas mulk hadyasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi lozim; ro‘yxatdan o‘tkaziladigan avtomototransport hadyasi esa notarial tasdiqlanadi.",
+        "source": "Fuqarolik kodeksi, 504-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 21,
+      "topic": "Qarindoshlik darajasi",
+      "a": {
+        "stem": "Oila kodeksiga ko‘ra amakivachchalar (tog‘avachcha, ammavachcha, xolavachchalar) qarindoshlikning nechanchi darajasida turadi?",
+        "kind": "number",
+        "accepted": [
+          "4",
+          "to‘rtinchi",
+          "4-daraja"
+        ],
+        "show": "4-daraja",
+        "explanation": "OK 57-moddasiga ko‘ra tug‘ishgan aka-uka va opa-singillar ikkinchi, amaki, tog‘a, amma va xola jiyanlari bilan uchinchi, ularning bolalari esa o‘zaro to‘rtinchi darajada turadi.",
+        "source": "Oila kodeksi, 57-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Nevara bobosiga nisbatan to‘g‘ri shajaradagi nechanchi darajadagi qarindosh hisoblanadi?",
+        "kind": "number",
+        "accepted": [
+          "2",
+          "ikkinchi",
+          "2-daraja"
+        ],
+        "show": "2-daraja",
+        "explanation": "OK 57-moddasiga ko‘ra bolalar ota-onasiga nisbatan birinchi, nevara bobosi va buvisiga nisbatan ikkinchi, evara katta bobosiga nisbatan uchinchi darajadagi qarindoshdir.",
+        "source": "Oila kodeksi, 57-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

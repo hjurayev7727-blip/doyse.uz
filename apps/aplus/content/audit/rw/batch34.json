@@ -1,0 +1,1299 @@
+{
+ "batch": 34,
+ "questions": [
+  {
+   "id": 852,
+   "type": "single",
+   "stem": "Er-xotinlik huquq va majburiyatlari qachondan boshlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nikoh shartnomasi tuzilgandan",
+     "Birga yashay boshlagandan",
+     "To‘y kunidan",
+     "FHDY da nikoh qayd etilgan kundan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 886,
+   "type": "single",
+   "stem": "Bolaning yoshi va ota-ona ajrashganida u kimda qolishi masalasi qanday hal qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat bola istaganidek, yoshidan qat’i nazar",
+     "Faqat ona istaganidek, sud aralashmaydi",
+     "Sud bola manfaatidan kelib chiqqan holda hal qiladi",
+     "Faqat ota istaganidek, bola fikrisiz hal qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: nikoh tugatilganda farzand kimda qolishi sud tomonidan bola manfaatidan kelib chiqqan holda, bola fikrini hisobga olgan holda hal qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 902,
+   "type": "single",
+   "stem": "Ajrashishda umumiy mulk qanday taqsimlanadi (kelishuvsiz)?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Er oladi",
+     "Xotin oladi",
+     "Teng bo'linadi",
+     "Farzand oladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: birgalikda orttirgan mulk kelishuvsiz teng taqsimlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 936,
+   "type": "matching",
+   "stem": "Oilaviy huquq instituti va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Nikoh",
+     "Adoptatsiya",
+     "Vasiylik",
+     "Homiylik"
+    ],
+    "right": [
+     "Erkak va ayolning FHDY da ro'yxatdan o'tgan ittifoqi",
+     "Bola manfaatida sud qaroriga asoslanib asrab olish",
+     "14-18 yoshli voyaga yetmaganlar uchun nazorat",
+     "0-14 yoshli yetim bolani qabul qilish"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "OK: oilaviy huquq institutlari bola va oila manfaatini himoya qilishga qaratilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 984,
+   "type": "single",
+   "stem": "Nikoh tuzishga monelik qiladigan holatlar bormi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, qon-qarindoshlik, avvalgi nikoh yoki muomala layoqatsizlik",
+     "Yo'q, faqat ota-onaning roziligi bo'lmagan hollar bundan mustasno",
+     "Faqat yoshga oid cheklov, boshqa holatlar monelik qilmaydi",
+     "Faqat og'ir kasallik bo'lsa, qarindoshlik esa monelik emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "OK: nikoh tuzishga monelik: avvalgi nikoh tugamagan, yaqin qon-qarindoshlik va muomala layoqatsizlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 990,
+   "type": "matching",
+   "stem": "Bola yoshi va ota-onaning majburiyatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "18 yoshgacha",
+     "10 yoshdan",
+     "14 yoshdan",
+     "18 yoshdan"
+    ],
+    "right": [
+     "Voyaga yetgan — aliment to'xtatiladi",
+     "Aliment to'lash majburiyati",
+     "Bola fikri hisobga olinadi",
+     "Asrab olishda bola roziligi shart"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "OK: bolaning yoshi ota-onaning majburiyatlarini va bolaning huquqlarini belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 993,
+   "type": "single",
+   "stem": "Bolaning ism va familiyasini o‘zgartirishda uning roziligi necha yoshdan talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16 yosh",
+     "10 yosh",
+     "7 yosh",
+     "14 yosh"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Bola roziligi yoshi — 10 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 999,
+   "type": "single",
+   "stem": "Bolaning fikri sudda qanday hisobga olinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hisobga olinmaydi — sud faqat ota-onaning kelishuviga tayanadi",
+     "Faqat 14 yoshdan keyin, undan kichik bolaning fikri so‘ralmaydi",
+     "Faqat 10 yoshdan keyin va vasiylik organi roziligi bilan",
+     "Yoshidan qat’i nazar — bolaning ustun manfaatlaridan kelib chiqib"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "68-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 68-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1002,
+   "type": "matching",
+   "stem": "Nikoh tugatish usuli va qo'llanish holatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "FHDY orqali ajratish",
+     "Sud orqali ajratish",
+     "Ota-onalik huquqidan mahrum",
+     "Bolaning kimi bilan qolishi"
+    ],
+    "right": [
+     "Faqat sud qarori",
+     "Farzandsiz, ikkala tomon rozi",
+     "Farzandlar bor yoki nizo bor",
+     "Sud — bola manfaatidan kelib chiqqan holda"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "OK: nikoh tugatilishi ikki usulda — FHDY (oddiy) va sud (murakkab) orqali amalga oshiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1029,
+   "type": "single",
+   "stem": "Nikoh tuzishga monelik — allaqachon nikohda turish nima deyiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Monogamiya",
+     "Bigamiya taqiqi",
+     "Adoptatsiya taqiqi",
+     "Emansipatsiya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: bigamiya (ikki nikoh) taqiqi — allaqachon boshqa nikohda tursa yangi nikoh tuzilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1131,
+   "type": "single",
+   "stem": "Ota-onalik huquqidan mahrum qilish qanday hal qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla qarorlari bilan",
+     "Prokuratura buyrug'i bilan",
+     "Sud qarorl bilan",
+     "Adliya vazirligi farmoyishi bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: ota-onalik huquqidan mahrum qilish faqat sud orqali amalga oshiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1135,
+   "type": "single",
+   "stem": "Oila kodeksiga ko'ra, bola tug'ilgandan necha kun ichida ro'yxatga olinishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kun",
+     "15 kun",
+     "1 oy",
+     "3 oy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: bola tug'ilganidan keyin bir oy ichida FHDY da ro'yxatga olinishi kerak.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1147,
+   "type": "fill_blank",
+   "stem": "Nikoh tuzishda kuyov va kelin ixtiyoriy ___ berishlari shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "rasmiy ariza",
+     "roziliklarini",
+     "imzo",
+     "guvohlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikoh faqat er va xotinning o'zaro va ixtiyoriy roziligiga asoslanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1187,
+   "type": "matching",
+   "stem": "Oilaviy tushuncha va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Nikoh shartnomasi",
+     "Aliment",
+     "Asrab olish",
+     "Umumiy mulk"
+    ],
+    "right": [
+     "Nikoh davridagi birgalikda orttirilgan mol-mulk",
+     "Er-xotin mulkiy munosabatlarini tartibga solish",
+     "Boqimonga to'lanadigan majburiy to'lov",
+     "Bola oila a'zosi maqomini olishi"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "OK: oilaviy huquqda asosiy tushunchalar — nikoh, mulk, aliment, asrab olish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1238,
+   "type": "single",
+   "stem": "Oila kodeksida voyaga yetmagan bola ta'lim olishi uchun ota-ona mas'uliyati qaysi modda bilan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "34",
+     "50",
+     "60",
+     "71"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK 50-modda: ota-ona farzandni ta'limga majbur.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1270,
+   "type": "single",
+   "stem": "Nikoh tuzish yoshi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Erkaklar uchun 18, ayollar uchun 17 yosh",
+     "Erkaklar va ayollar uchun teng — 17 yosh",
+     "Erkaklar va ayollar uchun teng — 18 yosh",
+     "Erkaklar va ayollar uchun teng — 16 yosh"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "15-modda: nikoh yoshi ikkala jins uchun ham 18 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1281,
+   "type": "case",
+   "stem": "Sud qanday qaror qabul qiladi?",
+   "context": "76 yoshli, mehnatga layoqatsiz onaning uchta voyaga yetgan o‘g‘li bor. Faqat bittasi yordam beradi va sudga murojaat qildi.",
+   "payload": {
+    "options": [
+     "Aliment undiriladi va miqdorni belgilashda barcha voyaga yetgan, mehnatga layoqatli bolalar hisobga olinadi",
+     "Da’vo rad etiladi, chunki aliment faqat nikohdagi er-xotin o‘rtasida undiriladi",
+     "Aliment undiriladi, lekin to‘lovchi bolani onaning o‘zi tanlaydi va boshqalari ozod bo‘ladi",
+     "Aliment faqat murojaat qilingan o‘g‘ildan undiriladi, qolgan farzandlar hisobga olinmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "109-modda majburiyatni, 110-modda esa miqdorni belgilashda barcha farzandlarni hisobga olish qoidasini belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 109 va 110-moddalar",
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1305,
+   "type": "fill_blank",
+   "stem": "Oila kodeksida oilani muhofaza qilish — ___ vazifasi sifatida belgilangan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "faqat ota-onaning",
+     "davlatning",
+     "faqat mahallaning",
+     "faqat sudning"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK 1-modda: oila — jamiyatning asosi. Davlat tomonidan oilani muhofaza qilish va mustahkamlash davlat vazifasidir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1356,
+   "type": "single",
+   "stem": "Oila kodeksiga ko'ra, alimentni to'lashdan bo'yin tovlash qanday javobgarlikka olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat yozma ogohlantirish va ma'muriy tartibda tanbeh",
+     "Mulk hamda ish haqidan undiruv, jinoiy javobgarlik",
+     "Faqat ma'muriy jarima, jinoiy javobgarlik nazarda tutilmagan",
+     "Hech qanday javobgarlik yo'q, faqat ixtiyoriy to'lov so'raladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: aliment to'lamaslik moliyaviy undiruvga va qat'iy holatda jinoiy javobgarlikka olib keladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1372,
+   "type": "single",
+   "stem": "Nikohni tugatishning qanday usullari mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sud orqali",
+     "Faqat FHDY orqali",
+     "FHDY va sud orqali",
+     "Faqat mahalla orqali"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: nikoh FHDY orqali (farzandsiz va ikkala tomon rozi bo'lsa) yoki sud orqali (nizoli holatlarda) tugatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1381,
+   "type": "single",
+   "stem": "Nikohdan ajralganlarning mulk bo‘lish to‘g‘risidagi da’vo muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "3 yil",
+     "5 yil",
+     "2 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mulk bo‘lish to‘g‘risidagi talab uchun da’vo muddati — 3 yil.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1508,
+   "type": "single",
+   "stem": "Nikoh shartnomasi tuzish uchun nima talab qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat guvohlar",
+     "Notarial tasdiqlash",
+     "Prokuratura ruxsati",
+     "Sud qarori"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikoh shartnomasi notarial shaklda tuzilishi kerak.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1528,
+   "type": "single",
+   "stem": "Nikoh uchun nikoh yoshiga to'lmaslik qanday oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nikoh kuchsiz bo'ladi",
+     "Nikoh kuchli bo'ladi",
+     "Jarima to'lanadi",
+     "Prokuratura ko'radi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "OK: nikoh yoshiga to'lmasdan tuzilgan nikoh haqiqiy emas deb topilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1563,
+   "type": "single",
+   "stem": "Uy bekasi bo‘lgan xotinning umumiy mulkka huquqi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqi yo‘q — mulk faqat daromad topgan erga tegishli hisoblanadi",
+     "Er bilan teng huquq — uy ishlari va bola parvarishi tan olinadi",
+     "Choraklik ulush — uy ishlari mulkning 1/4 qismi sifatida baholanadi",
+     "Faqat sud belgilagan ulush, xotin daromadi bo‘lmaganidan kamaytiriladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "23-modda: daromad keltirmagan taraf ham teng huquqli.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1582,
+   "type": "matching",
+   "stem": "Bola yoshi va ota-ona majburiyatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "0-3 yosh",
+     "3-10 yosh",
+     "10 yosh va katta",
+     "18 yoshdan"
+    ],
+    "right": [
+     "Bola roziligini olish shart",
+     "Er ajrasha olmaydi (xotin roziligisiz)",
+     "Ota-ona bola manfaatini hisobga oladi",
+     "Aliment majburiyati tugaydi (sog'lom bo'lsa)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "OK: bola yoshiga qarab ota-onaning majburiyatlari farqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1628,
+   "type": "single",
+   "stem": "FHDY nimaning qisqartmasi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolar Huquqlari Davlat Yozuvi",
+     "Fuqarolik Holati Dalolatnomalari Yozuvi",
+     "Fuqarolar Hujjatlari Davlat Yig'imi",
+     "Fuqarolar Holati Davlat Yo'riqnomasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "FHDY — Fuqarolik Holati Dalolatnomalari Yozuvi. Nikoh, tug'ilish, o'lim va boshqa fuqarolik holatlari FHDY da ro'yxatga olinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1669,
+   "type": "fill_blank",
+   "stem": "Oila kodeksida ota-ona farzandga aliment to'lash majburiyatini ___ yoshgacha bajaradilar.",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "16",
+     "18",
+     "21"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: ota-ona voyaga yetmagan (18 yoshgacha) farzandlariga aliment to'lash majburiyatiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1700,
+   "type": "single",
+   "stem": "Oila kodeksida bolani asrab olishda kim birinchi ko'rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Istalgan fuqaro",
+     "Yaqin qarindoshlar",
+     "Chet el fuqarolari",
+     "Yetimxona xodimlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: adoptatsiyada avvalo yaqin qarindoshlar ko'rib chiqiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1787,
+   "type": "fill_blank",
+   "stem": "Ota-onalik huquqidan mahrum etilgan shaxs ___ to'lash majburiyatidan ozod bo'lmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "aliment",
+     "soliq",
+     "kommunal",
+     "meros"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "OK: ota-onalik huquqidan mahrum bo'lsa ham aliment to'lash davom etadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1832,
+   "type": "matching",
+   "stem": "Ajrashishga to'sqinlik va sharti moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Homiladorlik",
+     "Bola 3 yoshgacha",
+     "Xotin roziligi",
+     "Farzand nizosi"
+    ],
+    "right": [
+     "Er xotinning roziligisiz ajrasha olmaydi",
+     "Xuddi shu cheklov",
+     "Sudda hal qilinadi",
+     "Er-xotin kelishadi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "OK: ajrashishda qonuniy cheklovlar mavjud.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1834,
+   "type": "single",
+   "stem": "Ota-onalik huquqidan mahrum etilgan shaxs aliment to'lash majburiyatidan ozod bo'ladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, to'liq ozod bo'ladi",
+     "Yo'q, aliment davom etadi",
+     "Faqat 5 yil davomida to'laydi",
+     "Yo'q, lekin aliment ikki baravar kam"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: ota-onalik huquqidan mahrum etilgan ham aliment to'lash davom etadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1837,
+   "type": "single",
+   "stem": "Nikohga monelikni yo'q qilish uchun kim qaror qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla",
+     "FHDY",
+     "Sud",
+     "Prokuratura"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: nikohga to'sqinlik bo'lsa, u holda nikohni haqiqiy emas topish faqat sud tomonidan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1883,
+   "type": "matching",
+   "stem": "Bolalar soni va aliment ulushini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Bir bola",
+     "Ikki bola",
+     "Uch va undan ortiq bola",
+     "Har bir bola uchun minimum"
+    ],
+    "right": [
+     "Daromadning 1/2 qismi",
+     "MEHKMQ ning 26,5 %",
+     "Daromadning 1/3 qismi",
+     "Daromadning 1/4 qismi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "99-modda.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1936,
+   "type": "fill_blank",
+   "stem": "Vasiylik ___ yoshgacha bo'lgan bolalar uchun qo'llaniladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "10",
+     "14",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: vasiylik (opeka) — 0-14 yoshli bolalar; 14-18 yosh — homiylik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1994,
+   "type": "single",
+   "stem": "Nikoh tuzishga qanday holatlar to‘sqinlik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Avval boshqa nikohda turish",
+     "Yaqin qarindoshlik",
+     "Sud tomonidan muomalaga layoqatsiz deb topilganlik",
+     "Turli millatga mansublik"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "To‘rtinchisi to‘sqinlik qilmaydi — millat, irq va dinga ko‘ra cheklov yo‘q.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 16-modda",
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2006,
+   "type": "matching",
+   "stem": "Aliment stavkasi va farzand sonini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "1 farzand",
+     "2 farzand",
+     "3 va undan ko'p",
+     "Mehnatga layoqatsiz bola"
+    ],
+    "right": [
+     "Ish haqining 1/4",
+     "Sudda alohida belgilanadi",
+     "Ish haqining 1/2",
+     "Ish haqining 1/3"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "OK: aliment stavkalari farzand soniga qarab qonunda belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2010,
+   "type": "fill_blank",
+   "stem": "Oila kodeksiga ko'ra, 1 farzandga aliment — ish haqining ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1/4",
+     "1/3",
+     "1/2",
+     "2/3"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "OK: 1 farzand uchun aliment 1/4 ish haqi miqdorida.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2032,
+   "type": "single",
+   "stem": "Vasiylik (opeka) va homiylik (popechitelstvo) yosh chegarasi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 va 16",
+     "14 va 18",
+     "7 va 17",
+     "10 va 18"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: vasiylik — 14 yoshgacha; homiylik — 14-18 yosh.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2037,
+   "type": "single",
+   "stem": "Voyaga yetgan farzand ota-onasiga aliment to‘laydimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — ota-ona mehnatga layoqatsiz va yordamga muhtoj bo‘lsa",
+     "Faqat ixtiyoriy ravishda, qonunda majburiyat belgilanmagan",
+     "Faqat yolg‘iz ota-onaga, mehnatga layoqatidan qat’i nazar",
+     "Yo‘q — ota-ona pensiya olsa, aliment majburiyati vujudga kelmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "109-modda: voyaga yetgan, mehnatga layoqatli bolalar shunday ota-onasiga ta’minot berishi shart.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 109-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2047,
+   "type": "single",
+   "stem": "Nikoh tuzishda FHDY nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud organi — nikohni tasdiqlovchi",
+     "Fuqarolik holati yozuvlari idorasi",
+     "Mahalla fuqarolar yig'ini qo'mitasi",
+     "Prokuratura huzuridagi qayd bo'limi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: FHDY — fuqarolik holati yozuvlari idorasi; nikoh shu erda ro'yxatdan o'tkaziladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2068,
+   "type": "single",
+   "stem": "Oila kodeksida 2 ta farzandga aliment stavkasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1/4",
+     "1/3",
+     "1/2",
+     "2/3"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: 2 farzand — 1/3 ish haqi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2080,
+   "type": "single",
+   "stem": "Har bir bola uchun aliment minimumi qancha belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Minimum belgilanmagan",
+     "MEHKMQ ning 11,75 %",
+     "MEHKMQ ning 50 %",
+     "MEHKMQ ning 26,5 %"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "99-modda: bola uchun eng kam miqdor — mehnatga haq to‘lashning eng kam miqdorining 26,5 foizi; voyaga yetgan bola va er-xotin alimenti uchun esa 11,75 foiz.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 99-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2088,
+   "type": "case",
+   "stem": "Aziza oilaviy mulk taqsimotini talab qila oladimi?",
+   "context": "Aziza va Davron faqat imom oldida nikoh o‘qishdi, FHDY ga bormadilar. Ikki yil birga yashashdi, Davron uy sotib oldi. Ajrashgach Aziza uydan ulush talab qilmoqda.",
+   "payload": {
+    "options": [
+     "Yo‘q — diniy nikoh huquqiy ahamiyatga ega emas, umumiy mulk huquqi vujudga kelmagan",
+     "Ha — ikki guvoh bo‘lsa, diniy nikoh ham umumiy mulk huquqini vujudga keltiradi",
+     "Faqat bolalari bo‘lsa — bu holda diniy nikoh FHDYda qayd etilgan nikohga tenglashadi",
+     "Ha — birga yashash faktining o‘zi umumiy birgalikdagi mulk huquqini vujudga keltiradi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "13-modda: faqat FHDY da qayd etilgan nikoh huquqiy oqibat keltiradi. Aziza faqat Fuqarolik kodeksi asosida (asossiz boyitish) pulini talab qilishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 13 va 23-moddalar",
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2104,
+   "type": "single",
+   "stem": "Bola nechinchi yoshdan boshlab o'z fikrini bildirishi hisobga olinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 yoshdan",
+     "10 yoshdan",
+     "14 yoshdan",
+     "16 yoshdan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: 10 yoshdan boshlab bolaning fikri sud tomonidan hisobga olinadi (asrab olish, nom o'zgartirish va boshqalar masalalarida).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2146,
+   "type": "single",
+   "stem": "Ko‘p bolali oila deb qanday oila hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "18 yoshga to‘lmagan 4 va undan ortiq bolasi bo‘lgan oila",
+     "18 yoshga to‘lmagan 5 va undan ortiq bolasi bo‘lgan oila",
+     "16 yoshga to‘lmagan 3 va undan ortiq bolasi bo‘lgan oila",
+     "Yoshidan qat’i nazar 3 va undan ortiq bolasi bo‘lgan oila"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4¹-modda: kunduzgi ta’limda o‘qiyotgan 22 yoshgacha bola ham hisobga olinadi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 4¹-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2157,
+   "type": "single",
+   "stem": "Nikoh davomida orttirilgan mulk kimga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Er va xotinning umumiy birgalikdagi mulki (nikoh shartnomasida boshqacha aytilmasa)",
+     "Mulkni o‘z nomiga rasmiylashtirgan tarafning shaxsiy mulki (shartnomadan qat’i nazar)",
+     "Erning shaxsiy mulki, xotin faqat nikoh shartnomasi bo‘lsa ulush oladi",
+     "Er va xotinning teng ulushli mulki, lekin faqat nikoh 5 yildan oshgan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "23-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2172,
+   "type": "fill_blank",
+   "stem": "Nikoh shartnomasi ___ shaklda tuziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "og'zaki",
+     "yozma oddiy",
+     "notarial",
+     "elektron"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: nikoh shartnomasi majburiy ravishda notarial shaklda rasmiylashtiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2190,
+   "type": "single",
+   "stem": "Umumiy uy-joyni bir taraf mustaqil sotishi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘q — ikkinchi tarafning notarial tasdiqlangan roziligi shart",
+     "Ha — ikkinchi tarafning og‘zaki roziligi bo‘lsa yetarli hisoblanadi",
+     "Ha — mulk kimning nomiga ro‘yxatdan o‘tgan bo‘lsa, o‘sha mustaqil soladi",
+     "Faqat sud ruxsati bilan, ikkinchi tarafning roziligi talab etilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "24-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 24-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2204,
+   "type": "single",
+   "stem": "Qaysi holatda nikoh FHDY da (sudsiz) bekor qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Voyaga yetmagan bolalari bo‘lsa ham, faqat bir taraf ariza bergan va ikkinchisi e’tiroz qilmagan holda",
+     "Voyaga yetmagan bolalari yo‘q, o‘zaro rozi bo‘lgan, mulk va aliment nizosi yo‘q er-xotin",
+     "O‘zaro rozi bo‘lgan er-xotin, lekin mulk va aliment bo‘yicha nizo mavjud bo‘lgan holda ham",
+     "Har qanday holatda — bolalar, mulk va aliment nizosidan qat’i nazar FHDY bekor qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "42-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 42-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2260,
+   "type": "single",
+   "stem": "Nikoh FHDY organida ro'yxatdan o'tkazilmasdan tuzilishi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, dini nikoh yetarli",
+     "Ha, guvohlar bo'lsa",
+     "Yo'q, FHDY ro'yxati majburiy",
+     "Ha, mahalla tasdig'i bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: nikoh davlat tomonidan — FHDY (Fuqarolik Holati Dalolatnomalari Yozuvi) organida ro'yxatga olish yo'li bilan rasmiylashtiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  }
+ ]
+}

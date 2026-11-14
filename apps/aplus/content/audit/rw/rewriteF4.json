@@ -1,0 +1,146 @@
+{
+ "batch": "F4",
+ "items": [
+  {
+   "id": 700,
+   "action": "rewrite",
+   "reason": "Rad etilgan moslashtirish savoli javobni kodeks nomidan bildirardi; o‘rniga kodekslar matnidagi aniq normalar (yosh, muddat, ishtirokchilar, qo‘llanish doirasi) bo‘yicha raqamlangan fikrlar — kodeks nomi javobni bermaydi.",
+   "new": {
+    "type": "single",
+    "stem": "Kodekslarda belgilangan normalarga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Fuqarolik kodeksining 2 va 150-moddalari, Oila kodeksining 15-moddasi, Jinoyat kodeksining 17-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Oila kodeksiga ko‘ra nikoh yoshi erkaklar va ayollar uchun o‘n sakkiz yosh etib belgilanadi",
+      "2) Fuqarolik kodeksiga ko‘ra soliq munosabatlariga, qonunchilikda boshqacha hol nazarda tutilmagan bo‘lsa, fuqarolik qonunchiligi qo‘llaniladi",
+      "3) Jinoyat kodeksiga ko‘ra jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladi",
+      "4) Fuqarolik kodeksiga ko‘ra umumiy da’vo muddati besh yil",
+      "5) Fuqarolik kodeksiga ko‘ra fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "OK 15-modda: «Nikoh yoshi erkaklar va ayollar uchun o‘n sakkiz yosh etib belgilanadi» (1 to‘g‘ri). JK 17-modda: «Jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar» (3 to‘g‘ri). FK 2-modda: «Fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladilar» (5 to‘g‘ri). 2-fikr xato: FK 2-moddaga ko‘ra ma’muriy bo‘ysunishga asoslangan mulkiy munosabatlarga, shu jumladan soliq munosabatlariga fuqarolik qonunchiligi qo‘llanilmaydi. 4-fikr xato: FK 150-modda — «Umumiy da’vo muddati — uch yil».",
+    "source_note": "Fuqarolik kodeksi, 2, 150-moddalar; Oila kodeksi, 15-modda; Jinoyat kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111189 FK 2-modda: «Fuqarolar, yuridik shaxslar va davlat ... ishtirokchilari bo‘ladilar»; «...soliq, moliyaviy va boshqa ma’muriy munosabatlarga nisbatan fuqarolik qonunchiligi qo‘llanilmaydi»; 150-modda: «Umumiy da’vo muddati — uch yil»; lex.uz/docs/104720 OK 15-modda: «o‘n sakkiz yosh»; lex.uz/docs/111453 JK 17-modda: «o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar»"
+  },
+  {
+   "id": 895,
+   "action": "rewrite",
+   "reason": "To‘g‘ri variant eng uzun edi; variantlar bir xil tuzilish va uzunlikka keltirildi (55–59 belgi), to‘g‘ri javobning o‘ziga xos so‘zi stemda yo‘q.",
+   "new": {
+    "type": "single",
+    "stem": "Ayblanuvchi Bobur advokat bilan bir qatorda akasi Shavkatning ham himoyachi sifatida ishda qatnashishini so‘radi. Shavkat advokat emas, ish sudgacha bo‘lgan bosqichda. Shavkatning himoyachi sifatida ishtirok etishiga qanday asosda yo‘l qo‘yiladi? (O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 49-moddasi)",
+    "payload": {
+     "options": [
+      "Bobur iltimosnomasi bo‘yicha prokurorning roziligi asosida",
+      "Bobur iltimosnomasi bo‘yicha tergovchining qarori asosida",
+      "Advokatlar palatasi hududiy boshqarmasining orderi asosida",
+      "Shavkatning notarial tasdiqlangan ishonchnomasi asosida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "49-modda: «Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yaqin qarindoshlari yoki qonuniy vakillaridan birining advokat bilan bir qatorda himoyachi sifatida ishtirok etishiga ... iltimosnomasi bo‘yicha surishtiruvchining, tergovchining qarori yoki sud ajrimiga binoan yo‘l qo‘yilishi mumkin». Shuning uchun asos — Bobur iltimosnomasi bo‘yicha tergovchining qarori. Prokurorning roziligi bu asoslar qatorida yo‘q. Order advokatning ishtirokiga asos bo‘ladi (49-moddaning ikkinchi qismi), advokat bo‘lmagan qarindoshga emas. Notarial ishonchnoma himoyachi sifatida ishtirok etish uchun qonunda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 JPK 49-modda: «...iltimosnomasi bo‘yicha surishtiruvchining, tergovchining qarori yoki sud ajrimiga binoan yo‘l qo‘yilishi mumkin»"
+  },
+  {
+   "id": 2872,
+   "action": "rewrite",
+   "reason": "Fikrlar bir turdagi to‘liq gaplarga keltirildi («... kontrabanda predmeti hisoblanadi»), harakat va sanksiya fikrlari olib tashlandi; xato fikrlar 246-modda birinchi qismi ro‘yxatida yo‘q predmetlar.",
+   "new": {
+    "type": "single",
+    "stem": "Jinoyat kodeksi 246-moddasining birinchi qismiga ko‘ra kontrabanda predmetiga oid quyidagi fikrlardan qaysilari XATO? (O‘zbekiston Respublikasi Jinoyat kodeksining 246-moddasi)",
+    "payload": {
+     "statements": [
+      "1) portlatish qurilmalari kontrabanda predmeti hisoblanadi",
+      "2) katta miqdordagi chet el valyutasi kontrabanda predmeti hisoblanadi",
+      "3) psixotrop moddalar va ularning analoglari kontrabanda predmeti hisoblanadi",
+      "4) aksiz to‘lanadigan tamaki va alkogol mahsulotlari kontrabanda predmeti hisoblanadi",
+      "5) diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallar kontrabanda predmeti hisoblanadi"
+     ],
+     "options": [
+      "1, 4",
+      "2, 4",
+      "3, 5",
+      "2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "246-moddaning birinchi qismi: kontrabanda — «kuchli ta’sir qiluvchi, zaharli, zaharlovchi, portlovchi moddalar, radioaktiv materiallar, portlatish qurilmalari, qurol-yarog‘, o‘qotar qurolni, o‘q-dorilarni ..., shuningdek giyohvandlik vositalarini, psixotrop moddalarni yoxud ularning analoglarini yoki diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallarni» bojxona chegarasidan o‘tkazish. Demak 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: chet el valyutasi bu ro‘yxatda yo‘q. 4-fikr xato: aksiz to‘lanadigan tovarlar ham 246-modda birinchi qismi predmetiga kirmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 246-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111453 JK 246-modda 1-qism (12.06.2026 tahriri): «...portlatish qurilmalari, qurol-yarog‘, o‘qotar qurolni, o‘q-dorilarni ..., shuningdek giyohvandlik vositalarini, psixotrop moddalarni yoxud ularning analoglarini yoki diniy ekstremizm, separatizm va aqidaparastlikni targ‘ib qiluvchi materiallarni ... o‘tkazish»"
+  },
+  {
+   "id": 3004,
+   "action": "rewrite",
+   "reason": "Darslik nazariyasiga (Lokk) tayangan bahsli fikr olib tashlandi; barcha fikrlar Konstitutsiya matniga (11, 91, 114, 130-moddalar) tayanadi.",
+   "new": {
+    "type": "single",
+    "stem": "Hokimiyatlar bo‘linishi prinsipi va uning Konstitutsiyada mustahkamlanishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Konstitutsiyasining 11, 91, 114 va 130-moddalari)",
+    "payload": {
+     "statements": [
+      "1) davlat hokimiyatining tizimi hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi",
+      "2) qonun chiqaruvchi hokimiyatni O‘zbekiston Respublikasi Oliy Majlisi amalga oshiradi",
+      "3) ijro etuvchi hokimiyatni O‘zbekiston Respublikasi Oliy Majlisi Senati amalga oshiradi",
+      "4) sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatdan, siyosiy partiyalardan mustaqil holda ish yuritadi",
+      "5) odil sudlovni sudlar va prokuratura organlari amalga oshiradi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11-modda: davlat hokimiyatining tizimi «hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi» (1 to‘g‘ri). 91-modda: Oliy Majlis «qonun chiqaruvchi hokimiyatni amalga oshiradi» (2 to‘g‘ri). 130-modda: sud hokimiyati «qonun chiqaruvchi va ijro etuvchi hokimiyatdan, siyosiy partiyalardan ... mustaqil holda ish yuritadi» (4 to‘g‘ri). 3-fikr xato: 114-moddaga ko‘ra ijro etuvchi hokimiyatni Vazirlar Mahkamasi amalga oshiradi. 5-fikr xato: 130-moddaga ko‘ra odil sudlov faqat sud tomonidan amalga oshiriladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 11, 91, 114, 130-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 Konstitutsiya 114-modda: «Vazirlar Mahkamasi ijro etuvchi hokimiyatni amalga oshiradi»; 130-modda: «odil sudlov faqat sud tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 194,
+   "action": "rewrite",
+   "reason": "To‘g‘ri variant eng uzun edi; variantlar uzunligi tenglashtirildi (26–34 belgi), to‘g‘ri javob endi eng uzun emas; hammasi «… organlari/vositalari» shaklida.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ___ o‘tkazishi mumkin. (“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi)",
+    "payload": {
+     "options": [
+      "davlat boshqaruvi organlari",
+      "ommaviy axborot vositalari",
+      "xalq deputatlari Kengashlari",
+      "huquqni muhofaza qiluvchi organlar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-moddaning ikkinchi qismi: «Jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin». Davlat boshqaruvi organlari, xalq deputatlari Kengashlari va huquqni muhofaza qiluvchi organlar davlat organlari bo‘lib, 4-moddaga ko‘ra ularning faoliyati jamoatchilik nazoratining ob’ekti hisoblanadi, shu sababli ular jamoatchilik muhokamasini o‘tkazuvchilar qatorida ko‘rsatilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun (O‘RQ-474), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3679092 9-modda: «Jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin»"
+  }
+ ]
+}

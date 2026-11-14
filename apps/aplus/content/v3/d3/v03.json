@@ -1,0 +1,206 @@
+{
+  "domain": "d3",
+  "variant": 3,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Yangi Mehnat kodeksiga ko‘ra muddatli mehnat shartnomasi ko‘pi bilan qancha muddatga tuziladi va uzaytirilganda uning jami muddati qanchadan oshmasligi kerak?",
+      "options": [
+        "2 yil; 5 yil",
+        "3 yil; 5 yil",
+        "5 yil; 7 yil",
+        "3 yil; 6 yil"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "MK 110-moddasiga ko‘ra muddatli mehnat shartnomasi uch yildan ko‘p bo‘lmagan muddatga tuziladi. 111-moddaga ko‘ra asoslar mavjud bo‘lsa uzaytirish mumkin, lekin jami muddat besh yildan oshsa, shartnoma nomuayyan muddatga tuzilgan deb topiladi.",
+      "source": "Mehnat kodeksi, 110–111-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Muddatli mehnat shartnomasi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Soatbay tarif stavkasi 40 000 so‘m bo‘lgan tokar Sanjar yozma roziligi bilan bir kunda belgilangan smenadan tashqari 3 soat ishladi. Mehnat sharoiti normal, jamoa shartnomasida yuqoriroq miqdor yo‘q, Sanjar qo‘shimcha dam olish vaqtini so‘ramadi. Shu 3 soat uchun eng kamida qancha to‘lanadi?",
+      "options": [
+        "180 000 so‘m",
+        "240 000 so‘m",
+        "200 000 so‘m",
+        "120 000 so‘m"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "MK 262-moddasiga ko‘ra ish vaqtidan tashqari ishning bir kundagi birinchi ikki soati kamida bir yarim hissa, qolgan qismi kamida ikki hissa miqdorida to‘lanadi: 2 × 60 000 + 1 × 80 000 = 200 000 so‘m. 180 000 — barcha soatlarni 1,5 hissada, 240 000 — barchasini 2 hissada, 120 000 esa oddiy stavkada hisoblash xatosi.",
+      "source": "Mehnat kodeksi, 262-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Ish vaqtidan tashqari ish uchun haq"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Holatlarni ajratish tartibi bilan moslashtiring: I — FHDYo organida ajratiladi; II — faqat sud tartibida ajratiladi.",
+      "statements": [
+        "1) farzandsiz er-xotin o‘zaro rozi, mulkiy nizo yo‘q",
+        "2) eri 5 yilga ozodlikdan mahrum qilingan, ikki bolasi bor, xotin ariza berdi, bolalar va mulk haqida nizo yo‘q",
+        "3) eri 2 yilga ozodlikdan mahrum qilingan, bolasi bor, eri ajralishga rozi emas",
+        "4) 8 yoshli bolasi bor er-xotin ajralishga o‘zaro rozi",
+        "5) xotini sud tomonidan bedarak yo‘qolgan deb topilgan, erining arizasi, nizo yo‘q"
+      ],
+      "options": [
+        "I – 1, 5; II – 2, 3, 4",
+        "I – 1, 4; II – 2, 3, 5",
+        "I – 1, 2, 4, 5; II – 3",
+        "I – 1, 2, 5; II – 3, 4"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "OK 42-moddasiga ko‘ra voyaga yetmagan bolasi bo‘lmagan er-xotinning o‘zaro roziligi bilan ajralish FHDYo organida (1), 43-moddaga ko‘ra esa er-xotindan biri kamida uch yilga ozodlikdan mahrum qilingan yoki bedarak yo‘qolgan deb topilgan bo‘lsa, bolalar borligidan qat’i nazar, bir tomonning arizasi bilan FHDYo organida amalga oshiriladi (2, 5). 2 yillik jazo 43-modda shartiga javob bermaydi, voyaga yetmagan bolasi borlar esa o‘zaro rozilik bilan ham sudda ajratiladi (3, 4).",
+      "source": "Oila kodeksi, 38, 42–43-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Nikohdan ajratish tartibi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Qarz shartnomasiga ko‘ra Olim qarzni 2025-yil 1-iyulda qaytarishi kerak edi, lekin qaytarmadi. Kreditorning talabi bo‘yicha umumiy da’vo muddati qachondan o‘ta boshlaydi va necha yilni tashkil etadi?",
+      "options": [
+        "Shartnoma tuzilgan kundan; 3 yil",
+        "Ijro muddati tugaganidan keyin; 1 yil",
+        "Shartnoma tuzilgan kundan; 10 yil",
+        "Ijro muddati tugaganidan keyin; 3 yil"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "FK 150-moddasiga ko‘ra umumiy da’vo muddati uch yil. 154-moddaga ko‘ra muayyan ijro muddatiga ega majburiyatlar bo‘yicha da’vo muddati ijro muddati tamom bo‘lganidan keyin o‘ta boshlaydi; shartnoma tuzilgan kun ahamiyatga ega emas.",
+      "source": "Fuqarolik kodeksi, 150, 154-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Da’vo muddati"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Vorislik haqidagi qaysi fikrlar Fuqarolik kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Tug‘ishgan jiyanlar meros qoldiruvchining uchinchi navbatdagi vorislaridir",
+        "Ota va o‘g‘il bir kalendar sutka ichida turli soatlarda vafot etsa, ular bir vaqtda vafot etgan hisoblanadi",
+        "Meros qoldiruvchining vafotidan keyin tug‘ilgan bolasi birinchi navbatdagi vorislar jumlasiga kiradi",
+        "Merosdan voz kechgan merosxo‘r bir oy ichida arizasini qaytarib olishi mumkin",
+        "Ota tomondan ham, ona tomondan ham bobo va buvi ikkinchi navbatdagi vorislardir",
+        "Ota-onalik huquqidan mahrum etilgan va uni tiklamagan ota o‘sha bolasidan meros oladi"
+      ],
+      "answer": {
+        "indexes": [
+          1,
+          2,
+          4
+        ]
+      },
+      "explanation": "FK 1116-moddasiga ko‘ra bir sutka ichida vafot etganlar bir vaqtda vafot etgan hisoblanadi (B), 1135-moddaga ko‘ra vafotdan keyin tug‘ilgan bolalar birinchi navbatga kiradi (C), 1136-moddaga ko‘ra ikki tarafdagi bobo-buvi ikkinchi navbat vorislaridir (E). Uchinchi navbat — amaki, tog‘a, amma va xola, jiyanlar esa taqdim qilish huquqi bo‘yicha meros oladi (A xato); 1147-moddaga ko‘ra voz kechish qaytarib olinmaydi (D xato); 1119-moddaga ko‘ra ota-onalik huquqidan mahrum etilgan ota voris bo‘lmaydi (F xato).",
+      "source": "Fuqarolik kodeksi, 1116, 1119, 1135–1137, 1140, 1147-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Vorislik"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Fuqaroligi bo‘lmagan Karina 2022-yil 1-sentabrda O‘zbekiston fuqarosiga turmushga chiqdi va shu kundan beri eri bilan O‘zbekistonda uzluksiz birga yashaydi; yashash guvohnomasini 2022-yil oktabrida olgan. 2026-yil sentabrida u fuqarolikka umumiy tartibda qabul qilishni so‘ramoqchi. Qaysi fikr TO‘G‘RI?",
+      "options": [
+        "U yashash guvohnomasi olinganidan 5 yil o‘tgunga, ya’ni 2027-yil oktabrigacha kutishi kerak",
+        "Nikoh unga O‘zbekiston fuqaroligini avtomatik beradi, iltimosnoma shart emas",
+        "Eri bilan uch yil uzluksiz yashagani uchun 5 yillik yashash sharti qo‘llanilmaydi",
+        "Fuqaroning turmush o‘rtog‘i davlat tilini bilish talabidan ozod qilinadi"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "Qonunning 19-moddasiga ko‘ra 5 yillik uzluksiz yashash sharti O‘zbekiston fuqarosi bilan nikohda bo‘lib, nikohdan keyin turmush o‘rtog‘i bilan uch yil uzluksiz yashagan fuqaroligi bo‘lmagan shaxsga tatbiq etilmaydi; qolgan shartlar (qonuniy tirikchilik manbai, Konstitutsiyaga rioya, davlat tilini bilish) saqlanadi. 8-moddaga ko‘ra nikoh fuqarolikni o‘zgartirmaydi.",
+      "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 8, 19-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 11,
+      "topic": "Fuqarolikka umumiy tartibda qabul qilish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Quyidagi to‘lovlardan qaysilari Soliq kodeksining 17-moddasida sanab o‘tilgan SOLIQLAR jumlasiga kiradi?",
+      "statements": [
+        "1) ijtimoiy soliq",
+        "2) davlat boji",
+        "3) suv resurslaridan foydalanganlik uchun soliq",
+        "4) sud tomonidan solingan jarima",
+        "5) aksiz solig‘i",
+        "6) alkogol mahsulotlarini realizatsiya qilish huquqi uchun yig‘im"
+      ],
+      "options": [
+        "1, 3, 5",
+        "1, 2, 3, 5",
+        "1, 3, 5, 6",
+        "3, 5, 6"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "SK 17-moddasiga ko‘ra soliqlar: QQS, aksiz, foyda solig‘i, jismoniy shaxslar daromad solig‘i, yer qa’ridan foydalanganlik uchun soliq, foydali qazilmalar uchun maxsus renta solig‘i, suv resurslaridan foydalanganlik uchun soliq, mol-mulk, yer va ijtimoiy soliq. Alkogol mahsulotlarini realizatsiya qilish huquqi uchun to‘lov — yig‘im, davlat boji alohida qonunchilik bilan tartibga solinadi, 16-moddaga ko‘ra sud jarimalari soliq emas.",
+      "source": "Soliq kodeksi, 16–17-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 26,
+      "topic": "Soliqlar turlari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 16,
+      "topic": "Intizomiy jazo",
+      "a": {
+        "stem": "Kassirning kamomadi 2026-yil mayida moliya-xo‘jalik faoliyatini taftish qilish natijasida aniqlandi; qilmish 2025-yil yanvarida sodir etilgan. Bunday holda intizomiy jazo qilmish sodir etilgan kundan boshlab necha yildan kechiktirmay qo‘llanishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "2",
+          "ikki"
+        ],
+        "show": "2 yil",
+        "explanation": "MK 314-moddasiga ko‘ra jazo qilmish sodir etilgan kundan olti oydan kechiktirmay, taftish, moliya-xo‘jalik tekshiruvi yoki audit natijalariga ko‘ra esa ikki yildan kechiktirmay qo‘llanadi; bundan tashqari aniqlangan kundan bir oy muddatga rioya qilinadi.",
+        "source": "Mehnat kodeksi, 314-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ichki mehnat tartibi qoidalarida nazarda tutilgan hollarda intizomiy jarima xodim o‘rtacha oylik ish haqining ko‘pi bilan necha foizi miqdorida solinishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "50",
+          "50%"
+        ],
+        "show": "50 foiz",
+        "explanation": "MK 312-moddasiga ko‘ra jarima odatda o‘rtacha oylik ish haqining 30 foizidan oshmaydi, ichki mehnat tartibi qoidalarida esa 50 foizgacha jarima hollari nazarda tutilishi mumkin.",
+        "source": "Mehnat kodeksi, 312-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 47,
+      "topic": "Vasiylik, homiylik va muqobil joylashtirish",
+      "a": {
+        "stem": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonunga ko‘ra homiylik bolalarga necha yoshdan boshlab belgilanadi?",
+        "kind": "number",
+        "accepted": [
+          "14",
+          "o‘n to‘rt"
+        ],
+        "show": "14 yosh",
+        "explanation": "Qonunning 3-moddasiga ko‘ra vasiylik o‘n to‘rt yoshga to‘lmagan, homiylik esa o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi.",
+        "source": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun, 3-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ijtimoiy himoyaga muhtoj bolalarni muqobil joylashtirishning «oilaga tarbiyaga olish» shakli qonunda qavs ichida qanday atama bilan ham ataladi? (1 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "patronat"
+        ],
+        "show": "patronat",
+        "explanation": "Qonunning 24-moddasida muqobil joylashtirish shakllari sanab o‘tilgan: vasiylik va homiylik, farzandlikka olish, oilaga tarbiyaga olish (patronat), ixtisoslashtirilgan muassasalarga joylashtirish.",
+        "source": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun, 24-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

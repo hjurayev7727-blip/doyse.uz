@@ -1,0 +1,241 @@
+{
+  "domain": "d1",
+  "variant": 5,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Siyosiy partiya Prezidentlikka nomzod ko‘rsatish uchun quyidagi shaxslarni ko‘rib chiqmoqda (ularning barchasi yosh, davlat tilini bilish va muqim yashash talablariga javob beradi). Qaysilari nomzod sifatida ro‘yxatga olinishi MUMKIN?",
+      "statements": [
+        "1) 15 yil oldin qasddan sodir etgan jinoyati uchun sudlangan, sudlanganligi olib tashlangan fuqaro",
+        "2) ilgari ehtiyotsizlik oqibatida sodir etilgan jinoyat uchun sudlangan, sudlanganlik holati tugallangan fuqaro",
+        "3) diniy tashkilotning professional xizmatchisi",
+        "4) hech bir partiyaga a’zo bo‘lmagan (partiyasiz) fuqaro"
+      ],
+      "options": [
+        "1, 2, 4",
+        "faqat 4",
+        "2, 4",
+        "2, 3"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "Saylov kodeksining 61-moddasiga ko‘ra qasddan sodir etilgan jinoyati uchun ilgari sudlangan fuqarolar (sudlanganlik olib tashlangan bo‘lsa ham) va diniy tashkilotlarning professional xizmatchilari ro‘yxatga olinmaydi. Ehtiyotsizlik jinoyati uchun sudlanganlik bu to‘siqqa kirmaydi, 64-moddaga ko‘ra partiya partiyasiz shaxsni ham nomzod qilib ko‘rsatishi mumkin.",
+      "source": "Saylov kodeksi, 61, 64-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Prezidentlikka nomzodga qo‘yiladigan talablar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Saylov 25-oktabrga tayinlangan. Kuzatuvchilar bilan bog‘liq qaysi harakatlar Saylov kodeksiga MUVOFIQ?",
+      "statements": [
+        "1) siyosiy partiya o‘z kuzatuvchisi to‘g‘risida komissiyaga 13-oktabr kuni ariza bilan ma’lum qildi",
+        "2) komissiya arizani olganidan 7 kun o‘tib kuzatuvchiga mandat berdi",
+        "3) xalqaro tashkilot kuzatuvchisiga mandatni hududiy saylov komissiyasi berdi",
+        "4) kuzatuvchi harbiy qismdagi uchastkaga borishi haqida uchastka komissiyasini 3 kun oldin xabardor qildi"
+      ],
+      "options": [
+        "1, 4",
+        "1, 2, 4",
+        "3, 4",
+        "1, 3"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "SK 33-moddasiga ko‘ra manfaatdor tashkilot saylovdan kamida 10 kun oldin (15-oktabrgacha) ariza beradi — 13-oktabr to‘g‘ri; mandat ariza olinganidan keyin 5 kun ichida beriladi, 7 kun — kechikish. Chet davlatlar va xalqaro tashkilotlar kuzatuvchilariga mandatni faqat MSK beradi; harbiy qism uchastkasiga borish haqida kamida 3 kun oldin xabar qilinadi.",
+      "source": "Saylov kodeksi, 33-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Saylovda kuzatuvchilar"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra Qonunchilik palatasi deputati kimning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi yoki qamoqqa olinishi mumkin emas?",
+      "options": [
+        "O‘zbekiston Respublikasi Oliy sudining",
+        "O‘zbekiston Respublikasi Bosh prokurorining",
+        "O‘zbekiston Respublikasi Prezidentining",
+        "Oliy Majlis Qonunchilik palatasining"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "Konstitutsiyaning 104-moddasiga ko‘ra deputat Qonunchilik palatasining roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi yoki sud tartibidagi ma’muriy jazoga tortilishi mumkin emas. Bosh prokuror faqat taqdimnoma kiritadi, daxlsizlikdan mahrum etish masalasini palataning o‘zi hal etadi (94-m. 9-band).",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 94, 104-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Deputat daxlsizligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyaga ko‘ra Oliy Majlis palatalari faoliyatini tashkil etish haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) QPning birinchi majlisi saylovdan keyin ikki oydan kechiktirmay MSK tomonidan chaqiriladi",
+        "2) Senat majlislari zaruratga qarab, lekin yiliga kamida ikki marta o‘tkaziladi",
+        "3) konstitutsiyaviy qonunlarni qabul qilishda deputatlar, senatorlar umumiy sonining kamida uchdan ikki qismi ishtirok etishi shart",
+        "4) chet davlat rahbari nutq so‘zlaganda palatalarning qo‘shma majlisi o‘tkaziladi"
+      ],
+      "options": [
+        "1, 2, 3",
+        "1, 3, 4",
+        "2, 4",
+        "3, 4"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "96-moddaga ko‘ra QPning birinchi majlisi saylovdan keyin 2 oydan kechiktirmay MSK tomonidan chaqiriladi, konstitutsiyaviy qonunlarni qabul qilishda kamida 2/3 ishtirok shart, qo‘shma majlis Prezident qasamyodida, uning murojaatida va chet davlat rahbarlari nutqida o‘tkaziladi. Senat majlislari yiliga kamida uch marta o‘tkaziladi, ikki emas.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 96-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Oliy Majlis majlislari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra respublika ijro etuvchi hokimiyat organlarini ularning ta’rifi bilan moslashtiring: I — vazirlik; II — qo‘mita; III — agentlik; IV — inspeksiya.",
+      "statements": [
+        "1) davlat nazorati va tekshiruvini asosiy vazifa sifatida amalga oshiradi",
+        "2) sohada yagona davlat siyosatini ishlab chiqadi, rahbarlikni yakkaboshchilik asosida tashkil etadi",
+        "3) tarmoq ichidagi faoliyatni muvofiqlashtiradi, rahbarlikni kollegiallik asosida tashkil etadi",
+        "4) davlat xizmatlari ko‘rsatilishini asosiy vazifa sifatida amalga oshiradi"
+      ],
+      "options": [
+        "I – 2; II – 3; III – 4; IV – 1",
+        "I – 3; II – 2; III – 4; IV – 1",
+        "I – 2; II – 4; III – 3; IV – 1",
+        "I – 2; II – 3; III – 1; IV – 4"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "Konstitutsiyaviy qonunning 4-moddasiga ko‘ra vazirlik yagona davlat siyosatini ishlab chiqadi va yakkaboshchilik asosida boshqariladi, qo‘mita tarmoq ichidagi faoliyatni kollegiallik asosida muvofiqlashtiradi. Agentlikning asosiy vazifasi — davlat xizmatlari ko‘rsatish, inspeksiyaniki — davlat nazorati va tekshiruvi; qo‘mita, agentlik va inspeksiya vazirlikning tashkiliy bo‘ysunuvida bo‘ladi.",
+      "source": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonun (O‘RQ-982), 4-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 7,
+      "topic": "Ijro etuvchi hokimiyat organlari tizimi"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Referendumda ishtirok etish huquqiga ega fuqarolar ro‘yxatiga 22 000 000 kishi kiritilgan. Ovoz berishda 10 800 000 kishi qatnashdi: «ha» — 5 500 000, «yo‘q» — 5 100 000, haqiqiy emas — 200 000 byulleten. Natija qanday?",
+      "options": [
+        "qaror qabul qilingan — ishtirokchilarning yarmidan ko‘pi yoqlagan",
+        "referendum o‘tmagan — ro‘yxatdagilarning yarmidan kami qatnashgan",
+        "qaror qabul qilinmagan — ro‘yxatdagilarning yarmi yoqlamagan",
+        "ikki hafta ichida takroriy ovoz berish o‘tkaziladi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Referendum to‘g‘risidagi qonunning 38-moddasiga ko‘ra ro‘yxatga kiritilganlarning yarmidan kami qatnashsa, MSK referendumni o‘tmagan deb topadi: 10,8 : 22 ≈ 49,1%. Shu sababli «ha» ovozlari ishtirokchilarning 50,9 foizini tashkil etgani ahamiyatsiz; qonunda takroriy ovoz berish nazarda tutilmagan.",
+      "source": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 38-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 24,
+      "topic": "Referendum natijalarini aniqlash"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti Konstitutsiya va qonunlarga asoslanib, respublikaning butun hududida majburiy kuchga ega bo‘lgan qaysi hujjatlarni chiqaradi?",
+      "options": [
+        "qonunlar, farmonlar va qarorlar",
+        "farmonlar, buyruqlar va farmoyishlar",
+        "farmonlar, qarorlar va farmoyishlar",
+        "qarorlar, ko‘rsatmalar va farmoyishlar"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "Konstitutsiyaning 110-moddasiga ko‘ra Prezident farmonlar, qarorlar va farmoyishlar chiqaradi. Qonunlarni Oliy Majlis qabul qiladi, Prezident ularni faqat imzolaydi (99, 109-m.); buyruq — vazirliklar hujjati shakli.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 110-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Prezident hujjatlari"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Saylov kodeksiga ko‘ra quyidagilardan qaysilari Qonunchilik palatasi deputatligiga nomzod etib RO‘YXATGA OLINMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Milliy gvardiya xodimi",
+        "Davlat bojxona qo‘mitasi xodimi",
+        "uncha og‘ir bo‘lmagan jinoyat uchun sudlanganligi tugallanmagan fuqaro",
+        "saylov kunigacha so‘nggi besh yilning ikki yilini chet davlatda muqim yashagan fuqaro",
+        "saylov kuni 25 yoshga to‘ladigan fuqaro",
+        "davlat oliy ta’lim muassasasi rektori"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          1,
+          3
+        ]
+      },
+      "explanation": "SK 71-moddasiga ko‘ra harbiy xizmatchilar, DXX, Milliy gvardiya, IIV, Davlat bojxona qo‘mitasi xodimlari, so‘nggi 5 yil davomida muqim yashamaganlar va diniy xizmatchilar ro‘yxatga olinmaydi. Sudlanganlik faqat og‘ir yoki o‘ta og‘ir jinoyat bo‘yicha to‘siq bo‘ladi; saylov kuni 25 yoshga to‘lish yetarli, rektor esa saylansa lavozimidan bo‘shash haqida ariza beradi (72-m.).",
+      "source": "Saylov kodeksi, 71, 72-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Deputatlikka nomzodlarga talablar"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 38,
+      "topic": "Senatning tarkibi",
+      "a": {
+        "stem": "Senatning nechta a’zosi fan, san’at, adabiyot va boshqa sohalarda alohida xizmat ko‘rsatgan fuqarolar orasidan Prezident tomonidan tayinlanadi?",
+        "kind": "number",
+        "accepted": [
+          "9",
+          "to‘qqiz",
+          "to'qqiz",
+          "toqqiz"
+        ],
+        "show": "9 nafar",
+        "explanation": "Senat to‘g‘risidagi qonunning 2-moddasi va Konstitutsiyaning 92-moddasiga ko‘ra Senatning to‘qqiz nafar a’zosi Prezident tomonidan tayinlanadi.",
+        "source": "«Oliy Majlisning Senati to‘g‘risida»gi Konstitutsiyaviy qonun, 2-modda; Konstitutsiya, 92-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Qoraqalpog‘iston Respublikasi, har bir viloyat va Toshkent shahridan Senatga necha kishidan senator saylanadi?",
+        "kind": "number",
+        "accepted": [
+          "4",
+          "to‘rt",
+          "to'rt",
+          "tort"
+        ],
+        "show": "4 kishidan",
+        "explanation": "Senat a’zolari tegishli qo‘shma majlislarda deputatlar orasidan yashirin ovoz berish yo‘li bilan teng miqdorda — to‘rt kishidan saylanadi (Senat to‘g‘risidagi qonun 2-m., Konstitutsiya 92-m.).",
+        "source": "«Oliy Majlisning Senati to‘g‘risida»gi Konstitutsiyaviy qonun, 2-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 40,
+      "topic": "Prezident faoliyatining kafolatlari",
+      "a": {
+        "stem": "Prezident faoliyatining asosiy kafolatlari to‘g‘risidagi Qonunga ko‘ra Prezidentga muddati necha ish kunidan iborat yillik haq to‘lanadigan ta’til beriladi?",
+        "kind": "number",
+        "accepted": [
+          "36",
+          "o‘ttiz olti",
+          "o'ttiz olti",
+          "ottiz olti"
+        ],
+        "show": "36 ish kuni",
+        "explanation": "Qonunning 4-moddasiga ko‘ra Prezidentga muddati o‘ttiz olti ish kunidan iborat yillik haq to‘lanadigan ta’til beriladi.",
+        "source": "«Prezident faoliyatining asosiy kafolatlari to‘g‘risida»gi Qonun, 4-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Eks-Prezidentga davlat hisobidan nechta haydovchisi bo‘lgan avtomobil biriktirib qo‘yiladi?",
+        "kind": "number",
+        "accepted": [
+          "2",
+          "ikki",
+          "ikkita"
+        ],
+        "show": "2 ta haydovchi",
+        "explanation": "Qonunning 5-moddasiga ko‘ra eks-Prezidentga davlat hisobidan ikkita haydovchisi bo‘lgan avtomobil biriktiriladi va xizmat transporti bilan xizmat ko‘rsatish ta’minlanadi.",
+        "source": "«Prezident faoliyatining asosiy kafolatlari to‘g‘risida»gi Qonun, 5-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

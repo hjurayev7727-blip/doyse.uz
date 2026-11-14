@@ -1,0 +1,1040 @@
+{
+ "items": [
+  {
+   "id": 508,
+   "from_batch": "44",
+   "why_rejected": "kalit so'z sizishi: rilishi",
+   "lockType": false,
+   "original": {
+    "id": 508,
+    "type": "single",
+    "stem": "Murojaat ko'rib chiqish muddatini uzaytirish mumkinmi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Yo'q, hech qachon",
+      "Ha, 15 kungacha — rahbar ruxsati bilan",
+      "Ha, 30 kungacha",
+      "Ha, 60 kungacha — vazirliq qaroriga asosan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qonun: alohida murakkab hollarda muddat 15 kungacha uzaytirilishi mumkin, murojaat egasiga xabar beriladi.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 32,
+    "pool": "practice",
+    "doc": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Zarina tuman qurilish bo‘limiga qo‘shnisining qurilishi ustidan shikoyat berdi, so‘ngra qo‘shnisi bilan kelishib, shikoyatni chaqirib olish to‘g‘risida yozma ariza berdi. Bo‘lim shu paytgacha qurilish qoidalari buzilganini aniqlagan edi. Qonunga ko‘ra qanday yo‘l tutiladi?",
+    "payload": {
+     "options": [
+      "ko‘rib chiqish tugatilib, shikoyat besh kun ichida qaytariladi; aniqlangan qonun buzilishi bo‘yicha boshqa choralar ko‘rilmaydi",
+      "shikoyat ko‘rmay qoldirilib, xulosa tuziladi; qonun buzilishi bo‘yicha tekshiruv faqat yangi murojaat bilan boshlanadi",
+      "chaqirib olish arizasi e’tiborga olinmaydi, chunki qonun buzilishi aniqlangan murojaat oxirigacha ko‘rib chiqiladi",
+      "ko‘rib chiqish tugatilib, shikoyat uch kun ichida qaytariladi; qonun buzilishini bartaraf etish choralari ko‘rilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "30-modda: murojaat qiluvchi murojaatini belgilangan tartibda chaqirib olgan bo‘lsa, ko‘rib chiqish tugatiladi; bunda «murojaat murojaat qiluvchiga davlat organining... xati bilan birga uch kun ichida qaytariladi. Murojaatni chaqirib olish to‘g‘risidagi ariza qonun buzilishlarini aniqlash va bartaraf etish yuzasidan chora-tadbirlar ko‘rilishini istisno etmaydi». Besh kun — 25-moddadagi yuborish va qaytarish muddati. Chaqirib olish ko‘rmay qoldirish asosi (29-modda) emas. 32-moddaga ko‘ra qaror qabul qilinguniga qadar chaqirib olish fuqaroning huquqi, shuning uchun ariza e’tiborsiz qoldirilmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 861,
+   "from_batch": "46",
+   "why_rejected": "kalit so'z sizishi: birlashma",
+   "lockType": false,
+   "original": {
+    "id": 861,
+    "type": "single",
+    "stem": "Jamoat birlashmasi o'zini o'zi moliyalashtira oladimi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Yo'q — faqat davlat subsidiyasi hisobidan moliyalashtiriladi",
+      "Ha — a'zo badallari, grantlar, xayriya va xizmatlar orqali",
+      "Faqat xorijiy mablag'lar va xalqaro donorlar grantlari hisobiga",
+      "Faqat tijorat faoliyati orqali, a'zo badallarisiz"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qonun: jamoat birlashmalari a'zo badallari, ixtiyoriy to'lovlar, grantlar va qonuniy tijorat faoliyatdan moliyalanishi mumkin.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 33,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qonunga ko‘ra jamoat birlashmalari tashkilotlarining tadbirlari qanday amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "a’zolarning ish vaqtida va ish beruvchi mablag‘i hisobidan",
+      "a’zolarning asosan ishdan bo‘sh vaqtida va davlat budjeti hisobidan",
+      "a’zolarning ish vaqtida va mahalliy budjet mablag‘i hisobidan",
+      "a’zolarning asosan ishdan bo‘sh vaqtida va birlashma mablag‘i hisobidan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: «Jamoat birlashmalari tashkilotlarining tadbirlari ular a’zolarining (qatnashchilarning) asosan ishdan bo‘sh vaqtida va mazkur birlashmalar mablag‘i hisobidan amalga oshiriladi». Davlat budjeti yoki ish beruvchi hisobidan o‘tkazish umumiy qoida sifatida nazarda tutilmagan. Davlat moddiy madadni Qonunda alohida ko‘rsatilgan holatlarda (masalan, yoshlar va bolalar tashkilotlariga) beradi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 2513,
+   "from_batch": "47",
+   "why_rejected": "kalit so'z sizishi: fuqarolar",
+   "lockType": false,
+   "original": {
+    "id": 2513,
+    "type": "single",
+    "stem": "Fuqarolarning o‘zini o‘zi boshqarishning asosiy hududiy birligi qaysi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Shaharcha",
+      "Mahalla",
+      "Qishloq",
+      "Tuman"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: shaharlar, shaharchalar, qishloqlar va ovullardagi mahallalar — asosiy hududiy birlik.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+    "difficulty": 3,
+    "document_id": 34,
+    "pool": "practice",
+    "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Shaharlardagi, shaharchalardagi, qishloqlardagi va ovullardagi mahallalarni tuzish, birlashtirish, bo‘lish va tugatish qanday tartibda amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "Respublika kengashining taqdimnomasi asosida Oliy Majlis Senati qarori bilan",
+      "Fuqarolar yig‘inlari iltimosnomasi asosida mahalliy davlat hokimiyati tomonidan",
+      "Tuman adliya bo‘limi xulosasi asosida xalq deputatlari viloyat Kengashi tomonidan",
+      "Hudud aholisi o‘rtasida o‘tkazilgan referendum natijalariga ko‘ra Vazirlar Mahkamasi tomonidan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-moddaning uchinchi qismi: mahallalarni tuzish, birlashtirish, bo‘lish va tugatish, chegaralarini belgilash va nom berish «fuqarolar o‘zini o‘zi boshqarish organlarining iltimosnomalari asosida mahalliy davlat hokimiyati organlari tomonidan O‘zbekiston Respublikasi Vazirlar Mahkamasi belgilagan tartibda amalga oshiriladi». Vazirlar Mahkamasi tartibni belgilaydi, lekin o‘zi qaror qabul qilmaydi va referendum talab qilinmaydi. Senat va Respublika kengashi, adliya bo‘limi bu jarayonda vakolatga ega emas.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 345,
+   "from_batch": "48",
+   "why_rejected": "tekshiruvchi: Stem noaniq/qonunga zid: “Konstitutsiyaviy sud to‘xtamining turi” deyilgan, lekin «Alohida fikr» to‘xtam turi emas — 67-modda to‘xtam turlarini faqat qaror, xulosa, ajrim deb belgilaydi; alohida fikr 69-moddaga ko‘ra sudyaning yozma bayoni. Stemni masalan “tushunchani uning qonundagi mazmuni bilan moslashtiring” deb tuzatish kerak (kalit [0,3,1,2] o‘zi to‘g‘ri).",
+   "lockType": false,
+   "original": {
+    "id": 345,
+    "type": "matching",
+    "stem": "Konstitutsiyaviy sud to‘xtamining turini uning qonundagi mazmuni bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Qaror",
+      "Xulosa",
+      "Ajrim",
+      "Alohida fikr"
+     ],
+     "right": [
+      "Hujjatning Konstitutsiyaga muvofiqligi va normalarga sharh berish to‘g‘risidagi ishning mohiyati bo‘yicha yakuniy to‘xtam; O‘zbekiston Respublikasi nomidan qabul qilinadi (67-modda)",
+      "Konstitutsiyaviy sud ishlarini yuritishning protsessual masalalari bo‘yicha qabul qilinadigan to‘xtam (67-modda)",
+      "Ko‘pchilik fikriga qo‘shilmagan sudyaning yozma bayoni; yopiq konvertda ishga qo‘shiladi va e'lon qilinmaydi (69-modda)",
+      "Konstitutsiyaviy sud vakolatiga kiritilgan boshqa masalalar yuzasidan ishning mohiyati bo‘yicha yakuniy to‘xtam (67-modda)"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    "explanation": "67-modda uchta to‘xtam turini ajratadi; 69-moddaning beshinchi qismi esa alohida fikrning maqomini belgilaydi — sudya baribir qarorga imzo qo‘yishi shart.",
+    "source_note": null,
+    "difficulty": 2,
+    "document_id": 36,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 67 va 69-moddasi) Konstitutsiyaviy sud to‘xtamining turini uning qonundagi mazmuni bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Qaror",
+      "Xulosa",
+      "Ajrim",
+      "Alohida fikr"
+     ],
+     "right": [
+      "Hujjatning Konstitutsiyaga muvofiqligi va normalarga sharh berish to‘g‘risidagi ishning mohiyati bo‘yicha yakuniy to‘xtam; O‘zbekiston Respublikasi nomidan qabul qilinadi",
+      "Ish yuritishning protsessual masalalari bo‘yicha qabul qilinadigan to‘xtam",
+      "Ko‘pchilik fikriga qo‘shilmagan sudyaning yozma bayoni; yopiq konvertda ishga qo‘shiladi va e’lon qilinmaydi",
+      "Sud vakolatiga kiritilgan boshqa masalalar yuzasidan ishning mohiyati bo‘yicha yakuniy to‘xtam"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    "explanation": "67-modda: normativ-huquqiy hujjatning muvofiqligi va sharh berish to‘g‘risidagi ishning mohiyati bo‘yicha yakuniy to‘xtam «qaror deb nomlanadi» va O‘zbekiston Respublikasi nomidan qabul qilinadi; boshqa masalalar bo‘yicha yakuniy to‘xtam — «xulosa»; protsessual masalalar bo‘yicha — «ajrim». 69-modda: ko‘pchilik fikriga qo‘shilmagan sudya qarorga imzo qo‘yishi shart, alohida fikr esa yopiq konvertda ishga qo‘shiladi, lekin e’lon qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun (O‘RQ-687), 67, 69-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 486,
+   "from_batch": "49",
+   "why_rejected": "kalit so'z sizishi: palata",
+   "lockType": false,
+   "original": {
+    "id": 486,
+    "type": "single",
+    "stem": "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi qanday nom bilan ham yuritiladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Quyi palata",
+      "Hududiy palata",
+      "Yuqori palata",
+      "Oliy palata"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-moddada palataga to‘g‘ridan-to‘g‘ri «quyi palata» ta'rifi berilgan; Senat esa yuqori palata hisoblanadi.",
+    "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 2-modda",
+    "difficulty": 1,
+    "document_id": 37,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 5-moddasi) Besh yillik vakolat muddati tugagach, Qonunchilik palatasi qachongacha o‘z faoliyatini davom ettirib turadi?",
+    "payload": {
+     "options": [
+      "Saylov natijalari rasman e’lon qilingunga qadar",
+      "Yangi chaqiriq palata ish boshlagunga qadar",
+      "Yangi tarkibdagi Senat shakllangunga qadar",
+      "Saylovdan so‘ng ikki oy o‘tgunga qadar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «Vakolat muddati tugagach, Qonunchilik palatasi yangi chaqiriq Qonunchilik palatasi ish boshlagunga qadar o‘z faoliyatini davom ettirib turadi». Saylov natijalarining e’lon qilinishi yoki Senatning shakllanishi palata vakolatini tugatmaydi. Ikki oy — bu birinchi majlisni chaqirishning eng ko‘p muddati (10-modda), faoliyat davomiyligi emas.",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": 740,
+   "from_batch": "49",
+   "why_rejected": "kalit so'z sizishi: palata",
+   "lockType": false,
+   "original": {
+    "id": 740,
+    "type": "case",
+    "stem": "Qonunning taqdiri qanday bo‘ladi?",
+    "context": "Qonunchilik palatasi qabul qilgan qonun belgilangan muddatda Senatga yuborildi. Senatga kelib tushgan kundan e'tiboran oltmish kun o‘tdi, ammo Senat qonunni ma'qullash yoki rad etish to‘g‘risida hech qanday qaror qabul qilmadi.",
+    "payload": {
+     "options": [
+      "Qonun Senat tomonidan ma'qullangan hisoblanib, rasmiy nashrda e'lon qilingan kundan kuchga kiradi",
+      "Qonun qabul qilinmagan hisoblanadi va Qonunchilik palatasi uni qayta ko‘rib chiqishi talab etiladi",
+      "Qonun ikkala palata deputatlari va senatorlaridan teng asosda tuziladigan kelishuv komissiyasiga yuboriladi",
+      "Qonun Qonunchilik palatasi tomonidan imzolanishi va e'lon qilinishi uchun Prezidentga yuboriladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "32-moddaning ikkinchi qismi: Senat belgilangan muddat ichida qaror qabul qilmasa, qonunni Prezidentga Qonunchilik palatasining o‘zi yuboradi.",
+    "source_note": "«O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida»gi Konstitutsiyaviy qonun, joriy tahrir, 32-modda",
+    "difficulty": 3,
+    "document_id": 37,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 32-moddasi) Qonunning keyingi taqdiri qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Qonun rad etilgan hisoblanib, Qonunchilik palatasiga qaytariladi",
+      "Senat Raisi qonunni imzolash va e’lon qilish uchun Prezidentga yuboradi",
+      "Quyi palata qonunni imzolash va e’lon qilish uchun Prezidentga yuboradi",
+      "Palatalar qonun bo‘yicha teng asosda kelishuv komissiyasini tuzishi shart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "32-modda: «Agar Senat qonunni ma’qullash yoki rad etish to‘g‘risida u Senatga kelib tushgan kundan e’tiboran oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun imzolanishi va e’lon qilinishi uchun … Prezidentiga yuboriladi». 10-fevraldan boshlab oltmish kun 15-aprelga qadar o‘tib ketgan. Senatning sukuti rad etish hisoblanmaydi; Senat Raisi qonunni Prezidentga faqat Senat ma’qullagan holda yuboradi; kelishuv komissiyasi Senat rad etgan qonun bo‘yicha va ixtiyoriy tuziladi (30-modda).",
+    "source_note": "“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun (434-II), 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Qonunchilik palatasi 2026-yil 3-fevralda qonun qabul qildi, qonun 2026-yil 10-fevralda Senatga kelib tushdi. 2026-yil 15-aprelga qadar Senat bu qonunni ma’qullash yoki rad etish to‘g‘risida hech qanday qaror qabul qilmadi."
+   }
+  },
+  {
+   "id": 707,
+   "from_batch": "50",
+   "why_rejected": "kalit so'z sizishi: hayotligi",
+   "lockType": false,
+   "original": {
+    "id": 707,
+    "type": "case",
+    "stem": "Eks-Prezidentning oila a'zolariga davlat muhofazasi qanday davr mobaynida beriladi?",
+    "context": "3-modda — davlat muhofazasining doiralari:<br/>1) Prezident va uning oila a'zolari;<br/>2) eks-Prezident — doimiy yoki vaqtincha turgan joylarida umrbod;<br/>3) eks-Prezidentning oila a'zolari.",
+    "payload": {
+     "options": [
+      "Vakolatlar tugagan kundan e'tiboran uch yil davomida",
+      "Eks-Prezidentning butun hayoti davrida",
+      "Faqat eks-Prezident bilan birga safarda bo‘lgan paytda",
+      "Eks-Prezident vafotidan keyin ham cheklanmagan muddatda"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-moddaning ikkinchi qismi oila a'zolari muhofazasini aynan eks-Prezidentning butun hayoti davri bilan bog‘laydi.",
+    "source_note": "«O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+    "difficulty": 3,
+    "document_id": 39,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Eks-Prezident vafot etdi. Uning rafiqasi Malika va o‘g‘li Sardor eks-Prezident hayotligida oila a’zolari sifatida davlat muhofazasi ostida edi. Ushbu Qonunga ko‘ra ularning davlat muhofazasi bundan keyin qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Muhofaza eks-Prezident hayotligi davri bilan cheklangan",
+      "Ularga ham umrbod davlat muhofazasi saqlanib qoladi",
+      "Muhofaza eks-Prezident vafotidan keyin besh yil davom etadi",
+      "Muhofaza faqat Malikaga umrbod saqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasi eks-Prezidentining butun hayoti davrida uning oila a’zolariga ham davlat muhofazasi beriladi». Umrbod muhofaza qonunda faqat eks-Prezidentning o‘ziga belgilangan; oila a’zolari muhofazasining muddati eks-Prezidentning hayoti bilan bog‘langan. Vafotdan keyingi besh yillik muddat va faqat rafiqaga saqlanadigan muhofaza qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 798,
+   "from_batch": "50",
+   "why_rejected": "kalit so'z sizishi: harakatlar",
+   "lockType": false,
+   "original": {
+    "id": 798,
+    "type": "single",
+    "stem": "Eks-Prezident qanday harakatlar uchun jinoiy va boshqa xil javobgarlikka tortilishi mumkin emas?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti vakolatlarini bajarish bilan bog‘liq harakatlar uchun",
+      "Iste'fodan keyin Senat a'zosi sifatida amalga oshirgan barcha harakatlari uchun",
+      "Faqat Prezidentlik davridagi moliyaviy-xo‘jalik faoliyati bilan bog‘liq harakatlar uchun",
+      "Har qanday harakatlar uchun, shu jumladan vakolatlarga aloqador bo‘lmaganlari ham"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-moddaning uchinchi qismi javobgarlikdan ozod qilishni aniq doira bilan cheklaydi — Prezident vakolatlarini bajarish bilan bog‘liq harakatlar.",
+    "source_note": "«O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 2-modda",
+    "difficulty": 3,
+    "document_id": 39,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Eks-Prezident qanday harakatlari uchun jinoiy va boshqa xil javobgarlikka tortilishi mumkin emas?",
+    "payload": {
+     "options": [
+      "Senat a’zosi sifatida amalga oshirgan barcha harakatlari uchun",
+      "Vakolat davridagi faqat moliyaviy-xo‘jalik harakatlari uchun",
+      "Prezident vakolatlarini bajarish bilan bog‘liq harakatlar uchun",
+      "Prezident vakolati tugaganidan keyingi barcha harakatlari uchun"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-modda: «eks-Prezidenti O‘zbekiston Respublikasi Prezidenti vakolatlarini bajarish bilan bog‘liq harakatlar uchun jinoiy va boshqa xil javobgarlikka tortilishi mumkin emas». Himoya doirasi aynan vakolatlarni bajarish bilan bog‘liq harakatlar bilan belgilangan: Senat a’zosi sifatidagi faoliyat, faqat moliyaviy-xo‘jalik harakatlari yoki vakolat tugaganidan keyingi barcha harakatlar qonunda ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 1574,
+   "from_batch": "50",
+   "why_rejected": "kalit so'z sizishi: prezidenti",
+   "lockType": false,
+   "original": {
+    "id": 1574,
+    "type": "single",
+    "stem": "Prezident va eks-Prezidentning davlat muhofazasi hamda xavfsizligini ta'minlash kimning zimmasiga yuklanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Milliy gvardiyasi zimmasiga",
+      "O‘zbekiston Respublikasi Prezidenti devoni zimmasiga",
+      "O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati zimmasiga",
+      "O‘zbekiston Respublikasi Ichki ishlar vazirligi zimmasiga"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-moddaning uchinchi qismiga ko‘ra bu vazifa qonunchilikda belgilangan normalar va talablarga muvofiq Prezident davlat xavfsizlik xizmati zimmasiga yuklanadi.",
+    "source_note": "«O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+    "difficulty": 2,
+    "document_id": 39,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Prezident va eks-Prezidentning davlat muhofazasi hamda xavfsizligini ta’minlash qaysi organ zimmasiga yuklanadi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Milliy gvardiyasi qo‘mondonligi",
+      "O‘zbekiston Respublikasi Davlat xavfsizlik xizmati",
+      "O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati",
+      "O‘zbekiston Respublikasi Ichki ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: davlat muhofazasi va xavfsizligini ta’minlash «O‘zbekiston Respublikasi Prezidenti davlat xavfsizlik xizmati zimmasiga yuklanadi» (2021-yil 21-apreldagi tahrir). Davlat xavfsizlik xizmati — boshqa organ; Milliy gvardiya va Ichki ishlar vazirligi bu vazifani bajaruvchi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 1459,
+   "from_batch": "51",
+   "why_rejected": "kalit so'z sizishi: kengash",
+   "lockType": false,
+   "original": {
+    "id": 1459,
+    "type": "single",
+    "stem": "Quyidagilardan qaysilari Kengash raisi o‘rinbosarining vakolatlariga kiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "C) 1, 3, 4",
+      "D) 1, 2, 4",
+      "B) 2, 3, 4",
+      "A) 1, 2, 3"
+     ],
+     "statements": [
+      "Sudyalar daxlsizligini ta'minlash va korrupsiyaning oldini olish bo‘yicha sud inspeksiyasining faoliyatiga rahbarlikni amalga oshiradi",
+      "axborot-kommunikatsiya texnologiyalarini joriy etishga, shuningdek axborot xavfsizligini ta'minlashga doir ishlarni tashkil etadi",
+      "Kengash majlislarining bayonnomasini yuritadi",
+      "Kengash raisi yo‘qligida uning vazifasini bajaradi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda o‘rinbosarning to‘rtta vakolatini belgilaydi; majlis bayonnomasini yuritish 11-moddaga ko‘ra kotibning vazifasi.",
+    "source_note": "«O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida»gi qonun, joriy tahrir, 10 va 11-moddalar",
+    "difficulty": 3,
+    "document_id": 40,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Sudyalar oliy kengashi raisi uzoq muddatli xizmat safariga jo‘nab ketdi. Bu davrda uning vazifasini Qonunga ko‘ra kim bajaradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Kengash raisining o‘rinbosari",
+      "Sudyalar oliy kengashi kotibi",
+      "Kengashning eng keksa a’zosi",
+      "Sud inspeksiyasining rahbari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: Kengash raisining o‘rinbosari «Kengash raisi yo‘qligida uning vazifasini bajaradi». Kotib (11-modda) raisning topshiriqlarini bajaradi, lekin uning o‘rnini bosmaydi. Eng keksa a’zo yoki sud inspeksiyasi rahbari bu vakolatga ega emas.",
+    "source_note": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi Qonun (O‘RQ-427), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 609,
+   "from_batch": "52",
+   "why_rejected": "kalit so'z sizishi: viloyat",
+   "lockType": false,
+   "original": {
+    "id": 609,
+    "type": "case",
+    "stem": "Qishloqlar va ovullarni shaharchalar toifasiga kiritish qaysi organ tomonidan amalga oshiriladi?",
+    "context": "Qishloqlar va ovullar — tumanlar hududida joylashgan, fuqarolar yig‘inlaridan (mahallalardan) iborat bo‘lgan aholi punktlari (3-modda).<br/>Shaharcha uchun aholi soni mezoni — qoida tariqasida, kamida ikki ming kishi (3-modda).<br/>Tuman hokimi iltimosnomaga tuman xalq deputatlari Kengashining qarorini va komissiya xulosasini ilova qiladi (38-modda).",
+    "payload": {
+     "options": [
+      "Tuman hokimi tomonidan mustaqil ravishda, fuqarolar yig‘inlarining murojaatlari asosida",
+      "Xalq deputatlari viloyat Kengashi tomonidan, tegishli tumanlar hokimlarining iltimosnomalari asosida",
+      "Xalq deputatlari tuman Kengashi tomonidan, qishloq fuqarolar yig‘inlarining taklifi asosida",
+      "Vazirlar Mahkamasining taklifiga ko‘ra Oliy Majlis tomonidan, viloyat hokimi iltimosnomasi bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "38-moddaning birinchi qismi toifani ko‘tarish masalasini xalq deputatlari viloyat Kengashi vakolatiga bergan; Kengash iltimosnomani o‘ttiz kun ichida ko‘rib chiqadi.",
+    "source_note": "«O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida»gi qonun, joriy tahrir, 38-modda",
+    "difficulty": 3,
+    "document_id": 41,
+    "pool": "practice",
+    "doc": "“O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risida”gi NIZOM",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Navoiy viloyati Karmana tumani hokimi “Bo‘ston” qishlog‘ini shaharchalar toifasiga kiritish haqidagi iltimosnomani tayyorladi va unga tuman xalq deputatlari Kengashining qarorini ilova qildi. Iltimosnoma qaysi organga kiritiladi va u qancha muddatda ko‘rib chiqilishi kerak?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasiga; o‘ttiz kun ichida ko‘rib chiqiladi",
+      "xalq deputatlari tuman Kengashiga; o‘n kun ichida ko‘rib chiqiladi",
+      "xalq deputatlari viloyat Kengashiga; o‘ttiz kun ichida ko‘rib chiqiladi",
+      "Navoiy viloyati hokimiga; bir oy ichida ko‘rib chiqiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "38-modda: qishloq va ovullarni shaharchalar toifasiga kiritish «xalq deputatlari viloyat Kengashi tomonidan tegishli tumanlar hokimlarining iltimosnomalari asosida amalga oshiriladi»; Kengash iltimosnomani «o‘ttiz kun ichida ko‘rib chiqadi». Vazirlar Mahkamasi bu masalada ishtirok etmaydi — u shaharlar toifasini o‘zgartirishda iltimosnomalarni ko‘rib chiqadi (34, 36-moddalar). Tuman Kengashi faqat iltimosnomaga ilova qilinadigan qarorni qabul qiladi. Viloyat hokimi bu masalada vakolatli organ emas.",
+    "source_note": "“O‘zbekiston Respublikasining ma'muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 158,
+   "from_batch": "54",
+   "why_rejected": "kalit so'z sizishi: boshqarma",
+   "lockType": false,
+   "original": {
+    "id": 158,
+    "type": "single",
+    "stem": "So‘rov va unga javob berish tartibi to‘g‘risidagi quyidagi fikrlardan qaysilari to‘g‘ri?",
+    "context": null,
+    "payload": {
+     "options": [
+      "C) 2, 3, 4",
+      "A) 1, 2, 3",
+      "B) 1, 2, 4",
+      "D) 1, 3, 4"
+     ],
+     "statements": [
+      "so‘rovga javob har doim faqat qog‘oz shaklda beriladi",
+      "so‘rov og‘zaki, yozma va elektron shaklda ifodalanishi mumkin",
+      "yozma so‘rovlar ro‘yxatdan o‘tkazilishi shart",
+      "og‘zaki so‘rovga, imkoniyatga qarab, darhol javob berilishi shart"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2, 3 va 4-bandlar 6-moddaning birinchi, to‘rtinchi va oltinchi qismlariga mos keladi. Javob shakli qonunda qat'iy belgilanmagan: elektron manzil ko‘rsatilgan bo‘lsa, javob elektron shaklda beriladi.",
+    "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+    "difficulty": 3,
+    "document_id": 44,
+    "pool": "practice",
+    "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Sardor tuman arxiviga yozma so‘rov yubordi. Arxiv so‘ralgan axborotga ega emas, ammo bu axborot viloyat statistika boshqarmasida saqlanishini biladi. Qonunga ko‘ra arxiv qanday yo‘l tutishi shart?",
+    "payload": {
+     "options": [
+      "So‘rov olingan sanadan e’tiboran yetti kundan kechiktirmay buni Sardorga ma’lum qilishi va imkoniyatga qarab boshqarma nomini aytishi",
+      "So‘rovni o‘zi boshqarmaga yuborishi va Sardorga faqat boshqarmaning javobini o‘n besh kun ichida yetkazishi",
+      "So‘rov olingan sanadan e’tiboran o‘n besh kun ichida axborot berish rad etilganligi haqida asoslantirilgan xabar yuborishi",
+      "So‘rovni ko‘rib chiqmasdan qaytarishi, chunki so‘rov axborotga ega bo‘lmagan organga yuborilgan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-moddaning yettinchi qismi: organ so‘ralayotgan axborotga ega bo‘lmasa, «murojaat etuvchiga bu haqda so‘rov olingan sanadan boshlab yetti kundan kechiktirmay ma’lum qilishi, shuningdek, imkoniyatga qarab, unga bunday axborotga ega bo‘lgan organning yoki mansabdor shaxsning nomini ma’lum qilishi shart». So‘rovni boshqa organga o‘zi yuborish majburiyati bu Qonunda yo‘q. Axborotga ega bo‘lmaslik rad etish emas, o‘n besh kunlik muddat esa javob qaytarish uchun belgilangan. So‘rovni ko‘rmasdan qaytarishga Qonun yo‘l qo‘ymaydi.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (400-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2072,
+   "from_batch": "54",
+   "why_rejected": "tekshiruvchi: Stem grammatik xato: «...xatti-harakatlari yoki harakatsizligi ustidan qaysi subyektlar ustidan sudga shikoyat qilinishi mumkin?» — «ustidan» ikki marta takrorlangan, jumla buzilgan. Kalit (1,2,3) 400-I 12-moddaga mos («Davlat organlarining, fuqarolar o‘zini o‘zi boshqarish organlarining, jamoat birlashmalarining, korxonalar, muassasalar, tashkilotlar va mansabdor shaxslarning ... sudga shikoyat qilinishi mumkin»), lekin stemni masalan «Qaysi subyektlarning fuqarolarning axborot olishga doir huquqlarini kamsituvchi xatti-harakatlari (harakatsizligi) ustidan sudga shikoyat qilinishi mumkin?» deb tuzatish kerak.",
+   "lockType": false,
+   "original": {
+    "id": 2072,
+    "type": "single",
+    "stem": "Fuqarolarning axborot olishga doir huquqlarini kamsituvchi xatti-harakatlari yoki harakatsizligi ustidan sudga shikoyat qilinishi mumkin bo‘lgan subyektlar qaysilar?",
+    "context": null,
+    "payload": {
+     "options": [
+      "A) 1, 2, 3",
+      "C) 2, 3, 4",
+      "B) 1, 2, 4",
+      "D) 1, 3, 4"
+     ],
+     "statements": [
+      "davlat organlari",
+      "faqat O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "fuqarolar o‘zini o‘zi boshqarish organlari va jamoat birlashmalari",
+      "korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-modda shikoyat qilinishi mumkin bo‘lgan subyektlar doirasini keng belgilaydi va uni bitta organ bilan cheklamaydi; shikoyat predmeti ham xatti-harakat, ham harakatsizlik bo‘lishi mumkin.",
+    "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 12-modda",
+    "difficulty": 3,
+    "document_id": 44,
+    "pool": "practice",
+    "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Fuqarolarning axborot olishga doir huquqlarini kamsituvchi xatti-harakatlari yoki harakatsizligi ustidan qaysi subyektlar ustidan sudga shikoyat qilinishi mumkin?",
+    "payload": {
+     "statements": [
+      "1) davlat organlari",
+      "2) fuqarolar o‘zini o‘zi boshqarish organlari va jamoat birlashmalari",
+      "3) korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar",
+      "4) faqat O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "5) faqat davlat ulushi bo‘lgan korxonalar"
+     ],
+     "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "1, 2, 3",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "12-modda: «Davlat organlarining, fuqarolar o‘zini o‘zi boshqarish organlarining, jamoat birlashmalarining, korxonalar, muassasalar, tashkilotlar va mansabdor shaxslarning… xatti-harakatlari yoki harakatsizligi ustidan sudga shikoyat qilinishi mumkin» (1, 2, 3). 4 va 5-fikrlar xato: Qonun subyektlar doirasini bitta organ yoki davlat korxonalari bilan cheklamaydi — barcha korxona va tashkilotlar sanab o‘tilgan.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (400-I), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2395,
+   "from_batch": "54",
+   "why_rejected": "kalit so'z sizishi: manzil",
+   "lockType": false,
+   "original": {
+    "id": 2395,
+    "type": "case",
+    "stem": "Fuqaro yozma so‘rovida o‘zining elektron manzilini ko‘rsatgan bo‘lsa, bu qanday huquqiy ma'noga ega?",
+    "context": "So‘rov og‘zaki, yozma shaklda, shu jumladan axborot tizimi orqali elektron shaklda ifodalanishi mumkin (6-modda).<br/>Yozma so‘rovda murojaat etuvchining elektron manzili ko‘rsatilishi mumkin (6-modda).<br/>Yozma so‘rovlar, shu jumladan elektron hujjat tarzida yuboriladigan so‘rovlar ro‘yxatdan o‘tkazilishi shart (6-modda).",
+    "payload": {
+     "options": [
+      "Bu so‘rovni ko‘rib chiqish muddatini ikki barobar qisqartiradi va javob kelib tushgan kunning o‘zida yuboriladi",
+      "Bu so‘rovni ro‘yxatdan o‘tkazish majburiyatini bekor qiladi, chunki elektron so‘rovlar alohida hisobga olinmaydi",
+      "Bu murojaat etuvchining so‘rovga axborot tizimi orqali elektron shaklda javob olishga bo‘lgan roziligidir",
+      "Bu murojaat etuvchining javobni faqat qog‘oz shaklda, pochta orqali olish istagini bildiradi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-moddaning uchinchi qismi bevosita shunday deydi: yozma so‘rovda elektron manzilning ko‘rsatilganligi elektron shaklda javob olishga rozilik hisoblanadi. Muddat va ro‘yxatga olish qoidalari o‘zgarmaydi.",
+    "source_note": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+    "difficulty": 2,
+    "document_id": 44,
+    "pool": "practice",
+    "doc": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqaro Bekzod tuman hokimligiga yozma so‘rov yubordi va unda o‘zining elektron manzilini ko‘rsatdi. Hokimlik javobni axborot tizimi orqali elektron shaklda yubordi. Bekzod esa javob pochta orqali qog‘ozda yuborilishi kerak edi, deb shikoyat qildi. Shikoyatga qanday baho beriladi?",
+    "payload": {
+     "options": [
+      "Asosli: yozma so‘rovga javob faqat qog‘oz shaklda beriladi",
+      "Asossiz: elektron manzil ko‘rsatilishi elektron shaklda javob olishga rozilikdir",
+      "Asosli: elektron javob uchun alohida notarial rozilik talab etiladi",
+      "Asossiz: hokimlik javob shaklini Bekzodning roziligidan qat’i nazar tanlaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-moddaning uchinchi qismi: «Yozma so‘rovda elektron manzilning ko‘rsatilganligi murojaat etuvchining so‘rovga axborot tizimi orqali elektron shaklda javob olishga bo‘lgan roziligidir». Bekzod manzilni o‘zi ko‘rsatgani uchun rozilik bergan hisoblanadi. Javob faqat qog‘ozda berilishi kerakligi haqida Qonunda talab yo‘q. Notarial rozilik ham talab qilinmaydi. Organ shaklni rozilikdan qat’i nazar tanlaydi, degan variant ham xato: Qonun aynan rozilikni asos qilib oladi.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni (400-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2090,
+   "from_batch": "57",
+   "why_rejected": "tekshiruvchi: Stemda «Qonunning birinchi qismida» — noaniq/xato ifoda: Qonunning «qismi» yo‘q, 3-moddaning birinchi qismi nazarda tutilgan (lex.uz/docs/-3679092 3-modda: «O‘zbekiston Respublikasi fuqarolari..., fuqarolarning o‘zini o‘zi boshqarish organlari, shuningdek ... nodavlat notijorat tashkilotlari, ommaviy axborot vositalari jamoatchilik nazorati subyektlaridir»). «3-moddaning birinchi qismida» deb tuzatish kerak; kalit (1, 3, 5) to‘g‘ri.",
+   "lockType": false,
+   "original": {
+    "id": 2090,
+    "type": "matching",
+    "stem": "Modda raqamini uning mazmuni bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "3-modda",
+      "4-modda",
+      "5-modda",
+      "14-modda",
+      "18-modda"
+     ],
+     "right": [
+      "Fuqarolar yig‘inida mansabdor shaxslarning hisobotlari va axborotini eshitish",
+      "Qonunchilikni buzganlik uchun javobgarlik",
+      "Jamoatchilik nazoratining asosiy prinsiplari",
+      "Jamoatchilik nazorati sub'yektlari",
+      "Jamoatchilik nazoratining ob'yekti"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      4,
+      2,
+      0,
+      1
+     ]
+    },
+    "explanation": "Qonun boblarga bo‘linmagani uchun imtihonda modda raqami bevosita so‘raladi: 3 — kim nazorat qiladi, 4 — nima nazorat qilinadi, 5 — qanday prinsiplar asosida, 14 — hisobot eshitish, 18 — javobgarlik.",
+    "source_note": null,
+    "difficulty": 3,
+    "document_id": 47,
+    "pool": "practice",
+    "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilari Qonunning birinchi qismida jamoatchilik nazorati subyektlari sifatida nomma-nom ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi fuqarolari",
+      "2) davlat organlarining mansabdor shaxslari",
+      "3) fuqarolarning o‘zini o‘zi boshqarish organlari",
+      "4) chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar",
+      "5) qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasi fuqarolari..., fuqarolarning o‘zini o‘zi boshqarish organlari, shuningdek qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari, ommaviy axborot vositalari jamoatchilik nazorati subyektlaridir.» Demak, 1, 3, 5 to‘g‘ri. 2-fikr xato: davlat organlari va ularning mansabdor shaxslari nazorat subyekti emas, balki nazorat obyekti doirasidadir (4-modda). 4-fikr xato: subyekt sifatida faqat O‘zbekiston Respublikasi fuqarolari ko‘rsatilgan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2955,
+   "from_batch": "57",
+   "why_rejected": "kalit so'z sizishi: jamoat",
+   "lockType": false,
+   "original": {
+    "id": 2955,
+    "type": "case",
+    "stem": "Davlat organi jamoatchilik nazorati sub'yektining so‘rovi bo‘yicha axborot berishdan qaysi holatda voz kechishi mumkin?",
+    "context": "Ikki tomonning majburiyatlari:<br/>1) sub'yekt davlat organlarining vakolatlari doirasidagi faoliyatiga aralashmasligi shart (15-modda)<br/>2) sub'yekt davlat organlarining faoliyati uchun to‘siqlar yaratmasligi shart (15-modda)<br/>3) davlat organi murojaat va so‘rovlarni belgilangan tartibda va muddatlarda ko‘rib chiqishi shart (16-modda)<br/>4) davlat organi takliflar, tavsiyalar va yakuniy hujjatlarni ko‘rib chiqishi shart (16-modda)",
+    "payload": {
+     "options": [
+      "So‘rovda jamoatchilik nazoratining shakli, so‘ralayotgan axborotdan foydalanish maqsadi va uni tayyorlash muddati ko‘rsatilmagan bo‘lsa yoxud so‘rov jamoatchilik nazorati sub'yekti rahbari tomonidan imzolanmagan bo‘lsa",
+      "So‘ralayotgan axborot boshqa davlat organi ixtiyorida bo‘lsa yoki uni tayyorlash davlat organidan qo‘shimcha xarajat, vaqt va xodimlarni jalb qilishni talab etadigan hajmdagi ma'lumotlardan iborat bo‘lsa",
+      "So‘rovni nodavlat notijorat tashkiloti yoki fuqarolarning o‘zini o‘zi boshqarish organi yuborgan bo‘lsa va unda so‘ralayotgan axborot davlat organining ichki hujjat aylanishiga taalluqli ma'lumotlar bo‘lsa",
+      "Axborot davlat sirlarini yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma'lumotlar yoxud topshirilishi jamoat tartibiga va fuqarolarning hayotiga tahdid solishi mumkin bo‘lgan ma'lumotlar bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-moddaning uchinchi qismi javob berish majburiyatini belgilab, undan faqat sir tashkil etuvchi hamda jamoat tartibiga va fuqarolar hayotiga tahdid solishi mumkin bo‘lgan ma'lumotlarni mustasno qiladi.",
+    "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+    "difficulty": 3,
+    "document_id": 47,
+    "pool": "practice",
+    "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "case",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) “Shaffof byudjet” nodavlat notijorat tashkiloti viloyat hokimligiga so‘rov yuborib, bir qator ma’lumotlarni so‘radi. Hokimlik Qonunga ko‘ra quyidagi qaysi ma’lumotni taqdim etmaslikka haqli?",
+    "payload": {
+     "options": [
+      "Hokimlik ijtimoiy-iqtisodiy dasturining bajarilishi to‘g‘risidagi hisobot ma’lumotini",
+      "Topshirilishi jamoat tartibiga va fuqarolar hayotiga tahdid solishi mumkin bo‘lgan ma’lumotni",
+      "Hokimlikning ochiq hay’at majlisida qabul qilingan qarorlar to‘g‘risidagi ma’lumotni",
+      "Hokimlik ko‘rsatgan davlat xizmatlarining soni va sifati to‘g‘risidagi umumlashtirilgan statistik ma’lumotni"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-moddaga ko‘ra davlat organlari so‘rovlarga javob taqdim etishi shart, «bundan davlat sirlarini yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma’lumotlar yoxud topshirilishi jamoat tartibiga va fuqarolarning hayotiga tahdid solishi mumkin bo‘lgan ma’lumotlar mustasno». Dastur ijrosi, ochiq majlis qarorlari va davlat xizmatlari haqidagi ma’lumotlar jamoatchilik manfaatiga daxldor bo‘lib, ular ushbu istisnolarga kirmaydi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 160,
+   "from_batch": "57",
+   "why_rejected": "kalit so'z sizishi: direktor",
+   "lockType": false,
+   "original": {
+    "id": 160,
+    "type": "single",
+    "stem": "24-moddaga muvofiq quyidagilardan qaysilari to‘g‘ri?",
+    "context": null,
+    "payload": {
+     "options": [
+      "D) 1, 3, 4",
+      "C) 2, 3, 4",
+      "A) 1, 2, 3",
+      "B) 1, 2, 4"
+     ],
+     "statements": [
+      "davlat tiliga mensimay qarash taqiqlanadi",
+      "boshqa tillarga xusumat bilan qarash taqiqlanadi",
+      "taqiq faqat davlat tiliga nisbatan amal qiladi",
+      "davlat tiliga xusumat bilan qarash ham taqiqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda (2021 yilgi tahrir) taqiqni ikki tomonlama belgilaydi: u davlat tiliga ham, boshqa tillarga ham teng ravishda tegishli.",
+    "source_note": "«O‘zbekiston Respublikasining Davlat tili haqida»gi qonun, joriy tahrir, 24-modda",
+    "difficulty": 3,
+    "document_id": 48,
+    "pool": "practice",
+    "doc": "“Ommaviy axborot vositalari to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "case",
+    "stem": "(“Davlat tili haqida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) “Baraka” MChJ direktori ichki tartib qoidalariga xodimlar ish vaqtidan tashqari o‘zaro muomalada ham faqat davlat tilida gaplashishi shart, degan talabni kiritdi va bunga bo‘ysunmagan xodimlarni ustamadan mahrum qildi. Qonunga ko‘ra bu holat qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Talab qonuniy: korxona ichki tartib qoidalarida xodimlarning o‘zaro muomala tilini ham belgilashga haqli",
+      "Talab qonuniy, chunki korxonalarda ish yuritish davlat tilida olib borilishi shart",
+      "Talab faqat mehnat jamoasining umumiy yig‘ilishi ma’qullagan taqdirda qonuniy bo‘ladi",
+      "Direktor xodimlarning muomala tilini erkin tanlash huquqiga to‘sqinlik qilgani uchun javobgar bo‘ladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: «Fuqarolarning o‘zaro muomala, tarbiya va ta’lim olish tilini erkin tanlash huquqini amalga oshirishga to‘sqinlik qiluvchi shaxslar qonunchilikka muvofiq javobgar bo‘ladilar.» Ish vaqtidan tashqari muomala xodimlarning o‘z tanlovidir, uni cheklash va jazolash — to‘sqinlik. 10-moddadagi ish yuritish tili hujjatlarga taalluqli, shaxslararo muomalaga emas (3-modda ham shaxslararo muomalani Qonun tartibga solmasligini aytadi). Ichki qoidalar yoki jamoa yig‘ilishi bu huquqni cheklash asosi bo‘la olmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat tili haqida”gi Qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 2229,
+   "from_batch": "60",
+   "why_rejected": "kalit so'z sizishi: harakatlar",
+   "lockType": false,
+   "original": {
+    "id": 2229,
+    "type": "fill_blank",
+    "stem": "Urush davri urush holati e'lon qilingan vaqtdan yoki ___ e'tiboran boshlanadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "harbiy harakatlar amalda boshlanib ketgan paytdan",
+      "safarbarlik e'lon qilingan paytdan",
+      "favqulodda holat joriy etilgan paytdan",
+      "Bosh shtab direktivasi chiqqan paytdan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-moddaning birinchi qismi urush davrining boshlanishini ikki holat bilan bog‘laydi: urush holati e'lon qilinishi yoki harbiy harakatlarning amalda boshlanishi.",
+    "source_note": "«Mudofaa to‘g‘risida»gi qonun, joriy tahrir, 19-modda",
+    "difficulty": 2,
+    "document_id": 51,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) 2026-yil 3-mart kuni tongda qo‘shni davlat qo‘shinlari O‘zbekiston Respublikasi chegarasidan o‘tib, jangovar harakatlarni boshladi. Urush holati 2026-yil 5-martda e’lon qilindi, umumiy safarbarlik esa 2026-yil 7-martda e’lon qilindi. Qonunga ko‘ra urush davrining boshlanish nuqtasi qaysi?",
+    "payload": {
+     "options": [
+      "2026-yil 5-martdan — urush holati e’lon qilingan kundan",
+      "2026-yil 3-martdan — harbiy harakatlar amalda boshlangan paytdan",
+      "2026-yil 7-martdan — umumiy safarbarlik e’lon qilingan kundan",
+      "Urush holati to‘g‘risidagi qaror Oliy Majlis tomonidan tasdiqlangan kundan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: «Urush davri urush holati e’lon qilingan vaqtdan yoki harbiy harakatlar amalda boshlanib ketgan paytdan e’tiboran boshlanadi». Kazusda harbiy harakatlar 3-martda amalda boshlangan, demak urush davri shu paytdan boshlanadi. 5-mart (e’lon) keyinroq bo‘lgani uchun boshlanish nuqtasi bo‘la olmaydi. Safarbarlik (20-modda) urush davrining boshlanishiga ta’sir qilmaydi — u urush holati e’lon qilinishi bilanoq e’lon qilinishi mumkin, xolos. Oliy Majlis tasdig‘i 19-moddada urush davrining boshlanish sharti sifatida ko‘rsatilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 374,
+   "from_batch": "60",
+   "why_rejected": "kalit so'z sizishi: tashish",
+   "lockType": false,
+   "original": {
+    "id": 374,
+    "type": "single",
+    "stem": "O‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashish qanday tartibga solingan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Qiyalik balandligi 0,01 dan yuqori bo‘lmaganda ruxsat etiladi",
+      "Ish vaqtining uchdan bir qismidan oshmasa ruxsat etiladi",
+      "Faqat o‘g‘il bolalarga ruxsat etiladi",
+      "Ruxsat etilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-band mutlaq taqiq o‘rnatadi: o‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashishga ruxsat etilmaydi, yukning og‘irligi bunda ahamiyatga ega emas.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, 7-band",
+    "difficulty": 2,
+    "document_id": 52,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning 7-bandi) 15 yoshli Kamola qadoqlash sexida ishlaydi, uning ish vaqtining uchdan bir qismi yuk tashishdan iborat. Usta unga qiyaligi 0,01 bo‘lgan tekis yo‘lda to‘rt g‘ildirakli aravachada 20 kg yuk tashishni topshirdi. Topshiriq Nizomga muvofiqmi?",
+    "payload": {
+     "options": [
+      "Muvofiq: to‘rt g‘ildirakli aravachada qizlar uchun 52 kg gacha norma belgilangan",
+      "Muvofiq emas: yuk o‘n olti yoshgacha bo‘lgan qizlar uchun 3,5 kg lik chegaradan oshadi",
+      "Muvofiq: tekis yo‘lda qiyalik 0,02 dan oshmasa, tashishga ruxsat etiladi",
+      "Muvofiq emas: o‘n olti yoshgacha bo‘lganlarga aravachada yuk tashish taqiqlangan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-band: «O‘n olti yoshgacha bo‘lgan voyaga yetmaganlarga aravacha va vagonetka yordamida yuk tashishlariga ruxsat etilmaydi». Kamola 15 yoshda, shuning uchun yukning og‘irligi va yo‘l qiyaligidan qat’i nazar topshiriq muvofiq emas. 52 kg lik norma va 0,02 lik qiyalik sharti ilovada faqat o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lganlar uchun belgilangan (3-band). 3,5 kg lik chegara (5-band) qo‘lda ko‘tarishga tegishli, aravachada tashishga emas.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), 7-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 941,
+   "from_batch": "60",
+   "why_rejected": "kalit so'z sizishi: tashish",
+   "lockType": false,
+   "original": {
+    "id": 941,
+    "type": "case",
+    "stem": "O‘n yetti yoshli qizni ish vaqtining uchdan bir qismida bir g‘ildirakli aravachada 30 kg yuk tashishga jalb etish mumkinmi?",
+    "context": "Ilova jadvali — 16–18 yosh, ish vaqtining uchdan bir qismi:<br/>Qo‘lda — o‘g‘il bolalar 13 kg gacha, qizlar 7 kg gacha<br/>Bir g‘ildirakli aravachada — o‘g‘il bolalar 39 kg gacha, qizlarga ruxsat etilmaydi<br/>Ikki g‘ildirakli aravachada — o‘g‘il bolalar 47 kg gacha, qizlarga ruxsat etilmaydi<br/>Uch va to‘rt g‘ildirakli aravachada — o‘g‘il bolalar 67 kg gacha, qizlar 52 kg gacha<br/>Vagonetkalarda — o‘g‘il bolalar 405 kg gacha, qizlar 224 kg gacha",
+    "payload": {
+     "options": [
+      "Ha, agar yukning og‘irligi aravacha bilan birga 13 kg dan oshmasa",
+      "Ha, agar qiyalik balandligi 0,01 dan oshmasa va yo‘l tekis bo‘lsa",
+      "Ha, chunki 30 kg jadvaldagi 39 kg lik ruxsat etilgan normadan kam",
+      "Yo‘q, bir g‘ildirakli aravachada tashish qizlarga umuman ruxsat etilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Jadvalda bir g‘ildirakli aravacha qatorining qizlar ustunida «qizlarga ruxsat etilmaydi» deb yozilgan, shu sababli yukning og‘irligi ham, qiyalik ham ahamiyatga ega emas; 39 kg gacha norma faqat o‘g‘il bolalarga tegishli.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi NIZOM, joriy tahrir, ILOVA",
+    "difficulty": 2,
+    "document_id": 52,
+    "pool": "practice",
+    "doc": "“O‘zbekiston Respublikasi Ma’muriy tartib-taomillar to‘g‘risida”gi qonun",
+    "lockType": false
+   },
+   "draft": {
+    "type": "case",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning ilovasi) 17 yoshli Madinaning ish vaqtining uchdan bir qismi yuk tashishdan iborat. Ish beruvchi unga qiyaligi 0,015 bo‘lgan tekis yo‘lda ikki g‘ildirakli aravachada 30 kg yuk tashishni topshirdi. Topshiriq Nizomga muvofiqmi?",
+    "payload": {
+     "options": [
+      "Muvofiq: ikki g‘ildirakli aravachada qizlar uchun 47 kg gacha norma bor",
+      "Muvofiq emas: ikki g‘ildirakli aravachada tashish qizlarga ruxsat etilmaydi",
+      "Muvofiq: tekis yo‘lda qiyalik 0,02 dan oshmasa, cheklov qo‘yilmaydi",
+      "Muvofiq emas: qizlarga aravachaning hech qaysi turida tashishga ruxsat yo‘q"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Ilovada ikki g‘ildirakli aravacha qatorining qizlar ustunida «qizlarga ruxsat etilmaydi» deb ko‘rsatilgan, shuning uchun yuk og‘irligi va qiyalik ahamiyatga ega emas. 47 kg gacha norma faqat o‘g‘il bolalar uchun. 0,02 lik tekis yo‘l sharti ham faqat ruxsat etilgan xodimlarga tegishli. 4-variant xato: uch va to‘rt g‘ildirakli aravachada qizlar uchun 52 kg gacha norma belgilangan.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), ilova · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  }
+ ]
+}

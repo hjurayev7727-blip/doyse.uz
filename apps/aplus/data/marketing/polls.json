@@ -1,0 +1,652 @@
+{
+  "about": "Huquq klubi / A+ Huquq marketing so'rovnomasi (egasining javoblari, 2026-10-01). Strategiya: docs/MARKETING.md",
+  "polls": [
+    {
+      "id": 1,
+      "block": "O. Marketing: holat va maqsad",
+      "q": "Asosiy mijoz kim — kimga ko'proq sotmoqchisiz?",
+      "multi": true,
+      "options": [
+        "Huquq o'qituvchilari",
+        "Abituriyentlar (10–11-sinf)",
+        "Yuridik fakultet talabalari",
+        "Oddiy fuqarolar"
+      ],
+      "owner": "Hammasi (o'qituvchilar, abituriyentlar, talabalar, fuqarolar)",
+      "decision": "83 kungacha ustuvorlik: o'qituvchilar va abituriyentlar (milliy sertifikat). Talaba va fuqarolar — Femida Edu, imtihondan keyin. Har auditoriyaga alohida deep link va xabar."
+    },
+    {
+      "id": 2,
+      "block": "O. Marketing: holat va maqsad",
+      "q": "Hozirgi 399 obunachining ko'pchiligi qayerdan kelgan?",
+      "multi": false,
+      "options": [
+        "O'z kurs o'quvchilarim",
+        "O'qituvchilar chatlari",
+        "Reklama / vzaimopiar",
+        "Bilmayman"
+      ],
+      "owner": "O'z kurs o'quvchilarim",
+      "decision": "Tashqi oqim yo'q — asosiy muammo. Kanal yopiq doira ichida aylanmoqda; strategiya yangi auditoriyaga chiqadigan kamida 3 ta doimiy kanalni quradi."
+    },
+    {
+      "id": 3,
+      "block": "O. Marketing: holat va maqsad",
+      "q": "Imtihongacha 83 kun. Asosiy maqsad nima?",
+      "multi": false,
+      "options": [
+        "Premium sotuvi",
+        "Obunachi soni",
+        "Kurs (guruh) sotuvi",
+        "Femida Edu uchun auditoriya"
+      ],
+      "owner": "Hammasi muhim, strategiyani o'zing tuz",
+      "decision": "Shimoliy yulduz — to'lovlar soni; obunachi va sinov topshirganlar — oraliq ko'rsatkich. Imtihondan keyin auditoriya Femida Edu'ga o'tkaziladi."
+    },
+    {
+      "id": 4,
+      "block": "O. Marketing: holat va maqsad",
+      "q": "Oyiga marketingga qancha ajrata olasiz?",
+      "multi": false,
+      "options": [
+        "1–3 mln so'm",
+        "0 — faqat bepul usullar",
+        "3–10 mln so'm",
+        "10 mln+"
+      ],
+      "owner": "1–3 mln so'm",
+      "decision": "Oyiga 1–3 mln: ~60% tematik kanallarda post, ~30% o'qituvchi/elchi komissiyasi, ~10% sinov (Reels boost)."
+    },
+    {
+      "id": 5,
+      "block": "P. Marketing: shaxsiy brend va kanallar",
+      "q": "Kanal kimning nomidan gapirsin?",
+      "multi": false,
+      "options": [
+        "Sulton Juraev — shaxsiy brend",
+        "Huquq klubi — jamoa",
+        "Mahsulot brendi (A+ / Femida)"
+      ],
+      "owner": "Sulton Juraev — shaxsiy brend",
+      "decision": "Kanal — Sulton Juraevning ovozi; bot va platforma — vosita. Postlarda birinchi shaxs, yuz va fikr."
+    },
+    {
+      "id": 6,
+      "block": "P. Marketing: shaxsiy brend va kanallar",
+      "q": "Yuzingiz/ovozingiz bilan video qila olasizmi?",
+      "multi": false,
+      "options": [
+        "Ha, haftada 3–5 ta qisqa video",
+        "Faqat ovoz / ekran yozuvi",
+        "Haftada 1 ta jonli efir",
+        "Yo'q, faqat matn/rasm"
+      ],
+      "owner": "Ha, haftada 3–5 ta qisqa video",
+      "decision": "Haftada 4 ta qisqa video (Reels + Shorts + kanalga dumaloq video)."
+    },
+    {
+      "id": 7,
+      "block": "P. Marketing: shaxsiy brend va kanallar",
+      "q": "Kanalga kuniga qancha vaqt ajrata olasiz?",
+      "multi": false,
+      "options": [
+        "1 soat",
+        "30 daqiqa",
+        "2+ soat",
+        "Yordamchi (SMM) olaman"
+      ],
+      "owner": "2+ soat",
+      "decision": "Kuniga 2 soat: 45 daq video, 30 daq post, 30 daq hamkorlar/reklama, 15 daq raqamlar."
+    },
+    {
+      "id": 8,
+      "block": "P. Marketing: shaxsiy brend va kanallar",
+      "q": "Qaysi platformalarda faol bo'lishga tayyorsiz?",
+      "multi": true,
+      "options": [
+        "Telegram (kanal + bot)",
+        "Instagram Reels",
+        "TikTok",
+        "YouTube"
+      ],
+      "owner": "Telegram, Instagram Reels, YouTube",
+      "decision": "Telegram — uy va sotuv; Instagram Reels va YouTube Shorts — yangi odamlar oqimi. TikTok hozircha yo'q (bir xil videoni keyin qo'shish mumkin)."
+    },
+    {
+      "id": 9,
+      "block": "Q. Marketing: kontent va taklif",
+      "q": "Kanalda kuniga nechta post bo'lsin?",
+      "multi": false,
+      "options": [
+        "2–3 ta, aniq vaqtda",
+        "1 ta, sifatli",
+        "4–5 ta"
+      ],
+      "owner": "2–3 ta, aniq vaqtda",
+      "decision": "08:00 kunlik savol (quiz), 13:00 foydali post, 20:00 tahlil/ishonch/sotuv. 22:00 dan keyin post yo'q."
+    },
+    {
+      "id": 10,
+      "block": "Q. Marketing: kontent va taklif",
+      "q": "Kontent nisbati qanday bo'lsin?",
+      "multi": false,
+      "options": [
+        "70% foyda / 20% ishonch / 10% sotuv",
+        "50 / 25 / 25",
+        "Faqat testlar"
+      ],
+      "owner": "70 / 20 / 10",
+      "decision": "Haftada ~18 post: 12–13 foyda, 3–4 ishonch, 2 sotuv."
+    },
+    {
+      "id": 11,
+      "block": "Q. Marketing: kontent va taklif",
+      "q": "Eng kuchli magnit (bepul taklif) qaysi bo'lsin?",
+      "multi": true,
+      "options": [
+        "Bepul sinov imtihoni + daraja",
+        "Haftalik ochiq chempionat",
+        "PDF: 35 hujjat konspekti",
+        "3 kunlik bepul Premium"
+      ],
+      "owner": "To'rttasi ham",
+      "decision": "Voronka: reklama/video → bot (PDF yoki sinov) → natija + 3 kunlik Premium → 99 000. Chempionat — haftalik qaytaruvchi."
+    },
+    {
+      "id": 12,
+      "block": "Q. Marketing: kontent va taklif",
+      "q": "Narx va taklif qanday bo'lsin?",
+      "multi": false,
+      "options": [
+        "Imtihongacha bitta paket",
+        "Hozirgi 49 000 / 129 000",
+        "Arzonroq: 29 000/oy",
+        "Premium + jonli kurs"
+      ],
+      "owner": "\"Sertifikatgacha\" paket — 99 000; Premium + jonli kurs — 500 000",
+      "decision": "Ikki mahsulot: \"Sertifikatgacha\" 99 000 so'm (imtihon kunigacha Premium) va \"Kurs + Premium\" 500 000 so'm."
+    },
+    {
+      "id": 13,
+      "block": "R. Marketing: reklama, referal, o'lchov",
+      "q": "Byudjetni qayerga birinchi sarflaymiz?",
+      "multi": false,
+      "options": [
+        "Abituriyent/o'qituvchi kanallarida post",
+        "Telegram Ads",
+        "Instagram target",
+        "Blogerlar"
+      ],
+      "owner": "Tematik kanallarda post va Telegram Ads",
+      "decision": "Avval tematik kanallarda post (har biri alohida deep link). Telegram Ads — byudjet ruxsat bersa, test sifatida."
+    },
+    {
+      "id": 14,
+      "block": "R. Marketing: reklama, referal, o'lchov",
+      "q": "O'qituvchilar uchun hamkorlik (referal) dasturi qilaylikmi?",
+      "multi": false,
+      "options": [
+        "Ha, 20% komissiya",
+        "Ha, bepul Premium evaziga",
+        "Do'st taklif qilsa — +7 kun",
+        "Yo'q"
+      ],
+      "owner": "Uchalasi ham; yangi foydalanuvchilar ham do'st taklif qilib Premium olsin",
+      "decision": "Referal hamma uchun (mukofot tartibi — #21 da)."
+    },
+    {
+      "id": 15,
+      "block": "R. Marketing: reklama, referal, o'lchov",
+      "q": "Boshqa huquq kanallari bilan vzaimopiar qilasizmi?",
+      "multi": false,
+      "options": [
+        "Ha, o'xshash hajmdagilar bilan",
+        "Faqat boshqa fan kanallari bilan",
+        "Yo'q"
+      ],
+      "owner": "Ha, o'xshash hajmdagilar bilan",
+      "decision": "Haftada 1–2 vzaimopiar 300–3000 obunachili huquq/ta'lim kanallari bilan."
+    },
+    {
+      "id": 16,
+      "block": "R. Marketing: reklama, referal, o'lchov",
+      "q": "Natijani qaysi raqamlar bilan o'lchaymiz?",
+      "multi": true,
+      "options": [
+        "Bot /start va to'lovlar",
+        "Post qamrovi (ERR)",
+        "Obunachi o'sishi",
+        "Sinov imtihoni topshirganlar"
+      ],
+      "owner": "To'rttasi ham",
+      "decision": "Haftalik jadval: manba bo'yicha /start, sinov, to'lov; ERR (hozir ~5%, maqsad 25%); obunachi o'sishi."
+    },
+    {
+      "id": 17,
+      "block": "S. Marketing: kanal va o'quvchilar",
+      "q": "Kanal nomi va tavsifi o'zgarsinmi?",
+      "multi": false,
+      "options": [
+        "\"Sulton Juraev | Huquq — Milliy sertifikat\"",
+        "Hozirgi nom qolsin",
+        "Ikki kanal: abituriyent va o'qituvchi"
+      ],
+      "owner": "\"Sulton Juraev | Huquq — Milliy sertifikat\"",
+      "decision": "Nom o'zgaradi; tavsif: 1 qator va'da + bot havolasi + imtihongacha kunlar."
+    },
+    {
+      "id": 18,
+      "block": "S. Marketing: kanal va o'quvchilar",
+      "q": "Mavjud o'quvchilardan qanday foydalanamiz?",
+      "multi": true,
+      "options": [
+        "Natija va sharhlar",
+        "Elchi (ambassador) dasturi",
+        "Har biri 3 do'stini taklif qilsin",
+        "Sharh chatini ochish"
+      ],
+      "owner": "To'rttasi ham",
+      "decision": "Natija/sharh postlari, elchilar (har maktab/fakultetdan 1), \"3 do'st\" chaqiruvi, kanalga muhokama chati."
+    },
+    {
+      "id": 19,
+      "block": "S. Marketing: kanal va o'quvchilar",
+      "q": "Haftalik ochiq chempionat qachon bo'lsin?",
+      "multi": false,
+      "options": [
+        "Yakshanba 20:00",
+        "Shanba 18:00",
+        "Chorshanba 20:00"
+      ],
+      "owner": "Yakshanba 20:00",
+      "decision": "Har yakshanba 20:00, dushanba 13:00 natija va top-10."
+    },
+    {
+      "id": 20,
+      "block": "S. Marketing: kanal va o'quvchilar",
+      "q": "Instagram/YouTube uchun asosiy video format?",
+      "multi": false,
+      "options": [
+        "\"10 soniyada javob ber\" savol-video",
+        "Qonundagi qiziq faktlar",
+        "Imtihon sirlari / xatolar",
+        "Aralash"
+      ],
+      "owner": "\"10 soniyada javob ber\"",
+      "decision": "Asosiy format — savol + taymer + javob + modda, oxirida \"to'liq variant — botda\". Haftada 1 ta \"xatolar\" videosi qo'shimcha."
+    },
+    {
+      "id": 21,
+      "block": "T. Marketing: aniqlashtirish",
+      "q": "Referal mukofotlari ustma-ust tushmasligi uchun qaysi tartib?",
+      "multi": false,
+      "options": [
+        "Ikki daraja",
+        "Hamma uchun +7 kun",
+        "Hamma uchun 20%"
+      ],
+      "owner": "Ikki daraja",
+      "decision": "Foydalanuvchi: do'sti sinov ishlasa +3 kun, to'lasa +7 kun (ikkalasiga). O'qituvchi/elchi: har to'lovdan 20% pul yoki shu summaga Premium."
+    },
+    {
+      "id": 22,
+      "block": "T. Marketing: aniqlashtirish",
+      "q": "Referal va manba deep-linklari A+ botga qo'shilsinmi (aplushuquq odatda o'zgartirilmaydi)?",
+      "multi": false,
+      "options": [
+        "A+ botga istisno sifatida qo'shish",
+        "Faqat Femida Edu'da",
+        "Kodsiz, qo'lda hisob"
+      ],
+      "owner": "A+ botga istisno sifatida qo'shish",
+      "decision": "Istisno: aplushuquq'ga manba deep-linklari, referal va narx o'zgarishi alohida PR bilan, testlar bilan."
+    },
+    {
+      "id": 23,
+      "block": "T. Marketing: aniqlashtirish",
+      "q": "500 minglik \"Premium + jonli kurs\" qanday formatda?",
+      "multi": false,
+      "options": [
+        "8 haftalik onlayn guruh",
+        "Yozib olingan videokurs",
+        "Oflayn guruh"
+      ],
+      "owner": "8 haftalik onlayn guruh",
+      "decision": "8 hafta, haftada 2 jonli dars, 25–30 kishi, imtihongacha 1 oqim (start ~13-oktabr)."
+    },
+    {
+      "id": 24,
+      "block": "T. Marketing: aniqlashtirish",
+      "q": "3 kunlik bepul Premium va 99 minglik paket qanday bog'lanadi?",
+      "multi": false,
+      "options": [
+        "Sinov → 3 kun → 24 soatlik chegirma",
+        "Faqat 99 000, chegirmasiz",
+        "3 kun o'rniga 7 kun"
+      ],
+      "owner": "Faqat 99 000, chegirmasiz",
+      "decision": "Chegirma yo'q, narx barqaror. 3 kun tugashida bot eslatma: natija + \"Sertifikatgacha — 99 000\"."
+    },
+    {
+      "id": 25,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Boshqa fan kanallarida asosan qaysi auditoriyani nishonga olamiz?",
+      "multi": false,
+      "options": [
+        "Abituriyent + sertifikat",
+        "O'qituvchilar",
+        "Ikkalasi teng",
+        "Keng auditoriya"
+      ],
+      "owner": "Ikkalasi teng",
+      "decision": "27-savol bilan aniqlashtirildi: hozircha faqat abituriyent kanallari."
+    },
+    {
+      "id": 26,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Qaysi fan kanallari bilan boshlaylik?",
+      "multi": true,
+      "options": [
+        "Tarix",
+        "Umumiy sertifikat",
+        "Ona tili / ingliz",
+        "Matematika / Prezident maktabi"
+      ],
+      "owner": "To'rttasi ham",
+      "decision": "Tarix, umumiy sertifikat, ona tili, matematika kanallari; Prezident maktabi (yosh auditoriya) va ingliz tili maktabi — oxirgi navbatda."
+    },
+    {
+      "id": 27,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Pullik post yoki Telegram Ads — qaysi biridan boshlaymiz?",
+      "multi": false,
+      "options": [
+        "Avval pullik postlar",
+        "Telegram Ads hozirdan",
+        "Ikkalasi parallel",
+        "Faqat vzaimopiar"
+      ],
+      "owner": "Ikkalasi parallel",
+      "decision": "Postlar (src_kN) va Ads (src_ads1..3) bir vaqtda, bir /start narxi bo'yicha solishtiriladi."
+    },
+    {
+      "id": 28,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Bu yo'nalishga oktabrda qancha ajratamiz?",
+      "multi": false,
+      "options": [
+        "1,5 mln so'm",
+        "1 mln so'mgacha",
+        "3 mln so'm",
+        "Faqat bepul"
+      ],
+      "owner": "1,5 mln so'm",
+      "decision": "Ads — 10 TON (~450 ming), postlar — ~1 mln (2–3 ta)."
+    },
+    {
+      "id": 29,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Boshqa fan auditoriyasiga asosiy taklif qaysi bo'lsin?",
+      "multi": false,
+      "options": [
+        "Bepul sinov imtihoni",
+        "Yakshanba chempionati",
+        "3 kun bepul Premium",
+        "Qiziq savol-quiz"
+      ],
+      "owner": "Sinov + chempionat aralash",
+      "decision": "Reklama: \"Huquqdan ham topshirasizmi?\" + bepul sinov va yakshanba 20:00 chempionati."
+    },
+    {
+      "id": 30,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "O'qituvchilar kanallari uchun taklif?",
+      "multi": false,
+      "options": [
+        "Bepul ustoz paneli",
+        "Faqat 20% komissiya",
+        "Attestatsiya uchun huquq testlari",
+        "O'qituvchilarga hozircha yozmaymiz"
+      ],
+      "owner": "O'qituvchilarga hozircha yozmaymiz",
+      "decision": "@attestatsiya_bazasi, @Oqituvchi, @xtv_uz — keyinga."
+    },
+    {
+      "id": 31,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Telegram Ads uchun boshlang'ich byudjet?",
+      "multi": false,
+      "options": [
+        "10 TON (~450 ming)",
+        "20 TON (~900 ming)",
+        "5 TON (~225 ming)",
+        "Ads hisobi yo'q"
+      ],
+      "owner": "10 TON (~450 ming)",
+      "decision": "7 kunlik test, 3 xil matn, kanal nishonlari — docs/KANALLAR.md 5-bo'lim."
+    },
+    {
+      "id": 32,
+      "block": "U. Marketing: boshqa fan kanallari (2026-10-02)",
+      "q": "Kanal admin'lariga xabarlarni kim yuboradi?",
+      "multi": false,
+      "options": [
+        "Claude tayyorlaydi, egasi yuboradi",
+        "Ruxsat rejimi ochiladi, Claude yuboradi",
+        "SMM yordamchi"
+      ],
+      "owner": "Ruxsat rejimi ochiladi, Claude yuboradi",
+      "decision": "Auto rejimda xavfsizlik tekshiruvi yuborishni to'xtatadi — ruxsat rejimi ochilgach Chrome orqali."
+    },
+    {
+      "id": 33,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "Formadagi 11 ta abituriyent kanali bilan nima qilamiz?",
+      "multi": false,
+      "options": [
+        "Faqat huquq kanallari",
+        "Ikkalasini qo'shish",
+        "Alohida e'lonlar"
+      ],
+      "owner": "Faqat huquq kanallari",
+      "decision": "11 ta abituriyent kanali olib tashlandi."
+    },
+    {
+      "id": 34,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "Raqobatchilar (Huquq official, Bekzod Chorshanbiyev) kanalida ham chiqsinmi?",
+      "multi": false,
+      "options": [
+        "Ha, chiqsin",
+        "Yo'q, ularsiz"
+      ],
+      "owner": "Ha, chiqsin",
+      "decision": "Ikkalasi nishonda."
+    },
+    {
+      "id": 35,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "O'xshash huquq kanallarini qo'shaymi?",
+      "multi": false,
+      "options": [
+        "Ha, 5 tagacha",
+        "Faqat men sanaganlar",
+        "Ko'proq, 10+"
+      ],
+      "owner": "Ha, 5 tagacha",
+      "decision": "Ro'yxat egasiga ko'rsatilib, tasdiqdan keyin qo'shiladi."
+    },
+    {
+      "id": 36,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "Kanallardagi ko'rinishni qanday ko'rsatay?",
+      "multi": false,
+      "options": [
+        "Telegram maketi",
+        "Faqat sayt preview",
+        "Ikkalasi"
+      ],
+      "owner": "Ikkalasi",
+      "decision": "elon/ads/preview.png, elon/ads/site-preview.png"
+    },
+    {
+      "id": 37,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "1-e'lon matni?",
+      "multi": false,
+      "options": [
+        "Hozirgisi",
+        "Ball bilan",
+        "Daraja bilan"
+      ],
+      "owner": "Ball bilan",
+      "decision": "Huquqdan necha ball olasiz? Bepul sinov — natija 75 ballik shkalada 👇 (karta ham shunga moslandi)"
+    },
+    {
+      "id": 38,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "CPM?",
+      "multi": false,
+      "options": [
+        "0,3 Gram",
+        "0,5 Gram",
+        "0,1 Gram"
+      ],
+      "owner": "0,3 Gram",
+      "decision": ""
+    },
+    {
+      "id": 39,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "Bir odamga kuniga necha marta?",
+      "multi": false,
+      "options": [
+        "1",
+        "2",
+        "3–4"
+      ],
+      "owner": "1",
+      "decision": ""
+    },
+    {
+      "id": 40,
+      "block": "V. Telegram Ads: 1-e'lon, huquq kanallari (2026-10-02)",
+      "q": "Yaratilgach holati?",
+      "multi": false,
+      "options": [
+        "On Hold, budjetsiz",
+        "Active, budjetsiz",
+        "Hali yaratmang"
+      ],
+      "owner": "On Hold, budjetsiz",
+      "decision": "To'lov o'tgach egasi budjet qo'yib Active qiladi."
+    },
+    {
+      "id": 41,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Hozir qaysi ishdan boshlaylik?",
+      "multi": false,
+      "options": [
+        "Reels/Shorts",
+        "Kurs e'loni",
+        "Elchilar dasturi",
+        "Haftalik chempionat"
+      ],
+      "owner": "Elchilar dasturi",
+      "decision": ""
+    },
+    {
+      "id": 42,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Har yakshanba 20:00 da ochiq chempionat?",
+      "multi": false,
+      "options": [
+        "Ha, har yakshanba",
+        "Shanba kechqurun",
+        "2 haftada bir"
+      ],
+      "owner": "Ha, har yakshanba",
+      "decision": "Kanal tavsifi va ads2 va'dasi bajariladi; sovrin — 1 oylik Premium."
+    },
+    {
+      "id": 43,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Pinned post: bot pin qila olmaydi",
+      "multi": false,
+      "options": [
+        "Botga pin huquqi",
+        "O'zim pin qilaman",
+        "Bayram posti qolsin"
+      ],
+      "owner": "Botga pin huquqi",
+      "decision": "Egasi @aplushuquq_bot ga 'Pin messages' huquqini beradi."
+    },
+    {
+      "id": 44,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Instagram va YouTube akkauntlari?",
+      "multi": false,
+      "options": [
+        "Ikkalasi bor",
+        "Faqat Instagram",
+        "Hech biri",
+        "Faqat Telegram"
+      ],
+      "owner": "Ikkalasi bor",
+      "decision": ""
+    },
+    {
+      "id": 45,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "10 ta elchini qayerdan tanlaymiz?",
+      "multi": false,
+      "options": [
+        "Platformadagi eng faollar",
+        "Kurs guruhlaridan",
+        "Ikkalasi"
+      ],
+      "owner": "Platformadagi eng faollar",
+      "decision": "Bazadan 15–20 nomzod, egasi 10 tasini tanlaydi."
+    },
+    {
+      "id": 46,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Elchi mukofoti?",
+      "multi": false,
+      "options": [
+        "20%, o'zi tanlaydi",
+        "20% + bonus",
+        "Faqat Premium"
+      ],
+      "owner": "20% + bonus",
+      "decision": "Har to'lovdan 20% (pul yoki Premium) + oyda 5+ to'lov — qo'shimcha 50 000 so'm."
+    },
+    {
+      "id": 47,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Taklif qanday yuboriladi?",
+      "multi": false,
+      "options": [
+        "Bot orqali shaxsiy xabar",
+        "Kurs guruhlarida e'lon",
+        "Egasi o'zi yozadi"
+      ],
+      "owner": "Bot orqali shaxsiy xabar",
+      "decision": "'Qabul qilaman' tugmasi → partner = true."
+    },
+    {
+      "id": 48,
+      "block": "W. Keyingi bosqich va elchilar (2026-10-02)",
+      "q": "Elchilarga materiallar?",
+      "multi": true,
+      "options": [
+        "Qoidalar kartasi",
+        "Tayyor postlar",
+        "Haftalik reyting",
+        "Shaxsiy statistika"
+      ],
+      "owner": "To'rttasi ham",
+      "decision": ""
+    }
+  ]
+}

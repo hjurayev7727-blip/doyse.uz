@@ -1,0 +1,828 @@
+{
+ "items": [
+  {
+   "id": 407,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Notarius bo‘lishga qo‘yiladigan talablarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) yigirma besh yoshdan kichik bo‘lmagan O‘zbekiston Respublikasi fuqarosi notarius bo‘lishi mumkin",
+     "2) notarius bo‘lish uchun shaxsning yoshi oltmish yoshdan katta bo‘lmasligi talab etiladi",
+     "3) notarius yordamchisi lavozimida kamida bir yil ishlagan shaxs stajirovkadan ozod etiladi",
+     "4) yuridik mutaxassislik bo‘yicha kamida uch yillik ish staji, shu jumladan notarial idorada kamida bir yil stajirovka talab qilinadi",
+     "5) qasddan sodir etgan jinoyati uchun sudlanganligi olib tashlanmagan shaxs notarius bo‘lishi mumkin emas"
+    ],
+    "options": [
+     "1, 2, 4",
+     "3, 4, 5",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 586,
+   "type": "fill_blank",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Sudyalik lavozimida kamida ___ yil ishlagan shaxslar notarius bo‘lishi uchun stajirovkadan o‘tishi talab qilinmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch",
+     "olti",
+     "ikki",
+     "besh"
+    ]
+   }
+  },
+  {
+   "id": 627,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Notarial ish yuritish hujjatlari va materiallari qancha muddat o‘tgach Qoraqalpog‘iston Respublikasi Adliya vazirligi, adliya boshqarmalari huzuridagi idoraviy notarial arxivlarga topshirilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "bir yil",
+     "besh yil",
+     "uch yil",
+     "ikki yil"
+    ]
+   }
+  },
+  {
+   "id": 653,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 85, 86-moddalari) “Orol” kemasi suzib borayotganda bo‘ronga uchradi va yuk shikastlandi. Kema 2026-yil 12-may soat 09:00 da portga kirdi. Kapitan Rustamov dengiz protesti haqidagi arizani va kema daftarini notariusga qaysi muddatlarda taqdim etishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ariza — 15-maygacha; kema daftari — 19-maydan kechiktirmay",
+     "ariza — 13-may soat 09:00 gacha; kema daftari — 22-maydan kechiktirmay",
+     "ariza — 13-may soat 09:00 gacha; kema daftari — 19-maydan kechiktirmay",
+     "ariza — 19-maygacha; kema daftari — ariza bilan bir vaqtda"
+    ]
+   }
+  },
+  {
+   "id": 680,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Notarial harakatni amalga oshirish, kechiktirish va to‘xtatib turish muddatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) notarial harakatlar haq to‘langanidan so‘ng zarur bo‘lgan barcha hujjatlar taqdim etilgan kuni amalga oshiriladi",
+     "2) notarial harakatni amalga oshirishni kechiktirish muddati uch oydan oshmasligi lozim",
+     "3) hujjatlarni ekspertizaga yuborish zarur bo‘lganida notarial harakat kechiktirilishi mumkin",
+     "4) sudga da’vo bilan murojaat qilmoqchi bo‘lgan manfaatdor shaxsning arizasiga ko‘ra notarial harakat bir marotaba ko‘pi bilan o‘n kunga kechiktirilishi mumkin",
+     "5) suddan ariza tushganligi haqida ma’lumot olinsa, notarius notarial harakatni amalga oshirishni rad etadi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 688,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 61¹-moddasi) Mediatsiya tartib-taomili natijasida taraflar nizo yuzasidan o‘zaro maqbul qarorga erishgan taqdirda notarius qanday harakatni amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "tuzilgan mediativ kelishuvni tasdiqlaydi",
+     "nizo bo‘yicha ijro xatini yozib, undiruvchiga beradi",
+     "kelishuv loyihasini tasdiqlash uchun sudga yuboradi",
+     "nizoni hal qilish haqida majburiy qaror chiqaradi"
+    ]
+   }
+  },
+  {
+   "id": 706,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15¹-moddasi) Sardor 2026-yil 15-yanvarda xususiy notarial faoliyat bilan shug‘ullanish huquqini berish bo‘yicha malaka imtihonini topshira olmadi. U imtihonni takroran topshirishga eng erta qaysi sanadan e’tiboran qo‘yilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 15-apreldan",
+     "2026-yil 15-fevraldan",
+     "2027-yil 15-yanvardan",
+     "2026-yil 15-iyuldan"
+    ]
+   }
+  },
+  {
+   "id": 872,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15²-moddasi) Xususiy amaliyot bilan shug‘ullanuvchi notarius Akbarov Notarial palataga a’zolik badallarini 2026-yil fevral oyidan boshlab uch oy davomida to‘lamadi. Qonunga ko‘ra qanday oqibat yuzaga kelishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "litsenziya amali uch oygacha, badallar to‘languniga qadar to‘xtatib turiladi",
+     "litsenziya amali olti oygacha, badallar to‘languniga qadar to‘xtatib turiladi",
+     "litsenziyaning amal qilishi ma’muriy sud tomonidan darhol tugatiladi",
+     "litsenziya amali o‘n kungacha, xizmat tekshiruvi tugaguncha to‘xtatiladi"
+    ]
+   }
+  },
+  {
+   "id": 1329,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30, 45-moddalari) Keksa Ra’no opa og‘ir kasal bo‘lib, notarial idoraga bora olmaydi. U ukasiga notarial ishonchnoma berib, vasiyatnomasini uning orqali tasdiqlatmoqchi. Qaysi javob qonunga mos?",
+   "context": null,
+   "payload": {
+    "options": [
+     "notarial ishonchnoma bo‘lsa, vasiyatnoma uka orqali notarial idorada tasdiqlanadi",
+     "vakil orqali mumkin emas; notarius uni Ra’no opa turgan joyda tasdiqlashi mumkin",
+     "vasiyatnoma ikki guvoh ishtirokida uka orqali notarial idorada tasdiqlanadi",
+     "vakil orqali mumkin emas; vasiyatnoma faqat notarial idora binosida tasdiqlanadi"
+    ]
+   }
+  },
+  {
+   "id": 1376,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15¹-moddasi) Xususiy amaliyot bilan shug‘ullanuvchi notarius maqomiga ega bo‘lish tartibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) malaka imtihonini muvaffaqiyatli topshirgan talabgor bir oy muddat ichida litsenziya olish uchun murojaat qilishi kerak",
+     "2) notarius notarial idora tashkil etilgan paytdan e’tiboran uch kun ichida adliya organini bu haqda xabardor qiladi",
+     "3) litsenziya olgan shaxs litsenziya olgan kundan e’tiboran olti oy ichida notarial idora tashkil etishi shart",
+     "4) litsenziya Notarial palata tomonidan beriladi",
+     "5) davlat notarial idorasi notariusiga litsenziya uning arizasiga ko‘ra malaka imtihoni topshirmasdan beriladi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1466,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22⁸-moddasi) Notariuslar tomonidan notariat to‘g‘risidagi qonunchilikka rioya qilinishi ustidan nazoratni va xususiy amaliyot bilan shug‘ullanuvchi notariuslar faoliyati ustidan monitoringni qaysi organlar amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "nazorat — adliya organlari; monitoring — Notarial palata",
+     "nazorat — prokuratura organlari; monitoring — Notarial palata",
+     "nazorat — Notarial palata; monitoring — adliya organlari",
+     "nazorat — Oliy malaka komissiyasi; monitoring — adliya organlari"
+    ]
+   }
+  },
+  {
+   "id": 1611,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15³-moddasi) Notarius o‘z vazifalarini olti oy mobaynida uzrli sabablarsiz bajarmagan taqdirda uning litsenziyasining amal qilishi kim tomonidan tugatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Notarial palata tomonidan",
+     "Adliya vazirligi tomonidan",
+     "Oliy malaka komissiyasi tomonidan",
+     "ma’muriy sud tomonidan"
+    ]
+   }
+  },
+  {
+   "id": 1612,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Litsenziya olgan notariusning majburiyatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) notarial idora tashkil etilgan notarial okrugda kamida ikki yil ishlab berishi shart",
+     "2) faoliyati o‘n kundan ortiq muddatga to‘xtatilgan notariusning ish yurituvidagi hujjatlarni adliya organi belgilagan hollarda qabul qilib olishi shart",
+     "3) besh yilda kamida bir marta o‘z kasbiy malakasini oshirishi shart",
+     "4) Notarial palata konferensiyasi belgilagan kirish va a’zolik badallarini Notarial palataga to‘lashi shart",
+     "5) qonunchilikka mos kelmaydigan notarial harakatni kechiktirib, uni Adliya vazirligi bilan kelishishi shart"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1626,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Jasur 2018–2023-yillarda tergovchi bo‘lib besh yil ishladi va 2023-yil may oyida o‘z xohishiga ko‘ra ishdan bo‘shadi. U oliy yuridik ma’lumotga ega bo‘lib, 2026-yilda notarius bo‘lmoqchi. Jasur notarius bo‘lishi uchun stajirovka bo‘yicha qanday talab qo‘yiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "kamida bir yil notarial idorada stajirovka o‘taydi",
+     "uch oy muddat stajirovka o‘taydi",
+     "stajirovka o‘tash umuman talab qilinmaydi",
+     "olti oy muddat stajirovka o‘taydi"
+    ]
+   }
+  },
+  {
+   "id": 2013,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38, 39-moddalari) Malika 2026-yil 4-martda notariusga oldi-sotdi shartnomasini tasdiqlash uchun murojaat qildi. Notarius u taqdim etgan hujjatlar qonunchilik talablariga muvofiq emasligini aniqladi. Qaysi javob qonunga mos?",
+   "context": null,
+   "payload": {
+    "options": [
+     "notarius rad etish haqidagi qarorni 14-martdan kechiktirmay chiqaradi; qaror ustidan sudga shikoyat qilinadi",
+     "notarius rad etish haqidagi qarorni 7-martdan kechiktirmay chiqaradi; qaror ustidan sudga shikoyat qilinadi",
+     "notarius rad etish haqidagi qarorni 7-martdan kechiktirmay chiqaradi; qaror ustidan faqat Notarial palataga shikoyat qilinadi",
+     "notarius harakatni bir oyga kechiktiradi; bu qaror ustidan shikoyat qilish mumkin emas"
+    ]
+   }
+  },
+  {
+   "id": 2109,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Notarius Karimov quyidagi shaxslardan qaysi birining vasiyatnomasini tasdiqlashga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘z nabirasi Dilshodning",
+     "amakisining o‘g‘li Jamshidning",
+     "xotinining onasi Saodatning",
+     "tug‘ishgan singlisi Nodiraning"
+    ]
+   }
+  },
+  {
+   "id": 2178,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Quyidagilardan qaysilari notariuslar amalga oshiradigan notarial harakatlar qatoriga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ijro xatlarini yozish",
+     "2) otalikni belgilash",
+     "3) fuqaroning tirik ekanligi faktini tasdiqlash",
+     "4) nikohdan ajralishni qayd etish",
+     "5) dengiz protestlarini amalga oshirish"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2471,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15³-moddasi) Quyidagi holatlardan qaysilari xususiy amaliyot bilan shug‘ullanuvchi notarius litsenziyasining amal qilishini adliya organining qarori bilan tugatishga asos bo‘ladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) notarius jinoiy javobgarlikka ayblanuvchi sifatida jalb etilganda",
+     "2) notarius oltmish besh yoshga to‘lganda",
+     "3) notariusning O‘zbekiston Respublikasi fuqaroligi tugatilganda",
+     "4) notarius Notarial palata hududiy boshqarmasida haq to‘lanadigan faoliyatni boshlaganda",
+     "5) notarius ilmiy, ijodiy va pedagogik faoliyatdan tashqari boshqa haq to‘lanadigan lavozimga tayinlanganda"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 4, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2645,
+   "type": "matching",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15², 18, 80-moddalari) Muddatlarni ular belgilangan holatlar bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "uch yil",
+     "ikki yil",
+     "o‘n kun",
+     "olti oy"
+    ],
+    "right": [
+     "Litsenziyaning amal qilishini to‘xtatib turishning umumiy eng uzoq muddati",
+     "Ijro xatini majburiy ijro uchun taqdim etish muddati",
+     "Xizmat tekshiruvi davrida litsenziyani to‘xtatib turishning eng uzoq muddati",
+     "Litsenziya olgan notariusning notarial okrugda ishlab berish muddati"
+    ]
+   }
+  },
+  {
+   "id": 2951,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Quyidagilardan qaysilari notarial tasdiqlangan vasiyatnomalarga tenglashtiriladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) fuqaroning yashash joyidagi mahalla fuqarolar yig‘ini raisi tomonidan tasdiqlangan vasiyatnomasi",
+     "2) statsionar davolash muassasasida davolanayotgan fuqaroning bosh shifokor tomonidan tasdiqlangan vasiyatnomasi",
+     "3) fuqaro ishlaydigan tashkilot rahbari tomonidan tasdiqlangan vasiyatnomasi",
+     "4) O‘zbekiston Respublikasi Davlat bayrog‘i ostida suzib yurgan kemada safarda bo‘lgan fuqaroning kema kapitani tasdiqlagan vasiyatnomasi",
+     "5) ozodlikdan mahrum etish joyidagi shaxsning tegishli muassasa boshlig‘i tasdiqlagan vasiyatnomasi"
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3011,
+   "type": "single",
+   "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 67-moddasi) Notarius quyidagilardan qaysi biridagi imzoning haqiqiyligini shahodatlashi mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat organiga beriladigan arizadagi",
+     "bankka yuboriladigan arizadagi",
+     "chet elga yuboriladigan arizadagi",
+     "bitimni ifodalovchi hujjatdagi"
+    ]
+   }
+  },
+  {
+   "id": 1,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 75-moddasi) Ota-ona alohida yashaganda bolalarning qayerda yashashi to‘g‘risida ular o‘rtasida kelishuv bo‘lmasa, nizo kim tomonidan hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "FHDY organi tomonidan",
+     "sud tomonidan",
+     "hokimlik tomonidan",
+     "prokuror tomonidan"
+    ]
+   }
+  },
+  {
+   "id": 126,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99-moddasi) Sud Bahodirdan ikki nafar voyaga yetmagan farzandi uchun aliment undirmoqda. Ota-ona o‘rtasida kelishuv yo‘q, Bahodirning oylik ish haqi 9 000 000 so‘m. Sud aliment miqdorini kamaytirish yoki ko‘paytirish uchun asos topmadi. Har oyda qancha aliment undiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 000 000 so‘m",
+     "4 500 000 so‘m",
+     "2 250 000 so‘m",
+     "1 500 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 138,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 13-moddasi) Nikoh tuzish tartibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) nikoh FHDY organiga ariza berilganidan keyin o‘n besh kun o‘tgach tuziladi",
+     "2) diniy rasm-rusumlarga binoan tuzilgan nikoh huquqiy ahamiyatga ega emas",
+     "3) uzrli sabablar bo‘lganda FHDY organi bir oy o‘tgunga qadar nikoh tuzishga ruxsat berishi mumkin",
+     "4) nikoh nikohlanuvchilarning ishonchnoma bo‘yicha vakillari ishtirokida ham tuzilishi mumkin",
+     "5) FHDY organi nikohni ro‘yxatga olishni rad etsa, shikoyat bilan bevosita sudga murojaat qilinishi mumkin"
+    ],
+    "options": [
+     "1, 2, 4",
+     "3, 4, 5",
+     "1, 3, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 206,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99-moddasi) Har bir bola uchun undiriladigan aliment miqdori qonunchilik bilan belgilangan mehnatga haq to‘lash eng kam miqdorining ___ foizidan kam bo‘lmasligi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "20,5",
+     "26,5",
+     "33,3",
+     "12,5"
+    ]
+   }
+  },
+  {
+   "id": 213,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 40-moddasi) Dilnoza eriga nisbatan nikohdan ajratish to‘g‘risida da’vo qo‘zg‘atdi. U oilaviy (maishiy) zo‘ravonlikdan jabrlanganini tasdiqlovchi hujjatlarni taqdim etib, sud ishni keyinga qoldirmasligini so‘radi. Sud qanday yo‘l tutadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "yarashish uchun olti oygacha vaqt berishi shart",
+     "yarashish uchun muhlat tayinlamaydi",
+     "yarashish uchun uch oygacha vaqt berishi shart",
+     "ishni yarashtirish komissiyasiga yuborib, to‘xtatadi"
+    ]
+   }
+  },
+  {
+   "id": 215,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 81, 83, 84-moddalari) Ota-onalik huquqini cheklash va undan mahrum qilishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ota-onalik huquqining cheklanishi ota-onani bolaga ta’minot berish majburiyatidan ozod qilmaydi",
+     "2) ota-ona xulq-atvorini o‘zgartirmasa, vasiylik va homiylik organi cheklash to‘g‘risidagi qarordan keyin olti oy o‘tgach mahrum qilish to‘g‘risida da’vo taqdim etishi shart",
+     "3) ota-onalik huquqidan mahrum qilish ota-onani bolaga ta’minot berish majburiyatidan ozod qiladi",
+     "4) ota-onalik huquqi cheklangan ota-ona bolali fuqarolar uchun belgilangan nafaqalarni olish huquqini saqlab qoladi",
+     "5) ota-onalik huquqidan mahrum qilinganda bolani farzandlikka olishga sud qarori chiqarilgan kundan keyin kamida olti oy o‘tgach yo‘l qo‘yiladi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 220,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 38, 42, 43, 50, 54-moddalari) Holatlarni ularni hal qilish tartibi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Voyaga yetmagan bolasi yo‘q er-xotin nikohdan ajralishga o‘zaro rozi, nizolari yo‘q",
+     "Er jinoyati uchun besh yilga ozodlikdan mahrum qilingan, xotin ajralish uchun ariza berdi",
+     "Er-xotin ajralishga rozi, lekin bolalar qaysi biri bilan yashashi haqida nizo bor",
+     "Er oila qurish maqsadisiz nikoh qayd qildirgan, xotin nikohni bekor qilmoqchi"
+    ],
+    "right": [
+     "sud tartibida nikohdan ajratiladi",
+     "FHDY organida bir tarafning arizasi bilan ajratiladi",
+     "nikoh faqat sud tartibida haqiqiy emas deb topiladi",
+     "FHDY organida o‘zaro rozilik asosida ajratiladi"
+    ]
+   }
+  },
+  {
+   "id": 233,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 26-moddasi) Nikoh davomida er-xotinning umumiy mablag‘i hisobiga olingan quyidagi buyumlardan qaysi biri undan foydalanib kelgan er yoki xotinning xususiy mulki hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "xotin taqib yurgan tilla zirak",
+     "erning nomidagi bank omonati",
+     "er foydalanadigan avtomobil",
+     "xotin kundalik kiyadigan kiyim-bosh"
+    ]
+   }
+  },
+  {
+   "id": 237,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 102-moddasi) Qaysi holatda voyaga yetmagan bolalar ta’minoti uchun aliment pul bilan to‘lanadigan qat’iy summada belgilanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "aliment to‘lovchining doimiy ish haqi yuqori bo‘lsa",
+     "aliment oluvchi bola o‘n to‘rt yoshga to‘lgan bo‘lsa",
+     "aliment to‘lovchining uchta va undan ortiq bolasi bo‘lsa",
+     "aliment to‘lovchi rasman belgilangan daromadga ega bo‘lmasa"
+    ]
+   }
+  },
+  {
+   "id": 317,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 147-moddasi) Sud tartibida undiriladigan aliment to‘lash qaysi hollarda tugatiladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) bola voyaga yetganda",
+     "2) aliment to‘lovchi yangi nikohga kirganda",
+     "3) foydasiga aliment undirilayotgan bola farzandlikka olinganda",
+     "4) mehnatga layoqatsiz, yordamga muhtoj aliment oluvchi sobiq er yoki xotin yangi nikohga kirganda",
+     "5) aliment to‘lovchining boshqa farzandi tug‘ilganda"
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 381,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 14, 15, 16-moddalari) Nikoh tuzish shartlari va unga monelik qiladigan holatlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) nikoh yoshi erkaklar va ayollar uchun o‘n sakkiz yosh etib belgilangan",
+     "2) farzandlikka oluvchi bilan farzandlikka olingan o‘rtasida nikoh tuzishga yo‘l qo‘yiladi",
+     "3) loaqal bittasi muomala layoqati cheklangan deb topilgan shaxslar o‘rtasida nikoh tuzishga yo‘l qo‘yilmaydi",
+     "4) nikoh tuzishga majbur qilish taqiqlanadi",
+     "5) o‘gay aka-uka va opa-singillar o‘rtasida nikoh tuzishga yo‘l qo‘yilmaydi"
+    ],
+    "options": [
+     "1, 4, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 388,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 43-moddasi) Er-xotindan biri sodir qilgan jinoyati uchun ___ yildan kam bo‘lmagan muddatga ozodlikdan mahrum qilingan bo‘lsa, voyaga yetmagan bolalari borligidan qat’i nazar, ikkinchisining arizasiga ko‘ra ular FHDY organlarida nikohdan ajratiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh",
+     "ikki",
+     "uch",
+     "bir"
+    ]
+   }
+  },
+  {
+   "id": 393,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 23, 25-moddalari) Er va xotinning umumiy mol-mulkiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) umumiy daromad hisobiga olingan qimmatli qog‘ozlar er nomiga rasmiylashtirilgan bo‘lsa, faqat erning mulki hisoblanadi",
+     "2) nikoh davomida er-xotindan biri olgan pensiya va nafaqalar ularning umumiy mol-mulkiga kiradi",
+     "3) nikoh qayd etilgunga qadar bo‘lajak er-xotinning umumiy mablag‘lari hisobiga olingan mol-mulk ham umumiy mulk hisoblanadi",
+     "4) uy-ro‘zg‘or ishlari bilan band bo‘lib, mustaqil daromadga ega bo‘lmagan er yoki xotin umumiy mol-mulkka nisbatan teng huquqqa ega",
+     "5) nikoh davomida er-xotindan biriga meros sifatida o‘tgan uy ularning umumiy mulki hisoblanadi"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 413,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 40-moddasi) Sud er-xotinga yarashish uchun muhlat tayinlab, ishning ko‘rilishini keyinga qoldirgan taqdirda fuqarolar yig‘inining yarashtirish komissiyasini ___ kundan kechiktirmasdan yozma ravishda xabardor qilishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh",
+     "uch",
+     "o‘n",
+     "yetti"
+    ]
+   }
+  },
+  {
+   "id": 426,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 55, 56-moddalari) Nikohni haqiqiy emas deb topish oqibatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sud tomonidan haqiqiy emas deb topilgan nikoh tuzilgan vaqtidan boshlab haqiqiy emas deb hisoblanadi",
+     "2) insofli er (xotin) nikoh ro‘yxatga olingan vaqtda tanlagan familiyasini saqlab qolishga haqli emas",
+     "3) nikoh haqiqiy emas deb topilgan kundan keyin uch yuz kun ichida tug‘ilgan bolalarning huquqlariga bu ta’sir etmaydi",
+     "4) bunday nikoh sud qarori chiqqan kungacha er-xotin uchun shaxsiy va mulkiy huquqlarni saqlab qoladi",
+     "5) insofli er (xotin) moddiy va ma’naviy zararni qoplashni talab qilishga haqli"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 448,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 25-moddasi) Nodira nikohdan oldin uy sotib olgan edi. Nikoh davomida er-xotinning umumiy mablag‘i hisobiga bu uy kapital ta’mirlanib, qayta qurildi va uning qiymati ancha oshdi. Ajrashish chog‘ida eri uyni umumiy mulk deb topishni talab qildi. Qaysi javob qonunga mos?",
+   "context": null,
+   "payload": {
+    "options": [
+     "uy ularning birgalikdagi mulki deb topilishi mumkin",
+     "uy faqat nikoh shartnomasi bo‘lgandagina umumiy mulk bo‘ladi",
+     "uy Nodiraning mulki bo‘lib qoladi, eri hech narsa talab qila olmaydi",
+     "uy Nodiraniki, eriga undan umrbod foydalanish huquqi beriladi"
+    ]
+   }
+  },
+  {
+   "id": 451,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 31-moddasi) Nikoh shartnomasida quyidagilardan qaysilarini nazarda tutish mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) er-xotinning bolalarga nisbatan huquq va majburiyatlarini",
+     "2) er-xotinning mavjud va bo‘lg‘usi mol-mulkiga nisbatan alohida egalik qilish tartibini",
+     "3) er-xotindan birining sudga murojaat qilish huquqini cheklashni",
+     "4) nikohdan ajralganda er va xotindan har biriga beriladigan mulkni",
+     "5) oila xarajatlarini ko‘tarish bo‘yicha huquq va majburiyatlarni"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 3, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 466,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 122-moddasi) Quyidagi shaxslardan qaysi biriga voyaga yetmagan yoki mehnatga layoqatsiz qarindoshiga ta’minot berish majburiyati Oila kodeksining 16-bobi bo‘yicha sud tomonidan yuklatilishi MUMKIN EMAS?",
+   "context": null,
+   "payload": {
+    "options": [
+     "bobo",
+     "o‘gay ota",
+     "amaki",
+     "tug‘ishgan aka"
+    ]
+   }
+  },
+  {
+   "id": 558,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 70-moddasi) Aziz va Nigora o‘zlarining 12 yoshli o‘g‘li Sherzodning ismini o‘zgartirish uchun FHDY organiga birgalikda ariza berdi. Sherzod bunga qarshi. Qaysi javob qonunga mos?",
+   "context": null,
+   "payload": {
+    "options": [
+     "FHDY organi ota-onaning arizasiga ko‘ra ismni o‘zgartiradi",
+     "vasiylik va homiylik organi ruxsati bilan ism o‘zgartiriladi",
+     "bolaning roziligisiz ismi o‘zgartirilmaydi",
+     "ism faqat Sherzod o‘n to‘rt yoshga to‘lgach o‘zgartiriladi"
+    ]
+   }
+  },
+  {
+   "id": 566,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 67-moddasi) Ota-ona bolani tarbiyalash majburiyatini bajarmasa, bola o‘z huquqlarini himoya qilishni so‘rab qaysi yoshdan boshlab mustaqil ravishda sudga murojaat qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n olti yoshdan",
+     "o‘n yoshdan",
+     "o‘n sakkiz yoshdan",
+     "o‘n to‘rt yoshdan"
+    ]
+   }
+  },
+  {
+   "id": 624,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 96-moddasi) Voyaga yetmagan bolalar uchun aliment undirishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ta’minot majburiyatini ixtiyoriy bajarmagan ota (ona)dan aliment sudning hal qiluv qaroriga yoki sud buyrug‘iga asosan undiriladi",
+     "2) ota-onadan birortasi sudga murojaat qilmagan hollarda vasiylik va homiylik organlari aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqli",
+     "3) bola o‘n olti yoshga to‘lgandan keyingina aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqli",
+     "4) ota-ona va bola alohida yashagan taqdirda aliment bir vaqtning o‘zida ota va onadan undirilishi mumkin",
+     "5) aliment undirish to‘g‘risidagi da’voni faqat bola bilan birga yashovchi ota yoki ona qo‘zg‘atishi mumkin"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 721,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 15-moddasi) 17 yoshli Zarina homilador. U va 20 yoshli Bobur nikohdan o‘tmoqchi va nikoh yoshini kamaytirishni so‘rab murojaat qilishdi. Qaysi javob qonunga mos?",
+   "context": null,
+   "payload": {
+    "options": [
+     "FHDY organi nikoh yoshini ko‘pi bilan bir yilga kamaytirishi mumkin",
+     "tuman (shahar) hokimi nikoh yoshini ko‘pi bilan ikki yilga kamaytirishi mumkin",
+     "sud ota-ona arizasiga ko‘ra nikoh yoshini ikki yilga kamaytirishi mumkin",
+     "tuman (shahar) hokimi nikoh yoshini ko‘pi bilan bir yilga kamaytirishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 743,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 50-moddasi) Nikohni haqiqiy emas deb topish haqidagi sud hal qiluv qarori qonuniy kuchga kirgach, ___ kun ichida undan ko‘chirma nikoh ro‘yxatga olingan joydagi FHDY organiga yuboriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch",
+     "besh",
+     "o‘n",
+     "o‘ttiz"
+    ]
+   }
+  },
+  {
+   "id": 755,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 39-moddasi) Sanjarning xotini Gulnoza 2026-yil 10-yanvarda o‘g‘il tug‘di. 2026-yil 1-sentabrda Sanjar Gulnozaning roziligisiz nikohdan ajratish to‘g‘risida sudga da’vo qo‘zg‘atmoqchi. Qaysi javob qonunga mos?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2029-yil 10-yanvargacha xotinining roziligisiz ish qo‘zg‘atishga haqli emas",
+     "da’vo qo‘zg‘atishga haqli, sud olti oygacha yarashish muhlati berishi mumkin",
+     "2027-yil 10-yanvargacha xotinining roziligisiz ish qo‘zg‘atishga haqli emas",
+     "da’vo qo‘zg‘atishga haqli, faqat bolaga aliment to‘lash sharti bilan"
+    ]
+   }
+  },
+  {
+   "id": 780,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 151-moddasi) 30 yoshli Rustam va Feruza ota-ona qaramog‘idan mahrum bo‘lgan 6 yoshli bolani farzandlikka olmoqchi. Farzandlikka olish qanday tartibda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "vasiylik organi xulosasi hisobga olinib, sud tomonidan",
+     "FHDY organida farzandlikka oluvchilarning arizasi bilan",
+     "vasiylik va homiylik organining qarori bilan, sudsiz",
+     "notarial tasdiqlangan shartnoma va hokim qarori bilan"
+    ]
+   }
+  },
+  {
+   "id": 793,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 13-moddasi) Aziz va Malika 2026-yil 3-martda FHDY organiga nikoh tuzish uchun ariza topshirdi. Malikaning homiladorligi haqida tibbiy ma’lumotnoma taqdim etildi. Nikoh qachon tuzilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ariza berilgan kunning o‘zida",
+     "hokim ruxsati bilan 10-martdan keyin",
+     "faqat 2026-yil 3-apreldan keyin",
+     "faqat sud qarori asosida, muddatdan oldin"
+    ]
+   }
+  },
+  {
+   "id": 794,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 17-moddasi) Nikohlanuvchi shaxslar ___ yoshdan oshgan bo‘lsa, tibbiy ko‘rikdan o‘z roziligi bilan o‘tkaziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "oltmish",
+     "ellik",
+     "qirq",
+     "ellik besh"
+    ]
+   }
+  },
+  {
+   "id": 797,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 70, 82, 155, 156-moddalari) O‘n yoshga to‘lgan bolaning roziligi talab qilinishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) o‘n yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi",
+     "2) o‘n yoshga to‘lgan bolaga nisbatan ota-onalik huquqini tiklashga faqat uning roziligi bilan yo‘l qo‘yiladi",
+     "3) o‘n yoshga to‘lgan bolani farzandlikka olish uchun uning roziligi talab qilinadi",
+     "4) bola farzandlikka oluvchilar oilasida tarbiyalanib, ularni ota-onasi deb e’tirof etsa ham, uning roziligisiz farzandlikka olishga yo‘l qo‘yilmaydi",
+     "5) farzandlikka olishda bolaning roziligi faqat FHDY organi tomonidan aniqlanadi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 804,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 152-moddasi) Farzandlikka oluvchilar va farzandlikka olinuvchilar yoshidagi farq ___ yoshdan kam bo‘lmasligi shart (o‘gay ota, o‘gay ona yoxud yaqin qarindoshlar tomonidan farzandlikka olish hollari bundan mustasno).",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n sakkiz",
+     "o‘n",
+     "yigirma",
+     "o‘n besh"
+    ]
+   }
+  }
+ ]
+}

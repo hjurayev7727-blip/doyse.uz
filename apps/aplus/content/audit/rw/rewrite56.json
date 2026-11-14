@@ -1,0 +1,1393 @@
+{
+ "batch": 56,
+ "items": [
+  {
+   "id": 1262,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Fuqaro Anvar Qodirov «Sharq yulduzi» gazetasi tahririyatiga nisbatan da’vo bilan sudga murojaat qildi. Ta’sis hujjatlarida bu masalada alohida qoida yo‘q. Qonunga ko‘ra sudda tahririyat nomidan kim ish yuritadi?",
+    "payload": {
+     "options": [
+      "Bosh muharrir",
+      "Gazeta muassisi",
+      "Ro‘yxatdan o‘tkazuvchi organ vakili",
+      "Gazeta tarqatuvchisi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: «…bosh muharrir … boshqa yuridik va jismoniy shaxslar bilan munosabatlarda, shuningdek sudda tahririyat nomidan ish yuritadi». Muassis bosh muharrirni tayinlaydi va ozod qiladi (16-moddaning birinchi qismi), lekin sudda tahririyat nomidan o‘zi ish yuritmaydi. Ro‘yxatdan o‘tkazuvchi organ davlat organi bo‘lib, tahririyat vakili emas. Tarqatuvchi esa mahsulotni shartnoma asosida tarqatadi (26-modda), vakillik vakolatiga ega emas.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 16-modda: «…sudda tahririyat nomidan ish yuritadi»"
+  },
+  {
+   "id": 1397,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) O‘zbekiston Respublikasi ishtirok etgan ko‘p tomonlama bitimda ommaviy axborot vositalari to‘g‘risidagi milliy qonunchilikdagidan boshqacha qoidalar belgilangan. Bunday holda qaysi qoidalar qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "Ushbu Qonun qoidalari",
+      "Vazirlar Mahkamasi qarori qoidalari",
+      "Xalqaro shartnoma qoidalari",
+      "Konstitutsiyaviy sud xulosasi qoidalari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida … qonunchiligida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi». Demak, ziddiyatda milliy Qonun emas, xalqaro shartnoma ustun. Vazirlar Mahkamasi qarori qonun osti hujjati bo‘lib, xalqaro shartnomadan ustun turmaydi. Konstitutsiyaviy sud xulosasi bu kolliziyani hal qilish usuli sifatida 3-moddada nazarda tutilmagan.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-1106870 3-modda: «…xalqaro shartnoma qoidalari qo‘llaniladi»"
+  },
+  {
+   "id": 1452,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) Quyidagilardan qaysilari davlat ommaviy axborot vositalarini qo‘llab-quvvatlashi mumkin bo‘lgan yo‘llar sifatida qonunga MOS keladi?",
+    "payload": {
+     "statements": [
+      "1) soliqlar hamda boshqa majburiy to‘lovlar va tariflar bo‘yicha imtiyozlar va preferensiyalar berish",
+      "2) davlat subsidiyalari, davlat grantlari va davlat ijtimoiy buyurtmalari tizimi orqali moliyaviy qo‘llab-quvvatlash",
+      "3) materiallarni e’lon qilishdan oldin davlat organi bilan kelishib olish sharti bilan tahririyatni moliyalashtirish",
+      "4) ommaviy axborot vositalarini qo‘llab-quvvatlash jamg‘armalari faoliyatini tashkil etish"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5¹-modda qo‘llab-quvvatlash yo‘llari qatorida «soliqlar … bo‘yicha imtiyozlar hamda preferensiyalar berish», «davlat subsidiyalari, davlat grantlari va davlat ijtimoiy buyurtmalari tizimi orqali moliyaviy qo‘llab-quvvatlash» va «qo‘llab-quvvatlash jamg‘armalari faoliyatini tashkil etish»ni sanaydi (1, 2, 4 to‘g‘ri). 3-fikr xato: shu moddaning oxirgi qismiga ko‘ra qo‘llab-quvvatlashdan «mustaqil kasbiy faoliyatini cheklab qo‘yish uchun foydalanilishi mumkin emas», 7-modda esa materiallarni oldindan kelishib olishni talab qilishni taqiqlaydi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 5¹-modda: «…davlat subsidiyalari, davlat grantlari va davlat ijtimoiy buyurtmalari tizimi orqali moliyaviy qo‘llab-quvvatlash»; «…mustaqil kasbiy faoliyatini cheklab qo‘yish uchun foydalanilishi mumkin emas»"
+  },
+  {
+   "id": 1555,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Muassisning ustav fondida chet el investitsiyalari ulushi ushbu Qonun 8-moddasining to‘rtinchi qismida nazarda tutilgan chegaradan ortib ketgan bo‘lsa, muassis bu haqda ___ xabardor etishi shart.",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligini",
+      "ro‘yxatdan o‘tkazuvchi organni",
+      "Vazirlar Mahkamasini",
+      "Adliya vazirligining hududiy organini"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-modda: muassis ustav fondi o‘zgarganligi haqida, «agar ustav fondida chet el investitsiyalari ulushi … chegaradan ortib ketgan bo‘lsa, … ro‘yxatdan o‘tkazuvchi organ…ni xabardor etishi shart». Vazirlar Mahkamasi faqat ro‘yxatdan o‘tkazuvchi vakolatli organni belgilaydi, xabarnoma unga emas, shu organga yuboriladi. Tashqi ishlar vazirligi chet el OAV vakillarini akkreditatsiya qiladi (38-modda), Adliya vazirligining hududiy organi esa bu moddada tilga olinmagan.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 14-modda: «…Vazirlar Mahkamasi tomonidan belgilanadigan vakolatli davlat organini (bundan buyon matnda ro‘yxatdan o‘tkazuvchi organ deb yuritiladi) xabardor etishi shart»"
+  },
+  {
+   "id": 1800,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19, 22 va 24-moddalari) Har bir harakat yoki holatni qonunda belgilangan muddat bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Muassisning ro‘yxatdan o‘tkazish to‘g‘risidagi arizasini ko‘rib chiqish",
+      "Ro‘yxatdan o‘tkazish rad etilganda arizachiga bildirish yuborish",
+      "Muassisning chiqarishni to‘xtatib turish yoki tugatish qarori haqida organni xabardor etishi",
+      "Takroriy yozma ogohlantirishga sabab bo‘lgan buzilishni bartaraf etish (aks holda sud chiqarishni to‘xtatib turadi)",
+      "Chiqarilmaganligi chiqarishni tugatish uchun asos bo‘ladigan davr"
+     ],
+     "right": [
+      "uch kun ichida",
+      "olti oydan ziyod vaqt",
+      "o‘n kunlik muddatda",
+      "bir oy ichida",
+      "qaror chiqarilgandan keyin bir kun ichida"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      4,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "19-modda: ariza «o‘n kunlik muddatda ko‘rib chiqilishi kerak». 22-modda: rad etilganda «qaror chiqarilgandan keyin bir kun ichida» bildirish yuboriladi. 24-modda: muassis o‘z qarori haqida organni «uch kun ichida» xabardor etadi; buzilish takroriy yozma ogohlantirishdan keyin «bir oy ichida» bartaraf etilmasa, sud chiqarishni to‘xtatib turadi; OAVning «olti oydan ziyod vaqt mobaynida chiqarilmaganligi» tugatish asosi bo‘ladi. Muddatlarni almashtirish (masalan, bir kun o‘rniga uch kun) — eng ko‘p uchraydigan xato.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19, 22, 24-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 19-modda: «…o‘n kunlik muddatda ko‘rib chiqilishi kerak»; 22-modda: «…bir kun ichida»; 24-modda: «…uch kun ichida», «…bir oy ichida», «…olti oydan ziyod vaqt mobaynida»"
+  },
+  {
+   "id": 1821,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16, 19, 23 va 38-moddalari) Har bir vakolatni uni amalga oshiruvchi subyekt bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Ommaviy axborot vositalarini ro‘yxatdan o‘tkazish tartibini belgilash",
+      "Ommaviy axborot vositasini davlat ro‘yxatidan o‘tkazish",
+      "Ro‘yxatdan o‘tkazilganlik to‘g‘risidagi guvohnomani haqiqiy emas deb topish",
+      "Bosh muharrirni lavozimga tayinlash va lavozimdan ozod qilish",
+      "Chet davlatlar ommaviy axborot vositalarining vakillarini akkreditatsiya qilish"
+     ],
+     "right": [
+      "Muassis",
+      "Sud",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "Ro‘yxatdan o‘tkazuvchi organ"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      4,
+      1,
+      0,
+      3
+     ]
+    },
+    "explanation": "19-modda: OAV «ro‘yxatdan o‘tkazuvchi organ tomonidan davlat ro‘yxatidan o‘tkaziladi», ro‘yxatdan o‘tkazish tartibi esa «Vazirlar Mahkamasi tomonidan belgilanadi». 23-modda: guvohnoma «faqat sud tomonidan haqiqiy emas deb topilishi mumkin». 16-modda: «Bosh muharrir muassis tomonidan lavozimga tayinlanadi va lavozimdan ozod qilinadi». 38-modda: chet el OAV vakolatxonalari va vakillari Tashqi ishlar vazirligida akkreditatsiya qilinadi. Ro‘yxatdan o‘tkazuvchi organ guvohnomani o‘zi bekor qila olmaydi — u faqat sudga ariza bilan murojaat qiladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16, 19, 23, 38-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 19-modda: «…ro‘yxatdan o‘tkazish tartibi … Vazirlar Mahkamasi tomonidan belgilanadi»; 23-modda: «…faqat sud tomonidan haqiqiy emas deb topilishi mumkin»; 38-modda: «…Tashqi ishlar vazirligida akkreditatsiya qilinganidan keyin…»"
+  },
+  {
+   "id": 1870,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Quyidagilardan qaysilari ommaviy axborot vositasining muassisi bo‘la OLMAYDI?",
+    "payload": {
+     "statements": [
+      "1) o‘n sakkiz yoshga to‘lmagan shaxs",
+      "2) ehtiyotsizlik oqibatida sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan shaxs",
+      "3) sud tomonidan muomalaga layoqatsiz deb topilgan shaxs",
+      "4) faoliyati qonun bilan taqiqlangan nodavlat notijorat tashkiloti",
+      "5) chet elda vaqtincha yashayotgan O‘zbekiston Respublikasi fuqarosi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-moddaning uchinchi qismi: muassis bo‘lishi mumkin emas — «o‘n sakkiz yoshga to‘lmagan shaxs; qasddan sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan … yoxud sud tomonidan muomalaga layoqatsiz deb topilgan shaxs; faoliyati qonun bilan taqiqlangan nodavlat notijorat tashkiloti» (1, 3, 4). 2-fikr xato: to‘siq faqat qasddan sodir etilgan jinoyat uchun sudlanganlikka tegishli, ehtiyotsizlik jinoyati bunga kirmaydi. 5-fikr xato: chet elda yashash muassis bo‘lishga to‘siq sifatida nazarda tutilmagan.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 8-modda: «…qasddan sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan…»"
+  },
+  {
+   "id": 1908,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) «Zamon» jurnali tahririyati nazorat nusxalarini muassis va ro‘yxatdan o‘tkazuvchi organga haq evaziga yubormoqchi, majburiy nusxalar jo‘natiladigan tashkilotlar ro‘yxatini esa o‘zi tuzib oldi. Vaziyatga to‘g‘ri huquqiy baho bering.",
+    "payload": {
+     "options": [
+      "Nazorat nusxalari haq evaziga yuborilishi mumkin, majburiy nusxalar ro‘yxatini tahririyat belgilaydi",
+      "Nazorat nusxalari bepul yuboriladi, majburiy nusxalar ro‘yxatini muassis belgilaydi",
+      "Nazorat nusxalari haq evaziga yuborilishi mumkin, majburiy nusxalar ro‘yxatini ro‘yxatdan o‘tkazuvchi organ belgilaydi",
+      "Nazorat nusxalari bepul yuboriladi, majburiy nusxalar ro‘yxatini Vazirlar Mahkamasi belgilaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "29-modda: «Davriy bosma nashrlarning nazorat nusxalari tahririyatga, muassisga va ro‘yxatdan o‘tkazuvchi organga bepul yuboriladi»; majburiy nusxalar yuboriladigan muassasalar va tashkilotlar ro‘yxati «Vazirlar Mahkamasi tomonidan belgilanadi». Shu sababli tahririyatning ikkala harakati ham qonunga zid. Nazorat nusxalari uchun haq olish nazarda tutilmagan; ro‘yxatni na tahririyat, na muassis, na ro‘yxatdan o‘tkazuvchi organ belgilaydi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 29-modda: «…bepul yuboriladi»; «…ro‘yxati … Vazirlar Mahkamasi tomonidan belgilanadi»"
+  },
+  {
+   "id": 1940,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) Internet jahon axborot tarmog‘idagi veb-sayt tarzidagi ommaviy axborot vositasining bosh sahifasida quyidagi ma’lumotlardan qaysilari bo‘lishi SHART?",
+    "payload": {
+     "statements": [
+      "1) veb-saytga kunlik tashriflar soni",
+      "2) davriy nashrning nomi",
+      "3) davlat ro‘yxatidan o‘tkazilgan sanasi va guvohnoma raqami",
+      "4) veb-sayt joylashgan serverning manzili",
+      "5) indeks, tahririyatning joylashgan yeri (pochta va elektron manzili)"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "27¹-moddaning ikkinchi qismiga ko‘ra bosh sahifada «davriy nashrning nomi; davlat ro‘yxatidan o‘tkazilgan sanasi va guvohnoma raqami; muassisning nomi…; bosh muharrirning familiyasi…; indeks, tahririyatning joylashgan yeri (pochta va elektron manzili)» bo‘lishi kerak (2, 3, 5). 1-fikr xato: tashriflar statistikasi talab qilinmaydi. 4-fikr xato: qonun server manzilini emas, tahririyatning pochta va elektron manzilini talab qiladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 27¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 27¹-modda: «…davriy nashrning nomi; davlat ro‘yxatidan o‘tkazilgan sanasi va guvohnoma raqami; … indeks, tahririyatning joylashgan yeri (pochta va elektron manzili)»"
+  },
+  {
+   "id": 1976,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Ommaviy axborot vositasi tushunchasi to‘g‘risidagi quyidagi fikrlardan qaysilari qonunga MOS keladi?",
+    "payload": {
+     "statements": [
+      "1) u ommaviy axborotni davriy tarqatishning doimiy nomga ega bo‘lgan shaklidir",
+      "2) u uch oyda kamida bir marta nashr etilishi yoki efirga berilishi talab etiladigan shakldir",
+      "3) Internet jahon axborot tarmog‘idagi veb-saytlar elektron tarzdagi shakl sifatida sanab o‘tilgan",
+      "4) faqat bosma tarzda chiqariladigan nashrlar ommaviy axborot vositasi bo‘la oladi",
+      "5) u qonunchilikda belgilangan tartibda ro‘yxatga olingan shakldir"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: OAV — ommaviy axborotni davriy tarqatishning «doimiy nomga ega bo‘lgan hamda bosma tarzda … va (yoki) elektron tarzda (tele-, radio-, video-, kinoxronikal dasturlar, Internet jahon axborot tarmog‘idagi veb-saytlar) olti oyda kamida bir marta nashr etiladigan yoki efirga beriladigan …, qonunchilikda belgilangan tartibda ro‘yxatga olingan shakli» (1, 3, 5 to‘g‘ri). 2-fikr xato: davriylik mezoni uch oy emas, olti oy. 4-fikr xato: modda bosma va elektron tarzdagi shakllarni teng sanaydi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 4-modda: «…olti oyda kamida bir marta nashr etiladigan yoki efirga beriladigan…»"
+  },
+  {
+   "id": 2077,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) «Yangi kun» gazetasi jurnalisti Dilshod vazirlikning veb-portalida e’lon qilingan statistik ko‘rsatkichlarni maqolasiga kiritdi. Keyinroq bu ko‘rsatkichlar haqiqatga mos kelmasligi ma’lum bo‘ldi. Jurnalistning javobgarligi masalasi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Javobgar bo‘ladi, chunki materialni tarqatishdan oldin tekshirishi shart edi",
+      "Javobgar bo‘ladi, chunki u gazeta tahririyatining shtatdagi xodimi",
+      "Javobgar bo‘lmaydi, buning uchun faqat bosh muharrir javob beradi",
+      "Javobgar bo‘lmaydi, chunki ma’lumot davlat organi saytidan olingan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "40-moddaning ikkinchi qismi: bosh muharrir, shuningdek jurnalist haqiqatga mos kelmaydigan materiallarni tarqatganlik uchun, «agar bu ma’lumotlar … davlat hokimiyati va boshqaruvi organlarining matbuot xizmatlari, shuningdek ularning rasmiy veb-saytlari orqali olingan bo‘lsa», javobgar bo‘lmaydi. Vazirlikning rasmiy portali aynan shunday manba. Tekshirish majburiyati yoki shtatdagi xodim ekanligi bu holatda javobgarlikka asos bo‘lmaydi. Javobgarlik bosh muharrirga ham o‘tmaydi — modda ikkalasini ham ozod qiladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 40-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 40-modda: «…shuningdek ularning rasmiy veb-saytlari orqali olingan bo‘lsa»"
+  },
+  {
+   "id": 2263,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35¹-moddasi) «Mezon» telekanali tuman hokimligiga viloyat sog‘liqni saqlash boshqarmasining faoliyati to‘g‘risida axborot olishga doir so‘rov yubordi. So‘rovni ko‘rib chiqish hokimlik vakolatiga kirmaydi. Hokimlik qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "Uch ish kuni ichida vakolatli organga yuborib, telekanalni xabardor qilishi",
+      "Yetti kun ichida o‘zi ko‘rib chiqib, rad javobini berishi",
+      "O‘n kun ichida vakolatli organga yuborib, telekanalni xabardor qilishi",
+      "Bir oy ichida vakolatli organga yuborishi, telekanalni xabardor qilmasligi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "35¹-moddaning uchinchi qismi: so‘rovni ko‘rib chiqish organ vakolatiga kirmasa, u «vakolatiga kiritilgan organga ro‘yxatdan o‘tkazilgan kundan e’tiboran uch ish kuni ichida yuboriladi, ommaviy axborot vositasi esa bu haqda xabardor qilinadi». Yetti kunlik muddat (ikkinchi qism) organ vakolatiga kiradigan so‘rovni ko‘rib chiqishga taalluqli, vakolatsiz organ o‘zi rad javobi bermaydi. O‘n kun va bir oy bu moddada nazarda tutilmagan, OAVni xabardor qilmaslik esa qonunga zid.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 35¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 35¹-modda: «…uch ish kuni ichida yuboriladi, ommaviy axborot vositasi esa bu haqda xabardor qilinadi»"
+  },
+  {
+   "id": 2272,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Ommaviy axborot vositalaridan quyidagilarning qaysilari uchun foydalanish TAQIQLANADI?",
+    "payload": {
+     "statements": [
+      "1) davlat organlari faoliyatini tanqidiy tahlil qilish",
+      "2) davlat siri bo‘lgan ma’lumotlarni oshkor etish",
+      "3) prokurorning yozma ruxsati bilan dastlabki tergov materiallarini e’lon qilish",
+      "4) milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atuvchi axborot tarqatish",
+      "5) pornografiyani targ‘ib etish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-moddaning birinchi qismi OAVdan «davlat siri bo‘lgan ma’lumotlarni … oshkor etish», «milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atuvchi axborot tarqatish», «pornografiyani targ‘ib etish» maqsadida foydalanishga yo‘l qo‘ymaydi (2, 4, 5). 3-fikr xato: uchinchi qism faqat prokuror, tergovchi yoki surishtiruvchining yozma ruxsatisiz tergov materiallarini e’lon qilishni taqiqlaydi, ruxsat bilan e’lon qilish mumkin. 1-fikr xato: tanqidiy tahlil taqiqlanmagan, 5-modda fikrni oshkora bayon etish huquqini kafolatlaydi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 6-modda: «Prokuror, tergovchi yoki surishtiruvchining yozma ruxsatisiz surishtiruv yoki dastlabki tergov materiallarini e’lon qilish … taqiqlanadi»"
+  },
+  {
+   "id": 2347,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) «Ziyo» radiokanali efirida tadbirkor Jasur Aliyevning ishchanlik obro‘sini tahqirlovchi, haqiqatga mos kelmaydigan ma’lumot tarqatildi. Aliyev tahririyatga raddiya matnini yubordi. Raddiya qanday tartibda efirga berilishi kerak?",
+    "payload": {
+     "options": [
+      "Istalgan dasturda, kelgan kunidan e’tiboran o‘n kundan kechiktirmay",
+      "Istalgan dasturda, faqat sud qarori qonuniy kuchga kirganidan keyin",
+      "Aynan o‘sha dastur yoki turkumda, kelgan kunidan e’tiboran bir oydan kechiktirmay",
+      "Aynan o‘sha dastur yoki turkumda, navbatdagi efir kunida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-moddaning to‘rtinchi qismi: tele-, radio- dasturlar tahririyati olgan raddiya yoki javob «aynan o‘sha dastur yoki turkumda, kelgan kunidan e’tiboran bir oydan kechiktirmay efirga beriladi». «Navbatdagi son» qoidasi gazetalardan tashqari davriy nashrlarga taalluqli, efirga emas. O‘n kunlik muddat moddada yo‘q, sud qarori esa faqat OAV raddiyadan bo‘yin tovlasa yoki muddatni buzsa kerak bo‘ladi (oxirgi qism).",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 34-modda: «…aynan o‘sha dastur yoki turkumda, kelgan kunidan e’tiboran bir oydan kechiktirmay efirga beriladi»"
+  },
+  {
+   "id": 2473,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) «Haqiqat» jurnalida korxona faoliyati tanqid qilindi. Korxona direktori tahririyatdan maqola uchun ma’lumot bergan, ismini sir tutishni so‘ragan shaxsning kimligini aytishni yozma ravishda talab qildi. Tahririyat qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "Bosh muharrirning yozma ruxsati bilan manba nomini oshkor etishi shart",
+      "Muassisning roziligi bilan manba nomini oshkor etishga haqli",
+      "Talab yozma berilgani uchun manba nomini oshkor etishi shart",
+      "Manbaning yozma roziligisiz uning nomini oshkor etishga haqli emas"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "33-moddaning birinchi qismi: tahririyat o‘z nomini oshkor etmaslik sharti bilan berilgan axborot manbaining nomini «ularning yozma roziligisiz oshkor etishga haqli emas». Hal qiluvchi omil — manbaning o‘z roziligi; bosh muharrirning ruxsati yoki muassisning roziligi uning o‘rnini bosa olmaydi. Talabning yozma shaklda berilganligi ham tahririyatni majburlamaydi. Bundan tashqari, tahririyat manbaning talabiga binoan uning nomidan sudda ishtirok etishi mumkin (ikkinchi qism).",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 33-modda: «…ularning yozma roziligisiz oshkor etishga haqli emas»"
+  },
+  {
+   "id": 2560,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Qonunga ko‘ra e’lon qilinayotgan xabarlar va materiallarga nisbatan quyidagi talablardan qaysi birini qo‘yishga hech kim haqli emas?",
+    "payload": {
+     "options": [
+      "Ularda muassis nomini ko‘rsatishni",
+      "Ularda bosh muharrir ismini ko‘rsatishni",
+      "Ularni e’londan oldin kelishib olishni",
+      "Ularni davriy nashr nomi bilan chiqarishni"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "7-modda: «…senzura qilishga yo‘l qo‘yilmaydi. E’lon qilinayotgan xabarlar va materiallar oldindan kelishib olinishini, shuningdek ularning matni o‘zgartirilishini yoki butunlay nashrdan olib qolinishini … talab qilishga hech kimning haqi yo‘q». Qolgan talablar, aksincha, qonunda majburiy: 18-moddaga ko‘ra har bir chiqarilishda davriy nashrning nomi, muassisning nomi va bosh muharrirning familiyasi, ismi, otasining ismi ko‘rsatilishi shart.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-1106870 7-modda: «…oldindan kelishib olinishini … talab qilishga hech kimning haqi yo‘q»"
+  },
+  {
+   "id": 2599,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Quyidagi nashr va dasturlardan qaysilarining ro‘yxatdan o‘tkazilishi TALAB ETILMAYDI?",
+    "payload": {
+     "statements": [
+      "1) universitet o‘z ehtiyojlari uchun 90 nusxada chop etadigan oylik byulleten",
+      "2) zavod o‘z ehtiyojlari uchun 300 nusxada chop etadigan haftalik gazeta",
+      "3) vazirlik faqat o‘z normativ-huquqiy hujjatlarini e’lon qilish uchun ta’sis etgan nashr",
+      "4) kabel tarmoqlari orqali ko‘rsatiladigan teledastur",
+      "5) davriy bosma nashrning alohida nomga ega bo‘lgan ilovasi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda ro‘yxatdan o‘tkazish talab etilmaydigan uch toifani sanaydi: davlat organlari faqat o‘z rasmiy xabarlari va normativ-huquqiy hujjatlarini e’lon qilish uchun ta’sis etadigan OAV; tashkilotning o‘z ehtiyojlari uchun «adadi yuztagacha nusxada» chop etiladigan nashrlar; «kabel tarmoqlari orqali olib beriladigan (ko‘rsatiladigan)» dasturlar (1, 3, 4). 2-fikr xato: 300 nusxa yuz nusxalik chegaradan oshadi. 5-fikr xato: 28-moddaga ko‘ra alohida nomli ilova mustaqil OAV hisoblanadi va umumiy asoslarda ro‘yxatdan o‘tkaziladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 21-modda: «…adadi yuztagacha nusxada chop etiladigan davriy bosma nashrlar; kabel tarmoqlari orqali olib beriladigan (ko‘rsatiladigan) tele-, radio-, video, kinoxronikal dasturlar…»"
+  },
+  {
+   "id": 2604,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Ommaviy axborot vositasining chiqarilishini to‘xtatib turish, qayta boshlash va tugatish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) chiqarishni qayta boshlash ro‘yxatdan o‘tkazuvchi organning qaroriga asosan amalga oshiriladi",
+      "2) chiqarishni to‘xtatib turish ro‘yxatdan o‘tkazuvchi organning arizasi asosida sud qaroriga ko‘ra amalga oshiriladi",
+      "3) muassis tahririyat ustavida yoki tahririyat bilan shartnomada nazarda tutilgan hollarda chiqarishni to‘xtatib turishga haqli",
+      "4) muassis chiqarishni tugatgan taqdirda tahririyat xuddi shunday nomdagi OAVni muassisning ruxsatisiz ta’sis etishga haqli",
+      "5) chiqarishni tugatish ro‘yxatdan o‘tkazilganlik to‘g‘risidagi guvohnomaning amal qilishi tugatilishiga sabab bo‘ladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-modda: to‘xtatib turish yoki tugatish «ro‘yxatdan o‘tkazuvchi organning arizasi asosida sudning qaroriga ko‘ra amalga oshiriladi»; muassis ustavda yoki shartnomada nazarda tutilgan hollarda to‘xtatib turish yoki tugatishga haqli; tugatish guvohnomaning amal qilishi tugatilishiga sabab bo‘ladi (2, 3, 5). 1-fikr xato: qayta boshlash buzilishlar bartaraf etilganini tasdiqlovchi ma’lumotlar sudga taqdim etilganidan keyin «sud qaroriga asosan» amalga oshiriladi. 4-fikr xato: tahririyat bunday OAVni faqat «muassisning ruxsati bilan» ta’sis eta oladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 24-modda: «…sud qaroriga asosan amalga oshiriladi»; «…tahririyat muassisning ruxsati bilan xuddi shunday nomdagi ommaviy axborot vositasini … ta’sis etishga haqlidir»"
+  },
+  {
+   "id": 2649,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Tahririyat to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) tahririyat — ommaviy axborot vositasining chiqarilishini amalga oshiruvchi yuridik shaxs yoki yuridik shaxsning tarkibiy bo‘linmasi",
+      "2) tahririyat o‘z kasb faoliyatida muassisning ko‘rsatmalariga bo‘ysunadi",
+      "3) tahririyat bosh muharrir va tahririyat xodimlaridan iborat bo‘lishi mumkin",
+      "4) tahririyat ommaviy axborot vositasi davlat ro‘yxatidan o‘tkazilishidan oldin ham faoliyat boshlashi mumkin",
+      "5) tahririyat qonunchilikda nazarda tutilgan har qanday tashkiliy-huquqiy shaklda tashkil etilishi mumkin"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: tahririyat — «ommaviy axborot vositasining chiqarilishini amalga oshiruvchi yuridik shaxs yoki yuridik shaxsning tarkibiy bo‘linmasi»; u «har qanday tashkiliy-huquqiy shaklda tashkil etilishi mumkin»; «bosh muharrir va tahririyat xodimlaridan iborat bo‘lishi mumkin» (1, 3, 5). 2-fikr xato: «Tahririyat o‘z kasb faoliyatida mustaqildir». 4-fikr xato: tahririyat OAV davlat ro‘yxatidan o‘tkazilganidan keyin faoliyatini boshlashi mumkin.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 15-modda: «Tahririyat o‘z kasb faoliyatida mustaqildir»; «…davlat ro‘yxatidan o‘tkazilganidan keyin o‘z faoliyatini boshlashi mumkin»"
+  },
+  {
+   "id": 2656,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) «Bilim» MChJ yagona muassis sifatida «Fan va hayot» jurnalini ro‘yxatdan o‘tkazish to‘g‘risida ariza bermoqda. Arizaga qaysi hujjat ilova qilinadi?",
+    "payload": {
+     "options": [
+      "Faqat tahririyat ustavi (nizomi)",
+      "Ta’sis shartnomasi va tahririyat ustavi (nizomi)",
+      "Faqat ta’sis shartnomasi",
+      "Muassis va tahririyat o‘rtasidagi shartnoma"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-moddaning uchinchi qismi: «Agar muassis bitta shaxsdan iborat bo‘lsa, … arizaga faqat tahririyat ustavi (nizomi) ilova qilinadi». Ta’sis shartnomasi 10-moddaga ko‘ra faqat bir nechta muassis o‘rtasida tuziladi, shuning uchun yagona muassisda u bo‘lmaydi. Muassis va tahririyat o‘rtasidagi shartnoma (12-modda) ta’sis hujjati emas va arizaga ilova sifatida talab qilinmaydi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 20-modda: «Agar muassis bitta shaxsdan iborat bo‘lsa, … arizaga faqat tahririyat ustavi (nizomi) ilova qilinadi»"
+  },
+  {
+   "id": 2688,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Ommaviy axborot vositasining har bir alohida chiqarilishining tarqatilishiga ___ uning chiqarilishi uchun ruxsat berganidan keyingina yo‘l qo‘yiladi.",
+    "payload": {
+     "options": [
+      "ro‘yxatdan o‘tkazuvchi organ",
+      "muassis",
+      "bosh muharrir",
+      "tarqatuvchi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "26-moddaning uchinchi qismi: «…tarqatilishiga bosh muharrir uning chiqarilishi uchun ruxsat berganidan keyingina yo‘l qo‘yiladi». Bu 16-moddaga mos: bosh muharrir OAV chiqarilishi to‘g‘risida qaror qabul qiladi. Muassis va ro‘yxatdan o‘tkazuvchi organ har bir sonni chiqarishga ruxsat bermaydi (aks holda bu 7-modda taqiqlagan senzura bo‘lardi), tarqatuvchi esa faqat shartnoma asosida tarqatadi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-1106870 26-modda: «…bosh muharrir uning chiqarilishi uchun ruxsat berganidan keyingina yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 2832,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10, 11, 12, 20 va 27-moddalari) Hujjatni unga oid qonun qoidasi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Ta’sis shartnomasi",
+      "Tahririyat ustavi (nizomi)",
+      "Muassis va tahririyat o‘rtasidagi shartnoma",
+      "Ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi ariza",
+      "Davriy bosma nashrning elektron shakli"
+     ],
+     "right": [
+      "Mazmuni bosma shakl bilan aynan bir xil bo‘lsa, alohida ro‘yxatdan o‘tkazmasdan tarqatilishi mumkin",
+      "Bir nechta muassis o‘rtasida tuziladi",
+      "Muassis tomonidan tasdiqlanadi",
+      "Unga ommaviy axborot vositasining ta’sis hujjatlari ilova qilinadi",
+      "Muassis va tahririyat sifatida bir shaxs ish yuritsa, tuzish talab etilmaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      2,
+      4,
+      3,
+      0
+     ]
+    },
+    "explanation": "10-modda: «Ta’sis shartnomasi bir nechta muassis o‘rtasida tuziladi». 11-modda: tahririyat «muassis tomonidan tasdiqlangan ustav (nizom) asosida faoliyat ko‘rsatadi». 12-modda: «Agar muassis va tahririyat sifatida bir shaxs ish yuritsa, shartnoma tuzish talab etilmaydi». 20-modda: arizaga «ommaviy axborot vositasining ta’sis hujjatlari ilova qilinadi». 27-modda: bosma va elektron shakl mazmuni aynan bir xil bo‘lsa, tahririyat elektron shaklni mustaqil OAV sifatida ro‘yxatdan o‘tkazmasdan tarqatishga haqli.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10, 11, 12, 20, 27-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 10-modda: «Ta’sis shartnomasi bir nechta muassis o‘rtasida tuziladi»; 27-modda: «…mustaqil ommaviy axborot vositasi sifatida ro‘yxatdan o‘tkazmasdan tarqatishga haqlidir»"
+  },
+  {
+   "id": 2865,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Har bir davriy nashrning chiqarilishida quyidagi ma’lumotlardan qaysilari ko‘rsatilishi SHART?",
+    "payload": {
+     "statements": [
+      "1) muassisning nomi (familiyasi, ismi, otasining ismi)",
+      "2) tahririyat xodimlarining umumiy soni",
+      "3) davriy bosma nashrlar uchun — indeksi, adadi, bahosi yoki «Kelishilgan narxda», «Bepul» degan yozuvlar",
+      "4) bosh muharrir o‘rinbosarlarining familiyasi, ismi, otasining ismi",
+      "5) nashr chiqarilishi uchun mas’ul bo‘lgan tahririyat xodimining familiyasi, ismi, otasining ismi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "18-moddaning birinchi qismi har bir chiqarilishda ko‘rsatiladigan ma’lumotlar qatorida «muassisning nomi», «har bir davriy nashr chiqarilishi uchun mas’ul bo‘lgan tahririyat xodimining familiyasi, ismi, otasining ismi» va davriy bosma nashrlar uchun «indeksi, adadi, bahosi…»ni sanaydi (1, 3, 5). 2-fikr xato: xodimlar soni talab qilinmaydi. 4-fikr xato: modda faqat bosh muharrirning F.I.Sh.ni talab qiladi, o‘rinbosarlarniki emas.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 18-modda: «…har bir davriy nashr chiqarilishi uchun mas’ul bo‘lgan tahririyat xodimining familiyasi, ismi, otasining ismi…»"
+  },
+  {
+   "id": 2974,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) «Media Plus» MChJ «Tong yulduzi» nomli yangi gazetani ro‘yxatdan o‘tkazish uchun ariza berdi. Ro‘yxatdan o‘tkazuvchi organ xuddi shunday nom bilan ataladigan gazeta bir necha yildan beri reyestrda turganini aniqladi. Organ qanday qaror qabul qilishi mumkin?",
+    "payload": {
+     "options": [
+      "Ro‘yxatdan o‘tkazishi shart, chunki nom bir xilligi rad etish asosi emas",
+      "Arizani ko‘rib chiqmay, uni hal qilish uchun sudga yuborishi lozim",
+      "Ro‘yxatdan o‘tkazib, avvalgi gazeta guvohnomasini bekor qilishi mumkin",
+      "Rad etishi mumkin, chunki bunday nomdagi OAV avval ro‘yxatdan o‘tgan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "22-moddaning birinchi qismi: ro‘yxatdan o‘tkazish, jumladan, «bundan avval aynan bir xil yoki adashtirib yuborish darajasida o‘xshash nomdagi ommaviy axborot vositasi ro‘yxatdan o‘tkazilgan bo‘lsa», rad etilishi mumkin. Rad etilganda bildirish qaror chiqarilgandan keyin bir kun ichida yuboriladi, muassis esa qaror ustidan sudga shikoyat qilishi mumkin. Organ arizani sudga yubormaydi, avvalgi guvohnomani esa 23-moddaga ko‘ra faqat sud haqiqiy emas deb topishi mumkin.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 22-modda: «…bundan avval aynan bir xil yoki adashtirib yuborish darajasida o‘xshash nomdagi ommaviy axborot vositasi ro‘yxatdan o‘tkazilgan bo‘lsa»"
+  },
+  {
+   "id": 163,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) «Ochiq jamiyat» nodavlat notijorat tashkiloti viloyat hokimligining ochiq hay’at majlisida qatnashish istagini bildirdi. Qonunga ko‘ra hokimlik zimmasida qanday vazifa bor?",
+    "payload": {
+     "options": [
+      "Ishtirok uchun Adliya vazirligi ruxsatini olish",
+      "Ishtirokchilar ro‘yxatini prokuror bilan kelishish",
+      "Uning ishtiroki uchun sharoitlar yaratish",
+      "Ishtirokni faqat kuzatuvchi maqomida cheklash"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: subyektlar «qonunchilikda belgilangan tartibda davlat organlarining ochiq hay’at majlislarida ishtirok etish huquqiga ega»; «Davlat organlari o‘zining ochiq hay’at majlislarida jamoatchilik nazorati subyektlari ishtirok etishi uchun sharoitlar yaratadi». Ro‘yxatga olingan NNT 3-moddaga ko‘ra jamoatchilik nazorati subyekti. Adliya vazirligi yoki prokuror bilan kelishish, ishtirokni kuzatuvchi maqomiga cheklash qonunda nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 8-modda: «Davlat organlari o‘zining ochiq hay’at majlislarida jamoatchilik nazorati subyektlari ishtirok etishi uchun sharoitlar yaratadi»"
+  },
+  {
+   "id": 293,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilari jamoatchilik nazoratining asosiy prinsiplari sifatida qonunda nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) qonuniylik",
+      "2) jamoatchilik nazoratini amalga oshirishda ishtirok etishning majburiyligi",
+      "3) jamoatchilik nazorati natijalarining ishonchliligi",
+      "4) jamoatchilik nazoratini amalga oshirishning yopiqligi va maxfiyligi",
+      "5) jamoatchilik nazorati subyektlarining xolisligi va beg‘arazligi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda prinsiplar qatorida «qonuniylik», «jamoatchilik nazorati natijalarining ishonchliligi» va «jamoatchilik nazorati subyektlarining xolisligi va beg‘arazligi»ni sanaydi (1, 3, 5). 2-fikr xato: qonunda ishtirok etishning majburiyligi emas, «ixtiyoriyligi» belgilangan. 4-fikr xato: prinsip — «ommaviyligi va ochiqligi», yopiqlik va maxfiylik emas.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 5-modda: «…jamoatchilik nazoratini amalga oshirishda ishtirok etishning ixtiyoriyligi; jamoatchilik nazoratini amalga oshirishning ommaviyligi va ochiqligi…»"
+  },
+  {
+   "id": 363,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Jamoatchilik nazorati jamoatchilik ___, komissiyalari va boshqa jamoatchilik tashkiliy tuzilmalari tomonidan ham qonunchilikka muvofiq amalga oshirilishi mumkin.",
+    "payload": {
+     "options": [
+      "hay’atlari",
+      "kengashlari",
+      "inspeksiyalari",
+      "palatalari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-moddaning ikkinchi qismi: «Jamoatchilik nazorati jamoatchilik kengashlari, komissiyalari va boshqa jamoatchilik tashkiliy tuzilmalari tomonidan ham qonunchilikka muvofiq amalga oshirilishi mumkin». Birinchi qism asosiy subyektlarni sanaydi: fuqarolar, fuqarolarning o‘zini o‘zi boshqarish organlari, ro‘yxatga olingan NNTlar va OAV. Hay’at — davlat organining kollegial organi (8-modda), u nazorat subyekti emas, aksincha uning majlislarida subyektlar ishtirok etadi; inspeksiya va palata atamalari bu moddada qo‘llanilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 3-modda: «Jamoatchilik nazorati jamoatchilik kengashlari, komissiyalari va boshqa jamoatchilik tashkiliy tuzilmalari tomonidan ham … amalga oshirilishi mumkin»"
+  },
+  {
+   "id": 376,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Qo‘shimcha o‘rganishni talab etadigan yakuniy hujjatlar to‘g‘risida ularni kiritgan jamoatchilik nazorati subyektiga ___ yozma shaklda xabar qilinadi.",
+    "payload": {
+     "options": [
+      "uch kunlik muddatda",
+      "besh kunlik muddatda",
+      "o‘n kunlik muddatda",
+      "bir oylik muddatda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-moddaning to‘rtinchi qismi: yakuniy hujjat bir oygacha bo‘lgan muddatda ko‘rib chiqiladi, «bundan qo‘shimcha o‘rganishni talab etadigan yakuniy hujjatlar mustasno bo‘lib, bu haqda … subyektiga o‘n kunlik muddatda yozma shaklda xabar qilinadi». Bir oy — umumiy ko‘rib chiqish muddati, xabar berish muddati emas. Uch va besh kunlik muddatlar bu moddada nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 17-modda: «…o‘n kunlik muddatda yozma shaklda xabar qilinadi»"
+  },
+  {
+   "id": 539,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) «Sog‘lom avlod» nodavlat notijorat tashkiloti jamoatchilik monitoringi uchun tuman tibbiyot birlashmasidan bemorlarning ism-shariflari va manzillari ko‘rsatilgan ro‘yxatni so‘radi. Tibbiyot birlashmasi uni taqdim etishni cheklashi mumkinmi?",
+    "payload": {
+     "options": [
+      "Mumkin emas, chunki NNT jamoatchilik nazorati subyekti hisoblanadi",
+      "Mumkin, chunki bu shaxsga doir ma’lumotlar jumlasiga kiradi",
+      "Mumkin emas, chunki monitoring ommaviy va ochiq o‘tkaziladi",
+      "Mumkin, lekin faqat tuman hokimining yozma roziligi bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "7-moddaning uchinchi qismi: subyektlarning axborot olish huquqi, «agar mazkur axborot shaxsga doir ma’lumotlar yoxud davlat sirlarini yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma’lumotlar jumlasiga kiritilgan bo‘lsa, cheklanishi mumkin». Bemorlarning ism-shariflari va manzillari — shaxsga doir ma’lumotlar. NNTning subyekt maqomi yoki monitoringning ochiqligi (11-modda) bu cheklovni bekor qilmaydi. Hokim roziligi esa cheklash sharti sifatida nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 7-modda: «…agar mazkur axborot shaxsga doir ma’lumotlar … jumlasiga kiritilgan bo‘lsa, cheklanishi mumkin»"
+  },
+  {
+   "id": 575,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Jamoatchilik muhokamasi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jamoatchilik muhokamasini ommaviy axborot vositalari orqali o‘tkazish mumkin emas",
+      "2) jamoatchilik muhokamasini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin",
+      "3) tashkilotchi muhokamaga kiritilayotgan masalalar, muhokamani o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e’lon qiladi",
+      "4) muhokama ishtirokchilari faqat yozma shaklda fikr bildirishga haqli",
+      "5) tashkilotchi o‘z ixtiyoridagi tegishli materiallardan barcha ishtirokchilar erkin foydalanishini ta’minlaydi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-moddaning ikkinchi qismi muhokamani «nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari» o‘tkazishi mumkinligini, beshinchi qismi esa tashkilotchi axborotni oldindan e’lon qilishi va materiallardan erkin foydalanishni ta’minlashini belgilaydi (2, 3, 5). 1-fikr xato: muhokama «ommaviy axborot vositalari orqali va axborot-kommunikatsiya texnologiyalaridan foydalangan holda ham o‘tkazilishi mumkin». 4-fikr xato: ishtirokchilar «o‘z fikrini erkin bildirishga va takliflar kiritishga haqli», shakl cheklanmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 9-modda: «Jamoatchilik muhokamasi ommaviy axborot vositalari orqali va axborot-kommunikatsiya texnologiyalaridan foydalangan holda ham o‘tkazilishi mumkin»"
+  },
+  {
+   "id": 583,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Qonunda jamoatchilik fikrini o‘rganishni o‘tkazishi mumkin bo‘lgan subyektlar qatorida quyidagilardan qaysi biri nomma-nom ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "Davlat statistika organlari",
+      "Ommaviy axborot vositalari",
+      "Tuman (shahar) hokimliklari",
+      "Oliy ta’lim muassasalari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-moddaning ikkinchi qismi: «Jamoatchilik fikrini o‘rganishni nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari qonunchilikka muvofiq o‘tkazishi mumkin». Statistika organlari va hokimliklar davlat organlari bo‘lib, jamoatchilik nazoratining obyekti tomonida turadi (1, 4-moddalar). Oliy ta’lim muassasalari bu ro‘yxatda nomma-nom ko‘rsatilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 13-modda: «Jamoatchilik fikrini o‘rganishni nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari … o‘tkazishi mumkin»"
+  },
+  {
+   "id": 621,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qonunchilikda ___ tomonidan jamoatchilik nazoratini amalga oshirishning o‘ziga xos xususiyatlari belgilanishi mumkin.",
+    "payload": {
+     "options": [
+      "siyosiy partiyalar",
+      "kasaba uyushmalari",
+      "xayriya jamg‘armalari",
+      "diniy tashkilotlar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-moddaning ikkinchi qismi: «Qonunchilikda kasaba uyushmalari tomonidan jamoatchilik nazoratini amalga oshirishning o‘ziga xos xususiyatlari belgilanishi mumkin». Siyosiy partiyalar, xayriya jamg‘armalari va diniy tashkilotlar uchun bunday alohida qoida moddada nazarda tutilmagan. Shu moddaning uchinchi qismi esa boshqa masalani — saylovlar, mudofaa, tergov, jazolarni ijro etish kabi sohalarda nazorat alohida qonunchilik bilan tartibga solinishini belgilaydi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 2-modda: «Qonunchilikda kasaba uyushmalari tomonidan jamoatchilik nazoratini amalga oshirishning o‘ziga xos xususiyatlari belgilanishi mumkin»"
+  },
+  {
+   "id": 684,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) «Ta’lim sifati» nodavlat notijorat tashkiloti jamoatchilik monitoringi natijasida tayyorlangan yakuniy hujjatni tuman maktabgacha va maktab ta’limi bo‘limiga kiritdi. Hujjat bo‘limga 2026-yil 2-martda kelib tushdi va qo‘shimcha o‘rganishni talab etmaydi. Bo‘lim uni qaysi sanagacha ko‘rib chiqishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 12-martgacha",
+      "2026-yil 2-aprelgacha",
+      "2026-yil 2-maygacha",
+      "2026-yil 2-iyungacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-moddaning to‘rtinchi qismi: «Yakuniy hujjat davlat organiga kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi». 2-martdan bir oy — 2-aprel. 12-mart (o‘n kun) — qo‘shimcha o‘rganish talab etilganda subyektni xabardor qilish muddati, ko‘rib chiqish muddati emas. Ikki va uch oylik muddatlar qonunda nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 17-modda: «Yakuniy hujjat davlat organiga kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi…»"
+  },
+  {
+   "id": 790,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Jamoatchilik monitoringining tashkilotchisi jamoatchilik monitoringining ___, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e’lon qiladi.",
+    "payload": {
+     "options": [
+      "natijalari",
+      "obyekti",
+      "ishtirokchilari",
+      "moliyaviy manbalari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-moddaning to‘rtinchi qismi: «Jamoatchilik monitoringining tashkilotchisi jamoatchilik monitoringining obyekti, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e’lon qiladi». Natijalar monitoring o‘tkazilgandan keyin ma’lum bo‘ladi va 15-moddaga ko‘ra keyin e’lon qilinishi mumkin. Ishtirokchilar ro‘yxati va moliyaviy manbalarni oldindan e’lon qilish talab etilmaydi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 11-modda: «…jamoatchilik monitoringining obyekti, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e’lon qiladi»"
+  },
+  {
+   "id": 970,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati sohasida davlat organlarining MAJBURIYATLARIGA kiradi?",
+    "payload": {
+     "statements": [
+      "1) jamoatchilik manfaatiga daxldor o‘z faoliyati to‘g‘risidagi axborotni qonunchilikda belgilangan hollarda va tartibda taqdim etish",
+      "2) jamoatchilik nazorati subyektlarining faoliyatini o‘z mablag‘lari hisobidan moliyalashtirish",
+      "3) subyektlar yuborgan takliflar va tavsiyalarni, yakuniy hujjatlar va materiallarni ko‘rib chiqish",
+      "4) subyektlar yuborgan murojaatlar va so‘rovlarni belgilangan tartibda va muddatlarda ko‘rib chiqish",
+      "5) jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-moddaning uchinchi qismiga ko‘ra davlat organlari axborotni «qonunchilikda belgilangan hollarda va tartibda taqdim etishi», murojaatlar va so‘rovlarni «belgilangan tartibda va muddatlarda ko‘rib chiqishi», takliflar, tavsiyalar va yakuniy hujjatlarni «ko‘rib chiqishi shart» (1, 3, 4). 5-fikr xato: nazorat o‘tkazish tashabbusi bilan chiqish birinchi qismda davlat organining majburiyati emas, huquqi sifatida belgilangan. 2-fikr xato: subyektlarni moliyalashtirish davlat organining majburiyati sifatida nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 16-modda: «…takliflar va tavsiyalarni, shuningdek yakuniy hujjatlar va materiallarni ko‘rib chiqishi shart»; «…jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqishga haqli»"
+  },
+  {
+   "id": 1065,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Quyidagilardan qaysilari jamoatchilik nazoratining shakllari sifatida qonunda bevosita sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) jamoatchilik eshituvi",
+      "2) jamoatchilik tergovi",
+      "3) jamoatchilik ekspertizasi",
+      "4) davlat organi hujjatining amal qilishini jamoatchilik tomonidan to‘xtatib turish",
+      "5) fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan davlat organlari mansabdor shaxslarining hisobotlari va axborotini eshitish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-moddaning birinchi qismi sakkizta shaklni sanaydi, jumladan «jamoatchilik eshituvi», «jamoatchilik ekspertizasi» va «fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan davlat organlari mansabdor shaxslarining hisobotlari va axborotini eshitish» (1, 3, 5). 2-fikr xato: «jamoatchilik tergovi» shakl emas — 2-moddaga ko‘ra tergov sohasidagi nazorat alohida qonunchilik bilan tartibga solinadi. 4-fikr xato: subyektlar davlat organlari faoliyatiga aralashmasligi shart (15-modda), ular qarorlar ustidan faqat shikoyat qilishi mumkin.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 6-modda: «…jamoatchilik eshituvi; jamoatchilik monitoringi; jamoatchilik ekspertizasi; … fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan davlat organlari mansabdor shaxslarining hisobotlari va axborotini eshitish»"
+  },
+  {
+   "id": 1137,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Ushbu Qonunning maqsadi davlat organlari va ___ faoliyati ustidan jamoatchilik nazoratini tashkil etish hamda amalga oshirish sohasidagi munosabatlarni tartibga solishdan iborat.",
+    "payload": {
+     "options": [
+      "nodavlat notijorat tashkilotlari",
+      "muassasalari",
+      "xo‘jalik jamiyatlari",
+      "siyosiy partiyalari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-modda: «Ushbu Qonunning maqsadi davlat organlari va muassasalari (bundan buyon matnda davlat organlari deb yuritiladi) faoliyati ustidan jamoatchilik nazoratini tashkil etish hamda amalga oshirish sohasidagi munosabatlarni tartibga solishdan iborat». Nodavlat notijorat tashkilotlari nazorat obyekti emas, aksincha 3-moddaga ko‘ra uning subyekti hisoblanadi. Xo‘jalik jamiyatlari va siyosiy partiyalar faoliyati bu Qonunning tartibga solish predmetiga kirmaydi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3679092 1-modda: «…davlat organlari va muassasalari … faoliyati ustidan jamoatchilik nazoratini tashkil etish hamda amalga oshirish…»"
+  },
+  {
+   "id": 1348,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) «Ekologik nazorat» nodavlat notijorat tashkiloti tuman ekologiya bo‘limining faoliyati yuzasidan jamoatchilik monitoringini o‘tkazmoqchi va bu haqda oldindan e’lon berdi. Bo‘lim boshlig‘i monitoring faqat davlat organining roziligi bilan o‘tkaziladi, deb e’tiroz bildirdi. Vaziyatga huquqiy baho bering.",
+    "payload": {
+     "options": [
+      "E’tiroz asosli: monitoringni faqat davlat organlari idoraviy tartibda o‘tkazadi",
+      "E’tiroz asosli: monitoring faqat fuqarolar yig‘inining qarori bilan o‘tkaziladi",
+      "E’tiroz asossiz, ammo monitoring faqat yopiq tarzda o‘tkazilishi shart",
+      "E’tiroz asossiz: NNT qonunchilikda nazarda tutilgan hollarda monitoringni o‘tkazishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11-moddaning ikkinchi qismi: «Jamoatchilik monitoringini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va jamoatchilik nazoratining boshqa subyektlari qonunchilikda nazarda tutilgan hollarda o‘tkazishi mumkin». Davlat organining roziligi yoki fuqarolar yig‘inining qarori shart qilib qo‘yilmagan. Uchinchi qismga ko‘ra monitoring «ommaviy va ochiq o‘tkaziladi», shuning uchun yopiq tarzda o‘tkazish talabi xato.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 11-modda: «Jamoatchilik monitoringini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va jamoatchilik nazoratining boshqa subyektlari qonunchilikda nazarda tutilgan hollarda o‘tkazishi mumkin»"
+  },
+  {
+   "id": 1451,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Jamoatchilik nazorati natijalari bo‘yicha tayyorlanadigan yakuniy hujjat to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) u bayonnoma, xulosa, ma’lumotnoma yoxud qonunchilikda nazarda tutilgan boshqa shaklda tayyorlanishi mumkin",
+      "2) u axborot va tavsiya xususiyatiga ega bo‘ladi",
+      "3) u davlat organi uchun ijrosi majburiy bo‘lgan hujjat hisoblanadi",
+      "4) undagi axborot, tavsiya va takliflar davlat organlari tomonidan majburiy tartibda ko‘rib chiqiladi",
+      "5) davlat organi uni o‘z xohishiga ko‘ra ko‘rib chiqmasligi mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: yakuniy hujjat «bayonnoma, xulosa, ma’lumotnoma shaklida yoxud qonunchilikda nazarda tutilgan boshqa shaklda» tayyorlanishi mumkin; u «axborot va tavsiya xususiyatiga ega bo‘ladi»; undagi axborot, tavsiya va takliflar «davlat organlari tomonidan majburiy tartibda ko‘rib chiqiladi» (1, 2, 4). 3-fikr xato: hujjat tavsiya xususiyatiga ega, ijrosi majburiy emas — majburiy faqat uni ko‘rib chiqish. 5-fikr xato: ko‘rib chiqish ixtiyoriy emas, majburiy.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 17-modda: «Yakuniy hujjat axborot va tavsiya xususiyatiga ega bo‘ladi»; «…majburiy tartibda ko‘rib chiqiladi…»"
+  },
+  {
+   "id": 1525,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Fuqarolar yig‘ini quyidagi rahbarlardan qaysi birining hisobotini emas, balki AXBOROTINI eshitadi?",
+    "payload": {
+     "options": [
+      "Ichki ishlar organlari profilaktika inspektori",
+      "Joylardagi ta’lim muassasasi rahbari",
+      "Qishloq vrachlik punkti rahbari",
+      "Tuman ijro etuvchi hokimiyat organi rahbari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: fuqarolar yig‘ini hokimiyat organlari rahbarlarining, «ichki ishlar organlari profilaktika inspektorlarining, joylardagi ta’lim muassasalari rahbarlarining hisobotlarini», shuningdek «tegishincha oilaviy poliklinikalar va qishloq vrachlik punktlari rahbarlarining axborotini» eshitadi. Demak, qishloq vrachlik punkti rahbari hisobot emas, axborot beradi. Profilaktika inspektori, ta’lim muassasasi rahbari va tuman hokimligi rahbari esa hisobot beradi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 14-modda: «…tegishincha oilaviy poliklinikalar va qishloq vrachlik punktlari rahbarlarining axborotini…»"
+  },
+  {
+   "id": 1541,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Quyidagilardan qaysilariga jamoatchilik nazorati subyektlari HAQLI?",
+    "payload": {
+     "statements": [
+      "1) jamoatchilik nazorati uchun zarur axborotni qonunchilikka muvofiq davlat organlaridan so‘rab olishga",
+      "2) huquqbuzarlik aniqlanganda davlat organi mansabdor shaxsini lavozimidan chetlashtirishga",
+      "3) huquqlar buzilganligi faktlari aniqlanganda materiallarni huquqni muhofaza qiluvchi organlarga yuborishga",
+      "4) davlat organining qonunga xilof qarorini o‘zi bekor qilishga",
+      "5) jamoatchilik nazorati natijalarini e’lon qilishga"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-moddaning birinchi qismi subyektlarga axborotni «davlat organlaridan so‘rab olishga», huquqbuzarlik faktlari aniqlansa «materiallarni huquqni muhofaza qiluvchi organlarga yuborishga» va «jamoatchilik nazorati natijalarini e’lon qilishga» huquq beradi (1, 3, 5). 2 va 4-fikrlar xato: qonunga xilof qarorlar ustidan subyekt faqat yuqori turuvchi organga yoki sudga shikoyat qilishi mumkin; uchinchi qismga ko‘ra u davlat organlari faoliyatiga aralashmasligi shart, shuning uchun mansabdor shaxsni chetlashtirish yoki qarorni bekor qilish uning vakolatiga kirmaydi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 15-modda: «…materiallarni huquqni muhofaza qiluvchi organlarga yuborishga; … sudga shikoyat qilishga; jamoatchilik nazorati natijalarini e’lon qilishga haqlidir»"
+  },
+  {
+   "id": 1575,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Ushbu Qonunning ijrosini, ijrochilarga yetkazilishini hamda mohiyati va ahamiyati aholi o‘rtasida tushuntirilishini ta’minlash kimlar zimmasiga yuklatilgan?",
+    "payload": {
+     "options": [
+      "Bosh prokuratura va uning hududiy organlari",
+      "Oliy sud va boshqa manfaatdor tashkilotlar",
+      "Vazirlar Mahkamasi va boshqa manfaatdor tashkilotlar",
+      "Adliya vazirligi va fuqarolar yig‘inlari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-modda: «O‘zbekiston Respublikasi Vazirlar Mahkamasi va boshqa manfaatdor tashkilotlar ushbu Qonunning ijrosini, ijrochilarga yetkazilishini hamda mohiyati va ahamiyati aholi o‘rtasida tushuntirilishini ta’minlasin». Bosh prokuratura, Oliy sud va Adliya vazirligi bu moddada tilga olinmagan. Vazirlar Mahkamasiga 20-moddada qonunchilikni ushbu Qonunga muvofiqlashtirish vazifasi ham yuklatilgan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3679092 19-modda: «O‘zbekiston Respublikasi Vazirlar Mahkamasi va boshqa manfaatdor tashkilotlar ushbu Qonunning ijrosini … ta’minlasin»"
+  },
+  {
+   "id": 1604,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat organlari va ular mansabdor shaxslarining quyidagi faoliyatlaridan qaysilari 4-moddada jamoatchilik nazoratining OBYEKTI sifatida sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) davlat xizmatlarini ko‘rsatishga doir faoliyat",
+      "2) ijtimoiy sheriklik doirasida amalga oshiriladigan bitimlar, shartnomalar, loyihalar va dasturlarni bajarishga doir faoliyat",
+      "3) davlat organlari xodimlarining shaxsiy hayoti va oilaviy munosabatlari",
+      "4) qabul qilinayotgan normativ-huquqiy hujjatlarda jamoatchilik manfaatlarini, jamoatchilik fikrini hisobga olishga doir faoliyat",
+      "5) tezkor-qidiruv faoliyati"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda obyekt sifatida davlat organlari va mansabdor shaxslarning, jumladan, «davlat xizmatlarini ko‘rsatishga», «ijtimoiy sheriklik doirasida amalga oshiriladigan bitimlar, shartnomalar, loyihalar va dasturlarni bajarishga», normativ-huquqiy hujjatlarda «jamoatchilik manfaatlarini, jamoatchilik fikrini hisobga olishga doir faoliyati»ni sanaydi (1, 2, 4). 3-fikr xato: shaxsiy hayot obyekt emas, 15-modda subyektlarni shaxsiy hayotga aralashmaslikka majbur qiladi. 5-fikr xato: tezkor-qidiruv faoliyati 4-moddada yo‘q, 2-moddaga ko‘ra bu sohada nazorat alohida qonunchilik bilan tartibga solinadi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 4-modda: «…davlat xizmatlarini ko‘rsatishga; ijtimoiy sheriklik doirasida amalga oshiriladigan bitimlar, shartnomalar, loyihalar va dasturlarni bajarishga doir faoliyati jamoatchilik nazoratining obyektidir»"
+  },
+  {
+   "id": 1607,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Ushbu Qonun bilan O‘zbekiston Respublikasi Vazirlar Mahkamasi zimmasiga qaysi topshiriq yuklatilgan?",
+    "payload": {
+     "options": [
+      "Jamoatchilik eshituvlari nizomini tasdiqlash",
+      "Nazorat subyektlari reyestrini yuritish",
+      "Yakuniy hujjatlar reyestrini yuritish",
+      "Hukumat qarorlarini ushbu Qonunga muvofiqlashtirish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "20-modda: Vazirlar Mahkamasi «hukumat qarorlarini ushbu Qonunga muvofiqlashtirsin; davlat boshqaruvi organlari ushbu Qonunga zid bo‘lgan o‘z normativ-huquqiy hujjatlarini qayta ko‘rib chiqishlari va bekor qilishlarini ta’minlasin». Eshituvlar nizomini tasdiqlash, subyektlar yoki yakuniy hujjatlar reyestrini yuritish Qonunda nazarda tutilmagan. Eshituvni tashkil etish tartibi 10-moddada belgilangan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 20-modda: «…hukumat qarorlarini ushbu Qonunga muvofiqlashtirsin…»"
+  },
+  {
+   "id": 1644,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 10, 11, 12 va 13-moddalari) Jamoatchilik nazorati shaklini uning qonundagi ta’rifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Jamoatchilik muhokamasi",
+      "Jamoatchilik eshituvi",
+      "Jamoatchilik monitoringi",
+      "Jamoatchilik ekspertizasi",
+      "Jamoatchilik fikrini o‘rganish"
+     ],
+     "right": [
+      "Davlat organlari faoliyatini jamoatchilik manfaatiga daxldor axborotni yig‘ish, umumlashtirish va tahlil etish orqali kuzatish",
+      "Ijtimoiy ahamiyatga ega masalalarni muhokama qilish uchun tashkil etiladigan yig‘ilish",
+      "Hujjat loyihalarining huquq va qonuniy manfaatlarga muvofiqligini aniqlash uchun ularni o‘rganish va baholash",
+      "Ijtimoiy guruhlarning fikrini baholash maqsadida axborotni yig‘ish, umumlashtirish va tahlil etish",
+      "Ijtimoiy ahamiyatga molik masalalarni va hujjat loyihalarini ommaviy muhokama qilish"
+     ]
+    },
+    "answer": {
+     "map": [
+      4,
+      1,
+      0,
+      2,
+      3
+     ]
+    },
+    "explanation": "Beshta shakl 9–13-moddalarda ketma-ket ta’riflangan: muhokama — «ommaviy muhokama qilish» (9-modda); eshituv — masalalarni muhokama qilish uchun «tashkil etiladigan yig‘ilish» (10-modda); monitoring — faoliyatni «yig‘ish, umumlashtirish va tahlil etish orqali kuzatish» (11-modda); ekspertiza — loyihalarni «o‘rganish hamda baholash» (12-modda); fikrni o‘rganish — fikrni «baholash maqsadida axborotni yig‘ish, umumlashtirish hamda tahlil etish» (13-modda). Monitoring va fikrni o‘rganish bir xil uch amaldan iborat, ammo maqsadi bilan farqlanadi: birinchisida faoliyatni kuzatish, ikkinchisida fikrni baholash.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9, 10, 11, 12, 13-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 10-modda: «…muhokama qilish uchun tashkil etiladigan yig‘ilish jamoatchilik eshituvidir»; 11-modda: «…yig‘ish, umumlashtirish va tahlil etish orqali kuzatish jamoatchilik monitoringidir»"
+  },
+  {
+   "id": 1659,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati subyektlarining qonunda belgilangan MAJBURIYATLARIGA kiradi?",
+    "payload": {
+     "statements": [
+      "1) davlat organlarining, ular mansabdor shaxslarining o‘z vakolatlari doirasida amalga oshiradigan faoliyatiga aralashmaslik",
+      "2) jamoatchilik nazorati natijalarini e’lon qilish",
+      "3) fuqarolarning shaxsiy hayotiga aralashishga yo‘l qo‘ymaslik",
+      "4) tarqatilishi qonun bilan cheklangan axborotning maxfiyligiga rioya etish",
+      "5) yakuniy hujjatni davlat organi bilan oldindan kelishib olish"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-moddaning uchinchi qismiga ko‘ra subyektlar davlat organlarining «o‘z vakolatlari doirasida amalga oshiradigan faoliyatiga aralashmasligi», fuqarolarning «shaxsiy hayotiga aralashishga yo‘l qo‘ymasligi» va tarqatilishi qonun bilan cheklangan axborotning «maxfiyligiga rioya etishi shart» (1, 3, 4). 2-fikr xato: natijalarni e’lon qilish majburiyat emas, birinchi qismdagi huquq. 5-fikr xato: yakuniy hujjatni davlat organi bilan kelishish talab qilinmaydi — u davlat organiga ko‘rib chiqish uchun yuboriladi (17-modda).",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 15-modda: «…faoliyatiga aralashmasligi; … shaxsiy hayotiga aralashishga yo‘l qo‘ymasligi; … uning maxfiyligiga rioya etishi shart»"
+  },
+  {
+   "id": 1713,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati SUBYEKTLARI sifatida qonunda sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi fuqarolari",
+      "2) O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "3) ommaviy axborot vositalari",
+      "4) davlat organlarining hay’atlari",
+      "5) qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-moddaning birinchi qismi: «O‘zbekiston Respublikasi fuqarolari …, fuqarolarning o‘zini o‘zi boshqarish organlari, shuningdek qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari, ommaviy axborot vositalari jamoatchilik nazorati subyektlaridir» (1, 3, 5). 2 va 4-fikrlar xato: Vazirlar Mahkamasi va davlat organlarining hay’atlari davlat organlari tizimiga kiradi, ya’ni 1 va 4-moddalarga ko‘ra ular nazorat obyekti tomonida turadi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 3-modda: «O‘zbekiston Respublikasi fuqarolari …, fuqarolarning o‘zini o‘zi boshqarish organlari, shuningdek … nodavlat notijorat tashkilotlari, ommaviy axborot vositalari jamoatchilik nazorati subyektlaridir»"
+  },
+  {
+   "id": 1715,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Quyidagilardan qaysilari jamoatchilik nazorati sohasida davlat organlarining HUQUQLARIGA kiradi?",
+    "payload": {
+     "statements": [
+      "1) yakuniy hujjatdagi takliflar va tavsiyalarga nisbatan asoslantirilgan e’tirozlarini subyektlarga yuborish",
+      "2) yakuniy hujjatni ko‘rib chiqmasdan subyektga qaytarish",
+      "3) o‘z faoliyati ustidan jamoatchilik nazorati masalalariga doir axborotni rasmiy veb-saytida joylashtirish",
+      "4) jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqish",
+      "5) jamoatchilik nazorati subyektining faoliyatini to‘xtatib turish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-moddaning birinchi qismi davlat organlariga takliflar va tavsiyalarga nisbatan «asoslantirilgan e’tirozlarini … yuborishga», nazorat masalalariga doir axborotni «o‘z rasmiy veb-saytlarida, shuningdek ommaviy axborot vositalarida joylashtirishga» va «jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqishga» huquq beradi (1, 3, 4). 2-fikr xato: yakuniy hujjatni ko‘rib chiqish davlat organining majburiyati (16-moddaning uchinchi qismi, 17-modda). 5-fikr xato: subyekt faoliyatini to‘xtatib turish vakolati qonunda nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 16-modda: «…asoslantirilgan e’tirozlarini jamoatchilik nazorati subyektlariga yuborishga; … jamoatchilik nazoratini o‘tkazish tashabbusi bilan chiqishga haqli»"
+  },
+  {
+   "id": 1812,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Tuman gazetasi tahririyati ko‘p qavatli uylarni ta’mirlash bo‘yicha tuman hokimligi faoliyatiga oid, aholi manfaatlariga daxldor masalani muhokama qilish uchun yig‘ilish o‘tkazmoqchi; unda aholi va hokimlik vakillari ishtirok etadi. Qonunga ko‘ra bu tadbir haqidagi qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Bu jamoatchilik eshituvi, ammo uni faqat nodavlat notijorat tashkiloti o‘tkazishi mumkin",
+      "Bu jamoatchilik ekspertizasi bo‘lib, u yopiq tarzda o‘tkaziladi",
+      "Bu jamoatchilik eshituvi bo‘lib, uni ommaviy axborot vositasi o‘tkazishi mumkin",
+      "Bu jamoatchilik monitoringi bo‘lib, uni faqat fuqarolar yig‘ini o‘tkazadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: davlat organlari faoliyatiga taalluqli va ijtimoiy ahamiyatga ega masalalarni «muhokama qilish uchun tashkil etiladigan yig‘ilish jamoatchilik eshituvidir»; uni «nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin». Gazeta tahririyati — ommaviy axborot vositasi. Eshituv «ommaviy va ochiq o‘tkaziladi», yopiq emas; ekspertiza (12-modda) loyihalarni baholash, monitoring (11-modda) esa faoliyatni kuzatishdir.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 10-modda: «Jamoatchilik eshituvini nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari o‘tkazishi mumkin»"
+  },
+  {
+   "id": 1890,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi yoki fakt partiyada takrorlangan; lex.uz amaldagi matni asosida standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Viloyat teleradiokompaniyasi viloyat hokimi qarorining loyihasi yuzasidan jamoatchilik ekspertizasini tashkil etib, unga tegishli sohada tajribaga ega mutaxassislarni jamoatchilik asosida jalb qildi. Bu harakatlarga huquqiy baho bering.",
+    "payload": {
+     "options": [
+      "Noqonuniy: ekspertizani faqat nodavlat notijorat tashkilotlari va fuqarolar yig‘inlari o‘tkazadi",
+      "Noqonuniy: ekspertiza faqat qabul qilinib, kuchga kirgan hujjatlarga nisbatan o‘tkazilishi mumkin",
+      "Qonuniy, lekin ekspertizaga jalb qilinadigan mutaxassislarni faqat viloyat hokimligi tayinlaydi",
+      "Qonuniy: ekspertizani ommaviy axborot vositalari ham o‘tkazadi, mutaxassislarni jalb etish mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-modda: ekspertiza «normativ-huquqiy hujjatlar va davlat organlarining boshqa qarorlari loyihalari»ni o‘rganish va baholashdan iborat; uni «nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va ommaviy axborot vositalari» qonunchilikda nazarda tutilgan hollarda o‘tkazishi mumkin; tashkilotchi «zarur bilim va tajribaga ega bo‘lgan mutaxassislarni jamoatchilik asosida jalb etishi ham mumkin». Teleradiokompaniya — OAV. Ekspertiza obyekti — kuchga kirgan hujjat emas, loyiha; mutaxassislarni hokimlik emas, tashkilotchining o‘zi jalb etadi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 12-modda: «Jamoatchilik ekspertizasining tashkilotchisi tegishli sohada zarur bilim va tajribaga ega bo‘lgan mutaxassislarni jamoatchilik asosida jalb etishi ham mumkin»"
+  }
+ ]
+}

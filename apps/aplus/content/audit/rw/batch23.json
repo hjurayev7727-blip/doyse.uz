@@ -1,0 +1,1272 @@
+{
+ "batch": 23,
+ "questions": [
+  {
+   "id": 705,
+   "type": "fill_blank",
+   "stem": "Jinoyatlar ___ toifaga bo'linadi: ijtimoiy xavfi katta bo'lmagan, o'rtacha, og'ir va o'ta og'ir.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "4",
+     "5",
+     "6"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 15-modda: jinoyatlar 4 toifaga bo'linadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 713,
+   "type": "single",
+   "stem": "Ozodlikni cheklashning eng uzoq muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 yil",
+     "1 yil",
+     "2 yil",
+     "5 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "47-modda: 3 yil. Axloq tuzatish ishlari esa 2 yilgacha (46-modda).",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 47-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 813,
+   "type": "single",
+   "stem": "Jinoiy javobgarlikka tortishning asosiy yoshi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "16",
+     "13",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-modda: asosiy yosh — 16; ayrim og‘ir jinoyatlar uchun 13 yoshdan.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 907,
+   "type": "single",
+   "stem": "JK bo'yicha 'yashirib ketish' (harakat sahnasini tark etish) qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har doim jinoyat — fuqaro uchun ham, haydovchi uchun ham jinoiy javobgarlik",
+     "Fuqaro uchun ma'muriy javobgarlik; haydovchi uchun og'irlashtiruvchi holat",
+     "Hech qanday javobgarlik yo'q — fuqaro ham, haydovchi ham javob bermaydi",
+     "Faqat ogohlantirish qo'llaniladi, haydovchi uchun ham og'irlashtirmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK va MJK: haydovchi avariyadan qochsa — og'irlashtiruvchi holat; fuqarolar uchun qonuniy majburiyat yo'q.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 949,
+   "type": "single",
+   "stem": "Jazoning maqsadlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Ijtimoiy adolatni tiklash",
+     "Jinoyatchini tuzatish",
+     "Yangi jinoyatlarning oldini olish",
+     "Qasos olish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "43-modda uch maqsadni belgilaydi; qasos jazoning maqsadi emas.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 43-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 954,
+   "type": "single",
+   "stem": "'Haydovchi yaxshi niyat bilan yurgan, ammo odam halok bo'ldi' — bu qanday ayb?",
+   "context": null,
+   "payload": {
+    "options": [
+     "To'g'ridan-to'g'ri qasd",
+     "Bilvosita qasd",
+     "Ehtiyotsizlik",
+     "Ayb yo'q"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK: haydovchi oqibatni kutmagan va istamagan — ehtiyotsizlik (jinoyat yoki qo'pol ehtiyotsizlik).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 971,
+   "type": "single",
+   "stem": "'Ehtiyotsizlik bilan o'ldirish' uchun jazo qasddan o'ldirishnikiga nisbatan qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir xil, chunki oqibat bir xil",
+     "Kamroq, chunki qasd yo'q edi",
+     "Ko'proq, chunki ehtiyotkorlik yo'q",
+     "Jazo yo'q, faqat tovon to'lanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: ehtiyotsizlik bilan o'ldirish — ancha past jazo; qasddan o'ldirish — og'irroq jazo.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 985,
+   "type": "single",
+   "stem": "Ayb qanday shakllarda bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch shaklda: qasd, ehtiyotsizlik, beparvolik",
+     "To‘rt shaklda: qasd, niyat, maqsad, sabab",
+     "Qasddan va ehtiyotsizlik orqali",
+     "Faqat qasd — ehtiyotsizlik ayb emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "19-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 991,
+   "type": "single",
+   "stem": "Kechim sifatida 'moddiy zarar to'lash' qanday rol o'ynaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ta'sir qilmaydi — jazo tayinlashda umuman hisobga olinmaydi",
+     "Yengillashtiruvchi holat sifatida jazoni kamaytirishi mumkin",
+     "Og'irlashtiruvchi holat sifatida jazoni oshirishi mumkin",
+     "Faqat fuqarolik ishida ahamiyatga ega, jinoyat ishida emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: jabrdiyda bilan yarashish va zarar o'rni qoplash — yengillashtiruvchi holat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1091,
+   "type": "single",
+   "stem": "Aybsizlik prezumpsiyasi qaysi hujjatlarda mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat xalqaro paktlarda, milliy qonunlarda emas",
+     "Faqat JPK da, Konstitutsiyada nazarda tutilmagan",
+     "Konstitutsiyada va Jinoyat-protsessual kodeksida",
+     "Faqat Jinoyat kodeksining umumiy qismida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 28-moddasi (aybsizlik prezumpsiyasi) va JPK ning 23-moddasi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1144,
+   "type": "single",
+   "stem": "Voyaga yetmaganlar uchun ozodlikdan mahrum qilishning eng uzoq muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 yil",
+     "7 yil",
+     "5 yil",
+     "10 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "82-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 82-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1171,
+   "type": "single",
+   "stem": "'Zaruriy mudofaa' nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyat sodir etishga oldindan tayyorgarlik ko'rish va uni rejalashtirish, bu holda javobgarlik yengillashadi",
+     "Hujumdan o'zini yoki boshqalarni himoya qilish, agar chegara oshirilmasa — javobgarlik bo'lmaydi",
+     "Jinoyatni ixtiyoriy tan olib, huquqni muhofaza qilish organlariga o'z aybini bo'yniga olib kelish",
+     "Hujumni kutmasdan birinchi bo'lib hujum qilish, chegara oshirilgan taqdirda ham javobgarlik bo'lmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 38-modda: zaruriy mudofaa — hujumdan o'zini yoki boshqalarni himoya qilish; qonuniy chegara doirasida javobgarlik yo'q.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1247,
+   "type": "case",
+   "stem": "Bu to‘g‘rimi?",
+   "context": "15 yoshli shaxs o‘g‘irlik sodir etdi. Tergovchi javobgarlik yoshiga yetmagan deb ish qo‘zg‘atmoqchi emas.",
+   "payload": {
+    "options": [
+     "Yo‘q — o‘g‘irlik uchun javobgarlik 13 yoshdan boshlanadi",
+     "Yo‘q — o‘g‘irlik uchun faqat ota-onasi javobgar bo‘ladi",
+     "Yo‘q — 16 yoshgacha faqat ma’muriy javobgarlik bo‘ladi",
+     "Ha — o‘g‘irlik uchun javobgarlik 16 yoshdan boshlanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "17-moddaning 2-qismi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1279,
+   "type": "single",
+   "stem": "Jinoyat kodeksining maxsus qismi qanday tuzilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyatlar sodir etilish vaqti bo‘yicha boblarga: tinchlik davri, urush davri va favqulodda holat davridagi jinoyatlar",
+     "Tajovuz obyekti bo‘yicha boblarga: shaxsga, tinchlikka, iqtisodiyotga, boshqaruv tartibiga qarshi jinoyatlar va h.k.",
+     "Jazo og‘irligi bo‘yicha boblarga: ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan, og‘ir va o‘ta og‘ir jinoyatlar",
+     "Jinoyat nomlarining alifbo tartibida, har bir modda uchun alohida bo‘limlarga ajratilgan holda tuzilgan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Maxsus qism tajovuz obyektiga qarab tizimlashtirilgan.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1282,
+   "type": "single",
+   "stem": "Pora olganlik uchun jazo qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2–4 yil; yuqori martabali mansabdor shaxs uchun 5–7 yil",
+     "5–10 yil; yuqori martabali mansabdor shaxs uchun 10–15 yil",
+     "Faqat jarima; takroran sodir etilsa 3 yilgacha ozodlikdan mahrum qilish",
+     "Umrbod ozodlikdan mahrum qilish, jarima muqobilisiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "210-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 210-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1283,
+   "type": "fill_blank",
+   "stem": "Jinoiy jazoning ___ ta turi mavjud.",
+   "context": null,
+   "payload": {
+    "options": [
+     "15",
+     "10",
+     "8",
+     "12"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12 tur.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 44-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1352,
+   "type": "matching",
+   "stem": "Jazo turi va uning chegarasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ozodlikdan mahrum qilish",
+     "Ozodlikni cheklash",
+     "Axloq tuzatish ishlari",
+     "Voyaga yetmaganlar uchun ozodlikdan mahrum qilish"
+    ],
+    "right": [
+     "10 yilgacha",
+     "3 yilgacha",
+     "2 yilgacha",
+     "6 oydan 25 yilgacha"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "46, 47, 50 va 82-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1365,
+   "type": "single",
+   "stem": "Jinoyat kodeksining Konstitutsiyaviy asosi qaysi modda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaning 19-moddasi",
+     "Konstitutsiyaning 25-moddasi",
+     "Konstitutsiyaning 44-moddasi",
+     "Konstitutsiyaning 55-moddasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 25-moddasi: faqat qonunda ko'rsatilgan holatlarda va tartibda ozodlikdan mahrum etish mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1395,
+   "type": "single",
+   "stem": "JK bo'yicha pora olish uchun maksimal jazo qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 yildan 5 yilgacha",
+     "5 yildan 8 yilgacha",
+     "10 yildan 15 yilgacha",
+     "Faqat jarima, qamoqsiz"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK 211-modda: pora olish og'ir holatlarda 10-15 yilgacha ozodlikdan mahrum qilish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1416,
+   "type": "single",
+   "stem": "'Bosqinchilik' JK ning qaysi moddasida tartibga solingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "155-modda",
+     "160-modda",
+     "164-modda",
+     "170-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK 164-modda: bosqinchilik — mulkiy maqsad uchun shaxsga hujum qilish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1481,
+   "type": "single",
+   "stem": "JK bo'yicha eng og'ir asosiy jazo turi qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umrbod qamoq (alohida jazo turi)",
+     "O'lim jazosi (otib tashlash)",
+     "Ozodlikdan mahrum qilish (25 yilgacha)",
+     "Jarima (BHM ning 1000 baravarigacha)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK: O'zbekistonda 2008-yildan o'lim jazosi to'liq bekor qilingan; eng og'ir jazo — ozodlikdan mahrum qilish (20-25 yilgacha) yoki umrbod qamoq.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1488,
+   "type": "fill_blank",
+   "stem": "Bosqinchilik JK ning ___ moddasida, talonchilik ___ moddasida ko'rsatilgan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "164 va 166",
+     "160 va 163",
+     "155 va 160",
+     "170 va 172"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "JK: 164-modda bosqinchilik, 166-modda talonchilik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1498,
+   "type": "matching",
+   "stem": "Maxsus holat va ta'sirini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Zaruriy mudofaa",
+     "Majburlash ostida jinoyat",
+     "Mast holda jinoyat",
+     "Voyaga yetmagan jinoyatchi"
+    ],
+    "right": [
+     "Hujumga qarshi o'zini himoya — javobgarlik yo'q",
+     "Kamaytirma jazo va tarbiyaviy choralar",
+     "Jazo yengillashtirish asosi",
+     "Jazo og'irlashtirish holati"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   "explanation": "JK bo'yicha maxsus holatlar jazoga ta'sir qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1521,
+   "type": "single",
+   "stem": "Qaysi jinoyatlar uchun javobgarlik 13 yoshdan boshlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Barcha jinoyatlar uchun, ijtimoiy xavfi katta bo‘lmaganlari ham bundan mustasno emas",
+     "Faqat bezorilik va jamoat tartibini buzish bilan bog‘liq jinoyatlar uchun",
+     "Faqat mulkka qarshi jinoyatlar — firibgarlik va o‘zlashtirish uchun",
+     "Qasddan odam o‘ldirish, og‘ir tan jarohati, o‘g‘irlik kabi og‘ir jinoyatlar uchun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "17-moddaning 2-qismi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 17-modda 2-qism",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1576,
+   "type": "matching",
+   "stem": "Jinoyat toifasi va misolini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ijtimoiy xavfi katta bo'lmagan",
+     "O'rtacha og'irlikdagi",
+     "Og'ir",
+     "O'ta og'ir"
+    ],
+    "right": [
+     "Kichik o'g'irlik, birinchi marta",
+     "Qasddan tan jarohatlash",
+     "Qotillik, terrorchilik",
+     "Firibgarlik, alohida holatsiz"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "explanation": "JK 15-modda: 4 toifa. Har bir toifaga oid jazo miqdori ham belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1592,
+   "type": "single",
+   "stem": "Terrorizm uchun jazo qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat umrbod ozodlikdan mahrum qilish, muqobilsiz",
+     "5–10 yil ozodlikdan mahrum qilish yoki jarima",
+     "3–8 yil ozodlikdan mahrum qilish, umrbodsiz",
+     "10–25 yil yoki umrbod ozodlikdan mahrum qilish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "242-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 242-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1606,
+   "type": "fill_blank",
+   "stem": "Bir nechta o'ta og'ir jinoyat yig'indisida maksimal muddatli jazo — ___ yilgacha.",
+   "context": null,
+   "payload": {
+    "options": [
+     "20",
+     "25",
+     "30",
+     "50"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK 50/60-modda: yig'indi jinoyatlar uchun maksimal — 30 yil.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1633,
+   "type": "single",
+   "stem": "Jinoiy javobgarlikdan ozod qilish asoslari qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat amnistiya akti asosida, boshqa asoslar nazarda tutilmagan",
+     "Tavba qilish, zarni to'lash, muddatning o'tishi, amnistiya, afv",
+     "Faqat sud qaroriga ko'ra, tavba va muddat o'tishi asos emas",
+     "Faqat voyaga yetmaganlar uchun tarbiyaviy choralar qo'llash bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: javobgarlikdan ozod qilish asoslari — faol tavba, zarni to'lash, sudlanganlikning o'tishi, amnistiya, ayblov muddatining o'tishi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1657,
+   "type": "single",
+   "stem": "Jinoyatlar og‘irligi bo‘yicha nechta toifaga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 ta",
+     "2 ta",
+     "3 ta",
+     "5 ta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "15-modda: ijtimoiy xavfi katta bo‘lmagan, o‘rtacha og‘ir, og‘ir va o‘ta og‘ir jinoyatlar.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1660,
+   "type": "single",
+   "stem": "Jinoiy javobgarlik yoshining quyi chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 yosh",
+     "16 yosh",
+     "18 yosh",
+     "21 yosh"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: umumiy jinoiy javobgarlik 16 yoshdan boshlanadi. O'ta og'ir jinoyatlar (qotillik, zo'rlash, talonchilik) uchun — 14 yoshdan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1665,
+   "type": "single",
+   "stem": "'Talonchilik' JK ning qaysi moddasida tartibga solingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "160-modda",
+     "163-modda",
+     "166-modda",
+     "170-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK 166-modda: talonchilik — ochiq holda mulkni o'g'irlash (shaxs ko'z o'ngida).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1776,
+   "type": "single",
+   "stem": "'Jinoyat uyushmasini tashkil etish' qanday jinoyat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Engil jinoyat — ijtimoiy xavfi katta bo'lmagan jinoyat toifasi",
+     "O'ta og'ir jinoyat — tashkiliy jinoyatchilikning og'ir shakli",
+     "Ma'muriy huquqbuzarlik — jarima bilan jazolanadigan qilmish",
+     "Shaxsiy xatti-harakat — jinoiy javobgarlikka sabab bo'lmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: uyushgan jinoyatchilik guruhini tashkil etish — alohida og'ir jinoyat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1777,
+   "type": "fill_blank",
+   "stem": "Jinoiy javobgarlik umumiy tartibda ___ yoshdan boshlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "16",
+     "18",
+     "21"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: umumiy jinoiy javobgarlik yoshi — 16. O'ta og'ir jinoyatlar uchun 14 yoshdan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1794,
+   "type": "single",
+   "stem": "'Ayb' tushunchasi jinoyat huquqida nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Zarur element emas — javobgarlik faqat zararli oqibat yuzaga kelganiga qarab belgilanadi",
+     "Jinoyat uchun javobgarlikning majburiy psixologik asosi — qasd yoki ehtiyotsizlik",
+     "Faqat moddiy zarar yetkazilgani — javobgarlikning majburiy obyektiv asosi",
+     "Faqat jinoyatni oldindan rejalashtirish — javobgarlikning yagona sub'ektiv asosi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: ayb — jinoiy javobgarlikning majburiy sharti; ayb bo'lmasa jinoyat yo'q.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1845,
+   "type": "single",
+   "stem": "Umrbod ozodlikdan mahrum qilish — maksimal muddatli ozodlikdan mahrum qilishdan qanday farq qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farqi yo'q",
+     "Umrbod — vafotgacha, muddatli — 30 yilgacha",
+     "Umrbod — 50 yil, muddatli — 25 yil",
+     "Umrbod — o'limga teng"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: muddatli ozodlikdan mahrum qilish 30 yilgacha (yig'indida), umrbod ozodlikdan mahrum qilish — shaxs hayotining oxirigacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1900,
+   "type": "matching",
+   "stem": "Jinoyat va uning jazo chegarasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qasddan odam o‘ldirish",
+     "Bosqinchilik",
+     "Pora olish",
+     "O‘g‘irlik"
+    ],
+    "right": [
+     "200–500 BHM yoki 3 yilgacha",
+     "5–8 yil, qurol bilan 8–12 yil",
+     "5–10 yil",
+     "10–15 yil, og‘irlashgan holatda 15–25 yil yoki umrbod"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "97, 164, 169 va 210-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2025,
+   "type": "matching",
+   "stem": "4-3: Jinoiy javobgarlikdan ozod qilish asoslari",
+   "context": null,
+   "payload": {
+    "left": [
+     "Zaruriy mudofaa",
+     "Ijtimoiy xavfsizlik holati",
+     "Aybsizlik",
+     "Ijtimoiy xavfli bo'lmagan holat"
+    ],
+    "right": [
+     "Zarurat tufayli boshqa zarar yetkazish",
+     "Huquqiy chegara doirasida hujumdan himoya",
+     "Deyarli zararsiz harakat",
+     "Psixologik ayb bo'lmasa javobgarlik yo'q"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "JK: javobgarlikni istisno etuvchi holatlar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2027,
+   "type": "single",
+   "stem": "Jinoyat ustida qolgan (in flagrante) shaxsni qo'lga olish va politsiyaga topshirish fuqaro uchun qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyat — o'zboshimchalik bilan ushlab turish hisoblanadi",
+     "Majburiyat — bajarmaslik jinoiy javobgarlikka sabab bo'ladi",
+     "Qonuniy maqtovli harakat, lekin majburiy emas",
+     "Faqat politsiya qila oladi, fuqaro aralashishi taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK va Jinoyat protsessual kodeksi: guvoh holatida jinoyatni kuzatgan fuqaro xatti-harakatni to'xtatib, organlarni xabardor qilishi mumkin, lekin bu majburiy emas.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2036,
+   "type": "single",
+   "stem": "Jinoyatga sherikchilikning to‘rt turiga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Ijrochi",
+     "Tashkilotchi",
+     "Qo‘zg‘atuvchi",
+     "Yordamchi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "36-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 36-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2069,
+   "type": "single",
+   "stem": "Qasddan odam o‘ldirish uchun asosiy jazo qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3–7 yil; og‘irlashtiruvchi holatda 10–15 yil ozodlikdan mahrum qilish",
+     "Faqat umrbod ozodlikdan mahrum qilish, holatlardan qat’i nazar",
+     "5–10 yil; og‘irlashtiruvchi holatda 10–20 yil yoki umrbod",
+     "10–15 yil; og‘irlashtiruvchi holatda 15–25 yil yoki umrbod"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "97-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 97-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2125,
+   "type": "single",
+   "stem": "O'lim jazosi O'zbekistonda qachon bekor qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2003-yil 1-yanvar",
+     "2005-yil 1-avgust",
+     "2008-yil 1-yanvar",
+     "2010-yil 1-yanvar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'lim jazosi O'zbekistonda 2008-yil 1-yanvardan to'liq bekor qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2205,
+   "type": "single",
+   "stem": "JK 17-moddasi nimani tartibga soladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazolar tizimi va ularni tayinlash tartibini",
+     "Zaruriy mudofaa (o'zini o'zi himoya qilish) ni",
+     "Jinoyatda ishtirokchilik (sheriklik) turlarini",
+     "Voyaga yetmaganlarning jinoiy javobgarligini"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 17-modda: zaruriy mudofaa — jinoyatga qarshi o'zini yoki boshqani himoya qilish, agar chegaradan chiqilmasa javobgarlikdan ozod.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2261,
+   "type": "single",
+   "stem": "Voyaga yetmaganlarga nisbatan jarima qanday chegarada belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "100–500 BHM",
+     "500–1 000 BHM",
+     "50–200 BHM",
+     "10–50 BHM"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "82-modda: jarima 50–200 BHM, jamoat ishlari 240 soatgacha, ozodlikdan mahrum qilish 10 yilgacha.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 82-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2296,
+   "type": "single",
+   "stem": "JK 50-moddasiga ko'ra bir nechta jinoyat yig'indisida o'ta og'ir jinoyatlar uchun maksimal jazosi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 yil",
+     "25 yil",
+     "30 yil",
+     "Umrbod"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK 50-modda va 60-modda asosida: bir nechta o'ta og'ir jinoyat yig'indisida hukm — 30 yilgacha muddatli ozodlikdan mahrum qilish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2353,
+   "type": "single",
+   "stem": "Ozodlikdan mahrum qilishning eng uzoq muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 yil",
+     "20 yil",
+     "30 yil",
+     "25 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "50-modda: bir jinoyat uchun 25 yil; jinoyatlar yig‘indisida 30 yilgacha. Eng kam muddat — 6 oy.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 50-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2362,
+   "type": "single",
+   "stem": "JK bo'yicha 'qasd' va 'ehtiyotsizlik' farqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasida ham shaxs oqibatni istagan hisoblanadi",
+     "Qasdda shaxs oqibatni istagan; ehtiyotsizlikda oqibat kutilmagan",
+     "Ehtiyotsizlik og'irroq, chunki shaxs oqibatni oldindan ko'rgan",
+     "Faqat og'ir jinoyatlarda farq bor, qolganlarida teng baholanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: to'g'ridan-to'g'ri qasd — oqibatni bilgan va istagan; bilvosita qasd — bilgan, lekin istamagan; ehtiyotsizlik — bilmagan yoki hisoblamagan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2424,
+   "type": "single",
+   "stem": "JK bo'yicha 'tahdid qilish' jinoyat hisoblanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q — tahdid faqat ma'muriy huquqbuzarlikdir",
+     "Ha, agar hayot va salomatlikka xavf solsa",
+     "Faqat ogohlantirish — jinoiy javobgarlik yo'q",
+     "Faqat og'ir jinoyat sodir etilgandan keyin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: tahdid — hayot va salomatlikka xavf soluvchi, asoslangan qo'rquv uyg'otuvchi harakat jinoyat tarkibini tashkil etishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2444,
+   "type": "single",
+   "stem": "Jinoyat kodeksida 'recidivist' (qayta sodir etuvchi) kimga aytiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Birinchi marta jinoyat sodir etgan shaxs",
+     "Sudlangan va qayta jinoyat sodir etgan shaxs",
+     "Jinoyatga sherik bo'lgan shaxs",
+     "Mast holda jinoyat sodir etgan shaxs"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: recidiv — shaxsda sudlanganlik mavjud bo'lgan holda qaytadan jinoyat sodir etishi. Bu jazo og'irlashtiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2461,
+   "type": "single",
+   "stem": "Voyaga yetmaganlar (14-18 yosh) jinoiy javobgarlikda katta yoshlilardan qanday farq qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — jazo katta yoshlilar bilan bir xil tayinlanadi",
+     "Jazo miqdori kamaytirilib, tarbiyaviy choralar qo'llaniladi",
+     "Og'ir jinoyat uchun umrbod ozodlikdan mahrum qilish beriladi",
+     "Ota-onalar jinoiy javob beradi, voyaga yetmaganning o'zi emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: voyaga yetmagan jinoyatchilar uchun jazo miqdori kamaytirilib belgilanadi va tarbiyaviy ta'sir choralari imtiyozi keng.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2514,
+   "type": "fill_blank",
+   "stem": "Jinoiy javobgarlikning asosiy yoshi ___ yosh.",
+   "context": null,
+   "payload": {
+    "options": [
+     "13",
+     "16",
+     "14",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "16 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  }
+ ]
+}

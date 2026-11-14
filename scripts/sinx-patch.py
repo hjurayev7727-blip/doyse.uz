@@ -76,4 +76,53 @@ j['name'] = '@doyse/server'; j['private'] = True
 j['scripts'].update({'test': 'GATE_UNIT=1 sh test/gate.sh', 'test:gate': 'sh test/gate.sh'})
 j.setdefault('dependencies', {}).update({'@anthropic-ai/sdk': '0.133.0', '@doyse/api': '*'})
 p.write_text(json.dumps(j, indent=2, ensure_ascii=False) + '\n')
+# ---------- 4) monorepo qo'shimchalari (14.11) — eski repoda yo'q; sinx va monorepo ikkalasida bir xil holat ----------
+# admin.doyse.uz va mini.doyse.uz (CORS + Worker route), xato → egasiga Telegram (src/xato.mjs). docs/ADMIN-DOMEN.md
+def rep1(p, old, new):   # eski repoga keyin qo'shilgan bo'lsa — qayta qo'yilmaydi
+    if new not in p.read_text(): rep(p, old, new)
+for f in ['src/xato.mjs', 'test/xato.unit.mjs']:
+    if not (A / f).exists(): shutil.copy(ROOT / 'apps/api' / f, A / f)
+I = A / 'src/index.mjs'
+rep1(I, "import { PUBLIC_GOOGLE } from './google.mjs';\n", "import { PUBLIC_GOOGLE } from './google.mjs';\nimport { xatoTg } from './xato.mjs';   // 14.11: ushlanmagan xato → egasiga Telegram\n")
+rep1(I, "const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev'];",
+     "const ORIGINS = ['https://doyse.uz', 'https://www.doyse.uz', 'https://dosye.pages.dev', 'https://admin.doyse.uz', 'https://mini.doyse.uz'];   // 14.11: admin (Access qulfi ostida), Mini App")
+rep1(I, "ctx.waitUntil(logErr(S, 'pay', e)); return", "ctx.waitUntil(logErr(S, 'pay', e)); ctx.waitUntil(xatoTg(env, 'fetch', u.pathname, e)); return")
+rep1(I, "ctx.waitUntil(logErr(S, String(b.a || '?'), e)); return reply(req, { err: 'srv' }); }",
+     "ctx.waitUntil(logErr(S, String(b.a || '?'), e)); ctx.waitUntil(xatoTg(env, 'fetch', String(b.a || '?'), e)); return reply(req, { err: 'srv' }); }")
+rep1(I, "ctx.waitUntil(job().catch(e => logErr(S, 'cron', e)));", "ctx.waitUntil(job().catch(e => Promise.all([logErr(S, 'cron', e), xatoTg(env, 'cron', event.cron, e)])));")
+WRAP = """
+
+// 14.11: hech qayerda ushlanmagan xato — javob 500, egasiga Telegram (src/xato.mjs; 1 soatda 1 marta, MUTE/BOT_TOKENsiz jim)
+export default {
+  async fetch(req, env, ctx) {
+    try { return await app.fetch(req, env, ctx); }
+    catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'fetch', new URL(req.url).pathname, e)); return new Response(JSON.stringify({ err: 'srv' }), { status: 500, headers: { 'Content-Type': 'application/json; charset=utf-8' } }); }
+  },
+  async scheduled(event, env, ctx) {
+    try { return await app.scheduled(event, env, ctx); }
+    catch (e) { console.error(e?.stack || e); ctx.waitUntil(xatoTg(env, 'cron', event.cron, e)); }
+  }
+};
+"""
+if 'const app = {' not in I.read_text():
+    rep(I, "export default {\n  async fetch(req, env, ctx) {", "const app = {\n  async fetch(req, env, ctx) {")
+    I.write_text(I.read_text().rstrip('\n') + WRAP)
+ROUTES = """compatibility_flags = ["nodejs_als"]
+# 14.11 (monorepo): API route'lari shu yerda. Deploy paneldagi (Domains & Routes) ro'yxatni SHU bilan almashtiradi —
+# panelda bu yerda yo'q route bo'lsa, avval shu yerga qo'shing (docs/ADMIN-DOMEN.md). workers.dev holati o'zgarmasin: true.
+workers_dev = true
+routes = [
+  { pattern = "doyse.uz/api*", zone_name = "doyse.uz" },
+  { pattern = "www.doyse.uz/api*", zone_name = "doyse.uz" },
+  { pattern = "admin.doyse.uz/api*", zone_name = "doyse.uz" },
+  { pattern = "mini.doyse.uz/api*", zone_name = "doyse.uz" },
+]
+"""
+rep1(A / 'wrangler.toml', 'compatibility_flags = ["nodejs_als"]\n', ROUTES)
+rep1(A / 'test/gate.sh', "zanjir.unit.mjs; do", "zanjir.unit.mjs xato.unit.mjs; do")
+R = W / 'site/_redirects'
+if '/admin ' not in R.read_text(): R.write_text(R.read_text().rstrip('\n') + "\n# 14.11: admin bo'limiga qisqa havola (admin.doyse.uz/ da admin.js o'zi #/admin ga o'tkazadi — _redirects domenni ajrata olmaydi)\n/admin /#/admin 302\n")
+rep1(W / 'dizayn/platforma-v6/admin.js', "var AK=null,AKL=false,ATAB='navbat',AD={};",
+     "if(/^admin\\./.test(location.hostname)&&!location.hash)history.replaceState(null,'','#/admin');   // 14.11: admin.doyse.uz — darhol admin bo'limi\nvar AK=null,AKL=false,ATAB='navbat',AD={};")
+
 print("sinx-patch: ajratildi (api, web), tokenlar packages/ui ga, yo'llar ulandi")

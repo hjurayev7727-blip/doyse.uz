@@ -1,0 +1,1365 @@
+{
+ "batch": 41,
+ "items": [
+  {
+   "id": 1259,
+   "action": "rewrite",
+   "reason": "Vena konvensiyasi haqidagi nazariy savol, qonun moddasiga bog‘lanmagan. 21-modda (ratifikatsiya yorliqlarini almashish) normasiga qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Ratifikatsiya yorliqlarini almashish yoki ularni saqlash uchun depozitariyga topshirish O‘zbekiston Respublikasi ___ tomonidan yoxud uning topshirig‘iga binoan chet davlatdagi diplomatik vakolatxona, konsullik muassasasi yoki xalqaro tashkilot huzuridagi vakolatxona tomonidan amalga oshiriladi.",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligi",
+      "Prezidenti Administratsiyasi",
+      "Vazirlar Mahkamasi",
+      "Oliy Majlisi Senati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-modda: ratifikatsiya yorliqlarini almashish yoki depozitariyga topshirish «Tashqi ishlar vazirligi tomonidan yoxud uning topshirig‘iga binoan … diplomatik vakolatxonasi, konsullik muassasasi … tomonidan amalga oshiriladi». Prezident Administratsiyasi bu moddada umuman tilga olinmagan — Prezident yorliqni imzolaydi (20-modda), almashish esa Tashqi ishlar vazirligi orqali bo‘ladi. Vazirlar Mahkamasi hukumat nomidan tuziladigan shartnomalar bo‘yicha qarorlar qabul qiladi (14-modda). Oliy Majlis palatalari ratifikatsiya to‘g‘risida qonun qabul qiladi (18-modda), lekin yorliqlarni almashish ularning vazifasi emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 21-modda: «Ratifikatsiya yorliqlarini almashish yoki … depozitariyga topshirish O‘zbekiston Respublikasi Tashqi ishlar vazirligi tomonidan yoxud uning topshirig‘iga binoan … amalga oshiriladi»"
+  },
+  {
+   "id": 1293,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, saqlash bo‘yicha fakt 2775 bilan yaqin. 31-moddadagi asl nusxani topshirish muddati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) O‘zbekiston Respublikasi Hukumati nomidan tuzilgan hukumatlararo bitim 2026-yil 3-martda imzolandi. Bitimning asl nusxasi saqlash uchun O‘zbekiston Respublikasi Tashqi ishlar vazirligiga eng kechi bilan qaysi sanagacha topshirilishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 17-martgacha",
+      "2026-yil 3-aprelgacha",
+      "2026-yil 10-martgacha",
+      "2026-yil 13-martgacha"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "31-modda: O‘zbekiston Respublikasi nomidan va Hukumati nomidan tuzilayotgan shartnomalarning asl nusxalari «ular imzolangan … kundan e’tiboran ikki haftalik muddat ichida … Tashqi ishlar vazirligiga saqlash uchun topshiriladi». 3-martdan ikki hafta — 17-mart. 3-aprel bir oylik, 10-mart bir haftalik, 13-mart o‘n kunlik muddatga to‘g‘ri keladi — bunday muddatlar 31-moddada yo‘q. Idoralararo shartnomalarning asl nusxasi esa ularni tuzgan davlat organida saqlanadi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 31-modda: «…asl nusxalari … ular imzolangan … kundan e’tiboran ikki haftalik muddat ichida O‘zbekiston Respublikasi Tashqi ishlar vazirligiga saqlash uchun topshiriladi»"
+  },
+  {
+   "id": 1316,
+   "action": "rewrite",
+   "reason": "Fikrlar to‘liq emas (6 tur o‘rniga 4), barcha fikr to‘g‘ri bo‘lib qolgan; ratifikatsiya qilinmaydigan shartnomalar bilan farqlovchi fikrlar qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Quyidagi xalqaro shartnomalardan qaysilari ratifikatsiya qilinishi SHART?",
+    "payload": {
+     "statements": [
+      "1) davlatlararo munosabatlarning asoslari haqidagi va o‘zaro huquqiy yordam to‘g‘risidagi shartnomalar",
+      "2) davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi shartnomalar",
+      "3) O‘zbekiston Respublikasining boshqa davlatlar bilan hududiy chegaralanishi to‘g‘risidagi shartnomalar",
+      "4) xalqaro kafolat shartnomalari",
+      "5) bajarilishi amaldagi qonunlar o‘zgartirilishini yoki yangi qonunlar qabul qilinishini talab etadigan shartnomalar"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-modda ratifikatsiya qilinadigan shartnomalar qatorida «davlatlararo munosabatlarning asoslari haqidagi va o‘zaro huquqiy yordam to‘g‘risidagi», «hududiy chegaralanishi to‘g‘risidagi» hamda bajarilishi qonunlarni o‘zgartirishni yoki yangi qonun qabul qilishni talab etadigan shartnomalarni sanaydi (1, 3, 5 to‘g‘ri). Shu moddaga ko‘ra «davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi xalqaro shartnomalar, shuningdek xalqaro kafolat shartnomalari ratifikatsiya qilinmaydi» — shuning uchun 2 va 4 xato.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 18-modda: «Davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi xalqaro shartnomalar, shuningdek xalqaro kafolat shartnomalari ratifikatsiya qilinmaydi…»"
+  },
+  {
+   "id": 1367,
+   "action": "rewrite",
+   "reason": "Shartnoma tuzilishi (muqaddima va h.k.) qonunda yo‘q — nazariy, manbasiz. 3-modda (xalqaro shartnomalarning huquqiy tizimdagi o‘rni) normasiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) O‘zbekiston Respublikasining xalqaro shartnomalari nima bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining tarkibiy qismi hisoblanadi?",
+    "payload": {
+     "options": [
+      "xalqaro huquqning umum e’tirof etilgan prinsiplari va normalari",
+      "BMT Bosh Assambleyasining tavsiyaviy xarakterdagi rezolyutsiyalari",
+      "xalqaro sudlarning boshqa davlatlarga oid qarorlari",
+      "xalqaro shartnoma bo‘lmagan anglashuv memorandumlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: xalqaro shartnomalar «xalqaro huquqning umum e’tirof etilgan prinsiplari va normalari bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining tarkibiy qismidir» (Konstitutsiyaning 15-moddasida ham shunday). BMT Bosh Assambleyasi rezolyutsiyalari va boshqa davlatlarga oid xalqaro sud qarorlari bu moddada tilga olinmagan. Anglashuv memorandumlari xalqaro shartnoma bo‘lmagan hujjatlar bo‘lib, 51-moddaga ko‘ra yuridik majburiyat yuklovchi qoidalarni o‘z ichiga olmasligi kerak.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 3-modda: «…xalqaro huquqning umum e’tirof etilgan prinsiplari va normalari bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining tarkibiy qismidir»"
+  },
+  {
+   "id": 1388,
+   "action": "rewrite",
+   "reason": "«Tartibga solish shartnomasi» atamasi qonunda yo‘q, savol nazariy va bahsli. 51-modda (xalqaro shartnoma bo‘lmagan xalqaro hujjatlar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 51-moddasi) O‘zbekiston Respublikasining xalqaro shartnoma bo‘lmagan xalqaro hujjatlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ular yuridik majburiyat yuklovchi qoidalarni o‘z ichiga olmasligi kerak",
+      "2) ular, qoida tariqasida, deklaratsiya, kommyunike, anglashuv memorandumi, hamkorlik rejasi shaklida qabul qilinadi",
+      "3) ularda O‘zbekiston Respublikasining xalqaro shartnomalaridan kelib chiqadigan majburiyatlarga havola qilish taqiqlanadi",
+      "4) Qonunning xalqaro shartnomalar tuzish tashabbusi bilan chiqish va ularni imzolashga oid qoidalari ularga nisbatan ham qo‘llaniladi",
+      "5) ular kuchga kirishi uchun Oliy Majlis palatalari tomonidan ratifikatsiya qilinishi lozim"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "51-modda: bunday hujjatlar «yuridik majburiyat yuklovchi qoidalarni o‘z ichiga olmasligi» kerak; ular «qoida tariqasida, deklaratsiyalar, bayonotlar, kommyunike, anglashuv memorandumlari … hamkorlik rejalari va dasturlari shaklida qabul qilinadi»; Qonunning tashabbus va imzolashga oid qismi ularga nisbatan ham qo‘llaniladi (1, 2, 4 to‘g‘ri). 3 xato: modda aksincha, xalqaro shartnomalardan kelib chiqadigan majburiyatlarga «havola qilishga yo‘l qo‘yiladi» deydi. 5 xato: ratifikatsiya faqat xalqaro shartnomalarga nisbatan qo‘llaniladi (18-modda), majburiyat yuklamaydigan hujjatlar ratifikatsiya qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 51-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 51-modda: «…xalqaro hujjatlari yuridik majburiyat yuklovchi qoidalarni o‘z ichiga olmasligi … kerak. Bunda … majburiyatlarga havola qilishga yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 1625,
+   "action": "rewrite",
+   "reason": "Modda raqamini so‘raydigan oddiy savol, manba qavsi yo‘q. Konstitutsiya 17-moddasidagi tashqi siyosat prinsiplari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 17-moddasi) Quyidagilardan qaysilari O‘zbekiston tashqi siyosati asoslanadigan prinsiplar sifatida Konstitutsiyaning 17-moddasida bevosita sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) nizolarni tinch yo‘l bilan hal etish",
+      "2) harbiy-siyosiy bloklarga qo‘shilmaslik",
+      "3) davlatlarning hududiy yaxlitligi",
+      "4) davlatlarning suveren tengligi",
+      "5) xalqaro savdoda eng ko‘p qulaylik rejimini berish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Konstitutsiyaning 17-moddasi: tashqi siyosat «davlatlarning suveren tengligi, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, davlatlarning hududiy yaxlitligi, nizolarni tinch yo‘l bilan hal etish, boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga … asoslanadi» (1, 3, 4 to‘g‘ri). Harbiy-siyosiy bloklarga qo‘shilmaslik va savdoda eng ko‘p qulaylik rejimi 17-moddada sanab o‘tilmagan (2 va 5 xato).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6445145 17-modda: «O‘zbekistonning tashqi siyosati davlatlarning suveren tengligi, kuch ishlatmaslik … davlatlarning hududiy yaxlitligi, nizolarni tinch yo‘l bilan hal etish … prinsiplariga … asoslanadi»"
+  },
+  {
+   "id": 1632,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q («6-modda» faqat izohda), «markaziy mas’ul organ» atamasi qonunda yo‘q. 6-modda matniga mos aniq savolga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Chet davlatlar va xalqaro tashkilotlar bilan O‘zbekiston Respublikasining xalqaro shartnomalarini tuzish, ularning amal qilishini to‘xtatib turish va ularni tugatish masalalari bo‘yicha o‘zaro munosabatlar qaysi organ orqali amalga oshiriladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: bunday o‘zaro munosabatlar «O‘zbekiston Respublikasi Tashqi ishlar vazirligi orqali amalga oshiriladi». Adliya vazirligi loyihalarning qonunchilikka muvofiqligini tekshiradi (10-modda), Vazirlar Mahkamasi hukumat nomidan shartnomalar bo‘yicha qaror qabul qiladi (14-modda), Oliy Majlis palatalari ratifikatsiya qiladi (18-modda) — lekin chet davlatlar bilan aloqa kanali emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4193761 6-modda: «…o‘zaro munosabatlar O‘zbekiston Respublikasi Tashqi ishlar vazirligi orqali amalga oshiriladi»"
+  },
+  {
+   "id": 1634,
+   "action": "rewrite",
+   "reason": "Vena konvensiyasi haqidagi nazariy savol, qonun moddasiga bog‘lanmagan. 26-modda (qo‘shimcha shartlar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) O‘zbekiston Respublikasining xalqaro shartnomalariga doir qo‘shimcha shartlar to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qo‘shimcha shartlarni faqat Oliy Majlis palatalari ratifikatsiya chog‘ida qo‘yishi mumkin",
+      "2) qo‘shimcha shartlar shartnomani imzolash, ratifikatsiya qilish, tasdiqlash, qabul qilish yoki unga qo‘shilish chog‘ida qo‘yilishi mumkin",
+      "3) qo‘shimcha shart qanday tartibda qo‘yilgan bo‘lsa, xuddi shunday tartibda istalgan vaqtda olib tashlanishi mumkin",
+      "4) boshqa ahdlashuvchi tomon qo‘ygan qo‘shimcha shartga e’tiroz faqat Adliya vazirligining xulosasi asosida bildiriladi",
+      "5) boshqa ahdlashuvchi tomon qo‘ygan qo‘shimcha shartni qabul qilish yoki unga e’tiroz bildirishni O‘zbekistonning shartnoma o‘zi uchun majburiyligiga roziligi to‘g‘risida qaror qabul qiladigan organ amalga oshiradi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "26-modda: qo‘shimcha shartlar shartnomalarni «imzolash, ratifikatsiya qilish, tasdiqlash, qabul qilish yoki ularga qo‘shilish chog‘ida» qo‘yilishi mumkin; ular «qanday tartibda qo‘yilgan bo‘lsa, xuddi shunday tartibda istalgan vaqtda olib tashlanishi mumkin»; boshqa tomon qo‘ygan shartni qabul qilish yoki unga e’tiroz bildirishni rozilik to‘g‘risida «qaror qabul qiladigan organ (mansabdor shaxs)» amalga oshiradi (2, 3, 5 to‘g‘ri). 1 xato: shart faqat ratifikatsiya bilan cheklanmaydi va faqat Oliy Majlisga tegishli emas. 4 xato: e’tiroz bildirish Adliya vazirligi xulosasiga bog‘lanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 26-modda: «…qo‘shimcha shartlar qanday tartibda qo‘yilgan bo‘lsa, xuddi shunday tartibda istalgan vaqtda olib tashlanishi mumkin»"
+  },
+  {
+   "id": 1670,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh faqat «5-modda». Til tanlash qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) O‘zbekiston Respublikasi va Yaponiya o‘rtasida tuzilayotgan ikki tomonlama bitim bo‘yicha tomonlar o‘zaro ahdlashib, bitim matnini faqat ingliz tilida tuzishni ma’qul topdi. Bu holat qonunga ko‘ra qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Mumkin — o‘zga til tanlanishi mumkin, uning autentikligi va rasmiyligi matnda belgilanadi",
+      "Mumkin emas — bitim albatta davlat tilida va ahdlashuvchi tomon tilida tuzilishi shart",
+      "Mumkin emas — o‘zga til faqat ko‘p tomonlama shartnomalar uchun tanlanishi mumkin",
+      "Mumkin — biroq bunday bitim Oliy Majlis tomonidan albatta ratifikatsiya qilinishi lozim"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: davlat tili va boshqa ahdlashuvchi tomonning tili shartnoma tili hisoblanadi, biroq «boshqa ahdlashuvchi tomon bilan kelishuvga ko‘ra o‘zga til … shartnomasining tili deb tanlanishi mumkin»; matn qaysi tilda tuzilgan bo‘lsa, «matnda uning autentikligi va rasmiyligi belgilanadi». Shuning uchun ikki tomonlama bitimda ham o‘zga til tanlanishi mumkin, «albatta davlat tilida» degan variant noto‘g‘ri. Til tanlash ratifikatsiya majburiyatini keltirib chiqarmaydi — ratifikatsiya holatlari 18-moddada alohida sanalgan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 5-modda: «Boshqa ahdlashuvchi tomon bilan kelishuvga ko‘ra o‘zga til … xalqaro shartnomasining tili deb tanlanishi mumkin…»"
+  },
+  {
+   "id": 1682,
+   "action": "rewrite",
+   "reason": "Ikki va ko‘p tomonlama shartnoma farqi — nazariy, manbasiz, 1897 bilan takror. 32-modda (depozitariy vazifalari) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi o‘z vakolati doirasida bir necha xorijiy vazirliklar bilan ko‘p tomonlama idoralararo shartnoma tuzdi. Shartnoma shartlariga ko‘ra depozitariy vazifalari O‘zbekiston Respublikasi zimmasiga yuklatildi. Bu vazifalarni qaysi organ bajaradi?",
+    "payload": {
+     "options": [
+      "Shartnomani tuzgan vazirlikning o‘zi",
+      "Faqat Tashqi ishlar vazirligi",
+      "Adliya vazirligi (huquqiy ekspertiza organi)",
+      "Vazirlar Mahkamasi belgilagan organ"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "32-modda: ko‘p tomonlama shartnomalar depozitariysi vazifalarini odatda Tashqi ishlar vazirligi bajaradi, ammo «ko‘p tomonlama idoralararo shartnomalari depozitariysining vazifalari … ushbu shartnomalar qaysi davlat organlarining nomidan tuzilgan bo‘lsa, o‘sha davlat organlari tomonidan amalga oshiriladi». Shartnoma Sog‘liqni saqlash vazirligi nomidan tuzilgani uchun depozitariy vazifasini shu vazirlik bajaradi. Tashqi ishlar vazirligi faqat davlatlararo va hukumatlararo ko‘p tomonlama shartnomalar bo‘yicha depozitariy bo‘ladi. Adliya vazirligi va Vazirlar Mahkamasi bu moddada tilga olinmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 32-modda: «…ko‘p tomonlama idoralararo shartnomalari depozitariysining vazifalari … qaysi davlat organlarining nomidan tuzilgan bo‘lsa, o‘sha davlat organlari tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 1684,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, oddiy ta’rif savoli. 23-modda bo‘yicha qo‘shilish to‘g‘risida qaror qabul qiluvchi organni aniqlash kazusiga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Ratifikatsiya qilinmaydigan ko‘p tomonlama konvensiyaga O‘zbekiston Respublikasi Hukumati nomidan qo‘shilish rejalashtirilmoqda. Qo‘shilish to‘g‘risidagi qarorni qaysi organ qabul qiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Oliy Majlisi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "23-modda: qo‘shilish to‘g‘risidagi qaror «qaysi shartnomalar ratifikatsiya qilinmasa va ularga qo‘shilish O‘zbekiston Respublikasi nomidan yoki O‘zbekiston Respublikasi Hukumati nomidan amalga oshirilsa, o‘sha shartnomalarga nisbatan — O‘zbekiston Respublikasi Prezidenti tomonidan» qabul qilinadi. Oliy Majlis faqat ratifikatsiya qilinadigan shartnomalarga qo‘shilish to‘g‘risida qaror qabul qiladi. Vazirlar Mahkamasi (Prezident bilan muqobil ravishda) faqat idoralararo shartnomalarga qo‘shilish bo‘yicha qaror qabul qiladi. Tashqi ishlar vazirligi bunday qaror qabul qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 23-modda: «…ularga qo‘shilish O‘zbekiston Respublikasi nomidan yoki O‘zbekiston Respublikasi Hukumati nomidan amalga oshirilsa, o‘sha shartnomalarga nisbatan — O‘zbekiston Respublikasi Prezidenti tomonidan…»"
+  },
+  {
+   "id": 1691,
+   "action": "rewrite",
+   "reason": "Moslashtirish qonunga zid: Prezident ham imzolaydi, «muzokaralar va arxiv» TIVga noaniq yuklangan; manba yo‘q. Loyihani tayyorlash bosqichidagi vazifalar (9–12-moddalar) bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 10, 11, 12-moddalari) Xalqaro shartnoma loyihasini tayyorlash bosqichidagi subyektlarni ularning vazifasi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "Tegishli davlat organining rahbari",
+      "Ekspert sifatida jalb qilingan mustaqil tashkilotlar"
+     ],
+     "right": [
+      "Loyihaga doir tushuntirish xatini imzolaydi",
+      "Tavsiya xususiyatiga ega bo‘lgan xulosa beradi",
+      "Loyihani qonunchilikka muvofiqligi bo‘yicha huquqiy ekspertizadan o‘tkazadi",
+      "Loyihani majburiy huquqiy ekspertizadan o‘tkazib, xalqaro huquq prinsiplariga muvofiqligini tekshiradi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "10-modda: Adliya vazirligi loyihani «qonunchiligiga muvofiqligi borasida huquqiy ekspertizadan o‘tkazadi». 11-modda: loyiha Tashqi ishlar vazirligida «majburiy huquqiy ekspertizadan o‘tkazilishi lozim», bunda xalqaro huquqning umum e’tirof etilgan prinsiplari va normalariga muvofiqligi tekshiriladi. 9-modda: tushuntirish xati davlat organi «rahbari tomonidan (uning yo‘qligida — birinchi o‘rinbosari tomonidan) imzolanadi». 12-modda: boshqa turdagi ekspertizaga jalb qilingan ekspertlarning «xulosalari tavsiya xususiyatiga ega bo‘ladi». Adliya va TIV ekspertizalarini chalkashtirmang: biri ichki qonunchilikka, ikkinchisi xalqaro huquqqa muvofiqlikni tekshiradi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9, 10, 11, 12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 9-modda: «…rahbari tomonidan … imzolanadi»; 10-modda: «Adliya vazirligi … qonunchiligiga muvofiqligi borasida huquqiy ekspertizadan o‘tkazadi»; 11-modda: «…Tashqi ishlar vazirligida majburiy huquqiy ekspertizadan o‘tkazilishi lozim»; 12-modda: «Ekspertlarning xulosalari tavsiya xususiyatiga ega bo‘ladi»"
+  },
+  {
+   "id": 1724,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; «autentifikatsiya» va «rezervatsiya» ta’riflari qonundagi atamalarga mos emas (qonunda «qo‘shimcha shart»). 4-moddadagi ta’riflar bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Atamalarni Qonunda berilgan ta’riflari bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Denonsatsiya",
+      "Ratifikatsiya yorlig‘i",
+      "Xalqaro tashkilot",
+      "Muzokaralarda ishtirok etayotgan tomon"
+     ],
+     "right": [
+      "Shartnoma matnini tuzish va qabul qilishda qatnashayotgan davlat yoki boshqa subyekt",
+      "O‘zbekistonning o‘zi tuzgan shartnomani tegishli tarzda rasmiylashtirilgan holda rad etishi",
+      "Ta’sis hujjatiga muvofiq tuzilgan, xalqaro huquq subyekti bo‘lish huquqiga ega davlatlararo (hukumatlararo) birlashma",
+      "Shartnoma Oliy Majlis palatalarida ko‘rib chiqilganiga guvohlik beruvchi va rozilikni ifodalovchi maxsus hujjat"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "4-modda: denonsatsiya — O‘zbekistonning «o‘zi tuzgan xalqaro shartnomani tegishli tarzda rasmiylashtirilgan holda rad etishi»; ratifikatsiya yorlig‘i — shartnoma «Oliy Majlisi palatalari tomonidan ko‘rib chiqilganligi to‘g‘risida guvohlik beruvchi» va rozilikni ifodalovchi maxsus hujjat; xalqaro tashkilot — ta’sis hujjatiga muvofiq tashkil etilgan, xalqaro huquq subyekti bo‘lish huquqiga ega davlatlararo (hukumatlararo) tashkilot; muzokaralarda ishtirok etayotgan tomon — shartnoma «matnini tuzish va qabul qilishda ishtirok etayotgan» davlat, xalqaro tashkilot yoki boshqa subyekt. Ratifikatsiya yorlig‘ini ratifikatsiyaning o‘zi bilan, muzokara tomonini ahdlashuvchi tomon bilan aralashtirmang.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 4-modda: «denonsatsiya — O‘zbekiston Respublikasining o‘zi tuzgan xalqaro shartnomani tegishli tarzda rasmiylashtirilgan holda rad etishi…»; «ratifikatsiya yorlig‘i — … maxsus hujjat»"
+  },
+  {
+   "id": 1735,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; ratifikatsiya organi fakti 2004/1993 bilan takror. 19-modda (ratifikatsiya takliflarini kiritish) normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) O‘zbekiston Respublikasi Hukumati qarorlariga muvofiq imzolangan xalqaro shartnomalarni ratifikatsiya qilish to‘g‘risidagi takliflar Oliy Majlis Qonunchilik palatasiga ___ tomonidan kiritiladi.",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi",
+      "O‘zbekiston Respublikasi Oliy Majlisining Senati"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: «Vazirlar Mahkamasining qarorlariga muvofiq imzolangan xalqaro shartnomalarni ratifikatsiya qilish to‘g‘risidagi takliflar … Qonunchilik palatasiga … Vazirlar Mahkamasi tomonidan kiritiladi». Prezident esa o‘z qarorlariga muvofiq imzolangan shartnomalar bo‘yicha taklif kiritadi. Tashqi ishlar vazirligi taklifni Qonunchilik palatasiga emas, Prezidentga yoki Vazirlar Mahkamasiga kiritadi. Senat ratifikatsiya to‘g‘risidagi qonunni ma’qullaydi, taklif kiritmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 19-modda: «O‘zbekiston Respublikasi Vazirlar Mahkamasining qarorlariga muvofiq imzolangan … takliflar … Qonunchilik palatasiga O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan kiritiladi»"
+  },
+  {
+   "id": 1823,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, variantlar absurd. 24-modda (vaqtincha qo‘llash) bo‘yicha ikki bosqichli kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) O‘zbekiston Respublikasi nomidan tuzilgan davlatlararo shartnomada u kuchga kirguniga qadar vaqtincha qo‘llanilishi mumkinligi nazarda tutilgan. Shartnomani imzolash to‘g‘risidagi qaror Qonunda belgilangan tartibda qabul qilingan. Shartnomani vaqtincha qo‘llash to‘g‘risidagi qarorni kim qabul qiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Oliy Majlisi palatalari",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "24-modda: vaqtincha qo‘llash to‘g‘risidagi qaror «xalqaro shartnomani imzolash haqida qaror qabul qilgan organ (mansabdor shaxs) tomonidan qabul qilinadi». 14-moddaga ko‘ra O‘zbekiston Respublikasi nomidan tuziladigan shartnomalarni imzolash to‘g‘risidagi qarorni Prezident qabul qiladi — demak vaqtincha qo‘llash ham Prezident qaroriga bog‘liq. Vazirlar Mahkamasi faqat hukumat nomidan tuziladigan shartnomalar bo‘yicha shunday qaror qabul qiladi. Oliy Majlis palatalari ratifikatsiya qiladi, vaqtincha qo‘llash haqida qaror chiqarmaydi; Tashqi ishlar vazirligi qaror qabul qiluvchi organ emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 24-modda: «…vaqtincha qo‘llash to‘g‘risidagi … qaror xalqaro shartnomani imzolash haqida qaror qabul qilgan organ (mansabdor shaxs) tomonidan qabul qilinadi»; 14-modda: «O‘zbekiston Respublikasi nomidan tuziladigan shartnomalarga nisbatan — … Prezidenti tomonidan»"
+  },
+  {
+   "id": 1897,
+   "action": "rewrite",
+   "reason": "1682 bilan takror nazariy savol, manba yo‘q. 4-moddadagi «ahdlashuvchi tomon» va «xalqaro shartnoma ishtirokchisi» farqi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Konvensiya matnini ishlab chiqish muzokaralarida qatnashmagan «A» davlati keyinchalik unga qo‘shilish orqali konvensiya o‘zi uchun majburiy ekanligiga rozilik bildirdi, biroq konvensiya hali kuchga kirmagan. Qonundagi ta’riflarga ko‘ra «A» davlati konvensiyaga nisbatan kim hisoblanadi?",
+    "payload": {
+     "options": [
+      "Ahdlashuvchi tomon",
+      "Xalqaro shartnoma ishtirokchisi",
+      "Depozitariy",
+      "Muzokaralarda ishtirok etayotgan tomon"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: ahdlashuvchi tomon — shartnoma «kuchga kirganligidan yoki kirmaganligidan qat’i nazar» o‘zi uchun majburiy ekanligiga rozilik bildirgan davlat. Xalqaro shartnoma ishtirokchisi uchun esa rozilikdan tashqari shartnoma «o‘zi uchun … kuchga kirgan» bo‘lishi kerak — bu shart bajarilmagan. Depozitariy shartnomaning asl nusxasini saqlovchi subyekt, «A» davlati bunday vazifa olmagan. Muzokaralarda ishtirok etayotgan tomon matnni tuzish va qabul qilishda qatnashadi, «A» esa muzokaralarda qatnashmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 4-modda: «ahdlashuvchi tomon — … u kuchga kirganligidan yoki kirmaganligidan qat’i nazar, ushbu xalqaro shartnoma o‘zi uchun majburiy ekanligiga rozilik bildirgan davlat…»; «xalqaro shartnoma ishtirokchisi — … o‘zi uchun xalqaro shartnoma kuchga kirgan davlat…»"
+  },
+  {
+   "id": 1980,
+   "action": "rewrite",
+   "reason": "Autentifikatsiya — nazariy savol, qonun moddasiga bog‘lanmagan. 17-modda (majburiylikka rozilik bildirish usullari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) O‘zbekiston Respublikasining xalqaro shartnoma o‘zi uchun majburiy ekanligiga roziligini bildirish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) rozilik notalar yoki xatlar almashish orqali bildirilishi mumkin",
+      "2) rozilik bildirish usulini Adliya vazirligi aniqlaydi",
+      "3) rozilik faqat ratifikatsiya orqali bildiriladi, boshqa usullarga yo‘l qo‘yilmaydi",
+      "4) rozilik ahdlashuvchi tomonlar kelishib olgan boshqa har qanday usulda bildirilishi mumkin",
+      "5) rozilik bildirish usulini Tashqi ishlar vazirligi Qonun talablari va shartnoma qoidalaridan kelib chiqib aniqlaydi"
+     ],
+     "options": [
+      "1, 4, 5",
+      "1, 2, 3",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: rozilik «xalqaro shartnomani imzolash, notalar, xatlar … almashish, … ratifikatsiya qilish, tasdiqlash, qabul qilish, unga qo‘shilish orqali yoki ahdlashuvchi tomonlar kelishib olgan boshqa har qanday usulda bildirilishi mumkin»; usulni «Tashqi ishlar vazirligi … aniqlaydi» (1, 4, 5 to‘g‘ri). 2 xato: usulni Adliya vazirligi emas, Tashqi ishlar vazirligi aniqlaydi. 3 xato: ratifikatsiya rozilik bildirishning yagona usuli emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 17-modda: «…roziligi xalqaro shartnomani imzolash, notalar, xatlar … almashish, … ratifikatsiya qilish, tasdiqlash, qabul qilish, unga qo‘shilish orqali yoki … boshqa har qanday usulda bildirilishi mumkin»"
+  },
+  {
+   "id": 1993,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddalari eski tahrir bo‘yicha (78, 98 va boshqalar 2023-yilgi Konstitutsiyaga mos emas). Amaldagi Konstitutsiyaning 15, 18, 93, 109-moddalari bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15, 18, 93, 109-moddalari) Konstitutsiya moddalarini ularda mustahkamlangan xalqaro munosabatlarga oid qoidalar bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "15-modda",
+      "18-modda",
+      "93-modda",
+      "109-modda"
+     ],
+     "right": [
+      "Prezident muzokaralar olib boradi, shartnoma va bitimlarni imzolaydi",
+      "Xalqaro shartnoma qonundan boshqacha qoida belgilasa, shartnoma qoidasi qo‘llaniladi",
+      "Oliy Majlis palatalarining birgalikdagi vakolati — ratifikatsiya va denonsatsiya",
+      "Davlatlar bilan ikki va ko‘p tomonlama munosabatlarni rivojlantiruvchi tinchliksevar tashqi siyosat"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "15-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida … qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, … xalqaro shartnomasi qoidalari qo‘llaniladi». 18-modda: davlat «ikki va ko‘p tomonlama munosabatlarni har taraflama rivojlantirishga qaratilgan tinchliksevar tashqi siyosatni amalga oshiradi». 93-modda 3-bandi: «xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish» — palatalarning birgalikdagi vakolati. 109-modda 3-bandi: Prezident «muzokaralar olib boradi hamda … shartnoma va bitimlarini imzolaydi». Eski Konstitutsiyadagi 78, 93, 98-moddalar raqamlari endi boshqa normalarga to‘g‘ri keladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15, 18, 93, 109-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6445145 15-modda: «…xalqaro shartnomasi qoidalari qo‘llaniladi»; 93-modda: «3) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish»; 109-modda: «3) muzokaralar olib boradi hamda … shartnoma va bitimlarini imzolaydi»"
+  },
+  {
+   "id": 2004,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, misollar noaniq va imlo xatosi bor («dostlik», CSTO). 47–48-moddalar (tugatish va denonsatsiya to‘g‘risida qaror) bo‘yicha moslashtirishga qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 47, 48-moddalari) Xalqaro shartnomani tugatish yoki denonsatsiya qilish holatlarini qaror qabul qiluvchi organ bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasi nomidan tuzilgan va ratifikatsiya qilingan shartnomani denonsatsiya qilish",
+      "O‘zbekiston Respublikasi nomidan tuzilgan, ratifikatsiya qilinmagan shartnomani tugatish",
+      "Hukumat nomidan tuzilgan, ratifikatsiya qilinmagan shartnomani tugatish",
+      "Idoralararo shartnomani tugatish"
+     ],
+     "right": [
+      "Prezident",
+      "Prezident yoki Vazirlar Mahkamasi",
+      "Oliy Majlis palatalari (Prezident kiritgan qonun loyihasi asosida)",
+      "Vazirlar Mahkamasi (alohida hollarda — Prezident)"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "47-modda: O‘zbekiston Respublikasi nomidan tuzilgan shartnomani denonsatsiya qilish to‘g‘risidagi qaror «Prezidenti tomonidan kiritilgan qonun loyihasi asosida … Oliy Majlisi palatalari tomonidan qabul qilinadi». 48-modda: O‘zbekiston nomidan tuzilgan (ratifikatsiya qilinganlari mustasno) shartnomalarni tugatish to‘g‘risidagi qarorni Prezident, hukumat nomidan tuzilganlarini — «Vazirlar Mahkamasi tomonidan, alohida hollarda esa … Prezidenti tomonidan», idoralararo shartnomalarni esa «Prezidenti yoki … Vazirlar Mahkamasi» qabul qiladi. Ratifikatsiya qilinmagan shartnomalarni Oliy Majlis tugatmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 47, 48-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 47-modda: «…Prezidenti tomonidan kiritilgan qonun loyihasi asosida … Oliy Majlisi palatalari tomonidan qabul qilinadi»; 48-modda: «…idoralararo shartnomalarini tugatish yoxud denonsatsiya qilish to‘g‘risidagi qaror … Prezidenti yoki … Vazirlar Mahkamasi tomonidan qabul qilinadi»"
+  },
+  {
+   "id": 2054,
+   "action": "rewrite",
+   "reason": "Til fakti 1670 bilan takror, manba yo‘q. 29-modda (xalqaro shartnomalarni e’lon qilish) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) O‘zbekiston Respublikasining xalqaro shartnomalarini e’lon qilish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) kuchga kirgan shartnomalar Tashqi ishlar vazirligining taqdimnomasiga binoan e’lon qilinadi",
+      "2) shartnomalar e’lon qilinadigan rasmiy manba — Qonunchilik ma’lumotlari milliy bazasi",
+      "3) autentik matnlari chet tillarda tuzilgan shartnomalar faqat autentik matn tilida e’lon qilinadi",
+      "4) shartnomalar boshqa manbalarda, shu jumladan tegishli davlat organlarining rasmiy veb-saytlarida ham e’lon qilinadi",
+      "5) shartnomalar Adliya vazirligining taqdimnomasiga binoan e’lon qilinadi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "29-modda: kuchga kirgan shartnomalar «Tashqi ishlar vazirligining taqdimnomasiga binoan … qonunchiligi ma’lumotlari milliy bazasida hamda boshqa manbalarda, shu jumladan tegishli davlat organlarining rasmiy veb-saytlarida e’lon qilinadi»; milliy baza — «rasmiy manba» (1, 2, 4 to‘g‘ri). 3 xato: «autentik matnlari chet tillarda tuzilgan … shartnomalari davlat tilida e’lon qilinadi». 5 xato: taqdimnoma Adliya vazirligidan emas, Tashqi ishlar vazirligidan bo‘ladi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 29-modda: «…Tashqi ishlar vazirligining taqdimnomasiga binoan … milliy bazasida hamda boshqa manbalarda … e’lon qilinadi»; «Autentik matnlari chet tillarda tuzilgan … xalqaro shartnomalari davlat tilida e’lon qilinadi»"
+  },
+  {
+   "id": 2065,
+   "action": "rewrite",
+   "reason": "BMT Nizomining o‘rni haqidagi nazariy savol, manbasiz va bahsli. 30-modda (xalqaro tashkilotlarda ro‘yxatdan o‘tkazish, jumladan BMT Kotibiyatida) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) O‘zbekiston Respublikasining xalqaro shartnomalarini xalqaro tashkilotlarda ro‘yxatdan o‘tkazish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) BMT Kotibiyatida ro‘yxatdan o‘tkazishni Tashqi ishlar vazirligi amalga oshiradi",
+      "2) idoralararo shartnomalarni ro‘yxatdan o‘tkazishni faqat Adliya vazirligi amalga oshiradi",
+      "3) ro‘yxatdan o‘tkazishni Tashqi ishlar vazirligi bilan kelishilgan holda boshqa davlat organlari ham amalga oshirishi mumkin",
+      "4) idoralararo shartnomani u qaysi davlat organi nomidan tuzilgan bo‘lsa, o‘sha organ Tashqi ishlar vazirligi bilan kelishib ro‘yxatdan o‘tkazadi",
+      "5) xalqaro tashkilotlarda ro‘yxatdan o‘tkazish faqat Vazirlar Mahkamasi qarori bilan amalga oshiriladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "30-modda: shartnomalarni «Birlashgan Millatlar Tashkiloti Kotibiyatida va boshqa xalqaro tashkilotlarning tegishli organlarida ro‘yxatdan o‘tkazish … Tashqi ishlar vazirligi tomonidan yoki u bilan kelishilgan holda boshqa davlat organlari tomonidan amalga oshiriladi»; idoralararo shartnomalarni ular nomidan tuzilgan davlat organlari Tashqi ishlar vazirligi bilan kelishgan holda ro‘yxatdan o‘tkazadi (1, 3, 4 to‘g‘ri). 2 xato: Adliya vazirligi bu jarayonda tilga olinmagan. 5 xato: Vazirlar Mahkamasining alohida qarori talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 30-modda: «…Birlashgan Millatlar Tashkiloti Kotibiyatida … ro‘yxatdan o‘tkazish O‘zbekiston Respublikasi Tashqi ishlar vazirligi tomonidan yoki u bilan kelishilgan holda boshqa davlat organlari tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 2176,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob o‘z-o‘zidan ko‘rinadi, «6 oy kutiladi» kabi absurd variantlar. 49-modda (denonsatsiya oqibatlari) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 49-moddasi) O‘zbekiston Respublikasi ikki tomonlama shartnoma asosida 2024–2025-yillarda hamkor davlatdan texnik yordam oldi va buning evaziga muayyan majburiyatlarni bajardi. 2026-yilda shartnoma belgilangan tartibda denonsatsiya qilindi; shartnomada va tomonlar o‘rtasida boshqacha kelishuv yo‘q. Denonsatsiya qanday oqibatga olib keladi?",
+    "payload": {
+     "options": [
+      "Shartnomani bajarish majburiyati tugaydi, lekin denonsatsiyagacha yuzaga kelgan huquq va majburiyatlarga ta’sir qilmaydi",
+      "Shartnoma imzolangan kundan boshlab haqiqiy emas deb hisoblanadi va olingan barcha yordam qaytariladi",
+      "Shartnomani bajarish majburiyatidan O‘zbekiston faqat denonsatsiyadan o‘n ikki oy o‘tgach ozod bo‘ladi",
+      "Shartnomaning amal qilishi faqat to‘xtatib turiladi, majburiyatlar keyinchalik o‘z-o‘zidan qayta tiklanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: boshqacha kelishuv bo‘lmasa, denonsatsiya «O‘zbekiston Respublikasini ushbu xalqaro shartnomani bajarish majburiyatidan ozod qiladi hamda shartnoma tugatilguniga qadar uni bajarish natijasida yuzaga kelgan … huquqlari, majburiyatlari yoki yuridik holatiga ta’sir qilmaydi». Denonsatsiya orqaga qaytuvchi kuchga ega emas, shuning uchun olingan yordam qaytarilmaydi. O‘n ikki oy — 41-moddadagi niyat haqida oldindan xabardor qilish muddati, oqibat emas. To‘xtatib turish (40, 46-moddalar) denonsatsiyadan farq qiladigan alohida institut.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 49-modda: «…tugatilishi yoki denonsatsiya qilinishi O‘zbekiston Respublikasini ushbu xalqaro shartnomani bajarish majburiyatidan ozod qiladi hamda shartnoma tugatilguniga qadar uni bajarish natijasida yuzaga kelgan … huquqlari, majburiyatlari yoki yuridik holatiga ta’sir qilmaydi»"
+  },
+  {
+   "id": 2206,
+   "action": "rewrite",
+   "reason": "Savol statistik fakt so‘raydi, qonunda yo‘q va tasdiqlab bo‘lmaydi. 34-modda (shartnomalar bajarilishini ta’minlash) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Xalqaro shartnomalar bajarilishini ta’minlash bo‘yicha vakolatlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) shartnoma bajarilishi uchun javobgar davlat organlari va mansabdor shaxslarni Oliy Majlis Senati belgilaydi",
+      "2) Prezident Konstitutsiyaga muvofiq xalqaro shartnomalarga va qabul qilingan majburiyatlarga rioya etilishini ta’minlaydi",
+      "3) Vazirlar Mahkamasi shartnomalar bajarilishini ta’minlash yuzasidan amaliy choralar ko‘radi",
+      "4) masala ikki yoki undan ortiq organ vakolatiga kirsa, majburiyatlar bajarilishini muvofiqlashtiruvchi organni Adliya vazirligi belgilaydi",
+      "5) Vazirlar Mahkamasi shartnomalar bajarilishi ustidan o‘z vakolatlari doirasida nazoratni amalga oshiradi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "34-modda: Prezident «xalqaro shartnomalariga va … qabul qilingan majburiyatlarga rioya etilishini ta’minlaydi»; Vazirlar Mahkamasi «amaliy choralar ko‘radi», javobgar organ va mansabdor shaxslarni belgilaydi hamda bajarilish ustidan «nazoratni amalga oshiradi» (2, 3, 5 to‘g‘ri). 1 xato: javobgar organlarni Senat emas, Vazirlar Mahkamasi belgilaydi. 4 xato: muvofiqlashtiruvchi organni Tashqi ishlar vazirligining taklifiga ko‘ra Prezident yoki Vazirlar Mahkamasi belgilaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 34-modda: «…Vazirlar Mahkamasi … amaliy choralar ko‘radi va … javobgarlik o‘z zimmasiga yuklatilgan davlat organlari va mansabdor shaxslarni … belgilaydi»"
+  },
+  {
+   "id": 2210,
+   "action": "rewrite",
+   "reason": "Kontekstsiz «Bu to‘g‘rimi?» stemi; 18-modda fakti 1316 bilan takror. 22-modda (ratifikatsiya qilinmaydigan shartnomalarni tasdiqlash) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) O‘zbekiston Respublikasi Ichki ishlar vazirligi o‘z nomidan xorijiy davlatning tegishli vazirligi bilan idoralararo shartnoma imzoladi. Shartnoma ratifikatsiya qilinmaydi, biroq kuchga kirishi uchun davlat ichki tartib-taomillari o‘tkazilishini talab qiladi. Uni tasdiqlashni kim amalga oshiradi?",
+    "payload": {
+     "options": [
+      "Shartnomani imzolagan vazirlikning o‘zi",
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati",
+      "O‘zbekiston Respublikasi Tashqi ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: ratifikatsiya qilinmaydigan, lekin ichki tartib-taomillar talab etiladigan shartnomalarni tasdiqlash va qabul qilish «idoralararo shartnomalarga nisbatan — o‘z nomidan bunday shartnomalar imzolangan davlat organlari tomonidan amalga oshiriladi». Prezident O‘zbekiston Respublikasi nomidan yoki Hukumati nomidan tuzilgan shunday shartnomalarni tasdiqlaydi. Senat ratifikatsiya qilinadigan shartnomalar bilan ishlaydi. Tashqi ishlar vazirligi bu shartnomani tasdiqlamaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 22-modda: «…idoralararo shartnomalarga nisbatan — o‘z nomidan bunday shartnomalar imzolangan davlat organlari tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 2289,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddasi raqami so‘raladi, 1625 bilan takror (17-modda). Amaldagi Konstitutsiya 15-moddasidagi xalqaro shartnoma ustuvorligi normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15-moddasi) Agar O‘zbekiston Respublikasining chet davlat bilan tuzgan bitimida qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, ___ qo‘llaniladi.",
+    "payload": {
+     "options": [
+      "bitim qoidalari",
+      "qonun qoidalari",
+      "keyinroq qabul qilingan hujjat qoidalari",
+      "Konstitutsiyaviy sud belgilagan qoidalar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 15-moddasi: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi». Chet davlat bilan tuzilgan bitim xalqaro shartnomadir (Qonunning 4-moddasi). «Keyingi qabul qilingan hujjat ustun» qoidasi bu ziddiyatga qo‘llanilmaydi. Konstitutsiyaviy sud alohida qoida belgilamaydi — ustuvorlik Konstitutsiyaning o‘zida hal qilingan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6445145 15-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi»"
+  },
+  {
+   "id": 2290,
+   "action": "rewrite",
+   "reason": "Javob «qonundan yuqori kuch» talqiniga asoslangan, stemda modda yo‘q; ustuvorlik fakti 2289 bilan takror. 33-modda (shartnomani bajarish va implementatsiya) normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Xalqaro shartnomani bajarish uchun qonunchilik hujjatini qabul qilish zarur bo‘lsa, manfaatdor davlat organlari tegishli hujjat qabul qilish to‘g‘risidagi takliflarni qaysi organlar bilan kelishgan holda taqdim etadi?",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligi va Adliya vazirligi",
+      "Adliya vazirligi va Oliy Majlis Qonunchilik palatasi",
+      "Vazirlar Mahkamasi va Oliy Majlis Senati",
+      "Tashqi ishlar vazirligi va Vazirlar Mahkamasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "33-modda: xalqaro shartnomani bajarish maqsadida qonunchilik hujjati qabul qilish zarur bo‘lsa, manfaatdor davlat organlari implementatsiya masalalari bo‘yicha takliflarni «Tashqi ishlar vazirligi va Adliya vazirligi bilan kelishgan holda» taqdim etadi. Shu moddaning birinchi qismiga ko‘ra shartnomalar «og‘ishmay va majburiy tarzda bajariladi». Qolgan variantlarda kelishuvchi organlardan biri noto‘g‘ri: Oliy Majlis palatalari va Vazirlar Mahkamasi bu moddada kelishuv organi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 33-modda: «…manfaatdor davlat organlari … implementatsiya qilish masalalari bo‘yicha … Tashqi ishlar vazirligi va Adliya vazirligi bilan kelishgan holda takliflar taqdim etadi»"
+  },
+  {
+   "id": 2314,
+   "action": "rewrite",
+   "reason": "«Pacta sunt servanda» — nazariy savol, 2491 va 2925 bilan takror. 38-modda (shartnoma boshqa ishtirokchi tomonidan buzilganda choralar) normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Davlat organlari O‘zbekiston Respublikasining xalqaro shartnomasi bo‘yicha majburiyatlar uning boshqa ishtirokchilari tomonidan buzilishi holati aniqlangan paytdan e’tiboran bu haqda ___ O‘zbekiston Respublikasi Tashqi ishlar vazirligini xabardor qiladi.",
+    "payload": {
+     "options": [
+      "darhol",
+      "o‘n kun ichida",
+      "bir oy ichida",
+      "ikki haftalik muddat ichida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "38-modda: davlat organlari buzilish holati «aniqlangan paytdan e’tiboran bu haqda darhol … Tashqi ishlar vazirligini xabardor qiladi». Ikki haftalik muddat Qonunning boshqa normalarida (asl nusxalarni topshirish — 31-modda, inventarizatsiya axborotini berish — 37-modda) uchraydi, 38-moddada esa muddat emas, darhol xabar berish talab qilinadi. O‘n kun va bir oy bu moddada nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4193761 38-modda: «Davlat organlari … buzilishi holati aniqlangan paytdan e’tiboran bu haqda darhol O‘zbekiston Respublikasi Tashqi ishlar vazirligini xabardor qiladi»"
+  },
+  {
+   "id": 2483,
+   "action": "rewrite",
+   "reason": "Savol noaniq va bahsli (imzolangan shartnoma «ijrosi majburiy emas»), manbasiz. 43-modda (keyingi shartnoma tuzilishi oqibatida tugatish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43-moddasi) O‘zbekiston Respublikasi va «B» davlati 2015-yilda bojxona hamkorligi to‘g‘risida shartnoma tuzgan. 2025-yilda ular xuddi shu masala bo‘yicha yangi shartnoma tuzdi: yangi shartnoma qoidalari avvalgisiga zid va ikkalasini bir vaqtda qo‘llash mumkin emas. Avvalgi shartnomani faqat to‘xtatib turish niyati yangi shartnomadan kelib chiqmaydi. 2015-yilgi shartnoma qanday maqomda bo‘ladi?",
+    "payload": {
+     "options": [
+      "Tugatilgan deb hisoblanadi",
+      "Amal qilishi to‘xtatib turilgan deb hisoblanadi",
+      "Denonsatsiya qilinmaguncha amal qiladi",
+      "Haqiqiy emas deb topiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "43-modda: barcha ishtirokchilar xuddi shu masala bo‘yicha keyingi shartnoma tuzgan bo‘lsa va keyingi shartnoma qoidalari ilgarigisiga «zid bo‘lsa va har ikkala shartnomani bir vaqtda qo‘llash mumkin bo‘lmasa, tugatilgan deb hisoblanadi». Ilgarigi shartnoma faqat to‘xtatib turilgan deb hisoblanishi uchun bunday niyat keyingi shartnomadan kelib chiqishi kerak — shart bo‘yicha bunday niyat yo‘q. Alohida denonsatsiya talab qilinmaydi. Haqiqiy emaslik (39-modda) shartnoma tuzilishidagi nuqsonlarga bog‘liq, keyingi shartnoma tuzilishiga emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 43-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 43-modda: «…keyingi xalqaro shartnomasi qoidalari … ilgarigi xalqaro shartnomasi qoidalariga zid bo‘lsa va har ikkala shartnomani bir vaqtda qo‘llash mumkin bo‘lmasa, tugatilgan deb hisoblanadi»"
+  },
+  {
+   "id": 2491,
+   "action": "rewrite",
+   "reason": "«Pacta sunt servanda» ta’rifi — nazariy, 2314/2925 bilan takror. 44-modda (shartnomaning jiddiy buzilishi) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) Xalqaro shartnomaning jiddiy buzilishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) shartnomaning har qanday texnik qoidasi buzilishi jiddiy buzilish hisoblanadi",
+      "2) xalqaro huquq normalarida yo‘l qo‘yilmaydigan tarzda shartnomadan voz kechish jiddiy buzilish hisoblanadi",
+      "3) jiddiy buzilish O‘zbekistonga shartnomaning amal qilishini faqat butunlay to‘xtatib turish huquqini beradi, qisman to‘xtatishga yo‘l qo‘yilmaydi",
+      "4) shartnoma obyekti va maqsadining amalga oshirilishi uchun muhim ahamiyatga ega bo‘lgan qoidaning buzilishi jiddiy buzilish hisoblanadi",
+      "5) jiddiy buzilish O‘zbekistonga shartnomani tugatish uchun uni asos qilib ko‘rsatish huquqini beradi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "3, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "44-modda: jiddiy buzilish «xalqaro huquq normalarida yo‘l qo‘yilmaydigan tarzda xalqaro shartnomadan voz kechish» va «shartnoma obyekti va maqsadining amalga oshirilishi uchun muhim ahamiyatga ega bo‘lgan qoidaning buzilishi»dan iborat; u O‘zbekistonga shartnomaning amal qilishini «butunlay yoki qisman to‘xtatib turish yoki uni tugatish» uchun asos qilib ko‘rsatish huquqini beradi (2, 4, 5 to‘g‘ri). 1 xato: har qanday texnik qoida emas, faqat muhim ahamiyatga ega qoida buzilishi jiddiy hisoblanadi. 3 xato: qisman to‘xtatib turishga ham yo‘l qo‘yiladi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 44-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 44-modda: «…jiddiy tarzda buzilganligi O‘zbekiston Respublikasiga shartnomaning amal qilishini butunlay yoki qisman to‘xtatib turish yoki uni tugatish uchun … asos qilib ko‘rsatish huquqini beradi»"
+  },
+  {
+   "id": 2529,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; 16-modda fakti avvalgi partiyalarda ishlatilgan. Savol mavzusi (vakolatlar guvohnomasi) bo‘yicha 15-moddaga kazus sifatida qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Prezident qarori asosida Energetika vaziri o‘rinbosari Qozog‘iston bilan davlatlararo bitimni imzolash uchun Ostonaga yuborildi. Uning muzokaralar olib borish va bitimni imzolash vakolatlari qanday tasdiqlanadi?",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vaziri rasmiylashtirgan vakolatlar to‘g‘risidagi guvohnoma bilan",
+      "Energetika vaziri imzolagan va vazirlik muhri bilan tasdiqlangan ishonchnoma bilan",
+      "Hech qanday hujjat talab qilinmaydi — Prezident qarorining o‘zi yetarli",
+      "Adliya vazirligi tasdiqlagan va notarial tartibda guvohlantirilgan ishonchnoma bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: muzokaralar olib borish va imzolash vakolatlari 14-moddaga muvofiq qabul qilingan qarorlar asosida «tashqi ishlar vaziri tomonidan vakolatlar to‘g‘risidagi guvohnomani rasmiylashtirish orqali tasdiqlanadi», guvohnoma shaklini Tashqi ishlar vazirligi tasdiqlaydi. Vakolatlarini ko‘rsatish zaruratisiz imzolash huquqi 16-moddada faqat Prezident, Bosh vazir va tashqi ishlar vaziriga berilgan, vazir o‘rinbosariga emas. Vazirlik ishonchnomasi yoki notarial ishonchnoma Qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 15-modda: «…vakolatlari … O‘zbekiston Respublikasi tashqi ishlar vaziri tomonidan vakolatlar to‘g‘risidagi guvohnomani rasmiylashtirish orqali tasdiqlanadi»"
+  },
+  {
+   "id": 2534,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh faqat «20-modda», yorliqning tasdiqlanishi to‘liq ochilmagan. 20-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Ratifikatsiya yorlig‘iga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) yorliq ratifikatsiya to‘g‘risidagi qonunga asosan O‘zbekiston Respublikasi Prezidenti tomonidan imzolanadi",
+      "2) yorliq Oliy Majlis Senati Raisining imzosi bilan tasdiqlanadi",
+      "3) yorliq Prezidentning muhri bilan tasdiqlanadi",
+      "4) yorliqning shakli Vazirlar Mahkamasi tomonidan tasdiqlanadi",
+      "5) yorliq tashqi ishlar vazirining imzosi bilan tasdiqlanadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: ratifikatsiya yorlig‘i «Prezidenti tomonidan imzolanadi, uning muhri va … tashqi ishlar vazirining imzosi bilan tasdiqlanadi»; yorliq shakli «Tashqi ishlar vazirligi tomonidan tasdiqlanadi» (1, 3, 5 to‘g‘ri). 2 xato: Senat Raisi yorliqni imzolamaydi — palatalar ratifikatsiya qonunini qabul qiladi. 4 xato: yorliq shaklini Vazirlar Mahkamasi emas, Tashqi ishlar vazirligi tasdiqlaydi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 20-modda: «…ratifikatsiya yorlig‘i O‘zbekiston Respublikasi Prezidenti tomonidan imzolanadi, uning muhri va O‘zbekiston Respublikasi tashqi ishlar vazirining imzosi bilan tasdiqlanadi»"
+  },
+  {
+   "id": 2574,
+   "action": "rewrite",
+   "reason": "«Rezervatsiya» atamasi qonunda yo‘q (qonunda «qo‘shimcha shart»), manba ko‘rsatilmagan. 4-moddadagi ta’rif asosida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) O‘zbekiston Respublikasining shartnomani imzolash, ratifikatsiya qilish, tasdiqlash, qabul qilish yoki unga qo‘shilish chog‘ida qilgan, shartnomaning muayyan qoidalarini o‘ziga nisbatan istisno qilish yoki ularning yuridik kuchini o‘zgartirish istagini ifodalovchi bir tomonlama rasmiy yozma bayonoti Qonunda qanday ataladi?",
+    "payload": {
+     "options": [
+      "Qo‘shimcha shart",
+      "Denonsatsiya",
+      "Ratifikatsiya yorlig‘i",
+      "Vakolatlar guvohnomasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «qo‘shimcha shart — … imzolash, ratifikatsiya qilish, tasdiqlash, qabul qilish yoki unga qo‘shilish chog‘ida qilingan … bir tomonlama rasmiy yozma bayonoti bo‘lib, u orqali … qoidalarni istisno qilish yoki ularning yuridik kuchini o‘zgartirish istagi ifodalanadi» (xalqaro amaliyotda «rezervatsiya» deb ham ataladi). Denonsatsiya — shartnomani butunlay rad etish. Ratifikatsiya yorlig‘i — rozilikni ifodalovchi maxsus hujjat, alohida qoidalarni istisno qilmaydi. Vakolatlar guvohnomasi — vakilning vakolatini tasdiqlovchi hujjat.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 4-modda: «qo‘shimcha shart — … bir tomonlama rasmiy yozma bayonoti bo‘lib, u orqali xalqaro shartnoma muayyan qoidalarining … qo‘llanilishi borasida bu qoidalarni istisno qilish yoki ularning yuridik kuchini o‘zgartirish istagi ifodalanadi»"
+  },
+  {
+   "id": 2775,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q; «ro‘yxatga olish» fakti 1293/2065 bilan yaqin. 36-modda (bajarilish monitoringi muddatlari) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) O‘zbekiston Respublikasi Qishloq xo‘jaligi vazirligi o‘z vakolatiga kiradigan xalqaro shartnomalarning 2025-yil davomida bajarilishi to‘g‘risida axborot tayyorlamoqda. Vazirlik bu axborotni Tashqi ishlar vazirligiga qaysi sanagacha yuborishi, Tashqi ishlar vazirligi esa umumlashtirilgan axborotni Vazirlar Mahkamasiga qaysi sanagacha kiritishi kerak?",
+    "payload": {
+     "options": [
+      "2025-yil 31-dekabrgacha; 2026-yil 1-martgacha",
+      "2026-yil 1-martgacha; 2026-yil 31-dekabrgacha",
+      "2026-yil 15-yanvargacha; 2026-yil 1-aprelgacha",
+      "2025-yil 31-dekabrgacha; 2026-yil 1-fevralgacha"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "36-modda: davlat organlari «har yili 31-dekabrga qadar … xalqaro shartnomalarining yil davomidagi bajarilishi to‘g‘risida» Tashqi ishlar vazirligiga axborot yuboradi; Tashqi ishlar vazirligi esa umumlashtirilgan axborotni «har yili 1-martga qadar bo‘lgan muddatda … Vazirlar Mahkamasiga, alohida hollarda esa … Prezidentiga» kiritadi. Ikkinchi variant muddatlarni teskari qo‘ygan. 15-yanvar, 1-aprel va 1-fevral sanalari 36-moddada belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 36-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 36-modda: «…har yili 31-dekabrga qadar … axborot yuboradi»; «har yili 1-martga qadar bo‘lgan muddatda … Vazirlar Mahkamasiga … umumlashtirilgan axborotni … kiritadi»"
+  },
+  {
+   "id": 2783,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, izoh faqat «4-modda»; variantlar uzunligi nomutanosib. Manba va to‘liq izoh bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Qonunda O‘zbekiston Respublikasining xalqaro shartnomasi qanday ta’riflangan?",
+    "payload": {
+     "options": [
+      "Davlat organlari o‘rtasida har qanday shaklda tuzilgan, milliy fuqarolik qonunchiligi bilan tartibga solinadigan kelishuv",
+      "Chet davlat yoki xalqaro tashkilot bilan og‘zaki yoki yozma tuzilgan, faqat siyosiy majburiyat yuklovchi kelishuv",
+      "Chet davlat yoki xalqaro tashkilot bilan yozma shaklda tuzilgan, xalqaro huquq bilan tartibga solinadigan kelishuv",
+      "Chet el yuridik shaxslari bilan yozma tuzilgan, faqat savdo va investitsiya masalalarini tartibga soluvchi bitim"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: xalqaro shartnoma — nomi va tuzilish usulidan qat’i nazar, «chet davlat, xalqaro tashkilot yoxud xalqaro shartnomalar tuzish huquqiga ega bo‘lgan boshqa subyekt bilan yozma shaklda tuzilgan, xalqaro huquq bilan tartibga solinadigan xalqaro kelishuv». Og‘zaki kelishuv va faqat siyosiy majburiyat yuklovchi hujjat shartnoma hisoblanmaydi (siyosiy hujjatlar 51-moddadagi xalqaro shartnoma bo‘lmagan hujjatlarga yaqin). Milliy fuqarolik qonunchiligi bilan tartibga solinadigan kelishuv va chet el yuridik shaxslari bilan bitim xalqaro shartnoma emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 4-modda: «O‘zbekiston Respublikasining xalqaro shartnomasi — … chet davlat, xalqaro tashkilot yoxud xalqaro shartnomalar tuzish huquqiga ega bo‘lgan boshqa subyekt bilan yozma shaklda tuzilgan, xalqaro huquq bilan tartibga solinadigan xalqaro kelishuv»"
+  },
+  {
+   "id": 2850,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, «uch turi» deyilgan, ammo turlar qaysi asosda ekani noaniq; izoh faqat «7-modda». Manba qavsi va to‘liq izoh bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Shartnomani kimning nomidan tuzilishiga qarab Qonunda nazarda tutilgan xalqaro shartnoma turlari to‘g‘ri ko‘rsatilgan javobni belgilang.",
+    "payload": {
+     "options": [
+      "davlatlararo, hukumatlararo, idoralararo",
+      "ikki tomonlama, ko‘p tomonlama, universal",
+      "siyosiy, iqtisodiy, madaniy-gumanitar",
+      "muddatli, muddatsiz, prolongatsiya qilinadigan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: shartnomalar «O‘zbekiston Respublikasi nomidan — davlatlararo shartnomalar; O‘zbekiston Respublikasi Hukumati nomidan — hukumatlararo shartnomalar; davlat organlari nomidan o‘z vakolatlari doirasida — idoralararo shartnomalar» sifatida tuziladi. Ikki va ko‘p tomonlama tasnif tomonlar soniga, siyosiy-iqtisodiy tasnif mazmunga, muddatli-muddatsiz tasnif amal qilish muddatiga asoslanadi — ular kimning nomidan tuzilishiga qarab bo‘linish emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4193761 7-modda: «O‘zbekiston Respublikasi nomidan — davlatlararo shartnomalar; O‘zbekiston Respublikasi Hukumati nomidan — hukumatlararo shartnomalar; davlat organlari nomidan o‘z vakolatlari doirasida — idoralararo shartnomalar»"
+  },
+  {
+   "id": 2890,
+   "action": "rewrite",
+   "reason": "Jeneva konvensiyalari haqidagi savol qonun mavzusidan tashqarida, manbasiz. 35-modda (shartnoma qoidalarini qo‘llash tartibi to‘g‘risidagi tushuntirish) normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) O‘zbekiston Respublikasining xalqaro shartnomalari qoidalarini qo‘llash tartibi to‘g‘risidagi tushuntirish qanday beriladi?",
+    "payload": {
+     "options": [
+      "Vakolatli davlat organi tomonidan, Tashqi ishlar vazirligi bilan kelishib, yozma shaklda",
+      "Faqat Konstitutsiyaviy sud tomonidan rasmiy sharh shaklida, so‘rov asosida",
+      "Adliya vazirligi tomonidan og‘zaki yoki yozma shaklda, hech kim bilan kelishmasdan",
+      "Oliy Majlis Senati tomonidan qaror shaklida, Prezident bilan kelishilgan holda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "35-modda: tushuntirish «xalqaro shartnomalari bilan tartibga solinadigan masalalar o‘z vakolatiga kiradigan davlat organlari tomonidan … Tashqi ishlar vazirligi bilan kelishilgan holda yozma shaklda beriladi». Konstitutsiyaviy sud, Adliya vazirligi va Senat bu moddada tushuntirish beruvchi organ sifatida ko‘rsatilmagan; og‘zaki shakl ham nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 35-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 35-modda: «…tushuntirish … vakolatiga kiradigan davlat organlari tomonidan O‘zbekiston Respublikasi Tashqi ishlar vazirligi bilan kelishilgan holda yozma shaklda beriladi»"
+  },
+  {
+   "id": 2891,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, oddiy ta’rif savoli; denonsatsiya ta’rifi 1724 da. 41-modda (oldindan xabardor qilish muddati) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) O‘zbekiston Respublikasining ko‘p tomonlama shartnomasida uni tugatish, denonsatsiya qilish yoki undan chiqish to‘g‘risida qoidalar yo‘q, biroq ishtirokchilar denonsatsiya imkoniyatini qoldirish niyatida bo‘lgani belgilangan. O‘zbekiston denonsatsiya 2027-yil 1-iyul sanasidan kuchga kirishini istaydi. U bu niyati haqida eng kechi bilan qachon xabardor qilishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 1-iyuldan kechiktirmay",
+      "2027-yil 1-yanvardan kechiktirmay",
+      "2027-yil 1-iyundan kechiktirmay",
+      "2026-yil 1-dekabrdan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "41-modda: bunday shartnoma, agar ishtirokchilarning denonsatsiya qilish imkoniyatini qoldirish niyati belgilangan bo‘lsa, denonsatsiya qilinishi mumkin, bunda O‘zbekiston «denonsatsiya qilish yoki undan chiqish niyati haqida kamida o‘n ikki oy avval xabardor qiladi». 2027-yil 1-iyuldan o‘n ikki oy oldin — 2026-yil 1-iyul. 1-yanvar (olti oy), 1-iyun (bir oy) va 1-dekabr (yetti oy) sanalari talab qilinadigan muddatdan qisqa.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 41-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 41-modda: «O‘zbekiston Respublikasi o‘zining … xalqaro shartnomasini denonsatsiya qilish yoki undan chiqish niyati haqida kamida o‘n ikki oy avval xabardor qiladi»"
+  },
+  {
+   "id": 2925,
+   "action": "rewrite",
+   "reason": "«Pacta sunt servanda» — nazariy, 2314/2491 bilan takror, manbasiz. 42-modda (tugatish yoki chiqish asoslari) normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 42-moddasi) O‘zbekiston Respublikasining xalqaro shartnomasini tugatish yoki undan chiqish shartnomaning qoidalariga muvofiq yoki boshqa ahdlashuvchi tomonlar bilan maslahatlashuvlarga ko‘ra ___ roziligi bilan istalgan vaqtda amalga oshirilishi mumkin.",
+    "payload": {
+     "options": [
+      "barcha ishtirokchilarning",
+      "ishtirokchilarning ko‘pchiligining",
+      "depozitariyning",
+      "Oliy Majlis Senatining"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "42-modda: tugatish yoki chiqish «xalqaro shartnomaning qoidalariga muvofiq; boshqa ahdlashuvchi tomonlar bilan maslahatlashuvlarga ko‘ra barcha ishtirokchilarning roziligi bilan istalgan vaqtda amalga oshirilishi mumkin». Ko‘pchilik ovozi yetarli emas — barcha ishtirokchilarning roziligi talab qilinadi. Depozitariy faqat asl nusxani saqlaydi va xabarnomalar bilan ishlaydi, rozilik bermaydi. Senat roziligi bu asos sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 42-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4193761 42-modda: «…boshqa ahdlashuvchi tomonlar bilan maslahatlashuvlarga ko‘ra barcha ishtirokchilarning roziligi bilan istalgan vaqtda amalga oshirilishi mumkin»"
+  },
+  {
+   "id": 2950,
+   "action": "rewrite",
+   "reason": "Kodifikatsiya qilgan tashkilot haqidagi nazariy savol, 1259/1634 bilan takror. 13-modda (shartnoma tuzish to‘g‘risidagi taklif) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) O‘zbekiston Respublikasi Raqamli texnologiyalar vazirligi xorijiy davlatning tegishli vazirligi bilan o‘z vakolatiga kiradigan masala bo‘yicha idoralararo shartnoma tuzishni taklif qilmoqchi. Bu taklif kimga kiritiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidentiga yoki Vazirlar Mahkamasiga",
+      "Faqat O‘zbekiston Respublikasi Oliy Majlisi Senatiga",
+      "Faqat O‘zbekiston Respublikasi Adliya vazirligiga",
+      "Faqat O‘zbekiston Respublikasi Tashqi ishlar vazirligiga"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: «idoralararo shartnomasini tuzish to‘g‘risidagi taklif O‘zbekiston Respublikasi Prezidentiga yoki O‘zbekiston Respublikasi Vazirlar Mahkamasiga ushbu shartnoma bilan tartibga solinadigan masalalar o‘z vakolatiga kiradigan davlat organi tomonidan kiritiladi». Tashqi ishlar vazirligi O‘zbekiston Respublikasi nomidan yoki Hukumati nomidan tuziladigan shartnomalar bo‘yicha taklifni kiritadi, idoralararo taklif esa unga emas, Prezident yoki Vazirlar Mahkamasiga yo‘llanadi. Senat va Adliya vazirligi taklif qabul qiluvchi organ emas.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4193761 13-modda: «O‘zbekiston Respublikasining idoralararo shartnomasini tuzish to‘g‘risidagi taklif O‘zbekiston Respublikasi Prezidentiga yoki O‘zbekiston Respublikasi Vazirlar Mahkamasiga … davlat organi tomonidan kiritiladi»"
+  },
+  {
+   "id": 63,
+   "action": "rewrite",
+   "reason": "Javob eskirgan va noaniq (MJtK 303-modda, 50–500 BHM), stemda modda yo‘q. Qonunga 2026-yilda kiritilgan XII bob (55-modda) bo‘yicha hisob-kitobli kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 55-moddasi) Davlat ekologik nazorati doirasida «Musaffo» MChJ suv obyektiga oqova suvlarni oqizishga yo‘l qo‘yish shartlari to‘g‘risidagi talablarni buzgani aniqlandi. Korxona shu davr uchun to‘lashi lozim bo‘lgan atrof-muhitni ifloslantirganlik uchun kompensatsiya to‘lovi 4 000 000 so‘mni tashkil etadi. Korxonaga qanday miqdorda moliyaviy sanksiya qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "40 000 000 so‘m",
+      "20 000 000 so‘m",
+      "12 000 000 so‘m",
+      "8 000 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "55-modda: suvlarni ifloslantirganlik va oqova suvlarni oqizish shartlarini buzganlik uchun yuridik shaxslarga «kompensatsiya to‘lovining o‘n baravari miqdorida jarima tarzidagi moliyaviy sanksiyalar qo‘llaniladi»: 4 000 000 × 10 = 40 000 000 so‘m. 20 mln — besh baravar (59, 60-moddalar: yoqish va chiqindilar), 12 mln — uch baravar (58-modda: qurilish maydoni), 8 mln — ikki baravar (57-modda: IV toifa uchun havoga chiqarish). 61-moddaga ko‘ra moliyaviy sanksiya qo‘llanilgan huquqbuzarlik uchun ma’muriy jazo qo‘llanilmaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 55-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 55-modda: «…yuridik shaxslarga nisbatan atrof-muhitni ifloslantirganlik uchun to‘lanishi lozim bo‘lgan kompensatsiya to‘lovining o‘n baravari miqdorida jarima tarzidagi moliyaviy sanksiyalar qo‘llaniladi»"
+  },
+  {
+   "id": 102,
+   "action": "rewrite",
+   "reason": "Qo‘riqxona va milliy park farqi qonun matnida yo‘q, javob talqinga asoslangan; manba yo‘q. Qonundagi moliyaviy sanksiyalar (56, 57-moddalar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 56, 57-moddalari) Yuridik shaxslarga nisbatan qo‘llaniladigan moliyaviy sanksiyalar miqdoriga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ifloslantiruvchi moddalarni normativdan ortiq darajada atmosfera havosiga chiqarib tashlaganlik uchun IV toifadagi yuridik shaxsga kompensatsiya to‘lovining ikki baravari miqdorida jarima qo‘llaniladi",
+      "2) xuddi shu huquqbuzarlik uchun II toifadagi yuridik shaxsga kompensatsiya to‘lovining to‘rt baravari miqdorida jarima qo‘llaniladi",
+      "3) xuddi shu huquqbuzarlik uchun I toifadagi yuridik shaxsga kompensatsiya to‘lovining o‘n baravari miqdorida jarima qo‘llaniladi",
+      "4) daraxt va butalarning qimmatbaho navlarini qonunga xilof ravishda kesganlik uchun atrof-muhitga yetkazilgan zararning o‘n baravari miqdorida jarima qo‘llaniladi",
+      "5) biriktirilgan hududdagi daraxtlarni muhofaza qilish choralarini ko‘rmaganlik uchun zararning uch baravari miqdorida jarima qo‘llaniladi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "57-modda: havoga normativdan ortiq chiqarish uchun IV toifaga «kompensatsiya to‘lovining ikki baravari», III toifaga — to‘rt, II toifaga — «olti baravari», I toifaga — «o‘n baravari» miqdorida jarima qo‘llaniladi. 56-modda: qimmatbaho navlarga nisbatan sodir etilganda — «zararning o‘n baravari», daraxtlarni muhofaza qilish choralarini ko‘rmaganlik uchun esa — «besh baravari» (1, 3, 4 to‘g‘ri). 2 xato: to‘rt baravar III toifa uchun, II toifaga olti baravar. 5 xato: uch emas, besh baravar.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 56, 57-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 57-modda: «…IV toifasiga mansub yuridik shaxslarga nisbatan — … ikki baravari, III toifasiga … — to‘rt baravari, II toifasiga … — olti baravari, I toifasiga … — o‘n baravari…»; 56-modda: «…qimmatbaho navlariga nisbatan … zararning o‘n baravari…»"
+  },
+  {
+   "id": 119,
+   "action": "rewrite",
+   "reason": "Izohdagi «33-modda» noto‘g‘ri (33-modda iqtisodiy tartibot haqida), qo‘riqxona rejimi bu Qonunda tavsiflanmagan. 9-modda (Vazirlar Mahkamasining vakolatlari, jumladan MTHM rejimlarini tasdiqlash) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Quyidagilardan qaysilari tabiatni muhofaza qilish sohasida O‘zbekiston Respublikasi Vazirlar Mahkamasining vakolatlari jumlasiga kiradi?",
+    "payload": {
+     "statements": [
+      "1) muhofaza etiladigan tabiiy hududlarning chegaralarini, tabiatni muhofaza qilish va xo‘jalik faoliyati rejimlarini tasdiqlash",
+      "2) davlat ekologiya ekspertizasining ijobiy xulosasisiz loyihalarni ro‘yobga chiqarishga ruxsat berish",
+      "3) atrof-muhitni ifloslantirganlik va chiqindilarni joylashtirganlik uchun kompensatsiya to‘lovlarini hisoblash tartibini belgilash",
+      "4) respublika ahamiyatiga molik tabiiy resurslarning zaxiralarini tasdiqlash",
+      "5) o‘z hududida ekologiya jihatidan zararli bo‘lgan obyektlarni ro‘yxatga olish"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda Vazirlar Mahkamasi vakolatlari qatorida «muhofaza etiladigan tabiiy hududlarning chegaralarini, tabiatni muhofaza qilish va xo‘jalik faoliyati rejimlarini tasdiqlash», kompensatsiya to‘lovlarini «hisoblash tartibini … belgilash» va «respublika ahamiyatiga molik tabiiy resurslarning zaxiralarini tasdiqlash»ni sanaydi (1, 3, 4 to‘g‘ri). 2 xato: 25-moddaga ko‘ra davlat ekologiya ekspertizasining ijobiy xulosasisiz loyihalarni ro‘yobga chiqarish man etiladi — hech qanday organ bunga ruxsat bermaydi. 5 xato: zararli obyektlarni ro‘yxatga olish 10-moddaga ko‘ra mahalliy ijro etuvchi hokimiyat organlarining vakolati.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 9-modda: «…muhofaza etiladigan tabiiy hududlarning chegaralarini, tabiatni muhofaza qilish va xo‘jalik faoliyati rejimlarini tasdiqlash…»; 25-modda: «Davlat ekologiya ekspertizasining ijobiy xulosasisiz loyihalarni ro‘yobga chiqarish man etiladi»"
+  },
+  {
+   "id": 122,
+   "action": "rewrite",
+   "reason": "Xalqaro tashkilot (IFAS) haqidagi savol Qonun matnida yo‘q, manbasiz. Orol muammosi mavzusi saqlanib, Konstitutsiyaning 49-moddasiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 49-moddasi) Konstitutsiyaga ko‘ra davlat qaysi mintaqaning ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar ko‘radi?",
+    "payload": {
+     "options": [
+      "Orolbo‘yi mintaqasining",
+      "Farg‘ona vodiysining",
+      "Zarafshon vohasining",
+      "Surxon-Sherobod vohasining"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 49-moddasi: «Davlat Orolbo‘yi mintaqasining ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar ko‘radi». Shu moddada har kimning qulay atrof-muhitga va uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqi ham mustahkamlangan. Farg‘ona vodiysi, Zarafshon va Surxon-Sherobod vohalari Konstitutsiyada alohida tilga olinmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-6445145 49-modda: «Davlat Orolbo‘yi mintaqasining ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar ko‘radi»"
+  },
+  {
+   "id": 188,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob umumiy va talqinga asoslangan. 13 va 27-moddalar (jamoat birlashmalari, jamoatchilik ekologiya ekspertizasi) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13, 27-moddalari) Tabiatni muhofaza qilish sohasidagi jamoat birlashmalari va jamoatchilik asosidagi ekologiya ekspertizasiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jamoat birlashmalarining vakolatlari qonunchilikka muvofiq qabul qilingan ustavlarida belgilab qo‘yiladi",
+      "2) jamoatchilik asosidagi ekologiya ekspertizasi davlat byudjeti mablag‘lari hisobidan o‘tkaziladi",
+      "3) jamoatchilik asosidagi ekologiya ekspertizasini mutaxassislarning mustaqil guruhlari ham amalga oshirishi mumkin",
+      "4) jamoatchilik asosidagi ekologiya ekspertizasining xulosalari tavsiya tamoyiliga ega bo‘ladi",
+      "5) jamoat birlashmalarining vakolatlari Vazirlar Mahkamasi tasdiqlagan nizomda belgilanadi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: jamoat birlashmalarining vakolatlari «qonunchiligiga muvofiq qabul qilingan ustavlarida belgilab qo‘yiladi». 27-modda: jamoatchilik asosidagi ekologiya ekspertizasi «jamoat birlashmalarining tashabbusiga ko‘ra ularning mablag‘lari hisobidan yoki jamoatchilik asosida mutaxassislarning mustaqil guruhlari tomonidan amalga oshiriladi», uning xulosalari «tavsiya tamoyiliga ega» (1, 3, 4 to‘g‘ri). 2 xato: ekspertiza davlat byudjeti emas, birlashmalarning o‘z mablag‘lari hisobidan o‘tkaziladi. 5 xato: vakolatlar Vazirlar Mahkamasi nizomida emas, ustavda belgilanadi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 13, 27-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 13-modda: «…jamoat birlashmalarining vakolatlari … ustavlarida belgilab qo‘yiladi»; 27-modda: «…ularning mablag‘lari hisobidan yoki … mutaxassislarning mustaqil guruhlari tomonidan amalga oshiriladi. … xulosalari tavsiya tamoyiliga ega bo‘ladi»"
+  },
+  {
+   "id": 235,
+   "action": "rewrite",
+   "reason": "MTHM turlari bu Qonunda tavsiflanmagan (alohida qonun predmeti), «buyurtmaxona» atamasi noto‘g‘ri, manba yo‘q. Shu Qonunning 24, 36, 39-moddalaridagi tushunchalar bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24, 36, 39-moddalari) Tushunchalarni Qonunda berilgan tavsifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Davlat ekologiya ekspertizasi",
+      "Ekologiya sug‘urtasi",
+      "Favqulodda ekologiya vaziyati mintaqasi",
+      "Ekologiya ofati mintaqasi"
+     ],
+     "right": [
+      "Xo‘jalik qarori qabul qilinishidan oldin o‘tkazilishi shart bo‘lgan atrof tabiiy muhitni muhofaza qilish tadbiri",
+      "Tabiiy muhitda barqaror yoki tuzatib bo‘lmas o‘zgarishlar ro‘y bergan yoki ro‘y berayotgan hudud qismi",
+      "Ifloslanish oqibatidagi zarar hollarini nazarda tutib mol-mulk, daromad, hayot va salomatlikni ixtiyoriy hamda majburiy himoyalash",
+      "Inson salomatligiga, ekologiya tizimlariga tahdid soluvchi barqaror salbiy o‘zgarishlar sodir bo‘layotgan hudud qismi"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      2,
+      3,
+      1
+     ]
+    },
+    "explanation": "24-modda: davlat ekologiya ekspertizasi — «xo‘jalik qarori qabul qilinishidan oldin o‘tkazilishi shart bo‘lgan atrof tabiiy muhitni muhofaza qilish tadbiri». 36-modda: ekologiya sug‘urtasi — ifloslanish oqibatida zarar yetishi hollarini nazarda tutib mol-mulk, daromadlar, fuqarolarning hayoti va salomatligini «ixtiyoriy hamda majburiy sug‘urta qilish». 39-modda: favqulodda ekologiya vaziyati mintaqasi — «barqaror salbiy o‘zgarishlar sodir bo‘layotgan» qism; ekologiya ofati mintaqasi — «barqaror yoki tuzatib bo‘lmas o‘zgarishlar ro‘y bergan yoki ro‘y berayotgan» qism. Ikki mintaqani farqlovchi belgi — o‘zgarishlarning tuzatib bo‘lmasligi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24, 36, 39-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 24-modda: «Davlat ekologiya ekspertizasi xo‘jalik qarori qabul qilinishidan oldin o‘tkazilishi shart bo‘lgan … tadbiridir»; 39-modda: «…barqaror yoki tuzatib bo‘lmas o‘zgarishlar ro‘y bergan yoki ro‘y berayotgan qismi ekologiya ofati mintaqalari deb e’lon qilinadi»"
+  },
+  {
+   "id": 264,
+   "action": "rewrite",
+   "reason": "Qo‘riqxona mashhurligi haqidagi savol baholovchi va Qonun matnida yo‘q. 10-modda (mahalliy davlat hokimiyati organlarining vakolatlari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Mintaqaning (hududning) ekologiya dasturini kim tasdiqlaydi?",
+    "payload": {
+     "options": [
+      "Mahalliy davlat hokimiyati vakillik organi",
+      "Mahalliy ijro etuvchi hokimiyat organi",
+      "Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: «Mahalliy davlat hokimiyati vakillik organlari o‘z hududida mintaqaning (hududning) ekologiya dasturini tasdiqlaydi va uning bajarilishi ustidan nazoratni amalga oshiradi». Mahalliy ijro etuvchi hokimiyat organlari dasturni ishlab chiqadi va vakillik organiga tasdiqlash uchun kiritadi — tasdiqlamaydi. Vazirlik va Vazirlar Mahkamasi hududiy ekologiya dasturini tasdiqlovchi organ sifatida ko‘rsatilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 10-modda: «Mahalliy davlat hokimiyati vakillik organlari o‘z hududida mintaqaning (hududning) ekologiya dasturini tasdiqlaydi…»"
+  },
+  {
+   "id": 297,
+   "action": "rewrite",
+   "reason": "Javob noto‘g‘ri: qulay atrof-muhit huquqi amaldagi Konstitutsiyaning 42-emas, 49-moddasida. Mavzu Qonunning 12-moddasi (aholining huquq va burchlari) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysilari Qonunda O‘zbekiston Respublikasi aholisining BURCHI sifatida belgilangan?",
+    "payload": {
+     "statements": [
+      "1) tabiiy resurslardan oqilona foydalanish",
+      "2) tabiatni muhofaza qilish bo‘yicha jamoat tashkilotlariga birlashish",
+      "3) ekologiya talablariga rioya etish",
+      "4) atrof tabiiy muhitning ahvoli to‘g‘risida axborot talab qilish va olish",
+      "5) tabiat boyliklariga ehtiyotlik bilan munosabatda bo‘lish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "12-modda: aholi «tabiiy resurslardan oqilona foydalanishi, tabiat boyliklariga ehtiyotlik bilan munosabatda bo‘lishi, ekologiya talablariga rioya etishi shart» (1, 3, 5 — burch). 2 va 4 xato: jamoat tashkilotlariga birlashish hamda atrof muhit ahvoli to‘g‘risida «axborotlarni talab qilish va olish» shu moddada aholining HUQUQI sifatida belgilangan, burch emas.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-107115 12-modda: «O‘zbekiston Respublikasi aholisi tabiiy resurslardan oqilona foydalanishi, tabiat boyliklariga ehtiyotlik bilan munosabatda bo‘lishi, ekologiya talablariga rioya etishi shart»"
+  },
+  {
+   "id": 344,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob umumiy iboralar bilan berilgan. 3-modda (tabiatni muhofaza qilishdan maqsad) matni bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagilardan qaysilari Qonunda tabiatni muhofaza qilishning MAQSADLARI sifatida ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) jonli tabiatning turlari va genetik fondi boyligini saqlab qolish",
+      "2) tabiiy resurslardan foydalanishdan olinadigan byudjet daromadlarini ko‘paytirish",
+      "3) ekologiya tizimlari, landshaftlar va noyob tabiat obyektlari xilma-xilligini saqlab qolish",
+      "4) tabiat obyektlari bilan bog‘liq moddiy madaniy meros obyektlarini asrab qolish",
+      "5) muhofaza etiladigan tabiiy hududlarda ekoturizmni rivojlantirish"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda maqsadlar qatorida «jonli tabiatning turlari va genetik fondi boyligini saqlab qolish», «ekologiya tizimlari, landshaftlar va noyob tabiat obyektlari xilma-xilligini saqlab qolish», «ekologiya xavfsizligini ta’minlash» va «tabiat obyektlari bilan bog‘liq moddiy madaniy meros obyektlarini asrab qolish»ni sanaydi (1, 3, 4 to‘g‘ri). Byudjet daromadlarini ko‘paytirish (2) va ekoturizmni rivojlantirish (5) 3-moddada maqsad sifatida ko‘rsatilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 3-modda: «…jonli tabiatning turlari va genetik fondi boyligini saqlab qolish; ekologiya tizimlari, landshaftlar va noyob tabiat obyektlari xilma-xilligini saqlab qolish; … tabiat obyektlari bilan bog‘liq moddiy madaniy meros obyektlarini asrab qolishdir»"
+  },
+  {
+   "id": 346,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, variantlar «faqat» bilan absurd. 49-modda (zararni qoplash majburiyati) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 49-moddasi) «Yashil vodiy» MChJga atmosfera havosini normativdan ortiq ifloslantirgani uchun moliyaviy sanksiya qo‘llanildi va u to‘liq to‘landi. Shu huquqbuzarlik natijasida qo‘shni fermer xo‘jaligining ekinlariga zarar yetgan bo‘lib, fermer boy berilgan foydani ham undirmoqchi. MChJning zararni qoplash majburiyati to‘g‘risidagi qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Sanksiya zararni qoplashdan ozod etmaydi, boy berilgan foyda ham qoplanadi",
+      "Sanksiya to‘langani sababli zararni qoplash majburiyati bekor bo‘ladi",
+      "Faqat real zarar qoplanadi, boy berilgan foyda esa undirilishi mumkin emas",
+      "Zarar MChJ hisobidan emas, faqat aybdor mansabdor shaxslar hisobidan qoplanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: atrof tabiiy muhitga zarar yetkazgan korxonalar «yetkazgan zararni, shu jumladan boy berilgan foyda o‘rnini … qoplashlari shart»; yuridik shaxslarga «moliyaviy sanksiyalar qo‘llanilishi ularni atrof tabiiy muhitga yetkazilgan zararning o‘rnini qoplash majburiyatidan ozod etmaydi». Shuning uchun sanksiya to‘langani zararni qoplashni bekor qilmaydi va boy berilgan foyda ham undiriladi. 51-moddadagi mansabdor shaxslarning moddiy javobgarligi korxona majburiyatini almashtirmaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 49-modda: «…yetkazgan zararni, shu jumladan boy berilgan foyda o‘rnini … qoplashlari shart»; «…moliyaviy sanksiyalar qo‘llanilishi ularni … zararning o‘rnini qoplash majburiyatidan ozod etmaydi»"
+  },
+  {
+   "id": 358,
+   "action": "rewrite",
+   "reason": "Qo‘riqxonalar soni Qonun matnida yo‘q va o‘zgaruvchan statistik fakt, tasdiqlanmagan. 48-modda (zararli obyekt faoliyatini to‘xtatib qo‘yish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 48-moddasi) Ekologiya organi xususiy korxona chiqindilari tufayli aholining hayoti va sog‘lig‘iga atrof tabiiy muhitning normativdan ortiq ifloslanishi bilan bog‘liq xavf yuzaga kelishining oldini olish uchun korxona faoliyatini sudga murojaat qilmasdan to‘xtatib qo‘ymoqchi. Bu qanday muddatga mumkin?",
+    "payload": {
+     "options": [
+      "O‘n ish kunidan ko‘p bo‘lmagan muddatga",
+      "Bir oydan ko‘p bo‘lmagan muddatga",
+      "Uch ish kunidan ko‘p bo‘lmagan muddatga",
+      "Sudsiz to‘xtatib qo‘yishga umuman yo‘l qo‘yilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "48-modda: obyektlar faoliyatini cheklash, to‘xtatib qo‘yish choralari «tadbirkorlik subyektlariga nisbatan sud tartibida qo‘llaniladi, bundan favqulodda vaziyatlar, epidemiyalar hamda aholining hayoti va sog‘lig‘iga … xavf yuzaga kelishining oldini olish maqsadida faoliyatni o‘n ish kunidan ko‘p bo‘lmagan muddatga to‘xtatib qo‘yish hollari mustasno». Demak bunday holatda sudsiz to‘xtatib qo‘yish mumkin, lekin faqat o‘n ish kunigacha. Bir oy va uch ish kuni muddatlari Qonunda nazarda tutilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 48-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 48-modda: «Ko‘rsatilgan choralar tadbirkorlik subyektlariga nisbatan sud tartibida qo‘llaniladi, bundan … faoliyatni o‘n ish kunidan ko‘p bo‘lmagan muddatga to‘xtatib qo‘yish hollari mustasno»"
+  }
+ ]
+}

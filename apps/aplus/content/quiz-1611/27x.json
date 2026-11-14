@@ -1,0 +1,442 @@
+[
+ {
+  "n": 1,
+  "question": "Oliy sud Plenumi 45 a’zodan iborat. Navbatdagi Plenum majlisiga 29 nafar a’zo yig‘ildi. Plenum majlisi bu tarkibda qaror qabul qilishga vakolatlimi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Vakolatsiz: a’zolarning kamida uchdan ikki qismi — 30 nafar kerak",
+   "Vakolatli: a’zolarning yarmidan ko‘pi — 23 nafardan ortig‘i bor",
+   "Vakolatsiz: a’zolarning kamida to‘rtdan uch qismi — 34 nafar kerak",
+   "Vakolatsiz: a’zolarning kamida beshdan to‘rt qismi — 36 nafar kerak"
+  ],
+  "correct": 0,
+  "explanation": "22-modda: Plenum a’zolarining kamida uchdan ikki qismi hozir bo‘lganda vakolatli; 45 ning 2/3 qismi — 30 nafar. 29 nafar yetmaydi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "22",
+  "quote": "O‘zbekiston Respublikasi Oliy sudi Plenumi Plenum a’zolarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 2,
+  "question": "Aybsizlik prezumpsiyasi: 1) aybni tan olish yagona dalil bo‘lsa, shaxs aybdor deb topilmaydi; 2) sud qarorisiz 72 soatgacha ushlab turish mumkin; 3) bartaraf etilmaydigan shubhalar shaxs foydasiga hal qilinadi; 4) ayblanuvchi aybsizligini isbotlaydi. Qaysilari to‘g‘ri?",
+  "options": [
+   "1 va 2",
+   "1 va 3",
+   "2 va 4",
+   "3 va 4"
+  ],
+  "correct": 1,
+  "explanation": "16-modda: aybni tan olish yagona dalil bo‘lsa aybdor deb topilmaydi; shubhalar shaxs foydasiga. Sud qarorisiz 48 soatdan ortiq ushlanmaydi; aybsizlikni isbotlash shart emas.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "16",
+  "quote": "Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas.",
+  "kind": "bayon",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 3,
+  "question": "Viloyat prokurori tuman sudi sudyasi Rahimovga nisbatan jinoyat ishi qo‘zg‘atdi va bu haqda Sudyalar oliy kengashini xabardor qildi. Ishning qo‘zg‘atilishi qonuniymi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Qonuniy: jinoyat sodir etilgan hudud prokurori ish qo‘zg‘atadi",
+   "Noqonuniy: sudyaga nisbatan ishni Bosh prokuror qo‘zg‘atishi mumkin",
+   "Qonuniy: Sudyalar oliy kengashi o‘z vaqtida xabardor qilingan",
+   "Noqonuniy: ishni Sudyalar oliy kengashining o‘zi qo‘zg‘atishi kerak"
+  ],
+  "correct": 1,
+  "explanation": "Sudyaga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin. Kengashni xabardor qilish bu qoidani almashtirmaydi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "64",
+  "quote": "Sudyaga nisbatan jinoyat ishi faqat O‘zbekiston Respublikasi Bosh prokurori tomonidan qo‘zg‘atilishi mumkin.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 4,
+  "question": "Sudya daxlsizligi: 1) jinoiy javobgarlik — SOK xulosasi va Oliy sud Plenumi roziligi bilan; 2) guvoh sifatida so‘roqqa chaqirish — malaka hay’ati roziligi bilan; 3) qamoqqa olish — har qanday qasddan jinoyatda; 4) jinoyat ishi viloyat sudida ko‘riladi. Qaysilari to‘g‘ri?",
+  "options": [
+   "1 va 2",
+   "1 va 4",
+   "2 va 3",
+   "3 va 4"
+  ],
+  "correct": 0,
+  "explanation": "Jinoiy javobgarlik — SOK xulosasi va Plenum roziligi, so‘roqqa chaqirish — malaka hay’ati roziligi bilan. Qamoqqa olish faqat og‘ir/o‘ta og‘ir jinoyatda; ish Oliy sud sudloviga tegishli.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "64",
+  "quote": "Sudya O‘zbekiston Respublikasi Sudyalar oliy kengashining xulosasi olinmasdan va O‘zbekiston Respublikasi Oliy sudi Plenumining roziligisiz jinoiy javobgarlikka tortilishi, qamoqqa olinishi mumkin emas.",
+  "kind": "bayon",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 5,
+  "question": "Advokat Sobirov 40 yoshda, yuridik ixtisoslik bo‘yicha 12 yillik stajga ega, sudlanmagan, biroq Rossiyada doimiy yashash guvohnomasi bor. U tuman sudi sudyaligiga nomzod bo‘la oladimi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Bo‘la oladi: yoshi va yuridik staji tuman sudi talabiga mos",
+   "Bo‘la olmaydi: tuman sudi sudyasi uchun 15 yillik staj talab etiladi",
+   "Bo‘la oladi, agar kamida 2 yillik sudya stajiga ega bo‘lsa",
+   "Bo‘la olmaydi: chet davlatda yashash guvohnomasi borlar nomzod emas"
+  ],
+  "correct": 3,
+  "explanation": "Chet davlat fuqaroligiga yoki chet davlatda doimiy yashash guvohnomasiga ega shaxs sudyalikka nomzod bo‘la olmaydi. Tuman sudi uchun 7 yillik yuridik staj yetarli.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "67",
+  "quote": "chet davlat fuqaroligiga ega bo‘lgan yoki chet davlat hududida doimiy yashash huquqini tasdiqlovchi yashash guvohnomasiga yoxud boshqa hujjatga ega bo‘lgan shaxs;",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 6,
+  "question": "Viloyat sudi sudyasi Qodirova 45 yoshda, yuridik ixtisoslik bo‘yicha jami 13 yillik stajga ega, shundan 8 yili sudya sifatida. U Oliy sud sudyasi lavozimiga talabga javob beradimi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Javob bermaydi: kamida 15 yillik yuridik staj talab qilinadi",
+   "Javob beradi: sudya staji 7 yildan ortiq bo‘lgani yetarli",
+   "Javob bermaydi: kamida 10 yillik sudya staji talab qilinadi",
+   "Javob beradi: viloyat sudi sudyasi uchun staj talab etilmaydi"
+  ],
+  "correct": 0,
+  "explanation": "Oliy sud sudyasiga yuridik ixtisoslik bo‘yicha kamida 15 yillik staj, shu jumladan qoida tariqasida kamida 7 yillik sudya staji kerak. 13 yil yetmaydi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "68",
+  "quote": "yuridik ixtisoslik bo‘yicha kamida o‘n besh yillik ish stajiga, shu jumladan, qoida tariqasida, sudya sifatida kamida yetti yillik ish stajiga ega bo‘lgan shaxs O‘zbekiston Respublikasi Oliy sudi sudyasi bo‘lishi mumkin.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 7,
+  "question": "Ilk bor tuman sudi sudyaligiga tayinlanadigan nomzod Aziza Sudyalar oliy maktabida majburiy o‘qishga yuborildi. O‘qish davrida uning asosiy ish joyi va o‘rtacha oylik ish haqi bilan bog‘liq holat qanday? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Ish joyi ham, o‘rtacha oylik ish haqi ham saqlanadi",
+   "Ish joyi saqlanadi, o‘rtacha oylik ish haqi saqlanmaydi",
+   "Ish joyi saqlanmaydi, o‘rtacha oylik ish haqi saqlanadi",
+   "Ish joyi saqlanadi, ish haqining yarmi to‘lanib turadi"
+  ],
+  "correct": 1,
+  "explanation": "68-modda: ilk bor tayinlanadigan nomzodlar Oliy maktabda majburiy o‘qiydi; o‘qish davrida ish joyi (lavozimi) saqlanadi, o‘rtacha oylik ish haqi saqlanmaydi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "68",
+  "quote": "O‘qish davrida ular asosiy ish joyi bo‘yicha o‘rtacha oylik ish haqi saqlanmagan holda mehnat majburiyatlarini bajarishdan ozod etiladi, biroq o‘qishning butun davrida ish joyi (lavozimi) saqlanadi.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 8,
+  "question": "Samarqand viloyat sudi raisi lavozimi bo‘shadi. Qonunga ko‘ra viloyat sudi raisi kim tomonidan va kimning taqdimnomasiga binoan lavozimga tayinlanadi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Senat tomonidan — Prezident taqdimnomasiga binoan",
+   "Sudyalar oliy kengashi tomonidan — bevosita",
+   "Prezident tomonidan — SOK taqdimnomasiga binoan",
+   "Prezident tomonidan — Oliy sud raisi taqdimiga ko‘ra"
+  ],
+  "correct": 2,
+  "explanation": "Viloyat sudi raisi va o‘rinbosarini SOK taqdimnomasiga binoan Prezident tayinlaydi. Senat — Oliy sud raisini saylaydi; SOK bevosita — tuman sudi raislarini tayinlaydi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "70",
+  "quote": "Viloyat, Toshkent shahar sudi, O‘zbekiston Respublikasi Harbiy sudi, viloyat, Toshkent shahar ma’muriy sudi raisi, rais o‘rinbosari, O‘zbekiston Respublikasi Sudyalar oliy kengashining taqdimnomasiga binoan O‘zbekiston Respublikasining Prezidenti tomonidan lavozimga tayinlanadi.",
+  "kind": "fakt",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 9,
+  "question": "Malaka hay’ati sudya Yusupovga intizomiy jazo sifatida o‘rtacha oylik ish haqining 40 foizi miqdorida jarima qo‘llashga qaror qildi. Bu jazo qonunga mosmi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Mos: jarima o‘rtacha oylik ish haqining yarmigacha bo‘ladi",
+   "Mos: jarima miqdorini malaka hay’ati o‘zi belgilaydi",
+   "Mos emas: jarima o‘rtacha oylik ish haqining 20 foizigacha",
+   "Mos emas: jarima o‘rtacha oylik ish haqining 30 foizigacha"
+  ],
+  "correct": 3,
+  "explanation": "Intizomiy jazo — jarima o‘rtacha oylik ish haqining 30 foizidan ortiq bo‘lmagan miqdorda qo‘llanadi. 40 foiz chegaradan oshadi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "76",
+  "quote": "o‘rtacha oylik ish haqining o‘ttiz foizidan ortiq bo‘lmagan miqdorda jarima;",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 10,
+  "question": "Sudyaga intizomiy jazo chorasi qo‘llanganidan keyin qancha muddat mobaynida u yangi intizomiy qilmish sodir etmasa, intizomiy javobgarlikka tortilmagan deb hisoblanadi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Jazo qo‘llanganidan keyin bir yil mobaynida",
+   "Jazo qo‘llanganidan keyin olti oy mobaynida",
+   "Jazo qo‘llanganidan keyin ikki yil mobaynida",
+   "Jazo qo‘llanganidan keyin uch yil mobaynida"
+  ],
+  "correct": 0,
+  "explanation": "Intizomiy jazo berilgandan keyin bir yil mobaynida sudya yangi qilmish sodir etmasa, u intizomiy javobgarlikka tortilmagan deb hisoblanadi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "74",
+  "quote": "Agar intizomiy jazo choralari berilganidan keyin bir yil mobaynida sudya ushbu moddaning birinchi qismida nazarda tutilgan harakatlarni sodir etmasa, u intizomiy javobgarlikka tortilmagan deb hisoblanadi.",
+  "kind": "fakt",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 11,
+  "question": "Tuman sudi sudyasi Karimov tuman kengashi deputatligiga nomzod sifatida saylovda ishtirok etmoqda. Shu davrda uning sudyalik vakolatlari va ish haqi qanday bo‘ladi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "Vakolatlari muddatidan ilgari tugatiladi, ish haqi to‘lanmaydi",
+   "Vakolatlari to‘xtatib turiladi, ish haqi to‘lash to‘xtatilmaydi",
+   "Vakolatlari to‘xtatib turiladi, ish haqi to‘lash ham to‘xtatiladi",
+   "Vakolatlari saqlanadi, unga nomzodlik davri uchun ta’til beriladi"
+  ],
+  "correct": 1,
+  "explanation": "Deputatlikka nomzod sifatida ishtirok etish — vakolatlarni to‘xtatib turish asosi; to‘xtatib turish ish haqi to‘lashni to‘xtatishga yoki daxlsizlikdan mahrum qilishga sabab bo‘lmaydi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "78",
+  "quote": "Sudyaning vakolatlari to‘xtatib turilishi unga ish haqi to‘lashni to‘xtatishga yoki ish haqi miqdorini kamaytirishga, uning ta’minoti darajasini pasaytirishga ... sabab bo‘lmaydi",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 12,
+  "question": "Sudya vakolatlari muddatidan ilgari tugatiladi: 1) sud qayta tashkil etilganda; 2) rais vakolat muddati tugab, boshqa sudyalik lavozimiga rozilik bermaganda; 3) O‘zbekiston fuqaroligini yo‘qotganda; 4) unga nisbatan jinoyat ishi qo‘zg‘atilganda. Qaysilari to‘g‘ri?",
+  "options": [
+   "1 va 2",
+   "1 va 4",
+   "2 va 3",
+   "3 va 4"
+  ],
+  "correct": 2,
+  "explanation": "Rozilik bermaslik va fuqarolikni yo‘qotish — tugatish asoslari. Sudning qayta tashkil etilishi ozod etishga asos bo‘lmaydi; jinoyat ishi qo‘zg‘atilishi — to‘xtatib turish asosi.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "79",
+  "quote": "Sudning qayta tashkil etilishi yoki tugatilishi sudyani lavozimidan ozod etish uchun asos bo‘lib xizmat qilishi mumkin emas.",
+  "kind": "bayon",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 13,
+  "question": "Sudya Olimov xizmat vazifasini bajarish munosabati bilan kasbiy faoliyatini istisno etadigan darajada mayib bo‘ldi. Unga qancha miqdorda sug‘urta tovoni to‘lanadi? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "50 oylik ish haqi miqdorida",
+   "5 oylik ish haqi miqdorida",
+   "30 oylik ish haqi miqdorida",
+   "25 oylik ish haqi miqdorida"
+  ],
+  "correct": 3,
+  "explanation": "Kasbiy faoliyatni istisno etuvchi mayiblikda — 25 oylik ish haqi; halok bo‘lsa merosxo‘rlarga 50 oylik; mehnat qobiliyatiga ta’sir qilmaydigan shikastda 5 oylik.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "84",
+  "quote": "sudya o‘z xizmat vazifalarini bajarishi munosabati bilan kelgusida kasbga doir faoliyat bilan shug‘ullanish imkoniyatini istisno etadigan darajada mayib bo‘lib qolganida ... — sudyaning yigirma besh oylik ish haqi miqdorida;",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 14,
+  "question": "Sudya: 1) haq evaziga pedagogik va ilmiy faoliyat bilan shug‘ullana oladi; 2) sudda qonuniy vakil sifatida qatnasha oladi; 3) siyosiy partiyani moddiy qo‘llab-quvvatlay oladi; 4) shahar kengashi deputati bo‘la oladi. Qaysilari to‘g‘ri? (Sudlar to‘g‘risidagi qonun)",
+  "options": [
+   "1 va 2",
+   "2 va 3",
+   "1 va 4",
+   "3 va 4"
+  ],
+  "correct": 0,
+  "explanation": "Haq to‘lanadigan faoliyat taqiqi pedagogik, ilmiy, ijodiy faoliyatga tatbiq etilmaydi; vakillik taqiqi qonuniy vakillikka taalluqli emas. Partiyani qo‘llash va deputatlik taqiqlangan.",
+  "law": "Sudlar to‘g‘risida (O‘RQ-703, 28.07.2021)",
+  "article": "62",
+  "quote": "haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishga, bundan sudyaning vazifalarini bajarishga to‘sqinlik qilmaydigan pedagogik, ilmiy va boshqa ijodiy faoliyat mustasno;",
+  "kind": "bayon",
+  "level": "qiyin",
+  "darslik": false,
+  "docs": [
+   27
+  ],
+  "lexuz": true
+ },
+ {
+  "n": 15,
+  "question": "Oliy ma’lumotli Jasur diniy ta’limotiga ko‘ra qurol ushlay olmaydi va ro‘yxatga olingan diniy tashkilot hisobida turadi. U muqobil xizmatga yuborildi. Darslikka ko‘ra uning xizmat muddati qancha? (9-sinf darsligi)",
+  "options": [
+   "O‘n ikki oy muddatga",
+   "Yigirma to‘rt oy muddatga",
+   "O‘n sakkiz oy muddatga",
+   "Yigirma yetti oy muddatga"
+  ],
+  "correct": 2,
+  "explanation": "Darslik (24-dars): muqobil xizmat muddati 24 oy, oliy ma’lumotli fuqarolar uchun 18 oy. 12 oy — muddatli harbiy xizmat muddati.",
+  "law": "9-sinf darsligi, 24-dars. Fuqarolarning konstitutsiyaviy burchlari",
+  "article": "darslik",
+  "quote": "Muqobil xizmatning muddati yigirma to‘rt oyni, oliy ma’lumotli fuqarolar uchun esa o‘n sakkiz oyni tashkil etadi.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": true,
+  "docs": [
+   27
+  ],
+  "lexuz": false
+ },
+ {
+  "n": 16,
+  "question": "Sakkiz nafar fuqaro yoshlar jamoat birlashmasini tuzish tashabbusi bilan ta’sis yig‘ilishini chaqirdi. Darslikka ko‘ra jamoat birlashmasi bunday tashabbus bilan tuzilishi mumkinmi? (9-sinf darsligi)",
+  "options": [
+   "Mumkin: kamida besh nafar tashabbuskor yetarli",
+   "Mumkin emas: kamida o‘n nafar fuqaro tashabbusi kerak",
+   "Mumkin emas: kamida ellik nafar tashabbuskor bo‘lishi zarur",
+   "Mumkin: tashabbuskorlar sonini ustav belgilaydi"
+  ],
+  "correct": 1,
+  "explanation": "Darslik (27-dars): jamoat birlashmasi kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi. 50 kishi — siyosiy partiya tashabbuskorlari soni.",
+  "law": "9-sinf darsligi, 27-dars. Jamiyat va shaxs. Fuqarolik jamiyati",
+  "article": "darslik",
+  "quote": "jamoat birlashmasi kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": true,
+  "docs": [
+   27
+  ],
+  "lexuz": false
+ },
+ {
+  "n": 17,
+  "question": "«Adolat» SDP to‘rt kishini a’zolikka qabul qilmoqchi: Hisob palatasi mansabdor shaxsi, milliy gvardiya xodimi, maktab o‘qituvchisi va fuqaroligi bo‘lmagan shaxs. Darslikka ko‘ra ulardan kim partiya a’zosi bo‘la oladi? (9-sinf darsligi)",
+  "options": [
+   "Hisob palatasi mansabdor shaxsi",
+   "Milliy gvardiya harbiy xodimi",
+   "Fuqaroligi bo‘lmagan shaxs",
+   "Davlat maktabi o‘qituvchisi"
+  ],
+  "correct": 3,
+  "explanation": "Darslik (27-dars): sudyalar, Hisob palatasi mansabdorlari, prokurorlar, IIV, milliy gvardiya, DXX xodimlari, harbiylar, xorijliklar va fuqaroligi bo‘lmaganlar a’zo bo‘lmaydi.",
+  "law": "9-sinf darsligi, 27-dars. Jamiyat va shaxs. Fuqarolik jamiyati",
+  "article": "darslik",
+  "quote": "Masalan, sudyalar, Hisob palatasining mansabdor shaxslari, prokurorlar va prokuratura tergovchilari, ichki ishlar, milliy gvardiya, davlat xavfsizlik xizmati xodimlari, harbiy xizmatchilar; xorijiy davlatlarning fuqarolari va fuqaroligi bo‘lmagan shaxslar.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": true,
+  "docs": [
+   27
+  ],
+  "lexuz": false
+ },
+ {
+  "n": 18,
+  "question": "Bosh prokuror Qonunchilik palatasi deputati A.ni jinoiy javobgarlikka tortish uchun daxlsizlikdan mahrum etish haqida taqdimnoma kiritmoqchi. Darslikka ko‘ra kimning roziligi zarur? (9-sinf darsligi)",
+  "options": [
+   "Oliy Majlis Senatining roziligi",
+   "Palatalar qo‘shma majlisining roziligi",
+   "Qonunchilik palatasining roziligi",
+   "Konstitutsiyaviy sudning xulosasi"
+  ],
+  "correct": 2,
+  "explanation": "Darslik (28-dars): deputat va senator tegishincha Qonunchilik palatasi yoki Senatning roziligisiz jinoiy javobgarlikka tortilishi, ushlanishi, qamoqqa olinishi mumkin emas.",
+  "law": "9-sinf darsligi, 28-dars. O‘zbekiston Respublikasi Oliy Majlisi",
+  "article": "darslik",
+  "quote": "tegishincha Qonunchilik palatasi yoki Senatning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi, qamoqqa olinishi yoki sud tartibida ma’muriy jazo choralariga tortilishi mumkin emas.",
+  "kind": "kazus",
+  "level": "qiyin",
+  "darslik": true,
+  "docs": [
+   27
+  ],
+  "lexuz": false
+ },
+ {
+  "n": 19,
+  "question": "Darslikka ko‘ra: 1) QP deputatlarining 75 nafari majoritar, 75 nafari proporsional tizimda saylanadi; 2) Senatning 9 a’zosini Prezident tayinlaydi; 3) Senat Raisi o‘rinbosarlaridan biri Toshkent shahri vakili; 4) deputat bir vaqtda senator bo‘la oladi. Qaysilari to‘g‘ri?",
+  "options": [
+   "1 va 3",
+   "2 va 4",
+   "3 va 4",
+   "1 va 2"
+  ],
+  "correct": 3,
+  "explanation": "Darslik (28-dars): 75+75 aralash tizim; 9 senatorni Prezident tayinlaydi. Senat Raisi o‘rinbosarlaridan biri Qoraqalpog‘iston vakili; deputat bir vaqtda senator bo‘la olmaydi.",
+  "law": "9-sinf darsligi, 28-dars. O‘zbekiston Respublikasi Oliy Majlisi",
+  "article": "darslik",
+  "quote": "O‘zbekiston Respublikasi Oliy Majlisining Senati Raisi o‘rinbosarlaridan biri Qoraqalpog‘iston Respublikasining vakili bo‘ladi.",
+  "kind": "bayon",
+  "level": "qiyin",
+  "darslik": true,
+  "docs": [
+   27
+  ],
+  "lexuz": false
+ },
+ {
+  "n": 20,
+  "question": "Darslikka ko‘ra Qonunchilik palatasi Bosh vazir lavozimiga nomzodni necha marta rad etgan taqdirda Prezident Bosh vazirni o‘zi tayinlaydi va Qonunchilik palatasini tarqatib yuboradi? (9-sinf darsligi)",
+  "options": [
+   "Ikki marta rad etganda",
+   "Uch marta rad etganda",
+   "To‘rt marta rad etganda",
+   "Besh marta rad etganda"
+  ],
+  "correct": 1,
+  "explanation": "Darslik (28-dars): Bosh vazir nomzodi uch marta rad etilsa, Prezident Bosh vazirni tayinlaydi va Qonunchilik palatasini tarqatib yuboradi.",
+  "law": "9-sinf darsligi, 28-dars. O‘zbekiston Respublikasi Oliy Majlisi",
+  "article": "darslik",
+  "quote": "Oliy Majlis Qonunchilik palatasi tomonidan Bosh vazir lavozimiga nomzod uch marta rad etilgan taqdirda O‘zbekiston Respublikasi Prezidenti Bosh vazirni tayinlaydi va O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasini tarqatib yuboradi.",
+  "kind": "fakt",
+  "level": "qiyin",
+  "darslik": true,
+  "docs": [
+   27
+  ],
+  "lexuz": false
+ }
+]

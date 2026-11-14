@@ -1,0 +1,187 @@
+{
+  "domain": "d1",
+  "variant": 3,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra Qoraqalpog‘iston Respublikasining hududi va chegaralari qanday tartibda o‘zgartirilishi mumkin?",
+      "options": [
+        "uning roziligisiz o‘zgartirilishi mumkin emas",
+        "Oliy Majlis qarori bilan o‘zgartirilishi mumkin",
+        "Prezident farmoni bilan o‘zgartirilishi mumkin",
+        "Vazirlar Mahkamasi qarori bilan o‘zgartiriladi"
+      ],
+      "answer": {"index": 0},
+      "explanation": "Konstitutsiyaning 88-moddasiga ko‘ra Qoraqalpog‘iston Respublikasining hududi va chegaralari uning roziligisiz o‘zgartirilishi mumkin emas, u o‘z ma’muriy-hududiy tuzilishi masalalarini mustaqil hal qiladi. Oliy Majlis, Prezident yoki hukumat bu masalani bir tomonlama hal eta olmaydi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 88-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Qoraqalpog‘iston Respublikasi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«O‘zbekiston Respublikasining Davlat tili haqida»gi Qonunga ko‘ra geografik obyektlarning nomlari qaysi tilda aks ettiriladi?",
+      "options": [
+        "davlat tilida va rus tilida",
+        "shu joy aholisining ko‘pchiligi tilida",
+        "davlat tilida",
+        "davlat tilida va ingliz tilida"
+      ],
+      "answer": {"index": 2},
+      "explanation": "Qonunning 22-moddasiga ko‘ra geografik obyektlarning nomlari davlat tilida aks ettiriladi. Rus yoki ingliz tilidagi majburiy dublyaj, shuningdek aholining ko‘pchilik tili bo‘yicha nomlash qonunda nazarda tutilmagan.",
+      "source": "«O‘zbekiston Respublikasining Davlat tili haqida»gi Qonun, 22-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 42,
+      "topic": "Davlat tilining qo‘llanilishi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Prezidentning lavozimga tayinlash vakolatlarini moslashtiring: I — Qonunchilik palatasi ma’qullaganidan keyin tayinlaydi; II — Senat ma’qullaganidan keyin tayinlaydi; III — Senat bilan maslahatlashuvlardan keyin tayinlaydi.",
+      "statements": [
+        "1) Bosh prokuror",
+        "2) Vazirlar Mahkamasi a’zolari",
+        "3) Davlat xavfsizlik xizmati raisi",
+        "4) Hisob palatasi raisi",
+        "5) Bosh vazir"
+      ],
+      "options": [
+        "I – 5; II – 1, 2, 4; III – 3",
+        "I – 2, 5; II – 1, 4; III – 3",
+        "I – 2, 5; II – 1, 3; III – 4",
+        "I – 2, 4; II – 1, 5; III – 3"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 109-moddasiga ko‘ra Bosh vazir va VM a’zolari QP ma’qullaganidan keyin (9-band), Bosh prokuror va Hisob palatasi raisi Senat ma’qullaganidan keyin (11-band), DXX raisi esa Senat bilan maslahatlashuvlardan keyin (12-band) tayinlanadi. VM a’zolarini Senat emas, QP ma’qullaydi (94-m.).",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 94, 95, 109-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Prezidentning kadr vakolatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Konstitutsiyani o‘zgartirish tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) o‘zgartishlar palatalar a’zolari umumiy sonining kamida uchdan ikki qismi qabul qilgan konstitutsiyaviy qonun yoki referendum bilan kiritiladi",
+        "2) Konstitutsiya 1-moddasining qoidalari qayta ko‘rib chiqilishi mumkin emas",
+        "3) Oliy Majlis taklif kiritilgandan keyin uch oy mobaynida konstitutsiyaviy qonun qabul qilishi mumkin",
+        "4) Oliy Majlis taklifni rad etsa, u olti oy o‘tgach qayta kiritilishi mumkin"
+      ],
+      "options": ["1, 2, 3", "2, 4", "1, 3, 4", "1, 2"],
+      "answer": {"index": 3},
+      "explanation": "154-moddaga ko‘ra o‘zgartishlar QP deputatlari va senatorlar umumiy sonining kamida 2/3 qismi qabul qilgan konstitutsiyaviy qonun yoki referendum bilan kiritiladi, 1-modda va 154-moddaning ikkinchi qismi qayta ko‘rib chiqilmaydi. 155-moddaga ko‘ra muddat — olti oy (uch oy emas), rad etilgan taklif esa bir yil o‘tgandan keyingina qayta kiritiladi.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 154, 155-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Konstitutsiyani o‘zgartirish tartibi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Prezident partiya guruhlari bilan maslahatlashib, Buxoro viloyati hokimi nomzodini xalq deputatlari viloyat Kengashiga taqdim etdi. Kengash taqdim etilgan nomzodlarni uch marta rad etdi. Huquqiy oqibat qanday?",
+      "options": [
+        "nomzod uchinchi ovoz berishdan keyin avtomatik ravishda tasdiqlangan hisoblanadi",
+        "viloyat hokimini Kengashning o‘zi deputatlar orasidan yashirin ovoz bilan saylaydi",
+        "Prezident hokim vazifasini bajaruvchini tayinlab, Kengashni tarqata oladi",
+        "masala Senatga o‘tadi va hokimni Senat Prezident taqdimiga ko‘ra tayinlaydi"
+      ],
+      "answer": {"index": 2},
+      "explanation": "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonunning 2-moddasiga ko‘ra Kengash viloyat hokimi nomzodlarini uch marta rad etsa, Prezident hokim vazifasini bajaruvchini tayinlash va tegishli Kengashni tarqatib yuborish huquqiga ega. Qonunda avtomatik tasdiqlash, Kengash tomonidan saylash yoki Senatga o‘tkazish nazarda tutilmagan.",
+      "source": "«Mahalliy davlat hokimiyati to‘g‘risida»gi Qonun, 2-modda; Konstitutsiya, 124-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 35,
+      "topic": "Viloyat hokimini tasdiqlash"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Sudyalar oliy kengashi a’zolarining nechtasi o‘z faoliyatini doimiy asosda amalga oshiradi va Kengash majlisi vakolatli bo‘lishi uchun kamida nechta a’zo ishtirok etishi kerak?",
+      "options": [
+        "14 nafar; kamida 14 nafar",
+        "11 nafar; kamida 14 nafar",
+        "14 nafar; kamida 11 nafar",
+        "13 nafar; kamida 16 nafar"
+      ],
+      "answer": {"index": 0},
+      "explanation": "Qonunning 5-moddasiga ko‘ra Kengash jami 21 kishidan iborat: rais, rais o‘rinbosari, kotib, sudyalar orasidan 11 nafar va fuqarolik jamiyati vakillari orasidan 7 nafar a’zo; doimiy asosda rais, o‘rinbosar, kotib va 11 sudya — 14 kishi ishlaydi. 14-moddaga ko‘ra majlis a’zolarning kamida uchdan ikki qismi (21 × 2/3 = 14) ishtirok etsa vakolatli.",
+      "source": "«Sudyalar oliy kengashi to‘g‘risida»gi Qonun, 5, 14-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 51,
+      "topic": "Sudyalar oliy kengashi tarkibi"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Qonunchilik palatasi qonunni 2026-yil 2-fevralda qabul qildi. Qonunning keyingi harakati haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) qonun Senatga 12-fevraldan kechiktirmay yuborilishi kerak",
+        "2) Senat 60 kun ichida qaror qabul qilmasa, qonun QP tomonidan Prezidentga yuboriladi",
+        "3) Senat rad etgan qonunni QP kamida 100 nafar deputat ovozi bilan yana ma’qullasa, qonun qabul qilingan hisoblanadi",
+        "4) Prezident qaytargan qonun avvalgi tahririda palatalarning 2/3 ovozi bilan ma’qullansa, Prezident uni 30 kun ichida imzolaydi"
+      ],
+      "options": ["1, 3, 4", "1, 2, 3", "2, 4", "1, 2"],
+      "answer": {"index": 1},
+      "explanation": "99-moddaga ko‘ra QP qabul qilgan qonun 10 kundan kechiktirmay (12-fevralgacha) Senatga yuboriladi; Senat 60 kun ichida qaror qabul qilmasa, qonun QP tomonidan Prezidentga yuboriladi. Rad etilgan qonun deputatlar umumiy sonining 2/3 qismi (150 × 2/3 = 100) ovozi bilan qayta ma’qullansa qabul qilingan hisoblanadi. Veto yengilganda Prezident qonunni 14 kun ichida imzolashi kerak, 30 kun emas.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 99-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Qonun qabul qilish tartibi"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra quyidagilardan qaysilari Konstitutsiyaviy sudga murojaat qilish huquqiga ega? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Bola huquqlari bo‘yicha vakil (Bolalar ombudsmani)",
+        "QP deputatlari umumiy sonining kamida 1/4 qismidan iborat guruh",
+        "senatorlar umumiy sonining kamida 1/5 qismidan iborat guruh",
+        "xalq deputatlari Toshkent shahar Kengashi",
+        "O‘zbekiston Respublikasi Hisob palatasi",
+        "Markaziy saylov komissiyasi"
+      ],
+      "answer": {"indexes": [0, 1, 4]},
+      "explanation": "Qonunning 27-moddasida Bolalar ombudsmani, QP deputatlari va senatorlarning kamida to‘rtdan bir qismidan iborat guruhlari hamda Hisob palatasi murojaat subyektlari sifatida sanab o‘tilgan. Senatorlar guruhi uchun chegara 1/5 emas, 1/4; mahalliy Kengashlar (Jo‘qorg‘i Kengesdan tashqari) va MSK ro‘yxatda yo‘q.",
+      "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 27-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 36,
+      "topic": "Konstitutsiyaviy sudga murojaat subyektlari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 1,
+      "topic": "Prezidentlikka qo‘yiladigan talablar",
+      "a": {
+        "stem": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi Prezidenti lavozimiga necha yoshdan kichik bo‘lmagan fuqaro saylanishi mumkin?",
+        "kind": "number",
+        "accepted": ["35", "o‘ttiz besh", "o'ttiz besh", "ottiz besh"],
+        "show": "35 yosh",
+        "explanation": "Konstitutsiyaning 106-moddasiga ko‘ra Prezident lavozimiga o‘ttiz besh yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan fuqaro saylanishi mumkin.",
+        "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 106-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Prezidentlikka nomzod bevosita saylovgacha kamida necha yil O‘zbekiston hududida muqim yashagan bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": ["10", "o‘n", "o'n", "on"],
+        "show": "10 yil",
+        "explanation": "106-moddaga ko‘ra nomzod bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan bo‘lishi kerak (Saylov kodeksi 61-moddasi ham shunday).",
+        "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 106-modda; Saylov kodeksi, 61-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 39,
+      "topic": "Aholi punktlari toifalari",
+      "a": {
+        "stem": "«Ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonunga ko‘ra tuman bo‘ysunuvidagi shahar aholisining soni, qoida tariqasida, kamida necha kishi bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": ["7000", "7 000", "yetti ming", "7 ming"],
+        "show": "7 000 kishi",
+        "explanation": "Qonunning 3-moddasiga ko‘ra tuman bo‘ysunuvidagi shahar — aholisi, qoida tariqasida, kamida yetti ming kishi bo‘lgan, sanoat korxonalari va rivojlangan infratuzilmaga ega aholi punkti.",
+        "source": "«O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonun, 3-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Shaharcha maqomidagi aholi punkti aholisining soni, qoida tariqasida, kamida necha kishi bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": ["2000", "2 000", "ikki ming", "2 ming"],
+        "show": "2 000 kishi",
+        "explanation": "3-moddaga ko‘ra shaharcha — aholisi, qoida tariqasida, kamida ikki ming kishi bo‘lgan, sanoat korxonalari, temir yo‘l stansiyalari va boshqa muhim obyektlar yaqinidagi aholi punkti.",
+        "source": "«O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida»gi Qonun, 3-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

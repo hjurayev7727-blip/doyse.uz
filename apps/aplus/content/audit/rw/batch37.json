@@ -1,0 +1,1251 @@
+{
+ "batch": 37,
+ "questions": [
+  {
+   "id": 1169,
+   "type": "fill_blank",
+   "stem": "Protest kelib tushgan vaqtdan ___ kunlik muddatda ko‘rib chiqiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "15",
+     "10",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "10 kun.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1170,
+   "type": "single",
+   "stem": "Prokuror nazoratining to‘rt yo‘nalishi qaysilar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Qonunlar ijrosi ustidan nazorat",
+     "Fuqarolarning huquqlariga rioya etilishi nazorati",
+     "Jinoyatchilikka qarshi kurash organlari nazorati",
+     "Jazoni ijro etish muassasalari nazorati"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "III bo‘lim to‘rt bobga bo‘lingan va aynan shu to‘rt yo‘nalishni qamraydi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, III bo‘lim",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1317,
+   "type": "single",
+   "stem": "5-moddaga ko‘ra prokuratura faoliyati prinsiplariga qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Birlik va markazlashganlik",
+     "Qonuniylik",
+     "Mustaqillik",
+     "Oshkoralik"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Beshta prinsip: birlik, markazlashganlik, qonuniylik, mustaqillik, oshkoralik. Prokuratura faoliyatiga aralashish taqiqlanadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1338,
+   "type": "single",
+   "stem": "Prokuratura qanday tizim sifatida ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud hokimiyati tarkibiga kiruvchi, Oliy sudga bo‘ysunuvchi tizim",
+     "Hududiy mustaqil organlar to‘plami, har biri alohida hisobdor",
+     "Bosh prokuror rahbarlik qiladigan yagona markazlashtirilgan tizim",
+     "Vazirlar Mahkamasiga bo‘ysunuvchi ijro hokimiyati organlari tizimi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1-modda: prokuratura — Bosh prokuror rahbarlik qiladigan prokuratura organlarining yagona markazlashtirilgan tizimidir.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1385,
+   "type": "case",
+   "stem": "Prokuror qanday hujjat qo‘llaydi?",
+   "context": "Prokuror tekshiruv chog‘ida korxona rahbari qonun buzilishiga yo‘l qo‘yishi mumkinligini aniqladi, lekin hali huquqbuzarlik sodir bo‘lmagan.",
+   "payload": {
+    "options": [
+     "Ogohlantiruv",
+     "Qaror",
+     "Taqdimnoma",
+     "Protest"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "42-modda: huquqbuzarlikning oldini olish maqsadida yozma ogohlantiruv beriladi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, V bo‘lim",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1523,
+   "type": "single",
+   "stem": "Qonun nechta bo‘lim va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "8 bo‘lim · 60 modda",
+     "7 bo‘lim · 56 modda",
+     "5 bo‘lim · 48 modda",
+     "6 bo‘lim · 52 modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 7 bo‘lim va 56 moddadan iborat (2001-yil 29-avgust, 257-II-son).",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1676,
+   "type": "fill_blank",
+   "stem": "Prokuratura to‘g‘risidagi qonun ___ bo‘lim va 56 moddadan iborat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "8",
+     "5",
+     "6",
+     "7"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "7 bo‘lim.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1679,
+   "type": "single",
+   "stem": "Bosh prokuror qanday tartibda tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sudyalar oliy kengashi taqdimiga binoan Prezident tayinlaydi",
+     "Qonunchilik palatasi ma’qullaganidan keyin Oliy Majlis saylaydi",
+     "Prezident yakka o‘zi, Senat roziligisiz farmon bilan tayinlanadi",
+     "Senat ma’qullaganidan keyin Prezident tomonidan tayinlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12-modda: Senat ma’qullaganidan keyin Prezident tayinlaydi; vakolat muddati 5 yil; ayni bir shaxs surunkasiga ikki muddatdan ortiq bo‘la olmaydi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 12-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1871,
+   "type": "single",
+   "stem": "Qoraqalpog‘iston Respublikasi prokurorini kim tayinlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh prokuror bilan kelishilgan holda QR Jo‘qorg‘i Kengesi",
+     "Bosh prokuror QR Jo‘qorg‘i Kengesi bilan kelishmasdan yakka tayinlaydi",
+     "Prezident Bosh prokuror taqdimiga binoan farmon bilan tayinlaydi",
+     "Senat QR Jo‘qorg‘i Kengesi taqdimiga binoan tayinlaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10-modda: QR prokurori Bosh prokuror bilan kelishilgan holda Qoraqalpog‘iston Respublikasining oliy vakillik organi tomonidan tayinlanadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1941,
+   "type": "single",
+   "stem": "Bosh prokuror Qonunchilik palatasiga qanday huquq orqali murojaat etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Deputatlik so‘rovi yuborish huquqi orqali",
+     "Jismoniy shaxslarning murojaat huquqi orqali",
+     "Qonunchilik tashabbusi huquqi orqali",
+     "Jamoaviy petitsiya kiritish huquqi orqali"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "13-modda: Bosh prokuror o‘z vakolatlari doirasidagi masalalar bo‘yicha qonunchilik tashabbusi huquqiga ega.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1944,
+   "type": "single",
+   "stem": "Protest qancha muddatda ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 kun",
+     "3 kun",
+     "10 kun",
+     "15 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "38-modda: protest kelib tushgan vaqtdan boshlab 10 kunlik muddatdan kechiktirmay ko‘rib chiqiladi; natija haqida 3 kun ichida yozma xabar beriladi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1960,
+   "type": "single",
+   "stem": "Ogohlantiruv hujjati qanday maqsadga xizmat qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazolash",
+     "Huquqbuzarlikning oldini olish",
+     "Sudga da’vo kiritish",
+     "Jinoyat ishi qo‘zg‘atish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "42-modda: ogohlantiruv — huquqbuzarlikning oldini olish maqsadida mansabdor shaxslar va fuqarolarni yozma ravishda ogohlantirish; u jazolash xususiyatiga ega emas.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 42-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2185,
+   "type": "single",
+   "stem": "Prokuror lavozimiga tayinlanish uchun eng kam yosh va ma’lumot talabi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30 yosh · oliy ma’lumot",
+     "25 yosh · oliy yuridik ma’lumot",
+     "23 yosh · har qanday oliy",
+     "21 yosh · o‘rta maxsus"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "43-modda: prokuror lavozimiga 25 yoshdan kichik bo‘lmagan, oliy yuridik ma’lumotli shaxs tayinlanadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 43-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2243,
+   "type": "case",
+   "stem": "Prokuror endi nima qila oladi?",
+   "context": "Prokuror hokimlikning qonunga zid qaroriga protest keltirdi. Hokimlik uni rad etdi.",
+   "payload": {
+    "options": [
+     "Bir oy ichida sudga ariza bilan murojaat qiladi; ariza hujjat amalini to‘xtatib qo‘yadi",
+     "Qarorni o‘zi bekor qiladi va bu haqda hujjat chiqargan organga bir oy ichida xabar beradi",
+     "Uch oy ichida sudga ariza beradi; ariza berilishi hujjat amalini to‘xtatib qo‘ymaydi",
+     "Hech nima — protest rad etilgach prokuror hujjatni boshqa tartibda nizolasha olmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "38-modda: rad etilganidan keyin bir oy ichida sudga ariza beriladi va bu hujjat amalini sud ko‘rib chiqquniga qadar to‘xtatib qo‘yadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2297,
+   "type": "matching",
+   "stem": "Prokuror nazorati hujjati va uning muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Protest",
+     "Qaror",
+     "Taqdimnoma",
+     "Ariza"
+    ],
+    "right": [
+     "1 oy ichida javob beriladi",
+     "Sudga beriladi, davlat boji olinmaydi",
+     "15 kun ichida ko‘rib chiqiladi",
+     "10 kun ichida ko‘rib chiqiladi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "V bo‘limdagi asosiy muddatlar. Har uchala hujjat bo‘yicha natija haqida 3 kun ichida yozma xabar beriladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2363,
+   "type": "fill_blank",
+   "stem": "Prokuror lavozimiga ___ yoshdan kichik bo‘lmagan shaxs tayinlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "21",
+     "23",
+     "25",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25 yosh.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 43-modda",
+   "difficulty": 2,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2644,
+   "type": "single",
+   "stem": "Prokuror nazorati hujjatlarining besh turiga qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Protest",
+     "Qaror va taqdimnoma",
+     "Ariza",
+     "Ogohlantiruv"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "V bo‘lim: protest (38-m.), qaror (39-m.), taqdimnoma (40-m.), ariza (41-m.), ogohlantiruv (42-m.).",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, V bo‘lim",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2731,
+   "type": "single",
+   "stem": "Bosh prokuratura huzuridagi Majburiy ijro byurosi direktori qanday maqomga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Viloyat hokimi maqomiga tenglashtirilgan",
+     "Adliya vaziri maqomiga tenglashtirilgan shaxs",
+     "Bosh prokurorning birinchi o‘rinbosari maqomida",
+     "O‘zbekiston Respublikasi Bosh davlat ijrochisi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18¹-modda: byuro direktori Bosh prokuror taqdimnomasiga binoan Prezident tomonidan tayinlanadi va u O‘zbekiston Respublikasi Bosh davlat ijrochisi hisoblanadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 18¹-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2764,
+   "type": "single",
+   "stem": "Protest rad etilsa, prokuror qanday muddatda sudga ariza berishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 kun ichida",
+     "3 oy ichida",
+     "1 oy ichida",
+     "15 kun ichida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "38-modda: rad etilganligi haqida xabar olinganidan yoki muddat o‘tganidan keyin bir oy ichida. Sudga berilgan ariza hujjat amalini sud ko‘rib chiqquniga qadar to‘xtatib qo‘yadi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2800,
+   "type": "single",
+   "stem": "Prokuror qarori (ma’muriy yoki intizomiy javobgarlik to‘g‘risida) qancha muddatda ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 kun",
+     "3 kun",
+     "10 kun",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "39-modda: kelib tushgan kundan boshlab 15 kun ichida; natija haqida 3 kun ichida yozma xabar beriladi.",
+   "source_note": "“Prokuratura to‘g‘risida”gi qonun, joriy tahrir, 39-modda",
+   "difficulty": 3,
+   "document_id": 23,
+   "pool": "practice",
+   "doc": "“Prokuratura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 270,
+   "type": "single",
+   "stem": "Referendum ovoz berish sanasi e’londan keyin qanday oraliqda tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1,5 oydan 3 oygacha",
+     "6 oydan 1 yilgacha",
+     "1 oydan 2 oygacha",
+     "3 oydan 6 oygacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "E’londan 1,5 oydan 3 oygacha bo‘lgan davrda tayinlanishi mumkin.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 276,
+   "type": "single",
+   "stem": "Qonun nechta bob va nechta asosiy moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 bob · 35 modda",
+     "7 bob · 40 modda",
+     "10 bob · 52 modda",
+     "8 bob · 43 modda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonun 8 bob va 43 ta asosiy moddadan iborat (2001-yil 30-avgust, 265-II-son).",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 379,
+   "type": "single",
+   "stem": "Uchastka komissiyasi ro‘yxatdagi xato haqidagi arizani qancha muddatda ko‘rib chiqadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 soat",
+     "5 kun",
+     "10 kun",
+     "3 kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ariza 24 soat ichida ko‘rib chiqiladi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 5-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 398,
+   "type": "single",
+   "stem": "Referendum tashabbuskor guruhi kamida necha kishidan iborat bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "500",
+     "200",
+     "100",
+     "50"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Tashabbuskor guruhning eng kam a’zolari soni — 100 kishi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 429,
+   "type": "single",
+   "stem": "Referendumni o‘tkazish bo‘yicha vakolatli organ qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis Qonunchilik palatasi",
+     "Adliya vazirligi va uning organlari",
+     "Markaziy saylov komissiyasi",
+     "Vazirlar Mahkamasi va hokimliklar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Referendumni tashkil etish va o‘tkazish O‘zbekiston Respublikasi Markaziy saylov komissiyasi zimmasida.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 513,
+   "type": "single",
+   "stem": "Referendum tashabbusi uchun ovozga haqli fuqarolarning qancha qismidan imzo talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 %",
+     "3 %",
+     "20 %",
+     "5 %"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Ovozga haqli fuqarolar umumiy sonining kamida 5 foizi imzosi zarur.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 523,
+   "type": "single",
+   "stem": "Referendum tushunchasi qanday ta’riflanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Aholining ijtimoiy fikrini o‘rganish maqsadida davlat organlari tomonidan tanlab o‘tkaziladigan so‘rov bo‘lib, uning natijalari faqat tavsiyaviy xususiyatga ega",
+     "Qonun loyihalarini jamoatchilik muhokamasiga qo‘yish maqsadida mahalla fuqarolar yig‘inlari tomonidan o‘tkaziladigan ochiq ovoz berish va takliflar yig‘ish",
+     "Jamiyat va davlat hayotining eng muhim masalalari yuzasidan qonunlar qabul qilish maqsadida Oliy Majlis palatalarining qo‘shma majlisida o‘tkaziladigan ovoz berish",
+     "Jamiyat va davlat hayotining eng muhim masalalari yuzasidan qonunlar va boshqa qarorlarni qabul qilish maqsadida o‘tkaziladigan umumxalq ovoz berishi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda aynan shunday ta’rif beradi. Referendumda qabul qilingan qarorlar oliy yuridik kuchga ega.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 540,
+   "type": "single",
+   "stem": "Referendum qaysi holatlarda o‘tkazilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yozgi ta’til davrida va undan keyingi 1 oy ichida, fuqarolar ishtiroki kam bo‘lgani sababli",
+     "Harbiy vaqt yoki favqulodda holat davomida va tugaganidan keyin 3 oy ichida",
+     "Parlament sessiyasi davrida va sessiya tugaganidan keyin 3 oy ichida",
+     "Saylov yilida va saylovdan keyingi 6 oy ichida, harbiy holat esa to‘sqinlik qilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-modda: harbiy vaqt yoki favqulodda holat davomida hamda tugaganidan keyin uch oy ichida; shuningdek bir xil mazmundagi referendum natijalari e’lonidan keyin bir yil davomida.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 766,
+   "type": "single",
+   "stem": "Uchastka komissiyasi referendum tayinlash qaroridan e’tiboran qancha muddatda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "15 kun",
+     "10 kun",
+     "25 kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "25 kunlik muddat belgilangan.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 4-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 869,
+   "type": "single",
+   "stem": "Tashabbuskor guruhga berilgan ro‘yxatdan o‘tganlik guvohnomasi qancha muddat amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "1 yil",
+     "3 oy",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Guvohnoma 3 oy amal qiladi — imzolar shu muddatda to‘planadi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 875,
+   "type": "single",
+   "stem": "MSK referendum yakunlarini qancha muddatda e’lon qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Eng ko‘pi bilan 1 oy ichida",
+     "Eng ko‘pi bilan 5 kun ichida",
+     "Eng ko‘pi bilan 3 kun ichida",
+     "Eng ko‘pi bilan 10 kun ichida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Referendum o‘tkazilgandan keyin eng ko‘pi bilan 10 kun ichida.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 7-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1035,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Tashabbuskor guruh davlat budjeti daromadlarini oshirish masalasini referendumga chiqarmoqchi.",
+   "payload": {
+    "options": [
+     "Ha — faqat Oliy Majlis palatalarining roziligi olingan bo‘lsa",
+     "Ha — lekin faqat mahalliy referendumda, respublikada emas",
+     "Ha — agar kamida 200 ming fuqaro imzosi to‘plansa mumkin",
+     "Yo‘q — budjet va soliqlar referendum predmeti bo‘la olmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-modda budjet va soliqlar masalasini referendum predmetidan istisno qiladi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1053,
+   "type": "fill_blank",
+   "stem": "Referendum tashabbuskor guruhi kamida ___ kishidan iborat bo‘ladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "50",
+     "500",
+     "100",
+     "200"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "100 kishi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1177,
+   "type": "single",
+   "stem": "Referendumda ishtirok etish yoshi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "18",
+     "16",
+     "21",
+     "25"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Referendumda ovoz berish huquqi uchun eng kam yosh — 18.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1261,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "5 kun",
+     "3 oy",
+     "2 hafta",
+     "1,5–3 oy"
+    ],
+    "right": [
+     "Ro‘yxatdan o‘tganlik guvohnomasi amal qilish muddati",
+     "Oliy Majlis palatalari tashabbusni ko‘rib chiqishi",
+     "MSK tashabbuskor guruhni ro‘yxatdan o‘tkazish qarori",
+     "E’londan keyin ovoz berish sanasi tayinlanadigan oraliq"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "Referendum tayinlash bosqichlarining asosiy muddatlari.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1312,
+   "type": "single",
+   "stem": "MSK imzo varaqalarini tekshirib, Qonunchilik palatasiga xulosani qancha muddatda yuboradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 kun",
+     "1 oy",
+     "10 kun",
+     "5 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "10 kunlik muddat belgilangan.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1431,
+   "type": "single",
+   "stem": "Referendum uchastka komissiyasi a’zosi bo‘lish uchun eng kam yosh qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21",
+     "25",
+     "30",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Uchastka komissiyasiga a’zo bo‘lish uchun eng kam yosh — 21.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 4-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1480,
+   "type": "single",
+   "stem": "Nimalar referendum predmeti bo‘LMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Hududiy yaxlitlikni o‘zgartirish",
+     "Davlat budjeti va soliqlar",
+     "Amnistiya va afv etish",
+     "Mansabdor shaxslarni tayinlash va ozod etish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-modda oltita masalani sanaydi; bu to‘rttasi ular qatorida, shuningdek favqulodda choralar va xalqaro majburiyatlarni bajarish.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1539,
+   "type": "single",
+   "stem": "Komissiya majlisi vakolatli bo‘lishi uchun qancha a’zo ishtirok etishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "To‘rtdan uch qismi",
+     "Kamida uchdan ikki qismi",
+     "Barcha a’zolar",
+     "Yarmidan ko‘pi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Majlis vakolatli bo‘lishi uchun kamida 2/3 a’zo ishtirok etishi shart.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 4-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1656,
+   "type": "single",
+   "stem": "Referendumda qaror qabul qilingan hisoblanishi uchun qancha ovoz kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ovoz berishda ishtirok etganlarning yarmidan ko‘prog‘i",
+     "To‘rtdan uch qismi",
+     "Ro‘yxatga kiritilganlarning yarmidan ko‘pi",
+     "Uchdan ikki qismi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ishtirok etganlarning yarmidan ko‘prog‘i yoqlab ovoz bersa, qaror qabul qilingan hisoblanadi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 6-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1894,
+   "type": "fill_blank",
+   "stem": "Referendum yakunlari eng ko‘pi bilan ___ kun ichida e’lon qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "3",
+     "15",
+     "10"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "10 kun.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 7-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1962,
+   "type": "single",
+   "stem": "Ovoz beruvchilar ro‘yxati qachon tanishish uchun e’lon qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Referendumga 5 kun qolganda",
+     "Referendumga 10 kun qolganda",
+     "Referendumga 15 kun qolganda",
+     "Referendum kuni"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ro‘yxat ovoz berish kuniga 10 kun qolganda e’lon qilinadi; o‘zgartirish kiritish esa 5 kun qolganda to‘xtatiladi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 5-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2095,
+   "type": "fill_blank",
+   "stem": "Referendum tashabbusi uchun ovozga haqli fuqarolarning kamida ___ foizi imzosi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "20",
+     "5",
+     "3",
+     "10"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "5 foiz.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2227,
+   "type": "single",
+   "stem": "Referendum o‘tmagan deb qachon topiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ro‘yxatga kiritilganlarning yarmidan kami ishtirok etsa",
+     "Ro‘yxatga kiritilganlarning 33 foizidan kami ishtirok etsa",
+     "Bunday qoida yo‘q — ishtirokchilar sonidan qat’i nazar o‘tadi",
+     "Ro‘yxatga kiritilganlarning 25 foizidan kami ishtirok etsa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ro‘yxatga kiritilganlarning yarmidan kami ishtirok etsa, referendum o‘tmagan deb topiladi. Diqqat: saylovda bu chegara 33 foiz.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 6-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2268,
+   "type": "single",
+   "stem": "MSK tashabbuskor guruhni ro‘yxatdan o‘tkazish to‘g‘risida qarorni qancha muddatda qabul qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 kun",
+     "10 kun",
+     "3 kun",
+     "15 kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Hujjatlar topshirilgandan e’tiboran 5 kun ichida.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2356,
+   "type": "single",
+   "stem": "Komissiya qarorlari ustidan shikoyat qilish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 kun",
+     "5 kun",
+     "10 kun",
+     "15 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Shikoyat va e’tiroz bildirish muddati — 5 kun.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 8-bob",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2484,
+   "type": "case",
+   "stem": "Natija qanday bo‘ladi?",
+   "context": "Referendumda ro‘yxatga kiritilganlarning 45 foizi ishtirok etdi, ulardan 80 foizi «ha» dedi.",
+   "payload": {
+    "options": [
+     "Takroriy referendum o‘tkaziladi — ishtirok yarmidan kam",
+     "MSK natijani o‘zi hal qiladi — ovozlar ko‘pchiligi asosida",
+     "Referendum o‘tmagan deb topiladi — ishtirok yarmidan kam",
+     "Qaror qabul qilingan — ishtirokchilarning ko‘pchiligi yoqlagan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Ro‘yxatga kiritilganlarning yarmidan kami ishtirok etgani uchun referendum o‘tmagan hisoblanadi — yoqlaganlar foizi ahamiyatga ega emas.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 6-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2506,
+   "type": "single",
+   "stem": "Ovoz berish natijalari bayonnomasi uchastka binosiga qancha muddatga osib qo‘yiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "72 soat",
+     "24 soat",
+     "48 soat",
+     "12 soat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Bayonnoma 48 soat davomida osib qo‘yiladi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 6-bob",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2563,
+   "type": "single",
+   "stem": "Referendum uchastkalari qanday tashkil etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tuman markazlarida alohida tashkil etiladi",
+     "Saylov uchastkalari bazasida tashkil etiladi",
+     "Har bir referendum uchun yangidan tuziladi",
+     "Mahalla fuqarolar yig‘inlari bo‘yicha tuziladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "16-modda: referendum uchastkalari saylov uchastkalari bazasida tashkil etiladi.",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 2,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2653,
+   "type": "single",
+   "stem": "Referendumda qabul qilingan qaror qanday o‘zgartirilishi yoki bekor qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaviy sud qarori bilan",
+     "Prezident farmoni bilan",
+     "Oliy Majlis qonuni bilan",
+     "Faqat referendum yo‘li bilan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda: referendum qarori faqat referendum yo‘li bilan bekor qilinishi yoki o‘zgartirilishi mumkin (agar qarorning o‘zida boshqacha tartib belgilanmagan bo‘lsa).",
+   "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 3,
+   "document_id": 24,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

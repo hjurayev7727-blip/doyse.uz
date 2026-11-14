@@ -1,0 +1,1381 @@
+{
+ "batch": 22,
+ "items": [
+  {
+   "id": 2073,
+   "action": "rewrite",
+   "reason": "Oddiy «nechchi kun» savoli, manba qavsi yo‘q; 14-modda bo‘yicha 2639, 2698 bilan takror. 14-moddaning barcha muddatlari raqamlangan fikrlarga yig‘ildi, 2639 va 2698 boshqa moddalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Nuqsonli tovarni almashtirib berish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sotuvchi nuqsonli tovarni ayni shunday markali (modelli, artikulli) tovarga, sifatni qo‘shimcha tekshirish zarur bo‘lmasa, yetti kunlik muddatda almashtirib berishi shart;",
+      "2) tovar sifatini sotuvchi qo‘shimcha tekshirishi zarur bo‘lsa, almashtirish muddati talab qo‘yilgan paytdan e’tiboran o‘n kun;",
+      "3) ayni shunday markali tovar bo‘lmasa, almashtirish talabi da’vo qilingan paytdan e’tiboran bir oy ichida qondirilishi kerak;",
+      "4) cho‘l va olis joylarda almashtirish talabi navbatdagi tovar yetkazib berish muddati ichida, lekin uch oydan kechiktirmay qondiriladi;",
+      "5) muddatlar o‘tkazib yuborilgan har bir kun uchun sotuvchi tovar bahosining bir foizi miqdorida neustoyka (penya) to‘laydi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: sotuvchi tovarni «yetti kunlik muddatda, tovar sifatini ... qo‘shimcha ravishda tekshirish zarur bo‘lganida esa, iste’molchi talab qo‘ygan paytdan e’tiboran yigirma kun ichida almashtirib berishi shart». Ayni shunday markali tovar bo‘lmasa — bir oy ichida; muddatlar o‘tkazib yuborilgan har bir kun uchun «tovar bahosining bir foizi miqdorida neustoyka (penya)» to‘lanadi — 1, 3, 5 to‘g‘ri. 2-fikr xato: qo‘shimcha tekshiruvda muddat o‘n emas, yigirma kun. 4-fikr xato: cho‘l va olis joylarda talab ikki oydan kechiktirmay qondiriladi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 14-модда: «...етти кунлик муддатда, ... йигирма кун ичида алмаштириб бериши шарт ... бир ой ичида ... лекин икки ойдан кечиктирмай ... товар баҳосининг бир фоизи миқдорида неустойка (пеня) тўлайди»"
+  },
+  {
+   "id": 2099,
+   "action": "rewrite",
+   "reason": "Javobi qonun matniga mos emas («xavfsizlik ko‘rsatmasi va kafolat taloni» — qonunda bunday ro‘yxat yo‘q), manba yo‘q, imloda kirill/turk harfi (talonı). 11-modda (kafolat muddatining hisoblanishi) bo‘yicha aniq savolga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Agar tovar iste’molchiga sotilgan kunni aniqlashning imkoni bo‘lmasa, kafolat muddati qaysi paytdan boshlab hisoblanadi?",
+    "payload": {
+     "options": [
+      "tovar ishlab chiqarilgan kundan",
+      "iste’molchi birinchi talab qo‘ygan kundan",
+      "tovar sotuvchi omboriga kelib tushgan kundan",
+      "texnik pasport rasmiylashtirilgan kundan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: «Kafolat muddati tovar iste’molchiga sotilgan yoki xizmat ko‘rsatilgan kundan boshlab hisoblanadi. Agar tovar sotilgan kunni aniqlashning imkoni bo‘lmasa, bu muddat tovar ishlab chiqarilgan kundan boshlab hisoblanadi». Iste’molchi talab qo‘ygan kun kafolat muddatining boshlanishi emas — u 15-moddaga ko‘ra kafolat muddatini uzaytirish hisobida ahamiyatga ega. Tovarning omborga kelgan kuni qonunda nazarda tutilmagan. Texnik pasport — kafolat muddati ko‘rsatiladigan hujjat, lekin muddat uni rasmiylashtirgan kundan hisoblanmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 11-модда: «Агар товар сотилган кунни аниқлашнинг имкони бўлмаса, бу муддат товар ишлаб чиқарилган кундан бошлаб ҳисобланади»"
+  },
+  {
+   "id": 2134,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, savol «mumkinmi?» shaklida kontekstsiz, variantlar har xil shaklda. 21-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Dilnoza “Smart Mobile” MChJ do‘konidan 4 500 000 so‘mlik smartfon sotib olmoqchi bo‘ldi. Sotuvchi smartfonni faqat 350 000 so‘mlik g‘ilof va pullik “kengaytirilgan sozlash” xizmati bilan birga sotishini aytdi. Sotuvchining talabi qonuniymi?",
+    "payload": {
+     "options": [
+      "Qonuniy: narxnomada ko‘rsatilgan bo‘lsa, sotuvchi tovarlarni faqat to‘plam holida sotishi mumkin",
+      "Qonuniy: qo‘shimcha xizmat narxi smartfon narxining o‘ndan biridan oshmagani uchun",
+      "Qonuniy: bunday cheklov faqat ijtimoiy himoyaga muhtoj xaridorlarga nisbatan amal qiladi",
+      "Qonuniy emas: sotuvchi iste’molchini haq evaziga qo‘shimcha tovar yoki xizmat olishga qistashga haqli emas"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: «Sotuvchi (ijrochi) iste’molchini haq evaziga qo‘shimcha tovarlar sotib olishga yoki qo‘shimcha xizmatlardan foydalanishga qistashga, shuningdek ko‘rsatilmagan xizmatlar uchun haq olishga haqli emas». Narxnomada ko‘rsatilgan tovar faqat shartnoma tuzish uchun taklif hisoblanadi (8-modda) va majburiy to‘plamga asos bo‘lmaydi. Qo‘shimcha xizmat narxining «o‘ndan bir» kabi chegarasi qonunda yo‘q. Taqiq barcha iste’molchilarga nisbatan amal qiladi, faqat imtiyozli toifalarga emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 21-модда: «Сотувчи (ижрочи) истеъмолчини ҳақ эвазига қўшимча товарлар сотиб олишга ёки қўшимча хизматлардан фойдаланишга қисташга ... ҳақли эмас»"
+  },
+  {
+   "id": 2250,
+   "action": "rewrite",
+   "reason": "Oddiy raqam so‘raydigan savol, manba qavsi yo‘q. 12-moddadagi xavfsizlik normalari bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Tovar (ish, xizmat) xavfsizligini ta’minlash haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) xizmat yoki yaroqlilik muddati belgilanmagan bo‘lsa, ishlab chiqaruvchi tovar xavfsizligini u iste’molchiga sotilgan paytdan e’tiboran o‘n yil mobaynida ta’minlashi shart;",
+      "2) xavfli tovar ishlab chiqarilganligi uchun qonunchilikka muvofiq muvofiqlik sertifikati bergan organ ham javobgar bo‘ladi;",
+      "3) xavfli tovarni qaytarib olish uchun barcha zarur choralarni ko‘rgan ishlab chiqaruvchi iste’molchi tovardan foydalanishni davom ettirgani tufayli yetkazilgan zarar uchun ham javob beradi;",
+      "4) zarar sabablarini bartaraf etib bo‘lmasa, davolash va oziq-ovqatga mo‘ljallangan tovarlar sotuvchi yoki ishlab chiqaruvchi tomonidan utilizatsiya qilinishi shart;",
+      "5) xavfli tovar partiyalarini muomaladan chiqarish tartibini Iste’molchilar huquqlarini himoya qilish agentligi belgilaydi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-modda: ishlab chiqaruvchi xavfsizlikni xizmat (yaroqlilik) muddati mobaynida, «agar bunday muddat belgilanmagan bo‘lsa, tovar iste’molchiga sotilgan ... dan e’tiboran o‘n yil mobaynida» ta’minlaydi; xavfli tovar uchun ishlab chiqaruvchi, normativ hujjatni tasdiqlagan organ va «muvofiqlik sertifikati bergan organ» javobgar; tuzatib bo‘lmaydigan holatda oziq-ovqat, davolash va maishiy kimyo tovarlari utilizatsiya qilinadi — 1, 2, 4 to‘g‘ri. 3-fikr xato: barcha choralarni ko‘rgan ishlab chiqaruvchi bunday zarar uchun «javobgarlikdan ozod qilinadi». 5-fikr xato: muomaladan chiqarish tartibini O‘zbekiston Respublikasi Hukumati belgilaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 12-модда: «...агар бундай муддат белгиланмаган бўлса, товар истеъмолчига сотилган (иш бажарилган) дан эътиборан ўн йил мобайнида унинг хавфсиз бўлишини таъминлаши шарт»; «...тартиби Ўзбекистон Республикаси Ҳукумати томонидан белгиланади»"
+  },
+  {
+   "id": 2310,
+   "action": "rewrite",
+   "reason": "Javob agentlik nomining o‘zida bor (javob sizib chiqadi), izoh faqat «25-modda». 25-moddadagi agentlik vakolatlari bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Monopoliyaga qarshi kurashish qo‘mitasi huzuridagi Iste’molchilar huquqlarini himoya qilish agentligining vakolatlarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) qonunchilik buzilishi faktlari mavjud bo‘lganda tadbirkorlik subyektlarida moliyaviy-xo‘jalik faoliyatini taftish qilgan holda tekshiruv o‘tkazadi;",
+      "2) tovarlarning (ishlarning, xizmatlarning) nazorat xaridi amalga oshirilishini tashkil etadi;",
+      "3) iste’molchilar huquqlarini himoya qilish to‘g‘risidagi qonunchilikning qo‘llanilishiga doir masalalar yuzasidan rasmiy tushuntirishlar beradi;",
+      "4) iste’molchilar huquqlarini buzgan sotuvchining faoliyatini sud qarorisiz to‘xtatib qo‘yadi;",
+      "5) iste’molchilarning (iste’molchilar noma’lum doirasining) huquqlarini himoya qilib, sudga murojaat etish huquqiga ega."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda: agentlik «tovarlarning (ishlarning, xizmatlarning) nazorat xaridi amalga oshirilishini ... tashkil etadi», qonunchilikning qo‘llanilishiga doir «rasmiy tushuntirishlar beradi» va iste’molchilar huquqlarini himoya qilib «sudga murojaat etish huquqiga ega» — 2, 3, 5 to‘g‘ri. 1-fikr xato: tekshiruvlar «moliyaviy-xo‘jalik faoliyatiga aralashmagan holda» o‘tkaziladi. 4-fikr xato: agentlik faoliyatni to‘xtatmaydi, balki kamchiliklarni bartaraf etish to‘g‘risida ko‘rsatma yuboradi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 25-модда: «...назорат хариди амалга оширилишини ... ташкил этади; ... (молиявий-хўжалик фаолиятига аралашмаган ҳолда) текширишларни ўтказади; ... расмий тушунтиришлар беради; ... судга мурожаат этиш ҳуқуқига эга»"
+  },
+  {
+   "id": 2350,
+   "action": "rewrite",
+   "reason": "Chap ustunda faqat modda raqamlari — modda raqamini yodlash savoli, manba yo‘q, o‘ng ustundagi «6 ta asosiy huquq» qonunga mos emas. 1-moddadagi atamalar va ta’riflar moslashtirishiga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Atama va uning qonundagi ta’rifini moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "kafolat muddati",
+      "xizmat muddati",
+      "yaroqlilik (saqlash) muddati",
+      "tovarning jiddiy nuqsoni"
+     ],
+     "right": [
+      "tugagach, tovarning texnik holatidan qat’i nazar undan foydalanish to‘xtatilishi lozim bo‘lgan muddat",
+      "tugagach, tovar odamlar hayoti va sog‘lig‘i uchun xavf tug‘dirishi mumkin bo‘lgan davr",
+      "ichida foydalanish qoidalariga rioya etilsa, ishlab chiqaruvchi tovar sifatiga doir talablar bajarilishini kafolatlaydigan muddat",
+      "tovardan belgilangan maqsadda foydalanib bo‘lmaydigan qilib qo‘yadigan yoxud bartaraf etish uchun ko‘p mehnat va vaqt talab qiladigan kamchilik",
+      "tovarning shartnoma shartlariga yoxud sifatiga odatda qo‘yiladigan talablarga nomuvofiqligi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      1,
+      3
+     ]
+    },
+    "explanation": "1-modda: xizmat muddati — «u tamom bo‘lgach, tovarning texnik holatidan qat’i nazar, undan foydalanish to‘xtatilishi lozim»; yaroqlilik muddati — tugagach «tovar odamlar hayoti hamda sog‘lig‘i uchun xavf tug‘dirishi mumkin» bo‘lgan davr; kafolat muddati — ichida ishlab chiqaruvchi sifat talablari bajarilishini kafolatlaydigan muddat; jiddiy nuqson — tovardan belgilangan maqsadda foydalanib bo‘lmaydigan yoki bartaraf etish uchun ko‘p mehnat va vaqt talab qiladigan kamchilik. Ortiqcha variant — oddiy «nuqson» ta’rifi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 1-модда: «хизмат муддати — ... у тамом бўлгач, товарнинг техник ҳолатидан қатьи назар, ундан фойдаланиш тўхтатилиши лозим; яроқлилик (сақлаш) муддати — ... товар одамлар ҳаёти ҳамда соғлиғи учун хавф туғдириши мумкин»"
+  },
+  {
+   "id": 2370,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh faqat «10-modda». 10-moddadagi haq to‘lash qoidalari bo‘yicha raqamlangan fikrlarga (XATO) qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Tovarlar (ishlar, xizmatlar) uchun haq to‘lash haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) haq to‘lash shakli va tartibi iste’molchi bilan sotuvchi (ishlab chiqaruvchi, ijrochi) o‘rtasidagi kelishuvga binoan belgilanadi;",
+      "2) oldi-sotdi amalga oshirilganda iste’molchiga kassa yoki tovar cheki beriladi;",
+      "3) xarid summasi bazaviy hisoblash miqdoridan kam bo‘lsa, sotuvchi chek bermasdan tovar sotishi mumkin;",
+      "4) sotuvchi naqd pulsiz to‘lov uchun ayni bir markadagi tovarga naqd to‘lovdagidan yuqoriroq narx belgilashi mumkin;",
+      "5) naqd pulsiz shaklda haq to‘langanda iste’molchilarga rag‘batlantirishlar berilishi mumkin."
+     ],
+     "options": [
+      "2, 3",
+      "1, 4",
+      "4, 5",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-modda: «Oldi-sotdi amalga oshirilganda iste’molchiga kassa yoki tovar cheki beriladi. Tovarni kassa yoki tovar chekini bermasdan sotish taqiqlanadi» — summaga qarab istisno yo‘q, 3-fikr xato. Sotuvchining «haq to‘lash shakliga qarab tovarning ayni bir markasi ... uchun har xil narxlar ... belgilashi ... taqiqlanadi» — 4-fikr xato. 1, 2, 5-fikrlar qonun matniga mos: to‘lov shakli kelishuvga binoan belgilanadi, chek beriladi, naqd pulsiz to‘lovda rag‘batlantirish mumkin.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 10-модда: «Товарни касса ёки товар чекини бермасдан сотиш тақиқланади ... ҳақ тўлаш шаклига қараб ... ҳар хил нархлар (тарифлар) белгилаши ... тақиқланади»"
+  },
+  {
+   "id": 2374,
+   "action": "rewrite",
+   "reason": "Chap ustunda ikki marta «7 kun» — moslik bir ma’noli emas, «45 kun» va «masofadan savdoda 10 kun» qonunda yo‘q, manba yo‘q. 7, 11, 19-moddalardagi muddatlar bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7, 11 va 19-moddalari) Holat va qonunda belgilangan muddatni moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "noto‘g‘ri ma’lumot sababli tovardan kutilgan maqsadda foydalana olmagan iste’molchiga tegishli ma’lumot berilishining eng ko‘p muddati",
+      "shartnomada qisqaroq muddat belgilanmagan bo‘lsa, ijrochi bajarilgan ishdagi nuqsonlarni bartaraf etishi kerak bo‘lgan muddat",
+      "xizmat muddati belgilanmagan tovar ishlab chiqarishdan olib tashlangach, ishlab chiqaruvchi ehtiyot qismlar chiqarishi shart bo‘lgan muddat",
+      "kafolat muddati bo‘lmagan ish (xizmat) bo‘yicha nuqsonlar yuzasidan talab qo‘yish mumkin bo‘lgan, ish qabul qilingan kundan boshlanadigan muddat"
+     ],
+     "right": [
+      "o‘n yil",
+      "uch kun",
+      "olti oy",
+      "yigirma kun",
+      "yetti kun"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    "explanation": "7-modda: iste’molchi tegishli ma’lumot «oqilona qisqa (ko‘pi bilan uch kunlik) muddatda» berilishini talab qiladi. 19-modda: ishdagi nuqsonlar shartnomada qisqaroq muddat bo‘lmasa, talab qilingan kundan «yigirma kun ichida» bartaraf etiladi; kafolat muddati bo‘lmasa, talab ish qabul qilingan kundan «olti oy davomida» qo‘yiladi. 11-modda: xizmat muddati bo‘lmasa, ehtiyot qismlar tovar ishlab chiqarishdan olib tashlangan paytdan «o‘n yil mobaynida» chiqariladi. Ortiqcha variant «yetti kun» — 14-moddadagi tovarni almashtirish muddati.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 7, 11, 19-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 7-модда: «(кўпи билан уч кунлик) муддатда»; 11-модда: «...ишлаб чиқаришдан олиб ташланган пайтдан эътиборан ўн йил мобайнида»; 19-модда: «...олти ой давомида», «...йигирма кун ичида»"
+  },
+  {
+   "id": 2397,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, izohda modda oralig‘i (13–17) noaniq, to‘g‘ri variant boshqalardan farqli shaklda (javob sizib chiqadi). 13-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Iste’molchiga nuqsonli tovar sotilganda uning huquqlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) agar nuqson shartnoma tuzish paytida aytib o‘tilmagan bo‘lsa, iste’molchi o‘z xohishiga qarab qonunda sanab o‘tilgan talablardan birini qo‘yishga haqli;",
+      "2) iste’molchi tovarni boshqa markali (modelli) shunday tovarga almashtirib, xarid narxini tegishincha qayta hisob-kitob qilishni talab qilishi mumkin;",
+      "3) bu talablarni iste’molchi faqat ishlab chiqaruvchiga qo‘yadi;",
+      "4) kafolat muddati belgilangan tovar bo‘yicha talab tegishlicha rasmiylashtirilgan texnik pasport yoki uning o‘rnini bosuvchi hujjat taqdim etilganda ko‘rib chiqiladi;",
+      "5) tovarda aniqlangan nuqsonlar sotuvchi tomonidan bartaraf etiladi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-modda: nuqsonli tovar sotilganda iste’molchi, «agar bu hol shartnoma tuzish paytida aytib o‘tilmagan bo‘lsa, o‘z xohishiga qarab quyidagilardan birini talab qilishga haqli», jumladan boshqa markali tovarga almashtirib, narxni qayta hisob-kitob qilish; kafolatli tovar bo‘yicha talab texnik pasport yoki uning o‘rnini bosuvchi hujjat taqdim etilganda ko‘rib chiqiladi — 1, 2, 4 to‘g‘ri. 3-fikr xato: «Ushbu moddaning birinchi qismida bayon etilgan talablarni iste’molchi sotuvchiga qo‘yadi». 5-fikr xato: «Tovarda aniqlangan nuqsonlar ishlab chiqaruvchi tomonidan bartaraf etiladi».",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 13-модда: «...талабларни истеъмолчи сотувчига қўяди»; «Товарда аниқланган нуқсонлар ишлаб чиқарувчи томонидан бартараф этилади»"
+  },
+  {
+   "id": 2465,
+   "action": "rewrite",
+   "reason": "6 oylik muddat 13-modda bo‘yicha 2621, 2666 bilan takror edi; manba qavsi yo‘q. Takror fakt 17-moddaga (og‘ir tovarni eltish xarajatlari) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Hajmi katta yoki vazni ___ kilogrammdan ziyod tovarni ta’mirlash, narxini tushirish, almashtirish uchun eltish va iste’molchiga qaytarib keltirib berish sotuvchining (ishlab chiqaruvchining) kuchi bilan va uning hisobidan amalga oshiriladi.",
+    "payload": {
+     "options": [
+      "o‘n",
+      "uch",
+      "besh",
+      "yigirma"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Hajmi katta yoki vazni besh kilogrammdan ziyod tovarni ta’mirlash, narxini tushirish, almashtirish uchun eltish va iste’molchiga qaytarib keltirib berish sotuvchining (ishlab chiqaruvchining) kuchi bilan va uning hisobidan amalga oshiriladi». Bu majburiyat bajarilmasa, iste’molchi tovarni o‘zi eltishi mumkin, xarajatlarini esa sotuvchi qoplaydi. Uch, o‘n va yigirma kilogramm qonunda belgilanmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 17-модда: «Ҳажми катта ёки вазни беш килограммдан зиёд товарни ... элтиш ва истеъмолчига қайтариб келтириб бериш сотувчининг (ишлаб чиқарувчининг) кучи билан ва унинг ҳисобидан амалга оширилади»"
+  },
+  {
+   "id": 2490,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1 foizlik penya 14-modda bo‘yicha 2073 bilan takror, izohdagi «121-modda» aslida 12¹-modda. Takror fakt 12¹-moddaga (topshirish muddatini buzganlik uchun penya) hisob-kitobli kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12¹-moddasi) Javohir “Mebel Lux” MChJ bilan oldi-sotdi shartnomasi tuzib, 6 000 000 so‘mlik shkafning narxini oldindan to‘liq to‘ladi. Shartnomaga ko‘ra shkaf 1-martda topshirilishi kerak edi, biroq sotuvchi uni 9-martda topshirdi. Shartnomada vaqt birligi sifatida kun belgilangan. Sotuvchi Javohirga qancha penya to‘lashi shart?",
+    "payload": {
+     "options": [
+      "480 000 so‘m",
+      "48 000 so‘m",
+      "240 000 so‘m",
+      "120 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "12¹-modda: sotuvchi «kechiktirilgan har bir vaqt birligi (shartnomada ko‘rsatilgan daqiqa, soat, kun) uchun majburiyatning bajarilmagan qismining 0,5 foizi miqdorida iste’molchiga penya to‘laydi», bunda penya topshirilmagan tovar bahosidan oshmaydi. Hisob: 6 000 000 × 0,5% = 30 000 so‘m × 8 kun = 240 000 so‘m. 480 000 — bir foizdan hisoblangan (14-moddadagi almashtirish penyasi), 48 000 — 0,1 foizdan, 120 000 — 0,25 foizdan hisoblangan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 12¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 12¹-модда: «...кечиктирилган ҳар бир вақт бирлиги (шартномада кўрсатилган дақиқа, соат, кун) учун мажбуриятнинг бажарилмаган қисмининг 0,5 фоизи миқдорида истеъмолчига пеня тўлайди»"
+  },
+  {
+   "id": 2580,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; «ma’muriy va fuqarolik» javobi qonundagi aniq formulaga mos emas, variantlar har xil shaklda. 27-moddadagi mansabdor shaxslar javobgarligi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Ishlab chiqaruvchining mansabdor shaxsi iste’molchilarga tovar to‘g‘risida bila turib noto‘g‘ri ma’lumot taqdim etdi. Qonunga ko‘ra u qanday javobgarlikka tortiladi?",
+    "payload": {
+     "options": [
+      "ma’muriy javobgarlikka",
+      "intizomiy javobgarlikka",
+      "jinoiy javobgarlikka",
+      "moddiy javobgarlikka"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-modda: ishlab chiqaruvchining (ijrochining, sotuvchining) mansabdor shaxslari, yakka tartibdagi tadbirkorlar «iste’molchilarga tovarlar (ishlar, xizmatlar) to‘g‘risida axborot taqdim etmaganlik yoki bila turib noto‘g‘ri ma’lumotlar taqdim etganlik ... uchun ma’muriy javobgarlikka tortiladi». Qonun bu qilmish uchun intizomiy, jinoiy yoki moddiy javobgarlikni nazarda tutmaydi. Ma’muriy jazo qo‘llanilishi qoidabuzarlikni bartaraf etish majburiyatidan ozod etmaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4704 27-модда: «...била туриб нотўғри маълумотлар тақдим этганлик ... учун маъмурий жавобгарликка тортилади»"
+  },
+  {
+   "id": 2621,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda yo‘q, to‘g‘ri variant javob qoidasini to‘liq takrorlaydi (javob sizib chiqadi). Kazus aniq sanalar bilan qayta tuzildi; 6 oylik muddat faqat shu savolda qoldirildi (2465, 2666 boshqa moddalarga ko‘chirildi).",
+   "new": {
+    "type": "case",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Akmal sotuvchiga nuqsonli tovar bo‘yicha talab qo‘ya oladimi?",
+    "payload": {
+     "options": [
+      "Yo‘q, chunki bunday tovar bo‘yicha talab uch oy ichida qo‘yilishi kerak edi",
+      "Ha, lekin faqat nuqson sotuvdan oldin paydo bo‘lgani ekspertiza bilan tasdiqlansa",
+      "Yo‘q, chunki muddati belgilanmagan tovar bo‘yicha faqat ishlab chiqaruvchiga murojaat qilinadi",
+      "Ha, chunki nuqson qonunda belgilangan olti oy ichida aniqlangan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "13-modda: iste’molchi o‘z huquqlarini, agar nuqsonlar «kafolat muddati va yaroqlilik muddati belgilanmagan tovarlar bo‘yicha olti oy mobaynida» aniqlangan bo‘lsa, ro‘yobga chiqarishi mumkin. 10-martdan 25-avgustgacha olti oy o‘tmagan, kassa cheki ham bor — talab qo‘yiladi. Uch oylik muddat qonunda yo‘q. Ekspertiza talabning sharti emas. Talablar sotuvchiga qo‘yiladi (13-moddaning to‘rtinchi qismi), faqat ishlab chiqaruvchiga emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "Akmal 2026-yil 10-martda maishiy texnika do‘konidan kir yuvish mashinasi sotib oldi. Mashinaga kafolat muddati ham, yaroqlilik muddati ham belgilanmagan. 2026-yil 25-avgustda mashinada ishlab chiqarish nuqsoni aniqlandi. Akmalda kassa cheki saqlangan."
+   },
+   "evidence": "lex.uz/docs/-4704 13-модда: «...кафолат муддати ва яроқлилик муддати белгиланмаган товарлар бўйича олти ой мобайнида ... аниқланган бўлса, истеъмолчи мазкур ҳуқуқларини рўёбга чиқариши мумкин»"
+  },
+  {
+   "id": 2624,
+   "action": "rewrite",
+   "reason": "Barcha fikrlar to‘g‘ri bo‘lgan «1, 2, 3, 4» kombinatsiyasi — chalg‘ituvchi fikr yo‘q, savol taxmin bilan yechiladi; «oltita huquq» soni javobni beradi. 4-modda bo‘yicha xato fikrlar qo‘shilib qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari qonunda iste’molchilarning asosiy huquqlari sifatida nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) tovar (ish, xizmat), shuningdek ishlab chiqaruvchi (ijrochi, sotuvchi) haqida to‘g‘ri va to‘liq ma’lumot olish;",
+      "2) tovarni (ishni, xizmatni) erkin tanlash va uning tegishli darajada sifatli bo‘lishini talab qilish;",
+      "3) sotib olingan har qanday sifatli tovarni sababini ko‘rsatmasdan bir oy ichida qaytarish;",
+      "4) iste’molchilarning jamoat birlashmalarini tuzish;",
+      "5) tovar narxini belgilashda sotuvchi bilan teng ishtirok etish."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: iste’molchilar «tovar (ish, xizmat) haqida, shuningdek, ishlab chiqaruvchi (ijrochi, sotuvchi) haqida to‘g‘ri va to‘liq ma’lumot olish», «tovarni ... erkin tanlash va uning tegishli darajada sifatli bo‘lishini talab qilish», «iste’molchilarning jamoat birlashmalarini tuzish» huquqlariga ega — 1, 2, 4 to‘g‘ri. 3-fikr xato: sifatli nooziq-ovqat tovarini almashtirish huquqi 18-moddada o‘n kun bilan cheklangan va asosiy huquqlar ro‘yxatida yo‘q. 5-fikr xato: narxni belgilashda ishtirok etish huquqi qonunda nazarda tutilmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 4-модда: «...тўғри ва тўлиқ маълумот олиш; товарни (ишни, хизматни) эркин танлаш ...; истеъмолчиларнинг жамоат бирлашмаларини тузиш»"
+  },
+  {
+   "id": 2639,
+   "action": "rewrite",
+   "reason": "Ikki oylik muddat 14-modda bo‘yicha 2073 bilan takror; manba qavsi yo‘q. Takror fakt 16-moddaga (talab bajarilmaganda iste’molchining huquqi) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Sotuvchi iste’molchining nuqsonli tovarni almashtirib berish to‘g‘risidagi talabini bajarmadi. Shu holatda iste’molchi nimani talab qilishga haqli?",
+    "payload": {
+     "options": [
+      "sotuvchiga faqat ma’muriy jarima qo‘llanishini va uning faoliyati to‘xtatilishini",
+      "narxni nuqsonga mutanosib kamaytirishni yoki shartnoma bekor qilinib, zarar qoplanishini",
+      "faqat bepul ta’mirlashni va kafolat muddati ikki baravar uzaytirilishini",
+      "tovar narxining ikki baravari miqdorida qo‘shimcha kompensatsiya to‘lanishini"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda: agar sotuvchi «tovarni almashtirib berish yoki undagi nuqsonlarni bartaraf etish haqidagi talablarini bajarmagan bo‘lsa, iste’molchi tovarning xarid narxini nuqsonga mutanosib ravishda kamaytirishni yoki shartnomani bekor qilib yetkazilgan ziyon va ma’naviy zararni ... qoplashni talab qilishga haqli». Ma’muriy jarima va faoliyatni to‘xtatish iste’molchining fuqarolik talabi emas. Kafolatni ikki baravar uzaytirish ham, narxning ikki baravari miqdorida kompensatsiya ham qonunda yo‘q (kafolat faqat foydalanib bo‘lmagan davrga uzaytiriladi — 15-modda).",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 16-модда: «...истеъмолчи товарнинг харид нархини нуқсонга мутаносиб равишда камайтиришни ёки шартномани бекор қилиб етказилган зиён ва маънавий зарарни ... қоплашни талаб қилишга ҳақли»"
+  },
+  {
+   "id": 2652,
+   "action": "rewrite",
+   "reason": "Allergenlar haqidagi qoida bu qonunda yo‘q (fakt tasdiqlanmaydi), manba yo‘q, variantlar har xil shaklda. 6-moddadagi majburiy ma’lumotlar ro‘yxati bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Tovar (ish, xizmat) haqidagi ma’lumotda ko‘rsatilishi SHART bo‘lgan ma’lumotlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) tovarning tannarxi va sotuvchining savdo ustamasi miqdori;",
+      "2) tovarning nomi va u majburiy talablariga muvofiq kelishi shart bo‘lgan normativ hujjatning nomi;",
+      "3) tovar kelib chiqqan mamlakatning nomi;",
+      "4) tovarni ishlab chiqargan xodimlarning familiyasi va ismi;",
+      "5) litsenziyalar va ruxsat etish xususiyatiga ega hujjatlarning QR-kodi (matritsali shtrix kodi)."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: ma’lumotda «tovarning (ishning, xizmatning) nomi; tovar (ish, xizmat) majburiy talablariga muvofiq kelishi shart bo‘lgan normativ hujjatning nomi», «litsenziyalar va ruxsat etish xususiyatiga ega hujjatlarning QR-kodi», «tovar kelib chiqqan mamlakatning nomi» ko‘rsatilishi shart — 2, 3, 5 to‘g‘ri. 1-fikr xato: narx (tarif) va sotib olish shartlari ko‘rsatiladi, tannarx va ustama emas. 4-fikr xato: ishlab chiqaruvchining nomi va manzili ko‘rsatiladi, xodimlarning ismlari emas. Ma’lumot davlat tilida taqdim etiladi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 6-модда: «товарнинг (ишнинг, хизматнинг) номи; ... норматив ҳужжатнинг номи; ... QR-коди (матрицали штрих коди); ... товар келиб чиққан мамлакатнинг номи»"
+  },
+  {
+   "id": 2666,
+   "action": "rewrite",
+   "reason": "6 oylik muddat 13-modda bo‘yicha 2465, 2621 bilan takror; manba qavsi yo‘q. Takror fakt 15-moddaga (nuqsonlarni bepul bartaraf etish tartibi) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Tovar nuqsonlarini bepul bartaraf etish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) kafolat muddatida topilgan nuqsonni sotuvchi iste’molchi talab qo‘ygan paytdan e’tiboran yigirma kun ichida bepul bartaraf etishi lozim;",
+      "2) ishlab chiqaruvchi bunday nuqsonni o‘ttiz kun ichida bartaraf etishi lozim;",
+      "3) uzoq muddat foydalaniladigan tovar ta’mirlanayotganda iste’molchining talabiga ko‘ra nuqsonli tovar qaytarilganidan keyin uch kun ichida unga ayni shunday tovar berib turiladi;",
+      "4) nuqsonni bartaraf etish talabi qo‘yilganda kafolat muddati iste’molchi tovardan foydalana olmagan davrga teng muddatga uzaytiriladi;",
+      "5) ishlab chiqaruvchining aybi bilan yuzaga kelgan jiddiy nuqson bo‘yicha, xizmat muddati belgilanmagan bo‘lsa, talab besh yil mobaynida qo‘yilishi mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: kafolat muddatida topilgan nuqsonlarni «sotuvchi ... yigirma kun ichida, ishlab chiqaruvchi esa, o‘n kun ichida bepul bartaraf etishi lozim»; ta’mir vaqtida «uch kun ichida» ayni shunday tovar berib turiladi; kafolat muddati foydalana olmagan davrga teng muddatga uzaytiriladi — 1, 3, 4 to‘g‘ri. 2-fikr xato: ishlab chiqaruvchi uchun muddat o‘ttiz emas, o‘n kun. 5-fikr xato: xizmat muddati belgilanmagan bo‘lsa, jiddiy nuqson bo‘yicha talab o‘n yil mobaynida qo‘yiladi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 15-модда: «...сотувчи ... йигирма кун ичида, ишлаб чиқарувчи эса, ўн кун ичида бепул бартараф этиши лозим ... хизмат муддати белгиланмаган бўлса, ўн йил мобайнида ... уч кун ичида унга айни шундай ... товар бериб турилади»"
+  },
+  {
+   "id": 2698,
+   "action": "rewrite",
+   "reason": "Yetti kunlik almashtirish muddati 14-modda bo‘yicha 2073 bilan takror; manba yo‘q. Takror fakt 18-moddaga (sifatli tovarni almashtirish huquqi) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Shahzoda 2026-yil 3-sentabrda do‘kondan sifatli ko‘ylak sotib oldi, lekin keyinroq ko‘ylakning rangi unga yoqmadi. Ko‘ylak kiyilmagan, qadog‘i va yorlig‘i saqlangan, kassa cheki bor. Shahzoda ko‘ylakni ayni shunday tovarga almashtirib olish (bunday tovar sotuvda bo‘lmasa — pulini qaytarib olish) talabini xarid kunidan e’tiboran necha kun ichida qo‘yishi mumkin?",
+    "payload": {
+     "options": [
+      "yetti kun",
+      "o‘n to‘rt kun",
+      "o‘n kun",
+      "yigirma kun"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "18-modda: «Iste’molchi maqbul sifatli nooziq-ovqat tovarini xarid qilgan kunidan e’tiboran o‘n kun ichida ... uni ayni shunday tovarga almashtirib olishga bunday tovar sotuvda bo‘lmasa, pulini qaytarib olishga haqli». Tovardan foydalanilmagan, qadog‘i va iste’mol xususiyatlari saqlangan, xaridni tasdiqlovchi asos bor — shartlar bajarilgan. Yetti va yigirma kun — 14-moddadagi nuqsonli tovarni almashtirish muddatlari; o‘n to‘rt kun qonunda belgilanmagan.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 18-модда: «Истеъмолчи мақбул сифатли ноозиқ-овқат товарини харид қилган кунидан эътиборан ўн кун ичида ... алмаштириб олишга ... пулини қайтариб олишга ҳақли»"
+  },
+  {
+   "id": 2724,
+   "action": "rewrite",
+   "reason": "Ikki yillik muddat (ko‘chmas mulk) 13-modda bo‘yicha nuqsonli tovar savollari bilan bir moddada (2397, 2621); manba qavsi yo‘q. 27¹-moddaga (ko‘rsatma ustidan shikoyat) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) Iste’molchilar huquqlarini himoya qilish agentligi “Baraka” MChJga kamchiliklarni bartaraf etish to‘g‘risida ko‘rsatma yubordi. Jamiyat bu ko‘rsatma ustidan sudga shikoyat qildi. Ko‘rsatma favqulodda vaziyat, epidemiya yoki aholi hayoti va sog‘lig‘iga real xavfning oldini olish bilan bog‘liq emas. Ko‘rsatmaning ijrosi qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "shikoyatdan qat’i nazar, darhol ijro etilishi shart",
+      "sud shikoyatni ish yuritishga qabul qilgan kundan e’tiboran bekor bo‘ladi",
+      "sudning hal qiluv qarori qonuniy kuchga kirgunga qadar to‘xtatib turiladi",
+      "faqat yuqori turuvchi organ roziligi bilan to‘xtatiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27¹-modda: «Davlat boshqaruvi organining ko‘rsatmasi ustidan sudga shikoyat qilinishi uning ijro etilishini sudning hal qiluv qarori qonuniy kuchga kirgunicha to‘xtatib turadi», favqulodda vaziyatlar, epidemiyalar va aholi hayoti hamda sog‘lig‘iga real xavf bilan bog‘liq ko‘rsatmalar bundan mustasno. Shartda bunday istisno yo‘q, demak darhol ijro etish talab qilinmaydi. Sud shikoyatni qabul qilishi ko‘rsatmani bekor qilmaydi. Yuqori turuvchi organga shikoyat ham mumkin, lekin sudga shikoyatning to‘xtatuvchi kuchi uning roziligiga bog‘liq emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 27¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 27¹-модда: «...судга шикоят қилиниши унинг ижро этилишини суднинг ҳал қилув қарори қонуний кучга киргунига қадар тўхтатиб туради, бундан фавқулодда вазиятлар, эпидемиялар ... мустасно»"
+  },
+  {
+   "id": 2726,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri variantni umumiy mantiq bilan topish mumkin (boshqalar absurd). 1-moddadagi ta’riflar bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda qo‘llaniladigan asosiy tushunchalar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) iste’molchi — foyda chiqarib olish bilan bog‘liq bo‘lmagan holda shaxsiy iste’mol yoki boshqa maqsadlarda tovar sotib oluvchi fuqaro (jismoniy shaxs);",
+      "2) tovarni qayta sotish uchun sotib olgan yuridik shaxs ham iste’molchi deb tan olinadi;",
+      "3) ijrochi — shartnoma bo‘yicha iste’molchi uchun ishlar bajaradigan yoki xizmatlar ko‘rsatadigan korxona, tashkilot, muassasa, yakka tartibdagi tadbirkor yoki o‘zini o‘zi band qilgan shaxs;",
+      "4) sotuvchi deb faqat yuridik shaxs maqomiga ega savdo tashkiloti tan olinadi;",
+      "5) shartnoma — iste’molchi bilan sotuvchi (ishlab chiqaruvchi, ijrochi) o‘rtasidagi og‘zaki yoki yozma kelishuv."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: iste’molchi — «foyda chiqarib olish bilan bog‘liq bo‘lmagan holda shaxsiy iste’mol yoki boshqa maqsadlarda tovar sotib oluvchi ... fuqaro (jismoniy shaxs)»; ijrochi va sotuvchi — «korxona, tashkilot, muassasa yakka tartibdagi tadbirkor yoki o‘zini o‘zi band qilgan shaxslar»; shartnoma — «og‘zaki yoki yozma kelishuv» — 1, 3, 5 to‘g‘ri. 2-fikr xato: iste’molchi faqat fuqaro (jismoniy shaxs) bo‘ladi va foyda olish maqsadida xarid qilmaydi. 4-fikr xato: sotuvchi yakka tartibdagi tadbirkor yoki o‘zini o‘zi band qilgan shaxs ham bo‘lishi mumkin.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4704 1-модда: «истеъмолчи — фойда чиқариб олиш билан боғлиқ бўлмаган ҳолда ... фуқаро (жисмоний шахс); ... сотувчи — ... корхона, ташкилот, муассаса якка тартибдаги тадбиркор ёки ўзини ўзи банд қилган шахслар»"
+  },
+  {
+   "id": 2835,
+   "action": "rewrite",
+   "reason": "Penya chegarasi 12¹-modda bo‘yicha 2490 bilan bir moddada; manba qavsi yo‘q, izohda modda noaniq («14 va 121»). 19-moddaga (xizmat ko‘rsatishni kechiktirganlik uchun penya va uning chegarasi) hisob-kitobli kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Nodira “Usta Servis” MChJga 400 000 so‘m evaziga muzlatkichni ta’mirlashni buyurtma qildi. Ish shartnomada belgilangan muddatdan 120 kun kechiktirib tugatildi; shartnomada penya miqdori alohida kelishilmagan. Nodira ijrochidan jami qancha neustoyka (penya) undirishi mumkin?",
+    "payload": {
+     "options": [
+      "480 000 so‘m",
+      "240 000 so‘m",
+      "800 000 so‘m",
+      "400 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "19-modda: ish bajarishni boshlash va tugallash kechiktirilganda ijrochi har bir kechiktirilgan kun uchun «ish (xizmat) qiymatining ... bir foizi miqdorida neustoyka (penya) to‘laydi»; «Iste’molchi undirib olgan neustoyka (penya) summasi ... buyurtmaning umumiy bahosidan ortiq bo‘lishi mumkin emas». Hisob: 400 000 × 1% × 120 = 480 000, lekin chegara — 400 000 so‘m. 480 000 — chegarani hisobga olmagan natija; 240 000 — 0,5 foizdan hisoblangan; 800 000 — material yo‘qolganda to‘lanadigan ikki baravar qiymatga o‘xshatilgan, bu holatga tegishli emas.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 19-модда: «...бир фоизи миқдорида неустойка (пеня) тўлайди. Истеъмолчи ундириб олган неустойка (пеня) суммаси ... буюртманинг умумий баҳосидан ортиқ бўлиши мумкин эмас»"
+  },
+  {
+   "id": 2883,
+   "action": "rewrite",
+   "reason": "O‘ng ustundagi asoslar qonunda yo‘q («stressga» ma’naviy zarar, «asosiy nuqson» — pul qaytarish), moslik bahsli, manba yo‘q, imlo xatosi (mulkqa). 20-modda bo‘yicha raqamlangan fikrlarga (XATO) qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Tovar (ish, xizmat) nuqsonlari tufayli yetkazilgan zarar uchun mulkiy javobgarlik haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) sotuvchi bilan shartnoma munosabatlariga kirishmagan iste’molchi ham tovar nuqsoni tufayli yetkazilgan zararni qoplashni talab qilishga haqli;",
+      "2) muvofiqlikni baholash qoidalari buzilishi natijasida hayot va sog‘liqqa zarar yetkazilsa, muvofiqlikni baholash organi sotuvchi bilan birga solidar javobgar bo‘ladi;",
+      "3) xizmat (yaroqlilik) muddati belgilanmagan tovar bo‘yicha zarar tovar sotilgan paytdan e’tiboran besh yil mobaynida yuzaga kelgan bo‘lsa qoplanadi;",
+      "4) sotuvchi zarar yengib bo‘lmaydigan kuch tufayli yetkazilganini isbotlasa, javobgarlikdan ozod qilinadi;",
+      "5) nuqson tasdiqlangan taqdirda ham tekshiruv (ekspertiza) xarajatlari tekshiruvni o‘tkazgan iste’molchining zimmasida qoladi."
+     ],
+     "options": [
+      "2, 3",
+      "3, 5",
+      "1, 5",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: shartnoma munosabatlariga «kirishgan-kirishmaganidan qat’i nazar, har qanday iste’molchi» zarar qoplanishini talab qilishi mumkin; muvofiqlikni baholash organi «solidar javobgar bo‘ladi»; zarar yengib bo‘lmaydigan kuch tufayli yetkazilgani isbotlansa, javobgarlikdan ozod qilinadi — 1, 2, 4 to‘g‘ri. 3-fikr xato: muddat belgilanmagan bo‘lsa, zarar tovar ishlab chiqarilgan paytdan e’tiboran o‘n yil mobaynida yuzaga kelgan bo‘lsa qoplanadi. 5-fikr xato: nuqson tasdiqlansa, sotuvchi tekshiruv xarajatlarining o‘rnini to‘liq qoplashi kerak.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 20-модда: «...товар ишлаб чиқарилган ... пайтдан эътиборан ўн йил мобайнида юзага келган бўлса, қопланиши лозим»; «...текшириш ... билан боғлиқ харажатларнинг ўрнини тўлиқ қоплаши керак»"
+  },
+  {
+   "id": 2980,
+   "action": "rewrite",
+   "reason": "Javobi 29-modda bilan tasdiqlanmaydi (qaytarish talabi qonunga ko‘ra sotuvchiga qo‘yiladi — 13-modda), manba yo‘q, «xo‘jalik mahkamasi» eskirgan atama. 29-modda (sud orqali himoya) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Samarqandda yashovchi Malika Toshkentda joylashgan “Tech Market” MChJdan sifatsiz noutbuk sotib oldi va buzilgan huquqlarini himoya qilish uchun sudga da’vo bilan murojaat qilmoqchi. Qaysi javob qonunga muvofiq?",
+    "payload": {
+     "options": [
+      "faqat javobgar joylashgan yerdagi sudga; davlat bojini umumiy tartibda to‘laydi",
+      "javobgar yoki o‘zi yashaydigan joydagi sudga; davlat boji to‘lashdan ozod qilinadi",
+      "javobgar yoki o‘zi yashaydigan joydagi sudga; davlat bojini umumiy tartibda to‘laydi",
+      "faqat o‘zi yashaydigan joydagi sudga; davlat bojini da’vo qanoatlantirilgach to‘laydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "29-modda: da’volar, agar qonunda boshqacha qoida belgilanmagan bo‘lsa, «javobgar, iste’molchi joylashgan yerdagi yoki zarar yetkazilgan joydagi sudga taqdim etiladi»; iste’molchilar o‘z huquqlarining buzilishi bilan bog‘liq da’volar bo‘yicha «davlat boji to‘lashdan ozod qilinadilar». Shuning uchun Malika Toshkentdagi yoki Samarqanddagi sudga bojsiz murojaat qila oladi. «Faqat javobgar joyi» yoki «faqat o‘z yashash joyi» degan variantlar sudlovlilikni noto‘g‘ri toraytiradi; boj to‘lash haqidagi variantlar 29-moddadagi imtiyozga zid.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4704 29-модда: «...жавобгар, истеъмолчи жойлашган ердаги ёки зарар етказилган жойдаги судга тақдим этилади ... давлат божи тўлашдан озод қилинадилар»"
+  },
+  {
+   "id": 3002,
+   "action": "rewrite",
+   "reason": "Qonun normasiga bog‘lanmagan umumiy maslahat (chek — «to‘lov isboti»), bir nechta variant to‘g‘ri bo‘lishi mumkin (kafolat, shartnoma), manba yo‘q. 22-modda (ma’naviy zarar) bo‘yicha fill_blank’ga qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Iste’molchining huquqlari buzilishi tufayli unga yetkazilgan ma’naviy zarar uchun to‘lanadigan haq miqdorini ___ belgilaydi.",
+    "payload": {
+     "options": [
+      "sotuvchi",
+      "Agentlik",
+      "hokimlik",
+      "sud"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "22-modda: «Ma’naviy zarar uchun to‘lanadigan haq miqdorini sud belgilaydi». Haqni zarar yetkazgan shaxs, agar u aybdor bo‘lsa, to‘laydi; bu mulkiy ziyon qoplanishidan qat’i nazar amalga oshiriladi. Sotuvchi, Iste’molchilar huquqlarini himoya qilish agentligi va hokimlik (mahalliy hokimiyat organi) ma’naviy zarar miqdorini belgilamaydi.",
+    "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi Qonun (221-I), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4704 22-модда: «Маънавий зарар учун тўланадиган ҳақ миқдорини суд белгилайди»"
+  },
+  {
+   "id": 7,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, ta’riflar noaniq va qisman xato («Qamoqda saqlash», «uydan chiqmaslik/ma’lum joylarga bormay»), «jarima — pul jazosi» javobni beradi. 45¹, 46, 48¹, 49-moddalar ta’riflari bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 45¹, 46, 48¹ va 49-moddalari) Jazo turi va uning qonundagi mazmunini moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "majburiy jamoat ishlari",
+      "axloq tuzatish ishlari",
+      "ozodlikni cheklash",
+      "intizomiy qismga jo‘natish"
+     ],
+     "right": [
+      "mahkumga uy-joyini tark etishni butunlay taqiqlash yoki ish va o‘qishdan bo‘sh vaqtda undan chiqishni taqiqlash",
+      "muddatli harbiy xizmatchini ichki tartibi ancha qattiq bo‘lgan maxsus harbiy qismga joylashtirish",
+      "mahkumni ishdan yoki o‘qishdan bo‘sh vaqtida haq to‘lanmaydigan foydali ishlarni bajarishga jalb qilish",
+      "ish haqining o‘n foizidan o‘ttiz foizigacha qismini davlat daromadiga ushlab qolgan holda mehnatga jalb qilish",
+      "kontrakt bo‘yicha harbiy xizmatchining pul ta’minotidan ushlab qolib, muayyan huquq va imtiyozlardan mahrum qilish"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "45¹-modda: majburiy jamoat ishlari — «mahkumni haq to‘lanmaydigan foydali jamoat ishlarini bajarishga majburiy tarzda jalb qilish», ishdan yoki o‘qishdan bo‘sh vaqtda o‘taladi. 46-modda: axloq tuzatish ishlari — «ish haqining o‘n foizidan o‘ttiz foizigacha miqdorini davlat daromadi hisobiga ushlab qolgan holda» mehnatga jalb qilish. 48¹-modda: ozodlikni cheklash — uy-joyni tark etishni butunlay taqiqlash yoki ish/o‘qishdan tashqari vaqtda chiqishni cheklash. 49-modda: intizomiy qismga jo‘natish — muddatli harbiy xizmatchini maxsus harbiy qismga joylashtirish. Ortiqcha variant — 47-moddadagi xizmat bo‘yicha cheklash.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 45¹, 46, 48¹, 49-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 45¹-модда: «...ҳақ тўланмайдиган фойдали жамоат ишларини бажаришга мажбурий тарзда жалб қилиш»; 46-модда: «...иш ҳақининг ўн фоизидан ўттиз фоизигача миқдорини давлат даромади ҳисобига ушлаб қолган ҳолда»; 49-модда: «...махсус ҳарбий қисмга жойлаштириш»"
+  },
+  {
+   "id": 9,
+   "action": "rewrite",
+   "reason": "Jazo turlarining sonini yodlash savoli; «12 ta» javobi amaldagi 43-moddaga mos emas (asosiy jazolar soni boshqacha), izohda 44-modda noto‘g‘ri ko‘rsatilgan. 43-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 43-moddasi) Jazo tizimi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) asosiy jazolar qatoriga majburiy jamoat ishlari va ozodlikni cheklash kiradi;",
+      "2) harbiy yoki maxsus unvondan mahrum qilish asosiy jazolardan tashqari qo‘shimcha jazo sifatida qo‘llaniladi;",
+      "3) muayyan huquqdan mahrum qilish faqat asosiy jazo sifatida qo‘llaniladi;",
+      "4) xizmat bo‘yicha cheklash va intizomiy qismga jo‘natish faqat harbiy xizmatchilarga nisbatan qo‘llaniladi;",
+      "5) mol-mulkni musodara qilish asosiy jazolar tizimiga kiradi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "43-modda asosiy jazolar qatorida «majburiy jamoat ishlari» va «ozodlikni cheklash»ni sanaydi; «Mahkumlarga asosiy jazolardan tashqari harbiy yoki maxsus unvondan mahrum qilish tarzidagi qo‘shimcha jazo ham qo‘llanilishi mumkin»; «Xizmat bo‘yicha cheklash yoki intizomiy qismga jo‘natish tariqasidagi jazolar faqat harbiy xizmatchilarga nisbatan qo‘llaniladi» — 1, 2, 4 to‘g‘ri. 3-fikr xato: muayyan huquqdan mahrum qilish «faqat asosiy jazo sifatidagina emas, balki qo‘shimcha jazo tariqasida ham» qo‘llanilishi mumkin. 5-fikr xato: mol-mulkni musodara qilish 43-moddadagi jazolar ro‘yxatida yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 43-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 43-модда: «...ҳарбий ёки махсус унвондан маҳрум қилиш тарзидаги қўшимча жазо ҳам қўлланилиши мумкин ... фақат ҳарбий хизматчиларга нисбатан қўлланилади ... фақат асосий жазо сифатидагина эмас, балки қўшимча жазо тариқасида ҳам»"
+  },
+  {
+   "id": 33,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, atamalar qonundagidan farq qiladi («gij-gijlovchi» — qonunda «dalolatchi»), ta’riflar noaniq. 28-modda bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 28-moddasi) Sardor do‘kondan o‘g‘irlik qilishni rejalashtirib, uning tayyorlanishiga rahbarlik qildi. Jasur Bekzodni o‘g‘irlikka qiziqtirdi. Bekzod o‘g‘irlikni bevosita o‘zi sodir etdi. Olim esa o‘g‘irlangan narsalarni yashirib berishga oldindan va’da bergan edi. Olim jinoyatning qaysi ishtirokchisi hisoblanadi?",
+    "payload": {
+     "options": [
+      "dalolatchi",
+      "tashkilotchi",
+      "yordamchi",
+      "bajaruvchi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "28-modda: jinoyat sodir etilishiga «jinoyatchini, jinoyat sodir etish quroli, izlari va vositalarini yoxud jinoiy yo‘l bilan qo‘lga kiritilgan narsalarni yashirishga ... oldindan va’da bergan shaxs yordamchi deb topiladi». Sardor — tashkilotchi (tayyorgarlikka rahbarlik qilgan), Jasur — dalolatchi (jinoyatga qiziqtirgan), Bekzod — bajaruvchi (bevosita sodir etgan). Olimning va’dasi oldindan berilgani uchun u yordamchi; va’dasiz yashirish esa 31-moddaga ko‘ra dahldorlik bo‘lardi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 28-модда: «...жиноий йўл билан қўлга киритилган нарсаларни яширишга, шунингдек бундай нарсаларни олиш ва ўтказиш тўғрисида олдиндан ваъда берган шахс ёрдамчи деб топилади»"
+  },
+  {
+   "id": 54,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, javob umumiy mantiqdan topiladi («Jazo belgilanmaydi» kabi absurd variant). 15-moddadagi ehtiyotsizlik jinoyatlarini tasniflash mezoniga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 15-moddasi) Ehtiyotsizlik oqibatida sodir etilgan jinoyat qanday holatda ijtimoiy xavfi katta bo‘lmagan jinoyatlar toifasiga kiradi?",
+    "payload": {
+     "options": [
+      "qonunda uch yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish nazarda tutilgan bo‘lsa",
+      "qonunda ikki yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish nazarda tutilgan bo‘lsa",
+      "qonunda besh yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish nazarda tutilgan bo‘lsa",
+      "qonunda o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish nazarda tutilgan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: ijtimoiy xavfi katta bo‘lmagan jinoyatlarga qasddan sodir etilib, qonunda uch yildan ko‘p bo‘lmagan ozodlikdan mahrum qilish nazarda tutilganlar, «shuningdek ehtiyotsizlik oqibatida sodir etilib, qonunda besh yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish tarzidagi jazo nazarda tutilgan jinoyatlar kiradi». Uch yil — qasddan sodir etilgan jinoyatlar uchun mezon. Besh yildan ortiq jazo nazarda tutilgan ehtiyotsizlik jinoyatlari uncha og‘ir bo‘lmagan jinoyatlarga kiradi, shuning uchun o‘n yil mezoni xato. Ikki yillik chegara qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 15-модда: «...шунингдек эҳтиётсизлик оқибатида содир этилиб, қонунда беш йилдан кўп бўлмаган муддатга озодликдан маҳрум қилиш тарзидаги жазо назарда тутилган жиноятлар киради»"
+  },
+  {
+   "id": 70,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; «bo‘lim» atamasi noaniq (JK Maxsus qismida «mansabdor shaxslar bilan bog‘liq jinoyatlar» degan bo‘lim nomi yo‘q). 211-moddaning pora berganni javobgarlikdan ozod qilish sharti bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 211-moddasi) Tuman hokimligi mansabdor shaxsi Anvardan yer uchastkasi bo‘yicha qaror chiqarish evaziga pora so‘rab tovlamachilik qildi. Anvar pora berdi, so‘ng 20 sutka o‘tgach o‘z ixtiyori bilan bu haqda arz qildi, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam berdi. Anvarning javobgarligi masalasi qonunga ko‘ra qanday hal bo‘ladi?",
+    "payload": {
+     "options": [
+      "jinoiy javobgarlikdan ozod etiladi",
+      "javobgarlikka tortiladi, chunki arz pora berilishidan oldin qilinmagan",
+      "faqat ma’muriy javobgarlikka tortiladi",
+      "jazo tayinlanadi, lekin arz qilgani yengillashtiruvchi holat deb hisobga olinadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "211-moddaning oxirgi qismi: «Basharti, shaxsga nisbatan pora so‘rab tovlamachilik qilingan bo‘lsa va ushbu shaxs jinoiy harakatlar sodir etilganidan keyin bu haqda o‘ttiz sutka mobaynida o‘z ixtiyori bilan arz qilsa, chin ko‘ngildan pushaymon bo‘lib, jinoyatni ochishda faol yordam bergan bo‘lsa, u javobgarlikdan ozod etiladi». Barcha shartlar bajarilgan (20 sutka < 30 sutka). Arzning pora berishdan oldin qilinishi talab etilmaydi. Bu yerda pushaymonlik faqat yengillashtiruvchi holat (55-modda) sifatida emas, balki 211-moddadagi maxsus ozod etish asosi sifatida ahamiyatga ega; ma’muriy javobgarlik nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 211-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 211-модда: «...жиноий ҳаракатлар содир этилганидан кейин бу ҳақда ўттиз сутка мобайнида ўз ихтиёри билан арз қилса, чин кўнгилдан пушаймон бўлиб, жиноятни очишда фаол ёрдам берган бўлса, у жавобгарликдан озод этилади»"
+  },
+  {
+   "id": 139,
+   "action": "rewrite",
+   "reason": "«10 yilgacha» javobi amaldagi 45-moddaga zid (asosiy jazo — 1–5 yil, qo‘shimcha — 1–3 yil); manba qavsi yo‘q. Qo‘shimcha jazo muddatiga aniq savol sifatida qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 45-moddasi) Muayyan huquqdan mahrum qilish qo‘shimcha jazo tariqasida tayinlanganda qanday muddatga belgilanadi?",
+    "payload": {
+     "options": [
+      "bir yildan besh yilgacha",
+      "olti oydan uch yilgacha",
+      "bir oydan besh yilgacha",
+      "bir yildan uch yilgacha"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "45-modda: muayyan huquqdan mahrum qilish «asosiy jazo tariqasida tayinlanganda — bir yildan besh yilgacha muddatga, qo‘shimcha jazo tariqasida tayinlanganda — bir yildan uch yilgacha muddatga belgilanadi». Bir yildan besh yilgacha — asosiy jazo sifatidagi muddat. Olti oydan uch yilgacha — axloq tuzatish ishlari muddati (46-modda). Bir oydan besh yilgacha — ozodlikni cheklash muddati (48¹-modda).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 45-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 45-модда: «...асосий жазо тариқасида тайинланганда — бир йилдан беш йилгача муддатга, қўшимча жазо тариқасида тайинланганда — бир йилдан уч йилгача муддатга белгиланади»"
+  },
+  {
+   "id": 151,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; 702 bilan bir mavzu (amnistiya va afv farqi) takrori. Konstitutsiya va JK normalari bo‘yicha raqamlangan fikrlarga qayta yozildi; 702 76-moddaning boshqa normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 68 va 76-moddalari, Konstitutsiyasining 95 va 109-moddalari) Amnistiya va afv etish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) amnistiya to‘g‘risidagi hujjatni Oliy Majlis Qonunchilik palatasi o‘z tashabbusi bilan qabul qiladi;",
+      "2) amnistiya to‘g‘risidagi hujjatlarni Prezidentning taqdimiga binoan Oliy Majlis Senati qabul qiladi;",
+      "3) sudlar tomonidan hukm qilingan shaxslarni O‘zbekiston Respublikasi Prezidenti afv etadi;",
+      "4) afv etish asosida jazoning o‘talmay qolgan qismini yengilroq jazo bilan almashtirish mumkin emas;",
+      "5) jinoyat sodir etgan shaxs amnistiya akti asosida javobgarlikdan ham ozod qilinishi mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Konstitutsiyaning 95-moddasi: Senat «Prezidentining taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qiladi»; 109-modda: Prezident «sudlari tomonidan hukm qilingan shaxslarni afv etadi». JK 68-modda: shaxs «amnistiya akti asosida javobgarlikdan ozod qilinishi mumkin» — 2, 3, 5 to‘g‘ri. 1-fikr xato: amnistiya hujjatini Qonunchilik palatasi emas, Senat qabul qiladi. 4-fikr xato: 76-moddaga ko‘ra afv etish asosida jazoning o‘talmay qolgan qismi «yengilroq jazo bilan almashtirilishi mumkin».",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 68, 76-moddalar; Konstitutsiya, 95, 109-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6445145 95-модда: «Ўзбекистон Республикаси Президентининг тақдимига биноан амнистия тўғрисидаги ҳужжатларни қабул қилиш»; 109-модда: «...ҳукм қилинган шахсларни афв этади»; lex.uz/docs/-111453 68-модда: «...амнистия акти асосида жавобгарликдан озод қилиниши мумкин»"
+  },
+  {
+   "id": 180,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, toifalar nomi qonundagidan farqli («Engil jinoyat»), chegaralar «taxminiy» va noto‘g‘ri («2 yilgacha»). 15-modda bo‘yicha qasddan sodir etilgan jinoyatlar toifasi va jazo miqdori moslashtirishiga qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 15-moddasi) Qasddan sodir etilgan jinoyat toifasini qonunda nazarda tutilgan ozodlikdan mahrum qilish jazosi miqdori bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "ijtimoiy xavfi katta bo‘lmagan",
+      "uncha og‘ir bo‘lmagan",
+      "og‘ir",
+      "o‘ta og‘ir"
+     ],
+     "right": [
+      "uch yildan ko‘p bo‘lmagan",
+      "besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan",
+      "uch yildan ortiq, lekin besh yildan ko‘p bo‘lmagan",
+      "o‘n yildan ortiq yoki umrbod",
+      "ikki yildan ko‘p bo‘lmagan"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    "explanation": "15-modda: qasddan sodir etilgan jinoyatlardan ijtimoiy xavfi katta bo‘lmaganlariga «uch yildan ko‘p bo‘lmagan», uncha og‘ir bo‘lmaganlariga «uch yildan ortiq, lekin besh yildan ko‘p bo‘lmagan», og‘irlariga «besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan», o‘ta og‘irlariga «o‘n yildan ortiq muddatga ozodlikdan mahrum qilish yoxud umrbod ozodlikdan mahrum qilish» nazarda tutilgan jinoyatlar kiradi. «Ikki yildan ko‘p bo‘lmagan» chegarasi qonunda yo‘q (ortiqcha variant).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 15-модда: «...уч йилдан ортиқ, лекин беш йилдан кўп бўлмаган ... беш йилдан ортиқ, лекин ўн йилдан кўп бўлмаган ... ўн йилдан ортиқ муддатга ... ёхуд умрбод»"
+  },
+  {
+   "id": 196,
+   "action": "rewrite",
+   "reason": "Savol noaniq («shaxsiy daxlsizlikka tajovuz — qaysi jinoyat?»), JK Maxsus qismi bo‘limlari nomlariga mos emas, manba yo‘q. 56-moddadagi jazoni og‘irlashtiruvchi holatlar bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 56-moddasi) Quyidagi holatlardan qaysilari qonunda jazoni og‘irlashtiruvchi holatlar sifatida nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) homiladorligi aybdorga ayon bo‘lgan ayolga nisbatan jinoyat sodir etish;",
+      "2) jinoyatni og‘ir shaxsiy yoki oilaviy sharoitlar tufayli sodir etish;",
+      "3) ilgari ham qasddan jinoyat sodir etgan shaxsning takroran yoki qasddan yangi jinoyat sodir etishi;",
+      "4) aybdorning qilmishidan chin ko‘ngildan pushaymon bo‘lishi;",
+      "5) jinoyatni o‘ta shafqatsizlik bilan sodir etish."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 5",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "56-modda og‘irlashtiruvchi holatlar qatorida «homiladorligi aybdorga ayon bo‘lgan ayolga nisbatan», «o‘ta shafqatsizlik bilan», «ilgari ham qasddan jinoyat sodir etgan shaxsning takroran yoki qasddan yangi jinoyat sodir etishi»ni sanaydi — 1, 3, 5 to‘g‘ri. 2 va 4-fikrlardagi holatlar 56-moddada yo‘q (ular jazoni yengillashtiruvchi holatlar sifatida nazarda tutilgan). Sud 56-moddada nazarda tutilmagan holatlarni og‘irlashtiruvchi deb topa olmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 56-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 56-модда: «а) ҳомиладорлиги айбдорга аён бўлган аёлга нисбатан; ... д) ўта шафқатсизлик билан; ... н) илгари ҳам қасддан жиноят содир этган шахснинг такроран ёки қасддан янги жиноят содир этиши»"
+  },
+  {
+   "id": 199,
+   "action": "rewrite",
+   "reason": "Tarixiy sana savoli, modda yo‘q, 577 bilan takror (o‘lim jazosining bekor qilinishi). Uning o‘rnini egallagan jazo — 51-modda (umrbod ozodlikdan mahrum qilish) qo‘llaniladigan jinoyatlar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 51-moddasi) Umrbod ozodlikdan mahrum qilish jazosi qaysi jinoyatlar uchun belgilanadi?",
+    "payload": {
+     "options": [
+      "og‘irlashtiruvchi holatlarda qasddan odam o‘ldirish va bosqinchilik uchun",
+      "terrorizm va juda ko‘p miqdorda pora olish uchun",
+      "har qanday o‘ta og‘ir jinoyat uchun, sudning ixtiyoriga ko‘ra",
+      "og‘irlashtiruvchi holatlarda qasddan odam o‘ldirish va terrorizm uchun"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "51-modda: «Umrbod ozodlikdan mahrum qilish jazosi faqat javobgarlikni og‘irlashtiradigan holatlarda qasddan odam o‘ldirish (97-moddaning ikkinchi qismi) va terrorizm (155-moddaning uchinchi qismi) uchun belgilanadi». Bosqinchilik va pora olish uchun bu jazo nazarda tutilmagan (210-moddaning eng og‘ir qismi — o‘n yildan o‘n besh yilgacha). «Har qanday o‘ta og‘ir jinoyat» degan variant xato: ro‘yxat faqat ikki jinoyat bilan cheklangan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 51-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 51-модда: «...фақат жавобгарликни оғирлаштирадиган ҳолатларда қасддан одам ўлдириш (97-модданинг иккинчи қисми) ва терроризм (155-модданинг учинчи қисми) учун белгиланади»"
+  },
+  {
+   "id": 216,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, ruscha atama (uslovnoe osujdenie), to‘g‘ri variant qisman noto‘g‘ri («hukm o‘qiladi, lekin kechiktiriladi» — qonunda tayinlangan jazo ijro etilmaydi). 72-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 72-moddasi) Shartli hukm qilish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) sinov muddati bir yildan uch yilgacha belgilanib, hukm chiqarilgan kundan boshlab hisoblanadi;",
+      "2) shartli hukm jarima tayinlanganda ham qo‘llanilishi mumkin;",
+      "3) shartli hukm qilingan shaxslarning xulqi ustidan ichki ishlar organlari nazorat olib boradi;",
+      "4) o‘ta og‘ir jinoyati uchun hukm qilingan ayolga nisbatan shartli hukm qo‘llanilishi mumkin;",
+      "5) sinov muddati besh yilgacha belgilanishi mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "72-modda: «Sinov muddati bir yildan uch yilgacha belgilanib, hukm chiqarilgan kundan boshlab hisoblanadi»; shartli hukm qilinganlar xulqi ustidan «ichki ishlar organlari» nazorat olib boradi; shartli hukm o‘ta og‘ir jinoyat uchun hukm qilinganlarga qo‘llanilmaydi, «... ayollar, shuningdek oltmish yoshdan oshgan shaxslar bundan mustasno» — 1, 3, 4 to‘g‘ri. 2-fikr xato: shartli hukm faqat ozodlikdan mahrum qilish, intizomiy qismga jo‘natish, xizmat bo‘yicha cheklash yoki axloq tuzatish ishlari tayinlanganda qo‘llaniladi. 5-fikr xato: sinov muddati uch yildan oshmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 72-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 72-модда: «Синов муддати бир йилдан уч йилгача белгиланиб ...»; «...ўн саккиз ёшга тўлмаган шахслар, биринчи ва иккинчи гуруҳ ногиронлиги бўлган шахслар, аёллар, шунингдек олтмиш ёшдан ошган шахслар бундан мустасно»"
+  },
+  {
+   "id": 223,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 231 bilan bir faktni so‘raydi. Umumiy qoida shu savolda (oson daraja) qoldirildi, 231 kazusga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) Umumiy qoidaga ko‘ra, jinoyat sodir etgunga qadar ___ yoshga to‘lgan, aqli raso jismoniy shaxslar jinoiy javobgarlikka tortiladilar.",
+    "payload": {
+     "options": [
+      "o‘n to‘rt",
+      "o‘n sakkiz",
+      "o‘n olti",
+      "o‘n besh"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar». O‘n to‘rt yosh — shu moddada sanab o‘tilgan ayrim jinoyatlar (masalan, 97, 169-moddalar) uchun istisno. O‘n sakkiz yosh — 17-moddaning uchinchi qismidagi ayrim jinoyatlar uchun. O‘n besh yosh qonunda chegara sifatida belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111453 17-модда: «Жиноят содир этгунга қадар ўн олти ёшга тўлган, ақли расо жисмоний шахслар жавобгарликка тортиладилар»"
+  },
+  {
+   "id": 231,
+   "action": "rewrite",
+   "reason": "223 bilan bir faktni (16 yosh) so‘raydi; manba yo‘q. 17-moddaning ikkinchi qismi (14 yoshdan javobgarlik) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) 15 yoshli Sherzod maktab oldidagi turargohdan sinfdoshining velosipedini yashirincha o‘g‘irlab ketdi (Jinoyat kodeksining 169-moddasi). Sherzod jinoiy javobgarlikka tortiladimi?",
+    "payload": {
+     "options": [
+      "Yo‘q: jinoiy javobgarlik faqat o‘n olti yoshdan boshlanadi",
+      "Yo‘q: o‘g‘irlik uchun javobgarlik o‘n sakkiz yoshdan boshlanadi",
+      "Ha: o‘g‘irlik uchun javobgarlik o‘n to‘rt yoshdan boshlanadi",
+      "Ha, lekin faqat o‘g‘irlangan mol anchagina miqdorda bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-moddaning ikkinchi qismi: «Jinoyat sodir etgunga qadar o‘n to‘rt yoshga to‘lgan shaxslar ushbu Kodeks ... 164 — 166, 169-moddalari ... da nazarda tutilgan jinoyatlar uchun javobgarlikka tortiladilar». O‘g‘irlik (169-modda) shu ro‘yxatda bor, shuning uchun 15 yoshli Sherzod javobgar bo‘ladi. O‘n olti yosh — umumiy qoida, bu yerda istisno amal qiladi. O‘n sakkiz yosh ro‘yxatida 169-modda yo‘q. 14 yoshdan javobgarlik zarar miqdoriga bog‘liq emas.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 17-модда: «Жиноят содир этгунга қадар ўн тўрт ёшга тўлган шахслар ушбу Кодекс ... 164 — 166 , 169-моддалари ... учун жавобгарликка тортиладилар»"
+  },
+  {
+   "id": 279,
+   "action": "rewrite",
+   "reason": "Javob amaldagi qonunga zid: kattalar uchun majburiy jamoat ishlari 45¹-moddada soatlarda (120–480 soat) belgilangan, «6 oy» emas; izohdagi «47¹-modda» noto‘g‘ri. 45¹-modda bo‘yicha raqamlangan fikrlarga (XATO) qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 45¹-moddasi) Majburiy jamoat ishlari haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) majburiy jamoat ishlari bir yuz yigirma soatdan to‘rt yuz sakson soatgacha bo‘lgan muddatga tayinlanadi;",
+      "2) jazo olti oy davomida kuniga to‘rt soatdan ko‘p bo‘lmagan vaqtda o‘taladi;",
+      "3) mahkum ishlayotgan bo‘lsa, jamoat ishlari ish vaqti hisobidan o‘taladi;",
+      "4) bu jazo chet el fuqarolariga nisbatan qo‘llanilmaydi;",
+      "5) jazodan bo‘yin tovlaganda jamoat ishlarining sakkiz soati ozodlikdan mahrum qilishning bir kuniga tenglashtiriladi."
+     ],
+     "options": [
+      "3, 5",
+      "1, 3",
+      "2, 5",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "45¹-modda: «Majburiy jamoat ishlari bir yuz yigirma soatdan to‘rt yuz sakson soatgacha bo‘lgan muddatga tayinlanadi va olti oy davomida kuniga to‘rt soatdan ko‘p bo‘lmagan vaqtda ... o‘taladi»; bu jazo «chet el fuqarolariga» qo‘llanilmaydi — 1, 2, 4 to‘g‘ri. 3-fikr xato: mahkum ishlayotgan yoki o‘qiyotgan bo‘lsa, jamoat ishlari «ishdan yoki o‘qishdan bo‘sh vaqtda o‘taladi». 5-fikr xato: bo‘yin tovlaganda jamoat ishlarining sakkiz emas, to‘rt soati ozodlikni cheklash yoki ozodlikdan mahrum qilishning bir kuniga tenglashtiriladi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 45¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 45¹-модда: «...бир юз йигирма соатдан тўрт юз саксон соатгача ... ишдан ёки ўқишдан бўш вақтда ўталади ... тўрт соатини ... бир кунига тенглаштирган ҳолда»"
+  },
+  {
+   "id": 310,
+   "action": "rewrite",
+   "reason": "Javob noto‘g‘ri/noaniq: 273-moddada qismlar bo‘yicha jazo uch yilgacha ham bo‘lishi mumkin, demak har doim «o‘ta og‘ir» emas; «Ma’muriy» varianti toifa emas; manba yo‘q. 273-moddaning ixtiyoriy topshirish normasi bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 273-moddasi) Rustam giyohvandlik vositasini o‘tkazish maqsadida qonunga xilof ravishda sotib olib, saqlab yurgan (273-moddaning birinchi qismi). Keyin u o‘z ixtiyori bilan ichki ishlar organiga kelib, aybini bo‘yniga olish to‘g‘risida arz qildi va vositani topshirdi. Rustamga nisbatan qonunga ko‘ra qanday oqibat yuzaga keladi?",
+    "payload": {
+     "options": [
+      "jazo tayinlanadi, lekin u moddada nazarda tutilgan eng kam jazodan past bo‘ladi",
+      "faqat jarima tariqasidagi jazo tayinlanadi",
+      "javobgarlikka tortiladi, chunki bunday ozod qilish faqat shaxsiy iste’mol uchun saqlashda qo‘llaniladi",
+      "jazodan ozod qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "273-moddaning oxirgi qismi: «Ushbu moddaning birinchi va ikkinchi qismlarida nazarda tutilgan qilmishlarni sodir etgan shaxs o‘z ixtiyori bilan aybini bo‘yniga olish to‘g‘risida hokimiyat organlariga arz qilsa va giyohvandlik vositalarini ... topshirsa, jazodan ozod qilinadi». Rustamning qilmishi birinchi qismga to‘g‘ri keladi va ikkala shart bajarilgan. Shuning uchun jazo tayinlanmaydi — na yengillashtirilgan, na jarima. Bu norma o‘tkazish maqsadidagi qilmishlarga (273-modda) tegishli, faqat shaxsiy iste’mol uchun saqlashga emas.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 273-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 273-модда: «Ушбу модданинг биринчи ва иккинчи қисмларида назарда тутилган қилмишларни содир этган шахс ўз ихтиёри билан айбини бўйнига олиш тўғрисида ҳокимият органларига арз қилса ва ... топширса, жазодан озод қилинади»"
+  },
+  {
+   "id": 343,
+   "action": "rewrite",
+   "reason": "Javob amaldagi qonunga zid: 169-modda birinchi qismida jarima ellik BHMgacha (200–500 emas); manba qavsi yo‘q. 8-qoida bo‘yicha nazariy savol (huquq normasi elementi) JK 169-moddasi matniga bog‘lab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 169-moddasi; “Davlat va huquq asoslari”, 10-sinf darsligi) 169-moddaning birinchi qismidagi «...uch yilgacha ozodlikdan mahrum qilish bilan jazolanadi» qismi huquq normasining qaysi elementi hisoblanadi?",
+    "payload": {
+     "options": [
+      "gipoteza",
+      "sanksiya",
+      "dispozitsiya",
+      "huquqiy fakt"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "169-moddaning birinchi qismi: «O‘g‘rilik, ya’ni o‘zganing mol-mulkini yashirin ravishda talon-toroj qilish — ... uch yilgacha ozodlikdan mahrum qilish bilan jazolanadi». Huquq normasining qoidani buzganlik uchun davlat majburlov choralarini belgilaydigan qismi sanksiya deyiladi. Taqiqlangan xatti-harakat tavsifi («o‘zganing mol-mulkini yashirin ravishda talon-toroj qilish») — dispozitsiya. Gipoteza norma qo‘llaniladigan sharoitni ko‘rsatadi; huquqiy fakt esa normaning elementi emas.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 169-modda · 01.10.2026 holatiga; “Davlat va huquq asoslari”, 10-sinf",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111453 169-модда: «Ўғрилик, яъни ўзганинг мол-мулкини яширин равишда талон-торож қилиш — ... ёхуд уч йилгача озодликдан маҳрум қилиш билан жазоланади»"
+  },
+  {
+   "id": 402,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, chalg‘ituvchi fikr absurd («birinchi marta sudlanganlarga»). 51-modda 199-savolga berildi; bu savol 50-moddadagi muddatlar va uzoq muddatli ozodlikdan mahrum qilish cheklovlari bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 50-moddasi) Ozodlikdan mahrum qilish muddatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) uzoq muddatli ozodlikdan mahrum qilish har qanday o‘ta og‘ir jinoyat uchun tayinlanishi mumkin;",
+      "2) ozodlikdan mahrum qilish, uzoq muddatli holatlar bundan mustasno, bir oydan yigirma yilgacha muddatga belgilanadi;",
+      "3) uzoq muddatli ozodlikdan mahrum qilish yigirma yildan ortiq, lekin yigirma besh yildan ko‘p bo‘lmagan muddatga belgilanadi;",
+      "4) jazolarni qo‘shish tartibida ozodlikdan mahrum qilish muddati o‘ttiz yilgacha belgilanishi mumkin;",
+      "5) uzoq muddatli ozodlikdan mahrum qilish oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "50-modda: «Ozodlikdan mahrum qilish bir oydan yigirma yilgacha muddatga belgilanadi»; «Uzoq muddatli ozodlikdan mahrum qilish yigirma yildan ortiq, lekin yigirma besh yildan ko‘p bo‘lmagan muddatga belgilanadi»; u «ayolga, o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxsga va oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas» — 2, 3, 5 to‘g‘ri. 1-fikr xato: uzoq muddat faqat og‘irlashtiruvchi holatlarda qasddan odam o‘ldirish (97-modda ikkinchi qismi) va terrorizm (155-modda uchinchi qismi) uchun tayinlanadi. 4-fikr xato: jazolarni qo‘shishda muddat yigirma besh yilgacha bo‘lishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 50-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 50-модда: «...бир ойдан йигирма йилгача муддатга белгиланади ... йигирма йилдан ортиқ, лекин йигирма беш йилдан кўп бўлмаган ... олтмиш ёшдан ошган эркакка нисбатан тайинланиши мумкин эмас ... йигирма беш йилгача белгиланиши мумкин»"
+  },
+  {
+   "id": 483,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda yo‘q, izohdagi «82-modda» noto‘g‘ri (voyaga yetmaganlarga ozodlikdan mahrum qilish — 85-modda), «10 yil» javobi 16–18 yoshdagilarning og‘ir jinoyati uchun amaldagi chegaraga mos emas. 85-modda bo‘yicha aniq muddatli kazusga qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 85-moddasi) Sud Doniyorga bu jinoyat uchun ko‘pi bilan necha yil ozodlikdan mahrum qilish jazosini tayinlashi mumkin?",
+    "payload": {
+     "options": [
+      "olti yil",
+      "o‘n yil",
+      "o‘n ikki yil",
+      "yetti yil"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "85-modda: ozodlikdan mahrum qilish jinoyat sodir etish paytida o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan «b) og‘ir jinoyat uchun — yetti yilgacha; v) o‘ta og‘ir jinoyat uchun — o‘n yilgacha muddatga tayinlanadi». Doniyor 17 yoshda og‘ir jinoyat sodir etgan — chegara yetti yil. Olti yil — o‘n to‘rt yoshdan o‘n olti yoshgacha bo‘lganlar uchun. O‘n yil — o‘ta og‘ir jinoyat uchun. O‘n ikki yil — 86-moddadagi jinoyatlar majmui uchun chegara.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 85-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "17 yoshli Doniyor bitta og‘ir jinoyat sodir etdi. U ilgari sudlanmagan, boshqa jinoyat sodir etmagan. Sud uni aybdor deb topib, ozodlikdan mahrum qilish jazosini tayinlamoqchi."
+   },
+   "evidence": "lex.uz/docs/-111453 85-модда: «Озодликдан маҳрум қилиш жиноят содир этиш пайтида ўн олти ёшдан ўн саккиз ёшгача бўлган шахсларга нисбатан: ... б) оғир жиноят учун — етти йилгача»"
+  },
+  {
+   "id": 549,
+   "action": "rewrite",
+   "reason": "25 yillik chegara 402 bilan bir moddadagi takror fakt; manba qavsi yo‘q. 50-moddaning boshqa normasiga (ayollar va 60 yoshdan oshgan erkaklar uchun jazo chegarasi) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 50-moddasi) Ozodlikdan mahrum etishga hukm qilinayotgan ayollarga hamda oltmish yoshdan oshgan erkaklarga nisbatan tayinlanayotgan jazo muddati Maxsus qismning tegishli moddasida nazarda tutilgan ozodlikdan mahrum etish eng ko‘p muddatining ___ qismidan ortiq bo‘lishi mumkin emas.",
+    "payload": {
+     "options": [
+      "uchdan ikki",
+      "to‘rtdan uch",
+      "beshdan uch",
+      "uchdan bir"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "50-modda: bunday shaxslarga tayinlanayotgan jazo muddati «tegishli moddasida nazarda tutilgan ozodlikdan mahrum etish eng ko‘p muddatining uchdan ikki qismidan ortiq bo‘lishi mumkin emas». To‘rtdan uch — tamom bo‘lmagan jinoyat uchun jazo chegarasi (58-modda). Beshdan uch va uchdan bir qismlar JKda bu holat uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 50-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 50-модда: «...энг кўп муддатининг учдан икки қисмидан ортиқ бўлиши мумкин эмас»"
+  },
+  {
+   "id": 577,
+   "action": "rewrite",
+   "reason": "Tarixiy sana savoli, modda yo‘q, 199 bilan takror. 69-moddaga (jazoni ijro etish muddati o‘tib ketganligi) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 69-moddasi) O‘n yildan ortiq muddatga ozodlikdan mahrum etishga hukm qilingan shaxsga nisbatan hukm qonuniy kuchga kirgan kundan boshlab ___ yil ichida ijro etilmagan bo‘lsa, mahkum asosiy va qo‘shimcha jazolardan ozod qilinadi.",
+    "payload": {
+     "options": [
+      "o‘n",
+      "yigirma",
+      "o‘n besh",
+      "yigirma besh"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "69-modda: hukm qonuniy kuchga kirgan kundan boshlab «o‘n yildan ortiq muddatga ozodlikdan mahrum etishga hukm qilinganda — o‘n besh yil ichida ijro etilmagan bo‘lsa, mahkum asosiy va qo‘shimcha jazolardan ozod qilinadi». O‘n yil — o‘n yildan ortiq bo‘lmagan muddatga hukm qilinganlar uchun. Yigirma besh yil — bo‘yin tovlaganda muddatning eng yuqori chegarasi va jazo tayinlangandan keyin uni umuman ijro etib bo‘lmaydigan muddat. Yigirma yil bu moddada belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 69-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 69-модда: «г) ўн йилдан ортиқ муддатга озодликдан маҳрум этишга ҳукм қилинганда — ўн беш йил ичида ижро этилмаган бўлса, маҳкум асосий ва қўшимча жазолардан озод қилинади»"
+  },
+  {
+   "id": 632,
+   "action": "rewrite",
+   "reason": "Izohdagi «82-modda» noto‘g‘ri (to‘g‘risi — 82¹), faqat yuqori chegara so‘raladi, manba qavsi yo‘q. 82¹-moddadagi to‘liq muddat oralig‘i bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 82¹-moddasi) Voyaga yetmaganlarga nisbatan majburiy jamoat ishlari qanday muddatga tayinlanadi?",
+    "payload": {
+     "options": [
+      "bir yuz yigirma soatdan to‘rt yuz sakson soatgacha",
+      "oltmish soatdan uch yuz oltmish soatgacha",
+      "oltmish soatdan ikki yuz qirq soatgacha",
+      "o‘ttiz soatdan ikki yuz qirq soatgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "82¹-modda: «Majburiy jamoat ishlari faqat mehnatga layoqatli voyaga yetmaganlarga nisbatan oltmish soatdan ikki yuz qirq soatgacha bo‘lgan muddatga tayinlanadi». Bir yuz yigirma soatdan to‘rt yuz sakson soatgacha — kattalar uchun muddat (45¹-modda). Uch yuz oltmish soat — ayrim moddalar sanksiyasidagi chegara (masalan, 169-moddaning birinchi qismi), voyaga yetmaganlar uchun umumiy muddat emas. O‘ttiz soatlik quyi chegara qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 82¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 82¹-модда: «Мажбурий жамоат ишлари фақат меҳнатга лаёқатли вояга етмаганларга нисбатан олтмиш соатдан икки юз қирқ соатгача бўлган муддатга тайинланади»"
+  },
+  {
+   "id": 645,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda yo‘q, izoh faqat «14-modda». Ta’rifni qonun matniga aniq moslab, chalg‘ituvchilarni bir xil shaklda qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 14-moddasi) Qonunga ko‘ra jinoyat deb nima topiladi?",
+    "payload": {
+     "options": [
+      "Jinoyat kodeksi bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tahdidi bilan",
+      "Ma’muriy javobgarlik to‘g‘risidagi kodeks bilan taqiqlangan, jamiyat uchun xavfli har qanday qilmish",
+      "Jinoyat kodeksi bilan taqiqlangan, aybdan qat’i nazar jamiyatga zarar yetkazgan faqat harakat",
+      "Axloq qoidalarini buzuvchi, jazo qo‘llash tahdidi bo‘lmagan aybli harakat yoki harakatsizlik"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "14-modda: «Ushbu Kodeks bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tahdidi bilan jinoyat deb topiladi». MJtK bilan taqiqlangan qilmish — ma’muriy huquqbuzarlik, jinoyat emas. Jinoyat aybli bo‘lishi shart va harakatsizlik shaklida ham sodir etilishi mumkin, shuning uchun «aybdan qat’i nazar, faqat harakat» xato. Axloq qoidalarini buzish jazo tahdidi bo‘lmasa jinoyat hisoblanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-111453 14-модда: «Ушбу Кодекс билан тақиқланган, айбли ижтимоий хавфли қилмиш (ҳаракат ёки ҳаракатсизлик) жазо қўллаш таҳдиди билан жиноят деб топилади»"
+  },
+  {
+   "id": 646,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; «tugatilgan jinoyatnikiga qaraganda past» — noaniq, qonunda aniq chegara bor; ruscha atama (pokushenie). 58-modda bo‘yicha hisob-kitobli kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 58-moddasi) Nodir o‘zganing mol-mulkini talon-toroj qilishga suiqasd qildi, lekin unga bog‘liq bo‘lmagan holatlar tufayli jinoyatni oxiriga yetkaza olmadi. Qilmish nazarda tutilgan moddadagi eng ko‘p jazo — sakkiz yil ozodlikdan mahrum qilish. Nodir ilgari sudlanmagan, uyushgan guruh a’zosi emas. Sud unga ko‘pi bilan necha yil ozodlikdan mahrum qilish jazosini tayinlashi mumkin?",
+    "payload": {
+     "options": [
+      "to‘rt yil",
+      "sakkiz yil",
+      "besh yil to‘rt oy",
+      "olti yil"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "58-modda: «Jinoyatga tayyorgarlik ko‘rganlik hamda jinoyat sodir etishga suiqasd qilganlik uchun jazoning muddati yoki miqdori ... tegishli moddasida nazarda tutilgan eng ko‘p jazoning to‘rtdan uch qismidan oshmasligi kerak». 8 × 3/4 = 6 yil. Istisnolar (o‘ta xavfli retsidivist, uyushgan guruh a’zosi va h.k.) bu holatga tegishli emas. To‘rt yil — yarmi, besh yil to‘rt oy — uchdan ikki qismi (50-moddadagi ayollar va 60 yoshdan oshgan erkaklar uchun qoida). Sakkiz yil — tamom bo‘lgan jinoyat uchun maksimum.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 58-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 58-модда: «...энг кўп жазонинг тўртдан уч қисмидан ошмаслиги керак»"
+  },
+  {
+   "id": 650,
+   "action": "rewrite",
+   "reason": "Qabul qilingan sanani yodlash savoli, modda yo‘q. 8-qoida bo‘yicha JK Umumiy qismidagi asosiy tushunchalarga — 25 va 26-moddalar (tamom bo‘lmagan jinoyat, ixtiyoriy qaytish) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 25 va 26-moddalari) Tamom bo‘lmagan jinoyat va jinoyat sodir etishdan ixtiyoriy qaytish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qasddan qilinadigan jinoyat uchun shart-sharoit yaratuvchi qilmish shaxsga bog‘liq bo‘lmagan holatlarga ko‘ra jinoyat boshlangunga qadar to‘xtatilsa, jinoyatga tayyorgarlik ko‘rish deb topiladi;",
+      "2) tayyorgarlik va suiqasd uchun javobgarlik Jinoyat kodeksi Umumiy qismining alohida moddasi bo‘yicha belgilanadi;",
+      "3) qasddan sodir etiladigan jinoyat boshlanib, shaxsga bog‘liq bo‘lmagan holatlarga ko‘ra oxiriga yetkazilmasa, jinoyat sodir etishga suiqasd deb topiladi;",
+      "4) jinoyat sodir etishdan ixtiyoriy qaytish javobgarlikni istisno qiladi;",
+      "5) ixtiyoriy qaytgan shaxs amalda sodir etgan qilmishida boshqa jinoyat tarkibining barcha alomatlari bo‘lsa ham javobgarlikka tortilmaydi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda tayyorgarlik ko‘rish va suiqasdni ta’riflaydi (1, 3-fikrlar) va belgilaydi: ular uchun javobgarlik «ushbu Kodeks Maxsus qismining tamom bo‘lgan jinoyat uchun javobgarlikni belgilovchi moddasiga muvofiq hal qilinadi» — 2-fikr xato. 26-modda: «Jinoyat sodir etishdan ixtiyoriy qaytish javobgarlikni istisno qiladi» — 4-fikr to‘g‘ri; ammo qaytgan shaxs, «agar amalda sodir etgan qilmishida boshqa jinoyat tarkibining barcha alomatlari bo‘lsa», javobgarlikka tortiladi — 5-fikr xato.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 25, 26-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-111453 25-модда: «...Махсус қисмининг тамом бўлган жиноят учун жавобгарликни белгиловчи моддасига мувофиқ ҳал қилинади»; 26-модда: «Жиноят содир этишдан ихтиёрий қайтиш жавобгарликни истисно қилади»"
+  },
+  {
+   "id": 678,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, «takroriy jinoyat» va «retsidiv» aralashtirilgan: to‘g‘ri deb belgilangan variant aslida retsidivga yaqin, 32-moddaga ko‘ra takroriylikda shaxs sudlanmagan bo‘ladi. 32 va 34-moddalar bo‘yicha raqamlangan fikrlarga (XATO) qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 32 va 34-moddalari) Takroran jinoyat sodir etish va retsidiv jinoyat haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) takroran jinoyat sodir etishda shaxs oldingi jinoyatlarning birortasi uchun ham sudlanmagan bo‘ladi;",
+      "2) umumiy qasd bilan qamrab olingan, yagona maqsadga yo‘naltirilgan davomli jinoyat takroran sodir etilgan jinoyat deb topiladi;",
+      "3) shaxs ilgari sodir etgan qilmishi uchun javobgarlikdan yoki jazodan ozod qilingan bo‘lsa, jinoyat takroran sodir etilgan deb topilmaydi;",
+      "4) ehtiyotsizlik oqibatida sodir etilgan jinoyat uchun sudlangan shaxsning qasddan yangi jinoyat sodir etishi retsidiv deb topiladi;",
+      "5) shaxsning ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etishi retsidiv deb topiladi."
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "2, 5",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "32-modda: takroriylik — ikki yoki bir necha jinoyatni turli vaqtlarda sodir etish, «ammo ularning birortasi uchun ham sudlangan bo‘lmasa»; javobgarlikdan yoki jazodan ozod qilingan bo‘lsa takroriylik bo‘lmaydi; «davomli jinoyat takroran sodir etilgan deb topilmaydi» — 2-fikr xato. 34-modda: «Shaxsning ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etishi retsidiv jinoyat deb topiladi» — ehtiyotsizlik jinoyati uchun sudlanganlik retsidiv hosil qilmaydi, 4-fikr xato. 1, 3, 5-fikrlar qonunga mos.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 32, 34-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 32-модда: «...уларнинг бирортаси учун ҳам судланган бўлмаса ... (давомли) жиноят такроран содир этилган деб топилмайди»; 34-модда: «Шахснинг илгари қасддан содир этган жинояти учун судланганидан кейин қасддан янги жиноят содир этиши рецидив жиноят деб топилади»"
+  },
+  {
+   "id": 702,
+   "action": "rewrite",
+   "reason": "151 bilan bir mavzu (amnistiya va afv farqi) takrori, manba noto‘g‘ri (JK ko‘rsatilgan, izohda Konstitutsiya), variantlar haddan tashqari uzun. 76-moddaning afv etish iltimosnomasi muddati normasiga kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 76-moddasi) Umrbod ozodlikdan mahrum qilishga hukm etilgan Bahodir jazoni o‘tash davrida qat’iy tuzalish yo‘liga o‘tdi, belgilangan tartibni buzganlik uchun intizomiy jazo olmadi, mehnat va o‘qishga vijdonan munosabatda bo‘ldi, tarbiyaviy tadbirlarda faol ishtirok etdi. Bahodir tayinlangan jazoning kamida necha yilini haqiqatda o‘tab bo‘lgach, afv etish to‘g‘risida iltimosnoma berishi mumkin?",
+    "payload": {
+     "options": [
+      "yigirma besh yil",
+      "o‘n besh yil",
+      "o‘ttiz yil",
+      "yigirma yil"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "76-modda: afv etish to‘g‘risidagi iltimosnoma umrbod ozodlikdan mahrum qilishga hukm etilgan shaxs tomonidan jazoning «yigirma besh yilini haqiqatda o‘tab bo‘lganidan keyin, agar ... mahkum qat’iy tuzalish yo‘liga o‘tgan, ... intizomiy jazo olmagan, mehnat va o‘qishga nisbatan vijdonan munosabatda bo‘layotgan, tarbiyaviy tadbirlar o‘tkazishda faol ishtirok etayotgan taqdirda esa, ... yigirma yilini haqiqatda o‘tab bo‘lganidan keyin berilishi mumkin». Bahodir barcha shartlarga javob beradi — yigirma yil. Yigirma besh yil — umumiy holat uchun; o‘n besh yil — uzoq muddatga hukm qilinganlar uchun imtiyozli muddat. O‘ttiz yil qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 76-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-111453 76-модда: «...тайинланган жазонинг йигирма йилини ҳақиқатда ўтаб бўлганидан кейин берилиши мумкин»"
+  }
+ ]
+}

@@ -1,0 +1,1349 @@
+{
+ "batch": 9,
+ "items": [
+  {
+   "id": 3485,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; 46-moddaning yana bir normasi (arizachining voz kechishi) bilan 5 ta fikrga kengaytirildi, qiyinlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 46-moddasi) Ma’muriy sud ishida prokurorning ishtiroki to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "2, 3, 5",
+      "1, 2, 5",
+      "1, 3, 4",
+      "3, 4, 5"
+     ],
+     "statements": [
+      "1) O‘zbekiston Respublikasi Bosh prokurori yoki uning o‘rinbosari barcha ma’muriy sudlarga ariza taqdim etishga haqli",
+      "2) yerga oid huquqiy munosabatlar bilan bog‘liq ishlarda prokurorning ishtirok etishi shart",
+      "3) arizachi manfaatlarini ko‘zlab ariza bergan prokuror kelishuv bitimi tuzishga haqli",
+      "4) prokurorning o‘z arizasidan voz kechishi arizachini ishni mazmunan ko‘rib chiqishni talab qilish huquqidan mahrum etadi",
+      "5) prokuror arizachi huquqini himoya qilib qo‘ygan talabdan arizachining voz kechishi arizani ko‘rmasdan qoldirishga olib keladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "46-modda: «Fuqaroning, yuridik shaxsning, jamiyat va davlatning manfaatlarini ko‘zlab ariza taqdim etgan prokuror arizachining huquqlaridan foydalanadi… bundan kelishuv bitimi tuzish huquqi mustasno». Bosh prokuror yoki uning o‘rinbosari barcha ma’muriy sudlarga ariza taqdim etishga haqli (1 to‘g‘ri); yerga oid huquqiy munosabatlar bilan bog‘liq ishlarda prokuror ishtiroki shart (2 to‘g‘ri); prokuror talabidan arizachining voz kechishi arizani ko‘rmasdan qoldirishga olib keladi (5 to‘g‘ri). 3-fikr xato — kelishuv bitimi tuzish huquqi prokurorga o‘tmaydi. 4-fikr xato — prokurorning voz kechishi arizachini ishni mazmunan ko‘rib chiqishni talab qilish huquqidan mahrum etMAYDI.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 46-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 46-modda: «Prokurorning o‘z arizasidan voz kechishi arizachini ishni mazmunan ko‘rib chiqishni talab qilish huquqidan mahrum etmaydi. Prokuror tomonidan arizachining huquqini himoya qilish maqsadida taqdim etilgan talabdan arizachining voz kechishi arizani ko‘rmasdan qoldirishga olib keladi.»"
+  },
+  {
+   "id": 3522,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol oson edi (sud tarkibini shakllantirish usuli). 18-moddaning sudya almashtirilishi oqibatiga oid normasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 18-moddasi) Tumanlararo ma’muriy sudda Sardor Rahimovning shikoyati bo‘yicha ishni sudya Alimov ko‘ra boshladi. Ish davomida sudya Alimovni rad qilish haqidagi ariza qanoatlantirildi va u boshqa sudya bilan almashtirildi. Ish qanday davom ettiriladi?",
+    "payload": {
+     "options": [
+      "yangi sudya tomonidan to‘xtagan joyidan davom ettiriladi",
+      "ishni ko‘rish boshidan boshlanadi",
+      "faqat taraflar roziligi bilan boshidan ko‘riladi",
+      "sud raisining farmoyishi bilan tugatiladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-modda: «Sudya almashtirilganidan so‘ng ishni ko‘rish boshidan boshlanadi.» Sudya o‘zini o‘zi rad qilgan yoki uni rad qilish haqidagi ariza qanoatlantirilgan taqdirda almashtirilishi mumkin. Ish to‘xtagan joyidan davom ettirilmaydi; taraflarning roziligi talab etilmaydi — qoida imperativ; ish yuritishni tugatish uchun bu asos emas.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3527353 18-modda: «Sudya almashtirilganidan so‘ng ishni ko‘rish boshidan boshlanadi.»"
+  },
+  {
+   "id": 3540,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; aniq sanalar qo‘shilib, ikki normani (qonuniy kuchga kirish + bir oylik xabar muddati) birlashtiruvchi hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 189-moddasi) Ma’muriy sud 2026-yil 3-fevralda tuman hokimligining qarorini haqiqiy emas deb topib, hokimlik zimmasiga yo‘l qo‘yilgan buzilishni bartaraf etish majburiyatini yukladi. Sud boshqa muddat belgilamadi, hal qiluv qarori ustidan apellyatsiya shikoyati berilmadi (protest keltirilmadi). Hokimlik ijro haqida sudga va arizachiga ko‘pi bilan qaysi sanagacha xabar qilishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 3-martgacha",
+      "2026-yil 13-fevralgacha",
+      "2026-yil 3-aprelgacha",
+      "2026-yil 3-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "189-modda: organ buzilishlarni bartaraf etish va ijro haqida, «agar sud tomonidan boshqacha muddat belgilanmagan bo‘lsa, sudning hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran bir oy ichida xabar qilish»i shart; hal qiluv qarori shikoyat qilinmasa, «qabul qilingan paytdan e’tiboran bir oy o‘tgach, qonuniy kuchga kiradi». Demak, qaror 3-martda kuchga kiradi, xabar muddati 3-aprelda tugaydi. 3-mart — qonuniy kuchga kirish sanasining o‘zi; 13-fevral — o‘n kunlik muddat qonunda yo‘q; 3-may — muddat ikki baravar oshirilgan.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 189-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 189-modda: «…sudning hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran bir oy ichida xabar qilish»; «…u qabul qilingan paytdan e’tiboran bir oy o‘tgach, qonuniy kuchga kiradi.»"
+  },
+  {
+   "id": 3560,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, sof yodlash edi; pochta orqali topshirish holatiga oid kazusga aylantirildi (117-moddaning yettinchi qismi).",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 117-moddasi) Arizachi Dilnoza Karimova apellyatsiya shikoyatini protsessual muddatning oxirgi kuni pochta bo‘limiga topshirdi. Muddat o‘tkazib yuborilmagan deb hisoblanishi uchun shikoyat o‘sha kuni ko‘pi bilan soat nechagacha pochtaga topshirilgan bo‘lishi kerak? (Soatni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "24 (soat yigirma to‘rtgacha)",
+     "accepted": [
+      "24",
+      "24:00",
+      "soat 24",
+      "soat 24:00",
+      "yigirma to‘rt",
+      "yigirma to'rt"
+     ]
+    },
+    "explanation": "117-modda: «Agar ariza (shikoyat) va boshqa hujjatlar pochtaga topshirilgan… protsessual muddatning oxirgi kuni soat yigirma to‘rtga qadar berilgan bo‘lsa, muddat o‘tkazib yuborilgan deb hisoblanmaydi.» Sud ish kuni tugashi bilan bog‘liq qoida faqat harakat bevosita sudda bajarilishi kerak bo‘lgan hollarga taalluqli, pochta orqali yuborishga emas.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 117-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3527353 117-modda: «Protsessual harakat belgilangan muddatning oxirgi kuni soat yigirma to‘rtgacha bajarilishi mumkin.»"
+  },
+  {
+   "id": 3561,
+   "action": "rewrite",
+   "reason": "Manba qavsi stem boshida yo‘q edi; savol aniqlashtirildi, javob so‘zi stemdan chiqarildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 33-moddasi) 2026-yil 14-avgustdagi o‘zgartishga ko‘ra Kodeksning 32-moddasida belgilangan sudlovga tegishlilik arizachining iltimosnomasiga binoan o‘zgartirilishi mumkin; bunda ishni ko‘radigan sud avtomatlashtirilgan axborot tizimi orqali, 32-moddada ko‘rsatilgan sudni tanlash istisno etilgan holda aniqlanadi. Arizachi tanlay oladigan bunday sudlovga tegishlilik Kodeksda qanday ataladi? (Bir so‘z + «sudlovga tegishlilik».)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "eksterritorial",
+     "accepted": [
+      "eksterritorial",
+      "eksterritorial sudlovga tegishlilik",
+      "eksterritorial sudlov",
+      "eksteritorial",
+      "eksterritorial sudlovga tegishlilikni tanlash"
+     ]
+    },
+    "explanation": "33-moddaning ikkinchi qismi (2026-yil 14-avgustdagi O‘RQ-1165-son Qonun bilan): «Ushbu Kodeksning 32-moddasida belgilangan sudlovga tegishlilik arizachining eksterritorial sudlovga tegishlilikni tanlash haqidagi iltimosnomasiga ko‘ra o‘zgartirilishi mumkin.» Bunda ishni ko‘radigan sud avtomatlashtirilgan axborot tizimi orqali, 32-moddadagi va 33-moddaning birinchi qismidagi sud tanlanishi istisno etilgan holda aniqlanadi.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3527353 33-modda (O‘RQ-1165, 14.08.2026): «…arizachining eksterritorial sudlovga tegishlilikni tanlash haqidagi iltimosnomasiga ko‘ra o‘zgartirilishi mumkin.»"
+  },
+  {
+   "id": 3083,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oddiy yodlash edi; sana bilan hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqaro Bahodir Qosimov tuman hokimligiga axborot olish to‘g‘risida yozma so‘rov yubordi; so‘rov 2026-yil 2-martda olinib, ro‘yxatdan o‘tkazildi. Qonunchilikda boshqa hol nazarda tutilmagan. Hokimlik so‘rovga ko‘pi bilan qaysi sanagacha javob qaytarishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 9-martgacha",
+      "2026-yil 12-martgacha",
+      "2026-yil 17-martgacha",
+      "2026-yil 2-aprelgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: «So‘rovga iloji boricha qisqa muddatda, agar qonunchilikda boshqa hol nazarda tutilgan bo‘lmasa, so‘rov olingan sanadan boshlab o‘n besh kundan kechiktirmay javob qaytarilishi kerak.» 2-martdan 15 kun — 17-mart. 9-mart — yetti kunlik muddat, u faqat organ so‘ralgan axborotga ega bo‘lmaganda xabar qilish uchun belgilangan; 12-mart (10 kun) va 2-aprel (bir oy) qonunda nazarda tutilmagan.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1319 6-modda: «…so‘rov olingan sanadan boshlab o‘n besh kundan kechiktirmay javob qaytarilishi kerak.»"
+  },
+  {
+   "id": 3293,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; kazus shakliga keltirildi, 2002-yilgi qonundagi 5 kunlik muddat bilan chalkashtirish izohda ko‘rsatildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqaro Nodira Saidova tuman hokimligiga yozma so‘rov yubordi, biroq so‘ralgan ma’lumot hokimlikda yo‘q — u vazirlikda saqlanadi. Hokimlik bu haqda Nodiraga so‘rov olingan sanadan boshlab necha kundan kechiktirmay ma’lum qilishi shart? (Raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "7",
+     "accepted": [
+      "7",
+      "yetti",
+      "7 kun",
+      "yetti kun"
+     ]
+    },
+    "explanation": "6-modda: «Agar so‘rov tushgan organ yoki mansabdor shaxs so‘ralayotgan axborotga ega bo‘lmasa, murojaat etuvchiga bu haqda so‘rov olingan sanadan boshlab yetti kundan kechiktirmay ma’lum qilishi, shuningdek, imkoniyatga qarab… axborotga ega bo‘lgan organning… nomini ma’lum qilishi shart.» 15 kun — so‘rovga javob qaytarishning umumiy muddati. Diqqat: “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonunning 9-moddasida xuddi shu holat uchun besh kun belgilangan — savol 1997-yilgi Qonun bo‘yicha.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1319 6-modda: «…so‘rov olingan sanadan boshlab yetti kundan kechiktirmay ma’lum qilishi… shart.»"
+  },
+  {
+   "id": 3294,
+   "action": "rewrite",
+   "reason": "Manba qavsi va qonun nomi yo‘q edi («Shu Qonunga ko‘ra»); kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) «Yangi kun» gazetasida «Kuzatuvchi» taxallusi bilan imzolangan tanqidiy maqola chop etildi. Tuman hokimligi tahririyatdan muallifning kimligini oshkor qilishni talab qildi, muallif esa bunga rozi emas. Muallifning kimligi faqat qanday hujjat asosida oshkor etilishi mumkin? (2 so‘z.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "sud qarori",
+     "accepted": [
+      "sud qarori",
+      "sud qarori bilan",
+      "sudning qarori",
+      "sud qaroriga ko‘ra",
+      "sud qaroriga ko'ra",
+      "sud qarori asosida",
+      "sud qaroriga binoan"
+     ]
+    },
+    "explanation": "10-modda: «Ommaviy axborot vositalari axborot manbaini va taxallusini qo‘ygan muallifning kimligini uning roziligisiz oshkor etishga haqli emas. Axborot manbai yoki muallifning kimligi faqat sud qarori bilan oshkor etiladi.» Hokimlikning talabi, prokuror yoki boshqa organning so‘rovi bunday asos bo‘lmaydi.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1319 10-modda: «Axborot manbai yoki muallifning kimligi faqat sud qarori bilan oshkor etiladi.»"
+  },
+  {
+   "id": 3360,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, savol oson edi. 8-moddaning ikkala qismini taqqoslaydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Aziza Rahimova tuman pensiya bo‘limidan o‘ziga tayinlangan pensiya hisob-kitobi haqidagi ma’lumotni, uning qo‘shnisi Bobur esa shu bo‘limdan tumandagi umumiy pensiya oluvchilar soni bo‘yicha statistikani so‘radi. Axborot berish uchun haq olish masalasi qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "ikkalasiga ham faqat davlat boji to‘langanidan keyin beriladi",
+      "Azizaga tomonlar kelishuviga ko‘ra haq evaziga, Boburga esa tekinga beriladi",
+      "Azizaga tekinga, Boburga esa tomonlar kelishuviga ko‘ra haq evaziga berilishi mumkin",
+      "ikkalasiga ham hech qanday holatda haq olinmasdan beriladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: «Murojaat etuvchining huquqlari va qonuniy manfaatlariga daxldor axborot uning so‘roviga binoan tekinga beriladi. Boshqa axborotni berganlik uchun tomonlarning kelishuviga muvofiq haq olinishi mumkin.» Aziza o‘z huquqiga daxldor axborotni so‘ragan — tekin; Bobur so‘ragan statistika uning shaxsiy huquqlariga daxldor emas — kelishuvga ko‘ra haq olinishi mumkin. Davlat boji Qonunda nazarda tutilmagan; ikkinchi variantda qoida teskari qo‘llangan; to‘rtinchi variant 8-moddaning ikkinchi qismini inkor etadi.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1319 8-modda: «…daxldor axborot uning so‘roviga binoan tekinga beriladi. Boshqa axborotni berganlik uchun tomonlarning kelishuviga muvofiq haq olinishi mumkin.»"
+  },
+  {
+   "id": 3545,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; variantlar bir-biridan bitta so‘z bilan farq qiladigan qilib qiyinlashtirildi (avval to‘g‘ri javob boshqa variantlardan keskin farq qilardi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Axborot olish erkinligining asosiy prinsiplari qaysi javobda to‘liq va to‘g‘ri ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "oshkoralik, tekinlik, ochiqlik va haqqoniylik",
+      "oshkoralik, hamma olishi mumkinligi, tezkorlik va haqqoniylik",
+      "oshkoralik, hamma olishi mumkinligi, ochiqlik va haqqoniylik",
+      "maxfiylik, hamma olishi mumkinligi, ochiqlik va xolislik"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: «Axborot olish erkinligining asosiy prinsiplari axborotning oshkoraligi, hamma olishi mumkinligi, ochiqligi va haqqoniyligidan iboratdir.» «Tekinlik» prinsip emas — 8-moddaga ko‘ra faqat murojaat etuvchining huquqlariga daxldor axborot tekin beriladi; «tezkorlik» va «xolislik» 4-moddada yo‘q; «maxfiylik» esa oshkoralik prinsipiga zid.",
+    "source_note": "“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1319 4-modda: «…axborotning oshkoraligi, hamma olishi mumkinligi, ochiqligi va haqqoniyligidan iboratdir.»"
+  },
+  {
+   "id": 3160,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; aniq sanalar bilan hisob-kazusga aylantirildi, variantlar bir xil tuzilishga keltirildi (avvalgi 15 kun/5 kun variantlarida to‘g‘ri javob uzunligi bilan ajralib turardi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Fuqaro Sanjar To‘rayev vazirlikka axborot so‘rab yozma murojaat qildi; so‘rov 2026-yil 1-sentabrda olindi. Vazirlik so‘ralgan axborotni o‘n besh kunlik muddatda taqdim eta olmasligini aniqladi. Vazirlik qaysi muddatlarga rioya qilsa, Qonun talabi bajarilgan bo‘ladi?",
+    "payload": {
+     "options": [
+      "kechiktirish haqidagi xabarni 16-sentabrgacha yuborib, axborotni 1-noyabrgacha taqdim etadi",
+      "kechiktirish haqidagi xabarni 8-sentabrgacha yuborib, axborotni 1-noyabrgacha taqdim etadi",
+      "kechiktirish haqidagi xabarni 8-sentabrgacha yuborib, axborotni 1-dekabrgacha taqdim etadi",
+      "kechiktirish haqidagi xabarni 16-sentabrgacha yuborib, axborotni 1-dekabrgacha taqdim etadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: «So‘ralayotgan axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan e’tiboran ikki oydan ortib ketmasligi lozim. Taqdim etish kechiktirilganligi to‘g‘risidagi xabar… so‘rov olingan sanadan e’tiboran bir hafta muddat ichida yuboriladi.» 1-sentabrdan bir hafta — 8-sentabr, ikki oy — 1-noyabr. 16-sentabr — o‘n besh kunlik javob muddati bilan chalkashtirilgan; 1-dekabr ikki oylik chegaradan oshib ketadi.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 9-modda: «…kechiktirish so‘rov berilgan sanadan e’tiboran ikki oydan ortib ketmasligi lozim. …xabar… so‘rov olingan sanadan e’tiboran bir hafta muddat ichida yuboriladi.»"
+  },
+  {
+   "id": 3301,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oson edi; 6 va 13-moddalar bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6- va 13-moddalari) Quyidagi ma’lumotlardan qaysilari maxfiy axborot toifasiga KIRMAYDI?",
+    "payload": {
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 4",
+      "1, 2, 3, 4"
+     ],
+     "statements": [
+      "1) ekologik, meteorologik va demografik ma’lumotlar",
+      "2) fuqarolarning huquq va erkinliklarini ro‘yobga chiqarish tartibi to‘g‘risidagi qonunchilik hujjatlari",
+      "3) jismoniy shaxslarga taalluqli shaxsiy ma’lumotlar",
+      "4) arxivlar ochiq fondlaridagi mavjud ma’lumotlar",
+      "5) davlat sirlarini tashkil etuvchi ma’lumotlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: «Maxfiy axborotga quyidagilar kirmaydi»: fuqarolarning huquq va erkinliklari, ularni ro‘yobga chiqarish tartibi to‘g‘risidagi qonunchilik hujjatlari; ekologik, meteorologik, demografik, sanitariya-epidemiologik va favqulodda vaziyatlar to‘g‘risidagi ma’lumotlar; axborot-kutubxona muassasalari va arxivlarning ochiq fondlaridagi ma’lumotlar (1, 2, 4). 13-modda: «Jismoniy shaxslarga taalluqli shaxsiy ma’lumotlar maxfiy axborot toifasiga kiradi» (3 — kiradi). Davlat sirlari foydalanilishi qonunchilikka muvofiq cheklangan axborotdir, ya’ni maxfiy axborotdir (5 — kiradi).",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 6, 13-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 6-modda: «Maxfiy axborotga quyidagilar kirmaydi: … ekologik, meteorologik, demografik…»; 13-modda: «Jismoniy shaxslarga taalluqli shaxsiy ma’lumotlar maxfiy axborot toifasiga kiradi.»"
+  },
+  {
+   "id": 3456,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Vazirlik Kamola Yusupovaning so‘rovi bilan so‘ralgan axborot maxfiy ekanini aniqlab, uni berishni rad etdi. Rad etish to‘g‘risidagi xabar Kamolaga so‘rov olingan sanadan e’tiboran necha kunlik muddat ichida yuborilishi kerak? (Raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "5",
+     "accepted": [
+      "5",
+      "besh",
+      "5 kun",
+      "besh kun"
+     ]
+    },
+    "explanation": "10-modda: «So‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar so‘rov bilan murojaat etgan shaxsga so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi.» Xabarda rad etish sababi ko‘rsatiladi. Bir hafta — kechiktirish haqidagi xabar muddati (9-modda), o‘n besh kun — javob berishning umumiy muddati.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-52268 10-modda: «…so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi.»"
+  },
+  {
+   "id": 3457,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) va qonun nomi yo‘q edi («shu Qonunda»).",
+   "new": {
+    "type": "open",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Identifikatsiya qilish imkonini beruvchi rekvizitlari qo‘yilgan holda moddiy jismda qayd etilgan axborot Qonunda qanday ataladi? (2 so‘z.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "hujjatlashtirilgan axborot",
+     "accepted": [
+      "hujjatlashtirilgan axborot",
+      "hujjatlashtirilgan"
+     ]
+    },
+    "explanation": "3-modda: «hujjatlashtirilgan axborot — identifikatsiya qilish imkonini beruvchi rekvizitlari qo‘yilgan holda moddiy jismda qayd etilgan axborot». Maxfiy axborot ham, ommaviy axborot ham Qonunda hujjatlashtirilgan axborotning turlari sifatida ta’riflangan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-52268 3-modda: «hujjatlashtirilgan axborot — identifikatsiya qilish imkonini beruvchi rekvizitlari qo‘yilgan holda moddiy jismda qayd etilgan axborot.»"
+  },
+  {
+   "id": 3482,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; to‘rt tushuncha va bitta ortiqcha ta’rif bilan qiyinlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tushunchalarni ularning ta’riflari bilan moslashtiring (bitta ta’rif ortiqcha): I — axborot mulkdori; II — axborot egasi; III — ommaviy axborot; IV — maxfiy axborot.",
+    "payload": {
+     "options": [
+      "I – a; II – c; III – d; IV – b",
+      "I – c; II – a; III – e; IV – b",
+      "I – c; II – a; III – d; IV – b",
+      "I – c; II – e; III – d; IV – a"
+     ],
+     "statements": [
+      "a) qonunda yoki mulkdor tomonidan belgilangan huquqlar doirasida axborotga egalik qiluvchi, undan foydalanuvchi va uni tasarruf etuvchi shaxs",
+      "b) foydalanilishi qonunchilikka muvofiq cheklab qo‘yiladigan hujjatlashtirilgan axborot",
+      "c) o‘z mablag‘iga yoki boshqa qonuniy yo‘l bilan olingan axborotga egalik qiluvchi, undan foydalanuvchi va uni tasarruf etuvchi shaxs",
+      "d) cheklanmagan doiradagi shaxslar uchun mo‘ljallangan hujjatlashtirilgan axborot, bosma, audio, audiovizual hamda boshqa xabarlar va materiallar",
+      "e) subyektlarning axborotni yaratish, qayta ishlash va undan foydalanish bilan bog‘liq faoliyati sohasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: axborot mulkdori — «o‘z mablag‘iga yoki boshqa qonuniy yo‘l bilan olingan axborotga egalik qiluvchi, undan foydalanuvchi va uni tasarruf etuvchi… shaxs» (c); axborot egasi — «qonunda yoki axborot mulkdori tomonidan belgilangan huquqlar doirasida» egalik qiluvchi shaxs (a); ommaviy axborot — cheklanmagan doiradagi shaxslar uchun mo‘ljallangan axborot (d); maxfiy axborot — foydalanilishi qonunchilikka muvofiq cheklab qo‘yiladigan hujjatlashtirilgan axborot (b). «e» — axborot sohasining ta’rifi, ortiqcha. Birinchi variantda mulkdor va ega almashtirilgan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-52268 3-modda: «axborot mulkdori — o‘z mablag‘iga yoki boshqa qonuniy yo‘l bilan olingan axborotga egalik qiluvchi…»; «axborot egasi — qonunda yoki axborot mulkdori tomonidan belgilangan huquqlar doirasida…»"
+  },
+  {
+   "id": 3033,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oson edi; raqamlangan fikrlar turiga o‘tkazilib, ikkita ishonarli chalg‘ituvchi shakl qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Quyidagilardan qaysilari jamoatchilik nazoratining shakli sifatida Qonunda SANAB O‘TILGAN?",
+    "payload": {
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) jamoatchilik eshituvi",
+      "2) jamoatchilik tergovi",
+      "3) davlat organlarining ochiq hay’at majlislarida ishtirok etish",
+      "4) jamoatchilik fikrini o‘rganish",
+      "5) jamoatchilik auditi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda shakllari: davlat organlariga murojaatlar va so‘rovlar; ochiq hay’at majlislarida ishtirok etish; jamoatchilik muhokamasi; jamoatchilik eshituvi; jamoatchilik monitoringi; jamoatchilik ekspertizasi; jamoatchilik fikrini o‘rganish; mansabdor shaxslarning hisobotlari va axborotini eshitish. Demak, 1, 3, 4 to‘g‘ri. «Jamoatchilik tergovi» va «jamoatchilik auditi» shakl sifatida yo‘q; aksincha, 2-moddaga ko‘ra dastlabki tergov sohasidagi jamoatchilik nazorati alohida qonunchilik bilan tartibga solinadi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 6-modda: «…davlat organlarining ochiq hay’at majlislarida ishtirok etish; jamoatchilik muhokamasi; jamoatchilik eshituvi; … jamoatchilik fikrini o‘rganish…»"
+  },
+  {
+   "id": 3205,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; 17-moddaning uchinchi qismi bo‘yicha beshinchi fikr qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Mahalla fuqarolar yig‘ini jamoatchilik monitoringi natijasida tayyorlangan yakuniy hujjatni tuman hokimligiga kiritdi. Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "3, 4, 5",
+      "1, 2, 5"
+     ],
+     "statements": [
+      "1) yakuniy hujjat bayonnoma, xulosa, ma’lumotnoma shaklida yoki qonunchilikda nazarda tutilgan boshqa shaklda tayyorlanishi mumkin",
+      "2) yakuniy hujjat davlat organi uchun majburiy ijro xususiyatiga ega",
+      "3) yakuniy hujjat davlat organiga kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi",
+      "4) qo‘shimcha o‘rganish talab etilsa, bu haqda subyektga o‘n besh kunlik muddatda og‘zaki xabar qilinadi",
+      "5) yakuniy hujjatdagi taklif va tavsiyalar davlat organi tomonidan majburiy tartibda ko‘rib chiqiladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: yakuniy hujjat «bayonnoma, xulosa, ma’lumotnoma shaklida yoxud qonunchilikda nazarda tutilgan boshqa shaklda» tayyorlanishi mumkin (1); u «davlat organiga kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi» (3); undagi takliflar «davlat organlari tomonidan majburiy tartibda ko‘rib chiqiladi» (5). 2-fikr xato: yakuniy hujjat «axborot va tavsiya xususiyatiga ega», majburiy ijro emas. 4-fikr xato: qo‘shimcha o‘rganish talab etilsa, o‘n kunlik muddatda yozma shaklda xabar qilinadi.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3679092 17-modda: «Yakuniy hujjat axborot va tavsiya xususiyatiga ega bo‘ladi… bir oygacha bo‘lgan muddatda ko‘rib chiqiladi… o‘n kunlik muddatda yozma shaklda xabar qilinadi.»"
+  },
+  {
+   "id": 3348,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) va qonun nomi yo‘q edi; kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) «Huquqiy tashabbus» nodavlat notijorat tashkiloti tuman hokimi qarorining loyihasini fuqarolar va yuridik shaxslarning huquqlari, qonuniy manfaatlari hamda jamiyat manfaatlariga muvofiqligini aniqlash uchun o‘rganib, baholadi. Bu jamoatchilik nazoratining qaysi shakli? (2 so‘z.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "jamoatchilik ekspertizasi",
+     "accepted": [
+      "jamoatchilik ekspertizasi",
+      "ekspertiza",
+      "ekspertizasi",
+      "jamoatchilik ekspertiza"
+     ]
+    },
+    "explanation": "12-modda: «Jamoatchilik ekspertizasi normativ-huquqiy hujjatlar va davlat organlarining boshqa qarorlari loyihalari fuqarolarning, yuridik shaxslarning huquqlari va qonuniy manfaatlariga, jamiyat manfaatlariga muvofiqligini aniqlash uchun ularni o‘rganish hamda baholashdan iboratdir.» Uni NNT, fuqarolarning o‘zini o‘zi boshqarish organlari va OAV o‘tkazishi mumkin. Monitoring (11-modda) esa amaldagi faoliyatni kuzatishdir, loyihani baholash emas.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 12-modda: «Jamoatchilik ekspertizasi normativ-huquqiy hujjatlar va davlat organlarining boshqa qarorlari loyihalari… muvofiqligini aniqlash uchun ularni o‘rganish hamda baholashdan iboratdir.»"
+  },
+  {
+   "id": 3349,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) va qonun nomi yo‘q edi; kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Mahalla fuqarolar yig‘ini tuman ichimlik suvi ta’minoti bo‘limining faoliyatini uch oy davomida aholi murojaatlari va ochiq ma’lumotlarni yig‘ish, umumlashtirish va tahlil etish orqali kuzatib bordi; buning obyekti, muddati va tartibini oldindan e’lon qildi. Bu jamoatchilik nazoratining qaysi shakli? (2 so‘z.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "jamoatchilik monitoringi",
+     "accepted": [
+      "jamoatchilik monitoringi",
+      "monitoring",
+      "monitoringi",
+      "jamoatchilik monitoring"
+     ]
+    },
+    "explanation": "11-modda: «Davlat organlarining va ular mansabdor shaxslarining faoliyatini jamoatchilik manfaatiga daxldor axborotni yig‘ish, umumlashtirish va tahlil etish orqali kuzatish jamoatchilik monitoringidir.» Monitoring ommaviy va ochiq o‘tkaziladi, tashkilotchi uning obyekti, muddati va tartibini oldindan e’lon qiladi. Ekspertiza (12-modda) esa qaror loyihalarini baholashdir.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 11-modda: «…faoliyatini jamoatchilik manfaatiga daxldor axborotni yig‘ish, umumlashtirish va tahlil etish orqali kuzatish jamoatchilik monitoringidir.»"
+  },
+  {
+   "id": 3422,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; mazmun saqlandi, izohga 4-modda bilan farq qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qaysi sohalarda jamoatchilik nazoratini amalga oshirish ushbu Qonun bilan emas, ALOHIDA qonunchilik bilan tartibga solinadi?",
+    "payload": {
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4, 5",
+      "1, 2, 4"
+     ],
+     "statements": [
+      "1) saylovlarga tayyorgarlik ko‘rish va ularni o‘tkazish",
+      "2) dastlabki tergov",
+      "3) davlat xizmatlarini ko‘rsatish",
+      "4) jazolarni ijro etish",
+      "5) ijtimoiy sheriklik doirasidagi loyihalarni bajarish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "2-moddaning uchinchi qismi: «Referendumlarga, saylovlarga tayyorgarlik ko‘rish va ularni o‘tkazish, shuningdek mudofaa, jamoat xavfsizligi va huquq-tartibot, tezkor-qidiruv faoliyati, surishtiruv, dastlabki tergov, sud ishlarini yuritish, jazolarni ijro etish sohasida jamoatchilik nazoratini amalga oshirish alohida qonunchilik bilan tartibga solinadi» (1, 2, 4). Davlat xizmatlarini ko‘rsatish va ijtimoiy sheriklik doirasidagi loyihalarni bajarish esa 4-moddaga ko‘ra aynan shu Qonun bo‘yicha jamoatchilik nazoratining obyekti (3, 5 xato).",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 2-modda: «Referendumlarga, saylovlarga tayyorgarlik ko‘rish va ularni o‘tkazish… dastlabki tergov, sud ishlarini yuritish, jazolarni ijro etish sohasida jamoatchilik nazoratini amalga oshirish alohida qonunchilik bilan tartibga solinadi.»"
+  },
+  {
+   "id": 3526,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oson edi; raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jamoatchilik nazorati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Fuqarolar yig‘ini quyidagilardan qaysilarining hisoboti yoki axborotini eshitadi?",
+    "payload": {
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ],
+     "statements": [
+      "1) tuman hokimining fuqarolar yig‘inlari faoliyati sohasiga kiruvchi masalalar yuzasidan hisoboti",
+      "2) tuman prokurorining hisoboti",
+      "3) qishloq vrachlik punkti rahbarining axboroti",
+      "4) hududdagi tashkilot rahbarining hududning sanitariya holati va ko‘kalamzorlashtirish masalalariga doir hisoboti",
+      "5) tuman sudi raisining hisoboti"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: fuqarolar yig‘ini ijro etuvchi hokimiyat organlari rahbarlarining fuqarolar yig‘inlari faoliyati sohasiga kiruvchi masalalar yuzasidan hisobotlarini (1), profilaktika inspektorlari va ta’lim muassasalari rahbarlarining hisobotlarini, «oilaviy poliklinikalar va qishloq vrachlik punktlari rahbarlarining axborotini» (3) hamda hududdagi tashkilotlar rahbarlarining atrof-muhitni muhofaza qilish, sanitariya holati, obodonlashtirish va ko‘kalamzorlashtirish masalalariga doir hisobotlarini (4) eshitadi. Prokuror (2) va sud raisi (5) hisobotini eshitish 14-moddada nazarda tutilmagan.",
+    "source_note": "“Jamoatchilik nazorati to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3679092 14-modda: «Fuqarolar yig‘ini: …ichki ishlar organlari profilaktika inspektorlarining, joylardagi ta’lim muassasalari rahbarlarining hisobotlarini; tegishincha oilaviy poliklinikalar va qishloq vrachlik punktlari rahbarlarining axborotini…»"
+  },
+  {
+   "id": 3106,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; variantlar bir xil grammatik shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) 15 yoshli Sevara Karimova shifokordan tish jarrohligi haqida to‘liq ma’lumot olib, unga o‘z roziligini bildirdi; ota-onasi esa bunga qarshi. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "rozilik faqat ota-onasi tomonidan beriladi, chunki Sevara 16 yoshga to‘lmagan",
+      "masalani vasiylik va homiylik organi Sevaraning fikrini inobatga olib hal qiladi",
+      "Sevara 18 yoshga to‘lgunga qadar bunday rozilikni mustaqil bera olmaydi",
+      "Sevara 14 yoshdan katta bo‘lgani uchun o‘zi rozilik berishga yoki uni rad etishga haqli"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "22-modda: «O‘n to‘rt yoshdan katta yoshdagi bola ma’lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqiga ega.» Sevara 15 yoshda va to‘liq ma’lumot olgan, shuning uchun rozilikni o‘zi beradi. 16 va 18 yosh chegaralari bu normada belgilanmagan; vasiylik va homiylik organi bu masalani hal qilmaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1297315 22-modda: «O‘n to‘rt yoshdan katta yoshdagi bola ma’lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqiga ega.»"
+  },
+  {
+   "id": 3179,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, sof yodlash (14 yosh) edi; tug‘ilgan sanalar bilan kazusga aylantirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Ota-onasi vafot etgan aka-uka — 2012-yil 10-mayda tug‘ilgan Diyor va 2016-yil 20-iyunda tug‘ilgan Sardorni joylashtirish masalasi 2026-yil 1-oktabrda hal qilinmoqda. Qonunga ko‘ra ulardan qaysi biriga nisbatan homiylik belgilanadi? (Ismini yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Diyor",
+     "accepted": [
+      "diyor",
+      "diyorga",
+      "diyor uchun",
+      "diyorga nisbatan"
+     ]
+    },
+    "explanation": "3-modda: «Vasiylik o‘n to‘rt yoshga to‘lmagan, homiylik esa o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi.» 2026-yil 1-oktabrda Diyor 14 yoshda (10-mayda to‘lgan) — homiylik; Sardor 10 yoshda — unga vasiylik belgilanadi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1297315 3-modda: «Vasiylik o‘n to‘rt yoshga to‘lmagan, homiylik esa o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi.»"
+  },
+  {
+   "id": 3180,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; savol «nuqtalar o‘rniga» uslubiga keltirildi, eski nom (patronat) stemdan olib tashlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Qonunning 2026-yil 11-sentabrdagi tahririga ko‘ra ijtimoiy himoyaga muhtoj bolalarni muqobil joylashtirish shakllari: vasiylik va homiylikni belgilash; bolani farzandlikka olish; … oilaga olish; ixtisoslashtirilgan tarbiya, davolash muassasalariga, ijtimoiy himoya muassasalariga joylashtirish. Nuqtalar o‘rniga qaysi so‘z yoziladi?",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "tutingan (foster)",
+     "accepted": [
+      "tutingan",
+      "foster",
+      "tutingan (foster)",
+      "tutingan foster",
+      "tutingan (foster) oilaga olish",
+      "tutingan oilaga olish",
+      "foster oilaga olish"
+     ]
+    },
+    "explanation": "24-moddaning oltinchi qismi (2026-yil 11-sentabrdagi O‘RQ-1174-son Qonun tahririda): muqobil joylashtirish shakllari — «vasiylik va homiylikni belgilash; bolani farzandlikka olish; tutingan (foster) oilaga olish; ixtisoslashtirilgan tarbiya, davolash muassasalariga, ijtimoiy himoya muassasalariga joylashtirish». Avvalgi tahrirdagi «oilaga tarbiyaga olish (patronat)» shakli shu nom bilan almashtirilgan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1297315 24-modda: «…tutingan (foster) oilaga olish; (24-modda oltinchi qismining to‘rtinchi xatboshisi… 2026-yil 11-sentabrdagi O‘RQ-1174-sonli Qonuni tahririda)»"
+  },
+  {
+   "id": 3271,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Ajrashgan Gulnora 12 yoshli o‘g‘li Jasurni yozgi ta’tilda Turkiyaga olib ketmoqchi, Jasurning otasi Rustam esa bunga rozi emas. Ota-ona o‘rtasidagi bu kelishmovchilik qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "vasiylik va homiylik organi tomonidan hal etiladi",
+      "bola bilan birga yashayotgan onaning xohishi hal qiluvchi bo‘ladi",
+      "sud tomonidan hal qilinadi",
+      "mahalla yarashtirish komissiyasi tomonidan hal etiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: «Bolaning chet elga safarlari faqat ota va onaning yoki ota-onaning o‘rnini bosuvchi shaxslarning roziligi bilan qonunchilikka muvofiq amalga oshirilishi mumkin. Ushbu masala bo‘yicha… har qanday kelishmovchilik sud tomonidan hal qilinadi.» Vasiylik organi, mahalla komissiyasi yoki onaning yolg‘iz xohishi bu nizoni hal qilmaydi.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1297315 14-modda: «Ushbu masala bo‘yicha ota va ona yoki ota-onaning o‘rnini bosuvchi shaxslar o‘rtasidagi har qanday kelishmovchilik sud tomonidan hal qilinadi.»"
+  },
+  {
+   "id": 3491,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; kazus aniqlashtirildi (yosh, jinoyat), variantlar tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11¹-moddasi) 16 yoshli Otabek o‘g‘irlik ishi bo‘yicha ayblanuvchi sifatida tergov qilinmoqda. Otasi xarajatni tejash maqsadida himoyachidan voz kechish to‘g‘risida ariza berdi, Otabek ham bunga rozi. Bu arizaning huquqiy oqibati qanday?",
+    "payload": {
+     "options": [
+      "voz kechish qabul qilinadi, chunki arizani qonuniy vakil bergan",
+      "voz kechish haqiqiy emas deb hisoblanadi, ish advokat ishtirokida davom etadi",
+      "voz kechish faqat sud muhokamasi bosqichida qabul qilinishi mumkin",
+      "voz kechish vasiylik va homiylik organi roziligi bilan qabul qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11¹-modda: «Voyaga yetmagan shaxsning jinoyatlari to‘g‘risidagi ishlar bo‘yicha sudga qadar ish yuritishning va sud muhokamasining barcha bosqichlarida himoyachining ishtirok etishi shart. Bolaning va uning qonuniy vakillarining himoyachidan voz kechishi haqiqiy emas deb hisoblanadi.» Qonuniy vakilning arizasi ham, vasiylik organining roziligi ham buni o‘zgartirmaydi; qoida sud muhokamasiga ham, tergovga ham birdek taalluqli.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 11¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1297315 11¹-modda: «Bolaning va uning qonuniy vakillarining himoyachidan voz kechishi haqiqiy emas deb hisoblanadi.»"
+  },
+  {
+   "id": 3509,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, sof yodlash (15 yosh) edi; tug‘ilgan sana bilan hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Kollej o‘quvchisi Malika 2011-yil 15-noyabrda tug‘ilgan. U o‘qishdan bo‘sh vaqtida sog‘lig‘iga zarar yetkazmaydigan yengil ishni bajarish uchun onasining yozma roziligi bilan kutubxonaga ishga kirmoqchi. Malikani shu asosda ishga qabul qilish eng erta qaysi yilda mumkin bo‘ladi? (Yilni yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2026",
+     "accepted": [
+      "2026",
+      "2026-yil",
+      "2026 yil"
+     ]
+    },
+    "explanation": "20-modda: o‘quvchilarni o‘qishdan bo‘sh vaqtida yengil ishga «ular o‘n besh yoshga to‘lganidan keyin ota-onasidan birining yoki ota-onasining o‘rnini bosuvchi shaxslardan birining yozma roziligi bilan ishga qabul qilishga yo‘l qo‘yiladi». Malika 15 yoshga 2026-yil 15-noyabrda to‘ladi. Umumiy qoida bo‘yicha ishga qabul qilish 16 yoshdan (2027-yil) — bu boshqa holat.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1297315 20-modda: «…ular o‘n besh yoshga to‘lganidan keyin ota-onasidan birining… yozma roziligi bilan ishga qabul qilishga yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 3510,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; savol matni aniqlashtirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Bola huquqlarining kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) 2026-yil 1-iyuldagi tahrirga ko‘ra qaror qabul qilishga vakolatli organlar va mansabdor shaxslar bolaning manfaatlariga taalluqli masalalarni hal qilishda bolaning fikrini qanday yosh chegarasi bilan ko‘rib chiqishi kerak? Qonundagi iborani yozing (3 so‘z).",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "yoshidan qat’i nazar",
+     "accepted": [
+      "yoshidan qat’i nazar",
+      "yoshidan qat'i nazar",
+      "yoshidan qati nazar",
+      "yoshidan qat’iy nazar",
+      "yoshidan qat'iy nazar",
+      "uning yoshidan qat’i nazar",
+      "uning yoshidan qat'i nazar",
+      "yoshdan qat’i nazar",
+      "yoshdan qat'i nazar"
+     ]
+    },
+    "explanation": "15-modda (2026-yil 1-iyuldagi O‘RQ-1156-son Qonun tahririda): vakolatli organlar «bolaning fikrini, uning yoshidan qat’i nazar, ko‘rib chiqishi hamda bolaning eng ustun manfaatlaridan kelib chiqqan holda qarorlar qabul qilishi kerak». Ya’ni hech qanday yosh chegarasi (masalan, 10 yosh) belgilanmagan.",
+    "source_note": "“Bola huquqlarining kafolatlari to‘g‘risida”gi Qonun, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1297315 15-modda: «…bolaning fikrini, uning yoshidan qat’i nazar, ko‘rib chiqishi hamda bolaning eng ustun manfaatlaridan kelib chiqqan holda qarorlar qabul qilishi kerak.»"
+  },
+  {
+   "id": 3128,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) va qonun nomi yo‘q edi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Muassisning ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi arizasi ro‘yxatdan o‘tkazuvchi organ tomonidan necha kunlik muddatda ko‘rib chiqilishi kerak? (Raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "o‘n",
+      "o'n",
+      "10 kun",
+      "o‘n kun"
+     ]
+    },
+    "explanation": "19-modda: «Muassisning ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi arizasi ro‘yxatdan o‘tkazuvchi organ tomonidan o‘n kunlik muddatda ko‘rib chiqilishi kerak.» Rad etilgan taqdirda 22-moddaga ko‘ra qaror chiqarilgandan keyin bir kun ichida arizachiga bildirish yuboriladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-1106870 19-modda: «…ro‘yxatdan o‘tkazuvchi organ tomonidan o‘n kunlik muddatda ko‘rib chiqilishi kerak.»"
+  },
+  {
+   "id": 3129,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) va qonun nomi yo‘q edi; kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) «Media Invest» MChJ ustav fondida xorijiy kompaniyaning ulushi hozir 28 foiz; kompaniya ulushini oshirmoqchi. Chet el investitsiyalarining ulushi kamida necha foizga yetganda MChJ ommaviy axborot vositasini ta’sis eta olmaydi? (Raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "30",
+     "accepted": [
+      "30",
+      "30 foiz",
+      "o‘ttiz",
+      "o'ttiz",
+      "30%"
+     ]
+    },
+    "explanation": "8-modda: «Ustav fondida chet el investitsiyalarining ulushi o‘ttiz va undan ortiq foizni tashkil etgan yuridik shaxslar tomonidan ommaviy axborot vositalari ta’sis etilishiga yo‘l qo‘yilmaydi.» 28 foizda ta’sis etish mumkin, 30 foizga yetganda — taqiqlanadi. 25 foiz — 30-moddadagi bozorni monopollashtirish chegarasi, bu boshqa norma.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-1106870 8-modda: «Ustav fondida chet el investitsiyalarining ulushi o‘ttiz va undan ortiq foizni tashkil etgan yuridik shaxslar tomonidan… ta’sis etilishiga yo‘l qo‘yilmaydi.»"
+  },
+  {
+   "id": 3144,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; aniq sana bo‘yicha hisob qo‘shildi, variantlar tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) «Tong» gazetasi fuqaro Botir Nazarovning sha’ni va qadr-qimmatini tahqirlovchi, haqiqatga mos kelmaydigan ma’lumotlarni e’lon qildi. Botir 2026-yil 10-martda tahririyatga raddiya topshirdi. Raddiya qaysi muddatda va qanday tartibda e’lon qilinishi shart?",
+    "payload": {
+     "options": [
+      "gazetaning navbatdagi sonida, tahririyat tanlagan istalgan sahifada",
+      "2026-yil 25-martgacha, gazetaning birinchi sahifasida alohida",
+      "2026-yil 10-aprelgacha, material bosilgan sahifada maxsus rukn ostida",
+      "faqat sud qarori kuchga kirganidan keyin, istalgan sahifada"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: raddiya «material bosilgan ayni o‘sha sahifada maxsus rukn ostida e’lon qilinishi kerak»; «Raddiya yoki javob gazetalarda ular olingan kundan e’tiboran bir oy ichida, boshqa davriy nashrlarda navbatdagi sonda e’lon qilinishi shart.» 10-martdan bir oy — 10-aprel. «Navbatdagi son» qoidasi gazetalarga emas, boshqa davriy nashrlarga taalluqli; birinchi sahifa va 15 kun qonunda yo‘q; sud qarori talab etilmaydi — tahririyat bo‘yin tovlasagina shaxs sudga murojaat qiladi.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 34-modda: «Raddiya yoki javob gazetalarda ular olingan kundan e’tiboran bir oy ichida, boshqa davriy nashrlarda navbatdagi sonda e’lon qilinishi shart.»"
+  },
+  {
+   "id": 3250,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, sof yodlash (25 foiz) edi; hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Viloyatning mahalliy bozoriga 40 ta ommaviy axborot vositasi chiqariladi. «Ziyo Media» MChJ ulardan eng ko‘pi bilan nechtasining muassisi (hammuassisi) bo‘lishga haqli?",
+    "payload": {
+     "options": [
+      "12 ta",
+      "10 ta",
+      "20 ta",
+      "8 ta"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "30-modda: «Bironta ham yuridik yoki jismoniy shaxs… tegishli markaziy yoki mahalliy bozoriga chiqariladigan ommaviy axborot vositalarining yigirma besh foizidan ortig‘iga muassis (hammuassis) bo‘lishga… haqli emas.» 40 × 25% = 10 ta. 12 ta — 30 foiz (bu 8-moddadagi chet el investitsiyalari chegarasi bilan chalkashtirish), 20 ta — 50 foiz, 8 ta — 20 foiz.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 30-modda: «…ommaviy axborot vositalarining yigirma besh foizidan ortig‘iga muassis (hammuassis) bo‘lishga… haqli emas.»"
+  },
+  {
+   "id": 3377,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; javob kaliti joyi o‘zgartirildi, mazmun saqlandi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Quyidagi holatlardan qaysilari ommaviy axborot vositasining chiqarilishini tugatish to‘g‘risida sud qaror chiqarishi uchun asos bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3, 4"
+     ],
+     "statements": [
+      "1) OAVning olti oydan ziyod vaqt mobaynida chiqarilmaganligi",
+      "2) sudning OAV chiqarilishini to‘xtatib turish haqidagi qarori bajarilmaganligi",
+      "3) bosh muharrirning muassis tomonidan lavozimidan ozod qilinganligi",
+      "4) qonunchilik talablarining tahririyat tomonidan muntazam buzilishi va bu haqda ilgari yozma ogohlantirishlar yuborilganligi",
+      "5) OAV muassislari tarkibining o‘zgarganligi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-moddaning oltinchi qismi: tugatish uchun asoslar — tahririyat qonunchilik talablarini muntazam buzib kelgani va bu haqda ilgari yozma ogohlantirishlar yuborilgani (4), sudning chiqarishni to‘xtatib turish haqidagi qarori bajarilmagani (2), «ommaviy axborot vositasining olti oydan ziyod vaqt mobaynida chiqarilmaganligi» (1) va qonunchilikdagi boshqa hollar. Bosh muharrirni lavozimidan ozod qilish — muassisning vakolati (3), muassis tarkibining o‘zgarishi esa qayta ro‘yxatdan o‘tkazish asosi (5), tugatish asosi emas.",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 24-modda: «…sudning ommaviy axborot vositasini chiqarishni to‘xtatib turish haqidagi qarori bajarilmaganligi; ommaviy axborot vositasining olti oydan ziyod vaqt mobaynida chiqarilmaganligi…»"
+  },
+  {
+   "id": 3490,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; 3-fikr 28-moddaga tayangani uchun manbaga qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ommaviy axborot vositalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21- va 28-moddalari) Quyidagilardan qaysilarini davlat ro‘yxatidan o‘tkazish talab ETILMAYDI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 4"
+     ],
+     "statements": [
+      "1) korxonaning o‘z ehtiyojlari uchun adadi yuztagacha nusxada chop etiladigan davriy bosma nashri",
+      "2) davlat organi faqat o‘z rasmiy xabarlari va normativ-huquqiy hujjatlarini e’lon qilish uchun ta’sis etgan OAV",
+      "3) davriy bosma nashrning alohida nomga ega bo‘lgan ilovasi",
+      "4) tarqatilishi bitta tashkilot binosi va hududi bilan cheklanadigan audiovizual materiallar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: ro‘yxatdan o‘tkazilishi talab etilmaydi — davlat organlari faqat o‘z rasmiy xabarlari va normativ-huquqiy hujjatlarini e’lon qilish uchun ta’sis etgan OAV (2), korxona, muassasa, tashkilotning o‘z ehtiyojlari uchun «adadi yuztagacha nusxada chop etiladigan davriy bosma nashrlar» (1), tarqatilishi bir tashkilot binosi va (yoki) hududi bilan cheklanadigan audio-, audiovizual xabar va materiallar (4). 28-modda: davriy bosma nashrning alohida nomga ega ilovasiga mustaqil OAV sifatida qaraladi va u umumiy asoslarda ro‘yxatdan o‘tkazilishi kerak (3 xato).",
+    "source_note": "“Ommaviy axborot vositalari to‘g‘risida”gi Qonun, 21, 28-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-1106870 21-modda: «Quyidagilarning ro‘yxatdan o‘tkazilishi talab etilmaydi…»; 28-modda: «Davriy bosma nashrning alohida nomga ega bo‘lgan ilovalariga mustaqil ommaviy axborot vositasi sifatida qaraladi va u umumiy asoslarda ro‘yxatdan o‘tkazilishi kerak.»"
+  },
+  {
+   "id": 3102,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; 4-moddaga oid beshinchi (xato) fikr qo‘shilib qiyinlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonunning 4, 6, 7, 10 va 17-moddalari) Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 4, 5",
+      "2, 3, 4",
+      "1, 2, 3",
+      "1, 3, 5"
+     ],
+     "statements": [
+      "1) O‘zbekiston Respublikasi Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega",
+      "2) davlat mustaqilligining moddiy asosi uning mulkidir",
+      "3) Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan qonunchilikka asosan erkin chiqish huquqini saqlab qoladi",
+      "4) O‘zbekiston Respublikasi SSSRning oltin zaxirasida ulushga ega emas",
+      "5) davlat chegarasi va hududi Oliy Kengash qarori bilan, xalq xohish-irodasi bildirilmasdan o‘zgartirilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: O‘zbekiston «Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega» (1); 7-modda: «Davlat mustaqilligining moddiy asosi uning mulkidir» (2); 17-modda: Qoraqalpog‘iston Respublikasi «qonunchilikka asosan erkin chiqish huquqini saqlab qoladi» (3). 4-fikr xato: 10-moddaga ko‘ra O‘zbekiston SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ulushiga EGA. 5-fikr xato: 4-moddaga ko‘ra davlat chegarasi va hududi xalqning o‘z xohish-irodasini erkin bildirmasdan turib o‘zgartirilishi mumkin emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun, 4, 6, 7, 10, 17-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 10-modda: «O‘zbekiston Respublikasi SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ulushiga ega.»; 4-modda: «…xalqi o‘z xohish-irodasini erkin bildirmasdan turib o‘zgartirilishi mumkin emas.»"
+  },
+  {
+   "id": 3501,
+   "action": "rewrite",
+   "reason": "Qonun qabul qilingan yil — modda emas, sof yodlash savoli edi (stemda modda yo‘q). Qonunning 2-moddasiga (davlat hokimiyatining sohibi) qayta yozildi; open turi saqlandi, kind text ga o‘zgardi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonunning 2-moddasi) Qonunga ko‘ra kim suveren hisoblanadi va respublikada davlat hokimiyatining birdan-bir sohibi deb e’tirof etilgan? (Bir so‘z.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "xalq",
+     "accepted": [
+      "xalq",
+      "xalqi",
+      "o‘zbekiston xalqi",
+      "o'zbekiston xalqi",
+      "o‘zbekiston respublikasining xalqi",
+      "o'zbekiston respublikasining xalqi",
+      "o‘zbekiston respublikasi xalqi",
+      "o'zbekiston respublikasi xalqi"
+     ]
+    },
+    "explanation": "2-modda: «O‘zbekiston Respublikasining xalqi suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir. U o‘z hokimiyatini ham bevosita, ham vakillik idoralari tizimi orqali amalga oshiradi.» Prezident, Oliy Kengash yoki davlat — hokimiyat sohibi emas, balki xalq hokimiyatini amalga oshiruvchi organlardir.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-127899 2-modda: «O‘zbekiston Respublikasining xalqi suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir.»"
+  },
+  {
+   "id": 3502,
+   "action": "rewrite",
+   "reason": "Savol modda raqamini so‘ragan (manba qavsi qo‘shilsa javob sizib chiqadi). 16-moddaning ikkinchi qismi (ramzlarning maqomi) bo‘yicha qayta yozildi; open turi saqlandi, kind text ga o‘zgardi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonunning 16-moddasi) Qonunda O‘zbekiston Respublikasi davlat mustaqilligining ramzlari qanday deb e’lon qilingan, ularni har qanday tahqirlash esa qonun bilan jazolanadi? Qonundagi sifatni yozing (bir so‘z).",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "muqaddas",
+     "accepted": [
+      "muqaddas",
+      "muqaddasdir",
+      "muqaddas hisoblanadi"
+     ]
+    },
+    "explanation": "16-moddaning ikkinchi qismi: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi.» Birinchi qismga ko‘ra O‘zbekiston o‘z davlat ramzlarini — gerbi, bayrog‘i, madhiyasini ta’sis etadi va o‘z davlat tilini belgilaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 16-modda: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi.»"
+  },
+  {
+   "id": 3162,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; fikrlar matni amaldagi tahrirga (18-modda, 2025-yil 30-dekabr tahriri) moslashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7, 11, 18, 19 va 20-moddalari) Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 4, 5",
+      "2, 3, 5",
+      "1, 2, 5",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) Qurolli Kuchlarning Bosh shtabi suverenitet va hududiy yaxlitlikni qurolli himoya qilish sohasidagi qarorlarni ishlab chiquvchi va amalga oshiruvchi yagona qo‘mondonlik organidir",
+      "2) Qurolli Kuchlar oldiga qo‘yilgan vazifalarni bajarish yuzasidan ularga tezkor rahbarlikni Bosh shtab boshlig‘i amalga oshiradi",
+      "3) qo‘shinlar to‘satdan bostirib kirganda harbiy okrug qo‘mondonligi bosqinni daf etish choralarini ko‘rish uchun urush holati e’lon qilinishini kutishi shart",
+      "4) urush davri harbiy harakatlar amalda to‘xtagan paytdan e’tiboran, ularning to‘xtatilganligi e’lon qilinishidan qat’i nazar tugaydi",
+      "5) urush holati e’lon qilinishi yoki favqulodda holat joriy etilishi bilanoq umumiy yoki qisman safarbarlik e’lon qilinishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: Bosh shtab «suvereniteti va hududiy yaxlitligini qurolli himoya qilish sohasidagi qarorlarni ishlab chiquvchi va amalga oshiruvchi yagona qo‘mondonlik organi» (1); 7-modda: Qurolli Kuchlarga tezkor rahbarlikni Bosh shtab boshlig‘i amalga oshiradi (2); 20-modda: urush holati e’lon qilinishi yoki favqulodda holat joriy etilishi bilanoq umumiy yoki qisman safarbarlik e’lon qilinishi mumkin (5). 3-fikr xato: 18-moddaga ko‘ra harbiy okruglar qo‘shinlarining qo‘mondonligi va mahalliy ijro etuvchi hokimiyat organlari urush holati e’lon qilinishini KUTMAY choralar ko‘rishi shart. 4-fikr xato: 19-moddaga ko‘ra urush davri harbiy harakatlar to‘xtatilganligi e’lon qilingan vaqtdan, lekin ular amalda to‘xtatilganidan keyin tugaydi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun, 7, 11, 18–20-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 19-modda: «…harbiy harakatlar to‘xtatilganligi e’lon qilingan vaqtdan e’tiboran, lekin bunday harakatlar amalda to‘xtatilganidan keyin tugaydi.»; 18-modda: «…urush holati e’lon qilinishini kutmay…»"
+  },
+  {
+   "id": 3252,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oson edi; raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari mudofaa sohasidagi davlat siyosatining asosiy prinsiplari sifatida Qonunda mustahkamlangan?",
+    "payload": {
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5",
+      "1, 3, 5"
+     ],
+     "statements": [
+      "1) harbiy-siyosiy bloklarda qatnashmaslik",
+      "2) chet davlatlar hududida harbiy bazalar tashkil etish",
+      "3) xalqaro huquq normalariga muvofiq kollektiv xavfsizlik tizimlarida ishtirok etish",
+      "4) betaraflik maqomini konstitutsiyaviy darajada mustahkamlash",
+      "5) harbiy xizmat sharafli ekanligini ta’minlash"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda prinsiplari: boshqa davlatga qarshi harbiy kuch ishlatmaslik (istisnolar bilan); «xalqaro huquq normalariga muvofiq ravishda kollektiv xavfsizlik tizimlarida ishtirok etish» (3); «harbiy-siyosiy bloklarda qatnashmaslik» (1); yalpi qirg‘in qurollarini rad etish; mudofaaning yetarli darajada bo‘lishi; «harbiy xizmat sharafli ekanligini ta’minlash» (5). Chet davlatlar hududida harbiy bazalar tashkil etish (2) va betaraflik maqomini konstitutsiyaviy darajada mustahkamlash (4) 4-moddada nazarda tutilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 4-modda: «…kollektiv xavfsizlik tizimlarida ishtirok etish; harbiy-siyosiy bloklarda qatnashmaslik; … harbiy xizmat sharafli ekanligini ta’minlash.»"
+  },
+  {
+   "id": 3346,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Urush davrida O‘zbekiston Respublikasi mudofaa vaziri bir paytning o‘zida qaysi lavozimdagi shaxsning o‘rinbosari hisoblanadi? (Lavozim nomini yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Qurolli Kuchlar Oliy bosh qo‘mondoni",
+     "accepted": [
+      "qurolli kuchlar oliy bosh qo‘mondoni",
+      "qurolli kuchlar oliy bosh qo'mondoni",
+      "oliy bosh qo‘mondon",
+      "oliy bosh qo'mondon",
+      "oliy bosh qo‘mondoni",
+      "oliy bosh qo'mondoni",
+      "qurolli kuchlar oliy bosh qo‘mondonining",
+      "qurolli kuchlar oliy bosh qo'mondonining",
+      "prezident — oliy bosh qo‘mondon"
+     ]
+    },
+    "explanation": "7-modda: «Urush davrida O‘zbekiston Respublikasi mudofaa vaziri bir paytning o‘zida Qurolli Kuchlar Oliy bosh qo‘mondoni o‘rinbosari hisoblanadi.» Mudofaaga va Qurolli Kuchlarga rahbarlikni Prezident — Qurolli Kuchlar Oliy bosh qo‘mondoni amalga oshiradi; tezkor rahbarlik esa Bosh shtab boshlig‘i zimmasida.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-108083 7-modda: «Urush davrida O‘zbekiston Respublikasi mudofaa vaziri bir paytning o‘zida Qurolli Kuchlar Oliy bosh qo‘mondoni o‘rinbosari hisoblanadi.»"
+  },
+  {
+   "id": 3347,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; javob so‘zi («qurolli») stemdan olib tashlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Urush holati e’lon qilinmaydigan, cheklangan doiradagi harbiy nizolar Qonunda qanday ataladi? (2 so‘z.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "qurolli mojarolar",
+     "accepted": [
+      "qurolli mojaro",
+      "qurolli mojarolar",
+      "qurolli mojarolar deb"
+     ]
+    },
+    "explanation": "22-modda: «Cheklangan doiradagi harbiy nizolar (harakatlar va qurolli to‘qnashuvlar) qurolli mojarolar deb hisoblanadi, bunda urush holati e’lon qilinmaydi.» Urush holati esa 18-moddaga ko‘ra hujum qilinganda yoki shartnoma majburiyatlarini bajarish zaruriyati tug‘ilganda e’lon qilinadi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 22-modda: «Cheklangan doiradagi harbiy nizolar (harakatlar va qurolli to‘qnashuvlar) qurolli mojarolar deb hisoblanadi, bunda urush holati e’lon qilinmaydi.»"
+  },
+  {
+   "id": 3425,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; mazmun amaldagi 8- va 9-moddalarga mos, saqlandi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8- va 9-moddalari) Vakolatlarni moslashtiring: I — O‘zbekiston Respublikasi Prezidenti — Qurolli Kuchlar Oliy bosh qo‘mondoni; II — O‘zbekiston Respublikasi Vazirlar Mahkamasi.",
+    "payload": {
+     "options": [
+      "I – 1, 2, 5; II – 3, 4",
+      "I – 1, 3, 5; II – 2, 4",
+      "I – 1, 5; II – 2, 3, 4",
+      "I – 3, 5; II – 1, 2, 4"
+     ],
+     "statements": [
+      "1) urush holati, umumiy yoki qisman safarbarlik e’lon qiladi",
+      "2) qurol-yarog‘ va harbiy texnika eksporti hamda importi ustidan nazorat olib boradi",
+      "3) harbiy oliy ta’lim muassasalarini tashkil etadi, qayta tashkil etadi va tugatadi",
+      "4) harbiy xizmatchilarning moddiy va ijtimoiy-maishiy ta’minoti masalalarini hal etadi",
+      "5) oliy harbiy unvonlarni beradi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: Prezident Konstitutsiyada belgilangan tartibda urush holati, umumiy yoki qisman safarbarlik e’lon qiladi (1), «harbiy oliy va o‘rta maxsus, kasb-hunar ta’lim muassasalarini… tashkil etadi, qayta tashkil etadi va tugatadi» (3), «oliy harbiy unvonlarni beradi» (5). 9-modda: Vazirlar Mahkamasi «qurol-yarog‘lar va harbiy texnika, strategik materiallar eksporti hamda importi ustidan nazorat olib boradi» (2) va «Qurolli Kuchlar harbiy xizmatchilarining moddiy va ijtimoiy-maishiy ta’minoti masalalarini hal etadi» (4).",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun, 8, 9-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 8-modda: «…oliy harbiy unvonlarni beradi»; 9-modda: «…eksporti hamda importi ustidan nazorat olib boradi»."
+  },
+  {
+   "id": 3520,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oson edi; kazus shakliga keltirildi, variantlar uzunligi tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Surxondaryo viloyatidagi qishloqda yashovchi 17 yoshli chaqiriluvchi Bekzodni birlamchi shaxsiy hisobga olish ishini Qonunga ko‘ra kim yuritadi?",
+    "payload": {
+     "options": [
+      "tuman mudofaa ishlari bo‘limi",
+      "fuqarolarning o‘zini o‘zi boshqarish organi",
+      "Mudofaa vazirligining hududiy boshqarmasi",
+      "ichki ishlar organining profilaktika inspektori"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: fuqarolarning o‘zini o‘zi boshqarish organlari «shaharchalar, qishloqlar va ovullarda harbiy xizmatga majburlarni va chaqiriluvchilarni birlamchi shaxsiy hisobga olish ishini yuritadilar», shuningdek ularni xabardor etish va mudofaa ishlari bo‘limlariga chaqirishni tashkil etishda ko‘maklashadi. Mudofaa ishlari bo‘limi chaqiruvni amalga oshiradi, lekin birlamchi hisob aynan fuqarolar yig‘inlari zimmasida; profilaktika inspektori va vazirlik boshqarmasiga bu vazifa yuklanmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 15-modda: «…shaharchalar, qishloqlar va ovullarda harbiy xizmatga majburlarni va chaqiriluvchilarni birlamchi shaxsiy hisobga olish ishini yuritadilar…»"
+  },
+  {
+   "id": 3157,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; chalg‘ituvchi variantlar shu qonundagi raqamlardan (11 sudya-a’zo) tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5- va 14-moddalari) Sudyalar oliy kengashi a’zolaridan nechtasi o‘z faoliyatini doimiy asosda amalga oshiradi va Kengash majlisi vakolatli bo‘lishi uchun unda kamida nechta a’zo ishtirok etishi kerak?",
+    "payload": {
+     "options": [
+      "11 nafar; kamida 14 nafar",
+      "14 nafar; kamida 11 nafar",
+      "14 nafar; kamida 14 nafar",
+      "11 nafar; kamida 11 nafar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: Kengash «jami yigirma bir nafar kishidan iborat»; «Kengashning raisi, rais o‘rinbosari, kotibi va sudyalar orasidan saylangan o‘n bir nafar a’zosi o‘z faoliyatini doimiy asosda amalga oshiradi» — 3 + 11 = 14 nafar; qolgan 7 nafari jamoatchilik asosida ishlaydi. 14-modda: majlis «o‘z a’zolarining kamida uchdan ikki qismi ishtirok etgan taqdirda, vakolatli» — 21 × 2/3 = 14. 11 — faqat sudyalar orasidan saylangan a’zolar soni.",
+    "source_note": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi Qonun, 5, 14-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3153668 5-modda: «…rais o‘rinbosari, kotibi va sudyalar orasidan saylangan o‘n bir nafar a’zosi o‘z faoliyatini doimiy asosda amalga oshiradi»; 14-modda: «…kamida uchdan ikki qismi ishtirok etgan taqdirda, vakolatli hisoblanadi.»"
+  },
+  {
+   "id": 3444,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Sudya Anvar Sobirov 2026-yil fevral oyida Sudyalar oliy kengashi a’zosi etib saylandi. Uning Kengash a’zosi sifatidagi vakolatlari muddati qaysi yilda tugaydi? (Yilni yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2031",
+     "accepted": [
+      "2031",
+      "2031-yil",
+      "2031 yil"
+     ]
+    },
+    "explanation": "27-modda: «Kengash a’zosi besh yil muddatga saylanadi.» 2026 + 5 = 2031-yil (fevral). Doimiy asosda ishlovchi a’zo surunkasiga ikki muddatdan ortiq saylanishi mumkin emas.",
+    "source_note": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi Qonun, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3153668 27-modda: «Kengash a’zosi besh yil muddatga saylanadi.»"
+  },
+  {
+   "id": 3445,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Nomzod Shahlo Ergasheva 2026-yil 15-martda sudyalik lavozimiga nomunosibligi tufayli rad etildi. U bo‘sh sudyalik lavozimini to‘ldirish uchun e’lon qilingan tanlovda ishtirok etish haqida Kengashga eng erta qaysi yilda takroran murojaat qila oladi? (Yilni yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2027",
+     "accepted": [
+      "2027",
+      "2027-yil",
+      "2027 yil"
+     ]
+    },
+    "explanation": "24-modda: «Sudyalik lavozimiga nomunosibligi tufayli rad etilgan nomzod bir yil o‘tgach, bo‘sh sudyalik lavozimini to‘ldirish uchun e’lon qilingan tanlovda ishtirok etishi to‘g‘risidagi ariza bilan Kengashga takroran murojaat qilishi mumkin.» 2026-yil 15-martdan bir yil o‘tgach — 2027-yil 15-mart.",
+    "source_note": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi Qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3153668 24-modda: «…nomzod bir yil o‘tgach… Kengashga takroran murojaat qilishi mumkin.»"
+  },
+  {
+   "id": 3071,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) va qonun nomi yo‘q edi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Qonunchilikda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy organ ariza ro‘yxatga olingan kundan e’tiboran necha ish kunidan kechiktirmay ma’muriy ishni ko‘rib chiqib, ma’muriy hujjatni qabul qiladi? (Raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "30",
+     "accepted": [
+      "30",
+      "o‘ttiz",
+      "o'ttiz",
+      "30 ish kuni"
+     ]
+    },
+    "explanation": "36-moddaning birinchi qismi: ma’muriy organ «mumkin qadar qisqa muddatlarda, ammo ariza ma’muriy organda ro‘yxatga olingan kundan e’tiboran… o‘ttiz ish kunidan kechiktirmay ma’muriy ishni ko‘rib chiqadi va ma’muriy hujjatni qabul qiladi». Ma’muriy hujjat organ tashabbusi bilan qabul qilinsa, muddat adresat xabardor qilingan kundan hisoblanadi.",
+    "source_note": "“Ma’muriy tartib-taomillar to‘g‘risida”gi Qonun, 36-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3492199 36-modda: «…o‘ttiz ish kunidan kechiktirmay ma’muriy ishni ko‘rib chiqadi va ma’muriy hujjatni qabul qiladi.»"
+  },
+  {
+   "id": 3072,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, sof yodlash edi; 45-moddaning ikki normasini (muddat + uzaytirish) birlashtiruvchi hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Ma’muriy organ Zarina Tursunovaning arizasiga ilova qilinishi lozim bo‘lgan hujjat yo‘qligini aniqlab, uni taqdim etish uchun Qonunda ruxsat etilgan eng qisqa muddatni belgiladi. Zarinaning iltimosnomasiga binoan bu muddat Qonunda ruxsat etilgan eng kam muddatga uzaytirildi. Qonunchilikda boshqacha qoida yo‘q. Zarinaga hujjatni taqdim etish uchun jami necha ish kuni berilgan? (Raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "o‘n",
+      "o'n",
+      "10 ish kuni"
+     ]
+    },
+    "explanation": "45-modda: muddat «besh ish kunidan kam bo‘lmasligi lozim. Ma’muriy organ arizachining iltimosnomasiga binoan ushbu muddatni besh ish kunidan kam bo‘lmagan muddatga uzaytirishi kerak». 5 + 5 = 10 ish kuni. Shu vaqtda ma’muriy ish yuritish muddatining o‘tishi to‘xtatib turiladi.",
+    "source_note": "“Ma’muriy tartib-taomillar to‘g‘risida”gi Qonun, 45-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3492199 45-modda: «…besh ish kunidan kam bo‘lmasligi lozim. Ma’muriy organ arizachining iltimosnomasiga binoan ushbu muddatni besh ish kunidan kam bo‘lmagan muddatga uzaytirishi kerak.»"
+  },
+  {
+   "id": 3107,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q edi; mazmun saqlandi, javob kaliti joyi o‘zgartirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36, 37 va 43-moddalari) Ma’muriy ish yuritish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4, 5",
+      "1, 3, 5",
+      "2, 4, 5"
+     ],
+     "statements": [
+      "1) ma’muriy organga kelib tushgan ariza o‘sha kunning o‘zida ro‘yxatdan o‘tkazilishi lozim",
+      "2) ariza taalluqliligi bo‘yicha vakolatli organga qayta yuborilgan bo‘lsa, muddat birinchi organda ro‘yxatga olingan kundan e’tiboran hisoblanadi",
+      "3) ma’muriy ish yuritishni to‘xtatib turish muddatlar o‘tishining to‘xtashiga olib keladi",
+      "4) muddat dam olish (bayram) kunida tugasa, undan oldingi ish kuni muddatning tugash kuni hisoblanadi",
+      "5) ish yuritish to‘xtatib turilganligi haqidagi xabar manfaatdor shaxslarga bir ish kuni ichida yuboriladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "43-modda: «Ma’muriy organga kelib tushgan ariza o‘sha kunning o‘zida ro‘yxatdan o‘tkazilishi lozim» (1); 37-modda: to‘xtatib turish «ma’muriy ish yuritish muddatlari o‘tishining to‘xtashiga olib keladi» (3), bu haqdagi xabar «manfaatdor shaxslarga bir ish kuni ichida yuboriladi» (5). 2-fikr xato: 36-moddaga ko‘ra qayta yuborilgan arizada muddat ish vakolatli organga kelib tushib ro‘yxatga olingan kundan boshlanadi. 4-fikr xato: dam olish (bayram) kunida tugagan muddatning tugash kuni shu kundan KEYINGI ish kuni hisoblanadi.",
+    "source_note": "“Ma’muriy tartib-taomillar to‘g‘risida”gi Qonun, 36, 37, 43-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3492199 36-modda: «Agar ma’muriy ish yuritish muddati dam olish (bayram) kunida tugasa, shu kundan keyingi ish kuni muddatning tugash kuni hisoblanadi.»"
+  },
+  {
+   "id": 3195,
+   "action": "rewrite",
+   "reason": "Manba qavsi (modda) yo‘q, oson edi; raqamlangan fikrlar turiga o‘tkazilib, prinsip nomi bitta so‘z bilan buzilgan chalg‘ituvchi qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilari ma’muriy tartib-taomillarning asosiy prinsiplari sifatida Qonunda SANAB O‘TILGAN?",
+    "payload": {
+     "options": [
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) ma’muriy organ manfaatlarining ustunligi",
+      "2) mutanosiblik",
+      "3) sud nazoratining ustuvorligi",
+      "4) tinglanish imkoniyatining mavjudligi",
+      "5) ishonchning himoya qilinishi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda 13 ta prinsipni sanaydi: qonuniylik; mutanosiblik (2); ishonchlilik; tinglanish imkoniyatining mavjudligi (4); ochiqlik, shaffoflik va tushunarlilik; manfaatdor shaxslar huquqlarining ustunligi; byurokratik rasmiyatchilikka yo‘l qo‘yilmasligi; mazmunan qamrab olish; «bir darcha»; teng huquqlilik; ishonchning himoya qilinishi (5); ma’muriy ixtiyoriylikning qonuniyligi; tekshirish. 1-fikr xato — qonunda ma’muriy organ manfaatlarining emas, manfaatdor shaxslar huquqlarining ustunligi belgilangan. «Sud nazoratining ustuvorligi» (3) ro‘yxatda yo‘q.",
+    "source_note": "“Ma’muriy tartib-taomillar to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3492199 5-modda: «…mutanosiblik; ishonchlilik; tinglanish imkoniyatining mavjudligi; … manfaatdor shaxslar huquqlarining ustunligi; … ishonchning himoya qilinishi…»"
+  }
+ ]
+}

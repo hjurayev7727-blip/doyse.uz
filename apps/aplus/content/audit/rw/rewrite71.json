@@ -1,0 +1,448 @@
+{
+ "batch": 71,
+ "items": [
+  {
+   "id": 858,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan, manba qavsi yo‘q edi. Fuqarolik qonunining 3-moddasidagi ta’rifga bog‘landi; open/text turi saqlandi, javob so‘zi stemda yo‘q.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunda «O‘zbekiston Respublikasi hududida doimiy yashab turgan, O‘zbekiston Respublikasining fuqarosi bo‘lmagan va o‘zining chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs» deb ta’riflangan toifa huquq nazariyasida qanday xalqaro atama bilan ataladi? (Bir so‘z bilan yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Apatrid",
+     "accepted": [
+      "apatrid",
+      "apatridlar",
+      "apatrid shaxs"
+     ]
+    },
+    "explanation": "3-modda: fuqaroligi bo‘lmagan shaxs — «O‘zbekiston Respublikasi hududida doimiy yashab turgan, O‘zbekiston Respublikasining fuqarosi bo‘lmagan va o‘zining chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs». Nazariyada bunday shaxs apatrid deb ataladi. Chet davlat fuqarosi esa, aksincha, boshqa davlat fuqaroligiga mansubligiga doir dalilga ega shaxs (o‘sha modda). Ikki davlat fuqaroligiga ega shaxs bipatrid deyiladi — bu boshqa toifa.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 3-modda; “Davlat va huquq asoslari” 9-sinf darsligi, 10-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 3-modda: «фуқаролиги бўлмаган шахс — Ўзбекистон Республикаси ҳудудида доимий яшаб турган, Ўзбекистон Республикасининг фуқароси бўлмаган ва ўзининг чет давлат фуқаролигига мансублигига доир далилга эга бўлмаган шахс»"
+  },
+  {
+   "id": 876,
+   "action": "rewrite",
+   "reason": "Nazariy savol, manba qavsi yo‘q edi. Qonun normasiga bog‘lab bo‘lmaydigan atama tarixi — manba sifatida darslik ko‘rsatildi, stem aniqlashtirildi (ma’no va qo‘llangan joy).",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 1-dars) «Konstitutsiya» atamasi «tuzilish, tuzuk, tartib o‘rnatish» ma’nosini anglatuvchi so‘zdan olingan va ilk bor Qadimgi Rim qonunchiligida qo‘llangan. Bu so‘z qaysi tilga mansub? (Bir so‘z bilan yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Lotin tili (constitutio)",
+     "accepted": [
+      "lotin",
+      "lotincha",
+      "lotin tili",
+      "lotin tilidan",
+      "lotin tiliga"
+     ]
+    },
+    "explanation": "Darslik: «Konstitutsiya» atamasi lotincha «constitutio» — «tuzilish, tuzuk, tartib o‘rnatish» so‘zidan olingan, Qadimgi Rimda imperator farmonlari shunday atalgan. Yunon tili emas: yunoncha atamalar (masalan, «demokratiya», «apatrid») boshqa tushunchalarga tegishli. Amaldagi O‘zbekiston Konstitutsiyasi mamlakat hududida oliy yuridik kuchga ega (Konstitutsiyaning 15-moddasi).",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 1-dars · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars: «Konstitutsiya» — lotincha constitutio (tuzilish, tuzuk); lex.uz/docs/6445145 15-modda (oliy yuridik kuch)"
+  },
+  {
+   "id": 1349,
+   "action": "rewrite",
+   "reason": "Oddiy yil so‘rovi edi, manba qavsi yo‘q. Darslikdagi ikki faktni (1787 va 1992) bog‘lab hisob-kitobli savolga aylantirildi; open/number turi saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 1–2-dars) Dunyodagi dastlabki yozma konstitutsiya hisoblangan AQSH Konstitutsiyasi qabul qilingan yildan mustaqil O‘zbekistonning birinchi Konstitutsiyasi qabul qilingan yilgacha necha yil o‘tgan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "205",
+     "accepted": [
+      "205",
+      "205 yil"
+     ]
+    },
+    "explanation": "Darslik: AQSH Konstitutsiyasi 1787-yilda qabul qilingan — dunyodagi dastlabki yozma konstitutsiya. Mustaqil O‘zbekistonning birinchi Konstitutsiyasi 1992-yil 8-dekabrda qabul qilingan. Hisob: 1992 − 1787 = 205. «236» javobi 2023-yilgi yangi tahrirni olgan bo‘ladi — u birinchi Konstitutsiya emas; «204» esa yillarni noto‘g‘ri ayirish natijasi.",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 1–2-darslar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars (AQSH Konstitutsiyasi — 1787) va 2-dars (O‘zbekiston Konstitutsiyasi — 1992-yil 8-dekabr)"
+  },
+  {
+   "id": 1361,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; darslik manbasi ko‘rsatildi, stem aniqlashtirildi, qabul qilinadigan javoblar kengaytirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 1-dars) 1787-yilda qabul qilingan va bugungi kungacha amal qilayotgan AQSH Konstitutsiyasiga jami nechta o‘zgartish (tuzatish) kiritilgan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "27",
+     "accepted": [
+      "27",
+      "27 ta",
+      "yigirma yetti"
+     ]
+    },
+    "explanation": "Darslik: 200 yildan ortiq amal qilayotgan AQSH Konstitutsiyasiga atigi 27 ta o‘zgartish kiritilgan; dastlabki 10 tasi «Huquqlar to‘g‘risidagi Bill» (1791) deb ataladi. «10» javobi faqat Huquqlar Billini hisoblaydi. O‘zgartishlar sonining kamligi — o‘zgartirish tartibi murakkab bo‘lgan «qattiq» konstitutsiyaning belgisi (O‘zbekistonda ham shunday tartib — Konstitutsiyaning 154-moddasi).",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 1-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars: AQSH konstitutsiyasiga 27 ta o‘zgartish kiritilgan"
+  },
+  {
+   "id": 1470,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi. Davlatlararo tuzilmalarga kirish huquqini belgilovchi Konstitutsiyaning 18-moddasiga bog‘landi; fakt darslikdan.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 18-moddasi) Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi ittifoqlar tuzishi, hamdo‘stliklarga va boshqa davlatlararo tuzilmalarga kirishi hamda ulardan chiqishi mumkin. O‘zbekiston Shanxay hamkorlik tashkiloti (SHHT) ta’sis etilgan yili uning a’zosi bo‘lgan. Bu qaysi yil? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2001",
+     "accepted": [
+      "2001",
+      "2001-yil"
+     ]
+    },
+    "explanation": "18-modda: O‘zbekiston «…ittifoqlar tuzishi, hamdo‘stliklarga va boshqa davlatlararo tuzilmalarga kirishi hamda ulardan chiqishi mumkin». Darslikka ko‘ra SHHT 2001-yil 15-iyunda Shanxayda ta’sis etilgan va O‘zbekiston uning ta’sischi a’zolaridan biri bo‘lgan. 1992-yil — O‘zbekistonning BMTga a’zo bo‘lgan yili; 1996-yil — «Shanxay beshligi» tuzilgan yil, unda O‘zbekiston qatnashmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 18-modda; “Davlat va huquq asoslari” 9-sinf darsligi, 7-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 18-modda: «…иттифоқлар тузиши, ҳамдўстликларга ва бошқа давлатлараро тузилмаларга кириши ҳамда улардан чиқиши мумкин»; darslik 7-dars: SHHT — 2001-yil 15-iyun"
+  },
+  {
+   "id": 1624,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; darslik manbasi qo‘shildi, qaysi loyiha haqida so‘ralayotgani aniqlashtirildi (2023-yilgi muhokama bilan chalkashmasligi uchun).",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 2-dars) Mustaqil O‘zbekistonning birinchi Konstitutsiyasi loyihasi 1992-yilda umumxalq muhokamasiga qo‘yilganda fuqarolardan nechta taklif kelib tushgan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "6 000",
+     "accepted": [
+      "6000",
+      "6 000",
+      "olti ming"
+     ]
+    },
+    "explanation": "Darslik: 1992-yilgi Konstitutsiya loyihasi umumxalq muhokamasida 6 000 ga yaqin taklif kelib tushgan va ular asosida loyihaga o‘zgartishlar kiritilgan. 220 mingdan ortiq taklif esa 2023-yilgi yangi tahrir loyihasi muhokamasiga tegishli — uni chalkashtirmang. 128 — 1992-yilgi Konstitutsiyadagi moddalar soni.",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 2-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars: 1992-yilgi loyiha muhokamasida 6 000 taklif"
+  },
+  {
+   "id": 1649,
+   "action": "rewrite",
+   "reason": "Nazariy savol moddaga bog‘lanmagan edi. Yagona fuqarolik (22-modda) va ma’muriy-hududiy tuzilish (83-modda) normalariga bog‘landi; javob so‘zi stemda yo‘q.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 22-moddasi) Konstitutsiyaga ko‘ra respublikaning butun hududida yagona fuqarolik o‘rnatiladi, Qoraqalpog‘iston Respublikasining fuqarosi ayni vaqtda O‘zbekiston Respublikasining fuqarosi hisoblanadi; 83-moddaga ko‘ra O‘zbekiston viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar hamda Qoraqalpog‘iston Respublikasidan iborat. Davlat tuzilishi shakliga ko‘ra darslikda O‘zbekiston Konstitutsiyasi qanday konstitutsiya deb tavsiflanadi? (Bir so‘z bilan yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Unitar",
+     "accepted": [
+      "unitar",
+      "unitar konstitutsiya",
+      "unitar davlat"
+     ]
+    },
+    "explanation": "22-modda: «O‘zbekiston Respublikasining butun hududida yagona fuqarolik o‘rnatiladi… Qoraqalpog‘iston Respublikasining fuqarosi ayni vaqtda O‘zbekiston Respublikasining fuqarosi hisoblanadi». Yagona fuqarolik va yagona huquqiy makon (15-modda) unitar (yagona) davlatning belgilaridir. Federativ konstitutsiya (masalan, AQSH) federatsiya sub’ektlarining o‘z davlatchiligi va vakolatlarini taqsimlaydi; konfederatsiya esa mustaqil davlatlar ittifoqi. Qoraqalpog‘iston suveren respublika bo‘lsa-da, O‘zbekiston tarkibiga kiradi (85-modda).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 22, 83, 85-moddalar; “Davlat va huquq asoslari” 9-sinf darsligi, 1-dars · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 22-modda: «Ўзбекистон Республикасининг бутун ҳудудида ягона фуқаролик ўрнатилади»; 83-модда: «…вилоятлар, туманлар, шаҳарлар, шаҳарчалар, қишлоқлар, овуллар, шунингдек Қорақалпоғистон Республикасидан иборат»"
+  },
+  {
+   "id": 1754,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; darslik manbasi qo‘shildi, organ nomi to‘liq (Konstitutsiyaviy komissiya) berildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 2-dars) Mustaqil O‘zbekiston Konstitutsiyasi loyihasini tayyorlash uchun tuzilgan Konstitutsiyaviy komissiya necha kishidan iborat bo‘lgan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "64",
+     "accepted": [
+      "64",
+      "64 kishi",
+      "64 nafar",
+      "oltmish to‘rt"
+     ]
+    },
+    "explanation": "Darslik: Konstitutsiya loyihasini tayyorlash uchun 64 kishidan iborat Konstitutsiyaviy komissiya tuzilgan; uning ishchi guruhi loyihani ishlab chiqib, umumxalq muhokamasiga taqdim etgan. 128 — 1992-yilgi Konstitutsiyadagi moddalar soni, 6 000 — muhokamada kelgan takliflar soni; bu raqamlarni komissiya tarkibi bilan chalkashtirmang.",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 2-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars: 64 kishilik Konstitutsiyaviy komissiya"
+  },
+  {
+   "id": 2064,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan oddiy savol edi. Fuqarolik qonunining 19-moddasiga bog‘lanib, istisnolar (3 yil, 183 kun) bilan hisob-kitobli kazusga aylantirildi; open/number turi saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Fuqaroligi bo‘lmagan shaxs Daniyar O‘zbekistonda tug‘ilmagan va nikohda emas. U 2023-yil 1-martda yashash guvohnomasini oldi va shundan beri O‘zbekistonda doimiy yashamoqda (har yili xorijga jami 30 kundan ortiq chiqmagan). Daniyar fuqarolikka umumiy tartibda qabul qilish to‘g‘risidagi iltimosnoma bilan eng erta qaysi yilda murojaat qilsa, uzluksiz yashash muddati talabi bajarilgan bo‘ladi? (Yilni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2028",
+     "accepted": [
+      "2028",
+      "2028-yil",
+      "2028 yil"
+     ]
+    },
+    "explanation": "19-modda «b» bandi: fuqaroligi bo‘lmagan shaxs «yashash guvohnomasi olingan kundan e’tiboran… O‘zbekiston Respublikasi hududida uzluksiz besh yil davomida doimiy yashab kelayotgan bo‘lsa». 2023-yil 1-mart + 5 yil = 2028-yil 1-mart. Uch yillik muddat (2026-yil) faqat O‘zbekistonda tug‘ilgan yoki O‘zbekiston fuqarosi bilan nikohda bo‘lgan shaxsga taalluqli — Daniyarga emas. Xorijga yiliga jami 183 kundan ortiq chiqmagani uchun yashash uzluksiz hisoblanadi. 15 yil esa fuqaro deb tan olish muddati (6-modda), qabul qilish emas.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 19-modda: «б) фуқаролиги бўлмаган шахсга яшаш гувоҳномаси олинган кундан эътиборан … узлуксиз беш йил давомида доимий яшаб келаётган бўлса»; ikkinchi qism — 3 yil istisno; uchinchi qism — 183 kun"
+  },
+  {
+   "id": 2195,
+   "action": "rewrite",
+   "reason": "Nazariy savol moddaga bog‘lanmagan edi. O‘zgartirish tartibini belgilovchi 154-moddaga bog‘landi; javob so‘zi stemda yo‘q.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 154-moddasi) Konstitutsiyaga o‘zgartish va qo‘shimchalar faqat Qonunchilik palatasi deputatlari va Senat a’zolari umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchiligi tomonidan qabul qilingan konstitutsiyaviy qonun yoki referendum orqali kiritiladi. Oddiy qonunlarnikidan murakkab bo‘lgan bunday o‘zgartirish tartibi tufayli O‘zbekiston Konstitutsiyasi nazariyada qanday konstitutsiya hisoblanadi? (Bir so‘z bilan yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "«Qattiq»",
+     "accepted": [
+      "qattiq",
+      "qattiq konstitutsiya",
+      "rigid",
+      "qat'iy",
+      "qat’iy",
+      "qatʼiy",
+      "qatiy"
+     ]
+    },
+    "explanation": "154-modda: o‘zgartishlar «…umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchiligi tomonidan qabul qilingan konstitutsiyaviy qonun yoki… referendumi bilan kiritiladi». Oddiy qonun tartibida o‘zgartiriladigan konstitutsiya «yumshoq» (egiluvchan) deyiladi; O‘zbekistonda esa maxsus ko‘pchilik talab qilinadi, shuning uchun u «qattiq». 155-moddaga ko‘ra taklif rad etilsa, bir yildan keyingina qayta kiritilishi mumkin — bu ham qat’iylik belgisi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 154, 155-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 154-modda: «…умумий сонининг камида учдан икки қисмидан иборат кўпчилиги томонидан қабул қилинган конституциявий қонун ёки Ўзбекистон Республикасининг референдуми билан киритилади»"
+  },
+  {
+   "id": 2293,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan, manba ko‘rsatilmagan edi. ID-karta to‘g‘risidagi Nizomning 4-bandiga bog‘lanib, ikki yosh toifasini solishtiruvchi kazusga aylantirildi; open/number turi saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2020-yil 22-sentabrdagi PF-6065-son Farmoni bilan tasdiqlangan O‘zbekiston Respublikasi fuqarosining identifikatsiya ID-kartasi to‘g‘risidagi Nizomning 4-bandi) Nodira 2026-yil 4-oktabrda 16 yoshga to‘ldi va shu kuni ID-karta oldi. Uning 8 yoshli ukasi Javohirga ham shu kuni ota-onasining xohishiga ko‘ra ID-karta berildi. Nodira va Javohirning ID-kartalari amal qilish muddatlarining yig‘indisi necha yilni tashkil etadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15",
+     "accepted": [
+      "15",
+      "15 yil",
+      "o‘n besh"
+     ]
+    },
+    "explanation": "Nizomning 4-bandi: ID-karta «yangi tug‘ilgan bolaga bir yoshgacha — ikki yil muddatga…; bir yoshdan 16 yoshgacha — 5 yil muddatga…; 16 yoshdan — 10 yil muddatga» beriladi. Nodira (16 yosh) — 10 yil, Javohir (8 yosh) — 5 yil: 10 + 5 = 15. «20» javobi ikkala kartani 10 yillik deb hisoblaydi; «12» esa bir yoshgacha bo‘lgan bolaning 2 yillik muddatini qo‘llaydi.",
+    "source_note": "PF-6065-son Farmon bilan tasdiqlangan ID-karta to‘g‘risidagi Nizom, 4-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5015098 Nizom 4-band: «бир ёшдан 16 ёшгача — 5 йил муддатга…; 16 ёшдан — 10 йил муддатга»"
+  },
+  {
+   "id": 2463,
+   "action": "rewrite",
+   "reason": "Moddaga bog‘lanmagan nazariy ordering savoli edi (tartib bahsli: jinoyat normasida gipoteza alohida yozilmaydi). JK 141-moddasi matni asosida norma elementlari bo‘yicha raqamlangan fikrlar savoliga aylantirildi; lex.uz o‘zi bu qismlarni «dispozitsiya» va «sanksiya» deb belgilaydi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 141-moddasi) «Fuqarolarning teng huquqliligini buzish» moddasining tuzilishi bo‘yicha keltirilgan fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Birinchi qismdagi «…fuqarolarning huquqlarini bevosita yoki bilvosita buzish yoki cheklash yoxud fuqarolarga bevosita yoki bilvosita afzalliklar berish» qismi normaning dispozitsiyasidir.",
+      "2) Birinchi qismdagi «bazaviy hisoblash miqdorining ellik baravarigacha miqdorda jarima…» qismi normaning sanksiyasidir.",
+      "3) Birinchi qism sanksiyasida ozodlikdan mahrum qilish jazosi nazarda tutilgan.",
+      "4) Ikkinchi qismda xuddi shu harakatlar zo‘rlik ishlatib sodir etilgani uchun uch yilgacha ozodlikdan mahrum qilish ham belgilangan.",
+      "5) Birinchi qism sanksiyasida majburiy jamoat ishlari uch yuz oltmish soatgacha belgilangan."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "JK 141-moddasi birinchi qismi: «…fuqarolarning huquqlarini bevosita yoki bilvosita buzish yoki cheklash… — bazaviy hisoblash miqdorining ellik baravarigacha miqdorda jarima yoki uch yilgacha muayyan huquqdan mahrum qilish yoxud uch yuz soatgacha majburiy jamoat ishlari yoki ikki yilgacha axloq tuzatish ishlari bilan jazolanadi». Qilmish tavsifi — dispozitsiya (1-fikr to‘g‘ri), jazo — sanksiya (2-fikr to‘g‘ri). 3-fikr xato: birinchi qismda ozodlikdan mahrum qilish yo‘q, u faqat ikkinchi qismda (4-fikr to‘g‘ri: «uch yilgacha ozodlikdan mahrum qilish»). 5-fikr xato: birinchi qismda majburiy jamoat ishlari uch yuz soatgacha; uch yuz oltmish soat — ikkinchi qismning yuqori chegarasi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 141-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111453 141-modda: «…фуқароларнинг ҳуқуқларини бевосита ёки билвосита бузиш ёки чеклаш ёхуд фуқароларга бевосита ёки билвосита афзалликлар бериш — (141-модда биринчи қисмининг диспозицияси …) базавий ҳисоблаш миқдорининг эллик бараваригача миқдорда жарима ёки уч йилгача муайян ҳуқуқдан маҳрум қилиш ёхуд уч юз соатгача мажбурий жамоат ишлари ёки икки йилгача ахлоқ тузатиш ишлари билан жазоланади (…санкцияси…)»; ikkinchi qism: «…уч йилгача озодликдан маҳрум қилиш»"
+  },
+  {
+   "id": 2488,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi. Xalqaro munosabatlar sub’ekti maqomini belgilovchi Konstitutsiyaning 17-moddasiga bog‘landi; fakt darslikdan.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 17-moddasi) Konstitutsiyaga ko‘ra O‘zbekiston Respublikasi xalqaro munosabatlarning to‘la huquqli sub’ektidir. O‘zbekiston Birlashgan Millatlar Tashkilotiga qaysi yilda a’zo bo‘lib kirgan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "1992",
+     "accepted": [
+      "1992",
+      "1992-yil"
+     ]
+    },
+    "explanation": "17-modda: «O‘zbekiston Respublikasi xalqaro munosabatlarning to‘la huquqli sub’ektidir». Darslikka ko‘ra O‘zbekiston 1992-yil 2-martda BMT a’zoligiga qabul qilingan. 1991-yil — mustaqillik e’lon qilingan yil; 2001-yil — SHHT ta’sis etilgan yil.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 17-modda; “Davlat va huquq asoslari” 9-sinf darsligi, 7-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 17-modda: «Ўзбекистон Республикаси халқаро муносабатларнинг тўла ҳуқуқли субъектидир»; darslik 7-dars: BMT — 1992-yil 2-mart"
+  },
+  {
+   "id": 2578,
+   "action": "rewrite",
+   "reason": "Oddiy son so‘rovi edi, manba qavsi yo‘q. Amaldagi Konstitutsiyaning oxirgi moddasiga bog‘lanib, ikki tahrirni solishtiruvchi hisob-kitobli savolga aylantirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 155-moddasi) 2023-yil 30-aprelda referendumda qabul qilingan amaldagi Konstitutsiya 155-modda bilan yakunlanadi. 1992-yil 8-dekabrda qabul qilingan dastlabki tahririga nisbatan Konstitutsiyadagi moddalar soni nechtaga ko‘paygan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "27",
+     "accepted": [
+      "27",
+      "27 ta"
+     ]
+    },
+    "explanation": "Darslik: 1992-yil 8-dekabrda qabul qilingan Konstitutsiya 128 moddadan iborat edi. Amaldagi Konstitutsiya oxirgi — 155-modda bilan yakunlanadi (155-modda: Oliy Majlis taklif kiritilgandan keyin olti oy mobaynida konstitutsiyaviy qonun qabul qilishi mumkin). Hisob: 155 − 128 = 27. «128» javobi eski moddalar sonini, «155» esa yangi moddalar sonini beradi — ikkalasi ham ayirma emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 155-modda; “Davlat va huquq asoslari” 9-sinf darsligi, 2-dars · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145: amaldagi tahrir 155-modda bilan tugaydi («Ўзбекистон Республикаси Олий Мажлиси тегишли таклиф киритилгандан кейин олти ой мобайнида…»); darslik 2-dars: 1992-yilgi Konstitutsiya — 128 modda"
+  },
+  {
+   "id": 2584,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi. Davlat tili haqidagi Konstitutsiyaning 4-moddasiga bog‘landi va qaysi hujjat nazarda tutilgani aniqlashtirildi (1995-yilgi yangi tahrir bilan chalkashmasligi uchun).",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 4-moddasi) Konstitutsiyaga ko‘ra O‘zbekiston Respublikasining davlat tili o‘zbek tilidir. O‘zbek tiliga ilk bor davlat tili maqomini bergan «Davlat tili haqida»gi Qonun qaysi yilda qabul qilingan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "1989",
+     "accepted": [
+      "1989",
+      "1989-yil"
+     ]
+    },
+    "explanation": "4-modda: «O‘zbekiston Respublikasining davlat tili o‘zbek tilidir». O‘zbek tiliga davlat tili maqomi «Davlat tili haqida»gi Qonun bilan 1989-yil 21-oktabrda berilgan (shu sana — O‘zbek tili bayrami kuni). 1995-yil 21-dekabrda Qonun yangi tahrirda qabul qilingan — bu birinchi maqom berilgan yil emas. 1992-yil — birinchi Konstitutsiya qabul qilingan yil.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 4-modda; “Davlat va huquq asoslari” 9-sinf darsligi, 4-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 4-modda: «Ўзбекистон Республикасининг давлат тили ўзбек тилидир» (LexUZ sharhi: «Davlat tili haqida»gi Qonun); darslik 4-dars: 1989-yil"
+  },
+  {
+   "id": 2613,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, stem noaniq edi («… mingdan ortiq»). Qaysi loyiha va referendum sanasi aniq ko‘rsatildi, javob formati tushuntirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 2-dars) 2023-yil 30-apreldagi referendumga chiqarilgan yangi tahrirdagi Konstitutsiya loyihasi umumxalq muhokamasida fuqarolardan necha mingdan ortiq taklif kelib tushgan? (Mingni raqam bilan yozing, masalan: 150.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "220 mingdan ortiq",
+     "accepted": [
+      "220",
+      "220000",
+      "220 000",
+      "220 ming"
+     ]
+    },
+    "explanation": "Darslik: yangi tahrirdagi Konstitutsiya loyihasi muhokamasida 220 mingdan ortiq taklif kelib tushgan va ular loyihaga kiritilgan o‘zgartishlarda hisobga olingan. 6 000 taklif — 1992-yilgi birinchi Konstitutsiya loyihasi muhokamasiga tegishli. Referendum 2023-yil 30-aprelda o‘tkazilgan, yangi tahrir 2023-yil 1-maydan kuchga kirgan.",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 2-dars · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars: loyiha bo‘yicha 220 mingdan ortiq taklif; lex.uz/docs/6445145 — kuchga kirish sanasi 01.05.2023"
+  },
+  {
+   "id": 2970,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; darslik manbasi qo‘shildi, qabul qilgan organ ko‘rsatildi, izohda chalg‘ituvchi sanalar farqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 2-dars) O‘zbekiston Respublikasi Oliy Kengashi tomonidan qabul qilinib, mustaqil davlat Konstitutsiyasini yaratishga asos bo‘lgan Mustaqillik deklaratsiyasi qaysi yilda qabul qilingan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "1990",
+     "accepted": [
+      "1990",
+      "1990-yil"
+     ]
+    },
+    "explanation": "Darslik: Mustaqillik deklaratsiyasi 1990-yil 20-iyunda Oliy Kengash sessiyasida qabul qilingan va yangi Konstitutsiyani yaratishga asos bo‘lgan. 1991-yil 31-avgust — davlat mustaqilligi e’lon qilingan sana; 1992-yil 8-dekabr — Konstitutsiya qabul qilingan sana.",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 2-dars · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars: Mustaqillik deklaratsiyasi — 1990-yil 20-iyun"
+  },
+  {
+   "id": 3023,
+   "action": "rewrite",
+   "reason": "Nazariy savol, manba qavsi yo‘q edi. Darslik manbasi ko‘rsatildi, stem aniqlashtirildi; izohda qo‘shni tushunchalar (idealizm, huquqiy madaniyat) farqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 3-dars) Qonunlarga va umuman huquqqa salbiy, ularni inkor etuvchi, hurmatsiz munosabat shaklida namoyon bo‘ladigan ong illati qanday ataladi? (Ikki so‘z bilan yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Huquqiy nigilizm",
+     "accepted": [
+      "huquqiy nigilizm",
+      "nigilizm",
+      "yuridik nigilizm",
+      "huquqiy nihilizm",
+      "nihilizm"
+     ]
+    },
+    "explanation": "Darslik: huquqiy nigilizm — huquqqa, qonunlarga salbiy, ularni inkor qiluvchi, hurmatsiz munosabat. Unga qarama-qarshi illat — huquqiy idealizm (huquqning imkoniyatlarini haddan tashqari oshirib baholash). Huquqiy madaniyat esa huquqni bilish va hurmat qilishni anglatadi. Konstitutsiya va qonunlarning ustunligi so‘zsiz tan olinadi (Konstitutsiyaning 15-moddasi) — nigilizm aynan shu tamoyilni inkor etadi.",
+    "source_note": "“Davlat va huquq asoslari” 9-sinf darsligi, 3-dars; O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "9-sinf «Davlat va huquq asoslari» darsligi, 3-dars (huquqiy nigilizm ta’rifi); lex.uz/docs/6445145 15-modda: «…Конституцияси ва қонунларининг устунлиги сўзсиз тан олинади»"
+  }
+ ]
+}

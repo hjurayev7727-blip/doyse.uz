@@ -1,0 +1,903 @@
+{
+ "items": [
+  {
+   "id": 1267,
+   "from_batch": "00",
+   "why_rejected": "tekshiruvchi: Kalit so‘z sizishi: faqat to‘g‘ri variantda ‘O‘zbekiston Respublikasi’ iborasi bor va stemdagi qonun nomi bilan mos tushadi (reject00 ham shuni qayd etgan); variantlarni bir xil shaklga keltirib qayta yozish kerak.",
+   "lockType": true,
+   "original": null,
+   "draft": {
+    "type": "single",
+    "stem": "(“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Tumandagi to‘rt mahalla fuqarolar yig‘ini raislari bilan quyidagi holatlar yuz berdi. Qaysi holatda raisning vakolatlari muddatidan ilgari tugatiladi?",
+    "payload": {
+     "options": [
+      "“Bahor” mahallasi raisi Anvar Rasulov kasalligi sababli ikki oy davomida vazifalarini bajara olmadi",
+      "“Tinchlik” mahallasi raisi Sanjar Qodirovga nisbatan jinoyat ishi qo‘zg‘atildi, hukm hali chiqmagan",
+      "“Guliston” mahallasi raisi Feruza Aliyevani tuman hokimi o‘z qarori bilan lavozimidan ozod qildi",
+      "“Navro‘z” mahallasi raisi Dilshod Karimov O‘zbekiston Respublikasi fuqaroligini yo‘qotdi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: raisning vakolatlari muddatidan ilgari tugatiladi, xususan «u O‘zbekiston Respublikasi fuqaroligini yo‘qotganda» — shuning uchun Dilshod Karimov holati to‘g‘ri. Kasallik asos bo‘lishi uchun rais «uch oy davomida» vazifalarini bajara olmasligi kerak, ikki oy yetarli emas. Jinoyat ishi qo‘zg‘atilishi asos emas — «sudning ayblov hukmi qonuniy kuchga kirganda» tugatiladi. Hokimning qarori moddada asos sifatida yo‘q; intizomiy asos bo‘yicha qarorni fuqarolar yig‘ini (fuqarolar vakillarining yig‘ilishi) qabul qiladi. Rais besh yil muddatga saylanadi (23-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (2013-yil yangi tahriri), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3131,
+   "from_batch": "01",
+   "why_rejected": "tekshiruvchi: Javob stemdan topiladi: «diniy tashkilotlarning davlatdan ajratilganini (75-modda) ham ifodalaydi» iborasi 'dunyoviy' so'zini bevosita ko'rsatib qo'yadi; ishora olib tashlansin.",
+   "lockType": true,
+   "original": {
+    "id": 3131,
+    "type": "open",
+    "stem": "9-sinf darsligiga ko‘ra diniy tashkilot va birlashmalar davlatdan, davlat hokimiyati esa dindan ajratilgan, boshqaruvi diniy qoidalar bilan emas, Konstitutsiya va qonunlar bilan tartibga solinadigan davlat qanday ataladi?",
+    "context": null,
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Dunyoviy davlat",
+     "accepted": [
+      "dunyoviy davlat",
+      "dunyoviy"
+     ]
+    },
+    "explanation": "Konstitutsiyaning 1-moddasiga ko‘ra O‘zbekiston — suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat. Darslikda dunyoviy davlat diniy tashkilotlar davlatdan, davlat hokimiyati dindan ajratilgan davlat sifatida ta’riflangan.",
+    "source_note": "Konstitutsiya, 1-modda · 01.09.2026 holatiga ko‘ra; 9-sinf darsligi, 2-dars",
+    "difficulty": 2,
+    "document_id": 1,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 1-moddasi) Konstitutsiyaga ko‘ra O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va yana qanday davlat? Bu sifat diniy tashkilotlarning davlatdan ajratilganini (75-modda) ham ifodalaydi. (Bir so‘z bilan yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "dunyoviy",
+     "accepted": [
+      "dunyoviy",
+      "dunyoviy davlat"
+     ]
+    },
+    "explanation": "1-modda: «O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.» 75-moddaga ko‘ra «Diniy tashkilotlar davlatdan ajratilgan hamda qonun oldida tengdirlar. Davlat diniy tashkilotlarning faoliyatiga aralashmaydi.» Dunyoviy davlatda boshqaruv diniy qoidalar bilan emas, Konstitutsiya va qonunlar bilan amalga oshiriladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 1, 75-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 3530,
+   "from_batch": "01",
+   "why_rejected": "kalit so'z sizishi: shartnoma",
+   "lockType": true,
+   "original": {
+    "id": 3530,
+    "type": "single",
+    "stem": "Muayyan masala bo‘yicha O‘zbekiston qonunida bir qoida, O‘zbekiston Respublikasining xalqaro shartnomasida esa boshqacha qoida belgilangan. Konstitutsiyaga ko‘ra qaysi qoida qo‘llaniladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "xalqaro shartnoma qoidalari",
+      "O‘zbekiston qonuni qoidalari",
+      "taraflar tanlagan qoida",
+      "keyinroq qabul qilingan hujjat qoidasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 15-moddasiga ko‘ra xalqaro shartnomalar huquqiy tizimning tarkibiy qismi bo‘lib, agar xalqaro shartnomada qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi. «Keyinroq qabul qilingan» qoidasi teng kuchli milliy hujjatlar uchun ishlaydi, taraflar tanlovi esa bu ziddiyatni hal qilmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 1,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15-moddasi) Muayyan masala bo‘yicha O‘zbekiston qonunida bir qoida, O‘zbekiston Respublikasining xalqaro shartnomasida esa boshqacha qoida belgilangan. Qaysi qoida qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "xalqaro shartnoma qoidalari",
+      "O‘zbekiston qonuni qoidalari",
+      "xalqaro odat huquqi qoidasi",
+      "keyinroq qabul qilingan hujjat qoidasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi.» Shu sababli qonun qoidasi ustun emas. «Keyinroq qabul qilingan» hujjat qoidasi bu ziddiyatni hal qilish mezoni sifatida Konstitutsiyada nazarda tutilmagan; odat huquqi esa xalqaro shartnoma o‘rnini bosmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 3344,
+   "from_batch": "02",
+   "why_rejected": "tekshiruvchi: Stem noaniq: 'Bekzod Aliyevga tegishli yer uchastkasi' — Bekzod Aliyev bitta shaxs (yer egasi) yoki Bekzod (topuvchi) va Aliyev (egasi) alohida ekani aniq emas; mukofot taqsimoti shunga bog'liq.",
+   "lockType": true,
+   "original": {
+    "id": 3344,
+    "type": "open",
+    "stem": "Moddiy madaniy meros obyekti bo‘lgan xazina davlat mulkiga topshirilganda, yer egasi va uni topgan shaxs birgalikda xazina qiymatining necha foizi miqdorida mukofot oladi?",
+    "context": null,
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "50 foiz",
+     "accepted": [
+      "50",
+      "50%",
+      "ellik"
+     ]
+    },
+    "explanation": "FK 196-moddasiga ko‘ra madaniy meros obyekti bo‘lgan xazina davlatga topshiriladi, mulk egasi va topuvchi birgalikda uning qiymatining ellik foizi miqdorida mukofot oladi (kelishuv bo‘lmasa teng bo‘linadi).",
+    "source_note": "Fuqarolik kodeksi, 196-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 10,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 196-moddasi) Qurilishchi Bekzod Aliyevga tegishli yer uchastkasida uning roziligi bilan qazish ishlarini olib borib, moddiy madaniy meros obyektlariga taalluqli buyumlardan iborat xazina topdi. Xazina qiymati 400 mln so‘m deb baholandi va davlat mulkiga topshirildi. Bekzod va Aliyev o‘rtasida mukofotni taqsimlash haqida kelishuv yo‘q. Bekzodga necha mln so‘m mukofot tegadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "100 mln so‘m",
+     "accepted": [
+      "100",
+      "100 mln",
+      "100 mln so‘m",
+      "100 mln so'm",
+      "yuz",
+      "yuz million"
+     ]
+    },
+    "explanation": "196-moddaning uchinchi qismi: moddiy madaniy meros obyektlariga taalluqli xazina davlat mulkiga topshiriladi; bunda mulk egasi va xazinani topgan shaxs «birgalikda xazina qiymatining ellik foizi miqdorida mukofot olish huquqiga ega. Mukofot, agar ular o‘rtasidagi kelishuvda boshqacha belgilanmagan bo‘lsa, ... teng ulushlarda taqsimlanadi». 400 × 50% = 200 mln; 200 : 2 = 100 mln so‘m. Qazish egasining roziligi bilan olib borilgani uchun topuvchi mukofotdan mahrum bo‘lmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 196-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3432,
+   "from_batch": "02",
+   "why_rejected": "tekshiruvchi: Kalit xato: FK 1141-moddaga ko'ra qaramog'idagi mehnatga qobiliyatsiz shaxs chaqirilayotgan navbat vorislari bilan teng ulushda meros oladi; 'to'rtdan bir' cheklovi moddada yo'q. To'g'ri javob 1,2 mlrd/3 = 400 mln (variant 'A'), kalit 300 mln noto'g'ri.",
+   "lockType": true,
+   "original": {
+    "id": 3432,
+    "type": "single",
+    "stem": "Hamid vasiyatnomasiz vafot etdi; meros 1,2 mlrd so‘m. Birinchi navbat vorislari — xotini va bitta o‘g‘li. Bundan tashqari vafotiga qadar 3 yil uning qaramog‘ida bo‘lgan va u bilan birga yashagan mehnatga qobiliyatsiz jiyani bor. Jiyanga qancha tegadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "400 mln so‘m",
+      "0 — jiyan birinchi navbatga kirmaydi",
+      "300 mln so‘m",
+      "240 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "FK 1141-moddasiga ko‘ra meros qoldiruvchining kamida bir yil qaramog‘ida bo‘lib, u bilan birga yashagan mehnatga qobiliyatsiz shaxslar chaqirilgan navbat vorislari bilan birga meros oladi, lekin boshqa vorislar bo‘lsa, ular jami merosning ko‘pi bilan to‘rtdan bir qismini oladi. Teng taqsimlanganda 400 mln bo‘lardi, ammo 1/4 chegarasi tufayli jiyanga 300 mln, xotin va o‘g‘ilga 450 mln so‘mdan tegadi.",
+    "source_note": "Fuqarolik kodeksi, 1141-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 10,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1141-moddasi) Hamid vasiyatnomasiz vafot etdi; meros 1,2 mlrd so‘m. Birinchi navbat vorislari — xotini va bitta o‘g‘li. Bundan tashqari vafotiga qadar 3 yil uning qaramog‘ida bo‘lgan va u bilan birga yashagan mehnatga qobiliyatsiz jiyani bor. Jiyanga qancha tegadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "400 mln so‘m",
+      "0 so‘m",
+      "300 mln so‘m",
+      "240 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1141-modda: meros qoldiruvchining vafotiga qadar kamida bir yil uning qaramog‘ida bo‘lgan va u bilan birga yashagan mehnatga qobiliyatsiz shaxslar chaqirilayotgan navbat vorislari bilan birga meros oladi; «qonun bo‘yicha boshqa merosxo‘rlar bo‘lgan taqdirda ... ko‘pi bilan merosning to‘rtdan bir qismini» oladi. Teng taqsimlansa 400 mln bo‘lardi, ammo 1/4 chegarasi: 1,2 mlrd : 4 = 300 mln so‘m; xotin va o‘g‘ilga 450 mln so‘mdan. «0» — 1141-moddani hisobga olmaslik, 240 mln — noto‘g‘ri ulush (1/5).",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1141-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3112,
+   "from_batch": "03",
+   "why_rejected": "tekshiruvchi: JK 78-modda «v» bandi ikki xil o‘qiladi: jarima uchun sudlanganlik «ijro etilgan kundan keyin» tugaydimi yoki bir yil o‘tgachmi — matn noaniq. 5-variant (jarima to‘langach olti oy) bahsli; kalit [1,5] ishonchli emas. 5-variantni almashtiring.",
+   "lockType": true,
+   "original": {
+    "id": 3112,
+    "type": "multi",
+    "stem": "Quyidagi holatlardan qaysilari JK 34-moddasining birinchi qismiga ko‘ra retsidiv jinoyat hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+    "context": null,
+    "payload": {
+     "options": [
+      "qasddan jinoyati uchun sudlangan, sudlanganlik holati tugallanmagan shaxs qasddan yangi jinoyat sodir etdi",
+      "ehtiyotsizlik orqasida sodir etgan jinoyati uchun sudlangan shaxs qasddan yangi jinoyat sodir etdi",
+      "qasddan jinoyati uchun sudlangan shaxs ehtiyotsizlik orqasida yangi jinoyat sodir etdi",
+      "hech qachon sudlanmagan shaxs turli vaqtlarda ikki marta o‘g‘rilik sodir etdi",
+      "17 yoshida qasddan jinoyati uchun sudlangan shaxs 19 yoshida, sudlanganligi tugallanmay turib, qasddan yangi jinoyat sodir etdi",
+      "sudlanganligi sud tomonidan olib tashlangan shaxs qasddan yangi jinoyat sodir etdi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      4
+     ]
+    },
+    "explanation": "Retsidiv — ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etish (JK 34-m. 1-q.): ikkala jinoyat ham qasddan bo‘lishi shart, shuning uchun 2 va 3-holatlar retsidiv emas. Sudlanmagan shaxsning ikki o‘g‘riligi — takroran jinoyat (32-m.). Sudlanganlik olib tashlansa, uning barcha huquqiy oqibatlari bekor bo‘ladi (77-m.). 18 yoshgacha sudlanganlik faqat o‘ta xavfli retsidivist deb topishda hisobga olinmaydi, oddiy retsidivga to‘sqinlik qilmaydi.",
+    "source_note": "Jinoyat kodeksi, 32, 34, 77-moddalar · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 3,
+    "document_id": 13,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 34-moddasi) Quyidagi holatlardan qaysilari retsidiv jinoyat hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "qasddan jinoyati uchun sudlangan, sudlanganlik holati tugallanmagan shaxs qasddan yangi jinoyat sodir etdi",
+      "ehtiyotsizlik orqasida sodir etgan jinoyati uchun sudlangan shaxs qasddan yangi jinoyat sodir etdi",
+      "qasddan jinoyati uchun sudlangan shaxs ehtiyotsizlik orqasida yangi jinoyat sodir etdi",
+      "hech qachon sudlanmagan shaxs turli vaqtlarda ikki marta o‘g‘rilik sodir etdi",
+      "qasddan jinoyati uchun jarimaga hukm qilingan shaxs jarima to‘langach olti oy o‘tib qasddan jinoyat qildi",
+      "sudlanganligi sud tomonidan olib tashlangan shaxs qasddan yangi jinoyat sodir etdi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      4
+     ]
+    },
+    "explanation": "34-modda: «Shaxsning ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etishi retsidiv jinoyat deb topiladi» — ikkala jinoyat ham qasddan bo‘lishi shart, shuning uchun 2 va 3-holatlar retsidiv emas. Jarima jazosida sudlanganlik jarima ijro etilgan kundan keyin bir yil o‘tgach tugallanadi (78-m. «v»), olti oyda shaxs hali sudlangan — retsidiv bor. Sudlanmagan shaxsning ikki o‘g‘riligi — takroran jinoyat (32-modda). Sudlanganlik olib tashlansa, uning barcha huquqiy oqibatlari bekor bo‘ladi (77-modda).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 34, 77, 78-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3369,
+   "from_batch": "03",
+   "why_rejected": "kalit so'z sizishi: martda",
+   "lockType": true,
+   "original": {
+    "id": 3369,
+    "type": "single",
+    "stem": "Hukm 2015-yil 1-iyulda qonuniy kuchga kirdi: Jasur 4 yil ozodlikdan mahrum qilindi, lekin jazoni o‘tashga kirishmay, 2016-yil 1-martdan boshlab yashirinib yurdi va boshqa jinoyat sodir etmadi. U 2026-yil 15-avgustda ushlandi. JK 69-moddasiga ko‘ra hukm ijro etiladimi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ijro etiladi — 25 yillik umumiy chegara hali o‘tmagan",
+      "Ijro etilmaydi — 10 yillik muddat 2026-yil 1-martda o‘tgan",
+      "Ijro etiladi — jazodan bo‘yin tovlaganda muddatlar qo‘llanilmaydi",
+      "Ijro etilmaydi — 5 yillik muddat hukm kuchga kirganidan so‘ng 2020-yil 1-iyulda o‘tgan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4 yilga hukm uchun ijro muddati — 5 yil (JK 69-m. 1-q. «b»). Mahkum jazoni o‘tashdan bo‘yin tovlasa, muddat ikki baravar ko‘payadi va bo‘yin tovlagan kundan hisoblanadi (lekin 25 yildan oshmaydi): 01.03.2016 + 10 yil = 01.03.2026 — ushlanishdan oldin o‘tgan. 25 yil — eng yuqori chegara, u muddatni almashtirmaydi; bo‘yin tovlashda muddatlar bekor bo‘lmaydi, balki uzayadi; 5 yil ikki baravar oshiriladi.",
+    "source_note": "Jinoyat kodeksi, 69-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 13,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 69-moddasi) Jasurga nisbatan hukm 2015-yil 1-iyulda qonuniy kuchga kirdi: u 4 yil ozodlikdan mahrum qilindi, lekin jazoni o‘tashga kirishmay, 2016-yil 1-martdan boshlab yashirinib yurdi va boshqa jinoyat sodir etmadi. U 2026-yil 15-avgustda ushlandi. Hukm ijro etiladimi?",
+    "payload": {
+     "options": [
+      "ijro etiladi — 25 yillik umumiy chegara hali o‘tmagan",
+      "ijro etilmaydi — 10 yillik muddat 2026-yil 1-martda o‘tgan",
+      "ijro etiladi — bo‘yin tovlanganda muddatlar qo‘llanilmaydi",
+      "ijro etilmaydi — 5 yillik muddat 2020-yil 1-iyulda o‘tgan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "69-modda: besh yildan ortiq bo‘lmagan ozodlikdan mahrum qilish uchun ijro muddati — besh yil («b» band). «Agar mahkum … jazoni o‘tashdan bo‘yin tovlasa, jazoni ijro etish muddati ikki baravar ko‘payadi va jazoni o‘tashdan bo‘yin tovlagan kundan boshlab hisoblanadi, lekin yigirma besh yildan oshmasligi kerak»: 01.03.2016 + 10 yil = 01.03.2026 — ushlanishdan oldin o‘tgan. 25 yil — eng yuqori chegara, u muddatni almashtirmaydi; bo‘yin tovlashda muddat bekor bo‘lmaydi, balki ikki baravar uzayadi, shuning uchun besh yillik muddat ham qo‘llanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 69-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3488,
+   "from_batch": "04",
+   "why_rejected": "tekshiruvchi: Izohda xato: kattalar uchun o‘ta og‘ir jinoyatda 73-moddadagi ulush 2/3 (3/4 emas); izoh noto‘g‘ri faktni o‘z ichiga oladi, qayta yozilsin.",
+   "lockType": true,
+   "original": {
+    "id": 3488,
+    "type": "single",
+    "stem": "Jinoyatni 16 yoshida sodir etgan Bekzod og‘ir jinoyat uchun 6 yil ozodlikdan mahrum qilindi (ilgari sudlanmagan). JK 89-moddasiga ko‘ra uni jazodan muddatidan ilgari shartli ozod qilish kamida qancha muddat haqiqatda o‘talgach mumkin?",
+    "context": null,
+    "payload": {
+     "options": [
+      "1 yil 6 oy",
+      "2 yil",
+      "3 yil",
+      "4 yil"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "JK 89-moddasi (18 yoshga to‘lmasdan jinoyat sodir etganlar): og‘ir jinoyat uchun jazo muddatining kamida uchdan bir qismi — 6 : 3 = 2 yil. 1/4 (1 yil 6 oy) — ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir jinoyatlar uchun; 1/2 (3 yil) — o‘ta og‘ir jinoyatlar uchun; 2/3 (4 yil) — kattalar uchun og‘ir jinoyatdagi ulush (73-m.).",
+    "source_note": "Jinoyat kodeksi, 89-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 13,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 89-moddasi) Bekzod 17 yoshida o‘ta og‘ir jinoyat sodir etgani uchun 8 yil ozodlikdan mahrum qilindi. U ilgari sudlanmagan, tartib-qoida talablarini bajaradi, mehnat va o‘qishga halol munosabatda bo‘ladi. Unga nisbatan jazoni o‘tashdan muddatidan ilgari shartli ravishda ozod qilish kamida qancha muddat haqiqatda o‘talganidan keyin qo‘llanilishi mumkin?",
+    "payload": {
+     "options": [
+      "2 yil",
+      "2 yil 8 oy",
+      "4 yil",
+      "6 yil"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "89-moddaning uchinchi qismi: shartli ozod qilish «o‘ta og‘ir jinoyat uchun … tayinlangan jazo muddatining kamida yarmini haqiqatda o‘tab bo‘lganidan keyin qo‘llaniladi». Demak, 8 : 2 = 4 yil. 2 yil (1/4) — ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan jinoyatlar uchun; 2 yil 8 oy (1/3) — og‘ir jinoyat uchun. 6 yil (3/4) — 73-moddadagi kattalar uchun o‘ta og‘ir jinoyatdagi ulush, voyaga yetmasdan jinoyat sodir etganlarga 89-moddadagi maxsus qoida qo‘llaniladi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 89-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3042,
+   "from_batch": "04",
+   "why_rejected": "tekshiruvchi: Izohda xato: ehtiyotsizlikdan sodir etilgan, 5 yildan ortiq jazoli jinoyat JK 15-moddasiga ko‘ra og‘ir jinoyat (uncha og‘ir emas deyilgani noto‘g‘ri); izohni tuzating.",
+   "lockType": true,
+   "original": {
+    "id": 3042,
+    "type": "single",
+    "stem": "Quyidagi jinoyat ishlaridan qaysi biri birinchi instansiya sudida sudya va ikki xalq maslahatchisidan iborat hay’at tarkibida ko‘riladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "o‘g‘rilik — JK 169-moddasi 3-qismi (5–8 yil ozodlikdan mahrum qilish)",
+      "talonchilik — JK 166-moddasi 3-qismi (5–10 yil ozodlikdan mahrum qilish)",
+      "badanga og‘ir shikast — JK 104-moddasi 2-qismi (5–8 yil ozodlikdan mahrum qilish)",
+      "qasddan odam o‘ldirish — JK 97-moddasi 1-qismi (10–15 yil)"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "JPK 13-moddasiga ko‘ra JK 15-moddasining 2–4-qismlaridagi jinoyatlar (ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir, og‘ir) bo‘yicha ishlarni sudya yakka tartibda ko‘radi; hay’at (sudya va ikki xalq maslahatchisi) faqat o‘ta og‘ir jinoyatlar uchun. 97-moddaning 1-qismi 10 yildan ortiq jazo nazarda tutadi — o‘ta og‘ir. Qolgan uchtasi 5 yildan ortiq, 10 yildan ko‘p bo‘lmagan — og‘ir jinoyatlar, ular yakka tartibda ko‘riladi.",
+    "source_note": "Jinoyat-protsessual kodeksi, 13-modda; Jinoyat kodeksi, 15-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 14,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 13-moddasi) Quyidagi jinoyat ishlaridan qaysilari birinchi instansiya sudida (O‘zbekiston Respublikasi Oliy sudidan tashqari) sudya va ikki nafar xalq maslahatchisidan iborat hay’at tarkibida ko‘riladi?",
+    "payload": {
+     "statements": [
+      "1) qasddan sodir etilgan, qonunda o‘n yildan o‘n besh yilgacha ozodlikdan mahrum qilish nazarda tutilgan jinoyat",
+      "2) qasddan sodir etilgan, qonunda besh yildan o‘n yilgacha ozodlikdan mahrum qilish nazarda tutilgan jinoyat",
+      "3) qasddan sodir etilgan, qonunda umrbod ozodlikdan mahrum qilish ham nazarda tutilgan jinoyat",
+      "4) ehtiyotsizlik oqibatida sodir etilgan, qonunda sakkiz yilgacha ozodlikdan mahrum qilish nazarda tutilgan jinoyat"
+     ],
+     "options": [
+      "1, 3",
+      "1, 2, 3",
+      "3, 4",
+      "1, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "JPK 13-moddasi: «Jinoyat ishlari hay’atda ko‘riladi, Jinoyat kodeksi 15-moddasining ikkinchi — to‘rtinchi qismlarida nazarda tutilgan jinoyatlar to‘g‘risidagi ishlar esa, sudya tomonidan yakka tartibda ko‘riladi»; hay’at tarkibiga «sudya va ikki nafar xalq maslahatchisi kiradi». Demak hay’atda faqat o‘ta og‘ir jinoyatlar (JK 15-moddasining beshinchi qismi: o‘n yildan ortiq yoki umrbod) ko‘riladi — 1 va 3. 2-holat og‘ir jinoyat (5 yildan ortiq, 10 yilgacha), 4-holat ehtiyotsizlikdan, 5 yildan ortiq jazo bilan — uncha og‘ir bo‘lmagan jinoyat; ular yakka tartibda ko‘riladi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi, 13-modda · 01.10.2026 holatiga; O‘zbekiston Respublikasi Jinoyat kodeksi, 15-modda",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3474,
+   "from_batch": "04",
+   "why_rejected": "tekshiruvchi: 4-variant matni grammatik jihatdan buzuq va noaniq (‘Muddatni homiladorlik, ta’til berilsa — ta’til tugaguncha uzaytirishi’), shuningdek eng uzun/batafsil variant.",
+   "lockType": true,
+   "original": {
+    "id": 3474,
+    "type": "single",
+    "stem": "Muddatli mehnat shartnomasi 2026-yil 30-iyunda tugaydigan laborant Nargiza (shartnoma vaqtincha yo‘q xodim o‘rniga tuzilmagan) yozma ariza va homiladorligini tasdiqlovchi tibbiy ma’lumotnoma taqdim etdi. Mehnat kodeksiga ko‘ra ish beruvchi qanday yo‘l tutishi SHART?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Shartnomani muddat tugashi bilan bekor qilib, nafaqa to‘lashi",
+      "Shartnomani nomuayyan muddatli shartnomaga aylantirishi",
+      "Shartnomani ko‘pi bilan uch oyga uzaytirishi",
+      "Shartnomani homiladorlik (ta’til) tugaguncha uzaytirishi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "MK 408-moddasiga ko‘ra homiladorlik davrida muddatli shartnoma muddati tugasa, ish beruvchi ayolning yozma arizasi va tibbiy ma’lumotnoma asosida uni homiladorlik tugagunga qadar, homiladorlik va tug‘ish ta’tili berilganda esa ta’til oxirigacha uzaytirishi shart. Shartnomani nomuayyan muddatliga aylantirish yoki uch oy bilan cheklash talab qilinmaydi.",
+    "source_note": "Mehnat kodeksi, 408-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 16,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 408-moddasi) Laborant Nargiza bilan tuzilgan muddatli mehnat shartnomasi 2026-yil 30-iyunda tugaydi (shartnoma vaqtincha yo‘q xodim o‘rniga tuzilmagan). Nargiza yozma ariza va homilador ekanini tasdiqlovchi tibbiy ma’lumotnoma taqdim etdi. Ish beruvchi qanday yo‘l tutishi SHART?",
+    "payload": {
+     "options": [
+      "Shartnomani muddati tugashi bilan bekor qilib, nafaqa to‘lashi",
+      "Shartnomani nomuayyan muddatli shartnomaga aylantirishi",
+      "Shartnoma muddatini ko‘pi bilan uch oyga uzaytirishi",
+      "Muddatni homiladorlik, ta’til berilsa — ta’til tugaguncha uzaytirishi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Mehnat kodeksining 408-moddasi: muddatli shartnoma homiladorlik davrida tugasa, ish beruvchi ayolning yozma arizasi va tibbiy ma’lumotnoma asosida «mehnat shartnomasining amal qilish muddatini homiladorlik tugaguniga qadar, unga homiladorlik va tug‘ish ta’tili berilgan taqdirda esa bunday ta’tilning oxiriga qadar uzaytirishi shart». Shartnomani muddat tugashi bilan bekor qilish faqat u yo‘q xodim o‘rniga tuzilgan va boshqa ishga o‘tkazish imkoni bo‘lmagan holda mumkin; nomuayyan muddatliga aylantirish yoki uch oy bilan cheklash talab qilinmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Mehnat kodeksi, 408-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3254,
+   "from_batch": "06",
+   "why_rejected": "tekshiruvchi: 1-fikr noaniq: 61-modda 'qasddan jinoyat uchun ilgari sudlangan' deydi, lekin Jinoyat kodeksiga ko‘ra sudlanganligi olib tashlangan shaxs sudlanmagan hisoblanadi; shuning uchun 1-fikrni xato deb olish talqinga bog‘liq va kalit ('2, 4') bahsli.",
+   "lockType": true,
+   "original": {
+    "id": 3254,
+    "type": "single",
+    "stem": "Siyosiy partiya Prezidentlikka nomzod ko‘rsatish uchun quyidagi shaxslarni ko‘rib chiqmoqda (ularning barchasi yosh, davlat tilini bilish va muqim yashash talablariga javob beradi). Qaysilari nomzod sifatida ro‘yxatga olinishi MUMKIN?",
+    "context": null,
+    "payload": {
+     "options": [
+      "1, 2, 4",
+      "faqat 4",
+      "2, 4",
+      "2, 3"
+     ],
+     "statements": [
+      "1) 15 yil oldin qasddan sodir etgan jinoyati uchun sudlangan, sudlanganligi olib tashlangan fuqaro",
+      "2) ilgari ehtiyotsizlik oqibatida sodir etilgan jinoyat uchun sudlangan, sudlanganlik holati tugallangan fuqaro",
+      "3) diniy tashkilotning professional xizmatchisi",
+      "4) hech bir partiyaga a’zo bo‘lmagan (partiyasiz) fuqaro"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Saylov kodeksining 61-moddasiga ko‘ra qasddan sodir etilgan jinoyati uchun ilgari sudlangan fuqarolar (sudlanganlik olib tashlangan bo‘lsa ham) va diniy tashkilotlarning professional xizmatchilari ro‘yxatga olinmaydi. Ehtiyotsizlik jinoyati uchun sudlanganlik bu to‘siqqa kirmaydi, 64-moddaga ko‘ra partiya partiyasiz shaxsni ham nomzod qilib ko‘rsatishi mumkin.",
+    "source_note": "Saylov kodeksi, 61, 64-moddalar · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 25,
+    "pool": "variant",
+    "doc": "O‘zbekiston Respublikasining Saylov kodeksi",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 61, 64-moddalari) Siyosiy partiya Prezidentlikka nomzod ko‘rsatish uchun quyidagi shaxslarni ko‘rib chiqmoqda (barchasi yosh, davlat tilini bilish va muqim yashash talablariga javob beradi). Ulardan qaysilari nomzod etib ro‘yxatga olinishi MUMKIN?",
+    "payload": {
+     "statements": [
+      "1) 15 yil oldin qasddan sodir etgan jinoyati uchun sudlangan, sudlanganligi olib tashlangan fuqaro",
+      "2) ilgari ehtiyotsizlik oqibatida sodir etilgan jinoyat uchun sudlangan, sudlanganlik holati tugallangan fuqaro",
+      "3) diniy tashkilotning professional xizmatchisi",
+      "4) hech bir partiyaga a’zo bo‘lmagan (partiyasiz) fuqaro"
+     ],
+     "options": [
+      "1, 2, 4",
+      "faqat 4",
+      "2, 4",
+      "2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "61-modda: «qasddan sodir etilgan jinoyati uchun ilgari sudlangan fuqarolar» va «diniy tashkilotlar va birlashmalarning professional xizmatchilari» Prezidentlikka nomzod etib ro‘yxatga olinmaydi — sudlanganlik olib tashlangan bo‘lsa ham (1, 3 xato). Ehtiyotsizlik jinoyati bu ro‘yxatda yo‘q (2 mumkin). 64-modda: partiya «faqat o‘z partiyasi a’zolari orasidan yoki partiyasizni» nomzod etib ko‘rsatadi (4 mumkin).",
+    "source_note": "O‘zbekiston Respublikasi Saylov kodeksi, 61, 64-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3097,
+   "from_batch": "07",
+   "why_rejected": "tekshiruvchi: 12-modda 3-qismi (2021) sudga shikoyat FPK tartibida deydi, 4-qismi (1992 tahriri) esa Oliy sud/viloyat sudini ko‘rsatadi — qonun matnidagi ziddiyat, aniq bir javob e’tiroz bildirib bo‘lmaydi; amaldagi sudlovga mosligi shubhali.",
+   "lockType": true,
+   "original": {
+    "id": 3097,
+    "type": "single",
+    "stem": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonunga ko‘ra ustavni ro‘yxatdan o‘tkazish rad etilganda shikoyat qilinadigan sudni moslashtiring: I — respublika jamoat birlashmasi; II — mahalliy jamoat birlashmasi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "I – b; II – a",
+      "I – a; II – b",
+      "I – c; II – b",
+      "I – a; II – d"
+     ],
+     "statements": [
+      "a) O‘zbekiston Respublikasi Oliy sudi",
+      "b) tegishli viloyat, Toshkent shahar sudi",
+      "c) O‘zbekiston Respublikasi Adliya vazirligi",
+      "d) tegishli tuman (shahar) sudi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-moddaga ko‘ra xalqaro, respublika va viloyatlararo jamoat birlashmalari ustavini ro‘yxatdan o‘tkazish rad etilishi ustidan Oliy sudga, mahalliy jamoat birlashmalari bo‘yicha esa tegishli viloyat, Toshkent shahar sudiga shikoyat qilinadi. Adliya vazirligi ro‘yxatga oluvchi organ bo‘lib, shikoyatni ko‘ruvchi sud emas.",
+    "source_note": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 33,
+    "pool": "variant",
+    "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Jamoat birlashmasi ustavini ro‘yxatdan o‘tkazish rad etilganda shikoyat qilinadigan sudni moslashtiring: I — respublika jamoat birlashmasi; II — mahalliy jamoat birlashmasi.",
+    "payload": {
+     "statements": [
+      "a) O‘zbekiston Respublikasi Oliy sudi",
+      "b) tegishli viloyat, Toshkent shahar sudi",
+      "c) O‘zbekiston Respublikasi Adliya vazirligi",
+      "d) tegishli tuman (shahar) sudi"
+     ],
+     "options": [
+      "I – b; II – a",
+      "I – c; II – b",
+      "I – a; II – d",
+      "I – a; II – b"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-moddaning to‘rtinchi qismi: «Xalqaro, jumhuriyat va viloyatlararo jamoat birlashmalarining ustavini ro‘yxatdan o‘tkazishning rad etilishi ustidan — O‘zbekiston Respublikasi Oliy sudiga, mahalliy jamoat birlashmalari… ustidan esa — tegishli viloyat, Toshkent shahar sudiga shikoyat qilish mumkin» (I–a, II–b). Adliya vazirligi sud emas, 11-moddaga ko‘ra ro‘yxatga oluvchi organ. Tuman (shahar) sudi bu toifadagi shikoyatlarni ko‘rmaydi.",
+    "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   }
+  },
+  {
+   "id": 3304,
+   "from_batch": "08",
+   "why_rejected": "tekshiruvchi: Ikki variant ham to‘g‘ri bo‘la oladi: raislik qiluvchi hammadan keyin ovoz bergani uchun «eng yosh sudyadan keyin» ham mazmunan to‘g‘ri; savol ikki ma’noli.",
+   "lockType": true,
+   "original": {
+    "id": 3304,
+    "type": "single",
+    "stem": "Ma’muriy sudda ish hay’at tarkibida ko‘rilmoqda. MSIYuK 19-moddasiga ko‘ra ovoz berishda raislik qiluvchi sudya qachon ovoz beradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "hammadan keyin",
+      "hammadan oldin",
+      "faqat ovozlar teng bo‘lganda",
+      "u betaraf qolishga haqli"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "MSIYuK 19-moddasi: masalalar ko‘pchilik ovoz bilan hal qilinadi, hech bir sudya betaraf qolishga haqli emas, raislik qiluvchi hammadan keyin ovoz beradi. Rozi bo‘lmagan sudya hujjatni imzolaydi va alohida fikrini yozma bayon qilishi mumkin — u muhrlangan konvertda ishga qo‘shiladi.",
+    "source_note": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 19-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 1,
+    "document_id": 43,
+    "pool": "variant",
+    "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 19-moddasi) Ma’muriy sudda ish hay’at tarkibida ko‘rilmoqda. Masalani hal qilishda ovoz berish chog‘ida raislik qiluvchi sudya qachon ovoz beradi?",
+    "payload": {
+     "options": [
+      "hammadan keyin",
+      "hammadan oldin",
+      "faqat ovozlar teng bo‘lganda",
+      "eng yosh sudyadan keyin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: masalalar sudyalar tomonidan ko‘pchilik ovoz bilan hal qilinadi, «sudyalarning birortasi ovoz berishda betaraf qolishga haqli emas. Sud majlisida raislik qiluvchi sudya hammadan keyin ovoz beradi.» Raislik qiluvchi ham boshqa sudyalar kabi har bir masala bo‘yicha ovoz beradi, faqat ovozlar teng bo‘lgandagina emas. Ovoz berish tartibi sudyalarning yoshiga bog‘lanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   }
+  },
+  {
+   "id": 3540,
+   "from_batch": "09",
+   "why_rejected": "tekshiruvchi: Kuchga kirish sanasi talqinga bog‘liq: «bir oy o‘tgach» 3-martdan keyin (4-mart) deb o‘qilsa, muddat 4-aprelda tugaydi; kalitdagi 3-aprel va distraktor 3-mart bir kunlik hisob farqiga tayanadi — aniq, e’tiroz bildirib bo‘lmaydigan savol emas.",
+   "lockType": true,
+   "original": {
+    "id": 3540,
+    "type": "single",
+    "stem": "Ma’muriy sud tuman hokimligi bo‘limining qarorini haqiqiy emas deb topib, organ zimmasiga buzilishni bartaraf etish majburiyatini yukladi; sud boshqa muddat belgilamadi. MSIYuK 189-moddasiga ko‘ra organ hal qiluv qarorining ijrosi haqida sudga va arizachiga qachongacha xabar qilishi kerak?",
+    "context": null,
+    "payload": {
+     "options": [
+      "hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran bir oy ichida",
+      "hal qiluv qarori qabul qilingan kundan e’tiboran o‘n kun ichida",
+      "hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran uch oy ichida",
+      "hal qiluv qarori qabul qilingan kundan e’tiboran o‘n besh kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "MSIYuK 189-moddasi: agar sud boshqa muddat belgilamagan bo‘lsa, organ (mansabdor shaxs) buzilishlarni bartaraf etish va ijro haqida sudga hamda arizachiga hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran bir oy ichida xabar qiladi. Hal qiluv qarori apellyatsiya shikoyati berilmasa, qabul qilinganidan bir oy o‘tgach kuchga kiradi.",
+    "source_note": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 189-modda · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 43,
+    "pool": "variant",
+    "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 189-moddasi) Ma’muriy sud 2026-yil 3-fevralda tuman hokimligining qarorini haqiqiy emas deb topib, hokimlik zimmasiga yo‘l qo‘yilgan buzilishni bartaraf etish majburiyatini yukladi. Sud boshqa muddat belgilamadi, hal qiluv qarori ustidan apellyatsiya shikoyati berilmadi (protest keltirilmadi). Hokimlik ijro haqida sudga va arizachiga ko‘pi bilan qaysi sanagacha xabar qilishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 3-martgacha",
+      "2026-yil 13-fevralgacha",
+      "2026-yil 3-aprelgacha",
+      "2026-yil 3-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "189-modda: organ buzilishlarni bartaraf etish va ijro haqida, «agar sud tomonidan boshqacha muddat belgilanmagan bo‘lsa, sudning hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran bir oy ichida xabar qilish»i shart; hal qiluv qarori shikoyat qilinmasa, «qabul qilingan paytdan e’tiboran bir oy o‘tgach, qonuniy kuchga kiradi». Demak, qaror 3-martda kuchga kiradi, xabar muddati 3-aprelda tugaydi. 3-mart — qonuniy kuchga kirish sanasining o‘zi; 13-fevral — o‘n kunlik muddat qonunda yo‘q; 3-may — muddat ikki baravar oshirilgan.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, 189-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3157,
+   "from_batch": "09",
+   "why_rejected": "tekshiruvchi: Stemda «Kengash a’zolaridan nechtasi doimiy ishlaydi» deyilgan; 5-moddada rais, rais o‘rinbosari, kotib «a’zolar»dan alohida sanalgan, shuning uchun '11 nafar' ham asosli o‘qish — ikki variant to‘g‘ri bo‘lishi mumkin (noaniq).",
+   "lockType": true,
+   "original": {
+    "id": 3157,
+    "type": "single",
+    "stem": "Sudyalar oliy kengashi a’zolarining nechtasi o‘z faoliyatini doimiy asosda amalga oshiradi va Kengash majlisi vakolatli bo‘lishi uchun kamida nechta a’zo ishtirok etishi kerak?",
+    "context": null,
+    "payload": {
+     "options": [
+      "14 nafar; kamida 14 nafar",
+      "11 nafar; kamida 14 nafar",
+      "14 nafar; kamida 11 nafar",
+      "13 nafar; kamida 16 nafar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Qonunning 5-moddasiga ko‘ra Kengash jami 21 kishidan iborat: rais, rais o‘rinbosari, kotib, sudyalar orasidan 11 nafar va fuqarolik jamiyati vakillari orasidan 7 nafar a’zo; doimiy asosda rais, o‘rinbosar, kotib va 11 sudya — 14 kishi ishlaydi. 14-moddaga ko‘ra majlis a’zolarning kamida uchdan ikki qismi (21 × 2/3 = 14) ishtirok etsa vakolatli.",
+    "source_note": "«Sudyalar oliy kengashi to‘g‘risida»gi Qonun, 5, 14-moddalar · 01.09.2026 holatiga ko‘ra",
+    "difficulty": 2,
+    "document_id": 51,
+    "pool": "variant",
+    "doc": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi qonun",
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5- va 14-moddalari) Sudyalar oliy kengashi a’zolaridan nechtasi o‘z faoliyatini doimiy asosda amalga oshiradi va Kengash majlisi vakolatli bo‘lishi uchun unda kamida nechta a’zo ishtirok etishi kerak?",
+    "payload": {
+     "options": [
+      "11 nafar; kamida 14 nafar",
+      "14 nafar; kamida 11 nafar",
+      "14 nafar; kamida 14 nafar",
+      "11 nafar; kamida 11 nafar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: Kengash «jami yigirma bir nafar kishidan iborat»; «Kengashning raisi, rais o‘rinbosari, kotibi va sudyalar orasidan saylangan o‘n bir nafar a’zosi o‘z faoliyatini doimiy asosda amalga oshiradi» — 3 + 11 = 14 nafar; qolgan 7 nafari jamoatchilik asosida ishlaydi. 14-modda: majlis «o‘z a’zolarining kamida uchdan ikki qismi ishtirok etgan taqdirda, vakolatli» — 21 × 2/3 = 14. 11 — faqat sudyalar orasidan saylangan a’zolar soni.",
+    "source_note": "“O‘zbekiston Respublikasi Sudyalar oliy kengashi to‘g‘risida”gi Qonun, 5, 14-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3330,
+   "from_batch": "11",
+   "why_rejected": "tekshiruvchi: Saylovda ishtirok etish va fuqarolar murojaatlarini bevosita yoki vakillik demokratiyasiga kiritish tasnifi ikki xil talqin qilinadi (variant 1 va 2 ham himoya qilinishi mumkin); kalit lex.uz bilan tasdiqlanmaydi, izohning o‘zi 'ko‘p uchraydigan xato' deb tan oladi.",
+   "lockType": true,
+   "original": {
+    "id": 3330,
+    "type": "single",
+    "stem": "9-sinf darsligiga ko‘ra demokratiya shakllarini ularga oid misollar bilan moslashtiring: I — bevosita (to‘g‘ridan to‘g‘ri) demokratiya; II — bilvosita (vakillik) demokratiyasi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "I – 1, 3, 5, 6; II – 2, 4",
+      "I – 1, 5, 6; II – 2, 3, 4",
+      "I – 1, 3, 6; II – 2, 4, 5",
+      "I – 1, 6; II – 2, 3, 4, 5"
+     ],
+     "statements": [
+      "1) referendumda ovoz berish",
+      "2) Oliy Majlis tomonidan qonun qabul qilinishi",
+      "3) saylovda ishtirok etish",
+      "4) xalq saylagan deputatlar va senatorlar orqali davlat ishlarini hal etish",
+      "5) fuqarolarning murojaatlari",
+      "6) qonun loyihalarining umumxalq muhokamasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Darslikka ko‘ra bevosita demokratiyada xalq davlat ishlarini vakillarsiz o‘zi hal qiladi; bunga saylov, referendum, fuqarolar murojaati, qonun loyihalari muhokamasi kiradi. Vakillik demokratiyasida xalq o‘zi saylagan deputat va senatorlar orqali ish yuritadi, qonun qabul qilish ham shu vakillar orqali amalga oshadi. Saylovni vakillik shakliga kiritish — ko‘p uchraydigan xato: saylovchi ovoz berishda o‘z irodasini bevosita ifodalaydi.",
+    "source_note": "9-sinf «Davlat va huquq asoslari», 5-dars (Xalq hokimiyatchiligining konstitutsiyaviy asoslari)",
+    "difficulty": 3,
+    "document_id": null,
+    "pool": "variant",
+    "doc": null,
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 36-moddasi; “Davlat va huquq asoslari”, 9-sinf darsligi) Demokratiya shakllarini ularga oid misollar bilan moslashtiring: I — bevosita (to‘g‘ridan to‘g‘ri) demokratiya; II — bilvosita (vakillik) demokratiyasi.",
+    "payload": {
+     "options": [
+      "I – 1, 3, 5, 6; II – 2, 4",
+      "I – 1, 5, 6; II – 2, 3, 4",
+      "I – 1, 3, 6; II – 2, 4, 5",
+      "I – 1, 6; II – 2, 3, 4, 5"
+     ],
+     "statements": [
+      "1) referendumda ovoz berish",
+      "2) Oliy Majlis tomonidan qonun qabul qilinishi",
+      "3) saylovda ishtirok etish",
+      "4) xalq saylagan deputatlar va senatorlar orqali davlat ishlarini hal etish",
+      "5) fuqarolarning murojaatlari",
+      "6) qonun loyihalarining umumxalq muhokamasi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 36-moddasiga ko‘ra fuqarolar jamiyat va davlat ishlarini boshqarishda «bevosita hamda o‘z vakillari orqali» ishtirok etadi. Darslikka ko‘ra bevosita demokratiyada xalq ishlarni vakillarsiz o‘zi hal qiladi: referendum, saylovda ovoz berish, fuqarolar murojaati, qonun loyihalarining umumxalq muhokamasi (1, 3, 5, 6). Vakillik demokratiyasida qarorlarni xalq saylagan deputat va senatorlar qabul qiladi, Oliy Majlis tomonidan qonun qabul qilinishi ham shunga kiradi (2, 4). Saylovni vakillik shakliga kiritish — ko‘p uchraydigan xato: saylovchi ovoz berishda o‘z irodasini bevosita ifodalaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 36-modda; “Davlat va huquq asoslari”, 9-sinf darsligi, 5-dars · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3479,
+   "from_batch": "11",
+   "why_rejected": "tekshiruvchi: Iqtibos muallifi (Ibn Sino 'Al-ishorat va al-tanbihot' vs Forobiy 'Fozil odamlar shahri') faqat darslikka tayanadi, lex.uz bilan tasdiqlab bo‘lmaydi; mustaqil javob kalitdan farq qildi, ikki variant ham mumkin.",
+   "lockType": true,
+   "original": {
+    "id": 3479,
+    "type": "single",
+    "stem": "«Inson o‘z shaxsiy talablari jihatidan boshqalardan ajralgan holda yashay olmaydi… Jamoa a’zolarining barchasi uchun majburiy-huquqiy qonunlar zarur bo‘ladi». 8-sinf darsligida keltirilgan bu fikr qaysi mutafakkir va asarga tegishli?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Abu Nasr Forobiy, «Fozil odamlar shahri»",
+      "Yusuf Xos Hojib, «Qutadg‘u bilig» dostoni",
+      "Abu Rayhon Beruniy, «Hindiston»",
+      "Ibn Sino, «Al-ishorat va al-tanbihot»"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-sinf darsligida «Jamiyat» mavzusida bu fikr Abu Ali ibn Sinoning «Al-ishorat va al-tanbihot» asaridan keltirilgan: inson ehtiyojlarini faqat jamoada qondira oladi, shuning uchun jamoa a’zolari uchun majburiy-huquqiy qonunlar zarur. Forobiyning «Fozil odamlar shahri»dan olingan iqtibos darslikning «Shaxs» mavzusida boshqa mazmunda berilgan; Yusuf Xos Hojib va Beruniy asarlari bu fikr manbai emas.",
+    "source_note": "8-sinf «Davlat va huquq asoslari», 3-dars (Jamiyat)",
+    "difficulty": 2,
+    "document_id": null,
+    "pool": "variant",
+    "doc": null,
+    "lockType": true
+   },
+   "draft": {
+    "type": "single",
+    "stem": "(“Davlat va huquq asoslari”, 8-sinf darsligi) «Inson o‘z shaxsiy talablari jihatidan boshqalardan ajralgan holda yashay olmaydi… Jamoa a’zolarining barchasi uchun majburiy-huquqiy qonunlar zarur bo‘ladi». Darslikda «Jamiyat» mavzusida keltirilgan bu fikr qaysi mutafakkir va asarga tegishli?",
+    "payload": {
+     "options": [
+      "Abu Nasr Forobiy, «Fozil odamlar shahri»",
+      "Yusuf Xos Hojib, «Qutadg‘u bilig» dostoni",
+      "Abu Rayhon Beruniy, «Hindiston»",
+      "Ibn Sino, «Al-ishorat va al-tanbihot»"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Darslikda bu fikr Abu Ali ibn Sinoning «Al-ishorat va al-tanbihot» asaridan keltirilgan: inson ehtiyojlarini faqat jamoada qondira oladi, shuning uchun jamoa a’zolari uchun majburiy-huquqiy qonunlar zarur. Forobiyning «Fozil odamlar shahri»dan olingan iqtibos darslikning boshqa mavzusida berilgan; Yusuf Xos Hojib va Beruniy asarlari bu fikr manbai emas.",
+    "source_note": "“Davlat va huquq asoslari”, 8-sinf darsligi, 3-dars · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  },
+  {
+   "id": 3515,
+   "from_batch": "11",
+   "why_rejected": "tekshiruvchi: Stemda 'tergovchi 15 yoshli shaxsni javobgarlikka tortish mumkin emas degan xulosaga keldi' deyilgani javobni (16) qonunni bilmasdan ham oshkor qiladi.",
+   "lockType": true,
+   "original": {
+    "id": 3515,
+    "type": "open",
+    "stem": "8-sinf darsligiga ko‘ra shaxs umumiy qoidaga ko‘ra necha yoshdan jinoiy javobgarlikka tortilishi mumkin (ayrim jinoyatlar uchun esa 14 yoshdan)?",
+    "context": null,
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "16 yoshdan",
+     "accepted": [
+      "16",
+      "o‘n olti"
+     ]
+    },
+    "explanation": "Darslikka ko‘ra shaxs jinoiy javobgarlikka umumiy qoidaga ko‘ra 16 yoshdan, Jinoyat kodeksining 17-moddasida sanab o‘tilgan ayrim jinoyatlar uchun esa 14 yoshdan tortilishi mumkin.",
+    "source_note": "8-sinf «Davlat va huquq asoslari», 15-dars (Huquqiy munosabatlar), 21–22-dars",
+    "difficulty": 2,
+    "document_id": null,
+    "pool": "variant",
+    "doc": null,
+    "lockType": true
+   },
+   "draft": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) 15 yoshli Jasur internet orqali firibgarlik (168-modda) sodir etdi; tergovchi uni jinoiy javobgarlikka tortish mumkin emas degan xulosaga keldi. Jinoyat kodeksiga ko‘ra firibgarlik uchun shaxs jinoyat sodir etguniga qadar necha yoshga to‘lgan bo‘lsa javobgarlikka tortiladi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "16",
+     "accepted": [
+      "16",
+      "16 yosh",
+      "o‘n olti",
+      "o‘n olti yosh"
+     ]
+    },
+    "explanation": "JK 17-moddasi: «Jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladilar». 14 yoshdan javobgarlik faqat moddada sanab o‘tilgan jinoyatlar (masalan, 169-modda — o‘g‘rilik, 164-modda — bosqinchilik) uchun bo‘lib, 168-modda (firibgarlik) bu ro‘yxatda yo‘q. 18 yoshdan javobgarlik belgilangan jinoyatlar ro‘yxatida ham 168-modda yo‘q. Shuning uchun firibgarlik umumiy qoidaga — 16 yoshga bo‘ysunadi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   }
+  }
+ ]
+}

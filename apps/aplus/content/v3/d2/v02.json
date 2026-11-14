@@ -1,0 +1,218 @@
+{
+  "domain": "d2",
+  "variant": 2,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "15 yoshli Kamron 2026-yil 5-iyulda shahar bog‘ida jamoat tartibini buzdi (qilmishda ma’muriy huquqbuzarlik alomatlari bor, jinoyat alomatlari yo‘q). U ma’muriy javobgarlikka tortiladimi?",
+      "options": [
+        "Ha — ma’muriy javobgarlik 14 yoshdan boshlanadi",
+        "Yo‘q — ma’muriy javobgarlik 16 yoshdan boshlanadi",
+        "Ha — faqat ma’muriy qamoq qo‘llanilmaydi",
+        "Yo‘q — ma’muriy javobgarlik 18 yoshdan boshlanadi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "MJtK 13-moddasiga ko‘ra huquqbuzarlik sodir etgan paytda o‘n olti yoshga to‘lgan shaxslar ma’muriy javobgarlikka tortiladi; 15 yoshli Kamron tortilmaydi. 14 yosh — ayrim jinoyatlar uchun jinoiy javobgarlik yoshi (JK 17-m.), 18 yosh esa ma’muriy javobgarlikning umumiy yoshi emas.",
+      "source": "Ma’muriy javobgarlik to‘g‘risidagi kodeks, 13-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 15,
+      "topic": "Ma’muriy javobgarlik yoshi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Jinoyat kodeksining 43-moddasiga ko‘ra quyidagi jazolardan qaysi biri FAQAT qo‘shimcha jazo sifatida qo‘llaniladi?",
+      "options": [
+        "muayyan huquqdan mahrum qilish",
+        "haq to‘lanmaydigan majburiy jamoat ishlariga jalb etish",
+        "jarima",
+        "harbiy yoki maxsus unvondan mahrum qilish"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "JK 43-moddasiga ko‘ra harbiy yoki maxsus unvondan mahrum qilish faqat qo‘shimcha jazo. Muayyan huquqdan mahrum qilish ham asosiy, ham qo‘shimcha jazo bo‘lishi mumkin. Jarima va majburiy jamoat ishlari — asosiy jazolar ro‘yxatida.",
+      "source": "Jinoyat kodeksi, 43-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 13,
+      "topic": "Jazo tizimi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Nodir tergov davomida 40 kun qamoqda saqlandi. Sud unga 480 soat majburiy jamoat ishlari tayinladi va qamoqda saqlangan vaqtni JK 62-moddasiga ko‘ra hisobga oldi. Nodir yana necha soat majburiy jamoat ishlarini o‘tashi kerak?",
+      "options": [
+        "440 soat",
+        "360 soat",
+        "320 soat",
+        "160 soat"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "JK 62-moddasi «v» bandi: qamoqda saqlashning har bir kuni majburiy jamoat ishlarining to‘rt soatiga tenglashtiriladi. 40 × 4 = 160 soat hisobga olinadi; 480 − 160 = 320 soat. 440 — bir kunni bir soat deb olish xatosi, 360 — uch soat deb olish xatosi, 160 — hisobga olingan qismning o‘zi.",
+      "source": "Jinoyat kodeksi, 62-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 13,
+      "topic": "Qamoq muddatini hisobga olish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Bosh prokurorning O‘zbekiston Respublikasi Prezidentiga axborot taqdim etish davriyligini moslashtiring: I — qonuniylik hamda jinoyatchilikka qarshi kurashning holati; II — o‘ta og‘ir jinoyatlar va favqulodda hodisalar; III — prokuratura organlari amalga oshirgan ishlar.",
+      "statements": [
+        "1) muntazam ravishda",
+        "2) zudlik bilan",
+        "3) har olti oyda",
+        "4) har chorakda"
+      ],
+      "options": [
+        "I – 1; II – 4; III – 3",
+        "I – 3; II – 2; III – 1",
+        "I – 2; II – 1; III – 4",
+        "I – 1; II – 2; III – 3"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "Qonunning 14-moddasiga ko‘ra Bosh prokuror Prezidentga qonuniylik va jinoyatchilikka qarshi kurash holati to‘g‘risida — muntazam ravishda, o‘ta og‘ir jinoyatlar va favqulodda hodisalar to‘g‘risida — zudlik bilan, prokuratura organlari amalga oshirgan ishlar to‘g‘risida — har olti oyda axborot beradi. Har chorakda axborot berish nazarda tutilmagan.",
+      "source": "«Prokuratura to‘g‘risida»gi Qonun, 14-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 23,
+      "topic": "Bosh prokurorning hisobdorligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Birinchi instansiya bo‘yicha ishni ko‘ruvchi sudni moslashtiring: I — vazirlik qabul qilgan idoraviy normativ-huquqiy hujjat yuzasidan nizo; II — davlat sirlari bilan bog‘liq ma’muriy ish; III — tuman hokimi qarori ustidan fuqaroning shikoyati.",
+      "statements": [
+        "1) tumanlararo ma’muriy sud (sudya yakka tartibda)",
+        "2) viloyat ma’muriy sudi",
+        "3) O‘zbekiston Respublikasi Oliy sudi (uch sudyadan iborat hay’at)"
+      ],
+      "options": [
+        "I – 2; II – 3; III – 1",
+        "I – 3; II – 2; III – 1",
+        "I – 3; II – 1; III – 2",
+        "I – 1; II – 2; III – 3"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Idoraviy normativ-huquqiy hujjatlar yuzasidan nizolarni birinchi instansiyada Oliy sud ko‘radi (30-m.), u yerda ish uch sudyadan iborat hay’atda ko‘riladi (17-m.). Davlat sirlari bilan bog‘liq ishlar — Qoraqalpog‘iston Respublikasi, viloyat va Toshkent shahar ma’muriy sudlari sudlovida (29-m.). Qolgan ishlar tumanlararo ma’muriy sudda sudya tomonidan yakka tartibda ko‘riladi (17, 28-m.).",
+      "source": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 17, 28, 29, 30-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 43,
+      "topic": "Sudlovga tegishlilik"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Jinoyat-protsessual kodeksiga ko‘ra quyidagi qaysi ishlarda gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining himoyachidan voz kechishiga yo‘l QO‘YILMAYDI?",
+      "statements": [
+        "1) 17 yoshli ayblanuvchining ishi",
+        "2) davlat ayblovchisi ishtirok etayotgan ish",
+        "3) aybga iqrorlik to‘g‘risida kelishuv tuzilgan ish",
+        "4) jabrlanuvchining vakili sifatida advokat ishtirok etayotgan ish"
+      ],
+      "options": [
+        "1, 3",
+        "2, 4",
+        "1, 2, 3",
+        "3, 4"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "JPK 52-moddasiga ko‘ra 51-moddaning 1–4, 8, 8-3, 8-4 va 9-bandlarida nazarda tutilgan hollarda himoyachidan voz kechishga yo‘l qo‘yilmaydi: voyaga yetmaganlar ishi (1-band) va aybga iqrorlik to‘g‘risida kelishuv tuzilgan ish (8-4-band) shular jumlasidan. Davlat ayblovchisi ishtirok etgan ish (6-band) va jabrlanuvchi vakili sifatida advokat ishtirok etgan ish (7-band) bo‘yicha himoyachi majburiy bo‘lsa-da, undan voz kechish mumkin.",
+      "source": "Jinoyat-protsessual kodeksi, 51, 52-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 14,
+      "topic": "Himoyachidan voz kechish"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Quyidagi holatlardan qaysilari JK 34-moddasining birinchi qismiga ko‘ra retsidiv jinoyat hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "qasddan jinoyati uchun sudlangan, sudlanganlik holati tugallanmagan shaxs qasddan yangi jinoyat sodir etdi",
+        "ehtiyotsizlik orqasida sodir etgan jinoyati uchun sudlangan shaxs qasddan yangi jinoyat sodir etdi",
+        "qasddan jinoyati uchun sudlangan shaxs ehtiyotsizlik orqasida yangi jinoyat sodir etdi",
+        "hech qachon sudlanmagan shaxs turli vaqtlarda ikki marta o‘g‘rilik sodir etdi",
+        "17 yoshida qasddan jinoyati uchun sudlangan shaxs 19 yoshida, sudlanganligi tugallanmay turib, qasddan yangi jinoyat sodir etdi",
+        "sudlanganligi sud tomonidan olib tashlangan shaxs qasddan yangi jinoyat sodir etdi"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          4
+        ]
+      },
+      "explanation": "Retsidiv — ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etish (JK 34-m. 1-q.): ikkala jinoyat ham qasddan bo‘lishi shart, shuning uchun 2 va 3-holatlar retsidiv emas. Sudlanmagan shaxsning ikki o‘g‘riligi — takroran jinoyat (32-m.). Sudlanganlik olib tashlansa, uning barcha huquqiy oqibatlari bekor bo‘ladi (77-m.). 18 yoshgacha sudlanganlik faqat o‘ta xavfli retsidivist deb topishda hisobga olinmaydi, oddiy retsidivga to‘sqinlik qilmaydi.",
+      "source": "Jinoyat kodeksi, 32, 34, 77-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 13,
+      "topic": "Retsidiv jinoyat"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 13,
+      "topic": "Jarimani boshqa jazo bilan almashtirish",
+      "a": {
+        "stem": "Mahkum Otabek jazo sifatida tayinlangan BHMning 160 baravari miqdoridagi jarimani majburiy ijro muddatlarida to‘lashdan bo‘yin tovladi. Sud to‘lanmagan jarimani majburiy jamoat ishlari bilan almashtirsa, JK 44-moddasiga ko‘ra necha soat tayinlanadi?",
+        "kind": "number",
+        "accepted": [
+          "400",
+          "400 soat"
+        ],
+        "show": "400 soat",
+        "explanation": "JK 44-moddasi: majburiy jamoat ishlarining ikki yarim soati BHMning bir baravariga tenglashtiriladi (480 soatdan ko‘p bo‘lmagan muddatga): 160 × 2,5 = 400 soat.",
+        "source": "Jinoyat kodeksi, 44-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Agar sud o‘sha 160 BHMlik jarimani ozodlikni cheklash bilan almashtirsa, necha oy tayinlanadi?",
+        "kind": "number",
+        "accepted": [
+          "10",
+          "10 oy",
+          "o‘n",
+          "o'n",
+          "o‘n oy",
+          "o'n oy"
+        ],
+        "show": "10 oy",
+        "explanation": "JK 44-moddasi: ozodlikni cheklashning har bir oyi BHMning o‘n olti baravariga tenglashtiriladi (uch yildan ko‘p bo‘lmagan muddatga): 160 : 16 = 10 oy.",
+        "source": "Jinoyat kodeksi, 44-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 43,
+      "topic": "Sud jarimalari",
+      "a": {
+        "stem": "MSIYuKga ko‘ra ma’muriy sud soladigan sud jarimasining miqdori, umumiy qoidaga ko‘ra, bazaviy hisoblash miqdorining necha baravaridan oshmasligi kerak?",
+        "kind": "number",
+        "accepted": [
+          "5",
+          "besh",
+          "5 baravar",
+          "besh baravar"
+        ],
+        "show": "5 baravar",
+        "explanation": "MSIYuK 122-moddasining ikkinchi qismi: sud jarimasining miqdori BHMning besh baravaridan oshmasligi kerak.",
+        "source": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 122-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ma’muriy organ sud hujjatini takroran ijro etmasa, uning mansabdor shaxsiga dastlab solingan jarimaning necha baravari miqdorida sud jarimasi solinadi?",
+        "kind": "number",
+        "accepted": [
+          "10",
+          "o‘n",
+          "o'n",
+          "10 baravar",
+          "o‘n baravar",
+          "o'n baravar"
+        ],
+        "show": "10 baravar",
+        "explanation": "MSIYuK 122-moddasining uchinchi qismi: sud hujjati takroran ijro etilmagan taqdirda dastlabki solingan jarimaning o‘n baravari miqdorida sud jarimasi solinadi; jarima mansabdor shaxsning shaxsiy mablag‘idan undiriladi.",
+        "source": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 122-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

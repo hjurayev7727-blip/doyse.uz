@@ -1,0 +1,1285 @@
+{
+ "batch": 17,
+ "questions": [
+  {
+   "id": 2569,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "7 kun",
+     "1 oy",
+     "1 oy",
+     "3 kun"
+    ],
+    "right": [
+     "Arizani ko‘rib chiqish muddati",
+     "Ustav qabul qilingandan keyin hujjat topshirish muddati",
+     "Tashkiliy qo‘mita Adliya vazirligiga xabar berish muddati",
+     "Qarorni partiyaga yetkazish muddati"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "explanation": "8-moddadagi muddatlar zanjiri: hujjat topshirish → ko‘rib chiqish → qarorni yetkazish.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2617,
+   "type": "fill_blank",
+   "stem": "Siyosiy partiya tuzish uchun kamida ___ ta fuqaro imzosi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 000",
+     "5 000",
+     "40 000",
+     "20 000"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-modda: 20 000 imzo.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2622,
+   "type": "single",
+   "stem": "Siyosiy partiya tuzish uchun kamida nechta fuqaro imzosi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 000",
+     "5 000",
+     "50 000",
+     "10 000"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-modda: partiyaga birlashish istagida bo‘lgan kamida yigirma ming fuqaro imzosi talab etiladi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2684,
+   "type": "single",
+   "stem": "7-moddaga ko‘ra partiya ustavida ko‘rsatilishi lozim bo‘lgan ma’lumotlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Partiyaning nomi, maqsadi va vazifalari",
+     "A’zolikka qabul qilish va undan chiqish tartibi",
+     "Rahbar organlarning vakolatlari va vakolat muddatlari",
+     "A’zolarning shaxsiy daromadlari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. A’zolarning shaxsiy daromadlari ustavda ko‘rsatilmaydi.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2833,
+   "type": "single",
+   "stem": "Prezident partiyaga a’zolik masalasida qanday majburiyatga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentlik vakolatlari davomida partiyadan chiqishi taqiqlanadi va a’zolikni saqlashi shart",
+     "Hech qanday cheklov yo‘q — Prezident partiya a’zosi bo‘lib, faoliyatda ishtirok etadi",
+     "Prezidentlik vakolatlari davomida o‘zini ko‘rsatgan partiyaning raisi bo‘lishi shart",
+     "Prezidentlik vakolatlari davomida a’zolikni to‘xtatib turishi yoki butunlay to‘xtatishi shart"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "4-modda: Prezident barcha fuqarolar huquqlariga rioya qilinishining kafili sifatida vakolatlari davomida partiya a’zoligini to‘xtatib turishi yoki butunlay to‘xtatishi shart.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2972,
+   "type": "single",
+   "stem": "1-moddaga ko‘ra siyosiy partiya nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organlari tizimiga kiruvchi, siyosiy hokimiyatni amalga oshiruvchi davlat organi",
+     "Siyosiy maqsadlarda daromad olish uchun ta’sischilar tomonidan tuzilgan, ustav kapitaliga ega tijorat tashkiloti",
+     "Qarashlar, manfaatlar va maqsadlar mushtarakligi asosida tuzilgan fuqarolarning ko‘ngilli birlashmasi",
+     "Har qanday jamoat birlashmasi, jumladan kasaba uyushmasi va ijodiy uyushmalar ham"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1-modda: siyosiy partiya — davlat hokimiyati organlarini shakllantirishda jamiyat muayyan qismining siyosiy irodasini ro‘yobga chiqarishga intiluvchi ko‘ngilli birlashma.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2976,
+   "type": "case",
+   "stem": "Qaysi ikkita muddat buzilgan?",
+   "context": "Tashkiliy qo‘mita 2026-yil 1-martda tuzildi. Adliya vazirligiga xabar 2026-yil 15-martda yuborildi. Ta’sis s’ezdi 2026-yil 20-iyunda o‘tkazildi.",
+   "payload": {
+    "options": [
+     "Faqat xabar berish (7 kun) muddati, qo‘mita muddati buzilmagan",
+     "Hech qaysi muddat buzilmagan — ikkalasi ham qonunga muvofiq",
+     "Xabar berish (7 kun) va qo‘mita faoliyati (3 oy) muddatlari",
+     "Faqat qo‘mita faoliyati (6 oy) muddati, xabar berish buzilmagan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1-martdan 15-martgacha 14 kun — 7 kunlik muddat buzilgan. 1-martdan 20-iyungacha 3,5 oy — tashkiliy qo‘mitaning uch oylik faoliyat muddati ham o‘tib ketgan.",
+   "source_note": "“Siyosiy partiyalar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 35,
+   "type": "single",
+   "stem": "Bosh vazir nomzodi ma’qullanishi uchun qancha ovoz kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Deputatlar sonining yarmidan ko‘pi",
+     "Barcha deputatlarning bir ovozdan",
+     "Deputatlar sonining 2/3 qismi",
+     "Deputatlar sonining 1/3 qismidan ko‘pi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda: deputatlar sonining yarmidan ko‘pi ovoz bersa, nomzod ma’qullangan hisoblanadi va Prezident uni tayinlaydi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 55,
+   "type": "single",
+   "stem": "Qonunchilik palatasi Bosh vazir nomzodini qancha muddatda ko‘rib chiqadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 kun",
+     "1 oy",
+     "10 kun",
+     "20 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "7-modda: taqdimnoma kiritilgan kundan e’tiboran 10 kun ichida ko‘rib chiqiladi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 211,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi qanday organ hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud hokimiyatining oliy organi — yakka boshchilik organi",
+     "Ijro etuvchi hokimiyatning oliy organi — kollegial organ",
+     "Prezident huzuridagi maslahat organi — kollegial organ",
+     "Qonun chiqaruvchi hokimiyat organi — Senat tarkibidagi organ"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-modda: Vazirlar Mahkamasi — O‘zbekiston Respublikasi Hukumati, ijro etuvchi hokimiyatning oliy organi bo‘lib, kollegial organdir.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 299,
+   "type": "single",
+   "stem": "Yangi Oliy Majlis saylanganda Vazirlar Mahkamasi bilan nima bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vakolatlarini soqit qiladi, lekin yangi tarkib shakllanguniga qadar faoliyatini davom ettiradi",
+     "Faoliyati saylov natijalari e’lon qilingan kundan darhol to‘xtaydi va vazirlar ishdan ozod bo‘ladi",
+     "Hech qanday o‘zgarish bo‘lmaydi — Vazirlar Mahkamasi vakolatlari keyingi saylovgacha saqlanadi",
+     "Prezident yangi tarkibni bir kunda tasdiqlaydi, eski tarkib esa shu zahoti tarqatiladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda: amaldagi VM vakolatlarini soqit qiladi, biroq yangi tarkib shakllanguniga qadar faoliyatini davom ettiradi — hokimiyatda bo‘shliq bo‘lmasligi uchun.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 473,
+   "type": "fill_blank",
+   "stem": "Vazirlar Mahkamasi hujjatlarini ___ imzolaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vaziri",
+     "Oliy Majlis Raisi",
+     "Bosh vazir",
+     "Prezident"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "36-modda: Bosh vazir.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 520,
+   "type": "single",
+   "stem": "Qonun qachon kuchga kirgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2024-yil 15-avgust",
+     "2024-yil 11-iyun",
+     "2025-yil 1-yanvar",
+     "2024-yil 25-oktabr"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunchilik palatasi 11-iyunda qabul qilgan, Senat 15-avgustda ma’qullagan, kuchga kirgan sana — 2024-yil 25-oktabr (O‘RQ-982-son).",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 587,
+   "type": "single",
+   "stem": "Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i VM tarkibiga qanday kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘z lavozimi bo‘yicha",
+     "Kirmaydi",
+     "Saylov orqali",
+     "Prezident tayinlovi bilan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-modda: Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i VM tarkibiga o‘z lavozimi bo‘yicha (ex officio) kiradi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 592,
+   "type": "matching",
+   "stem": "Modda va uning mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "6-modda",
+     "7-modda",
+     "9-modda",
+     "36-modda"
+    ],
+    "right": [
+     "14 ta asosiy vakolat",
+     "Shakllantirish tartibi va ishonchsizlik votumi",
+     "Hujjatlar turlari — qaror va farmoyish",
+     "Vazirlar Mahkamasining tarkibi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Modda raqami va mazmuni bog‘lanishi imtihonda ko‘p so‘raladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 751,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasining hujjatlari bajarilishini nazorat qilish tartibini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "VM bevosita nazorat qiladi",
+     "VM ijro organlar orqali nazorat qiladi",
+     "Prezident hujjatlarni to‘xtatib turishi mumkin",
+     "Nazoratni faqat prokuratura amalga oshiradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Nazorat faqat prokuraturaga yuklanmagan: VM o‘z hujjatlari bajarilishini bevosita yoki ijro organlari orqali nazorat qiladi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 36-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 814,
+   "type": "case",
+   "stem": "Qaror kuchga kirganmi?",
+   "context": "Vazirlar Mahkamasi normativ-huquqiy tusdagi qaror qabul qildi va Bosh vazir uni imzoladi. Hujjat hali rasmiy e’lon qilinmagan.",
+   "payload": {
+    "options": [
+     "Yo‘q — normativ qaror rasmiy e’lon qilingan kundan kuchga kiradi",
+     "Yo‘q — qaror Prezident tomonidan tasdiqlangandan so‘ng kuchga kiradi",
+     "Ha — normativ qaror Bosh vazir imzolagan kundan kuchga kiradi",
+     "Ha — normativ qaror majlisda qabul qilingan kundan kuchga kiradi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "37-modda: normativ-huquqiy tusga ega qarorlar rasmiy e’lon qilingan kundan kuchga kiradi. Imzolangan kundan kuchga kirish esa farmoyishlarga tegishli (38-modda).",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 37-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 871,
+   "type": "case",
+   "stem": "Natija qanday bo‘ladi?",
+   "context": "Deputatlarning 1/3 qismi ishonchsizlik votumini kiritdi, ovoz berishda deputatlarning yarmidan ko‘pi qo‘llab-quvvatladi.",
+   "payload": {
+    "options": [
+     "Bosh vazir ozod etiladi",
+     "Vazirlar Mahkamasi iste’foga chiqadi",
+     "Prezident qaror qabul qiladi",
+     "Votum qabul qilinmaydi — 2/3 ovoz kerak edi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Tashabbus uchun 1/3 yetarli, lekin qabul qilinishi uchun kamida 2/3 ovoz talab etiladi. Yarmidan ko‘pi — bu chegaradan past.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 930,
+   "type": "fill_blank",
+   "stem": "Qonun ___ bob va 55 moddadan iborat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "6",
+     "5",
+     "9"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7 bob · 55 modda.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 955,
+   "type": "single",
+   "stem": "Vazirlar va ularning o‘rinbosarlarini kim tayinlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis",
+     "Vazirlar Mahkamasi",
+     "Bosh vazir",
+     "Prezident"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "20-modda: vazirlar va ularning o‘rinbosarlarini Prezident tayinlaydi va ozod etadi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 979,
+   "type": "single",
+   "stem": "Ijro organlari rahbarlariga qanday cheklov qo‘yilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat tadbirkorlik bilan shug‘ullana olmaydi, boshqa haq to‘lanadigan faoliyatga, jumladan maslahatga ruxsat bor",
+     "Ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullana olmaydi",
+     "Hech qanday cheklov yo‘q — ular har qanday haq to‘lanadigan faoliyat bilan shug‘ullanishi mumkin",
+     "Faqat siyosiy faoliyat taqiqlanadi, ilmiy, pedagogik va boshqa haq to‘lanadigan ishga ruxsat bor"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "20-modda: ijro organlari rahbarlari ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishi mumkin emas.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 981,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi faoliyati konstitutsiyaviy qonun bilan tartibga solinadi. Konstitutsiyaviy qonun qabul qilinishi uchun Oliy Majlis palatalarida qanday ko‘pchilik talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oddiy ko‘pchilik — ishtirok etganlarning yarmidan ko‘pi",
+     "Deputatlar umumiy sonining kamida to‘rtdan uch qismi",
+     "Palatalar a’zolarining yakdil roziligi",
+     "Deputatlar va Senat a’zolari umumiy sonining kamida uchdan ikki qismi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Konstitutsiyaviy qonun Qonunchilik palatasi deputatlari va Senat a’zolari umumiy sonining kamida uchdan ikki qismi ko‘pchilik ovozi bilan qabul qilinadi — oddiy qonundan farqi ham shunda.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1133,
+   "type": "single",
+   "stem": "Ishonchsizlik votumi tartibiga oid to‘g‘ri raqamlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Kiritish uchun — deputatlarning kamida 1/3 qismi tashabbusi",
+     "Qabul qilinishi uchun — deputatlarning kamida 2/3 qismi ovozi",
+     "Natijada Bosh vazir ozod etiladi va VM butun tarkibi iste’foga chiqadi",
+     "Kiritish uchun — deputatlarning yarmidan ko‘pi tashabbusi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Tashabbus uchun 1/3, qabul qilish uchun 2/3 talab etiladi; yarmidan ko‘pi ko‘rsatkichi esa nomzodni ma’qullashga tegishli.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1139,
+   "type": "single",
+   "stem": "Bosh vazirni ozod etishning nechta asosi belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 ta",
+     "5 ta",
+     "7 ta",
+     "3 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "5 ta asos: iste’fo, vakolatsizlik, ixtilof, fraksiya tashabbusi va ishonchsizlik votumi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1168,
+   "type": "fill_blank",
+   "stem": "Ishonchsizlik votumi deputatlarning kamida ___ qismi ovozi bilan qabul qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1/2",
+     "2/3",
+     "3/4",
+     "1/3"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7-modda: 2/3 qismi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1197,
+   "type": "case",
+   "stem": "Prezident qanday vakolatlarga ega bo‘ladi?",
+   "context": "Qonunchilik palatasi Bosh vazir nomzodini uchinchi marta rad etdi.",
+   "payload": {
+    "options": [
+     "Bosh vazirni o‘zi tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli",
+     "Bosh vazir masalasida umumxalq referendumi e’lon qiladi va natijasini kutadi",
+     "Uch oy ichida yangi nomzod taqdim etishi shart, palatani tarqata olmaydi",
+     "Vazirlar Mahkamasini tugatib, uning vakolatlarini o‘z zimmasiga oladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda: uch marta rad etilganda Prezidentga ikki huquq beriladi — Bosh vazirni mustaqil tayinlash va Qonunchilik palatasini tarqatib yuborish.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1394,
+   "type": "single",
+   "stem": "Bosh vazir nomzodi qancha muddat ichida taqdim etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy ichida",
+     "10 kun ichida",
+     "2 oy ichida",
+     "1 oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "7-modda: Oliy Majlis organlari shakllanganidan yoki Bosh vazir ozod etilganidan keyin 1 oy ichida, barcha siyosiy partiyalar fraksiyalari bilan maslahatlashilgach, Prezident taqdim etadi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1412,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi qanday turdagi hujjatlar chiqaradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat qarorlar",
+     "Qarorlar va farmoyishlar",
+     "Farmonlar va qarorlar",
+     "Qonunlar va qarorlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "36-modda: VM butun O‘zbekiston hududida bajarilishi majburiy bo‘lgan ikki turdagi hujjat chiqaradi — qarorlar va farmoyishlar.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1424,
+   "type": "single",
+   "stem": "Normativ-huquqiy tusdagi VM qarori qachondan kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 kun o‘tgach",
+     "Imzolangan kundan",
+     "Ro‘yxatdan o‘tgan kundan",
+     "Rasmiy e’lon qilingan kundan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "37-modda: rasmiy e’lon qilingan kundan e’tiboran (agar hujjatning o‘zida kechroq muddat ko‘rsatilmagan bo‘lsa).",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 37-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1454,
+   "type": "matching",
+   "stem": "Hujjat turi va uning xususiyatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qaror",
+     "Farmoyish",
+     "Qaror kuchga kirishi",
+     "Farmoyish kuchga kirishi"
+    ],
+    "right": [
+     "Rasmiy e’lon qilingan kundan",
+     "Imzolangan kundan",
+     "Tezkor va joriy masalalar bo‘yicha",
+     "Normativ-huquqiy tusdagi hujjat"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "36–38-moddalar: ikki hujjat turi va ularning kuchga kirish tartibi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1697,
+   "type": "single",
+   "stem": "Qonun nechta bob va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "9 bob · 62 modda",
+     "7 bob · 55 modda",
+     "6 bob · 48 modda",
+     "5 bob · 40 modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 7 bob va 55 moddadan iborat.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1759,
+   "type": "single",
+   "stem": "Prezident VM hujjatlariga nisbatan qanday vakolatga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat to‘xtatib turishga haqli",
+     "Faqat sud orqali bekor qilishi mumkin",
+     "To‘xtatib turishga va bekor qilishga haqli",
+     "Hech qanday vakolatga ega emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "36-modda: Prezident VM ning qarorlari, farmoyishlari va Bosh vazir farmoyishlarini to‘xtatib turishga hamda bekor qilishga haqli.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1847,
+   "type": "single",
+   "stem": "Ijro organlarining tashkiliy tuzilmasi va shtat birliklarini kim belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis",
+     "Moliya vazirligi",
+     "Prezident",
+     "Vazirlar Mahkamasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "20-modda: tashkiliy tuzilma, shtat birliklari va rahbar o‘rinbosarlar sonini Prezident belgilaydi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 20-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1864,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi hujjatlari qaysi hududda bajarilishi majburiy?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat poytaxtda",
+     "Faqat viloyatlarda",
+     "Faqat davlat organlarida",
+     "Butun O‘zbekiston hududida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "36-modda: VM hujjatlari butun O‘zbekiston Respublikasi hududida bajarilishi majburiydir.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1869,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasining farmoyishi qachondan kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident tasdiqlagach",
+     "Bir hafta o‘tgach",
+     "Imzolangan kundan",
+     "Rasmiy e’lon qilingan kundan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "38-modda: farmoyishlar imzolangan kundan e’tiboran kuchga kiradi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 38-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1917,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi kimlar oldida javobgar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xalq oldida",
+     "Oliy Majlis va Prezident oldida",
+     "Faqat Oliy Majlis oldida",
+     "Faqat Prezident oldida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-modda: VM o‘z faoliyatida Oliy Majlis va Prezident oldida javobgardir.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1966,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasining nechta asosiy vakolati belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "12 ta",
+     "20 ta",
+     "10 ta",
+     "14 ta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "9-moddada VM ning 14 ta asosiy vakolati sanab o‘tilgan.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2014,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi qonunchilik tashabbusi huquqiga egami?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Prezident ruxsati bilan — loyihalar Prezident orqali kiritiladi",
+     "Ha, lekin faqat qonun loyihalarini Senatga kiritish orqali",
+     "Ha — qonun loyihalarini Qonunchilik palatasiga kiritish orqali",
+     "Yo‘q — Vazirlar Mahkamasi faqat qonun loyihalariga xulosa beradi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "21-modda: VM qonunchilik tashabbusi huquqiga ega va uni qonun loyihalarini Qonunchilik palatasiga kiritish orqali amalga oshiradi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2039,
+   "type": "single",
+   "stem": "Ijro organlarining hay’atlari a’zolarini kim tasdiqlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident",
+     "Oliy Majlis",
+     "Vazirlar Mahkamasi",
+     "Tegishli vazir"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "20-modda: ijro organlari hay’atlari a’zolarini Vazirlar Mahkamasi tasdiqlaydi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2100,
+   "type": "single",
+   "stem": "Ijro organlari to‘g‘risidagi nizomlarni kim tasdiqlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tegishli vazirlik yoki idora rahbari",
+     "Faqat Adliya vazirligi hay’ati",
+     "Prezident yoki Vazirlar Mahkamasi",
+     "Faqat Oliy Majlis Senati"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "20-modda: ijro organlar to‘g‘risidagi nizomlar Prezident yoki Vazirlar Mahkamasi tomonidan tasdiqlanadi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2181,
+   "type": "fill_blank",
+   "stem": "Bosh vazir nomzodi Qonunchilik palatasi tomonidan ___ kun ichida ko‘rib chiqiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "15",
+     "30",
+     "5"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda: 10 kun.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2416,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasi hujjatlarini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vaziri",
+     "Bosh vazir",
+     "Prezident",
+     "Oliy Majlis Raisi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "36-modda: qarorlar va farmoyishlar Bosh vazir tomonidan imzolanadi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2719,
+   "type": "matching",
+   "stem": "Raqam va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "1/2",
+     "1/3",
+     "2/3",
+     "3 marta"
+    ],
+    "right": [
+     "Ishonchsizlik votumini qabul qilish",
+     "Ishonchsizlik votumini kiritish tashabbusi",
+     "Nomzod rad etilishi — Prezident o‘zi tayinlaydi",
+     "Bosh vazir nomzodini ma’qullash chegarasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Bu to‘rt ko‘rsatkich 7-moddaning kalit raqamlari; ularni chalkashtirmaslik kerak.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2793,
+   "type": "single",
+   "stem": "Bosh vazir nomzodi necha marta rad etilsa, Prezident uni o‘zi tayinlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Besh marta",
+     "Ikki marta",
+     "Uch marta",
+     "To‘rt marta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "7-modda: nomzod uch marta rad etilsa, Prezident Bosh vazirni o‘zi tayinlaydi va Qonunchilik palatasini tarqatib yuborishga haqli bo‘ladi.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2799,
+   "type": "single",
+   "stem": "Qaror va farmoyish o‘rtasidagi farqni to‘g‘ri ko‘rsatgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Qaror — normativ-huquqiy tusdagi hujjat",
+     "Farmoyish — tezkor va joriy masalalar bo‘yicha",
+     "Qaror rasmiy e’lon qilingan kundan kuchga kiradi",
+     "Farmoyish rasmiy e’lon qilingan kundan kuchga kiradi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Farmoyish esa imzolangan kundan e’tiboran kuchga kiradi (38-modda) — bu ikkisi orasidagi asosiy farq.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 37–38-moddalar",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2834,
+   "type": "single",
+   "stem": "6-moddaga ko‘ra Vazirlar Mahkamasi tarkibiga kimlar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Bosh vazir",
+     "Bosh vazirning o‘rinbosarlari",
+     "Vazirlar",
+     "Qoraqalpog‘iston Respublikasi hukumati boshlig‘i — o‘z lavozimi bo‘yicha"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6-modda: tarkib — Bosh vazir, uning o‘rinbosarlari va vazirlar; Qoraqalpog‘iston Respublikasi hukumatining boshlig‘i esa tarkibga o‘z lavozimi bo‘yicha kiradi. To‘rttasi ham to‘g‘ri.",
+   "source_note": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi Konstitutsiyaviy qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 90,
+   "type": "single",
+   "stem": "Advokatlik litsenziyasini olish shartlarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Advokatlik tuzilmasida kamida 3 oy stajirovka o‘tish",
+     "Malaka imtihonini topshirish",
+     "Malaka komissiyasining qarori",
+     "Kamida 10 yillik yuridik staj"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. 10 yillik staj talab etilmaydi; aksincha, 3 yillik yuridik stajga ega shaxslar stajirovkasiz imtihonga qo‘yiladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 97,
+   "type": "fill_blank",
+   "stem": "Advokatlar palatasi raisi ___ yil muddatga saylanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "4",
+     "3",
+     "7"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5 yil.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 135,
+   "type": "fill_blank",
+   "stem": "Advokatlar hay’atida kamida ___ nafar a’zo bo‘lishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "15",
+     "5",
+     "10",
+     "25"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "10 nafar.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 207,
+   "type": "single",
+   "stem": "Advokatura o‘z faoliyatini qanday prinsiplar asosida amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prokuratura ko‘rsatmalari va tergov organlari bilan hamkorlik asosida",
+     "Davlat rahbarligi va Adliya vazirligining bevosita boshqaruvi ostida",
+     "Qonun ustuvorligi, mustaqillik va boshqa demokratik prinsiplar asosida",
+     "Faqat sud nazorati ostida, sud ko‘rsatmalariga bo‘ysungan holda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "4-modda: advokatura qonun ustuvorligi, mustaqillik va boshqa demokratik prinsiplar asosida faoliyat yuritadi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

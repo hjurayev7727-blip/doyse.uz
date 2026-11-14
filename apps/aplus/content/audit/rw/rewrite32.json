@@ -1,0 +1,1367 @@
+{
+ "batch": 32,
+ "items": [
+  {
+   "id": 110,
+   "action": "rewrite",
+   "reason": "Savol «mumkinmi?» shaklida va manbasiz edi; 11- va 7-moddalarni bog‘lovchi aniq variantli savolga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Quyidagi hujjatlardan qaysi birida qonun hujjatlari darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilanishiga yo‘l qo‘yilmaydi?",
+    "payload": {
+     "options": [
+      "Senatning qarori",
+      "konstitutsiyaviy qonun",
+      "Prezidentning farmoni",
+      "Qonunchilik palatasining qarori"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: «Qonunosti hujjatlarida qonun hujjatlari darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilanishiga yo‘l qo‘yilmaydi.» 7-moddaga ko‘ra Prezident farmonlari qonunosti hujjatlaridir, shuning uchun taqiq aynan farmonga tatbiq etiladi. Senat va Qonunchilik palatasining qarorlari hamda konstitutsiyaviy qonun 7-moddaga ko‘ra qonun hujjatlari hisoblanadi — ular uchun bu cheklov qo‘yilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 11-modda: «Qonunosti hujjatlarida qonun hujjatlari darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilanishiga yo‘l qo‘yilmaydi»; 7-modda: Prezident farmonlari — qonunosti hujjatlari"
+  },
+  {
+   "id": 136,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; 30-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi (elektron shakl faktiga qo‘shimcha normalar bilan)",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Normativ-huquqiy hujjatlar loyihalarini kelishish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Loyihalar normativ-huquqiy hujjat qabul qilish huquqiga ega bo‘lgan organga kiritilguniga qadar manfaatdor davlat organlari va tashkilotlar bilan majburiy tartibda kelishiladi.",
+      "2) Kelishish normativ-huquqiy hujjatlar loyihalarini kelishishning maxsus axborot tizimi orqali elektron shaklda amalga oshiriladi.",
+      "3) Vazirliklar va idoralarning normativ-huquqiy hujjatlari loyihalariga manfaatdor organlar yetti ish kuni ichida viza qo‘yadi.",
+      "4) Loyihalarga manfaatdor organning birinchi rahbari, alohida hollarda esa uning birinchi o‘rinbosari viza qo‘yadi.",
+      "5) Mahalliy davlat hokimiyati organlari qarorlarining loyihalariga besh ish kuni ichida viza qo‘yiladi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "30-modda: loyihalar organga «kiritilguniga qadar … manfaatdor davlat organlari va tashkilotlar bilan … majburiy tartibda kelishiladi»; viza «birinchi rahbarlari (alohida hollarda — ularning birinchi o‘rinbosarlari) tomonidan» qo‘yiladi; kelishish «maxsus axborot tizimi orqali elektron shaklda amalga oshiriladi». Demak, 1, 2, 4 — to‘g‘ri. 3-fikr xato: vazirlik va idoralar hujjatlari loyihalariga — besh ish kuni (yetti ish kuni — qonun hujjatlari loyihalari uchun). 5-fikr xato: mahalliy davlat hokimiyati organlari qarorlari loyihalariga — uch ish kuni.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 30-modda: «…vazirliklar va idoralarning normativ-huquqiy hujjatlari loyihalariga — besh ish kuni ichida; mahalliy davlat hokimiyati organlarining qarorlari loyihalariga — uch ish kuni ichida viza qo‘yiladi»; «…maxsus axborot tizimi orqali elektron shaklda amalga oshiriladi»"
+  },
+  {
+   "id": 214,
+   "action": "rewrite",
+   "reason": "37-moddadagi 10 kunlik muddat boshqa savolda (3227) allaqachon so‘ralgan — takror fakt 39-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 39-moddasi) Normativ-huquqiy hujjatlar e’lon qilinadigan rasmiy manbalar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) “O‘zbekiston Respublikasi Hukumati qarorlarining to‘plami” Vazirlar Mahkamasi qarorlari e’lon qilinadigan rasmiy manba hisoblanadi.",
+      "2) “O‘zbekiston Respublikasi Oliy Majlisi palatalarining Axborotnomasi” vazirliklar va idoralarning normativ-huquqiy hujjatlari e’lon qilinadigan rasmiy manba hisoblanadi.",
+      "3) “O‘zbekiston Respublikasi qonunchilik ma’lumotlari milliy bazasi” Prezident farmonlari va qarorlari e’lon qilinadigan rasmiy manbalardan biridir.",
+      "4) “Xalq so‘zi” gazetasi mahalliy davlat hokimiyati organlarining qarorlari e’lon qilinadigan rasmiy manba sifatida ko‘rsatilgan.",
+      "5) Mahalliy davlat hokimiyati organlarining rasmiy nashrlari ushbu organlar qarorlari e’lon qilinadigan rasmiy manba hisoblanadi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "39-modda: «“O‘zbekiston Respublikasi Hukumati qarorlarining to‘plami”, … “O‘zbekiston Respublikasi qonunchilik ma’lumotlari milliy bazasi” Vazirlar Mahkamasining qarorlari e’lon qilinadigan rasmiy manbalardir». Milliy baza Prezident farmon va qarorlari uchun ham rasmiy manba; mahalliy organlar qarorlari uchun — milliy baza, yagona elektron tizim va mahalliy organlarning rasmiy nashrlari. Demak, 1, 3, 5 — to‘g‘ri. 2-fikr xato: Axborotnoma vazirliklar hujjatlari uchun manba emas (ular uchun — qonunchilik to‘plami, milliy baza va vazirliklarning rasmiy nashrlari). 4-fikr xato: “Xalq so‘zi” mahalliy organlar qarorlari uchun rasmiy manba sifatida sanalmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 39-modda: «“O‘zbekiston Respublikasi Hukumati qarorlarining to‘plami”, … Vazirlar Mahkamasining qarorlari eʼlon qilinadigan rasmiy manbalardir»; «“O‘zbekiston Respublikasi qonunchilik toʻplami”, … vazirliklar va idoralarning rasmiy nashrlari vazirliklar va idoralarning normativ-huquqiy hujjatlari eʼlon qilinadigan rasmiy manbalardir»"
+  },
+  {
+   "id": 269,
+   "action": "rewrite",
+   "reason": "Muddatlar 1552, 1594/2309, 2589, 960-savollar bilan takrorlanar va bir nechta moddaga tarqalgan edi; 17-modda bo‘yicha atama–ta’rif jadvaliga ko‘chirildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Normativ-huquqiy hujjat bilan tasdiqlanadigan hujjat turini u belgilaydigan masalaga moslashtiring.",
+    "payload": {
+     "left": [
+      "Strategiya",
+      "Konsepsiya",
+      "Qoidalar",
+      "Yo‘riqnoma"
+     ],
+     "right": [
+      "normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlari",
+      "mamlakat yoki muhim tarmoqlarni o‘rta va uzoq muddatli istiqbolda rivojlantirishning eng asosiy yo‘nalishlari",
+      "biror-bir faoliyatni amalga oshirishga doir talablar",
+      "u yoki bu sohadagi davlat siyosatining eng muhim ustuvorliklari, maqsadlari va amalga oshirilish mexanizmlari"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "17-modda: «Strategiya mamlakat yoki muhim tarmoqlarni o‘rta va uzoq muddatli istiqbolda rivojlantirishning eng asosiy yo‘nalishlarini belgilaydi»; «Konsepsiya u yoki bu sohadagi davlat siyosatining eng muhim ustuvorliklarini, maqsadlarini … amalga oshirilish mexanizmlarini belgilaydi»; «Qoidalar biror-bir faoliyatni amalga oshirishga doir talablarni belgilaydi»; «Yo‘riqnoma normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlarini belgilaydi». Strategiya va konsepsiyani almashtirish — keng tarqalgan xato: strategiya rivojlanish yo‘nalishlarini, konsepsiya esa davlat siyosati ustuvorliklari va mexanizmlarini belgilaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 17-modda: «Strategiya … rivojlantirishning eng asosiy yo‘nalishlarini belgilaydi. Konsepsiya … davlat siyosatining eng muhim ustuvorliklarini … belgilaydi»; «Qoidalar biror-bir faoliyatni amalga oshirishga doir talablarni belgilaydi»; «Yo‘riqnoma … qo‘llashning aniqlashtiruvchi jihatlarini belgilaydi»"
+  },
+  {
+   "id": 305,
+   "action": "rewrite",
+   "reason": "Manbasiz oddiy savol edi; kazus shaklida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) Vazirlar Mahkamasi tadbirkorlik faoliyati subyektlari zimmasiga yangi hisobot topshirish majburiyatini yuklaydigan qaror qabul qildi. Qaror rasmiy e’lon qilingan kundan e’tiboran qachon kuchga kirishi kerak?",
+    "payload": {
+     "options": [
+      "kamida bir oydan keyin",
+      "kamida olti oydan keyin",
+      "kamida o‘n kundan keyin",
+      "kamida uch oydan keyin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "40-modda ikkinchi qismi: tadbirkorlik subyektlari «zimmasiga yangi majburiyatlar yuklatilishini nazarda tutadigan … normativ-huquqiy hujjatlar rasmiy e’lon qilingan kundan e’tiboran kamida uch oydan keyin kuchga kiradi». Bir oy, o‘n kun va olti oy qonunda bunday hujjatlar uchun belgilanmagan. Umumiy qoida (rasmiy e’lon qilingan kundan kuchga kirish) bu holatga tatbiq etilmaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 40-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 40-modda: «…tadbirkorlik faoliyati subyektlari zimmasiga yangi majburiyatlar yuklatilishini nazarda tutadigan … normativ-huquqiy hujjatlar rasmiy eʼlon qilingan kundan eʼtiboran kamida uch oydan keyin kuchga kiradi»"
+  },
+  {
+   "id": 348,
+   "action": "rewrite",
+   "reason": "«Mumkinmi?» shaklidagi oddiy savol edi; 38-modda bo‘yicha raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Normativ-huquqiy hujjatlarni e’lon qilishga doir quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Hech kim rasmiy e’lon qilinmagan qonun asosida hukm qilinishi, jazoga tortilishi yoki mol-mulkidan mahrum qilinishi mumkin emas.",
+      "2) Normativ-huquqiy hujjatni bayon tarzida rasmiy e’lon qilishga yo‘l qo‘yiladi.",
+      "3) Normativ-huquqiy hujjat rasmiy e’lon qilinganda uning barcha rekvizitlari ko‘rsatiladi.",
+      "4) Normativ-huquqiy hujjatlarning e’lon qilinishi ular qo‘llanilishining majburiy shartidir.",
+      "5) Normativ-huquqiy hujjatni norasmiy nashrlarda e’lon qilishga u rasmiy manbada e’lon qilinishidan oldin ham yo‘l qo‘yiladi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "38-modda: «Hech kim rasmiy e’lon qilinmagan qonun asosida hukm qilinishi, jazoga tortilishi, mol-mulkidan yoki biron-bir huquqidan mahrum qilinishi mumkin emas»; «Normativ-huquqiy hujjat rasmiy e’lon qilinganda uning barcha rekvizitlari ko‘rsatiladi»; «e’lon qilinishi ular qo‘llanilishining majburiy shartidir». Demak, 1, 3, 4 — to‘g‘ri. 2-fikr xato: «bayon tarzida rasmiy e’lon qilinishiga yo‘l qo‘yilmaydi». 5-fikr xato: norasmiy nashrlarda e’lon qilishga hujjat rasmiy manbalarda e’lon qilinganidan so‘ng yo‘l qo‘yiladi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 38-modda: «Hech kim rasmiy eʼlon qilinmagan qonun asosida hukm qilinishi … mumkin emas. Normativ-huquqiy hujjatning bayon tarzida rasmiy eʼlon qilinishiga yoʻl qoʻyilmaydi»; «Normativ-huquqiy hujjatlarning eʼlon qilinishi ular qoʻllanilishining majburiy shartidir»"
+  },
+  {
+   "id": 395,
+   "action": "rewrite",
+   "reason": "Bob/modda sonini so‘rovchi savol edi va javob eskirgan (amaldagi tahrirda 8 bob, 60 modda, 12¹-modda bilan); mazmunli 5-modda savoliga almashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilari “Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonunning asosiy prinsiplari sifatida mustahkamlangan?",
+    "payload": {
+     "statements": [
+      "1) konstitutsiyaviylik",
+      "2) tezkorlik",
+      "3) ilmiylik",
+      "4) oshkoralik",
+      "5) markazlashganlik"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: Qonunning asosiy prinsiplari — «konstitutsiyaviylik; qonuniylik; jismoniy va yuridik shaxslarning huquqlari hamda qonuniy manfaatlarini … himoya qilish hamda ularning ustuvorligi; oshkoralik; ilmiylik; … tizimliligi va kompleksliligi; … barqarorligi». Demak, 1, 3, 4 — to‘g‘ri. «Tezkorlik» va «markazlashganlik» 5-moddadagi prinsiplar ro‘yxatida yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 5-modda: «…asosiy prinsiplari quyidagilardan iborat: konstitutsiyaviylik; qonuniylik; … oshkoralik; ilmiylik; … tizimliligi va kompleksliligi; … barqarorligi»"
+  },
+  {
+   "id": 532,
+   "action": "rewrite",
+   "reason": "7-modda (qonun/qonunosti hujjatlari) 3081 va 3313-savollarda allaqachon so‘ralgan — takror fakt 4-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari normativ-huquqiy hujjatlar qabul qilish huquqiga ega bo‘lgan organlar yoki mansabdor shaxslar sifatida ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Oliy Majlisining palatalari",
+      "2) O‘zbekiston Respublikasi Oliy sudi",
+      "3) vazirliklar va idoralar",
+      "4) mahalliy davlat hokimiyati organlari",
+      "5) O‘zbekiston Respublikasi Bosh prokurori"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: «Oliy Majlisining palatalari, … Prezidenti, … Vazirlar Mahkamasi, vazirliklar va idoralar, mahalliy davlat hokimiyati organlari normativ-huquqiy hujjatlar qabul qilish huquqiga ega bo‘lgan organlar yoki mansabdor shaxslardir». Shuningdek fuqarolar referendum yo‘li bilan normativ-huquqiy hujjat qabul qilishi mumkin. Demak, 1, 3, 4 — to‘g‘ri. Oliy sud va Bosh prokuror 4-moddadagi ro‘yxatda yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 4-modda: «Oʻzbekiston Respublikasi Oliy Majlisining palatalari, … Prezidenti, … Vazirlar Mahkamasi, vazirliklar va idoralar, mahalliy davlat hokimiyati organlari normativ-huquqiy hujjatlar qabul qilish huquqiga ega boʻlgan organlar yoki mansabdor shaxslardir»"
+  },
+  {
+   "id": 552,
+   "action": "rewrite",
+   "reason": "Manbasiz oddiy savol edi, to‘g‘ri variant eng uzun; istisnoni tekshiruvchi kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Ishlab chiquvchi Qonunchilik palatasiga ikkita qonun loyihasini kiritdi: A — ijtimoiy munosabatlarning yangi sohasini tartibga soluvchi qonun loyihasi; B — faqat ikkita eskirgan qonunni o‘z kuchini yo‘qotgan deb topishni nazarda tutuvchi qonun loyihasi. Ikkala loyihaga ham xalqaro hujjatlar va xorijiy mamlakatlar qonunchiligi tahlilini o‘z ichiga olgan qiyosiy jadval ilova qilinmagan. Qaysi loyiha ko‘rib chiqilmaydi?",
+    "payload": {
+     "options": [
+      "faqat B loyihasi",
+      "ikkala loyiha ham",
+      "faqat A loyihasi",
+      "jadval keyin berilsa, ikkalasi ham ko‘riladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "32-modda: «…qiyosiy jadvalsiz kiritilgan O‘zbekiston Respublikasi qonuni loyihasi ko‘rib chiqilmaydi, bundan O‘zbekiston Respublikasining boshqa qonunlarini o‘z kuchini yo‘qotgan deb topishni nazarda tutuvchi O‘zbekiston Respublikasi qonuni loyihasi mustasno». Shuning uchun A loyihasi ko‘rib chiqilmaydi, B esa istisnoga tushadi. «Ikkala loyiha ham» va «faqat B» variantlari istisnoni e’tiborsiz qoldiradi; jadvalni keyin taqdim etish imkoniyati qonunda nazarda tutilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 32-modda: «…qiyosiy jadvalsiz kiritilgan Oʻzbekiston Respublikasi qonuni loyihasi koʻrib chiqilmaydi, bundan Oʻzbekiston Respublikasining boshqa qonunlarini oʻz kuchini yoʻqotgan deb topishni nazarda tutuvchi Oʻzbekiston Respublikasi qonuni loyihasi mustasno»"
+  },
+  {
+   "id": 887,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, fikrlar raqamlanmagan va 2-fikr («yakka tartibda rahbar») noaniq edi; 14-modda matniga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Vazirliklar va idoralarning normativ-huquqiy hujjatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ular qonun hujjatlari, Prezident farmonlari va qarorlari yoki Vazirlar Mahkamasi qarorlari bilan tegishli vakolat berilgan bo‘lsa, normativ-huquqiy hujjat qabul qilishi mumkin.",
+      "2) Buyruqlar qaror qabul qilish yakka tartibda amalga oshiriladigan vazirlik yoki idoralar rahbarlari tomonidan qabul qilinadi.",
+      "3) Qarorlar qaror qabul qilish kollegial organlari tomonidan amalga oshiriladigan idoralar tomonidan qabul qilinadi.",
+      "4) Vazirliklarning hududiy organlari o‘z hududida amal qiladigan normativ-huquqiy hujjatlar qabul qilishga haqli.",
+      "5) Vazirliklar va idoralar qo‘shma qarorlar tarzida normativ-huquqiy hujjat qabul qila olmaydi."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 3",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-modda: vazirliklar va idoralar «agar ularga qonun hujjatlari, … Prezidentining farmonlari va qarorlari, … Vazirlar Mahkamasining qarorlari bilan … vakolatlar berilgan bo‘lsa», normativ-huquqiy hujjat qabul qilishi mumkin; buyruqlar — yakka tartibda qaror qabul qiladigan rahbarlar tomonidan, qarorlar — kollegial organli idoralar tomonidan qabul qilinadi. Demak, 1, 2, 3 — to‘g‘ri. 4-fikr xato: «tarkibiy bo‘linmalari hamda hududiy organlari normativ-huquqiy hujjatlar qabul qilishga haqli emas». 5-fikr xato: «qo‘shma qarorlar tarzida normativ-huquqiy hujjatlar qabul qilinishi mumkin».",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 14-modda: «Buyruqlar … yakka tartibda amalga oshiriladigan vazirlik yoki idoralar rahbarlari tomonidan qabul qilinadi. Qarorlar … kollegial organlari tomonidan amalga oshiriladigan idoralar tomonidan qabul qilinadi»; «…tarkibiy boʻlinmalari hamda hududiy organlari normativ-huquqiy hujjatlar qabul qilishga haqli emas»"
+  },
+  {
+   "id": 888,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; 22-modda bo‘yicha raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Normativ-huquqiy hujjat loyihasini tayyorlashni tashkil etishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Loyihani tayyorlash uchun ishlab chiquvchi ishchi guruh (komissiya) tashkil etishi mumkin.",
+      "2) Nodavlat tashkilotlar vakillari va fuqarolar ishchi guruh tarkibiga o‘z roziligi bilan kiritiladi.",
+      "3) Vazirliklar va idoralarning loyihalarni tayyorlashga doir ishlarini Vazirlar Mahkamasi muvofiqlashtiradi.",
+      "4) Qabul qilish huquqiga ega organ muqobil loyihalar tayyorlashni bir nechta tashkilotga topshirishi va eng yaxshi loyiha uchun tanlov o‘tkazishi mumkin.",
+      "5) Ishchi guruh tarkibiga faqat davlat organlarining xodimlari kiritilishi mumkin."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "22-modda: «…ishlab chiquvchi tomonidan ishchi guruh (komissiya) tashkil etilishi mumkin»; «nodavlat tashkilotlar vakillari, shuningdek fuqarolar o‘z roziligi bilan ishchi guruh (komissiya) tarkibiga kiritiladi»; organ «muqobil loyihalarini tayyorlashni bir nechta davlat organiga … topshirishga …, shuningdek … tanlovlar o‘tkazishga haqlidir». Demak, 1, 2, 4 — to‘g‘ri. 3-fikr xato: vazirliklar va idoralar, mahalliy organlar loyihalarini tayyorlash ishlarini «Adliya vazirligi» muvofiqlashtiradi. 5-fikr xato: tarkibga ilmiy tashkilotlar vakillari va fuqarolar ham kiritilishi mumkin.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 22-modda: «Vazirliklar va idoralarning, shuningdek mahalliy davlat hokimiyati organlarining normativ-huquqiy hujjatlar loyihalarini tayyorlashga doir ishlarini muvofiqlashtirish Oʻzbekiston Respublikasi Adliya vazirligi tomonidan amalga oshiriladi»; «nodavlat tashkilotlar vakillari, shuningdek fuqarolar oʻz roziligi bilan … kiritiladi»"
+  },
+  {
+   "id": 958,
+   "action": "rewrite",
+   "reason": "41-modda (orqaga qaytish kuchi) 1602-savol bilan takrorlanardi — 44-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) Germaniya fuqarosi Hans va fuqaroligi bo‘lmagan shaxs Rustam O‘zbekiston Respublikasi hududida yashamoqda. O‘zbekiston Respublikasining xalqaro shartnomasida boshqacha qoida nazarda tutilmagan. Yangi kuchga kirgan Vazirlar Mahkamasi qarorining amal qilishi ularga nisbatan qanday?",
+    "payload": {
+     "options": [
+      "faqat Hansga tatbiq etiladi",
+      "faqat Rustamga tatbiq etiladi",
+      "ikkalasiga ham tatbiq etiladi",
+      "ikkalasiga ham tatbiq etilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "44-modda: normativ-huquqiy hujjatning amal qilishi O‘zbekiston fuqarolari va yuridik shaxslariga, shuningdek «O‘zbekiston Respublikasi hududidagi chet el fuqarolari va fuqaroligi bo‘lmagan shaxslarga, agar … xalqaro shartnomasida boshqacha qoida nazarda tutilmagan bo‘lsa, tatbiq etiladi». Hans ham, Rustam ham O‘zbekiston hududida, shuning uchun qaror ikkalasiga ham tatbiq etiladi. Qolgan variantlar chet el fuqarolari yoki fuqaroligi bo‘lmagan shaxslardan birini asossiz chiqarib tashlaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 44-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 44-modda: «…Oʻzbekiston Respublikasi hududidagi chet el fuqarolari va fuqaroligi boʻlmagan shaxslarga, agar Oʻzbekiston Respublikasining xalqaro shartnomasida boshqacha qoida nazarda tutilmagan boʻlsa, tatbiq etiladi»"
+  },
+  {
+   "id": 959,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q edi, source_note bo‘sh edi; 36-modda bo‘yicha qayta rasmiylashtirildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Normativ-huquqiy hujjat turini uning rasmiy matnini imzolash orqali tasdiqlaydigan shaxsga moslashtiring.",
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasining qonuni",
+      "Qonunchilik palatasining qarori",
+      "Senatning qarori",
+      "Vazirlar Mahkamasining qarori"
+     ],
+     "right": [
+      "Qonunchilik palatasining Spikeri",
+      "O‘zbekiston Respublikasi Bosh vaziri",
+      "O‘zbekiston Respublikasi Prezidenti",
+      "Senatning Raisi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "36-modda: rasmiy matnni tasdiqlash «qonuniga nisbatan — O‘zbekiston Respublikasining Prezidenti; … Qonunchilik palatasining qaroriga nisbatan — … Spikeri; … Senatining qaroriga nisbatan — … Senatining Raisi; … Vazirlar Mahkamasining qaroriga nisbatan — … Bosh vaziri» tomonidan imzolash orqali amalga oshiriladi. Qonunni Qonunchilik palatasi Spikeri yoki Senat Raisi emas, Prezident imzolaydi; vazirlik hujjatini esa uni qabul qilgan organ rahbari imzolaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 36-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5408700 36-modda: «Oʻzbekiston Respublikasining qonuniga nisbatan — Oʻzbekiston Respublikasining Prezidenti; … Qonunchilik palatasining qaroriga nisbatan — … Spikeri; … Senatining qaroriga nisbatan — … Senatining Raisi; … Vazirlar Mahkamasining qaroriga nisbatan — … Bosh vaziri»"
+  },
+  {
+   "id": 960,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; muddat va uzaytirishni birlashtiruvchi hisob-kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Vazirlik qabul qilgan buyruq davlat ro‘yxatidan o‘tkazish uchun Adliya vazirligiga kelib tushdi. Buyruq qo‘shimcha o‘rganishni talab qildi va uni ko‘rib chiqish muddati qonunda ruxsat etilgan eng ko‘p muddatga uzaytirildi. Adliya vazirligi buyruqni kelib tushgan sanadan e’tiboran ko‘pi bilan necha kun ichida davlat ro‘yxatidan o‘tkazishi kerak?",
+    "payload": {
+     "options": [
+      "35 kun",
+      "40 kun",
+      "45 kun",
+      "60 kun"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "28-modda: vazirliklar va idoralar hujjatlarini davlat ro‘yxatidan o‘tkazish «kelib tushgan sanadan e’tiboran o‘ttiz kun ichida» amalga oshiriladi; qo‘shimcha o‘rganish talab qilinsa, «vazirliklar va idoralarning normativ-huquqiy hujjatlarini ko‘rib chiqish muddati esa o‘n besh kungacha uzaytirilishi mumkin». 30 + 15 = 45 kun. 35 kun — qonun, Prezident va VM hujjatlari loyihalari uchun besh kunlik uzaytirishni noto‘g‘ri qo‘llash natijasi; 40 va 60 kun qonunda yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 28-modda: «…davlat roʻyxatidan oʻtkazish ular kelib tushgan sanadan eʼtiboran oʻttiz kun ichida …»; «…vazirliklar va idoralarning normativ-huquqiy hujjatlarini koʻrib chiqish muddati esa oʻn besh kungacha uzaytirilishi mumkin»"
+  },
+  {
+   "id": 1089,
+   "action": "rewrite",
+   "reason": "37-moddadagi «huquqiy oqibatga olib kelmaydi» fakti 1744-kazus bilan takrorlanardi, 3-fikr («ma’muriy javobgar») ham noaniq edi — 26-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Normativ-huquqiy hujjat loyihasining huquqiy ekspertizasi jarayonida quyidagilardan qaysilari tekshiriladi?",
+    "payload": {
+     "statements": [
+      "1) loyihaning Konstitutsiya va qonunlarga muvofiqligi",
+      "2) loyihaning yuridik-texnik jihatdan rasmiylashtirish talablariga muvofiqligi",
+      "3) loyihani amalga oshirishning iqtisodiy samaradorligi",
+      "4) loyihada havola qiluvchi normalar qo‘llanilishining asosliligi va maqsadga muvofiqligi",
+      "5) loyiha matnining lingvistik sifati"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "26-modda: «Huquqiy ekspertiza jarayonida normativ-huquqiy hujjat loyihasining … Konstitutsiyasi va qonunlariga, … yuqoriroq yuridik kuchga ega bo‘lgan boshqa normativ-huquqiy hujjatlarga, yuridik-texnik jihatdan rasmiylashtirishning talablariga muvofiqligi, shu jumladan … havola qiluvchi normalar qo‘llanilishining asosliligi hamda maqsadga muvofiqligi tekshiriladi». Demak, 1, 2, 4 — to‘g‘ri. Iqtisodiy (3) va lingvistik (5) jihatlar 25-moddaga ko‘ra alohida, ixtiyoriy ekspertizalar predmeti.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 26-modda: «Huquqiy ekspertiza jarayonida normativ-huquqiy hujjat loyihasining … Konstitutsiyasi va qonunlariga, … yuridik-texnik jihatdan rasmiylashtirishning talablariga muvofiqligi, shu jumladan … havola qiluvchi normalar qoʻllanilishining asosliligi hamda maqsadga muvofiqligi tekshiriladi»"
+  },
+  {
+   "id": 1117,
+   "action": "rewrite",
+   "reason": "Barcha fikrlar to‘g‘ri bo‘lib, javob «1, 2, 3, 4» edi (diskriminatsiya yo‘q); xato fikrlar qo‘shilib qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Normativ-huquqiy hujjat yoki uning bir qismi qaysi hollarda o‘zining amal qilishini tugatadi?",
+    "payload": {
+     "statements": [
+      "1) hujjat qaysi muddatga mo‘ljallangan bo‘lsa, o‘sha muddat tugaganida",
+      "2) qonunda belgilangan tartibda Konstitutsiyaga muvofiq emas yoxud haqiqiy emas deb topilganda",
+      "3) uni qabul qilgan organ rahbari lavozimidan ozod etilganda",
+      "4) hujjat bekor qilinganda",
+      "5) hujjat qabul qilinganidan keyin besh yil o‘tganida"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "45-modda: hujjat «qaysi muddat yoki hodisa yuz berishi uchun mo‘ljallangan bo‘lsa, o‘sha muddat tugaganida …; … Konstitutsiyasiga muvofiq emas yoxud haqiqiy emas deb topilganda; … o‘z kuchini yo‘qotgan deb topilganda; … bekor qilinganda» amal qilishini tugatadi. Demak, 1, 2, 4 — to‘g‘ri. 3-fikr xato: rahbarning almashishi hujjat amalini tugatmaydi. 5-fikr xato: 43-moddaga ko‘ra, matnda boshqacha izoh bo‘lmasa, hujjat muddatsiz amal qiladi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 45-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 45-modda: «…oʻsha muddat tugaganida yoki hodisa yuz berganida; … Konstitutsiyasiga muvofiq emas yoxud haqiqiy emas deb topilganda; … oʻz kuchini yoʻqotgan deb topilganda; … bekor qilinganda»"
+  },
+  {
+   "id": 1437,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi va izohda 25-modda noto‘liq keltirilgan; raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Normativ-huquqiy hujjat loyihasi ekspertizasiga jalb qilinadigan ekspertlar va ularning xulosalari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Loyihani tayyorlashda bevosita ishtirok etmagan tashkilotlar va (yoki) shaxslar ekspert sifatida jalb qilinadi.",
+      "2) Ekspertizaga boshqa davlatlar va xalqaro tashkilotlardan olimlar jalb etilishi mumkin emas.",
+      "3) Ekspertlar baho berishda ekspertiza o‘tkazish topshirig‘ini bergan organning nuqtai nazari bilan bog‘liq bo‘lmaydi.",
+      "4) Ekspertlarning xulosalari ishlab chiquvchi uchun majburiy bo‘lib, ularni inobatga olmaslikka yo‘l qo‘yilmaydi.",
+      "5) Xulosaning inobatga olinmagan bandlari yuzasidan tushuntirishlar berilgan holda ma’lumotnoma tayyorlanadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda: «Normativ-huquqiy hujjat loyihasini tayyorlashda bevosita ishtirok etmagan tashkilotlar va (yoki) shaxslar ekspertlar sifatida jalb qilinadi»; ekspertlar «mustaqildir va … topshirig‘ini bergan organning nuqtai nazari bilan bog‘liq bo‘lmaydi»; «Xulosaning inobatga olinmagan bandlari yuzasidan … ma’lumotnoma tayyorlanadi». Demak, 1, 3, 5 — to‘g‘ri. 2-fikr xato: boshqa davlatlar va xalqaro tashkilotlardan olimlar jalb etilishi mumkin. 4-fikr xato: xulosalar «tavsiya xususiyatiga ega».",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 25-modda: «…bevosita ishtirok etmagan tashkilotlar va (yoki) shaxslar ekspertlar sifatida jalb qilinadi. … boshqa davlatlar hamda xalqaro tashkilotlardan olimlar va mutaxassislar jalb etilishi mumkin»; «Ekspertlarning … xulosalari tavsiya xususiyatiga ega»"
+  },
+  {
+   "id": 1479,
+   "action": "rewrite",
+   "reason": "Bob sonini so‘rovchi va «58 modda» deb eskirgan ma’lumot bergan savol edi (amaldagi tahrirda 60 modda); mazmunli 9-modda savoliga almashtirildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Nuqtalar o‘rniga mos javobni tanlang: «O‘zbekiston Respublikasining qonunlari huquqiy prinsiplar va normalarni mustahkamlovchi, birlashtiruvchi, tizimlashtiruvchi, shuningdek ijtimoiy munosabatlar eng muhim sohasining huquqiy jihatdan kompleks tartibga solinishini ta’minlovchi ___ tarzida qabul qilinishi mumkin.»",
+    "payload": {
+     "options": [
+      "konstitutsiyaviy qonunlar",
+      "kodekslar",
+      "qonunlar to‘plamlari",
+      "Oliy Majlis qarorlari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: qonunlar «… kompleks tartibga solinishini ta’minlovchi kodekslar tarzida qabul qilinishi mumkin». Konstitutsiyaviy qonunlar tarzida esa Konstitutsiyaga o‘zgartish va qo‘shimchalar kiritishni nazarda tutuvchi qonunlar qabul qilinadi. Oliy Majlis palatalarining qarorlari (10-modda) va «qonunlar to‘plamlari» qonun shakli sifatida 9-moddada ko‘rsatilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 9-modda: «Oʻzbekiston Respublikasining qonunlari huquqiy prinsiplar va normalarni mustahkamlovchi, birlashtiruvchi, tizimlashtiruvchi, shuningdek … kompleks tartibga solinishini taʼminlovchi kodekslar tarzida qabul qilinishi mumkin»"
+  },
+  {
+   "id": 1552,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz va shartsiz edi; istisno sharti ko‘rsatilgan kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Vazirlikka Vazirlar Mahkamasi qarori loyihasini tayyorlash topshirildi. Prezident hujjatlarida, Oliy Majlis palatalarining qarorlarida va Vazirlar Mahkamasi hujjatlarida bu loyiha uchun boshqa muddat belgilanmagan. Loyihani tayyorlash va Vazirlar Mahkamasiga kiritish muddati qanday belgilanishi mumkin?",
+    "payload": {
+     "options": [
+      "bir oydan kam bo‘lmagan muddat",
+      "uch oydan kam bo‘lmagan muddat",
+      "o‘n besh kundan kam bo‘lmagan muddat",
+      "ikki oydan kam bo‘lmagan muddat"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: loyihani tayyorlash hamda Qonunchilik palatasiga, Prezident Administratsiyasiga va Vazirlar Mahkamasiga kiritish muddati, agar Prezident hujjatlarida, palatalar qarorlarida va VM hujjatlarida boshqa muddat belgilanmagan bo‘lsa, «ikki oydan kam etib belgilanishi mumkin emas». Uch oy — 40-moddadagi tadbirkorlikka oid hujjatlar kuchga kirish muddati; o‘n besh kun — 24-moddadagi portal muhokamasining eng kam muddati; bir oy qonunda yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 21-modda: «…agar Oʻzbekiston Respublikasi Prezidentining hujjatlarida, … palatalarining qarorlari va … Vazirlar Mahkamasining hujjatlarida boshqa muddat belgilanmagan boʻlsa, ikki oydan kam etib belgilanishi mumkin emas»"
+  },
+  {
+   "id": 1594,
+   "action": "rewrite",
+   "reason": "24-moddadagi 15 kunlik muddat 2309 va 3226-savollarda ham so‘raladi — takror fakt 19-moddaga ko‘chirildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Nuqtalar o‘rniga mos javobni tanlang: «Normativ-huquqiy hujjatlar qabul qilish huquqiga ega bo‘lgan organlar normativ-huquqiy hujjatlar loyihalarini tayyorlashning joriy (yarim yillik va yillik) hamda istiqbolga (___) mo‘ljallangan rejalarini (dasturlarini) ishlab chiqishi va tasdiqlashi mumkin.»",
+    "payload": {
+     "options": [
+      "ikki yildan ortiq muddatga",
+      "bir yildan ortiq muddatga",
+      "uch yildan ortiq muddatga",
+      "besh yildan ortiq muddatga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-modda: organlar loyihalarni tayyorlashning «joriy (yarim yillik va yillik) hamda istiqbolga (bir yildan ortiq muddatga) mo‘ljallangan rejalarini (dasturlarini) ishlab chiqishi va tasdiqlashi mumkin». Ikki, uch va besh yil qonunda istiqbol rejalari uchun belgilanmagan (besh yil — 35-moddadagi qonunning tartibga solish ta’sirini baholash muddati). Bunday rejalar organlarning rasmiy veb-saytlarida majburiy e’lon qilinadi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 19-modda: «…joriy (yarim yillik va yillik) hamda istiqbolga (bir yildan ortiq muddatga) moʻljallangan rejalarini (dasturlarini) ishlab chiqishi va tasdiqlashi mumkin»"
+  },
+  {
+   "id": 1602,
+   "action": "rewrite",
+   "reason": "Stem «Bu mumkinmi?» kontekstsiz edi, sanalar va istisno sharti yo‘q edi; aniq kazusga aylantirildi, 41-modda ikki qismini tekshiradi",
+   "new": {
+    "type": "case",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Qonun bilan muayyan huquqbuzarlik uchun jarima miqdori ikki baravar oshirildi. Qonun matnida uning amalga kiritilguniga qadar yuzaga kelgan munosabatlarga ham tatbiq etilishi to‘g‘ridan-to‘g‘ri yozib qo‘yilgan. Davlat organi yangi jarimani qonun kuchga kirishidan oldin sodir etilgan huquqbuzarlik uchun qo‘llamoqchi. Bu mumkinmi?",
+    "payload": {
+     "options": [
+      "Mumkin — qonunda bunday tatbiq to‘g‘ridan-to‘g‘ri nazarda tutilgan",
+      "Mumkin — agar ish bo‘yicha sud qarori hali chiqarilmagan bo‘lsa",
+      "Mumkin emas — javobgarlik og‘irlashganda bunday kuch berish taqiqlanadi",
+      "Mumkin emas — qonunlarga hech qachon va hech qanday holda orqaga qaytish kuchi berilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "41-modda: qonun amalga kiritilguniga qadar yuzaga kelgan munosabatlarga «qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan hollardagina tatbiq etiladi», biroq «yengilroq javobgarlikka sabab bo‘lgan xatti-harakatlarni sodir etganlik uchun … javobgarligini joriy etish yoxud kuchaytirish nazarda tutilsa, … qonunga orqaga qaytish kuchini berishga yo‘l qo‘yilmaydi». Jarima oshirilgani — javobgarlikning kuchaytirilishi, shuning uchun qonundagi to‘g‘ridan-to‘g‘ri ko‘rsatma ham yordam bermaydi. «Hech qachon berilmaydi» varianti xato: boshqa hollarda qonunda to‘g‘ridan-to‘g‘ri nazarda tutilsa, orqaga qaytish kuchi berilishi mumkin. Sud qarorining chiqmaganligi ahamiyatga ega emas.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 41-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 41-modda: «…javobgarligini joriy etish yoxud kuchaytirish nazarda tutilsa, shuningdek agar qonunning qoʻllanilishi natijasida … moddiy zarar yetkaziladigan boʻlsa, qonunga orqaga qaytish kuchini berishga yoʻl qoʻyilmaydi»"
+  },
+  {
+   "id": 1605,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 42-moddasi) Normativ-huquqiy hujjatning makon bo‘yicha amal qilishi nima bilan belgilanadi?",
+    "payload": {
+     "options": [
+      "uni qabul qilgan organning yurisdiksiyasi bilan",
+      "hujjat turining yuridik kuchi va maqomi bilan",
+      "Adliya vazirligining alohida qarori bilan",
+      "hududdagi aholi soni va uning ma’muriy maqomi bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "42-modda: «Normativ-huquqiy hujjatning makon bo‘yicha amal qilishi normativ-huquqiy hujjatni qabul qilgan organning yurisdiksiyasi bilan belgilanadi.» Qabul qilgan organ makon bo‘yicha amal qilish doirasini cheklab qo‘yishi ham mumkin. Yuridik kuch hujjatlarning o‘zaro nisbatini (18-modda) belgilaydi; Adliya vazirligi qarori va aholi soni mezon emas.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 42-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5408700 42-modda: «Normativ-huquqiy hujjatning makon boʻyicha amal qilishi normativ-huquqiy hujjatni qabul qilgan organning yurisdiksiyasi bilan belgilanadi»"
+  },
+  {
+   "id": 1674,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) O‘zbekiston Respublikasining u yoki bu sohadagi milliy manfaatlarini ta’minlash maqsadlari, vazifalari, prinsiplari va asosiy yo‘nalishlarini qaysi hujjat belgilaydi?",
+    "payload": {
+     "options": [
+      "Konsepsiya",
+      "Strategiya",
+      "Doktrina",
+      "Dastur (“yo‘l xaritasi”)"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Doktrina O‘zbekiston Respublikasining u yoki bu sohadagi milliy manfaatlarini ta’minlash maqsadlari, vazifalari, prinsiplari va asosiy yo‘nalishlarini belgilaydi.» Konsepsiya — davlat siyosatining ustuvorliklari va mexanizmlarini, strategiya — o‘rta va uzoq muddatli rivojlanish yo‘nalishlarini, dastur — maqsadlarga erishishni ta’minlovchi tadbirlar tizimini belgilaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 17-modda: «Doktrina Oʻzbekiston Respublikasining u yoki bu sohadagi milliy manfaatlarini taʼminlash maqsadlari, vazifalari, prinsiplari va asosiy yoʻnalishlarini belgilaydi»"
+  },
+  {
+   "id": 1705,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q edi, to‘g‘ri variant boshqalaridan farqli shaklda edi; variantlar bir xil grammatik shaklga keltirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 40-moddasi) Agar normativ-huquqiy hujjatning o‘zida kechroq muddat ko‘rsatilmagan bo‘lsa, u qachondan e’tiboran kuchga kiradi?",
+    "payload": {
+     "options": [
+      "imzolangan kundan e’tiboran",
+      "qabul qilingan kundan e’tiboran",
+      "davlat ro‘yxatidan o‘tkazilgan kundan e’tiboran",
+      "rasmiy e’lon qilingan kundan e’tiboran"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "40-modda: «Normativ-huquqiy hujjatlar, agar hujjatlarning o‘zida kechroq muddat ko‘rsatilmagan bo‘lsa, rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi.» Imzolash, qabul qilish va davlat ro‘yxatidan o‘tkazish kuchga kirish lahzasi emas: 38-moddaga ko‘ra e’lon qilinish qo‘llanishning majburiy shartidir.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 40-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5408700 40-modda: «Normativ-huquqiy hujjatlar, agar hujjatlarning oʻzida kechroq muddat koʻrsatilmagan boʻlsa, rasmiy eʼlon qilingan kundan eʼtiboran kuchga kiradi»"
+  },
+  {
+   "id": 1708,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Nuqtalar o‘rniga mos javobni tanlang: «___ davlat organlari va tashkilotlarning, ular tarkibiy bo‘linmalarining maqomini, asosiy vazifalarini, funksiyalarini, huquq va majburiyatlarini, faoliyatini tashkil etish tartibini belgilaydi.»",
+    "payload": {
+     "options": [
+      "Reglament",
+      "Yo‘riqnoma",
+      "Qoidalar",
+      "Nizom"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-modda: «Nizom davlat organlari va tashkilotlarning, ular tarkibiy bo‘linmalarining maqomini, asosiy vazifalarini, funksiyalarini, huquq va majburiyatlarini, faoliyatini tashkil etish tartibini … belgilaydi.» Reglament — ish tartibi va ma’muriy tartib-taomillarni, yo‘riqnoma — normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlarini, qoidalar — faoliyatga doir talablarni belgilaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5408700 17-modda: «Nizom davlat organlari va tashkilotlarning, ular tarkibiy boʻlinmalarining maqomini, asosiy vazifalarini, funksiyalarini, huquq va majburiyatlarini, faoliyatini tashkil etish tartibini … belgilaydi»"
+  },
+  {
+   "id": 1744,
+   "action": "rewrite",
+   "reason": "Kazusda manba qavsi yo‘q, ismlar/aniq subyekt yo‘q edi, to‘g‘ri variant boshqalaridan farq qilardi; 37-modda ikki qismini tekshiradigan qilib qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Vazirlik tadbirkorlar uchun yangi talab belgilovchi buyruq qabul qildi va uni davlat ro‘yxatidan o‘tkazmasdan o‘z veb-saytida joylab, amalga kiritdi. «Baraka» MChJ bu talabni bajarmagani uchun vazirlik unga nisbatan chora ko‘rdi. Vaziyatga to‘g‘ri baho bering.",
+    "payload": {
+     "options": [
+      "Buyruq vazirlik veb-saytida e’lon qilingani sababli kuchga kirgan, ko‘rilgan chora qonuniy",
+      "Buyruq huquqiy oqibat keltirmaydi, mas’ul mansabdor shaxslar ma’muriy javobgar bo‘ladi",
+      "Buyruq qonuniy, vazirlik uni faqat o‘n kun ichida ro‘yxatdan o‘tkazishi lozim",
+      "Buyruq huquqiy oqibat keltirmaydi, ammo mansabdor shaxslar javobgarlikka tortilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "37-modda: «Vazirliklar va idoralarning davlat ro‘yxatidan o‘tkazilmagan normativ-huquqiy hujjatlari … asos bo‘lib xizmat qilishi mumkin emas hamda huquqiy oqibatlarga olib kelmaydi»; «mansabdor shaxslari davlat ro‘yxatidan o‘tkazilmagan normativ-huquqiy hujjatlarni amalga kiritganlik uchun … ma’muriy javobgarlikka tortiladi». Veb-saytda joylash davlat ro‘yxatini almashtirmaydi. O‘n kunlik muddat — hujjatni Adliya vazirligiga taqdim etish muddati, u ro‘yxatdan o‘tmagan hujjatni amalga kiritishga ruxsat bermaydi. To‘rtinchi variant javobgarlik haqidagi normani inkor etadi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 37-modda: «…davlat roʻyxatidan oʻtkazilmagan normativ-huquqiy hujjatlari … asos boʻlib xizmat qilishi mumkin emas hamda huquqiy oqibatlarga olib kelmaydi»; «…amalga kiritganlik uchun … maʼmuriy javobgarlikka tortiladi»"
+  },
+  {
+   "id": 1771,
+   "action": "rewrite",
+   "reason": "«Uchta asosiy xususiyat» qonunda emas, darslik talqini edi va fikrlar raqamlanmagan; 3-moddadagi ta’rif matniga bog‘landi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) 3-moddadagi ta’rifga ko‘ra quyidagilardan qaysilari normativ-huquqiy hujjatning belgilari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) qonunchilikka muvofiq qabul qilingan rasmiy hujjat",
+      "2) umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilash, o‘zgartirish yoki bekor qilishga qaratilgan",
+      "3) muayyan shaxsga nisbatan bir martalik qo‘llaniladi",
+      "4) albatta muayyan muddatga qabul qilinadi",
+      "5) faqat Oliy Majlis tomonidan qabul qilinadi"
+     ],
+     "options": [
+      "1, 3",
+      "1, 2",
+      "2, 4",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «Normativ-huquqiy hujjat qonunchilikka muvofiq qabul qilingan, umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilashga, o‘zgartirishga yoki bekor qilishga qaratilgan rasmiy hujjatdir.» Demak, 1 va 2 — to‘g‘ri. 3-fikr xato: bir martalik, muayyan shaxsga qaratilgan hujjat yakka tartibdagi (individual) hujjatdir. 4-fikr xato: 43-moddaga ko‘ra hujjat, odatda, muddatsiz amal qiladi. 5-fikr xato: 4-moddaga ko‘ra NHH ni Prezident, VM, vazirliklar va mahalliy organlar ham qabul qiladi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 3-modda: «Normativ-huquqiy hujjat qonunchilikka muvofiq qabul qilingan, umummajburiy davlat koʻrsatmalari sifatida huquqiy normalarni belgilashga, oʻzgartirishga yoki bekor qilishga qaratilgan rasmiy hujjatdir»"
+  },
+  {
+   "id": 1836,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz, to‘g‘ri variant eng uzun edi; kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Vazirlik Vazirlar Mahkamasi qarori loyihasini kelishish uchun davlat qo‘mitasiga yubordi. Qo‘mita loyihani belgilangan muddatda ko‘rib chiqmadi; kechikishga qo‘mitaning bo‘lim boshlig‘i sababchi bo‘lgani aniqlandi. Kelishish muddati buzilgani uchun ijro intizomi doirasida kim shaxsan javobgar bo‘ladi?",
+    "payload": {
+     "options": [
+      "qo‘mitaning bo‘lim boshlig‘i",
+      "ishlab chiquvchi vazirlik rahbari",
+      "qo‘mitaning rahbari",
+      "Adliya vazirligining mas’ul xodimi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "31-modda: «Kelishish uchun olingan normativ-huquqiy hujjat loyihasini ko‘rib chiqish muddatlarining buzilishiga yo‘l qo‘ygan manfaatdor davlat organining va tashkilotning rahbari … ijro intizomi doirasida shaxsan javobgar bo‘ladi.» Qonun shaxsiy javobgarlikni bo‘lim boshlig‘iga emas, manfaatdor organ rahbariga yuklaydi. Ishlab chiquvchi va Adliya vazirligi xodimlari kelishishni kechiktirgan tomon emas. Kelishish ustidan umumiy nazoratni esa Vazirlar Mahkamasi amalga oshiradi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 31-modda: «…koʻrib chiqish muddatlarining buzilishiga yoʻl qoʻygan manfaatdor davlat organining va tashkilotning rahbari … ijro intizomi doirasida shaxsan javobgar boʻladi»"
+  },
+  {
+   "id": 1844,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; 48–50-moddalardagi vakolatlarni farqlaydigan raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 50-moddasi) Quyidagilardan qaysilari Adliya vazirligining normativ-huquqiy hujjatlar ijrosini tashkil etishga doir vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) ijro masalalari yuzasidan davlat organlari va tashkilotlarga tushuntirishlar berish",
+      "2) davlat boshqaruvi organlari tomonidan ijro etilishi monitoringi va tahlilini o‘tkazish",
+      "3) qonunlarni ijro etish uchun javobgarlik yuklatiladigan vazirliklar va mansabdor shaxslarni belgilash",
+      "4) ijro intizomiga rioya etilishini o‘rganib, Prezident va Vazirlar Mahkamasiga axborot-tahliliy hujjatlar tayyorlash",
+      "5) Konstitutsiya va qonunlarning butun respublika hududida ijrosini tashkil etish va ta’minlash"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "50-modda: Adliya vazirligi «ijro etilishi masalalari yuzasidan davlat organlari va tashkilotlarga tushuntirishlar beradi», «ijro etilishi monitoringi va tahlilini o‘tkazadi», ijro intizomini o‘rganib, «Prezidentiga va … Vazirlar Mahkamasiga kiritish uchun axborot-tahliliy hujjatlarni tayyorlaydi». Demak, 1, 2, 4 — to‘g‘ri. 3-fikr — 49-moddaga ko‘ra Vazirlar Mahkamasi vakolati. 5-fikr — 48-moddaga ko‘ra ham Vazirlar Mahkamasi vakolati.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 50-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 50-modda: «…tushuntirishlar beradi …; … ijro etilishi monitoringi va tahlilini oʻtkazadi …; … Prezidentiga va … Vazirlar Mahkamasiga kiritish uchun axborot-tahliliy hujjatlarni tayyorlaydi»"
+  },
+  {
+   "id": 1916,
+   "action": "rewrite",
+   "reason": "Barcha fikrlar to‘g‘ri bo‘lib, javob «1, 2, 3, 4» edi; 6-moddaning amaldagi tahriri (O‘RQ-1166) hisobga olinib, xato fikrlar bilan qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Amaldagi tahrirga ko‘ra quyidagilardan qaysilari normativ-huquqiy hujjatlarning turlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Oliy Majlis palatalarining qarorlari",
+      "2) Prezident Administratsiyasi Rahbarining farmoyishlari",
+      "3) Oliy sud Plenumining qarorlari",
+      "4) vazirliklar va idoralarning buyruqlari hamda qarorlari",
+      "5) Konstitutsiyaviy sudning xulosalari"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda (2026-yil 14-avgustdagi O‘RQ-1166-son bilan to‘ldirilgan): NHH turlari — Konstitutsiya; qonunlar; «Oliy Majlisi palatalarining qarorlari»; Prezidentning farmonlari va qarorlari; «Prezidenti Administratsiyasi Rahbarining farmoyishlari»; Vazirlar Mahkamasining qarorlari; «vazirliklar va idoralarning buyruqlari hamda qarorlari»; mahalliy davlat hokimiyati organlarining qarorlari. Demak, 1, 2, 4 — to‘g‘ri. Oliy sud Plenumi qarorlari va Konstitutsiyaviy sud xulosalari 6-moddadagi ro‘yxatda yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 6-modda: «…Oliy Majlisi palatalarining qarorlari; … Prezidentining farmonlari va qarorlari; … Prezidenti Administratsiyasi Rahbarining farmoyishlari; … vazirliklar va idoralarning buyruqlari hamda qarorlari» (6-modda O‘RQ-1166 bilan to‘ldirilgan)"
+  },
+  {
+   "id": 1948,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Adliya vazirligining hududiy bo‘linmasi tuman hokimi qarori loyihasining huquqiy ekspertizasini qancha muddatda o‘tkazadi?",
+    "payload": {
+     "options": [
+      "ikki ish kuni ichida",
+      "o‘n kun ichida",
+      "besh ish kuni ichida",
+      "o‘n besh kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "28-modda: Adliya vazirligining hududiy bo‘linmalari tomonidan «xalq deputatlari viloyat, tuman, (shahar) Kengashi qarorlari loyihalarining huquqiy ekspertizasi — ikki ish kuni ichida; viloyat, tuman, (shahar) hokimi qarorlari loyihalarining huquqiy ekspertizasi — besh ish kuni ichida o‘tkaziladi». Ikki ish kuni — Kengash qarorlari uchun; o‘n kun — qonun, Prezident va VM hujjatlari loyihalari uchun; o‘n besh kun — vazirlik hujjatlarini ko‘rib chiqishni uzaytirish chegarasi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 28-modda: «…viloyat, tuman, (shahar) hokimi qarorlari loyihalarining huquqiy ekspertizasi — besh ish kuni ichida oʻtkaziladi»"
+  },
+  {
+   "id": 2101,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; kazus shakliga o‘tkazildi, chalg‘ituvchilar 15-moddaning boshqa qismlaridan olindi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Vazirlik qayta nomlandi. Uning ilgarigi nomi ko‘rsatilgan buyruqlarining tegishli qismiga hali o‘zgartirish kiritilmagan. Bu buyruqlarning amal qilishi qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "o‘zgartirish kiritilgunga qadar amal qilishi to‘xtatib turiladi",
+      "qayta nomlangan vazirlikka nisbatan to‘liq hajmda tatbiq etiladi",
+      "yuqori turuvchi organ tasdiqlaganidan keyingina tatbiq etiladi",
+      "qayta nomlangan kundan e’tiboran o‘z kuchini yo‘qotgan hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «Bunday o‘zgartirishlar yoxud qo‘shimchalar kiritilguniga qadar ilgarigi nomni o‘z ichiga olgan normativ-huquqiy hujjatlarning amal qilishi qayta nomlangan vazirlikka yoki idoraga nisbatan to‘liq hajmda tatbiq etiladi.» Qonun amal qilishni to‘xtatib turish, yuqori organ tasdig‘i yoki kuchini yo‘qotishni nazarda tutmaydi. Yuqori turuvchi organga vakolat o‘tishi faqat vazirlik tugatilgan yoki huquq vorisga berilmagan holda (15-modda ikkinchi qismi) yuz beradi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 15-modda: «…kiritilguniga qadar ilgarigi nomni oʻz ichiga olgan normativ-huquqiy hujjatlarning amal qilishi qayta nomlangan vazirlikka yoki idoraga nisbatan toʻliq hajmda tatbiq etiladi»"
+  },
+  {
+   "id": 2159,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; tashabbuskor subyekt ko‘rsatilgan kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Senatning qo‘mitasi 2021-yil 1-martda kuchga kirgan qonunning samaradorligini aniqlash uchun uning tartibga solish ta’sirini baholash tashabbusi bilan chiqmoqchi. Qonunga ko‘ra bunday baholash qonun kuchga kirgan kundan e’tiboran qancha vaqt o‘tgach o‘tkazilishi mumkin?",
+    "payload": {
+     "options": [
+      "ikki yil o‘tgach",
+      "uch yil o‘tgach",
+      "o‘n yil o‘tgach",
+      "besh yil o‘tgach"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "35-modda: «Qonun kuchga kirgan kundan e’tiboran besh yil o‘tgach, mas’ul davlat organlarining va … Oliy Majlisi palatalari qo‘mitalarining tashabbusiga ko‘ra … qonunning tartibga solish ta’siri baholashdan o‘tkazilishi mumkin.» Ikki, uch va o‘n yil qonunda belgilanmagan. Jarayonga fuqarolik jamiyati institutlari ham jalb etilishi mumkin.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 35-modda: «Qonun kuchga kirgan kundan eʼtiboran besh yil oʻtgach, masʼul davlat organlarining va … Oliy Majlisi palatalari qoʻmitalarining tashabbusiga koʻra … tartibga solish taʼsiri baholashdan oʻtkazilishi mumkin»"
+  },
+  {
+   "id": 2309,
+   "action": "rewrite",
+   "reason": "15 kunlik muddat 1594 va 3226-savollar bilan takrorlanardi; 24-moddaning boshqa normalariga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Normativ-huquqiy hujjatlar loyihalarining portaldagi jamoatchilik muhokamasi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ishlab chiquvchi loyihani portalga uni normativ-huquqiy hujjat qabul qiluvchi organga kiritishdan oldin joylashtiradi.",
+      "2) Portaldagi muhokama muddatini Adliya vazirligi belgilaydi.",
+      "3) Kelib tushgan takliflar rad etilgan taqdirda ishlab chiquvchi rad etish sababini asoslashi shart.",
+      "4) Takliflarni hisobga olish loyihani qabul qilingan takliflarga muvofiq maromiga yetkazish yo‘li bilan amalga oshiriladi.",
+      "5) Jamoatchilik muhokamasi natijalari Adliya vazirligiga taqdim etilmaydi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "24-modda: «Ishlab chiquvchi normativ-huquqiy hujjat loyihasini portalga uni … qabul qiluvchi organga kiritishdan oldin joylashtiradi»; takliflarni hisobga olish «loyihani maromiga yetkazish yo‘li bilan» amalga oshiriladi; «rad etilgan taqdirda, ishlab chiquvchi ularni rad etish sababini asoslashi shart». Demak, 1, 3, 4 — to‘g‘ri. 2-fikr xato: muhokama muddatini ishlab chiquvchining o‘zi belgilaydi (kamida o‘n besh kun). 5-fikr xato: natijalar Adliya vazirligiga (huquqiy ekspertiza uchun) kiritiladi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 24-modda: «Ishlab chiquvchi normativ-huquqiy hujjat loyihasini portalga uni … qabul qiluvchi organga kiritishdan oldin joylashtiradi»; «Ishlab chiquvchi … muhokamasi muddatini … belgilaydi»; «…rad etilgan taqdirda, ishlab chiquvchi ularni rad etish sababini asoslashi shart»"
+  },
+  {
+   "id": 2337,
+   "action": "rewrite",
+   "reason": "Manba ikki moddaga ishora qilardi va stemda yo‘q edi, to‘g‘ri javob kalit so‘z bilan bilinib qolardi; 33-modda bo‘yicha raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Normativ-huquqiy hujjatni qabul qilish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Normativ-huquqiy hujjat davlat tilida qabul qilinadi, zarur bo‘lganda boshqa tillarga tarjima qilinishi mumkin.",
+      "2) Davlat tilidagi matn bilan boshqa tildagi matn o‘rtasida tafovut bo‘lsa, keyinroq e’lon qilingan matn qo‘llaniladi.",
+      "3) Qoidalari qonunda aks etgan qonunosti hujjatlari o‘z kuchini yo‘qotgan deb topilishi lozim.",
+      "4) Normativ-huquqiy hujjat ko‘rib chiqilganidan so‘ng qabul qilish huquqiga ega bo‘lgan organ tomonidan qabul qilinadi.",
+      "5) Normativ-huquqiy hujjat davlat tili va rus tilida bir vaqtda qabul qilinishi shart."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "33-modda: hujjat «ko‘rib chiqilganidan so‘ng … organ tomonidan qabul qilinadi»; «Qoidalari qonunda aks etgan qonunosti hujjatlari o‘z kuchini yo‘qotgan deb topilishi lozim»; hujjat «davlat tilida qabul qilinadi. Zarur bo‘lganda u boshqa tillarga tarjima qilinishi mumkin». Demak, 1, 3, 4 — to‘g‘ri. 2-fikr xato: tafovut bo‘lsa, «davlat tilidagi matni qo‘llaniladi». 5-fikr xato: ikki tilda qabul qilish majburiyati yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 33-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 33-modda: «Davlat tilidagi normativ-huquqiy hujjat matni bilan uning boshqa tildagi matni oʻrtasida tafovut boʻlgan taqdirda, normativ-huquqiy hujjatning davlat tilidagi matni qoʻllaniladi»; «Qoidalari qonunda aks etgan qonunosti hujjatlari oʻz kuchini yoʻqotgan deb topilishi lozim»"
+  },
+  {
+   "id": 2345,
+   "action": "rewrite",
+   "reason": "40-moddadagi «kamida uch oy» fakti 305-savol bilan takrorlanardi — 56-moddaga ko‘chirildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 56-moddasi) Nuqtalar o‘rniga mos javobni tanlang: «Normativ-huquqiy hujjatlarni davlat hisobiga olishni amalga oshirish tartibi ___ tomonidan belgilanadi.»",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Prezidenti Administratsiyasi",
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "Oliy Majlis Qonunchilik palatasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "56-modda: «Normativ-huquqiy hujjatlarni davlat hisobiga olishni amalga oshirish tartibi O‘zbekiston Respublikasi Adliya vazirligi tomonidan belgilanadi.» Davlat hisobiga olish hujjatlarni markazlashtirilgan tarzda yig‘ish, hisobga olish va fondlarini yaratishni o‘z ichiga oladi. Vazirlar Mahkamasi, Prezident Administratsiyasi va Qonunchilik palatasiga bu vakolat berilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 56-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 56-modda: «Normativ-huquqiy hujjatlarni davlat hisobiga olishni amalga oshirish tartibi Oʻzbekiston Respublikasi Adliya vazirligi tomonidan belgilanadi»"
+  },
+  {
+   "id": 2352,
+   "action": "rewrite",
+   "reason": "Ta’rif 34-moddaning amaldagi tahririga (O‘RQ-1127) mos emas edi, to‘g‘ri variant boshqalaridan keskin farq qilardi; chalg‘ituvchilar shu qonunning boshqa moddalaridan olindi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Huquqiy eksperimentning qonundagi ta’rifiga mos variantni aniqlang.",
+    "payload": {
+     "options": [
+      "hujjat loyihasining qabul qilinishi natijasida yuzaga kelishi mumkin bo‘lgan ehtimoliy oqibatlarni va tartibga solish maqsadlariga erishilishini baholashga qaratilgan chora-tadbirlar majmui",
+      "hujjat yoki huquqiy normaning samaradorligini muayyan hudud va (yoki) shaxslar doirasida, belgilangan vaqt oralig‘ida sinovdan o‘tkazish bilan bog‘liq chora-tadbirlar majmui",
+      "hujjat loyihasini portalda jamoatchilik muhokamasiga qo‘yish va kelib tushgan fikr-mulohazalar hamda takliflarni umumlashtirish bilan bog‘liq chora-tadbirlar majmui",
+      "normativ-huquqiy hujjatlarni markazlashtirilgan tarzda yig‘ish, hisobga olish va ularning fondlarini yaratish bilan bog‘liq chora-tadbirlar majmui"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "34-modda (2026-yil 27-martdagi O‘RQ-1127-son tahririda): «Huquqiy eksperiment normativ-huquqiy hujjatning yoki huquqiy normaning samaradorligini amalda muayyan hududda va (yoki) shaxslar doirasi bo‘yicha cheklangan holda, belgilangan vaqt oralig‘ida sinovdan … o‘tkazish bilan bog‘liq chora-tadbirlar majmuidir.» Birinchi variant — tartibga solish ta’sirini baholash (35-modda), uchinchisi — jamoatchilik muhokamasi (24-modda), to‘rtinchisi — davlat hisobiga olish (56-modda).",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 34-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 34-modda: «Huquqiy eksperiment normativ-huquqiy hujjatning yoki huquqiy normaning samaradorligini amalda muayyan hududda va (yoki) shaxslar doirasi boʻyicha cheklangan holda, belgilangan vaqt oraligʻida sinovdan … oʻtkazish bilan bogʻliq chora-tadbirlar majmuidir» (O‘RQ-1127 tahririda)"
+  },
+  {
+   "id": 2437,
+   "action": "rewrite",
+   "reason": "36-modda (VM qarorini Bosh vazir imzolashi) 959-savol bilan takrorlanardi — 13-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Vazirlar Mahkamasi qarorlar tarzidagi normativ-huquqiy hujjatlarni quyidagilardan qaysilari asosida hamda ularni ijro etish uchun qabul qiladi?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining Konstitutsiyasi va qonunlari",
+      "2) Oliy Majlis palatalarining qarorlari",
+      "3) Prezidentning farmonlari va qarorlari",
+      "4) vazirliklar va idoralarning buyruqlari",
+      "5) viloyat hokimlarining qarorlari"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: Vazirlar Mahkamasi «Konstitutsiyasi va qonunlari, … Oliy Majlisi palatalarining qarorlari, … Prezidentining farmonlari va qarorlari asosida hamda ularni ijro etish uchun qarorlar tarzida normativ-huquqiy hujjatlar qabul qiladi». Demak, 1, 2, 3 — to‘g‘ri. Vazirlik buyruqlari (4) va hokim qarorlari (5) yuridik kuchi bo‘yicha VM qarorlaridan quyida turadi, ular VM qarori uchun asos bo‘lmaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 13-modda: «…Konstitutsiyasi va qonunlari, … Oliy Majlisi palatalarining qarorlari, … Prezidentining farmonlari va qarorlari asosida hamda ularni ijro etish uchun qarorlar tarzida normativ-huquqiy hujjatlar qabul qiladi»"
+  },
+  {
+   "id": 2512,
+   "action": "rewrite",
+   "reason": "Fikrlar raqamlanmagan, 3-fikr (maxsus vakolat) 3372-savol bilan takrorlanardi; 18-moddaning boshqa qismlari bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Normativ-huquqiy hujjatlarning o‘zaro nisbati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Hujjatlar o‘rtasida tafovut bo‘lsa, yuqoriroq yuridik kuchga ega bo‘lgan hujjat qo‘llaniladi.",
+      "2) Teng yuridik kuchga ega hujjatlar o‘rtasida tafovut bo‘lsa, avvalroq qabul qilingan hujjat qoidalari amal qiladi.",
+      "3) Inson bilan davlat organlarining o‘zaro munosabatlarida qonunchilikdagi barcha ziddiyat va noaniqliklar inson foydasiga talqin etiladi.",
+      "4) Normativ-huquqiy hujjat o‘ziga nisbatan yuqoriroq yuridik kuchga ega hujjatlarga muvofiq bo‘lishi kerak.",
+      "5) Hujjatlarning yuridik kuchi bo‘yicha o‘zaro nisbati faqat ular qabul qilingan sanaga qarab belgilanadi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "18-modda: «Normativ-huquqiy hujjatlar o‘rtasida tafovutlar bo‘lgan taqdirda yuqoriroq yuridik kuchga ega bo‘lgan normativ-huquqiy hujjat qo‘llaniladi»; hujjat «yuqoriroq yuridik kuchga ega bo‘lgan normativ-huquqiy hujjatlarga muvofiq bo‘lishi kerak»; ziddiyat va noaniqliklar «inson foydasiga talqin etiladi». Demak, 1, 3, 4 — to‘g‘ri. 2-fikr xato: teng kuchli hujjatlardan «keyinroq qabul qilingan» hujjat amal qiladi. 5-fikr xato: nisbat Konstitutsiya, organ vakolati va maqomi, hujjat turi hamda qabul qilingan sanaga muvofiq belgilanadi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 18-modda: «Normativ-huquqiy hujjatlar oʻrtasida tafovutlar boʻlgan taqdirda yuqoriroq yuridik kuchga ega boʻlgan normativ-huquqiy hujjat qoʻllaniladi. Teng yuridik kuchga ega … keyinroq qabul qilingan normativ-huquqiy hujjat qoidalari amal qiladi»; «…barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi»"
+  },
+  {
+   "id": 2536,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz, chalg‘ituvchilar absurd edi; raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43-moddasi) Normativ-huquqiy hujjatning vaqt bo‘yicha amal qilishi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Hujjat, agar uning matnida boshqacha izoh berilmagan bo‘lsa, muddatsiz amal qiladi.",
+      "2) Amal qilish muddati butun hujjat yoki uning bir qismi uchun belgilanishi mumkin.",
+      "3) Muddatli hujjatning amal qilishini faqat Oliy Majlis uzaytirishi mumkin.",
+      "4) Hujjatni qabul qilgan organ belgilangan muddat tugaguniga qadar hujjatga muddatsiz tus berish haqida qaror qabul qilishi mumkin.",
+      "5) Muddatli hujjatda u qaysi muddatga yoki qanday hodisa yuz berguniga qadar amal qilishini ko‘rsatish shart emas."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "43-modda: hujjat «agar uning matnida boshqacha izoh berilmagan bo‘lsa, muddatsiz amal qiladi»; amal qilish muddati «butun hujjat yoki uning bir qismi uchun belgilanishi mumkin»; hujjatni qabul qilgan organ muddat tugaguniga qadar uni uzaytirish yoki unga «muddatsiz tus berish haqida qaror qabul qilishi mumkin». Demak, 1, 2, 4 — to‘g‘ri. 3-fikr xato: uzaytirish vakolati Oliy Majlisga emas, hujjatni qabul qilgan organga tegishli. 5-fikr xato: muddat yoki hodisa «ko‘rsatilishi kerak».",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 43-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 43-modda: «Normativ-huquqiy hujjat, agar uning matnida boshqacha izoh berilmagan boʻlsa, muddatsiz amal qiladi. … muddati butun hujjat yoki uning bir qismi uchun belgilanishi mumkin. … qaysi muddatga yoki qanday hodisa yuz berguniga qadar … koʻrsatilishi kerak»"
+  },
+  {
+   "id": 2587,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Davlat organlari va tashkilotlarning ish tartibini, shuningdek ular tomonidan ma’muriy tartib-taomillarni amalga oshirish tartibini qaysi hujjat belgilaydi?",
+    "payload": {
+     "options": [
+      "Nizom",
+      "Yo‘riqnoma",
+      "Konsepsiya",
+      "Reglament"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-modda: «Reglament davlat organlari va tashkilotlarning ish tartibini, shuningdek davlat organlari va tashkilotlar tomonidan ma’muriy tartib-taomillarni amalga oshirish tartibini belgilaydi.» Nizom — maqom, vazifa va funksiyalarni; yo‘riqnoma — normativ-huquqiy hujjatlarni qo‘llashning aniqlashtiruvchi jihatlarini; konsepsiya — davlat siyosati ustuvorliklarini belgilaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 17-modda: «Reglament davlat organlari va tashkilotlarning ish tartibini, shuningdek … maʼmuriy tartib-taomillarni amalga oshirish tartibini belgilaydi»"
+  },
+  {
+   "id": 2589,
+   "action": "rewrite",
+   "reason": "28-moddadagi muddatlar 960, 1948 va 269-savollar bilan takrorlanardi — 27-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Adliya vazirligi va uning hududiy bo‘linmalari tomonidan huquqiy ekspertiza o‘tkazish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Adliya vazirligi loyihalarning huquqiy ekspertizasini ular manfaatdor tashkilotlar bilan kelishilganidan va boshqa turdagi ekspertizalar amalga oshirilganidan so‘ng o‘tkazadi.",
+      "2) Huquqiy ekspertiza yakunlariga ko‘ra Adliya vazirligi tomonidan xulosa taqdim etiladi.",
+      "3) Mahalliy davlat hokimiyati organlari qarorlari loyihalarining huquqiy ekspertizasini Vazirlar Mahkamasi o‘tkazadi.",
+      "4) Qonunlar loyihalarining huquqiy ekspertizasida ularning to‘g‘ridan-to‘g‘ri amal qilishi nuqtai nazaridan baholanishi shart.",
+      "5) Vazirliklar va idoralar normativ-huquqiy hujjatlarining huquqiy ekspertizasini faqat ularning o‘z yuridik xizmati amalga oshiradi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: Adliya vazirligi ekspertizani loyihalar «manfaatdor tashkilotlar bilan kelishilganidan va boshqa turdagi ekspertizalar amalga oshirilganidan so‘ng o‘tkazadi»; qonunlar loyihalari «ularning to‘g‘ridan-to‘g‘ri amal qilishi … nuqtai nazaridan baholanishi shart»; «Huquqiy ekspertiza yakunlariga ko‘ra … xulosa taqdim etiladi». Demak, 1, 2, 4 — to‘g‘ri. 3-fikr xato: mahalliy organlar qarorlari loyihalari ekspertizasini Adliya vazirligining hududiy bo‘linmalari o‘tkazadi. 5-fikr xato: vazirlik va idoralar hujjatlarining huquqiy ekspertizasini Adliya vazirligi amalga oshiradi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 27-modda: «…huquqiy ekspertizasini ular manfaatdor tashkilotlar bilan kelishilganidan va boshqa turdagi ekspertizalar amalga oshirilganidan soʻng oʻtkazadi»; «Mahalliy davlat hokimiyati organlari qarorlari loyihalarining huquqiy ekspertizasi … hududiy boʻlinmalari tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 2597,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi, variantlar bir xil shaklda emas edi; kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Vazirlikning buyrug‘i davlat ro‘yxatidan o‘tkazildi va “O‘zbekiston Respublikasi qonunchilik ma’lumotlari milliy bazasi”da rasmiy e’lon qilindi. Buyruq matnining elektron shakli vazirlikning rasmiy veb-saytida qachongacha e’lon qilinishi shart?",
+    "payload": {
+     "options": [
+      "rasmiy e’lon qilinganidan keyin bir kun ichida",
+      "rasmiy e’lon qilinganidan keyin besh ish kuni ichida",
+      "rasmiy e’lon qilinganidan keyin uch kun ichida",
+      "rasmiy e’lon qilinganidan keyin o‘n kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "38-modda: «Vazirliklar, idoralar va mahalliy davlat hokimiyati organlari normativ-huquqiy hujjatlari matnlarining elektron shakllari ularni qabul qilgan organlarning rasmiy veb-saytlarida normativ-huquqiy hujjat rasmiy e’lon qilinganidan keyin bir kun ichida e’lon qilinishi shart.» Uch kun, besh ish kuni va o‘n kun bu norma uchun belgilanmagan (o‘n kun — 37-moddaga ko‘ra hujjatni Adliya vazirligiga ro‘yxatga taqdim etish muddati).",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 38-modda: «…matnlarining elektron shakllari ularni qabul qilgan organlarning rasmiy veb-saytlarida normativ-huquqiy hujjat rasmiy eʼlon qilinganidan keyin bir kun ichida eʼlon qilinishi shart»"
+  },
+  {
+   "id": 2701,
+   "action": "rewrite",
+   "reason": "Barcha fikrlar to‘g‘ri bo‘lib javob «1, 2, 3, 4» edi; 17-modda 269, 1674, 1708, 2587-savollarda qamrab olingani uchun 46-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 46-moddasi) Yangi normativ-huquqiy hujjat qabul qilinishi munosabati bilan o‘zgartish kiritilishi yoki o‘z kuchini yo‘qotgan deb topilishi lozim bo‘lgan teng yuridik kuchga ega hujjatlar soni ancha ko‘p bo‘lsa, ular qanday rasmiylashtiriladi?",
+    "payload": {
+     "options": [
+      "Adliya vazirligi tomonidan yangi hujjat ro‘yxatdan o‘tganidan keyin tuziladi",
+      "alohida hujjat sifatida, yangi hujjat loyihasi bilan bir vaqtda taqdim etiladi",
+      "yangi hujjat kuchga kirganidan so‘ng uch oy ichida alohida hujjat sifatida tayyorlanadi",
+      "yangi hujjatning ilovasi sifatida faqat portalda e’lon qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "46-modda: bunday hujjatlar soni ancha ko‘p bo‘lsa, «mazkur o‘zgartish va qo‘shimchalar, shuningdek o‘z kuchini yo‘qotgan deb topilishi lozim bo‘lgan normativ-huquqiy hujjatlar ro‘yxati alohida hujjat sifatida rasmiylashtiriladi. Bunday hujjat loyihasi ishlab chiquvchi tomonidan tayyorlanadi va normativ-huquqiy hujjat loyihasi bilan bir vaqtda taqdim etiladi». Ro‘yxatni keyinroq (ro‘yxatdan o‘tgach yoki uch oy ichida) tayyorlash yoki faqat portalda e’lon qilish qonunda nazarda tutilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 46-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 46-modda: «…roʻyxati alohida hujjat sifatida rasmiylashtiriladi. Bunday hujjat loyihasi ishlab chiquvchi tomonidan tayyorlanadi va normativ-huquqiy hujjat loyihasi bilan bir vaqtda taqdim etiladi»"
+  },
+  {
+   "id": 2745,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi va to‘g‘ri javob («Prezident») kontekstdan oson topilardi; to‘xtatib turiladigan hujjatlar doirasini tekshiradigan kazusga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Viloyat hududida favqulodda holat joriy etildi. Shu hududda amalda bo‘lgan ikki hujjat favqulodda holat joriy etish to‘g‘risidagi farmonga zid ekani aniqlandi: A — viloyat hokimining qarori; B — Oliy Majlis Senatining qarori. 45-moddaning uchinchi qismiga ko‘ra Prezident qaysi hujjatning amal qilishini favqulodda holat muddatida to‘xtatib turishga haqli?",
+    "payload": {
+     "options": [
+      "faqat B hujjatining",
+      "ikkala hujjatning ham",
+      "A hujjatini faqat Kengash roziligi bilan",
+      "faqat A hujjatining"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "45-modda uchinchi qismi: Prezident favqulodda holat joriy etilgan hududda amalda bo‘lgan «Prezidenti farmonlari va qarorlarining, … Vazirlar Mahkamasi qarorlarining, vazirliklar hamda idoralar buyruqlari va qarorlarining, shuningdek mahalliy davlat hokimiyati organlari qarorlarining amal qilishini … to‘xtatib turishga haqli». Hokim qarori bu ro‘yxatga kiradi, Oliy Majlis palatalarining qarorlari esa kirmaydi. Kengash roziligi talab qilinmaydi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 45-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 45-modda: «…Prezidenti farmonlari va qarorlarining, … Vazirlar Mahkamasi qarorlarining, vazirliklar hamda idoralar buyruqlari va qarorlarining, shuningdek mahalliy davlat hokimiyati organlari qarorlarining amal qilishini … favqulodda holatning amal qilish muddatida toʻxtatib turishga haqli»"
+  },
+  {
+   "id": 2808,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; kazus shakliga o‘tkazildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Adliya vazirligi qonun loyihasini Iqtisodiyot va moliya vazirligiga kelishish uchun yubordi. Qonunchilikda bu loyiha uchun boshqa muddat belgilanmagan. Iqtisodiyot va moliya vazirligining birinchi rahbari loyihaga qancha muddat ichida viza qo‘yishi lozim?",
+    "payload": {
+     "options": [
+      "uch ish kuni ichida",
+      "besh ish kuni ichida",
+      "o‘n ikki ish kuni ichida",
+      "yetti ish kuni ichida"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "30-modda: manfaatdor organlar birinchi rahbarlari tomonidan «qonun hujjatlari loyihalariga — yetti ish kuni ichida; … Prezidentining farmonlari va qarorlari, … Vazirlar Mahkamasining qarorlari loyihalariga — uch ish kuni ichida; vazirliklar va idoralarning normativ-huquqiy hujjatlari loyihalariga — besh ish kuni ichida» viza qo‘yiladi. Qonun loyihasi qonun hujjati loyihasidir, shuning uchun — yetti ish kuni. O‘n ikki ish kuni 30-moddada yo‘q.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 30-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 30-modda: «…qonun hujjatlari loyihalariga — yetti ish kuni ichida; … Vazirlar Mahkamasining qarorlari loyihalariga — uch ish kuni ichida; vazirliklar va idoralarning normativ-huquqiy hujjatlari loyihalariga — besh ish kuni ichida …»"
+  },
+  {
+   "id": 2819,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Normativ-huquqiy hujjat loyihasi qaysi ekspertizalardan majburiy tartibda o‘tkazilishi shart?",
+    "payload": {
+     "options": [
+      "huquqiy va korrupsiyaga qarshi",
+      "huquqiy va iqtisodiy",
+      "huquqiy va lingvistik",
+      "korrupsiyaga qarshi va moliyaviy"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25-modda: «Normativ-huquqiy hujjat loyihasi huquqiy va korrupsiyaga qarshi ekspertizalardan o‘tkazilishi shart.» Iqtisodiy, moliyaviy, ilmiy, lingvistik va ekologik ekspertizalar esa ishlab chiquvchi yoki qabul qiluvchi organning qaroriga ko‘ra o‘tkazilishi mumkin, ya’ni ixtiyoriy. Shuning uchun huquqiy ekspertizani iqtisodiy yoki lingvistik bilan, korrupsiyaga qarshi ekspertizani moliyaviy bilan juftlagan variantlar xato.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 25-modda: «Normativ-huquqiy hujjat loyihasi huquqiy va korrupsiyaga qarshi ekspertizalardan oʻtkazilishi shart. … iqtisodiy, moliyaviy, ilmiy, lingvistik, ekologik ekspertizadan … oʻtkazilishi mumkin»"
+  },
+  {
+   "id": 2937,
+   "action": "rewrite",
+   "reason": "Oddiy savol manbasiz edi; 48-moddaning uch qismini qamrab olgan raqamlangan fikrlarga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 48-moddasi) Normativ-huquqiy hujjatlarning ijrosini tashkil etuvchi va ta’minlovchi organlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Vazirlar Mahkamasi Konstitutsiya va qonunlarning, Prezident farmonlari va qarorlarining butun respublika hududida ijrosini tashkil etadi hamda ta’minlaydi.",
+      "2) Oliy Majlis palatalari qarorlarining butun hudud bo‘yicha ijrosini Adliya vazirligi tashkil etadi.",
+      "3) Vazirliklar va idoralar, ularning mansabdor shaxslari o‘z vakolatlariga kiritilgan masalalar bo‘yicha hujjatlar ijrosini tashkil etadi.",
+      "4) Mahalliy davlat hokimiyati organlari tegishli hududda normativ-huquqiy hujjatlarning ijrosini tashkil etadi hamda ta’minlaydi.",
+      "5) Vazirlar Mahkamasi qarorlarining ijrosini butun hudud bo‘yicha Bosh prokuratura tashkil etadi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "48-modda: «Vazirlar Mahkamasi … Konstitutsiyasi va qonunlarining, … Oliy Majlisi palatalari qarorlarining, … Prezidenti farmonlari va qarorlarining, … Vazirlar Mahkamasi qarorlarining … butun hududida ijrosini tashkil etadi hamda ta’minlaydi»; vazirliklar va idoralar — o‘z vakolatlari bo‘yicha; mahalliy organlar — tegishli hududda. Demak, 1, 3, 4 — to‘g‘ri. 2 va 5-fikrlar xato: palatalar qarorlari va VM qarorlarining butun hudud bo‘yicha ijrosini ham Vazirlar Mahkamasining o‘zi tashkil etadi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 48-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 48-modda: «Oʻzbekiston Respublikasi Vazirlar Mahkamasi … Konstitutsiyasi va qonunlarining, … palatalari qarorlarining, … Prezidenti farmonlari va qarorlarining, … Vazirlar Mahkamasi qarorlarining … butun hududida ijrosini tashkil etadi hamda taʼminlaydi»; «Mahalliy davlat hokimiyati organlari tegishli hududda … ijrosini tashkil etadi hamda taʼminlaydi»"
+  },
+  {
+   "id": 3017,
+   "action": "rewrite",
+   "reason": "3-moddadagi ta’rif 1771-savol bilan takrorlanardi, to‘g‘ri variant eng uzun edi — 8-moddaning amaldagi tahririga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Amaldagi tahrirga ko‘ra alohida hududlarda yagona huquqiy makon doirasida maxsus huquqiy rejim qaysi hujjat bilan o‘rnatilishi mumkin?",
+    "payload": {
+     "options": [
+      "Konstitutsiyaviy Qonun bilan",
+      "Prezident farmoni bilan",
+      "Vazirlar Mahkamasi qarori bilan",
+      "Oliy Majlis Senatining qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda ikkinchi qismi (2026-yil 13-iyuldagi O‘RQ-1158-son tahririda, 25.07.2026 dan): Konstitutsiya «mamlakatning butun hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makonning asosini tashkil etadi. Alohida hududlarda O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan yagona huquqiy makon doirasida maxsus huquqiy rejim o‘rnatilishi mumkin». Prezident farmoni, Vazirlar Mahkamasi qarori va Senat qarori bunday rejim o‘rnatish shakli sifatida ko‘rsatilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 8-modda: «…yagona huquqiy makonning asosini tashkil etadi. Alohida hududlarda Oʻzbekiston Respublikasining Konstitutsiyaviy Qonuni bilan yagona huquqiy makon doirasida maxsus huquqiy rejim oʻrnatilishi mumkin» (O‘RQ-1158 tahririda)"
+  },
+  {
+   "id": 164,
+   "action": "rewrite",
+   "reason": "Qonun qabul qilingan sanasini so‘raydigan faktografik savol edi (manbasiz); Notariat to‘g‘risidagi qonunning 38-moddasi bo‘yicha kazusga almashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Notariat to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Aziz Karimov 2026-yil 6-oktabrda notariusga murojaat qilib, uy-joy oldi-sotdi shartnomasini tasdiqlashni so‘radi. Notarius taqdim etilgan hujjatlar qonunchilik talablariga muvofiq emasligini aniqladi. Notarius qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "harakatni rad etadi va murojaat kunidan boshlab o‘n kundan kechiktirmay qaror chiqaradi",
+      "harakatni amalga oshiradi, hujjatlarni keyinroq taqdim etish majburiyatini yuklaydi",
+      "harakatni rad etadi va murojaat kunidan boshlab uch kundan kechiktirmay qaror chiqaradi",
+      "harakatni rad etadi, qaror chiqarmasdan rad etish sababini og‘zaki tushuntiradi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Notariat to‘g‘risidagi qonunning 38-moddasi: notarius «notarial harakatni amalga oshirish uchun taqdim etilayotgan hujjatlar qonunchilik talablariga muvofiq bo‘lmasa» harakatni rad etadi va «rad etish haqida … murojaat qilingan kundan boshlab uch kundan kechiktirmasdan qaror chiqaradi». Rad etilgan shaxsning iltimosiga binoan sabab yozma bayon etilib, shikoyat qilish tartibi tushuntiriladi. O‘n kun qonunda yo‘q; harakatni hujjatlarsiz amalga oshirish yoki qarorsiz og‘zaki rad etish 38-moddaga zid.",
+    "source_note": "“Notariat to‘g‘risida”gi Qonun (343-I), 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-54458 38-modda: «…notarial harakatni amalga oshirish uchun taqdim etilayotgan hujjatlar qonunchilik talablariga muvofiq boʻlmasa»; «…rad etish haqida notarius murojaat qilingan kundan boshlab uch kundan kechiktirmasdan qaror chiqaradi»"
+  }
+ ]
+}

@@ -1,0 +1,1367 @@
+{
+ "batch": 16,
+ "items": [
+  {
+   "id": 1461,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy savol; 11-modda (rahbarga talab) bo‘yicha kazusga aylantirildi, istisno holat aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Namangan viloyatidagi “Nurafshon” mahalliy diniy tashkilotining rahbar organi tashkilot rahbarligiga Ikrom Sobirovni tavsiya qildi. Ikrom oliy yuridik ma’lumotga ega, ammo biror diniy o‘quv yurtini tamomlamagan. Tashkilot mansub bo‘lgan konfessiya ta’limotida ruhoniylarni maxsus tayyorlash tizimi mavjud. Ikrom tashkilot rahbari bo‘la oladimi?",
+    "payload": {
+     "options": [
+      "Bo‘la oladi — rahbarga faqat oliy ma’lumot talabi qo‘yiladi",
+      "Bo‘la olmaydi — tegishli diniy professional ta’lim talab etiladi",
+      "Bo‘la oladi — Din ishlari bo‘yicha qo‘mita rozilik bersa",
+      "Bo‘la olmaydi — rahbar kamida besh yil imom bo‘lib ishlagan bo‘lishi kerak"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: «Tegishli diniy professional ta’limga ega bo‘lgan shaxs diniy tashkilotning rahbari bo‘lishi mumkin, bundan diniy ta’limotida diniy professional ta’lim tizimi nazarda tutilmagan konfessiyalar mustasno». Konfessiyada tayyorlash tizimi bor, shuning uchun istisno qo‘llanmaydi va Ikromning dunyoviy oliy ma’lumoti yetarli emas. Faqat oliy ma’lumot talabi qonunda yo‘q. Din ishlari bo‘yicha qo‘mitaning roziligi bu talabni almashtirmaydi. «Besh yil imomlik» stajini qonun belgilamaydi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 11-modda: «Tegishli diniy professional ta’limga ega bo‘lgan shaxs diniy tashkilotning rahbari bo‘lishi mumkin, bundan diniy ta’limotida diniy professional ta’lim tizimi nazarda tutilmagan konfessiyalar mustasno.»"
+  },
+  {
+   "id": 1475,
+   "action": "rewrite",
+   "reason": "21-moddadagi «bir oy» fakti 1742-savol bilan takrorlangan edi; savol shu qonunning 22-moddasiga (reyestrga kiritish muddati) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Ro‘yxatdan o‘tkazuvchi organ diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risida qaror qabul qilgach, tashkilot haqidagi ma’lumotlarni diniy tashkilotlar reyestriga qaror qabul qilingan sanadan e’tiboran qancha muddatda kiritadi?",
+    "payload": {
+     "options": [
+      "uch ish kuni ichida",
+      "bir ish kuni ichida",
+      "besh ish kuni ichida",
+      "o‘n besh kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "22-modda: qaror qabul qilingan taqdirda ro‘yxatdan o‘tkazuvchi organ «qaror qabul qilingan sanadan e’tiboran uch ish kuni ichida» ma’lumotlarni reyestrga kiritadi, soliq va statistika organlarida hisobga qo‘yadi, elektron guvohnoma shakllantiradi. «Bir ish kuni» — rad etish haqidagi xabarnoma yuboriladigan muddat (shu modda). «Besh ish kuni» — 20-moddaga ko‘ra xatolarni tuzatish uchun beriladigan muddat. «O‘n besh kun» — qayta ro‘yxatdan o‘tkazish hujjatlarini ko‘rib chiqish muddati (21-modda).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 22-modda: «...ro‘yxatdan o‘tkazuvchi organ qaror qabul qilingan sanadan e’tiboran uch ish kuni ichida: diniy tashkilot haqidagi ma’lumotlarni diniy tashkilotlar reyestriga kiritadi...»"
+  },
+  {
+   "id": 1717,
+   "action": "rewrite",
+   "reason": "Oddiy savol, manba qavsi yo‘q; 11-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi (litsenziya va qayta tashkil etish qoidalari ham qamrab olindi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Diniy tashkilotni tashkil etish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Diniy tashkilot ro‘yxatdan o‘tkazilgan paytdan e’tiboran tashkil etilgan deb hisoblanadi.",
+      "2) Ta’sis yig‘ilishida (konferensiyasida) ustav qabul qilinadi va rahbar organlar tuziladi.",
+      "3) Diniy ta’lim muassasasi ro‘yxatdan o‘tkazilgan kundan boshlab litsenziyasiz faoliyat yuritishi mumkin.",
+      "4) Diniy tashkilot belgilangan tartibda taqdim etiladigan yer uchastkalarida vakolatli organ bilan kelishuvga ko‘ra tashkil etiladi.",
+      "5) Diniy tashkilotni qayta tashkil etish adliya organining qaroriga ko‘ra amalga oshiriladi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: «Diniy tashkilot ro‘yxatdan o‘tkazilgan paytdan e’tiboran tashkil etilgan deb hisoblanadi»; ta’sis yig‘ilishida «ustav qabul qilinadi va rahbar organlar tuziladi»; tashkilot yer uchastkalarida «vakolatli organ bilan kelishuvga ko‘ra» tashkil etiladi — 1, 2, 4 to‘g‘ri. 3 xato: diniy ta’lim muassasasi ro‘yxatdan o‘tkazilganidan va vakolatli organning litsenziyasini olganidan keyin faoliyat huquqini oladi. 5 xato: qayta tashkil etish adliya organining emas, diniy tashkilot rahbar organining qaroriga ko‘ra amalga oshiriladi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 11-modda: «Diniy tashkilot ro‘yxatdan o‘tkazilgan paytdan e’tiboran tashkil etilgan deb hisoblanadi... Diniy ta’lim muassasasi ro‘yxatdan o‘tkazilganidan va vakolatli organning tegishli litsenziyasini olganidan keyin... Diniy tashkilotni qayta tashkil etish uning rahbar organining qaroriga ko‘ra...»"
+  },
+  {
+   "id": 1742,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh juda qisqa; stem aniqlashtirildi (dastlabki ro‘yxatdan o‘tkazish, muddat boshlanishi), izoh chalg‘ituvchilar bilan to‘ldirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Ro‘yxatdan o‘tkazuvchi organ diniy tashkilotni ro‘yxatdan o‘tkazish uchun taqdim etilgan hujjatlarni murojaat olingan kundan e’tiboran ___ muddatda ko‘rib chiqadi.",
+    "payload": {
+     "options": [
+      "o‘n besh kunlik",
+      "olti oylik",
+      "bir oylik",
+      "ikki oylik"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21-modda: hujjatlar «diniy tashkilotni ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran bir oylik muddatda» ko‘rib chiqiladi. «O‘n besh kunlik» muddat qayta ro‘yxatdan o‘tkazishga tegishli. «Olti oy» — 17-moddaga ko‘ra ta’sis yig‘ilishidan keyin murojaat yuborish muddati. «Ikki oylik» muddat qonunda yo‘q.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5491534 21-modda: «diniy tashkilotni ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran bir oylik muddatda»"
+  },
+  {
+   "id": 1767,
+   "action": "rewrite",
+   "reason": "17-moddadagi «olti oy» fakti 2286-kazus bilan takrorlangan edi; savol 19-moddaga (qayta ro‘yxatdan o‘tkazish) ko‘chirilib, raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Diniy tashkilotni qayta ro‘yxatdan o‘tkazish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ustavga o‘zgartish va (yoki) qo‘shimchalar kiritilgan taqdirda diniy tashkilot qayta ro‘yxatdan o‘tkazilishi lozim.",
+      "2) Elektron murojaat rahbar organ ustavga o‘zgartish kiritish to‘g‘risida qaror qabul qilgan kundan e’tiboran bir oy ichida yuboriladi.",
+      "3) Diniy tashkilotning nomi o‘zgarganda murojaatga muhr va shtamp yo‘q qilinganligi to‘g‘risidagi dalolatnoma ilova qilinadi.",
+      "4) Pochta manzili o‘zgarganda diniy tashkilot ro‘yxatdan o‘tkazuvchi organni olti oy ichida xabardor qiladi.",
+      "5) Ro‘yxatdan o‘tkazish to‘g‘risidagi talablar qayta ro‘yxatdan o‘tkazishga nisbatan tatbiq etilmaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: ustavga o‘zgartishlar kiritilsa tashkilot «qayta ro‘yxatdan o‘tkazilishi lozim»; murojaat rahbar organ qaror qabul qilgan kundan «bir oy ichida» yuboriladi; nomi yoki ro‘yxatdan o‘tkazuvchi organ o‘zgarsa, muhr va shtamp yo‘q qilinganligi to‘g‘risidagi dalolatnoma ilova qilinadi — 1, 2, 3 to‘g‘ri. 4 xato: pochta manzili o‘zgarganda xabardor qilish muddati olti oy emas, bir oy. 5 xato: modda aksincha belgilaydi — «Diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risidagi talablar ... qayta ro‘yxatdan o‘tkazishga nisbatan tatbiq etiladi».",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 19-modda: «...elektron murojaat ... rahbar organi tomonidan qaror qabul qilingan kundan e’tiboran bir oy ichida yuboriladi... Pochta manzili, bank rekvizitlari yoki rahbar organning tarkibi o‘zgargan taqdirda ... bir oylik muddat ichida ... xabardor qiladi.»"
+  },
+  {
+   "id": 2009,
+   "action": "rewrite",
+   "reason": "Kazus saqlandi, lekin manba qavsi qo‘shildi, aniq hudud va organ ko‘rsatildi; variantlar bir xil shaklga keltirildi, to‘g‘ri javob o‘rni almashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Samarqand viloyati Urgut tumanida doimiy yashovchi, yoshi 25 dan 60 gacha bo‘lgan 45 nafar O‘zbekiston Respublikasi fuqarosi tumanda masjid (mahalliy diniy tashkilot) tuzish tashabbusi bilan chiqdi va hujjatlarni Samarqand viloyati adliya boshqarmasiga yubordi. Qonunning qaysi talabi bajarilmagan?",
+    "payload": {
+     "options": [
+      "Yosh talabi — ta’sischilar yigirma bir yoshga to‘lgan bo‘lishi kerak",
+      "Organ talabi — murojaat Adliya vazirligiga yuborilishi kerak",
+      "Son talabi — ta’sischilar kamida ellik nafar bo‘lishi kerak",
+      "Yashash joyi talabi — ta’sischilar viloyat markazida yashashi kerak"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: mahalliy diniy tashkilot «tegishli tumani (shahari) hududida doimiy yashayotgan, o‘n sakkiz yoshga to‘lgan, ellik nafardan kam bo‘lmagan» fuqarolar tashabbusi bilan tashkil etiladi. 45 nafar — talabdan kam, demak, son talabi bajarilmagan. Yosh talabi 21 emas, 18 yosh — bajarilgan. Organ to‘g‘ri: 16-moddaga ko‘ra mahalliy diniy tashkilotlarni viloyat adliya boshqarmalari ro‘yxatdan o‘tkazadi, Adliya vazirligi esa markaziy boshqaruv organlari va diniy ta’lim muassasalarini. Ta’sischilar viloyat markazida emas, tegishli tumanda yashashi kerak — bu ham bajarilgan.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 3-modda: «mahalliy diniy tashkilot — O‘zbekiston Respublikasining tegishli tumani (shahari) hududida doimiy yashayotgan, o‘n sakkiz yoshga to‘lgan, ellik nafardan kam bo‘lmagan O‘zbekiston Respublikasi fuqarolari tashabbusi bilan tashkil etilgan ... diniy tashkilot»"
+  },
+  {
+   "id": 2045,
+   "action": "rewrite",
+   "reason": "Modda raqami–sarlavha moslashtirish (qonun mazmunini tekshirmaydi), manba yo‘q; 3-moddadagi atama–ta’rif jadvaliga aylantirildi, bitta ortiqcha ta’rif qo‘shildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Atamani uning qonundagi ta’rifi bilan moslashtiring (o‘ng ustunda bitta ortiqcha ta’rif bor).",
+    "payload": {
+     "left": [
+      "missionerlik",
+      "prozelitizm",
+      "diniy professional ta’lim",
+      "qonunga xilof diniy faoliyat"
+     ],
+     "right": [
+      "diniy ta’lim muassasalarida o‘quvchilarga muayyan konfessiyaga oid diniy bilimlar berish jarayoni",
+      "ro‘yxatdan o‘tmasdan faoliyat ko‘rsatish yoki diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim berish",
+      "shaxsni o‘z diniga kiritish maqsadida unga diniy qarashlarni majburan singdirish va diniy ta’limotni tarqatish faoliyati",
+      "bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyalarga o‘tkazishga qaratilgan faoliyat shakli",
+      "bir konfessiyaning mahalliy tashkilotlari faoliyatini muvofiqlashtirish uchun tuzilgan diniy tashkilot"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "3-moddaga ko‘ra missionerlik — «shaxsni ... o‘z diniga kiritish maqsadida unga ... diniy qarashlarni majburan singdirishga va diniy ta’limotni tarqatishga doir faoliyat»; prozelitizm — missionerlikning «bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyalarga o‘tkazishga qaratilgan shakli»; diniy professional ta’lim — diniy ta’lim muassasalarida muayyan konfessiyaga oid diniy bilimlar berish jarayoni; qonunga xilof diniy faoliyat — ro‘yxatdan o‘tmasdan faoliyat ko‘rsatish yoki diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim berish. Ortiqcha ta’rif — markaziy boshqaruv organiga tegishli.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 3-modda: «missionerlik — ... shaxsni ... o‘z diniga kiritish maqsadida ... diniy qarashlarni majburan singdirishga ... doir faoliyat; prozelitizm — missionerlik faoliyatining bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyalarga o‘tkazishga qaratilgan shakli»"
+  },
+  {
+   "id": 2286,
+   "action": "rewrite",
+   "reason": "Kazusda qonunda yo‘q oqibat («murojaat qabul qilinmaydi») bor edi; savol buzilgan talabni aniqlashga qayta qurildi, manba qavsi qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) “Mehr” mahalliy diniy tashkilotining ta’sis yig‘ilishi 2026-yil 10-yanvarda o‘tkazildi, ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaat esa 2026-yil 20-avgustda yuborildi. Qonunning qaysi talabi buzilgan?",
+    "payload": {
+     "options": [
+      "Murojaatni ta’sis yig‘ilishidan keyin bir oy ichida yuborish talabi",
+      "Murojaatni ta’sis yig‘ilishidan keyin uch oy ichida yuborish talabi",
+      "Murojaatni ta’sis yig‘ilishidan keyin olti oy ichida yuborish talabi",
+      "Hech qaysi talab buzilmagan — murojaat yuborish muddati qonunda belgilanmagan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Diniy tashkilotni tashkil etish bo‘yicha ta’sis yig‘ilishi (konferensiyasi) o‘tkazilgan kundan e’tiboran olti oy ichida uni ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaat ... yuboriladi». Muddat 2026-yil 10-iyulda tugagan, murojaat esa 20-avgustda yuborilgan. Bir oy va uch oy muddatlari bu holat uchun qonunda belgilanmagan (bir oy — 21-moddaga ko‘ra hujjatlarni ko‘rib chiqish muddati). Muddat belgilanmagan degan fikr 17-moddaga zid. Tuzish tartibining buzilishi 23-moddaga ko‘ra ro‘yxatdan o‘tkazishni rad etish asosi bo‘lishi mumkin.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 17-modda: «Diniy tashkilotni tashkil etish bo‘yicha ta’sis yig‘ilishi (konferensiyasi) o‘tkazilgan kundan e’tiboran olti oy ichida uni ro‘yxatdan o‘tkazish to‘g‘risidagi elektron murojaat ro‘yxatdan o‘tkazuvchi organga yuboriladi.»"
+  },
+  {
+   "id": 2423,
+   "action": "rewrite",
+   "reason": "11-moddadagi shakllar ro‘yxati juda oson va «diniy partiya» varianti boshqa qonunga bog‘langan edi; savol 16-moddaga (ro‘yxatdan o‘tkazuvchi organlar vakolati) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Diniy tashkilotlarni ro‘yxatdan o‘tkazish va akkreditatsiya qilish vakolati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaziy boshqaruv organlarini O‘zbekiston Respublikasi Adliya vazirligi ro‘yxatdan o‘tkazadi.",
+      "2) Diniy ta’lim muassasalarini viloyatlar adliya boshqarmalari ro‘yxatdan o‘tkazadi.",
+      "3) Toshkent shahridagi mahalliy diniy tashkilotni Toshkent shahar adliya boshqarmasi ro‘yxatdan o‘tkazadi.",
+      "4) Diniy tashkilotlarning chet el fuqarosi bo‘lgan xodimlarini Adliya vazirligi akkreditatsiya qiladi.",
+      "5) Qoraqalpog‘iston Respublikasidagi mahalliy diniy tashkilotlarni Din ishlari bo‘yicha qo‘mita ro‘yxatdan o‘tkazadi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: «Markaziy boshqaruv organlarini va diniy ta’lim muassasalarini ro‘yxatdan o‘tkazish O‘zbekiston Respublikasi Adliya vazirligi tomonidan, mahalliy diniy tashkilotlarni ro‘yxatdan o‘tkazish esa tegishincha Qoraqalpog‘iston Respublikasi Adliya vazirligi, viloyatlar va Toshkent shahar adliya boshqarmalari tomonidan amalga oshiriladi». Chet el fuqarosi bo‘lgan xodimlarni Adliya vazirligi akkreditatsiya qiladi. Demak, 1, 3, 4 to‘g‘ri. 2 xato: diniy ta’lim muassasalarini viloyat boshqarmasi emas, Adliya vazirligi ro‘yxatdan o‘tkazadi. 5 xato: Qoraqalpog‘istondagi mahalliy tashkilotlarni Qoraqalpog‘iston Respublikasi Adliya vazirligi ro‘yxatdan o‘tkazadi; Din ishlari bo‘yicha qo‘mita esa 5-moddaga ko‘ra vakolatli organ, ro‘yxatdan o‘tkazuvchi emas.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 16-modda: «Markaziy boshqaruv organlarini va diniy ta’lim muassasalarini ro‘yxatdan o‘tkazish O‘zbekiston Respublikasi Adliya vazirligi tomonidan, mahalliy diniy tashkilotlarni ro‘yxatdan o‘tkazish esa tegishincha Qoraqalpog‘iston Respublikasi Adliya vazirligi, viloyatlar va Toshkent shahar adliya boshqarmalari tomonidan amalga oshiriladi.»"
+  },
+  {
+   "id": 2468,
+   "action": "rewrite",
+   "reason": "18 yosh fakti 2009-kazus izohi bilan takrorlangan edi; savol shu 3-moddaning boshqa ta’rifiga (markaziy boshqaruv organi) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Diniy tashkilotlarning O‘zbekiston Respublikasi bo‘yicha markaziy boshqaruv organi qonunga ko‘ra kamida nechta ma’muriy-hududiy birlikda (Qoraqalpog‘iston Respublikasida, viloyatda, Toshkent shahrida) ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan mahalliy diniy tashkilotlar tomonidan tashkil etiladi?",
+    "payload": {
+     "options": [
+      "beshta",
+      "o‘n to‘rtta",
+      "o‘nta",
+      "sakkizta"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: markaziy boshqaruv organi — bir konfessiya tashkilotlari faoliyatini muvofiqlashtirish maqsadida «O‘zbekiston Respublikasining kamida sakkizta ma’muriy-hududiy birligida ... ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan mahalliy diniy tashkilotlar tomonidan tashkil etilgan diniy tashkilot». Beshta va o‘nta raqami qonunda yo‘q. O‘n to‘rtta — respublikadagi birinchi darajali ma’muriy-hududiy birliklarning umumiy soni, qonun barchasida bo‘lishni talab qilmaydi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 3-modda: «...O‘zbekiston Respublikasining kamida sakkizta ma’muriy-hududiy birligida (Qoraqalpog‘iston Respublikasida, viloyatda, Toshkent shahrida) ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan mahalliy diniy tashkilotlar tomonidan tashkil etilgan diniy tashkilot»"
+  },
+  {
+   "id": 2504,
+   "action": "rewrite",
+   "reason": "«Faoliyatni to‘xtatib turuvchi organ — sud» fakti 2860-savol bilan takrorlangan edi; savol 29-moddaga (tugatilgan tashkilot mol-mulki) ko‘chirilib, kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) “Ehson” mahalliy diniy tashkiloti tuman hokimligidan shartnoma asosida foydalanib turish uchun bino olgan edi. Keyinchalik tashkilot rahbar organining qarori bilan ixtiyoriy ravishda tugatildi. Bu bino bilan qanday yo‘l tutiladi?",
+    "payload": {
+     "options": [
+      "Bino avvalgi egasiga qaytariladi",
+      "Bino davlat mulkiga o‘tadi",
+      "Bino markaziy boshqaruv organiga o‘tadi",
+      "Bino ta’sischilar o‘rtasida taqsimlanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda: «Diniy tashkilotga unga foydalanib turish uchun berilgan mol-mulk uning faoliyati tugatilganidan keyin avvalgi egasiga qaytariladi». Bino tashkilotning mulki emas, unga faqat foydalanish uchun berilgan, shuning uchun hokimlikka qaytadi. Davlat mulkiga o‘tish — huquqiy vorislar bo‘lmaganda tashkilotning o‘z mol-mulkiga tegishli qoida. Markaziy boshqaruv organiga o‘tkazish qonunda nazarda tutilmagan. Ta’sischilar o‘rtasida taqsimlash diniy tashkilotning notijorat tabiatiga zid (3-modda).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 29-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/5491534 29-modda: «Diniy tashkilotga unga foydalanib turish uchun berilgan mol-mulk uning faoliyati tugatilganidan keyin avvalgi egasiga qaytariladi... Huquqiy vorislar mavjud bo‘lmaganda mol-mulk davlat mulkiga o‘tadi.»"
+  },
+  {
+   "id": 2683,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy muddat savoli; 21-modda bo‘yicha sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) “Iymon” diniy tashkilotining qayta ro‘yxatdan o‘tkazish to‘g‘risidagi murojaati ro‘yxatdan o‘tkazuvchi organga 2026-yil 2-fevralda kelib tushdi. Organ hujjatlarni eng kechi bilan qaysi sanagacha ko‘rib chiqishi lozim?",
+    "payload": {
+     "options": [
+      "2026-yil 12-fevral",
+      "2026-yil 2-aprel",
+      "2026-yil 2-mart",
+      "2026-yil 17-fevral"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: hujjatlar «diniy tashkilotni qayta ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran o‘n besh kunlik muddatda» ko‘rib chiqiladi. 2-fevraldan 15 kun — 17-fevral. 2-mart bir oylik muddatga to‘g‘ri keladi, u birinchi marta ro‘yxatdan o‘tkazishga tegishli. 12-fevral (10 kun) va 2-aprel (2 oy) muddatlari qonunda yo‘q.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 21-modda: «diniy tashkilotni qayta ro‘yxatdan o‘tkazish uchun — murojaat olingan kundan e’tiboran o‘n besh kunlik muddatda»"
+  },
+  {
+   "id": 2795,
+   "action": "rewrite",
+   "reason": "Qonun tarixiga oid, modda raqamlari sonini so‘raydigan va manbaga bog‘lanmagan savol edi; 26-moddaga (to‘xtatib turish oqibatlari) bog‘langan raqamlangan fikrlar savoliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Sud qarori bilan faoliyati to‘xtatib turilgan diniy tashkilot haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Tashkilotning xayriya fondlari muassisi sifatidagi huquqlari ham to‘xtatib turiladi.",
+      "2) Tashkilotga tadbirlar tashkil etish taqiqlanadi.",
+      "3) Tashkilot bank omonatlaridan mehnat shartnomalari bo‘yicha xarajatlar uchun ham foydalana olmaydi.",
+      "4) Tashkilot bank omonatlaridan jarimalar to‘lash uchun foydalanishi mumkin.",
+      "5) Qoidabuzarlik bartaraf etilmasa, ro‘yxatdan o‘tkazuvchi organ tashkilotni o‘z qarori bilan tugatadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "26-modda: faoliyat to‘xtatib turilganda «uning xayriya fondlari muassisi sifatidagi huquqlari ham to‘xtatib turiladi, unga tadbirlar tashkil etish, bank omonatlaridan foydalanish taqiqlanadi, bundan xo‘jalik faoliyati, mehnat shartnomalari bo‘yicha xarajatlar ... va jarimalar to‘lashga doir xarajatlar mustasno». Demak, 1, 2, 4 to‘g‘ri. 3 xato: mehnat shartnomalari bo‘yicha xarajatlar istisno qilingan. 5 xato: organ tashkilotni o‘zi tugatmaydi, faqat sudga tugatish haqida taqdimnoma kiritishi mumkin (26-moddaning uchinchi qismi, 27-modda).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 26-modda: «...unga tadbirlar tashkil etish, bank omonatlaridan foydalanish taqiqlanadi, bundan xo‘jalik faoliyati, mehnat shartnomalari bo‘yicha xarajatlar, ... zararlarning o‘rnini qoplash va jarimalar to‘lashga doir xarajatlar mustasno.»"
+  },
+  {
+   "id": 2860,
+   "action": "rewrite",
+   "reason": "Izoh juda qisqa, manba qavsi yo‘q; stem 25-moddaning ikkinchi qismiga (to‘xtatib turish muddati) aniqlashtirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Diniy tashkilot qoidabuzarliklarni taqdimnomada belgilangan muddatda bartaraf etmasa, uning faoliyati prokuratura organlarining yoki ro‘yxatdan o‘tkazuvchi organning taqdimnomasi asosida sud qarori bilan ___ bo‘lgan muddatga to‘xtatib turiladi.",
+    "payload": {
+     "options": [
+      "uch oygacha",
+      "bir yilgacha",
+      "olti oygacha",
+      "ikki yilgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: qoidabuzarliklar belgilangan muddatda bartaraf etilmasa, «diniy tashkilot faoliyati prokuratura organlarining yoki ro‘yxatdan o‘tkazuvchi organning taqdimnomasi asosida sud qarori bilan olti oygacha bo‘lgan muddatga to‘xtatib turiladi». Uch oy, bir yil va ikki yil muddatlari bu norma uchun belgilanmagan. Diqqat: to‘xtatib turish faqat sud qarori bilan bo‘ladi, prokuratura yoki adliya organi faqat taqdimnoma kiritadi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 25-modda: «...diniy tashkilot faoliyati prokuratura organlarining yoki ro‘yxatdan o‘tkazuvchi organning taqdimnomasi asosida sud qarori bilan olti oygacha bo‘lgan muddatga to‘xtatib turiladi.»"
+  },
+  {
+   "id": 2902,
+   "action": "rewrite",
+   "reason": "Litsenziya fakti 1717-savolga kiritildi (takror); savol 12-moddaga (diniy tashkilot huquq va majburiyatlari) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysilari qonunda diniy tashkilotning majburiyati emas, balki HUQUQI sifatida nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) xayriya faoliyatini amalga oshirish;",
+      "2) adliya organlariga o‘tgan yilgi faoliyati to‘g‘risida har yili axborot taqdim etish;",
+      "3) ustavda ko‘rsatilgan vazifalarni bajarish uchun tadbirkorlik tuzilmalarini tashkil etish;",
+      "4) ziyoratlarni tashkil etish maqsadida xalqaro aloqalar o‘rnatish;",
+      "5) ibodat qilish uchun mo‘ljallangan joylarda qulay shart-sharoitlar yaratish."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-moddaning birinchi qismida diniy tashkilot huquqlari sanalgan: «xayriya faoliyatini amalga oshirish», «ustavda ko‘rsatilgan vazifalarni bajarish uchun tadbirkorlik tuzilmalarini tashkil etish», «ziyoratlarni tashkil etish ... maqsadida xalqaro aloqalar o‘rnatish» — 1, 3, 4. 2 va 5 shu moddaning ikkinchi qismidagi majburiyatlardir: diniy tashkilot adliya organlariga har yili axborot taqdim etishi va ibodat joylarida qulay shart-sharoit yaratishi «shart».",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 12-modda: «Diniy tashkilot quyidagi huquqlarga ega: ... xayriya faoliyatini amalga oshirish; ... ustavda ko‘rsatilgan vazifalarni bajarish uchun tadbirkorlik tuzilmalarini tashkil etish; ... ziyoratlarni tashkil etish ... maqsadida xalqaro aloqalar o‘rnatish»"
+  },
+  {
+   "id": 2956,
+   "action": "rewrite",
+   "reason": "4-fikr eski tahrir (100 nafar) bilan solishtirishga qurilgan, 23-moddadagi asoslar to‘liq qamralmagan edi; fikrlar 23-moddaga moslab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Quyidagi holatlardan qaysilari diniy tashkilotni ro‘yxatdan o‘tkazishni rad etish uchun qonunda nazarda tutilgan asos hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) tashkilot tuzilishidan maqsad konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirish bo‘lsa;",
+      "2) shu tumanda ayni konfessiyaning boshqa mahalliy diniy tashkiloti allaqachon ro‘yxatdan o‘tgan bo‘lsa;",
+      "3) taqdim etilgan ta’sis hujjatlarida atayin noto‘g‘ri axborot mavjudligi aniqlangan bo‘lsa;",
+      "4) ta’sischilarning birortasi ham oliy ma’lumotga ega bo‘lmasa;",
+      "5) tuzilayotgan tashkilot diniy tashkilot sifatida e’tirof etilmagan bo‘lsa."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "23-modda rad etish asoslarini sanaydi: tashkil etilishi «konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirish ... maqsadini ko‘zlagan bo‘lsa»; tuzish tartibi buzilgan yoki hujjatlarda nomuvofiqlik bo‘lsa; «tuzilayotgan tashkilot diniy tashkilot sifatida e’tirof etilmagan bo‘lsa»; «ta’sis hujjatlarida atayin noto‘g‘ri axborot mavjudligi aniqlangan bo‘lsa». Demak, 1, 3, 5. 2 xato: bir tumanda ayni konfessiyaning boshqa tashkiloti borligi rad etish asosi emas. 4 xato: ta’sischilarga ma’lumot talabi qo‘yilmaydi (3-moddaga ko‘ra — 18 yosh, doimiy yashash, kamida 50 nafar).",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5491534 23-modda: «...tuzilayotgan tashkilot diniy tashkilot sifatida e’tirof etilmagan bo‘lsa; taqdim etilgan ta’sis hujjatlarida atayin noto‘g‘ri axborot mavjudligi aniqlangan bo‘lsa.»"
+  },
+  {
+   "id": 2967,
+   "action": "rewrite",
+   "reason": "Oddiy, javobi oson topiladigan savol, manba qavsi yo‘q; 8-modda bo‘yicha raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Ta’lim tizimi va din munosabatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasida ta’lim tizimi dindan ajratilgan.",
+      "2) Diniy ta’lim muassasalarida o‘qishga fuqarolar umumiy o‘rta, o‘rta maxsus yoki professional ta’lim olganidan keyin qabul qilinadi.",
+      "3) Ota-onalarning roziligi bilan maktablarning o‘quv dasturlariga diniy fanlar kiritilishi mumkin.",
+      "4) Diniy professional ta’lim olgan shaxslar diniy ta’lim muassasalarida diniy fanlarni o‘qitish huquqiga ega.",
+      "5) Diniy ta’lim muassasalariga faqat oliy ta’lim olgan fuqarolar qabul qilinadi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: «Ta’lim tizimi dindan ajratilgandir»; diniy ta’lim muassasalarida o‘qishga «umumiy o‘rta, o‘rta maxsus ta’lim yoki professional ta’lim olganidan keyin qabul qilinadi»; diniy professional ta’lim olgan shaxslar diniy ta’lim muassasalarida diniy fanlarni o‘qitish huquqiga ega — 1, 2, 4 to‘g‘ri. 3 xato: o‘quv dasturlariga diniy fanlar kiritilishiga yo‘l qo‘yilmaydi (diniy ta’lim muassasalari bundan mustasno), ota-ona roziligi istisno emas. 5 xato: oliy ta’lim talab qilinmaydi.",
+    "source_note": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi Qonun (O‘RQ-699), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5491534 8-modda: «Ta’lim tizimining o‘quv dasturlariga diniy fanlar kiritilishiga (bundan diniy ta’lim muassasalari mustasno) yo‘l qo‘yilmaydi... Diniy ta’lim muassasalarida o‘qishga fuqarolar ... umumiy o‘rta, o‘rta maxsus ta’lim yoki professional ta’lim olganidan keyin qabul qilinadi.»"
+  },
+  {
+   "id": 24,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh juda qisqa; variantlar boshqa davlat organlari bilan almashtirildi, izoh kengaytirildi (oson savol sifatida saqlandi).",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Siyosiy partiyalar O‘zbekiston Respublikasi ___ tomonidan ro‘yxatga olinadi.",
+    "payload": {
+     "options": [
+      "Adliya vazirligi",
+      "Markaziy saylov komissiyasi",
+      "Vazirlar Mahkamasi",
+      "Oliy Majlisi Senati"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: «Siyosiy partiyalar O‘zbekiston Respublikasi Adliya vazirligi tomonidan ro‘yxatga olinadi». Markaziy saylov komissiyasi partiyalarni ro‘yxatga olmaydi, u saylovlarni tashkil etadi. Vazirlar Mahkamasi va Senat ham ro‘yxatga olish vakolatiga ega emas. 17-moddaga ko‘ra Adliya vazirligi partiyalar faoliyatining qonunchilikka muvofiqligini ham nazorat qiladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/54191 8-modda: «Siyosiy partiyalar O‘zbekiston Respublikasi Adliya vazirligi tomonidan ro‘yxatga olinadi.»"
+  },
+  {
+   "id": 1840,
+   "action": "rewrite",
+   "reason": "Ro‘yxatga oluvchi organ fakti 24-savol bilan takrorlangan edi; savol 9-moddaga (rad etish ustidan shikoyat) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Siyosiy partiyani ro‘yxatga olish rad etilgan taqdirda bu qaror ustidan belgilangan tartibda qaysi organga shikoyat qilish mumkin?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Konstitutsiyaviy sudiga",
+      "O‘zbekiston Respublikasi Bosh prokuraturasiga",
+      "Toshkent shahar sudiga",
+      "O‘zbekiston Respublikasi Oliy sudiga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "9-modda: «Siyosiy partiyani ro‘yxatga olishni rad etish ustidan O‘zbekiston Respublikasi Oliy sudiga belgilangan tartibda shikoyat qilish mumkin». Konstitutsiyaviy sud normativ hujjatlarning Konstitutsiyaga muvofiqligini ko‘radi, bunday shikoyatlarni emas. Toshkent shahar sudi va Bosh prokuratura qonunda ko‘rsatilmagan. Bundan tashqari, rahbar organ a’zolari xabarnoma olingan kundan bir oy ichida hujjatlarni muvofiqlashtirib, Adliya vazirligiga takror murojaat qilishi mumkin.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 9-modda: «Siyosiy partiyani ro‘yxatga olishni rad etish ustidan O‘zbekiston Respublikasi Oliy sudiga belgilangan tartibda shikoyat qilish mumkin.»"
+  },
+  {
+   "id": 29,
+   "action": "rewrite",
+   "reason": "Modda raqami–sarlavha moslashtirish edi, manba yo‘q; 9, 11, 14-moddalardagi muddat va ko‘rsatkichlar jadvaliga aylantirildi, ortiqcha variant qo‘shildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9, 11 va 14-moddalari) Holatni qonunda belgilangan muddat yoki ko‘rsatkich bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "Ro‘yxatga olish rad etilgach, hujjatlarni muvofiqlashtirib Adliya vazirligiga takror murojaat qilish",
+      "Partiya ustaviga muvofiq tarqalib ketganda oliy organning Adliya vazirligiga xabar qilishi",
+      "Faoliyat to‘xtatib qo‘yilganidan so‘ng taqiqlangan harakatlar takrorlansa, Oliy sud qarori bilan tugatish",
+      "Xalq deputatlari Kengashida partiya guruhini tuzish"
+     ],
+     "right": [
+      "kamida uch nafar deputat birlashganda",
+      "uch kunlik muddat ichida",
+      "xabarnoma olingan kundan bir oy ichida",
+      "olti oy ichida",
+      "bir yil muddat ichida"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      1,
+      4,
+      0
+     ]
+    },
+    "explanation": "9-modda: rahbar organ a’zolari rad etish to‘g‘risidagi «xabarnoma olingan kundan e’tiboran bir oy ichida» takror murojaat qilishi mumkin. 11-modda: partiya tarqalib ketganda «partiya oliy organi uch kunlik muddat ichida» Adliya vazirligiga xabar qiladi; faoliyat to‘xtatib qo‘yilganidan so‘ng «bir yil muddat ichida» o‘sha harakatlar takrorlansa, Oliy sud qarori bilan tugatiladi. 14-modda: partiya guruhi «kamida uch nafar deputat birlashgan taqdirda» tuziladi. «Olti oy» — ortiqcha: bu muddat 10-moddaga ko‘ra faoliyatni to‘xtatib turishning eng uzoq muddati.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 9, 11, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 9-modda: «...xabarnoma olingan kundan e’tiboran bir oy ichida...»; 11-modda: «...partiya oliy organi uch kunlik muddat ichida...», «...bir yil muddat ichida...»; 14-modda: «...kamida uch nafar deputat birlashgan taqdirda tuziladi»"
+  },
+  {
+   "id": 34,
+   "action": "rewrite",
+   "reason": "Fikrlarda «1–4» raqamlash yo‘q, ekologik partiya haqidagi fikr qonun matniga emas, faktga tayangan; 3-modda bo‘yicha qayta yozildi, 5 ta fikr berildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagi siyosiy partiyalardan qaysilarini tuzish va ularning faoliyat ko‘rsatishi qonunda taqiqlangan?",
+    "payload": {
+     "statements": [
+      "1) konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilib qo‘yuvchi;",
+      "2) o‘zini parlamentdagi muxolifat deb e’lon qilgan;",
+      "3) xalqning sog‘lig‘i va ma’naviyatiga tajovuz qiluvchi;",
+      "4) Qonunchilik palatasida fraksiyaga ega bo‘lmagan;",
+      "5) milliy va diniy ruhdagi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-moddaning ikkinchi qismi taqiqlangan partiyalarni sanaydi: «konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilib qo‘yuvchi», «xalqning sog‘lig‘i va ma’naviyatiga tajovuz qiluvchi», «milliy va diniy ruhdagi partiyalar» — 1, 3, 5. 2 xato: 13¹-moddaga ko‘ra fraksiya o‘zini muxolifat deb e’lon qilishga haqli, bu taqiq asosi emas. 4 xato: fraksiyaning yo‘qligi partiya faoliyatini taqiqlashga asos bo‘lmaydi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 3-modda: «Quyidagi siyosiy partiyalarni tuzish va ularning faoliyat ko‘rsatishi taqiqlanadi: konstitutsiyaviy tuzumni zo‘rlik bilan o‘zgartirishni maqsad qilib qo‘yuvchi; ... xalqning sog‘lig‘i va ma’naviyatiga tajovuz qiluvchi; milliy va diniy ruhdagi partiyalar.»"
+  },
+  {
+   "id": 68,
+   "action": "rewrite",
+   "reason": "«...mumkinmi?» shaklidagi oddiy savol, manba qavsi yo‘q; 6-moddaning oxirgi qismi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qo‘shni davlatda ro‘yxatdan o‘tgan siyosiy partiya Toshkent shahrida o‘z vakolatxonasini ochib, O‘zbekistonda faoliyat yuritmoqchi. Qonunga ko‘ra bu masala qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Bunday bo‘linmani ochishga yo‘l qo‘yilmaydi",
+      "Adliya vazirligida ro‘yxatdan o‘tsa, ochishi mumkin",
+      "Vazirlar Mahkamasi akkreditatsiyasi bilan ochishi mumkin",
+      "Kamida ellik nafar fuqaro qo‘llasa, ochishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-moddaning oxirgi qismi: «O‘zbekiston Respublikasi hududida xorijiy davlatlarning siyosiy partiyalarini, ularning bo‘linmalarini tashkil etishga va ularning faoliyati amalga oshirilishiga yo‘l qo‘yilmaydi». Taqiq mutlaq — Adliya vazirligida ro‘yxatdan o‘tish yoki Vazirlar Mahkamasi akkreditatsiyasi uni bekor qilmaydi. «Ellik kishi» — O‘zbekiston partiyasini tuzish tashabbuskorlarining eng kam soni, xorijiy partiyaga tatbiq etilmaydi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 6-modda: «O‘zbekiston Respublikasi hududida xorijiy davlatlarning siyosiy partiyalarini, ularning bo‘linmalarini tashkil etishga va ularning faoliyati amalga oshirilishiga yo‘l qo‘yilmaydi.»"
+  },
+  {
+   "id": 89,
+   "action": "rewrite",
+   "reason": "6-moddadagi raqamlar 351, 1857, 628 va boshqa savollar bilan takrorlangan edi, manba yo‘q; 13, 13¹, 14-moddalardagi tushunchalar jadvaliga ko‘chirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13, 13¹ va 14-moddalari) Tushunchani uning qonundagi tavsifi bilan moslashtiring (o‘ng ustunda bitta ortiqcha tavsif bor).",
+    "payload": {
+     "left": [
+      "parlamentdagi ko‘pchilik",
+      "parlamentdagi muxolifat",
+      "partiya guruhi",
+      "siyosiy partiya fraksiyasi"
+     ],
+     "right": [
+      "partiya siyosatini uyushqoqlik bilan o‘tkazish uchun Qonunchilik palatasida partiyadan ko‘rsatilgan deputatlar tuzgan birlashma",
+      "Qonunchilik palatasidagi o‘rinlarning ko‘p qismini egallagan fraksiya (yoki fraksiyalar bloki)",
+      "Senatda viloyat Kengashlari tomonidan saylangan senatorlarning birlashmasi",
+      "Jo‘qorg‘i Kenges yoki xalq deputatlari Kengashida partiyadan ko‘rsatilgan deputatlarning ro‘yxatdan o‘tkazilgan birlashmasi",
+      "yangi shakllantirilgan hukumatning yo‘li va dasturiga qo‘shilmaydigan fraksiyalar"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      4,
+      3,
+      0
+     ]
+    },
+    "explanation": "13¹-modda: «Qonunchilik palatasida ko‘pchilik o‘rinni egallagan siyosiy partiya fraksiyasi parlamentdagi ko‘pchilikni tashkil etadi» (bir necha fraksiya blok tuzib ham tashkil etishi mumkin); hukumatning yo‘li va dasturiga «qo‘shilmaydigan» fraksiyalar o‘zini muxolifat deb e’lon qilishi mumkin. 14-modda: partiya guruhi — Jo‘qorg‘i Kenges, xalq deputatlari Kengashida partiyadan ko‘rsatilgan deputatlarning ro‘yxatdan o‘tkazilgan birlashmasi. 13-modda: fraksiyalar «o‘z partiyalarining siyosatini uyushqoqlik bilan o‘tkazish uchun» tuziladi. Senatdagi senatorlar birlashmasi qonunda yo‘q — ortiqcha.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 13, 13¹, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 13¹-modda: «...ko‘pchilik o‘rinni egallagan siyosiy partiya fraksiyasi parlamentdagi ko‘pchilikni tashkil etadi... hukumatning tutgan yo‘li va dasturiga ... qo‘shilmaydigan siyosiy partiyalar fraksiyalari o‘zlarini muxolifat deb e’lon qilishi mumkin»"
+  },
+  {
+   "id": 325,
+   "action": "rewrite",
+   "reason": "«Sakkizta hududiy subyekt» fakti 1028, 351, 1857 bilan takrorlangan edi; savol 10-moddaga (faoliyatni to‘xtatib turish) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Siyosiy partiya faoliyatini to‘xtatib turish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonun buzilganda Adliya vazirligi partiya rahbar organlariga yozma xabar qilib, buzilishlarni bartaraf etish muddatini belgilaydi.",
+      "2) Faoliyatni to‘xtatib turish Adliya vazirligi yoki Bosh prokurorning taqdimnomasiga binoan amalga oshiriladi.",
+      "3) Faoliyatni Konstitutsiyaviy sud uch oygacha muddatga to‘xtatib turishi mumkin.",
+      "4) To‘xtatib turilgan davrda partiyaga tashviqot man qilinadi, biroq u saylovlarda ishtirok etishi mumkin.",
+      "5) To‘xtatib turilgan davrda partiyaga ommaviy axborot vositalaridan foydalanish man qilinadi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: Adliya vazirligi qaysi normalar buzilganini ko‘rsatib partiya rahbar organlariga yozma xabar qiladi va muddat belgilaydi; bartaraf etilmasa, «Adliya vazirligi yoki ... Bosh prokurorining taqdimnomasiga binoan ... Oliy sudi siyosiy partiyaning faoliyatini olti oygacha muddatga to‘xtatib turishi mumkin». To‘xtatib turilgan davrda partiyaning «har qanday ommaviy axborot vositalaridan foydalanishi, targ‘ibot va tashviqot ishlarini olib borishi, saylovlarda ishtirok etishi man qilinadi». Demak, 1, 2, 5. 3 xato: organ — Oliy sud, muddat — olti oygacha. 4 xato: saylovlarda ishtirok etish ham man etiladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 10-modda: «...Adliya vazirligi yoki ... Bosh prokurorining taqdimnomasiga binoan ... Oliy sudi siyosiy partiyaning faoliyatini olti oygacha muddatga to‘xtatib turishi mumkin... partiyaning har qanday ommaviy axborot vositalaridan foydalanishi, targ‘ibot va tashviqot ishlarini olib borishi, saylovlarda ishtirok etishi man qilinadi.»"
+  },
+  {
+   "id": 351,
+   "action": "rewrite",
+   "reason": "Fikrlar «1)» raqamlashsiz, 3 va 4-fikrlar bir-birini istisno qilib javobni oshkor qilardi; 6-modda bo‘yicha qayta yozildi (imzolar, tashabbuskorlar, ta’sis s’ezdi, xabar adresati).",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Siyosiy partiyani tuzish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Partiyaga birlashish istagidagi kamida yigirma ming fuqaroning imzosi talab etiladi.",
+      "2) Imzolar kamida beshta hududiy subyektdan yig‘ilishi kifoya.",
+      "3) Partiya tuzish tashabbuskorlari kamida ellik kishidan iborat bo‘lishi lozim.",
+      "4) Ta’sis s’ezdi (konferensiyasi) partiya ustavi va dasturini qabul qiladi, uning saylab qo‘yiladigan organlarini tuzadi.",
+      "5) Tashkiliy qo‘mita o‘z tashabbusi to‘g‘risida Oliy Majlis Qonunchilik palatasiga xabar qiladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: partiya tuzish uchun «kamida sakkizta hududiy subyektda ... yashayotgan ... kamida yigirma ming fuqaroning imzosi» talab etiladi; tashabbuskorlar «kamida ellik kishidan iborat bo‘lishi» lozim; ta’sis s’ezdi «partiya ustavi va dasturini qabul qiladi, uning saylab qo‘yiladigan organlarini tuzadi» — 1, 3, 4. 2 xato: beshta emas, kamida sakkizta hududiy subyekt. 5 xato: tashkiliy qo‘mita Qonunchilik palatasiga emas, Adliya vazirligiga xabar qiladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 6-modda: «...kamida sakkizta hududiy subyektda (viloyatda), shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahrida yashayotgan ... kamida yigirma ming fuqaroning imzosi bo‘lishi talab etiladi. Siyosiy partiya tuzish tashabbuskorlari kamida ellik kishidan iborat bo‘lishi...»"
+  },
+  {
+   "id": 628,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izoh juda qisqa; 1666-savol bilan takrorlangan fakt shu savolda qoldirildi, stem aniqlashtirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Siyosiy partiya tuzish bo‘yicha tashkiliy qo‘mita o‘zi tuzilgan kundan boshlab uzog‘i bilan ___ faoliyat ko‘rsatish huquqiga ega.",
+    "payload": {
+     "options": [
+      "bir oy",
+      "uch oy",
+      "olti oy",
+      "bir yil"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: «Tashkiliy qo‘mita tuzilgan kundan boshlab uzog‘i bilan uch oy faoliyat ko‘rsatish huquqiga egadir». Bir oy — 8-moddaga ko‘ra ustav qabul qilinganidan keyin hujjatlarni topshirish muddati. Olti oy — 10-moddaga ko‘ra faoliyatni to‘xtatib turishning eng uzoq muddati. Bir yil — 11-moddadagi takroriy huquqbuzarlik muddati.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 6-modda: «Tashkiliy qo‘mita tuzilgan kundan boshlab uzog‘i bilan uch oy faoliyat ko‘rsatish huquqiga egadir.»"
+  },
+  {
+   "id": 665,
+   "action": "rewrite",
+   "reason": "Fikrlar «1)» raqamlashsiz, imzolar ro‘yxati qamrab olinmagan; 8-modda bo‘yicha 5 ta fikr bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Siyosiy partiyani ro‘yxatdan o‘tkazish uchun Adliya vazirligiga taqdim etiladigan hujjatlar qatoriga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "statements": [
+      "1) partiya rahbar organining kamida uch a’zosi imzolagan ariza;",
+      "2) partiyaning barcha a’zolari pasportlarining nusxalari;",
+      "3) ta’sis s’ezdi yoki konferensiyasining bayoni;",
+      "4) partiyaga birlashish istagini bildirgan ellik ming fuqaroning imzolangan ro‘yxati;",
+      "5) ustav va dastur."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-modda: ro‘yxatdan o‘tkazish uchun «partiya rahbar organining kamida uch a’zosi imzolagan ariza; ustav; dastur; ta’sis s’ezdi yoki konferensiyasining bayoni» va qonun talablari bajarilganini tasdiqlovchi hujjatlar taqdim etiladi — 1, 3, 5. 2 xato: barcha a’zolarning pasport nusxalari talab qilinmaydi. 4 xato: imzolangan ro‘yxat ellik ming emas, yigirma ming nafar fuqaroniki bo‘ladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 8-modda: «partiya rahbar organining kamida uch a’zosi imzolagan ariza; ustav; dastur; ta’sis s’ezdi yoki konferensiyasining bayoni; ... yigirma ming nafar O‘zbekiston Respublikasi fuqarosining o‘zlari imzo qo‘ygan ro‘yxati...»"
+  },
+  {
+   "id": 725,
+   "action": "rewrite",
+   "reason": "Oddiy savol, manba qavsi yo‘q; 4-moddaning a’zolikka oid barcha qismlari bo‘yicha raqamlangan fikrlar savoliga aylantirildi (1501-savoldagi «bitta partiya» fakti ham shu yerga o‘tkazildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Siyosiy partiyaga a’zolik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Fuqaro bir paytning o‘zida faqat bitta siyosiy partiyaga a’zo bo‘lishi mumkin.",
+      "2) Partiyaga mansubligiga ko‘ra fuqaroga imtiyoz yoki ustunlik berish taqiqlanadi.",
+      "3) Partiyaga a’zolik jamoaviy tartibda — boshlang‘ich tashkilot ro‘yxati bo‘yicha qayd etiladi.",
+      "4) Prezident vakolat muddati davomida partiyaga a’zolikni to‘xtatib turishi yoki butunlay to‘xtatishi shart.",
+      "5) Prezident vakolat muddati davomida partiya raisi lavozimini saqlab qolishi mumkin."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: fuqaro «bir paytning o‘zida faqat bitta siyosiy partiyaga a’zo bo‘lishi mumkin»; partiyaga mansubligiga ko‘ra «imtiyozlar yoki ustunliklar berish taqiqlanadi»; Prezident vakolat muddati davomida «siyosiy partiyaga a’zolikni yoki unda ishtirok etishni to‘xtatib turishi yoxud butunlay to‘xtatishi shart» — 1, 2, 4. 3 xato: a’zolik «yakka tartibda qayd etiladi». 5 xato: Prezident partiyada ishtirok etishni ham to‘xtatadi, demak rahbarlik lavozimini saqlab qololmaydi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 4-modda: «...bir paytning o‘zida faqat bitta siyosiy partiyaga a’zo bo‘lishi mumkin... Siyosiy partiyalarga a’zolik yakka tartibda qayd etiladi.»"
+  },
+  {
+   "id": 883,
+   "action": "rewrite",
+   "reason": "Kazusda manba qavsi va aniq taraflar yo‘q edi; MChJ va aniq vaziyat bilan qayta yozildi, variantlar uzunligi tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) “Baraka” MChJ direktori xodimlarga ish vaqtida o‘zi a’zo bo‘lgan partiya nomidan aholi o‘rtasida siyosiy tashviqot o‘tkazishni topshirdi. Direktorning bu talabiga qanday baho beriladi?",
+    "payload": {
+     "options": [
+      "Qonuniy — agar xodimlar bunga oldindan yozma rozilik bergan bo‘lsa",
+      "Qonuniy — faqat rasmiy saylov kampaniyasi davomida o‘tkazilsa",
+      "Qonuniy — agar bu ish uchun xodimlarga alohida haq to‘lansa",
+      "Qonunga zid — xususiy ish beruvchiga bunday talab man etiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-modda: «Xususiy ish beruvchilarning o‘z xodimlaridan ular mehnat vazifalarini bajarayotgan paytda partiya nomidan siyosiy faoliyat bilan shug‘ullanishni talab qilishi man etiladi». Taqiq mutlaq: xodimlarning roziligi, saylov kampaniyasi davri yoki qo‘shimcha haq to‘lash uni bekor qilmaydi. Shu moddaga ko‘ra partiya tadbirlari asosan a’zolarning ishdan tashqari vaqtida o‘tkaziladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 5-modda: «Xususiy ish beruvchilarning o‘z xodimlaridan ular mehnat vazifalarini bajarayotgan paytda partiya nomidan siyosiy faoliyat bilan shug‘ullanishni talab qilishi man etiladi.»"
+  },
+  {
+   "id": 1028,
+   "action": "rewrite",
+   "reason": "«Sakkizta hududiy subyekt» fakti 325, 351 bilan takrorlangan edi; savol 13-moddaga (fraksiya rahbari maqomi) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Siyosiy partiya fraksiyasining rahbari O‘zbekiston Respublikasi Oliy Majlisi Qonunchilik palatasi ___ tarkibiga kiradi.",
+    "payload": {
+     "options": [
+      "devoni",
+      "Kengashi",
+      "kelishuv komissiyasi",
+      "Hisob palatasi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: «Siyosiy partiya fraksiyasining rahbari O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Kengashi tarkibiga kiradi». Qonunchilik palatasining devoni fraksiyalar faoliyatiga tashkiliy-texnik xizmat ko‘rsatadi, lekin rahbarlar uning tarkibiga kirmaydi. Kelishuv komissiyasida 13¹-moddaga ko‘ra muxolifat vakillari kafolatli ishtirok etadi. Hisob palatasi mansabdor shaxslari esa partiyaga umuman a’zo bo‘la olmaydi (4-modda).",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 13-modda: «Siyosiy partiya fraksiyasining rahbari O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi Kengashi tarkibiga kiradi.»"
+  },
+  {
+   "id": 1116,
+   "action": "rewrite",
+   "reason": "Hisob palatasi bo‘yicha fakt 1975 va 2467 bilan bir moddada takrorlangan; savol 17-moddaga (partiyalar faoliyati ustidan nazorat) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Siyosiy partiyalar faoliyatining Konstitutsiyaga, qonunchilikka va o‘z ustavlariga muvofiqligini qaysi organ nazorat qiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi",
+      "O‘zbekiston Respublikasi Markaziy saylov komissiyasi",
+      "O‘zbekiston Respublikasi Adliya vazirligi",
+      "O‘zbekiston Respublikasi Hisob palatasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Siyosiy partiyalarning faoliyati O‘zbekiston Respublikasi Konstitutsiyasiga, qonunchilikka va o‘z ustavlariga muvofiqligini O‘zbekiston Respublikasi Adliya vazirligi nazorat qiladi». Qonunchilik palatasiga 15-moddaga ko‘ra faqat moliyalashtirish manbalari haqidagi hisobot taqdim etiladi. Markaziy saylov komissiyasi va Hisob palatasiga bu qonun nazorat vakolatini bermagan.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 17-modda: «Siyosiy partiyalarning faoliyati O‘zbekiston Respublikasi Konstitutsiyasiga, qonunchilikka va o‘z ustavlariga muvofiqligini O‘zbekiston Respublikasi Adliya vazirligi nazorat qiladi.»"
+  },
+  {
+   "id": 1127,
+   "action": "rewrite",
+   "reason": "Stemda kontekst yo‘q («qaror» qaysi?), manba qavsi yo‘q; 8-modda bo‘yicha sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Adliya vazirligi “Yangi avlod” siyosiy partiyasini ro‘yxatga olish to‘g‘risidagi qarorni 2026-yil 14-aprelda qabul qildi. Qaror partiya rahbar organiga eng kechi bilan qaysi sanagacha berilishi yoki pochta orqali jo‘natilishi lozim?",
+    "payload": {
+     "options": [
+      "2026-yil 15-aprel",
+      "2026-yil 14-may",
+      "2026-yil 24-aprel",
+      "2026-yil 17-aprel"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-modda: «Qaror qabul qilingach, uzog‘i bilan uch kun muddat ichida u siyosiy partiya rahbar organiga beriladi yoki pochta orqali jo‘natiladi». 14-apreldan uch kun — 17-aprel. 15-aprel (bir kun) qonundagi muddatdan qisqa, 24-aprel (o‘n kun) va 14-may (bir oy) esa undan uzun; bir oy — arizani ko‘rib chiqish muddati.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 8-modda: «Qaror qabul qilingach, uzog‘i bilan uch kun muddat ichida u siyosiy partiya rahbar organiga beriladi yoki pochta orqali jo‘natiladi.»"
+  },
+  {
+   "id": 1173,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy muddat savoli; 8-modda bo‘yicha sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) “Taraqqiyot” siyosiy partiyasining ta’sis s’ezdi 2026-yil 15-mayda partiya ustavini qabul qildi. Ro‘yxatdan o‘tkazish uchun hujjatlar Adliya vazirligiga eng kechi bilan qaysi sanagacha taqdim etilishi kerak?",
+    "payload": {
+     "options": [
+      "2026-yil 22-may",
+      "2026-yil 15-avgust",
+      "2026-yil 15-iyun",
+      "2026-yil 15-noyabr"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: «Siyosiy partiyani ro‘yxatdan o‘tkazish uchun ustav qabul qilingan kundan e’tiboran bir oy muddat ichida» hujjatlar taqdim etiladi. 15-maydan bir oy — 15-iyun. 22-may (yetti kun) — 6-moddadagi tashkiliy qo‘mita xabari muddatiga o‘xshash; 15-avgust (uch oy) — tashkiliy qo‘mitaning faoliyat muddatiga mos; 15-noyabr (olti oy) muddati bu norma uchun belgilanmagan.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 8-modda: «Siyosiy partiyani ro‘yxatdan o‘tkazish uchun ustav qabul qilingan kundan e’tiboran bir oy muddat ichida quyidagilar taqdim etiladi...»"
+  },
+  {
+   "id": 1224,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy savol; 8-moddaning ro‘yxatga olish tartibiga oid qismlari bo‘yicha raqamlangan fikrlar savoliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Siyosiy partiyani ro‘yxatga olish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ro‘yxatdan o‘tkazish to‘g‘risidagi ariza u tushgan kundan boshlab bir oy muddat ichida ko‘rib chiqiladi.",
+      "2) Partiya ta’sis s’ezdi o‘tkazilgan kundan e’tiboran yuridik shaxs maqomini oladi.",
+      "3) Ustavga kiritilgan o‘zgartish va qo‘shimchalar ham ustavni ro‘yxatga olish uchun nazarda tutilgan tartib va muddatlarda ro‘yxatdan o‘tkaziladi.",
+      "4) Partiya ro‘yxatga olinganligi to‘g‘risidagi xabar ommaviy axborot vositalarida e’lon qilinadi.",
+      "5) Ro‘yxatga olish to‘g‘risidagi qaror Oliy Majlis Senati tomonidan tasdiqlanadi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-modda: ariza «u tushgan kundan boshlab bir oy muddat ichida ko‘rib chiqiladi»; ustavga kiritilgan o‘zgartish va qo‘shimchalar «ushbu moddada nazarda tutilgan tartibda va muddatlarda ro‘yxatdan o‘tkazilishi lozim»; ro‘yxatga olinganlik haqidagi xabar ommaviy axborot vositalarida e’lon qilinadi — 1, 3, 4. 2 xato: partiya «ro‘yxatdan o‘tgan kundan e’tiboran» yuridik shaxs maqomini oladi. 5 xato: qarorni Adliya vazirligi qabul qiladi, Senat tasdig‘i talab etilmaydi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 8-modda: «...ariza u tushgan kundan boshlab bir oy muddat ichida ko‘rib chiqiladi... Siyosiy partiya ro‘yxatdan o‘tgan kundan e’tiboran yuridik shaxs maqomini oladi...»"
+  },
+  {
+   "id": 1501,
+   "action": "rewrite",
+   "reason": "«Bitta partiya» fakti 725-savolga kiritildi; savol 1-moddadagi siyosiy partiya tushunchasiga ko‘chirildi (oson savol).",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunga ko‘ra siyosiy partiya kimlarning qarashlar, manfaatlar va maqsadlar mushtarakligi asosida tuzilgan ko‘ngilli birlashmasi hisoblanadi?",
+    "payload": {
+     "options": [
+      "fuqarolar va yuridik shaxslarning",
+      "fuqarolar va chet el fuqarolarining",
+      "faqat respublika fuqarolarining",
+      "O‘zbekistonda yashovchi barcha shaxslarning"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "1-modda: «Siyosiy partiya O‘zbekiston Respublikasi fuqarolarining qarashlar, manfaatlar va maqsadlar mushtarakligi asosida tuzilgan ... ko‘ngilli birlashmasidir». Yuridik shaxslar partiya a’zosi bo‘lmaydi. 4-moddaga ko‘ra xorijiy davlatlarning fuqarolari va fuqaroligi bo‘lmagan shaxslar partiyaga a’zo bo‘la olmaydi, shuning uchun «chet el fuqarolari» va «barcha yashovchi shaxslar» variantlari xato.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/54191 1-modda: «Siyosiy partiya O‘zbekiston Respublikasi fuqarolarining qarashlar, manfaatlar va maqsadlar mushtarakligi asosida tuzilgan ... ko‘ngilli birlashmasidir.»"
+  },
+  {
+   "id": 1666,
+   "action": "rewrite",
+   "reason": "«Uch oy» fakti 628-savol bilan takrorlangan edi; savol 11-moddaga (faoliyat tugash payti) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Siyosiy partiyaning faoliyati qaysi paytdan boshlab tugaydi?",
+    "payload": {
+     "options": [
+      "Oliy sud qarori qonuniy kuchga kirgan kundan",
+      "partiya oliy organi tarqalish haqida qaror qabul qilgan kundan",
+      "Adliya vazirligining rasmiy xabari OAVda e’lon qilingan kundan",
+      "partiya barcha a’zolari a’zolikdan chiqqan kundan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: «Adliya vazirligining siyosiy partiya faoliyati tugatilganligi to‘g‘risidagi rasmiy xabari ommaviy axborot vositalarida (OAV) e’lon qilingan kundan boshlab siyosiy partiyaning faoliyati tugaydi». Oliy sud qarori va oliy organning tarqalish haqidagi qarori — tugatish asoslari, lekin faoliyat tugash payti emas; tarqalganda oliy organ uch kun ichida Adliya vazirligiga xabar qiladi. A’zolarning chiqib ketishi qonunda tugash payti sifatida nazarda tutilmagan.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 11-modda: «O‘zbekiston Respublikasi Adliya vazirligining siyosiy partiya faoliyati tugatilganligi to‘g‘risidagi rasmiy xabari ommaviy axborot vositalarida e’lon qilingan kundan boshlab siyosiy partiyaning faoliyati tugaydi.»"
+  },
+  {
+   "id": 1738,
+   "action": "rewrite",
+   "reason": "Diniy ruhdagi partiyalar taqig‘i 34-savol bilan takrorlangan edi; savol 7-moddaga (partiya ustavi mazmuni) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Quyidagi ma’lumotlardan qaysi biri qonunga ko‘ra siyosiy partiya ustavida ko‘rsatilishi lozim bo‘lgan ma’lumotlar qatoriga kiradi?",
+    "payload": {
+     "options": [
+      "partiya rahbar organi joylashgan manzil",
+      "partiya a’zolarining to‘liq ro‘yxati va manzillari",
+      "partiya homiylarining ro‘yxati",
+      "partiya a’zolarining ish joylari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda ustavda ko‘rsatilishi lozim bo‘lgan ma’lumotlarni sanaydi: nomi, maqsad va vazifalari, tuzilishi, a’zolikka qabul qilish va chiqish tartibi, rahbar organlar vakolatlari, mablag‘lar manbalari, «partiya rahbar organi joylashgan manzil» va boshqalar. A’zolar va homiylar ro‘yxati ustavda ko‘rsatilmaydi. Ish joyi haqidagi ma’lumot 8-moddaga ko‘ra faqat saylab qo‘yiladigan organlar a’zolari bo‘yicha ro‘yxatdan o‘tkazish hujjatlarida beriladi, ustavda emas.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 7-modda: «Siyosiy partiyaning ustavida quyidagilar ko‘rsatilishi lozim: partiyaning nomi, maqsadi va vazifalari; ... partiya rahbar organi joylashgan manzil...»"
+  },
+  {
+   "id": 1857,
+   "action": "rewrite",
+   "reason": "Kazusda manba qavsi yo‘q, tashabbuskorlar soni (50) fakti 351-savol bilan takrorlangan edi; kazus imzolarning hududiy tarkibi talabiga qayta qurildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) 60 nafar tashabbuskor “Mehnat va adolat” partiyasini tuzish uchun tashkiliy qo‘mita tuzdi. Partiyaga birlashish istagini bildirgan 21 500 fuqaroning imzosi Toshkent shahri va sakkizta viloyatdan yig‘ildi, Qoraqalpog‘iston Respublikasidan esa birorta ham imzo yig‘ilmadi. Ta’sis s’ezdi o‘tkazildi. Qonunning qaysi talabi bajarilmagan?",
+    "payload": {
+     "options": [
+      "Tashabbuskorlar soniga oid talab",
+      "Imzolar soniga oid talab",
+      "Imzolarning hududiy tarkibiga oid talab",
+      "Hech qaysi talab buzilmagan — partiya ro‘yxatga olinadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: partiya tuzish uchun «kamida sakkizta hududiy subyektda (viloyatda), shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahrida yashayotgan» kamida yigirma ming fuqaroning imzosi talab etiladi. Hududlar soni yetarli (9 ta), lekin Qoraqalpog‘iston Respublikasi majburiy hududlardan biri, undan imzo yo‘q — hududiy tarkib talabi buzilgan. Tashabbuskorlar soni (60 ≥ 50) va imzolar soni (21 500 ≥ 20 000) talabga mos. Shu sababli «hech qaysi talab buzilmagan» degan variant ham xato.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 6-modda: «...kamida sakkizta hududiy subyektda (viloyatda), shu jumladan Qoraqalpog‘iston Respublikasi va Toshkent shahrida yashayotgan hamda partiyaga birlashish istagida bo‘lgan kamida yigirma ming fuqaroning imzosi bo‘lishi talab etiladi.»"
+  },
+  {
+   "id": 1950,
+   "action": "rewrite",
+   "reason": "Oddiy savol, «5-moddaga ko‘ra» manba to‘liq emas; 5-moddaning kafolatlariga oid raqamlangan fikrlar savoliga aylantirildi (2343-savoldagi tadbirlar fakti shu yerga o‘tkazildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Siyosiy partiyalar faoliyatining kafolatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Davlat partiyalarga ustavdagi maqsad va vazifalarini bajarishlari uchun teng huquqiy imkoniyatlar yaratib beradi.",
+      "2) Davlat organlari va mansabdor shaxslarning partiyalar ichki ishlariga aralashishi man etiladi.",
+      "3) Siyosiy partiyalarning davlat organlari faoliyatiga aralashuviga yo‘l qo‘yiladi.",
+      "4) Partiya tashkilotlarining tadbirlari asosan a’zolarning ishdan tashqari vaqtida va partiya mablag‘i hisobidan o‘tkaziladi.",
+      "5) Partiya tadbirlari asosan davlat budjeti mablag‘lari hisobidan moliyalashtiriladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: davlat partiyalarga «teng huquqiy imkoniyatlar yaratib beradi»; davlat organlari, mansabdor shaxslarning «siyosiy partiyalar ichki ishlariga aralashishlari ... man etiladi»; tadbirlar «asosan ular a’zolarining ishdan tashqari vaqtida va ana shu partiyalar mablag‘i hisobidan amalga oshiriladi» — 1, 2, 4. 3 xato: aksincha, «Siyosiy partiyalarning davlat organlari va mansabdor shaxslar faoliyatiga aralashuviga yo‘l qo‘yilmaydi». 5 xato: tadbirlar partiya mablag‘i hisobidan o‘tkaziladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 5-modda: «Siyosiy partiyalarning davlat organlari va mansabdor shaxslar faoliyatiga aralashuviga yo‘l qo‘yilmaydi. Siyosiy partiyalar tashkilotlarining tadbirlari asosan ular a’zolarining ishdan tashqari vaqtida va ana shu partiyalar mablag‘i hisobidan amalga oshiriladi.»"
+  },
+  {
+   "id": 1975,
+   "action": "rewrite",
+   "reason": "Fikrlar «1)» raqamlashsiz, sudyalar fakti 2467-kazus bilan takrorlangan edi; 4-moddadagi boshqa toifalar (Hisob palatasi, Milliy gvardiya, fuqaroligi bo‘lmaganlar) bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilari qonunga ko‘ra siyosiy partiyalarga a’zo bo‘la olmaydi?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Hisob palatasining mansabdor shaxslari;",
+      "2) oliy ta’lim muassasalarining professor-o‘qituvchilari;",
+      "3) O‘zbekiston Respublikasi Milliy gvardiyasi organlari xodimlari;",
+      "4) xususiy korxonalar rahbarlari;",
+      "5) fuqaroligi bo‘lmagan shaxslar."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning to‘rtinchi qismiga ko‘ra partiyalarga sudyalar, «Hisob palatasining mansabdor shaxslari», prokurorlar va prokuratura tergovchilari, ichki ishlar, «Milliy gvardiyasi organlari», davlat xavfsizlik xizmati xodimlari, harbiy xizmatchilar, «xorijiy davlatlarning fuqarolari va fuqaroligi bo‘lmagan shaxslar» a’zo bo‘la olmaydi — 1, 3, 5. 2 va 4 xato: oliy ta’lim o‘qituvchilari va xususiy korxona rahbarlari bu ro‘yxatda yo‘q.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 4-modda: «Quyidagilar siyosiy partiyalarga a’zo bo‘la olmaydilar: sudyalar; O‘zbekiston Respublikasi Hisob palatasining mansabdor shaxslari; ... Milliy gvardiyasi organlari ... xodimlari; harbiy xizmatchilar; xorijiy davlatlarning fuqarolari va fuqaroligi bo‘lmagan shaxslar.»"
+  },
+  {
+   "id": 1981,
+   "action": "rewrite",
+   "reason": "Fikrlar «1)» raqamlashsiz, manba qavsi yo‘q; 6-moddadagi xabar mazmuni bo‘yicha 5 ta fikr bilan qayta yozildi (chalg‘ituvchilar 8-modda hujjatlaridan).",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Tashkiliy qo‘mita O‘zbekiston Respublikasi Adliya vazirligiga yozma ravishda xabar qilishi lozim bo‘lgan ma’lumotlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) o‘z tashabbusi va qo‘mitaning tarkibi;",
+      "2) partiyaga birlashish istagini bildirgan fuqarolarning imzolangan ro‘yxati;",
+      "3) qo‘mitaning rahbari (yetakchisi) va joylashgan manzili;",
+      "4) partiya dasturining loyihasi;",
+      "5) ta’sis s’ezdi yoki konferensiyasi chaqiriladigan sana."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: tashkiliy qo‘mita Adliya vazirligiga «o‘z tashabbusi, qo‘mitaning tarkibi, rahbari (yetakchisi), joylashgan manzili hamda ta’sis s’ezdi yoki konferensiyasi chaqiriladigan sanani yozma ravishda xabar qilishi lozim» — 1, 3, 5. 2 xato: fuqarolarning imzolangan ro‘yxati 8-moddaga ko‘ra ro‘yxatdan o‘tkazish bosqichida taqdim etiladi. 4 xato: dastur ta’sis s’ezdida qabul qilinadi va ro‘yxatdan o‘tkazishda taqdim etiladi, qo‘mita xabarida emas.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 6-modda: «Tashkiliy qo‘mita o‘zi tuzilgan kundan boshlab yetti kunlik muddatdan kechiktirmay ... Adliya vazirligiga o‘z tashabbusi, qo‘mitaning tarkibi, rahbari (yetakchisi), joylashgan manzili hamda ta’sis s’ezdi yoki konferensiyasi chaqiriladigan sanani yozma ravishda xabar qilishi lozim.»"
+  },
+  {
+   "id": 2029,
+   "action": "rewrite",
+   "reason": "Qonun raqami xato ko‘rsatilgan (577-I emas, 337-I), savol manbaga bog‘lanmagan sana savoli edi; 2-moddaga (faoliyatning huquqiy asoslari) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Siyosiy partiyalar o‘z faoliyatini qaysi hujjatlarga muvofiq amalga oshiradi?",
+    "payload": {
+     "options": [
+      "faqat Konstitutsiya va Adliya vazirligining ko‘rsatma hamda buyruqlari",
+      "Konstitutsiya, ushbu Qonun va Markaziy saylov komissiyasining qaror hamda yo‘riqnomalari",
+      "faqat partiya s’ezdi qabul qilgan ustav va dasturlar",
+      "Konstitutsiya, ushbu Qonun, boshqa qonunchilik hujjatlari va o‘z ustavlari"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "2-modda: «Siyosiy partiyalar o‘z faoliyatlarini O‘zbekiston Respublikasi Konstitutsiyasiga, ushbu Qonunga, boshqa qonunchilik hujjatlariga muvofiq, shuningdek o‘z ustavlari asosida amalga oshiradilar». Adliya vazirligi ko‘rsatmalari yoki MSK qarorlari bilan cheklangan ro‘yxat qonunga mos emas. Faqat ustav va dastur yetarli emas — partiya avvalo Konstitutsiya va qonunlarga bo‘ysunadi. Qonun 1996-yil 26-dekabrda 337-I-son bilan qabul qilingan.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/54191 2-modda: «Siyosiy partiyalar o‘z faoliyatlarini O‘zbekiston Respublikasi Konstitutsiyasiga, ushbu Qonunga, boshqa qonunchilik hujjatlariga muvofiq, shuningdek o‘z ustavlari asosida amalga oshiradilar.» Qonun rekvizitlari: 26.12.1996, 337-I-son."
+  },
+  {
+   "id": 2074,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy muddat savoli; 6-modda bo‘yicha sana hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) “Ilg‘or avlod” partiyasini tuzish bo‘yicha tashkiliy qo‘mita 2026-yil 2-martda tuzildi va bu haqda Adliya vazirligiga 12-martda yozma xabar berdi. Xabar berish muddati bo‘yicha qonun talabi bajarilganmi?",
+    "payload": {
+     "options": [
+      "Bajarilgan — xabar o‘n kun ichida berilishi kerak",
+      "Bajarilmagan — xabar yetti kun ichida berilishi kerak edi",
+      "Bajarilgan — xabar bir oy ichida berilishi kerak, muddat o‘tmagan",
+      "Bajarilmagan — xabar uch kun ichida berilishi kerak edi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-modda: tashkiliy qo‘mita «o‘zi tuzilgan kundan boshlab yetti kunlik muddatdan kechiktirmay» Adliya vazirligiga yozma xabar qiladi. Muddat 9-martda tugagan, xabar esa 12-martda berilgan — talab buzilgan. O‘n kun va bir oy muddatlari bu holatga tegishli emas (bir oy — 8-moddaga ko‘ra hujjatlarni topshirish va arizani ko‘rib chiqish muddati). Uch kun — 8-moddaga ko‘ra qarorni partiyaga yetkazish muddati.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 6-modda: «Tashkiliy qo‘mita o‘zi tuzilgan kundan boshlab yetti kunlik muddatdan kechiktirmay O‘zbekiston Respublikasi Adliya vazirligiga ... yozma ravishda xabar qilishi lozim.»"
+  },
+  {
+   "id": 2133,
+   "action": "rewrite",
+   "reason": "Ta’sis s’ezdi fakti 351-savolga kiritildi; savol 9-moddaga (ro‘yxatga olishni rad etish asosi — nom takrorlanishi) ko‘chirilib, kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) “Yashil vodiy” siyosiy partiyasi barcha hujjatlarni o‘z vaqtida taqdim etdi, ammo xuddi shunday nomdagi jamoatchilik harakati avvalroq ro‘yxatga olingani aniqlandi. Qonunga ko‘ra qanday qaror qabul qilinadi?",
+    "payload": {
+     "options": [
+      "Partiya nomiga tartib raqami qo‘shilgan holda ro‘yxatga olinadi",
+      "Partiya Oliy sud roziligi bilan ro‘yxatga olinadi",
+      "Partiya harakat bilan birlashtirilib ro‘yxatga olinadi",
+      "Ro‘yxatga olish rad etiladi — nom takrorlanmasligi kerak"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "9-modda: partiya ustavi qonunga zid bo‘lsa «yoki oldinroq xuddi shunday nomdagi siyosiy partiya yoki jamoatchilik harakati ro‘yxatga olingan bo‘lsa, bu partiya ro‘yxatga olinmaydi». Nomga raqam qo‘shish yoki harakat bilan birlashtirish qonunda nazarda tutilmagan. Oliy sud ro‘yxatga olishga rozilik bermaydi — u faqat rad etish ustidan shikoyatni ko‘radi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 9-modda: «...yoki oldinroq xuddi shunday nomdagi siyosiy partiya yoki jamoatchilik harakati ro‘yxatga olingan bo‘lsa, bu partiya ro‘yxatga olinmaydi.»"
+  },
+  {
+   "id": 2248,
+   "action": "rewrite",
+   "reason": "«Ellik kishi» fakti 351, 2389 bilan takrorlangan edi; savol 13¹-moddaga (muxolifat fraksiyasining kafolatlangan lavozimlari) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13¹-moddasi) O‘zini parlamentdagi muxolifat deb e’lon qilgan siyosiy partiya fraksiyasining vakillari Qonunchilik palatasining bir nafar qo‘mita raisi va ___ qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallaydi.",
+    "payload": {
+     "options": [
+      "bir nafar",
+      "ikki nafar",
+      "uch nafar",
+      "to‘rt nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13¹-modda: muxolifat fraksiyasi «o‘z vakillari ... Qonunchilik palatasining bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallashi» huquqiga ega. Bir, uch, to‘rt nafar raqamlari qonunda yo‘q. Uch nafar — 14-moddaga ko‘ra mahalliy Kengashda partiya guruhini tuzish uchun zarur deputatlar soni.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 13¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 13¹-modda: «...o‘z vakillari ... Qonunchilik palatasining bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallashi»"
+  },
+  {
+   "id": 2343,
+   "action": "rewrite",
+   "reason": "Tadbirlar o‘tkazish fakti 1950-savolga kiritildi (takror); savol 15-moddaga (partiyalar mulki va moliyaviy faoliyati) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Siyosiy partiyalar mulki va moliyaviy faoliyati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Binolar, nashriyotlar va transport vositalari partiya mulki bo‘lishi mumkin.",
+      "2) Tadbirkorlik faoliyatidan olingan daromadlar partiya a’zolari o‘rtasida taqsimlanishi mumkin.",
+      "3) Tadbirkorlik faoliyati natijalari partiyaning moliyaviy hisobotida aks ettirilishi kerak.",
+      "4) Partiyalar har yili barchaning e’tibori uchun o‘z budjetlarini e’lon qilib boradi.",
+      "5) Partiyalar moliyalashtirish manbalari to‘g‘risida faqat Vazirlar Mahkamasiga hisobot beradi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "15-modda: «Binolar, inshootlar, asbob-uskunalar, nashriyotlar, transport vositalari ... siyosiy partiyalarning mulki bo‘lishi mumkin»; tadbirkorlik natijalari «moliyaviy hisobotida aks ettirilishi kerak»; partiyalar «har yili barchaning e’tibori uchun o‘z budjetlarini e’lon qilib boradi» — 1, 3, 4. 2 xato: daromadlar «partiya a’zolari o‘rtasida taqsimlanishi mumkin emas», faqat ustav vazifalariga sarflanadi. 5 xato: hisobot Vazirlar Mahkamasiga emas, Oliy Majlis Qonunchilik palatasiga yoki u vakolat bergan organga taqdim etiladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/54191 15-modda: «Siyosiy partiyalarning tadbirkorlik faoliyatidan olgan daromadlari partiya a’zolari o‘rtasida taqsimlanishi mumkin emas... Siyosiy partiyalar har yili barchaning e’tibori uchun o‘z budjetlarini e’lon qilib boradi va ... Qonunchilik palatasiga yoki u vakolat bergan organga ... hisobot taqdim etadi.»"
+  },
+  {
+   "id": 2389,
+   "action": "rewrite",
+   "reason": "«Ellik kishi» fakti 351-savol bilan takrorlangan edi; savol 12-moddaga (siyosiy partiyalar huquqlari) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Quyidagilardan qaysi biri qonunda siyosiy partiyaning huquqi sifatida nazarda tutilgan?",
+    "payload": {
+     "options": [
+      "mamlakatdagi boshqa partiya bilan ittifoq (blok) tuzish",
+      "davlat organlari qarorlarining ijrosini to‘xtatib turish",
+      "xorijiy partiyaning bo‘linmasini O‘zbekistonda ochish",
+      "sudyalar va prokurorlarni partiya a’zoligiga qabul qilish"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda siyosiy partiyalarning huquqlari qatorida «O‘zbekiston Respublikasining siyosiy partiyalari bilan ittifoq (blok) tuzish, ular bilan va boshqa jamoat birlashmalari bilan shartnoma munosabatlari o‘rnatish»ni sanaydi. Davlat organlari qarorlarini to‘xtatish huquqi yo‘q — 5-moddaga ko‘ra partiyalarning davlat organlari faoliyatiga aralashuviga yo‘l qo‘yilmaydi. Xorijiy partiya bo‘linmalarini ochish 6-modda bilan taqiqlangan. Sudyalar va prokurorlar 4-moddaga ko‘ra partiyaga a’zo bo‘la olmaydi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 12-modda: «O‘zbekiston Respublikasining siyosiy partiyalari bilan ittifoq (blok) tuzish, ular bilan va boshqa jamoat birlashmalari bilan shartnoma munosabatlari o‘rnatish.»"
+  },
+  {
+   "id": 2467,
+   "action": "rewrite",
+   "reason": "Kazusda manba qavsi yo‘q, variantlar bir xil shaklda emas edi; aniq shaxs va holat bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Viloyat sudining amaldagi sudyasi Aziz Rahimov siyosiy partiyaga a’zo bo‘lish uchun ariza berdi va partiyaning boshlang‘ich tashkiloti uni a’zolikka qabul qildi. Bu holatga qanday huquqiy baho beriladi?",
+    "payload": {
+     "options": [
+      "Qonuniy — fuqaro bir vaqtda bitta partiyaga a’zo bo‘lishi mumkin",
+      "Qonuniy — taqiq faqat Oliy sud sudyalariga nisbatan qo‘yilgan",
+      "Qonunga zid — sudyalar hech qaysi partiyaga a’zo bo‘la olmaydi",
+      "Qonunga zid — buning uchun Adliya vazirligi ruxsati kerak edi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-moddaning to‘rtinchi qismi: «Quyidagilar siyosiy partiyalarga a’zo bo‘la olmaydilar: sudyalar; ...». Taqiq barcha sudyalarga tatbiq etiladi, faqat Oliy sud sudyalariga emas. «Bitta partiya» qoidasi oddiy fuqarolarga tegishli, sudyaga taqiqni bekor qilmaydi. Adliya vazirligi a’zolikka ruxsat bermaydi — a’zolik yakka tartibda partiyaning o‘zida qayd etiladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 4-modda: «Quyidagilar siyosiy partiyalarga a’zo bo‘la olmaydilar: sudyalar; ...»"
+  },
+  {
+   "id": 2477,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ri variant boshqalaridan farqli shaklda edi; variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Siyosiy partiyalar apparati xodimlariga nisbatan qaysi qonunchilik tatbiq etiladi?",
+    "payload": {
+     "options": [
+      "davlat fuqarolik xizmati va davlat ijtimoiy ta’minoti to‘g‘risidagi qonunchilik",
+      "harbiy xizmat va unga tenglashtirilgan xizmat to‘g‘risidagi qonunchilik",
+      "faqat partiya ustavi va uning ichki nizomlari",
+      "mehnat, ijtimoiy ta’minot va ijtimoiy sug‘urta to‘g‘risidagi qonunchilik"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-moddaning oxirgi qismi: «Siyosiy partiyalar apparati xodimlariga nisbatan mehnat to‘g‘risidagi, ijtimoiy ta’minot va ijtimoiy sug‘urta haqidagi qonunchilik tatbiq etiladi». Partiya apparati davlat organi emas, shuning uchun davlat fuqarolik xizmati qonunchiligi tatbiq etilmaydi. Harbiy xizmat qonunchiligi ham ularga tegishli emas. Faqat ustav va ichki nizomlar yetarli emas — mehnat qonunchiligi to‘g‘ridan-to‘g‘ri qo‘llaniladi.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 5-modda: «Siyosiy partiyalar apparati xodimlariga nisbatan mehnat to‘g‘risidagi, ijtimoiy ta’minot va ijtimoiy sug‘urta haqidagi qonunchilik tatbiq etiladi.»"
+  },
+  {
+   "id": 2555,
+   "action": "rewrite",
+   "reason": "Fikrlar «1)» raqamlashsiz, manba to‘liq emas; 3-moddadagi prinsiplar bo‘yicha 5 ta fikr bilan qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Siyosiy partiyalar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Siyosiy partiyalar qaysi prinsiplar asosida tuziladi va faoliyat ko‘rsatadi?",
+    "payload": {
+     "statements": [
+      "1) xohish-irodani erkin bildirish;",
+      "2) davlat organlariga bo‘ysunish;",
+      "3) qonuniylik va oshkoralik;",
+      "4) a’zolarning teng huquqliligi va o‘zini o‘zi boshqarish;",
+      "5) partiyaga a’zolikning majburiyligi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-moddaning birinchi qismi: partiyalar «xohish-irodani erkin bildirish, partiyaga ixtiyoriy ravishda kirish va undan chiqish, a’zolarining teng huquqliligi, o‘zini o‘zi boshqarish, qonuniylik va oshkoralik asosida» tuziladi — 1, 3, 4. 2 xato: 5-moddaga ko‘ra davlat organlarining partiya ichki ishlariga aralashishi man etiladi, bo‘ysunish prinsipi yo‘q. 5 xato: a’zolik majburiy emas, ixtiyoriy.",
+    "source_note": "“Siyosiy partiyalar to‘g‘risida”gi Qonun (337-I), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/54191 3-modda: «...xohish-irodani erkin bildirish, partiyaga ixtiyoriy ravishda kirish va undan chiqish, a’zolarining teng huquqliligi, o‘zini o‘zi boshqarish, qonuniylik va oshkoralik asosida tuziladi va faoliyat ko‘rsatadi.»"
+  }
+ ]
+}
