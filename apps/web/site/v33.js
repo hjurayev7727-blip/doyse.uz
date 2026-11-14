@@ -357,7 +357,7 @@ window.yRank=async function(sc){hap('light');sc=sc||'';const sg=ME&&ME.sgr;
  const L=layer('<div class="yqtop"><button class="yqx" onclick="yClose()">✕</button><div class="ycol"><div class="dsp" style="font-size:21px;font-weight:800">Haftalik reyting</div><div class="yt2">Tugashiga <b data-ycd>'+cd(monLeft())+'</b></div></div><span class="ychip ac">'+fanIc()+' '+E(fanSh())+'</span></div>'+
   (sg?'<div style="padding:0 16px"><div class="yseg"><div class="th" style="width:calc((100% - 6px)/2);transform:translateX('+(sc?100:0)+'%)"></div><button class="'+(sc?'':'on')+'" onclick="yRank()">Umumiy</button><button class="'+(sc?'on':'')+'" onclick="yRank(\'gr\')">'+E(sg)+'-guruh</button></div></div>':'')+
   '<div class="yqbody" id="yRk"><div class="yt2" style="text-align:center;margin-top:30px">Yuklanmoqda…</div></div>');
- let r;try{r=await api({a:'top',gr:sc==='gr'?sg:''},10000,0,true)   // 12.11 28-poll: umumiy — bir odam bir qator, hamma fan}catch(e){}
+ let r;try{r=await api({a:'top',gr:sc==='gr'?sg:''},10000,0,true)}catch(e){}   // 12.11 28-poll: umumiy — bir odam bir qator, hamma fan
  const box=$('yRk');if(!box)return;const list=(r&&r.list)||[];
  if(!list.length){box.innerHTML='<div class="yt2" style="text-align:center;margin-top:30px">Bu hafta hali natija yo‘q — birinchi bo‘ling!</div>';return}
  const cb=yCB(),me=String((ME&&ME.name)||'').trim(),top=list.slice(0,3),PC=[['#B9C6D3','#7E8EA0'],['#FFD978','#E3920F'],['#F2B38B','#B8693A']],AC=['blue','pink','violet'];

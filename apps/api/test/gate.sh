@@ -17,6 +17,8 @@ run javob.unit.mjs node --import ./test/_cfstub.mjs test/javob.unit.mjs   # 14.1
 run google.unit.mjs node --import ./test/_cfstub.mjs test/google.unit.mjs   # 14.11: Google ID token imzosi, aud, iss, muddat
 # 13.11: qator oxiridagi «+» izoh ichida qolsa, keyingi qator chaqiruvga aylanadi (Ustoz sahifasi shunday yiqilgan)
 run "izohdagi +" sh -c '! grep -nE "[[:space:]]//[^\"]*[+][[:space:]]*$" ../web/dizayn/platforma-v6/*.js'
+# 15.11: har bir sayt/Mini App JS fayli sintaksisdan o'tadi — v33.js da izoh `}catch(e){}` ni yutib, fayl 3 kun prodda butunlay ishlamagan
+run "JS sintaksis" sh -c 'for f in ../web/site/*.js ../web/dizayn/platforma-v6/*.js; do node --check "$f" || exit 1; done; echo "hamma JS fayl sintaksisdan o'\''tdi"'
 
 # monorepo CI: GATE_UNIT=1 — faqat serversiz testlar (port ochilmaydi)
 [ -z "$GATE_UNIT" ] || { [ "$bad" = 0 ] && echo "✅ Serversiz testlar o'tdi."; exit $bad; }
