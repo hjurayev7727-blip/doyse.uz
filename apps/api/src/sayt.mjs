@@ -31,7 +31,8 @@ export function topics(fan) {
   return A.TOPICS.map(t => ({ t, name: A.T[t], mc: A.Q.filter(q => q.t === t && q.k === 'mc'), tn: A.Q.filter(q => q.t === t && q.k === 'tn'), k: A.K.filter(c => c.t === t) }));
 }
 const xoPairs = T => T.k.filter(c => short(c.f, 60) && short(c.b, 96));
-const has = (T, type) => type === 'quiz' ? T.mc.length >= 6 : type === 'tasnif' ? (T.tas?.length || (T.tn?.length || 0) >= 6) : xoPairs(T).length >= 4;
+const has = (T, type) => type === 'quiz' ? T.mc.length >= 4 :   // 14.11: 4 — yangi 21 fanning minimal banki (mavzuda 4 test); eski fanlarda 4–5 testli mavzu yo'q, ularga ta'siri yo'q
+   type === 'tasnif' ? (T.tas?.length || (T.tn?.length || 0) >= 6) : xoPairs(T).length >= 4;
 
 let LIST = null;
 export function oyinList() {

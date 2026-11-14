@@ -189,8 +189,8 @@ const app = {
       return r;
     }
     if (req.method === 'GET' && u.searchParams.get('action') === 'stats') {   // sayt v2: edge keshi 1 soat — D1 ga har tashrifda bormaydi
-      // 15.11: kesh har markazda alohida (Cache API) — tozalash o'rniga versiya: fan holati o'zgarsa `fanv` oshadi, kalit yangilanadi
-      const key = new Request(u.origin + '/api?action=stats&k=2&v=' + ((await S.get('fanv')) || 0)), hit = await caches.default.match(key);
+      // 15.11: kesh har markazda alohida (Cache API) — tozalash o'rniga versiya: fan holati o'zgarsa `fanv` oshadi, kalit yangilanadi; k=3 — 21 yangi fan (javob o'zgardi)
+      const key = new Request(u.origin + '/api?action=stats&k=3&v=' + ((await S.get('fanv')) || 0)), hit = await caches.default.match(key);
       if (hit) return hit;
       let body; try { body = await pubStats(S); } catch (e) { console.error(e?.stack || e); ctx.waitUntil(logErr(S, 'stats', e)); return reply(req, { err: 'srv' }); }
       // brauzer 1 daqiqa, edge 1 soat (s-maxage) — yangi holat foydalanuvchiga ko'pi bilan 1 daqiqada yetadi

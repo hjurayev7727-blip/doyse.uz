@@ -87,7 +87,7 @@ const menuKb = (env, L, gr) => isArenaGr(gr) ? dhnKb(env, L, gr) : ({ inline_key
 async function kbClean(S, env, u, chat) { if (await S.get('kbrm_' + u.tg)) return; await S.set('kbrm_' + u.tg, 1);
   await say(env, chat, '🧹 Menyu yangilandi — hammasi chap pastdagi <b>«DOYSE»</b> tugmasida.\nBuyruqlar: /quiz · /natija · /premium · /sozlama', { remove_keyboard: true }); }
 const langKb = () => ({ inline_keyboard: [[{ text: 'O‘zbekcha', callback_data: 'l_uz' }, { text: 'Русский', callback_data: 'l_ru' }]] });   // v30 (audit): ingliz tili olib tashlandi (7 kishi → rus)
-const groupKb = () => ({ inline_keyboard: chunk(GROUPS.filter(g => !['XOH', 'KH', 'FH', 'MOL', 'MUL', 'MH'].includes(g)).map(g => ({ text: g, callback_data: 'g_' + g })), 3) });
+const groupKb = () => ({ inline_keyboard: chunk(GROUPS.filter(g => !isArenaGr(g)).map(g => ({ text: g, callback_data: 'g_' + g })), 3) });
 const setKb = (L, o) => ({ inline_keyboard: OPTS.map(k => [{ text: (o[k] ? t(L, 'on') : t(L, 'off')) + ' ' + t(L, 'opt' + k[0].toUpperCase() + k.slice(1)), callback_data: 'o_' + k }]) });
 const joinKb = (env, L, room) => ({ inline_keyboard: [[{ text: t(L, 'btnJoin'), web_app: { url: appUrl(env, room) } }]] });
 function chunk(a, n) { const o = []; for (let i = 0; i < a.length; i += n) o.push(a.slice(i, i + n)); return o; }

@@ -27,8 +27,8 @@ export const FAN_DEF = {
   mh: { n: 'Mehnat huquqi', ic: '👷', c: ['#F97316', '#C2410C'], st: 'soon', k: 3 }   // 10.10: yangi Mehnat kodeksi asosida (arena «MH», w01–w10)
 };
 // 14.11 (8-poll): katalog — «60420100 – Yurisprudensiya» malaka talabi (29.08.2026, fanlar katalogi 4.1) va CSU o'quv rejasidagi huquqiy fanlar.
-// k — kurs (semestr: 1–2 → 1, 3–4 → 2, 5–6 → 3, 7 → 4). cat: 1 — banki hali yo'q: saytda «Tez kunda» (ochilganda xabar — fan.bell); Mini App reestrida ko'rinmaydi.
-const CAT = (n, ic, c, k) => ({ n, ic, c, st: 'soon', k, cat: 1 });
+// k — kurs (semestr: 1–2 → 1, 3–4 → 2, 5–6 → 3, 7 → 4). cat: 1 — 14.11 da katalogga qo'shilgan fan (arena.mjs da minimal banki bor; banki bo'sh bo'lsa fanList «soon» qiladi).
+const CAT = (n, ic, c, k) => ({ n, ic, c, st: 'open', k, cat: 1 });   // 14.11 (8-poll): minimal bank bilan ochiq — bankisi bo'lmasa fanList «soon» qiladi (arenaReady)
 Object.assign(FAN_DEF, {
   dht: CAT('Davlat va huquq tarixi', '📜', ['#B45309', '#78350F'], 1),
   hat: CAT('Huquqiy axborot texnologiyalari (legal tech)', '💻', ['#0EA5E9', '#0369A1'], 1),

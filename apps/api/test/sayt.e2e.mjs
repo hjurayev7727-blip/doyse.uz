@@ -53,8 +53,9 @@ ok((await A({ a: 'web.me', token: 'x'.repeat(32) })).err === 'auth', 'soxta sess
 const fans = await A({ a: 'web.fans', token: S1 }); ok(fans.ok && fans.my?.some(m => m.fan === 'jh'), 'web.fans', fans);
 // 14.11 (8-poll): katalog — malaka talabi fanlari saytda (kurs bilan, bankisizlari «Tez kunda»); Mini App reestri o'zgarmaydi; «ochilganda xabar ber» sayt sessiyasi bilan
 { const st = await G('action=stats'), reg = await A({ a: 'fan.reg' }), cat = st.fans.filter(f => !reg.fans.some(x => x.id === f.id));
-  ok(st.fans.length >= 29 && st.fans.every(f => f.kurs >= 1 && f.kurs <= 4) && cat.length >= 21 && cat.every(f => f.st === 'soon'), 'katalog: 29 fan, hammasida kurs, yangilari «Tez kunda»', [st.fans.length, cat.length]);
-  ok(reg.fans.length === 8 && reg.fans.find(f => f.id === 'jh')?.k === 120, 'Mini App reestri: 8 fan, kartochka soni buzilmagan', reg.fans.map(f => f.id));
+  const N21 = ['dht', 'hat', 'hkm', 'mah', 'koh', 'ekh', 'ih', 'jph', 'fph', 'kos', 'iph', 'maj', 'msi', 'kih', 'asm', 'kjh', 'rde', 'yt', 'shh', 'xxh', 'xkr'];   // 14.11: minimal bank bilan ochilgan 21 fan (qolgan 6 tasini prodda admin ochgan — sinov bazasida yopiq bo'lishi mumkin)
+  ok(st.fans.length >= 29 && st.fans.every(f => f.kurs >= 1 && f.kurs <= 4) && N21.every(id => st.fans.find(f => f.id === id)?.st === 'open') && !cat.length, 'katalog: 29 fan, hammasida kurs, 21 yangi fan ochiq', [st.fans.length, cat.length, N21.filter(id => st.fans.find(f => f.id === id)?.st !== 'open')]);
+  ok(reg.fans.length === st.fans.length && reg.fans.find(f => f.id === 'jh')?.k === 120 && N21.every(id => reg.fans.find(f => f.id === id)?.q >= 30), 'Mini App reestri: hamma fan, yangilarida ≥ 30 savol, kartochka soni buzilmagan', reg.fans.map(f => f.id + ':' + f.q));
   ok((await A({ a: 'fan.bell', init: 'ws:' + S1, fan: 'mah' })).ok === 1 && (await A({ a: 'fan.bell', init: 'ws:' + S1, fan: 'yoq' })).err === 'fan', 'Tez kunda: xabar berish yoziladi, yo‘q fan rad'); }
 // 251–252: ro'yxatsiz kirish — Telegram sessiyasi + bir bosishda fan (web.join)
 { const SN = await login(9106, 'Yangi');

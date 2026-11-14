@@ -51,7 +51,7 @@ function card3(s) {
     `<button class="o3cb" data-o3set="${s.id}">${cov3(s)}<span class="o3bd"><b>${h(s.title)}</b><small>${s.n || 10} savol · DOYSE</small></span></button></div>`;
 }
 function page3() {
-  if (!O3.list) { getJ('/api?action=oyinlar').then(r => { O3.list = r?.list || []; env.rerender(); }); return '<div class="o3 o3load">Yuklanmoqda…</div>'; }
+  if (!O3.list) { getJ('/api?action=oyinlar&k=3').then(r => { O3.list = r?.list || []; env.rerender(); }); return '<div class="o3 o3load">Yuklanmoqda…</div>'; }
   limLoad();
   const open = env.openFans();   // bo'sh — hamma fan
   const all = sets3().filter(s => !open.length || open.includes(s.fan)), fans = Object.keys(FAN3).filter(f => all.some(s => s.fan === f));
@@ -268,7 +268,7 @@ function liveHit(ok, q) {
 function lvScreen(html, mood) { stopAll(); world(); const m = $o('#o3mas'); if (m) m.hidden = true; stg.innerHTML = `<div class="o3c o3pop o3intro">${A.per(O3.lv?.n || 'Siz', mood || 'salom', 120, 1)}${html}</div>`; }
 function liveFin() { const L = O3.run.live; L.q = L.q.then(() => env.api({ a: 'live.fin', code: L.code, pid: L.pid, st: L.st })).catch(() => {}); lvScreen('<h2>Tugatdingiz</h2><p>Boshqalar tugatmoqda — reyting hozir chiqadi.</p>', 'golib'); }
 async function lvStage(s, L) {
-  if (!O3.list) O3.list = (await getJ('/api?action=oyinlar'))?.list || [];
+  if (!O3.list) O3.list = (await getJ('/api?action=oyinlar&k=3'))?.list || [];
   for (const id of s.sets) if (/^ap-/.test(id) && !O3.xs.some(x => x.id === id)) { const x = await window.O3X?.(id); if (x) O3.xs.push(x); }
   O3.cur = sets3().filter(x => s.sets.includes(x.id)); O3.ch = chN(s.chain); if (!O3.cur.length) return lvScreen('<h2>To‘plam topilmadi</h2>', 'hechqisi');
   if (O3.run?.live?.code !== L.code) { O3.run = mkRun({ code: L.code, pid: L.pid, q: Promise.resolve(), n: 0 }); O3.run.D = await load3(); }

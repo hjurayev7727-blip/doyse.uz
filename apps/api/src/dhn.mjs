@@ -148,7 +148,7 @@ export async function dhnAutoSetup(S) {
 export async function arenaAutoSetup(S) {
   const on = (await S.get('fanlar')) || {};
   for (const A of Object.values(ARENA)) {
-    if (A.id === 'dhn' || !A.Q.length || !['open', 'test'].includes(on[A.id]?.st) || globalThis['__ar_' + A.id]) continue;
+    if (A.id === 'dhn' || !A.Q.length || !['open', 'test'].includes(on[A.id]?.st || A.st) || globalThis['__ar_' + A.id]) continue;   // A.st — kodda ochiq fan (14.11)
     const list = GROUPS.slice(); if (!list.includes(A.gr)) { list.push(A.gr); await S.set('groups', list); GROUPS.splice(0, GROUPS.length, ...list); }
     const cfg = await groupCfg(S, A.gr);
     if (JSON.stringify(cfg.teams) !== JSON.stringify([A.gr]) || cfg.fan !== A.id) { cfg.teams = [A.gr]; cfg.fan = A.id; await S.set('cfg_' + A.gr, cfg); }
