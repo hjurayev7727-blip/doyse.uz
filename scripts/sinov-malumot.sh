@@ -8,6 +8,7 @@ set -e
 cd "$(dirname "$0")/.."
 ROOT="$PWD"; API="$ROOT/apps/api"; Z="$(cd "$ROOT/.." && pwd)/ZAXIRA"
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
+export WRANGLER_LOG_PATH="${WRANGLER_LOG_PATH:-${TMPDIR:-/tmp}/wrangler-log}"
 T="$HOME/.config/doyse/cf_token"; [ -z "$CLOUDFLARE_API_TOKEN" ] && [ -f "$T" ] && export CLOUDFLARE_API_TOKEN="$(tr -d ' \r\n' < "$T")"
 . "$ROOT/scripts/sinov.env"
 cd "$API"
@@ -35,12 +36,30 @@ echo "Manba: $F"
 
 # --- sinov bazasini tozalash (faqat doyse-sinov) va import ---
 L="$(mktemp "${TMPDIR:-/tmp}/sinov-drop.XXXXXX")"
-wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json \
+wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json 2>/dev/null \
   --command "select type, name from sqlite_master where type in ('table','view') and name not like 'sqlite_%' and name not like '_cf_%'" \
   | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{const r=JSON.parse(s)[0].results;process.stdout.write(["PRAGMA defer_foreign_keys=TRUE;",...r.filter(x=>x.type==="view").map(x=>`DROP VIEW IF EXISTS "${x.name}";`),...r.filter(x=>x.type==="table").map(x=>`DROP TABLE IF EXISTS "${x.name}";`)].join("\n")+"\n")})' > "$L"
 echo "Sinovdan o'chiriladigan: $(grep -c '^DROP' "$L") ta jadval/ko'rinish"
 wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$L" > /dev/null
-wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$F2" | tail -3
-rm -f "$L"; [ -n "$U" ] && rm -f "$U"
-N=$(wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json --command "select count(*) n from kv" | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s)[0].results[0].n))')
+# D1 bitta buyruqni 100 KB bilan cheklaydi (SQLITE_TOOBIG) — katta kv qatorlari (ulashish rasmlari) API orqali parametr bilan yoziladi
+K="$(mktemp "${TMPDIR:-/tmp}/sinov-k.XXXXXX")"
+python3 "$ROOT/scripts/sinov-katta-qator.py" "$F2" "$K"
+wrangler d1 execute doyse-sinov --remote -y -c .wrangler.sinov.toml --file "$K.sql" | tail -3
+ACC="${CLOUDFLARE_ACCOUNT_ID:-$(node -e 'fetch("https://api.cloudflare.com/client/v4/accounts",{headers:{Authorization:"Bearer "+process.env.CLOUDFLARE_API_TOKEN}}).then(r=>r.json()).then(j=>{if(!j.success||j.result.length!==1)process.exit(1);console.log(j.result[0].id)})')}"
+[ -n "$ACC" ] || { echo "❌ Cloudflare hisob ID aniqlanmadi (CLOUDFLARE_ACCOUNT_ID bering)."; exit 1; }
+ACC="$ACC" DB="$MAQSAD" node -e '
+  const rows = JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"));
+  (async () => {
+    for (const r of rows) {
+      const res = await fetch(`https://api.cloudflare.com/client/v4/accounts/${process.env.ACC}/d1/database/${process.env.DB}/query`, {
+        method: "POST", headers: { Authorization: "Bearer " + process.env.CLOUDFLARE_API_TOKEN, "Content-Type": "application/json" },
+        body: JSON.stringify({ sql: "INSERT OR REPLACE INTO kv (k, v) VALUES (?, ?)", params: [r.k, r.v] }) });
+      const j = await res.json();
+      if (!j.success) { console.error("❌ katta qator yozilmadi:", r.k, JSON.stringify(j.errors)); process.exit(1); }
+    }
+    console.log(`katta qatorlar yozildi: ${rows.length}`);
+  })();' "$K.json"
+rm -f "$L" "$K" "$K.sql" "$K.json"; [ -n "$U" ] && rm -f "$U"
+N=$(wrangler d1 execute doyse-sinov --remote -c .wrangler.sinov.toml --json --command "select count(*) n from kv" 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.parse(s)[0].results[0].n))')
+[ "${N:-0}" -gt 1000 ] 2>/dev/null || { echo "❌ Import tugallanmadi: kv da ${N:-?} ta yozuv (kutilgan: minglab)."; exit 1; }
 echo "✅ Sinov bazasi prod nusxasi bilan yangilandi: kv da $N ta yozuv."
