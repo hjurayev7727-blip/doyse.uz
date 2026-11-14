@@ -1556,18 +1556,18 @@ async function webLogin(r){
 document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!webTok()){const w=ld('wlm',null);if(w&&$('wlBtn'))webLogin(w)}});   // Telegramdan qaytganda darhol tekshiradi
 // 15.11: mini.doyse.uz da panel yo'q — ustoz/admin uchun demo talaba shu domenning o'zida ochiladi (panel33.js koGo bilan bir xil yo'l: tg.alogin → ko.start)
 async function miniKo(){
- try{const a=await api({a:'tg.alogin',init:TGW.initData},8000,0,true);if(!a||!a.tok)return 0;
+ try{const a=await api({a:'tg.alogin',init:TGW.initData},8000,0,true);BM('alogin');if(!a||!a.tok)return 0;
   let gr=(a.groups||[])[0]||'';if(!gr){const w=await api({a:'whoami',tok:a.tok},8000,0,true);gr=w&&w.ok&&(w.groups||[])[0]||''}
   if(!gr)return 0;const r=await api({a:'ko.start',tok:a.tok,gr,tier:'f'},8000,0,true);if(!r||!r.ok)return 0;
-  sessionStorage.setItem('dyKo',JSON.stringify({stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,name:'',full:0,back:'https://doyse.uz/panel'}));
+  BM('kostart');BMF();sessionStorage.setItem('dyKo',JSON.stringify({stok:r.stok,gr:r.gr,tier:r.tier,exp:r.exp,name:'',full:0,back:'https://doyse.uz/panel'}));
   const u=new URL(location.href);u.searchParams.set('ko','1');location.replace(u.toString());return 1}catch(e){return 0}}
 async function tgBoot(){
  if(!IN_TG){const w=webTok();if(!w)return false;TGW=webTGW(w)}
  else{if(!await loadTgJs())return false;
  TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
  if(!TGW.initData)return false;
- BM('tgjs '+IN_TG);let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000)}catch(e){return false}
- if(r&&r.err==='init'&&TGW.web){webTok(null);sv('me',null);location.reload();return 'stop'}   // sayt sessiyasi eskirgan — keshdagi bosh sahifa emas, kirish ekrani
+ BM('tgjs');let r;try{r=await api({a:'tg.auth',init:TGW.initData,gr:(ME&&ME.gr)||undefined,fan:(ME&&ME.fan)||undefined,room:ROOMP||undefined},10000)}catch(e){return false}
+ BM('auth');if(r&&r.err==='init'&&TGW.web){webTok(null);sv('me',null);location.reload();return 'stop'}   // sayt sessiyasi eskirgan — keshdagi bosh sahifa emas, kirish ekrani
  if(r&&r.err==='noreg'){TG.bot=r.bot||TG.bot;return 'reg'}   // v21: ro'yxat ilova ichida (botga chiqmasdan)
  if(!r||!r.ok)return false;
  // v10: til tanlanmagan bo'lsa — botdagi til
@@ -1654,14 +1654,14 @@ async function regDo(){
 
 /* ================= v22: Talaba ko'zi bilan ================= */
 async function koBoot(){
- let tm=[];try{const r=await api({a:'teams',gr:KO.gr});if(r&&r.ok)tm=r.teams||[]}catch(e){}
+ let tm=[];try{const r=await api({a:'teams',gr:KO.gr});if(r&&r.ok)tm=r.teams||[]}catch(e){}BM('teams');
  ME={sid:'KO'+String(KO.exp).slice(-8),name:KO.name||'Sinov Talaba',gr:KO.gr,team:tm[0]||'',pin:'',stok:KO.stok,tg:1,ko:1};sv('me',ME);sv('intro6',1);sv('news20',1);sv('news21',1);
  const bar=document.createElement('div');bar.id='koBar';bar.style.cssText='position:fixed;top:0;left:0;right:0;z-index:999;background:var(--c-brand);color:var(--c-brand-ink);font:800 13px Inter,system-ui;padding:calc(6px + env(safe-area-inset-top)) 12px 6px;display:flex;align-items:center;gap:8px;box-shadow:0 2px 8px rgba(0,0,0,.12)';
  if(KO.full)bar.style.background='var(--c-brand-text)';bar.style.color='var(--c-primary-ink)';   /* 13.10 (qaror 66–69): haqiqiy talaba / admin «uning nomidan» */
  bar.innerHTML='<span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+(KO.full?'🕶 Admin: '+esc(KO.name)+' nomidan · jurnalga yoziladi':KO.name?'👁 '+esc(KO.name)+' ko‘zi bilan · '+esc(KO.gr):'👁 Demo talaba · '+esc(KO.gr)+'-guruh · natija yozilmaydi')+'</span><span style="flex:1"></span><button onclick="koExit()" style="border:0;border-radius:99px;padding:5px 12px;font:800 12.5px Inter;background:var(--c-primary);color:var(--c-primary-ink)">Chiqish</button>';
  document.body.appendChild(bar);document.body.style.paddingTop='36px';document.body.classList.add('kob');   /* 13.10: to'liq ekranli qatlamlar banner ostidan boshlanadi */
  if(/tgWebAppData=/.test(location.hash)&&await loadTgJs()){TGW=Telegram.WebApp;try{TGW.ready();TGW.expand();miniTheme()}catch(e){}}
- bootMain();ownSwitch();cBootOnce()}
+ BM('tg2');bootMain();BM('home');BMF();ownSwitch();cBootOnce()}
 function koNo(){alert('👁 Demo talaba: to‘lov va sinov o‘chirilgan. Bu — talaba nima ko‘rishini ko‘rsatish uchun.')}
 function koExit(){try{sessionStorage.removeItem('dyKo');Object.keys(localStorage).filter(k=>k.startsWith('dyko_')).forEach(k=>localStorage.removeItem(k))}catch(e){}location.replace((KO&&KO.back||'panel')+location.hash)}
 
@@ -1672,21 +1672,24 @@ function bootMain(){
   if(!progId())setTimeout(()=>{if(!ld('pinAsk',0)&&!CR&&!LEC){sv('pinAsk',1);profileForm()}},1500)}
  else show('onb');
 }
-const BM=m=>{if(location.hostname==='mini.doyse.uz')cerr('boot',m+' '+Math.round(performance.now()))};   // 15.11 vaqtinchalik: mini.doyse.uz Telegramda qotishi — qaysi bosqichda (cerr jurnali)
+// 15.11 vaqtinchalik: mini.doyse.uz birinchi ochilishda sekin — bosqich vaqtlari BITTA xabarda (cerr jurnali); alohida xabarlar bir-birini bosib yuborardi
+const BT=[];let BT_S=0;const BM=m=>{if(location.hostname==='mini.doyse.uz')BT.push(m+'@'+Math.round(performance.now()))};
+const BMF=()=>{if(BT_S||!BT.length)return;BT_S=1;let x='';try{const n=performance.getEntriesByType('navigation')[0],rs=performance.getEntriesByType('resource').sort((a,b)=>b.responseEnd-a.responseEnd)[0];x=' nav'+Math.round(n.responseEnd)+' dcl'+Math.round(n.domContentLoadedEventEnd)+(rs?' last:'+rs.name.split('/').pop().split('?')[0]+'@'+Math.round(rs.responseEnd):'')}catch(e){}cerr('boot',BT.join(' ')+x)};
+setTimeout(BMF,25000);
 (async()=>{
- BM('start');await BIG_READY;BM('big');if(document.readyState==="loading")await new Promise(r=>document.addEventListener("DOMContentLoaded",r));   // v6 X: xt.js (sahifa oxirida) yuklangach; tezlik-v6: bank IndexedDB dan (≤1,5 s)
+ BM('start ko'+(KO?1:0));await BIG_READY;BM('big');if(document.readyState==="loading")await new Promise(r=>document.addEventListener("DOMContentLoaded",r));   // v6 X: xt.js (sahifa oxirida) yuklangach; tezlik-v6: bank IndexedDB dan (≤1,5 s)
  // v14: ?cert=ID — sertifikatni tekshirish profilsiz ham; &print=1 — chop etiladigan sahifa (Telegramdan tashqi brauzerda ochiladi)
  const CP=new URLSearchParams(location.search),CID=(CP.get('cert')||'').replace(/[^A-Za-z0-9]/g,'');
  if(CID&&CP.get('print'))return certPage(CID);
  if(CID&&!ME)setTimeout(()=>certOpen(CID),700);
  if(ME&&!ld('owner',''))sv('owner',meKey());   // v11 gacha yozilgan ma'lumot — joriy profilniki
- if(KO){koBoot();return}   // v22
+ if(KO){BM('ko');koBoot();return}   // v22
  // 09.10 kech (QARORLAR-FANLAR-v2 #14–16): keshdan ochish — profil telefonda bo'lsa bosh sahifa DARHOL chiziladi, Telegram tekshiruvi orqada;
  // fan o'zgarsa (2+ fanli talaba boshqasini tanlasa) — sahifa qayta yuklanadi; tarmoq yo'q bo'lsa — keshdagi holat + «Internet yo'q» (netbar)
  const G0=ME&&ME.gr,FAST=!!(ME&&ME.stok&&!ROOMP&&!/[?&](hub|duel|cert|prem|sp|paid|pay)=/.test(location.search));
  try{if(typeof dhInstall==='function')dhInstall()}catch(e){}   // arena o'ramlari bosh sahifa chizilishidan OLDIN (aks holda JH oynalari chiqadi)
  if(FAST){try{bootMain();ownSwitch();cBootOnce()}catch(e){console.error(e)}}
- const tb=await tgBoot();BM('tb:'+tb);
+ const tb=await tgBoot();BM('tb:'+tb);if(tb==='stop'||tb==='team'||tb==='reg')BMF();else setTimeout(()=>{BM('end');BMF()},0);
  if(tb==='stop')return;
  if(tb==='team'){teamStart(TGP);setTimeout(()=>{if(TEAM_MODE)cerr('onb','60 s jamoa tanlash ekranida')},60000);return}
  if(tb==='reg'){if(await lecGuest())return;regStart();return}
