@@ -1,6 +1,6 @@
 #!/bin/sh
 # Kunlik D1 zaxirasi (14.11): prod `doyse` bazasi → EKOTIZIM/ZAXIRA/doyse-d1-kunlik-YYYY-MM-DD.sql.gz
-# Jadval: scripts/uz.doyse.zaxira.plist (macOS launchd, har kuni 12:30; Mac uxlab qolsa — uyg'onganda yuradi).
+# Jadval: scripts/uz.doyse.zaxira.plist (macOS launchd, har kuni 04:30 — eksport paytida baza bir necha soniya javob bermaydi, shuning uchun tunda; Mac uxlab qolsa — uyg'onganda yuradi).
 # Nega launchd: docs/ADMIN-DOMEN.md → «Kunlik zaxira». Qo'lda: sh scripts/zaxira-d1.sh
 # O'chirish faqat ZAXIRA ichida va faqat shu skript yasagan fayllar (doyse-d1-kunlik-*.sql.gz), 30 kundan eskilari.
 # Deploy oldidan olinadigan zaxiralarga (doyse-d1-YYYY-MM-DD-HHMM.sql) tegilmaydi.
