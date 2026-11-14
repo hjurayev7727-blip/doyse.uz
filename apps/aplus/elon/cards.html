@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><title>A+ Huquq e'lon kartochkalari</title>
+<meta name="viewport" content="width=1080">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--cy:#0891b2;--cy2:#06b6d4;--cy3:#0e7490;--ok:#059669;--bad:#e11d48;--txt:#0f172a;--dim:#64748b;--bg:#f5f8fc;--glass:#f8fafc;--line:#e2e8f0}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;background:var(--bg);color:var(--txt);font-family:Manrope,-apple-system,'Segoe UI',system-ui,sans-serif;overflow:hidden}
+.card{position:relative;width:1080px;height:1350px;overflow:hidden;display:none;padding:72px 72px 0;background:linear-gradient(180deg,#ffffff 0%,#eef6fa 100%)}
+.card.on{display:block}
+.card::before{content:'';position:absolute;inset:-200px;background:radial-gradient(620px 520px at 90% 4%,rgba(34,211,238,.22),transparent 70%),radial-gradient(700px 600px at 0% 100%,rgba(8,145,178,.10),transparent 70%);pointer-events:none}
+.top{position:relative;display:flex;justify-content:space-between;align-items:center}
+.logo{display:flex;align-items:center;gap:16px;font-weight:800;font-size:32px;letter-spacing:-.5px;color:#0f172a}
+.logo i{font-style:normal;display:grid;place-items:center;width:62px;height:62px;border-radius:18px;background:linear-gradient(135deg,#22d3ee,#0891b2);color:#fff;font-size:28px;box-shadow:0 10px 30px -10px rgba(8,145,178,.7)}
+.num{font-size:24px;color:var(--dim);font-weight:800;letter-spacing:3px}
+.kick{position:relative;margin-top:54px;font-size:25px;font-weight:800;letter-spacing:4px;color:var(--cy);text-transform:uppercase}
+h1{position:relative;margin-top:14px;font-size:70px;line-height:1.04;font-weight:800;letter-spacing:-2px;color:#0f172a}
+h1 em{font-style:normal;color:var(--cy2);background:linear-gradient(90deg,#0891b2,#06b6d4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{position:relative;margin-top:22px;font-size:31px;line-height:1.38;color:#334155;max-width:920px;font-weight:600}
+.pill{position:relative;display:inline-flex;align-items:center;gap:12px;margin-top:34px;padding:18px 34px;border-radius:999px;background:linear-gradient(135deg,#06b6d4,#0891b2);color:#fff;font-weight:800;font-size:32px;box-shadow:0 18px 40px -14px rgba(8,145,178,.7)}
+.phone{position:absolute;left:50%;bottom:-120px;transform:translateX(-50%);width:600px;height:880px;border-radius:70px;background:#ffffff;border:12px solid #1e293b;box-shadow:0 40px 90px -20px rgba(15,23,42,.35),0 0 0 2px rgba(8,145,178,.15);padding:56px 30px 30px;overflow:hidden;color:#0f172a}
+.phone::before{content:'';position:absolute;top:16px;left:50%;transform:translateX(-50%);width:150px;height:30px;border-radius:20px;background:#0f172a}
+.foot{position:absolute;left:0;right:0;bottom:0;height:128px;background:linear-gradient(rgba(238,246,250,0),rgba(238,246,250,.98) 55%);display:flex;align-items:flex-end;justify-content:center;padding-bottom:32px;font-size:26px;font-weight:800;color:var(--cy3);letter-spacing:.3px;z-index:5}
+.bar{display:flex;justify-content:space-between;align-items:center;font-size:17px;color:var(--dim);font-weight:800;letter-spacing:2px;margin-bottom:16px;text-transform:uppercase}
+.g{background:var(--glass);border:1px solid var(--line);border-radius:22px;padding:18px;margin-bottom:14px}
+.lbl{font-size:14px;color:var(--dim);font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.big{font-size:40px;font-weight:800;margin-top:6px}
+.q{font-size:22px;line-height:1.4;font-weight:700}
+.opt{border:1.5px solid var(--line);background:#fff;border-radius:16px;padding:15px 18px;font-size:19px;font-weight:700;margin-top:11px;display:flex;justify-content:space-between;gap:10px}
+.opt b{color:var(--dim);margin-right:10px}
+.opt.ok{border-color:#10b981;background:#ecfdf5;color:#065f46}
+.opt.sel{border-color:#06b6d4;background:#ecfeff;color:#155e75}
+.exp{margin-top:14px;border-radius:18px;background:#ecfeff;border:1px solid #a5f3fc;padding:16px 18px;font-size:18px;line-height:1.5;color:#164e63;font-weight:600}
+.exp .m{display:inline-block;margin-bottom:8px;font-size:14px;font-weight:800;letter-spacing:2px;color:var(--cy);text-transform:uppercase}
+.row{display:flex;align-items:center;gap:14px;margin-bottom:15px;font-size:18px;font-weight:700}
+.row .t{flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .v{width:62px;text-align:right;color:var(--cy3)}
+.track{height:10px;border-radius:9px;background:#e2e8f0;overflow:hidden;margin-top:8px}
+.track i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#0891b2,#22d3ee)}
+.track.w i{background:linear-gradient(90deg,#e11d48,#fb7185)}
+.track.m i{background:linear-gradient(90deg,#d97706,#fbbf24)}
+.doc{background:var(--glass);border:1px solid var(--line);border-radius:18px;padding:15px 18px;margin-bottom:12px}
+.doc .h{display:flex;justify-content:space-between;font-size:18px;font-weight:800}
+.doc .h span:last-child{color:var(--dim);font-weight:700}
+.timer{display:flex;justify-content:space-between;align-items:center}
+.timer .c{font-size:46px;font-weight:800;color:var(--cy);font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;margin-top:16px}
+.grid span{height:40px;border-radius:10px;display:grid;place-items:center;font-size:15px;font-weight:800;background:#f1f5f9;color:var(--dim)}
+.grid span.a{background:#cffafe;color:#155e75}
+.grid span.c{outline:2px solid #06b6d4;color:#0f172a;background:#fff}
+.chip{font-size:14px;font-weight:800;padding:6px 12px;border-radius:999px;background:#cffafe;color:#155e75;white-space:nowrap}
+.chip.r{background:#ffe4e6;color:#9f1239}
+.item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 18px;border-radius:16px;background:var(--glass);border:1px solid var(--line);margin-bottom:11px;font-size:18px;font-weight:700}
+.grade{display:flex;align-items:baseline;gap:18px}
+.grade .d{font-size:96px;font-weight:800;color:var(--cy);line-height:1}
+.grade .s{font-size:30px;font-weight:800}
+.ladder{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:16px}
+.ladder div{border-radius:14px;padding:12px 0;text-align:center;background:#f1f5f9;font-weight:800;font-size:20px}
+.ladder div small{display:block;font-size:13px;color:var(--dim);margin-top:4px}
+.ladder div.on{background:linear-gradient(135deg,#22d3ee,#0891b2);color:#fff}
+.ladder div.on small{color:#e0f7fb}
+.tg{background:#ffffff;border-radius:18px;padding:16px 18px;font-size:19px;line-height:1.45;margin-bottom:14px;max-width:94%;box-shadow:0 1px 2px rgba(15,23,42,.12)}
+.tg .t{text-align:right;font-size:13px;color:#94a3b8;margin-top:4px}
+.tgbtn{margin-top:10px;background:#e8f4fd;border-radius:12px;padding:10px;text-align:center;font-weight:800;font-size:17px;color:#1d8fd6}
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;border-radius:18px;padding:20px;font-size:22px;font-weight:800;margin-top:14px}
+.btn.tgb{background:#2aabee;color:#fff}
+.btn.gg{background:#fff;color:#0f172a;border:2px solid #e2e8f0}
+.pills{position:relative;display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.pills span{padding:12px 20px;border-radius:999px;border:1.5px solid #67e8f9;background:#ecfeff;font-size:22px;font-weight:800;color:#155e75}
+.stat3{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+</style></head><body>
+
+<!-- 0. MUQOVA -->
+<section class="card" id="c0">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">MILLIY SERTIFIKAT</div></div>
+ <div class="kick">Imtihongacha 84 kun qoldi</div>
+ <h1>Kurs qimmatmi?<br><em>Nazorat</em> bilan tayyorlaning.</h1>
+ <div class="sub">A+ Huquq tayyorgarligingizni har kuni kuzatadi va ustoz kabi qayerga e’tibor berishni ko‘rsatib boradi.</div>
+ <div class="pill">🚀 Bepul boshlash</div>
+ <div class="phone" style="bottom:-200px">
+  <div class="bar"><span>A+ Huquq</span><span>🔥 12 kun</span></div>
+  <div class="g"><div class="lbl">Salom, Madina! 👋</div><div class="big">Imtihongacha 84 kun</div>
+   <div class="track" style="margin-top:14px"><i style="width:38%"></i></div></div>
+  <div class="stat3">
+   <div class="g"><div class="lbl">Taxminiy daraja</div><div class="big" style="color:var(--cy)">B+</div></div>
+   <div class="g"><div class="lbl">Bugun</div><div class="big">14 <span style="font-size:22px;color:var(--dim)">savol</span></div></div>
+  </div>
+  <div class="item"><span>📝 Kunlik test</span><span class="chip">10 savol</span></div>
+  <div class="item"><span>🔁 Takrorlash</span><span class="chip r">6 ta</span></div>
+  <div class="item"><span>⏱ Sinov imtihoni</span><span class="chip">45 topshiriq</span></div>
+ </div>
+ <div class="foot">t.me/aplushuquq_bot · aplushuquq.vercel.app</div>
+</section>
+
+<!-- 1. MASHQ -->
+<section class="card" id="c1">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">01 / 08</div></div>
+ <div class="kick">Mavzu bo‘yicha mashq</div>
+ <h1><em>3&nbsp;000</em> dan ortiq<br>savol bor</h1>
+ <div class="sub">Savollar Konstitutsiya, kodekslar, qonunlar va 8–11-sinf darsliklaridan olingan.</div>
+ <div class="phone">
+  <div class="bar"><span>Mavzular</span><span>52 ta</span></div>
+  <div class="doc"><div class="h"><span>Konstitutsiya</span><span>165 savol</span></div><div class="track"><i style="width:72%"></i></div></div>
+  <div class="doc"><div class="h"><span>Oila kodeksi</span><span>98 savol</span></div><div class="track"><i style="width:54%"></i></div></div>
+  <div class="doc"><div class="h"><span>Mehnat kodeksi</span><span>95 savol</span></div><div class="track"><i style="width:41%"></i></div></div>
+  <div class="doc"><div class="h"><span>Jinoyat kodeksi</span><span>91 savol</span></div><div class="track"><i style="width:30%"></i></div></div>
+  <div class="doc"><div class="h"><span>Iste’molchilar huquqlari</span><span>78 savol</span></div><div class="track"><i style="width:18%"></i></div></div>
+  <div class="doc"><div class="h"><span>Jinoyat-protsessual kodeksi</span><span>78 savol</span></div><div class="track"><i style="width:9%"></i></div></div>
+ </div>
+ <div class="foot">Test, moslashtirish, kazus va yozma savollar bor.</div>
+</section>
+
+<!-- 2. SINOV IMTIHONI -->
+<section class="card" id="c2">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">02 / 08</div></div>
+ <div class="kick">Sinov imtihoni</div>
+ <h1>Imtihon <em>haqiqiy</em><br><em>formatda</em> o‘tadi</h1>
+ <div class="sub">45 ta topshiriq va 90 daqiqalik taymer bor, daraja esa darhol chiqadi.</div>
+ <div class="phone">
+  <div class="g timer"><div><div class="lbl">Topshiriq 17 / 45</div><div style="font-size:18px;font-weight:700;margin-top:4px;color:var(--dim)">2,2 ball</div></div><div class="c">58:12</div></div>
+  <div class="g"><div class="q">Senat o‘zini o‘zi tarqatib yuborgan taqdirda uning yangi tarkibi qancha muddatda shakllantiriladi?</div>
+   <div class="opt sel"><span><b>A</b>Bir oy ichida</span></div>
+   <div class="opt"><span><b>B</b>Uch oy ichida</span></div>
+   <div class="opt"><span><b>C</b>To‘rt oy ichida</span></div>
+   <div class="opt"><span><b>D</b>Ikki oy ichida</span></div>
+  </div>
+  <div class="grid">
+   <span class="a">1</span><span class="a">2</span><span class="a">3</span><span class="a">4</span><span class="a">5</span><span class="a">6</span><span class="a">7</span><span class="a">8</span><span class="a">9</span>
+   <span class="a">10</span><span class="a">11</span><span class="a">12</span><span class="a">13</span><span class="a">14</span><span class="a">15</span><span class="a">16</span><span class="c">17</span><span>18</span>
+  </div>
+ </div>
+ <div class="foot">Natija 75 ballik shkalada hisoblanadi.</div>
+</section>
+
+<!-- 3. IZOH -->
+<section class="card" id="c3">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">03 / 08</div></div>
+ <div class="kick">Izoh va qonun moddasi</div>
+ <h1>Har javob <em>modda</em><br>bilan izohlanadi</h1>
+ <div class="sub">Nega to‘g‘ri ekanini tushunasiz — yodlab emas, anglab o‘rganasiz.</div>
+ <div class="phone">
+  <div class="bar"><span>Konstitutsiya</span><span style="color:var(--ok)">✓ To‘g‘ri</span></div>
+  <div class="g"><div class="q">Joriy tahrirda o‘qituvchi mehnatiga oid alohida modda kiritildi. U qaysi modda?</div>
+   <div class="opt"><span><b>A</b>48-modda</span></div>
+   <div class="opt"><span><b>B</b>58-modda</span></div>
+   <div class="opt"><span><b>C</b>57-modda</span></div>
+   <div class="opt ok"><span><b>D</b>52-modda</span><span>✓</span></div>
+   <div class="exp"><span class="m">📖 Izoh · 52-modda</span><br>O‘qituvchining mehnati alohida e’tirof etiladi; davlat o‘qituvchilarning sha’ni, qadr-qimmati va farovonligi uchun g‘amxo‘rlik qiladi.</div>
+  </div>
+ </div>
+ <div class="foot">Lotin va kirill yozuvidagi javoblar ham qabul qilinadi.</div>
+</section>
+
+<!-- 4. XATOLAR -->
+<section class="card" id="c4">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">04 / 08</div></div>
+ <div class="kick">Xatolar ustida ishlash</div>
+ <h1>Xato savol <em>1·3·7·14</em><br>kunda qaytadi</h1>
+ <div class="sub">Takrorlash navbati savolni siz bilib olguningizcha qayta beradi.</div>
+ <div class="phone">
+  <div class="bar"><span>🔁 Takrorlash</span><span>Bugun 6 ta</span></div>
+  <div class="item"><span>Oila kodeksi · nikoh yoshi</span><span class="chip r">1-kun</span></div>
+  <div class="item"><span>Konstitutsiya · 29-modda</span><span class="chip r">1-kun</span></div>
+  <div class="item"><span>Mehnat kodeksi · sinov muddati</span><span class="chip">3-kun</span></div>
+  <div class="item"><span>JK · javobgarlik yoshi</span><span class="chip">3-kun</span></div>
+  <div class="item"><span>Iste’molchilar · qaytarish</span><span class="chip">7-kun</span></div>
+  <div class="item"><span>MJtK · jarima turlari</span><span class="chip">14-kun</span></div>
+  <div class="g" style="margin-top:6px;text-align:center;font-weight:800;font-size:20px;color:var(--cy)">Takrorlashni boshlash →</div>
+ </div>
+ <div class="foot">Sinov imtihonidagi xatolar ham navbatga tushadi.</div>
+</section>
+
+<!-- 5. TAHLIL -->
+<section class="card" id="c5">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">05 / 08</div></div>
+ <div class="kick">Ustoz kabi yo‘nalish</div>
+ <h1>Zaif mavzularingizni<br><em>aniq ko‘rasiz</em></h1>
+ <div class="sub">Tahlil har hujjat bo‘yicha natijani ko‘rsatadi va nimani o‘qishni tavsiya qiladi.</div>
+ <div class="phone">
+  <div class="bar"><span>📊 Natijalarim</span><span>312 javob</span></div>
+  <div class="g">
+   <div class="row"><span class="t">Konstitutsiya</span><span class="v">86%</span></div><div class="track" style="margin:-8px 0 16px"><i style="width:86%"></i></div>
+   <div class="row"><span class="t">Oila kodeksi</span><span class="v">74%</span></div><div class="track" style="margin:-8px 0 16px"><i style="width:74%"></i></div>
+   <div class="row"><span class="t">Mehnat kodeksi</span><span class="v">61%</span></div><div class="track m" style="margin:-8px 0 16px"><i style="width:61%"></i></div>
+   <div class="row"><span class="t">Jinoyat kodeksi</span><span class="v">48%</span></div><div class="track w" style="margin:-8px 0 16px"><i style="width:48%"></i></div>
+   <div class="row"><span class="t">Ma’muriy javobgarlik</span><span class="v">39%</span></div><div class="track w" style="margin:-8px 0 4px"><i style="width:39%"></i></div>
+  </div>
+  <div class="exp"><span class="m">Tavsiya</span><br>Ma’muriy javobgarlik va Jinoyat kodeksi bo‘yicha 20 tadan savol yeching.</div>
+ </div>
+ <div class="foot">Guruh ustozi ham natijalaringizni ko‘ra oladi.</div>
+</section>
+
+<!-- 6. DARAJA -->
+<section class="card" id="c6">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">06 / 08</div></div>
+ <div class="kick">Natija va daraja</div>
+ <h1>Maqsadingiz —<br><em>A+</em> daraja</h1>
+ <div class="sub">A+ uchun 70 ball, eng quyi C daraja uchun esa 46 ball kerak.</div>
+ <div class="phone">
+  <div class="bar"><span>⏱ Sinov yakunlandi</span><span>38 / 45</span></div>
+  <div class="g"><div class="lbl">Taxminiy daraja</div>
+   <div class="grade" style="margin-top:8px"><span class="d">B+</span><span class="s">61,4 <span style="color:var(--dim);font-size:22px">/ 75</span></span></div>
+   <div style="font-size:18px;color:var(--dim);margin-top:8px;font-weight:700">A darajagacha yana 3,6 ball</div>
+  </div>
+  <div class="ladder">
+   <div>C<small>46</small></div><div>C+<small>50</small></div><div>B<small>55</small></div><div class="on">B+<small>60</small></div><div>A<small>65</small></div><div>A+<small>70</small></div>
+  </div>
+  <div class="item" style="margin-top:16px"><span>Yopiq topshiriqlar</span><span class="chip">29 / 35</span></div>
+  <div class="item"><span>Yozma topshiriqlar</span><span class="chip">9 / 10</span></div>
+ </div>
+ <div class="foot">Natija xatolar tahlili va tavsiyalar bilan beriladi.</div>
+</section>
+
+<!-- 7. BOT -->
+<section class="card" id="c7">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">07 / 08</div></div>
+ <div class="kick">Kundalik nazorat</div>
+ <h1>Bot har kuni<br><em>eslatib turadi</em></h1>
+ <div class="sub">Ertalab kunlik test keladi, kechqurun esa mashq eslatmasi — tayyorgarlik to‘xtab qolmaydi.</div>
+ <div class="phone" style="background:#dfe9f2">
+  <div class="bar" style="color:#5b7083"><span>🤖 A+ Huquq</span><span>bot</span></div>
+  <div class="tg">☀️ <b>Kunlik test tayyor!</b><br>Bugun hamma uchun bir xil 10 ta savol.<div class="tgbtn">📝 Testni boshlash</div><div class="t">08:00</div></div>
+  <div class="tg">🔥 Streak: <b>12 kun</b><br>Bugun yana 4 ta savol yeching — streak saqlanadi.<div class="t">20:00</div></div>
+  <div class="tg">⏱ <b>Sinov imtihoni yakunlandi</b><br>Daraja: <b>B+</b> · 61,4 / 75<div class="t">21:14</div></div>
+ </div>
+ <div class="foot">Eslatmalarni profilda yoqish yoki o‘chirish mumkin.</div>
+</section>
+
+<!-- 8. MUSTAQIL TAYYORLANISH -->
+<section class="card" id="c8">
+ <div class="top"><div class="logo"><i>A+</i>Huquq</div><div class="num">08 / 08</div></div>
+ <div class="kick">Hamyonbop mustaqil tayyorgarlik</div>
+ <h1>Kurs narxisiz —<br><em>tizimli tayyorgarlik</em></h1>
+ <div class="sub">O‘z vaqtingizda, o‘z sur’atingizda tayyorlanasiz. Telegram yoki Google orqali bir bosishda kirasiz.</div>
+ <div class="pills"><span>💸 Kursdan ancha arzon</span><span>🎁 Bepul boshlash</span><span>📱 Istalgan joyda</span></div>
+ <div class="phone" style="bottom:-240px">
+  <div class="bar"><span>A+ Huquq</span><span></span></div>
+  <div style="text-align:center;margin-top:20px"><div style="font-size:34px;font-weight:800">Kirish</div><div style="font-size:18px;color:var(--dim);margin-top:6px;font-weight:600">Parol kerak emas — bir bosishda kiring</div></div>
+  <div class="btn tgb">✈️ Telegram orqali kirish</div>
+  <div class="btn gg"><span style="font-weight:800;color:#4285f4">G</span> Google orqali kirish</div>
+  <div class="g" style="margin-top:22px">
+   <div class="item" style="background:none;border:0;padding:8px 0;margin:0"><span>🎯 Mavzu bo‘yicha mashq</span><span style="color:var(--ok)">✓</span></div>
+   <div class="item" style="background:none;border:0;padding:8px 0;margin:0"><span>⏱ Sinov imtihoni</span><span style="color:var(--ok)">✓</span></div>
+   <div class="item" style="background:none;border:0;padding:8px 0;margin:0"><span>🔁 Xatolar ustida ishlash</span><span style="color:var(--ok)">✓</span></div>
+   <div class="item" style="background:none;border:0;padding:8px 0;margin:0"><span>🤖 Kunlik test botda</span><span style="color:var(--ok)">✓</span></div>
+  </div>
+ </div>
+ <div class="foot">🚀 Bepul boshlang: t.me/aplushuquq_bot</div>
+</section>
+
+<script>const n=(location.hash||'#0').slice(1);(document.getElementById('c'+n)||document.getElementById('c0')).classList.add('on')</script>
+</body></html>

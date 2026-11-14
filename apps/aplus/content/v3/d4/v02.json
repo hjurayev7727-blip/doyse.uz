@@ -1,0 +1,187 @@
+{
+  "domain": "d4",
+  "variant": 2,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunga ko‘ra ma’muriy ish yuritish haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) ma’muriy organga kelib tushgan ariza o‘sha kunning o‘zida ro‘yxatdan o‘tkazilishi lozim",
+        "2) ariza taalluqliligi bo‘yicha vakolatli organga qayta yuborilgan bo‘lsa, muddat birinchi organda ro‘yxatga olingan kundan e’tiboran hisoblanadi",
+        "3) ma’muriy ish yuritishni to‘xtatib turish muddatlar o‘tishining to‘xtashiga olib keladi",
+        "4) muddat dam olish (bayram) kunida tugasa, undan oldingi ish kuni muddatning tugash kuni hisoblanadi",
+        "5) ish yuritish to‘xtatib turilganligi haqidagi xabar manfaatdor shaxslarga bir ish kuni ichida yuboriladi"
+      ],
+      "options": [
+        "1, 3, 5",
+        "1, 2, 3",
+        "1, 3, 4, 5",
+        "2, 4, 5"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "43-moddaga ko‘ra ariza o‘sha kuni ro‘yxatdan o‘tkaziladi, 37-moddaga ko‘ra to‘xtatib turish muddat o‘tishini to‘xtatadi va bu haqdagi xabar bir ish kuni ichida yuboriladi (1, 3, 5 to‘g‘ri). 36-moddaga ko‘ra qayta yuborilgan arizada muddat ish vakolatli organga kelib tushib ro‘yxatga olingan kundan boshlanadi (2 xato), dam olish kunida tugagan muddatning oxirgi kuni esa undan keyingi ish kuni hisoblanadi (4 xato).",
+      "source": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun, 36, 37, 43-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 52,
+      "topic": "Ma’muriy ish yuritish muddatlarini hisoblash"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonunga ko‘ra axborot olishga doir yozma so‘rovga, agar qonunchilikda boshqa hol nazarda tutilmagan bo‘lsa, so‘rov olingan sanadan boshlab ko‘pi bilan qancha muddatda javob qaytarilishi kerak?",
+      "options": [
+        "o‘n kundan kechiktirmay",
+        "o‘n besh kundan kechiktirmay",
+        "bir oydan ortiq bo‘lmagan muddatda",
+        "yetti ish kunidan kechiktirmay"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "6-moddaga ko‘ra yozma so‘rovga iloji boricha qisqa muddatda, lekin 15 kundan kechiktirmay javob qaytariladi, og‘zaki so‘rovga imkoniyatga qarab darhol javob beriladi. Yetti kunlik muddat esa organ so‘ralgan axborotga ega bo‘lmaganda bu haqda xabar berish uchun belgilangan.",
+      "source": "«Axborot olish kafolatlari va erkinligi to‘g‘risida»gi Qonun, 6-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 44,
+      "topic": "Axborot so‘roviga javob muddati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) haqidagi qaysi fikrlar 2024-yilgi Qonunga MUVOFIQ?",
+      "statements": [
+        "1) ombudsman Oliy Majlisning Qonunchilik palatasi va Senati tomonidan besh yil muddatga saylanadi",
+        "2) ayni bir shaxs ombudsman lavozimiga surunkasiga uch muddatdan ortiq saylanishi mumkin emas",
+        "3) ombudsman ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishi mumkin emas",
+        "4) ombudsman vakolatlari muddatiga siyosiy partiyadagi a’zoligini to‘xtatib turishi yoki tugatishi shart"
+      ],
+      "options": [
+        "1, 3",
+        "2, 3, 4",
+        "1, 3, 4",
+        "1, 2, 4"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "Qonunga ko‘ra ombudsman palatalar tomonidan 5 yil muddatga saylanadi, partiyadagi a’zoligini to‘xtatib turadi yoki tugatadi va ilmiy, ijodiy, pedagogik faoliyatdan boshqa haq to‘lanadigan ish bilan shug‘ullana olmaydi (1, 3, 4 to‘g‘ri). Cheklov uch emas, ikki muddat: ayni bir shaxs surunkasiga ikki muddatdan ortiq saylanishi mumkin emas (2 xato).",
+      "source": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun (O‘RQ-1002, 15.11.2024), 6–7-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 22,
+      "topic": "Ombudsmanni saylash va nomuvofiq faoliyat"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonunga ko‘ra ustavni ro‘yxatdan o‘tkazish rad etilganda shikoyat qilinadigan sudni moslashtiring: I — respublika jamoat birlashmasi; II — mahalliy jamoat birlashmasi.",
+      "statements": [
+        "a) O‘zbekiston Respublikasi Oliy sudi",
+        "b) tegishli viloyat, Toshkent shahar sudi",
+        "c) O‘zbekiston Respublikasi Adliya vazirligi",
+        "d) tegishli tuman (shahar) sudi"
+      ],
+      "options": [
+        "I – b; II – a",
+        "I – a; II – b",
+        "I – c; II – b",
+        "I – a; II – d"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "12-moddaga ko‘ra xalqaro, respublika va viloyatlararo jamoat birlashmalari ustavini ro‘yxatdan o‘tkazish rad etilishi ustidan Oliy sudga, mahalliy jamoat birlashmalari bo‘yicha esa tegishli viloyat, Toshkent shahar sudiga shikoyat qilinadi. Adliya vazirligi ro‘yxatga oluvchi organ bo‘lib, shikoyatni ko‘ruvchi sud emas.",
+      "source": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 33,
+      "topic": "Ustavni ro‘yxatga olishni rad etish ustidan shikoyat"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Mualliflik huquqining muhofaza belgisi tarkibiga qaysi unsur KIRMAYDI?",
+      "options": [
+        "aylana ichidagi lotincha «C» harfi",
+        "mutlaq huquqlar egasining ismi-sharifi (nomi)",
+        "asar birinchi marta chop etilgan yil",
+        "asarning davlat ro‘yxatidagi raqami"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "11-moddaga ko‘ra muhofaza belgisi uch unsurdan iborat: aylana ichidagi lotincha «C» harfi, mutlaq huquqlar egasining ismi-sharifi (nomi) va asar birinchi marta chop etilgan yil. 10-moddaga ko‘ra mualliflik huquqining yuzaga kelishi uchun asarni ro‘yxatdan o‘tkazish talab qilinmaydi, shuning uchun ro‘yxat raqami belgining unsuri emas.",
+      "source": "«Mualliflik huquqi va turdosh huquqlar to‘g‘risida»gi Qonun, 10, 11-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 18,
+      "topic": "Mualliflik huquqining muhofaza belgisi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Iste’molchi sotib olgan changyutgichda ishlab chiqarish nuqsoni aniqlanib, u 2026-yil 4-mayda sotuvchidan uni ayni shunday modelga almashtirishni talab qildi. Sotuvchida bunday model bor, tovar sifatini qo‘shimcha tekshirish zarurati yo‘q. Sotuvchi almashtirishni qachongacha amalga oshirishi shart va muddatni o‘tkazib yuborsa qanday neustoyka to‘laydi?",
+      "options": [
+        "11-maygacha; har bir kun uchun tovar bahosining 1 foizi",
+        "24-maygacha; har bir kun uchun tovar bahosining 1 foizi",
+        "11-maygacha; har bir kun uchun tovar bahosining 0,5 foizi",
+        "4-iyungacha; har bir kun uchun tovar bahosining 1 foizi"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "14-moddaga ko‘ra nuqsonli tovar ayni shunday markali tovarga yetti kunlik muddatda (qo‘shimcha tekshirish zarur bo‘lsa 20 kun ichida, bunday tovar bo‘lmasa bir oy ichida) almashtiriladi. Muddatning o‘tkazib yuborilgan har bir kuni uchun sotuvchi tovar bahosining bir foizi miqdorida neustoyka (penya) to‘laydi; 0,5 foizlik penya esa 12¹-moddada tovarni topshirish muddati buzilganda qo‘llaniladi.",
+      "source": "«Iste’molchilarning huquqlarini himoya qilish to‘g‘risida»gi Qonun, 14-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 12,
+      "topic": "Nuqsonli tovarni almashtirish muddati"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 32,
+      "topic": "Murojaatlarni berish va yuborish muddatlari",
+      "a": {
+        "stem": "Bo‘ysunuv tartibida yuqori turuvchi organga ariza yoki shikoyat huquqlarni buzuvchi harakat (qaror) ma’lum bo‘lgan paytdan e’tiboran uzog‘i bilan necha yildan kechiktirmay beriladi?",
+        "kind": "number",
+        "accepted": [
+          "1",
+          "bir"
+        ],
+        "show": "1 yil",
+        "explanation": "22-moddaning ikkinchi qismiga ko‘ra yuqori turuvchi organga ariza yoki shikoyat buzilish ma’lum bo‘lgan paytdan uzog‘i bilan bir yildan kechiktirmay beriladi; uzrli sabab bilan o‘tkazib yuborilgan muddat tiklanadi.",
+        "source": "«Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida»gi Qonun, 22-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Qo‘yilgan masalani hal etish o‘z vakolatiga kirmaydigan organga kelib tushgan murojaat necha kunlik muddatdan kechiktirmay tegishli organga yuboriladi?",
+        "kind": "number",
+        "accepted": [
+          "5",
+          "besh"
+        ],
+        "show": "5 kun",
+        "explanation": "25-moddaga ko‘ra bunday murojaat besh kunlik muddatdan kechiktirmay tegishli organga yuborilib, murojaat etuvchiga xabar qilinadi; yuborish uchun ma’lumot yetarli bo‘lmasa, murojaat shu muddatda tushuntirish bilan qaytariladi.",
+        "source": "«Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida»gi Qonun, 25-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 48,
+      "topic": "OAVni ta’sis etish va ro‘yxatdan o‘tkazish",
+      "a": {
+        "stem": "Muassisning ommaviy axborot vositasini ro‘yxatdan o‘tkazish to‘g‘risidagi arizasi ro‘yxatdan o‘tkazuvchi organ tomonidan necha kunlik muddatda ko‘rib chiqilishi kerak?",
+        "kind": "number",
+        "accepted": [
+          "10",
+          "o‘n",
+          "o'n"
+        ],
+        "show": "10 kun",
+        "explanation": "19-moddaga ko‘ra ariza o‘n kunlik muddatda ko‘rib chiqiladi; rad etilgan taqdirda 22-moddaga ko‘ra qaror chiqarilgandan keyin bir kun ichida arizachiga bildirish yuboriladi.",
+        "source": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun, 19-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ustav fondida chet el investitsiyalarining ulushi necha foiz va undan ortiq bo‘lgan yuridik shaxslar ommaviy axborot vositasini ta’sis eta olmaydi?",
+        "kind": "number",
+        "accepted": [
+          "30"
+        ],
+        "show": "30 foiz",
+        "explanation": "8-moddaning to‘rtinchi qismiga ko‘ra ustav fondida chet el investitsiyalari ulushi o‘ttiz va undan ortiq foiz bo‘lgan yuridik shaxslar OAV ta’sis etishiga yo‘l qo‘yilmaydi.",
+        "source": "«Ommaviy axborot vositalari to‘g‘risida»gi Qonun, 8-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

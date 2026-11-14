@@ -1,0 +1,1447 @@
+{
+ "batch": 59,
+ "items": [
+  {
+   "id": 995,
+   "action": "rewrite",
+   "reason": "Fakt 2388 (14-modda) bilan takrorlangan edi va stemda manba qavsi yo‘q edi; savol partiyada ishlatilmagan 17-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi bilan Qoraqalpog‘iston Respublikasi o‘rtasidagi o‘zaro munosabatlar qanday asosda va qaysi vositalar orqali quriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Federativ asosda, umumxalq referendumi qarorlari vositasida",
+      "Avtonomiya asosida, Oliy Kengash qarorlari va farmoyishlari vositasida",
+      "Teng huquqlilik asosida, ikki tomonlama shartnomalar va bitimlar vositasida",
+      "Subordinatsiya asosida, O‘zbekiston Respublikasi qonunlari vositasida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «O‘zbekiston Respublikasi bilan Qoraqalpog‘iston Respublikasi o‘rtasidagi o‘zaro munosabatlar teng huquqlilik asosida, ular o‘rtasidagi ikki tomonlama shartnomalar va bitimlar vositasida quriladi». Demak, munosabatlar bo‘ysunuv (subordinatsiya) yoki federativ asosga emas, teng huquqlilikka tayanadi. Qonun bu munosabatlarni bir tomonlama qonunlar, referendum qarorlari yoki Oliy Kengash qarorlari vositasida qurishni nazarda tutmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 17-modda: «…oʻzaro munosabatlar teng huquqlilik asosida, ular oʻrtasidagi ikki tomonlama shartnomalar va bitimlar vositasida quriladi»"
+  },
+  {
+   "id": 1124,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi, 4-fikr bevosita 3-fikrga zid (oson topiladi) edi; xato fikrlar bitta so‘z bilan buzilgan holda qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) O‘zbekiston Respublikasi fuqarolarining huquqiy holati haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) barcha fuqarolar millatidan, elatidan, ijtimoiy chiqishidan, dinga mansubligidan va e’tiqodidan qat’i nazar, bir xil fuqarolik huquqlariga egadirlar",
+      "2) fuqarolik huquqlarining tengligi millat va dinga nisbatan kafolatlangan, ijtimoiy chiqishga nisbatan esa kafolatlanmagan",
+      "3) fuqarolar respublika Konstitutsiyasi hamda uning qonunlari himoyasida bo‘ladilar",
+      "4) fuqarolar respublikadan tashqarida ham O‘zbekiston Respublikasining himoyasida bo‘ladilar",
+      "5) respublikadan tashqaridagi fuqarolar faqat O‘zbekiston bilan xalqaro shartnomasi bor davlatlarda himoya qilinadi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "15-modda: barcha fuqarolar «millatidan, elatidan, ijtimoiy chiqishidan, qaysi dinga mansubligidan va e’tiqodidan qat’i nazar, bir xil fuqarolik huquqlariga egadirlar, respublika Konstitutsiyasi hamda uning qonunlari himoyasida bo‘ladilar»; ular «respublikadan tashqarida ham O‘zbekiston Respublikasining himoyasida bo‘ladilar» (1, 3, 4 to‘g‘ri). 2-fikr xato: tenglik ijtimoiy chiqishdan qat’i nazar ham kafolatlangan. 5-fikr xato: chet eldagi fuqarolarni himoya qilish xalqaro shartnoma mavjudligiga bog‘lanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 15-modda: «…bir xil fuqarolik huquqlariga egadirlar… fuqarolari respublikadan tashqarida ham Oʻzbekiston Respublikasining himoyasida boʻladilar»"
+  },
+  {
+   "id": 1319,
+   "action": "rewrite",
+   "reason": "Kontekst javobni deyarli ochib bergan (8-modda mazmuni ro‘yxatda), manba qavsi yo‘q edi; kazus shakliga keltirildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Qonunga ko‘ra zavodning qaysi fondlari O‘zbekiston Respublikasining mulki hisoblanadi?",
+    "context": "Respublika hududida joylashgan, Ittifoq qaramog‘ida bo‘lib kelgan “Mashinasozlik” zavodining rahbariyati shunday fikr bildirdi: zavodning dastgohlari va uskunalari respublika mulkiga o‘tadi, lekin xomashyo zaxiralari va pul mablag‘lari (oborot fondlari) hamda yotoqxona va oshxonasi (noishlab chiqarish fondlari) avvalgi Ittifoq vazirligi ixtiyorida qoladi.",
+    "payload": {
+     "options": [
+      "Asosiy va oborot fondlari, noishlab chiqarish fondlari bundan mustasno",
+      "Faqat noishlab chiqarish fondlari, ishlab chiqarish fondlari bundan mustasno",
+      "Asosiy ishlab chiqarish, noishlab chiqarish va oborot fondlarining barchasi",
+      "Faqat asosiy ishlab chiqarish fondlari, oborot fondlari bundan mustasno"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-modda: davlat korxonalari, «shu jumladan Ittifoq qaramog‘ida bo‘lib kelgan korxonalar… mol-mulki, ularning asosiy ishlab chiqarish, noishlab chiqarish va oborot yoki boshqa fondlari hamda o‘zga mol-mulki… O‘zbekiston Respublikasining mulkidir». Demak, zavod rahbariyatining fikri xato: qonun fondlarning birortasini istisno qilmaydi. Oborot fondlarini ham, noishlab chiqarish fondlarini ham chiqarib tashlaydigan variantlar 8-modda matniga zid.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 8-modda: «…shu jumladan Ittifoq qaramogʻida boʻlib kelgan korxonalar… ularning asosiy ishlab chiqarish, noishlab chiqarish va oborot yoki boshqa fondlari… Oʻzbekiston Respublikasining mulkidir»"
+  },
+  {
+   "id": 1336,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, 1-fikr absurd (qo‘shni davlat chegarasi) edi; xato fikr bitta element almashtirilgan holda qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) O‘zbekiston Respublikasi o‘zi aniqlaydigan, ta’sis etadigan va belgilaydigan masalalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) o‘z taraqqiyot yo‘lini va o‘z nomini aniqlaydi",
+      "2) o‘z davlat ramzlari — gerbi, bayrog‘i va madhiyasini ta’sis etadi",
+      "3) davlat ramzlari sifatida gerb, bayroq va Konstitutsiyani ta’sis etadi",
+      "4) o‘z davlat tilini belgilaydi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: «O‘zbekiston Respublikasi o‘z taraqqiyot yo‘lini, o‘z nomini aniqlaydi, o‘z davlat ramzlarini: gerbi, bayrog‘i, madhiyasini ta’sis etadi, o‘z davlat tilini belgilaydi» (1, 2, 4 to‘g‘ri). 3-fikr xato: davlat ramzlari qatorida Konstitutsiya emas, madhiya ko‘rsatilgan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 16-modda: «…oʻz davlat ramzlarini: gerbi, bayrogʻi, madhiyasini taʼsis etadi, oʻz davlat tilini belgilaydi»"
+  },
+  {
+   "id": 1341,
+   "action": "rewrite",
+   "reason": "Fakt 1319 (8-modda) bilan bir moddada takrorlangan edi; savol 7-moddaga ko‘chirildi va raqamlangan fikrlar turiga o‘tkazildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) O‘zbekiston Respublikasi davlat mustaqilligining moddiy asosi va milliy boyligi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlat mustaqilligining moddiy asosi O‘zbekiston Respublikasining mulkidir",
+      "2) respublika hududidagi yer, suv, o‘rmonlar, o‘simlik va hayvonot dunyosi milliy boylik hisoblanadi",
+      "3) respublikaning ma’naviy boyliklari ham milliy boylik, mulk hisoblanadi",
+      "4) davlat mustaqilligining moddiy asosi O‘zbekiston Respublikasining milliy valyutasidir",
+      "5) respublika hududidagi yer osti boyliklari Ittifoq bilan umumiy mulk hisoblanadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "7-modda: «O‘zbekiston Respublikasi Davlat mustaqilligining moddiy asosi uning mulkidir»; respublika hududidagi «yer, yer osti boyliklari, suv va o‘rmonlar, o‘simlik va hayvonot dunyosi, tabiiy va boshqa resurslar, respublikaning ma’naviy boyliklari» milliy boylik, mulk hisoblanadi (1, 2, 3 to‘g‘ri). 4-fikr xato: moddiy asos — milliy valyuta emas, mulk. 5-fikr xato: yer osti boyliklari Ittifoq bilan umumiy emas, O‘zbekiston Respublikasining milliy boyligidir.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 7-modda: «Oʻzbekiston Respublikasi Davlat mustaqilligining moddiy asosi uning mulkidir»"
+  },
+  {
+   "id": 1362,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi, source_note bo‘sh edi; izoh iqtiboslar bilan to‘ldirildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1, 2, 5, 7 va 16-moddalari) Har bir moddani unda mustahkamlangan qoida bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "1-modda",
+      "2-modda",
+      "5-modda",
+      "7-modda",
+      "16-modda"
+     ],
+     "right": [
+      "O‘z taraqqiyot yo‘li, nomi, davlat ramzlari va davlat tilini belgilash",
+      "Konstitutsiya va qonunlar ustunligi, hokimiyatning uch tarmoqqa ajratilishi",
+      "Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlat maqomi",
+      "Davlat mustaqilligining moddiy asosi — mulk, milliy boylik tarkibi",
+      "Xalq suvereniteti, hokimiyatni bevosita va vakillik idoralari orqali amalga oshirish"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      4,
+      1,
+      3,
+      0
+     ]
+    },
+    "explanation": "1-modda — O‘zbekiston Respublikasi «o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlatdir». 2-modda — xalq suveren, hokimiyatni «ham bevosita, ham vakillik idoralari tizimi orqali» amalga oshiradi. 5-modda — Konstitutsiya va qonunlar ustunligi, hokimiyatning qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratilishi. 7-modda — mustaqillikning moddiy asosi mulk, yer, suv, o‘rmonlar va boshqalar milliy boylik. 16-modda — taraqqiyot yo‘li, nom, davlat ramzlari va davlat tili.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 1, 2, 5, 7 va 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 1, 2, 5, 7, 16-modda: «1-modda: …Qoraqalpogʻiston Respublikasi bilan birga mustaqil, demokratik davlatdir; 5-modda: …Konstitutsiyasi va uning qonunlari ustundir»"
+  },
+  {
+   "id": 1414,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda) qavsi yo‘q edi va stem «xalq»ni oldindan aytib qo‘ygan edi; standart bo‘yicha qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qonunga ko‘ra respublikada davlat hokimiyatining birdan-bir sohibi kim va u hokimiyatni qanday amalga oshiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Prezident; farmonlar chiqarish va hukumatni tuzish orqali",
+      "Xalq; ham bevosita, ham vakillik idoralari tizimi orqali",
+      "Xalq; faqat umumxalq referendumi orqali, bevosita",
+      "Oliy Kengash; qonunlar qabul qilish va ijroni nazorat qilish orqali"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: «O‘zbekiston Respublikasining xalqi suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir. U o‘z hokimiyatini ham bevosita, ham vakillik idoralari tizimi orqali amalga oshiradi». Oliy Kengash va Prezident hokimiyat sohibi emas, xalq vakolat bergan organlardir. Hokimiyatni faqat referendum orqali amalga oshirish vakillik shaklini istisno qilgani uchun xato.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 2-modda: «…xalqi suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir. U oʻz hokimiyatini ham bevosita, ham vakillik idoralari tizimi orqali amalga oshiradi»"
+  },
+  {
+   "id": 1490,
+   "action": "rewrite",
+   "reason": "Fakt 1638 bilan bir moddada (13-modda) takrorlangan edi; savol partiyada ishlatilmagan 6-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi qaysi tuzilmalarni tuzish va tashkil etish huquqiga ega?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Milliy gvardiya, harbiy prokuratura va respublika harbiy okruglari",
+      "Bosh shtab, milliy gvardiya va harbiy-sanoat ishlari qo‘mitasi",
+      "Mudofaa ishlari vazirligi, chegara qo‘shinlari va harbiy tribunallar",
+      "Mudofaa ishlari vazirligi, milliy gvardiya va noharbiy (muqobil) xizmat"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: «O‘zbekiston Respublikasi Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega». Chegara qo‘shinlari, harbiy tribunallar, harbiy prokuratura, harbiy okruglar, Bosh shtab va harbiy-sanoat qo‘mitasi bu moddada sanab o‘tilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 6-modda: «Oʻzbekiston Respublikasi Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqiga ega»"
+  },
+  {
+   "id": 1535,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q edi; 12- va 17-moddaga oid qatorlar boshqa savollar bilan takrorlanmasligi uchun almashtirildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12, 13, 15, 16 va 17-moddalari) Quyidagi qoidalarni ular belgilangan modda bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Mustaqil moliya va kredit siyosatini amalga oshirish",
+      "Chet davlatlar bilan muxtor vakillar ayirboshlash, xalqaro shartnomalar tuzish",
+      "Fuqarolarning respublikadan tashqarida ham davlat himoyasida bo‘lishi",
+      "Davlat mustaqilligi ramzlarini tahqirlash uchun qonuniy jazo",
+      "Qoraqalpog‘iston Respublikasining qonunchilikka asosan erkin chiqish huquqi"
+     ],
+     "right": [
+      "12-modda",
+      "15-modda",
+      "17-modda",
+      "16-modda",
+      "13-modda"
+     ]
+    },
+    "answer": {
+     "map": [
+      0,
+      4,
+      1,
+      3,
+      2
+     ]
+    },
+    "explanation": "12-modda — «O‘zbekiston Respublikasi mustaqil moliya va kredit siyosatini amalga oshiradi». 13-modda — chet davlatlar bilan «muxtor vakillar ayirboshlaydi, xalqaro shartnomalar tuzadi». 15-modda — fuqarolar «respublikadan tashqarida ham O‘zbekiston Respublikasining himoyasida bo‘ladilar». 16-modda — davlat mustaqilligi ramzlarini «har qanday tahqirlash qonun bilan jazolanadi». 17-modda — Qoraqalpog‘iston Respublikasi «qonunchilikka asosan erkin chiqish huquqini saqlab qoladi».",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 12, 13, 15, 16 va 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 12, 13, 15, 16, 17-modda: «17-modda: Qoraqalpogʻiston Respublikasi Oʻzbekiston Respublikasi tarkibidan qonunchilikka asosan erkin chiqish huquqini saqlab qoladi»"
+  },
+  {
+   "id": 1638,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, 4-fikr absurd (chet davlat hududida o‘z qonunlari ustunligi) edi; xato fikrlar qonun normasini buzish yo‘li bilan qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) O‘zbekiston Respublikasining chet davlatlar bilan tashqi aloqalari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) chet davlatlar bilan diplomatik, konsullik va savdo aloqalari o‘rnatadi",
+      "2) chet davlatlar bilan muxtor vakillar ayirboshlaydi",
+      "3) xalqaro tashkilotlarning a’zosi bo‘lishi mumkin",
+      "4) xalqaro shartnomalarni faqat Ittifoq organlari orqali tuzadi",
+      "5) savdo aloqalarini o‘rnatish Ittifoq vakolatida qoladi, respublika faqat diplomatik aloqalar o‘rnatadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: «O‘zbekiston Respublikasi chet davlatlar bilan diplomatik, konsullik, savdo aloqalari va boshqa aloqalar o‘rnatadi, ular bilan muxtor vakillar ayirboshlaydi, xalqaro shartnomalar tuzadi, xalqaro tashkilotlarning a’zosi bo‘lishi mumkin» (1, 2, 3 to‘g‘ri). 4-fikr xato: xalqaro shartnomalarni respublika o‘zi tuzadi, Ittifoq organlari orqali emas. 5-fikr xato: savdo aloqalarini ham respublika o‘zi o‘rnatadi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 13-modda: «…chet davlatlar bilan diplomatik, konsullik, savdo aloqalari va boshqa aloqalar oʻrnatadi, ular bilan muxtor vakillar ayirboshlaydi, xalqaro shartnomalar tuzadi»"
+  },
+  {
+   "id": 1707,
+   "action": "rewrite",
+   "reason": "Kontekstda modda ro‘yxati (javobga ishora) bor edi, manba qavsi yo‘q edi; kazus shakliga keltirildi",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasining davlat chegarasi va hududi qanday holatda o‘zgartirilishi mumkin?",
+    "context": "Qo‘shni davlat bilan muzokaralarda chegara bo‘yidagi 50 gektar yer uchastkasini almashtirish taklif qilindi. Hukumat vakili masalani aholi fikrini so‘ramasdan, faqat vakillik organining qarori bilan hal qilishni taklif etdi.",
+    "payload": {
+     "options": [
+      "Vakillik idorasi ko‘pchilik ovoz bilan qaror qabul qilganda",
+      "Qo‘shni davlat bilan xalqaro shartnoma tuzilgan taqdirda",
+      "Hukumat qarori bilan, keyinchalik Oliy Kengash tasdig‘ida",
+      "Xalq o‘z xohish-irodasini erkin bildirgan taqdirdagina"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: «O‘zbekiston Respublikasining davlat chegarasi va hududi daxlsiz va bo‘linmas bo‘lib, uning xalqi o‘z xohish-irodasini erkin bildirmasdan turib o‘zgartirilishi mumkin emas». Shu sababli hukumat vakilining taklifi qonunga zid. Vakillik idorasi qarori, xalqaro shartnoma yoki hukumat qarori xalq irodasini erkin bildirishini almashtira olmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 4-modda: «…davlat chegarasi va hududi daxlsiz va boʻlinmas boʻlib, uning xalqi oʻz xohish-irodasini erkin bildirmasdan turib oʻzgartirilishi mumkin emas»"
+  },
+  {
+   "id": 1878,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, raqamlangan fikrlarda chalg‘ituvchilar absurd edi (Ittifoq qonunchiligi, chet el investorlari); 2026-yilgi tahrirga mos A–D savolga aylantirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Qonunning amaldagi tahririga ko‘ra O‘zbekiston Respublikasining mulkini tasarruf etish qaysi qonunchilikka muvofiq amalga oshiriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Davlat mulkini ijaraga berish va tadbirkorlik faoliyati to‘g‘risidagi",
+      "Davlat mulkini boshqarish va davlat xaridlari to‘g‘risidagi",
+      "Davlat tasarrufidan chiqarish va xususiylashtirish to‘g‘risidagi",
+      "Davlat mulkini boshqarish va davlat mulkini xususiylashtirish to‘g‘risidagi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "9-modda (2026-yil 17-martdagi O‘RQ-1122-son Qonun tahririda): «O‘zbekiston Respublikasining mulkini tasarruf etish davlat mulkini boshqarish to‘g‘risidagi va davlat mulkini xususiylashtirish to‘g‘risidagi qonunchilikka muvofiq amalga oshiriladi». «Davlat tasarrufidan chiqarish» iborasi amaldagi tahrirda yo‘q. Davlat xaridlari, ijara va tadbirkorlik to‘g‘risidagi qonunchilik bu moddada ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 9-modda: «Oʻzbekiston Respublikasining mulkini tasarruf etish davlat mulkini boshqarish toʻgʻrisidagi va davlat mulkini xususiylashtirish toʻgʻrisidagi qonunchilikka muvofiq amalga oshiriladi»"
+  },
+  {
+   "id": 1927,
+   "action": "rewrite",
+   "reason": "Kirish qismi (preambula) modda emas — stemda modda ko‘rsatib bo‘lmas edi; savol 16-moddaning ikkinchi qismiga ko‘chirildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) O‘zbekiston Respublikasi davlat mustaqilligining ramzlari ___ va ularni har qanday tahqirlash qonun bilan jazolanadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "daxlsizdir",
+      "o‘zgarmasdir",
+      "bo‘linmasdir",
+      "muqaddasdir"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-modda: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi». «Daxlsiz va bo‘linmas» degan sifatlar shu Qonunning 4-moddasida davlat chegarasi va hududiga nisbatan qo‘llangan; «o‘zgarmas» sifati Qonunda ishlatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 16-modda: «Oʻzbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi»"
+  },
+  {
+   "id": 1930,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; to‘liq manba bilan qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi hududida O‘zbekiston Respublikasi fuqaroligi qaysi xalqaro hujjatga muvofiq holda joriy etiladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Fuqarolik va siyosiy huquqlar to‘g‘risidagi xalqaro paktga",
+      "Inson huquqlari umumiy deklaratsiyasiga",
+      "Bola huquqlari to‘g‘risidagi konvensiyaga",
+      "Birlashgan Millatlar Tashkiloti Ustaviga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «O‘zbekiston Respublikasi hududida Inson huquqlari umumiy deklaratsiyasiga muvofiq holda O‘zbekiston Respublikasi fuqaroligi joriy etiladi». Fuqarolik va siyosiy huquqlar to‘g‘risidagi xalqaro pakt, BMT Ustavi va Bola huquqlari to‘g‘risidagi konvensiya bu moddada tilga olinmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 15-modda: «Oʻzbekiston Respublikasi hududida Inson huquqlari umumiy deklaratsiyasiga muvofiq holda Oʻzbekiston Respublikasi fuqaroligi joriy etiladi»"
+  },
+  {
+   "id": 2113,
+   "action": "rewrite",
+   "reason": "Stemda ikki modda (11 va 12) aralash edi, 12-moddadagi fakt 2508 bilan takrorlangan; savol faqat 11-moddaga qaratildi, absurd fikr almashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) O‘zbekiston Respublikasining pul muomalasi sohasidagi huquqlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) o‘z pul birligi — milliy valyutasini joriy etishga haqli",
+      "2) jami pul oboroti hajmini mustaqil belgilashga haqli",
+      "3) davlat qimmatli qog‘ozlari emissiyasi hajmlarini mustaqil belgilashga haqli",
+      "4) pul emissiyasi hajmini Ittifoq Davlat banki bilan kelishgan holda belgilaydi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 2, 3",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: «O‘zbekiston Respublikasi o‘z pul birligi — milliy valyutasini joriy etishga, jami pul oboroti, pul va boshqa davlat qimmatli qog‘ozlari emissiyasi hajmlarini mustaqil belgilashga haqli» (1, 2, 3 to‘g‘ri). 4-fikr xato: emissiya hajmlari mustaqil belgilanadi, Ittifoq banki bilan kelishish talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 11-modda: «…oʻz pul birligi — milliy valyutasini joriy etishga, jami pul oboroti, pul va boshqa davlat qimmatli qogʻozlari emissiyasi hajmlarini mustaqil belgilashga haqli»"
+  },
+  {
+   "id": 2388,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, xato fikr juda ochiq edi; fikrlar bitta so‘z bilan buzilgan holda qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) O‘zbekiston Respublikasining xalqaro iqtisodiy munosabatlardagi maqomi va vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) xalqaro iqtisodiy munosabatlarning mustaqil subyekti hisoblanadi",
+      "2) chet el investitsiyalarini amalga oshirish shartlarini va investorlarning huquqlarini belgilaydi",
+      "3) konversiya qilinadigan valyuta jamg‘armasini Ittifoq bilan birgalikda yaratadi",
+      "4) oltin va boshqa zaxiralarini, ayirboshlanadigan valyutani sotadi va sotib oladi",
+      "5) xalqaro iqtisodiy munosabatlarda Ittifoqning vakili sifatida ishtirok etadi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-modda: «O‘zbekiston Respublikasi xalqaro iqtisodiy munosabatlarning mustaqil subyekti bo‘lib, chet el investitsiyalarini amalga oshirish shartlarini, investorlarning huquqlarini belgilaydi, o‘zining konversiya qilinadigan valyuta jamg‘armasini yaratadi, oltin va boshqa zaxiralarini, ayirboshlanadigan valyutani sotadi va sotib oladi» (1, 2, 4 to‘g‘ri). 3-fikr xato: valyuta jamg‘armasini respublika o‘zi yaratadi, Ittifoq bilan birgalikda emas. 5-fikr xato: respublika Ittifoq vakili emas, mustaqil subyekt sifatida ishtirok etadi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 14-modda: «Oʻzbekiston Respublikasi xalqaro iqtisodiy munosabatlarning mustaqil subyekti boʻlib… oʻzining konversiya qilinadigan valyuta jamgʻarmasini yaratadi»"
+  },
+  {
+   "id": 2508,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; to‘liq manba bilan qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Respublika hududida olinadigan soliqlar va yig‘imlar O‘zbekiston Respublikasining Davlat budjetiga va ___ tushadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "mahalliy budjetlarga",
+      "Ittifoq budjetiga",
+      "Markaziy bank zaxirasiga",
+      "budjetdan tashqari jamg‘armalarga"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: «Respublika hududida olinadigan soliqlar va yig‘imlar O‘zbekiston Respublikasining Davlat budjetiga va mahalliy budjetlarga tushadi». Ittifoq budjeti, budjetdan tashqari jamg‘armalar va Markaziy bank zaxirasi bu moddada soliq tushumlarini oluvchi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 12-modda: «Respublika hududida olinadigan soliqlar va yigʻimlar Oʻzbekiston Respublikasining Davlat budjetiga va mahalliy budjetlarga tushadi»"
+  },
+  {
+   "id": 2581,
+   "action": "rewrite",
+   "reason": "Manba qavsi va source_note yo‘q edi; 6-moddaga oid qator 1490 savoli bilan takrorlanmasligi uchun moddaning ikkinchi qismiga almashtirildi",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6, 8, 10, 11 va 14-moddalari) Quyidagi vakolat va obyektlarni ular nazarda tutilgan modda bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "SSSR Qurolli Kuchlarini shakllantirish masalalarida harbiy siyosatni amalga oshirish huquqi",
+      "Ichki kommunikatsiya, transport, aloqa va energetika tizimlari",
+      "O‘z oltin zaxirasini yaratish",
+      "Milliy valyutani joriy etish va emissiya hajmlarini belgilash",
+      "Chet el investitsiyalari shartlari va investorlar huquqlarini belgilash"
+     ],
+     "right": [
+      "8-modda",
+      "11-modda",
+      "10-modda",
+      "14-modda",
+      "6-modda"
+     ]
+    },
+    "answer": {
+     "map": [
+      4,
+      0,
+      2,
+      1,
+      3
+     ]
+    },
+    "explanation": "6-modda — suveren respublika o‘z hududida «SSSR Qurolli Kuchlarini shakllantirish va ularga rahbarlik qilish masalalarida harbiy siyosatni amalga oshirish huquqini o‘zida saqlab qoladi». 8-modda — «ichki kommunikatsiya, transport, aloqa va energetika tizimlari» respublika mulki. 10-modda — respublika «o‘z oltin zaxirasini yaratadi». 11-modda — milliy valyutani joriy etish va emissiya hajmlarini mustaqil belgilash. 14-modda — chet el investitsiyalarini amalga oshirish shartlari va investorlar huquqlarini belgilash.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 6, 8, 10, 11 va 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 6, 8, 10, 11, 14-modda: «6-modda: …SSSR Qurolli Kuchlarini shakllantirish va ularga rahbarlik qilish masalalarida harbiy siyosatni amalga oshirish huquqini oʻzida saqlab qoladi»"
+  },
+  {
+   "id": 2618,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, xato fikr ochiq edi; moddaning ikkinchi qismi qo‘shilib, xato fikrlar bitta so‘z bilan buzildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Oltin, qimmatbaho metallar va zaxiralar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi o‘z hududida oltin, boshqa qimmatbaho metallar va toshlarni qazib chiqarish, qayta ishlash va saqlashni mustaqil amalga oshiradi",
+      "2) O‘zbekiston Respublikasi bu sohani Ittifoq organlari bilan birgalikda nazorat qiladi",
+      "3) O‘zbekiston Respublikasi o‘z oltin zaxirasini yaratadi",
+      "4) O‘zbekiston Respublikasi SSSRning olmos jamg‘armasida o‘z ulushiga ega emas",
+      "5) O‘zbekiston Respublikasi SSSRning oltin zaxirasida va valyuta jamg‘armalarida o‘z ulushiga ega"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «O‘zbekiston Respublikasi o‘z hududida oltin, boshqa qimmatbaho metallar va toshlarni qazib chiqarish, qayta ishlash va saqlashni mustaqil amalga oshiradi hamda nazorat qiladi, o‘z oltin zaxirasini yaratadi. O‘zbekiston Respublikasi SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ulushiga ega» (1, 3, 5 to‘g‘ri). 2-fikr xato: nazoratni respublika mustaqil amalga oshiradi. 4-fikr xato: olmos jamg‘armasida ham ulush mavjud.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 10-modda: «…mustaqil amalga oshiradi hamda nazorat qiladi, oʻz oltin zaxirasini yaratadi. … SSSRning oltin zaxirasida, olmos va valyuta jamgʻarmalarida oʻz ulushiga ega»"
+  },
+  {
+   "id": 2779,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; amaldagi (2026-yilgi) tahrir matni asosida kazus shaklida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Respublika hududida joylashgan, Ittifoq qaramog‘ida bo‘lib kelgan sobiq davlat korxonasini aksiyadorlik jamiyatiga aylantirish masalasi ko‘rilmoqda. Qonunga ko‘ra bu qanday amalga oshiriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "MDH davlatlarining qo‘shma qarori asosida, xalqaro shartnomaga muvofiq",
+      "O‘zbekiston Respublikasi va sobiq Ittifoq vazirligi vorisining qo‘shma roziligi bilan",
+      "Korxona mehnat jamoasining qaroriga binoan, davlat organlari ishtirokisiz",
+      "Faqat O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan shartlar asosida va tartibda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "9-modda: «Respublika hududida joylashgan, Ittifoq qaramog‘ida bo‘lib kelgan davlat korxonalarini xo‘jalik jamiyatlari etib o‘zgartirish, ularni mulkning boshqa shakllariga o‘tkazish faqat O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan shartlar asosida va tartibda amalga oshiriladi». Aksiyadorlik jamiyati xo‘jalik jamiyatining bir turi. Shu sababli sobiq Ittifoq organlari vorislarining roziligi, mehnat jamoasining yolg‘iz qarori yoki MDH davlatlarining qarori talab qilinmaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 9-modda: «…xoʻjalik jamiyatlari etib oʻzgartirish… faqat Oʻzbekiston Respublikasi qonunchiligida nazarda tutilgan shartlar asosida va tartibda amalga oshiriladi»"
+  },
+  {
+   "id": 2781,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; xato fikr aniqlashtirildi, qiyinlik oshirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qonun ustunligi va hokimiyatning bo‘linishi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) respublikada O‘zbekiston Respublikasining Konstitutsiyasi va uning qonunlari ustundir",
+      "2) ustunlik faqat Konstitutsiyaga tegishli, respublika qonunlari esa Ittifoq qonunlariga bo‘ysunadi",
+      "3) davlat idoralarining tizimi hokimiyatni ajratish tartibi asosida quriladi",
+      "4) hokimiyat qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratiladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: «O‘zbekiston Respublikasida O‘zbekiston Respublikasining Konstitutsiyasi va uning qonunlari ustundir. O‘zbekiston Respublikasi davlat idoralarining tizimi hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish tartibi asosida quriladi» (1, 3, 4 to‘g‘ri). 2-fikr xato: ustunlik Konstitutsiya bilan birga respublika qonunlariga ham tegishli, ular Ittifoq qonunlariga bo‘ysundirilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 5-modda: «…Konstitutsiyasi va uning qonunlari ustundir. … hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish tartibi asosida quriladi»"
+  },
+  {
+   "id": 2853,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi, to‘g‘ri javob eng uzun bo‘lib ajralib turmasligi uchun variantlar tenglashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi qaysi masalalarni mustaqil belgilaydi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Sud tizimini va sudyalarni tayinlash tartibini, boshqa masalalarni Ittifoq bilan birga",
+      "Milliy-davlat va ma’muriy-hududiy tuzilishini, hokimiyat va boshqaruv idoralari tizimini",
+      "Ma’muriy-hududiy tuzilishini, hokimiyat idoralari tizimini esa Ittifoq bilan kelishib",
+      "Hokimiyat va boshqaruv idoralari tizimini, milliy-davlat tuzilishi esa o‘zgarmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «O‘zbekiston Respublikasi to‘la davlat hokimiyatiga ega, o‘zining milliy-davlat va ma’muriy-hududiy tuzilishini, hokimiyat va boshqaruv idoralari tizimini mustaqil belgilaydi». Qonun bu masalalarning birortasini Ittifoq bilan kelishishni talab qilmaydi va milliy-davlat tuzilishini o‘zgarmas deb belgilamaydi; mustaqillik sud tizimi bilan cheklanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun (336-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-127899 (336-XII, 31.08.1991, joriy tahrir 17.03.2026) 3-modda: «…oʻzining milliy-davlat va maʼmuriy-hududiy tuzilishini, hokimiyat va boshqaruv idoralari tizimini mustaqil belgilaydi»"
+  },
+  {
+   "id": 67,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; eskirgan tahrirdagi ishonarli chalg‘ituvchi qo‘shildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Hududiy mudofaani ta’minlashga jalb etiladigan kuchlarning vazifalari, hamkorlikdagi harakatlarining tashkil etilishi va tartibi ___ belgilanadi.",
+    "context": null,
+    "payload": {
+     "options": [
+      "Mudofaa vazirligining buyrug‘i bilan",
+      "qonunchilik bilan",
+      "Vazirlar Mahkamasining qarori bilan",
+      "Qurolli Kuchlarning safarbarlik rejasida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda ikkinchi qismi (2021-yil 21-apreldagi O‘RQ-683-son Qonun tahririda): «Hududiy mudofaani ta’minlashga jalb etiladigan kuchlarning vazifalari, hamkorlikdagi harakatlarining tashkil etilishi va tartibi qonunchilik bilan belgilanadi». «Qurolli Kuchlarning safarbarlik rejasida» belgilash 1992-yilgi eskirgan qonunda bo‘lgan. Mudofaa vazirligi buyrug‘i yoki Vazirlar Mahkamasi qarori bu normada ko‘rsatilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 21-modda: «…kuchlarning vazifalari, hamkorlikdagi harakatlarining tashkil etilishi va tartibi qonunchilik bilan belgilanadi»"
+  },
+  {
+   "id": 168,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi, fakt 1510 bilan takrorlangan; fikrlar qayta tuzildi (chalg‘ituvchilar 8-moddadan)",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) O‘zbekiston Respublikasi Vazirlar Mahkamasining mudofaa sohasidagi vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) safarbarlik va strategik davlat zaxiralarini shakllantirish rejalarini ishlab chiqadi va ularning ijrosi ustidan nazorat olib boradi",
+      "2) Qurolli Kuchlarning oliy qo‘mondonlarini tayinlaydi va vazifasidan ozod qiladi",
+      "3) qurol-yarog‘lar, harbiy texnika va strategik materiallar eksporti hamda importi ustidan nazorat olib boradi",
+      "4) harbiy va muqobil xizmatga chaqirilishi lozim bo‘lgan fuqarolar sonini belgilaydi",
+      "5) Qurolli Kuchlar harbiy xizmatchilarining moddiy va ijtimoiy-maishiy ta’minoti masalalarini hal etadi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "3, 4, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: Vazirlar Mahkamasi safarbarlik va strategik davlat zaxiralarini shakllantirish rejalarini «ishlab chiqadi, mazkur rejalarning ijrosi ustidan nazorat olib boradi», «qurol-yarog‘lar va harbiy texnika, strategik materiallar eksporti hamda importi ustidan nazorat olib boradi», harbiy xizmatchilarning «moddiy va ijtimoiy-maishiy ta’minoti masalalarini hal etadi» (1, 3, 5 to‘g‘ri). 2- va 4-fikrlar xato: oliy qo‘mondonlarni tayinlash hamda chaqiriladigan fuqarolar sonini belgilash 8-moddaga ko‘ra Prezident vakolati.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 9-modda: «…safarbarlik va strategik davlat zaxiralarini shakllantirish hamda ulardan foydalanish rejalarini ishlab chiqadi, mazkur rejalarning ijrosi ustidan nazorat olib boradi»"
+  },
+  {
+   "id": 263,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; chalg‘ituvchilar shu Qonundagi boshqa mansabdorlar bilan almashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Qonunga ko‘ra urush davrida bir paytning o‘zida Qurolli Kuchlar Oliy bosh qo‘mondoni o‘rinbosari hisoblanadigan mansabdor shaxs kim?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi mudofaa vaziri",
+      "O‘zbekiston Respublikasi Xavfsizlik kengashining kotibi",
+      "Qurolli Kuchlar Bosh shtabining boshlig‘i",
+      "Mudofaa vazirining birinchi o‘rinbosari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: «Urush davrida O‘zbekiston Respublikasi mudofaa vaziri bir paytning o‘zida Qurolli Kuchlar Oliy bosh qo‘mondoni o‘rinbosari hisoblanadi». Bosh shtab boshlig‘i Qurolli Kuchlarga tezkor rahbarlikni amalga oshiradi (7-moddaning to‘rtinchi qismi), lekin o‘rinbosar emas. Vazirning birinchi o‘rinbosari va Xavfsizlik kengashi kotibi bu moddada ko‘rsatilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 7-modda: «Urush davrida Oʻzbekiston Respublikasi mudofaa vaziri bir paytning oʻzida Qurolli Kuchlar Oliy bosh qoʻmondoni oʻrinbosari hisoblanadi»"
+  },
+  {
+   "id": 326,
+   "action": "rewrite",
+   "reason": "O‘ng ustunda modda raqamlari javobni ochib bergan edi, manba qavsi yo‘q edi; boshqa savollar bilan takrorlanmaydigan vakolatlar tanlandi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8, 9, 10, 13 va 15-moddalari) Chap ustundagi vakolatni uni amalga oshiruvchi subyekt bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Oliy harbiy unvonlarni berish",
+      "Davlat harbiy buyurtmalarini shakllantirish sohasida yagona davlat siyosati o‘tkazilishini ta’minlash",
+      "Chaqiriluvchilarni mudofaa ishlari bo‘limlariga chaqirishni tashkil etishda ko‘maklashish",
+      "Tarmoqning urush davrida barqaror ishlashini ta’minlash",
+      "Harbiy hamkorlik kengaytirilishini ta’minlash"
+     ],
+     "right": [
+      "Harbiy buyurtmalarni bajaruvchi vazirliklar va idoralar",
+      "O‘zbekiston Respublikasi Mudofaa vazirligi",
+      "Fuqarolarning o‘zini o‘zi boshqarish organlari",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "O‘zbekiston Respublikasi Prezidenti"
+     ]
+    },
+    "answer": {
+     "map": [
+      4,
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    "explanation": "8-modda — Prezident «oliy harbiy unvonlarni beradi». 9-modda — Vazirlar Mahkamasi «davlat harbiy buyurtmalarini shakllantirish… sohasida yagona davlat siyosati o‘tkazilishini ta’minlaydi». 15-modda — fuqarolarning o‘zini o‘zi boshqarish organlari chaqiriluvchilarni «xabardor etish va mudofaa ishlari bo‘limlariga chaqirishni tashkil etishda ko‘maklashadilar». 13-modda — harbiy buyurtmalarni bajaruvchi vazirliklar va idoralar «tarmoqning urush davrida barqaror ishlashini ta’minlashga doir chora-tadbirlarni amalga oshiradilar». 10-modda — Mudofaa vazirligi «harbiy hamkorlik kengaytirilishini… ta’minlaydi».",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 8, 9, 10, 13 va 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 8, 9, 10, 13, 15-modda: «13-modda: Harbiy buyurtmalarni bajaruvchi vazirliklar va idoralar… tarmoqning urush davrida barqaror ishlashini taʼminlashga doir chora-tadbirlarni amalga oshiradilar»"
+  },
+  {
+   "id": 450,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, 4-fikr absurd (oliy harbiy unvonlar, harbiy okrug tuzish) edi; chalg‘ituvchilar 8- va 14-moddalardan olindi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Qonunga ko‘ra quyidagi tadbirlardan qaysilari korxonalar, muassasalar va tashkilotlar zimmasiga yuklatilgan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) safarbarlik rejalari hamda davlat va safarbarlik zaxiralari moddiy boyliklarini jamlash topshiriqlarida nazarda tutilgan tadbirlar",
+      "2) fuqaro muhofazasi va hududiy mudofaa tadbirlari",
+      "3) Qurolli Kuchlarning issiqlik va elektr energiyasiga, mahalliy mahsulotlarga bo‘lgan ehtiyojlarini ta’minlash",
+      "4) harbiy xizmatga majburlar va chaqiriluvchilarni hisobga olish va ularga bron berish tadbirlari",
+      "5) harbiy xizmatga majburlarni harbiy yig‘inlarga chaqirish to‘g‘risida qaror qabul qilish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 4, 5",
+      "2, 3, 4",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: korxonalar, muassasalar va tashkilotlar «safarbarlik rejalari hamda davlat va safarbarlik zaxiralari moddiy boyliklarini jamlash topshiriqlarida nazarda tutilgan tadbirlarni; fuqaro muhofazasi va hududiy mudofaa tadbirlarini; harbiy xizmatga majburlar va chaqiriluvchilarni hisobga olish va ularga bron berish tadbirlarini… bajaradilar» (1, 2, 4 to‘g‘ri). 3-fikr xato: Qurolli Kuchlarning energiya va mahalliy mahsulotlarga ehtiyojini ta’minlash 14-moddaga ko‘ra mahalliy ijro etuvchi hokimiyat organlari vakolati. 5-fikr xato: harbiy yig‘inlarga chaqirish to‘g‘risida qarorni 8-moddaga ko‘ra Prezident qabul qiladi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 16-modda: «…harbiy xizmatga majburlar va chaqiriluvchilarni hisobga olish va ularga bron berish tadbirlarini… bajaradilar»"
+  },
+  {
+   "id": 459,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; to‘liq manba bilan qayta yozildi, izoh «ishlab chiqadi — tasdiqlaydi» farqi bilan aniqlashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) O‘zbekiston Respublikasi Prezidenti — Qurolli Kuchlar Oliy bosh qo‘mondonining vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) Qurolli Kuchlarning tinchlik va urush davriga mo‘ljallangan tuzilishi, tarkibi va joylashuvini tasdiqlaydi",
+      "2) harbiy oliy ta’lim muassasalarini va harbiy tayyorgarlik o‘quv markazlarini tashkil etadi, qayta tashkil etadi va tugatadi",
+      "3) mamlakat iqtisodiyotining safarbarlik tayyorgarligi rejalarini ishlab chiqadi",
+      "4) fuqarolarni safarbarlik bo‘yicha va urush davrida harbiy xizmatga chaqirish to‘g‘risida farmonlar chiqaradi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 2, 3",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-modda: Prezident Qurolli Kuchlarning «tinchlik va urush davriga mo‘ljallangan tuzilishi, tarkibi va joylashuvini tasdiqlaydi», harbiy ta’lim muassasalari va harbiy tayyorgarlik o‘quv markazlarini «tashkil etadi, qayta tashkil etadi va tugatadi», fuqarolarni safarbarlik bo‘yicha va urush davrida harbiy xizmatga chaqirish to‘g‘risida «farmonlar chiqaradi» (1, 2, 4 to‘g‘ri). 3-fikr xato: iqtisodiyotning safarbarlik tayyorgarligi rejalarini Prezident ishlab chiqmaydi, balki tasdiqlaydi; ularni 9-moddaga ko‘ra Vazirlar Mahkamasi ishlab chiqadi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 8-modda: «…mamlakat iqtisodiyotining safarbarlik tayyorgarligi, shuningdek safarbarlik va strategik davlat zaxiralarini shakllantirish hamda ulardan foydalanish rejalarini tasdiqlaydi»"
+  },
+  {
+   "id": 826,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi va stem javobning bir qismini («mulki») so‘zma-so‘z aytgan edi; qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Harbiy obyektlar, binolar va inshootlar, qurol-yarog‘ va harbiy texnikaning barcha turlari qanday huquqiy rejimga ega?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Davlat mulki hisoblanadi va Qurolli Kuchlar tasarrufida bo‘ladi",
+      "Davlat mulki hisoblanadi va Mudofaa vazirligining xo‘jalik yuritishida bo‘ladi",
+      "Kommunal mulk hisoblanadi va hokimliklarning tasarrufida bo‘ladi",
+      "Harbiy qismlarning mulki hisoblanadi va ularning operativ boshqaruvida bo‘ladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Harbiy obyektlar, binolar va inshootlar, qurol-yarog‘, harbiy texnikaning barcha turlari, boshqa harbiy mol-mulklar davlat mulki hisoblanadi va Qurolli Kuchlar tasarrufida bo‘ladi». Qonun bu mulkni Mudofaa vazirligining xo‘jalik yuritishiga, harbiy qismlarning mulkiga yoki kommunal mulkka kiritmaydi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 6-modda: «…boshqa harbiy mol-mulklar davlat mulki hisoblanadi va Qurolli Kuchlar tasarrufida boʻladi»"
+  },
+  {
+   "id": 836,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi (moddaning 2025-yilgi tahririga mos nom); xato fikr bitta so‘z bilan buzilgan holda qo‘shildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Mahalliy ijro etuvchi hokimiyat organlarining mudofaa sohasidagi vakolatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) qo‘shinlarning jangovar harakatlarini strategik jihatdan rejalashtiradi",
+      "2) tegishli safarbarlik topshiriqlari bajarilishini ta’minlaydi",
+      "3) fuqaro muhofazasi tadbirlari bajarilishini ta’minlaydi",
+      "4) hududiy mudofaa tadbirlarini mustaqil rejalashtiradi va ularga yakka o‘zi rahbarlik qiladi",
+      "5) harbiy qismlar ehtiyojlari uchun belgilangan tartibda yer, xizmat xonalari hamda turar joy beradi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "14-modda: mahalliy ijro etuvchi hokimiyat organlari «tegishli safarbarlik topshiriqlari bajarilishini ta’minlaydilar», «fuqaro muhofazasi tadbirlari bajarilishini ta’minlaydilar», harbiy qismlar ehtiyojlari uchun «belgilangan tartibda yer, xizmat xonalari hamda turar joy beradilar» (2, 3, 5 to‘g‘ri). 1-fikr xato: jangovar harakatlarni strategik rejalashtirish 11-moddaga ko‘ra Bosh shtab vakolati. 4-fikr xato: hududiy mudofaa tadbirlarini rejalashtirishda ular faqat «qatnashadilar».",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 14-modda: «…hududiy mudofaa tadbirlarini rejalashtirishda va ularning bajarilishini taʼminlashda qatnashadilar»"
+  },
+  {
+   "id": 842,
+   "action": "rewrite",
+   "reason": "Kontekst rahbarlik pog‘onalarini sanab, javobni ochib bergan edi, manba qavsi yo‘q edi; kazus shaklida qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Qonunga ko‘ra Qurolli Kuchlar oldiga qo‘yilgan vazifalarni bajarish yuzasidan ularga tezkor rahbarlikni kim amalga oshiradi?",
+    "context": "Qurolli Kuchlar oldiga qo‘yilgan vazifani bajarish chog‘ida qo‘shinlarga tezkor buyruqlar berish zarurati tug‘ildi. Leytenant Javohir Qurolli Kuchlarga rahbarlikning qaysi darajasi kimning zimmasida ekanini aniqlamoqchi.",
+    "payload": {
+     "options": [
+      "Xavfsizlik kengashining kotibi",
+      "O‘zbekiston Respublikasi mudofaa vaziri",
+      "Qurolli Kuchlar tarkibidagi harbiy okrug qo‘mondoni",
+      "Qurolli Kuchlar Bosh shtabining boshlig‘i"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: «Qurolli Kuchlar oldiga qo‘yilgan vazifalarni bajarish yuzasidan ularga tezkor rahbarlikni Qurolli Kuchlar Bosh shtabining boshlig‘i amalga oshiradi». Mudofaa vaziri urush davrida Oliy bosh qo‘mondon o‘rinbosari hisoblanadi, kundalik faoliyatga rahbarlikni esa harbiy tuzilmalari bo‘lgan vazirlik va idoralar rahbarlari amalga oshiradi. Harbiy okrug qo‘mondoni va Xavfsizlik kengashi kotibi bu moddada ko‘rsatilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 7-modda: «…tezkor rahbarlikni Qurolli Kuchlar Bosh shtabining boshligʻi amalga oshiradi»"
+  },
+  {
+   "id": 1066,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; kazus elementi qo‘shilib qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) O‘zbekiston Respublikasiga qo‘shni davlat hujum qildi. Qonunga ko‘ra Konstitutsiyada belgilangan tartibda urush holatini va umumiy safarbarlikni e’lon qilish kimning vakolatiga kiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi — mudofaa vazirining taqdimiga binoan",
+      "Oliy Majlis Qonunchilik palatasi — deputatlarning ko‘pchilik ovozi bilan",
+      "Qurolli Kuchlar Bosh shtabi — harbiy okruglar taqdimiga binoan",
+      "O‘zbekiston Respublikasi Prezidenti — Qurolli Kuchlar Oliy bosh qo‘mondoni"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-modda: Prezident — Qurolli Kuchlar Oliy bosh qo‘mondoni «O‘zbekiston Respublikasining Konstitutsiyasida belgilangan tartibda: O‘zbekiston Respublikasiga hujum qilinganda… urush holati, umumiy yoki qisman safarbarlik e’lon qiladi». Qonunchilik palatasi, Vazirlar Mahkamasi va Bosh shtabga bu vakolat berilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 8-modda: «…Oʻzbekiston Respublikasiga hujum qilinganda… urush holati, umumiy yoki qisman safarbarlik eʼlon qiladi»"
+  },
+  {
+   "id": 1136,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi; eskirgan tahrirdan ishonarli xato fikr qo‘shildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Qonunga ko‘ra hududiy mudofaa qaysi maqsadlarda tashkil etiladi va amalga oshiriladi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) chet davlatlar hududida tinchlikparvarlik operatsiyalarini o‘tkazish",
+      "2) Davlat chegarasini himoyalash va mudofaa qilish",
+      "3) harbiy holat tartibini saqlab turish",
+      "4) aholini, obyektlar va kommunikatsiyalarni dushman xurujlaridan, qo‘poruvchilik va terrorchilik harakatlaridan himoya qilish",
+      "5) favqulodda holat rejimini saqlab turish"
+     ],
+     "options": [
+      "1, 3, 5",
+      "3, 4, 5",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: «Hududiy mudofaa O‘zbekiston Respublikasi Davlat chegarasini himoyalash va mudofaa qilish, aholini, obyektlar va kommunikatsiyalarni dushman xurujlaridan, qo‘poruvchilik va terrorchilik harakatlaridan himoya qilish maqsadida, shuningdek favqulodda holat rejimini saqlab turish uchun tashkil etiladi» (2, 4, 5 to‘g‘ri). 1-fikr xato: chet davlatlar hududidagi tinchlikparvarlik operatsiyalari hududiy mudofaa maqsadi emas. 3-fikr xato: «harbiy holat tartibini saqlab turish» 1992-yilgi eskirgan qonunda bo‘lgan, amaldagi matnda — favqulodda holat rejimi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 21-modda: «Hududiy mudofaa… Davlat chegarasini himoyalash va mudofaa qilish… shuningdek favqulodda holat rejimini saqlab turish uchun tashkil etiladi»"
+  },
+  {
+   "id": 1230,
+   "action": "rewrite",
+   "reason": "Stemda modda raqami yo‘q edi; to‘liq manba qavsi qo‘shildi, «harbiy komissariat» atamasi amaldagi «mudofaa ishlari bo‘limi»ga almashtirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qonunga ko‘ra «mudofaa» tushunchasi nimani anglatadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Suverenitet, hududiy yaxlitlik, aholining tinch hayoti va xavfsizligini himoya qilishni ta’minlashning siyosiy, iqtisodiy, harbiy, ijtimoiy-huquqiy, axborot, tashkiliy va boshqa tadbirlari majmui",
+      "Davlat chegarasini qo‘riqlash, harbiy xizmatga chaqirishni tashkil etish va mudofaa ishlari bo‘limlari faoliyatini muvofiqlashtirishga qaratilgan faqat harbiy tusdagi faoliyat",
+      "Faqat Qurolli Kuchlarni qurol-yarog‘, harbiy texnika va moddiy-texnika vositalari bilan ta’minlash hamda harbiy sanoatni rivojlantirishga oid tadbirlar",
+      "Favqulodda vaziyatlarda aholini evakuatsiya qilish, fuqaro muhofazasini tashkil etish va tabiiy ofatlar oqibatlarini bartaraf etishga qaratilgan tashkiliy-texnik tadbirlar tizimi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: «Ushbu Qonunda mudofaa deganda O‘zbekiston Respublikasining suvereniteti, hududiy yaxlitligini, aholining tinch hayoti va xavfsizligini himoya qilishni ta’minlashning siyosiy, iqtisodiy, harbiy, ijtimoiy-huquqiy, axborot, tashkiliy va boshqa tadbirlari majmui tushuniladi». Qolgan variantlar mudofaani faqat fuqaro muhofazasi, faqat harbiy faoliyat yoki faqat ta’minot bilan cheklaydi. Qonundagi ta’rif esa siyosiy, iqtisodiy, axborot va boshqa tadbirlarni ham qamrab oladi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 2-modda: «…mudofaa deganda… siyosiy, iqtisodiy, harbiy, ijtimoiy-huquqiy, axborot, tashkiliy va boshqa tadbirlari majmui tushuniladi»"
+  },
+  {
+   "id": 1256,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, 1-fikr 1891 savoli bilan takrorlangan; 5 ta fikr bilan qayta tuzildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Fuqarolarning mudofaani ta’minlashdagi ishtiroki haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasini, uning hududiy yaxlitligi va mustaqilligini himoya qilish fuqarolarning konstitutsiyaviy burchidir",
+      "2) fuqarolar faqat harbiy xizmatni o‘tashga majbur, muqobil xizmat Qonunda nazarda tutilmagan",
+      "3) fuqarolar mamlakat mudofaa qobiliyatini mustahkamlashga ko‘maklashuvchi jamoat birlashmalari tuzish huquqiga ega",
+      "4) urush davrida mudofaa ehtiyojlari uchun berilgan mol-mulk bo‘yicha fuqarolarning xarajatlari qoplanmaydi",
+      "5) fuqarolar o‘z mulkidagi transport va aloqa vositalarini urush davrida mudofaa ehtiyojlari uchun qonunda belgilangan tartibda berib turishga majbur"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: O‘zbekiston Respublikasini himoya qilish fuqarolarning «konstitutsiyaviy burchidir»; fuqarolar «harbiy yoki muqobil xizmatni o‘tashga», shuningdek o‘z mol-mulklarini «urush davrida mudofaa ehtiyojlari uchun… berib turishga majburdirlar, qilingan xarajatlarning o‘rni… keyinchalik qoplanadi»; ular «jamoat birlashmalari tuzish huquqiga ega» (1, 3, 5 to‘g‘ri). 2-fikr xato: Qonunda muqobil xizmat ham nazarda tutilgan. 4-fikr xato: xarajatlar Vazirlar Mahkamasi belgilagan tartibda keyinchalik qoplanadi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 17-modda: «…harbiy yoki muqobil xizmatni oʻtashga… majburdirlar, qilingan xarajatlarning oʻrni Oʻzbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilangan tartibda keyinchalik qoplanadi»"
+  },
+  {
+   "id": 1346,
+   "action": "rewrite",
+   "reason": "Fakt 1066 (Prezident — Oliy bosh qo‘mondon) bilan takrorlangan va manba qavsi yo‘q edi; savol partiyada ishlatilmagan 5-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qonunga ko‘ra mudofaani tashkil etish qamrab oladigan yo‘nalishlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) Qurolli Kuchlarning soni, tuzilishi va tarkibini maksimal darajada kengaytirish",
+      "2) harbiy-siyosiy vaziyat, milliy xavfsizlikka bo‘lgan aniq va potensial tahdidlar monitoringini yuritish",
+      "3) davlat va safarbarlik zaxiralari uchun moddiy boyliklar zaxiralarini vujudga keltirish",
+      "4) faqat Qurolli Kuchlar va iqtisodiyotning safarbarlik tayyorgarligi, aholining safarbarlik tayyorgarligi bundan mustasno",
+      "5) aholini va hududni mudofaaga tayyorlash"
+     ],
+     "options": [
+      "3, 4, 5",
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5-modda: mudofaani tashkil etish «harbiy-siyosiy vaziyat, milliy xavfsizlikka bo‘lgan aniq va potensial tahdidlar monitoringini yuritish», «davlat va safarbarlik zaxiralari uchun moddiy boyliklar zaxiralarini vujudga keltirish», «aholini va hududni mudofaaga tayyorlash»ni qamrab oladi (2, 3, 5 to‘g‘ri). 1-fikr xato: Qonunda Qurolli Kuchlar soni, tuzilishi va tarkibini «maqbullashtirish» deyilgan. 4-fikr xato: safarbarlik tayyorgarligi aholini ham qamrab oladi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 5-modda: «…Qurolli Kuchlarning qurilishi, tayyorgarligi, doim shay holda saqlab turilishi, ularning soni, tuzilishi va tarkibining maqbullashtirilishi»"
+  },
+  {
+   "id": 1430,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; moddaning birinchi qismi va 8-moddadan chalg‘ituvchi qo‘shildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Qurolli Kuchlarning Bosh shtabi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) suverenitet va hududiy yaxlitlikni qurolli himoya qilish sohasidagi qarorlarni ishlab chiquvchi va amalga oshiruvchi yagona qo‘mondonlik organi hisoblanadi",
+      "2) milliy harbiy strategiya, Qurolli Kuchlar qurilishi va rivojlantirilishining konseptual asoslarini ishlab chiqish uchun mas’ul bo‘ladi",
+      "3) mudofaa ehtiyojlariga doir moddiy xarajatlarning o‘rnini qoplash tartibini belgilaydi",
+      "4) o‘z vakolatlari doirasida barcha vazirliklar va idoralar ijro etishi majburiy bo‘lgan direktivalar va buyruqlar chiqaradi",
+      "5) Qurolli Kuchlarning tinchlik va urush davriga mo‘ljallangan tuzilishi va joylashuvini tasdiqlaydi"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-modda: Bosh shtab suverenitet va hududiy yaxlitlikni «qurolli himoya qilish sohasidagi qarorlarni ishlab chiquvchi va amalga oshiruvchi yagona qo‘mondonlik organi»; u «milliy harbiy strategiya, Qurolli Kuchlar qurilishi va rivojlantirilishining konseptual asoslarini ishlab chiqish uchun mas’ul», barcha vazirliklar va idoralar ijro etishi majburiy direktivalar va buyruqlar chiqaradi (1, 2, 4 to‘g‘ri). 3-fikr xato: xarajatlarni qoplash tartibini 9-moddaga ko‘ra Vazirlar Mahkamasi belgilaydi. 5-fikr xato: tuzilish va joylashuvni 8-moddaga ko‘ra Prezident tasdiqlaydi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 11-modda: «Qurolli Kuchlarning Bosh shtabi… qarorlarni ishlab chiquvchi va amalga oshiruvchi yagona qoʻmondonlik organi hisoblanadi»"
+  },
+  {
+   "id": 1491,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; kazus elementi qo‘shilib qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Chaqiriluvchi Bekzod “Bog‘ishamol” qishlog‘ida yashaydi. Qonunga ko‘ra qishloqlarda harbiy xizmatga majburlarni va chaqiriluvchilarni birlamchi shaxsiy hisobga olish ishini kim yuritadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Mahalliy ijro etuvchi hokimiyat organlari",
+      "Tuman (shahar) mudofaa ishlari bo‘limlari",
+      "Fuqarolarning o‘zini o‘zi boshqarish organlari",
+      "Harbiy okrug qo‘shinlarining qo‘mondonligi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: fuqarolarning o‘zini o‘zi boshqarish organlari «shaharchalar, qishloqlar va ovullarda harbiy xizmatga majburlarni va chaqiriluvchilarni birlamchi shaxsiy hisobga olish ishini yuritadilar». Mahalliy ijro etuvchi hokimiyat organlari harbiy hisobga olishni tashkil etishda faqat qatnashadi (14-modda). Mudofaa ishlari bo‘limlariga chaqirishda o‘zini o‘zi boshqarish organlari ko‘maklashadi. Harbiy okrug qo‘mondonligiga bu vazifa yuklanmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 15-modda: «…shaharchalar, qishloqlar va ovullarda harbiy xizmatga majburlarni va chaqiriluvchilarni birlamchi shaxsiy hisobga olish ishini yuritadilar»"
+  },
+  {
+   "id": 1510,
+   "action": "rewrite",
+   "reason": "Fakt 168 (9-modda, Vazirlar Mahkamasi) bilan takrorlangan edi; savol partiyada ishlatilmagan 23-moddaga ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Qonunga ko‘ra O‘zbekiston Respublikasi harbiy qurilish, tinchlik va xavfsizlikni saqlab turish sohasida boshqa davlatlar bilan hamkorlikni nimaga asoslanib amalga oshiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat ikki tomonlama harbiy-texnik hamkorlik to‘g‘risidagi hukumatlararo bitimlarga",
+      "Yakka va kollektiv mudofaalanish huquqini mustahkamlovchi xalqaro huquq normalari va prinsiplariga",
+      "BMT Xavfsizlik Kengashining har bir alohida qaroriga va Bosh shtab direktivalariga",
+      "Faqat Mustaqil Davlatlar Hamdo‘stligi doirasida tuzilgan harbiy bitimlarga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: O‘zbekiston Respublikasi «xalqaro huquqning yakka tartibda va kollektiv tarzda mudofaalanishdan iborat bo‘lgan huquqni mustahkamlovchi umum e’tirof etilgan normalari va prinsiplariga asoslanib, harbiy qurilish, tinchlik va xavfsizlikni saqlab turish sohasida boshqa davlatlar bilan hamkorlikni amalga oshiradi». Qonun hamkorlikni faqat MDH bitimlari, faqat ikki tomonlama bitimlar yoki Bosh shtab direktivalari bilan cheklamaydi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 23-modda: «…xalqaro huquqning yakka tartibda va kollektiv tarzda mudofaalanishdan iborat boʻlgan huquqni mustahkamlovchi umum eʼtirof etilgan normalari va prinsiplariga asoslanib»"
+  },
+  {
+   "id": 1511,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi, chalg‘ituvchilar absurd edi; raqamlangan fikrlar turiga o‘tkazildi, xato fikrlar bitta so‘z bilan buzildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Mudofaa sohasidagi davlat siyosatining asosiy prinsiplari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) harbiy-siyosiy bloklarda qatnashmaslik",
+      "2) yadroviy va boshqa turdagi yalpi qirg‘in qurollarini ishlab chiqarish, saqlash va joylashtirishni rad etish",
+      "3) kollektiv xavfsizlik tizimlarida ishtirok etmaslik",
+      "4) mudofaaning maksimal darajada bo‘lishi",
+      "5) harbiy xizmat sharafli ekanligini ta’minlash"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda prinsiplari qatorida «harbiy-siyosiy bloklarda qatnashmaslik», «yadroviy va boshqa turdagi yalpi qirg‘in qurollarini ishlab chiqarishni… saqlashni, tarqatishni va joylashtirishni rad etish», «harbiy xizmat sharafli ekanligini ta’minlash» bor (1, 2, 5 to‘g‘ri). 3-fikr xato: Qonunda «kollektiv xavfsizlik tizimlarida ishtirok etish» prinsipi bor. 4-fikr xato: mudofaa «yetarli darajada» bo‘lishi kerak.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 4-modda: «…harbiy-siyosiy bloklarda qatnashmaslik… mudofaaning yetarli darajada boʻlishi»"
+  },
+  {
+   "id": 1573,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; kazus shaklida qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Respublikaning bir viloyatida favqulodda holat joriy etildi, urush holati esa e’lon qilinmagan. Qonunga ko‘ra bu holatda umumiy yoki qisman safarbarlik e’lon qilinishi mumkinmi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Mumkin, chunki favqulodda holat joriy etilishi bilanoq ham safarbarlikni e’lon qilish mumkin",
+      "Mumkin emas, chunki safarbarlik faqat urush holati e’lon qilinganidan keyin e’lon qilinadi",
+      "Mumkin emas, chunki favqulodda holatda faqat hududiy mudofaa tadbirlari amalga oshiriladi",
+      "Mumkin, lekin faqat Vazirlar Mahkamasining qarori bilan, Prezident qarorisiz"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-modda: «Urush holati e’lon qilinishi yoki favqulodda holat joriy etilishi bilanoq umumiy yoki qisman safarbarlik e’lon qilinishi mumkin». Demak, urush holati shart emas. Hududiy mudofaa safarbarlikni istisno qilmaydi. Safarbarlikni e’lon qilish 8-moddaga ko‘ra Prezident vakolati, Vazirlar Mahkamasiniki emas.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 20-modda: «Urush holati eʼlon qilinishi yoki favqulodda holat joriy etilishi bilanoq umumiy yoki qisman safarbarlik eʼlon qilinishi mumkin»"
+  },
+  {
+   "id": 1683,
+   "action": "rewrite",
+   "reason": "O‘ng ustunda modda raqamlari javobni ochib bergan edi, manba qavsi yo‘q edi; boshqa savollar bilan takrorlanmaydigan vakolatlar tanlandi",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8, 9, 10, 11 va 14-moddalari) Har bir organni uning mudofaa sohasidagi vakolati bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "Vazirlar Mahkamasi",
+      "Mudofaa vazirligi",
+      "Qurolli Kuchlarning Bosh shtabi",
+      "Mahalliy ijro etuvchi hokimiyat organlari"
+     ],
+     "right": [
+      "Qurolli Kuchlarning qurol-yarog‘, harbiy texnika va oziq-ovqat bilan ta’minlanishini tashkil etadi",
+      "Qo‘shinlarning tezkor va jangovar tayyorgarligiga doir tadbir-choralar ishlab chiqadi",
+      "Harbiy xizmatchilar va ularning oila a’zolari uchun ijtimoiy kafolatlar amalga oshirilishini ta’minlaydi",
+      "O‘z tasarrufidagi qo‘shinlarga boshqaruvni amalga oshiradi",
+      "Qurolli Kuchlarni qurish, qo‘llash va rivojlantirish rejalarini tasdiqlaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      4,
+      0,
+      3,
+      1,
+      2
+     ]
+    },
+    "explanation": "8-modda — Prezident «Qurolli Kuchlarni qurish, qo‘llash va rivojlantirish rejalarini… tasdiqlaydi». 9-modda — Vazirlar Mahkamasi Qurolli Kuchlarning qurol-yarog‘, harbiy texnika, oziq-ovqat bilan «jihozlanishi va ta’minlanishini tashkil etadi». 10-modda — Mudofaa vazirligi «o‘z tasarrufidagi qo‘shinlarga boshqaruvni amalga oshiradi». 11-modda — Bosh shtab qo‘shinlarning tezkor va jangovar tayyorgarligiga doir tadbir-choralar ishlab chiqadi. 14-modda — mahalliy ijro etuvchi hokimiyat organlari harbiy xizmatchilar va ularning oila a’zolari uchun belgilangan ijtimoiy kafolatlar amalga oshirilishini ta’minlaydilar.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 8, 9, 10, 11 va 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 8, 9, 10, 11, 14-modda: «10-modda: …Mudofaa vazirligi oʻz tasarrufidagi qoʻshinlarga boshqaruvni amalga oshiradi»"
+  },
+  {
+   "id": 1729,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; «faqat Davlat budjeti» kabi ishonarli chalg‘ituvchi qo‘shildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Qonunga ko‘ra mudofaa ehtiyojlarining moliyalashtirilishi va moddiy-texnika ta’minoti nima hisobidan amalga oshiriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat Davlat budjeti mablag‘lari hisobidan",
+      "Faqat mahalliy budjetlar mablag‘lari hisobidan",
+      "Faqat Mudofaa vazirligining maxsus jamg‘armasi hisobidan",
+      "Davlat budjeti mablag‘lari hamda boshqa manbalar hisobidan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: «Mudofaa ehtiyojlarining moliyalashtirilishi va moddiy-texnika ta’minoti qonunchilikka muvofiq davlat budjeti mablag‘lari hamda boshqa manbalar hisobidan amalga oshiriladi». «Faqat Davlat budjeti» varianti boshqa manbalarni istisno qilgani uchun xato. Mahalliy budjetlar yoki vazirlikning maxsus jamg‘armasi yagona manba sifatida ko‘rsatilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 24-modda: «…qonunchilikka muvofiq davlat budjeti mablagʻlari hamda boshqa manbalar hisobidan amalga oshiriladi»"
+  },
+  {
+   "id": 1764,
+   "action": "rewrite",
+   "reason": "Kontekst normani to‘liq keltirib javobni ochib bergan edi, manba qavsi yo‘q edi; aniq summali kazus bilan qayta yozildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Qonunga ko‘ra “Baraka” MChJ qilgan xarajatlarning o‘rni qanday tartibda qoplanadi?",
+    "context": "“Baraka” MChJ o‘z mulkidagi ikkita yuk avtomobilini qonunchilikka muvofiq mudofaa ehtiyojlari uchun bir oyga berib turdi va shu davrda yoqilg‘i hamda ta’mirlash uchun 18 mln so‘m sarfladi.",
+    "payload": {
+     "options": [
+      "Mudofaa vazirligi tomonidan belgilangan tartibda qoplanadi",
+      "Qoplanmaydi, chunki mol-mulk berish tashkilotning burchidir",
+      "Vazirlar Mahkamasi tomonidan belgilangan tartibda qoplanadi",
+      "Mahalliy ijro etuvchi hokimiyat organi belgilagan tartibda qoplanadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: korxonalar, muassasalar, tashkilotlar o‘z mulkidagi «transport va aloqa vositalari hamda boshqa mol-mulklarni mudofaa ehtiyojlari uchun qonunchilikka muvofiq berib turgan taqdirda ular qilgan xarajatlarning o‘rni O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilangan tartibda qoplanadi». Mudofaa vazirligi va mahalliy hokimiyat organlariga bu tartibni belgilash vakolati berilmagan. Xarajatlar qoplanmaydi degan fikr Qonunga zid.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 16-modda: «…ular qilgan xarajatlarning oʻrni Oʻzbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilangan tartibda qoplanadi»"
+  },
+  {
+   "id": 1798,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; chalg‘ituvchilar shu Qonundagi boshqa organlar vakolatlaridan olindi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Qonunga ko‘ra quyidagilardan qaysi birining tashkil etilishini ta’minlash O‘zbekiston Respublikasi Mudofaa vazirligi zimmasiga yuklatilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Harbiy oliy ta’lim muassasalari va o‘quv markazlarining",
+      "Harbiy xizmatga majburlarni birlamchi shaxsiy hisobga olishning",
+      "Safarbarlik va strategik davlat zaxiralari rejalarining",
+      "Chaqiruvning va Qurolli Kuchlar kadrlari tayyorlashning"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-modda: Mudofaa vazirligi «…harbiy hamkorlik kengaytirilishini, chaqiruvning va Qurolli Kuchlar kadrlari tayyorlashning tashkil etilishini ta’minlaydi». Safarbarlik va strategik zaxiralar rejalarini Vazirlar Mahkamasi ishlab chiqadi, Prezident tasdiqlaydi (8, 9-moddalar). Birlamchi shaxsiy hisobni o‘zini o‘zi boshqarish organlari yuritadi (15-modda). Harbiy ta’lim muassasalarini Prezident tashkil etadi (8-modda).",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 10-modda: «…chaqiruvning va Qurolli Kuchlar kadrlari tayyorlashning tashkil etilishini taʼminlaydi»"
+  },
+  {
+   "id": 1827,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; 5 ta fikr bilan qayta tuzildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qurolli Kuchlar o‘z faoliyatini qanday asoslarda quradi va amalga oshiradi? Qaysi fikrlar TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) kollegial rahbarlik va saylab qo‘yiladigan qo‘mondonlik",
+      "2) qonun ustunligi",
+      "3) markazlashgan rahbarlik va yakkaboshchilik",
+      "4) jangovar va safarbarlik borasida doimiy shaylik hamda harbiy intizomga rioya etish",
+      "5) mahalliy ijro etuvchi hokimiyat organlariga hisobdorlik"
+     ],
+     "options": [
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 2, 3",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Qurolli Kuchlar o‘z faoliyatini qonun ustunligi, markazlashgan rahbarlik va yakkaboshchilik, jangovar va safarbarlik borasida doimiy shaylik hamda harbiy intizomga rioya etish asosida quradi va amalga oshiradi» (2, 3, 4 to‘g‘ri). 1-fikr xato: kollegiallik emas, yakkaboshchilik prinsipi belgilangan. 5-fikr xato: Qurolli Kuchlar mahalliy hokimiyatlarga hisobdor emas, markazlashgan rahbarlik asosida faoliyat yuritadi.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 6-modda: «Qurolli Kuchlar oʻz faoliyatini qonun ustunligi, markazlashgan rahbarlik va yakkaboshchilik… asosida quradi va amalga oshiradi»"
+  },
+  {
+   "id": 1852,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; to‘liq manba bilan qayta yozildi",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Cheklangan doiradagi harbiy nizolar (harakatlar va qurolli to‘qnashuvlar) qurolli mojarolar deb hisoblanadi, bunda ___.",
+    "context": null,
+    "payload": {
+     "options": [
+      "umumiy safarbarlik e’lon qilinadi",
+      "hududiy mudofaa to‘xtatiladi",
+      "favqulodda holat joriy etiladi",
+      "urush holati e’lon qilinmaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "22-modda: «Cheklangan doiradagi harbiy nizolar (harakatlar va qurolli to‘qnashuvlar) qurolli mojarolar deb hisoblanadi, bunda urush holati e’lon qilinmaydi». Qurolli mojaroda Qurolli Kuchlar uni bartaraf etish choralarini darhol ko‘radi. Umumiy safarbarlik, favqulodda holat joriy etish yoki hududiy mudofaani to‘xtatish bu moddada nazarda tutilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 22-modda: «…qurolli mojarolar deb hisoblanadi, bunda urush holati eʼlon qilinmaydi»"
+  },
+  {
+   "id": 1855,
+   "action": "rewrite",
+   "reason": "Kontekst 19-modda emas, 18–19-moddalar ro‘yxati bo‘lib, manba qavsi yo‘q edi; kazus qayta yozildi, variant uzunliklari tenglashtirildi",
+   "new": {
+    "type": "case",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Qonunga ko‘ra bunday vakolatli organ kim tomonidan tuzilishi mumkin?",
+    "context": "Mamlakatga hujum qilindi va urush holati e’lon qilindi. Urush davri sharoitida Qurolli Kuchlarga va mamlakat iqtisodiyotiga rahbarlikni amalga oshiradigan maxsus vakolatli organ tuzish zarurati paydo bo‘ldi.",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan",
+      "Qurolli Kuchlar Bosh shtabining boshlig‘i tomonidan",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senati tomonidan",
+      "Qurolli Kuchlar Oliy bosh qo‘mondoni tomonidan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "19-modda: «Urush davri sharoitida Qurolli Kuchlar Oliy bosh qo‘mondoni tomonidan Qurolli Kuchlarga va mamlakat iqtisodiyotiga rahbarlikni amalga oshiradigan vakolatli organ tuzilishi mumkin». Vazirlar Mahkamasi, Bosh shtab boshlig‘i va Senatga bunday organni tuzish vakolati berilmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 19-modda: «Urush davri sharoitida Qurolli Kuchlar Oliy bosh qoʻmondoni tomonidan Qurolli Kuchlarga va mamlakat iqtisodiyotiga rahbarlikni amalga oshiradigan vakolatli organ tuzilishi mumkin»"
+  },
+  {
+   "id": 1891,
+   "action": "rewrite",
+   "reason": "Fakt 1256 (17-modda, konstitutsiyaviy burch) bilan takrorlangan edi; savol partiyada ishlatilmagan 18-modda ikkinchi qismiga (2025-yilgi tahrir) ko‘chirildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Respublika hududiga xorijiy davlatning harbiy qismlari to‘satdan bostirib kirdi, urush holati hali e’lon qilinmagan. Qonunga ko‘ra kimlar urush holati e’lon qilinishini kutmay bosqinni daf etishning barcha chora-tadbirlarini ko‘rishi shart?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat Mudofaa vazirligi, Vazirlar Mahkamasi qarori qabul qilinganidan keyin",
+      "Chegara harbiy bo‘linmalari va fuqarolarning o‘zini o‘zi boshqarish organlari",
+      "Faqat Qurolli Kuchlar Bosh shtabi, Oliy bosh qo‘mondon buyrug‘ini olgandan so‘ng",
+      "Harbiy okruglar qo‘shinlarining qo‘mondonligi va mahalliy ijro etuvchi hokimiyat organlari"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "18-modda (2025-yil 30-dekabrdagi O‘RQ-1109-son Qonun tahririda): hududga qo‘shinlar to‘satdan hujum qilgan yoki bostirib kirgan taqdirda «harbiy okruglar qo‘shinlarining qo‘mondonligi va mahalliy ijro etuvchi hokimiyat organlari urush holati e’lon qilinishini kutmay hujumni yoki bosqinni daf etishning barcha chora-tadbirlarini ko‘rishlari shart». Qonun bu majburiyatni Bosh shtab yoki Mudofaa vazirligining buyruq yoki qarorni kutishiga bog‘lamaydi. O‘zini o‘zi boshqarish organlariga bu majburiyat yuklanmagan.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 18-modda: «…harbiy okruglar qoʻshinlarining qoʻmondonligi va mahalliy ijro etuvchi hokimiyat organlari urush holati eʼlon qilinishini kutmay… barcha chora-tadbirlarini koʻrishlari shart»"
+  },
+  {
+   "id": 1998,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q edi; to‘liq manba bilan qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mudofaa to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Qonunga ko‘ra harbiy okrug qanday tuzilma hisoblanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Mudofaa vazirligining hududiy boshqarmasi bo‘lib, faqat chaqiruv va zaxiradagilarni hisobga olishni amalga oshiruvchi ma’muriy tuzilma",
+      "Operatsion yo‘nalishlarda xavfsizlik va hududiy yaxlitlikni ta’minlovchi asosiy harbiy-ma’muriy birlik, umum qo‘shin tezkor-strategik hududiy birlashmasi",
+      "Tuman (shahar) hokimligi huzurida chaqiruvni tashkil etuvchi mahalliy mudofaa ishlari bo‘limi va uning hududiy bo‘linmalari",
+      "Faqat urush davrida Oliy bosh qo‘mondon qarori bilan tuziladigan va urush tugagach tarqatib yuboriladigan vaqtinchalik harbiy tuzilma"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-modda: «Harbiy okrug operatsion yo‘nalishlarda O‘zbekiston Respublikasining xavfsizligi va hududiy yaxlitligini ta’minlovchi asosiy harbiy-ma’muriy birlik hamda umum qo‘shin tezkor-strategik hududiy birlashmasidir». Harbiy okrug faqat hisob yurituvchi boshqarma yoki faqat urush davrida tuziladigan vaqtinchalik tuzilma emas. U mahalliy mudofaa ishlari bo‘limi ham emas.",
+    "source_note": "“Mudofaa to‘g‘risida”gi Qonun (211-II tahririda), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-108083 (“Mudofaa to‘g‘risida”gi Qonun, 11.05.2001 yildagi 211-II yangi tahriri, joriy tahrir 30.12.2025) 12-modda: «Harbiy okrug operatsion yoʻnalishlarda… asosiy harbiy-maʼmuriy birlik hamda umum qoʻshin tezkor-strategik hududiy birlashmasidir»"
+  }
+ ]
+}

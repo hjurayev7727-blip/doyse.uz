@@ -1,0 +1,1336 @@
+{
+ "batch": 11,
+ "questions": [
+  {
+   "id": 3296,
+   "type": "open",
+   "stem": "O‘lim jazosi bekor qilinib, uning o‘rniga uzoq muddatga ozodlikdan mahrum etish bilan birga joriy etilgan, muddat bilan cheklanmagan jazo turi qanday ataladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Umrbod ozodlikdan mahrum qilish",
+    "accepted": [
+     "umrbod ozodlikdan mahrum qilish",
+     "umrbod ozodlikdan mahrum etish",
+     "umrbod ozodlikdan mahrum qilish jazosi",
+     "umrbod qamoq"
+    ]
+   },
+   "explanation": "O‘lim jazosi o‘rniga umrbod yoki uzoq muddatga ozodlikdan mahrum etish joriy etilgan. Umrbod ozodlikdan mahrum qilish darslikdagi jinoiy jazolar tizimida alohida jazo turi sifatida ko‘rsatilgan.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 21–24-darslar",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3297,
+   "type": "open",
+   "stem": "8-sinf darsligida fashistik tartibotga misol qilingan fashistlar Germaniyasi davri qaysi yildan boshlangan (1945-yilgacha davom etgan)?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1933-yil",
+    "accepted": [
+     "1933"
+    ]
+   },
+   "explanation": "Darslikda 1933–1945-yillardagi fashistlar Germaniyasi va o‘sha davrdagi fashistlar Italiyasi fashistik tartibotga misol qilingan.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari: siyosiy tartibot)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3298,
+   "type": "open",
+   "stem": "Har qanday muxolifat yakson etiladigan, biron-bir irqning hukmronligi e’lon qilinadigan va boshqa hududlarni bosib olishga harakat kuchayadigan nodemokratik tartibot qanday ataladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Fashistik tartibot",
+    "accepted": [
+     "fashistik tartibot",
+     "fashistik",
+     "fashizm",
+     "fashistik rejim"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra fashistik tartibotda muxolifat yakson etiladi, biron-bir irqning hukmronligi e’lon qilinadi va boshqa hududlarni bosib olishga intilish kuchayadi. Totalitar tartibotning asosiy belgisi esa yagona partiya hukmronligi va huquq-erkinliklarning poymol etilishi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari: siyosiy tartibot)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3302,
+   "type": "single",
+   "stem": "Vaziyat: fuqaro Aziz o‘ziga tegishli uyni sotish, ijaraga berish yoki unda yashash huquqiga ega. 8-sinf darsligiga ko‘ra Azizning ushbu uyga bo‘lgan huquqi «huquq» atamasining qaysi ma’nosiga mos keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "obyektiv huquq",
+     "subyektiv huquq",
+     "huquqiy odat",
+     "huquq instituti"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Darslikka ko‘ra obyektiv huquq — huquq normalarining yig‘indisi, subyektiv huquq esa ma’lum bir shaxs yoki guruhga tegishli huquq; misol sifatida kimningdir uy-joyga yoki mulkka bo‘lgan huquqi keltirilgan. Subyektiv huquq obyektiv huquqsiz mavjud bo‘lmaydi. Huquqiy odat — huquq manbai, huquq instituti esa bir turdagi munosabatlarni tartibga soluvchi normalar guruhi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 10-dars (Axloq va huquq)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3306,
+   "type": "single",
+   "stem": "Vaziyat: talabalar shahar hokimligining xiyobonni qisqartirish haqidagi qarorini bekor qilishni talab qilib, shiorlar ko‘targan holda shahar ko‘chalari bo‘ylab ommaviy yurish uyushtirishdi. 9-sinf darsligidagi ta’riflarga ko‘ra bu qanday nomlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "namoyish",
+     "yig‘ilish",
+     "miting",
+     "piket"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra namoyish — ma’lum siyosiy talablarni bildirish maqsadidagi ommaviy yurish; vaziyatda hokimiyat qaroriga qarshi talab bildirilgan va ko‘chalar bo‘ylab yurish bo‘lgan. Yig‘ilish — jamoatchilik masalasini birgalikda muhokama qilish, miting — voqealarga munosabatni oshkora ifodalash uchun tinch yig‘in. «Piket» darslikdagi tasnifda berilmagan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 19-dars (Siyosiy huquqlar)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3313,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra qonun hujjatlari (I) va qonunosti hujjatlari (II)ni ajrating.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 1, 2, 6; II – 3, 4, 5",
+     "I – 1, 6; II – 2, 3, 4, 5",
+     "I – 1, 2, 3; II – 4, 5, 6",
+     "I – 1, 3, 6; II – 2, 4, 5"
+    ],
+    "statements": [
+     "1) O‘zbekiston Respublikasi Konstitutsiyasi",
+     "2) O‘zbekiston Respublikasi Prezidentining farmoni",
+     "3) Oliy Majlis palatalarining qarorlari",
+     "4) Vazirlar Mahkamasining qarori",
+     "5) vazirlik buyrug‘i",
+     "6) konstitutsiyaviy qonun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Darslikka ko‘ra Konstitutsiya va qonunlar (jumladan, konstitutsiyaviy qonunlar) hamda Oliy Majlis palatalarining qarorlari qonun hujjatlaridir. Prezident farmonlari va qarorlari, Vazirlar Mahkamasi qarorlari, vazirliklar, qo‘mitalar va idoralarning buyruqlari, mahalliy davlat hokimiyati organlarining qarorlari qonunosti hujjatlari hisoblanadi. Prezident farmonini qonun hujjatiga yoki palatalar qarorini qonunosti hujjatiga kiritgan variantlar xato.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 11–12-dars (Huquq manbalari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3317,
+   "type": "single",
+   "stem": "Vaziyat: Sevara qonunda belgilangan tartibda 18 yoshga to‘lmasdan nikohdan o‘tdi. Bir necha oydan so‘ng, u hali 18 yoshga to‘lmagan paytda, nikoh bekor qilindi (er-xotin ajrashdi). 8-sinf darsligida keltirilgan Fuqarolik kodeksi qoidasiga ko‘ra Sevaraning muomala layoqati haqidagi to‘g‘ri xulosani aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nikoh bekor qilingach, muomala layoqati 18 yoshgacha to‘xtatiladi",
+     "Muomala layoqati nikoh bekor qilingan kundan qisman tiklanadi",
+     "Nikoh tufayli olingan to‘la muomala layoqati saqlanib qoladi",
+     "To‘la muomala layoqati faqat sud qarori bilan tiklanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Voyaga yetgunga qadar qonuniy nikohdan o‘tgan fuqaro nikoh vaqtidan boshlab to‘la muomala layoqatiga ega bo‘ladi va bu layoqat 18 yoshga to‘lmasdan nikoh bekor qilinganda ham to‘la saqlanib qoladi. Faqat nikoh haqiqiy emas deb topilgan holda sud voyaga yetmagan er (xotin) to‘la muomala layoqatini yo‘qotgani haqida qaror qabul qilishi mumkin; ajralish bunday holat emas.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 15-dars (Huquqiy munosabatlar), darslikda keltirilgan Fuqarolik kodeksi 22-moddasi",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3322,
+   "type": "single",
+   "stem": "«Xalqning o‘zi to‘g‘ridan to‘g‘ri tasdiqlamagan qonun — haqiqiy emas». 8-sinf darsligida «Huquqiy munosabatlar» mavzusiga epigraf qilib olingan bu fikr qaysi mutafakkirga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sharl Lui Monteskyo",
+     "Jon Lokk",
+     "Aflotun",
+     "Jan-Jak Russo"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Bu fikr fransuz mutafakkiri Jan-Jak Russoning «Ijtimoiy shartnoma» asaridagi xalq suvereniteti g‘oyasini ifodalaydi: qonun xalqning umumiy irodasi bo‘lishi kerak. Monteskyo va Lokk hokimiyatlar bo‘linishi nazariyasi bilan, Aflotun esa antik davr falsafasi bilan bog‘liq; ularning iqtiboslari darslikning boshqa mavzularida berilgan.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 15-dars (Huquqiy munosabatlar), epigraf",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3328,
+   "type": "single",
+   "stem": "BMTning asosiy organlari haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – to‘g‘ri, II – noto‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – to‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri",
+     "I – to‘g‘ri, II – to‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri"
+    ],
+    "statements": [
+     "I. Iqtisodiy va ijtimoiy kengash 54 a’zodan iborat bo‘lib, ular Bosh assambleya tomonidan uch yilga saylanadi.",
+     "II. Xavfsizlik kengashining o‘nta nodoimiy a’zosi Bosh assambleya tomonidan adolatli geografik taqsimot tamoyili asosida ikki yilga saylanadi.",
+     "III. Xalqaro adolat sudiga davlatlar bilan bir qatorda jismoniy va yuridik shaxslar ham bevosita murojaat qila oladi.",
+     "IV. Vasiylik kengashining faoliyati hozirda to‘xtatilgan."
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "I, II va IV 10-sinf darsligiga mos. III noto‘g‘ri: Xalqaro adolat sudiga jismoniy va yuridik shaxslar murojaat qila olmaydi — darslikka ko‘ra sudga faqat xalqaro huquq subyektlari murojaat qiladi, davlatlararo nizoni ko‘rish uchun esa ikkinchi davlatning roziligi ham zarur.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 30-dars (BMTning organlari)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3330,
+   "type": "single",
+   "stem": "9-sinf darsligiga ko‘ra demokratiya shakllarini ularga oid misollar bilan moslashtiring: I — bevosita (to‘g‘ridan to‘g‘ri) demokratiya; II — bilvosita (vakillik) demokratiyasi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 1, 3, 5, 6; II – 2, 4",
+     "I – 1, 5, 6; II – 2, 3, 4",
+     "I – 1, 3, 6; II – 2, 4, 5",
+     "I – 1, 6; II – 2, 3, 4, 5"
+    ],
+    "statements": [
+     "1) referendumda ovoz berish",
+     "2) Oliy Majlis tomonidan qonun qabul qilinishi",
+     "3) saylovda ishtirok etish",
+     "4) xalq saylagan deputatlar va senatorlar orqali davlat ishlarini hal etish",
+     "5) fuqarolarning murojaatlari",
+     "6) qonun loyihalarining umumxalq muhokamasi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra bevosita demokratiyada xalq davlat ishlarini vakillarsiz o‘zi hal qiladi; bunga saylov, referendum, fuqarolar murojaati, qonun loyihalari muhokamasi kiradi. Vakillik demokratiyasida xalq o‘zi saylagan deputat va senatorlar orqali ish yuritadi, qonun qabul qilish ham shu vakillar orqali amalga oshadi. Saylovni vakillik shakliga kiritish — ko‘p uchraydigan xato: saylovchi ovoz berishda o‘z irodasini bevosita ifodalaydi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 5-dars (Xalq hokimiyatchiligining konstitutsiyaviy asoslari)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3350,
+   "type": "open",
+   "stem": "9-sinf darsligiga ko‘ra fuqarolik jamiyatining amalda yuzaga kelishida muhim ahamiyatga ega bo‘lgan Angliyadagi «Huquqlar haqidagi bill» qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1689-yil",
+    "accepted": [
+     "1689"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra fuqarolik jamiyatining amalda yuzaga kelishida Huquqlar haqidagi bill (Angliya, 1689-y.; AQSH, 1791-y.) va Inson va fuqaro huquqlari deklaratsiyasi (1789-y.) muhim ahamiyat kasb etgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 27-dars (Fuqarolik jamiyati)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3351,
+   "type": "open",
+   "stem": "Fuqarolik jamiyatining shakllanishida muhim o‘rin tutgan «Inson va fuqaro huquqlari deklaratsiyasi» 1789-yilda qaysi davlatda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Fransiya",
+    "accepted": [
+     "fransiya",
+     "fransiyada"
+    ]
+   },
+   "explanation": "Inson va fuqaro huquqlari deklaratsiyasi 1789-yilda Fransiyada qabul qilingan; 9-sinf darsligida u Angliya va AQSHdagi huquqlar haqidagi billlar bilan birga fuqarolik jamiyati shakllanishining muhim bosqichi sifatida ko‘rsatilgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 27-dars (Fuqarolik jamiyati)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3352,
+   "type": "open",
+   "stem": "10-sinf darsligidagi chizmaga ko‘ra suveren davlatning nechta belgisi ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "4 ta belgi",
+    "accepted": [
+     "4",
+     "to‘rt",
+     "to‘rtta"
+    ]
+   },
+   "explanation": "Darslikdagi chizmada suveren davlatning to‘rt belgisi berilgan: hudud, aholi, mustaqil hukumat hamda boshqa suveren davlatlar bilan xalqaro munosabatlarga kirisha olish.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 27-dars (Xalqaro hamjamiyatning vujudga kelishi)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3353,
+   "type": "open",
+   "stem": "Xalqaro va ijtimoiy guruhlarning xalqlar, millatlar ozodligi, mustaqilligi va huquqiy tengligiga asoslangan birdamlik va o‘zaro hamkorlik prinsipi qanday ataladi? (bir so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Internatsionalizm",
+    "accepted": [
+     "internatsionalizm",
+     "internatsionalizm tamoyili",
+     "internatsionalizm prinsipi"
+    ]
+   },
+   "explanation": "10-sinf darsligida internatsionalizm xalqlar, millatlar ozodligi, mustaqilligi, huquqiy tengligiga asoslangan birdamlik va hamkorlik prinsipi sifatida ta’riflangan; davlatlar tinchlikni saqlagan holda o‘zaro hamkorlik qilishda shu tamoyilga asoslanadi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 27-dars (Xalqaro hamjamiyatning vujudga kelishi)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3355,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra quyidagilardan qaysi biri huquq normalariga emas, balki axloq normalariga xos xususiyat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat majburlov kuchi bilan ta’minlanadi",
+     "normativ hujjatlarda aniq ifodalanadi",
+     "buzilganda aniq jazo belgilangan bo‘ladi",
+     "«yaxshi–yomon» mezoni bilan baholanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Darslikka ko‘ra huquqda xatti-harakat «qonuniy–noqonuniy», axloqda esa «yaxshi–yomon» mezoni bilan baholanadi. Davlat majburlov kuchi, normativ-huquqiy hujjatlarda aniq ifodalanish va jazo tartibining qat’iy belgilanishi huquq normalariga xos; axloq jamoatchilik fikriga tayanadi va unga zid harakat uchun aniq jazo chorasi ko‘zda tutilmaydi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 10-dars (Axloq va huquq)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3358,
+   "type": "single",
+   "stem": "8-sinf darsligidagi huquq tizimi chizmasiga ko‘ra quyidagilardan qaysi biri xalqaro huquq tizimi tarmoqlariga KIRMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "diplomatik va konsullik huquqi",
+     "xalqaro dengiz huquqi",
+     "ma’muriy protsessual huquq",
+     "xalqaro xavfsizlik huquqi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Darslikka ko‘ra xalqaro huquq tizimi xalqaro tashkilotlar huquqi, xalqaro xavfsizlik huquqi, diplomatik va konsullik huquqi, xalqaro dengiz huquqi va boshqa tarmoqlarni o‘z ichiga oladi. Ma’muriy protsessual huquq esa mamlakat ichki huquq tizimining protsessual tarmoqlaridan biri.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3371,
+   "type": "single",
+   "stem": "Iqtiboslarni ularning mualliflari bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1–c, 2–d, 3–b",
+     "1–c, 2–a, 3–b",
+     "1–a, 2–c, 3–b",
+     "1–c, 2–a, 3–d"
+    ],
+    "statements": [
+     "1) «Haq olinur, berilmas»",
+     "2) «Odamiy ersang, demagil odami, / Onikim, yo‘q xalq g‘amidin g‘ami»",
+     "3) «Suverenitet — davlatning mutlaq va doimiy hokimiyatidir»",
+     "a) Alisher Navoiy",
+     "b) Jan Boden",
+     "c) Mahmudxo‘ja Behbudiy",
+     "d) Abu Nasr Forobiy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "«Haq olinur, berilmas» — jadid ma’rifatparvari Mahmudxo‘ja Behbudiyning mashhur hikmati (8-sinf, «Huquq normasi» mavzusi epigrafi). Xalq g‘amini yemaydigan kishini odam demaslik haqidagi bayt Alisher Navoiyga tegishli (8-sinf, «Shaxs» mavzusi epigrafi). Suverenitetni davlatning mutlaq va doimiy hokimiyati deb ta’riflagan — fransuz mutafakkiri Jan Boden (9-sinf, 4-dars epigrafi).",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 1–2- va 13-darslar; 9-sinf darsligi, 4-dars (Davlat suvereniteti)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3374,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra yuridik shaxslarni tijorat (I) va notijorat (II) tashkilotlariga ajrating.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 2, 4, 6; II – 1, 3, 5",
+     "I – 1, 2, 4; II – 3, 5, 6",
+     "I – 2, 4; II – 1, 3, 5, 6",
+     "I – 2, 3, 6; II – 1, 4, 5"
+    ],
+    "statements": [
+     "1) xayriya jamg‘armasi",
+     "2) quruvchi tashkilot",
+     "3) shifoxona",
+     "4) ulgurji savdo do‘koni",
+     "5) maktab",
+     "6) sotuv bo‘limi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra tijorat tashkilotlari foyda olishni o‘z faoliyatining asosiy maqsadi qilib olgan korxona va tashkilotlar: sotuv bo‘limlari, quruvchi tashkilotlar, ulgurji savdo do‘konlari. Notijorat tashkilotlar foyda olishni maqsad qilmaydi: maktablar, shifoxonalar, xayriya jamg‘armalari.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 1–2-dars (Shaxs: jismoniy va yuridik shaxs)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3378,
+   "type": "single",
+   "stem": "Huquq institutlarini ular mansub bo‘lgan huquq sohalari bilan moslashtiring (8-sinf darsligi misollari asosida).",
+   "context": null,
+   "payload": {
+    "options": [
+     "1–c, 2–a, 3–d, 4–b",
+     "1–a, 2–d, 3–c, 4–b",
+     "1–c, 2–d, 3–a, 4–b",
+     "1–b, 2–d, 3–a, 4–c"
+    ],
+    "statements": [
+     "1) mulk huquqi instituti",
+     "2) nikoh instituti",
+     "3) prezidentlik instituti",
+     "4) davlatga qarshi jinoyatlar instituti",
+     "a) konstitutsiyaviy huquq",
+     "b) jinoyat huquqi",
+     "c) fuqarolik huquqi",
+     "d) oila huquqi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Huquq instituti — bir turdagi ijtimoiy munosabatlarni tartibga soluvchi huquq normalari guruhi; institutlar huquq sohalariga birlashadi. Darslikda mulk huquqi instituti fuqarolik huquqiga, nikoh instituti oila huquqiga, prezidentlik instituti konstitutsiyaviy huquqqa, davlatga qarshi jinoyatlar instituti jinoyat huquqiga misol qilingan.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3384,
+   "type": "single",
+   "stem": "Quyidagi davlatlardan boshqaruv shakli monarxiya, davlat tuzilishi shakli esa federativ bo‘lganlarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4, 7",
+     "2, 4, 5, 6",
+     "1, 2, 5, 7",
+     "1, 2, 4, 7"
+    ],
+    "statements": [
+     "1) Belgiya",
+     "2) Kanada",
+     "3) Avstriya",
+     "4) Malayziya",
+     "5) Daniya",
+     "6) Hindiston",
+     "7) Avstraliya"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Belgiya (1993-yildan federatsiya) va Malayziya — federativ monarxiyalar; Kanada va Avstraliya ham federatsiya bo‘lib, ularda davlat boshlig‘i — Britaniya monarxi, ya’ni boshqaruv shakli monarxiya. Avstriya va Hindiston federativ, lekin respublika; Daniya esa monarxiya, lekin unitar davlat.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3385,
+   "type": "single",
+   "stem": "10-sinf darsligiga ko‘ra xalqaro huquq haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – to‘g‘ri, II – to‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri",
+     "I – to‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – to‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri"
+    ],
+    "statements": [
+     "I. Xalqaro huquq XVII asrda Yevropada vujudga kelgan.",
+     "II. «Xalqaro huquq otasi» nomi bilan mashhur Hyugo Grotsiy «Urush va tinchlik huquqi» asarining muallifi.",
+     "III. Xalqaro huquq asosan yuridik kuchi teng bo‘lgan ikki manba — xalqaro shartnomalar va xalqaro odat huquqi qoidalaridan tashkil topadi.",
+     "IV. Xalqaro huquqda ham milliy huquqdagi kabi qoidalarni majburan ijro ettiruvchi markazlashgan ijro organlari mavjud."
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "I–III darslikka mos: xalqaro huquq XVII asrda Yevropada shakllangan, niderlandiyalik huquqshunos Hyugo Grotsiy (1583–1645) «Urush va tinchlik huquqi» asarida uning asoslarini ishlab chiqqan, manbalari — yuridik kuchi teng xalqaro shartnomalar va xalqaro odat huquqi. IV noto‘g‘ri: xalqaro huquqda milliy huquqdagidek ijro organlari yo‘q, shu sababli davlatlar qoidani buzgan davlatga birgalikda sanksiyalar qo‘llaydi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 28-dars (Xalqaro huquq)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3407,
+   "type": "open",
+   "stem": "9-sinf darsligiga ko‘ra hokimiyatlar bo‘linishi nazariyasining amaliy ifodasi aks etgan Amerika Qo‘shma Shtatlari konstitutsiyasi qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1787-yil",
+    "accepted": [
+     "1787"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra hokimiyatlar bo‘linishi nazariyasining amaliy ifodasi 1787-yilda qabul qilingan AQSH konstitutsiyasida aks etgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 5-dars (Xalq hokimiyatchiligining konstitutsiyaviy asoslari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3408,
+   "type": "open",
+   "stem": "Davlat hokimiyati vakolatlarini bir-biridan mustaqil qonun chiqaruvchi, ijro etuvchi va sud tarmoqlari o‘rtasida taqsimlab, ularning muvozanati orqali hokimiyatni suiiste’mol qilishning oldini oluvchi prinsip qanday ataladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Hokimiyatlar bo‘linishi prinsipi",
+    "accepted": [
+     "hokimiyatlar bo‘linishi",
+     "hokimiyatlar bo‘linishi prinsipi",
+     "hokimiyatning bo‘linishi",
+     "hokimiyatlar taqsimlanishi",
+     "hokimiyat bo‘linishi"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra hokimiyatlar bo‘linishi davlat hokimiyati tizimi faoliyatining asosiy prinsipi bo‘lib, vakolatlar mustaqil tarmoqlar orasida taqsimlanadi va ularning o‘zaro hamkorlik va muvozanati hokimiyat suiiste’molining oldini oladi. Konstitutsiyaga ko‘ra davlat hokimiyati qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linadi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 5-dars; Konstitutsiya, 11-modda",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3410,
+   "type": "single",
+   "stem": "9-sinf darsligiga ko‘ra quyidagi siyosiy huquqlardan qaysi biridan O‘zbekiston fuqarolari bilan bir qatorda chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar ham foydalanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "vakolatli organlarga murojaat qilish huquqi",
+     "davlat hokimiyati vakillik organlariga saylash huquqi",
+     "referendumda ovoz berish huquqi",
+     "davlat xizmatiga kirish huquqi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra murojaat qilish huquqining boshqa siyosiy huquqlardan farqi shundaki, undan nafaqat fuqarolar, balki chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar ham foydalana oladi. Saylash, referendumda ovoz berish va davlat xizmatiga kirish huquqlari fuqarolik bilan bog‘liq bo‘lib, faqat O‘zbekiston fuqarolariga tegishli.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 19-dars (Siyosiy huquqlar)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3412,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi Birlashgan Millatlar Tashkilotiga qachon a’zo bo‘lgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1991-yil 31-avgustda",
+     "1992-yil 2-martda",
+     "1992-yil 8-dekabrda",
+     "1993-yil 24-oktyabrda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O‘zbekiston mustaqillikka erishgach, 1992-yil 2-martda BMTga qo‘shildi; 1993-yilda BMT Toshkentda o‘z vakolatxonasini ochdi. 1991-yil 31-avgust — mustaqillik e’lon qilingan sana, 1992-yil 8-dekabr — Konstitutsiya qabul qilingan kun, 24-oktyabr esa BMT tashkil topgan kun.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 29-dars (BMT bilan hamkorlik)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3426,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra yuridik pretsedent quyidagi qaysi davlatlarning huquq tizimida uchraydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 6",
+     "3, 4, 5, 7",
+     "1, 3, 4, 6",
+     "1, 3, 5, 6"
+    ],
+    "statements": [
+     "1) Buyuk Britaniya",
+     "2) Fransiya",
+     "3) AQSH",
+     "4) Kanada",
+     "5) Germaniya",
+     "6) Avstraliya",
+     "7) O‘zbekiston"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Darslikka ko‘ra yuridik pretsedent — sudning aniq ish bo‘yicha umummajburiy ahamiyatga ega qarori bo‘lib, u Buyuk Britaniya, AQSH, Kanada va Avstraliya huquq tizimida uchraydi. Fransiya va Germaniyada asosiy huquq manbai normativ-huquqiy hujjat hisoblanadi, O‘zbekiston huquq tizimida esa yuridik pretsedent qo‘llanilmaydi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 11–12-dars (Huquq manbalari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3433,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra unitar davlat belgilari qatoriga kiradiganlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 5",
+     "1, 3, 5, 6",
+     "2, 3, 4, 6",
+     "1, 4, 5, 6"
+    ],
+    "statements": [
+     "1) yagona konstitutsiya va yagona qonunchilik tizimi",
+     "2) davlat hududining subyektlar hududi yig‘indisidan iborat bo‘lishi",
+     "3) yagona pul birligi",
+     "4) davlatning bir necha davlatning birlashuvidan hosil bo‘lishi",
+     "5) yagona armiya",
+     "6) barcha ma’muriy-hududiy birliklar uchun umumiy soliq va kredit siyosati"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Darslikka ko‘ra unitar davlat belgilari: yagona konstitutsiya va qonunchilik tizimi, yagona armiya, yagona pul birligi, qat’iy tartibdagi ma’muriy-hududiy tuzilish, umumiy soliq va kredit siyosati, yagona fuqarolik. Hududning subyektlar hududi yig‘indisidan iborat bo‘lishi va bir necha davlatning birlashuvidan hosil bo‘lish — federativ davlatga xos.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3440,
+   "type": "single",
+   "stem": "9-sinf darsligiga ko‘ra huquqiy davlatning belgilarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 6",
+     "2, 3, 4, 5",
+     "1, 3, 4, 6",
+     "1, 4, 5, 6"
+    ],
+    "statements": [
+     "1) sud tizimi mustaqilligi",
+     "2) inson va davlat munosabatlarida davlat manfaatlarining ustuvorligi",
+     "3) hokimiyat tarmoqlarining o‘zaro muvozanati va bir-birini tiyib turishi",
+     "4) fuqaro va davlatning huquq va burchlar orqali o‘zaro bog‘liqligi va mas’ulligi",
+     "5) qonun talablarining faqat fuqarolarga tatbiq etilishi",
+     "6) qonun ustuvorligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Darslikdagi huquqiy davlat belgilari: qonun ustuvorligi, hokimiyatning uch tarmoqqa bo‘linishi, tarmoqlarning o‘zaro muvozanati va bir-birini tiyib turishi, inson huquqlarining kafolatlanishi, fuqaro va davlatning o‘zaro mas’ulligi, sud tizimi mustaqilligi. Huquqiy davlatda inson manfaatlari ustuvor bo‘ladi va qonun talablari davlat organlari, mansabdor shaxslar hamda fuqarolarga birdek tatbiq etiladi, shuning uchun 2 va 5 xato.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 3-dars (Huquqiy davlatda konstitutsiyaning o‘rni)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3460,
+   "type": "open",
+   "stem": "Davlatlar o‘rtasidagi xalqaro shartnomalarni tuzish va tugatish bilan bog‘liq munosabatlarni tartibga soluvchi «Xalqaro shartnomalar huquqi to‘g‘risida»gi Vena konvensiyasi qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1969-yil",
+    "accepted": [
+     "1969"
+    ]
+   },
+   "explanation": "10-sinf darsligiga ko‘ra bugun davlatlar o‘rtasidagi xalqaro shartnomalarni tuzish, tugatish bilan bog‘liq munosabatlar 1969-yildagi «Xalqaro shartnomalar huquqi to‘g‘risida»gi Vena konvensiyasi orqali tartibga solinadi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 28-dars (Xalqaro huquq)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3461,
+   "type": "open",
+   "stem": "Xalqaro shartnomaning vakolatli davlat organi tomonidan tasdiqlanishi (O‘zbekistonda qonun chiqaruvchi organ tomonidan qonun qabul qilish orqali) qanday ataladi? (bir so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Ratifikatsiya",
+    "accepted": [
+     "ratifikatsiya",
+     "ratifikatsiya qilish"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra ratifikatsiya — xalqaro shartnomaning vakolatli davlat organi tomonidan tasdiqlanishi; O‘zbekistonda u qonun chiqaruvchi organ tomonidan qonun qabul qilish orqali amalga oshiriladi va shartnoma davlat uchun majburiy bo‘lishini anglatadi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 28-dars (Xalqaro huquq)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3465,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra quyidagilardan qaysi biri jismoniy shaxs hisoblanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekistonda yashovchi chet davlat fuqarosi",
+     "fuqaroligi bo‘lmagan shaxs",
+     "mas’uliyati cheklangan jamiyat",
+     "O‘zbekiston Respublikasi fuqarosi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Darslikka ko‘ra jismoniy shaxslar — O‘zbekiston Respublikasi fuqarolari, boshqa davlatlar fuqarolari va fuqaroligi bo‘lmagan shaxslar. Mas’uliyati cheklangan jamiyat — alohida mol-mulkka ega, o‘z nomidan huquqlarga ega bo‘la oladigan, sudda da’vogar va javobgar bo‘la oladigan tashkilot, ya’ni yuridik shaxs.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 1–2-dars (Shaxs: jismoniy va yuridik shaxs)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3468,
+   "type": "single",
+   "stem": "10-sinf darsligiga ko‘ra quyidagilardan qaysi biri O‘zbekistonda inson huquqlari bo‘yicha milliy institutlar tizimiga KIRMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaviy sud",
+     "Bola huquqlari bo‘yicha vakil (bolalar ombudsmani)",
+     "Inson huquqlari bo‘yicha milliy markaz",
+     "Tadbirkorlik subyektlari huquqlarini himoya qilish bo‘yicha vakil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra milliy institutlar tizimiga Inson huquqlari bo‘yicha O‘zbekiston Respublikasi milliy markazi, Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman), Bola huquqlari bo‘yicha vakil (bolalar ombudsmani) va Prezident huzuridagi Tadbirkorlik subyektlarining huquqlarini himoya qilish bo‘yicha vakil (biznes-ombudsman) kiradi; ularning faoliyati nosudlov xususiyatga ega. Konstitutsiyaviy sud esa sud hokimiyati organi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 8-dars (Inson huquqlarini himoya qiluvchi organlar)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3479,
+   "type": "single",
+   "stem": "«Inson o‘z shaxsiy talablari jihatidan boshqalardan ajralgan holda yashay olmaydi… Jamoa a’zolarining barchasi uchun majburiy-huquqiy qonunlar zarur bo‘ladi». 8-sinf darsligida keltirilgan bu fikr qaysi mutafakkir va asarga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Abu Nasr Forobiy, «Fozil odamlar shahri»",
+     "Yusuf Xos Hojib, «Qutadg‘u bilig» dostoni",
+     "Abu Rayhon Beruniy, «Hindiston»",
+     "Ibn Sino, «Al-ishorat va al-tanbihot»"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-sinf darsligida «Jamiyat» mavzusida bu fikr Abu Ali ibn Sinoning «Al-ishorat va al-tanbihot» asaridan keltirilgan: inson ehtiyojlarini faqat jamoada qondira oladi, shuning uchun jamoa a’zolari uchun majburiy-huquqiy qonunlar zarur. Forobiyning «Fozil odamlar shahri»dan olingan iqtibos darslikning «Shaxs» mavzusida boshqa mazmunda berilgan; Yusuf Xos Hojib va Beruniy asarlari bu fikr manbai emas.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 3-dars (Jamiyat)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3483,
+   "type": "single",
+   "stem": "Quyidagilar orasidan boshqaruv shakli monarxiya bo‘lgan davlatlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 6",
+     "1, 3, 4, 6",
+     "3, 4, 5, 7",
+     "1, 4, 6, 7"
+    ],
+    "statements": [
+     "1) Ispaniya",
+     "2) Finlandiya",
+     "3) Yaponiya",
+     "4) Quvayt",
+     "5) Gretsiya",
+     "6) Niderlandiya",
+     "7) Misr"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Ispaniya va Niderlandiya — qirolliklar, Yaponiya — imperator boshchiligidagi monarxiya, Quvayt — amirlik: ularda davlat boshlig‘ining hokimiyati meros tariqasida o‘tadi. Finlandiya, Gretsiya va Misr — respublikalar, ularda davlat boshlig‘i muayyan muddatga saylanadi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3487,
+   "type": "single",
+   "stem": "Huquqiy munosabatni vujudga keltiruvchi yuridik faktlarni hodisa (I) va harakat (II)ga ajrating.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 1, 3, 5; II – 2, 4, 6",
+     "I – 1, 3; II – 2, 4, 5, 6",
+     "I – 3, 5; II – 1, 2, 4, 6",
+     "I – 1, 3, 4, 5; II – 2, 6"
+    ],
+    "statements": [
+     "1) insonning tug‘ilishi",
+     "2) oldi-sotdi shartnomasining tuzilishi",
+     "3) chaqmoq tufayli yong‘in chiqishi",
+     "4) huquqbuzarlik sodir etilishi",
+     "5) insonning vafot etishi",
+     "6) nikohdan o‘tish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra huquqiy munosabatlar vujudga kelishi uchun yuridik fakt — hodisa (insonning tug‘ilishi yoki o‘lishi, yong‘in) yoki harakat (masalan, huquqbuzarlik) yuzaga kelishi lozim. Hodisa kishilar irodasiga bog‘liq bo‘lmagan holda yuz beradi; shartnoma tuzish, nikohdan o‘tish va huquqbuzarlik sodir etish — shaxslarning irodaviy harakatlari.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 14–15-darslar (Huquqiy munosabatlar)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3494,
+   "type": "single",
+   "stem": "Quyidagi jadvalning qaysi qatorlaridagi ma’lumotlar 8-sinf darsligiga ko‘ra o‘zaro mos berilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "1) Intizomiy huquqbuzarlik — intizomiy javobgarlik — jazoni ishga qabul qilish huquqiga ega shaxs (organ) qo‘llaydi",
+     "2) Ma’muriy huquqbuzarlik — ma’muriy javobgarlik — jazoni faqat sud belgilaydi",
+     "3) Fuqaroviy huquqbuzarlik — fuqaroviy (moddiy) javobgarlik — aybdor to‘liq moddiy va ma’naviy javob beradi",
+     "4) Jinoiy huquqbuzarlik — jinoiy javobgarlik — jazoni faqat jinoyat ishlari bo‘yicha sudlar belgilaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Darslikka ko‘ra intizomiy jazolarni ishga qabul qilish huquqiga ega shaxslar (organlar) qo‘llaydi, fuqaroviy jazo — aybdorning to‘liq moddiy va ma’naviy javob berishi, jinoyat uchun jazo esa faqat tegishli jinoyat ishlari bo‘yicha sudlar tomonidan belgilanadi. 2-qator xato: ma’muriy huquqbuzarlik uchun jazoni sudlar bilan birga boshqa vakolatli davlat organlari ham belgilaydi (masalan, yo‘l harakati qoidalari buzilganda).",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 21–24-darslar (Yuridik javobgarlik va uning oqibatlari)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3495,
+   "type": "single",
+   "stem": "Huquq layoqati, muomala layoqati va yuridik shaxs haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – to‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri",
+     "I – noto‘g‘ri, II – noto‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri"
+    ],
+    "statements": [
+     "I. Fuqaroning huquq layoqati u o‘n sakkiz yoshga to‘lgan paytdan e’tiboran vujudga keladi.",
+     "II. Fuqaroning muomala layoqati u voyaga yetgach, ya’ni o‘n sakkiz yoshga to‘lgach to‘la hajmda vujudga keladi.",
+     "III. Aqli zaif va ruhiy kasal shaxslar huquq layoqatiga ega bo‘lmaydi.",
+     "IV. Alohida mol-mulkka ega bo‘lgan, o‘z nomidan huquqlarga ega bo‘la oladigan, sudda da’vogar va javobgar bo‘la oladigan tashkilot yuridik shaxs hisoblanadi."
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "I noto‘g‘ri: huquq layoqati fuqaro tug‘ilgan paytdan vujudga keladi va vafot etishi bilan tugaydi. II to‘g‘ri — muomala layoqati 18 yoshda to‘la hajmda vujudga keladi. III noto‘g‘ri: darslikka ko‘ra aqli zaif va ruhiy kasallar ham huquq layoqatiga ega (yashash, davolanish, nafaqa olish, mulkdor bo‘lish huquqlari). IV yuridik shaxs ta’rifiga mos.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 15-dars (Huquqiy munosabatlar), darslikda keltirilgan Fuqarolik kodeksi 17, 22, 39-moddalari",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3515,
+   "type": "open",
+   "stem": "8-sinf darsligiga ko‘ra shaxs umumiy qoidaga ko‘ra necha yoshdan jinoiy javobgarlikka tortilishi mumkin (ayrim jinoyatlar uchun esa 14 yoshdan)?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "16 yoshdan",
+    "accepted": [
+     "16",
+     "o‘n olti"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra shaxs jinoiy javobgarlikka umumiy qoidaga ko‘ra 16 yoshdan, Jinoyat kodeksining 17-moddasida sanab o‘tilgan ayrim jinoyatlar uchun esa 14 yoshdan tortilishi mumkin.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 15-dars (Huquqiy munosabatlar), 21–22-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3516,
+   "type": "open",
+   "stem": "Huquqbuzarlik sodir etish vaqtida o‘z harakatlarining (harakatsizligining) ijtimoiy xavfli xususiyatini anglagan va ularni boshqara olgan shaxsning ruhiy jihatdan sog‘lom holati qanday ataladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Aqli rasolik",
+    "accepted": [
+     "aqli rasolik",
+     "aqli raso",
+     "aqli raso holat",
+     "aqli rasolik holati"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra aqli rasolik — odamning ruhiy jihatdan sog‘lom holati; har qanday shaxs emas, faqat o‘z qilmishiga javob bera oladigan, aqli raso shaxsgina huquqbuzarlik subyekti sifatida tan olinadi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 19–20-dars (Huquqbuzarlik)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3517,
+   "type": "open",
+   "stem": "10-sinf darsligiga ko‘ra BMTning nechta asosiy organi mavjud?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "6 ta asosiy organ",
+    "accepted": [
+     "6",
+     "olti",
+     "oltita"
+    ]
+   },
+   "explanation": "BMTning oltita asosiy organi bor: Bosh assambleya, Xavfsizlik kengashi, Iqtisodiy va ijtimoiy kengash, Vasiylik kengashi, Xalqaro adolat sudi va Kotibiyat. Tashkilot ular va ixtisoslashgan tashkilotlar orqali faoliyat yuritadi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 30-dars (BMTning organlari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3518,
+   "type": "open",
+   "stem": "Logotipida bug‘doy boshog‘i va lotincha «Fiat panis» («Non bo‘lsin») shiori aks etgan BMT ixtisoslashgan tashkilotining qisqartma nomi qanday?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "FAO (Oziq-ovqat va qishloq xo‘jaligi tashkiloti)",
+    "accepted": [
+     "fao",
+     "oziq-ovqat va qishloq xo‘jaligi tashkiloti",
+     "bmtning oziq-ovqat va qishloq xo‘jaligi tashkiloti"
+    ]
+   },
+   "explanation": "10-sinf darsligiga ko‘ra BMTning Oziq-ovqat va qishloq xo‘jaligi tashkiloti (FAO) logotipida bug‘doy boshog‘i va «Fiat panis» — «Non bo‘lsin» shiori tasvirlangan; u yer yuzidagi barcha xalqlar uchun to‘kinlik va farovonlik tilagini anglatadi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 30-dars (BMTning ixtisoslashgan tashkilotlari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3521,
+   "type": "single",
+   "stem": "Vaziyat: uch mustaqil davlat umumiy mudofaa va savdo maqsadlarida ittifoq tuzdi, biroq har biri o‘z suvereniteti va mustaqilligini saqlab qoldi; yagona hudud va yagona fuqarolik joriy etilmadi. 8-sinf darsligiga ko‘ra bunday ittifoq qanday ataladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "federativ davlat",
+     "konfederatsiya",
+     "unitar davlat",
+     "avtonomiya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Darslikka ko‘ra konfederatsiya — suvereniteti va mustaqilligini saqlagan holda biror maqsadga erishish uchun birlashgan davlatlar ittifoqi; unda yagona hudud va yagona fuqarolik bo‘lmaydi, har bir davlat xalqaro huquqning teng huquqli subyekti bo‘lib qoladi. Federativ davlatda asosiy hokimiyat vakolatlari federatsiyaning markaziy organlariga beriladi, unitar davlatda esa butun mamlakat uchun yagona tizim amal qiladi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 7–8-dars (Davlat shakllari)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3524,
+   "type": "single",
+   "stem": "8-sinf darsligiga ko‘ra huquqiy munosabat ishtirokchilarining huquq va majburiyatlarini emas, balki ularni amalga oshirish tartibini belgilovchi huquq sohalari guruhi qanday ataladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "moddiy huquq",
+     "xalqaro huquq",
+     "konstitutsiyaviy huquq",
+     "protsessual huquq"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Milliy huquq sohalari moddiy va protsessual guruhlarga ajratiladi: moddiy huquq huquqiy munosabat ishtirokchilarining huquq va majburiyatlarini, protsessual huquq esa ularni amalga oshirish tartibini belgilaydi. Masalan, mulkiy huquqlarni fuqarolik huquqi belgilasa, mulkiy nizoni sudda ko‘rish tartibini fuqarolik protsessual huquqi tartibga soladi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+   "difficulty": 1,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3534,
+   "type": "single",
+   "stem": "Vaziyatlarni ularni tartibga soluvchi moddiy huquq sohalari bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1–c, 2–d, 3–b, 4–a",
+     "1–c, 2–b, 3–d, 4–a",
+     "1–a, 2–d, 3–b, 4–c",
+     "1–c, 2–d, 3–a, 4–b"
+    ],
+    "statements": [
+     "1) Fuqaro qo‘shnisidan olgan qarzini kelishilgan muddatda qaytarmadi.",
+     "2) Korxona tozalanmagan oqova suvlarni daryoga oqizdi.",
+     "3) Ish beruvchi xodimni kelishilgan ish vaqtidan ortiq ishlatdi.",
+     "4) Er-xotin nikoh davrida orttirilgan mol-mulkni bo‘lish masalasida kelisha olmadi.",
+     "a) oila huquqi",
+     "b) mehnat huquqi",
+     "c) fuqarolik huquqi",
+     "d) ekologiya huquqi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Darslikka ko‘ra fuqarolik huquqi mulk bilan aloqador va nomulkiy munosabatlarni (qarz munosabati), ekologiya huquqi tabiatni muhofaza qilish jarayonidagi munosabatlarni (daryoning ifloslantirilishi), mehnat huquqi ish beruvchi va xodim o‘rtasidagi munosabatlarni (ish vaqti), oila huquqi esa oila va nikoh bilan bog‘liq munosabatlarni (er-xotin mulkini bo‘lish) tartibga soladi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 14-dars (Huquq tarmoqlari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3542,
+   "type": "single",
+   "stem": "10-sinf darsligiga ko‘ra xalqaro hamjamiyat haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – to‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – to‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – noto‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – noto‘g‘ri",
+     "I – noto‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – to‘g‘ri"
+    ],
+    "statements": [
+     "I. Xalqaro hamjamiyat — BMT kabi xalqaro tashkilotning boshqacha nomi.",
+     "II. Bugungi xalqaro hamjamiyat faqat suveren davlatlardan tashkil topadi.",
+     "III. Transmilliy korporatsiyalar va nohukumat tashkilotlar ham zamonaviy xalqaro hamjamiyat ishtirokchilari hisoblanadi.",
+     "IV. Xalqaro hamjamiyat barcha davlatlarning suveren tengligi va hududlari daxlsizligi kabi xalqaro huquq tamoyillariga asoslanadi."
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Darslikda «xalqaro hamjamiyat xalqaro tashkilot emas» deb alohida ta’kidlangan, shuning uchun I xato. Bugungi xalqaro hamjamiyat davlatlar bilan birga xalqaro tashkilotlar, nohukumat tashkilotlar, transmilliy korporatsiyalar va shaxslardan tashkil topadi (II xato, III to‘g‘ri). U suveren tenglik va hudud daxlsizligi kabi xalqaro huquq tamoyillariga asoslanadi (IV to‘g‘ri).",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 27-dars (Xalqaro hamjamiyatning vujudga kelishi)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3549,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi Konstitutsiyasining qabul qilinishi va yangilanishi haqidagi fikrlarga mos yakuniy xulosalar (to‘g‘ri / noto‘g‘ri) keltirilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – to‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – to‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – noto‘g‘ri, IV – noto‘g‘ri",
+     "I – noto‘g‘ri, II – to‘g‘ri, III – to‘g‘ri, IV – to‘g‘ri",
+     "I – to‘g‘ri, II – noto‘g‘ri, III – to‘g‘ri, IV – to‘g‘ri"
+    ],
+    "statements": [
+     "I. Mustaqil O‘zbekistonning Konstitutsiyasi 1991-yil 8-dekabrda Oliy Kengash sessiyasida qabul qilingan.",
+     "II. 1992-yilda qabul qilingan Konstitutsiya muqaddima, 6 bo‘lim, 26 bob va 128 moddadan iborat bo‘lgan.",
+     "III. Konstitutsiya loyihasining umumxalq muhokamasi uch oy davom etgan va kelib tushgan takliflar asosida loyihaga 80 dan ortiq tuzatish kiritilgan.",
+     "IV. 2023-yilgi yangi tahrirda Asosiy qonun matni qariyb 65 foizga yangilangan."
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "I noto‘g‘ri: Konstitutsiya 1992-yil 8-dekabrda Oliy Kengashning XI sessiyasida qabul qilingan. II va III 9-sinf darsligiga mos: 1992-yilgi matn muqaddima, 6 bo‘lim, 26 bob va 128 moddadan iborat bo‘lgan, uch oylik umumxalq muhokamasida kelib tushgan 6 000 ta taklif asosida loyihaga 80 dan ortiq tuzatish kiritilgan. IV ham to‘g‘ri: yangi tahrirda matn qariyb 65 foizga yangilangan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari», 2-dars (Konstitutsiyaning qabul qilinishi)",
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3570,
+   "type": "open",
+   "stem": "BMT tomonidan Inson huquqlari umumjahon deklaratsiyasi qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1948-yil",
+    "accepted": [
+     "1948"
+    ]
+   },
+   "explanation": "10-sinf darsligiga ko‘ra 1948-yilda BMT tomonidan qabul qilingan Inson huquqlari umumjahon deklaratsiyasi keyinchalik qabul qilingan ko‘plab xalqaro va mintaqaviy shartnomalar hamda davlatlarning ichki qonunchiligi uchun tamal toshi bo‘lgan.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 1–2-dars (Jamiyatda inson huquqlarining o‘rni)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3571,
+   "type": "open",
+   "stem": "Davlatning inson huquqlari bo‘yicha xalqaro standartlarni milliy qonunchilikka tatbiq etib, ularni milliy huquq tizimining tarkibiy qismiga aylantirishi qanday ataladi? (bir so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Implementatsiya",
+    "accepted": [
+     "implementatsiya",
+     "implementatsiya qilish"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra inson huquqlari bo‘yicha xalqaro standartlar — minimal talablarni ko‘zda tutuvchi qoidalar bo‘lib, davlatlar ularni implementatsiya qilish orqali milliy huquq tizimining tarkibiy qismiga aylantiradi; aks holda shartnoma qoidalari «falaj holatda» qoladi.",
+   "source_note": "10-sinf «Davlat va huquq asoslari», 7-dars (Inson huquqlari bo‘yicha milliy qonunchilik)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3572,
+   "type": "open",
+   "stem": "8-sinf darsligiga ko‘ra intizomiy jazoning amal qilish muddati u qo‘llanilgan kundan e’tiboran necha yildan oshmasligi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 yil",
+    "accepted": [
+     "1",
+     "bir"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra intizomiy jazo qo‘llanilgan kundan e’tiboran bir yildan ortiq amal qilmaydi; agar shu muddatda xodimga yangi intizomiy jazo qo‘llanilmasa, u intizomiy jazoga tortilmagan deb hisoblanadi va jazo avtomatik tarzda tugallanadi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 23–24-dars (Yuridik javobgarlikning oqibatlari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3573,
+   "type": "open",
+   "stem": "Ish beruvchi intizomiy jazoni bir yil o‘tguniga qadar muddatidan oldin olib tashlasa, bu ish beruvchining qanday hujjati bilan rasmiylashtiriladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Ish beruvchining buyrug‘i",
+    "accepted": [
+     "buyruq",
+     "buyrug‘i",
+     "ish beruvchining buyrug‘i",
+     "buyruq bilan"
+    ]
+   },
+   "explanation": "Darslikka ko‘ra ish beruvchi o‘z tashabbusi, xodimning bevosita rahbari, kasaba uyushmasi qo‘mitasi yoki xodimning iltimosiga ko‘ra intizomiy jazoni muddatidan oldin olib tashlashi mumkin va bu uning buyrug‘i bilan rasmiylashtiriladi.",
+   "source_note": "8-sinf «Davlat va huquq asoslari», 23–24-dars (Yuridik javobgarlikning oqibatlari)",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "variant",
+   "doc": null,
+   "lockType": true
+  }
+ ]
+}

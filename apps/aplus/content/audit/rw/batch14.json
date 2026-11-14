@@ -1,0 +1,1309 @@
+{
+ "batch": 14,
+ "questions": [
+  {
+   "id": 2806,
+   "type": "single",
+   "stem": "83-moddaga ko‘ra O‘zbekiston Respublikasi tarkibiga nimalar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Viloyatlar",
+     "Tumanlar va shaharlar",
+     "Shaharchalar, qishloqlar va ovullar",
+     "Qoraqalpog‘iston Respublikasi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "83-modda: viloyatlar, tumanlar, shaharlar, shaharchalar, qishloqlar, ovullar, shuningdek Qoraqalpog‘iston Respublikasidan iborat.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 83-modda",
+   "difficulty": 3,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2828,
+   "type": "single",
+   "stem": "Xalqaro shartnomada qonundagidan boshqacha qoida belgilangan bo‘lsa, nima qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaviy sud xulosasi",
+     "O‘zbekiston qonuni",
+     "Xalqaro shartnoma qoidalari",
+     "Sud o‘zi hal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "15-modda: agar xalqaro shartnomada qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 15-modda",
+   "difficulty": 3,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2848,
+   "type": "single",
+   "stem": "O‘lim jazosi masalasida Konstitutsiya nima deydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud ixtiyoriga qoldirilgan",
+     "Taqiqlanadi",
+     "Favqulodda holatda qo‘llanadi",
+     "Faqat og‘ir jinoyatlar uchun qo‘llanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "25-modda: O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2869,
+   "type": "single",
+   "stem": "Yer, yer osti boyliklari va suv resurslari qanday maqomga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalliy hokimiyat mulki — hokim tasarrufida",
+     "Umummilliy boylik — davlat muhofazasida",
+     "Xususiy mulk — yer egasi tasarrufida",
+     "Erkin muomaladagi tovar — bozor narxida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "68-modda: yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar umummilliy boylikdir, ulardan oqilona foydalanish zarur.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 68-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2876,
+   "type": "single",
+   "stem": "Fuqaro bir vaqtning o‘zida nechta vakillik organining deputati bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Cheklov belgilanmagan",
+     "Faqat bitta vakillik organi",
+     "Ikkitadan ortiq bo‘lmagan",
+     "Uchtadan ortiq bo‘lmagan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "128-modda: fuqaro bir vaqtning o‘zida ikkitadan ortiq davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 128-modda",
+   "difficulty": 3,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2889,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashlari va hokimlarning vakolat muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 yil",
+     "5 yil",
+     "Muddatsiz",
+     "4 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "120- va 121-moddalar: vakolat muddati besh yil; ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir hududda rais yoki hokim bo‘la olmaydi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 120- va 121-moddalar",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2971,
+   "type": "single",
+   "stem": "10-moddaga ko‘ra O‘zbekiston xalqi nomidan ish olib borishga kim HAQLI EMAS?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Siyosiy partiya",
+     "Jamoat birlashmasi",
+     "Ijtimoiy harakat",
+     "Alohida shaxs"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10-modda: xalq nomidan faqat u saylagan Oliy Majlis va Prezident ish olib borishi mumkin. Jamiyatning biron-bir qismi, partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs haqli emas.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 10-modda",
+   "difficulty": 3,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 131,
+   "type": "single",
+   "stem": "Bayroqdagi yashil rang nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tabiat yangilanishi va hosildorlik",
+     "Suv boyligi va yurtning obodligi",
+     "Musaffo osmon va tinch hayot",
+     "Tinchlik va xalqlar do‘stligi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Yashil — tabiatning yangilanishi, hosildorlik va tirik dunyo ramzi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 184,
+   "type": "single",
+   "stem": "Yarim oy va yulduzlar bayroqning qaysi qismida joylashgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yashil chiziqda, o‘rtada",
+     "Qizil kantda",
+     "Moviy chiziqda, dastaga yaqin",
+     "Oq chiziqda, dastaga yaqin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Yarim oy va 12 yulduz yuqoridagi moviy chiziqda, dastaga yaqin joyda — bayroqning old va orqa tomonida ham tasvirlanadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 749,
+   "type": "single",
+   "stem": "Moviy, oq va yashil chiziqlarning har birining kengligi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30 sm",
+     "40 sm",
+     "35 sm",
+     "45 sm"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Uchala chiziq teng — har biri 40 sm. 40×3 = 120 sm, ustiga ikkita 2,5 sm qizil kant = 125 sm (bayroq eni).",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 762,
+   "type": "single",
+   "stem": "Davlat bayrog‘i bilan bog‘liq to‘g‘ri fikrlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Bayroq to‘g‘ri to‘rtburchak shaklida",
+     "Chiziqlar bayroqning butun uzunligi bo‘ylab o‘tadi",
+     "Yulduzlar sakkiz qirrali",
+     "Yarim oy oq rangda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1, 2, 4 — to‘g‘ri. 3 noto‘g‘ri: bayroqdagi yulduzlar besh qirrali.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 773,
+   "type": "single",
+   "stem": "Davlat bayrog‘iga oid to‘g‘ri hisob-kitobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Bayroq eni 125 sm",
+     "Har bir rangli chiziq kengligi 40 sm",
+     "Qizil kantlar jami 5 sm",
+     "Bayroq uzunligi 200 sm"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri (40×3 + 2,5×2 = 125 sm). 4 noto‘g‘ri: uzunlik 250 sm.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 832,
+   "type": "single",
+   "stem": "Davlat bayrog‘ining uzunligi va eni necha santimetrni tashkil etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "300 × 150 sm",
+     "240 × 120 sm",
+     "250 × 125 sm",
+     "200 × 100 sm"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunda bayroq uzunligi 250 sm, eni 125 sm etib belgilangan — nisbat 2:1.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 926,
+   "type": "single",
+   "stem": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1992-yil 8-dekabr",
+     "1992-yil 2-iyul",
+     "1991-yil 18-noyabr",
+     "1991-yil 1-sentabr"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun 407-XII raqami bilan 1991-yil 18-noyabrda qabul qilingan — mustaqillik e’lon qilinganidan 2 oy 17 kun keyin.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1090,
+   "type": "single",
+   "stem": "Qizil ingichka chiziqlar (kant) nimani bildiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yurtimiz uzra charaqlab turgan quyosh nurini",
+     "Barcha tirik jonzotlarda oqadigan hayot kuchini",
+     "Mustaqillik uchun to‘kilgan ajdodlar qonini",
+     "Davlatimizning daxlsiz chegaralari va hududini"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qizil kant — hayot kuchi ramzi; u boshqa ranglarni bir-biriga bog‘lab turadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1391,
+   "type": "single",
+   "stem": "Bayroq tavsifidagi qaysi ko‘rsatkich uning nisbatini (2:1) belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yulduzlar soni va joylashuvi (12 ta)",
+     "Uzunlik va enning nisbati (250:125)",
+     "Rangli chiziqlarning soni (3 ta teng)",
+     "Kant chiziqlarining kengligi (2:1)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "250:125 = 2:1 — bayroqning tomonlar nisbati.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1537,
+   "type": "single",
+   "stem": "Bayroq ranglari joylashuvi bo‘yicha to‘g‘ri ketma-ketlikni aniqlang (yuqoridan pastga).",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 → 2 → 3",
+     "2 → 1 → 3",
+     "3 → 2 → 1",
+     "1 → 4 → 3"
+    ],
+    "statements": [
+     "Moviy",
+     "Oq",
+     "Yashil",
+     "Qizil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Yuqoridan pastga: moviy → oq → yashil. Qizil alohida chiziq emas, oq chiziqni ajratuvchi ingichka kant.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1614,
+   "type": "case",
+   "stem": "Qanday qoida buzilmoqda?",
+   "context": "Maktabda bayram tadbiri tayyorlanmoqda. Tashkilotchi sahnaga Davlat bayrog‘ini o‘rnatib, uning yonidan balandroqqa maktab bayrog‘ini qo‘ymoqchi.",
+   "payload": {
+    "options": [
+     "Davlat bayrog‘i faqat binoning tashqarisiga o‘rnatilishi mumkin, zalga emas",
+     "Qoidabuzarlik yo‘q — bayroqlar bir xil balandlikda bo‘lishi shart emas",
+     "Sahnaga Davlat bayrog‘i boshqa bayroqlar bilan birga qo‘yilmaydi",
+     "Davlat bayrog‘i boshqa bayroqlardan past bo‘lishi mumkin emas"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Davlat bayrog‘i har qanday boshqa bayroqdan baland yoki ular bilan bir sathda o‘rnatiladi — undan past bo‘lishi Davlat ramzlariga hurmatsizlik hisoblanadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1655,
+   "type": "case",
+   "stem": "Bu harakat qanday baholanadi?",
+   "context": "Bir tashkilot reklama maqsadida Davlat bayrog‘i tasvirini o‘zgartirib, yulduzlar sonini 12 tadan 8 taga tushirib ishlatdi.",
+   "payload": {
+    "options": [
+     "Davlat ramzini buzib ko‘rsatish — qonunbuzarlik",
+     "Ijodiy yondashuv, ruxsat etiladi",
+     "Faqat rasmiy tadbirlarda taqiqlanadi",
+     "Adliya vazirligi ruxsati bilan mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Davlat bayrog‘ining tavsifi qonunda qat’iy belgilangan. Uni o‘zgartirib ishlatish Davlat ramzlarini buzib ko‘rsatish hisoblanadi va javobgarlikka sabab bo‘ladi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1725,
+   "type": "single",
+   "stem": "Bayroqdagi yangi tug‘ilgan oy (yarim oy) qanday ramziy ma’noga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sharq mamlakati ekanligi va qadimiy an’analar",
+     "Tun kelishi va osoyishta hayot ramzi",
+     "Diniy belgi va muayyan dinning ustunligi",
+     "Yangilanish va qayta tug‘ilgan mustaqillik"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Yarim oy — yangilanish ramzi; yangi tug‘ilgan oy sifatida mustaqillikning boshlanishiga ishora qiladi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1926,
+   "type": "single",
+   "stem": "Bayroqda nechta yulduz tasvirlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "12 ta",
+     "14 ta",
+     "9 ta",
+     "7 ta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "12 ta oq besh qirrali yulduz — yilning 12 oyi va sharq taqvimidagi 12 burjga ishora.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1935,
+   "type": "fill_blank",
+   "stem": "Davlat bayrog‘i ___ yilning 18-noyabrida qabul qilingan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1991",
+     "1992",
+     "1990",
+     "1993"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1991-yil 18-noyabr — 407-XII sonli qonun.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1985,
+   "type": "single",
+   "stem": "Bayroqdagi moviy rang nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tinchlik va poklik",
+     "Hayotning kuch-qudrati",
+     "Osmon va suv — hayot manbai",
+     "Tabiat yangilanishi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Moviy — osmon va suv ramzi; Amir Temur davlati bayrog‘i ham moviy bo‘lgan.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2098,
+   "type": "fill_blank",
+   "stem": "Oq chiziqni ajratib turuvchi qizil kantning kengligi ___ santimetr.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1,5",
+     "5",
+     "2,5",
+     "2"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Har bir kant 2,5 sm; ikkitasi birgalikda 5 sm.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2221,
+   "type": "single",
+   "stem": "Bayroq ranglarining ma’nosi to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Moviy — osmon va suv",
+     "Oq — tinchlik va poklik",
+     "Yashil — tabiat yangilanishi",
+     "Qizil — davlat chegarasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. 4 noto‘g‘ri: qizil chiziqlar hayotning kuch-qudrati ramzi, chegara emas.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2239,
+   "type": "single",
+   "stem": "Oq chiziqning ikki chetidagi qizil kantlarning kengligi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1,5 sm",
+     "2,5 sm",
+     "2 sm",
+     "3 sm"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Har bir qizil kant 2,5 sm. Ikkitasi 5 sm — shu sababli 120 + 5 = 125 sm chiqadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2311,
+   "type": "fill_blank",
+   "stem": "Bayroqning uzunligi ___ santimetrni tashkil etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "125",
+     "200",
+     "300",
+     "250"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Uzunlik 250 sm, eni 125 sm.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2485,
+   "type": "matching",
+   "stem": "Bayroq rangi va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Moviy",
+     "Oq",
+     "Yashil",
+     "Qizil kant"
+    ],
+    "right": [
+     "Osmon va suv — hayot manbai",
+     "Tinchlik, poklik, ezgu niyat",
+     "Hayotning kuch-qudrati",
+     "Tabiat yangilanishi va hosildorlik"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "Har rang aniq ma’noga ega — imtihonda ko‘pincha shu moslik so‘raladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2521,
+   "type": "single",
+   "stem": "Bayroqdagi yulduzlar necha qirrali?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Besh qirrali",
+     "To‘rt qirrali",
+     "Olti qirrali",
+     "Sakkiz qirrali"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Bayroqdagi yulduzlar besh qirrali va oq rangda. Sakkiz qirrali yulduz esa Davlat gerbida.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2635,
+   "type": "single",
+   "stem": "Bayroqdagi oq rang nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Musaffo osmon va suv boyligi",
+     "Kuch-qudrat, g‘alaba va jasorat",
+     "Tabiat, hosildorlik va farovonlik",
+     "Tinchlik, poklik va ezgu niyat"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Oq — tinchlik, poklik va ezgu niyatlar ramzi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2720,
+   "type": "matching",
+   "stem": "Bayroqqa oid raqam va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "250 sm",
+     "125 sm",
+     "40 sm",
+     "2,5 sm"
+    ],
+    "right": [
+     "Har bir rangli chiziq kengligi",
+     "Bayroq eni",
+     "Bayroq uzunligi",
+     "Bitta qizil kant kengligi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "explanation": "Bu to‘rt raqam bayroq tavsifining asosi: 40×3 + 2,5×2 = 125.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 189,
+   "type": "single",
+   "stem": "Gerbdagi tog‘lar va vodiy manzarasi nimani ifodalaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Harbiy chegaralarni",
+     "Vatan tabiati va uning boyligini",
+     "Qishloq xo‘jaligini",
+     "Sayyohlik yo‘nalishlarini"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tog‘lar, vodiy va daryolar — Vatan tabiatining go‘zalligi va boyligini ifodalaydi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 319,
+   "type": "single",
+   "stem": "Gerbda quyosh tasviri qaysi ma’noni bildiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Keng cho‘l hududlari va sahroni",
+     "Yozgi fasl va issiq kunlarni",
+     "Issiq iqlim va quruq havoni",
+     "Yorug‘lik, hayot va farovonlikni"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Ko‘tarilayotgan quyosh — yorug‘ kelajak, hayot va farovonlik ramzi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 353,
+   "type": "single",
+   "stem": "Davlat gerbida tasvirlangan unsurlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Humo qushi",
+     "Paxta va bug‘doy boshoqlari",
+     "Sakkiz qirrali yulduz",
+     "Qilich va qalqon"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Gerbda qurol-yarog‘ tasviri yo‘q: O‘zbekiston gerbi tinchlik va farovonlik g‘oyasiga qurilgan.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 625,
+   "type": "single",
+   "stem": "Sakkiz qirrali yulduzning ichida nima tasvirlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Paxta guli va chanoq",
+     "Yarim oy va yulduz",
+     "Quyosh va uning nurlari",
+     "Humo qushi tasviri"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Sakkiz qirrali yulduz ichidagi yarim oy va yulduz milliy-madaniy an’analarga ishora qiladi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 644,
+   "type": "matching",
+   "stem": "Gerb unsuri va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Humo qushi",
+     "Paxta va bug‘doy",
+     "Sakkiz qirrali yulduz",
+     "Amudaryo va Sirdaryo"
+    ],
+    "right": [
+     "Baxt va erksevarlik",
+     "Davlatchilik tasdig‘i",
+     "Mehnat va farovonlik",
+     "Suv boyligi va hayot"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "Gerbning har bir unsuri ramziy ma’no tashiydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 768,
+   "type": "matching",
+   "stem": "Ramz va unga xos xususiyatni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Davlat bayrog‘i",
+     "Davlat gerbi",
+     "Davlat madhiyasi",
+     "Davlat lentasi"
+    ],
+    "right": [
+     "Ikki kuplet va ikki naqarot",
+     "Sakkiz qirrali yulduz",
+     "Bayroq ranglaridagi yozuv",
+     "12 ta besh qirrali yulduz"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Uch ramzning o‘ziga xos belgilarini chalkashtirmaslik kerak.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 866,
+   "type": "single",
+   "stem": "Bayroq, gerb va madhiyaning umumiy huquqiy maqomi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ular Davlat ramzlari bo‘lib, Konstitutsiyada mustahkamlangan",
+     "Ularning maqomi Vazirlar Mahkamasi nizomi bilan belgilangan",
+     "Ular faqat rasmiy tadbirlarda ishlatiladigan protokol belgilari",
+     "Ular oddiy idoraviy belgilar bo‘lib, qonun bilan himoyalanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Uchala ramz Konstitutsiyada mustahkamlangan va har biri alohida qonun bilan tartibga solinadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 950,
+   "type": "fill_blank",
+   "stem": "Gerb markazidagi qush — ___ deb ataladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Humo",
+     "Qaqnus",
+     "Anqo",
+     "Simurg‘"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Humo qushi — baxt va erksevarlik ramzi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1340,
+   "type": "single",
+   "stem": "Davlat gerbi markazida qaysi qush tasvirlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Laylak",
+     "Humo",
+     "Turna",
+     "Burgut"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Humo — sharq afsonalarida baxt keltiruvchi olijanob qush; gerbda qanotlarini yozgan holda tasvirlangan.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1404,
+   "type": "single",
+   "stem": "Gerbning yuqori qismidagi yulduz necha qirrali?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Besh qirrali",
+     "Sakkiz qirrali",
+     "Olti qirrali",
+     "O‘n ikki qirrali"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Sakkiz qirrali yulduz — davlatchilik tasdig‘i; ichida yarim oy va yulduz tasvirlangan.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1504,
+   "type": "single",
+   "stem": "Gerb ostidagi lenta qanday ranglarda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat oq, poklik ramzi sifatida",
+     "Oltin rangda, naqshlar bilan",
+     "Davlat bayrog‘i ranglarida",
+     "Faqat yashil, tabiat ramzida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Lenta bayroq ranglarida — moviy, oq, yashil; shu orqali ikki ramz o‘zaro bog‘lanadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1534,
+   "type": "single",
+   "stem": "Gerb tavsifiga ko‘ra Humo qushi qanday holatda tasvirlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qanotlari yopiq holda",
+     "O‘tirgan holda",
+     "Qanotlarini yozgan holda",
+     "Uchayotgan holda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Humo qanotlarini keng yozgan holda — himoya va erkinlik ramzi sifatida tasvirlangan.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1549,
+   "type": "case",
+   "stem": "Xatolik nimada?",
+   "context": "O‘quvchi referatida “Gerbda 12 ta yulduz bor, chunki u bayroqdan olingan” deb yozdi.",
+   "payload": {
+    "options": [
+     "12 ta yulduz bayroqda; gerbda bitta sakkiz qirrali yulduz bor",
+     "Gerbda yulduz umuman yo‘q; yulduzlar faqat bayroqda tasvirlangan",
+     "Xatolik yo‘q — gerbda ham, bayroqda ham 12 ta yulduz bor",
+     "Gerbda 8 ta yulduz bor; bayroqda esa bitta sakkiz qirrali yulduz"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "12 ta besh qirrali yulduz — faqat bayroqda. Gerbda esa bitta sakkiz qirrali yulduz bo‘lib, uning ichida yarim oy va yulduz tasvirlangan.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1702,
+   "type": "fill_blank",
+   "stem": "Gerb yuqorisidagi yulduz ___ qirrali.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh",
+     "o‘n ikki",
+     "olti",
+     "sakkiz"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Sakkiz qirrali yulduz — davlatchilik tasdig‘i.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1877,
+   "type": "case",
+   "stem": "Bu harakat qanday baholanadi?",
+   "context": "Bir korxona o‘z mahsuloti qadog‘iga Davlat gerbi tasvirini tijorat belgisi sifatida tushirmoqchi va uni logotip bilan birlashtirmoqchi.",
+   "payload": {
+    "options": [
+     "Hokimlik ruxsati olingan bo‘lsa, tijorat maqsadida ishlatish mumkin",
+     "Faqat eksport mahsulotining yorlig‘ida ishlatilishi mumkin",
+     "Ruxsat etiladi — bu reklama erkinligi doirasidagi harakat",
+     "Davlat ramzini tijorat maqsadida buzib ishlatish — taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Davlat ramzlaridan foydalanish tartibi qonun bilan qat’iy belgilangan; ularni tijorat belgisi tarkibiga kiritish yoki o‘zgartirib ishlatish taqiqlanadi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2081,
+   "type": "single",
+   "stem": "Humo qushi nimaning ramzi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Baxt va erksevarlik",
+     "Harbiy qudrat",
+     "Moddiy boylik",
+     "Ilm-fan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Humo baxt, olijanoblik va erksevarlik ramzi.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2285,
+   "type": "single",
+   "stem": "Davlat bayrog‘i va Davlat gerbiga oid to‘g‘ri taqqoslashni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Bayroqdagi yulduzlar besh qirrali",
+     "Gerbdagi yulduz sakkiz qirrali",
+     "Ikkalasida ham yarim oy tasviri bor",
+     "Gerbda 12 ta yulduz bor"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. 4 noto‘g‘ri: 12 ta yulduz bayroqda, gerbda emas.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2407,
+   "type": "single",
+   "stem": "Davlat ramzlarini qabul qilish sanalari to‘g‘ri ko‘rsatilgan javobni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Bayroq — 18.11.1991",
+     "Gerb — 02.07.1992",
+     "Madhiya — 10.12.1992",
+     "Gerb — 08.12.1992"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. 8-dekabr — Konstitutsiya qabul qilingan sana, gerbniki emas.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2564,
+   "type": "single",
+   "stem": "Gerbdagi paxta va bug‘doy tasviri nimani anglatishini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Mehnat va farovonlik",
+     "Dehqonchilik an’analari",
+     "Harbiy g‘alaba",
+     "Yer boyligi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1, 2, 4 — to‘g‘ri. 3 noto‘g‘ri: gerbda harbiy g‘alaba ramzi yo‘q.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

@@ -1,0 +1,854 @@
+{
+ "items": [
+  {
+   "id": 1378,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 108-moddasi) Agar mehnat shartnomasida ish boshlanadigan kun belgilanmagan bo‘lsa, xodim shartnoma kuchga kirgan kundan keyingi ___ mehnat vazifalarini bajarishga kirishishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ish kunida",
+     "uch kun ichida",
+     "hafta ichida",
+     "o‘n kun ichida"
+    ]
+   }
+  },
+  {
+   "id": 1465,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 132-moddasi) Dilshod \"Baraka\" MChJga uch oylik dastlabki sinov sharti bilan ishga qabul qilindi. Sinovning ikkinchi oyida ish beruvchi sinov natijasini qoniqarsiz deb topdi va sabablarini ko‘rsatgan holda mehnat shartnomasini ertasi kuniyoq bekor qilmoqchi. Dilshod ogohlantirish muddatini qisqartirishga rozi emas. Ish beruvchi qanday yo‘l tutishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "sinov davri bo‘lgani uchun xodimni ogohlantirmasdan ertasi kuni bo‘shatishga haqli",
+     "kamida ikki hafta oldin yozma ogohlantirishi shart, sabablar ko‘rsatilishi shart emas",
+     "kamida uch kun oldin yozma ogohlantirishi shart, xodim rozi bo‘lmasa bu davr kamaymaydi",
+     "ogohlantirish o‘rniga kasaba uyushmasi qo‘mitasining roziligini olishi kifoya"
+    ]
+   }
+  },
+  {
+   "id": 1509,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 165-moddasi) Ish beruvchi xodim Nodira bilan mehnat shartnomasini uning malakasi yetarli bo‘lmaganligi tufayli bajarayotgan ishiga muvofiq emasligi munosabati bilan o‘z tashabbusiga ko‘ra bekor qilmoqchi. Ish beruvchi Nodirani kamida qancha muddat oldin yozma shaklda (imzo qo‘ydirib) ogohlantirishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "kamida ikki oy",
+     "kamida ikki hafta",
+     "kamida uch kun",
+     "kamida bir oy"
+    ]
+   }
+  },
+  {
+   "id": 1610,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 118-moddasi) Ishga qabul qilishga yo‘l qo‘yiladigan yosh to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 4",
+     "1, 4, 5"
+    ],
+    "statements": [
+     "1) umumiy qoidaga ko‘ra ishga qabul qilishga o‘n olti yoshdan yo‘l qo‘yiladi",
+     "2) o‘quvchilarni o‘qishdan bo‘sh vaqtida yengil mehnatga o‘n to‘rt yoshdan ota-onadan birining yozma roziligi bilan qabul qilishga yo‘l qo‘yiladi",
+     "3) o‘n besh yoshga to‘lmagan shaxs bilan madaniy-tomosha tashkilotida mehnat shartnomasini uning o‘zi imzolaydi",
+     "4) o‘n besh yoshga to‘lmagan shaxs bilan madaniy-tomosha tashkilotida shartnoma tuzish uchun vasiylik va homiylik organining ruxsati talab etiladi",
+     "5) o‘quvchilarni yengil mehnatga o‘n besh yoshdan ota-onadan birining yozma roziligi bilan qabul qilishga yo‘l qo‘yiladi"
+    ]
+   }
+  },
+  {
+   "id": 1651,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 173-moddasi) Ish beruvchidagi ish stajini ishdan bo‘shatish nafaqasining eng kam miqdori bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "uch yilgacha ish staji",
+     "uch yildan besh yilgacha ish staji",
+     "besh yildan o‘n yilgacha ish staji",
+     "o‘n besh yildan ortiq ish staji"
+    ],
+    "right": [
+     "o‘rtacha oylik ish haqining yuz foizi",
+     "o‘rtacha oylik ish haqining ikki yuz foizi",
+     "o‘rtacha oylik ish haqining ellik foizi",
+     "o‘rtacha oylik ish haqining yetmish besh foizi"
+    ]
+   }
+  },
+  {
+   "id": 1672,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 188-moddasi) Tungi vaqtdagi ishning davomiyligi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "1) soat 22-00 dan 6-00 gacha bo‘lgan vaqt tungi vaqt hisoblanadi",
+     "2) smenaning kamida yarmi tungi vaqtga to‘g‘ri kelsa, tungi ish keyinchalik ishlab berilmagan holda bir soatga qisqartiriladi",
+     "3) smenaning kamida uchdan bir qismi tungi vaqtga to‘g‘ri kelsa, smena ikki soatga qisqartiriladi",
+     "4) olti kunlik ish haftasidagi smenali ishlarda tungi ish davomiyligi kunduzgi ish davomiyligi bilan tenglashtiriladi",
+     "5) tungi vaqtda ishlashga maxsus qabul qilingan xodimlarning tungi smenasi jamoa shartnomasidan qat’i nazar bir soatga qisqartiriladi"
+    ]
+   }
+  },
+  {
+   "id": 1692,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 415 va 416-moddalari) O‘n sakkiz yoshgacha bo‘lgan xodim toifasini ish vaqtining eng ko‘p davomiyligi bilan moslashtiring (o‘quvchi bo‘lmagan xodimlar).",
+   "context": null,
+   "payload": {
+    "left": [
+     "16–18 yoshli xodimning haftalik ish vaqti",
+     "15–16 yoshli xodimning haftalik ish vaqti",
+     "16–18 yoshli xodimning besh kunlik haftadagi kunlik ishi",
+     "15–16 yoshli xodimning besh kunlik haftadagi kunlik ishi"
+    ],
+    "right": [
+     "24 soatdan oshmaydi",
+     "5 soatdan oshmaydi",
+     "36 soatdan oshmaydi",
+     "7 soatu 30 daqiqadan oshmaydi"
+    ]
+   }
+  },
+  {
+   "id": 1741,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 422-moddasi) 17 yoshli Jamshid \"Qurilish servis\" MChJda ishlaydi. Ishni davom ettirish uning sog‘lig‘iga ziyon yetkazishi mumkinligi aniqlandi. Quyidagilardan qaysi biri Jamshid bilan tuzilgan mehnat shartnomasini bekor qilishni talab qilishga haqli EMAS?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamshidning ota-onasidan biri",
+     "bolalar masalalari bo‘yicha komissiya",
+     "mehnatni muhofaza qilish ustidan davlat nazorati organi",
+     "mahalla fuqarolar yig‘inining raisi"
+    ]
+   }
+  },
+  {
+   "id": 1779,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 264-moddasi) Mehnatga haq to‘lashning vaqtbay tizimida tungi vaqtdagi ishning har bir soati uchun ___ yoki undan ortiq koeffitsiyent qo‘llaniladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1,2",
+     "2,0",
+     "1,5",
+     "1,25"
+    ]
+   }
+  },
+  {
+   "id": 1804,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 237-moddasi) Kodeksga muvofiq qonunchilikda belgilangan ijtimoiy ta’tillar jumlasiga quyidagilardan qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 4, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5"
+    ],
+    "statements": [
+     "1) o‘quv ta’tili",
+     "2) har yilgi asosiy uzaytirilgan ta’til",
+     "3) ish haqi saqlanmaydigan ta’til",
+     "4) ijodiy ta’til",
+     "5) homiladorlik va tug‘ish ta’tili"
+    ]
+   }
+  },
+  {
+   "id": 1805,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 262-moddasi) Xodim Jasurning soatlik tarif stavkasi 40 000 so‘m, mehnat sharoitlari normal. U bir kunda 3 soat ish vaqtidan tashqari ishladi va qo‘shimcha dam olish vaqti berilishini so‘ramadi. Jamoa shartnomasida yuqoriroq miqdor belgilanmagan. Ish beruvchi shu 3 soat uchun kamida qancha haq to‘lashi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "180 000 so‘m",
+     "200 000 so‘m",
+     "240 000 so‘m",
+     "120 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 1841,
+   "type": "case",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 417 va 418-moddalari) 17 yoshli Malika \"Nur\" MChJda buxgalter yordamchisi bo‘lib ishlaydi (ijodiy xodim yoki sportchi emas). Ish beruvchi Malikani har yilgi mehnat ta’tilidan chaqirib oldi va boshqa shaharga uch kunlik xizmat safariga yubordi; Malika ikkala holatga ham yozma rozilik bergan. Ish beruvchining harakatlarini baholang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ikkala harakat ham qonuniy, chunki xodimning yozma roziligi olingan",
+     "ta’tildan chaqirib olish qonuniy, xizmat safariga yuborish taqiqlangan",
+     "ikkala harakat ham taqiqlangan, xodimning roziligi ahamiyatga ega emas",
+     "xizmat safari qonuniy, ta’tildan chaqirib olish esa taqiqlangan"
+    ]
+   }
+  },
+  {
+   "id": 1889,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 183-moddasi) Ish vaqtining qisqartirilgan davomiyligi majburiy tartibda belgilanadigan xodimlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 5"
+    ],
+    "statements": [
+     "1) III guruh nogironligi bo‘lgan barcha xodimlar",
+     "2) o‘n sakkiz yoshga to‘lmagan xodimlar",
+     "3) o‘rindoshlik asosida ishlovchi barcha xodimlar",
+     "4) I va II guruh nogironligi bo‘lgan xodimlar",
+     "5) noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlar"
+    ]
+   }
+  },
+  {
+   "id": 1892,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 396-moddasi) Homilador ayollar va bolalari bor shaxslar mehnatini qo‘llashning o‘ziga xos xususiyatlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 4, 5",
+     "2, 3, 5"
+    ],
+    "statements": [
+     "1) o‘n olti yoshga to‘lmagan nogironligi bo‘lgan bolaning ota-onasidan birini ish vaqtidan tashqari ishga jalb qilish har qanday holatda taqiqlanadi",
+     "2) homilador ayol faqat o‘z yozma roziligi bilan tungi ishlarga jalb qilinishi mumkin",
+     "3) o‘n to‘rt yoshga to‘lmagan bolaning ota-onasidan biri faqat o‘z yozma roziligi bilan xizmat safariga yuborilishi mumkin",
+     "4) ish beruvchi bu xodimlarni tungi ishdan voz kechish huquqi to‘g‘risida xabardor qilishga majbur emas",
+     "5) uch yoshga to‘lmagan bolasi bor ayolni tungi ishga jalb qilish uchun xavf yo‘qligini tasdiqlovchi tibbiy xulosa talab etiladi"
+    ]
+   }
+  },
+  {
+   "id": 1904,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 408-moddasi) Malika bilan 2025-yil 1-sentabrdan 2026-yil 31-avgustgacha muddatli mehnat shartnomasi tuzilgan (yo‘q bo‘lgan xodim o‘rniga emas). Muddat tugashidan oldin Malika homilador ekanini tasdiqlovchi tibbiy ma’lumotnoma ilova qilib, yozma ariza berdi. Ish beruvchi qanday yo‘l tutishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "shartnoma muddatini homiladorlik, ta’til berilsa — ta’til oxirigacha uzaytiradi",
+     "shartnomani 31-avgustda muddati tugaganligi sababli bekor qilishga haqli",
+     "shartnomani o‘z-o‘zidan nomuayyan muddatga tuzilgan deb hisoblashi shart",
+     "shartnoma muddatini bola bir yoshga to‘lguniga qadar uzaytirishi shart"
+    ]
+   }
+  },
+  {
+   "id": 1914,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 217-moddasi) Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi ___ kalendar kunni tashkil etadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n sakkiz",
+     "yigirma bir",
+     "yigirma yetti",
+     "o‘ttiz"
+    ]
+   }
+  },
+  {
+   "id": 1999,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 244-moddasi) Mehnat to‘g‘risidagi qonunchilikda nazarda tutilgan mehnatga haq to‘lash sohasidagi asosiy kafolatlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "2, 3, 4",
+     "1, 3, 5"
+    ],
+    "statements": [
+     "1) ish haqini faqat ish beruvchining moliyaviy ahvoli barqaror bo‘lganda to‘lash",
+     "2) mehnatga natura shaklida haq to‘lanishini cheklash",
+     "3) teng qiymatli mehnat uchun erkaklar va ayollarga teng miqdorda haq to‘lanishini ta’minlash",
+     "4) xodimning ish haqidan ushlab qolish miqdorini cheklash",
+     "5) budjet tashkilotlari xodimlarining ish haqini faqat mehnat shartnomasida erkin belgilash"
+    ]
+   }
+  },
+  {
+   "id": 2011,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 263-moddasi) Maosh oladigan xodim Aziz (kunbay stavkasi 300 000 so‘m) ishlanmaydigan bayram kuni to‘liq kun ishladi va boshqa dam olish kuni berilishini so‘ramadi. Ichki hujjatlarda yuqoriroq miqdor belgilanmagan. Shu kun uchun Azizga maoshdan tashqari kamida qancha haq to‘lanishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "600 000 so‘m",
+     "450 000 so‘m",
+     "300 000 so‘m",
+     "150 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 2024,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 160-moddasi) Xodim nomuayyan muddatga tuzilgan mehnat shartnomasini ish beruvchini ___ oldin yozma shaklda ogohlantirgan holda bekor qilishga haqli.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n to‘rt kalendar kun",
+     "uch kalendar kun",
+     "o‘ttiz kalendar kun",
+     "yetti kalendar kun"
+    ]
+   }
+  },
+  {
+   "id": 2042,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 312-moddasi) Mehnat intizomini buzganligi uchun ish beruvchi qo‘llashga haqli bo‘lgan intizomiy jazo choralarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 5",
+     "2, 4, 5",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "1) hayfsan",
+     "2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima",
+     "3) quyi lavozimga uch oy muddatga o‘tkazish",
+     "4) navbatdagi mehnat ta’tilidan mahrum qilish",
+     "5) mehnat shartnomasini bekor qilish"
+    ]
+   }
+  },
+  {
+   "id": 2078,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 98-moddasi) Xodimlarni ommaviy ravishda ishdan bo‘shatish mezonlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "1) xodimlari soni yigirma nafar va undan ortiq bo‘lgan tashkilotni tugatish",
+     "2) o‘ttiz kalendar kun ichida ellik nafar va undan ortiq xodimning qisqarishi",
+     "3) oltmish kalendar kun ichida yuz nafar va undan ortiq xodimning qisqarishi",
+     "4) to‘qson kalendar kun ichida besh yuz nafar va undan ortiq xodimning qisqarishi",
+     "5) o‘ttiz kalendar kun ichida yigirma nafar xodimning qisqarishi"
+    ]
+   }
+  },
+  {
+   "id": 2089,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 9-moddasi) Kodeksda nazarda tutilgan muddatning so‘nggi kuni ishlanmaydigan kunga to‘g‘ri kelsa, qaysi kun muddat tugaydigan kun deb hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "undan keyin keladigan birinchi ish kuni",
+     "undan oldingi oxirgi ish kuni",
+     "ishlanmaydigan kunning o‘zi",
+     "undan keyin keladigan uchinchi ish kuni"
+    ]
+   }
+  },
+  {
+   "id": 2129,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 182-moddasi) Xodim uchun ish vaqtining normal davomiyligi besh kunlik yoki olti kunlik ish haftasida haftasiga ___ soatdan ortiq bo‘lishi mumkin emas.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘ttiz olti",
+     "qirq ikki",
+     "qirq sakkiz",
+     "qirq"
+    ]
+   }
+  },
+  {
+   "id": 2142,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 43-moddasi) Xodimlarning vakillari (shu jumladan kasaba uyushmalari) qaysi huquqlarga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 4, 5",
+     "3, 4, 5"
+    ],
+    "statements": [
+     "1) jamoa muzokaralarini olib borish, jamoa shartnomalarini tuzish va ularning bajarilishini nazorat qilish",
+     "2) ish beruvchining buyrug‘ini o‘z qarori bilan bekor qilish",
+     "3) vakolatli davlat organlariga xodimlarni ommaviy ravishda ishdan ozod etishni to‘xtatish to‘g‘risida takliflar kiritish",
+     "4) ish joylariga moneliksiz tashrif buyurish",
+     "5) ish beruvchining mansabdor shaxslariga intizomiy jazo qo‘llash"
+    ]
+   }
+  },
+  {
+   "id": 2203,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 358-moddasi) Payvandchi Rustam ish joyida ventilyatsiya buzilib, zaharli gaz to‘planganini ko‘rdi. U ish beruvchini darhol xabardor qilib, xavf bartaraf etilguniga qadar ishni bajarishni rad etdi; xavf haqiqatan mavjud ekani tasdiqlandi. Ishni bajarmagan davr uchun Rustamga qanday haq to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘rtacha ish haqi saqlanadi",
+     "tarif stavkasining uchdan ikki qismi",
+     "hech qanday haq to‘lanmaydi",
+     "tarif stavkasining yarmi to‘lanadi"
+    ]
+   }
+  },
+  {
+   "id": 2235,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 103-moddasi) Mehnat shartnomasi tushunchasiga ko‘ra xodim kelishuvda belgilangan mehnat vazifasini kimning rahbarligi va nazorati ostida shaxsan bajarish majburiyatini oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "kasaba uyushmasi qo‘mitasining",
+     "davlat mehnat inspektorining",
+     "mehnat jamoasi kengashining",
+     "ish beruvchining"
+    ]
+   }
+  },
+  {
+   "id": 2240,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 207-moddasi) Besh kunlik ish haftasida jamoa shartnomasi, ichki mehnat tartibi qoidalari va smenalarga bo‘linib ishlash jadvallari mavjud bo‘lmasa, ikkinchi dam olish kuni qaysi hujjatda belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "tarmoq jamoa kelishuvida",
+     "mehnat shartnomasida",
+     "mahalliy hokimning qarorida",
+     "davlat mehnat inspektorining ko‘rsatmasida"
+    ]
+   }
+  },
+  {
+   "id": 2344,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 160-moddasi) Bobur o‘z tashabbusi bilan ishdan bo‘shash to‘g‘risida ariza berdi. Ogohlantirish muddatining so‘nggi kuni soat 15:00 da (ish vaqti 18:00 da tugaydi) u arizasini chaqirib olishini yozma ma’lum qildi. Vaziyatni baholang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bobur arizani chaqirib ololmaydi, chunki muddatning so‘nggi kuni boshlangan",
+     "Bobur arizani chaqirib olishga haqli, shartnoma bekor qilinmaydi",
+     "arizani chaqirib olish uchun ish beruvchining yozma roziligi olinishi shart",
+     "arizani faqat muddatning dastlabki uch kunida chaqirib olish mumkin edi"
+    ]
+   }
+  },
+  {
+   "id": 2360,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 25-moddasi) Quyidagilardan qaysilari Kodeksda ish beruvchining majburiyati sifatida belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 5",
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) xodimlarni kasaba uyushmasiga a’zo bo‘lishga undash va badal to‘lashni talab qilish",
+     "2) xodimlarni mehnat shartnomasida shartlashilgan ish bilan ta’minlash",
+     "3) xodimlarni ularning birlashish huquqi to‘g‘risida xabardor qilish",
+     "4) ish haqini moliyaviy qiyinchilik bo‘lganda xodim roziligisiz kechiktirish",
+     "5) mehnat shartnomalarini “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat majmuida ro‘yxatga olish"
+    ]
+   }
+  },
+  {
+   "id": 2403,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 340-moddasi) Agar Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, xodim ish beruvchiga yetkazgan zarar uchun qaysi doirada moddiy javobgar bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "yetkazilgan zararning to‘liq miqdorida",
+     "o‘rtacha oylik ish haqining yarmi doirasida",
+     "o‘rtacha oylik ish haqi doirasida",
+     "uch oylik o‘rtacha ish haqi doirasida"
+    ]
+   }
+  },
+  {
+   "id": 2404,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 412-moddasi) O‘n sakkiz yoshgacha bo‘lgan shaxslarning mehnatini qo‘llash taqiqlanadigan ishlar sifatida 412-moddada bevosita ko‘rsatilganlarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "1) yer osti ishlari",
+     "2) kutubxonada kitoblarni tartiblash",
+     "3) spirtli ichimliklarni tashish va sotish",
+     "4) tungi kafe va klublardagi ishlar",
+     "5) ofisda hujjatlarni ro‘yxatga olish"
+    ]
+   }
+  },
+  {
+   "id": 2426,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 130-moddasi) Tashkilot bosh buxgalteri lavozimiga qabul qilinayotgan shaxs uchun dastlabki sinov muddati ko‘pi bilan qancha bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "olti oy",
+     "uch oy",
+     "bir yil",
+     "ikki oy"
+    ]
+   }
+  },
+  {
+   "id": 2476,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 313-moddasi) Ish beruvchi xodim Sherzod ishga uzrsiz kech kelganini aniqladi va intizomiy jazo qo‘llashdan oldin undan yozma tushuntirish talab qildi. Sherzod tushuntirish yozishdan bosh tortdi. Bu holat qanday oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "rad etish dalolatnoma bilan qayd etiladi va jazo qo‘llanishi mumkin",
+     "tushuntirish olinmaguncha intizomiy jazo qo‘llashga yo‘l qo‘yilmaydi",
+     "jazo faqat kasaba uyushmasi qo‘mitasining roziligi bilan qo‘llanishi mumkin",
+     "tushuntirishdan bosh tortishning o‘zi shartnomani bekor qilishga asos bo‘ladi"
+    ]
+   }
+  },
+  {
+   "id": 2489,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 270-moddasi) Navbatdagi to‘lov chog‘ida xodim Kamolaga 6 000 000 so‘m ish haqi hisoblandi. Undan sud ijro hujjati (aliment emas) bo‘yicha va qaytarilmagan xizmat safari bo‘nagi bo‘yicha ushlab qolishlar amalga oshirilmoqda. Shu to‘lovda ushlab qolinadigan umumiy summa ko‘pi bilan qancha bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 200 000 so‘m",
+     "1 800 000 so‘m",
+     "1 200 000 so‘m",
+     "3 000 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 2517,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 110-moddasi) Mehnat shartnomasi nomuayyan muddatga yoki ___ ko‘p bo‘lmagan muayyan muddatga (muddatli mehnat shartnomasi) tuzilishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh yildan",
+     "bir yildan",
+     "uch yildan",
+     "ikki yildan"
+    ]
+   }
+  },
+  {
+   "id": 2519,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 129-moddasi) Ishga qabul qilinganda quyidagilardan qaysilariga dastlabki sinov belgilanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 4, 5"
+    ],
+    "statements": [
+     "1) homilador ayol",
+     "2) tashkilot rahbari o‘rinbosari lavozimiga qabul qilinayotgan shaxs",
+     "3) o‘zi bilan olti oygacha muddatga mehnat shartnomasi tuzilayotgan xodim",
+     "4) ish beruvchi ilgari alohida asoslar bo‘yicha mehnat shartnomasini bekor qilgan va qaytadan qabul qilinayotgan shaxs",
+     "5) besh yoshli bolasi bo‘lgan ayol"
+    ]
+   }
+  },
+  {
+   "id": 2523,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 210-moddasi) Qaysi hollarda xodimni dam olish kunlari va ishlanmaydigan bayram kunlari uning roziligisiz ishga jalb etishga yo‘l qo‘yiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) baxtsiz hodisalarning oldini olish uchun",
+     "2) zilzila oqibatlarini bartaraf etish uchun",
+     "3) choraklik hisobot topshirish muddati yaqinlashganda",
+     "4) ish beruvchining mulkini nobud qilish yoki unga zarar yetkazishning oldini olish uchun",
+     "5) yirik buyurtmachining shoshilinch buyurtmasini bajarish uchun"
+    ]
+   }
+  },
+  {
+   "id": 2550,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 190-moddasi) Mehnat sharoitlari noqulay bo‘lmagan ishlarda ish vaqtidan tashqari ishning davomiyligi xodim uchun surunkasiga ikki kun davomida necha soatdan oshmasligi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ikki soatdan",
+     "olti soatdan",
+     "to‘rt soatdan",
+     "sakkiz soatdan"
+    ]
+   }
+  },
+  {
+   "id": 2562,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 393-moddasi) Ayollar mehnatini muhofaza qilish bo‘yicha qo‘shimcha choralar to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "1) ayollar uchun yo‘l qo‘yiladigan eng ko‘p normadan ortiq og‘ir yuklarni ko‘tarish va tashish taqiqlanadi",
+     "2) ayollarni har qanday tungi ishga jalb etish taqiqlanadi",
+     "3) ish beruvchi kasaba uyushma qo‘mitasi bilan kelishuvga ko‘ra ayollar mehnatidan foydalanish cheklanadigan ayrim ishlar ro‘yxatini belgilashga haqli",
+     "4) og‘ir yuklar bo‘yicha eng ko‘p yuklamalar uch tomonlama respublika komissiyasi bilan kelishilgan holda vazirliklar tomonidan belgilanadi",
+     "5) og‘ir yuklar bo‘yicha eng ko‘p yuklamalarni har bir ish beruvchi mustaqil belgilaydi"
+    ]
+   }
+  },
+  {
+   "id": 2579,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 253-moddasi) Ish haqini to‘lash muddatlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 4",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) ish haqi har yarim oyda bir martadan kam bo‘lmagan holda to‘lanadi",
+     "2) to‘lov kuni dam olish kuniga to‘g‘ri kelsa, ish haqi undan keyingi birinchi ish kunida to‘lanadi",
+     "3) oylik ish haqi ikki qismga bo‘lib to‘langanda qismlar orasidagi tanaffus, qoida tariqasida, o‘n olti kundan ko‘p bo‘lmaydi",
+     "4) ish haqining o‘z vaqtida to‘lanishi boshqa to‘lovlarni amalga oshirish navbatiga bog‘liq qilib qo‘yilishi mumkin",
+     "5) Vazirlar Mahkamasi ish haqi oyiga bir marta to‘lanadigan xodimlarning ayrim toifalarini belgilashi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 2606,
+   "type": "case",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 129-moddasi) \"Ilm-Fan\" MChJ 17 yoshli Sevara bilan (ijodiy xodim yoki sportchi emas) operator lavozimiga ikki oylik dastlabki sinov sharti bilan mehnat shartnomasi tuzdi. Sinov shartini baholang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "qonuniy, chunki sinov muddati umumiy uch oylik chegaradan oshmagan",
+     "qonunga xilof, o‘n sakkiz yoshga to‘lmaganlarga sinov belgilanmaydi",
+     "qonuniy, agar ota-onadan birining yozma roziligi olingan bo‘lsa",
+     "qonunga xilof, voyaga yetmaganlar uchun sinov bir oydan oshmasligi kerak"
+    ]
+   }
+  },
+  {
+   "id": 2608,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 218-moddasi) Davlat hokimiyati organlari va respublika ijro etuvchi hokimiyat organlari xodimlariga (qonunda uzoqroq ta’til belgilangan toifalardan tashqari) davomiyligi qancha bo‘lgan har yilgi asosiy uzaytirilgan ta’til beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘ttiz kalendar kun",
+     "yigirma yetti kalendar kun",
+     "yigirma bir kalendar kun",
+     "yigirma to‘rt kalendar kun"
+    ]
+   }
+  },
+  {
+   "id": 2640,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 112-moddasi) Quyidagi hollardan qaysilarida muddatli mehnat shartnomasi tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 5",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) vaqtinchalik (ikki oygacha) ishlarni bajarish vaqti uchun",
+     "2) mavsumiy ishlarni bajarish uchun",
+     "3) vaqtinchalik (olti oygacha) ishlarni bajarish vaqti uchun",
+     "4) ishlab chiqarish hajmini oldindan ma’lum bo‘lgan vaqtinchalik (uch yilgacha) kengaytirish bilan bog‘liq ishlar uchun",
+     "5) muqobil xizmatni o‘tash uchun yuborilgan fuqarolar bilan"
+    ]
+   }
+  },
+  {
+   "id": 2641,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 226-moddasi) Har yilgi asosiy mehnat ta’tilini olish huquqini beradigan ish stajiga quyidagilardan qaysilari kiritiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "3, 4, 5",
+     "1, 4, 5"
+    ],
+    "statements": [
+     "1) xodim uzrli sabablarsiz ishda bo‘lmagan vaqt",
+     "2) bolani ikki yoshga to‘lguniga qadar parvarishlash ta’tili vaqti",
+     "3) mehnat shartnomasi qonunga xilof bekor qilinib, xodim ishga tiklanganda majburiy progul vaqti",
+     "4) xodimning iltimosiga ko‘ra berilgan, ish yili davomida ikki haftadan oshmaydigan ish haqi saqlanmaydigan ta’til vaqti",
+     "5) ish yili davomida haqiqatda ishlangan vaqt"
+    ]
+   }
+  },
+  {
+   "id": 2654,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 409-moddasi) Ish beruvchi uch yoshgacha bolasi bor xodim Gulnora bilan mehnat shartnomasini o‘z tashabbusiga ko‘ra quyidagi asoslardan qaysi biri bo‘yicha bekor qilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "xodim majburiyatlarini bir marta qo‘pol ravishda buzganligi",
+     "tashkilot xodimlari soni yoki shtati o‘zgarganligi",
+     "xodimning malakasi yetarli emasligi sababli lavozimga nomuvofiqligi",
+     "tashkilot mulkdorining almashganligi"
+    ]
+   }
+  },
+  {
+   "id": 2675,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 416-moddasi) 16 yoshli kollej o‘quvchisi Javohir o‘quv yili davomida o‘qishdan bo‘sh vaqtida besh kunlik ish haftasida ishlaydi. Uning har kunlik ishi (smenasi) ko‘pi bilan qancha bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch soat",
+     "to‘rt soat",
+     "yetti soatu o‘ttiz daqiqa",
+     "ikki soatu o‘ttiz daqiqa"
+    ]
+   }
+  },
+  {
+   "id": 2677,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 266-moddasi) Ish beruvchiga ham, xodimga ham bog‘liq bo‘lmagan sabablarga ko‘ra bekor turib qolingan vaqt uchun xodimga qancha haq to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "tarif stavkasining kamida uchdan ikki qismi",
+     "o‘rtacha ish haqining to‘liq miqdori",
+     "tarif stavkasining kamida yarmi",
+     "o‘rtacha ish haqining yarmi miqdori"
+    ]
+   }
+  },
+  {
+   "id": 2780,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 106-moddasi) Mehnat shartnomasining shakli to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 5",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) mehnat shartnomasi bir xil kuchga ega bo‘lgan kamida ikki nusxada qog‘ozda yoki elektron shaklda tuziladi",
+     "2) elektron shakldagi mehnat shartnomasi “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat majmuida rasmiylashtiriladi",
+     "3) mehnat shartnomasini og‘zaki shaklda tuzishga ham yo‘l qo‘yiladi",
+     "4) mehnat shartnomasining barcha nusxalari ish beruvchida saqlanadi",
+     "5) ish beruvchida muhr bo‘lsa, mansabdor shaxsning shartnoma nusxalaridagi imzosi muhr bilan tasdiqlanadi"
+    ]
+   }
+  },
+  {
+   "id": 2803,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 185, 204 va 206-moddalari) Ish va dam olish vaqti turini Kodeksda belgilangan chegarasi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "olti kunlik ish haftasida normal har kungi ish (smena)",
+     "besh kunlik ish haftasida normal har kungi ish (smena)",
+     "smenalar oralig‘idagi har kungi dam olish",
+     "dam olish va ovqatlanish uchun tanaffus"
+    ],
+    "right": [
+     "o‘n ikki soatdan kam bo‘lmaydi",
+     "sakkiz soatdan oshmaydi",
+     "ko‘pi bilan ikki soat, kamida o‘ttiz daqiqa",
+     "yetti soatdan oshmaydi"
+    ]
+   }
+  },
+  {
+   "id": 2849,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 560-moddasi) Yakka tartibdagi mehnat nizosi turini sudga murojaat qilish muddati bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "ishga tiklash to‘g‘risidagi nizo",
+     "xodim ish beruvchiga yetkazgan moddiy zararni qoplash to‘g‘risidagi nizo",
+     "boshqa yakka tartibdagi mehnat nizolari",
+     "xodimga yetkazilgan ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi nizo"
+    ],
+    "right": [
+     "olti oy",
+     "muddat belgilanmaydi",
+     "uch oy",
+     "bir yil"
+    ]
+   }
+  }
+ ]
+}

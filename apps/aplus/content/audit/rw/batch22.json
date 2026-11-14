@@ -1,0 +1,1283 @@
+{
+ "batch": 22,
+ "questions": [
+  {
+   "id": 2073,
+   "type": "single",
+   "stem": "Nuqsonli tovarni oddiy tartibda almashtirish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 kun",
+     "14 kun",
+     "20 kun",
+     "7 kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "14-modda: 7 kun (oddiy), 20 kun (sifat tekshirish zarur bo‘lsa), 1 oy (ayni markali tovar yo‘q bo‘lsa), 2 oy (cho‘l va olis joylarda).",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2099,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, tovar bilan birga qanday hujjatlar berilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday hujjat berilishi shart emas",
+     "Xavfsizlik ko'rsatmasi va kafolat talonı",
+     "Faqat kassa cheki, boshqa hujjatsiz",
+     "Faqat texnik pasport, kafolatsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: tovar bilan kafolat taloni, texnik pasport va foydalanish ko'rsatmasi berilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2134,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, sotuvchi iste'molchidan 'majburiy' xizmat yoki qo'shimcha buyum sotib olishni talab qilishi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, paket taklif qilishi mumkin",
+     "Yo'q, bu taqiqlanadi",
+     "Faqat elektr jihozlar uchun",
+     "Faqat sug'urta bilan birga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: asosiy tovar bilan birga majburiy qo'shimcha xizmat sotib olishni talab qilish taqiqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2250,
+   "type": "single",
+   "stem": "Xizmat muddati ko‘rsatilmagan tovarlar uchun xavfsizlik kafolati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muddatsiz",
+     "2 yil",
+     "10 yil",
+     "5 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "12-modda: sotilgan paytdan boshlab 10 yil.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 12-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2310,
+   "type": "single",
+   "stem": "Iste’molchilar huquqlarini himoya qilish agentligi qaysi organ huzurida faoliyat yuritadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Bosh prokuraturasi",
+     "O‘zbekiston Respublikasi Adliya vazirligi",
+     "Monopoliyaga qarshi kurashish qo‘mitasi",
+     "Investitsiyalar va savdo vazirligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2350,
+   "type": "matching",
+   "stem": "Qonun modda va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "4-modda",
+     "12-modda",
+     "28-modda",
+     "29-modda"
+    ],
+    "right": [
+     "Sud himoyasi",
+     "Tovar xavfsizligi talabi",
+     "Moliyaviy xizmatlar",
+     "Iste'molchining 6 ta asosiy huquqi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "Iste'molchi qonunining asosiy moddalari va ularning mazmunini bilish imtihon uchun muhim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2370,
+   "type": "single",
+   "stem": "Kassa cheki bermay tovar sotish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — chek berish sotuvchining ixtiyoriga bog‘liq",
+     "Faqat BHM ning bir baravarigacha bo‘lgan kichik summada mumkin",
+     "Faqat dehqon bozorlarida va ko‘chma savdoda mumkin",
+     "Yo‘q — kassa yoki tovar chekisiz sotish taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "10-modda.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2374,
+   "type": "matching",
+   "stem": "Iste'molchi qonunidagi muddatlar jadvalini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "7 kun",
+     "10 kun",
+     "45 kun",
+     "7 kun"
+    ],
+    "right": [
+     "Tovarni almashtirish talabi",
+     "Masofadan savdoda qaytarish",
+     "Tuzatish (ta'mirlash) muddati (belgilanmagan holda)",
+     "Pul qaytarish talabi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "Iste'molchi qonuni: turli talablar uchun qonuniy muddatlar belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2397,
+   "type": "single",
+   "stem": "Nuqsonli tovar olganda iste'molchi qanday talablardan BIRINI tanlashga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat pul qaytarish — boshqa talablar qonunda nazarda tutilmagan",
+     "Faqat shu rusumdagi tovarga almashtirish, pulni qaytarmasdan",
+     "Narx kamaytirish, tuzatish, almashtirish yoki qaytarish",
+     "Faqat bepul tuzatish, narxni kamaytirish talab qilinmaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun 13-17-moddalar: iste'molchi o'zi tanlaydi — bepul tuzatish, almashtirish, narx kamaytirish yoki to'liq qaytarish.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2465,
+   "type": "fill_blank",
+   "stem": "Kafolat muddati ko‘rsatilmagan tovarda nuqson ___ oy ichida aniqlanishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "24",
+     "12",
+     "3",
+     "6"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6 oy.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2490,
+   "type": "single",
+   "stem": "Almashtirish kechiktirilganda har bir kun uchun penya qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tovar bahosining 0,5 %",
+     "Tovar bahosining 1 %",
+     "Tovar bahosining 5 %",
+     "Tovar bahosining 0,1 %"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "14-modda: 1 foiz. Tovarni topshirish kechiktirilganda esa 121-moddaga ko‘ra har bir vaqt birligi uchun 0,5 foiz.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2580,
+   "type": "single",
+   "stem": "Sotuvchi iste'molchiga noto'g'ri ma'lumot bersa qanday javobgarlik ko'radi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ogohlantiriladi",
+     "Ma'muriy va fuqarolik javobgarligi",
+     "Jinoiy javobgarlik",
+     "Hech qanday javobgarlik yo'q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: noto'g'ri yoki yashirilgan ma'lumot uchun sotuvchi ma'muriy va fuqarolik javobgarligi ko'radi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2621,
+   "type": "case",
+   "stem": "Akmal talab qo‘ya oladimi?",
+   "context": "Akmal maishiy texnika sotib oldi. Kafolat muddati chekda ko‘rsatilmagan. To‘rt oydan keyin texnika ishdan chiqdi.",
+   "payload": {
+    "options": [
+     "Ha — kafolat muddati ko‘rsatilmagan tovarda 6 oy ichida nuqson aniqlansa talab qilinadi",
+     "Faqat ta’mirlash so‘ray oladi — kafolat muddati yo‘q tovarda boshqa talablar qo‘yilmaydi",
+     "Faqat sud orqali, nuqson sotuvdan oldin paydo bo‘lganini ekspertiza tasdiqlasa talab qila oladi",
+     "Yo‘q — kafolat muddati ko‘rsatilmagan tovar bo‘yicha hech qanday talab qo‘yilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "13-modda 6 oylik muddatni belgilaydi.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2624,
+   "type": "single",
+   "stem": "Iste’molchining oltita asosiy huquqiga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Ma’lumot olish va tovar sifati",
+     "Xavfsizlik",
+     "Zararni qoplatish va sud himoyasi",
+     "Jamoat birlashmasi tuzish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-modda oltita asosiy huquqni belgilaydi.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2639,
+   "type": "single",
+   "stem": "Cho‘l va olis joylarda tovarni almashtirish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "1 oy",
+     "20 kun",
+     "2 oy"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "14-modda: 2 oy.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2652,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, oziq-ovqat tarkibidagi allergenlar haqida ma'lumot berishga majburmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q",
+     "Ha, majburiy",
+     "Faqat maxsus tovarlar uchun",
+     "Faqat import uchun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: oziq-ovqat tarkibi, allergenlar va saqlash shartlari to'liq ko'rsatilishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2666,
+   "type": "single",
+   "stem": "Kafolat muddati ko‘rsatilmagan tovarda nuqson qancha muddat ichida aniqlansa almashtiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "1 yil",
+     "6 oy",
+     "14 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "13-modda: 6 oy ichida.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2698,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, sotuvchi nuqsonli tovarni qancha muddat ichida almashtirib berishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 kun",
+     "7 kun",
+     "15 kun",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: tovarni almashtirish talabini sotuvchi 7 kun ichida bajarishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2724,
+   "type": "single",
+   "stem": "Ko‘chmas mulk uchun kafolat muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil",
+     "2 yil",
+     "1 yil",
+     "6 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "13-modda: 2 yil, agar shartnomada uzoqroq muddat ko‘rsatilmagan bo‘lsa.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2726,
+   "type": "single",
+   "stem": "Sotuvchi, ishlab chiqaruvchi va ijrochi qanday farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ikki taraf bor — sotuvchi va ishlab chiqaruvchi, ijrochi tushunchasi yo‘q",
+     "Sotuvchi tovarni sotadi, ishlab chiqaruvchi yaratadi, ijrochi xizmat ko‘rsatadi",
+     "Farqi yo‘q — uchalasi ham tovarni sotuvchi tadbirkorning turli nomlari",
+     "Sotuvchi va ishlab chiqaruvchi tovar bilan ishlaydi, ijrochi — sud ijrochisi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "1-modda uch tomonlama munosabatni belgilaydi.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2835,
+   "type": "single",
+   "stem": "Penyaning maksimal chegarasi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tovar bahosidan oshib ketmasligi shart",
+     "Chegara yo‘q — kechikkan har kun uchun",
+     "Tovar bahosining yarmidan oshmasligi",
+     "Tovar bahosining ikki baravarigacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Penya tovar bahosidan oshmaydi.",
+   "source_note": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun, joriy tahrir, 14 va 121-moddalar",
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2883,
+   "type": "matching",
+   "stem": "Iste'molchi da'vo turi va asosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Tovarni almashtirish",
+     "Pul qaytarish",
+     "Zarar qoplash",
+     "Ma'naviy zarar"
+    ],
+    "right": [
+     "Nuqsonli tovar sog'liqqa yoki mulkqa zarar yetkazsa",
+     "Asosiy nuqson, tuzatib bo'lmaydigan",
+     "Nuqsonli tovar aniqlanganda",
+     "Yolg'on ma'lumot yoki nuqsonli tovar stressiga"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "explanation": "Iste'molchi qonuni: da'vo turi nuqson og'irligiga va yetkazilgan zararga qarab belgilanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2980,
+   "type": "single",
+   "stem": "Iste'molchi qonuniga ko'ra, tovarni qaytarishda kimga murojaat qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ishlab chiqaruvchiga, sotuvchiga murojaat qilinmaydi",
+     "Sotuvchiga, importyorga yoki ishlab chiqaruvchiga",
+     "Faqat xo'jalik mahkamasiga da'vo arizasi bilan",
+     "Faqat sudga, oldin sotuvchiga murojaat qilmasdan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Iste'molchi qonuni: iste'molchi sotuvchi, import qiluvchi yoki ishlab chiqaruvchidan birini tanlashi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3002,
+   "type": "fill_blank",
+   "stem": "Tovar sotib olish chekini saqlash muhim, chunki u ___ isboti hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "to'lov",
+     "kafolat",
+     "shartnoma",
+     "murojaat"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Chek — tolov isboti va kafolat muddati hisobining boshlang'ich sanasini belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 12,
+   "pool": "practice",
+   "doc": "“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 7,
+   "type": "matching",
+   "stem": "Jazo turi va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Jarima",
+     "Ozodlikni cheklash",
+     "Ozodlikdan mahrum qilish",
+     "Umrbod ozodlikdan mahrum"
+    ],
+    "right": [
+     "Uydan chiqmaslik/ma'lum joylarga bormay",
+     "Hayot oxirigacha qamoq",
+     "Pul jazosi",
+     "Qamoqda saqlash"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     3,
+     1
+    ]
+   },
+   "explanation": "JK bo'yicha asosiy jazo turlari — eng yengildan og'irgacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 9,
+   "type": "single",
+   "stem": "Jinoiy jazoning nechta turi mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 ta",
+     "12 ta",
+     "6 ta",
+     "8 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "44-modda: jarimadan umrbod ozodlikdan mahrum qilishgacha 12 tur.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 44-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 33,
+   "type": "matching",
+   "stem": "Sherikchilik turi va ta'rifini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ijrochi",
+     "Tashkilotchi",
+     "Gij-gijlovchi",
+     "Yordamchi"
+    ],
+    "right": [
+     "Vosita, ma'lumot bergan shaxs",
+     "Boshqani jinoyatga undagan shaxs",
+     "Jinoyatni rejalashtirib, boshqaruvchi",
+     "Jinoyatni bevosita bajaruvchi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "JK: sherikchilik 4 turiga ko'ra javobgarlik belgilanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 54,
+   "type": "single",
+   "stem": "Jinoyatning qasddan sodir etilganligi va ehtiyotsizlik bilan qilinganidan qaysi biri og'irroq jazolanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ehtiyotsizlik",
+     "Qasd",
+     "Ikkalasi teng",
+     "Jazo belgilanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: qasd bilan sodir etilgan jinoyat ko'proq jazolanadi, chunki shaxs oqibatni bilgan holda harakat qilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 70,
+   "type": "single",
+   "stem": "Pora berish qaysi JK bo'limiga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxsga qarshi jinoyatlar (hayot va sog'liqqa qarshi)",
+     "Mansabdor shaxslar bilan bog'liq jinoyatlar (korrupsiya)",
+     "Mulkka qarshi jinoyatlar (talon-toroj va firibgarlik)",
+     "Jamoat tartibiga qarshi jinoyatlar (bezorilik va tartibsizlik)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: pora berish va olish — mansabdor shaxslar sodir etadigan korrupsion jinoyatlar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 139,
+   "type": "single",
+   "stem": "Muayyan lavozimdan yoki faoliyat bilan shug‘ullanish huquqidan mahrum qilish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yilgacha",
+     "10 yilgacha",
+     "Muddatsiz",
+     "3 yilgacha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "45-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 45-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 151,
+   "type": "single",
+   "stem": "Jinoiy javobgarlikdan ozod qiluvchi 'amnistiya' va 'afv' farqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham Prezident tomonidan bir guruh shaxslarga nisbatan qo'llaniladi",
+     "Amnistiya — qonun bilan bir guruh uchun; afv — Prezident tomonidan alohida shaxsga",
+     "Afv — qonun bilan ommaviy e'lon qilinadi; amnistiya — sud tomonidan alohida shaxsga",
+     "Amnistiya faqat og'ir jinoyatchilarga, afv esa faqat birinchi marta sudlanganlarga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK va Konstitut.: amnistiya — Oliy Majlis qonuni bilan shaxslar guruhiga; afv — Prezidentning individual qarori.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 180,
+   "type": "matching",
+   "stem": "4-3: Jinoyat og'irlik toifalari",
+   "context": null,
+   "payload": {
+    "left": [
+     "Engil jinoyat",
+     "O'rtacha og'ir",
+     "Og'ir jinoyat",
+     "O'ta og'ir jinoyat"
+    ],
+    "right": [
+     "5-10 yilgacha",
+     "2 yilgacha jazo",
+     "2-5 yilgacha",
+     "10 yildan ortiq"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "JK: toifalarning taxminiy jazo chegaralari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 196,
+   "type": "single",
+   "stem": "JK bo'yicha shaxsiy daxlsizlikka tajovuz — qaysi jinoyat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mulkka qarshi jinoyat",
+     "Shaxsga qarshi jinoyat",
+     "Mansabga qarshi",
+     "Jamoat tartibiga qarshi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: shaxsiy daxlsizlikka tajovuz (urib-so'kish, zorlash va h.k.) — shaxsga qarshi jinoyatlar bo'limi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 199,
+   "type": "single",
+   "stem": "O'zbekistonda o'lim jazosi qachon bekor qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2000-yil",
+     "2005-yil",
+     "2008-yil",
+     "2010-yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'zbekistonda o'lim jazosi 2008-yil 1-yanvardan rasman bekor qilinib, umrbod ozodlikdan mahrum qilish bilan almashtirilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 216,
+   "type": "single",
+   "stem": "Shartli hukm (uslovnoe osujdenie) nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hukm o'qilmaydi va sudlanganlik holati umuman vujudga kelmaydi",
+     "Hukm o'qiladi, lekin sinovdan o'tish muddati bilan kechiktiriladi",
+     "Tayinlangan ozodlikdan mahrum qilish jazosi jarima bilan almashtiriladi",
+     "Tayinlangan jazo jamoat ishlariga jalb qilish bilan almashtiriladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: shartli hukm — jazo o'qiladi, ammo sinovdan o'tish muddatida jinoyat sodir etilmasa ijro etilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 223,
+   "type": "fill_blank",
+   "stem": "JK bo'yicha jinoiy javobgarlik asosiy yoshi ___ .",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "14",
+     "18",
+     "12"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "JK 17-modda: jinoiy javobgarlik 16 yoshdan boshlanadi; ayrim jinoyatlar 14 yoshdan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 231,
+   "type": "single",
+   "stem": "JK bo'yicha jinoiy javobgarlik yoshining asosiy chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 yosh",
+     "16 yosh",
+     "18 yosh",
+     "12 yosh"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 17-modda: jinoiy javobgarlik 16 yoshdan; ayrim og'ir jinoyatlar uchun 14 yoshdan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 279,
+   "type": "single",
+   "stem": "Jamoat ishlari (kattalar uchun) eng ko‘pi bilan qancha muddatga tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "2 yil",
+     "1 yil",
+     "6 oy"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "47¹-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 47¹-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 310,
+   "type": "single",
+   "stem": "JK bo'yicha 'narkotik moddalar tarqatish' qanday jinoyat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Engil",
+     "O'ta og'ir",
+     "O'rtacha og'ir",
+     "Ma'muriy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: narkotik moddalarni tarqatish o'ta og'ir jinoyat — ko'p yillik qamoq jazosi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 343,
+   "type": "single",
+   "stem": "O‘g‘irlik uchun jazo qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "200–500 BHM jarima yoki 3 yilgacha ozodlikdan mahrum qilish",
+     "Faqat 100–300 BHM jarima, ozodlikdan mahrum qilish qo‘llanilmaydi",
+     "5 yildan 10 yilgacha ozodlikdan mahrum qilish, jarimasiz",
+     "10 yilgacha ozodlikdan mahrum qilish yoki 1000 BHM jarima"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "169-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 169-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 402,
+   "type": "single",
+   "stem": "Umrbod ozodlikdan mahrum qilish kimlarga qo‘llanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Ayollarga",
+     "18 yoshga to‘lmagan shaxslarga",
+     "60 yoshdan oshgan erkaklarga",
+     "Birinchi marta sudlanganlarga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "51-modda uch toifani istisno qiladi; birinchi marta sudlanganlik istisno emas.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 51-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 483,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "Sud 17 yoshli shaxsni og‘ir jinoyat uchun aybdor deb topdi va 15 yil ozodlikdan mahrum qilish jazosini tayinlamoqchi.",
+   "payload": {
+    "options": [
+     "Yo‘q — voyaga yetmaganlar uchun eng uzoq muddat 10 yil",
+     "Yo‘q — voyaga yetmaganlar uchun faqat 20 yil tayinlanishi mumkin",
+     "Ha — jinoyat o‘ta og‘ir bo‘lgani uchun cheklov qo‘llanilmaydi",
+     "Ha — umrbod ozodlikdan mahrum qilish ham tayinlanishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "82-modda 10 yillik chegarani belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 82-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 549,
+   "type": "fill_blank",
+   "stem": "Ozodlikdan mahrum qilishning eng uzoq muddati ___ yil.",
+   "context": null,
+   "payload": {
+    "options": [
+     "25",
+     "20",
+     "15",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "25 yil.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 50-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 577,
+   "type": "fill_blank",
+   "stem": "O'lim jazosi O'zbekistonda ___ -yildan bekor qilingan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2008",
+     "2003",
+     "2005",
+     "2010"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2008-yil 1-yanvardan o'lim jazosi bekor qilinib, umrbod qamoq bilan almashtirildi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 632,
+   "type": "single",
+   "stem": "Voyaga yetmaganlarga nisbatan jamoat ishlarining eng uzoq muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "240 soat",
+     "360 soat",
+     "120 soat",
+     "180 soat"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "82-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 82-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 645,
+   "type": "single",
+   "stem": "Jinoyat tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma’muriy javobgarlik to‘g‘risidagi kodeks bilan taqiqlangan, jamiyat uchun xavfli qilmish",
+     "Jamiyatda qabul qilingan axloq qoidalarini buzuvchi, aybli yoki aybsiz har qanday xatti-harakat",
+     "Har qanday qonunbuzarlik, u qaysi kodeks bilan taqiqlanganidan va aybdan qat’i nazar",
+     "Jinoyat kodeksi bilan jinoyat deb tan olingan, jamiyat uchun xavfli, aybga sazovor qilmish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "14-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 646,
+   "type": "single",
+   "stem": "Jinoyatni tayyorlash va urinib ko'rish (pokushenie) javobgarligi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday javobgarlik belgilanmagan",
+     "Tugatilgan jinoyatnikiga qaraganda past",
+     "Tugatilgan jinoyatnikiga to'liq teng",
+     "Tugatilgan jinoyatnikidan ikki barobar og'ir"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: tayyorlash va urinib ko'rish uchun jazo tugatilgan jinoyatdan pastroq — maqsad amalga oshmagan holat inobatga olinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 650,
+   "type": "single",
+   "stem": "Jinoyat kodeksi (JK) O'zbekistonda qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1994-yil 22-sentabr",
+     "1984-yil 22-sentabr",
+     "2001-yil 29-avgust",
+     "1995-yil 21-dekabr"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "O'zbekiston JK 1994-yil 22-sentabrda qabul qilingan va bir necha marta yangilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 678,
+   "type": "single",
+   "stem": "JK bo'yicha 'takroriy jinoyat' nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxsning birinchi marta, ilgari sudlanmagan holda jinoyat sodir etishi",
+     "Avval qamoqda o'tirib chiqgan shaxsning qaytadan jinoyat qilishi",
+     "Jazoni yengillashtiruvchi holat sifatida hisobga olinadigan qilmish",
+     "Jazosiz qoldiriladigan, bir xil moddadagi ikkinchi qilmish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: recidiv — oldin jinoiy jazo olgan shaxsning yana jinoyat sodir etishi; og'irlashtiruvchi holat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 702,
+   "type": "single",
+   "stem": "Amnistiya va afv etish nimasi bilan farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farqi yo‘q — ikkalasi ham Prezident tomonidan jarayonning istalgan bosqichida aniq shaxslarga nisbatan qo‘llaniladigan bir xil hujjat",
+     "Amnistiya — Senat qabul qiladigan umumiy hujjat, jarayonning istalgan bosqichida; afv etish — faqat sud hukmi bo‘lgan aniq shaxsga Prezident tomonidan",
+     "Ikkalasi ham Prezident vakolati: amnistiya — farmon bilan umumiy tarzda, afv etish — Oliy sud taqdimiga binoan aniq shaxsga nisbatan",
+     "Ikkalasi ham sud vakolati: amnistiya — Oliy sud Plenumi qarori bilan, afv etish — hukm chiqargan sud tomonidan aniq shaxsga nisbatan qo‘llaniladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 95 va 109-moddalari.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  }
+ ]
+}

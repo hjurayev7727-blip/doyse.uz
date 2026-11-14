@@ -1,0 +1,1269 @@
+{
+ "batch": 32,
+ "questions": [
+  {
+   "id": 110,
+   "type": "single",
+   "stem": "Qonunosti hujjatlarida qonun darajasida tartibga solinishi lozim masalalar bo‘yicha norma belgilash mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, VM roziligi bilan",
+     "Ha, Adliya vazirligi ruxsati bilan",
+     "Yo‘q — yo‘l qo‘yilmaydi",
+     "Ha, agar zarurat bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "11-modda: qonunosti hujjatlarida qonun hujjatlari darajasida tartibga solinishi lozim bo‘lgan masalalar bo‘yicha normalar belgilanishiga yo‘l qo‘yilmaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 136,
+   "type": "single",
+   "stem": "NHH loyihalarini kelishish qanday shaklda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Maxsus axborot tizimi orqali elektron shaklda",
+     "Tashkiliy yig‘ilishda og‘zaki muhokama orqali",
+     "Qog‘oz shaklda pochta orqali, imzo bilan",
+     "Har bir organ o‘zi tanlagan shaklda, erkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "30-modda: kelishish maxsus axborot tizimi orqali elektron shaklda amalga oshiriladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 30-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 214,
+   "type": "single",
+   "stem": "Vazirliklar NHH ni qabul qilingan kundan qancha muddatda Adliyaga topshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 kun",
+     "10 kun",
+     "5 kun",
+     "15 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "37-modda: qabul qilingan kundan 10 kun ichida davlat ro‘yxatidan o‘tkazish uchun topshiriladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 269,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "2 oy",
+     "15 kun",
+     "10 kun",
+     "30 kun"
+    ],
+    "right": [
+     "Portal muhokamasi eng kam muddati",
+     "Loyiha tayyorlashning eng kam muddati",
+     "Qonun loyihasi huquqiy ekspertizasi",
+     "Vazirlik hujjati ekspertizasi va ro‘yxati"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   "explanation": "21, 24 va 28-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 305,
+   "type": "single",
+   "stem": "Tadbirkorlikka yangi majburiyat yoki javobgarlik joriy etadigan hujjat qachon kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida 3 oydan keyin",
+     "Kamida 1 oydan keyin",
+     "Kamida 6 oydan keyin",
+     "E’lon qilingan kundan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "40-modda: bunday hujjatlar rasmiy e’londan kamida uch oy o‘tgach kuchga kiradi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 40-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 348,
+   "type": "single",
+   "stem": "Rasmiy e’lon qilinmagan qonun asosida shaxsni jazoga tortish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘q — mumkin emas",
+     "Ha, favqulodda holatda",
+     "Ha, agar qonun qabul qilingan bo‘lsa",
+     "Ha, sud qarori bilan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "38-modda: hech kim rasmiy e’lon qilinmagan qonun asosida hukm qilinishi, jazoga tortilishi, mol-mulkidan yoki biron-bir huquqidan mahrum qilinishi mumkin emas. E’lon qilish — qo‘llanishning majburiy sharti.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 395,
+   "type": "single",
+   "stem": "Qonun nechta bob va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 bob · 45 modda",
+     "8 bob · 58 modda",
+     "7 bob · 55 modda",
+     "10 bob · 62 modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 8 bob va 58 moddadan iborat (O‘RQ-682-son, 2021-yil 20-aprel).",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 532,
+   "type": "single",
+   "stem": "Qonun hujjatlariga quyidagilardan qaysi biri KIRMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiya",
+     "Vazirlar Mahkamasining qarorlari",
+     "Oliy Majlis palatalarining qarorlari",
+     "Qonunlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "7-modda: qonun hujjatlari — Konstitutsiya, qonunlar va palatalar qarorlari. VM qarorlari esa qonunosti hujjatlariga kiradi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 552,
+   "type": "single",
+   "stem": "Qonun loyihasi kiritilganda qanday hujjat majburiy tarzda tayyorlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Aholi o‘rtasida o‘tkazilgan ijtimoiy so‘rov natijalari va jamoatchilik fikri tahlili",
+     "Loyihani ishlab chiquvchi organning yillik moliyaviy hisoboti va byudjet ijrosi",
+     "Sud amaliyoti sharhi va Oliy sud Plenumi qarorlari bo‘yicha umumlashma",
+     "Xalqaro hujjatlar va xorijiy qonunchilik bilan tahliliy qiyosiy jadval"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "32-modda: bunday jadvalsiz kiritilgan qonun loyihasi ko‘rib chiqilmaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 32-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 887,
+   "type": "single",
+   "stem": "Vazirliklar va idoralar NHH qabul qilishiga oid to‘g‘ri qoidalarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Faqat vakolat berilgan taqdirda NHH qabul qilishi mumkin",
+     "Buyruqlar yakka tartibda rahbar tomonidan qabul qilinadi",
+     "Qo‘shma qarorlar tarzida ham qabul qilinishi mumkin",
+     "Tarkibiy bo‘linmalari va hududiy organlari ham NHH qabul qilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "14-modda: tarkibiy bo‘linmalar va hududiy organlar NHH qabul qilishga haqli emas — to‘rtinchi band noto‘g‘ri.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 888,
+   "type": "single",
+   "stem": "Vazirliklar va idoralarning NHH loyihalarini tayyorlash ishlarini kim muvofiqlashtiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi",
+     "Prezident Administratsiyasi",
+     "Vazirlar Mahkamasi",
+     "Oliy Majlis qo‘mitalari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "22-modda: bu ishlarni O‘zbekiston Respublikasi Adliya vazirligi muvofiqlashtiradi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 958,
+   "type": "single",
+   "stem": "NHH ga orqaga qaytish kuchi berish qaysi holatda TAQIQLANADI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jinoyat qonunchiligida, boshqa sohalarda ruxsat etiladi",
+     "Faqat soliq masalalarida, javobgarlik kuchaytirilsa ham emas",
+     "Javobgarlikni joriy etish yoki kuchaytirish nazarda tutilsa",
+     "Har doim taqiqlangan — hech qanday NHH orqaga qaytmaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "41-modda: umumiy qoida — orqaga qaytish kuchi yo‘q; javobgarlikni joriy etish/kuchaytirish yoki moddiy zarar yetkazish holatlarida esa orqaga qaytish kuchi berish taqiqlanadi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 41-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 959,
+   "type": "matching",
+   "stem": "Hujjat turi va uni imzolovchi shaxsni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘zbekiston Respublikasining qonuni",
+     "Qonunchilik palatasi qarori",
+     "Senat qarori",
+     "Vazirlar Mahkamasining qarori"
+    ],
+    "right": [
+     "Prezident",
+     "Senat Raisi",
+     "Bosh vazir",
+     "Palata Spikeri"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "explanation": "36-moddadagi jadval. Vazirlik hujjatini esa uni qabul qilgan organ rahbari imzolaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 960,
+   "type": "single",
+   "stem": "Vazirliklar va idoralar hujjatlarini ekspertizadan o‘tkazish va davlat ro‘yxatidan o‘tkazish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "45 kun",
+     "15 kun",
+     "10 kun",
+     "30 kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "28-modda: 30 kun, zarur bo‘lsa 15 kungacha uzaytiriladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 28-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1089,
+   "type": "single",
+   "stem": "Davlat ro‘yxatidan o‘tmagan hujjatga nisbatan qanday oqibatlar amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Huquqiy oqibatlarga olib kelmaydi",
+     "Ijtimoiy munosabatlarni tartibga sola olmaydi",
+     "Mansabdor shaxslar ma’muriy javobgar bo‘ladi",
+     "Rasmiy e’lon qilinishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "To‘rtinchisi noto‘g‘ri: rasmiy e’lon qilish faqat davlat ro‘yxatidan o‘tgan hujjatlar uchun mumkin.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1117,
+   "type": "single",
+   "stem": "NHH amal qilishini tugatadigan holatlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Belgilangan muddat tugaganida",
+     "Konstitutsiyaga muvofiq emas deb topilganda",
+     "O‘z kuchini yo‘qotgan deb topilganda",
+     "Bekor qilinganda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "45-modda to‘rt asosni ham sanaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 45-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1437,
+   "type": "single",
+   "stem": "Ekspertlarning xulosalari qanday xususiyatga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma’lumot uchun",
+     "Sud qarori kuchiga ega",
+     "Tavsiya xususiyatida",
+     "Majburiy ijro etiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda: ekspertlar baho berishda mustaqil, topshiriq bergan organning nuqtai nazari bilan bog‘liq bo‘lmaydi; xulosalar tavsiya xususiyatida.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1479,
+   "type": "fill_blank",
+   "stem": "Qonun ___ bob va 58 moddadan iborat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "8",
+     "6",
+     "10"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 8 bobdan iborat.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1552,
+   "type": "single",
+   "stem": "NHH loyihasini tayyorlash muddati kamida qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "2 oy",
+     "15 kun",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "21-modda: loyiha tayyorlash muddati kamida ikki oy (Prezident hujjatlarida boshqa muddat belgilanmagan bo‘lsa).",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1594,
+   "type": "fill_blank",
+   "stem": "NHH loyihasi portal muhokamasida kamida ___ kun turadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "30",
+     "7",
+     "15"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "24-modda: 15 kun.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1602,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Yangi qonunda ma’lum bir qoidabuzarlik uchun javobgarlik kuchaytirildi. Organ uni ilgari sodir etilgan hodisalarga ham tatbiq etmoqchi.",
+   "payload": {
+    "options": [
+     "Ha — qonun umumiy amal qiladi, shuning uchun avvalgi qilmishlarga ham tatbiq etiladi",
+     "Ha — agar sud ruxsat bersa, javobgarlikni kuchaytiruvchi norma orqaga qaytadi",
+     "Yo‘q — javobgarlikni kuchaytiruvchi normaga orqaga qaytish kuchi berilmaydi",
+     "Faqat bir yil ichida sodir etilgan qilmishlarga orqaga qaytish kuchi beriladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "41-modda bunday hollarda orqaga qaytish kuchi berishni to‘g‘ridan-to‘g‘ri taqiqlaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 41-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1605,
+   "type": "single",
+   "stem": "NHH ning makon bo‘yicha amal qilishi nima bilan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hujjat turi (qonun, qaror, buyruq) bilan",
+     "Hududdagi aholi soni va ma’muriy maqomi bilan",
+     "Uni qabul qilgan organning yurisdiksiyasi bilan",
+     "Adliya vazirligining alohida qarori bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "42-modda: makon bo‘yicha amal qilish qabul qilgan organning yurisdiksiyasi bilan belgilanadi; organ doirani cheklab qo‘yishi ham mumkin.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 42-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1674,
+   "type": "single",
+   "stem": "Milliy manfaatlarni ta’minlash maqsadlari, vazifalari va prinsiplarini qaysi hujjat belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Strategiya",
+     "Doktrina",
+     "Dastur",
+     "Konsepsiya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-modda: doktrina — O‘zbekistonning u yoki bu sohadagi milliy manfaatlarini ta’minlash maqsadlari, vazifalari, prinsiplari va asosiy yo‘nalishlarini belgilaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1705,
+   "type": "single",
+   "stem": "NHH kuchga kirishining umumiy qoidasi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Rasmiy e’lon qilingan kundan (hujjatda kechroq muddat ko‘rsatilmagan bo‘lsa)",
+     "Imzolanganidan 10 kun o‘tgach (hujjatda boshqa muddat ko‘rsatilganidan qat’i nazar)",
+     "Adliya organida davlat ro‘yxatidan o‘tkazilgan kundan (rasmiy e’lon qilinmasa ham)",
+     "Qabul qilingan kundan (rasmiy e’lon qilinishi va ko‘rsatilgan muddatdan qat’i nazar)"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "40-modda umumiy qoidani shunday belgilaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1708,
+   "type": "single",
+   "stem": "Davlat organi va tashkilotning maqomi, vazifalari va faoliyat tartibini qaysi hujjat belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qoidalar",
+     "Reglament",
+     "Nizom",
+     "Yo‘riqnoma"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "17-modda: nizom davlat organlari va tashkilotlarning, ular tarkibiy bo‘linmalarining maqomini, asosiy vazifalarini, huquq va majburiyatlarini, faoliyatini tashkil etish tartibini belgilaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1744,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "Vazirlik yangi tartibni belgilovchi buyruq qabul qildi, ammo uni Adliya vazirligida davlat ro‘yxatidan o‘tkazmadi. Buyruq asosida tadbirkorga jarima solindi.",
+   "payload": {
+    "options": [
+     "Ha — agar vazirlik veb-saytida e’lon qilingan bo‘lsa, davlat ro‘yxati talab qilinmaydi",
+     "Ha — buyruq vakolatli rahbar tomonidan qabul qilingani uchun darhol kuchga kiradi",
+     "Faqat sud tasdiqlasa qonuniy — sud qarori davlat ro‘yxatidan o‘tish o‘rnini bosadi",
+     "Yo‘q — davlat ro‘yxatidan o‘tmagan hujjat huquqiy oqibatlarga olib kelmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "37-modda: ro‘yxatdan o‘tmagan hujjatlar huquqiy oqibatlarga olib kelmaydi va ijtimoiy munosabatlarni tartibga sola olmaydi; mansabdor shaxslar ma’muriy javobgar bo‘ladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1771,
+   "type": "single",
+   "stem": "Normativ-huquqiy hujjatning uchta asosiy xususiyati qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Umummajburiylik",
+     "Huquqiy norma belgilashi",
+     "Rasmiy hujjat bo‘lishi",
+     "Muddatli bo‘lishi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Uchta xususiyat: umummajburiy, huquqiy norma belgilaydi/o‘zgartiradi/bekor qiladi, qonunchilikka muvofiq shakl va tartibda qabul qilingan rasmiy hujjat. Muddatlilik shart emas — 43-moddaga ko‘ra NHH odatda muddatsiz amal qiladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1836,
+   "type": "single",
+   "stem": "Kelishish muddatlari buzilganida kim shaxsan javobgar bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi va uning tegishli kompleks rahbari",
+     "Adliya vazirligi va uning huquqiy ekspertiza boshqarmasi",
+     "Loyihani ishlab chiquvchi organning mas’ul ijrochi xodimi",
+     "Muddatni buzishga yo‘l qo‘ygan manfaatdor davlat organining rahbari"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "31-modda: rahbar ijro intizomi doirasida shaxsan javobgar; umumiy nazoratni esa Vazirlar Mahkamasi amalga oshiradi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 31-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1844,
+   "type": "single",
+   "stem": "Davlat boshqaruvi organlarida NHH ijrosi monitoringi va tahlilini kim o‘tkazadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi",
+     "Hisob palatasi",
+     "Bosh prokuratura",
+     "Vazirlar Mahkamasi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "50-modda: Adliya vazirligi monitoring va tahlil o‘tkazadi, tushuntirishlar beradi, Prezident va VM uchun axborot-tahliliy hujjatlar tayyorlaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 50-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1916,
+   "type": "single",
+   "stem": "6-moddaga ko‘ra normativ-huquqiy hujjat turlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Konstitutsiya va qonunlar",
+     "Oliy Majlis palatalarining qarorlari",
+     "Prezident farmonlari va qarorlari, Vazirlar Mahkamasi qarorlari",
+     "Vazirliklar buyruqlari va mahalliy hokimiyat qarorlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda yetti turni sanaydi: Konstitutsiya, qonunlar, palatalar qarorlari, Prezident farmon va qarorlari, VM qarorlari, vazirlik/idora buyruq va qarorlari, mahalliy hokimiyat qarorlari.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1948,
+   "type": "single",
+   "stem": "Viloyat va tuman hokimi qarorlari hududiy Adliya bo‘linmasi tomonidan qancha muddatda ekspertizadan o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 kun",
+     "2 ish kuni",
+     "5 ish kuni",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "28-modda: hokim qarorlari — 5 ish kuni; xalq deputatlari Kengashi qarorlari esa 2 ish kuni.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 28-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2101,
+   "type": "single",
+   "stem": "Vazirlik qayta nomlansa, uning ilgarigi nomdagi hujjatlari bilan nima bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yangi nom bilan qayta qabul qilinishi shart",
+     "To‘liq hajmda amal qilishni davom ettiradi",
+     "Faqat bir yil amal qiladi, keyin bekor bo‘ladi",
+     "Darhol kuchini yo‘qotadi, yangidan chiqariladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15-modda: vazirlik qayta nomlansa, ilgarigi nomli hujjatlar nomlash o‘zgartirilguncha to‘liq hajmda amal qilishni davom ettiradi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2159,
+   "type": "single",
+   "stem": "Qonunning tartibga solish ta’sirini baholash qachon o‘tkazilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonun kuchga kirganidan 3 yil o‘tgach",
+     "Qonun kuchga kirganidan 1 yil o‘tgach",
+     "Qonun kuchga kirganidan 10 yil o‘tgach",
+     "Qonun kuchga kirganidan 5 yil o‘tgach"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "35-modda: qonun kuchga kirganidan 5 yil o‘tgach, mas’ul organlar va Oliy Majlis qo‘mitalari tashabbusiga ko‘ra baholash o‘tkazilishi mumkin.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 35-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2309,
+   "type": "single",
+   "stem": "NHH loyihalari jamoatchilik muhokamasi portalida kamida qancha muddat turadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kun",
+     "15 kun",
+     "1 oy",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "24-modda: portal muhokamasi muddati kamida o‘n besh kun. Kelib tushgan takliflar rad etilsa, ishlab chiquvchi sababini asoslashi shart.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2337,
+   "type": "single",
+   "stem": "NHH loyihasi qaysi tilda tayyorlanadi va qabul qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat tilida",
+     "Ikki tilda majburiy",
+     "Ishlab chiquvchi tanlaydi",
+     "Har qanday tilda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "21- va 33-moddalar: loyiha davlat tilida tayyorlanadi va qabul qilinadi; matnlar o‘rtasida tafovut bo‘lsa, davlat tilidagi matn qo‘llaniladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 21- va 33-moddalar",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2345,
+   "type": "fill_blank",
+   "stem": "Tadbirkorlikka yangi majburiyat joriy etadigan hujjat rasmiy e’londan kamida ___ oydan keyin kuchga kiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "1",
+     "2",
+     "6"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "40-modda: 3 oy.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2352,
+   "type": "single",
+   "stem": "Huquqiy eksperiment nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yangi sud amaliyotini sinash maqsadida sudlarga Oliy sud tomonidan tavsiyaviy tushuntirishlar berish va natijalarni umumlashtirish",
+     "NHH samaradorligini uning vaqtincha amal qilishini muayyan hududda va/yoki shaxslar doirasi bo‘yicha cheklagan holda o‘rganish",
+     "Qonun loyihasini jamoatchilik muhokamasiga qo‘yish va fuqarolar takliflarini portal orqali yig‘ib, loyihaga kiritish tartibi",
+     "Sud ishlarini kompyuterda modellashtirish orqali qonun loyihasining sud tizimiga yuklamasini oldindan hisoblash usuli"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "34-modda aynan shunday ta’rif beradi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 34-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2437,
+   "type": "single",
+   "stem": "Vazirlar Mahkamasining qarorini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident",
+     "Bosh vazir",
+     "Adliya vaziri",
+     "Senat Raisi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "36-modda: VM qarorining rasmiy matnini Bosh vazir tasdiqlaydi (imzolaydi).",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2512,
+   "type": "single",
+   "stem": "18-moddaga ko‘ra NHH lar o‘zaro nisbatiga oid to‘g‘ri qoidalarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Tafovut bo‘lsa — yuqori yuridik kuchga ega hujjat qo‘llaniladi",
+     "Teng kuchli hujjatlar orasida keyinroq qabul qilingani amal qiladi",
+     "Maxsus vakolatga ega vazirlik hujjati bir xil maqomdagi boshqa vazirlik hujjatidan yuqori turadi",
+     "Barcha ziddiyat va noaniqliklar davlat organi foydasiga talqin etiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "To‘rtinchisi noto‘g‘ri: ziddiyat va noaniqliklar inson foydasiga talqin etiladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2536,
+   "type": "single",
+   "stem": "NHH ning vaqt bo‘yicha amal qilishi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har yili parlament tomonidan qayta tasdiqlanadi, aks holda kuchini yo‘qotadi",
+     "Har doim 5 yil amal qiladi, matnida boshqacha izoh bo‘lsa ham",
+     "Matnida boshqacha izoh bo‘lmasa — muddatsiz amal qiladi",
+     "Har doim 10 yil amal qiladi, so‘ng avtomatik ravishda bekor bo‘ladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "43-modda: NHH, agar matnida boshqacha izoh berilmagan bo‘lsa, muddatsiz amal qiladi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 43-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2587,
+   "type": "single",
+   "stem": "Davlat organlarining ish tartibi va ma’muriy tartib-taomillarni amalga oshirish tartibini qaysi hujjat belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Doktrina",
+     "Nizom",
+     "Reglament",
+     "Konsepsiya"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "17-modda: reglament — davlat organlari va tashkilotlarning ish tartibini, shuningdek ma’muriy tartib-taomillarni amalga oshirish tartibini belgilaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2589,
+   "type": "single",
+   "stem": "Qonun, Prezident farmoni va VM qarori loyihalarining huquqiy ekspertizasi muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 kun",
+     "30 kun",
+     "5 kun",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "28-modda: asosiy muddat — 10 kun, qo‘shimcha o‘rganish talab qilinsa 5 kungacha uzaytirilishi mumkin.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 28-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2597,
+   "type": "single",
+   "stem": "Vazirlik NHH matnining elektron shakli rasmiy e’londan keyin qancha muddatda veb-saytda joylanishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Darhol",
+     "10 kun ichida",
+     "3 kun ichida",
+     "1 kun ichida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "38-modda: rasmiy e’lon qilinganidan keyin bir kun ichida rasmiy veb-saytlarda e’lon qilinishi shart.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2701,
+   "type": "single",
+   "stem": "17-moddaga ko‘ra NHH bilan tasdiqlanadigan hujjatlarga qaysilari kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Nizom va qoidalar",
+     "Yo‘riqnoma va reglament",
+     "Strategiya, konsepsiya va doktrina",
+     "Dastur (yo‘l xaritasi)"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "17-modda sakkiz turni sanaydi: nizom, qoidalar, yo‘riqnoma, reglament, strategiya, konsepsiya, doktrina, dastur (yo‘l xaritasi).",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2745,
+   "type": "single",
+   "stem": "Favqulodda holat joriy etilgan hududda NHH amal qilishini kim to‘xtatib turishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi",
+     "Mahalliy hokim",
+     "Vazirlar Mahkamasi",
+     "Prezident"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "45-modda: Prezident favqulodda holat joriy etilgan hududda amal qilayotgan NHH larni, agar ular favqulodda holat to‘g‘risidagi farmonga zid bo‘lsa, to‘xtatib turishga haqli.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 45-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2808,
+   "type": "single",
+   "stem": "Qonun hujjatlari loyihalarini manfaatdor organlar bilan kelishish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 ish kuni",
+     "5 ish kuni",
+     "3 ish kuni",
+     "10 ish kuni"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "30-modda: qonun hujjatlari loyihalari — 7 ish kuni; Prezident va VM hujjatlari — 3 ish kuni; vazirlik hujjatlari — 5 ish kuni; mahalliy hokimiyat qarorlari — 3 ish kuni.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 30-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2819,
+   "type": "single",
+   "stem": "Qaysi ekspertizalar majburiy hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ekologik va ilmiy-texnik",
+     "Iqtisodiy va moliyaviy",
+     "Huquqiy va korrupsiyaga qarshi",
+     "Ilmiy va lingvistik (til)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda: majburiy — huquqiy va korrupsiyaga qarshi ekspertiza. Iqtisodiy, moliyaviy, ilmiy, lingvistik, ekologik — ixtiyoriy.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2937,
+   "type": "single",
+   "stem": "Konstitutsiya, qonunlar va Prezident farmonlarining ijrosini butun hudud bo‘yicha kim tashkil etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi",
+     "Bosh prokuratura",
+     "Adliya vazirligi",
+     "Oliy Majlis"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "48-modda: Vazirlar Mahkamasi Konstitutsiya, qonunlar, Prezident farmonlari va VM qarorlarining butun hudud bo‘yicha ijrosini tashkil etadi va ta’minlaydi.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 48-modda",
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3017,
+   "type": "single",
+   "stem": "Normativ-huquqiy hujjat tushunchasi qanday ta’riflanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har qanday davlat organi chiqargan hujjat, jumladan yakka tartibdagi qarorlar, xatlar va individual ko‘rsatmalar",
+     "Faqat Oliy Majlis qabul qilgan qonun darajasidagi hujjat; Prezident va hukumat qarorlari NHH hisoblanmaydi",
+     "Mansabdor shaxs chiqargan har qanday buyruq, jumladan muayyan xodimga nisbatan shaxsiy tarkib bo‘yicha buyruq",
+     "Umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilash, o‘zgartirish yoki bekor qilishga qaratilgan rasmiy hujjat"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3-modda: NHH — qonunchilikka muvofiq qabul qilingan, umummajburiy davlat ko‘rsatmalari sifatida huquqiy normalarni belgilashga, o‘zgartirishga yoki bekor qilishga qaratilgan rasmiy hujjat.",
+   "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 164,
+   "type": "single",
+   "stem": "“Notariat to‘g‘risida”gi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1993-yil 2-sentabr",
+     "2013-yil 22-aprel",
+     "2001-yil 29-avgust",
+     "1996-yil 26-dekabr"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonun 1996-yil 26-dekabrda 343-I-son bilan qabul qilingan.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

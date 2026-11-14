@@ -1,0 +1,229 @@
+{
+ "items": [
+  {
+   "id": 32,
+   "verdict": "ok",
+   "issue": "Narxlar va muddat mahsulot faktlariga mos.",
+   "evidence": "Mahsulot faktlari: chegirma 04.10 23:59 da tugaydi, keyin 49 000/129 000; 10 variant, 75 ballik shkala (supabase/seed.sql). Huquqiy fakt yo'q."
+  },
+  {
+   "id": 7,
+   "verdict": "ok",
+   "issue": "Javob (I–3; II–2; III–1) va izoh 68-moddaga mos.",
+   "evidence": "https://lex.uz/docs/5534923 «Sudlar to‘g‘risida»gi Qonun 68-m.: Oliy sud — «камида ўн беш йиллик ... судья сифатида камида етти йиллик»; viloyat — «ўн йиллик ... икки йиллик»; tuman — «ўттиз беш ёшга тўлган ... етти йиллик»."
+  },
+  {
+   "id": 19,
+   "verdict": "ok",
+   "issue": "70 foiz, 4-modda — to‘g‘ri.",
+   "evidence": "https://lex.uz/docs/32913 4-m.: «ёшидан қатъи назар ... ойлик мансаб маошининг 70 фоизи миқдорида умрбод ойлик пул таъминоти»; sug‘urta — «йиллик мансаб маошига тенг суммада»."
+  },
+  {
+   "id": 33,
+   "verdict": "ok",
+   "issue": "Bot funksiyalariga mos.",
+   "evidence": "Kod: src/lib/bot/handler.ts — /dost, «+3 kun» va «ikkalangizga +7 kun», 20% elchi ulushi. Huquqiy fakt yo'q."
+  },
+  {
+   "id": 8,
+   "verdict": "ok",
+   "issue": "Konstitutsiya 95, 109-m. va JK 68, 76-m. to‘g‘ri.",
+   "evidence": "https://lex.uz/docs/6445145 Konstitutsiya 95-m. 7-band: Senat «Президентининг тақдимига биноан амнистия тўғрисидаги ҳужжатларни қабул қилиш»; 109-m. 23-band: Prezident «ҳукм қилинган шахсларни афв этади». JK 68, 76-m. nomlari mos (https://lex.uz/docs/111453)."
+  },
+  {
+   "id": 20,
+   "verdict": "fix",
+   "issue": "Javob to‘g‘ri, lekin izohda qaysi qonunning 11-moddasi ekani ko‘rsatilmagan — qonun nomi qo‘shildi.",
+   "text": "❗️ <b>Ko'p xato qilinadigan savol</b>\nPlatformada bu savolga faqat <b>25%</b> to'g'ri javob berdi. Siz-chi?\n\n<i>Birinchi marta saylangan Konstitutsiyaviy sud sudyasi qasamyodni qayerda qiladi?</i>\n\nA) Qonunchilik palatasining yalpi majlisida\nB) Konstitutsiyaviy sudning birinchi majlisida\nC) Senatning mazkur sudya saylangan majlisida\nD) Sudyalar oliy kengashining majlisida\n\n👇 Javob va izoh (bosing):\n<tg-spoiler>✅ C) Senatning mazkur sudya saylangan majlisida\n📖 «O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida»gi Konstitutsiyaviy qonun 11-moddasining uchinchi qismiga ko‘ra qasamyod Senatning aynan mazkur sudya saylangan majlisida qilinadi.</tg-spoiler>\n\n⏳ Imtihongacha 78 kun.",
+   "evidence": "https://lex.uz/docs/5391934 «Konstitutsiyaviy sud to‘g‘risida»gi KQ 11-m. 3-q.: «Қасамёд ... Сенатнинг мазкур судья сайланган мажлисида қилинади»."
+  },
+  {
+   "id": 34,
+   "verdict": "ok",
+   "issue": "Format va shkala seed.sql ga mos.",
+   "evidence": "supabase/seed.sql: 45 topshiriq (1–35 yopiq, 36–45 yozma a/b), 90 daqiqa, raw_max 100 → scale_max 75, C min 46. A+/A maksimal ball — uzbmb.uz «milliy sertifikat bo‘yicha ball berish tartibi»."
+  },
+  {
+   "id": 9,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/111453 JK 15-m.: «ижтимоий хавфи катта бўлмаган; унча оғир бўлмаган; оғир; ўта оғир жиноятларга бўлинади»."
+  },
+  {
+   "id": 21,
+   "verdict": "ok",
+   "issue": "Ro‘yxat amaldagi tahrirga mos; yagona to‘g‘ri javob C.",
+   "evidence": "https://lex.uz/docs/111453 JK 17-m. 2-q. (O‘RQ-829 tahr.): ro‘yxatda «164 — 166, 169-моддалари ... 277-моддасининг иккинчи ва учинчи қисмлари»; 109, 167 yo‘q."
+  },
+  {
+   "id": 35,
+   "verdict": "ok",
+   "issue": "Muammo yo‘q.",
+   "evidence": "Umumiy uslub maslahati; yozma javob avtomatik tekshiruvi mavjud (src/lib/grading-open.ts)."
+  },
+  {
+   "id": 10,
+   "verdict": "ok",
+   "issue": "To‘g‘ri; uzunliklar chegarada.",
+   "evidence": "https://lex.uz/docs/6257288 MK 188-m.: «Соат 22-00 дан то соат 6-00 гача»; 264-m.: «камида бир ярим баравар ... вақтбай тизимида ... 1,5 ёки ундан ортиқ коэффициент»."
+  },
+  {
+   "id": 22,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/111181 FK 139-m.: «не более трех лет. Если срок в доверенности не указан, она сохраняет силу в течение одного года»; chet el uchun notarial — «до ее отмены»."
+  },
+  {
+   "id": 36,
+   "verdict": "ok",
+   "issue": "Narx va kunlar izchil.",
+   "evidence": "Mahsulot faktlari: Sertifikatgacha 99 000 so‘m, imtihon kunigacha; 08.10 da imtihongacha 76 kun (boshqa postlar bilan izchil)."
+  },
+  {
+   "id": 11,
+   "verdict": "ok",
+   "issue": "118-m. (2025 tahriri) ga mos.",
+   "evidence": "https://lex.uz/docs/6257288 MK 118-m.: 16 yoshdan; 15 yoshdan — «ота-онадан бирининг ... ёзма розилиги»; 15 yoshgacha — madaniy-tomosha, OAV, sport, «ота-онанинг ҳар иккисининг ... розилиги ҳамда васийлик ва ҳомийлик органининг рухсати»."
+  },
+  {
+   "id": 23,
+   "verdict": "ok",
+   "issue": "Muddat uzilishi to‘g‘ri hisoblangan.",
+   "evidence": "https://lex.uz/docs/111453 JK 64-m.: «в) оғир жиноят ... — саккиз йил»; «б) унча оғир ... — тўрт йил»; «г) ўта оғир — ўн тўрт йил»; 4-q.: «оғир ёки ўта оғир жиноят содир этган шахс ... қасддан янги жиноят содир этса, муддатнинг ўтиши узилади»."
+  },
+  {
+   "id": 37,
+   "verdict": "ok",
+   "issue": "Misol 160-m. ga mos.",
+   "evidence": "https://lex.uz/docs/6257288 MK 160-m.: «ўн тўрт календарь кун»; «муддатнинг ўтиши ... аризаси олинганидан сўнг кейинги кунда бошланади»."
+  },
+  {
+   "id": 12,
+   "verdict": "fix",
+   "issue": "Izoh 200 belgida kesilgan («...koe») — Telegram chegarasiga moslab qayta yozildi; fakt to‘g‘ri. Eslatma: #10 (08.10) bilan deyarli bir xil mavzu (tungi ish haqi), 2 kun farq bilan.",
+   "poll": {
+    "correct": 1,
+    "options": [
+     "22:00–06:00; kamida 2 baravar",
+     "22:00–06:00; kamida 1,5 baravar",
+     "23:00–07:00; kamida 1,5 baravar",
+     "21:00–06:00; kamida 1,2 baravar"
+    ],
+    "explanation": "MK 188-moddasi: soat 22:00 dan 6:00 gacha — tungi vaqt. 264-modda: tungi ish uchun haq kamida bir yarim baravar (vaqtbay tizimda har soatga 1,5 yoki undan ortiq koeffitsiyent)."
+   },
+   "evidence": "https://lex.uz/docs/6257288 MK 188-m. (22:00–6:00) va 264-m. («камида бир ярим баравар ... 1,5 ёки ундан ортиқ коэффициент»)."
+  },
+  {
+   "id": 24,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/6257288 MK 160-m.: «ўн тўрт календарь кун олдин ... ёзма шаклда огоҳлантирган ҳолда»; «аризаси олинганидан сўнг кейинги кунда бошланади»."
+  },
+  {
+   "id": 38,
+   "verdict": "ok",
+   "issue": "Muammo yo‘q.",
+   "evidence": "Mahsulot faktlari: sinov 90 daqiqa (seed.sql duration_min 90). Huquqiy fakt yo'q."
+  },
+  {
+   "id": 13,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/111460 JPK 51-m.: 1) voyaga yetmaganlar, 3) sud tilini bilmaydiganlar, 4) «умрбод озодликдан маҳрум қилиш жазоси тайинланиши мумкин бўлган»; ijtimoiy xavfi katta bo‘lmagan jinoyat asos sifatida yo‘q."
+  },
+  {
+   "id": 25,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/6257288 MK 208-m.: «21 март — Наврўз байрами»; 263-m.: «маош оладиган ходимларга — ... маошдан ташқари кунбай ... ставкасининг камида бир ҳиссаси»."
+  },
+  {
+   "id": 39,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/111453 JK 17-m. 2-q.: ro‘yxatda 169-m. bor, 277-m. faqat 2–3-qismlari."
+  },
+  {
+   "id": 14,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/6257288 MK 217-m.: «Ҳар йилги асосий энг кам меҳнат таътилининг давомийлиги йигирма бир календарь кунни ташкил этади»."
+  },
+  {
+   "id": 26,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/4704 Iste’molchilar huquqlari to‘g‘risidagi Qonun 14-m.: «етти кунлик муддатда ... йигирма кун ичида ... бир ой ичида»; «товар баҳосининг бир фоизи миқдорида неустойка»; 12¹-m.: «0,5 фоизи миқдорида ... пеня»."
+  },
+  {
+   "id": 40,
+   "verdict": "ok",
+   "issue": "Muammo yo‘q.",
+   "evidence": "Kod: /elchi — har to‘lovdan 20% (pul yoki Premium). Huquqiy fakt yo'q."
+  },
+  {
+   "id": 15,
+   "verdict": "fix",
+   "issue": "Izoh 200 belgida kesilgan («...O‘zbekis») — qisqartirib to‘liq qilindi; javob (21 yosh) to‘g‘ri.",
+   "poll": {
+    "correct": 1,
+    "options": [
+     "18 yoshga to‘lgunga qadar AQSh fuqaroligidan chiqish haqida ariza bermasa",
+     "21 yoshga to‘lgunga qadar AQSh fuqaroligidan chiqishni rasmiylashtirmasa",
+     "Xorijda doimiy yashab, 3 yil davomida konsullik hisobiga turmasa",
+     "Hech qaysi holatda — u tug‘ilishidan O‘zbekiston fuqarosi hisoblanadi"
+    ],
+    "explanation": "«Fuqarolik to‘g‘risida»gi Qonun 25-m. «e» bandi: chet el fuqaroligini tug‘ilganlik bo‘yicha voyaga yetmaganda olgan shaxs 21 yoshgacha undan chiqishni rasmiylashtirmasa, fuqarolik yo‘qotiladi."
+   },
+   "evidence": "https://lex.uz/docs/4761984 «Fuqarolik to‘g‘risida»gi Qonun 25-m. «е»: «туғилганлик бўйича ... вояга етмаган ёшида олган бўлса ва йигирма бир ёшга тўлгунига қадар ... чиқишни расмийлаштирмаган бўлса»; «б» — 7 yil konsullik hisobi."
+  },
+  {
+   "id": 27,
+   "verdict": "ok",
+   "issue": "To‘g‘ri (480−160=320).",
+   "evidence": "https://lex.uz/docs/111453 JK 62-m. «в»: «мажбурий жамоат ишларининг тўрт соатига тенглаштириб ҳисоблайди»."
+  },
+  {
+   "id": 41,
+   "verdict": "ok",
+   "issue": "Interval va eslatma kodga mos.",
+   "evidence": "supabase/migrations/20260929000002_practice.sql: intervals [1,3,7,14,30]; src/app/api/cron/eslatma — 20:00 streak eslatmasi (10 savol)."
+  },
+  {
+   "id": 16,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/6445145 Konstitutsiya 25-m.: «Ўзбекистон Республикасида ўлим жазоси тақиқланади»; o‘lim jazosi 01.01.2008 dan bekor qilingan."
+  },
+  {
+   "id": 28,
+   "verdict": "ok",
+   "issue": "Kvorum, 143 ovoz, takroriy ovoz — to‘g‘ri.",
+   "evidence": "https://lex.uz/docs/4386848 Saylov kodeksi 78-m.: «депутатлар умумий сонининг камида учдан икки қисми»; 83-m.: «ҳозир бўлган ... эллик фоизидан кўпроғи»; 84-m.: «ана шу қўшма мажлиснинг ўзида такрорий овоз бериш»; takroriy saylov — 15 kun."
+  },
+  {
+   "id": 42,
+   "verdict": "ok",
+   "issue": "Muammo yo‘q.",
+   "evidence": "Mahsulot faktlari: Sertifikatgacha 99 000 so‘m, 10 variant; 14.10 da imtihongacha 70 kun (izchil)."
+  },
+  {
+   "id": 17,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/111460 JPK 237-m. ro‘yxati; 242-m. «Қамоққа олиш»; 243-m.: qamoqqa olish/uy qamog‘i prokuror roziligi bilan qo‘zg‘atilgan iltimosnoma bo‘yicha sud tomonidan qo‘llanadi."
+  },
+  {
+   "id": 29,
+   "verdict": "ok",
+   "issue": "To‘g‘ri; qolgan uchtasi og‘ir jinoyat.",
+   "evidence": "https://lex.uz/docs/111460 JPK 13-m.: «Жиноят кодекси 15-моддасининг иккинчи — тўртинчи қисмларида назарда тутилган жиноятлар ... судья томонидан якка тартибда»; hay’at — «судья ва икки нафар халқ маслаҳатчиси». JK 97-m. 1-q. 10–15 yil; 104-m. 2-q. 5–8; 166-m. 3-q. 5–10; 169-m. 3-q. 5–8 (https://lex.uz/docs/111453)."
+  },
+  {
+   "id": 43,
+   "verdict": "ok",
+   "issue": "To‘g‘ri.",
+   "evidence": "https://lex.uz/docs/111181 FK 139-m.: muddati ko‘rsatilmagan ishonchnoma — bir yil; eng uzoq — uch yil."
+  }
+ ]
+}

@@ -1,0 +1,1266 @@
+{
+ "batch": 30,
+ "questions": [
+  {
+   "id": 1974,
+   "type": "single",
+   "stem": "Milliy markaz qaysi hujjat asosida faoliyat yuritadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiya",
+     "PQ-4056 Nizom",
+     "Jinoyat kodeksi",
+     "Mehnat kodeksi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz PQ-4056 Nizom asosida faoliyat yuritadi (eng so'nggi tahrir).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2056,
+   "type": "single",
+   "stem": "Milliy markaz qanday davlat organlari bilan hamkorlik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sud va sudyalar oliy kengashi bilan",
+     "Adliya, Prokuratura, Ichki ishlar va boshqa organlar",
+     "Faqat moliya organlari va Markaziy bank bilan",
+     "Faqat ta’lim organlari va oliy o‘quv yurtlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz keng davlat organlari tizimi bilan hamkorlikda inson huquqlarini targ'ib qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2106,
+   "type": "fill_blank",
+   "stem": "Markazda ___ nafar boshqaruv xodimi ishlaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "25",
+     "33",
+     "41",
+     "55"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056 1-ilova: Markazda 41 nafar boshqaruv xodimi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2132,
+   "type": "single",
+   "stem": "Markazning nechta huquqi belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 ta",
+     "9 ta",
+     "11 ta",
+     "13 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056 Nizomi 3-bob: Markazning 9 ta huquqi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2183,
+   "type": "single",
+   "stem": "Milliy markaz moliyasi qayerdan ta'minlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat xalqaro tashkilotlar grantlaridan",
+     "Faqat davlat byudjetidan, loyihasiz",
+     "Davlat budjeti va xalqaro loyihalardan",
+     "Faqat xususiy homiylar mablag‘laridan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056: Markaz davlat budjeti va xalqaro hamkorlik loyihalaridan moliyalanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2325,
+   "type": "single",
+   "stem": "Markazning nechta vazifasi belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 ta",
+     "7 ta",
+     "9 ta",
+     "12 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056 Nizomi 2-bob: Markazning 7 ta asosiy vazifasi belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2367,
+   "type": "single",
+   "stem": "Inson huquqlari bo‘yicha Milliy markaz qachon tashkil etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2005-yil",
+     "2018-yil",
+     "1992-yil",
+     "1996-yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Markaz 1996-yilda tashkil etilgan; 2018-yil 10-dekabrdagi PQ-4056 bilan qayta tashkil etilgan.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2401,
+   "type": "fill_blank",
+   "stem": "Parij Prinsiplari ___ yilda qabul qilingan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1988",
+     "1991",
+     "1993",
+     "2000"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Parij Prinsiplari 1993-yilda BMT Bosh Assambleyasi tomonidan tasdiqlangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2417,
+   "type": "single",
+   "stem": "Milliy markazning strategik maqsadi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliqlarni oshirish va davlat daromadlarini ko‘paytirish",
+     "Inson huquqlari madaniyatini jamiyatda shakllantirish",
+     "Harbiy kuchni mustahkamlash va mudofaani rivojlantirish",
+     "Demografiyani yaxshilash va tug‘ilishni rag‘batlantirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markazning uzoq muddatli strategik maqsadi — inson huquqlari madaniyatini jamiyatda shakllantirishdir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2427,
+   "type": "fill_blank",
+   "stem": "Milliy markaz BMT inson huquqlari organlari uchun ___ tayyorlaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "soliq hisobotlari",
+     "milliy ma'ruzalar",
+     "qonun loyihalari",
+     "intizomiy choralar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Markaz BMT inson huquqlari konventsiyalari bo'yicha milliy ma'ruzalar tayyorlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2441,
+   "type": "matching",
+   "stem": "PQ-4056 nizom boblari va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "1-bob: Umumiy qoidalar",
+     "2-bob: Asosiy vazifalar",
+     "3-bob: Huquqlar",
+     "4-bob: Boshqaruv"
+    ],
+    "right": [
+     "Direktor va kengash",
+     "9 ta huquq ro'yxati",
+     "7 ta vazifa ro'yxati",
+     "Mustaqillik, hisob, moliyalashtirish"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "PQ-4056 Nizomi 4 bob: umumiy qoidalar, vazifalar, huquqlar va boshqaruv.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2455,
+   "type": "single",
+   "stem": "Markaz va Ombudsmanning asosiy farqi nimada?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ombudsman fuqaro shikoyati va parlament nazorati bilan, Markaz esa xalqaro majburiyatlar va monitoring bilan shug‘ullanadi",
+     "Farqi yo‘q — ikkalasi ham fuqaro shikoyatlari va xalqaro monitoring bilan bir xil darajada shug‘ullanadi",
+     "Markaz sud vakolatiga ega va shikoyatlar bo‘yicha majburiy qarorlar chiqaradi, Ombudsman esa faqat ta’lim beradi",
+     "Ombudsman xalqaro tashkilot vakili bo‘lib BMT oldida hisobot beradi, Markaz esa fuqaro shikoyatlarini ko‘radi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Markaz oddiy fuqarolarning individual shikoyatlari bilan ishlamaydi.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2466,
+   "type": "single",
+   "stem": "Milliy markaz qanday ma'ruzalar tayyorlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat yillik iqtisodiy ma'ruza Moliya vazirligi uchun",
+     "BMT shartnomalar organlari uchun muqobil/parallel ma'ruzalar",
+     "Faqat harbiy hisobotlar Mudofaa vazirligi uchun",
+     "Faqat soliq hisobotlari Soliq qo'mitasi uchun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz BMT shartnomalar organlari (Komitetlar) uchun mustaqil muqobil ma'ruzalar tayyorlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2480,
+   "type": "single",
+   "stem": "Markazning xalqaro hamkorlikdagi asosiy hamkori kim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BMT inson huquqlari organlari",
+     "NATO",
+     "OECD",
+     "Xalqaro savdo tashkiloti"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "PQ-4056: Markaz BMT inson huquqlari organlari, OHCHR va boshqa xalqaro tashkilotlar bilan hamkorlik qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2497,
+   "type": "single",
+   "stem": "Inson huquqlari Milliy markazi haqidagi Nizom qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2016-yil 10-dekabr",
+     "2018-yil 10-dekabr",
+     "2019-yil 15-yanvar",
+     "2020-yil 1-mart"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056 — Inson huquqlari Milliy markazi to'g'risidagi Nizom 2018-yil 10-dekabrda qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2669,
+   "type": "fill_blank",
+   "stem": "Milliy markaz ___ yilda tashkil etilgan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1992",
+     "1994",
+     "1996",
+     "2000"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "PQ-4056: Milliy markaz 1996-yilda tashkil etilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2690,
+   "type": "single",
+   "stem": "Milliy markaz qanday moliyalashadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xorijiy grantlardan",
+     "Davlat byudjetidan",
+     "Xususiy investitsiyalardan",
+     "Faqat xalqaro tashkilotlardan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz davlat byudjetidan moliyalanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2718,
+   "type": "single",
+   "stem": "Markaz boshqaruv xodimlarining soni qancha etib belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "51 nafar",
+     "41 nafar",
+     "31 nafar",
+     "21 nafar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Boshqaruv xodimlari — 41 nafar; texnik xodimlar bu songa kirmaydi.",
+   "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi NIZOM",
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2722,
+   "type": "single",
+   "stem": "Milliy markaz BMT inson huquqlari organlari bilan qanday munosabatda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday munosabat yo'q — BMT organlari bilan aloqa qilmaydi",
+     "Muqobil ma'ruzalar taqdim etadi, Komitetlar bilan hamkorlik qiladi",
+     "Faqat so'ralganda ma'lumot beradi, ma'ruza taqdim etmaydi",
+     "Faqat konferentsiyalarda qatnashadi, Komitetlar bilan ishlamaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz BMT organlariga muqobil ma'ruza taqdim etib, xalqaro darajada inson huquqlari monitoringida ishtirok etadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2741,
+   "type": "single",
+   "stem": "Milliy markazning asosiy vazifasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliq undirish va byudjet tushumlarini nazorat qilish",
+     "Inson huquqlarini targ'ib qilish, ta'lim va monitoring",
+     "Jinoiy ishlar ko'rish va hukm chiqarish",
+     "Xorijiy fuqarolarni ro'yxatdan o'tkazish va viza berish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markazning asosiy vazifasi — inson huquqlarini targ'ib qilish, huquqiy ta'lim va monitoring.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2755,
+   "type": "matching",
+   "stem": "NHRI talabi va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Mustaqillik",
+     "Plyuralizm",
+     "Keng vakolat",
+     "Hisobdorlik"
+    ],
+    "right": [
+     "Qonun va Oliy Majlis oldida javobgar",
+     "Turli aholi qatlamlarini ifodalash",
+     "Inson huquqlarining barcha sohalarini qamrab olish",
+     "Hukumatdan alohida faoliyat"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "Parij Prinsiplari: NHRI uchun belgilangan standartlar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2758,
+   "type": "single",
+   "stem": "Milliy markazning direktori maqomi nimaga tenglashtiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh vazir o'rinbosariga",
+     "Vazirga",
+     "Hokim yordamchisiga",
+     "Departament boshlig'iga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz direktori maqomi vazirga tenglashtirilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2810,
+   "type": "matching",
+   "stem": "Organ va uning asosiy vazifasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ombudsman",
+     "Inson huquqlari Milliy markazi",
+     "Sudlar",
+     "Prokuratura"
+    ],
+    "right": [
+     "Qonunlar ijrosi ustidan nazorat",
+     "Odil sudlovni amalga oshirish",
+     "Xalqaro majburiyatlar va milliy ma’ruzalar",
+     "Fuqaro shikoyatlari va parlament nazorati"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "Inson huquqlarini himoya qilish tizimidagi vazifalar taqsimoti.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2817,
+   "type": "single",
+   "stem": "Parij Prinsiplariga muvofiq NHRI qanday bo'lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hukumat tarkibida",
+     "Mustaqil, keng vakolatli, plyuralistik",
+     "Faqat hukumat uchun",
+     "Faqat xorijiy tashkilotlar uchun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Parij Prinsiplari (1993): milliy inson huquqlari institutlari mustaqil, keng vakolatli, plyuralistik bo'lishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2939,
+   "type": "single",
+   "stem": "Inson huquqlari Milliy markazi qachon tashkil etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1992",
+     "1996",
+     "2001",
+     "2008"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: Milliy markaz 1996-yilda O'zbekiston Respublikasi Prezidentining qarori bilan tashkil etilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 17,
+   "pool": "practice",
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 5,
+   "type": "single",
+   "stem": "FK X bo'limi nimani tartibga soladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yer munosabatlari (1031-1110-moddalar)",
+     "Intellektual mulk (1031-1110-moddalar)",
+     "Mehnat munosabatlari (1031-1110-moddalar)",
+     "Sug‘urta shartnomasi (914-947-moddalar)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "FK X bo'lim (1031-1110-moddalar): mualliflik huquqi, ixtiro, tovar belgisi va boshqa intellektual mulk.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 14,
+   "type": "single",
+   "stem": "Ergashma huquq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muallifning asarni o‘zgartirish va unga qo‘shimcha kiritish huquqi",
+     "Asarni boshqa tilga tarjima qilish va undan haq olish huquqi",
+     "Tasviriy san’at asari muallifining har bir keyingi sotuvdan haq olish huquqi",
+     "Asarni qayta nashr qilish va har bir nashrdan haq olish huquqi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "23-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 50,
+   "type": "single",
+   "stem": "Mualliflik huquqi asarni ro'yxatdan o'tkazmasdan ham amal qiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, ro'yxatdan o'tish majburiy — ro'yxatsiz huquq paydo bo'lmaydi",
+     "Ha, ro'yxatdan o'tish ixtiyoriy — huquq avtomatik paydo bo'ladi",
+     "Ha, lekin faqat 2 yil davomida — keyin ro'yxatdan o'tish majburiy",
+     "Yo'q, huquq faqat asar nashr qilingandan so'ng avtomatik paydo bo'ladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: mualliflik huquqi asarning yaratilishi bilan avtomatik paydo bo'ladi. Ro'yxat — ixtiyoriy (isbotlash qulayligi uchun).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 80,
+   "type": "single",
+   "stem": "Mualliflik huquqida 'moral rights' nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat mulkiy (pul) huquqlar — asardan foydalanish uchun haq olish",
+     "Nomulkiy (shaxsiy) huquqlar — mualliflikni tan olish, asarning daxlsizligi",
+     "Patent huquqi — ixtiro va foydali modelga bo‘lgan mutlaq huquq",
+     "Turdosh huquq — ijrochi va fonogramma tayyorlovchining huquqlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Mualliflik huquqi: 'moral rights' — nomulkiy huquqlar,譲 etib bo'lmaydi, muallif hayotida va vafotidan keyin ham saqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 159,
+   "type": "single",
+   "stem": "Mualliflik huquqi bilan bog'liq nizolar qayerda hal qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuraturada — protest tartibida, suddan tashqari",
+     "Sudda — fuqarolik, ma'muriy yoki jinoiy protsess",
+     "Faqat Adliya vazirligida — ma'muriy tartibda ko'riladi",
+     "Faqat JIMT (jamoaviy boshqaruv tashkiloti) hakamligida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: mualliflik huquqini buzish bo'yicha nizolar sud orqali — fuqarolik, ma'muriy yoki jinoiy ish sifatida hal qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 191,
+   "type": "single",
+   "stem": "Mualliflik shartnomasining ikki turi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Milliy va xalqaro — tuzilgan joyi va tomonlar fuqaroligiga ko‘ra",
+     "Pullik va bepul — muallifga haq to‘lanishi yoki to‘lanmasligiga ko‘ra",
+     "Muddatli va muddatsiz — huquqlar berilgan muddatning bor-yo‘qligiga ko‘ra",
+     "Mutlaq huquqlarni o‘tkazish va mutlaq bo‘lmagan huquqlarni o‘tkazish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "38-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 217,
+   "type": "single",
+   "stem": "Dasturiy ta'minot (kompyuter dasturi) mualliflik huquqi bilan himoyalanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, u patent bilan himoyalanadi",
+     "Ha, adabiy asar sifatida himoyalanadi",
+     "Faqat ro'yxatga olingandan keyin",
+     "Yo'q, umuman himoyalanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: kompyuter dasturlari adabiy asarlar sifatida mualliflik huquqi bilan himoyalanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 228,
+   "type": "fill_blank",
+   "stem": "Turdosh huquqlar muddati ___ yil.",
+   "context": null,
+   "payload": {
+    "options": [
+     "50",
+     "70",
+     "25",
+     "90"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "50 yil.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 54-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 257,
+   "type": "fill_blank",
+   "stem": "Mualliflik huquqi muallif hayoti davomida va vafotidan keyin ___ yil amal qiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "50",
+     "70",
+     "100",
+     "20"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: mualliflik huquqining umumiy muddati — muallif hayoti + 70 yil.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 280,
+   "type": "single",
+   "stem": "Mualliflik huquqlari qanday ikki turga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Milliy va xalqaro huquqlar",
+     "Doimiy va muddatli huquqlar",
+     "Asosiy va qo‘shimcha huquqlar",
+     "Shaxsiy nomulkiy va mulkiy huquqlar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18-modda shaxsiy nomulkiy (mualliflik, ism-sharif, oshkor qilish, obro‘ni himoya), 19-modda mulkiy (foydalanish va haq olish) huquqlarni belgilaydi.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 18 va 19-moddalar",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 281,
+   "type": "matching",
+   "stem": "Muddat va qo'llanish holatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Muallif hayoti + 70 yil",
+     "50 yil",
+     "Cheksiz",
+     "Asar yaratilgan paytdan"
+    ],
+    "right": [
+     "Shaxsiy mualliflik huquqlari (mualliflik nomini himoya)",
+     "Huquq paydo bo'lish vaqti",
+     "Umumiy mualliflik huquqi muddati",
+     "Turdosh huquqlar muddati (ijrochi, fonogramma)"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "Har bir turdagi huquqning o'z muddati bor.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 308,
+   "type": "single",
+   "stem": "Turdosh huquqlar subyektlari kimlar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kutubxonalar, arxivlar, muzeylar va ta’lim muassasalari",
+     "Faqat ijrochilar, fonogramma tayyorlovchilari subyekt emas",
+     "Ijrochilar, fonogramma tayyorlovchilari, efir va kabel tashkilotlari",
+     "Nashriyotlar, kitob do‘konlari va bosmaxonalar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "45-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 45-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 384,
+   "type": "single",
+   "stem": "Mualliflik huquqi obyekti bo‘LMAYDIGAN narsalarga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Rasmiy hujjatlar va ularning tarjimalari",
+     "Davlat ramzlari va belgilari",
+     "Xalq ijodiyoti asarlari",
+     "Kundalik axborot xususiyatidagi xabarlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-modda to‘rt guruhni ham istisno qiladi.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 399,
+   "type": "single",
+   "stem": "Mualliflik huquqining amal qilish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muallif hayoti + 50 yil",
+     "Muddatsiz",
+     "Muallif hayoti + 70 yil",
+     "Muallif hayoti + 25 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "35-modda: muallifning butun hayoti va vafotidan keyin 70 yil. Taxallus ostidagi yoki imzosiz asar — oshkor qilinganidan keyin 50 yil.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 35-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 441,
+   "type": "single",
+   "stem": "Kontrafakt nusxalar bilan nima qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muallifga bepul qaytariladi, sud qarorisiz, jarima undirilmasdan va yo‘q qilinmasdan",
+     "Bojxonada muddatsiz saqlanadi, musodara qilinmaydi va huquqbuzarga qaytariladi",
+     "Sud qarori bilan musodara qilinadi va yo‘q qilinadi yoki zarar o‘rnini qoplash hisobiga muallifga beriladi",
+     "Kim oshdi savdosida sotiladi va tushgan pul davlat byudjetiga to‘liq o‘tkaziladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "66-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 66-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 444,
+   "type": "single",
+   "stem": "Ijtimoiy mulk (public domain) nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kutubxona fondidagi asarlar — faqat o‘quvchilar bepul foydalanishi mumkin",
+     "Davlat mulkidagi asarlar — faqat davlat organlari ruxsat bilan foydalanadi",
+     "Mualliflik huquqi muddati tugagan asarlar — har kim erkin foydalanishi mumkin",
+     "Ro‘yxatga olinmagan asarlar — muallif ruxsatisiz har kim foydalanishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "37-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 490,
+   "type": "single",
+   "stem": "Sud belgilashi mumkin bo‘lgan kompensatsiya miqdori qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30 dan 15 000 BHM gacha",
+     "10 dan 1 000 BHM gacha",
+     "Chegara yo‘q",
+     "100 dan 5 000 BHM gacha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "65-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 65-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 506,
+   "type": "single",
+   "stem": "O'zbekiston WIPO (Butunjahon intellektual mulk tashkiloti) ga qachon a'zo bo'lgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1991",
+     "1992",
+     "1995",
+     "2001"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'zbekiston 1992-yilda WIPOga a'zo bo'lgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 546,
+   "type": "single",
+   "stem": "Asardan iqtibos keltirish qanday shartda mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umuman mumkin emas — har qanday iqtibos mualliflik huquqini buzadi",
+     "Ilmiy, tanqid va axborot maqsadlarida, muallif va manba ko‘rsatilgan holda",
+     "Faqat haq to‘lab, maqsaddan qat’i nazar, manba ko‘rsatmasdan",
+     "Faqat muallifning yozma roziligi bilan, har bir iqtibos uchun alohida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "26-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 26-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 581,
+   "type": "single",
+   "stem": "O'zbekiston JIMT (WIPO) ga qachon a'zo bo'lgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1990-yil",
+     "1991-yil",
+     "1995-yil",
+     "2000-yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'zbekiston 1991-yilda Jahon Intellektual Mulk Tashkiloti (WIPO/JIMT) ga a'zo bo'lgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 643,
+   "type": "single",
+   "stem": "Mualliflik shartnomasi qanday shaklda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yozma shaklda; davriy nashrlar uchun og‘zaki ham mumkin",
+     "Faqat elektron shaklda; davriy nashrlar uchun ham",
+     "Faqat notarial tasdiqlangan shaklda, istisnosiz",
+     "Faqat og‘zaki; davriy nashrlar uchun yozma shart"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "42-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 42-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 659,
+   "type": "single",
+   "stem": "Mualliflik huquqi qachon yuzaga keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Asar nashr etilgandan keyin — nashrgacha himoyalanmaydi",
+     "Asarni yaratish fakti bo‘yicha — rasmiyatchilik talab qilinmaydi",
+     "Davlat reyestrida ro‘yxatga olingandan keyin — ro‘yxatdan o‘tish shart",
+     "Notarial tasdiqdan keyin — asar notariusda tasdiqlanishi kerak"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "10-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 716,
+   "type": "fill_blank",
+   "stem": "Rasmiy davlat hujjatlari — qonunlar va standartlar mualliflik huquqi bilan ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "himoyalanadi",
+     "himoyalanmaydi",
+     "50 yil himoyalanadi",
+     "faqat davlat tomonidan himoyalanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: rasmiy hujjatlar (qonunlar, qarorlar, standartlar) mualliflik huquqidan ozod — erkin foydalanish mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 723,
+   "type": "matching",
+   "stem": "Huquq buzilishi va javobgarlik turini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Nusxa olish (piratlik)",
+     "Kommersiya maqsadida qo'llash",
+     "Plagiatorlik",
+     "Asarni buzish"
+    ],
+    "right": [
+     "Fuqarolik + ma'muriy javobgarlik",
+     "Nomulkiy huquq buzilishi — nomulkiy zarar",
+     "Daxlsizlik huquqi buzilishi",
+     "Jinoiy javobgarlik ham qo'shilishi mumkin"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "explanation": "Mualliflik huquqi: buzilish turiga qarab javobgarlik farqlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 726,
+   "type": "single",
+   "stem": "Shaxsiy maqsadda qaysi asarlarni reprografik takrorlash taqiqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday cheklov yo‘q — shaxsiy maqsadda har qanday asarni erkin nusxalash mumkin",
+     "Arxitektura asarlari, ma’lumotlar bazalari, EHM dasturlari, kitob va musiqa matnlarini",
+     "Faqat musiqa asarlarini, arxitektura va EHM dasturlarini esa erkin takrorlash mumkin",
+     "Barcha asarlarni, jumladan gazeta maqolalari va qisqa parchalarni ham istisnosiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "25-modda.",
+   "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 18,
+   "pool": "practice",
+   "doc": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

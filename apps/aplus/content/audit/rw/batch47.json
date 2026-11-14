@@ -1,0 +1,1294 @@
+{
+ "batch": 47,
+ "questions": [
+  {
+   "id": 1562,
+   "type": "matching",
+   "stem": "Konstitutsiyaviy modda va kafolatni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "34-modda",
+     "29-modda",
+     "30-modda",
+     "57-modda"
+    ],
+    "right": [
+     "Uyushish erkinligi — jamoat birlashmalar asos",
+     "So'z va fikr erkinligi",
+     "Fuqarolarning davlat ishlarida ishtirok etishi",
+     "OAV erkinligi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "Konstitutsiya: fuqarolik jamiyati faoliyatiga oid asosiy moddalar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1572,
+   "type": "single",
+   "stem": "Kasaba uyushmalari jamoat birlashmasi turiga kiradimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, kasaba uyushmalari jamoat birlashmasining bir turi",
+     "Yo'q, ular alohida qonun bilan tartibga solinadi",
+     "Ha, lekin ularga boshqa qoidalar qo'llanadi",
+     "Qisman"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonun: kasaba uyushmalari, yoshlar va xotin-qizlar tashkilotlari — barchasi jamoat birlashmalari hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1588,
+   "type": "fill_blank",
+   "stem": "Jamoat birlashmasiga a'zo bo'lish uchun ___ yoshdan bo'lish kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "16",
+     "18",
+     "21"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JB qonuni: 16 yoshdan a'zo bo'lish mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1598,
+   "type": "single",
+   "stem": "Jamoat birlashmasi a'zolari ularga nisbatan qanday javobgarlik hissida?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Birlashma majburiyatlari uchun shaxsiy mol-mulki bilan to'liq javob beradi",
+     "Shaxsiy mol-mulki bilan javob bermaydi (notijorat sifatida)",
+     "Faqat a'zolik badali miqdorida subsidiar javobgarlikni o'z zimmasiga oladi",
+     "Faqat ustav fondidagi ulushi doirasida solidar javobgar bo'ladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JB qonuni: notijorat tashkilot a'zolari odatda tashkilot majburiyatlari uchun shaxsiy mol-mulki bilan javob bermaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1747,
+   "type": "single",
+   "stem": "Kasaba uyushmalari jamoat birlashmalari qonuniga kiradimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, to'liq — kasaba uyushmalari uchun alohida qonun mavjud emas",
+     "Alohida qonun bilan (kasaba uyushmalari qonuni) tartibga solinadi",
+     "Faqat qisman — ro'yxatdan o'tkazish masalasi Mehnat kodeksi bilan",
+     "Umuman yo'q — ular davlat organlari tizimiga kiritilgan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Kasaba uyushmalari alohida qonun bilan tartibga solinadi, jamoat birlashmalari qonuni emas.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1789,
+   "type": "single",
+   "stem": "Jamoat birlashmasi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Diniy e'tiqodni birgalikda amalga oshirish maqsadida tuzilgan tashkilot — masjid, cherkov, diniy markaz va boshqa diniy muassasalar",
+     "Foyda olishni asosiy maqsad qilib qo'ygan tuzilma — mas'uliyati cheklangan jamiyat, aksiyadorlik jamiyati, xususiy korxona va boshqalar",
+     "Davlat tomonidan majburiy tartibda tashkil etilgan tuzilma — vazirlik, qo'mita, agentlik, hokimlik va boshqa davlat boshqaruvi organlari",
+     "Fuqarolarning ixtiyoriy birlashuvi natijasida vujudga kelgan tuzilma — siyosiy partiya, kasaba uyushmasi, ijodiy uyushma va boshqalar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1850,
+   "type": "single",
+   "stem": "Jamoat birlashmasi xorijiy mablag' olishi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, xorijiy mablag' olish umuman taqiqlangan",
+     "Ha, belgilangan tartibda ro'yxatdan o'tkazib",
+     "Faqat Prezident ruxsati bilan, soliq to'lab",
+     "Faqat BMT va uning ixtisoslashgan agentliklaridan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JB qonuni: xorijiy mablag' (grant) olish qonuniy, lekin hisobdorlik va ro'yxatga olish tartiblari qo'llaniladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1907,
+   "type": "fill_blank",
+   "stem": "Jamoat birlashmasini ro'yxatdan o'tkazish uchun ___ organiga murojaat qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "prokuratura",
+     "adliya",
+     "hokimiyat",
+     "soliq"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: davlat ro'yxatidan o'tish — Adliya vazirligi va uning hududiy boshqarmalari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1919,
+   "type": "single",
+   "stem": "Jamoat birlashmasiga a'zo bo'lish uchun yosh chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 yosh",
+     "16 yosh",
+     "18 yosh",
+     "21 yosh"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: jamoat birlashmasiga a'zo bo'lish uchun 18 yoshga to'lgan fuqaro bo'lish shart. Yoshlar tashkilotlarida 14 yosh.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2046,
+   "type": "single",
+   "stem": "Kasaba uyushmasi tuzish uchun kamida nechta a’zo kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 000",
+     "10 000",
+     "3 000",
+     "500"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-modda: kamida 3 000 a’zo.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2063,
+   "type": "single",
+   "stem": "Siyosiy partiyalarni chet eldan moliyalashtirish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, cheklovsiz — faqat mablag‘ miqdori Adliya vazirligiga ma’lum qilinadi",
+     "Yo‘q — taqiqlanadi; olingan mablag‘ qaytariladi yoki davlatga o‘tkaziladi",
+     "Faqat xalqaro tashkilotlardan — Markaziy saylov komissiyasi ruxsati bilan",
+     "Faqat grant shaklida — saylov kampaniyasiga sarflanmaslik sharti bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "18-modda.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2087,
+   "type": "matching",
+   "stem": "Jamoat birlashmasi turi va misolini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Kasaba uyushmasi",
+     "Yoshlar tashkiloti",
+     "Xotin-qizlar tashkiloti",
+     "Ijtimoiy harakat"
+    ],
+    "right": [
+     "Ayollar huquqlari va manfaatlarini himoya",
+     "Yoshlarni birlashtirish va rivojlantirish",
+     "Xodimlar huquqini himoya qilish",
+     "Bitta maqsad atrofida birlashgan guruh"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     0,
+     3
+    ]
+   },
+   "explanation": "Jamoat birlashmalari turli maqsadlar uchun tuzilishi mumkin — kasaba uyushmalaridan tortib ekologik harakatlargacha.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2116,
+   "type": "single",
+   "stem": "Xalqaro jamoat birlashmalari O'zbekistonda faoliyat ko'rsatishi uchun nima kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa — xabarnoma tartibida faoliyat boshlaydi",
+     "Adliya organlarida akkreditatsiya (ro'yxat)",
+     "Faqat Bosh prokuratura beradigan ruxsatnoma",
+     "Faqat Prezident farmoyishi bilan beriladigan ruxsat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JB qonuni: xalqaro NNTlar O'zbekistonda faoliyat ko'rsatish uchun Adliya vazirligi da ro'yxatdan o'tishi yoki akkreditatsiya olishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2143,
+   "type": "single",
+   "stem": "Jamoat birlashmalari qanday tashkilotlar hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat saylovlarda qatnashadigan siyosiy partiyalar va bloklar",
+     "Faqat xodimlar manfaatini himoya qiluvchi kasaba uyushmalari",
+     "Fuqarolarning ixtiyoriy, nodavlat, notijorat birlashmalari",
+     "Davlat tashkilotlarining filiali sifatida tuzilgan idoralar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun 1-modda: jamoat birlashmasi — fuqarolarning umumiy maqsad asosida ixtiyoriy tuzgan nodavlat, notijorat tashkiloti.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2189,
+   "type": "matching",
+   "stem": "Nazorat organi va vazifasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Adliya vazirligi",
+     "Prokuratura",
+     "Soliq organlari",
+     "Fuqarolar"
+    ],
+    "right": [
+     "Qonuniylikni nazorat qiladi",
+     "Moliyaviy faoliyatni tekshiradi",
+     "Jamoat nazorati — hisobot talab qilishi mumkin",
+     "Ro'yxat, ustav muvofiqligini nazorat qiladi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "JB qonuni: bir nechta organ birgalikda jamoat birlashmalarini nazorat qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2368,
+   "type": "single",
+   "stem": "Siyosiy partiyaning boshqa jamoat birlashmalaridan asosiy farqi nimada?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A’zolar soni — siyosiy partiya a’zolari soni boshqa birlashmalardan ko‘p bo‘lishi",
+     "Ro‘yxat organi — partiyalar Oliy sudda, boshqalar esa hokimliklarda ro‘yxatdan o‘tadi",
+     "Byudjeti — partiyalar faqat davlat byudjetidan moliyalashtirilishi",
+     "Maqsadi — davlat hokimiyati organlarini shakllantirishda ishtirok etish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "16-modda.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 3,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2384,
+   "type": "matching",
+   "stem": "Nazorat organi va vazifast moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Adliya vazirligi",
+     "Moliya organlari",
+     "Prokuratura",
+     "A'zolar yig'ilishi"
+    ],
+    "right": [
+     "Qonun buzilishini aniqlash va tergov",
+     "Ichki nazorat va hisobot",
+     "Moliyaviy faoliyat nazorati",
+     "Ustav va qonunchilikka muvofiqlikni nazorat"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "Jamoat birlashmalari bir nechta organ tomonidan nazorat qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2447,
+   "type": "fill_blank",
+   "stem": "Jamoat birlashmasi — fuqarolarning ___ asosida tuzilgan nodavlat tashkiloti.",
+   "context": null,
+   "payload": {
+    "options": [
+     "majburiy",
+     "ixtiyoriy",
+     "davlat buyrug'i",
+     "hukumat tashabbusi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 1-modda: jamoat birlashmasining asosiy belgisi — ixtiyoriylik, ya'ni fuqarolar o'z xohishi bilan birlashadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2448,
+   "type": "single",
+   "stem": "Jamoat birlashmasi faoliyatini kim to'xtatishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ularning o'zlari, umumiy yig'ilish qarori bilan",
+     "Sud yoki prokuror talab bilan (qonun buzilganda)",
+     "Har qanday davlat organi, hech qanday asos ko'rsatmasdan",
+     "Faqat Prezident, alohida farmon chiqarish orqali"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Jamoat birlashmalari qonuni: faoliyatni to'xtatish — sud qaroriga ko'ra, prokuratura da'vosi asosida.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2500,
+   "type": "single",
+   "stem": "Jamoat birlashmasi qachon tugatilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Istalgan vaqtda, Adliya organi qarori bilan",
+     "O'z ixtiyori bilan yoki sud qarori bilan",
+     "Faqat prokuratura talabi bilan, sudsiz",
+     "Faqat a'zolar qaror qilsa, sud orqali emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JB qonuni: tashkilot o'z ixtiyori bilan (a'zolar yig'ilishi) yoki qonun buzilishi sababli sud qaroriga asosan tugatiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2547,
+   "type": "matching",
+   "stem": "Ustav mazmuni va elementini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Nom va manzil",
+     "Maqsad va vazifalar",
+     "A'zolik tartibi",
+     "Moliya tartibi"
+    ],
+    "right": [
+     "Daromad va xarajat boshqaruvi",
+     "Nima uchun tuzilgani",
+     "Tashkilotni identifikatsiya qilish",
+     "Kimlar a'zo bo'lishi va qanday chiqish"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   "explanation": "Ustav — jamoat birlashmasining asosiy hujjati, unda barcha muhim qoidalar belgilanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2559,
+   "type": "single",
+   "stem": "Jamoat birlashmalari qonunining Konstitutsiyaviy asosi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaning 29-moddasi",
+     "Konstitutsiyaning 34-moddasi",
+     "Konstitutsiyaning 58-moddasi",
+     "Konstitutsiyaning 55-moddasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 34-moddasi: fuqarolar kasaba uyushmalari, siyosiy partiyalar va boshqa jamoat birlashmalarini tuzish huquqiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2728,
+   "type": "single",
+   "stem": "Jamoat birlashmasining faoliyatini kimlar nazorat qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Adliya vazirligi, boshqa organlar aralashmaydi",
+     "Faqat prokuratura, umumiy nazorat tartibida",
+     "Adliya, moliya va nazorat organlari birgalikda",
+     "Faqat a'zolar yig'ilishi va taftish komissiyasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: adliya organlari ustav muvofiqligini, moliya organlari esa moliyaviy faoliyatni nazorat qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2794,
+   "type": "single",
+   "stem": "Siyosiy partiya tuzish uchun qancha a’zo va nechta hududda vakillik talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 000 a’zo · 5 hudud",
+     "50 000 a’zo · 12 hudud",
+     "20 000 a’zo · 8 ta viloyat",
+     "5 000 a’zo · 3 hudud"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-modda.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2855,
+   "type": "single",
+   "stem": "Jamoat birlashmasi qaysi holda ro'yxatdan o'tishdan rad etilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Istalgan sababda, Adliya organining ixtiyoriga ko'ra",
+     "Qonunni buzuvchi maqsad yoki ustav qoidalari bo'lsa",
+     "Faqat siyosiy sababda, xavfsizlik xizmati xulosasi bilan",
+     "Faqat moliya muammosi — ustav fondi yetarli bo'lmasa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JB qonuni: ro'yxatdan rad etish faqat qonuniy asosda (qonunni buzuvchi maqsad, noto'liq hujjat) amalga oshirilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2922,
+   "type": "single",
+   "stem": "Jamoat birlashmalari to'g'risidagi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1990-yil 1-sentabr",
+     "1991-yil 15-fevral",
+     "1993-yil 26-aprel",
+     "1995-yil 21-dekabr"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun O'zbekiston mustaqilligining dastlabki yillarida — 1991-yil 15-fevralda 223-XII-son bilan qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2965,
+   "type": "fill_blank",
+   "stem": "Jamoat birlashmasini tuzish uchun kamida ___ nafar fuqaro kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "10",
+     "50",
+     "20"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "10 nafar.",
+   "source_note": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 33,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2,
+   "type": "single",
+   "stem": "Fuqarolar yig‘ini kengashi majlisi qanday davriylikda va qanday kvorumda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Chorakda kamida 1 marta · a’zolarning yarmidan ko‘pi",
+     "Oyda kamida 1 marta · a’zolarning kamida 2/3 qismi",
+     "Yiliga kamida 4 marta · a’zolarning uchdan bir qismi",
+     "Har hafta kamida 1 marta · barcha a’zolar ishtirokida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "22-modda: oyda kamida bir marta; kvorum — a’zolarning kamida 2/3 qismi. Qarorlar hozir bo‘lganlarning yarmidan ko‘prog‘i ovozi bilan qabul qilinadi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 174,
+   "type": "single",
+   "stem": "Fuqarolar yig‘ini qanday davriylikda chaqiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Zaruriyatga qarab chaqiriladi",
+     "Yarim yilda kamida 1 marta",
+     "Har oyda kamida bir marta",
+     "Har chorakda kamida 1 marta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "21-modda: har chorakda kamida bir marta; shuningdek fuqarolarning kamida 1/3 qismi tashabbusi bilan ham chaqirilishi mumkin.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 226,
+   "type": "single",
+   "stem": "Fuqarolar yig‘ini davlat hokimiyati organlari tizimiga kiradimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hokim qaroriga ko‘ra",
+     "Yo‘q — kirmaydi",
+     "Faqat shahar mahallalari kiradi",
+     "Ha, quyi bo‘g‘in sifatida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-modda: fuqarolar yig‘ini davlat hokimiyati organlari tizimiga kirmaydi va mahalliy ahamiyatga molik masalalarni mustaqil hal etishga haqli; davlat organlarining aralashuviga yo‘l qo‘yilmaydi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 593,
+   "type": "single",
+   "stem": "Qonun nechta bob va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 bob · 40 modda",
+     "5 bob · 33 modda",
+     "4 bob · 30 modda",
+     "3 bob · 25 modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun 5 bob va 33 moddadan iborat (O‘RQ-350-son, 2013-yil 22-aprel).",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1033,
+   "type": "single",
+   "stem": "Fuqarolar yig‘inida qatnashish uchun eng kam yosh qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "25",
+     "18",
+     "21"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "9-modda: tegishli hududda doimiy yashovchi 18 yoshga to‘lgan fuqarolar.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1038,
+   "type": "matching",
+   "stem": "Organ va uning kvorumini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Fuqarolar yig‘ini",
+     "Fuqarolar yig‘ini kengashi",
+     "Fuqarolar vakillari yig‘ilishi",
+     "Kengash qarori qabul qilinishi"
+    ],
+    "right": [
+     "Vakillarning kamida 2/3 qismi",
+     "Aholining yarmidan ko‘prog‘i",
+     "Hozir bo‘lganlarning yarmidan ko‘prog‘i",
+     "A’zolarning kamida 2/3 qismi"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     0,
+     2
+    ]
+   },
+   "explanation": "21 va 22-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1185,
+   "type": "single",
+   "stem": "Fuqarolar yig‘inida nechta asosiy komissiya tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 ta",
+     "10 ta",
+     "6 ta",
+     "8 ta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18-modda: sakkizta asosiy komissiya — yarashtirish; ma’rifat va ma’naviyat; ijtimoiy qo‘llab-quvvatlash; xotin-qizlar; voyaga yetmaganlar, yoshlar va sport; tadbirkorlik; ekologiya; jamoatchilik nazorati.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1264,
+   "type": "single",
+   "stem": "Fuqarolar yig‘ini vakolatli hisoblanishi uchun qancha ishtirok kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qatnashish huquqiga ega aholining yarmidan ko‘prog‘i",
+     "Hududda yashovchi barcha voyaga yetgan aholi",
+     "Qatnashish huquqiga ega aholining uchdan ikki qismi",
+     "Qatnashish huquqiga ega aholining uchdan bir qismi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "21-modda: yarmidan ko‘prog‘i hozir bo‘lsa. Fuqarolar vakillari yig‘ilishi esa vakillarning kamida 2/3 qismi hozir bo‘lganda vakolatli.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1829,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari fuqarolar yig‘ini komissiyalari qatoriga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Yarashtirish komissiyasi",
+     "Xotin-qizlar bilan ishlash bo‘yicha komissiya",
+     "Ekologiya va atrof-muhitni muhofaza qilish bo‘yicha komissiya",
+     "Jamoatchilik nazorati va iste’molchilar huquqlarini himoya qilish bo‘yicha komissiya"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "18-moddadagi sakkiztalik ro‘yxatning to‘rttasi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1911,
+   "type": "single",
+   "stem": "Komissiyalarga kim rahbarlik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Taftish komissiyasi raisi va fuqarolar yig‘ini kotibi birgalikda",
+     "Tuman hokimining vakili va hokimlik tomonidan tayinlangan xodimlar",
+     "Profilaktika inspektori va hududdagi ichki ishlar organi xodimlari",
+     "Qoida tariqasida fuqarolar yig‘ini raisi va uning maslahatchilari"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "18-modda: komissiyalarga rahbarlik, qoida tariqasida, rais va uning maslahatchilari tomonidan amalga oshiriladi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2198,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "Tuman hokimi mahalla fuqarolar yig‘ini qaroriga o‘zgartirish kiritishni buyurdi.",
+   "payload": {
+    "options": [
+     "Yo‘q — davlat organlarining aralashuviga yo‘l qo‘yilmaydi",
+     "Ha — hokim fuqarolar yig‘iniga nisbatan yuqori turuvchi organ",
+     "Faqat fuqarolar yig‘ini Kengashining roziligi bilan qonuniy",
+     "Faqat yozma shaklda rasmiylashtirilgan bo‘lsa qonuniy"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "8-modda: fuqarolar o‘zini o‘zi boshqarish organlari davlat hokimiyati tizimiga kirmaydi va ularning faoliyatiga aralashishga yo‘l qo‘yilmaydi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2445,
+   "type": "single",
+   "stem": "Taftish komissiyasi kimga hisobdor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolar yig‘ini Kengashiga",
+     "Faqat fuqarolar yig‘iniga",
+     "Tuman (shahar) hokimiga",
+     "Tuman adliya bo‘limiga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Taftish komissiyasi fuqarolar yig‘ini tomonidan saylanadi va faqat unga hisobdor; uning a’zolari boshqa organlarning a’zosi bo‘la olmaydi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 2-bob",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2503,
+   "type": "single",
+   "stem": "Fuqarolar yig‘ini raisining vakolat muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil",
+     "2,5 yil",
+     "Muddatsiz",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "23-modda: 5 yil; tartib saylov qonunchiligida belgilanadi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2513,
+   "type": "single",
+   "stem": "Fuqarolarning o‘zini o‘zi boshqarishning asosiy hududiy birligi qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaharcha",
+     "Mahalla",
+     "Qishloq",
+     "Tuman"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda: shaharlar, shaharchalar, qishloqlar va ovullardagi mahallalar — asosiy hududiy birlik.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2537,
+   "type": "single",
+   "stem": "Rais sog‘lig‘i sababli qancha muddat vazifasini bajara olmasa, vakolatlari muddatidan ilgari tugatiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "1 oy",
+     "3 oy",
+     "1 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "24-modda: 3 oy davomida bajara olmasa.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2762,
+   "type": "single",
+   "stem": "Fuqarolarning o‘zini o‘zi boshqarishi qanday ta’riflanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoat birlashmasi sifatida ro‘yxatdan o‘tgan fuqarolarning ixtiyoriy, notijorat faoliyati bo‘lib, Adliya organlari nazorati ostida amalga oshiriladi",
+     "Mahalliy davlat hokimiyatining quyi bo‘g‘ini sifatida hokim topshiriqlarini bajarish va davlat vazifalarini joylarda amalga oshirish faoliyati",
+     "Mahalliy ahamiyatga molik masalalarni milliy va ma’naviy qadriyatlardan kelib chiqib hal qilish bo‘yicha kafolatlangan mustaqil faoliyat",
+     "Davlat xizmatining alohida turi bo‘lib, uning xodimlari davlat byudjetidan haq oladigan va davlat organlariga bo‘ysunadigan faoliyat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-modda: Konstitutsiya va qonunlar bilan kafolatlanadigan mustaqil faoliyatdir.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2827,
+   "type": "fill_blank",
+   "stem": "Fuqarolar yig‘ini har chorakda kamida ___ marta chaqiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "3",
+     "2",
+     "1",
+     "4"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Chorakda kamida bir marta.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2838,
+   "type": "single",
+   "stem": "Fuqarolar yig‘inining maqomiga oid to‘g‘ri qoidalarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Yuridik shaxs huquqlaridan foydalanadi",
+     "O‘z nomi yozilgan muhrga ega",
+     "Vazirlar Mahkamasi belgilagan tartibda hisobga olinishi lozim",
+     "Davlat hokimiyati tizimiga kiradi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "To‘rtinchisi noto‘g‘ri — yig‘in davlat hokimiyati tizimiga kirmaydi.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 34,
+   "pool": "practice",
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 156,
+   "type": "matching",
+   "stem": "Lavozim va uni tayinlash tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Viloyat hokimi",
+     "Tuman hokimi",
+     "Tumanga bo‘ysunuvchi shahar hokimi",
+     "Viloyat hokimining o‘rinbosari"
+    ],
+    "right": [
+     "Hokim Prezident bilan kelishilgan holda tayinlaydi",
+     "Viloyat hokimi tayinlaydi, tuman Kengashi tasdiqlaydi",
+     "Prezident tayinlaydi, Kengash tasdiqlaydi",
+     "Tuman hokimi tayinlaydi, tuman Kengashi tasdiqlaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   "explanation": "2 va 21-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 35,
+   "pool": "practice",
+   "doc": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 205,
+   "type": "case",
+   "stem": "Prezident nima qila oladi?",
+   "context": "Xalq deputatlari viloyat Kengashi Prezident taqdim etgan hokim nomzodini uchinchi marta rad etdi.",
+   "payload": {
+    "options": [
+     "Hech narsa — Kengash hokimni o‘zi mustaqil ravishda saylaydi va tasdiqlaydi",
+     "Masalani hal qilishni Vazirlar Mahkamasiga topshiradi va uning qarorini tasdiqlaydi",
+     "Hokim vazifasini bajaruvchini tayinlaydi va Kengashni tarqatib yuborishga haqli",
+     "Faqat Kengashga yangi nomzod taqdim etadi, Kengashni tarqatib yuborishga haqli emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-modda: 3 marta rad etilganda Prezident v.b. tayinlash va Kengashni tarqatib yuborish huquqiga ega; 3 oy ichida yangi saylov o‘tkaziladi.",
+   "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 3,
+   "document_id": 35,
+   "pool": "practice",
+   "doc": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 341,
+   "type": "single",
+   "stem": "Qonun nechta bob va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 bob · 29+ modda",
+     "9 bob · 40 modda",
+     "6 bob · 32 modda",
+     "5 bob · 25 modda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonun 7 bob va 29 dan ortiq moddadan iborat (913-XII-son, 1993-yil 2-sentabr).",
+   "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 35,
+   "pool": "practice",
+   "doc": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 538,
+   "type": "single",
+   "stem": "Sessiya chaqirish haqida deputatlar qancha vaqt oldin xabardor qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 kun",
+     "3 kun",
+     "7 kun",
+     "1 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-modda: sessiya ochilishidan kamida 3 kun oldin.",
+   "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 35,
+   "pool": "practice",
+   "doc": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 595,
+   "type": "single",
+   "stem": "Viloyat va Toshkent shahar hokimi qanday tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tegishli Kengash saylaydi va Prezident tasdiqlaydi",
+     "Bosh vazir tayinlaydi va Oliy Majlis Senati tasdiqlaydi",
+     "Vazirlar Mahkamasi tayinlaydi va Kengash tasdiqlaydi",
+     "Prezident tayinlaydi va tegishli Kengash tasdiqlaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-modda: Prezident partiya guruhlari bilan maslahatlashgach nomzodni Kengashga taqdim etadi; Kengash deputatlar umumiy sonining ko‘pchilik ovozi bilan tasdiqlaydi.",
+   "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 35,
+   "pool": "practice",
+   "doc": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

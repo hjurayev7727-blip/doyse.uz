@@ -1,0 +1,1360 @@
+{
+ "batch": 42,
+ "items": [
+  {
+   "id": 362,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddasini so‘ragan, javob stemga bog‘liq emas; qonunning 12-moddasidagi huquq va burchlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) O‘zbekiston Respublikasi aholisining tabiatni muhofaza qilish sohasidagi huquq va majburiyatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) aholi o‘z salomatligini atrof muhitning zararli ta’siridan muhofaza qilish huquqiga ega",
+      "2) aholi tabiatni muhofaza qilish bo‘yicha jamoat tashkilotlariga birlashish huquqiga ega",
+      "3) aholi atrof tabiiy muhitning ahvoliga doir axborotlarni faqat davlat organining ruxsati bilan olishi mumkin",
+      "4) aholi tabiiy resurslardan oqilona foydalanishi va ekologiya talablariga rioya etishi shart",
+      "5) qulay tabiiy muhitda yashash huquqi faqat voyaga yetgan fuqarolarga tegishli"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "12-modda: aholi «qulay tabiiy muhitda yashash, o‘z salomatligini atrof muhitning zararli ta’siridan muhofaza qilish huquqiga ega», «jamoat tashkilotlariga birlashish, … axborotlarni talab qilish va olish huquqiga ega» hamda «tabiiy resurslardan oqilona foydalanishi … ekologiya talablariga rioya etishi shart» (1, 2, 4 to‘g‘ri). 3 xato: axborotni talab qilish va olish aholining o‘z huquqi, hech qanday ruxsat sharti yo‘q. 5 xato: bu huquq O‘zbekiston Respublikasi aholisining barchasiga tegishli.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 12-modda: «…qulay tabiiy muhitda yashash, o‘z salomatligini atrof muhitning zararli ta’siridan muhofaza qilish huquqiga ega»; «…tabiiy resurslardan oqilona foydalanishi, … ekologiya talablariga rioya etishi shart»"
+  },
+  {
+   "id": 367,
+   "action": "rewrite",
+   "reason": "Qo‘riqxona rejimi bu qonunda tartibga solinmagan (alohida qonun), stemda modda yo‘q; 45-moddaning chiqindilarni poligonlarda ko‘mish shartiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Chiqindilarni qayta ishlash, ularni poligonlarda ko‘mib tashlash va saqlash davlat ekologik ___ ijobiy xulosasi bo‘lgan taqdirda amalga oshiriladi.",
+    "payload": {
+     "options": [
+      "nazoratining",
+      "ekspertizasining",
+      "monitoringining",
+      "sertifikatining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "45-modda: «Chiqindilarni qayta ishlash, ularni poligonlarda ko‘mib tashlash va saqlash davlat ekologik ekspertizasining ijobiy xulosasi bo‘lgan taqdirda amalga oshiriladi». Ekologik nazorat (29-modda) va monitoring (28-modda) xulosa beruvchi tartib emas, kuzatuv va tekshiruv vositalari; ekologik sertifikat (46-modda) xom ashyo va mahsulotlarga taalluqli.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 45-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 45-modda: «Chiqindilarni qayta ishlash, ularni poligonlarda ko‘mib tashlash va saqlash davlat ekologik ekspertizasining ijobiy xulosasi bo‘lgan taqdirda amalga oshiriladi»"
+  },
+  {
+   "id": 435,
+   "action": "rewrite",
+   "reason": "Qonunga bog‘lanmagan baholovchi savol (manbasiz); Konstitutsiyaning 49-moddasidagi Orolbo‘yi normasiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 49-moddasi) Davlat qaysi mintaqaning ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar ko‘radi?",
+    "payload": {
+     "options": [
+      "Zarafshon vodiysi",
+      "Farg‘ona vodiysi",
+      "Mirzacho‘l",
+      "Orolbo‘yi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Konstitutsiyaning 49-moddasi: «Davlat Orolbo‘yi mintaqasining ekologik tizimini muhofaza qilish hamda tiklash, mintaqani ijtimoiy va iqtisodiy jihatdan rivojlantirish yuzasidan choralar ko‘radi». Zarafshon, Farg‘ona vodiysi va Mirzacho‘l Konstitutsiyada alohida tilga olinmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 49-modda: «Davlat Orolbo‘yi mintaqasining ekologik tizimini muhofaza qilish hamda tiklash … choralar ko‘radi»"
+  },
+  {
+   "id": 439,
+   "action": "rewrite",
+   "reason": "Eski Konstitutsiya raqamlari (49, 50) bo‘yicha savol, 2023-yilgi tahrirga mos emas; amaldagi 49-modda mazmuni bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 49-moddasi) Ushbu moddaga oid quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) har kim qulay atrof-muhitga, uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega",
+      "2) davlat shaharsozlik faoliyati sohasida jamoatchilik nazoratini amalga oshirish uchun shart-sharoitlar yaratadi",
+      "3) shaharsozlik hujjatlarining loyihalari faqat mahalliy Kengash deputatlari muhokamasidan o‘tkaziladi",
+      "4) davlat barqaror rivojlanish prinsipiga muvofiq ekologik muvozanatni saqlash bo‘yicha chora-tadbirlarni amalga oshiradi",
+      "5) fuqarolarning atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lish majburiyati aynan shu moddada belgilangan"
+     ],
+     "options": [
+      "3, 5",
+      "1, 3",
+      "2, 5",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: «Har kim qulay atrof-muhitga, uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega», «Shaharsozlik hujjatlarining loyihalari qonunda belgilangan tartibda jamoatchilik muhokamasidan o‘tkaziladi», «Davlat barqaror rivojlanish prinsipiga muvofiq … ekologik muvozanatni saqlash bo‘yicha chora-tadbirlarni amalga oshiradi». Demak 1, 2, 4 to‘g‘ri. 3 xato: loyihalar faqat deputatlar emas, jamoatchilik muhokamasidan o‘tkaziladi. 5 xato: ehtiyotkorona munosabatda bo‘lish burchi Konstitutsiyaning 62-moddasida.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 49-modda: «Har kim qulay atrof-muhitga… ega»; «Shaharsozlik hujjatlarining loyihalari qonunda belgilangan tartibda jamoatchilik muhokamasidan o‘tkaziladi»; 62-modda: «Fuqarolar atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lishga majburdirlar»"
+  },
+  {
+   "id": 619,
+   "action": "rewrite",
+   "reason": "Eskirgan organ nomi (Davlat qo‘mitasi), stemda modda yo‘q; 8-moddadagi davlat boshqaruvi subyektlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Ekologiya, atrof-muhitni muhofaza qilish, tabiiy resurslardan oqilona foydalanish va ularni qayta tiklash sohasidagi davlat boshqaruvini amalga oshiruvchi organlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "2) Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi",
+      "3) mahalliy davlat hokimiyati organlari",
+      "4) O‘zbekiston Respublikasi Sog‘liqni saqlash vazirligi",
+      "5) O‘zbekiston Respublikasi Favqulodda vaziyatlar vazirligi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "8-modda: davlat boshqaruvi «Vazirlar Mahkamasi, … Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi, mahalliy davlat hokimiyati organlari tomonidan amalga oshiriladi» (1, 2, 3). Sog‘liqni saqlash vazirligi faqat ekologik normativlarni tasdiqlashda ishtirok etadi (15-modda), Favqulodda vaziyatlar vazirligi 8-moddada ko‘rsatilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 8-modda: «…davlat boshqaruvi … Vazirlar Mahkamasi, … Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi, mahalliy davlat hokimiyati organlari tomonidan amalga oshiriladi»"
+  },
+  {
+   "id": 634,
+   "action": "rewrite",
+   "reason": "Tamoyil nomi qonun matnida yo‘q, stemda modda yo‘q; 34-moddadagi kompensatsiya to‘lovlari tushadigan manbaga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Atrof muhitga ifloslantiruvchi moddalar chiqarganlik va oqizganlik hamda chiqindilar joylashtirganlik, shuningdek issiqxona gazlari ajratmalari uchun kompensatsiya to‘lovlarining summalari ___ tushadi.",
+    "payload": {
+     "options": [
+      "Davlat budjetiga",
+      "mahalliy budjetga",
+      "Ekologiya jamg‘armasiga",
+      "shaxsiy g‘azna hisobvarag‘iga"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: «…issiqxona gazlari ajratmalari uchun kompensatsiya to‘lovlarining summalari Ekologiya jamg‘armasiga tushadi». Davlat budjetiga tabiiy resurslardan foydalanganlik, ularni muhofaza qilganlik va qayta tiklaganlik uchun to‘lov tushadi; shaxsiy g‘azna hisobvarag‘iga utilizatsiya yig‘imi summalari kelib tushadi; mahalliy budjet bu moddada ko‘rsatilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 34-modda: «…kompensatsiya to‘lovlarining summalari Ekologiya jamg‘armasiga tushadi»; «Tabiiy resurslardan foydalanganlik… uchun to‘lov Davlat budjetiga tushadi»"
+  },
+  {
+   "id": 662,
+   "action": "rewrite",
+   "reason": "Qonunda yo‘q muddat haqidagi bahsli savol; 52-moddadagi zararli faoliyatni to‘xtatish da’vosi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 52-moddasi) “Baraka” MChJga qarashli sement zavodi chang chiqarib, qo‘shni hovlida yashovchi Aziz Karimovning bog‘idagi hosilga va oila a’zolarining sog‘lig‘iga ziyon yetkazmoqda. Aziz zavodning ekologiya jihatidan zararli faoliyatini to‘xtatishni istaydi. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "Aziz sudga da’vo bilan murojaat qila oladi; sud qarori faoliyatni pul bilan ta’minlashni to‘xtatishga asos bo‘ladi",
+      "Aziz sudga emas, faqat Ekologiya vazirligiga shikoyat qila oladi; vazirlik qarori yakuniy hisoblanadi",
+      "faoliyatni to‘xtatish haqidagi da’voni faqat prokuror qo‘zg‘ata oladi; Aziz faqat zarar undirishni so‘raydi",
+      "Aziz sudga murojaat qila oladi, ammo sud qarori zavod faoliyatini moliyalashtirishga hech qanday ta’sir qilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "52-modda: «Yuridik va jismoniy shaxslar … ekologiya jihatidan zararli faoliyatni to‘xtatish to‘g‘risida sudga da’vo bilan murojaat qilishga haqlidirlar. Sudning … qarori aytib o‘tilgan faoliyatni pul bilan ta’minlashni to‘xtatish uchun asos bo‘ladi». Shu sababli jismoniy shaxs bo‘lgan Aziz bevosita sudga murojaat qila oladi: da’vo huquqi faqat prokurorga yoki vazirlikka berilmagan, sud qarori esa moliyalashtirishni to‘xtatishga asos bo‘ladi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 52-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 52-modda: «Yuridik va jismoniy shaxslar … zararli faoliyatni to‘xtatish to‘g‘risida sudga da’vo bilan murojaat qilishga haqlidirlar»; «Sudning … qarori … faoliyatni pul bilan ta’minlashni to‘xtatish uchun asos bo‘ladi»"
+  },
+  {
+   "id": 667,
+   "action": "rewrite",
+   "reason": "Konstitutsiyaning 49-moddasi fakti partiyada 5 marta takrorlangan; qonunning 5-moddasidagi tabiiy resurslarning huquqiy maqomiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Konstitutsiyaga muvofiq yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar ___ boylikdir, ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir.",
+    "payload": {
+     "options": [
+      "davlatlararo",
+      "umummilliy",
+      "mintaqaviy",
+      "idoraviy"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «…tabiiy resurslar umummilliy boylikdir, ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir» (Konstitutsiyaning 68-moddasi bilan bir xil). Davlatlararo, mintaqaviy yoki idoraviy boylik degan tushunchalar moddada yo‘q.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-107115 5-modda: «…yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar umummilliy boylikdir…»"
+  },
+  {
+   "id": 683,
+   "action": "rewrite",
+   "reason": "Tabiat resurslari turlari soni qonunda ko‘rsatilmagan, javob bahsli; 18-moddadagi yer osti boyliklaridan foydalanish shartlariga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Quyidagilardan qaysi biri yer osti boyliklari va foydali qazilmalardan foydalanishga yo‘l qo‘yiladigan shartlar qatoriga KIRMAYDI?",
+    "payload": {
+     "options": [
+      "holati o‘zgargan yerlarning rekultivatsiya qilinishi",
+      "qayta tiklanadigan qazilmalardan tabiiy tiklanish darajasidagina foydalanish",
+      "qazib olish hajmining viloyat Kengashi bilan kelishilganligi",
+      "davlat ekologik ekspertizasi ijobiy xulosasining mavjudligi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "18-modda shartlari: «…holati o‘zgargan yerlar rekultivatsiya qilinsa», «qayta tiklanadigan foydali qazilmalardan tabiiy qayta tiklanishiga erishiladigan darajadagina foydalanilsa», «…davlat ekologik ekspertizasining ijobiy xulosasi mavjud bo‘lsa», shuningdek yer qa’ri uchastkasidan foydalanish ruxsatnomasi mavjud bo‘lsa. Qazib olish hajmini viloyat Kengashi bilan kelishish moddada nazarda tutilmagan, qolgan uchtasi bevosita moddada sanab o‘tilgan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 18-modda: «…foydali qazilmalarni qazib olish chog‘ida holati o‘zgargan yerlar rekultivatsiya qilinsa; qayta tiklanadigan foydali qazilmalardan tabiiy qayta tiklanishiga erishiladigan darajadagina foydalanilsa…»"
+  },
+  {
+   "id": 730,
+   "action": "rewrite",
+   "reason": "Qonunda yo‘q PDK atamasi va absurd variantlar; 15-moddadagi ekologik normativlarni tasdiqlovchi organlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Ekologik normativlar qaysi organlar tomonidan o‘z vakolatlariga muvofiq tasdiqlanadi?",
+    "payload": {
+     "options": [
+      "Ekologiya vazirligi, Sog‘liqni saqlash vazirligi, Qishloq xo‘jaligi vazirligi",
+      "Vazirlar Mahkamasi, Ekologiya vazirligi, Tog‘-kon sanoati va geologiya vazirligi",
+      "Ekologiya vazirligi, Favqulodda vaziyatlar vazirligi, Suv xo‘jaligi vazirligi",
+      "Ekologiya vazirligi, Sog‘liqni saqlash vazirligi, Tog‘-kon sanoati va geologiya vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "15-modda: «Ekologik normativlar … Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi, … Sog‘liqni saqlash vazirligi, … Tog‘-kon sanoati va geologiya vazirligi tomonidan o‘z vakolatlariga muvofiq tasdiqlanadi». Qishloq xo‘jaligi, Favqulodda vaziyatlar va Suv xo‘jaligi vazirliklari bu ro‘yxatda yo‘q; Vazirlar Mahkamasi ekologik normativlarni emas, masalan, monitoring tartibini (28-modda) va ekologik sertifikatlash tartibini (46-modda) tasdiqlaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 15-modda: «Ekologik normativlar … Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi, … Sog‘liqni saqlash vazirligi, … Tog‘-kon sanoati va geologiya vazirligi tomonidan … tasdiqlanadi»"
+  },
+  {
+   "id": 795,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, ta’rif qonun matniga mos emas; 39-moddaning ikkinchi qismidagi ta’rif bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 39-moddasi) Muayyan hududning tabiat muvozanati, tabiiy ekologiya tizimlari buzilishi bilan bog‘liq holda tabiiy muhitda barqaror yoki tuzatib bo‘lmas o‘zgarishlar ro‘y bergan yoki ro‘y berayotgan qismi qanday deb e’lon qilinadi?",
+    "payload": {
+     "options": [
+      "ekologiya ofati mintaqasi",
+      "favqulodda ekologiya vaziyati mintaqasi",
+      "muhofaza etiladigan landshaft",
+      "ekologik xavfli vaziyat hududi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "39-modda: «Muayyan hududning tabiat muvozanati, tabiiy ekologiya tizimlari buzilishi bilan bog‘liq holda tabiiy muhitda barqaror yoki tuzatib bo‘lmas o‘zgarishlar ro‘y bergan yoki ro‘y berayotgan qismi ekologiya ofati mintaqalari deb e’lon qilinadi». Favqulodda ekologiya vaziyati mintaqasi — inson salomatligiga, ekotizimlarga tahdid soluvchi barqaror salbiy o‘zgarishlar sodir bo‘layotgan qism (39-moddaning birinchi qismi); muhofaza etiladigan landshaft — muhofaza etiladigan tabiiy hudud turi (2-modda); xavf tug‘diradigan vaziyat — 40-moddadagi zaharli moddalar bilan bog‘liq holat.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 39-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 39-modda: «…tuzatib bo‘lmas o‘zgarishlar ro‘y bergan yoki ro‘y berayotgan qismi ekologiya ofati mintaqalari deb e’lon qilinadi»"
+  },
+  {
+   "id": 802,
+   "action": "rewrite",
+   "reason": "Darslik talqini, qonunda yo‘q; 39-moddadagi favqulodda ekologiya vaziyati va ekologiya ofati mintaqalaridagi choralar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 39-moddasi) Favqulodda ekologiya vaziyati va ekologiya ofati mintaqalariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) shu vaziyatni keltirib chiqargan ishlar to‘xtatib qo‘yiladi",
+      "2) zararli ta’sir etuvchi barcha faoliyat, shu jumladan aholiga xizmat ko‘rsatish bilan bog‘liq faoliyat ham taqiqlanadi",
+      "3) tabiiy muhitni tiklash va sog‘lomlashtirish chora-tadbirlari ko‘riladi",
+      "4) mintaqa deb e’lon qilish to‘g‘risidagi qaror qonunchilikda belgilab qo‘yilgan tartibda qabul qilinadi",
+      "5) bunday mintaqa faqat tabiat stixiyali kuchlarining vayron etuvchi ta’siri natijasida e’lon qilinadi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "39-modda: bunday mintaqalarda «shu vaziyatni keltirib chiqargan ishlar to‘xtatib qo‘yiladi, atrof tabiiy muhitga zararli ta’sir etuvchi faoliyat (aholiga xizmat ko‘rsatish bilan bog‘liq faoliyat bundan mustasno) taqiqlanadi, tabiiy muhitni tiklash va sog‘lomlashtirish chora-tadbirlari ko‘riladi»; e’lon qilish to‘g‘risidagi qaror qonunchilikda belgilangan tartibda qabul qilinadi (1, 3, 4). 2 xato: aholiga xizmat ko‘rsatish faoliyati istisno qilingan. 5 xato: sabab xo‘jalik faoliyati, falokat yoki halokat ham bo‘lishi mumkin.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 39-modda: «…shu vaziyatni keltirib chiqargan ishlar to‘xtatib qo‘yiladi, … faoliyat (aholiga xizmat ko‘rsatish bilan bog‘liq faoliyat bundan mustasno) taqiqlanadi…»"
+  },
+  {
+   "id": 817,
+   "action": "rewrite",
+   "reason": "Eski Konstitutsiya raqami (50-modda) — 2023-yilgi tahrirda burch 62-moddada; to‘ldirish turidagi savolga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 62-moddasi) Fuqarolar atrof tabiiy muhitga ___ munosabatda bo‘lishga majburdirlar.",
+    "payload": {
+     "options": [
+      "tejamkorona",
+      "xo‘jayinona",
+      "beg‘arazona",
+      "ehtiyotkorona"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Konstitutsiyaning 62-moddasi: «Fuqarolar atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lishga majburdirlar». Bu norma qonunning 12-moddasi uchinchi qismidagi aholining «tabiat boyliklariga ehtiyotlik bilan munosabatda bo‘lishi shart»ligi haqidagi qoidaga mos keladi; boshqa variantlar matnda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 62-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 62-modda: «Fuqarolar atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lishga majburdirlar»"
+  },
+  {
+   "id": 831,
+   "action": "rewrite",
+   "reason": "Brundtland komissiyasi ta’rifi — qonundan tashqari nazariya; qonunning 3-moddasidagi maqsadlarga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tabiatni muhofaza qilishdan maqsadlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) atrof tabiiy muhitni ifloslantirganlik uchun jarimalar undirish tizimini yaratish",
+      "2) jonli tabiatning turlari va genetik fondi boyligini saqlab qolish",
+      "3) ekologiya xavfsizligini ta’minlash",
+      "4) tabiiy resurslardan foydalanishdan Davlat budjetiga tushumlarni ko‘paytirish",
+      "5) tabiat obyektlari bilan bog‘liq moddiy madaniy meros obyektlarini asrab qolish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: maqsad — «…qulay shart-sharoitlar yaratish; jonli tabiatning turlari va genetik fondi boyligini saqlab qolish; ekologiya tizimlari, landshaftlar va noyob tabiat obyektlari xilma-xilligini saqlab qolish; ekologiya xavfsizligini ta’minlash; tabiat obyektlari bilan bog‘liq moddiy madaniy meros obyektlarini asrab qolishdir» (2, 3, 5). 1 va 4 xato: jarima undirish va budjet tushumlari 3-moddada maqsad sifatida ko‘rsatilmagan (to‘lovlar 33–34-moddalarda iqtisodiy vosita sifatida berilgan).",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 3-modda: «…jonli tabiatning turlari va genetik fondi boyligini saqlab qolish; … ekologiya xavfsizligini ta’minlash; tabiat obyektlari bilan bog‘liq moddiy madaniy meros obyektlarini asrab qolishdir»"
+  },
+  {
+   "id": 848,
+   "action": "rewrite",
+   "reason": "11-modda va Konstitutsiyaga noto‘g‘ri havola, axborot huquqi 362/439 bilan takror; 30-moddadagi jamoatchilikni xabardor qilish muddatiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Falokatlar va boshqa hodisalar natijasida atrof tabiiy muhit normativda belgilanganidan ham ortiqroq darajada ifloslangan taqdirda ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi organlari bunday falokat va hodisalar to‘g‘risida jamoatchilikni qachon xabardor etishlari shart?",
+    "payload": {
+     "options": [
+      "bir sutka ichida",
+      "darhol",
+      "uch kun ichida",
+      "o‘n ish kuni ichida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "30-modda: ekologiya organlari bunday hollarda «falokat va hodisalar to‘g‘risida jamoatchilikni darhol xabardor etishlari shart». Bir sutka, uch kun yoki o‘n ish kuni kabi muddatlar moddada yo‘q (o‘n ish kuni — 48-moddadagi faoliyatni sudsiz to‘xtatib turishning eng ko‘p muddati).",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 30-modda: «…normativda belgilanganidan ham ortiqroq darajada ifloslangan taqdirda bunday falokat va hodisalar to‘g‘risida jamoatchilikni darhol xabardor etishlari shart»"
+  },
+  {
+   "id": 896,
+   "action": "rewrite",
+   "reason": "“Ifloslantiruvchi to‘laydi” fakti partiyada 3 marta takrorlangan, qonun moddasi yo‘q; 34-moddadagi to‘lovlar tartibi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Tabiatdan foydalanganlik va atrof muhitni ifloslantirganlik uchun to‘lovlarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) tabiiy resurslardan foydalanganlik uchun to‘lovlar korxona mahsulotlarining tannarxiga qo‘shiladi",
+      "2) ifloslantirganlik uchun kompensatsiya to‘lovlarining miqdorlarini Ekologiya vazirligining o‘zi tasdiqlaydi",
+      "3) atrof muhitni ifloslantirganlik uchun kompensatsiya to‘lovlari yuridik shaxsning daromadidan (foydasidan) undiriladi",
+      "4) kompensatsiya to‘lovlarini to‘lash shaxsni yetkazilgan zararning o‘rnini qoplash majburiyatidan ozod etmaydi",
+      "5) tabiiy resurslarni muhofaza qilganlik uchun to‘lovlar miqdorini viloyat hokimlari belgilaydi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "34-modda: resurslardan foydalanganlik uchun to‘lovlar «tannarxiga qo‘shiladi»; ifloslantirganlik uchun kompensatsiya to‘lovlari «yuridik shaxsning daromadidan (foydasidan) undiriladi»; to‘lovlarni to‘laganlik «zararning o‘rnini qoplash majburiyatidan ozod etmaydi» (1, 3, 4). 2 xato: kompensatsiya to‘lovlari miqdorlari vazirlik taqdimiga binoan Vazirlar Mahkamasi tomonidan tasdiqlanadi. 5 xato: muhofaza va qayta tiklash uchun to‘lovlar miqdorlarini Vazirlar Mahkamasi belgilaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 34-modda: «…to‘lovlar … tannarxiga qo‘shiladi»; «…kompensatsiya to‘lovlari yuridik shaxsning daromadidan (foydasidan) undiriladi»; «…miqdorlari … vazirligining taqdimiga binoan … Vazirlar Mahkamasi tomonidan tasdiqlanadi»"
+  },
+  {
+   "id": 914,
+   "action": "rewrite",
+   "reason": "Huquqiy bo‘lmagan geografik moslashtirish, manbasiz; 57-moddadagi toifa va jarima miqdori moslashtirishiga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 57-moddasi) Ifloslantiruvchi moddalarni yo‘l qo‘yiladigan normativdan ortiq darajada atmosfera havosiga chiqarib tashlagan yuridik shaxsning atrof-muhitga ta’sir ko‘rsatish toifasini unga qo‘llaniladigan jarima miqdori bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "IV toifa",
+      "III toifa",
+      "II toifa",
+      "I toifa"
+     ],
+     "right": [
+      "kompensatsiya to‘lovining o‘n baravari",
+      "kompensatsiya to‘lovining ikki baravari",
+      "kompensatsiya to‘lovining olti baravari",
+      "kompensatsiya to‘lovining to‘rt baravari"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "57-modda: jarima «IV toifasiga mansub yuridik shaxslarga nisbatan — … kompensatsiya to‘lovining ikki baravari, III toifasiga … — to‘rt baravari, II toifasiga … — olti baravari, I toifasiga … — o‘n baravari miqdorida» qo‘llaniladi. Toifa raqami kichrayishi bilan (ta’sir kuchayishi bilan) jarima ortadi; besh baravar (59-modda) va uch baravar (58-modda) boshqa huquqbuzarliklarga tegishli.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 57-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 57-modda: «…IV toifasiga mansub yuridik shaxslarga nisbatan — … ikki baravari, III toifasiga … — to‘rt baravari, II toifasiga … — olti baravari, I toifasiga … — o‘n baravari…»"
+  },
+  {
+   "id": 915,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob umumiy va bahsli; 19-moddadagi suvdan foydalanish shartlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Suvlar va suv havzalaridan foydalanish shartlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) yer usti, yer osti va dengiz suvlaridan foydalanishga zarur miqdordagi suvning tabiiy aylanishini saqlash sharti bilan yo‘l qo‘yiladi",
+      "2) daryo irmoqlari hosil bo‘ladigan joylarda daraxtzorlarni tiklash faqat fermer xo‘jaliklari zimmasiga yuklatilgan",
+      "3) suv havzasiga landshaft elementi sifatida ziyon yetkazishga maxsus ruxsatnoma asosida yo‘l qo‘yiladi",
+      "4) suv havzalarining ifloslanishiga yo‘l qo‘ymaslik suvdan foydalanish shartlaridan biridir",
+      "5) suv havzalari sohili mintaqalarida dov-daraxtni ko‘paytirish mahalliy ijro etuvchi hokimiyat, ekologiya va suv xo‘jaligi organlarining majburiyatidir"
+     ],
+     "options": [
+      "1, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: suvlardan foydalanishga «suvning tabiiy aylanishini saqlash, … suv havzalarining ifloslanishiga yo‘l qo‘ymaslik, … suv havzasiga landshaft elementi sifatida ziyon yetkazmaslik sharti bilan yo‘l qo‘yiladi»; «Mahalliy ijro etuvchi hokimiyat organlari, ekologiya … organlari hamda suv xo‘jaligi organlari … daraxtzorlarni tiklashlari … shart» (1, 4, 5). 2 xato: majburiyat fermer xo‘jaliklariga emas, uch turdagi davlat organiga yuklatilgan. 3 xato: landshaft elementiga ziyon yetkazmaslik shartsiz talab, ruxsatnoma bilan ham yo‘l qo‘yilmaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 19-modda: «…suv havzalarining ifloslanishiga yo‘l qo‘ymaslik … va suv havzasiga landshaft elementi sifatida ziyon yetkazmaslik sharti bilan yo‘l qo‘yiladi»; «Mahalliy ijro etuvchi hokimiyat organlari, ekologiya… hamda suv xo‘jaligi organlari … shart»"
+  },
+  {
+   "id": 988,
+   "action": "rewrite",
+   "reason": "Variantlar absurd, stemda modda yo‘q; 22-moddadagi chiqindi obyektlarini joylashtirish vakolati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) “Toza makon” MChJ Samarqand viloyatining Urgut tumanida maishiy chiqindilarni saralash obyektini qurmoqchi. Ushbu obyektni tegishli hududga joylashtirish masalasini qaysi organ hal qiladi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+      "mahalliy ijro etuvchi hokimiyat organlari",
+      "Ekologiya vazirligining hududiy boshqarmasi",
+      "xalq deputatlari viloyat Kengashi sessiyasi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "22-modda: «Chiqindi bilan bog‘liq ishlarni amalga oshirish obyektlarini tegishli hududga joylashtirish masalalarini mahalliy ijro etuvchi hokimiyat organlari hal qiladi». Shu moddaga ko‘ra chiqindi bilan bog‘liq ishlarning atrof muhitga xavfsizligi uchun chiqindilarning mulkdorlari javob beradi. Vazirlar Mahkamasi faqat atrof muhitga ancha zararli ta’sir etishi mumkin bo‘lgan yirik xalq xo‘jalik obyektlari haqida qaror qabul qiladi (41-modda); vazirlik boshqarmasi va viloyat Kengashiga bu masala berilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 22-modda: «Chiqindi bilan bog‘liq ishlarni amalga oshirish obyektlarini tegishli hududga joylashtirish masalalarini mahalliy ijro etuvchi hokimiyat organlari hal qiladi»"
+  },
+  {
+   "id": 1123,
+   "action": "rewrite",
+   "reason": "Geografik savol, qonun normasi yo‘q; 53-moddadagi xalqaro shartnoma va milliy qonunchilik nisbati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 53-moddasi) O‘zbekiston Respublikasi tuzgan xalqaro shartnomada atmosfera havosiga chiqariladigan moddalar bo‘yicha talab O‘zbekiston Respublikasi qonunchiligidagi talabdan yengilroq qilib belgilangan. Qaysi qoida qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "xalqaro shartnomadagi yengilroq talab",
+      "ikki talabdan foydalanuvchi tanlagani",
+      "milliy qonunchilikdagi qat’iyroq talab",
+      "Vazirlar Mahkamasi belgilagan talab"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "53-modda: xalqaro shartnomada boshqacha qoidalar bo‘lsa, «xalqaro shartnoma qoidalari qo‘llaniladi, O‘zbekiston Respublikasining qonunchiligida birmuncha qattiqroq talablar belgilangan hollar bundan mustasno». Shartnoma talabi yengilroq bo‘lgani uchun istisno ishlaydi va milliy talab qo‘llaniladi. Xalqaro shartnoma bu holatda ustun emas; talabni tabiatdan foydalanuvchi yoki Vazirlar Mahkamasi tanlashi moddada nazarda tutilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 53-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 53-modda: «…xalqaro shartnoma qoidalari qo‘llaniladi, O‘zbekiston Respublikasining qonunchiligida birmuncha qattiqroq talablar belgilangan hollar bundan mustasno»"
+  },
+  {
+   "id": 1201,
+   "action": "rewrite",
+   "reason": "Qabul qilingan yil fakti 1255 bilan takror, stemda modda yo‘q; 6-moddadagi tabiatdan foydalanish turlari bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Malika dam olish kuni tog‘ etagidagi buloqdan ichimlik suvi oldi va shaxsiy ehtiyoji uchun yovvoyi rayhon terdi; buning uchun u hech qanday ruxsatnoma olmadi va haq to‘lamadi. Uning harakati tabiatdan foydalanishning qaysi turiga kiradi?",
+    "payload": {
+     "options": [
+      "tabiatdan maxsus yo‘sinda foydalanish",
+      "tabiiy resurslarni ijaraga olish",
+      "tabiiy resurslarga egalik qilish",
+      "tabiatdan umumiy tarzda foydalanish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "6-modda: «Tabiatdan umumiy tarzda foydalanish fuqarolar tomonidan hayotiy zarur ehtiyojlarni qondirish uchun tekinga tabiiy resurslarni ayrim foydalanuvchilarga biriktirmay va hech qanday ruxsatnomalar bermay turib amalga oshiriladi». Maxsus yo‘sinda foydalanish, egalik qilish va ijaraga berish esa ishlab chiqarish va o‘zga faoliyat uchun haq olib, maxsus ruxsatnomalar asosida amalga oshiriladi — Malikaning holatida ruxsatnoma ham, haq ham yo‘q.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 6-modda: «Tabiatdan umumiy tarzda foydalanish … tekinga … hech qanday ruxsatnomalar bermay turib amalga oshiriladi»"
+  },
+  {
+   "id": 1220,
+   "action": "rewrite",
+   "reason": "3-moddaga noto‘g‘ri havola, “barcha javob to‘g‘ri” kombinatsiyasi; amaldagi 4-moddadagi qoidalar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Tabiatni muhofaza qilish maqsadlariga erishish uchun xo‘jalik, boshqaruv va boshqa faoliyatda amal qilinishi kerak bo‘lgan qoidalarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) barcha turdagi ta’lim muassasalarida ekologiya o‘quvining majburiyligi",
+      "2) tabiatdan umumiy asoslarda foydalanganlik uchun haq to‘lash",
+      "3) ekologiya ekspertizasi o‘tkazishning majburiyligi",
+      "4) tabiatni muhofaza qilish vazifalarini hal etishda oshkoralik",
+      "5) milliy manfaatlarni regional va xalqaro manfaatlardan doimo ustun qo‘yish"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda qoidalari qatorida: «barcha turdagi ta’lim muassasalarida ekologiya o‘quvining majburiyligi», «ekologiya ekspertizasi o‘tkazishning majburiyligi», «tabiatni muhofaza qilish vazifalarini hal etishda oshkoralik» bor (1, 3, 4). 2 xato: qoida — «tabiatdan maxsus foydalanganlik uchun haq to‘lash va umumiy asoslarda foydalanganlik uchun haq to‘lamaslik». 5 xato: milliy, regional va xalqaro manfaatlar ustun qo‘yilmaydi, balki «uyg‘unlashtiriladi».",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 4-modda: «…barcha turdagi ta’lim muassasalarida ekologiya o‘quvining majburiyligi; … tabiatdan maxsus foydalanganlik uchun haq to‘lash va umumiy asoslarda foydalanganlik uchun haq to‘lamaslik; ekologiya ekspertizasi o‘tkazishning majburiyligi…»"
+  },
+  {
+   "id": 1227,
+   "action": "rewrite",
+   "reason": "Xalqaro shartnoma bu qonunda yo‘q, sana ratifikatsiyaga mos emas; 36-moddadagi ekologiya sug‘urtasi shakllariga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Atrof tabiiy muhitning ifloslanishi va tabiiy resurslar sifatining yomonlashuvi oqibatida zarar yetishi hollarini nazarda tutib korxonalarning mol-mulki, fuqarolarning hayoti va salomatligi qanday sug‘urta qilinadi?",
+    "payload": {
+     "options": [
+      "faqat majburiy tartibda",
+      "faqat ixtiyoriy tartibda",
+      "faqat davlat hisobidan majburiy",
+      "ixtiyoriy hamda majburiy"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "36-modda: «…korxonalar, muassasalar va tashkilotlarning mol-mulki hamda daromadlari, fuqarolarning hayoti, salomatligi va mol-mulki ixtiyoriy hamda majburiy sug‘urta qilinadi». Faqat bitta shakl yoki faqat davlat hisobidan sug‘urta qilish moddada nazarda tutilmagan; tartib va shartlar qonunchilikda belgilanadi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 36-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 36-modda: «…fuqarolarning hayoti, salomatligi va mol-mulki ixtiyoriy hamda majburiy sug‘urta qilinadi»"
+  },
+  {
+   "id": 1240,
+   "action": "rewrite",
+   "reason": "Manbasiz va bahsli moslashtirish; 56-moddadagi moliyaviy sanksiya miqdori bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 56-moddasi) “Baraka” MChJ qurilish maydonini tozalash chog‘ida daraxtlarni qonunga xilof ravishda kesdi. Atrof-muhitga yetkazilgan zarar 30 mln so‘m deb baholandi; kesilgan daraxtlar qimmatbaho navlarga kirmaydi. MChJga qanday miqdorda jarima tarzidagi moliyaviy sanksiya qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "150 mln so‘m",
+      "90 mln so‘m",
+      "300 mln so‘m",
+      "60 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "56-modda: daraxtlarni qonunga xilof ravishda kesganlik uchun «yuridik shaxslarga nisbatan atrof-muhitga yetkazilgan zararning besh baravari miqdorida» jarima qo‘llaniladi: 30 × 5 = 150 mln so‘m. 300 mln (o‘n baravar) faqat qimmatbaho navlarga nisbatan qo‘llanadi; 90 mln (uch baravar) — 54-moddadagi daryo o‘zanlari bilan bog‘liq qoidabuzarlik miqdori; 60 mln (ikki baravar) moddada yo‘q.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 56-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 56-modda: «…yuridik shaxslarga nisbatan atrof-muhitga yetkazilgan zararning besh baravari miqdorida jarima tarzidagi moliyaviy sanksiyalar qo‘llaniladi»; qimmatbaho navlar — «o‘n baravari»"
+  },
+  {
+   "id": 1244,
+   "action": "rewrite",
+   "reason": "Suv bo‘yicha savol 915 bilan takror, javob umumiy; 55-moddadagi moliyaviy sanksiya bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 55-moddasi) “Oqsuv” AJ suv obyektiga oqova suvlarni oqizishga yo‘l qo‘yish shartlari to‘g‘risidagi talablarni buzdi. Shu holat uchun atrof-muhitni ifloslantirganlik uchun to‘lanishi lozim bo‘lgan kompensatsiya to‘lovi 4 mln so‘m etib hisoblandi. AJga qanday miqdorda jarima tarzidagi moliyaviy sanksiya qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "12 mln so‘m",
+      "40 mln so‘m",
+      "20 mln so‘m",
+      "24 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "55-modda: suvlarni ifloslantirganlik, oqova suvlarni oqizish shartlarini buzganlik uchun «yuridik shaxslarga nisbatan … kompensatsiya to‘lovining o‘n baravari miqdorida» jarima qo‘llaniladi: 4 × 10 = 40 mln so‘m. 12 mln (uch baravar) — qurilish maydonlaridagi qoidabuzarlik (58-modda), 20 mln (besh baravar) — chiqindilarni yoqish (59-modda), 24 mln (olti baravar) — II toifadagi havo ifloslanishi (57-modda) uchun.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 55-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 55-modda: «…yuridik shaxslarga nisbatan atrof-muhitni ifloslantirganlik uchun to‘lanishi lozim bo‘lgan kompensatsiya to‘lovining o‘n baravari miqdorida jarima…»"
+  },
+  {
+   "id": 1246,
+   "action": "rewrite",
+   "reason": "Konstitutsiyaning 49-moddasi fakti partiyada takrorlangan; 13-moddadagi jamoat birlashmalari vakolatlari manbasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Tabiatni muhofaza qilish sohasida faoliyat ko‘rsatuvchi jamoat birlashmalarining vakolatlari qayerda belgilab qo‘yiladi?",
+    "payload": {
+     "options": [
+      "vazirlik buyrug‘ida",
+      "hukumat qarorida",
+      "o‘z ustavlarida",
+      "hokim qarorida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: «Tabiatni muhofaza qilish sohasida faoliyat ko‘rsatuvchi jamoat birlashmalarining vakolatlari … qonunchiligiga muvofiq qabul qilingan ustavlarida belgilab qo‘yiladi». Vazirlik buyrug‘i, hukumat yoki hokim qarori jamoat birlashmasining vakolatlarini belgilamaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-107115 13-modda: «…jamoat birlashmalarining vakolatlari … qonunchiligiga muvofiq qabul qilingan ustavlarida belgilab qo‘yiladi»"
+  },
+  {
+   "id": 1252,
+   "action": "rewrite",
+   "reason": "Javob umumiy, stemda modda yo‘q; 48-moddadagi faoliyatni sudsiz to‘xtatib qo‘yish muddati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 48-moddasi) Ekologiya organlari “Nur” MChJ (tadbirkorlik subyekti) zavodidan chiqayotgan chiqindilar aholining hayoti va sog‘lig‘iga atrof tabiiy muhitning normativdan ortiq darajada ifloslanishi bilan bog‘liq xavf tug‘dirayotganini aniqladi. Xavfning oldini olish uchun zavod faoliyatini sud tartibisiz qancha muddatga to‘xtatib qo‘yish mumkin?",
+    "payload": {
+     "options": [
+      "bir oydan ko‘p bo‘lmagan muddatga",
+      "uch ish kunidan ko‘p bo‘lmagan muddatga",
+      "xavf bartaraf etilgunga qadar cheksiz",
+      "o‘n ish kunidan ko‘p bo‘lmagan muddatga"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "48-modda: cheklash va to‘xtatib qo‘yish choralari «tadbirkorlik subyektlariga nisbatan sud tartibida qo‘llaniladi, bundan … aholining hayoti va sog‘lig‘iga … xavf yuzaga kelishining oldini olish maqsadida faoliyatni o‘n ish kunidan ko‘p bo‘lmagan muddatga to‘xtatib qo‘yish hollari mustasno». Bir oy, uch ish kuni yoki cheksiz muddat moddada yo‘q; o‘n ish kunidan uzoqroq to‘xtatish faqat sud orqali mumkin.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 48-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 48-modda: «…faoliyatni o‘n ish kunidan ko‘p bo‘lmagan muddatga to‘xtatib qo‘yish hollari mustasno»"
+  },
+  {
+   "id": 1255,
+   "action": "rewrite",
+   "reason": "Qabul qilingan yil fakti 1201 bilan takror, modda yo‘q; 2026-yilda kiritilgan 50¹-moddadagi moliyaviy sanksiya bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 50¹-moddasi) Atrof-muhit davlat monitoringi tizimining yagona geoaxborot ma’lumotlar bazasidan foydalanish talablarini buzganlik uchun moliyaviy sanksiyaga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jarima bazaviy hisoblash miqdorining ellik baravaridan besh yuz baravarigacha miqdorda belgilangan",
+      "2) sanksiya I va II toifalarga mansub faoliyat turlari bilan shug‘ullanuvchi yuridik shaxslarga nisbatan qo‘llaniladi",
+      "3) yuridik shaxs sanksiya summasini o‘n kun ichida ixtiyoriy to‘lamasa, masala sud tomonidan hal etiladi",
+      "4) jarima bazaviy hisoblash miqdorining yuz baravaridan uch yuz baravarigacha miqdorda belgilangan",
+      "5) yuridik shaxs aybini tan olganda sanksiyani Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligi qo‘llaydi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "50¹-modda: ma’lumot kiritmaganlik, to‘liq yoki noto‘g‘ri kiritganlik uchun «I va II toifalariga mansub faoliyat turlari bilan shug‘ullanuvchi yuridik shaxslarga nisbatan bazaviy hisoblash miqdorining yuz baravaridan uch yuz baravarigacha miqdorda jarima» qo‘llaniladi; aybni tan olganda uni vazirlik qo‘llaydi (2, 4, 5). 1 xato: ellik–besh yuz baravar emas. 3 xato: ixtiyoriy to‘lash muddati o‘n kun emas, qaror olingan kundan e’tiboran bir oy.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 50¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 50¹-modda: «…I va II toifalariga mansub … yuridik shaxslarga nisbatan bazaviy hisoblash miqdorining yuz baravaridan uch yuz baravarigacha miqdorda jarima…»; «…qarorini olgan kundan e’tiboran bir oy ichida…»"
+  },
+  {
+   "id": 1418,
+   "action": "rewrite",
+   "reason": "Konstitutsiyaning 49-moddasi fakti partiyada takrorlangan; 27-moddadagi jamoatchilik ekologiya ekspertizasi xulosasining kuchi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) “Yashil makon” nodavlat notijorat tashkiloti o‘z mablag‘lari hisobidan yangi kimyo zavodi loyihasi bo‘yicha jamoatchilik asosidagi ekologiya ekspertizasini o‘tkazdi va salbiy xulosa berdi. Ushbu xulosa qanday ahamiyatga ega?",
+    "payload": {
+     "options": [
+      "tavsiya tamoyiliga ega",
+      "loyiha uchun majburiy kuchga ega",
+      "faqat sud tasdiqlasa majburiy bo‘ladi",
+      "davlat ekspertizasi xulosasini bekor qiladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-modda: jamoatchilik asosidagi ekologiya ekspertizasi jamoat birlashmalarining tashabbusiga ko‘ra ularning mablag‘lari hisobidan o‘tkaziladi va «xulosalari tavsiya tamoyiliga ega bo‘ladi». Shu sababli xulosa loyiha egasi uchun majburiy emas, uni sud tasdiqlashi nazarda tutilmagan va u davlat ekologiya ekspertizasi xulosasini (24–25-moddalar) bekor qila olmaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 27-modda: «Jamoatchilik asosidagi ekologiya ekspertizasining xulosalari tavsiya tamoyiliga ega bo‘ladi»"
+  },
+  {
+   "id": 1698,
+   "action": "rewrite",
+   "reason": "33-moddaga noto‘g‘ri havola, hudud turlari soni qonunga mos emas (2-moddada 11 tur); boshqa partiyalarda 2-modda bor — 20-moddadagi atmosfera havosi normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Atmosfera havosidan foydalanish shartlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) atmosfera havosi deyilganida O‘zbekiston Respublikasi hududi ustidagi havo bo‘shlig‘i tushuniladi",
+      "2) havoni normativlardan ortiq darajada siyraklashtirishga maxsus ruxsatnoma bilan yo‘l qo‘yiladi",
+      "3) havodan foydalanishga muayyan hudud havosining sifatini o‘zgartirmaslik sharti bilan yo‘l qo‘yiladi",
+      "4) ozon qatlamiga zararli moddalardan foydalanishni qisqartirish talabi faqat davlat korxonalariga taalluqli",
+      "5) ozon qatlamiga zararli kimyoviy moddalarni ishlab chiqarish va ulardan foydalanish kelgusida batamom to‘xtatilishi shart"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "20-modda: «Atmosfera havosi deyilganida O‘zbekiston Respublikasi hududi ustidagi havo bo‘shlig‘i tushuniladi. Havodan foydalanishga muayyan hudud havosining sifatini o‘zgartirmaslik, uni belgilangan normativlardan ortiq darajada ifloslantirmaslik yoki siyraklashtirmaslik sharti bilan yo‘l qo‘yiladi»; ozon qatlamiga zararli moddalardan foydalanishni «qisqartirishlari va kelgusida batamom to‘xtatishlari shart» (1, 3, 5). 2 xato: siyraklashtirish ruxsatnoma bilan ham yo‘l qo‘yilmaydi. 4 xato: talab vazirliklar, idoralar, korxonalar va xususiy shaxslarga ham taalluqli.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 20-modda: «Atmosfera havosi deyilganida … havo bo‘shlig‘i tushuniladi»; «…ozon qatlamiga zararli ta’sir etuvchi kimyoviy moddalar … qisqartirishlari va kelgusida batamom to‘xtatishlari shart»"
+  },
+  {
+   "id": 1711,
+   "action": "rewrite",
+   "reason": "“Qizil kitob” bu qonunda tartibga solinmagan, manba ko‘rsatilmagan; 21-moddadagi jonli tabiat ta’rifi va foydalanish shartlariga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Jonli tabiat obyektlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jonli tabiat deyilganida tabiiy o‘simliklar, shu jumladan o‘rmon, tabiatda erkin yashaydigan hayvonlar va boshqa jonli organizmlar tushuniladi",
+      "2) jonli tabiat tushunchasiga xonadonlardagi uy hayvonlari va ekin maydonlaridagi madaniy ekinlar ham kiradi",
+      "3) jonli tabiat obyektlaridan ularning qayta tiklanish qobiliyatini saqlash sharti bilan foydalaniladi",
+      "4) jonli tabiat obyektlaridan ularning xilma-xil turini va to‘dalarining barqarorligini saqlash sharti bilan foydalaniladi",
+      "5) jonli tabiat obyektlaridan foydalanishda atrof muhitning biologik ifloslanishiga limit doirasida yo‘l qo‘yiladi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: «Jonli tabiat deyilganida tabiiy o‘simliklar, shu jumladan o‘rmon, tabiatda erkin yashaydigan hayvonlar va boshqa jonli organizmlar tushuniladi»; ulardan «qayta tiklanish qobiliyatini saqlash; … xilma-xil turini va to‘dalarining barqarorligini saqlash; atrof tabiiy muhitning biologik jihatdan ifloslanishiga yo‘l qo‘ymaslik sharti bilan foydalaniladi» (1, 3, 4). 2 xato: ta’rifda faqat tabiiy o‘simliklar va erkin yashaydigan hayvonlar bor. 5 xato: biologik ifloslanishga umuman yo‘l qo‘yilmaydi, limit nazarda tutilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 21-modda: «Jonli tabiat deyilganida tabiiy o‘simliklar, shu jumladan o‘rmon, tabiatda erkin yashaydigan hayvonlar va boshqa jonli organizmlar tushuniladi»"
+  },
+  {
+   "id": 1755,
+   "action": "rewrite",
+   "reason": "Eski Konstitutsiya raqami (50-modda), burch fakti 362/817 bilan takror; 23-moddadagi foydalanish huquqidan mahrum etish asosiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Tabiiy resurslardan foydalanish talablarini ___ buzadigan foydalanuvchi tabiiy resurslardan foydalanish huquqidan mahrum etilishi mumkin.",
+    "payload": {
+     "options": [
+      "bir marta",
+      "muttasil",
+      "qasddan",
+      "ehtiyotsizlikdan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: «Tabiiy resurslardan foydalanish talablarini muttasil buzadigan foydalanuvchi tabiiy resurslardan foydalanish huquqidan mahrum etilishi mumkin». Demak asos — buzilishning doimiy (takroriy) xususiyati; bir martalik buzish, shuningdek aybning qasd yoki ehtiyotsizlik shakli moddada asos sifatida ko‘rsatilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 23-modda: «Tabiiy resurslardan foydalanish talablarini muttasil buzadigan foydalanuvchi … huquqidan mahrum etilishi mumkin»"
+  },
+  {
+   "id": 1783,
+   "action": "rewrite",
+   "reason": "Javobgarlik turlari fakti partiyada 4 marta takrorlangan, qonun moddasi ko‘rsatilmagan; 47-moddadagi javobgarlik asoslari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 47-moddasi) Quyidagi holatlardan qaysilari tabiatni muhofaza qilishga doir qonunchilikni buzganlik uchun javobgarlikka tortish asoslari sifatida nazarda tutilgan?",
+    "payload": {
+     "statements": [
+      "1) ekologiya sug‘urtasi shartnomasini ixtiyoriy ravishda tuzmaslik",
+      "2) tabiiy boyliklardan o‘zboshimchalik bilan foydalanish",
+      "3) tabiatni muhofaza qilish ustidan davlat nazoratini amalga oshirayotgan idoralarning ko‘rsatmalarini bajarmaslik",
+      "4) jamoatchilik asosidagi ekologiya ekspertizasi xulosasiga rioya etmaslik",
+      "5) atrof tabiiy muhitning holati to‘g‘risida o‘z vaqtida va to‘g‘ri axborot berishdan bosh tortish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "3, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "47-modda: «tabiiy boyliklardan o‘zboshimchalik bilan foydalanishda», «…davlat nazoratini amalga oshirayotgan idoralarning ko‘rsatmalarini bajarmaganlikda», «…o‘z vaqtida va to‘g‘ri axborot berishdan bosh tortganlikda aybdor bo‘lgan shaxslar … intizomiy, ma’muriy, jinoiy va boshqa yo‘sindagi javobgarlikka tortiladilar» (2, 3, 5). 1 xato: ixtiyoriy sug‘urta majburiyat emas (36-modda). 4 xato: jamoatchilik ekspertizasi xulosasi tavsiya xususiyatiga ega (27-modda).",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 47-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 47-modda: «…tabiiy boyliklardan o‘zboshimchalik bilan foydalanishda…; …idoralarning ko‘rsatmalarini bajarmaganlikda; … axborot berishdan bosh tortganlikda aybdor bo‘lgan shaxslar … intizomiy, ma’muriy, jinoiy va boshqa yo‘sindagi javobgarlikka tortiladilar»"
+  },
+  {
+   "id": 1795,
+   "action": "rewrite",
+   "reason": "Qo‘riqxona fakti 367 bilan takror, rejim bu qonunda tartibga solinmagan; 44-moddadagi zararli biologik ta’sirdan muhofaza normasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) Yangi mikroorganizmlar, viruslar va shakllar hosil qilishga va ulardan foydalanishga, shuningdek ularni O‘zbekiston Respublikasiga olib kelishga qaysi organlarning ijobiy xulosasi bo‘lgandagina ruxsat etiladi?",
+    "payload": {
+     "options": [
+      "davlat sanitariya nazorati organlari",
+      "Ekologiya vazirligining hududiy organlari",
+      "davlat veterinariya nazorati organlari",
+      "Davlat bojxona qo‘mitasi organlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "44-modda: «Yangi mikroorganizmlar, viruslar va shakllar hosil qilishga va foydalanishga, shuningdek ularni O‘zbekiston Respublikasiga olib kelishga faqat davlat sanitariya nazorati organlarining ijobiy xulosasi bo‘lganidagina ruxsat etiladi». Ekologiya, veterinariya yoki bojxona organlarining xulosasi bu moddada talab qilinmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 44-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 44-modda: «…olib kelishga faqat davlat sanitariya nazorati organlarining ijobiy xulosasi bo‘lganidagina ruxsat etiladi»"
+  },
+  {
+   "id": 1861,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, javob oddiy; 28-moddadagi atrof-muhit monitoringi (2026-yil o‘zgarishlari bilan) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Atrof-muhit monitoringiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) monitoring tizimi atrof tabiiy muhit holati va resurslarini kuzatish, hisobga olish, baho berish va istiqbolini belgilash maqsadida tashkil etiladi",
+      "2) monitoringni amalga oshirish tartibi Oliy Majlis Senati tomonidan tasdiqlanadi",
+      "3) maxsus vakolatli idoralar kuzatuv materiallarini tegishli davlat idoralariga haq evaziga beradi",
+      "4) I va II toifalarga mansub yuridik shaxslar avtomatik monitoring stansiyalari ma’lumotlarini yagona geoaxborot bazasiga real vaqt rejimida kiritishi shart",
+      "5) monitoringni amalga oshirish tartibi Ekologiya vazirligi tomonidan ishlab chiqiladi va Vazirlar Mahkamasi tomonidan tasdiqlanadi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "28-modda: monitoring tizimi «atrof tabiiy muhitning holati va uning resurslarini kuzatish, hisobga olish, ularga baho berish va ularning istiqbolini belgilashni ta’minlash maqsadida» tashkil etiladi; I va II toifadagi yuridik shaxslar ma’lumotlarni «real vaqt rejimida kiritishi shart»; tartib vazirlik tomonidan ishlab chiqilib, «Vazirlar Mahkamasi tomonidan tasdiqlanadi» (1, 4, 5). 2 xato: Senat tasdiqlamaydi. 3 xato: materiallar davlat idoralariga «bepul» beriladi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 28-modda: «…materiallarni tegishli davlat idoralariga bepul berishlari shart»; «…real vaqt rejimida kiritishi shart»; «…vazirligi tomonidan ishlab chiqiladi hamda … Vazirlar Mahkamasi tomonidan tasdiqlanadi»"
+  },
+  {
+   "id": 1938,
+   "action": "rewrite",
+   "reason": "Qo‘riqxona fakti 367/1795 bilan takror, variantlar absurd; 45-moddaning birinchi qismi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) “Saroy qurilish” MChJ qurilish chiqindilarini shahar chetidagi rekreatsiya maqsadlariga mo‘ljallangan yerda vaqtincha saqlashni rejalashtirdi. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "rekreatsiya yerida hokim ruxsati bilan saqlash mumkin",
+      "rekreatsiya yerida chiqindi saqlash taqiqlanadi",
+      "rekreatsiya yerida olti oygacha saqlash mumkin",
+      "rekreatsiya yerida faqat ko‘mish taqiqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "45-modda: «Chiqindilarni aholi punktlari yerlarida, tabiatni muhofaza qilish, sog‘lomlashtirish, rekreatsiya maqsadlariga mo‘ljallangan yerlarda … saqlash va bunday joylarga ko‘mib tashlash taqiqlanadi». Taqiq ham saqlashga, ham ko‘mishga tegishli; hokim ruxsati yoki vaqtinchalik (olti oylik) saqlash istisnosi moddada yo‘q.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 45-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 45-modda: «Chiqindilarni … rekreatsiya maqsadlariga mo‘ljallangan yerlarda … saqlash va bunday joylarga ko‘mib tashlash taqiqlanadi»"
+  },
+  {
+   "id": 2021,
+   "action": "rewrite",
+   "reason": "Konstitutsiyaning 49-moddasi fakti partiyada 5 marta takrorlangan; 17-moddadagi tuproqdan foydalanish shartiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Tuproqning inshoot ostida qoladigan ___ qatlami boshqa joylarda hosildorlikni oshirish uchun olib ketilishi kerak.",
+    "payload": {
+     "options": [
+      "sho‘rlangan",
+      "toshloq",
+      "gumusli",
+      "qumli"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "17-modda: «Tuproqning inshoot ostida qoladigan gumusli qatlami boshqa joylarda hosildorlikni oshirish uchun olib ketilishi kerak». Tuproq deganda yer qobig‘ining unumdor qatlami tushuniladi; sho‘rlangan, toshloq yoki qumli qatlam hosildorlikni oshirish uchun olib ketilmaydi va moddada ko‘rsatilmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 17-modda: «Tuproqning inshoot ostida qoladigan gumusli qatlami boshqa joylarda hosildorlikni oshirish uchun olib ketilishi kerak»"
+  },
+  {
+   "id": 2022,
+   "action": "rewrite",
+   "reason": "Qonunda yo‘q “ETB” atamasi, stemda modda yo‘q; 24-moddadagi davlat ekologiya ekspertizasi ta’rifiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Davlat ekologiya ekspertizasi qachon o‘tkazilishi shart bo‘lgan atrof tabiiy muhitni muhofaza qilish tadbiri hisoblanadi?",
+    "payload": {
+     "options": [
+      "obyekt foydalanishga topshirilgandan keyin",
+      "qurilish ishlari boshlangan kundan e’tiboran",
+      "obyektda qoidabuzarlik aniqlangan taqdirda",
+      "xo‘jalik qarori qabul qilinishidan oldin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: «Davlat ekologiya ekspertizasi xo‘jalik qarori qabul qilinishidan oldin o‘tkazilishi shart bo‘lgan atrof tabiiy muhitni muhofaza qilish tadbiridir». Ekspertiza oldindan o‘tkaziladi, chunki uning ijobiy xulosasisiz loyihalarni ro‘yobga chiqarish man etiladi (25-modda); qurilish yoki foydalanishga topshirishdan keyin, qoidabuzarlik aniqlanganda o‘tkazish uning maqsadiga zid.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-107115 24-modda: «Davlat ekologiya ekspertizasi xo‘jalik qarori qabul qilinishidan oldin o‘tkazilishi shart bo‘lgan … tadbiridir»"
+  },
+  {
+   "id": 2030,
+   "action": "rewrite",
+   "reason": "“Ifloslagan to‘laydi” fakti 634/896 bilan takror, 3-moddaga noto‘g‘ri havola; 49-moddadagi zararni qoplash majburiyati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 49-moddasi) “Kimyo-Invest” AJ daryoga zaharli moddalar oqizgani uchun unga moliyaviy sanksiya qo‘llandi, mas’ul mansabdor shaxs esa ma’muriy javobgarlikka tortildi. Quyi oqimdagi baliqchilik xo‘jaligi nobud bo‘lgan baliqlar va olinmay qolgan daromad uchun tovon talab qilmoqda. AJ “jazo allaqachon qo‘llangan” deb rad etmoqda. Qaysi xulosa to‘g‘ri?",
+    "payload": {
+     "options": [
+      "sanksiya qo‘llangani uchun AJ zararni qoplashdan ozod",
+      "AJ faqat real zararni qoplaydi, foyda undirilmaydi",
+      "AJ zararni, shu jumladan boy berilgan foydani qoplashi shart",
+      "zararni faqat ma’muriy jazolangan mansabdor qoplaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "49-modda: zarar yetkazganlar «yetkazgan zararni, shu jumladan boy berilgan foyda o‘rnini qonunchilikka muvofiq qoplashlari shart»; ma’muriy yoki jinoiy javobgarlikka tortilishi, shuningdek yuridik shaxslarga moliyaviy sanksiyalar qo‘llanilishi «ularni … zararning o‘rnini qoplash majburiyatidan ozod etmaydi». Shu sababli AJ ozod emas, boy berilgan foyda ham undiriladi, mansabdorning ma’muriy javobgarligi esa AJning majburiyatini almashtirmaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 49-modda: «…yetkazgan zararni, shu jumladan boy berilgan foyda o‘rnini … qoplashlari shart»; «…moliyaviy sanksiyalar qo‘llanilishi ularni … zararning o‘rnini qoplash majburiyatidan ozod etmaydi»"
+  },
+  {
+   "id": 2058,
+   "action": "rewrite",
+   "reason": "Organ nomi fakti 619 bilan takror, “2019-yil” sanasi noaniq; 11-moddadagi vazirlik maqomi va qarorlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) vazirlik o‘z faoliyatida Oliy Majlis Qonunchilik palatasiga hisobdordir",
+      "2) vazirlik o‘z faoliyatida Vazirlar Mahkamasiga hisobdordir",
+      "3) vazirlikning qarorlari faqat davlat mulkidagi korxonalar uchun majburiydir",
+      "4) vazirlik chiqindilar bilan bog‘liq ishlarni amalga oshirish to‘g‘risidagi qonunchilikka rioya etilishi ustidan davlat nazoratini amalga oshiradi",
+      "5) vazirlikning o‘z vakolatlari doirasida qabul qilgan qarorlari xo‘jalik yurituvchi subyektlar va fuqarolar uchun majburiydir"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: vazirlik chiqindilar to‘g‘risidagi qonunchilikka rioya etilishi ustidan davlat nazoratini amalga oshiradi; «o‘z faoliyatida … Vazirlar Mahkamasiga hisobdordir»; qarorlari «mulk shaklidan va idoraviy bo‘ysunuvidan qat’i nazar, … xo‘jalik yurituvchi subyektlar hamda fuqarolar tomonidan ijro etilishi uchun majburiydir» (2, 4, 5). 1 xato: hisobdorlik Qonunchilik palatasiga emas. 3 xato: qarorlar mulk shaklidan qat’i nazar majburiy.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 11-modda: «…Vazirlar Mahkamasiga hisobdordir»; «…qarorlari mulk shaklidan va idoraviy bo‘ysunuvidan qat’i nazar … fuqarolar tomonidan ijro etilishi uchun majburiydir»"
+  },
+  {
+   "id": 2067,
+   "action": "rewrite",
+   "reason": "Moddalar (17, 38, 41) noto‘g‘ri — amaldagi tahrirda bu moddalar nazorat turlari haqida emas; XII bobdagi moliyaviy sanksiyalar moslashtirishiga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 54, 55, 56 va 59-moddalari) Yuridik shaxs sodir etgan huquqbuzarlikni unga qo‘llaniladigan jarima tarzidagi moliyaviy sanksiya miqdori bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "daryo o‘zanlarini tozalash va qirg‘oqlarini mustahkamlash tartibini buzish",
+      "suvlarni ifloslantirish",
+      "qimmatbaho navli daraxtlarni qonunga xilof ravishda kesish",
+      "chiqindilarni yoqish uchun mo‘ljallanmagan joyda ochiq alanga oldirib yoqish"
+     ],
+     "right": [
+      "kompensatsiya to‘lovining besh baravari",
+      "yetkazilgan zararning uch baravari",
+      "yetkazilgan zararning o‘n baravari",
+      "kompensatsiya to‘lovining o‘n baravari"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "54-modda: daryo o‘zanlari bilan bog‘liq tartibni buzganlik uchun «zararning uch baravari»; 55-modda: suvlarni ifloslantirganlik uchun «kompensatsiya to‘lovining o‘n baravari»; 56-moddaning uchinchi qismi: qimmatbaho navlarga nisbatan «zararning o‘n baravari»; 59-modda: chiqindilarni ochiq alanga oldirib yoqqanlik uchun «kompensatsiya to‘lovining besh baravari». Hisob asosi ham farq qiladi: 54 va 56-moddalarda — yetkazilgan zarar, 55 va 59-moddalarda — kompensatsiya to‘lovi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 54–56, 59-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 54-modda: «…zararning uch baravari…»; 55-modda: «…kompensatsiya to‘lovining o‘n baravari…»; 56-modda: «…qimmatbaho navlariga nisbatan … zararning o‘n baravari…»; 59-modda: «…kompensatsiya to‘lovining besh baravari…»"
+  },
+  {
+   "id": 2082,
+   "action": "rewrite",
+   "reason": "Ekspertiza fakti 2022 bilan takror, stemda modda yo‘q; 41-moddadagi obyektlarga doir ekologiya talablari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 41-moddasi) Korxonalar, inshootlar va boshqa obyektlarni joylashtirish, qurish va ulardan foydalanishga doir ekologiya talablariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) ekologiya xavfsizligi talablari faqat obyektni qurish bosqichida bajarilishi talab qilinadi",
+      "2) ekologiya talablariga javob bermaydigan obyektlarni foydalanishga topshirish man etiladi",
+      "3) atrof tabiiy muhitga ancha zararli ta’sir etishi mumkin bo‘lgan yirik xalq xo‘jalik obyektlarini joylashtirish to‘g‘risidagi qarorlar Vazirlar Mahkamasi tomonidan qabul qilinadi",
+      "4) yirik xalq xo‘jalik obyektlarini joylashtirish to‘g‘risidagi qarorlar viloyat hokimlari tomonidan ekspertizasiz qabul qilinadi",
+      "5) korxonalar va ayrim shaxslar chiqitsiz va kamchiqit texnologiyalarni joriy etishlari shart"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "41-modda: talablar obyektlarni «joylashtirish, loyihalash, qurish, … ulardan foydalanish va ularni tugatish chog‘ida» bajarilishi kerak; yirik obyektlar haqidagi qarorlar «davlat ekologiya ekspertizasi xulosasiga asosan … Vazirlar Mahkamasi tomonidan qabul qilinadi»; «Ekologiya talablariga javob bermaydigan obyektlarni foydalanishga topshirish man etiladi»; chiqitsiz va kamchiqit texnologiyalarni joriy etish shart (2, 3, 5). 1 xato: talablar barcha bosqichlarda amal qiladi. 4 xato: qaror hokimlar tomonidan emas va ekspertiza xulosasiga asosan qabul qilinadi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 41-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 41-modda: «…qarorlar davlat ekologiya ekspertizasi xulosasiga asosan … Vazirlar Mahkamasi tomonidan qabul qilinadi»; «Ekologiya talablariga javob bermaydigan obyektlarni foydalanishga topshirish man etiladi»"
+  },
+  {
+   "id": 2086,
+   "action": "rewrite",
+   "reason": "Qo‘riqxonalar soni qonunda yo‘q, manba ko‘rsatilmagan; 10-moddadagi mahalliy organlar vakolatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Mahalliy davlat hokimiyati organlarining tabiatni muhofaza qilish sohasidagi vakolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) mintaqaning (hududning) ekologiya dasturini mahalliy davlat hokimiyati vakillik organlari tasdiqlaydi",
+      "2) mintaqaning (hududning) ekologiya dasturini Vazirlar Mahkamasi tasdiqlaydi",
+      "3) mahalliy ijro etuvchi hokimiyat organlari ekologiya jihatidan zararli bo‘lgan obyektlarni ro‘yxatga oladi",
+      "4) mahalliy ijro etuvchi hokimiyat organlari zararli tadbirkorlik obyektlarini o‘z qarori bilan tugatadi",
+      "5) mahalliy ijro etuvchi hokimiyat organlari tabiatni muhofaza qilishga doir tadbirlarni moddiy-texnika jihatidan ta’minlaydi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «Mahalliy davlat hokimiyati vakillik organlari o‘z hududida mintaqaning (hududning) ekologiya dasturini tasdiqlaydi»; ijro etuvchi organlar «ekologiya jihatidan zararli bo‘lgan obyektlarni ro‘yxatga oladi», tadbirlarni «moddiy-texnika jihatidan ta’minlaydi» (1, 3, 5). 2 xato: dasturni Vazirlar Mahkamasi emas, vakillik organi tasdiqlaydi. 4 xato: tadbirkorlik subyektlari bo‘lgan obyektlarni tugatish va qayta ixtisoslashtirish sud tartibida amalga oshiriladi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 10-modda: «Mahalliy davlat hokimiyati vakillik organlari … ekologiya dasturini tasdiqlaydi»; «…faoliyatini to‘xtatib qo‘yish … yoki tugatish va qayta ixtisoslashtirish sud tartibida amalga oshiriladi»"
+  },
+  {
+   "id": 2154,
+   "action": "rewrite",
+   "reason": "Javobgarlik turlari fakti 1783/2443 bilan takror, variantlar absurd; 51-moddadagi mansabdor shaxslar javobgarligiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 51-moddasi) Korxonaning atrof tabiiy muhitga yetkazilgan zararni qoplash yuzasidan chiqimdor bo‘lishida aybdor bo‘lgan mansabdor shaxslar va boshqa xodimlar qonunchilikka binoan qanday javobgar bo‘ladilar?",
+    "payload": {
+     "options": [
+      "intizomiy javobgar",
+      "fuqaroviy javobgar",
+      "jinoiy javobgar",
+      "moddiy javobgar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "51-modda: korxonalarning zararni qoplash yuzasidan «chiqimdor bo‘lishida aybdor bo‘lgan mansabdor shaxslar va boshqa xodimlar … moddiy javobgar bo‘ladilar». Intizomiy va jinoiy javobgarlik qonunchilikni buzganlik uchun umumiy tarzda 47-moddada nazarda tutilgan, lekin korxona xarajatlari uchun xodimlarning javobgarligi aynan moddiy javobgarlikdir.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 51-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 51-modda: «…chiqimdor bo‘lishida aybdor bo‘lgan mansabdor shaxslar va boshqa xodimlar … moddiy javobgar bo‘ladilar»"
+  },
+  {
+   "id": 2258,
+   "action": "rewrite",
+   "reason": "Nazorat turlari soni amaldagi tahrirga mos emas (38, 41-moddalar boshqa mavzuda); 29-moddadagi ekologik nazorat vazifalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Ekologik nazoratning asosiy vazifalariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) qonunchilik talablari buzilishining oldini olish, uni aniqlash va unga chek qo‘yish",
+      "2) mo‘ljallanayotgan yoki amalga oshirilayotgan xo‘jalik faoliyatining ekologik talablarga muvofiqligini aniqlash",
+      "3) tabiiy resurslardan foydalanganlik uchun soliq stavkalarini belgilash",
+      "4) ekologik dasturlarni amalga oshirishda fuqarolarning o‘zini o‘zi boshqarish organlari va nodavlat notijorat tashkilotlari ishtirokini ta’minlash",
+      "5) ekologik sertifikatlash tartibini tasdiqlash"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "29-modda vazifalari: «…qonunchilik talablari buzilishining oldini olish, uni aniqlash va unga chek qo‘yish», «…xo‘jalik faoliyatining … ekologik talablarga muvofiqligini aniqlash», «…fuqarolarning o‘zini o‘zi boshqarish organlari, nodavlat notijorat tashkilotlari va fuqarolarning ishtirokini ta’minlash» (1, 2, 4). 3 xato: soliq stavkalari qonunchilikda belgilangan tartibda aniqlanadi (34-modda), bu nazorat vazifasi emas. 5 xato: ekologik sertifikatlash tartibini Vazirlar Mahkamasi tasdiqlaydi (46-modda).",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 29-modda: «…qonunchilik talablari buzilishining oldini olish, uni aniqlash va unga chek qo‘yish; … ekologik talablarga muvofiqligini aniqlash; … nodavlat notijorat tashkilotlari va fuqarolarning ishtirokini ta’minlash»"
+  },
+  {
+   "id": 2307,
+   "action": "rewrite",
+   "reason": "Stemda modda yo‘q, variantlar absurd; 9-moddadagi Vazirlar Mahkamasining ekologik ta’lim bo‘yicha vakolatiga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Ekologik ta’lim va tarbiya tizimini yaratish, shuningdek uning amalga oshirilishini ta’minlash qaysi organning vakolatlari jumlasiga kiradi?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasi",
+      "Ekologiya vazirligi",
+      "Oliy Majlis Senati",
+      "Maktab ta’limi vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: tabiatni muhofaza qilish sohasida «ekologik ta’lim va tarbiya tizimini yaratish, shuningdek uning amalga oshirilishini ta’minlash» Vazirlar Mahkamasining vakolatlari jumlasiga kiradi. Ekologiya vazirligi, Oliy Majlis Senati va Maktab ta’limi vazirligi bu qonunda mazkur vakolat egasi sifatida ko‘rsatilmagan; 9-modda bu vakolatni aynan Vazirlar Mahkamasiga biriktiradi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 9-modda: «…ekologik ta’lim va tarbiya tizimini yaratish, shuningdek uning amalga oshirilishini ta’minlash; … Vazirlar Mahkamasining vakolatlari jumlasiga kiradi»"
+  },
+  {
+   "id": 2308,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddasi noto‘g‘ri (42-modda — mehnat huquqi), fakt partiyada takror; 38-moddadagi falokat oqibatlarini bartaraf etish majburiyatlari bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) “Neftgaz-Servis” MChJ omborida avariya yuz berib, yoqilg‘i tuproqqa va ariqqa oqib chiqdi. MChJning majburiyatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) MChJ favqulodda ekologiya vaziyatlariga mo‘ljallangan o‘z harakat rejasiga muvofiq falokatni bartaraf etishga darhol kirishishi shart",
+      "2) MChJ falokatni bartaraf etishga faqat tuman hokimining ruxsati olingandan keyin kirishadi",
+      "3) MChJ falokat va ko‘rilayotgan choralar haqida mahalliy ijro etuvchi hokimiyat organlariga darhol xabar qiladi",
+      "4) MChJ falokat haqida ekologiya organlariga uch kun ichida yozma hisobot taqdim etadi",
+      "5) MChJ falokatning ekologiyaga zararli oqibatlarini bartaraf etishga ixtisoslashgan xizmatlarga ham darhol xabar qiladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "38-modda: falokat sodir bo‘lganda korxona «o‘z harakat rejalariga muvofiq falokatni bartaraf etishga darhol kirishishlari shart» va falokat hamda choralar haqida «mahalliy ijro etuvchi hokimiyat organlariga, ekologiya … organlariga, shuningdek … ixtisoslashgan xizmatlarga darhol xabar qiladilar» (1, 3, 5). 2 xato: hokim ruxsati talab qilinmaydi, kirishish darhol. 4 xato: ekologiya organlariga ham uch kunda emas, darhol xabar qilinadi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 38-modda: «…o‘z harakat rejalariga muvofiq falokatni bartaraf etishga darhol kirishishlari shart. … mahalliy ijro etuvchi hokimiyat organlariga, ekologiya… organlariga, shuningdek … ixtisoslashgan xizmatlarga darhol xabar qiladilar»"
+  },
+  {
+   "id": 2358,
+   "action": "rewrite",
+   "reason": "Muhofaza etiladigan hududlar bu qonunda faqat 2-moddada sanab o‘tilgan, boshqa partiyalarda takror; 35-moddadagi Ekologiya jamg‘armasi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Ekologiya jamg‘armasiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) jamg‘arma Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligida tashkil etiladi",
+      "2) jamg‘arma Moliya vazirligi huzurida tashkil etiladi",
+      "3) jamg‘armani shakllantirish hamda undan foydalanish tartibi Vazirlar Mahkamasi tomonidan belgilanadi",
+      "4) jamg‘arma mablag‘lari ekologiya sohasida mutaxassislarni tayyorlash va ularning malakasini oshirishni moliyalashtirishga yo‘naltiriladi",
+      "5) jamg‘arma mablag‘larini korxonalarga foizli qarz sifatida berish taqiqlanadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "35-modda: jamg‘arma «…mutaxassislarni tayyorlash, qayta tayyorlash va ularning malakasini oshirish bilan bog‘liq tadbirlarni moliyalashtirish uchun … Ekologiya, atrof-muhitni muhofaza qilish va iqlim o‘zgarishi vazirligida … tashkil etiladi»; shakllantirish va foydalanish tartibi «Vazirlar Mahkamasi tomonidan belgilanadi» (1, 3, 4). 2 xato: jamg‘arma Moliya vazirligida emas. 5 xato: 37-moddaga ko‘ra mablag‘larning bir qismi korxonalarga «foizli qarzlar sifatida shartnoma asosida» beriladi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 35-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-107115 35-modda: «…vazirligida Ekologiya jamg‘armasi tashkil etiladi»; «…tartibi … Vazirlar Mahkamasi tomonidan belgilanadi»; 37-modda: «…foizli qarzlar sifatida shartnoma asosida berish…»"
+  },
+  {
+   "id": 2421,
+   "action": "rewrite",
+   "reason": "Konstitutsiya moddalari moslashtirishi eskirgan tahrirga asoslangan (49/50/55/37); 42-moddadagi radioaktiv chiqindilarni ko‘mish shartlari bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 42-moddasi) “Atom-Tex” MChJ radioaktiv chiqindilarni Navoiy viloyatidagi maydonga ko‘mib tashlamoqchi. Davlat ekologik ekspertizasining ijobiy xulosasi olingan, davlat sanitariya va konchilik nazorati organlari bilan kelishilgan. Ko‘mib tashlashga yo‘l qo‘yilishi uchun yana qaysi shart bajarilishi kerak?",
+    "payload": {
+     "options": [
+      "Navoiy viloyati hokimining tegishli farmoyishi",
+      "xalq deputatlari Navoiy viloyati Kengashining roziligi",
+      "O‘zbekiston Respublikasi Oliy Majlisi Senatining qarori",
+      "Navoiy viloyati prokurorining yozma sanksiyasi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "42-modda: radioaktiv chiqindilarni ko‘mib tashlashga «davlat ekologik ekspertizasining ijobiy xulosasi bo‘lganda, davlat sanitariya va konchilik nazorati organlari bilan kelishilganda … xalq deputatlari viloyatlar va Toshkent shahar Kengashlarining roziligi bilan yo‘l qo‘yiladi». Hokim farmoyishi, Senat qarori yoki prokuror sanksiyasi moddada talab qilinmagan.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 42-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 42-modda: «Radioaktiv chiqindilarni … ko‘mib tashlashga davlat ekologik ekspertizasining ijobiy xulosasi bo‘lganda, … kelishilganda … xalq deputatlari viloyatlar va Toshkent shahar Kengashlarining roziligi bilan yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 2443,
+   "action": "rewrite",
+   "reason": "Jarima miqdori manbasiz (MJtK 303-moddasi bilan bog‘liq emas), 2026-yilgi XII bobga mos emas; 60-moddadagi moliyaviy sanksiya bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 60-moddasi) “Eko-Trans” MChJ maishiy chiqindilarni tashish chog‘ida tabiatni muhofaza qilish talablarini buzdi. Chiqindilar joylashtirilganligi uchun to‘lanishi lozim bo‘lgan kompensatsiya to‘lovi 6 mln so‘m. MChJga qanday miqdorda jarima tarzidagi moliyaviy sanksiya qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "18 mln so‘m",
+      "60 mln so‘m",
+      "30 mln so‘m",
+      "12 mln so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "60-modda: chiqindilarni to‘plash, tashish, joylashtirish va boshqa ishlar chog‘ida talablarni buzganlik uchun «yuridik shaxslarga nisbatan chiqindilar joylashtirilganligi uchun to‘lanishi lozim bo‘lgan kompensatsiya to‘lovining besh baravari miqdorida» jarima qo‘llaniladi: 6 × 5 = 30 mln so‘m. 18 mln (uch baravar) — 58-modda, 60 mln (o‘n baravar) — 55-modda, 12 mln (ikki baravar) — IV toifadagi havo ifloslanishi (57-modda) uchun miqdorlar. 61-moddaga ko‘ra moliyaviy sanksiya qo‘llanilgan ayni bir huquqbuzarlik uchun ma’muriy jazo qo‘llanilmaydi.",
+    "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 60-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-107115 60-modda: «…yuridik shaxslarga nisbatan chiqindilar joylashtirilganligi uchun to‘lanishi lozim bo‘lgan kompensatsiya to‘lovining besh baravari miqdorida jarima…»"
+  }
+ ]
+}

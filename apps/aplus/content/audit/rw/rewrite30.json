@@ -1,0 +1,1393 @@
+{
+ "batch": 30,
+ "items": [
+  {
+   "id": 1974,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «PQ-4056 Nizom» varianti stemdan ham ko‘rinib turadi (javob sizib chiqqan). Nizomning 3-bandi bo‘yicha raqamlangan fikrlar turiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 3-bandi) Inson huquqlari bo‘yicha Milliy markaz o‘z faoliyatida amal qiladigan hujjatlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz O‘zbekiston Respublikasi Konstitutsiyasi va qonunlariga amal qiladi.",
+      "2) Markaz Prezidentning farmon va qarorlariga amal qilmaydi, chunki o‘z vakolatlarini mustaqil amalga oshiradi.",
+      "3) Markaz O‘zbekiston Respublikasining xalqaro shartnomalariga amal qiladi.",
+      "4) Markaz Oliy Majlis palatalarining qarorlariga amal qiladi.",
+      "5) Markaz faqat o‘z Nizomiga amal qiladi, boshqa qonun hujjatlari unga nisbatan qo‘llanilmaydi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-band: «Markaz o‘z faoliyatida O‘zbekiston Respublikasi Konstitutsiyasi va qonunlariga, Oliy Majlis palatalarining qarorlari, Prezidentining farmon va qarorlariga, xalqaro shartnomalariga, shuningdek, mazkur Nizomga hamda boshqa qonun hujjatlariga amal qiladi». Demak, 1, 3 va 4-fikrlar to‘g‘ri. 2-fikr xato: Prezident farmon va qarorlari ro‘yxatda bor; 4-banddagi mustaqillik Markazni ularga amal qilishdan ozod etmaydi. 5-fikr xato: Nizom bilan bir qatorda «boshqa qonun hujjatlari»ga ham amal qilinadi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 3-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 3-band: «Markaz o‘z faoliyatida ... Prezidentining farmon va qarorlariga, ... xalqaro shartnomalariga, shuningdek, mazkur Nizomga hamda boshqa qonun hujjatlariga amal qiladi.»"
+  },
+  {
+   "id": 2056,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri javob yagona ma’noli variant, chalg‘ituvchilar «Faqat ...» bilan absurd. Nizomning 12-bandi (5–6-xatboshilar) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 12-bandi) Inson huquqlari bo‘yicha Milliy markazning boshqa organlar bilan hamkorlik qilish va ularning yig‘ilishlarida ishtirok etish huquqlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz inson huquqlari masalalari bo‘yicha Vazirlar Mahkamasi bilan hamkorlik qiladi.",
+      "2) Nizomdagi hamkorlik ro‘yxatida Oliy Majlisning Inson huquqlari bo‘yicha vakili (Ombudsman) nomlanmagan.",
+      "3) Markaz inson huquqlari masalalari bo‘yicha Fanlar akademiyasi Prezidiumi yig‘ilishlarida ishtirok etish huquqiga ega.",
+      "4) Nizomdagi hamkorlik ro‘yxatida Prezident huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil nomlanmagan.",
+      "5) Markaz inson huquqlari masalalari bo‘yicha Oliy sud Plenumi yig‘ilishlarida ishtirok etish huquqiga ega."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-band: Markaz «inson huquqlari masalalari bo‘yicha Oliy Majlis palatalari, Vazirlar Mahkamasi, Konstitutsiyaviy sudi, Oliy sudi, Bosh prokuraturasi, vazirliklar va idoralar, ... Inson huquqlari bo‘yicha vakili (Ombudsman), ... Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil bilan hamkorlik qilish» huquqiga ega. Shu band Oliy sud Plenumi va Fanlar akademiyasi Prezidiumi yig‘ilishlarida ishtirok etish huquqini ham beradi. Shuning uchun 1, 3, 5-fikrlar to‘g‘ri. 2 va 4-fikrlar xato: Ombudsman ham, tadbirkorlar huquqlari bo‘yicha vakil ham ro‘yxatda aniq nomlangan (2024-yil 25-oktabrdagi PF-168 tahriri).",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 12-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 12-band: «...Oliy Majlisining Inson huquqlari bo‘yicha vakili (Ombudsman), ... Prezidenti huzuridagi Tadbirkorlik subyektlarining huquqlari va qonuniy manfaatlarini himoya qilish bo‘yicha vakil bilan hamkorlik qilish»"
+  },
+  {
+   "id": 2106,
+   "action": "rewrite",
+   "reason": "Bitta raqamni yodlash (41 nafar) — boshqa partiyada ham so‘ralgan (takror). PQ-4056 ning 9-bandiga (direktorning tuzilmani o‘zgartirish vakolati) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 9-bandi) Inson huquqlari bo‘yicha Milliy markaz direktori yangi bo‘lim tashkil etish uchun Markazning boshqaruv xodimlari sonini 41 nafardan 45 nafarga ko‘paytirish to‘g‘risida buyruq loyihasini tayyorladi. Qarorga ko‘ra direktorning bu borada vakolati qanday?",
+    "payload": {
+     "options": [
+      "Direktor tuzilmani mustaqil o‘zgartirishga va xodimlar sonini 10 foizgacha oshirishga haqli",
+      "Direktor tuzilmaga hech qanday o‘zgartirish kirita olmaydi, buni faqat Vazirlar Mahkamasi qiladi",
+      "Direktor tuzilmani o‘zgartira oladi, lekin belgilangan cheklangan son doirasidan chiqa olmaydi",
+      "Direktor xodimlar sonini Moliya vazirligi bilan kelishgan holda istalgancha oshira oladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "9-band: Markaz direktoriga «zarur hollarda, Markaz tuzilmasiga boshqaruv xodimlarining umumiy belgilangan soni doirasida o‘zgartirish kiritish» huquqi berilgan. 7-bandga ko‘ra bu son 41 nafar, shuning uchun 45 nafarga oshirish direktor vakolatidan tashqarida. «10 foizgacha oshirish» yoki «Moliya vazirligi bilan kelishib istalgancha oshirish» qoidasi qarorda yo‘q. Direktor tuzilmaga umuman o‘zgartirish kirita olmaydi, degan variant ham xato — 41 nafar doirasida qayta taqsimlashga haqli.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 9-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 9-band: «zarur hollarda, Markaz tuzilmasiga boshqaruv xodimlarining umumiy belgilangan soni doirasida o‘zgartirish kiritish»"
+  },
+  {
+   "id": 2132,
+   "action": "rewrite",
+   "reason": "«Nechta huquq» — sanash savoli, «9 ta» raqami Nizomga mos emas (12-bandda ancha ko‘p huquq sanab o‘tilgan). Huquqlarning mazmuni bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 12-bandi) Inson huquqlari bo‘yicha Milliy markazning huquqlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz davlat statistika organlaridan o‘z vakolatiga kiruvchi masalalar bo‘yicha zarur statistik axborotni bepul asosda oladi.",
+      "2) Markaz jazoni ijro etish muassasalari va qamoqda saqlash joylariga faqat prokuror ruxsati bilan kira oladi.",
+      "3) Markaz qonunga muvofiq Konstitutsiyaviy sud ko‘rib chiqishi uchun masalalar kiritish huquqiga ega.",
+      "4) Markaz o‘z vakolatiga taalluqli masalalar bo‘yicha xalqaro maydonda O‘zbekiston Respublikasi manfaatlarini ifoda etadi.",
+      "5) Markaz xodimlarini moddiy rag‘batlantirish tartibi, miqdori va shartlarini Moliya vazirligi belgilaydi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "3, 4, 5",
+      "2, 3, 4",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-band Markazga «davlat statistika organlaridan ... zarur statistik axborotni bepul asosda olish», «Konstitutsiyaviy sudi ko‘rib chiqishi uchun qonunga muvofiq masalalar kiritish» va «xalqaro maydonda O‘zbekiston Respublikasi manfaatlarini ifoda etish» huquqlarini beradi — 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato: Markaz jazoni ijro etish muassasalari, qamoqda saqlash joylari va maxsus qabulxonalarga «moneliksiz kirish» huquqiga ega, prokuror ruxsati talab qilinmaydi. 5-fikr xato: xodimlarni moddiy rag‘batlantirish tartibi, miqdori va shartlarini Markazning o‘zi belgilaydi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 12-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 12-band: «jazoni ijro etish muassasalariga, qamoqda saqlash joylariga va maxsus qabulxonalarga moneliksiz kirish»; «Markaz xodimlarini moddiy rag‘batlantirish tartibi, miqdori va shartlarini belgilash»"
+  },
+  {
+   "id": 2183,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, chalg‘ituvchilar «Faqat ...» bilan absurd, 2690-savol bilan bir fakt (takror). Shu fakt shu savolda qoldirildi va raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 7-bandi) Inson huquqlari bo‘yicha Milliy markazni moliyalashtirish manbalari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz faqat Davlat budjeti hisobidan moliyalashtiriladi, grantlar olishi taqiqlangan.",
+      "2) Markaz O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan moliyalashtiriladi.",
+      "3) Markaz xalqaro tashkilotlar va xorijiy tashkilotlarning grantlari hisobidan moliyalashtiriladi.",
+      "4) Markaz fuqarolar murojaatlarini ko‘rib chiqqani uchun undiriladigan yig‘imlar hisobidan moliyalashtiriladi.",
+      "5) Markaz qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan ham moliyalashtiriladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 2, 3",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-band: «Markaz O‘zbekiston Respublikasi Davlat budjeti mablag‘lari, xalqaro tashkilotlar va boshqa institutlar, xorijiy tashkilotlarning grantlari hamda qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan moliyalashtiriladi». Demak, 2, 3, 5-fikrlar to‘g‘ri. 1-fikr xato: grantlar moliyalashtirish manbai sifatida bevosita ko‘rsatilgan. 4-fikr xato: murojaatlarni ko‘rib chiqqanlik uchun yig‘im Nizomda nazarda tutilmagan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 7-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 7-band: «Markaz ... Davlat budjeti mablag‘lari, xalqaro tashkilotlar va boshqa institutlar, xorijiy tashkilotlarning grantlari hamda qonun hujjatlarida taqiqlanmagan boshqa manbalar hisobidan moliyalashtiriladi.»"
+  },
+  {
+   "id": 2325,
+   "action": "rewrite",
+   "reason": "«Nechta vazifa» — sanash savoli; 2741 bilan bir mavzu (takror). Nizomning 10-bandidagi vazifalar mazmuni bo‘yicha «qaysi biri KIRMAYDI» turiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 10-bandi) Quyidagilardan qaysi biri Inson huquqlari bo‘yicha Milliy markazning asosiy vazifalari qatoriga KIRMAYDI?",
+    "payload": {
+     "options": [
+      "milliy ma’ruzalar va milliy harakat rejalarini tayyorlash",
+      "Ombudsman faoliyati ustidan parlament nazoratini olib borish",
+      "aholining huquqiy savodxonligini oshirishga ko‘maklashish",
+      "xorijiy mamlakatlar milliy institutlari bilan hamkorlik qilish"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-band Markazning asosiy vazifalari qatorida «milliy ma’ruzalar tayyorlash, ... milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqish», «aholi huquqiy savodxonligini oshirishga ko‘maklashish» va «xorijiy mamlakatlar milliy institutlari bilan hamkorlikni amalga oshirish»ni nazarda tutadi. Ombudsman faoliyati ustidan parlament nazorati Markaz vazifalariga kirmaydi; Nizom Ombudsmanni faqat Markaz hamkorlik qiladigan organlar qatorida tilga oladi (12-band). Qolgan uch variant 10-bandda aynan sanab o‘tilgan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 10-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 10-band: «...milliy ma’ruzalar tayyorlash ...; inson huquqlari sohasida aholi huquqiy savodxonligini oshirishga ko‘maklashish ...; ... xorijiy mamlakatlar milliy institutlari bilan hamkorlikni amalga oshirish.»"
+  },
+  {
+   "id": 2367,
+   "action": "rewrite",
+   "reason": "Tashkil etilgan yil 2669 va 2939 bilan takror; bu fakt Nizomda yo‘q. Nizomning 8-bandiga (rasmiy nom) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 8-bandi) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazining ingliz tilidagi rasmiy qisqartirilgan nomi qaysi?",
+    "payload": {
+     "options": [
+      "National Human Rights Centre",
+      "Uzbek Centre for Human Rights",
+      "National Centre for Human Rights",
+      "National Institute of Human Rights"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "8-band: ingliz tilida «to‘liq — National Centre of the Republic of Uzbekistan for Human Rights, qisqartirilgani — National Centre for Human Rights». «National Human Rights Centre» va «Uzbek Centre for Human Rights» so‘zlar tartibi yoki tarkibi bilan rasmiy nomdan farq qiladi. «National Institute of Human Rights» nomida «Institute» so‘zi bor, Nizomda esa «Centre» qo‘llangan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 8-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 8-band: «v) ingliz tilida: to‘liq — National Centre of the Republic of Uzbekistan for Human Rights, qisqartirilgani — National Centre for Human Rights.»"
+  },
+  {
+   "id": 2401,
+   "action": "rewrite",
+   "reason": "Parij prinsiplari — Nizom normasi emas, manba yo‘q. Nizomning 4-bandiga (Markaz mustaqilligi) bog‘lab qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 4-bandi) Inson huquqlari bo‘yicha Milliy markaz o‘z vakolatlarini barcha davlat organlari va tashkilotlar, ularning mansabdor shaxslaridan ___ ravishda amalga oshiradi.",
+    "payload": {
+     "options": [
+      "kelishilgan",
+      "muvofiq",
+      "ixtiyoriy",
+      "mustaqil"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-band: «Markaz o‘z vakolatlarini barcha davlat organlari va tashkilotlar, ularning mansabdor shaxslaridan mustaqil ravishda amalga oshiradi». Xuddi shu qoida PQ-4056 qarorining 1-bandida ham mustahkamlangan. «Kelishilgan», «ixtiyoriy» va «muvofiq» so‘zlari bu normada qo‘llanilmaydi va mustaqillik tamoyilining ma’nosini o‘zgartiradi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 4-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 4-band: «Markaz o‘z vakolatlarini barcha davlat organlari va tashkilotlar, ularning mansabdor shaxslaridan mustaqil ravishda amalga oshiradi.»"
+  },
+  {
+   "id": 2417,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «strategik maqsad» Nizomda shu tarzda belgilanmagan, chalg‘ituvchilar absurd. Nizomning 11-bandi «e» kichik bandidagi funksiyalar bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 11-bandi) Aholi huquqiy savodxonligini oshirishga ko‘maklashish, ilmiy tadqiqotlar va noshirlik sohasida Inson huquqlari bo‘yicha Milliy markaz amalga oshiradigan funksiyalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz jamiyatda inson huquqlari madaniyatini shakllantirishga yo‘naltirilgan milliy dasturlar va harakat rejalarini ishlab chiqadi.",
+      "2) Markaz “Demokratlashtirish va inson huquqlari” ilmiy-davriy nashrini chop etadi.",
+      "3) Markaz o‘qitishni tashkil etish uchun oliy ta’lim muassasalari o‘qituvchilari va xorijiy mutaxassislarni jalb etadi.",
+      "4) Davlat organlari xodimlarini inson huquqlari bo‘yicha o‘qitish mexanizmlarini Oliy ta’lim vazirligi shakllantiradi, Markaz faqat taklif beradi.",
+      "5) Markaz inson huquqlari bo‘yicha adabiyotlar tayyorlaydi, teleko‘rsatuv va radioeshittirishlar tayyorlash esa uning funksiyasiga kirmaydi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-band «e» kichik bandi: Markaz «jamiyatda inson huquqlari madaniyatini shakllantirishga yo‘naltirilgan milliy dasturlar va harakat rejalarini ishlab chiqadi», «o‘qitishni tashkil etish uchun oliy ta’lim muassasalari o‘qituvchilari, amaliyotchi mutaxassislar, xorijiy mutaxassislarni jalb etadi», «“Demokratlashtirish va inson huquqlari” ilmiy-davriy nashrini ... chop etadi». Demak, 1, 2, 3-fikrlar to‘g‘ri. 4-fikr xato: davlat organlari xodimlarini o‘qitish mexanizmlari va tartibini Markazning o‘zi shakllantiradi. 5-fikr xato: Markaz «adabiyotlar, teleko‘rsatuv va radioeshittirishlar tayyorlaydi va taqdim qiladi».",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 11-band «e»: «inson huquqlari bo‘yicha adabiyotlar, teleko‘rsatuv va radioeshittirishlar tayyorlaydi va taqdim qiladi; inson huquqlari masalalari bo‘yicha davlat organlari xodimlarini o‘qitish ... mexanizmlarini va tartibini shakllantiradi»"
+  },
+  {
+   "id": 2427,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; chalg‘ituvchilar absurd («soliq hisobotlari», «intizomiy choralar»), javob stemdan taxmin qilinadi. Nizomning 11-bandi «v» kichik bandidagi yo‘l xaritalarini tasdiqlash tartibiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 11-bandi) Inson huquqlari bo‘yicha Milliy markaz BMT ustav va shartnomaviy organlarining yakuniy taklif va tavsiyalarini bajarish bo‘yicha ishlab chiqqan milliy harakat rejalarini (“yo‘l xaritalari”ni) tasdiqlash uchun qaysi organga taqdim qiladi?",
+    "payload": {
+     "options": [
+      "Vazirlar Mahkamasiga",
+      "Oliy Majlis palatalariga",
+      "Prezident Administratsiyasiga",
+      "Tashqi ishlar vazirligiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-band «v» kichik bandi: Markaz BMT organlarining tavsiyalarini bajarish bo‘yicha «milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqadi va O‘zbekiston Respublikasi Oliy Majlisi palatalariga tasdiqlash uchun taqdim qiladi». PQ-4056 qarorining 5-bandi ham Qonunchilik palatasi va Senatga yo‘l xaritalarini tasdiqlashni tavsiya qiladi. Vazirlar Mahkamasi va Prezident Administratsiyasiga Markaz takliflar kiritadi, lekin yo‘l xaritalarini ular tasdiqlamaydi. Tashqi ishlar vazirligi bilan Markaz xalqaro hamkorlik rejasini ishlab chiqadi (qarorning 6-bandi).",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 11-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 11-band «v»: «...milliy harakat rejalarini (“yo‘l xaritalari”ni) ishlab chiqadi va O‘zbekiston Respublikasi Oliy Majlisi palatalariga tasdiqlash uchun taqdim qiladi»"
+  },
+  {
+   "id": 2441,
+   "action": "rewrite",
+   "reason": "Bob raqamlari mazmuni noto‘g‘ri berilgan («9 ta huquq», «7 ta vazifa» — sanash), 4-bob «Boshqaruv» emas, 5-bob umuman yo‘q. Nizom qoidalari va boblar nomlarini moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 8, 11, 12 va 18-bandlari) Nizom qoidalarini ular joylashgan boblar bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Direktor maqomining vazirga tenglashtirilishi",
+      "Ishchi va ekspert guruhlar tuzish",
+      "Markazning davlat tilidagi rasmiy nomi",
+      "Jismoniy shaxslar murojaatlarini ko‘rib chiqish"
+     ],
+     "right": [
+      "1-bob. Umumiy qoidalar",
+      "2-bob. Markazning asosiy vazifalari va funksiyalari",
+      "3-bob. Markazning huquqlari va majburiyatlari",
+      "4-bob. Markaz tuzilmasi va uning faoliyatini tashkil etish"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      2,
+      0,
+      1
+     ]
+    },
+    "explanation": "Nizom 5 bobdan iborat: 1-bob «Umumiy qoidalar» (1–9-bandlar, jumladan 8-banddagi rasmiy nom), 2-bob «Markazning asosiy vazifalari va funksiyalari» (10–11-bandlar), 3-bob «Markazning huquqlari va majburiyatlari» (12–13-bandlar), 4-bob «Markaz tuzilmasi va uning faoliyatini tashkil etish» (14–25-bandlar), 5-bob «Yakunlovchi qoida» (26-band). 18-band: «Markaz direktori maqomi ... vazirga ... tenglashtiriladi» — 4-bob. «Ishchi va ekspert guruhlar tuzish» 12-banddagi huquq — 3-bob. Jismoniy shaxslar murojaatlarini ko‘rib chiqish 11-banddagi funksiya — 2-bob.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 8, 11, 12, 18-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova: «1-bob. Umumiy qoidalar», «2-bob. Markazning asosiy vazifalari va funksiyalari», «3-bob. Markazning huquqlari va majburiyatlari», «4-bob. Markaz tuzilmasi va uning faoliyatini tashkil etish», «5-bob. Yakunlovchi qoida»"
+  },
+  {
+   "id": 2455,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit Nizomga zid (Markaz jismoniy shaxslar murojaatlarini ko‘rib chiqadi — 11-band), savol solishtirma va bahsli. Nizomning 12-bandi bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 12-bandi) Fuqaro Aziz Karimov Inson huquqlari bo‘yicha Milliy markazga murojaat qilib, tuman ichki ishlar bo‘limi xodimlari uning huquqlarini buzganini ma’lum qildi. Markaz huquqbuzarlik holatini aniqladi. Nizomga ko‘ra Markaz bu holatda qaysi huquqdan foydalanishi mumkin?",
+    "payload": {
+     "options": [
+      "aybdor xodimlarga nisbatan intizomiy jazo choralarini o‘zi qo‘llash",
+      "aybdor xodimlarga nisbatan o‘zi jinoyat ishini qo‘zg‘atish",
+      "vakolatli davlat organlari tomonidan ma’lumotlar tekshiruvini uyushtirish",
+      "ichki ishlar bo‘limi xodimlarini lavozimidan chetlatish"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "12-band Markazga «inson huquqlarining buzilishi aniqlangan holatlarda vakolatli davlat organlari tomonidan inson huquqlari buzilganligi haqidagi ma’lumotlar tekshiruvini uyushtirish» huquqini beradi. Markaz o‘zi jazo qo‘llamaydi: intizomiy jazo — ish beruvchi (tegishli rahbar) vakolati, jinoyat ishini qo‘zg‘atish — tergov organlari va prokuror vakolati. Xodimlarni lavozimidan chetlatish huquqi ham Nizomda yo‘q; Markaz faqat davlat organlariga tavsiyalar kiritishi mumkin.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 12-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 12-band: «inson huquqlarining buzilishi aniqlangan holatlarda vakolatli davlat organlari tomonidan inson huquqlari buzilganligi haqidagi ma’lumotlar tekshiruvini uyushtirish»"
+  },
+  {
+   "id": 2466,
+   "action": "rewrite",
+   "reason": "Eski kalit Nizomga mos emas: «muqobil ma’ruzalar» Markaz tayyorlaydigan ma’ruzalar emas (Markaz asosiy, milliy va davriy ma’ruzalarni tayyorlaydi); chalg‘ituvchilar absurd. 11-bandning «g» kichik bandi (qonun loyihalari) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 11-bandi) Inson huquqlari bo‘yicha Milliy markaz shaxsni qiynoqqa solishning oldini olishga oid qonun loyihasini tayyorladi va uni davlat organlari hamda fuqarolik jamiyati institutlari bilan keng muhokama qildi. Nizomga ko‘ra Markaz loyihani keyin qanday yo‘l bilan ilgari suradi?",
+    "payload": {
+     "options": [
+      "Qonunchilik palatasiga o‘z nomidan qonunchilik tashabbusi tartibida kiritadi",
+      "Vazirlar Mahkamasiga qaror sifatida qabul qilish uchun kiritadi",
+      "Adliya vazirligiga davlat ro‘yxatidan o‘tkazish uchun yuboradi",
+      "qonunchilik tashabbusi huquqi subyektlariga kiritadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11-band «g» kichik bandi: Markaz «inson huquqlari masalalari bo‘yicha qonun loyihalarini tayyorlash tashabbuslari bilan chiqadi va ularning ... keng muhokamasini o‘tkazadi, shuningdek, ularni qonunchilik tashabbusi huquqi subyektlariga kiritadi». Markazning o‘zi qonunchilik tashabbusi huquqiga ega emas, shuning uchun loyihani Qonunchilik palatasiga o‘z nomidan kirita olmaydi. Adliya vazirligida davlat ro‘yxatidan o‘tkazish idoraviy hujjatlarga taalluqli, qonun loyihasiga emas. Vazirlar Mahkamasi qarori bilan qonun qabul qilinmaydi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 11-band «g»: «...shuningdek, ularni qonunchilik tashabbusi huquqi subyektlariga kiritadi»"
+  },
+  {
+   "id": 2480,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; chalg‘ituvchilar (NATO, OECD, JST) mavzuga aloqasiz — javob taxmin bilan topiladi. Nizomning 11-bandi «j» kichik bandida nomma-nom sanalgan tashkilotlar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 11-bandi) Nizomda Inson huquqlari bo‘yicha Milliy markaz inson huquqlari masalalari bo‘yicha hamkorlik qiladigan tashkilot sifatida nomma-nom ko‘rsatilMAGAN tashkilotni aniqlang.",
+    "payload": {
+     "options": [
+      "Shanxay hamkorlik tashkiloti",
+      "Islom hamkorlik tashkiloti",
+      "Yevropa Ittifoqi",
+      "Yevropada xavfsizlik va hamkorlik tashkiloti"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-band «j» kichik bandi: Markaz «Inson huquqlari bo‘yicha BMT Oliy komissari boshqarmasi, BMT tizimidagi dasturlar, fondlar va ixtisoslashtirilgan muassasalar, Yevropa Ittifoqi, Yevropada xavfsizlik va hamkorlik tashkiloti, Islom hamkorlik tashkiloti va boshqa xalqaro va mintaqaviy tashkilotlar bilan ... hamkorlik qiladi». Shanxay hamkorlik tashkiloti bu ro‘yxatda nomma-nom keltirilmagan. Qolgan uch tashkilot bandda aynan ko‘rsatilgan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 11-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 11-band «j»: «...Yevropa Ittifoqi, Yevropada xavfsizlik va hamkorlik tashkiloti, Islom hamkorlik tashkiloti va boshqa xalqaro va mintaqaviy tashkilotlar bilan ... hamkorlik qiladi»"
+  },
+  {
+   "id": 2497,
+   "action": "rewrite",
+   "reason": "Qabul qilingan sana — yodlash savoli, manba qavsi yo‘q. PQ-4056 qarorining 5-bandidagi qonun loyihalarini Markaz bilan majburiy kelishish tartibiga kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 5-bandi) Vazirlik fuqarolarning yig‘ilishlar o‘tkazish erkinligini cheklashga oid qonun loyihasini ishlab chiqdi. Qarorda o‘rnatilgan tartibga ko‘ra bu loyiha bilan bog‘liq qaysi talab bajarilishi shart?",
+    "payload": {
+     "options": [
+      "loyiha Oliy Majlisning Inson huquqlari bo‘yicha vakili bilan kelishiladi",
+      "loyiha Inson huquqlari bo‘yicha Milliy markaz bilan majburiy kelishiladi",
+      "loyiha Konstitutsiyaviy sudning dastlabki xulosasidan o‘tkaziladi",
+      "loyiha albatta umumxalq muhokamasiga chiqariladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "PQ-4056 qarorining 5-bandi: «Shunday tartib o‘rnatilsinki, unga muvofiq fuqarolarning huquqlari va erkinliklariga rioya qilish va ularni cheklash masalalari bo‘yicha qonun loyihalari Markaz bilan majburiy ravishda kelishiladi». Ombudsman bilan kelishish, umumxalq muhokamasi yoki Konstitutsiyaviy sudning dastlabki xulosasi bu qarorda talab qilinmaydi. Yig‘ilishlar erkinligini cheklash — aynan fuqarolar huquq va erkinliklarini cheklash masalasi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 5-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 5-band: «...fuqarolarning huquqlari va erkinliklariga rioya qilish va ularni cheklash masalalari bo‘yicha qonun loyihalari Markaz bilan majburiy ravishda kelishiladi.»"
+  },
+  {
+   "id": 2669,
+   "action": "rewrite",
+   "reason": "Tashkil etilgan yil 2367 va 2939 bilan takror; manba yo‘q. Nizomning 14-bandiga (tarkibiy bo‘linmalar) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 14-bandi) Inson huquqlari bo‘yicha Milliy markazning asosiy tarkibiy bo‘linmalari muayyan muammolarni hal etish uchun tuzilgan ___ hisoblanadi.",
+    "payload": {
+     "options": [
+      "boshqarmalar",
+      "departamentlar",
+      "bo‘limlar",
+      "sektorlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-band: «Markazning asosiy tarkibiy bo‘linmalari muayyan muammolarni hal etish uchun tuzilgan bo‘limlar hisoblanadi». Bu qoida PQ-4056 ga 1-ilovadagi tashkiliy tuzilmada ham aks etgan (tahlil va tadqiqotlar bo‘limi, xalqaro hamkorlik bo‘limi va boshqalar). «Boshqarma», «departament» va «sektor» Markaz tuzilmasida qo‘llanilmaydi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 14-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 14-band: «Markazning asosiy tarkibiy bo‘linmalari muayyan muammolarni hal etish uchun tuzilgan bo‘limlar hisoblanadi.»"
+  },
+  {
+   "id": 2690,
+   "action": "rewrite",
+   "reason": "Moliyalashtirish manbai 2183 bilan takror; eski kalit to‘liq emas (faqat budjet). Nizomning 21¹-bandiga (moddiy rag‘batlantirish maxsus fondi) ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 21¹-bandi) Inson huquqlari bo‘yicha Milliy markaz xodimlarini moddiy rag‘batlantirish maxsus fondi Adliya organlari va muassasalarini rivojlantirish jamg‘armasi mablag‘lari hisobidan yillik mehnatga haq to‘lash fondining ___ foizi miqdorida tashkil etiladi.",
+    "payload": {
+     "options": [
+      "15",
+      "20",
+      "100",
+      "50"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21¹-band: Maxsus fond «Adliya organlari va muassasalarini rivojlantirish jamg‘armasi mablag‘lari hisobidan yillik mehnatga haq to‘lash fondining 50 foizi miqdorida» tashkil etiladi. 100 foiz — Maxsus fond hisobidan xodimlarga belgilanadigan har oylik ustamalarning yuqori chegarasi (mehnatga haq to‘lash fondining 100 foizigacha). 15 foiz — 23-banddagi PF-1213 bo‘yicha moddiy rag‘batlantirish maxsus fondi, 20 foiz — lavozim maoshlariga qo‘shimcha haq.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 21¹-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 21¹-band: «...Adliya organlari va muassasalarini rivojlantirish jamg‘armasi mablag‘lari hisobidan yillik mehnatga haq to‘lash fondining 50 foizi miqdorida ... Maxsus fond ... tashkil etiladi.»"
+  },
+  {
+   "id": 2718,
+   "action": "rewrite",
+   "reason": "41 nafar fakti 2106 va boshqa partiya bilan takror. Nizomning 21-bandidagi martaba darajasini berish tartibiga kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 21-bandi) Malika Inson huquqlari bo‘yicha Milliy markazda bosh yuriskonsult lavozimida ishlaydi. Unga egallagan lavozimiga muvofiq beriladigan eng yuqori martaba darajasi qaysi va uni kim beradi?",
+    "payload": {
+     "options": [
+      "3-darajali adliya maslahatchisi; Markaz direktori taqdimnomasiga ko‘ra adliya vaziri beradi",
+      "2-darajali adliya maslahatchisi; Markaz direktori o‘z buyrug‘i bilan beradi",
+      "3-darajali adliya maslahatchisi; O‘zbekiston Respublikasi Prezidenti beradi",
+      "1-darajali yurist; adliya vaziri va Markaz direktori qo‘shma buyrug‘i bilan beradi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-band: «3-darajali adliya maslahatchisi — Markazning bosh mutaxassislariga, bosh yuriskonsultiga, kadrlar bo‘yicha bosh inspektoriga, matbuot kotibiga»; «2 va 3-darajali adliya maslahatchilari, shuningdek, 1-darajali yurist martaba darajalari Markaz direktori taqdimnomasi asosida ... adliya vaziri tomonidan beriladi». 2-darajali adliya maslahatchisi bo‘lim boshliqlariga beriladi va uni direktor bermaydi. Prezident faqat Haqiqiy davlat adliya maslahatchisi, 1 va 2-darajali davlat adliya maslahatchisi darajalarini beradi. Qo‘shma buyruq bilan daraja emas, uni berish tartibi tasdiqlanadi; 1-darajali yurist esa yetakchi mutaxassislarga beriladi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 21-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 21-band: «3-darajali adliya maslahatchisi — Markazning bosh mutaxassislariga, bosh yuriskonsultiga ...; 2 va 3-darajali adliya maslahatchilari ... Markaz direktori taqdimnomasi asosida ... adliya vaziri tomonidan beriladi.»"
+  },
+  {
+   "id": 2722,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; chalg‘ituvchilar absurd («hech qanday munosabat yo‘q»), eski izoh Nizomga mos emas (muqobil ma’ruza). Nizomning 11-bandi «v» kichik bandidagi BMT organlari bilan ishlash funksiyalari bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 11-bandi) Inson huquqlari bo‘yicha Milliy markazning milliy ma’ruzalar tayyorlash va BMT organlari tavsiyalari bilan ishlash sohasidagi funksiyalari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz O‘zbekiston Respublikasida inson huquqlari ta’minlanishi holati to‘g‘risidagi hisobotlarni har yili chop etadi.",
+      "2) Markaz BMT ustav va shartnomaviy organlari tavsiyalarini bajarish to‘g‘risida oraliq axborotlar taqdim qiladi.",
+      "3) BMT organlarining yakuniy tavsiyalarini davlat tiliga tarjima qilish Tashqi ishlar vazirligi zimmasida, Markaz bunda ishtirok etmaydi.",
+      "4) Markaz milliy ma’ruzalarni BMT ustav va shartnomaviy organlariga taqdim qiladi.",
+      "5) Milliy ma’ruzalar loyihalari Oliy Majlis palatalarida muhokama qilinmaydi, ular faqat Vazirlar Mahkamasida ko‘rib chiqiladi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "11-band «v» kichik bandi: Markaz «inson huquqlari ta’minlanishi holati to‘g‘risidagi hisobotlarni har yili chop etadi», «BMTning ustav va shartnomaviy organlari tavsiyalarini bajarish to‘g‘risida oraliq axborotlar taqdim qiladi» va «milliy ma’ruzalarini ... BMTning ustav va shartnomaviy organlariga taqdim qiladi» — 1, 2, 4-fikrlar to‘g‘ri. 3-fikr xato: yakuniy tavsiyalarni davlat tiliga tarjima qilish va manfaatdor organlarga jo‘natishni Markaz ta’minlaydi. 5-fikr xato: Markaz milliy ma’ruzalar loyihalarining Oliy Majlis palatalarida muhokamasini o‘z vaqtida o‘tkazishni ta’minlaydi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 11-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 11-band «v»: «...hisobotlarni har yili chop etadi; ... oraliq axborotlar taqdim qiladi; ... yakuniy taklif va tavsiyalarini davlat tiliga tarjima qilish ... ni ta’minlaydi»"
+  },
+  {
+   "id": 2741,
+   "action": "rewrite",
+   "reason": "Asosiy vazifa 2325 bilan takror; chalg‘ituvchilar absurd («soliq undirish», «hukm chiqarish»). Nizomning 23²-bandiga (ilmiy daraja uchun qo‘shimcha haq) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 23²-bandi) Inson huquqlari bo‘yicha Milliy markazda Aziz falsafa doktori (PhD), Malika esa fan doktori (DSc) ilmiy darajasiga ega. Ularning lavozim maoshiga ilmiy daraja uchun to‘lanadigan qo‘shimcha haqning eng ko‘p miqdori qanday?",
+    "payload": {
+     "options": [
+      "Aziz — 20 foizgacha, Malika — 50 foizgacha",
+      "Aziz — 15 foizgacha, Malika — 30 foizgacha",
+      "Aziz — 30 foizgacha, Malika — 60 foizgacha",
+      "Aziz — 50 foizgacha, Malika — 100 foizgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23²-band: «Markaz xodimlarining lavozim maoshiga fan nomzodi yoki falsafa doktori (PhD) ilmiy darajasiga ega shaxslar uchun — lavozim maoshining 30 foizigacha, fan doktori (Doctor of Science) ilmiy darajasiga ega shaxslar uchun — lavozim maoshining 60 foizigacha qo‘shimcha haq to‘lanadi». Demak, Aziz 30 foizgacha, Malika 60 foizgacha oladi. 20 va 15 foiz — 23-banddagi boshqa to‘lovlar (lavozim maoshiga 20 foizli qo‘shimcha, 15 foizli maxsus fond), 50 va 100 foiz — 21¹-banddagi Maxsus fond ko‘rsatkichlari.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 23²-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 23²-band: «...falsafa doktori (PhD) ... — lavozim maoshining 30 foizigacha, fan doktori (Doctor of Science) ... — lavozim maoshining 60 foizigacha qo‘shimcha haq to‘lanadi.»"
+  },
+  {
+   "id": 2755,
+   "action": "rewrite",
+   "reason": "Parij prinsiplari (NHRI talablari) — Nizom normasi emas, «Oliy Majlis oldida javobgar» kabi moslashtirishlar Nizomda yo‘q. Nizomning 21-bandidagi lavozim — martaba darajasi moslashtirishiga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 21-bandi) Inson huquqlari bo‘yicha Milliy markaz lavozimlarini ularga beriladigan eng yuqori martaba darajalari bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Markaz direktori",
+      "Direktorning birinchi o‘rinbosari",
+      "Direktor o‘rinbosari",
+      "Markazning yetakchi mutaxassisi"
+     ],
+     "right": [
+      "1-darajali yurist",
+      "2-darajali davlat adliya maslahatchisi",
+      "O‘zbekiston Respublikasi Haqiqiy davlat adliya maslahatchisi",
+      "1-darajali davlat adliya maslahatchisi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      1,
+      0
+     ]
+    },
+    "explanation": "21-band: «O‘zbekiston Respublikasi Haqiqiy davlat adliya maslahatchisi — Markaz direktoriga; 1-darajali davlat adliya maslahatchisi — Markaz direktorining birinchi o‘rinbosariga; 2-darajali davlat adliya maslahatchisi — Markaz direktori o‘rinbosariga; ... 1-darajali yurist — Markazning yetakchi mutaxassislariga». Martaba darajalari adliya organlari xodimlari uchun nazarda tutilgan darajalardir. Birinchi uch daraja Prezident tomonidan, 1-darajali yurist esa direktor taqdimnomasiga ko‘ra adliya vaziri tomonidan beriladi.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 21-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 21-band: «O‘zbekiston Respublikasi Haqiqiy davlat adliya maslahatchisi — Markaz direktoriga; 1-darajali davlat adliya maslahatchisi — Markaz direktorining birinchi o‘rinbosariga; 2-darajali davlat adliya maslahatchisi — Markaz direktori o‘rinbosariga; ... 1-darajali yurist — Markazning yetakchi mutaxassislariga.»"
+  },
+  {
+   "id": 2758,
+   "action": "rewrite",
+   "reason": "Direktor maqomi (18-band) boshqa partiyalarda bir necha bor so‘ralgan (takror); manba qavsi yo‘q. Nizomning 17-bandiga (direktor vakolatlarini bajarish) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 17-bandi) Inson huquqlari bo‘yicha Milliy markaz direktori xizmat safari tufayli ikki hafta joyida bo‘lmaydi; direktorning birinchi o‘rinbosari ham shu davrda kasallik ta’tilida. Nizomga ko‘ra bu davrda direktor vakolatlarini kim bajaradi?",
+    "payload": {
+     "options": [
+      "Prezident tayinlagan vaqtincha bajaruvchi",
+      "bo‘lim boshliqlaridan biri navbat bilan",
+      "adliya vaziri belgilagan mansabdor shaxs",
+      "rahbar buyrug‘iga ko‘ra boshqa o‘rinbosar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-band: «Direktor joyida bo‘lmagan davrda uning vakolatlarini bajarish Direktorning birinchi o‘rinbosari tomonidan, u bo‘lmaganida esa direktorning buyrug‘iga muvofiq boshqa o‘rinbosar tomonidan amalga oshiriladi». Birinchi o‘rinbosar ham yo‘qligi sababli vakolatlar direktor buyrug‘i bilan ikkinchi o‘rinbosarga o‘tadi. Vaqtincha bajaruvchini Prezident yoki adliya vaziri tayinlashi, bo‘lim boshliqlarining navbatchiligi Nizomda nazarda tutilmagan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 17-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 17-band: «Direktor joyida bo‘lmagan davrda uning vakolatlarini bajarish Direktorning birinchi o‘rinbosari tomonidan, u bo‘lmaganida esa direktorning buyrug‘iga muvofiq boshqa o‘rinbosar tomonidan amalga oshiriladi.»"
+  },
+  {
+   "id": 2810,
+   "action": "rewrite",
+   "reason": "Nizomda yo‘q umumiy moslashtirish (Ombudsman, sudlar, prokuratura vazifalari) — manba yo‘q, Markaz ham fuqarolar murojaatlarini ko‘radi. Nizomning 11-bandidagi funksiyalar va faoliyat sohalari moslashtirishiga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 11-bandi) Inson huquqlari bo‘yicha Milliy markaz funksiyalarini ular Nizomda tegishli bo‘lgan faoliyat sohasi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Jismoniy shaxslar va yuridik shaxslar vakillarini qabul qiladi, ularning murojaatlarini ko‘rib chiqadi",
+      "Inson huquqlari va erkinliklari masalalari bo‘yicha qonun loyihalarining ishlab chiqilishida ishtirok etadi",
+      "Inson huquqlari bo‘yicha teleko‘rsatuv va radioeshittirishlar tayyorlaydi",
+      "Xalqaro va mintaqaviy tadbirlarda O‘zbekiston Respublikasi nomidan ish ko‘radi"
+     ],
+     "right": [
+      "Normativ-huquqiy hujjatlarni takomillashtirish va xalqaro shartnomalarni implementatsiya qilish",
+      "Xalqaro va mintaqaviy tashkilotlar, xorijiy milliy institutlar bilan hamkorlik",
+      "Inson huquqlariga rioya qilish holatini o‘rganish, tahlil qilish va monitoring",
+      "Aholi huquqiy savodxonligi, ilmiy tadqiqotlar va noshirlik"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "11-band funksiyalarni sohalar bo‘yicha guruhlaydi. «b» kichik bandi (rioya qilish holatini o‘rganish va monitoring): Markaz «jismoniy shaxslar va yuridik shaxslarning vakillarini qabul qiladi, ularning murojaatlarini ko‘rib chiqadi». «g» kichik bandi (normativ hujjatlarni takomillashtirish): «qonun loyihalarining ishlab chiqilishi va muhokamasida ishtirok etadi». «e» kichik bandi (savodxonlik, ilmiy tadqiqot, noshirlik): «adabiyotlar, teleko‘rsatuv va radioeshittirishlar tayyorlaydi». «j» kichik bandi (xalqaro hamkorlik): «xalqaro va mintaqaviy tadbirlarda O‘zbekiston Respublikasi nomidan ish ko‘radi».",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 11-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 11-band «b»: «jismoniy shaxslar va yuridik shaxslarning vakillarini qabul qiladi, ularning murojaatlarini ko‘rib chiqadi»; «j»: «xalqaro va mintaqaviy tadbirlarda O‘zbekiston Respublikasi nomidan ish ko‘radi»"
+  },
+  {
+   "id": 2817,
+   "action": "rewrite",
+   "reason": "Parij prinsiplari — Nizom normasi emas, chalg‘ituvchilar absurd. Nizomning 9-bandi (yuridik shaxs maqomi) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 9-bandi) Inson huquqlari bo‘yicha Milliy markazning yuridik shaxs sifatidagi maqomi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Markaz O‘zbekiston Respublikasi Davlat gerbi tasviri tushirilgan, o‘z nomi yozilgan muhrga ega.",
+      "2) Markaz faqat milliy valyutadagi hisob raqamlariga ega bo‘lishi mumkin.",
+      "3) Markaz mustaqil balansga ega.",
+      "4) Markaz alohida yuridik shaxs hisoblanmaydi va Adliya vazirligi balansida turadi.",
+      "5) Markaz Moliya vazirligining G‘aznachiligida g‘azna hisob raqamlariga ega."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-band: «Markaz yuridik shaxs hisoblanib, O‘zbekiston Respublikasi Davlat gerbi tasviri tushirilgan, o‘z nomi yozilgan muhrga, mustaqil balansga, O‘zbekiston Respublikasi Moliya vazirligining G‘aznachiligida g‘azna hisob raqamlariga, milliy va xorijiy valyutadagi hisob raqamlariga ega bo‘ladi». Shuning uchun 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: Markaz xorijiy valyutadagi hisob raqamlariga ham ega. 4-fikr xato: Markaz yuridik shaxs va mustaqil balansga ega.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 9-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 9-band: «Markaz yuridik shaxs hisoblanib, ... muhrga, mustaqil balansga, ... G‘aznachiligida g‘azna hisob raqamlariga, milliy va xorijiy valyutadagi hisob raqamlariga ega bo‘ladi.»"
+  },
+  {
+   "id": 2939,
+   "action": "rewrite",
+   "reason": "Tashkil etilgan yil 2367 va 2669 bilan takror; Nizomda bu fakt yo‘q. Nizomning 19-bandiga (xodimlarni lavozimga tayinlash) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizomning 19-bandi) Malika Inson huquqlari bo‘yicha Milliy markazning Matbuot xizmatiga bosh mutaxassis lavozimiga ishga kirmoqchi. Nizomga ko‘ra uni lavozimga kim tayinlaydi?",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidenti",
+      "Markaz direktori",
+      "O‘zbekiston Respublikasi adliya vaziri",
+      "Direktorning birinchi o‘rinbosari"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-band: «Markaz xodimlari Markaz direktori tomonidan lavozimga tayinlanadi va lavozimdan ozod qilinadi». Prezident faqat direktorni (15-band) va uning birinchi o‘rinbosari hamda o‘rinbosarini (16-band) tayinlaydi. Adliya vaziri xodimlarni tayinlamaydi, balki 2–3-darajali adliya maslahatchisi va 1-darajali yurist martaba darajalarini beradi (21-band). Birinchi o‘rinbosar direktor yo‘qligida uning vakolatlarini bajaradi, lekin tayinlash vakolati Nizomda unga berilmagan.",
+    "source_note": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risidagi nizom (PQ-4056 ga 2-ilova), 19-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4098056 2-ilova 19-band: «Markaz xodimlari Markaz direktori tomonidan lavozimga tayinlanadi va lavozimdan ozod qilinadi.»"
+  },
+  {
+   "id": 5,
+   "action": "rewrite",
+   "reason": "FK bo‘limi haqidagi savol bu Qonunga tegishli emas, manba ko‘rsatilmagan, barcha variantlarda bir xil modda oralig‘i takrorlangan. Qonunning 44-moddasi (turdosh huquqlar obyektlari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 44-moddasi) Quyidagilardan qaysi biri turdosh huquqlar obyekti HISOBLANMAYDI?",
+    "payload": {
+     "options": [
+      "ijrolar",
+      "fonogrammalar",
+      "audiovizual asarlar",
+      "efir orqali ko‘rsatuv beruvchi tashkilotlarning ko‘rsatuvlari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "44-modda: «Turdosh huquqlar obyektlari jumlasiga ijrolar, fonogrammalar, efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotning ko‘rsatuvlari yoki eshittirishlari kiradi». Audiovizual asarlar turdosh huquqlar emas, mualliflik huquqi obyekti hisoblanadi (6-modda). Ijrolar, fonogrammalar va efir tashkilotlarining ko‘rsatuvlari 44-moddada aynan sanab o‘tilgan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 44-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 44-modda: «Turdosh huquqlar obyektlari jumlasiga ijrolar, fonogrammalar, efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotning ko‘rsatuvlari yoki eshittirishlari kiradi.»"
+  },
+  {
+   "id": 14,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «23-modda.» (izoh yo‘q). Ergashma huquqning foiz ko‘rsatkichlari boshqa partiyada so‘ralgan, shu sababli 23-moddaning boshqa qoidalari bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Tasviriy san’at asaridan foydalanish huquqi va ergashma huquq haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Tasviriy san’at asari muallifi asar mulkdoridan o‘z asarini takrorlash huquqini amalga oshirish imkoniyatini berishni talab qilishga haqli.",
+      "2) Tasviriy san’at asari muallifi asar mulkdoridan asarni o‘ziga yetkazib berishni talab qilishga haqli.",
+      "3) Tasviriy san’at asariga mulk huquqining muallifdan boshqa shaxsga tekin o‘tishi ham asarning dastlabki sotilishi hisoblanadi.",
+      "4) Ergashma huquq shartnoma asosida boshqa shaxsga o‘tkazilishi mumkin.",
+      "5) Ergashma huquq faqat muallifning qonun bo‘yicha merosxo‘rlariga mualliflik huquqining amal qilish muddatiga o‘tadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "23-modda: muallif «asar mulkdoridan o‘z asarlarini takrorlash huquqini (foydalanish huquqini) amalga oshirish imkoniyatini berishni talab qilishga haqlidir. Bunda asar mulkdoridan asarni muallifga yetkazib berishni talab qilish mumkin emas». Mulk huquqining muallifdan «(haq evaziga yoki tekin)» o‘tishi dastlabki sotish hisoblanadi. Ergashma huquq «boshqa shaxsga o‘tkazilmaydi va faqat muallifning qonun bo‘yicha merosxo‘rlariga mualliflik huquqining amal qilish muddatiga o‘tadi». Demak, 1, 3, 5-fikrlar to‘g‘ri; 2-fikr (yetkazib berishni talab qilish) va 4-fikr (shartnoma bilan o‘tkazish) xato.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 23-modda: «Bunda asar mulkdoridan asarni muallifga yetkazib berishni talab qilish mumkin emas.» «Mazkur huquq boshqa shaxsga o‘tkazilmaydi va faqat muallifning qonun bo‘yicha merosxo‘rlariga ... o‘tadi.»"
+  },
+  {
+   "id": 50,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 659 bilan bir fakt (ro‘yxatdan o‘tkazish shart emasligi) — takror. 10-moddaning uchinchi qismi (taxallus ostidagi asarda noshirning maqomi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Muallif o‘z romanini “Sohibqiron” taxallusi ostida chop ettirdi; bu taxallus uning kimligiga shubha qoldirmaydigan hollarga kirmaydi. Romanda “Ilm ziyo” nashriyotining nomi ko‘rsatilgan. Boshqa dalillar bo‘lmasa, nashriyot qanday maqomga ega bo‘ladi?",
+    "payload": {
+     "options": [
+      "muallifning vakili hisoblanib, uning huquqlarini himoya qilishga haqli",
+      "romanning muallifi hisoblanadi va unga mualliflik huquqi to‘liq o‘tadi",
+      "hech qanday huquqqa ega bo‘lmaydi, roman esa ijtimoiy mulkka aylanadi",
+      "roman bo‘yicha mutlaq huquqlarning abadiy egasiga aylanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-moddaning uchinchi qismi: asar taxallus ostida chop etilgan taqdirda, «asarni chop etgan, asarda ismi-sharifi yoki nomi ko‘rsatilgan noshir, agar boshqa dalillar bo‘lmasa, muallifning vakili hisoblanadi hamda muallifning huquqlarini himoya qilish ... huquqiga egadir». Bu qoida muallif o‘z shaxsini oshkor etgunicha amal qiladi. Noshir muallif ham, mutlaq huquqlar egasi ham bo‘lib qolmaydi. Taxallus ostidagi asar ijtimoiy mulkka aylanmaydi — unga mualliflik huquqi oshkor qilinganidan keyin 50 yil amal qiladi (35-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 10-modda: «...noshir, agar boshqa dalillar bo‘lmasa, muallifning vakili hisoblanadi hamda muallifning huquqlarini himoya qilish va ularning amalga oshirilishini ta’minlash huquqiga egadir.»"
+  },
+  {
+   "id": 80,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, inglizcha atama («moral rights») va izohda xitoycha belgi («譲») bor. 18-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Muallifning shaxsiy nomulkiy huquqlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Muallif asarni chaqirib olish huquqiga ega, biroq asardan foydalanish huquqini olgan shaxslarga yetkazilgan zararni, shu jumladan boy berilgan foydani qoplashi shart.",
+      "2) Asardan foydalanishga bo‘lgan mutlaq huquqlar boshqa shaxsga o‘tkazilsa, muallifning shaxsiy nomulkiy huquqlari ham unga o‘tadi.",
+      "3) Muallifning shaxsiy nomulkiy huquqlarini amalga oshirishdan voz kechish to‘g‘risidagi kelishuvi o‘z-o‘zidan haqiqiy emas.",
+      "4) Muallif roziligisiz uning asarini so‘zboshi yoki sharhlar bilan nashr etish taqiqlanadi.",
+      "5) Chaqirib olish huquqi, shartnomada boshqacha qoida bo‘lmasa, xizmat asarlariga ham tatbiq etiladi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-modda: muallif asarni chaqirib olishga «asardan foydalanish huquqini olgan shaxslarga ... zararlarning o‘rnini, shu jumladan boy berilgan foydani qoplash sharti bilan» haqli; «muallifning roziligisiz uning asarini bezaklar, so‘zboshi, xotima, sharhlar ... bilan nashr etish taqiqlanadi»; voz kechish to‘g‘risidagi kelishuv «o‘z-o‘zidan haqiqiy emas». Demak, 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato: shaxsiy nomulkiy huquqlar mutlaq huquqlar o‘tkazilganda ham muallifning o‘zida saqlanadi. 5-fikr xato: chaqirib olish qoidalari, shartnomada boshqacha qoida bo‘lmasa, xizmat asarlariga tatbiq etilmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 18-modda: «Muallifning o‘z shaxsiy nomulkiy huquqlarini amalga oshirishdan voz kechish to‘g‘risida ... kelishuvi va bu haqdagi arizasi o‘z-o‘zidan haqiqiy emas.»"
+  },
+  {
+   "id": 159,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit qonunda yo‘q («fuqarolik, ma’muriy yoki jinoiy protsess» — 67-modda faqat «qonunchilikda belgilangan tartibda» deydi), chalg‘ituvchilar absurd. 65-modda (himoya usullari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 65-moddasi) Mualliflik huquqi va turdosh huquqlarni himoya qilish usullari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Muallif va ijrochi o‘z huquqlari buzilganda huquqbuzardan ma’naviy ziyon qoplanishini talab qilishga haqli.",
+      "2) Zarar o‘rniga kompensatsiya (tovon) faqat zarar yetkazilganligi isbotlangan taqdirda undiriladi.",
+      "3) Mulkiy huquqlarni jamoaviy asosda boshqaruvchi tashkilot o‘zi boshqarayotgan shaxslarning buzilgan huquqlarini himoya qilib, o‘z nomidan sudga ariza bilan murojaat etishga haqli.",
+      "4) Huquq buzilishining oldini olish choralari natijasida uchinchi shaxslarga yetkazilgan zararlar davlat budjetidan qoplanadi.",
+      "5) Huquqbuzar huquqbuzarlik orqali daromad olgan bo‘lsa, boy berilgan foyda bunday daromaddan kam bo‘lmagan miqdorda qoplanishini talab qilish mumkin."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "65-modda: «Muallif va ijrochi o‘z huquqlari buzilgan taqdirda, huquqbuzardan ma’naviy ziyon qoplanishini talab qilishga haqlidir»; jamoaviy boshqaruvchi tashkilot «o‘z nomidan ariza bilan sudga murojaat etishga haqlidir»; huquqbuzar daromad olgan bo‘lsa, boy berilgan foyda «bunday daromadlardan kam bo‘lmagan miqdorda» qoplanadi. Demak, 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: tovon «zararlar yetkazilishi faktidan qat’i nazar» to‘lanadi. 4-fikr xato: uchinchi shaxslarga yetkazilgan zararlar «huquqbuzar hisobidan undirib olinishi kerak».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 65-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 65-modda: «...zararlar yetkazilishi faktidan qat’i nazar ... tovonni to‘lashini»; «...uchinchi shaxslarga yetkazilgan zararlar ... huquqbuzar hisobidan undirib olinishi kerak.»"
+  },
+  {
+   "id": 191,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «38-modda.»; to‘g‘ri javob stemdagi «ikki turi» so‘zidan taxmin qilinadi. 38-moddaning beshinchi qismi (huquqlar mutlaq bo‘lmagan deb hisoblanishi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38-moddasi) Yozuvchi Aziz o‘z qissasini nashr etish huquqini mualliflik shartnomasi asosida “Baraka” MChJ ga berdi. Shartnomada berilayotgan huquqning mutlaqligi yoki mutlaq emasligi haqida hech narsa yozilmagan. Endi Aziz qissani nashr etish huquqini “Nur” nashriyotiga ham bermoqchi. Qonunga ko‘ra bu holat qanday baholanadi?",
+    "payload": {
+     "options": [
+      "Aziz haqli emas: shartnomada ko‘rsatilmasa, huquqlar mutlaq huquq sifatida o‘tadi",
+      "Aziz haqli emas: bunday shartnoma tuzilmagan deb hisoblanadi",
+      "Aziz faqat “Baraka” MChJ ning yozma roziligini olgan taqdirdagina haqli bo‘ladi",
+      "Aziz haqli: shartnoma bo‘yicha o‘tkazilgan huquqlar mutlaq bo‘lmagan huquqlar hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "38-modda: «Mualliflik shartnomasi bo‘yicha boshqa shaxslarga o‘tkaziladigan huquqlar, agar shartnomada bevosita boshqacha qoida nazarda tutilgan bo‘lmasa, mutlaq bo‘lmagan huquqlar hisoblanadi». Mutlaq bo‘lmagan huquqlar shartnomasi foydalanuvchiga asardan huquq egasi va shunday ruxsat olgan boshqa shaxslar bilan «teng ravishda» foydalanishga ijozat beradi. Shuning uchun Aziz “Nur” nashriyotiga ham huquq bera oladi va buning uchun “Baraka” MChJ ning roziligi talab qilinmaydi. Shartnomaning haqiqiyligiga bu holat ta’sir qilmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 38-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 38-modda: «Mualliflik shartnomasi bo‘yicha boshqa shaxslarga o‘tkaziladigan huquqlar, agar shartnomada bevosita boshqacha qoida nazarda tutilgan bo‘lmasa, mutlaq bo‘lmagan huquqlar hisoblanadi.»"
+  },
+  {
+   "id": 217,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; savol «himoyalanadimi?» shaklida, chalg‘ituvchilar sust. 6-modda (mualliflik huquqi obyektlari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5, 6 va 8-moddalari) Quyidagilardan qaysilari mualliflik huquqi obyektlari hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) Xoreografiya asarlari va pantomimalar.",
+      "2) Barcha turdagi EHM uchun dasturlar, shu jumladan operatsiya tizimlari.",
+      "3) Ilmiy asarda bayon etilgan g‘oya va konsepsiyaning o‘zi, ifoda shaklidan qat’i nazar.",
+      "4) Geografiya xaritalari va topografiyaga taalluqli tarhlar.",
+      "5) Rasmiy ramzlar — bayroqlar va gerblar."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda mualliflik huquqi obyektlari qatorida «xoreografiya asarlari va pantomimalar», «jo‘g‘rofiya, geologiya xaritalari ... topografiya va boshqa fanlarga taalluqli tarhlar» va «barcha turdagi EHM uchun dasturlar, shu jumladan ... amaliy dasturlar va operatsiya tizimlari»ni sanaydi — 1, 2, 4 to‘g‘ri. 3 xato: 5-moddaga ko‘ra mualliflik huquqi «g‘oyalar, prinsiplar, ... konsepsiyalarga emas, balki ifoda shakliga nisbatan» tatbiq etiladi. 5 xato: rasmiy ramzlar va belgilar (bayroqlar, gerblar) 8-moddaga ko‘ra mualliflik huquqi obyekti bo‘lmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 5, 6, 8-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 6-modda: «barcha turdagi EHM uchun dasturlar, shu jumladan ... amaliy dasturlar va operatsiya tizimlari»; 5-modda: «Mualliflik huquqi g‘oyalar, prinsiplar ... yoki konsepsiyalarga emas, balki ifoda shakliga nisbatan tatbiq etiladi.»"
+  },
+  {
+   "id": 228,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «50 yil.»; muddat fakti boshqa partiyada (54-modda) so‘ralgan — takror. 46-modda (turdosh huquqlarning muhofaza belgisi) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 46-moddasi) Fonogramma va unga yozilgan ijroga bo‘lgan mutlaq huquqlar egalari foydalanadigan turdosh huquqlarning muhofaza belgisi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Belgi aylana ichidagi lotincha «P» harfini o‘z ichiga oladi.",
+      "2) Belgi aylana ichidagi lotincha «C» harfini o‘z ichiga oladi.",
+      "3) Belgida mutlaq turdosh huquqlar egasining ismi-sharifi (nomi) ko‘rsatiladi.",
+      "4) Belgida fonogramma birinchi marta chop etilgan yil ko‘rsatiladi.",
+      "5) Belgini qo‘llash turdosh huquqlar yuzaga kelishining majburiy sharti hisoblanadi."
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "46-modda: belgi «fonogrammaning har bir nusxasida va (yoki) u saqlanadigan g‘ilofda aks ettiriladi hamda quyidagi uch unsurdan iborat bo‘ladi: aylana ichidagi lotincha «P» harfi; mutlaq turdosh huquqlar egasining ismi-sharifi (nomi); fonogramma birinchi marta chop etilgan yil». Demak, 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato: «C» harfi mualliflik huquqining muhofaza belgisi (11-modda). 5-fikr xato: huquq egalari belgidan «foydalanishlari mumkin», 45-moddaga ko‘ra turdosh huquqlar yuzaga kelishi uchun hech qanday rasmiyatchilik talab qilinmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 46-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 46-modda: «...quyidagi uch unsurdan iborat bo‘ladi: aylana ichidagi lotincha «P» harfi; mutlaq turdosh huquqlar egasining ismi-sharifi (nomi); fonogramma birinchi marta chop etilgan yil.»"
+  },
+  {
+   "id": 257,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 399 bilan bir fakt (hayot + 70 yil), bu fakt boshqa partiyalarda ham so‘ralgan — takror. 36-modda (meros bo‘yicha o‘tish) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Mualliflik huquqining meros bo‘yicha o‘tishi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Muallifning shaxsiy nomulkiy huquqlari meros bo‘yicha o‘tadi.",
+      "2) Muallifning mulkiy huquqlari meros bo‘yicha o‘tadi.",
+      "3) Merosxo‘rlar bo‘lmasa, muallifning shaxsiy nomulkiy huquqlarini himoya qilish mulkiy huquqlarni jamoaviy asosda boshqaruvchi tashkilot zimmasiga yuklanadi.",
+      "4) Merosxo‘rlarning muallif shaxsiy nomulkiy huquqlarini himoya qilish huquqi muddat bilan cheklanmaydi.",
+      "5) Mualliflik huquqi bir necha merosxo‘rga tegishli bo‘lsa, ulardan hech biri boshqalarining asardan foydalanishini yetarli asoslarsiz taqiqlashga haqli emas."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "36-modda: «Muallifning mulkiy huquqlari meros bo‘yicha o‘tadi. Muallifning shaxsiy nomulkiy huquqlari meros bo‘yicha o‘tmaydi.» Merosxo‘rlarning bu huquqlarni himoya qilish huquqi «muddat bilan cheklanmaydi». Bir necha merosxo‘rdan «hech biri boshqa merosxo‘rlarning asardan foydalanishini yetarli asoslarsiz taqiqlashga haqli emas». Demak, 2, 4, 5-fikrlar to‘g‘ri. 1-fikr xato, 3-fikr ham xato: merosxo‘rlar bo‘lmasa, himoya «maxsus vakolatli davlat organi zimmasiga yuklanadi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 36-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 36-modda: «Muallifning merosxo‘rlari bo‘lmagan taqdirda, uning shaxsiy nomulkiy huquqlarini himoya qilish maxsus vakolatli davlat organi zimmasiga yuklanadi.»"
+  },
+  {
+   "id": 280,
+   "action": "rewrite",
+   "reason": "Mazmun 18–19-moddalarga mos, lekin 80-savol bilan bir faktni so‘raydi (nomulkiy/mulkiy bo‘linish) va stemda manba yo‘q. 19-moddadagi mutlaq huquqlar ro‘yxati bo‘yicha «qaysi biri KIRMAYDI» turiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Quyidagilardan qaysi biri muallifning asardan foydalanishga bo‘lgan mutlaq huquqlari tarkibiga KIRMAYDI?",
+    "payload": {
+     "options": [
+      "asarni tarjima qilish huquqi",
+      "asar nusxalarini import qilish huquqi",
+      "asarni prokatga berish huquqi",
+      "asarni chaqirib olish huquqi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "19-moddaning uchinchi qismi muallifning mutlaq huquqlari qatorida «tarqatish maqsadida asarning nusxalarini ... import qilish (import qilish huquqi)», «asarning asl nusxasini yoki nusxalarini prokatga berish (prokatga berish huquqi)» va «asarni tarjima qilish (tarjima qilish huquqi)»ni sanaydi. Asarni chaqirib olish huquqi mulkiy emas — 18-moddaga ko‘ra u muallifning shaxsiy nomulkiy huquqi (oshkor qilishga bo‘lgan huquq tarkibida). Shuning uchun u 19-moddadagi ro‘yxatga kirmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 19-modda: «...import qilish (import qilish huquqi); ... prokatga berish (prokatga berish huquqi); ... asarni tarjima qilish (tarjima qilish huquqi)»; 18-modda: «...oshkor qilishga bo‘lgan huquq), shu jumladan chaqirib olish huquqi»"
+  },
+  {
+   "id": 281,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, «cheksiz — shaxsiy mualliflik huquqlari» kabi juftliklar noaniq, «hayot + 70 yil» fakti boshqa savollar bilan takror. 54-modda (turdosh huquqlar muddati) bo‘yicha moslashtirishga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 54-moddasi) Turdosh huquqlarni ularning amal qilish muddati bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Ijrochining ijroga nisbatan mulkiy huquqlari",
+      "Fonogrammani tayyorlovchining huquqlari",
+      "Efir yoki kabel orqali ko‘rsatuv beruvchi tashkilotning o‘z ko‘rsatuviga huquqlari",
+      "Ijrochining ism-sharifga bo‘lgan huquqi"
+     ],
+     "right": [
+      "Birinchi marta efirga uzatilgan yoki kabel orqali yuborilganidan keyin 50 yil",
+      "Muddatsiz muhofaza qilinadi",
+      "Birinchi marta ijro etilgandan keyin 50 yil",
+      "Birinchi marta chop etilganidan keyin 50 yil (chop etilmasa — birinchi yozuvdan keyin 50 yil)"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "54-modda: ijrochiga nisbatan huquqlar «ijro birinchi marta ijro etilgandan keyin ellik yil mobaynida» amal qiladi; ijrochining ism-sharifga bo‘lgan va ijroni buzib ko‘rsatilishidan himoya qilish huquqlari «muddatsiz muhofaza qilinadi». Fonogrammani tayyorlovchining huquqlari «fonogramma birinchi marta chop etilganidan keyin ellik yil mobaynida yoxud, agar fonogramma ... birinchi yozuvidan keyin ellik yil ichida chop etilmagan bo‘lsa, shu muddat mobaynida» amal qiladi. Efir yoki kabel tashkilotining huquqlari ko‘rsatuv «birinchi marta efirga uzatilganidan yoki birinchi marta kabel orqali yuborilganidan keyin ellik yil» amal qiladi. Muddatlar yuridik fakt yuz bergan yildan keyingi yilning 1-yanvaridan hisoblanadi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 54-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 54-modda: «Ijrochining ismi-sharifga bo‘lgan ... huquqlari muddatsiz muhofaza qilinadi.»"
+  },
+  {
+   "id": 308,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «45-modda.»; chalg‘ituvchilar sust. 45-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Turdosh huquqlar subyektlari va bu huquqlarning yuzaga kelishi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ijrochilar turdosh huquqlar subyekti hisoblanadi.",
+      "2) Fonogrammalarni tayyorlovchilar turdosh huquqlar subyekti hisoblanadi.",
+      "3) Nashriyotlar va bosmaxonalar turdosh huquqlar subyekti hisoblanadi.",
+      "4) Turdosh huquqlar yuzaga kelishi uchun ularning obyektini ro‘yxatdan o‘tkazish talab qilinadi.",
+      "5) Retranslyatsiya mualliflar va ijrochilarning efirga uzatish va kabel orqali yuborishga bo‘lgan huquqlariga rioya qilingan holda amalga oshirilishi kerak."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "45-modda: «Ijrochilar, fonogrammalarni tayyorlovchilar, efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotlar turdosh huquqlar subyektlaridir. Turdosh huquqlarning yuzaga kelishi va amalga oshirilishi uchun ... ro‘yxatdan o‘tkazish yoki biron-bir boshqa rasmiyatchilikka rioya etish talab qilinmaydi». Retranslyatsiya mualliflar, ijrochilar va boshqa huquq egalarining efirga uzatish, kabel orqali yuborishga bo‘lgan huquqlariga rioya qilingan holda amalga oshirilishi kerak. Demak, 1, 2, 5-fikrlar to‘g‘ri. 3-fikr xato: nashriyot va bosmaxonalar turdosh huquqlar subyektlari ro‘yxatida yo‘q. 4-fikr xato: ro‘yxatdan o‘tkazish talab qilinmaydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 45-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 45-modda: «Ijrochilar, fonogrammalarni tayyorlovchilar, efir yoki kabel orqali ko‘rsatuv yoxud eshittirish beruvchi tashkilotlar turdosh huquqlar subyektlaridir.»"
+  },
+  {
+   "id": 384,
+   "action": "rewrite",
+   "reason": "Mazmun to‘g‘ri, lekin 8-modda boshqa partiyada xuddi shu shaklda so‘ralgan (takror) va to‘g‘ri javob «hammasi». 9-modda (rasmiy hujjatlar, ramzlar loyihalariga huquqlar) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Rasmiy hujjatlar, ramzlar va belgilarning loyihalariga bo‘lgan huquqlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Rasmiy hujjat loyihasiga bo‘lgan mualliflik huquqi loyihani yaratgan (ishlab chiqqan) shaxsga tegishli.",
+      "2) Loyiha asosida rasmiy hujjat tayyorlashda unga faqat loyiha muallifining roziligi bilan o‘zgartish kiritiladi.",
+      "3) Loyihani ishlab chiqqan shaxs, agar topshiriq bergan organ taqiqlamagan bo‘lsa, o‘zi yaratgan loyihani chop etishga haqli.",
+      "4) Vakolatli organ loyihadan, u ishlab chiquvchi tomonidan chop etilgan yoki tegishli organga yuborilgan bo‘lsa, uning roziligisiz foydalanishi mumkin.",
+      "5) Qabul qilingan rasmiy hujjatdan loyihani ishlab chiqqan shaxsning ismi-sharifi albatta ko‘rsatilgan holda foydalaniladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: loyihaga mualliflik huquqi «loyihani yaratgan (ishlab chiqqan) shaxsga tegishlidir»; u, «agar ... topshiriq bergan organ tomonidan taqiqlangan bo‘lmasa, o‘zi yaratgan loyihani chop etishga haqlidir»; vakolatli organ loyihadan, «agar loyiha ... chop etilgan yoki tegishli organga yuborilgan bo‘lsa, mazkur shaxsning roziligisiz foydalanishi mumkin». Demak, 1, 3, 4-fikrlar to‘g‘ri. 2-fikr xato: o‘zgartishlar «rasmiy hujjat ... tayyorlayotgan organning xohishiga ko‘ra» kiritiladi. 5-fikr xato: qabul qilingan hujjatdan loyiha muallifining ismi-sharifini «ko‘rsatmagan holda» foydalaniladi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 9-modda: «Vakolatli organ loyiha asosidagi rasmiy hujjat ... qabul qilganidan (tasdiqlaganidan) keyin ... loyihani ishlab chiqqan shaxsning ismi-sharifini ko‘rsatmagan holda foydalaniladi.»"
+  },
+  {
+   "id": 399,
+   "action": "rewrite",
+   "reason": "«Hayot + 70 yil» — 257 va boshqa partiyalardagi savollar bilan takror. 39-modda (shartnomada muddat ko‘rsatilmaganda bekor qilish) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 39-moddasi) Shoira Malika 2021-yil 1-martda “Baraka” MChJ bilan she’rlar to‘plamidan foydalanish bo‘yicha mualliflik shartnomasi tuzdi; shartnomada huquq qancha muddatga o‘tkazilishi ko‘rsatilmagan. Malika shartnomani bekor qilmoqchi. Qonunga ko‘ra u buni eng erta qachondan va qanday shart bilan amalga oshira oladi?",
+    "payload": {
+     "options": [
+      "2024-yil 1-martdan keyin, foydalanuvchini kamida bir oy oldin yozma ogohlantirib",
+      "Istalgan vaqtda, foydalanuvchini kamida uch oy oldin og‘zaki ogohlantirib",
+      "2026-yil 1-martdan keyin, foydalanuvchini kamida olti oy oldin yozma ogohlantirib",
+      "2031-yil 1-martdan keyin, foydalanuvchini kamida bir yil oldin yozma ogohlantirib"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "39-moddaning uchinchi qismi: muddat haqida shart bo‘lmagan taqdirda, «shartnoma tuzilgan sanadan boshlab besh yil o‘tganidan keyin, agar foydalanuvchi shartnoma bekor qilinguniga qadar kamida olti oy oldin bu haqda yozma ravishda ogohlantirilgan bo‘lsa, shartnoma muallif tomonidan bekor qilinishi mumkin». 2021-yil 1-mart + 5 yil = 2026-yil 1-mart; ogohlantirish yozma va kamida olti oy oldin bo‘lishi shart. Istalgan vaqtda yoki og‘zaki ogohlantirish bilan bekor qilishga yo‘l qo‘yilmaydi. Uch yil, o‘n yil, bir oy va bir yil muddatlari bu moddada yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 39-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 39-modda: «...shartnoma tuzilgan sanadan boshlab besh yil o‘tganidan keyin, agar foydalanuvchi shartnoma bekor qilingunga qadar kamida olti oy oldin bu haqda yozma ravishda ogohlantirilgan bo‘lsa, shartnoma muallif tomonidan bekor qilinishi mumkin.»"
+  },
+  {
+   "id": 441,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «66-modda.»; to‘g‘ri javob boshqalardan ancha uzun va batafsil. 66-modda bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 66-moddasi) Sud “Baraka” MChJ omboridan topilgan, “Navo” studiyasi tayyorlagan fonogrammaning kontrafakt nusxalarini musodara qildi. Huquq egasi bo‘lgan “Navo” studiyasi musodara qilingan nusxalarni o‘ziga berishni so‘radi. Qonunga ko‘ra bu nusxalar taqdiri qanday hal etiladi?",
+    "payload": {
+     "options": [
+      "Kim oshdi savdosida sotilib, tushum davlat budjetiga o‘tkaziladi",
+      "Faqat yo‘q qilinadi, huquq egasiga topshirish taqiqlanadi",
+      "Huquqbuzar jarima to‘laganidan keyin unga qaytarib beriladi",
+      "Yo‘q qilinadi, lekin huquq egasi so‘rasa, unga topshirilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "66-modda: kontrafakt nusxalar, ularni tayyorlashda foydalanilgan materiallar va asbob-uskunalar «qonunchilikka muvofiq sud tartibida musodara qilinadi»; «musodara qilingan kontrafakt nusxalari yo‘q qilinishi kerak, ularni huquq egasiga uning iltimosiga binoan topshirish hollari bundan mustasno». Shuning uchun “Navo” studiyasining iltimosi qanoatlantirilishi mumkin. Kim oshdi savdosida sotish yoki huquqbuzarga qaytarish qonunda nazarda tutilmagan; huquq egasiga topshirish esa taqiqlanmagan, balki istisno sifatida bevosita ruxsat etilgan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 66-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 66-modda: «Asarlarning va turdosh huquqlar obyektlarining musodara qilingan kontrafakt nusxalari yo‘q qilinishi kerak, ularni huquq egasiga uning iltimosiga binoan topshirish hollari bundan mustasno.»"
+  },
+  {
+   "id": 444,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «37-modda.»; to‘g‘ri javob ta’rifni takrorlaydi. 37-moddaning uchinchi qismi (ijtimoiy mulk asardan foydalanish sharti) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Mualliflik huquqining amal qilish muddati tugagan asardan foydalanayotgan har qanday shaxs qaysi shartni bajarishi shart?",
+    "payload": {
+     "options": [
+      "muallifning shaxsiy nomulkiy huquqlariga rioya etishi",
+      "merosxo‘rlarga mualliflik haqi to‘lashi",
+      "asardan faqat notijorat maqsadda foydalanishi",
+      "maxsus vakolatli organdan ruxsat olishi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "37-modda: muddatning tugashi asarning «ijtimoiy mulkka aylanishini bildiradi»; «Ijtimoiy mulk bo‘lgan asarlardan har qanday shaxs mualliflik haqini to‘lamagan holda erkin foydalanishi mumkin. Bunda muallifning shaxsiy nomulkiy huquqlariga rioya etilishi kerak». Demak, haq to‘lash, ruxsat olish yoki faqat notijorat maqsadda foydalanish talab qilinmaydi. Mualliflik, ism-sharif va obro‘ni himoya qilish huquqlari muddatsiz muhofaza qilinadi (35-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 37-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 37-modda: «Ijtimoiy mulk bo‘lgan asarlardan har qanday shaxs mualliflik haqini to‘lamagan holda erkin foydalanishi mumkin. Bunda muallifning shaxsiy nomulkiy huquqlariga rioya etilishi kerak.»"
+  },
+  {
+   "id": 490,
+   "action": "rewrite",
+   "reason": "Eski kalit amaldagi tahrirga zid: 2021-yil 20-avgustdagi O‘RQ-709 tahririda tovon BHMning 20 baravaridan 1000 baravarigacha (30–15 000 emas). Manba qavsi qo‘shilib, variantlar tuzatildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 65-moddasi) Huquq egasi zarar o‘rnini qoplash o‘rniga tovon to‘lashni talab qilganda, tovon qaysi miqdorda belgilanadi?",
+    "payload": {
+     "options": [
+      "BHMning 30 baravaridan 15 000 baravarigacha",
+      "BHMning 20 baravaridan 1 000 baravarigacha",
+      "BHMning 10 baravaridan 500 baravarigacha",
+      "BHMning 50 baravaridan 2 000 baravarigacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "65-moddaning birinchi qismi (O‘RQ-709 tahririda): huquq egasi «zararlar yetkazilishi faktidan qat’i nazar, huquqbuzarlikning xususiyati va huquqbuzarning aybi darajasidan kelib chiqib ... zarar qoplanishi o‘rniga bazaviy hisoblash miqdorining yigirma baravaridan ming baravarigacha miqdorda to‘lanishi lozim bo‘lgan tovonni to‘lashini» talab qilishga haqli. «30–15 000 BHM» oraliq amaldagi matnga mos emas. 10–500 va 50–2 000 BHM oraliqlari qonunda yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 65-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 65-modda: «...bazaviy hisoblash miqdorining yigirma baravaridan ming baravarigacha miqdorda to‘lanishi lozim bo‘lgan tovonni to‘lashini»"
+  },
+  {
+   "id": 506,
+   "action": "rewrite",
+   "reason": "Qonun normasi emas (JIMT/WIPO a’zoligi), 581 bilan bir fakt va ziddiyatli javob (1992 va 1991). 4-modda (mualliflik huquqining amal qilish sohasi) bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Fransiya fuqarosi bo‘lgan yozuvchining romani 2025-yil 10-aprelda Parijda birinchi marta chop etildi, 2025-yil 2-mayda esa Toshkentda nashr etildi. Yozuvchi O‘zbekistonda doimiy yashamaydi. Xalqaro shartnomalarni hisobga olmaganda, roman O‘zbekiston Respublikasida birinchi marta chop etilgan deb hisoblanadimi?",
+    "payload": {
+     "options": [
+      "Yo‘q, chunki muallif O‘zbekiston fuqarosi emas va unda doimiy yashamaydi",
+      "Yo‘q, chunki buning uchun asar 14 kun ichida nashr etilishi talab etiladi",
+      "Ha, chunki chet eldagi dastlabki nashrdan so‘ng 30 kun o‘tmasdan O‘zbekistonda chiqqan",
+      "Ha, lekin faqat roman O‘zbekistonda davlat ro‘yxatidan o‘tkazilgan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: «Agar asar O‘zbekiston Respublikasi hududidan tashqarida birinchi marta chop etilgan sanadan so‘ng o‘ttiz kun ichida O‘zbekiston Respublikasi hududida chop etilgan bo‘lsa, O‘zbekiston Respublikasida ham birinchi marta chop etilgan deb hisoblanadi». 10-apreldan 2-maygacha 22 kun o‘tgan, demak shart bajarilgan. Mualliflik huquqi muallifning fuqaroligi va doimiy turish joyidan qat’i nazar O‘zbekistonda birinchi chop etilgan asarlarga tatbiq etiladi. 14 kunlik muddat qonunda yo‘q, ro‘yxatdan o‘tkazish esa talab qilinmaydi (10-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 4-modda: «Agar asar O‘zbekiston Respublikasi hududidan tashqarida birinchi marta chop etilgan sanadan so‘ng o‘ttiz kun ichida O‘zbekiston Respublikasi hududida chop etilgan bo‘lsa, O‘zbekiston Respublikasida ham birinchi marta chop etilgan deb hisoblanadi.»"
+  },
+  {
+   "id": 546,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «26-modda.»; chalg‘ituvchilar «Umuman mumkin emas» kabi absurd. 26-modda bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Asardan muallifning ismi-sharifi va manbani ko‘rsatgan holda erkin foydalanish haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Oshkor qilingan asardan ilmiy, tanqidiy va reklama bilan bog‘liq bo‘lmagan axborot maqsadlarida ko‘zlangan maqsadga mos hajmda iqtibos olish mumkin.",
+      "2) Daromad olishni ko‘zlamagan holda ko‘zi ojizlar uchun qabariq nuqtali harflar bilan chop etilgan asarlarni takrorlashga yo‘l qo‘yiladi.",
+      "3) Omma oldida so‘zlangan siyosiy nutqni gazetada takrorlash mumkin, bunda uni to‘plamlarda chop etish huquqi ham gazetaga o‘tadi.",
+      "4) Axborot-kutubxona muassasalari raqamli shakldagi asar nusxalarini o‘quvchilarga uyda foydalanish uchun berishi mumkin.",
+      "5) Kundalik siyosiy va iqtisodiy masalalarga oid gazeta maqolasini, agar muallif buni maxsus taqiqlamagan bo‘lsa, boshqa gazetada takrorlash mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "26-modda iqtibos olishga «ilmiy, tadqiqiy, munozaraviy, tanqidiy hamda reklama bilan bog‘liq bo‘lmagan axborot maqsadlarida ko‘zlangan maqsadga mos hajmda», ko‘zi ojizlar uchun qabariq nuqtali harflarda takrorlashga «daromad olishni ko‘zlamagan holda», kundalik masalalarga oid maqolalarni boshqa gazetalarda takrorlashga — muallif «maxsus taqiqlagan hollar bundan mustasno» — yo‘l qo‘yadi. Demak, 1, 2, 5-fikrlar to‘g‘ri. 3-fikr xato: siyosiy nutqlarni «to‘plamlarda chop etish huquqi muallifda saqlanib qoladi». 4-fikr xato: raqamli nusxalar «faqat axborot-kutubxona muassasalarining binolarida» vaqtincha foydalanishga beriladi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 26-modda: «...raqamli shaklda ifodalangan asarlarning nusxalari ... faqat axborot-kutubxona muassasalarining binolarida vaqtinchalik foydalanishga berilishi mumkin.»"
+  },
+  {
+   "id": 581,
+   "action": "rewrite",
+   "reason": "Qonun normasi emas (JIMT/WIPO a’zoligi), 506 bilan ziddiyatli takror (1991 va 1992). 12-modda (hammualliflik) bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Hammualliflik haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Hammualliflar o‘rtasida kelishuv bo‘lmasa, mualliflik haqi ularning ijodiy hissasiga mutanosib taqsimlanadi.",
+      "2) Hammualliflikda yaratilgan asarga mualliflik huquqi, asar bo‘linmas yoki mustaqil qismlardan iborat bo‘lishidan qat’i nazar, hammualliflarga birgalikda tegishli.",
+      "3) Asar bo‘linmas bir butun bo‘lsa, hammualliflardan har biri asardan foydalanishni o‘z xohishiga ko‘ra taqiqlashi mumkin.",
+      "4) Asarning boshqa qismlariga bog‘liq bo‘lmagan holda foydalanish mumkin bo‘lgan qismi mustaqil mazmunga ega qism deb e’tirof etiladi.",
+      "5) Hammualliflardan har biri, kelishuvda boshqacha qoida bo‘lmasa, o‘zi yaratgan mustaqil mazmunli qismdan o‘z xohishiga ko‘ra foydalanishga haqli."
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "12-modda: hammualliflikdagi asarga mualliflik huquqi, «mazkur asar bo‘linmas bir butun yoki ... mustaqil mazmunga ega qismlardan iborat ekanligidan qat’i nazar, hammualliflarga birgalikda tegishli bo‘ladi»; boshqa qismlarga bog‘liq bo‘lmagan holda foydalanish mumkin bo‘lgan qism mustaqil mazmunli qism hisoblanadi; har bir hammuallif o‘zi yaratgan mustaqil qismdan o‘z xohishiga ko‘ra foydalana oladi. Demak, 2, 4, 5-fikrlar to‘g‘ri. 1-fikr xato: kelishuv bo‘lmasa, mualliflik haqi «ular o‘rtasida teng taqsimlanadi». 3-fikr xato: bo‘linmas asardan foydalanishni «yetarli asoslar bo‘lmay turib taqiqlab qo‘yishga hammualliflardan hech biri haqli emas».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 12-modda: «Bunday kelishuv bo‘lmagan taqdirda, asarga bo‘lgan mualliflik huquqi barcha mualliflar tomonidan birgalikda amalga oshiriladi, mualliflik haqi esa ular o‘rtasida teng taqsimlanadi.»"
+  },
+  {
+   "id": 643,
+   "action": "rewrite",
+   "reason": "Eski kalit amaldagi matnga zid: 42-moddada «davriy nashrlar uchun og‘zaki» istisnosi yo‘q (faqat «qonunda nazarda tutilgan hollar» va EHM dasturlari nusxalari). Stemda manba yo‘q. 42-moddaning ikkinchi qismi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 42-moddasi) EHM uchun dasturlar va ma’lumotlar bazalari nusxalarini sotishda mualliflik shartnomasi qaysi holda yozma shaklda tuzilgan deb hisoblanadi?",
+    "payload": {
+     "options": [
+      "sotuvchi va xaridor shartnomani notarial tartibda tasdiqlatgan bo‘lsa",
+      "foydalanish shartlari dastur nusxalarida tegishli tarzda bayon qilingan bo‘lsa",
+      "xaridor nusxa uchun to‘lovni bank orqali amalga oshirgan bo‘lsa",
+      "dastur maxsus vakolatli davlat organida ro‘yxatdan o‘tkazilgan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "42-modda: «Mualliflik shartnomasi yozma shaklda tuzilishi kerak, qonunda nazarda tutilgan hollar bundan mustasno». Ikkinchi qism: EHM dasturlari va ma’lumotlar bazalari nusxalarini sotishda shartnoma, «agar uning shartlari (dasturdan va ma’lumotlar bazasidan foydalanish shartlari) dastur yoki ma’lumotlar bazasi nusxalarida tegishli tarzda bayon qilingan bo‘lsa, yozma shaklda tuzilgan deb hisoblanadi». Notarial tasdiq, davlat ro‘yxatidan o‘tkazish yoki bank orqali to‘lov bu qoidada shart qilinmagan; mualliflik huquqi ro‘yxatdan o‘tkazishni talab qilmaydi (10-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 42-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 42-modda: «EHM uchun dasturlar va ma’lumotlar bazalari nusxalarini sotishda mualliflik shartnomasi, agar uning shartlari ... nusxalarida tegishli tarzda bayon qilingan bo‘lsa, yozma shaklda tuzilgan deb hisoblanadi.»"
+  },
+  {
+   "id": 659,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «10-modda.»; chalg‘ituvchilar izohli va javobni ko‘rsatib beradi. 10-moddaning birinchi va ikkinchi qismlari bo‘yicha raqamlangan fikrlarga qayta yozildi (50-savol shu moddaning uchinchi qismiga ko‘chirildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Mualliflik huquqining yuzaga kelishi va mualliflik presumpsiyasi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Mualliflik huquqi asar birinchi marta chop etilgan kundan boshlab yuzaga keladi.",
+      "2) Fan, adabiyot va san’at asariga mualliflik huquqi uni yaratish fakti bo‘yicha yuzaga keladi.",
+      "3) Mualliflik huquqi yuzaga kelishi va amalga oshirilishi uchun asarni ro‘yxatdan o‘tkazish talab qilinmaydi.",
+      "4) Asar nusxasida muallif sifatida ko‘rsatilgan shaxsning mualliflik presumpsiyasini hech qanday dalil bilan rad etib bo‘lmaydi.",
+      "5) Asarning asl nusxasida muallif sifatida ko‘rsatilgan shaxs, boshqacha hol isbotlanmagan bo‘lsa, asar muallifi hisoblanadi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: «Fan, adabiyot va san’at asariga mualliflik huquqi uni yaratish fakti bo‘yicha yuzaga keladi. Mualliflik huquqining yuzaga kelishi va amalga oshirilishi uchun asarni ro‘yxatdan o‘tkazish yoki biron-bir boshqa rasmiyatchilikka rioya etish talab qilinmaydi». «Asarning asl nusxasida yoki nusxasida muallif sifatida ko‘rsatilgan shaxs, agar boshqacha hol isbotlanmagan bo‘lsa, asar muallifi hisoblanadi». Demak, 2, 3, 5-fikrlar to‘g‘ri. 1-fikr xato: huquq chop etishdan emas, yaratish faktidan yuzaga keladi (oshkor qilinmagan asarlar ham himoyalanadi — 5-modda). 4-fikr xato: presumpsiya rad etilishi mumkin — «boshqacha hol isbotlanmagan bo‘lsa».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 10-modda: «Fan, adabiyot va san’at asariga mualliflik huquqi uni yaratish fakti bo‘yicha yuzaga keladi.»"
+  },
+  {
+   "id": 716,
+   "action": "rewrite",
+   "reason": "Rasmiy hujjatlar fakti (8-modda) boshqa partiyada so‘ralgan — takror; stemda manba yo‘q, «50 yil himoyalanadi» kabi variantlar sust. 16-modda (intervyu mualliflari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Intervyuga bo‘lgan mualliflik huquqi, kelishuvda boshqacha qoida bo‘lmasa, intervyuning ikkala ishtirokchisiga hammualliflar sifatida tegishli; biroq intervyudan foydalanishga faqat ___ roziligi bilan yo‘l qo‘yiladi.",
+    "payload": {
+     "options": [
+      "intervyu olgan jurnalist ish beruvchisining",
+      "intervyu olgan shaxsning",
+      "intervyu chop etilgan nashr muharririning",
+      "intervyu bergan shaxsning"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "16-modda: «Intervyuga bo‘lgan mualliflik huquqi intervyu bergan shaxsga va intervyu olgan shaxsga, agar ular o‘rtasidagi kelishuvda boshqacha qoida nazarda tutilgan bo‘lmasa, hammualliflar sifatida tegishlidir. Intervyudan foydalanishga faqat intervyu bergan shaxsning roziligi bilan yo‘l qo‘yiladi». Intervyu olgan shaxs hammuallif bo‘lsa-da, foydalanishga rozilik berish huquqi qonunda unga emas, intervyu bergan shaxsga berilgan. Nashr muharriri yoki ish beruvchi roziligi 16-moddada nazarda tutilmagan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 16-modda: «Intervyudan foydalanishga faqat intervyu bergan shaxsning roziligi bilan yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 723,
+   "action": "rewrite",
+   "reason": "Manba yo‘q; juftliklar qonunda yo‘q va bahsli («plagiatorlik — nomulkiy zarar», «piratlik — fuqarolik + ma’muriy»). 3-modda (asosiy tushunchalar) bo‘yicha atama–ta’rif moslashtirishiga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Atamalarni ularning qonundagi ta’rifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Retranslyatsiya",
+      "Prokatga berish",
+      "Fonogramma",
+      "Asar nusxasi"
+     ],
+     "right": [
+      "asarning har qanday moddiy shaklda tayyorlangan ko‘chirmasi",
+      "bir tashkilot ko‘rsatuvi yoki eshittirishini boshqa tashkilot tomonidan bir vaqtda efirga uzatish yoki kabel orqali yuborish",
+      "asar asl nusxasi yoki nusxalarini daromad olish maqsadida vaqtinchalik foydalanish uchun berish",
+      "biror ijroning, boshqa ovozlarning har qanday mutlaqo ovozli yozuvi (audiovizual asarga kiritilgan ovozli yozuvdan tashqari)"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      2,
+      3,
+      0
+     ]
+    },
+    "explanation": "3-modda: «asar nusxasi — asarning har qanday moddiy shaklda tayyorlangan ko‘chirmasi»; «prokatga berish — asarlarning asl nusxasini yoki nusxalarini yoxud turdosh huquqlar obyektlarini daromad olish maqsadida vaqtinchalik foydalanish uchun berish»; «retranslyatsiya — ... bir tashkilotning ko‘rsatuv yoki eshittirishini ... boshqa tashkilot tomonidan bir vaqtda efirga uzatish yoki kabel orqali yuborish»; «fonogramma — biron-bir ijroning, boshqa ovozlarning har qanday mutlaqo ovozli yozuvi, audiovizual asarga kiritilgan ovozli yozuv bundan mustasno».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 3-modda: «prokatga berish — asarlarning asl nusxasini yoki nusxalarini yoxud turdosh huquqlar obyektlarini daromad olish maqsadida vaqtinchalik foydalanish uchun berish»"
+  },
+  {
+   "id": 726,
+   "action": "rewrite",
+   "reason": "Stemda manba yo‘q, izoh faqat «25-modda.»; to‘g‘ri variant boshqalardan ancha batafsil, chalg‘ituvchilar absurd. 25-modda bo‘yicha kazus ko‘rinishidagi raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Talaba Aziz shaxsiy maqsadda, muallif roziligisiz va haq to‘lamasdan quyidagi harakatlarni amalga oshirdi. Ulardan qaysilariga qonun YO‘L QO‘YMAYDI?",
+    "payload": {
+     "statements": [
+      "1) Gazetada chop etilgan maqoladan o‘zi uchun nusxa ko‘chirdi.",
+      "2) Kutubxonadan olgan kitobini to‘liq fotonusxa usulida ko‘chirdi.",
+      "3) Oshkor qilingan she’rni qo‘lda daftariga ko‘chirib yozdi.",
+      "4) Notali matnlar to‘plamini reprografik usulda ko‘paytirdi.",
+      "5) Tanishining kompyuteridagi ma’lumotlar bazasining muhim qismini o‘z diskiga ko‘chirib oldi."
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25-modda: «Oshkor qilingan asarni shaxsiy maqsadlarda muallifning ... roziligisiz va haq to‘lamagan holda takrorlashga yo‘l qo‘yiladi». Biroq bu qoida «binolar va inshootlar shaklidagi arxitektura asarlarini», «ma’lumotlar bazalarini yoki ularning muhim qismlarini», qonunda nazarda tutilgan hollardan tashqari EHM dasturlarini takrorlashga hamda «kitoblarni (to‘laligicha) va notali matnlarni reprografik takrorlashga nisbatan tatbiq etilmaydi». Shuning uchun 2, 4, 5-harakatlar taqiqlangan. Gazeta maqolasidan va she’rdan shaxsiy maqsadda nusxa olish (1, 3) ruxsat etilgan.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 25-modda: «...ma’lumotlar bazalarini yoki ularning muhim qismlarini takrorlashga; ... kitoblarni (to‘laligicha) va notali matnlarni reprografik takrorlashga nisbatan tatbiq etilmaydi.»"
+  }
+ ]
+}

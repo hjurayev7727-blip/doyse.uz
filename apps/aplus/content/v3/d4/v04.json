@@ -1,0 +1,183 @@
+{
+  "domain": "d4",
+  "variant": 4,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "«O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida»gi Qonunga ko‘ra quyidagi xalqaro shartnomalardan qaysilari ratifikatsiya qilinishi SHART?",
+      "statements": [
+        "1) O‘zbekistonning boshqa davlat bilan hududiy chegaralanishi to‘g‘risidagi shartnoma",
+        "2) davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi kredit shartnomasi",
+        "3) bajarilishi amaldagi qonunlarni o‘zgartirishni talab etadigan shartnoma",
+        "4) xalqaro kafolat shartnomasi",
+        "5) O‘zbekistonning xalqaro tashkilotdagi ishtiroki to‘g‘risidagi shartnoma"
+      ],
+      "options": [
+        "1, 3, 5",
+        "1, 2, 3",
+        "3, 4, 5",
+        "1, 2, 4, 5"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "18-moddaga ko‘ra hududiy chegaralanish, xalqaro tashkilotlardagi ishtirok to‘g‘risidagi hamda bajarilishi qonunlarni o‘zgartirish yoki yangi qonun qabul qilishni talab etadigan shartnomalar ratifikatsiya qilinadi. Shu moddaning oxirgi qismiga ko‘ra davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi shartnomalar va xalqaro kafolat shartnomalari ratifikatsiya qilinmaydi.",
+      "source": "«O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida»gi Qonun, 18-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 29,
+      "topic": "Ratifikatsiya qilinadigan shartnomalar"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Quyidagilardan qaysi biri «Ma’muriy tartib-taomillar to‘g‘risida»gi Qonunda ma’muriy tartib-taomillarning asosiy prinsipi sifatida KO‘RSATILMAGAN?",
+      "options": [
+        "mutanosiblik",
+        "ishonchning himoya qilinishi",
+        "«bir darcha» orqali amalga oshirish",
+        "sud nazoratining ustuvorligi"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "5-moddada 13 ta prinsip sanalgan: qonuniylik, mutanosiblik, ishonchlilik, tinglanish imkoniyati, ochiqlik va shaffoflik, manfaatdor shaxslar huquqlarining ustunligi, byurokratik rasmiyatchilikka yo‘l qo‘ymaslik, mazmunan qamrab olish, «bir darcha», teng huquqlilik, ishonchning himoya qilinishi, ma’muriy ixtiyoriylikning qonuniyligi va tekshirish. «Sud nazoratining ustuvorligi» bu ro‘yxatda yo‘q.",
+      "source": "«Ma’muriy tartib-taomillar to‘g‘risida»gi Qonun, 5-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 52,
+      "topic": "Ma’muriy tartib-taomillar prinsiplari"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "A. 2026-yil 10-fevralda kafolat muddati belgilanmagan elektr choynak sotib oldi. B. ustaxonada kostyum tiktirib, bajarilgan ishni 2026-yil 15-yanvarda qabul qilib oldi; ish uchun kafolat muddati belgilanmagan. Ikkala holatda ham nuqson 2026-yil 25-iyulda aniqlandi. «Iste’molchilarning huquqlarini himoya qilish to‘g‘risida»gi Qonunga ko‘ra qaysi xulosa TO‘G‘RI?",
+      "options": [
+        "ikkalasi ham nuqsonni bepul bartaraf etishni talab qilishga haqli, chunki nuqson bir yil ichida aniqlangan",
+        "faqat A. talab qo‘yishga haqli, chunki kafolatsiz tovar bo‘yicha nuqson olti oy ichida aniqlangan",
+        "faqat B. talab qo‘yishga haqli, chunki bajarilgan ish bo‘yicha talab muddati ikki yil",
+        "hech biri haqli emas, chunki kafolat muddati belgilanmagan bo‘lsa, talab qo‘yib bo‘lmaydi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "13-moddaga ko‘ra kafolat va yaroqlilik muddati belgilanmagan tovar bo‘yicha nuqson olti oy ichida aniqlansa, iste’molchi talab qo‘yadi: 10-fevraldan olti oy 10-avgustda tugaydi, 25-iyul shu davrga kiradi. 19-moddaga ko‘ra kafolatsiz ish (xizmat) bo‘yicha ham muddat qabul qilingan kundan olti oy: 15-yanvardan 15-iyulgacha, ya’ni B. muddatni o‘tkazib yuborgan. Ikki yillik muddat faqat ko‘chmas mulkka taalluqli.",
+      "source": "«Iste’molchilarning huquqlarini himoya qilish to‘g‘risida»gi Qonun, 13, 19-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 12,
+      "topic": "Nuqson aniqlanishi mumkin bo‘lgan muddatlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Mahalla fuqarolar yig‘ini jamoatchilik monitoringi natijasida tayyorlangan yakuniy hujjatni tuman hokimligiga kiritdi. «Jamoatchilik nazorati to‘g‘risida»gi Qonunga ko‘ra qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) yakuniy hujjat bayonnoma, xulosa, ma’lumotnoma shaklida yoki qonunchilikda nazarda tutilgan boshqa shaklda tayyorlanishi mumkin",
+        "2) yakuniy hujjat davlat organi uchun majburiy ijro xususiyatiga ega",
+        "3) yakuniy hujjat davlat organiga kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi",
+        "4) qo‘shimcha o‘rganish talab etilsa, bu haqda sub’ektga o‘n besh kunlik muddatda og‘zaki xabar qilinadi"
+      ],
+      "options": [
+        "1, 2, 3",
+        "3, 4",
+        "1, 3",
+        "1, 3, 4"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "17-moddaga ko‘ra yakuniy hujjat bayonnoma, xulosa, ma’lumotnoma yoki boshqa shaklda tayyorlanadi va bir oygacha ko‘rib chiqiladi (1 va 3 to‘g‘ri). U majburiy ijro emas, axborot va tavsiya xususiyatiga ega, garchi davlat organlari uni majburiy tartibda ko‘rib chiqsa-da (2 xato). Qo‘shimcha o‘rganish zarur bo‘lsa, o‘n kunlik muddatda yozma shaklda xabar qilinadi (4 xato).",
+      "source": "«Jamoatchilik nazorati to‘g‘risida»gi Qonun, 17-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 46,
+      "topic": "Jamoatchilik nazorati natijalari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«Tabiatni muhofaza qilish to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri ifloslanish, buzilish, kamayib ketish va oqilona foydalanilmaslikdan muhofaza qilinadigan tabiatni muhofaza qilish OBYEKTLARI qatoriga kirmaydi?",
+      "options": [
+        "yer va yer osti boyliklari",
+        "atmosfera havosi va suvlar",
+        "o‘simlik va hayvonot dunyosi",
+        "sanoat chiqindilari"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "2-moddaga ko‘ra yer, yer osti boyliklari, suvlar, o‘simlik va hayvonot dunyosi hamda atmosfera havosi tabiatni muhofaza qilish obyektlari hisoblanadi. Sanoat chiqindilari muhofaza obyekti emas, balki atrof-muhitga salbiy ta’sir manbai sifatida tartibga solinadi.",
+      "source": "«Tabiatni muhofaza qilish to‘g‘risida»gi Qonun, 2-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 30,
+      "topic": "Tabiatni muhofaza qilish obyektlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "PF-5618-son Farmonga ko‘ra jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirish tizimli va uzviy tashkil etiladigan prinsip elementlarini to‘g‘ri ketma-ketlikda joylashtiring: 1) mahalla; 2) shaxs; 3) jamiyat; 4) oila; 5) tashkilot; 6) ta’lim muassasasi.",
+      "options": [
+        "2, 4, 6, 1, 5, 3",
+        "2, 4, 1, 6, 5, 3",
+        "4, 2, 1, 6, 5, 3",
+        "2, 1, 4, 6, 3, 5"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Farmonning 3-bandiga ko‘ra huquqiy ong va madaniyatni yuksaltirish «shaxs — oila — mahalla — ta’lim muassasasi — tashkilot — jamiyat» prinsipi bo‘yicha tizimli va uzviy tashkil etiladi. Boshqa variantlarda mahalla va ta’lim muassasasi yoki shaxs va oilaning o‘rni almashtirilgan.",
+      "source": "PF-5618-son Farmon (09.01.2019), 3-band · 01.09.2026 holatiga ko‘ra",
+      "document_number": 31,
+      "topic": "Huquqiy madaniyatni yuksaltirish prinsipi"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 33,
+      "topic": "Jamoat birlashmasini tuzish va a’zolik",
+      "a": {
+        "stem": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonunga ko‘ra jamoat birlashmasi kamida necha nafar fuqaroning tashabbusi bilan tuziladi?",
+        "kind": "number",
+        "accepted": [
+          "10",
+          "o‘n",
+          "o'n"
+        ],
+        "show": "10 nafar",
+        "explanation": "8-moddaga ko‘ra jamoat birlashmasi kamida o‘n nafar fuqaroning tashabbusi bilan tuziladi; tashabbuskorlar ta’sis syezdi (konferensiyasi) yoki umumiy yig‘ilishini chaqiradi.",
+        "source": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonun, 8-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Shu Qonunga ko‘ra O‘zbekiston Respublikasining necha yoshga to‘lgan fuqarolari respublika siyosiy partiyalarining a’zosi bo‘lishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "18",
+          "o‘n sakkiz",
+          "o'n sakkiz"
+        ],
+        "show": "18 yosh",
+        "explanation": "9-moddaga ko‘ra o‘n sakkiz yoshga to‘lgan fuqarolar siyosiy partiya a’zosi bo‘lishi mumkin; bir partiya a’zosi ayni vaqtda boshqa partiya a’zosi bo‘la olmaydi.",
+        "source": "«O‘zbekiston Respublikasida jamoat birlashmalari to‘g‘risida»gi Qonun, 9-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 22,
+      "topic": "Ombudsmanga qo‘yiladigan talablar va ma’ruzasi",
+      "a": {
+        "stem": "Ombudsman o‘z faoliyati to‘g‘risidagi yillik ma’ruzani Oliy Majlis palatalariga hisobot yilidan keyingi yilning fevral oyining qaysi kunidan kechiktirmay taqdim etadi? Kunni raqamda yozing.",
+        "kind": "number",
+        "accepted": [
+          "15"
+        ],
+        "show": "15-fevral",
+        "explanation": "2024-yilgi Qonunga ko‘ra ombudsman har yili, hisobot yilidan keyingi yilning 15-fevralidan kechiktirmay Oliy Majlis palatalariga ma’ruza taqdim etadi.",
+        "source": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun (O‘RQ-1002), 14-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ombudsman lavozimiga nomzod saylanish kuni necha yoshga to‘lgan bo‘lishi kerak?",
+        "kind": "number",
+        "accepted": [
+          "30",
+          "o‘ttiz",
+          "o'ttiz"
+        ],
+        "show": "30 yosh",
+        "explanation": "Qonunga ko‘ra saylanish kuni 30 yoshga to‘lgan, kamida besh yil O‘zbekiston hududida muqim yashayotgan O‘zbekiston fuqarosi ombudsman lavozimiga saylanishi mumkin.",
+        "source": "«O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida»gi Qonun (O‘RQ-1002), 5-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

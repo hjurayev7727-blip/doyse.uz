@@ -1,0 +1,1245 @@
+{
+ "batch": 19,
+ "questions": [
+  {
+   "id": 2091,
+   "type": "single",
+   "stem": "Byudjet loyihasi Oliy Majlisga qachon taqdim etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1-oktabrgacha",
+     "1-noyabrgacha",
+     "1-sentabrgacha",
+     "1-dekabrgacha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "75-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 75-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2114,
+   "type": "single",
+   "stem": "Subventsiya va dotatsiya qanday farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Subventsiya — maqsadli yordam, dotatsiya — umumiy moliyaviy yordam",
+     "Ikkalasi ham maqsadli yordam — faqat beruvchi byudjet darajasida farq qiladi",
+     "Ikkalasi ham qaytariladigan byudjet ssudasi — faqat muddatida farq qiladi",
+     "Farqi yo‘q — ikkalasi ham umumiy moliyaviy yordamning sinonimlari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "55-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 55-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2197,
+   "type": "single",
+   "stem": "Davlat byudjeti nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organlari va byudjet tashkilotlari tomonidan tuziladigan yillik xarajatlar ro‘yxati va smetalari yig‘indisi",
+     "Davlat funksiyalarini bajarish uchun shakllantiriladigan markazlashtirilgan moliyaviy resurslar jamg‘armasi",
+     "Davlat tomonidan belgilanadigan soliqlar va yig‘imlar tizimi hamda ularni undirish tartibi",
+     "Moliya vazirligining Markaziy bankdagi yagona g‘azna hisobvarag‘idagi pul mablag‘lari qoldig‘i"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2267,
+   "type": "fill_blank",
+   "stem": "Byudjet jarayonining ___ ta bosqichi mavjud.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "3",
+     "4",
+     "6"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "4 bosqich.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 60-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2399,
+   "type": "single",
+   "stem": "Byudjet yili qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1-yanvar — 31-dekabr",
+     "1-sentabr — 31-avgust",
+     "1-iyul — 30-iyun",
+     "1-aprel — 31-mart"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Asosiy qoida.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 27,
+   "type": "single",
+   "stem": "Meros qachon ochilgan hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Meros qoldiruvchi vafot etganidan bir yil o‘tgach yoki merosxo‘rlar notariusga murojaat qilgan kunda",
+     "Vasiyatnoma notarius tomonidan ochilgan va barcha merosxo‘rlarga rasman e’lon qilingan kunda",
+     "Notarius merosxo‘rlarni chaqirgan kunda yoki sud bedarak yo‘qolgan deb topish haqida qaror chiqargan kunda",
+     "Meros qoldiruvchi vafot etgan kunda yoki sud vafot etgan deb e’lon qilgan qaror kuchga kirgan kunda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1120-modda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1120-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 133,
+   "type": "fill_blank",
+   "stem": "Emansipatsiya uchun voyaga yetmagan shaxs kamida ___ yoshda bo‘lishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "17",
+     "14",
+     "15"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "16 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 27-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 212,
+   "type": "single",
+   "stem": "Xususiy mulkdagi mol-mulkning miqdori va qiymati cheklanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ko‘chmas mulk bo‘yicha qonun bilan cheklanadi",
+     "Ha — eng yuqori miqdori har yili qonun bilan belgilanadi",
+     "Hokim qarori bilan hududiy me’yorlar asosida cheklanadi",
+     "Cheklanmaydi (qonundagi ayrim hollardan tashqari)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "208-modda: xususiy mulk daxlsiz, davlat tomonidan muhofaza qilinadi, miqdori va qiymati cheklanmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 208-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 271,
+   "type": "single",
+   "stem": "Majburiyat tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir shaxs (qarzdor) boshqa shaxs (kreditor) foydasiga muayyan harakatni amalga oshirishi yoki undan saqlanishi shart bo‘lgan munosabat",
+     "Sud qarori bilan bir shaxsga boshqa shaxs foydasiga yuklangan, faqat sud ijrochisi orqali ijro etiladigan vazifa",
+     "Bir shaxs (qarzdor) boshqa shaxs (kreditor) foydasiga faqat pul summasini to‘lashi shart bo‘lgan, boshqa harakatlarni qamramaydigan munosabat",
+     "Taraflarning har qanday kelishuvi, u fuqarolik huquq va burchlarini keltirib chiqarish-chiqarmasligidan qat’i nazar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "234-modda aynan shunday ta’rif beradi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 234-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 390,
+   "type": "matching",
+   "stem": "Yosh va muomala layoqati darajasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "6 yoshgacha",
+     "6–14 yosh",
+     "14–18 yosh",
+     "18 yosh"
+    ],
+    "right": [
+     "Faqat mayda maishiy bitimlar",
+     "To‘liq muomala layoqati",
+     "To‘liq bo‘lmagan layoqat — daromadini mustaqil tasarruf etadi",
+     "Muomalaga layoqatsiz — barcha bitimlar vakil orqali"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     2,
+     1
+    ]
+   },
+   "explanation": "17, 22, 25 va 27-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 391,
+   "type": "single",
+   "stem": "Majburiyatni ta’minlashning oltita usuliga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Neustoyka va garov",
+     "Qarzdorning mol-mulkini ushlab qolish",
+     "Kafillik va kafolat",
+     "Zakalat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Olti usul: neustoyka, garov, ushlab qolish, kafillik, kafolat, zakalat.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 259–326-moddalar",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 472,
+   "type": "single",
+   "stem": "Shartnoma erkinligi prinsipi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Taraflarning istalgan vaqtda, bir tomonlama tartibda va sababsiz shartnomani bekor qilish huquqiga ega ekanligi",
+     "Har qanday shartnomani, shu jumladan ko‘chmas mulk bo‘yicha ham, og‘zaki shaklda tuzish mumkinligi",
+     "Shartnoma tuzishga majburlashga yo‘l qo‘yilmasligi; qonunda nazarda tutilmagan shartnomalar ham tuzilishi mumkinligi",
+     "Taraf shartnoma shartlarini javobgarliksiz bajarmaslik va uni o‘z xohishiga ko‘ra o‘zgartirish huquqi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "354-modda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 354-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 580,
+   "type": "single",
+   "stem": "Nuqsonli tovar olgan iste’molchi qanday talablar qo‘yishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Tovarni sifatlisiga almashtirish",
+     "Nuqsonlarni bepul bartaraf etish",
+     "Narxni mutanosib kamaytirish",
+     "Shartnomani bekor qilib pulni qaytarish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "412-modda beshta huquqni beradi; beshinchisi — xarajatlarni qoplash.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 412-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 775,
+   "type": "single",
+   "stem": "Shartnoma tushunchasi qanday berilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir shaxsning fuqarolik huquq va majburiyatlarini belgilash, o‘zgartirish yoki bekor qilishga qaratilgan bir tomonlama bitimi",
+     "Ikki yoki bir necha shaxsning fuqarolik huquq va majburiyatlarini belgilash, o‘zgartirish yoki bekor qilish to‘g‘risidagi kelishuvi",
+     "Faqat notarial tasdiqlangan, ikki shaxsning mulkiy majburiyatlarini belgilovchi yozma hujjat",
+     "Sud tomonidan taraflar uchun fuqarolik huquq va majburiyatlarini belgilash to‘g‘risida chiqarilgan qaror"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "353-modda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 353-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 789,
+   "type": "single",
+   "stem": "Bitim tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolik huquq va burchlarini belgilash, o‘zgartirish yoki bekor qilishga qaratilgan harakat",
+     "Huquqiy oqibat keltirib chiqarish-chiqarmasligidan qat’i nazar, shaxsning har qanday harakati",
+     "Faqat sud tomonidan tasdiqlangan, taraflar huquq va burchlarini belgilovchi hujjat",
+     "Faqat yozma shaklda tuzilgan va ikki taraf imzolagan, mulkiy huquqlarni belgilovchi kelishuv"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "101-modda aynan shunday ta’rif beradi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 101-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 849,
+   "type": "single",
+   "stem": "Kafillik shartnomasi bo‘yicha kafil nima uchun javobgar bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa uchun — kafil faqat qarzdorni majburiyatni bajarishga undaydi",
+     "Boshqa shaxsning kreditori oldida uning majburiyatini bajarish uchun",
+     "Faqat qarzdorning pul majburiyati uchun, boshqa majburiyatlar uchun emas",
+     "Faqat kreditor oldidagi o‘z shaxsiy majburiyatini bajarish uchun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "292-modda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 292-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 937,
+   "type": "case",
+   "stem": "Vasiyatnoma to‘liq amal qiladimi?",
+   "context": "Toshboy butun mol-mulkini singlisiga vasiyat qildi. Uning 14 yoshli o‘g‘li va xotini bor.",
+   "payload": {
+    "options": [
+     "Yo‘q — voyaga yetmagan o‘g‘il majburiy ulush oladi",
+     "Ha, vasiyat erkinligi mutlaq",
+     "Sud o‘zi taqsimlaydi",
+     "Yo‘q — vasiyatnoma butunlay bekor bo‘ladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1135-modda: voyaga yetmagan farzand qonun bo‘yicha tegadigan ulushining kamida yarmini majburiy tartibda oladi; qolgan qismi vasiyatnomaga muvofiq o‘tadi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1135-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 940,
+   "type": "single",
+   "stem": "O‘zbekistonda qanday mulk shakllari mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xususiy, kollektiv (jamoa) va aralash (davlat-xususiy) mulk",
+     "Xususiy, ommaviy (davlat — respublika va munitsipal) va umumiy mulk",
+     "Faqat davlat mulki — respublika va munitsipal mulk shaklida",
+     "Faqat xususiy va davlat mulki; umumiy mulk alohida shakl emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "167-modda: barcha mulk shakllarining tenghuquqliligi ta’minlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 167-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 952,
+   "type": "single",
+   "stem": "Mualliflik huquqi qanday huquq hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ashyoviy huquq — mulk huquqi kabi boshqa shaxsga o‘tadi",
+     "Ma’muriy huquq — davlat organi tomonidan beriladi",
+     "Mulkiy huquq — shartnoma bo‘yicha erkin sotilishi mumkin",
+     "Shaxsiy nomulkiy huquq — boshqa shaxsga o‘tkazilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1042-modda: mualliflik huquqi muallifning shaxsiy nomulkiy huquqi bo‘lib, undan voz kechib bo‘lmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1042-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 956,
+   "type": "single",
+   "stem": "1-moddaga ko‘ra fuqarolik qonunchiligi qanday negizlarga asoslanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Ishtirokchilarning tengligi",
+     "Mulk daxlsizligi",
+     "Shartnoma erkinligi",
+     "Xususiy ishlarga aralashishga yo‘l qo‘yilmasligi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1-modda barcha to‘rt negizni ham sanaydi; shuningdek buzilgan huquqlarni tiklash va sud himoyasi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 967,
+   "type": "single",
+   "stem": "Mulk huquqi qanday uch vakolatdan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sotish, sotib olish va ijaraga berish",
+     "Olish, saqlash va boshqa shaxsga berish",
+     "Meros qilib olish, hadya va oldi-sotdi",
+     "Ega bo‘lish, foydalanish va tasarruf etish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "164-modda: mulk huquqi — mol-mulkka ega bo‘lish, undan foydalanish va uni tasarruf etish huquqi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 164-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1018,
+   "type": "single",
+   "stem": "Bitimning notarial shakli qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yozma bitimda taraflar imzosini notarius tomonidan tasdiqlash",
+     "Yozma bitimni FHDY organida taraflar ishtirokida qayd etish",
+     "Og‘zaki bitimni bankda ro‘yxatdan o‘tkazib, imzolarni tasdiqlash",
+     "Yozma bitimni sud majlisida taraflar ishtirokida tasdiqlash"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "112-modda: notarial tasdiqlash qonunda ko‘rsatilgan hollarda yoki taraflar kelishuviga ko‘ra majburiy.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 112-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1045,
+   "type": "single",
+   "stem": "Fuqarolik qonunchiligi qanday munosabatlarni tartibga soladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat mulkiy munosabatlarni, shaxsiy nomulkiy munosabatlardan tashqari",
+     "Faqat shartnomaviy munosabatlarni, delikt majburiyatlaridan tashqari",
+     "Mulkiy va ular bilan bog‘liq shaxsiy nomulkiy munosabatlarni",
+     "Ma’muriy va soliq munosabatlarini, hokimiyat bo‘ysunuviga asoslangan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-modda: mulkiy huquqlar, intellektual faoliyat natijalariga bo‘lgan huquqlar, shartnomaviy va boshqa majburiyatlar hamda mulkiy munosabatlar bilan bog‘liq shaxsiy nomulkiy munosabatlar.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1134,
+   "type": "single",
+   "stem": "Fuqarolar o‘rtasidagi bitim qachon oddiy yozma shaklda tuzilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ko‘chmas mulk bo‘yicha bitimlarda, summasidan qat’i nazar",
+     "Har doim — bitim summasidan qat’i nazar barcha bitimlar yozma tuziladi",
+     "Bitim summasi bazaviy hisoblash miqdorining besh baravaridan ortiq bo‘lsa",
+     "Bitim summasi bazaviy hisoblash miqdorining o‘n baravaridan ortiq bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "107-modda: BHM ning 10 baravaridan ortiq bo‘lgan fuqarolararo bitimlar yozma shaklda tuziladi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 107-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1188,
+   "type": "single",
+   "stem": "Munitsipal mulkka nimalar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalliy byudjet, uy-joy fondi, maktab, bog‘cha, kutubxona, kasalxona kabi mahalliy organlar mulki",
+     "Faqat mahalliy davlat hokimiyati organlari tomonidan tashkil etilgan tijorat korxonalari va ularning ustav kapitali",
+     "Faqat yer, yer osti boyliklari, suv va boshqa tabiiy resurslar — umummilliy boylik sifatida",
+     "Faqat mahalliy hokimiyat hududidagi yer uchastkalari va ular ustidagi xususiy binolar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Munitsipal mulk — mahalliy davlat organlari tasarrufidagi mulk.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 167-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1219,
+   "type": "single",
+   "stem": "Vasiyatnomani vakil orqali tuzish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat notarius ruxsati bilan",
+     "Yo‘q — faqat shaxsan tuziladi",
+     "Ha, ishonchnoma bilan",
+     "Ha, ikki guvoh bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Vasiyatnoma — qat’iy shaxsiy bitim; vakil orqali tuzish taqiqlanadi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1291,
+   "type": "fill_blank",
+   "stem": "Qonun bo‘yicha vorislikning ___ ta navbati mavjud.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "4",
+     "3",
+     "5"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "5 navbat.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1300,
+   "type": "single",
+   "stem": "14–18 yoshdagi voyaga yetmagan o‘z stipendiyasini qanday tasarruf etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ota-onasining yozma roziligi bilan",
+     "Faqat vasiylik va homiylik organi ruxsati bilan",
+     "Mustaqil ravishda — qonuniy vakil roziligisiz",
+     "Umuman tasarruf eta olmaydi — 18 yoshgacha"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda: 14–18 yoshdagilar o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etish huquqiga ega. Jiddiy bitimlar uchun esa ota-ona roziligi kerak.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 25-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1339,
+   "type": "single",
+   "stem": "Sha’n va qadr-qimmatga putur yetkazuvchi ma’lumot OAV da tarqatilsa, raddiya qayerda beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘sha ommaviy axborot vositasida",
+     "Jabrlanuvchi tanlagan har qanday nashrda",
+     "Raddiya berilmaydi — faqat tovon to‘lanadi",
+     "Faqat sud majlisida, ochiq e’lon qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "100-modda: raddiya aynan o‘sha vositada berilishi shart; isbot yuki ma’lumot tarqatgan shaxsda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 100-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1363,
+   "type": "single",
+   "stem": "Bitimlar taraflari soniga ko‘ra qanday turlarga bo‘linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bo‘linmaydi — barcha bitimlar ikki taraflama hisoblanadi",
+     "Faqat ikki turga: bir taraflama va ikki taraflama",
+     "Bir taraflama, ikki taraflama va ko‘p taraflama",
+     "Uch turga: og‘zaki, oddiy yozma va notarial"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "102-modda: bir tarafning irodasi yetarli bo‘lsa — bir taraflama bitim (masalan, vasiyatnoma); ikki yoki bir necha tarafning kelishilgan irodasi — shartnoma.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 102-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1392,
+   "type": "single",
+   "stem": "Majburiyatda kreditor va qarzdor qanday farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ikkalasi bir xil huquqlarga ega — har biri bir-biridan bajarishni talab qila oladi",
+     "Farq faqat pul majburiyatida bor — boshqa majburiyatlarda taraflar teng hisoblanadi",
+     "Kreditor — majburiyatni bajarishi shart bo‘lgan taraf, qarzdor — talab qilish huquqiga ega taraf",
+     "Kreditor — talab qilish huquqiga ega taraf, qarzdor — majburiyatni bajarishi shart bo‘lgan taraf"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "234-modda: qarzdor bajaradi, kreditor talab qiladi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 234-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1433,
+   "type": "single",
+   "stem": "Yer va yer osti boyliklari qanday mulk hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xususiy mulk — yer egasiga tegishli",
+     "Respublika mulki — umummilliy boylik",
+     "Munitsipal mulk — hokimlik tasarrufida",
+     "Umumiy mulk — fuqarolarning ulushli mulki"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "167-modda va Konstitutsiyaning 68-moddasi: umummilliy boylik, respublika mulki.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 167-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1622,
+   "type": "fill_blank",
+   "stem": "Majburiyatni ta’minlashning ___ ta usuli mavjud.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "4",
+     "8",
+     "6"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "6 usul.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1668,
+   "type": "single",
+   "stem": "To‘liq muomala layoqati necha yoshda vujudga keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21",
+     "14",
+     "16",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "22-modda: to‘liq hajmda voyaga yetganda — 18 yoshga to‘lganda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1677,
+   "type": "single",
+   "stem": "Mualliflik huquqi obyekti bo‘lishi uchun asar qanday shartlarga javob berishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nashr etilgan va kamida bir marta ommaga taqdim etilgan bo‘lishi",
+     "Intellektual mulk agentligida ro‘yxatdan o‘tgan va guvohnoma olgan bo‘lishi",
+     "Ijodiy mehnat natijasi bo‘lishi va obyektiv shaklda mavjud bo‘lishi",
+     "Tijorat qiymatiga ega bo‘lishi va yozma shaklda mavjud bo‘lishi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1042-modda: ifodalanish shakli, qadr-qimmati va maqsadidan qat’i nazar.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1042-modda",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1816,
+   "type": "fill_blank",
+   "stem": "Fuqarolar o‘rtasidagi bitim BHM ning ___ baravaridan ortiq bo‘lsa yozma shaklda tuziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "20",
+     "50",
+     "5"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "10 baravar.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 107-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1820,
+   "type": "single",
+   "stem": "Oferta nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir yoki bir necha aniq shaxsga yuborilgan, tuzilgan shartnomani bekor qilish niyatini ifodalovchi taklif",
+     "Bir yoki bir necha aniq shaxsga qaratilgan, shartnoma tuzish niyatini aniq ifodalovchi taklif",
+     "Taraflar tomonidan hali imzolanmagan, barcha muhim shartlarni o‘z ichiga olmagan shartnoma loyihasi",
+     "Taklif olgan shaxsning uni to‘liq va so‘zsiz qabul qilganligi haqidagi javobi (rozilik)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "369-modda: taklif qiluvchi — offerent; taklifga rozilik esa aksept deb ataladi (akseptant).",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 369-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1831,
+   "type": "matching",
+   "stem": "Tushuncha va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Oferta",
+     "Aksept",
+     "Neustoyka",
+     "Zakalat"
+    ],
+    "right": [
+     "Taklifga rozilik",
+     "Majburiyatni ta’minlash usuli",
+     "Jarima yoki penya shaklidagi to‘lov",
+     "Shartnoma tuzish taklifi"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     2,
+     1
+    ]
+   },
+   "explanation": "369, 260 va 259–326-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1949,
+   "type": "fill_blank",
+   "stem": "To‘liq muomala layoqati ___ yoshda vujudga keladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "18",
+     "21",
+     "14"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "18 yosh.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1979,
+   "type": "single",
+   "stem": "Hadya shartnomasining asosiy belgisi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ashyoni muddatli va tekin foydalanishga berish",
+     "Ashyoni yoki mulkiy huquqni tekinga berish",
+     "Ashyoni yoki mulkiy huquqni haq evaziga berish",
+     "Ashyoni boshqa ashyoga ayirboshlab berish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "502-modda: hadya qiluvchi hadya oluvchiga ashyoni mulk qilib tekinga beradi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 502-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1989,
+   "type": "single",
+   "stem": "Neustoyka nima va u qanday shakllarda bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Majburiyatni bajarmaganlik uchun to‘lanadigan pul summasi; jarima yoki penya shaklida",
+     "Majburiyatni bajarmaganlik uchun to‘lanadigan pul summasi; faqat bir martalik jarima shaklida",
+     "Sud tomonidan undiriladigan sud xarajatlari va davlat boji; to‘lov yoki kompensatsiya shaklida",
+     "Kreditorga yetkazilgan zarar summasi; faqat kunlik penya shaklida hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "260-modda: neustoyka — umumiy nom; jarima bir martalik aniq summa, penya esa har kun o‘sib boruvchi to‘lov.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 260-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1992,
+   "type": "single",
+   "stem": "Fuqarolik kodeksining birinchi va ikkinchi qismlari qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996-yil 29-avgust va 1998-yil 21-dekabr",
+     "1992-yil 8-dekabr va 1993-yil 29-avgust",
+     "1995-yil 21-dekabr va 1996-yil 29-avgust",
+     "1994-yil 21-dekabr va 1995-yil 29-avgust"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Birinchi qism — 1995-yil 21-dekabr, ikkinchi qism — 1996-yil 29-avgust. Kodeks 2 qism, 9 bo‘lim va 1200 dan ortiq moddadan iborat.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2050,
+   "type": "single",
+   "stem": "Bank kredit shartnomasida qarz oluvchining majburiyati nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Olingan summani qaytarish va uning uchun foizlar to‘lash",
+     "Faqat foizlarni to‘lash, asosiy summa esa hisobdan chiqariladi",
+     "Garov qo‘yish va garov qiymatini bank foydasiga o‘tkazish",
+     "Faqat asosiy summani qaytarish, foizlar to‘lanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "744-modda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 744-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2062,
+   "type": "single",
+   "stem": "Vasiyat erkinligi qaysi qoida bilan cheklanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud roziligi",
+     "Merosxo‘rlar soni",
+     "Majburiy ulush qoidasi",
+     "Notarial tasdiq talabi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1135-modda: voyaga yetmagan yoki mehnatga qobiliyatsiz farzandlar, mehnatga qobiliyatsiz er-xotin va ota-ona qonun bo‘yicha tegadigan ulushning kamida yarmini olishi shart.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1135-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2070,
+   "type": "case",
+   "stem": "Sud guvohlarni eshitadimi?",
+   "context": "Botir do‘stidan 7 mln so‘m qarz oldi, faqat og‘zaki kelishuv bo‘ldi. Qarz qaytarilmadi; kreditor ikki guvoh bilan sudga murojaat qildi.",
+   "payload": {
+    "options": [
+     "Ha — agar guvohlar taraflarning qarindoshlari bo‘lmasa, ko‘rsatuvlari qabul qilinadi",
+     "Ha — ikki va undan ortiq guvoh bo‘lsa, yozma shakl talabi o‘rnini bosadi",
+     "Yo‘q — yozma shakl talabi buzilgani uchun guvohlar ko‘rsatuvi qabul qilinmaydi",
+     "Sud o‘z ixtiyoriga ko‘ra guvohlarni eshitish yoki eshitmaslikni hal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "107-modda: yozma shakl majburiy bo‘lgan bitimda uning yo‘qligi taraflarni guvohlar ko‘rsatuvi bilan murojaat qilish huquqidan mahrum qiladi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 107 va 732-moddalar",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2071,
+   "type": "single",
+   "stem": "Oldi-sotdi shartnomasida taraflarning majburiyati qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sotuvchi tovarni mulkka bepul topshiradi, sotib oluvchi faqat qabul qilishi shart",
+     "Sotuvchi faqat tovarni ko‘rsatadi, sotib oluvchi narxni to‘laganidan keyin o‘zi olib ketadi",
+     "Sotuvchi va sotib oluvchi ikkalasi ham bir-biriga pul to‘lab, tovarni ayirboshlaydi",
+     "Sotuvchi tovarni mulkka topshiradi, sotib oluvchi tovarni qabul qilib narxni to‘laydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "386-modda.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 386-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2136,
+   "type": "single",
+   "stem": "Intellektual faoliyat natijalari ro‘yxati qaysi moddada berilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1031-modda",
+     "1042-modda",
+     "1015-modda",
+     "1115-modda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1031-modda: asarlar, ijrolar, fonogrammalar, ixtirolar, foydali modellar, sanoat namunalari, seleksiya yutuqlari, nou-xau, tovar belgilari, firma nomlari va boshqalar.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2166,
+   "type": "single",
+   "stem": "Kichik yoshdagi bolalar (6–14 yosh) qanday bitimlarni mustaqil tuzishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday bitimni",
+     "Faqat mayda maishiy bitimlarni",
+     "Har qanday bitimni",
+     "Ko‘chmas mulk bitimlarini"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6–14 yoshdagilar faqat mayda maishiy bitimlarni tuzishi mumkin; qolganlari qonuniy vakil orqali. 6 yoshgacha esa muomalaga layoqatsiz.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2303,
+   "type": "single",
+   "stem": "Yozma shakl talabiga rioya qilmaslikning oqibati qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bitim haqiqiy emas deb topiladi va taraflar olganlarini bir-biriga qaytarishi shart",
+     "Taraflarga bazaviy hisoblash miqdorining o‘n baravari miqdorida jarima solinadi",
+     "Nizo chiqqanda taraflar guvohlar ko‘rsatuviga murojaat qilish huquqidan mahrum bo‘ladi",
+     "Hech qanday oqibat yo‘q — nizo chiqqanda istalgan dalil, shu jumladan guvohlar qabul qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "107-modda: bitim o‘z-o‘zidan haqiqiysiz bo‘lmaydi, ammo guvohlar ko‘rsatuvi bilan isbotlash imkoni yo‘qoladi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 107-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2383,
+   "type": "single",
+   "stem": "Fuqarolik huquqlari qanday himoya qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuratura orqali — protest keltirish yo‘li bilan",
+     "Faqat notarius orqali — ijro yozuvi rasmiylashtirish bilan",
+     "Faqat ma’muriy tartibda — yuqori turuvchi organga shikoyat bilan",
+     "Sud orqali — buzilgan huquqlarni tiklash ta’minlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda fuqarolik huquqlarining sud orqali himoya etilishi zarurligini e’tirof etadi.",
+   "source_note": "O‘zbekiston Respublikasining Fuqarolik kodeksi, joriy tahrir, 1-modda",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  }
+ ]
+}

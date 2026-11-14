@@ -1,0 +1,1372 @@
+{
+ "batch": 14,
+ "items": [
+  {
+   "id": 2806,
+   "action": "rewrite",
+   "reason": "Eski savolda barcha 4 fikr to‘g‘ri (javob «1, 2, 3, 4») — kombinatsiya mantiqsiz, manba qavsi yo‘q. Qo‘shni 84-modda (ma’muriy-hududiy o‘zgarishlar uchun Oliy Majlis roziligi) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 84-moddasi) Ma’muriy-hududiy tuzilishni o‘zgartirish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Viloyatlar va Toshkent shahri chegaralarini o‘zgartirish Oliy Majlisning roziligi bilan amalga oshiriladi",
+      "2) Yangi viloyat tashkil qilish Oliy Majlisning roziligi bilan amalga oshiriladi",
+      "3) Tumanlarni tashkil qilish va tugatish Vazirlar Mahkamasining roziligi bilan amalga oshiriladi",
+      "4) Shaharlarni tugatish Oliy Majlisning roziligi bilan amalga oshiriladi",
+      "5) Toshkent shahri chegaralarini o‘zgartirish Toshkent shahar xalq deputatlari Kengashining roziligi bilan amalga oshiriladi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 84-moddasi: «Qoraqalpog‘iston Respublikasi, viloyatlar, Toshkent shahrining chegaralarini o‘zgartirish, shuningdek viloyatlar, shaharlar, tumanlar tashkil qilish va ularni tugatish O‘zbekiston Respublikasi Oliy Majlisining roziligi bilan amalga oshiriladi». Shu sababli 1-, 2- va 4-fikrlar to‘g‘ri. 3-fikr xato: tumanlarni tashkil qilish va tugatish ham Vazirlar Mahkamasining emas, Oliy Majlisning roziligi bilan amalga oshiriladi. 5-fikr xato: Toshkent shahri chegaralarini o‘zgartirishga rozilikni shahar Kengashi emas, Oliy Majlis beradi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 84-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 84-modda: «Qoraqalpog‘iston Respublikasi, viloyatlar, Toshkent shahrining chegaralarini o‘zgartirish, shuningdek viloyatlar, shaharlar, tumanlar tashkil qilish va ularni tugatish O‘zbekiston Respublikasi Oliy Majlisining roziligi bilan amalga oshiriladi»"
+  },
+  {
+   "id": 2828,
+   "action": "rewrite",
+   "reason": "Oddiy savol, manba qavsi yo‘q, chalg‘ituvchilar zaif («Sud o‘zi hal qiladi»). 15-moddaning barcha qismlari (2026-yil 13-iyuldagi O‘RQ-1158 tahriri bilan) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15-moddasi) Konstitutsiya va qonunning ustunligi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega va to‘g‘ridan-to‘g‘ri amal qiladi",
+      "2) Alohida hududlarda maxsus huquqiy rejim oddiy qonun bilan o‘rnatilishi mumkin",
+      "3) Xalqaro shartnomalar xalqaro huquqning umume’tirof etilgan prinsip va normalari bilan bir qatorda huquqiy tizimning tarkibiy qismidir",
+      "4) Xalqaro shartnomada qonundagidan boshqacha qoida belgilangan bo‘lsa, qonun qoidalari qo‘llaniladi",
+      "5) Fuqarolik jamiyati institutlari ham Konstitutsiya va qonunlarga muvofiq ish yuritadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "3, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Konstitutsiyaning 15-moddasi: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi». Demak, 4-fikr xato. 2-fikr ham xato: alohida hududlarda maxsus huquqiy rejim oddiy qonun bilan emas, Konstitutsiyaviy Qonun bilan o‘rnatilishi mumkin. 1-fikr (oliy yuridik kuch va to‘g‘ridan-to‘g‘ri amal qilish), 3-fikr (xalqaro shartnomalar huquqiy tizimning tarkibiy qismi) va 5-fikr (davlat organlari, fuqarolik jamiyati institutlari va fuqarolar Konstitutsiya va qonunlarga muvofiq ish yuritadi) modda matniga mos.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 15-modda: «Agar O‘zbekiston Respublikasining xalqaro shartnomasida O‘zbekiston Respublikasining qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, O‘zbekiston Respublikasining xalqaro shartnomasi qoidalari qo‘llaniladi»; ikkinchi qism: «Alohida hududlarda O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan ... maxsus huquqiy rejim o‘rnatilishi mumkin»"
+  },
+  {
+   "id": 2848,
+   "action": "rewrite",
+   "reason": "Oson, manba qavsi yo‘q, chalg‘ituvchilar zaif. Shu 25-moddaning birinchi qismi bo‘yicha «Nuqtalar o‘rniga» turiga qayta yozildi; o‘lim jazosi taqiqi izohda saqlandi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 25-moddasi) Yashash huquqi har bir insonning ___ huquqidir va u qonun bilan muhofaza qilinadi. Inson hayotiga suiqasd qilish eng og‘ir jinoyatdir.",
+    "payload": {
+     "options": [
+      "daxlsiz",
+      "ajralmas",
+      "tabiiy",
+      "konstitutsiyaviy"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Konstitutsiyaning 25-moddasi: «Yashash huquqi har bir insonning ajralmas huquqidir va u qonun bilan muhofaza qilinadi. Inson hayotiga suiqasd qilish eng og‘ir jinoyatdir». Shu moddaning ikkinchi qismida «O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi» deb belgilangan. «Daxlsiz» so‘zi 26-moddada inson sha’ni va qadr-qimmatiga nisbatan qo‘llanadi. «Tabiiy» va «konstitutsiyaviy» so‘zlari 25-modda matnida yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 25-modda: «Yashash huquqi har bir insonning ajralmas huquqidir va u qonun bilan muhofaza qilinadi. ... O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi.»"
+  },
+  {
+   "id": 2869,
+   "action": "rewrite",
+   "reason": "Oddiy savol, manba qavsi yo‘q, chalg‘ituvchilar absurd («bozor narxida»). 68-modda bo‘yicha «qaysilari XATO» raqamlangan fikrlariga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 68-moddasi) Tabiiy resurslarning huquqiy maqomi haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) Yer va yer osti boyliklari umummilliy boylikdir",
+      "2) O‘simlik va hayvonot dunyosi umummilliy boylik hisoblanadi",
+      "3) Suv resurslari ular joylashgan hududdagi mahalliy hokimiyat organlarining mulkidir",
+      "4) Tabiiy resurslar davlat muhofazasidadir",
+      "5) Yer osti boyliklari ularni qazib oluvchi korxonaning mulki hisoblanadi"
+     ],
+     "options": [
+      "3, 5",
+      "2, 3",
+      "1, 5",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 68-moddasi: «Yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar umummilliy boylikdir, ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir». Shunga ko‘ra 1-, 2- va 4-fikrlar to‘g‘ri. 3-fikr xato: suv mahalliy organlar mulki emas, umummilliy boylik. 5-fikr xato: yer osti boyliklari ham umummilliy boylik bo‘lib, qazib oluvchi korxonaga tegishli emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 68-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 68-modda: «Yer, yer osti boyliklari, suv, o‘simlik va hayvonot dunyosi hamda boshqa tabiiy resurslar umummilliy boylikdir, ulardan oqilona foydalanish zarur va ular davlat muhofazasidadir.»"
+  },
+  {
+   "id": 2876,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy savol. 128-moddaning oxirgi qismi bo‘yicha kazusga aylantirildi; to‘g‘ri javobning kalit so‘zi stemda yo‘q.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 128-moddasi) Dilshod Karimov Samarqand viloyati xalq deputatlari Kengashining va Urgut tumani xalq deputatlari Kengashining deputati. Navbatdagi saylovda u Samarqand shahar xalq deputatlari Kengashiga ham nomzod bo‘lmoqchi. Konstitutsiyaga ko‘ra fuqaro bir vaqtning o‘zida nechta davlat hokimiyati vakillik organining deputati bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "ko‘pi bilan bitta",
+      "ko‘pi bilan ikkita",
+      "ko‘pi bilan uchta",
+      "soni cheklanmagan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Konstitutsiyaning 128-moddasi: «O‘zbekiston Respublikasi fuqarosi bir vaqtning o‘zida ikkidan ortiq davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas». Demak, Dilshod ikki Kengash deputati bo‘lib turgan holda uchinchi Kengashga deputat bo‘la olmaydi. «Bitta» javobi qonundagi cheklovni toraytiradi; «uchta» va «cheklanmagan» javoblari esa to‘g‘ridan-to‘g‘ri taqiqqa zid.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 128-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 128-modda: «O‘zbekiston Respublikasi fuqarosi bir vaqtning o‘zida ikkidan ortiq davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas.»"
+  },
+  {
+   "id": 2889,
+   "action": "rewrite",
+   "reason": "Oson savol, manba ikki moddaga tarqoq; 121-moddadagi hokim muddati boshqa savolda (37) so‘ralgan — takror. 120-modda (Kengashlar, rais) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 120-moddasi) Xalq deputatlari Kengashlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Xalq deputatlari Kengashlarining vakolatlari muddati — besh yil",
+      "2) Kengash raisini tegishli viloyat, tuman yoki shahar hokimi tayinlaydi",
+      "3) Hokim lavozimini egallab turgan shaxs bir vaqtning o‘zida Kengash raisi lavozimini egallashi mumkin emas",
+      "4) Ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas",
+      "5) Tumanga bo‘ysunadigan shaharlarda ham xalq deputatlari Kengashlari vakillik organi hisoblanadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "3, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Konstitutsiyaning 120-moddasi: «Xalq deputatlari Kengashiga uning deputatlari orasidan qonunga muvofiq saylanadigan rais boshchilik qiladi», «Xalq deputatlari Kengashlarining vakolatlari muddati — besh yil». 1-, 3- va 4-fikrlar modda matniga to‘liq mos. 2-fikr xato: raisni hokim tayinlamaydi, u deputatlar orasidan saylanadi. 5-fikr xato: Kengashlar viloyatlar, tumanlar va shaharlarda tuziladi, «tumanga bo‘ysunadigan shaharlardan tashqari».",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 120-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 120-modda: «Viloyatlar, tumanlar va shaharlarda (tumanga bo‘ysunadigan shaharlardan tashqari) xalq deputatlari Kengashlari davlat hokimiyati vakillik organlaridir. Xalq deputatlari Kengashiga uning deputatlari orasidan qonunga muvofiq saylanadigan rais boshchilik qiladi. Viloyat, tuman, shahar hokimi lavozimini egallab turgan shaxs bir vaqtning o‘zida xalq deputatlari Kengashining raisi lavozimini egallashi mumkin emas. Xalq deputatlari Kengashlarining vakolatlari muddati — besh yil.»"
+  },
+  {
+   "id": 2971,
+   "action": "rewrite",
+   "reason": "Eski savolda barcha 4 fikr to‘g‘ri (javob «1, 2, 3, 4») — kombinatsiya mantiqsiz. 10-modda bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 10-moddasi) “Kelajak” ijtimoiy harakati qurultoyi xalqaro tashkilotga “O‘zbekiston xalqi nomidan” murojaat yo‘llashga qaror qildi. Konstitutsiyaga ko‘ra O‘zbekiston xalqi nomidan kimlar ish olib borishi mumkin?",
+    "payload": {
+     "options": [
+      "faqat xalq saylagan Oliy Majlis va Prezident",
+      "Oliy Majlis, Prezident va Vazirlar Mahkamasi",
+      "Prezident va Konstitutsiyaviy sud",
+      "Oliy Majlisda fraksiyasi bor siyosiy partiyalar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 10-moddasi: «O‘zbekiston xalqi nomidan faqat u saylagan O‘zbekiston Respublikasi Oliy Majlisi va Prezidenti ish olib borishi mumkin». Ikkinchi qismga ko‘ra jamiyatning biron-bir qismi, siyosiy partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs bunga haqli emas — shuning uchun “Kelajak” harakatining qarori Konstitutsiyaga zid. Vazirlar Mahkamasi va Konstitutsiyaviy sud xalq tomonidan saylanmaydi va 10-moddada ko‘rsatilmagan; siyosiy partiyalar esa to‘g‘ridan-to‘g‘ri taqiqlangan subyektlar qatorida.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 10-modda: «O‘zbekiston xalqi nomidan faqat u saylagan O‘zbekiston Respublikasi Oliy Majlisi va Prezidenti ish olib borishi mumkin. Jamiyatning biron-bir qismi, siyosiy partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs O‘zbekiston xalqi nomidan ish olib borishga haqli emas.»"
+  },
+  {
+   "id": 131,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. Qonunning 2-moddasi (bayroq — davlat suverenitetining ramzi) bo‘yicha «Nuqtalar o‘rniga» turiga qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) O‘zbekiston Respublikasining Davlat bayrog‘i O‘zbekiston Respublikasi davlat ___ ramzidir.",
+    "payload": {
+     "options": [
+      "mustaqilligining",
+      "suverenitetining",
+      "hurligining",
+      "birligining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Qonunning 2-moddasi: «O‘zbekiston Respublikasining Davlat bayrog‘i O‘zbekiston Respublikasi davlat suverenitetining ramzidir». «Mustaqillik ramzi» — “Davlat gerbi to‘g‘risida”gi Qonunning 2-moddasida gerbga nisbatan ishlatilgan ta’rif. «Hurlik ramzi» — shu Qonun 3-moddasiga ko‘ra gerbdagi sakkizburchak. «Birlik ramzi» degan ta’rif qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 2-modda: «Oʻzbekiston Respublikasining Davlat bayrogʻi Oʻzbekiston Respublikasi davlat suverenitetining ramzidir.»"
+  },
+  {
+   "id": 184,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; qonunda «yarim oy» emas, «yangi oy» atamasi ishlatilgan. 4-moddaning uchinchi–beshinchi qismlari (yangi oy joylashuvi va o‘lchamlari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat bayrog‘idagi yangi oy va yulduzlar tasviri haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ular yuqori moviy enning yuz tomoni va orqa tomonida dastaga yaqin joyda tasvirlangan",
+      "2) Yangi oy vertikal holatda, do‘ng tomoni dastaga qaratilgan",
+      "3) Yangi oy diametri 40 santimetrli doiraga sig‘adi",
+      "4) Yangi oy va yulduzlar tasviri 75x30 santimetrli to‘g‘ri to‘rtburchakka sig‘adi",
+      "5) Yangi oy dastadan 30 santimetr masofada joylashtirilgan"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: «Oq rangli yangi oy vertikal holatda do‘ng tomoni dastaga qaratilgan, dastadan 20 santimetr masofada joylashtirilgan bo‘lib, diametri 30 santimetrli doiraga sig‘adi». Shu moddaga ko‘ra tasvir moviy enning yuz va orqa tomonida dastaga yaqin joyda bo‘lib, 75x30 santimetrli to‘g‘ri to‘rtburchakka sig‘adi — 1-, 2-, 4-fikrlar to‘g‘ri. 3-fikr xato: doira diametri 40 emas, 30 santimetr. 5-fikr xato: dastadan masofa 30 emas, 20 santimetr.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 4-modda: «Oq rangli yangi oy vertikal holatda doʻng tomoni dastaga qaratilgan, dastadan 20 santimetr masofada joylashtirilgan boʻlib, diametri 30 santimetrli doiraga sigʻadi.»"
+  },
+  {
+   "id": 749,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; en kengligi (40 sm) bir nechta savolda takror. 10-modda (bayroq katta-kichikligidan qat’i nazar ilovaga mos bo‘lishi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) “Ziyo” xususiy maktabi zal uchun Davlat bayrog‘ini uzunligi 150 santimetr, eni 75 santimetr qilib buyurtma qildi; enlar, hoshiyalar, yangi oy va yulduzlar qonun ilovasidagi namunadan bir xil nisbatda kichraytirilgan. Bu bayroqdan foydalanish qonunga muvofiqmi?",
+    "payload": {
+     "options": [
+      "Muvofiq: o‘lchamidan qat’i nazar ilovadagi tasvirga aniq mos bo‘lishi kifoya",
+      "Muvofiq emas: bayroq faqat 250x125 santimetr o‘lchamda tayyorlanadi",
+      "Muvofiq emas: boshqa o‘lcham uchun Vazirlar Mahkamasining ruxsati kerak",
+      "Muvofiq, lekin faqat bino ichida va dastasiz ishlatilganda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10-modda: «O‘zbekiston Respublikasining davlat bayrog‘i va uning tasviri katta-kichikligidan qat’iy nazar, hamma vaqt ushbu Qonunga ilova qilinayotgan rangli va sxematik tasviriga aniq mos bo‘lishi kerak». Barcha unsurlar bir xil nisbatda (2:1) kichraytirilgan, demak bayroq qonunga muvofiq. 4-moddadagi 250x125 o‘lcham namunaviy o‘lcham bo‘lib, kichikroq bayroqni taqiqlamaydi. Vazirlar Mahkamasi bayroqni tayyorlash, saqlash va yo‘q qilish tartibini belgilaydi, alohida ruxsat bermaydi. Bino ichida yoki dastasiz ishlatish sharti qonunda o‘lcham bilan bog‘lanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 10-modda: «Oʻzbekiston Respublikasining davlat bayrogʻi va uning tasviri katta-kichikligidan qatʼiy nazar, hamma vaqt ushbu Qonunga ilova qilinayotgan rangli va sxematik tasviriga aniq mos boʻlishi kerak.»"
+  },
+  {
+   "id": 762,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «yarim oy» atamasi qonunga mos emas. 4-moddaning birinchi–ikkinchi qismlari (shakl, enlar, hoshiyalar) bo‘yicha «XATO» fikrlar turiga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat bayrog‘ining shakli va enlari haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "payload": {
+     "statements": [
+      "1) Bayroq to‘g‘ri to‘rtburchak shaklidagi matodir",
+      "2) Enlar bayroqning butun uzunligi bo‘ylab o‘tadi",
+      "3) Bayroq to‘q moviy, oq va to‘q yashil rangli uchta endan tarkib topgan",
+      "4) Qizil hoshiyalar yashil rangli enning chetlaridan o‘tkazilgan",
+      "5) Moviy rangli en oq va yashil rangli enlardan kengroq"
+     ],
+     "options": [
+      "3, 4",
+      "4, 5",
+      "1, 5",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: Davlat bayrog‘i — «bayroqning butun uzunligi bo‘ylab o‘tgan to‘q moviy rang, oq rang va to‘q yashil rangli uchta endan tarkib topgan to‘g‘ri to‘rtburchak shaklidagi matodir»; «Moviy rang, oq rang va yashil rangli enlarning kengligi bir xil». Demak, 1–3-fikrlar to‘g‘ri. 4-fikr xato: qizil hoshiyalar yashil enning emas, o‘rtadagi oq rangli enning chetlaridan o‘tkazilgan. 5-fikr xato: enlarning kengligi bir xil — har biri 40 santimetr.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 4-modda: «Moviy rang, oq rang va yashil rangli enlarning kengligi bir xil. Har bir en 40 santimetrga tengdir. Oʻzbekiston Respublikasi Davlat bayrogʻining oʻrtasidagi oq rangli enning chetlaridan kengligi 2,5 santimetrga teng qizil hoshiyalar oʻtkazilgan.»"
+  },
+  {
+   "id": 773,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; o‘lchamlar bo‘yicha partiyada 8 ta takror savol bor — bu savol o‘lchamlar hisob-kitobi uchun saqlanib, kazusli raqamlangan fikrlarga aylantirildi va yulduzlar o‘lchami qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Tikuvchilik korxonasi qonunda belgilangan o‘lchamdagi Davlat bayrog‘ini tikmoqda. Uning o‘lchamlari bo‘yicha quyidagi hisob-kitoblardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Uchta rangli enning umumiy kengligi 120 santimetr",
+      "2) Ikkala qizil hoshiyaning umumiy kengligi 5 santimetr",
+      "3) Bayroqning uzunligi uning kengligidan 2 baravar katta",
+      "4) Har bir yulduz diametri 8 santimetrli doiraga sig‘adi",
+      "5) Yulduzlarning quyi qatorida to‘rtta yulduz joylashadi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-modda: «Davlat bayrog‘ining uzunligi 250 santimetrga, kengligi 125 santimetrga teng... Har bir en 40 santimetrga tengdir... kengligi 2,5 santimetrga teng qizil hoshiyalar o‘tkazilgan». Hisob: 3 × 40 = 120 sm (1-fikr), 2 × 2,5 = 5 sm (2-fikr), 250 : 125 = 2 (3-fikr) — to‘g‘ri. 4-fikr xato: yulduz 6 santimetrli doiraga sig‘adi. 5-fikr xato: yulduzlar yuqori qatorda uchta, o‘rtada to‘rtta, quyi qatorda beshta.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 4-modda: «Oʻzbekiston Respublikasi Davlat bayrogʻining uzunligi 250 santimetrga, kengligi 125 santimetrga teng. ... Har bir en 40 santimetrga tengdir. ... Oʻn ikkita oq rangli besh qirrali yulduz diametri 6 santimetrli doiraga sigʻadi.»"
+  },
+  {
+   "id": 832,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; o‘lchamlar (250×125) bo‘yicha takror. 9-modda (motam munosabati bilan bayroqni ko‘tarish) bo‘yicha kazusli raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Prezident Farmoniga muvofiq motam e’lon qilindi. Eni 125 santimetr bo‘lgan Davlat bayrog‘i flagshtokda ko‘tarilgan. Quyidagi fikrlardan qaysilari qonunga muvofiq?",
+    "payload": {
+     "statements": [
+      "1) Bayroq flagshtok uzunligining 1/3 bo‘lagicha tushirib qo‘yiladi",
+      "2) Qora tasma kengligi bayroq enining 1/10 qismiga teng bo‘ladi",
+      "3) Tasmaning ikki uchi bayroqning butun eni uzunligida osilib turadi",
+      "4) Bayroq flagshtok uzunligining yarmigacha tushirib qo‘yiladi",
+      "5) Flagshtokning yuqori uchiga bog‘lanadigan qora tasma kengligi 6,25 santimetr bo‘ladi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "9-modda: «...flagshtokning yuqori uchiga bayroq enining 1/20 qismiga teng bo‘lgan kenglikdagi qora tasma bog‘lanadi, tasmaning ikki uchi bayroqning butun eni uzunligida osilib turadi»; «...flagshtokda ko‘tarilgan taqdirda u flagshtok uzunligining 1/3 bo‘lagicha tushirib qo‘yiladi». Hisob: 125 : 20 = 6,25 sm — 5-fikr to‘g‘ri; 1- va 3-fikrlar ham to‘g‘ri. 2-fikr xato: tasma enining 1/10 emas, 1/20 qismi. 4-fikr xato: bayroq yarmigacha emas, 1/3 bo‘lagicha tushiriladi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 9-modda: «Bunday hollarda Oʻzbekiston Respublikasi Davlat bayrogʻi dastasi yoki flagshtokning yuqori uchiga bayroq enining 1/20 qismiga teng boʻlgan kenglikdagi qora tasma bogʻlanadi, tasmaning ikki uchi bayroqning butun eni uzunligida osilib turadi. ... flagshtok uzunligining 1/3 boʻlagicha tushirib qoʻyiladi.»"
+  },
+  {
+   "id": 926,
+   "action": "rewrite",
+   "reason": "Qabul qilingan sana — modda emas, 1935 bilan bir faktni so‘ragan (takror). 12-modda (qonun ijrosi ustidan nazorat) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Davlat bayrog‘i to‘g‘risidagi qonunning O‘zbekiston Respublikasi diplomatik vakolatxonalari va konsullik muassasalari tomonidan ijro etilishi ustidan nazoratni qaysi organ amalga oshiradi?",
+    "payload": {
+     "options": [
+      "ichki ishlar organlari",
+      "Tashqi ishlar vazirligi",
+      "Adliya vazirligi",
+      "Davlat xavfsizlik xizmati"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "12-modda: qonunning «diplomatik vakolatxonalari, konsullik muassasalari, shuningdek xalqaro tashkilotlar huzuridagi vakolatxonalari tomonidan ijro etilishi ustidan nazorat O‘zbekiston Respublikasi Tashqi ishlar vazirligi, boshqa davlat organlari va boshqa tashkilotlar tomonidan ijro etilishi ustidan nazorat esa ichki ishlar organlari tomonidan amalga oshiriladi». Demak, ichki ishlar organlari ichki davlat organlari ustidan nazoratni amalga oshiradi. Adliya vazirligi va Davlat xavfsizlik xizmati bu moddada nazorat organi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 12-modda: «Ushbu Qonunning Oʻzbekiston Respublikasi diplomatik vakolatxonalari, konsullik muassasalari, shuningdek xalqaro tashkilotlar huzuridagi vakolatxonalari tomonidan ijro etilishi ustidan nazorat Oʻzbekiston Respublikasi Tashqi ishlar vazirligi ... tomonidan amalga oshiriladi.»"
+  },
+  {
+   "id": 1090,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. 5²-moddaning uchinchi qismi (bayroqqa hurmatsiz munosabat sifatida taqiqlangan harakatlar) va 5¹-moddadagi ruxsat etilgan holatlar bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5²-moddasi) Quyidagi holatlardan qaysilari Davlat bayrog‘iga hurmatsiz munosabat sifatida qonunda yo‘l qo‘yilmaydigan deb belgilangan?",
+    "payload": {
+     "statements": [
+      "1) Bayroqdan biror narsa uchun ustki yoping‘ich sifatida foydalanish",
+      "2) Hurmat ta’minlangan holda bayroq tasviri bilan ustki kiyim-boshni bezatish",
+      "3) Bayroq tasvirini poyabzalga bosib chiqarish",
+      "4) Xalqaro sport musobaqasi uchun sport kiyim-boshiga bayroq tasvirini tushirish",
+      "5) Bayroq tasvirini bir marta foydalanishga mo‘ljallangan buyumlarga bosib chiqarish"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "5²-moddaning uchinchi qismida bayroqdan «biror-bir narsa uchun ustki yoping‘ich sifatida foydalanish» hamda tasvirni «poyabzalga... bir marta foydalanish va tashlab yuborish uchun mo‘ljallangan buyumlarga bosib chiqarish» hurmatsiz munosabat sifatida taqiqlangan — 1-, 3-, 5-holatlar. 2-holat taqiqlanmagan: shu moddaning ikkinchi qismi hurmat ta’minlangan holda ustki kiyim-boshni bezatishni istisno sifatida ruxsat etadi. 4-holat ham joiz: 5¹-moddaga ko‘ra xalqaro sport musobaqalari uchun sport kiyim-boshini tayyorlashda bayroq tasviridan foydalanish mumkin.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5²-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 5²-modda: «Oʻzbekiston Respublikasining Davlat bayrogʻidan biror-bir narsa uchun ustki yopingʻich sifatida foydalanishga; ... tasviri tushirilgan belgilarni poyabzalga, dastroʻmolga, koʻrpa-toʻshakka, ichki kiyimga, sochiqlarga, qutilarga (oʻrovlarga), bir marta foydalanish va tashlab yuborish uchun moʻljallangan buyumlarga bosib chiqarishga ... yoʻl qoʻyilmaydi»"
+  },
+  {
+   "id": 1391,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 2:1 nisbat — o‘lchamlar bo‘yicha takror savollardan biri. 5¹-moddaning birinchi qismi (bayroq tasviri tushirilgan belgilar majburiy qo‘yiladigan obyektlar) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) Qonunga ko‘ra Davlat bayrog‘ining tasviri tushirilgan belgilar quyidagilardan qaysilariga qo‘yiladi?",
+    "payload": {
+     "statements": [
+      "1) Fuqaro havo kemalari davlat reyestriga kiritilgan havo kemalariga",
+      "2) Qonunchilikda belgilangan hollarda avtomototransport vositalarining davlat raqam belgilariga",
+      "3) Pochta aloqasi milliy operatorining pochta qutilariga",
+      "4) O‘zbekiston Respublikasining asosiy chegara belgisiga",
+      "5) Umumdavlat namunasidagi hujjatlarga"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5¹-moddaning birinchi qismiga ko‘ra bayroq tasviri tushirilgan belgilar davlat reyestrlariga kiritilgan havo kemalariga, «qonunchilikda belgilangan hollarda avtomototransport vositalari va ular tirkamalarining davlat ro‘yxatidan o‘tkazish raqam belgilariga» va «asosiy chegara belgisiga qo‘yiladi» — 1-, 2-, 4-fikrlar. Pochta qutilari (3-fikr) va umumdavlat namunasidagi hujjatlar (5-fikr) bayroq to‘g‘risidagi qonunda emas, “Davlat gerbi to‘g‘risida”gi Qonunning 4-moddasida — gerb tasviri aks ettiriladigan joylar sifatida ko‘rsatilgan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 5¹-modda: «Oʻzbekiston Respublikasi Davlat bayrogʻining tasviri tushirilgan belgilar: ... havo kemalariga; qonunchilikda belgilangan hollarda avtomototransport vositalari va ular tirkamalarining davlat roʻyxatidan oʻtkazish raqam belgilariga; Oʻzbekiston Respublikasining asosiy chegara belgisiga qoʻyiladi.»"
+  },
+  {
+   "id": 1537,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; ranglar ketma-ketligi 4-moddaga oid boshqa savollar bilan takror, «qizil» haqidagi fikr chalg‘ituvchi. 5-moddaning birinchi qismi 1-bandi (bayroq doimiy ko‘tariladigan binolar) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Quyidagilardan qaysilarining binolari qonunda Davlat bayrog‘i doimiy ravishda ko‘tariladigan joylar qatorida sanab o‘tilMAGAN?",
+    "payload": {
+     "statements": [
+      "1) Markaziy saylov komissiyasi",
+      "2) Davlat oliy ta’lim muassasalari",
+      "3) Hisob palatasi",
+      "4) Notarial idoralar",
+      "5) Milliy gvardiya"
+     ],
+     "options": [
+      "2, 3",
+      "4, 5",
+      "1, 4",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "5-moddaning 1-bandiga ko‘ra Davlat bayrog‘i doimiy ravishda Prezident qarorgohlari, Oliy Majlis palatalari, Vazirlar Mahkamasi, Davlat xavfsizlik xizmati, Milliy gvardiya, Markaziy bank, Hisob palatasi, Markaziy saylov komissiyasi, mahalliy davlat hokimiyati organlari, sudlar va prokuratura organlarining binolarida ko‘tariladi. Demak, 1-, 3-, 5-fikrlardagi organlar ro‘yxatda bor. Oliy ta’lim muassasalari (2) va notarial idoralar (4) bu ro‘yxatda yo‘q; ularda bayroqdan 5-moddaning ikkinchi qismiga ko‘ra hurmat ta’minlangan holda foydalanish mumkin, lekin bu majburiy doimiy ko‘tarish emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 5-modda: «Oʻzbekiston Respublikasining Davlat bayrogʻi: 1) doimiy ravishda: ... Oʻzbekiston Respublikasi Milliy gvardiyasining; Oʻzbekiston Respublikasi Markaziy bankining; Oʻzbekiston Respublikasi Hisob palatasining; Oʻzbekiston Respublikasi Markaziy saylov komissiyasining; ... mahalliy davlat hokimiyati organlarining; sudlarning; prokuratura organlarining binolarida»"
+  },
+  {
+   "id": 1614,
+   "action": "rewrite",
+   "reason": "Eski kalit qonunga asoslanmagan: qonunda Davlat bayrog‘i bilan maktab bayrog‘i balandligi haqida norma yo‘q (7-modda faqat Qoraqalpog‘iston va xorijiy bayroqlarni tartibga soladi). 7-moddaning birinchi–ikkinchi qismlari bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Ushbu holatda qonunning qaysi talabi buzilgan?",
+    "payload": {
+     "options": [
+      "O‘zbekiston bayrog‘i chap tomondan ko‘tarilishi kerak edi",
+      "Qoraqalpog‘iston bayrog‘i kichikroq bo‘lishi shart edi",
+      "O‘zbekiston bayrog‘i balandroq ko‘tarilishi shart edi",
+      "Ikki bayroq bir bino oldida birga ko‘tarilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: Qoraqalpog‘iston Respublikasining Davlat bayrog‘i bilan bir vaqtda ko‘tarilganda «O‘zbekiston Respublikasining Davlat bayrog‘i (binoning old tomoniga qarab turganda) chap tomondan ko‘tarilishi kerak». Ikkinchi qismga ko‘ra Qoraqalpog‘iston bayrog‘ining o‘lchami O‘zbekiston bayrog‘idan «katta bo‘lmasligi», O‘zbekiston bayrog‘i esa «past bo‘lmasligi» kerak — teng o‘lcham va teng balandlik joiz. Ikki bayroqni birga ko‘tarish qonunda to‘g‘ridan-to‘g‘ri nazarda tutilgan. Demak, faqat joylashuv tomoni buzilgan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3,
+    "context": "Nukus shahridagi davlat organi binosi oldida O‘zbekiston Respublikasining Davlat bayrog‘i va Qoraqalpog‘iston Respublikasining Davlat bayrog‘i bir vaqtda ko‘tarildi. Binoning old tomoniga qarab turganda O‘zbekiston bayrog‘i o‘ng tarafda joylashgan; ikkala bayroqning o‘lchami bir xil va ular bir xil balandlikka ko‘tarilgan."
+   },
+   "evidence": "lex.uz/docs/-100122 7-modda: «Oʻzbekiston Respublikasining Davlat bayrogʻi bilan bir vaqtda Qoraqalpogʻiston Respublikasining Davlat bayrogʻi koʻtarilganda, Oʻzbekiston Respublikasining Davlat bayrogʻi (binoning old tomoniga qarab turganda) chap tomondan koʻtarilishi kerak.»"
+  },
+  {
+   "id": 1655,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javob umumiy («buzib ko‘rsatish») va qonundagi aniq normaga bog‘lanmagan. 5²-moddaning birinchi qismi (nodavlat tashkilot reklamasiga bayroq elementlarini kiritish taqiqi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5²-moddasi) “Baraka” MChJ harakatiga qanday huquqiy baho beriladi?",
+    "payload": {
+     "options": [
+      "Yo‘l qo‘yilmaydi: nodavlat tashkilot reklamasiga bayroq elementi kiritilmaydi",
+      "Joiz: bayroq tasviri o‘zgartirilmagan va hurmat ta’minlangan",
+      "Joiz, agar tuman hokimligidan yozma ruxsat olingan bo‘lsa",
+      "Faqat milliy bayramlar kunlari joylashtirilsa, joiz"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5²-moddaning birinchi qismi: «O‘zbekiston Respublikasi Davlat bayrog‘ining elementlarini nodavlat tashkilotlari hujjatlarining rekvizitlari yoki reklama materiallariga kiritilishiga yo‘l qo‘yilmaydi». Taqiq mutlaq: tasvirning o‘zgartirilmagani yoki hurmat bilan ishlatilgani uni joiz qilmaydi. Hokimlik ruxsati yoki bayram kunlari bo‘yicha istisno qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5²-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "“Baraka” MChJ yangi sharbat mahsulotini reklama qilish uchun ko‘cha bannerlariga moviy, oq va yashil enlardan iborat, yangi oy va o‘n ikki yulduz tasvirlangan Davlat bayrog‘i elementlarini joylashtirdi. Jamiyat rahbari “bayroq tasvirini o‘zgartirmadik, hurmat bilan ishlatdik” deb hisoblaydi."
+   },
+   "evidence": "lex.uz/docs/-100122 5²-modda: «Oʻzbekiston Respublikasi Davlat bayrogʻining elementlarini nodavlat tashkilotlari hujjatlarining rekvizitlari yoki reklama materiallariga kiritilishiga yoʻl qoʻyilmaydi.»"
+  },
+  {
+   "id": 1725,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. 6-modda (xorijiy delegatsiya tashrifida bayroqni ko‘tarish va tushirish muddati) bo‘yicha hisob-kitobli kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Xorijiy davlat Prezidentining rasmiy tashrif dasturiga ko‘ra u Samarqandga 12-may soat 10:00 da kelib, 14-may soat 18:00 da jo‘nab ketadi. Davlat bayrog‘i tashrif obyektlarida qachon ko‘tarilishi va eng kechi bilan qachongacha tushirib qo‘yilishi kerak?",
+    "payload": {
+     "options": [
+      "11-may 10:00 da ko‘tariladi; 15-may 18:00 gacha tushiriladi",
+      "12-may 06:00 da ko‘tariladi; 14-may 22:00 gacha tushiriladi",
+      "10-may 10:00 da ko‘tariladi; 16-may 18:00 gacha tushiriladi",
+      "11-may 10:00 da ko‘tariladi; 14-may 18:00 da tushiriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: 5-moddaning 7-bandida nazarda tutilgan hollarda bayroq «xorijiy davlatlar davlat va hukumat boshliqlarining, boshqa rasmiy delegatsiyalarning tashrif buyurishidan 24 soat oldin ko‘tariladi va ular jo‘nab ketganidan keyin 24 soat mobaynida tushirib qo‘yiladi». Hisob: 12-may 10:00 dan 24 soat oldin — 11-may 10:00; 14-may 18:00 dan 24 soat keyin — 15-may 18:00. Soat 6 va 22 vaqtlari bayram kunlariga (5-moddaning 4-bandi) tegishli. 48 soatlik muddat qonunda yo‘q; jo‘nab ketish paytida darhol tushirish ham shart emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 6-modda: «ushbu Qonun 5-moddasining 7-bandida nazarda tutilgan hollarda xorijiy davlatlar davlat va hukumat boshliqlarining, boshqa rasmiy delegatsiyalarning tashrif buyurishidan 24 soat oldin koʻtariladi va ular joʻnab ketganidan keyin 24 soat mobaynida tushirib qoʻyiladi.»"
+  },
+  {
+   "id": 1926,
+   "action": "rewrite",
+   "reason": "Oson, manba qavsi yo‘q, yulduzlar soni bo‘yicha takror (2521). 4-moddaning beshinchi qismi (yulduzlarning qatorlar bo‘yicha joylashuvi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat bayrog‘idagi o‘n ikkita besh qirrali yulduz qatorlar bo‘yicha qanday tartibda joylashadi?",
+    "payload": {
+     "options": [
+      "yuqorida uchta, o‘rtada to‘rtta, quyida beshta",
+      "yuqorida beshta, o‘rtada to‘rtta, quyida uchta",
+      "yuqorida to‘rtta, o‘rtada to‘rtta, quyida to‘rtta",
+      "yuqorida ikkita, o‘rtada to‘rtta, quyida oltita"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning beshinchi qismi: «Yulduzlar uzunasiga va tikkasiga quyidagi tartibda joylashadi: yuqori qatorda uchta, o‘rta qatorda to‘rtta va quyi qatorda beshta yulduz». Teskari tartib (5–4–3) va teng taqsimot (4–4–4) ham jami 12 ni beradi, lekin qonun matniga mos emas. 2–4–6 tartibi ham qonunda yo‘q. Shu qismga ko‘ra quyi qatordagi yulduzlar yangi oyning pastki uchidan 3,5 santimetr masofada joylashadi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 4-modda: «Yulduzlar uzunasiga va tikkasiga quyidagi tartibda joylashadi: yuqori qatorda uchta, oʻrta qatorda toʻrtta va quyi qatorda beshta yulduz.»"
+  },
+  {
+   "id": 1935,
+   "action": "rewrite",
+   "reason": "Qabul qilingan yil — modda emas, 926 bilan bir faktni so‘ragan (takror). 10-moddaning ikkinchi qismi (bayroqni tayyorlash, saqlash, yo‘q qilish tartibi) bo‘yicha qayta yozildi; fill_blank turi saqlandi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) O‘zbekiston Respublikasining Davlat bayrog‘ini tayyorlash, saqlash va yo‘q qilish tartibi ___ tomonidan belgilanadi.",
+    "payload": {
+     "options": [
+      "Oliy Majlis Senati",
+      "Vazirlar Mahkamasi",
+      "Adliya vazirligi",
+      "Ichki ishlar vazirligi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-moddaning ikkinchi qismi: «O‘zbekiston Respublikasining Davlat bayrog‘ini tayyorlash, saqlash va yo‘q qilish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi». Senat bu tartibni belgilamaydi. Adliya vazirligi qonunda bu vakolat bilan tilga olinmagan. Ichki ishlar organlari 12-moddaga ko‘ra qonun ijrosi ustidan nazoratni amalga oshiradi, tartibni belgilamaydi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 10-modda: «Oʻzbekiston Respublikasining Davlat bayrogʻini tayyorlash, saqlash va yoʻq qilish tartibi Oʻzbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.»"
+  },
+  {
+   "id": 1985,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. 11-moddaning ikkinchi qismi (bayroqdan to‘g‘ri foydalanish uchun mas’uliyat) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Davlat bayrog‘idan butun (yirtilmagan, teshilmagan), toza va rangi o‘chmagan holda, ma’qul tarzda foydalanish uchun mas’uliyat kimning zimmasiga yuklatiladi?",
+    "payload": {
+     "options": [
+      "undan foydalanadigan jismoniy va yuridik shaxslar",
+      "faqat bayroq ko‘tarilgan binodagi davlat organi rahbari",
+      "ichki ishlar organlari va mahalliy hokimliklar",
+      "bayroqni tayyorlagan ishlab chiqaruvchi korxona"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-moddaning ikkinchi qismi: bunday foydalanish uchun «mas’uliyat ushbu Qonunga muvofiq O‘zbekiston Respublikasining Davlat bayrog‘idan va uning tasviri tushirilgan belgilardan foydalanadigan jismoniy va yuridik shaxslarning, shu jumladan davlat organlarining zimmasiga yuklatiladi». Mas’uliyat faqat davlat organlari bilan cheklanmaydi. Ichki ishlar organlari 12-moddaga ko‘ra nazoratni amalga oshiradi, lekin mas’uliyat ularning zimmasida emas. Ishlab chiqaruvchi korxona qonunda mas’ul shaxs sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 11-modda: «... masʼuliyat ushbu Qonunga muvofiq Oʻzbekiston Respublikasining Davlat bayrogʻidan va uning tasviri tushirilgan belgilardan foydalanadigan jismoniy va yuridik shaxslarning, shu jumladan davlat organlarining zimmasiga yuklatiladi.»"
+  },
+  {
+   "id": 2098,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; kant kengligi (2,5 sm) 2239 va boshqalar bilan takror. 7-moddaning uchinchi–to‘rtinchi qismlari (xorijiy bayroqlar bilan birga ko‘tarish) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Toshkentda o‘tkazilgan rasmiy xalqaro forumda O‘zbekiston Respublikasi Davlat bayrog‘i xorijiy davlatlar bayroqlari bilan birga ko‘tarildi. Qonunga ko‘ra bunda O‘zbekiston bayrog‘i qanday joylashtiriladi?",
+    "payload": {
+     "options": [
+      "boshqa bayroqlardan balandroq va kattaroq o‘lchamda",
+      "boshqalari bilan bir xil balandlikda va bir xil o‘lchamda",
+      "boshqa bayroqlardan balandroq, lekin bir xil o‘lchamda",
+      "bir xil balandlikda, lekin kattaroq o‘lchamda"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "7-moddaning to‘rtinchi qismi: «O‘zbekiston Respublikasining Davlat bayrog‘i xorijiy davlatlar va (yoki) xalqaro tashkilotlar bayroqlari bilan bir xil balandlikda joylashtirilishi hamda bir xil o‘lchamga ega bo‘lishi kerak». Uchinchi qismga ko‘ra bunda bayroq xalqaro huquq normalari va diplomatik protokol qoidalariga muvofiq ko‘tariladi. Balandroq yoki kattaroq joylashtirish talabi faqat Qoraqalpog‘iston Respublikasi bayrog‘i bilan bog‘liq holatda (7-moddaning ikkinchi qismi) qo‘llanadi va u ham «past bo‘lmasligi», «katta bo‘lmasligi» shaklida ifodalangan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 7-modda: «Oʻzbekiston Respublikasining Davlat bayrogʻi xorijiy davlatlar va (yoki) xalqaro tashkilotlar bayroqlari bilan bir xil balandlikda joylashtirilishi hamda bir xil oʻlchamga ega boʻlishi kerak.»"
+  },
+  {
+   "id": 2221,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. 5¹-moddaning oltinchi qismi (sport kiyim-boshida bayroq tasviridan foydalanish) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) “Navro‘z” futbol klubi O‘zbekiston Respublikasi chempionati uchun o‘yinchilar formasini tayyorlatmoqda va uning ko‘krak qismiga Davlat bayrog‘i tasvirini tushirmoqchi. Bu qonunga muvofiqmi?",
+    "payload": {
+     "options": [
+      "Muvofiq: bunday musobaqa uchun sport kiyim-boshida bayroq tasviridan foydalanish mumkin",
+      "Muvofiq emas: bayroq tasviri faqat milliy terma jamoa formasiga tushiriladi",
+      "Muvofiq emas: buning uchun Vazirlar Mahkamasining ruxsati olinishi kerak",
+      "Muvofiq emas: kiyim-boshga bayroq tasvirini tushirish butunlay taqiqlangan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5¹-modda: «Xalqaro sport musobaqalari hamda O‘zbekiston Respublikasi chempionatlari uchun sport kiyim-boshini tayyorlashda O‘zbekiston Respublikasi Davlat bayrog‘ining tasviri tushirilgan belgilardan foydalanilishi mumkin». Demak, ruxsat faqat terma jamoalar bilan cheklanmagan — mamlakat chempionati ham kiradi. Vazirlar Mahkamasining alohida ruxsati talab qilinmaydi. Kiyim-boshga tasvir tushirish butunlay taqiqlanmagan: 5²-moddaga ko‘ra faqat poyabzal, ichki kiyim kabi buyumlarga tushirish taqiqlangan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 5¹-modda: «Xalqaro sport musobaqalari hamda Oʻzbekiston Respublikasi chempionatlari uchun sport kiyim-boshini tayyorlashda Oʻzbekiston Respublikasi Davlat bayrogʻining tasviri tushirilgan belgilardan foydalanilishi mumkin.»"
+  },
+  {
+   "id": 2239,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; kant kengligi 2098 bilan bir faktni so‘ragan (takror). 6-modda (bayram kunlarida bayroqni ko‘tarish va tushirish vaqti) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Qonunchilikda belgilangan bayram kuni viloyat hokimi qarori bilan belgilangan markaziy ko‘chada Davlat bayrog‘i ko‘tariladi. Bunda bayroq soat nechada ko‘tariladi va tushiriladi?",
+    "payload": {
+     "options": [
+      "soat 6 da ko‘tariladi, soat 22 da tushiriladi",
+      "soat 7 da ko‘tariladi, soat 21 da tushiriladi",
+      "soat 8 da ko‘tariladi, soat 20 da tushiriladi",
+      "soat 6 da ko‘tariladi, soat 20 da tushiriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: 5-moddaning 4-bandida (bayram kunlari markaziy ko‘chalar, maydonlar) nazarda tutilgan hollarda bayroq «soat 6 da ko‘tariladi va soat 22 da tushirib qo‘yiladi». Boshqa vaqt oraliqlari (7–21, 8–20, 6–20) qonunda yo‘q. Saylov kunlari esa bayroq ovoz berish davrida, xorijiy delegatsiyalar tashrifida — 24 soat oldin ko‘tariladi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 6-modda: «ushbu Qonun 5-moddasining 4-bandida nazarda tutilgan hollarda soat 6 da koʻtariladi va soat 22 da tushirib qoʻyiladi»"
+  },
+  {
+   "id": 2311,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; bayroq uzunligi (250 sm) bir nechta savolda takror. 8-modda (bayroqni ko‘tarish burchagi va balandligi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Tuman hokimligi binosining asosiy kirish joyida Davlat bayrog‘i flagshtokda ko‘tarildi: flagshtok binoning old tomoni bilan 60 gradusli burchak hosil qiladi, bayroq matosining pastki cheti yer sathidan 2 metr balandlikda. Qonun talablari qanday bajarilgan?",
+    "payload": {
+     "options": [
+      "Burchak ham, balandlik ham talabga mos emas",
+      "Faqat burchak talabga mos emas, balandlik yetarli",
+      "Faqat balandlik talabga mos emas, burchak joiz",
+      "Ikkala talab ham bajarilgan, buzilish yo‘q"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: bayroq «flagshtokda bayroqning dastasi binoning old tomoni bilan ko‘pi bilan 45 gradusli burchak hosil qiladigan tarzda ko‘tariladi»; «Ko‘tarib qo‘yilgan... bayroqning matosi yer sathidan kamida 2,5 metr balandlikda bo‘lishi kerak». 60 gradus 45 gradusdan katta, 2 metr esa 2,5 metrdan kam — ikkala talab buzilgan. Shuning uchun faqat bitta talab buzilgan degan javoblar ham, buzilish yo‘q degan javob ham xato.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 8-modda: «... flagshtokda bayroqning dastasi binoning old tomoni bilan koʻpi bilan 45 gradusli burchak hosil qiladigan tarzda koʻtariladi. Koʻtarib qoʻyilgan Oʻzbekiston Respublikasi Davlat bayrogʻining matosi yer sathidan kamida 2,5 metr balandlikda boʻlishi kerak.»"
+  },
+  {
+   "id": 2485,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. 5-moddaning birinchi qismi (bayroq ko‘tariladigan joy va hollar) bo‘yicha moslashtirish turiga qayta yozildi; matching turi saqlandi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Davlat bayrog‘i ko‘tariladigan joy va qonunda belgilangan ko‘tarish holatini moslashtiring.",
+    "payload": {
+     "left": [
+      "Hokim qarori bilan belgilangan markaziy ko‘chalar va maydonlar",
+      "Davlat chegarasi orqali o‘tkazish punktlari",
+      "Ovoz berish o‘tkazilayotgan binolar va xonalar",
+      "Dengiz va daryo kemalari"
+     ],
+     "right": [
+      "doimiy ravishda",
+      "saylov yoki referendum kunlarida",
+      "kemalar qatnovi inspeksiyasi reyestrida ro‘yxatga olingan bo‘lsa",
+      "qonunchilikda belgilangan bayram kunlarida"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    "explanation": "5-moddaning birinchi qismi: 4-band — «bayram kunlarida — ...hokimlarining qarorlari bilan belgilangan markaziy ko‘chalarda, maydonlarda»; 5-band — saylov «yoki referendum kunlarida — ovoz berish o‘tkazilayotgan binolar va xonalarda»; 9-band — «kemalar qatnovi inspeksiyasining kemalar reyestrida ro‘yxatga olingan dengiz va daryo kemalarida»; 11-band — «doimiy ravishda... Davlat chegarasi orqali o‘tkazish punktlarida». Markaziy ko‘chalarda bayroq doimiy emas, faqat bayram kunlarida ko‘tariladi; chegara punktlarida esa doimiy.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 5-modda: «4) ... bayram kunlarida — ... hokimlarining qarorlari bilan belgilangan markaziy koʻchalarda, maydonlarda ...; 5) ... saylovi yoki referendum kunlarida — ovoz berish oʻtkazilayotgan binolar va xonalarda; ... 9) ... kemalar reyestrida roʻyxatga olingan dengiz va daryo kemalarida; ... 11) doimiy ravishda Oʻzbekiston Respublikasining Davlat chegarasi orqali oʻtkazish punktlarida»"
+  },
+  {
+   "id": 2521,
+   "action": "rewrite",
+   "reason": "Oson, manba qavsi yo‘q, yulduzlar bo‘yicha 1926 bilan takror. 5-moddaning ikkinchi qismi (oilaviy bayramlarda, dastasiz foydalanish) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Aziz o‘g‘lining to‘y marosimida bayram zalini Davlat bayrog‘i bilan bezatdi: bayroq toza va butun, lekin dastaga o‘rnatilmagan, devorga ilingan. Ushbu harakatga qanday baho beriladi?",
+    "payload": {
+     "options": [
+      "Joiz: oilaviy bayramlarda bayroqdan dastasiz ham foydalanish mumkin",
+      "Joiz emas: oilaviy tadbirlarda bayroqdan foydalanib bo‘lmaydi",
+      "Faqat mahalla fuqarolar yig‘inining ruxsati bilan joiz",
+      "Joiz, lekin bayroq albatta dastaga o‘rnatilishi shart"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-moddaning ikkinchi qismi: bayroqqa nisbatan hurmatni ta’minlagan holda undan «...oilaviy bayramlarda... hamda boshqa hollarda, shu jumladan yog‘och dastani (bayroq dastasini) ishlatmasdan foydalanilishi mumkin». Bayroq toza va butun — hurmat talabi bajarilgan. Oilaviy tadbirlarda foydalanish taqiqlanmagan, mahalla ruxsati talab qilinmaydi, dastaga o‘rnatish ham shart emas.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-100122 5-modda: «... oilaviy bayramlarda, xotira sanalarini nishonlashda ... hamda boshqa hollarda, shu jumladan yogʻoch dastani (bayroq dastasini) ishlatmasdan foydalanilishi mumkin.»"
+  },
+  {
+   "id": 2635,
+   "action": "rewrite",
+   "reason": "Ranglar ramziy ma’nosi qonun matnida yo‘q (talqin/darslik), manba qavsi yo‘q; ranglar ma’nosi bo‘yicha bir nechta takror savol bor. 5-moddaning birinchi qismi 5-bandi (saylov va referendum kunlari) bo‘yicha oddiy savolga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Saylov yoki referendum kunlarida Davlat bayrog‘i qayerda ko‘tariladi?",
+    "payload": {
+     "options": [
+      "ovoz berish o‘tkazilayotgan binolar va xonalarda",
+      "faqat saylov komissiyalari raislarining xizmat xonalarida",
+      "faqat Markaziy saylov komissiyasi binosida",
+      "barcha turar joy binolarining old tomonida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-moddaning 5-bandi: bayroq Prezident saylovi, Qonunchilik palatasi deputatlari, Senat a’zolari, xalq deputatlari Kengashlarining deputatlari saylovi «yoki referendum kunlarida — ovoz berish o‘tkazilayotgan binolar va xonalarda» ko‘tariladi. 6-moddaga ko‘ra bunda u ovoz berish yoki referendum o‘tkazish davrida ko‘tarib qo‘yiladi. Markaziy saylov komissiyasi binosida bayroq doimiy ko‘tariladi, lekin saylov kuni faqat u bilan cheklanmaydi. Komissiya raislarining xonalari va turar joy binolari bu bandda ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-100122 5-modda: «5) Oʻzbekiston Respublikasi Prezidenti saylovi, ... saylovi yoki referendum kunlarida — ovoz berish oʻtkazilayotgan binolar va xonalarda»"
+  },
+  {
+   "id": 2720,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 250/125/40/2,5 sm raqamlari partiyada 8 ta savolda takrorlangan. Matching turi saqlanib, 4-, 8-, 9-moddalardagi turli raqamlar bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-, 8- va 9-moddalari) Qonunda belgilangan raqam va uning ma’nosini moslashtiring.",
+    "payload": {
+     "left": [
+      "250 santimetr",
+      "2,5 metr",
+      "45 gradus",
+      "1/20 qism"
+     ],
+     "right": [
+      "dasta bilan bino old tomoni orasidagi eng katta burchak",
+      "motamda bog‘lanadigan qora tasma kengligining bayroq eniga nisbati",
+      "bayroq uzunligi",
+      "ko‘tarilgan bayroq matosining yer sathidan eng kam balandligi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "4-modda: bayroq «uzunligi 250 santimetrga, kengligi 125 santimetrga teng». 8-modda: dasta bino old tomoni bilan «ko‘pi bilan 45 gradusli burchak» hosil qiladi; mato «yer sathidan kamida 2,5 metr balandlikda» bo‘ladi. 9-modda: motamda «bayroq enining 1/20 qismiga teng bo‘lgan kenglikdagi qora tasma bog‘lanadi». 2,5 metrni qizil hoshiya kengligi (2,5 santimetr) bilan adashtirmaslik kerak.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun (407-XII), 4-, 8-, 9-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-100122 8-modda: «...koʻpi bilan 45 gradusli burchak... yer sathidan kamida 2,5 metr balandlikda»; 9-modda: «bayroq enining 1/20 qismiga teng»; 4-modda: «uzunligi 250 santimetrga»"
+  },
+  {
+   "id": 189,
+   "action": "rewrite",
+   "reason": "Gerb unsurlarining ramziy ma’nosi qonun matnida yo‘q (talqin), manba qavsi yo‘q. 3-moddaning birinchi qismi (chambar tarkibi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat gerbidagi gullagan vodiyni o‘rab turgan chambarning so‘l tomoni nimadan iborat?",
+    "payload": {
+     "options": [
+      "bug‘doy boshoqlaridan",
+      "chanoqlari ochilgan g‘o‘za shoxlaridan",
+      "zaytun novdalaridan",
+      "uzum zanglaridan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: gerbda «tog‘lar, daryolar va so‘l tomoni bug‘doy boshoqlaridan, o‘ng tomoni esa chanoqlari ochilgan g‘o‘za shoxlaridan iborat chambarga o‘ralgan gullagan vodiy uzra quyosh zarrin nurlarini sochib turadi». G‘o‘za shoxlari chambarning o‘ng tomonida joylashgan — bu eng ko‘p adashtiriladigan chalg‘ituvchi. Zaytun novdalari va uzum zanglari gerb tavsifida umuman yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 3-modda: «togʻlar, daryolar va soʻl tomoni bugʻdoy boshoqlaridan, oʻng tomoni esa chanoqlari ochilgan gʻoʻza shoxlaridan iborat chambarga oʻralgan gullagan vodiy uzra quyosh zarrin nurlarini sochib turadi»"
+  },
+  {
+   "id": 319,
+   "action": "rewrite",
+   "reason": "Gerb unsurlarining ramziy ma’nosi qonun matnida yo‘q (talqin), manba qavsi yo‘q. 3-moddaning ikkinchi qismi (gerbning rangli ko‘rinishi — sakkizburchak rangi) bo‘yicha «Nuqtalar o‘rniga» turiga qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat gerbining rangli ko‘rinishida sakkizburchak oltin zarhal bilan hoshiyalangan holda ___ rangda tasvirlangan.",
+    "payload": {
+     "options": [
+      "yashil",
+      "kumush",
+      "havo",
+      "oq"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-moddaning ikkinchi qismi: «sakkizburchak — oltin zarhal bilan hoshiyalangan holda havo rangda». Shu qismga ko‘ra yashil rangda g‘o‘za shoxlari va barglari, tog‘lar va vodiy; kumush rangida Humo qushi va daryolar; oq rangda chanoqlardagi paxta hamda yarim oy va yulduzlar tasvirlanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 3-modda: «sakkizburchak — oltin zarhal bilan hoshiyalangan holda havo rangda; yarim oy va yulduzlar — oq rangida tasvirlangan»"
+  },
+  {
+   "id": 353,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; gerb unsurlari 3-moddaga oid boshqa savollar bilan takror, izohdagi «tinchlik g‘oyasi» qonunda yo‘q. 4-moddaning 5-bandi (muhrlarida gerb tasviri bo‘ladigan subyektlar) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagilardan qaysilarining muhrlarida Davlat gerbi tasvirini aks ettirish qonunda nazarda tutilMAGAN?",
+    "payload": {
+     "statements": [
+      "1) Notariuslar",
+      "2) Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman)",
+      "3) Advokatlik byurolari",
+      "4) Hisob palatasi",
+      "5) Siyosiy partiyalar"
+     ],
+     "options": [
+      "3, 5",
+      "1, 3",
+      "2, 5",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning 5-bandiga ko‘ra gerb tasviri Prezident, Oliy Majlis palatalari, Vazirlar Mahkamasi, davlat boshqaruvi organlari, Hisob palatasi, sudlar, prokuratura, «Inson huquqlari bo‘yicha vakilining (ombudsmanning)», «notariuslarning» va qonunchilik bilan bunday huquq berilgan boshqa organlarning muhrlari va blankalarida aks ettiriladi. Demak, 1-, 2-, 4-subyektlar ro‘yxatda bor. Advokatlik byurolari va siyosiy partiyalar nodavlat tuzilmalar bo‘lib, bandda ko‘rsatilmagan; 5¹-moddaga ko‘ra gerb elementlarini nodavlat tashkilotlar hujjatlari rekvizitlariga kiritishga yo‘l qo‘yilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «5) quyidagilarning: ... Oʻzbekiston Respublikasi Hisob palatasining; ... Oʻzbekiston Respublikasi Oliy Majlisi Inson huquqlari boʻyicha vakilining (ombudsmanning); ... notariuslarning hamda ... notarial arxivlarning; ... muhrlarida va hujjatlari blankalarida»"
+  },
+  {
+   "id": 625,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; sakkizburchak ichidagi tasvir 1549, 2285 bilan takror. 3-moddaning birinchi qismi (sakkizburchak — Respublika hurligining ramzi) bo‘yicha «Nuqtalar o‘rniga» turiga qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Gerbning yuqori qismida Respublika ___ ramzi sifatida sakkizburchak tasvirlangan bo‘lib, uning ichki qismida yarim oy va yulduz tasvirlangan.",
+    "payload": {
+     "options": [
+      "mustaqilligining",
+      "hurligining",
+      "suverenitetining",
+      "birligining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "3-modda: «Gerbning yuqori qismida Respublika hurligining ramzi sifatida sakkizburchak tasvirlangan bo‘lib, uning ichki qismida yarim oy va yulduz tasvirlangan». «Mustaqillik ramzi» — 2-moddaga ko‘ra butun gerbning ta’rifi. «Suverenitet ramzi» — “Davlat bayrog‘i to‘g‘risida”gi Qonunning 2-moddasiga ko‘ra bayroqning ta’rifi. «Birlik ramzi» qonunda yo‘q.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 3-modda: «Gerbning yuqori qismida Respublika hurligining ramzi sifatida sakkizburchak tasvirlangan boʻlib, uning ichki qismida yarim oy va yulduz tasvirlangan.»"
+  },
+  {
+   "id": 644,
+   "action": "rewrite",
+   "reason": "Gerb unsurlarining ramziy ma’nosi qonun matnida yo‘q (talqin), manba qavsi yo‘q. Matching turi saqlanib, 3-moddaning ikkinchi qismi (unsur — rang) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat gerbining rangli ko‘rinishidagi unsur va uning rangini moslashtiring.",
+    "payload": {
+     "left": [
+      "Humo qushi va daryolar",
+      "Quyosh va boshoqlar",
+      "Tog‘lar va vodiy",
+      "Yarim oy va yulduzlar"
+     ],
+     "right": [
+      "oltin",
+      "oq",
+      "kumush",
+      "yashil"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "3-moddaning ikkinchi qismi: «Humo qushi va daryolar — kumush rangida; quyosh, boshoqlar, paxta chanoqlari va “O‘zbekiston” yozuvi — oltin rangida; g‘o‘za shoxlari va barglari, tog‘lar va vodiy — yashil rangda; ... yarim oy va yulduzlar — oq rangida». Oltin va kumushni adashtirish eng ko‘p uchraydigan xato: oltin — quyosh va boshoqlar, kumush — Humo va daryolar.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 3-modda: «Humo qushi va daryolar — kumush rangida; quyosh, boshoqlar, paxta chanoqlari va “Oʻzbekiston” yozuvi — oltin rangida; gʻoʻza shoxlari va barglari, togʻlar va vodiy — yashil rangda; ... yarim oy va yulduzlar — oq rangida»"
+  },
+  {
+   "id": 768,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «Davlat lentasi» degan ramz qonunda yo‘q, madhiya belgisi gerb qonuniga tegishli emas. Matching turi saqlanib, 4-moddaning birinchi qismi (gerb tasviri joylashtiriladigan joylar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat gerbi tasviri joylashtiriladigan obyekt va qonunda belgilangan joylashtirish tartibini moslashtiring.",
+    "payload": {
+     "left": [
+      "Prezident qarorgohlari",
+      "FHDYO organlarining nikoh tantanali ro‘yxatga olinadigan zallari",
+      "Tuman hokimi",
+      "Ovoz berish o‘tkaziladigan binolar"
+     ],
+     "right": [
+      "xizmat xonasiga doimiy ravishda",
+      "saylov yoki referendum kunlari",
+      "binoning old tomoniga doimiy ravishda",
+      "majlislar zaliga doimiy ravishda"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "4-modda: 1-band — doimiy ravishda Prezident qarorgohlari va boshqa organlar «binolarining old tomoniga»; 2-band — doimiy ravishda «fuqarolik holati dalolatnomalarini yozish organlarining nikoh tantanali ravishda ro‘yxatga olinadigan majlislar zallariga»; 3-band — doimiy ravishda «viloyatlar, tumanlar va shaharlar hokimlarining... xizmat xonalariga»; 12-band — saylovlar «yoki referendum kunlari — ovoz berish o‘tkaziladigan binolarda».",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «1) doimiy ravishda: Oʻzbekiston Respublikasi Prezidenti qarorgohlarining; ... binolarining old tomoniga; 2) ... fuqarolik holati dalolatnomalarini yozish organlarining nikoh tantanali ravishda roʻyxatga olinadigan majlislar zallariga; 3) ... viloyatlar, tumanlar va shaharlar hokimlarining; ... xizmat xonalariga joylashtiriladi; ... 12) ... referendum kunlari — ovoz berish oʻtkaziladigan binolarda aks ettiriladi»"
+  },
+  {
+   "id": 866,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; eski kalit «Konstitutsiyada mustahkamlangan» umumiy ifoda, aniq norma ko‘rsatilmagan. Konstitutsiyaning 5-moddasi (davlat ramzlari qonun bilan tasdiqlanadi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 5-moddasi) O‘zbekiston Respublikasining davlat ramzlari — bayrog‘i, gerbi va madhiyasi qanday hujjat bilan tasdiqlanadi?",
+    "payload": {
+     "options": [
+      "qonun bilan",
+      "Prezident farmoni bilan",
+      "Vazirlar Mahkamasi qarori bilan",
+      "Oliy Majlis Senatining qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Konstitutsiyaning 5-moddasi: «O‘zbekiston Respublikasi qonun bilan tasdiqlanadigan o‘z davlat ramzlari — bayrog‘i, gerbi va madhiyasiga ega». Shunga muvofiq “Davlat bayrog‘i to‘g‘risida”gi (1991-yil 18-noyabr), “Davlat gerbi to‘g‘risida”gi (1992-yil 2-iyul) qonunlar va Davlat madhiyasi to‘g‘risidagi qonun qabul qilingan. Prezident farmoni, Vazirlar Mahkamasi yoki Senat qarori ramzlarni tasdiqlamaydi; Vazirlar Mahkamasi faqat tasvirni tayyorlash kabi tartiblarni belgilaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 5-modda: «Oʻzbekiston Respublikasi qonun bilan tasdiqlanadigan oʻz davlat ramzlari — bayrogʻi, gerbi va madhiyasiga ega.»"
+  },
+  {
+   "id": 950,
+   "action": "rewrite",
+   "reason": "Oson, manba qavsi yo‘q; Humo qushi nomi 1340, 2081 bilan takror. 7-modda (qonun ijrosi ustidan nazorat) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Fuqaro Jasur tuman hokimligi blankalaridagi Davlat gerbi tasviri qonun ilovasidagi namunaga mos emasligini aniqladi. Qonunga ko‘ra hokimlik kabi davlat idoralari ushbu Qonunni ijro etishi ustidan nazoratni qaysi organ amalga oshiradi?",
+    "payload": {
+     "options": [
+      "ichki ishlar organlari",
+      "Tashqi ishlar vazirligi",
+      "Adliya vazirligi",
+      "Bosh prokuratura"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "7-modda: qonunning diplomatik vakolatxonalar tomonidan ijro etilishi ustidan nazorat Tashqi ishlar vazirligi, «boshqa davlat organlari va boshqa tashkilotlar tomonidan ijro etilishi ustidan nazorat esa ichki ishlar organlari tomonidan amalga oshiriladi». Tuman hokimligi — diplomatik vakolatxona emas, shuning uchun nazorat ichki ishlar organlariga tegishli. Adliya vazirligi va Bosh prokuratura bu moddada nazorat organi sifatida ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 7-modda: «... boshqa davlat organlari va boshqa tashkilotlar tomonidan ijro etilishi ustidan nazorat esa ichki ishlar organlari tomonidan amalga oshiriladi.»"
+  },
+  {
+   "id": 1340,
+   "action": "rewrite",
+   "reason": "Oson, manba qavsi yo‘q; Humo haqidagi savollar takror (950, 2081, 1534). 4-moddaning 7–8-bandlari (gerb tasviri aks ettiriladigan hujjatlar) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat gerbi tasviri quyidagilardan qaysilarida aks ettiriladi?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasi fuqarosining diplomatik pasportida",
+      "2) O‘zbekistonda doimiy yashovchi chet el fuqarosining identifikatsiyalovchi ID-kartasida",
+      "3) Xususiy korxona xodimining xizmat guvohnomasida",
+      "4) O‘zbekiston Respublikasining pul belgilarida",
+      "5) Nodavlat notijorat tashkilotining a’zolik guvohnomasida"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning 7-bandi: gerb tasviri «O‘zbekiston Respublikasining pul belgilarida»; 8-bandi: «fuqarosining pasportida, identifikatsiyalovchi ID-kartasida va diplomatik pasportida, shuningdek O‘zbekiston Respublikasida doimiy yashovchi chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning identifikatsiyalovchi ID-kartalarida» aks ettiriladi — 1-, 2-, 4-fikrlar. Xususiy korxona va NNT guvohnomalari qonunda ko‘rsatilmagan; 5¹-moddaga ko‘ra gerb elementlarini nodavlat tashkilotlar hujjatlari rekvizitlariga kiritishga yo‘l qo‘yilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «7) Oʻzbekiston Respublikasining pul belgilarida; 8) Oʻzbekiston Respublikasi fuqarosining pasportida, identifikatsiyalovchi ID-kartasida va diplomatik pasportida, shuningdek Oʻzbekiston Respublikasida doimiy yashovchi chet el fuqarolarining ... identifikatsiyalovchi ID-kartalarida»"
+  },
+  {
+   "id": 1404,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; sakkizburchak haqidagi savollar takror (625, 1702, 1549, 2285). 4-moddaning ikkinchi–uchinchi qismlari (gerb tasviridan boshqa foydalanish hollari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Davlat gerbi tasviridan foydalanish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Davlat organlari va boshqa tashkilotlar gerbning bo‘rtma tasviridan foydalanishi mumkin",
+      "2) Gerb tasviridan davlat mukofotlarining elementi sifatida foydalanish taqiqlangan",
+      "3) Gerb tasviridan o‘quv-tarbiya jarayonida foydalanish mumkin",
+      "4) Gerbning bo‘rtma tasviridan faqat Prezident qarorgohlarida foydalaniladi",
+      "5) Gerb tasviridan O‘zbekistonga tegishlilikni belgilash maqsadida predmetlarda foydalanish mumkin"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning ikkinchi qismi: «Davlat organlari va boshqa tashkilotlar O‘zbekiston Respublikasi Davlat gerbining bo‘rtma tasviridan foydalanishi mumkin». Uchinchi qism: gerb tasviridan «tegishlilikni belgilash maqsadida predmetlarda, o‘quv-tarbiya jarayonida, shuningdek... davlat mukofotlarining elementi sifatida foydalanilishi mumkin». Demak, 1-, 3-, 5-fikrlar to‘g‘ri. 2-fikr xato: mukofot elementi sifatida foydalanish ruxsat etilgan. 4-fikr xato: bo‘rtma tasvirdan barcha davlat organlari va boshqa tashkilotlar foydalanishi mumkin.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «Davlat organlari va boshqa tashkilotlar Oʻzbekiston Respublikasi Davlat gerbining boʻrtma tasviridan foydalanishi mumkin. Oʻzbekiston Respublikasi Davlat gerbining tasviridan Oʻzbekiston Respublikasiga tegishlilikni belgilash maqsadida predmetlarda, oʻquv-tarbiya jarayonida, shuningdek Oʻzbekiston Respublikasi davlat mukofotlarining elementi sifatida foydalanilishi mumkin.»"
+  },
+  {
+   "id": 1504,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; lenta ranglari 2285, 644 bilan bir mavzuda. 8-modda (gerbni hurmat qilish majburiyati — O‘zbekistonda turgan boshqa shaxslar uchun ham) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Germaniya fuqarosi Klaus Toshkentga turistik safar bilan kelgan va ijtimoiy tarmoqqa Davlat gerbini tahqirlovchi videolavha joylashtirgan. U “men O‘zbekiston fuqarosi emasman, gerbni hurmat qilish majburiyati menga tatbiq etilmaydi” deb hisoblaydi. Qonunga ko‘ra uning fikri to‘g‘rimi?",
+    "payload": {
+     "options": [
+      "Noto‘g‘ri: majburiyat O‘zbekistonda turgan boshqa shaxslarga ham tegishli",
+      "To‘g‘ri: bu majburiyat faqat O‘zbekiston fuqarolariga tegishli",
+      "To‘g‘ri: chet el fuqarolari faqat o‘z davlati qonuni bo‘yicha javob beradi",
+      "Noto‘g‘ri, lekin javobgarlik faqat u O‘zbekistonda doimiy yashasa keladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "8-modda: «O‘zbekiston Respublikasining fuqarolari, shuningdek O‘zbekistonda turgan boshqa shaxslar O‘zbekiston Respublikasining Davlat gerbini hurmat qilishlari shart»; «...qonunchiligini buzganlikda aybdor shaxslar belgilangan tartibda javobgar bo‘ladi». Demak, majburiyat O‘zbekistonda vaqtincha turgan chet el fuqarosiga ham tatbiq etiladi. Doimiy yashash sharti qonunda yo‘q. Javobgarlik Jinoyat kodeksining 215-moddasi va MJtKning 203¹-moddasi bo‘yicha belgilanadi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 8-modda: «Oʻzbekiston Respublikasining fuqarolari, shuningdek Oʻzbekistonda turgan boshqa shaxslar Oʻzbekiston Respublikasining Davlat gerbini hurmat qilishlari shart.»"
+  },
+  {
+   "id": 1534,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; Humo haqidagi savollar takror — shu savol Humo tasviri uchun saqlanib, 3-modda bo‘yicha aniqlashtirildi (markazdagi tasvir) va izohda ramziy ma’no qonun matnidan berildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Davlat gerbining markazida qanday tasvir joylashgan?",
+    "payload": {
+     "options": [
+      "qanotlarini yozgan Humo qushi",
+      "qanotlari yig‘ilgan Humo qushi",
+      "sakkizburchak ichidagi yulduz",
+      "quyosh va uning zarrin nurlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-modda: «Gerbning markazida baxt va erksevarlik ramzi — qanotlarini yozgan Humo qushi tasvirlangan». Qanotlari yig‘ilgan holat qonunda yo‘q. Sakkizburchak (ichida yarim oy va yulduz) gerbning markazida emas, yuqori qismida joylashgan. Quyosh zarrin nurlari bilan vodiy uzra tasvirlangan.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-17260 3-modda: «Gerbning markazida baxt va erksevarlik ramzi — qanotlarini yozgan Humo qushi tasvirlangan.»"
+  },
+  {
+   "id": 1549,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; gerb va bayroq yulduzlarini taqqoslash 2285 bilan takror. 5¹-moddaning uchinchi qismi (NNT ramzlari gerbga o‘xshash bo‘lmasligi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) Ushbu emblemadan foydalanish qonunga muvofiqmi?",
+    "payload": {
+     "options": [
+      "Muvofiq emas: bunday tashkilot ramzi gerbga o‘xshash bo‘lolmaydi",
+      "Muvofiq: faqat gerbning aynan nusxasidan foydalanish taqiqlanadi",
+      "Muvofiq, agar ramzda “O‘zbekiston” yozuvi bo‘lmasa",
+      "Muvofiq, agar Adliya vazirligi roziligi olingan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5¹-moddaning uchinchi qismi: «Nodavlat notijorat tashkilotlarining ramzlari O‘zbekiston Respublikasining Davlat gerbiga o‘xshash bo‘lishi mumkin emas». Taqiq aynan nusxa bilan cheklanmaydi — o‘xshashlikning o‘zi yetarli. “O‘zbekiston” yozuvining yo‘qligi yoki biror organ roziligi bu taqiqdan istisno sifatida qonunda nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 5¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "“Yashil vodiy” ekologik jamoat birlashmasi o‘z emblemasini ishlab chiqdi: unda chambarga o‘ralgan vodiy uzra quyosh, markazda qanotlarini yozgan qush va yuqorida sakkizburchak tasvirlangan. Birlashma bu emblemadan rasmiy ramz sifatida foydalanmoqchi."
+   },
+   "evidence": "lex.uz/docs/-17260 5¹-modda: «Nodavlat notijorat tashkilotlarining ramzlari Oʻzbekiston Respublikasining Davlat gerbiga oʻxshash boʻlishi mumkin emas.»"
+  },
+  {
+   "id": 1702,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; sakkizburchak qirralari 1404 bilan takror. 4-moddaning 6-bandi (gerb tasviri aks ettiriladigan rasmiy nashrlar) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Qonunga ko‘ra quyidagi organlardan qaysi birining rasmiy nashrlarida Davlat gerbi tasviri aks ettiriladi?",
+    "payload": {
+     "options": [
+      "Oliy sudning",
+      "Markaziy bankning",
+      "Hisob palatasining",
+      "Bosh prokuraturaning"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning 6-bandi: gerb tasviri «Prezidentining, Oliy Majlis palatalarining, Vazirlar Mahkamasining, Konstitutsiyaviy sudining, Oliy sudining, shuningdek... qonunchilik hujjatlarining rasmiy nashrlarida» aks ettiriladi. Markaziy bank, Hisob palatasi va Bosh prokuratura bu bandda yo‘q — ularning binolari, muhrlari va blankalarida gerb tasviri boshqa bandlarga (1–5-bandlar) ko‘ra aks ettiriladi, rasmiy nashrlarda emas.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «6) Oʻzbekiston Respublikasi Prezidentining, Oʻzbekiston Respublikasi Oliy Majlisi palatalarining, Oʻzbekiston Respublikasi Vazirlar Mahkamasining, Oʻzbekiston Respublikasi Konstitutsiyaviy sudining, Oʻzbekiston Respublikasi Oliy sudining, shuningdek Oʻzbekiston Respublikasi qonunchilik hujjatlarining rasmiy nashrlarida»"
+  },
+  {
+   "id": 1877,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javob umumiy («qat’iy belgilangan»), aniq normaga bog‘lanmagan. 5¹-moddaning ikkinchi qismi (tovarlarni o‘tkazish uchun tijorat maqsadida gerb tasviridan foydalanish taqiqi) bo‘yicha kazusga qayta yozildi.",
+   "new": {
+    "type": "case",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5¹-moddasi) Ushbu niyatga qonun nuqtayi nazaridan qanday baho beriladi?",
+    "payload": {
+     "options": [
+      "Mumkin emas: tovar sotish uchun gerb tasviri ishlatilmaydi",
+      "Mumkin: gerb tasviri o‘zgartirilmasa va hurmat bilan ishlatilsa",
+      "Mumkin: faqat eksport qilinadigan mahsulot qadoqlarida",
+      "Mumkin: tuman hokimligining yozma ruxsati olinsa"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5¹-moddaning ikkinchi qismi: «Davlat gerbining tasviri tushirilgan belgilardan ishlab chiqarilayotgan yoki realizatsiya qilinayotgan tovarlarni (ishlarni, xizmatlarni) o‘tkazish uchun tijorat maqsadlarida foydalanish mumkin emas». Birinchi qismga ko‘ra gerb elementlarini nodavlat tashkilotlarning reklama materiallariga kiritish ham taqiqlangan. Bayroqdan farqli ravishda, gerb uchun «hurmat bilan ishlatish» yoki eksport mahsuloti bo‘yicha istisno nazarda tutilmagan; hokimlik ruxsati ham taqiqni bekor qilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 5¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2,
+    "context": "“Oltin don” MChJ un qadoqlariga Davlat gerbi tasvirini firma logotipi bilan birga tushirib, mahsulotni sotuvga chiqarmoqchi."
+   },
+   "evidence": "lex.uz/docs/-17260 5¹-modda: «Oʻzbekiston Respublikasi Davlat gerbining tasviri tushirilgan belgilardan ishlab chiqarilayotgan yoki realizatsiya qilinayotgan tovarlarni (ishlarni, xizmatlarni) oʻtkazish uchun tijorat maqsadlarida foydalanish mumkin emas.»"
+  },
+  {
+   "id": 2081,
+   "action": "rewrite",
+   "reason": "Gerb unsurlarining ramziy ma’nosi qonun matnida yo‘q (talqin), manba qavsi yo‘q. Humo bo‘yicha boshqa savollar bilan takror. 4-moddaning 4-bandi (gerb tasviri tushiriladigan normativ hujjatlar blankalari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Qonunga ko‘ra quyidagi hujjatlardan qaysilarining blankalarida Davlat gerbi tasviri aks ettiriladi?",
+    "payload": {
+     "statements": [
+      "1) Prezident farmonlari, qarorlari va farmoyishlari",
+      "2) Aksiyadorlik jamiyati boshqaruvining buyruqlari",
+      "3) Vazirliklar va idoralarning normativ-huquqiy hujjatlari",
+      "4) Mahalliy davlat hokimiyati organlarining qarorlari",
+      "5) Siyosiy partiyalar siyosiy kengashlarining qarorlari"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-moddaning 4-bandi: gerb tasviri qonunlar, Oliy Majlis palatalari qarorlari, «Prezidenti farmonlari, qarorlari va farmoyishlarining», Vazirlar Mahkamasi qarorlari, «vazirliklari va idoralari normativ-huquqiy hujjatlarining», «mahalliy davlat hokimiyati organlari qarorlarining blankalarida» aks ettiriladi — 1-, 3-, 4-fikrlar. Aksiyadorlik jamiyati va siyosiy partiya davlat organi emas; 5¹-moddaga ko‘ra gerb elementlarini nodavlat tashkilotlar hujjatlarining rekvizitlariga kiritishga yo‘l qo‘yilmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «4) Oʻzbekiston Respublikasi qonunlarining; ... Prezidenti farmonlari, qarorlari va farmoyishlarining; ... vazirliklari va idoralari normativ-huquqiy hujjatlarining; mahalliy davlat hokimiyati organlari qarorlarining blankalarida»"
+  },
+  {
+   "id": 2285,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; javob 3-fikrdagi «ikkalasida ham yarim oy» fikriga tayanadi (bayroqda qonun bo‘yicha «yangi oy»). Ikki qonunning tavsif moddalari bo‘yicha aniqlashtirilgan raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonunning 3-moddasi va “O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonunning 4-moddasi) Davlat gerbi va Davlat bayrog‘idagi tasvirlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Bayroqdagi o‘n ikkita yulduz besh qirrali va oq rangda",
+      "2) Gerbdagi yarim oy va yulduz sakkizburchakning ichki qismida tasvirlangan",
+      "3) Gerbda ham o‘n ikkita yulduz tasvirlangan",
+      "4) Bayroqdagi yangi oy qizil rangda",
+      "5) Gerbdagi lenta Davlat bayrog‘ining ranglarini aks ettiradi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 2, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Bayroq to‘g‘risidagi Qonunning 4-moddasi: moviy enda «oq rangli yangi oy va uning yonida o‘n ikkita oq rangdagi besh qirrali yulduz tasvirlangan» — 1-fikr to‘g‘ri, 4-fikr xato (yangi oy oq). Gerb to‘g‘risidagi Qonunning 3-moddasi: sakkizburchakning «ichki qismida yarim oy va yulduz tasvirlangan», lenta — «Davlat bayrog‘ining ranglarini aks ettiruvchi uch xil rangda» — 2- va 5-fikrlar to‘g‘ri. 3-fikr xato: o‘n ikki yulduz faqat bayroqda.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 3-modda · 01.10.2026 holatiga; “O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi Qonun, 4-modda",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-17260 3-modda: «uning ichki qismida yarim oy va yulduz tasvirlangan ... lenta — Oʻzbekiston Respublikasi Davlat bayrogʻining ranglarini aks ettiruvchi uch xil rangda»; lex.uz/docs/-100122 4-modda: «oq rangli yangi oy va uning yonida oʻn ikkita oq rangdagi besh qirrali yulduz»"
+  },
+  {
+   "id": 2407,
+   "action": "rewrite",
+   "reason": "Qabul qilingan sanalar — modda emas (ramz qonunlari sanalari bir nechta savolda takror). 4-moddaning 3-bandi (gerb tasviri doimiy joylashtiriladigan xizmat xonalari) bo‘yicha raqamlangan fikrlarga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Quyidagi mansabdor shaxslardan qaysilarining xizmat xonalariga Davlat gerbi tasvirini doimiy ravishda joylashtirish qonunda nazarda tutilMAGAN?",
+    "payload": {
+     "statements": [
+      "1) Bosh vazir",
+      "2) Davlat oliy ta’lim muassasasi rektori",
+      "3) Konstitutsiyaviy sud raisi",
+      "4) Tuman hokimi",
+      "5) Mahalla fuqarolar yig‘ini raisi"
+     ],
+     "options": [
+      "2, 5",
+      "1, 4",
+      "3, 5",
+      "2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "4-moddaning 3-bandi: gerb tasviri doimiy ravishda Prezident, Qonunchilik palatasi Spikeri, Senat Raisi, «Bosh vazirining», «Konstitutsiyaviy sudi, Oliy sudi raislarining», respublika davlat boshqaruvi organlari rahbarlari, «viloyatlar, tumanlar va shaharlar hokimlarining» va boshqa sanab o‘tilgan shaxslarning xizmat xonalariga joylashtiriladi. Demak, 1-, 3-, 4-shaxslar ro‘yxatda bor. Oliy ta’lim muassasasi rektori va mahalla raisi bu bandda ko‘rsatilmagan; fuqarolar yig‘ini Konstitutsiyaning 127-moddasiga ko‘ra davlat hokimiyati organlari tizimiga kirmaydi.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 4-modda: «3) doimiy ravishda: ... Oʻzbekiston Respublikasi Bosh vazirining; Oʻzbekiston Respublikasi Konstitutsiyaviy sudi, Oʻzbekiston Respublikasi Oliy sudi raislarining; ... viloyatlar, tumanlar va shaharlar hokimlarining; ... xizmat xonalariga joylashtiriladi»"
+  },
+  {
+   "id": 2564,
+   "action": "rewrite",
+   "reason": "Gerb unsurlarining ramziy ma’nosi qonun matnida yo‘q (talqin), manba qavsi yo‘q. Kombinatsiya talqinga asoslangan. 6-modda (qonun ijrosini ta’minlash) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) “Davlat gerbi to‘g‘risida”gi Qonun ijrosini ta’minlash kimning zimmasiga yuklatiladi?",
+    "payload": {
+     "options": [
+      "tegishli davlat organlari va tashkilotlar rahbarlari",
+      "faqat Adliya vazirligi va uning hududiy organlari",
+      "Ichki ishlar vazirligi va uning hududiy organlari",
+      "Prezident Administratsiyasi va mahalliy davlat organlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Ushbu Qonun ijrosini ta’minlash tegishli davlat organlari va boshqa tashkilotlar rahbarlari zimmasiga yuklatiladi». Ichki ishlar organlari 7-moddaga ko‘ra qonun ijrosi ustidan nazoratni amalga oshiradi, ijroni ta’minlash esa ularning zimmasida emas. Adliya vazirligi va Prezident Administratsiyasi bu moddada ko‘rsatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasi Davlat gerbi to‘g‘risida”gi Qonun (616-XII), 6-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-17260 6-modda: «Ushbu Qonun ijrosini taʼminlash tegishli davlat organlari va boshqa tashkilotlar rahbarlari zimmasiga yuklatiladi.»"
+  }
+ ]
+}

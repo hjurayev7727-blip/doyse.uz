@@ -1,0 +1,27 @@
+{
+  "batch": 5,
+  "checked": 110,
+  "items": [
+    {
+      "id": 3352,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Savol matnida qavs ichida to'rtala belgi sanab berilgan — javob (4) savolning o'zidan ko'rinib turibdi, test bilimni tekshirmaydi.",
+      "changes": {
+        "stem": "10-sinf darsligidagi chizmaga ko‘ra suveren davlatning nechta belgisi ko‘rsatilgan?"
+      },
+      "evidence": "Mazmuniy (didaktik) tuzatish; fakt o'zgarmaydi — izohda belgilar ro'yxati saqlanadi (10-sinf «Davlat va huquq asoslari», 27-dars)."
+    },
+    {
+      "id": 3517,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Savol matnida BMTning oltita asosiy organi qavs ichida sanab berilgan — javob (6) savolning o'zidan ko'rinib turibdi.",
+      "changes": {
+        "stem": "10-sinf darsligiga ko‘ra BMTning nechta asosiy organi mavjud?"
+      },
+      "evidence": "BMT Nizomi, 7-modda: oltita asosiy organ (Bosh assambleya, Xavfsizlik kengashi, ECOSOC, Vasiylik kengashi, Xalqaro sud, Kotibiyat). Fakt to'g'ri, faqat savol matni tuzatildi."
+    }
+  ],
+  "polls": []
+}

@@ -1,0 +1,858 @@
+{
+ "items": [
+  {
+   "id": 2299,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda uning asosiy vazifalari sifatida nima belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ma’muriy huquqbuzarlik sodir etgan jismoniy va yuridik shaxslarni javobgarlikka tortish tartibini ta’minlash",
+     "ma’muriy organlar bilan munosabatlarda qonun ustuvorligini, shaxslarning huquqlari va qonuniy manfaatlarini ta’minlash",
+     "ma’muriy organlar faoliyati ustidan prokuror nazoratini va sudlarda nizolarni ko‘rib chiqish tartibini ta’minlash",
+     "davlat fuqarolik xizmatchilarini lavozimga tayinlash, attestatsiyadan o‘tkazish va intizomiy javobgarligini ta’minlash"
+    ]
+   }
+  },
+  {
+   "id": 2340,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Quyidagi sohalarning qaysilarida yuzaga keladigan munosabatlarga ushbu Qonun TATBIQ ETILMAYDI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) soliqlar va boshqa majburiy to‘lovlarni undirish",
+     "2) litsenziya berish tartib-taomillari",
+     "3) banklarni sanatsiya qilish va tugatish",
+     "4) ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritish",
+     "5) ro‘yxatdan o‘tkazish tartib-taomillari"
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2435,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 53-moddasi) Ma’muriy hujjatda albatta ko‘rsatilishi kerak bo‘lgan ma’lumotlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ma’muriy hujjatning nomi va u qabul qilingan sana",
+     "2) arizachining imzosi va ariza berilgan sana",
+     "3) ma’muriy ish yuritish ishtirokchilari to‘g‘risidagi axborot",
+     "4) ma’muriy hujjat ustidan shikoyat qilish muddati va tartibi",
+     "5) majburiy ijro choralarining turi va ularni qo‘llash sanasi"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2478,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 67-moddasi) “Baraka” MChJ tuman hokimining qaroriga norozi bo‘lib, viloyat hokimligiga ma’muriy shikoyat berdi. Shikoyat 2026-yil 1-iyunda ro‘yxatga olindi. Bu soha uchun qonunda boshqa muddat belgilanmagan. O‘ttiz ish kuni o‘tdi, ammo shikoyat bo‘yicha qaror qabul qilinmadi. “Baraka” MChJ qanday huquqqa ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shikoyat qanoatlantirilgan deb hisoblanadi va hokim qarori o‘z kuchini yo‘qotadi",
+     "Hokim qarori ustidan sud tartibida shikoyat qilishga haqli",
+     "Yana o‘ttiz ish kuni kutishi, so‘ngra takroriy shikoyat berishi shart",
+     "Faqat Vazirlar Mahkamasiga takroriy ma’muriy shikoyat berishga haqli"
+    ]
+   }
+  },
+  {
+   "id": 2493,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Ma’muriy organ quyidagi hollarning qaysilarida ma’muriy ish yuritishni to‘xtatib turishga haqli?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sudda ko‘rilayotgan ish yuzasidan hal qiluv qarori qabul qilinguniga qadar ma’muriy ishni ko‘rish mumkin bo‘lmaganda",
+     "2) ishtiroki zarur bo‘lgan manfaatdor shaxslar uzrsiz sabablarga ko‘ra kelmaganda",
+     "3) manfaatdor shaxsning talabiga ko‘ra ma’muriy organ ekspertiza tayinlaganda",
+     "4) ariza uni taqdim etgan shaxs tomonidan chaqirib olinganda",
+     "5) arizachiga xatolarni to‘g‘rilash imkoniyati berilganda"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2502,
+   "type": "matching",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7, 9, 14, 15-moddalari) Ma’muriy tartib-taomillar printsipini uning mazmuni bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "Mutanosiblik",
+     "Tinglanish imkoniyatining mavjudligi",
+     "Ma’muriy ish yuritishning «bir darcha» orqali amalga oshirilishi",
+     "Teng huquqlilik"
+    ],
+    "right": [
+     "manfaatdor shaxsga ma’muriy hujjatni qabul qilish uchun ahamiyatli barcha holatlar yuzasidan fikr bildirish imkoniyatini berish",
+     "bir xildagi haqiqiy holatlarga ega ishlarni hal etishda teng bo‘lmagan yondashuvga yo‘l qo‘ymaslik",
+     "ta’sir choralari qonuniy maqsadga erishish uchun mos va yetarli bo‘lishi, imkon qadar qiyinchilik tug‘dirmasligi",
+     "shaxsga ilgari boshqa harakatlar doirasida bajargan talablarini qayta qo‘ymaslik",
+     "zarur hujjatlarni boshqa organlardan manfaatdor shaxs ishtirokisiz, idoralararo hamkorlik orqali olish"
+    ]
+   }
+  },
+  {
+   "id": 2611,
+   "type": "fill_blank",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Agar ma’muriy ish yuritish muddati dam olish (bayram) kunida tugasa, ___ muddatning tugash kuni hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "shu kundan oldingi ish kuni",
+     "shu kundan keyingi ish kuni",
+     "dam olish kunining o‘zi",
+     "keyingi haftaning dushanbasi"
+    ]
+   }
+  },
+  {
+   "id": 2673,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 43-moddasi) Ma’muriy organga kelib tushgan arizani ro‘yxatdan o‘tkazish haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ariza o‘sha kunning o‘zida ro‘yxatdan o‘tkazilishi lozim",
+     "2) arizani ro‘yxatdan o‘tkazishni rad etishga yo‘l qo‘yilmaydi",
+     "3) elektron ariza ro‘yxatdan o‘tkazilganligi organning rasmiy veb-saytidagi elektron xabar bilan tasdiqlanishi mumkin",
+     "4) ariza kelib tushgan kundan e’tiboran uch ish kuni ichida ro‘yxatdan o‘tkaziladi",
+     "5) ariza davlat boji to‘langanidan keyingina ro‘yxatdan o‘tkaziladi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 3, 4",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2785,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 64-moddasi) Malika 2026-yil 2-fevralda tuman hokimining qarori to‘g‘risida tegishli tarzda xabardor qilindi. U shu qarordan norozi bo‘lib, yuqori turuvchi organga 2026-yil 16-martda ma’muriy shikoyat bilan murojaat qildi va bu davrda kasalxonada davolanganini tasdiqlovchi ma’lumotnomani ilova qildi. Bu soha uchun qonunda boshqa muddat belgilanmagan. Shikoyat masalasi qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muddat o‘tgan, uni faqat sud tiklashi mumkin, shu sababli shikoyat organ tomonidan qaytariladi",
+     "Muddat o‘tmagan, chunki ma’muriy shikoyat berish uchun uch oylik muddat belgilangan",
+     "Muddat o‘tgan, ammo shikoyatni ko‘rib chiquvchi ma’muriy organ uni uzrli sabab bilan tiklashi mumkin",
+     "Muddat o‘tgan va u hech qanday holatda tiklanmaydi, Malika faqat yangi ariza berishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 2796,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Ishonchlilik printsipi haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) manfaatdor shaxs taqdim etgan hujjatlar va ma’lumotlar aksi isbotlanmaguniga qadar ishonchli hisoblanadi",
+     "2) hujjatlarning haqiqiyligiga shubha paydo bo‘lsa, ma’muriy organ ularni mustaqil ravishda va o‘z hisobidan tekshiradi",
+     "3) hujjatlarning haqiqiyligini tekshirish xarajatlari manfaatdor shaxs zimmasiga yuklanadi",
+     "4) qonunda belgilanmagan bo‘lsa, ishonchlilikni tasdiqlovchi qo‘shimcha materiallar talab qilish taqiqlanadi",
+     "5) ma’muriy organ har qanday holatda notarial tasdiqlangan nusxalarni talab qilishga haqli"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2899,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36-moddasi) Aziz 2026-yil 3-avgustda ruxsatnoma olish uchun arizani tuman hokimligiga berdi, ammo bu masala hokimlik vakolatiga kirmaydi. Hokimlik arizani 6-avgustda vakolatli boshqarmaga yubordi va 7-avgustda Azizni bu haqda xabardor qildi. Boshqarmaga ariza 10-avgustda kelib tushdi va shu kuni ro‘yxatga olindi. Ma’muriy ish yuritish muddatining o‘tishi qaysi sanadan boshlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 3-avgustdan",
+     "2026-yil 6-avgustdan",
+     "2026-yil 7-avgustdan",
+     "2026-yil 10-avgustdan"
+    ]
+   }
+  },
+  {
+   "id": 2968,
+   "type": "matching",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 36, 37, 46, 72-moddalari) Harakatni qonunda belgilangan muddat bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ariza bo‘yicha ma’muriy ishni ko‘rib chiqish va ma’muriy hujjatni qabul qilish",
+     "Vakolatsiz organga kelib tushgan arizani vakolatli organga yuborish",
+     "Ma’muriy ish yuritishni to‘xtatib turish haqidagi xabarni manfaatdor shaxslarga yuborish",
+     "Ma’muriy hujjatni ixtiyoriy ijro etish uchun belgilanadigan muddat"
+    ],
+    "right": [
+     "ko‘pi bilan besh kun",
+     "bir ish kuni ichida",
+     "besh kalendar kundan kam emas",
+     "o‘n ish kuni ichida",
+     "o‘ttiz ish kunidan kechiktirmay"
+    ]
+   }
+  },
+  {
+   "id": 2973,
+   "type": "single",
+   "stem": "(“Ma’muriy tartib-taomillar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 45-moddasi) Davron 2026-yil 5-oktabrda ma’muriy organga ariza berdi. Organ arizada to‘g‘rilash mumkin bo‘lgan xato borligini aniqlab, uni bartaraf etish uchun Davronga uch ish kuni muddat belgiladi. Bu masala bo‘yicha qonunchilikda maxsus muddat nazarda tutilmagan. Organning harakatiga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy: xatolarni bartaraf etish muddatini organ o‘z ixtiyoriga ko‘ra cheklovsiz belgilaydi",
+     "Noqonuniy: belgilanadigan muddat besh ish kunidan kam bo‘lmasligi kerak edi",
+     "Noqonuniy: belgilanadigan muddat o‘n ish kunidan kam bo‘lmasligi kerak edi",
+     "Qonuniy: xato aniqlangan arizani organ darhol qaytarishi ham mumkin edi"
+    ]
+   }
+  },
+  {
+   "id": 88,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3, 4, 8, 10, 12-moddalari) Qonun moddasi va uning mazmuni to‘g‘ri ko‘rsatilgan juftliklarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 3-modda — har bir fuqaroning axborot olish huquqi kafolatlanishi",
+     "2) 8-modda — axborot berish va unga haq to‘lash",
+     "3) 4-modda — axborot manbaini oshkor etmaslik",
+     "4) 12-modda — sudga shikoyat qilish huquqi",
+     "5) 10-modda — axborotning to‘g‘riligi uchun javobgarlik"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 100,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) “Yangi kun” gazetasi tuman hokimligi matbuot xizmati taqdim etgan ma’lumotni tekshirmasdan e’lon qildi. Keyinchalik ma’lumot noto‘g‘ri ekani aniqlandi. Qonunga ko‘ra axborotning to‘g‘riligi uchun kim javobgar bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat axborotni taqdim etgan matbuot xizmati",
+     "Gazeta axborot beruvchi bilan birgalikda",
+     "Faqat gazeta, axborot beruvchi javobgar emas",
+     "Gazeta o‘z muassisi bilan birgalikda"
+    ]
+   }
+  },
+  {
+   "id": 158,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Sardor tuman arxiviga yozma so‘rov yubordi. Arxiv so‘ralgan axborotga ega emas, ammo bu axborot viloyat statistika boshqarmasida saqlanishini biladi. Qonunga ko‘ra arxiv qanday yo‘l tutishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "So‘rov olingan sanadan e’tiboran yetti kundan kechiktirmay buni Sardorga ma’lum qilishi va imkoniyatga qarab boshqarma nomini aytishi",
+     "So‘rovni o‘zi boshqarmaga yuborishi va Sardorga faqat boshqarmaning javobini o‘n besh kun ichida yetkazishi",
+     "So‘rov olingan sanadan e’tiboran o‘n besh kun ichida axborot berish rad etilganligi haqida asoslantirilgan xabar yuborishi",
+     "So‘rovni ko‘rib chiqmasdan qaytarishi, chunki so‘rov axborotga ega bo‘lmagan organga yuborilgan"
+    ]
+   }
+  },
+  {
+   "id": 262,
+   "type": "matching",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3, 5, 10, 11-moddalari) Subyektni Qonunda unga berilgan huquq yoki yuklangan majburiyat bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ommaviy axborot vositalari",
+     "Sud",
+     "Davlat",
+     "Har kim"
+    ],
+    "right": [
+     "axborotni izlash, olish, tadqiq etish, uzatish va tarqatish huquqini himoya qiladi",
+     "axborot berganlik uchun davlat boji undiradi",
+     "e’lon qilinayotgan axborotning to‘g‘riligini tekshirib ko‘rishi shart",
+     "bevosita o‘zi yoxud qonuniy vakillari orqali axborot so‘rab murojaat etishi mumkin",
+     "axborot manbai yoki muallifning kimligini oshkor etish haqida qaror qabul qiladi"
+    ]
+   }
+  },
+  {
+   "id": 445,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Yozma so‘rov haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) yozma so‘rovlar ro‘yxatdan o‘tkazilishi shart",
+     "2) elektron hujjat tarzida yuborilgan so‘rov ham ro‘yxatdan o‘tkazilishi shart",
+     "3) yozma so‘rovda murojaat etuvchining elektron manzili ko‘rsatilishi mumkin",
+     "4) yozma so‘rov notarial tasdiqlangan taqdirdagina ro‘yxatdan o‘tkaziladi",
+     "5) elektron so‘rov uning qog‘oz nusxasi kelib tushgandan keyingina ro‘yxatdan o‘tkaziladi"
+    ],
+    "options": [
+     "1, 4, 5",
+     "1, 2, 3",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 474,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Yozma so‘rovda ko‘rsatilishi kerak bo‘lgan ma’lumotlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) murojaat etuvchining ismi, otasining ismi, familiyasi",
+     "2) murojaat etuvchining pasport seriyasi va raqami",
+     "3) murojaat etuvchining manzili",
+     "4) so‘ralayotgan axborotning nomi yoki xususiyati",
+     "5) axborot nima maqsadda so‘ralayotgani va undan foydalanish usuli"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 479,
+   "type": "fill_blank",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) So‘rovga iloji boricha qisqa muddatda, agar qonunchilikda boshqa hol nazarda tutilgan bo‘lmasa, so‘rov olingan sanadan boshlab ___ kechiktirmay javob qaytarilishi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh kundan",
+     "yetti kundan",
+     "o‘n besh kundan",
+     "o‘ttiz kundan"
+    ]
+   }
+  },
+  {
+   "id": 491,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Qonunda sanab o‘tilgan organlar, korxonalar, muassasalar va mansabdor shaxslar qanday axborotni berishlari mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tashkilot rahbari «faqat xizmat uchun» deb belgilagan har qanday axborotni",
+     "Davlat siri yoki qonun bilan qo‘riqlanadigan boshqa sirdan iborat axborotni",
+     "Ommaviy axborot vositalari so‘ragan har qanday axborotni",
+     "Uchinchi shaxslarning ismi tilga olingan har qanday axborotni"
+    ]
+   }
+  },
+  {
+   "id": 515,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Jasur ilmiy maqola yozish uchun tuman kommunal xizmat korxonasidan tuman bo‘yicha suv iste’molining umumiy statistikasini so‘radi. Bu axborot Jasurning shaxsiy huquq va manfaatlariga daxldor emas. Korxona uni tayyorlab berish uchun haq talab qildi. Korxona talabiga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy: bunday axborot uchun tomonlarning kelishuviga muvofiq haq olinishi mumkin",
+     "Noqonuniy: Qonunga ko‘ra har qanday axborot faqat tekinga berilishi shart",
+     "Qonuniy: korxona haq miqdorini o‘zi bir tomonlama belgilashga haqli",
+     "Noqonuniy: axborot faqat davlat boji to‘langandan keyin berilishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 573,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Qonunda axborot olish erkinligining asosiy printsiplari sifatida nimalar ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) axborotning oshkoraligi",
+     "2) axborotni hamma olishi mumkinligi",
+     "3) axborotning haq evaziga berilishi",
+     "4) axborotning ochiqligi va haqqoniyligi",
+     "5) axborotning davlat tomonidan senzura qilinishi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 703,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Dilnoza pensiya tayinlash uchun sobiq ish joyidan o‘zining mehnat stajini tasdiqlovchi ma’lumotnomani so‘rab yozma murojaat qildi. Tashkilot ma’lumotnoma uchun 50 000 so‘m to‘lashni talab qildi. Tashkilot talabiga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy: tashkilot har qanday axborot uchun haq olishga haqli",
+     "Qonuniy, agar haq miqdori tashkilot rahbari buyrug‘ida belgilangan bo‘lsa",
+     "Noqonuniy: Dilnozaning huquq va manfaatlariga daxldor axborot tekinga beriladi",
+     "Noqonuniy: bunday ma’lumotnoma faqat sud qarori bilan beriladi"
+    ]
+   }
+  },
+  {
+   "id": 885,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqaro Komil tuman hokimligi qabulxonasiga kelib, mahallasidagi yo‘l ta’mirlash ishlari jadvali haqida og‘zaki so‘radi. Bu ma’lumot navbatchi xodimning qo‘lida bor edi. Xodim esa «yozma so‘rov qoldiring, o‘n besh kun ichida javob beramiz» dedi. Xodimning harakatiga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "To‘g‘ri: og‘zaki so‘rov faqat yozma shaklga keltirilgandan keyin ko‘rib chiqiladi",
+     "To‘g‘ri: har qanday so‘rovga o‘n besh kun ichida javob berish yetarli",
+     "Noto‘g‘ri: og‘zaki so‘rovga uch kun ichida yozma javob berilishi kerak edi",
+     "Noto‘g‘ri: og‘zaki so‘rovga imkoniyatga qarab darhol javob berilishi shart edi"
+    ]
+   }
+  },
+  {
+   "id": 905,
+   "type": "fill_blank",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Agar so‘rov tushgan organ yoki mansabdor shaxs so‘ralayotgan axborotga ega bo‘lmasa, murojaat etuvchiga bu haqda so‘rov olingan sanadan boshlab ___ kechiktirmay ma’lum qilishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch kundan",
+     "besh kundan",
+     "yetti kundan",
+     "o‘n kundan"
+    ]
+   }
+  },
+  {
+   "id": 989,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Nodiraning yozma so‘rovi 2026-yil 28-mayda imzolangan. So‘rov organga 1-iyunda kelib tushdi va 3-iyunda ro‘yxatga olindi. Rahbar unga 5-iyunda rezolyutsiya qo‘ydi. Qonunchilikda boshqa muddat nazarda tutilmagan. So‘rovga javob qaytarishning o‘n besh kunlik muddati qaysi sanadan boshlab hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 28-maydan",
+     "2026-yil 1-iyundan",
+     "2026-yil 3-iyundan",
+     "2026-yil 5-iyundan"
+    ]
+   }
+  },
+  {
+   "id": 1167,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Axborot olish kafolatlari va erkinligi sohasidagi normativ asos qanday hujjatlardan tarkib topadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ushbu Qonun va Vazirlar Mahkamasining sohaviy qarorlaridan",
+     "Konstitutsiya, ushbu Qonun va boshqa qonunchilik hujjatlaridan",
+     "Faqat ushbu Qonun va O‘zbekiston Respublikasining xalqaro shartnomalaridan",
+     "Ushbu Qonun va axborot sohasidagi idoraviy normativ hujjatlardan"
+    ]
+   }
+  },
+  {
+   "id": 1269,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Ommaviy axborot vositalarining axborot manbai va muallif kimligiga oid majburiyatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ular axborot manbaini uning roziligisiz oshkor etishga haqli emas",
+     "2) ular taxallusini qo‘ygan muallifning kimligini uning roziligisiz oshkor etishga haqli emas",
+     "3) axborot manbai yoki muallifning kimligi faqat sud qarori bilan oshkor etiladi",
+     "4) axborot manbai prokurorning yozma talabi bilan ham oshkor etiladi",
+     "5) muallifning kimligi tahririyat muassisining roziligi bilan oshkor etiladi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1328,
+   "type": "single",
+   "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunda «maxfiy axborot» tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "cheklanmagan doiradagi shaxslar uchun mo‘ljallangan hujjatlashtirilgan axborot",
+     "foydalanilishi qonunchilikka muvofiq cheklab qo‘yiladigan hujjatlashtirilgan axborot",
+     "identifikatsiya qilish rekvizitlari qo‘yilgan holda moddiy jismda qayd etilgan axborot",
+     "o‘z mablag‘iga yoki boshqa qonuniy yo‘l bilan olingan, egalik qilinadigan axborot"
+    ]
+   }
+  },
+  {
+   "id": 1496,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi) Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi o‘z hududida axborot olish tartibiga oid qonun qabul qildi. Fuqaro Ravshan bu sohani faqat respublika qonunlari tartibga soladi, deb hisoblaydi. Qonunga ko‘ra to‘g‘ri yondashuvni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ravshan haq: bu soha faqat “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonun bilan tartibga solinadi",
+     "Ravshan haq emas: bu munosabatlar Qoraqalpog‘iston Respublikasining qonunchiligi bilan ham tartibga solinadi",
+     "Ravshan haq emas: Qoraqalpog‘iston hududida faqat uning o‘z qonunchiligi qo‘llaniladi",
+     "Ravshan haq: Jo‘qorg‘i Kenges bu sohada faqat reglament qabul qilishga haqli"
+    ]
+   }
+  },
+  {
+   "id": 1543,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Axborot olish huquqining buzilishida aybdor bo‘lgan shaxslar qanday javobgarlikka tortiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat intizomiy javobgarlikka, boshqa turdagi javobgarlik istisno etiladi",
+     "Qonunchilikka muvofiq javobgarlikka tortiladilar",
+     "Faqat ma’muriy javobgarlikka, birinchi marta ogohlantirish qo‘llaniladi",
+     "Faqat ommaviy axborot vositalarining xodimlari javobgarlikka tortiladi"
+    ]
+   }
+  },
+  {
+   "id": 1578,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) “Tong” gazetasida «Sabr» taxallusi bilan maqola chop etildi. Bir oydan so‘ng muallif tahririyatga o‘z ismini oshkor etishga yozma rozilik berdi va tahririyat uning ismini e’lon qildi. Sud qarori bo‘lmagan. Tahririyat harakatiga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy: taqiq muallifning roziligisiz oshkor etishga tegishli",
+     "Noqonuniy: muallifning kimligi faqat sud qarori bilan oshkor etiladi",
+     "Noqonuniy: muallif ismini faqat gazeta muassisi oshkor qila oladi",
+     "Qonuniy, agar oshkor etishga prokuror ham rozilik bergan bo‘lsa"
+    ]
+   }
+  },
+  {
+   "id": 1730,
+   "type": "matching",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 5, 11, 13, 14-moddalari) Qoidani u belgilangan modda bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "Har kim axborot so‘rab bevosita o‘zi yoxud qonuniy vakillari orqali murojaat etish huquqiga ega",
+     "OAV axborotning to‘g‘riligini tekshirishi shart va axborot beruvchi bilan birgalikda javobgar bo‘ladi",
+     "Axborot olish huquqining buzilishida aybdor shaxslar qonunchilikka muvofiq javobgarlikka tortiladi",
+     "Xalqaro shartnomada boshqacha qoida belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi"
+    ],
+    "right": [
+     "11-modda",
+     "2-modda",
+     "14-modda",
+     "5-modda",
+     "13-modda"
+    ]
+   }
+  },
+  {
+   "id": 1750,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi va “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Ikki qonundagi printsiplar haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 400-I sonli Qonunning 4-moddasi oshkoralik, hamma olishi mumkinligi, ochiqlik va haqqoniylikni sanaydi",
+     "2) 439-II sonli Qonunning 5-moddasi ochiqlik va oshkoralik, hamma erkin foydalanishi mumkinligi va haqqoniylikni sanaydi",
+     "3) printsiplar ro‘yxati faqat 439-II sonli Qonunda bor, 400-I sonli Qonunda yo‘q",
+     "4) har ikkala Qonun printsiplar ro‘yxatini alohida moddada beradi",
+     "5) 400-I sonli Qonunning 4-moddasida axborotning tekin berilishi printsip sifatida sanalgan"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1860,
+   "type": "matching",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8, 9, 13-moddalari va “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8, 13-moddalari) Qoidani u belgilangan qonun moddasi bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+   "context": null,
+   "payload": {
+    "left": [
+     "Senzuraga va axborotni monopollashtirishga yo‘l qo‘yilmasligi",
+     "Jismoniy shaxslarga taalluqli shaxsiy ma’lumotlarning maxfiy axborot toifasiga kirishi",
+     "Murojaat etuvchining huquqlariga daxldor axborotning tekinga berilishi",
+     "Axborot olish huquqining buzilishida aybdor shaxslarning javobgarligi"
+    ],
+    "right": [
+     "439-II sonli Qonun, 13-modda",
+     "400-I sonli Qonun, 13-modda",
+     "400-I sonli Qonun, 9-modda",
+     "439-II sonli Qonun, 8-modda",
+     "400-I sonli Qonun, 8-modda"
+    ]
+   }
+  },
+  {
+   "id": 2072,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Fuqarolarning axborot olishga doir huquqlarini kamsituvchi xatti-harakatlari yoki harakatsizligi ustidan qaysi subyektlar ustidan sudga shikoyat qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat organlari",
+     "2) fuqarolar o‘zini o‘zi boshqarish organlari va jamoat birlashmalari",
+     "3) korxonalar, muassasalar, tashkilotlar va mansabdor shaxslar",
+     "4) faqat O‘zbekiston Respublikasi Vazirlar Mahkamasi",
+     "5) faqat davlat ulushi bo‘lgan korxonalar"
+    ],
+    "options": [
+     "1, 4, 5",
+     "2, 3, 4",
+     "1, 2, 3",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2093,
+   "type": "single",
+   "stem": "(“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) So‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar murojaat etgan shaxsga so‘rov olingan sanadan e’tiboran qancha muddat ichida yuboriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch kunlik muddat ichida",
+     "besh kunlik muddat ichida",
+     "yetti kunlik muddat ichida",
+     "o‘n besh kunlik muddat ichida"
+    ]
+   }
+  },
+  {
+   "id": 2169,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunning birinchi qismiga ko‘ra kimning axborot olish huquqi kafolatlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jurnalistlar va ommaviy axborot vositalarining",
+     "Har bir fuqaroning",
+     "Faqat davlat xizmatchilarining",
+     "Faqat ro‘yxatdan o‘tgan yuridik shaxslarning"
+    ]
+   }
+  },
+  {
+   "id": 2211,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Har kimga uning huquqlari va qonuniy manfaatlariga daxldor hujjatlar, qarorlar va materiallar bilan tanishib chiqish imkoniyatini yaratib berish majburiyati kimlarga yuklangan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) davlat organlari va fuqarolarning o‘zini o‘zi boshqarish organlariga",
+     "2) jamoat birlashmalari, korxonalar, muassasalar va tashkilotlarga",
+     "3) O‘zbekiston Respublikasi hududidagi chet el fuqarolariga",
+     "4) mansabdor shaxslarga",
+     "5) faqat Adliya vazirligi organlariga"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2338,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi va “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Muddatlar haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 400-I sonli Qonunga ko‘ra so‘rovga so‘rov olingan sanadan boshlab o‘n besh kundan kechiktirmay javob qaytariladi",
+     "2) 439-II sonli Qonunga ko‘ra axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan e’tiboran ikki oydan ortib ketmasligi lozim",
+     "3) 439-II sonli Qonunga ko‘ra kechiktirilganlik haqidagi xabar so‘rov olingan sanadan e’tiboran bir hafta ichida yuboriladi",
+     "4) 400-I sonli Qonunga ko‘ra axborotni taqdim etishni uch oygacha kechiktirish mumkin",
+     "5) 439-II sonli Qonunga ko‘ra organ axborotga ega bo‘lmasa, bu haqda yetti kun ichida ma’lum qiladi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2373,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Qonunga ko‘ra axborot olishni so‘rab murojaat etish huquqi qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat advokat yoki notarial ishonchnoma asosidagi vakil orqali",
+     "Faqat shaxsan, vakil orqali murojaat etishga yo‘l qo‘yilmaydi",
+     "Har kim bevosita o‘zi yoxud qonuniy vakillari orqali",
+     "Faqat yashash joyidagi mahalla fuqarolar yig‘ini orqali"
+    ]
+   }
+  },
+  {
+   "id": 2375,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6, 10-moddalari va “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3, 9, 12, 13-moddalari) Quyidagilarning qaysilari “Axborot olish kafolatlari va erkinligi to‘g‘risida”gi Qonunda yo‘q, faqat “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonunda belgilangan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) maxfiy axborot va hujjatlashtirilgan axborot tushunchalarining ta’riflari",
+     "2) axborotni taqdim etishni kechiktirish muddati va tartibi",
+     "3) shaxs, jamiyat va davlatning axborot borasidagi xavfsizligi masalalari",
+     "4) axborot manbaini roziligisiz oshkor etmaslik qoidasi",
+     "5) yozma so‘rovda elektron manzil ko‘rsatilishi elektron javob olishga rozilik ekanligi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2379,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunga ko‘ra har kimning axborot bilan bog‘liq qaysi huquqlari davlat tomonidan himoya qilinadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) axborotni izlash va olish",
+     "2) axborotni tadqiq etish",
+     "3) axborotni majburiy tarzda sotib olish",
+     "4) axborotni uzatish va tarqatish",
+     "5) boshqa shaxslarning shaxsiy hayotiga oid axborotni roziligisiz tarqatish"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2395,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Fuqaro Bekzod tuman hokimligiga yozma so‘rov yubordi va unda o‘zining elektron manzilini ko‘rsatdi. Hokimlik javobni axborot tizimi orqali elektron shaklda yubordi. Bekzod esa javob pochta orqali qog‘ozda yuborilishi kerak edi, deb shikoyat qildi. Shikoyatga qanday baho beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Asosli: yozma so‘rovga javob faqat qog‘oz shaklda beriladi",
+     "Asossiz: elektron manzil ko‘rsatilishi elektron shaklda javob olishga rozilikdir",
+     "Asosli: elektron javob uchun alohida notarial rozilik talab etiladi",
+     "Asossiz: hokimlik javob shaklini Bekzodning roziligidan qat’i nazar tanlaydi"
+    ]
+   }
+  },
+  {
+   "id": 2651,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi va “Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) So‘rov tushgan organ so‘ralayotgan axborotga ega bo‘lmasa, murojaat etuvchini xabardor qilish muddati ikki qonunda qanday belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "400-I da besh kun, 439-II da yetti kun",
+     "Ikkala Qonunda ham besh kun",
+     "400-I da yetti kun, 439-II da besh kun",
+     "Ikkala Qonunda ham yetti kun"
+    ]
+   }
+  },
+  {
+   "id": 2705,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonun qanday munosabatlarni tartibga soladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ommaviy axborot vositalarini ta’sis etish, ro‘yxatdan o‘tkazish va ularning faoliyatini to‘xtatish bilan bog‘liq munosabatlarni",
+     "Axborotni erkin va moneliksiz izlash, olish, tadqiq etish, uzatish hamda tarqatishga doir konstitutsiyaviy huquqni amalga oshirishdagi munosabatlarni",
+     "Axborot tizimlarini loyihalash, yaratish va ularga texnik xizmat ko‘rsatish hamda raqamli texnologiyalarni joriy etishdagi munosabatlarni",
+     "Davlat sirlarini muhofaza qilish, maxfiylik rejimini ta’minlash va maxfiy ma’lumotlarga ruxsat berish bilan bog‘liq munosabatlarni"
+    ]
+   }
+  },
+  {
+   "id": 2782,
+   "type": "fill_blank",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Axborot olish imkoniyati qonunchilik hujjatlarini va tegishli materiallarni ___ yo‘li bilan ta’minlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "e’lon qilish va tarqatish",
+     "notarial tasdiqlash va ro‘yxatga olish",
+     "arxivga topshirish va saqlash",
+     "tasniflash va muhrlash"
+    ]
+   }
+  },
+  {
+   "id": 2792,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Agar O‘zbekiston Respublikasining xalqaro shartnomasida ushbu Qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qanday yo‘l tutiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ushbu Qonun normalari qo‘llaniladi",
+     "Masala Konstitutsiyaviy sudga yuboriladi",
+     "Shartnomaning normalari qo‘llaniladi",
+     "Oliy Majlis qaror qabul qilguncha hech biri qo‘llanilmaydi"
+    ]
+   }
+  },
+  {
+   "id": 2813,
+   "type": "single",
+   "stem": "(“Axborot olish kafolatlari va erkinligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Axborot olishga doir so‘rov qanday shakllarda ifodalanishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) og‘zaki shaklda",
+     "2) faqat notarial tasdiqlangan shaklda",
+     "3) yozma shaklda",
+     "4) axborot tizimi orqali elektron shaklda",
+     "5) faqat tashkilotning rasmiy blankasida"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  }
+ ]
+}

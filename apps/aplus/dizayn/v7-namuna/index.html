@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A+ v7 namuna</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800;900&family=Unbounded:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#002C86;--deep:#001633;--deep-2:#00102a;--cyan:#00EAFC;--gold:#F6C163;--gold-ink:#3a2700;
+  --glass:rgba(255,255,255,.07);--glass-2:rgba(255,255,255,.12);--line:rgba(255,255,255,.14);
+  --ink:#fff;--mute:rgba(255,255,255,.66);--hint:rgba(255,255,255,.42);
+  --ok:#34E3A0;--no:#FF6B7A;--warn:#FFB547;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Onest,system-ui,sans-serif;background:#0b1020;color:#e9eefb;min-height:100vh;padding:28px 16px 60px}
+.num,h1,.u{font-family:Unbounded,sans-serif;font-variant-numeric:tabular-nums}
+header.top{max-width:1220px;margin:0 auto 22px}
+header.top h1{font-size:22px;color:#fff}
+header.top p{color:#9aa6c7;margin-top:6px;font-size:14px;max-width:760px;line-height:1.5}
+.row{display:flex;gap:28px;justify-content:center;flex-wrap:wrap;max-width:1220px;margin:0 auto}
+.col{display:flex;flex-direction:column;align-items:center;gap:12px}
+.cap{font:700 13px Onest;color:#9aa6c7;text-transform:uppercase;letter-spacing:.08em}
+.note{max-width:360px;font-size:13px;color:#9aa6c7;line-height:1.5}
+.note b{color:#e9eefb}
+
+/* telefon */
+.ph{width:360px;height:760px;border-radius:44px;background:var(--deep);position:relative;overflow:hidden;
+  box-shadow:0 0 0 10px #1b2236,0 30px 80px rgba(0,0,0,.55);color:var(--ink)}
+.ph::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(120% 60% at 85% -10%,rgba(0,234,252,.28),transparent 60%),
+             radial-gradient(90% 50% at -10% 30%,rgba(0,44,134,.9),transparent 70%),
+             linear-gradient(180deg,#00205f 0%,var(--deep) 45%,var(--deep-2) 100%)}
+.sc{position:absolute;inset:0;overflow-y:auto;padding:14px 16px 96px;scrollbar-width:none}
+.sc::-webkit-scrollbar{display:none}
+.tgbar{display:flex;align-items:center;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:14px}
+.tgbar b{color:#fff;font-weight:700}
+.x{width:28px;height:28px;border-radius:50%;background:var(--glass-2);display:grid;place-items:center;font-size:14px}
+
+/* bosh */
+.hello{display:flex;align-items:center;gap:12px;margin-bottom:16px}
+.av{width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--cyan),#0a7cff);display:grid;place-items:center;font:800 16px Unbounded;color:var(--deep)}
+.hello h2{font-size:19px;font-weight:800;line-height:1.2}
+.hello p{font-size:13px;color:var(--mute)}
+.streak{margin-left:auto;display:flex;align-items:center;gap:4px;padding:6px 10px;border-radius:12px;background:rgba(255,181,71,.14);color:var(--warn);font:800 14px Unbounded}
+
+.count{position:relative;border-radius:28px;padding:20px 18px 18px;overflow:hidden;
+  background:linear-gradient(145deg,rgba(0,234,252,.18),rgba(0,44,134,.55) 55%,rgba(246,193,99,.16));
+  border:1px solid rgba(0,234,252,.35);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 18px 40px rgba(0,0,0,.35);margin-bottom:14px}
+.count .lbl{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cyan)}
+.count .big{display:flex;align-items:baseline;gap:8px;margin:6px 0 2px}
+.count .big b{font:900 64px/1 Unbounded;letter-spacing:-.04em;background:linear-gradient(180deg,#fff,#bff9ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.count .big span{font:800 18px Unbounded;color:#fff}
+.count .sub{font-size:14px;color:var(--mute)}
+.count .sub b{color:var(--gold)}
+.days{display:flex;gap:4px;margin-top:14px}
+.days i{flex:1;height:6px;border-radius:4px;background:rgba(255,255,255,.14)}
+.days i.on{background:var(--cyan);box-shadow:0 0 10px rgba(0,234,252,.6)}
+.days i.td{background:var(--gold)}
+.star{position:absolute;right:-24px;top:-24px;width:130px;height:130px;opacity:.22}
+
+.today{border-radius:24px;background:var(--glass);border:1px solid var(--line);padding:16px;margin-bottom:14px;backdrop-filter:blur(12px)}
+.today .t{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.ai{display:inline-flex;align-items:center;gap:4px;padding:3px 7px;border-radius:8px;background:rgba(0,234,252,.14);color:var(--cyan);font:800 10px Unbounded;letter-spacing:.04em}
+.today h3{font-size:20px;font-weight:800;margin:8px 0 4px;line-height:1.2}
+.today p{font-size:13px;color:var(--mute);line-height:1.45}
+.today .why{margin-top:10px;padding:10px 12px;border-radius:14px;background:rgba(255,107,122,.1);border:1px solid rgba(255,107,122,.25);font-size:13px;color:#ffd4d9;line-height:1.4}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;height:58px;border:0;border-radius:18px;margin-top:14px;
+  font:900 16px Onest;letter-spacing:.03em;text-transform:uppercase;cursor:pointer;transition:transform .1s}
+.btn:active{transform:scale(.98)}
+.btn.gold{background:linear-gradient(180deg,#FFD88A,var(--gold));color:var(--gold-ink);box-shadow:0 10px 26px rgba(246,193,99,.35),inset 0 -3px 0 rgba(0,0,0,.12)}
+.btn.ghost{background:transparent;color:var(--mute);height:44px;font-size:13px;text-transform:none;letter-spacing:0;font-weight:700;margin-top:6px}
+.btn small{font:700 12px Onest;text-transform:none;letter-spacing:0;opacity:.75}
+
+.mini{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:14px}
+.mini div{border-radius:18px;background:var(--glass);border:1px solid var(--line);padding:10px}
+.mini b{display:block;font:800 18px Unbounded}
+.mini span{font-size:11px;color:var(--mute);font-weight:600}
+.live{display:flex;align-items:center;gap:10px;border-radius:18px;padding:12px 14px;background:var(--glass);border:1px solid var(--line);font-size:13px;color:var(--mute)}
+.live b{color:#fff}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(52,227,160,.2);animation:p 1.6s infinite}
+@keyframes p{50%{opacity:.4}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+
+.tab{position:absolute;left:0;right:0;bottom:0;height:82px;padding:10px 10px 22px;display:flex;justify-content:space-around;
+  background:rgba(0,16,42,.82);backdrop-filter:blur(18px);border-top:1px solid var(--line)}
+.tab a{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;font-weight:700;color:var(--hint);text-decoration:none}
+.tab a.on{color:var(--cyan)}
+.tab a.ap{color:var(--gold)}
+.tab svg{width:24px;height:24px}
+
+/* paywall */
+.pw-head{text-align:center;margin:6px 0 16px}
+.pw-head .lim{display:inline-block;padding:6px 12px;border-radius:999px;background:rgba(255,181,71,.14);color:var(--warn);font-size:12px;font-weight:800;margin-bottom:12px}
+.pw-head h2{font-size:23px;font-weight:900;line-height:1.15}
+.pw-head h2 em{font-style:normal;color:var(--cyan)}
+.prog{border-radius:24px;background:var(--glass);border:1px solid var(--line);padding:16px;margin-bottom:12px}
+.prog .r{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:8px}
+.prog .r b{color:#fff;font:800 14px Unbounded}
+.track{position:relative;height:14px;border-radius:8px;background:rgba(255,255,255,.1)}
+.track .a{position:absolute;left:0;top:0;bottom:0;width:64%;border-radius:8px;background:linear-gradient(90deg,#0a7cff,var(--cyan))}
+.track .g{position:absolute;left:64%;top:0;bottom:0;width:18%;border-radius:0 8px 8px 0;background:repeating-linear-gradient(45deg,rgba(246,193,99,.55) 0 6px,rgba(246,193,99,.25) 6px 12px)}
+.track .m{position:absolute;left:82%;top:-6px;bottom:-6px;width:2px;background:var(--gold)}
+.prog .k{display:flex;justify-content:space-between;font-size:11px;color:var(--hint);margin-top:8px}
+.aimsg{border-radius:20px;padding:14px;background:linear-gradient(135deg,rgba(0,234,252,.12),rgba(0,44,134,.4));border:1px solid rgba(0,234,252,.3);margin-bottom:12px}
+.aimsg .w{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:12px;font-weight:700;color:var(--cyan)}
+.aimsg .w i{width:26px;height:26px;border-radius:9px;background:var(--cyan);display:grid;place-items:center;color:var(--deep);font:900 11px Unbounded;font-style:normal}
+.aimsg p{font-size:14px;line-height:1.5;color:#eaf6ff}
+.aimsg p b{color:var(--gold)}
+.feat{list-style:none;margin-bottom:12px}
+.feat li{display:flex;gap:10px;align-items:flex-start;padding:9px 2px;font-size:14px;line-height:1.35;border-bottom:1px solid rgba(255,255,255,.06)}
+.feat li::before{content:"✓";flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:rgba(52,227,160,.15);color:var(--ok);font-weight:900;font-size:13px}
+.price{display:flex;align-items:center;justify-content:space-between;border-radius:20px;padding:14px 16px;border:2px solid var(--gold);background:rgba(246,193,99,.08)}
+.price .l b{display:block;font:900 22px Unbounded;color:#fff}
+.price .l span{font-size:12px;color:var(--mute)}
+.price .l s{color:var(--hint);font-size:13px;margin-right:6px}
+.price .tm{text-align:right;font-size:12px;color:var(--warn);font-weight:800}
+.price .tm b{display:block;font:800 16px Unbounded}
+.safe{display:flex;align-items:center;justify-content:center;gap:6px;font-size:12px;color:var(--hint);margin-top:10px}
+
+/* haftalik */
+.wk-h{margin:4px 0 14px}
+.wk-h .d{font-size:12px;color:var(--cyan);font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.wk-h h2{font-size:22px;font-weight:900;margin-top:4px;line-height:1.15}
+.pred{display:flex;align-items:center;gap:16px;border-radius:24px;padding:16px;background:var(--glass);border:1px solid var(--line);margin-bottom:12px}
+.ring{width:96px;height:96px;flex:none;position:relative}
+.ring svg{transform:rotate(-90deg)}
+.ring b{position:absolute;inset:0;display:grid;place-items:center;font:900 26px Unbounded}
+.ring b small{display:block;font:700 10px Onest;color:var(--mute);margin-top:-30px}
+.pred h4{font-size:15px;font-weight:800;line-height:1.3}
+.pred p{font-size:13px;color:var(--mute);margin-top:4px;line-height:1.4}
+.pred p b{color:var(--gold)}
+.sec{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:16px 2px 8px}
+.topic{border-radius:18px;padding:12px 14px;margin-bottom:8px;background:var(--glass);border:1px solid var(--line)}
+.topic .h{display:flex;justify-content:space-between;align-items:center;font-size:14px;font-weight:800}
+.topic .h span{font:800 13px Unbounded}
+.topic.weak .h span{color:var(--no)}
+.topic.strong .h span{color:var(--ok)}
+.topic p{font-size:12.5px;color:var(--mute);margin-top:5px;line-height:1.45}
+.locked{position:relative}
+.locked .blur{filter:blur(6px);opacity:.55;pointer-events:none;user-select:none}
+.unlock{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 24px}
+.unlock b{font-size:15px}
+.unlock span{font-size:12px;color:var(--mute)}
+.unlock .btn{height:46px;font-size:13px;margin-top:4px;width:auto;padding:0 22px}
+.plan{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+.plan div{border-radius:12px;background:var(--glass);border:1px solid var(--line);padding:8px 2px;text-align:center;font-size:10px;color:var(--mute)}
+.plan div b{display:block;font:800 11px Unbounded;color:#fff;margin-bottom:4px}
+.free-tag{display:inline-block;margin-left:6px;padding:2px 6px;border-radius:6px;background:rgba(52,227,160,.15);color:var(--ok);font:800 10px Onest;letter-spacing:.04em;vertical-align:middle}
+
+@media (max-width:400px){.ph{width:100%;max-width:360px}}
+
+/* ===== YORUG' REJIM (odatiy; Telegram tungi mavzuda — qorong'i) ===== */
+.mode{display:flex;gap:8px;margin-top:14px}
+.mode button{padding:8px 14px;border-radius:12px;border:1px solid #2a3350;background:#141b30;color:#9aa6c7;font:700 13px Onest;cursor:pointer}
+.mode button.on{background:#F6C163;color:#3a2700;border-color:#F6C163}
+body.light .ph{--ink:#0d1b3d;--mute:#5a6785;--hint:#8a94ad;--glass:#fff;--glass-2:#eef1f7;--line:#e3e7f0;
+  --cyan:#0090b8;--ok:#0f9d6b;--no:#d6455a;--warn:#b86e00;background:#F7F5F0;color:var(--ink)}
+body.light .ph::before{background:radial-gradient(90% 40% at 90% -5%,rgba(0,234,252,.10),transparent 60%),#F7F5F0}
+body.light .tgbar b,body.light .hello h2,body.light .prog .r b,body.light .price .l b,body.light .plan div b,body.light .live b{color:var(--ink)}
+body.light .today,body.light .mini div,body.light .live,body.light .prog,body.light .topic,body.light .pred,body.light .plan div{box-shadow:0 1px 2px rgba(13,27,61,.05),0 4px 14px rgba(13,27,61,.05)}
+body.light .count{background:linear-gradient(145deg,#002C86,#001f5e);border:0;box-shadow:0 14px 30px rgba(0,44,134,.25);--mute:rgba(255,255,255,.72)}
+body.light .count .lbl{color:#00EAFC}
+body.light .count .big span{color:#fff}
+body.light .count .sub b{color:#F6C163}
+body.light .today .t,body.light .count .sub b{color:#a87200}
+body.light .count .sub b{color:#F6C163}
+body.light .today .why{background:#fff1f2;border-color:#ffd0d6;color:#8a2433}
+body.light .ai{background:#e3f8fc;color:#00708f}
+body.light .streak{background:#fff4e0}
+body.light .pw-head .lim{background:#fff4e0}
+body.light .track{background:#e9edf5}
+body.light .aimsg{background:#eef6ff;border-color:#cfe3fb}
+body.light .aimsg p{color:var(--ink)}
+body.light .aimsg p b{color:#a87200}
+body.light .aimsg .w i{background:#002C86;color:#fff}
+body.light .pred p b{color:#a87200}
+body.light .feat li{border-color:#ebeef4}
+body.light .feat li::before{background:#e3f6ee}
+body.light .price{background:#fffaf0}
+body.light .free-tag{background:#e3f6ee}
+body.light .ring circle:first-child{stroke:#e9edf5}
+body.light .tab{background:rgba(255,255,255,.92);border-color:#e3e7f0}
+body.light .tab a.on{color:#002C86}
+body.light .tab a.ap{color:#a87200}
+body.light .unlock b{color:var(--ink)}
+body.light .count .big b{background:linear-gradient(180deg,#fff,#bff9ff);-webkit-background-clip:text;background-clip:text}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>A+ v7 — namuna: Bosh · Paywall · Haftalik AI tahlil</h1>
+  <p>44-poll qarorlari asosida (docs/QARORLAR-SOTUV-AI-v7.md). Ranglar v5 brend: #002C86 · #00EAFC · #F6C163 · #001633. Raqamlar namunaviy — prodda bazadan va AI'dan keladi. Tasdiqlasangiz, shu uch ekranni kodga o'tkazaman.</p>
+  <div class="mode"><button class="on" data-m="light">☀️ Yorug' (odatiy)</button><button data-m="dark">🌙 Tungi</button></div>
+  <script>
+    document.body.classList.add('light');
+    document.querySelectorAll('.mode button').forEach(b=>b.onclick=()=>{
+      document.body.classList.toggle('light',b.dataset.m==='light');
+      document.querySelectorAll('.mode button').forEach(x=>x.classList.toggle('on',x===b));
+    });
+  </script>
+</header>
+
+<div class="row">
+
+<!-- 1. BOSH -->
+<div class="col">
+  <div class="cap">1 · Bosh sahifa</div>
+  <div class="ph"><div class="sc">
+    <div class="tgbar"><span class="x">✕</span><b>A+ Huquq</b><span class="x">⋯</span></div>
+
+    <div class="hello">
+      <div class="av">SJ</div>
+      <div><h2>Xayrli kech, Sulton!</h2><p>Bugun 20 daqiqa yetadi</p></div>
+      <div class="streak">🔥 6</div>
+    </div>
+
+    <div class="count">
+      <svg class="star" viewBox="0 0 100 100"><path fill="#00EAFC" d="M50 0l12 38 38 12-38 12-12 38-12-38L0 50l38-12z"/></svg>
+      <div class="lbl">Milliy sertifikat imtihonigacha</div>
+      <div class="big"><b>47</b><span>kun</span></div>
+      <div class="sub">22-noyabr · har kuni bitta qadam — <b>maqsad: B</b></div>
+      <div class="days"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="td"></i></div>
+    </div>
+
+    <div class="today">
+      <div class="t">Bugungi mashq <span class="ai">AI TANLADI</span></div>
+      <h3>Jinoyat huquqi: qasd va ehtiyotsizlik</h3>
+      <p>18 savol · ~15 daqiqa · eng zaif mavzuingizdan</p>
+      <div class="why">So'nggi 3 testda shu mavzuda 9 tadan 6 tasi xato — asosan JK 21 va 22-moddalar chalkashgan.</div>
+      <button class="btn gold">Boshlash ▶</button>
+      <button class="btn ghost">Boshqa mavzu tanlash</button>
+    </div>
+
+    <div class="mini">
+      <div><b class="num">64%</b><span>tayyorlik</span></div>
+      <div><b class="num">312</b><span>savol / hafta</span></div>
+      <div><b class="num">#41</b><span>reyting</span></div>
+    </div>
+
+    <div class="live"><span class="dot"></span><span><b>37 kishi</b> hozir mashq qilmoqda · bugun top-1: <b>Madina R.</b></span></div>
+  </div>
+  <nav class="tab">
+    <a class="on" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l9-7 9 7v9a1 1 0 01-1 1h-5v-6h-6v6H4a1 1 0 01-1-1z"/></svg>Bosh</a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v14H4zM8 9h8M8 13h5"/></svg>Dars</a>
+    <a class="ap" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></svg>A+</a>
+    <a href="#"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg>Profil</a>
+  </nav>
+  </div>
+  <p class="note"><b>Nima o'zgardi:</b> tanlovlar ro'yxati o'rniga bitta katta qadam. AI zaif mavzuni o'zi tanlaydi va <b>nima uchun</b>ligini aytadi. Imtihon sanasi admin sozlamasidan.</p>
+</div>
+
+<!-- 2. PAYWALL -->
+<div class="col">
+  <div class="cap">2 · Limitga yetganda</div>
+  <div class="ph"><div class="sc">
+    <div class="tgbar"><span class="x">✕</span><b>A+ Premium</b><span class="x">⋯</span></div>
+
+    <div class="pw-head">
+      <div class="lim">Bugungi 30 bepul savol tugadi</div>
+      <h2>Siz 6 kunda <em>64%</em> ga chiqdingiz.<br>B darajasigacha <em>18%</em> qoldi.</h2>
+    </div>
+
+    <div class="prog">
+      <div class="r"><span>Hozirgi tayyorlik</span><b>64%</b></div>
+      <div class="track"><div class="a"></div><div class="g"></div><div class="m"></div></div>
+      <div class="k"><span>0</span><span>B daraja · 82%</span><span>100</span></div>
+    </div>
+
+    <div class="aimsg">
+      <div class="w"><i>A+</i> Ustozingizdan</div>
+      <p>Sulton, sur'atingiz yaxshi — lekin kuniga 30 savol bilan Jinoyat huquqini 22-noyabrgacha yopib ulgurmaysiz. Premium talabalar o'rtacha <b>19 kunda</b> B darajasiga chiqqan. Bugundan boshlasangiz, imtihonga <b>28 kun zaxira</b> qoladi.</p>
+    </div>
+
+    <ul class="feat">
+      <li>Cheksiz mashq va barcha 10 variant</li>
+      <li>Haftalik AI tahlil: barcha zaif mavzular + kunma-kun reja</li>
+      <li>Har xato javobga manbali AI izoh</li>
+      <li>Bashorat ball va maqsadgacha masofa</li>
+    </ul>
+
+    <div class="price">
+      <div class="l"><span><s>129 000</s>bugun −20%</span><b class="num">103 200 so'm</b><span>oyiga · kuniga ~3 400 so'm</span></div>
+      <div class="tm">Taklif tugaydi<b class="num">23:41:08</b></div>
+    </div>
+    <button class="btn gold">Payme orqali ochish</button>
+    <div class="safe">🛡 7 kun ichida natija bo'lmasa — pul qaytariladi</div>
+    <button class="btn ghost">Ertaga bepul davom etaman</button>
+  </div></div>
+  <p class="note"><b>Nima o'zgardi:</b> umumiy reklama o'rniga talabaning <b>o'z raqamlari</b>. «19 kunda» — faqat haqiqiy Premium foydalanuvchilar o'rtachasidan; ma'lumot kam bo'lsa bu jumla chiqmaydi. AI matni ustoz ohangida.</p>
+</div>
+
+<!-- 3. HAFTALIK -->
+<div class="col">
+  <div class="cap">3 · Haftalik AI tahlil (bepul ko'rinish)</div>
+  <div class="ph"><div class="sc">
+    <div class="tgbar"><span class="x">✕</span><b>Haftalik tahlil</b><span class="x">⋯</span></div>
+
+    <div class="wk-h">
+      <div class="d">6–12 oktabr · yakshanba 20:00</div>
+      <h2>Hafta yaxshi o'tdi — lekin bitta mavzu sizni ushlab turibdi</h2>
+    </div>
+
+    <div class="pred">
+      <div class="ring">
+        <svg width="96" height="96" viewBox="0 0 96 96"><circle cx="48" cy="48" r="40" stroke="rgba(255,255,255,.12)" stroke-width="10" fill="none"/><circle cx="48" cy="48" r="40" stroke="url(#gr)" stroke-width="10" fill="none" stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="90"/><defs><linearGradient id="gr"><stop offset="0" stop-color="#0a7cff"/><stop offset="1" stop-color="#00EAFC"/></linearGradient></defs></svg>
+        <b class="num">62</b>
+      </div>
+      <div>
+        <h4>Bashorat ball: 62 (C+)</h4>
+        <p>B darajasigacha <b>6 ball</b> qoldi. O'tgan haftaga nisbatan +5.</p>
+      </div>
+    </div>
+
+    <div class="sec">Zaif mavzular</div>
+    <div class="topic weak">
+      <div class="h">1. Qasd va ehtiyotsizlik <span class="free-tag">BEPUL</span><span>33%</span></div>
+      <p>Xato turi: modda chalkashligi. JK 21-modda (qasd) va 22-modda (ehtiyotsizlik) belgilarini aralashtiryapsiz — «oqibatni oldindan ko'rgan, lekin oldini olishga yengiltaklik bilan umid qilgan» holat ehtiyotsizlikdir.</p>
+    </div>
+
+    <div class="locked">
+      <div class="blur">
+        <div class="topic weak"><div class="h">2. Jazo tayinlash <span>41%</span></div><p>Yengillashtiruvchi holatlar ro'yxati va muddat hisobi bo'yicha xatolar ko'p.</p></div>
+        <div class="topic weak"><div class="h">3. Fuqarolik da'vo muddati <span>47%</span></div><p>Umumiy va maxsus muddatlar chalkashgan.</p></div>
+        <div class="sec">Kuchli mavzular</div>
+        <div class="topic strong"><div class="h">Konstitutsiyaviy huquq <span>88%</span></div><p>Barqaror.</p></div>
+        <div class="sec">Keyingi hafta rejasi</div>
+        <div class="plan"><div><b>Du</b>Qasd</div><div><b>Se</b>Jazo</div><div><b>Ch</b>Muddat</div><div><b>Pa</b>Takror</div><div><b>Ju</b>Test</div><div><b>Sh</b>Variant</div><div><b>Ya</b>Tahlil</div></div>
+      </div>
+      <div class="unlock">
+        <b>Yana 2 zaif mavzu, kuchli tomonlar va 7 kunlik reja</b>
+        <span>Premium bilan to'liq tahlil har yakshanba</span>
+        <button class="btn gold">Premium bilan ochish</button>
+      </div>
+    </div>
+  </div></div>
+  <p class="note"><b>Nima o'zgardi:</b> botga yakshanba 20:00 da qisqa xulosa keladi, tugma shu ekranni ochadi. Bepulda <b>1-zaif mavzu to'liq</b>, qolgani xira. Model — Sonnet 5.5.</p>
+</div>
+
+</div>
+</body>
+</html>

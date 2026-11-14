@@ -1,0 +1,1389 @@
+{
+ "batch": 53,
+ "questions": [
+  {
+   "id": 1032,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari qonuniy kuchga kirgan sud hujjatini yangi ochilgan holatlar bo‘yicha qayta ko‘rish asoslari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "sud hujjati qabul qilingan paytda mavjud bo‘lgan, lekin arizachiga ma'lum bo‘lmagan, ish uchun muhim holatlar",
+     "guvohning bila turib yolg‘on ko‘rsatuv berganligi sudning qonuniy kuchga kirgan hukmi bilan aniqlangan bo‘lsa",
+     "sud tomonidan moddiy huquq normasining noto‘g‘ri talqin qilinganligi",
+     "mazkur ish bo‘yicha sud hujjatini qabul qilishga asos bo‘lgan boshqa sud hujjatining bekor qilinganligi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "269-modda to‘rtta asosni belgilaydi; huquq normasining noto‘g‘ri talqin qilinishi esa 220 va 244-moddalarga ko‘ra apellyatsiya, kassatsiya yoki taftish tartibida bartaraf etiladi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 269-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1229,
+   "type": "case",
+   "stem": "Viloyat ma'muriy sudiga taftish tartibida shikoyat berish muddati kassatsiya instansiyasi sudi qaror qabul qilguniga qadar o‘tib ketgan bo‘lsa, shikoyat qanday muddatda berilishi mumkin?",
+   "context": "Taftish tartibidagi shikoyat sud hujjati qonuniy kuchga kirgan kundan e'tiboran bir yil ichida beriladi (252-modda).<br/>Taftish tartibidagi shikoyat hal qiluv qarorini qabul qilgan sudga beriladi, u besh kunlik muddatda ish bilan birga yuqori sudga yuboriladi (251-modda).<br/>Ko‘rsatilgan muddatlar o‘tgandan keyin berilgan shikoyat ko‘rib chiqilmaydi (252-modda).",
+   "payload": {
+    "options": [
+     "Bunday holda taftish tartibida shikoyat berish mumkin emas",
+     "Kassatsiya instansiyasi sudi qaror qabul qilgan kundan e'tiboran bir oy ichida",
+     "Kassatsiya instansiyasi sudi qaror qabul qilgan kundan e'tiboran o‘n kun ichida",
+     "Kassatsiya instansiyasi sudi qaror qabul qilgan kundan e'tiboran uch oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "252-moddaning ikkinchi qismi bu holat uchun maxsus qoida belgilaydi: shikoyat kassatsiya instansiyasi sudi qaror qabul qilgan kundan e'tiboran uch oy ichida berilishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 252-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1265,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ish yuritishni tugatish asoslari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "arizachi bo‘lgan yuridik shaxs tugatilgan bo‘lsa",
+     "kelishuv bitimi tuzilgan va u sud tomonidan tasdiqlangan bo‘lsa",
+     "arizachi birinchi sud majlisiga uzrsiz sabab bilan kelmagan bo‘lsa",
+     "arizachi talabidan voz kechgan va sud uni qabul qilgan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "108-modda sakkizta asosni sanaydi va ularga 3, 5 hamda 8-bandlar kiradi; arizachining birinchi majlisga kelmasligi esa 105-moddaga ko‘ra arizani ko‘rmasdan qoldirish asosidir.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 108-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1467,
+   "type": "single",
+   "stem": "Quyidagi hollarning qaysilarida sud ish yuritishni to‘xtatib turishi SHART?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ishda ishtirok etuvchi shaxs bo‘lgan fuqaro vafot etganda, agar huquqiy vorislikka yo‘l qo‘yilsa",
+     "sud tomonidan ekspertiza tayinlanganda",
+     "ishda ishtirok etuvchi shaxs bo‘lgan fuqaro muomala layoqatini yo‘qotganda",
+     "mazkur ishni boshqa sud ko‘rayotgan ish yuzasidan qaror qabul qilinguniga qadar ko‘rish mumkin bo‘lmaganda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "99-modda uchta majburiy asosni belgilaydi; ekspertiza tayinlanishi esa 100-moddaning 1-bandiga ko‘ra sudning to‘xtatib turish huquqi, majburiyati emas.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 99 va 100-moddalar",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1476,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari sud chiqimlari tarkibiga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "sud xabarnomalari va sud hujjatlarini yuborish bilan bog‘liq pochta xarajatlari",
+     "sud tayinlagan ekspertizani o‘tkazish bilan bog‘liq xarajatlar",
+     "sud majlisini videokonferensaloqa rejimida o‘tkazish bilan bog‘liq xarajatlar",
+     "sudyalar va sud devoni xodimlarining mehnatiga haq to‘lash xarajatlari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "113-moddaning birinchi qismi sud chiqimlarini pochta xarajatlari, ekspertiza, guvohni chaqirish, dalillarni joyida ko‘zdan kechirish va videokonferensaloqa xarajatlaridan iborat deb belgilaydi; sud xodimlarining ish haqi sud xarajatlariga kirmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 113-modda",
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1545,
+   "type": "single",
+   "stem": "Ma'muriy sud ishlarini yuritishda taraflar deb kimlar tan olinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Da'vogar va javobgar",
+     "Arizachi va javobgar",
+     "Murojaat etuvchi va prokuror",
+     "Undiruvchi va qarzdor"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "40-moddaning birinchi qismiga ko‘ra ma'muriy sud ishlarini yuritishdagi taraflar — arizachi va javobgar; javobgar sifatida ariza talabi qaratilgan ma'muriy organ, fuqarolar o‘zini o‘zi boshqarish organi yoki ularning mansabdor shaxsi qatnashadi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 40-modda",
+   "difficulty": 1,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1620,
+   "type": "single",
+   "stem": "Taftish tartibidagi shikoyat (protest) birinchi instansiya sudining sud hujjati qonuniy kuchga kirgan kundan e'tiboran qancha muddatda beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Olti oy ichida",
+     "Uch yil ichida",
+     "Uch oy ichida",
+     "Bir yil ichida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "252-moddaning birinchi qismi taftish tartibidagi shikoyat uchun sud hujjati qonuniy kuchga kirgan kundan e'tiboran bir yillik umumiy muddatni belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 252-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1631,
+   "type": "matching",
+   "stem": "Murojaat turini uni berish muddati bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Apellyatsiya shikoyati",
+     "Kassatsiya shikoyati",
+     "Taftish tartibidagi shikoyat",
+     "Yangi ochilgan holatlar bo‘yicha ariza",
+     "Davlat ijrochisining qarori ustidan ariza"
+    ],
+    "right": [
+     "Hal qiluv qarori qonuniy kuchga kirgan kundan olti oy (227-modda)",
+     "Sud hujjati qonuniy kuchga kirgan kundan bir yil (252-modda)",
+     "Huquqlar buzilgani ma'lum bo‘lgan paytdan o‘n kun (186-modda)",
+     "Holatlar ochilgan kundan bir oydan kechiktirmay (270-modda)",
+     "Hal qiluv qarori qabul qilingan kundan bir oy (203-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     4,
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "Qayta ko‘rish muddatlarining zanjiri: bir oy — olti oy — bir yil. Yangi ochilgan holatlar bo‘yicha ariza muddati esa holat ochilgan kundan hisoblanadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1661,
+   "type": "single",
+   "stem": "Apellyatsiya instansiyasi sudi shikoyatni ko‘rish natijalari bo‘yicha quyidagilardan qaysilariga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "hal qiluv qarorini o‘zgarishsiz qoldirishga",
+     "hal qiluv qarorini bekor qilib, ishni birinchi instansiya sudiga yangidan ko‘rish uchun yuborishga",
+     "hal qiluv qarorini to‘liq yoki qisman bekor qilib, yangi qaror qabul qilishga",
+     "hal qiluv qarorini to‘liq yoki qisman bekor qilib, ish yuritishni tugatishga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "219-moddaning birinchi qismi beshta vakolatni belgilaydi va ular orasida ishni birinchi instansiyaga yangidan ko‘rish uchun yuborish yo‘q — sud ishni o‘zi birinchi instansiya qoidalari bo‘yicha ko‘radi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 219-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1723,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi qaysi ishlarni yuritishga nisbatan tatbiq etilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Saylov komissiyalarining qarorlari yuzasidan nizolashish to‘g‘risidagi ishlarga",
+     "Notarial harakatni amalga oshirish rad etilganligi yuzasidan nizolashish to‘g‘risidagi ishlarga",
+     "Ma'muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritishga",
+     "Idoraviy normativ-huquqiy hujjatlarni haqiqiy emas deb topish to‘g‘risidagi ishlarga"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-moddaning oxirgi qismi Kodeks ma'muriy huquqbuzarliklar to‘g‘risidagi ishlarni yuritishga nisbatan tatbiq etilmasligini belgilaydi; qolgan uchta toifa 27-moddaga ko‘ra ma'muriy sud vakolatiga kiradi (O‘RQ-462, 25.01.2018).",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 3-modda",
+   "difficulty": 1,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1731,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari birinchi instansiya sudining hal qiluv qarorini HAR QANDAY holda bekor qilish uchun asos bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "ishning sud tomonidan noqonuniy tarkibda ko‘rilganligi",
+     "ishda sud majlisi bayonnomasining mavjud emasligi",
+     "sud xarajatlarini taqsimlash to‘g‘risidagi masalaning hal qilinmaganligi",
+     "ishning sudga taalluqlilik qoidalari buzilgan holda ko‘rilganligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "220-moddaning beshinchi qismi so‘zsiz bekor qilishning yettita asosini sanaydi; sud xarajatlari masalasi hal qilinmaganligi esa 219-moddaning uchinchi qismiga ko‘ra bekor qilish yoki o‘zgartirish uchun asos bo‘lmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 220-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2040,
+   "type": "case",
+   "stem": "Arizachi apellyatsiya shikoyatini berish muddatini uzrli sabab bilan o‘tkazib yubordi. U muddatni tiklash to‘g‘risidagi iltimosnomani eng kech qachongacha berishi mumkin?",
+   "context": "Apellyatsiya shikoyati hal qiluv qarori qabul qilingan kundan e'tiboran bir oy ichida beriladi (203-modda).<br/>Shikoyat apellyatsiya instansiyasi sudiga yo‘llanadi, biroq hal qiluv qarorini qabul qilgan sudga beriladi (202-modda).<br/>Muddatni tiklash to‘g‘risidagi masalani apellyatsiya instansiyasi sudining sudyasi hal qiladi (203-modda).",
+   "payload": {
+    "options": [
+     "Chegara belgilanmagan, istalgan vaqtda",
+     "Hal qiluv qarori qonuniy kuchga kirgan kundan e'tiboran olti oydan kechiktirmay",
+     "Hal qiluv qarori qabul qilingan kundan e'tiboran uch oydan kechiktirmay",
+     "Muddat o‘tgan kundan e'tiboran bir yildan kechiktirmay"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "203-moddaning ikkinchi qismi tiklash iltimosnomasi uchun qat'iy chegarani belgilaydi: hal qiluv qarori qabul qilingan kundan e'tiboran uch oydan kechiktirmay berilishi va sabablar uzrli deb topilishi kerak.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 203-modda",
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2145,
+   "type": "matching",
+   "stem": "Birinchi instansiyadagi protsessual harakatni unga belgilangan muddat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Arizani ish yuritishga qabul qilish masalasini hal qilish",
+     "Dastlabki eshituvni o‘tkazish",
+     "Sud muhokamasini tugallash",
+     "Hal qiluv qarorining ko‘chirma nusxasini yuborish",
+     "Sud majlisi bayonnomasini imzolash"
+    ],
+    "right": [
+     "Majlis tugaganidan uch kundan kechiktirmay (176-modda)",
+     "Qaror e'lon qilingan kundan besh kun ichida (161-modda)",
+     "Ariza kelib tushgan kundan yigirma kundan kechiktirmay (140¹-modda)",
+     "Ariza kelib tushgan kundan besh kundan kechiktirmay (131-modda)",
+     "Tayyorlash ajrimi chiqarilgan kundan bir oy (141-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     4,
+     1,
+     0
+    ]
+   },
+   "explanation": "Birinchi instansiyaning muddat zanjiri: besh kun — yigirma kun — bir oy, undan keyin qarorni rasmiylashtirish va yuborish muddatlari boshlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2219,
+   "type": "single",
+   "stem": "Kassatsiya shikoyati (protesti) qanday muddatda berilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hal qiluv qarori qabul qilingan kundan e'tiboran bir oy ichida",
+     "Hal qiluv qarori qonuniy kuchga kirgan kundan e'tiboran olti oy ichida",
+     "Apellyatsiya instansiyasi qarori qabul qilingan kundan e'tiboran uch oy ichida",
+     "Hal qiluv qarori qonuniy kuchga kirgan kundan e'tiboran bir yil ichida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "227-moddaning birinchi qismi kassatsiya shikoyatini birinchi instansiya sudining hal qiluv qarori qonuniy kuchga kirgan kundan e'tiboran olti oy ichida berish imkonini beradi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 227-modda",
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2282,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari sudda vakil bo‘la olmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "voyaga yetmagan shaxslar, qonunchilikda belgilangan hollar bundan mustasno",
+     "vasiylik va homiylik belgilangan shaxslar",
+     "notijorat tashkilotlarning vakolatli vakillari",
+     "sudya, prokuror, sud majlisining kotibi, ekspert, tarjimon bilan qarindoshlik munosabatlarida bo‘lgan shaxslar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "64-modda beshta toifani sanaydi; notijorat tashkilotlarning vakolatli vakillari esa 60-moddaning 4 va 5-bandlariga ko‘ra shartnoma bo‘yicha vakil bo‘la oladi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 64-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2332,
+   "type": "single",
+   "stem": "Birinchi instansiya sudining hal qiluv qarori ustidan apellyatsiya tartibida shikoyat qilinmagan bo‘lsa, u qachon qonuniy kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qabul qilingan kundan e'tiboran bir oy o‘tgach",
+     "E'lon qilingan kundan e'tiboran darhol",
+     "Ko‘chirma nusxasi taraflarga topshirilgan kundan e'tiboran",
+     "Qabul qilingan kundan e'tiboran o‘n kun o‘tgach"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "165-moddaga ko‘ra hal qiluv qarori apellyatsiya shikoyati berilmagan taqdirda u qabul qilingan kundan e'tiboran bir oy o‘tgach qonuniy kuchga kiradi; shikoyat berilsa — apellyatsiya qarori qabul qilingan kundan.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 165-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2438,
+   "type": "case",
+   "stem": "Taraf sud talab qilgan dalilni o‘zida ushlab turib, uni belgilangan muddatda taqdim etmasa, qanday protsessual oqibat yuzaga keladi?",
+   "context": "Isbotlash majburiyati nizolashilayotgan ma'muriy organ va mansabdor shaxsning zimmasiga yuklatiladi (67-modda).<br/>Ma'muriy organ ma'muriy sud ishlarini yuritishning barcha materiallarini taqdim etishi shart (68-modda).<br/>Dalilni saqlayotgan shaxs uni uzrsiz sabab bilan taqdim etmasa, unga sud jarimasi solinadi (68-modda).",
+   "payload": {
+    "options": [
+     "Ish yuritish dalil taqdim etilguniga qadar to‘xtatib turiladi va tarafga qo‘shimcha muddat belgilanib, jarima solinadi",
+     "Sud ish yuritishni tugatish to‘g‘risida ajrim chiqaradi va taraf ushbu ish bo‘yicha qayta murojaat qilish huquqidan mahrum bo‘ladi",
+     "Undagi ma'lumotlar shu tarafning manfaatlariga qarshi qaratilgan deb faraz qilinadi va taraf tomonidan tan olingan hisoblanadi",
+     "Sud dalilni sud ijrochisi orqali majburiy olib qo‘yish to‘g‘risida ajrim chiqaradi va ish ko‘rilishi keyinga qoldiriladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "67-moddaning to‘rtinchi qismi to‘g‘ridan-to‘g‘ri shunday faraz qoidasini belgilaydi; bu bilan bir qatorda 68-moddaga ko‘ra jarima ham solinadi, ammo jarima taqdim etish majburiyatini bekor qilmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 67-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2449,
+   "type": "single",
+   "stem": "Apellyatsiya shikoyati (protesti) qanday muddatda berilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hal qiluv qarori qonuniy kuchga kirgan kundan e'tiboran olti oy ichida",
+     "Hal qiluv qarori qabul qilingan kundan e'tiboran o‘n kun ichida",
+     "Hal qiluv qarori qabul qilingan kundan e'tiboran bir oy ichida",
+     "Hal qiluv qarorining ko‘chirma nusxasi olingan kundan e'tiboran uch oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "203-moddaning birinchi qismiga ko‘ra apellyatsiya shikoyati hal qiluv qarori qabul qilingan kundan e'tiboran bir oy ichida beriladi; olti oylik muddat kassatsiyaga tegishli (227-modda).",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 203-modda",
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2507,
+   "type": "fill_blank",
+   "stem": "Sud majlisida tanaffus ___ oshmagan muddatga e'lon qilinishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch kundan",
+     "besh kundan",
+     "bir kundan",
+     "o‘n kundan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "150-moddaning ikkinchi qismi tanaffusning eng uzoq muddatini uch kun deb belgilaydi; tanaffusdan oldin tekshirilgan dalillar takroran ko‘rib chiqilmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 150-modda",
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2572,
+   "type": "single",
+   "stem": "Dastlabki eshituv qaysi muddatda o‘tkaziladi va bu muddat sud muhokamasi muddatiga qanday ta'sir qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ariza kelib tushgan kundan o‘n kundan kechiktirmay; sud muhokamasi muddatiga kiritilmaydi",
+     "Ariza kelib tushgan kundan besh kundan kechiktirmay; sud muhokamasi muddatiga kiritiladi",
+     "Ariza kelib tushgan kundan yigirma kundan kechiktirmay; sud muhokamasi muddatiga kiritilmaydi",
+     "Ish qo‘zg‘atilgan kundan bir oydan kechiktirmay; sud muhokamasi muddatiga kiritiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "140¹-moddaning ikkinchi qismi dastlabki eshituvni ariza sudga kelib tushgan kundan e'tiboran yigirma kundan kechiktirmay o‘tkazishni talab qiladi va bu muddat sud muhokamasi uchun belgilangan muddatga kiritilmasligini alohida ta'kidlaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 140¹-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2575,
+   "type": "matching",
+   "stem": "Sud hujjatining turini u qabul qilinadigan holat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Birinchi instansiya sudida ishni mazmunan ko‘rish natijasi",
+     "Apellyatsiya shikoyatini ko‘rish natijasi",
+     "Ish mazmunan hal etilmasdan qabul qilinadigan hujjat",
+     "Qonunchilik hujjatlarining buzilganligi aniqlanganda",
+     "Mansabdor shaxsni ma'muriy javobgarlikka tortish"
+    ],
+    "right": [
+     "Qaror (174-modda)",
+     "Xususiy ajrim (174-modda)",
+     "Ajrim (7-modda)",
+     "Hal qiluv qarori (7-modda)",
+     "Apellyatsiya instansiyasi sudining qarori (221-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     4,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "7-modda sud hujjatlarining uchta shaklini belgilaydi; 174-modda esa xususiy ajrim va ma'muriy javobgarlikka tortish to‘g‘risidagi qarorni alohida ajratadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2674,
+   "type": "single",
+   "stem": "Ma'muriy organning qarori ustidan sudga ariza (shikoyat) berishning umumiy muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqlari buzilganligi ma'lum bo‘lgan paytdan e'tiboran olti oy",
+     "Qaror qabul qilingan kundan e'tiboran uch oy",
+     "Huquqlari buzilganligi ma'lum bo‘lgan paytdan e'tiboran bir oy",
+     "Qaror rasmiy e'lon qilingan kundan e'tiboran bir yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "186-moddaning birinchi qismi umumiy muddatni manfaatdor shaxsga o‘z huquqlari buzilganligi ma'lum bo‘lgan paytdan e'tiboran olti oy deb belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 186-modda",
+   "difficulty": 2,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2685,
+   "type": "single",
+   "stem": "Sudya quyidagi hollarning qaysilarida ishni ko‘rishda ishtirok etishi mumkin emas va rad qilinishi lozim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "ishning natijasidan shaxsan, bevosita yoki bilvosita manfaatdor bo‘lsa",
+     "ishda ishtirok etuvchi shaxslarning yoki ular vakillarining qarindoshi bo‘lsa",
+     "ishni ko‘rayotgan hay'at tarkibidagi sudyaning qarindoshi bo‘lsa",
+     "sudya sifatidagi ish staji uch yildan kam bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "21-modda beshta rad qilish asosini belgilaydi va ularga 4, 3 hamda 5-bandlar kiradi; sudyaning ish staji rad qilish asosi sifatida ko‘rsatilmagan.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2765,
+   "type": "single",
+   "stem": "Sud topshirig‘i to‘g‘risidagi ajrim topshiriq berilgan sud tomonidan qanday muddatda bajarilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud belgilagan har qanday muddatda, chegara qo‘yilmagan",
+     "Ajrim olingan paytdan e'tiboran o‘n besh kungacha bo‘lgan muddatda",
+     "Ajrim olingan paytdan e'tiboran besh kungacha bo‘lgan muddatda",
+     "Ajrim olingan paytdan e'tiboran bir oygacha bo‘lgan muddatda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "90-moddaning uchinchi qismi sud topshirig‘i to‘g‘risidagi ajrim topshiriq berilgan sud uchun majburiy ekanini va ajrim olingan paytdan e'tiboran o‘n besh kungacha bo‘lgan muddatda bajarilishi kerakligini belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 90-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2874,
+   "type": "single",
+   "stem": "Sud quyidagi hollarning qaysilarida kelishuv bitimini tasdiqlashni rad etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "bitim shartlari qonunchilikka zid bo‘lsa",
+     "javobgarda ma'muriy ixtiyoriylik (diskretsion vakolat) mavjud bo‘lmasa",
+     "bitim shart asosida tuzilgan bo‘lsa",
+     "bitim sud hujjatini ijro etish bosqichida tuzilgan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "126⁵-modda beshta rad etish asosini sanaydi; ijro bosqichida tuzilgan bitim esa 126³-moddaning yettinchi qismiga ko‘ra qonuniy bo‘lib, birinchi instansiya sudiga tasdiqlash uchun taqdim etiladi.",
+   "source_note": "O‘zbekiston Respublikasining Ma'muriy sud ishlarini yuritish to‘g‘risidagi kodeksi, joriy tahrir, 126⁵-modda",
+   "difficulty": 3,
+   "document_id": 42,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat tili haqida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 22,
+   "type": "single",
+   "stem": "Teng huquqlilik prinsipi va prinsiplarning qo‘llanilishiga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "bir xildagi haqiqiy holatlarga ega ma'muriy ishlarni hal etishda teng bo‘lmagan yondashuv taqiqlanadi",
+     "haqiqiy holatlari bo‘yicha jiddiy farqlanadigan ishlarni bir xil tarzda hal etishga yo‘l qo‘yilmaydi",
+     "prinsiplarga nomuvofiqlik ma'muriy hujjatlarning bekor qilinishiga yoki qayta ko‘rib chiqilishiga olib keladi",
+     "shakllangan ma'muriy amaliyotning o‘zgartirilishi umuman istisno etiladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "15-modda tenglikni ikki tomonlama tushuntiradi (bir xil ishlar — bir xil, farqli ishlar — farqli) va amaliyot o‘zgarishini istisno qilmaydi; 19-moddaning ikkinchi qismi esa prinsiplarga rioya qilmaslikning huquqiy oqibatini belgilaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 15 va 19-moddalar",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 66,
+   "type": "case",
+   "stem": "Quyidagi holatlardan qaysi birida manfaatdor shaxsning ishonchi himoya qilinmaydi?",
+   "context": "Vijdonan harakat qiluvchi manfaatdor shaxsning ma'muriy hujjatga bo‘lgan ishonchi qonun bilan qo‘riqlanadi (16-modda).<br/>Manfaatdor shaxs hujjatning qonuniy kuchiga ishonib bitim tuzgan yoki mol-mulkdan foydalangan bo‘lsa, uning ishonchi himoya qilinishi lozim (59-modda).<br/>Ishonch himoya qilinishi lozim bo‘lgan hollarda hujjatni bekor qilish masalasi sud tartibida ko‘rib chiqiladi (59-modda).",
+   "payload": {
+    "options": [
+     "Manfaatdor shaxs ma'muriy hujjat asosida o‘z mulkini tasarruf etish uchun bitim tuzgan va uni bajargan bo‘lsa",
+     "Manfaatdor shaxs ma'muriy hujjatda belgilangan naf va imtiyozlardan vijdonan foydalangan bo‘lsa",
+     "Manfaatdor shaxs ma'muriy hujjatning g‘ayrihuquqiyligini bilgan yoki o‘z aybiga ko‘ra bu haqda bilmagan bo‘lsa",
+     "Manfaatdor shaxs ma'muriy hujjat asosida olingan mol-mulkdan qonuniy va vijdonan foydalangan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "59-modda ishonch himoya qilinmaydigan beshta holatni sanaydi va ular orasida hujjatning g‘ayrihuquqiyligini bilish yoki o‘z aybiga ko‘ra bilmaslik bor. Qolgan uch variant, aksincha, ishonch himoyasini asoslaydigan holatlardir.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 59-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 125,
+   "type": "single",
+   "stem": "Qonunchilik talabiga muvofiq rasmiy e'lon qilinishi lozim bo‘lgan ma'muriy hujjat qachondan kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adresat ariza bergan kundan",
+     "Mansabdor shaxs imzolagan kundan",
+     "Rasmiy e'lon qilingan kundan e'tiboran",
+     "Qabul qilingan kundan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "55-moddaning beshinchi qismi bu istisnoni belgilaydi; umumiy qoida esa birinchi qismda — hujjat adresat tegishli tarzda xabardor qilingan paytdan kuchga kiradi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 55-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 169,
+   "type": "single",
+   "stem": "«Manfaatdor shaxs» tushunchasi kimni qamrab oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma'muriy hujjat bevosita qaratilgan shaxsni, uning huquqlari yoki qonuniy manfaatlariga bilvosita daxldor bo‘lishi mumkin bo‘lgan uchinchi shaxslar bundan mustasno",
+     "Ma'muriy hujjat yoki ma'muriy harakat qaratilgan shaxsni, shuningdek huquqlari va qonuniy manfaatlari ularga daxldor bo‘lgan yoxud daxldor bo‘lishi mumkin bo‘lgan shaxsni",
+     "Ma'muriy hujjatni qabul qilgan ma'muriy organning mansabdor shaxsini, shuningdek ushbu hujjat ijrosi uchun javobgar bo‘lgan boshqa xodimlarni ham",
+     "Ma'muriy ishni hal qilishga ko‘maklashuvchi guvoh, ekspert, mutaxassis va tarjimonni, shuningdek ish yuritishda ishtirok etayotgan boshqa shaxslarni"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-moddadagi ta'rif ikki toifani birlashtiradi: hujjat qaratilgan shaxs (adresat) va huquqlariga hujjat daxldor bo‘lishi mumkin bo‘lgan shaxs (uchinchi shaxs). Shuning uchun 22-moddadagi ishtirokchilar doirasi ham shundan kelib chiqadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 175,
+   "type": "single",
+   "stem": "Ma'muriy hujjat, umumiy qoida sifatida, qaysi shaklda qabul qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy organ ixtiyoriga ko‘ra istalgan shaklda",
+     "Og‘zaki shaklda",
+     "Faqat elektron shaklda",
+     "Yozma shaklda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "52-moddaning birinchi qismi ma'muriy hujjat yozma shaklda qabul qilinishini belgilaydi; boshqa shakl faqat qonunchilikda nazarda tutilgan hollarda mumkin. Yozma hujjat vakolatli mansabdor shaxs imzosi va ma'muriy organ muhri bilan tasdiqlanadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 52-modda",
+   "difficulty": 1,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 252,
+   "type": "single",
+   "stem": "Tegishli tarzda xabardor qilish faktini isbotlash majburiyati kimning zimmasida bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy organning",
+     "Fuqarolarning o‘zini o‘zi boshqarish organining",
+     "Manfaatdor shaxsning",
+     "Pochta aloqasi tashkilotining"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "33-moddaning oxirgi qismi isbot yukini bevosita ma'muriy organga yuklaydi. Shu bois xabarnoma buyurtma xat, tilxat yoki xabardor qilish fakti qayd etiladigan axborot tizimi orqali yuboriladi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 33-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 409,
+   "type": "fill_blank",
+   "stem": "Ma'muriy hujjatni ixtiyoriy ijro etish uchun belgilanadigan muddat adresat xabardor qilingan kundan e'tiboran ___ kam bo‘lmasligi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n kalendar kundan",
+     "uch kalendar kundan",
+     "besh kalendar kundan",
+     "o‘n besh kalendar kundan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "72-modda «kamida» qoidasini o‘rnatadi, ya'ni ma'muriy organ bu muddatni qisqartira olmaydi. Hisob adresat qabul qilingan hujjat to‘g‘risida tegishli tarzda xabardor qilingan kundan boshlanadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 72-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 488,
+   "type": "matching",
+   "stem": "Prinsipni uning mazmuni bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Mutanosiblik prinsipi",
+     "Ishonchlilik prinsipi",
+     "Tinglanish imkoniyatining mavjudligi prinsipi",
+     "Manfaatdor shaxslar huquqlarining ustunligi prinsipi",
+     "«Bir darcha» prinsipi"
+    ],
+    "right": [
+     "Ta'sir choralari maqsadga mos va yetarli bo‘lib, imkon qadar kam qiyinchilik tug‘dirishi kerak (7-modda)",
+     "Taqdim etilgan hujjatlar va ma'lumotlar aksi isbotlanmaguniga qadar ishonchli hisoblanadi (8-modda)",
+     "Bartaraf etib bo‘lmaydigan qarama-qarshiliklar manfaatdor shaxslar foydasiga talqin qilinadi (11-modda)",
+     "Manfaatdor shaxsga ahamiyatga ega barcha holatlar yuzasidan fikr bildirish imkoniyati beriladi (9-modda)",
+     "Zarur hujjatlarni ma'muriy organ idoralararo hamkorlik orqali mustaqil ravishda oladi (14-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2,
+     4
+    ]
+   },
+   "explanation": "Prinsiplar 5-moddada sanab o‘tiladi va 6–18-moddalarda tartib bilan ochib beriladi: 7 — mutanosiblik, 8 — ishonchlilik, 9 — tinglanish, 11 — huquqlar ustunligi, 14 — «bir darcha».",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 509,
+   "type": "single",
+   "stem": "Majburiy ijro va ma'muriy organning o‘z majburiyatini bajarishiga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ma'muriy organ majburiyatli shaxsga ogohlantirish yuborib, ixtiyoriy ijro uchun qo‘shimcha muddat belgilashi mumkin",
+     "qo‘shimcha muddatda majburiyat bajarilmasa, ma'muriy organ majburiy ijro chorasini bir ish kuni ichida qo‘llaydi",
+     "ma'muriy hujjatda ijro muddati belgilanmagan bo‘lsa, ma'muriy organ o‘z majburiyatini hujjat qabul qilingan kundan o‘n kun ichida bajarishi kerak",
+     "ma'muriy organning o‘z majburiyatini bajarmasligi ustidan shikoyat qilish imkoniyati nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "81-modda ogohlantirish va qo‘shimcha muddat mexanizmini, 82-modda esa ma'muriy organning o‘z hujjati bo‘yicha majburiyatini bajarish muddatini belgilaydi va bajarmaslik ustidan shikoyat qilish huquqini beradi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 81 va 82-moddalar",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 631,
+   "type": "single",
+   "stem": "Ma'muriy organ qonunda nazarda tutilgan hollarda qaysi majburiy ijro choralarini qo‘llashga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "pulga oid majburlov",
+     "ma'muriy hujjatda nazarda tutilgan harakatlarni qarzdor hisobiga amalga oshirish",
+     "majburiyatli shaxsga nisbatan ma'muriy qamoq qo‘llash",
+     "bevosita majburlov"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "75-moddaning birinchi qismi uchta chorani sanaydi va ularning hech biri ma'muriy qamoq emas — qamoq ma'muriy javobgarlik chorasi bo‘lib, boshqa qonun bilan tartibga solinadi. Har bir chora ijro hujjati bilan rasmiylashtiriladi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 75-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 668,
+   "type": "single",
+   "stem": "Manfaatdor shaxs vijdonan harakat qilib, majburiyatlarini mazmunan bajargan, ammo ayrim rasmiy qoidalarga rioya etmagan. Bu qanday oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy ish yuritish darhol tugatiladi, chunki rasmiy qoidalarga rioya etmaslik mazmunan bajarilgan majburiyatlardan qat'i nazar asos hisoblanadi",
+     "Ariza avtomatik ravishda rad etiladi va manfaatdor shaxs rasmiy qoidalarga rioya qilgan holda qaytadan murojaat qilishi talab etiladi",
+     "Manfaatdor shaxs vijdonan harakat qilganidan qat'i nazar, rasmiy qoidalarni buzganlik uchun ma'muriy javobgarlikka tortiladi",
+     "Agar buzilish ishni mazmunan to‘g‘ri hal qilishga to‘sqinlik qilmasa, bu nomuvofiq ma'muriy hujjat qabul qilish uchun asos bo‘la olmaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12-moddaning ikkinchi qismi byurokratik rasmiyatchilikka yo‘l qo‘ymaslik prinsipini aniq qoidaga aylantiradi: mazmun shaklga ustun turadi. Birinchi qism esa faqat rasmiy talablar uchun huquqlarni cheklashni taqiqlaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 12-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 784,
+   "type": "single",
+   "stem": "Ma'muriy ish yuritish ishtirokchilari kimlardan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy organ, adresat va uchinchi shaxs",
+     "Ma'muriy organ, prokuror va sud",
+     "Arizachi, guvoh va ekspert",
+     "Faqat ma'muriy organ va arizachi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "22-moddaning birinchi qismi uchta ishtirokchini sanaydi: ma'muriy organ, adresat va uchinchi shaxs. Guvoh, ekspert, mutaxassis va tarjimon esa 27-moddaga ko‘ra ma'muriy ishni hal qilishga ko‘maklashuvchi shaxslardir.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 1,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 788,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ma'muriy tartib-taomillarning asosiy prinsiplari qatoriga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "mutanosiblik",
+     "ishonchlilik",
+     "oshkoralik va tortishuv",
+     "ma'muriy ixtiyoriylikning (diskretsion vakolatning) qonuniyligi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "5-modda prinsiplarni sanab o‘tadi va ular orasida mutanosiblik, ishonchlilik hamda ma'muriy ixtiyoriylikning qonuniyligi bor. Oshkoralik va tortishuv sud ishlarini yuritish prinsiplari bo‘lib, bu ro‘yxatga kirmaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 865,
+   "type": "matching",
+   "stem": "Ko‘rsatkichni uning soni bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ma'muriy tartib-taomillarning asosiy prinsiplari",
+     "Asosiy tushunchalar",
+     "Ma'muriy hujjatda ko‘rsatiladigan majburiy ma'lumotlar",
+     "Ma'muriy ish yuritishni to‘xtatib turish asoslari",
+     "Majburiy ijro choralari"
+    ],
+    "right": [
+     "9 ta (4-modda)",
+     "13 ta (5-modda)",
+     "8 ta (53-modda)",
+     "5 ta (37-modda)",
+     "3 ta (75-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     2,
+     3,
+     4
+    ]
+   },
+   "explanation": "Bu beshta son bobning «raqamlar skeleti»dir: 13 prinsip, 9 tushuncha, 8 rekvizit, 5 to‘xtatib turish asosi va 3 majburiy ijro chorasi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 922,
+   "type": "single",
+   "stem": "Ma'muriy organga beriladigan arizada quyidagilardan qaysilari ko‘rsatilgan bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ariza berilayotgan ma'muriy organning nomi",
+     "arizachining talabi",
+     "arizachining daromadlari va mol-mulki to‘g‘risidagi ma'lumot",
+     "ariza berilgan sana"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "42-moddaning birinchi qismi majburiy rekvizitlarni sanaydi: organ nomi, arizachi to‘g‘risidagi ma'lumot, talab, ilova ro‘yxati va sana. Shu moddaning beshinchi qismi qonunchilikda nazarda tutilmagan axborotni talab qilishni taqiqlaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 42-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1088,
+   "type": "single",
+   "stem": "4-moddadagi ta'riflarga muvofiq quyidagi tavsiflardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "ma'muriy ixtiyoriylik — ma'muriy organning yo‘l qo‘yilgan choralardan birini o‘z ixtiyoriga ko‘ra qo‘llash yoki qo‘llashdan voz kechish huquqi",
+     "ma'muriy harakatlar — ma'muriy yoki protsessual hujjat bo‘lmagan, yuridik ahamiyatga ega harakatlar (harakatsizlik)",
+     "ma'muriy organlar — faqat vazirliklar va davlat qo‘mitalari",
+     "ma'muriy-huquqiy faoliyat — ayrim shaxslarga yoki shaxslar guruhiga ta'sir ko‘rsatuvchi boshqaruv faoliyati"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-moddaga ko‘ra ma'muriy organlar doirasi ancha keng: davlat boshqaruvi organlari, mahalliy ijro etuvchi hokimiyat organlari, fuqarolarning o‘zini o‘zi boshqarish organlari, boshqa vakolatli tashkilotlar va maxsus tuzilgan komissiyalar.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1175,
+   "type": "single",
+   "stem": "Mazmunan qamrab olish va «bir darcha» prinsiplariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "ma'muriy organlar ilgari boshqa harakatlar doirasida bajarilgan talablarni qayta qo‘yishga haqli emas",
+     "taqdim etilgan hujjatlar ma'nosiga ko‘ra boshqa zarur hujjatlar mazmunini o‘z ichiga olsa, ular qo‘shimcha talab qilinishi mumkin emas",
+     "«bir darcha» prinsipida zarur hujjatlarni boshqa organlardan manfaatdor shaxsning o‘zi olib kelishi shart",
+     "«bir darcha» prinsipida ma'muriy organ zarur hujjatlarni idoralararo hamkorlik vositasida mustaqil ravishda oladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-moddaning birinchi va ikkinchi qismlari takroriy talablarni taqiqlaydi, 14-modda esa hujjatlarni manfaatdor shaxsning ishtirokisiz, idoralararo hamkorlik orqali olishni belgilaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 13 va 14-moddalar",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1211,
+   "type": "case",
+   "stem": "Ijro hujjati majburiyatli shaxs uning qabul qilinganligi to‘g‘risida xabardor qilingan paytdan e'tiboran qancha vaqt o‘tgach ijro etiladi?",
+   "context": "Ixtiyoriy ijro muddati adresat xabardor qilingan kundan kamida besh kalendar kun (72-modda).<br/>Ijro hujjati ixtiyoriy ijro muddati o‘tgach uch ish kuni ichida qabul qilinadi (76-modda).<br/>Ijro hujjati adresatga va undiruvchiga bir ish kuni ichida yuboriladi (76-modda).",
+   "payload": {
+    "options": [
+     "Darhol, kutilmasdan",
+     "Kamida besh kun o‘tgach",
+     "Kamida o‘n kun o‘tgach",
+     "Kamida uch kun o‘tgach"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "77-modda ijro hujjatini darhol ijro etishga yo‘l qo‘ymaydi; xabardor qilish imkoni bo‘lmagan taqdirda ham shu oraliq imkonsizlik fakti rasmiylashtirilgan paytdan hisoblanadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 77-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1342,
+   "type": "single",
+   "stem": "Ishonchning himoya qilinishi va ma'muriy ixtiyoriylikning qonuniyligi prinsiplariga oid qaysi qoidalar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "vijdonan harakat qiluvchi manfaatdor shaxsning ma'muriy hujjatga bo‘lgan ishonchi qonun bilan qo‘riqlanadi",
+     "yuzaga kelgan ma'muriy amaliyotning o‘zgartirilishi jamoat manfaatlari bilan oqlangan, umumiy xususiyatga ega va barqaror bo‘lishi kerak",
+     "ma'muriy organ ma'muriy ixtiyoriylikni qonunchilikda belgilangan doiradan tashqarida ham amalga oshirishi mumkin",
+     "ma'muriy ixtiyoriylik asosida qabul qilingan hujjatlar shu vakolatning maqsadiga mos kelishi kerak"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "16-modda ishonchni qo‘riqlaydi va amaliyot o‘zgarishiga uchta shart qo‘yadi, 17-modda esa ixtiyoriylikni qat'iy qonunchilik doirasi va vakolat maqsadi bilan cheklaydi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 16 va 17-moddalar",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1351,
+   "type": "single",
+   "stem": "Ma'muriy hujjat ustidan ma'muriy shikoyat berilishi qanday oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy hujjat shikoyat berilgan paytdan e'tiboran avtomatik ravishda bekor bo‘ladi va qayta qabul qilinishi talab etiladi",
+     "Shikoyat ma'muriy organda ro‘yxatdan o‘tkazilgan paytdan e'tiboran hujjatning amal qilishini va ijro etilishini to‘xtatib turadi",
+     "Hujjatning amal qilishi va ijro etilishi faqat sud qarori bilan, ma'muriy organning iltimosnomasiga binoan to‘xtatib turiladi",
+     "Hech qanday huquqiy oqibatga olib kelmaydi — hujjat shikoyat ko‘rib chiqilgunga qadar to‘liq ijro etilaveradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "70-moddaga ko‘ra to‘xtatib turish shikoyatning ro‘yxatdan o‘tkazilishi bilan avtomatik yuzaga keladi, bekor qilish esa emas. Bu qoida «agar qonunda boshqacha qoida nazarda tutilmagan bo‘lsa» degan shart bilan amal qiladi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 70-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1493,
+   "type": "single",
+   "stem": "Yuqori turuvchi ma'muriy organ ma'muriy shikoyat bo‘yicha qanday qarorlarni qabul qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "shikoyat qilingan ma'muriy yoki protsessual hujjatni o‘zgarishsiz qoldirish",
+     "shikoyat qilingan ma'muriy yoki protsessual hujjatga o‘zgartirishlar kiritish",
+     "ma'muriy yoki protsessual hujjatni bekor qilish va zarurat bo‘lganda yangi hujjat qabul qilish",
+     "hujjatni qabul qilgan mansabdor shaxsni intizomiy javobgarlikka tortish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "69-moddaning birinchi qismi uchta qaror turini belgilaydi. Intizomiy javobgarlik bu moddaning predmeti emas; ikkinchi qism esa muayyan hujjatni qabul qilish majburiyatini ma'muriy organ zimmasiga yuklash imkoniyatini beradi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 69-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1732,
+   "type": "single",
+   "stem": "«Protsessual hujjat» deb qanday hujjatga aytiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma'muriy organlarning ma'muriy-huquqiy faoliyatini tartibga soluvchi protsessual qoidalarga",
+     "Ma'muriy ish yuritish davomida qabul qilinadigan, ma'muriy ishni mazmunan hal etmaydigan hujjatga",
+     "Yuridik ahamiyatga ega harakatlar (harakatsizlik)ga",
+     "Ma'muriy organning ommaviy huquqiy munosabatlarni yuzaga keltiruvchi ta'sir chorasiga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-moddaga ko‘ra protsessual hujjat ma'muriy ishni mazmunan hal etmaydi. Birinchi variant ma'muriy hujjatning, uchinchisi ma'muriy tartib-taomilning, to‘rtinchisi esa ma'muriy harakatlarning ta'rifidir.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 1839,
+   "type": "fill_blank",
+   "stem": "Talab qilinayotgan ma'muriy hujjatni qabul qilish o‘z vakolatiga kirmaydigan ma'muriy organga kelib tushgan ariza vakolatli organga ___ yuboriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ko‘pi bilan o‘ttiz kunlik muddatda",
+     "ko‘pi bilan uch kunlik muddatda",
+     "ko‘pi bilan o‘n kunlik muddatda",
+     "ko‘pi bilan besh kunlik muddatda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "46-modda beshkunlik muddatni belgilaydi va bu haqda arizachiga xabar berilishini talab qiladi. Bunda 36-moddaga ko‘ra ish yuritish muddati ariza vakolatli organda ro‘yxatga olingan kundan qaytadan boshlanadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 46-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2130,
+   "type": "single",
+   "stem": "Ma'muriy ishni boshlash uchun nima asos bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat manfaatdor shaxsning arizasi (shikoyati), organning tashabbusi bundan mustasno",
+     "Sudning ajrimi yoki prokurorning ma'muriy organga yuborgan talabnomasi",
+     "Manfaatdor shaxsning arizasi (shikoyati) yoki ma'muriy organning tashabbusi",
+     "Faqat yuqori turuvchi ma'muriy organning yozma ko‘rsatmasi yoki topshirig‘i"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "41-moddaning birinchi qismi ikkita asosni belgilaydi. Ariza bo‘yicha ish yuritish ariza ro‘yxatdan o‘tkazilgan paytdan, tashabbus bo‘yicha esa adresat tegishli tarzda xabardor qilingan paytdan boshlangan hisoblanadi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 41-modda",
+   "difficulty": 2,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  },
+  {
+   "id": 2135,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ma'muriy ish yuritishni tugatish asoslari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "ma'muriy ish ma'muriy organda ko‘rish uchun tegishli bo‘lmasa",
+     "ariza yoki ma'muriy shikoyat uni taqdim etgan shaxs tomonidan chaqirib olinsa",
+     "manfaatdor shaxs uzrli sabablarga ko‘ra majlisga kelmasa",
+     "ish yuritishni tamomlash uchun ishtiroki zarur bo‘lgan manfaatdor shaxslar uzrsiz sabablarga ko‘ra kelmasa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "39-moddaning birinchi qismi tugatishning sakkizta asosini belgilaydi va bu ma'muriy organ uchun huquq emas, majburiyatdir («tugatishi shart»). Uzrli sabab bilan kelmaslik 37-moddaga ko‘ra faqat to‘xtatib turishga olib keladi.",
+   "source_note": "«Ma'muriy tartib-taomillar to‘g‘risida»gi qonun, joriy tahrir, 39-modda",
+   "difficulty": 3,
+   "document_id": 43,
+   "pool": "practice",
+   "doc": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks",
+   "lockType": false
+  }
+ ]
+}

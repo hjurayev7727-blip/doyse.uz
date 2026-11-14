@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A+ Huquq — brend pasporti</title>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0B1F3A;--ink:#0E2340;--blue:#1F7AE0;--cyan:#3CC8F0;--gold:#C9A043;--goldL:#E5C46E;--goldD:#8C6A1E;--paper:#F6F3EB;--mute:#5E6878;--line:#E6EAF0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:#fff;font-variant-numeric:tabular-nums}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 24px 80px}
+.cover{background:var(--navy);color:#fff;border-radius:24px;padding:48px 40px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.cover h1{font-family:Marcellus,serif;font-weight:400;font-size:44px;letter-spacing:.01em}.cover h1 b{color:var(--goldL);font-weight:400}
+.cover p{color:#AFC0DD;margin-top:8px;font-size:15px}
+h2{font-size:24px;font-weight:800;letter-spacing:-.02em;margin:48px 0 6px}
+h2 small{display:block;font-size:13px;font-weight:500;color:var(--mute);letter-spacing:0;margin-top:4px}
+.grid{display:grid;gap:16px}.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.tile{border-radius:18px;padding:28px;display:grid;place-items:center;min-height:240px;position:relative;border:1px solid var(--line)}
+.tile .lab{position:absolute;left:14px;top:12px;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;opacity:.65}
+.sw{border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.sw .c{height:110px;display:flex;align-items:flex-end;padding:12px;font-weight:700;font-size:13px}
+.sw .t{padding:12px 14px;font-size:12.5px;line-height:1.7}.sw .t b{font-size:14px;display:block}
+code{font-family:ui-monospace,Menlo,monospace;font-size:12px;background:#F1F3F7;padding:1px 6px;border-radius:5px}
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}td,th{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left}th{font-size:12px;color:var(--mute);font-weight:600}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11.5px;font-weight:700}
+.ok{background:#E7F5EE;color:#1E6B49}.bad{background:#FBE9EC;color:#9B2335}
+.pair{display:flex;align-items:center;gap:10px;border-radius:12px;padding:14px;font-weight:700}
+.dont{border-radius:16px;padding:20px;display:grid;place-items:center;min-height:170px;position:relative;background:#F6F7F9}
+.dont:after{content:"✕";position:absolute;right:12px;top:8px;color:#9B2335;font-weight:900}
+.dont p{position:absolute;bottom:10px;font-size:12px;color:var(--mute)}
+.word{font-family:Marcellus,serif;letter-spacing:.005em;white-space:nowrap}
+.word .a{color:var(--gold)}
+.note{font-size:13.5px;color:var(--mute);line-height:1.6;margin-top:6px}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+  <linearGradient id="dBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#8BE6FF"/><stop offset=".3" stop-color="#3CC8F0"/><stop offset="1" stop-color="#1F7AE0"/></linearGradient>
+  <linearGradient id="dBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F94EC"/><stop offset="1" stop-color="#1450B8"/></linearGradient>
+  <linearGradient id="dGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7E7AE"/><stop offset=".45" stop-color="#E5C46E"/><stop offset="1" stop-color="#B8902F"/></linearGradient>
+  <linearGradient id="lBlue" x1="0" y1="0" x2=".35" y2="1"><stop offset="0" stop-color="#3CC8F0"/><stop offset=".4" stop-color="#1F7AE0"/><stop offset="1" stop-color="#1450B8"/></linearGradient>
+  <linearGradient id="lBlueIn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1F7AE0"/><stop offset="1" stop-color="#0F3F96"/></linearGradient>
+  <linearGradient id="lGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E2BC57"/><stop offset=".5" stop-color="#C9A043"/><stop offset="1" stop-color="#8C6A1E"/></linearGradient>
+  <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="floor" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3CC8F0" stop-opacity=".5"/><stop offset="1" stop-color="#3CC8F0" stop-opacity="0"/></radialGradient>
+
+  <!-- Shakllar (bitta joyda — har versiya faqat bo'yoqni almashtiradi) -->
+  <path id="legL" d="M98 22 L46 170 L68 170 L102 70 Z"/>
+  <path id="legR" d="M98 22 L120 22 L174 170 L146 170 L106 52 Z"/>
+  <path id="hiR"  d="M110 26 L118 26 L164 160 L158 160 Z"/>
+  <path id="star" d="M101 64 C103 79 105 81 119 83 C105 85 103 87 101 103 C99 87 97 85 83 83 C97 81 99 79 101 64 Z"/>
+  <path id="beam" d="M24 112 C52 95 75 95 101 111 C127 127 150 127 178 111"/>
+  <path id="strings" d="M31 109 L19 142 M31 109 L43 142 M171 109 L159 142 M171 109 L183 142"/>
+  <path id="pans" d="M12 142 L50 142 C48 155 40 161 31 161 C22 161 14 155 12 142 Z M152 142 L190 142 C188 155 180 161 171 161 C162 161 154 155 152 142 Z"/>
+
+  <symbol id="emD" viewBox="0 0 202 190">
+    <ellipse cx="101" cy="176" rx="66" ry="6" fill="url(#floor)"/>
+    <g filter="url(#glow)"><use href="#legL" fill="url(#dBlueIn)"/><use href="#legR" fill="url(#dBlue)"/></g>
+    <use href="#hiR" fill="#D6F6FF" opacity=".35"/>
+    <use href="#star" fill="url(#dGold)"/>
+    <use href="#beam" fill="none" stroke="url(#dGold)" stroke-width="10" stroke-linecap="round"/>
+    <use href="#beam" fill="none" stroke="#FFF4CF" stroke-width="2" stroke-linecap="round" opacity=".55" transform="translate(0 -2.5)"/>
+    <use href="#strings" stroke="url(#dGold)" stroke-width="1.8" fill="none"/>
+    <use href="#pans" fill="url(#dGold)"/>
+  </symbol>
+  <symbol id="emL" viewBox="0 0 202 190">
+    <use href="#legL" fill="url(#lBlueIn)"/><use href="#legR" fill="url(#lBlue)"/>
+    <use href="#hiR" fill="#FFFFFF" opacity=".28"/>
+    <use href="#star" fill="url(#lGold)"/>
+    <use href="#beam" fill="none" stroke="url(#lGold)" stroke-width="10" stroke-linecap="round"/>
+    <use href="#beam" fill="none" stroke="#FFF1C2" stroke-width="2" stroke-linecap="round" opacity=".5" transform="translate(0 -2.5)"/>
+    <use href="#strings" stroke="url(#lGold)" stroke-width="1.8" fill="none"/>
+    <use href="#pans" fill="url(#lGold)"/>
+  </symbol>
+  <symbol id="emW" viewBox="0 0 202 190"><g fill="#FFFFFF"><use href="#legL"/><use href="#legR"/><use href="#star"/><use href="#pans"/></g><use href="#beam" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/><use href="#strings" stroke="#fff" stroke-width="1.8" fill="none"/></symbol>
+  <symbol id="emN" viewBox="0 0 202 190"><g fill="#0B1F3A"><use href="#legL"/><use href="#legR"/><use href="#star"/><use href="#pans"/></g><use href="#beam" fill="none" stroke="#0B1F3A" stroke-width="10" stroke-linecap="round"/><use href="#strings" stroke="#0B1F3A" stroke-width="1.8" fill="none"/></symbol>
+</defs>
+</svg>
+
+<div class="wrap">
+  <div class="cover">
+    <svg width="150" height="141"><use href="#emD"/></svg>
+    <div><h1 class="word"><b>A+</b> Huquq</h1><p>Brend pasporti · 1.0 · 2026-yil oktabr</p><p style="color:#E5C46E;font-style:italic;font-family:Marcellus,serif;font-size:17px;margin-top:14px">Milliy sertifikatdan A+ sari ishonchli yo'l</p></div>
+  </div>
+
+  <h2>1. Emblema<small>Ko'k "A" (baho) + oltin shayin va pallalar (huquq) + yulduz (a'lo natija). Vektor — har o'lchamda tiniq.</small></h2>
+  <div class="grid g2">
+    <div class="tile" style="background:var(--navy);color:#fff"><span class="lab">To'q fon · asosiy</span><svg width="200" height="188"><use href="#emD"/></svg></div>
+    <div class="tile" style="background:#fff"><span class="lab">Oq fon</span><svg width="200" height="188"><use href="#emL"/></svg></div>
+  </div>
+
+  <h2>2. Logo (emblema + yozuv)<small>Shrift: Marcellus. "A+" — oltin, "Huquq" — to'q fonda oq, oq fonda siyoh (#0E2340).</small></h2>
+  <div class="grid g2">
+    <div class="tile" style="background:var(--navy);color:#fff"><span class="lab">To'q fon</span><div style="display:flex;align-items:center;gap:14px"><svg width="72" height="68"><use href="#emD"/></svg><span class="word" style="font-size:40px"><span class="a" style="color:#E5C46E">A+</span> Huquq</span></div></div>
+    <div class="tile" style="background:#fff"><span class="lab">Oq fon</span><div style="display:flex;align-items:center;gap:14px"><svg width="72" height="68"><use href="#emL"/></svg><span class="word" style="font-size:40px;color:#0E2340"><span class="a">A+</span> Huquq</span></div></div>
+    <div class="tile" style="background:var(--paper)"><span class="lab">Fil suyagi fon</span><div style="display:flex;align-items:center;gap:14px"><svg width="72" height="68"><use href="#emL"/></svg><span class="word" style="font-size:40px;color:#0E2340"><span class="a">A+</span> Huquq</span></div></div>
+    <div class="tile" style="background:linear-gradient(160deg,#16367A,#0A1C36);color:#fff"><span class="lab">Qirol ko'k gradient</span><div style="display:flex;align-items:center;gap:14px"><svg width="72" height="68"><use href="#emD"/></svg><span class="word" style="font-size:40px"><span class="a" style="color:#E5C46E">A+</span> Huquq</span></div></div>
+  </div>
+
+  <h2>3. Bir rangli versiyalar<small>Hujjat, muhr, suv belgisi, bir rangli bosma uchun.</small></h2>
+  <div class="grid g4">
+    <div class="tile" style="background:var(--navy);min-height:180px"><span class="lab" style="color:#fff">Oq</span><svg width="110" height="104"><use href="#emW"/></svg></div>
+    <div class="tile" style="background:#fff;min-height:180px"><span class="lab">Siyoh</span><svg width="110" height="104"><use href="#emN"/></svg></div>
+    <div class="tile" style="background:var(--gold);min-height:180px"><span class="lab">Oltin ustida</span><svg width="110" height="104"><use href="#emN"/></svg></div>
+    <div class="tile" style="background:var(--blue);min-height:180px"><span class="lab" style="color:#fff">Ko'k ustida</span><svg width="110" height="104"><use href="#emW"/></svg></div>
+  </div>
+
+  <h2>4. Ranglar<small>Har bir rang to'q va oq fonda tekshirilgan (WCAG kontrasti).</small></h2>
+  <div class="grid g4">
+    <div class="sw"><div class="c" style="background:#0B1F3A;color:#fff">Navy</div><div class="t"><b>Tun ko'ki</b><code>#0B1F3A</code> · RGB 11 31 58<br>CMYK 81 47 0 77<br>Asosiy fon, to'q bloklar</div></div>
+    <div class="sw"><div class="c" style="background:#0E2340;color:#fff">Ink</div><div class="t"><b>Siyoh</b><code>#0E2340</code> · RGB 14 35 64<br>CMYK 78 45 0 75<br>Matn va sarlavhalar (oq fonda 15.8:1)</div></div>
+    <div class="sw"><div class="c" style="background:#1F7AE0;color:#fff">Blue</div><div class="t"><b>Brend ko'k</b><code>#1F7AE0</code> · RGB 31 122 224<br>CMYK 86 46 0 12<br>Havola, tugma, emblema (oqda 4.3:1)</div></div>
+    <div class="sw"><div class="c" style="background:#3CC8F0;color:#0B1F3A">Cyan</div><div class="t"><b>Nur feruza</b><code>#3CC8F0</code> · RGB 60 200 240<br>CMYK 75 17 0 6<br>Faqat to'q fonda urg'u (navy’da 8.4:1)</div></div>
+    <div class="sw"><div class="c" style="background:#C9A043;color:#0B1F3A">Gold</div><div class="t"><b>Oltin</b><code>#C9A043</code> · RGB 201 160 67<br>CMYK 0 20 67 21<br>Urg'u, Premium (navy’da 6.8:1)</div></div>
+    <div class="sw"><div class="c" style="background:#E5C46E;color:#0B1F3A">Gold light</div><div class="t"><b>Och oltin</b><code>#E5C46E</code> · RGB 229 196 110<br>To'q fondagi oltin matn (9.8:1)</div></div>
+    <div class="sw"><div class="c" style="background:#8C6A1E;color:#fff">Gold dark</div><div class="t"><b>To'q oltin</b><code>#8C6A1E</code> · RGB 140 106 30<br>Oq fondagi oltin matn (5.0:1)</div></div>
+    <div class="sw"><div class="c" style="background:#F6F3EB;color:#0E2340">Paper</div><div class="t"><b>Fil suyagi</b><code>#F6F3EB</code> · RGB 246 243 235<br>Yorug' fon, ilova foni: <code>#F5F7FA</code></div></div>
+  </div>
+  <p class="note">Oltin gradient (folga): <code>#8C6A1E → #E8CC77 → #B8902F → #F5E3A2 → #9E7B2B</code>. Holat ranglari: to'g'ri <code>#2F7A57</code>, xato <code>#9B2335</code>.</p>
+
+  <h2>5. Kontrast juftliklari<small>Matn qaysi fonda qaysi rangda bo'lishi — chegaralar aniq ajralib turishi uchun.</small></h2>
+  <div class="grid g4">
+    <div class="pair" style="background:#0B1F3A;color:#fff">Oq matn · navy <span class="pill ok" style="margin-left:auto">16.5:1</span></div>
+    <div class="pair" style="background:#0B1F3A;color:#E5C46E">Och oltin · navy <span class="pill ok" style="margin-left:auto">9.8:1</span></div>
+    <div class="pair" style="background:#fff;color:#0E2340;border:1px solid var(--line)">Siyoh · oq <span class="pill ok" style="margin-left:auto">15.8:1</span></div>
+    <div class="pair" style="background:#fff;color:#8C6A1E;border:1px solid var(--line)">To'q oltin · oq <span class="pill ok" style="margin-left:auto">5.0:1</span></div>
+    <div class="pair" style="background:#fff;color:#1F7AE0;border:1px solid var(--line)">Ko'k · oq <span class="pill ok" style="margin-left:auto">4.3:1 katta</span></div>
+    <div class="pair" style="background:#C9A043;color:#0B1F3A">Navy · oltin tugma <span class="pill ok" style="margin-left:auto">6.8:1</span></div>
+    <div class="pair" style="background:#fff;color:#E5C46E;border:1px solid var(--line)">Och oltin · oq <span class="pill bad" style="margin-left:auto">1.7:1 ✕</span></div>
+    <div class="pair" style="background:#0B1F3A;color:#1F7AE0">Ko'k matn · navy <span class="pill bad" style="margin-left:auto">3.9:1 ✕</span></div>
+  </div>
+
+  <h2>6. Xavfsiz masofa va minimal o'lcham</h2>
+  <div class="grid g2">
+    <div class="tile" style="background:#fff"><span class="lab">Xavfsiz masofa = "A" balandligining ¼ qismi</span>
+      <div style="position:relative;padding:30px;outline:1.5px dashed #1F7AE0;outline-offset:0"><div style="display:flex;align-items:center;gap:14px;outline:1px solid #E6EAF0"><svg width="72" height="68"><use href="#emL"/></svg><span class="word" style="font-size:40px;color:#0E2340"><span class="a">A+</span> Huquq</span></div></div></div>
+    <div class="tile" style="background:#fff"><span class="lab">Minimal o'lcham</span>
+      <div style="display:flex;gap:28px;align-items:flex-end;font-size:12px;color:var(--mute);text-align:center"><div><svg width="24" height="23"><use href="#emL"/></svg><br>Emblema 24 px</div><div><div style="display:flex;align-items:center;gap:6px"><svg width="26" height="25"><use href="#emL"/></svg><span class="word" style="font-size:15px;color:#0E2340"><span class="a">A+</span> Huquq</span></div><br>Logo 110 px eni</div></div></div>
+  </div>
+
+  <h2>7. Tipografika</h2>
+  <table>
+    <tr><th>Vazifa</th><th>Shrift</th><th>Namuna</th></tr>
+    <tr><td>Logo va bannerdagi yozuv</td><td>Marcellus 400</td><td class="word" style="font-size:24px"><span class="a">A+</span> Huquq</td></tr>
+    <tr><td>Ilova sarlavhalari</td><td>Inter 800, −2% oraliq</td><td style="font-weight:800;font-size:20px;letter-spacing:-.02em">Bugungi reja</td></tr>
+    <tr><td>Matn, tugmalar, raqamlar</td><td>Inter 400–700, tabular raqamlar</td><td>Kunlik test · 14 / 35</td></tr>
+    <tr><td>Savol matni</td><td>Source Serif 4, 600</td><td style="font-family:Georgia,serif">Viloyat hokimining qarorini kim bekor qiladi?</td></tr>
+  </table>
+
+  <h2>8. Qilinmaydi</h2>
+  <div class="grid g4">
+    <div class="dont"><svg width="90" height="85" style="transform:scaleX(1.5)"><use href="#emL"/></svg><p>Cho'zish / siqish</p></div>
+    <div class="dont"><svg width="90" height="85" style="filter:hue-rotate(140deg)"><use href="#emL"/></svg><p>Ranglarni o'zgartirish</p></div>
+    <div class="dont" style="background:#fff"><svg width="90" height="85"><use href="#emD"/></svg><p>To'q versiyani oq fonga</p></div>
+    <div class="dont" style="background:#F6F7F9"><div style="background:#0B1F3A;border-radius:18px;padding:10px"><svg width="70" height="66"><use href="#emD"/></svg></div><p>Oq fonda kvadrat ichiga olish</p></div>
+  </div>
+</div>
+</body>
+</html>

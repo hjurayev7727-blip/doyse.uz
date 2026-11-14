@@ -1,0 +1,185 @@
+{
+  "domain": "d1",
+  "variant": 1,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasining davlat ramzlari — bayrog‘i, gerbi va madhiyasi qanday tasdiqlanadi?",
+      "options": [
+        "Prezident farmoni bilan tasdiqlanadi",
+        "qonun bilan tasdiqlanadi (davlat himoyasida)",
+        "umumxalq referendumida tasdiqlanadi",
+        "Vazirlar Mahkamasi qarori bilan tasdiqlanadi"
+      ],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 5-moddasiga ko‘ra O‘zbekiston qonun bilan tasdiqlanadigan davlat ramzlariga ega va ular davlat himoyasidadir. Farmon, hukumat qarori yoki referendum ramzlarni tasdiqlash shakli sifatida Konstitutsiyada nazarda tutilmagan.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 5-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Davlat ramzlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida»gi Qonunga ko‘ra konstitutsiyaviy vakolat muddati tugab iste’foga chiqqan eks-Prezident yoshidan qat’i nazar qanday umrbod oylik pul ta’minoti olish huquqiga ega?",
+      "options": [
+        "amaldagi Prezident maoshining 50 foizi",
+        "amaldagi Prezident maoshining 100 foizi",
+        "eng kam ish haqining 70 barobari",
+        "amaldagi Prezident maoshining 70 foizi"
+      ],
+      "answer": {"index": 3},
+      "explanation": "Qonunning 4-moddasiga ko‘ra eks-Prezident amaldagi Prezident oylik mansab maoshining 70 foizi miqdorida umrbod oylik pul ta’minoti oladi. 50 yoki 100 foiz, shuningdek eng kam ish haqiga bog‘langan miqdor qonunda yo‘q; 100 foiz — bu majburiy davlat sug‘urtasi summasi (yillik maoshga teng) bilan adashtirishdir.",
+      "source": "«Prezident faoliyatining asosiy kafolatlari to‘g‘risida»gi Qonun, 4-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 40,
+      "topic": "Eks-Prezident kafolatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Referendum o‘tkazish chegaralari haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) amnistiya va afv etish masalasi referendum predmeti bo‘la olmaydi",
+        "2) butun hududda joriy etilgan favqulodda holat bekor qilinganidan keyin uch oy davomida referendum o‘tkazilmaydi",
+        "3) Davlat budjeti va soliqlar masalasi referendumga qo‘yilishi mumkin",
+        "4) natijalar rasman e’lon qilinganidan olti oy o‘tgach xuddi shunday savolli referendum o‘tkazish mumkin"
+      ],
+      "options": ["1, 3", "1, 2, 4", "1, 2", "2, 3, 4"],
+      "answer": {"index": 2},
+      "explanation": "Referendum to‘g‘risidagi qonunning 2-moddasiga ko‘ra amnistiya va afv etish, shuningdek Davlat budjeti va soliqlar referendum predmeti bo‘la olmaydi (3-fikr xato). 3-moddaga ko‘ra harbiy vaqt yoki favqulodda holat tugaganidan keyin uch oy davomida referendum o‘tkazilmaydi; xuddi shunday savolli referendum esa natijalar e’lon qilinganidan keyin bir yil davomida o‘tkazilmaydi, olti oy emas (4-fikr xato).",
+      "source": "«O‘zbekiston Respublikasining referendumi to‘g‘risida»gi Qonun, 2, 3-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 24,
+      "topic": "Referendum predmeti va cheklovlar"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Qonunchilik palatasi va mahalliy Kengashlarga saylovga tayyorgarlik bosqichlarini Saylov kodeksida belgilangan muddatlariga ko‘ra saylov kunidan eng uzoqdagisidan eng yaqinigacha tartiblang.",
+      "statements": [
+        "1) uchastka saylov komissiyalari tuziladi",
+        "2) hududiy saylov komissiyalari tuziladi",
+        "3) nomzodlarni ro‘yxatga olish tugallanadi",
+        "4) tuman, shahar saylov komissiyalari tuziladi",
+        "5) deputatlikka nomzodlar ko‘rsatish boshlanadi"
+      ],
+      "options": ["2, 4, 5, 1, 3", "4, 2, 5, 1, 3", "2, 4, 1, 5, 3", "2, 5, 4, 1, 3"],
+      "answer": {"index": 0},
+      "explanation": "Hududiy komissiyalar saylovga kamida 80 kun, tuman va shahar komissiyalari kamida 75 kun qolganida tuziladi (SK 19-m.). Nomzod ko‘rsatish 65 kun qolganida boshlanadi (70-m.), uchastka komissiyalari kamida 40 kun qolganida tuziladi (23-m.), ro‘yxatga olish esa 35 kun qolganida tugallanadi (40-m.). Shuning uchun tartib: 2, 4, 5, 1, 3.",
+      "source": "Saylov kodeksi, 19, 23, 40, 70-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Saylovga tayyorgarlik muddatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Quyidagi vakolatlardan qaysilari Oliy Majlis Senatining MUTLAQ vakolatlariga kiradi?",
+      "statements": [
+        "1) Prezident taqdimiga binoan Markaziy bank boshqaruvi raisini tayinlash",
+        "2) Bosh vazir nomzodini ko‘rib chiqish va ma’qullash",
+        "3) Prezident taqdimiga binoan amnistiya to‘g‘risidagi hujjatlarni qabul qilish",
+        "4) Hisob palatasining hisobotini ko‘rib chiqish",
+        "5) Davlat xavfsizlik xizmati raisi lavozimiga nomzod yuzasidan maslahatlashuvlar o‘tkazish"
+      ],
+      "options": ["1, 2, 3", "1, 3, 5", "3, 4, 5", "1, 4, 5"],
+      "answer": {"index": 1},
+      "explanation": "Konstitutsiyaning 95-moddasiga ko‘ra Markaziy bank boshqaruvi raisini tayinlash, amnistiya hujjatlarini qabul qilish va DXX raisi nomzodi bo‘yicha maslahatlashuv Senatning mutlaq vakolatlaridir. Bosh vazir nomzodini ma’qullash va Hisob palatasi hisobotini ko‘rib chiqish esa 94-moddaga ko‘ra Qonunchilik palatasining mutlaq vakolatlari.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 94, 95-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Senatning mutlaq vakolatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Senat 38 yoshli huquqshunos X ni Konstitutsiyaviy sud sudyasi etib sayladi. Qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) X qayta saylanish huquqisiz o‘n yillik muddatga saylanadi",
+        "2) X ning lavozimda bo‘lishining eng yuqori yoshi, qoida tariqasida, 70 yosh",
+        "3) X bir vaqtning o‘zida Senat a’zosi bo‘lishi mumkin",
+        "4) Konstitutsiyaviy sud rais va o‘rinbosarini qo‘shgan holda to‘qqiz nafar sudyadan iborat",
+        "5) X qasamyodni Qonunchilik palatasi majlisida qabul qiladi"
+      ],
+      "options": ["1, 2, 3", "2, 4, 5", "1, 2, 4", "1, 4, 5"],
+      "answer": {"index": 2},
+      "explanation": "Konstitutsiyaviy sud to‘g‘risidagi qonunning 6-moddasiga ko‘ra sud 9 sudyadan iborat, 7-moddasiga ko‘ra sudyalar qayta saylanish huquqisiz 10 yilga saylanadi va eng yuqori yosh, qoida tariqasida, 70 yosh (Konstitutsiya 132-m. ham). Sudya senator bo‘la olmaydi (12-m.), qasamyod esa sudya saylangan Senat majlisida qilinadi (11-m.), Qonunchilik palatasida emas.",
+      "source": "«Konstitutsiyaviy sud to‘g‘risida»gi Konstitutsiyaviy qonun, 6, 7, 11, 12-moddalar; Konstitutsiya, 132-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 36,
+      "topic": "Konstitutsiyaviy sud sudyasi maqomi"
+    },
+    {
+      "type": "single",
+      "difficulty": 3,
+      "stem": "Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 12 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: K — 4 800 000; L — 2 640 000; M — 1 800 000; N — 1 200 000; O — 900 000; P — 660 000. 75 ta mandat qanday taqsimlanadi?",
+      "options": [
+        "K — 32, L — 17, M — 12, N — 8, O — 6",
+        "K — 32, L — 18, M — 12, N — 8, O — 5",
+        "K — 31, L — 18, M — 12, N — 8, O — 6",
+        "K — 32, L — 17, M — 11, N — 8, O — 7"
+      ],
+      "answer": {"index": 0},
+      "explanation": "P (5,5%) 7 foizlik to‘siqdan o‘tmaydi (SK 96¹-m.). Qolganlarning ovozi 11 340 000 : 75 = 151 200 (koeffitsiyent); butun qismlar K 31 (qoldiq 0,746), L 17 (0,460), M 11 (0,905), N 7 (0,937), O 5 (0,952) — jami 71. Qolgan 4 mandat qoldig‘i eng katta O, N, M, K ga beriladi: K 32, L 17, M 12, N 8, O 6.",
+      "source": "Saylov kodeksi, 96, 96¹-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 25,
+      "topic": "Mandatlarni taqsimlash"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Konstitutsiyaga ko‘ra quyidagilardan qaysilari qonunchilik TASHABBUSI huquqiga (qonun loyihasini Qonunchilik palatasiga kiritishga) ega? Qonunchilik TAKLIFI kiritish huquqini bundan farqlang (barcha to‘g‘ri javoblarni belgilang).",
+      "options": [
+        "Vazirlar Mahkamasi",
+        "Oliy Majlis Senati",
+        "Qonunchilik palatasi deputatlari",
+        "Inson huquqlari bo‘yicha vakil (ombudsman)",
+        "Bosh prokuror (o‘z vakolatlari masalalari bo‘yicha)",
+        "saylov huquqiga ega 100 ming fuqaro"
+      ],
+      "answer": {"indexes": [0, 2, 4]},
+      "explanation": "98-moddaning birinchi qismiga ko‘ra qonunchilik tashabbusi huquqiga Prezident, Qoraqalpog‘iston Respublikasi (oliy vakillik organi orqali), QP deputatlari, Vazirlar Mahkamasi, shuningdek o‘z vakolatlari bo‘yicha Konstitutsiyaviy sud, Oliy sud va Bosh prokuror ega. Senat, ombudsman, MSK va kamida 100 ming fuqaro esa 98-moddaning uchinchi qismiga ko‘ra faqat qonunchilik taklifi kiritishga haqli.",
+      "source": "O‘zbekiston Respublikasi Konstitutsiyasi, 98-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 1,
+      "topic": "Qonunchilik tashabbusi"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 25,
+      "topic": "Markaziy saylov komissiyasi",
+      "a": {
+        "stem": "Saylov kodeksiga ko‘ra Markaziy saylov komissiyasi Oliy Majlis palatalari tomonidan necha nafar a’zodan iborat tarkibda tuziladi?",
+        "kind": "number",
+        "accepted": ["9", "to‘qqiz", "to'qqiz", "toqqiz"],
+        "show": "9 nafar",
+        "explanation": "SK 12-moddasiga ko‘ra MSK palatalar tomonidan to‘qqiz nafar a’zodan iborat tarkibda tuziladi va doimiy asosda ishlaydi; a’zolardan biri Qoraqalpog‘iston Respublikasi vakili bo‘ladi.",
+        "source": "Saylov kodeksi, 12-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "MSK Raisi va Rais o‘rinbosarining guvohnomasini kim imzolaydi?",
+        "kind": "text",
+        "accepted": ["prezident", "o‘zbekiston respublikasi prezidenti", "o'zbekiston respublikasi prezidenti", "ozbekiston respublikasi prezidenti", "respublika prezidenti", "o‘zr prezidenti", "o'zr prezidenti"],
+        "show": "O‘zbekiston Respublikasi Prezidenti",
+        "explanation": "SK 12-moddasiga ko‘ra Rais va uning o‘rinbosari guvohnomasini Prezident imzolaydi; MSKning boshqa a’zolari guvohnomasini esa Qonunchilik palatasi Spikeri va Senat Raisi imzolaydi.",
+        "source": "Saylov kodeksi, 12-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 42,
+      "topic": "Davlat tilining qo‘llanilishi",
+      "a": {
+        "stem": "Davlat tili haqidagi qonunga ko‘ra notarial harakatlar davlat tilida amalga oshiriladi. Fuqaro talabiga ko‘ra rasmiylashtirilgan hujjat matni birinchi navbatda qaysi tilda beriladi (imkoniyat bo‘lsa — boshqa maqbul tilda)?",
+        "kind": "text",
+        "accepted": ["rus tili", "rus tilida", "rus", "ruscha"],
+        "show": "rus tilida",
+        "explanation": "Davlat tili haqidagi qonunning 12-moddasiga ko‘ra notarial hujjat matni fuqaro talabiga ko‘ra rus tilida yoki imkoniyat bo‘lganda boshqa maqbul tilda beriladi.",
+        "source": "«Davlat tili haqida»gi Qonun, 12-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Fuqarolarga davlat tilini o‘qitish qanday asosda — pullik yoki bepul — amalga oshiriladi?",
+        "kind": "text",
+        "accepted": ["bepul", "tekin", "bepul amalga oshiriladi", "bepul asosda"],
+        "show": "bepul",
+        "explanation": "Qonunning 4-moddasiga ko‘ra barcha fuqarolarga davlat tilini o‘rganish uchun shart-sharoit yaratiladi va davlat tilini o‘qitish bepul amalga oshiriladi.",
+        "source": "«Davlat tili haqida»gi Qonun, 4-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

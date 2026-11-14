@@ -1,0 +1,411 @@
+{
+ "batch": 71,
+ "questions": [
+  {
+   "id": 858,
+   "type": "open",
+   "stem": "Fuqaroligi bo‘lmagan shaxs boshqacha qanday ataladi? (bir so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Apatrid",
+    "accepted": [
+     "apatrid",
+     "apatridlar"
+    ]
+   },
+   "explanation": "Fuqaroligi bo‘lmagan shaxs — apatrid.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 10-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 876,
+   "type": "open",
+   "stem": "«Konstitutsiya» atamasi qaysi tildan olingan?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Lotin tili (constitutio)",
+    "accepted": [
+     "lotin",
+     "lotincha",
+     "lotin tili",
+     "lotin tilidan"
+    ]
+   },
+   "explanation": "Lotincha constitutio — tuzilish, tuzuk, tartib o‘rnatish. Ilk bor Qadimgi Rim qonunchiligida ishlatilgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1349,
+   "type": "open",
+   "stem": "Dunyo tarixidagi dastlabki konstitutsiya — AQSH konstitutsiyasi qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 787",
+    "accepted": [
+     "1787"
+    ]
+   },
+   "explanation": "1787-yilgi AQSH konstitutsiyasi — dunyodagi dastlabki konstitutsiya.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1361,
+   "type": "open",
+   "stem": "200 yildan ortiq amal qilayotgan AQSH konstitutsiyasiga nechta o‘zgartirish kiritilgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "27",
+    "accepted": [
+     "27"
+    ]
+   },
+   "explanation": "Atigi 27 ta o‘zgartirish — «qattiq» konstitutsiyaga misol.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1470,
+   "type": "open",
+   "stem": "O‘zbekiston Shanxay hamkorlik tashkiloti (SHHT)ga qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2 001",
+    "accepted": [
+     "2001"
+    ]
+   },
+   "explanation": "2001-yil 15-iyunda.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 7-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1624,
+   "type": "open",
+   "stem": "1992-yilgi Konstitutsiya loyihasining umumxalq muhokamasida nechta taklif kelib tushgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "6 000",
+    "accepted": [
+     "6000"
+    ]
+   },
+   "explanation": "Uch oylik muhokamada 6 000 ta taklif; loyihaga 80 dan ortiq tuzatish kiritildi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1649,
+   "type": "open",
+   "stem": "Davlat tuzilishi shakliga ko‘ra O‘zbekiston Konstitutsiyasi qanday konstitutsiya? (bir so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Unitar",
+    "accepted": [
+     "unitar"
+    ]
+   },
+   "explanation": "Yozilgan, xalq tomonidan qabul qilingan, qattiq, respublika, unitar konstitutsiya.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 1754,
+   "type": "open",
+   "stem": "Mustaqil O‘zbekiston Konstitutsiyasi loyihasini tayyorlash uchun necha kishilik komissiya tuzilgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "64",
+    "accepted": [
+     "64"
+    ]
+   },
+   "explanation": "Oliy Kengash sessiyasida 64 kishidan iborat komissiya tuzildi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2064,
+   "type": "open",
+   "stem": "Umumiy tartibda fuqarolikka qabul qilish uchun shaxs O‘zbekistonda uzluksiz necha yil doimiy yashagan bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5",
+    "accepted": [
+     "5"
+    ]
+   },
+   "explanation": "Uzluksiz besh yil; bir yilda jami 183 kungacha chet elda bo‘lish uzluksizlikni buzmaydi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 10-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2195,
+   "type": "open",
+   "stem": "O‘zgartirish kiritish tartibiga ko‘ra O‘zbekiston Konstitutsiyasi qanday konstitutsiya? (bir so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "«Qattiq»",
+    "accepted": [
+     "qattiq"
+    ]
+   },
+   "explanation": "Oddiy qonunlarga qaraganda murakkab tartibda o‘zgartiriladi — «qattiq» konstitutsiya.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 1-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2293,
+   "type": "open",
+   "stem": "ID-karta 16 yoshdan katta fuqarolarga necha yil muddatga beriladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "10",
+    "accepted": [
+     "10"
+    ]
+   },
+   "explanation": "ID-karta: 1 yoshgacha — 2 yil, 1–16 yosh — 5 yil, 16 yoshdan — 10 yil.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 11-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2463,
+   "type": "ordering",
+   "stem": "Huquq normasi elementlarini mantiqiy tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Sanksiya — buzilsa nima bo‘ladi",
+     "Dispozitsiya — nima qilish kerak",
+     "Gipoteza — qanday sharoitda"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "Norma mantiqiy zanjiri: shart → qoida → javobgarlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": false
+  },
+  {
+   "id": 2488,
+   "type": "open",
+   "stem": "O‘zbekiston BMTga qaysi yilda a’zo bo‘lgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 992",
+    "accepted": [
+     "1992"
+    ]
+   },
+   "explanation": "1992-yil 2-martda.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 7-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2578,
+   "type": "open",
+   "stem": "1992-yil 8-dekabrda qabul qilingan Konstitutsiya nechta moddadan iborat edi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "128",
+    "accepted": [
+     "128"
+    ]
+   },
+   "explanation": "Muqaddima, 6 bo‘lim, 26 bob va 128 modda.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2584,
+   "type": "open",
+   "stem": "O‘zbek tiliga davlat tili maqomi qaysi yilda berilgan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 989",
+    "accepted": [
+     "1989"
+    ]
+   },
+   "explanation": "1989-yil 21-oktabrda «Davlat tili to‘g‘risida»gi qonun qabul qilingan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 4-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2613,
+   "type": "open",
+   "stem": "Yangi tahrir referendumga chiqarilishidan oldin loyiha bo‘yicha qancha taklif kelib tushgan? (… mingdan ortiq)",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "220 000",
+    "accepted": [
+     "220000"
+    ]
+   },
+   "explanation": "220 mingdan ortiq taklif kelib tushgan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 2970,
+   "type": "open",
+   "stem": "Yangi konstitutsiyani yaratishga asos bo‘lgan Mustaqillik deklaratsiyasi qaysi yilda qabul qilingan?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 990",
+    "accepted": [
+     "1990"
+    ]
+   },
+   "explanation": "1990-yil 20-iyunda qabul qilingan.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 2-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  },
+  {
+   "id": 3023,
+   "type": "open",
+   "stem": "Huquqqa, qonunlarga salbiy, ularni inkor qiluvchi, hurmatsiz munosabat qanday ataladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Huquqiy nigilizm",
+    "accepted": [
+     "huquqiy nigilizm",
+     "nigilizm"
+    ]
+   },
+   "explanation": "Huquqiy nigilizm — huquqiy madaniyatning aksi.",
+   "source_note": "9-sinf «Davlat va huquq asoslari» darsligi, 3-dars",
+   "difficulty": 2,
+   "document_id": null,
+   "pool": "practice",
+   "doc": null,
+   "lockType": true
+  }
+ ]
+}

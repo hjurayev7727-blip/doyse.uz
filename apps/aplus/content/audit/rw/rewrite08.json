@@ -1,0 +1,1354 @@
+{
+ "batch": 8,
+ "items": [
+  {
+   "id": 3215,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 1-fikr (16¹-modda) rewrite00 dagi 739-savol bilan takror edi. 16⁴ va 17-moddalarning amaldagi (O‘RQ-976) tahririga ko‘ra 5 ta fikrga qayta yozildi, qiyinlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16⁴, 17-moddalari) Xalq deputatlari viloyat Kengashining sessiyalari va Kengash raisini muddatidan ilgari lavozimidan ozod qilish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kengash sessiyalari zaruratga qarab, har chorakda kamida bir marta chaqiriladi.",
+      "2) Yangi saylangan Kengashning birinchi sessiyasini tegishli hududiy saylov komissiyasining raisi ochib beradi.",
+      "3) Sessiya, agar unda jami deputatlarning kamida yarmi ishtirok etsa, vakolatli hisoblanadi.",
+      "4) Kengash raisini muddatidan ilgari ozod qilish masalasi deputatlar umumiy sonining kamida to‘rtdan bir qismidan iborat guruh taklifiga binoan ko‘riladi.",
+      "5) Kengash raisini muddatidan ilgari ozod qilish to‘g‘risidagi qaror deputatlar umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan qabul qilinadi."
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: sessiyalar «zaruratga qarab, har chorakda kamida bir marta chaqiriladi»; birinchi sessiyani «tegishli hududiy… saylov komissiyasi raisi ochib beradi». 16⁴-modda: rais «deputatlari umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan» qabul qilingan qaror bilan ozod qilinadi. 3-fikr xato: sessiya jami deputatlarning kamida uchdan ikki qismi (yarmi emas) ishtirok etsa vakolatli. 4-fikr xato: masala deputatlarning kamida uchdan bir (to‘rtdan bir emas) qismidan iborat guruh taklifi bilan ko‘riladi.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun, 16⁴, 17-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/112170 16⁴-modda: «…Кенгаш депутатлари умумий сонининг учдан икки қисмидан кўпроғининг овози…», «…камида учдан бир қисмидан иборат депутатлар гуруҳининг таклифига биноан…»; 17-modda: «…ҳар чоракда камида бир марта чақирилади», «…башарти унда жами депутатларнинг камида учдан икки қисми иштирок этса, ваколатли ҳисобланади»."
+  },
+  {
+   "id": 3303,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; oson savol. Shu moddaning tuman hokimi hisobdorligi haqidagi qismiga qayta yozildi, chalg‘ituvchilar viloyat hokimiga oid normadan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Tuman hokimi kimlar oldida hisobdor?",
+    "payload": {
+     "options": [
+      "Prezident va tuman Kengashi oldida",
+      "yuqori turuvchi hokim va tuman Kengashi oldida",
+      "Vazirlar Mahkamasi va viloyat Kengashi oldida",
+      "viloyat hokimi va viloyat Kengashi oldida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-moddaning ikkinchi qismi: «Viloyat hokimi, Toshkent shahar hokimi O‘zbekiston Respublikasi Prezidenti va tegishli xalq deputatlari Kengashi oldida hisobdordirlar. Tuman, shahar hokimi yuqori turuvchi hokim va tegishli xalq deputatlari Kengashi oldida hisobdordir.» Prezident oldida hisobdorlik viloyat va Toshkent shahar hokimlariga tegishli. Vazirlar Mahkamasi oldida hisobdorlik moddada yo‘q. Viloyat Kengashi oldida tuman hokimi hisobdor emas — u tegishli (tuman) Kengashi oldida hisobdor.",
+    "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi Qonun, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/112170 1-modda: «Туман, шаҳар ҳокими юқори турувчи ҳоким ва тегишли халқ депутатлари Кенгаши олдида ҳисобдордир.»"
+  },
+  {
+   "id": 3049,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «X» shartli nom. Kazus aniq ism bilan qayta tuzildi, fikrlar 6, 7, 11, 12-moddalarning amaldagi matniga bog‘landi (sud tarkibi haqidagi oson fikr o‘rniga saylov ko‘pchiligi va qo‘shimcha faoliyat qo‘shildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 6, 7, 11, 12-moddalari) Senat Prezidentning taqdimiga binoan 38 yoshli huquqshunos Sardor Aliyevni Konstitutsiyaviy sud sudyasi etib sayladi. Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sardor Aliyev qayta saylanish huquqisiz o‘n yillik muddatga saylangan.",
+      "2) U Senat a’zolari umumiy sonining kamida uchdan ikki qismi ovozini olgan taqdirdagina saylangan hisoblanadi.",
+      "3) Sardor Aliyev qasamyodni o‘zi saylangan Senat majlisida qiladi.",
+      "4) Sudya bo‘lgach, u haq to‘lanadigan pedagogik faoliyat bilan shug‘ullanishi mumkin.",
+      "5) Sudya bo‘lgach, u siyosiy partiyaga a’zoligini saqlab qolishi mumkin."
+     ],
+     "options": [
+      "1, 2, 5",
+      "3, 4, 5",
+      "2, 3, 4",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "7-modda: «Konstitutsiyaviy sudning sudyalari qayta saylanish huquqisiz o‘n yillik muddatga saylanadi.» 11-modda: qasamyod «Senatning mazkur sudya saylangan majlisida qilinadi». 12-modda sudyaga faqat ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan faoliyatni taqiqlaydi, demak pullik pedagogik faoliyat mumkin. 2-fikr xato: 6-moddaga ko‘ra Senat a’zolari umumiy sonining ko‘pchilik (uchdan ikki emas) ovozi yetarli. 5-fikr xato: sudya siyosiy partiya a’zosi bo‘lishi mumkin emas (12-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 6, 7, 11, 12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 6-modda: «Сенат аъзолари умумий сонининг кўпчилик овозини олган шахс сайланган ҳисобланади»; 7-modda: «…қайта сайланиш ҳуқуқисиз ўн йиллик муддатга сайланади»; 11-modda: «…Сенатнинг мазкур судья сайланган мажлисида қилинади»; 12-modda: «…сиёсий партиянинг аъзоси бўлиши… илмий, ижодий ва педагогик фаолиятдан ташқари…»"
+  },
+  {
+   "id": 3166,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda yo‘q, «QP» qisqartmasi va kasr ko‘rinishi noaniq. Stem modda bilan, variantlar to‘liq nom bilan qayta yozildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 27-moddasi) Quyidagilardan qaysilari Konstitutsiyaviy sudga murojaat qilish huquqiga ega? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "Oliy Majlisning Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani)",
+      "Qonunchilik palatasi deputatlari umumiy sonining kamida to‘rtdan bir qismidan iborat guruh",
+      "senatorlar umumiy sonining kamida beshdan bir qismidan iborat guruh",
+      "xalq deputatlari Toshkent shahar Kengashi",
+      "Hisob palatasi",
+      "Markaziy saylov komissiyasi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      1,
+      4
+     ]
+    },
+    "explanation": "27-moddada murojaat subyektlari qatorida «Bola huquqlari bo‘yicha vakili (Bolalar ombudsmani)», «Qonunchilik palatasi deputatlari umumiy sonining kamida to‘rtdan bir qismidan iborat deputatlar guruhi» va «Hisob palatasi» sanab o‘tilgan. Senatorlar guruhi uchun ham chegara to‘rtdan bir qism, beshdan bir emas. Mahalliy Kengashlardan faqat Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi ro‘yxatda bor, Toshkent shahar Kengashi yo‘q. Markaziy saylov komissiyasi ham 27-moddada nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 27-modda: «…Бола ҳуқуқлари бўйича вакили (Болалар омбудсмани); …Қонунчилик палатаси депутатлари умумий сонининг камида тўртдан бир қисмидан иборат депутатлар гуруҳи; Сенат аъзолари умумий сонининг камида тўртдан бир қисмидан иборат сенаторлар гуруҳи; …Ҳисоб палатаси…»"
+  },
+  {
+   "id": 3207,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «S.» shartli ism. Kazus to‘liq ism bilan, 38, 69, 72, 86-moddalar bo‘yicha 5 ta fikrga qayta yozildi (ovozlar tengligi va kuchga kirish payti qo‘shildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 38, 69, 72, 86-moddalari) Fuqaro Sanjar Qodirovning ishi bo‘yicha sudda ko‘rib chiqish tugagan, himoyaning barcha boshqa vositalaridan foydalanilgan. U o‘ziga nisbatan qo‘llanilgan qonun Konstitutsiyaga zid deb hisoblaydi. Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sanjar Qodirov shikoyatni sudda ishni ko‘rib chiqish tugagan kundan e’tiboran bir yildan kechiktirmay berishi kerak.",
+      "2) Ish Konstitutsiyaviy sudning kamida besh nafar sudyasi ishtirok etgan sud majlisida ko‘rilishi mumkin.",
+      "3) Ovozlar teng bo‘linib qolsa, raislik qiluvchining ovozi hal qiluvchi hisoblanadi.",
+      "4) Ko‘pchilik fikriga qo‘shilmagan sudyaning alohida fikri qaror bilan birga e’lon qilinadi.",
+      "5) Konstitutsiyaviy sudning qarori u qabul qilingan kundan e’tiboran kuchga kiradi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "86-modda: shikoyat «sudda ishni ko‘rib chiqish tugagan kundan e’tiboran bir yildan kechiktirmay beriladi». 38-modda: sud majlisi «kamida besh nafar sudyasi ishtirok etgan taqdirda» vakolatli. 69-modda: «Ovozlar teng bo‘linib qolgan taqdirda, raislik qiluvchining ovozi hal qiluvchi hisoblanadi.» 4-fikr xato: alohida fikr yopiq konvertda ishga qo‘shiladi va e’lon qilinmaydi (69-modda). 5-fikr xato: qaror qabul qilingan kundan emas, rasmiy e’lon qilingan kundan kuchga kiradi (72-modda).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 38, 69, 72, 86-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 86-modda: «…бир йилдан кечиктирмай берилади»; 38-modda: «…камида беш нафар судьяси иштирок этган тақдирда ваколатли»; 69-modda: «Овозлар тенг бўлиниб қолган тақдирда, раислик қилувчининг овози ҳал қилувчи…», «алоҳида фикр ёпиқ конвертда… эълон қилинмайди»; 72-modda: «…расмий эълон қилинган кундан эътиборан кучга киради»."
+  },
+  {
+   "id": 3367,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. Moslashtirish mazmuni to‘g‘ri; stemga modda qo‘shildi va izoh amaldagi matn iqtibosi bilan to‘ldirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 67-moddasi) Konstitutsiyaviy sudning quyidagi to‘xtamlarini ularning shakli bilan moslashtiring: I — qaror; II — xulosa; III — ajrim.",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiya normasiga rasmiy sharh berish to‘g‘risidagi ish bo‘yicha yakuniy to‘xtam",
+      "2) referendumga chiqarilayotgan masalaning Konstitutsiyaga muvofiqligi to‘g‘risidagi to‘xtam",
+      "3) murojaatni ko‘rib chiqish uchun qabul qilish to‘g‘risidagi to‘xtam",
+      "4) Qoraqalpog‘iston Respublikasi qonunining O‘zbekiston Respublikasi qonuniga muvofiqligi to‘g‘risidagi to‘xtam",
+      "5) Prezident farmonining Konstitutsiyaga muvofiqligi to‘g‘risidagi yakuniy to‘xtam"
+     ],
+     "options": [
+      "I – 1, 5; II – 2, 4; III – 3",
+      "I – 1, 2; II – 4, 5; III – 3",
+      "I – 5; II – 1, 2, 4; III – 3",
+      "I – 1, 5; II – 4; III – 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "67-modda: normativ-huquqiy hujjatning Konstitutsiyaga muvofiqligi hamda Konstitutsiya va qonunlar normalariga sharh berish bo‘yicha yakuniy to‘xtamlar «qaror deb nomlanadi»; boshqa masalalar bo‘yicha yakuniy to‘xtam «xulosa deb nomlanadi»; protsessual masalalar bo‘yicha sud «ajrim qabul qiladi». Shuning uchun sharh (1) va Prezident farmoni (5) — qaror. Referendumga chiqariladigan masala (83¹-modda) va Qoraqalpog‘iston qonuni (84-modda) bo‘yicha — xulosa. Murojaatni qabul qilish to‘g‘risida ajrim chiqariladi (33-modda); shuning uchun 2-ni qarorga yoki ajrimga qo‘shgan variantlar xato.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 33, 67, 83¹, 84-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 67-modda: «…якуний тўхтамлари қарор деб номланади… якуний тўхтами хулоса деб номланади… процессуал масалалари бўйича Конституциявий суд ажрим қабул қилади»; 33-modda: «Мурожаатни кўриб чиқиш учун қабул қилиш тўғрисида Конституциявий суд ажрим чиқаради»."
+  },
+  {
+   "id": 3389,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. Stem 83-moddaga bog‘lanib, ish turi to‘liq nomlandi; javob formati saqlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 83-moddasi) Senat ma’qullagan konstitutsiyaviy qonun Prezident imzolaguniga qadar Konstitutsiyaga muvofiqligini aniqlash uchun Konstitutsiyaviy sudga yuborildi. Sud tegishli hujjatlar olingan kundan e’tiboran necha kundan kechiktirmay qaror qabul qilishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15",
+     "accepted": [
+      "15",
+      "15 kun",
+      "o‘n besh",
+      "o‘n besh kun",
+      "o'n besh"
+     ]
+    },
+    "explanation": "83-moddaning oxirgi qismi: «Ushbu moddada nazarda tutilgan ishlar bo‘yicha Konstitutsiyaviy sud tegishli hujjatlar olingan kundan e’tiboran o‘n besh kundan kechiktirmay qaror qabul qiladi.» Bu qoida Prezident imzolaguniga qadar konstitutsiyaviy qonunlar va ratifikatsiya qilinadigan xalqaro shartnomalarga tatbiq etiladi. Qarorlarni e’lon qilish uchun belgilangan uch kunlik muddat (72-modda) bilan adashtirmaslik kerak.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 83-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 83-modda: «…тегишли ҳужжатлар олинган кундан эътиборан ўн беш кундан кечиктирмай қарор қабул қилади»."
+  },
+  {
+   "id": 3390,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; qaysi sudning qarori ekani aniq emas edi. 73-moddaga bog‘langan kazusga qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 73-moddasi) Konstitutsiyaviy sud vazirlikning buyrug‘ini Konstitutsiyaga muvofiq emas deb topdi. Vazirlik o‘z hujjatini sud qarori asosida necha oydan kechiktirmay Konstitutsiyaga muvofiqlashtirishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "1",
+     "accepted": [
+      "1",
+      "1 oy",
+      "bir",
+      "bir oy"
+     ]
+    },
+    "explanation": "73-moddaning uchinchi qismi: hujjatni qabul qilgan davlat organi «o‘z hujjatini Konstitutsiyaviy sudning qarori asosida bir oydan kechiktirmay… Konstitutsiyasiga muvofiqlashtirishi kerak». To‘rtinchi qismga ko‘ra shu hujjat asosida qarorlar qabul qilgan organlar ham ularni bir oy ichida qayta ko‘rib chiqadi. Konstitutsiyaga muvofiq emas deb topilgan hujjat yoki uning qismi esa amal qilishini tugatadi (73-moddaning ikkinchi qismi).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 73-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5391934 73-modda: «…ўз ҳужжатини Конституциявий суднинг қарори асосида бир ойдан кечиктирмай… мувофиқлаштириши керак»."
+  },
+  {
+   "id": 3539,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. 14, 15-moddalar bo‘yicha 5 ta fikrga kengaytirildi (ko‘zdan kechirish taqiqi qo‘shildi), xato fikrlar bitta shart bilan buzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 14, 15-moddalari) Konstitutsiyaviy sud sudyasining daxlsizligi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sudya Konstitutsiyaviy sudning roziligisiz jinoiy yoki ma’muriy javobgarlikka tortilishi mumkin emas.",
+      "2) Sudyaga nisbatan jinoyat ishi faqat Bosh prokuror tomonidan qo‘zg‘atilishi mumkin.",
+      "3) Sudyaga nisbatan qamoqqa olish ehtiyot chorasi har qanday qasddan jinoyat ayblovida qo‘llanilishi mumkin.",
+      "4) Sudyaning vakolatlari to‘xtatib turilganda (qamoqqa olish tanlanmagan bo‘lsa) unga ish haqi to‘lash ham to‘xtatiladi.",
+      "5) Sudyaning shaxsiy ashyolari va bagajini ko‘zdan kechirishga yo‘l qo‘yilmaydi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: sudya «Konstitutsiyaviy sudning roziligisiz jinoiy yoki ma’muriy javobgarlikka tortilishi… mumkin emas»; jinoyat ishi «faqat… Bosh prokurori tomonidan qo‘zg‘atilishi mumkin»; sudyaning shaxsiy ashyolari, bagaji, transporti, uy-joyini ko‘zdan kechirishga yo‘l qo‘yilmaydi. 3-fikr xato: qamoqqa olish faqat o‘ta og‘ir jinoyat yoki odam o‘limiga sabab bo‘lgan boshqa qasddan jinoyat ayblovida qo‘llaniladi. 4-fikr xato: 15-moddaga ko‘ra vakolatlarni to‘xtatib turish ish haqi to‘lashni to‘xtatib turishga olib kelmaydi (qamoqqa olish tanlangan hol bundan mustasno).",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy qonun, 14, 15-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 14-modda: «…Конституциявий суднинг розилигисиз жиноий ёки маъмурий жавобгарликка тортилиши… мумкин эмас», «…ўта оғир жиноят ёхуд одамнинг ўлимига сабаб бўлган бошқа қасддан жиноят…», «…фақат… Бош прокурори томонидан қўзғатилиши мумкин»; 15-modda: «…иш ҳақи тўлашнинг тўхтатиб турилишига олиб келмайди»."
+  },
+  {
+   "id": 3331,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. 25¹-moddaning amaldagi (O‘RQ-1077, 2025) tahriri bo‘yicha variantlar yangilandi: «parlament so‘rovi» bo‘yicha davriylik buzilgan chalg‘ituvchi va alohida fikr huquqi qo‘shildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 25¹-moddasi) O‘zini parlamentdagi muxolifat deb e’lon qilgan fraksiya fraksiyalar uchun nazarda tutilgan vakolatlar bilan bir qatorda qaysi huquqlarga ega? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "o‘z vakillari bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallashi",
+      "«hukumat soati» doirasida yilning har choragida kamida bitta masala kiritish",
+      "Qonunchilik palatasi Spikeri o‘rinbosari lavozimini kafolatli egallash",
+      "Senat rad etgan qonun bo‘yicha kelishuv komissiyasida o‘z vakillarining kafolatli ishtirok etishi",
+      "parlament so‘rovini yuborish to‘g‘risida yilning har oyida kamida bitta masala kiritish",
+      "muhokama etilayotgan masalalar yuzasidan alohida fikrini palata majlisi bayonnomasiga kiritish"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      1,
+      3,
+      5
+     ]
+    },
+    "explanation": "25¹-moddaning beshinchi qismi muxolifat fraksiyasiga: «bir nafar qo‘mita raisi va ikki nafar qo‘mita raisi o‘rinbosari lavozimlarini kafolatli egallashi», alohida fikrni majlis bayonnomasiga kiritish, «hukumat soati» doirasida «yilning har choragida kamida bitta masala» kiritish va kelishuv komissiyasida kafolatli ishtirok etish huquqlarini beradi. Parlament so‘rovi bo‘yicha ham masala har oyda emas, har chorakda kamida bitta kiritiladi. Spiker o‘rinbosari lavozimini kafolatli egallash moddada nazarda tutilmagan.",
+    "source_note": "“Oliy Majlisning Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun, 25¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51961 25¹-modda: «…бир нафар қўмита раиси ва икки нафар қўмита раиси ўринбосари лавозимларини кафолатли эгаллаши; …ўзининг алоҳида фикрини… баённомасига киритиш; …(«ҳукумат соати») доирасида йилнинг ҳар чорагида камида битта масала киритиш; парламент сўровини юбориш тўғрисида… йилнинг ҳар чорагида камида битта масала киритиш; Сенат томонидан рад этилган қонун бўйича келишув комиссиясида… кафолатли иштирок этиши»."
+  },
+  {
+   "id": 3499,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan berilmagan. 24-moddaga bog‘langan kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 24-moddasi) Qonunchilik palatasiga bitta siyosiy partiyadan to‘rt nafar deputat saylandi. Ular fraksiya tuzmoqchi, lekin buning uchun Qonunchilik palatasining kamida necha nafar deputati kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "5",
+     "accepted": [
+      "5",
+      "besh",
+      "5 nafar",
+      "besh nafar"
+     ]
+    },
+    "explanation": "24-moddaning birinchi qismi (2023-yil 18-dekabrdagi O‘RQ-883 tahriri): «Qonunchilik palatasining kamida besh nafar deputati fraksiya tuzish huquqiga ega.» Demak, to‘rt nafar deputat fraksiya tuza olmaydi. Fraksiya ro‘yxatdan o‘tishi kerak va palata uning tuzilganligi to‘g‘risida qaror qabul qiladi. Avvalgi tahrirdagi yuqoriroq chegara bilan adashtirmaslik kerak.",
+    "source_note": "“Oliy Majlisning Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 24-modda: «Қонунчилик палатасининг камида беш нафар депутати фракция тузиш ҳуқуқига эга.»"
+  },
+  {
+   "id": 3500,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. 31-moddaga bog‘lanib, qaror qabul qilish ko‘pchiligi bilan farqlanadigan aniq savolga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 31-moddasi) Senat rad etgan qonun bo‘yicha kelishuv komissiyasining xulosasi Qonunchilik palatasiga taqdim etildi. Palata komissiya takliflarini xulosa taqdim etilgan kundan e’tiboran necha kun ichida ko‘rib chiqib, qaror qabul qilishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "10 kun",
+      "o‘n",
+      "o‘n kun",
+      "o'n"
+     ]
+    },
+    "explanation": "31-moddaning birinchi qismi: «Qonunchilik palatasi kelishuv komissiyasining xulosasi taqdim etilgan kundan e’tiboran o‘n kun ichida uning takliflarini ko‘rib chiqishi va qaror qabul qilishi kerak.» Qaror deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi. Agar palata qonunni avvalgi tahririda deputatlar umumiy sonining uchdan ikki qismi ovozi bilan yana ma’qullasa, qonun Oliy Majlis tomonidan qabul qilingan hisoblanadi.",
+    "source_note": "“Oliy Majlisning Qonunchilik palatasi to‘g‘risida”gi Konstitutsiyaviy qonun, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51961 31-modda: «…келишув комиссиясининг хулосаси тақдим этилган кундан эътиборан ўн кун ичида унинг таклифларини кўриб чиқиши ва қарор қабул қилиши керак»."
+  },
+  {
+   "id": 3211,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 5 ta fikrga kengaytirildi (birinchi majlisni chaqiruvchi organ qo‘shildi), xato fikrlar bitta organ/asos bilan buzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2, 6, 10-moddalari) Senat va senatorlar to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Senatda doimiy asosda ishlovchi senatorlar soni yigirma besh nafargacha bo‘lgan miqdorda belgilanadi.",
+      "2) Senatning navbatdan tashqari majlisi senatorlar umumiy sonining kamida uchdan bir qismi taklifiga binoan chaqirilishi mumkin.",
+      "3) Senatda hududiy mansublikka ko‘ra guruhlar tuzishga yo‘l qo‘yiladi.",
+      "4) Senat majlislari oralig‘idagi davrda senatorni jinoiy javobgarlikka tortishga Senat Raisi rozilik beradi.",
+      "5) Senatning birinchi majlisi Markaziy saylov komissiyasi tomonidan chaqiriladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "6-modda: «Senatda doimiy asosda ishlovchi senatorlarning soni yigirma besh nafargacha bo‘lgan miqdorda belgilanadi.» 10-modda: navbatdan tashqari majlis Prezident, Senat Raisi yoki «Senat a’zolari umumiy sonining kamida uchdan bir qismi taklifiga binoan» chaqiriladi; birinchi majlisni Markaziy saylov komissiyasi chaqiradi. 3-fikr xato: 2-moddaga ko‘ra Senatda hududiy mansublikka ko‘ra guruhlar tuzishga yo‘l qo‘yilmaydi. 4-fikr xato: majlislar oralig‘ida rozilikni Senat Raisi emas, Senat Kengashi beradi (6-modda).",
+    "source_note": "“Oliy Majlisning Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 2, 6, 10-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/51799 2-modda: «Сенатда ҳудудий мансубликка кўра… гуруҳлар тузишга йўл қўйилмайди»; 6-modda: «…Сенат мажлислари оралиғидаги даврда эса, Сенат Кенгашининг розилигисиз…», «…йигирма беш нафаргача…»; 10-modda: «Сенатнинг биринчи мажлиси… Марказий сайлов комиссияси томонидан чақирилади», «…камида учдан бир қисми таклифига биноан…»."
+  },
+  {
+   "id": 3279,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. 2-moddaga bog‘lanib, tayinlash subyekti va mezoni aniq ko‘rsatildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 2-moddasi) Fan, san’at, adabiyot, ishlab chiqarish sohasida hamda davlat va jamiyat faoliyatining boshqa tarmoqlarida katta amaliy tajribaga ega bo‘lgan va alohida xizmat ko‘rsatgan eng obro‘li fuqarolar orasidan Prezident Senatning necha nafar a’zosini tayinlaydi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "9",
+     "accepted": [
+      "9",
+      "9 nafar",
+      "to‘qqiz",
+      "to‘qqiz nafar",
+      "to'qqiz"
+     ]
+    },
+    "explanation": "2-moddaning uchinchi qismi: «Senatning to‘qqiz nafar a’zosi… eng obro‘li fuqarolar orasidan O‘zbekiston Respublikasi Prezidenti tomonidan tayinlanadi.» Qolgan senatorlar Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan teng miqdorda — to‘rt kishidan saylanadi. Shuning uchun «4» javobi saylanadigan senatorlarga tegishli.",
+    "source_note": "“Oliy Majlisning Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51799 2-modda: «Сенатнинг тўққиз нафар аъзоси… Ўзбекистон Республикаси Президенти томонидан тайинланади.»"
+  },
+  {
+   "id": 3280,
+   "action": "rewrite",
+   "reason": "2-moddadagi senatorlar sonini so‘rab, 3279 bilan bir moddaga tushgan edi. Shu qonunning 10-moddasiga (Senat majlislarining eng kam soni) qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Senati to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy qonunining 10-moddasi) Senat mazkur kalendar yilida ikki marta majlis o‘tkazdi. Qonunga ko‘ra Senat majlislari zaruratga qarab, lekin yiliga kamida necha marta o‘tkazilishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "3",
+     "accepted": [
+      "3",
+      "uch",
+      "3 marta",
+      "uch marta"
+     ]
+    },
+    "explanation": "10-moddaning ikkinchi qismi: «Senat majlislari zaruratga qarab, lekin yiliga kamida uch marta o‘tkaziladi.» Demak, yil davomida yana kamida bitta majlis o‘tkazilishi kerak. Birinchi majlis Senat tarkib topganidan keyin bir oydan kechiktirmay Markaziy saylov komissiyasi tomonidan chaqiriladi.",
+    "source_note": "“Oliy Majlisning Senati to‘g‘risida”gi Konstitutsiyaviy qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/51799 10-modda: «Сенат мажлислари заруратга қараб, лекин йилига камида уч марта ўтказилади.»"
+  },
+  {
+   "id": 3171,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 3-moddaga bog‘langan kazus shakliga keltirildi; 3172 bilan bir moddadagi takror bartaraf etildi (3172 boshqa moddaga ko‘chirildi).",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Aholisi 5 800 kishi bo‘lgan, sanoat korxonalari va rivojlangan infratuzilmaga ega shaharchani tuman bo‘ysunuvidagi shahar toifasiga kiritish taklif qilindi. Qonunga ko‘ra tuman bo‘ysunuvidagi shahar aholisining soni, qoida tariqasida, kamida necha kishi bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "7000",
+     "accepted": [
+      "7000",
+      "7 000",
+      "yetti ming",
+      "7 ming",
+      "7000 kishi",
+      "7 000 kishi"
+     ]
+    },
+    "explanation": "3-modda: tuman bo‘ysunuvidagi shaharlar — «aholisining soni, qoida tariqasida, kamida yetti ming kishi bo‘lgan, sanoat korxonalariga va rivojlangan infratuzilmaga ega bo‘lgan aholi punktlari». Ikki ming kishi — shaharcha, yigirma ming — shahardagi tuman, o‘ttiz ming — viloyat bo‘ysunuvidagi shahar uchun belgilangan ko‘rsatkich. Shuning uchun 5 800 kishilik aholi punkti qoida tariqasida bu mezonga javob bermaydi.",
+    "source_note": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4973063 3-modda: «туман бўйсунувидаги шаҳарлар — аҳолисининг сони, қоида тариқасида, камида етти минг киши бўлган…»"
+  },
+  {
+   "id": 3172,
+   "action": "rewrite",
+   "reason": "3171 va 3420 bilan bir moddadagi (3-modda, aholi soni) takror. Shu qonunning 14-moddasiga (komissiya xulosasi muddati) qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Ma’muriy-hududiy tuzilish masalalari bo‘yicha komissiyaga yangi tuman tuzish haqidagi iltimosnoma kelib tushdi. Komissiya uni, umumiy qoidaga ko‘ra, necha oy ichida ko‘rib chiqadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "1",
+     "accepted": [
+      "1",
+      "1 oy",
+      "bir",
+      "bir oy"
+     ]
+    },
+    "explanation": "14-moddaning birinchi qismi: «Komissiya ma’muriy-hududiy tuzilish masalalari bo‘yicha kelib tushgan taklifni yoki iltimosnomani bir oy ichida ko‘rib chiqadi.» Alohida hollarda xulosa tayyorlash muddati komissiyani tashkil etgan davlat organlarining qarori bilan yana bir oydan ko‘p bo‘lmagan muddatga uzaytirilishi mumkin. Ijobiy xulosa qaror qabul qilishga vakolatli organga, salbiy xulosa esa materiallar bilan birga iltimosnoma tayyorlagan organga qaytariladi.",
+    "source_note": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi Qonun, 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4973063 14-modda: «Комиссия… келиб тушган таклифни ёки илтимосномани бир ой ичида кўриб чиқади.»"
+  },
+  {
+   "id": 3391,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 18-moddaga bog‘langan kazusga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Samarqand viloyati hokimi viloyat tarkibida yangi tuman tuzish haqidagi iltimosnomani Vazirlar Mahkamasiga kiritdi. Vazirlar Mahkamasi iltimosnomani kelib tushganidan keyin necha kun ichida ko‘rib chiqib, uni ma’qullashi yoki rad etishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "30",
+     "accepted": [
+      "30",
+      "30 kun",
+      "o‘ttiz",
+      "o‘ttiz kun",
+      "o'ttiz"
+     ]
+    },
+    "explanation": "18-moddaning uchinchi qismi: Vazirlar Mahkamasi hokimning iltimosnomasini «iltimosnoma kelib tushganidan keyin o‘ttiz kun ichida ko‘rib chiqadi va uni ma’qullaydi yoki rad etadi». Ma’qullangan taqdirda taklif va palatalar qarorlari loyihalari o‘n kun ichida tayyorlanadi. Tumanni tuzishning o‘zi Vazirlar Mahkamasining taklifiga ko‘ra Oliy Majlis tomonidan amalga oshiriladi.",
+    "source_note": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4973063 18-modda: «…илтимосномасини илтимоснома келиб тушганидан кейин ўттиз кун ичида кўриб чиқади ва уни маъқуллайди ёки рад этади»."
+  },
+  {
+   "id": 3392,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, qaysi iltimosnoma ekani aniq emas edi. 18-moddaning to‘rtinchi qismiga bog‘lanib aniqlashtirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Vazirlar Mahkamasi Toshkent shahar hokimining shahar tarkibida yangi tuman tuzish haqidagi iltimosnomasini ma’qulladi. Shundan so‘ng Vazirlar Mahkamasi tuman tuzish to‘g‘risidagi taklifni hamda Qonunchilik palatasi va Senat qarorlarining loyihalarini necha kun ichida tayyorlab, Oliy Majlisga kiritadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "10 kun",
+      "o‘n",
+      "o‘n kun",
+      "o'n"
+     ]
+    },
+    "explanation": "18-moddaning to‘rtinchi qismi: iltimosnoma ma’qullangan taqdirda Vazirlar Mahkamasi taklifni hamda palatalar qarorlari loyihalarini «o‘n kun ichida tayyorlaydi hamda… Oliy Majlisiga ko‘rib chiqish uchun kiritadi». O‘ttiz kunlik muddat iltimosnomani ko‘rib chiqishning o‘ziga (uchinchi qism) tegishli. Toshkent shahar tumanlari bo‘yicha iltimosnomani Toshkent shahar hokimi kiritadi.",
+    "source_note": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4973063 18-modda: «…Сенатининг қарорлари лойиҳаларини ўн кун ичида тайёрлайди ҳамда… Олий Мажлисига кўриб чиқиш учун киритади»."
+  },
+  {
+   "id": 3420,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 5 ta fikrga kengaytirildi (20-modda — shaharchalarni tuzuvchi organ qo‘shildi).",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3, 5, 16, 20-moddalari) Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Viloyatlarni tuzish va tugatish Vazirlar Mahkamasining taklifiga ko‘ra Oliy Majlis tomonidan amalga oshiriladi.",
+      "2) Viloyatlarning ma’muriy-hududiy chegaralari doirasida respublika bo‘ysunuvidagi shaharlar bo‘lishi mumkin.",
+      "3) Shaharlardagi tumanning aholisi soni, qoida tariqasida, kamida yigirma ming kishi bo‘ladi.",
+      "4) Toshkent shahri tumanlar va shaharchalardan iborat.",
+      "5) Shaharchalar va qishloqlarni tuzish Vazirlar Mahkamasi tomonidan amalga oshiriladi."
+     ],
+     "options": [
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: «Viloyatlarni tuzish va tugatish… Vazirlar Mahkamasining taklifiga ko‘ra… Oliy Majlisi tomonidan amalga oshiriladi.» 5-modda: «Viloyatlarning ma’muriy-hududiy chegaralari doirasida respublika bo‘ysunuvidagi shaharlar bo‘lishi mumkin.» 3-modda: shahardagi tuman aholisi, qoida tariqasida, kamida yigirma ming kishi. 4-fikr xato: 5-moddaga ko‘ra Toshkent shahri faqat tumanlardan iborat. 5-fikr xato: 20-moddaga ko‘ra shaharcha, qishloq va ovullarni tuman hokimlarining iltimosnomalari asosida xalq deputatlari viloyat Kengashi tuzadi.",
+    "source_note": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi Qonun, 3, 5, 16, 20-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4973063 5-modda: «Тошкент шаҳри туманлардан иборат»; 16-modda: «…Вазирлар Маҳкамасининг таклифига кўра… Олий Мажлиси томонидан амалга оширилади»; 20-modda: «Шаҳарчаларни, қишлоқларни ва овулларни тузиш… халқ депутатлари вилоят Кенгаши томонидан амалга оширилади»."
+  },
+  {
+   "id": 3027,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; savol oson va «yoshidan qat’i nazar» kalit sharti stemda berilgan edi. Kazusga qayta yozildi: endi yosh sharti ham, foiz ham variantlarda farqlanadi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Konstitutsiyaviy vakolat muddati tugashi munosabati bilan 56 yoshli Prezident lavozimidan ketdi. U eks-Prezident sifatida qanday oylik pul ta’minoti olish huquqiga ega?",
+    "payload": {
+     "options": [
+      "pensiya yoshiga yetgach, amaldagi Prezident oylik mansab maoshining 70 foizi miqdorida",
+      "darhol, umrbod, amaldagi Prezident oylik mansab maoshining 70 foizi miqdorida",
+      "darhol, umrbod, amaldagi Prezident oylik mansab maoshining 50 foizi miqdorida",
+      "pensiya yoshiga yetgach, amaldagi Prezident oylik mansab maoshining to‘liq miqdorida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: «O‘zbekiston Respublikasining eks-Prezidenti yoshidan qat’i nazar, amaldagi O‘zbekiston Respublikasi Prezidenti oylik mansab maoshining 70 foizi miqdorida umrbod oylik pul ta’minoti olish huquqiga ega.» Shuning uchun pensiya yoshini kutish shart emas. 50 foiz miqdor qonunda yo‘q. To‘liq (yillik) maosh miqdori eks-Prezidentning hayoti va sog‘lig‘i majburiy davlat sug‘urtasi summasiga tegishli.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/32913 4-modda: «…экс-Президенти ёшидан қатъи назар, амалдаги… Президенти ойлик мансаб маошининг 70 фоизи миқдорида умрбод ойлик пул таъминоти олиш ҳуқуқига эга»."
+  },
+  {
+   "id": 3281,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 4-moddaga bog‘lanib qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) O‘zbekiston Respublikasi Prezidentiga muddati necha ish kunidan iborat yillik haq to‘lanadigan ta’til beriladi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "36",
+     "accepted": [
+      "36",
+      "36 ish kuni",
+      "o‘ttiz olti",
+      "o‘ttiz olti ish kuni",
+      "o'ttiz olti"
+     ]
+    },
+    "explanation": "4-modda: «O‘zbekiston Respublikasi Prezidentiga muddati o‘ttiz olti ish kunidan iborat yillik haq to‘lanadigan ta’til beriladi.» Ta’til kalendar kunlarda emas, ish kunlarida belgilangan. Prezidentning mehnatiga haq to‘lash esa qonunchilikda belgilangan tartibda amalga oshiriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/32913 4-modda: «…муддати ўттиз олти иш кунидан иборат йиллик ҳақ тўланадиган таътил берилади»."
+  },
+  {
+   "id": 3282,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 5-moddaga bog‘lanib, «davlat hisobidan biriktiriladigan avtomobil» sharti aniqlashtirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Eks-Prezidentga davlat hisobidan biriktirib qo‘yiladigan avtomobilning nechta haydovchisi bo‘ladi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2",
+     "accepted": [
+      "2",
+      "ikki",
+      "ikkita",
+      "2 ta"
+     ]
+    },
+    "explanation": "5-modda: «O‘zbekiston Respublikasining eks-Prezidentiga davlat hisobidan ikkita haydovchisi bo‘lgan avtomobil biriktirib qo‘yiladi, xizmat transporti bilan xizmat ko‘rsatish ham ta’minlanadi.» U bilan birga yashayotgan yoki unga hamrohlik qilayotgan oila a’zolari ham xizmat transportidan foydalanish huquqiga ega. Shu moddaga ko‘ra eks-Prezidentga xizmat kvartirasi va Toshkent viloyatidagi qarorgoh mulk qilib beriladi.",
+    "source_note": "“O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/32913 5-modda: «…экс-Президентига давлат ҳисобидан иккита ҳайдовчиси бўлган автомобиль биркитиб қўйилади…»"
+  },
+  {
+   "id": 3058,
+   "action": "rewrite",
+   "reason": "Manba (band) stemda yo‘q. Kazus mazmuni Nizomga mos; stemga 5, 7-bandlar va ilova qo‘shildi, izoh iqtibos bilan to‘ldirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning 5, 7-bandlari va ilovasi) Oziq-ovqat omborida ishlayotgan voyaga yetmaganlarning ish vaqtining uchdan bir qismi yuklarni ko‘tarish va tashishdan iborat. Quyidagi topshiriqlardan qaysilari Nizomga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "17 yoshli Sardorga 12 kg yukni qo‘lda tashish",
+      "17 yoshli Madinaga bir g‘ildirakli aravachada 20 kg yuk tashish",
+      "16 yoshli Oyshaga tekis yo‘lda to‘rt g‘ildirakli aravachada 50 kg yuk tashish",
+      "15 yoshli Ilyosga 7 kg yukni qo‘lda ko‘tarish",
+      "15 yoshli Kamolaga 3 kg yukni qo‘lda ko‘tarish",
+      "15 yoshli Behruzga vagonetkada 200 kg yuk tashish"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      2,
+      4
+     ]
+    },
+    "explanation": "Ilovaga ko‘ra 16–18 yoshli o‘g‘il bolalar qo‘lda «13 kg gacha» ko‘taradi (Sardor — muvofiq); uch va to‘rt g‘ildirakli aravachada qizlar uchun norma «52 kg gacha» (Oysha — muvofiq); bir g‘ildirakli aravacha esa «qizlarga ruxsat etilmaydi» (Madina — xato). 5-band: 16 yoshgacha bo‘lganlar qo‘lda o‘g‘il bolalar 6,5 kg, qiz bolalar 3,5 kg dan og‘ir yuk ko‘tarmaydi (Ilyos — xato, Kamola — muvofiq). 7-band: 16 yoshgacha bo‘lganlarga aravacha va vagonetkada yuk tashishga ruxsat etilmaydi (Behruz — xato).",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), 5, 7-bandlar va ilova · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1479061 5-band: «…ўғил болалар учун — 6,5 кг, қиз болалар учун — 3,5 кг дан оғир бўлмаслиги лозим»; 7-band: «Ўн олти ёшгача бўлган вояга етмаганларга аравача ва вагонетка ёрдамида юк ташишларига рухсат этилмайди»; ilova: qo‘lda 13/7 kg, bir g‘ildirakli aravacha 39 kg — «қизларга рухсат этилмайди», uch-to‘rt g‘ildirakli 67/52 kg."
+  },
+  {
+   "id": 3216,
+   "action": "rewrite",
+   "reason": "Manba (band) yo‘q; to‘g‘ri javob shakli boshqa variantlardan farq qilib, sizib chiqardi. Variantlar bir xil tuzilishga keltirildi, stemga 4-band qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning 4-bandi) 17 yoshli Jahongir va 17 yoshli Zulfiyaning butun ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat. Ular uchun qanday cheklovlar amal qiladi?",
+    "payload": {
+     "options": [
+      "Jahongir uchun 13 kg, Zulfiya uchun 7 kg gacha; aravachada tashishga jalb etilishi mumkin",
+      "ikkalasi uchun 4,1 kg gacha; aravacha va vagonetkada tashishga jalb etilmaydi",
+      "ikkalasi uchun 2 kg gacha; aravacha va vagonetkada tashishga jalb etilmaydi",
+      "Jahongir uchun 6,5 kg, Zulfiya uchun 3,5 kg gacha; aravachada tashishga jalb etilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-band: 16–18 yoshli xodimlarning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat bo‘lsa, norma «4,1 kg dan og‘ir bo‘lmasligi, shuningdek ular aravacha va vagonetka yordamida yuk tashishlariga jalb etilmasligi lozim». 13 va 7 kg — ish vaqtining uchdan bir qismi yuk ko‘tarishdan iborat bo‘lganda (3-band va ilova). 6,5 va 3,5 kg (5-band) hamda 2 kg (6-band) — 16 yoshgacha bo‘lganlar uchun.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), 4-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1479061 4-band: «…юк кўтариш ва ташиш нормасининг чегараси 4,1 кг дан оғир бўлмаслиги, шунингдек улар аравача ва вагонетка ёрдамида юк ташишларига жалб этилмаслиги лозим»."
+  },
+  {
+   "id": 3399,
+   "action": "rewrite",
+   "reason": "Manba (band) yo‘q. 6-bandga bog‘lanib, kazus shakliga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning 6-bandi) 15 yoshli Ilyosning butun ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat. Unga yuklanadigan yuk necha kilogrammdan og‘ir bo‘lmasligi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2",
+     "accepted": [
+      "2",
+      "2 kg",
+      "ikki",
+      "ikki kilogramm"
+     ]
+    },
+    "explanation": "6-band: 16 yoshgacha bo‘lgan voyaga yetmaganlarning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat bo‘lganda «yuk ko‘tarish va tashish normasining chegarasi 2 kg dan og‘ir bo‘lmasligi lozim». 6,5 kg (o‘g‘il bolalar) — ish vaqtining faqat uchdan bir qismi yuk ko‘tarishdan iborat bo‘lgan holga tegishli (5-band). 4,1 kg — 16–18 yoshlilar uchun (4-band).",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), 6-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1479061 6-band: «…юк кўтариш ва ташиш нормасининг чегараси 2 кг дан оғир бўлмаслиги лозим»."
+  },
+  {
+   "id": 3400,
+   "action": "rewrite",
+   "reason": "Manba (band) yo‘q; o‘g‘il bolalar uchun vagonetka normasi 3058/3418 bilan bir jadval faktiga yaqin. Qizlar uchun vagonetka normasiga (boshqa fakt) qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning 3-bandi va ilovasi) 17 yoshli Nilufarning ish vaqtining uchdan bir qismi yuk tashishdan iborat. U qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘lda vagonetkada eng ko‘pi bilan necha kilogramm yuk tashishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "224",
+     "accepted": [
+      "224",
+      "224 kg"
+     ]
+    },
+    "explanation": "3-bandga ko‘ra 16–18 yoshli xodimlar ish vaqtining uchdan bir qismi yuk ko‘tarish va tashishdan iborat bo‘lsa, norma ilovaga muvofiq belgilanadi. Ilovada vagonetkalarda: o‘g‘il bolalar uchun «405 kg gacha», qizlar uchun «224 kg gacha», qiyalik balandligi 0,01 dan yuqori bo‘lmagan temir yo‘llarda. Izohga ko‘ra norma yuk tashiladigan moslamaning og‘irligini ham o‘z ichiga oladi.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), 3-band va ilova · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1479061 ilova: «Вагонеткаларда — 405 кг гача (ўғил болалар), 224 кг гача (қизлар); қиялик баландлиги 0,01 дан юқори бўлмаган темир йўлларда…»"
+  },
+  {
+   "id": 3418,
+   "action": "rewrite",
+   "reason": "Manba (band) yo‘q. Ilovaga bog‘landi; kazusga qizlar uchun taqiq sharti bilan chalg‘ituvchi qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘n sakkiz yoshgacha bo‘lgan xodimlar ko‘tarishlari va tashishlari mumkin bo‘lgan og‘ir yuk normalarining chegarasini belgilash to‘g‘risidagi Nizomning 3-bandi va ilovasi) 17 yoshli Sherzodning ish vaqtining uchdan bir qismi yuk tashishdan iborat. U qiyaligi 0,01 dan oshmaydigan notekis yo‘lda ikki g‘ildirakli aravachada eng ko‘pi bilan qancha yuk tashishi mumkin?",
+    "payload": {
+     "options": [
+      "39 kg gacha",
+      "47 kg gacha",
+      "67 kg gacha",
+      "13 kg gacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Ilova: ikki g‘ildirakli aravachada o‘g‘il bolalar uchun norma «47 kg gacha», qizlarga ruxsat etilmaydi; qiyalik balandligi 0,02 dan yuqori bo‘lmagan tekis yo‘lda hamda 0,01 dan yuqori bo‘lmagan notekis yo‘l va ko‘priklarda harakatlanishga ruxsat etiladi. 39 kg — bir g‘ildirakli aravacha, 67 kg — uch va to‘rt g‘ildirakli aravacha, 13 kg — qo‘lda ko‘tarish normasi.",
+    "source_note": "O‘n sakkiz yoshgacha bo‘lgan xodimlar og‘ir yuk normalari chegarasini belgilash to‘g‘risidagi Nizom (ro‘yxat raqami 1954), 3-band va ilova · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1479061 ilova: «Икки ғилдиракли аравачада — 47 кг гача; қизларга рухсат этилмайди; …нотекис йўлда ва кўприкларда (қиялик 0,01)…»"
+  },
+  {
+   "id": 3061,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q; stem javobga ishora qilardi («birinchi navbatda… boshqa maqbul tilda»). 12-moddaga bog‘langan kazusga qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining Davlat tili haqida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Notarius Dilshod Rahimov fuqaro Anna Petrovaning ishonchnomasini davlat tilida rasmiylashtirdi. Anna Petrova hujjat matnini boshqa tilda berishni talab qildi. Qonunda nomi ko‘rsatilgan qaysi tilda hujjat matni berilishi kerak? (Tilning nomini yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "rus tilida",
+     "accepted": [
+      "rus tilida",
+      "rus tili",
+      "rus",
+      "ruscha",
+      "rus tilida beriladi"
+     ]
+    },
+    "explanation": "12-modda: «O‘zbekiston Respublikasida notarial harakatlar davlat tilida amalga oshiriladi. Fuqarolarning talabiga ko‘ra rasmiylashtirilgan hujjat matni notarius yoki notarial harakatni bajarayotgan shaxs tomonidan rus tilida yoki imkoniyat bo‘lgan taqdirda — boshqa maqbul tilda beriladi.» Qonunda nomi bilan ko‘rsatilgan til — rus tili; boshqa tillar faqat imkoniyat bo‘lganda qo‘llanadi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat tili haqida”gi Qonun, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/121051 (109394) 12-modda: «…ҳужжат матни нотариус ёки нотариал ҳаракатни бажараётган шахс томонидан рус тилида ёки имконият бўлган тақдирда — бошқа мақбул тилда берилади»."
+  },
+  {
+   "id": 3062,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «pullik yoki bepul» savoli javobni o‘zi taklif qilardi (taxmin bilan topiladi). Shu qonunning 7-moddasiga (yangi atamalarni joriy etish tartibi) qayta yozildi.",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasining Davlat tili haqida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Yangi ilmiy asoslangan atamalar jamoatchilik muhokamasidan keyin qaysi organlarning roziligi bilan o‘zbek tiliga joriy etiladi? (Organlar nomini yozing.)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Oliy Majlis palatalarining tegishli qo‘mitalari",
+     "accepted": [
+      "Oliy Majlis palatalarining tegishli qo‘mitalari",
+      "Oliy Majlis palatalari tegishli qo‘mitalari",
+      "Oliy Majlis palatalarining qo‘mitalari",
+      "Oliy Majlis palatalari qo‘mitalari",
+      "Oliy Majlis qo‘mitalari",
+      "Oliy Majlis palatalari",
+      "Oliy Majlis",
+      "Oliy Majlis palatalarining tegishli qo'mitalari",
+      "Oliy Majlis palatalari qo'mitalari",
+      "Oliy Majlis qo'mitalari"
+     ]
+    },
+    "explanation": "7-moddaning uchinchi qismi (2004-yil 3-dekabrdagi 714-II-son Qonun tahriri): «Yangi ilmiy asoslangan atamalar jamoatchilik muhokamasidan keyin va Oliy Majlis palatalari tegishli qo‘mitalarining roziligi bilan o‘zbek tiliga joriy etiladi.» Vazirlar Mahkamasi yoki Fanlar akademiyasi kabi organlar bu normada ko‘rsatilmagan. Shu moddaga ko‘ra davlat tili rasmiy amal qiladigan doiralarda o‘zbek adabiy tilining amaldagi qoidalariga rioya etiladi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat tili haqida”gi Qonun, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/121051 (109394) 7-modda: «Янги илмий асосланган атамалар жамоатчилик муҳокамасидан кейин ва Олий Мажлис палаталари тегишли қўмиталарининг розилиги билан ўзбек тилига жорий этилади.»"
+  },
+  {
+   "id": 3138,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 22-moddaga bog‘landi; chalg‘ituvchilar shu qonunning boshqa normalaridagi «boshqa tillarda takrorlash» qoidalaridan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat tili haqida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Viloyatda yangi qurilgan ko‘chaga nom berildi. Geografik obyektlarning nomlari qaysi tilda aks ettiriladi?",
+    "payload": {
+     "options": [
+      "davlat tilida va rus tilida",
+      "shu joy aholisining ko‘pchiligi tilida",
+      "davlat tilida",
+      "davlat tilida va ingliz tilida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "22-modda: «Geografik obyektlarning nomlari davlat tilida aks ettiriladi.» Lavhalar va e’lonlar uchun boshqa tillarda tarjima berilishi mumkinligi (20-modda) yoki sudlovda joydagi ko‘pchilik aholi tilidan foydalanish (11-modda) geografik nomlarga tatbiq etilmaydi. Rus yoki ingliz tilida majburiy takrorlash 22-moddada nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat tili haqida”gi Qonun, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/121051 (109394) 22-modda: «Географик объектларнинг номлари давлат тилида акс эттирилади.»"
+  },
+  {
+   "id": 3535,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 5 ta fikrga kengaytirildi (18-modda — pochta jo‘natmalari qo‘shildi), xato fikrlar bitta so‘z bilan buzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining Davlat tili haqida”gi O‘zbekiston Respublikasi Qonunining 8, 11, 18, 23-moddalari) Quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sudlov ishlarini yuritish davlat tilida yoki o‘sha joydagi ko‘pchilik aholi tilida olib boriladi.",
+      "2) Xalqaro shartnoma matni, shartnomada boshqacha qoida bo‘lmasa, faqat davlat tilida yoziladi.",
+      "3) Korxonalar o‘rtasidagi iqtisodiy nizolar taraflarning roziligi bilan boshqa tilda ham ko‘rib chiqilishi mumkin.",
+      "4) Muayyan millat vakillari zich yashaydigan joylarda mahalliy organlar hujjatlari davlat tilida hamda shu millat tilida qabul qilinadi.",
+      "5) Pochta-telegraf jo‘natmalari faqat davlat tilida amalga oshiriladi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: sudlov ishlarini yuritish «davlat tilida yoki o‘sha joydagi ko‘pchilik aholi tilida olib boriladi»; iqtisodiy nizolar «taraflarning roziligi bilan boshqa tilda ham ko‘rib chiqilishi mumkin». 8-modda: muayyan millat vakillari zich yashaydigan joylarda mahalliy organlar hujjatlari davlat tilida hamda shu millat tilida qabul qilinadi. 2-fikr xato: 23-moddaga ko‘ra xalqaro shartnoma matni davlat tilida va ahdlashuvchi tomonning tilida yoziladi. 5-fikr xato: 18-moddaga ko‘ra pochta-telegraf jo‘natmalari fuqarolarning xohishiga ko‘ra boshqa tilda ham amalga oshiriladi.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat tili haqida”gi Qonun, 8, 11, 18, 23-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/121051 (109394) 11-modda: «Судлов ишларини юритиш давлат тилида ёки ўша жойдаги кўпчилик аҳоли тилида олиб борилади», «Иқтисодий низолар тарафларнинг розилиги билан бошқа тилда ҳам кўриб чиқилиши мумкин»; 18-modda: «…давлат тилида ёки фуқароларнинг хоҳишига кўра — бошқа тилда…»; 23-modda: «…давлат тилида ва аҳдлашувчи томоннинг (томонларнинг) тилида ёзилади»."
+  },
+  {
+   "id": 3050,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q («MSIYuK» qisqartmasi). Kazus 186, 116, 117-moddalarga bog‘landi; hisob amaldagi tahrir (116-moddaning O‘RQ-1137 tahriri) bo‘yicha tekshirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 186-moddasi) Tuman hokimining 2026-yil 12-yanvardagi qarori bilan Aziza Karimovaning yer uchastkasidan foydalanish huquqi cheklandi. Aziza bu haqda 2026-yil 20-fevralda xabar topdi. U qarorni haqiqiy emas deb topish haqidagi arizani eng kechi bilan qaysi kuni berishi mumkin (muddatni tiklash so‘ralmaydi)?",
+    "payload": {
+     "options": [
+      "2026-yil 20-mayda",
+      "2026-yil 12-iyulda",
+      "2027-yil 20-fevralda",
+      "2026-yil 20-avgustda"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "186-modda: ariza (shikoyat) «manfaatdor shaxsga… huquqlari… buzilganligi to‘g‘risida ma’lum bo‘lgan paytdan e’tiboran olti oy ichida» beriladi. Muddat voqea yuz bergan kunning ertasidan boshlanadi (116-modda), oylar bilan hisoblanadigan muddat oxirgi oyning tegishli kunida tugaydi (117-modda): 20.02.2026 + 6 oy = 20.08.2026 (payshanba, ish kuni). 12-iyul — muddatni qaror qabul qilingan kundan hisoblash xatosi; 20-may — uch oylik, 2027-yil 20-fevral — bir yillik muddat, ular qonunda bu toifa uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 116, 117, 186-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 186-modda: «…ўзининг ҳуқуқлари… бузилганлиги тўғрисида маълум бўлган пайтдан эътиборан олти ой ичида судга берилиши мумкин»; 117-modda: «Ойлар билан ҳисобланадиган процессуал муддат белгиланган муддатнинг охирги ойининг тегишли кунида тугайди»."
+  },
+  {
+   "id": 3100,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. Moslashtirish mazmuni amaldagi 17, 28–30-moddalarga mos; stemga moddalar qo‘shildi, izoh iqtibos bilan to‘ldirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 17, 28, 29, 30-moddalari) Birinchi instansiya bo‘yicha ishni ko‘ruvchi sudni moslashtiring: I — vazirlik qabul qilgan idoraviy normativ-huquqiy hujjat yuzasidan nizo; II — davlat sirlari bilan bog‘liq ma’muriy ish; III — tuman hokimi qarori ustidan fuqaroning shikoyati.",
+    "payload": {
+     "statements": [
+      "1) tumanlararo ma’muriy sud (sudya yakka tartibda)",
+      "2) viloyat ma’muriy sudi",
+      "3) Oliy sud (uch sudyadan iborat hay’at)"
+     ],
+     "options": [
+      "I – 2; II – 3; III – 1",
+      "I – 3; II – 2; III – 1",
+      "I – 3; II – 1; III – 2",
+      "I – 1; II – 2; III – 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "30-modda: Oliy sud birinchi instansiya sudi sifatida «idoraviy normativ-huquqiy hujjatlar yuzasidan nizolashish to‘g‘risidagi» ishlarni ko‘radi; 17-moddaga ko‘ra Oliy sudda bunday ishlar uch nafar sudyadan iborat hay’atda ko‘riladi. 29-modda: Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahar ma’muriy sudlari «davlat sirlari bilan bog‘liq ishlarni ko‘radi». 28-modda: qolgan ishlar tumanlararo ma’muriy sudlarda, sudya tomonidan yakka tartibda ko‘riladi. Boshqa kombinatsiyalar sudlovni almashtirib yuboradi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 17, 28, 29, 30-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 29-modda: «…биринчи инстанция суди сифатида давлат сирлари билан боғлиқ ишларни кўради»; 30-modda: «Олий суди биринчи инстанция суди сифатида: 1) идоравий норматив-ҳуқуқий ҳужжатлар юзасидан низолашиш тўғрисидаги…»"
+  },
+  {
+   "id": 3120,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q («MSIYuK» qisqartmasi). 122-moddaning ikkinchi qismiga bog‘landi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 122-moddasi) Sud majlisida tartibni buzgan shaxsga sud jarimasi solinmoqda. Umumiy qoidaga ko‘ra sud jarimasining miqdori bazaviy hisoblash miqdorining necha baravaridan oshmasligi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "5",
+     "accepted": [
+      "5",
+      "besh",
+      "5 baravar",
+      "besh baravar"
+     ]
+    },
+    "explanation": "122-moddaning ikkinchi qismi: «Sud tomonidan solinadigan sud jarimasining miqdori bazaviy hisoblash miqdorining besh baravaridan oshmasligi kerak, bundan ushbu moddaning uchinchi qismida nazarda tutilgan hollar mustasno.» Uchinchi qismdagi istisno — sud hujjati takroran ijro etilmaganda dastlabki jarimaning o‘n baravari miqdoridagi jarima. Jarima respublika byudjeti daromadiga undiriladi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 122-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 122-modda: «…суд жаримасининг миқдори базавий ҳисоблаш миқдорининг беш бараваридан ошмаслиги керак…»"
+  },
+  {
+   "id": 3121,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 3120 bilan bir moddadagi oddiy raqam savoli edi. Ikki normani birlashtiruvchi hisob-kazusga qayta yozildi (javob hisob bilan topiladi).",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 122-moddasi) Tuman hokimligi sud hujjatini ijro etmagani uchun uning mansabdor shaxsi Bekzod Nurmatovga bazaviy hisoblash miqdorining 4 baravari miqdorida sud jarimasi solindi. Sud hujjati takroran ijro etilmadi. Bekzod Nurmatovga ikkinchi marta bazaviy hisoblash miqdorining necha baravari miqdorida sud jarimasi solinadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "40",
+     "accepted": [
+      "40",
+      "qirq",
+      "40 baravar",
+      "qirq baravar"
+     ]
+    },
+    "explanation": "122-moddaning uchinchi qismi: sud hujjati ijro etilmaganda mansabdor shaxslarga BHMning besh baravarigacha sud jarimasi solinadi; «Sud hujjati takroran ijro etilmagan taqdirda, dastlabki solingan jarimaning o‘n baravari miqdorida sud jarimasi solinadi.» Dastlabki jarima 4 BHM bo‘lgani uchun: 4 × 10 = 40 BHM. Beshinchi qismga ko‘ra bu jarima mansabdor shaxsning shaxsiy mablag‘laridan undiriladi. «10» javobi dastlabki jarima miqdorini hisobga olmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 122-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 122-modda: «Суд ҳужжати такроран ижро этилмаган тақдирда, дастлабки солинган жариманинг ўн баравари миқдорида суд жаримаси солинади.»"
+  },
+  {
+   "id": 3155,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 202–204-moddalarga bog‘landi, fikrlar amaldagi matn bilan solishtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 202, 203, 204-moddalari) Ma’muriy sudning hal qiluv qarori ustidan apellyatsiya shikoyati berish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Agar qonunda boshqa muddat belgilanmagan bo‘lsa, shikoyat hal qiluv qarori qabul qilingan kundan e’tiboran bir oy ichida beriladi.",
+      "2) Shikoyat bevosita apellyatsiya instansiyasi sudiga topshiriladi.",
+      "3) O‘tkazib yuborilgan muddat, agar iltimosnoma qaror qabul qilingan kundan e’tiboran uch oydan kechiktirmay berilgan va sababi uzrli bo‘lsa, tiklanishi mumkin.",
+      "4) Shikoyat og‘zaki shaklda ham berilishi mumkin."
+     ],
+     "options": [
+      "1, 3",
+      "2, 4",
+      "1, 2, 3",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "203-modda: agar qonunda boshqa muddat belgilanmagan bo‘lsa, shikoyat «hal qiluv qarori qabul qilingan kundan e’tiboran bir oy ichida» beriladi; o‘tkazib yuborilgan muddat iltimosnoma qaror qabul qilingan kundan e’tiboran «uch oydan kechiktirmay» berilgan va sababi uzrli bo‘lsa tiklanishi mumkin. 2-fikr xato: 202-moddaga ko‘ra shikoyat apellyatsiya instansiyasiga yo‘llanadi, lekin hal qiluv qarorini qabul qilgan sudga beriladi. 4-fikr xato: 204-moddaga ko‘ra shikoyat yozma shaklda beriladi va imzolanadi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 202, 203, 204-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 202-modda: «…апелляция инстанцияси судига йўлланади, бироқ ҳал қилув қарорини қабул қилган судга берилади»; 203-modda: «…бир ой ичида…», «…уч ойдан кечиктирмай…»; 204-modda: «…судга ёзма шаклда берилади…»"
+  },
+  {
+   "id": 3193,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 142-moddaning amaldagi (O‘RQ-1117, 2026) tahririga bog‘landi; «darhol» chalg‘ituvchisi qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 142-moddasi) Saylovga 20 kun qolganida okrug saylov komissiyasining qarori ustidan sudga shikoyat berildi. Sud uni qaysi muddatda ko‘rib chiqishi kerak?",
+    "payload": {
+     "options": [
+      "shikoyat berilgan kundan e’tiboran uch kundan kechiktirmay",
+      "shikoyat berilgan kundan e’tiboran besh kundan kechiktirmay",
+      "darhol, shikoyat kelib tushgan kunning o‘zida",
+      "shikoyat berilgan kundan e’tiboran o‘n kundan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "142-moddaning birinchi qismi: saylov komissiyasining qarori ustidan berilgan shikoyat «berilgan kundan e’tiboran uch kundan kechiktirmay sud tomonidan ko‘rib chiqilishi, agar saylovga yoki referendumga olti kundan kam vaqt qolgan bo‘lsa, darhol ko‘rib chiqilishi lozim». Saylovga 20 kun qolgani uchun «darhol» qoidasi qo‘llanmaydi. Besh va o‘n kunlik muddatlar bu toifa uchun belgilanmagan; bir oylik umumiy muddat (141-modda) ham tatbiq etilmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 142-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 142-modda: «…шикоят берилган кундан эътиборан уч кундан кечиктирмай суд томонидан кўриб чиқилиши, агар сайловга ёки референдумга олти кундан кам вақт қолган бўлса, дарҳол кўриб чиқилиши лозим»."
+  },
+  {
+   "id": 3212,
+   "action": "rewrite",
+   "reason": "Stemda modda bor edi, lekin manba qavsi standart shaklda emas. 5 ta fikrga kengaytirildi (sud majlisi kotibining qarindoshi va prokuratura nomidan vakillik qo‘shildi).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 64-moddasi) Ma’muriy sudda ish ko‘rilmoqda. Quyidagi shaxslardan qaysilari sudda vakil bo‘la OLMAYDI?",
+    "payload": {
+     "statements": [
+      "1) tuman prokurori — o‘zining voyaga yetmagan farzandining qonuniy vakili sifatida",
+      "2) 17 yoshli shaxs (qonunchilikda alohida hol nazarda tutilmagan)",
+      "3) ishni ko‘rayotgan sud majlisi kotibining qarindoshi",
+      "4) ustidan homiylik belgilangan shaxs",
+      "5) tuman prokurori — tuman prokuraturasining vakili sifatida"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "64-modda: vakil bo‘la olmaydi: «voyaga yetmagan shaxslar, bundan qonunchilikda belgilangan hollar mustasno», «vasiylik va homiylik belgilangan shaxslar», «sudya, prokuror, sud majlisining kotibi… bilan qarindoshlik munosabatlarida bo‘lgan shaxslar». Shuning uchun 2, 3, 4-shaxslar vakil bo‘la olmaydi. Prokuror umumiy qoidaga ko‘ra vakil bo‘la olmaydi, lekin qonuniy vakil (ota-ona) sifatida (1-shaxs) va tegishli prokuratura organining vakili sifatida (5-shaxs) ishtirok etishi mumkin (3-band).",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 64-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 64-modda: «1) вояга етмаган шахслар…; 2) васийлик ва ҳомийлик белгиланган шахслар; 3) судьялар, прокурорлар… бундан улар қонуний вакил… сифатида, шунингдек тегишли суд, прокуратура… органларининг вакили сифатида иштирок этган ҳоллар мустасно; …5) судья, прокурор, суд мажлисининг котиби… билан қариндошлик муносабатларида бўлган шахслар»."
+  },
+  {
+   "id": 3230,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 140¹-modda (2026-yil 14-avgustdagi O‘RQ-1165 bilan kiritilgan) matniga bog‘landi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 140¹-moddasi) Fuqaro Dilnoza Saidova tuman hokimining qarori ustidan ma’muriy sudga ariza berdi. Sudya dastlabki eshituvni ariza sudga kelib tushgan kundan e’tiboran necha kundan kechiktirmay o‘tkazishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "20",
+     "accepted": [
+      "20",
+      "20 kun",
+      "yigirma",
+      "yigirma kun"
+     ]
+    },
+    "explanation": "140¹-moddaning ikkinchi qismi: «Sudya dastlabki eshituvni ariza sudga kelib tushgan kundan e’tiboran yigirma kundan kechiktirmay o‘tkazadi, ushbu muddat sud muhokamasi uchun belgilangan muddatga kiritilmaydi.» Dastlabki eshituv ma’muriy organlarning qarorlari, harakatlari (harakatsizligi) yuzasidan nizolar bo‘yicha o‘tkaziladi. Uning natijasiga ko‘ra arizani ko‘rmasdan qoldirish, kelishuv bitimini tasdiqlash yoki sud muhokamasini tayinlash to‘g‘risida ajrim chiqariladi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 140¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 140¹-modda: «Судья дастлабки эшитувни ариза судга келиб тушган кундан эътиборан йигирма кундан кечиктирмай ўтказади…»"
+  },
+  {
+   "id": 3231,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 141-moddaga bog‘landi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 141-moddasi) Agar Kodeksda boshqacha tartib nazarda tutilmagan bo‘lsa, sud muhokamasi ishni sud muhokamasiga tayyorlash to‘g‘risidagi ajrim chiqarilgan kundan e’tiboran necha oydan oshmagan muddatda tugallanishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "1",
+     "accepted": [
+      "1",
+      "1 oy",
+      "bir",
+      "bir oy"
+     ]
+    },
+    "explanation": "141-modda: sud muhokamasi «ishni sud muhokamasiga tayyorlash to‘g‘risidagi ajrim chiqarilgan kundan e’tiboran bir oydan oshmagan muddatda tugallanishi kerak». Alohida hollarda bu muddat sud raisi tomonidan yana bir oydan oshmagan muddatga uzaytirilishi mumkin. Saylov komissiyalarining qarorlari ustidan shikoyatlar uchun esa maxsus, qisqaroq muddat belgilangan (142-modda).",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 141-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 141-modda: «…суд муҳокамаси ишни суд муҳокамасига тайёрлаш тўғрисидаги ажрим чиқарилган кундан эътиборан бир ойдан ошмаган муддатда тугалланиши керак»."
+  },
+  {
+   "id": 3277,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 105, 108-moddalarning amaldagi tahririga bog‘landi, izoh iqtibos bilan to‘ldirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 105, 108-moddalari) Quyidagi hollardan qaysilarida ma’muriy sud ish yuritishni TUGATADI (arizani ko‘rmasdan qoldirmaydi)? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "arizachi talabidan voz kechgan va sud voz kechishni qabul qilgan",
+      "ariza imzolanmagan",
+      "kelishuv bitimi tuzilgan va sud tomonidan tasdiqlangan",
+      "arizachi birinchi sud majlisiga kelmagan va ishni o‘zi ishtirokisiz ko‘rishni so‘ramagan",
+      "arizachi bo‘lgan yuridik shaxs tugatilgan",
+      "arizani sud muomalaga layoqatsiz deb topgan shaxs bergan"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      2,
+      4
+     ]
+    },
+    "explanation": "108-modda: sud ish yuritishni tugatadi, agar «arizachi bo‘lgan yuridik shaxs tugatilgan bo‘lsa», «arizachi talabidan voz kechgan va sud uni qabul qilgan bo‘lsa», «kelishuv bitimi tuzilgan va u sud tomonidan tasdiqlangan bo‘lsa». Imzolanmagan ariza, arizachining birinchi sud majlisiga kelmasligi va muomalaga layoqatsiz shaxs bergan ariza — arizani ko‘rmasdan qoldirish asoslari (105-modda). Farqi: ish yuritish tugatilsa, ayni bir nizo bo‘yicha qayta murojaat qilib bo‘lmaydi (109-modda), ko‘rmasdan qoldirilganda esa kamchilik bartaraf etilgach qayta murojaat qilish mumkin (107-modda).",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 105, 107, 108, 109-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 108-modda: «3) аризачи бўлган юридик шахс тугатилган бўлса; …5) аризачи талабидан воз кечган ва суд уни қабул қилган бўлса; …8) келишув битими тузилган ва у суд томонидан тасдиқланган бўлса»; 105-modda: «2) ариза (шикоят) имзоланмаган бўлса…; 3) аризачи биринчи суд мажлисига келмаган…; 5) …муомалага лаёқатсиз деб топган шахс томонидан берилган бўлса»."
+  },
+  {
+   "id": 3304,
+   "action": "rewrite",
+   "reason": "Stemda modda bor edi, lekin manba qavsi standart shaklda emas. Variantlar va izoh 19-modda iqtibosi bilan aniqlashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 19-moddasi) Ma’muriy sudda ish hay’at tarkibida ko‘rilmoqda. Masalani hal qilishda ovoz berish chog‘ida raislik qiluvchi sudya qachon ovoz beradi?",
+    "payload": {
+     "options": [
+      "hammadan keyin",
+      "hammadan oldin",
+      "faqat ovozlar teng bo‘lganda",
+      "eng yosh sudyadan keyin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: masalalar sudyalar tomonidan ko‘pchilik ovoz bilan hal qilinadi, «sudyalarning birortasi ovoz berishda betaraf qolishga haqli emas. Sud majlisida raislik qiluvchi sudya hammadan keyin ovoz beradi.» Raislik qiluvchi ham boshqa sudyalar kabi har bir masala bo‘yicha ovoz beradi, faqat ovozlar teng bo‘lgandagina emas. Ovoz berish tartibi sudyalarning yoshiga bog‘lanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/3527353 19-modda: «Суд мажлисда раислик қилувчи судья ҳаммадан кейин овоз беради.»"
+  },
+  {
+   "id": 3340,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 227-moddaning amaldagi (O‘RQ-889) tahririga bog‘landi; stemdagi ortiqcha «apellyatsiya tartibida ko‘rilmagan» sharti olib tashlandi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 227-moddasi) Ma’muriy sudning hal qiluv qarori 2026-yil 10-martda qonuniy kuchga kirdi. Kassatsiya shikoyati (protesti) hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran necha oy ichida berilishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "6",
+     "accepted": [
+      "6",
+      "6 oy",
+      "olti",
+      "olti oy"
+     ]
+    },
+    "explanation": "227-moddaning birinchi qismi: «Kassatsiya shikoyati (protesti) birinchi instansiya sudining hal qiluv qarori qonuniy kuchga kirgan kundan e’tiboran olti oy ichida berilishi mumkin.» O‘tkazib yuborilgan muddat iltimosnoma muddat o‘tgan kundan e’tiboran uch oydan kechiktirmay berilgan va sabab uzrli deb topilgan bo‘lsa, kassatsiya instansiyasi sudyasi tomonidan tiklanishi mumkin. Apellyatsiya shikoyati uchun esa bir oylik muddat belgilangan (203-modda).",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 227-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 227-modda: «Кассация шикояти (протести) биринчи инстанция судининг ҳал қилув қарори қонуний кучга кирган кундан эътиборан олти ой ичида берилиши мумкин.»"
+  },
+  {
+   "id": 3341,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 186-moddaning ikkinchi qismiga bog‘langan kazusga keltirildi (3050 shu moddaning birinchi qismini so‘raydi).",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 186-moddasi) Davlat ijrochisi Sherali Toshev Malika Yusupovaning mol-mulkini xatlash to‘g‘risida qaror chiqardi. Malika qarorni haqiqiy emas deb topish to‘g‘risidagi arizani huquqi buzilganligi o‘ziga ma’lum bo‘lgan paytdan e’tiboran necha kun ichida sudga berishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10",
+     "accepted": [
+      "10",
+      "10 kun",
+      "o‘n",
+      "o‘n kun",
+      "o'n"
+     ]
+    },
+    "explanation": "186-moddaning ikkinchi qismi: davlat ijrochisining qarorini haqiqiy emas deb topish to‘g‘risidagi ariza «manfaatdor shaxsga… huquqlari… buzilganligi to‘g‘risida ma’lum bo‘lgan paytdan e’tiboran o‘n kun ichida sudga berilishi mumkin». Ma’muriy organlar qarorlari uchun umumiy muddat esa olti oy (birinchi qism). Uzrli sabab bilan o‘tkazib yuborilgan muddat sud tomonidan tiklanishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 186-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 186-modda: «Давлат ижрочисининг қарорини ҳақиқий эмас… деб топиш тўғрисидаги ариза… маълум бўлган пайтдан эътиборан ўн кун ичида судга берилиши мумкин.»"
+  },
+  {
+   "id": 3356,
+   "action": "rewrite",
+   "reason": "Stemda «ma’muriy sud» so‘zi bor edi va to‘g‘ri javob («ma’muriy sud») undan sizib chiqardi. Nizolar ro‘yxatidan ma’muriy sudga taalluqlisini tanlash shakliga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 27-moddasi) Malika Yusupova bilan bog‘liq quyidagi nizolardan qaysi biri shu moddaga ko‘ra ma’muriy sud tomonidan hal qilinadi?",
+    "payload": {
+     "options": [
+      "notarius oldi-sotdi shartnomasini tasdiqlashni rad etganligi ustidan nizo",
+      "qo‘shnisi bilan yer uchastkasi chegarasi to‘g‘risidagi nizo",
+      "ish beruvchi mehnat shartnomasini bekor qilganligi ustidan nizo",
+      "ta’sischisi bo‘lgan MChJ va bank o‘rtasidagi kredit nizosi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-moddaning birinchi qismi 4-bandi: sud «notarial harakatni amalga oshirish… rad etilganligi yoki notariusning… harakatlari (harakatsizligi) yuzasidan nizolashish to‘g‘risidagi» ishlarni hal qiladi. Qo‘shnilar o‘rtasidagi yer chegarasi nizosi va mehnat nizosi fuqarolik ishlari bo‘yicha sudga taalluqli. Tijorat tashkiloti va bank o‘rtasidagi kredit nizosi iqtisodiy sudda ko‘riladi. Bu nizolarda ommaviy-huquqiy munosabat (ma’muriy organ yoki notariusning harakati) yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/3527353 27-modda: «4) нотариал ҳаракатни амалга ошириш… рад этилганлиги ёки нотариуснинг… ҳаракатлари (ҳаракатсизлиги) юзасидан низолашиш тўғрисидаги…»"
+  },
+  {
+   "id": 3387,
+   "action": "rewrite",
+   "reason": "Stemda modda bor edi, lekin «raqobat» va «investitsiya» variantlari bo‘yicha javob diskretsiya shartiga ko‘ra talqinga bog‘liq edi. Stem moddada bevosita sanab o‘tilgan ishlarni so‘raydigan qilib aniqlashtirildi.",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 126¹-moddasi) Ushbu moddaning oxirgi qismida kelishuv bitimi tuzilishiga yo‘l qo‘yilmaydigan ishlar sifatida quyidagilardan qaysilari bevosita ko‘rsatilgan? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "idoraviy normativ-huquqiy hujjat yuzasidan nizolashish to‘g‘risidagi ishlar",
+      "tuman hokimining diskretsion vakolati doirasidagi qarori yuzasidan nizolar",
+      "saylov komissiyasining qarori yuzasidan nizolashish to‘g‘risidagi ishlar",
+      "notarial harakatni amalga oshirish rad etilganligi yuzasidan nizolashish to‘g‘risidagi ishlar",
+      "investitsiya nizolari bo‘yicha ishlar",
+      "raqobat to‘g‘risidagi ishlar"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      2,
+      3
+     ]
+    },
+    "explanation": "126¹-modda: «Ushbu Kodeks 27-moddasi birinchi qismining 1, 3, 4 va 5-bandlarida nazarda tutilgan ishlar bo‘yicha, shuningdek uchinchi shaxslarning huquqlari… daxldor… ishlar bo‘yicha kelishuv bitimining tuzilishiga yo‘l qo‘yilmaydi.» 27-moddaga ko‘ra 1-band — idoraviy normativ-huquqiy hujjatlar, 3-band — saylov va referendum komissiyalari, 4-band — notarial harakat va FHDYo, 5-band — davlat ro‘yxatidan o‘tkazishni rad etish. Investitsiya (6-band) va raqobat (7-band) ishlari bu ro‘yxatda yo‘q. Diskretsion vakolat esa, aksincha, kelishuvga yo‘l qo‘yiladigan shart hisoblanadi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 27, 126¹-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 126¹-modda: «Ушбу Кодекс 27-моддаси биринчи қисмининг 1, 3, 4 ва 5-бандларида назарда тутилган ишлар бўйича… келишув битимининг тузилишига йўл қўйилмайди»; «Тарафларнинг келишувига фақат жавобгарда маъмурий ихтиёрийлик (дискрецион ваколат) мавжуд бўлганда йўл қўйилади»."
+  },
+  {
+   "id": 3427,
+   "action": "rewrite",
+   "reason": "Stemda modda bor edi, lekin manba qavsi standart shaklda emas. Fikrlar 21-modda bilan solishtirildi; 4-fikr aniqroq buzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 21-moddasi) Quyidagilardan qaysilari ma’muriy sud sudyasini rad qilish asosi hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) sudya mazkur ish ilgari ko‘rilganda unda guvoh sifatida ishtirok etgan",
+      "2) sudya ishda ishtirok etuvchi shaxsning qarindoshi",
+      "3) sudya ishni ko‘rayotgan hay’at tarkibidagi boshqa sudyaning qarindoshi",
+      "4) sudya arizachi bilan bir mahallada yashaydi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 4",
+      "1, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: sudya rad qilinishi lozim, agar u «mazkur ish ilgari ko‘rilganda unda… guvoh sifatida ishtirok etgan bo‘lsa», «ishda ishtirok etuvchi shaxslarning yoki ular vakillarining qarindoshi bo‘lsa», «ishni ko‘rayotgan hay’at tarkibidagi sudyaning qarindoshi bo‘lsa». Shuning uchun 1, 2, 3-holatlar rad qilish asosidir. 4-holat xato: arizachi bilan bir mahallada yashashning o‘zi moddada asos sifatida ko‘rsatilmagan; faqat sudyaning holisligiga shubha tug‘diruvchi aniq holatlar asos bo‘ladi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 21-modda: «2) …гувоҳ сифатида иштирок этган бўлса; 3) ишда иштирок этувчи шахсларнинг ёки улар вакилларининг қариндоши бўлса; …5) ишни кўраётган ҳайъат таркибидаги судьянинг қариндоши бўлса»."
+  },
+  {
+   "id": 3450,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 202-moddaga bog‘langan kazusga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 202-moddasi) Tumanlararo ma’muriy sudning hal qiluv qarori ustidan apellyatsiya shikoyati shu sudga kelib tushdi. Sud shikoyat kelib tushgan kundan e’tiboran necha kunlik muddatda uni ish bilan birga apellyatsiya instansiyasi sudiga yuborishi shart? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "5",
+     "accepted": [
+      "5",
+      "5 kun",
+      "besh",
+      "besh kun"
+     ]
+    },
+    "explanation": "202-modda: «Apellyatsiya shikoyati (protesti) apellyatsiya instansiyasi sudiga yo‘llanadi, biroq hal qiluv qarorini qabul qilgan sudga beriladi. Hal qiluv qarorini qabul qilgan sud shikoyat (protest) kelib tushgan kundan e’tiboran besh kunlik muddatda uni apellyatsiya instansiyasi sudiga ish bilan birga yuborishi shart.» Bir oylik muddat shikoyat berishning o‘ziga (203-modda) va apellyatsiya sudida ko‘rib chiqishga (218-modda) tegishli.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 202-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/3527353 202-modda: «…шикоят (протест) келиб тушган кундан эътиборан беш кунлик муддатда уни апелляция инстанцияси судига иш билан бирга юбориши шарт»."
+  },
+  {
+   "id": 3451,
+   "action": "rewrite",
+   "reason": "Manba qavsi stemda modda bilan yo‘q. 218-moddaga bog‘lanib, uzaytirish tartibi bilan kazusga keltirildi.",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeksining 218-moddasi) Apellyatsiya instansiyasi sudi shikoyatni ish yuritishga qabul qildi; ishni ko‘rayotgan sudlov hay’ati alohida holat sababli muddatni eng ko‘p miqdorga uzaytirdi. Shikoyat ish yuritishga qabul qilingan kundan e’tiboran jami necha oy ichida ko‘rib chiqilishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2",
+     "accepted": [
+      "2",
+      "2 oy",
+      "ikki",
+      "ikki oy"
+     ]
+    },
+    "explanation": "218-modda: apellyatsiya sudi shikoyatni «ish yuritishga qabul qilingan kundan e’tiboran bir oydan ortiq bo‘lmagan muddatda ko‘rib chiqadi»; «alohida hollarda… ko‘rib chiqish muddati ishni ko‘rayotgan sudlov hay’ati tomonidan ko‘pi bilan bir oyga uzaytirilishi mumkin». Demak, eng ko‘p muddat: 1 + 1 = 2 oy. «1» javobi uzaytirishni hisobga olmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 218-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/3527353 218-modda: «…бир ойдан ортиқ бўлмаган муддатда кўриб чиқади», «…судлов ҳайъати томонидан кўпи билан бир ойга узайтирилиши мумкин»."
+  }
+ ]
+}

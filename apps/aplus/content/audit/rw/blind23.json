@@ -1,0 +1,867 @@
+{
+ "items": [
+  {
+   "id": 705,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 15-moddasi) Uncha og‘ir bo‘lmagan jinoyatlarga qasddan sodir etilib, qonunda uch yildan ortiq, lekin ___ yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish tarzidagi jazo nazarda tutilgan jinoyatlar kiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n",
+     "besh",
+     "yetti",
+     "sakkiz"
+    ]
+   }
+  },
+  {
+   "id": 713,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 48¹-moddasi) Ozodlikni cheklash jazosi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ozodlikni cheklash mahkumga uy-joyini tark etishni butunlay taqiqlash yoki ish (o‘qish) vaqtidan tashqari vaqtda uy-joyidan chiqishni cheklashdan iborat;",
+     "2) jazo Ichki ishlar vazirligi buyrug‘i bilan belgilanadigan organlar nazorati ostida o‘taladi;",
+     "3) sud mahkum zimmasiga alkogolli ichimliklar iste’mol qilmaslik taqiqini yuklashi mumkin;",
+     "4) ozodlikni cheklash harbiy xizmatchilar va chet el fuqarolariga nisbatan tayinlanmaydi;",
+     "5) mahkum jazoni o‘tashdan qasddan bo‘yin tovlasa, o‘talmagan muddat faqat jarima bilan almashtiriladi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 813,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) Jinoiy javobgarlik yoshi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jinoyat sodir etgunga qadar o‘n olti yoshga to‘lgan, aqli raso jismoniy shaxslar javobgarlikka tortiladi;",
+     "2) qasddan odam o‘ldirish (97-modda) uchun o‘n to‘rt yoshga to‘lgan shaxslar javobgarlikka tortiladi;",
+     "3) nomusga tegish (118-modda) uchun javobgarlik faqat o‘n olti yoshdan boshlanadi;",
+     "4) o‘n sakkiz yoshga to‘lmagan shaxslar Umumiy qismning oltinchi bo‘limidagi xususiyatlar hisobga olinmagan holda javobgarlikka tortiladi;",
+     "5) ota-onani moddiy ta’minlashdan bo‘yin tovlash (123-modda) uchun o‘n sakkiz yoshga to‘lgan shaxslar javobgarlikka tortiladi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 907,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 31-moddasi) Aziz qo‘shnisi Botirning do‘kondan o‘g‘irlik (169-modda) sodir etganini aniq bilardi, biroq bu haqda hokimiyat organlariga xabar qilmadi. Aziz Botirga oldindan hech qanday va’da bermagan, o‘g‘irlangan narsalarni ham yashirmagan. Azizning harakatsizligi qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "169-modda bo‘yicha yordamchi sifatida javobgarlikka tortiladi, chunki jinoyatni yashirgan",
+     "169-modda bo‘yicha dalolatchi sifatida javobgarlikka tortiladi, chunki jinoyatdan xabardor bo‘lgan",
+     "Javobgarlikka sabab bo‘lmaydi: bunday xabar qilmaslik faqat 155¹ va 241-moddalardagi hollarda jazolanadi",
+     "Jinoyatga dahldorlik sifatida har qanday jinoyat bo‘yicha alohida javobgarlikka tortiladi"
+    ]
+   }
+  },
+  {
+   "id": 949,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 42-moddasi) Jinoyat kodeksiga ko‘ra jazo qanday maqsadlarda qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mahkumni axloqan tuzatish;",
+     "2) jinoyatdan jabrlanganlar uchun qasos olish;",
+     "3) mahkumning jinoiy faoliyatni davom ettirishiga to‘sqinlik qilish;",
+     "4) ijtimoiy adolatni tiklash;",
+     "5) mahkum, shuningdek boshqa shaxslar yangi jinoyat sodir etishining oldini olish."
+    ],
+    "options": [
+     "1, 4, 5",
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 954,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 22-moddasi) Haydovchi Rustam shahar ko‘chasida tezlikni ancha oshirib, piyodani urib yuborishi mumkinligini oldindan ko‘ra turib, o‘z mahoratiga tayanib, bunday oqibat yuz bermasligiga asossiz umid qildi. Natijada piyoda halok bo‘ldi. Rustamning aybi qaysi shaklda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Beparvolik orqali ehtiyotsizlik",
+     "Aybsiz holda zarar yetkazish",
+     "O‘z-o‘ziga ishonish orqali ehtiyotsizlik",
+     "Egri qasd bilan qasddan jinoyat"
+    ]
+   }
+  },
+  {
+   "id": 971,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 102-moddasi) Ehtiyotsizlik orqasida bir kishini o‘ldirganlik uchun (moddaning birinchi qismi) ozodlikdan mahrum qilish jazosining eng ko‘p muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh yil",
+     "ikki yil",
+     "uch yil",
+     "o‘n yil"
+    ]
+   }
+  },
+  {
+   "id": 985,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 20–22-moddalari) Ayb va uning shakllari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) to‘g‘ri qasdda shaxs ijtimoiy xavfli oqibatlarning yuz berishiga ongli ravishda yo‘l qo‘yadi;",
+     "2) ijtimoiy xavfli qilmishni qasddan yoki ehtiyotsizlik orqasida sodir etgan shaxs aybdor deb topilishi mumkin;",
+     "3) ehtiyotsizlik o‘z-o‘ziga ishonish yoki beparvolik orqasida bo‘ladi;",
+     "4) egri qasdda shaxs oqibatlarga ko‘zi yetgan va ularning yuz berishini istagan bo‘ladi;",
+     "5) shaxsning oqibatga ko‘zi yetmasa-da, ko‘zi yetishi lozim va mumkin bo‘lsa, jinoyat beparvolik orqasida sodir etilgan deb topiladi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 991,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 55-moddasi) Quyidagi holatlardan qaysilari jazoni YENGILLASHTIRUVCHI holat deb topiladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) yetkazilgan zararni ixtiyoriy ravishda bartaraf qilish;",
+     "2) homilador ayolning jinoyat sodir etishi;",
+     "3) jinoyatni ko‘pchilik uchun xavfli bo‘lgan usulda sodir etish;",
+     "4) voyaga yetmaganning jinoyat sodir etishi;",
+     "5) jinoyatni g‘arazli niyatda sodir etish."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1091,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 4–10-moddalari) Jinoyat kodeksi prinsiplarining mazmuni haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) qonuniylik prinsipi: qilmishning jinoiyligi, jazoga sazovorligi va boshqa huquqiy oqibatlari faqat Jinoyat kodeksi bilan belgilanadi;",
+     "2) demokratizm prinsipi: jinoyat sodir etgan shaxslar jinsi, irqi, millatidan qat’i nazar qonun oldida tengdir;",
+     "3) odillik prinsipi: hech kim aynan bitta jinoyat uchun ikki marta javobgarlikka tortilishi mumkin emas;",
+     "4) javobgarlikning muqarrarligi prinsipi: shaxs faqat aybi isbotlangan ijtimoiy xavfli qilmishlari uchun javob beradi;",
+     "5) insonparvarlik prinsipi: jazo jismoniy azob berish yoki inson qadr-qimmatini kamsitish maqsadini ko‘zlamaydi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 5",
+     "3, 4, 5",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 1144,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 86-moddasi) 17 yoshli Kamol ikki jinoyat sodir etdi, ulardan biri o‘ta og‘ir jinoyat. Ularning birortasi uchun ham u hali sudlanmagan. Sud jinoyatlar majmui bo‘yicha Kamolga ozodlikdan mahrum qilish jazosini eng ko‘pi bilan qancha muddatga tayinlashi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n ikki yilgacha",
+     "o‘n besh yilgacha",
+     "o‘n yilgacha",
+     "yigirma yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 1171,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 37-moddasi) Zaruriy mudofaa haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) boshqa shaxslarga yoki hokimiyat organlariga yordam so‘rab murojaat qilish imkoniyati bo‘lsa, zaruriy mudofaa huquqi yo‘qoladi;",
+     "2) tajovuzning xususiyati va xavflilik darajasiga butunlay muvofiq kelmaydigan mudofaa zaruriy mudofaa chegarasidan chetga chiqish deb topiladi;",
+     "3) zarar yetkazish maqsadida qasddan hujum qilish istagini qo‘zg‘atish zaruriy mudofaa deb topilmaydi;",
+     "4) zaruriy mudofaa faqat mudofaalanuvchining o‘z shaxsini himoya qilishda qo‘llaniladi;",
+     "5) jamiyat yoki davlat manfaatlarini qonunga xilof tajovuzdan himoya qilish ham zaruriy mudofaa bo‘lishi mumkin."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1247,
+   "type": "case",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) 15 yoshli Sardor do‘kondan yashirincha telefon o‘g‘irladi (169-moddaning birinchi qismi). Tergovchi «shaxs javobgarlik yoshiga yetmagan» degan asos bilan jinoyat ishini qo‘zg‘atmaslikka qaror qildi. Tergovchining fikri to‘g‘rimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "To‘g‘ri: 169-modda bo‘yicha javobgarlik o‘n olti yoshdan boshlanadi",
+     "Noto‘g‘ri: 169-modda bo‘yicha javobgarlik o‘n to‘rt yoshdan boshlanadi",
+     "Noto‘g‘ri: 169-modda bo‘yicha javobgarlik o‘n uch yoshdan boshlanadi",
+     "To‘g‘ri: 169-modda bo‘yicha javobgarlik o‘n sakkiz yoshdan boshlanadi"
+    ]
+   }
+  },
+  {
+   "id": 1279,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 14-moddasi) Ushbu Kodeks bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) ___ tahdidi bilan jinoyat deb topiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ma’muriy jazo",
+     "jazo qo‘llash",
+     "mulkiy javobgarlik",
+     "intizomiy jazo"
+    ]
+   }
+  },
+  {
+   "id": 1282,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 210-moddasi) Tuman hokimligi bo‘lim boshlig‘i Akmal tadbirkordan ruxsatnomani tezroq rasmiylashtirish evaziga ko‘p miqdorda pul oldi. Boshqa og‘irlashtiruvchi belgilar aniqlanmagan. Akmalning qilmishi uchun qanday jazo nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n yildan o‘n besh yilgacha ozodlikdan mahrum qilish",
+     "besh yilgacha ozodlikdan mahrum qilish yoki jarima",
+     "besh yildan o‘n yilgacha ozodlikdan mahrum qilish",
+     "sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish"
+    ]
+   }
+  },
+  {
+   "id": 1283,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 43-moddasi) Quyidagilardan qaysilari JK 43-moddasida ASOSIY jazo sifatida nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) harbiy yoki maxsus unvondan mahrum qilish;",
+     "2) majburiy jamoat ishlari;",
+     "3) mol-mulkni musodara qilish;",
+     "4) ozodlikni cheklash;",
+     "5) intizomiy qismga jo‘natish."
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1352,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 45, 45¹, 46 va 48¹-moddalari) Jazo turi va qonunda belgilangan muddatini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Muayyan huquqdan mahrum qilish (asosiy jazo sifatida)",
+     "Ozodlikni cheklash",
+     "Axloq tuzatish ishlari",
+     "Majburiy jamoat ishlari"
+    ],
+    "right": [
+     "olti oydan uch yilgacha",
+     "bir yuz yigirma soatdan to‘rt yuz sakson soatgacha",
+     "bir yildan besh yilgacha",
+     "bir oydan besh yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 1365,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 13-moddasi) Jasur 2025-yilda jinoyat sodir etdi va unga ozodlikdan mahrum qilish jazosi tayinlandi. U jazoni o‘tayotgan paytda ushbu jinoyat uchun sanksiyani yengillashtiruvchi qonun kuchga kirdi. Yangi qonun Jasurga nisbatan qo‘llaniladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qo‘llanilmaydi: qilmishning jazoga sazovorligi u sodir etilgan vaqtdagi qonun bilan belgilanadi",
+     "Qo‘llanilmaydi: hukm qonuniy kuchga kirgach, tayinlangan jazo qayta ko‘rilmaydi",
+     "Faqat Jasur jazoni to‘liq o‘tab bo‘lganidan keyin sudlanganlikka nisbatan qo‘llaniladi",
+     "Qo‘llaniladi: shaxs ahvolini yaxshilaydigan qonun orqaga qaytish kuchiga ega"
+    ]
+   }
+  },
+  {
+   "id": 1395,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 210-moddasi) Pora olish jinoyati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) pora olishning subyekti — davlat organi, davlat ishtirokidagi tashkilot yoki fuqarolarning o‘zini o‘zi boshqarish organi mansabdor shaxsi;",
+     "2) tamagirlik yo‘li bilan pora olish moddaning ikkinchi qismida nazarda tutilgan;",
+     "3) pora olish uchun javobgarlik o‘n olti yoshdan boshlanadi;",
+     "4) birinchi qism bo‘yicha jarima bazaviy hisoblash miqdorining ellik barobaridan yuz barobarigacha miqdorda nazarda tutilgan;",
+     "5) juda ko‘p miqdorda pora olish besh yildan o‘n yilgacha ozodlikdan mahrum qilish bilan jazolanadi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1416,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 164-moddasi) Dilshod ko‘chada Nodiraga pichoq o‘qtalib, hayoti uchun xavfli zo‘rlik ishlatish bilan qo‘rqitdi va uning telefonini tortib oldi. Boshqa og‘irlashtiruvchi belgilar aniqlanmagan. Dilshodning qilmishi qanday kvalifikatsiya qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "164-moddaning birinchi qismi — og‘irlashtiruvchi belgilarsiz bosqinchilik",
+     "164-moddaning ikkinchi qismi — qurol sifatida foydalaniladigan narsa ishlatib bosqinchilik",
+     "166-moddaning ikkinchi qismi — zo‘rlik ishlatib sodir etilgan talonchilik",
+     "169-moddaning ikkinchi qismi — jabrlanuvchining qo‘l yukidan o‘g‘irlik"
+    ]
+   }
+  },
+  {
+   "id": 1481,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 50-moddasi) Uzoq muddatli ozodlikdan mahrum qilish qanday muddatga belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh yildan ortiq, lekin yigirma yildan ko‘p bo‘lmagan",
+     "yigirma yildan ortiq, lekin yigirma besh yildan ko‘p bo‘lmagan",
+     "yigirma besh yildan ortiq, lekin o‘ttiz yildan ko‘p bo‘lmagan",
+     "o‘n yildan ortiq, lekin o‘n besh yildan ko‘p bo‘lmagan"
+    ]
+   }
+  },
+  {
+   "id": 1488,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 164, 166, 168 va 169-moddalari) O‘zganing mulkini ochiqdan-ochiq talon-toroj qilish JK Maxsus qismida qaysi jinoyat sifatida nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosqinchilik",
+     "O‘g‘irlik",
+     "Talonchilik",
+     "Firibgarlik"
+    ]
+   }
+  },
+  {
+   "id": 1498,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 36–39-moddalari) Qilmishning jinoiyligini istisno qiladigan holat va uning qonundagi tavsifini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Kam ahamiyatli qilmish",
+     "Zaruriy mudofaa",
+     "Oxirgi zarurat",
+     "Ijtimoiy xavfli qilmish sodir etgan shaxsni ushlash"
+    ],
+    "right": [
+     "shaxsni hokimiyat organlariga topshirish maqsadida qo‘lga olishda unga zarar yetkazish",
+     "jinoyat alomatlari rasman bor bo‘lsa-da, arzimasligi tufayli ijtimoiy xavfli bo‘lmagan qilmish",
+     "xavfni boshqa choralar bilan qaytarish imkoni bo‘lmaganda oldi olingan zarardan kamroq zarar yetkazish",
+     "tajovuzchiga zarar yetkazib, shaxs, jamiyat yoki davlat manfaatlarini qonunga xilof tajovuzdan himoya qilish"
+    ]
+   }
+  },
+  {
+   "id": 1521,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 17-moddasi) Quyidagi jinoyatlardan qaysi biri uchun shaxs jinoyat sodir etgunga qadar o‘n sakkiz yoshga to‘lgan bo‘lsagina javobgarlikka tortiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosqinchilik yo‘li bilan talon-toroj qilish (164-modda)",
+     "Qasddan badanga og‘ir shikast yetkazish (104-modda)",
+     "Voyaga yetmaganni jinoyatga jalb qilish (127-modda)",
+     "Ochiqdan-ochiq talonchilik qilish (166-modda)"
+    ]
+   }
+  },
+  {
+   "id": 1576,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 64-moddasi) Jinoyat toifasi va jinoyat sodir etilgan kundan boshlab o‘tishi bilan shaxs javobgarlikdan ozod qilinadigan muddatni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ijtimoiy xavfi katta bo‘lmagan jinoyat",
+     "Uncha og‘ir bo‘lmagan jinoyat",
+     "Og‘ir jinoyat",
+     "O‘ta og‘ir jinoyat"
+    ],
+    "right": [
+     "sakkiz yil",
+     "ikki yil",
+     "o‘n to‘rt yil",
+     "to‘rt yil"
+    ]
+   }
+  },
+  {
+   "id": 1592,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 155-moddasi) Terrorizm uchun javobgarlik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) terrorizm (birinchi qism) sakkiz yildan o‘n yilgacha ozodlikdan mahrum qilish bilan jazolanadi;",
+     "2) terrorizmni tayyorlashda ishtirok etib, hokimiyat organlariga o‘z vaqtida xabar bergan va oqibatlarning oldini olishga faol ko‘maklashgan shaxsga faqat yengilroq jazo tayinlanadi;",
+     "3) odam o‘limiga sabab bo‘lgan terrorizm uchun umrbod ozodlikdan mahrum qilish tayinlanishi mumkin;",
+     "4) terrorizm sodir etgan shaxs javobgarlikka tortish muddati o‘tganligi sababli javobgarlikdan ozod qilinishi mumkin;",
+     "5) vaziyatni beqarorlashtirish maqsadida davlat arbobining hayotiga uning faoliyati munosabati bilan suiqasd qilish o‘n yildan o‘n besh yilgacha ozodlikdan mahrum qilish bilan jazolanadi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1606,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 60-moddasi) Bekzod olti yillik ozodlikdan mahrum qilish jazosini o‘tayotgan edi. Ikki yil o‘tagach, u koloniyada yangi jinoyat sodir etdi va bu jinoyat uchun unga uch yil ozodlikdan mahrum qilish tayinlandi. Sud bir necha hukm yuzasidan yakuniy jazoni qanday tayinlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yengilroq jazoni og‘irrog‘i bilan qoplab, faqat to‘rt yil tayinlaydi",
+     "Yangi jazoga ilgarigi hukmning to‘rt yilini to‘la yoki qisman qo‘shadi",
+     "Jazolarni faqat to‘la qo‘shib, aniq yetti yil tayinlaydi",
+     "Yangi jazoni o‘talmagan qism bilan qoplab, faqat uch yil tayinlaydi"
+    ]
+   }
+  },
+  {
+   "id": 1633,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 66-moddasi) Ijtimoiy xavfi katta bo‘lmagan yoki uncha og‘ir bo‘lmagan jinoyatni birinchi marta sodir etgan shaxs qaysi shartlar birgalikda mavjud bo‘lsa 66-modda asosida javobgarlikdan ozod qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "jabrlanuvchi bilan yarashgan, zararni qoplagan va sud majlisida jabrlanuvchidan rasman uzr so‘ragan bo‘lsa",
+     "aybini bo‘yniga olib arz qilgan, chin ko‘ngildan pushaymon bo‘lgan, jinoyat ochilishiga faol yordam bergan va zararni bartaraf qilgan bo‘lsa",
+     "aybini bo‘yniga olgan va jinoyat sodir etilgan kundan boshlab ikki yil davomida yangi jinoyat sodir etmagan bo‘lsa",
+     "tergov paytida sharoit o‘zgarganligi tufayli o‘zining ijtimoiy xavflilik xususiyatini butunlay yo‘qotgan bo‘lsa"
+    ]
+   }
+  },
+  {
+   "id": 1657,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 15-moddasi) Ehtiyotsizlik orqasida ikki va undan ortiq odam o‘ldirganlik uchun 102-moddaning ikkinchi qismida eng ko‘pi besh yil ozodlikdan mahrum qilish nazarda tutilgan. 15-moddaga ko‘ra bu jinoyat qaysi toifaga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uncha og‘ir bo‘lmagan jinoyat, chunki jazo uch yildan ortiq",
+     "Og‘ir jinoyat, chunki ikki kishi halok bo‘lgan",
+     "Ijtimoiy xavfi katta bo‘lmagan jinoyat",
+     "O‘ta og‘ir jinoyat, chunki oqibat qaytarib bo‘lmaydi"
+    ]
+   }
+  },
+  {
+   "id": 1660,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 18-moddasi) Surunkali ruhiy kasallik tufayli o‘z harakatlarining ahamiyatini anglay olmagan Otabek qo‘shnisining mashinasini yoqib yubordi. Ekspertiza uni qilmish vaqtida aqli noraso bo‘lgan deb topdi. Otabekka nisbatan qanday huquqiy oqibat yuzaga keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Javobgarlikka tortiladi; ruhiy holati faqat yengillashtiruvchi holat sifatida hisobga olinadi",
+     "Javobgarlikka tortiladi; jazo bilan birga tibbiy majburlov choralari tayinlanadi",
+     "Javobgarlikka tortilmaydi; sud tibbiy yo‘sindagi majburlov choralarini tayinlashi mumkin",
+     "Javobgarlikka tortilmaydi; uning o‘rniga qonuniy vakili jinoiy javobgar bo‘ladi"
+    ]
+   }
+  },
+  {
+   "id": 1665,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 166-moddasi) Talonchilik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) talonchilik — o‘zganing mulkini ochiqdan-ochiq talon-toroj qilish;",
+     "2) uyushgan guruh tomonidan sodir etilgan talonchilik o‘n besh yildan yigirma yilgacha ozodlikdan mahrum qilish bilan jazolanadi;",
+     "3) hayot va sog‘liq uchun xavfli bo‘lmagan zo‘rlik ishlatib sodir etilgan talonchilik moddaning ikkinchi qismida nazarda tutilgan;",
+     "4) uy-joyga g‘ayriqonuniy ravishda kirib sodir etilgan talonchilik besh yildan o‘n yilgacha ozodlikdan mahrum qilish bilan jazolanadi;",
+     "5) birinchi qismda bazaviy hisoblash miqdorining ellik barobarigacha jarima nazarda tutilgan."
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 1776,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 242 va 15-moddalari) Jinoiy uyushma tashkil etish (242-moddaning birinchi qismi) JK 15-moddasiga ko‘ra qaysi toifadagi jinoyat hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Og‘ir jinoyat",
+     "O‘ta og‘ir jinoyat",
+     "Uncha og‘ir bo‘lmagan jinoyat",
+     "Ijtimoiy xavfi katta bo‘lmagan jinoyat"
+    ]
+   }
+  },
+  {
+   "id": 1777,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 19 va 56-moddalari) Mastlik yoki psixotrop moddalar ta’siri ostida jinoyat sodir etishning huquqiy oqibatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mastlik holatida jinoyat sodir etgan shaxs javobgarlikdan ozod qilinmaydi;",
+     "2) mastlik holati shaxsni aqli noraso deb topish uchun asos bo‘ladi;",
+     "3) mastlik holati jazoni yengillashtiruvchi holat deb topiladi;",
+     "4) sud jinoyat xususiyatini e’tiborga olib, 56-modda birinchi qismidagi holatni og‘irlashtiruvchi deb topmasligi mumkin;",
+     "5) psixotrop moddalar ta’siri ostida jinoyat sodir etish jazoni og‘irlashtiruvchi holat deb topiladi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 2, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1794,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 16-moddasi) Jinoyat kodeksiga ko‘ra jinoiy javobgarlikka tortish uchun nima asos bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jabrlanuvchining jinoyat ishini qo‘zg‘atish to‘g‘risidagi yozma arizasi va yetkazilgan zarar miqdori",
+     "Shaxsning ijtimoiy xavfliligi haqida tergovchi tomonidan chiqarilgan asoslantirilgan qaror",
+     "Qilmish natijasida moddiy zarar yetkazilganligi, ayb shaklidan qat’i nazar",
+     "Kodeksda nazarda tutilgan jinoyat tarkibining barcha alomatlari mavjud bo‘lgan qilmishni sodir etish"
+    ]
+   }
+  },
+  {
+   "id": 1845,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 59-moddasi) Shaxs ikki jinoyat sodir etdi: biri uchun unga umrbod ozodlikdan mahrum qilish, ikkinchisi uchun besh yil ozodlikdan mahrum qilish tayinlandi. Ularning birortasi uchun ham u avval sudlanmagan. Jinoyatlar majmui bo‘yicha yakuniy jazo qanday tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazolar qo‘shilib, umrbodga qo‘shimcha besh yil belgilanadi",
+     "Umrbod jazo yigirma besh yillik muddatli jazo bilan almashtiriladi",
+     "Sud ikki jazoni ketma-ket alohida ijro etishni tayinlaydi",
+     "Besh yillik jazo umrbod jazo bilan qoplanadi"
+    ]
+   }
+  },
+  {
+   "id": 1900,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 97, 164, 169 va 210-moddalari) Jinoyat (moddaning birinchi qismi) va unda nazarda tutilgan ozodlikdan mahrum qilish muddatini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qasddan odam o‘ldirish",
+     "Bosqinchilik",
+     "O‘g‘irlik",
+     "Pora olish"
+    ],
+    "right": [
+     "besh yilgacha",
+     "uch yilgacha",
+     "besh yildan sakkiz yilgacha",
+     "o‘n yildan o‘n besh yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 2025,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 78-moddasi) O‘talgan jazo va sudlanganlik holati tugallanadigan paytni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Jarima",
+     "Ozodlikni cheklash",
+     "Besh yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish",
+     "Besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish"
+    ],
+    "right": [
+     "jazo o‘talganidan keyin ikki yil o‘tgach",
+     "jazo o‘talganidan keyin yetti yil o‘tgach",
+     "jazo ijro etilgan kundan keyin",
+     "jazo o‘talganidan keyin to‘rt yil o‘tgach"
+    ]
+   }
+  },
+  {
+   "id": 2027,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 39-moddasi) Kechqurun Farhod ko‘chada ayolning sumkasini tortib olib qochayotgan shaxsni quvib yetdi va politsiyaga topshirish uchun ushlab turdi; qochishga uringan shaxsning qo‘liga yengil jarohat yetkazdi. Ushlash uchun zarur choralar chegarasidan chetga chiqilmagan. Farhodning harakati qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyat: bunday shaxsni ushlash huquqi faqat maxsus vakolatli shaxslarga tegishli",
+     "Jinoyat: o‘zboshimchalik bilan shaxs erkinligini cheklash hisoblanadi",
+     "Jinoyat: fuqaro faqat o‘zi jabrlanuvchi bo‘lgandagina ushlashi mumkin",
+     "Jinoyat emas: jabrlanuvchi va boshqa fuqarolar ham bunday shaxsni ushlash huquqiga ega"
+    ]
+   }
+  },
+  {
+   "id": 2036,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 28-moddasi) Jinoyat ishtirokchilarining turlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jinoyat sodir etilishiga maslahatlari, ko‘rsatmalari bilan ko‘maklashgan shaxs dalolatchi deb topiladi;",
+     "2) jinoyatni javobgarlikka tortilishi mumkin bo‘lmagan shaxslardan foydalanib sodir etgan shaxs ham bajaruvchi deb topiladi;",
+     "3) jinoyat sodir etilishiga qiziqtiruvchi shaxs yordamchi deb topiladi;",
+     "4) jinoyatga tayyorgarlik ko‘rilishiga yoki uning sodir etilishiga rahbarlik qilgan shaxs tashkilotchi deb topiladi;",
+     "5) jinoiy yo‘l bilan qo‘lga kiritilgan narsalarni yashirishga oldindan va’da bergan shaxs yordamchi deb topiladi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 4, 5",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2069,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 97-moddasi) Quyidagi holatlardan qaysilari 97-moddaning ikkinchi qismiga ko‘ra qasddan odam o‘ldirishni OG‘IRLASHTIRUVCHI holat hisoblanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) kuchli ruhiy hayajonlanish holatida o‘ldirish;",
+     "2) ikki yoki undan ortiq shaxsni o‘ldirish;",
+     "3) tamagirlik niyatida o‘ldirish;",
+     "4) zaruriy mudofaa chegarasidan chetga chiqib o‘ldirish;",
+     "5) boshqa bir jinoyatni yashirish maqsadida o‘ldirish."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2125,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 51-moddasi) Umrbod ozodlikdan mahrum qilish jazosi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) umrbod ozodlikdan mahrum qilish favqulodda jazo chorasidir;",
+     "2) bu jazo faqat javobgarlikni og‘irlashtiradigan holatlarda qasddan odam o‘ldirish va terrorizm uchun belgilanadi;",
+     "3) mahkum jazoni umumiy tartibli koloniyada o‘taydi;",
+     "4) bu jazo oltmish yoshdan oshgan erkakka nisbatan tayinlanishi mumkin emas;",
+     "5) bu jazo ayolga nisbatan og‘ir jinoyatlar majmui uchun tayinlanishi mumkin."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 2205,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 87-moddasi) 15 yoshli Islom birinchi marta ijtimoiy xavfi katta bo‘lmagan jinoyat sodir etdi. Qilmish xususiyati va shaxsini hisobga olib, uni jazo qo‘llamasdan ham tuzatish mumkin degan xulosaga kelindi. Islomga nisbatan qonunga ko‘ra qanday qaror qabul qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Javobgarlikdan ozod qilinib, ish mahalla fuqarolar yig‘iniga ko‘rib chiqish uchun topshirilishi",
+     "Javobgarlikdan ozod qilinib, ish bolalar masalalari bo‘yicha komissiyaga topshirilishi",
+     "Shartli hukm qilinib, unga ikki yildan besh yilgacha sinov muddati belgilanishi",
+     "Ozodlikdan mahrum qilinib, jazoni tarbiya koloniyasida o‘tash tayinlanishi"
+    ]
+   }
+  },
+  {
+   "id": 2261,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 82-moddasi) O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxsga jarima qanday miqdorda tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "bazaviy hisoblash miqdorining besh barobaridan olti yuz barobarigacha",
+     "bazaviy hisoblash miqdorining ikki barobaridan yigirma barobarigacha",
+     "bazaviy hisoblash miqdorining ellik barobaridan ikki yuz barobarigacha",
+     "bazaviy hisoblash miqdorining o‘n barobaridan yuz barobarigacha"
+    ]
+   }
+  },
+  {
+   "id": 2296,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 59-moddasi) Jinoyatlar majmui bo‘yicha jazo tayinlash haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jinoyatlardan biri uchun umrbod ozodlikdan mahrum qilish tayinlansa, jazolar to‘la qo‘shiladi;",
+     "2) majmuani faqat ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir bo‘lmagan jinoyatlar tashkil etsa, yakuniy jazo ulardan eng og‘iri uchun nazarda tutilgan eng ko‘p muddatdan oshmasligi lozim;",
+     "3) jinoyatlardan kamida bittasi og‘ir yoki o‘ta og‘ir bo‘lsa, jazo Umumiy qismda shu jazo turi uchun belgilangan doirada to‘la yoki qisman qo‘shish yo‘li bilan tayinlanadi;",
+     "4) muayyan huquqdan mahrum qilish tarzidagi qo‘shimcha jazoning yakuniy muddati 45-moddadagi eng ko‘p muddatdan oshmasligi lozim;",
+     "5) hukmdan keyin aniqlangan, lekin hukmgacha sodir etilgan boshqa jinoyat uchun jazo 60-modda (bir necha hukm) qoidalari bo‘yicha tayinlanadi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2353,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 50-moddasi) Ozodlikdan mahrum qilish, shu moddaning uchinchi qismida nazarda tutilgan hollar bundan mustasno, bir oydan ___ yilgacha muddatga belgilanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh",
+     "yigirma",
+     "yigirma besh",
+     "o‘ttiz"
+    ]
+   }
+  },
+  {
+   "id": 2362,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 25 va 26-moddalari) Tamom bo‘lmagan jinoyat va jinoyat sodir etishdan ixtiyoriy qaytish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ehtiyotsizlik orqasida sodir etiladigan jinoyatga ham tayyorgarlik ko‘rish mumkin;",
+     "2) qasddan sodir etiladigan jinoyat boshlanib, shaxsga bog‘liq bo‘lmagan holatlarga ko‘ra oxiriga yetkazilmagan bo‘lsa, suiqasd deb topiladi;",
+     "3) tayyorgarlik va suiqasd uchun javobgarlik Maxsus qismning tamom bo‘lgan jinoyat uchun javobgarlikni belgilovchi moddasiga muvofiq hal qilinadi;",
+     "4) ixtiyoriy qaytgan shaxs, amalda sodir etgan qilmishida boshqa jinoyat tarkibi bo‘lsa ham, javobgarlikka tortilmaydi;",
+     "5) jinoiy oqibat kelib chiqishi mumkinligini anglagan holda shunday oqibatning oldini olish ham ixtiyoriy qaytish deb topiladi."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 2424,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 112-moddasi) Kamron qo‘shnisi Shuhratga qo‘lida pichoq bilan «Seni o‘ldiraman» deb bir necha bor do‘q qildi. Shuhratda bu ogohlantirish amalga oshirilishidan xavfsirash uchun yetarli asoslar bor edi. Kamron o‘ta xavfli retsidivist emas, uyushgan guruh a’zosi ham emas. Kamronning qilmishi uchun qanday jazo nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma’muriy jarima, chunki do‘q amalga oshirilmagan va hech kimga zarar yetkazilmagan",
+     "Bir yildan uch yilgacha ozodlikni cheklash yoki bir yildan uch yilgacha ozodlikdan mahrum qilish",
+     "BHMning 25 barobarigacha jarima yoki 240 soatgacha majburiy jamoat ishlari yoxud bir yilgacha axloq tuzatish ishlari",
+     "Uch yildan besh yilgacha ozodlikdan mahrum qilish, chunki do‘q sovuq qurol bilan qilingan"
+    ]
+   }
+  },
+  {
+   "id": 2444,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 34-moddasi) Retsidiv jinoyat haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) shaxsning ilgari qasddan sodir etgan jinoyati uchun sudlanganidan keyin qasddan yangi jinoyat sodir etishi retsidiv jinoyat deb topiladi;",
+     "2) ilgari ehtiyotsizlik orqasida sodir etgan jinoyati uchun sudlangan shaxsning qasddan yangi jinoyati ham retsidiv hisoblanadi;",
+     "3) o‘ta xavfli retsidivist deb topishda boshqa davlatlar sudlarining hukmlari hech qachon hisobga olinmaydi;",
+     "4) shaxs sud hukmi bilan o‘ta xavfli retsidivist deb topilishi mumkin;",
+     "5) o‘ta xavfli retsidivist deb topishda shaxsning o‘n sakkiz yoshga to‘lgunga qadar sodir etgan jinoyati uchun sudlanganligi inobatga olinmaydi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2461,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 81-moddasi) O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga quyidagi asosiy jazolardan qaysilari qo‘llanilishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jarima;",
+     "2) majburiy jamoat ishlari;",
+     "3) muayyan huquqdan mahrum qilish;",
+     "4) ozodlikni cheklash;",
+     "5) intizomiy qismga jo‘natish."
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 4",
+     "1, 3, 4",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2514,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 85-moddasi) Jinoyat sodir etish paytida o‘n to‘rt yoshdan o‘n olti yoshgacha bo‘lgan shaxslarga nisbatan og‘ir jinoyat uchun ozodlikdan mahrum qilish ___ yilgacha muddatga tayinlanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "yetti",
+     "olti",
+     "o‘n",
+     "besh"
+    ]
+   }
+  }
+ ]
+}

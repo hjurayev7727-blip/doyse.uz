@@ -1,0 +1,1392 @@
+{
+ "batch": 44,
+ "items": [
+  {
+   "id": 1502,
+   "action": "rewrite",
+   "reason": "Band va ilovalar sonini yodlashga oid savol (manbasiz) Farmonning 4-bandidagi aniq normaga — Konsepsiya tadbirlari uchun shaxsiy javobgarlikka bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 4-bandi) Farmon bilan tasdiqlangan Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasida nazarda tutilgan tadbirlarning o‘z vaqtida, to‘liq va sifatli amalga oshirilishi uchun kim shaxsan javobgar etib belgilangan?",
+    "payload": {
+     "options": [
+      "Adliya vaziri va uning o‘rinbosarlari",
+      "Bosh vazir va Bosh prokuror",
+      "vazirlik va idoralar rahbarlari",
+      "viloyatlar va tumanlar hokimlari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-band: Konsepsiya 1-ilovaga, «Yo‘l xaritasi» 2-ilovaga muvofiq tasdiqlangan va «Belgilab qo‘yilsinki, vazirlik va idoralar rahbarlari Konsepsiyada nazarda tutilgan tadbirlarning o‘z vaqtida, to‘liq va sifatli amalga oshirilishi uchun shaxsan javobgar bo‘ladi». Adliya vazirligi 5-bandga ko‘ra muvofiqlashtiruvchi organ, lekin shaxsiy javobgarlik vaziriga emas, barcha vazirlik va idoralar rahbarlariga yuklangan. Bosh vazir va Bosh prokurorga 19-bandda Farmon ijrosini nazorat qilish yuklangan — bu shaxsiy javobgarlik emas. Hokimlar 4-bandda tilga olinmagan.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 4-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 4-band: «Belgilab qo‘yilsinki, vazirlik va idoralar rahbarlari Konsepsiyada nazarda tutilgan tadbirlarning o‘z vaqtida, to‘liq va sifatli amalga oshirilishi uchun shaxsan javobgar bo‘ladi.»"
+  },
+  {
+   "id": 1542,
+   "action": "rewrite",
+   "reason": "Adliya vazirligining muvofiqlashtiruvchi roli boshqa savolda (3458) so‘ralgan, «asosiy koordinator» iborasi Farmonda yo‘q; savol 6-banddagi Advice.uz tizimi haqidagi faktga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 6-bandi) Farmon bilan Adliya vazirligining aholiga bepul maslahat berish portalini o‘z ichiga olgan ___ huquqiy axborot tizimini yaratish to‘g‘risidagi taklifi ma’qullangan.",
+    "payload": {
+     "options": [
+      "Lex.uz",
+      "Advice.uz",
+      "My.gov.uz",
+      "Huquqiy test"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "6-band: Adliya vazirligining «aholiga bepul maslahat berish portalini o‘z ichiga olgan Advice.uz huquqiy axborot tizimini yaratish» to‘g‘risidagi taklifi ma’qullangan; 12-bandga ko‘ra tizim 2019-yil 1-iyulga qadar ishga tushirilishi kerak edi. Lex.uz va My.gov.uz Farmonda bunday tizim sifatida nazarda tutilmagan. «Huquqiy test» — Konsepsiyaning 2-bobidagi fuqarolar huquqiy bilimini sinash loyihasi, maslahat tizimi emas.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 6-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 6-band: «aholiga bepul maslahat berish portalini o‘z ichiga olgan Advice.uz huquqiy axborot tizimini yaratish»"
+  },
+  {
+   "id": 1581,
+   "action": "rewrite",
+   "reason": "«4 ta yo‘nalish» Farmonda yo‘q, moslashtirish asossiz edi; Konsepsiya III bo‘limidagi boblar nomlari bo‘yicha aniq moslashtirishga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining III bo‘limi) Konsepsiya asosiy yo‘nalishlari boblarini ularning nomlari bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "2-bob",
+      "3-bob",
+      "4-bob",
+      "5-bob"
+     ],
+     "right": [
+      "Huquqiy madaniyatni yuksaltirishning ilmiy asoslarini tadqiq etish",
+      "Huquqiy targ‘ibotning innovatsion usullarini joriy qilish",
+      "Yuridik ta’limni va yuridik kadrlar tayyorlash tizimini rivojlantirish",
+      "Huquqiy madaniyatni yuksaltirishda OAVning rolini kuchaytirish"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "Konsepsiyaning III bo‘limi beshta bobdan iborat: 1-bob — shaxs, davlat va jamiyatning o‘zaro munosabatlarida aholining huquqiy madaniyatini yuksaltirish; 2-bob — «Jamiyatda huquqiy madaniyatni yuksaltirishda huquqiy targ‘ibotning innovatsion usullarini joriy qilish»; 3-bob — «Aholining huquqiy madaniyatini yuksaltirishda ommaviy axborot vositalarining rolini kuchaytirish»; 4-bob — «Yuridik ta’limni, shuningdek, yuridik kadrlarni tayyorlash, qayta tayyorlash va ularning malakasini oshirish tizimini rivojlantirish»; 5-bob — «Huquqiy madaniyatni yuksaltirishning ilmiy asoslarini tadqiq etish». Ilmiy asoslar oxirgi (5-) bobda, OAV esa innovatsion usullardan keyingi 3-bobda berilgan.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 2–5-boblar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya III bo‘lim: «2-bob. ...huquqiy targ‘ibotning innovatsion usullarini joriy qilish; 3-bob. ...ommaviy axborot vositalarining rolini kuchaytirish; 4-bob. Yuridik ta’limni...; 5-bob. Huquqiy madaniyatni yuksaltirishning ilmiy asoslarini tadqiq etish»"
+  },
+  {
+   "id": 1728,
+   "action": "rewrite",
+   "reason": "Moslashtirish Farmonda yo‘q umumiy iboralarga (\"fuqarolar tushunadigan til\") tayangan edi; Farmonning 10, 12, 13-bandlaridagi aniq topshiriq va muddatlarga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 10, 12 va 13-bandlari) Farmonda belgilangan topshiriqlarni ularning ijro muddatlari bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Pro bono tizimini rivojlantirish bo‘yicha normativ-huquqiy hujjat loyihasini ishlab chiqish",
+      "Aholi huquqiy savodxonligi darajasiga qo‘yiladigan minimal talablarni ishlab chiqish va tasdiqlash",
+      "Huquqiy mavzulardagi teleko‘rsatuvlar ko‘lamini kengaytirish choralarini ko‘rish",
+      "Yoshlar ongida korrupsiyaning salbiy illat ekanini targ‘ib qiluvchi o‘quv materiallarini tayyorlash"
+     ],
+     "right": [
+      "bir oy muddatda",
+      "2019-yil 1-martga qadar",
+      "uch oy muddatda",
+      "ikki oy muddatda"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "12-band: Adliya vazirligi «uch oy muddatda... bepul ixtiyoriy yuridik yordam ko‘rsatish (pro bono) tizimini rivojlantirishni nazarda tutuvchi... hujjat loyihasini ishlab chiqsin», «ikki oy muddatda... aholining huquqiy savodxonligi darajasiga qo‘yiladigan minimal talablarni ishlab chiqsin va tasdiqlasin». 13-band: MTRK va Adliya vazirligi «bir oy muddatda... teleko‘rsatuvlar ko‘lamini kengaytirish choralarini ko‘rsin». 10-band: «2019-yil 1-martga qadar... korrupsiyaning... o‘ta salbiy illat ekanligini targ‘ib qilishga qaratilgan o‘quv materiallari tayyorlanishini tashkil qilsin». Muddatlarni almashtirish (masalan, pro bono — ikki oy) xato.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 10, 12, 13-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 12-band: «uch oy muddatda... (pro bono)... ikki oy muddatda... minimal talablarni»; 13-band: «bir oy muddatda... telekoʻrsatuvlar»; 10-band: «2019-yil 1-martga qadar... oʻquv materiallari»"
+  },
+  {
+   "id": 1866,
+   "action": "rewrite",
+   "reason": "Nazariy moslashtirish (huquqiy ong «darajalari») Farmonda yo‘q edi; AUTHOR.md 8(a) bo‘yicha Konsepsiyaning II bo‘limi 1-bandidagi asosiy maqsad matniga bog‘langan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining II bo‘limi 1-bandi) Konsepsiyaning asosiy maqsadiga ko‘ra tarbiyalanishi ko‘zda tutilgan fuqarolarga xos sifatlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) mustahkam irodali bo‘lish",
+      "2) huquqiy bilimlarini kundalik hayotda qo‘llay olish",
+      "3) oliy yuridik ma’lumotga ega bo‘lish",
+      "4) faol fuqarolik pozitsiyasiga ega bo‘lish",
+      "5) davlat organlarida huquqiy targ‘ibotchi sifatida faoliyat yuritish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "II bo‘lim 1-bandi: asosiy maqsad — «Aholining barcha qatlamlari huquqiy savodxonlikka erishishi, mustahkam irodali, o‘z huquqlarini biladigan va qonunlarni hurmat qiladigan, huquqiy bilimlarini kundalik hayotda qo‘llay oladigan, faol fuqarolik pozitsiyasiga ega bo‘lgan va huquqbuzarlikka nisbatan murosasiz munosabatda bo‘ladigan fuqarolarni tarbiyalash»ning keng qamrovli tizimini yaratish. Demak, 1, 2, 4 to‘g‘ri. Oliy yuridik ma’lumot (3) va davlat organlarida targ‘ibotchi bo‘lib ishlash (5) maqsadda fuqarolarga qo‘yiladigan sifat sifatida ko‘rsatilmagan.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, II bo‘lim, 1-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya II.1: «...mustahkam irodali, oʻz huquqlarini biladigan va qonunlarni hurmat qiladigan, huquqiy bilimlarini kundalik hayotda qoʻllay oladigan, faol fuqarolik pozitsiyasiga ega boʻlgan... fuqarolarni tarbiyalash...»"
+  },
+  {
+   "id": 1893,
+   "action": "rewrite",
+   "reason": "OAV roli 1970-savol bilan takrorlanardi va «alohida ta’kidlangan» talqinga tayangan; savol 17-banddagi ijrochi tashkilotlar haqidagi aniq faktga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 17-bandi) Prezident Administratsiyasi huzuridagi Axborot va ommaviy kommunikatsiyalar agentligi, Milliy axborot agentligi (O‘zA) va ___ ommaviy axborot vositalarining jamoatchilik nazoratini ta’minlash borasidagi rolini oshirish yuzasidan aniq chora-tadbirlar amalga oshirilishini ta’minlashi belgilangan.",
+    "payload": {
+     "options": [
+      "Elektron OAV milliy assotsiatsiyasi",
+      "O‘zbekiston milliy teleradiokompaniyasi",
+      "Innovatsion rivojlanish agentligi",
+      "Oliy Majlis Senatining qo‘mitasi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-band (2019-yil 10-dekabrdagi PF-5892 tahririda): «Prezidenti Administratsiyasi huzuridagi Axborot va ommaviy kommunikatsiyalar agentligi, O‘zbekiston Milliy axborot agentligi, O‘zbekiston milliy teleradiokompaniyasi: ommaviy axborot vositalarining jamoatchilik nazoratini ta’minlash borasidagi rolini oshirish... yuzasidan aniq chora-tadbirlar amalga oshirilishini ta’minlasin». Elektron OAV milliy assotsiatsiyasi Farmonning 17-bandida ijrochi sifatida ko‘rsatilmagan. Innovatsion rivojlanish agentligiga 14-bandda ilmiy mavzularni e’lon qilish yuklangan. Senat qo‘mitasi tilga olinmagan — Oliy Majlis palatalariga 8-bandda faqat parlament nazorati tavsiya etilgan.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 17-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 17-band: «...Axborot va ommaviy kommunikatsiyalar agentligi, Oʻzbekiston Milliy axborot agentligi, Oʻzbekiston milliy teleradiokompaniyasi: ommaviy axborot vositalarining jamoatchilik nazoratini taʼminlash borasidagi rolini oshirish...»"
+  },
+  {
+   "id": 1903,
+   "action": "rewrite",
+   "reason": "Moslashtirish Konsepsiyada yo‘q umumiy yondashuvlarga (\"biznes-huquq seminarlari\") tayangan va 1982-savol bilan takrorlanardi; Konsepsiya 1-bobidagi aniq toifalar va chora-tadbirlarga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limining 1-bobi) Aholi toifalarini Konsepsiyada ular uchun nazarda tutilgan chora-tadbirlar bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Mehnat migrantlari",
+      "Nogironligi bo‘lgan va keksa yoshdagi shaxslar",
+      "Ozodlikdan mahrum etilgan shaxslar",
+      "Tarbiyasi og‘ir voyaga yetmaganlar"
+     ],
+     "right": [
+      "ijtimoiy himoyaga oid huquqlari bo‘yicha foydalanishga qulay to‘plamlar",
+      "jazoni ijro etish muassasalarida masofadan ta’lim olish tizimi",
+      "kuchaytirilgan huquqiy ta’lim beruvchi maxsus dasturlar",
+      "huquqiy axborot olishda yordam beruvchi maxsus axborot sayti"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      0,
+      1,
+      2
+     ]
+    },
+    "explanation": "1-bob, «Aholi barcha qatlamlarining...» yo‘nalishi: 15-band — mehnat migrantlariga huquqiy axborot olishda yordam ko‘rsatuvchi «maxsus axborot saytini ishlab chiqish»; 17-band — nogironligi bo‘lgan va keksa shaxslar uchun «foydalanishga qulay bo‘lgan, ularning ijtimoiy himoyasiga oid huquqlariga doir to‘plamlarni tayyorlash»; 18-band — ozodlikdan mahrum etilganlar uchun «jazoni ijro etish muassasalarida masofadan turib ta’lim olish tizimini yo‘lga qo‘yish». «Ta’lim muassasalarida...» yo‘nalishining 13-bandi — «Tarbiyasi og‘ir voyaga yetmaganlarga kuchaytirilgan huquqiy ta’lim berish... maxsus dasturlarni qo‘llash».",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob (ta’lim yo‘nalishi 13-band; aholi yo‘nalishi 15, 17, 18-bandlar) · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya 1-bob: «15. Mehnat migrantlariga... maxsus axborot saytini ishlab chiqish»; «17. Nogironligi boʻlgan shaxslar... toʻplamlarni tayyorlash»; «18. ...masofadan turib taʼlim olish tizimini yoʻlga qoʻyish»; «13. Tarbiyasi ogʻir voyaga yetmaganlarga kuchaytirilgan huquqiy taʼlim...»"
+  },
+  {
+   "id": 1928,
+   "action": "rewrite",
+   "reason": "Nazariy ta’riflar moslashtiruvi Farmon matniga tayanmagan; AUTHOR.md 8(a) bo‘yicha Farmonning 1-bandidagi asosiy vazifalar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 1-bandi) Jamiyatda huquqiy ong va huquqiy madaniyatni yuksaltirishning asosiy vazifalari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiyaning muhim jihatlarini yosh avlodga bolaligidan boshlab o‘rgatish asosiy vazifalardan biri",
+      "2) huquqiy ong va madaniyatni singdirish umumta’lim maktablarining yuqori sinflaridan boshlanadi",
+      "3) davlat xizmatchilarida korrupsiyaga nisbatan murosasizlik munosabatini shakllantirish asosiy vazifalardan biri",
+      "4) huquqiy ong va madaniyatni oshirish tadbirlarida ijtimoiy sheriklik prinsiplaridan foydalanish tizimli yo‘lga qo‘yiladi",
+      "5) manzilli huquqiy targ‘ibot huquqni muhofaza qiluvchi organlarning mutlaq vakolati etib belgilangan"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "3, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-band: asosiy vazifalar qatorida «Konstitutsiyaning muhim jihatlarini ularga bolaligidan boshlab o‘rgatish» (1), «davlat xizmatchilarining... korrupsiya va boshqa huquqbuzarliklarga nisbatan murosasizlik munosabatini shakllantirish» (3), «ijtimoiy sheriklik prinsiplaridan keng va unumli foydalanishni tizimli asosda yo‘lga qo‘yish» (4) ko‘rsatilgan. 2 xato: huquqiy ong va madaniyat «maktabgacha ta’lim tizimidan boshlab» singdiriladi. 5 xato: manzilli targ‘ibotda davlat organlari, huquqni muhofaza qiluvchi organlar «hamda fuqarolik jamiyati institutlarining... o‘zaro hamkorligini mustahkamlash» nazarda tutilgan.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 1-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 1-band: «...maktabgacha taʼlim tizimidan boshlab, aholining barcha qatlamlariga huquqiy ong va huquqiy madaniyatni chuqur singdirish...»; «...ijtimoiy sheriklik prinsiplaridan keng va unumli foydalanishni tizimli asosda yoʻlga qoʻyish»"
+  },
+  {
+   "id": 1952,
+   "action": "rewrite",
+   "reason": "Tanlovlar fakti boshqa partiyadagi savolda (3032) so‘ralgan; savol Konsepsiyaning «Aholi barcha qatlamlari» yo‘nalishidagi tanlovlarga (7, 14-bandlar) ko‘chirildi, ta’lim tanlovlari chalg‘ituvchi qilindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi 7 va 14-bandlari) Ushbu yo‘nalishda o‘tkazilishi nazarda tutilgan tanlovlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) «Huquq bilimdonlari» ko‘rik-tanlovi",
+      "2) «Eng yaxshi huquq targ‘ibotchisi» tanlovi",
+      "3) «Huquqiy targ‘ibotni amalga oshirishda eng yaxshi innovatsion loyiha» tanlovi",
+      "4) korrupsiyaga qarshi targ‘ibot materiallari megatanlovi",
+      "5) «Mening huquq va majburiyatlarim» ko‘rik-tanlovi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Yo‘nalishning 7-bandi: «“Eng yaxshi huquq targ‘ibotchisi” va “Huquqiy targ‘ibotni amalga oshirishda eng yaxshi innovatsion loyiha” tanlovlarini o‘tkazib borish» (2, 3); 14-bandi: «korrupsiyaga qarshi targ‘ibot materiallari... megatanlovini o‘tkazish» (4). «Huquq bilimdonlari» (oliy ta’lim muassasalarida) va «Mening huquq va majburiyatlarim» (umumta’lim maktablarida) ko‘rik-tanlovlari boshqa — «Ta’lim muassasalarida huquqiy savodxonlikni oshirish» yo‘nalishining 7-bandida nazarda tutilgan, shuning uchun 1 va 5 xato.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi, 7, 14-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, aholi yo‘nalishi: «7. ...“Eng yaxshi huquq targʻibotchisi” va “Huquqiy targʻibotni amalga oshirishda eng yaxshi innovatsion loyiha” tanlovlarini...»; «14. ...korrupsiyaga qarshi targʻibot materiallari... megatanlovini oʻtkazish»"
+  },
+  {
+   "id": 1968,
+   "action": "rewrite",
+   "reason": "«Mahallaning asosiy afzalligi» Farmonda yo‘q talqin edi va 2732 bilan takrorlanardi; Konsepsiyaning mahalla yo‘nalishidagi aniq chora-tadbirlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Aholining huquqiy madaniyatini yuksaltirishda mahalla institutining rolini kuchaytirish» yo‘nalishi) Ushbu yo‘nalishdagi chora-tadbirlar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaatlarda ko‘tarilayotgan muammoli masalalar tahlil qilinib, manzilli va predmetli huquqiy targ‘ibot amalga oshiriladi",
+      "2) mahallalarda sayyor sud majlislarini o‘tkazish ko‘lami prokuratura organlari tomonidan kengaytiriladi",
+      "3) huquqbuzarliklarning oldini olish tadbirlari «Fidokor yoshlar» jamoatchilik patrul guruhlari bilan hamkorlikda o‘tkaziladi",
+      "4) profilaktika inspektorlari yordamchilarining yangi qonun hujjatlaridan xabardorligi oshiriladi",
+      "5) mahalla fuqarolar yig‘ini aholidan huquqiy savodxonlik bo‘yicha yillik sinov qabul qiladi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Mahalla yo‘nalishi: 1-band — murojaatlarda ko‘tarilayotgan masalalarni tahlil qilish va «manzilli va predmetli huquqiy targ‘ibotni amalga oshirish» (1); 5-band — «“Fidokor yoshlar” jamoatchilik patrul guruhlari bilan hamkorlikda» profilaktika tadbirlari (3); 6-band — profilaktika inspektorlari yordamchilarining «yangi qabul qilinayotgan qonun hujjatlaridan xabardorlik darajasini oshirish» (4). 2 xato: 4-bandga ko‘ra ochiq muloqotlar va sayyor sud majlislari «sudlar tomonidan» o‘tkaziladi. 5 xato: sinovlar Konsepsiyada ta’lim muassasalarida maxsus o‘quv kurslari yakunida o‘quvchi va talabalar uchun nazarda tutilgan.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, mahalla yo‘nalishi, 1, 4–6-bandlar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, mahalla yo‘nalishi: «4. ...sudlar tomonidan mahallalarda aholi bilan ochiq muloqotlarni... va sayyor sud majlislari oʻtkazish koʻlamini kengaytirish»; «5. “Fidokor yoshlar” jamoatchilik patrul guruhlari bilan hamkorlikda...»"
+  },
+  {
+   "id": 1970,
+   "action": "rewrite",
+   "reason": "OAV vazifasi haqidagi umumiy savol 1893 bilan takrorlanardi; Konsepsiyaning 3-bobidagi aniq chora-tadbirlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limining 3-bobi) Aholining huquqiy madaniyatini yuksaltirishda ommaviy axborot vositalari rolini kuchaytirish bo‘yicha nazarda tutilgan chora-tadbirlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) «Huquqiy axborot» radio loyihasini tashkil etish",
+      "2) huquqiy davriy nashrlarni internet tarmog‘iga integratsiya qilish",
+      "3) davlat organi nufuziga ta’sir ko‘rsatuvchi salbiy xabarlarga munosabat bildirishni cheklash",
+      "4) huquqiy sohani yorituvchi jurnalistlarni tayyorlash tizimi yuzasidan takliflar ishlab chiqish",
+      "5) OAVning huquqiy targ‘ibot faoliyatini davlat budjetidan majburiy moliyalashtirish"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "3-bob: «4. ...“Huquqiy axborot” radio loyihasini tashkil etish» (1); «3. Huquqiy davriy nashrlarni internet tarmog‘iga integratsiya qilish» (2); «5. Huquqiy sohani yorituvchi jurnalistlarni tayyorlash... tizimini yaratish yuzasidan takliflar ishlab chiqish» (4). 3 xato: 9-bandda aksincha, davlat organi nufuziga ta’sir ko‘rsatadigan salbiy xabarlar bo‘yicha «zudlik bilan munosabat bildirib borish mexanizmini yaratish» nazarda tutilgan. 5 xato: 2-bandda OAV faoliyatini rag‘batlantirishning huquqiy mexanizmlari bo‘yicha takliflar tayyorlash ko‘zda tutilgan, majburiy budjet moliyalashtirish emas.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 3-bob · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya 3-bob: «3. Huquqiy davriy nashrlarni internet tarmogʻiga integratsiya qilish...»; «4. ...“Huquqiy axborot” radio loyihasini...»; «9. ...salbiy xabarlar boʻyicha zudlik bilan munosabat bildirib borish mexanizmini yaratish»"
+  },
+  {
+   "id": 1982,
+   "action": "rewrite",
+   "reason": "Moslashtirish 1903 bilan takrorlanardi va Farmonda yo‘q yondashuvlarga tayangan; Konsepsiyaning 4-bobidagi yuridik ta’limga oid aniq normalarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limining 4-bobi) Yuridik ta’lim va yuridik kadrlar tayyorlash tizimini rivojlantirishga oid qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) yuridik fanni rivojlantirishga hissa qo‘shgan chet el fuqarolariga ham faxriy doktor darajasini berish tartibi joriy etiladi",
+      "2) Toshkent davlat yuridik universiteti magistraturasida «Huquq va Tibbiyot», «Huquq va Qurilish» mutaxassisliklari ochiladi",
+      "3) huquqiy mavzular bo‘yicha dars beruvchi pedagoglarni qayta tayyorlash nazarda tutilmagan",
+      "4) o‘quv jarayoniga klinik yuridik ta’limni tatbiq etishda xorijiy tajribadan foydalaniladi",
+      "5) Toshkent davlat yuridik universiteti bakalavriatida «Huquq va Iqtisodiyot» mutaxassisligi ochiladi"
+     ],
+     "options": [
+      "2, 5",
+      "3, 5",
+      "1, 3",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-bob: 4-band — «O‘zbekiston fuqarolari, chet el fuqarolari, fuqaroligi bo‘lmagan shaxslarga faxriy doktor darajasini berish tartibini joriy etish» (1 to‘g‘ri); 5-band — klinik yuridik ta’limni tatbiq etishda «xorijiy mamlakatlarning ijobiy tajribasidan... foydalanish» va TDYU «magistratura bosqichida “Huquq va Tibbiyot”, “Huquq va Qurilish” kabi mutaxassisliklar ochilishini ta’minlash» (2, 4 to‘g‘ri). 3 xato: 6-bandda «Huquqiy mavzular bo‘yicha ta’lim beruvchi pedagog-o‘qituvchilarni tayyorlash, qayta tayyorlash» to‘g‘ridan to‘g‘ri nazarda tutilgan. 5 xato: bakalavriatda «Huquq va Iqtisodiyot» mutaxassisligi Konsepsiyada yo‘q.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 4-bob · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya 4-bob: «4. ...chet el fuqarolari, fuqaroligi boʻlmagan shaxslarga faxriy doktor darajasini berish...»; «...magistratura bosqichida “Huquq va Tibbiyot”, “Huquq va Qurilish”...»; «6. ...pedagog-oʻqituvchilarni tayyorlash, qayta tayyorlash...»"
+  },
+  {
+   "id": 1997,
+   "action": "rewrite",
+   "reason": "Mas’ul tashkilotlar moslashtiruvi Farmonda bunday taqsimlanmagan (masalan, \"Adliya huzuridagi markaz\"); Konsepsiyaning 2-bobidagi innovatsion loyihalar tavsifiga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limining 2-bobi) Huquqiy targ‘ibotning innovatsion loyihalarini ularning Konsepsiyadagi tavsifi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "Milliy huquqiy internet portali",
+      "Advice.uz huquqiy axborot tizimi",
+      "«Huquqiy test» loyihasi",
+      "«Huquqiy axborot» telegram kanali"
+     ],
+     "right": [
+      "fuqarolar o‘z huquqiy bilim darajasini sinashi uchun turli bosqichlarga ega",
+      "o‘zbek, rus va ingliz tillarida qonun hujjatlari mazmunini qisqacha yoritadi",
+      "maqsadli auditoriyalar uchun majburiy kurslarni (mandatory courses) qamraydi",
+      "«O‘zbekiston huquqiy forumi» sayti, davlat xizmatlari elektron tizimi bilan bog‘lanadi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "2-bob: 1-band — Milliy huquqiy internet portali tarkibida «maqsadli auditoriyalar (davlat xizmatchilari, pedagoglar va boshqalar) uchun majburiy kurslar (mandatory courses)»; 2-band — «davlat xizmatlari ko‘rsatish elektron tizimi bilan bog‘lanadigan Advice.uz huquqiy axborot tizimini (“O‘zbekiston huquqiy forumi” saytini)» yaratish; 3-band — fuqarolarning bilim darajasini sinash uchun «turli bosqichlarga ega bo‘lgan “Huquqiy test” loyihasi»; 5-band — «o‘zbek, rus va ingliz tillarida “Huquqiy axborot” telegram kanali».",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 2-bob, 1–3, 5-bandlar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya 2-bob: «...majburiy kurslar (mandatory courses)»; «2. ...Advice.uz huquqiy axborot tizimini (“Oʻzbekiston huquqiy forumi” saytini)...»; «3. ...“Huquqiy test” loyihasini...»; «5. ...oʻzbek, rus va ingliz tillarida “Huquqiy axborot” telegram kanalini...»"
+  },
+  {
+   "id": 2012,
+   "action": "rewrite",
+   "reason": "«So‘nggi tahrir 2023-yil 3-iyul» eskirgan (Farmonga 2026-yil 6-maydagi PF-78 bilan ham o‘zgartish kiritilgan) va sanani yodlashga oid edi; PF-107 tahririda bayon etilgan 14-band mazmuniga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 14-bandi, 2023-yil 3-iyuldagi PF-107-son Farmon tahririda) Davlat ilmiy-texnik dasturlari doirasidagi amaliy loyihalar tanlovida huquqiy ong va huquqiy madaniyatni yuksaltirishning tashkiliy-huquqiy, pedagogik-psixologik jihatlarini tadqiq etishga oid mavzularni muntazam e’lon qilib borish qaysi tashkilotga yuklatilgan?",
+    "payload": {
+     "options": [
+      "Huquqiy siyosat tadqiqot instituti",
+      "O‘zbekiston Fanlar akademiyasi",
+      "Innovatsion rivojlanish agentligi",
+      "Toshkent davlat yuridik universiteti"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-band (PF-107 tahririda): «O‘zbekiston Respublikasi Oliy ta’lim, fan va innovatsiyalar vazirligi huzuridagi Innovatsion rivojlanish agentligi davlat ilmiy-texnik dasturlari doirasida... tanlovida... mavzularni muntazam e’lon qilib borsin». Huquqiy siyosat tadqiqot instituti, Fanlar akademiyasi va TDYU bu bandda ijrochi sifatida ko‘rsatilmagan. Farmon matniga keyinchalik 2026-yil 6-maydagi PF-78 bilan ham o‘zgartishlar kiritilgan, lekin 14-band PF-107 tahririda qolgan.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 14-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 14-band: «Oʻzbekiston Respublikasi Oliy taʼlim, fan va innovatsiyalar vazirligi huzuridagi Innovatsion rivojlanish agentligi... mavzularni muntazam eʼlon qilib borsin.» (PF-107, 04.07.2023 tahririda)"
+  },
+  {
+   "id": 2155,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izohda band ko‘rsatilmagan; to‘g‘ri variant boshqalardan ancha batafsil edi. Konsepsiyaning ta’lim yo‘nalishi 6-bandi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Ta’lim muassasalarida huquqiy savodxonlikni oshirish» yo‘nalishi 6-bandi) «Street law» (Ko‘cha huquqi — oddiy huquq) loyihasi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) loyiha yoshlarga o‘z huquqlarini himoya qilishning amaliy mexanizmlarini o‘rgatishga qaratilgan",
+      "2) ko‘ngillilar guruhi huquqni muhofaza qiluvchi organlar xodimlaridan shakllantiriladi",
+      "3) ko‘ngillilar guruhiga yuridik kollejlar o‘quvchilari va nodavlat tashkilotlar vakillari ham kiradi",
+      "4) ko‘ngillilar mashg‘ulotlarni oliy ta’lim muassasalari talabalari uchun o‘tkazadi",
+      "5) ko‘ngillilar guruhlari uchun interaktiv mashg‘ulotlar metodikasi bo‘yicha treninglar o‘tkaziladi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-band: «Yoshlarga o‘z huquqlarini himoya qilishning amaliy mexanizmlarini o‘rgatishga qaratilgan “Street law”... loyihasi» (1); ko‘ngillilar guruhi «huquqshunoslikka ixtisoslashtirilgan oliy ta’lim muassasalari talabalari, yuridik kollejlar o‘quvchilari, nodavlat tashkilotlar vakillaridan» shakllantiriladi (3, 2 xato); «ko‘ngillilar guruhlari uchun interaktiv mashg‘ulotlar olib borish metodikasi bo‘yicha treninglar» o‘tkaziladi (5). 4 xato: ko‘ngillilar mashg‘ulotlarni «maktabgacha ta’lim tashkilotlari tarbiyalanuvchilari hamda umumta’lim maktablari o‘quvchilari uchun» o‘tkazadi.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, ta’lim yo‘nalishi, 6-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, ta’lim yo‘nalishi 6-band: «...talabalari, yuridik kollejlar oʻquvchilari, nodavlat tashkilotlar vakillaridan iborat koʻngillilar (volonter) guruhini shakllantirish...; koʻngillilar tomonidan maktabgacha taʼlim tashkilotlari tarbiyalanuvchilari hamda umumtaʼlim maktablari oʻquvchilari uchun mashgʻulotlar oʻtkazish»"
+  },
+  {
+   "id": 2194,
+   "action": "rewrite",
+   "reason": "«5 yo‘nalish» javobi noaniq edi (III bo‘limda 5 ta bob, 1-bobda 5 ta yo‘nalish) va izohdagi yo‘nalishlar ro‘yxati matnga mos emas; ta’lim yo‘nalishining aniq bandlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Ta’lim muassasalarida huquqiy savodxonlikni oshirish» yo‘nalishi) Ushbu yo‘nalishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) «O‘zbekiston Respublikasi Konstitutsiyasini o‘rganish» va «Inson huquqlarini o‘rganish» maxsus kurslari yakunida o‘quvchi va talabalar o‘rtasida sinovlar tashkil qilinadi",
+      "2) «Huquq bilimdonlari» yoshlar huquqiy klublari oliy ta’lim muassasalarida tashkil etiladi",
+      "3) huquq fanidan olimpiadalar umumta’lim va o‘rta maxsus, kasb-hunar ta’limi sohasida o‘tkaziladi",
+      "4) yoshlarning yo‘l harakati qoidalarini buzishining oldini olish uchun «Eng tartibli yosh haydovchi» loyihasi tashkil etiladi",
+      "5) davlat ramzlarini e’zozlash g‘oyalari «Huquqiy madaniyat oyligi» doirasida targ‘ib qilinadi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 2, 3",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Ta’lim yo‘nalishi: 1-band — maxsus o‘quv kurslari «yakuni bo‘yicha o‘quvchi va talabalar orasida sinovlar tashkil qilish» (1); 12-band — «Umumta’lim va o‘rta maxsus, kasb-hunar ta’limi sohasida huquq fanidan olimpiadalar o‘tkazish» (3); 17-band — «“Eng tartibli yosh haydovchi” loyihasini tashkil etish» (4). 2 xato: 11-bandga ko‘ra «Huquq bilimdonlari» klublari «o‘rta maxsus, kasb-hunar ta’limi muassasalarida» tashkil etiladi. 5 xato: 15-bandga ko‘ra davlat ramzlarini e’zozlash «“ochiq darslar” va o‘quv mashg‘ulotlari» orqali targ‘ib qilinadi; «Huquqiy madaniyat oyligi» davlat organlari uchun nazarda tutilgan.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, ta’lim yo‘nalishi, 1, 11, 12, 15, 17-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, ta’lim yo‘nalishi: «11. Oʻrta maxsus, kasb-hunar taʼlimi muassasalarida... “Huquq bilimdonlari” yoshlar huquqiy klublarini...»; «12. ...huquq fanidan olimpiadalar...»; «15. ...davlat ramzlarini eʼzozlash... “ochiq darslar”...»; «17. ...“Eng tartibli yosh haydovchi” loyihasini...»"
+  },
+  {
+   "id": 2199,
+   "action": "rewrite",
+   "reason": "Nazariy savol manbasiz edi va 2453 bilan bir faktni so‘rardi; AUTHOR.md 8(b) bo‘yicha darslikdagi «huquq ustuvorligi» ta’rifiga bog‘landi, chalg‘ituvchilar shu darsdagi boshqa ta’riflardan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars) Darslikka ko‘ra «huquq ustuvorligi» («Rule of law») tushunchasining ta’rifi qaysi javobda berilgan?",
+    "payload": {
+     "options": [
+      "kishilarning huquqiy bilim darajasi, huquqqa nisbatan ongli munosabati, huquqni hurmat qilishi va unga rioya qilishi",
+      "kishilarning qonunlar va boshqa huquqiy hodisalar haqidagi bilimlari, tasavvurlari yig‘indisi",
+      "kishilarning huquqqa, qonunlarga salbiy, ularni inkor qiluvchi, hurmatsiz munosabatda bo‘lishi",
+      "davlat, mansabdor shaxslar, fuqarolar va birlashmalar faoliyatining huquq bilan bog‘liqligi, huquqqa mos holda amalga oshirilishi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Darslik: «Huquq ustuvorligi (“Rule of law”) – davlat va mansabdor shaxslarning, fuqarolar va birlashmalarining faoliyati huquq bilan bog‘liqligi, huquqqa mos holda amalga oshirilishidir». Birinchi variant — huquqiy madaniyat ta’rifi, ikkinchisi — huquqiy ong ta’rifi, uchinchisi — huquqiy nigilizm ta’rifi (shu darsda berilgan).",
+    "source_note": "«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars (Huquqiy davlatda konstitutsiyaning o‘rni) · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "HUQUQSHUNOSLIK KURSI/01_MAKTAB_DARSLIGI — 9-sinf darsligi, 3-dars: «Huquq ustuvorligi (“Rule of law”) – davlat va mansabdor shaxslarning, fuqarolar va birlashmalarining faoliyati huquq bilan bogʻliqligi, huquqqa mos holda amalga oshirilishidir.»"
+  },
+  {
+   "id": 2218,
+   "action": "rewrite",
+   "reason": "«Barcha aholi» javobi 2935 bilan takrorlanardi va variantlardagi «faqat» so‘zi javobni ochib berardi; Konsepsiyaning harbiy xizmatchilarga oid 20-bandi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi 20-bandi) Harbiy qism qo‘mondoni Konsepsiya asosida harbiy xizmatchilarning huquqiy ongi va madaniyatini yuksaltirish rejasini tuzmoqda. Rejadagi qaysi tadbir Konsepsiyaga MOS keladi?",
+    "payload": {
+     "options": [
+      "har haftaning dushanba kuni «Huquqiy axborot kuni»ni o‘tkazish",
+      "har oyning juma kuni «Huquqiy savodxonlik soati»ni tashkil qilish",
+      "har chorakda «Korrupsiyaga qarshi kurashish oyligi»ni o‘tkazish",
+      "har yarim yilda «Huquq bilimdonlari» ko‘rik-tanlovini o‘tkazish"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-band: harbiy xizmatchilarning huquqiy madaniyatini yuksaltirish maqsadida «harbiy qismlarda har oyning juma kuni “Huquqiy savodxonlik soati”ni tashkil qilish», shuningdek harbiy xizmatchilar, ularning oila a’zolari va Temurbeklar maktablari o‘quvchilarining huquqiy bilimlarini oshirib borish nazarda tutilgan. «Huquqiy axborot kuni» — mahallalar uchun loyiha; «Korrupsiyaga qarshi kurashish oyligi» — davlat organlari va muassasalarida o‘tkaziladi; «Huquq bilimdonlari» ko‘rik-tanlovi — oliy ta’lim muassasalari uchun.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi, 20-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, aholi yo‘nalishi 20-band: «harbiy qismlarda har oyning juma kuni “Huquqiy savodxonlik soati”ni tashkil qilish...»"
+  },
+  {
+   "id": 2225,
+   "action": "rewrite",
+   "reason": "Variantlarda «faqat» so‘zi javobni ochib berardi, manba band ko‘rsatilmagan; Konsepsiyaning oila yo‘nalishidagi chora-tadbirlar (2026-yil PF-78 tahririni hisobga olgan holda) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Oilada huquqiy tarbiyani shakllantirish va huquqiy madaniyatni yuksaltirish» yo‘nalishi) Ushbu yo‘nalishda nazarda tutilgan chora-tadbirlarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiyani o‘rgatishga doir ilk tushunchalar beriladigan bolalar uchun maxsus huquqiy portal yaratish",
+      "2) bolalarga huquqiy tarbiya berish bo‘yicha ota-onalar uchun uslubiy tavsiyalar ishlab chiqish",
+      "3) har bir oila a’zosi uchun huquqiy savodxonlik bo‘yicha majburiy test o‘tkazish",
+      "4) nikoh yoshi va aliment to‘lash shartlari bo‘yicha ijtimoiy videoroliklar tayyorlash",
+      "5) oilaviy nizolarni hal etish uchun mahallalarda sayyor sud majlislarini o‘tkazish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 3, 4",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "Oila yo‘nalishi: 1-band — «Bolalar uchun maxsus huquqiy portal yaratish. Unda: Konstitutsiyani o‘rgatishga doir ilk tushunchalar...» (1); 2-band — «ota-onalar uchun uslubiy tavsiyalar ishlab chiqish va tarqatish» (2); 8-band (2026-yil 6-maydagi PF-78 tahririda) — «nikoh yoshi, aliment to‘lash shartlari... to‘g‘risida huquqiy targ‘ibot materiallari va ijtimoiy videoroliklar tayyorlash» (4). 3 xato: oilalar uchun majburiy test Konsepsiyada yo‘q («Huquqiy test» — fuqarolar o‘z bilimini sinashi uchun internetdagi loyiha). 5 xato: sayyor sud majlislari mahalla yo‘nalishida, jinoyatchilik va nizolarning oldini olish maqsadida nazarda tutilgan, oila yo‘nalishida emas.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, oila yo‘nalishi, 1, 2, 8-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, oila yo‘nalishi: «1. Bolalar uchun maxsus huquqiy portal yaratish...»; «2. ...ota-onalar uchun uslubiy tavsiyalar...»; «8. Yoshlar va ota-onalar oʻrtasida nikoh yoshi, aliment toʻlash shartlari... ijtimoiy videoroliklar tayyorlash...» (PF-78, 07.05.2026 tahririda)"
+  },
+  {
+   "id": 2252,
+   "action": "rewrite",
+   "reason": "«Huquqiy monitoring» ta’rifi Farmonda yo‘q edi; 12-banddagi monitoring ko‘rsatkichlari bo‘yicha Hukumat qarori loyihasini kiritish muddati asosida kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 12-bandi) Farmon 2019-yil 9-yanvarda imzolanib, 10-yanvarda kuchga kirgan. Adliya vazirligi jamiyatda huquqiy madaniyatni yuksaltirish bo‘yicha tadbirlarni monitoring qilish va baholash ko‘rsatkichlarini tasdiqlash to‘g‘risidagi Hukumat qarori loyihasini Vazirlar Mahkamasiga 2019-yil 20-martda kiritdi. Farmonda belgilangan muddatga rioya qilinganmi?",
+    "payload": {
+     "options": [
+      "rioya qilingan — loyiha uch oy muddatda kiritilishi kerak edi",
+      "muddat o‘tkazilgan — loyiha bir oy muddatda kiritilishi kerak edi",
+      "rioya qilingan — loyiha 2019-yil 1-iyulga qadar kiritilishi kerak edi",
+      "muddat o‘tkazilgan — loyiha ikki oy muddatda kiritilishi kerak edi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-band: Adliya vazirligi «ikki oy muddatda Jamiyatda huquqiy madaniyatni yuksaltirish bo‘yicha tadbirlarni monitoring qilish va baholashning ko‘rsatkichlarini tasdiqlash to‘g‘risidagi Hukumat qarori loyihasini ishlab chiqsin va belgilangan tartibda Vazirlar Mahkamasiga kiritsin». Ikki oy 2019-yil martining boshida tugaydi, 20-mart esa undan keyin — muddat o‘tkazilgan. Uch oy — shu banddagi pro bono hujjati loyihasi muddati; bir oy — «Huquqiy axborot kuni» va bepul maslahat kurslari muddati; 2019-yil 1-iyul — Advice.uz tizimini ishga tushirish muddati.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 12-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 12-band: «ikki oy muddatda Jamiyatda huquqiy madaniyatni yuksaltirish boʻyicha tadbirlarni monitoring qilish va baholashning koʻrsatkichlarini tasdiqlash toʻgʻrisidagi Hukumat qarori loyihasini ishlab chiqsin...»"
+  },
+  {
+   "id": 2328,
+   "action": "rewrite",
+   "reason": "«Huquqiy makon» tushunchasi Farmonda yo‘q edi; AUTHOR.md 8(a) bo‘yicha Farmonning 15-bandidagi NNTlarga davlat ijtimoiy buyurtmasi normasiga bog‘langan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 15-bandi) «Huquqiy ko‘mak» nodavlat notijorat tashkiloti yoshlar o‘rtasida huquqiy madaniyatni targ‘ib qilish loyihasini ishlab chiqdi. Davlat boshqaruvi organi loyihani amalga oshirishda tashkilotni qo‘llab-quvvatlamoqchi. Farmonning 15-bandida qanday moliyalashtirish usuli nazarda tutilgan?",
+    "payload": {
+     "options": [
+      "davlat budjeti mablag‘lari hisobidan davlat ijtimoiy buyurtmasi berish",
+      "budjetdan tashqari mablag‘lar hisobidan davlat ijtimoiy buyurtmasi berish",
+      "budjetdan tashqari mablag‘lar hisobidan davlat xaridi shartnomasi tuzish",
+      "Vazirlar Mahkamasining zaxira jamg‘armasidan qaytarilmaydigan grant ajratish"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-band: «davlat boshqaruvi organlari jamiyatda huquqiy ong va huquqiy madaniyatni targ‘ib qilish bilan bog‘liq loyihalarni amalga oshirish uchun belgilangan tartibda nodavlat notijorat tashkilotlariga budjetdan tashqari mablag‘lar hisobidan davlat ijtimoiy buyurtmasini berishi mumkin». Demak, manba — budjetdan tashqari mablag‘lar, shakl — davlat ijtimoiy buyurtmasi. Davlat budjeti manbai, davlat xaridi shartnomasi va VM zaxira jamg‘armasidan grant bu bandda nazarda tutilmagan. 16-band esa davlat organlarining o‘z huquqiy-ma’rifiy tadbirlari xarajatlarini smetada nazarda tutishiga tegishli.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 15-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 15-band: «...nodavlat notijorat tashkilotlariga budjetdan tashqari mablagʻlar hisobidan davlat ijtimoiy buyurtmasini berishi mumkin.»"
+  },
+  {
+   "id": 2429,
+   "action": "rewrite",
+   "reason": "Nazariy savol manbasiz edi, variantlardagi «faqat» javobni ochib berardi; AUTHOR.md 8(b) bo‘yicha darslikdagi «huquqiy madaniyatga ega shaxs» belgilariga bog‘langan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars) Darslikka ko‘ra huquqiy madaniyatga ega shaxsga xos belgilarni aniqlang.",
+    "payload": {
+     "statements": [
+      "1) barcha amaldagi qonunlarni yoddan biladi",
+      "2) qonun normalarini muayyan darajada biladi",
+      "3) ijobiy huquqiy ong egasi bo‘ladi",
+      "4) huquqiy normalarni faqat jazo qo‘rquvi tufayli bajaradi",
+      "5) huquqni hurmat qilishga asoslangan xulq-atvorga ega bo‘ladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Darslikdagi «Huquqiy madaniyatga ega shaxs» chizmasi: «Qonun normalarini muayyan darajada biladi», «Ijobiy huquqiy ong egasi bo‘ladi», «Huquqni hurmat qilishga asoslangan xulq-atvorga ega bo‘ladi» — 2, 3, 5. 1 xato: darslikda «Barcha fuqarolar mavjud qonunlarni yoddan bilmasligi mumkin» deyilgan, talab — o‘z huquq va manfaatlariga aloqador qonunlarni bilish. 4 xato: huquqiy madaniyat huquqni hurmat qilish va unga ongli rioya qilishni anglatadi, jazo qo‘rquvini emas.",
+    "source_note": "«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars (Huquqiy davlatda konstitutsiyaning o‘rni) · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "HUQUQSHUNOSLIK KURSI/01_MAKTAB_DARSLIGI — 9-sinf darsligi, 3-dars: «Huquqiy madaniyatga ega shaxs: Qonun normalarini muayyan darajada biladi; Ijobiy huquqiy ong egasi boʻladi; Huquqni hurmat qilishga asoslangan xulq-atvorga ega boʻladi»"
+  },
+  {
+   "id": 2453,
+   "action": "rewrite",
+   "reason": "Nazariy savol manbasiz edi va variantlar notekis (\"Bir xil tushuncha\"); AUTHOR.md 8(b) bo‘yicha darslikdagi huquqiy davlat ta’rifiga bog‘langan «nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars) Darslikdagi ta’rifga ko‘ra, huquqiy davlat — huquq ustuvorligi ta’minlangan, inson va fuqarolarning huquq va erkinliklari kafolatlangan, hokimiyatni amalga oshirishda (bevosita yoki vakillar orqali) ___ ishtiroki ta’minlanuvchi davlatdir.",
+    "payload": {
+     "options": [
+      "partiyalarning",
+      "xalqning",
+      "hokimlarning",
+      "sudyalarning"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Darslik: «Huquqiy davlat bu – huquq ustuvorligi ta’minlangan, inson va fuqarolarning huquq va erkinliklari kafolatlangan, hokimiyatni amalga oshirishda (bevosita yoki vakillar orqali) xalqning ishtiroki ta’minlanuvchi davlatdir». Siyosiy partiyalar, hokimlar yoki sudyalar ta’rifda ko‘rsatilmagan — ta’rifda xalqning bevosita yoki vakillar orqali ishtiroki ko‘rsatilgan.",
+    "source_note": "«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars (Huquqiy davlatda konstitutsiyaning o‘rni) · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "HUQUQSHUNOSLIK KURSI/01_MAKTAB_DARSLIGI — 9-sinf darsligi, 3-dars: «Huquqiy davlat bu – huquq ustuvorligi taʼminlangan, inson va fuqarolarning huquq va erkinliklari kafolatlangan, hokimiyatni amalga oshirishda (bevosita yoki vakillar orqali) xalqning ishtiroki taʼminlanuvchi davlatdir.»"
+  },
+  {
+   "id": 2492,
+   "action": "rewrite",
+   "reason": "Moslashtirish 1997 bilan takrorlanardi, «Xalq ta’limi vazirligi» kabi organlar amaldagi tahrirda o‘zgargan; Farmonning 9, 11, 16, 18-bandlaridagi aniq topshiriqlar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 9, 11, 16 va 18-bandlari) Farmonda organlarga yuklatilgan vazifalar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Maktabgacha ta’lim vazirligi Adliya vazirligi bilan birgalikda «Bola huquqlari va majburiyatlari» mavzusidagi mashg‘ulotlarni joriy etish bo‘yicha takliflarni ikki oy muddatda Vazirlar Mahkamasiga kiritadi",
+      "2) ta’lim muassasalarida huquqbuzarliklar va giyohvandlikning oldini olish bo‘yicha maxsus dasturlarni ishlab chiqish olti oy muddatda topshirilgan",
+      "3) davlat va xo‘jalik boshqaruvi organlari, mahalliy davlat hokimiyati organlari Farmondan kelib chiqadigan huquqiy-ma’rifiy tadbirlar mablag‘larini o‘z xarajatlar smetasida nazarda tutadi",
+      "4) qonun hujjatlariga Farmondan kelib chiqadigan o‘zgartishlar bo‘yicha takliflarni Bosh prokuratura Vazirlar Mahkamasiga kiritadi"
+     ],
+     "options": [
+      "2, 4",
+      "1, 3",
+      "1, 2",
+      "3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-band: Maktabgacha ta’lim vazirligi Adliya vazirligi bilan birgalikda «ikki oy muddatda... “Bola huquqlari va majburiyatlari” mavzusidagi mashg‘ulotlarni... joriy etish bo‘yicha takliflar ishlab chiqsin va... Vazirlar Mahkamasiga kiritsin» (1). 16-band: davlat va xo‘jalik boshqaruvi organlari, mahalliy davlat hokimiyati organlari tadbirlar mablag‘larini «o‘zlarining xarajatlar smetasida nazarda tutib borsin» (3). 2 xato: 11-bandda maxsus dasturlar uchun «ikki oy muddat» belgilangan. 4 xato: 18-bandga ko‘ra takliflarni Bosh prokuratura emas, «Adliya vazirligi manfaatdor vazirlik va idoralar bilan birgalikda ikki oy muddatda» kiritadi.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 9, 11, 16, 18-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 9-band: «...ikki oy muddatda... “Bola huquqlari va majburiyatlari”...»; 11-band: «...ikki oy muddatda taʼlim muassasalarida... maxsus dasturlar...»; 18-band: «Oʻzbekiston Respublikasi Adliya vazirligi... ikki oy muddatda qonun hujjatlariga... takliflar kiritsin.»"
+  },
+  {
+   "id": 2539,
+   "action": "rewrite",
+   "reason": "«Fuqarolik jamiyati» ta’rifi Farmonda yo‘q edi; AUTHOR.md 8(a) bo‘yicha Konsepsiyaning I bo‘limida sanab o‘tilgan kamchiliklar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining I bo‘limi) Konsepsiyada jamiyatda huquqiy madaniyatni yuksaltirishdagi kamchiliklar sifatida qaysilar ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) huquqiy madaniyatni yuksaltirish tadbirlarida nodavlat notijorat tashkilotlari bilan samarali hamkorlik tizimi yaratilmagan",
+      "2) huquqiy tadbirlar an’anaviy usullarda o‘tkazilib, veb-texnologiyalardan foydalanilmayapti",
+      "3) huquqiy targ‘ibot bilan shug‘ullanuvchi davlat organlari soni haddan tashqari ko‘payib ketgan",
+      "4) huquqiy savodxonlikni oshirishga qaratilgan loyihalarni rag‘batlantirishning huquqiy mexanizmlari mavjud emas",
+      "5) yuridik oliy ta’lim muassasalari soni yetarli emasligi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "2, 3, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "I bo‘lim: «uchinchidan, ...nodavlat notijorat tashkilotlari va fuqarolik jamiyatining boshqa institutlari bilan samarali hamkorlik tizimi yaratilmagan, ijtimoiy sheriklik prinsipi asosida ishlar tashkil etilmagan» (1); «oltinchidan, huquqiy tadbirlar hamon an’anaviy usullarda... veb-texnologiyalardan foydalanilmayapti» (2); «yettinchidan, huquqiy savodxonlikni oshirishga qaratilgan loyihalarni rag‘batlantirishning huquqiy mexanizmlari mavjud emas» (4). 3 xato: «beshinchidan» bandida aksincha, targ‘ibotda davlat organlarining faol ishtiroki ta’minlanmayotgani qayd etilgan. 5 xato: yuridik oliy ta’lim muassasalari soni kamchilik sifatida ko‘rsatilmagan.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, I bo‘lim · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya I bo‘lim: «uchinchidan... samarali hamkorlik tizimi yaratilmagan...»; «beshinchidan... davlat organlari va boshqa sohaviy xizmatlarning faol ishtiroki taʼminlanmayapti»; «oltinchidan... veb-texnologiyalardan foydalanilmayapti»; «yettinchidan... ragʻbatlantirishning huquqiy mexanizmlari mavjud emas»"
+  },
+  {
+   "id": 2682,
+   "action": "rewrite",
+   "reason": "Monitoring tizimini Adliya boshqarishi haqidagi fakt 2252 va 3458 bilan takrorlanardi; Farmonning 19-bandidagi ijroni nazorat qiluvchi mansabdor shaxslar haqidagi savolga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 19-bandi) Farmonning ijrosini nazorat qilish qaysi mansabdor shaxslar zimmasiga yuklangan?",
+    "payload": {
+     "options": [
+      "Adliya vaziri, Ichki ishlar vaziri va Oliy sud raisining o‘rinbosari",
+      "Senat Raisi, Qonunchilik palatasi Spikeri va Bosh prokuror",
+      "Bosh vazir, Bosh prokuror va Prezident maslahatchisining birinchi o‘rinbosari",
+      "Bosh vazir, Adliya vaziri va Prezident Administratsiyasi rahbarining o‘rinbosari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-band: «Mazkur Farmonning ijrosini nazorat qilish O‘zbekiston Respublikasining Bosh vaziri A.N. Aripov, O‘zbekiston Respublikasi Bosh prokurori O.B. Murodov va O‘zbekiston Respublikasi Prezidenti maslahatchisining birinchi o‘rinbosari B.M. Mavlonov zimmasiga yuklansin». Adliya vazirligi 5-bandga ko‘ra muvofiqlashtiruvchi organ, nazoratchi emas; Ichki ishlar vaziri, Oliy sud, Senat va Qonunchilik palatasi rahbarlari 19-bandda ko‘rsatilmagan (Oliy Majlis palatalariga 8-bandda parlament nazorati faqat tavsiya etilgan).",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 19-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 19-band: «...ijrosini nazorat qilish Oʻzbekiston Respublikasining Bosh vaziri A.N. Aripov, ...Bosh prokurori O.B. Murodov va ...Prezidenti maslahatchisining birinchi oʻrinbosari B.M. Mavlonov zimmasiga yuklansin.»"
+  },
+  {
+   "id": 2693,
+   "action": "rewrite",
+   "reason": "Qabul qilingan yilni yodlashga oid trivial savol; Farmonning 8-bandidagi Oliy Majlis palatalariga tavsiya etilgan nazorat turi haqidagi «nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 8-bandi) Oliy Majlis palatalariga davlat organlari va tashkilotlarining huquqiy targ‘ibotni amalga oshirish hamda aholining huquqiy savodxonligini oshirish bo‘yicha faoliyati ustidan ta’sirchan ___ nazoratini yo‘lga qo‘yish tavsiya etilgan.",
+    "payload": {
+     "options": [
+      "jamoatchilik",
+      "parlament",
+      "prokuror",
+      "idoraviy"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-band: «O‘zbekiston Respublikasi Oliy Majlis palatalariga davlat organlari va tashkilotlarining huquqiy targ‘ibotni amalga oshirish... faoliyati ustidan ta’sirchan parlament nazoratini yo‘lga qo‘yish tavsiya etilsin». Jamoatchilik nazoratini ta’minlashda OAV rolini oshirish 17-bandda boshqa organlarga yuklangan; prokuror va idoraviy nazorat 8-bandda tilga olinmagan.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 8-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 8-band: «...faoliyati ustidan taʼsirchan parlament nazoratini yoʻlga qoʻyish tavsiya etilsin.»"
+  },
+  {
+   "id": 2732,
+   "action": "rewrite",
+   "reason": "Mahalla roli haqidagi savol 1968 bilan takrorlanardi, chalg‘ituvchilar absurd edi; Konsepsiya mahalla yo‘nalishining 3-bandidagi «Huquqiy axborot kuni» ijrochilari haqidagi savolga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Aholining huquqiy madaniyatini yuksaltirishda mahalla institutining rolini kuchaytirish» yo‘nalishi 3-bandi) Mahallalarda tashkil etiladigan «Huquqiy axborot kuni» loyihasida aholiga huquqiy tushuntirishlar kimlar tomonidan berilishi nazarda tutilgan?",
+    "payload": {
+     "options": [
+      "sudyalar va sud apparati xodimlaridan iborat sayyor qabul guruhlari",
+      "profilaktika inspektorlari va «Fidokor yoshlar» patrul guruhlari a’zolari",
+      "huquqshunos talabalar va yuridik kollej o‘quvchilaridan iborat ko‘ngillilar",
+      "advokatlar, notariuslar, yuridik xizmatlar xodimlari kabi malakali mutaxassislar"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-band: «Mahallalarda “Huquqiy axborot kuni” loyihasini tashkil etish, bunda aniq bir kunda rejalashtirilgan yo‘nalish bo‘yicha malakali mutaxassislar (advokatlar, notariuslar, yuridik xizmatlar xodimlari va boshqalar) tomonidan aholiga huquqiy tushuntirishlar berilishini ta’minlab borish». Sudlar mahallada ochiq muloqot va sayyor sud majlislarini o‘tkazadi (4-band); «Fidokor yoshlar» bilan profilaktika tadbirlari 5-bandda; talaba va kollej o‘quvchilaridan iborat ko‘ngillilar — ta’lim yo‘nalishidagi «Street law» loyihasi.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, mahalla yo‘nalishi, 3-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, mahalla yo‘nalishi 3-band: «...malakali mutaxassislar (advokatlar, notariuslar, yuridik xizmatlar xodimlari va boshqalar) tomonidan aholiga huquqiy tushuntirishlar berilishini...»"
+  },
+  {
+   "id": 2735,
+   "action": "rewrite",
+   "reason": "«Asosiy muammo» haqidagi oddiy savol javobi chalg‘ituvchilardan aniq ajralib turardi; Konsepsiyaning IV bo‘limidagi kutilayotgan natijalar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasining IV bo‘limi) Konsepsiyani amalga oshirishdan kutilayotgan natijalar sifatida qaysilar ko‘rsatilgan?",
+    "payload": {
+     "statements": [
+      "1) huquqbuzarliklar uchun javobgarlik choralarini kuchaytirish",
+      "2) shaxsiy ehtiyojlar hamda jamiyat ehtiyojlari o‘rtasidagi muvozanatning saqlanishini ta’minlash",
+      "3) bola va yoshlar ongiga ilk huquqiy tushunchalar va odob-axloq qoidalarini tizimli singdirish",
+      "4) yuridik xizmatlar narxini davlat tomonidan tartibga solish",
+      "5) huquqiy bilimlarni targ‘ib qilishda ommaviy axborot vositalarining rolini kuchaytirish"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "IV bo‘lim: kutilayotgan natijalar — «...shaxsiy ehtiyojlar hamda jamiyat ehtiyojlari o‘rtasidagi muvozanatning saqlanishini ta’minlash» (2); «bola va yoshlar ongiga ilk huquqiy tushunchalarni va odob-axloq qoidalarini tizimli singdirib borish» (3); «huquqiy bilimlarni targ‘ib qilishda ommaviy axborot vositalarining rolini kuchaytirish» (5); shuningdek qonunga hurmat hissini kuchaytirish va profilaktika samaradorligi. 1 xato: javobgarlikni kuchaytirish emas, «huquqbuzarliklar profilaktikasining samaradorligini ta’minlash» ko‘zda tutilgan. 4 xato: yuridik xizmatlar narxini tartibga solish Konsepsiyada yo‘q.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, IV bo‘lim · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya IV bo‘lim: «...shaxsiy ehtiyojlar hamda jamiyat ehtiyojlari oʻrtasidagi muvozanatning saqlanishini taʼminlash; bola va yoshlar ongiga ilk huquqiy tushunchalarni... singdirib borish...; ...ommaviy axborot vositalarining rolini kuchaytirish; ...huquqbuzarliklar profilaktikasining samaradorligini taʼminlash»"
+  },
+  {
+   "id": 2861,
+   "action": "rewrite",
+   "reason": "«Xalq ta’limi vazirligi» amaldagi tahrirda o‘zgargan (10-band PF-107 bilan yangi tahrirda); savol 10-banddagi aniq ijrochilar va topshiriqqa qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 10-bandi, 2023-yil 3-iyuldagi PF-107-son Farmon tahririda) 2019/2020 o‘quv yilidan boshlab ta’lim muassasalarida o‘quvchi va talabalarning huquqiy bilimlari uzluksiz va tizimli oshirib borilishini ta’minlash mexanizmini joriy etish qaysi organlarga yuklatilgan?",
+    "payload": {
+     "options": [
+      "Oliy va o‘rta maxsus ta’lim vazirligi hamda Xalq ta’limi vazirligiga Bosh prokuratura va Ichki ishlar vazirligi bilan birgalikda",
+      "Adliya vazirligiga Maktabgacha va maktab ta’limi vazirligi hamda Yoshlar ishlari agentligi bilan birgalikda",
+      "Maktabgacha va maktab ta’limi vazirligi hamda Oliy ta’lim, fan va innovatsiyalar vazirligiga Adliya vazirligi bilan birgalikda",
+      "Maktabgacha ta’lim vazirligiga Adliya vazirligi hamda Oliy ta’lim, fan va innovatsiyalar vazirligi bilan birgalikda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-band (PF-107 tahririda): «O‘zbekiston Respublikasi Maktabgacha va maktab ta’limi vazirligi hamda Oliy ta’lim, fan va innovatsiyalar vazirligi Adliya vazirligi bilan birgalikda: 2019/2020 o‘quv yilidan boshlab... huquqiy bilimlari uzluksiz va tizimli oshirib borilishini ta’minlash mexanizmini joriy etsin». Oliy va o‘rta maxsus ta’lim hamda Xalq ta’limi vazirliklari Bosh prokuratura va IIV bilan 11-bandda — profilaktika dasturlari bo‘yicha ko‘rsatilgan. Maktabgacha ta’lim vazirligi Adliya bilan 9-bandda — «Bola huquqlari va majburiyatlari» mashg‘ulotlari bo‘yicha. Adliya vazirligi 10-bandda bosh ijrochi emas, hamkor.",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 10-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 10-band: «Oʻzbekiston Respublikasi Maktabgacha va maktab taʼlimi vazirligi hamda Oliy taʼlim, fan va innovatsiyalar vazirligi Adliya vazirligi bilan birgalikda: 2019/2020 oʻquv yilidan boshlab...» (PF-107, 04.07.2023 tahririda)"
+  },
+  {
+   "id": 2915,
+   "action": "rewrite",
+   "reason": "Manba bandi ko‘rsatilmagan, variantlardagi «faqat» javobni ochib berardi; Konsepsiyaning 19-bandi bo‘yicha kazusga aylantirildi, chalg‘ituvchilar Konsepsiyadagi boshqa loyihalar nomidan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi 19-bandi) Botir jazoni ijro etish muassasasida ozodlikdan mahrum qilish jazosini o‘tamoqda. Konsepsiyaga ko‘ra muassasada sudlanganlarni huquqiy tarbiyalash maqsadida qaysi ma’rifiy-huquqiy mashg‘ulotlarni muntazam o‘tkazish tizimi joriy etiladi?",
+    "payload": {
+     "options": [
+      "«Huquqiy axborot kuni» hamda «Huquqiy savodxonlik soati»",
+      "«Huquq va men» hamda «Jinoyat olamidan qaytish»",
+      "«Qonun va jamiyat» hamda «Ozodlikka qaytish yo‘li»",
+      "«Mening huquq va majburiyatlarim» hamda «Siz qonunni bilasizmi?»"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "19-band: «Jazoni ijro etish muassasalarida huquqiy bilimlarni o‘rgatish, huquqiy ma’rifat va sudlanganlarni huquqiy tarbiyalash maqsadida “Huquq va men”, “Jinoyat olamidan qaytish” nomli ma’rifiy-huquqiy mashg‘ulotlarni muntazam o‘tkazish tizimini joriy etish». Shuningdek 18-bandda ularning ijtimoiy moslashuvi uchun masofadan ta’lim olish tizimi nazarda tutilgan. «Huquqiy axborot kuni» — mahallalar, «Huquqiy savodxonlik soati» — harbiy qismlar uchun; «Mening huquq va majburiyatlarim», «Siz qonunni bilasizmi?» — ta’lim muassasalaridagi tanlovlar; «Qonun va jamiyat» nomli dastur Konsepsiyada yo‘q.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi, 19-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, aholi yo‘nalishi 19-band: «...“Huquq va men”, “Jinoyat olamidan qaytish” nomli maʼrifiy-huquqiy mashgʻulotlarni muntazam oʻtkazish tizimini joriy etish.»"
+  },
+  {
+   "id": 2933,
+   "action": "rewrite",
+   "reason": "«Access to justice» atamasi Farmonda yo‘q edi; AUTHOR.md 8(a) bo‘yicha Konsepsiyadagi bepul yuridik yordam (pro bono) normasiga bog‘langan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi 2-bandi) Ijtimoiy himoyaga muhtoj Nodira opa mehnat nizosi bo‘yicha advokatlik byurosiga murojaat qildi. Advokat unga haq olmasdan, ixtiyoriy ravishda yuridik yordam ko‘rsatdi. Konsepsiyada rivojlantirilishi nazarda tutilgan bunday yordam tizimi qanday nomlanadi?",
+    "payload": {
+     "options": [
+      "ex officio",
+      "amicus curiae",
+      "pro bono",
+      "ad hoc"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "2-band: «Advokatlik tuzilmalari va advokatlar tomonidan aholining ijtimoiy himoyaga muhtoj qatlamiga bepul ixtiyoriy yuridik yordam ko‘rsatish (pro bono) tizimini rivojlantirish». Farmonning 12-bandiga ko‘ra Adliya vazirligi bu tizim bo‘yicha hujjat loyihasini uch oy muddatda ishlab chiqishi kerak edi. «Ex officio» — lavozim taqozosi bilan (masalan, tayinlov bo‘yicha), «amicus curiae» — «sudning do‘sti» sifatidagi xulosa, «ad hoc» — muayyan holat uchun maxsus — bu atamalar Konsepsiyada ishlatilmagan.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, «Aholi barcha qatlamlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi, 2-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, aholi yo‘nalishi 2-band: «Advokatlik tuzilmalari va advokatlar tomonidan aholining ijtimoiy himoyaga muhtoj qatlamiga bepul ixtiyoriy yuridik yordam koʻrsatish (pro bono) tizimini rivojlantirish.»"
+  },
+  {
+   "id": 2935,
+   "action": "rewrite",
+   "reason": "«Barcha aholi» javobi 2218 bilan takrorlanardi, «faqat» so‘zi javobni ochib berardi; Konsepsiyaning davlat organlari xodimlariga oid yo‘nalishi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmoni 1-ilovasi — Jamiyatda huquqiy madaniyatni yuksaltirish konsepsiyasi III bo‘limi 1-bobining «Davlat organlari va tashkilotlar xodimlarining huquqiy madaniyatini yuksaltirish» yo‘nalishi) Ushbu yo‘nalishga oid qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) davlat organlarida jamoatchilik asosida doimiy faoliyat ko‘rsatuvchi huquqiy targ‘ibot guruhlari tashkil qilinadi",
+      "2) xodimlarni ishga qabul qilishda huquqiy savodxonlik minimal darajasiga muvofiqlikni baholashning avtomatlashtirilgan tizimi yaratiladi",
+      "3) davlat organlarining rasmiy veb-saytlarida «Huquqiy maslahat» ruknlari tashkil etiladi",
+      "4) xodimlar uchun pullik huquqiy malaka kurslari dasturlari ishlab chiqiladi",
+      "5) bo‘sh lavozimlarga kadrlarni tayinlash tanlovlarini rejali asosda o‘tkazishning shaffofligi ta’minlanadi"
+     ],
+     "options": [
+      "1, 3",
+      "4, 5",
+      "3, 4",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Yo‘nalishning 2-bandi — «jamoatchilik asosida doimiy faoliyat ko‘rsatuvchi huquqiy targ‘ibot guruhlarini tashkil qilish» (1 to‘g‘ri); 3-bandi — huquqiy savodxonlik minimal darajasi talablari va «ishga qabul qilishda... baholashning avtomatlashtirilgan tizimini yaratish» (2 to‘g‘ri); 7-bandi — tanlovlarni rejali asosda o‘tkazishning shaffofligi (5 to‘g‘ri). 3 xato: 9-bandga ko‘ra veb-saytlarda «“Huquqiy savodxonlik” ruknlari» tashkil etiladi. 4 xato: 4-bandga ko‘ra «bepul huquqiy maslahat kurslarini tashkil etish dasturlari» ishlab chiqiladi.",
+    "source_note": "PF-5618-son Farmon, 1-ilova — Konsepsiya, III bo‘lim, 1-bob, davlat organlari yo‘nalishi, 2–4, 7, 9-bandlar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) Konsepsiya, davlat organlari yo‘nalishi: «4. ...bepul huquqiy maslahat kurslarini tashkil etish dasturlarini ishlab chiqish»; «9. ...“Huquqiy savodxonlik” ruknlarini tashkil etish»"
+  },
+  {
+   "id": 3020,
+   "action": "rewrite",
+   "reason": "Manba bandi ko‘rsatilmagan, «shior» atamasi Farmonda yo‘q (matnda «konseptual g‘oya»); savol 2-bandga bog‘landi, variantlar tartibi o‘zgartirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2019-yil 9-yanvardagi PF-5618-son Farmonining 2-bandi) Aholining barcha qatlamlari uchun tizimli va keng qamrovli huquqiy targ‘ibot tadbirlarini tashkil qilish qaysi konseptual g‘oya asosida davlat organlari va tashkilotlarining ustuvor vazifalaridan biri etib belgilangan?",
+    "payload": {
+     "options": [
+      "«Qonun ustuvorligi — barcha uchun teng va majburiy qoida»",
+      "«Huquqiy bilim — har bir fuqaroning muhim kuch-qudrati»",
+      "«Adolat — qonun ustuvorligi va jamiyat taraqqiyoti asosi»",
+      "«Yuksak huquqiy madaniyat — mamlakat taraqqiyoti kafolati»"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "2-band: «“Yuksak huquqiy madaniyat — mamlakat taraqqiyoti kafolati” degan konseptual g‘oya asosida aholining barcha qatlamlari huquqiy savodxonlikka erishishlari... uchun tizimli va keng qamrovli huquqiy targ‘ibot tadbirlarini tashkil qilish davlat organlari va tashkilotlarning ustuvor vazifalaridan biri etib belgilansin». Qolgan iboralar Farmonda konseptual g‘oya sifatida berilmagan (1-bandda boshqa — «Jamiyatda qonunlarga hurmat ruhini qaror toptirish ‒ demokratik huquqiy davlat qurishning garovidir!» degan hayotiy g‘oya bor).",
+    "source_note": "PF-5618-son Farmon (09.01.2019), 2-band · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-4149765 (PF-5618, 07.05.2026 tahriri) 2-band: «“Yuksak huquqiy madaniyat — mamlakat taraqqiyoti kafolati” degan konseptual gʻoya asosida...»"
+  },
+  {
+   "id": 3022,
+   "action": "rewrite",
+   "reason": "Nazariy savol Farmonga noto‘g‘ri bog‘langan (\"huquqiy davlat\" tamoyili Farmonda ta’riflanmagan), variantlar absurd edi; AUTHOR.md 8(b) bo‘yicha darslikdagi huquqiy davlat belgilariga bog‘langan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars) Darslikda keltirilgan huquqiy davlatning belgilarini aniqlang.",
+    "payload": {
+     "statements": [
+      "1) hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyati tarmoqlariga bo‘linishi",
+      "2) davlat organlari hujjatlarining qonunlardan ustunligi",
+      "3) sud tizimi mustaqilligi",
+      "4) fuqaro va davlatning huquq va burchlar orqali o‘zaro bog‘liqligi va mas’ulligi",
+      "5) davlat hokimiyatining yagona organda markazlashuvi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 3, 4",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Darslikdagi «Huquqiy davlatning belgilari» chizmasi: qonun ustuvorligi; «hokimiyat tizimining qonun chiqaruvchi, ijro etuvchi va sud hokimiyati tarmoqlariga bo‘linishi» (1); hokimiyat tarmoqlarining o‘zaro muvozanati va bir-birini tiyib turishi; «fuqaro va davlatning huquq va burchlar orqali o‘zaro bog‘liqligi va mas’ulligi» (4); inson huquq va erkinliklarining kafolatlanishi; «sud tizimi mustaqilligi» (3). 2 xato: huquqiy davlatda aksincha, Konstitutsiya va qonun ustun, boshqa hujjatlar ularga mos bo‘lishi kerak. 5 xato: hokimiyatning bo‘linishi va muvozanati belgisiga zid.",
+    "source_note": "«Davlat va huquq asoslari», 9-sinf darsligi, 3-dars (Huquqiy davlatda konstitutsiyaning o‘rni) · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "HUQUQSHUNOSLIK KURSI/01_MAKTAB_DARSLIGI — 9-sinf darsligi, 3-dars: «HUQUQIY DAVLATNING BELGILARI: Qonun ustuvorligi; Hokimiyat tizimining qonun chiqaruvchi, ijro etuvchi va sud hokimiyati tarmoqlariga boʻlinishi; ...Fuqaro va davlatning huquq va burchlar orqali oʻzaro bogʻliqligi va masʼulligi; ...Sud tizimi mustaqilligi»"
+  },
+  {
+   "id": 11,
+   "action": "rewrite",
+   "reason": "Kontekstsiz «bo‘lishi mumkinmi?» savoli, absurd variant («xafa bo‘lishi mumkin»), manba moddasi yo‘q; 20-modda bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Malika mahalla fuqarolar yig‘ini raisining harakatlari ustidan tuman hokimligiga shikoyat berdi. Shundan so‘ng rais Malikaning turmush o‘rtog‘iga mahalla tomonidan beriladigan tavsiyanomani «shikoyatchining oilasi» ekani sababli bermay qo‘ydi. Raisning harakati qanday baholanadi?",
+    "payload": {
+     "options": [
+      "ta’qib faqat murojaat etuvchining o‘ziga nisbatan man etilgan, turmush o‘rtog‘iga nisbatan cheklov yo‘q",
+      "murojaat va tanqid uchun ta’qib etish man etilgan, bu oila a’zolariga ham taalluqli",
+      "Qonun fuqarolarning o‘zini o‘zi boshqarish organlariga nisbatan tatbiq etilmaydi",
+      "shikoyat asosli deb topilgandan keyingina ta’qib etish man etiladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: «Jismoniy shaxsni, uning vakilini, ularning oila a’zolarini... davlat organlariga... murojaat etganligi, shuningdek murojaatlarda o‘z fikrini bildirganligi va tanqid qilganligi munosabati bilan ta’qib etish man etiladi». Demak, taqiq oila a’zolarini ham qamraydi, shikoyatning natijasiga bog‘liq emas. 1-moddaga ko‘ra Qonunning amal qilishi fuqarolarning o‘zini o‘zi boshqarish organlariga ham tatbiq etiladi. 33-moddaga ko‘ra organ murojaat sababli ta’qib etilishini bartaraf etishi shart.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 20-modda (1, 33-moddalar bilan) · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 20-modda: «...ularning oila aʼzolarini... murojaat etganligi, shuningdek murojaatlarda oʻz fikrini bildirganligi va tanqid qilganligi munosabati bilan taʼqib etish man etiladi.»"
+  },
+  {
+   "id": 13,
+   "action": "rewrite",
+   "reason": "«30 kun» umumiy muddati xato (28-moddaga ko‘ra ariza va shikoyat 15 kun ichida); muddat bo‘yicha savollar partiyada takrorlangani uchun savol 21-moddadagi konvert bilan kelgan murojaat tartibiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Murojaat pochta aloqasi orqali konvertda kelib tushganda konvertda murojaat mavjud bo‘lmasa yoki unda ko‘rsatilgan ilovalar mavjud bo‘lmasa, ___ tuzilib, uning bir nusxasi murojaat etuvchiga konvertda ko‘rsatilgan manzil bo‘yicha yuboriladi.",
+    "payload": {
+     "options": [
+      "bayonnoma",
+      "xulosa",
+      "dalolatnoma",
+      "ma’lumotnoma"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21-modda: «Konvertda murojaat mavjud bo‘lmasa yoki u shikastlangan bo‘lsa, shuningdek murojaatda ko‘rsatilgan ilovalar mavjud bo‘lmasa, dalolatnoma tuzilib, uning bir nusxasi murojaat etuvchiga konvertda ko‘rsatilgan manzil bo‘yicha yuboriladi». Bayonnoma — ommaviy qabulda joyida hal etilgan og‘zaki murojaatlar uchun (23-modda); xulosa — murojaat ko‘rmay qoldirilganda tuziladi (29-modda); ma’lumotnoma (sharh) — murojaatlarni umumlashtirish natijasida tuziladi (35-modda).",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 21-modda: «...murojaatda koʻrsatilgan ilovalar mavjud boʻlmasa, dalolatnoma tuzilib, uning bir nusxasi murojaat etuvchiga konvertda koʻrsatilgan manzil boʻyicha yuboriladi.»"
+  },
+  {
+   "id": 26,
+   "action": "rewrite",
+   "reason": "«Ko‘rmay qoldiriladi» fakti 43-savol va boshqa partiyadagi 3141 bilan takrorlanardi, stem kontekstsiz edi; 3-moddadagi «anonim murojaat» ta’rifi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunga ko‘ra qaysi murojaatlar ANONIM murojaat hisoblanadi?",
+    "payload": {
+     "statements": [
+      "1) imzo bilan tasdiqlanmagan yozma murojaat",
+      "2) elektron pochta manzili va telefon raqami ko‘rsatilmagan yozma murojaat",
+      "3) yashash joyi haqida yolg‘on ma’lumot ko‘rsatilgan murojaat",
+      "4) yuridik shaxsning to‘liq nomi va pochta manzili ko‘rsatilmagan murojaat",
+      "5) avvalgi murojaati yuzasidan qabul qilingan qaror ustidan norozilik bildirilgan murojaat"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 2, 3",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "3-modda: anonim murojaat — «jismoniy shaxsning familiyasi (ismi, otasining ismi), uning yashash joyi to‘g‘risidagi ma’lumotlar yoki yuridik shaxsning to‘liq nomi, uning joylashgan yeri (pochta manzili) to‘g‘risidagi ma’lumotlar ko‘rsatilmagan yoxud ular haqida yolg‘on ma’lumotlar ko‘rsatilgan murojaat, shuningdek uni identifikatsiya qilish imkoniyatini bermaydigan elektron murojaat yoxud imzo bilan tasdiqlanmagan yozma murojaat» — 1, 3, 4. 2 xato: 6-moddaga ko‘ra elektron pochta va telefon raqami «ko‘rsatilishi mumkin», ya’ni majburiy emas. 5 xato: bu takroriy murojaat ta’rifi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «anonim murojaat — ...koʻrsatilmagan yoxud ular haqida yolgʻon maʼlumotlar koʻrsatilgan murojaat, shuningdek uni identifikatsiya qilish imkoniyatini bermaydigan elektron murojaat yoxud imzo bilan tasdiqlanmagan yozma murojaat»"
+  },
+  {
+   "id": 36,
+   "action": "rewrite",
+   "reason": "Kontekstsiz qisqa savol, izoh bir so‘zdan iborat («27-modda»); 27-modda bo‘yicha javob tili va mazmuniga oid kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Toshkent shahrida yashovchi Rustam Aliyev tuman hokimligiga rus tilida yozma ariza berdi. Hokimlik arizaga javobni qaysi tilda va qanday mazmunda bayon qilishi lozim?",
+    "payload": {
+     "options": [
+      "faqat davlat tilida, chunki javob hokimlik rahbari imzosi bilan rasmiylashtiriladi",
+      "ariza beruvchi tanlagan ikki tilda, qonunchilik normalariga havola ko‘rsatmasdan",
+      "mumkin qadar rus tilida, har bir masala bo‘yicha vajlarni tasdiqlovchi yoki inkor etuvchi asoslar bilan",
+      "hokimlik ish yuritish tilida, javobning qisqacha mazmuni rus tiliga tarjima qilinadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: «Murojaatlarga javoblar mumkin qadar murojaat etilgan tilda bayon qilinadi, javoblar murojaatda ko‘rsatilgan har bir masala bo‘yicha vajlarni inkor etuvchi yoki tasdiqlovchi aniq asoslarni (zaruratga qarab qonunchilik hujjatlari normalariga havolalar qilingan holda) o‘z ichiga olgan bo‘lishi kerak». 6-moddaga ko‘ra murojaatlar davlat tilida va boshqa tillarda berilishi mumkin. Javobni rahbar yoki mansabdor shaxs imzolashi (27-modda) javob tilini belgilamaydi; «ikki tilda» yoki «tarjima bilan» qoidasi Qonunda yo‘q.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 27-modda: «Murojaatlarga javoblar mumkin qadar murojaat etilgan tilda bayon qilinadi...»; 6-modda: «Murojaatlar davlat tilida va boshqa tillarda berilishi mumkin.»"
+  },
+  {
+   "id": 43,
+   "action": "rewrite",
+   "reason": "Fikrlar to‘g‘ri, lekin stem kontekstsiz, «qonun talablariga zid» iborasi qonun matniga mos emas, 4-fikr 92-savol javobini ochib berardi; 29-moddaning tartibiy normalari bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Murojaatlarni ko‘rmay qoldirishga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) murojaat ko‘rmay qoldirilganda xulosa tuziladi va u davlat organi rahbari yoki vakolat berilgan mansabdor shaxs tomonidan tasdiqlanadi",
+      "2) vakolatni tasdiqlovchi hujjat bo‘lmagani sababli ko‘rmay qoldirilganligi to‘g‘risida murojaat qiluvchi xabardor qilinadi",
+      "3) murojaat davlat tilida emas, boshqa tilda yozilgani sababli ko‘rmay qoldiriladi",
+      "4) vakil orqali berilgan murojaatga vakolatni tasdiqlovchi hujjat ilova qilinmagan bo‘lsa, murojaat ko‘rib chiqilmaydi",
+      "5) takroriy murojaatda yangi vajlar keltirilmagan bo‘lsa, u ko‘rmay qoldiriladi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "29-modda: «jismoniy va yuridik shaxslarning vakillari orqali berilgan murojaatlar, ularning vakolatini tasdiqlovchi hujjatlar mavjud bo‘lmagan taqdirda» ko‘rib chiqilmaydi (4); «Murojaatlar ko‘rmay qoldirilganda tegishli xulosa tuziladi, u davlat organining, tashkilotning rahbari yoki ularning vakolat berilgan mansabdor shaxsi tomonidan tasdiqlanadi» (1); vakolat hujjati yo‘qligi sababli ko‘rmay qoldirilganda murojaat qiluvchi xabardor qilinadi (2). 3 xato: 6-moddaga ko‘ra murojaatlar boshqa tillarda ham berilishi mumkin. 5 xato: 30-moddaga ko‘ra bunday takroriy murojaatni ko‘rib chiqish tugatiladi — bu ko‘rmay qoldirish emas.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 29-modda: «Murojaatlar koʻrmay qoldirilganda tegishli xulosa tuziladi, u davlat organining, tashkilotning rahbari yoki ularning vakolat berilgan mansabdor shaxsi tomonidan tasdiqlanadi.»"
+  },
+  {
+   "id": 92,
+   "action": "rewrite",
+   "reason": "Izoh bir so‘zdan iborat, fakt boshqa partiyadagi 3368 bilan takrorlanardi; 24¹-moddaning ikkinchi qismini (vakolatga kirmaydigan murojaatni yuborish) qamraydigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24¹-moddasi) 15 yoshli Dilnoza ota-onasiga aytmasdan, o‘z huquqlari buzilayotgani yuzasidan mustaqil ravishda tuman hokimligiga yozma murojaat qildi. Hokimlik murojaatda qo‘yilgan masalani hal etish o‘z vakolatiga kirmasligini aniqladi. Hokimlik qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "murojaatni ko‘rmay qoldirishi, chunki u qonuniy vakil orqali berilmagan",
+      "murojaatni ota-onasiga qaytarib, ularning yozma roziligini so‘rashi kerak",
+      "murojaatni Dilnoza voyaga yetgach ko‘rib chiqish uchun saqlab qo‘yishi kerak",
+      "murojaatni tegishli davlat organiga yoki vasiylik va homiylik organiga yuborishi shart"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24¹-modda: voyaga yetmaganlar o‘z huquqlari yuzasidan «mustaqil ravishda murojaat berishga haqli», ularning murojaatlarini to‘liq muomala layoqatiga ega emasligi sababli «ko‘rib chiqmasdan qoldirishga yo‘l qo‘yilmaydi». Shu moddaning ikkinchi qismi: masala o‘z vakolatiga kirmaydigan organlar «murojaatni tegishli davlat organiga, boshqa tashkilotga yoki mansabdor shaxsga yoxud vasiylik va homiylik organiga yuborishi shart». Ota-onaning roziligi yoki voyaga yetishni kutish talab etilmaydi; qonuniy vakillar faqat ko‘rib chiqishda ishtirok etishi mumkin.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 24¹-modda: «...vakolatiga kirmaydigan davlat organlari... murojaatni tegishli davlat organiga, boshqa tashkilotga yoki mansabdor shaxsga yoxud vasiylik va homiylik organiga yuborishi shart.»"
+  },
+  {
+   "id": 120,
+   "action": "rewrite",
+   "reason": "«7 kun» xato (25-moddaga ko‘ra besh kun), izohda «5-7 kun» noaniq, modda raqami noto‘g‘ri (11-modda); muddat 372-savol bilan ham takrorlanardi. 25-moddaning barcha qismlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Ayrim murojaatlarni ko‘rib chiqish tartibiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) takroriy murojaatlar, Qonunning 30-moddasida ko‘rsatilgan hollar bundan mustasno, umumiy asoslarda ko‘rib chiqiladi",
+      "2) vakolatiga kirmaydigan murojaat o‘n kunlik muddatdan kechiktirmay tegishli organga yuboriladi",
+      "3) murojaatni qarori ustidan shikoyat qilinayotgan organning o‘ziga yuborish taqiqlanadi",
+      "4) yuborish uchun zarur ma’lumotlar bo‘lmasa, murojaat besh kunlik muddatda asoslantirilgan tushuntirish bilan qaytariladi",
+      "5) tashakkurnoma va tabriknomalar ham ariza kabi o‘n besh kun ichida ko‘rib chiqilishi shart"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: «Takroriy murojaatlar umumiy asoslarda ko‘rib chiqiladi, ushbu Qonunning 30-moddasida ko‘rsatilgan hollar bundan mustasno» (1); murojaatlarni «qarorlari yoki harakatlari (harakatsizligi) ustidan shikoyat qilinayotgan organlarga... yuborish taqiqlanadi» (3); zarur ma’lumotlar bo‘lmasa, murojaat «besh kunlik muddatdan kechiktirmay asoslantirilgan tushuntirish bilan qaytariladi» (4). 2 xato: vakolatga kirmaydigan murojaat o‘n emas, besh kunlik muddatda yuboriladi. 5 xato: tashakkurnoma, tabriknomalarni ko‘rib chiqish organlarning «o‘z ixtiyoriga ko‘ra amalga oshiriladi».",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «...besh kunlik muddatdan kechiktirmay tegishli organlarga... yuborilib...»; «...shikoyat qilinayotgan organlarga... yuborish taqiqlanadi»; «...tashakkurnomalar, tabriknomalar... oʻz ixtiyoriga koʻra amalga oshiriladi.»"
+  },
+  {
+   "id": 132,
+   "action": "rewrite",
+   "reason": "Kontekstsiz «huquqiga egami?» savoli, variantlarda absurd chalg‘ituvchilar, modda ko‘rsatilmagan; 32-moddadagi huquqlar ro‘yxati bo‘yicha «XATO fikrlar» savoliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Murojaat ko‘rib chiqilayotganda jismoniy va yuridik shaxslarning huquqlari haqidagi qaysi fikrlar XATO?",
+    "payload": {
+     "statements": [
+      "1) murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishish huquqiga ega",
+      "2) advokat yordamidan faqat ish sudga o‘tganidan keyin foydalanishi mumkin",
+      "3) o‘z murojaatini u bo‘yicha qaror qabul qilinguniga qadar ariza berish yo‘li bilan chaqirib olishi mumkin",
+      "4) murojaatni qabul qilishni qonunga xilof rad etganlik ustidan faqat yuqori turuvchi organga shikoyat qilishi mumkin, sudga emas",
+      "5) qo‘shimcha materiallarni boshqa organlardan talab qilib olish to‘g‘risida iltimos qilishi mumkin"
+     ],
+     "options": [
+      "1, 2",
+      "2, 4",
+      "3, 4",
+      "2, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "32-modda: murojaat etuvchi «murojaatni tekshirish materiallari va uni ko‘rib chiqish natijalari bilan tanishish» (1), «qo‘shimcha materiallar taqdim etish yoki bunday materiallarni boshqa organlardan talab qilib olish to‘g‘risida iltimos qilish» (5), murojaatini «qaror qabul qilinguniga qadar yozma yoki elektron shaklda ariza berish yo‘li bilan chaqirib olish» (3) huquqlariga ega. 2 xato: «advokat yordamidan foydalanish» huquqi murojaat ko‘rib chiqilayotgan bosqichning o‘zida beriladi. 4 xato: rad etish ustidan «bo‘ysunuv tartibida yuqori turuvchi organga yoki bevosita sudga shikoyat qilish» mumkin.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 32-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 32-modda: «advokat yordamidan foydalanish; ...murojaatni qabul qilishni yoki koʻrib chiqishni qonunga xilof ravishda rad etganlik ustidan boʻysunuv tartibida yuqori turuvchi organga yoki bevosita sudga shikoyat qilish»"
+  },
+  {
+   "id": 140,
+   "action": "rewrite",
+   "reason": "«30 kun» xato (28-moddaga ko‘ra ariza va shikoyat 15 kun ichida), modda raqami noto‘g‘ri (14-modda — virtual qabulxonalar); muddat savollari partiyada takrorlangani uchun 37-moddadagi zararni qoplash bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Sardorning shikoyati qonunga xilof qaror qabul qilgan tuman bo‘limi tomonidan qanoatlantirildi. Shikoyatni ko‘rib chiqish uchun bo‘lim talabiga ko‘ra u ikki marta boshqa tumanga borib, yo‘l xarajatlari qilgan va shu kunlarda ish haqini yo‘qotgan. Bu xarajatlar va yo‘qotilgan ish haqi qanday qoplanadi?",
+    "payload": {
+     "options": [
+      "bo‘lim boshlig‘ining buyrug‘i bilan ma’muriy tartibda, faqat yo‘l xarajatlari qoplanadi",
+      "sud tartibida qoplanadi, ma’naviy ziyon ham sud tartibida kompensatsiya qilinishi mumkin",
+      "faqat aybdor xodim javobgarlikka tortilgach, uning shaxsiy mablag‘idan undiriladi",
+      "hokimlik qarori bilan, faqat xarajatlar qoplanadi, yo‘qotilgan ish haqi qoplanmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "37-modda: ariza yoki shikoyat qonunga xilof qaror qabul qilgan organ tomonidan qanoatlantirilganda, «...talabiga ko‘ra joylarga borish munosabati bilan qilingan xarajatlarning hamda ana shu vaqt ichida yo‘qotilgan ish haqining o‘rni murojaat etuvchiga sud tartibida qoplanadi. Sud tartibida ma’naviy ziyon ham kompensatsiya qilinishi mumkin». Ma’muriy tartibda yoki hokimlik qarori bilan qoplash nazarda tutilmagan, ish haqi ham qoplanadi. Aybdor shaxsdan undirish — keyingi bosqich: organ to‘lagan mablag‘ aybdordan regress tartibida undirilishi mumkin.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 37-modda: «...xarajatlarning hamda ana shu vaqt ichida yoʻqotilgan ish haqining oʻrni murojaat etuvchiga sud tartibida qoplanadi. Sud tartibida maʼnaviy ziyon ham kompensatsiya qilinishi mumkin.»"
+  },
+  {
+   "id": 282,
+   "action": "rewrite",
+   "reason": "Javob («faqat bitta organga») qonunda yo‘q, izoh variantga zid edi; 3 va 25-moddalardagi murojaat dublikati qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Jasur tuman hokimligiga yozma ariza berdi. Ariza ko‘rib chiqilayotgan paytda hokimlikka xuddi shu arizaning Jasur yuborgan ko‘chirma nusxasi ham kelib tushdi. Hokimlik ko‘chirma nusxa bilan qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "uni takroriy murojaat sifatida ko‘rib chiqishni tugatishi kerak",
+      "uni alohida yangi murojaat sifatida ro‘yxatga olib, o‘n besh kunda javob berishi kerak",
+      "uni avval kelib tushgan ariza bilan birgalikda ko‘rib chiqishi kerak",
+      "uni anonim murojaat sifatida ko‘rmay qoldirib, xulosa tuzishi kerak"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «murojaatning dublikati — ayni bir jismoniy yoki yuridik shaxs murojaatining ko‘chirma nusxasi». 25-modda: «Agar murojaatni ko‘rib chiqish davomida murojaatning dublikati kelib tushsa, mazkur murojaat avval kelib tushgan murojaat bilan birgalikda ko‘rib chiqiladi»; javob yuborilganidan keyin kelsa — murojaat etuvchi xabardor qilinadi. Takroriy murojaat — qaror ustidan norozilik yoki o‘z vaqtida ko‘rilmaganlik haqidagi murojaat, dublikat emas. Dublikat muallifi ma’lum, shuning uchun anonim ham emas.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 25-modda (3-modda bilan) · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 25-modda: «Agar murojaatni koʻrib chiqish davomida murojaatning dublikati kelib tushsa, mazkur murojaat avval kelib tushgan murojaat bilan birgalikda koʻrib chiqiladi.»"
+  },
+  {
+   "id": 337,
+   "action": "rewrite",
+   "reason": "Murojaat shakllari fakti boshqa partiyadagi 3471 bilan takrorlanardi, manba moddasi yo‘q; savol 9-moddadagi videokonferensaloqa vositasida qabul tartibini belgilovchi organga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi) Jismoniy shaxslarni va yuridik shaxslarning vakillarini videokonferensaloqa vositasida qabul qilish tartibi kim tomonidan belgilanadi?",
+    "payload": {
+     "options": [
+      "Oliy Majlis Senati",
+      "Vazirlar Mahkamasi",
+      "Adliya vazirligi",
+      "Prezident Xalq qabulxonasi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: og‘zaki murojaatlar «videokonferensaloqa vositasida ham berilishi mumkin», «Videokonferensaloqa vositasida qabul qilish tartibi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi». Prezidentning Xalq qabulxonalari 11-moddaga ko‘ra qabullarni videokonferensaloqa vositasida o‘tkazadi, lekin tartibni belgilamaydi. Senat va Adliya vazirligiga bu vakolat berilmagan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 9-modda: «Videokonferensaloqa vositasida qabul qilish tartibi Oʻzbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi.»"
+  },
+  {
+   "id": 372,
+   "action": "rewrite",
+   "reason": "Besh kunlik muddat fakti 120-savol va boshqa partiyadagi 3127 bilan takrorlanardi, modda ko‘rsatilmagan; savol 24-moddadagi bir nechta ijrochi bo‘linmalar qoidasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Agar murojaatda davlat organining bir nechta tarkibiy bo‘linmalariga taalluqli masalalar mavjud bo‘lsa, ularning barchasi ijrochilar etib belgilanadi va ijrochilar o‘rtasida ___ tarkibiy bo‘linma murojaatning ko‘rib chiqilishini boshqa tarkibiy bo‘linmalar bilan birgalikda ta’minlaydi.",
+    "payload": {
+     "options": [
+      "rahbar tayinlagan",
+      "birinchi ko‘rsatilgan",
+      "oxirgi ko‘rsatilgan",
+      "murojaatni qabul qilgan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "24-modda: «Agar murojaatda davlat organlari, tashkilotlarning bir nechta tarkibiy bo‘linmalariga taalluqli masalalar mavjud bo‘lsa, ularning barchasi murojaatni ko‘rib chiqish bo‘yicha ijrochilar etib belgilanadi. Ijrochilar o‘rtasida birinchi ko‘rsatilgan tarkibiy bo‘linma murojaatning ko‘rib chiqilishini boshqa tarkibiy bo‘linmalar bilan birgalikda ta’minlaydi». Qonunda mas’ul bo‘linma rahbar tayinlashi, oxirgi o‘rinda ko‘rsatilgani yoki murojaatni qabul qilgani bo‘yicha aniqlanmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 24-modda: «Ijrochilar oʻrtasida birinchi koʻrsatilgan tarkibiy boʻlinma murojaatning koʻrib chiqilishini boshqa tarkibiy boʻlinmalar bilan birgalikda taʼminlaydi.»"
+  },
+  {
+   "id": 397,
+   "action": "rewrite",
+   "reason": "«Profilaktik murojaat» tushunchasi Qonunda yo‘q; 3-moddadagi asosiy tushunchalar ta’riflari bo‘yicha moslashtirish savoliga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Qonunda qo‘llaniladigan tushunchalarni ularning ta’riflari bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "ariza",
+      "taklif",
+      "shikoyat",
+      "takroriy murojaat"
+     ],
+     "right": [
+      "davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat",
+      "avvalgi murojaati yuzasidan qabul qilingan qaror ustidan norozilik bildirilayotgan murojaat",
+      "huquqlar, erkinliklar va qonuniy manfaatlarni amalga oshirishda yordam ko‘rsatish to‘g‘risidagi iltimos bayon etilgan murojaat",
+      "buzilgan huquqlarni, erkinliklarni tiklash to‘g‘risidagi talab bayon etilgan murojaat"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "3-modda: «ariza — huquqlarni, erkinliklarni va qonuniy manfaatlarni amalga oshirishda yordam ko‘rsatish to‘g‘risidagi iltimos bayon etilgan murojaat; taklif — davlat va jamiyat faoliyatini takomillashtirishga doir tavsiyalarni o‘z ichiga olgan murojaat; shikoyat — buzilgan huquqlarni, erkinliklarni tiklash va qonuniy manfaatlarni himoya qilish to‘g‘risidagi talab bayon etilgan murojaat». Takroriy murojaat — ayni bir shaxsdan kelib tushgan, avvalgi murojaati bo‘yicha qaror ustidan shikoyat qilinayotgan yoki norozilik bildirilayotgan (yoki o‘z vaqtida ko‘rilmaganligi haqida xabar qilinayotgan) murojaat. Ariza — iltimos, shikoyat — talab: shu belgi ularni farqlaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 3-modda: «ariza — ...iltimos bayon etilgan murojaat; taklif — ...tavsiyalarni oʻz ichiga olgan murojaat; shikoyat — ...talab bayon etilgan murojaat; takroriy murojaat — ...qaror ustidan shikoyat qilinayotgan yoki boshqacha tarzda norozilik bildirilayotgan...»"
+  },
+  {
+   "id": 508,
+   "action": "rewrite",
+   "reason": "«15 kungacha uzaytirish» xato (28-moddaga ko‘ra istisno tariqasida uzog‘i bilan bir oyga); muddatlar 516-savol bilan takrorlangani uchun 30-moddadagi murojaatni chaqirib olish oqibatlari bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Zarina tuman qurilish bo‘limiga qo‘shnisining qurilishi ustidan shikoyat berdi, so‘ngra qo‘shnisi bilan kelishib, shikoyatni chaqirib olish to‘g‘risida yozma ariza berdi. Bo‘lim shu paytgacha qurilish qoidalari buzilganini aniqlagan edi. Qonunga ko‘ra qanday yo‘l tutiladi?",
+    "payload": {
+     "options": [
+      "ko‘rib chiqish tugatilib, shikoyat besh kun ichida qaytariladi; aniqlangan qonun buzilishi bo‘yicha boshqa choralar ko‘rilmaydi",
+      "shikoyat ko‘rmay qoldirilib, xulosa tuziladi; qonun buzilishi bo‘yicha tekshiruv faqat yangi murojaat bilan boshlanadi",
+      "chaqirib olish arizasi e’tiborga olinmaydi, chunki qonun buzilishi aniqlangan murojaat oxirigacha ko‘rib chiqiladi",
+      "ko‘rib chiqish tugatilib, shikoyat uch kun ichida qaytariladi; qonun buzilishini bartaraf etish choralari ko‘rilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "30-modda: murojaat qiluvchi murojaatini belgilangan tartibda chaqirib olgan bo‘lsa, ko‘rib chiqish tugatiladi; bunda «murojaat murojaat qiluvchiga davlat organining... xati bilan birga uch kun ichida qaytariladi. Murojaatni chaqirib olish to‘g‘risidagi ariza qonun buzilishlarini aniqlash va bartaraf etish yuzasidan chora-tadbirlar ko‘rilishini istisno etmaydi». Besh kun — 25-moddadagi yuborish va qaytarish muddati. Chaqirib olish ko‘rmay qoldirish asosi (29-modda) emas. 32-moddaga ko‘ra qaror qabul qilinguniga qadar chaqirib olish fuqaroning huquqi, shuning uchun ariza e’tiborsiz qoldirilmaydi.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 30-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 30-modda: «...xati bilan birga uch kun ichida qaytariladi. Murojaatni chaqirib olish toʻgʻrisidagi ariza qonun buzilishlarini aniqlash va bartaraf etish yuzasidan chora-tadbirlar koʻrilishini istisno etmaydi.»"
+  },
+  {
+   "id": 516,
+   "action": "rewrite",
+   "reason": "Fakt to‘g‘ri, lekin stem kontekstsiz («Muddat buzilganmi?»), kazusda ism va sanalar yo‘q, manba qavsi stemda emas; 28-modda bo‘yicha aniq sanali kazusga qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Azizning yozma shikoyati 2026-yil 1-sentabrda tuman hokimligiga kelib tushdi. Shikoyatni ko‘rib chiqish qo‘shimcha o‘rganish, tekshirish yoki hujjatlar so‘rab olishni talab etmaydi, muddat uzaytirilgani haqida Azizga xabar qilinmagan. 2026-yil 22-sentabrda ham javob yo‘q. Ko‘rib chiqish muddati buzilganmi?",
+    "payload": {
+     "options": [
+      "Yo‘q — shikoyatlar kelib tushgan kundan e’tiboran bir oygacha bo‘lgan muddatda ko‘rib chiqiladi",
+      "Ha — shikoyat kelib tushgan kundan e’tiboran o‘n kun ichida ko‘rib chiqilishi kerak edi",
+      "Ha — shikoyat kelib tushgan kundan e’tiboran o‘n besh kun ichida ko‘rib chiqilishi kerak edi",
+      "Yo‘q — rahbar muddatni xabar qilmasdan bir oyga uzaytirgan deb hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "28-modda: ariza yoki shikoyat «kelib tushgan kundan e’tiboran o‘n besh kun ichida, qo‘shimcha o‘rganish va (yoki) tekshirish, qo‘shimcha hujjatlarni so‘rab olish talab etilganda esa, bir oygacha bo‘lgan muddatda ko‘rib chiqiladi». Qo‘shimcha o‘rganish talab etilmagan, demak muddat 15 kun — sentabr o‘rtasida tugagan, 22-sentabrda muddat buzilgan. Bir oygacha muddat faqat qo‘shimcha o‘rganish zarur bo‘lganda qo‘llanadi; uzaytirish esa rahbar tomonidan istisno tariqasida, murojaat etuvchiga xabar qilingan holda amalga oshiriladi. O‘n kun — 31-moddadagi javobni tushuntirish iltimosini ko‘rish muddati.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonuni, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-3336169 (O‘RQ-445, 07.05.2026 tahriri) 28-modda: «Ariza yoki shikoyat... kelib tushgan kundan eʼtiboran oʻn besh kun ichida, qoʻshimcha oʻrganish va (yoki) tekshirish... talab etilganda esa, bir oygacha boʻlgan muddatda koʻrib chiqiladi.»"
+  }
+ ]
+}

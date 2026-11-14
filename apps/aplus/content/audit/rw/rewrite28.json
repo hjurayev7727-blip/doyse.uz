@@ -1,0 +1,1375 @@
+{
+ "batch": 28,
+ "items": [
+  {
+   "id": 1378,
+   "action": "rewrite",
+   "reason": "Kodeksning kuchga kirish sanasi bir partiyada uch marta takrorlangan va moddaga bog‘lanmagan edi; 108-moddadagi mehnat shartnomasining kuchga kirishi normasiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 108-moddasi) Agar mehnat shartnomasida ish boshlanadigan kun belgilanmagan bo‘lsa, xodim shartnoma kuchga kirgan kundan keyingi ___ mehnat vazifalarini bajarishga kirishishi kerak.",
+    "payload": {
+     "options": [
+      "ish kunida",
+      "uch kun ichida",
+      "hafta ichida",
+      "o‘n kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "108-modda: «Agar mehnat shartnomasida ish boshlanadigan kun belgilanmagan bo‘lsa, xodim shartnoma kuchga kirgan kundan keyingi ish kunida ishga kirishishi kerak.» Shartnomaning o‘zi ish beruvchi va xodim imzolagan kundan e’tiboran kuchga kiradi. Uch kun, bir hafta yoki o‘n kunlik muddatlar 108-moddada nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 108-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 108-modda: «Agar mehnat shartnomasida ish boshlanadigan kun belgilanmagan bo‘lsa, xodim shartnoma kuchga kirgan kundan keyingi ish kunida ishga kirishishi kerak.»"
+  },
+  {
+   "id": 1465,
+   "action": "rewrite",
+   "reason": "Sinov muddati savoli partiyada to‘rt marta takrorlangan; 132-moddadagi sinov davrida shartnomani bekor qilish uchun uch kunlik ogohlantirish qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 132-moddasi) Dilshod \"Baraka\" MChJga uch oylik dastlabki sinov sharti bilan ishga qabul qilindi. Sinovning ikkinchi oyida ish beruvchi sinov natijasini qoniqarsiz deb topdi va sabablarini ko‘rsatgan holda mehnat shartnomasini ertasi kuniyoq bekor qilmoqchi. Dilshod ogohlantirish muddatini qisqartirishga rozi emas. Ish beruvchi qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "sinov davri bo‘lgani uchun xodimni ogohlantirmasdan ertasi kuni bo‘shatishga haqli",
+      "kamida ikki hafta oldin yozma ogohlantirishi shart, sabablar ko‘rsatilishi shart emas",
+      "kamida uch kun oldin yozma ogohlantirishi shart, xodim rozi bo‘lmasa bu davr kamaymaydi",
+      "ogohlantirish o‘rniga kasaba uyushmasi qo‘mitasining roziligini olishi kifoya"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "132-modda: «Dastlabki sinov muddati tugaguniga qadar taraflarning har biri ikkinchi tarafni kamida uch kun oldin yozma shaklda ogohlantirgan holda mehnat shartnomasini bekor qilishga haqli»; «ogohlantirish muddatini qisqartirishga faqat shartnoma taraflarining kelishuvi bilan yo‘l qo‘yiladi». Dilshod rozi bo‘lmagani uchun ertasi kuni bo‘shatish mumkin emas. Ikki haftalik muddat — malaka yetarli emasligi asosida bekor qilishda (165-modda); sinov natijasi bo‘yicha bekor qilishda sabablar ko‘rsatilishi shart; kasaba uyushmasi roziligi ogohlantirishning o‘rnini bosmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 132-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 132-modda: «Dastlabki sinov muddati tugaguniga qadar taraflarning har biri ikkinchi tarafni kamida uch kun oldin yozma shaklda ogohlantirgan holda mehnat shartnomasini bekor qilishga haqli. ... Mehnat shartnomasini bekor qilish haqida ushbu moddaning birinchi qismida nazarda tutilgan ogohlantirish muddatini qisqartirishga faqat shartnoma taraflarining kelishuvi bilan yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 1509,
+   "action": "rewrite",
+   "reason": "Stem noaniq («asossiz bo‘lmagan holatlarda»), manba yo‘q edi; 165-moddadagi asosga qarab ogohlantirish muddati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 165-moddasi) Ish beruvchi xodim Nodira bilan mehnat shartnomasini uning malakasi yetarli bo‘lmaganligi tufayli bajarayotgan ishiga muvofiq emasligi munosabati bilan o‘z tashabbusiga ko‘ra bekor qilmoqchi. Ish beruvchi Nodirani kamida qancha muddat oldin yozma shaklda (imzo qo‘ydirib) ogohlantirishi shart?",
+    "payload": {
+     "options": [
+      "kamida ikki oy",
+      "kamida ikki hafta",
+      "kamida uch kun",
+      "kamida bir oy"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "165-modda: mehnat shartnomasi «xodimning malakasi yetarli bo‘lmaganligi tufayli bajarayotgan ishiga muvofiq emasligi munosabati bilan bekor qilinganda kamida ikki hafta oldin» ogohlantiriladi. Ikki oy — tashkilot tugatilganda yoki xodimlar soni (shtati) o‘zgarganda; uch kun — xodimning aybli harakatlari uchun bekor qilinganda; bir oylik muddat 165-moddada yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 165-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 165-modda: «mehnat shartnomasi xodimning malakasi yetarli bo‘lmaganligi tufayli bajarayotgan ishiga muvofiq emasligi munosabati bilan bekor qilinganda kamida ikki hafta oldin»"
+  },
+  {
+   "id": 1610,
+   "action": "rewrite",
+   "reason": "Oddiy savol, manba qavsi yo‘q; 118-moddaning barcha qismlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 118-moddasi) Ishga qabul qilishga yo‘l qo‘yiladigan yosh to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) umumiy qoidaga ko‘ra ishga qabul qilishga o‘n olti yoshdan yo‘l qo‘yiladi",
+      "2) o‘quvchilarni o‘qishdan bo‘sh vaqtida yengil mehnatga o‘n to‘rt yoshdan ota-onadan birining yozma roziligi bilan qabul qilishga yo‘l qo‘yiladi",
+      "3) o‘n besh yoshga to‘lmagan shaxs bilan madaniy-tomosha tashkilotida mehnat shartnomasini uning o‘zi imzolaydi",
+      "4) o‘n besh yoshga to‘lmagan shaxs bilan madaniy-tomosha tashkilotida shartnoma tuzish uchun vasiylik va homiylik organining ruxsati talab etiladi",
+      "5) o‘quvchilarni yengil mehnatga o‘n besh yoshdan ota-onadan birining yozma roziligi bilan qabul qilishga yo‘l qo‘yiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "118-modda: ishga qabul qilishga «o‘n olti yoshdan yo‘l qo‘yiladi»; o‘quvchilarni yengil mehnatga qabul qilishga «ular o‘n besh yoshga to‘lishi bilan ota-onadan birining ... yozma roziligi bilan yo‘l qo‘yiladi». O‘n besh yoshga to‘lmagan shaxs bilan madaniy-tomosha tashkilotida shartnoma ota-onaning roziligi va vasiylik va homiylik organining ruxsati bilan tuziladi, uni «uning ota-onasi ... imzolaydi». Demak 1, 4, 5 to‘g‘ri. 2-fikr xato — yosh o‘n besh, o‘n to‘rt emas; 3-fikr xato — shartnomani shaxsning o‘zi emas, ota-onasi imzolaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 118-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 118-modda: «Ishga qabul qilishga ... o‘n olti yoshdan yo‘l qo‘yiladi. ... Bunday holda xodimning nomidan mehnat shartnomasini uning ota-onasi (ota-onasining o‘rnini bosuvchi shaxs) imzolaydi.»"
+  },
+  {
+   "id": 1651,
+   "action": "rewrite",
+   "reason": "Moslashtirish javoblari qonunga mos emas edi (xodim ixtiyori 14 kun emas, «1 oy + kompensatsiya» qonunda yo‘q); ishdan bo‘shatish mavzusi saqlanib, 173-moddadagi ishdan bo‘shatish nafaqasi miqdorlariga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 173-moddasi) Ish beruvchidagi ish stajini ishdan bo‘shatish nafaqasining eng kam miqdori bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "uch yilgacha ish staji",
+      "uch yildan besh yilgacha ish staji",
+      "besh yildan o‘n yilgacha ish staji",
+      "o‘n besh yildan ortiq ish staji"
+     ],
+     "right": [
+      "o‘rtacha oylik ish haqining yuz foizi",
+      "o‘rtacha oylik ish haqining ikki yuz foizi",
+      "o‘rtacha oylik ish haqining ellik foizi",
+      "o‘rtacha oylik ish haqining yetmish besh foizi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "173-modda: nafaqa «uch yilgacha ish stajiga ega bo‘lgan xodimlar uchun — o‘rtacha oylik ish haqining ellik foizidan; uch yildan besh yilgacha ... — yetmish besh foizidan; besh yildan o‘n yilgacha ... — yuz foizidan; o‘n yildan o‘n besh yilgacha ... — bir yuz ellik foizidan; o‘n besh yildan ortiq ... — ikki yuz foizidan kam bo‘lishi mumkin emas». Staj qancha ko‘p bo‘lsa, nafaqa shuncha yuqori; 150 foiz (10–15 yil) ro‘yxatda berilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 173-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 173-modda: «uch yilgacha ish stajiga ega bo‘lgan xodimlar uchun — o‘rtacha oylik ish haqining ellik foizidan; uch yildan besh yilgacha ish stajiga ega bo‘lgan xodimlar uchun — o‘rtacha oylik ish haqining yetmish besh foizidan; besh yildan o‘n yilgacha ... yuz foizidan; ... o‘n besh yildan ortiq ish stajiga ega bo‘lgan xodimlar uchun — o‘rtacha oylik ish haqining ikki yuz foizidan kam bo‘lishi mumkin emas»"
+  },
+  {
+   "id": 1672,
+   "action": "rewrite",
+   "reason": "Tungi vaqt chegarasi partiyada besh marta so‘ralgan; 188-moddaning tungi smenani qisqartirish qoidalari bo‘yicha raqamlangan fikrlarga kengaytirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 188-moddasi) Tungi vaqtdagi ishning davomiyligi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ],
+     "statements": [
+      "1) soat 22-00 dan 6-00 gacha bo‘lgan vaqt tungi vaqt hisoblanadi",
+      "2) smenaning kamida yarmi tungi vaqtga to‘g‘ri kelsa, tungi ish keyinchalik ishlab berilmagan holda bir soatga qisqartiriladi",
+      "3) smenaning kamida uchdan bir qismi tungi vaqtga to‘g‘ri kelsa, smena ikki soatga qisqartiriladi",
+      "4) olti kunlik ish haftasidagi smenali ishlarda tungi ish davomiyligi kunduzgi ish davomiyligi bilan tenglashtiriladi",
+      "5) tungi vaqtda ishlashga maxsus qabul qilingan xodimlarning tungi smenasi jamoa shartnomasidan qat’i nazar bir soatga qisqartiriladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "188-modda: «Soat 22-00 dan to soat 6-00 gacha bo‘lgan vaqt tungi vaqt hisoblanadi»; smenaning «kamida yarmi tungi vaqtga to‘g‘ri kelsa», tungi ish «bir soatga qisqartiriladi»; olti kunlik ish haftasidagi smenali ishlarda tungi ish kunduzgi ish bilan tenglashtiriladi. Demak 1, 2, 4 to‘g‘ri. 3-fikr xato — mezon «kamida yarmi», qisqartirish bir soat; 5-fikr xato — agar jamoa shartnomasida boshqacha qoida bo‘lmasa, tungi ishga maxsus qabul qilinganlar smenasi qisqartirilMAYDI.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 188-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 188-modda: «Agar xodim uchun belgilangan har kungi ish (smena) davomiyligining kamida yarmi tungi vaqtga to‘g‘ri kelsa, tungi vaqtdagi ishning davomiyligi ... bir soatga qisqartiriladi.»"
+  },
+  {
+   "id": 1692,
+   "action": "rewrite",
+   "reason": "Moslashtirishda «kunlik norma» haftalik vaqt bilan aralashgan, 166-modda havolasi eskirgan; 415 va 416-moddalar bo‘yicha haftalik va kunlik chegaralar moslashtirishiga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 415 va 416-moddalari) O‘n sakkiz yoshgacha bo‘lgan xodim toifasini ish vaqtining eng ko‘p davomiyligi bilan moslashtiring (o‘quvchi bo‘lmagan xodimlar).",
+    "payload": {
+     "left": [
+      "16–18 yoshli xodimning haftalik ish vaqti",
+      "15–16 yoshli xodimning haftalik ish vaqti",
+      "16–18 yoshli xodimning besh kunlik haftadagi kunlik ishi",
+      "15–16 yoshli xodimning besh kunlik haftadagi kunlik ishi"
+     ],
+     "right": [
+      "24 soatdan oshmaydi",
+      "5 soatdan oshmaydi",
+      "36 soatdan oshmaydi",
+      "7 soatu 30 daqiqadan oshmaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "415-modda: ish vaqti «o‘n oltidan o‘n sakkiz yoshgacha bo‘lgan xodimlar uchun haftasiga o‘ttiz olti soatdan», «o‘n beshdan o‘n olti yoshgacha bo‘lgan shaxslar uchun esa haftasiga yigirma to‘rt soatdan» oshmaydi. 416-modda: besh kunlik ish haftasida 15–16 yoshlilar uchun — besh soatdan, 16–18 yoshlilar uchun — yetti soatu o‘ttiz daqiqadan oshmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 415-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 415-modda: «Ish vaqtining davomiyligi o‘n oltidan o‘n sakkiz yoshgacha bo‘lgan xodimlar uchun haftasiga o‘ttiz olti soatdan oshmaydigan, o‘n beshdan o‘n olti yoshgacha bo‘lgan shaxslar uchun esa haftasiga yigirma to‘rt soatdan oshmaydigan qilib belgilanadi.»"
+  },
+  {
+   "id": 1741,
+   "action": "rewrite",
+   "reason": "Ishga qabul qilish yoshi partiyada uch marta takrorlangan; 422-moddadagi voyaga yetmagan bilan shartnomani bekor qilishni talab qilish huquqi bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 422-moddasi) 17 yoshli Jamshid \"Qurilish servis\" MChJda ishlaydi. Ishni davom ettirish uning sog‘lig‘iga ziyon yetkazishi mumkinligi aniqlandi. Quyidagilardan qaysi biri Jamshid bilan tuzilgan mehnat shartnomasini bekor qilishni talab qilishga haqli EMAS?",
+    "payload": {
+     "options": [
+      "Jamshidning ota-onasidan biri",
+      "bolalar masalalari bo‘yicha komissiya",
+      "mehnatni muhofaza qilish ustidan davlat nazorati organi",
+      "mahalla fuqarolar yig‘inining raisi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "422-modda: «Ota-onadan biri (ota-ona o‘rnini bosuvchi shaxs), shuningdek mehnatni muhofaza qilish talablariga rioya etilishi ustidan davlat nazorati va tekshiruvini amalga oshiruvchi organlar hamda bolalar masalalari bo‘yicha komissiyalar» ish o‘n sakkiz yoshga to‘lmagan shaxsning sog‘lig‘iga tahdid solsa, shartnomani bekor qilishni talab qilishga haqli. Ota-ona, bolalar masalalari bo‘yicha komissiya va davlat nazorati organi ro‘yxatda bor; mahalla fuqarolar yig‘ini raisi bu huquqqa ega subyektlar qatorida ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 422-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 422-modda: «Ota-onadan biri (ota-ona o‘rnini bosuvchi shaxs), shuningdek mehnatni muhofaza qilish talablariga rioya etilishi ustidan davlat nazorati va tekshiruvini amalga oshiruvchi organlar hamda bolalar masalalari bo‘yicha komissiyalar ... mehnat shartnomasini bekor qilishni talab qilishga haqli.»"
+  },
+  {
+   "id": 1779,
+   "action": "rewrite",
+   "reason": "Tungi vaqt chegarasi takror; 264-moddadagi tungi ish uchun haq to‘lash koeffitsiyentiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 264-moddasi) Mehnatga haq to‘lashning vaqtbay tizimida tungi vaqtdagi ishning har bir soati uchun ___ yoki undan ortiq koeffitsiyent qo‘llaniladi.",
+    "payload": {
+     "options": [
+      "1,2",
+      "2,0",
+      "1,5",
+      "1,25"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "264-modda: tungi mehnat uchun haq «kamida bir yarim baravar miqdorida» to‘lanadi: «mehnatga haq to‘lashning vaqtbay tizimida — tungi vaqtdagi ishning har bir soati uchun 1,5 yoki undan ortiq koeffitsiyentni qo‘llagan holda». 1,2 va 1,25 — qonundagi eng kam miqdordan past; 2,0 — dam olish va bayram kunlari ishi uchun ikki hissali haqqa xos.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 264-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 264-modda: «mehnatga haq to‘lashning vaqtbay tizimida — tungi vaqtdagi ishning har bir soati uchun 1,5 yoki undan ortiq koeffitsiyentni qo‘llagan holda»"
+  },
+  {
+   "id": 1804,
+   "action": "rewrite",
+   "reason": "Variantlar noaniq va bahsli edi (o‘quv ta’tili, kasallik varaqasi ta’til emas); 237-moddadagi ijtimoiy ta’tillar ro‘yxati bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 237-moddasi) Kodeksga muvofiq qonunchilikda belgilangan ijtimoiy ta’tillar jumlasiga quyidagilardan qaysilari kiradi?",
+    "payload": {
+     "options": [
+      "1, 4, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5"
+     ],
+     "statements": [
+      "1) o‘quv ta’tili",
+      "2) har yilgi asosiy uzaytirilgan ta’til",
+      "3) ish haqi saqlanmaydigan ta’til",
+      "4) ijodiy ta’til",
+      "5) homiladorlik va tug‘ish ta’tili"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "237-modda: xodimlar «homiladorlik va tug‘ish ta’tillari», «bola parvarishlash ta’tili», «o‘quv ta’tili», «ijodiy ta’tillar»ni olish huquqidan foydalanadi. Demak 1, 4, 5 to‘g‘ri. 2-fikr xato — har yilgi asosiy uzaytirilgan ta’til — har yilgi mehnat ta’tili turi (216, 218-moddalar); 3-fikr xato — ish haqi saqlanmaydigan ta’til alohida ta’til turi (241-modda), ijtimoiy ta’tillar ro‘yxatiga kirmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 237-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 237-modda: «homiladorlik va tug‘ish ta’tillari ...; bola parvarishlash ta’tili ...; o‘quv ta’tili ...; ijodiy ta’tillar»"
+  },
+  {
+   "id": 1805,
+   "action": "rewrite",
+   "reason": "Javob (20%) amaldagi qonunga zid (tungi ish — kamida 1,5 baravar); tungi haq boshqa savolda qoldi, bu savol 262-moddadagi ish vaqtidan tashqari ish uchun haq bo‘yicha hisob-kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 262-moddasi) Xodim Jasurning soatlik tarif stavkasi 40 000 so‘m, mehnat sharoitlari normal. U bir kunda 3 soat ish vaqtidan tashqari ishladi va qo‘shimcha dam olish vaqti berilishini so‘ramadi. Jamoa shartnomasida yuqoriroq miqdor belgilanmagan. Ish beruvchi shu 3 soat uchun kamida qancha haq to‘lashi shart?",
+    "payload": {
+     "options": [
+      "180 000 so‘m",
+      "200 000 so‘m",
+      "240 000 so‘m",
+      "120 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "262-modda: «Ish vaqtidan tashqari ishning bir kundagi birinchi ikki soati uchun kamida bir yarim hissa miqdorida, ikki soatdan ortiq qismi uchun kamida ikki hissa miqdorida ... haq to‘lanadi.» Hisob: 2 × 40 000 × 1,5 = 120 000; 1 × 40 000 × 2 = 80 000; jami 200 000 so‘m. 180 000 — uch soatning hammasi bir yarim hissada; 240 000 — hammasi ikki hissada; 120 000 — oddiy stavkada hisoblangan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 262-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 262-modda: «Ish vaqtidan tashqari ishning bir kundagi birinchi ikki soati uchun kamida bir yarim hissa miqdorida, ikki soatdan ortiq qismi uchun kamida ikki hissa miqdorida ... haq to‘lanadi.»"
+  },
+  {
+   "id": 1841,
+   "action": "rewrite",
+   "reason": "Kazus faktlari (16–18 yosh uchun 36 soat) boshqa savol bilan takrorlangan; 417 va 418-moddalardagi voyaga yetmaganlarga oid taqiqlar bo‘yicha yangi kazusga aylantirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 417 va 418-moddalari) 17 yoshli Malika \"Nur\" MChJda buxgalter yordamchisi bo‘lib ishlaydi (ijodiy xodim yoki sportchi emas). Ish beruvchi Malikani har yilgi mehnat ta’tilidan chaqirib oldi va boshqa shaharga uch kunlik xizmat safariga yubordi; Malika ikkala holatga ham yozma rozilik bergan. Ish beruvchining harakatlarini baholang.",
+    "payload": {
+     "options": [
+      "ikkala harakat ham qonuniy, chunki xodimning yozma roziligi olingan",
+      "ta’tildan chaqirib olish qonuniy, xizmat safariga yuborish taqiqlangan",
+      "ikkala harakat ham taqiqlangan, xodimning roziligi ahamiyatga ega emas",
+      "xizmat safari qonuniy, ta’tildan chaqirib olish esa taqiqlangan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "417-modda: «O‘n sakkiz yoshgacha bo‘lgan xodimlarni xizmat safariga yuborish, ish vaqtidan tashqari ishlarga, tungi ishlarga ... jalb qilish taqiqlanadi.» 418-modda: «O‘n sakkiz yoshgacha bo‘lgan xodimlarni yillik mehnat ta’tilidan chaqirib olishga yo‘l qo‘yilmaydi.» Ikkala taqiq ham mutlaq — xodimning roziligi bilan ham yo‘l qo‘yilmaydi (istisno faqat 417-moddadagi ijodiy xodimlar va sportchilar uchun). Shuning uchun qolgan variantlar xato.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 417 va 418-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 417 va 418-moddalar: «O‘n sakkiz yoshgacha bo‘lgan xodimlarni xizmat safariga yuborish, ish vaqtidan tashqari ishlarga, tungi ishlarga ... jalb qilish taqiqlanadi. (418-modda): O‘n sakkiz yoshgacha bo‘lgan xodimlarni yillik mehnat ta’tilidan chaqirib olishga yo‘l qo‘yilmaydi.»"
+  },
+  {
+   "id": 1889,
+   "action": "rewrite",
+   "reason": "Haftalik ish vaqti savoli partiyada takrorlangan; 183-moddadagi qisqartirilgan ish vaqti majburiy belgilanadigan toifalar bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 183-moddasi) Ish vaqtining qisqartirilgan davomiyligi majburiy tartibda belgilanadigan xodimlarni aniqlang.",
+    "payload": {
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ],
+     "statements": [
+      "1) III guruh nogironligi bo‘lgan barcha xodimlar",
+      "2) o‘n sakkiz yoshga to‘lmagan xodimlar",
+      "3) o‘rindoshlik asosida ishlovchi barcha xodimlar",
+      "4) I va II guruh nogironligi bo‘lgan xodimlar",
+      "5) noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "183-modda: qisqartirilgan ish vaqti «o‘n sakkiz yoshga to‘lmagan xodimlarga», «I va II guruh nogironligi bo‘lgan xodimlarga», «noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlarga» va boshqa sanab o‘tilgan toifalarga majburiy belgilanadi. 1-fikr xato — majburiy qoida faqat I va II guruhga tegishli; 3-fikr xato — o‘rindoshlik asosida ishlash bu ro‘yxatda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 183-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 183-modda: «Ish vaqtining qisqartirilgan davomiyligi quyidagilarga majburiy tartibda belgilanadi: o‘n sakkiz yoshga to‘lmagan xodimlarga ...; I va II guruh nogironligi bo‘lgan xodimlarga ...; noqulay mehnat sharoitlaridagi ishlarda band bo‘lgan xodimlarga»"
+  },
+  {
+   "id": 1892,
+   "action": "rewrite",
+   "reason": "Javob noaniq edi (homilador ayollarga tungi ish mutlaq taqiqlanmagan — yozma rozilik va tibbiy xulosa bilan mumkin); 396-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 396-moddasi) Homilador ayollar va bolalari bor shaxslar mehnatini qo‘llashning o‘ziga xos xususiyatlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5",
+      "2, 3, 5"
+     ],
+     "statements": [
+      "1) o‘n olti yoshga to‘lmagan nogironligi bo‘lgan bolaning ota-onasidan birini ish vaqtidan tashqari ishga jalb qilish har qanday holatda taqiqlanadi",
+      "2) homilador ayol faqat o‘z yozma roziligi bilan tungi ishlarga jalb qilinishi mumkin",
+      "3) o‘n to‘rt yoshga to‘lmagan bolaning ota-onasidan biri faqat o‘z yozma roziligi bilan xizmat safariga yuborilishi mumkin",
+      "4) ish beruvchi bu xodimlarni tungi ishdan voz kechish huquqi to‘g‘risida xabardor qilishga majbur emas",
+      "5) uch yoshga to‘lmagan bolasi bor ayolni tungi ishga jalb qilish uchun xavf yo‘qligini tasdiqlovchi tibbiy xulosa talab etiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "396-modda: homilador ayollar, o‘n to‘rt yoshga to‘lmagan bolaning (o‘n olti yoshga to‘lmagan nogironligi bo‘lgan bolaning) ota-onasidan biri «faqat o‘z yozma roziligi bilan» tungi, ish vaqtidan tashqari ishlarga jalb qilinishi, xizmat safariga yuborilishi mumkin; homilador va uch yoshga to‘lmagan bolasi bor ayollarni tungi ishga jalb qilishga «tibbiy xulosa mavjud bo‘lgan taqdirdagina» yo‘l qo‘yiladi. 1-fikr xato — taqiq emas, yozma rozilik talab etiladi; 4-fikr xato — ish beruvchi voz kechish huquqi to‘g‘risida xabardor qilishi shart.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 396-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 396-modda: «Homilador ayollar, o‘n to‘rt yoshga to‘lmagan bolaning ... ota-onasidan biri ... faqat o‘z yozma roziligi bilan tungi ishlarga ... jalb qilinishi, shuningdek xizmat safariga yuborilishi mumkin. Bunda ish beruvchi ... voz kechish borasidagi huquqi to‘g‘risida xabardor qilishi shart.»"
+  },
+  {
+   "id": 1904,
+   "action": "rewrite",
+   "reason": "Javob qonunga to‘liq mos emas edi, manba yo‘q; 408-moddadagi muddatli shartnomani homiladorlik davrida uzaytirish qoidasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 408-moddasi) Malika bilan 2025-yil 1-sentabrdan 2026-yil 31-avgustgacha muddatli mehnat shartnomasi tuzilgan (yo‘q bo‘lgan xodim o‘rniga emas). Muddat tugashidan oldin Malika homilador ekanini tasdiqlovchi tibbiy ma’lumotnoma ilova qilib, yozma ariza berdi. Ish beruvchi qanday yo‘l tutishi shart?",
+    "payload": {
+     "options": [
+      "shartnoma muddatini homiladorlik, ta’til berilsa — ta’til oxirigacha uzaytiradi",
+      "shartnomani 31-avgustda muddati tugaganligi sababli bekor qilishga haqli",
+      "shartnomani o‘z-o‘zidan nomuayyan muddatga tuzilgan deb hisoblashi shart",
+      "shartnoma muddatini bola bir yoshga to‘lguniga qadar uzaytirishi shart"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "408-modda: homiladorlik davrida muddatli shartnoma muddati tugasa, ish beruvchi ayolning yozma arizasi va tibbiy ma’lumotnoma asosida «mehnat shartnomasining amal qilish muddatini homiladorlik tugaguniga qadar, unga homiladorlik va tug‘ish ta’tili berilgan taqdirda esa bunday ta’tilning oxiriga qadar uzaytirishi shart». Muddat tugashi asosida bekor qilishga faqat yo‘q xodim o‘rniga tuzilgan shartnomada va boshqa ishga o‘tkazish imkoni bo‘lmaganda yo‘l qo‘yiladi; shartnoma nomuayyan muddatli bo‘lib qolmaydi; «bola bir yoshga to‘lguniga qadar» muddati qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 408-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 408-modda: «ish beruvchi ayolning yozma arizasiga binoan va homiladorlik holatini tasdiqlovchi tibbiy ma’lumotnoma taqdim etilgan taqdirda, mehnat shartnomasining amal qilish muddatini homiladorlik tugaguniga qadar, unga homiladorlik va tug‘ish ta’tili berilgan taqdirda esa bunday ta’tilning oxiriga qadar uzaytirishi shart»"
+  },
+  {
+   "id": 1914,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, izohdagi modda raqami (147) eskirgan; 217-moddaga bog‘landi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 217-moddasi) Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi ___ kalendar kunni tashkil etadi.",
+    "payload": {
+     "options": [
+      "o‘n sakkiz",
+      "yigirma bir",
+      "yigirma yetti",
+      "o‘ttiz"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "217-modda: «Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi yigirma bir kalendar kunni tashkil etadi.» O‘ttiz kun — o‘n sakkiz yoshgacha bo‘lganlar va I–II guruh nogironligi bo‘lgan xodimlarga beriladigan uzaytirilgan ta’til; yigirma yetti kun — davlat hokimiyati organlari xodimlarining uzaytirilgan ta’tili (218-modda); o‘n sakkiz kun qonunda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 217-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6257288 217-modda: «Har yilgi asosiy eng kam mehnat ta’tilining davomiyligi yigirma bir kalendar kunni tashkil etadi.»"
+  },
+  {
+   "id": 1999,
+   "action": "rewrite",
+   "reason": "Savol modda raqamini yodlashga qaratilgan va javobi xato (214-modda ta’til kafolatlari haqida); 244-moddadagi mehnatga haq to‘lash kafolatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 244-moddasi) Mehnat to‘g‘risidagi qonunchilikda nazarda tutilgan mehnatga haq to‘lash sohasidagi asosiy kafolatlarni aniqlang.",
+    "payload": {
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 3, 4",
+      "1, 3, 5"
+     ],
+     "statements": [
+      "1) ish haqini faqat ish beruvchining moliyaviy ahvoli barqaror bo‘lganda to‘lash",
+      "2) mehnatga natura shaklida haq to‘lanishini cheklash",
+      "3) teng qiymatli mehnat uchun erkaklar va ayollarga teng miqdorda haq to‘lanishini ta’minlash",
+      "4) xodimning ish haqidan ushlab qolish miqdorini cheklash",
+      "5) budjet tashkilotlari xodimlarining ish haqini faqat mehnat shartnomasida erkin belgilash"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "244-modda kafolatlari qatorida: «teng qiymatli mehnat uchun erkaklar va ayollarga teng miqdorda haq to‘lanishini ta’minlash», «mehnatga natura shaklida haq to‘lanishini cheklash», «xodimning ish haqidan ushlab qolish miqdorini cheklash» (2, 3, 4 to‘g‘ri). 1-fikr xato — ish beruvchi haqni «o‘z moliyaviy ahvolidan qat’i nazar» to‘lashi shart; 5-fikr xato — budjet tashkilotlari uchun «mehnatga haq to‘lashning davlat tariflari» belgilanadi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 244-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 244-modda: «teng qiymatli mehnat uchun erkaklar va ayollarga teng miqdorda haq to‘lanishini ta’minlash; ... mehnatga natura shaklida haq to‘lanishini cheklash; ... xodimning ish haqidan ushlab qolish miqdorini cheklash»"
+  },
+  {
+   "id": 2011,
+   "action": "rewrite",
+   "reason": "Bayram kuni ishi uchun haq savoli takrorlangan va izohsiz edi; 263-moddadagi maosh oladigan xodimlar uchun hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 263-moddasi) Maosh oladigan xodim Aziz (kunbay stavkasi 300 000 so‘m) ishlanmaydigan bayram kuni to‘liq kun ishladi va boshqa dam olish kuni berilishini so‘ramadi. Ichki hujjatlarda yuqoriroq miqdor belgilanmagan. Shu kun uchun Azizga maoshdan tashqari kamida qancha haq to‘lanishi kerak?",
+    "payload": {
+     "options": [
+      "600 000 so‘m",
+      "450 000 so‘m",
+      "300 000 so‘m",
+      "150 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "263-modda: dam olish yoki bayram kunidagi ish uchun «maosh oladigan xodimlarga — har bir ishlangan kun yoki soat uchun maoshdan tashqari kunbay yoki soatbay stavkasining kamida bir hissasi miqdorida» haq to‘lanadi. Maosh o‘zi saqlanadi, ustiga bir kunlik stavka — 300 000 so‘m qo‘shiladi. 600 000 — maoshdan tashqari ikki hissa (kunbay ishchilar qoidasi noto‘g‘ri qo‘llangan); 450 000 — bir yarim hissa; 150 000 — yarim stavka.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 263-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 263-modda: «maosh oladigan xodimlarga — har bir ishlangan kun yoki soat uchun maoshdan tashqari kunbay yoki soatbay stavkasining kamida bir hissasi miqdorida»"
+  },
+  {
+   "id": 2024,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 160-moddaga bog‘landi, kalendar kun aniqlashtirildi, chalg‘ituvchilar Kodeksdagi boshqa muddatlardan olindi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 160-moddasi) Xodim nomuayyan muddatga tuzilgan mehnat shartnomasini ish beruvchini ___ oldin yozma shaklda ogohlantirgan holda bekor qilishga haqli.",
+    "payload": {
+     "options": [
+      "o‘n to‘rt kalendar kun",
+      "uch kalendar kun",
+      "o‘ttiz kalendar kun",
+      "yetti kalendar kun"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "160-modda: xodim shartnomani «o‘n to‘rt kalendar kun oldin bu haqda ish beruvchini yozma shaklda ogohlantirgan holda bekor qilishga haqli». Ogohlantirish muddati ish beruvchi arizani olganidan keyingi kundan boshlanadi. Uch kun — dastlabki sinov davridagi ogohlantirish muddati (132-modda); o‘ttiz va yetti kalendar kunlik muddatlar xodimning tashabbusiga ko‘ra bekor qilish uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 160-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 160-modda: «Xodim nomuayyan muddatga tuzilgan mehnat shartnomasini, shuningdek muddati tugaguniga qadar muddatli mehnat shartnomasini o‘n to‘rt kalendar kun oldin bu haqda ish beruvchini yozma shaklda ogohlantirgan holda bekor qilishga haqli.»"
+  },
+  {
+   "id": 2042,
+   "action": "rewrite",
+   "reason": "Javob amaldagi qonunga zid edi («ogohlantiruv» jazo turi emas, jarima tushirib qoldirilgan); 312-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 312-moddasi) Mehnat intizomini buzganligi uchun ish beruvchi qo‘llashga haqli bo‘lgan intizomiy jazo choralarini aniqlang.",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ],
+     "statements": [
+      "1) hayfsan",
+      "2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima",
+      "3) quyi lavozimga uch oy muddatga o‘tkazish",
+      "4) navbatdagi mehnat ta’tilidan mahrum qilish",
+      "5) mehnat shartnomasini bekor qilish"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "312-modda: ish beruvchi «1) hayfsan; 2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima ...; 3) mehnat shartnomasini bekor qilish» choralarini qo‘llashga haqli; «nazarda tutilmagan intizomiy jazo choralarini qo‘llashga yo‘l qo‘yilmaydi». Demak 1, 2, 5 to‘g‘ri; quyi lavozimga o‘tkazish va ta’tildan mahrum qilish ro‘yxatda yo‘q, shuning uchun 3 va 4-fikrlar xato.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 312-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 312-modda: «1) hayfsan; 2) o‘rtacha oylik ish haqining o‘ttiz foizidan ko‘p bo‘lmagan miqdorda jarima ...; 3) mehnat shartnomasini bekor qilish»"
+  },
+  {
+   "id": 2078,
+   "action": "rewrite",
+   "reason": "Javob («60 kun») qonun matniga mos emas, manba yo‘q; 98-moddadagi ommaviy ishdan bo‘shatish mezonlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 98-moddasi) Xodimlarni ommaviy ravishda ishdan bo‘shatish mezonlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 4",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 4"
+     ],
+     "statements": [
+      "1) xodimlari soni yigirma nafar va undan ortiq bo‘lgan tashkilotni tugatish",
+      "2) o‘ttiz kalendar kun ichida ellik nafar va undan ortiq xodimning qisqarishi",
+      "3) oltmish kalendar kun ichida yuz nafar va undan ortiq xodimning qisqarishi",
+      "4) to‘qson kalendar kun ichida besh yuz nafar va undan ortiq xodimning qisqarishi",
+      "5) o‘ttiz kalendar kun ichida yigirma nafar xodimning qisqarishi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "98-modda mezonlari: «a) xodimlarining soni yigirma nafar va undan ortiq bo‘lgan ... tashkilotni ... tugatish; b) ... o‘ttiz kalendar kun ichida ellik nafar ...; oltmish kalendar kun ichida ikki yuz nafar ...; to‘qson kalendar kun ichida besh yuz nafar va undan ortiq xodimning qisqarishi». Demak 1, 2, 4 to‘g‘ri. 3-fikr xato — oltmish kunda ikki yuz nafar, yuz emas; 5-fikr xato — yigirma nafar mezoni tashkilotni tugatishga tegishli, o‘ttiz kunlik qisqartirish uchun — ellik nafar.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 98-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 98-modda: «a) xodimlarining soni yigirma nafar va undan ortiq bo‘lgan ... tashkilotni ... tugatish; b) ... o‘ttiz kalendar kun ichida ellik nafar va undan ortiq xodimning; oltmish kalendar kun ichida ikki yuz nafar va undan ortiq xodimning; to‘qson kalendar kun ichida besh yuz nafar va undan ortiq xodimning qisqarishi»"
+  },
+  {
+   "id": 2089,
+   "action": "rewrite",
+   "reason": "Kodeks qabul qilingan sana (xato javob: 30-aprel kuchga kirish sanasi) partiyada takrorlangan va moddaga bog‘lanmagan; 9-moddadagi muddatlarni hisoblash qoidasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 9-moddasi) Kodeksda nazarda tutilgan muddatning so‘nggi kuni ishlanmaydigan kunga to‘g‘ri kelsa, qaysi kun muddat tugaydigan kun deb hisoblanadi?",
+    "payload": {
+     "options": [
+      "undan keyin keladigan birinchi ish kuni",
+      "undan oldingi oxirgi ish kuni",
+      "ishlanmaydigan kunning o‘zi",
+      "undan keyin keladigan uchinchi ish kuni"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "9-modda: «Agar muddatning so‘nggi kuni ishlanmaydigan kunga to‘g‘ri kelsa, undan keyin keladigan birinchi ish kuni muddat tugaydigan kun deb hisoblanadi.» Muddat oldingi ish kuniga qisqarmaydi, ishlanmaydigan kunda tugamaydi va uch ish kuniga cho‘zilmaydi. (Ishlanmaydigan kunlar kalendar muddatga qo‘shiladi, lekin oxirgi kun ko‘chadi.)",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 9-modda: «Agar muddatning so‘nggi kuni ishlanmaydigan kunga to‘g‘ri kelsa, undan keyin keladigan birinchi ish kuni muddat tugaydigan kun deb hisoblanadi.»"
+  },
+  {
+   "id": 2129,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, izohda 36 soat «zararli sharoit» bilan noto‘g‘ri bog‘langan; 182-modda matniga moslandi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 182-moddasi) Xodim uchun ish vaqtining normal davomiyligi besh kunlik yoki olti kunlik ish haftasida haftasiga ___ soatdan ortiq bo‘lishi mumkin emas.",
+    "payload": {
+     "options": [
+      "o‘ttiz olti",
+      "qirq ikki",
+      "qirq sakkiz",
+      "qirq"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "182-modda: «Xodim uchun ish vaqtining normal davomiyligi besh kunlik yoki olti kunlik ish haftasida haftasiga qirq soatdan ortiq bo‘lishi mumkin emas.» O‘ttiz olti soat — o‘n olti–o‘n sakkiz yoshli xodimlar uchun qisqartirilgan ish vaqti (415-modda); qirq ikki va qirq sakkiz soat amaldagi Kodeksda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 182-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6257288 182-modda: «Xodim uchun ish vaqtining normal davomiyligi besh kunlik yoki olti kunlik ish haftasida haftasiga qirq soatdan ortiq bo‘lishi mumkin emas.»"
+  },
+  {
+   "id": 2142,
+   "action": "rewrite",
+   "reason": "Savol umumiy, javobi stemdan topiladi va moddaga bog‘lanmagan; 43-moddadagi xodimlar vakillarining huquqlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 43-moddasi) Xodimlarning vakillari (shu jumladan kasaba uyushmalari) qaysi huquqlarga ega?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ],
+     "statements": [
+      "1) jamoa muzokaralarini olib borish, jamoa shartnomalarini tuzish va ularning bajarilishini nazorat qilish",
+      "2) ish beruvchining buyrug‘ini o‘z qarori bilan bekor qilish",
+      "3) vakolatli davlat organlariga xodimlarni ommaviy ravishda ishdan ozod etishni to‘xtatish to‘g‘risida takliflar kiritish",
+      "4) ish joylariga moneliksiz tashrif buyurish",
+      "5) ish beruvchining mansabdor shaxslariga intizomiy jazo qo‘llash"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "43-moddaga ko‘ra vakillar «jamoa muzokaralarini olib borish, jamoa kelishuvlarini, jamoa shartnomalarini tuzish va ularning bajarilishini nazorat qilish», «vakolatli davlat organlariga xodimlarni ommaviy ravishda ishdan ozod etishni to‘xtatish to‘g‘risida takliflar kiritish», «ish joylariga moneliksiz tashrif buyurish» huquqiga ega (1, 3, 4 to‘g‘ri). Ish beruvchi qarorini o‘zi bekor qila olmaydi — faqat sudga shikoyat qilishi mumkin (2-fikr xato); intizomiy jazo qo‘llash ish beruvchining vakolati (5-fikr xato).",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 43-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 43-modda: «jamoa muzokaralarini olib borish, jamoa kelishuvlarini, jamoa shartnomalarini tuzish va ularning bajarilishini nazorat qilish; ... vakolatli davlat organlariga xodimlarni ommaviy ravishda ishdan ozod etishni to‘xtatish to‘g‘risida takliflar kiritish; ... ish joylariga moneliksiz tashrif buyurish»"
+  },
+  {
+   "id": 2203,
+   "action": "rewrite",
+   "reason": "Variantlar absurd, javob stemdan bilinardi; 358-moddadagi xavfli ishni rad etish huquqi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 358-moddasi) Payvandchi Rustam ish joyida ventilyatsiya buzilib, zaharli gaz to‘planganini ko‘rdi. U ish beruvchini darhol xabardor qilib, xavf bartaraf etilguniga qadar ishni bajarishni rad etdi; xavf haqiqatan mavjud ekani tasdiqlandi. Ishni bajarmagan davr uchun Rustamga qanday haq to‘lanadi?",
+    "payload": {
+     "options": [
+      "o‘rtacha ish haqi saqlanadi",
+      "tarif stavkasining uchdan ikki qismi",
+      "hech qanday haq to‘lanmaydi",
+      "tarif stavkasining yarmi to‘lanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "358-modda: xodim hayoti va sog‘lig‘iga tahdid soluvchi holatlar bartaraf etilguniga qadar ishni bajarishni rad etishga haqli. «Ana shu davr mobaynida xodimning o‘rtacha ish haqi saqlanadi.» Uchdan ikki qism — taraflarga bog‘liq bo‘lmagan sabablar bilan bekor turib qolish uchun (266-modda); haq to‘lanmasligi — xodim aybi bilan bekor turib qolishda; yarim stavka qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 358-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 358-modda: «Xodim ... o‘z hayotiga va sog‘lig‘iga tahdid soluvchi holatlar bartaraf etilguniga qadar tegishli ishni bajarishni rad etishga haqli. Ana shu davr mobaynida xodimning o‘rtacha ish haqi saqlanadi.»"
+  },
+  {
+   "id": 2235,
+   "action": "rewrite",
+   "reason": "Mehnat shartnomasi ta’rifi juda sodda, «og‘zaki kelishuv» variantlari bilan javob bilinardi; 103-moddadagi ta’rif elementi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 103-moddasi) Mehnat shartnomasi tushunchasiga ko‘ra xodim kelishuvda belgilangan mehnat vazifasini kimning rahbarligi va nazorati ostida shaxsan bajarish majburiyatini oladi?",
+    "payload": {
+     "options": [
+      "kasaba uyushmasi qo‘mitasining",
+      "davlat mehnat inspektorining",
+      "mehnat jamoasi kengashining",
+      "ish beruvchining"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "103-modda: mehnat shartnomasiga muvofiq «xodim ish beruvchining manfaatini ko‘zlab, ushbu kelishuvda belgilangan mehnat vazifasini uning rahbarligi va nazorati ostida shaxsan bajarish ... majburiyatini» oladi; taraflar — xodim va ish beruvchi. Kasaba uyushmasi qo‘mitasi va mehnat jamoasi shartnoma tarafi emas; davlat mehnat inspektori qonunchilikka rioya etilishini nazorat qiladi, xodimning mehnat vazifasiga rahbarlik qilmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 103-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6257288 103-modda: «xodim ish beruvchining manfaatini ko‘zlab, ushbu kelishuvda belgilangan mehnat vazifasini uning rahbarligi va nazorati ostida shaxsan bajarish ... majburiyatini ... o‘z zimmasiga oladi»"
+  },
+  {
+   "id": 2240,
+   "action": "rewrite",
+   "reason": "Tungi vaqt chegarasi partiyada besh marta takrorlangan; 207-moddadagi dam olish kunlari qoidasiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 207-moddasi) Besh kunlik ish haftasida jamoa shartnomasi, ichki mehnat tartibi qoidalari va smenalarga bo‘linib ishlash jadvallari mavjud bo‘lmasa, ikkinchi dam olish kuni qaysi hujjatda belgilanadi?",
+    "payload": {
+     "options": [
+      "tarmoq jamoa kelishuvida",
+      "mehnat shartnomasida",
+      "mahalliy hokimning qarorida",
+      "davlat mehnat inspektorining ko‘rsatmasida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "207-modda: umumiy dam olish kuni — yakshanba; «Besh kunlik ish haftasidagi ikkinchi dam olish kuni jamoa shartnomasida yoki ichki mehnat tartib qoidalarida yoxud smenalarga bo‘linib ishlash jadvallarida, ular mavjud bo‘lmaganda esa mehnat shartnomasida belgilanadi.» Tarmoq jamoa kelishuvi, hokim qarori yoki inspektor ko‘rsatmasi bu masalani hal etmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 207-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 207-modda: «Besh kunlik ish haftasidagi ikkinchi dam olish kuni jamoa shartnomasida yoki ichki mehnat tartib qoidalarida yoxud smenalarga bo‘linib ishlash jadvallarida, ular mavjud bo‘lmaganda esa mehnat shartnomasida belgilanadi.»"
+  },
+  {
+   "id": 2344,
+   "action": "rewrite",
+   "reason": "Izohdagi modda raqami (117) xato, 14 kunlik muddat boshqa savolda takrorlangan; 160-moddadagi arizani chaqirib olish huquqi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 160-moddasi) Bobur o‘z tashabbusi bilan ishdan bo‘shash to‘g‘risida ariza berdi. Ogohlantirish muddatining so‘nggi kuni soat 15:00 da (ish vaqti 18:00 da tugaydi) u arizasini chaqirib olishini yozma ma’lum qildi. Vaziyatni baholang.",
+    "payload": {
+     "options": [
+      "Bobur arizani chaqirib ololmaydi, chunki muddatning so‘nggi kuni boshlangan",
+      "Bobur arizani chaqirib olishga haqli, shartnoma bekor qilinmaydi",
+      "arizani chaqirib olish uchun ish beruvchining yozma roziligi olinishi shart",
+      "arizani faqat muddatning dastlabki uch kunida chaqirib olish mumkin edi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "160-modda: ogohlantirish muddati davomida, «shu jumladan ogohlantirish muddati so‘nggi kuni ish vaqti tugaguniga qadar xodim o‘zi bergan arizani chaqirib olishga haqlidir». Soat 15:00 — ish vaqti tugashidan oldin, demak ariza chaqirib olinadi va shartnoma unga asosan bekor qilinmaydi. Ish beruvchining roziligi talab etilmaydi; «uch kun» cheklovi qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 160-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 160-modda: «ogohlantirish muddati davomida, shu jumladan ogohlantirish muddati so‘nggi kuni ish vaqti tugaguniga qadar xodim o‘zi bergan arizani chaqirib olishga haqlidir»"
+  },
+  {
+   "id": 2360,
+   "action": "rewrite",
+   "reason": "Variantlar absurd, javob savolning o‘zidan bilinardi; 25-moddadagi ish beruvchi majburiyatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 25-moddasi) Quyidagilardan qaysilari Kodeksda ish beruvchining majburiyati sifatida belgilangan?",
+    "payload": {
+     "options": [
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5"
+     ],
+     "statements": [
+      "1) xodimlarni kasaba uyushmasiga a’zo bo‘lishga undash va badal to‘lashni talab qilish",
+      "2) xodimlarni mehnat shartnomasida shartlashilgan ish bilan ta’minlash",
+      "3) xodimlarni ularning birlashish huquqi to‘g‘risida xabardor qilish",
+      "4) ish haqini moliyaviy qiyinchilik bo‘lganda xodim roziligisiz kechiktirish",
+      "5) mehnat shartnomalarini “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat majmuida ro‘yxatga olish"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "25-modda: ish beruvchi «xodimlarni mehnat shartnomasida shartlashilgan ish bilan ta’minlashi», «xodimlarni ularning birlashish huquqi to‘g‘risida xabardor qilishi», mehnat shartnomalarini «“Yagona milliy mehnat tizimi” ... majmuida o‘z vaqtida ro‘yxatga olishi shart». 1-fikr xato — kasaba uyushmasiga a’zolik ixtiyoriy, bunday majburiyat yo‘q; 4-fikr xato — ish haqini belgilangan muddatlarda to‘liq hajmda to‘lash majburiyati mavjud.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 25-modda: «xodimlarni mehnat shartnomasida shartlashilgan ish bilan ta’minlashi; ... xodimlarni ularning birlashish huquqi to‘g‘risida xabardor qilishi; ... mehnat shartnomalarini ... “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat majmuida o‘z vaqtida ro‘yxatga olishi shart»"
+  },
+  {
+   "id": 2403,
+   "action": "rewrite",
+   "reason": "Izohdagi modda (294) noto‘g‘ri, variantlar uzun va javob ko‘rinib turardi; 340-moddadagi moddiy javobgarlik doirasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 340-moddasi) Agar Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, xodim ish beruvchiga yetkazgan zarar uchun qaysi doirada moddiy javobgar bo‘ladi?",
+    "payload": {
+     "options": [
+      "yetkazilgan zararning to‘liq miqdorida",
+      "o‘rtacha oylik ish haqining yarmi doirasida",
+      "o‘rtacha oylik ish haqi doirasida",
+      "uch oylik o‘rtacha ish haqi doirasida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "340-modda: «Agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, xodim o‘zining o‘rtacha oylik ish haqi doirasida moddiy javobgar bo‘ladi.» To‘liq miqdordagi javobgarlik faqat Kodeks yoki boshqa qonunlarda nazarda tutilgan hollarda (341, 342-moddalar) qo‘llanadi; yarim oylik yoki uch oylik ish haqi doirasidagi cheklov Kodeksda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 340-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 340-modda: «Agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, xodim o‘zining o‘rtacha oylik ish haqi doirasida moddiy javobgar bo‘ladi.»"
+  },
+  {
+   "id": 2404,
+   "action": "rewrite",
+   "reason": "Javob (barcha 4 fikr) qonunga to‘liq mos emas — 336-modda havolasi xato, ayrim fikrlar 417-moddaga tegishli; 412-modda matni bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 412-moddasi) O‘n sakkiz yoshgacha bo‘lgan shaxslarning mehnatini qo‘llash taqiqlanadigan ishlar sifatida 412-moddada bevosita ko‘rsatilganlarini aniqlang.",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5",
+      "1, 3, 4"
+     ],
+     "statements": [
+      "1) yer osti ishlari",
+      "2) kutubxonada kitoblarni tartiblash",
+      "3) spirtli ichimliklarni tashish va sotish",
+      "4) tungi kafe va klublardagi ishlar",
+      "5) ofisda hujjatlarni ro‘yxatga olish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "412-modda: o‘n sakkiz yoshgacha bo‘lganlar mehnatini «mehnat sharoiti zararli va (yoki) xavfli bo‘lgan ishlarda, yer osti ishlarida, shuningdek ... (tungi kafe va klublarda, spirtli ichimliklarni, tamaki mahsulotlarini ... ishlab chiqarish, tashish hamda sotish va boshqalar) qo‘llash taqiqlanadi». Kutubxonadagi va ofisdagi oddiy ishlar bu ro‘yxatda yo‘q, shuning uchun 2 va 5-fikrlar xato.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 412-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 412-modda: «O‘n sakkiz yoshgacha bo‘lgan shaxslarning mehnatini mehnat sharoiti zararli va (yoki) xavfli bo‘lgan ishlarda, yer osti ishlarida, shuningdek ... (tungi kafe va klublarda, spirtli ichimliklarni ... ishlab chiqarish, tashish hamda sotish va boshqalar) qo‘llash taqiqlanadi.»"
+  },
+  {
+   "id": 2426,
+   "action": "rewrite",
+   "reason": "Sinov muddati savoli takror, stemda ruscha atama bor edi; 130-moddadagi rahbar xodimlar uchun sinov muddati bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 130-moddasi) Tashkilot bosh buxgalteri lavozimiga qabul qilinayotgan shaxs uchun dastlabki sinov muddati ko‘pi bilan qancha bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "olti oy",
+      "uch oy",
+      "bir yil",
+      "ikki oy"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "130-modda: dastlabki sinov muddati «uch oydan, tashkilotlarning rahbarlari va ularning o‘rinbosarlari, bosh buxgalterlar hamda tashkilotlar alohida bo‘linmalarining rahbarlari uchun esa olti oydan oshmasligi kerak». Uch oy — umumiy qoida, bosh buxgalterga tatbiq etilmaydi; ikki oy va bir yil qonunda sinov muddati sifatida yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 130-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6257288 130-modda: «Dastlabki sinov muddati uch oydan, tashkilotlarning rahbarlari va ularning o‘rinbosarlari, bosh buxgalterlar hamda tashkilotlar alohida bo‘linmalarining rahbarlari uchun esa olti oydan oshmasligi kerak.»"
+  },
+  {
+   "id": 2476,
+   "action": "rewrite",
+   "reason": "Variantlar absurd, manba yo‘q; 313-moddadagi yozma tushuntirish berishni rad etish oqibati bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 313-moddasi) Ish beruvchi xodim Sherzod ishga uzrsiz kech kelganini aniqladi va intizomiy jazo qo‘llashdan oldin undan yozma tushuntirish talab qildi. Sherzod tushuntirish yozishdan bosh tortdi. Bu holat qanday oqibatga olib keladi?",
+    "payload": {
+     "options": [
+      "rad etish dalolatnoma bilan qayd etiladi va jazo qo‘llanishi mumkin",
+      "tushuntirish olinmaguncha intizomiy jazo qo‘llashga yo‘l qo‘yilmaydi",
+      "jazo faqat kasaba uyushmasi qo‘mitasining roziligi bilan qo‘llanishi mumkin",
+      "tushuntirishdan bosh tortishning o‘zi shartnomani bekor qilishga asos bo‘ladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "313-modda: ish beruvchi jazo qo‘llanguniga qadar yozma tushuntirish talab qilishi shart; «Xodimning yozma tushuntirish taqdim etishni rad etganligi intizomiy jazo chorasi qo‘llanilishi uchun monelik qilmaydi va hozir bo‘lgan guvohlar ko‘rsatilgan holda dalolatnoma bilan rasmiylashtiriladi.» Shuning uchun jazo qo‘llash to‘xtamaydi; kasaba uyushmasi roziligi 313-moddada talab qilinmaydi; rad etishning o‘zi alohida bo‘shatish asosi emas.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 313-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 313-modda: «Xodimning yozma tushuntirish taqdim etishni rad etganligi intizomiy jazo chorasi qo‘llanilishi uchun monelik qilmaydi va hozir bo‘lgan guvohlar ko‘rsatilgan holda dalolatnoma bilan rasmiylashtiriladi.»"
+  },
+  {
+   "id": 2489,
+   "action": "rewrite",
+   "reason": "Savol noaniq («ish haqi kamaytirilishi»), manba yo‘q; 270-moddadagi ish haqidan ushlab qolish miqdori cheklovi bo‘yicha hisob-kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 270-moddasi) Navbatdagi to‘lov chog‘ida xodim Kamolaga 6 000 000 so‘m ish haqi hisoblandi. Undan sud ijro hujjati (aliment emas) bo‘yicha va qaytarilmagan xizmat safari bo‘nagi bo‘yicha ushlab qolishlar amalga oshirilmoqda. Shu to‘lovda ushlab qolinadigan umumiy summa ko‘pi bilan qancha bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "4 200 000 so‘m",
+      "1 800 000 so‘m",
+      "1 200 000 so‘m",
+      "3 000 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "270-modda: «Har bir to‘lov chog‘ida ish haqidan ushlab qolingan mablag‘larning umumiy summasi xodimga haqiqatda hisoblangan ish haqining ellik foizidan oshishi mumkin emas.» 6 000 000 × 50% = 3 000 000 so‘m. 4 200 000 (70%) — faqat aliment va axloq tuzatish ishlari jazosi bo‘yicha ushlab qolishga tatbiq etiladi; 1 800 000 (30%) va 1 200 000 (20%) qonundagi chegaraga mos emas.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 270-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 270-modda: «Har bir to‘lov chog‘ida ish haqidan ushlab qolingan mablag‘larning umumiy summasi xodimga haqiqatda hisoblangan ish haqining ellik foizidan oshishi mumkin emas.»"
+  },
+  {
+   "id": 2517,
+   "action": "rewrite",
+   "reason": "Kodeksning kuchga kirish yili partiyada takrorlangan; 110-moddadagi muddatli mehnat shartnomasining eng uzoq muddatiga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 110-moddasi) Mehnat shartnomasi nomuayyan muddatga yoki ___ ko‘p bo‘lmagan muayyan muddatga (muddatli mehnat shartnomasi) tuzilishi mumkin.",
+    "payload": {
+     "options": [
+      "besh yildan",
+      "bir yildan",
+      "uch yildan",
+      "ikki yildan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "110-modda: mehnat shartnomasi «nomuayyan muddatga; uch yildan ko‘p bo‘lmagan muayyan muddatga (muddatli mehnat shartnomasi) tuzilishi mumkin». Muddat shartlashilmagan bo‘lsa, shartnoma nomuayyan muddatga tuzilgan hisoblanadi. Besh yil — eski Kodeksdagi muddat, amaldagi tahrirda yo‘q; bir va ikki yil chegarasi belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 110-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 110-modda: «Mehnat shartnomasi: nomuayyan muddatga; uch yildan ko‘p bo‘lmagan muayyan muddatga (muddatli mehnat shartnomasi) tuzilishi mumkin.»"
+  },
+  {
+   "id": 2519,
+   "action": "rewrite",
+   "reason": "Javob xato edi (sinov muddati 2 oy emas, 3 oygacha); 129-moddadagi sinov belgilanmaydigan shaxslar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 129-moddasi) Ishga qabul qilinganda quyidagilardan qaysilariga dastlabki sinov belgilanmaydi?",
+    "payload": {
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) homilador ayol",
+      "2) tashkilot rahbari o‘rinbosari lavozimiga qabul qilinayotgan shaxs",
+      "3) o‘zi bilan olti oygacha muddatga mehnat shartnomasi tuzilayotgan xodim",
+      "4) ish beruvchi ilgari alohida asoslar bo‘yicha mehnat shartnomasini bekor qilgan va qaytadan qabul qilinayotgan shaxs",
+      "5) besh yoshli bolasi bo‘lgan ayol"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "129-modda: dastlabki sinov «homilador ayol, uch yoshga to‘lmagan bolasi bor ayol...», «o‘zi bilan olti oygacha muddatga mehnat shartnomasi tuzilayotgan xodimlar», ishga qaytadan qabul qilinayotgan, ilgari alohida asoslar bo‘yicha shartnomasi bekor qilingan shaxslarga belgilanmaydi (1, 3, 4 to‘g‘ri). 2-fikr xato — rahbar o‘rinbosariga sinov belgilanishi mumkin (hatto olti oygacha, 130-modda); 5-fikr xato — imtiyoz uch yoshga to‘lmagan bolasi bor ayolga beriladi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 129-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 129-modda: «Quyidagilar ishga qabul qilinganda dastlabki sinov belgilanmaydi: homilador ayol, uch yoshga to‘lmagan bolasi bor ayol ...; o‘zi bilan olti oygacha muddatga mehnat shartnomasi tuzilayotgan xodimlar; ... ishga qaytadan qabul qilingan taqdirda ish beruvchi ilgari qaysi xodimlar bilan mehnat shartnomasini alohida asoslar bo‘yicha bekor qilgan bo‘lsa, o‘sha shaxslar»"
+  },
+  {
+   "id": 2523,
+   "action": "rewrite",
+   "reason": "Dam olish kunidagi ish uchun haq savoli partiyada takrorlangan; 210-moddadagi xodimni roziligisiz jalb etish hollari bo‘yicha raqamlangan fikrlarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 210-moddasi) Qaysi hollarda xodimni dam olish kunlari va ishlanmaydigan bayram kunlari uning roziligisiz ishga jalb etishga yo‘l qo‘yiladi?",
+    "payload": {
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ],
+     "statements": [
+      "1) baxtsiz hodisalarning oldini olish uchun",
+      "2) zilzila oqibatlarini bartaraf etish uchun",
+      "3) choraklik hisobot topshirish muddati yaqinlashganda",
+      "4) ish beruvchining mulkini nobud qilish yoki unga zarar yetkazishning oldini olish uchun",
+      "5) yirik buyurtmachining shoshilinch buyurtmasini bajarish uchun"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "210-modda: roziliksiz jalb etishga faqat halokatlar, avariyalar, yong‘in, zilzila kabi hollar oqibatlarini bartaraf etish, «baxtsiz hodisalarning oldini olish uchun», kommunal tizimlardagi kutilmagan holatlarni bartaraf etish va «ish beruvchining mulkini nobud qilish yoki unga zarar yetkazishning oldini olish uchun» yo‘l qo‘yiladi. Demak 1, 2, 4 to‘g‘ri. Hisobot muddati va shoshilinch buyurtma (3, 5-fikrlar) bu ro‘yxatga kirmaydi — bunday hollarda xodimning roziligi kerak.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 210-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 210-modda: «Dam olish kunlari va ishlanmaydigan bayram kunlari xodimning roziligisiz ishga jalb etishga yo‘l qo‘yilmaydi, bundan quyidagi hollar mustasno: 1) ... zilzilalarning ... oqibatlarini bartaraf etish ...; 2) baxtsiz hodisalarning oldini olish uchun; ... 4) ish beruvchining mulkini nobud qilish yoki unga zarar yetkazishning oldini olish uchun.»"
+  },
+  {
+   "id": 2550,
+   "action": "rewrite",
+   "reason": "Javob (20%) amaldagi qonunga zid, tungi haq savoli takrorlangan; 190-moddadagi ish vaqtidan tashqari ishning eng ko‘p davomiyligiga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 190-moddasi) Mehnat sharoitlari noqulay bo‘lmagan ishlarda ish vaqtidan tashqari ishning davomiyligi xodim uchun surunkasiga ikki kun davomida necha soatdan oshmasligi kerak?",
+    "payload": {
+     "options": [
+      "ikki soatdan",
+      "olti soatdan",
+      "to‘rt soatdan",
+      "sakkiz soatdan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "190-modda: «Ish vaqtidan tashqari ishning davomiyligi xodim uchun surunkasiga ikki kun davomida to‘rt soatdan (mehnat sharoitlari noqulay bo‘lgan ishlarda — bir kunda ikki soatdan) oshmasligi kerak.» Ikki soat — noqulay sharoitdagi ishlar uchun bir kunlik chegara; olti va sakkiz soat qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 190-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6257288 190-modda: «Ish vaqtidan tashqari ishning davomiyligi xodim uchun surunkasiga ikki kun davomida to‘rt soatdan (mehnat sharoitlari noqulay bo‘lgan ishlarda — bir kunda ikki soatdan) oshmasligi kerak.»"
+  },
+  {
+   "id": 2562,
+   "action": "rewrite",
+   "reason": "Fikrlar amaldagi tahrirga mos emas (357-modda havolasi xato; ayollar uchun og‘ir/zararli ishlar umumiy taqiqi 2025-yil tahririda cheklash ro‘yxati bilan almashtirilgan); 393-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 393-moddasi) Ayollar mehnatini muhofaza qilish bo‘yicha qo‘shimcha choralar to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "3, 4, 5",
+      "1, 3, 4"
+     ],
+     "statements": [
+      "1) ayollar uchun yo‘l qo‘yiladigan eng ko‘p normadan ortiq og‘ir yuklarni ko‘tarish va tashish taqiqlanadi",
+      "2) ayollarni har qanday tungi ishga jalb etish taqiqlanadi",
+      "3) ish beruvchi kasaba uyushma qo‘mitasi bilan kelishuvga ko‘ra ayollar mehnatidan foydalanish cheklanadigan ayrim ishlar ro‘yxatini belgilashga haqli",
+      "4) og‘ir yuklar bo‘yicha eng ko‘p yuklamalar uch tomonlama respublika komissiyasi bilan kelishilgan holda vazirliklar tomonidan belgilanadi",
+      "5) og‘ir yuklar bo‘yicha eng ko‘p yuklamalarni har bir ish beruvchi mustaqil belgilaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "393-modda: ish beruvchi kasaba uyushma qo‘mitasi bilan kelishuvga ko‘ra «ayollarning mehnatidan foydalanish cheklanadigan ayrim ishlar ro‘yxatini belgilashga haqli»; «eng ko‘p normadan ortiq bo‘lgan og‘ir yuklarni ko‘tarish va tashish taqiqlanadi»; eng ko‘p yuklamalar Kambag‘allikni qisqartirish va bandlik vazirligi hamda Sog‘liqni saqlash vazirligi tomonidan uch tomonlama komissiya bilan kelishilgan holda belgilanadi (1, 3, 4 to‘g‘ri). 2-fikr xato — ayollar uchun tungi ishning umumiy taqiqi yo‘q; 5-fikr xato — normalarni ish beruvchi emas, vazirliklar belgilaydi.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 393-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 393-modda: «Ayollar tomonidan ular uchun yo‘l qo‘yiladigan eng ko‘p normadan ortiq bo‘lgan og‘ir yuklarni ko‘tarish va tashish taqiqlanadi.»"
+  },
+  {
+   "id": 2579,
+   "action": "rewrite",
+   "reason": "Savol Mehnat kodeksiga emas, ijtimoiy sug‘urtaga tegishli va noaniq edi; ish haqi mavzusi saqlanib, 253-moddadagi ish haqini to‘lash muddatlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 253-moddasi) Ish haqini to‘lash muddatlari to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ],
+     "statements": [
+      "1) ish haqi har yarim oyda bir martadan kam bo‘lmagan holda to‘lanadi",
+      "2) to‘lov kuni dam olish kuniga to‘g‘ri kelsa, ish haqi undan keyingi birinchi ish kunida to‘lanadi",
+      "3) oylik ish haqi ikki qismga bo‘lib to‘langanda qismlar orasidagi tanaffus, qoida tariqasida, o‘n olti kundan ko‘p bo‘lmaydi",
+      "4) ish haqining o‘z vaqtida to‘lanishi boshqa to‘lovlarni amalga oshirish navbatiga bog‘liq qilib qo‘yilishi mumkin",
+      "5) Vazirlar Mahkamasi ish haqi oyiga bir marta to‘lanadigan xodimlarning ayrim toifalarini belgilashi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "253-modda: ish haqi «har yarim oyda bir martadan kam bo‘lishi mumkin emas», oylik ish haqi «o‘n olti kundan ko‘p bo‘lmagan tanaffus bilan ikki qismga bo‘lingan holda» to‘lanadi; Vazirlar Mahkamasi oyiga bir marta to‘lanadigan toifalarni belgilashi mumkin. 2-fikr xato — to‘lov kuni dam olish kuniga to‘g‘ri kelsa, ish haqi «ushbu kunlar arafasida to‘lanadi»; 4-fikr xato — ish haqi boshqa to‘lovlar navbatiga bog‘liq qilib qo‘yilmasligi kerak.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 253-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 253-modda: «Ish haqi to‘lanadigan kun dam olish kuniga yoki ishlanmaydigan bayram kuniga to‘g‘ri kelib qolganda ish haqi ushbu kunlar arafasida to‘lanadi.»"
+  },
+  {
+   "id": 2606,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, kazus qisqa edi; 129-moddaga bog‘lanib, aniq faktlar bilan kengaytirildi.",
+   "new": {
+    "type": "case",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 129-moddasi) \"Ilm-Fan\" MChJ 17 yoshli Sevara bilan (ijodiy xodim yoki sportchi emas) operator lavozimiga ikki oylik dastlabki sinov sharti bilan mehnat shartnomasi tuzdi. Sinov shartini baholang.",
+    "payload": {
+     "options": [
+      "qonuniy, chunki sinov muddati umumiy uch oylik chegaradan oshmagan",
+      "qonunga xilof, o‘n sakkiz yoshga to‘lmaganlarga sinov belgilanmaydi",
+      "qonuniy, agar ota-onadan birining yozma roziligi olingan bo‘lsa",
+      "qonunga xilof, voyaga yetmaganlar uchun sinov bir oydan oshmasligi kerak"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "129-modda: «Quyidagilar ishga qabul qilinganda dastlabki sinov belgilanmaydi: ... o‘n sakkiz yoshga to‘lmagan shaxslar». Shuning uchun sinov muddatining uzunligi (uch oy chegarasi, 130-modda) ahamiyatga ega emas, ota-onaning roziligi ham taqiqni bekor qilmaydi; voyaga yetmaganlar uchun «bir oylik sinov» qoidasi Kodeksda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 129-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 129-modda: «Quyidagilar ishga qabul qilinganda dastlabki sinov belgilanmaydi: ... o‘n sakkiz yoshga to‘lmagan shaxslar»"
+  },
+  {
+   "id": 2608,
+   "action": "rewrite",
+   "reason": "Asosiy ta’til davomiyligi partiyada takrorlangan; 218-moddadagi davlat organlari xodimlarining uzaytirilgan ta’tiliga ko‘chirildi (2025-yil 30-dekabr tahriri).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 218-moddasi) Davlat hokimiyati organlari va respublika ijro etuvchi hokimiyat organlari xodimlariga (qonunda uzoqroq ta’til belgilangan toifalardan tashqari) davomiyligi qancha bo‘lgan har yilgi asosiy uzaytirilgan ta’til beriladi?",
+    "payload": {
+     "options": [
+      "o‘ttiz kalendar kun",
+      "yigirma yetti kalendar kun",
+      "yigirma bir kalendar kun",
+      "yigirma to‘rt kalendar kun"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "218-modda: «Davlat hokimiyati organlari va respublika ijro etuvchi hokimiyat organlari xodimlariga davomiyligi yigirma yetti kalendar kun bo‘lgan har yilgi asosiy uzaytirilgan ta’til beriladi». O‘ttiz kun — o‘n sakkiz yoshgacha bo‘lganlar va I–II guruh nogironligi bo‘lgan xodimlar uchun; yigirma bir kun — eng kam asosiy ta’til (217-modda); yigirma to‘rt kun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 218-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 218-modda: «Davlat hokimiyati organlari va respublika ijro etuvchi hokimiyat organlari xodimlariga davomiyligi yigirma yetti kalendar kun bo‘lgan har yilgi asosiy uzaytirilgan ta’til beriladi»"
+  },
+  {
+   "id": 2640,
+   "action": "rewrite",
+   "reason": "Javob (5 yil) amaldagi qonunga zid — muddatli shartnoma uch yilgacha; eng uzoq muddat boshqa savolda, bu savol 112-moddadagi muddatli shartnoma tuziladigan hollarga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 112-moddasi) Quyidagi hollardan qaysilarida muddatli mehnat shartnomasi tuziladi?",
+    "payload": {
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ],
+     "statements": [
+      "1) vaqtinchalik (ikki oygacha) ishlarni bajarish vaqti uchun",
+      "2) mavsumiy ishlarni bajarish uchun",
+      "3) vaqtinchalik (olti oygacha) ishlarni bajarish vaqti uchun",
+      "4) ishlab chiqarish hajmini oldindan ma’lum bo‘lgan vaqtinchalik (uch yilgacha) kengaytirish bilan bog‘liq ishlar uchun",
+      "5) muqobil xizmatni o‘tash uchun yuborilgan fuqarolar bilan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "112-modda: muddatli mehnat shartnomasi «vaqtinchalik (ikki oygacha) ishlarni bajarish vaqti uchun», mavsumiy ishlarni bajarish uchun, «muqobil xizmatni o‘tash uchun yuborilgan fuqarolar bilan» va boshqa hollarda tuziladi (1, 2, 5 to‘g‘ri). 3-fikr xato — vaqtinchalik ish ikki oygacha; 4-fikr xato — ishlab chiqarishni vaqtincha kengaytirish «bir yilgacha».",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 112-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 112-modda: «vaqtinchalik (ikki oygacha) ishlarni bajarish vaqti uchun; ... mavsumiy ishlarni bajarish uchun; ... vaqtinchalik (bir yilgacha) kengaytirish bilan bog‘liq ishlarni bajarish uchun; ... muqobil xizmatni o‘tash uchun yuborilgan fuqarolar bilan»"
+  },
+  {
+   "id": 2641,
+   "action": "rewrite",
+   "reason": "Savol umumiy, manba yo‘q, stemda imlo xatosi («straji»); 226-moddadagi ta’til huquqini beruvchi ish staji bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 226-moddasi) Har yilgi asosiy mehnat ta’tilini olish huquqini beradigan ish stajiga quyidagilardan qaysilari kiritiladi?",
+    "payload": {
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) xodim uzrli sabablarsiz ishda bo‘lmagan vaqt",
+      "2) bolani ikki yoshga to‘lguniga qadar parvarishlash ta’tili vaqti",
+      "3) mehnat shartnomasi qonunga xilof bekor qilinib, xodim ishga tiklanganda majburiy progul vaqti",
+      "4) xodimning iltimosiga ko‘ra berilgan, ish yili davomida ikki haftadan oshmaydigan ish haqi saqlanmaydigan ta’til vaqti",
+      "5) ish yili davomida haqiqatda ishlangan vaqt"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "226-modda: stajga «ish yili davomida haqiqatda ishlangan vaqt», ishga tiklanganda «majburiy progul vaqti», xodimning iltimosiga ko‘ra beriladigan «ikki haftadan oshmaydigan ish haqi saqlanmaydigan ta’tillar vaqti» kiradi. Stajga «xodim uzrli sabablarsiz ishda bo‘lmagan vaqt» va 405-moddada nazarda tutilgan bolani parvarishlash ta’tillari kiritilmaydi — shuning uchun 3, 4, 5 to‘g‘ri, 1 va 2-fikrlar xato.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 226-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 226-modda: «ish yili davomida haqiqatda ishlangan vaqt; ... majburiy progul vaqti; ... xodimning iltimosiga ko‘ra beriladigan, ish yili davomida ikki haftadan oshmaydigan ish haqi saqlanmaydigan ta’tillar vaqti ... kiritilmaydi: xodim uzrli sabablarsiz ishda bo‘lmagan vaqt; ... bolani parvarishlash uchun beriladigan ta’tillar vaqti»"
+  },
+  {
+   "id": 2654,
+   "action": "rewrite",
+   "reason": "Savol umumiy, javob stemdan bilinardi; 409-moddadagi uch yoshgacha bolasi bor xodim uchun kafolat bo‘yicha aniq savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 409-moddasi) Ish beruvchi uch yoshgacha bolasi bor xodim Gulnora bilan mehnat shartnomasini o‘z tashabbusiga ko‘ra quyidagi asoslardan qaysi biri bo‘yicha bekor qilishi mumkin?",
+    "payload": {
+     "options": [
+      "xodim majburiyatlarini bir marta qo‘pol ravishda buzganligi",
+      "tashkilot xodimlari soni yoki shtati o‘zgarganligi",
+      "xodimning malakasi yetarli emasligi sababli lavozimga nomuvofiqligi",
+      "tashkilot mulkdorining almashganligi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "409-modda: uch yoshgacha bolasi bor ayol bilan shartnomani ish beruvchi tashabbusiga ko‘ra bekor qilishga «faqat ushbu Kodeks 161-moddasi ikkinchi qismining 1, 4 va 5-bandlarida nazarda tutilgan asoslar bo‘yicha yo‘l qo‘yiladi» — tugatish, muntazam buzish va bir marta qo‘pol buzish. Shtat qisqarishi (2-band) va malaka yetarli emasligi (3-band) bu ro‘yxatga kirmaydi; mulkdor almashishi oddiy xodim bilan shartnomani bekor qilish asosi emas.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 409-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 409-modda: «Uch yoshgacha bolasi bor ayol yoxud uch yoshgacha bo‘lgan bolani yolg‘iz tarbiyalayotgan ota (vasiy) bilan mehnat shartnomasini ish beruvchining tashabbusiga ko‘ra bekor qilishga faqat ushbu Kodeks 161-moddasi ikkinchi qismining 1 , 4 va 5-bandlarida nazarda tutilgan asoslar bo‘yicha yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 2675,
+   "action": "rewrite",
+   "reason": "16–18 yoshlilar uchun 36 soat fakti boshqa savol bilan takrorlangan; 416-moddadagi o‘qish bilan birga ishlaydigan o‘quvchilarning kunlik ish vaqti bo‘yicha kazusga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 416-moddasi) 16 yoshli kollej o‘quvchisi Javohir o‘quv yili davomida o‘qishdan bo‘sh vaqtida besh kunlik ish haftasida ishlaydi. Uning har kunlik ishi (smenasi) ko‘pi bilan qancha bo‘lishi mumkin?",
+    "payload": {
+     "options": [
+      "uch soat",
+      "to‘rt soat",
+      "yetti soatu o‘ttiz daqiqa",
+      "ikki soatu o‘ttiz daqiqa"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "416-modda: o‘quv yili davomida ishni o‘qish bilan birga olib boruvchi «o‘n oltidan o‘n sakkiz yoshgacha bo‘lgan o‘quvchilari uchun esa olti kunlik ish haftasida — uch soatdan, besh kunlik ish haftasida — to‘rt soatdan» oshmaydi. Uch soat — olti kunlik hafta uchun; yetti soatu o‘ttiz daqiqa — o‘qimaydigan 16–18 yoshli xodim uchun; ikki soatu o‘ttiz daqiqa — 15–16 yoshli o‘quvchi uchun.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 416-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 416-modda: «o‘n oltidan o‘n sakkiz yoshgacha bo‘lgan o‘quvchilari uchun esa olti kunlik ish haftasida — uch soatdan, besh kunlik ish haftasida — to‘rt soatdan»"
+  },
+  {
+   "id": 2677,
+   "action": "rewrite",
+   "reason": "Javob (50%) va modda (225) amaldagi tahrirga mos emas, tungi haq savoli takrorlangan; 266-moddadagi bekor turib qolingan vaqt uchun haq to‘lashga ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 266-moddasi) Ish beruvchiga ham, xodimga ham bog‘liq bo‘lmagan sabablarga ko‘ra bekor turib qolingan vaqt uchun xodimga qancha haq to‘lanadi?",
+    "payload": {
+     "options": [
+      "tarif stavkasining kamida uchdan ikki qismi",
+      "o‘rtacha ish haqining to‘liq miqdori",
+      "tarif stavkasining kamida yarmi",
+      "o‘rtacha ish haqining yarmi miqdori"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "266-modda: «Ish beruvchiga va xodimga bog‘liq bo‘lmagan sabablarga ko‘ra bekor turib qolingan vaqt uchun ... tarif stavkasining (maoshining) kamida uchdan ikki qismi miqdorida haq to‘lanadi.» O‘rtacha ish haqi to‘liq — ish beruvchining aybi bilan bekor turib qolganda; xodimning aybi bilan bekor turib qolinsa, haq to‘lanmaydi; yarim stavka yoki yarim o‘rtacha ish haqi qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 266-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 266-modda: «Ish beruvchiga va xodimga bog‘liq bo‘lmagan sabablarga ko‘ra bekor turib qolingan vaqt uchun bekor turib qolingan vaqtga mutanosib ravishda hisoblangan tarif stavkasining (maoshining) kamida uchdan ikki qismi miqdorida haq to‘lanadi.»"
+  },
+  {
+   "id": 2780,
+   "action": "rewrite",
+   "reason": "Oddiy savol, izohdagi modda (74) eskirgan; 106-moddadagi mehnat shartnomasi shakli bo‘yicha raqamlangan fikrlarga aylantirildi (2025-yil tahriri).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 106-moddasi) Mehnat shartnomasining shakli to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "2, 4, 5"
+     ],
+     "statements": [
+      "1) mehnat shartnomasi bir xil kuchga ega bo‘lgan kamida ikki nusxada qog‘ozda yoki elektron shaklda tuziladi",
+      "2) elektron shakldagi mehnat shartnomasi “Yagona milliy mehnat tizimi” idoralararo dasturiy-apparat majmuida rasmiylashtiriladi",
+      "3) mehnat shartnomasini og‘zaki shaklda tuzishga ham yo‘l qo‘yiladi",
+      "4) mehnat shartnomasining barcha nusxalari ish beruvchida saqlanadi",
+      "5) ish beruvchida muhr bo‘lsa, mansabdor shaxsning shartnoma nusxalaridagi imzosi muhr bilan tasdiqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "106-modda: shartnoma «bir xil kuchga ega bo‘lgan kamida ikki nusxada yozma (qog‘ozda yoki elektron) shaklda tuzilib», elektron shartnoma «“Yagona milliy mehnat tizimi” ... majmuida rasmiylashtiriladi», muhr bo‘lsa imzo muhr bilan tasdiqlanadi (1, 2, 5 to‘g‘ri). 3-fikr xato — og‘zaki shakl nazarda tutilmagan; 4-fikr xato — «Mehnat shartnomasining bir nusxasi xodimga beriladi».",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 106-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 106-modda: «Mehnat shartnomasi bir xil kuchga ega bo‘lgan kamida ikki nusxada yozma (qog‘ozda yoki elektron) shaklda tuzilib, ularning har biri taraflar tomonidan imzolanadi. ... Mehnat shartnomasining bir nusxasi xodimga beriladi»"
+  },
+  {
+   "id": 2803,
+   "action": "rewrite",
+   "reason": "Moslashtirishda xatolar bor edi (14–16 yosh uchun 4 soat, «qisqarilgan» imlosi, manba yo‘q); 185, 204, 206-moddalar bo‘yicha ish va dam olish vaqti chegaralariga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 185, 204 va 206-moddalari) Ish va dam olish vaqti turini Kodeksda belgilangan chegarasi bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "olti kunlik ish haftasida normal har kungi ish (smena)",
+      "besh kunlik ish haftasida normal har kungi ish (smena)",
+      "smenalar oralig‘idagi har kungi dam olish",
+      "dam olish va ovqatlanish uchun tanaffus"
+     ],
+     "right": [
+      "o‘n ikki soatdan kam bo‘lmaydi",
+      "sakkiz soatdan oshmaydi",
+      "ko‘pi bilan ikki soat, kamida o‘ttiz daqiqa",
+      "yetti soatdan oshmaydi"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      1,
+      0,
+      2
+     ]
+    },
+    "explanation": "185-modda: har kungi ish «olti kunlik ish haftasida — yetti soatdan; besh kunlik ish haftasida — sakkiz soatdan» oshmaydi. 206-modda: smenalar oralig‘idagi dam olish «o‘n ikki soatdan kam bo‘lishi mumkin emas». 204-modda: tanaffus «davomiyligi ko‘pi bilan ikki soat va kamida o‘ttiz daqiqa».",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 185-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6257288 185-modda: «olti kunlik ish haftasida — yetti soatdan; besh kunlik ish haftasida — sakkiz soatdan ... (206-modda) o‘n ikki soatdan kam bo‘lishi mumkin emas ... (204-modda) davomiyligi ko‘pi bilan ikki soat va kamida o‘ttiz daqiqa»"
+  },
+  {
+   "id": 2849,
+   "action": "rewrite",
+   "reason": "Moslashtirish qonunga asoslanmagan («ish haqi nizo», «xavfsizlik nizo» toifalari Kodeksda yo‘q); nizolar mavzusi saqlanib, 560-moddadagi sudga murojaat muddatlariga qayta yozildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 560-moddasi) Yakka tartibdagi mehnat nizosi turini sudga murojaat qilish muddati bilan moslashtiring.",
+    "payload": {
+     "left": [
+      "ishga tiklash to‘g‘risidagi nizo",
+      "xodim ish beruvchiga yetkazgan moddiy zararni qoplash to‘g‘risidagi nizo",
+      "boshqa yakka tartibdagi mehnat nizolari",
+      "xodimga yetkazilgan ma’naviy ziyonni kompensatsiya qilish to‘g‘risidagi nizo"
+     ],
+     "right": [
+      "olti oy",
+      "muddat belgilanmaydi",
+      "uch oy",
+      "bir yil"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "560-modda: ishga tiklash nizolari bo‘yicha — bo‘shatish buyrug‘ining ko‘chirmasi topshirilgan kundan «uch oy»; xodim yetkazgan moddiy zarar bo‘yicha — ish beruvchi zararni aniqlagan kundan «bir yil»; boshqa nizolar bo‘yicha — huquq buzilganini bilgan kundan «olti oy»; hayot va sog‘liqqa ziyon hamda ma’naviy ziyonni kompensatsiya qilish nizolari bo‘yicha «sudga murojaat etish muddati belgilanmaydi».",
+    "source_note": "O‘zbekiston Respublikasining Mehnat kodeksi, 560-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 560-modda: «ishga tiklash to‘g‘risidagi nizolar bo‘yicha — ... uch oy; xodim tomonidan ish beruvchiga yetkazilgan moddiy zararning o‘rnini qoplash to‘g‘risidagi nizolar bo‘yicha — ... bir yil; boshqa mehnat nizolari bo‘yicha — ... olti oy. ... ma’naviy ziyonni kompensatsiya qilish haqidagi nizolar bo‘yicha sudga murojaat etish muddati belgilanmaydi.»"
+  }
+ ]
+}

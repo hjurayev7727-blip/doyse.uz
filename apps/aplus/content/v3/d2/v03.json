@@ -1,0 +1,216 @@
+{
+  "domain": "d2",
+  "variant": 3,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Jinoyat kodeksining 28-moddasiga ko‘ra jinoyat sodir etilishiga qiziqtiruvchi shaxs qanday ataladi?",
+      "options": [
+        "tashkilotchi",
+        "yordamchi",
+        "dalolatchi",
+        "bajaruvchi"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "JK 28-moddasi: jinoyat sodir etilishiga qiziqtiruvchi shaxs — dalolatchi. Tashkilotchi jinoyatga tayyorgarlik yoki uning sodir etilishiga rahbarlik qiladi; yordamchi maslahat, vosita berish, to‘siqlarni yo‘qotish orqali ko‘maklashadi; bajaruvchi jinoyatni bevosita sodir etadi.",
+      "source": "Jinoyat kodeksi, 28-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 13,
+      "topic": "Jinoyat ishtirokchilari"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "«Prokuratura to‘g‘risida»gi Qonunning 37-moddasiga ko‘ra quyidagilardan qaysi biri prokuror nazorati hujjati HISOBLANMAYDI?",
+      "options": [
+        "ajrim",
+        "taqdimnoma",
+        "ogohlantiruv",
+        "protest"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "37-moddaga ko‘ra prokuror nazorati hujjatlari: protest, qaror, taqdimnoma, ariza va ogohlantiruv. Ajrim — sudning protsessual hujjati, prokuror hujjati emas.",
+      "source": "«Prokuratura to‘g‘risida»gi Qonun, 37-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 23,
+      "topic": "Prokuror nazorati hujjatlari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Avval sudlanmagan Alisher ko‘p miqdordagi mulkni yashirincha talon-toroj qilmoqchi bo‘ldi, lekin qo‘riqchi uni ushlab oldi va jinoyat oxiriga yetmadi (JK 169-moddasi 3-qismi: besh yildan sakkiz yilgacha ozodlikdan mahrum qilish). Unga tayinlanishi mumkin bo‘lgan ozodlikdan mahrum qilishning eng ko‘p muddati qancha?",
+      "options": [
+        "5 yil 4 oy",
+        "6 yil",
+        "4 yil",
+        "8 yil"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Qilmish — jinoyat sodir etishga suiqasd (JK 25-m.). JK 58-moddasiga ko‘ra tayyorgarlik va suiqasd uchun jazo tegishli moddadagi eng ko‘p jazoning to‘rtdan uch qismidan oshmasligi kerak: 8 × 3/4 = 6 yil. 5 yil 4 oy — 2/3 qoidasi (57¹-m.), 4 yil — aybga iqrorlik kelishuvidagi yarim (57²-m.), 8 yil — tamom bo‘lgan jinoyat uchun maksimum.",
+      "source": "Jinoyat kodeksi, 25, 58-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 13,
+      "topic": "Tamom bo‘lmagan jinoyat uchun jazo"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Jinoyat ishlarini sudda ochiq ko‘rish (JPK 19-modda) haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) jinsiy jinoyatlarga oid ishlar yopiq sud majlisida ko‘riladi",
+        "2) yopiq sud majlisida videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yiladi",
+        "3) hukmlar barcha hollarda ochiq e’lon qilinadi",
+        "4) ishni yopiq majlisda ko‘rish haqidagi ajrim jarayon ishtirokchilariga ham tatbiq etiladi"
+      ],
+      "options": [
+        "2, 4",
+        "1, 2, 3",
+        "3, 4",
+        "1, 3"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "JPK 19-moddasiga ko‘ra ishlar barcha sudlarda ochiq ko‘riladi, davlat sirlarini qo‘riqlash manfaatlariga zid bo‘lgan hollar va jinsiy jinoyatlarga oid ishlar bundan mustasno; hukmlar barcha hollarda ochiq e’lon qilinadi. Yopiq majlisda videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yilmaydi. Yopiq majlis haqidagi ajrim ommaga taalluqli bo‘lib, jarayon ishtirokchilariga tatbiq etilmaydi.",
+      "source": "Jinoyat-protsessual kodeksi, 19-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 14,
+      "topic": "Sud muhokamasining oshkoraligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Ma’muriy sudning hal qiluv qarori ustidan apellyatsiya shikoyati berish haqidagi qaysi fikrlar TO‘G‘RI?",
+      "statements": [
+        "1) agar qonunda boshqa muddat belgilanmagan bo‘lsa, shikoyat hal qiluv qarori qabul qilingan kundan e’tiboran bir oy ichida beriladi",
+        "2) shikoyat bevosita apellyatsiya instansiyasi sudiga topshiriladi",
+        "3) o‘tkazib yuborilgan muddat iltimosnoma qaror qabul qilingan kundan e’tiboran uch oydan kechiktirmay berilgan va sababi uzrli bo‘lsa, tiklanishi mumkin",
+        "4) shikoyat og‘zaki shaklda ham berilishi mumkin"
+      ],
+      "options": [
+        "1, 3",
+        "2, 4",
+        "1, 2, 3",
+        "3, 4"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "MSIYuK 203-moddasi: agar qonunda boshqa muddat belgilanmagan bo‘lsa, shikoyat hal qiluv qarori qabul qilingan kundan e’tiboran bir oy ichida beriladi; iltimosnoma qaror qabul qilingan kundan e’tiboran uch oydan kechiktirmay berilsa va sabab uzrli bo‘lsa, muddat tiklanishi mumkin. Shikoyat apellyatsiya sudiga yo‘llanadi, lekin hal qiluv qarorini qabul qilgan sudga beriladi (202-m.), u yozma shaklda beriladi (204-m.).",
+      "source": "Ma’muriy sud ishlarini yuritish to‘g‘risidagi kodeks, 202, 203, 204-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 43,
+      "topic": "Apellyatsiya shikoyati"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Tuman prokuraturasi tergovchisi Sherzod bir necha rejani ko‘rib chiqmoqda. «Prokuratura to‘g‘risida»gi Qonunga ko‘ra ulardan qaysi biriga u HAQLI?",
+      "options": [
+        "do‘stining mas’uliyati cheklangan jamiyatiga muassis bo‘lib kirishga",
+        "chet davlatda doimiy yashash huquqini beruvchi hujjat olishga murojaat qilishga",
+        "universitetda haq evaziga pedagogik faoliyat bilan shug‘ullanishga",
+        "internet orqali tavakkalchilikka asoslangan o‘yinlarda ishtirok etishga"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "Qonunning 43¹-moddasiga ko‘ra prokuratura xodimlari ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishga haqli emas — demak, pedagogik faoliyatga ruxsat bor. Tadbirkorlik subyekti muassisi bo‘lish, chet davlatda doimiy yashash huquqini beruvchi hujjat olishga murojaat qilish va qimor, tavakkalchilikka asoslangan o‘yinlarda (shu jumladan AKT orqali) ishtirok etish taqiqlangan.",
+      "source": "«Prokuratura to‘g‘risida»gi Qonun, 43¹-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 23,
+      "topic": "Prokuratura xodimlariga cheklovlar"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Sud Rustamga jazo tayinlamoqda. Quyidagi holatlardan qaysilari JK 56-moddasiga ko‘ra jazoni OG‘IRLASHTIRUVCHI holat hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "jinoyatni mastlik holatida sodir etish",
+        "jinoyatni voyaga yetmagan shaxs sodir etganligi",
+        "jinoyatni g‘arazli niyatda sodir etish",
+        "jinoyatni jabrlanuvchining axloqqa zid xulq-atvori ta’siri ostida sodir etish",
+        "jinoyatni umumiy ofat sharoitidan foydalanib sodir etish",
+        "sudlanuvchining jinoyat sodir etilgan paytda ishsiz bo‘lganligi"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          2,
+          4
+        ]
+      },
+      "explanation": "JK 56-moddasining birinchi qismida mastlik holati («o»), g‘arazli yoki boshqa past niyatlar («k») va umumiy ofat sharoitidan foydalanish («i») og‘irlashtiruvchi holatlar sifatida ko‘rsatilgan. Voyaga yetmaganlik va jabrlanuvchining axloqqa zid xulq-atvori — yengillashtiruvchi holatlar (55-m. «j», «i»). Ishsizlik ro‘yxatda yo‘q; 56-moddaning uchinchi qismiga ko‘ra sud ro‘yxatda yo‘q holatni og‘irlashtiruvchi deb topa olmaydi.",
+      "source": "Jinoyat kodeksi, 55, 56-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 13,
+      "topic": "Jazoni og‘irlashtiruvchi holatlar"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 13,
+      "topic": "Voyaga yetmaganlarga ozodlikdan mahrum qilish",
+      "a": {
+        "stem": "15 yoshli Asror og‘ir jinoyat sodir etdi. JK 85-moddasiga ko‘ra unga ozodlikdan mahrum qilish ko‘pi bilan necha yilga tayinlanishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "6",
+          "olti",
+          "6 yil",
+          "olti yil"
+        ],
+        "show": "6 yil",
+        "explanation": "JK 85-moddasi: jinoyat sodir etish paytida 14 yoshdan 16 yoshgacha bo‘lgan shaxslarga og‘ir jinoyat uchun ozodlikdan mahrum qilish olti yilgacha tayinlanadi (o‘ta og‘ir uchun — o‘n yilgacha).",
+        "source": "Jinoyat kodeksi, 85-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "17 yoshida bir necha jinoyat sodir etgan shaxsga jinoyatlar majmui bo‘yicha jazo tayinlanmoqda; jinoyatlardan biri o‘ta og‘ir. JK 86-moddasiga ko‘ra ozodlikdan mahrum qilish ko‘pi bilan necha yilga tayinlanishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "15",
+          "o‘n besh",
+          "o'n besh",
+          "15 yil"
+        ],
+        "show": "15 yil",
+        "explanation": "JK 86-moddasi: 16 yoshdan 18 yoshgacha bo‘lgan vaqtda jinoyat sodir etgan shaxslarga jinoyatlar majmui bo‘yicha ozodlikdan mahrum qilish o‘n ikki yilgacha, jinoyatlardan biri o‘ta og‘ir bo‘lsa — o‘n besh yilgacha tayinlanadi.",
+        "source": "Jinoyat kodeksi, 86-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 14,
+      "topic": "Tergov harakatlari va qamoqqa olish",
+      "a": {
+        "stem": "JPK 73-moddasiga ko‘ra tergov harakatini o‘tkazishda kamida nechta xolis chaqirilishi kerak?",
+        "kind": "number",
+        "accepted": [
+          "2",
+          "ikki",
+          "2 nafar",
+          "ikki nafar",
+          "2 ta",
+          "ikkita"
+        ],
+        "show": "2 nafar",
+        "explanation": "JPK 73-moddasi: tergov harakatini o‘tkazish uchun ish natijasidan manfaatdor bo‘lmagan voyaga yetgan fuqarolar orasidan kamida ikki nafar xolis chaqirilishi kerak.",
+        "source": "Jinoyat-protsessual kodeksi, 73-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Gumon qilinuvchiga nisbatan qamoqqa olish tarzidagi ehtiyot chorasi qo‘llanilgan bo‘lsa, JPK 243-moddasiga ko‘ra unga qamoqqa olingan kundan e’tiboran necha kun ichida ayblov e’lon qilinishi kerak?",
+        "kind": "number",
+        "accepted": [
+          "10",
+          "o‘n",
+          "o'n",
+          "10 kun",
+          "o‘n kun",
+          "o'n kun"
+        ],
+        "show": "10 kun",
+        "explanation": "JPK 243-moddasi: alohida hollarda qamoqqa olish gumon qilinuvchiga nisbatan qo‘llanilishi mumkin; bunday holda unga qamoqqa olingan kundan e’tiboran o‘n kun ichida ayblov e’lon qilinishi kerak.",
+        "source": "Jinoyat-protsessual kodeksi, 243-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

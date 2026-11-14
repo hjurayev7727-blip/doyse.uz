@@ -1,0 +1,232 @@
+{
+ "questions": [
+  {
+   "id": 37,
+   "type": "open",
+   "stem": "Hokimlarning vakolat muddati necha yil?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5",
+    "accepted": [
+     "5"
+    ]
+   },
+   "explanation": "121-modda: besh yil; surunkasiga ikki muddatdan ortiq ayni bir hududga hokim etib tayinlanmaydi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 121-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi"
+  },
+  {
+   "id": 134,
+   "type": "fill_blank",
+   "stem": "Davlat gerbi ___ yilning 2-iyulida qabul qilingan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1993",
+     "1994",
+     "1991",
+     "1992"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1992-yil 2-iyul, 615-XII sonli qonun.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 3,
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 364,
+   "type": "single",
+   "stem": "Notarial palata raisining vakolat muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil",
+     "7 yil",
+     "Muddatsiz",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "22⁶-modda: 5 yil; ketma-ket ikki muddatdan ortiq emas.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 22⁶-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "doc": "“Notariat to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 594,
+   "type": "single",
+   "stem": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1992-yil 2-iyul",
+     "1992-yil 10-dekabr",
+     "1993-yil 2-iyul",
+     "1991-yil 18-noyabr"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Gerb 615-XII sonli qonun bilan 1992-yil 2-iyulda qabul qilingan — bayroqdan 7,5 oy keyin.",
+   "source_note": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 1,
+   "document_id": 3,
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 739,
+   "type": "single",
+   "stem": "Hokimlarning vakolat muddati va cheklovi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil; ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir hududda hokim bo‘la olmaydi",
+     "7 yil; ayni bir shaxs ayni bir hududda faqat bir muddat hokim bo‘lishi mumkin",
+     "4 yil; ayni bir shaxs necha marta tayinlanishi bo‘yicha hech qanday cheklov yo‘q",
+     "Muddatsiz; hokim Prezident qaroriga qadar lavozimda qoladi, cheklov belgilanmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "2-modda barcha daraja hokimlar uchun bir xil qoida belgilaydi.",
+   "source_note": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 3,
+   "document_id": 35,
+   "doc": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 964,
+   "type": "matching",
+   "stem": "Organ va uning vakolat muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Prezident",
+     "Oliy Majlis palatalari",
+     "Konstitutsiyaviy sud sudyasi",
+     "Bosh prokuror"
+    ],
+    "right": [
+     "5 yil",
+     "10 yil",
+     "7 yil"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     0
+    ]
+   },
+   "explanation": "Faqat Konstitutsiyaviy sud sudyasi o‘n yilga va qayta saylanish huquqisiz saylanadi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 1,
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi"
+  },
+  {
+   "id": 1192,
+   "type": "single",
+   "stem": "Xalqaro shartnoma va O'zbekiston qonunchiligi o'rtasida ziddiyat bo'lsa qaysi ustun turadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O'zbekiston qonunchiligi",
+     "Xalqaro shartnoma",
+     "Sud qaroriga qarab belgilanadi",
+     "Oliy Majlis hal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 17-moddasi: O'zbekiston tomonidan ratifikatsiya qilingan xalqaro shartnomalar milliy qonunchilikdan ustun turadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 1267,
+   "type": "fill_blank",
+   "stem": "Fuqarolar yig‘ini raisining vakolat muddati ___ yil.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "7",
+     "3",
+     "2"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5 yil.",
+   "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 34,
+   "doc": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 1302,
+   "type": "single",
+   "stem": "O‘zbekiston Respublikasi Prezidenti qanday rasmiy ramzlarga ega bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Prezidentining belgisi va shtandartiga (bayrog‘iga)",
+     "O‘zbekiston Respublikasi Prezidentining muhri va gerbiga",
+     "Faqat O‘zbekiston Respublikasi Prezidentining belgisiga",
+     "O‘zbekiston Respublikasi Prezidentining nishoni va zanjiriga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1¹-moddaning birinchi qismi Prezidentning ikkita rasmiy ramzini belgilaydi: belgi va shtandart (bayroq). Modda 2021-yilda O‘RQ-724-sonli Qonun asosida kiritilgan.",
+   "source_note": "«O‘zbekiston Respublikasi Prezidenti faoliyatining asosiy kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 1¹-modda",
+   "difficulty": 1,
+   "document_id": 39,
+   "doc": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi qonun"
+  },
+  {
+   "id": 1653,
+   "type": "fill_blank",
+   "stem": "PQ-4056-son qarorga ko‘ra Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi direktori maqomi kimga tenglashtirilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh vazir o'rinbosari",
+     "Vazir",
+     "Hokim",
+     "Departament boshlig'i"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "PQ-4056: direktor maqomi vazirga tenglashtirilgan.",
+   "source_note": "«Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi faoliyatini takomillashtirish to‘g‘risida»gi PQ-4056-son qaror",
+   "difficulty": 2,
+   "document_id": 17,
+   "doc": "Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi to‘g‘risida NIZOM"
+  }
+ ]
+}

@@ -1,0 +1,1245 @@
+{
+ "batch": 39,
+ "questions": [
+  {
+   "id": 340,
+   "type": "single",
+   "stem": "Soliq to‘lash majburiyati qaysi konstitutsiyaviy moddada belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "63-modda",
+     "149-modda",
+     "51-modda",
+     "41-modda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 63-moddasi fuqarolarning soliq va yig‘imlarni to‘lash burchini belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 378,
+   "type": "fill_blank",
+   "stem": "QQS asosiy stavkasi ___ foiz.",
+   "context": null,
+   "payload": {
+    "options": [
+     "10",
+     "20",
+     "12",
+     "15"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "12 %.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 258-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 424,
+   "type": "matching",
+   "stem": "Soliq turi va uning stavkasini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qo‘shilgan qiymat solig‘i",
+     "Yuridik shaxs foyda solig‘i",
+     "Bank va sug‘urta foyda solig‘i",
+     "Jismoniy shaxs uy-joy solig‘i"
+    ],
+    "right": [
+     "12 %",
+     "25 %",
+     "15 %",
+     "Kadastr qiymatining 0,4 %"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "258, 336 va 455-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 434,
+   "type": "single",
+   "stem": "Ijtimoiy soliq stavkasi qancha va qayerga yo‘naltiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "12 % mehnat haqidan · Pensiya jamg‘armasiga",
+     "25 % mehnat haqidan · Pensiya jamg‘armasiga",
+     "15 % · respublika byudjetiga, jamg‘armaga emas",
+     "7 % mehnat haqidan · mahalliy byudjetlarga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "411-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 411-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 629,
+   "type": "single",
+   "stem": "Aktsiz solig‘i qanday tovarlardan olinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Alkogol, tamaki mahsulotlari, neft mahsulotlari, avtomobillar kabi tovarlardan",
+     "Barcha tovarlardan, ishlab chiqarilgan joyi va turidan qat’i nazar, bir xil stavkada",
+     "Faqat import qilinadigan tovarlardan, mahalliy ishlab chiqarilgan tovarlar ozod",
+     "Faqat oziq-ovqat mahsulotlari, dori-darmon va bolalar tovarlari kabi tovarlardan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "431-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 431-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 660,
+   "type": "single",
+   "stem": "Oylik soliq to‘lovlari qachon amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har chorakdan keyingi 20-kungacha",
+     "Yiliga bir marta, 1-aprelgacha",
+     "Keyingi oyning 20-kunigacha",
+     "Har oyning oxirgi ish kunigacha"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Kodeksdagi umumiy muddat.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 890,
+   "type": "fill_blank",
+   "stem": "Jismoniy shaxslar daromad solig‘i ___ foiz.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7,5",
+     "15",
+     "20",
+     "12"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "12 %.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 369-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1096,
+   "type": "single",
+   "stem": "Soliq tizimi nechta darajadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uch daraja: davlat, viloyat, tuman",
+     "Ikki daraja: davlat va mahalliy soliqlar",
+     "To‘rt daraja: xalqaro, davlat, mahalliy",
+     "Bir daraja: faqat davlat soliqlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "23-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1158,
+   "type": "single",
+   "stem": "Soliq to‘lovchining majburiyatlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Soliq organida hisobga turish",
+     "Deklaratsiyani o‘z vaqtida topshirish",
+     "Soliqlarni to‘liq va o‘z vaqtida to‘lash",
+     "Hisob hujjatlarini yuritish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "17-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1486,
+   "type": "single",
+   "stem": "Jismoniy shaxslarning uy-joy mulki solig‘i qanday hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Foyda solig‘i bilan birga",
+     "Kadastr qiymatining 0,4 %",
+     "Yiliga qat’iy summa",
+     "Bozor qiymatining 1 %"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "455-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 455-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1546,
+   "type": "single",
+   "stem": "Yer solig‘i qanday mezonlarga qarab belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat maydonga qarab — joylashuvi va sifatidan qat’i nazar",
+     "Qat’iy yagona stavka bo‘yicha — respublika byudjetiga to‘lanadi",
+     "Egasining daromadiga va oila a’zolari soniga qarab belgilanadi",
+     "Yerning turi, joylashuvi va sifatiga qarab — mahalliy byudjetga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "445-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 445-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1639,
+   "type": "single",
+   "stem": "My.soliq.uz nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tijorat banklarining onlayn to'lov tizimi",
+     "Elektron soliq xizmatlari portali (2018-yildan)",
+     "Davlat statistika qo‘mitasining rasmiy sayti",
+     "Soliq kodeksi matni joylangan huquqiy baza"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Elektron xizmatlar platformasi.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1703,
+   "type": "single",
+   "stem": "Soliq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat byudjetiga ixtiyoriy ravishda beriladigan xayriya",
+     "Faqat tadbirkorlar to‘laydigan ixtiyoriy to‘lov",
+     "Davlat byudjetiga qonun bilan belgilangan majburiy to‘lov",
+     "Bank xizmatlari uchun olinadigan komissiya to‘lovi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-modda.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1880,
+   "type": "single",
+   "stem": "Ma’muriy tartibda soliq yashirganlik uchun jarima qanday hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yashirilgan summaning 50 foizi",
+     "100 BHM",
+     "Yashirilgan summaning 20 foizi",
+     "Qat’iy 50 BHM"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Ma’muriy javobgarlik kodeksining 280-moddasi.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1923,
+   "type": "fill_blank",
+   "stem": "Jismoniy shaxslar deklaratsiyani ___-martgacha topshiradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "15",
+     "1",
+     "20",
+     "31"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "31-mart.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 145-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2017,
+   "type": "single",
+   "stem": "Jismoniy shaxslar soliq deklaratsiyasini qachon topshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "31-yanvargacha",
+     "1-iyulgacha",
+     "31-martgacha",
+     "31-dekabrgacha"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "145-modda: yiliga bir marta, 31-martga qadar.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 145-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2265,
+   "type": "single",
+   "stem": "Byudjet daromadida eng katta ulushni qaysi soliq tashkil etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Foyda solig‘i (yuridik shaxslardan) — taxminan 40–45 %",
+     "Jismoniy shaxslardan daromad solig‘i — taxminan 45–50 %",
+     "Aktsiz solig‘i (alkogol, tamaki) — taxminan 30–35 %",
+     "Qo‘shilgan qiymat solig‘i (QQS) — taxminan 30–35 %"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Statistik ko‘rsatkich.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2349,
+   "type": "single",
+   "stem": "Yuridik shaxslar uchun foyda solig‘ining asosiy stavkasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 %",
+     "15 %",
+     "25 %",
+     "12 %"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "336-modda: asosiy stavka 15 %; bank va sug‘urta tashkilotlari uchun 25 %.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 336-modda",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2369,
+   "type": "single",
+   "stem": "Soliq qonunchiligini buzganlik uchun qanday javobgarlik turlari qo‘llanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma’muriy jarima va penya",
+     "Ma’muriy, fuqaroviy va jinoiy javobgarlik",
+     "Faqat jinoiy va intizomiy javobgarlik",
+     "Faqat intizomiy va moddiy javobgarlik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "188-modda; MJK 280-modda va JK 184-moddasi.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 188-modda",
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2636,
+   "type": "single",
+   "stem": "Jismoniy shaxslar daromad solig‘ining stavkasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "12 %",
+     "Progressiv shkala",
+     "15 %",
+     "7,5 %"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "369-modda: yagona 12 % stavka.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir, 369-modda",
+   "difficulty": 3,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2926,
+   "type": "single",
+   "stem": "Soliqdan bo‘yin tovlash qachon jinoiy javobgarlikka olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Katta miqdorda — 10 000 BHM dan ortiq bo‘lganda",
+     "Hech qachon — faqat moliyaviy sanksiya qo‘llanadi",
+     "Har qanday summada, hatto 1 BHM dan kam bo‘lsa ham",
+     "Katta miqdorda — 1 000 BHM dan ortiq bo‘lganda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Jinoyat kodeksining 184-moddasi: 3 yilgacha ozodlikdan mahrum qilish.",
+   "source_note": "O‘zbekiston Respublikasining Soliq kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 26,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Soliq kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 99,
+   "type": "single",
+   "stem": "Sudya ushlab turilganda Sudyalar oliy kengashiga qancha muddatda xabar beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 soat",
+     "3 kun",
+     "1 soat",
+     "3 soat"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "64-modda: ushlab turish paytidan e’tiboran 3 soat ichida.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 64-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 427,
+   "type": "fill_blank",
+   "stem": "Sudyalik lavozimiga ___ yoshdan kichik bo‘lmagan shaxs saylanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "35",
+     "25",
+     "30",
+     "40"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "35 yosh.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 67-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 596,
+   "type": "single",
+   "stem": "Sudyalik lavozimiga saylanish uchun eng kam yosh qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "35",
+     "25",
+     "40",
+     "30"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "67-modda: barcha sudlar uchun 35 yosh; xalq maslahatchilari uchun ham 35 yosh.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 67-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 759,
+   "type": "single",
+   "stem": "Oliy sud sudyasi uchun qanday yuridik staj talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "20 yil",
+     "10 yil",
+     "7 yil",
+     "15 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "68-modda: Oliy sud sudyasi — 15 yil yuridik staj (shundan qoida tariqasida 7 yil sudyalik); viloyat darajasi — 10 yil; tuman sudi — 7 yil.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 68-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 771,
+   "type": "single",
+   "stem": "Intizomiy jazo berilganidan keyin sudya qancha muddat «toza» hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "2 yil",
+     "6 oy",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "74-modda: jazo berilgan kundan bir yil mobaynida qayta buzilmasa, sudya intizomiy javobgarlikka tortilmagan hisoblanadi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 74-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 782,
+   "type": "single",
+   "stem": "Plenum majlisi vakolatli bo‘lishi uchun qancha a’zo hozir bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umumiy sonning kamida to‘rtdan uch qismi",
+     "Barcha a’zolar, bittasi ham qolmasdan",
+     "Umumiy sonning kamida uchdan ikki qismi",
+     "Umumiy sonning yarmidan ko‘pi yetarli"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "21-modda: kamida 2/3 qismi hozir bo‘lishi kerak; qarorlar ochiq ovoz berish orqali ko‘pchilik ovoz bilan qabul qilinadi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 961,
+   "type": "single",
+   "stem": "Sudya halok bo‘lganda sug‘urta to‘lovi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "25 oylik ish haqi",
+     "10 oylik ish haqi",
+     "50 oylik ish haqi",
+     "100 oylik ish haqi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "13-bob: sudya halok bo‘lganda — 50 oylik, kasbiy faoliyatni istisno etuvchi mayiblikda — 25 oylik, yengil shikastda — 5 oylik ish haqi miqdorida.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 13-bob",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1014,
+   "type": "single",
+   "stem": "Kim sudyalik lavozimiga nomzod bo‘la OLMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Jinoyat sodir etganlikda ayblanayotgan shaxs",
+     "Ilgari sudlangan shaxs",
+     "Chet davlat fuqaroligi yoki doimiy yashash guvohnomasiga ega shaxs",
+     "Sud tomonidan muomalaga layoqatsiz deb topilgan shaxs"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "67-modda oltita cheklovni sanaydi; bu to‘rttasi ular qatorida.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 67-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1055,
+   "type": "single",
+   "stem": "Tuman sudi sudyasi uchun yuridik staj talabi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 yil",
+     "5 yil",
+     "3 yil",
+     "10 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "68-modda: 7 yil; sudyalik staji talab qilinmaydi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 68-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1237,
+   "type": "single",
+   "stem": "Bitta sudda sudyalik lavozimida bo‘lishning eng kam muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "2 yil",
+     "3 yil",
+     "5 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "73-modda: boshqa sudga o‘tkazishda qoida tariqasida bitta sudda kamida 2 yil ishlagan bo‘lishi kerak.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 73-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1249,
+   "type": "single",
+   "stem": "Sudyaga nisbatan jinoyat ishi kim tomonidan qo‘zg‘atilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har qanday tergovchi",
+     "Oliy sud raisi",
+     "Faqat Bosh prokuror",
+     "Viloyat prokurori"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "64-modda: sudyaga nisbatan jinoyat ishi faqat Bosh prokuror tomonidan qo‘zg‘atilishi mumkin; jinoiy javobgarlikka tortish uchun SOK xulosasi va Oliy sud Plenumi roziligi zarur.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 64-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1250,
+   "type": "fill_blank",
+   "stem": "Sudya ushlab turilganda SOK ga ___ soat ichida xabar beriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "24",
+     "12",
+     "1",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3 soat.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 64-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1402,
+   "type": "single",
+   "stem": "Oliy sud tarkibiga qaysi organlar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Plenum",
+     "Rayosat",
+     "Ma’muriy, fuqarolik, jinoyat va iqtisodiy ishlar sudlov hay’atlari",
+     "Malaka hay’ati"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "19-modda: Plenum, Rayosat va to‘rtta sudlov hay’ati. Malaka hay’atlari esa Sudyalar oliy kengashi tuzilmasida bo‘ladi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1460,
+   "type": "single",
+   "stem": "Sud tizimi nechta turdagi suddan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 tur",
+     "9 tur",
+     "11 tur",
+     "5 tur"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-modda sud tizimining to‘qqiz turini belgilaydi: Konstitutsiyaviy sud, Oliy sud, harbiy sudlar, viloyat darajasidagi umumiy va ma’muriy sudlar, tuman darajasidagi fuqarolik, jinoyat, iqtisodiy va ma’muriy sudlar.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1482,
+   "type": "single",
+   "stem": "Oliy sud sudyasi uchun eng yuqori yosh chegarasi qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "60",
+     "65",
+     "75",
+     "70"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "71-modda: Oliy sud sudyasi — 70 yosh (Prezident tomonidan 5 yilgacha uzaytirilishi mumkin); boshqa sudlar sudyalari — 65 yosh (SOK 5 yilgacha uzaytiradi).",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 71-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1522,
+   "type": "single",
+   "stem": "Sudyaning birinchi, navbatdagi va undan keyingi vakolat muddatlari qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 yil → muddatsiz",
+     "5 → 5 → 5 yil",
+     "5 → 10 yil → muddatsiz",
+     "3 → 5 → 10 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "71-modda: birinchi marta — 5 yil, navbatdagi muddat — 10 yil, undan keyin sudyalik umumiy stajidan kelib chiqib muddatsiz.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 71-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1956,
+   "type": "single",
+   "stem": "Xalq maslahatchilari qancha muddatga saylanadi va yilda ko‘pi bilan qancha muddatga chaqiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil · 1 oy",
+     "3 yil · 3 hafta",
+     "1 yil · 1 hafta",
+     "2,5 yil · 2 hafta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "59-modda: fuqarolar yig‘ilishida ochiq ovoz berish yo‘li bilan 2,5 yil muddatga saylanadi; yilda ko‘pi bilan ikki haftagacha chaqiriladi (boshlangan ish tugaguniga qadar uzaytirilishi mumkin).",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 59-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2216,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "Tergovchi sudyani jinoyat sodir etganlikda gumon qilib, o‘zi jinoyat ishi qo‘zg‘atmoqchi.",
+   "payload": {
+    "options": [
+     "Ha — faqat Oliy sud raisi roziligi bilan har qanday tergovchi qo‘zg‘atishi mumkin",
+     "Yo‘q — sudyaga nisbatan jinoyat ishi faqat Bosh prokuror tomonidan qo‘zg‘atiladi",
+     "Ha — sudyaga nisbatan ham jinoyat ishi umumiy tartibda qo‘zg‘atiladi",
+     "Ha — tuman prokurori sud ruxsatini olgan holda qo‘zg‘atishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "64-modda sudya daxlsizligining asosiy kafolati — ishni faqat Bosh prokuror qo‘zg‘atadi, javobgarlikka tortish uchun SOK xulosasi va Plenum roziligi ham kerak.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 64-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2255,
+   "type": "single",
+   "stem": "Tumanlararo ma’muriy sud qanday ishlarni ko‘radi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tadbirkorlik subyektlari o‘rtasidagi xo‘jalik nizolarini",
+     "Nikohni bekor qilish va aliment bo‘yicha oilaviy nizolarni",
+     "Davlat organlari qarorlari ustidan shikoyatlarni",
+     "Mansabdor shaxslar sodir etgan jinoyat ishlarini"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "7-bob: tumanlararo ma’muriy sudlar davlat organlari va mansabdor shaxslar qarorlari ustidan shikoyatlarni ko‘radi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 7-bob",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2346,
+   "type": "single",
+   "stem": "Birinchi marta saylangan sudya uchun qanday majburiyat belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qanday majburiyat yo‘q, o‘qish ixtiyoriy",
+     "Malaka imtihonini bir yildan keyin qayta topshirish",
+     "Oliy sudda bir yillik majburiy stajirovka o‘tash",
+     "Sudyalar oliy maktabida majburiy tartibda o‘qish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "68-modda: Sudyalar oliy kengashi huzuridagi Sudyalar oliy maktabida majburiy o‘qish; o‘qish davomida ish joyi saqlanadi, lekin o‘rtacha oylik ish haqi saqlanmaydi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 68-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2542,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Tuman sudi sudyasi 66 yoshga to‘ldi. U ishlashni davom ettirmoqchi.",
+   "payload": {
+    "options": [
+     "Ha — Sudyalar oliy kengashi tomonidan 5 yilgacha uzaytirilishi mumkin",
+     "Yo‘q — chegara 65 yosh, Sudyalar oliy kengashi ham uzaytira olmaydi",
+     "Ha — Prezident farmoni bilan 3 yilgacha uzaytirilishi mumkin",
+     "Faqat Oliy sudga o‘tsa — Senat tomonidan 2 yilgacha uzaytiriladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "71-modda: boshqa sudlar sudyalari uchun chegara 65 yosh, ammo SOK tomonidan 5 yilgacha uzaytirilishi mumkin. Oliy sud sudyasi uchun chegara 70 yosh va uni Prezident uzaytiradi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 71-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2552,
+   "type": "single",
+   "stem": "Oliy sud Plenumi qanday hujjat chiqaradi va uning kuchi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sudlar uchun majburiy farmoyishlar va ma’muriy buyruqlar",
+     "Qonunchilikni qo‘llash masalalari bo‘yicha majburiy tushuntirishlar",
+     "Qonunchilikni qo‘llash bo‘yicha tavsiyalar — sudlar uchun ixtiyoriy",
+     "Aniq ishlar bo‘yicha quyi sudlarga beriladigan majburiy buyruqlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "21-modda: Plenum qonunchilikni qo‘llash masalalari bo‘yicha tushuntirishlar beradi va ular majburiy.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2576,
+   "type": "matching",
+   "stem": "Sud darajasi va u uchun talab etiladigan yuridik stajni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Oliy sud sudyasi",
+     "Viloyat sudi sudyasi",
+     "Tuman sudi sudyasi",
+     "Sudya bo‘lish uchun eng kam yosh"
+    ],
+    "right": [
+     "15 yil",
+     "35 yosh",
+     "10 yil",
+     "7 yil"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   "explanation": "68 va 67-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2655,
+   "type": "fill_blank",
+   "stem": "Sudlar to‘g‘risidagi qonun ___ bob va 101 moddadan iborat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "14",
+     "12",
+     "16",
+     "10"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "14 bob.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2700,
+   "type": "single",
+   "stem": "Sudyalarning har yilgi mehnat ta’tili qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "36 kalendar kun",
+     "45 kalendar kun",
+     "30 kalendar kun",
+     "21 kalendar kun"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "82-modda: 30 kalendar kun; 10 yillik stajda qo‘shimcha 6 kun beriladi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 82-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2714,
+   "type": "single",
+   "stem": "Sud raisi va rais o‘rinbosarining vakolat muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 yil",
+     "Muddatsiz",
+     "5 yil",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "72-modda: 5 yil; ayni bir sudda ketma-ket ikki muddatdan ortiq rais yoki rais o‘rinbosari bo‘lish mumkin emas.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 72-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2744,
+   "type": "single",
+   "stem": "Oliy sud sudyasi qanday tartibda lavozimga keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis palatalari qo‘shma majlisida saylanadi",
+     "SOK tavsiyasi bilan Prezident taqdimnomasiga binoan Senat saylaydi",
+     "SOK Prezident bilan kelishmasdan o‘zi tayinlaydi",
+     "Prezident SOK tavsiyasisiz yakka o‘zi farmon bilan tayinlaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Oliy sud sudyalari Senat tomonidan saylanadi; viloyat va tuman sudlari sudyalarini esa Sudyalar oliy kengashi tayinlaydi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 67-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2754,
+   "type": "single",
+   "stem": "Sudyalarga nisbatan nechta intizomiy jazo chorasi nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 ta",
+     "5 ta",
+     "3 ta",
+     "4 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11-bob: sudyalarga nisbatan besh turdagi intizomiy jazo chorasi qo‘llaniladi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 11-bob",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2919,
+   "type": "single",
+   "stem": "Oliy sud Plenumi qanday davriylikda chaqiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Zaruriyatga qarab",
+     "Oyda kamida 1 marta",
+     "Yiliga 2 marta",
+     "4 oyda kamida 1 marta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "21-modda: Plenum majlisi to‘rt oyda kamida bir marta chaqiriladi; Rayosat esa oyda kamida bir marta.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

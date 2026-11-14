@@ -1,0 +1,1255 @@
+{
+ "batch": 42,
+ "questions": [
+  {
+   "id": 362,
+   "type": "single",
+   "stem": "Atrof-muhitni muhofaza qilish burchi qaysi konstitutsiyaviy moddada belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "49-modda",
+     "63-modda",
+     "59-modda",
+     "62-modda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "62-modda: atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lish burchi.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 367,
+   "type": "fill_blank",
+   "stem": "Qo'riqxona ichida ov va o'simlik terish ___.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ruxsat",
+     "taqiqlangan",
+     "maxsus ruxsat bilan",
+     "faqat aholiga ruxsat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qo'riqxona — mutlaq muhofaza zonasi, barcha xo'jalik faoliyati taqiqlangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 435,
+   "type": "single",
+   "stem": "Orol dengizi muammosi qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tabiiy iqlimiy jarayon — inson faoliyati bilan bog‘liq emas",
+     "XX asrning eng yirik sun’iy ekologik halokatlaridan biri",
+     "Faqat Qoraqalpog‘istonga oid mahalliy ekologik muammo",
+     "XX asr oxirida to‘liq hal qilingan ekologik muammo"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonunning ekologik holatga oid bo‘limi.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 439,
+   "type": "single",
+   "stem": "Tabiatni muhofaza qilish qonunining Konstitutsiyaviy asosi qaysi moddalar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat 49-modda",
+     "Faqat 50-modda",
+     "Konstitutsiyaning 49 va 50-moddalari",
+     "Konstitutsiyaning 37 va 55-moddalari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 49-moddasi: ekologik xavfsiz atrof-muhitda yashash huquqi. 50-modda: atrof-muhitni muhofaza qilish — fuqarolarning burchi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 619,
+   "type": "single",
+   "stem": "Tabiatni muhofaza qilish sohasidagi asosiy davlat organi kim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi va uning hududiy boshqarmalari",
+     "Ekologiya va atrof-muhitni muhofaza qilish davlat qo'mitasi",
+     "Soliq qo'mitasi va Moliya vazirligi ekologiya bo'limi",
+     "Ichki ishlar vazirligi huzuridagi ekologik politsiya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: Ekologiya va atrof-muhitni muhofaza qilish davlat qo'mitasi — asosiy nazorat va boshqaruv organi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 634,
+   "type": "fill_blank",
+   "stem": "Atrof-muhitni ifloslantirgan taraf zarar va tozalash xarajatlarini to'lashi — '___ to'laydi' tamoyili.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ifloslantiruvchi",
+     "davlat byudjeti",
+     "jabrlangan xalq",
+     "sug'urtalovchi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "'Ifloslantiruvchi to'laydi' (polluter pays) — xalqaro va milliy ekologiya huquqining asosiy tamoyili.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 662,
+   "type": "single",
+   "stem": "Ekologik huquqbuzarlik uchun muddati o'tib ketgan ariza qabul qilinadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, hech qachon — 1 yillik muddat o'tgach ariza qaytariladi",
+     "Ha, ekologik zarar uzoq vaqtdan keyin ham undirilishi mumkin",
+     "Faqat 1 yil ichida, undan keyin zarar undirilishi mumkin emas",
+     "Faqat sud ruxsati bilan va faqat 3 yillik muddat ichida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: ekologik zarar — uzoq muddatli oqibat, ko'p hollarda muddat chegaralanmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 667,
+   "type": "fill_blank",
+   "stem": "Ekologik xavfsiz atrof-muhitda yashash huquqi Konstitutsiyaning ___-moddasida.",
+   "context": null,
+   "payload": {
+    "options": [
+     "49",
+     "46",
+     "41",
+     "62"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "49-modda.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 683,
+   "type": "single",
+   "stem": "Tabiat resurslarining nechta asosiy turi ajratiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "8 ta",
+     "6 ta",
+     "5 ta",
+     "4 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Yer, suv, atmosfera havosi, o‘rmon, yer osti boyliklari, hayvonot dunyosi.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 730,
+   "type": "single",
+   "stem": "Sanoat korxonasi qancha ifloslantirish huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xohlagancha, faqat ekologik soliqni to'lagan bo'lsa",
+     "Faqat belgilangan sanitariya me'yorlari chegarasida (PDK)",
+     "Hech qanday chegara yo'q, agar korxona davlatniki bo'lsa",
+     "Faqat shahar tashqarisida, me'yorlardan qat'i nazar cheksiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: ifloslanish me'yori — ruxsat etilgan chegaraviy konsentratsiya (PDK) doirasida.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 795,
+   "type": "single",
+   "stem": "'Ekologik ofat zonasi' deb nimaga aytiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kuchli shamol va chang bo'ronlari tez-tez bo'ladigan tabiiy hudud",
+     "Ekologik tizim qattiq buzilgan, aholining sog'ligi xavf ostidagi hudud",
+     "Qo'riqxona atrofidagi bufer zona, xo'jalik faoliyati cheklangan",
+     "Sanoat korxonalari joylashgan, aholi yashamaydigan maxsus hudud"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: ekologik ofat zonasi — ekologik tizim yoki inson sog'lig'iga qaytarib bo'lmas zarar yetkazilgan hudud.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 802,
+   "type": "single",
+   "stem": "'Ekologik huquqbuzarlik' va 'ekologik jinoyat' o'rtasidagi asosiy farq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham bir xil tushuncha, faqat turli kodekslarda nomlanadi",
+     "Zarar miqdori va ijtimoiy xavf darajasi — kichik zarar ma'muriy, katta zarar jinoiy",
+     "Ekologik jinoyat ma'muriy huquqbuzarlikdan kamroq jazolanadi — faqat ogohlantirish",
+     "Faqat ko'rib chiquvchi organ farq qiladi — zarar miqdori va xavf ahamiyatsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza va JK: kichik buzarlik — MJK; katta ifloslanish, nadir tur yo'q qilish — JK.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 817,
+   "type": "single",
+   "stem": "Fuqarolarning tabiatni muhofaza qilish bo'yicha Konstitutsiyaviy burchi qaysi moddada?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiya 37-modda",
+     "Konstitutsiya 49-modda",
+     "Konstitutsiya 50-modda",
+     "Konstitutsiya 55-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 50-moddasi: atrof-muhitni muhofaza qilish — fuqarolarning burchi. Tabiatga ehtiyotkorona munosabatda bo'lish majburiyati.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 831,
+   "type": "single",
+   "stem": "'Barqaror rivojlanish' tamoyili ekologiyada nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat iqtisodiy o'sish, resurslardan maksimal foydalanish orqali daromad oshirish",
+     "Kelajak avlod ehtiyojlarini hisobga olgan holda resurslardan oqilona foydalanish",
+     "Faqat tabiatni muhofaza qilish, har qanday resursdan foydalanishni to'xtatish",
+     "Sanoatni to'xtatish va qishloq xo'jaligiga to'liq o'tish orqali tabiatni tiklash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Barqaror rivojlanish — tabiat va iqtisodiyotni muvozanatda saqlash; Brundtland komissiyasi ta'rifi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 848,
+   "type": "single",
+   "stem": "Fuqaroning atrof-muhit holati to‘g‘risida axborot olish huquqi bormi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat so‘rov bilan va faqat davlat organlari xodimlari uchun beriladi",
+     "Faqat OAV orqali — fuqaro bevosita so‘rov yubora olmaydi",
+     "Ha — 11-modda va Konstitutsiyaning 49-moddasi bilan kafolatlangan",
+     "Yo‘q — atrof-muhit holati to‘g‘risidagi axborot davlat siri"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "11-modda.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 896,
+   "type": "single",
+   "stem": "'Ifloslantiruvchi to'laydi' tamoyili nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ifloslanish oqibatlarini bartaraf etish xarajatlarini hudud aholisi soliq orqali to'laydi",
+     "Atrof-muhitni ifloslantirgan shaxs yoki korxona zarar va tozalash xarajatlarini to'laydi",
+     "Ifloslanish zarari va tozalash xarajatlarini faqat davlat byudjeti hisobidan to'laydi",
+     "Hech kim to'lamaydi — ifloslanish oqibatlari tabiiy tiklanishga qoldiriladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Xalqaro ekologiya huquqi va O'zbekiston qonunlari: 'polluter pays' — ifloslantiruvchi zarar va tozalash xarajatlarini to'lash majburiyatiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 914,
+   "type": "matching",
+   "stem": "Ekologik muammo va hududni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Arol dengizi qurishishi",
+     "Sho'rlanish",
+     "Havo ifloslanishi",
+     "Cho'llanish"
+    ],
+    "right": [
+     "Farg'ona vodiysi va Sirdaryo havzasi",
+     "Sanoat shaharlari — Olmaliq, Navoiy",
+     "Orol atrofi — Qoraqalpog'iston",
+     "Qizilqum, Qoraqum chegarasi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "O'zbekistonning asosiy ekologik muammolari va ular eng ko'p kuzatiladigan hududlar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 915,
+   "type": "single",
+   "stem": "Suvdan foydalanish va suv resurslarini muhofaza qilish qaysi huquqiy akt bilan tartibga solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat tabiatni muhofaza qonuni, Suv kodeksisiz",
+     "Suv kodeksi va tabiatni muhofaza qonuni birgalikda",
+     "Faqat Suv kodeksi, boshqa qonunlar qo'llanmaydi",
+     "Faqat ekologiya qo'mitasi buyruqlari va qarorlari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Suv resurslarini muhofaza qilish Suv kodeksi va tabiatni muhofaza qilish qonuni birgalikda tartibga soladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 988,
+   "type": "single",
+   "stem": "Chiqindilar bilan ishlash qonunchiligi tabiatni muhofaza qonuni bilan qanday bog'liq?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Aloqa yo'q — chiqindilar tabiatga ta'sir qilmaydi deb hisoblanadi",
+     "Integral tizimning bir qismi — chiqindi tabiatga zarar yetkazadi",
+     "Alohida va mustaqil soha — tabiatni muhofaza qonuniga bog'liq emas",
+     "Faqat sanoat korxonalari uchun amal qiladi, maishiy chiqindilar mustasno"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: chiqindilar boshqaruvi tabiat muhofazasining muhim qismi — atrof-muhitga zarar yetkazmaslik majburiyati.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1123,
+   "type": "single",
+   "stem": "Amudaryo va Sirdaryoning ekologik muammosi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ko'p suv oqib, Orol dengizi sathi keskin ko'tarilmoqda",
+     "Suv miqdori keskin kamayib, Orol dengizi qurib bormoqda",
+     "Daryolar toshib, qishloq xo'jaligi yerlarini bosmoqda",
+     "Suv sifati yaxshi, faqat baliq zaxirasi kamaygan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Orol dengizi ekologik halokat: sug'orish uchun daryolardan ko'p suv olish natijasida Orol dengizi quridi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1201,
+   "type": "single",
+   "stem": "Qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1992-yil",
+     "1991-yil",
+     "1995-yil",
+     "2000-yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1992-yil — mustaqillikning dastlabki qonunlaridan.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1220,
+   "type": "single",
+   "stem": "Qonunning asosiy ekologik prinsiplariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Inson hayoti va sog‘lig‘i ustuvorligi",
+     "Tabiiy resurslardan oqilona foydalanish",
+     "Shaffoflik va axborot ochiqligi",
+     "«Ifloslagan to‘laydi» prinsipi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-modda.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1227,
+   "type": "single",
+   "stem": "O'zbekiston iqlim o'zgarishiga qarshi qaysi xalqaro shartnomaga qo'shilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kioto protokoli",
+     "Parij kelishuvi (2016)",
+     "Bazel konventsiyasi",
+     "Nyu-York deklaratsiyasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'zbekiston 2017-yilda Parij kelishuvini ratifikatsiya qildi — iqlim o'zgarishiga qarshi ko'p tomonlama bitim.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1240,
+   "type": "matching",
+   "stem": "Ekologik huquqbuzarlik va javobgarlik turini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Kichik ifloslanish",
+     "Katta zarar (qo'riqxona, suv havzasi)",
+     "Mulkiy zarar (hosil yo'qotish)",
+     "Litsenziya talabi buzilishi"
+    ],
+    "right": [
+     "Ma'muriy — litsenziya bekor qilish",
+     "Jinoiy javobgarlik",
+     "Fuqarolik javobgarligi — zarar undirib olish",
+     "Ma'muriy jarima"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     1,
+     2,
+     0
+    ]
+   },
+   "explanation": "Ekologik jinoyatlar og'irligiga qarab uch turdagi javobgarlikni keltirib chiqaradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1244,
+   "type": "single",
+   "stem": "Suv resurslaridan tejamkorlik bilan foydalanish qaysi qonun doirasida tartibga solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Mehnat kodeksi va Soliq kodeksi",
+     "Suv kodeksi va Tabiatni muhofaza qonuni",
+     "Faqat Konstitutsiya, maxsus qonunlarsiz",
+     "Faqat mahalliy hokimlik qarorlari bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Suv kodeksi va Tabiatni muhofaza qonuni: suvdan foydalanish normalari, litsenziya, nazorat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1246,
+   "type": "single",
+   "stem": "'Ekologik xavfsiz atrof-muhitda yashash' huquqi qaysi Konstitutsiyaviy modda bilan kafolatlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiya 37-modda",
+     "Konstitutsiya 44-modda",
+     "Konstitutsiya 49-modda",
+     "Konstitutsiya 55-modda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 49-moddasi: har bir fuqaro ekologik xavfsiz atrof-muhitda yashash huquqiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1252,
+   "type": "single",
+   "stem": "Sanoat korxonasi ekologik me'yorlarni buzsa nima bo'ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa — korxona faqat ekologik soliqni oshirib to'laydi",
+     "Ma'muriy, jinoiy javobgarlik va faoliyatni to'xtatish",
+     "Faqat ogohlantirish, faoliyat hech qachon to'xtatilmaydi",
+     "Faqat jarima, jinoiy javobgarlik va to'xtatish yo'q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni va JK: ekologik qoidabuzarlik — jarima, to'xtatish, jinoiy javobgarlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1255,
+   "type": "single",
+   "stem": "Tabiatni muhofaza qilish qonuni qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1991-yil 15-fevral",
+     "1992-yil",
+     "1994-yil",
+     "1996-yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qilish to'g'risidagi qonun 1992-yilda qabul qilingan — O'zbekiston mustaqilligining dastlabki yillarida.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1418,
+   "type": "single",
+   "stem": "Ekologik xavfsiz atrof-muhitda yashash huquqi qaysi konstitutsiyaviy moddada?",
+   "context": null,
+   "payload": {
+    "options": [
+     "46-modda",
+     "49-modda",
+     "41-modda",
+     "62-modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiyaning 49-moddasi.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1698,
+   "type": "single",
+   "stem": "Maxsus muhofaza etiladigan tabiiy hududlarning nechta turi mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "8 ta",
+     "6 ta",
+     "3 ta",
+     "4 ta"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "33-modda: davlat qo‘riqxonalari, milliy bog‘lar, buyurtmalar, tabiat yodgorliklari, parklar, biosfera rezervatlari.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 33-modda",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1711,
+   "type": "single",
+   "stem": "«Qizil kitob» nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qo‘riqxonalar va milliy bog‘lar ro‘yxati, ularning chegaralari bilan",
+     "Ekologik huquqbuzarliklar uchun jarimalar ro‘yxati va miqdorlari",
+     "Ekologiya qo‘mitasining atrof-muhit holati haqidagi yillik hisoboti",
+     "Yo‘qolib ketish xavfi ostidagi o‘simlik va hayvonlar ro‘yxati"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning muhofaza bo‘limi.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1755,
+   "type": "fill_blank",
+   "stem": "Atrof-muhitni muhofaza qilish — bu fuqarolarning ___ Konstitutsiyaning 50-moddasi bo'yicha.",
+   "context": null,
+   "payload": {
+    "options": [
+     "huquqi",
+     "burchi",
+     "imtiyozi",
+     "sharti"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya 50-modda: tabiatni muhofaza qilish faqat huquq emas, balki BURCH hamdir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1783,
+   "type": "single",
+   "stem": "Ekologik qonunbuzarlik uchun javobgarlikning qanday darajalari mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ma’muriy, fuqaroviy va jinoiy javobgarlik",
+     "Faqat ma’muriy javobgarlik va jarima",
+     "Faqat jinoiy javobgarlik va jarima",
+     "Faqat intizomiy va moddiy javobgarlik"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ma’muriy javobgarlik kodeksining 303-moddasi, Fuqarolik kodeksi va Jinoyat kodeksining 196–199-moddalari.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1795,
+   "type": "single",
+   "stem": "Qo'riqxona ichida ov qilish va o'simliklarni yig'ish mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, belgilangan miqdorda",
+     "Ha, aholiga ruxsat beriladi",
+     "Yo'q, mutlaq taqiq",
+     "Ha, faqat ilmiy maqsadda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: qo'riqxona ichida ov, baliq ovlash, o'simlik terish mutlaq taqiqlangan. Faqat ilmiy kuzatish ruxsat etiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1861,
+   "type": "single",
+   "stem": "Tabiatni muhofaza qonuniga ko'ra, davlat ekologik monitoringning maqsadi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ekologik soliqlarni yig'ish va jarimalarni hisoblash",
+     "Atrof-muhit holatini kuzatib borish va axborot berish",
+     "Faqat daryo suvi sathini o'lchash va qayd etish",
+     "Turizmni rivojlantirish va qo'riqxonalardan daromad"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: davlat ekologik monitoring — atrof-muhit holatini muntazam kuzatish tizimi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1938,
+   "type": "single",
+   "stem": "Tabiatni muhofaza qonuniga ko'ra, qaysi harakat taqiqlangan hududlarda ruxsat etilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sayr qilish va piyoda yurish — har doim taqiqlangan",
+     "Ov, o'simlik terish, qurilish — qo'riqxona qoidalariga bog'liq",
+     "Fotosurat va video olish — hamma joyda taqiqlangan",
+     "Ilmiy kuzatish — har qanday holatda taqiqlangan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: qo'riqxonalarda ov, o'simlik terish va qurilish qat'iyan taqiqlangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2021,
+   "type": "fill_blank",
+   "stem": "Ekologik xavfsiz atrof-muhitda yashash huquqi Konstitutsiyaning ___ moddasida mustahkamlangan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "37",
+     "49",
+     "50",
+     "55"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya 49-modda: ekologik xavfsiz muhitda yashash — asosiy huquq.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2022,
+   "type": "single",
+   "stem": "Ekologik ta'sir baholash (ETB) nima uchun kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Korxona to'laydigan ekologik soliqlar miqdorini aniqlash",
+     "Yangi loyiha tabiatga qanday zarar yetkazishini oldindan baholash",
+     "Loyiha doirasida yaratiladigan ish o'rinlari sonini hisoblash",
+     "Qurilish maydonida arxeologik yodgorliklarni tekshirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: ETB — qurilish va sanoat loyihalarini amalga oshirishdan oldin ekologik ta'sirni baholash majburiy.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2030,
+   "type": "single",
+   "stem": "«Ifloslagan to‘laydi» prinsipi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Zararni ifloslantiruvchi emas, sug‘urta kompaniyasi to‘liq qoplaydi",
+     "Atrof-muhitga yetkazilgan zararni davlat byudjeti hisobidan qoplaydi",
+     "Atrof-muhitga zarar yetkazgan shaxs uni to‘liq qoplashi shart",
+     "Ma’muriy jarima to‘lansa yetarli, zararni qoplash shart emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-modda.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2058,
+   "type": "single",
+   "stem": "O'zbekistonda tabiatni muhofaza qilish sohasidagi asosiy vakolatli organ qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Moliya vazirligi va uning ekologik soliqlar boshqarmasi",
+     "Ekologiya, atrofmuhitni muhofaza qilish va iqlim o'zgarishi vazirligi",
+     "Ichki ishlar vazirligi huzuridagi ekologik politsiya xizmati",
+     "Sog'liqni saqlash vazirligi sanitariya-epidemiologiya xizmati"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2019-yildan Ekologiya vazirligi tabiatni muhofaza qilish sohasida asosiy nazorat organiga aylandi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2067,
+   "type": "matching",
+   "stem": "Nazorat turi va uni amalga oshiruvchini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Davlat ekologik nazorati",
+     "Idoraviy nazorat",
+     "Jamoatchilik nazorati",
+     "Ekologik ekspertiza"
+    ],
+    "right": [
+     "Fuqarolar va nodavlat tashkilotlar",
+     "Loyihalarni tekshirish",
+     "Vakolatli davlat organlari",
+     "Vazirlik va idoralar"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "17, 38 va 41-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2082,
+   "type": "single",
+   "stem": "Ekologik ekspertiza nima uchun o'tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sanoat korxonalari uchun, boshqa loyihalar uchun ixtiyoriy",
+     "Tabiatga ta'sir qilishi mumkin bo'lgan loyihalar uchun majburiy",
+     "Faqat xorijiy investitsiyali loyihalar uchun majburiy, qolganlar uchun emas",
+     "Faqat yangi qonun loyihalari uchun, qurilish loyihalari uchun emas"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: tabiatga ta'sir qiluvchi har qanday loyiha (qurilish, sanoat, qishloq xo'jaligi) ekologik ekspertizadan o'tishi majburiy.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2086,
+   "type": "fill_blank",
+   "stem": "O‘zbekistonda ___ ta davlat qo‘riqxonasi mavjud.",
+   "context": null,
+   "payload": {
+    "options": [
+     "12",
+     "6",
+     "4",
+     "8"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8 ta.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2154,
+   "type": "single",
+   "stem": "Tabiatga zarar yetkazganlik uchun javobgarlik qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ogohlantiruv va yozma tanbeh",
+     "Ma'muriy, fuqarolik va jinoiy javobgarlik",
+     "Faqat ma'muriy jarima, jinoiy emas",
+     "Hech qanday javobgarlik yo'q, ixtiyoriy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: ekologik huquqbuzarlik uchun — ma'muriy (jarima), fuqarolik (zarar undirib olish) va jinoiy (og'ir hollarda) javobgarlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2258,
+   "type": "single",
+   "stem": "Ekologik nazoratning nechta turi mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 ta — davlat, idoraviy, ishlab chiqarish va xalqaro",
+     "3 ta — davlat, idoraviy va jamoatchilik nazorati",
+     "5 ta — davlat, idoraviy, sud, prokuror va jamoatchilik",
+     "2 ta — davlat va jamoatchilik, idoraviy nazorat yo'q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "38 va 41-moddalar.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir, 38 va 41-moddalar",
+   "difficulty": 3,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2307,
+   "type": "single",
+   "stem": "Ekologik ta'lim va tarbiya bo'yicha davlatning majburiyati qonunda belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q, ekologik ta'lim ixtiyoriy va faqat NNTlar vazifasi",
+     "Ha, ekologik ta'lim tizimini rivojlantirish davlat vazifasi",
+     "Faqat maktablarda, boshqa bosqichlarda nazarda tutilmagan",
+     "Faqat universitetlarda, maktab va oilada nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qilish qonuni: ekologik ta'lim va ma'rifat — davlatning va fuqarolik jamiyatining birgalikdagi vazifasi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2308,
+   "type": "single",
+   "stem": "Konstitutsiyaning qaysi moddasi har bir fuqaroga qulay ekologik muhitda yashaish huquqini kafolatlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30-modda",
+     "42-modda",
+     "50-modda",
+     "17-modda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya 42-modda: har bir inson qulay atrof-muhitda yashash huquqiga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2358,
+   "type": "single",
+   "stem": "O'zbekistonda maxsus muhofaza etiladigan tabiiy hududlar qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat shaharlar va ularning yashil zonalari",
+     "Qo'riqxonalar, milliy parklar, buyurtmaxonalar",
+     "Faqat tog'li hududlar va muzliklar",
+     "Barcha qishloq xo'jaligi erlari va yaylovlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Tabiatni muhofaza qonuni: maxsus muhofaza etiladigan tabiiy hududlar — qo'riqxonalar, milliy parklar, buyurtmaxonalar va boshqalar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2421,
+   "type": "matching",
+   "stem": "Konstitutsiyaviy modda va huquq/buruchni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Konstitutsiya 49-modda",
+     "Konstitutsiya 50-modda",
+     "Konstitutsiya 55-modda",
+     "Konstitutsiya 37-modda"
+    ],
+    "right": [
+     "Mehnat qilish huquqi",
+     "Ekologik xavfsiz muhitda yashash huquqi",
+     "Iste'molchi huquqlarini davlat himoyasi",
+     "Tabiatni muhofaza qilish burchi"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   "explanation": "Ekologiya Konstitutsiyada ham huquq (49), ham burch (50) sifatida belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2443,
+   "type": "single",
+   "stem": "Ekologik qonunchilikni buzganlik uchun yuridik shaxsga jarima qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "50–500 BHM",
+     "5–30 BHM",
+     "500–1 000 BHM",
+     "1 000 BHM dan ortiq"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Ma’muriy javobgarlik kodeksining 303-moddasi; jismoniy shaxsga 5–30 BHM.",
+   "source_note": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 30,
+   "pool": "practice",
+   "doc": "“Tabiatni muhofaza qilish to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

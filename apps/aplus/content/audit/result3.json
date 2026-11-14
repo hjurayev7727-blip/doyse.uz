@@ -1,0 +1,52 @@
+{
+  "batch": 3,
+  "checked": 110,
+  "items": [
+    {
+      "id": 3417,
+      "verdict": "fix",
+      "severity": "high",
+      "issue": "To‘g‘ri javobdagi 4-fikr (Qizil kitobga kiritilgan hayvon va o‘simliklar) Qonunning amaldagi 2-moddasida muhofaza etiladigan tabiiy hududlar qatorida yo‘q — izoh eskirgan tahrirga asoslangan. «Buyurtmaxonalar (zakazniklar)» atamasi ham amaldagi matndan farq qiladi; qonunda «alohida» so‘zi yo‘q.",
+      "changes": {
+        "stem": "«Tabiatni muhofaza qilish to‘g‘risida»gi Qonunga ko‘ra muhofaza etiladigan tabiiy hududlar jumlasiga qaysilari kiradi?",
+        "payload": {
+          "options": ["1, 3, 4", "2, 4, 5", "1, 2, 5", "1, 2, 4"],
+          "statements": [
+            "1) davlat qo‘riqxonalari",
+            "2) majmua (landshaft) buyurtma qo‘riqxonalari",
+            "3) sanoat zonalari",
+            "4) milliy bog‘lar",
+            "5) qishloq xo‘jaligi ekin maydonlari"
+          ]
+        },
+        "answer": {"index": 3},
+        "explanation": "Qonunning 2-moddasi ikkinchi qismiga ko‘ra muhofaza etiladigan tabiiy hududlar jumlasiga davlat qo‘riqxonalari, majmua (landshaft) buyurtma qo‘riqxonalari, tabiat bog‘lari, davlat tabiat yodgorliklari, muhofaza etiladigan landshaftlar, davlat biosfera rezervatlari, milliy bog‘lar, davlatlararo muhofaza etiladigan tabiiy hududlar va boshqalar kiradi (1, 2, 4). Sanoat zonalari va qishloq xo‘jaligi ekin maydonlari bu ro‘yxatda yo‘q.",
+        "source_note": "«Tabiatni muhofaza qilish to‘g‘risida»gi Qonun, 2-modda (2014-yil 4-sentabrdagi O‘RQ-373 tahririda) · 01.09.2026 holatiga ko‘ra"
+      },
+      "evidence": "lex.uz/docs/-107115, 2-modda ikkinchi qismi: 'Muhofaza etiladigan tabiiy hududlar jumlasiga davlat qo‘riqxonalari, majmua (landshaft) buyurtma qo‘riqxonalari, tabiat bog‘lari, ... milliy bog‘lar, davlatlararo muhofaza etiladigan tabiiy hududlar kiradi' — Qizil kitob haqida so‘z yo‘q."
+    },
+    {
+      "id": 3381,
+      "verdict": "fix",
+      "severity": "medium",
+      "issue": "Soliq turi ko‘rsatilmagan: SK 94-moddasining yettinchi qismiga ko‘ra vafot etgan shaxsning JShDS va ijtimoiy soliq bo‘yicha qarzi umidsiz deb e’tirof etiladi (undirilmaydi), penya va jarimalar ham undirilmaydi. YaTT qarzi JShDS bo‘lsa, B varianti ham to‘g‘ri bo‘lib qoladi — soliq turini aniqlashtirish kerak.",
+      "changes": {
+        "stem": "Yakka tartibdagi tadbirkor Rasul mol-mulk solig‘i va yer solig‘i bo‘yicha 45 mln so‘m qarz (penya va jarimalarsiz) bilan vafot etdi; merosxo‘rlari 30 mln so‘m qiymatidagi mol-mulkni meros qilib oldi. Soliq kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+        "explanation": "SK 87-moddasiga ko‘ra jismoniy shaxsning soliq majburiyati vafot etganda tugaydi, lekin uning soliq qarzi 94-moddada belgilangan tartibda meros mol-mulkning qiymati doirasida merosxo‘rlardan undiriladi; meros qiymatidan ortiq qism (15 mln) umidsiz qarz deb e’tirof etiladi. Shu sababli ko‘pi bilan 30 mln so‘m undiriladi. Eslatma: 94-moddaga ko‘ra penya va jarimalar, shuningdek JShDS va ijtimoiy soliq bo‘yicha qarz umuman undirilmaydi.",
+        "source_note": "Soliq kodeksi, 87, 94-moddalar · 01.09.2026 holatiga ko‘ra"
+      },
+      "evidence": "lex.uz/docs/-4674902, 94-modda: '...penyalar va jarimalar summasi undirilishi umidsiz summalar deb e’tirof etiladi'; 'Vafot etgan jismoniy shaxsning jismoniy shaxslardan olinadigan daromad solig‘i va ijtimoiy soliqni to‘lash bo‘yicha qarzi umidsiz qarz deb e’tirof etiladi.'"
+    },
+    {
+      "id": 3506,
+      "verdict": "fix",
+      "severity": "low",
+      "issue": "Savol kontekstsiz: qaysi qasamyod va qaysi qonun ekani ko‘rsatilmagan (alohida ko‘rsatilganda tushunarsiz).",
+      "changes": {
+        "stem": "«Prokuratura to‘g‘risida»gi Qonunga ko‘ra prokuror yoki tergovchi lavozimiga birinchi marta tayinlanayotgan shaxs tomonidan qasamyod qabul qilish tartibini kim belgilaydi?"
+      },
+      "evidence": "lex.uz/docs/-106197, 44-modda: 'Qasamyod qabul qilish tartibi O‘zbekiston Respublikasi Bosh prokurori tomonidan belgilanadi.'"
+    }
+  ],
+  "polls": []
+}

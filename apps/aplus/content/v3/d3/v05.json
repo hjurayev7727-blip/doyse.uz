@@ -1,0 +1,198 @@
+{
+  "domain": "d3",
+  "variant": 5,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Do‘kon egasi (yakka tartibdagi tadbirkor) 17 yoshli sotuvchi Ulug‘bekni xodimlar shtati o‘zgargani sababli ishdan bo‘shatmoqchi. Mehnat kodeksiga ko‘ra umumiy tartibga rioya qilishdan tashqari yana nima talab qilinadi?",
+      "options": [
+        "Ota-onasidan birining yozma roziligi",
+        "Mahalliy mehnat organining roziligi",
+        "Vasiylik va homiylik organining ruxsati",
+        "Kasaba uyushmasi qo‘mitasining qarori"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "MK 421-moddasiga ko‘ra o‘n sakkiz yoshgacha bo‘lgan xodim bilan mehnat shartnomasini ish beruvchi tashabbusi bilan bekor qilishga umumiy tartibdan tashqari mahalliy mehnat organining roziligi bilan yo‘l qo‘yiladi. Ota-onaning roziligi yoki vasiylik organining ruxsati bunday talab sifatida belgilanmagan.",
+      "source": "Mehnat kodeksi, 421-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "18 yoshgacha xodimni ishdan bo‘shatish"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Yillik mehnat ta’tili haqidagi qaysi fikrlar Mehnat kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Birinchi ish yili uchun ta’tilga odatda 11 oy uzluksiz ishlagach huquq paydo bo‘ladi",
+        "Ta’tilning 7 kalendar kundan ortiq qismini xodim roziligisiz keyingi yilga ko‘chirish mumkin",
+        "Ta’til davriga to‘g‘ri keladigan ishlanmaydigan bayram kunlari ta’til davomiyligida hisobga olinmaydi",
+        "Yillik asosiy eng kam mehnat ta’tili yigirma bir kalendar kunni tashkil etadi",
+        "18 yoshga to‘lmagan xodimning ta’tilini ish davrida pulli kompensatsiya bilan almashtirish mumkin",
+        "Xodim ta’til boshlanishidan kamida 15 kun oldin uning vaqti haqida xabardor qilinishi kerak"
+      ],
+      "answer": {
+        "indexes": [
+          2,
+          3,
+          5
+        ]
+      },
+      "explanation": "MK 217-moddasiga ko‘ra eng kam ta’til 21 kalendar kun (D), 221-moddaga ko‘ra ta’tilga to‘g‘ri kelgan bayram kunlari hisobga olinmaydi (C), 228-moddaga ko‘ra xodim kamida 15 kun oldin xabardor qilinadi (F). 227-moddaga ko‘ra birinchi yil uchun huquq olti oydan keyin paydo bo‘ladi (A xato); 230-moddaga ko‘ra faqat 14 kundan ortiq qismi va faqat xodim roziligi bilan ko‘chiriladi (B xato); 234-moddaga ko‘ra voyaga yetmaganlarning ta’tilini kompensatsiya bilan almashtirishga yo‘l qo‘yilmaydi (E xato).",
+      "source": "Mehnat kodeksi, 217, 221, 227–228, 230, 234-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Yillik mehnat ta’tili"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Madinaning homiladorligining 7-oyida eri Sherzod xotinining roziligisiz nikohdan ajratish haqida sudga da’vo arizasi bermoqchi. Oila kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+      "options": [
+        "Sud ishni ko‘rib, ularni umumiy tartibda nikohdan ajratadi",
+        "Sud ishni FHDYo organiga ko‘rib chiqish uchun yuboradi",
+        "Sud yarashish uchun olti oy muhlat beradi",
+        "Er xotin roziligisiz bunday ish qo‘zg‘atishga haqli emas"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "OK 39-moddasiga ko‘ra xotinning homiladorligi vaqtida va bola tug‘ilganidan keyin bir yil mobaynida er xotinining roziligisiz nikohdan ajratish to‘g‘risida ish qo‘zg‘atishga haqli emas. Yarashish muhlati (40-modda) faqat ish qo‘zg‘atilgan taqdirda qo‘llanadi.",
+      "source": "Oila kodeksi, 39-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Erning ajralish talabini cheklash"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "16 yoshli Diyor mehnat shartnomasi bo‘yicha ishlaydi, ota-onasi uni to‘la muomalaga layoqatli deb e’lon qilishga rozi. Emansipatsiya qanday amalga oshiriladi?",
+      "options": [
+        "Vasiylik va homiylik organining qarori bilan",
+        "Faqat sudning hal qiluv qarori bilan",
+        "Ota-onaning notarial arizasi bilan",
+        "FHDYo organida ro‘yxatga olish orqali"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "FK 28-moddasiga ko‘ra mehnat shartnomasi bo‘yicha ishlayotgan 16 yoshga to‘lgan shaxsni emansipatsiya qilish ota-onaning roziligi bilan vasiylik va homiylik organining qaroriga muvofiq, rozilik bo‘lmaganda esa sud qarori bilan amalga oshiriladi.",
+      "source": "Fuqarolik kodeksi, 28-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Emansipatsiya"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Saida opa vasiyatnomasiz vafot etdi, meros — 600 mln so‘m; eri avvalroq vafot etgan. Undan qizi Lola va otasi qoldi. O‘g‘li Anvar Saida opadan oldin vafot etgan, undan ikki farzand — Jasur va Kamola qolgan. Nevarasi Jasurga qancha tegadi?",
+      "options": [
+        "150 mln so‘m",
+        "120 mln so‘m",
+        "100 mln so‘m",
+        "200 mln so‘m"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "FK 1135-moddasiga ko‘ra birinchi navbat vorislari — qiz, ota va vafot etgan o‘g‘il (uning ulushi): 600 : 3 = 200 mln. 1140-moddaga ko‘ra Anvarning ulushi taqdim qilish huquqi bo‘yicha uning bolalariga teng bo‘linadi: 200 : 2 = 100 mln so‘m. 150 mln — otani voris deb hisoblamaslik, 120 mln — nevaralarni alohida ulush egasi deb hisoblash xatosi.",
+      "source": "Fuqarolik kodeksi, 1135, 1140-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Taqdim qilish huquqi bo‘yicha vorislik"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Aziz 2006-yilda AQShda O‘zbekiston fuqarolari oilasida tug‘ildi va tug‘ilganlik bo‘yicha AQSh fuqaroligini ham oldi. Qonunga ko‘ra qaysi holatda uning O‘zbekiston fuqaroligi yo‘qotiladi?",
+      "options": [
+        "18 yoshga to‘lgunga qadar AQSh fuqaroligidan chiqish haqida ariza bermasa",
+        "21 yoshga to‘lgunga qadar AQSh fuqaroligidan chiqishni rasmiylashtirmasa",
+        "Xorijda doimiy yashab, 3 yil davomida konsullik hisobiga turmasa",
+        "Hech qaysi holatda — u tug‘ilishidan O‘zbekiston fuqarosi hisoblanadi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "Qonunning 25-moddasi «e» bandiga ko‘ra chet davlat fuqaroligini tug‘ilganlik bo‘yicha voyaga yetmagan yoshida olgan shaxs yigirma bir yoshga to‘lgunga qadar undan chiqishni rasmiylashtirmasa, O‘zbekiston fuqaroligini yo‘qotadi. Konsullik hisobi bo‘yicha asos 7 yil muddatni nazarda tutadi, 3 yil emas.",
+      "source": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 25, 31-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 11,
+      "topic": "Fuqarolikni yo‘qotish"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Ajrashgan ona 12 yoshli o‘g‘lini ta’til davomida Turkiyaga olib ketmoqchi, otasi esa bunga rozi emas. «Bola huquqlarining kafolatlari to‘g‘risida»gi qonunga ko‘ra bu kelishmovchilik qanday hal qilinadi?",
+      "options": [
+        "Vasiylik va homiylik organi hal qiladi",
+        "Bola bilan birga yashovchi onaning xohishi hal qiluvchi",
+        "Sud tomonidan hal qilinadi",
+        "Mahalla yarashtirish komissiyasi hal qiladi"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "Qonunning 14-moddasiga ko‘ra bolaning chet elga safarlari faqat ota va onaning (yoki ularning o‘rnini bosuvchi shaxslarning) roziligi bilan amalga oshiriladi, bu masaladagi har qanday kelishmovchilik esa sud tomonidan hal qilinadi.",
+      "source": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonun, 14-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 47,
+      "topic": "Bolaning chet elga safari"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 16,
+      "topic": "Mehnat nizolari bo‘yicha sudga murojaat muddatlari",
+      "a": {
+        "stem": "Ishdan bo‘shatilgan xodimga buyruq ko‘chirmasi 2026-yil 2-martda topshirildi. Ishga tiklash to‘g‘risidagi nizo bo‘yicha sudga murojaat qilish muddati necha oy?",
+        "kind": "number",
+        "accepted": [
+          "3",
+          "uch"
+        ],
+        "show": "3 oy",
+        "explanation": "MK 560-moddasiga ko‘ra ishga tiklash to‘g‘risidagi nizolar bo‘yicha sudga murojaat muddati buyruq ko‘chirmasi topshirilgan kundan boshlab uch oy.",
+        "source": "Mehnat kodeksi, 560-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ish beruvchi xodim yetkazgan moddiy zararni undirish uchun zarar aniqlangan kundan boshlab necha yil ichida sudga murojaat qilishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "1",
+          "bir"
+        ],
+        "show": "1 yil",
+        "explanation": "MK 560-moddasiga ko‘ra xodim ish beruvchiga yetkazgan moddiy zararni qoplash to‘g‘risidagi nizolar bo‘yicha muddat — zarar aniqlangan kundan bir yil; boshqa nizolar bo‘yicha — olti oy.",
+        "source": "Mehnat kodeksi, 560-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 9,
+      "topic": "Budjet tizimi",
+      "a": {
+        "stem": "Budjet kodeksiga ko‘ra budjet tizimi budjetlarini shakllantirish, tuzish, qabul qilish, tasdiqlash va ijro etish qaysi valyutada amalga oshiriladi? (1 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "so‘m",
+          "som",
+          "so'm",
+          "milliy valyuta so‘m",
+          "o‘zbek so‘mi",
+          "sum"
+        ],
+        "show": "So‘m (milliy valyuta)",
+        "explanation": "BK 6-moddasiga ko‘ra molia yili uchun budjet tizimi budjetlarini shakllantirish, tuzish, ko‘rib chiqish, qabul qilish, tasdiqlash va ijro etish milliy valyuta — so‘mda amalga oshiriladi.",
+        "source": "Budjet kodeksi, 6-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Budjet tizimi budjetlariga tushumlarni kiritish bilan bog‘liq barcha operatsiyalar joriy molia yilining qaysi kunida yakunlanadi? (2–3 so‘z)",
+        "kind": "text",
+        "accepted": [
+          "oxirgi ish kuni",
+          "oxirgi ish kunida",
+          "molia yilining oxirgi ish kuni",
+          "yilning oxirgi ish kuni"
+        ],
+        "show": "Oxirgi ish kuni",
+        "explanation": "BK 131-moddasiga ko‘ra tushumlar bilan bog‘liq operatsiyalar joriy molia yilining oxirgi ish kunida yakunlanadi; to‘lovlar esa molia yiliga qo‘shimcha vaqt davri tugaganidan so‘ng yakunlanadi.",
+        "source": "Budjet kodeksi, 131-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

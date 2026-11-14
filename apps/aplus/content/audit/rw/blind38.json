@@ -1,0 +1,841 @@
+{
+ "items": [
+  {
+   "id": 2706,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Referendum o‘tkazilishini istisno etadigan holatlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) harbiy vaqt tugaganidan keyin olti oy davomida referendum o‘tkazilmaydi",
+     "2) butun hududda joriy etilgan favqulodda holat sharoitida referendum o‘tkazilmaydi",
+     "3) natijalari rasman e’lon qilingandan keyin bir yil davomida mazmun yoki ma’nosiga ko‘ra xuddi shunday savol qo‘yilgan referendum o‘tkazilmaydi",
+     "4) natijalari rasman e’lon qilingandan keyin uch yil davomida mazmunan xuddi shunday savol qo‘yilgan referendum o‘tkazilmaydi",
+     "5) favqulodda holat bekor qilingandan keyin uch oy davomida referendum o‘tkazilmaydi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 2825,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 32-moddasi) Referendumda ovoz berish vaqti haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ovoz berish referendum kuni soat 8.00 dan 20.00 gacha o‘tkaziladi",
+     "2) uchastka komissiyasi ovoz berish vaqti va joyi to‘g‘risida fuqarolarni referendumga kamida besh kun qolganda xabardor qiladi",
+     "3) chet davlatlardagi vakolatxonalar huzuridagi uchastkalarda ovoz berish Toshkent vaqti bilan o‘tkaziladi",
+     "4) harbiy qismdagi uchastkada ro‘yxatga kiritilgan barcha fuqarolar ovoz berib bo‘lsa, komissiya ovoz berish tugaganini istalgan vaqtda e’lon qilishi mumkin",
+     "5) O‘zbekiston hududidagi uchastkalarda ovoz berish qutilarini soat 20.00 dan oldin ochishga yo‘l qo‘yilmaydi"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3015,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Oliy Majlis palatalari referendumni o‘tkazish va uni o‘tkazish sanasini tayinlash to‘g‘risida qaror qabul qildi; palatalarning qarorlari 2027-yil 10-martda matbuotda e’lon qilindi. Ovoz berish kuni quyidagi sanalardan qaysi biriga tayinlanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2027-yil 15-may",
+     "2027-yil 20-aprel",
+     "2027-yil 25-iyun",
+     "2027-yil 5-iyul"
+    ]
+   }
+  },
+  {
+   "id": 15,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 4, 61, 71, 90-moddalari) Saylov huquqi va unga ega bo‘lish uchun Kodeksda belgilangan eng kam yoshni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘zbekiston Respublikasi Prezidenti etib saylanish",
+     "Qonunchilik palatasiga saylanish",
+     "Mahalliy Kengashlar deputatligiga saylanish",
+     "Saylash huquqi"
+    ],
+    "right": [
+     "35 yosh",
+     "18 yosh",
+     "21 yosh",
+     "25 yosh"
+    ]
+   }
+  },
+  {
+   "id": 46,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 13-moddasi) Quyidagi shaxslardan qaysilari Markaziy saylov komissiyasining a’zosi bo‘lishi MUMKIN EMAS?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) oliy ta’lim muassasasida dars beradigan o‘qituvchi",
+     "2) Davlat xavfsizlik xizmatining xodimi",
+     "3) ijtimoiy xavfi katta bo‘lmagan jinoyati uchun sudlanganlik holati tugallanmagan fuqaro",
+     "4) siyosiy partiya a’zosi",
+     "5) diniy birlashmaning professional xizmatchisi"
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 51,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 70-moddasi) Siyosiy partiya Qonunchilik palatasiga saylovda partiya ro‘yxati bo‘yicha yetmish besh nafardan kam bo‘lmagan, ___ nafardan ko‘p bo‘lmagan deputatlikka nomzod ko‘rsatishga vakolatli.",
+   "context": null,
+   "payload": {
+    "options": [
+     "150",
+     "90",
+     "100",
+     "120"
+    ]
+   }
+  },
+  {
+   "id": 1054,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 96¹-moddasi) Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 10 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: A — 3 630 000; B — 2 170 000; C — 1 700 000; D — 650 000; E — 600 000. B partiyasi nechta deputatlik o‘rni oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "21",
+     "19",
+     "17",
+     "22"
+    ]
+   }
+  },
+  {
+   "id": 153,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 84-moddasi) Senat a’zolarining saylovi bo‘yicha takroriy ovoz berish va takroriy saylov haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) belgilangan miqdorda Senat a’zolari saylanmagan bo‘lsa, takroriy ovoz berish ana shu qo‘shma majlisning o‘zida o‘tkaziladi",
+     "2) takroriy ovoz berish keyingi qo‘shma majlisda, kamida bir hafta o‘tgach o‘tkaziladi",
+     "3) takroriy saylov asosiy saylovdan keyin ko‘pi bilan bir oylik muddat ichida o‘tkaziladi",
+     "4) saylov haqiqiy emas deb topilgan bo‘lsa, Senat a’zolarining takroriy saylovi o‘tkaziladi",
+     "5) takroriy saylov asosiy saylovdan keyin ko‘pi bilan o‘n besh kunlik muddat ichida o‘tkaziladi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 4, 5",
+     "2, 4, 5",
+     "1, 2, 5"
+    ]
+   }
+  },
+  {
+   "id": 352,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 6, 75-moddalari) Quyidagilardan qaysi biri fuqarolar tomonidan bevosita SAYLANMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonunchilik palatasi deputatlari",
+     "tuman Kengashi deputatlari",
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Oliy Majlis Senati a’zolari"
+    ]
+   }
+  },
+  {
+   "id": 524,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 96¹-moddasi) Qonunchilik palatasiga yagona saylov okrugi bo‘yicha saylovda 12 000 000 saylovchi ishtirok etdi. Partiyalar olgan ovozlar: K — 7 200 000; L — 780 000; M — 720 000; N — 660 000; qolgan partiyalarning har biri 500 000 dan kam. Yagona saylov okrugi bo‘yicha deputatlik o‘rinlari qaysi partiyalar o‘rtasida taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "faqat K partiyasiga beriladi",
+     "K, L va M partiyalari o‘rtasida",
+     "saylov o‘tmagan deb topiladi",
+     "K va L partiyalari o‘rtasida"
+    ]
+   }
+  },
+  {
+   "id": 554,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 90-moddasi) Tuman Kengashi deputatligiga quyidagi shaxslar nomzod qilib ko‘rsatildi (barchasi 30 yoshdan katta, kamida besh yil O‘zbekistonda muqim yashaydi, sudlanmagan). Ulardan qaysilari nomzod etib umuman RO‘YXATGA OLINMAYDI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Milliy gvardiya xodimi",
+     "2) tuman hokimi",
+     "3) Davlat bojxona qo‘mitasi xodimi",
+     "4) tuman prokurorining o‘rinbosari",
+     "5) diniy tashkilotning professional xizmatchisi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 604,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 71-moddasi) Qonunchilik palatasi deputatligiga nomzodlarga qo‘yiladigan talablar haqidagi quyidagi fikrlardan qaysilari Kodeksga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) saylov kuni yigirma besh yoshga to‘lgan fuqaro saylanish huquqiga ega",
+     "2) saylov kuniga qadar so‘nggi uch yil O‘zbekistonda muqim yashagan fuqaro nomzod etib ro‘yxatga olinadi",
+     "3) og‘ir jinoyati uchun sudlanganligi olib tashlangan fuqaro nomzod etib ro‘yxatga olinishi mumkin",
+     "4) Ichki ishlar vazirligi xodimi nomzod etib ro‘yxatga olinmaydi",
+     "5) Qurolli Kuchlar harbiy xizmatchisi lavozimidan bo‘shash to‘g‘risida ariza berish sharti bilan ro‘yxatga olinadi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 4",
+     "3, 4, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 648,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 29-moddasi) Saylovchilarning ro‘yxatlari bilan tanishtirish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ro‘yxat hamma tanishib chiqishi uchun taqdim etilganidan keyin unga o‘zgartishlar kiritilishi mumkin emas",
+     "2) ro‘yxatlar saylovga o‘n besh kun qolganida hamma tanishib chiqishi uchun taqdim etiladi",
+     "3) kasalxonadagi saylov uchastkasida ro‘yxat saylovga yetti kun qolganida taqdim etiladi",
+     "4) uchastka komissiyasi binosidagi ro‘yxatda saylovchilarning faqat familiyasi, ismi, otasining ismi va tug‘ilgan yili ko‘rsatiladi",
+     "5) ro‘yxatlarga o‘zgartishlar kiritish saylovga besh kun qolganida to‘xtatiladi"
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 2, 5",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 694,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 64-moddasi) Prezidentlikka nomzod ko‘rsatish bosqichi va Kodeksda belgilangan muddatni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Prezidentlikka nomzodlar ko‘rsatish boshlanadi",
+     "Prezidentlikka nomzodlar ko‘rsatish tugaydi",
+     "Markaziy saylov komissiyasi partiya taqdim etgan hujjatlarni tekshirib chiqadi",
+     "Partiya hujjatlardagi aniqlangan xatolarni tuzatib, komissiyaga taqdim etadi"
+    ],
+    "right": [
+     "ikki kunlik muddatda",
+     "saylovga qirq besh kun qolganida",
+     "saylovga oltmish besh kun qolganida",
+     "besh kunlik muddat ichida"
+    ]
+   }
+  },
+  {
+   "id": 897,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 61-moddasi) O‘zbekiston Respublikasi Prezidentligiga nomzodga qo‘yiladigan talablar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Prezident yetti yil muddatga saylanadi",
+     "2) ayni bir shaxs surunkasiga uch muddatdan ortiq Prezident bo‘lishi mumkin emas",
+     "3) nomzod bevosita saylovgacha kamida o‘n yil O‘zbekiston hududida muqim yashayotgan bo‘lishi kerak",
+     "4) ehtiyotsizlik oqibatida sodir etgan jinoyati uchun ilgari sudlangan fuqaro nomzod etib ro‘yxatga olinmaydi",
+     "5) diniy tashkilotlarning professional xizmatchilari nomzod etib ro‘yxatga olinmaydi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 906,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 12-moddasi) Markaziy saylov komissiyasini tuzish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) komissiya to‘qqiz nafar a’zodan iborat tarkibda tuziladi",
+     "2) komissiya vaqtinchalik organ bo‘lib, faqat saylov kampaniyasi davrida faoliyat yuritadi",
+     "3) komissiyaning bir nafar a’zosi Qoraqalpog‘iston Respublikasining vakili bo‘ladi",
+     "4) komissiya a’zolari Jo‘qorg‘i Kenges, viloyatlar va Toshkent shahar Kengashlarining tavsiyasiga ko‘ra Qonunchilik palatasi hamda Senat tomonidan saylanadi",
+     "5) Rais o‘rinbosari va komissiya kotibi O‘zbekiston Respublikasi Prezidenti tomonidan tayinlanadi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1015,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 10-moddasi) Harbiy qism komandiri qism hududida saylov uchastkasi tuzish to‘g‘risida taqdimnoma kiritdi. Ushbu uchastka qaysi organ tomonidan va qaysi muddatda tuzilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "tuman hokimligi tomonidan, istisnosiz saylovga kamida oltmish kun qolganida",
+     "hududiy saylov komissiyasi tomonidan, ayrim hollarda saylovga kamida yetti kun qolganida",
+     "Markaziy saylov komissiyasi tomonidan, saylovga kamida o‘n besh kun qolganida",
+     "Mudofaa vazirligi tomonidan, saylovga kamida yetti kun qolganida"
+    ]
+   }
+  },
+  {
+   "id": 1292,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 64-moddasi) Siyosiy partiyaning yuqori organi O‘zbekiston Respublikasi Prezidentligiga nechta va kimni nomzod etib ko‘rsatishga vakolatli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "bitta nomzod — faqat o‘z partiyasi a’zolari orasidan",
+     "ikkitagacha nomzod — o‘z a’zolari orasidan yoki partiyasizni",
+     "bitta nomzod — o‘z a’zolari orasidan yoki partiyasizni",
+     "bitta nomzod — istalgan partiya a’zosini yoki partiyasizni"
+    ]
+   }
+  },
+  {
+   "id": 1364,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 76-moddasi) Senat a’zolarining saylovi Qoraqalpog‘iston Respublikasi Jo‘qorg‘i Kengesi, mahalliy Kengashlar deputatlari saylanganidan keyin ___ kechiktirmay o‘tkaziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh kundan",
+     "ikki oydan",
+     "o‘n kundan",
+     "bir oydan"
+    ]
+   }
+  },
+  {
+   "id": 1400,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 96-moddasi) Saylovni haqiqiy emas deb topish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Prezident saylovini haqiqiy emas deb topish to‘g‘risidagi qaror Markaziy saylov komissiyasi tomonidan qabul qilinadi",
+     "2) bu qaror ustidan o‘n kun ichida Konstitutsiyaviy sudga shikoyat qilinadi",
+     "3) bu qaror ustidan saylov yakunlari e’lon qilingan kundan e’tiboran besh kun ichida Oliy sudga shikoyat qilinishi mumkin",
+     "4) mahalliy Kengashga saylovni haqiqiy emas deb topish to‘g‘risidagi qarorni faqat Markaziy saylov komissiyasi qabul qiladi",
+     "5) ayrim uchastkalar bo‘yicha haqiqiy emas deb topilgan natijalar, ularsiz ham saylov bo‘lib o‘tgan deb topilishi mumkin bo‘lsa, umumiy natijalardan chiqarib tashlanadi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "3, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1401,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 15-moddasi) Yangi saylangan Qonunchilik palatasining birinchi majlisini kim ochadi va palata Spikeri saylanguniga qadar unda raislik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Prezidenti",
+     "Markaziy saylov komissiyasining kotibi",
+     "Markaziy saylov komissiyasining Raisi",
+     "Oliy Majlis Senatining Raisi"
+    ]
+   }
+  },
+  {
+   "id": 1409,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 23-moddasi) Uchastka saylov komissiyasini tuzish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) uchastka saylov komissiyasini tuman (shahar) hokimligi tuzadi",
+     "2) komissiya besh — o‘n to‘qqiz nafar a’zodan, shu jumladan rais, rais o‘rinbosari va kotibdan iborat tarkibda tuziladi",
+     "3) komissiya yetti nafargacha a’zodan iborat tarkibda tuzilsa, rais va kotib tasdiqlanadi",
+     "4) komissiyaning son tarkibi hech qanday holatda o‘zgartirilishi mumkin emas",
+     "5) chet davlatlardagi vakolatxonalarda uchastka komissiyasi raisining vazifalarini vakolatxona rahbari amalga oshiradi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1410,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 91-moddasi) Siyosiy partiya tuman Kengashiga saylovda tumandagi 25 ta saylov okrugining har biridan bittadan deputatlikka nomzod ko‘rsatmoqda. Ko‘rsatilgan nomzodlar orasida kamida nechta ayol bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "8 nafar",
+     "13 nafar",
+     "5 nafar",
+     "10 nafar"
+    ]
+   }
+  },
+  {
+   "id": 1427,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 40-moddasi) Nomzodlarni ro‘yxatga olish tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Prezidentlikka ko‘rsatilgan nomzodlarni Markaziy saylov komissiyasi ro‘yxatga oladi",
+     "2) bir mandatli okruglar bo‘yicha Qonunchilik palatasiga nomzodlarni okrug saylov komissiyasi ro‘yxatga oladi",
+     "3) mahalliy Kengashlar deputatligiga nomzodlarni tegishli hududiy, tuman va shahar saylov komissiyasi ro‘yxatga oladi",
+     "4) nomzodlarni ro‘yxatga olish saylovga o‘ttiz besh kun qolganida tugallanadi",
+     "5) ro‘yxatga olinganlik to‘g‘risidagi xabar o‘n kunlik muddatda e’lon qilinadi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 4",
+     "3, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1429,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 9-moddasi) Qonunchilik palatasi deputatlari saylovini o‘tkazish uchun ___ ta hududiy bir mandatli saylov okrugi tuziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "150",
+     "100",
+     "75",
+     "50"
+    ]
+   }
+  },
+  {
+   "id": 1449,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 37-moddasi) Prezidentlikka, Qonunchilik palatasi va mahalliy Kengashlar deputatligiga nomzod ko‘rsatish huquqiga kim ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "fuqarolarning tashabbuskor guruhlari",
+     "mehnat jamoalari",
+     "fuqarolarning o‘zini o‘zi boshqarish organlari",
+     "siyosiy partiyalar"
+    ]
+   }
+  },
+  {
+   "id": 1457,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 13-moddasi) Qonunchilik palatasi Aziz Karimovni Markaziy saylov komissiyasi a’zoligiga saylash masalasini ko‘rib chiqmoqda. Aziz 29 yoshda, oliy ma’lumotli, saylovlarni tashkil etish tajribasiga ega va jamoatchilik orasida obro‘li; biroq u 2024–2027-yillarda xorijda ishlab, 2027-yil dekabrda qaytgan. Aziz 2028-yil yanvarida komissiya a’zosi bo‘la oladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — u yigirma besh yoshga to‘lgan, oliy ma’lumotli va tajribali",
+     "Yo‘q — u kamida oxirgi besh yil O‘zbekistonda yashamagan",
+     "Yo‘q — u o‘ttiz besh yoshga to‘lmagan",
+     "Ha — yashash talabi faqat komissiya Raisiga qo‘yiladi"
+    ]
+   }
+  },
+  {
+   "id": 1618,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 8¹-moddasi) O‘zbekiston Respublikasining ayrim joylarida favqulodda holat joriy etildi. Kodeksga ko‘ra bu saylov o‘tkazishga qanday ta’sir qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "cheklov faqat butun hududda joriy etilgan favqulodda holatga taalluqli",
+     "favqulodda holat amal qilishining butun muddati davomida saylovlar o‘tkazilmaydi",
+     "favqulodda holat sharoitida saylov Markaziy saylov komissiyasi ruxsati bilan o‘tkaziladi",
+     "favqulodda holat bekor qilinganidan keyin ham uch oy saylov o‘tkazilmaydi"
+    ]
+   }
+  },
+  {
+   "id": 1629,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 27¹-moddasi) Chet davlatda turgan fuqaro o‘zini saylovchilar ro‘yxatiga kiritish to‘g‘risida vakolatxona huzuridagi uchastka saylov komissiyasiga murojaat qilmoqchi. Kodeksda bunday murojaat uchun qanday muddat va shakl belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "saylovdan besh kun oldin — yozma yoki Markaziy saylov komissiyasi sayti orqali",
+     "saylovdan o‘n besh kun oldin — faqat vakolatxonaga shaxsan kelib, yozma ariza bilan",
+     "saylovdan o‘ttiz kun oldin — faqat Tashqi ishlar vazirligi sayti orqali elektron",
+     "saylovdan o‘n besh kun oldin — yozma yoki Tashqi ishlar vazirligi sayti orqali elektron"
+    ]
+   }
+  },
+  {
+   "id": 1647,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 70-moddasi) Siyosiy partiya Qonunchilik palatasiga saylov uchun 75 nafar bir mandatli okrug nomzodini (ulardan 30 nafari ayol) va 80 nafar nomzoddan iborat partiya ro‘yxatini (ulardan 34 nafari ayol) ko‘rsatdi. Ro‘yxatning 1–5-o‘rinlarida bitta ayol, keyingi har beshlikda esa ikki-uch nafardan ayol bor. Kodeks talablari bajarilganmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — jami ayollar soni barcha nomzodlarning qirq foizidan ko‘proq",
+     "Yo‘q — ro‘yxatdagi har besh o‘rindan kamida ikkitasida ayol bo‘lishi shart",
+     "Yo‘q — ayollar har bir toifada kamida ellik foizni tashkil etishi kerak",
+     "Ha — ketma-ketlik talabi faqat bir mandatli okruglarga tegishli"
+    ]
+   }
+  },
+  {
+   "id": 1675,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 57-moddasi) Saylov 2029-yil 28-oktabrga tayinlangan. Malika 27-oktabrdan 5-noyabrgacha xizmat safarida bo‘ladi. Malika muddatidan oldin ovoz berishni qaysi davrda amalga oshirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "13-oktabrdan 25-oktabrgacha",
+     "18-oktabrdan 27-oktabrgacha",
+     "18-oktabrdan 25-oktabrgacha",
+     "21-oktabrdan 27-oktabrgacha"
+    ]
+   }
+  },
+  {
+   "id": 1712,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 96-moddasi) Bir mandatli saylov okrugida Qonunchilik palatasiga saylovda saylovchilar ro‘yxatiga kiritilganlarning 30 foizi ishtirok etdi; Aziz Rahimov boshqa nomzodlardan ko‘proq ovoz oldi. Huquqiy oqibat qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "saylov o‘tmagan deb topiladi va okrugda takroriy saylov o‘tkaziladi",
+     "Aziz Rahimov saylangan hisoblanadi — u boshqalardan ko‘proq ovoz olgan",
+     "eng ko‘p ovoz olgan ikki nomzod o‘rtasida takroriy ovoz berish o‘tkaziladi",
+     "deputatlik o‘rni saylov natijasiga ko‘ra partiya ro‘yxatidagi navbatdagi nomzodga beriladi"
+    ]
+   }
+  },
+  {
+   "id": 1819,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 5-moddasi) Teng saylov huquqi haqidagi quyidagi fikrlardan qaysilari Kodeksga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) saylovda ishtirok etuvchi har bir fuqaro bir ovozga ega bo‘ladi",
+     "2) sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar saylanishi mumkin emas",
+     "3) kam og‘ir jinoyat uchun sud hukmi bilan ozodlikdan mahrum etish joyida saqlanayotgan shaxs saylanishi mumkin",
+     "4) og‘ir jinoyat uchun sud hukmiga ko‘ra ozodlikdan mahrum etish joyida saqlanayotgan shaxs saylovda ishtirok etish huquqidan faqat qonunga muvofiq va sud qarori asosida mahrum etilishi mumkin",
+     "5) muomala layoqati cheklangan barcha fuqarolar saylov huquqidan mahrum bo‘ladi"
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1822,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 10-moddasi) Tashqi ishlar vazirligining taqdimnomasiga binoan chet davlatlardagi diplomatik va boshqa vakolatxonalar huzurida qaysi saylovlarni o‘tkazish uchun saylov uchastkalari tuzilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident saylovi va bir mandatli okruglar bo‘yicha Qonunchilik palatasi saylovi",
+     "faqat O‘zbekiston Respublikasi Prezidenti saylovi",
+     "Prezident saylovi va partiya ro‘yxati asosida Qonunchilik palatasi saylovi",
+     "Prezident, Qonunchilik palatasi va mahalliy Kengashlar saylovlari"
+    ]
+   }
+  },
+  {
+   "id": 2330,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 60-moddasi) Tuman Kengashiga saylovda bir mandatli saylov okrugida ishtirok 58 foizni tashkil etdi. Ikki nomzod — Dilshod va Sardor eng ko‘p va teng miqdorda (har biri 4 120 tadan) ovoz oldi. Qanday oqibat yuzaga keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh kun ichida takroriy saylov o‘tkaziladi",
+     "qur’a tashlanadi va g‘olib saylangan hisoblanadi",
+     "bir oy ichida takroriy saylov o‘tkaziladi",
+     "o‘sha kuni takroriy ovoz berish o‘tkaziladi"
+    ]
+   }
+  },
+  {
+   "id": 2433,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 60-moddasi) O‘zbekiston Respublikasi Prezidentining takroriy saylovi asosiy saylov o‘tkazilganidan keyin ___ kun ichida o‘tkaziladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "yetmish",
+     "o‘ttiz",
+     "to‘qson",
+     "qirq besh"
+    ]
+   }
+  },
+  {
+   "id": 2535,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 88-moddasi) Aholisi 120 000 nafar bo‘lgan tumanda xalq deputatlari tuman Kengashidagi deputatlik o‘rinlari sonini belgilash kerak. Bu son qaysi oraliqda belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "yigirmatadan yigirma beshtagacha",
+     "o‘n beshtadan yigirmatagacha",
+     "yigirma beshtadan o‘ttiztagacha",
+     "o‘ttiztadan qirqtagacha"
+    ]
+   }
+  },
+  {
+   "id": 2643,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 12-moddasi) Markaziy saylov komissiyasining Raisi ketma-ket ikki muddat ushbu lavozimda ishladi. Ikkinchi muddat tugagach, Prezident uni yana Rais lavozimiga taqdim etmoqchi. Bu mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — Rais besh yillik muddatga cheklanmagan marta saylanadi",
+     "Ha — agar taqdimnomani Oliy Majlis palatalari qo‘shma majlisda ma’qullasa",
+     "Yo‘q — bir shaxs surunkasiga ikki muddatdan ortiq Rais bo‘la olmaydi",
+     "Yo‘q — Rais faqat bir marta, yetti yil muddatga saylanadi"
+    ]
+   }
+  },
+  {
+   "id": 2665,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 97-moddasi) Prezident saylovi 2029-yil 28-oktabrda o‘tkazildi. Markaziy saylov komissiyasi saylov yakunlari to‘g‘risidagi qarorni eng kechi bilan qaysi sanada qabul qilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2029-yil 2-noyabr",
+     "2029-yil 12-noyabr",
+     "2029-yil 27-noyabr",
+     "2029-yil 7-noyabr"
+    ]
+   }
+  },
+  {
+   "id": 2820,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 19, 21, 23-moddalari) Saylov komissiyasi va uni tuzishning Kodeksda belgilangan muddatini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Hududiy saylov komissiyasi",
+     "Tuman, shahar saylov komissiyasi",
+     "Okrug saylov komissiyasi",
+     "Uchastka saylov komissiyasi"
+    ],
+    "right": [
+     "saylovga kamida sakson kun qolganida",
+     "saylovga kamida yetmish kun qolganida",
+     "saylovga kamida qirq kun qolganida",
+     "saylovga kamida yetmish besh kun qolganida"
+    ]
+   }
+  },
+  {
+   "id": 2840,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 9-moddasi) Qonunchilik palatasi deputatlari saylovi bo‘yicha bir mandatli saylov okruglari kim tomonidan va qanday davriylikda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "hududiy saylov komissiyalari tomonidan, har besh yilda bir marta",
+     "Markaziy saylov komissiyasi tomonidan, har besh yilda bir marta",
+     "Markaziy saylov komissiyasi tomonidan, har bir saylov oldidan yangidan",
+     "Oliy Majlis Senati tomonidan, har yetti yilda bir marta"
+    ]
+   }
+  },
+  {
+   "id": 2841,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 77-moddasi) Viloyat, tuman va shahar Kengashlari deputatlarining qo‘shma majlisida Senat a’zoligiga quyidagi shaxslar nomzod sifatida ko‘rib chiqilmoqda. Ulardan qaysilari nomzod bo‘lishi MUMKIN?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 27 yoshli, 10 yildan beri O‘zbekistonda muqim yashayotgan tuman Kengashi deputati",
+     "2) 24 yoshli, umri davomida O‘zbekistonda yashagan viloyat Kengashi deputati",
+     "3) 40 yoshli, mahalliy Kengash deputati bo‘lmagan taniqli olim",
+     "4) 35 yoshli, oxirgi 6 yil O‘zbekistonda muqim yashayotgan viloyat Kengashi deputati",
+     "5) 30 yoshli, oxirgi 3 yil O‘zbekistonda muqim yashayotgan shahar Kengashi deputati"
+    ],
+    "options": [
+     "1, 2, 4",
+     "3, 4",
+     "1, 4, 5",
+     "1, 4"
+    ]
+   }
+  },
+  {
+   "id": 2940,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 68-moddasi) Siyosiy partiya Adliya vazirligida 2028-yil 1-iyunda ro‘yxatga olingan. Qonunchilik palatasiga saylov kampaniyasi boshlanganligi 2029-yil 20-iyulda e’lon qilindi. Partiya o‘zining saylovda ishtirok etishini qo‘llab-quvvatlovchi 38 500 saylovchi imzosini to‘pladi (hech bir viloyatdan 3 000 tadan ko‘p emas). Partiya deputatlikka nomzodlar ko‘rsata oladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — u kampaniya e’lonidan kamida to‘rt oy oldin ro‘yxatga olingan",
+     "Ha — Qonunchilik palatasi saylovi uchun imzo to‘plash talab qilinmaydi",
+     "Yo‘q — partiya kamida ikki yil oldin ro‘yxatga olingan bo‘lishi kerak",
+     "Yo‘q — kamida qirq ming saylovchining imzosi to‘plangan bo‘lishi kerak"
+    ]
+   }
+  },
+  {
+   "id": 3001,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 3-moddasi) Kodeksda O‘zbekiston Respublikasida saylov o‘tkazishning asosiy prinsiplari sifatida quyidagilardan qaysilari nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) umumiy saylov huquqi",
+     "2) saylovda majburiy ishtirok etish",
+     "3) teng saylov huquqi",
+     "4) bilvosita (ko‘p bosqichli) saylov",
+     "5) yashirin ovoz berish"
+    ],
+    "options": [
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 3, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 3003,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Saylov kodeksining 75-moddasi) Senat a’zolaridan nechtasi Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan saylanadi va nechtasi O‘zbekiston Respublikasi Prezidenti tomonidan tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "56 nafari saylanadi, 9 nafari tayinlanadi",
+     "36 nafari saylanadi, 9 nafari tayinlanadi",
+     "56 nafari saylanadi, 16 nafari tayinlanadi",
+     "42 nafari saylanadi, 14 nafari tayinlanadi"
+    ]
+   }
+  },
+  {
+   "id": 124,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 184-moddasi) Tadbirkor Jasur birinchi marta jinoyat sodir etib, daromadini yashirish orqali bazaviy hisoblash miqdorining 1 500 baravari miqdoridagi soliqni to‘lashdan bo‘yin tovladi. Tergov bosqichida u soliq summasini, penyalar va boshqa moliyaviy sanksiyalarni to‘liq to‘ladi. Qanday huquqiy oqibat yuzaga keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "besh yildan yetti yilgacha ozodlikdan mahrum qilinadi",
+     "faqat jarima qo‘llaniladi, ozodlikdan mahrum qilish mumkin emas",
+     "Jasur jinoiy javobgarlikdan ozod qilinadi",
+     "javobgarlik yo‘q — unga ilgari ma’muriy jazo qo‘llanilmagan"
+    ]
+   }
+  },
+  {
+   "id": 149,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 337-moddasi) Foyda solig‘i stavkalari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) dividendlar tarzidagi daromadlarga 10 foiz stavka qo‘llaniladi",
+     "2) banklar uchun soliq stavkasi 20 foiz",
+     "3) bozor va savdo komplekslarida xizmat ko‘rsatishdan olingan foydaga 0 foiz stavka qo‘llaniladi",
+     "4) faoliyatining asosiy turi mobil aloqa xizmatlarini ko‘rsatishdan iborat soliq to‘lovchilar uchun stavka 20 foiz",
+     "5) moddada alohida ko‘rsatilmagan qolgan soliq to‘lovchilar uchun stavka 15 foiz"
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 181,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 137, 139-moddalari) Soliq tekshiruvlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) soliq organlari kameral, sayyor soliq tekshiruvi, soliq auditi va transfert narxning shakllanishini tekshirishni o‘tkazadi",
+     "2) mavzuli soliq tekshiruvi soliq tekshiruvining alohida turi hisoblanadi",
+     "3) sayyor soliq tekshiruvi o‘n kundan ko‘p bo‘lmagan muddatda o‘tkaziladi",
+     "4) sayyor soliq tekshiruvi soliq organi rahbarining (o‘rinbosarining) buyrug‘isiz o‘tkazilishi mumkin",
+     "5) “AAA” barqarorlik reytingidagi, davlat ulushi bo‘lmagan tadbirkorlik subyektlariga nisbatan, jinoiy ishlar doirasidagilardan tashqari, soliq tekshiruvlari o‘tkazilmaydi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "3, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 182,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 258-moddasi) Agar Kodeksning 36-bobida boshqacha qoida belgilanmagan bo‘lsa, qo‘shilgan qiymat solig‘i stavkasi qancha miqdorda belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "15 foiz",
+     "20 foiz",
+     "10 foiz",
+     "12 foiz"
+    ]
+   }
+  },
+  {
+   "id": 301,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Soliq kodeksining 140-moddasi) Soliq organi yuqori darajadagi tavakkalchilik toifasiga mansub “Baraka” MChJda soliq auditini 2027-yil 1-martdan boshlamoqchi; soliqlarni to‘lashdan bo‘yin tovlash belgilari aniqlanmagan. Soliq organi auditi to‘g‘risidagi xabarnomani “Baraka” MChJga eng kechi bilan qaysi sanada yuborishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2027-yil 1-fevral",
+     "2027-yil 19-fevral",
+     "2027-yil 15-fevral",
+     "2027-yil 30-yanvar"
+    ]
+   }
+  }
+ ]
+}

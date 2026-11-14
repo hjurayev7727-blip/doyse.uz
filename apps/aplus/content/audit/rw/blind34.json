@@ -1,0 +1,851 @@
+{
+ "items": [
+  {
+   "id": 852,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 18-moddasi) Aziz va Malika 2026-yil 2-martda FHDY organiga ariza berishdi. Nikoh 2026-yil 3-aprelda FHDY organida ro‘yxatga olindi, to‘y marosimi esa 2026-yil 12-aprelda o‘tkazildi. Ular avvalroq, 2026-yil 20-fevralda nikoh shartnomasini notarial tasdiqlatgan edi. Qaysi kundan e’tiboran Aziz va Malika o‘rtasida er-xotinlik huquq va majburiyatlari vujudga kelgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 20-fevraldan",
+     "2026-yil 2-martdan",
+     "2026-yil 3-apreldan",
+     "2026-yil 12-apreldan"
+    ]
+   }
+  },
+  {
+   "id": 886,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 75-moddasi) Ota-ona alohida yashaganda bolalarning qayerda yashashini belgilash to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ota-ona o‘rtasida kelishuv bo‘lmasa, nizoni vasiylik va homiylik organi uzil-kesil hal etadi.",
+     "2) Bolalarning yashash joyi avvalo ota-onaning kelishuviga binoan belgilanadi.",
+     "3) Bolaning fikri faqat u o‘n to‘rt yoshga to‘lgan bo‘lsagina hisobga olinadi.",
+     "4) Nizoni hal qilishda bolaning yoshi hamda uning ota-onadan, aka-uka, opa-singillaridan qaysi biriga bog‘lanib qolganligi hisobga olinadi.",
+     "5) Ota-onaning mashg‘ulot turi, ish tartibi, moddiy va oilaviy ahvoli ham hisobga olinadi."
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 902,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 28-moddasi) Er va xotinning umumiy mol-mulkini bo‘lishda ulushlarni aniqlash to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Nikoh shartnomasida boshqacha hol nazarda tutilmagan bo‘lsa, er va xotinning ulushlari teng deb hisoblanadi.",
+     "2) Sud voyaga yetmagan bolalar manfaatlarini hisobga olib, ulushlar tengligidan chekinishga haqli.",
+     "3) Er va xotinning umumiy qarzlari to‘liq hajmda qarzni rasmiylashtirgan tarafga yuklanadi.",
+     "4) Er (xotin) oila manfaatiga zid ravishda boshqa shaxsga o‘tkazgan umumiy mol-mulk bo‘lishda hisobga olinadi.",
+     "5) Ulushlar tengligidan chekinishga faqat er-xotinning yozma kelishuvi bilan yo‘l qo‘yiladi."
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 3, 5",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 936,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 57-moddasi) Qarindoshlar va ular o‘rtasidagi qarindoshlik darajasini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Bola va uning otasi",
+     "Tug‘ishgan aka va singil",
+     "Amma va uning jiyani",
+     "Xolavachchalar"
+    ],
+    "right": [
+     "uchinchi daraja",
+     "birinchi daraja",
+     "to‘rtinchi daraja",
+     "ikkinchi daraja"
+    ]
+   }
+  },
+  {
+   "id": 984,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 52-moddasi) Sardor Dilnoza bilan ro‘yxatga olingan nikohda turgan holda Nilufar bilan ham nikohni ro‘yxatdan o‘tkazdi. Prokuror ikkinchi nikohni haqiqiy emas deb topish to‘g‘risida sudga murojaat qildi. Ish sudda ko‘rilayotgan paytda Sardor va Dilnozaning nikohdan ajralishi qayd etildi. Sud qanday qaror qabul qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nikohni Nilufar bilan ro‘yxatga olingan kundan boshlab haqiqiy deb topishga",
+     "Nikohni Sardorning oldingi nikohi tugagan paytdan boshlab haqiqiy deb topishga",
+     "Nikohni sudning hal qiluv qarori kuchga kirgan kundan haqiqiy deb topishga",
+     "Faqat nikohni tuzilgan vaqtidan boshlab haqiqiy emas deb topishga"
+    ]
+   }
+  },
+  {
+   "id": 990,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 17, 96, 152 va 155-moddalari) Yosh va unga bog‘liq huquqiy normani moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘n yosh",
+     "O‘n to‘rt yosh",
+     "O‘n besh yosh",
+     "Ellik yosh"
+    ],
+    "right": [
+     "bolaning o‘zi voyaga yetmagan bolaning ta’minoti uchun ota yoki onadan aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqli bo‘ladigan yosh",
+     "undan oshgan nikohlanuvchilar tibbiy ko‘rikdan faqat o‘z roziligi bilan o‘tadigan yosh",
+     "farzandlikka olinishi uchun bolaning roziligi talab qilinadigan yosh",
+     "farzandlikka oluvchi va farzandlikka olinuvchi yoshidagi eng kam farq (umumiy qoida)"
+    ]
+   }
+  },
+  {
+   "id": 993,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 70-moddasi) Bolaning ismi va familiyasini o‘zgartirish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) FHDY organi ota-onaning birgalikdagi arizasiga binoan bola o‘n olti yoshga to‘lguncha uning ismini o‘zgartirishga haqli.",
+     "2) Ota-ona alohida yashasa va bola bilan birga yashovchi ota (ona) bolaga o‘z familiyasini bermoqchi bo‘lsa, bu masalani sud hal qiladi.",
+     "3) Otalik qonuniy tartibda belgilanmagan bo‘lsa, vasiylik va homiylik organi bolaning familiyasini onaning murojaat qilgan davridagi familiyasiga almashtirishga ruxsat berishi mumkin.",
+     "4) O‘n yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi.",
+     "5) Ota ota-onalik huquqidan mahrum qilingan bo‘lsa ham, familiya masalasida uning fikrini hisobga olish shart."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 999,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 68-moddasi) Qaror qabul qilishga vakolatli organlar va mansabdor shaxslar bolaning manfaatlariga taalluqli masalani hal qilishda bolaning fikrini qaysi holatda ko‘rib chiqishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bola o‘n yoshga to‘lgan bo‘lsa",
+     "Bola o‘n to‘rt yoshga to‘lgan bo‘lsa",
+     "Yoshidan qat’i nazar",
+     "Bola yetti yoshga to‘lgan bo‘lsa"
+    ]
+   }
+  },
+  {
+   "id": 1002,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 40, 50, 80 va 87-moddalari) Harakat va qonunda belgilangan muddatni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Sud er-xotinga yarashish uchun tayinlashi mumkin bo‘lgan muhlat",
+     "Nikohni haqiqiy emas deb topish haqidagi qaror kuchga kirgach, undan ko‘chirmani FHDY organiga yuborish",
+     "Ota-onalik huquqidan mahrum qilish haqidagi qaror kuchga kirgach, uning ko‘chirmasini FHDY organiga yuborish",
+     "Bola zudlik bilan olingach, vasiylik va homiylik organining sudga da’vo bilan murojaat etishi"
+    ],
+    "right": [
+     "uch kun ichida",
+     "olti oygacha",
+     "yetti kun ichida",
+     "o‘n kun ichida"
+    ]
+   }
+  },
+  {
+   "id": 1029,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 54-moddasi) Kamol Toshkent shahrida doimiy ro‘yxatdan o‘tish maqsadida Zarina bilan nikohni qayd ettirdi, oila qurish niyati esa yo‘q edi. Zarina esa oila qurish maqsadida nikohga kirgan. Bu nikohni haqiqiy emas deb topishni kim talab qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuror",
+     "Prokuror va Zarina",
+     "Faqat Kamol va Zarina",
+     "Vasiylik organi va Kamol"
+    ]
+   }
+  },
+  {
+   "id": 1131,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 80-moddasi) Ota-onalik huquqidan mahrum qilish tartibi to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ota-onalik huquqidan mahrum qilish sud tartibida amalga oshiriladi.",
+     "2) Fuqarolar yig‘ini ota-onalik huquqidan mahrum qilish to‘g‘risida da’vo qo‘zg‘atishga haqli organlar qatorida ko‘rsatilgan.",
+     "3) Bunday ishlar prokuror hamda vasiylik va homiylik organi ishtirokida ko‘rib chiqiladi.",
+     "4) Sud ota-onaning harakatida jinoyat alomatlarini aniqlasa, bu haqda prokurorga xabar berishi shart.",
+     "5) Bolaning ta’minoti uchun aliment undirish masalasi alohida da’vo bo‘yicha boshqa ishda hal qilinadi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 4",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1135,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 205-moddasi) Bolaning tug‘ilishi fuqarolik holati dalolatnomalarini yozish organlarida qanday muddatda qayd etilishi lozim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n kun ichida",
+     "bir oy ichida",
+     "uch oy ichida",
+     "o‘n besh kun ichida"
+    ]
+   }
+  },
+  {
+   "id": 1147,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 13-moddasi) Alohida hollarda (homiladorlik, bola tug‘ilishi, bir tarafning kasalligi va boshqalar) nikoh ___ tuzilishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ariza berilgan kuni",
+     "ariza berilganidan uch kun o‘tib",
+     "ariza berilganidan o‘n kun o‘tib",
+     "ariza berilganidan bir hafta o‘tib"
+    ]
+   }
+  },
+  {
+   "id": 1187,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 23, 25 va 26-moddalari) Nikoh shartnomasi tuzilmagan er-xotinning quyidagi mol-mulklaridan qaysilari ularning umumiy birgalikdagi mulki hisoblanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Xotinga nikohgacha tegishli bo‘lgan kvartira.",
+     "2) Nikoh davrida erning ish haqi hisobiga olingan va uning nomiga rasmiylashtirilgan avtomobil.",
+     "3) Nikoh davrida xotinga onasi hadya qilgan tilla uzuk.",
+     "4) Nikoh davrida umumiy mablag‘ hisobiga olingan, xotin taqib yurgan qimmatbaho marjon.",
+     "5) Erning nikoh davrida olgan pensiyasi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "2, 3, 4",
+     "2, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1238,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 73-moddasi) Ota-onaning bolalarga ta’lim-tarbiya berishga oid huquq va majburiyatlari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ota-ona bolalarini tarbiyalashda vasiylik va homiylik organidan keyingi navbatdagi huquqqa ega.",
+     "2) Ota-ona o‘z bolalarini tarbiyalash huquqiga ega va tarbiyalashi shart.",
+     "3) Ota-ona o‘z bolalarini tarbiyalashda boshqa barcha shaxslarga nisbatan ustun huquqqa ega.",
+     "4) Ota-ona faqat bolalarining jismoniy kamoloti uchun javobgar.",
+     "5) Ota-ona bolalarining qonunchilikda belgilangan zarur darajada ta’lim olishini ta’minlashi shart."
+    ],
+    "options": [
+     "2, 3, 4",
+     "2, 3, 5",
+     "1, 2, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1270,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 15-moddasi) 17 yoshli Shahnoza homilador bo‘lib, 19 yoshli Jasur bilan nikohdan o‘tmoqchi. Nikoh yoshini kamaytirish masalasini kim hal qiladi va yosh ko‘pi bilan qanchaga kamaytirilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tuman (shahar) sudi — ko‘pi bilan ikki yilga",
+     "Tuman (shahar) hokimi — ko‘pi bilan bir yilga",
+     "Vasiylik va homiylik organi — ko‘pi bilan bir yilga",
+     "FHDY organi — ko‘pi bilan ikki yilga"
+    ]
+   }
+  },
+  {
+   "id": 1281,
+   "type": "case",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 110-moddasi) Sud aliment miqdorini belgilashda qanday yo‘l tutishi lozim?",
+   "context": "76 yoshli, mehnatga layoqatsiz va yordamga muhtoj Saodat opaning uchta voyaga yetgan, mehnatga layoqatli o‘g‘li bor: Akmal, Bobur va Sanjar. Ulardan hech biri onasiga ixtiyoriy ravishda moddiy yordam bermayapti. Saodat opa faqat Akmalga nisbatan aliment undirish to‘g‘risida sudga da’vo berdi.",
+   "payload": {
+    "options": [
+     "Faqat Akmalni hisobga oladi, chunki da’vo unga berilgan",
+     "Da’voni rad etadi, talab uchala o‘g‘ilga qo‘yilishi shart",
+     "Uch o‘g‘lining hammasini hisobga olishi shart",
+     "Saodat opa tanlagan bitta o‘g‘il hisobidan belgilaydi"
+    ]
+   }
+  },
+  {
+   "id": 1305,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 4-moddasi) O‘zbekiston Respublikasida oila, onalik, otalik va bolalik ___ himoyasidadir.",
+   "context": null,
+   "payload": {
+    "options": [
+     "jamiyat",
+     "davlat",
+     "mahalla",
+     "sud"
+    ]
+   }
+  },
+  {
+   "id": 1356,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 142-moddasi) Sudning hal qiluv qaroriga ko‘ra Rustam har oyda 1 500 000 so‘m aliment to‘lashi shart. U o‘z aybi bilan mart oyi uchun alimentni 20 kunga kechiktirdi. Aliment oluvchi foydasiga Rustamdan qancha neustoyka undiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "300 000 so‘m",
+     "3 000 so‘m",
+     "150 000 so‘m",
+     "30 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 1372,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 43-moddasi) Er-xotindan birining arizasiga ko‘ra nikohdan FHDY organida ajratish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Er (xotin) sud tomonidan bedarak yo‘qolgan deb topilgan bo‘lsa, ikkinchi tarafning arizasi bilan nikohdan FHDY organida ajratiladi.",
+     "2) Er (xotin) sud tomonidan muomala layoqati cheklangan deb topilgan bo‘lsa, ikkinchi tarafning arizasi bilan nikohdan FHDY organida ajratiladi.",
+     "3) Er (xotin) jinoyati uchun uch yildan kam bo‘lmagan muddatga ozodlikdan mahrum qilingan bo‘lsa ham shu tartib qo‘llaniladi.",
+     "4) Bu asoslar bo‘yicha ajratish faqat er-xotinning voyaga yetmagan bolalari bo‘lmaganda mumkin.",
+     "5) Bolalar haqida yoki umumiy mol-mulkni bo‘lish haqida nizo bo‘lsa, ular nikohdan sud tartibida ajratiladi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1381,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 27-moddasi) Nikohdan ajralgan er va xotinning umumiy mol-mulkni bo‘lish to‘g‘risidagi talablariga nisbatan qanday da’vo muddati qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir yillik da’vo muddati",
+     "Uch yillik da’vo muddati",
+     "Besh yillik da’vo muddati",
+     "Da’vo muddati qo‘llanilmaydi"
+    ]
+   }
+  },
+  {
+   "id": 1508,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 30 va 32-moddalari) Nikoh shartnomasini tuzish, o‘zgartirish va bekor qilish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Nikoh shartnomasi nikoh davlat ro‘yxatiga olinguniga qadar ham, nikoh davrida ham tuzilishi mumkin.",
+     "2) Nikoh ro‘yxatga olingunga qadar tuzilgan shartnoma notarial tasdiqlangan kundan kuchga kiradi.",
+     "3) Nikoh shartnomasi qanday shaklda tuzilgan bo‘lsa, uni o‘zgartirish yoki bekor qilish ham shunday shaklda amalga oshiriladi.",
+     "4) Er-xotindan biri nikoh shartnomasini bajarishdan bir tomonlama bosh tortishga haqli.",
+     "5) Nikoh tugatilgan paytdan shartnomaning amal qilishi tugaydi, nikohdan keyingi davr uchun nazarda tutilgan majburiyatlar bundan mustasno."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1528,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 51-moddasi) Nikoh yoshiga yetmagan shaxs bilan tuzilgan nikohni haqiqiy emas deb topish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Bunday nikoh nikoh yoshiga yetmay nikohga kirgan shaxsning manfaatlari talab qilgan hollarda haqiqiy emas deb topilishi mumkin.",
+     "2) Uni haqiqiy emas deb topishni prokuror ham talab qilishga haqli.",
+     "3) Ish hal qilinguncha er (xotin) nikoh yoshiga yetgan bo‘lsa, nikoh faqat prokurorning talabi bilan haqiqiy emas deb topilishi mumkin.",
+     "4) Bunday nikohni FHDY organi o‘z xulosasi bilan haqiqiy emas deb topadi.",
+     "5) Ish ko‘rilayotgan paytda er (xotin) hali nikoh yoshiga yetmagan bo‘lsa, ish vasiylik va homiylik organining ishtirokida ko‘rib chiqiladi."
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 3, 5",
+     "1, 2, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1563,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 23-moddasi) Malika nikoh davomida ishlamay, uy-ro‘zg‘or ishlari va bolalarni parvarish qilish bilan band bo‘ldi. Shu davrda eri Aziz o‘z ish haqi hisobiga uy sotib olib, uni o‘z nomiga rasmiylashtirdi. Nikoh shartnomasi tuzilmagan. Malikaning ushbu uyga nisbatan huquqi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Uyga nisbatan hech qanday huquqqa ega emas",
+     "Faqat uyning to‘rtdan bir qismiga huquqli",
+     "Uyga nisbatan Aziz bilan teng huquqqa ega",
+     "Faqat Aziz rozilik bersagina ulush oladi"
+    ]
+   }
+  },
+  {
+   "id": 1582,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 118-moddasi) Yordamga muhtoj sobiq er (xotin)ning yetarli mablag‘ga ega sobiq xotin (er)dan aliment talab qilish asosi va unga bog‘liq muddatni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Sobiq xotinning homiladorlik davri va o‘rtada bola tug‘ilgan kundan boshlab",
+     "Nikohdan ajralgunga qadar yoki ajralgan paytdan boshlab mehnatga layoqatsiz bo‘lib qolish",
+     "Uzoq nikohdan keyin nikohdan ajralgan paytdan boshlab pensiya yoshiga yetish",
+     "O‘rtadagi nogironligi bo‘lgan bolani parvarishlash"
+    ],
+    "right": [
+     "besh yil ichida",
+     "bola o‘n sakkiz yoshga to‘lguniga qadar",
+     "uch yil davomida",
+     "bir yil davomida"
+    ]
+   }
+  },
+  {
+   "id": 1628,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 203-moddasi) Fuqarolik holati dalolatnomalarini qayd etuvchi organlar to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Fuqarolik holati dalolatnomalari tuman va shaharlarda FHDY bo‘limlarida qayd etiladi.",
+     "2) Shaharcha, qishloq va ovullarda o‘limni fuqarolar yig‘ini raislari ham qayd etishi mumkin.",
+     "3) Shaharcha, qishloq va ovullarda nikoh tuzilishini ham fuqarolar yig‘ini raislari qayd etadi.",
+     "4) Chet elda yashovchi O‘zbekiston fuqarolarining fuqarolik holati dalolatnomalarini konsul qayd etadi.",
+     "5) Fuqarolar yig‘inlarining o‘limni ro‘yxatga olish borasidagi harakatlari prokuratura nazorati ostida bo‘ladi."
+    ],
+    "options": [
+     "2, 3, 4",
+     "2, 4, 5",
+     "1, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1669,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 71 va 72-moddalari) Ota-onalik huquqlarining tugashi va voyaga yetmagan ota-onaning huquqlari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ota-onalik huquqlari bolalar o‘n sakkiz yoshga to‘lganida tugaydi.",
+     "2) O‘zaro nikohda bo‘lmagan voyaga yetmagan ota-ona o‘n to‘rt yoshga to‘lishi bilan ota-onalik huquqlarini mustaqil amalga oshirishga haqli.",
+     "3) Bolaning vasiysi bilan voyaga yetmagan ota-ona o‘rtasidagi kelishmovchiliklarni sud hal etadi.",
+     "4) Voyaga yetmagan bola nikohga kirganda ham ota-onalik huquqlari tugaydi.",
+     "5) Voyaga yetmagan ota-ona o‘n olti yoshga yetgunga qadar bolaga vasiy tayinlanishi mumkin."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1700,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 154-moddasi) Farzandlikka olishda quyidagilardan qaysilari ustunlik huquqiga ega?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Turar joyidan qat’i nazar farzandlikka olinuvchining qarindoshlari.",
+     "2) Chet davlatda doimiy yashovchi chet el fuqarolari.",
+     "3) O‘gay ota va o‘gay ona.",
+     "4) Farzandlikka olinuvchi bola oilasida yashayotgan shaxs.",
+     "5) Bola tarbiyalanayotgan muassasa xodimlari."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1787,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 81-moddasi) Ota-onalik huquqidan mahrum qilinishi ota-onani o‘z bolasiga ___ berish majburiyatidan ozod qilmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ta’minot",
+     "tarbiya",
+     "ta’lim",
+     "maslahat"
+    ]
+   }
+  },
+  {
+   "id": 1832,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 39-moddasi) Aziz va Malikaning farzandi 2026-yil 15-mayda tug‘ildi. 2026-yil 20-sentabrda Aziz Malikaning roziligisiz nikohdan ajratish to‘g‘risida sudga da’vo arizasi bilan murojaat qilmoqchi. Aziz bunga haqlimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘q, bola uch yoshga to‘lgunga qadar bunga haqli emas",
+     "Yo‘q, bola bir yoshga to‘lgunga qadar bunga haqli emas",
+     "Ha, lekin faqat FHDY organi orqali ajralishi mumkin",
+     "Ha, sud faqat yarashish uchun muhlat tayinlay oladi"
+    ]
+   }
+  },
+  {
+   "id": 1834,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 116-moddasi) Voyaga yetmagan bolalariga aliment to‘lash haqidagi sudning hal qiluv qarorini bajarishdan bo‘yin tovlagan shaxsga nisbatan qanday choralar nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ma’muriy jarima va yozma ogohlantirish qo‘llaniladi",
+     "Ota-onalik huquqidan mahrum qilish yoki jinoiy javobgarlik",
+     "Faqat aliment qarzi uchun neustoyka undirilishi mumkin",
+     "Faqat ota-onalik huquqini cheklash va jarima qo‘llanadi"
+    ]
+   }
+  },
+  {
+   "id": 1837,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 50-moddasi) Nikohni haqiqiy emas deb topish qaysi tartibda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat sud tartibida",
+     "FHDY organi qarori bilan",
+     "Prokuror qarori bilan",
+     "Vasiylik organi qarori bilan"
+    ]
+   }
+  },
+  {
+   "id": 1883,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99 va 101-moddalari) Kelishuv bo‘lmaganda ota-onadan bolalar ta’minoti uchun sud tomonidan undiriladigan aliment miqdorini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Bir voyaga yetmagan bola uchun",
+     "Ikki voyaga yetmagan bola uchun",
+     "Uch va undan ortiq voyaga yetmagan bola uchun",
+     "Voyaga yetgan mehnatga layoqatsiz, yordamga muhtoj bola uchun"
+    ],
+    "right": [
+     "ish haqi va (yoki) boshqa daromadning yarmisi",
+     "har oyda pul bilan to‘lanadigan qat’iy summa",
+     "ish haqi va (yoki) boshqa daromadning to‘rtdan bir qismi",
+     "ish haqi va (yoki) boshqa daromadning uchdan bir qismi"
+    ]
+   }
+  },
+  {
+   "id": 1936,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 173-moddasi) Vasiylik ___ yoshga to‘lmagan yetim bolalarni va ota-onasining qaramog‘idan mahrum bo‘lgan bolalarni, shuningdek sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolarni himoya qilish maqsadida belgilanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n to‘rt",
+     "o‘n olti",
+     "o‘n",
+     "o‘n sakkiz"
+    ]
+   }
+  },
+  {
+   "id": 1994,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 16-moddasi) Quyidagi shaxslardan qaysilari o‘rtasida nikoh tuzishga yo‘l qo‘yilmaydi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Amakivachchalar.",
+     "2) Loaqal bittasi ro‘yxatga olingan boshqa nikohda turgan shaxslar.",
+     "3) Farzandlikka oluvchi va u farzandlikka olgan shaxs.",
+     "4) Loaqal bittasi sud tomonidan muomala layoqati cheklangan deb topilgan shaxslar.",
+     "5) Otasi bir, onasi boshqa bo‘lgan (o‘gay) aka va singil."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2006,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 147-moddasi) Sud tartibida undiriladigan aliment to‘lash qaysi hollarda tugatiladi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Aliment to‘lovchi yangi nikohga kirganda.",
+     "2) Bola voyaga yetganda.",
+     "3) Foydasiga aliment undirilayotgan bola farzandlikka olinganda.",
+     "4) Mehnatga layoqatsiz, yordamga muhtoj aliment oluvchi sobiq er (xotin) yangi nikohga kirganda.",
+     "5) Aliment to‘lovchi ishdan bo‘shaganda."
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2010,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 144-moddasi) Sudning hal qiluv qaroriga asosan qat’iy pul summasida undirilayotgan alimentlarni indeksatsiya qilish qonunchilik bilan belgilangan mehnatga haq to‘lashning ___ mutanosib ravishda amalga oshiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "eng kam miqdoriga",
+     "o‘rtacha miqdoriga",
+     "bazaviy hisoblash miqdoriga",
+     "eng kam iste’mol xarajatlariga"
+    ]
+   }
+  },
+  {
+   "id": 2032,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 174-moddasi) Voyaga yetmaganlarga nisbatan vasiylik va homiylik kimning qarori bilan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tuman (shahar) hokimining yoki uning o‘rinbosarining",
+     "“Inson” ijtimoiy xizmatlar markazi direktorining",
+     "Tuman (shahar) xalq ta’limi bo‘limi mudirining",
+     "Mahalla fuqarolar yig‘ini raisining"
+    ]
+   }
+  },
+  {
+   "id": 2037,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 109 va 113-moddalari) Voyaga yetgan bolalarning ota-onasiga ta’minot berish majburiyati to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Voyaga yetgan, mehnatga layoqatli bolalar mehnatga layoqatsiz, yordamga muhtoj ota-onasiga ta’minot berishi shart.",
+     "2) Ota-onaning davlat yoki nodavlat muassasasi qaramog‘ida ekanligi bolalarni bu majburiyatdan ozod qiladi.",
+     "3) Sud ota-onaning ota-onalik majburiyatini bajarishdan bo‘yin tovlaganini aniqlasa, bolalarni bu majburiyatdan ozod qilishi mumkin.",
+     "4) Voyaga yetgan bolalar faqat mehnatga layoqatli ota-onasiga ta’minot berishi shart."
+    ],
+    "options": [
+     "1, 3",
+     "1, 2",
+     "2, 4",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2047,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 212-moddasi) Alohida hollarda nikohni qayd etish qayerda amalga oshirilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla idorasida",
+     "Notarial idorada",
+     "Diniy muassasada",
+     "Kasalxona yoki uyda"
+    ]
+   }
+  },
+  {
+   "id": 2068,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 104-moddasi) Rustam Koreya Respublikasida ishlab, ish haqini AQSH dollarida oladi va undan sud qaroriga ko‘ra ikki farzandi uchun aliment undiriladi. Rustamning chet el valyutasidagi daromadi aliment hisoblash uchun qanday qilib so‘mga aylantiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud qarori chiqarilgan kundagi Markaziy bank rasmiy kursi bo‘yicha",
+     "Ish haqi hisoblangan oyning birinchi kunidagi tijorat banki kursi bo‘yicha",
+     "Aliment undiriladigan kunda amalda bo‘lgan Markaziy bank rasmiy kursi bo‘yicha",
+     "Aliment oluvchi tanlagan tijorat bankining sotish kursi bo‘yicha"
+    ]
+   }
+  },
+  {
+   "id": 2080,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99, 110 va 119-moddalari) Aliment miqdorining eng kam chegaralari to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Voyaga yetmagan har bir bola uchun undiriladigan aliment mehnatga haq to‘lash eng kam miqdorining 26,5 foizidan kam bo‘lmasligi kerak.",
+     "2) Voyaga yetgan, mehnatga layoqatli bolalardan ota-onaga undiriladigan aliment mehnatga haq to‘lash eng kam miqdorining 11,75 foizidan kam bo‘lmasligi kerak.",
+     "3) Er-xotin (sobiq er-xotin)dan sud tartibida undiriladigan aliment mehnatga haq to‘lash eng kam miqdorining 26,5 foizidan kam bo‘lmasligi kerak.",
+     "4) Er-xotin (sobiq er-xotin)ga aliment faqat ish haqining ulushi tarzida belgilanadi."
+    ],
+    "options": [
+     "1, 3",
+     "1, 2",
+     "2, 4",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2088,
+   "type": "case",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 13-moddasi) Aziza Davron sotib olgan uyni er-xotinning umumiy mulki sifatida bo‘lishni talab qila oladimi?",
+   "context": "Aziza va Davron faqat imom oldida nikoh o‘qitishdi, nikohni FHDY organida ro‘yxatdan o‘tkazishmadi. Ikki yil birga yashash davomida Davron o‘z mablag‘iga uy sotib oldi. Ular ajralishgach, Aziza uyning yarmini talab qilmoqda.",
+   "payload": {
+    "options": [
+     "Yo‘q, diniy rasm-rusum bo‘yicha tuzilgan nikoh huquqiy ahamiyatga ega emas",
+     "Ha, ikki guvoh ishtirok etgan diniy nikoh ham shunday huquq beradi",
+     "Ha, agar ularning birgalikdagi farzandi tug‘ilgan bo‘lsa",
+     "Ha, ikki yil birga yashash faktining o‘zi yetarli asos bo‘ladi"
+    ]
+   }
+  },
+  {
+   "id": 2104,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 82-moddasi) Bekzod 2023-yilda ota-onalik huquqidan mahrum qilingan. 2026-yilda u turmush tarzini o‘zgartirib, ota-onalik huquqini tiklash to‘g‘risida sudga da’vo berdi. Uning 11 yoshli o‘g‘li Sarvar bunga rozi emasligini bildirdi. Sud qanday yo‘l tutishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqni tiklaydi, chunki bola o‘n to‘rt yoshga to‘lmagan",
+     "Huquqni tiklaydi, agar vasiylik organi ijobiy xulosa bersa",
+     "Ishni bola o‘n to‘rt yoshga to‘lguncha to‘xtatib turadi",
+     "Tiklashga yo‘l qo‘ymaydi, chunki bolaning roziligi yo‘q"
+    ]
+   }
+  },
+  {
+   "id": 2146,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 4¹-moddasi) Karimovlar oilasida to‘rt farzand bor: 8, 12 va 16 yoshli bolalar hamda oliy ta’lim tashkilotida kunduzgi shaklda o‘qiyotgan 20 yoshli qiz. Ushbu oila ko‘p bolali oila hisoblanadimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘q, kunduzgi shaklda o‘qisa ham faqat 18 yoshgacha bolalar hisobga olinadi",
+     "Ha, kunduzgi ta’limdagi 22 yoshgacha farzand ham hisobga olinadi",
+     "Yo‘q, ko‘p bolali oila uchun beshta voyaga yetmagan bola bo‘lishi shart",
+     "Yo‘q, ta’limdagi farzand faqat o‘rta maxsus ta’limda o‘qisa hisobga olinadi"
+    ]
+   }
+  },
+  {
+   "id": 2157,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 25-moddasi) Nilufar nikohgacha o‘ziga tegishli bo‘lgan uyni eri Botir bilan nikoh davrida er-xotinning umumiy mablag‘lari hisobidan kapital ta’mirlab, qayta qurdi, natijada uyning qiymati ancha oshdi. Nikoh shartnomasi yo‘q. Nikohdan ajralishda bu uy qanday maqomga ega bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har qanday holatda Nilufarning o‘z mulki bo‘lib qoladi",
+     "Botirning o‘z mulki deb topiladi, chunki mablag‘ uniki",
+     "Ikkalasining birgalikdagi mulki deb topilishi mumkin",
+     "Faqat nikoh shartnomasi bo‘lsa umumiy mulk bo‘lishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 2172,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 31-moddasi) Nikoh shartnomasi er-xotin o‘rtasidagi shaxsiy ___ munosabatlarni, er-xotinning bolalarga nisbatan bo‘lgan huquq va majburiyatlarini tartibga solishni nazarda tuta olmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "nomulkiy",
+     "mulkiy",
+     "shartnomaviy",
+     "moliyaviy"
+    ]
+   }
+  },
+  {
+   "id": 2190,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 24-moddasi) Aziz nikoh davrida umumiy mablag‘ga olingan va o‘z nomiga rasmiylashtirilgan kvartirani xotini Malikaning notarial tasdiqlangan roziligisiz sotdi. Malika bitim tuzilganini 2026-yil 10-fevralda bildi. Malika bitimni sud tartibida haqiqiy emas deb topishni qaysi sanagacha talab qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 10-avgustgacha",
+     "2027-yil 10-fevralgacha",
+     "2029-yil 10-fevralgacha",
+     "2026-yil 10-maygacha"
+    ]
+   }
+  },
+  {
+   "id": 2204,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 42 va 218-moddalari) Er-xotinning o‘zaro roziligi bo‘lganda FHDY organida nikohdan ajratish to‘g‘risidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Bu tartib voyaga yetmagan bolalari bo‘lmagan, nikohdan ajratishga o‘zaro rozi er-xotinga nisbatan qo‘llaniladi.",
+     "2) Umumiy mol-mulkni bo‘lish yuzasidan nizo bo‘lsa, er-xotin yoki ulardan biri sudga murojaat etishga haqli.",
+     "3) Nikohdan ajralish ariza berilgan kundan boshlab bir oy o‘tgach qayd etiladi.",
+     "4) FHDY organi ariza berilgan kundan e’tiboran uch kundan kechiktirmay fuqarolar yig‘inining yarashtirish komissiyasini yozma xabardor qiladi.",
+     "5) Ariza beruvchilar o‘rtada mulkiy nizolari yo‘qligini tasdiqlashlari shart emas."
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2260,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 13-moddasi) Jasur va Gulnora nikohni ro‘yxatdan o‘tkazish uchun FHDY organiga ariza berishdi, biroq FHDY organi nikohni ro‘yxatga olishni rad etdi. Ular bu rad etish ustidan qayerga murojaat qilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuraturaga, sudga esa faqat prokuror orqali",
+     "Faqat fuqarolar yig‘iniga, keyin esa tuman hokimiga",
+     "Bevosita sudga yoki yuqori turuvchi organga",
+     "Faqat Adliya vazirligiga, sudga esa murojaat qilinmaydi"
+    ]
+   }
+  }
+ ]
+}

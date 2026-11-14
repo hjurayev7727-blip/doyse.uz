@@ -1,0 +1,1268 @@
+{
+ "batch": 69,
+ "questions": [
+  {
+   "id": 2174,
+   "type": "open",
+   "stem": "«Senzuraga yo‘l qo‘yilmaydi» qoidasi nechanchi moddada?",
+   "context": null,
+   "payload": {
+    "kind": "article"
+   },
+   "answer": {
+    "show": "82-modda",
+    "accepted": [
+     "82"
+    ]
+   },
+   "explanation": "82-modda: senzura taqiqlanadi, OAV faoliyatiga to‘sqinlik javobgarlikka sabab bo‘ladi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2259,
+   "type": "open",
+   "stem": "Prezident va vakillik organlariga saylov qaysi oyda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Oktabr (uchinchi o‘n kunlikning birinchi yakshanbasi)",
+    "accepted": [
+     "oktabr",
+     "oktyabr"
+    ]
+   },
+   "explanation": "128-modda: vakolat muddati tugaydigan yilda — oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 128-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2269,
+   "type": "open",
+   "stem": "O‘zbekiston Respublikasining davlat tili o‘zbek tili ekani nechanchi moddada mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "kind": "article"
+   },
+   "answer": {
+    "show": "4-modda",
+    "accepted": [
+     "4"
+    ]
+   },
+   "explanation": "4-modda: davlat tili — o‘zbek tili; boshqa millat va elatlarning tillari, urf-odatlari hurmat qilinadi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2274,
+   "type": "open",
+   "stem": "Prezidentlikka nomzod saylovgacha O‘zbekistonda kamida necha yil muqim yashagan bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "10",
+    "accepted": [
+     "10"
+    ]
+   },
+   "explanation": "106-modda: bevosita saylovgacha kamida o‘n yil.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 106-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2316,
+   "type": "open",
+   "stem": "Saylov huquqiga ega kamida necha nafar fuqaro qonunchilik taklifini Qonunchilik palatasiga kiritishga haqli?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "100 000",
+    "accepted": [
+     "100000"
+    ]
+   },
+   "explanation": "98-modda: yuz ming nafardan kam bo‘lmagan fuqarolar.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 98-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2394,
+   "type": "ordering",
+   "stem": "Bosh vazir tayinlanishi bosqichlarini tartiblang",
+   "context": null,
+   "payload": {
+    "items": [
+     "Deputatlar umumiy sonining yarmidan ko‘pi ovoz beradi",
+     "Palata 10 kun ichida ko‘rib chiqadi",
+     "Prezident lavozimga tayinlaydi",
+     "Prezident partiya fraksiyalari bilan maslahatlashadi",
+     "Nomzod Qonunchilik palatasiga taqdim etiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     4,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "118-modda. Nomzod uch marta rad etilsa — Prezident Bosh vazirni o‘zi tayinlaydi va palatani tarqatib yuborishga haqli.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2413,
+   "type": "open",
+   "stem": "Soliqlarni joriy qilish huquqi qaysi organga tegishli?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Oliy Majlis",
+    "accepted": [
+     "oliy majlis",
+     "oliy majlisga",
+     "parlament"
+    ]
+   },
+   "explanation": "Yagona soliq tizimi amal qiladi; soliqlarni joriy qilish huquqi Oliy Majlisga tegishli (93-modda 11-band ham shuni tasdiqlaydi).",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, XXVI bob (Moliya, pul va bank tizimi)",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2434,
+   "type": "open",
+   "stem": "O‘zbekiston fuqarolari necha yoshdan saylash huquqiga ega?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "18",
+    "accepted": [
+     "18"
+    ]
+   },
+   "explanation": "128-modda: o‘n sakkiz yoshga to‘lgan fuqarolar.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 128-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2457,
+   "type": "open",
+   "stem": "Konstitutsiyaning birinchi bo‘limi qanday nomlanadi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "«Asosiy prinsiplar»",
+    "accepted": [
+     "asosiy prinsiplar",
+     "asosiy prinsip",
+     "asosiy tamoyillar"
+    ]
+   },
+   "explanation": "I bo‘lim «Asosiy prinsiplar» (1–18-moddalar): davlat suvereniteti, xalq hokimiyatchiligi, Konstitutsiya va qonun ustunligi, tashqi siyosat boblari.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, I bo‘lim",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2515,
+   "type": "open",
+   "stem": "Aybsizlik prezumpsiyasi Konstitutsiyaning nechanchi moddasida belgilangan?",
+   "context": null,
+   "payload": {
+    "kind": "article"
+   },
+   "answer": {
+    "show": "28-modda",
+    "accepted": [
+     "28"
+    ]
+   },
+   "explanation": "28-modda: ayb oshkora sud muhokamasida isbotlanmaguncha shaxs aybsiz hisoblanadi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2553,
+   "type": "open",
+   "stem": "Davlat hokimiyatining qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipi nechanchi moddada?",
+   "context": null,
+   "payload": {
+    "kind": "article"
+   },
+   "answer": {
+    "show": "11-modda",
+    "accepted": [
+     "11"
+    ]
+   },
+   "explanation": "11-modda — hokimiyatlar bo‘linishi prinsipi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2556,
+   "type": "open",
+   "stem": "Oliy Majlis Qonunchilik palatasi nechta deputatdan iborat?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "150",
+    "accepted": [
+     "150"
+    ]
+   },
+   "explanation": "92-modda: Qonunchilik palatasi qonunga muvofiq saylanadigan bir yuz ellik deputatdan iborat.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 92-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2570,
+   "type": "open",
+   "stem": "Senat majlislari yiliga kamida necha marta o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3",
+    "accepted": [
+     "3"
+    ]
+   },
+   "explanation": "96-modda: zaruratga qarab, lekin yiliga kamida uch marta.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 96-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2603,
+   "type": "open",
+   "stem": "Qonunchilik palatasi Bosh vazir nomzodini taqdimnoma kiritilgan kundan necha kun ichida ko‘rib chiqadi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "10",
+    "accepted": [
+     "10"
+    ]
+   },
+   "explanation": "118-modda: o‘n kun ichida; deputatlar umumiy sonining yarmidan ko‘pi ovoz bersa ma’qullanadi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 118-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2620,
+   "type": "open",
+   "stem": "Xotin-qizlar va erkaklar teng huquqliligi alohida qaysi moddada mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "kind": "article"
+   },
+   "answer": {
+    "show": "58-modda",
+    "accepted": [
+     "58"
+    ]
+   },
+   "explanation": "58-modda — joriy tahrirda alohida modda sifatida kiritilgan.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2681,
+   "type": "open",
+   "stem": "Shaxs sudning qarorisiz necha soatdan ortiq ushlab turilishi mumkin emas?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "48",
+    "accepted": [
+     "48"
+    ]
+   },
+   "explanation": "27-modda: sud qarorisiz 48 soatdan ortiq ushlab turish mumkin emas.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 27-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2721,
+   "type": "open",
+   "stem": "Qonunlarning aniq va bir xilda bajarilishi ustidan nazoratni kim amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Bosh prokuror va unga bo‘ysunuvchi prokurorlar",
+    "accepted": [
+     "bosh prokuror",
+     "prokuratura",
+     "prokurorlar",
+     "prokuror",
+     "bosh prokuratura"
+    ]
+   },
+   "explanation": "143-modda: O‘zbekiston Respublikasi Bosh prokurori va unga bo‘ysunuvchi prokurorlar.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 143-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2746,
+   "type": "open",
+   "stem": "O‘zbekiston tarkibiga kiruvchi suveren respublika qaysi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Qoraqalpog‘iston Respublikasi",
+    "accepted": [
+     "qoraqalpog‘iston",
+     "qoraqalpog‘iston respublikasi",
+     "qoraqalpoq"
+    ]
+   },
+   "explanation": "85-modda: suveren Qoraqalpog‘iston Respublikasi O‘zbekiston tarkibiga kiradi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 85-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2790,
+   "type": "open",
+   "stem": "Konstitutsiyaga ko‘ra davlat hokimiyatining birdan-bir manbai kim?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Xalq",
+    "accepted": [
+     "xalq",
+     "o‘zbekiston xalqi"
+    ]
+   },
+   "explanation": "7-modda: xalq davlat hokimiyatining birdan-bir manbaidir.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2887,
+   "type": "open",
+   "stem": "O‘lim jazosi taqiqlanishi Konstitutsiyaning nechanchi moddasida mustahkamlangan?",
+   "context": null,
+   "payload": {
+    "kind": "article"
+   },
+   "answer": {
+    "show": "25-modda",
+    "accepted": [
+     "25"
+    ]
+   },
+   "explanation": "25-modda — yashash huquqi; o‘lim jazosi taqiqlanadi.",
+   "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": true
+  },
+  {
+   "id": 2996,
+   "type": "ordering",
+   "stem": "Qonun qabul qilish bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Senat 60 kun ichida ko‘rib chiqadi va ma’qullaydi",
+     "Qonun loyihasi Qonunchilik palatasiga kiritiladi",
+     "Qonun 10 kun ichida Senatga yuboriladi",
+     "Qonunchilik palatasi qonunni qabul qiladi",
+     "Prezident imzolaydi va e’lon qiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     3,
+     2,
+     0,
+     4
+    ]
+   },
+   "explanation": "99-moddadagi ketma-ketlik. Senat 60 kun ichida qaror qabul qilmasa, qonun bevosita Prezidentga yuboriladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 1,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Konstitutsiyasi",
+   "lockType": false
+  },
+  {
+   "id": 2788,
+   "type": "ordering",
+   "stem": "Davlat ramzlarini qabul qilingan sanasi bo‘yicha tartiblang (eng eskisi birinchi)",
+   "context": null,
+   "payload": {
+    "items": [
+     "Konstitutsiya — 1992-yil 8-dekabr",
+     "Davlat gerbi — 1992-yil 2-iyul",
+     "Davlat madhiyasi — 1992-yil 10-dekabr",
+     "Davlat bayrog‘i — 1991-yil 18-noyabr"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     1,
+     0,
+     2
+    ]
+   },
+   "explanation": "Madhiya Konstitutsiyadan atigi ikki kun keyin qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 2,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat bayrog‘i to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2610,
+   "type": "ordering",
+   "stem": "Gerb unsurlarini yuqoridan pastga tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Vodiy manzarasi — quyosh, tog‘lar va daryolar",
+     "“O‘ZBEKISTON” yozuvli lenta",
+     "Humo qushi qanotlari",
+     "Sakkiz qirrali yulduz (yarim oy va yulduz bilan)"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "Gerb kompozitsiyasi yuqoridan pastga shu tartibda quriladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 3,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat gerbi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2412,
+   "type": "ordering",
+   "stem": "1991–1992-yillardagi davlat qurilishi voqealarini tartibga soling",
+   "context": null,
+   "payload": {
+    "items": [
+     "Konstitutsiya va madhiya qabul qilindi — 8 va 10-dekabr",
+     "Mustaqillik e’lon qilindi — 1991-yil 31-avgust",
+     "Davlat bayrog‘i qabul qilindi — 18-noyabr",
+     "Davlat gerbi qabul qilindi — 1992-yil 2-iyul"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "Mustaqillikdan keyingi 16 oy ichida barcha davlat ramzlari va Konstitutsiya qabul qilingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 4,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining Davlat madhiyasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1485,
+   "type": "ordering",
+   "stem": "Diniy tashkilot tashkil etish bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Ro‘yxatdan o‘tkazuvchi organ bir oy ichida ko‘rib chiqadi va qaror qabul qiladi",
+     "Olti oy ichida ro‘yxatdan o‘tkazish to‘g‘risida elektron murojaat yuboriladi",
+     "Ta’sis yig‘ilishi (konferensiyasi) chaqiriladi, ustav qabul qilinadi va rahbar organlar tuziladi",
+     "Kamida 50 nafar, 18 yoshga to‘lgan fuqarolardan tashabbuskor guruh shakllanadi"
+    ]
+   },
+   "answer": {
+    "order": [
+     3,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "Ro‘yxatdan o‘tmagan diniy tashkilot faoliyat yurita olmaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "practice",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2863,
+   "type": "ordering",
+   "stem": "Siyosiy partiya tashkil etish bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Bir oy ichida hujjatlar Adliya vazirligiga topshiriladi va ro‘yxatga olinadi",
+     "Kamida 50 kishidan iborat tashabbuskorlar tashkiliy qo‘mita tuzadi",
+     "Ta’sis s’ezdi chaqirilib, ustav va dastur qabul qilinadi",
+     "Kamida 8 hududdan 20 000 fuqaro imzosi yig‘iladi",
+     "Tashkiliy qo‘mita 7 kun ichida Adliya vazirligiga xabar qiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     4,
+     3,
+     2,
+     0
+    ]
+   },
+   "explanation": "Diqqat: tashkiliy qo‘mita imzo yig‘ishdan OLDIN tuziladi va u haqda vazirlikka xabar beriladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "practice",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 511,
+   "type": "ordering",
+   "stem": "Bosh vazirni tayinlash bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Prezident Bosh vazirni tayinlaydi",
+     "Deputatlar sonining yarmidan ko‘pi ovoz beradi",
+     "Prezident barcha fraksiyalar bilan maslahatlashadi",
+     "Palata 10 kun ichida nomzodni ko‘rib chiqadi",
+     "Bir oy ichida nomzodni Qonunchilik palatasiga taqdim etadi"
+    ]
+   },
+   "answer": {
+    "order": [
+     2,
+     4,
+     3,
+     1,
+     0
+    ]
+   },
+   "explanation": "7-moddadagi ketma-ketlik. Uch marta rad etilsa — Prezident o‘zi tayinlaydi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 620,
+   "type": "ordering",
+   "stem": "Advokat maqomini olish bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Malaka komissiyasi qaror qabul qiladi",
+     "3 oy ichida adliya organiga murojaat qilinadi",
+     "Malaka imtihoni topshiriladi",
+     "2 ish kuni ichida guvohnoma beriladi va advokat maqomi olinadi",
+     "Advokatlik tuzilmasida kamida 3 oy stajirovka o‘tiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     2,
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "3¹-moddadagi ketma-ketlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2749,
+   "type": "ordering",
+   "stem": "Byudjet jarayoni bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Loyiha 1-noyabrgacha Oliy Majlisga taqdim etiladi",
+     "Byudjet ijro etiladi",
+     "Hisob palatasi ijro ustidan nazoratni amalga oshiradi",
+     "Oliy Majlis ko‘rib chiqadi va qonun shaklida tasdiqlaydi",
+     "Vazirlar Mahkamasi loyihani tayyorlaydi"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     0,
+     3,
+     1,
+     2
+    ]
+   },
+   "explanation": "60 va 75-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 185,
+   "type": "ordering",
+   "stem": "Vorislik jarayonini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Vasiyatnoma bor-yo‘qligi aniqlanadi",
+     "Meros qoldiruvchi vafot etadi — meros ochiladi",
+     "Merosga bo‘lgan huquq guvohnomasi beriladi",
+     "Majburiy ulush hisoblanadi",
+     "Merosxo‘rlar notariusga murojaat qiladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     4,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "1115–1146-moddalar va notariat qonunchiligi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1323,
+   "type": "ordering",
+   "stem": "Fuqarolikka qabul qilish jarayonini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Iltimosnoma Prezident nomiga ichki ishlar organi orqali beriladi",
+     "Hujjatlar 3 ish kuni ichida tekshiriladi",
+     "Shaxsga 15 kun ichida xabar beriladi",
+     "Prezident farmoni qabul qilinadi",
+     "Talabnoma 1 oy ichida ko‘rib chiqilib xulosa tayyorlanadi"
+    ]
+   },
+   "answer": {
+    "order": [
+     0,
+     1,
+     4,
+     3,
+     2
+    ]
+   },
+   "explanation": "37 va 40-moddalardagi ketma-ketlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 11,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1706,
+   "type": "ordering",
+   "stem": "Jinoiy ish yuritish bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Dastlabki tergov",
+     "Tergovgacha tekshiruv",
+     "Ayblov xulosasi tuzilishi",
+     "Hukmni ijro etish",
+     "Birinchi instansiya sudi",
+     "Apellyatsiya",
+     "Kassatsiya"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     0,
+     2,
+     4,
+     5,
+     6,
+     3
+    ]
+   },
+   "explanation": "JPK tuzilmasidagi yettita bosqich.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 812,
+   "type": "ordering",
+   "stem": "Mehnat munosabatlari bosqichlarini to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Sinov muddati belgilanishi mumkin (2 oygacha)",
+     "Ish beruvchi bilan kelishuvga erishish",
+     "Ishga qabul qilish to‘g‘risida buyruq chiqariladi",
+     "Mehnat daftarchasiga yozuv kiritiladi",
+     "Yozma mehnat shartnomasi ikki nusxada tuziladi"
+    ]
+   },
+   "answer": {
+    "order": [
+     1,
+     4,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "Mehnat kodeksining ishga qabul qilish bo‘limi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 82,
+   "type": "open",
+   "stem": "Vazirlar Mahkamasining qarorini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Bosh vazir",
+    "accepted": [
+     "bosh vazir",
+     "o‘zbekiston respublikasi bosh vaziri",
+     "bosh vaziri"
+    ]
+   },
+   "explanation": "36-modda: VM qarori — Bosh vazir; qonun — Prezident; palata qarorlari — Spiker va Senat Raisi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 222,
+   "type": "open",
+   "stem": "6-moddaga ko‘ra normativ-huquqiy hujjatlarning nechta turi bor?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "7",
+    "accepted": [
+     "7"
+    ]
+   },
+   "explanation": "Konstitutsiya; qonunlar; Oliy Majlis palatalari qarorlari; Prezident farmon va qarorlari; VM qarorlari; vazirlik va idoralar buyruq va qarorlari; mahalliy hokimiyat qarorlari — 7 tur.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 436,
+   "type": "open",
+   "stem": "Vazirlik va idoralar NHH ni qabul qilingan kundan necha kun ichida davlat ro‘yxatidan o‘tkazish uchun Adliyaga topshiradi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "10",
+    "accepted": [
+     "10"
+    ]
+   },
+   "explanation": "37-modda: 10 kun ichida; ro‘yxatdan o‘tmagan hujjat huquqiy oqibatga olib kelmaydi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 37-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 559,
+   "type": "ordering",
+   "stem": "NHH loyihasi ustidagi ishlarni to‘g‘ri tartibda joylashtiring",
+   "context": null,
+   "payload": {
+    "items": [
+     "Tashabbus qilish va ishchi guruh tuzish",
+     "Jamoatchilik muhokamasi portalida e’lon qilish",
+     "Manfaatdor organlar bilan kelishish",
+     "Loyiha matnini tayyorlash",
+     "Loyihani tayyorlashni rejalashtirish",
+     "Adliya vazirligining huquqiy ekspertizasi",
+     "Rasmiy e’lon qilish va kuchga kirish",
+     "Organga kiritish va qabul qilish"
+    ]
+   },
+   "answer": {
+    "order": [
+     4,
+     0,
+     3,
+     1,
+     2,
+     5,
+     7,
+     6
+    ]
+   },
+   "explanation": "Qonunning 3–6-boblaridagi umumiy ketma-ketlik.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 695,
+   "type": "open",
+   "stem": "NHH loyihasi jamoatchilik muhokamasi portalida kamida necha kun turadi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "15",
+    "accepted": [
+     "15"
+    ]
+   },
+   "explanation": "24-modda: portal muhokamasi — kamida 15 kun.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 746,
+   "type": "open",
+   "stem": "NHH bilan tasdiqlanishi mumkin bo‘lgan hujjatlar (nizom, qoidalar va b.) nechta tur?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "8",
+    "accepted": [
+     "8"
+    ]
+   },
+   "explanation": "Nizom, qoidalar, yo‘riqnoma, reglament, strategiya, konsepsiya, doktrina, dastur (yo‘l xaritasi) — 8 tur.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 758,
+   "type": "open",
+   "stem": "Xalq deputatlari viloyat, tuman Kengashi qarorlari loyihalari hududiy Adliya tomonidan necha ish kunida ekspertizadan o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2",
+    "accepted": [
+     "2"
+    ]
+   },
+   "explanation": "28-modda: Kengash qarorlari — 2 ish kuni; hokim qarorlari — 5 ish kuni.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 28-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1130,
+   "type": "open",
+   "stem": "Qonun loyihasi kiritilganda xalqaro hujjatlar va xorijiy qonunchilik bilan qanday jadval tayyorlanishi shart?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Tahliliy qiyosiy jadval",
+    "accepted": [
+     "qiyosiy jadval",
+     "tahliliy qiyosiy jadval",
+     "qiyosiy",
+     "tahliliy qiyosiy"
+    ]
+   },
+   "explanation": "32-modda: tahliliy qiyosiy jadvalsiz kiritilgan qonun loyihasi ko‘rib chiqilmaydi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 32-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1198,
+   "type": "open",
+   "stem": "Vazirlik va idoralar NHH larini ekspertiza va davlat ro‘yxatidan o‘tkazish muddati necha kun?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "30",
+    "accepted": [
+     "30"
+    ]
+   },
+   "explanation": "28-modda: 30 kun, zarur bo‘lsa +15 kungacha uzaytiriladi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 28-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1387,
+   "type": "open",
+   "stem": "Qonunchilik palatasi qarorining rasmiy matnini kim imzolaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Spiker",
+    "accepted": [
+     "spiker",
+     "spikeri",
+     "qonunchilik palatasi spikeri"
+    ]
+   },
+   "explanation": "36-modda: Qonunchilik palatasi qarori — Spiker; Senat qarori — Senat Raisi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 36-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1517,
+   "type": "open",
+   "stem": "Huquqiy ekspertizadan tashqari yana qaysi ekspertiza majburiy?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Korrupsiyaga qarshi ekspertiza",
+    "accepted": [
+     "korrupsiyaga qarshi",
+     "korrupsiyaga qarshi ekspertiza",
+     "antikorrupsion",
+     "korrupsiya"
+    ]
+   },
+   "explanation": "25-modda: majburiy — huquqiy va korrupsiyaga qarshi ekspertiza; qolganlari ixtiyoriy.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1550,
+   "type": "open",
+   "stem": "Konstitutsiya va qonunlar normalarini rasmiy sharhlash qaysi organ vakolatiga kiradi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Konstitutsiyaviy sud",
+    "accepted": [
+     "konstitutsiyaviy sud",
+     "konstitutsiyaviy sudi",
+     "konstitutsiya sudi"
+    ]
+   },
+   "explanation": "55-modda: Konstitutsiya va qonunlar — Konstitutsiyaviy sud; palata qarorlari — tegishli palata; qonunosti hujjatlar — ularni qabul qilgan organ.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 55-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1671,
+   "type": "open",
+   "stem": "Mamlakat yoki muhim tarmoqlarni o‘rta va uzoq muddatli istiqbolda rivojlantirish yo‘nalishlarini qaysi hujjat belgilaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Strategiya",
+    "accepted": [
+     "strategiya",
+     "strategiyasi"
+    ]
+   },
+   "explanation": "Strategiya — o‘rta va uzoq muddatli rivojlantirishning eng asosiy yo‘nalishlari.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1984,
+   "type": "open",
+   "stem": "NHH larni qo‘llashning aniqlashtiruvchi jihatlarini qaysi hujjat belgilaydi?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Yo‘riqnoma",
+    "accepted": [
+     "yo‘riqnoma",
+     "yo‘riqnomasi"
+    ]
+   },
+   "explanation": "Yo‘riqnoma — NHH larni qo‘llashning aniqlashtiruvchi jihatlarini belgilaydi.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 1990,
+   "type": "open",
+   "stem": "Qonun kuchga kirganidan necha yil o‘tgach uning tartibga solish ta’sirini baholash o‘tkazilishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5",
+    "accepted": [
+     "5"
+    ]
+   },
+   "explanation": "35-modda: 5 yil o‘tgach (TSB).",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 35-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2138,
+   "type": "open",
+   "stem": "NHH loyihasini tayyorlash muddati kamida necha oy?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2",
+    "accepted": [
+     "2"
+    ]
+   },
+   "explanation": "21-modda: loyiha tayyorlash muddati 2 oydan kam bo‘lishi mumkin emas.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 2168,
+   "type": "open",
+   "stem": "Tadbirkorlikka yangi majburiyat yoki javobgarlik joriy etuvchi NHH rasmiy e’lon qilingandan kamida necha oydan keyin kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3",
+    "accepted": [
+     "3"
+    ]
+   },
+   "explanation": "40-modda: kamida 3 oydan keyin.",
+   "source_note": "«Normativ-huquqiy hujjatlar to‘g‘risida»gi qonun, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 19,
+   "pool": "practice",
+   "doc": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi qonun",
+   "lockType": true
+  }
+ ]
+}

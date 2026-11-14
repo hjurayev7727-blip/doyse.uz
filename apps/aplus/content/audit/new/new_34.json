@@ -1,0 +1,904 @@
+{
+ "doc": 34,
+ "items": [
+  {
+   "key": "34-001",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolarning o‘zini o‘zi boshqarish huquqiga oid qaysi fikrlar TO‘G‘RI? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Fuqarolar bu huquqni fuqarolar yig‘inlari (fuqarolar vakillarining yig‘ilishlari) orqali amalga oshiradi.",
+      "2) Fuqarolar jinsi, irqi, millati, tili, dini, e’tiqodidan qat’i nazar o‘zini o‘zi boshqarishda teng huquqlarga ega.",
+      "3) Fuqarolarning o‘zini o‘zi boshqarishga doir huquqlarini tuman hokimi qarori bilan vaqtincha cheklash mumkin.",
+      "4) Davlat organlarining mansabdor shaxslari zarur hollarda fuqarolar yig‘ini faoliyatiga aralashishga haqli.",
+      "5) Bu huquq shaharchalar, qishloqlar, ovullar hamda shaharlardagi mahallalarda amalga oshiriladi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: «Fuqarolarning o‘zini o‘zi boshqarishga doir huquqlarini cheklash taqiqlanadi» va «…faoliyatiga davlat organlarining va ular mansabdor shaxslarining aralashuviga yo‘l qo‘yilmaydi». 1, 2 va 5-fikrlar moddaning birinchi va ikkinchi qismlarini aynan aks ettiradi. 3-fikr xato: huquqlarni cheklash, jumladan hokim qarori bilan ham, taqiqlangan. 4-fikr xato: davlat mansabdor shaxslarining aralashuviga hech qanday holatda yo‘l qo‘yilmaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 4-modda: «Fuqarolarning o‘zini o‘zi boshqarishga doir huquqlarini cheklash taqiqlanadi. Fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatiga davlat organlarining va ular mansabdor shaxslarining aralashuviga yo‘l qo‘yilmaydi.»"
+  },
+  {
+   "key": "34-002",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘ini to‘g‘risidagi nizomga oid qaysi fikrlar TO‘G‘RI? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Fuqarolar yig‘ini o‘zi tasdiqlagan nizom asosida faoliyat yuritadi.",
+      "2) Fuqarolar yig‘ini to‘g‘risidagi namunaviy nizom tuman (shahar) hokimi tomonidan tasdiqlanadi.",
+      "3) Nizomda fuqarolar yig‘ini faoliyatining iqtisodiy asosi ko‘rsatilishi kerak.",
+      "4) Nizomda qonunchilikka zid bo‘lmagan boshqa ma’lumotlar ham bo‘lishi mumkin.",
+      "5) Nizomda yig‘in raisining oylik ish haqi miqdori albatta ko‘rsatilishi kerak."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "10-modda: «Fuqarolar yig‘ini o‘zi tasdiqlagan nizom asosida faoliyat yuritadi»; majburiy ma’lumotlar qatorida «fuqarolar yig‘ini faoliyatining iqtisodiy asosi» bor; nizomda «qonunchilikka zid bo‘lmagan boshqa ma’lumotlar ham bo‘lishi mumkin». 2-fikr xato: namunaviy nizomni hokim emas, Vazirlar Mahkamasi tasdiqlaydi. 5-fikr xato: raisning ish haqi miqdori nizomning majburiy ma’lumotlari ro‘yxatida yo‘q.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 10-modda: «Fuqarolar yig‘ini o‘zi tasdiqlagan nizom asosida faoliyat yuritadi… fuqarolar yig‘ini faoliyatining iqtisodiy asosi… Fuqarolar yig‘ini to‘g‘risidagi namunaviy nizom O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tasdiqlanadi.»"
+  },
+  {
+   "key": "34-003",
+   "new": {
+    "type": "single",
+    "stem": "Favqulodda holat joriy etilgan hududda shu holat amal qiladigan davrda fuqarolar yig‘inining vakolatlarini to‘liq yoki qisman to‘xtatib turish qaysi hujjatda nazarda tutilishi mumkin? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10¹-moddasi)",
+    "payload": {
+     "options": [
+      "Prezidentning favqulodda holat to‘g‘risidagi farmonida",
+      "Vazirlar Mahkamasining favqulodda vaziyatlar bo‘yicha qarorida",
+      "viloyat hokimining hududiy kengash taqdimiga ko‘ra qarorida",
+      "xalq deputatlari tuman Kengashining sessiya qarorida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "10¹-modda: «O‘zbekiston Respublikasi Prezidentining favqulodda holatni joriy etish to‘g‘risidagi farmonida… fuqarolar yig‘inining vakolatlarini to‘liq yoki qisman to‘xtatib turish nazarda tutilishi mumkin». Qonun bu vakolatni faqat Prezident farmoniga bog‘laydi. Vazirlar Mahkamasi qarori, viloyat hokimi qarori yoki tuman Kengashi qarori bilan yig‘in vakolatlarini to‘xtatib turish nazarda tutilmagan; bu 4-moddadagi aralashuv taqiqiga ham zid bo‘lardi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 10¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 10¹-modda: «O‘zbekiston Respublikasi Prezidentining favqulodda holatni joriy etish to‘g‘risidagi farmonida favqulodda holat joriy etilgan hududda favqulodda holatning amal qilish davrida fuqarolar yig‘inining vakolatlarini to‘liq yoki qisman to‘xtatib turish nazarda tutilishi mumkin.»"
+  },
+  {
+   "key": "34-004",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘inining vakolatlariga oid qaysi fikrlar TO‘G‘RI? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Fuqarolar yig‘ini uchastka saylov komissiyasi a’zolarini o‘zi tayinlaydi.",
+      "2) Fuqarolar yig‘ini har chorakda kamida bir marta hududdagi ta’lim muassasalari rahbarlarining hisobotlarini eshitadi.",
+      "3) Fuqarolar yig‘ini har chorakda tuman (shahar) ijro etuvchi hokimiyat organi rahbarining yig‘in faoliyati sohasiga kiruvchi masalalar yuzasidan hisobotini eshitadi.",
+      "4) Fuqarolar yig‘ini saylov komissiyalariga kuzatuvchilar yuborish huquqiga ega emas.",
+      "5) Fuqarolar yig‘ini xalq deputatlari tuman Kengashiga saylov o‘tkazuvchi okrug saylov komissiyalari a’zolari nomzodlari bo‘yicha tavsiyalar taqdim etadi."
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: fuqarolar yig‘ini «har chorakda kamida bir marta… hududdagi ta’lim muassasalari rahbarlarining hisobotlarini eshitadi», «har chorakda… tumanlar va shaharlar ijro etuvchi hokimiyat organlari rahbarlarining… hisobotlarini eshitadi» va okrug saylov komissiyalari a’zolari nomzodlari bo‘yicha tavsiyalar taqdim etadi. 1-fikr xato: yig‘in uchastka komissiyasi a’zoligiga nomzodlarni tuman Kengashi majlisida muhokama qilish uchun faqat taqdim etadi, o‘zi tayinlamaydi. 4-fikr xato: yig‘in saylov komissiyalariga o‘zini o‘zi boshqarish organlaridan kuzatuvchilar yuboradi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 11-modda: «xalq deputatlari tuman, shahar Kengashlarining majlislarida muhokama qilish uchun uchastka saylov komissiyasi a’zoligiga nomzodlar taqdim etadi; … saylov komissiyalariga fuqarolarning o‘zini o‘zi boshqarish organlaridan kuzatuvchilar yuboradi»"
+  },
+  {
+   "key": "34-005",
+   "new": {
+    "type": "case",
+    "context": "«Yangihayot» qishlog‘ida yashovchi Rustam Ergashev yuridik shaxs tashkil etmagan holda dehqon xo‘jaligi yuritmoqda. U xo‘jalik tarkibi, xo‘jalik boshlig‘i va tashkiliy-huquqiy shakli haqidagi ma’lumotlar rasman qayd etib qo‘yilishini so‘rab murojaat qilmoqchi.",
+    "stem": "Qonunga ko‘ra har bir dehqon xo‘jaligini xo‘jalik kitobiga kiritib, ushbu ma’lumotlarni qayd etish qaysi organning vakolatiga kiradi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi)",
+    "payload": {
+     "options": [
+      "fuqarolar yig‘ini kengashi",
+      "fuqarolar yig‘ini taftish komissiyasi",
+      "fuqarolar yig‘ini",
+      "fuqarolar yig‘ini qoshidagi maslahat markazi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "11-modda: fuqarolar yig‘ini «har bir dehqon xo‘jaligini xo‘jalik kitobiga kiritib, unda dehqon xo‘jaligining tarkibi… xo‘jalik boshlig‘i… shuningdek… tashkiliy-huquqiy shakli… to‘g‘risidagi ma’lumotlarni qayd etib qo‘yadi». Bu vakolat yig‘inning o‘ziga tegishli. Kengash (13-modda) dehqon va fermer xo‘jaliklari faoliyatini rivojlantirishga ko‘maklashadi, lekin xo‘jalik kitobini yuritmaydi. Taftish komissiyasi faqat moliya-xo‘jalik faoliyatini tekshiradi (18-modda), maslahat markazi esa tadbirkorlikka ko‘maklashadi (17-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 11-modda: «har bir dehqon xo‘jaligini xo‘jalik kitobiga kiritib, unda dehqon xo‘jaligining tarkibi to‘g‘risidagi, xo‘jalik boshlig‘i yoki uning vazifasini bajaruvchi shaxs haqidagi… ma’lumotlarni qayd etib qo‘yadi»"
+  },
+  {
+   "key": "34-006",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘ini kengashining Qonunda belgilangan vakolatlarini aniqlang. (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi)",
+    "payload": {
+     "statements": [
+      "1) fuqarolar yig‘ini raisining maslahatchilarini saylaydi",
+      "2) fuqarolar yig‘inini (fuqarolar vakillarining yig‘ilishini) chaqiradi",
+      "3) fuqarolar yig‘ini raisining taqdimiga ko‘ra kengash devonini shakllantiradi",
+      "4) fuqarolar yig‘inining mas’ul kotibini tasdiqlaydi",
+      "5) hududda yashovchi fuqarolar bandligini ta’minlashga, shu jumladan kasanachilikni tashkil etishga ko‘maklashadi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "13-modda: kengash «fuqarolar yig‘inini (fuqarolar vakillarining yig‘ilishini) chaqiradi», «fuqarolar yig‘ini raisining taqdimiga ko‘ra fuqarolar yig‘ini kengashining devonini shakllantiradi», fuqarolar bandligini ta’minlashga, shu jumladan kasanachilikni tashkil etishga ko‘maklashadi. 1-fikr xato: rais maslahatchilarini kengash emas, fuqarolar yig‘ini saylaydi (11-modda). 4-fikr xato: mas’ul kotibni ham rais taqdimiga ko‘ra fuqarolar yig‘ini tasdiqlaydi (11-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 13-modda: «fuqarolar yig‘inini (fuqarolar vakillarining yig‘ilishini) chaqiradi; … fuqarolar yig‘ini raisining taqdimiga ko‘ra fuqarolar yig‘ini kengashining devonini shakllantiradi; … tegishli hududda yashovchi fuqarolar bandligini ta’minlashga, shu jumladan kasanachilikni tashkil etishga ko‘maklashadi»"
+  },
+  {
+   "key": "34-007",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Fuqarolar yig‘inining qarorlarini bajarish va fuqarolar yig‘inlari oralig‘idagi davrda fuqarolar o‘zini o‘zi boshqarish organlarining joriy faoliyatini amalga oshirish uchun ___ shakllantiriladi. (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi)",
+    "payload": {
+     "options": [
+      "fuqarolar yig‘ini kengashi",
+      "fuqarolar yig‘ini rayosati",
+      "taftish komissiyasi",
+      "tuman hududiy kengashi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "13-moddaning birinchi qismi: «Fuqarolar yig‘inining qarorlarini bajarish va fuqarolar yig‘inlari oralig‘idagi davrda… joriy faoliyatini amalga oshirish uchun fuqarolar yig‘inining kengashi shakllantiriladi». Rayosat faqat yig‘inni olib borish uchun saylanadi (21-modda). Taftish komissiyasi moliya-xo‘jalik faoliyatini tekshiradi (18-modda). Tuman hududiy kengashi esa o‘zini o‘zi boshqarish organlari faoliyatini muvofiqlashtiradi (20-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 13-modda: «Fuqarolar yig‘inining qarorlarini bajarish va fuqarolar yig‘inlari oralig‘idagi davrda fuqarolar o‘zini o‘zi boshqarish organlarining joriy faoliyatini amalga oshirish uchun fuqarolar yig‘inining kengashi shakllantiriladi.»"
+  },
+  {
+   "key": "34-008",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘ini raisining Qonunda belgilangan vakolatlarini aniqlang. (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi)",
+    "payload": {
+     "statements": [
+      "1) davlat organlarida, shu jumladan sudda fuqarolar yig‘inining manfaatlarini ifodalaydi, yig‘in nomidan mehnat shartnomalari tuzadi",
+      "2) spirtli ichimliklarni suiiste’mol qilayotgan fuqaroni muomala layoqati cheklangan deb topish to‘g‘risida qaror qabul qiladi",
+      "3) harbiy hisobni yuritish bo‘yicha xodimni o‘z buyrug‘i bilan lavozimga tayinlaydi",
+      "4) yetim bolalar, ota-onasining qaramog‘idan mahrum bo‘lgan bolalar haqidagi ma’lumotlarni vasiylik va homiylik organlariga taqdim etadi",
+      "5) tegishli davlat organlaridan muhofaza etiladigan tabiiy hududlar, moddiy madaniy meros obyektlari haqida ma’lumotlar so‘raydi va oladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: rais «davlat organlarida, shu jumladan sudda… fuqarolar yig‘inining manfaatlarini ifodalaydi, … mehnat shartnomalari tuzadi», yetim bolalar haqidagi ma’lumotlarni vasiylik va homiylik organlariga taqdim etadi, muhofaza etiladigan tabiiy hududlar va madaniy meros obyektlari haqida ma’lumot so‘raydi. 2-fikr xato: rais bunday qarorni qabul qilmaydi, balki fuqaroni muomala layoqati cheklangan deb topish to‘g‘risida sudga ariza beradi. 3-fikr xato: rais harbiy hisob xodimining nomzodini kengashga tasdiqlash uchun taqdim etadi, kengash uni mudofaa ishlari bo‘limi bilan kelishib tasdiqlaydi (13-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 14-modda: «spirtli ichimliklar, giyohvandlik vositalari va psixotrop moddalarni suiiste’mol qilishi natijasida fuqaroni muomala layoqati cheklangan deb topish to‘g‘risida… sudga ariza beradi»"
+  },
+  {
+   "key": "34-009",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘inining raisi quyidagi nomzodlardan qaysi birini yig‘inning o‘ziga emas, balki fuqarolar yig‘ini kengashiga tasdiqlash uchun taqdim etadi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi)",
+    "payload": {
+     "options": [
+      "mas’ul kotib lavozimiga nomzodni",
+      "taftish komissiyasi raisligiga nomzodni",
+      "harbiy hisobni yurituvchi xodim nomzodini",
+      "komissiyalar a’zoligiga nomzodlarni"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: rais «fuqarolar yig‘iniga — mas’ul kotibining, fuqarolar yig‘ini faoliyatining asosiy yo‘nalishlari bo‘yicha komissiyalar hamda taftish komissiyasi raislari va a’zolarining nomzodlarini, fuqarolar yig‘ini kengashiga — harbiy hisobni yuritish bo‘yicha xodimning nomzodini tasdiqlash uchun taqdim etadi». Demak, kengashga faqat harbiy hisob xodimi nomzodi taqdim etiladi. Mas’ul kotib, taftish komissiyasi raisi va komissiyalar a’zolari nomzodlari fuqarolar yig‘iniga taqdim etiladi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 14-modda: «fuqarolar yig‘iniga — mas’ul kotibining… nomzodlarini, fuqarolar yig‘ini kengashiga — harbiy hisobni yuritish bo‘yicha xodimning nomzodini tasdiqlash uchun taqdim etadi»"
+  },
+  {
+   "key": "34-010",
+   "new": {
+    "type": "case",
+    "context": "«Oqtepa» mahallasida yashovchi to‘rt nafar fuqaro bir kunda fuqarolar yig‘ini raisiga ishonchnomalarini tasdiqlab berishni so‘rab murojaat qildi: Nodir aka, Sevara opa, Botir aka va Zulfiya opa.",
+    "stem": "Qonunga ko‘ra fuqarolar yig‘ini raisi belgilangan tartibda ulardan qaysi birining ishonchnomasini tasdiqlashi mumkin? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi)",
+    "payload": {
+     "options": [
+      "Sevara opaning — uy-joyini singlisi sotishi uchun",
+      "Botir akaning — avtomobilini akasi boshqarishi uchun",
+      "Zulfiya opaning — sudda eri vakillik qilishi uchun",
+      "Nodir akaning — pensiyasini nevarasi olishi uchun"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "15-moddaning ikkinchi qismi: rais «xat-xabarlarni, shu jumladan pul va posilkalarni olishga, ish haqini… olishga, … pensiyalar, nafaqalar va stipendiyalarni, shuningdek banklardan summalarni olishga ishonchnomalarni belgilangan tartibda tasdiqlashi mumkin». Pensiya olish uchun ishonchnoma shu ro‘yxatga kiradi. Uy-joyni sotish, avtomobilni boshqarish va sudda vakillik qilish uchun ishonchnomalar 15-moddada raisga berilgan ro‘yxatda yo‘q, shuning uchun rais ularni tasdiqlay olmaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 15-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 15-modda: «Fuqarolar yig‘inining raisi xat-xabarlarni, shu jumladan pul va posilkalarni olishga, ish haqini… pensiyalar, nafaqalar va stipendiyalarni, shuningdek banklardan summalarni olishga ishonchnomalarni belgilangan tartibda tasdiqlashi mumkin.»"
+  },
+  {
+   "key": "34-011",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolarning o‘zini o‘zi boshqarish organlari amalga oshiradigan jamoatchilik nazoratiga oid qaysi fikrlar TO‘G‘RI? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi)",
+    "payload": {
+     "statements": [
+      "1) U tegishli hududda qonunlar va boshqa qonunchilik hujjatlarining ijro etilishi holatini o‘rganish shaklida amalga oshiriladi.",
+      "2) U doirasida o‘zini o‘zi boshqarish organlari davlat mansabdor shaxslariga ma’muriy jarima qo‘llashi mumkin.",
+      "3) U davlat organlari vakolatiga kiruvchi va ijtimoiy ahamiyatga molik masalalar bo‘yicha so‘rovlar yuborish shaklida amalga oshiriladi.",
+      "4) U ommaviy axborot vositalari va nodavlat notijorat tashkilotlar bilan hamkorlikda amalga oshirilishi mumkin emas.",
+      "5) Davlat organlari bunday nazoratni amalga oshirishda ko‘maklashishi va murojaatlar yuzasidan o‘z vaqtida chora ko‘rishi shart."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "16-modda: jamoatchilik nazorati qonunlar ijro etilishi holatini o‘rganish, davlat organlariga murojaat etish va «ijtimoiy ahamiyatga molik masalalar bo‘yicha so‘rovlar yuborish» shakllarida amalga oshiriladi; davlat organlari bunda «ko‘maklashishi va… murojaatlari yuzasidan o‘z vaqtida chora-tadbirlar ko‘rishi shart». 2-fikr xato: jarima qo‘llash jamoatchilik nazorati shakllari qatorida yo‘q. 4-fikr xato: nazorat «ommaviy axborot vositalari, nodavlat notijorat tashkilotlar va boshqa tashkilotlar bilan hamkorlikda amalga oshirilishi mumkin».",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 16-modda: «Jamoatchilik nazorati ommaviy axborot vositalari, nodavlat notijorat tashkilotlar va boshqa tashkilotlar bilan hamkorlikda amalga oshirilishi mumkin.»"
+  },
+  {
+   "key": "34-012",
+   "new": {
+    "type": "single",
+    "stem": "Qonunga ko‘ra tadbirkorlik faoliyatini rivojlantirishga ko‘maklashuvchi maslahat markazlari quyidagilardan qaysi birini amalga oshiradi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+    "payload": {
+     "options": [
+      "tadbirkorlarga o‘z hisobidan imtiyozli kreditlar ajratadi",
+      "yoshlarni korxonalarga va hunarmandlarga biriktirishga ko‘maklashadi",
+      "tadbirkorlik subyektlariga soliq imtiyozlarini taqdim etadi",
+      "hududdagi tadbirkorlar faoliyatini rejali tarzda tekshiradi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "17-modda: maslahat markazlari «bandlikka ko‘maklashish markazlari bilan birgalikda yoshlarning… korxonalar, muassasalar va tashkilotlarga ishga joylashishiga, ularning… shuningdek hunarmandlarga biriktirilishiga ko‘maklashadi». Kredit masalasida markaz faqat kredit olish uchun hujjatlarni tayyorlashda ko‘maklashadi, kredit ajratmaydi. Soliq imtiyozlari haqida u faqat ma’lumot beradi, imtiyoz bermaydi. Tadbirkorlar faoliyatini tekshirish markaz vazifalariga kirmaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 17-modda: «bandlikka ko‘maklashish markazlari bilan birgalikda yoshlarning tegishli hududda joylashgan korxonalar, muassasalar va tashkilotlarga ishga joylashishiga, ularning ushbu korxonalar, muassasalar va tashkilotlarga, shuningdek hunarmandlarga biriktirilishiga ko‘maklashadi»"
+  },
+  {
+   "key": "34-013",
+   "new": {
+    "type": "case",
+    "context": "«Chinor» mahallasida fuqarolar yig‘inida qatnashish huquqiga ega aholi 700 nafar. Yig‘inga 400 nafar fuqaro keldi. Ijtimoiy qo‘llab-quvvatlash bo‘yicha komissiya a’zoligiga ko‘rsatilgan Gulnora Saidova yashirin ovoz berishda 200 ta «yoqlab» ovoz oldi.",
+    "stem": "Gulnora Saidova komissiya a’zosi etib saylanganmi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi)",
+    "payload": {
+     "options": [
+      "Saylangan, chunki ishtirokchilarning yarmi uni yoqlagan",
+      "Saylanmagan, chunki kamida 201 ta ovoz kerak edi",
+      "Saylanmagan, chunki ishtirokchilarning uchdan ikki qismi kerak edi",
+      "Saylanmagan, chunki komissiya a’zosi ochiq ovozda saylanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-modda: «Komissiya tarkibiga nomzodi ko‘rsatilgan shaxs fuqarolar yig‘inida… hozir bo‘lganlarning yarmidan ko‘pi uni yoqlab ovoz bergan taqdirda saylangan hisoblanadi». Yig‘in vakolatli (400 > 700 ning yarmi, 21-modda), lekin 400 ning yarmidan ko‘pi kamida 201 ovozni bildiradi; 200 ovoz yetarli emas. Aynan yarmi yetarli emas, uchdan ikki talab esa qonunda yo‘q. Saylov «ochiq yoki yashirin ovoz berish yo‘li bilan» o‘tkaziladi, shuning uchun yashirin ovoz berish qonuniy.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 18-modda: «Komissiya a’zolarini saylash ochiq yoki yashirin ovoz berish yo‘li bilan… amalga oshiriladi. Komissiya tarkibiga nomzodi ko‘rsatilgan shaxs fuqarolar yig‘inida (fuqarolar vakillarining yig‘ilishida) hozir bo‘lganlarning yarmidan ko‘pi uni yoqlab ovoz bergan taqdirda saylangan hisoblanadi.»"
+  },
+  {
+   "key": "34-014",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Tegishli hududdagi muammolarning dolzarbligiga qarab, faoliyatning asosiy yo‘nalishlari bo‘yicha Qonunda sanab o‘tilganlardan tashqari boshqa komissiyalar ham ___ tomonidan tuzilishi mumkin. (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi)",
+    "payload": {
+     "options": [
+      "fuqarolar yig‘ini kengashi",
+      "fuqarolar yig‘ini raisi",
+      "fuqarolar yig‘ini",
+      "tuman hududiy kengashi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "18-moddaning ikkinchi qismi: «Tegishli hududdagi muammolarning dolzarbligiga qarab, fuqarolar yig‘ini tomonidan… boshqa komissiyalar ham tuzilishi mumkin». Komissiyalarni tuzish vakolati yig‘inning o‘ziga tegishli; komissiyalar faoliyatini ham yig‘in tasdiqlaydigan nizomlar belgilaydi. Kengash komissiyalar ishini faqat muvofiqlashtiradi (13-modda), rais esa ularning raislari va a’zolari nomzodlarini taqdim etadi (14-modda). Tuman hududiy kengashi yig‘in organlarini tuzmaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 18-modda: «Tegishli hududdagi muammolarning dolzarbligiga qarab, fuqarolar yig‘ini tomonidan fuqarolar yig‘ini faoliyatining asosiy yo‘nalishlari bo‘yicha boshqa komissiyalar ham tuzilishi mumkin.»"
+  },
+  {
+   "key": "34-015",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolarning o‘zini o‘zi boshqarish organlari va ular mansabdor shaxslarining o‘z vakolatlari doirasida qabul qilgan qarorlariga oid qaysi fikrlar TO‘G‘RI? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Ular tuman hokimi tasdiqlaganidan keyingina ijro uchun majburiy bo‘ladi.",
+      "2) Ular tegishli hududda yashovchi fuqarolar tomonidan ijro etilishi uchun majburiydir.",
+      "3) Faqat fuqarolar yig‘ini qarorlari majburiy, rais qarorlari tavsiya xususiyatiga ega.",
+      "4) Ular tegishli hududda joylashgan yuridik shaxslar va ularning mansabdor shaxslari uchun ham majburiydir.",
+      "5) Ularni bajarmaslik yoki lozim darajada bajarmaslik qonunga muvofiq javobgarlikka sabab bo‘ladi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-modda: qarorlar «tegishli hududda yashovchi fuqarolar, tegishli hududda joylashgan yuridik shaxslar, shuningdek ularning mansabdor shaxslari tomonidan ijro etilishi uchun majburiydir»; ularni bajarmaslik «qonunga muvofiq javobgarlikka sabab bo‘ladi». 1-fikr xato: qonun majburiylikni hokim tasdig‘iga bog‘lamaydi, bu 4-moddadagi aralashuv taqiqiga ham zid. 3-fikr xato: majburiylik organlar bilan birga ularning mansabdor shaxslari (jumladan rais) qarorlariga ham tegishli.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 19-modda: «Fuqarolar o‘zini o‘zi boshqarish organlarining va ularning mansabdor shaxslarining o‘z vakolatlari doirasida qabul qilgan qarorlari tegishli hududda yashovchi fuqarolar, tegishli hududda joylashgan yuridik shaxslar, shuningdek ularning mansabdor shaxslari tomonidan ijro etilishi uchun majburiydir.»"
+  },
+  {
+   "key": "34-016",
+   "new": {
+    "type": "single",
+    "stem": "Respublika kengashi va hududiy kengashlar raislarining birinchi o‘rinbosarlari Qonunga ko‘ra bir vaqtning o‘zida qayerda raislik qiladi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi)",
+    "payload": {
+     "options": [
+      "“Mahalla” xayriya jamoat fondining tegishli tuzilmalarida",
+      "tegishli tuman, viloyat taftish komissiyalarida",
+      "xalq deputatlari Kengashlarining doimiy komissiyalarida",
+      "fuqarolar yig‘ini raislari saylovi komissiyalarida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "20-moddaning uchinchi qismi: birinchi o‘rinbosarlar «bir vaqtning o‘zida tegishincha O‘zbekiston “Mahalla” xayriya jamoat fondining respublika boshqaruvida, Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahar bo‘limlarida, tumanlar va shaharlar bo‘linmalarida raislik qiladi». Kengashlarning o‘ziga esa Bosh vazir, Jo‘qorg‘i Kengesning Raisi va hokimlar jamoatchilik asosida raislik qiladi. Taftish komissiyalari, Kengash doimiy komissiyalari va saylov komissiyalarida raislik qilish bu moddada nazarda tutilmagan.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 20-modda: «Respublika kengashi va hududiy kengashlar raislarining birinchi o‘rinbosarlari bir vaqtning o‘zida tegishincha O‘zbekiston “Mahalla” xayriya jamoat fondining respublika boshqaruvida… raislik qiladi.»"
+  },
+  {
+   "key": "34-017",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘inini o‘tkazish tartibiga oid qaysi fikrlar XATO? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Fuqarolar yig‘inini olib borish uchun rayosat saylanadi.",
+      "2) Rais yo‘qligida bayonnoma va qarorni kengashning istalgan ikki a’zosi imzolaydi.",
+      "3) Barcha masalalar bo‘yicha qarorlar ochiq yoki yashirin ovoz berish orqali oddiy ko‘pchilik ovoz bilan qabul qilinadi.",
+      "4) Hududdagi korxonalar vakillari o‘z faoliyatiga doir masalalar bo‘yicha hal qiluvchi ovoz bilan ishtirok etadi.",
+      "5) Bayonnomada yig‘in sanasi, hozir bo‘lgan fuqarolar soni, kun tartibi va qabul qilingan qarorlar ko‘rsatiladi."
+     ],
+     "options": [
+      "1, 3",
+      "2, 5",
+      "3, 4",
+      "2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-modda: yig‘inni olib borish uchun rayosat saylanadi; qarorlar «ochiq yoki yashirin ovoz berish orqali oddiy ko‘pchilik ovoz bilan» qabul qilinadi; bayonnomada sana, hozir bo‘lganlar soni, kun tartibi va qarorlar ko‘rsatiladi — 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: rais yo‘qligida bayonnoma va qarorni «raisning maslahatchilaridan biri va mas’ul kotib» imzolaydi. 4-fikr xato: korxonalar, muassasalar va tashkilotlar vakillari «maslahat ovozi bilan» ishtirok etadi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 21-modda: «Fuqarolar yig‘ini raisi yo‘qligida, fuqarolar yig‘inining bayonnomasi va qarori raisning maslahatchilaridan biri va mas’ul kotib tomonidan imzolanadi. … korxonalar, muassasalar va tashkilotlarning vakillari o‘z faoliyatlariga doir masalalar bo‘yicha maslahat ovozi bilan ishtirok etishga haqlidir.»"
+  },
+  {
+   "key": "34-018",
+   "new": {
+    "type": "case",
+    "context": "«Bunyodkor» mahallasida fuqarolar yig‘inini chaqirishning imkoni bo‘lmagani sababli kengash fuqarolar vakillarining yig‘ilishini o‘tkazishga qaror qildi. Hovlilar, uylar va ko‘chalardan jami 90 nafar vakil yuborildi, yig‘ilishga esa 58 nafari keldi.",
+    "stem": "Fuqarolar vakillarining yig‘ilishi vakolatlimi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+    "payload": {
+     "options": [
+      "Vakolatli, chunki vakillarning yarmidan ko‘pi kelgan",
+      "Vakolatli emas, kamida 68 nafar vakil kelishi kerak edi",
+      "Vakolatli emas, kamida 60 nafar vakil kelishi kerak edi",
+      "Vakolatli, chunki vakillarning uchdan biridan ko‘pi kelgan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "21-moddaning oltinchi qismi: fuqarolar vakillarining yig‘ilishi «unda… vakillarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir». 90 nafarning uchdan ikki qismi 60 nafar, 58 nafar yetarli emas. «Yarmidan ko‘pi» talabi vakillar yig‘ilishiga emas, oddiy fuqarolar yig‘iniga tegishli. 68 nafar (to‘rtdan uch qism) va uchdan bir qism mezonlari qonunda yo‘q; uchdan bir qism faqat yig‘inni chaqirish tashabbusi uchun belgilangan.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 21-modda: «Fuqarolar vakillarining yig‘ilishi unda fuqarolarning hovlilar, uylar, ko‘chalar vakillarining kamida uchdan ikki qismi hozir bo‘lgan taqdirda vakolatlidir»"
+  },
+  {
+   "key": "34-019",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘ini o‘rniga fuqarolar vakillarining yig‘ilishi o‘tkaziladigan bo‘lsa, hovlilar, uylar va ko‘chalardan yuboriladigan vakillik normasini kim belgilaydi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+    "payload": {
+     "options": [
+      "fuqarolar yig‘ini kengashi o‘z majlisida",
+      "tuman hududiy kengashi raisi bo‘lgan hokim",
+      "xalq deputatlari tuman (shahar) Kengashi",
+      "yig‘in raisi saylovini o‘tkazishga ko‘maklashuvchi komissiya"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "21-moddaning beshinchi qismi: «Vakillik normasini fuqarolar yig‘inlari raislari saylovini tashkil etish hamda o‘tkazishga ko‘maklashuvchi tegishli komissiya belgilaydi». Fuqarolar yig‘ini kengashi faqat vakillar yig‘ilishini o‘tkazish to‘g‘risida qaror qabul qiladi, normani belgilamaydi. Hokim va tuman Kengashi bu masalada vakolatga ega emas.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 21-modda: «Fuqarolar yig‘inini chaqirishning imkoni bo‘lmagan taqdirda, fuqarolar yig‘ini kengashi fuqarolar vakillarining yig‘ilishini o‘tkazish to‘g‘risida qaror qabul qiladi. … Vakillik normasini fuqarolar yig‘inlari raislari saylovini tashkil etish hamda o‘tkazishga ko‘maklashuvchi tegishli komissiya belgilaydi.»"
+  },
+  {
+   "key": "34-020",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Fuqarolar yig‘ini kengashining majlisi fuqarolar yig‘inining raisi tomonidan zaruratga ko‘ra, lekin ___ kamida bir marta o‘tkaziladi. (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi)",
+    "payload": {
+     "options": [
+      "chorakda",
+      "haftada",
+      "oyida",
+      "yarim yilda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "22-moddaning birinchi qismi: kengash majlisi «zaruratga ko‘ra, lekin oyida kamida bir marta o‘tkaziladi». «Chorakda kamida bir marta» — fuqarolar yig‘inining o‘zini chaqirish muddati (21-modda) va yig‘in hisobotlarni eshitish davriyligi (11-modda), uni kengash majlisi bilan adashtirmaslik kerak. Haftalik yoki yarim yillik muddat qonunda nazarda tutilmagan.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 22-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 22-modda: «Fuqarolar yig‘ini kengashining majlisi fuqarolar yig‘inining raisi tomonidan zaruratga ko‘ra, lekin oyida kamida bir marta o‘tkaziladi.»"
+  },
+  {
+   "key": "34-021",
+   "new": {
+    "type": "case",
+    "context": "«Istiqlol» mahallasi fuqarolar yig‘inining raisi Jahongir Rahimov bir necha oy davomida o‘z vazifalarini muntazam ravishda uzrli sabablarsiz bajarmadi, aholi bilan muomalada umumqabul qilingan odob normalarini qo‘pol ravishda buzdi.",
+    "stem": "Qonunga ko‘ra ushbu asos bo‘yicha uning vakolatlarini muddatidan ilgari tugatish to‘g‘risida qaror kim tomonidan qabul qilinadi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi)",
+    "payload": {
+     "options": [
+      "tuman hokimining o‘z qarori bilan",
+      "fuqarolar yig‘ini kengashi o‘z majlisida",
+      "tuman hududiy kengashi majlisi",
+      "fuqarolar yig‘ini (vakillar yig‘ilishi)"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "24-modda: rais axloq normalarini qo‘pol buzganda, «shuningdek o‘z vazifalarini muntazam ravishda uzrli sabablarsiz bajarmagan taqdirda fuqarolar yig‘ini (fuqarolar vakillarining yig‘ilishi) tomonidan qaror qabul qilinganda» vakolatlari muddatidan ilgari tugatiladi. Raisni yig‘in saylaydi va faqat yig‘in shu asos bo‘yicha qaror qabul qiladi. Hokim, hududiy kengash yoki yig‘in kengashiga bu vakolat berilmagan; hokim aralashuvi 4-moddaga ham zid.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 24-modda: «fuqarolar yig‘ini raisi umumqabul qilingan axloq, odob normalarini qo‘pol ravishda buzuvchi… shuningdek o‘z vazifalarini muntazam ravishda uzrli sabablarsiz bajarmagan taqdirda fuqarolar yig‘ini (fuqarolar vakillarining yig‘ilishi) tomonidan qaror qabul qilinganda»"
+  },
+  {
+   "key": "34-022",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolar yig‘ini raisining o‘rinbosarlari (keksalar va faxriylar ishlari hamda yoshlar masalalari bo‘yicha maslahatchilari) va maslahatchilari o‘rtasida vazifalar qanday taqsimlanadi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi)",
+    "payload": {
+     "options": [
+      "raisning yakka tartibdagi farmoyishi bilan",
+      "fuqarolar yig‘ini kengashining qarori bilan",
+      "rais taqdimnomasiga ko‘ra fuqarolar yig‘ini tomonidan",
+      "tuman hududiy kengashining qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-moddaning ikkinchi qismi: o‘rinbosarlar va maslahatchilar o‘rtasida «vazifalarni taqsimlash raisning taqdimnomasiga ko‘ra fuqarolar yig‘ini tomonidan amalga oshiriladi». Rais faqat taqdimnoma kiritadi, o‘zi yakka tartibda taqsimlamaydi. Fuqarolar yig‘ini kengashi bu masalani hal qilmaydi, hududiy kengash esa yig‘in organlarining ichki tashkiliy masalalarini hal qilmaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 25-modda: «Fuqarolar yig‘ini raisining o‘rinbosarlari… va maslahatchilari o‘rtasida vazifalarni taqsimlash raisning taqdimnomasiga ko‘ra fuqarolar yig‘ini tomonidan amalga oshiriladi.»"
+  },
+  {
+   "key": "34-023",
+   "new": {
+    "type": "single",
+    "stem": "Fuqarolarning o‘zini o‘zi boshqarish organlarining mulkiga oid qaysi fikrlar TO‘G‘RI? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Transport vositalari o‘zini o‘zi boshqarish organlarining mulki bo‘la olmaydi.",
+      "2) O‘zini o‘zi boshqarish organlarining mulki daxlsizdir va qonun bilan qo‘riqlanadi.",
+      "3) Ular o‘z mulki bo‘lgan obyektlarni yuridik va jismoniy shaxslarga ijaraga topshirishga haqli.",
+      "4) Ular kommunal xizmatlar, soliqlar va boshqa majburiy to‘lovlarni to‘lashda qonunchilikda belgilangan imtiyozlar va preferensiyalardan foydalanadi.",
+      "5) Ularning mol-mulki tuman hokimligi balansida hisobga olinadi va hokimlik roziligi bilan tasarruf etiladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "3, 4, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "26-modda: mulk tarkibiga «transport vositalari, xo‘jalik anjomlari va boshqa ko‘char hamda ko‘chmas mol-mulk» kiradi; mulk «daxlsizdir va qonun bilan qo‘riqlanadi»; organlar obyektlarni «ijaraga topshirishga… haqlidir» va to‘lovlarda imtiyozlar hamda preferensiyalardan foydalanadi. 1-fikr xato: transport vositalari qonunda mulk obyekti sifatida to‘g‘ridan-to‘g‘ri ko‘rsatilgan. 5-fikr xato: mulk organlarning o‘ziniki bo‘lib, hokimlik roziligi talab qilinmaydi (4-moddadagi aralashuv taqiqi ham shuni tasdiqlaydi).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 26-modda: «Fuqarolar o‘zini o‘zi boshqarish organlarining mulki daxlsizdir va qonun bilan qo‘riqlanadi. … ijaraga topshirishga, belgilangan tartibda o‘z tasarrufidan chiqarishga… haqlidir.»"
+  },
+  {
+   "key": "34-024",
+   "new": {
+    "type": "matching",
+    "stem": "Fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatiga oid masalani Qonundagi qoidaga moslashtiring (o‘ng ustunda bitta ortiqcha variant bor). (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28, 29, 30, 31-moddalari)",
+    "payload": {
+     "left": [
+      "Soliqlar va boshqa majburiy to‘lovlarni to‘lash",
+      "Faoliyat yuzasidan hisobot taqdim etish",
+      "Organlar murojaatlarining ko‘rib chiqilishi",
+      "Organlarni qayta tashkil etish va faoliyatini tugatish"
+     ],
+     "right": [
+      "davlat statistika va soliq xizmati organlariga",
+      "fuqarolar yig‘inining qaroriga ko‘ra",
+      "Vazirlar Mahkamasi belgilagan tartibda hokimlik qaroriga ko‘ra",
+      "nodavlat notijorat tashkilotlar uchun nazarda tutilgan tartibda",
+      "qonunda belgilangan muddatda, majburiy tarzda"
+     ]
+    },
+    "answer": {
+     "map": [
+      3,
+      0,
+      4,
+      1
+     ]
+    },
+    "explanation": "28-modda: soliqlar va majburiy to‘lovlar «nodavlat notijorat tashkilotlar uchun nazarda tutilgan tartibda» to‘lanadi. 29-modda: hisobot «davlat statistika va soliq xizmati organlariga» taqdim etiladi. 30-modda: murojaatlar davlat organlari va tashkilotlar tomonidan «qonunda belgilangan muddatda ko‘rib chiqilishi shart». 31-modda: qayta tashkil etish va tugatish hududiy birliklar va mahalla o‘zgarganda «fuqarolar yig‘inining qaroriga ko‘ra» amalga oshiriladi. Ortiqcha variant (hokimlik qarori) qonunga zid.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 28, 29, 30, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 31-modda: «Fuqarolarning o‘zini o‘zi boshqarish organlarini qayta tashkil etish va ularning faoliyatini tugatish ma’muriy-hududiy birliklar va mahalla birlashtirilganda, bo‘linganda, tugatilganda, chegaralari o‘zgartirilganda fuqarolar yig‘inining qaroriga ko‘ra qonunchilikka muvofiq amalga oshiriladi.»; 28-modda: «nodavlat notijorat tashkilotlar uchun nazarda tutilgan tartibda soliqlar hamda boshqa majburiy to‘lovlarni to‘laydi»; 29-modda: «davlat statistika va soliq xizmati organlariga hisobot taqdim etadi»"
+  },
+  {
+   "key": "34-025",
+   "new": {
+    "type": "case",
+    "context": "Tuman moliya bo‘limi «Obod» mahalla fuqarolar yig‘inining bank hisobvarag‘idagi o‘z mablag‘larining bir qismini qo‘shni «Navro‘z» mahallasidagi obodonlashtirish ishlariga o‘tkazish to‘g‘risida bankka topshiriq yubordi.",
+    "stem": "Qonunga ko‘ra bunday harakat joizmi? (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi)",
+    "payload": {
+     "options": [
+      "Joiz emas, chunki ularning mablag‘lari olib qo‘yilmaydi",
+      "Joiz, agar tuman hududiy kengashi rozilik bergan bo‘lsa",
+      "Joiz, agar mablag‘ mahalliy budjet hisobidan kelgan bo‘lsa",
+      "Joiz, agar kengash chorak hisobotini bermagan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "27-moddaning ikkinchi qismi: organlar «bank hisobvarag‘idagi moliyaviy mablag‘larini qonunchilikda belgilangan tartibda mustaqil tasarruf etadi. Fuqarolar o‘zini o‘zi boshqarish organlarining moliyaviy mablag‘lari olib qo‘yilishi mumkin emas». Qonun bu taqiqqa hududiy kengash roziligi yoki mablag‘ manbai bo‘yicha istisno belgilamaydi. Kengashning har chorakda hisob berish majburiyati (27-moddaning uchinchi qismi) yig‘in oldida bajariladi va mablag‘larni olib qo‘yishga asos bo‘lmaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 27-modda: «Fuqarolarning o‘zini o‘zi boshqarish organlari bank hisobvarag‘idagi moliyaviy mablag‘larini qonunchilikda belgilangan tartibda mustaqil tasarruf etadi. Fuqarolar o‘zini o‘zi boshqarish organlarining moliyaviy mablag‘lari olib qo‘yilishi mumkin emas.»"
+  },
+  {
+   "key": "34-026",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘inining mas’ul kotibi fuqarolar yig‘ini raisining taqdimiga ko‘ra qaysi organ tomonidan tasdiqlanadi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "fuqarolar yig‘ini",
+     "accepted": [
+      "fuqarolar yig‘ini",
+      "fuqarolar yig'ini",
+      "fuqarolar yig‘ini tomonidan",
+      "fuqarolar yig'ini tomonidan",
+      "yig‘in",
+      "yig'in",
+      "fuqarolar yig‘inida",
+      "fuqarolar yig'inida",
+      "mahalla fuqarolar yig‘ini",
+      "mahalla fuqarolar yig'ini"
+     ]
+    },
+    "explanation": "11-modda: fuqarolar yig‘ini «fuqarolar yig‘ini raisining taqdimiga ko‘ra fuqarolar yig‘inining mas’ul kotibini tasdiqlaydi». Rais faqat nomzodni taqdim etadi (14-modda). Kengash mas’ul kotibni tasdiqlamaydi — u harbiy hisob xodimini tasdiqlaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 11-modda: «fuqarolar yig‘ini raisining taqdimiga ko‘ra fuqarolar yig‘inining mas’ul kotibini tasdiqlaydi»"
+  },
+  {
+   "key": "34-027",
+   "new": {
+    "type": "open",
+    "stem": "Qonunga ko‘ra fuqarolar yig‘ini qanday jamoat maskanlarini barpo etish masalalarini ko‘rib chiqadi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "guzarlar",
+     "accepted": [
+      "guzarlar",
+      "guzar",
+      "guzarlarni",
+      "guzarlar barpo etish",
+      "guzar barpo etish"
+     ]
+    },
+    "explanation": "11-modda: fuqarolar yig‘ini «guzarlar barpo etish masalalarini ko‘rib chiqadi». Bu vakolat yig‘inning o‘ziga tegishli bo‘lib, kengash yoki raisga berilmagan.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 11-modda: «guzarlar barpo etish masalalarini ko‘rib chiqadi»"
+  },
+  {
+   "key": "34-028",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘ini kengashi harbiy hisobni yuritish bo‘yicha xodimni qaysi organ bilan kelishgan holda tasdiqlaydi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "mudofaa ishlari bo‘limi",
+     "accepted": [
+      "mudofaa ishlari bo‘limi",
+      "mudofaa ishlari bo'limi",
+      "mudofaa ishlari bo‘limi bilan",
+      "mudofaa ishlari bo'limi bilan",
+      "mudofaa ishlari bo‘limi bilan kelishgan holda",
+      "mudofaa ishlari bo'limi bilan kelishgan holda",
+      "mudofaa bo‘limi",
+      "mudofaa bo'limi",
+      "mudofaa ishlari bo‘limlari",
+      "mudofaa ishlari bo'limlari"
+     ]
+    },
+    "explanation": "13-modda: kengash «mudofaa ishlari bo‘limi bilan kelishgan holda harbiy hisobni yuritish bo‘yicha xodimni tasdiqlaydi». Nomzodni rais kengashga taqdim etadi (14-modda), kengash esa mudofaa ishlari bo‘limi bilan kelishib tasdiqlaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 13-modda: «mudofaa ishlari bo‘limi bilan kelishgan holda harbiy hisobni yuritish bo‘yicha xodimni tasdiqlaydi»"
+  },
+  {
+   "key": "34-029",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘ini kengashi o‘zgalar parvarishiga muhtoj yolg‘iz keksa fuqarolarga patronaj yordami qaysi mablag‘lar hisobidan ko‘rsatilishiga ko‘maklashadi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Davlat budjeti mablag‘lari",
+     "accepted": [
+      "davlat budjeti mablag‘lari",
+      "davlat budjeti mablag'lari",
+      "davlat budjeti",
+      "davlat byudjeti",
+      "davlat byudjeti mablag‘lari",
+      "davlat byudjeti mablag'lari",
+      "o‘zbekiston respublikasi davlat budjeti",
+      "o'zbekiston respublikasi davlat budjeti",
+      "davlat budjeti hisobidan",
+      "davlat budjeti mablag‘lari hisobidan",
+      "davlat budjeti mablag'lari hisobidan"
+     ]
+    },
+    "explanation": "13-modda: kengash «o‘zgalar parvarishiga muhtoj yolg‘iz keksa fuqarolarga patronaj yordami shu maqsadda ajratilgan O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan ko‘rsatilishiga ko‘maklashadi». Bu yordam yig‘inning o‘z mablag‘lari yoki homiylik xayriyalari hisobidan emas, aynan Davlat budjeti mablag‘lari hisobidan ko‘rsatiladi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-2156899 13-modda: «o‘zgalar parvarishiga muhtoj yolg‘iz keksa fuqarolarga patronaj yordami shu maqsadda ajratilgan O‘zbekiston Respublikasi Davlat budjeti mablag‘lari hisobidan ko‘rsatilishiga ko‘maklashadi»"
+  },
+  {
+   "key": "34-030",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘inining raisi belgilangan namunadagi qanday hujjatga ega bo‘ladi (uning namunasini Vazirlar Mahkamasi belgilaydi)? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "guvohnoma",
+     "accepted": [
+      "guvohnoma",
+      "guvohnomaga",
+      "rais guvohnomasi",
+      "xizmat guvohnomasi",
+      "guvohnomasi"
+     ]
+    },
+    "explanation": "14-moddaning uchinchi qismi: «Fuqarolar yig‘inining raisi belgilangan namunadagi guvohnomaga ega bo‘ladi. Fuqarolar yig‘ini raisining guvohnomasi namunasi O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan belgilanadi». Muhr esa rais shaxsiga emas, o‘zini o‘zi boshqarish organiga tegishli (8-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 14-modda: «Fuqarolar yig‘inining raisi belgilangan namunadagi guvohnomaga ega bo‘ladi.»"
+  },
+  {
+   "key": "34-031",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘inining raisi tegishli hududda tadbirkorlik faoliyatini rivojlantirishga ko‘maklashuvchi qanday tuzilmalar ishini tashkil etadi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "maslahat markazlari",
+     "accepted": [
+      "maslahat markazlari",
+      "maslahat markazi",
+      "maslahat markazlarining",
+      "maslahat markazlari ishini",
+      "maslahat markazlarini"
+     ]
+    },
+    "explanation": "14-modda: rais «tegishli hududda maslahat markazlari ishini tashkil etadi». Maslahat markazlari o‘zini o‘zi boshqarish organlari tomonidan tadbirkorlik, jumladan oilaviy tadbirkorlik va hunarmandchilikni rivojlantirishga ko‘maklashish maqsadida tashkil etiladi (17-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 14-modda: «tegishli hududda maslahat markazlari ishini tashkil etadi»"
+  },
+  {
+   "key": "34-032",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘ini organlari qatoriga fuqarolar yig‘ini kengashi va faoliyatning asosiy yo‘nalishlari bo‘yicha komissiyalardan tashqari yana qaysi organ kiradi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "taftish komissiyasi",
+     "accepted": [
+      "taftish komissiyasi",
+      "taftish komissiya",
+      "taftish",
+      "fuqarolar yig‘ini taftish komissiyasi",
+      "fuqarolar yig'ini taftish komissiyasi",
+      "taftish komissiyasidir"
+     ]
+    },
+    "explanation": "9-moddaning uchinchi qismi: «Fuqarolar yig‘ini organlari quyidagilardir: fuqarolar yig‘ini kengashi; fuqarolar yig‘ini faoliyatining asosiy yo‘nalishlari bo‘yicha komissiyalar; taftish komissiyasi». Rais yig‘in organi emas, mansabdor shaxs sifatida tilga olinadi; maslahat markazlari yuridik shaxs bo‘lmagan ko‘maklashuvchi tuzilmadir (17-modda).",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 9-modda: «Fuqarolar yig‘ini organlari quyidagilardir: fuqarolar yig‘ini kengashi; fuqarolar yig‘ini faoliyatining asosiy yo‘nalishlari bo‘yicha komissiyalar; taftish komissiyasi.»"
+  },
+  {
+   "key": "34-033",
+   "new": {
+    "type": "open",
+    "stem": "Respublika kengashi va hududiy kengashlar, ya’ni o‘zini o‘zi boshqarish organlari faoliyatini muvofiqlashtirish bo‘yicha kengashlarni shakllantirish tartibi va ularning vakolatlari qaysi organ tasdiqlaydigan nizomlarda belgilanadi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Vazirlar Mahkamasi",
+     "accepted": [
+      "vazirlar mahkamasi",
+      "o‘zbekiston respublikasi vazirlar mahkamasi",
+      "o'zbekiston respublikasi vazirlar mahkamasi",
+      "vazirlar mahkamasi tomonidan",
+      "vm",
+      "hukumat",
+      "vazirlar mahkamasi tasdiqlaydi"
+     ]
+    },
+    "explanation": "20-moddaning to‘rtinchi qismi: muvofiqlashtirish bo‘yicha tegishli kengashlarni «shakllantirish tartibi va ularning vakolatlari O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tasdiqlanadigan nizomlarda belgilanadi». Bosh vazir Respublika kengashiga raislik qiladi, lekin nizomlarni Vazirlar Mahkamasi tasdiqlaydi.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 20-modda: «Fuqarolarning o‘zini o‘zi boshqarish organlari faoliyatini muvofiqlashtirish bo‘yicha tegishli kengashlarni shakllantirish tartibi va ularning vakolatlari O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan tasdiqlanadigan nizomlarda belgilanadi.»"
+  },
+  {
+   "key": "34-034",
+   "new": {
+    "type": "open",
+    "stem": "Fuqarolar yig‘ini fuqarolar yig‘inining raisi, kengashi tomonidan zaruratga ko‘ra, lekin qanday davriylikda kamida bir marta chaqiriladi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "har chorakda",
+     "accepted": [
+      "har chorakda",
+      "chorakda",
+      "chorakda bir marta",
+      "har chorakda bir marta",
+      "har chorakda kamida bir marta",
+      "uch oyda bir marta",
+      "har uch oyda"
+     ]
+    },
+    "explanation": "21-moddaning birinchi qismi: «Fuqarolar yig‘ini fuqarolar yig‘inining raisi, kengashi tomonidan zaruratga ko‘ra, lekin har chorakda kamida bir marta chaqiriladi». Kengash majlisi esa oyida kamida bir marta o‘tkaziladi (22-modda) — ularni adashtirmaslik kerak.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 21-modda: «Fuqarolar yig‘ini fuqarolar yig‘inining raisi, kengashi tomonidan zaruratga ko‘ra, lekin har chorakda kamida bir marta chaqiriladi.»"
+  },
+  {
+   "key": "34-035",
+   "new": {
+    "type": "open",
+    "stem": "Qoraqalpog‘iston Respublikasida fuqarolarning o‘zini o‘zi boshqarish organlari faoliyati sohasidagi munosabatlar ushbu Qonundan tashqari yana qaysi qonunchilik bilan ham tartibga solinadi? (Qisqa javob yozing.) (“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi)",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Qoraqalpog‘iston Respublikasining qonunchiligi",
+     "accepted": [
+      "qoraqalpog‘iston respublikasining qonunchiligi",
+      "qoraqalpog'iston respublikasining qonunchiligi",
+      "qoraqalpog‘iston respublikasi qonunchiligi",
+      "qoraqalpog'iston respublikasi qonunchiligi",
+      "qoraqalpog‘iston qonunchiligi",
+      "qoraqalpog'iston qonunchiligi",
+      "qoraqalpog‘iston respublikasining qonunlari",
+      "qoraqalpog'iston respublikasining qonunlari",
+      "qoraqalpog‘iston respublikasi qonunlari",
+      "qoraqalpog'iston respublikasi qonunlari",
+      "qoraqalpog‘iston qonunlari",
+      "qoraqalpog'iston qonunlari"
+     ]
+    },
+    "explanation": "2-moddaning ikkinchi qismi: «Qoraqalpog‘iston Respublikasida fuqarolarning o‘zini o‘zi boshqarish organlari faoliyati sohasidagi munosabatlar Qoraqalpog‘iston Respublikasining qonunchiligi bilan ham tartibga solinadi». Birinchi qismga ko‘ra umumiy qonunchilik ushbu Qonun va boshqa qonunchilik hujjatlaridan iborat.",
+    "source_note": "“Fuqarolarning o‘zini o‘zi boshqarish organlari to‘g‘risida”gi Qonun (O‘RQ-350, yangi tahrir), 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-2156899 2-modda: «Qoraqalpog‘iston Respublikasida fuqarolarning o‘zini o‘zi boshqarish organlari faoliyati sohasidagi munosabatlar Qoraqalpog‘iston Respublikasining qonunchiligi bilan ham tartibga solinadi.»"
+  }
+ ]
+}

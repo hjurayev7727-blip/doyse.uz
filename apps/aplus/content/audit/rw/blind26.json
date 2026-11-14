@@ -1,0 +1,855 @@
+{
+ "items": [
+  {
+   "id": 365,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 242-moddasi) Ma’muriy huquqbuzarliklar to‘g‘risidagi ishlarni ko‘rib chiqishga vakolatli organlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jinoyat ishlari bo‘yicha tuman (shahar) sudlari bunday ishlarni ko‘rib chiqadi;",
+     "2) prokuratura organlari bunday ishlarni protest tartibida mazmunan ko‘rib chiqib, jazo qo‘llaydi;",
+     "3) qonunda nazarda tutilgan hollarda iqtisodiy sudlar va fuqarolik ishlari bo‘yicha sudlar ham ko‘rib chiqadi;",
+     "4) bolalar masalalari bo‘yicha tuman (shahar) komissiyalari ham ko‘rib chiqadi;",
+     "5) ma’muriy ishlar bo‘yicha sudlar barcha ma’muriy huquqbuzarlik ishlarini ko‘rib chiqadi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 563,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 315, 330, 332-moddalari) Ma’muriy jazo bilan bog‘liq harakat va Kodeksda unga belgilangan muddatni moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Qaror chiqargan organning olingan shikoyatni ish bilan birga vakolatli organga yuborishi",
+     "Chiqarilgan kundan ijroga qaratilmagan jazo qarorining ijro etilmaydigan bo‘lib qolishi",
+     "Jarimani (umumiy qoida bo‘yicha) qaror topshirilgan kundan boshlab to‘lash",
+     "Yo‘l harakati qoidalarini buzganlik uchun jarimani qaror chiqarilgan kundan to‘lash"
+    ],
+    "right": [
+     "oltmish kundan kechiktirmay",
+     "uch sutka ichida",
+     "o‘ttiz kundan kechiktirmay",
+     "uch oy o‘tgach"
+    ]
+   }
+  },
+  {
+   "id": 564,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 12-moddasi) Haydovchi Sardor piyodalar o‘tish joyiga tezlikni oshirib yaqinlashdi. U piyodalar yo‘lga chiqib qolishi mumkinligini ko‘ra bilgan bo‘lsa-da, o‘z mahoratiga tayanib, vaqtida to‘xtashga ulguraman deb hisobladi va yo‘l harakati qoidasini buzdi. Kodeksga ko‘ra Sardorning aybi qaysi shaklda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qasd — g‘ayrihuquqiylikni bilib, oqibatlarga ongli ravishda yo‘l qo‘yish",
+     "Qasd — zararli oqibatlarni oldindan ko‘ra bilish va ularni istash",
+     "Ehtiyotsizlik — oqibatni ko‘ra bilib, kaltabinlik bilan oldini olaman deb o‘ylash",
+     "Ehtiyotsizlik — oqibatni ko‘rishi lozim va mumkin bo‘lsa-da, ko‘ra bilmaslik"
+    ]
+   }
+  },
+  {
+   "id": 636,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 24-moddasi) Asosiy va qo‘shimcha ma’muriy jazo choralari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jarima ham asosiy, ham qo‘shimcha jazo sifatida qo‘llanilishi mumkin;",
+     "2) musodara qilish ham asosiy, ham qo‘shimcha jazo sifatida qo‘llanilishi mumkin;",
+     "3) ma’muriy qamoqqa olish faqat qo‘shimcha jazo sifatida qo‘llaniladi;",
+     "4) transport vositasini boshqarish huquqidan mahrum etish ham asosiy, ham qo‘shimcha jazo bo‘lishi mumkin;",
+     "5) bitta huquqbuzarlik uchun yo asosiy, yoki ham asosiy, ham qo‘shimcha jazo qo‘llanilishi mumkin."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 4, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 642,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 3-moddasi) Kodeksning 3-moddasida ma’muriy javobgarlik to‘g‘risidagi qonunchilik asoslanadigan prinsiplar sifatida qaysilari sanab o‘tilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) qonuniylik;",
+     "2) tortishuv;",
+     "3) demokratizm;",
+     "4) sudyalarning mustaqilligi;",
+     "5) ayb uchun javobgarlikning muqarrarligi."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 742,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 24¹-moddasi) Ma’muriy ogohlantirish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) u vakolatli organ tomonidan huquqbuzarga rasmiy tanbeh berishdan iborat;",
+     "2) u og‘zaki shaklda e’lon qilinadi va yozma rasmiylashtirilmaydi;",
+     "3) ayni bir shaxsga nisbatan bir yil davomida bir martadan ortiq qo‘llanilishi mumkin emas;",
+     "4) uni faqat jinoyat ishlari bo‘yicha tuman (shahar) sudi qo‘llaydi;",
+     "5) u shaxs o‘z qilmishidan chin ko‘ngildan pushaymon bo‘lgan hollarda qo‘llaniladi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 805,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 61-moddasi) “Baraka” MChJ omborchisi Jasur korxonaga tegishli, qiymati bazaviy hisoblash miqdorining (BHM) 25 baravariga teng mahsulotni o‘g‘irladi. Ilgari u ma’muriy jazoga tortilmagan, qilmish elektr, gaz, suv yoki ko‘mir yoqilg‘isiga taalluqli emas. Jasurning qilmishi qanday huquqiy oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oz miqdorda talon-toroj: BHMning 1 baravaridan 5 baravarigacha jarima",
+     "Oz miqdorda talon-toroj: BHMning 5 baravaridan 10 baravarigacha jarima",
+     "Oz miqdorda talon-toroj: BHMning 15 baravaridan 25 baravarigacha jarima",
+     "Jinoiy javobgarlik, chunki qiymat BHMning 10 baravaridan oshgan"
+    ]
+   }
+  },
+  {
+   "id": 904,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 23-moddasi) Quyidagilardan qaysilari Kodeksda ma’muriy jazo turi sifatida nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ma’muriy ogohlantirish;",
+     "2) tuzatish ishlari;",
+     "3) haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish;",
+     "4) muayyan lavozimni egallash huquqidan mahrum qilish;",
+     "5) chet el fuqarolarini ma’muriy tarzda chiqarib yuborish."
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 925,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 13-moddasi) Ma’muriy huquqbuzarlik sodir etgan paytda ___ yoshga to‘lgan shaxslar, agar Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy javobgarlikka tortiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n to‘rt",
+     "o‘n olti",
+     "o‘n sakkiz",
+     "o‘n ikki"
+    ]
+   }
+  },
+  {
+   "id": 927,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 47-moddasi) 15 yoshli Bobur ota-onasining nazoratsizligi sababli ko‘chada ma’muriy huquqbuzarlik sodir etdi. Otasi Akmal bolani tarbiyalash borasidagi majburiyatlarini bajarmagani aniqlandi; Akmal ilgari bunday qilmish uchun jazolanmagan. Akmalga qanday ma’muriy jazo qo‘llanilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BHMning bir baravaridan besh baravarigacha miqdorda jarima",
+     "BHMning besh baravaridan o‘n baravarigacha miqdorda jarima",
+     "BHMning o‘n baravaridan o‘n besh baravarigacha miqdorda jarima",
+     "O‘n besh sutkagacha muddatga ma’muriy qamoqqa olish"
+    ]
+   }
+  },
+  {
+   "id": 946,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 31-moddasi) Quyidagi holatlardan qaysilari Kodeksda ma’muriy javobgarlikni YENGILLASHTIRUVCHI holat sifatida sanab o‘tilgan?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) huquqbuzarlikning bir guruh shaxslar tomonidan sodir etilishi;",
+     "2) huquqbuzarlikning voyaga yetmagan shaxs tomonidan sodir etilishi;",
+     "3) huquqbuzarlikning tabiiy ofat sharoitida sodir etilishi;",
+     "4) huquqbuzarlikning homilador ayol tomonidan sodir etilishi;",
+     "5) aybdorning yetkazilgan ziyonni ixtiyoriy ravishda to‘lashi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 965,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 305-moddasi) Ma’muriy huquqbuzarlik to‘g‘risidagi ish va uni ko‘rib chiqish muddatini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Mayda bezorilik (183-modda) to‘g‘risidagi ish",
+     "Bolalarni tarbiyalash majburiyatini bajarmaslik (47-modda) to‘g‘risidagi ish",
+     "Oz miqdorda talon-toroj qilish (61-modda) to‘g‘risidagi ish",
+     "Alohida muddat belgilanmagan ish (umumiy qoida)"
+    ],
+    "right": [
+     "uch sutka ichida",
+     "o‘n besh kun ichida",
+     "bir sutka mobaynida",
+     "besh sutka ichida"
+    ]
+   }
+  },
+  {
+   "id": 1037,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 10-moddasi) Ma’muriy huquqbuzarlik tushunchasi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ma’muriy huquqbuzarlik harakat yoki harakatsizlik shaklida sodir etilishi mumkin;",
+     "2) ma’muriy huquqbuzarlik faqat qasddan sodir etilgan qilmish bo‘lishi mumkin;",
+     "3) qilmish g‘ayrihuquqiy va aybli bo‘lishi lozim;",
+     "4) uning uchun javobgarlik faqat Kodeksning o‘zida nazarda tutilgan bo‘lishi shart;",
+     "5) ma’muriy javobgarlik qilmish o‘z xususiyatiga ko‘ra jinoiy javobgarlikka sabab bo‘lmagan taqdirda amalga oshiriladi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1047,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 43-moddasi) Tuman hokimligi bo‘lim boshlig‘i Rustam fuqaro Dilnozaning yozma murojaatini uzrli sababsiz belgilangan muddatda ko‘rib chiqmadi va unga javob yubormadi. Rustamga qanday ma’muriy jazo qo‘llanilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BHMning besh baravaridan o‘n baravarigacha miqdorda jarima",
+     "BHMning uch baravaridan yetti baravarigacha miqdorda jarima",
+     "BHMning o‘n baravaridan o‘n besh baravarigacha miqdorda jarima",
+     "BHMning bir baravaridan uch baravarigacha miqdorda jarima"
+    ]
+   }
+  },
+  {
+   "id": 1069,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 271-moddasi) Quyidagi holatlardan qaysilari mavjud bo‘lganda ma’muriy huquqbuzarlik to‘g‘risidagi ishni yuritishni boshlash mumkin emas, boshlangan ish esa tugatilishi lozim?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) huquqbuzar o‘z qilmishidan chin ko‘ngildan pushaymon bo‘lsa;",
+     "2) huquqbuzarlik sodir etish paytida shaxs o‘n olti yoshga to‘lmagan bo‘lsa;",
+     "3) shaxs harakatni oxirgi zarurat holatida qilgan bo‘lsa;",
+     "4) huquqbuzarlik bir guruh shaxslar tomonidan sodir etilgan bo‘lsa;",
+     "5) ma’muriy javobgarlikni belgilovchi hujjat bekor qilingan bo‘lsa."
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1071,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 203¹-moddasi) O‘zbekiston Respublikasining Davlat bayrog‘i, Davlat gerbi yoxud Davlat madhiyasi to‘g‘risidagi qonunchilikni birinchi marta buzgan mansabdor shaxsga qanday miqdorda jarima solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BHMning bir baravaridan uch baravarigacha",
+     "BHMning uch baravaridan yetti baravarigacha",
+     "BHMning yetti baravaridan o‘n baravarigacha",
+     "BHMning uch baravaridan besh baravarigacha"
+    ]
+   }
+  },
+  {
+   "id": 1098,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 32-moddasi) Nodir 2025-yil 10-martda mayda bezorilik uchun jarimaga tortildi va jarimani o‘sha oyda to‘ladi. 2026-yil 5-fevralda u yana mayda bezorilik sodir etdi. Ikkinchi ishni ko‘rib chiquvchi organ birinchi jazoni qanday hisobga oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Og‘irlashtiruvchi holat sifatida, chunki bir yil ichida takrorlangan",
+     "Yengillashtiruvchi holat sifatida, chunki jarima ixtiyoriy to‘langan",
+     "Hisobga olinmaydi, chunki jarima to‘lanishi bilan jazo tugagan",
+     "Hisobga olinmaydi, chunki takroriylik faqat jinoyatga taalluqli"
+    ]
+   }
+  },
+  {
+   "id": 1141,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 28¹-moddasi) Haq to‘lanadigan jamoat ishlariga majburiy ravishda jalb etish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) bu jazo ichki ishlar organlari mansabdor shaxslari tomonidan tayinlanadi;",
+     "2) bu jazo sakkiz soatdan ikki yuz qirq soatgacha muddatga tayinlanadi;",
+     "3) bu jazo doimiy ishga ega shaxslarga nisbatan qo‘llanilmaydi;",
+     "4) bu jazo o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga ham qo‘llaniladi;",
+     "5) jazoni o‘tashdan bo‘yin tovlanganda jamoat ishlarining to‘rt soati ma’muriy qamoqning bir kuniga tenglashtiriladi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1159,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 28-moddasi) Nogironligi sababli transport vositasidan foydalanadigan Ravshan svetoforning taqiqlovchi ishorasiga o‘tib ketdi. U mast emas va tekshiruvdan bo‘yin tovlamagan. Sud Ravshanga transport vositasini boshqarish huquqidan mahrum qilish jazosini tayinlashi mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, lekin o‘n besh kundan oshmaydigan muddatga",
+     "Ha, umumiy asoslarda uch yilgacha bo‘lgan muddatga",
+     "Ha, lekin faqat ichki ishlar organi qarori bilan",
+     "Yo‘q, bunday shaxsga ushbu jazo chorasi qo‘llanmaydi"
+    ]
+   }
+  },
+  {
+   "id": 1199,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 131-moddasi) Haydovchilik guvohnomasiga ega Otabek alkogolli ichimlikdan mast holda avtomobil boshqarayotganida to‘xtatildi. Unga Kodeksga ko‘ra qanday ma’muriy jazo qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Boshqarish huquqidan 3 yilga mahrum qilib, BHMning 40 baravari miqdorida jarima",
+     "BHMning 50 baravari miqdorida jarima yoki 15 sutka muddatga ma’muriy qamoq",
+     "Boshqarish huquqidan 1 yilga mahrum qilib, BHMning 20 baravari miqdorida jarima",
+     "Boshqarish huquqidan 2 yilga mahrum qilib, BHMning 30 baravari miqdorida jarima"
+    ]
+   }
+  },
+  {
+   "id": 1222,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 16-moddasi) Harbiy xizmatchilarning ma’muriy javobgarligi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ular ma’muriy huquqbuzarlik uchun, qoida tariqasida, intizom ustavlariga muvofiq javob beradi;",
+     "2) ularga nisbatan ma’muriy qamoqqa olish faqat sud qarori bilan qo‘llaniladi;",
+     "3) yo‘l harakati qoidalarini buzganlik uchun ular umumiy asoslarda ma’muriy javobgar bo‘ladi;",
+     "4) bojxona qoidalarini buzganlik uchun ular faqat intizomiy javobgar bo‘ladi;",
+     "5) muddatli harbiy xizmat harbiy xizmatchilariga jarima solinishi mumkin emas."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5",
+     "1, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1225,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 49-moddasi) “Nur” MChJ direktori Karim 2025-yil noyabrda xodimlarni shaxsiy himoya vositalari bilan ta’minlamagani (mehnatni muhofaza qilish talablarini buzgani) uchun jarimaga tortildi. 2026-yil iyunda bu huquqbuzarlik yana aniqlandi. Karimga qanday miqdorda jarima solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BHMning besh baravaridan o‘n baravarigacha",
+     "BHMning o‘n baravaridan yigirma baravarigacha",
+     "BHMning o‘n baravaridan o‘n besh baravarigacha",
+     "BHMning o‘n besh baravaridan yigirma besh baravarigacha"
+    ]
+   }
+  },
+  {
+   "id": 1386,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 257-moddasi) Davlat sanitariya nazorati organlari nomidan ma’muriy huquqbuzarlik ishlarini ko‘rib chiqish va jarima solishga kimlar haqli?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston Respublikasi Bosh davlat sanitariya vrachi va uning o‘rinbosarlari;",
+     "2) tumanlar (shaharlar) bosh davlat sanitariya vrachlarining o‘rinbosarlari;",
+     "3) viloyatlar va Toshkent shahar bosh davlat sanitariya vrachlari hamda ularning o‘rinbosarlari;",
+     "4) sanitariya nazorati bo‘yicha har qanday davlat inspektori;",
+     "5) tumanlar (shaharlar) bosh davlat sanitariya vrachlari."
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1406,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 243-moddasi) Bolalar masalalari bo‘yicha komissiyalar o‘zlariga taalluqli ma’muriy huquqbuzarlik ishlarini komissiya tarkibi ___ mavjud bo‘lganda ko‘rib chiqishga va oddiy ko‘pchilik ovoz bilan qaror qabul qilishga haqli.",
+   "context": null,
+   "payload": {
+    "options": [
+     "a’zolarining kamida uchdan biri",
+     "a’zolarining kamida yarmi",
+     "a’zolarining kamida uchdan ikkisi",
+     "a’zolarining barchasi"
+    ]
+   }
+  },
+  {
+   "id": 1423,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 29-moddasi) Ma’muriy qamoqqa olish muddati va uni tayinlash tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ma’muriy qamoq, qoida tariqasida, uch sutkadan o‘n besh sutkagacha muddatga qo‘llaniladi;",
+     "2) odatdagi sharoitda ma’muriy qamoqni ichki ishlar organi boshlig‘i tayinlaydi;",
+     "3) favqulodda holat tartibi sharoitida jamoat tartibiga tajovuz uchun o‘ttiz sutkagacha qo‘llanilishi mumkin;",
+     "4) ma’muriy qamoqning eng kam muddati bir sutkani tashkil etadi;",
+     "5) ma’muriy qamoq jinoyat ishlari bo‘yicha tuman (shahar) sudi tomonidan belgilanadi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1425,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 35-moddasi) Ma’muriy qamoq muddati ___ bilan, maxsus huquqdan mahrum etish muddati esa kunlar, oylar, yillar bilan hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "soatlar",
+     "sutkalar",
+     "haftalar",
+     "oylar"
+    ]
+   }
+  },
+  {
+   "id": 1518,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 29-moddasi) Ma’muriy qamoqqa olish chorasi qaysi shaxslarga nisbatan qo‘llanilishi mumkin EMAS?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) pensiya yoshiga yetgan shaxslarga;",
+     "2) homilador ayollarga;",
+     "3) uch yoshgacha bolasi bo‘lgan ayollarga;",
+     "4) uchinchi guruh nogironligi bo‘lgan shaxslarga;",
+     "5) o‘n to‘rt yoshgacha bo‘lgan bolasini yakka o‘zi tarbiyalayotgan shaxslarga."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 4, 5",
+     "2, 3, 5"
+    ]
+   }
+  },
+  {
+   "id": 1561,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 332-moddasi) 17 yoshli kollej talabasi Ulug‘bekka ma’muriy huquqbuzarlik uchun jarima solindi. Ulug‘bekning mustaqil ish haqi yo‘q. Jarima kimdan undirib olinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ota-onasi yoki ular o‘rnini bosuvchi shaxslardan",
+     "Ulug‘bek o‘qiyotgan kollej mablag‘lari hisobidan",
+     "Bolalar masalalari bo‘yicha komissiya mablag‘idan",
+     "Hech kimdan, Ulug‘bek ishga kirgunicha kutiladi"
+    ]
+   }
+  },
+  {
+   "id": 1580,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 333-moddasi) Jarima belgilangan muddatda to‘lanmaganda uni majburiy undirib olish haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jarima huquqbuzarning ish haqi yoki boshqa maoshidan majburiy tartibda undirib olinishi mumkin;",
+     "2) to‘lanmagan jarima avtomatik ravishda ma’muriy qamoq bilan almashtiriladi;",
+     "3) jarima huquqbuzarning nafaqasi yoki stipendiyasidan undirib olinishi mumkin;",
+     "4) huquqbuzar ishlamasa, jarima davlat ijrochisi tomonidan uning mulkidan undiriladi;",
+     "5) jarima ijro hujjatlari bo‘yicha undirib bo‘lmaydigan mol-mulkdan ham undiriladi."
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1593,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 280-moddasi) Kodeksga ko‘ra ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomani kim tuzadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ichki ishlar organlarining profilaktika inspektori, boshqa organlarning mansabdor shaxslari esa tuza olmaydi",
+     "Buzilgan qoidalarga rioya etilishini nazorat qilish zimmasiga yuklatilgan organning vakolatli mansabdor shaxsi",
+     "Ishni keyinchalik mazmunan ko‘rib chiqadigan jinoyat ishlari bo‘yicha tuman (shahar) sudining sudyasi",
+     "Huquqbuzarlik sodir etilgan hududdagi tuman (shahar) prokurori yoki uning vakolatli yordamchisi"
+    ]
+   }
+  },
+  {
+   "id": 1619,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 316-moddasi) Davlat yong‘in nazorati inspektori Feruzaga jarima solish to‘g‘risida qaror chiqardi. Feruza qaror nusxasini 2026-yil 3-martda oldi. U qaror ustidan yuqori turuvchi organga eng kechi bilan qaysi sanagacha shikoyat berishi mumkin (muddatni uzrli sabab bilan tiklash holati bundan mustasno)?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 8-martgacha (shu kun ham kiradi)",
+     "2026-yil 18-martgacha (shu kun ham kiradi)",
+     "2026-yil 13-martgacha (shu kun ham kiradi)",
+     "2026-yil 2-aprelgacha (shu kun ham kiradi)"
+    ]
+   }
+  },
+  {
+   "id": 1650,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 1-moddasi) Kodeksga ko‘ra ma’muriy javobgarlik to‘g‘risidagi qonunchilik tarkibiga qaysi hujjatlar kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tuman hokimlarining qarorlari;",
+     "2) O‘zbekiston Respublikasi Prezidentining farmonlari;",
+     "3) Vazirlar Mahkamasining qarorlari;",
+     "4) vazirliklarning buyruqlari;",
+     "5) viloyatlar va Toshkent shahar hokimlarining qarorlari."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "2, 4, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1654,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 14-moddasi) 17 yoshli Sherzod “Makro” do‘konidan qiymati kichik mahsulotni o‘g‘irlab, oz miqdorda talon-toroj qilish (61-modda) huquqbuzarligini sodir etdi. Uning ishi qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ish faqat umumiy asoslarda ko‘riladi, uni komissiyaga berish mumkin emas",
+     "Javobgarlik istisno etiladi, chunki Sherzod o‘n sakkiz yoshga to‘lmagan",
+     "Ishni komissiyaga berish-bermaslik ko‘rib chiquvchi organ ixtiyorida",
+     "Ish bolalar masalalari bo‘yicha tuman (shahar) komissiyasiga berilishi lozim"
+    ]
+   }
+  },
+  {
+   "id": 1673,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 332¹-moddasi) Lola ilgari ma’muriy jazoga tortilmagan. U mayda bezorilik uchun BHMning 4 baravari miqdorida jarimaga tortildi va qarorni 2026-yil 2-fevralda oldi. Lola qaror ustidan shikoyat qilmay, jarimani 2026-yil 12-fevralda ixtiyoriy to‘lamoqchi. Qancha to‘lashi yetarli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BHMning 2 baravari (jarimaning 50 foizi)",
+     "BHMning 2,8 baravari (jarimaning 70 foizi)",
+     "BHMning 4 baravari (jarimaning to‘liq summasi)",
+     "BHMning 1 baravari (jarimaning 25 foizi)"
+    ]
+   }
+  },
+  {
+   "id": 1768,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 9-moddasi) Anvar 2026-yil martda ma’muriy huquqbuzarlik sodir etdi. Iyun oyida shu qilmish uchun jarima miqdorini kamaytiruvchi qonun kuchga kirdi, ish esa iyul oyida ko‘rilmoqda. Qaysi qoida qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qilmish vaqtidagi qonun qo‘llanadi, chunki qonun orqaga qaytmaydi",
+     "Yangi qonun qo‘llanadi, chunki u orqaga qaytish kuchiga ega",
+     "Qaysi qonunni qo‘llashni ishni ko‘ruvchi organ o‘zi tanlaydi",
+     "Yangi qonun faqat sud ko‘radigan ishlarga nisbatan qo‘llanadi"
+    ]
+   }
+  },
+  {
+   "id": 1797,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 174-moddasi) Yakka tartibdagi tadbirkor Shahzod daromadining bir qismini qasddan yashirib, BHMning 150 baravariga teng soliqni to‘lashdan bo‘yin tovladi (jinoyat alomatlari yo‘q). Shahzodga qanday miqdorda jarima solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BHMning o‘n besh baravaridan yigirma besh baravarigacha",
+     "BHMning o‘ttiz baravaridan ellik baravarigacha",
+     "BHMning ellik baravaridan yuz baravarigacha",
+     "BHMning besh baravaridan o‘n baravarigacha"
+    ]
+   }
+  },
+  {
+   "id": 1808,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 34¹-moddasi) Haydovchiga hisoblangan jarima ballari bir yil davomida o‘n ikki balldan oshsa, u qo‘shimcha jazo tariqasida transport vositalarini boshqarish huquqidan mahrum qilinadi; bunday mahrum qilish muddati ___ kam bo‘lmasligi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "olti oydan",
+     "uch oydan",
+     "bir yildan",
+     "o‘n besh kundan"
+    ]
+   }
+  },
+  {
+   "id": 1809,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 25-moddasi) Jarima haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jarima ma’muriy huquqbuzarlik sodir etishda aybdor shaxsdan davlat hisobiga pul undirishdir;",
+     "2) jarima miqdori ish ko‘rilayotgan vaqtdagi BHMdan kelib chiqib belgilanadi;",
+     "3) fuqarolarga solinadigan jarimaning eng kam miqdori BHMning ellikdan bir qismidan kam bo‘lmasligi kerak;",
+     "4) fuqarolarga jarimaning umumiy eng ko‘p miqdori BHMning besh baravari, mansabdor shaxslarga — o‘n baravari;",
+     "5) hech qanday holatda jarima BHMning yuz baravaridan oshishi mumkin emas."
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4, 5",
+     "1, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1817,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 37-moddasi) Kodeksga ko‘ra ma’muriy jazoga tortilgan shaxs qachon ma’muriy jazoga tortilmagan deb hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazo tayinlangan kundan boshlab olti oy davomida yangi ma’muriy huquqbuzarlik sodir etmasa",
+     "Jazoni o‘tash muddati tugagan kundan boshlab uch yil davomida yangi ma’muriy huquqbuzarlik sodir etmasa",
+     "Jarimani to‘lagan kunning o‘zidan boshlab, hech qanday qo‘shimcha muddat talab etilmasdan",
+     "Jazoni o‘tash muddati tugagan kundan boshlab bir yil davomida yangi huquqbuzarlik sodir etmasa"
+    ]
+   }
+  },
+  {
+   "id": 1933,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 29¹-moddasi) Chet el fuqarosini O‘zbekiston Respublikasi hududidan ma’muriy tarzda chiqarib yuborish uning O‘zbekiston Respublikasiga kirish huquqi keyinchalik ___ muddatga cheklangan holda amalga oshiriladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "olti oydan bir yilgacha",
+     "bir yildan uch yilgacha",
+     "uch yildan besh yilgacha",
+     "besh yildan o‘n yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 1967,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 36-moddasi) Huquqbuzarlik 2026-yil 1-fevralda sodir etilgan. Tergovchi 2026-yil 10-aprelda Bahodirga nisbatan jinoyat ishini tugatish to‘g‘risida qaror chiqardi, lekin uning harakatlarida ma’muriy huquqbuzarlik alomatlari mavjud. Bahodirga ma’muriy jazo eng kechi bilan qachongacha qo‘llanilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 25-aprelgacha",
+     "2026-yil 10-oktabrgacha",
+     "2026-yil 10-maygacha",
+     "2027-yil 1-fevralgacha"
+    ]
+   }
+  },
+  {
+   "id": 2034,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 18, 19, 20, 21-moddalari) Holat va uning Kodeksdagi huquqiy oqibatini moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Zaruriy mudofaa (chegarasidan chiqilmagan)",
+     "Oxirgi zarurat",
+     "Aqli norasolik",
+     "Huquqbuzarlikning kam ahamiyatliligi"
+    ],
+    "right": [
+     "shaxs ma’muriy javobgarlikka tortilishi mumkin emas",
+     "sud huquqbuzarni javobgarlikdan ozod etib, ogohlantirish bilan kifoyalanishi mumkin",
+     "tajovuz qilayotgan shaxsga zarar yetkazib himoyalanish huquqbuzarlik hisoblanmaydi",
+     "yetkazilgan zarar oldi olingan zarardan kam bo‘lsa, harakat huquqbuzarlik hisoblanmaydi"
+    ]
+   }
+  },
+  {
+   "id": 2049,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 27-moddasi) Ma’muriy huquqbuzarlik quroli bo‘lgan ashyoni haq to‘lamasdan majburiy tarzda davlat mulkiga o‘tkazish (musodara qilish) ___ tomonidan qo‘llaniladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "jinoyat ishlari bo‘yicha tuman (shahar) sudi",
+     "ma’muriy ishlar bo‘yicha tuman (shahar) sudi",
+     "tuman (shahar) ichki ishlar organi boshlig‘i",
+     "tuman (shahar) prokurori yoki uning o‘rinbosari"
+    ]
+   }
+  },
+  {
+   "id": 2111,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 22-moddasi) Kodeksga ko‘ra ma’muriy jazo qanday maqsadda qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqbuzarni qonunlarga rioya etish ruhida tarbiyalash va yangi huquqbuzarliklarning oldini olish",
+     "Huquqbuzarga jismoniy azob berish va uning qadr-qimmatini kamsitish orqali uni qattiq jazolash",
+     "Davlat budjetini to‘ldirish va mahalliy budjetlar daromadlarini muntazam oshirishni ta’minlash",
+     "Faqat jabrlanuvchiga yetkazilgan mulkiy zararning to‘liq hajmda qoplanishini ta’minlash"
+    ]
+   }
+  },
+  {
+   "id": 2137,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 11-moddasi) Kodeksga ko‘ra qaysi holatda ma’muriy huquqbuzarlik QASDDAN sodir etilgan deb hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shaxs oqibatlarni ko‘ra bilgan, ammo kaltabinlik bilan ularning oldini olaman deb o‘ylagan bo‘lsa",
+     "Shaxs oqibatlarni oldindan ko‘rishi lozim va mumkin bo‘lgani holda ularni ko‘ra bilmagan bo‘lsa",
+     "Shaxs qilmishi g‘ayrihuquqiyligini bilib, oqibatlar kelib chiqishiga ongli ravishda yo‘l qo‘ygan bo‘lsa",
+     "Shaxs qilmish vaqtida o‘z harakatining ahamiyatini idrok eta olmagan yoki boshqara olmagan bo‘lsa"
+    ]
+   }
+  },
+  {
+   "id": 2224,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 36-moddasi) Davom etayotgan ma’muriy huquqbuzarlik uchun ma’muriy jazo qo‘llash muddati qaysi kundan boshlab hisoblanadi va u qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqbuzarlik aniqlangan kundan boshlab bir yil",
+     "Huquqbuzarlik boshlangan kundan boshlab bir yil",
+     "Huquqbuzarlik aniqlangan kundan boshlab olti oy",
+     "Bayonnoma tuzilgan kundan boshlab uch oy ichida"
+    ]
+   }
+  },
+  {
+   "id": 2304,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 17¹-moddasi) Yo‘l harakati qoidalarining buzilishi maxsus avtomatlashtirilgan foto va video qayd etish texnika vositalari orqali qayd etilgan holatlar haqidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ma’muriy javobgarlikka transport vositasining mulkdori tortiladi;",
+     "2) yuridik shaxsning transport vositasi bo‘yicha javobgarlikka har doim yuridik shaxs rahbari tortiladi;",
+     "3) transport vositasidan fuqarolik-huquqiy munosabatlar asosida belgilangan tartibda foydalangan shaxs ham javobgarlikka tortilishi mumkin;",
+     "4) bunday hollarda huquqbuzarlikning takroriyligi hisobga olinmaydi;",
+     "5) bunday hollarda takroriylik og‘irlashtiruvchi holat sifatida albatta hisobga olinadi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 3, 4",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2377,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 314-moddasi) Ma’muriy huquqbuzarlik to‘g‘risidagi ish bo‘yicha chiqarilgan qaror ustidan kimlar shikoyat berishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jabrlanuvchi;",
+     "2) huquqbuzarlik guvohi;",
+     "3) ma’muriy huquqbuzarlik to‘g‘risida bayonnoma tuzgan organ;",
+     "4) ish bo‘yicha jalb etilgan tarjimon;",
+     "5) o‘ziga nisbatan qaror chiqarilgan shaxsning advokati."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 3",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 2380,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 321-moddasi) Shikoyat yoki protestni ko‘rib chiquvchi organ (mansabdor shaxs) qanday qarorlar qabul qilishi mumkin?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) jazo chorasini kuchaytirgan holda qarorni o‘zgartiradi;",
+     "2) qarorni o‘zgarishsiz, shikoyat yoki protestni esa qanoatlantirishsiz qoldiradi;",
+     "3) shikoyat bergan shaxsga asossiz shikoyat uchun qo‘shimcha jarima soladi;",
+     "4) qarorni bekor qiladi va ishni qayta ko‘rib chiqish uchun yuboradi;",
+     "5) qarorni bekor qiladi va ish yuritishni to‘xtatadi."
+    ],
+    "options": [
+     "2, 4, 5",
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2411,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 178-moddasi) “Oila” supermarketi mansabdor shaxsi Komil yaroqlilik muddati o‘tgan sut mahsulotlarini sotuvga qo‘ydi va ular xaridorlarga sotildi. Komilga Kodeksga ko‘ra qanday jazo qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Huquqbuzarlik ashyolari musodara qilinib, BHMning 3 baravaridan 10 baravarigacha jarima",
+     "Ashyolar musodara qilinmasdan, BHMning 3 baravaridan 5 baravarigacha jarima",
+     "Ashyolar musodara qilinmasdan, BHMning 5 baravaridan 10 baravarigacha jarima",
+     "Huquqbuzarlik ashyolari musodara qilinib, BHMning 7 baravaridan 10 baravarigacha jarima"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1360 @@
+{
+ "batch": 13,
+ "items": [
+  {
+   "id": 1520,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa. Manba qo‘shildi, matn modda bilan aynan moslashtirildi, izoh kengaytirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 54-moddasi) Insonning huquq va erkinliklarini ta’minlash davlatning ___ maqsadidir.",
+    "payload": {
+     "options": [
+      "asosiy",
+      "yakuniy",
+      "oliy",
+      "birlamchi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "54-modda: «Insonning huquq va erkinliklarini ta’minlash davlatning oliy maqsadidir». Konstitutsiya aynan «oliy» so‘zini qo‘llaydi; «asosiy», «yakuniy» va «birlamchi» so‘zlari bu normada yo‘q. Moddaning ikkinchi qismiga ko‘ra davlat inson va fuqaroning Konstitutsiya va qonunlarda mustahkamlangan huquqlari va erkinliklarini ta’minlaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 54-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 54-modda: «Insonning huquq va erkinliklarini ta’minlash davlatning oliy maqsadidir.»"
+  },
+  {
+   "id": 1533,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; fikrlar to‘liq gap emas, to‘g‘ri javob «hammasi» bo‘lib qolgan (standartga zid). Xato fikr qo‘shildi, javob 3 raqamli qilindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 1-moddasi) O‘zbekiston davlati haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.",
+      "2) Davlatning “O‘zbekiston Respublikasi” va “O‘zbekiston” degan nomlari bir ma’noni anglatadi.",
+      "3) 1-moddada O‘zbekiston Respublikasining davlat tili belgilangan.",
+      "4) 1-modda Konstitutsiyaning “Asosiy prinsiplar” deb nomlangan birinchi bo‘limida joylashgan."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3",
+      "1, 2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1-modda: «O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat. Davlatning “O‘zbekiston Respublikasi” va “O‘zbekiston” degan nomlari bir ma’noni anglatadi». Demak, 1- va 2-fikr to‘g‘ri. 4-fikr ham to‘g‘ri: 1-modda «Birinchi bo‘lim. Asosiy prinsiplar» tarkibida. 3-fikr xato: davlat tili — o‘zbek tili ekani 4-moddada belgilangan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 1-modda: «O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.»"
+  },
+  {
+   "id": 1599,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, savol umumiy («Konstitutsiya nima deydi?»), oson. Raqamlangan fikrlar turiga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 50-moddasi) Ta’lim olish huquqiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Davlat bepul umumiy o‘rta ta’lim va boshlang‘ich professional ta’lim olishni kafolatlaydi.",
+      "2) Umumiy o‘rta ta’lim majburiydir.",
+      "3) Maktabgacha ta’lim va tarbiya majburiydir.",
+      "4) Maktabgacha ta’lim va tarbiya, umumiy o‘rta ta’lim davlat nazoratidadir.",
+      "5) Alohida ta’lim ehtiyojlariga ega bolalar uchun inklyuziv ta’lim faqat maxsus maktablarda ta’minlanadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "50-modda: «Davlat bepul umumiy o‘rta ta’lim va boshlang‘ich professional ta’lim olishni kafolatlaydi. Umumiy o‘rta ta’lim majburiydir. Maktabgacha ta’lim va tarbiya, umumiy o‘rta ta’lim davlat nazoratidadir». Shuning uchun 1, 2, 4-fikrlar to‘g‘ri. 3-fikr xato: maktabgacha ta’lim majburiy emas — davlat uni rivojlantirish uchun shart-sharoit yaratadi. 5-fikr xato: inklyuziv ta’lim va tarbiya «ta’lim tashkilotlarida» ta’minlanadi, faqat maxsus maktablarda emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 50-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 50-modda: «Davlat bepul umumiy o‘rta ta’lim va boshlang‘ich professional ta’lim olishni kafolatlaydi. Umumiy o‘rta ta’lim majburiydir.»"
+  },
+  {
+   "id": 1601,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «Hech qanday» kabi kuchsiz variant bor. Chalg‘ituvchilar Konstitutsiyaning boshqa normalari (91, 101, 132-moddalar) asosida qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 113-moddasi) Vakolati tugashi munosabati bilan iste’foga chiqqan O‘zbekiston Respublikasi Prezidenti qaysi lavozimni egallaydi?",
+    "payload": {
+     "options": [
+      "besh yil muddatga Oliy Majlis Senati a’zosi lavozimini",
+      "umrbod Oliy Majlis Senati a’zosi lavozimini",
+      "umrbod Konstitutsiyaviy sud sudyasi lavozimini",
+      "Senat Raisi lavozimini, Senat vakolati muddatiga"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "113-modda: «Vakolati tugashi munosabati bilan iste’foga chiqqan O‘zbekiston Respublikasi Prezidenti umrbod O‘zbekiston Respublikasi Oliy Majlisi Senati a’zosi lavozimini egallaydi». «Besh yil» — Senatning vakolat muddati (91-modda), sobiq Prezidentga taalluqli emas. Konstitutsiyaviy sud sudyalari qayta saylanish huquqisiz o‘n yillik muddatga saylanadi (132-modda). Senat Raisi Prezident taqdimiga binoan senatorlar orasidan saylanadi (101-modda), lavozimni avtomatik egallamaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 113-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 113-modda: «…umrbod O‘zbekiston Respublikasi Oliy Majlisi Senati a’zosi lavozimini egallaydi.»"
+  },
+  {
+   "id": 1616,
+   "action": "rewrite",
+   "reason": "Oddiy atama savoli, manba qavsi yo‘q. 100-modda bo‘yicha raqamlangan fikrlarga aylantirildi, xato fikrlar 101-modda va chaqirib olish ko‘pchiligidan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 100-moddasi) Oliy Majlis Qonunchilik palatasining Spikeri haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Spiker va uning o‘rinbosarlari yashirin ovoz berish orqali deputatlar umumiy sonining ko‘pchilik ovozi bilan saylanadi.",
+      "2) Ayni bir shaxs surunkasiga ikki muddatdan ortiq Spiker bo‘lishi mumkin emas.",
+      "3) Spiker Prezidentning taqdimiga binoan saylanadi.",
+      "4) Spiker farmoyishlar chiqaradi.",
+      "5) Spiker deputatlar umumiy sonining yarmidan ko‘prog‘i ovozi bilan qabul qilingan qarorga binoan muddatidan ilgari chaqirib olinishi mumkin."
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "100-modda: Spiker va o‘rinbosarlari «yashirin ovoz berish orqali deputatlar umumiy sonining ko‘pchilik ovozi bilan» saylanadi; «Ayni bir shaxs surunkasiga ikki muddatdan ortiq… Spikeri bo‘lishi mumkin emas»; «Spikeri farmoyishlar chiqaradi». Demak, 1, 2, 4 to‘g‘ri. 3-fikr xato: Prezident taqdimiga binoan Senat Raisi saylanadi (101-modda), Spiker emas. 5-fikr xato: muddatidan ilgari chaqirib olish uchun deputatlar umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi kerak.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 100-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 100-modda: «…Spikeri farmoyishlar chiqaradi.»; 101-modda: «Senat Raisi O‘zbekiston Respublikasi Prezidentining taqdimiga binoan saylanadi.»"
+  },
+  {
+   "id": 1646,
+   "action": "rewrite",
+   "reason": "1520-savol bilan bir xil fakt (54-modda, «oliy maqsad»). Takrorni bartaraf etish uchun 55-moddaga (zararni davlat tomonidan qoplash) kazus sifatida ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 55-moddasi) Tuman hokimligi mansabdor shaxsining qonunga xilof qarori tufayli fuqaro Jasurning uy-joyiga 40 mln so‘mlik zarar yetkazildi. Konstitutsiyaga ko‘ra Jasurga yetkazilgan zararning o‘rni qaysi sub’ekt tomonidan qoplanishi huquqi kafolatlangan?",
+    "payload": {
+     "options": [
+      "sug‘urta tashkiloti tomonidan",
+      "faqat aybdor mansabdor shaxs tomonidan",
+      "davlat tomonidan",
+      "faqat yuqori turuvchi hokimlik tomonidan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "55-moddaning oxirgi qismi: «Har kim davlat organlarining yoxud ular mansabdor shaxslarining qonunga xilof qarorlari, harakatlari yoki harakatsizligi tufayli yetkazilgan zararning o‘rni davlat tomonidan qoplanishi huquqiga ega». Konstitutsiya zararni qoplash majburiyatini aybdor mansabdor shaxsning o‘ziga ham, yuqori hokimlikka ham, sug‘urta tashkilotiga ham yuklamaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 55-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 55-modda: «…yetkazilgan zararning o‘rni davlat tomonidan qoplanishi huquqiga ega.»"
+  },
+  {
+   "id": 1687,
+   "action": "rewrite",
+   "reason": "Bitta faktni so‘raydigan oddiy savol, manba qavsi yo‘q. Senat va Qonunchilik palatasi vakolatlarini farqlashga qaratilgan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 95-moddasi) Quyidagilardan qaysilari Oliy Majlis Senatining mutlaq vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Prezidentning taqdimiga binoan Konstitutsiyaviy sudni, Oliy sudni, Sudyalar oliy kengashini saylash.",
+      "2) Prezidentning taqdimiga binoan Bosh prokuror lavozimiga nomzodni ko‘rib chiqish hamda ma’qullash.",
+      "3) Prezidentning taqdimiga binoan Vazirlar Mahkamasi a’zoligiga nomzodlarni ko‘rib chiqish va ma’qullash.",
+      "4) Prezidentning taqdimiga binoan Markaziy bank boshqaruvining raisini tayinlash va lavozimidan ozod etish.",
+      "5) Hisob palatasining hisobotini ko‘rib chiqish."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "95-modda Senatning mutlaq vakolatlari qatorida Konstitutsiyaviy sud, Oliy sud, Sudyalar oliy kengashini saylash (1-band), Bosh prokuror nomzodini ma’qullash (2-band), Markaziy bank boshqaruvi raisini tayinlash (5-band)ni nazarda tutadi. 3-fikr xato: Vazirlar Mahkamasi a’zoligiga nomzodlarni Qonunchilik palatasi ma’qullaydi (94-moddaning 5-bandi). 5-fikr xato: Hisob palatasining hisobotini ham Qonunchilik palatasi ko‘rib chiqadi (94-moddaning 2-bandi).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 95-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 95-modda 1-band: «Prezidentining taqdimiga binoan… Konstitutsiyaviy sudini, Oliy sudini, Sudyalar oliy kengashini… saylash»; 94-modda 2, 5-bandlar."
+  },
+  {
+   "id": 1689,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variantdagi kalit iboralar savolda qisman takrorlangan. Stem aniqlashtirildi, variant uzunliklari tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 133-moddasi) Fuqaro sudda ko‘rib chiqilishi tugallangan muayyan ishda o‘ziga nisbatan qo‘llanilgan qonunning Konstitutsiyaga muvofiqligi to‘g‘risida Konstitutsiyaviy sudga shikoyat bilan qaysi shartda murojaat qilishga haqli?",
+    "payload": {
+     "options": [
+      "Oliy sud raisining yozma roziligi olingan bo‘lsa",
+      "himoyaning boshqa barcha sud vositalari tugagan bo‘lsa",
+      "ish faqat birinchi instansiya sudida hal qilingan bo‘lsa",
+      "Bosh prokurorning protest keltirishi rad etilgan bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "133-moddaning ikkinchi qismi: «Fuqarolar va yuridik shaxslar, agar sud orqali himoya qilishning boshqa barcha vositalaridan foydalanib bo‘lingan bo‘lsa… Konstitutsiyaviy sudiga murojaat qilishga haqli». Oliy sud raisining roziligi talab etilmaydi. Ish faqat birinchi instansiyada hal qilingan bo‘lsa, apellyatsiya va kassatsiya vositalari hali tugamagan bo‘ladi. Prokuror protesti murojaat sharti sifatida nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 133-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 133-modda: «Fuqarolar va yuridik shaxslar, agar sud orqali himoya qilishning boshqa barcha vositalaridan foydalanib bo‘lingan bo‘lsa…»"
+  },
+  {
+   "id": 1745,
+   "action": "rewrite",
+   "reason": "Poytaxt (6-modda) fakti 1748-savolda ham bor edi; takror bo‘lmasligi uchun 5-moddaga (davlat ramzlari) ko‘chirildi, manba qo‘shildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 5-moddasi) O‘zbekiston Respublikasi ___ bilan tasdiqlanadigan o‘z davlat ramzlari — bayrog‘i, gerbi va madhiyasiga ega.",
+    "payload": {
+     "options": [
+      "Prezident farmoni",
+      "qonun",
+      "referendum",
+      "Vazirlar Mahkamasi qarori"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "5-modda: «O‘zbekiston Respublikasi qonun bilan tasdiqlanadigan o‘z davlat ramzlari — bayrog‘i, gerbi va madhiyasiga ega. Davlat ramzlari davlat himoyasidadir». Davlat ramzlari Davlat bayrog‘i, Davlat gerbi va Davlat madhiyasi to‘g‘risidagi qonunlar bilan tasdiqlangan; Prezident farmoni, referendum yoki hukumat qarori bu yerda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 5-modda: «O‘zbekiston Respublikasi qonun bilan tasdiqlanadigan o‘z davlat ramzlari — bayrog‘i, gerbi va madhiyasiga ega.»"
+  },
+  {
+   "id": 1748,
+   "action": "rewrite",
+   "reason": "Manba yo‘q, izoh mazmunsiz; 6 va 58-moddalar boshqa savollarda takrorlangan. Yangi moddalar to‘plami va ortiqcha variant bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 4, 25, 26 va 28-moddalari) Moddani uning mazmuni bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "4-modda",
+      "25-modda",
+      "26-modda",
+      "28-modda"
+     ],
+     "right": [
+      "Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas",
+      "O‘zbekiston Respublikasining davlat tili o‘zbek tilidir",
+      "Gumon qilinuvchi o‘zining aybsizligini isbotlashi shart emas",
+      "O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi",
+      "Hibsga olishga faqat sudning qaroriga ko‘ra yo‘l qo‘yiladi"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      0,
+      2
+     ]
+    },
+    "explanation": "4-modda: «O‘zbekiston Respublikasining davlat tili o‘zbek tilidir». 25-modda: «O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi». 26-modda: «Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas». 28-modda: «Gumon qilinuvchi… o‘zining aybsizligini isbotlashi shart emas». Ortiqcha variant — hibsga olishga faqat sud qaroriga ko‘ra yo‘l qo‘yilishi — 27-moddada belgilangan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 4, 25, 26, 28-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 25-modda: «O‘zbekiston Respublikasida o‘lim jazosi taqiqlanadi.»; 26-modda: «Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas.»"
+  },
+  {
+   "id": 1826,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ridan-to‘g‘ri yodlash savoli. Muddatni hisoblashni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 27-moddasi) Ichki ishlar organi xodimlari Sardorni 3-mart kuni soat 10:00 da jinoyat sodir etishda gumon qilib ushladi. Konstitutsiyaga ko‘ra Sardor sudning qarorisiz eng ko‘pi bilan qaysi paytgacha ushlab turilishi mumkin?",
+    "payload": {
+     "options": [
+      "4-mart soat 10:00 gacha",
+      "6-mart soat 10:00 gacha",
+      "5-mart soat 10:00 gacha",
+      "3-mart soat 22:00 gacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "27-modda: «Hibsga olishga, qamoqqa olishga va qamoqda saqlashga faqat sudning qaroriga ko‘ra yo‘l qo‘yiladi. Shaxs sudning qarorisiz qirq sakkiz soatdan ortiq muddat ushlab turilishi mumkin emas». 3-mart soat 10:00 dan 48 soat o‘tgach — 5-mart soat 10:00. 4-mart 10:00 — 24 soat, 6-mart 10:00 — 72 soat, 3-mart 22:00 — 12 soat; bularning hech biri konstitutsiyaviy chegaraga mos emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 27-modda: «Shaxs sudning qarorisiz qirq sakkiz soatdan ortiq muddat ushlab turilishi mumkin emas.»"
+  },
+  {
+   "id": 1856,
+   "action": "rewrite",
+   "reason": "Manba qavsida modda yo‘q, oddiy savol. Raqamlangan fikrlarga aylantirildi; 2223-savol bilan farqlash uchun 154-moddaning ikkinchi va uchinchi qismlariga yo‘naltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 154-moddasi) Konstitutsiyani o‘zgartirish chegaralari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiya 1-moddasining qoidalari qayta ko‘rib chiqilishi mumkin emas.",
+      "2) 154-modda ikkinchi qismining qoidalari qayta ko‘rib chiqilishi mumkin emas.",
+      "3) Poytaxt to‘g‘risidagi 6-modda qoidalari qayta ko‘rib chiqilishi mumkin emas.",
+      "4) Konstitutsiyaga o‘zgartish kiritish to‘g‘risidagi konstitutsiyaviy qonunda Konstitutsiya normalarini qo‘llashning o‘ziga xos xususiyatlari nazarda tutilishi mumkin.",
+      "5) 1-modda qoidalarini faqat referendum yo‘li bilan qayta ko‘rib chiqish mumkin."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "154-moddaning ikkinchi qismi: «Ushbu Konstitutsiya 1-moddasining va ushbu modda ikkinchi qismining qoidalari qayta ko‘rib chiqilishi mumkin emas». Uchinchi qismi: konstitutsiyaviy qonunda «uning normalarini, shuningdek Konstitutsiyaning normalarini qo‘llashning o‘ziga xos xususiyatlari nazarda tutilishi mumkin». Shuning uchun 1, 2, 4 to‘g‘ri. 3-fikr xato: 6-modda bunday taqiq ostida emas. 5-fikr xato: taqiq mutlaq — referendum yo‘li bilan ham 1-moddani qayta ko‘rib chiqib bo‘lmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 154-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 154-modda: «Ushbu Konstitutsiya 1-moddasining va ushbu modda ikkinchi qismining qoidalari qayta ko‘rib chiqilishi mumkin emas.»"
+  },
+  {
+   "id": 1868,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; 4-fikr («xalqaro shartnomalardan past turadi») noaniq. 15-moddaning 2026-yil 25-iyuldan kuchga kirgan yangi tahririga moslab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15-moddasi) Konstitutsiya va qonunlarning ustunligi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasida Konstitutsiya va qonunlarning ustunligi so‘zsiz tan olinadi.",
+      "2) Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makonning asosini tashkil etadi.",
+      "3) Alohida hududlarda yagona huquqiy makon doirasida maxsus huquqiy rejim Prezident farmoni bilan o‘rnatilishi mumkin.",
+      "4) Xalqaro shartnomada qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, xalqaro shartnoma qoidalari qo‘llaniladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 3"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: «…Konstitutsiyasi va qonunlarining ustunligi so‘zsiz tan olinadi»; Konstitutsiya «butun hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makonning asosini tashkil etadi. Alohida hududlarda… Konstitutsiyaviy Qonuni bilan… maxsus huquqiy rejim o‘rnatilishi mumkin»; xalqaro shartnomada boshqacha qoidalar bo‘lsa, «xalqaro shartnomasi qoidalari qo‘llaniladi». 3-fikr xato: maxsus huquqiy rejim Prezident farmoni bilan emas, Konstitutsiyaviy Qonun bilan o‘rnatiladi (2026-yil 13-iyuldagi O‘RQ-1158-son tahriri).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 15-modda (O‘RQ-1158, 13.07.2026 tahriri): «Alohida hududlarda O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan yagona huquqiy makon doirasida maxsus huquqiy rejim o‘rnatilishi mumkin.»"
+  },
+  {
+   "id": 1901,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variant boshqalardan qisqa va «vakolatlari davrida» iborasi bilan ajralib turardi. Vaziyatli savolga aylantirildi, variantlar tenglashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 145-moddasi) Prokuror lavozimiga tayinlangan Sherzod shu paytgacha siyosiy partiya a’zosi edi. Konstitutsiyaga ko‘ra uning partiyaga a’zoligi bilan bog‘liq qanday qoida qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "a’zoligi saqlanadi, faqat partiyada rahbarlik lavozimini egallay olmaydi",
+      "vakolatlari davrida a’zoligini to‘xtatib turadi",
+      "partiyadan butunlay chiqishi va qayta a’zo bo‘lmasligi shart",
+      "a’zoligi Bosh prokurorning ruxsati bilan saqlanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "145-moddaning ikkinchi qismi: «Prokurorlar o‘z vakolatlari davrida siyosiy partiyalarga va siyosiy maqsadlarni ko‘zlovchi boshqa jamoat birlashmalariga a’zolikni to‘xtatib turadilar». Konstitutsiya a’zolikni saqlashga ham, umrbod chiqib ketishga ham yo‘l qo‘ymaydi. Bosh prokuror ruxsati bilan istisno nazarda tutilmagan. Sudyalar uchun esa qat’iyroq qoida bor: ular partiya a’zosi bo‘lishi mumkin emas (136-modda).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 145-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 145-modda: «Prokurorlar o‘z vakolatlari davrida siyosiy partiyalarga… a’zolikni to‘xtatib turadilar.»"
+  },
+  {
+   "id": 1983,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin «Ha/Yo‘q» shaklidagi juda oson savol, izoh yuzaki. 92-moddaning bir necha qismi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 92-moddasi) Oliy Majlis palatalari a’zolariga qo‘yiladigan talablar haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ayni bir shaxs bir paytning o‘zida Qonunchilik palatasi deputati va Senat a’zosi bo‘lishi mumkin emas.",
+      "2) Qonunchilik palatasi deputati bir vaqtning o‘zida viloyat davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas.",
+      "3) Saylov kuni yigirma besh yoshga to‘lgan hamda kamida besh yil O‘zbekiston hududida muqim yashayotgan fuqaro deputat bo‘lishi mumkin.",
+      "4) Senat a’zolari Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan teng miqdorda — olti kishidan saylanadi.",
+      "5) Senat a’zosi bo‘lish uchun saylov kuni o‘ttiz yoshga to‘lish talab etiladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "92-modda: «Ayni bir shaxs bir paytning o‘zida… Qonunchilik palatasi deputati va Senati a’zosi bo‘lishi mumkin emas»; deputat bir vaqtda Jo‘qorg‘i Kenges, viloyat, tuman, shahar vakillik organlarining deputati bo‘lishi mumkin emas; «Saylov kuni yigirma besh yoshga to‘lgan hamda kamida besh yil… muqim yashayotgan» fuqaro deputat ham, senator ham bo‘lishi mumkin. 4-fikr xato: senatorlar «teng miqdorda — to‘rt kishidan» saylanadi. 5-fikr xato: senator uchun ham yosh chegarasi yigirma besh yosh.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 92-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 92-modda: «…teng miqdorda — to‘rt kishidan saylanadi»; «Saylov kuni yigirma besh yoshga to‘lgan…»"
+  },
+  {
+   "id": 2031,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, «Faqat farmonlar va farmoyishlar» kabi uzunligi farqli variant. Stem modda matniga moslashtirildi, variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 110-moddasi) O‘zbekiston Respublikasi Prezidenti Konstitutsiyaga va qonunlarga asoslanib hamda ularni ijro etish yuzasidan respublikaning butun hududida majburiy kuchga ega bo‘lgan qanday hujjatlar chiqaradi?",
+    "payload": {
+     "options": [
+      "qarorlar, buyruqlar va ko‘rsatmalar",
+      "farmonlar, qonunlar va farmoyishlar",
+      "farmonlar, qarorlar va farmoyishlar",
+      "farmonlar, qarorlar va buyruqlar"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "110-modda: Prezident «respublikaning butun hududida majburiy kuchga ega bo‘lgan farmonlar, qarorlar va farmoyishlar chiqaradi». Qonunlarni Oliy Majlis qabul qiladi (93, 99-moddalar), Prezident ularni faqat imzolaydi. Buyruqlar va ko‘rsatmalar Prezident hujjatlari turlari sifatida Konstitutsiyada ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 110-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 110-modda: «…majburiy kuchga ega bo‘lgan farmonlar, qarorlar va farmoyishlar chiqaradi.»"
+  },
+  {
+   "id": 2033,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, yodlash savoli. Sanani hisoblashni talab qiladigan kazusga aylantirildi, chalg‘ituvchi sifatida shu moddadagi olti oylik muddat ishlatildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 155-moddasi) Oliy Majlis 2026-yil 10-martda Konstitutsiyaga o‘zgartish kiritish to‘g‘risidagi taklifni rad etdi. Shu taklif qachondan e’tiboran qayta kiritilishi mumkin?",
+    "payload": {
+     "options": [
+      "2026-yil 10-sentabrdan keyin",
+      "2026-yil 10-iyundan keyin",
+      "2029-yil 10-martdan keyin",
+      "2027-yil 10-martdan keyin"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "155-modda: «Agar O‘zbekiston Respublikasi Oliy Majlisi Konstitutsiyani o‘zgartirish to‘g‘risidagi taklifni rad etsa, taklif bir yil o‘tgandan keyingina qayta kiritilishi mumkin». Demak, 2027-yil 10-martdan keyin. Olti oy (10-sentabr) — Oliy Majlis taklif kiritilgandan keyin konstitutsiyaviy qonun qabul qilishi mumkin bo‘lgan muddat, qayta kiritish muddati emas. Uch oy va uch yil Konstitutsiyada bu masala uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 155-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 155-modda: «…taklif bir yil o‘tgandan keyingina qayta kiritilishi mumkin.»"
+  },
+  {
+   "id": 2038,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri javob moddadagi iboraning aynan nusxasi. Raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 75-moddasi) Diniy tashkilotlar va davlat munosabatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Diniy tashkilotlar davlatdan ajratilgan hamda qonun oldida tengdirlar.",
+      "2) Davlat diniy tashkilotlarning faoliyatiga aralashmaydi.",
+      "3) Davlat faqat Prezident farmoni bilan ro‘yxatga olingan diniy tashkilotlar faoliyatining erkinligini kafolatlaydi.",
+      "4) Davlat qonunda belgilangan tartibda faoliyat ko‘rsatayotgan diniy tashkilotlar faoliyatining erkinligini kafolatlaydi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3",
+      "2, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "75-modda: «Diniy tashkilotlar davlatdan ajratilgan hamda qonun oldida tengdirlar. Davlat diniy tashkilotlarning faoliyatiga aralashmaydi. Davlat qonunda belgilangan tartibda faoliyat ko‘rsatayotgan diniy tashkilotlar faoliyatining erkinligini kafolatlaydi». Shuning uchun 1, 2, 4 to‘g‘ri. 3-fikr xato: kafolat mezoni — qonunda belgilangan tartibda faoliyat ko‘rsatish; Prezident farmoni bilan ro‘yxatga olish talabi yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 75-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 75-modda: «Davlat qonunda belgilangan tartibda faoliyat ko‘rsatayotgan diniy tashkilotlar faoliyatining erkinligini kafolatlaydi.»"
+  },
+  {
+   "id": 2076,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variantdagi kalit ibora kontekstda takrorlanardi. Chalg‘ituvchilar 99-moddaning rad etish holatiga oid normalaridan olindi, case → single (kazus stemda).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 99-moddasi) Quyi palata qonunni qabul qilib, uni belgilangan muddatda Senatga yubordi. Senat qonunni ma’qullash yoki rad etish to‘g‘risida oltmish kun ichida hech qanday qaror qabul qilmadi. Qonunning keyingi taqdiri qanday bo‘ladi?",
+    "payload": {
+     "options": [
+      "Qonunchilik palatasiga qaytariladi va uchdan ikki ovoz bilan qayta ma’qullanishi kerak",
+      "kelishuv komissiyasi tuziladi va qonun odatdagi tartibda qayta ko‘rib chiqiladi",
+      "qabul qilinmagan hisoblanadi va qonunchilik tashabbusi qaytadan kiritilishi lozim",
+      "Qonunchilik palatasi tomonidan imzolanishi va e’lon qilinishi uchun Prezidentga yuboriladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "99-modda: «Agar… Senati qonunni ma’qullash yoki rad etish to‘g‘risida oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun imzolanishi va e’lon qilinishi uchun… Prezidentiga yuboriladi». Uchdan ikki ovoz bilan qayta ma’qullash va kelishuv komissiyasi — Senat qonunni rad etgan holatlar uchun. Qonunni «qabul qilinmagan» deb hisoblash Konstitutsiyada nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 99-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 99-modda: «Agar… Senati qonunni ma’qullash yoki rad etish to‘g‘risida oltmish kun ichida qaror qabul qilmasa, Qonunchilik palatasi tomonidan qonun… Prezidentiga yuboriladi.»"
+  },
+  {
+   "id": 2083,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; variantlar uzun va bir-biriga o‘xshamagan. 104-moddaning uch qismi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 104-moddasi) Qonunchilik palatasi deputati va Senat a’zosining maqomi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Deputatlar va Senatda doimiy asosda ishlovchi senatorlar ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishi mumkin emas.",
+      "2) Deputat Qonunchilik palatasining roziligisiz jinoiy javobgarlikka tortilishi mumkin emas.",
+      "3) Senat a’zosi Prezidentning roziligisiz ushlab turilishi mumkin emas.",
+      "4) Deputatlik yoki senatorlik faoliyati bilan bog‘liq xarajatlar belgilangan tartibda qoplanadi.",
+      "5) Senat a’zosi ilmiy va pedagogik faoliyat bilan ham shug‘ullana olmaydi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "104-modda: xarajatlar «belgilangan tartibda qoplanadi»; deputatlar va doimiy asosda ishlovchi senatorlar «ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishlari mumkin emas»; ular «tegishincha Qonunchilik palatasi yoki Senatning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi… mumkin emas». 3-fikr xato: senatorga nisbatan Senatning roziligi kerak, Prezidentning emas. 5-fikr xato: ilmiy, ijodiy va pedagogik faoliyat ruxsat etilgan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 104-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 104-modda: «Ular tegishincha Qonunchilik palatasi yoki Senatning roziligisiz jinoiy javobgarlikka tortilishi, ushlab turilishi… mumkin emas.»"
+  },
+  {
+   "id": 2092,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variant savoldagi iborani deyarli takrorlardi. IV bo‘lim normalari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 86, 88, 89 va 90-moddalari) Qoraqalpog‘iston Respublikasi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qoraqalpog‘iston Respublikasining hududi va chegaralari uning roziligisiz o‘zgartirilishi mumkin emas.",
+      "2) Qoraqalpog‘iston Respublikasi o‘z ma’muriy-hududiy tuzilishi masalalarini mustaqil hal qiladi.",
+      "3) O‘zbekiston Respublikasi va Qoraqalpog‘iston Respublikasi o‘rtasidagi nizolar Konstitutsiyaviy sud tomonidan hal etiladi.",
+      "4) Qoraqalpog‘iston Respublikasi O‘zbekiston tarkibidan Oliy Majlis qarori asosida ajralib chiqish huquqiga ega.",
+      "5) Qoraqalpog‘iston Respublikasi o‘z Konstitutsiyasiga ega."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "88-modda: hudud va chegaralar «uning roziligisiz o‘zgartirilishi mumkin emas», Qoraqalpog‘iston «o‘z ma’muriy-hududiy tuzilishi masalalarini mustaqil hal qiladi». 86-modda: «Qoraqalpog‘iston Respublikasi o‘z Konstitutsiyasiga ega». 3-fikr xato: 90-moddaga ko‘ra nizolar «murosaga keltiruvchi vositalar yordamida hal etiladi». 4-fikr xato: 89-moddaga ko‘ra ajralib chiqish Qoraqalpog‘iston xalqining umumiy referendumi asosida bo‘ladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 86, 88, 89 va 90-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 88-modda: «Qoraqalpog‘iston Respublikasining hududi va chegaralari uning roziligisiz o‘zgartirilishi mumkin emas.»; 90-modda: «…nizolar murosaga keltiruvchi vositalar yordamida hal etiladi.»"
+  },
+  {
+   "id": 2121,
+   "action": "rewrite",
+   "reason": "Modda raqamini so‘rash (manba qavsi yo‘q, «joriy tahrirda kiritildi» degan tekshirilmagan da’vo). Norma mazmuniga oid «nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 58-moddasi) Davlat xotin-qizlar va erkaklarga jamiyat hamda davlat ishlarini boshqarishda, shuningdek jamiyat va davlat hayotining boshqa sohalarida teng ___ ta’minlaydi.",
+    "payload": {
+     "options": [
+      "huquq va burchlarni",
+      "ish haqi va imtiyozlarni",
+      "huquq va imkoniyatlarni",
+      "kvota va imtiyozlarni"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "58-modda: «Xotin-qizlar va erkaklar teng huquqlidirlar. Davlat xotin-qizlar va erkaklarga… teng huquq va imkoniyatlarni ta’minlaydi». Konstitutsiya «burchlar», «ish haqi», «kvota» yoki «imtiyozlar»ni bu normada tilga olmaydi; aksincha, 19-moddaga ko‘ra imtiyozlar faqat qonunga muvofiq belgilanadi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 58-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 58-modda: «Davlat xotin-qizlar va erkaklarga… teng huquq va imkoniyatlarni ta’minlaydi.»"
+  },
+  {
+   "id": 2162,
+   "action": "rewrite",
+   "reason": "Bo‘lim nomlari bo‘yicha manbasiz yodlash savoli. Rule 8: aniq moddalarga bog‘landi (modda → bo‘lim), ortiqcha variant qo‘shildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 9, 46, 75 va 89-moddalari) Moddani u joylashgan Konstitutsiya bo‘limi nomi bilan moslashtiring (o‘ng ustunda bitta ortiqcha variant bor).",
+    "payload": {
+     "left": [
+      "9-modda (referendum)",
+      "46-modda (ijtimoiy ta’minot huquqi)",
+      "75-modda (diniy tashkilotlar)",
+      "89-modda (Qoraqalpog‘istonning ajralib chiqish huquqi)"
+     ],
+     "right": [
+      "Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari",
+      "Ma’muriy-hududiy va davlat tuzilishi",
+      "Asosiy prinsiplar",
+      "Davlat hokimiyatining tashkil etilishi",
+      "Jamiyat va shaxs"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      4,
+      1
+     ]
+    },
+    "explanation": "Konstitutsiya oltita bo‘limdan iborat: I «Asosiy prinsiplar» (1–18-moddalar), II «Inson va fuqaroning asosiy huquqlari, erkinliklari va burchlari» (19–64), III «Jamiyat va shaxs» (65–82), IV «Ma’muriy-hududiy va davlat tuzilishi» (83–90), V «Davlat hokimiyatining tashkil etilishi» (91–153), VI «Konstitutsiyani o‘zgartirish tartibi» (154–155). Shunga ko‘ra 9-modda — I, 46-modda — II, 75-modda — III, 89-modda — IV bo‘limda. V bo‘lim — ortiqcha variant.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 9, 46, 75, 89-moddalar; bo‘limlar tuzilishi · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 Konstitutsiya tuzilishi: «Birinchi bo‘lim. Asosiy prinsiplar»… «Uchinchi bo‘lim. Jamiyat va shaxs» (65-moddadan), «To‘rtinchi bo‘lim. Ma’muriy-hududiy va davlat tuzilishi» (83–90-moddalar)."
+  },
+  {
+   "id": 2179,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, juda oson bir faktli savol. 7 va 10-moddalar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 7 va 10-moddalari) Xalq hokimiyatchiligi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Xalq davlat hokimiyatining birdan-bir manbaidir.",
+      "2) Konstitutsiyada nazarda tutilmagan tartibda davlat hokimiyati vakolatlarini o‘zlashtirish Konstitutsiyaga xilof hisoblanadi.",
+      "3) Parlamentda vakili bor siyosiy partiya ham O‘zbekiston xalqi nomidan ish olib borishga haqli.",
+      "4) O‘zbekiston xalqi nomidan faqat u saylagan Oliy Majlis va Prezident ish olib borishi mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3",
+      "1, 2, 4",
+      "1, 2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "7-modda: «Xalq davlat hokimiyatining birdan-bir manbaidir»; Konstitutsiyada nazarda tutilmagan tartibda vakolatlarni o‘zlashtirish «Konstitutsiyaga xilof hisoblanadi». 10-modda: «O‘zbekiston xalqi nomidan faqat u saylagan… Oliy Majlisi va Prezidenti ish olib borishi mumkin». 3-fikr xato: 10-moddaga ko‘ra «jamiyatning biron-bir qismi, siyosiy partiya, jamoat birlashmasi… xalqi nomidan ish olib borishga haqli emas».",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 7 va 10-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 10-modda: «Jamiyatning biron-bir qismi, siyosiy partiya, jamoat birlashmasi, ijtimoiy harakat yoki alohida shaxs O‘zbekiston xalqi nomidan ish olib borishga haqli emas.»"
+  },
+  {
+   "id": 2193,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; variantlar uzunligi notekis. Ovozlarni hisoblashni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 99-moddasi) Senat qonunni rad etdi va u Qonunchilik palatasiga qaytarildi. Qayta ko‘rib chiqishda 150 nafar deputatdan 95 nafari qonunni yana ma’qullash uchun ovoz berdi. Qonunni Oliy Majlis tomonidan qabul qilingan deb hisoblash uchun kamida nechta deputat ovozi zarur va natija qanday?",
+    "payload": {
+     "options": [
+      "76 ta — qonun qabul qilingan hisoblanadi",
+      "113 ta — qonun qabul qilingan hisoblanmaydi",
+      "100 ta — qonun qabul qilingan hisoblanmaydi",
+      "91 ta — qonun qabul qilingan hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "99-modda: Senat rad etgan qonunni «qayta ko‘rib chiqishda Qonunchilik palatasi deputatlar umumiy sonining uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qonunni yana ma’qullasa, qonun… qabul qilingan hisoblanadi». 150 ning uchdan ikki qismi — 100; 95 ovoz yetarli emas. 76 — oddiy ko‘pchilik, 113 — to‘rtdan uch qism, 91 — taxminan 60 foiz; Konstitutsiya bu holat uchun ularni nazarda tutmaydi. Qonunchilik palatasi 150 deputatdan iboratligi 92-moddada belgilangan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 99-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 99-modda: «…deputatlar umumiy sonining uchdan ikki qismidan iborat ko‘pchilik ovozi bilan qonunni yana ma’qullasa…»"
+  },
+  {
+   "id": 2209,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; savol faqat pensiyani so‘rab, normaning to‘liq doirasini (nafaqa, ijtimoiy yordam) qamramagan. Stem modda matniga moslashtirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 46-moddasi) Qonun bilan o‘rnatilgan pensiyalar, nafaqalar va boshqa turdagi ijtimoiy yordamning miqdorlari qaysi ko‘rsatkichdan oz bo‘lishi mumkin emas?",
+    "payload": {
+     "options": [
+      "mehnatga haq to‘lashning eng kam miqdoridan",
+      "o‘rtacha oylik ish haqining yarmidan",
+      "rasman belgilangan eng kam iste’mol xarajatlaridan",
+      "bazaviy hisoblash miqdorining besh baravaridan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "46-moddaning ikkinchi qismi: «Qonunda belgilangan pensiyalar, nafaqalar va boshqa turdagi ijtimoiy yordamning miqdorlari rasman belgilangan eng kam iste’mol xarajatlaridan oz bo‘lishi mumkin emas». Eng kam ish haqi, o‘rtacha ish haqining yarmi yoki bazaviy hisoblash miqdori Konstitutsiyada bunday mezon sifatida ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 46-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 46-modda: «…miqdorlari rasman belgilangan eng kam iste’mol xarajatlaridan oz bo‘lishi mumkin emas.»"
+  },
+  {
+   "id": 2215,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, yodlash savoli. Kalendar bo‘yicha hisoblashni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 128-moddasi) Qonunchilik palatasining konstitutsiyaviy vakolat muddati 2029-yilda tugaydi, muddatidan ilgari saylov tayinlanmagan. 2029-yil 21-oktabr yakshanba kuniga to‘g‘ri keladi. Qonunchilik palatasiga navbatdagi saylov qaysi kuni o‘tkaziladi?",
+    "payload": {
+     "options": [
+      "2029-yil 28-oktabrda",
+      "2029-yil 7-oktabrda",
+      "2029-yil 21-oktabrda",
+      "2029-yil 4-noyabrda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "128-modda: saylov «konstitutsiyaviy vakolat muddati tugaydigan yilda — oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida o‘tkaziladi». Uchinchi o‘n kunlik 21-oktabrdan boshlanadi; 2029-yil 21-oktabr yakshanba bo‘lgani uchun saylov aynan shu kuni. 28-oktabr — uchinchi o‘n kunlikning ikkinchi yakshanbasi, 7-oktabr — oyning birinchi yakshanbasi, 4-noyabr — boshqa oy.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 128-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 128-modda: «…oktabr oyi uchinchi o‘n kunligining birinchi yakshanbasida o‘tkaziladi»."
+  },
+  {
+   "id": 2223,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. Stem aniqlashtirildi, variantlar bir xil grammatik shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 154-moddasi) Konstitutsiyaga o‘zgartish va qo‘shimchalar qanday hujjat bilan kiritiladi?",
+    "payload": {
+     "options": [
+      "Prezident farmoni yoki palatalar umumiy sonining yarmidan ko‘pi qabul qilgan qonun bilan",
+      "palatalar umumiy sonining kamida to‘rtdan uch qismi qabul qilgan konstitutsiyaviy qonun bilan",
+      "palatalar umumiy sonining kamida uchdan ikki qismi qabul qilgan konstitutsiyaviy qonun yoki referendum bilan",
+      "faqat referendum bilan, Oliy Majlis bu borada konstitutsiyaviy qonun qabul qila olmaydi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "154-modda: o‘zgartish va qo‘shimchalar «tegishincha… Qonunchilik palatasi deputatlari va Senati a’zolari umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchiligi tomonidan qabul qilingan konstitutsiyaviy qonun yoki… referendumi bilan kiritiladi». To‘rtdan uch qism, oddiy ko‘pchilik yoki Prezident farmoni nazarda tutilmagan; faqat referendum degan variant konstitutsiyaviy qonun yo‘lini inkor etgani uchun xato.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 154-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 154-modda: «…umumiy sonining kamida uchdan ikki qismidan iborat ko‘pchiligi tomonidan qabul qilingan konstitutsiyaviy qonun yoki O‘zbekiston Respublikasining referendumi bilan kiritiladi.»"
+  },
+  {
+   "id": 2300,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, bitta muddatni so‘raydigan savol. 118-moddaning bir necha qoidasi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 118-moddasi) Bosh vazirni lavozimga tayinlash tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonunchilik palatasi Bosh vazir nomzodini taqdimnoma kiritilgan kundan e’tiboran o‘n kun ichida ko‘rib chiqadi.",
+      "2) Nomzod deputatlar umumiy sonining yarmidan ko‘pi ovoz bergan taqdirda ma’qullangan hisoblanadi.",
+      "3) Nomzod ikki marta rad etilgan taqdirda Prezident Qonunchilik palatasini tarqatib yuborishga haqli.",
+      "4) Prezident nomzodni barcha siyosiy partiyalar fraksiyalari bilan maslahatlashuvlar o‘tkazilganidan so‘ng taqdim etadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 4",
+      "2, 3",
+      "1, 2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "118-modda: Qonunchilik palatasi nomzodni «taqdimnoma kiritilgan kundan e’tiboran o‘n kun ichida ko‘rib chiqadi»; nomzod deputatlar «umumiy sonining yarmidan ko‘pi tomonidan ovoz berilgan taqdirda ma’qullangan hisoblanadi»; nomzod Prezident tomonidan «barcha siyosiy partiyalar fraksiyalari bilan maslahatlashuvlar o‘tkazilganidan so‘ng taqdim etiladi». 3-fikr xato: Prezident Bosh vazirni tayinlash va Qonunchilik palatasini tarqatib yuborish huquqiga nomzod «uch marta rad etilgan taqdirda» ega bo‘ladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 118-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 118-modda: «Bosh vazir lavozimiga taqdim etilgan nomzod uch marta rad etilgan taqdirda… Prezidenti Bosh vazirni tayinlaydi va… Qonunchilik palatasini tarqatib yuborishga haqli.»"
+  },
+  {
+   "id": 2321,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variantdagi «Faqat» so‘zi javobni ochib berardi. Vaziyatli savolga aylantirildi, variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 31-moddasi) Tergov jarayonida Akmalning telefon orqali so‘zlashuvlari sirini cheklash zarurati tug‘ildi. Konstitutsiyaga ko‘ra bu huquqni cheklashga qanday asosda yo‘l qo‘yiladi?",
+    "payload": {
+     "options": [
+      "prokurorning sanksiyasiga asosan",
+      "faqat qonunga muvofiq va sudning qaroriga asosan",
+      "tergovchining asoslantirilgan qaroriga asosan",
+      "aloqa operatorining roziligiga asosan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "31-moddaning ikkinchi qismi: «Har kim yozishmalari, telefon orqali so‘zlashuvlari, pochta, elektron va boshqa xabarlari sir saqlanishi huquqiga ega. Ushbu huquqning cheklanishiga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi». Prokuror sanksiyasi, tergovchi qarori yoki aloqa operatori roziligi Konstitutsiyaga ko‘ra yetarli asos emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 31-modda: «Ushbu huquqning cheklanishiga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 2355,
+   "action": "rewrite",
+   "reason": "1689-savol bilan bir xil fakt (Konstitutsiyaviy sudga shikoyat sharti). Takrorni bartaraf etish uchun 133-moddaning boshqa qismiga (qarorning kuchga kirishi va qat’iyligi) ko‘chirildi; case → single.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 133-moddasi) Konstitutsiyaviy sud 2026-yil 12-mayda qaror qabul qildi, qaror 15-mayda rasman e’lon qilindi. Qaror qachondan kuchga kiradi va uning ustidan shikoyat qilish mumkinmi?",
+    "payload": {
+     "options": [
+      "12-maydan; Oliy sudga shikoyat qilish mumkin",
+      "15-maydan; Oliy Majlis Senatiga shikoyat qilish mumkin",
+      "12-maydan; qaror qat’iy, shikoyat qilinmaydi",
+      "15-maydan; qaror qat’iy, shikoyat qilinmaydi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "133-modda: «Konstitutsiyaviy sudning qarori rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi. Konstitutsiyaviy sudning qarori qat’iy va uning ustidan shikoyat qilinishi mumkin emas». Shuning uchun qaror 15-maydan kuchga kiradi. Qabul qilingan kun (12-may) kuchga kirish sanasi emas; Oliy sud yoki Senatga shikoyat qilish Konstitutsiyada nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 133-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 133-modda: «Konstitutsiyaviy sudning qarori rasmiy e’lon qilingan kundan e’tiboran kuchga kiradi. Konstitutsiyaviy sudning qarori qat’iy…»"
+  },
+  {
+   "id": 2418,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oson yodlash savoli. 96-moddaning bir necha qismi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 96-moddasi) Oliy Majlis palatalarining ish tartibi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Qonunchilik palatasining sessiyalari, qoida tariqasida, sentabrning birinchi ish kunidan kelgusi yilning iyun oyi oxirgi ish kuniga qadar o‘tkaziladi.",
+      "2) Senat majlislari zaruratga qarab, lekin yiliga kamida uch marta o‘tkaziladi.",
+      "3) Palatalar majlislari barcha deputatlar, senatorlar umumiy sonining yarmidan ko‘pi ishtirok etayotgan bo‘lsa, vakolatli hisoblanadi.",
+      "4) Konstitutsiyaviy qonunlarni qabul qilishda deputatlar, senatorlar umumiy sonining kamida to‘rtdan uch qismi ishtirok etishi shart.",
+      "5) Qonunchilik palatasining birinchi majlisi saylovdan keyin bir oydan kechiktirmay chaqiriladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "96-modda: sessiyalar «sentabrning birinchi ish kunidan boshlab kelgusi yilning iyun oyi oxirgi ish kuniga qadar»; Senat majlislari «yiliga kamida uch marta»; majlislar umumiy sonning «yarmidan ko‘pi» ishtirok etsa vakolatli. 4-fikr xato: konstitutsiyaviy qonunlarni qabul qilishda «kamida uchdan ikki qismi» ishtirok etishi shart. 5-fikr xato: Qonunchilik palatasining birinchi majlisi saylovdan keyin «ikki oydan» kechiktirmay chaqiriladi (bir oy — Senat uchun, u tarkib topganidan keyin).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 96-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 96-modda: «Konstitutsiyaviy qonunlarni qabul qilishda barcha deputatlar, senatorlar umumiy sonining kamida uchdan ikki qismi ishtirok etishi shart.»"
+  },
+  {
+   "id": 2460,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; kazusda 55 foiz bilan oson javob. Ovozni hisoblash va oqibatni farqlashni talab qiladigan kazusga aylantirildi; case → single.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 119-moddasi) Bosh vazir va Qonunchilik palatasi o‘rtasidagi ziddiyatlar doimiy tus oldi. Deputatlar umumiy sonining uchdan bir qismi tomonidan Prezident nomiga kiritilgan taklif bo‘yicha Bosh vazirga ishonchsizlik votumi masalasi muhokamaga kiritildi va 150 deputatdan 110 nafari votum uchun ovoz berdi. Bunday holatda qanday huquqiy oqibat yuzaga keladi?",
+    "payload": {
+     "options": [
+      "votum qabul qilinmaydi, chunki to‘rtdan uch qismi — kamida 113 ovoz talab etiladi",
+      "Qonunchilik palatasi Bosh vazirni o‘zi lavozimidan ozod etadi, Vazirlar Mahkamasi a’zolari lavozimida qoladi",
+      "Prezident Bosh vazirni ozod etish to‘g‘risida qaror qabul qiladi, Vazirlar Mahkamasining butun tarkibi iste’foga chiqadi",
+      "Prezident Qonunchilik palatasini tarqatib yuborishi va uch oy ichida yangi saylov tayinlashi shart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "119-modda: votum «deputatlari umumiy sonining kamida uchdan ikki qismi ovoz bersa, qabul qilingan hisoblanadi. Bunday holatda… Prezidenti Bosh vazirni lavozimidan ozod etish to‘g‘risida qaror qabul qiladi. Bunda… Vazirlar Mahkamasining butun tarkibi Bosh vazir bilan birga iste’foga chiqadi». 150 ning uchdan ikki qismi — 100, 110 ovoz yetarli. To‘rtdan uch qism talab qilinmaydi. Bosh vazirni Qonunchilik palatasi emas, Prezident ozod etadi. Votum Qonunchilik palatasini tarqatib yuborishga olib kelmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 119-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 119-modda: «Bunda O‘zbekiston Respublikasi Vazirlar Mahkamasining butun tarkibi Bosh vazir bilan birga iste’foga chiqadi.»"
+  },
+  {
+   "id": 2482,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; chalg‘ituvchilar absurd («to‘liq senzura»), to‘g‘ri javob yaqqol. Raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 33-moddasi) Axborot erkinligi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Har kim istalgan axborotni izlash, olish va tarqatish huquqiga ega.",
+      "2) Davlat Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun shart-sharoitlar yaratadi.",
+      "3) Axborot olish huquqi Vazirlar Mahkamasining qarori bilan ham cheklanishi mumkin.",
+      "4) Axborot olish huquqini cheklashga davlat sirlari oshkor etilishining oldini olish maqsadida zarur bo‘lgan doirada yo‘l qo‘yiladi."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3",
+      "1, 2, 3",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "33-modda: «Har kim istalgan axborotni izlash, olish va tarqatish huquqiga ega. Davlat Internet jahon axborot tarmog‘idan foydalanishni ta’minlash uchun shart-sharoitlar yaratadi». Cheklashga «faqat qonunga muvofiq» va sanab o‘tilgan maqsadlarda, jumladan «davlat sirlari… oshkor etilishining oldini olish maqsadida zarur bo‘lgan doirada» yo‘l qo‘yiladi. 3-fikr xato: cheklash faqat qonunga muvofiq bo‘lishi mumkin, hukumat qarori bilan emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 33-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 33-modda: «Axborotni izlash, olish va tarqatishga bo‘lgan huquqni cheklashga faqat qonunga muvofiq… yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 2496,
+   "action": "rewrite",
+   "reason": "Modda raqamini so‘rash, manba qavsi yo‘q. Prinsiplarni aniqlashga qaratilgan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 17-moddasi) Quyidagilardan qaysilari O‘zbekiston tashqi siyosati asoslanadigan prinsiplar sifatida 17-moddada sanab o‘tilgan?",
+    "payload": {
+     "statements": [
+      "1) Davlatlarning suveren tengligi.",
+      "2) Harbiy-siyosiy bloklarga qo‘shilmaslik.",
+      "3) Nizolarni tinch yo‘l bilan hal etish.",
+      "4) Boshqa davlatlarning ichki ishlariga aralashmaslik."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 2"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: tashqi siyosat «davlatlarning suveren tengligi, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, davlatlarning hududiy yaxlitligi, nizolarni tinch yo‘l bilan hal etish, boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga» asoslanadi. 2-fikr xato: harbiy-siyosiy bloklarga qo‘shilmaslik 17-moddada yo‘q; aksincha, 18-moddaga ko‘ra O‘zbekiston ittifoqlar tuzishi va davlatlararo tuzilmalarga kirishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 17-modda: «O‘zbekistonning tashqi siyosati davlatlarning suveren tengligi… nizolarni tinch yo‘l bilan hal etish, boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga… asoslanadi.»"
+  },
+  {
+   "id": 2526,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, to‘g‘ridan-to‘g‘ri yodlash savoli. Vaziyatli kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 20-moddasi) Fuqaro Dilshod va tuman soliq inspeksiyasi o‘rtasida jismoniy shaxslarning mol-mulk solig‘i bo‘yicha nizo chiqdi. Nizoga taalluqli qonun normasi ikki xil ma’noda tushunilishi mumkin. Konstitutsiyaga ko‘ra bu noaniqlik qanday talqin etiladi?",
+    "payload": {
+     "options": [
+      "soliq inspeksiyasi foydasiga",
+      "Dilshodning foydasiga",
+      "Vazirlar Mahkamasi tushuntirishiga ko‘ra",
+      "yuqori soliq organi xatiga ko‘ra"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-modda: «Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi». Dilshod — inson, soliq inspeksiyasi — davlat organi, shuning uchun noaniqlik Dilshod foydasiga hal qilinadi. Davlat organi foydasiga yoki boshqa organ tushuntirishiga ko‘ra talqin qilish bu konstitutsiyaviy qoidaga zid.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 20-modda: «…qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi.»"
+  },
+  {
+   "id": 2527,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variantda «ushlanganidan» kabi noaniq ibora. Haqiqiy cheklash paytini aniqlashni talab qiladigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 29-moddasi) Rustam 5-aprel kuni soat 14:00 da ko‘chada ushlandi va shu paytdan uning harakatlanish erkinligi amalda cheklandi. Ushlash bayonnomasi soat 17:00 da tuzildi, birinchi so‘roq 6-aprel kuni o‘tkazildi. Rustam qaysi paytdan e’tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega?",
+    "payload": {
+     "options": [
+      "5-aprel soat 17:00 dan",
+      "6-aprel, birinchi so‘roqdan",
+      "5-aprel soat 14:00 dan",
+      "ish sudga yuborilgan paytdan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "29-moddaning ikkinchi qismi: «Har bir shaxs jinoyat protsessining har qanday bosqichida, shaxs ushlanganida esa uning harakatlanish erkinligi huquqi amalda cheklangan paytdan e’tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega». Rustamning erkinligi soat 14:00 da cheklangan. Bayonnoma tuzilgan vaqt, birinchi so‘roq yoki ishning sudga yuborilishi bu huquqning boshlanish nuqtasi emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 29-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 29-modda: «…shaxs ushlanganida esa uning harakatlanish erkinligi huquqi amalda cheklangan paytdan e’tiboran o‘z tanloviga ko‘ra advokat yordamidan foydalanish huquqiga ega.»"
+  },
+  {
+   "id": 2544,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin fikrlar eng ma’lum vakolatlardan iborat va javob boshqa savollar bilan bir xil. Kamroq ma’lum bandlar va 94, 95-moddalardan chalg‘ituvchilar bilan qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 93-moddasi) Quyidagilardan qaysilari Oliy Majlis Qonunchilik palatasi va Senatining birgalikdagi vakolatlariga kiradi?",
+    "payload": {
+     "statements": [
+      "1) Xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish.",
+      "2) Prezidentning taqdimiga binoan Bosh vazir nomzodini ko‘rib chiqish va ma’qullash.",
+      "3) Markaziy saylov komissiyasini tuzish.",
+      "4) Prezidentning taqdimiga binoan Markaziy bank boshqaruvining raisini tayinlash.",
+      "5) Davlat mukofotlari va unvonlarini ta’sis etish."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "93-modda birgalikdagi vakolatlar qatorida «xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish» (3-band), «davlat mukofotlari va unvonlarini ta’sis etish» (14-band), «Markaziy saylov komissiyasini tuzish» (15-band)ni sanaydi. 2-fikr xato: Bosh vazir nomzodini ma’qullash — Qonunchilik palatasining mutlaq vakolati (94-modda). 4-fikr xato: Markaziy bank boshqaruvi raisini tayinlash — Senatning mutlaq vakolati (95-modda).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 93-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 93-modda: «3) xalqaro shartnomalarni ratifikatsiya va denonsatsiya qilish; …14) davlat mukofotlari va unvonlarini ta’sis etish; 15) …Markaziy saylov komissiyasini tuzish»."
+  },
+  {
+   "id": 2567,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q. Stem va variantlar bir xil tuzilishga keltirildi, izohga 90-modda qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 85-moddasi) Qoraqalpog‘iston Respublikasining maqomi va O‘zbekiston Respublikasi bilan munosabati qanday belgilangan?",
+    "payload": {
+     "options": [
+      "avtonom — O‘zbekiston tarkibiga kiradi, maqomi Prezident farmoni bilan belgilanadi",
+      "mustaqil — O‘zbekiston bilan konfederatsiya shartnomasi asosida ittifoq tuzgan",
+      "muxtor — O‘zbekiston tarkibiga kiradi, boshqaruvi Vazirlar Mahkamasiga bo‘ysunadi",
+      "suveren — O‘zbekiston tarkibiga kiradi, suvereniteti O‘zbekiston tomonidan muhofaza etiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "85-modda: «Suveren Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibiga kiradi. Qoraqalpog‘iston Respublikasining suvereniteti O‘zbekiston Respublikasi tomonidan muhofaza etiladi». Konstitutsiya Qoraqalpog‘istonni avtonom viloyat, muxtor okrug yoki konfederatsiya sub’ekti deb belgilamaydi; o‘zaro munosabatlar Konstitutsiya doirasidagi shartnoma va bitimlar bilan tartibga solinadi (90-modda).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 85-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 85-modda: «Suveren Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibiga kiradi.»"
+  },
+  {
+   "id": 2585,
+   "action": "rewrite",
+   "reason": "Qonunchilik palatasining 150 deputatdan iboratligi 2193-savolda ham ishlatilgan; 92-moddaning boshqa qismiga (Prezident tayinlaydigan senatorlar) ko‘chirildi, manba qo‘shildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 92-moddasi) Oliy Majlis Senatining ___ nafar a’zosi fan, san’at, adabiyot, ishlab chiqarish sohasida hamda davlat va jamiyat faoliyatining boshqa tarmoqlarida katta amaliy tajribaga ega bo‘lgan hamda alohida xizmat ko‘rsatgan eng obro‘li fuqarolar orasidan Prezident tomonidan tayinlanadi.",
+    "payload": {
+     "options": [
+      "to‘rt",
+      "o‘n olti",
+      "to‘qqiz",
+      "o‘n"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "92-modda: «Senatining to‘qqiz nafar a’zosi… eng obro‘li fuqarolar orasidan O‘zbekiston Respublikasi Prezidenti tomonidan tayinlanadi». «To‘rt» — Qoraqalpog‘iston, har bir viloyat va Toshkent shahridan saylanadigan senatorlar soni. «O‘n olti» va «o‘n» Konstitutsiyaning amaldagi tahririda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 92-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 92-modda: «O‘zbekiston Respublikasi Oliy Majlisi Senatining to‘qqiz nafar a’zosi… Prezidenti tomonidan tayinlanadi.»"
+  },
+  {
+   "id": 2629,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin bitta raqamli oson «nuqtalar o‘rniga» savoli. Prezidentlikka nomzod talablari bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 106-moddasi) Fuqaro Anvar 36 yoshda, davlat tilini yaxshi biladi. U so‘nggi 7 yil davomida O‘zbekiston hududida muqim yashamoqda, undan oldin 12 yil chet elda yashagan. Anvar navbatdagi saylovda O‘zbekiston Respublikasi Prezidenti lavozimiga saylanishi mumkinmi?",
+    "payload": {
+     "options": [
+      "Ha — muqim yashash muddati kamida besh yil bo‘lishi kifoya",
+      "Yo‘q — nomzod kamida qirq yoshga to‘lgan bo‘lishi lozim",
+      "Yo‘q — saylovgacha kamida o‘n yil muqim yashashi lozim",
+      "Ha — yosh va til bo‘yicha talablar bajarilgani kifoya"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "106-modda: Prezident lavozimiga «o‘ttiz besh yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan, bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan» fuqaro saylanishi mumkin. Anvar yosh va til talablariga javob beradi, lekin 7 yillik muqim yashash yetarli emas. Besh yil — deputat va senator uchun talab (92-modda). Qirq yosh talabi Konstitutsiyada yo‘q. Prezident yetti yil muddatga saylanadi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 106-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 106-modda: «…bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi saylanishi mumkin.»"
+  },
+  {
+   "id": 2637,
+   "action": "rewrite",
+   "reason": "Manba qavsida modda yo‘q; savol modda raqamini ham so‘rab, ikki faktni aralashtirgan. Stem bitta faktga qaratildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 11-moddasi) O‘zbekiston Respublikasi davlat hokimiyatining tizimi qaysi prinsipga asoslanadi?",
+    "payload": {
+     "options": [
+      "hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi",
+      "hokimiyatning markaziy, mahalliy va o‘zini o‘zi boshqarish darajalariga bo‘linishi",
+      "hokimiyatning qonun chiqaruvchi, ijro etuvchi va nazorat hokimiyatiga bo‘linishi",
+      "hokimiyatning qonun chiqaruvchi, ijro etuvchi va prokuratura hokimiyatiga bo‘linishi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: «O‘zbekiston Respublikasi davlat hokimiyatining tizimi — hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi». Konstitutsiya «nazorat» yoki «prokuratura hokimiyati»ni alohida tarmoq sifatida belgilamaydi; prokuratura organlari 145-moddaga ko‘ra Konstitutsiya va qonunlarga bo‘ysungan holda mustaqil ish yuritadi. Markaziy va mahalliy darajalar hokimiyat bo‘linishi prinsipi emas.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 11-modda: «…hokimiyatning qonun chiqaruvchi, ijro etuvchi va sud hokimiyatiga bo‘linishi prinsipiga asoslanadi.»"
+  },
+  {
+   "id": 2691,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, bir raqamli oson savol. 128-moddaning boshqa qoidalari bilan raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 128-moddasi) Saylov huquqi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining o‘n sakkiz yoshga to‘lgan fuqarolari saylash huquqiga ega.",
+      "2) Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar saylanishi mumkin emas.",
+      "3) Fuqaro bir vaqtning o‘zida uchtadan ortiq davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas.",
+      "4) Senat a’zolari mahalliy vakillik organlari deputatlari saylanganidan so‘ng bir oy ichida saylanadi.",
+      "5) Har bir saylovchi saylanadigan organlar soniga teng ovozga ega."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "128-modda: «O‘zbekiston Respublikasining o‘n sakkiz yoshga to‘lgan fuqarolari saylash huquqiga ega»; «Sud tomonidan muomalaga layoqatsiz deb topilgan fuqarolar… saylanishi mumkin emas»; senatorlar mahalliy deputatlar «saylanganidan so‘ng bir oy ichida» saylanadi. 3-fikr xato: fuqaro bir vaqtda «ikkidan ortiq» vakillik organining deputati bo‘lishi mumkin emas. 5-fikr xato: «Har bir saylovchi bir ovozga ega».",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 128-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 128-modda: «O‘zbekiston Respublikasi fuqarosi bir vaqtning o‘zida ikkidan ortiq davlat hokimiyati vakillik organining deputati bo‘lishi mumkin emas.»"
+  },
+  {
+   "id": 2703,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; «Ikki palatali» varianti ikki marta uchrab, javobni oson topishga imkon berardi. Palatalar vakolat muddati bo‘yicha aniq savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 91-moddasi) Oliy Majlis Qonunchilik palatasi va Senatining vakolat muddati qancha?",
+    "payload": {
+     "options": [
+      "yetti yil",
+      "to‘rt yil",
+      "olti yil",
+      "besh yil"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "91-modda: «O‘zbekiston Respublikasi Oliy Majlisi ikki palatadan — Qonunchilik palatasi (quyi palata) va Senatdan (yuqori palata) iborat»; «Qonunchilik palatasi va Senati vakolat muddati — besh yil». Yetti yil — Prezidentning vakolat muddati (106-modda). To‘rt va olti yil Konstitutsiyaning amaldagi tahririda palatalar uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 91-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 91-modda: «O‘zbekiston Respublikasi Oliy Majlisining Qonunchilik palatasi va Senati vakolat muddati — besh yil.»"
+  },
+  {
+   "id": 2729,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, bitta raqamni so‘raydigan savol. 98-modda sub’ektlari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 98-moddasi) Qonunchilik tashabbusi va qonunchilik takliflari haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan fuqarolar qonunchilik takliflarini Qonunchilik palatasiga kiritishga haqli.",
+      "2) Oliy Majlis Senati qonunchilik takliflarini Qonunchilik palatasiga kiritishga haqli.",
+      "3) Konstitutsiyaviy sud, Oliy sud va Bosh prokuror o‘z vakolatlari jumlasiga kiritilgan masalalar bo‘yicha qonunchilik tashabbusi huquqiga ega.",
+      "4) Markaziy bank o‘z vakolatlari jumlasiga kiritilgan masalalar bo‘yicha qonunchilik tashabbusi huquqiga ega."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "98-modda: Konstitutsiyaviy sud, Oliy sud va Bosh prokuror «o‘z vakolatlari jumlasiga kiritilgan masalalar bo‘yicha qonunchilik tashabbusi huquqiga egadir»; «saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan fuqarolari, … Senati, … Inson huquqlari bo‘yicha vakili (ombudsman), … Markaziy saylov komissiyasi qonunchilik takliflarini… kiritishga haqli». 4-fikr xato: Markaziy bank 98-moddada qonunchilik tashabbusi sub’ektlari qatorida ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 98-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 98-modda: «O‘zbekiston Respublikasining saylov huquqiga ega bo‘lgan, yuz ming nafardan kam bo‘lmagan fuqarolari, … Senati… qonunchilik takliflarini… kiritishga haqli.»"
+  },
+  {
+   "id": 2748,
+   "action": "rewrite",
+   "reason": "Manba bor, lekin to‘g‘ri javob «barchasi» (1, 2, 3, 4) — standartga zid. Ikki xato fikr (145-modda bilan chalkashtirish, 136-moddaning boshqa qismi) kiritildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 136-moddasi) Sudyalarning maqomi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sudyalar mustaqildirlar, faqat Konstitutsiya va qonunga bo‘ysunadilar.",
+      "2) Sudyalar daxlsizdir.",
+      "3) Sudyalar o‘z vakolatlari davrida siyosiy partiyalarga a’zolikni to‘xtatib turadilar.",
+      "4) Sudyalar muayyan ishlar bo‘yicha hisobdor bo‘lmaydi.",
+      "5) Sudning qayta tashkil etilishi sudyani lavozimidan ozod etish uchun asos bo‘ladi."
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "136-modda: «Sudyalar mustaqildirlar, faqat Konstitutsiya va qonunga bo‘ysunadilar… Sudyalar muayyan ishlar bo‘yicha hisobdor bo‘lmaydi»; «Sudyalar daxlsizdir». 3-fikr xato: sudyalar siyosiy partiyalarning a’zosi bo‘lishi umuman mumkin emas; a’zolikni «to‘xtatib turish» qoidasi prokurorlarga tegishli (145-modda). 5-fikr xato: «Sudning qayta tashkil etilishi yoki tugatilishi sudyani lavozimidan ozod etish uchun asos bo‘lib xizmat qilishi mumkin emas».",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 136-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 136-modda: «Sudyalar siyosiy partiyalarning a’zosi bo‘lishi… mumkin emas.»; «Sudning qayta tashkil etilishi yoki tugatilishi sudyani lavozimidan ozod etish uchun asos bo‘lib xizmat qilishi mumkin emas.»"
+  },
+  {
+   "id": 2753,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, oddiy yodlash savoli. 2076 va 2193-savollardagi faktlardan farqlash uchun veto qo‘yilgan qonun bo‘yicha kazusga aylantirildi; chalg‘ituvchilar shu moddadagi boshqa muddatlar.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 99-moddasi) Prezident qonunni o‘z e’tirozlari bilan Oliy Majlisga qaytardi. Qonunchilik palatasi deputatlari va Senat a’zolari qonunni avvalgi qabul qilingan tahririda tegishincha umumiy sonining uchdan ikki qismidan iborat ko‘pchilik ovozi bilan yana ma’qulladi. Prezident bu qonunni qancha muddat ichida imzolashi va e’lon qilishi kerak?",
+    "payload": {
+     "options": [
+      "oltmish kun ichida",
+      "o‘n kun ichida",
+      "o‘n to‘rt kun ichida",
+      "o‘ttiz kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "99-modda: «Agar qonun avvalgi qabul qilingan tahririda… kamida uchdan ikki qismidan iborat ko‘pchilik ovozi bilan ma’qullansa, qonun… Prezidenti tomonidan o‘n to‘rt kun ichida imzolanishi va e’lon qilinishi kerak». Oltmish kun — Prezidentning odatdagi imzolash muddati (u ham Senatning ko‘rib chiqish muddati). O‘n kun — qonunni Senatga yoki Prezidentga yuborish muddati. O‘ttiz kun bu modda uchun belgilanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 99-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 99-modda: «…qonun O‘zbekiston Respublikasi Prezidenti tomonidan o‘n to‘rt kun ichida imzolanishi va e’lon qilinishi kerak.»"
+  },
+  {
+   "id": 2776,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; savol faqat shaxsni so‘ragan. Vakolat oluvchi va saylov muddatini birga tekshiradigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 112-moddasi) Amaldagi Prezident og‘ir kasallik sababli o‘z vazifalarini bajara olmaydigan holatga tushib qoldi. Konstitutsiyaga ko‘ra uning vazifa va vakolatlari vaqtincha kimning zimmasiga yuklatiladi va yangi Prezident saylovi qaysi muddatda o‘tkaziladi?",
+    "payload": {
+     "options": [
+      "Qonunchilik palatasi Spikeri; uch oy ichida",
+      "Senat Raisi; olti oy ichida",
+      "Senat Raisi; uch oy ichida",
+      "Bosh vazir; olti oy ichida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "112-modda: Prezident «o‘z vazifalarini bajara olmaydigan holatlarda uning vazifa va vakolatlari vaqtincha… Senati Raisining zimmasiga yuklatiladi, bunda uch oy muddat ichida… Prezidenti saylovi o‘tkaziladi». Qonunchilik palatasi Spikeri va Bosh vazir bu holatda vakolatlarni olmaydi; olti oylik muddat Konstitutsiyada bu holat uchun nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 112-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 112-modda: «…vazifa va vakolatlari vaqtincha O‘zbekiston Respublikasi Oliy Majlisi Senati Raisining zimmasiga yuklatiladi, bunda uch oy muddat ichida… Prezidenti saylovi o‘tkaziladi.»"
+  },
+  {
+   "id": 2798,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; variantlar «Ha/Yo‘q» bilan boshlanib, javob savol shaklidan bilinardi. Stem va variantlar bir xil shaklga keltirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 18-moddasi) O‘zbekiston Respublikasining ittifoqlar tuzishi, hamdo‘stliklarga va boshqa davlatlararo tuzilmalarga kirishi hamda ulardan chiqishi qanday belgilangan?",
+    "payload": {
+     "options": [
+      "faqat Oliy Majlis roziligi bilan kirishi mumkin, ulardan chiqish esa taqiqlangan",
+      "davlatning, xalqning oliy manfaatlaridan, farovonligi va xavfsizligidan kelib chiqqan holda mumkin",
+      "har qanday harbiy va siyosiy ittifoqlarga kirish Konstitutsiyada taqiqlangan",
+      "faqat umumxalq referendumi natijasiga ko‘ra kirish va chiqish mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-moddaning ikkinchi qismi: O‘zbekiston Respublikasi «davlatning, xalqning oliy manfaatlaridan, uning farovonligi va xavfsizligidan kelib chiqqan holda ittifoqlar tuzishi, hamdo‘stliklarga va boshqa davlatlararo tuzilmalarga kirishi hamda ulardan chiqishi mumkin». Konstitutsiya ittifoqlarga kirishni taqiqlamaydi, chiqishni ham cheklamaydi va bu masalani majburiy referendum yoki faqat Oliy Majlis roziligiga bog‘lamaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 18-modda: «…oliy manfaatlaridan, uning farovonligi va xavfsizligidan kelib chiqqan holda ittifoqlar tuzishi… hamda ulardan chiqishi mumkin.»"
+  },
+  {
+   "id": 2802,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q; to‘g‘ri variant boshqalardan aniq farq qilardi. 129-modda bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 129-moddasi) Markaziy saylov komissiyasi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Komissiya raisi Prezidentning taqdimiga binoan komissiya a’zolari orasidan besh yillik muddatga komissiya majlisida saylanadi.",
+      "2) Komissiya a’zolari Qoraqalpog‘iston Jo‘qorg‘i Kengesi, viloyatlar va Toshkent shahar Kengashlarining tavsiyasi bo‘yicha Qonunchilik palatasi va Senat tomonidan saylanadi.",
+      "3) Komissiya faqat saylov davrida faoliyat yuritadi.",
+      "4) Ayni bir shaxs surunkasiga ikki muddatdan ortiq komissiya raisi etib saylanishi mumkin emas."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "129-modda: rais «Prezidentining taqdimiga binoan komissiya a’zolari orasidan besh yillik muddatga komissiya majlisida saylanadi. Ayni bir shaxs surunkasiga ikki muddatdan ortiq… raisi etib saylanishi mumkin emas»; a’zolar Jo‘qorg‘i Kenges, viloyatlar va Toshkent shahar Kengashlarining «tavsiyasi bo‘yicha… Qonunchilik palatasi va Senati tomonidan saylanadi». 3-fikr xato: komissiya «o‘z faoliyatini doimiy asosda amalga oshiradi».",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 129-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 129-modda: «O‘zbekiston Respublikasi Markaziy saylov komissiyasi… o‘z faoliyatini doimiy asosda amalga oshiradi…»"
+  }
+ ]
+}

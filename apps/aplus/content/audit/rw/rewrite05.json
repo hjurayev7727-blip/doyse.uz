@@ -1,0 +1,1318 @@
+{
+ "batch": 5,
+ "items": [
+  {
+   "id": 3529,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 167-moddasi) «Baraka» MChJda xodimlar soni (shtati) qisqartirilib, malakasi va mehnat unumdorligi bir xil bo‘lgan ikki xodimdan biri bo‘shatilishi kerak. Aziz: qaramog‘ida ikki kishi bor va shu ish beruvchidagi uzoq muddatli ish stajiga ega. Malika: nogironligi bor, oilasida mustaqil ish haqi oluvchi boshqa xodim yo‘q, mehnatdagi yutuqlari uchun rag‘batlantirilgan va intizomiy jazosi yo‘q. Ishda qoldirishga doir imtiyozli huquq kimga beriladi?",
+    "payload": {
+     "options": [
+      "Aziz — qaramog‘idagilar mezoni ro‘yxatda birinchi turadi",
+      "Malika — ko‘proq mezonga javob beradi",
+      "Malika — nogironlik boshqa barcha mezonlardan ustun turadi",
+      "Aziz — uzoq muddatli staj hal qiluvchi mezon hisoblanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "167-modda: «Malaka va mehnat unumdorligi teng bo‘lgan taqdirda, hisobga olinadigan aksariyat holatlar soni bo‘yicha afzallikka ega bo‘lgan xodim ishda qolishga doir imtiyozli huquqdan foydalanadi. Bu holatlarning … sanab o‘tilgan ketma-ketligi ahamiyatga ega emas.» Aziz ikki holatga (qaramog‘ida ikki kishi, uzoq staj), Malika uch holatga (nogironlik, oilada boshqa mustaqil ish haqi oluvchi yo‘qligi, rag‘bat va jazosizlik) ega — Malika ishda qoladi. Ro‘yxatdagi tartib ahamiyatga ega bo‘lmagani uchun «birinchi turadi» degan variant xato. Nogironlik yoki staj alohida ustunlik bermaydi — faqat holatlar soni hal qiladi.",
+    "source_note": "O‘zbekiston Respublikasi Mehnat kodeksi, 167-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/-6257288 167-modda: «Malaka va mehnat unumdorligi teng bo‘lgan taqdirda, hisobga olinadigan aksariyat holatlar soni bo‘yicha afzallikka ega bo‘lgan xodim ishda qolishga doir imtiyozli huquqdan foydalanadi. Bu holatlarning … ketma-ketligi ahamiyatga ega emas.»"
+  },
+  {
+   "id": 3562,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 407-moddasi) Malika «Baraka» MChJda ishlaydi, uning 10 oylik o‘g‘li bor; eri bola parvarishi ta’tilida emas. Dam olish va ovqatlanish uchun tanaffusdan tashqari Malikaga bolani ovqatlantirish uchun qo‘shimcha tanaffuslar kamida har necha soatda berilishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "Har 3 soatda",
+     "accepted": [
+      "3",
+      "uch",
+      "3 soat",
+      "uch soat",
+      "har 3 soatda",
+      "har uch soatda"
+     ]
+    },
+    "explanation": "407-modda: «Bu tanaffuslar kamida har uch soatda, har biri o‘ttiz minutdan kam bo‘lmagan davomiylikda beriladi.» Tanaffuslar ikki yoshga to‘lmagan bolaning ota-onasidan biriga beriladi, ish vaqtiga kiritiladi va o‘rtacha ish haqi bo‘yicha to‘lanadi. Ular faqat ota-onadan biri bola parvarishi ta’tilida bo‘lmagan va bunday tanaffuslardan foydalanmayotgan taqdirda beriladi — kazusda bu shart bajarilgan.",
+    "source_note": "O‘zbekiston Respublikasi Mehnat kodeksi, 407-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6257288 407-modda: «Bu tanaffuslar kamida har uch soatda, har biri o‘ttiz minutdan kam bo‘lmagan davomiylikda beriladi.»"
+  },
+  {
+   "id": 3563,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 407-moddasi) Nodira 8 oylik egizak farzandlarini parvarishlab, ishga qaytdi. Unga bolalarni ovqatlantirish uchun beriladigan har bir qo‘shimcha tanaffusning davomiyligi kamida necha daqiqa bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "60 daqiqa (1 soat)",
+     "accepted": [
+      "60",
+      "oltmish",
+      "60 daqiqa",
+      "1 soat",
+      "bir soat"
+     ]
+    },
+    "explanation": "407-modda: «Ikki yoshga to‘lmagan ikki yoki undan ortiq nafar farzandi bo‘lgan taqdirda, tanaffusning davomiyligi kamida bir soat qilib belgilanadi.» Bitta bola bo‘lganda har bir tanaffus kamida 30 daqiqa bo‘ladi, ikki va undan ortiq bolada esa — kamida 60 daqiqa. 30 javobi bitta bolaga oid umumiy qoidani takrorlaydi.",
+    "source_note": "O‘zbekiston Respublikasi Mehnat kodeksi, 407-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/-6257288 407-modda: «Ikki yoshga to‘lmagan ikki yoki undan ortiq nafar farzandi bo‘lgan taqdirda, tanaffusning davomiyligi kamida bir soat qilib belgilanadi.»"
+  },
+  {
+   "id": 3143,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 1-bandi) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi inson huquqlari sohasidagi xalqaro majburiyatlarga rioya etilishi holati to‘g‘risidagi yillik axborotni qaysi organlarga taqdim etadi?",
+    "payload": {
+     "options": [
+      "Prezident, Konstitutsiyaviy sud va Oliy Majlis Senatiga",
+      "Oliy Majlis palatalari va Adliya vazirligiga",
+      "Prezident, Oliy Majlis palatalari va Vazirlar Mahkamasiga",
+      "Prezident Administratsiyasi va Tashqi ishlar vazirligiga"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "Qarorning 1-bandi: «Markaz har yili O‘zbekiston Respublikasi Prezidenti, O‘zbekiston Respublikasi Oliy Majlisi palatalari, O‘zbekiston Respublikasi Vazirlar Mahkamasiga … axborot taqdim etadi.» Konstitutsiyaviy sud, Adliya vazirligi va Tashqi ishlar vazirligi axborot oluvchilar qatorida yo‘q; Markaz o‘z vakolatlarini barcha davlat organlaridan mustaqil amalga oshiradi. Prezident Administratsiyasi ham bu ro‘yxatga kirmaydi — axborot bevosita Prezidentga beriladi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 1-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz PQ-4056 1-band: «Markaz har yili O‘zbekiston Respublikasi Prezidenti, O‘zbekiston Respublikasi Oliy Majlisi palatalari, O‘zbekiston Respublikasi Vazirlar Mahkamasiga … axborot taqdim etadi»"
+  },
+  {
+   "id": 3310,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 8-bandi) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi rahbariyati haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 4, 5",
+      "1, 2, 3"
+     ],
+     "statements": [
+      "1) Markazni O‘zbekiston Respublikasi Prezidenti tomonidan lavozimga tayinlanadigan va lavozimidan ozod etiladigan direktor boshqaradi",
+      "2) Markaz direktori maqomi, tibbiy va transport ta’minoti sharoitlari bo‘yicha vazirga tenglashtiriladi",
+      "3) Markaz direktori uchta o‘rinbosarga, shu jumladan bir nafar birinchi o‘rinbosarga ega",
+      "4) direktorning birinchi o‘rinbosari maqomi bo‘yicha vazirning o‘rinbosariga tenglashtiriladi",
+      "5) direktor o‘rinbosarlari direktorning taqdimiga ko‘ra Prezident tomonidan lavozimga tayinlanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-band: Markazni Prezident tayinlaydigan direktor boshqaradi; «Markaz direktori uning taqdimiga ko‘ra … Prezidenti tomonidan lavozimga tayinlanadigan … ikkita o‘rinbosarga, shu jumladan bir nafar birinchi o‘rinbosarga ega»; direktor vazirga, «birinchi o‘rinbosari vazirning birinchi o‘rinbosariga» tenglashtiriladi. Demak, 1, 2, 5 to‘g‘ri. 3-fikr xato — o‘rinbosarlar uchta emas, ikkita. 4-fikr xato — birinchi o‘rinbosar vazirning oddiy o‘rinbosariga emas, birinchi o‘rinbosariga tenglashtiriladi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 8-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz PQ-4056 8-band: «Markaz direktori uning taqdimiga ko‘ra … Prezidenti tomonidan lavozimga tayinlanadigan … ikkita o‘rinbosarga, shu jumladan bir nafar birinchi o‘rinbosarga ega»; «direktorning birinchi o‘rinbosari vazirning birinchi o‘rinbosariga … tenglashtiriladi»"
+  },
+  {
+   "id": 3401,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 7-bandi) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazining yangilangan tashkiliy tuzilmasida boshqaruv xodimlarining umumiy cheklangan soni necha nafar etib belgilangan? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "41 nafar",
+     "accepted": [
+      "41",
+      "41 nafar",
+      "qirq bir"
+     ]
+    },
+    "explanation": "7-band (PQ-180 tahririda): «boshqaruv xodimlarining umumiy cheklangan soni 41 nafar kishidan iborat … Milliy markazining yangilangan tashkiliy tuzilmasi 1-ilovaga muvofiq» tasdiqlangan. Bu son faqat boshqaruv xodimlariga taalluqli; 2022-yilgi o‘zgarishgacha soni boshqacha bo‘lgan, shuning uchun amaldagi tahrirga tayaning.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 7-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz PQ-4056 7-band (PQ-180 tahriri): «boshqaruv xodimlarining umumiy cheklangan soni 41 nafar kishidan iborat»"
+  },
+  {
+   "id": 3402,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 8-bandi) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi xodimlariga qaysi organlar va muassasalar xodimlari uchun nazarda tutilgan maxsus unvon — martaba darajalari beriladi?",
+    "payload": {
+     "kind": "text"
+    },
+    "answer": {
+     "show": "Adliya organlari va muassasalari xodimlari uchun",
+     "accepted": [
+      "adliya organlari",
+      "adliya organlari va muassasalari",
+      "adliya organlari va muassasalari xodimlari",
+      "adliya organlari xodimlari",
+      "adliya"
+     ]
+    },
+    "explanation": "8-band: «Markaz xodimlariga O‘zbekiston Respublikasi adliya organlari va muassasalari xodimlari uchun nazarda tutilgan maxsus unvon — martaba darajalari beriladi hamda martaba darajalari uchun ustama to‘lanadi.» Ustama ham adliya organlari xodimlari uchun belgilangan tartibda to‘lanadi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 8-band · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz PQ-4056 8-band: «Markaz xodimlariga … adliya organlari va muassasalari xodimlari uchun nazarda tutilgan maxsus unvon — martaba darajalari beriladi»"
+  },
+  {
+   "id": 3548,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Prezidentining 2018-yil 10-dekabrdagi PQ-4056-son qarorining 1, 2 va 5-bandlari) Inson huquqlari bo‘yicha O‘zbekiston Respublikasi Milliy markazi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4, 5",
+      "1, 3, 5"
+     ],
+     "statements": [
+      "1) fuqarolarning huquq va erkinliklariga rioya qilish va ularni cheklash masalalari bo‘yicha qonun loyihalari Markaz bilan majburiy ravishda kelishiladi",
+      "2) Markaz o‘z vakolatlarini barcha davlat organlari, tashkilotlar va ularning mansabdor shaxslaridan mustaqil ravishda amalga oshiradi",
+      "3) xalqaro va mintaqaviy tuzilmalar tavsiyalarini amalga oshirish bo‘yicha milliy harakat rejalarini («yo‘l xaritalari»ni) ishlab chiqish Markazning vazifasidir",
+      "4) Markaz Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) devonining tarkibiy bo‘linmasi hisoblanadi",
+      "5) milliy harakat rejalarini («yo‘l xaritalari»ni) tasdiqlash Oliy Majlis Qonunchilik palatasi va Senatiga tavsiya qilingan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-band: «Markaz o‘z vakolatlarini barcha davlat organlari va tashkilotlar, ularning mansabdor shaxslaridan mustaqil ravishda amalga oshiradi» (2 to‘g‘ri); 2-band «yo‘l xaritalari»ni ishlab chiqishni Markaz vazifasi qilib belgilagan (3 to‘g‘ri); 5-band palatalarga ularni tasdiqlashni tavsiya qilgan va qonun loyihalari Markaz bilan majburiy kelishilishini o‘rnatgan (1, 5 to‘g‘ri). 4-fikr xato: 1-bandga ko‘ra Markaz alohida davlat organi bo‘lib, ombudsman devoniga kirmaydi.",
+    "source_note": "Prezidentning 10.12.2018 yildagi PQ-4056-son qarori, 1, 2, 5-band · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz PQ-4056 5-band: «fuqarolarning huquqlari va erkinliklariga rioya qilish va ularni cheklash masalalari bo‘yicha qonun loyihalari Markaz bilan majburiy ravishda kelishiladi»; 1-band: «Markaz … davlat organi hisoblanadi»"
+  },
+  {
+   "id": 3039,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Quyidagilardan qaysilari mualliflik huquqi obyekti HISOBLANMAYDI?",
+    "payload": {
+     "options": [
+      "1, 2, 4, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 4, 5"
+     ],
+     "statements": [
+      "1) qonunning rasmiy tarjimasi",
+      "2) xalq ijodiyoti asarlari",
+      "3) har qanday dasturlash tilida ifodalangan EHM uchun dastur",
+      "4) davlat gerbi va pul belgilarining tasvirlari",
+      "5) vazirlik topshirig‘i bilan tayyorlangan, hali qabul qilinmagan rasmiy hujjat loyihasi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "8-modda: obyekt bo‘lmaydi — «rasmiy hujjatlar (qonunlar, qarorlar…), shuningdek ularning rasmiy tarjimalari; rasmiy ramzlar va belgilar (bayroqlar, gerblar, ordenlar, pul belgilari…); xalq ijodiyoti asarlari…» (1, 2, 4). 3-fikr — EHM uchun dasturlar 6-moddada mualliflik huquqi obyekti sifatida bevosita sanalgan. 5-fikr — 9-moddaga ko‘ra rasmiy hujjat loyihasiga mualliflik huquqi uni ishlab chiqqan shaxsga tegishli, ya’ni loyiha obyekt hisoblanadi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 8-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 8-modda: «rasmiy hujjatlar (qonunlar, qarorlar, to‘xtamlar va shu kabilar), shuningdek ularning rasmiy tarjimalari; rasmiy ramzlar va belgilar (bayroqlar, gerblar, ordenlar, pul belgilari…); xalq ijodiyoti asarlari» obyekt bo‘lmaydi"
+  },
+  {
+   "id": 3088,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Mutlaq mualliflik huquqlari egasi asarning har bir nusxasida aks ettiradigan muhofaza belgisi tarkibiga qaysi unsur KIRMAYDI?",
+    "payload": {
+     "options": [
+      "aylana ichidagi lotincha «C» harfi",
+      "huquqlar egasining ismi-sharifi (nomi)",
+      "asar birinchi marta chop etilgan yil",
+      "asar ro‘yxatdan o‘tkazilgan raqam va sana"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "11-modda: muhofaza belgisi «uch unsurdan iborat bo‘ladi: aylana ichidagi lotincha «C» harfi; mutlaq mualliflik huquqlari egasining ismi-sharifi (nomi); asar birinchi marta chop etilgan yil». Ro‘yxat raqami va sanasi belgining unsuri emas: 10-moddaga ko‘ra mualliflik huquqining yuzaga kelishi uchun asarni ro‘yxatdan o‘tkazish talab qilinmaydi. Qolgan uch variant qonunda sanab o‘tilgan unsurlardir.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 11-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/1022944 11-modda: «aylana ichidagi lotincha «C» harfi; mutlaq mualliflik huquqlari egasining ismi-sharifi (nomi); asar birinchi marta chop etilgan yil»"
+  },
+  {
+   "id": 3181,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Yozuvchi Anvar Qodirov — o‘z romanining yakka muallifi — 2000-yil 14-martda vafot etgan. Romanga bo‘lgan mualliflik huquqining (mulkiy huquqlarining) amal qilish muddati qaysi yilning 31-dekabrida tugaydi? (Yilni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2070-yil 31-dekabr",
+     "accepted": [
+      "2070",
+      "2070-yil",
+      "2070 yil"
+     ]
+    },
+    "explanation": "35-modda: mualliflik huquqi «muallifning butun hayoti davomida va uning vafotidan keyin yetmish yil davomida amal qiladi»; muddatlarni hisoblash «yuridik fakt yuz bergan yildan keyingi yilning birinchi yanvaridan e’tiboran boshlanadi». Vafot 2000-yilda — hisob 2001-yil 1-yanvardan: 2001 + 70 = 2071-yil 1-yanvargacha, ya’ni 2070-yil 31-dekabrda tugaydi. «2069» — sanani vafot kunidan hisoblash xatosi; 50 yillik muddat taxallusli asarlarga tegishli.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 35-modda: «vafotidan keyin yetmish yil davomida amal qiladi»; «…yuridik fakt yuz bergan yildan keyingi yilning birinchi yanvaridan e’tiboran boshlanadi»"
+  },
+  {
+   "id": 3182,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 54-moddasi) Xonanda Malika yangi qo‘shiqni birinchi marta 2010-yil 5-mayda konsertda ijro etgan. Ijrochi sifatidagi mulkiy huquqlari qaysi yilning 31-dekabrida tugaydi? (Yilni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "2060-yil 31-dekabr",
+     "accepted": [
+      "2060",
+      "2060-yil",
+      "2060 yil"
+     ]
+    },
+    "explanation": "54-modda: «Ushbu Qonunda ijrochiga nisbatan nazarda tutilgan huquqlar ijro birinchi marta ijro etilgandan keyin ellik yil mobaynida amal qiladi»; muddat «yuridik fakt ro‘y bergan yildan keyingi yilning birinchi yanvaridan» hisoblanadi. 2011-yil 1-yanvardan 50 yil — 2060-yil 31-dekabrgacha. Ijrochining ismga va ijroni buzib ko‘rsatishdan himoya qilish huquqlari esa muddatsiz muhofaza qilinadi. 70 yillik muddat mualliflarga tegishli (35-modda).",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 54-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 54-modda: «ijrochiga nisbatan nazarda tutilgan huquqlar ijro birinchi marta ijro etilgandan keyin ellik yil mobaynida amal qiladi»; «…yuridik fakt ro‘y bergan yildan keyingi yilning birinchi yanvaridan e’tiboran boshlanadi»"
+  },
+  {
+   "id": 3272,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi) Qaysi holatlarda huquqning amal qilish muddati TO‘G‘RI ko‘rsatilgan?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 2",
+      "2, 4",
+      "1, 3, 4"
+     ],
+     "statements": [
+      "1) hammualliflikda yaratilgan asar — hammualliflar orasida eng uzoq umr ko‘rgan oxirgi shaxs vafot etganidan keyin 70 yil",
+      "2) taxallus ostida qonuniy oshkor qilingan, muallifi o‘z shaxsini ma’lum qilmagan asar — oshkor qilinganidan keyin 50 yil",
+      "3) muallif vafotidan keyin birinchi marta e’lon qilingan asar — muallif vafot etganidan keyin 50 yil",
+      "4) muallif deb e’tirof etilish huquqi (mualliflik huquqi) — muallif vafotidan keyin 70 yil"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "35-moddaga ko‘ra hammualliflikdagi asarga huquq oxirgi hammuallif vafotidan keyin 70 yil (1 to‘g‘ri), taxallus ostidagi yoki imzosiz asarga — «asar oshkor qilinganidan keyin ellik yil» (2 to‘g‘ri) amal qiladi. 3-fikr xato: vafotdan keyin birinchi e’lon qilingan asarga huquq «asar e’lon qilinganidan keyin yetmish yil» amal qiladi. 4-fikr xato: «Mualliflik huquqi, mualliflik ismi-sharifiga bo‘lgan huquq va muallif obro‘sini himoya qilish huquqi muddatsiz muhofaza qilinadi».",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 35-modda: «Muallifning vafotidan keyin birinchi marta e’lon qilingan asarga bo‘lgan mualliflik huquqi asar e’lon qilinganidan keyin yetmish yil davomida amal qiladi»"
+  },
+  {
+   "id": 3383,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Rassom Aziz o‘z kartinasini 2021-yilda 10 mln so‘mga sotdi. Keyingi egasi 2026-yil martida uni kimoshdi savdosida 11,5 mln so‘mga, xaridor esa 2026-yil avgustida badiiy salon orqali 14 mln so‘mga oshkora qayta sotdi. Aziz qaysi sotuv bo‘yicha va qancha haq olishga haqli?",
+    "payload": {
+     "options": [
+      "ikkala qayta sotuvda: 575 ming va 700 ming so‘m",
+      "faqat birinchi qayta sotuvda: 575 ming so‘m",
+      "faqat ikkinchi qayta sotuvda: 700 ming so‘m",
+      "faqat ikkinchi qayta sotuvda: 125 ming so‘m"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-modda: asarni «oldingi narxdan kamida yigirma foiz yuqori narx bo‘yicha oshkora qayta sotishning … har bir holatida muallif sotuvchidan qayta sotish narxining besh foizi miqdorida haq olish huquqiga ega (ergashma huquq)». Birinchi qayta sotuvda narx 15 foizga (10 → 11,5 mln) oshgan — huquq yuzaga kelmaydi. Ikkinchisida 11,5 → 14 mln, ya’ni ~21,7 foiz: 14 mln × 5% = 700 ming so‘m. 125 ming — narx farqidan hisoblash xatosi; haq qayta sotish narxidan olinadi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 23-modda: «oldingi narxdan kamida yigirma foiz yuqori narx bo‘yicha oshkora…» … «qayta sotish narxining besh foizi miqdorida haq olish huquqiga ega»"
+  },
+  {
+   "id": 3476,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Dasturchi Aziz «Baraka» MChJning xizmat topshirig‘ini bajarib kompyuter dasturi yaratdi; dastur 2016-yil 1-martda oshkor qilindi. Mehnat shartnomasida boshqacha qoida yo‘q, ish beruvchi muddatdan oldin rozilik bermagan. Qaysi fikr TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "shaxsiy nomulkiy huquqlar Azizda; 2026-yil 1-martdan u foydalanish va haq olish huquqini to‘liq hajmda oladi",
+      "barcha huquqlar, shu jumladan muallif deb e’tirof etilish huquqi ham, muddatsiz ravishda MChJga o‘tadi",
+      "foydalanish huquqlari MChJda 2021-yil 1-martgacha, ya’ni besh yil saqlanib, so‘ng Azizga qaytadi",
+      "foydalanish huquqlari MChJda 2036-yil 1-martgacha, ya’ni yigirma yil saqlanib, so‘ng Azizga qaytadi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "34-modda: xizmat asariga «muallifning shaxsiy nomulkiy huquqlari asar muallifida saqlanib qoladi», foydalanish mutlaq huquqlari esa shartnomada boshqacha qoida bo‘lmasa ish beruvchiga tegishli; «muallif asar oshkor qilingan vaqtdan e’tiboran o‘n yil o‘tganidan keyin, ish beruvchining roziligi bilan esa undan ham oldinroq asardan foydalanish va mualliflik haqini olish huquqini to‘liq hajmda qo‘lga kiritadi». 2016-yil 1-mart + 10 yil = 2026-yil 1-mart. Nomulkiy huquqlar ish beruvchiga o‘tmaydi; besh va yigirma yillik muddatlar qonunda yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 34-modda: «muallif asar oshkor qilingan vaqtdan e’tiboran o‘n yil o‘tganidan keyin … asardan foydalanish va mualliflik haqini olish huquqini to‘liq hajmda qo‘lga kiritadi»"
+  },
+  {
+   "id": 3568,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 33-moddasi) Audiovizual asar va fonogrammalarni shaxsiy maqsadlarda takrorlaganlik uchun uskunalar va moddiy jismlarni tayyorlovchilar hamda import qiluvchilardan yig‘ilgan haq taqsimlanmoqda; jamoaviy boshqaruv tashkilotlari o‘rtasidagi kelishuvda boshqacha qoida yo‘q. Haqning necha foizi mualliflarga tegadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "40 foiz",
+     "accepted": [
+      "40",
+      "40%",
+      "40 foiz",
+      "qirq"
+     ]
+    },
+    "explanation": "33-modda: «…ko‘rsatib o‘tilgan haq quyidagi nisbatda taqsimlanadi: qirq foizi — mualliflarga, o‘ttiz foizi — ijrochilarga, o‘ttiz foizi — fonogrammalar va (yoki) audiovizual asarlarni tayyorlovchilarga.» 30 foiz ijrochilar va tayyorlovchilar ulushidir. Haqni uskunalar va moddiy jismlarni tayyorlovchilar va import qiluvchilar to‘laydi.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 33-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 33-modda: «qirq foizi — mualliflarga, o‘ttiz foizi — ijrochilarga, o‘ttiz foizi — fonogrammalar va (yoki) audiovizual asarlarni tayyorlovchilarga»"
+  },
+  {
+   "id": 3569,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi) Teleradiokanal efirga uzatish huquqini olgan asarni o‘z ko‘rsatuvi uchun muallif roziligisiz qisqa muddat foydalanishga yozib oldi. Muallif bilan uzoqroq saqlash muddati kelishilmagan va yozuv hujjatli tusda emas. Kanal bu yozuvni tayyorlanganidan keyin necha oy ichida yo‘q qilishi shart? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "6 oy",
+     "accepted": [
+      "6",
+      "olti",
+      "6 oy",
+      "olti oy"
+     ]
+    },
+    "explanation": "31-modda: «Agar bunday yozuvni saqlashning uzoqroq muddati muallif bilan kelishilgan bo‘lmasa, tashkilot uni tayyorlanganidan keyin olti oy ichida yo‘q qilib yuborishi shart.» Faqat hujjatli tusdagi yozuv muallif roziligisiz arxivlarda saqlanishi mumkin — kazusda bu istisno yo‘q.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/1022944 31-modda: «tashkilot uni tayyorlanganidan keyin olti oy ichida yo‘q qilib yuborishi shart»"
+  },
+  {
+   "id": 3081,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Quyidagi hujjatlardan qaysilari qonunosti hujjatlari hisoblanadi?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "3, 4, 5",
+      "1, 2, 5"
+     ],
+     "statements": [
+      "1) O‘zbekiston Respublikasi Prezidentining farmoni",
+      "2) Oliy Majlis Senatining qarori",
+      "3) O‘zbekiston Respublikasi Vazirlar Mahkamasining qarori",
+      "4) O‘zbekiston Respublikasining konstitutsiyaviy qonuni",
+      "5) viloyat hokimining qarori"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "7-modda: «O‘zbekiston Respublikasining Konstitutsiyasi va qonunlari, O‘zbekiston Respublikasi Oliy Majlisi palatalarining qarorlari qonun hujjatlaridir. O‘zbekiston Respublikasi Prezidentining farmonlari va qarorlari, … Vazirlar Mahkamasining qarorlari, vazirliklar va idoralarning buyruqlari hamda qarorlari, mahalliy davlat hokimiyati organlarining qarorlari qonunosti hujjatlaridir.» Demak, 1, 3, 5 — qonunosti hujjatlari. Senat qarori (2) va konstitutsiyaviy qonun (4) qonun hujjatlari hisoblanadi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 7-modda: «…Oliy Majlisi palatalarining qarorlari qonun hujjatlaridir. … Prezidentining farmonlari va qarorlari, … Vazirlar Mahkamasining qarorlari, … mahalliy davlat hokimiyati organlarining qarorlari qonunosti hujjatlaridir»"
+  },
+  {
+   "id": 3226,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24-moddasi) Vazirlik normativ-huquqiy hujjat loyihasini jamoatchilik muhokamasi uchun normativ-huquqiy hujjatlar loyihalari muhokamasi portaliga joylashtirdi. Muhokama muddati loyiha joylashtirilgan kundan e’tiboran kamida necha kun bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15 kun",
+     "accepted": [
+      "15",
+      "o‘n besh",
+      "o'n besh",
+      "15 kun"
+     ]
+    },
+    "explanation": "24-modda: ishlab chiquvchi muhokama muddatini belgilaydi, «bu muddat portalda normativ-huquqiy hujjat loyihasi joylashtirilgan kundan e’tiboran o‘n besh kundan kam bo‘lmasligi kerak». Loyiha portalga uni qabul qiluvchi organga kiritishdan oldin joylashtiriladi; rad etilgan takliflar asoslanishi shart.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 24-modda: «bu muddat portalda normativ-huquqiy hujjat loyihasi joylashtirilgan kundan e’tiboran o‘n besh kundan kam bo‘lmasligi kerak»"
+  },
+  {
+   "id": 3227,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 37-moddasi) Vazirlik normativ-huquqiy hujjat qabul qildi. U qabul qilingan kundan e’tiboran necha kun ichida davlat ro‘yxatidan o‘tkazish uchun O‘zbekiston Respublikasi Adliya vazirligiga taqdim etilishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "10 kun",
+     "accepted": [
+      "10",
+      "o‘n",
+      "o'n",
+      "10 kun"
+     ]
+    },
+    "explanation": "37-modda: «Vazirliklar va idoralar normativ-huquqiy hujjatlar qabul qilingan kundan e’tiboran o‘n kun ichida ularni davlat ro‘yxatidan o‘tkazish uchun O‘zbekiston Respublikasi Adliya vazirligiga taqdim etadi.» Davlat ro‘yxatidan o‘tkazilmagan idoraviy hujjat huquqiy oqibatlarga olib kelmaydi, uni amalga kiritgan mansabdor shaxslar ma’muriy javobgarlikka tortiladi.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 37-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5408700 37-modda: «…qabul qilingan kundan e’tiboran o‘n kun ichida ularni davlat ro‘yxatidan o‘tkazish uchun … Adliya vazirligiga taqdim etadi»"
+  },
+  {
+   "id": 3372,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Normativ-huquqiy hujjatlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Bir xil maqomdagi ikki vazirlik bir-biriga zid normativ-huquqiy hujjat qabul qildi: «Alfa» vazirligi — 2024-yilda, «Beta» vazirligi — 2025-yilda. Ushbu ijtimoiy munosabatlar sohasini huquqiy jihatdan tartibga solish vakolati qonunchilikda aynan «Alfa»ga berilgan. Qaysi hujjat qo‘llaniladi?",
+    "payload": {
+     "options": [
+      "«Beta» hujjati — teng kuchli hujjatlardan keyinroq qabul qilingani amal qiladi",
+      "«Alfa» hujjati — sohaviy vakolat unga yuqoriroq yuridik kuch beradi",
+      "hech biri — vakolat nizosini Adliya vazirligi hal qilgunga qadar",
+      "«Beta» hujjati — yangi hujjat avvalgisini o‘z-o‘zidan bekor qiladi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "18-modda: teng yuridik kuchli hujjatlar o‘rtasida tafovut bo‘lsa, keyinroq qabul qilingani amal qiladi, «bundan ushbu moddaning beshinchi qismida nazarda tutilgan hol mustasno». Beshinchi qism: vazirlikning sohani tartibga solish uchun maxsus vakolati bo‘lsa, uning hujjati «bir xil maqomdagi boshqa vazirlik … normativ-huquqiy hujjatga nisbatan yuqoriroq yuridik kuchga ega bo‘ladi». Shuning uchun «Alfa» hujjati qo‘llaniladi. Keyinroq qabul qilinganlik qoidasi bu istisno tufayli ishlamaydi; Adliya vazirligining hal qilishini kutish qonunda nazarda tutilmagan.",
+    "source_note": "“Normativ-huquqiy hujjatlar to‘g‘risida”gi Qonun (O‘RQ-682), 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5408700 18-modda 5-qism: «…maxsus vakolati bo‘lsa, ushbu organ qabul qilgan hujjat bir xil maqomdagi boshqa vazirlik yoki idora tomonidan qabul qilingan normativ-huquqiy hujjatga nisbatan yuqoriroq yuridik kuchga ega bo‘ladi»"
+  },
+  {
+   "id": 3038,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99-moddasi) Sud Bobur Karimovdan ikki nafar voyaga yetmagan farzandi uchun aliment undirmoqda; ota-ona o‘rtasida kelishuv yo‘q. Boburning oylik ish haqi 9 000 000 so‘m, bundan tashqari u kvartirasini ijaraga berib har oy 1 500 000 so‘m daromad oladi. Sud ulushni o‘zgartirish uchun asos topmadi. Har oyda qancha aliment undiriladi?",
+    "payload": {
+     "options": [
+      "3 000 000 so‘m",
+      "2 625 000 so‘m",
+      "5 250 000 so‘m",
+      "3 500 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "99-modda: aliment «ota-onaning har oydagi ish haqi va (yoki) boshqa daromadining … ikki bola uchun — uchdan bir qismi» miqdorida undiriladi; 104-moddaga ko‘ra u «barcha turdagi daromadlardan ushlab qolinadi». (9 000 000 + 1 500 000) : 3 = 3 500 000 so‘m. 3 000 000 — faqat ish haqidan hisoblash xatosi; 2 625 000 va 5 250 000 — bir bola (1/4) va uch bola (1/2) uchun ulushlar.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 99, 104-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 99-modda: «…ikki bola uchun — uchdan bir qismi…»; 104-modda: «Aliment … barcha turdagi daromadlardan ushlab qolinadi»"
+  },
+  {
+   "id": 3086,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 15-moddasi) 17 yoshli homilador Nigora 20 yoshli Anvar bilan nikohdan o‘tmoqchi. Nikoh yoshini kim va ko‘pi bilan qanchaga kamaytirishi mumkin?",
+    "payload": {
+     "options": [
+      "Tuman (shahar) sudi — ko‘pi bilan bir yilga",
+      "FHDYo organi mudiri — ikki yilgacha",
+      "Tuman (shahar) hokimi — ko‘pi bilan bir yilga",
+      "Vasiylik va homiylik organi — ikki yilgacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: nikoh yoshi 18 yosh; «uzrli sabablar bo‘lganida, alohida hollarda (homiladorlik, bola tug‘ilishi, … emansipatsiya), nikohga kirishni xohlovchilarning iltimosiga ko‘ra nikoh davlat ro‘yxatidan o‘tkaziladigan joydagi tuman, shahar hokimi nikoh yoshini ko‘pi bilan bir yilga kamaytirishi mumkin». Sud, FHDYo organi va vasiylik organi bu vakolatga ega emas; ikki yilga kamaytirish ham nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/104723 15-modda: «…tuman, shahar hokimi nikoh yoshini ko‘pi bilan bir yilga kamaytirishi mumkin»"
+  },
+  {
+   "id": 3113,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi; multi turi lockType sababli 6 variant bilan saqlandi",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 50, 53–56-moddalari) Nikohni haqiqiy emas deb topish haqidagi qaysi fikrlar TO‘G‘RI? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "Sud haqiqiy emas deb topgan nikoh u tuzilgan vaqtdan boshlab haqiqiy emas hisoblanadi",
+      "Majburlab tuzilgan nikohni vasiylik va homiylik organi FHDYo organida bekor qildiradi",
+      "Soxta nikohni haqiqiy emas deb topishni prokuror talab qilishga haqli",
+      "Nikoh FHDYo organining xulosasi bilan ham haqiqiy emas deb topilishi mumkin",
+      "Bunday nikoh ishtirokchilarining mulkiy munosabatlari faqat Oila kodeksi bilan tartibga solinadi",
+      "Sud qarori qonuniy kuchga kirgach, 10 kun ichida undan ko‘chirma FHDYo organiga yuboriladi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      2,
+      5
+     ]
+    },
+    "explanation": "55-modda: nikoh «tuzilgan vaqtidan boshlab haqiqiy emas deb hisoblanadi» (A); 54-modda: «Soxta nikohni haqiqiy emas deb topishni prokuror talab qilishga haqli» (C); 50-modda: qaror kuchga kirgach «o‘n kun ichida undan ko‘chirma … FHDYo organiga yuboriladi» (F). D xato — 50-modda: faqat sud tartibida. B xato — 53-modda: majburlab tuzilgan nikoh jabrlanuvchi (qonuniy vakillari) yoki prokuror arizasi bilan sudda ko‘riladi. E xato — 56-modda: mulkiy munosabatlar Fuqarolik kodeksi bilan tartibga solinadi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 50, 53–56-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 50-modda: «Nikohni haqiqiy emas deb topish faqat sud tartibida amalga oshiriladi»; 56-modda: «…mulkiy huquqiy munosabatlari … Fuqarolik kodeksi bilan tartibga solinadi»"
+  },
+  {
+   "id": 3122,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 152-moddasi) 28 yoshga to‘lgan Aziz bolaning qarindoshi ham, o‘gay otasi ham emas; u farzandlikka olish uchun boshqa barcha talablarga javob beradi. Kodeksdagi yosh farqi talabiga ko‘ra Aziz farzandlikka oladigan bola ko‘pi bilan necha yoshda bo‘lishi mumkin? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "13 yosh",
+     "accepted": [
+      "13",
+      "o‘n uch",
+      "13 yosh"
+     ]
+    },
+    "explanation": "152-modda: «Farzandlikka oluvchilar va farzandlikka olinuvchilar yoshidagi farq o‘n besh yoshdan kam bo‘lmasligi shart, bundan o‘gay ota va o‘gay ona yoxud farzandlikka olinuvchining yaqin qarindoshlari tomonidan farzandlikka olish hollari mustasno.» 28 − 15 = 13: bola ko‘pi bilan 13 yoshda bo‘lishi mumkin. Aziz qarindosh ham, o‘gay ota ham emas, shuning uchun istisno qo‘llanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 152-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 152-modda: «…yoshidagi farq o‘n besh yoshdan kam bo‘lmasligi shart…»"
+  },
+  {
+   "id": 3123,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 170-moddasi) Farzandlikka olingan bola farzandlikka olishni sud tartibida bekor qilishni o‘zi talab qilishga necha yoshga to‘lgach haqli bo‘ladi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "16 yosh",
+     "accepted": [
+      "16",
+      "o‘n olti",
+      "16 yosh"
+     ]
+    },
+    "explanation": "170-modda: «Farzandlikka olinganning ota-onasi, prokuror, vasiylik va homiylik organlari, bolalar masalalari bo‘yicha komissiyalar, shuningdek o‘n olti yoshga to‘lgan farzandlikka olingan bola farzandlikka olishni sud tartibida bekor qilishni talab etish huquqiga ega.» 14 yosh — aliment undirish bo‘yicha da’vo qo‘zg‘atish yoshi (96-modda), 10 yosh — bolaning roziligi talab qilinadigan yosh.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 170-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 170-modda: «…shuningdek o‘n olti yoshga to‘lgan farzandlikka olingan bola … bekor qilishni talab etish huquqiga ega»"
+  },
+  {
+   "id": 3149,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 42 va 43-moddalari) Holatlarni nikohdan ajratish tartibi bilan moslashtiring: I — FHDYo organida ajratiladi; II — faqat sud tartibida ajratiladi.",
+    "payload": {
+     "options": [
+      "I – 1, 5; II – 2, 3, 4",
+      "I – 1, 4; II – 2, 3, 5",
+      "I – 1, 2, 4, 5; II – 3",
+      "I – 1, 2, 5; II – 3, 4"
+     ],
+     "statements": [
+      "1) farzandsiz er-xotin o‘zaro rozi, mulkiy nizo yo‘q",
+      "2) eri 5 yilga ozodlikdan mahrum qilingan, ikki bolasi bor, xotin ariza berdi, bolalar va mulk haqida nizo yo‘q",
+      "3) eri 2 yilga ozodlikdan mahrum qilingan, bolasi bor, eri ajralishga rozi emas",
+      "4) 8 yoshli bolasi bor er-xotin ajralishga o‘zaro rozi",
+      "5) xotini sud tomonidan bedarak yo‘qolgan deb topilgan, erining arizasi, nizo yo‘q"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "42-modda: «Voyaga yetmagan bolalari bo‘lmagan er-xotin nikohdan ajratishga o‘zaro rozi bo‘lsalar», FHDYo organida ajratiladi (1). 43-modda: er-xotindan biri bedarak yo‘qolgan deb topilgan yoki «uch yildan kam bo‘lmagan muddatga ozodlikdan mahrum qilingan bo‘lsa, … voyaga yetmagan bolalari borligidan qat’i nazar», bir tomonning arizasi bilan FHDYo organida ajratiladi (2, 5). 3-holatda jazo 2 yil — 43-modda sharti bajarilmagan; 4-holatda voyaga yetmagan bola bor — o‘zaro rozilik bo‘lsa ham sud tartibi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 42, 43-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 43-modda: «…uch yildan kam bo‘lmagan muddatga ozodlikdan mahrum qilingan bo‘lsa, o‘rtada voyaga yetmagan bolalari borligidan qat’i nazar…»"
+  },
+  {
+   "id": 3194,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 13-moddasi) Ziyoda va Botir 2026-yil 4-mayda FHDYo organiga nikoh tuzish haqida ariza berdi. Homiladorlik, bola tug‘ilishi yoki boshqa uzrli sabab yo‘q. Umumiy qoidaga ko‘ra nikoh qachon tuziladi?",
+    "payload": {
+     "options": [
+      "Ariza berilgan kunning o‘zida",
+      "Ariza berilganidan 10 kun o‘tgach",
+      "Ariza berilganidan uch oy o‘tgach",
+      "Ariza berilganidan bir oy o‘tgach"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "13-modda: «Nikoh tuzish nikohlanuvchilarning … ariza berganlaridan keyin bir oy o‘tgach, shaxsan ularning ishtirokida amalga oshiriladi.» Uzrli sabablar bo‘lsa FHDYo organi bir oy o‘tgunga qadar ruxsat berishi, alohida hollarda (homiladorlik, bola tug‘ilishi, bir tarafning kasalligi) esa nikoh ariza berilgan kuni tuzilishi mumkin — kazusda bunday holat yo‘q. 10 kun va uch oylik muddatlar kodeksda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/104723 13-modda: «…ariza berganlaridan keyin bir oy o‘tgach, shaxsan ularning ishtirokida amalga oshiriladi»"
+  },
+  {
+   "id": 3201,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 23, 25 va 26-moddalari) Olimovlar nikohdan ajralmoqda; nikoh shartnomasi yo‘q. Quyidagi mol-mulkdan qaysilari er-xotinning UMUMIY mulki hisoblanadi?",
+    "payload": {
+     "options": [
+      "1, 5, 6",
+      "1, 4, 5",
+      "1, 3, 4, 5",
+      "1, 4"
+     ],
+     "statements": [
+      "1) nikoh davomida ish haqi hisobidan olinib, xotin nomiga rasmiylashtirilgan avtomobil",
+      "2) erning nikohdan oldin sotib olgan kvartirasi",
+      "3) nikoh davomida xotinga onasidan meros qolgan uy",
+      "4) nikoh davomida umumiy mablag‘ga olingan xotinning oltin zirak va uzuklari",
+      "5) erning nikoh davomidagi pensiyasidan jamg‘arilgan omonat",
+      "6) nikoh davomida umumiy mablag‘ga sotib olingan erning kiyim-kechagi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: nikoh davomida orttirilgan mol-mulk, shu jumladan «pensiyalar, nafaqalar», kimning nomiga rasmiylashtirilganidan qat’i nazar, umumiy mulkdir (1, 5). 26-modda: «Qimmatbaho buyumlar va zebu-ziynatlardan boshqa shaxsiy foydalanishdagi buyumlar» foydalanuvchining mulki — kiyim-kechak shaxsiy (6), zargarlik buyumlari esa umumiy (4). 25-modda: nikohgacha olingan va meros qilib olingan mulk har birining o‘z mulki (2, 3).",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 23, 25, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 26-modda: «Qimmatbaho buyumlar va zebu-ziynatlardan boshqa shaxsiy foydalanishdagi buyumlar (kiyim-bosh, poyabzal…) … xususiy mulki hisoblanadi»"
+  },
+  {
+   "id": 3234,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 57-moddasi) Akmal va Dilnoza — amakivachchalar (Akmalning otasi va Dilnozaning otasi tug‘ishgan aka-uka). Ular o‘zaro qarindoshlikning nechanchi darajasida turadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "4-daraja",
+     "accepted": [
+      "4",
+      "to‘rtinchi",
+      "4-daraja",
+      "to‘rt"
+     ]
+    },
+    "explanation": "57-modda: «Tug‘ishgan aka-uka va opa-singil qarindoshlikning ikkinchi darajasida, tog‘a va amaki, amma va xola o‘z jiyanlari bilan qarindoshlikning — uchinchi, tog‘avachcha, amakivachcha, ammavachcha va xolavachchalar esa — to‘rtinchi darajasida turadilar.» Hisob umumiy ajdodga (bobo) qarab ikki tug‘ilish va undan ikkinchi avlodga ikki tug‘ilish — jami 4.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 57-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 57-modda: «…tog‘avachcha, amakivachcha, ammavachcha va xolavachchalar esa — to‘rtinchi darajasida turadilar»"
+  },
+  {
+   "id": 3235,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi; 3234 bilan bir moddadagi yaqin faktni takrorlamaslik uchun nevara (2-daraja) o‘rniga evara (3-daraja) so‘raldi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 57-moddasi) Evara o‘zining katta bobosiga (bobosining otasiga) nisbatan to‘g‘ri shajara bo‘yicha qarindoshlikning nechanchi darajasida turadi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "3-daraja",
+     "accepted": [
+      "3",
+      "uchinchi",
+      "3-daraja",
+      "uch"
+     ]
+    },
+    "explanation": "57-modda: «Bolalar ota-onasiga nisbatan to‘g‘ri shajaradagi birinchi, nevara bobosiga, buvisiga nisbatan — ikkinchi, evara katta bobosiga, katta buvisiga nisbatan — uchinchi darajadagi qarindosh hisoblanadi.» Daraja tug‘ilishlar soni bilan belgilanadi: katta bobo → bobo → ota → evara — uchta tug‘ilish.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 57-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 57-modda: «…evara katta bobosiga, katta buvisiga nisbatan — uchinchi darajadagi qarindosh hisoblanadi»"
+  },
+  {
+   "id": 3249,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 39-moddasi) Madina homiladorligining 7-oyida. Eri Sherzod nikohdan ajratish to‘g‘risida sudga da’vo arizasi bermoqchi, Madina esa ajralishga qarshi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "Sud ishni umumiy da’vo tartibida ko‘rib, nikohdan ajratadi",
+      "Sud ishni FHDYo organiga ko‘rib chiqish uchun o‘tkazadi",
+      "Sud yarashish uchun olti oygacha muhlat tayinlaydi",
+      "Er xotinining roziligisiz ish qo‘zg‘atishga haqli emas"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "39-modda: «Xotinining homiladorlik vaqtida va bola tug‘ilganidan keyin bir yil mobaynida er xotinining roziligisiz nikohdan ajratish to‘g‘risida ish qo‘zg‘atishga haqli emas.» Ish qo‘zg‘atilmagani uchun uni ko‘rish, FHDYo organiga o‘tkazish yoki 40-moddadagi olti oygacha yarashish muhlatini tayinlash masalasi umuman yuzaga kelmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 39-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 39-modda: «Xotinining homiladorlik vaqtida va bola tug‘ilganidan keyin bir yil mobaynida er … ish qo‘zg‘atishga haqli emas»"
+  },
+  {
+   "id": 3316,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 70-moddasi) Ota-ona birgalikda 12 yoshli qizi Malika uchun yangi ism tanlab, FHDYo organiga ariza berdi. Qaysi xulosa TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "faqat vasiylik va homiylik organi ruxsati bilan o‘zgartiriladi",
+      "Malika 16 yoshga to‘lgunga qadar o‘zgartirib bo‘lmaydi",
+      "faqat Malikaning o‘z roziligi bilan o‘zgartiriladi",
+      "faqat sudning hal qiluv qarori bilan o‘zgartiriladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "70-modda: FHDYo organi ota-onaning birgalikdagi arizasiga binoan «bola o‘n olti yoshga to‘lguncha» uning ismini o‘zgartirishga haqli, biroq «O‘n yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi». 16 yosh — taqiq emas, aksincha FHDYo vakolatining yuqori chegarasi. Vasiylik organi faqat ota-ona alohida yashab, familiya bo‘yicha masala hal qilinganda qatnashadi; sud qarori talab qilinmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 70-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 70-modda: «O‘n yoshga to‘lgan bolaning ismi yoki familiyasini o‘zgartirishga faqat uning roziligi bilan yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 3333,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi; multi turi lockType sababli 6 variant bilan saqlandi",
+   "new": {
+    "type": "multi",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 80–83-moddalari) Ota-onalik huquqidan mahrum qilish haqidagi qaysi fikrlar TO‘G‘RI? (barcha to‘g‘ri javoblarni belgilang)",
+    "payload": {
+     "options": [
+      "Ota-onalik huquqidan mahrum qilish faqat sud tartibida amalga oshiriladi",
+      "Mahrum qilingan ota (ona) bolaga ta’minot berish majburiyatidan ozod bo‘ladi",
+      "Ota-onalik huquqini tiklash vasiylik va homiylik organining qarori bilan amalga oshiriladi",
+      "Bola mahrum qilingan ota-onasidan meros olish huquqini saqlab qoladi",
+      "Huquq cheklangach, vasiylik organi bir yil o‘tgach mahrum qilish haqida da’vo qo‘zg‘atishi shart",
+      "Bolani farzandlikka olishga mahrum qilish haqidagi qarordan kamida olti oy o‘tgach yo‘l qo‘yiladi"
+     ]
+    },
+    "answer": {
+     "indexes": [
+      0,
+      3,
+      5
+     ]
+    },
+    "explanation": "80-modda: mahrum qilish «sud tartibida amalga oshiriladi» (A). 81-modda: bola ota-onasi bilan «tug‘ishganlik faktiga asoslangan barcha mulkiy huquqlarini, jumladan meros olish huquqini saqlab qoladi» (D), farzandlikka olishga qaror chiqarilgan kundan «kamida olti oy o‘tgach yo‘l qo‘yiladi» (F). B xato — 81-modda: mahrum qilish ta’minot majburiyatidan ozod qilmaydi. C xato — 82-modda: tiklash ham sud tartibida. E xato — 83-modda: da’vo cheklash to‘g‘risidagi qarordan olti oy o‘tgach qo‘zg‘atiladi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 80–83-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 81-modda: «Ota-onalik huquqidan mahrum qilinishi ota-onani o‘z bolasiga ta’minot berish majburiyatidan ozod qilmaydi»; 83-modda: «…olti oy o‘tgach … da’vo taqdim etishi shart»"
+  },
+  {
+   "id": 3342,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 27-moddasi) Nikohdan ajralgan Aziz va Malika o‘rtasida umumiy mol-mulkni bo‘lish bo‘yicha nizo chiqdi. Nikohdan ajralgan er-xotinning umumiy mol-mulkni bo‘lish to‘g‘risidagi talablariga necha yillik da’vo muddati qo‘llaniladi? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "3 yil",
+     "accepted": [
+      "3",
+      "uch",
+      "3 yil",
+      "uch yil"
+     ]
+    },
+    "explanation": "27-moddaning oxirgi qismiga ko‘ra nikohdan ajralgan er-xotinning umumiy mol-mulkni bo‘lish to‘g‘risidagi talablariga uch yillik da’vo muddati qo‘llaniladi. Oilaviy munosabatlardan kelib chiqadigan talablarga umumiy qoidaga ko‘ra da’vo muddati qo‘llanilmaydi (12-modda), mol-mulkni bo‘lish esa istisno.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 27-modda (oxirgi qism): nikohdan ajralgan er-xotinning umumiy mol-mulkni bo‘lish talablariga uch yillik da’vo muddati qo‘llaniladi"
+  },
+  {
+   "id": 3343,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 40-moddasi) Sud nikohdan ajratish to‘g‘risidagi ishni ko‘rib chiqib, er-xotinni yarashtirish mumkin deb hisobladi; ish oilaviy (maishiy) zo‘ravonlik bilan bog‘liq emas. Sud ishni kechiktirib, er-xotinga yarashish uchun ko‘pi bilan necha oylik muhlat tayinlashga haqli? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "6 oy",
+     "accepted": [
+      "6",
+      "olti",
+      "6 oy",
+      "olti oy"
+     ]
+    },
+    "explanation": "40-modda: «Sud ishning ko‘rilishini keyinga qoldirib, er-xotinga yarashish uchun olti oygacha muhlat tayinlashga haqli.» Muhlat tayinlansa, sud fuqarolar yig‘inining yarashtirish komissiyasini uch kundan kechiktirmay xabardor qiladi. Oilaviy (maishiy) zo‘ravonlikdan jabrlangan shaxsning talabi bilan esa muhlat tayinlanmaydi — kazusda bu holat yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 40-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 40-modda: «Sud ishning ko‘rilishini keyinga qoldirib, er-xotinga yarashish uchun olti oygacha muhlat tayinlashga haqli»"
+  },
+  {
+   "id": 3357,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 16-moddasi) Quyidagi juftliklardan qaysi biri o‘rtasida nikoh tuzishga MONELIK YO‘Q?",
+    "payload": {
+     "options": [
+      "Farzandlikka oluvchi va farzandlikka olingan qiz",
+      "Ota bir, ona boshqa bo‘lgan aka va singil",
+      "Amakivachchalar — yigit va amakisining qizi",
+      "O‘gay aka va o‘gay singil"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "16-modda: nikoh «loaqal bittasi ro‘yxatga olingan boshqa nikohda turgan shaxslar o‘rtasida; nasl-nasab shajarasi bo‘yicha to‘g‘ri tutashgan qarindoshlar o‘rtasida, tug‘ishgan va o‘gay aka-ukalar bilan opa-singillar o‘rtasida, shuningdek farzandlikka oluvchilar bilan farzandlikka olinganlar o‘rtasida» yo‘l qo‘yilmaydi. Ota bir aka-singil — tug‘ishgan, o‘gay aka-singil ham ro‘yxatda bevosita sanalgan. Amakivachchalar (57-moddaga ko‘ra to‘rtinchi darajadagi yon qarindoshlar) bu ro‘yxatga kirmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 16-modda: «…tug‘ishgan va o‘gay aka-ukalar bilan opa-singillar o‘rtasida, shuningdek farzandlikka oluvchilar bilan farzandlikka olinganlar o‘rtasida yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 3370,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 118-moddasi) Gulnora nikohdan ajralgan; sobiq eri Bobur yetarli mablag‘ga ega. Quyidagi hollarning qaysi birida Gulnora Boburdan o‘zi uchun aliment talab qilish huquqiga EGA EMAS?",
+    "payload": {
+     "options": [
+      "ajralganidan 14 oy o‘tib mehnatga layoqatsiz bo‘lib qoldi va muhtoj",
+      "ularning umumiy farzandi 2 yosh 10 oylik",
+      "ajralganidan 10 oy o‘tib mehnatga layoqatsiz bo‘lib qoldi va muhtoj",
+      "nogironligi bo‘lgan 15 yoshli umumiy farzandini parvarishlaydi va muhtoj"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "118-modda: sobiq xotin «homiladorlik davrida va o‘rtada bola tug‘ilgan kundan boshlab uch yil davomida» (2 yosh 10 oy — huquq bor), nogironligi bo‘lgan bolani 18 yoshgacha parvarishlayotgan muhtoj bo‘lsa (huquq bor), «nikohdan ajralgunga qadar yoki nikohdan ajralgan paytdan boshlab bir yil davomida mehnatga layoqatsiz bo‘lib qolgan» muhtoj bo‘lsa aliment talab qila oladi. 10 oy — bir yil ichida, 14 oy esa bir yildan keyin, shuning uchun bu holatda huquq yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 118-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 118-modda: «nikohdan ajralgunga qadar yoki nikohdan ajralgan paytdan boshlab bir yil davomida mehnatga layoqatsiz bo‘lib qolgan yordamga muhtoj sobiq xotin (er)»"
+  },
+  {
+   "id": 3413,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 96-moddasi) Aziz va Malika alohida yashaydi; 15 yoshli o‘g‘li onasi bilan qolgan. Ota-ona o‘rtasida aliment haqida kelishuv yo‘q, otasi ixtiyoriy to‘lamayapti va ota-onadan hech biri sudga murojaat qilmayapti. Yana kimlar voyaga yetmagan bolaning ta’minoti uchun aliment undirish haqida da’vo qo‘zg‘atishga haqli?",
+    "payload": {
+     "options": [
+      "Prokuror hamda 16 yoshga to‘lgan bola",
+      "Vasiylik va homiylik organlari hamda 16 yoshga to‘lgan bola",
+      "Vasiylik va homiylik organlari hamda 14 yoshga to‘lgan bola",
+      "Fuqarolar yig‘ini hamda 14 yoshga to‘lgan bola"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "96-modda: kelishuv bo‘lmaganda yoki aliment ixtiyoriy to‘lanmaganda va ota-onadan birortasi ham sudga murojaat qilmagan hollarda «vasiylik va homiylik organlari, shuningdek o‘n to‘rt yoshga to‘lgan bola … aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqlidir». 15 yoshli o‘g‘il bu huquqqa ega. 16 yosh — farzandlikka olishni bekor qilishni talab qilish yoshi (170-modda); prokuror va fuqarolar yig‘ini 96-moddada sanalmagan.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 96-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 96-modda: «…vasiylik va homiylik organlari, shuningdek o‘n to‘rt yoshga to‘lgan bola … aliment undirish to‘g‘risida da’vo qo‘zg‘atishga haqlidir»"
+  },
+  {
+   "id": 3467,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi; oddiy savol raqamlangan fikrlar shakliga o‘tkazildi (type single saqlandi)",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 30 va 31-moddalari) Nikoh shartnomasi haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ],
+     "statements": [
+      "1) nikoh shartnomasi nikoh davlat ro‘yxatiga olingunga qadar ham, nikoh davrida ham tuzilishi mumkin",
+      "2) nikoh shartnomasi oddiy yozma shaklda tuzilsa yetarli, notarial tasdiqlash talab qilinmaydi",
+      "3) nikoh davlat ro‘yxatiga olingunga qadar tuzilgan shartnoma nikoh ro‘yxatga olingan kundan kuchga kiradi",
+      "4) nikoh shartnomasida er-xotinning bolalarga nisbatan huquq va majburiyatlari tartibga solinishi mumkin",
+      "5) nikoh shartnomasi er-xotinning mavjud mol-mulkiga ham, bo‘lg‘usi mol-mulkiga ham nisbatan tuzilishi mumkin"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "30-modda: shartnoma «nikoh davlat ro‘yxatiga olingunga qadar ham, shuningdek nikoh davrida ham tuzilishi mumkin» (1); oldin tuzilgani «nikoh davlat ro‘yxatiga olingan kundan boshlab kuchga kiradi» (3); u «yozma shaklda tuziladi va notarial tartibda tasdiqlanishi lozim» (2 xato). 31-modda: shartnoma «mavjud mol-mulkiga nisbatan ham, bo‘lg‘usi mol-mulkiga nisbatan ham» tuzilishi mumkin (5), lekin «er-xotinning bolalarga nisbatan bo‘lgan huquq va majburiyatlarini tartibga solishni … nazarda tuta olmaydi» (4 xato).",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 30, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104723 30-modda: «Nikoh shartnomasi yozma shaklda tuziladi va notarial tartibda tasdiqlanishi lozim»; 31-modda: «…bolalarga nisbatan bo‘lgan huquq va majburiyatlarini tartibga solishni … nazarda tuta olmaydi»"
+  },
+  {
+   "id": 3507,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99-moddasi) Sud Anvardan bir nafar voyaga yetmagan farzandi uchun aliment undirmoqda; Anvarning rasmiy daromadi juda kam. Har bir bola uchun undiriladigan aliment miqdori qonunchilikda belgilangan mehnatga haq to‘lash eng kam miqdorining necha foizidan kam bo‘lmasligi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "26,5 foiz",
+     "accepted": [
+      "26,5",
+      "26.5",
+      "26,5%",
+      "26.5%",
+      "26,5 foiz"
+     ]
+    },
+    "explanation": "99-modda: «Har bir bola uchun undiriladigan aliment miqdori qonunchilik bilan belgilangan mehnatga haq to‘lash eng kam miqdorining 26,5 foizidan kam bo‘lmasligi kerak.» Bu kafolat ulush (1/4) daromaddan kam chiqqan hollarda ham amal qiladi. 11,75 foiz — er-xotinga (sobiq er-xotinga) to‘lanadigan aliment uchun quyi chegara (119-modda).",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 99-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 99-modda: «…eng kam miqdorining 26,5 foizidan kam bo‘lmasligi kerak»"
+  },
+  {
+   "id": 3508,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 145-moddasi) Aliment to‘lovchi Bobur ishlash uchun chet davlatga ketmoqda; aliment oldindan to‘lanmagan va garov shartnomasi tuzilmagan. Bobur necha oydan ortiq muddatga ketayotgan bo‘lsa, aliment oluvchilar bilan aliment to‘lash to‘g‘risida kelishuv tuzishi shart? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "3 oy",
+     "accepted": [
+      "3",
+      "uch",
+      "3 oy",
+      "uch oy"
+     ]
+    },
+    "explanation": "145-modda: «Aliment to‘lashi shart bo‘lgan shaxs doimiy yashash uchun yoki uch oydan ortiq muddatga chet davlatga ketayotganida … alimentni to‘lash to‘g‘risida kelishuv tuzishi shart.» Kelishuvga erishilmasa, manfaatdor shaxs sudga murojaat qiladi. Aliment oldindan to‘langan yoki garov shartnomasi tuzilgan bo‘lsa, bu majburiyat yo‘q — kazusda ular yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 145-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 145-modda: «…doimiy yashash uchun yoki uch oydan ortiq muddatga chet davlatga ketayotganida … kelishuv tuzishi shart»"
+  },
+  {
+   "id": 3523,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 60-moddasi) Nodiraning eri 2025-yil 1-noyabrda vafot etdi. Nodira qayta turmushga chiqmadi va eri vafot etganidan 290 kun o‘tib o‘g‘il tug‘di. Bola qanday maqomga ega?",
+    "payload": {
+     "options": [
+      "Nikohdan tashqari tug‘ilgan bola",
+      "Marhum eri bilan nikohda tug‘ilgan bola",
+      "Otaligi faqat sudda belgilanadigan bola",
+      "Ota-onasi noma’lum deb yoziladigan bola"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "60-modda: ayolning «erining o‘limi, nikohdan ajratilganligi yoxud nikoh haqiqiy emas deb topilganligi tufayli nikoh tugaganidan so‘ng uch yuz kun ichida tug‘ilgan bolasi nikohda tug‘ilgan bola hisoblanadi». 290 kun — 300 kun ichida, Nodira yangi nikohga kirmagan, shuning uchun bola marhum eri bilan nikohda tug‘ilgan hisoblanadi va otalikni sudda belgilash talab qilinmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 60-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104723 60-modda: «…nikoh tugaganidan so‘ng uch yuz kun ichida tug‘ilgan bolasi nikohda tug‘ilgan bola hisoblanadi»"
+  },
+  {
+   "id": 3093,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6 va 7-moddalari) Ombudsman haqidagi qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 3",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 2, 4"
+     ],
+     "statements": [
+      "1) ombudsman Oliy Majlisning Qonunchilik palatasi va Senati tomonidan besh yil muddatga saylanadi",
+      "2) ayni bir shaxs ombudsman lavozimiga surunkasiga uch muddatdan ortiq saylanishi mumkin emas",
+      "3) ombudsman ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa faoliyat bilan shug‘ullanishi mumkin emas",
+      "4) ombudsman vakolatlari muddatiga siyosiy partiyadagi a’zoligini to‘xtatib turishi yoki tugatishi shart"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "6-modda: «Ombudsman … Qonunchilik palatasi va Senati tomonidan besh yil muddatga saylanadi» (1); «Ayni bir shaxs Ombudsman lavozimiga surunkasiga ikki muddatdan ortiq saylanishi mumkin emas» — 2-fikrdagi «uch muddat» xato. 7-modda: ombudsman partiyaga a’zolikni «o‘z vakolatlari muddatiga to‘xtatib turishi yoxud tugatishi shart» (4) va «ilmiy, ijodiy va pedagogik faoliyatdan tashqari haq to‘lanadigan boshqa turdagi faoliyat bilan shug‘ullanishi mumkin emas» (3).",
+    "source_note": "“Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 6, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz O‘RQ-1002 6-modda: «Ayni bir shaxs Ombudsman lavozimiga surunkasiga ikki muddatdan ortiq saylanishi mumkin emas»"
+  },
+  {
+   "id": 3238,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Ombudsman 2026-yildagi faoliyati to‘g‘risidagi ma’ruzani Oliy Majlis palatalariga 2027-yil fevral oyining qaysi kunidan kechiktirmay taqdim etishi kerak? (Kunni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "15-fevral",
+     "accepted": [
+      "15",
+      "15-fevral",
+      "o‘n besh"
+     ]
+    },
+    "explanation": "14-modda: «Ombudsman har yili, hisobot yilidan keyingi yilning 15-fevralidan kechiktirmay … Oliy Majlisining palatalariga o‘z faoliyati to‘g‘risida ma’ruza taqdim etadi.» Ma’ruzada qiynoqqa solish hollarining oldini olish bo‘yicha ishlar ham aks ettiriladi; uni palatalar o‘z majlislarida ko‘rib chiqadi.",
+    "source_note": "“Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 14-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz O‘RQ-1002 14-modda: «Ombudsman har yili, hisobot yilidan keyingi yilning 15-fevralidan kechiktirmay … ma’ruza taqdim etadi»"
+  },
+  {
+   "id": 3239,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "open",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) O‘zbekiston Respublikasi fuqarosi Aziz 7 yildan beri O‘zbekiston hududida muqim yashaydi. U ombudsman lavozimiga saylanishi uchun saylanish kuni kamida necha yoshga to‘lgan bo‘lishi kerak? (Javobni raqam bilan yozing.)",
+    "payload": {
+     "kind": "number"
+    },
+    "answer": {
+     "show": "30 yosh",
+     "accepted": [
+      "30",
+      "o‘ttiz",
+      "o'ttiz",
+      "30 yosh"
+     ]
+    },
+    "explanation": "5-modda: «Saylanish kuni o‘ttiz yoshga to‘lgan, kamida besh yil O‘zbekiston Respublikasi hududida muqim yashayotgan O‘zbekiston Respublikasi fuqarosi Ombudsman lavozimiga saylanishi mumkin.» Azizning muqim yashash muddati (7 yil) talabga javob beradi, demak u 30 yoshga to‘lgan bo‘lishi kerak.",
+    "source_note": "“Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 5-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz O‘RQ-1002 5-modda: «Saylanish kuni o‘ttiz yoshga to‘lgan, kamida besh yil … muqim yashayotgan … fuqarosi Ombudsman lavozimiga saylanishi mumkin»"
+  },
+  {
+   "id": 3262,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Quyidagilardan qaysilari ombudsmanning ta’sir choralari hisoblanadi?",
+    "payload": {
+     "options": [
+      "1, 2, 4, 5",
+      "1, 2, 3, 5",
+      "2, 4, 5, 6",
+      "1, 3, 4, 6"
+     ],
+     "statements": [
+      "1) ogohlantirish",
+      "2) taqdimnoma",
+      "3) ma’muriy jarima solish",
+      "4) iltimosnoma",
+      "5) talabnoma",
+      "6) protest keltirish"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "28-modda: «Ogohlantirish, taqdimnoma, iltimosnoma va talabnoma Ombudsmanning ta’sir choralaridir» (1, 2, 4, 5). Ombudsman jarima solish vakolatiga ega emas. Protest — prokuror nazorati hujjati («Prokuratura to‘g‘risida»gi Qonunning 38-moddasi), ombudsman ta’sir choralari ro‘yxatida yo‘q.",
+    "source_note": "“Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz O‘RQ-1002 28-modda: «Ogohlantirish, taqdimnoma, iltimosnoma va talabnoma Ombudsmanning ta’sir choralaridir»"
+  },
+  {
+   "id": 3419,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasi Oliy Majlisining Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 24, 43 va 48-moddalari) Ombudsman faoliyatiga oid qaysi fikrlar TO‘G‘RI?",
+    "payload": {
+     "options": [
+      "1, 2, 3",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 3"
+     ],
+     "statements": [
+      "1) Ombudsmanning Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridagi mintaqaviy vakillari doimiy asosda faoliyat yuritadi va ularni Ombudsman tayinlaydi",
+      "2) Ombudsman huzurida qiynoqqa solish hollarining oldini olish bo‘yicha jamoatchilik guruhlari tashkil etiladi",
+      "3) jazoni ijro etish muassasalaridagi «Ombudsman qutisi» faqat Ombudsman yoki uning Devoni xodimlari tomonidan oyda kamida bir marta ochiladi",
+      "4) «Ombudsman qutisi» muassasa ma’muriyati tomonidan haftada bir marta ochilib, murojaatlar Ombudsmanga yuboriladi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "43-modda: mintaqaviy vakil «doimiy asosda faoliyat yuritadi», u «Ombudsman tomonidan tayinlanadi» (1). 48-modda: Ombudsman tomonidan qiynoqqa solish hollarining oldini olish bo‘yicha jamoatchilik guruhlari tashkil etiladi (2). 24-modda: «Ombudsman qutisi faqat Ombudsman yoki uning Devoni xodimlari tomonidan bir oyda kamida bir marta ochiladi» (3) — shuning uchun 4-fikr (ma’muriyat ochadi) xato.",
+    "source_note": "“Oliy Majlisning Inson huquqlari bo‘yicha vakili (ombudsman) to‘g‘risida”gi Qonun (O‘RQ-1002), 24, 43, 48-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz O‘RQ-1002 24-modda: «Ombudsman qutisi faqat Ombudsman yoki uning Devoni xodimlari tomonidan bir oyda kamida bir marta ochiladi»"
+  },
+  {
+   "id": 3028,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Samarqand viloyati prokurori lavozimga 2024-yil 11-martda tayinlangan. Uning vakolat muddati qachon tugaydi?",
+    "payload": {
+     "options": [
+      "2029-yil 11-martda",
+      "2027-yil 11-martda",
+      "2028-yil 11-martda",
+      "2031-yil 11-martda"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "11-modda: «…Bosh prokurorining, … Harbiy prokurorining, Qoraqalpog‘iston Respublikasi prokurorining, shuningdek viloyatlar, Toshkent shahar, tumanlar va shaharlar prokurorlarining hamda ularga tenglashtirilgan prokurorlarning vakolat muddati besh yil.» 2024 + 5 = 2029-yil 11-mart. Uch, to‘rt va yetti yillik muddatlar qonunda nazarda tutilmagan.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 11-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/106197 11-modda (O‘RQ-873 tahriri): «…viloyatlar, Toshkent shahar, tumanlar va shaharlar prokurorlarining … vakolat muddati besh yil»"
+  },
+  {
+   "id": 3045,
+   "action": "rewrite",
+   "reason": "Stemda manba (modda/band) qavsi yo‘q edi; fakt lex.uz amaldagi matni bilan tekshirildi, savol standartga moslab qayta yozildi",
+   "new": {
+    "type": "single",
+    "stem": "(“Prokuratura to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 38, 39 va 40-moddalari) Prokuror nazorati hujjatlari bo‘yicha muddatlarni moslashtiring: I — protestni ko‘rib chiqish; II — taqdimnoma bo‘yicha ko‘rilgan chora-tadbirlar haqida prokurorga yozma xabar berish; III — ma’muriy javobgarlik to‘g‘risida ish qo‘zg‘atish haqidagi prokuror qarorini ko‘rib chiqish.",
+    "payload": {
+     "options": [
+      "I – 2; II – 1; III – 4",
+      "I – 4; II – 1; III – 2",
+      "I – 4; II – 3; III – 2",
+      "I – 3; II – 1; III – 4"
+     ],
+     "statements": [
+      "1) bir oylik muddat ichida",
+      "2) o‘n besh kun ichida",
+      "3) uch kunlik muddatda",
+      "4) o‘n kunlik muddatdan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "38-modda: protest «kelib tushgan vaqtdan boshlab o‘n kunlik muddatdan kechiktirmay ko‘rib chiqilishi shart» (I – 4). 40-modda: taqdimnoma darhol ko‘riladi va choralar haqida «bir oylik muddat ichida prokurorga yozma ravishda ma’lum qilinishi lozim» (II – 1). 39-modda: ma’muriy yoki intizomiy ish qo‘zg‘atish haqidagi qaror «kelib tushgan kundan boshlab o‘n besh kun ichida» ko‘riladi (III – 2). Uch kun — protest va qarorni ko‘rib chiqish natijalari haqida prokurorga xabar berish muddati, ko‘rib chiqish muddati emas.",
+    "source_note": "“Prokuratura to‘g‘risida”gi Qonun, 38, 39, 40-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/106197 38-modda: «Protest kelib tushgan vaqtdan boshlab o‘n kunlik muddatdan kechiktirmay ko‘rib chiqilishi shart»; 39-modda: «…o‘n besh kun ichida … ko‘rib chiqilishi shart»; 40-modda: «…bir oylik muddat ichida prokurorga yozma ravishda ma’lum qilinishi lozim»"
+  }
+ ]
+}

@@ -1,0 +1,1243 @@
+{
+ "batch": 40,
+ "questions": [
+  {
+   "id": 2958,
+   "type": "single",
+   "stem": "Qonun nechta bob va nechta moddadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "14 bob · 101 modda",
+     "16 bob · 110 modda",
+     "10 bob · 85 modda",
+     "12 bob · 95 modda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonun 14 bob, 101 modda va 3 ta ilovadan iborat (O‘RQ-703-son, 2021-yil 28-iyul).",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2969,
+   "type": "single",
+   "stem": "Sudyaning daxlsizligi nimalarni qamrab oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Turar joyi va xizmat xonasi",
+     "Transport va aloqa vositalari",
+     "Xat-xabarlari",
+     "Ashyolari va hujjatlari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "64-modda: daxlsizlik sudyaning shaxsidan tashqari sanab o‘tilgan barcha obyektlarga taalluqli.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 64-modda",
+   "difficulty": 3,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3012,
+   "type": "single",
+   "stem": "Plenum majlisidan oldin qaror loyihasi qancha muddatda yuboriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 kun",
+     "20 kun",
+     "7 kun",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "21-modda: 20 kun oldin a’zolarga va manfaatdor tashkilotlarga yuboriladi.",
+   "source_note": "“Sudlar to‘g‘risida”gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 27,
+   "pool": "practice",
+   "doc": "“Sudlar to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 79,
+   "type": "single",
+   "stem": "Adliya vazirligi to‘g‘risidagi Nizom nechta bob va nechta banddan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "9 bob · 45 band",
+     "10 bob · 52 band",
+     "7 bob · 38 band",
+     "8 bob · 40 band"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Nizom 9 bob va 45 banddan iborat (PQ-3666-son, 2018-yil 13-aprel, 1-ilova).",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 227,
+   "type": "single",
+   "stem": "Adliya vazirligining huquqiy maqomi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya organlariga rahbarlik qiluvchi, hukumatdan mustaqil respublika idorasi",
+     "Qonunlar ijrosi ustidan nazoratni amalga oshiruvchi respublika nazorat organi",
+     "Sudlarga umumiy rahbarlik qiluvchi respublika sud hokimiyati organi",
+     "Adliya organlariga umumiy rahbarlik qiluvchi respublika ijro etuvchi hokimiyat organi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "2-band: vazirlik adliya organlari va muassasalari faoliyatiga umumiy rahbarlik qiluvchi va uni muvofiqlashtiruvchi respublika ijro etuvchi hokimiyat organidir.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 2-band",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 335,
+   "type": "single",
+   "stem": "Apellyatsiya kengashida adliya organlari xodimlari ulushi qancha bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "70 % dan oshmasligi kerak",
+     "50 % dan oshmasligi kerak",
+     "Cheklov yo‘q, istalgancha",
+     "30 % dan oshmasligi kerak"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "33-band: adliya organlari xodimlari 30 foizdan oshmasligi kerak — ko‘pchilik mustaqil mutaxassislardan iborat bo‘lishi shart.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 33-band",
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 493,
+   "type": "single",
+   "stem": "Adliya vazirligi kimga bo‘ysunadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Prezidentga, Vazirlar Mahkamasiga bo‘ysunmaydi",
+     "Oliy Majlisga, ayrim masalalar bo‘yicha Senatga",
+     "Vazirlar Mahkamasiga, ayrim masalalar bo‘yicha bevosita Prezidentga",
+     "Oliy sudga, ayrim masalalar bo‘yicha Prezidentga"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-band: asosiy bo‘ysunish — Vazirlar Mahkamasiga; faoliyatining ayrim masalalari bo‘yicha bevosita Prezidentga.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 2-band",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 626,
+   "type": "single",
+   "stem": "Vazirlik hayati majlisi vakolatli bo‘lishi uchun qancha a’zo qatnashishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A’zolarning uchdan ikki qismi",
+     "Barcha a’zolar ishtirok etishi",
+     "A’zolarning to‘rtdan uch qismi",
+     "A’zolarning yarmidan ko‘pi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Hayat a’zolarining yarmidan ko‘pi qatnashsa, majlis vakolatli hisoblanadi. Hayat tarkibini Vazirlar Mahkamasi tasdiqlaydi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 26–32-bandlar",
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 654,
+   "type": "single",
+   "stem": "Adliya organlarining mahalliy hokimiyatga munosabati qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ikki tomonlama bo‘ysunish — Vazirlikka va mahalliy hokimga",
+     "Mahalliy Xalq deputatlari kengashi tomonidan boshqariladi",
+     "Mahalliy hokimiyatdan mustaqil — bevosita Vazirlikka bo‘ysunadi",
+     "Mahalliy hokimga bo‘ysunadi — Vazirlik faqat uslubiy rahbarlik qiladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Nizomning «oltin qoidalari»dan biri: adliya organlari mahalliy hokimiyatdan mustaqil.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 2, 5, 8-bandlar",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 921,
+   "type": "fill_blank",
+   "stem": "Adliya vaziri ___ nafar o‘rinbosarga ega.",
+   "context": null,
+   "payload": {
+    "options": [
+     "4",
+     "2",
+     "5",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4 nafar.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1040,
+   "type": "single",
+   "stem": "Apellyatsiya kengashi nima bilan shug‘ullanadi va unga kim rahbarlik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Intellektual mulk obyektlari huquqiy muhofazasi bo‘yicha apellyatsiyalarni sudgacha ko‘rish — Adliya vaziri",
+     "Davlat organlari qarorlari ustidan ma’muriy nizolarni sudgacha ko‘rish — Bosh vazir",
+     "Notarial harakatlar va FHDY qarorlari ustidan shikoyatlarni ko‘rish — vazir o‘rinbosari",
+     "Intellektual mulk bo‘yicha sud qarorlari ustidan shikoyatlarni ko‘rish — Oliy sud raisi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "33-band: Apellyatsiya kengashi raisi — Adliya vaziri.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 33-band",
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1215,
+   "type": "matching",
+   "stem": "Lavozim va uni tayinlash tartibini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Adliya vaziri",
+     "Birinchi o‘rinbosar",
+     "Boshqa o‘rinbosarlar",
+     "Hududiy tuzilmalar rahbarlari"
+    ],
+    "right": [
+     "Qonunchilik palatasi ma’qullagach Prezident tasdiqlaydi",
+     "Vazir tayinlaydi",
+     "Prezident tayinlaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     2,
+     1
+    ]
+   },
+   "explanation": "14–18-bandlar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1298,
+   "type": "single",
+   "stem": "Vazirlik qarorlari kimlar uchun majburiy?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat respublika va mahalliy davlat organlari hamda ularning mansabdor shaxslari uchun, jismoniy va yuridik shaxslar uchun esa tavsiyaviy",
+     "Faqat adliya organlari tizimidagi muassasalar, notariuslar va FHDY organlari xodimlari uchun, boshqa idoralar uchun esa majburiy emas",
+     "Respublika va mahalliy ijro organlari, xo‘jalik birlashmalari, tashkilotlar, mansabdor shaxslar hamda yuridik va jismoniy shaxslar uchun",
+     "Faqat yuridik shaxslar va xo‘jalik birlashmalari uchun, davlat ijro organlari va jismoniy shaxslar uchun esa majburiy kuchga ega emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "11-band vazirlik qarorlarining majburiylik doirasini shunday belgilaydi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 11-band",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1345,
+   "type": "single",
+   "stem": "Sud ekspertizasi bo‘yicha qaysi markaz Adliya vazirligi tizimiga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Toshkent davlat yuridik universiteti huzuridagi ekspertiza bo‘limi",
+     "X. Sulaymonova nomidagi Respublika sud ekspertiza markazi",
+     "«Adolat» milliy huquqiy axborot markazi ekspertiza bo‘limi",
+     "IIV huzuridagi Ekspert-kriminalistika bosh markazi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-band: ekspertiza yo‘nalishi bo‘yicha X. Sulaymonova nomidagi Respublika sud ekspertiza markazi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 8-band",
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1377,
+   "type": "case",
+   "stem": "Tartib to‘g‘ri bajarilganmi?",
+   "context": "Yangi Adliya vaziri nomzodi Bosh vazir tomonidan Prezidentga taqdim etildi va Prezident darhol tayinlash to‘g‘risida qaror qabul qildi.",
+   "payload": {
+    "options": [
+     "Yo‘q — avval Vazirlar Mahkamasi tasdiqlashi va Prezident ma’qullashi kerak",
+     "Yo‘q — avval Oliy Majlis Qonunchilik palatasi ma’qullashi shart",
+     "Yo‘q — avval Oliy Majlis Senati ma’qullashi shart",
+     "Ha, tartib to‘g‘ri — parlament ma’qullashi talab qilinmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15-band: Adliya vazirini tayinlashda Qonunchilik palatasining ma’qullashi majburiy — bu maxsus tartib.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 15-band",
+   "difficulty": 3,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1438,
+   "type": "single",
+   "stem": "Hayat va Vazir o‘rtasida kelishmovchilik yuzaga kelsa nima bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ovoz berish o‘tkaziladi va Hayat a’zolarining ko‘pchilik ovozi bilan qabul qilingan qaror Vazir uchun ham majburiy hisoblanadi",
+     "Masala hal qilish uchun bevosita Prezidentga oshiriladi va Prezident qaror qabul qilgunga qadar Vazir mustaqil qaror qabul qila olmaydi",
+     "Hayat qarori ustun turadi, Vazir uni bajarishi shart, lekin norozilik bo‘lsa, bu haqda Oliy Majlis Qonunchilik palatasiga xabar beradi",
+     "Vazir mustaqil qaror qabul qiladi, lekin Vazirlar Mahkamasi va Prezident Administratsiyasiga xabar berishi shart"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Nizomga ko‘ra vazir mustaqil qaror qabul qiladi; hayat a’zolari ham o‘z fikrlarini yuqoriga bildira oladi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 26–32-bandlar",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1445,
+   "type": "single",
+   "stem": "Adliya vaziri necha nafar o‘rinbosarga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 nafar (shu jumladan 1 nafar birinchi o‘rinbosar)",
+     "4 nafar (shu jumladan 1 nafar birinchi o‘rinbosar)",
+     "5 nafar (shu jumladan 2 nafar birinchi o‘rinbosar)",
+     "2 nafar (birinchi o‘rinbosar lavozimi nazarda tutilmagan)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Vazir 4 nafar o‘rinbosarga ega; barchasi Prezident tomonidan tayinlanadi va ozod etiladi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 14–18-bandlar",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 1765,
+   "type": "single",
+   "stem": "FHDY organlari yuridik shaxsmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — to‘liq yuridik shaxs, mustaqil balans va hisob raqamiga ega",
+     "Faqat viloyat darajasida yuridik shaxs, tuman bo‘limlari esa emas",
+     "Yo‘q — lekin Davlat gerbi tushirilgan muhr va blankalarga ega",
+     "Ha — yuridik shaxs, lekin Davlat gerbi tushirilgan muhrga ega emas"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "FHDY — fuqarolik holati dalolatnomalarini yozish organlari; ular yuridik shaxs emas, ammo davlat muhriga ega.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 5 va 8-bandlar",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2018,
+   "type": "single",
+   "stem": "Adliya vazirligi tizimiga qaysi arxiv agentligi kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "«O‘zarxiv» agentligi",
+     "«O‘zstandart» agentligi",
+     "«Milliy axborot» agentligi",
+     "«Adolat» agentligi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "8-band: tizimga «O‘zarxiv» agentligi va uning hududiy boshqarmalari, milliy arxivlar kiradi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 8-band",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2661,
+   "type": "single",
+   "stem": "Vazir bo‘lmagan vaqtda uning vakolatlarini kim amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi tomonidan vaqtincha tayinlangan vakil, Bosh vazir farmoyishiga asosan",
+     "Vazirning birinchi o‘rinbosari, u ham bo‘lmasa — vazir buyrug‘iga asosan boshqa o‘rinbosar",
+     "Eng katta hududiy boshqarma rahbari, u ham bo‘lmasa — Hayat raisi o‘rinbosari",
+     "Hayat raisi, u ham bo‘lmasa — Vazirlar Mahkamasi belgilagan boshqa mansabdor shaxs"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Nizomga ko‘ra vakolatlar birinchi o‘rinbosarga o‘tadi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 14–18-bandlar",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2867,
+   "type": "single",
+   "stem": "Adliya vaziri qanday tartibda tayinlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh vazir Qonunchilik palatasi ma’qullashisiz o‘z farmoyishi bilan tayinlaydi va Prezidentga xabar beradi",
+     "Qonunchilik palatasi ma’qullaganidan so‘ng Bosh vazir taqdimnomasiga binoan Prezident tasdiqlaydi",
+     "Senat ma’qullaganidan so‘ng Prezident taqdimnomasiga binoan Bosh vazir tayinlaydi",
+     "Prezident taqdimiga binoan Senat saylaydi, Qonunchilik palatasi ishtirok etmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15-band: bu boshqa vazirlarning tayinlanishida uchramaydigan maxsus talab — Qonunchilik palatasining ma’qullashi majburiy.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 15-band",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2932,
+   "type": "single",
+   "stem": "Adliya vaziri Vazirlar Mahkamasi a’zosimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat majlislarda ishtirok etadi",
+     "Yo‘q",
+     "Ha — o‘z maqomiga ko‘ra a’zo hisoblanadi",
+     "Faqat maslahatchi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Adliya vaziri o‘z maqomiga ko‘ra Vazirlar Mahkamasi a’zosi hisoblanadi.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 2985,
+   "type": "fill_blank",
+   "stem": "Apellyatsiya kengashida adliya organlari xodimlari ___ foizdan oshmasligi kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "30",
+     "50",
+     "40",
+     "20"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "30 foiz.",
+   "source_note": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risidagi Nizom, joriy tahrir, 33-band",
+   "difficulty": 2,
+   "document_id": 28,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasi Adliya vazirligi to‘g‘risida NIZOM",
+   "lockType": false
+  },
+  {
+   "id": 69,
+   "type": "single",
+   "stem": "Xalqaro shartnoma va milliy qonun ziddiyatida nima qo‘llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xalqaro shartnoma qoidalari",
+     "Sud tanlaydi",
+     "Milliy qonun",
+     "Prezident hal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 15-moddasi va qonunning umumiy qoidalari.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 96,
+   "type": "matching",
+   "stem": "Jarayon bosqichi va mazmunini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Muzokaralar",
+     "Imzolash",
+     "Ratifikatsiya",
+     "Kuchga kirish"
+    ],
+    "right": [
+     "Shartnoma matnini kelishish",
+     "Shartnoma taraflar uchun majburiy bo'lishi",
+     "Rasmiy tasdiqlash (autentifikatsiya)",
+     "Oliy Majlis tomonidan qonun chiqarish"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     2,
+     3,
+     1
+    ]
+   },
+   "explanation": "Xalqaro shartnoma tuzish jarayoni 4 asosiy bosqichdan iborat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 123,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar qonunida 'parafo' qilish nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnomani Oliy Majlis tomonidan ratifikatsiya qilish — yakuniy tasdiq",
+     "Shartnomaning dastlabki rasmiy tasdiqi — vakillarning dastlabki imzosi",
+     "Shartnomani bir tomonlama bekor qilish haqida rasmiy bildirish",
+     "Shartnoma matnini rasmiy tillarga tarjima qilib tasdiqlash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Xalqaro huquq: parafo — muzokaralar tugaganini va matn kelishilganini bildiruvchi vaqtinchalik imzo; rasmiy imzolash va ratifikatsiya keyinroq bo'ladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 148,
+   "type": "single",
+   "stem": "Xalqaro shartnomani ratifikatsiya qilish vakolati kimga tegishli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezidentga yakka o'zi, farmon orqali",
+     "Vazirlar Mahkamasiga, qaror qabul qilish orqali",
+     "Oliy Majlisga (Senat + Qonunchilik palatasi)",
+     "Adliya vazirligiga, davlat reyestriga kiritish orqali"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 78-moddasi: xalqaro shartnomalarni ratifikatsiya qilish Oliy Majlisning (ikki palata) mutlaq vakolati.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 157,
+   "type": "single",
+   "stem": "Xalqaro shartnoma tuzishda kim muzokaralar olib boradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Prezident shaxsan, boshqa shaxslar vakolatli emas",
+     "Faqat Tashqi ishlar vazirligi xodimlari, boshqa vakillarsiz",
+     "Vakolatli vakillar (Prezident, Bosh vazir, TIV boshlig'i va maxsus vakillar)",
+     "Faqat Oliy Majlis Senati deputatlari va uning qo'mitalari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: muzokaralar o'rinbosar huquqlar bilan — Prezident, Bosh vazir, TIV boshlig'i yoki maxsus vakolatli vakillar olib boradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 200,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar va O'zbekiston qonunchiligi o'rtasida ziddiyat bo'lsa qaysi ustuvor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har doim milliy qonunchilik, shartnomadan qat'i nazar",
+     "Ratifikatsiya qilingan xalqaro shartnomalar",
+     "Har doim xalqaro shartnoma, ratifikatsiyasiz ham",
+     "Oliy Majlis har bir holatda alohida qaror qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya 17-modda: ratifikatsiya qilingan xalqaro shartnomalar O'zbekiston qonunchiligining tarkibiy qismi va ularga ziddiyatli normalar qo'llanilmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 242,
+   "type": "single",
+   "stem": "Depozitariy kim?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnomani ratifikatsiya qiluvchi Tashqi ishlar vazirligi",
+     "Shartnoma bo‘yicha nizolarni hal qiluvchi xalqaro sud",
+     "Shartnomani birinchi bo‘lib imzolagan ahdlashuvchi davlat",
+     "Shartnomaning asl nusxasini saqlovchi shaxs yoki tashkilot"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "4-modda.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 268,
+   "type": "single",
+   "stem": "O'zbekiston WTO a'zosimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo'q",
+     "Ha, 2020-yildan kuzatuvchi maqomida",
+     "Ha, 2005-yildan to'liq a'zo",
+     "Hali muzokaralar bosqichida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "O'zbekiston WTO da hozircha kuzatuvchi (observer) maqomida; to'liq a'zolik uchun muzokaralar davom etmoqda.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 314,
+   "type": "single",
+   "stem": "O'zbekiston xalqaro shartnomalarida qatnashish uchun qanday jarayon amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Prezident farmoni, muzokara va imzolashsiz",
+     "Muzokaralar, imzolash, kerak bo'lsa ratifikatsiya",
+     "Faqat Vazirlar Mahkamasi qarori va TIV xabarnomasi",
+     "Faqat TIV buyrug'i, ratifikatsiya talab qilinmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: xalqaro shartnomaga qo'shilish jarayoni — muzokaralar, imzolash va ratifikatsiya (Oliy Majlis tomonidan).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 334,
+   "type": "single",
+   "stem": "Xalqaro shartnoma qaysi tilda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat o'zbek tilida, boshqa tildagi nusxalar rasmiy kuchga ega emas",
+     "Faqat rus tilida, MDH davlatlari bilan tuziladigan barcha nusxalarda",
+     "O'zbek tilida va muzokaralar tilidagi (ingliz, rus va h.k.) nusxalarda",
+     "Faqat ingliz tilida, xalqaro tashkilotlar talabiga ko'ra yagona nusxada"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: shartnoma ikki tilda — o'zbek tilida va muzokaralar tilidagi nusxalarda tuziladi. Ikkalasi teng yuridik kuchga ega.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 354,
+   "type": "single",
+   "stem": "Vakolatlar guvohnomasi nima va uni kim rasmiylashtiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ishonchnoma · notarius tomonidan tasdiqlanadigan fuqarolik-huquqiy hujjat",
+     "Muzokara olib borish va imzolash uchun rasmiy hujjat · Tashqi ishlar vazirligi",
+     "Diplomatik pasport · Ichki ishlar vazirligi tomonidan beriladigan hujjat",
+     "Ruxsatnoma · Bosh vazir farmoyishi bilan beriladigan ichki hujjat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15-modda.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 422,
+   "type": "fill_blank",
+   "stem": "Xalqaro shartnomalarning ___ turi mavjud.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5",
+     "3",
+     "4",
+     "2"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3 tur.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 544,
+   "type": "single",
+   "stem": "O'zbekiston xalqaro shartnomalarining rasmiy ro'yxati qaerda joylashgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident rasmiy veb-saytida",
+     "Lex.uz milliy huquqiy bazasida",
+     "Tashqi ishlar vazirligi arxivida",
+     "BMT kotibiyati shartnomalar ro'yxatida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun: O'zbekiston xalqaro shartnomalari Tashqi ishlar vazirligi tomonidan saqlanadi va ro'yxatga olinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 618,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar to'g'risidagi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2015-yil 1-mart",
+     "2017-yil 11-sentabr",
+     "2019-yil 6-fevral",
+     "2021-yil 20-avgust"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonun 2019-yil 6-fevralda O'RQ-518-son bilan qabul qilingan. 2023-yilda yangi tahriri O'RQ-880 kiritilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 640,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar qonuniga ko'ra, Vazirlar Mahkamasi shartnomalar bajarilishida qanday rol o'ynaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnomalarni ratifikatsiya qilmasdan tasdiqlaydi",
+     "Shartnoma majburiyatlarini bajarishni ta'minlaydi",
+     "Shartnomalarni Oliy Majlissiz bekor qilish huquqiga ega",
+     "Muzokaralarda qatnashmaydi va ijroni nazorat qilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Xalqaro shartnomalar qonuni: Vazirlar Mahkamasi qabul qilingan shartnomalarning amalda bajarilishini ta'minlaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 711,
+   "type": "fill_blank",
+   "stem": "Xalqaro shartnomani ratifikatsiya qilish vakolati ___ ga tegishli.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident",
+     "Oliy Majlis",
+     "Vazirlar Mahkamasi",
+     "Adliya vazirligi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Oliy Majlis — ratifikatsiya organ. Senat va Qonunchilik palatasi ikkalasi ham ma'qullashi zarur.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 748,
+   "type": "fill_blank",
+   "stem": "Xalqaro shartnomalar huquqini kodifikatsiya qilgan asosiy hujjat — ___ konventsiyasi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vena (1969)",
+     "Parij (1947)",
+     "Nyu-York (1980)",
+     "Berlin (1961)"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1969-yilgi Vena konventsiyasi xalqaro shartnomalar huquqini kodifikatsiya qilgan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 765,
+   "type": "single",
+   "stem": "O'zbekiston xalqaro shartnomada qaysi printsipga amal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O'z milliy manfaati bilan cheklangan, bir tomonlama yondashuv",
+     "Suveren tenglik, ichki ishlariga aralashmaslik tamoyillari",
+     "Faqat iqtisodiy tenglik va o'zaro savdo manfaatdorligi",
+     "Faqat harbiy tenglik va harbiy-siyosiy bloklarga a'zolik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya 17-modda: xalqaro munosabatlarda suveren tenglik, ichki ishlarga aralashmaslik, va boshqa umum tan olingan tamoyillar.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 818,
+   "type": "single",
+   "stem": "Ratifikatsiya nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tashqi ishlar vazirligining shartnomani imzolagandan keyin buyruq bilan tasdiqlashi",
+     "Vazirlar Mahkamasining shartnomani ijroga qabul qilish to‘g‘risida qaror chiqarishi",
+     "Oliy Majlis palatalari tomonidan shartnomani ratifikatsiya qilish to‘g‘risida qonun qabul qilish",
+     "Prezidentning Oliy Majlis ishtirokisiz shartnomani farmon bilan kuchga kiritishi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "18-modda.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1026,
+   "type": "single",
+   "stem": "Ratifikatsiya va tasdiqlash qanday farqlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ratifikatsiya — Vazirlar Mahkamasi qarori bilan; tasdiqlash — Oliy Majlis qonuni bilan",
+     "Ratifikatsiya — Prezident farmoni bilan; tasdiqlash — Konstitutsiyaviy sud qarori bilan",
+     "Ratifikatsiya — Oliy Majlis qonuni bilan; tasdiqlash — Prezident yoki davlat organi tomonidan",
+     "Farqi yo‘q — ikkalasi ham Oliy Majlis qonuni bilan amalga oshiriladigan bir xil harakat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "22-modda.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1031,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar qonunining Konstitutsiyaviy asosi qaysi modda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaning 17-moddasi",
+     "Konstitutsiyaning 93-moddasi",
+     "Ikkala modda ham — 17 va 93",
+     "Konstitutsiyaning 55-moddasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Konstitutsiyaning 17-moddasi (xalqaro huquq ustunligi) va 93-moddasi (Prezidentning xalqaro shartnoma tuzish vakolati) asosiy Konstitutsiyaviy bazasi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1072,
+   "type": "single",
+   "stem": "Xalqaro shartnomalar qonuniga ko'ra, O'zbekiston xalqaro shartnomani bekor qilish uchun nima kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident farmoni yetarli, boshqa tomonga xabar berish shart emas",
+     "Oliy Majlis qarori va shartnomada belgilangan muddatda xabar berish",
+     "Faqat Bosh prokuratura ruxsati va Vazirlar Mahkamasi qarori",
+     "Xohlagan vaqtda bir tomonlama, hech qanday muddat va xabarsiz"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Xalqaro shartnomalar qonuni: denonsatsiya Oliy Majlis qarori asosida va shartnomada belgilangan tartibda (odatda oldindan xabar berish muddatiga rioya qilib) amalga oshiriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1082,
+   "type": "matching",
+   "stem": "Tushuncha va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ratifikatsiya",
+     "Denonsatsiya",
+     "Depozitariy",
+     "Pacta sunt servanda"
+    ],
+    "right": [
+     "Asl nusxani saqlovchi",
+     "Oliy Majlis qonuni bilan tasdiqlash",
+     "Shartnomadan rasmiy chiqish",
+     "Shartnomalar bajarilishi shart"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   "explanation": "4, 18, 33 va 41-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1086,
+   "type": "single",
+   "stem": "Xalqaro shartnomani bekor qilish (denonsatsiya) qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prezident farmoni bilan",
+     "Oliy Majlis qaroriga asosan",
+     "Vazirlar Mahkamasi qarori bilan",
+     "Tashqi ishlar vazirligining xulosasiga ko'ra"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonun: ratifikatsiya qilingan shartnomalarni bekor qilish (denonsatsiya) ham Oliy Majlis qonuniga asoslanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1107,
+   "type": "fill_blank",
+   "stem": "O'zbekiston Konstitutsiyasining ___ moddasi xalqaro huquq prinsiplari va normalarining ustuvorligini belgilaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "17",
+     "93",
+     "78",
+     "55"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 17-moddasi: xalqaro huquqning umum e'tirof etilgan prinsiplari va normalari O'zbekiston huquqiy tizimining ajralmas qismi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1111,
+   "type": "single",
+   "stem": "'Preamble' (muqaddima) xalqaro shartnomada nima uchun kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech uchun — muqaddima majburiy emas va hech narsa bildirmaydi",
+     "Shartnoma maqsadi va asosiy tamoyillarini ifodalash",
+     "Shartnomadagi barcha moddalarni tartib bilan ro'yxatlashtirish",
+     "Tomonlar vakillarining imzolari va muhrlarini joylashtirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Xalqaro huquq: muqaddima — shartnoma maqsadlari, asoslari va konteksti; huquqiy talqinda tayanch nuqta.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1207,
+   "type": "single",
+   "stem": "Xalqaro shartnoma qachon kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnomada nazarda tutilgan tartibda — ratifikatsiya yorliqlari almashtirilgandan yoki depozitariyga topshirilgandan keyin",
+     "Shartnomada nima deyilganidan qat’i nazar — imzolangan kundan boshlab bir yil o‘tgach avtomatik tarzda",
+     "Shartnomada nazarda tutilgan tartibdan qat’i nazar — Lex.uz saytida rasmiy e’lon qilinganidan keyin",
+     "Ratifikatsiya talab qilinishidan qat’i nazar — tomonlar vakillari imzolagan kundan boshlab darhol"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "25-modda.",
+   "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun, joriy tahrir, 25-modda",
+   "difficulty": 2,
+   "document_id": 29,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

@@ -1,0 +1,858 @@
+{
+ "items": [
+  {
+   "id": 198,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 40, 48, 49, 55-moddalari) Inson huquqini uni mustahkamlagan Konstitutsiya moddasi bilan moslang (bu huquqlar iste’molchilar huquqlarini himoya qilishning konstitutsiyaviy asosini tashkil etadi).",
+   "context": null,
+   "payload": {
+    "left": [
+     "davlat organlariga ariza, taklif va shikoyat bilan murojaat qilish huquqi",
+     "sog‘lig‘ini saqlash va malakali tibbiy xizmatdan foydalanish huquqi",
+     "qulay atrof-muhitga va uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqi",
+     "huquq va erkinliklarini sud orqali himoya qilish huquqi"
+    ],
+    "right": [
+     "55-modda",
+     "40-modda",
+     "49-modda",
+     "48-modda"
+    ]
+   }
+  },
+  {
+   "id": 249,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Kamola internet-do‘kondan axborot tizimi orqali 800 000 so‘mlik ko‘ylak buyurtma qildi va to‘lovni amalga oshirdi. Shartnoma bekor qilingach, sotuvchi pulni shartnomada belgilangan muddatdan 6 kun kechiktirib qaytardi. Kamola qonunga ko‘ra qancha neustoyka (penya) talab qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "48 000 so‘m",
+     "24 000 so‘m",
+     "8 000 so‘m",
+     "96 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 259,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Tovar haqidagi ma’lumotga qo‘yiladigan talablar to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) import qilinadigan tovarlar uchun ishlab chiqaruvchining hamda import qiluvchining nomi va joylashgan yeri ko‘rsatilishi shart;",
+     "2) tovar kelib chiqqan mamlakatning nomi ko‘rsatilishi shart;",
+     "3) tovar haqidagi ma’lumot iste’molchiga ishlab chiqaruvchi tanlagan istalgan tilda taqdim etiladi;",
+     "4) tovar haqida zarur axborot yo‘qligi uning realizatsiyasini tuman hokimining qarori bilan to‘xtatib turishga asos bo‘ladi;",
+     "5) litsenziyalar va ruxsat etish xususiyatiga ega hujjatlarning QR-kodi ko‘rsatilishi shart."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 389,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi) Tovar uchun haq to‘lash shakli va tartibi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) haq to‘lash shakli va tartibi iste’molchi bilan sotuvchi o‘rtasidagi kelishuvga binoan belgilanadi;",
+     "2) tovarni kassa yoki tovar chekini bermasdan sotish taqiqlanadi;",
+     "3) sotuvchi naqd pulsiz to‘lov uchun tovarning ayni bir modeliga yuqoriroq narx belgilashi mumkin;",
+     "4) naqd pulsiz shaklda haq to‘langanda iste’molchilarga rag‘batlantirishlar berilishi mumkin;",
+     "5) tovarlarni kreditga sotish faqat sotuvchi o‘zi belgilagan tartibda amalga oshiriladi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 442,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 29-moddasi) Samarqandda yashovchi Javlon Toshkentda joylashgan «Smart Savdo» MChJdan telefon sotib oldi. Telefon nuqsoni tufayli Javlonning Samarqanddagi uyida mol-mulkiga zarar yetkazildi. Qonunda boshqacha qoida nazarda tutilmagan deb hisoblang. Javlon da’voni qaysi sudga taqdim etishi mumkin va davlat boji masalasi qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Toshkent yoki Samarqanddagi sudga; davlat boji to‘lashdan ozod qilinadi",
+     "faqat Toshkentdagi sudga; davlat boji to‘lashdan ozod qilinadi",
+     "Toshkent yoki Samarqanddagi sudga; davlat bojini umumiy tartibda to‘laydi",
+     "faqat Samarqanddagi sudga; davlat bojini umumiy tartibda to‘laydi"
+    ]
+   }
+  },
+  {
+   "id": 454,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Moddada iste’molchilarning huquqlarini himoya qilish uchun maxsus vakolat berilgan davlat organlari sifatida nomma-nom ko‘rsatilganlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Monopoliyaga qarshi kurashish qo‘mitasi huzuridagi Iste’molchilar huquqlarini himoya qilish agentligi;",
+     "2) Sog‘liqni saqlash vazirligi;",
+     "3) Adliya vazirligi;",
+     "4) Qurilish vazirligi;",
+     "5) Ichki ishlar vazirligi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 529,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Ijrochi shartnoma shartlarini ish sifatini yomonlashtirgan darajada jiddiy buzdi. Iste’molchi o‘z xohishiga ko‘ra qaysi talablarni qo‘yishga haqli?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) nuqsonlarni bepul bartaraf etish;",
+     "2) bajarilgan ish bahosini nuqsonlarga mutanosib ravishda kamaytirish;",
+     "3) ishni boshqa ijrochiga bajartirib, xarajatni ikki baravar undirish;",
+     "4) ish uchun kafolat muddatini ikki baravar uzaytirish;",
+     "5) ishning takroran bajarilishi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 541,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) Ishlab chiqaruvchining kafillik majburiyatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) uzoq muddat foydalaniladigan barcha turdagi tovarlarga ishlab chiqaruvchi kafolat muddati belgilashi lozim;",
+     "2) kafolat muddati, tovar sotilgan kunni aniqlash mumkin bo‘lsa ham, tovar ishlab chiqarilgan kundan hisoblanadi;",
+     "3) butlovchi buyumlarning kafolat muddati, qonunchilikda boshqacha qoida bo‘lmasa, asosiy buyumning kafolat muddatidan kam bo‘lmasligi lozim;",
+     "4) kafolat muddati tovar pasportida yoki tovar bilan birga beriladigan boshqa hujjatda ko‘rsatiladi;",
+     "5) xizmat muddati bo‘lmasa, ishlab chiqaruvchi tovar ishlab chiqarishdan olib tashlangach besh yil mobaynida ehtiyot qismlar ishlab chiqarishi shart."
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 556,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Sherzod veb-sayt orqali tavsif bo‘yicha quloqchin buyurtma qildi. Yetkazilgan tovarni ko‘zdan kechirish uchun qadog‘ini ochganida quloqchin modeli saytdagi tavsifga mos emasligi ma’lum bo‘ldi. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "almashtirish yoki pulni qaytarishni talab qila oladi, qaytarish xarajatlari sotuvchi zimmasida",
+     "almashtirish yoki pulni qaytarishni talab qila oladi, qaytarish xarajatlari Sherzod zimmasida",
+     "qadoq ochilgani sababli Sherzod shartnomani bekor qilish huquqidan mahrum bo‘ladi",
+     "Sherzod faqat narxni mutanosib kamaytirishni talab qila oladi, almashtirish mumkin emas"
+    ]
+   }
+  },
+  {
+   "id": 597,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Axborot tizimlaridan foydalangan holda tuziladigan shartnoma bo‘yicha tovar realizatsiya qilinganda sotuvchi shartnoma tuzilgunga qadar iste’molchiga o‘zining nomi, manzili va shikoyatlarni qabul qilish tartibi haqidagi ma’lumotni qaysi tilda taqdim etishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "davlat tilida yoki taraflar kelishuviga ko‘ra boshqa tilda",
+     "faqat davlat tilida, boshqa tilda berish taqiqlanadi",
+     "sotuvchi tanlagan istalgan tilda, kelishuv talab etilmaydi",
+     "faqat iste’molchi fuqarosi bo‘lgan davlatning tilida"
+    ]
+   }
+  },
+  {
+   "id": 598,
+   "type": "fill_blank",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27¹-moddasi) Nuqtalar o‘rniga mos so‘zlarni qo‘ying: davlat boshqaruvi organining ko‘rsatmasi ustidan sudga shikoyat qilinishi uning ijro etilishini ___ to‘xtatib turadi (favqulodda vaziyatlar, epidemiyalar bilan bog‘liq ko‘rsatmalar bundan mustasno).",
+   "context": null,
+   "payload": {
+    "options": [
+     "sudning hal qiluv qarori qonuniy kuchga kirgunga qadar",
+     "yuqori turuvchi organ shikoyatni ko‘rib chiqqunga qadar",
+     "sud shikoyatni ish yuritishga qabul qilgunga qadar",
+     "shikoyat berilgan kundan e’tiboran o‘n kun davomida"
+    ]
+   }
+  },
+  {
+   "id": 602,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Axborot tizimlaridan foydalangan holda tuziladigan shartnoma bo‘yicha tovar realizatsiya qilinganda sotuvchi iste’molchiga shartnoma tuzilgunga qadar taqdim etishi kerak bo‘lgan ma’lumotlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) shartnomani bekor qilish tartibi;",
+     "2) sotuvchining o‘tgan yildagi daromadi to‘g‘risidagi ma’lumot;",
+     "3) davriy yetkazib berish nazarda tutilgan bo‘lsa, shartnomaning eng kam amal qilish muddati;",
+     "4) tovarni ishlab chiqarishda foydalanilgan xomashyo yetkazib beruvchilari ro‘yxati;",
+     "5) tegishli shartnomani tuzish uchun takliflarni qabul qilish muddati."
+    ],
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 656,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 30-moddasi) Iste’molchilarning jamoat birlashmalari huquqlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) vakolatli davlat organlariga qonunchilikni takomillashtirish yuzasidan takliflar kiritish;",
+     "2) iste’molchilarga axborotga oid va maslahat xizmatlari ko‘rsatish;",
+     "3) tadbirkorlik subyektlarida qonunchilik buzilishi yuzasidan tekshirishlar o‘tkazish;",
+     "4) ishlab chiqaruvchiga kamchiliklarni bartaraf etish to‘g‘risida majburiy ko‘rsatma yuborish;",
+     "5) ijtimoiy ahamiyatga molik masalalar yuzasidan jamoatchilik muhokamalarini o‘tkazish."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 720,
+   "type": "fill_blank",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) Nuqtalar o‘rniga mos so‘zni qo‘ying: tovar haqida noto‘g‘ri ma’lumot berilgani sababli iste’molchi sotib olingan tovardan ko‘zlangan maqsadda foydalana olmasa, u tegishli ma’lumot oqilona qisqa — ko‘pi bilan ___ muddatda berilishini talab qilishga haqli.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch kunlik",
+     "yetti kunlik",
+     "o‘n kunlik",
+     "yigirma kunlik"
+    ]
+   }
+  },
+  {
+   "id": 741,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Nuqsonli tovar sotilganda iste’molchining huquqlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) moddaning birinchi qismida nazarda tutilgan talablarni iste’molchi sotuvchiga qo‘yadi;",
+     "2) iste’molchi uchinchi shaxsning nuqsonlarni bartaraf etishga qilgan xarajatlarini qoplashni talab qilishi mumkin;",
+     "3) ko‘chmas mulkdagi nuqsonlar bo‘yicha talab muddati, shartnomadagi muddatdan qat’i nazar, bir yil;",
+     "4) garniturning mustaqil narxga ega tarkibiy qismida nuqson bo‘lsa, talab faqat shu qism yuzasidan qo‘yilishi mumkin;",
+     "5) nuqson shartnoma tuzish paytida aytib o‘tilgan bo‘lsa, iste’molchi shu nuqson yuzasidan bu talablarni qo‘ya olmaydi."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 4, 5",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 811,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 27-moddasi) Iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunchilikni buzganlik uchun javobgarlik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) mansabdor shaxslar yaroqlilik muddati o‘tgan tovarlarni sotish uchun qabul qilganlik uchun ma’muriy javobgarlikka tortiladi;",
+     "2) mansabdor shaxslar iste’molchilarga tovar to‘g‘risida bila turib noto‘g‘ri ma’lumot taqdim etganlik uchun ma’muriy javobgarlikka tortiladi;",
+     "3) ma’muriy jazo chorasi qo‘llanilishi ishlab chiqaruvchini qoidabuzarlikni bartaraf qilish majburiyatidan ozod etadi;",
+     "4) xavfsizlik talablariga javob bermaydigan tovar tufayli zarar yetkazilsa, nazorat organlarining mansabdor shaxslari ham javobgar bo‘ladi;",
+     "5) yakka tartibdagi tadbirkorlar bu moddada sanab o‘tilgan qoidabuzarliklar uchun javobgarlikka tortilmaydi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 824,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Nilufar «Usta Mebel» MChJ bilan oshxona mebelini yig‘ib o‘rnatish to‘g‘risida shartnoma tuzdi. Ish qiymati — 1 200 000 so‘m, ish 2026-yil 10-iyunda tugallanishi kerak edi. Ijrochi ishni 15-iyunda tugalladi. Shartnomada boshqa neustoyka miqdori nazarda tutilmagan. Nilufar qancha neustoyka (penya) talab qilishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "60 000 so‘m",
+     "30 000 so‘m",
+     "12 000 so‘m",
+     "72 000 so‘m"
+    ]
+   }
+  },
+  {
+   "id": 845,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22, 24, 25, 30-moddalari) Subyekt va uning qonunda belgilangan vakolati (huquqi) juftliklaridan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sud — ma’naviy zarar uchun to‘lanadigan haq miqdorini belgilaydi;",
+     "2) mahalliy hokimiyat organlari — iste’molchilarning shikoyatlari, arizalari va takliflarini ko‘rib chiqadi;",
+     "3) iste’molchilarning jamoat birlashmalari — ishlab chiqaruvchiga kamchiliklarni bartaraf etish to‘g‘risida ko‘rsatma yuboradi;",
+     "4) Iste’molchilar huquqlarini himoya qilish agentligi — sud majlislarida mutaxassis sifatida belgilangan tartibda ishtirok etadi;",
+     "5) mahalliy hokimiyat organlari — iste’molchilar huquqlarini himoya qilish sohasida yagona davlat siyosatini ishlab chiqadi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 850,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28¹-moddasi) Tovar tavsif bo‘yicha axborot tizimi orqali sotilganda sotuvchi iste’molchiga tovarni qabul qilib olishida nimani tekshirish imkoniyatini berishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "butligini, yaroqliligini va iste’mol xususiyatlari saqlanganligini",
+     "ishlab chiqaruvchining litsenziyasi va sertifikatining asl nusxasini",
+     "tovar narxining ishlab chiqarish tannarxiga mos kelishini",
+     "tovarning bojxona deklaratsiyasi va kelib chiqish hujjatlarini"
+    ]
+   }
+  },
+  {
+   "id": 862,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 20-moddasi) Tovar nuqsoni tufayli yetkazilgan zarar uchun mulkiy javobgarlik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sotuvchi bilan shartnoma munosabatlariga kirishmagan iste’molchi ham zarar qoplanishini talab qilishga haqli;",
+     "2) muvofiqlikni baholash qoidalari buzilib hayot va sog‘liqqa zarar yetkazilsa, muvofiqlikni baholash organi sotuvchi bilan birga solidar javobgar bo‘ladi;",
+     "3) xizmat muddati belgilanmagan bo‘lsa, zarar tovar ishlab chiqarilgan paytdan besh yil ichida yuzaga kelgandagina qoplanadi;",
+     "4) sotuvchi zarar yengib bo‘lmaydigan kuch tufayli yetkazilganini isbotlasa, javobgarlikdan ozod qilinadi;",
+     "5) nuqson tasdiqlangan bo‘lsa ham, ekspertiza xarajatlarini uni o‘tkazgan iste’molchi o‘zi qoplaydi."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 894,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi) Tovarlar xavfsizligi va sifatini nazorat qiluvchi davlat boshqaruvi organlarining (O‘zbekiston texnik jihatdan tartibga solish agentligi, Sog‘liqni saqlash vazirligi va boshqalar) vakolatlarini aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tovarlar xavfsizligi va sifatiga doir majburiy talablarni belgilaydi va ularga rioya etilishini nazorat qiladi;",
+     "2) past sifatli tovarlarni iste’molchilardan qaytarib olish to‘g‘risida ko‘rsatma yo‘llaydi va bu haqda iste’molchilarni xabardor qiladi;",
+     "3) talablar buzilganda ishlab chiqaruvchilar ustidan sudlarga da’vo arizasi beradi;",
+     "4) iste’molchiga yetkazilgan ma’naviy zarar uchun to‘lanadigan haq miqdorini belgilaydi;",
+     "5) normativ-huquqiy hujjatlarning iste’molchilarga tartibga solish ta’sirini baholashdan o‘tkazadi."
+    ],
+    "options": [
+     "1, 2, 3",
+     "1, 4, 5",
+     "2, 3, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 913,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Boburning muzlatkichiga 1 yillik kafolat muddati belgilangan, xizmat muddati 7 yil. Kafolat muddati tugaganidan bir yil o‘tib, muzlatkichda ishlab chiqaruvchining aybi bilan yo‘l qo‘yilgan jiddiy nuqson aniqlandi. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bobur ishlab chiqaruvchidan nuqsonni bepul bartaraf etishni talab qila oladi",
+     "Bobur sotuvchidan nuqsonni bepul bartaraf etishni talab qila oladi",
+     "Bobur hech qanday talab qo‘ya olmaydi, chunki kafolat muddati tugagan",
+     "Bobur ishlab chiqaruvchidan faqat muzlatkich narxini qaytarishni talab qiladi"
+    ]
+   }
+  },
+  {
+   "id": 929,
+   "type": "fill_blank",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Nuqtalar o‘rniga mos so‘zni qo‘ying: ishlab chiqaruvchi tovarning xizmat muddati yoki yaroqlilik muddati mobaynida, agar bunday muddat belgilanmagan bo‘lsa, tovar iste’molchiga sotilgandan e’tiboran ___ mobaynida uning xavfsiz bo‘lishini ta’minlashi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n yil",
+     "besh yil",
+     "uch yil",
+     "ikki yil"
+    ]
+   }
+  },
+  {
+   "id": 1022,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 28-moddasi) Moliyaviy xizmatlar ko‘rsatadigan ijrochi o‘zining tugatilishi yoki to‘lovga qobiliyatsiz bo‘lishi ehtimolini nazarda tutib, iste’molchi talablarini qondirish maqsadida nima qilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘z javobgarligini sug‘urta qildirishi shart",
+     "Markaziy bankka kafolat badali kiritishi shart",
+     "iste’molchilardan garov ta’minoti olishi shart",
+     "zaxira jamg‘armasini notarial tasdiqlashi shart"
+    ]
+   }
+  },
+  {
+   "id": 1059,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi) Zafar telefonini «Mobil Servis» MChJga ta’mirga topshirdi. Ijrochi ta’mirni faqat Zafar 50 000 so‘mlik himoya oynasini ham sotib olsa bajarishini aytdi, shartnomaga esa «ta’mirdan keyin aniqlangan nuqsonlar bo‘yicha da’volar qabul qilinmaydi» degan shartni kiritdi. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "oyna sotib olishga qistash taqiqlanadi, da’volarni cheklovchi shart haqiqiy emas",
+     "oyna xaridi shartnomaga yozilgan bo‘lsa majburiy, cheklovchi shart esa haqiqiy",
+     "oyna sotib olishga qistash taqiqlanadi, lekin imzolangan cheklovchi shart haqiqiy",
+     "cheklovchi shart haqiqiy emas, lekin oyna xaridi ta’mir uchun majburiy shart"
+    ]
+   }
+  },
+  {
+   "id": 1063,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Iste’molchilarning ijtimoiy himoyaga muhtojlar toifasiga kiritilgan ayrim guruhlari uchun savdo, maishiy xizmat va xizmat ko‘rsatishning boshqa turlari bo‘yicha imtiyozlar va afzalliklar qanday tartibda belgilanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "qonunchilik bilan",
+     "sotuvchining ichki buyrug‘i bilan",
+     "mahalla fuqarolar yig‘inining qarori bilan",
+     "iste’molchilar jamiyatining qarori bilan"
+    ]
+   }
+  },
+  {
+   "id": 1070,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Moddada iste’molchilarning asosiy huquqlari sifatida nazarda tutilganlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tovar, shuningdek ishlab chiqaruvchi haqida to‘g‘ri va to‘liq ma’lumot olish;",
+     "2) iste’molchilarning jamoat birlashmalarini tuzish;",
+     "3) har qanday tovarni sababsiz qaytarib, uning pulini talab qilish;",
+     "4) tovarni erkin tanlash va uning tegishli darajada sifatli bo‘lishini talab qilish;",
+     "5) tovarni xarid qilishdan oldin bepul sinov muddatiga olish."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 4, 5",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 1084,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda «xizmat muddati» tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "tovardan foydalanishning belgilangan muddati, u tamom bo‘lgach texnik holatidan qat’i nazar foydalanish to‘xtatilishi lozim",
+     "muayyan davr, bu davrda tovar foydalanishga yaroqli, u tamom bo‘lgach odamlar hayoti va sog‘lig‘i uchun xavf tug‘dirishi mumkin",
+     "muddat, uning ichida ishlab chiqaruvchi qoidalarga rioya etilsa tovar sifatiga doir talablar bajarilishini kafolatlaydi",
+     "tovardan belgilangan maqsadda foydalanib bo‘lmaydigan qilib qo‘yadigan kamchilikni bartaraf etishning eng uzoq muddati"
+    ]
+   }
+  },
+  {
+   "id": 1140,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) Monopoliyaga qarshi kurashish qo‘mitasi huzuridagi Iste’molchilar huquqlarini himoya qilish agentligi qaysi vakolatni amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "qonunchilikni qo‘llashga doir rasmiy tushuntirishlar beradi",
+     "nizo bo‘yicha majburiy ijro etiladigan hal qiluv qarori chiqaradi",
+     "sotuvchidan iste’molchi foydasiga zararni so‘zsiz undirib oladi",
+     "tadbirkorning moliyaviy-xo‘jalik faoliyatini to‘liq taftish qiladi"
+    ]
+   }
+  },
+  {
+   "id": 1154,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Ulug‘bek muzlatkichni bank krediti hisobiga sotib oldi. Tovarni kreditga sotish to‘g‘risidagi shartnoma bekor qilinib, muzlatkich qaytarildi. Qonunga ko‘ra Ulug‘bekka nima qaytariladi (qoplanadi)?",
+   "context": null,
+   "payload": {
+    "options": [
+     "to‘lagan summasi, kredit olish xarajatlari va kredit foizlari",
+     "faqat to‘lagan asosiy qarz summasi, kredit foizlari qaytarilmaydi",
+     "faqat kredit foizlari, asosiy qarz bank foydasiga qoladi",
+     "to‘lagan summasining yarmi, qolgani bank xarajatiga o‘tadi"
+    ]
+   }
+  },
+  {
+   "id": 1181,
+   "type": "matching",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 14-moddasi) Nuqsonli tovarni almashtirish holati va qonunda belgilangan eng uzoq muddatni moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "ayni shunday markali tovar bor, sifatni qo‘shimcha tekshirish talab etilmaydi",
+     "sotuvchi tovar sifatini qo‘shimcha tekshirishi zarur",
+     "ayni shunday markali tovar sotuvchida mavjud emas",
+     "cho‘l va olis joylar, tovarlar vaqti-vaqti bilan olib boriladi"
+    ],
+    "right": [
+     "bir oy",
+     "yetti kun",
+     "ikki oy",
+     "yigirma kun"
+    ]
+   }
+  },
+  {
+   "id": 1214,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 11-moddasi) «Sut olami» do‘koniga yaroqlilik muddati ko‘rsatilgan, lekin ishlab chiqarilgan sanasi ko‘rsatilmagan qatiq partiyasi keltirildi. Qonunga ko‘ra qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "sotuvchiga bunday tovarni qabul qilish va realizatsiya qilish man etiladi",
+     "yaroqlilik muddati ko‘rsatilgani uchun tovarni realizatsiya qilish mumkin",
+     "tovarni faqat chegirma narxda realizatsiya qilishga ruxsat beriladi",
+     "tovarni sanitariya organining yozma ruxsati bilan realizatsiya qilish mumkin"
+    ]
+   }
+  },
+  {
+   "id": 1290,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 15-moddasi) Gulnoraning kir yuvish mashinasida kafolat muddatida nuqson topildi. U 2026-yil 3-martda nuqsonni bepul bartaraf etish talabini bevosita ishlab chiqaruvchiga qo‘ydi. Ishlab chiqaruvchi nuqsonni eng kechi bilan qachongacha bartaraf etishi lozim va kafolat muddati qanday o‘zgaradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "13-martgacha; kafolat muddati Gulnora tovardan foydalana olmagan davrga uzaytiriladi",
+     "23-martgacha; kafolat muddati Gulnora tovardan foydalana olmagan davrga uzaytiriladi",
+     "13-martgacha; kafolat muddati o‘zgarmaydi, chunki ta’mir bepul amalga oshiriladi",
+     "23-martgacha; kafolat muddati o‘zgarmaydi, chunki ta’mir bepul amalga oshiriladi"
+    ]
+   }
+  },
+  {
+   "id": 1295,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 8-moddasi) Iste’molchining shartnoma tuzish va tovar sifatini tekshirish huquqi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) narxnoma bilan qo‘yilgan tovarlar tegishli shartnomani tuzish uchun taklif deb hisoblanadi;",
+     "2) tuzilgan zahoti bajariladigan shartnoma, qoida tariqasida, og‘zaki shaklda tuziladi;",
+     "3) oldindan beriladigan buyurtma bo‘yicha bajariladigan shartnoma og‘zaki shaklda tuziladi;",
+     "4) iste’molchi sotib olingan tovarning butligi, vazni va narxini tekshirish huquqiga ega;",
+     "5) sotuvchi zarurat bo‘lganda ham tovarni ekspertizaga yuborishga majbur emas."
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1303,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi) Jamshid 4 000 000 so‘mga sotib olgan televizorida nuqson aniqlandi va u uni boshqa modeldagi 4 500 000 so‘mlik televizorga almashtirishni talab qildi. Talab qo‘yilgan paytda Jamshid sotib olgan modelning narxi 4 200 000 so‘mga oshgan edi. Qonunga ko‘ra hisob-kitob qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamshid 300 000 so‘m qo‘shimcha to‘laydi",
+     "Jamshid 500 000 so‘m qo‘shimcha to‘laydi",
+     "Jamshid qo‘shimcha hech narsa to‘lamaydi",
+     "Jamshidga 200 000 so‘m qaytarib beriladi"
+    ]
+   }
+  },
+  {
+   "id": 1327,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda «iste’molchi» tushunchasi qanday ta’riflangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "foyda chiqarib olish bilan bog‘liq bo‘lmagan holda shaxsiy iste’mol yoki boshqa maqsadlarda tovar sotib oluvchi fuqaro",
+     "foyda olish maqsadida tovarni qayta sotish uchun sotib oluvchi yoki shunday niyatda bo‘lgan jismoniy yoki yuridik shaxs",
+     "shaxsiy iste’mol yoki tadbirkorlik maqsadlarida tovar sotib oluvchi har qanday jismoniy yoki yuridik shaxs",
+     "oldi-sotdi shartnomasi bo‘yicha iste’molchiga tovar realizatsiya qiladigan korxona, tashkilot yoki yakka tartibdagi tadbirkor"
+    ]
+   }
+  },
+  {
+   "id": 1399,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12¹-moddasi) Oldi-sotdi shartnomasi bo‘yicha tovarni topshirish muddatini buzish oqibatlari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) tovarni topshirish uni iste’molchiga yoki u ko‘rsatgan shaxsga topshirish yo‘li bilan amalga oshiriladi;",
+     "2) penya to‘lash sotuvchini iste’molchiga yetkazilgan zararning o‘rnini qoplashdan ozod etmaydi;",
+     "3) penya va zararni to‘lagach, sotuvchi tovarni topshirish majburiyatidan ozod bo‘ladi;",
+     "4) shartnomada penya miqdori qonunda belgilangan miqdordan kam qilib belgilanishi mumkin;",
+     "5) penyaning umumiy summasi topshirilmagan tovar bahosidan oshib ketmasligi kerak."
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 4, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1426,
+   "type": "matching",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6, 12¹, 14, 19-moddalari) Holatni qonunda belgilangan huquqiy oqibat bilan moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "sotuvchi shartnomada belgilangan muddatda tovarni topshirmadi",
+     "sotuvchi nuqsonli tovarni qonunda belgilangan muddatda almashtirmadi",
+     "ijrochi iste’molchidan qabul qilgan materialni yo‘qotdi, o‘xshash ashyo bera olmaydi",
+     "tovar haqidagi zarur axborot iste’molchiga berilmayapti"
+    ],
+    "right": [
+     "har bir kun uchun tovar bahosining bir foizi miqdorida neustoyka",
+     "ma’lumot berilgunga qadar realizatsiya ko‘rsatma bo‘yicha to‘xtatiladi",
+     "har bir vaqt birligi uchun bajarilmagan qismning 0,5 foizi miqdorida penya",
+     "materialning talab qo‘yilgan paytdagi qiymatini ikki baravar to‘lash"
+    ]
+   }
+  },
+  {
+   "id": 1500,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 22-moddasi) Iste’molchiga yetkazilgan ma’naviy zarar uchun haq to‘lash haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) ma’naviy zarar uchun uni yetkazgan shaxs, agar u aybdor bo‘lsa, haq to‘laydi;",
+     "2) ma’naviy zarar uchun to‘lanadigan haq miqdorini sud belgilaydi;",
+     "3) mulkiy ziyon to‘liq qoplangan bo‘lsa, ma’naviy zarar uchun haq to‘lanmaydi;",
+     "4) ma’naviy zarar uchun haqni faqat ishlab chiqaruvchi to‘laydi, sotuvchi va ijrochi to‘lamaydi."
+    ],
+    "options": [
+     "1, 2",
+     "1, 3",
+     "2, 4",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 1553,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2, 3-moddalari) Iste’molchilarning huquqlarini himoya qilish to‘g‘risidagi qonunchilik haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) bu qonunchilik ushbu Qonundan va boshqa qonunchilik hujjatlaridan iborat;",
+     "2) Qoraqalpog‘iston Respublikasida iste’molchilar huquqlarini himoya qilish Qoraqalpog‘iston Respublikasi qonunchiligi bilan ham tartibga solinadi;",
+     "3) qonunchilik hujjatlari, agar Vazirlar Mahkamasi qarori bilan qabul qilingan bo‘lsa, ushbu Qonunda belgilangan iste’molchi huquqlarini cheklashi mumkin;",
+     "4) xalqaro shartnomada boshqacha qoida belgilangan bo‘lsa, O‘zbekiston Respublikasi qonunchiligi qoidalari qo‘llaniladi."
+    ],
+    "options": [
+     "1, 2",
+     "1, 3",
+     "2, 4",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 1608,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 65-moddasi) Davlat iqtisodiy faoliyat, tadbirkorlik va mehnat qilish erkinligini nimani hisobga olgan holda kafolatlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "iste’molchilarning huquqlari ustuvorligini",
+     "davlat mulkining iqtisodiyotdagi ustuvorligini",
+     "yirik ishlab chiqaruvchilar manfaatlari ustuvorligini",
+     "mahalliy ishlab chiqarish ustuvorligini"
+    ]
+   }
+  },
+  {
+   "id": 1662,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi) Ishlab chiqaruvchi (sotuvchi) va savdo qoidalari to‘g‘risidagi ma’lumot haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) sotuvchi tashkilotining firma nomi, manzili va ish tartibini iste’molchilarga ma’lum qilishi, bu ma’lumot lavhada aks ettirilishi shart;",
+     "2) savdo yarmarka yoki ko‘chma do‘koncha orqali amalga oshirilsa, bu ma’lumotni iste’molchiga yetkazish shart emas;",
+     "3) savdo qoidalari to‘g‘risidagi ma’lumot davlat tilida taqdim etiladi, qo‘shimcha ravishda boshqa tillarda ham berilishi mumkin;",
+     "4) ishlab chiqaruvchi korxonasining nomi va joylashgan manzili haqida iste’molchini xabardor qilishi shart;",
+     "5) sotuvchi savdo qoidalari haqida faqat iste’molchining yozma so‘roviga binoan ma’lumot beradi."
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 1690,
+   "type": "fill_blank",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Nuqtalar o‘rniga mos so‘zlarni qo‘ying: kassa cheki — tovarning sotib olinganligini yoki ish (xizmat) haqi to‘langanligini tasdiqlaydigan, tovar (ish, xizmat)ning bahosi, haq to‘langan sana va ___ ko‘rsatilgan hujjat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "kassa apparatining nomeri",
+     "sotuvchining nomi va manzili",
+     "xaridorning familiyasi va ismi",
+     "tovarning kafolat muddati"
+    ]
+   }
+  },
+  {
+   "id": 1727,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi) Ravshan sotuvchidan nuqsonli changyutgichni ayni shunday markali changyutgichga almashtirib berishni talab qildi, biroq sotuvchi bu talabni bajarmadi. Endi Ravshan qanday talab qo‘yishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "narxni mutanosib kamaytirish yoki shartnomani bekor qilib zararni qoplash",
+     "faqat tovarni boshqa do‘kondan olib, narx farqini sotuvchidan undirish",
+     "faqat sotuvchiga ma’muriy jarima qo‘llashni agentlikdan so‘rash",
+     "faqat almashtirish talabini takroran qo‘yish, boshqa talab qo‘yolmaydi"
+    ]
+   }
+  },
+  {
+   "id": 1769,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 6-moddasi) Konsert-tomosha tadbirlari o‘tkazilayotganda tovar (xizmat) haqidagi ma’lumotda yana qaysi axborot ko‘rsatilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "fonogrammadan foydalanish to‘g‘risidagi axborot",
+     "ijrochilar gonorari miqdori to‘g‘risidagi axborot",
+     "tadbir homiylarining ro‘yxati to‘g‘risidagi axborot",
+     "sotilgan chiptalar soni to‘g‘risidagi axborot"
+    ]
+   }
+  },
+  {
+   "id": 1790,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 23-moddasi) Sotuvchi (ishlab chiqaruvchi, ijrochi) bilan shartnomaviy munosabatlarda iste’molchi qonunchilikda nazarda tutilgan o‘z talablari qanoatlantirilishi uchun qanday huquqqa ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "ustuvor huquqqa ega",
+     "teng huquqqa ega",
+     "ikkinchi darajali huquqqa ega",
+     "cheklangan huquqqa ega"
+    ]
+   }
+  },
+  {
+   "id": 1884,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13-moddasi) Laylo 2026-yil 1-fevralda kafolat muddati belgilanmagan elektr choynak sotib oldi va 20-aprelda unda nuqson aniqladi. Kassa cheki yo‘qolgan, lekin Laylo do‘konga karta orqali to‘lov qilinganini ko‘rsatuvchi bank ko‘chirmasiga ega. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "bank ko‘chirmasi xaridni tasdiqlovchi dalil sifatida qabul qilinadi",
+     "kassa cheki taqdim etilmagani uchun talab ko‘rib chiqilmaydi",
+     "talab faqat notarius tasdiqlagan guvohlar ko‘rsatuvi bilan ko‘riladi",
+     "talab faqat soliq organidan chek dublikati olinganda ko‘riladi"
+    ]
+   }
+  },
+  {
+   "id": 1947,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 12-moddasi) Iste’molchining tovar xavfsiz bo‘lishini talab qilish huquqi haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) xavfli tovar ishlab chiqarilganlik uchun ishlab chiqaruvchi bilan birga normativ hujjatlarni tasdiqlagan organ ham javobgar bo‘ladi;",
+     "2) ishlab chiqaruvchi xavfli tovarni qaytarib olish choralarini ko‘rgan bo‘lsa ham, iste’molchi undan foydalanishda davom etgani tufayli yetkazilgan zarar uchun javob beradi;",
+     "3) zarar sabablarini bartaraf etib bo‘lmasa, oziq-ovqatga mo‘ljallangan tovarlar sotuvchi yoki ishlab chiqaruvchi tomonidan utilizatsiya qilinishi shart;",
+     "4) xavfli tovarlar partiyalarini muomaladan chiqarish tartibini Iste’molchilar huquqlarini himoya qilish agentligi belgilaydi."
+    ],
+    "options": [
+     "1, 3",
+     "2, 4",
+     "1, 2, 3",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 2053,
+   "type": "single",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi) Shahzoda 2026-yil 5-mayda do‘kondan bank kartasi orqali to‘lab ryukzak sotib oldi, lekin uning rangi yoqmadi. Ryukzakdan foydalanilmagan, qadog‘i va yorliqlari saqlangan, u almashtirilmaydigan tovarlar ro‘yxatiga kirmaydi. 12-mayda Shahzoda ayni shunday boshqa rangli ryukzakka almashtirishni so‘radi, ammo bunday tovar sotuvda yo‘q. Taraflar o‘rtasida boshqacha kelishuv yo‘q. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "pul qaytariladi, to‘lov qilingan shaklda — Shahzodaning kartasiga",
+     "talab rad etiladi, chunki yetti kunlik muddat o‘tib ketgan",
+     "pul qaytariladi, lekin qonunga ko‘ra faqat naqd pul shaklida",
+     "talab rad etiladi, chunki ayni shunday tovar sotuvda yo‘q"
+    ]
+   }
+  },
+  {
+   "id": 2061,
+   "type": "matching",
+   "stem": "(“Iste’molchilarning huquqlarini himoya qilish to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi) Qonunda qo‘llaniladigan tushunchani uning ta’rifi bilan moslang.",
+   "context": null,
+   "payload": {
+    "left": [
+     "ishlab chiqaruvchi",
+     "ijrochi",
+     "sotuvchi",
+     "shartnoma"
+    ],
+    "right": [
+     "oldi-sotdi shartnomasi bo‘yicha iste’molchiga tovar realizatsiya qiladigan korxona, tashkilot yoki tadbirkor",
+     "sifat, miqdor, muddat, narx va boshqa shartlar to‘g‘risidagi og‘zaki yoki yozma kelishuv",
+     "iste’molchiga realizatsiya qilish uchun tovar ishlab chiqaradigan korxona, tashkilot yoki tadbirkor",
+     "shartnoma bo‘yicha iste’molchi uchun ishlar bajaradigan yoki xizmatlar ko‘rsatadigan korxona, tashkilot yoki tadbirkor"
+    ]
+   }
+  }
+ ]
+}

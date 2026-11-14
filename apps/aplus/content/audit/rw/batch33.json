@@ -1,0 +1,1233 @@
+{
+ "batch": 33,
+ "questions": [
+  {
+   "id": 407,
+   "type": "single",
+   "stem": "Notarius bo‘lish uchun yosh chegarasi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "30–70 yosh",
+     "25–60 yosh",
+     "25–65 yosh",
+     "21–60 yosh"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-modda: notarius 25 yoshdan boshlab tayinlanadi; 65 yoshga to‘lganda litsenziya tugatiladi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 586,
+   "type": "fill_blank",
+   "stem": "Notarius bo‘lish uchun yuridik mutaxassislik bo‘yicha kamida ___ yil staj kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1",
+     "3",
+     "5",
+     "2"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3 yil.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 627,
+   "type": "single",
+   "stem": "Ish yurituv hujjatlari idoraviy notarial arxivga qancha muddatdan keyin topshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 yil",
+     "1 yil",
+     "5 yil",
+     "3 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "10-modda: 3 yil o‘tgach.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 653,
+   "type": "single",
+   "stem": "Dengiz protesti to‘g‘risidagi ariza qancha muddatda beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 soat",
+     "12 soat",
+     "3 kun",
+     "7 kun"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "86-modda: kema portga kirgan vaqtdan yoki portda hodisa yuz berganidan 24 soat ichida. Kema daftari esa portga kirgan kundan 7 kun ichida taqdim etiladi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 86-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 680,
+   "type": "single",
+   "stem": "Notarial harakatni bajarishni kechiktirishning eng uzoq muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "1 oy",
+     "15 kun",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "31-modda: kechiktirish ko‘pi bilan 1 oy; bir marta ko‘pi bilan 10 kun e’tiroz muddati beriladi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 31-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 688,
+   "type": "single",
+   "stem": "Notarius mediator vazifasini bajara oladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — «Mediatsiya to‘g‘risida»gi Qonun bo‘yicha",
+     "Faqat oilaviy nizolarda — sud topshirig‘i bilan",
+     "Yo‘q — notariusga mediatorlik qilish taqiqlangan",
+     "Faqat sud topshirig‘i bilan, qonunda nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "23-moddaning 6¹-bandi notariusga mediator vazifasini bajarish imkonini beradi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 706,
+   "type": "single",
+   "stem": "Malaka imtihonini topshira olmagan talabgor qachon qayta topshirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yildan keyin",
+     "Cheklov yo‘q",
+     "6 oydan keyin",
+     "3 oydan keyin"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "15¹-modda: 6 oydan keyin.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 15¹-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 872,
+   "type": "single",
+   "stem": "Notarius maqomi to‘xtatib turilishining eng uzoq muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 yil",
+     "6 oy",
+     "3 oy",
+     "1 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15²-modda: 6 oy (jinoiy javobgarlik va bedarak yo‘qolish hollari bundan mustasno). Xizmat tekshiruvi davomida to‘xtatish esa 10 kundan oshmasligi kerak.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 15²-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1329,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Fuqaro og‘ir kasal bo‘lgani uchun vasiyatnomani ishonchnoma bergan qarindoshi orqali tasdiqlatmoqchi bo‘ldi.",
+   "payload": {
+    "options": [
+     "Ha — ikki guvoh ishtirokida vakil orqali tasdiqlash mumkin",
+     "Faqat sud ruxsati bilan vakil vasiyatnomani tasdiqlata oladi",
+     "Ha — notarial ishonchnoma bo‘lsa vakil orqali tasdiqlanadi",
+     "Yo‘q — vasiyatnoma faqat shaxsan tasdiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "23-modda vasiyatnomani vakil orqali tasdiqlashni to‘g‘ridan-to‘g‘ri taqiqlaydi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1376,
+   "type": "single",
+   "stem": "Litsenziya olganidan keyin notarial idora qancha muddatda tashkil etilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "1 yil",
+     "1 oy",
+     "6 oy"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "15¹-modda: 3 oy; o‘tkazib yuborilsa litsenziya tugatiladi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 15¹-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1466,
+   "type": "single",
+   "stem": "Notariat faoliyati ustidan nazoratni qaysi organ amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Notarial palata",
+     "Adliya vazirligi",
+     "Bosh prokuratura",
+     "Oliy sud"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Notariat sohasida davlat nazorati Adliya vazirligi zimmasida.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1611,
+   "type": "single",
+   "stem": "Litsenziya olish uchun murojaat qilish muddati o‘tkazib yuborilsa nima bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jarima solinadi",
+     "Muddat uzaytiriladi",
+     "Litsenziya tugatiladi",
+     "Hech nima"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "15¹-modda: bir oylik murojaat muddati o‘tkazib yuborilsa, litsenziya tugatiladi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 15¹-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1612,
+   "type": "single",
+   "stem": "Notarius birinchi notarial okrugda qancha muddat ishlashi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil",
+     "3 yil",
+     "2 yil",
+     "1 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "18-modda: idora tashkil etilgan notarial okrugda kamida 2 yil.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1626,
+   "type": "single",
+   "stem": "Notarius bo‘lish uchun qanday ish staji talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil (shu jumladan notarial idorada 3 oy stajirovka)",
+     "2 yil (stajirovka talab qilinmaydi)",
+     "3 yil (shu jumladan notarial idorada kamida 1 yil stajirovka)",
+     "5 yil (shu jumladan sudda kamida 3 yil ish staji)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-modda: yuridik mutaxassislik bo‘yicha kamida 3 yil staj, shundan notarial idorada kamida 1 yil stajirovka.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2013,
+   "type": "single",
+   "stem": "Notarial harakatni bajarishni rad etish qarori qancha muddatda chiqariladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 oy",
+     "24 soat",
+     "10 kun",
+     "3 kun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "38-modda: murojaat qilingan kundan boshlab 3 kun ichida.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 38-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2109,
+   "type": "single",
+   "stem": "Notarius malakasini qancha vaqtda bir marta oshirishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 yilda 1 marta",
+     "5 yilda 1 marta",
+     "3 yilda kamida 1 marta",
+     "Har yili"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "18-modda: 3 yilda kamida bir marta.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2178,
+   "type": "single",
+   "stem": "Notarius quyidagi harakatlardan qaysilarini amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "Bitimlar va vasiyatnomalarni tasdiqlash",
+     "Merosga bo‘lgan huquq guvohnomasini berish",
+     "Hujjat nusxalari va tarjima to‘g‘riligini shahodatlash",
+     "Dalillarni ta’minlash, shu jumladan Internet faktlarini"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "23-modda 22 ta notarial harakatni sanaydi — to‘rttasi ham ular qatorida.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2471,
+   "type": "fill_blank",
+   "stem": "Notarius ___ yoshga to‘lganda litsenziyasi tugatiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "60",
+     "63",
+     "70",
+     "65"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "65 yosh.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2645,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "6 oy",
+     "3 oy",
+     "2 yil",
+     "3 yil"
+    ],
+    "right": [
+     "Imtihonni qayta topshirishgacha kutish",
+     "Litsenziyadan keyin idora tashkil etish",
+     "Ijro xati taqdim etish muddati",
+     "Birinchi notarial okrugda ishlash majburiyati"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "15¹, 18 va 80-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2951,
+   "type": "single",
+   "stem": "Vasiyatnomani vakil orqali tasdiqlash mumkinmi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, ikki guvoh ishtirokida",
+     "Yo‘q — faqat shaxsan",
+     "Ha, sud ruxsati bilan",
+     "Ha, ishonchnoma bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "23-modda: vasiyatnoma faqat shaxsan tasdiqlanadi; vakil orqali tasdiqlash taqiqlanadi.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3011,
+   "type": "single",
+   "stem": "Hujjatdagi imzo haqiqiyligini shahodatlash nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hujjatni ro‘yxatdan o‘tkazish",
+     "Faqat imzoning haqiqiyligini tasdiqlash, faktni emas",
+     "Hujjatdagi faktlar to‘g‘riligini tasdiqlash",
+     "Hujjatga yuridik kuch berish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "23-modda: notarius faqat imzoning haqiqiyligini tasdiqlaydi, hujjatdagi faktlarning to‘g‘riligini emas.",
+   "source_note": "“Notariat to‘g‘risida”gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 20,
+   "pool": "practice",
+   "doc": "“Notariat to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1,
+   "type": "single",
+   "stem": "Ajrashishda farzand ota yoki onada qolishi kim hal qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ota-ona kelishuvi yoki sud",
+     "Faqat ona, sud qaroridan qat’i nazar",
+     "Faqat ota, kelishuvdan qat’i nazar",
+     "Mahalla yoki vasiylik organi yakka o‘zi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "OK: farzand kim bilan qolishi ota-ona kelishuvi asosida; kelishuv bo'lmasa sud hal qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 126,
+   "type": "single",
+   "stem": "Uch va undan ortiq bola uchun aliment qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1/4",
+     "1/3",
+     "1/2",
+     "2/3"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "99-modda: daromadning yarmi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 99-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 138,
+   "type": "single",
+   "stem": "Nikoh qayerda tuziladi va diniy nikohning huquqiy ahamiyati qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sudda; diniy nikoh FHDY bilan teng huquqiy ahamiyatga ega",
+     "Masjidda — to‘liq huquqiy ahamiyatga ega, FHDY ixtiyoriy",
+     "Mahallada; diniy nikoh ro‘yxatdan o‘tgan nikohga tenglashadi",
+     "Faqat FHDY organlarida; diniy nikoh huquqiy ahamiyatga ega emas"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 206,
+   "type": "single",
+   "stem": "Bir bola uchun aliment miqdori qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Daromadning 1/3 qismi",
+     "Daromadning 1/4 qismi",
+     "Daromadning 1/2 qismi",
+     "Daromadning 1/6 qismi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "99-modda: bir bola — 1/4, ikki bola — 1/3, uch va undan ortiq bola — 1/2 qism.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 99-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 213,
+   "type": "single",
+   "stem": "Sudda nikohdan ajratishda yarashish muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "6 oygacha",
+     "1 oy",
+     "3 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "40-modda: sud 6 oygacha yarashish muddati tayinlashi mumkin; oilaviy zo‘ravonlik holatida muddat tayinlanmaydi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 215,
+   "type": "single",
+   "stem": "Ota-onalik huquqini cheklash va mahrum etish farqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo‘q — ikkalasi ham doimiy chora",
+     "Cheklash vaqtinchalik, mahrum etish doimiy",
+     "Cheklash doimiy, mahrum etish vaqtinchalik",
+     "Ikkalasi ham vaqtinchalik va qaytariladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: cheklash — olti oy; mahrum etish — doimiy chora.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 220,
+   "type": "matching",
+   "stem": "Oilaviy munosabat va tartibga soladigan qonunni moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Nikoh tuzish va tugatish",
+     "Er-xotinning mulkiy huquqlari",
+     "Bolalar va ota-ona huquqlari",
+     "Aliment majburiyatlari"
+    ],
+    "right": [
+     "OK III bo'lim (18–36-moddalar)",
+     "OK IV bo'lim (55–95-moddalar)",
+     "OK V bo'lim (96–144-moddalar)",
+     "OK II bo'lim (13–48-moddalar)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "Oila kodeksi 8 bo'limdan iborat — har bir bo'lim oilaviy munosabatlarning alohida sohasini tartibga soladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 233,
+   "type": "single",
+   "stem": "Er-xotinning umumiy mulkiga nima kirmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Birgalikda olingan kvartira",
+     "Nikohdan oldingi shaxsiy mulk",
+     "Ish haqi",
+     "Dividendlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikohdan oldingi mulk, hadya yoki meros — shaxsiy mulk; umumiy bo'lmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 237,
+   "type": "single",
+   "stem": "Aliment qachon qat’iy pul summasi shaklida belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Belgilanmaydi — aliment faqat ish haqiga nisbatan ulushda undiriladi",
+     "Faqat sud xohishiga ko‘ra, daromad barqaror bo‘lgan hollarda ham",
+     "Har doim — ulushli aliment Oila kodeksida umuman nazarda tutilmagan",
+     "Ish haqi noaniq, daromad notekis yoki rasmiy ish haqi bo‘lmaganda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "102-modda.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 102-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 317,
+   "type": "single",
+   "stem": "Oila kodeksida aliment to'lash majburiyati qancha yoshga qadar?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16",
+     "18",
+     "21",
+     "Farzand o'qishni tugatguncha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: aliment farzand 18 yoshga to'lguncha to'lanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 381,
+   "type": "single",
+   "stem": "Nikoh uchun erkak va ayoldan majburiy shart nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir xil millat va ota-onalar roziligi",
+     "Ixtiyoriy rozilik va nikoh yoshiga to'lganlik",
+     "Bir xil din va nikoh yoshiga to'lganlik",
+     "Ota-onalar roziligi va sog'liq ma'lumotnomasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikoh uchun ixtiyoriy iroda va 18 yosh majburiy.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 388,
+   "type": "fill_blank",
+   "stem": "Ajrashish uchun ariza berilganda, farzandlari bo'lmasa va ikkala tomon rozi bo'lsa nikoh ___ orqali tugatiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "sud",
+     "FHDY",
+     "mahalla",
+     "adliya"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: farzandlari yo'q va ikkala tomon rozi bo'lsa, nikoh FHDY orqali tugatilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 393,
+   "type": "fill_blank",
+   "stem": "Nikoh davomida birgalikda orttirilgan mol-mulk ___ mulki hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "xususiy (shaxsiy)",
+     "umumiy (birgalikdagi)",
+     "davlat (ommaviy)",
+     "ajratilgan (alohida)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikoh davomida birgalikda orttirilgan mol-mulk er va xotinning umumiy (birgalikdagi) mulki hisoblanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 413,
+   "type": "fill_blank",
+   "stem": "Sud nikohdan ajratishda ___ oygacha yarashish muddati tayinlashi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1",
+     "3",
+     "6",
+     "12"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6 oy.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 426,
+   "type": "single",
+   "stem": "Oila kodeksida nikohni bekor qilish va ajrashish farqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham nikohni kelajak uchun tugatadi va oqibatlari bir xil",
+     "Bekor qilish — nikoh hech qachon bo'lmagan kabi; ajrashish — kelajakda tugatiladi",
+     "Faqat din farqi — bekor qilish diniy, ajrashish fuqarolik tartibida amalga oshadi",
+     "Faqat mulkiy farq — bekor qilishda mulk bo'linmaydi, ajrashishda bo'linadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikohni haqiqiy emas topish uni dastlabki paytdan yo'q qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 448,
+   "type": "single",
+   "stem": "Nikohgacha bo‘lgan mulk va nikoh davrida olingan meros kimning mulki hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umumiy mulk",
+     "Sud belgilaydi",
+     "Shaxsiy mulk bo‘lib qoladi",
+     "Yarim-yarim taqsimlanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "25-modda: nikohgacha bo‘lgan mulk, shuningdek nikoh davrida hadya yoki meros tariqasida olingan mulk shaxsiy hisoblanadi.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 25-modda",
+   "difficulty": 3,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 451,
+   "type": "single",
+   "stem": "Nikoh shartnomasi nima maqsadda tuziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ajralishni oldini olish va nikohni saqlab qolish",
+     "Er-xotinning mulkiy munosabatlarini tartibga solish",
+     "Farzand tarbiyasi va ta’lim olish tartibini belgilash",
+     "Faqat aliment to‘lashni ta’minlash va miqdorini belgilash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: nikoh shartnomasi er-xotinning mavjud va kelajakdagi mulkiy huquq va majburiyatlarini belgilash uchun tuziladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 466,
+   "type": "single",
+   "stem": "Aliment to'lash majburiyati kimlar o'rtasida belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ota-ona va voyaga yetmagan farzandlar",
+     "Faqat er va xotin, nikoh davomida",
+     "Ota-ona, farzandlar va ba'zi qarindoshlar",
+     "Faqat pensiya va nafaqa oluvchilar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: aliment majburiyati ota-ona va farzandlar, er-xotin, va qonunda ko'rsatilgan boshqa qarindoshlar o'rtasida belgilangan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 558,
+   "type": "single",
+   "stem": "Bola 14 yoshdan o'z ismini qanday o'zgartirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zgartira olmaydi — faqat 18 yoshdan",
+     "Vasiylik organi ruxsati bilan",
+     "Faqat nikohdan keyin, FHDY orqali",
+     "Faqat sudda, da’vo tartibida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: 14 yoshdan bola vasiylik organi ruxsati bilan ismini o'zgartirishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 566,
+   "type": "single",
+   "stem": "Bola sudga mustaqil ravishda qaysi yoshdan murojaat qila oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 yosh",
+     "18 yosh",
+     "14 yosh",
+     "16 yosh"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "67-modda: 14 yoshdan mustaqil, undan kichik yoshda vasiylik va homiylik organi orqali.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 67-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 624,
+   "type": "single",
+   "stem": "Oila kodeksida 3 va undan ko'p farzandga aliment stavkasi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1/4",
+     "1/3",
+     "1/2",
+     "2/3"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "OK: 3 va undan ko'p farzand — 1/2 ish haqi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 721,
+   "type": "single",
+   "stem": "Nikoh yoshini kim va qancha muddatga kamaytirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamaytirilmaydi — hech qanday uzrli sabab asos emas",
+     "FHDY organi — uzrli sabablarda ko‘pi bilan 6 oyga",
+     "Sud — ota-ona arizasi bilan ko‘pi bilan 2 yilgacha",
+     "Hokim — uzrli sabablarda ko‘pi bilan 1 yilga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "15-modda: hokim uzrli sabablar mavjud bo‘lganda nikoh yoshini ko‘pi bilan bir yilga kamaytirishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 743,
+   "type": "single",
+   "stem": "Oila kodeksi nechta modda va nechta bo'limdan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "180 modda, 6 bo'lim",
+     "200 modda, 7 bo'lim",
+     "238 modda, 8 bo'lim",
+     "260 modda, 9 bo'lim"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Oila kodeksi 238 ta moddadan va 8 ta bo'limdan iborat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 755,
+   "type": "single",
+   "stem": "Ajrashishda farzandlar 3 yoshgacha bo'lsa, er qanday talabga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ajrashishga haqli",
+     "Ayol roziligisiz ajrashishga haqli emas",
+     "Istalgan vaqtda ajrashishi mumkin",
+     "Farzand olishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: homiladorlik va bola 3 yoshgacha — er xotinning roziligisiz ajrasha olmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 780,
+   "type": "single",
+   "stem": "Voyaga yetmagan bolani asrab olish uchun kim ruxsat beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat ota-ona yozma roziligi",
+     "Vasiylik va homiylik organi",
+     "Mahalla fuqarolar yig‘ini",
+     "Prokuratura va FHDY organi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: asrab olish jarayonini vasiylik va homiylik organi nazorat qiladi va ruxsat beradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 793,
+   "type": "single",
+   "stem": "Ariza berilgandan nikoh tuzilishigacha qancha muddat o‘tadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 oy",
+     "10 kun",
+     "1 oy",
+     "2 oy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "13-modda: majburiy bir oylik muddat; uzrli sabablarda qisqartirilishi, alohida hollarda o‘sha kunning o‘zida tuzilishi mumkin.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir, 13-modda",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 794,
+   "type": "single",
+   "stem": "Oila kodeksi qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996-yil 26-dekabr",
+     "1998-yil 30-aprel",
+     "1995-yil 21-dekabr",
+     "2001-yil 30-avgust"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Oila kodeksi 1998-yil 30-aprelda qabul qilingan.",
+   "source_note": "O‘zbekiston Respublikasining Oila kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 797,
+   "type": "single",
+   "stem": "Oila kodeksida bola 10 yoshdan keyin uning masalalarida nima shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech narsa",
+     "Bolaning roziligini olish",
+     "Sudning qarori",
+     "Prokuratura ruxsati"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: 10 yoshga to'lgan bolaning adoptatsiya, ism o'zgartirish masalalarida roziligini olish shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 804,
+   "type": "fill_blank",
+   "stem": "Bola ___ yoshdan o'z roziligini bildirishi shart.",
+   "context": null,
+   "payload": {
+    "options": [
+     "7",
+     "10",
+     "14",
+     "18"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "OK: 10 yoshdan bola o'ziga tegishli masalalarda rozilik berishi shart.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 21,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Oila kodeksi",
+   "lockType": false
+  }
+ ]
+}

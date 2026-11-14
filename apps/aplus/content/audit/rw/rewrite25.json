@@ -1,0 +1,1393 @@
+{
+ "batch": 25,
+ "items": [
+  {
+   "id": 1408,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa; to‘g‘ri javob «hammasi» bo‘lgan (standartga zid). Fikrlar 46-modda matniga bog‘landi, ikkita xato fikr qo‘shildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 46-moddasi) Ayblanuvchining huquqlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ayblanuvchi o‘zining nimada ayblanayotganligini bilish huquqiga ega.",
+      "2) Ayblanuvchi himoyachi bilan faqat tergovchi belgilagan son va vaqt doirasida xoli uchrashishi mumkin.",
+      "3) Ayblanuvchi ko‘rsatuvlar berish yoxud ko‘rsatuvlar berishdan bosh tortish huquqiga ega.",
+      "4) Ayblanuvchi tergov harakatlarida surishtiruvchi yoki tergovchining ruxsatisiz ham ishtirok etishga haqli.",
+      "5) Ayblanuvchi surishtiruvchi, tergovchi, prokuror va sudning harakatlari hamda qarorlari ustidan shikoyat berishga haqli."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "46-modda: ayblanuvchi «o‘zining nimada ayblanayotganligini bilish», «ko‘rsatuvlar berish yoxud ko‘rsatuvlar berishdan bosh tortish», «surishtiruvchi, tergovchi, prokuror va sudning harakatlari hamda qarorlari ustidan shikoyatlar berish» huquqiga ega. Shuning uchun 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: himoyachi bilan xoli uchrashuvlar «soni va davom etish vaqti cheklanmagan holda» o‘tkaziladi (230-modda ikkinchi qismidagi istisnodan tashqari). 4-fikr xato: tergov harakatlarida ishtirok etish faqat surishtiruvchi yoki tergovchining ruxsati bilan mumkin.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 46-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 46-modda: «Ayblanuvchi: o‘zining nimada ayblanayotganligini bilish; ... himoyachiga ega bo‘lish hamda uchrashuvlarning soni va davom etish vaqti cheklanmagan holda u bilan xoli uchrashish; ... surishtiruvchi yoki tergovchining ruxsati bilan tergov harakatlarida ishtirok etish ... huquqiga ega»"
+  },
+  {
+   "id": 1462,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa; to‘g‘ri javob «hammasi» bo‘lgan, 3- va 4-fikrlar qonun matniga aniq mos emas edi. 19-modda bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 19-moddasi) Sudda jinoyat ishlarining oshkora ko‘rilishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Davlat sirlarini qo‘riqlash manfaatlariga zid keladigan hollarda ish ochiq ko‘rilmaydi.",
+      "2) Yopiq sud majlisini audio- va videoyozuvga olish raislik qiluvchining ruxsati bilan amalga oshiriladi.",
+      "3) Jinsiy jinoyatlar to‘g‘risidagi ishlar ochiq ko‘rilmaydi.",
+      "4) Yopiq sud majlisida videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yiladi.",
+      "5) Sud hukmlari, ajrimlari va qarorlari barcha hollarda oshkora e’lon qilinadi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "19-modda: barcha sudlarda ishlar oshkora ko‘riladi, «bundan davlat sirlarini qo‘riqlash manfaatlariga zid keladigan hollar, shuningdek jinsiy jinoyatlar to‘g‘risidagi ishlar ko‘rilayotgan hollar mustasno»; «Sud hukmlari, ajrimlari va qarorlari barcha hollarda oshkora e’lon qilinadi». Demak, 1, 3, 5-fikrlar to‘g‘ri. 2-fikr xato: yopiq majlisni audio- va videoyozuvga olish umuman «amalga oshirilmaydi». 4-fikr xato: yopiq sud majlisida videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yilmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 19-modda: «Yopiq sud majlisida videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yilmaydi, bunday majlisni audio- va videoyozuvga olish esa amalga oshirilmaydi»"
+  },
+  {
+   "id": 1471,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; variantlarda «materyallari» imlo xatosi, javob qonunga to‘liq mos emas edi. 353-moddaga bog‘lab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 353-moddasi) Tergovchi jinoyat ishidagi ma’lumotlarni oshkor qilinmaydigan deb e’tirof etdi. Ishdagi ma’lumotlarni oshkor qilmaslik majburiyati kimlarning zimmasiga yuklanishi mumkin EMAS?",
+    "payload": {
+     "options": [
+      "Tergov harakatida ishtirok etgan xolislar",
+      "Gumon qilinuvchi va ayblanuvchi",
+      "Tergov harakatida qatnashgan mutaxassis",
+      "Ish materiallari bilan tanishayotgan tarjimon"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "353-modda: «Ishdagi ma’lumotlarni oshkor qilmaslik majburiyati gumon qilinuvchi va ayblanuvchi zimmasiga yuklanishi mumkin emas». Tergovchi esa tergov harakatlarida ishtirok etayotgan yoki ular bajarilishida hozir bo‘lgan, shuningdek tergov materiallari bilan tanishayotgan shaxslardan (xolislar, mutaxassis, tarjimon va boshqalar) oshkor qilmaslik haqida tilxat olishi mumkin; tilxatda JKning 239-moddasi bo‘yicha javobgarlik haqida ogohlantiriladi. Shu sababli A, C, D variantlaridagi shaxslar zimmasiga bu majburiyat yuklanishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 353-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 353-modda: «Ishdagi ma’lumotlarni oshkor qilmaslik majburiyati gumon qilinuvchi va ayblanuvchi zimmasiga yuklanishi mumkin emas»"
+  },
+  {
+   "id": 1524,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; chalg‘ituvchilar absurd («faqat ...»), to‘g‘ri javob eng uzun edi. Kazus ko‘rinishida 55-moddaga bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 55-moddasi) Talonchilik ishi bo‘yicha jabrlanuvchi deb e’tirof etilgan Malika Karimova o‘z protsessual imkoniyatlarini aniqlamoqchi. Quyidagilardan qaysi biri 55-moddada jabrlanuvchiga berilgan huquqlar qatoriga KIRMAYDI?",
+    "payload": {
+     "options": [
+      "Shaxsan o‘zi yoki vakili orqali sudda ayblovni quvvatlash",
+      "Kassatsiya instansiyasi sudining majlisida ishtirok etish",
+      "Ish materiallaridan o‘z hisobidan ko‘chirma nusxalar olish",
+      "Ayblanuvchiga nisbatan ehtiyot chorasini tanlash"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "55-modda jabrlanuvchiga «shaxsan o‘zi yoki vakili orqali sudda ayblovni quvvatlash», «birinchi instansiya, apellyatsiya, kassatsiya va taftish instansiyasi sudining majlislarida ishtirok etish», tergov tamom bo‘lgach ish materiallaridan «o‘z hisobidan ko‘chirma nusxalar olish» huquqlarini beradi — shuning uchun A, B, C huquqlar mavjud. Ehtiyot chorasini tanlash esa jabrlanuvchining huquqi emas: uni surishtiruvchi, tergovchi, prokuror yoki sud qo‘llaydi (240-modda), qamoqqa olish va uy qamog‘i faqat sud tomonidan (243-modda).",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 55-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 55-modda: «Jabrlanuvchi: ... birinchi instansiya, apellyatsiya, kassatsiya va taftish instansiyasi sudining majlislarida ishtirok etish; ... shaxsan o‘zi yoki vakili orqali sudda ayblovni quvvatlash ... huquqiga egadir»"
+  },
+  {
+   "id": 1635,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; savol noaniq («ishtirok etish kimning huquqi»), variantlar absurd. 25-modda (tortishuv) bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 25-moddasi) Sud majlisida kimlar TARAFLAR sifatida ishtirok etadi?",
+    "payload": {
+     "statements": [
+      "1) Guvoh",
+      "2) Davlat ayblovchisi",
+      "3) Fuqaroviy da’vogar",
+      "4) Voyaga yetmagan sudlanuvchining qonuniy vakili",
+      "5) Ekspert"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda: «Davlat va jamoat ayblovchilari, sudlanuvchi, voyaga yetmagan sudlanuvchining qonuniy vakili, himoyachi, jamoat himoyachisi, shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari sud majlisida taraflar sifatida ishtirok etadilar». Shuning uchun 2, 3, 4 to‘g‘ri. Guvoh (65-modda) va ekspert (67-modda) jinoyat protsessining boshqa ishtirokchilari bo‘lib, taraf hisoblanmaydi — ular ayblov yoki himoya funksiyasini bajarmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 25-modda: «Davlat va jamoat ayblovchilari, sudlanuvchi, voyaga yetmagan sudlanuvchining qonuniy vakili, himoyachi ... fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari sud majlisida taraflar sifatida ishtirok etadilar»"
+  },
+  {
+   "id": 1640,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; juftliklar qonunga mos emas («48 soat ichida sudga», «tergovchi xulosasi + prokuratura tasdiqlashi»). Muddatlar 225, 226, 230-moddalardan olindi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 225, 226, 230-moddalari) Ushlab turish bilan bog‘liq harakat va uning qonunda belgilangan muddatini moslashtiring.",
+    "payload": {
+     "left": [
+      "Ushlab turish haqida prokurorga yozma xabar berish",
+      "Sud qarorisiz ushlab turishning eng ko‘p muddati",
+      "Qamoqqa olish qo‘llangan ushlab turilgan gumon qilinuvchiga ayblov e’lon qilish",
+      "Qamoqqa olish tanlanayotgan shaxsning himoyachi bilan uchrashuvini cheklash"
+     ],
+     "right": [
+      "48 soat",
+      "ikki soatgacha",
+      "12 soat ichida",
+      "10 kun ichida"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "225-modda: xodim ushlab turish haqida shaxs organga keltirilgan paytdan «o‘n ikki soat ichida prokurorga yozma shaklda xabar berishi shart». 226-modda: ushlab turish muddati amalda ushlangan paytdan «ko‘pi bilan qirq sakkiz soatni tashkil etadi» (sud qarori bilan yana 48 soatga uzaytirilishi mumkin); qamoqqa olish qo‘llanganda gumon qilinuvchiga ushlangan kundan «o‘n kun ichida» ayblov e’lon qilinishi kerak. 230-modda: qamoqqa olish tanlanayotgan shaxsning himoyachi bilan uchrashuvi «ikki soatga qadar cheklanishi mumkin».",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 225, 226, 230-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 226-modda: «Ushlab turish muddati shaxs amalda ushlangan paytdan ... ko‘pi bilan qirq sakkiz soatni tashkil etadi»; 225-modda: «o‘n ikki soat ichida prokurorga yozma shaklda xabar berishi shart»; 230-modda: «ikki soatga qadar cheklanishi mumkin»"
+  },
+  {
+   "id": 1726,
+   "action": "rewrite",
+   "reason": "Javob xato: «hibsga olingan shaxs 72 soat ichida sudga keltiriladi» degan norma amaldagi JPKda yo‘q (ushlab turish — 48 soat, 226-modda). 243-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 243-moddasi) Ushlab turilgan gumon qilinuvchiga nisbatan qamoqqa olish to‘g‘risidagi iltimosnoma qo‘zg‘atish haqidagi qaror va materiallar ushlab turish muddati tugashidan kamida ___ soat oldin sudga taqdim qilinishi kerak.",
+    "payload": {
+     "options": [
+      "12",
+      "24",
+      "8",
+      "6"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "243-modda: «Agar iltimosnoma ushlab turilgan gumon qilinuvchi yoki ayblanuvchiga nisbatan qo‘zg‘atilayotgan bo‘lsa, qaror va ko‘rsatilgan materiallar ushlab turish muddati tugashidan kamida sakkiz soat oldin sudga taqdim qilinishi kerak». 12 soat — 225-moddadagi prokurorga xabar berish muddati; 24 soat — ushlab turishning asosliligini tekshirish muddati; 6 soat — bu normada yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 243-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 243-modda: «qaror va ko‘rsatilgan materiallar ushlab turish muddati tugashidan kamida sakkiz soat oldin sudga taqdim qilinishi kerak»"
+  },
+  {
+   "id": 1807,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; «pedagog ishtiroki majburiy» degan javob amaldagi 553-moddaga mos emas (himoyachi va qonuniy vakil). Hisobli kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 553-moddasi) 15 yoshli Jasur gumon qilinuvchi sifatida himoyachi va onasi (qonuniy vakil) ishtirokida so‘roq qilinmoqda. So‘roq soat 9:00 da boshlandi, 13:00 dan 14:00 gacha dam olish va ovqatlanish uchun bir soatlik tanaffus berildi. Shu kuni so‘roq eng kechi soat nechada tugashi kerak?",
+    "payload": {
+     "options": [
+      "16:00",
+      "15:00",
+      "17:00",
+      "18:00"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "553-modda: voyaga yetmagan gumon qilinuvchini so‘roq qilishning umumiy davomiyligi «kun davomida dam olish va ovqatlanish uchun bir soatlik tanaffusni hisobga olmaganda olti soatdan oshmasligi kerak». 9:00–13:00 — 4 soat so‘roq; tanaffusdan keyin yana 2 soat, ya’ni 14:00–16:00. 15:00 da tugash talabi qonunda yo‘q; 17:00 va 18:00 da 6 soatlik chegara buziladi. So‘roq himoyachi va qonuniy vakil ishtirokida o‘tkazilishi ham shu moddada belgilangan.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 553-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 553-modda: «Voyaga yetmagan gumon qilinuvchini, ayblanuvchini so‘roq qilishning umumiy davomiyligi kun davomida dam olish va ovqatlanish uchun bir soatlik tanaffusni hisobga olmaganda olti soatdan oshmasligi kerak»"
+  },
+  {
+   "id": 1838,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; «iqrorlik yagona dalil bo‘la oladimi» fakti 2961-savol bilan takrorlanadi. 113-moddaga (arz tushunchasi) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 113-moddasi) Aybini bo‘yniga olish to‘g‘risidagi arz deganda nima tushuniladi?",
+    "payload": {
+     "options": [
+      "Ayblov e’lon qilingandan keyin ayblanuvchining tergovchiga yozma ravishda bergan iqrorlik ko‘rsatuvi",
+      "Sud muhokamasida sudlanuvchining ayblovni to‘liq tan olganligi haqidagi og‘zaki bayonoti",
+      "Shaxsning gumon qilinmasdan va ayblov e’lon etilmasdan oldin o‘z qilmishi haqida bergan xabari",
+      "Gumon qilinuvchining prokuror bilan tuzgan kelishuvida o‘z aybini tan olganligi haqidagi bandi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "113-modda: «Aybini bo‘yniga olish to‘g‘risidagi arz — ariza beruvchining o‘zi sodir etgan jinoyati to‘g‘risida u shu jinoyatni sodir etishda gumon qilinmasdan va unga ayblov e’lon etilmasdan oldin bergan xabaridir». Arz og‘zaki yoki yozma bo‘lishi mumkin. A va B variantlar ayblov e’lon qilingandan keyingi ko‘rsatuvlar bo‘lib, arz hisoblanmaydi; D — 586¹-moddadagi ayb iqrorlik kelishuvi, alohida institut. 23-moddaga ko‘ra o‘z aybini tan olish yagona dalil bo‘lsa, shaxs aybdor deb topilishi mumkin emas.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 113-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 113-modda: «Aybini bo‘yniga olish to‘g‘risidagi arz — ariza beruvchining o‘zi sodir etgan jinoyati to‘g‘risida u shu jinoyatni sodir etishda gumon qilinmasdan va unga ayblov e’lon etilmasdan oldin bergan xabaridir»"
+  },
+  {
+   "id": 1846,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; to‘g‘ri javob noaniq («og‘ir jinoyat» — qonunda «o‘ta og‘ir»), eng uzun variant. 51-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 51-moddasi) Quyidagi ishlardan qaysilarida himoyachi ishtirok etishi SHART?",
+    "payload": {
+     "statements": [
+      "1) Voyaga yetmaganlarning ishi bo‘yicha",
+      "2) Umrbod ozodlikdan mahrum qilish jazosi tayinlanishi mumkin bo‘lgan jinoyat bo‘yicha",
+      "3) Og‘ir jinoyat sodir etganlikda ayblanayotgan shaxsning ishi bo‘yicha",
+      "4) Ayb iqrorligi to‘g‘risida kelishuv tuzilgan ishlar bo‘yicha",
+      "5) Sudya tomonidan yakka tartibda ko‘rilayotgan barcha ishlar bo‘yicha"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "51-moddaning birinchi qismiga ko‘ra himoyachi ishtiroki shart: «voyaga yetmaganlarning ishi bo‘yicha» (1-band), umrbod ozodlikdan mahrum qilish jazosi tayinlanishi mumkin bo‘lgan jinoyatlar bo‘yicha (4-band), «aybiga iqrorlik to‘g‘risida kelishuv tuzilgan ishlar bo‘yicha» (8.4-band). Demak, 1, 2, 4 to‘g‘ri. 3-fikr xato: 8.2-band «o‘ta og‘ir» jinoyatlarni nazarda tutadi, oddiy «og‘ir» jinoyat yetarli emas. 5-fikr xato: yakka tartibda ko‘rilishi himoyachini majburiy qilmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 51-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 51-modda: «1) voyaga yetmaganlarning ishi bo‘yicha; ... 8.2) o‘ta og‘ir jinoyat sodir etganlikda gumon qilinayotgan yoki ayblanayotgan shaxslarga oid ishlar bo‘yicha; ... 8.4) aybiga iqrorlik to‘g‘risida kelishuv tuzilgan ishlar bo‘yicha»"
+  },
+  {
+   "id": 1862,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh, oddiy va oson savol; aybsizlik prezumpsiyasi fakti boshqa savollar bilan takrorlanadi. 464-modda bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 464-moddasi) Sud muhokamasida Aziz Rahimovga qo‘yilgan o‘g‘irlikni boshqa shaxs sodir etgani aniqlandi. Sud Azizni qaysi asosga ko‘ra oqlaydi?",
+    "payload": {
+     "options": [
+      "Jinoiy hodisa umuman yuz bermaganligi",
+      "Sudlanuvchi qilmishga daxldor bo‘lmagani",
+      "Sudlanuvchi qilmishida jinoyat tarkibi bo‘lmagani",
+      "Davlat ayblovchisi ayblovdan voz kechganligi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "464-modda oqlov hukmi asoslari: 1) jinoiy hodisa yuz bermagan; 2) qilmishda jinoyat tarkibi bo‘lmasa; 3) jinoyat sodir etilishiga sudlanuvchi daxldor bo‘lmasa. Ikkinchi qism: «Jinoyat boshqa shaxs tomonidan sodir etilganligi aniqlansa ... sud ushbu modda birinchi qismining 3-bandida nazarda tutilgan asosga ko‘ra sudlanuvchini oqlaydi». A noto‘g‘ri — o‘g‘irlik hodisasi yuz bergan; C noto‘g‘ri — tarkib masalasi emas, ijrochi boshqa shaxs; D — 409-moddadagi ishni tugatish asosi, oqlov asosi emas.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 464-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 464-modda: «Jinoyat boshqa shaxs tomonidan sodir etilganligi aniqlansa ... sud ushbu modda birinchi qismining 3-bandida nazarda tutilgan asosga ko‘ra sudlanuvchini oqlaydi»"
+  },
+  {
+   "id": 1867,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; «4 bosqich» qonunda belgilanmagan, bahsli nazariy savol. 528-modda bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 528-moddasi) Tuman sudi Sardor Aliyevga nisbatan ayblov hukmi chiqardi. Taraflar hukm ustidan yuqori sudga murojaat qilmadi. Bu hukm qachon qonuniy kuchga kiradi?",
+    "payload": {
+     "options": [
+      "Hukm sud majlisida e’lon qilingan paytdan boshlab",
+      "Kassatsiya tartibida shikoyat berish muddati o‘tishi bilan",
+      "Hukm nusxasi mahkumga topshirilgan kundan boshlab",
+      "Apellyatsiya tartibida shikoyat berish muddati o‘tgach"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "528-modda: «Agar birinchi instansiya sudining hukmi ustidan taraflar shikoyat bermagan bo‘lsa, ushbu hukm uning ustidan apellyatsiya tartibida shikoyat va protest berish muddati o‘tishi bilan qonuniy kuchga kiradi». A noto‘g‘ri — e’lon qilingan paytdan kuchga kirish apellyatsiya instansiyasi sudining hukmiga xos. B noto‘g‘ri — kassatsiya qonuniy kuchga kirgan hukmlar ustidan beriladi. C noto‘g‘ri — nusxa topshirilishi faqat shikoyat muddatining boshlanishiga ta’sir qiladi (497⁴-modda).",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 528-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 528-modda: «ushbu hukm uning ustidan apellyatsiya tartibida shikoyat va protest berish muddati o‘tishi bilan qonuniy kuchga kiradi. ... Apellyatsiya instansiyasi sudining hukmi e’lon qilingan paytdan e’tiboran qonuniy kuchga kiradi»"
+  },
+  {
+   "id": 1888,
+   "action": "rewrite",
+   "reason": "Javob xato: 498-moddada «6 oylik» kassatsiya muddati yo‘q (501-moddada yomonlashtiruvchi qayta ko‘rish uchun bir yil). Stemda manba yo‘q edi. Raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 498–502-moddalari) Hukm ustidan kassatsiya tartibida shikoyat berishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kassatsiya shikoyati berilganligi hukm ijrosini to‘xtatib turish uchun asos bo‘ladi.",
+      "2) Birinchi instansiya sudining hukmi, agar u apellyatsiya tartibida ko‘rilmagan bo‘lsa, kassatsiya tartibida qayta ko‘rilishi mumkin.",
+      "3) Fuqaroviy da’vogar hukmning fuqaroviy da’voga daxldor qismi ustidan kassatsiya shikoyati berishga haqli.",
+      "4) Mahkumning ahvolini yomonlashtiruvchi masala qo‘yilgan bo‘lsa, kassatsiya tartibida qayta ko‘rishga hukm kuchga kirgandan keyin olti oy ichida yo‘l qo‘yiladi.",
+      "5) Kassatsiya shikoyati hukmni chiqargan sud orqali beriladi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "3, 4, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "498-modda: birinchi instansiya hukmlari, «agar ular apellyatsiya tartibida ko‘rilmagan bo‘lsa, kassatsiya tartibida qayta ko‘rilishi mumkin»; 499-modda: fuqaroviy da’vogar hukmning «fuqaroviy da’voga daxldor qismi» ustidan shikoyat berishga haqli; 500-modda: shikoyatlar «hukmni, ajrimni chiqargan sud orqali beriladi». Demak, 2, 3, 5 to‘g‘ri. 1-fikr xato: 502-modda — kassatsiya shikoyati «hukmning ijrosini to‘xtatib turish uchun asos bo‘lmaydi». 4-fikr xato: 501-modda bo‘yicha bu muddat olti oy emas, «bir yil».",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 498–502-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 502-modda: «Kassatsiya shikoyati (protesti) berilganligi hukmning, ajrimning ijrosini to‘xtatib turish uchun asos bo‘lmaydi»; 501-modda: «faqat ular qonuniy kuchga kirganidan keyin bir yil ichida yo‘l qo‘yiladi»"
+  },
+  {
+   "id": 1920,
+   "action": "rewrite",
+   "reason": "Javob xato: amaldagi 462-moddaga ko‘ra hukm turi 2 ta (ayblov va oqlov), savolda «4 ta» deb belgilangan; izohda eskirgan 396-modda keltirilgan. Qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 462-moddasi) Sud qanday turdagi hukm chiqarishi mumkin?",
+    "payload": {
+     "options": [
+      "Ayblov yoki oqlov hukmi",
+      "Ayblov, oqlov yoki ishni tugatish hukmi",
+      "Ayblov, oqlov yoki shartli hukm",
+      "Ayblov hukmi yoki ishni qaytarish hukmi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "462-modda: «Sud ayblov yoki oqlov hukmi chiqarishi mumkin». Hukm turi masalasini hal qilishda sud 23-moddadagi aybsizlik prezumpsiyasiga amal qilishi shart. Ishni tugatish va ishni qaytarish hukm bilan emas, ajrim (qaror) bilan rasmiylashtiriladi; «shartli hukm» alohida hukm turi emas — shartli hukm qilish ayblov hukmida jazoni ijro etish usulidir.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 462-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111460 462-modda: «Sud ayblov yoki oqlov hukmi chiqarishi mumkin»"
+  },
+  {
+   "id": 1931,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; 48 soat fakti 2052, 2494 savollari bilan takrorlanadi. Hisobli kazusga o‘tkazildi (muddat amalda ushlangan paytdan).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 226-moddasi) Aziz 2026-yil 3-mart kuni soat 10:00 da jinoyat joyida amalda ushlandi va soat 11:30 da ichki ishlar organiga olib kelindi. Sud qarorisiz ushlab turish muddati eng kechi qachon tugaydi?",
+    "payload": {
+     "options": [
+      "5-mart soat 11:30",
+      "5-mart soat 10:00",
+      "4-mart soat 10:00",
+      "6-mart soat 10:00"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "226-modda: «Ushlab turish muddati shaxs amalda ushlangan paytdan (erkin harakatlanishga bo‘lgan huquqlarning haqiqiy cheklangan payti) e’tiboran ko‘pi bilan qirq sakkiz soatni tashkil etadi». Hisob organga olib kelingan 11:30 dan emas, amalda ushlangan 10:00 dan boshlanadi: 3-mart 10:00 + 48 soat = 5-mart 10:00. 4-mart 10:00 — 24 soat; 6-mart 10:00 — 72 soat, bunday muddat faqat sud qarori bilan qo‘shimcha 48 soatga uzaytirilganda yuzaga kelishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 226-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 226-modda: «Ushlab turish muddati shaxs amalda ushlangan paytdan ... e’tiboran ko‘pi bilan qirq sakkiz soatni tashkil etadi»"
+  },
+  {
+   "id": 1946,
+   "action": "rewrite",
+   "reason": "Ehtiyot choralari sonini so‘rash bahsli (kafillik turlari alohida yoki bitta sanalishiga qarab 7 yoki 8), izohda eskirgan modda (242) keltirilgan. 237-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 237-moddasi) Quyidagilardan qaysilari ehtiyot choralari jumlasiga KIRADI?",
+    "payload": {
+     "statements": [
+      "1) Lavozimidan chetlashtirish",
+      "2) Garov",
+      "3) Uy qamog‘i",
+      "4) Ma’muriy qamoqqa olish",
+      "5) Harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "237-modda: «Ehtiyot choralariga quyidagilar kiradi: munosib xulq-atvorda bo‘lish to‘g‘risida tilxat; shaxsiy kafillik, jamoat birlashmasi yoki jamoaning kafilligi; garov; uy qamog‘i; qamoqqa olish; voyaga yetmaganlarni kuzatuv ostiga olish uchun topshirish; harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi». Demak, 2, 3, 5 to‘g‘ri. Lavozimidan chetlashtirish — boshqa protsessual majburlov chorasi (255-modda), ehtiyot chorasi emas. Ma’muriy qamoq — Ma’muriy javobgarlik to‘g‘risidagi kodeksdagi jazo turi. Bir shaxsga bir vaqtda faqat bitta ehtiyot chorasi qo‘llaniladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 237-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 237-modda: «Ehtiyot choralariga quyidagilar kiradi: munosib xulq-atvorda bo‘lish to‘g‘risida tilxat; shaxsiy kafillik ...; garov; uy qamog‘i; qamoqqa olish; ... harbiy xizmatchining xulq-atvori ustidan qo‘mondonlik kuzatuvi»"
+  },
+  {
+   "id": 1971,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; 2212-savol bilan bir xil fakt. 187-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi (2212 boshqa moddaga ko‘chirildi).",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 187-moddasi) Ekspert xulosasini baholashga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ekspert xulosasi surishtiruvchi, tergovchi yoki sud uchun muqarrar dalil kuchiga ega.",
+      "2) Xulosa faqat ilmiy asoslanganligi nuqtai nazaridan baholanadi, protsessual qoidalarga rioya etilganligi tekshirilmaydi.",
+      "3) Ekspert xulosasi to‘plangan boshqa dalillar bilan birgalikda baholanadi.",
+      "4) Xulosaga qo‘shilmaslik qarorda yoki ajrimda asoslab berilishi lozim.",
+      "5) Ekspertlar bir xil fikrga kelmagan bo‘lsa, sud ba’zilarining xulosasiga qo‘shilish va boshqalariga qo‘shilmaslik fikrini asoslab berishi lozim."
+     ],
+     "options": [
+      "1, 2, 4",
+      "3, 4, 5",
+      "1, 3, 5",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "187-modda: ekspert xulosasi «boshqa dalillar bilan birgalikda uning ilmiy asoslanganligi va ekspertiza o‘tkazish uchun belgilangan barcha protsessual qoidalarga rioya etilganligi nuqtai nazaridan baholanadi»; «Ekspertning xulosasi surishtiruvchi, tergovchi yoki sud uchun muqarrar dalil kuchiga ega emas. Xulosaga qo‘shilmaslik qarorda yoki ajrimda asoslab berilishi lozim». Shuning uchun 3, 4, 5 to‘g‘ri. 1-fikr xato — muqarrar kuchga ega emas. 2-fikr xato — protsessual qoidalarga rioya etilganligi ham baholanadi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 187-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 187-modda: «Ekspertning xulosasi surishtiruvchi, tergovchi yoki sud uchun muqarrar dalil kuchiga ega emas. Xulosaga qo‘shilmaslik qarorda yoki ajrimda asoslab berilishi lozim»"
+  },
+  {
+   "id": 2035,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; ta’riflar qonun matniga emas, umumiy tasavvurga tayangan («davlat manfaatini himoya — ayblov»). 47, 54, 67, 69-moddalardagi ta’riflar bilan qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 47, 54, 67, 69-moddalari) Jinoyat protsessi ishtirokchisi va uning qonundagi ta’rifini moslashtiring.",
+    "payload": {
+     "left": [
+      "Gumon qilinuvchi",
+      "Jabrlanuvchi",
+      "Mutaxassis",
+      "Ekspert"
+     ],
+     "right": [
+      "Xulosa berish uchun fan, texnika, san’at yoki hunar sohasida maxsus bilimga ega bo‘lgan jismoniy shaxs",
+      "Jinoyat sodir etgani haqida ma’lumotlar bo‘lsa-da, ular ayblanuvchi sifatida jalb qilish uchun yetarli bo‘lmagan shaxs",
+      "Dalillarni topish va mustahkamlashda surishtiruvchi, tergovchi, prokuror va sudga yordam berish uchun chaqiriladigan shaxs",
+      "Jinoyat unga ma’naviy, jismoniy yoki mulkiy zarar yetkazgan deb hisoblash uchun dalillar bo‘lgan shaxs"
+     ]
+    },
+    "answer": {
+     "map": [
+      1,
+      3,
+      2,
+      0
+     ]
+    },
+    "explanation": "47-modda: gumon qilinuvchi — jinoyat sodir etgani to‘g‘risida ma’lumotlar bor bo‘lsa-da, «bu ma’lumotlar uni ishda ayblanuvchi tariqasida ishtirok etishga jalb qilish uchun yetarli bo‘lmagan shaxs». 54-modda: jinoyat shaxsga ma’naviy, jismoniy yoki mulkiy zarar yetkazgan deb hisoblash uchun dalillar bo‘lsa, u jabrlanuvchi deb e’tirof etiladi. 69-modda: mutaxassis dalillarni topish va mustahkamlashda yordam berish uchun chaqiriladi. 67-modda: ekspert — xulosa berish uchun zarur maxsus bilimlarga ega jismoniy shaxs. Mutaxassis xulosa bermaydi, ekspert esa xulosa beradi — ularni farqlash muhim.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 47, 54, 67, 69-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 47-modda: «Gumon qilinuvchi ... bu ma’lumotlar uni ishda ayblanuvchi tariqasida ishtirok etishga jalb qilish uchun yetarli bo‘lmagan shaxsdir»; 67-modda: «Xulosa berish uchun zarur fan, texnika, san’at yoki hunar sohasida maxsus bilimlarga ega bo‘lgan har qanday jismoniy shaxs ekspert sifatida chaqirilishi mumkin»"
+  },
+  {
+   "id": 2051,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; oddiy va oson savol, chalg‘ituvchilar absurd. 409-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 409-moddasi) Prokurorning sud muhokamasidagi ishtirokiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Prokuror birinchi instansiya sudida davlat ayblovini quvvatlaydi.",
+      "2) Prokuror ayblovni o‘zgartirish zarurligi haqidagi fikrini sudga og‘zaki bildirishi kifoya.",
+      "3) Prokuror sudlanuvchiga jazo turi va me’yorini tayinlash to‘g‘risida o‘z fikrini bayon qiladi.",
+      "4) Prokurorning ayblovdan voz kechishi sud tomonidan ishni reabilitatsiya asoslariga ko‘ra tugatishga sabab bo‘ladi.",
+      "5) Prokuror ayblovdan voz kechgan taqdirda ham sud ayblov hukmi chiqarishga haqli."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "409-modda: prokuror «davlat ayblovini quvvatlaydi», «jazo turini va me’yorini tayinlash to‘g‘risida ... o‘z fikrini bayon qiladi»; «Prokurorning ayblovdan voz kechishi sud tomonidan jinoyat ishini reabilitatsiya asoslariga ko‘ra tugatishga sabab bo‘ladi». Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato: prokuror ayblov mazmunini o‘zgartirish yoki undan voz kechish sabablari haqidagi fikrini «sudga yozma ravishda taqdim etishi shart». 5-fikr xato: voz kechish ishni tugatishga olib keladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 409-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 409-modda: «Prokurorning ayblovdan voz kechishi sud tomonidan jinoyat ishini reabilitatsiya asoslariga ko‘ra tugatishga sabab bo‘ladi. Prokuror ... fikrini sudga yozma ravishda taqdim etishi shart»"
+  },
+  {
+   "id": 2052,
+   "action": "rewrite",
+   "reason": "Javob xato/noaniq: «hibsga olingan shaxs 48 soat ichida tergovchiga taqdim etiladi» degan norma JPKda yo‘q; manba ko‘rsatilmagan, 48 soat fakti takrorlanadi. 48-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 48-moddasi) Gumon qilinuvchi ushlanganidan keyin ___ soatdan kechiktirmay so‘roq qilinishini talab qilish huquqiga ega.",
+    "payload": {
+     "options": [
+      "12",
+      "48",
+      "24",
+      "72"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "48-modda: gumon qilinuvchi «ushlanganidan keyin yigirma to‘rt soatdan kechiktirmay so‘roq qilinishini talab qilish» huquqiga ega. 12 soat — ushlab turish haqida prokurorga xabar berish muddati (225-modda), 48 soat — ushlab turishning eng ko‘p muddati (226-modda), 72 soat bu normada yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 48-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 48-modda: «ushlanganidan keyin yigirma to‘rt soatdan kechiktirmay so‘roq qilinishini talab qilish ... huquqiga ega»"
+  },
+  {
+   "id": 2147,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh. 12-moddaga bog‘lab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 12-moddasi) Konstitutsiyaga muvofiq jinoyat ishlari bo‘yicha odil sudlovni kim amalga oshiradi?",
+    "payload": {
+     "options": [
+      "Sud va prokuratura",
+      "Prokuratura va tergov organlari",
+      "Sud va Adliya vazirligi",
+      "Faqat sud"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "12-modda: «O‘zbekiston Respublikasining Konstitutsiyasiga muvofiq jinoyat ishlari bo‘yicha odil sudlovni faqat sud amalga oshiradi». Prokuratura qonunlar ijrosi ustidan nazoratni amalga oshiradi va davlat ayblovini quvvatlaydi (33, 409-moddalar), tergov organlari ishni tergov qiladi, Adliya vazirligi odil sudlovni amalga oshirmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 12-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111460 12-modda: «jinoyat ishlari bo‘yicha odil sudlovni faqat sud amalga oshiradi»"
+  },
+  {
+   "id": 2175,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; «4 bosqich» qonunda belgilanmagan nazariy sxema, «Jazoni o‘tash» — protsess bosqichi emas. 497³-modda (apellyatsiya instansiyalari) bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 497³-moddasi) Qonuniy kuchga kirmagan hukm va u ustidan apellyatsiya shikoyati beriladigan sudni moslashtiring.",
+    "payload": {
+     "left": [
+      "Jinoyat ishlari bo‘yicha tuman (shahar) sudining hukmi",
+      "Hududiy harbiy sudning hukmi",
+      "Samarqand viloyat sudining birinchi instansiya sifatida chiqargan hukmi",
+      "Oliy sudning birinchi instansiya sifatida chiqargan hukmi"
+     ],
+     "right": [
+      "O‘zbekiston Respublikasi Harbiy sudi",
+      "O‘zbekiston Respublikasi Oliy sudining o‘zi",
+      "Qoraqalpog‘iston Respublikasi sudi, viloyat yoki Toshkent shahar sudi",
+      "Samarqand viloyat sudining o‘zi"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "497³-modda: apellyatsiya shikoyati «1) jinoyat ishlari bo‘yicha tuman (shahar) sudlarining hukmi ustidan — Qoraqalpog‘iston Respublikasi sudiga, viloyatlar, Toshkent shahar sudiga; 2) hududiy harbiy sudlarning hukmi ustidan — O‘zbekiston Respublikasi Harbiy sudiga; 3) ... Oliy sudining, ... viloyatlar, Toshkent shahar sudlarining ... hukmlari ustidan — ayni shu sudlarga» beriladi. Shikoyatlar hukm chiqargan sud orqali beriladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 497³-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 497³-modda: «1) jinoyat ishlari bo‘yicha tuman (shahar) sudlarining hukmi ustidan — Qoraqalpog‘iston Respublikasi sudiga, viloyatlar, Toshkent shahar sudiga; 2) hududiy harbiy sudlarning hukmi ustidan — O‘zbekiston Respublikasi Harbiy sudiga; 3) ... — ayni shu sudlarga»"
+  },
+  {
+   "id": 2186,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; ehtiyot choralarini «og‘irlik» bo‘yicha joylashtirish qonunda yo‘q, o‘ng ustunda imlo xatosi («qurol yo‘q, ketma»). 242-modda bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 242-moddasi) Jasur qasddan sodir etilgan, JKda ikki yilgacha ozodlikdan mahrum qilish nazarda tutilgan jinoyatda ayblanmoqda. Unga nisbatan qamoqqa olish qaysi holatda qo‘llanilishi mumkin?",
+    "payload": {
+     "options": [
+      "Ilgari qo‘llanilgan ehtiyot chorasini buzgan bo‘lsa",
+      "Ayblovga rozi bo‘lmay, ko‘rsatuv berishdan bosh tortsa",
+      "Ilgari ma’muriy javobgarlikka tortilgan bo‘lsa",
+      "Jabrlanuvchi qamoqqa olishni talab qilsa"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "242-modda: qamoqqa olish asosan uch yildan ortiq ozodlikdan mahrum qilish nazarda tutilgan qasddan jinoyatlar bo‘yicha qo‘llaniladi. Alohida hollarda, uch yildan ortiq bo‘lmagan jazo nazarda tutilgan qasddan jinoyatlar bo‘yicha, quyidagilardan biri bo‘lsa qo‘llanishi mumkin: ayblanuvchi tergov va suddan yashiringanida; ushlab turilgan gumon qilinuvchining shaxsi aniqlanmaganida; «ilgari qo‘llanilgan ehtiyot chorasi ayblanuvchi, sudlanuvchi tomonidan buzilganida»; O‘zbekistonda doimiy yashash joyi bo‘lmaganida; jinoyat jazoni o‘tash davrida sodir etilganida. B — ko‘rsatuvdan bosh tortish ayblanuvchining huquqi (46-modda); C va D bu ro‘yxatda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 242-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 242-modda: «Alohida hollarda qamoqqa olish tarzidagi ehtiyot chorasi uch yildan ortiq bo‘lmagan muddatga ... qasddan sodir etilgan jinoyatlarga doir ... quyidagi holatlardan biri mavjud bo‘lgan taqdirda: ... ilgari qo‘llanilgan ehtiyot chorasi ayblanuvchi, sudlanuvchi tomonidan buzilganida»"
+  },
+  {
+   "id": 2191,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; variantlar bir xil shaklda emas («tergov boshida majbur, keyin emas»), kalit so‘z stemdan bilinadi. 116-modda bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 116-moddasi) Tergovchi o‘g‘irlikda ayblanayotgan Aziz Karimovning turmush o‘rtog‘i Malikani Azizga taalluqli holatlar yuzasidan guvoh sifatida so‘roq qilmoqchi. Malikani qanday shartda so‘roq qilish mumkin?",
+    "payload": {
+     "options": [
+      "Faqat prokurorning sanksiyasi bilan",
+      "Faqat Azizning himoyachisi roziligi bilan",
+      "Faqat sud ajrimi asosida",
+      "Faqat Malikaning o‘z roziligi bilan"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "116-modda: «Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yaqin qarindoshlari gumon qilinuvchiga, ayblanuvchiga taalluqli holatlar haqida guvoh yoki jabrlanuvchi tariqasida faqat o‘zlarining roziliklari bilan so‘roq qilinishlari mumkin». Turmush o‘rtog‘i yaqin qarindosh hisoblanadi. Bu norma Konstitutsiyaning 28-moddasidagi «Hech kim o‘ziga va yaqin qarindoshlariga qarshi guvohlik berishga majbur emas» qoidasini amalga oshiradi. Prokuror, himoyachi yoki sud ruxsati bu yerda talab qilinmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 116-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 116-modda: «Gumon qilinuvchining, ayblanuvchining, sudlanuvchining yaqin qarindoshlari ... faqat o‘zlarining roziliklari bilan so‘roq qilinishlari mumkin»"
+  },
+  {
+   "id": 2212,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; 1971-savol bilan takror (ekspert xulosasi). 95-moddaga (dalillarga baho berish) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 95-moddasi) Dalillarga baho berishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Dalillarga faqat sud baho beradi, tergovchi ularni baholamaydi.",
+      "2) Surishtiruvchi, tergovchi, prokuror va sud dalillarga o‘zlarining ichki ishonchlari bo‘yicha baho beradilar.",
+      "3) Tekshiruv natijasida haqiqatga muvofiq ekanligi aniqlangan dalillar maqbul deb hisoblanadi.",
+      "4) Har bir dalil ishga aloqadorligi, maqbulligi va ishonchliligi nuqtai nazaridan baholanishi lozim.",
+      "5) Belgilangan tartibda to‘plangan va Kodeksning 88, 90, 92–94-moddalaridagi shartlarga mos dalillar maqbul deb e’tirof etiladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "2, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "95-modda: surishtiruvchi, tergovchi, prokuror va sud «qonunga va huquqiy ongga amal qilib o‘zlarining ichki ishonchlari bo‘yicha dalillarga baho beradilar. Har bir dalil ishga aloqadorligi, maqbulligi va ishonchliligi nuqtai nazaridan baholanishi lozim». Belgilangan tartibda to‘plangan va 88, 90, 92–94-moddalar shartlariga mos dalillar maqbul hisoblanadi. Demak, 2, 4, 5 to‘g‘ri. 1-fikr xato — baholovchilar qatorida tergovchi ham bor. 3-fikr xato — haqiqatga muvofiqligi aniqlangan dalillar «ishonchli» deb hisoblanadi, «maqbul» emas.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 95-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 95-modda: «Har bir dalil ishga aloqadorligi, maqbulligi va ishonchliligi nuqtai nazaridan baholanishi lozim. ... Tekshiruv natijasida haqiqatga muvofiq ekanligi aniqlangan dalillar ishonchli deb hisoblanadi»"
+  },
+  {
+   "id": 2318,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa; «Prokuror hal qiladi», «Ha, majbur» kabi chalg‘ituvchilar zaif, fakt 2191 bilan yaqin. 66-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 66-moddasi) Guvohning huquq va majburiyatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Guvoh ish bo‘yicha o‘ziga ma’lum holatlarni so‘roq qiluvchining ruxsatisiz ham oshkor etishga haqli.",
+      "2) Guvoh advokatning yuridik yordamidan foydalanish huquqiga ega.",
+      "3) Guvoh uzrsiz sabab bilan kelmasa, majburiy olib kelinishi mumkin emas.",
+      "4) Guvoh o‘ziga va yaqin qarindoshlariga qarshi ko‘rsatuv bermaslik huquqiga ega.",
+      "5) Guvoh ko‘rsatuvlarini o‘z qo‘li bilan yozib berishga haqli."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "66-modda: guvoh «advokatning yuridik yordamidan foydalanish», «ko‘rsatuvlarini o‘z qo‘li bilan yozib berish», «o‘ziga va yaqin qarindoshlariga qarshi ko‘rsatuv bermaslik» huquqiga ega. Shuning uchun 2, 4, 5 to‘g‘ri. 1-fikr xato: guvoh ish bo‘yicha o‘ziga ma’lum holatlarni «so‘roq qiluvchining ruxsatisiz oshkor etmasligi» shart. 3-fikr xato: uzrsiz kelmagan guvoh 261–264-moddalar tartibida majburiy olib kelinishi mumkin.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 66-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 66-modda: «Guvoh: advokatning yuridik yordamidan foydalanish; ... ko‘rsatuvlarini o‘z qo‘li bilan yozib berish; o‘ziga va yaqin qarindoshlariga qarshi ko‘rsatuv bermaslik ... huquqiga ega»"
+  },
+  {
+   "id": 2327,
+   "action": "rewrite",
+   "reason": "Izohda 1-modda ko‘rsatilgan, lekin maqsad/vazifalar 2-moddada; manba qavsi yo‘q, 2392 bilan takror mavzu. 2-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 2-moddasi) Jinoyat-protsessual qonunchiligining vazifalariga quyidagilardan qaysilari KIRADI?",
+    "payload": {
+     "statements": [
+      "1) Jinoyat va jazo turlarini belgilash",
+      "2) Jinoyatlarni tez va to‘la ochish",
+      "3) Jinoyat sodir etgan har bir shaxsga adolatli jazo berilishini ta’minlash",
+      "4) Sudlarni tashkil etish va sudyalarni tayinlash tartibini belgilash",
+      "5) Aybi bo‘lmagan hech bir shaxs javobgarlikka tortilmasligi va hukm qilinmasligi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "2-modda: vazifalar «jinoyatlarni tez va to‘la ochishdan, jinoyat sodir etgan har bir shaxsga adolatli jazo berilishi hamda aybi bo‘lmagan hech bir shaxs javobgarlikka tortilmasligi va hukm qilinmasligi uchun aybdorlarni fosh etishdan hamda qonunning to‘g‘ri tatbiq etilishini ta’minlashdan iboratdir». Demak, 2, 3, 5 to‘g‘ri. Jinoyat va jazo turlarini belgilash — Jinoyat kodeksining vazifasi; sudlarni tashkil etish — «Sudlar to‘g‘risida»gi qonun predmeti.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 2-modda: «Jinoyat-protsessual qonunchiligining vazifalari jinoyatlarni tez va to‘la ochishdan, jinoyat sodir etgan har bir shaxsga adolatli jazo berilishi hamda aybi bo‘lmagan hech bir shaxs javobgarlikka tortilmasligi va hukm qilinmasligi uchun aybdorlarni fosh etishdan ... iboratdir»"
+  },
+  {
+   "id": 2385,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, ikki savol bitta stemda («qaysi va qanday tartibda»), izoh qisqa. 243-modda bo‘yicha aniq savolga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 243-moddasi) Dastlabki tergov davomida qamoqqa olish tarzidagi ehtiyot chorasini qo‘llash to‘g‘risidagi iltimosnomani kim ko‘rib chiqadi?",
+    "payload": {
+     "options": [
+      "Viloyat prokurori yoki uning o‘rinbosari",
+      "Tuman (shahar) sudining tergov sudyasi",
+      "Tergov bo‘limining boshlig‘i",
+      "Ichki ishlar organining boshlig‘i"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "243-modda: iltimosnoma «jinoyat sodir etilgan yoki surishtiruv, dastlabki tergov yuritilayotgan joydagi jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan» ko‘rib chiqiladi. Prokuror (yoki uning roziligi bilan tergovchi) faqat iltimosnoma qo‘zg‘atadi va materiallarni sudga yuboradi; tergov bo‘limi va ichki ishlar organi boshliqlari bu masalani hal qilmaydi. Konstitutsiyaning 27-moddasiga ko‘ra qamoqqa olishga faqat sud qaroriga ko‘ra yo‘l qo‘yiladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 243-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 243-modda: «Qamoqqa olish ... to‘g‘risidagi iltimosnoma ... jinoyat ishlari bo‘yicha tuman (shahar) sudining tergov sudyasi tomonidan ... ko‘rib chiqiladi»"
+  },
+  {
+   "id": 2392,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; chalg‘ituvchilar boshqa kodekslar (FPK, MK, MJtK) — juda oson. 1-moddaga bog‘lab qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 1-moddasi) Kodeksda belgilangan jinoyat ishlarini yuritish tartibi kimlar uchun yagona va majburiy hisoblanadi?",
+    "payload": {
+     "options": [
+      "Barcha sudlar, prokuratura, tergov, surishtiruv organlari, advokatura va fuqarolar uchun",
+      "Faqat sudlar va prokuratura organlari uchun, advokatura va fuqarolar bundan mustasno",
+      "Faqat tergov va surishtiruv organlari uchun, sudlar o‘z reglamentiga amal qiladi",
+      "Faqat davlat organlari uchun, advokatlar va fuqarolar uchun tavsiyaviy xususiyatga ega"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "1-modda: «Jinoyat ishlarini yuritishning ushbu Kodeksda belgilangan tartibi barcha sudlar, prokuratura, tergov, surishtiruv organlari, advokatura, shuningdek fuqarolar uchun yagona hamda majburiydir». Shu sababli advokatura va fuqarolarni istisno qiluvchi B va D, sudlarni chiqarib tashlovchi C variantlar xato. O‘zbekiston hududida jinoyat ishlarini yuritish tartibi Jinoyat-protsessual kodeksi bilan belgilanadi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111460 1-modda: «Jinoyat ishlarini yuritishning ushbu Kodeksda belgilangan tartibi barcha sudlar, prokuratura, tergov, surishtiruv organlari, advokatura, shuningdek fuqarolar uchun yagona hamda majburiydir»"
+  },
+  {
+   "id": 2410,
+   "action": "rewrite",
+   "reason": "Javob noaniq: «tezlashtirilgan yuritish, psixolog ishtiroki» 550-moddada yo‘q; to‘g‘ri variant eng uzun. 548-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 548-moddasi) Voyaga yetmaganlarning jinoyatlari haqidagi ishlar bo‘yicha qo‘shimcha ravishda qaysi holatlar isbotlanishi lozim?",
+    "payload": {
+     "statements": [
+      "1) Voyaga yetmagan ayblanuvchining aniq yoshi (tug‘ilgan yili, oyi, kuni)",
+      "2) Ota-onasining mulkiy ahvoli va daromadlari",
+      "3) Uning turmush va tarbiyalanish sharoitlari",
+      "4) Katta yoshli dalolatchilar va boshqa ishtirokchilarning bor yoki yo‘qligi",
+      "5) Maktabdagi o‘zlashtirish ko‘rsatkichlari"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "548-modda: 82–84-moddalardagi holatlardan tashqari «1) voyaga yetmagan ayblanuvchining aniq yoshi (tug‘ilgan yili, oyi, kuni); 2) voyaga yetmaganning shaxsiga xos xususiyatlar va uning salomatligi holati; 3) uning turmush va tarbiyalanish sharoitlari; 4) katta yoshli dalolatchilar va boshqa ishtirokchilarning bor yoki yo‘qligi» isbotlanadi. Demak, 1, 3, 4 to‘g‘ri. Ota-onaning mulkiy ahvoli va maktabdagi baholar bu ro‘yxatda alohida isbotlanadigan holat sifatida ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 548-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 548-modda: «1) voyaga yetmagan ayblanuvchining aniq yoshi (tug‘ilgan yili, oyi, kuni); 2) ... 3) uning turmush va tarbiyalanish sharoitlari; 4) katta yoshli dalolatchilar va boshqa ishtirokchilarning bor yoki yo‘qligi»"
+  },
+  {
+   "id": 2494,
+   "action": "rewrite",
+   "reason": "Javob xato: «hibsga olingan shaxs 48 soat ichida tergovchiga ko‘rsatiladi» degan norma JPKda yo‘q; 48 soat fakti 1931 bilan takrorlanadi. 52-moddaga (himoyachidan voz kechish) ko‘chirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 52-moddasi) 16 yoshli Sardor talonchilikda ayblanmoqda. Birinchi so‘roqdan oldin u yozma ravishda himoyachidan voz kechishini bildirdi. Tergovchi qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "Voz kechish videoyozuv orqali qayd etilsa, uni qabul qiladi",
+      "Qonuniy vakil rozi bo‘lsa, voz kechishni qabul qiladi",
+      "Voz kechishni qabul qilmay, advokat ishtirokini ta’minlaydi",
+      "Prokuror sanksiyasi bilan voz kechishni qabul qiladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "52-modda: «Ushbu Kodeks 51-moddasi birinchi qismining 1–4, 8, 8.3, 8.4 va 9-bandlarida nazarda tutilgan hollarda himoyachidan voz kechishga yo‘l qo‘yilmaydi». 51-moddaning 1-bandi — voyaga yetmaganlarning ishi. Shu sababli voz kechish videoyozuvga olinsa ham, qonuniy vakil yoki prokuror rozi bo‘lsa ham qabul qilinmaydi; 550-moddaga ko‘ra tergovchi himoyachi ishtirokini o‘z tashabbusi bilan ta’minlashga majbur.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 52-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 52-modda: «Ushbu Kodeks 51-moddasi birinchi qismining 1 — 4, 8, 8.3, 8.4 va 9-bandlarida nazarda tutilgan hollarda himoyachidan voz kechishga yo‘l qo‘yilmaydi»"
+  },
+  {
+   "id": 2495,
+   "action": "rewrite",
+   "reason": "Izohda eskirgan modda (485) ko‘rsatilgan, stemda manba yo‘q; apellyatsiya 10 kun fakti 2628 bilan takrorlanadi. 502-moddaga ko‘chirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 502-moddasi) Hukm chiqargan sud talablarni bajarib, ishni kassatsiya shikoyatlari va ularga doir e’tirozlar bilan birga ___ muddatda kassatsiya instansiyasi sudiga yuboradi.",
+    "payload": {
+     "options": [
+      "o‘n kunlik",
+      "bir oylik",
+      "uch oylik",
+      "yigirma kunlik"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "502-modda: hukm chiqargan sud «bir oylik muddatda ishni shikoyatlar (protestlar) va ularga doir e’tirozlar ... bilan birga kassatsiya instansiyasi sudiga yuboradi». Bu muddat alohida hollarda yuqori sud raisi yoki o‘rinbosari tomonidan «ko‘pi bilan yigirma kunga» uzaytirilishi mumkin — yigirma kun asosiy muddat emas. O‘n kun — apellyatsiya shikoyati berish muddati (497⁴-modda), uch oy bu normada yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 502-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 502-modda: «bir oylik muddatda ishni shikoyatlar (protestlar) ... bilan birga kassatsiya instansiyasi sudiga yuboradi. Mazkur muddat ... ko‘pi bilan yigirma kunga uzaytirilishi mumkin»"
+  },
+  {
+   "id": 2595,
+   "action": "rewrite",
+   "reason": "«Habeas corpus 2008-yildan joriy etilgan» degan da’vo stemga asossiz kiritilgan, manba yo‘q. JPK 18-moddasiga bog‘lab qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 18-moddasi) Hech kim ___ qaroriga asoslanmagan holda hibsga olinishi yoki qamoqda saqlanishi mumkin emas.",
+    "payload": {
+     "options": [
+      "prokuror",
+      "tergovchi",
+      "surishtiruvchi",
+      "sud"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "18-modda: «Hech kim sud qaroriga asoslanmagan holda hibsga olinishi yoki qamoqda saqlanishi mumkin emas». Sud va prokuror qonunga xilof ravishda ozodlikdan mahrum etilgan har qanday shaxsni darhol ozod qilishi shart. Prokuror, tergovchi va surishtiruvchi qamoqqa olish haqida faqat iltimosnoma qo‘zg‘atishi mumkin (243-modda). Konstitutsiyaning 27-moddasi ham shuni belgilaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/111460 18-modda: «Hech kim sud qaroriga asoslanmagan holda hibsga olinishi yoki qamoqda saqlanishi mumkin emas»"
+  },
+  {
+   "id": 2600,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; to‘g‘ri javob eng uzun, «shohidlar» atamasi qonunda yo‘q. 26-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 26-moddasi) Dalillarni bevosita va og‘zaki usulda tekshirish prinsipiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Sud faqat sud majlisida tekshirilgan dalillarga asoslanib hukm chiqaradi.",
+      "2) Bevosita tekshirish qoidasidan chetga chiqishga hech qanday holda yo‘l qo‘yilmaydi.",
+      "3) Dastlabki tergov bayonnomalari sud majlisida o‘qib eshittirilmasdan ham hukmga asos bo‘la oladi.",
+      "4) Surishtiruvchi, tergovchi, prokuror va sud dalillarni bevosita tekshirishlari shart.",
+      "5) Bevosita tekshirish so‘roq qilish, ekspert xulosalarini eshitish va dalillarni ko‘zdan kechirishni o‘z ichiga oladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 4, 5",
+      "2, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "26-modda: surishtiruvchi, tergovchi, prokuror va sud «dalillarni bevosita tekshirishlari: ... so‘roq qilishlari, ekspert xulosalarini eshitishlari, dalillarni ko‘zdan kechirishlari, bayonnoma va boshqa hujjatlarni o‘qib eshittirishlari shart»; «Sud faqat sud majlisida tekshirilgan dalillarga asoslanib hukm chiqaradi». Demak, 1, 4, 5 to‘g‘ri. 2-fikr xato: Kodeksda nazarda tutilgan «alohida hollardagina» chetga chiqishga yo‘l qo‘yiladi. 3-fikr xato: sud majlisida tekshirilmagan bayonnoma hukmga asos bo‘lmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 26-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 26-modda: «Sud faqat sud majlisida tekshirilgan dalillarga asoslanib hukm chiqaradi»"
+  },
+  {
+   "id": 2628,
+   "action": "rewrite",
+   "reason": "Izohda eskirgan modda (485) ko‘rsatilgan, stemda manba yo‘q; 2495 bilan takror fakt (10 kun). 497⁴-modda bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 497⁴-moddasi) Tuman sudi 2026-yil 12-mayda hukm e’lon qildi. Mahkum Aziz Karimovga hukm matni 15-mayda topshirildi. Aziz uchun apellyatsiya shikoyati berish muddati qaysi kundan hisoblanadi?",
+    "payload": {
+     "options": [
+      "Hukm e’lon qilingan 12-maydan",
+      "Hukm qonuniy kuchga kirgan kundan",
+      "Ko‘chirma nusxa topshirilgan 15-maydan",
+      "Ish apellyatsiya sudiga kelgan kundan"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "497⁴-modda: apellyatsiya shikoyati va protestlari «hukm e’lon qilingan kundan e’tiboran o‘n sutka ichida, mahkum, oqlangan shaxs, jabrlanuvchi tomonidan esa ularga hukmning ko‘chirma nusxasi topshirilgan kundan e’tiboran shu muddat ichida berilishi mumkin». Aziz mahkum bo‘lgani uchun muddat 15-maydan boshlanadi. 12-may prokuror va boshqa taraflar uchun boshlanish sanasi. Qonuniy kuchga kirgan hukm ustidan apellyatsiya emas, kassatsiya shikoyati beriladi; muddat o‘tgach berilgan shikoyat oqibatsiz qoldiriladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 497⁴-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 497⁴-modda: «Apellyatsiya shikoyati va protestlari hukm e’lon qilingan kundan e’tiboran o‘n sutka ichida, mahkum, oqlangan shaxs, jabrlanuvchi tomonidan esa ularga hukmning ko‘chirma nusxasi topshirilgan kundan e’tiboran shu muddat ichida berilishi mumkin»"
+  },
+  {
+   "id": 2716,
+   "action": "rewrite",
+   "reason": "Faktga tayangan sana savoli («2017-yildan») tekshirib bo‘lmaydi va noto‘g‘ri: 64¹-bob (586¹-modda) 2021-yil 18-fevraldagi O‘RQ-675-son Qonun bilan kiritilgan. Kelishuv shartlari bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 586¹-moddasi) Ayb iqrorligi to‘g‘risidagi kelishuvga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Kelishuv gumon qilinuvchi yoki ayblanuvchining iltimosnomasiga asosan nazorat qiluvchi prokuror bilan tuziladi.",
+      "2) Kelishuv o‘ta og‘ir jinoyatlar bo‘yicha ham tuzilishi mumkin.",
+      "3) Iltimosnoma ixtiyoriy ravishda va himoyachi bilan maslahatlashuvdan keyin berilgan bo‘lishi kerak.",
+      "4) Tibbiy yo‘sindagi majburlov choralarini qo‘llash uchun asoslar mavjud bo‘lsa, kelishuv tuzilmaydi.",
+      "5) Kelishuv faqat sud muhokamasi bosqichida tuziladi."
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "586¹-modda: kelishuv gumon qilinuvchi yoki ayblanuvchining iltimosnomasiga asosan «nazorat qiluvchi prokuror bilan ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan va og‘ir jinoyatlar bo‘yicha» tuziladi; iltimosnoma «ixtiyoriy ravishda va ishda ishtirok etayotgan himoyachi bilan maslahatlashuvlar o‘tkazilganidan keyin» berilishi kerak; tibbiy majburlov choralari uchun asoslar bo‘lsa, kelishuv tuzilmaydi. Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato — o‘ta og‘ir jinoyatlar ro‘yxatda yo‘q. 5-fikr xato — 586²-moddaga ko‘ra iltimosnoma surishtiruv va dastlabki tergovning istalgan bosqichida beriladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 586¹-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 586¹-modda: «... nazorat qiluvchi prokuror bilan ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir bo‘lmagan va og‘ir jinoyatlar bo‘yicha tuziladigan kelishuvdir»"
+  },
+  {
+   "id": 2871,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; juftliklarda eski Konstitutsiya moddalari (25, 26) ko‘rsatilgan — 2023-yilgi Konstitutsiyada raqamlar boshqa. JPK prinsiplari bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 23–26-moddalari) Jinoyat protsessi prinsipi va uni mustahkamlagan moddani moslashtiring.",
+    "payload": {
+     "left": [
+      "Aybsizlik prezumpsiyasi",
+      "Gumon qilinuvchi, ayblanuvchi va sudlanuvchini himoyalanish huquqi bilan ta’minlash",
+      "Sudda ishlarni yuritishda tortishuv",
+      "Dalillarni bevosita va og‘zaki usulda tekshirish"
+     ],
+     "right": [
+      "25-modda",
+      "26-modda",
+      "23-modda",
+      "24-modda"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "JPK prinsiplari bobida: 23-modda — «Aybsizlik prezumpsiyasi»; 24-modda — «Gumon qilinuvchi, ayblanuvchi va sudlanuvchini himoyalanish huquqi bilan ta’minlash»; 25-modda — «Sudda ishlarni yuritishda tortishuv»; 26-modda — «Dalillarni bevosita va og‘zaki usulda tekshirish». Konstitutsiyada aybsizlik prezumpsiyasi 28-moddada, malakali yuridik yordam huquqi 29-moddada mustahkamlangan.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 23–26-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 JPK 23-modda «Aybsizlik prezumpsiyasi», 24-modda «...himoyalanish huquqi bilan ta’minlash», 25-modda «Sudda ishlarni yuritishda tortishuv», 26-modda «Dalillarni bevosita va og‘zaki usulda tekshirish»"
+  },
+  {
+   "id": 2920,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; «hibsga olingan daqiqadan» iborasi qonun matniga aniq mos emas. 49-modda bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 49-moddasi) Shaxs ushlangan holatda himoyachining ishda ishtirok etishiga qaysi paytdan boshlab ruxsat etiladi?",
+    "payload": {
+     "options": [
+      "Harakatlanish erkinligi amalda cheklangan paytdan",
+      "Ushlab turish bayonnomasi to‘liq tuzilgan paytdan",
+      "Unga rasman ayblov e’lon qilingan paytdan",
+      "Birinchi so‘roq to‘liq yakunlangan paytdan"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "49-modda: «Himoyachining ishda ishtirok etishiga jinoyat protsessining har qanday bosqichida, shaxs ushlanganida esa uning harakatlanish erkinligiga bo‘lgan huquqi amalda cheklangan paytdan boshlab ruxsat etiladi». Bayonnoma tuzilishi va ayblov e’lon qilinishi keyinroq bo‘ladi, shuning uchun B va C noto‘g‘ri. D xato: 230-moddaga ko‘ra himoyachi bilan birinchi xoli uchrashuvga birinchi so‘roqqacha ruxsat beriladi.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 49-modda: «shaxs ushlanganida esa uning harakatlanish erkinligiga bo‘lgan huquqi amalda cheklangan paytdan boshlab ruxsat etiladi»"
+  },
+  {
+   "id": 2948,
+   "action": "rewrite",
+   "reason": "Javob bahsli: JPKda «7 bosqich» belgilanmagan, ro‘yxat muallif talqini; stemda manba yo‘q. 497²-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 497²-moddasi) Qonuniy kuchga kirmagan hukm ustidan apellyatsiya tartibida shikoyat berish (protest bildirish) huquqiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Mahkum, uning himoyachisi va qonuniy vakili shikoyat berishga haqli.",
+      "2) Fuqaroviy da’vogar hukmning to‘liq hajmi ustidan shikoyat berishga haqli.",
+      "3) Prokuror va uning o‘rinbosari protest bildirishga haqli.",
+      "4) Ishda taraf bo‘lmagan shaxslar hukm ustidan apellyatsiya shikoyati bera olmaydi.",
+      "5) Oqlangan shaxs hukmning oqlash sabablari va asoslariga doir qismi ustidan shikoyat berishga haqli."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "497²-modda: «Mahkum, uning himoyachisi, qonuniy vakili, shuningdek jabrlanuvchi, uning vakili ... shikoyat berishga, prokuror va uning o‘rinbosari esa, protest bildirishga haqlidir»; oqlangan shaxs, uning himoyachisi va qonuniy vakili hukmning oqlash sabablari va asoslariga doir qismi ustidan shikoyat berishga haqli. Demak, 1, 3, 5 to‘g‘ri. 2-fikr xato — fuqaroviy da’vogar faqat hukmning fuqaroviy da’voga daxldor qismi ustidan shikoyat beradi. 4-fikr xato — ishda taraf bo‘lmagan shaxslar ham hukmning o‘z huquq va manfaatlariga daxldor qismi ustidan shikoyat berishga haqli.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 497²-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 497²-modda: «Ishda taraf bo‘lmagan shaxslar ham sud hukmining o‘z huquqlari va qonuniy manfaatlariga daxldor qismi ustidan apellyatsiya tartibida shikoyat berishga haqlidir»"
+  },
+  {
+   "id": 2961,
+   "action": "rewrite",
+   "reason": "Javob xato: amaldagi (2023-yil) Konstitutsiyada aybsizlik prezumpsiyasi 26-moddada emas, 28-moddada. Stemda manba yo‘q. JPK 23-moddasi matni bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 23-moddasi) Agar shaxsning o‘z aybini tan olganligi unga qarshi ___ dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas.",
+    "payload": {
+     "options": [
+      "asosiy",
+      "birlamchi",
+      "yagona",
+      "bevosita"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "23-modda (aybsizlik prezumpsiyasi): «Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas». Demak, iqror boshqa dalillar bilan tasdiqlanishi kerak. Shu modda bo‘yicha gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin. Xuddi shu qoida Konstitutsiyaning 28-moddasida ham mustahkamlangan.",
+    "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 23-modda: «Agar shaxsning o‘z aybini tan olganligi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi yoki jazoga tortilishi mumkin emas»"
+  },
+  {
+   "id": 30,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; izoh qonunga mos emas («1 yil ichida ijro etilmasa» — 330-moddada uch oy). 37-modda bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 37-moddasi) Aziz 10 sutkalik ma’muriy qamoqqa olindi, jazoni o‘tash muddati 2025-yil 15-aprelda tugadi. Aziz yangi ma’muriy huquqbuzarlik sodir etmasa, qaysi sanadan boshlab ma’muriy jazoga tortilmagan deb hisoblanadi?",
+    "payload": {
+     "options": [
+      "2025-yil 15-oktabrdan",
+      "2026-yil 15-apreldan",
+      "2027-yil 15-apreldan",
+      "2026-yil 5-apreldan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "37-modda: «Basharti ma’muriy jazoga tortilgan shaxs shu jazoni o‘tash muddati tugagan kundan boshlab bir yil mobaynida yangi ma’muriy huquqbuzarlik sodir etmagan bo‘lsa, mazkur shaxs ma’muriy jazoga tortilmagan deb hisoblanadi». Muddat qamoq tugagan 2025-yil 15-apreldan hisoblanadi, demak 2026-yil 15-aprel. Olti oy yoki ikki yil qonunda yo‘q; 2026-yil 5-aprel hisobni jazo tayinlangan kundan boshlashga asoslangan — bu xato.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 37-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/uz/docs/97664 37-modda: «shu jazoni o‘tash muddati tugagan kundan boshlab bir yil mobaynida yangi ma’muriy huquqbuzarlik sodir etmagan bo‘lsa, mazkur shaxs ma’muriy jazoga tortilmagan deb hisoblanadi»"
+  },
+  {
+   "id": 58,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; oddiy «ha/yo‘q» savol, chalg‘ituvchilar absurd. 10–12-moddalar bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 10–12-moddalari) Ma’muriy huquqbuzarlik tushunchasi va ayb shakllariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ma’muriy huquqbuzarlik faqat harakat orqali sodir etiladi, harakatsizlik huquqbuzarlik hisoblanmaydi.",
+      "2) Ma’muriy huquqbuzarlik — aybli (qasddan yoki ehtiyotsizlik orqasida) sodir etilgan g‘ayrihuquqiy qilmish.",
+      "3) Zararli oqibatlarni oldindan ko‘ra bilib, kaltabinlik bilan ularning oldini olish mumkin deb o‘ylash qasd shakli hisoblanadi.",
+      "4) Ma’muriy javobgarlik huquqbuzarlik o‘z xususiyatiga ko‘ra jinoiy javobgarlikka sabab bo‘lmagan taqdirda amalga oshiriladi.",
+      "5) Zararli oqibatlarning kelib chiqishiga ongli ravishda yo‘l qo‘yish qasddan sodir etish hisoblanadi."
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "2, 4, 5",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "10-modda: ma’muriy huquqbuzarlik — «g‘ayrihuquqiy, aybli (qasddan yoki ehtiyotsizlik orqasida) sodir etilgan harakat yoki harakatsizlik»; javobgarlik huquqbuzarlik «jinoiy javobgarlikka tortishga sabab bo‘lmagan taqdirda» amalga oshiriladi. 11-modda: oqibatlarning kelib chiqishiga «ongli ravishda yo‘l qo‘ygan» bo‘lsa — qasd. Demak, 2, 4, 5 to‘g‘ri. 1-fikr xato — harakatsizlik ham huquqbuzarlik. 3-fikr xato — 12-moddaga ko‘ra kaltabinlik ehtiyotsizlik shaklidir. Ayb bo‘lmasa, ma’muriy huquqbuzarlik tarkibi ham bo‘lmaydi.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 10–12-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/uz/docs/97664 10-modda: «... g‘ayrihuquqiy, aybli (qasddan yoki ehtiyotsizlik orqasida) sodir etilgan harakat yoki harakatsizlik tushuniladi»; 12-modda: «... kaltabinlik bilan ularning oldini olish mumkin deb o‘ylagan bo‘lsa ... ehtiyotsizlik orqasida sodir etilgan deb hisoblanadi»"
+  },
+  {
+   "id": 62,
+   "action": "rewrite",
+   "reason": "Izohda noto‘g‘ri modda (14-modda — voyaga yetmaganlar; mansabdorlar 15-moddada), «kuchaytirilgan javobgarlik» atamasi qonunda yo‘q. 25-modda (jarima miqdorlari) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 25-moddasi) Jarima tarzidagi ma’muriy jazoga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Jarima — ma’muriy huquqbuzarlik sodir etishda aybdor shaxsdan davlat hisobiga pul undirish.",
+      "2) Mansabdor shaxslarga solinadigan jarimaning eng kam miqdori bazaviy hisoblash miqdorining o‘ndan bir qismidan kam bo‘lmasligi kerak.",
+      "3) Fuqarolarga solinadigan jarimaning eng kam miqdori bazaviy hisoblash miqdorining o‘ndan bir qismidan kam bo‘lmasligi kerak.",
+      "4) Davom etayotgan huquqbuzarlik uchun jarima huquqbuzarlik boshlangan vaqtdagi bazaviy hisoblash miqdoridan kelib chiqib belgilanadi.",
+      "5) Ba’zi huquqbuzarliklar uchun bazaviy hisoblash miqdorining to‘rt yuz ellik baravarigacha jarima solinishi mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 2, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "25-modda: «Jarima ma’muriy huquqbuzarlik sodir etishda aybdor shaxsdan davlat hisobiga pul undirishdir»; eng kam miqdor fuqarolar uchun BHMning «ellikdan bir qismidan», mansabdor shaxslar uchun «o‘ndan bir qismidan» kam bo‘lmasligi kerak; «Ba’zi huquqbuzarliklar uchun bazaviy hisoblash miqdorining to‘rt yuz ellik baravarigacha miqdorda jarima solinishi mumkin». Demak, 1, 2, 5 to‘g‘ri. 3-fikr xato — fuqarolar uchun ellikdan bir qism. 4-fikr xato — davom etayotgan huquqbuzarlik uchun u «aniqlangan vaqtdagi» BHM olinadi.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/uz/docs/97664 25-modda: «Fuqarolarga solinadigan jarimaning eng kam miqdori bazaviy hisoblash miqdorining ellikdan bir qismidan, mansabdor shaxslarga esa — o‘ndan bir qismidan kam bo‘lmasligi kerak»"
+  },
+  {
+   "id": 81,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; «preduprejdeniye» ruscha atama, javob qonunga aniq mos emas. 24¹-modda bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 24¹-moddasi) Ma’muriy ogohlantirish jazo chorasiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Ma’muriy ogohlantirish huquqbuzarga rasmiy tanbeh berishdan iborat.",
+      "2) Ma’muriy ogohlantirishni faqat jinoyat ishlari bo‘yicha sud qo‘llaydi.",
+      "3) Ma’muriy ogohlantirish yozma (elektron) ravishda qo‘llaniladi.",
+      "4) Ayni bir shaxsga nisbatan bir yil davomida bir martadan ortiq qo‘llanilishi mumkin emas.",
+      "5) Ma’muriy ogohlantirish og‘zaki tarzda ham e’lon qilinishi mumkin."
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "24¹-modda: ma’muriy ogohlantirish vakolatli organ (mansabdor shaxs) tomonidan huquqbuzarni ogohlantirgan holda «unga rasmiy tanbeh berishdan iboratdir»; «Ma’muriy ogohlantirish yozma (elektron) ravishda qo‘llaniladi»; «ayni bir shaxsga nisbatan bir yil davomida bir martadan ortiq qo‘llanilishi mumkin emas». Demak, 1, 3, 4 to‘g‘ri. 2-fikr xato — uni jazo qo‘llashga vakolatli organ (mansabdor shaxs) qo‘llaydi. 5-fikr xato — faqat yozma (elektron) shakl.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 24¹-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/uz/docs/97664 24¹-modda: «Ma’muriy ogohlantirish yozma (elektron) ravishda qo‘llaniladi. ... ayni bir shaxsga nisbatan bir yil davomida bir martadan ortiq qo‘llanilishi mumkin emas»"
+  },
+  {
+   "id": 219,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, «21» varianti absurd. 13-modda matni bilan qayta yozildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 13-moddasi) Ma’muriy huquqbuzarlik sodir etgan paytda ___ yoshga to‘lgan shaxslar, agar Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy javobgarlikka tortiladi.",
+    "payload": {
+     "options": [
+      "o‘n to‘rt",
+      "o‘n sakkiz",
+      "o‘n besh",
+      "o‘n olti"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "13-modda: «Ma’muriy huquqbuzarlik sodir etgan paytda o‘n olti yoshga to‘lgan shaxslar, agar ushbu Kodeksda boshqacha qoida nazarda tutilmagan bo‘lsa, ma’muriy javobgarlikka tortiladi». 14-moddaga ko‘ra 16 yoshdan 18 yoshgacha bo‘lgan shaxslarga asosan bolalar masalalari bo‘yicha komissiyalar to‘g‘risidagi nizomdagi choralar qo‘llaniladi. 14 yosh — jinoiy javobgarlikning ayrim jinoyatlar uchun yoshi; 18 yosh — voyaga yetish yoshi.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/uz/docs/97664 13-modda: «Ma’muriy huquqbuzarlik sodir etgan paytda o‘n olti yoshga to‘lgan shaxslar ... ma’muriy javobgarlikka tortiladi»"
+  },
+  {
+   "id": 234,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; stemda «4-2:» texnik qoldiq, juftliklar oson va «og‘zaki ogohlantirish» qonunga zid (24¹-modda — yozma). Muddatlar bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 28, 28¹, 29, 288-moddalari) Ta’sir chorasi va uning qonunda belgilangan muddatini moslashtiring.",
+    "payload": {
+     "left": [
+      "Ma’muriy qamoqqa olish (umumiy qoida)",
+      "Maxsus huquqdan mahrum qilish",
+      "Haq to‘lanadigan jamoat ishlariga majburiy jalb etish",
+      "Ma’muriy yo‘l bilan ushlab turish (umumiy qoida)"
+     ],
+     "right": [
+      "sakkiz soatdan ikki yuz qirq soatgacha",
+      "uch soatdan ortiq emas",
+      "uch sutkadan o‘n besh sutkagacha",
+      "o‘n besh kundan uch yilgacha"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      0,
+      1
+     ]
+    },
+    "explanation": "29-modda: ma’muriy qamoq «uch sutkadan o‘n besh sutkagacha» (favqulodda holatda — o‘ttiz sutkagacha). 28-modda: maxsus huquqdan mahrum qilish «uch yilgacha muddatga», lekin «o‘n besh kundan kam bo‘lmasligi» kerak. 28¹-modda: jamoat ishlari «sakkiz soatdan ikki yuz qirq soatgacha». 288-modda: ma’muriy yo‘l bilan ushlab turish «uch soatdan ortiq davom etishi mumkin emas». Ushlab turish jazo emas, ish yuritishni ta’minlash chorasidir.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 28, 28¹, 29, 288-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/uz/docs/97664 29-modda: «Ma’muriy qamoqqa olish uch sutkadan o‘n besh sutkagacha muddatga ... qo‘llaniladi»; 28¹-modda: «sakkiz soatdan ikki yuz qirq soatgacha»; 288-modda: «uch soatdan ortiq davom etishi mumkin emas»"
+  },
+  {
+   "id": 250,
+   "action": "rewrite",
+   "reason": "Izohda noto‘g‘ri modda (40-modda — tuhmat), javob xato: kam ahamiyatlilik sababli ozod qilish faqat sud vakolatida (21-modda), organ o‘zi og‘zaki ogohlantira olmaydi. Kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 21-moddasi) Ma’muriy ishni ko‘rayotgan inspeksiya boshlig‘i Sardor sodir etilgan huquqbuzarlik kam ahamiyatli degan xulosaga keldi. U qanday yo‘l tutishi kerak?",
+    "payload": {
+     "options": [
+      "Ozod qilish masalasini hal etish uchun ishni sudga yuboradi",
+      "Huquqbuzarni o‘zi og‘zaki ogohlantirib, ishni yakunlab qo‘yadi",
+      "Moddada nazarda tutilgan eng kam jarimani qo‘llashga majbur",
+      "Ishni javobgarlikdan ozod qilish uchun prokurorga topshiradi"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "21-modda: huquqbuzarlik kam ahamiyatli bo‘lsa, «sud huquqbuzarni ma’muriy javobgarlikdan ozod etib, uni ogohlantirish bilan kifoyalanishi mumkin. Agar ... ishni ko‘rib chiquvchi boshqa organ (mansabdor shaxs) ... kam ahamiyatliligi haqida xulosaga kelsa, ish ... 308¹-moddasida belgilangan tartibda sudga yuboriladi». Demak, javobgarlikdan ozod qilish vakolati faqat sudga tegishli. B xato — boshqa organ o‘zi ozod qila olmaydi; C xato — jarima qo‘llash majburiy emas; D xato — prokurorga emas, sudga yuboriladi.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/uz/docs/97664 21-modda: «Agar ma’muriy huquqbuzarlik to‘g‘risidagi ishni ko‘rib chiquvchi boshqa organ (mansabdor shaxs) ... kam ahamiyatliligi haqida xulosaga kelsa, ish ... sudga yuboriladi»"
+  },
+  {
+   "id": 285,
+   "action": "rewrite",
+   "reason": "Tekshirib bo‘lmaydigan sana savoli, javob xato: amaldagi O‘zbekiston Respublikasining MJtK 1994-yil 22-sentabrda qabul qilingan (1984 emas). Qonun normasiga — 36-modda (jazo qo‘llash muddati) bo‘yicha kazusga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 36-moddasi) Malika 2026-yil 10-yanvarda davom etmaydigan ma’muriy huquqbuzarlik sodir etdi (avtomatlashtirilgan foto-video vositasida qayd etilmagan). Unga ma’muriy jazo eng kechi qachongacha qo‘llanilishi mumkin?",
+    "payload": {
+     "options": [
+      "2026-yil 10-fevralgacha",
+      "2027-yil 10-yanvargacha",
+      "2026-yil 10-iyulgacha",
+      "2028-yil 10-yanvargacha"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "36-modda: «Ma’muriy jazo huquqbuzarlik sodir etilgan kundan boshlab, davom etayotgan huquqbuzarliklar uchun esa, huquqbuzarlik aniqlangan kundan boshlab bir yildan kechiktirmay qo‘llanilishi mumkin». Demak, 2027-yil 10-yanvargacha. Bir oylik muddat (10-fevral) yo‘l harakati qoidalari buzilishi maxsus avtomatlashtirilgan foto-video vositalari bilan qayd etilgan hollar uchun belgilangan; olti oy va ikki yil bu moddada yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 36-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/uz/docs/97664 36-modda: «Ma’muriy jazo huquqbuzarlik sodir etilgan kundan boshlab ... bir yildan kechiktirmay qo‘llanilishi mumkin»"
+  },
+  {
+   "id": 291,
+   "action": "rewrite",
+   "reason": "Javob xato: 24-moddaga ko‘ra maxsus huquqdan mahrum qilish faqat qo‘shimcha emas, ham asosiy, ham qo‘shimcha jazo. Stemda manba yo‘q. Qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 24-moddasi) Transport vositasini boshqarish huquqidan mahrum etish qanday ma’muriy jazo tariqasida qo‘llanilishi mumkin?",
+    "payload": {
+     "options": [
+      "Faqat qo‘shimcha jazo tariqasida",
+      "Faqat asosiy jazo tariqasida",
+      "Ham asosiy, ham qo‘shimcha jazo tariqasida",
+      "Faqat jarima bilan birga qo‘shimcha tariqasida"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "24-modda: «Ashyolarni ularning haqini to‘lash sharti bilan olib qo‘yish, musodara qilish va maxsus huquqdan (transport vositasini boshqarish huquqidan) mahrum etish ham asosiy, ham qo‘shimcha ma’muriy jazo tariqasida, ushbu Kodeksning 23-moddasida nazarda tutilgan boshqa ma’muriy jazo choralari esa faqat asosiy jazo tariqasida qo‘llanilishi mumkin». Bitta huquqbuzarlik uchun yo asosiy, yoki ham asosiy, ham qo‘shimcha jazo qo‘llaniladi. «Faqat jarima bilan birga» degan cheklov qonunda yo‘q.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 24-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/uz/docs/97664 24-modda: «... maxsus huquqdan (transport vositasini boshqarish huquqidan) mahrum etish ham asosiy, ham qo‘shimcha ma’muriy jazo tariqasida ... qo‘llanilishi mumkin»"
+  },
+  {
+   "id": 331,
+   "action": "rewrite",
+   "reason": "Stemda manba qavsi yo‘q, izoh juda qisqa, source_note bo‘sh; chalg‘ituvchilar absurd («faqat advokat»). 279–283-moddalar bo‘yicha raqamlangan fikrlarga o‘tkazildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksining 279–283-moddalari) Ma’muriy huquqbuzarlik to‘g‘risidagi bayonnomaga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "payload": {
+     "statements": [
+      "1) Huquqbuzar bayonnomani imzolashdan bosh tortsa, bayonnoma haqiqiy emas deb topiladi.",
+      "2) Bayonnomani tegishli organning vakolatli mansabdor shaxsi tuzadi.",
+      "3) Bayonnoma huquqbuzarlik sodir etilgan yoki aniqlangan paytdan uch sutkadan kechiktirmay ishni ko‘rishga vakolatli organga yuboriladi.",
+      "4) Fuqaro huquqbuzarlik faktiga e’tiroz bildirmasa ham, bayonnoma barcha hollarda tuzilishi shart.",
+      "5) Bayonnomani tuzish vaqtida huquqbuzarga uning huquq va burchlari tushuntiriladi."
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 3, 5",
+      "1, 4, 5",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "279–280-moddalar: bayonnoma «vakolatli mansabdor shaxs tomonidan tuziladi». 281-modda: huquqbuzar imzolashdan bosh tortsa, «bayonnomaga bu haqda yozib qo‘yiladi» (bayonnoma kuchini yo‘qotmaydi); bayonnomani tuzishda huquqbuzarga 294-moddadagi huquq va burchlari tushuntiriladi. 282-modda: bayonnoma «uch sutkadan kechiktirmay» yuboriladi. 283-modda: fuqaro e’tiroz bildirmasa va joyida solinadigan jarima BHMning ikkidan bir qismidan oshmasa, bayonnoma tuzilmaydi (yo‘l harakati qoidalari buzilishi bundan mustasno). Demak, 2, 3, 5 to‘g‘ri.",
+    "source_note": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 279–283-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/uz/docs/97664 282-modda: «Bayonnoma ... huquqbuzarlik sodir etilgan yoki aniqlangan paytdan boshlab uch sutkadan kechiktirmay ... organ (mansabdor shaxs)ga yuboriladi»"
+  }
+ ]
+}

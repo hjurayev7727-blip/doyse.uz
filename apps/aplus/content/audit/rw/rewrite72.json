@@ -1,0 +1,627 @@
+{
+ "batch": 72,
+ "items": [
+  {
+   "id": 482,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q, fakt juda oson edi. fill_blank turi saqlandi; 5-moddaning murojaat shakllariga oid qismi so‘raldi, chalg‘ituvchilar qonunda shakl sifatida nazarda tutilmagan.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Qonunga ko‘ra murojaatlar og‘zaki, yozma yoxud ___ shaklda bo‘lishi mumkin; arizalar, takliflar va shikoyatlar esa murojaatlarning turlari hisoblanadi. (“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 5-moddasi)",
+    "payload": {
+     "options": [
+      "elektron",
+      "notarial",
+      "anonim",
+      "audiovizual"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "5-modda: «Murojaatlar og‘zaki, yozma yoxud elektron shaklda bo‘lishi mumkin»; «Arizalar, takliflar va shikoyatlar murojaatlarning turlari hisoblanadi». Demak bo‘sh joyga «elektron» so‘zi mos keladi. Notarial shakl murojaat uchun talab qilinmaydi va shakllar ro‘yxatida yo‘q. Anonim murojaat — shakl emas: qonunga ko‘ra murojaatchini identifikatsiya qilish imkonini bermaydigan murojaat shunday ataladi. «Audiovizual» shakl 5-moddada nazarda tutilmagan.",
+    "source_note": "“Jismoniy va yuridik shaxslarning murojaatlari to‘g‘risida”gi Qonun, 5-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/3336169 5-modda: «Murojaatlar og‘zaki, yozma yoxud elektron shaklda bo‘lishi mumkin. Arizalar, takliflar va shikoyatlar murojaatlarning turlari hisoblanadi.»"
+  },
+  {
+   "id": 75,
+   "action": "rewrite",
+   "reason": "Manba sifatida faqat bob ko‘rsatilgan, modda yo‘q edi. Kazusga aylantirildi (aholi soni berilgan tuman), chalg‘ituvchilar 88-moddaning boshqa diapazonlaridan.",
+   "new": {
+    "type": "single",
+    "stem": "Tumanda aholi soni 240 ming nafarni tashkil etadi. Saylov kodeksiga ko‘ra Xalq deputatlari ushbu tuman Kengashidagi deputatlik o‘rinlari soni qanday chegarada belgilanadi? (O‘zbekiston Respublikasi Saylov kodeksining 88-moddasi)",
+    "payload": {
+     "options": [
+      "15 tadan 20 tagacha",
+      "25 tadan 30 tagacha",
+      "20 tadan 25 tagacha",
+      "30 tadan 40 tagacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "88-modda: tuman va shahar Kengashlarida «aholi soni yuz mingdan uch yuz ming nafargacha bo‘lgan hududlarda — yigirmatadan yigirma beshtagacha» deputatlik o‘rni belgilanadi. 240 ming shu oraliqqa kiradi, demak 20–25. «15–20» — o‘ttiz mingdan yuz ming nafargacha bo‘lgan hududlar uchun. «25–30» — uch yuz ming nafardan ortiq aholili tumanlar uchun. «30–40» — tuman emas, aholisi ikki million nafargacha bo‘lgan viloyat Kengashlari uchun.",
+    "source_note": "O‘zbekiston Respublikasi Saylov kodeksi, 88-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4386848 88-modda: «aholi soni yuz mingdan uch yuz ming nafargacha bo‘lgan hududlarda — yigirmatadan yigirma beshtagacha»"
+  },
+  {
+   "id": 2112,
+   "action": "rewrite",
+   "reason": "Juda oson va darslikka tayangan edi, manba qavsi yo‘q. Oila kodeksi 13-moddasi bo‘yicha raqamlangan fikrlarga aylantirildi; xato fikrlar bitta element bilan buzilgan.",
+   "new": {
+    "type": "single",
+    "stem": "Nikoh tuzish tartibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Oila kodeksining 13-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Nikoh fuqarolik holati dalolatnomalarini qayd etish organlarida tuziladi",
+      "2) Diniy rasm-rusumlarga binoan tuzilgan nikoh huquqiy ahamiyatga ega bo‘ladi",
+      "3) Nikoh, qoida tariqasida, nikohlanuvchilar ariza berganlaridan keyin bir oy o‘tgach, shaxsan ularning ishtirokida tuziladi",
+      "4) Homiladorlik, bola tug‘ilishi kabi alohida hollarda nikoh ariza berilgan kuni tuzilishi mumkin",
+      "5) FHDYo organi nikohni ro‘yxatga olishni rad etganda faqat yuqori turuvchi organga shikoyat qilinadi, sudga murojaat qilinmaydi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "3, 4, 5",
+      "1, 3, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "13-modda: «Nikoh fuqarolik holati dalolatnomalarini qayd etish organlarida tuziladi» (1 to‘g‘ri); nikoh ariza berilganidan «keyin bir oy o‘tgach, shaxsan ularning ishtirokida» tuziladi (3 to‘g‘ri); «Alohida hollar (homiladorlik, bola tug‘ilishi, bir tarafning kasalligi va boshqalar)da nikoh ariza berilgan kuni tuzilishi mumkin» (4 to‘g‘ri). 2-fikr xato: «Diniy rasm-rusumlarga binoan tuzilgan nikoh huquqiy ahamiyatga ega emas». 5-fikr xato: rad etilganda «shikoyat bilan bevosita sudga yoki bo‘ysunishiga ko‘ra yuqori turuvchi organga» murojaat qilish mumkin.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104720 13-modda: «Nikoh fuqarolik holati dalolatnomalarini qayd etish organlarida tuziladi. Diniy rasm-rusumlarga binoan tuzilgan nikoh huquqiy ahamiyatga ega emas...»"
+  },
+  {
+   "id": 497,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan, izoh yo‘q edi. Xalqaro huquq subyektlari mavzusi «Xalqaro shartnomalari to‘g‘risida»gi qonun 4-moddasidagi ta’riflarga bog‘lab raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Qonundagi asosiy tushunchalarga ko‘ra xalqaro huquq subyektlari va xalqaro shartnomaga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi)",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining xalqaro shartnomasi chet davlat, xalqaro tashkilot yoxud xalqaro shartnomalar tuzish huquqiga ega bo‘lgan boshqa subyekt bilan tuziladi",
+      "2) O‘zbekiston Respublikasining xalqaro shartnomasi og‘zaki shaklda ham tuzilishi mumkin",
+      "3) Xalqaro tashkilot — xalqaro huquqning subyekti bo‘lish huquqiga ega bo‘lgan davlatlararo (hukumatlararo) tashkilot",
+      "4) Hujjatning nomi (bitim, konvensiya, pakt) uning xalqaro shartnoma deb e’tirof etilishiga ta’sir qiladi",
+      "5) Depozitariy davlat, xalqaro tashkilot yoki uning bosh ijrochi mansabdor shaxsi bo‘lishi mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "4-modda: xalqaro shartnoma — «O‘zbekiston Respublikasi tomonidan chet davlat, xalqaro tashkilot yoxud xalqaro shartnomalar tuzish huquqiga ega bo‘lgan boshqa sub’ekt bilan yozma shaklda tuzilgan» kelishuv (1 to‘g‘ri). Xalqaro tashkilot — «xalqaro huquqning sub’ekti bo‘lish huquqiga ega bo‘lgan davlatlararo (hukumatlararo) tashkilot» (3 to‘g‘ri). Depozitariy — «davlat, xalqaro tashkilot yoki uning bosh ijrochi mansabdor shaxsi» (5 to‘g‘ri). 2-fikr xato: ta’rifda faqat yozma shakl ko‘rsatilgan. 4-fikr xato: xalqaro shartnoma «o‘zining muayyan nomidan va tuzilish usulidan ... qat’i nazar» shunday hisoblanadi.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4193761 4-modda: «xalqaro tashkilot — ... xalqaro huquqning sub’ekti bo‘lish huquqiga ega bo‘lgan davlatlararo (hukumatlararo) tashkilot»; «O‘zbekiston Respublikasining xalqaro shartnomasi — ... chet davlat, xalqaro tashkilot yoxud ... boshqa sub’ekt bilan yozma shaklda tuzilgan ... xalqaro kelishuv»"
+  },
+  {
+   "id": 241,
+   "action": "rewrite",
+   "reason": "Stem noaniq («fuqarolik masalalari» — fuqarolik huquqi bilan adashtirish mumkin), manba qavsi yo‘q edi. Konstitutsiya 109-moddasining 22-bandiga aniq bog‘landi.",
+   "new": {
+    "type": "single",
+    "stem": "Konstitutsiyaga ko‘ra O‘zbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni qaysi organ (mansabdor shaxs) hal etadi? (O‘zbekiston Respublikasi Konstitutsiyasining 109-moddasi)",
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Oliy Majlisining Senati",
+      "O‘zbekiston Respublikasi Ichki ishlar vazirligi",
+      "O‘zbekiston Respublikasi Prezidenti",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "109-moddaning 22-bandi: Prezident «O‘zbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni hal etadi». Senat, Ichki ishlar vazirligi va Vazirlar Mahkamasi bu masalalarni hal etish vakolatiga Konstitutsiyada ega emas. Fuqarolikka ega bo‘lish va uni yo‘qotish asoslari hamda tartibi qonun bilan belgilanadi (22-modda).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 109-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 109-modda 22-band: «O‘zbekiston Respublikasining fuqaroligiga va siyosiy boshpana berishga oid masalalarni hal etadi»"
+  },
+  {
+   "id": 380,
+   "action": "rewrite",
+   "reason": "Manba qavsi stem oxirida yo‘q edi. Kazus ko‘rinishiga keltirildi, chalg‘ituvchilar shu qonunning 9-moddasidagi boshqa muddatlardan (15 kun, bir hafta).",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Malika davlat organiga yozma so‘rov yuborib, axborot so‘radi. Organ so‘ralayotgan axborot maxfiy ekanini aniqlab, uni berishni rad etdi. Qonunga ko‘ra rad etilganlik to‘g‘risidagi xabar Malikaga so‘rov olingan sanadan e’tiboran ___ muddat ichida yuboriladi. (“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 10-moddasi)",
+    "payload": {
+     "options": [
+      "o‘n besh kunlik",
+      "besh kunlik",
+      "bir haftalik",
+      "o‘n kunlik"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "10-modda: «So‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar so‘rov bilan murojaat etgan shaxsga so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi»; xabarda rad etish sababi ko‘rsatilishi kerak. «O‘n besh kun» — 9-moddaga ko‘ra yozma so‘rovga javob berishning umumiy muddati. «Bir hafta» — axborot taqdim etish kechiktirilganligi haqidagi xabar muddati (9-modda). «O‘n kunlik» muddat 9–10-moddalarda nazarda tutilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/52709 10-modda: «So‘ralayotgan axborotni berish rad etilganligi to‘g‘risidagi xabar ... so‘rov olingan sanadan e’tiboran besh kunlik muddat ichida yuboriladi»"
+  },
+  {
+   "id": 724,
+   "action": "rewrite",
+   "reason": "Kontekst savolga aloqasiz ma’lumotlardan iborat edi, manba qavsi yo‘q. Kazusga aylantirildi: 40-moddaning ikkinchi qismidagi ishtirokchi (adliya vaziri) uchun muddat so‘raladi, taraflar uchun muddat (o‘n kun) chalg‘ituvchi.",
+   "new": {
+    "type": "case",
+    "context": "Fuqaro Aziz Karimovning Konstitutsiyaviy sudga yuborgan murojaati ko‘rish uchun qabul qilindi va ish sud majlisida ko‘rishga tayinlandi. Sud majlisida O‘zbekiston Respublikasi adliya vaziri ham ishtirok etishi kutilmoqda.",
+    "stem": "Sud majlisi haqidagi xabarnoma va ko‘rib chiqiladigan ishga doir ma’lumotnoma adliya vaziriga qanday muddatda yuborilishi kerak? (“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi O‘zbekiston Respublikasi Konstitutsiyaviy Qonunining 48-moddasi)",
+    "payload": {
+     "options": [
+      "Majlis boshlanguniga qadar kamida o‘n kundan kechiktirmay",
+      "Majlis boshlanguniga qadar kamida uch kundan kechiktirmay",
+      "Majlis boshlanguniga qadar kamida bir oydan kechiktirmay",
+      "Majlis boshlanguniga qadar kamida bir haftadan kechiktirmay"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "48-modda: «Sud majlisi haqidagi xabarnoma va ko‘rib chiqiladigan ishga doir ma’lumotnoma ushbu Qonun 40-moddasining ikkinchi qismida ko‘rsatilgan ishtirokchilarga majlis boshlanguniga qadar kamida bir haftadan kechiktirmay yuboriladi». Adliya vaziri 40-moddaning ikkinchi qismida sanab o‘tilgan. «O‘n kun» — xabarnoma va murojaat ko‘chirmasini taraflarga (masalan, Azizga) yuborish muddati. «Bir oy» — ishni ko‘rishga tayinlash to‘g‘risidagi ajrim muddati (47-modda). «Uch kun» muddati 48-moddada nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Konstitutsiyaviy sudi to‘g‘risida”gi Konstitutsiyaviy Qonun, 48-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5391934 48-modda: «...taraflarga sud majlisi boshlanguniga qadar kamida o‘n kundan kechiktirmay ... 40-moddasining ikkinchi qismida ko‘rsatilgan ishtirokchilarga majlis boshlanguniga qadar kamida bir haftadan kechiktirmay yuboriladi»; 40-modda 2-qism: «...Bosh prokurori, adliya vaziri...»"
+  },
+  {
+   "id": 1042,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan nazariy savol edi. Jinoyat kodeksining 14-moddasi va MJtKning 10-moddasidagi qonuniy ta’riflarga bog‘lab raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Jinoyat va ma’muriy huquqbuzarlikning qonuniy belgilariga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Jinoyat kodeksining 14-moddasi, Ma’muriy javobgarlik to‘g‘risidagi kodeksining 10-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Jinoyat — Jinoyat kodeksi bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) bo‘lib, jazo qo‘llash tahdidi bilan taqiqlanadi",
+      "2) Jinoyat kodeksi bilan qo‘riqlanadigan obyektlarga zarar yetkazadigan yoki shunday zarar yetkazish real xavfini keltirib chiqaradigan qilmish ijtimoiy xavfli hisoblanadi",
+      "3) Ma’muriy huquqbuzarlik faqat qasddan sodir etilgan harakat bo‘lishi mumkin",
+      "4) Ma’muriy javobgarlik, basharti huquqbuzarlik o‘z xususiyatiga ko‘ra jinoiy javobgarlikka sabab bo‘lmasa, amalga oshiriladi",
+      "5) Harakatsizlik jinoyat deb topilmaydi, jinoyat faqat faol harakat bilan sodir etiladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "JK 14-modda: «Ushbu Kodeks bilan taqiqlangan, aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tahdidi bilan jinoyat deb topiladi» (1 to‘g‘ri, 5 xato — harakatsizlik ham qilmish shakli); ikkinchi qismi ijtimoiy xavfli qilmishni xuddi 2-fikrdagidek ta’riflaydi (2 to‘g‘ri). MJtK 10-modda: ma’muriy huquqbuzarlik — «g‘ayrihuquqiy, aybli (qasddan yoki ehtiyotsizlik orqasida) sodir etilgan harakat yoki harakatsizlik» (3 xato). Shu moddaning ikkinchi qismi: ma’muriy javobgarlik huquqbuzarlik «o‘z xususiyatiga ko‘ra jinoiy javobgarlikka tortishga sabab bo‘lmagan taqdirda» qo‘llaniladi (4 to‘g‘ri).",
+    "source_note": "Jinoyat kodeksi, 14-modda; Ma’muriy javobgarlik to‘g‘risidagi kodeks, 10-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111453 JK 14-modda: «...aybli ijtimoiy xavfli qilmish (harakat yoki harakatsizlik) jazo qo‘llash tahdidi bilan jinoyat deb topiladi»; lex.uz/docs/97664 MJtK 10-modda: «...aybli (qasddan yoki ehtiyotsizlik orqasida) sodir etilgan harakat yoki harakatsizlik»"
+  },
+  {
+   "id": 1100,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan, izohsiz edi; 2000-yilgi «Ekologik ekspertiza to‘g‘risida»gi qonun o‘rniga 2025-yil 24-fevraldagi O‘RQ-1036-son yangi qonun amal qiladi. Yangi qonun bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Ekologik ekspertizaga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“Ekologik ekspertiza, atrof-muhitga ta’sirni baholash va strategik ekologik baholash to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4, 7, 15 va 23-moddalari)",
+    "payload": {
+     "statements": [
+      "1) Ekologik ekspertiza faoliyatni amalga oshirish to‘g‘risida qaror qabul qilinishidan oldingi bosqichlarda bunday faoliyatning ekologik talablarga muvofiqligini belgilash maqsadida o‘tkaziladi",
+      "2) Ekologik ekspertiza davlat va jamoat ekologik ekspertizasi tarzida amalga oshiriladi",
+      "3) Davlat ekologik ekspertizasini o‘tkazish muddati o‘ttiz ish kunidan oshmasligi kerak",
+      "4) Atrof-muhitga ta’sirni baholash materiallari bo‘yicha davlat ekologik ekspertizasining xulosasi besh yil mobaynida yuridik kuchga ega",
+      "5) Obyektning murakkabligiga qarab davlat ekologik ekspertizasi muddati ko‘pi bilan uch oyga uzaytirilishi mumkin"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "4-modda: ekspertiza faoliyat to‘g‘risida «qaror qabul qilinishidan oldingi bosqichlarda bunday faoliyatning ekologik talablarga muvofiqligini belgilash» maqsadida o‘tkaziladi (1 to‘g‘ri). 7-modda: «Ekologik ekspertiza davlat va jamoat ekologik ekspertizasi tarzida amalga oshiriladi» (2 to‘g‘ri). 15-modda: muddat «yigirma besh ish kunidan oshmasligi kerak» va murakkablikka qarab «ko‘pi bilan uch oy muddatga uzaytirilishi mumkin» (3 xato, 5 to‘g‘ri). 23-modda: atrof-muhitga ta’sirni baholash materiallari bo‘yicha xulosa uch yil, ekologik normativlar loyihalari bo‘yicha besh yil kuchga ega (4 xato).",
+    "source_note": "“Ekologik ekspertiza, atrof-muhitga ta’sirni baholash va strategik ekologik baholash to‘g‘risida”gi Qonun (O‘RQ-1036, 24.02.2025), 4, 7, 15, 23-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/7397280 15-modda: «Davlat ekologik ekspertizasini o‘tkazish muddati yigirma besh ish kunidan oshmasligi kerak ... ko‘pi bilan uch oy muddatga uzaytirilishi mumkin»; 23-modda: «atrof-muhitga ta’sirni baholash materiallari bo‘yicha — ... uch yil mobaynida; ekologik normativlar loyihalari bo‘yicha — ... besh yil mobaynida»"
+  },
+  {
+   "id": 1156,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan, izohsiz edi. Xalqaro huquq manbalarining milliy huquqiy tizimdagi o‘rni Konstitutsiyaning 15 va 17-moddalariga bog‘lab raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Xalqaro huquq normalari va xalqaro shartnomalarning O‘zbekiston huquqiy tizimidagi o‘rniga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Konstitutsiyasining 15 va 17-moddalari)",
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining xalqaro shartnomalari huquqiy tizimning tarkibiy qismidir",
+      "2) Xalqaro huquqning umume’tirof etilgan prinsip va normalari huquqiy tizimning tarkibiy qismidir",
+      "3) Xalqaro shartnomada qonunda nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, qonun qoidalari qo‘llaniladi",
+      "4) Tashqi siyosat davlatlarning suveren tengligi va nizolarni tinch yo‘l bilan hal etish prinsiplariga asoslanadi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 4",
+      "2, 3, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: «O‘zbekiston Respublikasining xalqaro shartnomalari xalqaro huquqning umume’tirof etilgan printsip va normalari bilan bir qatorda O‘zbekiston Respublikasi huquqiy tizimining tarkibiy qismidir» (1 va 2 to‘g‘ri). 3-fikr xato: 15-moddaga ko‘ra bunday holda «xalqaro shartnomasi qoidalari qo‘llaniladi». 17-modda: tashqi siyosat «davlatlarning suveren tengligi, ... nizolarni tinch yo‘l bilan hal etish ... printsiplariga» asoslanadi (4 to‘g‘ri).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15, 17-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 15-modda: «Agar ... xalqaro shartnomasida ... qonunida nazarda tutilganidan boshqacha qoidalar belgilangan bo‘lsa, ... xalqaro shartnomasi qoidalari qo‘llaniladi»; 17-modda: «...davlatlarning suveren tengligi ... nizolarni tinch yo‘l bilan hal etish ... printsiplariga ... asoslanadi»"
+  },
+  {
+   "id": 1276,
+   "action": "rewrite",
+   "reason": "Oson fakt (gerb, bayroq, madhiya), manba qavsi yo‘q edi. Shu moddaning ikkinchi qismi so‘raldi; chalg‘ituvchilar qonunning 4-moddasidagi atamalar (daxlsiz, bo‘linmas).",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Qonunga ko‘ra O‘zbekiston Respublikasi davlat mustaqilligining ramzlari ___ va ularni har qanday tahqirlash qonun bilan jazolanadi. (“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16-moddasi)",
+    "payload": {
+     "options": [
+      "daxlsizdir",
+      "muqaddasdir",
+      "bo‘linmasdir",
+      "o‘zgarmasdir"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "16-modda: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi». Shu moddaning birinchi qismida davlat ramzlari — gerb, bayroq, madhiya sanab o‘tilgan. «Daxlsiz va bo‘linmas» — 4-moddada davlat chegarasi va hududiga nisbatan qo‘llangan atamalar, ramzlarga emas. «O‘zgarmas» atamasi bu qonunda ishlatilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi Qonun, 16-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/127899 16-modda: «O‘zbekiston Respublikasi davlat mustaqilligining ramzlari muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi»; 4-modda: «davlat chegarasi va hududi daxlsiz va bo‘linmas»"
+  },
+  {
+   "id": 1396,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan, oson savol edi. Konstitutsiyaning 91 va 92-moddalari bo‘yicha raqamlangan fikrlarga aylantirildi, xato fikrlar raqam bilan buzilgan.",
+   "new": {
+    "type": "single",
+    "stem": "Oliy Majlisning maqomi va tuzilishiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Konstitutsiyasining 91 va 92-moddalari)",
+    "payload": {
+     "statements": [
+      "1) Oliy Majlis oliy davlat vakillik organi bo‘lib, qonun chiqaruvchi hokimiyatni amalga oshiradi",
+      "2) Qonunchilik palatasi va Senatning vakolat muddati — to‘rt yil",
+      "3) Qonunchilik palatasi qonunga muvofiq saylanadigan bir yuz ellik deputatdan iborat",
+      "4) Senat hududiy vakillik palatasidir",
+      "5) Senatning o‘n olti nafar a’zosi Prezident tomonidan tayinlanadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "91-modda: «Oliy Majlisi oliy davlat vakillik organi bo‘lib, qonun chiqaruvchi hokimiyatni amalga oshiradi» (1 to‘g‘ri); «Qonunchilik palatasi va Senati vakolat muddati — besh yil» (2 xato). 92-modda: Qonunchilik palatasi «bir yuz ellik deputatdan iborat» (3 to‘g‘ri); Senat «hududiy vakillik palatasi» (4 to‘g‘ri); Senatning «to‘qqiz nafar a’zosi ... Prezidenti tomonidan tayinlanadi» (5 xato).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 91, 92-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 91-modda: «...vakolat muddati — besh yil»; 92-modda: «...bir yuz ellik deputatdan iborat»; «Senatining to‘qqiz nafar a’zosi ... Prezidenti tomonidan tayinlanadi»"
+  },
+  {
+   "id": 1443,
+   "action": "rewrite",
+   "reason": "Izoh yo‘q, to‘g‘ri javob stemdan taxmin qilinardi. Kazusga aylantirildi: asl nusxani saqlash uchun topshirish organi va muddati so‘raladi.",
+   "new": {
+    "type": "single",
+    "stem": "O‘zbekiston Respublikasi Hukumati nomidan xorijiy davlat bilan xalqaro bitim imzolandi. Bitimning asl nusxasi qaysi organga va qanday muddatda saqlash uchun topshirilishi kerak? (“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 31-moddasi)",
+    "payload": {
+     "options": [
+      "Tashqi ishlar vazirligiga — imzolangan kundan e’tiboran ikki hafta ichida",
+      "Adliya vazirligiga — imzolangan kundan e’tiboran ikki hafta ichida",
+      "Tashqi ishlar vazirligiga — kuchga kirgan kundan e’tiboran bir oy ichida",
+      "Vazirlar Mahkamasiga — imzolangan kundan e’tiboran o‘n kun ichida"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "31-modda: Respublika va Hukumat nomidan tuzilayotgan xalqaro shartnomalarning asl nusxalari «imzolangan ... kundan e’tiboran ikki haftalik muddat ichida O‘zbekiston Respublikasi Tashqi ishlar vazirligiga saqlash uchun topshiriladi». Xalqaro shartnomalarning davlat reyestri ham Tashqi ishlar vazirligi tasarrufida. Adliya vazirligi va Vazirlar Mahkamasi saqlovchi organ emas. Kuchga kirgan kundan hisoblanadigan ikki haftalik muddat ko‘chirma nusxalarni tegishli organlarga yuborishga tegishli, «bir oy» esa umuman nazarda tutilmagan.",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi Qonun, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4193761 31-modda: «...asl nusxalari ... imzolangan ... kundan e’tiboran ikki haftalik muddat ichida O‘zbekiston Respublikasi Tashqi ishlar vazirligiga saqlash uchun topshiriladi»"
+  },
+  {
+   "id": 1487,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan edi; Konstitutsiyaning 15-moddasi 2026-yil 13-iyuldagi O‘RQ-1158-son qonun bilan yangi tahrirda (maxsus huquqiy rejim). 15 va 16-moddalar bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Konstitutsiyaning oliy yuridik kuchi va ustunligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (O‘zbekiston Respublikasi Konstitutsiyasining 15 va 16-moddalari)",
+    "payload": {
+     "statements": [
+      "1) Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega va to‘g‘ridan-to‘g‘ri amal qiladi",
+      "2) Qonunlar va boshqa normativ-huquqiy hujjatlar Konstitutsiya asosida va uni ijro etish yuzasidan qabul qilinadi",
+      "3) Alohida hududlarda maxsus huquqiy rejim Prezident farmoni bilan o‘rnatilishi mumkin",
+      "4) O‘zbekiston Respublikasida Konstitutsiya va qonunlarning ustunligi so‘zsiz tan olinadi",
+      "5) Konstitutsiyaga zid qonun keyinroq qabul qilingan bo‘lsa, u ustun kuchga ega bo‘ladi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 2, 4",
+      "2, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: «Konstitutsiya ... va qonunlarining ustunligi so‘zsiz tan olinadi» (4 to‘g‘ri); Konstitutsiya «mamlakatning butun hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi» (1 to‘g‘ri); «Alohida hududlarda ... Konstitutsiyaviy Qonuni bilan ... maxsus huquqiy rejim o‘rnatilishi mumkin» — Prezident farmoni bilan emas (3 xato). 16-modda: qonunlar va boshqa normativ-huquqiy hujjatlar «Konstitutsiyasi asosida va uni ijro etish yuzasidan qabul qilinadi» (2 to‘g‘ri); «Birorta qonun ... Konstitutsiyaning printsip va normalariga zid bo‘lishi mumkin emas» (5 xato).",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15 (2026-yil 13-iyuldagi O‘RQ-1158 tahririda), 16-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 15-modda (O‘RQ-1158, 13.07.2026 tahriri, 25.07.2026 dan kuchda): «...oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi ... Alohida hududlarda O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan ... maxsus huquqiy rejim o‘rnatilishi mumkin»; 16-modda: «Birorta qonun ... zid bo‘lishi mumkin emas»"
+  },
+  {
+   "id": 1623,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi. Kazus elementi qo‘shildi, fill_blank turi saqlandi; jarima 82-modda (voyaga yetmaganlarga jazolar bobi) bo‘yicha.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Sud o‘n yetti yoshli Sardorga voyaga yetmaganlarga nisbatan qo‘llaniladigan asosiy jazo sifatida jarima tayinlamoqda. Bunday jarima bazaviy hisoblash miqdorining ikki baravaridan ___ baravarigacha miqdorda tayinlanadi. (O‘zbekiston Respublikasi Jinoyat kodeksining 82-moddasi)",
+    "payload": {
+     "options": [
+      "o‘n besh",
+      "yigirma",
+      "o‘ttiz",
+      "ellik"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "81-moddaga ko‘ra o‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga asosiy jazo sifatida jarima qo‘llanilishi mumkin. 82-modda (2019-yil 3-dekabrdagi O‘RQ-586 tahriri): «Jarima bazaviy hisoblash miqdorining ikki baravaridan yigirma baravarigacha miqdorda tayinlanadi». Demak to‘g‘ri javob — «yigirma». O‘n besh, o‘ttiz va ellik baravar chegaralari 82-moddada nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 81, 82-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111453 82-modda: «Jarima bazaviy hisoblash miqdorining ikki baravaridan yigirma baravarigacha miqdorda tayinlanadi»; 81-modda: «O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga ... a) jarima»"
+  },
+  {
+   "id": 1648,
+   "action": "rewrite",
+   "reason": "Manba sifatida faqat bob ko‘rsatilgan edi. 21-moddaning amaldagi (2023-yil 18-dekabrdagi O‘RQ-883) tahriri bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Referendum o‘tkazuvchi uchastka komissiyasini tuzishga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Uchastka komissiyasi hududiy komissiya tomonidan tuziladi",
+      "2) Uchastka komissiyasi referendum tayinlash to‘g‘risidagi qaror e’lon qilinganidan keyin yigirma besh kundan kechikmay tuziladi",
+      "3) Uchastka komissiyasi yetti — o‘n besh nafar a’zodan iborat tarkibda tuziladi",
+      "4) Xorijdagi vakolatxonalar huzuridagi uchastka komissiyasi raisining vazifalarini Tashqi ishlar vazirligi vakili bajaradi",
+      "5) Uchastka komissiyasi tarkibining soni zarur hollarda ko‘paytirilishi yoki kamaytirilishi mumkin"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: uchastka komissiyasi «referendum tayinlash to‘g‘risidagi qaror e’lon qilinganidan keyin hududiy komissiya tomonidan yigirma besh kundan kechikmay besh — o‘n to‘qqiz nafar a’zodan ... iborat tarkibda tuziladi» (1, 2 to‘g‘ri; 3 xato — 5–19 nafar). «Tarkibining soni zarur bo‘lgan hollarda ko‘paytirilishi yoki kamaytirilishi mumkin» (5 to‘g‘ri). Xorijdagi vakolatxonalar huzuridagi komissiya raisining vazifalarini «ularning rahbari amalga oshiradi» (4 xato).",
+    "source_note": "“O‘zbekiston Respublikasining referendumi to‘g‘risida”gi Qonun, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/81253 21-modda (O‘RQ-883, 18.12.2023 tahriri): «...hududiy komissiya tomonidan yigirma besh kundan kechikmay besh — o‘n to‘qqiz nafar a’zodan ... iborat tarkibda tuziladi»"
+  },
+  {
+   "id": 1681,
+   "action": "rewrite",
+   "reason": "Oson va manba qavsi yo‘q edi. Fill_blank turi saqlandi; 16–18 yoshli huquqbuzarlarga qo‘llanadigan choralar (14-modda, 2023-yil 11-apreldagi O‘RQ-829 tahriri) so‘raldi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Ma’muriy huquqbuzarlik sodir etgan o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan ___ to‘g‘risidagi nizomda nazarda tutilgan choralar qo‘llaniladi. (O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksining 14-moddasi)",
+    "payload": {
+     "options": [
+      "Voyaga yetmaganlar ishlari bo‘yicha komissiyalar",
+      "Vasiylik va homiylik organlari",
+      "Bolalar masalalari bo‘yicha komissiyalar",
+      "Profilaktika inspektorlari"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda (2023-yil 11-apreldagi O‘RQ-829 tahriri): «Ma’muriy huquqbuzarlik sodir etgan o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan Bolalar masalalari bo‘yicha komissiyalar to‘g‘risidagi nizomda nazarda tutilgan choralar qo‘llaniladi». «Voyaga yetmaganlar ishlari bo‘yicha komissiyalar» — eski nom, amaldagi tahrirda yo‘q. Vasiylik va homiylik organlari hamda profilaktika inspektorlari to‘g‘risidagi nizom bu moddada ko‘rsatilmagan. Ma’muriy javobgarlik yoshining o‘zi — o‘n olti yosh (13-modda).",
+    "source_note": "O‘zbekiston Respublikasi Ma’muriy javobgarlik to‘g‘risidagi kodeksi, 13, 14-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/97664 14-modda: «...o‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan shaxslarga nisbatan Bolalar masalalari bo‘yicha komissiyalar to‘g‘risidagi nizomda nazarda tutilgan choralar qo‘llaniladi»"
+  },
+  {
+   "id": 1739,
+   "action": "rewrite",
+   "reason": "Stem umumiy, to‘g‘ri javob eng uzun va batafsil edi. Kazusga aylantirildi: asos (boshqa joyga ko‘chishni rad etish) va ish stajiga qarab nafaqa miqdorini hisoblash.",
+   "new": {
+    "type": "single",
+    "stem": "Dilnoza “Baraka” MChJda 7 yil ishladi. Ish beruvchi bilan birga boshqa joydagi ishga ko‘chishni rad etgani munosabati bilan u bilan mehnat shartnomasi bekor qilindi. Uning o‘rtacha oylik ish haqi 6 000 000 so‘m. Dilnozaga to‘lanadigan ishdan bo‘shatish nafaqasining eng kam miqdori qancha? (O‘zbekiston Respublikasi Mehnat kodeksining 173-moddasi)",
+    "payload": {
+     "options": [
+      "4 500 000 so‘m",
+      "6 000 000 so‘m",
+      "9 000 000 so‘m",
+      "Nafaqa to‘lanmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "173-modda: nafaqa «xodim ish beruvchi bilan birga boshqa joydagi ishga ko‘chishni rad etganligi munosabati bilan» ham to‘lanadi, shuning uchun «to‘lanmaydi» varianti xato. Miqdor mazkur ish beruvchidagi stajga bog‘liq: «besh yildan o‘n yilgacha ish stajiga ega bo‘lgan xodimlar uchun — o‘rtacha oylik ish haqining yuz foizidan» kam bo‘lmasligi kerak. 7 yil staj → 100% → 6 000 000 so‘m. 4 500 000 so‘m (75%) — 3–5 yil staj uchun, 9 000 000 so‘m (150%) — 10–15 yil staj uchun.",
+    "source_note": "O‘zbekiston Respublikasi Mehnat kodeksi, 173-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6257288 173-modda: «xodim ish beruvchi bilan birga boshqa joydagi ishga ko‘chishni rad etganligi munosabati bilan»; «besh yildan o‘n yilgacha ish stajiga ega bo‘lgan xodimlar uchun — o‘rtacha oylik ish haqining yuz foizidan»"
+  },
+  {
+   "id": 1964,
+   "action": "rewrite",
+   "reason": "Qonun qabul qilingan sanani so‘rardi — moddaga bog‘lanmagan. Shu qonunning 35-moddasi (2021-yil 20-avgustdagi O‘RQ-709 tahriri) bo‘yicha muddat hisoblanadigan kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Shoir Anvar 2010-yil 5-mayda vafot etdi. Uning hayotligida o‘z nomi bilan e’lon qilingan she’rlariga mualliflik huquqi qaysi sanagacha amal qiladi? (“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 35-moddasi)",
+    "payload": {
+     "options": [
+      "2060-yil 31-dekabrgacha",
+      "2080-yil 5-maygacha",
+      "2080-yil 31-dekabrgacha",
+      "2075-yil 5-maygacha"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "35-modda: «Mualliflik huquqi muallifning butun hayoti davomida va uning vafotidan keyin yetmish yil davomida amal qiladi»; muddatlarni hisoblash «yuridik fakt yuz bergan yildan keyingi yilning birinchi yanvaridan e’tiboran boshlanadi». Vafot 2010-yilda → hisob 2011-yil 1-yanvardan → 70 yil 2080-yil 31-dekabrda tugaydi. «2080-yil 5-may» — keyingi yilning 1-yanvaridan hisoblash qoidasini e’tiborsiz qoldiradi. «2060-yil» — 50 yillik muddat bilan hisoblangan (35-moddada ellik yil faqat taxallus ostidagi yoki imzosiz asarlar uchun, oshkor qilingandan boshlab). «2075-yil» — asossiz 65 yillik hisob.",
+    "source_note": "“Mualliflik huquqi va turdosh huquqlar to‘g‘risida”gi Qonun (O‘RQ-42), 35-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/1022944 35-modda (O‘RQ-709, 20.08.2021 tahriri): «...vafotidan keyin yetmish yil davomida amal qiladi»; «...yuridik fakt yuz bergan yildan keyingi yilning birinchi yanvaridan e’tiboran boshlanadi»"
+  },
+  {
+   "id": 2117,
+   "action": "rewrite",
+   "reason": "Raqamlangan fikrlar to‘rt variantdan biri — vazifalar ro‘yxatini to‘g‘ridan-to‘g‘ri ko‘chirardi; manba qavsi yo‘q. Komissiya xulosasi va reyestr (14, 15-moddalar, 2025-yil O‘RQ-1062 tahriri) bo‘yicha qayta tuzildi.",
+   "new": {
+    "type": "single",
+    "stem": "Ma’muriy-hududiy tuzilish masalalari bo‘yicha komissiyalar faoliyatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI? (“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 13, 14 va 15-moddalari)",
+    "payload": {
+     "statements": [
+      "1) Komissiya kelib tushgan taklif yoki iltimosnomani bir oy ichida ko‘rib chiqadi",
+      "2) Alohida hollarda xulosani tayyorlash muddati uch oygacha uzaytirilishi mumkin",
+      "3) Komissiyaning ijobiy xulosasi ma’muriy-hududiy tuzilish masalalari bo‘yicha qaror qabul qilishga vakolatli davlat organiga taqdim etiladi",
+      "4) Salbiy xulosa chiqarilganda materiallar taklif yoki iltimosnoma tayyorlagan davlat organiga maromiga yetkazish uchun qaytariladi",
+      "5) Ma’muriy-hududiy birliklarning davlat reyestrini komissiyalar yuritadi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "2, 3, 4",
+      "1, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "14-modda: komissiya taklif yoki iltimosnomani «bir oy ichida ko‘rib chiqadi» (1 to‘g‘ri); alohida hollarda muddat «bir oydan ko‘p bo‘lmagan muddatga uzaytirilishi mumkin» (2 xato); «ijobiy xulosasi ... qaror qabul qilishga vakolatli bo‘lgan davlat organiga taqdim etiladi» (3 to‘g‘ri); salbiy xulosada materiallar «maromiga yetkazish uchun qaytariladi» (4 to‘g‘ri). 5-fikr xato: 15-moddaga ko‘ra davlat ro‘yxatidan o‘tkazish va reyestrni yuritish Iqtisodiyot va moliya vazirligi huzuridagi Kadastr agentligi zimmasida; komissiyalarning 13-moddadagi vazifalari ekspertiza va asossiz qarorlarning oldini olishdan iborat.",
+    "source_note": "“O‘zbekiston Respublikasining ma’muriy-hududiy tuzilishi to‘g‘risida”gi Qonun, 13, 14, 15-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4973063 14-modda: «...bir oy ichida ko‘rib chiqadi ... bir oydan ko‘p bo‘lmagan muddatga uzaytirilishi mumkin»; 15-modda: «...Kadastr agentligi tomonidan ularni Ma’muriy-hududiy birliklarning davlat reestriga kiritish yo‘li bilan amalga oshiriladi»"
+  },
+  {
+   "id": 2177,
+   "action": "rewrite",
+   "reason": "«Mumkinmi?» ko‘rinishidagi umumiy savol, variantlar uzunligi teng emas edi. 18-moddadagi majburiy ratifikatsiya qilinadigan va ratifikatsiya qilinmaydigan shartnomalar ro‘yxati bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "Qonunga ko‘ra quyidagi xalqaro shartnomalardan qaysilari ratifikatsiya qilinishi SHART? (“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 18-moddasi)",
+    "payload": {
+     "statements": [
+      "1) Davlatlararo munosabatlarning asoslari haqidagi va o‘zaro huquqiy yordam to‘g‘risidagi shartnoma",
+      "2) O‘zbekistonning boshqa davlatlar bilan hududiy chegaralanishi to‘g‘risidagi shartnoma",
+      "3) Davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi shartnoma",
+      "4) Bajarilishi amaldagi qonunlarni o‘zgartirishni talab etadigan shartnoma",
+      "5) Xalqaro kafolat shartnomasi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "18-moddaning ikkinchi qismiga ko‘ra «davlatlararo munosabatlarning asoslari haqidagi va o‘zaro huquqiy yordam to‘g‘risidagi», «boshqa davlatlar bilan hududiy chegaralanishi to‘g‘risidagi» hamda «bajarilishi ... amaldagi qonunlari o‘zgartirilishini ... talab etadigan» shartnomalar ratifikatsiya qilinadi (1, 2, 4 to‘g‘ri). 3 va 5 xato: «Davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi xalqaro shartnomalar, shuningdek xalqaro kafolat shartnomalari ratifikatsiya qilinmaydi». Ratifikatsiya Oliy Majlis palatalari tomonidan qonun qabul qilish orqali amalga oshiriladi (18-moddaning birinchi qismi).",
+    "source_note": "“O‘zbekiston Respublikasining xalqaro shartnomalari to‘g‘risida”gi Qonun, 18-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4193761 18-modda: «Davlatning xorijdan mablag‘ jalb qilishi to‘g‘risidagi xalqaro shartnomalar, shuningdek xalqaro kafolat shartnomalari ratifikatsiya qilinmaydi»"
+  },
+  {
+   "id": 2301,
+   "action": "rewrite",
+   "reason": "Manba qavsi yo‘q edi. Kazus ko‘rinishiga keltirildi, fill_blank turi saqlandi; chalg‘ituvchilar 9-moddaning boshqa muddatlariga yaqin.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "Jasur davlat organiga yozma so‘rov yubordi. Organ axborotni belgilangan muddatda taqdim eta olmasligini aniqlab, bir hafta ichida kechiktirish haqida xabar yubordi. Qonunga ko‘ra axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan e’tiboran ___ ortib ketmasligi lozim. (“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 9-moddasi)",
+    "payload": {
+     "options": [
+      "bir oydan",
+      "ikki oydan",
+      "uch oydan",
+      "o‘n besh kundan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "9-modda: «So‘ralayotgan axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan e’tiboran ikki oydan ortib ketmasligi lozim. Taqdim etish kechiktirilganligi to‘g‘risidagi xabar ... bir hafta muddat ichida yuboriladi». «O‘n besh kun» — yozma so‘rovga javob berishning umumiy muddati (shu moddaning to‘rtinchi qismi), kechiktirishning eng uzoq muddati emas. Bir va uch oylik muddatlar 9-moddada nazarda tutilmagan.",
+    "source_note": "“Axborot erkinligi prinsiplari va kafolatlari to‘g‘risida”gi Qonun, 9-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/52709 9-modda: «So‘ralayotgan axborotni taqdim etishni kechiktirish so‘rov berilgan sanadan e’tiboran ikki oydan ortib ketmasligi lozim»; «...o‘n besh kundan kechiktirmay javob berilishi kerak»"
+  },
+  {
+   "id": 2315,
+   "action": "rewrite",
+   "reason": "Darslikka tayangan nazariy savol edi. Jinoyat kodeksining 15-moddasidagi jinoyatlar tasnifi bo‘yicha kazusga aylantirildi (ehtiyotsizlik oqibatidagi jinoyat).",
+   "new": {
+    "type": "single",
+    "stem": "Haydovchi Bekzod ehtiyotsizlik oqibatida jinoyat sodir etdi. Bu qilmish uchun Jinoyat kodeksi moddasining sanksiyasida yetti yilgacha ozodlikdan mahrum qilish nazarda tutilgan. Sodir etilgan jinoyat qaysi toifaga kiradi? (O‘zbekiston Respublikasi Jinoyat kodeksining 15-moddasi)",
+    "payload": {
+     "options": [
+      "Ijtimoiy xavfi katta bo‘lmagan jinoyat",
+      "Uncha og‘ir bo‘lmagan jinoyat",
+      "Og‘ir jinoyat",
+      "O‘ta og‘ir jinoyat"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "15-modda: uncha og‘ir bo‘lmagan jinoyatlarga, xususan, «ehtiyotsizlik oqibatida sodir etilib, qonunda besh yildan ortiq muddatga ozodlikdan mahrum qilish tarzidagi jazo nazarda tutilgan jinoyatlar kiradi». Yetti yil besh yildan ortiq — demak uncha og‘ir bo‘lmagan jinoyat. Ijtimoiy xavfi katta bo‘lmagan toifaga ehtiyotsizlik jinoyatlaridan faqat besh yildan ko‘p bo‘lmagan jazo nazarda tutilganlari kiradi. Og‘ir va o‘ta og‘ir jinoyatlar faqat qasddan sodir etilgan qilmishlardan iborat.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111453 15-modda: «...shuningdek ehtiyotsizlik oqibatida sodir etilib, qonunda besh yildan ortiq muddatga ozodlikdan mahrum qilish tarzidagi jazo nazarda tutilgan jinoyatlar kiradi»; «Og‘ir jinoyatlarga qasddan sodir etilib...»"
+  }
+ ]
+}

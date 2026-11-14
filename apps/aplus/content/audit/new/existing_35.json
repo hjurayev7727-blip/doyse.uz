@@ -1,0 +1,455 @@
+{
+ "doc": 35,
+ "title": "“Mahalliy davlat hokimiyati to‘g‘risida”gi qonun",
+ "lex_url": null,
+ "questions": [
+  {
+   "id": 1048,
+   "type": "single",
+   "stem": "Viloyat, tuman va shahar hokimi o‘z vakolatlarini qaysi asosda amalga oshiradi va o‘zi rahbarlik qilayotgan organlarning qarorlari hamda harakatlari uchun qanday javobgar bo‘ladi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+   "payload": {
+    "options": [
+     "Kengash bilan hamkorlikda — Kengash oldida solidar javobgar",
+     "Yakkaboshchilik asosida — shaxsan javobgar",
+     "Hay’at asosida — birinchi o‘rinbosar bilan teng javobgar",
+     "Kollegial asosda — hokimlik a’zolari bilan birgalikda javobgar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   }
+  },
+  {
+   "id": 538,
+   "type": "single",
+   "stem": "Xalq deputatlari Samarqand viloyati Kengashining raisi 2026-yil 20-oktabrda Kengash sessiyasini 2026-yil 30-oktabrda ochish to‘g‘risida qaror qabul qildi. Qonunga ko‘ra deputatlar bu qarordan eng kechi bilan qaysi sanada xabardor qilinishi kerak? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+   "payload": {
+    "options": [
+     "2026-yil 27-oktabrda",
+     "2026-yil 25-oktabrda",
+     "2026-yil 29-oktabrda",
+     "2026-yil 23-oktabrda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   }
+  },
+  {
+   "id": 687,
+   "type": "fill_blank",
+   "stem": "Xalq deputatlari viloyat, tuman, shahar Kengashining sessiyasi, basharti unda jami deputatlarning kamida ___ ishtirok etsa, vakolatli hisoblanadi. (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+   "payload": {
+    "options": [
+     "uchdan ikki qismi",
+     "to‘rtdan uch qismi",
+     "yarmidan ko‘prog‘i",
+     "uchdan bir qismi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   }
+  },
+  {
+   "id": 3154,
+   "type": "single",
+   "stem": "Prezident partiya guruhlari bilan maslahatlashib, Buxoro viloyati hokimi lavozimiga nomzodni xalq deputatlari viloyat Kengashiga taqdim etdi. Kengash taqdim etilgan nomzodlarni uch marta rad etdi. Qaysi huquqiy oqibat Qonunga muvofiq? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi)",
+   "payload": {
+    "options": [
+     "Prezident bir oy ichida nomzodni partiya guruhlari bilan qayta maslahatlashib yana ikki marta taqdim etadi",
+     "Prezident hokim vazifasini bajaruvchini tayinlab, Kengashni tarqatishi mumkin; yangi saylov olti oy ichida o‘tkaziladi",
+     "viloyat hokimini Kengashning o‘zi deputatlar orasidan deputatlar umumiy sonining ko‘pchilik ovozi bilan saylaydi",
+     "Prezident hokim vazifasini bajaruvchini tayinlab, Kengashni tarqatishi mumkin; yangi saylov uch oy ichida o‘tkaziladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   }
+  },
+  {
+   "id": 739,
+   "type": "single",
+   "stem": "Xalq deputatlari viloyat, tuman, shahar Kengashining raisi to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16¹-moddasi)",
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 4",
+     "2, 4, 5",
+     "1, 3, 5"
+    ],
+    "statements": [
+     "1) Kengash raisi shu Kengash deputatlari orasidan saylanadi.",
+     "2) Ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas.",
+     "3) Tuman hokimi bir vaqtning o‘zida xalq deputatlari tuman Kengashining raisi bo‘lishi mumkin.",
+     "4) Kengash raisi o‘z vazifalarini bajarish davrida siyosiy partiyaga a’zolikni to‘xtatib turadi.",
+     "5) Kengash raisi ikki yarim yil muddatga saylanadi."
+    ]
+   },
+   "answer": {
+    "index": 1
+   }
+  },
+  {
+   "id": 2892,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashi raisini saylash tartibi haqidagi qaysi fikrlar XATO? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16³-moddasi)",
+   "payload": {
+    "options": [
+     "3, 4",
+     "1, 3",
+     "2, 4",
+     "2, 5"
+    ],
+    "statements": [
+     "1) Kengashning birinchi sessiyasi Kengash raisini saylashdan boshlanadi",
+     "2) rais lavozimiga nomzodlar hokimning taqdimiga binoan deputatlar orasidan shakllantiriladi",
+     "3) siyosiy partiyalar vakillari guruhining tarkibi to‘g‘risidagi qaror deputatlar umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi",
+     "4) ayni bir shaxs bir vaqtning o‘zida boshqa tuman Kengashining ham raisi etib saylanishi mumkin",
+     "5) nomzod Kengash deputatlari umumiy sonining ko‘pchilik ovozini olsa, saylangan hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   }
+  },
+  {
+   "id": 3215,
+   "type": "single",
+   "stem": "Xalq deputatlari viloyat Kengashining sessiyalari va Kengash raisini muddatidan ilgari lavozimidan ozod qilish to‘g‘risidagi quyidagi fikrlardan qaysilari TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16⁴, 17-moddalari)",
+   "payload": {
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) Kengash sessiyalari zaruratga qarab, har chorakda kamida bir marta chaqiriladi.",
+     "2) Yangi saylangan Kengashning birinchi sessiyasini tegishli hududiy saylov komissiyasining raisi ochib beradi.",
+     "3) Sessiya, agar unda jami deputatlarning kamida yarmi ishtirok etsa, vakolatli hisoblanadi.",
+     "4) Kengash raisini muddatidan ilgari ozod qilish masalasi deputatlar umumiy sonining kamida to‘rtdan bir qismidan iborat guruh taklifiga binoan ko‘riladi.",
+     "5) Kengash raisini muddatidan ilgari ozod qilish to‘g‘risidagi qaror deputatlar umumiy sonining uchdan ikki qismidan ko‘prog‘ining ovozi bilan qabul qilinadi."
+    ]
+   },
+   "answer": {
+    "index": 2
+   }
+  },
+  {
+   "id": 205,
+   "type": "single",
+   "stem": "Viloyat hokimi uzoq muddatli davolanishda bo‘lgani sababli o‘z vazifalarini vaqtincha bajara olmay qoldi. Qonunga ko‘ra bu davrda hokimning vakolatlarini kim bajaradi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+   "payload": {
+    "options": [
+     "Prezident tayinlagan hokim vazifasini bajaruvchi shaxs",
+     "Viloyat hokimligi apparati rahbari yoki uning o‘rinbosari",
+     "Birinchi o‘rinbosar yoki topshiriq bilan o‘rinbosarlardan biri",
+     "Xalq deputatlari viloyat Kengashining raisi yoki uning o‘rinbosari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   }
+  },
+  {
+   "id": 2923,
+   "type": "case",
+   "stem": "“Yangiobod” shahrining yangi hokimi qanday tartibda lavozimga tayinlanadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi)",
+   "payload": {
+    "options": [
+     "Tuman hokimi tayinlaydi, tuman xalq deputatlari Kengashi tasdiqlaydi",
+     "Viloyat hokimi tayinlaydi, viloyat xalq deputatlari Kengashi tasdiqlaydi",
+     "Viloyat hokimi tayinlaydi, shahar xalq deputatlari Kengashi tasdiqlaydi",
+     "Tuman xalq deputatlari Kengashi saylaydi, tuman hokimi tasdiqlaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   }
+  },
+  {
+   "id": 156,
+   "type": "matching",
+   "stem": "Lavozimni unga tayinlash tartibi bilan moslashtiring. (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2 va 21-moddalari)",
+   "payload": {
+    "left": [
+     "Viloyat hokimi",
+     "Tuman hokimi",
+     "Tumanga bo‘ysunadigan shahar hokimi",
+     "Tuman hokimining o‘rinbosari"
+    ],
+    "right": [
+     "Tuman hokimi tayinlaydi, xalq deputatlari tuman Kengashi tasdiqlaydi",
+     "Prezident tayinlaydi, xalq deputatlari viloyat Kengashi tasdiqlaydi",
+     "Tuman hokimi yuqori turuvchi hokim bilan kelishib tayinlaydi, qaror tuman Kengashi tasdig‘iga kiritiladi",
+     "Viloyat hokimi tayinlaydi, xalq deputatlari tuman Kengashi tasdiqlaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     0,
+     2
+    ]
+   }
+  },
+  {
+   "id": 595,
+   "type": "single",
+   "stem": "Viloyat va Toshkent shahar hokimini lavozimga tayinlash tartibiga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi)",
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ],
+    "statements": [
+     "1) Hokimlarning vakolatlari muddati — yetti yil.",
+     "2) Nomzod Prezident tomonidan Kengashdagi partiya guruhlarining har biri bilan maslahatlashuvlardan so‘ng taqdim etiladi.",
+     "3) Nomzod Kengash deputatlari umumiy sonining ko‘pchilik ovozini olsa, tasdiqlangan hisoblanadi.",
+     "4) Kengash nomzodni rad etsa, Prezident bir oy ichida yana faqat bir marta nomzod taqdim etish huquqiga ega.",
+     "5) Nomzod Kengashda ko‘rib chiqilayotganda korrupsiyaga qarshi kurashish rejasini taqdim etadi."
+    ]
+   },
+   "answer": {
+    "index": 1
+   }
+  },
+  {
+   "id": 3303,
+   "type": "single",
+   "stem": "Tuman hokimi kimlar oldida hisobdor? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1-moddasi)",
+   "payload": {
+    "options": [
+     "Prezident va tuman Kengashi oldida",
+     "yuqori turuvchi hokim va tuman Kengashi oldida",
+     "Vazirlar Mahkamasi va viloyat Kengashi oldida",
+     "viloyat hokimi va viloyat Kengashi oldida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   }
+  },
+  {
+   "id": 1536,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashi raisini muddatidan ilgari lavozimidan ozod qilish tartibiga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16⁴-moddasi)",
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "2, 3, 4",
+     "3, 4, 5",
+     "1, 2, 5"
+    ],
+    "statements": [
+     "1) masala Kengash deputatlari umumiy sonining kamida uchdan bir qismidan iborat deputatlar guruhining taklifiga binoan ko‘rib chiqiladi",
+     "2) qaror Kengash deputatlari umumiy sonining yarmidan ko‘prog‘i ovozi bilan qabul qilinadi",
+     "3) masala ko‘rib chiqilayotganda sessiyada Kengash doimiy komissiyalari raislaridan biri raislik qiladi",
+     "4) ozod qilish to‘g‘risidagi qaror sessiyada raislik qiluvchi tomonidan imzolanadi",
+     "5) masala ko‘rib chiqilayotganda sessiyada tegishli hudud hokimi raislik qiladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   }
+  },
+  {
+   "id": 2740,
+   "type": "case",
+   "stem": "Sessiya vakolatlimi va qaror qabul qilinganmi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+   "payload": {
+    "options": [
+     "Sessiya vakolatli va qaror qabul qilingan — hozir bo‘lganlarning ko‘pchiligi yoqlagan",
+     "Sessiya vakolatsiz — kamida 34 nafar deputat ishtirok etishi kerak edi",
+     "Sessiya vakolatli, lekin qaror qabul qilinmagan — kamida 23 ta ovoz kerak edi",
+     "Sessiya vakolatli, lekin qaror qabul qilinmagan — kamida 31 ta ovoz kerak edi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   }
+  },
+  {
+   "id": 2498,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashi sessiyalarini chaqirish tartibiga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+   "payload": {
+    "options": [
+     "1, 3",
+     "3, 4",
+     "1, 2",
+     "2, 4"
+    ],
+    "statements": [
+     "1) sessiya, zaruratga qarab, har chorakda kamida bir marta chaqiriladi",
+     "2) sessiyalar Kengash raisi, u yo‘qligida esa hokim tomonidan chaqiriladi",
+     "3) sessiya deputatlarning kamida uchdan ikki qismining tashabbusiga yoki hokimning taklifiga binoan ham chaqirilishi mumkin",
+     "4) sessiyani chaqirish to‘g‘risidagi qarordan deputatlar sessiya ochilishidan kamida o‘n kun oldin xabardor qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   }
+  },
+  {
+   "id": 2875,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashining raisi maqomiga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16¹-moddasi)",
+   "payload": {
+    "options": [
+     "2, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5",
+     "1, 3, 5"
+    ],
+    "statements": [
+     "1) Kengash raisi Kengashning vakolatlari muddatiga saylanadi",
+     "2) hokim lavozimini egallab turgan shaxs bir vaqtning o‘zida Kengash raisi lavozimini egallashi mumkin",
+     "3) ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas",
+     "4) Kengash raisi o‘z vazifalarini bajarish davrida doimiy komissiyalardan biriga rahbarlik qiladi",
+     "5) Kengash raisi o‘z vazifalarini bajarish davrida siyosiy partiyaga a’zoligini to‘xtatib turadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   }
+  },
+  {
+   "id": 341,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashi va uning raisiga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 16 va 16¹-moddalari)",
+   "payload": {
+    "options": [
+     "1, 3, 5",
+     "1, 2, 4",
+     "2, 3, 4",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) Xalq deputatlari Kengashlarining vakolatlari muddati — besh yil.",
+     "2) Favqulodda holat amal qilishining butun muddati ichida xalq deputatlari Kengashlariga saylovlar o‘tkazilmaydi.",
+     "3) Ayni bir shaxs surunkasiga uch muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas.",
+     "4) Kengash raisi o‘z vazifalarini bajarish davrida siyosiy partiyaga a’zolikni to‘xtatib turadi.",
+     "5) Kengash raisi bir vaqtda doimiy komissiyalardan biriga raislik qilishi mumkin."
+    ]
+   },
+   "answer": {
+    "index": 1
+   }
+  },
+  {
+   "id": 1285,
+   "type": "single",
+   "stem": "Viloyat hokimining birinchi o‘rinbosari va o‘rinbosarlarini lavozimga tayinlash qanday amalga oshiriladi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 21-moddasi)",
+   "payload": {
+    "options": [
+     "Hokim tomonidan Vazirlar Mahkamasi bilan kelishilgan holda tayinlanadi, Kengash tasdig‘i talab etilmaydi",
+     "Viloyat xalq deputatlari Kengashi tomonidan hokim taqdimiga binoan deputatlar orasidan saylanadi",
+     "Prezident tomonidan hokim taqdimiga binoan tayinlanadi, bu haqda Senat xabardor qilinadi",
+     "Hokim tomonidan Prezident belgilaydigan tartibda tayinlanadi, qaror Kengashning tasdig‘iga kiritiladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   }
+  },
+  {
+   "id": 2131,
+   "type": "case",
+   "stem": "Qonunga ko‘ra Kengashning organlari qaysi sanadan kechiktirmay tuzilishi kerak? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 17-moddasi)",
+   "payload": {
+    "options": [
+     "2029-yil 28-noyabrdan",
+     "2030-yil 14-fevraldan",
+     "2029-yil 14-dekabrdan",
+     "2029-yil 18-noyabrdan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   }
+  },
+  {
+   "id": 2161,
+   "type": "single",
+   "stem": "Xalq deputatlari Kengashining so‘roviga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25⁶-moddasi)",
+   "payload": {
+    "options": [
+     "1, 3, 5",
+     "2, 4, 5",
+     "2, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "1) Kengash so‘rovini yuborish to‘g‘risidagi qaror Kengash deputatlari umumiy sonining ko‘pchilik ovozi bilan qabul qilinadi",
+     "2) agar boshqa muddat belgilanmagan bo‘lsa, Kengash so‘roviga yozma javob so‘rov olingan kundan e’tiboran o‘n kundan kechiktirmay yuborilishi kerak",
+     "3) Kengash so‘rovini yuborish to‘g‘risidagi taklif faqat Kengash raisining tashabbusi bilan sessiyada ko‘rib chiqiladi",
+     "4) Kengash so‘roviga yozma javob Kengash sessiyasida raislik qiluvchi tomonidan o‘qib eshittiriladi",
+     "5) Kengash so‘rovi sudlarning ish yurituvidagi muayyan ishlar va materiallarni ko‘rib chiqishga ham taalluqli bo‘lishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 3
+   }
+  },
+  {
+   "id": 2236,
+   "type": "single",
+   "stem": "Hokimni lavozimga tayinlash va uning vakolat muddatiga oid qaysi fikrlar TO‘G‘RI? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi)",
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "3, 4, 5",
+     "1, 4, 5"
+    ],
+    "statements": [
+     "1) viloyat hokimi nomzodi tegishli Kengash deputatlari umumiy sonining uchdan ikki qismidan ko‘prog‘i ovozini olsa, tasdiqlangan hisoblanadi",
+     "2) hokimlarning vakolatlari muddati — besh yil",
+     "3) ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir viloyat, tuman, shahar hokimi etib tayinlanishi mumkin emas",
+     "4) tuman, shahar hokimlari Vazirlar Mahkamasi tomonidan tayinlanadi va lavozimidan ozod etiladi",
+     "5) viloyat, tuman, shahar hokimi tegishli xalq deputatlari Kengashi deputati etib saylanishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   }
+  },
+  {
+   "id": 2387,
+   "type": "case",
+   "stem": "Qonunga ko‘ra hokim endi nimaga haqli? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 26-moddasi)",
+   "payload": {
+    "options": [
+     "Kengashni tarqatib yuborish to‘g‘risida Prezidentga taklif kiritishga va qarorni ijro etmaslikka",
+     "Kengashning qarorini o‘z qarori bilan bekor qilishga va bu haqda Vazirlar Mahkamasini xabardor qilishga",
+     "Kengash qarorining ijrosini to‘xtatib turib, masalani Konstitutsiyaviy sudning ko‘rib chiqishiga yuborishga",
+     "Qarorni bekor qildirish uchun yuqori turuvchi Kengashga, Oliy Majlis Senatiga yoki sudga murojaat etishga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   }
+  },
+  {
+   "id": 977,
+   "type": "case",
+   "stem": "Shu holatda qonun qanday huquqiy oqibatni nazarda tutadi? (“Mahalliy davlat hokimiyati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 2-moddasi)",
+   "payload": {
+    "options": [
+     "Vazirlar Mahkamasi hokim vazifasini bajaruvchini tayinlaydi, Kengashga yangi saylov olti oy ichida o‘tkaziladi",
+     "Kengash hokimni o‘z deputatlari orasidan mustaqil saylaydi, Prezident uni bir oy ichida farmon bilan tasdiqlaydi",
+     "Prezident hokim vazifasini bajaruvchini tayinlash va Kengashni tarqatib yuborish huquqiga ega, saylov uch oy ichida o‘tkaziladi",
+     "Prezident nomzodni to‘rtinchi marta taqdim etadi va u hozir bo‘lgan deputatlarning ko‘pchilik ovozi bilan tasdiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   }
+  }
+ ]
+}

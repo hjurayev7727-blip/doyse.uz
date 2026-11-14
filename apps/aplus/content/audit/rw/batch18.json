@@ -1,0 +1,1268 @@
+{
+ "batch": 18,
+ "questions": [
+  {
+   "id": 286,
+   "type": "single",
+   "stem": "Advokatlar palatasining Konferensiyasi qancha vaqtda bir marta chaqiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "10 yilda bir marta",
+     "Kamida 5 yilda bir marta",
+     "2 yilda bir marta",
+     "Har yili"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konferensiya kamida 5 yilda bir marta chaqiriladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 12²-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 611,
+   "type": "single",
+   "stem": "Advokatning yordamchisi bo‘lish uchun qanday talab bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Malaka imtihonini topshirib, guvohnoma olgan bo‘lish",
+     "Yuridik ma’lumotga ega O‘zbekiston fuqarosi bo‘lish",
+     "Advokatlik litsenziyasiga ega O‘zbekiston fuqarosi bo‘lish",
+     "Oliy yuridik ma’lumot va kamida 3 yillik ish stajiga ega bo‘lish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-modda: yuridik ma’lumotga ega bo‘lgan O‘zbekiston Respublikasi fuqarosi advokat yordamchisi bo‘lishi mumkin.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 651,
+   "type": "single",
+   "stem": "Advokatlar palatasi raisi qancha muddatga saylanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 yil",
+     "3 yil",
+     "7 yil",
+     "4 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Rais 5 yil muddatga saylanadi va ketma-ket ikki muddatdan ortiq bu lavozimni egallay olmaydi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 12²-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 671,
+   "type": "single",
+   "stem": "Advokatlik faoliyatini litsenziyalash tartibini kim belgilaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Adliya vazirligi",
+     "Vazirlar Mahkamasi",
+     "Oliy Majlis",
+     "Advokatlar palatasi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3¹-modda: litsenziyalash tartibini Vazirlar Mahkamasi belgilaydi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 673,
+   "type": "single",
+   "stem": "Advokatura faoliyati ustidan nazoratni qaysi organ amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy sud",
+     "Prokuratura",
+     "Adliya vazirligi",
+     "Ichki ishlar vazirligi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Nazorat organi — O‘zbekiston Respublikasi Adliya vazirligi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 693,
+   "type": "case",
+   "stem": "Bu qanday baholanadi?",
+   "context": "Advokat sud majlisida ishonch bildiruvchi shaxs bilan bo‘lgan suhbat mazmunini jurnalistlarga oshkor qildi.",
+   "payload": {
+    "options": [
+     "Faqat jinoyat ishlarida taqiqlanadi, fuqarolik ishlarida mumkin",
+     "Advokatlik sirini oshkor etish — mutlaqo man etilgan",
+     "Oshkoralik prinsipiga mos — advokat ma’lumotni oshkor eta oladi",
+     "Sud ruxsati bo‘lsa, advokatlik sirini oshkor etish mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "9-modda: suhbatda to‘xtalgan barcha masalalar advokatlik siri hisoblanadi va uni oshkor etish mutlaqo man etiladi — bundan istisno yo‘q.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 744,
+   "type": "single",
+   "stem": "Advokat yordamchisiga qo‘yilgan cheklovlarni aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Advokat huquqlariga ega bo‘lmaydi",
+     "Tergov organlarida ishlarni olib borishga yo‘l qo‘yilmaydi",
+     "Sudlarda ishlarni olib borishga yo‘l qo‘yilmaydi",
+     "Advokat ko‘rsatmasisiz mustaqil ish yuritadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Yordamchi aksincha, advokatning ko‘rsatmasiga binoan topshiriqlarni bajaradi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 769,
+   "type": "single",
+   "stem": "Litsenziyani to‘xtatib turishning maksimal muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 oy",
+     "2 yil",
+     "1 yil",
+     "3 oy"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Eng og‘ir intizomiy jazo — litsenziyani to‘xtatib turish; maksimal muddat 6 oy.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 772,
+   "type": "single",
+   "stem": "9-moddaga ko‘ra advokatlik siriga nimalar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4"
+    ],
+    "statements": [
+     "Shaxsning advokatga murojaat etganligining o‘zi",
+     "Murojaat etilgan masalalar",
+     "Advokat bergan maslahat va tushuntirishlarning mohiyati",
+     "Advokatning ish haqi miqdori"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1, 2, 3 va suhbatda to‘xtalgan barcha masalalar — advokatlik siri. Ish haqi miqdori sirga kirmaydi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 918,
+   "type": "single",
+   "stem": "Advokatlik guvohnomasi qancha muddatda beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 ish kuni",
+     "10 ish kuni",
+     "5 ish kuni",
+     "1 ish kuni"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3¹-modda: hujjatlar olinganidan 2 ish kuni ichida beriladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 945,
+   "type": "single",
+   "stem": "Malaka imtihonini topshira olmagan talabgor qachon qayta topshirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida 6 oydan keyin",
+     "1 oydan keyin",
+     "3 oydan keyin",
+     "1 yildan keyin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3¹-modda: takroran topshirishga kamida 6 oydan keyin qo‘yiladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 962,
+   "type": "single",
+   "stem": "Talabgor advokat maqomini qachondan oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Imtihonni topshirgan kundan",
+     "Advokatlar palatasiga a’zo bo‘lgan kundan",
+     "Litsenziya olingan kundan",
+     "Guvohnoma berilgan kundan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3¹-modda: talabgor guvohnoma berilgan kundan e’tiboran advokat maqomini oladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1046,
+   "type": "single",
+   "stem": "Advokatning stajyori uchun qanday talab bor?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Malaka imtihoni",
+     "Litsenziya",
+     "Har qanday oliy ma’lumot",
+     "Oliy yuridik ma’lumot"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8¹-modda: oliy yuridik ma’lumotga ega bo‘lgan shaxs stajyor bo‘lishi mumkin; u mustaqil ravishda advokatlik faoliyati bilan shug‘ullanishga haqli emas.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 8¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1080,
+   "type": "single",
+   "stem": "6-moddaga ko‘ra advokatning huquqlarini aniqlang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Dalillarni to‘plash va taqdim etish",
+     "Davlat organlaridan ma’lumotnoma va hujjatlar so‘rash",
+     "Ekspertlardan yozma xulosa so‘rash",
+     "Guvohlarni majburan chaqirish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1, 2, 3 — to‘g‘ri. Advokat shaxslarni so‘rovdan o‘tkazishi mumkin, lekin majburan chaqirish huquqiga ega emas — bu tergov organlarining vakolati.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1113,
+   "type": "single",
+   "stem": "Kim stajirovkasiz malaka imtihonida ishtirok etishga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat kamida 10 yillik stajga ega sobiq sudyalar (Oliy sud va viloyat sudlari)",
+     "Hech kim — barcha nomzodlar olti oylik stajirovkadan o‘tishi shart",
+     "Kamida 3 yillik yuridik stajga ega shaxslar (sudya, tergovchi, prokuror va h.k.)",
+     "Har qanday oliy yuridik ma’lumotli shaxs, yuridik stajidan qat’i nazar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3¹-modda: sudya, tergovchi, prokuror kabi lavozimlarda kamida 3 yillik yuridik stajga ega bo‘lganlar stajirovkasiz imtihonga qo‘yiladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1271,
+   "type": "single",
+   "stem": "Advokatlik litsenziyasini qaysi organlar beradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qoraqalpog‘iston Adliya vazirligi, viloyat va Toshkent shahar adliya boshqarmalari",
+     "Advokatlar palatasi va uning Qoraqalpog‘iston, viloyatlar va Toshkent shahar hududiy boshqarmalari",
+     "Faqat O‘zbekiston Respublikasi Adliya vazirligi markaziy apparati, hududiy organlar emas",
+     "Oliy sud va Qoraqalpog‘iston, viloyatlar va Toshkent shahar sudlari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3¹-modda: litsenziya Qoraqalpog‘iston Respublikasi Adliya vazirligi, viloyatlar va Toshkent shahar adliya boshqarmalari tomonidan, malaka komissiyalarining qarorlari asosida beriladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1331,
+   "type": "single",
+   "stem": "Advokat kasbiy malakasini qancha vaqtda bir marta oshirishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Talab yo‘q",
+     "Har yili",
+     "3 yilda kamida 1 marta",
+     "5 yilda 1 marta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Advokat 3 yilda kamida bir marta kasbiy malakasini oshirishi shart.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1428,
+   "type": "single",
+   "stem": "Advokatlar hay’atida a’zolar soni nechtadan kam bo‘lmasligi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "5 nafar",
+     "10 nafar",
+     "20 nafar",
+     "15 nafar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Advokatlar hay’atida a’zolar soni 10 tadan kam bo‘lmasligi kerak.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1472,
+   "type": "single",
+   "stem": "Litsenziya olish uchun stajirovka muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Kamida 6 oy",
+     "Kamida 1 oy",
+     "Kamida 1 yil",
+     "Kamida 3 oy"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3¹-modda: talabgor advokatlik tuzilmasida kamida 3 oy muddat stajirovka o‘tishi kerak.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1694,
+   "type": "single",
+   "stem": "Advokatlik sirini oshkor etish qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ishonch bildiruvchi roziligi bilan mumkin",
+     "Mutlaqo man etiladi",
+     "Sud ruxsati bilan mumkin",
+     "Prokuratura talabiga ko‘ra mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "9-modda: advokatlik sirini oshkor etish va bu ma’lumotlardan foydalanish mutlaqo man etiladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1848,
+   "type": "matching",
+   "stem": "Advokatura tizimidagi shaxs va uning maqomini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Advokat",
+     "Stajyor",
+     "Yordamchi",
+     "Malaka komissiyasi"
+    ],
+    "right": [
+     "Yuridik ma’lumotli, advokat huquqlariga ega emas",
+     "Litsenziya berish to‘g‘risida qaror qabul qiladi",
+     "Litsenziya va guvohnomaga ega, mustaqil faoliyat yuritadi",
+     "Oliy yuridik ma’lumotli, mustaqil faoliyat yurita olmaydi"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     3,
+     0,
+     1
+    ]
+   },
+   "explanation": "8, 8¹ va 3¹-moddalar: uch maqom va ularning farqi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1854,
+   "type": "single",
+   "stem": "Moliya-xo‘jalik faoliyatini tekshirish natijasida jazo qo‘llash muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "3 yil",
+     "6 oy",
+     "2 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Moliya-xo‘jalik tekshiruvi bo‘yicha jazo qo‘llash muddati — 2 yil.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1912,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Talabgor malaka imtihonidan yiqildi va uch oydan keyin qayta topshirmoqchi.",
+   "payload": {
+    "options": [
+     "Yo‘q — kamida bir yil kutishi kerak",
+     "Yo‘q — kamida 6 oydan keyin qo‘yiladi",
+     "Ha — malaka komissiyasi ruxsati bilan",
+     "Ha — qayta topshirishga cheklov yo‘q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3¹-modda: imtihonni topshira olmagan talabgor uni takroran topshirishga kamida 6 oydan keyin qo‘yiladi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1987,
+   "type": "single",
+   "stem": "Advokat ishonch bildiruvchi shaxs bilan qanday uchrashishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Haftada bir marta, har biri ko‘pi bilan ikki soat davom etadigan",
+     "Maxfiylik sharoitida, cheklovsiz — qamoqda saqlash davrida ham",
+     "Faqat tergovchi yoki surishtiruvchining yozma ruxsati bilan",
+     "Faqat sud majlisidan oldin, tergovchi ishtirokida va vaqt cheklovi bilan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-modda: advokat ishonch bildiruvchi shaxs bilan maxfiylik sharoitida, qamoqda saqlab turish davrida ham cheklovsiz uchrashish huquqiga ega.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2214,
+   "type": "single",
+   "stem": "Og‘ir qoidabuzarlik uchun litsenziyasi tugatilgan shaxs qachon qayta talabgor bo‘la oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 yildan keyin",
+     "3 yildan keyin",
+     "Umuman bo‘la olmaydi",
+     "1 yildan keyin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Og‘ir qoidabuzarlik uchun litsenziyasi tugatilgan shaxs uchun qayta talabgor bo‘lish taqiqi — 3 yil.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2257,
+   "type": "single",
+   "stem": "Intizomiy javobgarlikda nechta jazo turi nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 ta",
+     "5 ta",
+     "2 ta",
+     "3 ta"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "14-modda: intizomiy ish yuritishda 3 ta jazo turi nazarda tutilgan.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2273,
+   "type": "case",
+   "stem": "Bu mumkinmi?",
+   "context": "Ikki yillik ish stajiga ega advokat o‘ziga stajyor olmoqchi.",
+   "payload": {
+    "options": [
+     "Yo‘q — advokatda kamida 3 yillik staj bo‘lishi kerak",
+     "Ha — Advokatlar palatasi hududiy boshqarmasi ruxsati bilan",
+     "Ha — stajirovka rahbari uchun staj muhim emas",
+     "Yo‘q — faqat yordamchi olishi mumkin, stajyor emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "8¹-modda: kamida 3 yillik ish stajiga ega bo‘lgan advokat stajyorga ega bo‘lishga haqli.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 8¹-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2294,
+   "type": "single",
+   "stem": "Advokat maqomi berilgani haqida Advokatlar palatasi qancha muddatda xabardor qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "7 kunlik",
+     "10 kunlik",
+     "1 kunlik",
+     "3 kunlik"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3¹-modda: Advokatlar palatasi 3 kunlik muddat ichida xabardor qilinadi.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2331,
+   "type": "single",
+   "stem": "Advokat maqomini to‘xtatib turishning nechta asosi belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "6 ta",
+     "10 ta",
+     "8 ta",
+     "4 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "13¹-moddada advokat maqomini to‘xtatib turishning 8 ta asosi belgilangan.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 13¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2548,
+   "type": "single",
+   "stem": "Imtihonni muvaffaqiyatli topshirgan talabgor qancha muddat ichida adliya organiga murojaat qilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil ichida",
+     "1 oy ichida",
+     "6 oy ichida",
+     "3 oy ichida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3¹-modda: litsenziya olish uchun 3 oy ichida murojaat qilishi kerak.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2573,
+   "type": "fill_blank",
+   "stem": "Litsenziya olish uchun kamida ___ oy stajirovka o‘tish kerak.",
+   "context": null,
+   "payload": {
+    "options": [
+     "12",
+     "6",
+     "1",
+     "3"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3¹-modda: kamida 3 oy.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 3¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2626,
+   "type": "matching",
+   "stem": "Muddat va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "3 oy",
+     "6 oy",
+     "2 ish kuni",
+     "3 kun"
+    ],
+    "right": [
+     "Litsenziya uchun stajirovka muddati",
+     "Imtihonni qayta topshirish uchun eng kam muddat",
+     "Advokatlar palatasini xabardor qilish muddati",
+     "Advokatlik guvohnomasi berish muddati"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     1,
+     3,
+     2
+    ]
+   },
+   "explanation": "3¹-moddadagi muddatlar zanjiri: stajirovka → imtihon → murojaat → guvohnoma → xabar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2671,
+   "type": "single",
+   "stem": "Nojo‘ya xatti-harakat uchun intizomiy jazo qancha muddat ichida qo‘llanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil",
+     "3 oy",
+     "6 oy",
+     "1 oy"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Nojo‘ya xatti-harakat sodir etilganidan e’tiboran 6 oy ichida jazo qo‘llanishi mumkin.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2723,
+   "type": "single",
+   "stem": "“Advokatura to‘g‘risida”gi qonun qachon qabul qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996-yil 27-dekabr",
+     "1991-yil 18-noyabr",
+     "2001-yil 29-avgust",
+     "1996-yil 26-dekabr"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonun 349-I-son bilan 1996-yil 27-dekabrda qabul qilingan — “Siyosiy partiyalar to‘g‘risida”gi qonundan atigi bir kun keyin.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2896,
+   "type": "fill_blank",
+   "stem": "Qonun ___ yilning 27-dekabrida qabul qilingan.",
+   "context": null,
+   "payload": {
+    "options": [
+     "1996",
+     "2001",
+     "1994",
+     "1991"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "1996-yil, 349-I-son.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2989,
+   "type": "single",
+   "stem": "Advokat stajyorga ega bo‘lishi uchun qancha staj talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 yil",
+     "Kamida 3 yil",
+     "1 yil",
+     "5 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8¹-modda: kamida 3 yillik ish stajiga ega bo‘lgan advokat stajyorga ega bo‘lishga haqli.",
+   "source_note": "“Advokatura to‘g‘risida”gi qonun, joriy tahrir, 8¹-modda",
+   "difficulty": 2,
+   "document_id": 8,
+   "pool": "practice",
+   "doc": "“Advokatura to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 104,
+   "type": "matching",
+   "stem": "Tushuncha va uning ma’nosini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Defitsit",
+     "Profitsit",
+     "Subventsiya",
+     "Dotatsiya"
+    ],
+    "right": [
+     "Daromad xarajatdan ko‘p",
+     "Xarajat daromaddan ko‘p",
+     "Umumiy moliyaviy yordam",
+     "Maqsadli moliyaviy yordam"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     0,
+     3,
+     2
+    ]
+   },
+   "explanation": "12 va 55-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 116,
+   "type": "single",
+   "stem": "Davlat byudjetini kim tasdiqlaydi va kim loyihasini tayyorlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis qonun shaklida tasdiqlaydi · Vazirlar Mahkamasi tayyorlaydi",
+     "Hisob palatasi tasdiqlaydi · Moliya vazirligi loyihasini tayyorlaydi",
+     "Vazirlar Mahkamasi qaror shaklida tasdiqlaydi · Moliya vazirligi tayyorlaydi",
+     "Prezident farmon shaklida tasdiqlaydi · Moliya vazirligi tayyorlaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaning 93 va 115-moddalari.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 284,
+   "type": "single",
+   "stem": "Byudjet defitsiti nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlatning tashqi va ichki qarzlari umumiy miqdori",
+     "Xarajat daromaddan ko‘p bo‘lganda hosil bo‘ladigan tafovut",
+     "Kutilmagan xarajatlar uchun yaratiladigan zaxira jamg‘arma",
+     "Daromad xarajatdan ko‘p bo‘lganda hosil bo‘ladigan tafovut"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "12-modda; teskari holat — profitsit.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 12-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 469,
+   "type": "single",
+   "stem": "Byudjet defitsiti qanday qoplanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Himoyalangan moddalardan tashqari barcha xarajatlarni to‘xtatish va qisqartirish bilan",
+     "Qoplanmaydi — defitsit keyingi yil byudjetiga qarz sifatida o‘tkaziladi",
+     "Davlat qimmatli qog‘ozlari, tashqi va ichki qarz hamda zaxira jamg‘arma hisobidan",
+     "Faqat soliq stavkalarini oshirish va yangi soliqlarni joriy etish bilan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "90-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 90-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 496,
+   "type": "single",
+   "stem": "Byudjet daromadlarining turlariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3, 4"
+    ],
+    "statements": [
+     "Soliq daromadlari",
+     "Soliqdan tashqari daromadlar",
+     "Maqsadli daromadlar",
+     "Bepul tushumlar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "9-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 9-modda",
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 534,
+   "type": "single",
+   "stem": "Byudjetning eng katta xarajat moddasi qaysi soha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yo‘l qurilishi — taxminan 20 %",
+     "Ta’lim — taxminan 35–40 %",
+     "Mudofaa — taxminan 30–35 %",
+     "Sog‘liqni saqlash — 40–45 %"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11-modda; sog‘liqni saqlash 10–15 %, mudofaa 5–10 %.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 851,
+   "type": "single",
+   "stem": "Byudjet jarayonining nechta bosqichi mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 ta: tayyorlash, tasdiqlash va ijro etish, nazorat alohida bosqich emas",
+     "5 ta: tayyorlash, ko‘rib chiqish, tasdiqlash, ijro etish va audit",
+     "6 ta: rejalashtirish, tayyorlash, muhokama, tasdiqlash, ijro, hisobot",
+     "4 ta: tayyorlash, ko‘rib chiqish va tasdiqlash, ijro etish, nazorat"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "60-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 60-modda",
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 889,
+   "type": "single",
+   "stem": "Davlat qarzi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolar va yuridik shaxslarning davlat oldidagi soliq bo‘yicha qarzlari",
+     "Defitsitni moliyalashtirish uchun jalb qilingan tashqi va ichki qarzlar",
+     "Tijorat banklari tomonidan korxonalarga berilgan kreditlar yig‘indisi",
+     "Soliq to‘lovchilarning muddati o‘tgan soliq va penya bo‘yicha qarzi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "90-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 90-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1087,
+   "type": "single",
+   "stem": "Davlat byudjeti ijrosini kim nazorat qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Moliya vazirligi — ichki audit organi sifatida",
+     "Markaziy bank — pul-kredit siyosati organi sifatida",
+     "Hisob palatasi — parlament nazorati organi sifatida",
+     "Bosh prokuratura — qonuniylik nazorati organi sifatida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "85-modda va Konstitutsiyaning 94-moddasi.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 85-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1206,
+   "type": "single",
+   "stem": "Davlat moliyaviy nazoratining nechta turi mavjud?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 ta: parlamentar, hukumat, ichki va jamoatchilik nazorati",
+     "5 ta: parlamentar, prezident, hukumat, sud va ichki nazorat",
+     "2 ta: davlat (Hisob palatasi) va nodavlat (auditorlik) nazorati",
+     "3 ta: parlamentar (Hisob palatasi), hukumat va ichki nazorat"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "85-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 85-modda",
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1548,
+   "type": "fill_blank",
+   "stem": "Byudjet loyihasi Oliy Majlisga ___-noyabrgacha taqdim etiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "15",
+     "10",
+     "20",
+     "1"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-noyabr.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 75-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1925,
+   "type": "single",
+   "stem": "Byudjet tizimi nechta darajadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 daraja: respublika, mahalliy va maxsus jamg‘armalar",
+     "2 daraja: respublika byudjeti va mahalliy byudjetlar",
+     "5 daraja: respublika, viloyat, tuman, shahar va mahalla",
+     "4 daraja: respublika, viloyat, tuman va davlat jamg‘armalari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-modda.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1957,
+   "type": "single",
+   "stem": "Maxsus davlat jamg‘armalariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "2, 3, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Pensiya jamg‘armasi",
+     "Bandlikka ko‘maklashish jamg‘armasi",
+     "Ekologiya jamg‘armasi",
+     "Yo‘l jamg‘armasi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Byudjet kodeksining maxsus jamg‘armalar bo‘limi.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2055,
+   "type": "single",
+   "stem": "Byudjet prinsiplari nechta?",
+   "context": null,
+   "payload": {
+    "options": [
+     "9 ta",
+     "7 ta",
+     "5 ta",
+     "12 ta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda: birlik, mustaqillik, to‘liqlik, oshkoralik, samaralilik va boshqalar.",
+   "source_note": "O‘zbekiston Respublikasining Budjet kodeksi, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": false
+  }
+ ]
+}

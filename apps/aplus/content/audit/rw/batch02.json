@@ -1,0 +1,1304 @@
+{
+ "batch": 2,
+ "questions": [
+  {
+   "id": 3074,
+   "type": "open",
+   "stem": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonunga ko‘ra diniy tashkilotlarning markaziy boshqaruv organi O‘zbekistonning kamida nechta ma’muriy-hududiy birligida (Qoraqalpog‘iston Respublikasi, viloyat, Toshkent shahri) ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan bir konfessiyaga mansub mahalliy diniy tashkilotlar tomonidan tashkil etiladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "8 ta",
+    "accepted": [
+     "8",
+     "sakkiz",
+     "sakkizta"
+    ]
+   },
+   "explanation": "Qonunning 3-moddasiga ko‘ra markaziy boshqaruv organi — bir konfessiyaning mahalliy diniy tashkilotlari va diniy ta’lim muassasalari faoliyatini muvofiqlashtirish maqsadida O‘zbekistonning kamida sakkizta ma’muriy-hududiy birligida ro‘yxatdan o‘tib faoliyat ko‘rsatayotgan mahalliy diniy tashkilotlar tomonidan tashkil etilgan diniy tashkilot.",
+   "source_note": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun (O‘RQ-699), 3-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 5,
+   "pool": "variant",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3146,
+   "type": "single",
+   "stem": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonunga ko‘ra diniy tashkilotlarni ro‘yxatdan o‘tkazish va ular faoliyatini to‘xtatib turish haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2",
+     "1, 2, 4",
+     "2, 3",
+     "1, 3, 4"
+    ],
+    "statements": [
+     "1) yangi diniy tashkilotni ro‘yxatdan o‘tkazish to‘g‘risidagi murojaat bir oy ichida ko‘rib chiqiladi",
+     "2) qayta ro‘yxatdan o‘tkazish to‘g‘risidagi murojaat o‘n besh kun ichida ko‘rib chiqiladi",
+     "3) ro‘yxatdan o‘tkazishni rad etish ustidan faqat Din ishlari bo‘yicha qo‘mitaga shikoyat qilinadi",
+     "4) diniy tashkilot faoliyati sud qarori bilan bir yilgacha to‘xtatib turilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonunning 21-moddasiga ko‘ra diniy tashkilotni ro‘yxatdan o‘tkazish uchun hujjatlar murojaat olingan kundan e’tiboran bir oy, qayta ro‘yxatdan o‘tkazish uchun esa o‘n besh kun ichida ko‘rib chiqiladi (1, 2 to‘g‘ri). 23-moddaga ko‘ra rad etish qarori ustidan sudga shikoyat qilinadi (3 xato), 25-moddaga ko‘ra faoliyat sud qarori bilan bir yilgacha emas, olti oygacha to‘xtatib turiladi (4 xato).",
+   "source_note": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun (O‘RQ-699), 21, 23, 25-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 5,
+   "pool": "variant",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3307,
+   "type": "single",
+   "stem": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysi biri diniy tashkilot tashkil etilishi mumkin bo‘lgan shakl HISOBLANMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "markaziy boshqaruv organi",
+     "diniy ta’lim muassasasi",
+     "mahalliy diniy tashkilot",
+     "diniy siyosiy partiya"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-moddaga ko‘ra diniy tashkilot markaziy boshqaruv organi, diniy ta’lim muassasasi yoki mahalliy diniy tashkilot shaklida tashkil etiladi. Diniy ruhdagi siyosiy partiyalarni tuzishga O‘zbekistonda yo‘l qo‘yilmaydi, chunki din davlatdan ajratilgan.",
+   "source_note": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun (O‘RQ-699), 11-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 5,
+   "pool": "variant",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3493,
+   "type": "single",
+   "stem": "2021-yilgi yangi tahrirdagi «Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 4"
+    ],
+    "statements": [
+     "1) missionerlik — aniq maqsadga qaratilgan mafkuraviy ta’sir o‘tkazish orqali shaxsni o‘z diniga kiritish maqsadida unga diniy qarashlarni majburan singdirishga qaratilgan faoliyat",
+     "2) prozelitizm — bir konfessiyaga e’tiqod qiluvchilarni boshqa konfessiyaga o‘tkazishga qaratilgan missionerlik shakli",
+     "3) jamoat joylarida ibodat libosida yurish yangi tahrirda ham taqiqlangan",
+     "4) diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim faoliyati bilan shug‘ullanish qonunga xilof diniy faoliyat hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunning 3-moddasida missionerlik, prozelitizm va «qonunga xilof diniy faoliyat» tushunchalari berilgan: diniy ta’lim muassasalaridan tashqarida xususiy tartibda diniy ta’lim faoliyati bilan shug‘ullanish qonunga xilof diniy faoliyat hisoblanadi (1, 2, 4 to‘g‘ri). 7-moddaga ko‘ra missionerlik va prozelitizmga yo‘l qo‘yilmaydi. Jamoat joylarida ibodat libosida yurish taqig‘i 2021-yilgi yangi tahrirga kiritilmagan (3 xato).",
+   "source_note": "«Vijdon erkinligi va diniy tashkilotlar to‘g‘risida»gi Qonun (O‘RQ-699, 05.07.2021), 3, 7-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 5,
+   "pool": "variant",
+   "doc": "“Vijdon erkinligi va diniy tashkilotlar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3099,
+   "type": "single",
+   "stem": "«Yashil vodiy» siyosiy partiyasini tuzish jarayonida quyidagi harakatlar amalga oshirildi. Qaysilari «Siyosiy partiyalar to‘g‘risida»gi Qonunga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "3, 4",
+     "1, 3",
+     "1, 4"
+    ],
+    "statements": [
+     "1) 60 nafar tashabbuskor tashkiliy qo‘mita tuzdi",
+     "2) tashkiliy qo‘mita tuzilganidan 10 kun o‘tib Adliya vazirligiga xabar qildi",
+     "3) 20 500 imzo Qoraqalpog‘iston Respublikasi, Toshkent shahri va yana oltita viloyatda to‘plandi",
+     "4) tashkiliy qo‘mita tuzilgan kundan boshlab to‘rt oy faoliyat yuritdi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunning 6-moddasiga ko‘ra tashabbuskorlar kamida 50 kishi bo‘lishi, kamida 8 ta hududiy subyektda (shu jumladan QR va Toshkent shahrida) kamida 20 ming imzo to‘planishi kerak: 2 + 6 = 8, shart bajarilgan. Tashkiliy qo‘mita Adliya vazirligiga 7 kundan kechiktirmay xabar qilishi va ko‘pi bilan 3 oy faoliyat ko‘rsatishi mumkin, shuning uchun 2 va 4-harakatlar qonunga zid.",
+   "source_note": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 6-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "variant",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3221,
+   "type": "multi",
+   "stem": "«Siyosiy partiyalar to‘g‘risida»gi Qonunga ko‘ra quyidagilardan qaysilari siyosiy partiyaga a’zo bo‘la OLMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "sudyalar",
+     "Hisob palatasining mansabdor shaxslari",
+     "davlat maktabi o‘qituvchilari",
+     "prokuratura tergovchilari",
+     "mahalliy Kengash deputatlari",
+     "18 yoshga to‘lgan talabalar"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "Qonunning 4-moddasiga ko‘ra sudyalar, Hisob palatasining mansabdor shaxslari, prokurorlar va prokuratura tergovchilari, ichki ishlar, Milliy gvardiya, davlat xavfsizlik xizmati xodimlari, harbiy xizmatchilar, chet el fuqarolari va fuqaroligi bo‘lmagan shaxslar partiyaga a’zo bo‘la olmaydi. O‘qituvchilar, deputatlar va voyaga yetgan talabalar uchun bunday taqiq yo‘q.",
+   "source_note": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 4-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 6,
+   "pool": "variant",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3334,
+   "type": "open",
+   "stem": "Mahalliy Kengashda partiya guruhi shu partiyadan saylangan kamida nechta deputat birlashgan taqdirda tuziladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3 nafar deputat",
+    "accepted": [
+     "3",
+     "uch",
+     "uchta"
+    ]
+   },
+   "explanation": "«Siyosiy partiyalar to‘g‘risida»gi Qonunning 14-moddasiga ko‘ra Jo‘qorg‘i Kenges va xalq deputatlari Kengashlaridagi partiya guruhi kamida uch nafar deputat birlashganda tuziladi.",
+   "source_note": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 14-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "variant",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3335,
+   "type": "open",
+   "stem": "Siyosiy partiyani ro‘yxatdan o‘tkazish to‘g‘risidagi ariza Adliya vazirligiga tushgan kundan boshlab necha oy muddat ichida ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 oy",
+    "accepted": [
+     "1",
+     "bir",
+     "bir oy",
+     "1 oy"
+    ]
+   },
+   "explanation": "Qonunning 8-moddasiga ko‘ra ariza bir oy muddat ichida ko‘rib chiqiladi; qaror qabul qilingach, uzog‘i bilan uch kunda partiya rahbar organiga beriladi.",
+   "source_note": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 8-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "variant",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3484,
+   "type": "single",
+   "stem": "«Siyosiy partiyalar to‘g‘risida»gi Qonunga ko‘ra partiyani ro‘yxatga olish, faoliyatini to‘xtatib turish va tugatish haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3, 4",
+     "1, 2, 3",
+     "2, 4",
+     "3, 4"
+    ],
+    "statements": [
+     "1) partiyani ro‘yxatga olish rad etilishi ustidan Oliy sudga shikoyat qilinishi mumkin",
+     "2) partiya o‘z ustaviga ko‘ra tarqalib ketsa, oliy organi o‘n kun ichida Adliya vazirligiga xabar qiladi",
+     "3) faoliyati to‘xtatib turilgan partiya shu muddat davomida saylovlarda ishtirok eta olmaydi",
+     "4) partiya faoliyati majburiy tugatilganda qaror Adliya vazirligi yoki Bosh prokuror taqdimnomasiga binoan Oliy sud tomonidan qabul qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonunning 9-moddasiga ko‘ra ro‘yxatga olish rad etilishi ustidan Oliy sudga shikoyat qilinadi; 10-moddaga ko‘ra faoliyati to‘xtatilgan partiya OAVdan foydalana olmaydi, tashviqot qila olmaydi va saylovlarda ishtirok etmaydi. 11-moddaga ko‘ra majburiy tugatish Adliya vazirligi yoki Bosh prokuror taqdimnomasiga binoan Oliy sud qarori bilan amalga oshiriladi, o‘z-o‘zini tarqatishda esa xabar uch kun ichida beriladi.",
+   "source_note": "«Siyosiy partiyalar to‘g‘risida»gi Qonun, 9, 10, 11-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 6,
+   "pool": "variant",
+   "doc": "“Siyosiy partiyalar to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3264,
+   "type": "single",
+   "stem": "«Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra respublika ijro etuvchi hokimiyat organlarini ularning ta’rifi bilan moslashtiring: I — vazirlik; II — qo‘mita; III — agentlik; IV — inspeksiya.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 2; II – 3; III – 4; IV – 1",
+     "I – 3; II – 2; III – 4; IV – 1",
+     "I – 2; II – 4; III – 3; IV – 1",
+     "I – 2; II – 3; III – 1; IV – 4"
+    ],
+    "statements": [
+     "1) davlat nazorati va tekshiruvini asosiy vazifa sifatida amalga oshiradi",
+     "2) sohada yagona davlat siyosatini ishlab chiqadi, rahbarlikni yakkaboshchilik asosida tashkil etadi",
+     "3) tarmoq ichidagi faoliyatni muvofiqlashtiradi, rahbarlikni kollegiallik asosida tashkil etadi",
+     "4) davlat xizmatlari ko‘rsatilishini asosiy vazifa sifatida amalga oshiradi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Konstitutsiyaviy qonunning 4-moddasiga ko‘ra vazirlik yagona davlat siyosatini ishlab chiqadi va yakkaboshchilik asosida boshqariladi, qo‘mita tarmoq ichidagi faoliyatni kollegiallik asosida muvofiqlashtiradi. Agentlikning asosiy vazifasi — davlat xizmatlari ko‘rsatish, inspeksiyaniki — davlat nazorati va tekshiruvi; qo‘mita, agentlik va inspeksiya vazirlikning tashkiliy bo‘ysunuvida bo‘ladi.",
+   "source_note": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonun (O‘RQ-982), 4-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 7,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3386,
+   "type": "multi",
+   "stem": "«Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonunga ko‘ra quyidagilardan qaysilari Bosh vazirni Prezident tomonidan lavozimidan ozod etish asoslari hisoblanadi? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bosh vazirning iste’foga chiqish to‘g‘risidagi arizasi",
+     "QPdagi siyosiy partiyalar fraksiyalarining Prezidentga taqdim etgan tashabbusi",
+     "Senatning Bosh vazir faoliyatini qoniqarsiz deb topgan qarori",
+     "QP tomonidan Bosh vazirga ishonchsizlik votumi bildirilishi",
+     "Konstitutsiyaviy sudning Bosh vazir faoliyati haqidagi xulosasi",
+     "Bosh vazirning uch oydan ortiq ta’tilda bo‘lishi"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     1,
+     3
+    ]
+   },
+   "explanation": "Konstitutsiyaviy qonunning 8-moddasiga ko‘ra Bosh vazir ariza, vakolatlarini bajara olmay qolishi, VM tarkibidagi bartaraf etib bo‘lmaydigan ixtiloflar, QPdagi fraksiyalar tashabbusi va ishonchsizlik votumi asosida ozod etiladi; bu hukumatning iste’fosiga olib keladi. Senat qarori, Konstitutsiyaviy sud xulosasi yoki ta’til muddati asos sifatida nazarda tutilmagan.",
+   "source_note": "«O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida»gi Konstitutsiyaviy qonun (O‘RQ-982), 8-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 7,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasi Vazirlar Mahkamasi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3104,
+   "type": "single",
+   "stem": "Budjet kodeksiga ko‘ra navbatdagi yil Davlat budjeti loyihasini tayyorlash bosqichlarini joriy yil ichida ERTAROG‘IDAN KECHROG‘IGA tartiblang.",
+   "context": null,
+   "payload": {
+    "options": [
+     "5, 2, 4, 1, 3",
+     "2, 5, 1, 4, 3",
+     "2, 5, 4, 1, 3",
+     "2, 4, 5, 1, 3"
+    ],
+    "statements": [
+     "1) Hisob palatasi VMga qonun loyihasi va fiskal strategiya bo‘yicha xulosa taqdim etadi",
+     "2) birinchi darajali budjet mablag‘larini taqsimlovchilar IMVga budjet so‘rovlarini taqdim etadi",
+     "3) VM qonun loyihasini Oliy Majlis Qonunchilik palatasiga kiritadi",
+     "4) Iqtisodiyot va moliya vazirligi qonun loyihasi va budjetnomani VMga kiritadi",
+     "5) IMV makroiqtisodiy ko‘rsatkichlarning aniqlashtirilgan prognozini ishlab chiqadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "BK 92-moddasiga ko‘ra budjet so‘rovlari 1-avgustgacha, aniqlashtirilgan makroiqtisodiy prognoz 15-avgustgacha tayyorlanadi. 97-moddaga ko‘ra IMV loyihani VMga 15-sentabrgacha kiritadi, Hisob palatasi xulosasini 5-oktabrdan kechiktirmay beradi, VM esa loyihani qoida tariqasida 15-oktabrdan kechiktirmay Qonunchilik palatasiga kiritadi: 2 → 5 → 4 → 1 → 3.",
+   "source_note": "Budjet kodeksi, 92, 97-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3213,
+   "type": "single",
+   "stem": "Budjet kodeksi tushunchalarini ularning belgilari bilan moslashtiring: I — subvensiya; II — dotatsiya; III — budjet ssudasi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 3; II – 2, 4; III – 1",
+     "I – 2; II – 3, 4; III – 1",
+     "I – 2, 4; II – 3; III – 1",
+     "I – 1, 2; II – 3; III – 4"
+    ],
+    "statements": [
+     "1) qaytarish sharti bilan ajratiladi",
+     "2) muayyan maqsadlarga sarflash sharti bilan, qaytarmaslik sharti asosida beriladi",
+     "3) o‘z daromadlari yetishmaganda daromad va xarajat farqini qoplash uchun qaytarmaslik sharti bilan beriladi",
+     "4) foydalanilmagan qismi joriy molia yili oxirida yuqori turuvchi budjetga qaytarilishi kerak"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "BK 3-moddasiga ko‘ra subvensiya — muayyan maqsadlarga sarflash sharti bilan qaytarmaslik sharti asosida ajratiladigan mablag‘; 135-moddaga ko‘ra foydalanilmagan subvensiyalar yil oxirida yuqori turuvchi budjetga qaytariladi (2, 4). Dotatsiya — o‘z daromadlari yetishmaganda farqni qoplash uchun qaytarmaslik sharti bilan beriladi (3); budjet ssudasi esa qaytarish sharti bilan ajratiladi (1).",
+   "source_note": "Budjet kodeksi, 3, 135, 137-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3289,
+   "type": "open",
+   "stem": "Budjet kodeksiga ko‘ra budjet tizimi budjetlarini shakllantirish, tuzish, qabul qilish, tasdiqlash va ijro etish qaysi valyutada amalga oshiriladi? (1 so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "So‘m (milliy valyuta)",
+    "accepted": [
+     "so‘m",
+     "som",
+     "so'm",
+     "milliy valyuta so‘m",
+     "o‘zbek so‘mi",
+     "sum"
+    ]
+   },
+   "explanation": "BK 6-moddasiga ko‘ra molia yili uchun budjet tizimi budjetlarini shakllantirish, tuzish, ko‘rib chiqish, qabul qilish, tasdiqlash va ijro etish milliy valyuta — so‘mda amalga oshiriladi.",
+   "source_note": "Budjet kodeksi, 6-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3290,
+   "type": "open",
+   "stem": "Budjet tizimi budjetlariga tushumlarni kiritish bilan bog‘liq barcha operatsiyalar joriy molia yilining qaysi kunida yakunlanadi? (2–3 so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Oxirgi ish kuni",
+    "accepted": [
+     "oxirgi ish kuni",
+     "oxirgi ish kunida",
+     "molia yilining oxirgi ish kuni",
+     "yilning oxirgi ish kuni"
+    ]
+   },
+   "explanation": "BK 131-moddasiga ko‘ra tushumlar bilan bog‘liq operatsiyalar joriy molia yilining oxirgi ish kunida yakunlanadi; to‘lovlar esa molia yiliga qo‘shimcha vaqt davri tugaganidan so‘ng yakunlanadi.",
+   "source_note": "Budjet kodeksi, 131-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3380,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari Budjet kodeksida mustahkamlangan budjet tizimi PRINSIPLARI hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "2, 4, 5, 6",
+     "1, 3, 4, 6",
+     "1, 2, 4, 6"
+    ],
+    "statements": [
+     "1) kassaning yagonaligi",
+     "2) ochiqlik",
+     "3) budjet sirining daxlsizligi",
+     "4) budjet tizimi budjetlarining mustaqilligi",
+     "5) federalizm",
+     "6) budjet jarayoni ishtirokchilarining javobgarligi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "BK 7-moddasiga ko‘ra budjet tizimi prinsiplariga yagonalik, ma’muriy-hududiy tuzilishga muvofiqlik, balanslilik, mustaqillik, natijadorlik, kassaning yagonaligi, budjet jarayoni ishtirokchilarining javobgarligi va ochiqlik kiradi. «Budjet sirining daxlsizligi» va «federalizm» prinsiplari mavjud emas — aksincha, 17-modda ochiqlikni talab qiladi.",
+   "source_note": "Budjet kodeksi, 7, 17-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3489,
+   "type": "single",
+   "stem": "Budjet kodeksiga ko‘ra Davlat budjeti qaysi darajadagi budjetlardan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Respublika budjeti va davlat maqsadli jamg‘armalari budjetlari",
+     "Respublika budjeti; Qoraqalpog‘iston budjeti, viloyatlar va Toshkent shahar mahalliy budjetlari",
+     "Respublika budjeti, davlat maqsadli jamg‘armalari va budjet tashkilotlarining xarajatlar smetalari",
+     "Respublika budjeti hamda budjet tashkilotlarining budjetdan tashqari jamg‘armalari"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "BK 34-moddasiga ko‘ra Davlat budjeti O‘zbekiston Respublikasining respublika budjeti hamda Qoraqalpog‘iston Respublikasi budjeti, viloyatlar va Toshkent shahar mahalliy budjetlaridan iborat. Davlat maqsadli jamg‘armalari va budjetdan tashqari jamg‘armalar 6-moddaga ko‘ra budjet tizimiga kiradi, lekin Davlat budjeti tarkibiga emas.",
+   "source_note": "Budjet kodeksi, 6, 34-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3546,
+   "type": "single",
+   "stem": "Budjet kodeksiga ko‘ra Davlat budjeti taqchilligini qoplash manbalari tasnifi ularni qanday guruhlashdan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Soliqli va soliqsiz manbalar",
+     "Respublika va mahalliy manbalar",
+     "Ichki va tashqi manbalar",
+     "Joriy va kapital manbalar"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "BK 24-moddasiga ko‘ra Davlat budjeti taqchilligini qoplash manbalari tasnifi ularni ichki va tashqi manbalar bo‘yicha guruhlashdan iborat. Boshqa javoblar daromadlar tasnifi (21-modda) yoki budjet darajalari bilan bog‘liq tushunchalarni chalkashtiradi.",
+   "source_note": "Budjet kodeksi, 24-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 9,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Budjet kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3031,
+   "type": "single",
+   "stem": "Dilnoza 2026-yil 10-yanvarda akasiga avtomobilini sotish uchun notarial ishonchnoma berdi; ishonchnoma O‘zbekiston hududida foydalanish uchun mo‘ljallangan, unda amal qilish muddati ko‘rsatilmagan. Ishonchnoma qachongacha o‘z kuchini saqlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2027-yil 10-yanvargacha",
+     "2026-yil 10-iyulgacha",
+     "2029-yil 10-yanvargacha",
+     "Dilnoza uni bekor qilgunicha"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 139-moddasiga ko‘ra muddati ko‘rsatilmagan ishonchnoma berilgan kundan boshlab bir yil mobaynida kuchda bo‘ladi. Uch yil — ishonchnomaning eng uzoq muddati, «bekor qilgunicha» qoidasi esa faqat chet elda harakatlarni amalga oshirishga mo‘ljallangan notarial ishonchnomaga tegishli.",
+   "source_note": "Fuqarolik kodeksi, 139-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3046,
+   "type": "single",
+   "stem": "Aziz aka 2026-yil 5-iyunda vasiyatnoma qoldirmay vafot etdi. Undan xotini, voyaga yetgan ikki o‘g‘li, onasi va tug‘ishgan singlisi qoldi; otasi avvalroq vafot etgan. Er-xotin umumiy mulkidagi xotin ulushi ajratilgandan keyingi meros qiymati 800 mln so‘m. Meros qanday taqsimlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Singlisiga 160 mln; qolgan to‘rt kishiga 160 mln so‘mdan",
+     "Singlisiga 0; xotin, ikki o‘g‘il va onaga 200 mln so‘mdan",
+     "Singlisiga 0; xotinga 400 mln, qolganlarga 133,3 mln so‘mdan",
+     "Singlisiga 0; onasi voris emas, uch kishiga 266,7 mln so‘mdan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "FK 1135-moddasiga ko‘ra bolalar, er (xotin) va ota-ona teng ulushlarda birinchi navbat vorislaridir: 800 : 4 = 200 mln so‘m. Singil 1136-moddaga ko‘ra ikkinchi navbatda bo‘lib, birinchi navbat vorislari mavjudligi sababli meros olmaydi (1134-modda). Xotinga ikki barobar ulush berilmaydi — uning umumiy mulkdagi ulushi 1143-moddaga ko‘ra alohida saqlanadi.",
+   "source_note": "Fuqarolik kodeksi, 1134–1136, 1143-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3069,
+   "type": "open",
+   "stem": "Baliqchi Sherzod qayiq cho‘kishi paytida bedarak yo‘qoldi — uni halok bo‘lgan deb taxmin qilish uchun asos bor. Uning qayerdaligi haqida necha oy mobaynida ma’lumot bo‘lmasa, sud uni vafot etgan deb e’lon qilishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "6 oy",
+    "accepted": [
+     "6",
+     "olti"
+    ]
+   },
+   "explanation": "FK 36-moddasiga ko‘ra o‘lim xavf solib turgan yoki muayyan baxtsiz hodisadan halok bo‘lgan deb taxmin qilish uchun asos bo‘ladigan vaziyatlarda olti oy ma’lumot bo‘lmasligi yetarli.",
+   "source_note": "Fuqarolik kodeksi, 36-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3070,
+   "type": "open",
+   "stem": "Umumiy qoidaga ko‘ra (maxsus vaziyatlarsiz) fuqaroni vafot etgan deb e’lon qilish uchun uning yashash joyida necha yil ma’lumot bo‘lmasligi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3 yil",
+    "accepted": [
+     "3",
+     "uch"
+    ]
+   },
+   "explanation": "FK 36-moddasining birinchi qismiga ko‘ra umumiy muddat — uch yil; harbiy harakatlar bilan bog‘liq holda esa harbiy harakatlar tugaganidan kamida ikki yil o‘tgach e’lon qilinadi.",
+   "source_note": "Fuqarolik kodeksi, 36-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3087,
+   "type": "single",
+   "stem": "Talaba Otabek bog‘da qimmatbaho soat topib, shu kuni ichki ishlar organiga xabar berdi va soatni o‘zida saqladi. Egasi aniqlanmadi va o‘z huquqi haqida arz qilmadi. Otabek soatga qachon mulk huquqini oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Xabar qilinganidan bir oy o‘tgach",
+     "Xabar qilinganidan olti oy o‘tgach",
+     "Xabar qilinganidan bir yil o‘tgach",
+     "Hech qachon — ashyo davlatga o‘tadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "FK 193-moddasiga ko‘ra topilma haqida ichki ishlar organiga xabar qilingan paytdan olti oy mobaynida egasi aniqlanmasa va arz qilmasa, topuvchi mulk huquqini oladi. Ashyo davlat mulkiga faqat topuvchi uni mulk qilib olishdan bosh tortsa o‘tadi.",
+   "source_note": "Fuqarolik kodeksi, 193-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3142,
+   "type": "single",
+   "stem": "Qarz shartnomasiga ko‘ra Olim qarzni 2025-yil 1-iyulda qaytarishi kerak edi, lekin qaytarmadi. Kreditorning talabi bo‘yicha umumiy da’vo muddati qachondan o‘ta boshlaydi va necha yilni tashkil etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnoma tuzilgan kundan; 3 yil",
+     "Ijro muddati tugaganidan keyin; 1 yil",
+     "Shartnoma tuzilgan kundan; 10 yil",
+     "Ijro muddati tugaganidan keyin; 3 yil"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "FK 150-moddasiga ko‘ra umumiy da’vo muddati uch yil. 154-moddaga ko‘ra muayyan ijro muddatiga ega majburiyatlar bo‘yicha da’vo muddati ijro muddati tamom bo‘lganidan keyin o‘ta boshlaydi; shartnoma tuzilgan kun ahamiyatga ega emas.",
+   "source_note": "Fuqarolik kodeksi, 150, 154-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3168,
+   "type": "multi",
+   "stem": "Vorislik haqidagi qaysi fikrlar Fuqarolik kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tug‘ishgan jiyanlar meros qoldiruvchining uchinchi navbatdagi vorislaridir",
+     "Ota va o‘g‘il bir kalendar sutka ichida turli soatlarda vafot etsa, ular bir vaqtda vafot etgan hisoblanadi",
+     "Meros qoldiruvchining vafotidan keyin tug‘ilgan bolasi birinchi navbatdagi vorislar jumlasiga kiradi",
+     "Merosdan voz kechgan merosxo‘r bir oy ichida arizasini qaytarib olishi mumkin",
+     "Ota tomondan ham, ona tomondan ham bobo va buvi ikkinchi navbatdagi vorislardir",
+     "Ota-onalik huquqidan mahrum etilgan va uni tiklamagan ota o‘sha bolasidan meros oladi"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     1,
+     2,
+     4
+    ]
+   },
+   "explanation": "FK 1116-moddasiga ko‘ra bir sutka ichida vafot etganlar bir vaqtda vafot etgan hisoblanadi (B), 1135-moddaga ko‘ra vafotdan keyin tug‘ilgan bolalar birinchi navbatga kiradi (C), 1136-moddaga ko‘ra ikki tarafdagi bobo-buvi ikkinchi navbat vorislaridir (E). Uchinchi navbat — amaki, tog‘a, amma va xola, jiyanlar esa taqdim qilish huquqi bo‘yicha meros oladi (A xato); 1147-moddaga ko‘ra voz kechish qaytarib olinmaydi (D xato); 1119-moddaga ko‘ra ota-onalik huquqidan mahrum etilgan ota voris bo‘lmaydi (F xato).",
+   "source_note": "Fuqarolik kodeksi, 1116, 1119, 1135–1137, 1140, 1147-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3197,
+   "type": "single",
+   "stem": "13 yoshli Aziza quyidagilardan qaysi birini ota-onasining roziligisiz mustaqil amalga oshirishga HAQLI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Maktab oshxonasidan tushlik sotib olish",
+     "Buvisidan uyni notarial hadya shartnomasi bilan olish",
+     "O‘zi yozgan hikoyaga mualliflik huquqini sotish",
+     "Bankka omonat qo‘yish va uni tasarruf etish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 29-moddasiga ko‘ra 6–14 yoshli bolalar mayda maishiy bitimlarni, notarial tasdiqlash yoki davlat ro‘yxatidan o‘tkazishni talab qilmaydigan tekin manfaat bitimlarini mustaqil tuzadi. Mualliflik huquqini amalga oshirish va omonat qo‘yish 27-moddaga ko‘ra faqat 14–18 yoshlilarga mustaqil ruxsat etilgan, uy hadyasi esa notarial shaklni talab qiladi.",
+   "source_note": "Fuqarolik kodeksi, 27, 29-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3209,
+   "type": "single",
+   "stem": "Rahim aka butun mol-mulkini (900 mln so‘m) vasiyatnoma bo‘yicha do‘stiga qoldirdi. Undan mehnatga qobiliyatsiz xotini, voyaga yetgan mehnatga layoqatli o‘g‘li va 15 yoshli qizi qoldi; ota-onasi avvalroq vafot etgan. Majburiy ulush bo‘yicha xotini va qiziga JAMI qancha tegadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "300 mln so‘m",
+     "450 mln so‘m",
+     "150 mln so‘m",
+     "600 mln so‘m"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 1142-moddasiga ko‘ra voyaga yetmagan yoki mehnatga qobiliyatsiz bolalar va mehnatga qobiliyatsiz er (xotin) qonun bo‘yicha tegadigan ulushning kamida yarmini oladi. Qonun bo‘yicha vorislar uch kishi (900 : 3 = 300 mln), majburiy ulush — 150 mln; xotin va qizga jami 300 mln so‘m. Mehnatga layoqatli voyaga yetgan o‘g‘il majburiy ulush olmaydi.",
+   "source_note": "Fuqarolik kodeksi, 1135, 1142-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3232,
+   "type": "open",
+   "stem": "Fuqarolar o‘rtasida ko‘char mulkni hadya qilish shartnomasi bazaviy hisoblash miqdorining necha baravaridan ortiq summaga tuzilayotgan bo‘lsa, oddiy yozma shaklda tuzilishi shart?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "10 baravar",
+    "accepted": [
+     "10",
+     "o‘n"
+    ]
+   },
+   "explanation": "FK 504-moddasiga ko‘ra fuqarolar o‘rtasida BHMning o‘n baravaridan ortiq summaga tuzilayotgan ko‘char mulk hadyasi oddiy yozma shaklda tuziladi; og‘zaki tuzilsa, o‘z-o‘zidan haqiqiy emas.",
+   "source_note": "Fuqarolik kodeksi, 504-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3233,
+   "type": "open",
+   "stem": "Ko‘chmas mulkni hadya qilish shartnomasi notarial tasdiqlanishdan tashqari yana qanday rasmiylashtirilishi lozim? (2–4 so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Davlat ro‘yxatidan o‘tkazilishi",
+    "accepted": [
+     "davlat ro‘yxatidan o‘tkazilishi",
+     "davlat ro‘yxatidan o‘tkazish",
+     "davlat ro'yxatidan o'tkazilishi",
+     "davlat ro'yxatidan o'tkazish",
+     "davlat ro‘yxatiga olinishi",
+     "davlat ro'yxatiga olinishi",
+     "davlat ro‘yxatidan o‘tishi",
+     "davlat ro'yxatidan o'tishi",
+     "davlat ro‘yxatidan o‘tkaziladi"
+    ]
+   },
+   "explanation": "FK 504-moddasiga ko‘ra ko‘chmas mulk hadyasi notarial tasdiqlanishi va davlat ro‘yxatidan o‘tkazilishi lozim; ro‘yxatdan o‘tkaziladigan avtomototransport hadyasi esa notarial tasdiqlanadi.",
+   "source_note": "Fuqarolik kodeksi, 504-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3251,
+   "type": "single",
+   "stem": "16 yoshli Diyor mehnat shartnomasi bo‘yicha ishlaydi, ota-onasi uni to‘la muomalaga layoqatli deb e’lon qilishga rozi. Emansipatsiya qanday amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vasiylik va homiylik organining qarori bilan",
+     "Faqat sudning hal qiluv qarori bilan",
+     "Ota-onaning notarial arizasi bilan",
+     "FHDYo organida ro‘yxatga olish orqali"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 28-moddasiga ko‘ra mehnat shartnomasi bo‘yicha ishlayotgan 16 yoshga to‘lgan shaxsni emansipatsiya qilish ota-onaning roziligi bilan vasiylik va homiylik organining qaroriga muvofiq, rozilik bo‘lmaganda esa sud qarori bilan amalga oshiriladi.",
+   "source_note": "Fuqarolik kodeksi, 28-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3266,
+   "type": "single",
+   "stem": "Saida opa vasiyatnomasiz vafot etdi, meros — 600 mln so‘m; eri avvalroq vafot etgan. Undan qizi Lola va otasi qoldi. O‘g‘li Anvar Saida opadan oldin vafot etgan, undan ikki farzand — Jasur va Kamola qolgan. Nevarasi Jasurga qancha tegadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "150 mln so‘m",
+     "120 mln so‘m",
+     "100 mln so‘m",
+     "200 mln so‘m"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "FK 1135-moddasiga ko‘ra birinchi navbat vorislari — qiz, ota va vafot etgan o‘g‘il (uning ulushi): 600 : 3 = 200 mln. 1140-moddaga ko‘ra Anvarning ulushi taqdim qilish huquqi bo‘yicha uning bolalariga teng bo‘linadi: 200 : 2 = 100 mln so‘m. 150 mln — otani voris deb hisoblamaslik, 120 mln — nevaralarni alohida ulush egasi deb hisoblash xatosi.",
+   "source_note": "Fuqarolik kodeksi, 1135, 1140-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3320,
+   "type": "single",
+   "stem": "Nodir akasi Bahodirga uy hadya qildi. Keyinroq Bahodir Nodirning xotinini qasddan jismoniy shikastlab, uning sog‘lig‘iga qarshi jinoyat sodir etdi. Fuqarolik kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Nodir hadyani sud tartibida bekor qilishni talab qilishga haqli",
+     "Hadya faqat hadya qiluvchining o‘ziga qarshi jinoyatda bekor qilinadi",
+     "Nodir hadyani bir tomonlama notarial ariza bilan bekor qiladi",
+     "Ko‘chmas mulk hadyasi hech qanday holatda bekor qilinmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 507-moddasiga ko‘ra hadya oluvchi hadya qiluvchining, uning oila a’zolari yoki yaqin qarindoshlarining hayoti yoki sog‘lig‘iga qarshi atayin jinoyat sodir qilganda hadyani bekor qilishga sud tartibida yo‘l qo‘yiladi. Xotin hadya qiluvchining oila a’zosi, bekor qilish esa bir tomonlama emas, sud orqali amalga oshiriladi.",
+   "source_note": "Fuqarolik kodeksi, 507-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3344,
+   "type": "open",
+   "stem": "Moddiy madaniy meros obyekti bo‘lgan xazina davlat mulkiga topshirilganda, yer egasi va uni topgan shaxs birgalikda xazina qiymatining necha foizi miqdorida mukofot oladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "50 foiz",
+    "accepted": [
+     "50",
+     "50%",
+     "ellik"
+    ]
+   },
+   "explanation": "FK 196-moddasiga ko‘ra madaniy meros obyekti bo‘lgan xazina davlatga topshiriladi, mulk egasi va topuvchi birgalikda uning qiymatining ellik foizi miqdorida mukofot oladi (kelishuv bo‘lmasa teng bo‘linadi).",
+   "source_note": "Fuqarolik kodeksi, 196-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3345,
+   "type": "open",
+   "stem": "Qarovsiz qoramolni tutib olgan shaxs, egasi noma’lum bo‘lsa, tutib olgan paytdan necha kundan kechiktirmay ichki ishlar organi (tegishli davlat organi yoki FO‘ZBO)ga xabar qilishi shart?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3 kun",
+    "accepted": [
+     "3",
+     "uch"
+    ]
+   },
+   "explanation": "FK 195-moddasiga ko‘ra qarovsiz hayvonlarni tutib olgan shaxs egasi noma’lum bo‘lsa, uch kundan kechiktirmay tegishli organga xabar qilishi shart.",
+   "source_note": "Fuqarolik kodeksi, 195-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3361,
+   "type": "single",
+   "stem": "Kafillik shartnomasida kafillik muddati ko‘rsatilmagan; asosiy qarzni to‘lash muddati 2026-yil 1-fevral. Kreditor kafilga qachongacha da’vo qo‘zg‘atmasa, kafillik bekor bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 1-avgustgacha (olti oy)",
+     "2027-yil 1-fevralgacha (bir yil)",
+     "2029-yil 1-fevralgacha (uch yil)",
+     "Kafillik muddatsiz amal qiladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "FK 298-moddasiga ko‘ra shartnomada kafillik muddati belgilanmagan bo‘lsa, kreditor asosiy majburiyatni bajarish muddati kelgan kundan boshlab bir yil davomida kafilga da’vo qo‘zg‘atmasa, kafillik bekor bo‘ladi. Uch yil — umumiy da’vo muddati, u bu yerda qo‘llanilmaydi.",
+   "source_note": "Fuqarolik kodeksi, 298-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3388,
+   "type": "multi",
+   "stem": "Ishonchnoma haqidagi qaysi fikrlar Fuqarolik kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas",
+     "Ishonchnoma bergan shaxs uni istalgan vaqtda bekor qila oladi, bu huquqdan voz kechish haqiqiy emas",
+     "Ishonchli vakil vafot etsa, ishonchnoma uning merosxo‘rlariga o‘tadi",
+     "Notarial shaklni talab qiluvchi bitim uchun oddiy yozma ishonchnoma yetarli",
+     "Ish haqini olish uchun ishonchnomani vakolat beruvchi ishlaydigan tashkilot tasdiqlashi mumkin",
+     "Ishonchnoma ko‘pi bilan besh yil muddatga berilishi mumkin"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     1,
+     4
+    ]
+   },
+   "explanation": "FK 139-moddasiga ko‘ra berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas (A), 141-moddaga ko‘ra ishonch bildiruvchi uni istalgan vaqtda bekor qiladi va bu huquqdan voz kechish haqiqiy emas (B), 137-moddaga ko‘ra ish haqini olish ishonchnomasini ish joyi tasdiqlashi mumkin (E). Vakil vafot etsa, ishonchnoma bekor bo‘ladi (141-modda, C xato), notarial shaklni talab qiluvchi bitim uchun ishonchnoma ham notarial tasdiqlanishi kerak (135-modda, D xato), eng uzoq muddat esa besh emas, uch yil (139-modda, F xato).",
+   "source_note": "Fuqarolik kodeksi, 135, 137, 139, 141-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3428,
+   "type": "single",
+   "stem": "Qurilishchi Abdulla 2025-yil martida xorijga ishga ketgan; shu oydan beri undan xabar yo‘q, oxirgi ma’lumot olingan kunni aniqlab bo‘lmaydi, oyi esa ma’lum. Uni bedarak yo‘qolgan deb topish uchun bir yillik muddat qachondan hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2025-yil 1-martdan",
+     "2026-yil 1-yanvardan",
+     "Sudga ariza berilgan kundan",
+     "2025-yil 1-apreldan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "FK 33-moddasiga ko‘ra oxirgi ma’lumot olingan kunni aniqlab bo‘lmasa, muddat oxirgi ma’lumot olingan oydan keyingi oyning birinchi kunidan, oyni ham aniqlab bo‘lmasa — keyingi yilning 1-yanvaridan boshlanadi. Mart oyi ma’lum, shuning uchun muddat 2025-yil 1-apreldan hisoblanadi.",
+   "source_note": "Fuqarolik kodeksi, 33-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3432,
+   "type": "single",
+   "stem": "Hamid vasiyatnomasiz vafot etdi; meros 1,2 mlrd so‘m. Birinchi navbat vorislari — xotini va bitta o‘g‘li. Bundan tashqari vafotiga qadar 3 yil uning qaramog‘ida bo‘lgan va u bilan birga yashagan mehnatga qobiliyatsiz jiyani bor. Jiyanga qancha tegadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "400 mln so‘m",
+     "0 — jiyan birinchi navbatga kirmaydi",
+     "300 mln so‘m",
+     "240 mln so‘m"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "FK 1141-moddasiga ko‘ra meros qoldiruvchining kamida bir yil qaramog‘ida bo‘lib, u bilan birga yashagan mehnatga qobiliyatsiz shaxslar chaqirilgan navbat vorislari bilan birga meros oladi, lekin boshqa vorislar bo‘lsa, ular jami merosning ko‘pi bilan to‘rtdan bir qismini oladi. Teng taqsimlanganda 400 mln bo‘lardi, ammo 1/4 chegarasi tufayli jiyanga 300 mln, xotin va o‘g‘ilga 450 mln so‘mdan tegadi.",
+   "source_note": "Fuqarolik kodeksi, 1141-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3452,
+   "type": "open",
+   "stem": "Topilmani uni olishga haqli shaxsga qaytargan topuvchi ashyo qiymatining necha foizigacha miqdorda mukofot talab qilishga haqli?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "20 foiz",
+    "accepted": [
+     "20",
+     "20%",
+     "yigirma"
+    ]
+   },
+   "explanation": "FK 194-moddasiga ko‘ra topuvchi ashyo qiymatining yigirma foizigacha mukofot talab qilishi mumkin; topilma haqida xabar qilmagan yoki uni yashirishga uringan shaxsda bu huquq vujudga kelmaydi.",
+   "source_note": "Fuqarolik kodeksi, 194-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3453,
+   "type": "open",
+   "stem": "Ashyo binoda yoki transportda topilgan bo‘lsa, u kimga topshirilishi lozim? (2–5 so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Bino yoki transport vositasining egasiga",
+    "accepted": [
+     "bino yoki transport egasiga",
+     "bino yoki transport vositasi egasiga",
+     "binoning yoki transport vositasining egasiga",
+     "bino egasiga",
+     "transport vositasi egasiga",
+     "bino yoki transport vositasining egasi",
+     "bino yoki transport egasi"
+    ]
+   },
+   "explanation": "FK 192-moddasiga ko‘ra binoda yoki transportda topilgan ashyo shu bino yoki transport vositasining egasi bo‘lmish shaxsga topshiriladi va u topuvchining huquq va majburiyatlarini oladi.",
+   "source_note": "Fuqarolik kodeksi, 192-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3469,
+   "type": "single",
+   "stem": "Qonunga ko‘ra oddiy yozma shaklda tuzilishi lozim bo‘lgan bitim ikki do‘st o‘rtasida og‘zaki tuzildi; qonunda bu holda haqiqiy emaslik oqibati to‘g‘ridan-to‘g‘ri belgilanmagan, taraflar ham buni kelishmagan. Nizo chiqsa, oqibat qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bitim haqiqiy, lekin uni guvoh ko‘rsatuvlari bilan isbotlab bo‘lmaydi",
+     "Bitim o‘z-o‘zidan haqiqiy emas, taraflar olganlarini qaytaradi",
+     "Bitim faqat notarial tasdiqlangandan keyin kuchga kiradi",
+     "Bitimni faqat guvoh ko‘rsatuvlari bilan isbotlash mumkin"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 109-moddasiga ko‘ra oddiy yozma shaklga rioya qilmaslik bitimning haqiqiy emasligiga olib kelmaydi, biroq nizo chiqqanda taraflarni bitimning tuzilganligini, mazmunini yoki bajarilganligini guvohlar ko‘rsatuvi bilan tasdiqlash huquqidan mahrum qiladi; yozma va boshqa dalillardan foydalanish mumkin.",
+   "source_note": "Fuqarolik kodeksi, 109-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3525,
+   "type": "single",
+   "stem": "16 yoshli talaba Kamron quyidagilardan qaysi birini ota-onasining yozma roziligisiz mustaqil amalga oshirishga HAQLI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘z stipendiyasini tasarruf etish",
+     "Avtomobil uchun bank kredit shartnomasini tuzish",
+     "Qimmatbaho noutbukini do‘stiga hadya qilish",
+     "O‘ziga meros qolgan kvartirani sotish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "FK 27-moddasiga ko‘ra 14–18 yoshlilar o‘z ish haqi, stipendiyasi va boshqa daromadlarini mustaqil tasarruf etadi, mualliflik huquqlarini amalga oshiradi, kredit muassasalariga omonat qo‘yadi va mayda maishiy bitimlarni tuzadi. Boshqa bitimlar — kvartira sotish, kredit olish, qimmatbaho mulkni hadya qilish — ota-ona (homiy)ning yozma roziligini talab qiladi.",
+   "source_note": "Fuqarolik kodeksi, 27-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 10,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Fuqarolik kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3159,
+   "type": "single",
+   "stem": "Fuqaroligi bo‘lmagan Karina 2022-yil 1-sentabrda O‘zbekiston fuqarosiga turmushga chiqdi va shu kundan beri eri bilan O‘zbekistonda uzluksiz birga yashaydi; yashash guvohnomasini 2022-yil oktabrida olgan. 2026-yil sentabrida u fuqarolikka umumiy tartibda qabul qilishni so‘ramoqchi. Qaysi fikr TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "U yashash guvohnomasi olinganidan 5 yil o‘tgunga, ya’ni 2027-yil oktabrigacha kutishi kerak",
+     "Nikoh unga O‘zbekiston fuqaroligini avtomatik beradi, iltimosnoma shart emas",
+     "Eri bilan uch yil uzluksiz yashagani uchun 5 yillik yashash sharti qo‘llanilmaydi",
+     "Fuqaroning turmush o‘rtog‘i davlat tilini bilish talabidan ozod qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Qonunning 19-moddasiga ko‘ra 5 yillik uzluksiz yashash sharti O‘zbekiston fuqarosi bilan nikohda bo‘lib, nikohdan keyin turmush o‘rtog‘i bilan uch yil uzluksiz yashagan fuqaroligi bo‘lmagan shaxsga tatbiq etilmaydi; qolgan shartlar (qonuniy tirikchilik manbai, Konstitutsiyaga rioya, davlat tilini bilish) saqlanadi. 8-moddaga ko‘ra nikoh fuqarolikni o‘zgartirmaydi.",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 8, 19-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3270,
+   "type": "single",
+   "stem": "Aziz 2006-yilda AQShda O‘zbekiston fuqarolari oilasida tug‘ildi va tug‘ilganlik bo‘yicha AQSh fuqaroligini ham oldi. Qonunga ko‘ra qaysi holatda uning O‘zbekiston fuqaroligi yo‘qotiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "18 yoshga to‘lgunga qadar AQSh fuqaroligidan chiqish haqida ariza bermasa",
+     "21 yoshga to‘lgunga qadar AQSh fuqaroligidan chiqishni rasmiylashtirmasa",
+     "Xorijda doimiy yashab, 3 yil davomida konsullik hisobiga turmasa",
+     "Hech qaysi holatda — u tug‘ilishidan O‘zbekiston fuqarosi hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonunning 25-moddasi «e» bandiga ko‘ra chet davlat fuqaroligini tug‘ilganlik bo‘yicha voyaga yetmagan yoshida olgan shaxs yigirma bir yoshga to‘lgunga qadar undan chiqishni rasmiylashtirmasa, O‘zbekiston fuqaroligini yo‘qotadi. Konsullik hisobi bo‘yicha asos 7 yil muddatni nazarda tutadi, 3 yil emas.",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 25, 31-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3308,
+   "type": "single",
+   "stem": "Toshkentda tug‘ilgan bolaning ota-onasi uning tug‘ilgan paytida Qozog‘iston fuqarolari edi. Qonunga ko‘ra bola tug‘ilganlik bo‘yicha O‘zbekiston fuqaroligini oladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, O‘zbekiston hududida tug‘ilgani uchun",
+     "Yo‘q, ota-onasi chet davlat fuqarolari bo‘lgani uchun",
+     "Ha, agar ota-onasi 5 yil O‘zbekistonda yashagan bo‘lsa",
+     "Ha, u 18 yoshga to‘lganda avtomatik oladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Qonunning 15-moddasiga ko‘ra O‘zbekiston hududida tug‘ilgan, ota-onasi tug‘ilgan paytda chet davlat fuqarolari bo‘lgan bola tug‘ilganlik bo‘yicha O‘zbekiston fuqaroligini olmaydi. Hududda tug‘ilish faqat ota-onasi fuqaroligi bo‘lmagan shaxslar bo‘lsa yoki ular noma’lum bo‘lsa ahamiyatga ega (14-modda).",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 14–15-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3435,
+   "type": "single",
+   "stem": "Ota-onasi O‘zbekiston fuqaroligidan chiqib, boshqa davlat fuqaroligini olmoqda va 15 yoshli o‘g‘li Timurning fuqaroligini ham o‘zgartirmoqchi. Qonunga ko‘ra bu qanday shartda mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat Timurning yozma roziligi bilan",
+     "Ota-onaning qarori bilan, Timurning roziligisiz",
+     "Faqat Timur 18 yoshga to‘lganda",
+     "Faqat vasiylik organining ruxsati bilan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Qonunning 36-moddasiga ko‘ra ota-onasining fuqaroligi o‘zgarganda yoki bola farzandlikka olinganda o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolaning fuqaroligi faqat uning yozma roziligi bilan o‘zgartirilishi mumkin.",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 32, 36-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3541,
+   "type": "single",
+   "stem": "Fuqaroligi bo‘lmagan Viktor hech qachon chet davlat fuqaroligida bo‘lmagan; u O‘zbekistonda doimiy yashash joyi bo‘yicha 2008-yilda ro‘yxatga olingan va shundan beri shu yerda doimiy yashaydi. 2026-yil sentabrida u o‘zini fuqaro deb tan olishni so‘rab murojaat qildi. Qonunga ko‘ra qaysi fikr TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tan olinmaydi — faqat 2005-yil 1-yanvargacha ro‘yxatga olinganlar tan olinadi",
+     "Tan olinmaydi — u faqat umumiy tartibda fuqarolikka qabul qilinishi mumkin",
+     "Tan olinadi, lekin faqat 20 yil doimiy yashagach",
+     "Tan olinadi — kamida 15 yil doimiy yashagan va chet fuqaroligida bo‘lmagan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Qonunning 6-moddasiga ko‘ra 2005-yil 1-yanvarga qadar ro‘yxatga olinganlardan tashqari, murojaat qilgan kungacha O‘zbekistonda kamida o‘n besh yil doimiy yashab kelayotgan va bu davrda chet davlat fuqaroligida bo‘lmagan shaxs ham fuqaro deb tan olinadi. Viktor 18 yil yashagan, shuning uchun umumiy tartibga murojaat qilishi shart emas.",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 6-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3553,
+   "type": "multi",
+   "stem": "O‘zbekiston fuqaroligiga qabul qilish haqidagi qaysi fikrlar Qonunga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Fuqarolikka qabul qilish to‘g‘risidagi qarorlar Oliy Majlis Senati qarori bilan qabul qilinadi",
+     "Fuqarolikka qabul qilish umumiy, soddalashtirilgan va alohida tartibda amalga oshiriladi",
+     "Soddalashtirilgan tartibdagi kafolat xati bir yil amal qiladi va yana bir yilga uzaytirilishi mumkin",
+     "Fuqaroligi bo‘lmagan ota-onadan O‘zbekistonda tug‘ilgan bola fuqarolikni faqat 18 yoshda oladi",
+     "Ota-onalik huquqidan mahrum etilgan ota (ona)ning fuqaroligi o‘zgarsa, bolaning fuqaroligi ham o‘zgaradi",
+     "Fuqarolikka qabul qilish haqidagi Prezident farmoni imzolangan kundan e’tiboran kuchga kiradi"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     1,
+     2,
+     5
+    ]
+   },
+   "explanation": "Qonunning 18-moddasiga ko‘ra qabul qilish umumiy, soddalashtirilgan va alohida tartibda (B); 20-moddaga ko‘ra kafolat xati bir yil amal qiladi va komissiya qarori bilan yana bir yilga uzaytiriladi (C); 4-moddaga ko‘ra qarorlar Prezident farmonlari bilan qabul qilinib, imzolangan kundan kuchga kiradi (F, A xato). 14-moddaga ko‘ra bunday bola fuqarolikni tug‘ilganlik bo‘yicha oladi (D xato), 32-moddaga ko‘ra mahrum etilgan ota-onaning fuqaroligi o‘zgarishi bolaning fuqaroligini o‘zgartirmaydi (E xato).",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 4, 14, 18, 20, 32-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3564,
+   "type": "open",
+   "stem": "Fuqarolikdan chiqish iltimosnomasiga O‘zbekistonda doimiy yashovchi eri (xotini) va ota-onasining ariza beruvchiga mulkiy e’tirozlari yo‘qligi haqidagi arizalari qanday tartibda tasdiqlangan holda ilova qilinadi? (1 so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Notarial tartibda",
+    "accepted": [
+     "notarial",
+     "notarial tartibda",
+     "notarius",
+     "notarial tasdiqlangan",
+     "notarial tartibda tasdiqlangan"
+    ]
+   },
+   "explanation": "Qonunning 39-moddasiga ko‘ra ariza beruvchining O‘zbekistonda doimiy yashovchi eri (xotini), ota-onasi va qaramog‘idagi shaxslarning mulkiy e’tirozlari yo‘qligi haqidagi arizalari notarial tartibda tasdiqlangan bo‘lishi shart.",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 39-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  },
+  {
+   "id": 3565,
+   "type": "open",
+   "stem": "Ota-onadan birining fuqaroligini ko‘rsatuvchi pasporti taqdim etilganda, 16 yoshga to‘lmagan bolaning O‘zbekiston fuqaroligini qaysi hujjat tasdiqlaydi? (2–4 so‘z)",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Tug‘ilganlik to‘g‘risidagi guvohnoma (yoki ma’lumotnoma)",
+    "accepted": [
+     "tug‘ilganlik to‘g‘risidagi guvohnoma",
+     "tug'ilganlik to'g'risidagi guvohnoma",
+     "tug‘ilganlik haqida guvohnoma",
+     "tug'ilganlik haqida guvohnoma",
+     "tug‘ilganlik guvohnomasi",
+     "tug'ilganlik guvohnomasi",
+     "tug‘ilganlik to‘g‘risidagi guvohnoma yoki ma’lumotnoma",
+     "metrika"
+    ]
+   },
+   "explanation": "Qonunning 7-moddasiga ko‘ra 16 yoshga to‘lmagan bolaning fuqaroligini tug‘ilganlik to‘g‘risidagi guvohnoma yoki ma’lumotnoma (ota-onadan birining fuqaroligini ko‘rsatuvchi hujjat bilan birga) tasdiqlaydi.",
+   "source_note": "«O‘zbekiston Respublikasining fuqaroligi to‘g‘risida»gi Qonun, 7-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 11,
+   "pool": "variant",
+   "doc": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi qonun",
+   "lockType": true
+  }
+ ]
+}

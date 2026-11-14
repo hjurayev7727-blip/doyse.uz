@@ -1,0 +1,1273 @@
+{
+ "batch": 24,
+ "questions": [
+  {
+   "id": 2538,
+   "type": "single",
+   "stem": "Jinoyat kodeksiga ko'ra jinoyatlar nechta toifaga bo'linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 ta",
+     "3 ta",
+     "4 ta",
+     "5 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK 15-modda: jinoyatlar 4 toifaga bo'linadi — ijtimoiy xavfi katta bo'lmagan, o'rtacha og'irlikdagi, og'ir va o'ta og'ir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2543,
+   "type": "single",
+   "stem": "Jinoyat — bu nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har qanday qonunbuzarlik, shu jumladan intizomiy va ma'muriy qilmish",
+     "Ijtimoiy xavfli, aybli va JK moddasi bilan jazolanadigan harakat",
+     "Faqat iqtisodiy zarar yetkazgan, aybdan qat'i nazar har qanday harakat",
+     "Ma'muriy javobgarlik kodeksida nazarda tutilgan huquqbuzarlik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 14-modda: jinoyat — ijtimoiy xavfli, aybli, qonuniy belgilangan va jinoyat qonuni bilan ta'qiblanadigan harakat yoki harakatsizlik.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2591,
+   "type": "single",
+   "stem": "Og‘irlashtiruvchi holatlarga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Alohida shafqatsizlik",
+     "Jinoyatni takror sodir etish",
+     "Qurol ishlatib sodir etish",
+     "Voyaga yetmaganga qarshi sodir etish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "65-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 65-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2709,
+   "type": "single",
+   "stem": "O‘zbekistonda o‘lim jazosi qachon bekor qilingan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2008-yildan",
+     "Bekor qilinmagan",
+     "2005-yildan",
+     "2010-yildan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "O‘lim jazosi 2008-yildan bekor qilingan; Konstitutsiyaning 25-moddasi uni taqiqlaydi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2736,
+   "type": "single",
+   "stem": "Jinoiy javobgarlikdan ozod qilish asoslariga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 2, 3"
+    ],
+    "statements": [
+     "Muddatning o‘tib ketishi",
+     "Sud tomonidan ozod qilish",
+     "Yarashuv",
+     "Kelib bayon qilish (chin ko‘ngildan iqror bo‘lish)"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "76-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 76-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2750,
+   "type": "single",
+   "stem": "Yengillashtiruvchi holatlarga qaysilar kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3",
+     "1, 2, 3, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Aybga iqror bo‘lish",
+     "Yetkazilgan zararni qoplash",
+     "Homiladorlik",
+     "Voyaga yetmaganlik"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "64-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 64-modda",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2770,
+   "type": "single",
+   "stem": "Jinoyatga sherikchilikda tashkilotchi kimga aytiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jinoyatni bevosita o‘zi bajargan shaxsga",
+     "Jinoyatni uyushtirgan va rahbarlik qilgan shaxsga",
+     "Jinoyatga maslahat bilan yordam bergan shaxsga",
+     "Boshqani jinoyatga ko‘ndirgan shaxsga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: sherikchilik turlari — ijrochi (bajaruvchi), tashkilotchi (uyushtirgan), gij-gijlovchi (undagan), yordamchi (vosita bergan).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2829,
+   "type": "single",
+   "stem": "JK bo'yicha 'yashirincha olish' va 'xiyonat' farqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham boshqaning mulkini yashirincha qo'lga kiritish hisoblanadi",
+     "O'g'irlash — yashirincha; xiyonat (ta'ma bilan) — guvoh ko'z o'ngida kuch bilan",
+     "Xiyonat — yashirincha; o'g'irlash — egasining roziligi bilan ishonib topshirilgan mulkni olish",
+     "Ikkalasi ham faqat jarima bilan jazolanadi, jinoyat tarkibi va usuli jihatidan farqlanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: o'g'irlash — yashirincha; xiyonat (talonchilik) — ochiq, zo'rlik bilan olish — og'irroq jinoyat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2910,
+   "type": "single",
+   "stem": "Yengil va o'rtacha og'irlikdagi jinoyatlar uchun sudlanganlik qachon tugaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazo o'tagandan 1 yil o'tgach",
+     "Jazo o'tagandan 3 yil o'tgach",
+     "Jazo o'tagandan 5 yil o'tgach",
+     "Hech qachon tugamaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK: sudlanganlik: yengil/o'rtacha jinoyatlar uchun jazo o'tagandan 3 yil, og'ir uchun 5 yil, o'ta og'ir uchun 8 yil o'tgach tugaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2929,
+   "type": "single",
+   "stem": "Jarimaning asosiy diapazoni qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "100–1 000 BHM",
+     "10–100 BHM",
+     "500–5 000 BHM",
+     "1 000–10 000 BHM"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "44-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 44-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2930,
+   "type": "single",
+   "stem": "Bosqinchilik uchun jazo qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1–3 yil; qurol ishlatilganda 3–5 yil",
+     "15–25 yil; qurol ishlatilganda umrbod",
+     "5–8 yil; qurol ishlatilganda 8–12 yil",
+     "Faqat jarima; takroran sodir etilsa 3 yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "164-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 164-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2952,
+   "type": "matching",
+   "stem": "Javobgarlikdan ozod qilish asosi va sharti moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Faol tavba",
+     "Amnistiya",
+     "Muddat o'tishi",
+     "Afv etish"
+    ],
+    "right": [
+     "Prezident farmoni bilan individual afv",
+     "Jinoyatni tan olish + zarni to'lash",
+     "Jinoyat sodir etilgandan belgilangan yil o'tgach",
+     "Parlament qonuni asosida topshirish"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     3,
+     2,
+     0
+    ]
+   },
+   "explanation": "JK jinoiy javobgarlikdan ozod qilishning bir necha asosini belgilaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2957,
+   "type": "single",
+   "stem": "Katta miqdorda soliqdan bo‘yin tovlash uchun jazo qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Umrbod ozodlikdan mahrum qilish (1 000 BHM dan ortiq miqdorda)",
+     "Faqat jarima (ozodlikdan mahrum qilish qo‘llanilmaydi, miqdoridan qat’i nazar)",
+     "3 yilgacha ozodlikdan mahrum qilish (1 000 BHM dan ortiq miqdorda)",
+     "10 yildan 15 yilgacha ozodlikdan mahrum qilish (100 BHM dan ortiq)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "184-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat kodeksi, joriy tahrir, 184-modda",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 2984,
+   "type": "single",
+   "stem": "JK bo'yicha jinoyatlar necha toifaga bo'linadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 ta",
+     "3 ta",
+     "4 ta",
+     "5 ta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JK: jinoyatlar og'irligiga ko'ra — engil, o'rtacha og'ir, og'ir va o'ta og'ir (4 toifa).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 28,
+   "type": "single",
+   "stem": "JPK bo'yicha jinoyat ishi qo'zg'atish asosi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat politsiya xodimining shaxsiy xohishi va ichki ko‘rsatmasi",
+     "Ariza, xabar yoki organ tomonidan jinoyat belgilari aniqlanishi",
+     "Faqat prokurorning yozma buyrug‘i, boshqa sabablar asos bo‘lmaydi",
+     "Faqat gumon qilinuvchining jinoyat joyida ushlanganligi fakti"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: jinoyat ishi qo'zg'atish uchun asos — ariza, xabar yoki organ jinoyat belgilarini aniqlaganda.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 42,
+   "type": "single",
+   "stem": "JPK bo'yicha jinoyat ishi qachon to'xtatilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hech qachon — qo'zg'atilgan ish albatta sudga yuborilishi shart",
+     "Aybdorning o'limi, amnistiya, muddatning o'tishi, kechirish",
+     "Faqat prokurorning xohishiga ko'ra, asos ko'rsatilmasdan",
+     "Faqat sud majlisida, tergov bosqichida to'xtatib bo'lmaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: jinoyat ishi to'xtatish asoslari — vafot, amnistiya, muddat, yarashish, aybning yo'qligi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 53,
+   "type": "fill_blank",
+   "stem": "Shubhali shaxsni sud sanksiyasisiz ushlab turish maksimal muddati — ___ soat.",
+   "context": null,
+   "payload": {
+    "options": [
+     "12",
+     "24",
+     "48",
+     "72"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JPK: 48 soat — Habeas corpus talabiga ko'ra belgilangan chegara. Keyin sud sanksiyasi kerak.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 64,
+   "type": "single",
+   "stem": "Ayblovni kim isbotlashi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ayblanuvchi — o‘zining aybsizligini dalillar bilan isbotlashi shart",
+     "Advokat — himoyachi ayblov dalillarini to‘plab sudga taqdim etadi",
+     "Sud — ayblovni o‘z tashabbusi bilan isbotlab, dalillarni to‘playdi",
+     "Davlat — prokuror va tergov organlari; ayblanuvchida isbotlash majburiyati yo‘q"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "23-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 83,
+   "type": "matching",
+   "stem": "4-4: Ishtirokchilar",
+   "context": null,
+   "payload": {
+    "left": [
+     "Shikoyatchi",
+     "Gumon qilinuvchi",
+     "Ayblanuvchi",
+     "Guvoh"
+    ],
+    "right": [
+     "Rasmiy ayblov qo'yilgan shaxs",
+     "Hodisa haqida ma'lumoti bor shaxs",
+     "Hali ayblanmagan shaxs",
+     "Jinoyatdan jabr ko'rgan shaxs"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     2,
+     0,
+     1
+    ]
+   },
+   "explanation": "JPK: jinoiy jarayon ishtirokchilari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 240,
+   "type": "single",
+   "stem": "Ayblanuvchining eng muhim protsessual huquqlaridan biri qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tergov natijalari undan maxfiy saqlanishini talab qilish",
+     "O'ziga qarshi ko'rsatma bermaslik (o'z-o'zini ayblamaslik)",
+     "Ishni yurituvchi prokurorni o'zi xohlagancha tanlash",
+     "Sudyani asos ko'rsatmasdan istalgan vaqtda almashtirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK va Konstitutsiya 26-modda: hech kim o'ziga qarshi ko'rsatma berishga majbur emas — o'z-o'zini ayblamaslik printsipi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 312,
+   "type": "single",
+   "stem": "Sud majlisi qanday tartibda o‘tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sudya o‘z xohishiga ko‘ra ochiq yoki yopiq ekanini tanlaydi",
+     "Oshkora — qonunda belgilangan alohida hollar bundan mustasno",
+     "Tomonlar kelishuviga ko‘ra — kelishilmasa majlis yopiq o‘tadi",
+     "Doim yopiq — qonunda belgilangan alohida hollar bundan mustasno"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "373-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 373-modda",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 316,
+   "type": "single",
+   "stem": "Sud majlisida 'iltimos va talablar' qachon beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat hukm chiqarishdan oldin — sud muzokaralari yakunida",
+     "Har bir bosqichda — sud jarayoni davomida",
+     "Faqat tergov bosqichida — sud jarayonida berilmaydi",
+     "Faqat ijro bosqichida — hukm kuchga kirgandan keyin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: talab va iltimoslar — sud majlisi har qanday bosqichida ishtirokchilar tomonidan berilishi mumkin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 356,
+   "type": "single",
+   "stem": "Tergovchi va surishtiruvchining asosiy farqi nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkalasi ham bir xil vakolatda to'liq tergov olib boradi",
+     "Surishtiruvchi dastlabki tergov, tergovchi to'liq tergov olib boradi",
+     "Tergovchi politsiyada, surishtiruvchi faqat prokuraturada ishlaydi",
+     "Tergovchi sudda ishlaydi, surishtiruvchi esa ishni sudga yuboradi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: surishtiruvchi (dastlabki tergov) va tergovchi (to'liq tergov) — vakolat chegaralari farq qiladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 412,
+   "type": "single",
+   "stem": "JPK bo'yicha prokurorning jinoiy jarayondagi roli nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat jazo tayinlash va hukmni o'zi chiqarish, sudya o'rnida",
+     "Qonuniylikni nazorat qilish, davlat ayblovini qo'llab-quvvatlash",
+     "Faqat tergov qilish, sud bosqichida ayblovni qo'llamaslik",
+     "Faqat sudda qatnashish, tergov qonuniyligini nazorat qilmaslik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: prokuror — qonuniylik ustidan nazorat, davlat ayblov vakili sudda.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 456,
+   "type": "fill_blank",
+   "stem": "Aybsizlik prezumpsiyasi — shaxs sud ___ hukmi kuchga kirmaguncha aybsiz hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "oraliq",
+     "ayblov",
+     "yakuniy",
+     "tayyorgarlik"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya va JPK: aybsizlik prezumpsiyasi — davlat asosiy garovi. Shubha ayblanuvchi foydasiga hal qilinadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 461,
+   "type": "single",
+   "stem": "'Jarima va jarima bo'yicha shikoyat' JPK bo'yicha kim ko'radi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Politsiya — ichki tartibda boshliq ko‘radi",
+     "Yuqori sudya yoki prokuror nazorati",
+     "Tergov organi o‘zi, nazoratsiz ko‘radi",
+     "Adliya vazirligi ma’muriy tartibda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: protsessual harakatlar va ehtiyot choralariga shikoyat prokuror yoki yuqori sudga beriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 527,
+   "type": "single",
+   "stem": "Habeas corpus prinsipi nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hibsga olishga prokuror sanksiya beradi",
+     "Hibsni tergovchi qarori bilan belgilanadi",
+     "Shaxsni sudsiz cheksiz ushlab turish mumkin",
+     "Hibsga olishni faqat sud belgilashi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "242-modda; O‘zbekistonda 2008-yildan hibsga olish sanksiyasi sudga o‘tkazilgan.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 242-modda",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 560,
+   "type": "single",
+   "stem": "Jinoiy ish bo'yicha apellyatsiya qaysi sudga beriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hukm chiqargan xuddi o‘sha sudning o‘ziga",
+     "Yuqori instansiya sudiga (viloyat yoki Oliy sud)",
+     "Prokuraturaga (tuman yoki viloyat prokuroriga)",
+     "Adliya vazirligiga (sudlar faoliyati bo‘limiga)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: apellyatsiya — pastki sudning kuchga kirmagan hukmiga yuqori instansiyaga shikoyat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 600,
+   "type": "single",
+   "stem": "'Gumon qilinuvchi' va 'ayblanuvchi' o'rtasidagi farq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo'q — ikkala atama ham rasmiy ayblov qo'yilgan shaxsni bildiradi",
+     "Gumon qilinuvchi — hali ayblanmagan; ayblanuvchi — rasmiy ayblov qo'yilgan",
+     "Ayblanuvchi — sud hukmi bilan sudlangan; gumon qilinuvchi — ayblangan shaxs",
+     "Gumon qilinuvchi — og'irroq holat; ayblanuvchi — hali gumon ostida bo'lgan shaxs"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: gumon qilinuvchi — dastlabki bosqich; ayblanuvchi — ayblov xulosasi e'lon qilingandan keyin.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 638,
+   "type": "single",
+   "stem": "Jinoyat ishini qo'zg'atish asosi nima bo'lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuraturaning yozma buyrug‘i",
+     "Ariza, xabar yoki prokuratura tashabbusi",
+     "Faqat politsiya xodimining ixtiyori",
+     "Faqat jabrlanuvchining shaxsiy talabi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: jinoyat ishi qo'zg'atish asoslari — fuqarolarning arizasi, ommaviy axborot xabari, prokuratura va tergovchi tashabbusi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 666,
+   "type": "single",
+   "stem": "'Aybdor emaslik prezumpsiyasi' nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Guvoh ko'rsatuv berguniga qadar aybli deb hisoblanadi",
+     "Shaxs aybli deb e'lon qilinmaguncha aybsiz hisoblanadi",
+     "Faqat voyaga yetmagan bolalarga nisbatan tatbiq etiladi",
+     "Prokuror qarori bilan istalgan vaqtda bekor qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Konstitutsiya 26-modda va JPK: hech kim sudning qonuniy kuchga kirgan hukmisiz aybdor deb hisoblanmaydi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 685,
+   "type": "single",
+   "stem": "'Yopiq sud majlisi' qachon o'tkaziladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Har doim — jinoyat ishlari ochiq sud majlisida ko'rilmaydi",
+     "Davlat siri, voyaga yetmagan ishtirokchilar yoki shaxsiy sir bo'lganda",
+     "Faqat og'ir va o'ta og'ir jinoyatlar bo'yicha barcha ishlarda",
+     "Hech qachon — barcha jinoyat ishlari faqat ochiq ko'riladi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: davlat siri, intim hayot, voyaga yetmaganlar — yopiq majlis asoslari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 736,
+   "type": "single",
+   "stem": "JPK ning Konstitutsiyaviy asosi qaysi modda?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Konstitutsiyaning 24-moddasi",
+     "Konstitutsiyaning 26-moddasi",
+     "Konstitutsiyaning 44-moddasi",
+     "Barchalari birga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "Konstitutsiyaning 24 (hayot huquqi), 25 (ozodlik), 26 (aybsizlik prezumpsiyasi), 44 (sud himoyasi) moddalari — barchasi JPK asosi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 745,
+   "type": "single",
+   "stem": "Sudda ayblov va himoya argumentlari ketma-ketligi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Avval himoya (advokat), keyin ayblov (prokuratura)",
+     "Avval ayblov (prokuratura), keyin himoya (advokat)",
+     "Bir vaqtda — ayblov va himoya navbatsiz so‘zlaydi",
+     "Sudya har safar o‘z ixtiyoriga ko‘ra belgilaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: sud muhokamasi tartibiga ko'ra avval prokuratura ayblov argumentlari, keyin himoyachi unga e'tiroz bildiradi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 777,
+   "type": "single",
+   "stem": "Advokat ishtiroki qaysi hollarda majburiy?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "Voyaga yetmagan shaxs bo‘lganda",
+     "Ruhiy yoki jismoniy nuqsoni bo‘lganda",
+     "Davlat tilini bilmaganda",
+     "Og‘ir jinoyat bo‘yicha ish yuritilganda"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "48-modda.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 48-modda",
+   "difficulty": 3,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 799,
+   "type": "single",
+   "stem": "Habeas corpus instituti O'zbekistonda qachon joriy etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2000-yil",
+     "2005-yil",
+     "2008-yil",
+     "2010-yil"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "O'zbekistonda Habeas corpus 2008-yil 1-yanvardan joriy etilgan — qamoqqa olishga faqat sud sanksiyasi bilan ruxsat beriladi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 809,
+   "type": "single",
+   "stem": "Himoyachini (advokatni) kim tanlash huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat prokuratura tanlaydi yoki tergovchi tayinlaydi",
+     "Faqat sud tayinlaydi, ayblanuvchi tanlay olmaydi",
+     "Ayblanuvchining o'zi tanlaydi yoki sud tayinlaydi",
+     "Faqat oila a'zolari tanlaydi yoki jamoa tayinlaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JPK: ayblanuvchi o'zi advokat tanlash huquqiga ega. Moliyaviy imkoniyati bo'lmasa — davlat hisobidan advokat tayinlanadi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 819,
+   "type": "single",
+   "stem": "Ehtiyot chorasi sifatida nima qo'llanilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat qamoqqa olish, boshqa ehtiyot choralari nazarda tutilmagan",
+     "Imzo va yashash joyi ko'rsatish, kefil, uy hibsi, qamoqqa olish",
+     "Faqat jarima, musodara yoki mol-mulkni xatlash",
+     "Faqat guvoh sifatida ro'yxatga olish va ogohlantirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: ehtiyot choralari — imzo va yashash joyini ko'rsatish (eng yengil), kefil, uy hibsi, qamoqqa olish (eng og'ir).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1034,
+   "type": "matching",
+   "stem": "Bosqich va uning muddatini moslashtiring",
+   "context": null,
+   "payload": {
+    "left": [
+     "Dastlabki tergov",
+     "Apellyatsiya shikoyati",
+     "Kassatsiya shikoyati",
+     "Hibsga olinganni sudga keltirish"
+    ],
+    "right": [
+     "2 oy (uzaytirilishi mumkin)",
+     "72 soat",
+     "6 oy",
+     "10 kun"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     3,
+     2,
+     1
+    ]
+   },
+   "explanation": "220, 242, 485 va 498-moddalar.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1109,
+   "type": "matching",
+   "stem": "4-4: JPK bosqichlari",
+   "context": null,
+   "payload": {
+    "left": [
+     "Jinoyat ishi qo'zg'atish",
+     "Dastlabki tergov",
+     "Sud ko'ruvi",
+     "Hukm"
+    ],
+    "right": [
+     "Aybli/aybsiz qaror",
+     "Dalillar yig'ish, shaxsni aniqlash",
+     "Asos va sabab mavjud bo'lganda",
+     "Ish mohiyatini belgilash"
+    ]
+   },
+   "answer": {
+    "map": [
+     2,
+     1,
+     3,
+     0
+    ]
+   },
+   "explanation": "JPK: jinoiy jarayon bosqichlari.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1148,
+   "type": "single",
+   "stem": "Sud bosqichlari nechta va ular qanday nomlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "3 ta — birinchi instansiya, apellyatsiya, kassatsiya",
+     "5 ta — tergov, birinchi instansiya, apellyatsiya, kassatsiya, nazorat",
+     "2 ta — birinchi instansiya va Oliy sud plenumi",
+     "4 ta — tuman, viloyat, Oliy sud, Konstitutsiyaviy sud"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "JPK tuzilmasi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir",
+   "difficulty": 3,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1176,
+   "type": "single",
+   "stem": "JPK bo'yicha guvohni majbur qilib ko'rsatuv berdirishga bo'ladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, har doim — guvoh ko'rsatuv berishdan bosh tortsa majburan so'roq qilinadi",
+     "Yo'q, ko'rsatuv ixtiyoriy; lekin bilganini yashirish javobgarlikka olib keladi",
+     "Ha, faqat og'ir jinoyatlarda — tergovchi qarori bilan majburlash mumkin",
+     "Faqat advokat oldida — advokat bo'lmasa guvoh ko'rsatuv bermaydi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: guvoh ko'rsatuv berishi shart, lekin o'ziga qarshi ko'rsatuv berishga majburlanmaydi (Konstituts. 26-m).",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1232,
+   "type": "single",
+   "stem": "Habeas corpus nimani anglatadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shubhali shaxsni sud qarorisiz hibsga olish huquqi",
+     "Sudga qamoqqa olishning qonuniyligini tekshirishni so'rash huquqi",
+     "Kefil orqali qamoqdan ozod qilinishni talab qilish huquqi",
+     "Birinchi so'roqdan oldin advokat talab qilish huquqi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "Habeas corpus — lotin iborasi: shaxsni qamoqqa olish qonuniyligini sud tekshirishi talab qilish huquqi.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1294,
+   "type": "single",
+   "stem": "Hukm qachon qonuniy kuchga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Chiqarilgan zahoti, shikoyat berilishidan qat’i nazar darhol",
+     "Apellyatsiya muddati (10 kun) o‘tgach yoki kassatsiya hal qilingandan keyin",
+     "1 oydan keyin, shikoyat berilgan-berilmaganidan qat’i nazar",
+     "Ijro boshlanganda — mahkum jazoni o‘tay boshlagan kundan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1301,
+   "type": "single",
+   "stem": "JPK bo'yicha 'ehtiyot choralari' qaysi maqsadda qo'llaniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jazo sifatida — aybdorlik isbotlanmasdan jazolash maqsadida",
+     "Tergov va sudning to'g'ri o'tkazilishini ta'minlash, qochib ketmaslik uchun",
+     "Faqat jarima sifatida — davlat byudjetiga mablag' undirish uchun",
+     "Hech qanday maqsadsiz — tergovchining ixtiyoriga ko'ra qo'llanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: ehtiyot choralari (hibsga olish, turar joydan chiqarmaslik va h.k.) — tergov qiziqishlarini saqlash uchun.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1304,
+   "type": "case",
+   "stem": "Bu qonuniymi?",
+   "context": "Tergovchi ayblanuvchini sud qarorisiz hibsga olmoqchi, chunki jinoyat og‘ir.",
+   "payload": {
+    "options": [
+     "Ha — og‘ir jinoyatda tergovchi qarori bilan hibsga olish mumkin",
+     "Ha — prokuror sanksiyasi yetarli, sud qarori talab qilinmaydi",
+     "Ha — sud qarorisiz faqat 72 soat emas, 10 sutkagacha mumkin",
+     "Yo‘q — hibsga olish faqat sud qaroriga binoan qo‘llanadi (habeas corpus)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "243-modda va Konstitutsiyaning 27-moddasi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 243-modda",
+   "difficulty": 3,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1337,
+   "type": "single",
+   "stem": "Aybsizlik prezumpsiyasi qanday ta’riflanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Prokuror ayblov e’lon qilgunga qadar shaxs aybsiz hisoblanadi",
+     "Ayblanuvchi o‘z aybsizligini isbotlagunga qadar aybli hisoblanadi",
+     "Sud qarori kuchga kirgunga qadar shaxs aybsiz hisoblanadi",
+     "Tergovchi ishni tugatgunga qadar shaxs aybsiz hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "23-modda va Konstitutsiyaning 28-moddasi.",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir, 23-modda",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1360,
+   "type": "single",
+   "stem": "Appell va kassatsiya shikoyati o'rtasidagi farq nima?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Farq yo‘q — ikkalasi ham kuchga kirgan hukmga beriladigan shikoyat",
+     "Appell — yuqori sudga birinchi shikoyat; kassatsiya — kuchga kirgan hukmga shikoyat",
+     "Kassatsiya — birinchi shikoyat; appell — kuchga kirgan hukmga shikoyat",
+     "Appell — prokurorga shikoyat; kassatsiya — xuddi o‘sha sudga shikoyat"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK: appell — kuchga kirmagan hukm; kassatsiya va nazorat — kuchga kirgan hukm bo'yicha shikoyat.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1374,
+   "type": "single",
+   "stem": "Hibsga olingan shaxs qancha muddat ichida sudga keltirilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 soat",
+     "5 kun",
+     "48 soat",
+     "72 soat"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "72 soat — Konstitutsiya kafolati; sud qarorisiz ushlab turish esa 48 soatdan oshmaydi (27-modda).",
+   "source_note": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi, joriy tahrir",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  },
+  {
+   "id": 1407,
+   "type": "single",
+   "stem": "Jinoyat protsessida 'isbotlash yuki' kimga yuklanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ayblanuvchiga (himoya tomoni)",
+     "Davlatga (ayblovchi tomon — prokuror)",
+     "Guvohga (ko‘rsatuv beruvchi tomon)",
+     "Advokatga (himoyachi — ayblov uchun)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK va prezumpsiya: ayblov tarafida isbotlash yuki turibdi; ayblanuvchi o'zini aybsiz isbotlashga majbur emas.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "practice",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": false
+  }
+ ]
+}

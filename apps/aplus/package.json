@@ -1,0 +1,50 @@
+{
+  "name": "@doyse/aplus",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "vitest run && next typegen && tsc --noEmit",
+    "typecheck": "tsc --noEmit",
+    "import:build": "tsx scripts/import/build.ts",
+    "db:import": "tsx scripts/import/load.ts",
+    "bot:setup": "tsx scripts/bot-setup.ts",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "db:calibrate": "tsx scripts/calibrate.ts",
+    "build:next": "next build"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.129.0",
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.117.2",
+    "lucide-react": "^1.49.0",
+    "next": "16.4.5",
+    "pdf-lib": "^1.17.1",
+    "postgres": "^3.4.9",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.5",
+    "@doyse/api": "*"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "@opennextjs/cloudflare": "^1.20.15",
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24.19.0",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.5",
+    "tailwindcss": "^4",
+    "tsx": "^4.23.15",
+    "typescript": "^5",
+    "vitest": "^5.0.2",
+    "wrangler": "^4.157.0"
+  },
+  "engines": {
+    "node": ">=20.9"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "domain": "d3",
+  "variant": 7,
+  "closed": [
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Omborchi Anvar (o‘rtacha oylik ish haqi 5 000 000 so‘m) ehtiyotsizlik bilan 12 000 000 so‘mlik uskunani sindirdi. U bilan to‘liq moddiy javobgarlik shartnomasi tuzilmagan, qonunda to‘liq javobgarlik holati ham nazarda tutilmagan. Anvardan ko‘pi bilan qancha undirilishi mumkin?",
+      "options": [
+        "12 000 000 so‘m",
+        "5 000 000 so‘m",
+        "2 500 000 so‘m",
+        "Hech narsa — ehtiyotsizlik uchun javobgarlik yo‘q"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "MK 340-moddasiga ko‘ra, agar Kodeksda boshqacha qoida bo‘lmasa, xodim o‘zining o‘rtacha oylik ish haqi doirasida moddiy javobgar bo‘ladi. 341-moddaga ko‘ra to‘liq javobgarlik faqat qonunda nazarda tutilgan hollardagina yuklatiladi, shu bois 12 mln so‘m to‘liq undirilmaydi.",
+      "source": "Mehnat kodeksi, 340–341-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 16,
+      "topic": "Xodimning moddiy javobgarligi"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Quyidagi juftliklardan qaysi biri o‘rtasida nikoh tuzishga Oila kodeksi bo‘yicha MONELIK YO‘Q?",
+      "options": [
+        "Farzandlikka oluvchi va farzandlikka olingan qiz",
+        "Ota bir, ona boshqa bo‘lgan aka va singil",
+        "Amakivachchalar — yigit va amakisining qizi",
+        "Ro‘yxatga olingan boshqa nikohda turgan erkak va ayol"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "OK 16-moddasiga ko‘ra ro‘yxatga olingan boshqa nikohda turganlar, to‘g‘ri shajara bo‘yicha qarindoshlar, tug‘ishgan va o‘gay aka-uka hamda opa-singillar, farzandlikka oluvchi va farzandlikka olingan o‘rtasida nikoh tuzilmaydi. Amakivachchalar (to‘rtinchi darajadagi yon qarindoshlar) bu ro‘yxatga kirmaydi.",
+      "source": "Oila kodeksi, 16, 57-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Nikoh tuzishga monelik"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Nikohdan ajralgan Gulnora (sobiq eri yetarli mablag‘ga ega) quyidagi hollarning qaysi birida sobiq eridan o‘zi uchun aliment talab qila OLMAYDI?",
+      "options": [
+        "Ajralishdan ikki yil o‘tib mehnatga layoqatsiz bo‘lib qolgan bo‘lsa",
+        "Ularning umumiy farzandi hali ikki yoshga to‘lmagan bo‘lsa",
+        "Nogironligi bo‘lgan 10 yoshli farzandini parvarishlab, muhtoj bo‘lsa",
+        "Ajralish vaqtida u homilador bo‘lgan bo‘lsa"
+      ],
+      "answer": {
+        "index": 0
+      },
+      "explanation": "OK 118-moddasiga ko‘ra sobiq xotin homiladorlik davrida va bola tug‘ilgandan boshlab uch yil davomida, nogironligi bo‘lgan bolani 18 yoshgacha parvarishlayotganda aliment talab qila oladi. Mehnatga layoqatsizlik esa ajralishdan oldin yoki ajralgan paytdan boshlab bir yil ichida yuzaga kelgan bo‘lishi kerak — ikki yildan keyin bu asos mavjud emas.",
+      "source": "Oila kodeksi, 118-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 21,
+      "topic": "Sobiq er-xotinning aliment huquqi"
+    },
+    {
+      "type": "multi",
+      "difficulty": 3,
+      "stem": "Ishonchnoma haqidagi qaysi fikrlar Fuqarolik kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+      "options": [
+        "Berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas",
+        "Ishonchnoma bergan shaxs uni istalgan vaqtda bekor qila oladi, bu huquqdan voz kechish haqiqiy emas",
+        "Ishonchli vakil vafot etsa, ishonchnoma uning merosxo‘rlariga o‘tadi",
+        "Notarial shaklni talab qiluvchi bitim uchun oddiy yozma ishonchnoma yetarli",
+        "Ish haqini olish uchun ishonchnomani vakolat beruvchi ishlaydigan tashkilot tasdiqlashi mumkin",
+        "Ishonchnoma ko‘pi bilan besh yil muddatga berilishi mumkin"
+      ],
+      "answer": {
+        "indexes": [
+          0,
+          1,
+          4
+        ]
+      },
+      "explanation": "FK 139-moddasiga ko‘ra berilgan kuni ko‘rsatilmagan ishonchnoma haqiqiy emas (A), 141-moddaga ko‘ra ishonch bildiruvchi uni istalgan vaqtda bekor qiladi va bu huquqdan voz kechish haqiqiy emas (B), 137-moddaga ko‘ra ish haqini olish ishonchnomasini ish joyi tasdiqlashi mumkin (E). Vakil vafot etsa ishonchnoma bekor bo‘ladi (C xato), notarial bitim uchun ishonchnoma ham notarial bo‘lishi kerak (135-modda, C xato), eng uzoq muddat esa uch yil (F xato).",
+      "source": "Fuqarolik kodeksi, 135, 137, 139, 141-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Ishonchnoma"
+    },
+    {
+      "type": "single",
+      "difficulty": 1,
+      "stem": "Kafillik shartnomasida kafillik muddati ko‘rsatilmagan; asosiy qarzni to‘lash muddati 2026-yil 1-fevral. Kreditor kafilga qachongacha da’vo qo‘zg‘atmasa, kafillik bekor bo‘ladi?",
+      "options": [
+        "2026-yil 1-avgustgacha (olti oy)",
+        "2027-yil 1-fevralgacha (bir yil)",
+        "2029-yil 1-fevralgacha (uch yil)",
+        "Kafillik muddatsiz amal qiladi"
+      ],
+      "answer": {
+        "index": 1
+      },
+      "explanation": "FK 298-moddasiga ko‘ra shartnomada kafillik muddati belgilanmagan bo‘lsa, kreditor asosiy majburiyatni bajarish muddati kelgan kundan boshlab bir yil davomida kafilga da’vo qo‘zg‘atmasa, kafillik bekor bo‘ladi. Uch yil — umumiy da’vo muddati, u bu yerda qo‘llanilmaydi.",
+      "source": "Fuqarolik kodeksi, 298-modda · 01.09.2026 holatiga ko‘ra",
+      "document_number": 10,
+      "topic": "Kafillikning bekor bo‘lishi"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Quyidagilardan qaysilari Budjet kodeksida mustahkamlangan budjet tizimi PRINSIPLARI hisoblanadi?",
+      "statements": [
+        "1) kassaning yagonaligi",
+        "2) ochiqlik",
+        "3) budjet sirining daxlsizligi",
+        "4) budjet tizimi budjetlarining mustaqilligi",
+        "5) federalizm",
+        "6) budjet jarayoni ishtirokchilarining javobgarligi"
+      ],
+      "options": [
+        "1, 2, 3, 4",
+        "2, 4, 5, 6",
+        "1, 3, 4, 6",
+        "1, 2, 4, 6"
+      ],
+      "answer": {
+        "index": 3
+      },
+      "explanation": "BK 7-moddasiga ko‘ra budjet tizimi prinsiplariga yagonalik, ma’muriy-hududiy tuzilishga muvofiqlik, balanslilik, mustaqillik, natijadorlik, kassaning yagonaligi, budjet jarayoni ishtirokchilarining javobgarligi va ochiqlik kiradi. «Budjet sirining daxlsizligi» va «federalizm» prinsiplari mavjud emas — aksincha, 17-modda ochiqlikni talab qiladi.",
+      "source": "Budjet kodeksi, 7, 17-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 9,
+      "topic": "Budjet tizimi prinsiplari"
+    },
+    {
+      "type": "single",
+      "difficulty": 2,
+      "stem": "Yakka tartibdagi tadbirkor Rasul 45 mln so‘m soliq qarzi bilan vafot etdi; merosxo‘rlari 30 mln so‘m qiymatidagi mol-mulkni meros qilib oldi. Soliq kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+      "options": [
+        "Qarz to‘liq — 45 mln so‘m merosxo‘rlardan undiriladi",
+        "Vafot bilan qarz kechiriladi, hech narsa undirilmaydi",
+        "Qarz meros qiymati doirasida — ko‘pi bilan 30 mln undiriladi",
+        "Qarz Rasulning oxirgi ish beruvchisidan undiriladi"
+      ],
+      "answer": {
+        "index": 2
+      },
+      "explanation": "SK 87-moddasiga ko‘ra jismoniy shaxsning soliq majburiyati vafot etganda tugaydi, lekin uning soliq qarzi 94-moddada belgilangan tartibda meros mol-mulkning qiymati doirasida merosxo‘rlardan undiriladi. Shu sababli 45 mln emas, ko‘pi bilan 30 mln so‘m undirilishi mumkin.",
+      "source": "Soliq kodeksi, 87, 94-moddalar · 01.09.2026 holatiga ko‘ra",
+      "document_number": 26,
+      "topic": "Vafot etgan shaxsning soliq majburiyati"
+    }
+  ],
+  "written": [
+    {
+      "document_number": 16,
+      "topic": "Voyaga yetmaganlarning ish vaqti",
+      "a": {
+        "stem": "O‘quv yili davomida o‘qishdan bo‘sh vaqtida ishlayotgan 17 yoshli kollej o‘quvchisi uchun haftalik ish vaqtining eng ko‘p davomiyligi necha soat?",
+        "kind": "number",
+        "accepted": [
+          "18",
+          "o‘n sakkiz"
+        ],
+        "show": "18 soat",
+        "explanation": "MK 415-moddasiga ko‘ra 16–18 yoshlilar uchun haftalik ish vaqti 36 soatdan oshmaydi, o‘quv yili davomida o‘qishdan bo‘sh vaqtda ishlayotgan o‘quvchilar uchun esa bu miqdorning yarmidan oshmaydi: 36 : 2 = 18 soat.",
+        "source": "Mehnat kodeksi, 415-modda · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Olti kunlik ish haftasida 15 yoshli xodimning (o‘quvchi bo‘lmagan) kunlik ish vaqti necha soatdan oshmasligi kerak?",
+        "kind": "number",
+        "accepted": [
+          "4",
+          "to‘rt"
+        ],
+        "show": "4 soat",
+        "explanation": "MK 416-moddasiga ko‘ra 15–16 yoshli xodimlar uchun kunlik ish olti kunlik haftada 4 soatdan, besh kunlik haftada 5 soatdan oshmaydi.",
+        "source": "Mehnat kodeksi, 416-modda · 01.09.2026 holatiga ko‘ra"
+      }
+    },
+    {
+      "document_number": 41,
+      "topic": "16 yoshgacha va vagonetka normalari",
+      "a": {
+        "stem": "16 yoshgacha bo‘lgan voyaga yetmaganning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat bo‘lsa, yuk normasi necha kilogrammdan oshmasligi kerak?",
+        "kind": "number",
+        "accepted": [
+          "2",
+          "ikki"
+        ],
+        "show": "2 kg",
+        "explanation": "Nizomning 6-bandiga ko‘ra 16 yoshgacha bo‘lganlarning ish vaqti faqat yuklarni qo‘lda ko‘tarish va tashishdan iborat bo‘lsa, norma 2 kg dan og‘ir bo‘lmasligi lozim.",
+        "source": "18 yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi Nizom, 6-band · 01.09.2026 holatiga ko‘ra"
+      },
+      "b": {
+        "stem": "Ish vaqtining uchdan bir qismi yuk tashishdan iborat 17 yoshli yigit vagonetkada eng ko‘pi bilan necha kilogramm yuk tashishi mumkin?",
+        "kind": "number",
+        "accepted": [
+          "405",
+          "405 kg"
+        ],
+        "show": "405 kg",
+        "explanation": "Nizom ilovasiga ko‘ra 16–18 yoshli o‘g‘il bolalar vagonetkada 405 kg gacha, qizlar 224 kg gacha yuk tashishi mumkin (qiyalik 0,01 dan yuqori bo‘lmagan temir yo‘llarda).",
+        "source": "18 yoshgacha bo‘lgan xodimlar og‘ir yuk normalari to‘g‘risidagi Nizom, 3-band va ilova · 01.09.2026 holatiga ko‘ra"
+      }
+    }
+  ]
+}

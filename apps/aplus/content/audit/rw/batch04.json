@@ -1,0 +1,1299 @@
+{
+ "batch": 4,
+ "questions": [
+  {
+   "id": 3488,
+   "type": "single",
+   "stem": "Jinoyatni 16 yoshida sodir etgan Bekzod og‘ir jinoyat uchun 6 yil ozodlikdan mahrum qilindi (ilgari sudlanmagan). JK 89-moddasiga ko‘ra uni jazodan muddatidan ilgari shartli ozod qilish kamida qancha muddat haqiqatda o‘talgach mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1 yil 6 oy",
+     "2 yil",
+     "3 yil",
+     "4 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JK 89-moddasi (18 yoshga to‘lmasdan jinoyat sodir etganlar): og‘ir jinoyat uchun jazo muddatining kamida uchdan bir qismi — 6 : 3 = 2 yil. 1/4 (1 yil 6 oy) — ijtimoiy xavfi katta bo‘lmagan va uncha og‘ir jinoyatlar uchun; 1/2 (3 yil) — o‘ta og‘ir jinoyatlar uchun; 2/3 (4 yil) — kattalar uchun og‘ir jinoyatdagi ulush (73-m.).",
+   "source_note": "Jinoyat kodeksi, 89-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3497,
+   "type": "multi",
+   "stem": "JK 17-moddasiga ko‘ra quyidagi jinoyatlardan qaysilari uchun faqat jinoyat sodir etgunga qadar o‘n sakkiz yoshga to‘lgan shaxslar javobgarlikka tortiladi? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "pora olish (210-modda)",
+     "o‘g‘rilik (169-modda)",
+     "voyaga yetmagan yoki mehnatga layoqatsiz shaxslarni moddiy ta’minlashdan bo‘yin tovlash (122-modda)",
+     "bosqinchilik (164-modda)",
+     "hokimiyat yoki mansab vakolatini suiiste’mol qilish (205-modda)",
+     "bezorilik (277-moddaning 2-qismi)"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     2,
+     4
+    ]
+   },
+   "explanation": "JK 17-moddasining uchinchi qismi: 122, 123, 125¹, 127, 144, 146, 193–195, 205–210, 225, 226, 230–232, 234, 235, 279–302-moddalar va boshqa ayrim moddalar bo‘yicha javobgarlik 18 yoshdan. O‘g‘rilik, bosqinchilik va bezorilikning 2-qismi — 14 yoshdan javobgarlik belgilangan jinoyatlar ro‘yxatida (17-m. 2-q.).",
+   "source_note": "Jinoyat kodeksi, 17-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3503,
+   "type": "open",
+   "stem": "JK 45-moddasiga ko‘ra muayyan huquqdan mahrum qilish asosiy jazo sifatida ko‘pi bilan necha yilga tayinlanadi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5 yil",
+    "accepted": [
+     "5",
+     "besh",
+     "5 yil",
+     "besh yil"
+    ]
+   },
+   "explanation": "JK 45-moddasi: asosiy jazo sifatida — bir yildan besh yilgacha muddatga.",
+   "source_note": "Jinoyat kodeksi, 45-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3504,
+   "type": "open",
+   "stem": "Qo‘shimcha jazo sifatida tayinlanganda-chi — ko‘pi bilan necha yil?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3 yil",
+    "accepted": [
+     "3",
+     "uch",
+     "3 yil",
+     "uch yil"
+    ]
+   },
+   "explanation": "JK 45-moddasi: qo‘shimcha jazo sifatida — bir yildan uch yilgacha muddatga; ozodlikdan mahrum qilishga qo‘shimcha bo‘lsa, u asosiy jazoning butun muddatiga ham joriy etiladi.",
+   "source_note": "Jinoyat kodeksi, 45-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3519,
+   "type": "single",
+   "stem": "Maxsus unvonga ega bo‘lgan ichki ishlar xodimi jinoyat uchun hukm qilinmoqda. JK 52-moddasiga ko‘ra u qaysi toifadagi jinoyat uchun hukm qilinganda sud hukmi bilan unvondan mahrum qilinishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "har qanday qasddan sodir etilgan jinoyat uchun",
+     "ijtimoiy xavfi katta bo‘lmagan jinoyat uchun ham",
+     "faqat o‘ta og‘ir jinoyat uchun",
+     "og‘ir yoki o‘ta og‘ir jinoyat uchun"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "JK 52-moddasi: harbiy yoki maxsus unvonga ega shaxs og‘ir yoki o‘ta og‘ir jinoyat uchun hukm qilinganida sud hukmi bilan unvondan mahrum qilinishi mumkin; oliy unvon yoki davlat mukofoti bo‘yicha esa sud taqdimnoma kiritadi. Bu jazo faqat qo‘shimcha jazo sifatida qo‘llaniladi (43-m.).",
+   "source_note": "Jinoyat kodeksi, 43, 52-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3533,
+   "type": "single",
+   "stem": "Rustam 5 yil ozodlikdan mahrum qilingan edi. Jazoning 3 yilini o‘tagach, koloniyada qasddan yangi jinoyat sodir etdi va yangi hukm bilan unga 4 yil ozodlikdan mahrum qilish tayinlandi. JK 60-moddasiga ko‘ra hukmlar majmui bo‘yicha qaysi uzil-kesil jazo tayinlanishi MUMKIN EMAS?",
+   "context": null,
+   "payload": {
+    "options": [
+     "4 yil",
+     "5 yil",
+     "5 yil 6 oy",
+     "6 yil"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "JK 60-moddasi: sud yangi hukm bo‘yicha tayinlangan jazoga ilgarigi hukmdan o‘talmay qolgan qismni (2 yil) to‘la yoki qisman qo‘shadi — uzil-kesil jazo 4 yildan ko‘p, 6 yildan kam yoki unga teng bo‘ladi. Yengilroq jazoni og‘irrog‘i bilan qoplash bu yerda faqat umrbod yoki uzoq muddatli jazo tayinlanganda qo‘llaniladi; shuning uchun 4 yil (hech narsa qo‘shilmagan) mumkin emas.",
+   "source_note": "Jinoyat kodeksi, 60-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3538,
+   "type": "single",
+   "stem": "Jinoyat kodeksining 141-moddasi 1-qismida: «Jinsi, irqi, millati, tili, dini, e’tiqodi, ijtimoiy kelib chiqishi, ijtimoiy mavqeyidan qat’i nazar, fuqarolarning huquqlarini bevosita yoki bilvosita buzish yoki cheklash yoxud fuqarolarga bevosita yoki bilvosita afzalliklar berish — … jarima yoki … muayyan huquqdan mahrum qilish yoxud … majburiy jamoat ishlari yoki … axloq tuzatish ishlari bilan jazolanadi» deyilgan. Moddaning «… jarima yoki … axloq tuzatish ishlari bilan jazolanadi» degan qismi huquq normasining qaysi elementi hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "gipoteza",
+     "dispozitsiya",
+     "sanksiya",
+     "gipoteza va dispozitsiya"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "Sanksiya (lotincha «majburiy chora») normada belgilangan qoidani buzganlik uchun davlat qo‘llaydigan majburlov chorasini bayon etadi — bu yerda jarima, muayyan huquqdan mahrum qilish, majburiy jamoat ishlari va axloq tuzatish ishlari. Taqiqlangan qilmishning tavsifi (fuqarolarning teng huquqliligini buzish) dispozitsiyani tashkil etadi; darslikda ham Jinoyat kodeksi moddasidagi qilmish tavsifi dispozitsiyaga misol qilingan.",
+   "source_note": "Jinoyat kodeksi, 141-modda · 01.09.2026 holatiga ko‘ra; 8-sinf darsligi, 13-dars (Huquq normasi)",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3543,
+   "type": "single",
+   "stem": "Quyidagi holatlardan qaysi birida JK 32-moddasiga ko‘ra jinoyat TAKRORAN sodir etilgan deb topilMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "sudlanmagan shaxs turli vaqtlarda ikki marta o‘g‘rilik sodir etdi",
+     "shaxs o‘g‘rilik sodir etdi, keyinroq boshqa o‘g‘rilikka suiqasd qildi",
+     "shaxs bir o‘g‘rilikni yakka, ikkinchisini ishtirokchilikda sodir etdi",
+     "shaxs yagona qasd bilan bir-biriga o‘xshash bir necha qilmish qildi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "JK 32-moddasi: umumiy qasd bilan qamrab olingan, yagona maqsadga yo‘naltirilgan bir necha o‘xshash qilmishdan iborat davomli jinoyat takroran sodir etilgan deb topilmaydi. Tamom bo‘lgan jinoyat, suiqasd va ishtirokchilikda sodir etilgan jinoyat ham takroriylikni tashkil etadi, agar shaxs ularning birortasi uchun sudlanmagan bo‘lsa.",
+   "source_note": "Jinoyat kodeksi, 32-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3552,
+   "type": "multi",
+   "stem": "JK 73-moddasiga ko‘ra jazoni o‘tashdan muddatidan ilgari shartli ozod qilish quyidagi mahkumlardan qaysilariga nisbatan QO‘LLANILMAYDI? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "umrbod ozodlikdan mahrum qilishga hukm etilgan shaxs",
+     "o‘ta xavfli retsidivist",
+     "uyushgan guruh qatnashchisi sifatida hukm qilingan shaxs",
+     "og‘ir jinoyat uchun birinchi marta hukm qilingan 62 yoshli erkak",
+     "ehtiyotsizlik orqasida sodir etgan jinoyati uchun hukm qilingan ayol",
+     "qasddan odam o‘ldirish (97-moddaning 1-qismi) uchun 12 yil ozodlikdan mahrum qilingan shaxs"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     1,
+     2
+    ]
+   },
+   "explanation": "JK 73-moddasining to‘rtinchi qismi: muddatidan ilgari shartli ozod qilish umrbod yoki uzoq muddatga hukm etilganlarga, o‘ta xavfli retsidivistlarga, uyushgan guruh yoki jinoiy uyushma tashkilotchi va qatnashuvchilariga hamda ayrim jinoyatlar uchun hukm qilinganlarga qo‘llanilmaydi. 62 yoshli erkak, ehtiyotsizlik jinoyati uchun hukm qilingan ayol va 97-moddaning 1-qismi bo‘yicha 12 yilga hukm qilingan shaxs — tegishli ulushni (1/3, 2/3, 3/4) o‘tagach ozod qilinishi mumkin.",
+   "source_note": "Jinoyat kodeksi, 73-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3558,
+   "type": "open",
+   "stem": "JK 50-moddasiga ko‘ra turmaga qamash tariqasidagi ozodlikdan mahrum qilish jazoning muayyan qismiga, lekin ko‘pi bilan necha yilga tayinlanishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5 yil",
+    "accepted": [
+     "5",
+     "besh",
+     "5 yil",
+     "besh yil"
+    ]
+   },
+   "explanation": "JK 50-moddasi: turmaga qamash jazoning muayyan qismiga, lekin besh yildan ko‘p bo‘lmagan muddatga o‘ta xavfli retsidivistlarga yoki og‘ir, o‘ta og‘ir jinoyat uchun besh yildan ortiq muddatga hukm qilinganlarga tayinlanishi mumkin.",
+   "source_note": "Jinoyat kodeksi, 50-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3559,
+   "type": "open",
+   "stem": "Ozodlikdan mahrum etishga hukm qilinayotgan ayollar va oltmish yoshdan oshgan erkaklarga jazo muddati tegishli moddadagi eng ko‘p muddatning qanday qismidan oshmasligi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "text"
+   },
+   "answer": {
+    "show": "Uchdan ikki qismi (2/3)",
+    "accepted": [
+     "uchdan ikki",
+     "uchdan ikki qismi",
+     "uchdan ikki qismidan",
+     "2/3",
+     "2/3 qismi"
+    ]
+   },
+   "explanation": "JK 50-moddasi: ayollarga va 60 yoshdan oshgan erkaklarga tayinlanadigan ozodlikdan mahrum qilish muddati Maxsus qismning tegishli moddasidagi eng ko‘p muddatning uchdan ikki qismidan oshmasligi kerak.",
+   "source_note": "Jinoyat kodeksi, 50-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 13,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3042,
+   "type": "single",
+   "stem": "Quyidagi jinoyat ishlaridan qaysi biri birinchi instansiya sudida sudya va ikki xalq maslahatchisidan iborat hay’at tarkibida ko‘riladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘g‘rilik — JK 169-moddasi 3-qismi (5–8 yil ozodlikdan mahrum qilish)",
+     "talonchilik — JK 166-moddasi 3-qismi (5–10 yil ozodlikdan mahrum qilish)",
+     "badanga og‘ir shikast — JK 104-moddasi 2-qismi (5–8 yil ozodlikdan mahrum qilish)",
+     "qasddan odam o‘ldirish — JK 97-moddasi 1-qismi (10–15 yil)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "JPK 13-moddasiga ko‘ra JK 15-moddasining 2–4-qismlaridagi jinoyatlar (ijtimoiy xavfi katta bo‘lmagan, uncha og‘ir, og‘ir) bo‘yicha ishlarni sudya yakka tartibda ko‘radi; hay’at (sudya va ikki xalq maslahatchisi) faqat o‘ta og‘ir jinoyatlar uchun. 97-moddaning 1-qismi 10 yildan ortiq jazo nazarda tutadi — o‘ta og‘ir. Qolgan uchtasi 5 yildan ortiq, 10 yildan ko‘p bo‘lmagan — og‘ir jinoyatlar, ular yakka tartibda ko‘riladi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 13-modda; Jinoyat kodeksi, 15-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3103,
+   "type": "single",
+   "stem": "Jinoyat-protsessual kodeksiga ko‘ra quyidagi qaysi ishlarda gumon qilinuvchi, ayblanuvchi yoki sudlanuvchining himoyachidan voz kechishiga yo‘l QO‘YILMAYDI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3",
+     "2, 4",
+     "1, 2, 3",
+     "3, 4"
+    ],
+    "statements": [
+     "1) 17 yoshli ayblanuvchining ishi",
+     "2) davlat ayblovchisi ishtirok etayotgan ish",
+     "3) aybga iqrorlik to‘g‘risida kelishuv tuzilgan ish",
+     "4) jabrlanuvchining vakili sifatida advokat ishtirok etayotgan ish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "JPK 52-moddasiga ko‘ra 51-moddaning 1–4, 8, 8-3, 8-4 va 9-bandlarida nazarda tutilgan hollarda himoyachidan voz kechishga yo‘l qo‘yilmaydi: voyaga yetmaganlar ishi (1-band) va aybga iqrorlik to‘g‘risida kelishuv tuzilgan ish (8-4-band) shular jumlasidan. Davlat ayblovchisi ishtirok etgan ish (6-band) va jabrlanuvchi vakili sifatida advokat ishtirok etgan ish (7-band) bo‘yicha himoyachi majburiy bo‘lsa-da, undan voz kechish mumkin.",
+   "source_note": "Jinoyat-protsessual kodeksi, 51, 52-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3152,
+   "type": "single",
+   "stem": "Jinoyat ishlarini sudda ochiq ko‘rish (JPK 19-modda) haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2, 4",
+     "1, 2, 3",
+     "3, 4",
+     "1, 3"
+    ],
+    "statements": [
+     "1) jinsiy jinoyatlarga oid ishlar yopiq sud majlisida ko‘riladi",
+     "2) yopiq sud majlisida videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yiladi",
+     "3) hukmlar barcha hollarda ochiq e’lon qilinadi",
+     "4) ishni yopiq majlisda ko‘rish haqidagi ajrim jarayon ishtirokchilariga ham tatbiq etiladi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "JPK 19-moddasiga ko‘ra ishlar barcha sudlarda ochiq ko‘riladi, davlat sirlarini qo‘riqlash manfaatlariga zid bo‘lgan hollar va jinsiy jinoyatlarga oid ishlar bundan mustasno; hukmlar barcha hollarda ochiq e’lon qilinadi. Yopiq majlisda videokonferensaloqa tizimidan foydalanishga yo‘l qo‘yilmaydi. Yopiq majlis haqidagi ajrim ommaga taalluqli bo‘lib, jarayon ishtirokchilariga tatbiq etilmaydi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 19-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3175,
+   "type": "open",
+   "stem": "JPK 73-moddasiga ko‘ra tergov harakatini o‘tkazishda kamida nechta xolis chaqirilishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2 nafar",
+    "accepted": [
+     "2",
+     "ikki",
+     "2 nafar",
+     "ikki nafar",
+     "2 ta",
+     "ikkita"
+    ]
+   },
+   "explanation": "JPK 73-moddasi: tergov harakatini o‘tkazish uchun ish natijasidan manfaatdor bo‘lmagan voyaga yetgan fuqarolar orasidan kamida ikki nafar xolis chaqirilishi kerak.",
+   "source_note": "Jinoyat-protsessual kodeksi, 73-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3176,
+   "type": "open",
+   "stem": "Ushlab turilgan gumon qilinuvchiga nisbatan sud alohida hollarda qamoqqa olish tarzidagi ehtiyot chorasini qo‘llagan bo‘lsa, JPK 226-moddasiga ko‘ra unga ushlangan kundan e’tiboran necha kun ichida ayblov e’lon qilinishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "10 kun",
+    "accepted": [
+     "10",
+     "o‘n",
+     "o'n",
+     "10 kun",
+     "o‘n kun",
+     "o'n kun"
+    ]
+   },
+   "explanation": "JPK 226-moddasi: alohida hollarda ushlab turilgan gumon qilinuvchiga nisbatan sud qamoqqa olish, uy qamog‘i yoki garov tarzidagi ehtiyot chorasini qo‘llashi mumkin; bunda unga ushlangan kundan e’tiboran o‘n kun ichida ayblov e’lon qilinishi kerak, aks holda ehtiyot chorasi bekor qilinadi va shaxs ozod etiladi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 226-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3208,
+   "type": "single",
+   "stem": "Himoyachi haqidagi qaysi fikrlar JPK 49–50-moddalariga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3",
+     "1, 2",
+     "2, 3, 4",
+     "2, 4"
+    ],
+    "statements": [
+     "1) ushlangan shaxsning himoyachisi uning harakatlanish erkinligi amalda cheklangan paytdan boshlab ishga kirishadi",
+     "2) tanlangan himoyachi yigirma to‘rt soat ichida ishga kira olmasa, boshqa himoyachini taklif qilish tavsiya etiladi",
+     "3) gumon qilinuvchining yaqin qarindoshi advokat ishtirokisiz yakka o‘zi himoyachi bo‘la oladi",
+     "4) himoyachi ishga faqat ayblov e’lon qilinganidan keyin kirishadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK 49-moddasi: shaxs ushlanganda himoyachi uning harakatlanish erkinligi amalda cheklangan paytdan boshlab ishga qo‘yiladi; himoyachi jarayonning istalgan bosqichida ishga kirishadi, ayblov e’lon qilinishini kutmaydi. Yaqin qarindosh yoki qonuniy vakil faqat advokat bilan bir qatorda himoyachi bo‘la oladi. JPK 50-moddasi: tanlangan himoyachi yigirma to‘rt soat ichida ishga kira olmasa, boshqa himoyachini taklif qilish tavsiya etiladi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 49, 50-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3246,
+   "type": "single",
+   "stem": "Jinoyat-protsessual kodeksining 20-moddasiga ko‘ra jinoyat ishi bo‘yicha ish yuritish qaysi tilda olib boriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "faqat davlat tilida, tarjimon ishtirokisiz olib boriladi",
+     "ayblanuvchi tanlagan har qanday chet tilida olib boriladi",
+     "o‘zbek, qoraqalpoq yoki shu joy aholisi ko‘pchiligining tilida",
+     "o‘zbek yoki rus tilida, tergovchi tanloviga ko‘ra olib boriladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JPK 20-moddasi: ish o‘zbek, qoraqalpoq tillarida yoki muayyan joy aholisining ko‘pchiligi so‘zlashadigan tilda yuritiladi. Tilni bilmaydigan ishtirokchilarga ona tilida yoki o‘zi biladigan tilda ko‘rsatuv berish va tarjimondan foydalanish huquqi ta’minlanadi, shuning uchun «tarjimonsiz» va boshqa variantlar noto‘g‘ri.",
+   "source_note": "Jinoyat-protsessual kodeksi, 20-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3315,
+   "type": "single",
+   "stem": "Sudyaning jinoyat ishida qayta ishtirok etishi haqidagi qaysi fikrlar JPK 76-moddasiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2",
+     "3, 4",
+     "1, 3",
+     "2, 3, 4"
+    ],
+    "statements": [
+     "1) ishni birinchi instansiyada ko‘rgan sudya shu ishni apellyatsiya instansiyasida ko‘ra olmaydi",
+     "2) ilgari shu ishda guvoh sifatida ishtirok etgan sudya ishni ko‘rishi mumkin",
+     "3) ishni kassatsiya instansiyasida ko‘rgan sudya shu ishni birinchi instansiyada ko‘ra olmaydi",
+     "4) sud majlisi kotibi shu ishda ilgari kotib bo‘lgani uchun rad qilinishi lozim"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "JPK 76-moddasi: birinchi instansiyada ishni ko‘rgan sudya apellyatsiya, kassatsiya va taftish instansiyalarida, kassatsiyada ko‘rgan sudya esa birinchi yoki taftish instansiyasida ishtirok eta olmaydi. Ilgari shu ishda guvoh bo‘lgan sudya rad qilinishi lozim. Sud majlisi kotibining protsessual vazifalarini bajargani uning shu ishda qayta bayonnoma yuritishiga to‘sqinlik qilmaydi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 76-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3373,
+   "type": "single",
+   "stem": "Aybsizlik prezumpsiyasi (JPK 23-modda) haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 3",
+     "2, 4",
+     "3, 4",
+     "1, 2"
+    ],
+    "statements": [
+     "1) shaxsning aybga iqror bo‘lishi unga qarshi yagona dalil bo‘lsa, u aybdor deb topilishi mumkin emas",
+     "2) qonunni qo‘llashda yuzaga kelgan shubhalar ham gumon qilinuvchi, ayblanuvchi, sudlanuvchi foydasiga hal qilinadi",
+     "3) sudlanuvchi o‘zining aybsizligini isbotlashi shart",
+     "4) aybdorlikka oid shubhalar faqat sud bosqichida ayblanuvchi foydasiga hal qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "JPK 23-moddasi: aybga iqrorlik unga qarshi yagona dalil bo‘lsa, shaxs aybdor deb topilishi yoki jazoga tortilishi mumkin emas; aybdorlikka oid bartaraf etib bo‘lmaydigan shubhalar, shuningdek qonunni qo‘llashda yuzaga kelgan shubhalar gumon qilinuvchi, ayblanuvchi, sudlanuvchi foydasiga hal qilinadi — faqat sud bosqichida emas. Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘z aybsizligini isbotlashga majbur emas.",
+   "source_note": "Jinoyat-protsessual kodeksi, 23-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3395,
+   "type": "open",
+   "stem": "JPK 13-moddasiga ko‘ra O‘zbekiston Respublikasi Oliy sudining hukmi ustidan apellyatsiya shikoyati Oliy sudning jinoyat ishlari bo‘yicha sudlov hay’atida necha nafar sudyadan iborat tarkibda ko‘riladi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "5 nafar",
+    "accepted": [
+     "5",
+     "besh",
+     "5 nafar",
+     "besh nafar"
+    ]
+   },
+   "explanation": "JPK 13-moddasi: apellyatsiya, kassatsiya va taftish ishlari uch sudyadan iborat tarkibda ko‘riladi, biroq Oliy sud hukmlari ustidan shikoyat (protest) Oliy sudning jinoyat ishlari bo‘yicha sudlov hay’atida besh sudyadan iborat tarkibda ko‘riladi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 13-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3396,
+   "type": "open",
+   "stem": "JPK 50-moddasiga ko‘ra davlat hisobidan yuridik yordam ko‘rsatuvchi advokatga ishga kirishish uchun uning ishtiroki tasdiqlangan paytdan e’tiboran kamida necha soat vaqt berilishi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "4 soat",
+    "accepted": [
+     "4",
+     "to‘rt",
+     "to'rt",
+     "4 soat",
+     "to‘rt soat",
+     "to'rt soat"
+    ]
+   },
+   "explanation": "JPK 50-moddasi: davlat hisobidan yordam ko‘rsatuvchi advokatga ishga kirishish uchun uning ishtiroki tasdiqlangan paytdan e’tiboran kamida to‘rt soat vaqt beriladi; advokat «Yuridik yordam» axborot tizimi orqali avtomatik tanlanadi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 50-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3434,
+   "type": "single",
+   "stem": "Jinoyat protsessi ishtirokchilarining maqomini moslashtiring (JPK 45, 47-moddalar): I — jinoyat sodir etgani haqida ma’lumotlar bor, lekin ayblanuvchi sifatida jalb qilish uchun yetarli emas va u haqida qaror chiqarilgan shaxs; II — ayblanuvchi sifatida ishda ishtirok etishga jalb qilish to‘g‘risida qaror chiqarilgan shaxs; III — sudda ish ko‘rilayotgan ayblanuvchi; IV — hukm chiqarilganidan keyingi ayblanuvchi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "I – 1; II – 2; III – 3; IV – 4",
+     "I – 2; II – 1; III – 3; IV – 4",
+     "I – 2; II – 3; III – 1; IV – 4",
+     "I – 2; II – 1; III – 4; IV – 3"
+    ],
+    "statements": [
+     "1) ayblanuvchi",
+     "2) gumon qilinuvchi",
+     "3) sudlanuvchi",
+     "4) mahkum yoki oqlangan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "JPK 47-moddasi: ma’lumotlar ayblanuvchi sifatida jalb qilish uchun yetarli bo‘lmagan, qaror chiqarilgan shaxs — gumon qilinuvchi. JPK 45-moddasi: ayblanuvchi sifatida jalb qilish haqida qaror chiqarilgan shaxs — ayblanuvchi; sudda u sudlanuvchi, hukmdan keyin esa mahkum yoki oqlangan deb ataladi.",
+   "source_note": "Jinoyat-protsessual kodeksi, 45, 47-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3481,
+   "type": "single",
+   "stem": "JPK 66-moddasiga ko‘ra guvohning huquq va majburiyatlari haqidagi qaysi fikrlar TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 3",
+     "1, 4",
+     "2, 3, 4",
+     "1, 3"
+    ],
+    "statements": [
+     "1) guvoh o‘ziga va yaqin qarindoshlariga qarshi ko‘rsatuv bermaslikka haqli",
+     "2) guvoh advokatning yuridik yordamidan foydalanishga haqli",
+     "3) guvoh uzrli sababsiz kelmasa, majburiy keltirilishi mumkin",
+     "4) guvoh ko‘rsatuvini o‘z qo‘li bilan yozma bayon qilishga haqli emas"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "JPK 66-moddasi: guvoh o‘ziga va yaqin qarindoshlariga qarshi ko‘rsatuv bermaslikka, advokatning yuridik yordamidan foydalanishga, ko‘rsatuvini o‘z qo‘li bilan yozma bayon qilishga haqli. U chaqiruvga kelishi shart: uzrli sababsiz kelmasa, 261–264-moddalarga muvofiq majburiy keltirilishi mumkin.",
+   "source_note": "Jinoyat-protsessual kodeksi, 66-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 14,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Jinoyat-protsessual kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3079,
+   "type": "single",
+   "stem": "15 yoshli Kamron 2026-yil 5-iyulda shahar bog‘ida jamoat tartibini buzdi (qilmishda ma’muriy huquqbuzarlik alomatlari bor, jinoyat alomatlari yo‘q). U ma’muriy javobgarlikka tortiladimi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha — ma’muriy javobgarlik 14 yoshdan boshlanadi",
+     "Yo‘q — ma’muriy javobgarlik 16 yoshdan boshlanadi",
+     "Ha — faqat ma’muriy qamoq qo‘llanilmaydi",
+     "Yo‘q — ma’muriy javobgarlik 18 yoshdan boshlanadi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJtK 13-moddasiga ko‘ra huquqbuzarlik sodir etgan paytda o‘n olti yoshga to‘lgan shaxslar ma’muriy javobgarlikka tortiladi; 15 yoshli Kamron tortilmaydi. 14 yosh — ayrim jinoyatlar uchun jinoiy javobgarlik yoshi (JK 17-m.), 18 yosh esa ma’muriy javobgarlikning umumiy yoshi emas.",
+   "source_note": "Ma’muriy javobgarlik to‘g‘risidagi kodeks, 13-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 15,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3265,
+   "type": "single",
+   "stem": "Ma’muriy qamoq haqidagi qaysi fikrlar Ma’muriy javobgarlik to‘g‘risidagi kodeksning 29-moddasiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2",
+     "1, 3",
+     "2, 3, 4",
+     "1, 4"
+    ],
+    "statements": [
+     "1) umumiy qoidaga ko‘ra ma’muriy qamoq o‘n besh sutkagacha muddatga qo‘llaniladi",
+     "2) favqulodda holat sharoitida ayrim huquqbuzarliklar uchun u o‘ttiz sutkagacha qo‘llanilishi mumkin",
+     "3) u o‘n sakkiz yoshga to‘lmagan shaxslarga ham qo‘llaniladi",
+     "4) u birinchi guruh nogironligi bo‘lgan shaxsga qo‘llaniladi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MJtK 29-moddasiga ko‘ra ma’muriy qamoq o‘n besh sutkagacha, favqulodda holat sharoitida ayrim huquqbuzarliklar uchun esa o‘ttiz sutkagacha qo‘llaniladi. U homilador ayollarga, o‘n sakkiz yoshga to‘lmaganlarga, birinchi va ikkinchi guruh nogironligi bo‘lgan shaxslarga qo‘llanilmaydi.",
+   "source_note": "Ma’muriy javobgarlik to‘g‘risidagi kodeks, 29-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3324,
+   "type": "single",
+   "stem": "Botir ma’muriy jarimani to‘ladi; jazo ijrosi 2025-yil 12-oktyabrda tugadi. Ma’muriy javobgarlik to‘g‘risidagi kodeksning 37-moddasiga ko‘ra u qaysi sanagacha yangi ma’muriy huquqbuzarlik sodir etmasa, ma’muriy jazo qo‘llanilmagan deb hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 12-apreligacha",
+     "2026-yil 12-oktyabrigacha",
+     "2025-yil 12-dekabrigacha",
+     "2027-yil 12-oktyabrigacha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MJtK 37-moddasiga ko‘ra ma’muriy jazo qo‘llanilgan shaxs jazo ijrosi tugagan kundan e’tiboran bir yil davomida yangi ma’muriy huquqbuzarlik sodir etmasa, jazoga tortilmagan deb hisoblanadi: 12.10.2025 + 1 yil. 6 oy, 2 oy va 2 yillik muddatlar bu moddada nazarda tutilmagan.",
+   "source_note": "Ma’muriy javobgarlik to‘g‘risidagi kodeks, 37-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 15,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Ma’muriy javobgarlik to‘g‘risidagi kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3029,
+   "type": "single",
+   "stem": "Muddatsiz mehnat shartnomasi bo‘yicha ishlayotgan dasturchi Jasur ishdan ketish to‘g‘risidagi yozma arizasini 2026-yil 3-martda ish beruvchi — «Soft-Line» MChJga (mikrofirma emas) topshirdi va u shu kuni qabul qilindi. Tomonlar ogohlantirish muddatini qisqartirish haqida kelishmagan. Ogohlantirish muddatining oxirgi kuni qaysi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "16-mart",
+     "18-mart",
+     "17-mart",
+     "2-aprel"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK 160-moddasiga ko‘ra xodim ish beruvchini o‘n to‘rt kalendar kun oldin yozma ogohlantiradi va muddat ariza olinganidan keyingi kundan boshlanadi. 4-martdan hisoblangan 14 kun 17-martda tugaydi; 16-mart ariza kunini hisobga qo‘shish xatosi, 2-aprel esa bir oylik muddatga asoslangan.",
+   "source_note": "Mehnat kodeksi, 160-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3034,
+   "type": "single",
+   "stem": "«Nur-Invest» MChJ 2026-yil sentabrida besh kishini ishga qabul qilib, mehnat shartnomalarida dastlabki sinov shartini belgiladi. Qaysi holatlarda sinov sharti Mehnat kodeksiga MUVOFIQ?",
+   "context": null,
+   "payload": {
+    "options": [
+     "1, 2, 4",
+     "1, 2",
+     "1, 3, 5",
+     "2, 4, 5"
+    ],
+    "statements": [
+     "1) marketing menejeriga — 3 oy",
+     "2) bosh buxgalterga — 5 oy",
+     "3) 17 yoshli kuryerga — 1 oy",
+     "4) 4 oy muddatga ishga olingan omborchiga — 1 oy",
+     "5) filial (alohida bo‘linma) rahbariga — 7 oy"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 130-moddasiga ko‘ra sinov muddati 3 oydan, tashkilot rahbari va o‘rinbosarlari, bosh buxgalter hamda alohida bo‘linma rahbari uchun 6 oydan oshmaydi — 1 va 2 to‘g‘ri, filial rahbariga 7 oy esa ortiq (5 xato). 129-moddaga ko‘ra o‘n sakkiz yoshga to‘lmaganlar va olti oygacha muddatga mehnat shartnomasi tuzilayotgan xodimlarga sinov umuman belgilanmaydi (3 va 4 xato).",
+   "source_note": "Mehnat kodeksi, 129–130-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3067,
+   "type": "open",
+   "stem": "Xodimlar soni (shtati) o‘zgargani sababli ishdan bo‘shatilgan xodim shu ish beruvchida 11 yil ishlagan, o‘rtacha oylik ish haqi 6 000 000 so‘m. Mehnat kodeksiga ko‘ra ishdan bo‘shatish nafaqasining eng kam miqdori necha so‘m?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "9 000 000 so‘m",
+    "accepted": [
+     "9000000",
+     "9 000 000",
+     "9 mln",
+     "9000000 so‘m"
+    ]
+   },
+   "explanation": "MK 173-moddasiga ko‘ra 10 yildan 15 yilgacha stajga ega xodimga nafaqa o‘rtacha oylik ish haqining kamida 150 foizi miqdorida to‘lanadi: 6 000 000 × 1,5 = 9 000 000 so‘m.",
+   "source_note": "Mehnat kodeksi, 173-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3068,
+   "type": "open",
+   "stem": "Agar shu xodimning ushbu ish beruvchidagi staji 4 yil bo‘lganida, nafaqa o‘rtacha oylik ish haqining kamida necha foizini tashkil etardi?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "75 foiz",
+    "accepted": [
+     "75",
+     "75%"
+    ]
+   },
+   "explanation": "MK 173-moddasiga ko‘ra uch yildan besh yilgacha stajda nafaqa o‘rtacha oylik ish haqining kamida 75 foizini tashkil etadi (3 yilgacha — 50, 5–10 yil — 100, 15 yildan ortiq — 200 foiz).",
+   "source_note": "Mehnat kodeksi, 173-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3090,
+   "type": "single",
+   "stem": "16 yoshli Laylo kafeda ofitsiant bo‘lib ishlaydi (besh kunlik ish haftasi, o‘quvchi emas). Ish beruvchi uni har kuni 10:00 dan 18:30 gacha, 1 soatlik tushlik tanaffusi bilan (sof 7,5 soat) ishlatmoqda. Qaysi xulosa TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Buzilish yo‘q: kunlik 7 soat 30 daqiqalik chegaraga rioya qilingan",
+     "Kunlik chegara buzilgan: bu yoshda kuniga 5 soatdan ortiq ishlatilmaydi",
+     "Buzilish yo‘q: haftalik 40 soatlik normal ish vaqti oshmagan",
+     "Kunlik chegara buzilmagan, lekin haftalik 36 soatlik chegara buzilgan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "MK 416-moddasiga ko‘ra 16–18 yoshli xodim uchun besh kunlik haftada kunlik ish 7 soat 30 daqiqadan oshmaydi — bu chegara buzilmagan. Ammo 415-moddaga ko‘ra ular uchun haftalik ish vaqti 36 soatdan oshmasligi kerak, Laylo esa 7,5 × 5 = 37,5 soat ishlamoqda. 5 soatlik chegara 15–16 yoshlilarga tegishli, 40 soat esa kattalar normasi.",
+   "source_note": "Mehnat kodeksi, 415–416-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3091,
+   "type": "single",
+   "stem": "Maosh oluvchi buxgalter Rustam 21-mart (Navro‘z) kuni ish beruvchining buyrug‘i bilan 8 soat ishladi. Uning kunbay stavkasi 300 000 so‘m; u boshqa dam olish kunini so‘ramadi, jamoa shartnomasida yuqoriroq miqdor yo‘q. Oylik maoshidan tashqari bu kun uchun kamida qancha to‘lanishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "300 000 so‘m",
+     "600 000 so‘m",
+     "450 000 so‘m",
+     "Hech narsa — maosh uni qoplaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "MK 208-moddasiga ko‘ra 21-mart ishlanmaydigan bayram kuni. 263-moddaga ko‘ra maosh oluvchi xodimga bunday kundagi ish uchun maoshdan tashqari kunbay stavkaning kamida bir hissasi to‘lanadi — shu tarzda jami ikki hissa ta’minlanadi. 600 000 so‘m kunbay (ishbay) ishlovchilar uchun hisoblash, 450 000 esa tungi ish koeffitsiyenti bilan chalkashtirish.",
+   "source_note": "Mehnat kodeksi, 208, 263-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3136,
+   "type": "single",
+   "stem": "Yangi Mehnat kodeksiga ko‘ra muddatli mehnat shartnomasi ko‘pi bilan qancha muddatga tuziladi va uzaytirilganda uning jami muddati qanchadan oshmasligi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2 yil; 5 yil",
+     "3 yil; 5 yil",
+     "5 yil; 7 yil",
+     "3 yil; 6 yil"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 110-moddasiga ko‘ra muddatli mehnat shartnomasi uch yildan ko‘p bo‘lmagan muddatga tuziladi. 111-moddaga ko‘ra asoslar mavjud bo‘lsa uzaytirish mumkin, lekin jami muddat besh yildan oshsa, shartnoma nomuayyan muddatga tuzilgan deb topiladi.",
+   "source_note": "Mehnat kodeksi, 110–111-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3145,
+   "type": "single",
+   "stem": "Soatbay tarif stavkasi 40 000 so‘m bo‘lgan tokar Sanjar yozma roziligi bilan bir kunda belgilangan smenadan tashqari 3 soat ishladi. Mehnat sharoiti normal, jamoa shartnomasida yuqoriroq miqdor yo‘q, Sanjar qo‘shimcha dam olish vaqtini so‘ramadi. Shu 3 soat uchun eng kamida qancha to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "180 000 so‘m",
+     "240 000 so‘m",
+     "200 000 so‘m",
+     "120 000 so‘m"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "MK 262-moddasiga ko‘ra ish vaqtidan tashqari ishning bir kundagi birinchi ikki soati kamida bir yarim hissa, qolgan qismi kamida ikki hissa miqdorida to‘lanadi: 2 × 60 000 + 1 × 80 000 = 200 000 so‘m. 180 000 — barcha soatlarni 1,5 hissada, 240 000 — barchasini 2 hissada, 120 000 esa oddiy stavkada hisoblash xatosi.",
+   "source_note": "Mehnat kodeksi, 262-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3177,
+   "type": "open",
+   "stem": "Kassirning kamomadi 2026-yil mayida moliya-xo‘jalik faoliyatini taftish qilish natijasida aniqlandi; qilmish 2025-yil yanvarida sodir etilgan. Bunday holda intizomiy jazo qilmish sodir etilgan kundan boshlab necha yildan kechiktirmay qo‘llanishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "2 yil",
+    "accepted": [
+     "2",
+     "ikki"
+    ]
+   },
+   "explanation": "MK 314-moddasiga ko‘ra jazo qilmish sodir etilgan kundan olti oydan kechiktirmay, taftish, moliya-xo‘jalik tekshiruvi yoki audit natijalariga ko‘ra esa ikki yildan kechiktirmay qo‘llanadi; bundan tashqari aniqlangan kundan bir oy muddatga rioya qilinadi.",
+   "source_note": "Mehnat kodeksi, 314-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3178,
+   "type": "open",
+   "stem": "Ichki mehnat tartibi qoidalarida nazarda tutilgan hollarda intizomiy jarima xodim o‘rtacha oylik ish haqining ko‘pi bilan necha foizi miqdorida solinishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "50 foiz",
+    "accepted": [
+     "50",
+     "50%"
+    ]
+   },
+   "explanation": "MK 312-moddasiga ko‘ra jarima odatda o‘rtacha oylik ish haqining 30 foizidan oshmaydi, ichki mehnat tartibi qoidalarida esa 50 foizgacha jarima hollari nazarda tutilishi mumkin.",
+   "source_note": "Mehnat kodeksi, 312-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3223,
+   "type": "multi",
+   "stem": "Homilador ayollar va bola tarbiyalayotgan xodimlarga oid qaysi fikrlar Mehnat kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tug‘ruqqacha 70, tug‘ruqdan keyin 56 kalendar kun ta’til beriladi, egizaklar tug‘ilganda keyingi qism 70 kun",
+     "Bolani parvarishlash ta’tilining barcha davri cheklovsiz mehnat stajiga qo‘shiladi",
+     "Ikki yoshgacha bolani parvarishlash ta’tilidan faqat bolaning onasi foydalana oladi",
+     "Homiladorlik va tug‘ish nafaqasi o‘rtacha oylik ish haqining kamida 75 foizi miqdorida to‘lanadi",
+     "Homilador ayol bilan shartnoma ish beruvchi tashabbusi bilan faqat tashkilot tugatilganda bekor qilinadi",
+     "Homilador ayolni yillik mehnat ta’tilidan uning roziligi bilan chaqirib olish mumkin"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     3,
+     4
+    ]
+   },
+   "explanation": "MK 404-moddasiga ko‘ra ta’til 70 + 56 kun (qiyin tug‘ish yoki ikki va undan ortiq bola tug‘ilganda keyingi qism 70 kun), nafaqa kamida 75 foiz (A, D); 408-moddaga ko‘ra homilador ayol faqat tashkilot yoki YaTT faoliyati tugatilganda ish beruvchi tashabbusi bilan bo‘shatiladi (E). 405-moddaga ko‘ra parvarish ta’tilidan ota, buvi, buva va vasiy ham foydalana oladi, stajga esa ko‘pi bilan olti yili qo‘shiladi (B, C xato); 400-moddaga ko‘ra homilador ayolni ta’tildan chaqirib olishga yo‘l qo‘yilmaydi (F xato).",
+   "source_note": "Mehnat kodeksi, 400, 404–405, 408-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3255,
+   "type": "single",
+   "stem": "Do‘kon egasi (yakka tartibdagi tadbirkor) 17 yoshli sotuvchi Ulug‘bekni xodimlar shtati o‘zgargani sababli ishdan bo‘shatmoqchi. Mehnat kodeksiga ko‘ra umumiy tartibga rioya qilishdan tashqari yana nima talab qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ota-onasidan birining yozma roziligi",
+     "Mahalliy mehnat organining roziligi",
+     "Vasiylik va homiylik organining ruxsati",
+     "Kasaba uyushmasi qo‘mitasining qarori"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 421-moddasiga ko‘ra o‘n sakkiz yoshgacha bo‘lgan xodim bilan mehnat shartnomasini ish beruvchi tashabbusi bilan bekor qilishga umumiy tartibdan tashqari mahalliy mehnat organining roziligi bilan yo‘l qo‘yiladi. Ota-onaning roziligi yoki vasiylik organining ruxsati bunday talab sifatida belgilanmagan.",
+   "source_note": "Mehnat kodeksi, 421-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3278,
+   "type": "multi",
+   "stem": "Yillik mehnat ta’tili haqidagi qaysi fikrlar Mehnat kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "Birinchi ish yili uchun ta’tilga odatda 11 oy uzluksiz ishlagach huquq paydo bo‘ladi",
+     "Ta’tilning 7 kalendar kundan ortiq qismini xodim roziligisiz keyingi yilga ko‘chirish mumkin",
+     "Ta’til davriga to‘g‘ri keladigan ishlanmaydigan bayram kunlari ta’til davomiyligida hisobga olinmaydi",
+     "Yillik asosiy eng kam mehnat ta’tili yigirma bir kalendar kunni tashkil etadi",
+     "18 yoshga to‘lmagan xodimning ta’tilini ish davrida pulli kompensatsiya bilan almashtirish mumkin",
+     "Xodim ta’til boshlanishidan kamida 15 kun oldin uning vaqti haqida xabardor qilinishi kerak"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     2,
+     3,
+     5
+    ]
+   },
+   "explanation": "MK 217-moddasiga ko‘ra eng kam ta’til 21 kalendar kun (D), 221-moddaga ko‘ra ta’tilga to‘g‘ri kelgan bayram kunlari hisobga olinmaydi (C), 228-moddaga ko‘ra xodim kamida 15 kun oldin xabardor qilinadi (F). 227-moddaga ko‘ra birinchi yil uchun huquq olti oydan keyin paydo bo‘ladi (A xato); 230-moddaga ko‘ra faqat 14 kundan ortiq qismi va faqat xodim roziligi bilan ko‘chiriladi (B xato); 234-moddaga ko‘ra voyaga yetmaganlarning ta’tilini kompensatsiya bilan almashtirishga yo‘l qo‘yilmaydi (E xato).",
+   "source_note": "Mehnat kodeksi, 217, 221, 227–228, 230, 234-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3287,
+   "type": "open",
+   "stem": "Ishdan bo‘shatilgan xodimga buyruq ko‘chirmasi 2026-yil 2-martda topshirildi. Ishga tiklash to‘g‘risidagi nizo bo‘yicha sudga murojaat qilish muddati necha oy?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "3 oy",
+    "accepted": [
+     "3",
+     "uch"
+    ]
+   },
+   "explanation": "MK 560-moddasiga ko‘ra ishga tiklash to‘g‘risidagi nizolar bo‘yicha sudga murojaat muddati buyruq ko‘chirmasi topshirilgan kundan boshlab uch oy.",
+   "source_note": "Mehnat kodeksi, 560-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3288,
+   "type": "open",
+   "stem": "Ish beruvchi xodim yetkazgan moddiy zararni undirish uchun zarar aniqlangan kundan boshlab necha yil ichida sudga murojaat qilishi mumkin?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "1 yil",
+    "accepted": [
+     "1",
+     "bir"
+    ]
+   },
+   "explanation": "MK 560-moddasiga ko‘ra xodim ish beruvchiga yetkazgan moddiy zararni qoplash to‘g‘risidagi nizolar bo‘yicha muddat — zarar aniqlangan kundan bir yil; boshqa nizolar bo‘yicha — olti oy.",
+   "source_note": "Mehnat kodeksi, 560-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3305,
+   "type": "single",
+   "stem": "Mehnat kodeksiga ko‘ra qaysi vaqt tungi vaqt hisoblanadi va vaqtbay ishlovchining tungi ishi uchun haq qanday miqdorda to‘lanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "22:00–06:00; kamida 2 baravar",
+     "22:00–06:00; kamida 1,5 baravar",
+     "23:00–07:00; kamida 1,5 baravar",
+     "21:00–06:00; kamida 1,2 baravar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 188-moddasiga ko‘ra soat 22:00 dan 6:00 gacha bo‘lgan vaqt tungi vaqt hisoblanadi. 264-moddaga ko‘ra tungi ish uchun haq kamida bir yarim baravar miqdorida (vaqtbay tizimda 1,5 yoki undan ortiq koeffitsiyent bilan) to‘lanadi; ikki hissa — dam olish va bayram kunlaridagi ish uchun.",
+   "source_note": "Mehnat kodeksi, 188, 264-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 1,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3309,
+   "type": "single",
+   "stem": "Telekanal 10 yoshli Amir bilan teleserialda rol ijro etishi uchun mehnat shartnomasi tuzmoqchi (ish uning sog‘lig‘i va ma’naviy kamoloti uchun zararsiz). Mehnat kodeksiga ko‘ra bu qanday shartda mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mumkin emas — shartnoma kamida 15 yoshdan tuziladi",
+     "Ota-onadan birining yozma roziligi yetarli",
+     "Faqat sudning ruxsati va ota-onadan birining arizasi bilan tuziladi",
+     "Ota-onaning ikkalasi roziligi va vasiylik organi ruxsati bilan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "MK 118-moddasiga ko‘ra madaniy-tomosha tashkilotlari, televideniye va boshqa OAVda asarlar yaratish yoki ijro etishda ishtirok etish uchun 15 yoshga to‘lmagan shaxslar bilan ota-onaning har ikkisining roziligi hamda vasiylik va homiylik organining ruxsati bilan shartnoma tuzishga yo‘l qo‘yiladi. Ota-onadan birining roziligi 15 yoshdan o‘quvchilarni yengil ishga olish uchun talab qilinadi.",
+   "source_note": "Mehnat kodeksi, 118-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3365,
+   "type": "single",
+   "stem": "Omborchi Anvar (o‘rtacha oylik ish haqi 5 000 000 so‘m) ehtiyotsizlik bilan 12 000 000 so‘mlik uskunani sindirdi. U bilan to‘liq moddiy javobgarlik shartnomasi tuzilmagan, qonunda to‘liq javobgarlik holati ham nazarda tutilmagan. Anvardan ko‘pi bilan qancha undirilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "12 000 000 so‘m",
+     "5 000 000 so‘m",
+     "2 500 000 so‘m",
+     "Hech narsa — ehtiyotsizlik uchun javobgarlik yo‘q"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 340-moddasiga ko‘ra, agar Kodeksda boshqacha qoida bo‘lmasa, xodim o‘zining o‘rtacha oylik ish haqi doirasida moddiy javobgar bo‘ladi. 341-moddaga ko‘ra to‘liq javobgarlik faqat qonunda nazarda tutilgan hollardagina yuklatiladi, shu bois 12 mln so‘m to‘liq undirilmaydi.",
+   "source_note": "Mehnat kodeksi, 340–341-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3397,
+   "type": "open",
+   "stem": "O‘quv yili davomida o‘qishdan bo‘sh vaqtida ishlayotgan 17 yoshli kollej o‘quvchisi uchun haftalik ish vaqtining eng ko‘p davomiyligi necha soat?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "18 soat",
+    "accepted": [
+     "18",
+     "o‘n sakkiz"
+    ]
+   },
+   "explanation": "MK 415-moddasiga ko‘ra 16–18 yoshlilar uchun haftalik ish vaqti 36 soatdan oshmaydi, o‘quv yili davomida o‘qishdan bo‘sh vaqtda ishlayotgan o‘quvchilar uchun esa bu miqdorning yarmidan oshmaydi: 36 : 2 = 18 soat.",
+   "source_note": "Mehnat kodeksi, 415-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3398,
+   "type": "open",
+   "stem": "Olti kunlik ish haftasida 15 yoshli xodimning (o‘quvchi bo‘lmagan) kunlik ish vaqti necha soatdan oshmasligi kerak?",
+   "context": null,
+   "payload": {
+    "kind": "number"
+   },
+   "answer": {
+    "show": "4 soat",
+    "accepted": [
+     "4",
+     "to‘rt"
+    ]
+   },
+   "explanation": "MK 416-moddasiga ko‘ra 15–16 yoshli xodimlar uchun kunlik ish olti kunlik haftada 4 soatdan, besh kunlik haftada 5 soatdan oshmaydi.",
+   "source_note": "Mehnat kodeksi, 416-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3421,
+   "type": "single",
+   "stem": "Kompaniya ichki hujjatida ish haqini oyiga bir marta — keyingi oyning 10-kunida to‘lash belgilangan; xodimlar Vazirlar Mahkamasi belgilagan maxsus toifalarga kirmaydi. Mehnat kodeksiga ko‘ra qaysi fikr TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qonuniy — to‘lov muddatini ichki hujjat erkin belgilaydi",
+     "Noqonuniy — ish haqi har yarim oyda kamida bir marta to‘lanishi kerak",
+     "Noqonuniy — ish haqi har hafta, kamida besh kun oralig‘ida to‘lanishi shart",
+     "Qonuniy, agar kasaba uyushmasi qo‘mitasi bunga rozi bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "MK 253-moddasiga ko‘ra ish haqi har yarim oyda bir martadan kam bo‘lmagan holda, qoida tariqasida o‘n olti kundan ko‘p bo‘lmagan tanaffus bilan ikki qismga bo‘lib to‘lanadi. Oyiga bir marta to‘lash faqat Vazirlar Mahkamasi belgilagan ayrim toifalar uchun mumkin; kasaba uyushmasi roziligi bu talabni o‘zgartirmaydi.",
+   "source_note": "Mehnat kodeksi, 253-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3443,
+   "type": "multi",
+   "stem": "O‘n sakkiz yoshga to‘lmagan xodimlarga oid qaysi fikrlar Mehnat kodeksiga MUVOFIQ? (barcha to‘g‘ri javoblarni belgilang)",
+   "context": null,
+   "payload": {
+    "options": [
+     "17 yoshli xodimni xizmat safariga yuborish taqiqlanadi",
+     "17 yoshli xodim ehtiyotsizlik bilan yetkazgan zarar uchun to‘liq moddiy javobgar bo‘ladi",
+     "17 yoshli xodimni uning yozma roziligi bilan dam olish kunida ishlatish mumkin",
+     "17 yoshli xodim bilan mehnat shartnomasi ota-onasining roziligisiz haqiqiy emas",
+     "18 yoshgacha bo‘lganlarni tungi kafe va klublardagi ishlarda ishlatish taqiqlanadi",
+     "17 yoshli xodimni yillik mehnat ta’tilidan chaqirib olishga yo‘l qo‘yilmaydi"
+    ]
+   },
+   "answer": {
+    "indexes": [
+     0,
+     4,
+     5
+    ]
+   },
+   "explanation": "MK 417-moddasiga ko‘ra 18 yoshgacha xodimlarni xizmat safariga yuborish, ish vaqtidan tashqari, tungi, dam olish va bayram kunlaridagi ishlarga jalb qilish taqiqlanadi — rozilik ham buni o‘zgartirmaydi (A to‘g‘ri, C xato). 412-moddaga ko‘ra tungi kafe va klublardagi ishlar taqiqlanadi (E), 418-moddaga ko‘ra ta’tildan chaqirib olish mumkin emas (F). 341-moddaga ko‘ra ular faqat qasd, mastlik, jinoyat yoki ma’muriy huquqbuzarlik holatida to‘liq javobgar (B xato), 118-moddaga ko‘ra 16 yoshdan ota-ona roziligisiz ishga qabul qilinadi (D xato).",
+   "source_note": "Mehnat kodeksi, 118, 341, 412, 417–418-moddalar · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 3,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  },
+  {
+   "id": 3474,
+   "type": "single",
+   "stem": "Muddatli mehnat shartnomasi 2026-yil 30-iyunda tugaydigan laborant Nargiza (shartnoma vaqtincha yo‘q xodim o‘rniga tuzilmagan) yozma ariza va homiladorligini tasdiqlovchi tibbiy ma’lumotnoma taqdim etdi. Mehnat kodeksiga ko‘ra ish beruvchi qanday yo‘l tutishi SHART?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Shartnomani muddat tugashi bilan bekor qilib, nafaqa to‘lashi",
+     "Shartnomani nomuayyan muddatli shartnomaga aylantirishi",
+     "Shartnomani ko‘pi bilan uch oyga uzaytirishi",
+     "Shartnomani homiladorlik (ta’til) tugaguncha uzaytirishi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "MK 408-moddasiga ko‘ra homiladorlik davrida muddatli shartnoma muddati tugasa, ish beruvchi ayolning yozma arizasi va tibbiy ma’lumotnoma asosida uni homiladorlik tugagunga qadar, homiladorlik va tug‘ish ta’tili berilganda esa ta’til oxirigacha uzaytirishi shart. Shartnomani nomuayyan muddatliga aylantirish yoki uch oy bilan cheklash talab qilinmaydi.",
+   "source_note": "Mehnat kodeksi, 408-modda · 01.09.2026 holatiga ko‘ra",
+   "difficulty": 2,
+   "document_id": 16,
+   "pool": "variant",
+   "doc": "O‘zbekiston Respublikasining Mehnat kodeksi",
+   "lockType": true
+  }
+ ]
+}

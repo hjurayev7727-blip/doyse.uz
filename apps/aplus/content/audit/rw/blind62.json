@@ -1,0 +1,859 @@
+{
+ "items": [
+  {
+   "id": 464,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 122-moddasi) Sud qaroriga ko‘ra Rustam voyaga yetmagan o‘g‘lining ta’minoti uchun aliment to‘lashi shart. U alimentni to‘lamagani uchun 2026-yil yanvarda ma’muriy jazoga tortildi, shundan keyin ham jami uch oy davomida to‘lovni amalga oshirmadi. Rustam xavfli retsidivist emas va qarzdorlikni to‘lamagan. Uning qilmishi uchun Kodeksda nazarda tutilgan ozodlikdan mahrum qilish jazosining eng yuqori muddati qancha?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir yil",
+     "Uch yil",
+     "Ikki yil",
+     "Besh yil"
+    ]
+   }
+  },
+  {
+   "id": 480,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 24, 37, 41 va 128-moddalari) O‘zbekiston hududidagi chet el fuqarolarining huquqiy holatiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ularning huquq va erkinliklari xalqaro huquq normalariga muvofiq ta’minlanadi",
+     "2) Ular Konstitutsiya, qonunlar va xalqaro shartnomalar bilan belgilangan burchlarni ado etadilar",
+     "3) Ular davlat hokimiyati vakillik organlariga saylash huquqiga ega",
+     "4) Ular O‘zbekiston hududida mulkdor bo‘lishga haqli emas",
+     "5) Davlat xizmatiga kirishda teng huquq Konstitutsiyada O‘zbekiston fuqarolariga berilgan"
+    ],
+    "options": [
+     "1, 2, 5",
+     "1, 3, 4",
+     "2, 3, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 484,
+   "type": "single",
+   "stem": "(“Davlat va huquq asoslari”, 8-sinf darsligi, 10-dars) Huquq normalari va axloq normalarining farqiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Huquq normalari davlat tomonidan o‘rnatiladi yoki sanksiyalanadi",
+     "2) Huquq normalariga rioya qilish zarur hollarda davlat majburlov kuchi bilan ta’minlanadi",
+     "3) Axloq normalari asosan jamoatchilik fikri va vijdon kuchi bilan ta’minlanadi",
+     "4) Axloq normalari faqat rasmiy yozma hujjatlarda mustahkamlanadi"
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 2, 3",
+     "1, 2, 4",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 487,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1113-moddasi) Meros qoldiruvchiga tegishli bo‘lgan quyidagi huquq va majburiyatlardan qaysilari meros tarkibiga KIRMAYDI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Hayotga yoki sog‘liqqa yetkazilgan zarar uchun tovon undirish huquqi",
+     "2) Aliment majburiyatlari tufayli yuzaga kelgan huquq va majburiyatlar",
+     "3) Meros qoldiruvchiga tegishli avtomobilga mulk huquqi",
+     "4) Mehnat qonunchiligi asosida pensiya va nafaqa olish huquqi",
+     "5) Qarz shartnomasi bo‘yicha olingan pulni qaytarish majburiyati"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 494,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 15-moddasi) Qasddan sodir etilib, qonunda besh yildan ortiq, lekin o‘n yildan ko‘p bo‘lmagan muddatga ozodlikdan mahrum qilish jazosi nazarda tutilgan jinoyatlar ___ jinoyatlar hisoblanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uncha og‘ir bo‘lmagan",
+     "ijtimoiy xavfi katta bo‘lmagan",
+     "og‘ir",
+     "o‘ta og‘ir"
+    ]
+   }
+  },
+  {
+   "id": 498,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Mehnat kodeksining 415-moddasi) 15 yoshli Jasur umumiy o‘rta ta’lim maktabida o‘qiydi va o‘quv yili davomida o‘qishdan bo‘sh vaqtida ishlash uchun mehnat shartnomasi tuzdi. Jasurning haftalik ish vaqti eng ko‘pi bilan necha soat bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "24 soat",
+     "18 soat",
+     "36 soat",
+     "12 soat"
+    ]
+   }
+  },
+  {
+   "id": 501,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 89-moddasi) Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan qanday asosda ajralib chiqish huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Oliy Majlisi Senatining qarori asosida",
+     "O‘z xalqining umumiy referendumi asosida",
+     "O‘zbekiston Respublikasi Prezidentining farmoni asosida",
+     "Jo‘qorg‘i Kenges deputatlarining qarori asosida"
+    ]
+   }
+  },
+  {
+   "id": 510,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 23-moddasi) Aybsizlik prezumpsiyasiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Ayblanuvchi aybdorligi qonuniy kuchga kirgan sud hukmi bilan aniqlangunga qadar aybsiz hisoblanadi",
+     "2) Bartaraf etish imkoniyati tugagan shubhalar ayblanuvchining foydasiga hal qilinadi",
+     "3) Ayblanuvchi o‘zining aybsizligini isbotlashi shart",
+     "4) Aybni tan olish unga qarshi yagona dalil bo‘lsa ham, shaxs aybdor deb topilishi mumkin",
+     "5) Qonun qo‘llanilayotganda kelib chiqadigan shubhalar ham sudlanuvchining foydasiga hal qilinadi"
+    ],
+    "options": [
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 4, 5",
+     "1, 2, 3"
+    ]
+   }
+  },
+  {
+   "id": 512,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 18-moddasi) Aziz va Nilufar 2026-yil 3-avgustda FHDYo organiga ariza berdi, 15-avgustda nikoh shartnomasini notarial tasdiqlatdi, 3-sentabrda nikohlari davlat ro‘yxatidan o‘tkazildi, 5-sentabrda esa to‘y marosimi bo‘ldi. Ular o‘rtasida er-xotinlik huquq va majburiyatlari qaysi sanadan vujudga kelgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "2026-yil 3-avgustdan",
+     "2026-yil 15-avgustdan",
+     "2026-yil 3-sentabrdan",
+     "2026-yil 5-sentabrdan"
+    ]
+   }
+  },
+  {
+   "id": 526,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 31-moddasi) Quyidagilardan qaysilarini nikoh shartnomasida nazarda tutish MUMKIN EMAS?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Er-xotin o‘rtasidagi shaxsiy nomulkiy munosabatlarni tartibga solish",
+     "2) Er-xotinning bo‘lg‘usi mol-mulkiga nisbatan alohida egalik tartibini o‘rnatish",
+     "3) Er-xotinning bolalarga nisbatan huquq va majburiyatlarini tartibga solish",
+     "4) Nikohdan ajralganda har biriga beriladigan mulkni aniqlab olish",
+     "5) Er-xotinning sudga murojaat qilish huquqini cheklash"
+    ],
+    "options": [
+     "2, 3, 4",
+     "1, 3, 5",
+     "1, 2, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 530,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Oila kodeksining 15-moddasi) 17 yoshli Malika va 20 yoshli Sardor nikohdan o‘tmoqchi; Malika homilador. Nikoh yoshini kim va ko‘pi bilan qancha muddatga kamaytirishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "FHDYo organi — ko‘pi bilan ikki yilga",
+     "Tuman sudi — ko‘pi bilan ikki yilga",
+     "Vasiylik organi — ko‘pi bilan olti oyga",
+     "Tuman (shahar) hokimi — ko‘pi bilan bir yilga"
+    ]
+   }
+  },
+  {
+   "id": 536,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 25-moddasi) Quyidagilardan qaysilari sud majlisida taraflar sifatida ishtirok etadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Jamoat ayblovchisi",
+     "2) Fuqaroviy javobgar",
+     "3) Guvoh",
+     "4) Voyaga yetmagan sudlanuvchining qonuniy vakili",
+     "5) Ekspert"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "2, 4, 5",
+     "1, 2, 4"
+    ]
+   }
+  },
+  {
+   "id": 537,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 38-moddasi) Hokimiyat organlari fuqarolarning mitinglar, yig‘ilishlar va namoyishlar o‘tkazishini qanday asosda to‘xtatish yoki taqiqlash huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Tadbir mahalla bilan kelishilmagan bo‘lsa",
+     "Faqat xavfsizlik nuqtai nazaridangina",
+     "Tadbirda siyosiy talablar bildirilsa",
+     "Ishtirokchilar soni yuz nafardan oshsa"
+    ]
+   }
+  },
+  {
+   "id": 542,
+   "type": "matching",
+   "stem": "(“Davlat va huquq asoslari”, 8-sinf darsligi, 15-dars) Aziz o‘z avtomobilini Bekzodga 80 mln so‘mga sotish to‘g‘risida oldi-sotdi shartnomasi tuzdi. Huquqiy munosabat unsurini kazusdagi tegishli holat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Subyektlar",
+     "Obyekt",
+     "Mazmun",
+     "Vujudga kelish asosi (yuridik fakt)"
+    ],
+    "right": [
+     "Oldi-sotdi shartnomasining tuzilishi",
+     "Aziz va Bekzod",
+     "Narxni to‘lash va avtomobilni topshirish bo‘yicha huquq va majburiyatlar",
+     "Avtomobil"
+    ]
+   }
+  },
+  {
+   "id": 543,
+   "type": "matching",
+   "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 1-dars) Konstitutsiyalarni turlarga ajratish mezonini unga mos turlar bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ifoda qilish shakliga ko‘ra",
+     "Qabul qilinish tartibiga ko‘ra",
+     "O‘zgartirish kiritish tartibiga ko‘ra",
+     "Davlat tuzilishi shakliga ko‘ra"
+    ],
+    "right": [
+     "Yumshoq (egiluvchan) va qattiq konstitutsiyalar",
+     "Federativ va unitar davlat konstitutsiyalari",
+     "Yozilgan va yozilmagan konstitutsiyalar",
+     "Hadya qilingan (oktroyrlangan) va xalq tomonidan qabul qilingan konstitutsiyalar"
+    ]
+   }
+  },
+  {
+   "id": 545,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 50-moddasi) Ta’lim olish huquqining konstitutsiyaviy kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Davlat bepul umumiy o‘rta ta’lim va boshlang‘ich professional ta’lim olishni kafolatlaydi",
+     "2) Umumiy o‘rta ta’lim majburiydir",
+     "3) Maktabgacha ta’lim va tarbiya majburiydir",
+     "4) Maktabgacha ta’lim va tarbiya, umumiy o‘rta ta’lim davlat nazoratidadir",
+     "5) Inklyuziv ta’lim faqat ixtisoslashtirilgan davlat ta’lim tashkilotlarida ta’minlanadi"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 553,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 55-moddasi) Tuman hokimining qonunga xilof qarori bilan tadbirkor Nodiraning do‘koni yopildi va unga 40 mln so‘m zarar yetkazildi. Keyinroq sud bu qarorni qonunga xilof deb topdi. Konstitutsiyaga ko‘ra Nodiraga yetkazilgan zararning o‘rni kim tomonidan qoplanishi huquqi kafolatlangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mahalla yig‘ini tomonidan",
+     "Hokimning o‘zi tomonidan",
+     "Davlat tomonidan",
+     "Sug‘urta tashkiloti tomonidan"
+    ]
+   }
+  },
+  {
+   "id": 567,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 20-moddasi) Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar qanday talqin etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organi manfaati foydasiga",
+     "Yuqori turuvchi organ ko‘rsatmasiga ko‘ra",
+     "Inson foydasiga",
+     "Konstitutsiyaviy sud xulosasiga ko‘ra"
+    ]
+   }
+  },
+  {
+   "id": 578,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 329-moddasi) «Baraka» MChJ «Nur» MChJga 50 mln so‘m qarz berdi; shartnomaga ko‘ra Anvar subsidiar javobgar hisoblanadi. Muddat o‘tgach, «Baraka» MChJ «Nur» MChJga hech qanday murojaat qilmasdan, darhol Anvardan to‘lovni talab qildi. Bu talab qonuniymi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ha, subsidiar javobgar solidar javob beradi",
+     "Yo‘q, avval asosiy qarzdorga talab qo‘yilishi kerak",
+     "Ha, kreditor istalgan shaxsni tanlashga haqli",
+     "Yo‘q, bunday talab faqat notarius orqali qo‘yiladi"
+    ]
+   }
+  },
+  {
+   "id": 599,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 65-moddasi) Mulk va iqtisodiy faoliyat kafolatlariga oid quyidagi fikrlardan qaysilari XATO?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston iqtisodiyotining negizini xilma-xil shakllardagi mulk tashkil etadi",
+     "2) Barcha mulk shakllarining teng huquqliligi va huquqiy himoyasi ta’minlanadi",
+     "3) Davlat mulki xususiy mulkka nisbatan ustuvor himoya qilinadi",
+     "4) Xususiy mulk daxlsizdir",
+     "5) Mulkdor o‘z mol-mulkidan hokimning qarori asosida mahrum etilishi mumkin"
+    ],
+    "options": [
+     "3, 5",
+     "1, 3",
+     "2, 4",
+     "4, 5"
+    ]
+   }
+  },
+  {
+   "id": 601,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 78-moddasi) Bolalar huquqlarining konstitutsiyaviy kafolatlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Farzandlar ota-onasining nasl-nasabi va fuqarolik holatidan qat’i nazar, qonun oldida tengdirlar",
+     "2) Bolaning huquqlarini ta’minlash va himoya qilish faqat ota-onaning majburiyatidir",
+     "3) Onalik, otalik va bolalik davlat tomonidan muhofaza qilinadi",
+     "4) Nikohdan tashqari tug‘ilgan bolalar qonun oldida cheklangan huquqqa ega"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 4",
+     "1, 3",
+     "3, 4"
+    ]
+   }
+  },
+  {
+   "id": 610,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 154 va 155-moddalari) Konstitutsiyaga o‘zgartirish va qo‘shimchalar kiritish tartibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zgartirish konstitutsiyaviy qonun yoki referendum bilan kiritiladi",
+     "2) Konstitutsiyaviy qonun palatalar a’zolari umumiy sonining kamida uchdan ikki qismi ko‘pchiligi bilan qabul qilinadi",
+     "3) Konstitutsiya 1-moddasining qoidalari qayta ko‘rib chiqilishi mumkin emas",
+     "4) Oliy Majlis taklif kiritilgandan keyin uch oy mobaynida konstitutsiyaviy qonun qabul qilishi mumkin",
+     "5) Rad etilgan taklif olti oy o‘tgach qayta kiritilishi mumkin"
+    ],
+    "options": [
+     "1, 2, 3",
+     "2, 3, 5",
+     "1, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 639,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 110-moddasi) O‘zbekiston Respublikasining Prezidenti Konstitutsiyaga va qonunlarga asoslanib hamda ularni ijro etish yuzasidan respublikaning butun hududida majburiy kuchga ega bo‘lgan ___ chiqaradi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "qonunlar, farmonlar va qarorlar",
+     "farmonlar, qarorlar va farmoyishlar",
+     "farmonlar, buyruqlar va ko‘rsatmalar",
+     "qarorlar, farmoyishlar va nizomlar"
+    ]
+   }
+  },
+  {
+   "id": 657,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 1, 5, 7 va 15-moddalari) 1991-yil 31-avgustda qabul qilingan ushbu Qonunga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) O‘zbekiston o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlatdir",
+     "2) Davlat idoralari tizimi hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish asosida quriladi",
+     "3) Respublika hududidagi yer, yer osti boyliklari, suv va o‘rmonlar SSSR mulki deb e’lon qilingan",
+     "4) O‘zbekiston fuqarolari respublikadan tashqarida ham uning himoyasida bo‘ladilar",
+     "5) O‘zbekiston xalqaro tashkilotlarga faqat SSSR roziligi bilan a’zo bo‘lishi mumkin"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 4",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 658,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 46-moddasi) Qonun bilan o‘rnatilgan pensiyalar, nafaqalar va boshqa turdagi ijtimoiy yordamning miqdorlari qaysi ko‘rsatkichdan oz bo‘lishi mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Mehnatga haq to‘lashning eng kam miqdoridan",
+     "Bazaviy hisoblash miqdorining ikki baravaridan",
+     "Rasman belgilangan eng kam iste’mol xarajatlaridan",
+     "Respublika bo‘yicha o‘rtacha ish haqining yarmidan"
+    ]
+   }
+  },
+  {
+   "id": 663,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 18-moddasi) O‘zbekiston Respublikasi ittifoqlar tuzishi, hamdo‘stliklarga va boshqa davlatlararo tuzilmalarga kirishi hamda ulardan chiqishi qanday mezondan kelib chiqqan holda amalga oshiriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "BMT Xavfsizlik Kengashining tavsiyalaridan",
+     "Xalqning oliy manfaatlari va xavfsizligidan",
+     "Qo‘shni davlatlarning yozma roziligidan",
+     "Xalqaro valyuta jamg‘armasining talablaridan"
+    ]
+   }
+  },
+  {
+   "id": 674,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 127-moddasi) Fuqarolarning o‘zini o‘zi boshqarish organlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Mahallalarda fuqarolarning yig‘inlari o‘zini o‘zi boshqarish organlari hisoblanadi",
+     "2) Fuqarolar yig‘ini raisni saylaydi",
+     "3) O‘zini o‘zi boshqarish organlari davlat hokimiyati organlari tizimiga kiradi",
+     "4) Ular mahalliy ahamiyatga molik masalalarni qonunga muvofiq mustaqil hal etishga haqli",
+     "5) Fuqarolar yig‘ini raisi tuman hokimi tomonidan tayinlanadi"
+    ],
+    "options": [
+     "1, 3, 5",
+     "2, 3, 4",
+     "1, 2, 4",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 676,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 176-moddasi) Sardor va Ravshan oldindan til biriktirib, o‘tkazish maqsadida qalbaki banknotlar yasadi. Yasalgan banknotlar ko‘p miqdorni tashkil etmaydi, ikkalasi ham ilgari sudlanmagan. Ularning qilmishi uchun Kodeksda qanday jazo nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Besh yilgacha ozodlikdan mahrum qilish",
+     "O‘n yildan o‘n besh yilgacha ozodlikdan mahrum qilish",
+     "Uch yildan besh yilgacha ozodlikdan mahrum qilish",
+     "Besh yildan o‘n yilgacha ozodlikdan mahrum qilish"
+    ]
+   }
+  },
+  {
+   "id": 681,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 122-moddasi) Quyidagilardan qaysilari xalq deputatlari Kengashlarining vakolatlariga KIRMAYDI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Mahalliy byudjetlarni ko‘rib chiqish va qabul qilish",
+     "2) Mahalliy byudjetlar ijrosi ustidan nazoratni amalga oshirish",
+     "3) Viloyat hokimini lavozimga tayinlash",
+     "4) Hududlarni ijtimoiy-iqtisodiy rivojlantirish dasturlarini tasdiqlash",
+     "5) Viloyat hokimini lavozimidan ozod etish"
+    ],
+    "options": [
+     "1, 4",
+     "2, 4, 5",
+     "1, 3",
+     "3, 5"
+    ]
+   }
+  },
+  {
+   "id": 700,
+   "type": "matching",
+   "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 2-moddasi, Mehnat kodeksining 1-moddasi, Jinoyat kodeksining 2-moddasi, Oila kodeksining 1-moddasi) Kodeksni u tartibga soladigan munosabatlar yoki vazifalari bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Fuqarolik kodeksi",
+     "Mehnat kodeksi",
+     "Jinoyat kodeksi",
+     "Oila kodeksi"
+    ],
+    "right": [
+     "Shaxsni, jamiyat va davlat manfaatlarini, mulkni jinoiy tajovuzlardan qo‘riqlash",
+     "Mulk huquqi, shartnoma majburiyatlari va boshqa mulkiy munosabatlar",
+     "Yakka tartibdagi mehnatga oid va ular bilan bevosita bog‘liq munosabatlar",
+     "Oilani mustahkamlash, oilaviy munosabatlarni muhabbat va hurmat asosida qurish"
+    ]
+   }
+  },
+  {
+   "id": 708,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 278²-moddasi) Kompyuter tizimlari va tarmoqlaridagi ma’lumotlardan ruxsatsiz foydalanish uchun jinoiy javobgarlik Jinoyat kodeksining qaysi bobida nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoat tartibiga qarshi jinoyatlar",
+     "Iqtisodiyot asoslariga qarshi jinoyatlar",
+     "Jamoat xavfsizligiga qarshi jinoyatlar",
+     "Axborot texnologiyalari sohasidagi jinoyatlar"
+    ]
+   }
+  },
+  {
+   "id": 712,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 994-moddasi) 16 yoshli Javohir hovlida to‘p o‘ynab, qo‘shnisining deraza oynasini sindirdi va 3 mln so‘m zarar yetkazdi. Javohirning daromadi ham, mol-mulki ham yo‘q. Zarar kim tomonidan qoplanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Javohirning o‘zi, faqat voyaga yetgach",
+     "Ota-onasi, agar aybsizligini isbotlay olmasa",
+     "Ota-onasi va Javohir teng ulushda solidar",
+     "Mahalla fuqarolar yig‘ini jamg‘armasidan"
+    ]
+   }
+  },
+  {
+   "id": 715,
+   "type": "single",
+   "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 2-dars) 1992-yil 8-dekabrda qabul qilingan O‘zbekiston Respublikasining dastlabki Konstitutsiyasi qanday tuzilishga ega edi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muqaddima, 6 bo‘lim, 27 bob, 155 modda",
+     "Muqaddima, 5 bo‘lim, 24 bob, 120 modda",
+     "Muqaddima, 6 bo‘lim, 26 bob, 128 modda",
+     "Muqaddima, 6 bo‘lim, 27 bob, 128 modda"
+    ]
+   }
+  },
+  {
+   "id": 719,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Byudjet kodeksining 7-moddasi) Quyidagilardan qaysilari byudjet tizimi printsiplari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Byudjet tizimining yagonaligi",
+     "2) Kassaning yagonaligi",
+     "3) Byudjet ma’lumotlarining maxfiyligi",
+     "4) Byudjet jarayoni ishtirokchilarining javobgarligi",
+     "5) Byudjet tizimi byudjetlarining markazlashtirilganligi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 4",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 750,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 148-moddasi) O‘zbekiston Davlat byudjetining tarkibi qanday?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Respublika byudjeti va davlat maqsadli jamg‘armalarining byudjetlari",
+     "Respublika byudjeti, Qoraqalpog‘iston byudjeti va mahalliy byudjetlar",
+     "Respublika byudjeti, viloyatlar byudjetlari va mahalla yig‘inlari byudjetlari",
+     "Respublika byudjeti hamda Markaziy bankning oltin-valyuta zaxiralari"
+    ]
+   }
+  },
+  {
+   "id": 770,
+   "type": "single",
+   "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 19-moddasi) Fuqaroligi bo‘lmagan shaxs Karim 2022-yildan yashash guvohnomasi bilan O‘zbekistonda yashaydi. U 2023-yil martda O‘zbekiston fuqarosi Dilnozaga uylangan va shundan beri u bilan birga O‘zbekistonda uzluksiz yashab keladi. Karim 2026-yil aprelda fuqarolikka umumiy tartibda qabul qilish to‘g‘risida iltimosnoma berdi. Besh yillik uzluksiz yashash sharti bo‘yicha Karimning holati qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Besh yil to‘lmagani uchun iltimosnoma rad etiladi",
+     "Nikohdan keyin besh yil o‘tishi kutilishi kerak",
+     "Bu shart Karimga nisbatan tatbiq etilmaydi",
+     "Uning o‘rniga yetti yillik muddat talab etiladi"
+    ]
+   }
+  },
+  {
+   "id": 778,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 25, 26 va 27-moddalari) Shaxsiy huquq va erkinliklarga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Yashash huquqi har bir insonning ajralmas huquqidir",
+     "2) O‘lim jazosi faqat o‘ta og‘ir jinoyatlar uchun qo‘llaniladi",
+     "3) Hech kimda uning roziligisiz tibbiy va ilmiy tajribalar o‘tkazilishi mumkin emas",
+     "4) Shaxs sudning qarorisiz yetmish ikki soatdan ortiq ushlab turilishi mumkin emas",
+     "5) Hibsga olishga faqat sudning qaroriga ko‘ra yo‘l qo‘yiladi"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5",
+     "3, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 783,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 94-moddasi) Quyidagilardan qaysilari Oliy Majlis Qonunchilik palatasining mutlaq vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Davlat byudjetining ijro etilishi ustidan nazoratni amalga oshirish",
+     "2) Hisob palatasining hisobotini ko‘rib chiqish",
+     "3) Bosh prokuror lavozimiga nomzodni ko‘rib chiqish va ma’qullash",
+     "4) Bosh vazir nomzodini ko‘rib chiqish va ma’qullash",
+     "5) Hisob palatasi raisini lavozimga tayinlash"
+    ],
+    "options": [
+     "1, 2, 4",
+     "2, 3, 5",
+     "1, 3, 5",
+     "1, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 791,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 69-moddasi) Tergovchi voqea joyini ko‘zdan kechirish chog‘ida videoga olish apparatini qo‘llash uchun operator Gulnorani chaqirdi. Gulnora jinoyat protsessida qanday maqomda ishtirok etadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ekspert",
+     "Xolis",
+     "Mutaxassis",
+     "Tarjimon"
+    ]
+   }
+  },
+  {
+   "id": 801,
+   "type": "fill_blank",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 76-moddasi) Oila jamiyatning ___ hamda u jamiyat va davlat muhofazasidadir.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ixtiyoriy birlashmasidir",
+     "asosiy bo‘g‘inidir",
+     "iqtisodiy birligidir",
+     "boshlang‘ich jamoasidir"
+    ]
+   }
+  },
+  {
+   "id": 808,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15-moddasi) Konstitutsiya va qonunning ustunligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Konstitutsiya va qonunlarning ustunligi so‘zsiz tan olinadi",
+     "2) Konstitutsiya butun hududda oliy yuridik kuchga ega va to‘g‘ridan-to‘g‘ri amal qiladi",
+     "3) Xalqaro shartnomalar O‘zbekiston huquqiy tizimining tarkibiy qismidir",
+     "4) Xalqaro shartnoma bilan qonun o‘rtasida ziddiyat bo‘lsa, qonun qoidalari qo‘llaniladi",
+     "5) Alohida hududlarda maxsus huquqiy rejim Prezident farmoni bilan o‘rnatilishi mumkin"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 2, 3",
+     "1, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 822,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 60–64-moddalari) Fuqarolarning konstitutsiyaviy burchlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) Konstitutsiya va qonunlarga rioya etish",
+     "2) Tarixiy, ma’naviy, madaniy, ilmiy va tabiiy merosni asrab-avaylash",
+     "3) Qonun bilan belgilangan soliqlar va yig‘imlarni to‘lash",
+     "4) Faqat harbiy xizmatni o‘tash — muqobil xizmat nazarda tutilmagan",
+     "5) Atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lish"
+    ],
+    "options": [
+     "1, 2, 4",
+     "1, 2, 3, 5",
+     "2, 3, 4, 5",
+     "1, 3, 4"
+    ]
+   }
+  },
+  {
+   "id": 830,
+   "type": "matching",
+   "stem": "(“Davlat va huquq asoslari”, 9-sinf darsligi, 6-dars; O‘zbekiston Respublikasi Konstitutsiyasining 57, 65, 143 va 152-moddalari) Davlat funksiyasini uni ifodalovchi konstitutsiyaviy norma bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Iqtisodiy funksiya (ichki)",
+     "Ijtimoiy funksiya (ichki)",
+     "Huquqni muhofaza qilish funksiyasi (ichki)",
+     "Mudofaa funksiyasi (tashqi)"
+    ],
+    "right": [
+     "Qurolli Kuchlar davlat suvereniteti va hududiy yaxlitligini himoya qilish uchun tuziladi",
+     "Davlat bozor munosabatlarini rivojlantirish va halol raqobat uchun shart-sharoitlar yaratadi",
+     "Nogironligi bo‘lgan shaxslar va ehtiyojmand toifalarning huquqlari davlat himoyasidadir",
+     "Qonunlarning aniq va bir xilda bajarilishi ustidan Bosh prokuror nazorat qiladi"
+    ]
+   }
+  },
+  {
+   "id": 833,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 184-moddasi) Tadbirkor Olim soliqlarni to‘lashdan qasddan bo‘yin tovladi; to‘lanmagan soliq summasi bazaviy hisoblash miqdorining 800 baravariga teng. Olim bu qilmishni birinchi marta sodir etgan va davlatga yetkazilgan zararni qoplamagan. Uning qilmishi uchun 184-moddada qanday muddatli ozodlikdan mahrum qilish nazarda tutilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bir yildan uch yilgacha",
+     "Besh yildan yetti yilgacha",
+     "Uch yildan besh yilgacha",
+     "Yetti yildan o‘n yilgacha"
+    ]
+   }
+  },
+  {
+   "id": 846,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 27 va 29-moddalari) Quyidagi harakatlardan qaysilarini voyaga yetmagan shaxs ota-onasining roziligisiz mustaqil amalga oshirishga haqli?",
+   "context": null,
+   "payload": {
+    "statements": [
+     "1) 5 yoshli Anvarning do‘kondan o‘yinchoq sotib olishi",
+     "2) 13 yoshli Laylo tomonidan do‘kondan daftar sotib olinishi",
+     "3) 16 yoshli Kamolaning o‘ziga tegishli kvartirani sotishi",
+     "4) 15 yoshli Sherzodning o‘z stipendiyasini tasarruf etishi",
+     "5) 17 yoshli Nodiraning bankka omonat qo‘yishi"
+    ],
+    "options": [
+     "2, 3, 5",
+     "1, 3, 4",
+     "1, 2, 5",
+     "2, 4, 5"
+    ]
+   }
+  },
+  {
+   "id": 853,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 99-moddasi) Vafot etgan kishiga tegishli bo‘lgan shaxsiy nomulkiy huquqlar va boshqa nomoddiy ne’matlarning taqdiri qanday hal etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Meros tarkibiga kirib, merosxo‘rlar o‘rtasida ulushlarga bo‘linadi",
+     "Vafot bilan bekor bo‘ladi va hech kim tomonidan himoya qilinmaydi",
+     "Davlat mulkiga o‘tadi va vakolatli organ tomonidan tasarruf etiladi",
+     "Qonunda nazarda tutilgan hollarda vorislar tomonidan himoya etilishi mumkin"
+    ]
+   }
+  },
+  {
+   "id": 881,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 23-moddasi) Davlat xorijda yashayotgan vatandoshlar bilan aloqalarni saqlab qolish hamda rivojlantirish to‘g‘risida qanday asosda g‘amxo‘rlik qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vatandoshlar yashayotgan davlat qonunlariga muvofiq",
+     "Faqat ikki tomonlama konsullik shartnomalariga ko‘ra",
+     "Xalqaro huquq normalariga muvofiq",
+     "Faqat Prezident farmoniga muvofiq"
+    ]
+   }
+  },
+  {
+   "id": 895,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 49-moddasi) Ayblanuvchi Bobur ishda advokat bilan bir qatorda akasi Shavkat ham himoyachi sifatida qatnashishini so‘radi. Shavkat advokat emas. Uning himoyachi sifatida ishtirok etishiga qanday asosda yo‘l qo‘yilishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Boburning iltimosnomasi bo‘yicha tergovchining qarori asosida",
+     "Prokurorning yozma ko‘rsatmasi asosida",
+     "Advokatlar palatasi beradigan order asosida",
+     "Hech qanday asosda — himoyachi faqat advokat bo‘ladi"
+    ]
+   }
+  },
+  {
+   "id": 910,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 277-moddasi) Aziz va Bobur bir guruh bo‘lib, bog‘da jamiyatda yurish-turish qoidalarini qasddan mensimay, o‘tkinchini urib, badanga yengil shikast yetkazdi. Ular ilgari sudlanmagan, qurol ishlatilmagan. Qilmish 277-moddaning qaysi qismi bilan kvalifikatsiya qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Birinchi qismi bilan",
+     "Ikkinchi qismi bilan",
+     "Uchinchi qismi bilan",
+     "To‘rtinchi qismi bilan"
+    ]
+   }
+  },
+  {
+   "id": 917,
+   "type": "single",
+   "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 17-moddasi) O‘zbekiston Respublikasi xalqaro munosabatlarda qanday maqomga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Cheklangan huquqli subyekt",
+     "To‘la huquqli subyekt",
+     "Assotsiatsiyalangan subyekt",
+     "Kuzatuvchi maqomidagi subyekt"
+    ]
+   }
+  }
+ ]
+}

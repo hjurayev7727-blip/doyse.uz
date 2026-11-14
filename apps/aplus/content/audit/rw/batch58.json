@@ -1,0 +1,1355 @@
+{
+ "batch": 58,
+ "questions": [
+  {
+   "id": 130,
+   "type": "matching",
+   "stem": "Moddani u belgilagan kafolat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "8-modda",
+     "9-modda",
+     "11¹-modda",
+     "21-modda",
+     "27¹-modda"
+    ],
+    "right": [
+     "To‘liq davlat ta'minotida bo‘lgan yetim bolalar huquqlarining kafolatlari",
+     "Bolaning yashash huquqi kafolatlari",
+     "Bolaning individuallikka va uni saqlab qolishga bo‘lgan huquqi kafolatlari",
+     "Jinoyat protsessining ishtirokchisi bo‘lgan bola huquqlarini himoya qilish kafolatlari",
+     "Bolaning dam olish va bo‘sh vaqtga bo‘lgan huquqi kafolatlari"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     3,
+     4,
+     0
+    ]
+   },
+   "explanation": "Qonunning 2-bobi huquqlarni ketma-ket ochib beradi; 11¹ va 27¹-moddalar keyinchalik kiritilgani uchun ularning o‘rnini alohida eslab qolish kerak.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 357,
+   "type": "matching",
+   "stem": "Yosh chegarasini unga bog‘liq huquqiy oqibat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "O‘n to‘rt yoshga to‘lmagan bola",
+     "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bola",
+     "O‘n to‘rt yoshdan katta yoshdagi bola",
+     "O‘n besh yoshga to‘lgan o‘quvchi",
+     "O‘n olti yoshga to‘lgan shaxs"
+    ],
+    "right": [
+     "Umumiy tartibda ishga qabul qilinishi mumkin (20-modda)",
+     "Ota-onasidan birining yozma roziligi bilan yengil ishga qabul qilinishi mumkin (20-modda)",
+     "Tibbiy aralashuvga mustaqil rozilik berish yoki uni rad etish huquqiga ega (22-modda)",
+     "Unga nisbatan vasiylik belgilanadi (3-modda)",
+     "Unga nisbatan homiylik belgilanadi (3-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     3,
+     4,
+     2,
+     1,
+     0
+    ]
+   },
+   "explanation": "Qonundagi to‘rtta tayanch yosh — o‘n to‘rt, o‘n besh, o‘n olti va o‘n sakkiz; ular 3, 20 va 22-moddalarda tarqoq berilgani uchun bir jadvalda yodlash qulay.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 416,
+   "type": "single",
+   "stem": "Ijtimoiy himoyaga muhtoj bolani ixtisoslashtirilgan muassasaga joylashtirish qonunda qanday baholanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Vaqtinchalik va majburiy shakl sifatida",
+     "Ustuvor va afzal shakl sifatida",
+     "Oxirgi chora sifatida",
+     "Yagona mumkin bo‘lgan shakl sifatida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "24-moddaning to‘rtinchi qismi: bolani oilaga joylashtirishning imkoniyati bo‘lmagan taqdirda, uni ixtisoslashtirilgan muassasalarga joylashtirish oxirgi choradir.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 420,
+   "type": "single",
+   "stem": "Bolaning axborot olish huquqi kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "har bir bola o‘zining sog‘lig‘i, axloqiy va ma'naviy kamol topishiga ziyon yetkazmaydigan axborotni olish huquqiga ega",
+     "bolaning axborot izlash, olish va tarqatish huquqi hech qanday holatda cheklanmaydi",
+     "pornografiya, shafqatsizlik va zo‘ravonlikni namoyish etuvchi ommaviy axborot vositalaridan foydalanish taqiqlanadi",
+     "inson qadr-qimmatini tahqirlovchi adabiyotlarni tarqatish hamda filmlarni namoyish etish taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "16-moddaning ikkinchi qismi izlash, olish va tarqatish huquqini qonunda nazarda tutilgan cheklashlar bilan beradi, ya'ni bu huquq mutlaq emas.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 455,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari davlat hokimiyati va boshqaruvi organlarining bola huquqlarini ta'minlash bo‘yicha vakolatlariga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "bola huquqlarini ta'minlash bo‘yicha yagona davlat siyosatini shakllantirish va amalga oshirish",
+     "bola huquqlarini ta'minlash bo‘yicha ustuvor yo‘nalishlarni belgilash",
+     "axborot-ma'rifiy faoliyatni amalga oshirish",
+     "bolani farzandlikka olish to‘g‘risidagi ishlarni ko‘rib chiqish va hal etish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5-moddaning birinchi qismi o‘nta vakolatni sanaydi; farzandlikka olish to‘g‘risidagi ishlarni hal etish esa bu ro‘yxatga kiritilmagan.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 507,
+   "type": "single",
+   "stem": "Jinoyat protsessining ishtirokchisi bo‘lgan bola huquqlarining kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "voyaga yetmagan shaxsning jinoyatlari to‘g‘risidagi ishlarda himoyachining ishtiroki faqat sud muhokamasi bosqichida shart",
+     "bolaga har qanday ruhiy yoki jismoniy ta'sir o‘tkazish, uni ko‘rsatmalar berishga yoki aybini tan olishga majburlash taqiqlanadi",
+     "sudga qadar ish yuritish va sud muhokamasi jarayonida bolalarga nisbatan qonuniy vakillari ishtirokisiz protsessual harakatlarni bajarish taqiqlanadi",
+     "qonunchilikda jinoyat protsessi ishtirokchilari bo‘lgan bolalar uchun boshqa kafolatlar ham nazarda tutilishi mumkin"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "11¹-moddaning to‘rtinchi qismi himoyachi ishtirokini sudga qadar ish yuritishning va sud muhokamasining barcha bosqichlarida shart deb belgilaydi, faqat sud muhokamasida emas.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 11¹-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 606,
+   "type": "fill_blank",
+   "stem": "Ishga qabul qilishga ___ yo‘l qo‘yiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n olti yoshdan",
+     "o‘n sakkiz yoshdan",
+     "o‘n to‘rt yoshdan",
+     "o‘n besh yoshdan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "Bu 20-moddaning ikkinchi qismidagi so‘zma-so‘z norma: umumiy mehnat yoshi chegarasi o‘n olti yosh.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 1,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 923,
+   "type": "single",
+   "stem": "Umumiy qoidaga ko‘ra ishga qabul qilishga necha yoshdan yo‘l qo‘yiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n yetti yoshdan",
+     "O‘n to‘rt yoshdan",
+     "O‘n besh yoshdan",
+     "O‘n olti yoshdan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "20-moddaning ikkinchi qismi umumiy qoidani belgilaydi: ishga qabul qilishga o‘n olti yoshdan yo‘l qo‘yiladi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1025,
+   "type": "single",
+   "stem": "Ijtimoiy himoyaga muhtoj bolalarning ta'lim olish huquqi kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "davlat maxsus pedagogik yondashuvga ehtiyoji bo‘lgan bolalarning belgilangan ta'lim standartlari darajasida bilim olishlarini kafolatlovchi mablag‘lar ajratadi",
+     "nogironligi bo‘lgan bolalar ular uchun maxsus ishlab chiqilgan ta'lim dasturlari bo‘yicha ta'lim olish huquqiga ega",
+     "tibbiy-psixologik-pedagogik komissiyaning tavsiyasi bo‘lganda ota-onalar ta'lim muassasasi turini tanlash huquqiga ega",
+     "ijtimoiy himoyaga muhtoj bolalar oliy ta'lim tashkilotlariga imtihonsiz qabul qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "29-moddaning to‘rtinchi qismi imtihonsiz qabulni emas, balki o‘qishga kirishda qonunchilik bilan imtiyozlar belgilanishi mumkinligini nazarda tutadi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 29-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1138,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari bolaning qonuniy vakillari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "ota-onalar",
+     "farzandlikka oluvchilar",
+     "bolaning katta yoshdagi aka-ukalari va opa-singillari",
+     "vasiylar va homiylar"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddada qonuniy vakillar doirasi yopiq ro‘yxat bilan berilgan: ota-onalar, farzandlikka oluvchilar, vasiylar, homiylar. Aka-uka va opa-singillar bu ro‘yxatga kirmaydi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1296,
+   "type": "single",
+   "stem": "Bola tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqini qaysi yoshdan e'tiboran mustaqil amalga oshiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n ikki yoshdan katta yoshdan",
+     "O‘n to‘rt yoshdan katta yoshdan",
+     "O‘n olti yoshdan katta yoshdan",
+     "O‘n yoshdan katta yoshdan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "22-moddaga ko‘ra o‘n to‘rt yoshdan katta yoshdagi bola ma'lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqiga ega.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1663,
+   "type": "single",
+   "stem": "«Bola huquqlarining kafolatlari to‘g‘risida»gi Qonunga muvofiq bola (bolalar) deb kim tushuniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n to‘rt yoshga to‘lgunga qadar bo‘lgan shaxs (shaxslar)",
+     "O‘n olti yoshga to‘lgunga qadar bo‘lgan shaxs (shaxslar)",
+     "O‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs (shaxslar)",
+     "Yigirma bir yoshga to‘lgunga qadar bo‘lgan shaxs (shaxslar)"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-modda bolani o‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs deb belgilaydi; qonunning barcha kafolatlari shu doiradagi shaxslarga taalluqli (O‘RQ-139, 07.01.2008).",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 1,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1695,
+   "type": "single",
+   "stem": "Yetim bolalar va ota-onasining yoki boshqa qonuniy vakillarining qaramog‘idan mahrum bo‘lgan bolalar qaysi paytdan e'tiboran to‘liq davlat ta'minotida bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ularni ota-ona qaramog‘idan mahrum deb topish to‘g‘risidagi sud qarori qonuniy kuchga kirgan kundan e'tiboran, muassasaga joylashtirilganidan qat'i nazar",
+     "Ular o‘n to‘rt yoshga to‘lib, vasiylik va homiylik organi tomonidan davlat ta'minotiga olinganligi to‘g‘risida qaror qabul qilingan kundan e'tiboran",
+     "Vasiylik va homiylik organi ularni yetim yoki ota-ona qaramog‘idan mahrum deb topish to‘g‘risida qaror qabul qilgan kundan e'tiboran",
+     "Davlat tarbiya, davolash-sog‘lomlashtirish, tibbiy-ijtimoiy muassasalariga, o‘rta maxsus, ta'lim muassasalariga tarbiyaga berilgan kundan e'tiboran"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "27¹-moddaning birinchi qismi to‘liq davlat ta'minotining boshlanish nuqtasini aynan muassasaga tarbiyaga berilgan kun deb belgilaydi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 27¹-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1722,
+   "type": "case",
+   "stem": "To‘liq davlat ta'minotidagi yetim bolalarni ta'minlash va ularga nafaqa to‘lash tartibi kim tomonidan belgilanadi?",
+   "context": "To‘liq davlat ta'minoti:<br/>1) yetim bolalar va qonuniy vakillari qaramog‘idan mahrum bolalar muassasaga tarbiyaga berilgan kundan e'tiboran to‘liq davlat ta'minotida bo‘ladi (27¹-modda)<br/>2) ularga ta'lim berish, uy-joy, oziq-ovqat, kiyim-bosh va poyabzal bilan ta'minlash kafolatlanadi (27¹-modda)<br/>3) ta'lim muassasasini bitirayotganda va ishga qabul qilinayotganda ashyoviy ta'minot uchun nafaqa to‘lanadi (27¹-modda)<br/>4) ijtimoiy yordam uni olish huquqiga ega bo‘lgan har bir bolaga tayinlanadi (27-modda)",
+   "payload": {
+    "options": [
+     "Vasiylik va homiylik organi tomonidan",
+     "Mahalliy davlat hokimiyati organlari tomonidan",
+     "Bolalar muassasasining rahbari tomonidan",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "27¹-moddaning ikkinchi qismi bu tartibni O‘zbekiston Respublikasi Vazirlar Mahkamasi belgilashini nazarda tutadi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 27¹-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1734,
+   "type": "single",
+   "stem": "Homiylik qaysi yoshdagi bolalarga nisbatan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan",
+     "O‘n yoshdan o‘n to‘rt yoshgacha bo‘lgan bolalarga nisbatan",
+     "O‘n olti yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan",
+     "O‘n ikki yoshdan o‘n olti yoshgacha bo‘lgan bolalarga nisbatan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaga muvofiq homiylik o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi; vasiylikdan farqi aynan shu yosh oralig‘ida.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1778,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ijtimoiy himoyaga muhtoj bolalar toifasiga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "chet el fuqaroligiga ega bo‘lgan bolalar",
+     "muayyan yashash joyiga ega bo‘lmagan bolalar",
+     "kam ta'minlangan oilalardagi bolalar",
+     "jinoiy javobgarlikka tortilgan va jazoni ijro etish muassasalarida turgan bolalar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-modda ijtimoiy himoyaga muhtoj bolalarning to‘qqizta toifasini sanaydi; chet el fuqaroligi bu ro‘yxatda yo‘q, qolgan uchtasi esa aynan shu ro‘yxatdan olingan.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1858,
+   "type": "fill_blank",
+   "stem": "Ta'lim tashkilotlarining o‘quvchilari yengil ishni o‘qishdan bo‘sh vaqtida bajarishi uchun ular ___ to‘lganidan keyin ota-onasidan birining yozma roziligi bilan ishga qabul qilishga yo‘l qo‘yiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh yoshga",
+     "o‘n olti yoshga",
+     "o‘n yetti yoshga",
+     "o‘n to‘rt yoshga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "20-moddaning uchinchi qismi (2024 yil tahriri) yengil ish uchun istisno yoshini o‘n besh yosh deb belgilaydi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1918,
+   "type": "single",
+   "stem": "Bolaning g‘ayriqonuniy ko‘chirilishdan himoyalanish huquqi kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "bolaning chet elga safarlari faqat ota va onaning yoki ota-onaning o‘rnini bosuvchi shaxslarning roziligi bilan amalga oshiriladi",
+     "ota-ona yoki ota-onaning o‘rnini bosuvchi shaxslar bolaning yo‘qolganligi haqida tegishli organlarga darhol xabar berishlari shart",
+     "qonuniy vakillari hamrohligisiz chet elda turgan bolalarni qaytarish masalalari faqat vasiylik va homiylik organi tomonidan hal qilinadi",
+     "O‘zbekiston Respublikasining diplomatik vakolatxonalari chet elda qonuniy vakillari hamrohligisiz turgan bolalarning hisobini yuritadi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "14-moddaga ko‘ra qonuniy vakillari hamrohligisiz chet elda turgan bolalarni qaytarish masalalari O‘zbekiston Respublikasining xalqaro shartnomalari asosida hal qilinadi, faqat vasiylik va homiylik organi tomonidan emas.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1942,
+   "type": "single",
+   "stem": "Bolaning oilaviy muhitga bo‘lgan huquqi kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "ota-onasining nikohdan ajralishi bolaning qarindoshlari bilan ko‘rishish huquqini bekor qiladi",
+     "bola otasi, onasi, bobosi, buvisi, aka-ukalari, opa-singillari va boshqa qarindoshlari bilan ko‘rishish huquqiga ega",
+     "ota va ona turli davlatlarda yashagan taqdirda ham bola ular bilan ko‘rishish huquqiga ega",
+     "ekstremal vaziyatlarga tushib qolgan bola o‘z ota-onasi va boshqa qarindoshlari bilan qonunchilikda belgilangan tartibda ko‘rishish huquqiga ega"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "13-moddaning uchinchi qismi aniq belgilaydi: ota-onasining nikohdan ajralishi, nikohning haqiqiy emas deb topilishi yoki ularning boshqa-boshqa yashashi bolaning huquqlariga ta'sir qilmaydi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1991,
+   "type": "single",
+   "stem": "Qonunga muvofiq yetim bola deb kim hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ota-onasi ota-onalik huquqidan mahrum qilingan yoki ota-onalik huquqi cheklangan bola",
+     "Ixtisoslashtirilgan bolalar muassasasida tarbiyalanayotgan har qanday bola, ota-onasidan qat'i nazar",
+     "Otasi ham, onasi ham vafot etgan yoki ular sud qaroriga binoan vafot etgan deb e'lon qilingan bola",
+     "Otasi yoki onasidan biri vafot etgan yoxud bedarak yo‘qolgan deb topilgan bola"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "3-moddaga ko‘ra yetim bola — otasi ham, onasi ham vafot etgan yoki sud qaroriga binoan vafot etgan deb e'lon qilingan bola; qolgan holatlar «ota-ona qaramog‘idan mahrum bo‘lgan bola» tushunchasiga kiradi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1996,
+   "type": "single",
+   "stem": "Qonunda bola hayotiga suiqasd qilish qanday baholangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Og‘ir jinoyat",
+     "O‘ta og‘ir jinoyat",
+     "Eng og‘ir jinoyat",
+     "Ijtimoiy xavfli qilmish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "8-moddaning birinchi qismi: yashash huquqi har bir bolaning uzviy huquqidir, bola hayotiga suiqasd qilish esa eng og‘ir jinoyatdir.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 1,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2044,
+   "type": "single",
+   "stem": "Umumiy o‘rta ta'lim tashkiloti o‘quvchisini o‘qishdan bo‘sh vaqtida yengil ishga qabul qilish uchun qanday shartlar talab etiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n olti yoshga to‘lganligi, tibbiy ko‘rikdan o‘tganligi hamda ta'lim tashkiloti ma'muriyatining yozma roziligi",
+     "Faqat vasiylik va homiylik organining yozma roziligi, ota-onasining roziligi esa talab etilmaydi",
+     "O‘n to‘rt yoshga to‘lganligi hamda ta'lim tashkiloti ma'muriyati va ish beruvchining o‘zaro kelishuvi",
+     "O‘n besh yoshga to‘lganligi hamda ota-onasidan birining yoki ota-onasining o‘rnini bosuvchi shaxslardan birining yozma roziligi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "20-moddaning uchinchi qismi yengil ishga qabul qilishni o‘n besh yoshga to‘lganidan keyin va ota-onasidan birining yozma roziligi bilan mumkin deb belgilaydi; ish ta'lim jarayonini buzmasligi shart.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2059,
+   "type": "single",
+   "stem": "Voyaga yetmagan shaxsning jinoyati to‘g‘risidagi ish bo‘yicha bola yoki uning qonuniy vakili himoyachidan voz kechsa, bu qanday oqibatga olib keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Voz kechish prokurorning roziligi bilan qabul qilinadi",
+     "Voz kechish sud ajrimi bilan tasdiqlanadi",
+     "Himoyachining ishtiroki faqat sud muhokamasi bosqichida davom etadi",
+     "Voz kechish haqiqiy emas deb hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11¹-moddaning to‘rtinchi qismi: himoyachining ishtiroki barcha bosqichlarda shart, bolaning va uning qonuniy vakillarining himoyachidan voz kechishi haqiqiy emas deb hisoblanadi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 11¹-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2187,
+   "type": "single",
+   "stem": "Bolaning sog‘lig‘ini saqlash huquqi davlat tomonidan qanday yo‘llar bilan ta'minlanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "bolalarga tibbiy yordam faqat to‘lov asosida ko‘rsatilishi",
+     "malakali tibbiy xizmat ko‘rsatilishini tashkil qilish",
+     "bolalar va o‘smirlarni davolash-profilaktika muassasalarida dispanser kuzatuvini olib borish hamda davolash",
+     "sanitariya-gigiyena ta'limi berish, sog‘lom turmush tarzini targ‘ib qilish va rag‘batlantirish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "22-moddaning uchinchi qismi davlat bolalarga qonunchilikka muvofiq hajmda bepul tibbiy yordamni kafolatlashini belgilaydi; qolgan uchtasi to‘rtinchi qismdagi sakkizta yo‘l ro‘yxatidan olingan.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2354,
+   "type": "single",
+   "stem": "Davlat bolaning qanday ta'lim olishini bepul va majburiy deb kafolatlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat umumiy o‘rta ta'lim olishini, o‘rta maxsus ta'lim esa pullik asosda",
+     "Umumiy o‘rta hamda o‘rta maxsus ta'lim olishini, professional ta'lim bundan mustasno",
+     "Umumiy o‘rta, o‘rta maxsus va oliy ta'lim olishini, davlat granti asosida",
+     "Umumiy o‘rta ta'lim, o‘rta maxsus ta'lim va boshlang‘ich professional ta'lim olishini"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "23-moddaning ikkinchi qismi (2026 yil 5 fevraldagi tahrir) bepul majburiy ta'limning uch turini belgilaydi: umumiy o‘rta, o‘rta maxsus va boshlang‘ich professional ta'lim.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2364,
+   "type": "fill_blank",
+   "stem": "Vasiylik ___ to‘lmagan, homiylik esa ___ bo‘lgan bolalarga nisbatan belgilanadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n besh yoshga — o‘n besh yoshdan o‘n sakkiz yoshgacha",
+     "o‘n to‘rt yoshga — o‘n to‘rt yoshdan o‘n sakkiz yoshgacha",
+     "o‘n olti yoshga — o‘n olti yoshdan o‘n sakkiz yoshgacha",
+     "o‘n sakkiz yoshga — o‘n sakkiz yoshdan yigirma bir yoshgacha"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "3-moddadagi ta'rif ikkala chegarani birdaniga beradi; imtihonda ular ko‘pincha almashtirib berilgani uchun tuzoq savol hisoblanadi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2386,
+   "type": "single",
+   "stem": "Bolaning erkinlik va shaxsiy daxlsizlik huquqi kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "bola qonunga asoslanmagan holda ushlab turilishi, hibsga olinishi, qamoqqa olinishi mumkin emas",
+     "bolaning xat-xabarlari vasiylik va homiylik organi tomonidan nazorat qilinadi",
+     "davlat bolani ekspluatatsiya va zo‘ravonlikning barcha shakllaridan, shu jumladan jismoniy, ruhiy va jinsiy zo‘ravonlikdan himoya qiladi",
+     "davlat ekspluatatsiya va zo‘ravonlikka duchor bo‘lgan bolalarga pedagogik, psixologik, tibbiy, yuridik yordam ko‘rsatish bo‘yicha choralar ko‘radi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "10-modda aksincha, bolaning xat-xabarlari sir tutilishini davlat ta'minlashini belgilaydi; qolgan uchta qoida shu moddaning uchinchi, to‘rtinchi va beshinchi qismlarida keltirilgan.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2396,
+   "type": "single",
+   "stem": "Bolaning turar joyga bo‘lgan huquqlari kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "har bir bola turar joyli bo‘lish huquqiga ega",
+     "turar joy mulkdorining oila a'zosi bo‘lgan bola boshqa joyda bo‘lsa, turar joyga nisbatan huquqini yo‘qotadi",
+     "tarbiya va davolash muassasalarida bo‘lgan yetim bolalar turar joydan foydalanish huquqini saqlab qoladi",
+     "vasiylik yoki homiylik belgilangan bolaning turar joyini o‘zga shaxsga o‘tkazish uchun vasiylik yoki homiylik organining roziligi talab qilinadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "19-moddaning ikkinchi qismi teskarisini belgilaydi: bunday bolalar «ular qayerda bo‘lishlaridan qat'i nazar» turar joyga nisbatan huquqqa ega bo‘ladi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2419,
+   "type": "matching",
+   "stem": "Tushunchani uning qonundagi ta'rifi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Yetim bola",
+     "Ota-ona qaramog‘idan mahrum bo‘lgan bola",
+     "Jismoniy va (yoki) ruhiy rivojlanishida nuqsonlari bo‘lgan bola",
+     "Nogironligi bo‘lgan bola",
+     "Ota-onaning o‘rnini bosuvchi shaxslar"
+    ],
+    "right": [
+     "Nogironlikni belgilash uchun yetarli bo‘lmagan jismoniy, aqliy, sensor va (yoki) ruhiy nuqsonlari bo‘lgan bola",
+     "Otasi ham, onasi ham vafot etgan yoki ular sud qaroriga binoan vafot etgan deb e'lon qilingan bola",
+     "Ota-onalik huquqidan mahrum qilinganlik, bedarak yo‘qolganlik yoki tarbiyalashdan bo‘yin tovlaganlik kabi sabablarga ko‘ra qaramoqdan mahrum bo‘lgan bola",
+     "Barqaror nuqsonlar oqibatida hayot faoliyati cheklanganligi munosabati bilan ijtimoiy yordamga muhtoj bola",
+     "Ota-onalik huquqini amalga oshiruvchi, lekin bolaning ota-onasi bo‘lmagan shaxslar: farzandlikka oluvchilar, vasiylar va homiylar"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     2,
+     0,
+     3,
+     4
+    ]
+   },
+   "explanation": "Barcha beshta ta'rif 3-moddada berilgan; imtihonda ular ko‘pincha bir-biriga almashtirib beriladi, ayniqsa «yetim bola» va «ota-ona qaramog‘idan mahrum bo‘lgan bola».",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2689,
+   "type": "fill_blank",
+   "stem": "___ yoshdagi bola ma'lumotlarni bilgan holda tibbiy aralashuvga ixtiyoriy ravishda rozilik berish yoki uni rad etish huquqiga ega.",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n olti yoshdan katta",
+     "O‘n yetti yoshdan katta",
+     "O‘n to‘rt yoshdan katta",
+     "O‘n ikki yoshdan katta"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "22-moddaning beshinchi qismidagi so‘zma-so‘z ibora: «o‘n to‘rt yoshdan katta yoshdagi bola».",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2696,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari bola huquqlarini himoya qilish bo‘yicha davlat siyosatining asosiy yo‘nalishlari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "bolaning kamsitilishiga yo‘l qo‘ymaslik",
+     "bolalarni majburiy harbiy tayyorgarlikdan o‘tkazish",
+     "bolada huquqiy ong va huquqiy madaniyatni shakllantirish",
+     "bolalar tashabbuslarini qo‘llab-quvvatlash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "4-moddada davlat siyosatining o‘n sakkizta yo‘nalishi sanab o‘tilgan; majburiy harbiy tayyorgarlik ular orasida yo‘q.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2727,
+   "type": "case",
+   "stem": "Ota-onasi vafot etgan o‘n besh yoshli bolaga nisbatan joylashtirishning qaysi huquqiy shakli belgilanadi?",
+   "context": "Qonuniy vakillik va joylashtirish:<br/>1) qonuniy vakillar — ota-onalar, farzandlikka oluvchilar, vasiylar, homiylar (3-modda)<br/>2) vasiylik o‘n to‘rt yoshga to‘lmagan bolalarga nisbatan belgilanadi (3-modda)<br/>3) homiylik o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga nisbatan belgilanadi (3-modda)<br/>4) ota-ona qaramog‘idan mahrum bo‘lgan bola haqida g‘amxo‘rlik qilishda imtiyozli huquq qarindoshlariga beriladi (24-modda)",
+   "payload": {
+    "options": [
+     "Patronat, chunki bola yetim hisoblanadi va uni oilaga joylashtirish shart",
+     "Faqat ixtisoslashtirilgan davlat muassasasiga joylashtirish, oilaviy shakllarsiz",
+     "Vasiylik, chunki bola hali voyaga yetmagan va o‘n sakkiz yoshga to‘lmagan",
+     "Homiylik, chunki bola o‘n to‘rt yoshdan katta va o‘n sakkiz yoshga to‘lmagan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "3-moddadagi ta'rifga ko‘ra o‘n to‘rt yoshdan o‘n sakkiz yoshgacha bo‘lgan bolalarga homiylik belgilanadi; 24-moddaga muvofiq esa g‘amxo‘rlikda imtiyoz qarindoshlarga beriladi, muassasa faqat oxirgi choradir.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3 va 24-moddalar",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2888,
+   "type": "single",
+   "stem": "Bolaning chet elga safari yuzasidan ota va ona o‘rtasida kelishmovchilik yuzaga kelsa, u kim tomonidan hal qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Sud tomonidan",
+     "Vasiylik va homiylik organi tomonidan",
+     "Ichki ishlar organlari tomonidan",
+     "Fuqarolarning o‘zini o‘zi boshqarish organi tomonidan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "14-moddaning ikkinchi qismi: chet elga safar masalasi bo‘yicha ota va ona yoki ularning o‘rnini bosuvchi shaxslar o‘rtasidagi har qanday kelishmovchilik sud tomonidan hal qilinadi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 1,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2944,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari ijtimoiy himoyaga muhtoj bolalarni muqobil joylashtirish shakllari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "vasiylik va homiylikni belgilash",
+     "bolani farzandlikka olish",
+     "bolani chet el fuqarosiga vaqtincha hamrohlikka topshirish",
+     "oilaga tarbiyaga olish (patronat)"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "24-moddaning oltinchi qismi to‘rtta shaklni sanaydi: vasiylik va homiylikni belgilash, farzandlikka olish, patronat hamda ixtisoslashtirilgan muassasalarga joylashtirish.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 3,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2995,
+   "type": "single",
+   "stem": "Vasiylik qaysi yoshdagi bolalarga nisbatan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘n to‘rt yoshga to‘lmagan bolalarga nisbatan",
+     "O‘n sakkiz yoshga to‘lmagan bolalarga nisbatan",
+     "O‘n besh yoshga to‘lmagan bolalarga nisbatan",
+     "O‘n olti yoshga to‘lmagan bolalarga nisbatan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddadagi «vasiylik va homiylik» ta'rifiga ko‘ra vasiylik o‘n to‘rt yoshga to‘lmagan bolalarga nisbatan belgilanadi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 3000,
+   "type": "single",
+   "stem": "Bolaning himoyaga bo‘lgan huquqi kafolatlariga oid quyidagi qoidalardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "har bir bolaga o‘z huquqlarini sud orqali himoya qilish huquqi kafolatlanadi",
+     "bolaning huquqlarini himoya qilish ota-onasi, ota-onasining o‘rnini bosuvchi shaxslar, qonunda nazarda tutilgan hollarda esa vasiylik va homiylik organi, prokuror, sud tomonidan amalga oshiriladi",
+     "bolaning murojaati u to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ko‘rib chiqmasdan qoldiriladi",
+     "bola ota-ona va ota-onaning o‘rnini bosuvchi shaxslar tomonidan qilinadigan suiiste'molliklardan himoyalanish huquqiga ega"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "11-moddaning beshinchi qismi aynan teskarisini belgilaydi: bunday murojaatlarni bola to‘liq muomala layoqatiga ega bo‘lmaganligi sababli ko‘rib chiqmasdan qoldirishga yo‘l qo‘yilmaydi.",
+   "source_note": "«Bola huquqlarining kafolatlari to‘g‘risida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 49,
+   "pool": "practice",
+   "doc": "“Davlat mustaqilligi asoslari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 108,
+   "type": "fill_blank",
+   "stem": "O‘zbekiston Respublikasi ___ davlat hokimiyatiga ega, o‘zining milliy-davlat va ma'muriy-hududiy tuzilishini mustaqil belgilaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "to‘la",
+     "qisman",
+     "vaqtinchalik",
+     "cheklangan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-modda «to‘la davlat hokimiyatiga ega» iborasini ishlatadi; shu bilan birga tuzilish va idoralar tizimini mustaqil belgilash huquqi mustahkamlanadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 167,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari Qonunning 1–3-moddalarida belgilangan qoidalarga mos keladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasi o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlatdir",
+     "O‘zbekiston Respublikasining xalqi suverendir va davlat hokimiyatining birdan-bir sohibidir",
+     "davlat hokimiyati vakolatlari ittifoq organlari bilan teng bo‘linadi",
+     "O‘zbekiston Respublikasi hokimiyat va boshqaruv idoralari tizimini mustaqil belgilaydi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1, 2 va 3-moddalar mos keladi; hokimiyatni ittifoq organlari bilan teng bo‘lish qoidasi Qonunda yo‘q, aksincha 3-modda to‘la davlat hokimiyatini e'tirof etadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 1, 2 va 3-moddalar",
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 187,
+   "type": "single",
+   "stem": "6-moddaga muvofiq O‘zbekiston Respublikasi o‘z hududida SSSR Qurolli Kuchlarini shakllantirish va ularga rahbarlik qilish masalalarida nima qiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Bu masalalarni to‘liq ittifoq organlariga topshiradi",
+     "Bu masalalarda faqat maslahat ovoziga ega bo‘ladi",
+     "Harbiy siyosatni amalga oshirish huquqini o‘zida saqlab qoladi",
+     "Har bir masalani ikki tomonlama shartnoma bilan hal etadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-moddaning ikkinchi qismi suveren O‘zbekiston Respublikasi hududida bu masalalarda harbiy siyosatni amalga oshirish huquqini o‘zida saqlab qolishini belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 350,
+   "type": "single",
+   "stem": "Qonunga muvofiq O‘zbekiston Respublikasi o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga qanday davlat deb e'tirof etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ittifoqdosh respublika maqomidagi davlat",
+     "Suveren federativ davlat",
+     "Mustaqil, demokratik davlat",
+     "Konfederativ ittifoqning a'zosi bo‘lgan davlat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "1-modda O‘zbekiston Respublikasini o‘z tarkibidagi Qoraqalpog‘iston Respublikasi bilan birga mustaqil, demokratik davlat deb belgilaydi (336-XII, 31.08.1991).",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 1,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 410,
+   "type": "single",
+   "stem": "Qonunga ko‘ra Davlat mustaqilligining moddiy asosi nima hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Respublika Davlat byudjeti",
+     "Chet el investitsiyalari hajmi",
+     "Milliy valyuta zaxirasi",
+     "Respublikaning mulki"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "7-moddaning birinchi qismi Davlat mustaqilligining moddiy asosi respublikaning mulki ekanligini bevosita belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 449,
+   "type": "single",
+   "stem": "11-moddaga muvofiq O‘zbekiston Respublikasi pul sohasida nimaga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat qimmatli qog‘ozlar bozorini tartibga solishga, milliy valyuta esa Ittifoq organlari bilan kelishiladi",
+     "Faqat chet el valyutasi kursini belgilashga, pul emissiyasi hajmlari esa markazdan belgilanadi",
+     "Faqat mahalliy to‘lov vositalarini joriy etishga, ular umumittifoq valyutasi bilan parallel muomalada bo‘ladi",
+     "O‘z pul birligi — milliy valyutasini joriy etishga, pul oboroti va emissiya hajmlarini mustaqil belgilashga"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-modda milliy valyutani joriy etish hamda jami pul oboroti, pul va boshqa davlat qimmatli qog‘ozlari emissiyasi hajmlarini mustaqil belgilash huquqini beradi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 452,
+   "type": "case",
+   "stem": "Ushbu blokka ko‘ra Qoraqalpog‘iston Respublikasi O‘zbekiston Respublikasi tarkibidan chiqish huquqiga nisbatan qanday qoida amal qiladi?",
+   "context": "Yakunlovchi blok:<br/>1) fuqarolik joriy etilishining xalqaro asosi (15-modda)<br/>2) fuqarolik huquqlarining tengligi va Konstitutsiya himoyasi (15-modda)<br/>3) fuqarolarning respublikadan tashqarida himoyasi (15-modda)<br/>4) taraqqiyot yo‘li, nom, davlat ramzlari va davlat tili (16-modda)<br/>5) Qoraqalpog‘iston Respublikasi bilan munosabatlar (17-modda)",
+   "payload": {
+    "options": [
+     "Qoraqalpog‘iston Respublikasi qonunchilikka asosan erkin chiqish huquqini saqlab qoladi",
+     "Faqat ikki tomonlama shartnoma tuzilgan taqdirdagina chiqish mumkin",
+     "Chiqish uchun O‘zbekiston Respublikasi Oliy Kengashining roziligi talab etiladi",
+     "Bunday huquq Qonunda umuman nazarda tutilmagan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "17-moddaning ikkinchi qismi (2021 yil 21 apreldagi O‘RQ-683-sonli Qonun tahriri) Qoraqalpog‘iston Respublikasiga qonunchilikka asosan erkin chiqish huquqini saqlab beradi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 462,
+   "type": "fill_blank",
+   "stem": "O‘zbekiston Respublikasi SSSRning oltin zaxirasida, olmos va valyuta jamg‘armalarida o‘z ___ ega.",
+   "context": null,
+   "payload": {
+    "options": [
+     "nazorat huquqiga",
+     "ulushiga",
+     "boshqaruv vakolatiga",
+     "veto huquqiga"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "10-moddaning ikkinchi qismi respublikaning SSSR oltin zaxirasi hamda olmos va valyuta jamg‘armalaridagi ulushini e'tirof etadi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 468,
+   "type": "single",
+   "stem": "8-moddada O‘zbekiston Respublikasining mulki sifatida qaysi tizim va ob'yektlar ko‘rsatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "A) 1, 2, 3",
+     "C) 1, 3, 4",
+     "D) 1, 2, 4"
+    ],
+    "statements": [
+     "ichki kommunikatsiya, transport, aloqa va energetika tizimlari",
+     "SSSRning olmos va valyuta jamg‘armalari",
+     "respublika kartografiyasi va geodeziyasi",
+     "Ittifoq qaramog‘ida bo‘lib kelgan korxonalarning mol-mulki"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "8-modda 1, 3 va 4-bandlarni bevosita sanaydi; SSSRning olmos va valyuta jamg‘armalaridagi ulush esa boshqa moddada — 10-moddada nazarda tutilgan.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 477,
+   "type": "single",
+   "stem": "17-moddaga muvofiq quyidagilardan qaysilari to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "A) 1, 2, 4",
+     "D) 1, 3, 4",
+     "C) 1, 2, 3"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasi Qoraqalpog‘iston Respublikasining hududiy butunligini va mustaqilligini e'tirof etadi",
+     "ular o‘rtasidagi o‘zaro munosabatlar teng huquqlilik asosida quriladi",
+     "munosabatlar ikki tomonlama shartnomalar va bitimlar vositasida quriladi",
+     "munosabatlar markaziy organlarning bir tomonlama qarorlari bilan tartibga solinadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "17-moddaning birinchi qismi 1, 2 va 3-bandlarni tasdiqlaydi; bir tomonlama qarorlar bilan tartibga solish moddaning teng huquqlilik tamoyiliga zid.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 562,
+   "type": "single",
+   "stem": "6-moddaga ko‘ra O‘zbekiston Respublikasi nimalarni tuzish yoki tashkil etish huquqiga ega?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "D) 1, 2, 3",
+     "C) 1, 3, 4",
+     "A) 1, 2, 4"
+    ],
+    "statements": [
+     "Mudofaa ishlari vazirligini tuzish",
+     "milliy gvardiya tashkil etish",
+     "noharbiy (muqobil) xizmat tashkil etish",
+     "xalqaro harbiy ittifoqning yagona qo‘mondonligini tuzish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "6-moddaning birinchi qismi aynan uchta huquqni — Mudofaa ishlari vazirligini tuzish, milliy gvardiya va noharbiy (muqobil) xizmat tashkil etish huquqini sanaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 568,
+   "type": "single",
+   "stem": "5-moddaga ko‘ra O‘zbekiston Respublikasi davlat idoralarining tizimi qanday tartib asosida quriladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Hokimiyatni qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish tartibi asosida",
+     "Yagona markazlashgan hokimiyat tamoyili asosida, barcha idoralar Oliy Kengashga bo‘ysunadi",
+     "Ittifoq organlariga bo‘ysunish va ularning qarorlarini ijro etish tartibi asosida",
+     "Hududiy va tarmoq boshqaruvini birlashtirish tartibi asosida, hokimiyat bo‘linmasdan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "5-moddaning ikkinchi gapi davlat idoralari tizimi hokimiyatni uchta tarmoqqa — qonun chiqaruvchi, ijroiya va sud hokimiyatiga ajratish tartibi asosida qurilishini belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 5-modda",
+   "difficulty": 2,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 647,
+   "type": "single",
+   "stem": "Qonunga ko‘ra respublikada davlat hokimiyatining birdan-bir sohibi kim hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Respublika Vazirlar Mahkamasi",
+     "O‘zbekiston Respublikasi Prezidenti",
+     "O‘zbekiston Respublikasining xalqi",
+     "O‘zbekiston Respublikasi Oliy Kengashi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "2-moddaning birinchi gapiga ko‘ra xalq suverendir va u respublikada davlat hokimiyatining birdan-bir sohibidir.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 1,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 843,
+   "type": "single",
+   "stem": "16-moddaga muvofiq davlat mustaqilligi ramzlariga nisbatan qanday qoida belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ular har o‘n yilda qayta ko‘rib chiqiladi",
+     "Ular davlat mulki ob'yekti hisoblanadi va tasarruf etilishi mumkin",
+     "Ular muqaddasdir va ularni har qanday tahqirlash qonun bilan jazolanadi",
+     "Ular faqat rasmiy tadbirlarda qo‘llaniladi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "16-moddaning ikkinchi qismi ramzlarni muqaddas deb e'lon qiladi va ularni har qanday tahqirlash uchun qonun bilan jazo nazarda tutilishini belgilaydi.",
+   "source_note": "«O‘zbekiston Respublikasining Davlat mustaqilligi asoslari to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 3,
+   "document_id": 50,
+   "pool": "practice",
+   "doc": "“O‘zbekiston Respublikasi Mudofaa to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

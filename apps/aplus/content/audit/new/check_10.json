@@ -1,0 +1,264 @@
+{
+ "doc": 10,
+ "items": [
+  {
+   "key": "10-W01",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 21-modda 2-qism: 14 yoshga to‘lmaganlar — qonuniy vakillar yashaydigan joy. accepted to‘g‘ri."
+  },
+  {
+   "key": "10-W02",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 31-modda: «Unga homiylik belgilanadi»."
+  },
+  {
+   "key": "10-W03",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 34-modda 1-qism so‘zma-so‘z mos."
+  },
+  {
+   "key": "10-W04",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 36-modda 2-qism: «kamida ikki yil»."
+  },
+  {
+   "key": "10-W05",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 61-modda: hissa qo‘shuvchi nomi firma nomiga kiritilsa — «to‘liq sherikka aylanadi»."
+  },
+  {
+   "key": "10-W06",
+   "verdict": "fix",
+   "reason": "117-modda fakti to‘g‘ri («o‘z-o‘zidan haqiqiy emas»). Lekin accepted’dagi yalang‘och «haqiqiy emas» ortiqcha keng: savolning mohiyati o‘z-o‘zidan haqiqiy emas (sud qarorisiz) va nizoli bitimni farqlash; «haqiqiy emas» nizoli bitimga ham mos keladi. Shu variant olib tashlandi.",
+   "fix": {
+    "answer": {
+     "show": "o‘z-o‘zidan haqiqiy emas",
+     "accepted": [
+      "o‘z-o‘zidan haqiqiy emas",
+      "o'z-o'zidan haqiqiy emas",
+      "o‘z-o‘zidan haqiqiy bo‘lmagan bitim",
+      "o'z-o'zidan haqiqiy bo'lmagan bitim",
+      "o‘z-o‘zidan haqiqiy bo‘lmagan",
+      "o'z-o'zidan haqiqiy bo'lmagan",
+      "o‘z-o‘zidan haqiqiy emas bitim",
+      "o'z-o'zidan haqiqiy emas bitim",
+      "o‘zo‘zidan haqiqiy emas",
+      "o'zo'zidan haqiqiy emas"
+     ]
+    }
+   }
+  },
+  {
+   "key": "10-W07",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 123-modda: «(asoratli bitim)» atamasi matnda bor."
+  },
+  {
+   "key": "10-W08",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 136-modda 4-xatboshi: qamoqda saqlanayotganlar — tegishli muassasa boshlig‘i; uy sotish istisnoga kirmaydi."
+  },
+  {
+   "key": "10-W09",
+   "verdict": "fix",
+   "reason": "153-modda fakti to‘g‘ri. Grader «ko‘ra/muvofiq» so‘zlarini tashlamaydi va prefiks qoidasi bo‘shliqli qo‘shimchani qabul qilmaydi, shuning uchun «javobgarning arizasiga ko‘ra», «olimning arizasiga ko‘ra», «tarafning arizasiga muvofiq» kabi tabiiy to‘g‘ri javoblar rad etilardi. Ro‘yxat kengaytirildi (hammasi to‘g‘ri; xato variant qo‘shilmadi).",
+   "fix": {
+    "answer": {
+     "show": "nizodagi tarafning arizasiga muvofiq",
+     "accepted": [
+      "nizodagi tarafning arizasiga muvofiq",
+      "nizodagi tarafning arizasi",
+      "tarafning arizasi",
+      "taraf arizasi bilan",
+      "tarafning arizasiga ko‘ra",
+      "tarafning arizasiga ko'ra",
+      "javobgarning arizasi",
+      "olimning arizasi",
+      "nizodagi tarafning sud qaror chiqargunicha bergan arizasi",
+      "tarafning arizasiga muvofiq",
+      "taraf arizasiga ko‘ra",
+      "taraf arizasiga ko'ra",
+      "javobgarning arizasiga ko‘ra",
+      "javobgarning arizasiga ko'ra",
+      "javobgarning arizasiga muvofiq",
+      "olimning arizasiga ko‘ra",
+      "olimning arizasiga ko'ra",
+      "nizodagi taraf arizasi"
+     ]
+    }
+   }
+  },
+  {
+   "key": "10-W10",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 157-modda nomi «Da’vo muddati o‘tishining uzilishi»; qarzni tan olish — uzilish. Kenroq accepted ro‘yxati (uzilish, uzilishi) faqat to‘g‘ri atamani qamraydi, xato javob qabul qilinmaydi."
+  },
+  {
+   "key": "10-W11",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 159-modda: «oxirgi olti oyida»."
+  },
+  {
+   "key": "10-W12",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 163-modda 4-xatboshi: «ko‘pi bilan uch yil»."
+  },
+  {
+   "key": "10-W13",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 187-modda: ko‘chmas mulkka 15 yil."
+  },
+  {
+   "key": "10-W14",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 203-modda: (rekvizitsiya)."
+  },
+  {
+   "key": "10-W15",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 212-modda 1-qism: ruxsatnomasiz — o‘zboshimchalik bilan qurilgan imorat."
+  },
+  {
+   "key": "10-W16",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 224-modda 3-qism: ko‘chmas mulk — bir oy."
+  },
+  {
+   "key": "10-W17",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 242-modda: «yetti kunlik muddat». Stem umumiy shartnomaviy majburiyat haqida, qarz (735-modda, 30 kun) haqida emas — ziddiyat yo‘q; izohdagi 735-modda havolasi ham to‘g‘ri."
+  },
+  {
+   "key": "10-W18",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 290-modda: ushlab qolish."
+  },
+  {
+   "key": "10-W19",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 358-modda: umumiy foydalanishdagi transportda yo‘lovchi tashish — ommaviy shartnoma."
+  },
+  {
+   "key": "10-W20",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 361-modda 4-qism: bir yil."
+  },
+  {
+   "key": "10-W21",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 410-modda 2-qism: ikki yil."
+  },
+  {
+   "key": "10-W22",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 433-modda 1-qism: «o‘n kun mobaynida». Kurtka (ustki kiyim) almashtirilmaydigan nooziq-ovqat tovarlari ro‘yxatiga odatda kirmaydi (ro‘yxatda ichki/trikotaj kiyim, paypoq va h.k.); stem foydalanilmagan, isbot saqlangan, sotuvchi uzoqroq muddat e’lon qilmagan shartlarini bergani uchun javob bir ma’noli. Qabul qilinadi."
+  },
+  {
+   "key": "10-W23",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 512-modda 2-qism: hayot bo‘lgan muddat mobaynida — umrbod renta (qaramog‘iga olish sharti yo‘q)."
+  },
+  {
+   "key": "10-W24",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 540-modda 2-qism: ko‘chmas mulk ijarasi — uch oy."
+  },
+  {
+   "key": "10-W25",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 603-modda 2-qism: davlat soliq organlarida hisobga qo‘yiladi."
+  },
+  {
+   "key": "10-W26",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 612-modda: besh yilga tuzilgan hisoblanadi."
+  },
+  {
+   "key": "10-W27",
+   "verdict": "fix",
+   "reason": "927-modda 1-qismi lex.uz’da 22.06.2026 O‘RQ-1154 tahririda: «Sug‘urta shartnomasi yozma yoki elektron shaklda tuzilishi lozim» — tasdiqlandi, fakt to‘g‘ri. Faqat accepted’ga teskari tartib/yoxud variantlari qo‘shildi («elektron yoki yozma», «yozma yoxud elektron»); faqat «yozma» qabul qilinmaydi — to‘g‘ri, chunki to‘liq javob emas.",
+   "fix": {
+    "answer": {
+     "show": "yozma yoki elektron shaklda",
+     "accepted": [
+      "yozma yoki elektron shaklda",
+      "yozma yoki elektron",
+      "yozma yoki elektron shakl",
+      "yozma yoxud elektron shaklda",
+      "yozma, elektron",
+      "elektron yoki yozma shaklda",
+      "elektron yoki yozma",
+      "elektron yoki yozma shakl",
+      "yozma yoxud elektron",
+      "yozma yoki elektron shaklda tuziladi"
+     ]
+    }
+   }
+  },
+  {
+   "key": "10-W28",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 987-modda 2-qism: uchinchi shaxsga yetkazilgan zarar tajovuz qilgan shaxs tomonidan to‘lanadi."
+  },
+  {
+   "key": "10-W29",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 993-modda 1-qism: ota-ona (farzandlikka oluvchilar) yoki vasiylar."
+  },
+  {
+   "key": "10-W30",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 999-modda 3-qism: uchinchi shaxslar oldida solidar javobgar."
+  },
+  {
+   "key": "10-W31",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1022-modda: «Ma’naviy zarar pul bilan qoplanadi»."
+  },
+  {
+   "key": "10-W32",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1023-modda: (asossiz orttirilgan boylik); 3-qism — jabrlanuvchi/uchinchi shaxs xatosidan qat’i nazar."
+  },
+  {
+   "key": "10-W33",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1117-modda: oxirgi yashash joyi noma’lum — ko‘chmas mulk turgan joy (Namangan). Accepted ro‘yxati keng, lekin barcha variantlar to‘g‘ri javobning shakllari; xato javob (Toshkent, omonat turgan joy) qabul qilinmaydi."
+  },
+  {
+   "key": "10-W34",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1126-modda: kema kapitani."
+  },
+  {
+   "key": "10-W35",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1128-modda: meros ochilgunga qadar."
+  },
+  {
+   "key": "10-W36",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1131-modda: bir yildan oshmasligi kerak; izohdagi 1146-modda (olti oy) havolasi ham to‘g‘ri."
+  },
+  {
+   "key": "10-W37",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1144-modda 3-qism: meros ochilgan joydagi notarius."
+  },
+  {
+   "key": "10-W38",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1140¹-modda nomi «(meros transmissiyasi)»."
+  },
+  {
+   "key": "10-W39",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1154-modda nomi «Meros ulushlarining ortishi»; istisnolar (muayyan shaxs foydasiga voz kechish, keyingi navbat chaqirilishi) stemda chiqarib tashlangan."
+  },
+  {
+   "key": "10-W40",
+   "verdict": "pass",
+   "reason": "Blind javob kalit bilan mos; lex.uz amaldagi matni (-111189/-180552) bir ma’noli tasdiqlaydi; modda raqami to‘g‘ri, javob stemda berilmagan, manba qavsi oxirida, lotin. 1121-modda nomi «Shartli vasiyatnoma»."
+  }
+ ]
+}

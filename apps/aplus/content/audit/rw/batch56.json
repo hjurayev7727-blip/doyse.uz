@@ -1,0 +1,1363 @@
+{
+ "batch": 56,
+ "questions": [
+  {
+   "id": 1262,
+   "type": "single",
+   "stem": "Bosh muharrir kim tomonidan lavozimga tayinlanadi va lavozimdan ozod qilinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Muassis tomonidan",
+     "Ro‘yxatdan o‘tkazuvchi organ tomonidan",
+     "Vazirlar Mahkamasi tomonidan",
+     "Tahririyat xodimlarining umumiy yig‘ilishi tomonidan"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "16-moddaning birinchi qismi bosh muharrirni lavozimga tayinlash va ozod qilishni muassisning vakolatiga kiritadi; bosh muharrir esa sudda tahririyat nomidan ish yuritadi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1397,
+   "type": "single",
+   "stem": "Ommaviy axborot vositasi deb topilishi uchun ommaviy axborotni davriy tarqatish shakli qanday davriylikda chiqarilishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Olti oyda kamida bir marta",
+     "Har oyda kamida bir marta",
+     "Bir yilda kamida bir marta",
+     "Uch oyda kamida bir marta"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-moddaning birinchi qismiga ko‘ra doimiy nomga ega bo‘lgan hamda olti oyda kamida bir marta nashr etiladigan yoki efirga beriladigan, belgilangan tartibda ro‘yxatga olingan shakl ommaviy axborot vositasi hisoblanadi (O‘RQ-78, 15.01.2007).",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 1,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1452,
+   "type": "single",
+   "stem": "Ommaviy axborot vositalarini davlat tomonidan qo‘llab-quvvatlashga nisbatan qanday cheklov belgilangan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Qo‘llab-quvvatlash tahririyat ustavida ko‘rsatilgan bo‘lishi va muassis tomonidan oldindan tasdiqlangan bo‘lishi shart",
+     "Qo‘llab-quvvatlash faqat soliq imtiyozlari ko‘rinishida beriladi, subsidiya va grantlar ajratish taqiqlanadi",
+     "Qo‘llab-quvvatlashdan ommaviy axborot vositalarining mustaqil kasbiy faoliyatini cheklab qo‘yish uchun foydalanilishi mumkin emas",
+     "Qo‘llab-quvvatlash faqat davlat ta'sis etgan ommaviy axborot vositalariga beriladi, xususiylariga esa berilmaydi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "5¹-moddaning oxirgi qismi qo‘llab-quvvatlashning chegarasini belgilaydi: undan mustaqil kasbiy faoliyatni cheklash uchun foydalanib bo‘lmaydi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 5¹-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1555,
+   "type": "fill_blank",
+   "stem": "Ustav fondida chet el investitsiyalarining ulushi ___ tashkil etgan yuridik shaxslar tomonidan ommaviy axborot vositalari ta'sis etilishiga yo‘l qo‘yilmaydi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "o‘n va undan ortiq foizni",
+     "yigirma va undan ortiq foizni",
+     "ellik va undan ortiq foizni",
+     "o‘ttiz va undan ortiq foizni"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "8-moddaning to‘rtinchi qismi chegarani o‘ttiz va undan ortiq foiz deb belgilaydi; 14-moddaga ko‘ra bu chegaradan oshib ketilsa, muassis ro‘yxatdan o‘tkazuvchi organni xabardor etishi shart.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1800,
+   "type": "matching",
+   "stem": "Har bir harakatni unga belgilangan muddat bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ro‘yxatdan o‘tkazish to‘g‘risidagi arizani ko‘rib chiqish",
+     "Rad etish to‘g‘risida arizachiga bildirish yuborish",
+     "Muassisning to‘xtatib turish yoki tugatish qarori haqida xabar berishi",
+     "Gazetada raddiya yoki javobni e'lon qilish",
+     "Ommaviy axborot vositasi so‘rovini ko‘rib chiqish"
+    ],
+    "right": [
+     "Ko‘pi bilan yetti kun muddatda (35¹-modda)",
+     "O‘n kunlik muddatda (19-modda)",
+     "Uch kun ichida (24-modda)",
+     "Olingan kundan e'tiboran bir oy ichida (34-modda)",
+     "Qaror chiqarilgandan keyin bir kun ichida (22-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     4,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "Beshta asosiy muddat: o‘n kun, bir kun, uch kun, bir oy va yetti kun. Bularga 20-moddadagi bir oylik xabardor qilish va 35¹-moddadagi uch ish kuni qo‘shiladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1821,
+   "type": "matching",
+   "stem": "Har bir vakolatni uni amalga oshiruvchi subyekt bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ro‘yxatdan o‘tkazish tartibini belgilaydi",
+     "Ommaviy axborot vositasini ro‘yxatdan o‘tkazadi va rad etish to‘g‘risida qaror qabul qiladi",
+     "Guvohnomani haqiqiy emas deb topadi",
+     "Bosh muharrirni lavozimga tayinlaydi va ozod qiladi",
+     "Chet davlatlar ommaviy axborot vositalari vakillarini akkreditatsiya qiladi"
+    ],
+    "right": [
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi (19-modda)",
+     "Muassis (16-modda)",
+     "Sud (23-modda)",
+     "Tashqi ishlar vazirligi (38-modda)",
+     "Ro‘yxatdan o‘tkazuvchi organ (19 va 22-moddalar)"
+    ]
+   },
+   "answer": {
+    "map": [
+     0,
+     4,
+     2,
+     1,
+     3
+    ]
+   },
+   "explanation": "Vakolatlarni ajrata bilish muhim: tartibni hukumat belgilaydi, ro‘yxatni organ yuritadi, guvohnoma taqdirini esa faqat sud hal qiladi.",
+   "source_note": null,
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1870,
+   "type": "single",
+   "stem": "Quyidagi shaxslardan qaysilari ommaviy axborot vositasining muassisi bo‘lishi mumkin emas?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "D) 1, 3, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "o‘n sakkiz yoshga to‘lmagan shaxs",
+     "qasddan sodir etgan jinoyati uchun sudlanganlik holati tugallanmagan shaxs",
+     "sud tomonidan muomalaga layoqatsiz deb topilgan shaxs",
+     "chet elda doimiy yashovchi O‘zbekiston Respublikasi fuqarosi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "8-moddaning uchinchi qismi uchta toifani istisno qiladi: yoshi to‘lmagan shaxs, sudlanganlik holati tugallanmagan yoki muomalaga layoqatsiz shaxs va faoliyati taqiqlangan nodavlat notijorat tashkiloti. Chet elda yashash to‘siq emas.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1908,
+   "type": "single",
+   "stem": "Ommaviy axborot vositalarini ro‘yxatdan o‘tkazish tartibi kim tomonidan belgilanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Oliy Majlis palatalari tomonidan",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi tomonidan",
+     "Ro‘yxatdan o‘tkazuvchi organning o‘zi tomonidan",
+     "Sud tomonidan"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "19-moddaning birinchi qismi ro‘yxatdan o‘tkazish tartibini belgilashni Vazirlar Mahkamasi vakolatiga kiritadi; ro‘yxatdan o‘tkazishning o‘zini esa ro‘yxatdan o‘tkazuvchi organ amalga oshiradi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1940,
+   "type": "single",
+   "stem": "Internet jahon axborot tarmog‘idagi veb-sayt tarzidagi ommaviy axborot vositasining bosh sahifasida quyidagilardan qaysilari bo‘lishi kerak?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "davriy nashrning nomi",
+     "davlat ro‘yxatidan o‘tkazilgan sanasi va guvohnoma raqami",
+     "muassis va bosh muharrir haqidagi ma'lumotlar",
+     "veb-saytning kunlik tashriflar statistikasi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "27¹-moddaning ikkinchi qismi beshta ma'lumotni talab qiladi: nom, ro‘yxat sanasi va guvohnoma raqami, muassis, bosh muharrir hamda indeks va tahririyat manzili. Tashriflar statistikasi talab etilmaydi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 27¹-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1976,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari 4-moddada ommaviy axborot vositasining shakllari sifatida bevosita sanab o‘tilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "gazetalar, jurnallar, axborotnomalar va byulletenlar",
+     "Internet jahon axborot tarmog‘idagi veb-saytlar",
+     "tele-, radio-, video-, kinoxronikal dasturlar",
+     "davlat organlarining ichki xizmat yozishmalari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "4-modda bosma tarzda gazetalar, jurnallar, axborotnomalar, byulletenlarni, elektron tarzda esa tele-, radio-, video-, kinoxronikal dasturlar va veb-saytlarni sanaydi. Ichki xizmat yozishmalari ommaviy axborotni davriy tarqatish shakli emas.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2077,
+   "type": "single",
+   "stem": "Bosh muharrir va jurnalist haqiqatga mos kelmaydigan materiallarni tarqatganlik uchun qaysi holda javobgar bo‘lmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Material boshqa nashrdan manbasi ko‘rsatilmagan holda ko‘chirib bosilgan yoki ijtimoiy tarmoqlardan olingan bo‘lsa",
+     "Ma'lumotlar rasmiy xabarlardan, normativ-huquqiy hujjatlardan yoki davlat organlarining matbuot xizmatlaridan olingan bo‘lsa",
+     "Material tahririyat ustavida ko‘rsatilgan rukn ostida chiqqan va bosh muharrir tomonidan imzolangan bo‘lsa",
+     "Muassis materialni oldindan tasdiqlagan yoki tahririyat kengashi uni ko‘pchilik ovoz bilan ma'qullagan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "40-moddaning ikkinchi qismi javobgarlikdan ozod qiladigan ikkita holni beradi: rasmiy manbalardan olingan ma'lumotlar hamda oldindan yozib olinmasdan efirga beriladigan mualliflik chiqishlari yoki ularning so‘zma-so‘z takrorlanishi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 40-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2263,
+   "type": "single",
+   "stem": "Ommaviy axborot vositasining mansabdor shaxs intervyusini tashkil etish to‘g‘risidagi so‘rovi qanday muddatda ko‘rib chiqiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ko‘pi bilan uch kun muddatda",
+     "Ko‘pi bilan yetti kun muddatda",
+     "Ko‘pi bilan bir oy muddatda",
+     "Ko‘pi bilan o‘n besh kun muddatda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "35¹-moddaning ikkinchi qismi so‘rovni ko‘rib chiqish muddatini yetti kun deb belgilaydi; so‘rov organ vakolatiga kirmasa, u uch ish kuni ichida tegishli organga yuboriladi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 35¹-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2272,
+   "type": "single",
+   "stem": "Ommaviy axborot vositalaridan qaysi maqsadlarda foydalanishga yo‘l qo‘yilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 1, 2, 4",
+     "A) 1, 2, 3",
+     "B) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "davlat siri bo‘lgan yoki qonun bilan qo‘riqlanadigan boshqa sirni oshkor etish",
+     "milliy, irqiy, etnik yoki diniy adovat qo‘zg‘atuvchi axborot tarqatish",
+     "davlat organlari faoliyatini tanqidiy tahlil qilish",
+     "pornografiyani targ‘ib etish"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "6-moddaning birinchi qismi yettita taqiqlangan maqsadni sanaydi; tanqidiy tahlil ular orasida yo‘q, aksincha 5-modda fikrni oshkora bayon etish huquqini kafolatlaydi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2347,
+   "type": "case",
+   "stem": "Raddiya yoki javob boshqa davriy nashrlarda (gazetalardan tashqari) qanday tartibda e'lon qilinadi?",
+   "context": "Raddiya va javob berish muddatlari:<br/>1) gazetalarda — olingan kundan e'tiboran bir oy ichida<br/>2) boshqa davriy nashrlarda — navbatdagi sonda<br/>3) tele-, radio-, video-, kinoxronikal dasturlarda — kelgan kunidan e'tiboran bir oydan kechiktirmay<br/>4) muddat buzilsa — sudga da'vo arizasi bilan murojaat qilinadi",
+   "payload": {
+    "options": [
+     "Yil yakunidagi umumlashtirilgan sonda",
+     "Uch kun ichida maxsus qo‘shimcha son chiqarish yo‘li bilan",
+     "Navbatdagi sonda",
+     "Faqat tahririyat rozi bo‘lgan sonda"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "34-moddaning uchinchi qismi ikkita rejimni ajratadi: gazetalarda bir oy ichida, boshqa davriy nashrlarda esa navbatdagi sonda e'lon qilinishi shart.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 34-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2473,
+   "type": "single",
+   "stem": "Ommaviy axborot vositasi ro‘yxatdan o‘tkazilganligi to‘g‘risidagi guvohnoma qanday tartibda haqiqiy emas deb topiladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ro‘yxatdan o‘tkazuvchi organning qarori bilan, sudga murojaat qilmasdan",
+     "Vazirlar Mahkamasining qarori bilan, ro‘yxatdan o‘tkazuvchi organ taqdimiga ko‘ra",
+     "Muassisning arizasi bilan avtomatik ravishda, sud qarorisiz",
+     "Faqat sud tomonidan, soxta hujjatlardan foydalanilganligi asosida"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "23-moddaning birinchi va ikkinchi qismlari: guvohnoma faqat sud tomonidan haqiqiy emas deb topiladi, asos esa uning soxta hujjatlardan foydalanilgan holda olinganligidir; bunda organ sudga murojaat qilishi shart.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 23-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2560,
+   "type": "single",
+   "stem": "«Ommaviy axborot vositalari to‘g‘risida»gi qonunga muvofiq senzura masalasi qanday hal etilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ommaviy axborot vositalarini senzura qilishga yo‘l qo‘yilmaydi",
+     "Senzura sud qarori bilan joriy etilishi mumkin",
+     "Senzuraga faqat favqulodda holat davrida yo‘l qo‘yiladi",
+     "Senzurani ro‘yxatdan o‘tkazuvchi organ amalga oshiradi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-modda senzurani to‘liq taqiqlaydi: xabarlar va materiallar oldindan kelishib olinishini, matn o‘zgartirilishini yoki nashrdan olib qolinishini talab qilishga hech kimning haqi yo‘q.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 1,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2599,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilarining ro‘yxatdan o‘tkazilishi talab etilmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "faqat o‘z rasmiy xabarlari, materiallari va normativ-huquqiy hujjatlarini e'lon qilish uchun davlat hokimiyati va boshqaruvi organlari ta'sis etadigan vositalar",
+     "korxona o‘z ehtiyojlari uchun adadi yuztagacha nusxada chop etadigan davriy bosma nashrlar",
+     "tarqatilishi bir muassasa binosi bilan cheklanadigan audiovizual xabar va materiallar",
+     "viloyat miqyosida tarqatiladigan xususiy gazetalar"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "21-modda uchta istisnoni belgilaydi; viloyat miqyosida tarqatiladigan xususiy gazeta umumiy asoslarda ro‘yxatdan o‘tkaziladi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 21-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2604,
+   "type": "single",
+   "stem": "Ommaviy axborot vositasining chiqarilishini tugatish to‘g‘risida sud qarori chiqarish uchun quyidagilardan qaysilari asos bo‘lishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "qonunchilik talablari tahririyat tomonidan muntazam ravishda buzib kelinganligi",
+     "sudning chiqarishni to‘xtatib turish haqidagi qarori bajarilmaganligi",
+     "ommaviy axborot vositasining olti oydan ziyod vaqt mobaynida chiqarilmaganligi",
+     "bosh muharrirning almashtirilganligi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "24-moddaning oltinchi qismi to‘rtta asosni sanaydi (oxirgisi — qonunchilikda belgilangan boshqa hollar). Bosh muharrirning almashtirilishi 16-moddaga ko‘ra muassisning oddiy vakolati bo‘lib, tugatish asosi emas.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 24-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2649,
+   "type": "single",
+   "stem": "Tahririyat huquqiy jihatdan nima hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Ro‘yxatdan o‘tkazuvchi organ huzuridagi, ommaviy axborot vositalari faoliyatini muvofiqlashtiruvchi jamoatchilik kengashi",
+     "Ommaviy axborot vositasining chiqarilishini amalga oshiruvchi yuridik shaxs yoki yuridik shaxsning tarkibiy bo‘linmasi",
+     "Faqat jismoniy shaxslar birlashmasi bo‘lib, yuridik shaxs maqomiga ega bo‘lmagan ijodiy jamoa",
+     "Muassisning ichki jamoatchilik organi bo‘lib, muassis qarorlarini maslahat tariqasida ko‘rib chiqadigan tuzilma"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "15-moddaning birinchi qismi tahririyatni ommaviy axborot vositasining chiqarilishini amalga oshiruvchi yuridik shaxs yoki yuridik shaxsning tarkibiy bo‘linmasi deb belgilaydi; u o‘z kasb faoliyatida mustaqildir.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 1,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2656,
+   "type": "single",
+   "stem": "Ommaviy axborot vositasining ta'sis hujjatlari nimadan iborat bo‘ladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat muassis va tahririyat o‘rtasidagi shartnomadan, tahririyat ustavi esa talab etilmaydi",
+     "Ro‘yxatdan o‘tkazilganlik to‘g‘risidagi guvohnoma va bosh muharrirni tayinlash haqidagi buyruqdan",
+     "Faqat ro‘yxatdan o‘tkazish to‘g‘risidagi ariza va muassisning pasport nusxasidan",
+     "Ta'sis shartnomasi va tahririyat ustavidan (nizomidan) yoki faqat tahririyat ustavidan (nizomidan)"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "9-modda ta'sis hujjatlarini ta'sis shartnomasi va tahririyat ustavi (nizomi) yoki faqat tahririyat ustavi (nizomi) deb belgilaydi; 10-moddaga ko‘ra ta'sis shartnomasi bir nechta muassis o‘rtasida tuziladi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2688,
+   "type": "fill_blank",
+   "stem": "Ommaviy axborot vositasining har bir alohida chiqarilishining tarqatilishiga ___ uning chiqarilishi uchun ruxsat berganidan keyingina yo‘l qo‘yiladi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "ro‘yxatdan o‘tkazuvchi organ",
+     "muassis",
+     "bosh muharrir",
+     "tarqatuvchi yuridik shaxs"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "26-moddaning uchinchi qismi tarqatishni bosh muharrirning ruxsatiga bog‘laydi; uzluksiz ko‘rsatuv va eshittirishda esa dastlabki ruxsat bergan paytdan tanaffusga qadar yo‘l qo‘yiladi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 26-modda",
+   "difficulty": 1,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2832,
+   "type": "matching",
+   "stem": "Hujjat yoki tushunchani uning huquqiy mazmuni bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Ta'sis shartnomasi",
+     "Tahririyat ustavi (nizomi)",
+     "Muassis va tahririyat shartnomasi",
+     "Ro‘yxatdan o‘tkazilganlik to‘g‘risidagi guvohnoma",
+     "Nazorat nusxalari"
+    ],
+    "right": [
+     "Tahririyatga, muassisga va ro‘yxatdan o‘tkazuvchi organga bepul yuboriladi (29-modda)",
+     "Bir nechta muassis o‘rtasida tuziladi (10-modda)",
+     "Muassis va tahririyat bir shaxs bo‘lsa, tuzish talab etilmaydi (12-modda)",
+     "Faqat sud tomonidan haqiqiy emas deb topiladi (23-modda)",
+     "Muassis tomonidan tasdiqlanadi (11 va 14-moddalar)"
+    ]
+   },
+   "answer": {
+    "map": [
+     1,
+     4,
+     2,
+     3,
+     0
+    ]
+   },
+   "explanation": "Ta'sis hujjatlari 9–12-moddalarda, guvohnoma 23-moddada, nazorat va majburiy nusxalar esa 29-moddada tartibga solingan.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2865,
+   "type": "single",
+   "stem": "Har bir davriy nashrning chiqarilishida quyidagilardan qaysilari ko‘rsatilishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "davlat ro‘yxatidan o‘tkazilgan sanasi va raqami",
+     "bosh muharrirning familiyasi, ismi, otasining ismi",
+     "tahririyat xodimlarining umumiy soni",
+     "davriy bosma nashrlar uchun — indeksi, adadi, bahosi"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "18-moddaning birinchi qismi sakkizta ma'lumotni sanaydi; tahririyat xodimlarining umumiy soni ular orasida yo‘q, faqat chiqarilish uchun mas'ul xodimning F.I.O. ko‘rsatiladi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 18-modda",
+   "difficulty": 3,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 2974,
+   "type": "case",
+   "stem": "Ommaviy axborot vositasini davlat ro‘yxatidan o‘tkazish rad etilgan taqdirda arizachiga bildirish qanday muddatda yuboriladi?",
+   "context": "Ro‘yxatdan o‘tkazish yo‘li:<br/>1) muassis arizani ro‘yxatdan o‘tkazuvchi organga beradi (19-modda)<br/>2) ariza o‘n kunlik muddatda ko‘rib chiqiladi (19-modda)<br/>3) rad etish asoslari to‘rtta (22-modda)<br/>4) rad etilsa — yozma bildirish yuboriladi (22-modda)<br/>5) qaror ustidan sudga shikoyat qilinadi (22-modda)",
+   "payload": {
+    "options": [
+     "Qaror chiqarilgandan keyin bir oy ichida",
+     "Qaror chiqarilgandan keyin uch kun ichida",
+     "Qaror chiqarilgandan keyin bir kun ichida",
+     "Qaror chiqarilgandan keyin o‘n kun ichida"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "22-moddaning ikkinchi qismiga ko‘ra bildirish qaror chiqarilgandan keyin bir kun ichida yozma shaklda, shu jumladan axborot tizimi orqali elektron shaklda yuboriladi; unda rad etish sabablari va hujjatlarni qayta taqdim etish muddati ko‘rsatiladi.",
+   "source_note": "«Ommaviy axborot vositalari to‘g‘risida»gi qonun, joriy tahrir, 22-modda",
+   "difficulty": 2,
+   "document_id": 46,
+   "pool": "practice",
+   "doc": "“Jamoatchilik nazorati to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 163,
+   "type": "case",
+   "stem": "Davlat organlarining ochiq hay'at majlislarida jamoatchilik nazorati sub'yektlari ishtirok etishi yuzasidan davlat organining vazifasi nimadan iborat?",
+   "context": "Jamoatchilik nazoratining shakllari (6-modda):<br/>1) davlat organlariga murojaatlar va so‘rovlar<br/>2) davlat organlarining ochiq hay'at majlislarida ishtirok etish<br/>3) jamoatchilik muhokamasi<br/>4) jamoatchilik eshituvi<br/>5) jamoatchilik monitoringi<br/>6) jamoatchilik ekspertizasi<br/>7) jamoatchilik fikrini o‘rganish<br/>8) fuqarolarning o‘zini o‘zi boshqarish organlari tomonidan mansabdor shaxslarning hisobotlari va axborotini eshitish",
+   "payload": {
+    "options": [
+     "Ishtirokchilar ro‘yxatini yuqori turuvchi organ bilan kelishish",
+     "Bunday ishtirok etish uchun sharoitlar yaratish",
+     "Har bir ishtirokchiga alohida ruxsatnoma berish",
+     "Majlis yakunlari bo‘yicha yakuniy hujjat tayyorlash"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "8-moddaning birinchi qismi sub'yektlarga ishtirok etish huquqini beradi, ikkinchi qismi esa davlat organlari zimmasiga bunday ishtirok uchun sharoitlar yaratish vazifasini yuklaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 8-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 293,
+   "type": "single",
+   "stem": "Quyidagi sohalarning qaysi birida jamoatchilik nazoratini amalga oshirish alohida qonunchilik bilan tartibga solinadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat xizmatlarini ko‘rsatish sohasida",
+     "Jazolarni ijro etish sohasida",
+     "Hududni obodonlashtirish sohasida",
+     "Ijtimoiy sheriklik dasturlarini bajarish sohasida"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-moddaning uchinchi qismi to‘qqizta sohani sanaydi va ular orasida jazolarni ijro etish sohasi ham bor; qolgan variantlar aksincha, 4-moddaga ko‘ra nazorat ob'yektiga kiradi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 363,
+   "type": "single",
+   "stem": "Quyidagilardan qaysi biri jamoatchilik nazorati sub'yekti hisoblanmaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organlarining hay'atlari",
+     "Fuqarolarning o‘zini o‘zi boshqarish organlari",
+     "Qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari",
+     "O‘zbekiston Respublikasi fuqarolari"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaning birinchi qismi sub'yektlar sifatida faqat fuqarolarni, fuqarolarning o‘zini o‘zi boshqarish organlarini, ro‘yxatga olingan nodavlat notijorat tashkilotlarini va ommaviy axborot vositalarini sanaydi; davlat organi hay'ati nazorat ob'yekti tomonida turadi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 376,
+   "type": "fill_blank",
+   "stem": "Qo‘shimcha o‘rganishni talab etadigan yakuniy hujjatlar to‘g‘risida ularni kiritgan jamoatchilik nazorati sub'yektiga ___ yozma shaklda xabar qilinadi.",
+   "context": null,
+   "payload": {
+    "options": [
+     "uch kunlik muddatda",
+     "o‘n kunlik muddatda",
+     "bir oylik muddatda",
+     "besh kunlik muddatda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-moddaning to‘rtinchi qismi bir oylik umumiy muddatdan mustasno holatni belgilaydi va bu haqda o‘n kunlik muddatda yozma xabar berishni talab qiladi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 539,
+   "type": "single",
+   "stem": "Jamoatchilik nazorati sub'yektlarining axborot olishga bo‘lgan huquqi qaysi holatda cheklanishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Axborot davlat organining ichki hujjat aylanishiga taalluqli bo‘lsa yoki u hali rasmiy e'lon qilinmagan xizmat yozishmalari tarkibiga kiritilgan bo‘lsa",
+     "So‘ralayotgan axborot hajmi katta bo‘lib, uni tayyorlash davlat organidan qo‘shimcha xarajat, xodimlar va vaqt sarflashni talab etsa",
+     "Axborot shaxsga doir ma'lumotlar yoxud davlat sirlarini yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma'lumotlar jumlasiga kiritilgan bo‘lsa",
+     "So‘rovni ro‘yxatdan o‘tgan nodavlat notijorat tashkiloti yoki fuqarolarning o‘zini o‘zi boshqarish organi yuborgan bo‘lsa"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "7-moddaning uchinchi qismi cheklashning uchta asosini beradi: shaxsga doir ma'lumotlar, davlat sirlari va qonun bilan qo‘riqlanadigan boshqa sir. Boshqa asoslar qonunda nazarda tutilmagan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 575,
+   "type": "single",
+   "stem": "Ijtimoiy ahamiyatga molik masalalarni, shuningdek normativ-huquqiy hujjatlar va davlat organlarining boshqa qarorlari loyihalarini ommaviy muhokama qilish nima deb ataladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoatchilik muhokamasi",
+     "Jamoatchilik monitoringi",
+     "Jamoatchilik ekspertizasi",
+     "Jamoatchilik eshituvi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "9-moddaning birinchi qismi aynan shu ta'rifni jamoatchilik muhokamasiga beradi; eshituv esa 10-moddada «yig‘ilish» sifatida ta'riflangan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 9-modda",
+   "difficulty": 1,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 583,
+   "type": "single",
+   "stem": "Jamoatchilik fikrini o‘rganish qanday amallarni o‘z ichiga oladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "A) 1, 2, 3",
+     "C) 1, 3, 4",
+     "D) 1, 2, 4"
+    ],
+    "statements": [
+     "axborotni yig‘ish",
+     "axborotni umumlashtirish",
+     "aybdor mansabdor shaxsni javobgarlikka tortish",
+     "axborotni tahlil etish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "13-moddaning birinchi qismi uchta amalni sanaydi: yig‘ish, umumlashtirish va tahlil etish. Javobgarlikka tortish nazorat sub'yektining emas, vakolatli organlarning ishi (18-modda).",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 13-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 621,
+   "type": "fill_blank",
+   "stem": "Qonunchilikda ___ tomonidan jamoatchilik nazoratini amalga oshirishning o‘ziga xos xususiyatlari belgilanishi mumkin.",
+   "context": null,
+   "payload": {
+    "options": [
+     "siyosiy partiyalar",
+     "kasaba uyushmalari",
+     "xayriya jamg‘armalari",
+     "diniy tashkilotlar"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "2-moddaning ikkinchi qismi aynan kasaba uyushmalari tomonidan nazorat qilishning o‘ziga xos xususiyatlari qonunchilikda belgilanishi mumkinligini nazarda tutadi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 2-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 684,
+   "type": "case",
+   "stem": "Yakuniy hujjat davlat organiga kelib tushgan kundan e'tiboran qanday muddatda ko‘rib chiqiladi?",
+   "context": "Yakuniy hujjat (17-modda):<br/>1) shakllari — bayonnoma, xulosa, ma'lumotnoma yoxud qonunchilikda nazarda tutilgan boshqa shakl<br/>2) xususiyati — axborot va tavsiya xususiyati<br/>3) davlat organi uni majburiy tartibda ko‘rib chiqadi va u yuzasidan qonuniy qarorlar qabul qiladi<br/>4) qo‘shimcha o‘rganishni talab etadigan yakuniy hujjatlar uchun alohida tartib nazarda tutilgan",
+   "payload": {
+    "options": [
+     "Ikki oygacha bo‘lgan muddatda",
+     "Bir oygacha bo‘lgan muddatda",
+     "Uch oygacha bo‘lgan muddatda",
+     "O‘n kungacha bo‘lgan muddatda"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "17-moddaning to‘rtinchi qismi (2025 yil 21 avgustdagi O‘RQ-1083 bilan kiritilgan) ko‘rib chiqish muddatini kelib tushgan kundan e'tiboran bir oygacha deb belgilaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 790,
+   "type": "single",
+   "stem": "Jamoatchilik monitoringi to‘g‘risida qaysi hukmlar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 4",
+     "B) 2, 3, 4",
+     "C) 1, 3, 4",
+     "D) 1, 2, 3"
+    ],
+    "statements": [
+     "monitoring — faoliyatni jamoatchilik manfaatiga daxldor axborotni yig‘ish, umumlashtirish va tahlil etish orqali kuzatish",
+     "monitoring ommaviy va ochiq o‘tkaziladi",
+     "tashkilotchi monitoring ob'yekti, uni o‘tkazish muddati va tartibi to‘g‘risidagi axborotni oldindan e'lon qiladi",
+     "monitoringni axborot-kommunikatsiya texnologiyalaridan foydalangan holda o‘tkazish taqiqlanadi"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-moddaning uchinchi qismi monitoringni axborot-kommunikatsiya texnologiyalaridan foydalangan holda ham o‘tkazishga ruxsat beradi, ya'ni to‘rtinchi band noto‘g‘ri.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 970,
+   "type": "single",
+   "stem": "Davlat organlari jamoatchilik nazorati sohasida nimalarni bajarishi shart?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "C) 2, 3, 4",
+     "A) 1, 2, 3",
+     "B) 1, 2, 4"
+    ],
+    "statements": [
+     "jamoatchilik manfaatiga daxldor o‘z faoliyati to‘g‘risidagi axborotni qonunchilikda belgilangan hollarda va tartibda taqdim etishi",
+     "sub'yektlar yuborgan murojaatlar va so‘rovlarni belgilangan tartibda va muddatlarda ko‘rib chiqishi",
+     "sub'yektlar yuborgan takliflar va tavsiyalarni, yakuniy hujjatlar va materiallarni ko‘rib chiqishi",
+     "har bir jamoatchilik muhokamasini o‘z byudjeti hisobidan moliyalashtirishi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "16-moddaning uchinchi qismi uchta majburiyatni belgilaydi; jamoatchilik nazorati tadbirlarini moliyalashtirish davlat organi zimmasiga yuklatilmagan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1065,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari jamoatchilik nazoratining shakllariga kiradi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 3, 4",
+     "B) 1, 2, 3",
+     "A) 1, 2, 4",
+     "C) 2, 3, 4"
+    ],
+    "statements": [
+     "davlat organlariga murojaatlar va so‘rovlar",
+     "davlat organlarining ochiq hay'at majlislarida ishtirok etish",
+     "davlat organi hujjatlarini bevosita bekor qilish",
+     "jamoatchilik fikrini o‘rganish"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "6-moddadagi sakkizta shakl orasida hujjatni bekor qilish yo‘q: sub'yekt faqat 15-moddaga muvofiq shikoyat qilishi va takliflar kiritishi mumkin.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 6-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1137,
+   "type": "single",
+   "stem": "«Jamoatchilik nazorati to‘g‘risida»gi qonunning maqsadi nimadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat xizmatlarini ko‘rsatish standartlarini tasdiqlash hamda davlat organlari va muassasalari tomonidan ularga rioya etilishi ustidan idoraviy nazoratni tashkil etishdan",
+     "Fuqarolarning murojaatlarini ko‘rib chiqish muddatlarini belgilash hamda davlat organlari mansabdor shaxslarining murojaatlarga javob berish tartibini tartibga solishdan",
+     "Nodavlat notijorat tashkilotlarini ro‘yxatdan o‘tkazish tartibini belgilash hamda ularning faoliyati ustidan davlat organlarining nazoratini tashkil etish sohasidagi munosabatlardan",
+     "Davlat organlari va muassasalari faoliyati ustidan jamoatchilik nazoratini tashkil etish hamda amalga oshirish sohasidagi munosabatlarni tartibga solishdan"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "1-modda Qonunning maqsadini aynan davlat organlari va muassasalari faoliyati ustidan jamoatchilik nazoratini tashkil etish hamda amalga oshirish sohasidagi munosabatlarni tartibga solish deb belgilaydi (O‘RQ-474, 12.04.2018).",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 1-modda",
+   "difficulty": 1,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1348,
+   "type": "single",
+   "stem": "Jamoatchilik monitoringini kim o‘tkazishi mumkin?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Faqat davlat organlarining o‘zi — idoraviy nazorat doirasida, nodavlat notijorat tashkilotlari va fuqarolarning o‘zini o‘zi boshqarish organlari ishtirokisiz",
+     "Faqat ro‘yxatdan o‘tgan ommaviy axborot vositalari — jurnalistik surishtiruv tartibida, boshqa jamoatchilik nazorati sub'yektlari ishtirokisiz",
+     "Faqat fuqarolarning o‘zini o‘zi boshqarish organlari — tuman hokimligi roziligi bilan va uning vakili ishtirokida, qonunchilikda nazarda tutilgan hollarda",
+     "Nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari va jamoatchilik nazoratining boshqa sub'yektlari — qonunchilikda nazarda tutilgan hollarda"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "11-moddaning ikkinchi qismi o‘tkazuvchilar doirasini eng keng belgilaydi: unda ommaviy axborot vositalari o‘rniga «jamoatchilik nazoratining boshqa sub'yektlari» iborasi ishlatilgan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 11-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1451,
+   "type": "single",
+   "stem": "Jamoatchilik nazorati natijalari to‘g‘risida qaysi hukmlar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "A) 1, 2, 4",
+     "C) 2, 3, 4",
+     "B) 1, 2, 3",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "yakuniy hujjat bayonnoma, xulosa, ma'lumotnoma yoxud qonunchilikda nazarda tutilgan boshqa shaklda tayyorlanishi mumkin",
+     "yakuniy hujjat axborot va tavsiya xususiyatiga ega bo‘ladi",
+     "yakuniy hujjatda bayon etilgan axborot, tavsiya va takliflar davlat organlari tomonidan majburiy tartibda ko‘rib chiqiladi",
+     "yakuniy hujjat davlat organi uchun ijrosi majburiy bo‘lgan farmoyish hisoblanadi"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "17-moddaning birinchi, ikkinchi va uchinchi qismlari dastlabki uchta hukmni tasdiqlaydi; yakuniy hujjat farmoyish emas — u majburiy tartibda ko‘rib chiqiladi, ammo ijrosi majburiy hujjat hisoblanmaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 17-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1525,
+   "type": "single",
+   "stem": "Fuqarolar yig‘ini kimlarning hisobotlari va axborotini eshitadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 1, 2, 4",
+     "A) 1, 2, 3",
+     "C) 2, 3, 4",
+     "D) 1, 3, 4"
+    ],
+    "statements": [
+     "tumanlar va shaharlar ijro etuvchi hokimiyat organlari rahbarlarining hisobotlarini",
+     "ichki ishlar organlari profilaktika inspektorlarining hisobotlarini",
+     "O‘zbekiston Respublikasi Oliy sudi raisining hisobotini",
+     "oilaviy poliklinikalar va qishloq vrachlik punktlari rahbarlarining axborotini"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "14-modda to‘rtta guruhni sanaydi: hokimiyat organlari rahbarlari, profilaktika inspektorlari va ta'lim muassasalari rahbarlari, tibbiyot muassasalari rahbarlari hamda hududdagi tashkilotlar rahbarlari. Oliy sud raisi bu ro‘yxatga kirmaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 14-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1541,
+   "type": "single",
+   "stem": "Jamoatchilik nazorati sub'yektlari nimalarga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 2, 4",
+     "B) 2, 3, 4",
+     "C) 1, 3, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "jamoatchilik nazoratini amalga oshirish uchun zarur axborotni qonunchilikka muvofiq davlat organlaridan so‘rab olishga",
+     "davlat organlarining qonunga xilof qarorlari ustidan qonunda belgilangan tartibda sudga shikoyat qilishga",
+     "davlat organi mansabdor shaxsini lavozimidan chetlashtirishga",
+     "jamoatchilik nazorati natijalarini e'lon qilishga"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "15-moddaning birinchi qismi oltita huquqni beradi, ammo mansabdor shaxsni lavozimidan chetlashtirish ular orasida yo‘q — bu davlat organi faoliyatiga aralashish bo‘lib, uchinchi qismda taqiqlangan.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 15-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1575,
+   "type": "single",
+   "stem": "Ushbu Qonunning ijrosini, ijrochilarga yetkazilishini hamda mohiyati va ahamiyati aholi o‘rtasida tushuntirilishini kim ta'minlaydi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "O‘zbekiston Respublikasi Bosh prokuraturasi va uning hududiy bo‘linmalari",
+     "O‘zbekiston Respublikasi Oliy sudi va boshqa manfaatdor tashkilotlar",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi va boshqa manfaatdor tashkilotlar",
+     "Faqat fuqarolarning o‘zini o‘zi boshqarish organlari va fuqarolar yig‘inlari"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "19-modda bu vazifani Vazirlar Mahkamasi va boshqa manfaatdor tashkilotlar zimmasiga yuklaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 19-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1604,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari jamoatchilik nazoratining ob'yekti hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "B) 2, 3, 4",
+     "D) 1, 3, 4",
+     "C) 1, 2, 4",
+     "A) 1, 2, 3"
+    ],
+    "statements": [
+     "qabul qilinayotgan normativ-huquqiy hujjatlarda va dasturlarda jamoatchilik fikrini hisobga olishga doir faoliyat",
+     "davlat xizmatlarini ko‘rsatishga doir faoliyat",
+     "fuqaroning shaxsiy hayoti va oilaviy munosabatlari",
+     "ijtimoiy sheriklik doirasidagi bitim, shartnoma, loyiha va dasturlarni bajarishga doir faoliyat"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "4-modda ob'yekt sifatida davlat organlari va ular mansabdor shaxslarining beshta yo‘nalishdagi faoliyatini belgilaydi. Fuqaroning shaxsiy hayoti ob'yekt emas — aksincha, 15-modda unga aralashishga yo‘l qo‘ymaslikni majburiyat qilib qo‘yadi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 4-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1607,
+   "type": "single",
+   "stem": "Ushbu Qonunga muvofiq O‘zbekiston Respublikasi Vazirlar Mahkamasi zimmasiga qanday topshiriq yuklatilgan?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Jamoatchilik eshituvlarini o‘tkazish tartibi to‘g‘risidagi nizomni tasdiqlash hamda jamoatchilik nazorati sub'yektlari faoliyatini moliyalashtirish tartibini belgilash",
+     "Hukumat qarorlarini ushbu Qonunga muvofiqlashtirish hamda davlat boshqaruvi organlari zid hujjatlarini qayta ko‘rib chiqishi va bekor qilishini ta'minlash",
+     "Jamoatchilik nazorati sub'yektlarini ro‘yxatdan o‘tkazish va ularning faoliyati ustidan davlat nazoratini amalga oshiruvchi vakolatli organni belgilash",
+     "Yakuniy hujjatlarning yagona davlat reyestrini yuritish hamda davlat organlarining yakuniy hujjatlarga bergan javoblarini umumlashtirib borish"
+    ]
+   },
+   "answer": {
+    "index": 1
+   },
+   "explanation": "20-modda Vazirlar Mahkamasiga ikkita topshiriq beradi: hukumat qarorlarini Qonunga muvofiqlashtirish va davlat boshqaruvi organlarining zid hujjatlarini qayta ko‘rib chiqilishi hamda bekor qilinishini ta'minlash.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 20-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1644,
+   "type": "matching",
+   "stem": "Jamoatchilik nazorati shaklini uning qonundagi ta'rifi bilan moslashtiring.",
+   "context": null,
+   "payload": {
+    "left": [
+     "Jamoatchilik muhokamasi",
+     "Jamoatchilik eshituvi",
+     "Jamoatchilik monitoringi",
+     "Jamoatchilik ekspertizasi",
+     "Jamoatchilik fikrini o‘rganish"
+    ],
+    "right": [
+     "Faoliyatni axborotni yig‘ish, umumlashtirish va tahlil etish orqali kuzatish (11-modda)",
+     "Ijtimoiy ahamiyatga ega masalalarni muhokama qilish uchun tashkil etiladigan yig‘ilish (10-modda)",
+     "Hujjat loyihalarining huquq va manfaatlarga muvofiqligini aniqlash uchun o‘rganish va baholash (12-modda)",
+     "Ijtimoiy guruhlar fikrini baholash maqsadida axborot yig‘ish, umumlashtirish va tahlil etish (13-modda)",
+     "Ijtimoiy ahamiyatga molik masalalarni va hujjat loyihalarini ommaviy muhokama qilish (9-modda)"
+    ]
+   },
+   "answer": {
+    "map": [
+     4,
+     1,
+     0,
+     2,
+     3
+    ]
+   },
+   "explanation": "Beshta shakl 9–13-moddalarda ketma-ket ta'riflangan. Monitoring va fikrni o‘rganish bir xil uch amaldan iborat, ammo monitoringda maqsad — faoliyatni kuzatish, fikrni o‘rganishda esa fikrni baholashdir.",
+   "source_note": null,
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1659,
+   "type": "single",
+   "stem": "Davlat organlariga murojaatlar va so‘rovlar to‘g‘risida qaysi hukmlar to‘g‘ri?",
+   "context": null,
+   "payload": {
+    "options": [
+     "D) 1, 2, 3",
+     "C) 1, 3, 4",
+     "B) 2, 3, 4",
+     "A) 1, 2, 4"
+    ],
+    "statements": [
+     "sub'yektlar davlat organlariga arizalar, shikoyatlar va takliflar bilan murojaat qilishga haqli",
+     "sub'yektlar qonunchilikda belgilangan tartibda davlat organlariga so‘rovlar yuborishga haqli",
+     "murojaatlar va so‘rovlar qonunchilikda belgilangan tartibda davlat organlari tomonidan ko‘rib chiqiladi",
+     "sub'yektlarning axborot olish huquqi hech qanday holatda cheklanmaydi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "7-moddaning birinchi va ikkinchi qismlari dastlabki uchta hukmni tasdiqlaydi, uchinchi qismi esa axborot olish huquqi cheklanishi mumkinligini aniq belgilaydi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 7-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1713,
+   "type": "single",
+   "stem": "Quyidagilardan qaysilari jamoatchilik nazorati sub'yektlari hisoblanadi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "C) 1, 2, 3",
+     "D) 1, 3, 4",
+     "A) 1, 2, 4",
+     "B) 2, 3, 4"
+    ],
+    "statements": [
+     "O‘zbekiston Respublikasi fuqarolari",
+     "fuqarolarning o‘zini o‘zi boshqarish organlari",
+     "qonunchilikda belgilangan tartibda ro‘yxatga olingan nodavlat notijorat tashkilotlari",
+     "O‘zbekiston Respublikasi Vazirlar Mahkamasi"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "3-moddaning birinchi qismidagi ro‘yxatga fuqarolar, fuqarolarning o‘zini o‘zi boshqarish organlari, ro‘yxatga olingan nodavlat notijorat tashkilotlari va ommaviy axborot vositalari kiradi; Vazirlar Mahkamasi davlat organi sifatida nazorat ob'yekti hisoblanadi.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 3-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1715,
+   "type": "single",
+   "stem": "Davlat organlari jamoatchilik nazorati sohasida quyidagilardan qaysi biriga haqli?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Yakuniy hujjatda ko‘rsatilgan takliflar va tavsiyalarga nisbatan asoslantirilgan e'tirozlarini jamoatchilik nazorati sub'yektlariga yuborishga",
+     "Yakuniy hujjatni ko‘rib chiqishdan bosh tortishga, agar undagi takliflar va tavsiyalar davlat organi faoliyatiga taalluqli bo‘lmasa",
+     "Jamoatchilik muhokamasi o‘tkazilishini taqiqlashga, agar muhokama mavzusi davlat organi vakolatiga kiradigan masalalarga oid bo‘lsa",
+     "Jamoatchilik nazorati sub'yektini ro‘yxatdan chiqarishga, agar uning yakuniy hujjatidagi xulosalar asossiz deb topilsa"
+    ]
+   },
+   "answer": {
+    "index": 0
+   },
+   "explanation": "16-moddaning birinchi qismi davlat organiga to‘rtta huquq beradi, shu jumladan asoslantirilgan e'tiroz yuborish huquqini. Yakuniy hujjatni ko‘rib chiqish esa huquq emas, uchinchi qismdagi majburiyatdir.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 16-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1812,
+   "type": "single",
+   "stem": "Jamoatchilik eshituvi deganda nima tushuniladi?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Normativ-huquqiy hujjat loyihalarini huquqlar va qonuniy manfaatlarga muvofiqligini aniqlash maqsadida o‘rganish va baholash uchun tashkil etiladigan tadbir",
+     "Davlat organlari faoliyatiga oid axborotni yig‘ish, umumlashtirish va tahlil etish orqali ularning faoliyatini muntazam kuzatib borish uchun o‘tkaziladigan tadbir",
+     "Davlat organining ochiq hay'at majlisi bo‘lib, unda faqat davlat organi xodimlari va ular taklif etgan mansabdor shaxslar ishtirok etadigan yig‘ilish",
+     "Davlat organlarining va ular mansabdor shaxslarining faoliyatiga taalluqli hamda ijtimoiy ahamiyatga ega masalalarni muhokama qilish uchun tashkil etiladigan yig‘ilish"
+    ]
+   },
+   "answer": {
+    "index": 3
+   },
+   "explanation": "10-moddaning birinchi qismidagi ta'rifda kalit so‘z — «yig‘ilish». Ikkinchi variant monitoringga (11-modda), to‘rtinchisi ekspertizaga (12-modda) tegishli.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 10-modda",
+   "difficulty": 2,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  },
+  {
+   "id": 1890,
+   "type": "single",
+   "stem": "Jamoatchilik ekspertizasining mazmuni nimadan iborat?",
+   "context": null,
+   "payload": {
+    "options": [
+     "Davlat organlarining ochiq hay'at majlislarida ishtirok etish hamda ularda muhokama qilinayotgan masalalar yuzasidan jamoatchilik nazorati sub'yektlarining fikrini bildirish va bayonnomaga kiritishdan",
+     "Davlat organlari mansabdor shaxslarining o‘z faoliyati to‘g‘risidagi hisobotlarini eshitish hamda ularga nisbatan jamoatchilik nazorati sub'yektlarining baholarini va takliflarini shakllantirishdan",
+     "Normativ-huquqiy hujjatlar va davlat organlarining boshqa qarorlari loyihalari huquqlar va qonuniy manfaatlarga, jamiyat manfaatlariga muvofiqligini aniqlash uchun ularni o‘rganish hamda baholashdan",
+     "Turli ijtimoiy guruhlarning fikrini baholash maqsadida so‘rovnomalar o‘tkazish, axborot yig‘ish, uni umumlashtirish hamda natijalarini ommaviy axborot vositalarida e'lon qilishdan"
+    ]
+   },
+   "answer": {
+    "index": 2
+   },
+   "explanation": "12-moddaning birinchi qismiga ko‘ra ekspertiza ob'yekti — faqat loyihalar, mazmuni esa ularni o‘rganish va baholashdir. Ikkinchi variant 13-moddadagi jamoatchilik fikrini o‘rganishga tegishli.",
+   "source_note": "«Jamoatchilik nazorati to‘g‘risida»gi qonun, joriy tahrir, 12-modda",
+   "difficulty": 3,
+   "document_id": 47,
+   "pool": "practice",
+   "doc": "“Bola huquqlarining kafolatlari to‘g‘risida”gi qonun",
+   "lockType": false
+  }
+ ]
+}

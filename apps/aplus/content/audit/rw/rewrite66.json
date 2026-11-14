@@ -1,0 +1,1434 @@
+{
+ "batch": 66,
+ "items": [
+  {
+   "id": 2119,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; JPK 82-moddasi (ayblash va hukm qilish uchun isbotlanishi kerak bo‘lgan holatlar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 82-moddasi) Ishni ayblov xulosasi bilan sudga yuborish va ayblov hukmi chiqarish uchun isbotlangan bo‘lishi kerak bo‘lgan holatlar haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) jinoyat obyekti, jinoyat tufayli yetkazilgan ziyonning xususiyati va miqdori isbotlanishi kerak",
+      "2) qilmish va ro‘y bergan ijtimoiy xavfli oqibatlar o‘rtasidagi sababiy bog‘lanish isbotlanishi kerak",
+      "3) jinoyatning sabablari va maqsadlari isbotlanmaydi, ular faqat jazo tayinlashda hisobga olinadi",
+      "4) ayblanuvchining, sudlanuvchining shaxsini tavsiflovchi holatlar isbotlanishi kerak",
+      "5) jabrlanuvchining shaxsini tavsiflovchi holatlarni isbotlash talab etilmaydi"
+     ],
+     "options": [
+      "1, 3, 5",
+      "1, 2, 4",
+      "2, 4, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "82-modda: «1) jinoyat obyekti; jinoyat tufayli yetkazilgan ziyonning xususiyati va miqdori, jabrlanuvchining shaxsini tavsiflovchi holatlar; 2) … qilmish va ro‘y bergan ijtimoiy xavfli oqibatlar o‘rtasidagi sababiy bog‘lanish; … 4) … jinoyatning sabablari va maqsadlari; 5) ayblanuvchining, sudlanuvchining shaxsini tavsiflovchi holatlar». 1, 2, 4-fikrlar modda matniga mos. 3-fikr xato: sabablar va maqsadlar 4-bandda isbotlanadigan holat sifatida ko‘rsatilgan. 5-fikr xato: jabrlanuvchining shaxsini tavsiflovchi holatlar 1-bandga kiradi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi, 82-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 82-modda: «…isbotlangan bo‘lishi kerak: 1) jinoyat obyekti; jinoyat tufayli yetkazilgan ziyonning xususiyati va miqdori, jabrlanuvchining shaxsini tavsiflovchi holatlar…»"
+  },
+  {
+   "id": 2120,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; chet el fuqarolari huquqiy holati to‘g‘risidagi Qonunning 4-moddasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquqiy holati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) Mark Germaniya va Kanada fuqaroligiga ega. U O‘zbekistonga Kanada pasporti bilan kirdi, mehmonxonada esa Germaniya pasportini ko‘rsatdi. Ushbu Qonunga ko‘ra Mark O‘zbekistonda qaysi davlat fuqarosi hisoblanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Germaniya fuqarosi",
+      "Bir vaqtda Kanada va Germaniya fuqarosi",
+      "Kanada fuqarosi",
+      "Fuqaroligi bo‘lmagan shaxs"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: «Ikki yoki undan ortiq davlat fuqaroligiga ega bo‘lgan chet el fuqarolari qaysi davlat fuqaroligiga mansubligi to‘g‘risidagi hujjatlar bo‘yicha O‘zbekiston Respublikasiga kirgan bo‘lsa, O‘zbekiston Respublikasida o‘sha davlatning fuqarolari hisoblanadi». Mark Kanada pasporti bilan kirgan, shuning uchun Kanada fuqarosi hisoblanadi. Mehmonxonada ko‘rsatilgan hujjat ahamiyatga ega emas, shuning uchun Germaniya fuqarosi emas. Qonun ikki fuqarolikni bir vaqtda e’tirof etmaydi. Fuqaroligi bo‘lmagan shaxs fuqarolik dalili yo‘q shaxsdir, Markda esa dalil bor.",
+    "source_note": "“O‘zbekiston Respublikasida chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquqiy holati to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/5443899 4-modda: «…qaysi davlat fuqaroligiga mansubligi to‘g‘risidagi hujjatlar bo‘yicha O‘zbekiston Respublikasiga kirgan bo‘lsa, O‘zbekiston Respublikasida o‘sha davlatning fuqarolari hisoblanadi.»"
+  },
+  {
+   "id": 2122,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik to‘g‘risidagi Qonunning 3-moddasidagi ta’rif bo‘yicha teskari shaklda (ta’rif → atama) qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) O‘zbekiston Respublikasining fuqaroligiga ega bo‘lmagan, boshqa davlat fuqaroligiga va o‘zining boshqa davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lgan shaxs ushbu Qonunda qanday ataladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Fuqaroligi bo‘lmagan shaxs",
+      "Vatandosh",
+      "Chet davlat fuqarosi",
+      "Xorijda doimiy yashovchi fuqaro"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "3-modda: «chet davlat fuqarosi — O‘zbekiston Respublikasining fuqaroligiga ega bo‘lmagan, boshqa davlat fuqaroligiga va o‘zining boshqa davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lgan shaxs». Fuqaroligi bo‘lmagan shaxsda esa chet davlat fuqaroligiga mansublik dalili bo‘lmaydi. Vatandosh — O‘zbekistonda tug‘ilgan yoki ilgari yashagan, uning fuqaroligiga ega bo‘lmagan, xorijda yashaydigan shaxs. Xorijda doimiy yashovchi fuqaro esa O‘zbekiston fuqarosidir.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/4761984 3-modda: «chet davlat fuqarosi — O‘zbekiston Respublikasining fuqaroligiga ega bo‘lmagan, boshqa davlat fuqaroligiga va o‘zining boshqa davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lgan shaxs»"
+  },
+  {
+   "id": 2123,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 28-moddasi (aybsizlik prezumpsiyasi, sukut saqlash huquqi) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 28-moddasi) Ayblanuvchi Bekzod tergovchining savollariga javob bermadi va hech qanday dalil taqdim etmadi. Tergovchi bayonnomaga: «Ayblanuvchi o‘zini oqlay olmadi, demak, ayb isbotlangan» deb yozdi. Konstitutsiyaga ko‘ra tergovchining bu xulosasi qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Asosli — javob bermaslik aybni tan olish bilan tenglashtiriladi",
+      "Asosli — sukut saqlashga faqat himoyachi ishtirokida yo‘l qo‘yiladi",
+      "Asossiz — faqat voyaga yetmagan ayblanuvchi aybsizligini isbotlamaydi",
+      "Asossiz — ayblanuvchi aybsizligini isbotlashi shart emas va sukut saqlay oladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "28-modda: «Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin». Demak, isbotlash yuki ayblov tomonida, Bekzodning sukuti aybni tasdiqlamaydi. Sukut aybni tan olish emas, u himoyachi ishtirokiga ham bog‘lanmagan. Bu qoida yoshidan qat’i nazar barcha ayblanuvchilarga taalluqli.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 28-modda: «Gumon qilinuvchi, ayblanuvchi yoki sudlanuvchi o‘zining aybsizligini isbotlashi shart emas va istalgan vaqtda sukut saqlash huquqidan foydalanishi mumkin.»"
+  },
+  {
+   "id": 2126,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik kodeksining 2-moddasi (fuqarolik munosabatlari ishtirokchilari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 2-moddasi) Fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlar va ularning ishtirokchilari haqidagi quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladi",
+      "2) agar qonunda boshqacha tartib nazarda tutilmagan bo‘lsa, fuqarolik qonunchiligi qoidalari chet ellik fuqarolar va fuqaroligi bo‘lmagan shaxslar ishtirokidagi munosabatlarga ham qo‘llaniladi",
+      "3) fuqarolik qonunchiligi faqat mulkiy munosabatlarni tartibga soladi, shaxsiy nomulkiy munosabatlar unga taalluqli emas",
+      "4) chet ellik yuridik shaxslar ishtirokidagi munosabatlarga fuqarolik qonunchiligi faqat xalqaro shartnoma bo‘lgan taqdirdagina qo‘llaniladi",
+      "5) fuqarolik qonunchiligi intellektual faoliyat natijalariga bo‘lgan huquqlarning vujudga kelish asoslarini belgilaydi"
+     ],
+     "options": [
+      "1, 2, 5",
+      "1, 3, 4",
+      "2, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "2-modda: «Fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladilar»; «Agar qonunda boshqacha tartib nazarda tutilgan bo‘lmasa, fuqarolik qonunchiligida belgilab qo‘yilgan qoidalar chet ellik fuqarolar, fuqaroligi bo‘lmagan shaxslar hamda chet ellik yuridik shaxslar ishtirokidagi munosabatlarga qo‘llaniladi». 1, 2, 5-fikrlar modda matniga mos (5-fikr — birinchi qism). 3-fikr xato: shaxsiy nomulkiy munosabatlar ham fuqarolik qonunchiligi bilan tartibga solinadi. 4-fikr xato: chet ellik yuridik shaxslarga ham qoidalar umumiy tartibda qo‘llaniladi, xalqaro shartnoma sharti yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111181 2-modda: «Fuqarolar, yuridik shaxslar va davlat fuqarolik qonunchiligi bilan tartibga solinadigan munosabatlarning ishtirokchilari bo‘ladilar.»"
+  },
+  {
+   "id": 2127,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Jinoyat kodeksining 81-moddasi (voyaga yetmaganlarga jazo tizimi) bo‘yicha XATO fikrlarni topish shakliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 81-moddasi) O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga qo‘llaniladigan jazolar haqidagi quyidagi fikrlardan qaysilari XATO?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) ularga asosiy jazo sifatida jarima qo‘llanilishi mumkin",
+      "2) ularga majburiy jamoat ishlari va axloq tuzatish ishlari qo‘llanilishi mumkin",
+      "3) ularga ozodlikni cheklash jazosi qo‘llanilmaydi",
+      "4) ularga nisbatan qo‘shimcha jazolar tayinlanishi mumkin emas",
+      "5) ularga ozodlikdan mahrum qilish jazosi umuman tayinlanmaydi"
+     ],
+     "options": [
+      "1, 4",
+      "2, 3",
+      "3, 5",
+      "4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "81-modda: voyaga yetmaganlarga «a) jarima; a1) majburiy jamoat ishlari; b) axloq tuzatish ishlari; v1) ozodlikni cheklash; g) ozodlikdan mahrum qilish» asosiy jazolari qo‘llanilishi mumkin; «O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga nisbatan qo‘shimcha jazolar tayinlanishi mumkin emas». 3-fikr xato: ozodlikni cheklash ro‘yxatda bor. 5-fikr xato: ozodlikdan mahrum qilish ham ro‘yxatda bor. 1, 2, 4-fikrlar modda matniga mos.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 81-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111457 81-modda: «O‘n sakkiz yoshga to‘lmasdan jinoyat sodir etgan shaxslarga nisbatan qo‘shimcha jazolar tayinlanishi mumkin emas.»"
+  },
+  {
+   "id": 2139,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; bahsli «ustuvor yo‘nalish» o‘rniga Konstitutsiyaning 17-moddasidagi tashqi siyosat prinsiplari bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 17-moddasi) Quyidagilardan qaysilari O‘zbekiston tashqi siyosati asoslanadigan prinsiplar sifatida mazkur moddada BEVOSITA ko‘rsatilgan?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlatlarning suveren tengligi",
+      "2) kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik",
+      "3) harbiy-siyosiy bloklarga qo‘shilmaslik",
+      "4) Markaziy Osiyo davlatlari bilan munosabatlarning ustuvorligi",
+      "5) nizolarni tinch yo‘l bilan hal etish"
+     ],
+     "options": [
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 3",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "17-modda: «O‘zbekistonning tashqi siyosati davlatlarning suveren tengligi, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, davlatlarning hududiy yaxlitligi, nizolarni tinch yo‘l bilan hal etish, boshqa davlatlarning ichki ishlariga aralashmaslik prinsiplariga … asoslanadi». 1, 2, 5 shu ro‘yxatda bor. 3 (bloklarga qo‘shilmaslik) va 4 (Markaziy Osiyo ustuvorligi) Konstitutsiya matnida prinsip sifatida yozilmagan; ular siyosiy hujjatlarda uchraydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 17-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 17-modda: «…davlatlarning suveren tengligi, kuch ishlatmaslik yoki kuch bilan tahdid qilmaslik, chegaralarning buzilmasligi, … nizolarni tinch yo‘l bilan hal etish…»"
+  },
+  {
+   "id": 2144,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; takror faktdan qochish uchun Konstitutsiyaning 60–64-moddalaridagi burchlar bo‘yicha moslashtirish savoliga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 60–64-moddalari) Fuqarolarning konstitutsiyaviy burchini u mustahkamlangan modda bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Konstitutsiya va qonunlarga rioya etish, boshqa insonlarning sha’ni va qadr-qimmatini hurmat qilish",
+      "O‘zbekiston xalqining tarixiy, ma’naviy, madaniy, ilmiy va tabiiy merosini asrab-avaylash",
+      "Atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lish",
+      "Qonun bilan belgilangan soliqlar va yig‘imlarni to‘lash",
+      "Qonunda belgilangan tartibda harbiy yoki muqobil xizmatni o‘tash"
+     ],
+     "right": [
+      "62-modda",
+      "64-modda",
+      "60-modda",
+      "63-modda",
+      "61-modda"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      4,
+      0,
+      3,
+      1
+     ]
+    },
+    "explanation": "60-modda: «Fuqarolar Konstitutsiya va qonunlarga rioya etishga, boshqa insonlarning huquqlari, erkinliklari, sha’ni va qadr-qimmatini hurmat qilishga majburdirlar». 61-modda — tarixiy, ma’naviy, madaniy, ilmiy va tabiiy merosni asrab-avaylash. 62-modda: «Fuqarolar atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lishga majburdirlar». 63-modda — soliqlar va yig‘imlarni to‘lash. 64-modda — Vatanni himoya qilish, harbiy yoki muqobil xizmatni o‘tash.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 60–64-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 62-modda: «Fuqarolar atrof tabiiy muhitga ehtiyotkorona munosabatda bo‘lishga majburdirlar.»; 63-modda: «Fuqarolar qonun bilan belgilangan soliqlar va yig‘imlarni to‘lashi shart.»"
+  },
+  {
+   "id": 2152,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 92-moddasi bo‘yicha Senat tarkibini hisoblash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 92-moddasi) Senat a’zolarini saylash uchun Qoraqalpog‘iston Respublikasi, 12 ta viloyat va Toshkent shahridagi vakillik organlari deputatlarining qo‘shma majlislari o‘tkazildi. Konstitutsiyaga ko‘ra Senatning saylanadigan a’zolari va Senatning umumiy tarkibi necha nafar?",
+    "context": null,
+    "payload": {
+     "options": [
+      "42 nafar saylanadi, jami 51 nafar",
+      "56 nafar saylanadi, jami 65 nafar",
+      "84 nafar saylanadi, jami 100 nafar",
+      "56 nafar saylanadi, jami 72 nafar"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "92-modda: senatorlar «Qoraqalpog‘iston Respublikasi, viloyatlar va Toshkent shahridan teng miqdorda — to‘rt kishidan saylanadi»; «Senatining to‘qqiz nafar a’zosi … Prezidenti tomonidan tayinlanadi». 14 hudud × 4 = 56, 56 + 9 = 65. 42/51 — har hududdan uch kishi deb noto‘g‘ri hisoblangan. 84/100 — 2023-yilgacha amalda bo‘lgan tartib (olti kishidan va 16 tayinlanadigan). 72 — tayinlanadiganlar soni noto‘g‘ri olingan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 92-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 92-modda: «…teng miqdorda — to‘rt kishidan saylanadi. … Senatining to‘qqiz nafar a’zosi … Prezidenti tomonidan tayinlanadi.»"
+  },
+  {
+   "id": 2158,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 1-moddasi matni bo‘yicha «Nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 1-moddasi) «O‘zbekiston — boshqaruvning ___ shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat».",
+    "context": null,
+    "payload": {
+     "options": [
+      "monarxiya",
+      "federativ",
+      "unitar",
+      "respublika"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "1-modda: «O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat». Boshqaruv shakli monarxiya yoki respublika bo‘ladi; O‘zbekiston — respublika. Unitar va federativ — boshqaruv shakli emas, davlat tuzilishi shakllari.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 1-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 1-modda: «O‘zbekiston — boshqaruvning respublika shakliga ega bo‘lgan suveren, demokratik, huquqiy, ijtimoiy va dunyoviy davlat.»"
+  },
+  {
+   "id": 2163,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 54-moddasi matni bo‘yicha «Nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 54-moddasi) «Insonning huquq va erkinliklarini ta’minlash davlatning ___dir».",
+    "context": null,
+    "payload": {
+     "options": [
+      "asosiy vazifasi",
+      "oliy maqsadi",
+      "ustuvor yo‘nalishi",
+      "konstitutsiyaviy burchi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "54-modda: «Insonning huquq va erkinliklarini ta’minlash davlatning oliy maqsadidir». Qolgan iboralar moddada ishlatilmagan. «Oliy qadriyat» atamasi esa 13-moddada inson, uning hayoti, erkinligi, sha’ni va qadr-qimmatiga nisbatan qo‘llanadi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 54-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 54-modda: «Insonning huquq va erkinliklarini ta’minlash davlatning oliy maqsadidir.»"
+  },
+  {
+   "id": 2171,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 130-moddasi bo‘yicha oddiy savol; sud mustaqilligi doirasi stemga berilib, odil sudlovni amalga oshiruvchi organ so‘raldi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 130-moddasi) Sud hokimiyati qonun chiqaruvchi va ijro etuvchi hokimiyatdan, siyosiy partiyalardan, fuqarolik jamiyatining boshqa institutlaridan mustaqil holda ish yuritadi. Shu moddaga ko‘ra O‘zbekistonda odil sudlovni kim amalga oshiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat sud",
+      "Sud va prokuratura organlari",
+      "Sud va Adliya vazirligi",
+      "Sud va ichki ishlar organlari"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "130-modda: «O‘zbekiston Respublikasida odil sudlov faqat sud tomonidan amalga oshiriladi». Prokuratura qonunlar ijrosi ustidan nazoratni, Adliya vazirligi va ichki ishlar organlari ijro hokimiyati vazifalarini bajaradi; ular odil sudlovni amalga oshirmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 130-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 130-modda: «O‘zbekiston Respublikasida odil sudlov faqat sud tomonidan amalga oshiriladi.»"
+  },
+  {
+   "id": 2173,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 23-moddasi (fuqarolarni himoya qilish, vatandoshlar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 23-moddasi) Quyidagi fikrlardan qaysilari mazkur modda matniga MOS?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston o‘z hududida ham, uning tashqarisida ham o‘z fuqarolarini himoya qilish va ularga homiylik ko‘rsatishni kafolatlaydi",
+      "2) davlat xorijdagi vatandoshlar bilan aloqalar to‘g‘risida faqat ular O‘zbekiston fuqaroligini saqlab qolgan bo‘lsa g‘amxo‘rlik qiladi",
+      "3) O‘zbekiston fuqarosi O‘zbekistondan tashqariga majburiy chiqarib yuborilishi mumkin emas",
+      "4) davlat xorijda yashayotgan vatandoshlar bilan aloqalarni xalqaro huquq normalariga muvofiq saqlab qolish va rivojlantirish to‘g‘risida g‘amxo‘rlik qiladi",
+      "5) fuqarolarni xorijda himoya qilish faqat ular doimiy konsullik hisobida turgan bo‘lsa kafolatlanadi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "23-modda: «O‘zbekiston Respublikasi o‘z hududida ham, uning tashqarisida ham o‘z fuqarolarini himoya qilish va ularga homiylik ko‘rsatishni kafolatlaydi»; «…fuqarosi O‘zbekistondan tashqariga majburiy chiqarib yuborilishi … mumkin emas»; «Davlat xorijda yashayotgan vatandoshlar bilan aloqalarni saqlab qolish hamda rivojlantirish to‘g‘risida xalqaro huquq normalariga muvofiq g‘amxo‘rlik qiladi». 2-fikr xato: vatandosh tushunchasi fuqarolikka bog‘lanmagan. 5-fikr xato: himoya kafolati konsullik hisobi sharti bilan cheklanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 23-modda: «Davlat xorijda yashayotgan vatandoshlar bilan aloqalarni saqlab qolish hamda rivojlantirish to‘g‘risida xalqaro huquq normalariga muvofiq g‘amxo‘rlik qiladi.»"
+  },
+  {
+   "id": 2180,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik kodeksining 27-moddasi (14–18 yoshdagilarning muomala layoqati) bo‘yicha aniq kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 27-moddasi) 15 yoshli kollej talabasi Javohir o‘z stipendiyasiga do‘kondan quloqchin sotib oldi, so‘ng ota-onasining roziligisiz bankka omonat qo‘ydi. Ota-onasi ikkala bitimni ham haqiqiy emas deb topishni talab qilmoqda. Kodeksga ko‘ra qaysi xulosa to‘g‘ri?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Xarid haqiqiy, omonat esa ota-onaning yozma roziligisiz haqiqiy emas",
+      "Ikkala bitim ham ota-onaning yozma roziligisiz haqiqiy emas",
+      "Omonat haqiqiy, xarid esa ota-ona keyinchalik ma’qullamaguncha haqiqiy emas",
+      "Ikkala bitim ham haqiqiy — bu harakatlarni u mustaqil amalga oshira oladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "27-modda: 14 yoshdan 18 yoshgacha bo‘lganlar ota-onasining roziligisiz «1) o‘z ish haqi, stipendiyasi va boshqa daromadlarini tasarruf etish; … 3) qonunga muvofiq kredit muassasalariga omonatlar qo‘yish va ularni tasarruf etish» huquqiga ega. Demak, stipendiyaga xarid ham, omonat ham mustaqil tuziladigan bitim. Yozma rozilik faqat moddaning ikkinchi qismida sanalmagan boshqa bitimlar uchun talab qilinadi.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 27-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111181 27-modda: «…roziligisiz quyidagilarni mustaqil ravishda amalga oshirishga haqli: 1) o‘z ish haqi, stipendiyasi va boshqa daromadlarini tasarruf etish; … 3) qonunga muvofiq kredit muassasalariga omonatlar qo‘yish…»"
+  },
+  {
+   "id": 2200,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik to‘g‘risidagi Qonunning 25-moddasi «e» bandi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 25-moddasi) O‘zbekiston fuqarosi Ali AQShda tug‘ilgani sababli voyaga yetmagan yoshida tug‘ilganlik bo‘yicha AQSh fuqaroligini ham olgan. Qonunga ko‘ra Ali O‘zbekiston fuqaroligini yo‘qotmasligi uchun AQSh fuqaroligidan chiqishni necha yoshga to‘lgunga qadar rasmiylashtirishi kerak?",
+    "context": null,
+    "payload": {
+     "options": [
+      "18 yosh",
+      "21 yosh",
+      "16 yosh",
+      "25 yosh"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "25-modda «e» bandi: fuqarolik yo‘qotiladi, «agar shaxs chet davlatning fuqaroligini tug‘ilganlik bo‘yicha … voyaga yetmagan yoshida olgan bo‘lsa va yigirma bir yoshga to‘lgunga qadar chet davlat fuqaroligidan chiqishni rasmiylashtirmagan bo‘lsa». 18 yosh — voyaga yetish yoshi, 16 yosh — ID-karta olish yoshi; ular bu muddatga aloqasiz. 25 yosh qonunda belgilanmagan.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 25-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 25-modda: «…voyaga yetmagan yoshida olgan bo‘lsa va yigirma bir yoshga to‘lgunga qadar chet davlat fuqaroligidan chiqishni rasmiylashtirmagan bo‘lsa.»"
+  },
+  {
+   "id": 2201,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; modda raqamini topish o‘rniga Konstitutsiyaning 15-moddasi (2026-yil tahriri) mazmuni bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 15-moddasi) Konstitutsiya va qonunlarning ustunligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekistonda Konstitutsiya va qonunlarning ustunligi so‘zsiz tan olinadi",
+      "2) Konstitutsiya mamlakatning butun hududida oliy yuridik kuchga ega va to‘g‘ridan-to‘g‘ri amal qiladi",
+      "3) Konstitutsiya yagona huquqiy makonning asosini tashkil etadi",
+      "4) alohida hududlarda maxsus huquqiy rejim Prezident farmoni bilan o‘rnatilishi mumkin",
+      "5) Konstitutsiya faqat davlat organlari uchun to‘g‘ridan-to‘g‘ri amal qiladi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 2, 3",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "15-modda: «O‘zbekiston Respublikasida O‘zbekiston Respublikasi Konstitutsiyasi va qonunlarining ustunligi so‘zsiz tan olinadi»; «Konstitutsiyasi mamlakatning butun hududida oliy yuridik kuchga ega, to‘g‘ridan-to‘g‘ri amal qiladi va yagona huquqiy makonning asosini tashkil etadi. Alohida hududlarda … Konstitutsiyaviy Qonuni bilan … maxsus huquqiy rejim o‘rnatilishi mumkin». 4-fikr xato: rejim farmon bilan emas, Konstitutsiyaviy Qonun bilan o‘rnatiladi. 5-fikr xato: to‘g‘ridan-to‘g‘ri amal qilish faqat davlat organlari bilan cheklanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 15-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 15-modda (2026-yil 13-iyuldagi O‘RQ-1158 tahriri): «Alohida hududlarda O‘zbekiston Respublikasining Konstitutsiyaviy Qonuni bilan yagona huquqiy makon doirasida maxsus huquqiy rejim o‘rnatilishi mumkin.»"
+  },
+  {
+   "id": 2202,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 136-moddasi bo‘yicha sudyani ozod etish asosi haqida kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 136-moddasi) Tuman sudi qayta tashkil etilib, boshqa sud bilan birlashtirildi. Shu munosabat bilan sudya Karimovni lavozimidan ozod etish taklif qilindi. Konstitutsiyaga ko‘ra bu taklif qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Asosli — sud qayta tashkil etilganda sudyalarning vakolatlari o‘z-o‘zidan tugaydi",
+      "Asosli, agar ozod etish to‘g‘risida Oliy sud raisi farmoyish chiqarsa",
+      "Asossiz — sudning qayta tuzilishi sudyani ozod etishga asos bo‘la olmaydi",
+      "Asossiz, faqat sudyaning ish staji besh yildan ortiq bo‘lsa"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "136-modda: «Sudning qayta tashkil etilishi yoki tugatilishi sudyani lavozimidan ozod etish uchun asos bo‘lib xizmat qilishi mumkin emas»; sudyani boshqa lavozimga o‘tkazishga yoki vakolatlarini bekor qilishga «faqat qonunda belgilangan tartibda va asoslarga ko‘ra» yo‘l qo‘yiladi. Vakolatlar o‘z-o‘zidan tugamaydi, Oliy sud raisining farmoyishi asos bo‘lmaydi. Kafolat ish stajiga bog‘lanmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 136-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 136-modda: «Sudning qayta tashkil etilishi yoki tugatilishi sudyani lavozimidan ozod etish uchun asos bo‘lib xizmat qilishi mumkin emas.»"
+  },
+  {
+   "id": 2207,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Oila kodeksining 20-moddasi (familiya tanlash) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 20-moddasi) Nikoh tuzishda Sevara va Rustam umumiy familiya sifatida Rustamning familiyasini tanladi. Bir necha yildan so‘ng Rustam familiyasini o‘zgartirdi. Kodeksga ko‘ra Sevaraning familiyasi qanday bo‘ladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Erining yangi familiyasiga o‘z-o‘zidan o‘zgaradi",
+      "O‘zgarmaydi — nikohda tanlangan familiyasida qoladi",
+      "FHDYo organining qaroriga ko‘ra o‘zgartiriladi",
+      "Nikohgacha bo‘lgan familiyasi o‘z-o‘zidan tiklanadi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "20-moddaga ko‘ra nikoh tuzishda er-xotin o‘z xohishiga ko‘ra birining familiyasini umumiy familiya sifatida tanlaydi yoki har biri nikohgacha bo‘lgan familiyasini saqlaydi; «Er va xotindan birining o‘z familiyasini o‘zgartirishi boshqasining ham familiyasi o‘zgarishiga olib kelmaydi». Shuning uchun Sevaraning familiyasi o‘zgarmaydi. FHDYo organi familiyani o‘zi belgilamaydi, nikohgacha bo‘lgan familiya ham o‘z-o‘zidan tiklanmaydi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104720 20-modda: «Er va xotindan birining o‘z familiyasini o‘zgartirishi boshqasining ham familiyasi o‘zgarishiga olib kelmaydi.»"
+  },
+  {
+   "id": 2213,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Jinoyat-protsessual kodeksining 2-moddasi (qonunchilik vazifalari) bo‘yicha qayta yozildi; chalg‘ituvchilar JK va JIK vazifalaridan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 2-moddasi) Quyidagilardan qaysi biri mazkur moddada jinoyat-protsessual qonunchiligining vazifasi sifatida ko‘rsatilgan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Qilmishning jinoiyligi va jazoga sazovorligini belgilash",
+      "Sudyalarni lavozimga tayinlash tartibini belgilash",
+      "Jazoni ijro etish tartibi va shartlarini belgilash",
+      "Jinoyatlarni tez va to‘la ochish, aybdorlarni fosh etish"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "2-modda: «Jinoyat-protsessual qonunchiligining vazifalari jinoyatlarni tez va to‘la ochishdan, jinoyat sodir etgan har bir shaxsga adolatli jazo berilishi hamda aybi bo‘lmagan hech bir shaxs javobgarlikka tortilmasligi … uchun aybdorlarni fosh etishdan … iborat». Qilmishning jinoiyligini belgilash — Jinoyat kodeksining, jazoni ijro etish tartibi — Jinoyat-ijroiya kodeksining predmeti. Sudyalarni tayinlash sudlar to‘g‘risidagi qonunchilik bilan tartibga solinadi.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi, 2-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/111460 2-modda: «Jinoyat-protsessual qonunchiligining vazifalari jinoyatlarni tez va to‘la ochishdan … iboratdir.»"
+  },
+  {
+   "id": 2226,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Jinoyat kodeksining 248-moddasi birinchi qismi sanksiyasi bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 248-moddasi) Sherzod tegishli ruxsatnomasiz uyida o‘qotar qurolni saqlab keldi. Qilmish birinchi marta, guruhsiz sodir etilgan va boshqa og‘irlashtiruvchi belgilar yo‘q. Moddaning birinchi qismida bu qilmish uchun qanday jazo belgilangan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "BHMning 100 baravarigacha jarima yoki 3 yilgacha axloq tuzatish ishlari",
+      "BHMning 50 baravarigacha jarima, 2–5 yil ozodlikni cheklash yoki 5 yilgacha ozodlikdan mahrum qilish",
+      "Faqat ma’muriy jarima, chunki unga avval ma’muriy jazo qo‘llanilmagan",
+      "5 yildan 10 yilgacha ozodlikdan mahrum qilish, jarima qo‘llanilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "248-moddaning birinchi qismi: o‘qotar qurolni ruxsatnomasiz «… saqlash, olib yurish …» — «bazaviy hisoblash miqdorining ellik baravarigacha miqdorda jarima yoki ikki yildan besh yilgacha ozodlikni cheklash yoxud besh yilgacha ozodlikdan mahrum qilish bilan jazolanadi». Dispozitsiyada ma’muriy preyuditsiya sharti yo‘q, shuning uchun «faqat ma’muriy jarima» varianti xato. 100 BHM va 3 yillik axloq tuzatish ishlari, 5–10 yil ozodlikdan mahrum qilish bu qismning sanksiyasida yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 248-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 248-modda 1-qism: «…bazaviy hisoblash miqdorining ellik baravarigacha miqdorda jarima yoki ikki yildan besh yilgacha ozodlikni cheklash yoxud besh yilgacha ozodlikdan mahrum qilish bilan jazolanadi.»"
+  },
+  {
+   "id": 2228,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; darslik o‘rniga BMT Ustavining 23-moddasi (Xavfsizlik Kengashi tarkibi) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Birlashgan Millatlar Tashkiloti Ustavining 23-moddasi) Xavfsizlik Kengashi tarkibiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) Xavfsizlik Kengashi o‘n besh a’zodan iborat",
+      "2) Xitoy, Fransiya, Rossiya (Ustav matnida — SSSR), Buyuk Britaniya va AQSh Kengashning doimiy a’zolari hisoblanadi",
+      "3) nodoimiy a’zolarni Xavfsizlik Kengashining o‘zi saylaydi",
+      "4) nodoimiy a’zolar ikki yil muddatga saylanadi",
+      "5) muddati tugagan nodoimiy a’zo darhol yangi muddatga qayta saylanishi mumkin"
+     ],
+     "options": [
+      "1, 2, 4",
+      "1, 3, 5",
+      "2, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "Ustavning 23-moddasi: Xavfsizlik Kengashi o‘n besh a’zodan iborat; Xitoy, Fransiya, SSSR (hozir uning o‘rnini Rossiya Federatsiyasi egallaydi), Buyuk Britaniya va AQSh — doimiy a’zolar; o‘nta nodoimiy a’zoni Bosh Assambleya ikki yil muddatga saylaydi, muddati tugagan a’zo darhol qayta saylanishi mumkin emas. 3-fikr xato: nodoimiy a’zolarni Bosh Assambleya saylaydi. 5-fikr xato: darhol qayta saylanish taqiqlangan.",
+    "source_note": "Birlashgan Millatlar Tashkiloti Ustavi, 23-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "un.org/en/about-us/un-charter 23-modda: Xavfsizlik Kengashi 15 a’zodan iborat; nodoimiy a’zolar Bosh Assambleya tomonidan ikki yil muddatga saylanadi, chiqayotgan a’zo darhol qayta saylanmaydi."
+  },
+  {
+   "id": 2232,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik kodeksining 1116-moddasi (merosning ochilishi, bir vaqtda vafot etish) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 1116-moddasi) Ota Bahodir va o‘g‘li Jasur bir-biridan meros olishga haqli edi. Ular avtohalokatda jarohat olib, Bahodir 2026-yil 3-mart soat 10:00 da, Jasur esa shu kuni soat 18:00 da vafot etdi. Kodeksga ko‘ra meros qanday ochiladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Avval Bahodirdan meros ochiladi va uning ulushi Jasur orqali Jasurning merosxo‘rlariga o‘tadi",
+      "Ular bir vaqtda vafot etgan deb hisoblanadi, meros ularning har biri uchun alohida ochiladi",
+      "Ikkalasidan bitta umumiy meros Jasur vafot etgan paytda ochiladi",
+      "Sud vafot etish ketma-ketligini aniqlaguncha meros ochilmaydi"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "1116-modda: «Agar biridan keyin boshqasi meros olishga haqli bo‘lgan shaxslar bir kalendar sutka (yigirma to‘rt soat) ichida vafot etgan bo‘lsalar, ular bir vaqtda vafot etgan deb hisoblanadilar, meros ularning har biridan keyin ochiladi va ulardan har birining merosxo‘rlari vorislikka chaqiriladilar». Ikkalasi bir kunda, 8 soat farq bilan vafot etgan. Shuning uchun Bahodirning merosi Jasur orqali o‘tmaydi, umumiy meros ham ochilmaydi. Meros ochilishi sudning ketma-ketlikni aniqlashiga bog‘liq emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 1116-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/180552 1116-modda: «…bir kalendar sutka (yigirma to‘rt soat) ichida vafot etgan bo‘lsalar, ular bir vaqtda vafot etgan deb hisoblanadilar, meros ularning har biridan keyin ochiladi…»"
+  },
+  {
+   "id": 2233,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; «erkinlik va huquq» nazariy savoli Konstitutsiyaning 19-moddasi (huquq va erkinliklarning umumiy qoidalari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 19-moddasi) Inson huquq va erkinliklariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) inson huquq va erkinliklari xalqaro huquqning umume’tirof etilgan normalariga binoan hamda Konstitutsiyaga muvofiq e’tirof etiladi va kafolatlanadi",
+      "2) inson huquq va erkinliklari har kimga voyaga yetganidan boshlab tegishli bo‘ladi",
+      "3) barcha fuqarolar jinsi, irqi, millati, tili, dini, e’tiqodidan qat’i nazar qonun oldida tengdir",
+      "4) imtiyozlar faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos bo‘lishi shart",
+      "5) imtiyozlar hukumat qarori bilan ham belgilanishi mumkin"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "19-modda: «Inson huquq va erkinliklari har kimga tug‘ilganidan boshlab tegishli bo‘ladi»; «Imtiyozlar faqat qonunga muvofiq belgilanadi va ijtimoiy adolat prinsiplariga mos bo‘lishi shart». 1, 3, 4-fikrlar modda matniga mos. 2-fikr xato: huquqlar voyaga yetgandan emas, tug‘ilgandan tegishli. 5-fikr xato: imtiyozlar faqat qonun bilan belgilanadi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 19-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 19-modda: «Inson huquq va erkinliklari har kimga tug‘ilganidan boshlab tegishli bo‘ladi. … Imtiyozlar faqat qonunga muvofiq belgilanadi…»"
+  },
+  {
+   "id": 2242,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; «aliment nima» ta’rifi o‘rniga Oila kodeksining 99-moddasi bo‘yicha aliment miqdorini hisoblash kazusiga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 99-moddasi) Ajrashgan Akmal ikki nafar voyaga yetmagan farzandining ta’minoti bo‘yicha sobiq xotini bilan kelishuvga erishmadi. Akmalning oylik ish haqi 9 000 000 so‘m. Sud miqdorni kamaytirish yoki oshirish uchun asos topmadi. Kodeksga ko‘ra Akmaldan har oyda qancha aliment undiriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "3 000 000 so‘m",
+      "2 250 000 so‘m",
+      "4 500 000 so‘m",
+      "1 500 000 so‘m"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "99-modda: kelishuv bo‘lmasa, voyaga yetmagan bolalar uchun aliment «ota-onaning har oydagi ish haqi va (yoki) boshqa daromadining bir bola uchun — to‘rtdan bir qismi; ikki bola uchun — uchdan bir qismi; uch va undan ortiq bola uchun — yarmisi» miqdorida undiriladi. Ikki bola: 9 000 000 / 3 = 3 000 000 so‘m. 2 250 000 — bitta bolaga (1/4), 4 500 000 — uch va undan ortiq bolaga (1/2) to‘g‘ri keladi. 1 500 000 (1/6) qonunda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 99-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/104720 99-modda: «…ish haqi va (yoki) boshqa daromadining bir bola uchun — to‘rtdan bir qismi; ikki bola uchun — uchdan bir qismi; uch va undan ortiq bola uchun — yarmisi miqdorida undiriladi.»"
+  },
+  {
+   "id": 2244,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; noaniq «MJtK 241-moddasi» o‘rniga Jinoyat kodeksining 215-moddasi (davlat ramzlariga hurmatsizlik) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 215-moddasi) Davlat ramzlariga hurmatsizlik qilganlik uchun javobgarlikka oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston Respublikasining Davlat bayrog‘i, Davlat gerbi yoki Davlat madhiyasiga hurmatsizlik qilish jinoiy javobgarlikka sabab bo‘ladi",
+      "2) Qoraqalpog‘iston Respublikasining Davlat bayrog‘i, gerbi yoki madhiyasiga hurmatsizlik ham shu modda bilan javobgarlikka sabab bo‘ladi",
+      "3) moddada jazo sifatida BHMning yigirma besh baravarigacha jarima nazarda tutilgan",
+      "4) jinoiy javobgarlik faqat shunday qilmish uchun ma’muriy jazo qo‘llanilganidan keyin vujudga keladi",
+      "5) moddada jazo sifatida besh yilgacha ozodlikdan mahrum qilish nazarda tutilgan"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 5",
+      "1, 2, 4",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "215-modda: «O‘zbekiston Respublikasi yoki Qoraqalpog‘iston Respublikasining Davlat bayrog‘i, Davlat gerbi yoxud Davlat madhiyasiga hurmatsizlik qilish — bazaviy hisoblash miqdorining yigirma besh baravarigacha miqdorda jarima yoki uch yuz oltmish soatgacha majburiy jamoat ishlari yoxud uch yilgacha axloq tuzatish ishlari bilan jazolanadi». 4-fikr xato: dispozitsiyada ma’muriy preyuditsiya sharti yo‘q. 5-fikr xato: sanksiyada ozodlikdan mahrum qilish yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 215-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 215-modda: «…Davlat bayrog‘i, Davlat gerbi yoxud Davlat madhiyasiga hurmatsizlik qilish — bazaviy hisoblash miqdorining yigirma besh baravarigacha miqdorda jarima…»"
+  },
+  {
+   "id": 2245,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; 2180-savol bilan takrorlanmasligi uchun Fuqarolik kodeksining 22-moddasi (nikoh orqali to‘liq muomala layoqati) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 22-moddasi) Madina 17 yoshida qonuniy asosda nikohdan o‘tdi, oradan to‘rt oy o‘tib nikoh bekor qilindi. 17 yosh 6 oyligida u ota-onasining roziligisiz avtomobil sotib olish shartnomasini tuzdi. Kodeksga ko‘ra Madinaning muomala layoqati qanday?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Qisman — nikoh bekor qilingach, 18 yoshgacha qisman layoqat tiklanadi",
+      "To‘liq, faqat vasiylik va homiylik organi uni emansipatsiya qilgan bo‘lsa",
+      "To‘liq — nikoh tufayli olingan layoqat nikoh bekor qilinganda ham saqlanadi",
+      "Qisman — shartnoma ota-onaning yozma roziligi bilangina haqiqiy bo‘ladi"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "22-modda: «Voyaga yetgunga qadar qonuniy asosda nikohdan o‘tgan fuqaro nikohdan o‘tgan vaqtdan e’tiboran to‘la hajmda muomala layoqatiga ega bo‘ladi. Nikoh tuzish natijasida ega bo‘lingan muomala layoqati o‘n sakkiz yoshga to‘lmasdan turib nikoh bekor qilingan taqdirda ham to‘la saqlanib qoladi». Shuning uchun Madina shartnomani mustaqil tuzadi, ota-ona roziligi talab qilinmaydi. Emansipatsiya (28-modda) — 16 yoshdan ishlayotgan shaxsga tegishli boshqa asos, bu yerda kerak emas.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 22-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111181 22-modda: «Nikoh tuzish natijasida ega bo‘lingan muomala layoqati o‘n sakkiz yoshga to‘lmasdan turib nikoh bekor qilingan taqdirda ham to‘la saqlanib qoladi.»"
+  },
+  {
+   "id": 2249,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; fuqarolik ta’rifi Fuqarolik to‘g‘risidagi Qonunning 4-moddasidagi amaldagi matn bo‘yicha «Nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 4-moddasi) «O‘zbekiston Respublikasida fuqarolik shaxsning davlat bilan o‘zaro huquqlari, majburiyatlari va javobgarligi yig‘indisida ifodalanadigan hamda inson qadr-qimmati, asosiy huquqlari va erkinliklarini e’tirof etish hamda hurmat qilishga asoslanadigan ___ belgilaydi».",
+    "context": null,
+    "payload": {
+     "options": [
+      "vaqtinchalik ma’muriy-huquqiy aloqasini",
+      "doimiy iqtisodiy-ijtimoiy aloqasini",
+      "doimiy siyosiy-huquqiy aloqasini",
+      "shartnomaviy fuqarolik-huquqiy aloqasini"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "4-modda: fuqarolik shaxsning davlat bilan «… doimiy siyosiy-huquqiy aloqasini belgilaydi». Aloqa vaqtinchalik emas, doimiy; uning mazmuni iqtisodiy-ijtimoiy yoki shartnomaviy emas, siyosiy-huquqiy. Shu modda bo‘yicha O‘zbekistonda butun hudud uchun yagona fuqarolik o‘rnatiladi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 4-modda: «…e’tirof etish hamda hurmat qilishga asoslanadigan doimiy siyosiy-huquqiy aloqasini belgilaydi.»"
+  },
+  {
+   "id": 2262,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; «unitar» atamasi Konstitutsiyada yo‘q; ma’muriy-hududiy tuzilish bo‘yicha Konstitutsiyaning 84-moddasi asosida «Nuqtalar o‘rniga» savoli tuzildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 84-moddasi) «Qoraqalpog‘iston Respublikasi, viloyatlar, Toshkent shahrining chegaralarini o‘zgartirish, shuningdek viloyatlar, shaharlar, tumanlar tashkil qilish va ularni tugatish ___ roziligi bilan amalga oshiriladi».",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘zbekiston Respublikasi Prezidentining",
+      "O‘zbekiston Respublikasi Oliy Majlisining",
+      "O‘zbekiston Respublikasi Vazirlar Mahkamasining",
+      "tegishli xalq deputatlari Kengashining"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "84-modda: chegaralarni o‘zgartirish, viloyatlar, shaharlar, tumanlar tashkil qilish va tugatish «O‘zbekiston Respublikasi Oliy Majlisining roziligi bilan amalga oshiriladi». 93-moddaga ko‘ra bu masalalar Oliy Majlis palatalarining birgalikdagi vakolatiga kiradi. Prezident, Vazirlar Mahkamasi va mahalliy Kengashlar bunday rozilik bermaydi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 84-modda · 01.10.2026 holatiga",
+    "difficulty": 1
+   },
+   "evidence": "lex.uz/docs/6445145 84-modda: «…viloyatlar, shaharlar, tumanlar tashkil qilish va ularni tugatish O‘zbekiston Respublikasi Oliy Majlisining roziligi bilan amalga oshiriladi.»"
+  },
+  {
+   "id": 2270,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Oila kodeksining 28-moddasi (umumiy mol-mulkni bo‘lishda ulushlar) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Oila kodeksining 28-moddasi) Er-xotinning umumiy mol-mulkini bo‘lishda ulushlarni aniqlashga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) agar nikoh shartnomasida boshqacha nazarda tutilmagan bo‘lsa, er-xotinning ulushlari teng deb tan olinadi",
+      "2) sud voyaga yetmagan bolalarning manfaatlaridan kelib chiqib ulushlar tengligi boshlang‘ichidan chetga chiqishi mumkin",
+      "3) er-xotinning umumiy qarzlari har doim teng taqsimlanadi, ularga berilgan ulushlar hisobga olinmaydi",
+      "4) sud ulushlarni faqat qaysi taraf ko‘proq daromad topganiga qarab belgilaydi",
+      "5) biri umumiy mol-mulkni oila manfaatlariga zid sarflagan bo‘lsa, bo‘lishda shu mol-mulk yoki uning qiymati hisobga olinadi"
+     ],
+     "options": [
+      "2, 3, 4",
+      "1, 2, 5",
+      "1, 3, 5",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "28-modda: «agar er va xotin o‘rtasidagi nikoh shartnomasida boshqacha hol nazarda tutilmagan bo‘lsa, er va xotinning ulushlari teng deb hisoblanadi»; sud voyaga yetmagan bolalar manfaatlaridan yoki e’tiborga loyiq manfaatdan kelib chiqib tenglikdan chetga chiqishi mumkin; «umumiy qarzlari ularga belgilangan ulushlarga mutanosib ravishda har ikkalasi o‘rtasida taqsimlanadi»; oila manfaatlariga zid sarflangan mol-mulk bo‘lishda hisobga olinadi. 3-fikr xato: qarzlar ulushlarga mutanosib taqsimlanadi. 4-fikr xato: daromad miqdori ulushni belgilamaydi, qonun teng ulushdan kelib chiqadi.",
+    "source_note": "O‘zbekiston Respublikasi Oila kodeksi, 28-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/104720 28-modda: «…agar er va xotin o‘rtasidagi nikoh shartnomasida boshqacha hol nazarda tutilmagan bo‘lsa, er va xotinning ulushlari teng deb hisoblanadi.»"
+  },
+  {
+   "id": 2278,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 21-moddasi (huquqlarni amalga oshirish va cheklash chegaralari) bo‘yicha XATO fikrlarni topish shakliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 21-moddasi) Inson huquq va erkinliklarini amalga oshirish va cheklashga oid quyidagi fikrlardan qaysilari XATO?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) har bir inson o‘z shaxsini erkin kamol toptirish huquqiga ega",
+      "2) hech kimga uning roziligisiz qonunchilikda belgilanmagan majburiyat yuklatilishi mumkin emas",
+      "3) inson o‘z huquqlarini amalga oshirishda faqat davlatning manfaatlariga putur yetkazmasligi shart",
+      "4) huquq va erkinliklar faqat qonunga muvofiq va moddada sanalgan maqsadlarda zarur doirada cheklanishi mumkin",
+      "5) huquq va erkinliklar iqtisodiy samaradorlikni oshirish maqsadida hukumat qarori bilan cheklanishi mumkin"
+     ],
+     "options": [
+      "1, 2",
+      "3, 5",
+      "2, 4",
+      "1, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "21-modda: «Inson o‘z huquq va erkinliklarini amalga oshirishda boshqa shaxslarning, jamiyat hamda davlatning huquqlari, erkinliklari va qonuniy manfaatlariga putur yetkazmasligi shart»; «Insonning huquq va erkinliklari faqat qonunga muvofiq va faqat konstitutsiyaviy tuzumni, aholining sog‘lig‘ini, ijtimoiy axloqni, boshqa shaxslarning huquq va erkinliklarini himoya qilish, jamoat xavfsizligini hamda jamoat tartibini ta’minlash maqsadida zarur bo‘lgan doirada cheklanishi mumkin». 3-fikr xato: boshqa shaxslar va jamiyat manfaatlari ham himoyalanadi. 5-fikr xato: cheklash faqat qonun bilan va sanalgan maqsadlarda; iqtisodiy samaradorlik ular qatorida yo‘q.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 21-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 21-modda: «Insonning huquq va erkinliklari faqat qonunga muvofiq va faqat konstitutsiyaviy tuzumni, … himoya qilish … maqsadida zarur bo‘lgan doirada cheklanishi mumkin.»"
+  },
+  {
+   "id": 2280,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik kodeksining 25-bobidagi majburiyatni bekor qilish usullari bo‘yicha moslashtirish savoliga aylantirildi.",
+   "new": {
+    "type": "matching",
+    "stem": "(O‘zbekiston Respublikasi Fuqarolik kodeksining 342, 343, 347 va 348-moddalari) Majburiyatni bekor qilish usulini uning Kodeksdagi tavsifi bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Voz kechish haqi",
+      "Hisobga o‘tkazish",
+      "Majburiyatni yangilash",
+      "Qarzdan voz kechish"
+     ],
+     "right": [
+      "Kreditorning qarzdorni uning zimmasidagi majburiyatlardan ozod qilishi",
+      "Muddati tushgan muqobil o‘xshash talab bilan qoplash; buning uchun bir tarafning arizasi kifoya",
+      "Taraflar kelishuviga ko‘ra majburiyat o‘rniga pul to‘lash, mol-mulk berish va shu kabilar",
+      "Dastlabki majburiyatni boshqa narsani yoki boshqacha ijro usulini nazarda tutuvchi boshqa majburiyat bilan almashtirish"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      1,
+      3,
+      0
+     ]
+    },
+    "explanation": "342-modda: majburiyat «uni bajarish o‘rniga voz kechish haqini berish (pul to‘lash, mol-mulk berish va shu kabilar) bilan bekor qilinishi mumkin». 343-modda: muddati tushgan muqobil o‘xshash talab hisobga o‘tkazilishi bilan majburiyat bekor bo‘ladi, «Hisobga o‘tkazish uchun bir tarafning arizasi kifoya qiladi». 347-modda: dastlabki majburiyatni boshqa narsani yoki boshqacha ijro usulini nazarda tutuvchi yangi majburiyat bilan almashtirish — yangilash. 348-modda: kreditor qarzdorni majburiyatlardan ozod qilishi — qarzdan voz kechish.",
+    "source_note": "O‘zbekiston Respublikasi Fuqarolik kodeksi, 342, 343, 347, 348-moddalar · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111181 343-modda: «Hisobga o‘tkazish uchun bir tarafning arizasi kifoya qiladi.»; 347-modda: «…yangi majburiyat bilan almashtirish (majburiyatni yangilash) haqida kelishib olsalar, majburiyat bekor bo‘ladi.»"
+  },
+  {
+   "id": 2284,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Jinoyat kodeksining 127-moddasi (2026-yil 11-iyundagi O‘RQ-1151 tahriri) sanksiyasi bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining 127-moddasi) Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish uchun mazkur moddaning amaldagi tahririda qanday jazo belgilangan?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Uch yildan besh yilgacha ozodlikdan mahrum qilish",
+      "Besh yildan o‘n yilgacha ozodlikdan mahrum qilish",
+      "Uch yilgacha axloq tuzatish ishlari yoki ozodlikni cheklash",
+      "BHMning yuz baravarigacha jarima yoki ozodlikni cheklash"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "127-modda (2026-yil 11-iyundagi O‘RQ-1151-son Qonun tahririda): «Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish, — besh yildan o‘n yilgacha ozodlikdan mahrum qilish bilan jazolanadi». Sanksiyada jarima, axloq tuzatish ishlari yoki ozodlikni cheklash yo‘q; uch–besh yil ham belgilanmagan. Bundan tashqari, 56-moddaning «j» bandiga ko‘ra yosh boladan foydalanib jinoyat sodir etish jazoni og‘irlashtiruvchi holatdir.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, 127-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 127-modda: «Voyaga yetmagan shaxsni jinoyat sodir etishga jalb qilish, — besh yildan o‘n yilgacha ozodlikdan mahrum qilish bilan jazolanadi.» (O‘RQ-1151, 11.06.2026)"
+  },
+  {
+   "id": 2288,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Budjet kodeksining 153-moddasi (qarz majburiyatlari muddatlari) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 153-moddasi) Iqtisodiyot va moliya vazirligi O‘zbekiston Respublikasi nomidan 3 yil muddatga davlat obligatsiyalarini chiqardi. Kodeksga ko‘ra bu qarz majburiyati qaysi turga kiradi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "O‘rta muddatli",
+      "Qisqa muddatli",
+      "Uzoq muddatli",
+      "Muddatsiz"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "153-modda: «Qarz majburiyatlari qisqa muddatli (bir yilgacha bo‘lgan muddatga), o‘rta muddatli (bir yildan besh yilgacha muddatga) va uzoq muddatli (besh yil va undan ortiq muddatga) bo‘lishi mumkin». 3 yil bir yildan besh yilgacha oraliqqa kiradi, demak o‘rta muddatli. Muddatsiz qarz majburiyati Kodeksda nazarda tutilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 153-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/2304138 153-modda: «Qarz majburiyatlari qisqa muddatli (bir yilgacha …), o‘rta muddatli (bir yildan besh yilgacha muddatga) va uzoq muddatli (besh yil va undan ortiq muddatga) bo‘lishi mumkin.»"
+  },
+  {
+   "id": 2291,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; 2171-savol bilan takrorlanmasligi uchun Konstitutsiyaning 134-moddasi (Oliy sud) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 134-moddasi) O‘zbekiston Respublikasi Oliy sudiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) Oliy sud quyi sudlarning sudlov faoliyati ustidan nazorat olib borish huquqiga ega",
+      "2) Oliy sud tomonidan qabul qilingan hujjatlar qat’iy hisoblanadi va butun hududda bajarilishi majburiy",
+      "3) Oliy sud raisi va uning o‘rinbosarlari Prezidentning taqdimiga binoan Qonunchilik palatasi tomonidan saylanadi",
+      "4) Oliy sud raisi va uning o‘rinbosarlari besh yillik muddatga saylanadi",
+      "5) ayni bir shaxs surunkasiga uch muddatgacha Oliy sud raisi etib saylanishi mumkin"
+     ],
+     "options": [
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 2, 5",
+      "1, 2, 4"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "134-modda: Oliy sud hujjatlari «qat’iy hisoblanadi va … butun hududida bajarilishi majburiydir»; «quyi sudlarning sudlov faoliyati ustidan nazorat olib borish huquqiga ega»; rais va o‘rinbosarlar «Prezidentining taqdimiga binoan … Senati tomonidan besh yillik muddatga saylanadi. Ayni bir shaxs surunkasiga ikki muddatdan ortiq … saylanishi mumkin emas». 3-fikr xato: saylovchi — Senat. 5-fikr xato: chegara — ikki muddat.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 134-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 134-modda: «…raisi va uning o‘rinbosarlari … Prezidentining taqdimiga binoan … Senati tomonidan besh yillik muddatga saylanadi.»"
+  },
+  {
+   "id": 2292,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 79-moddasi (yoshlar) bo‘yicha raqamlangan fikrlarga aylantirildi; avvalgi to‘g‘ri variantda modda raqami ochiq berilgan edi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 79-moddasi) Yoshlarga oid davlat kafolatlari haqidagi quyidagi fikrlardan qaysilari mazkur modda matniga MOS?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlat yoshlarning shaxsiy, siyosiy, iqtisodiy, ijtimoiy, madaniy, ekologik huquqlari himoya qilinishini ta’minlaydi",
+      "2) davlat yoshlarning jamiyat va davlat hayotida faol ishtirok etishini rag‘batlantiradi",
+      "3) davlat yoshlarning ta’lim olishga, uy-joyga, ishga joylashishga, bandlik va dam olishga bo‘lgan huquqlarini amalga oshirish uchun shart-sharoitlar yaratadi",
+      "4) davlat har bir yosh oilani bepul uy-joy bilan ta’minlash majburiyatini oladi",
+      "5) yoshlarga oid davlat siyosati faqat Vazirlar Mahkamasining qarorlari bilan belgilanadi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 4",
+      "2, 4, 5",
+      "1, 2, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "79-modda: «Davlat yoshlarning shaxsiy, siyosiy, iqtisodiy, ijtimoiy, madaniy, ekologik huquqlari himoya qilinishini ta’minlaydi, ularning jamiyat va davlat hayotida faol ishtirok etishini rag‘batlantiradi»; davlat yoshlarning «ta’lim olishga, sog‘lig‘ini saqlashga, uy-joyga, ishga joylashishga, bandlik va dam olishga bo‘lgan huquqlarini amalga oshirish uchun shart-sharoitlar yaratadi». 4-fikr xato: modda shart-sharoit yaratishni nazarda tutadi, bepul uy-joy berish majburiyatini emas. 5-fikr xato: kafolat Konstitutsiyaning o‘zida belgilangan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 79-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 79-modda: «Davlat yoshlarning shaxsiy, siyosiy, iqtisodiy, ijtimoiy, madaniy, ekologik huquqlari himoya qilinishini ta’minlaydi…»"
+  },
+  {
+   "id": 2320,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; ID-karta muddati (manbasi aniqlanmagan fakt) o‘rniga Fuqarolik to‘g‘risidagi Qonunning 7-moddasi (16 yoshgacha bolaning fuqaroligini tasdiqlovchi hujjat) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 7-moddasi) 12 yoshli Laylo Turkiyada tug‘ilgan, uning onasi O‘zbekiston fuqarosi. Layloning shaxsiy pasporti ham, ID-kartasi ham yo‘q. Qonunga ko‘ra Laylo O‘zbekiston fuqarosi ekanini qaysi hujjat tasdiqlaydi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Faqat O‘zbekiston hududida berilgan tug‘ilganlik to‘g‘risidagi guvohnoma",
+      "Faqat 16 yoshdan beriladigan ID-karta; unga qadar fuqarolik tasdiqlanmaydi",
+      "Tug‘ilganlik to‘g‘risidagi guvohnoma, onasining fuqarolik hujjati ko‘rsatilganda",
+      "Tug‘ilganlik to‘g‘risidagi guvohnoma, onasining yashash guvohnomasi ko‘rsatilganda"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "7-modda: o‘n olti yoshga to‘lmagan bolaning fuqaroligini «tug‘ilganlik to‘g‘risidagi guvohnoma yoki ma’lumotnoma (bolaning tug‘ilgan joyidan qat’i nazar) — ota-onasidan birining O‘zbekiston Respublikasi fuqaroligi mavjud ekanligini ko‘rsatuvchi pasporti, identifikatsiyalovchi kartasi yoki boshqa hujjati ko‘rsatilganda» tasdiqlaydi. Tug‘ilgan joy ahamiyatsiz, shuning uchun «faqat O‘zbekiston hududida berilgan» varianti xato. Yashash guvohnomasi fuqaroligi bo‘lmagan ota-onaga tegishli holat (bola O‘zbekistonda tug‘ilganda).",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 7-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/4761984 7-modda: «tug‘ilganlik to‘g‘risidagi guvohnoma yoki ma’lumotnoma (bolaning tug‘ilgan joyidan qat’i nazar) — ota-onasidan birining … fuqaroligi mavjud ekanligini ko‘rsatuvchi pasporti, identifikatsiyalovchi kartasi yoki boshqa hujjati ko‘rsatilganda»"
+  },
+  {
+   "id": 2326,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 31-moddasi (uy-joy daxlsizligi, tintuv uchun sud qarori) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 31-moddasi) Tergovchi o‘g‘irlangan buyumlarni topish uchun prokurorning yozma roziligi bilan, lekin sud qarorisiz, uy egasi Olimjonning xohishiga qarshi uning uy-joyida tintuv o‘tkazdi. Konstitutsiyaga ko‘ra bu harakat qanday baholanadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Qonuniy — prokurorning yozma roziligi sud qarori o‘rnini bosadi",
+      "Qonuniy — o‘g‘irlik ishlari bo‘yicha tintuvga alohida ruxsat talab qilinmaydi",
+      "Qonunga zid — tintuv faqat uy egasining yozma roziligi bilan o‘tkaziladi",
+      "Qonunga zid — uy-joyda tintuv faqat qonunga muvofiq va sudning qaroriga asosan o‘tkaziladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "31-modda: «Hech kim uy-joyga unda yashovchi shaxslarning xohishiga qarshi kirishi mumkin emas. … Uy-joyda tintuv o‘tkazishga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi». Prokuror roziligi sud qarorini almashtirmaydi, jinoyat turi ham istisno yaratmaydi. Uy egasining roziligi esa tintuvning konstitutsiyaviy sharti emas — shart sud qaroridir.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 31-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 31-modda: «Uy-joyda tintuv o‘tkazishga faqat qonunga muvofiq va sudning qaroriga asosan yo‘l qo‘yiladi.»"
+  },
+  {
+   "id": 2329,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; qabul qilingan yil o‘rniga Konvensiyaning 17-moddasi (Qo‘mita tarkibi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Xotin-qizlarni kamsitishning barcha shakllariga barham berish to‘g‘risidagi konvensiyaning 17-moddasi) Konvensiyani o‘ttiz beshinchi davlat ratifikatsiya qilganidan yoki unga qo‘shilganidan keyin Xotin-qizlarni kamsitishga barham berish qo‘mitasi necha nafar ekspertdan iborat bo‘ladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "23 nafar",
+      "18 nafar",
+      "15 nafar",
+      "35 nafar"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "17-modda: Qo‘mita Konvensiya kuchga kirgan paytda o‘n sakkiz, o‘ttiz beshinchi ishtirokchi davlat uni ratifikatsiya qilgani yoki unga qo‘shilganidan keyin esa yigirma uch nafar yuksak axloqli va malakali ekspertdan iborat bo‘ladi; a’zolar to‘rt yil muddatga saylanadi. 18 — dastlabki tarkib, 35 — ratifikatsiya qilgan davlatlar soni chegarasi, 15 — BMT Xavfsizlik Kengashi a’zolari soni.",
+    "source_note": "Xotin-qizlarni kamsitishning barcha shakllariga barham berish to‘g‘risidagi konvensiya (1979), 17-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "ohchr.org CEDAW 17-modda: «…of eighteen and, after ratification of or accession to the Convention by the thirty-fifth State Party, of twenty-three experts…»"
+  },
+  {
+   "id": 2342,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 120-moddasi (xalq deputatlari Kengashlari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 120-moddasi) Xalq deputatlari Kengashlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) Kengashga uning deputatlari orasidan qonunga muvofiq saylanadigan rais boshchilik qiladi",
+      "2) viloyat, tuman, shahar hokimi bir vaqtning o‘zida tegishli Kengash raisi lavozimini egallashi mumkin",
+      "3) Kengashlarning vakolatlari muddati — besh yil",
+      "4) ayni bir shaxs surunkasiga ikki muddatdan ortiq ayni bir Kengashning raisi etib saylanishi mumkin emas",
+      "5) tumanga bo‘ysunadigan shaharlarda ham xalq deputatlari Kengashlari tuziladi"
+     ],
+     "options": [
+      "1, 2, 3",
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 3, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "120-modda: «Viloyatlar, tumanlar va shaharlarda (tumanga bo‘ysunadigan shaharlardan tashqari) xalq deputatlari Kengashlari davlat hokimiyati vakillik organlaridir»; «Kengashiga uning deputatlari orasidan qonunga muvofiq saylanadigan rais boshchilik qiladi»; «hokimi lavozimini egallab turgan shaxs bir vaqtning o‘zida xalq deputatlari Kengashining raisi lavozimini egallashi mumkin emas»; vakolat muddati — besh yil, surunkasiga ikki muddatdan ortiq rais bo‘lish mumkin emas. 2 va 5-fikrlar xato.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 120-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 120-modda: «Viloyat, tuman, shahar hokimi lavozimini egallab turgan shaxs bir vaqtning o‘zida xalq deputatlari Kengashining raisi lavozimini egallashi mumkin emas.»"
+  },
+  {
+   "id": 2357,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; takror ta’rif o‘rniga Konstitutsiyaning 49-moddasi ikkinchi qismi (shaharsozlikda jamoatchilik nazorati) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 49-moddasi) Davlat fuqarolarning ekologik huquqlarini ta’minlash va atrof-muhitga zararli ta’sir ko‘rsatilishiga yo‘l qo‘ymaslik maqsadida qaysi sohada jamoatchilik nazoratini amalga oshirish uchun shart-sharoitlar yaratadi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Yer osti boyliklaridan foydalanish sohasida",
+      "Shaharsozlik faoliyati sohasida",
+      "Sanoat chiqindilarini qayta ishlash sohasida",
+      "Suv resurslaridan foydalanish sohasida"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "49-modda: «Har kim qulay atrof-muhitga, uning holati to‘g‘risidagi ishonchli axborotga ega bo‘lish huquqiga ega»; «Davlat fuqarolarning ekologik huquqlarini ta’minlash va atrof-muhitga zararli ta’sir ko‘rsatilishiga yo‘l qo‘ymaslik maqsadida shaharsozlik faoliyati sohasida jamoatchilik nazoratini amalga oshirish uchun shart-sharoitlar yaratadi». Yer osti boyliklari, chiqindilar va suv resurslari bu moddada jamoatchilik nazorati sohasi sifatida ko‘rsatilmagan.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 49-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 49-modda: «…shaharsozlik faoliyati sohasida jamoatchilik nazoratini amalga oshirish uchun shart-sharoitlar yaratadi.»"
+  },
+  {
+   "id": 2365,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; sana savoli o‘rniga BMT Ustavining 4-moddasi (a’zolikka qabul qilish tartibi) bo‘yicha qayta yozildi.",
+   "new": {
+    "type": "single",
+    "stem": "(Birlashgan Millatlar Tashkiloti Ustavining 4-moddasi) O‘zbekiston 1992-yil 2-martda BMT a’zoligiga qabul qilindi. Ustavga ko‘ra davlatni BMT a’zoligiga qabul qilish qanday amalga oshiriladi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Bosh Assambleyaning tavsiyasiga binoan Xavfsizlik Kengashining qarori bilan",
+      "Xavfsizlik Kengashining tavsiyasiga binoan Bosh Assambleyaning qarori bilan",
+      "Bosh kotibning tavsiyasiga binoan Xalqaro sudning qarori bilan",
+      "Xavfsizlik Kengashi doimiy a’zolarining bir ovozdan qabul qilgan qarori bilan"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Ustavning 4-moddasi: a’zolik Ustav majburiyatlarini qabul qiladigan tinchliksevar davlatlar uchun ochiq; har qanday davlatni a’zolikka qabul qilish «Xavfsizlik Kengashining tavsiyasiga binoan Bosh Assambleyaning qarori bilan» amalga oshiriladi. Organlarning roli teskari emas; Bosh kotib va Xalqaro sud bu jarayonda qaror qabul qilmaydi. Doimiy a’zolarning bir ovozdan qarori alohida qabul tartibi sifatida nazarda tutilmagan.",
+    "source_note": "Birlashgan Millatlar Tashkiloti Ustavi, 4-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "un.org/en/about-us/un-charter 4-modda 2-band: «The admission of any such state to membership … will be effected by a decision of the General Assembly upon the recommendation of the Security Council.»"
+  },
+  {
+   "id": 2372,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Jinoyat-protsessual kodeksining 86-moddasi (isbot qilish ishtirokchilari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat-protsessual kodeksining 86-moddasi) Isbot qilish ishtirokchilariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) isbot qilishni surishtiruvchi, tergovchi, prokuror va sud amalga oshiradi",
+      "2) himoyachi isbot qilishni amalga oshiruvchi organlar qatoriga kiradi",
+      "3) jabrlanuvchi, fuqaroviy da’vogar va fuqaroviy javobgar isbot qilishda ishtirok etish huquqiga ega",
+      "4) guvohlar, ekspertlar, mutaxassislar, tarjimonlar va xolislar isbot qilishda ishtirok etishga jalb etiladi",
+      "5) gumon qilinuvchi isbot qilishda o‘z aybsizligini isbotlash majburiyati bilan ishtirok etadi"
+     ],
+     "options": [
+      "1, 3, 4",
+      "1, 2, 5",
+      "2, 3, 4",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "86-modda: «Isbot qilishni surishtiruvchi, tergovchi, prokuror, sud amalga oshiradi. Isbot qilishda gumon qilinuvchi, ayblanuvchi, sudlanuvchi, himoyachi, … shuningdek jabrlanuvchi, fuqaroviy da’vogar, fuqaroviy javobgar va ularning vakillari ishtirok etish huquqiga egadirlar. Isbot qilishda ishtirok etishga guvohlar, ekspertlar, mutaxassislar, tarjimonlar, xolislar … jalb etiladi». 2-fikr xato: himoyachi isbot qilishda ishtirok etish huquqiga ega, uni amalga oshiruvchi emas. 5-fikr xato: 23-moddaga ko‘ra gumon qilinuvchi aybsizligini isbotlashi shart emas.",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat-protsessual kodeksi, 86-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111460 86-modda: «Isbot qilishni surishtiruvchi, tergovchi, prokuror, sud amalga oshiradi.»"
+  },
+  {
+   "id": 2382,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Chet el fuqarolari huquqiy holati to‘g‘risidagi Qonunning 34-moddasi bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(“O‘zbekiston Respublikasida chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquqiy holati to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 34-moddasi) Chet el fuqarolarining javobgarligiga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) jinoyat yoki ma’muriy huquqbuzarlik sodir etgan chet el fuqarolari, xalqaro shartnomalarda belgilangan hollar bundan mustasno, O‘zbekiston fuqarolari bilan umumiy asoslarda javobgarlikka tortiladi",
+      "2) turish qoidalarini buzgan chet el fuqarosiga nisbatan ma’muriy tarzda chiqarib yuborish qo‘llanilishi mumkin",
+      "3) turish qoidalarini buzgan chet el fuqarosining O‘zbekiston hududiga kirishiga taqiq qo‘yilishi va turish muddati qisqartirilishi mumkin",
+      "4) o‘n sakkiz yoshgacha bo‘lgan chet el fuqarosi turish qoidalarini buzganlik uchun ma’muriy javobgarlikka tortiladi",
+      "5) chet el fuqarolari O‘zbekistonda sodir etgan huquqbuzarligi uchun faqat o‘z davlatining qonunlari bo‘yicha javob beradi"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 2, 3",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "34-modda: chet el fuqarolari «O‘zbekiston Respublikasi fuqarolari bilan umumiy asoslarda javobgarlikka tortiladi, bundan … xalqaro shartnomalarida belgilangan hollar mustasno»; ularga nisbatan «ma’muriy tarzda chiqarib yuborish qo‘llanilishi, … hududiga kirishi uchun taqiq qo‘yilishi, shuningdek ularning turish muddati qisqartirilishi ham mumkin»; «O‘n sakkiz yoshgacha bo‘lgan chet el fuqarosi … turish qoidalarini buzganlik uchun ma’muriy javobgarlikka tortilmaydi». 4 va 5-fikrlar xato.",
+    "source_note": "“O‘zbekiston Respublikasida chet el fuqarolarining va fuqaroligi bo‘lmagan shaxslarning huquqiy holati to‘g‘risida”gi Qonun, 34-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/5443899 34-modda: «O‘n sakkiz yoshgacha bo‘lgan chet el fuqarosi va fuqaroligi bo‘lmagan shaxs O‘zbekiston Respublikasida turish qoidalarini buzganlik uchun ma’muriy javobgarlikka tortilmaydi.»"
+  },
+  {
+   "id": 2390,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 20-moddasi (fuqaro va davlatning o‘zaro munosabati) bo‘yicha XATO fikrlarni topish shakliga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 20-moddasi) Fuqaro, inson va davlat o‘rtasidagi munosabatlarga oid quyidagi fikrlardan qaysilari XATO?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) O‘zbekiston fuqarosi va davlat bir-biriga nisbatan o‘zaro huquq va majburiyatlar bilan bog‘liqdir",
+      "2) insonni Konstitutsiya va qonunlarda mustahkamlangan huquq va erkinliklaridan sud qarorisiz mahrum etishga hech kim haqli emas",
+      "3) inson bilan davlat organlarining munosabatlarida qonunchilikdagi ziddiyatlar va noaniqliklar davlat organi foydasiga talqin etiladi",
+      "4) davlat organlari insonga nisbatan qo‘llaydigan huquqiy ta’sir choralari mutanosiblik prinsipiga asoslanishi kerak",
+      "5) insonning huquq va erkinliklari faqat ularni amalga oshirish tartibini belgilovchi qonun qabul qilinganidan keyin amal qiladi"
+     ],
+     "options": [
+      "1, 4",
+      "2, 5",
+      "3, 4",
+      "3, 5"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "20-modda: «O‘zbekiston Respublikasi fuqarosi va davlat bir-biriga nisbatan o‘zaro huquq va majburiyatlar bilan bog‘liqdir»; «Insonning huquq va erkinliklari bevosita amal qiladi»; huquqiy ta’sir choralari «mutanosiblik prinsipiga asoslanishi … kerak»; «Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi». 3-fikr xato: talqin inson foydasiga. 5-fikr xato: huquqlar bevosita amal qiladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 20-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 20-modda: «Inson bilan davlat organlarining o‘zaro munosabatlarida yuzaga keladigan qonunchilikdagi barcha ziddiyatlar va noaniqliklar inson foydasiga talqin etiladi.»"
+  },
+  {
+   "id": 2415,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Konstitutsiyaning 69 va 70-moddalari (fuqarolik jamiyati institutlari, jamoat birlashmalari) bo‘yicha raqamlangan fikrlarga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 69 va 70-moddalari) Fuqarolik jamiyati institutlariga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari, ommaviy axborot vositalari fuqarolik jamiyatining asosini tashkil etadi",
+      "2) fuqarolik jamiyati institutlarining faoliyati qonunga muvofiq amalga oshiriladi",
+      "3) kasaba uyushmalari va siyosiy partiyalar jamoat birlashmalari sifatida e’tirof etiladi",
+      "4) jamoat birlashmasini tarqatib yuborish Adliya vazirligining qarori bilan amalga oshirilishi mumkin",
+      "5) jamoat birlashmasining faoliyatini cheklab qo‘yish prokurorning taqdimnomasi asosida, sud qarorisiz amalga oshiriladi"
+     ],
+     "options": [
+      "2, 4, 5",
+      "1, 3, 4",
+      "1, 2, 5",
+      "1, 2, 3"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "69-modda: «Fuqarolik jamiyati institutlari, shu jumladan jamoat birlashmalari va boshqa nodavlat notijorat tashkilotlari, fuqarolarning o‘zini o‘zi boshqarish organlari, ommaviy axborot vositalari fuqarolik jamiyatining asosini tashkil etadi»; faoliyati qonunga muvofiq amalga oshiriladi. 70-modda: kasaba uyushmalari, siyosiy partiyalar … jamoat birlashmalari sifatida e’tirof etiladi; «Jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qo‘yish faqat sud qarori asosidagina amalga oshiriladi». 4 va 5-fikrlar shu qoidaga zid.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 69, 70-moddalar · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 70-modda: «Jamoat birlashmalarini tarqatib yuborish, ularning faoliyatini taqiqlab yoki cheklab qo‘yish faqat sud qarori asosidagina amalga oshiriladi.»"
+  },
+  {
+   "id": 2430,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Fuqarolik to‘g‘risidagi Qonunning 3-moddasidagi asosiy tushunchalar bo‘yicha moslashtirish savoliga aylantirildi (2122-savoldagi «chet davlat fuqarosi» ta’rifi takrorlanmaydi).",
+   "new": {
+    "type": "matching",
+    "stem": "(“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi O‘zbekiston Respublikasi Qonunining 3-moddasi) Tushunchani uning Qonunda berilgan ta’rifi bilan moslashtiring.",
+    "context": null,
+    "payload": {
+     "left": [
+      "Fuqaroligi bo‘lmagan shaxs",
+      "Bola",
+      "Yashash guvohnomasi",
+      "Fuqarolikning o‘zgarishi",
+      "Yashash"
+     ],
+     "right": [
+      "O‘zbekiston Respublikasining fuqaroligini olish yoki tugatish",
+      "Shaxsning O‘zbekiston hududida yoki uning tashqarisida qonuniy asosda turishi",
+      "O‘zbekiston hududida doimiy yashab turgan, O‘zbekiston fuqarosi bo‘lmagan va chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs",
+      "O‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs",
+      "Chet davlat fuqarosining yoki apatridning shaxsini tasdiqlaydigan, doimiy yashashga ruxsat etilganligining tasdig‘i sifatida berilgan hujjat"
+     ]
+    },
+    "answer": {
+     "map": [
+      2,
+      3,
+      4,
+      0,
+      1
+     ]
+    },
+    "explanation": "3-modda: «fuqaroligi bo‘lmagan shaxs — O‘zbekiston Respublikasi hududida doimiy yashab turgan, O‘zbekiston Respublikasining fuqarosi bo‘lmagan va o‘zining chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs»; «bola — o‘n sakkiz yoshga to‘lgunga (voyaga yetgunga) qadar bo‘lgan shaxs»; «yashash guvohnomasi — … doimiy yashashga ruxsat etilganligining tasdig‘i sifatida berilgan hujjat»; «fuqarolikning o‘zgarishi — … fuqaroligini olish yoki tugatish»; «yashash — shaxsning … hududida yoki uning tashqarisida qonuniy asosda turishi». Apatridni chet davlat fuqarosidan ajratuvchi belgi — boshqa davlat fuqaroligiga mansublik dalilining yo‘qligi.",
+    "source_note": "“O‘zbekiston Respublikasining fuqaroligi to‘g‘risida”gi Qonun, 3-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/4761984 3-modda: «fuqaroligi bo‘lmagan shaxs — O‘zbekiston Respublikasi hududida doimiy yashab turgan, O‘zbekiston Respublikasining fuqarosi bo‘lmagan va o‘zining chet davlat fuqaroligiga mansubligiga doir dalilga ega bo‘lmagan shaxs»"
+  },
+  {
+   "id": 2431,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Jinoyat kodeksi Maxsus qismining uchinchi bo‘limi tarkibi bo‘yicha raqamlangan fikrlarga aylantirildi; chalg‘ituvchilar boshqa bo‘limlardagi moddalardan olindi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Jinoyat kodeksining Maxsus qismi uchinchi bo‘limi — «Iqtisodiyot sohasidagi jinoyatlar») Quyidagi moddalardan qaysilari shu bo‘limga kiradi?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) 182-modda. Bojxona to‘g‘risidagi qonunchilikni buzish",
+      "2) 210-modda. Pora olish",
+      "3) 184-modda. Soliqlarni yoki yig‘imlarni to‘lashdan bo‘yin tovlash",
+      "4) 277-modda. Bezorilik",
+      "5) 176-modda. Qalbaki pul, aksiz markasi yoki qimmatli qog‘ozlar yasash, ularni o‘tkazish"
+     ],
+     "options": [
+      "1, 2, 3",
+      "1, 3, 5",
+      "2, 4, 5",
+      "3, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 1
+    },
+    "explanation": "Uchinchi bo‘lim («Iqtisodiyot sohasidagi jinoyatlar») X–XIII1-boblarni o‘z ichiga oladi; XII bob «Iqtisodiyot asoslariga qarshi jinoyatlar»ga 176 (qalbaki pul), 182 (bojxona qonunchiligini buzish) va 184-moddalar (soliqdan bo‘yin tovlash) kiradi. 210-modda (pora olish) — beshinchi bo‘lim («Hokimiyat, boshqaruv va jamoat birlashmalari organlarining faoliyat tartibiga qarshi jinoyatlar»), 277-modda (bezorilik) — oltinchi bo‘lim (jamoat tartibiga qarshi jinoyatlar).",
+    "source_note": "O‘zbekiston Respublikasi Jinoyat kodeksi, Maxsus qism, uchinchi bo‘lim (164–192-moddalar) · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/111457 Maxsus qism: «UCHINCHI BO‘LIM. IQTISODIYOT SOHASIDAGI JINOYATLAR … XII bob. Iqtisodiyot asoslariga qarshi jinoyatlar: 176, 177, 182, 184-moddalar»; «BESHINCHI BO‘LIM … 210-modda. Pora olish»."
+  },
+  {
+   "id": 2436,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; «Prezident — davlat boshlig‘i» (105-modda) oddiy faktidan Konstitutsiyaning 106-moddasi (nomzodga talablar) bo‘yicha kazusga aylantirildi.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 106-moddasi) Davlat tilini yaxshi biladigan 38 yoshli O‘zbekiston fuqarosi Sardor 12 yil xorijda ishlagan, saylovdan 7 yil oldin qaytib, shu vaqtdan beri O‘zbekistonda muqim yashamoqda. Konstitutsiyaga ko‘ra u Prezident lavozimiga saylanishi mumkinmi?",
+    "context": null,
+    "payload": {
+     "options": [
+      "Ha — yosh talabi 35 yosh, muqim yashash muddati esa 5 yil",
+      "Ha — Konstitutsiyada muqim yashash muddatiga oid talab yo‘q",
+      "Yo‘q — Prezident lavozimiga 40 yoshdan kichik bo‘lmagan fuqaro saylanadi",
+      "Yo‘q — bevosita saylovgacha kamida 10 yil muqim yashash talab etiladi"
+     ]
+    },
+    "answer": {
+     "index": 3
+    },
+    "explanation": "106-modda: «Prezidenti lavozimiga o‘ttiz besh yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan, bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan … fuqarosi saylanishi mumkin». Sardor yosh va til talabiga javob beradi, lekin muqim yashash muddati 7 yil. 5 yillik muddat — deputat va senatorlar uchun (92-modda). Yosh chegarasi 40 emas, 35 yosh.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 106-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/6445145 106-modda: «…o‘ttiz besh yoshdan kichik bo‘lmagan, davlat tilini yaxshi biladigan, bevosita saylovgacha kamida 10 yil O‘zbekiston hududida muqim yashayotgan … fuqarosi saylanishi mumkin.»"
+  },
+  {
+   "id": 2439,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; etimologiya savoli Konstitutsiyaning 13-moddasi (demokratiya asoslari) matni bo‘yicha «Nuqtalar o‘rniga» savoliga aylantirildi.",
+   "new": {
+    "type": "fill_blank",
+    "stem": "(O‘zbekiston Respublikasi Konstitutsiyasining 13-moddasi) «O‘zbekiston Respublikasida demokratiya ___ prinsiplarga asoslanadi, ularga ko‘ra inson, uning hayoti, erkinligi, sha’ni, qadr-qimmati va boshqa ajralmas huquqlari oliy qadriyat hisoblanadi».",
+    "context": null,
+    "payload": {
+     "options": [
+      "milliy",
+      "konstitutsiyaviy",
+      "umuminsoniy",
+      "xalqaro huquqiy"
+     ]
+    },
+    "answer": {
+     "index": 2
+    },
+    "explanation": "13-modda: «O‘zbekiston Respublikasida demokratiya umuminsoniy prinsiplarga asoslanadi, ularga ko‘ra inson, uning hayoti, erkinligi, sha’ni, qadr-qimmati va boshqa ajralmas huquqlari oliy qadriyat hisoblanadi». Ikkinchi qismga ko‘ra demokratik huquq va erkinliklar Konstitutsiya va qonunlar bilan himoya qilinadi. «Xalqaro huquqning umume’tirof etilgan normalari» iborasi 19-moddada inson huquqlariga nisbatan ishlatiladi.",
+    "source_note": "O‘zbekiston Respublikasi Konstitutsiyasi, 13-modda · 01.10.2026 holatiga",
+    "difficulty": 2
+   },
+   "evidence": "lex.uz/docs/6445145 13-modda: «O‘zbekiston Respublikasida demokratiya umuminsoniy prinsiplarga asoslanadi…»"
+  },
+  {
+   "id": 2440,
+   "action": "rewrite",
+   "reason": "Darslik (nazariy) savoli, manba qavsi va qonun moddasi yo‘q edi; Budjet kodeksining 152-moddasi (davlat tomonidan mablag‘ jalb qilish maqsadlari) bo‘yicha raqamlangan fikrlarga aylantirildi; 2288-savol 153-moddaga ko‘chirilgan.",
+   "new": {
+    "type": "single",
+    "stem": "(O‘zbekiston Respublikasi Budjet kodeksining 152-moddasi) Davlat tomonidan mablag‘ jalb qilishga oid quyidagi fikrlardan qaysilari TO‘G‘RI?",
+    "context": null,
+    "payload": {
+     "statements": [
+      "1) davlat tomonidan mablag‘ jalb qilish to‘lov balansini qo‘llab-quvvatlash uchun ham amalga oshiriladi",
+      "2) davlat qarzini qayta moliyalashtirish uchun mablag‘ jalb qilinishi mumkin",
+      "3) davlat tomonidan jalb qilingan mablag‘lar tegishli budjetlar daromadlarini shakllantirish manbalari hisoblanadi",
+      "4) davlat tomonidan mablag‘ jalb qilish birinchi navbatda Davlat budjetining taqchilligini qoplash uchun amalga oshiriladi",
+      "5) davlat tomonidan mablag‘ jalb qilish faqat chet el manbalaridan mablag‘ jalb qilishdan iborat"
+     ],
+     "options": [
+      "1, 2, 4",
+      "2, 3, 5",
+      "1, 3, 4",
+      "1, 4, 5"
+     ]
+    },
+    "answer": {
+     "index": 0
+    },
+    "explanation": "152-modda: «Davlat tomonidan mablag‘ jalb qilish ichki va xorijdan mablag‘ jalb qilishdan iborat»; u budjet taqchilligini qoplash, ijtimoiy va infratuzilma loyihalarini moliyalashtirish, «davlat qarzini qayta moliyalashtirish», … «to‘lov balansini qo‘llab-quvvatlash uchun amalga oshiriladi»; «birinchi navbatda … Davlat budjetining taqchilligini qoplash uchun amalga oshiriladi»; «jalb qilingan mablag‘lar tegishli budjetlar va davlat maqsadli jamg‘armalarining daromadlarini shakllantirish manbalari hisoblanmaydi». 3 va 5-fikrlar xato.",
+    "source_note": "O‘zbekiston Respublikasi Budjet kodeksi, 152-modda · 01.10.2026 holatiga",
+    "difficulty": 3
+   },
+   "evidence": "lex.uz/docs/2304138 152-modda: «Davlat tomonidan jalb qilingan mablag‘lar tegishli budjetlar va davlat maqsadli jamg‘armalarining daromadlarini shakllantirish manbalari hisoblanmaydi.»"
+  }
+ ]
+}
