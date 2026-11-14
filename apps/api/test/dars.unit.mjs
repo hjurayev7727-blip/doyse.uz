@@ -1,5 +1,5 @@
 // Ustoz studiyasi — sof mantiq (serversiz): node --import ./test/_cfstub.mjs test/dars.unit.mjs
-import { cleanSg, cleanLes, cleanTags, mergeRows, accOf, minOf, roomOfCls, roomOfGr, SG_MAX } from '../src/dars.mjs';
+import { cleanSg, cleanLes, cleanTags, mergeRows, accOf, minOf, roomOfCls, roomOfGr, attCols, cleanAtt, SG_MAX } from '../src/dars.mjs';
 let pass = 0; const fails = [];
 const ok = (c, m, x) => (c ? pass++ : fails.push(`${m} :: ${JSON.stringify(x)?.slice(0, 200)}`));
 
@@ -33,6 +33,11 @@ ok(R1.cols.length === 3 && R1.cols[0].t === 'v' && R1.cols[0].open === 1 && R1.c
 const R2 = roomOfGr('104', { dates: [{ d: '2026-11-10', mnom: 'Zaruriy mudofaa' }, { d: '2026-11-11', mnom: '', lec: 1 }, { d: '2026-11-12', mnom: 'Vazifa', task: 'gt' }], rows: [{ name: 'Aziza', cells: [{ p: 1, s: 77.6 }, { p: 1 }, { p: 0 }], avg: 77.6 }, { name: 'Bek', cells: [{ p: 0 }, { p: 0 }, { p: 1, s: 40 }], avg: null }] });
 ok(R2.uni === 1 && R2.nom === '104-guruh' && R2.cols.map(c => c.t).join('') === 'dmv' && R2.cols[1].title === 'Maʼruza' && R2.rows[0].c.join() === '78,-1,' && R2.rows[0].avg === 78 && R2.rows[1].avg === null, 'universitet guruhi xonasi', R2);
 ok(roomOfGr('x', {}).rows.length === 0, 'bo\'sh jurnal');
+// 15.11: telefonsiz dars davomati — jurnalga 'k' ustuni
+const R3 = attCols(R2, { '2026-11-15': ['aziza', 'Begona'], '2026-11-14': [] });
+ok(R3.cols.length === 5 && R3.cols[3].t === 'k' && R3.cols[3].d === '2026-11-14' && R3.rows[0].c.slice(3).join() === ',-1' && R3.rows[1].c.slice(3).join() === ',' && R3.rows[0].avg === 78 && R2.cols.length === 3, 'davomat ustunlari: sana tartibida, ism registrsiz, o\'rtachaga ta\'sir qilmaydi', R3);
+ok(attCols(R2, null).cols.length === 3, 'davomat yo\'q — jurnal o\'zgarmaydi');
+ok(cleanAtt([' Ali ', 'Ali', '', 5, 'x'.repeat(90)]).join('|') === 'Ali|5|' + 'x'.repeat(60) && cleanAtt('x').length === 0, 'davomat ismlari: takrorsiz, 60 belgigacha');
 
 console.log(fails.length ? `❌ ${fails.length} ta yiqildi\n` + fails.join('\n') : `✅ dars.unit: ${pass} ta tekshiruv o'tdi`);
 process.exit(fails.length ? 1 : 0);

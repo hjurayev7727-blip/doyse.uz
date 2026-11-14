@@ -154,6 +154,7 @@ function home() {
     (r ? `<small>${r.n} kishi · aniqlik ${r.acc}%</small>${bar(r.acc)}` : `<small>${l.sg.length} bosqich · ${total(l)} daqiqa</small>`) + '</span></button>'; };
   return `<div class="stu${DRAWN++ ? ' stu-still' : ''}">${lv && lv !== t ? `<div class="stu-onair">${chip('Davom etmoqda', 'live')}<b>${esc(lv.nm)}</b><a class="stu-b stu-sm" href="#/ustoz/efir/${lv.id}">Doskaga qaytish</a></div>` : ''}
 <section class="stu-first">${flow}<div class="stu-hero"><div class="stu-card stu-les0">${card}</div>${board(t)}</div></section>
+<section><div class="stu-sh"><h2>Telefonsiz dars</h2></div>${window.TLF.tiles()}</section>
 <section><div class="stu-sh"><h2>Darslarim</h2>${B('', act('new'), `${I(IC.plus)}Yangi dars`)}</div><div class="stu-row">${L.map(les).join('')}<button class="stu-card stu-lc stu-new" ${act('new')}><span class="stu-plus">${I(IC.plus, 32)}</span><b>Yangi dars</b><small>Mavzu → tayyor tasma</small></button></div></section>
 <section><div class="stu-sh"><h2>Kutubxona</h2></div>${bank()}<div class="stu-tabs">${SH.map((x, i) => tab(x, i === SHELF, act('shelf', i))).join('')}</div>${shelf()}</section>
 <section><div class="stu-sh"><h2>Natijalar</h2></div><div class="stu-res"><div>${natList()}</div>${podium()}</div></section>
@@ -178,7 +179,7 @@ function room(u) {
   if (!R || R.ld) { rmLoad(id); return `${hd()}<p class="stu-mu">Yuklanmoqda…</p></div>`; }
   if (R.err) return `${hd()}<p class="stu-mu">${ERR[R.err] || 'Guruh ochilmadi.'}</p></div>`;
   const openJ = R.cols.map((x, j) => (x.t === 'v' && x.open ? j : -1)).filter(j => j >= 0), sc = R.rows.map(r => r.avg).filter(v => v != null), avg = sc.length ? Math.round(sc.reduce((a, b) => a + b, 0) / sc.length) : null, g = esc(id.slice(2));
-  const tools = [B('sm wh', act('tasks', id), 'Vazifalar'), ...(c.uni ? [B('sm wh', act('invite', id), 'Havola va QR'), B('sm wh', act('msg', id), 'Xabar'), `<button class="stu-b stu-sm stu-wh" data-s8g="${g}" data-t="topshiriq">Nazorat</button>`]
+  const tools = [window.TLF.tools(id), B('sm wh', act('tasks', id), 'Vazifalar'), ...(c.uni ? [B('sm wh', act('invite', id), 'Havola va QR'), B('sm wh', act('msg', id), 'Xabar'), `<button class="stu-b stu-sm stu-wh" data-s8g="${g}" data-t="topshiriq">Nazorat</button>`]
     : [`<button class="stu-b stu-sm stu-wh" data-c7cp="${esc(c.kod)}">Havola</button><button class="stu-b stu-sm stu-wh" data-c7qr="${esc(c.kod)}">QR</button><button class="stu-b stu-sm stu-wh" data-c7on="${g}" data-v="0">Sinfni yopish</button>`])].join('');
   return `${hd(`${chip(c.uni ? 'Universitet guruhi' : fanOf8(c.fan), c.uni ? 'uni' : '')}<span class="stu-sp"></span>${B('wh', act('hw', id), `${I(IC.uy)}Vazifa berish`)}${B('', act('quick', c.tag), `${I(IC.bolt)}Tezkor oʻyin`)}`)}
 <div class="stu-room"><div class="stu-brd">${R.rows.length} talaba${avg == null ? '' : ` · oʻrtacha ${avg} ball`}<small>${R.cols.length} ta dars va vazifa · oxirgi 90 kun</small></div>
@@ -186,7 +187,7 @@ function room(u) {
 <div class="stu-leg"><span><i style="background:#1E9E57"></i>70 va undan yuqori</span><span><i style="background:#F5B400"></i>50–69</span><span><i style="background:#E5484D"></i>50 dan past</span><span><i style="background:#3B82F6"></i>ochiq vazifa topshirilmagan</span></div>
 <div class="stu-tools">${tools}</div>
 <section><div class="stu-sh"><h2>Jurnal</h2>${B('wh sm', act('reload', id), 'Yangilash')}${B('wh sm', act('csv', id), `${I(IC.csv, 16)}CSV`)}</div>
-${R.cols.length ? `<div class="stu-hm"><table><tr><th class="stu-l">Talaba</th>${R.cols.map(x => `<th title="${esc(x.title)}">${x.t === 'v' ? 'Vazifa' : x.t === 'm' ? 'Maʼruza' : 'Dars'}<br>${colD(x)}</th>`).join('')}<th>Oʻrtacha</th></tr>${R.rows.map((r, i) => `<tr><td class="stu-l">${esc(r.name)}</td>${r.c.map((v, j) => { const h = heat(v); return `<td class="stu-c" style="background:${h[0]}" ${act('cell', `${id}|${i}|${j}`)}>${h[1]}</td>`; }).join('')}<td class="stu-c stu-av" style="background:${heat(r.avg)[0]}">${r.avg ?? ''}</td></tr>`).join('')}</table></div>` : '<p class="stu-mu">Jurnal hali boʻsh.</p>'}</section></div>`;
+${R.cols.length ? `<div class="stu-hm"><table><tr><th class="stu-l">Talaba</th>${R.cols.map(x => `<th title="${esc(x.title)}">${x.t === 'v' ? 'Vazifa' : x.t === 'm' ? 'Maʼruza' : x.t === 'k' ? 'Davomat' : 'Dars'}<br>${colD(x)}</th>`).join('')}<th>Oʻrtacha</th></tr>${R.rows.map((r, i) => `<tr><td class="stu-l">${esc(r.name)}</td>${r.c.map((v, j) => { const h = heat(v); return `<td class="stu-c" style="background:${h[0]}" ${act('cell', `${id}|${i}|${j}`)}>${h[1]}</td>`; }).join('')}<td class="stu-c stu-av" style="background:${heat(r.avg)[0]}">${r.avg ?? ''}</td></tr>`).join('')}</table></div>` : '<p class="stu-mu">Jurnal hali boʻsh.</p>'}</section></div>`;
 }
 
 /* ----- oynalar ----- */
@@ -364,6 +365,8 @@ V.ustoz = a => { const k = a?.[1];
 document.addEventListener('click', e => { const a = e.target.closest('header.tb .nv4 .rb4.cur4'); if (!a || innerWidth > 520) return; const n = a.closest('.nv4'); if (n.classList.contains('stu-open')) return; e.preventDefault(); n.classList.add('stu-open'); }, true);
 document.addEventListener('click', e => { if (e.target.closest('[data-logout]')) { DR = null; RUNS = null; RM = {}; EF = null; SELL = null; } }, true);
 // 14.11 (8-poll): namuna rejimi (ustozk.js) — ustoz bo'lmaganga studiya namuna ma'lumot bilan chiziladi; holat shu blok ichida, shuning uchun ko'prik
-window.STU14 = { tpl: set => [fit(set, TPL.toliq()), TPL.maruza(), TPL.nazorat()], on: d => { DR = d.dr; RUNS = d.runs; RM = d.rm; },
+// cls / room / reroom — telefonsiz dars (tlf.js): guruhlar, guruh ro'yxati, davomatdan keyin jurnalni yangilash
+window.STU14 = { cls: clsAll, room: id => (RM[id]?.rows ? Promise.resolve(RM[id]) : api({ a: 'web.dars.room', token: SES, c: id }).then(r => (r.ok ? (RM[id] = r.room) : null))), reroom: id => { delete RM[id]; if (on(/^#\/ustoz\/xona/)) rmLoad(id, 1); },
+  tpl: set => [fit(set, TPL.toliq()), TPL.maruza(), TPL.nazorat()], on: d => { DR = d.dr; RUNS = d.runs; RM = d.rm; },
   off: d => { if (DR === d.dr) { DR = null; RUNS = null; RM = {}; SELL = null; } }, draw: (k, id) => (k === 'dars' && id ? editor(id) : k === 'xona' && id ? room(id) : home()) };
 }

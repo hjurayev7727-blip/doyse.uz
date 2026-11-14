@@ -49,6 +49,13 @@ export function roomOfCls(c, J) {
   const cols = [...J.tasks.map(t => ({ t: 'v', id: t.id, title: t.title, d: t.until, open: t.until > now() ? 1 : 0 })), ...J.lives.map(l => ({ t: 'd', title: l.title, d: l.ts }))];
   return { nom: c.nom, fan: c.fan, uni: 0, kod: c.kod, cols, rows: J.rows.map(r => ({ tg: r.tg, name: r.name, c: [...r.t, ...r.l], avg: r.avg })) };
 }
+// davomat (15.11, telefonsiz dars): kv dratt_<tg>_<sinf> { 'YYYY-MM-DD': [ism] }, oxirgi ATT_DAYS kun; jurnalga 'k' ustuni bo'lib qo'shiladi (ism bo'yicha)
+export const ATT_DAYS = 40;
+export const cleanAtt = L => [...new Set((Array.isArray(L) ? L : []).map(x => str(x, 60)).filter(Boolean))].slice(0, 200);
+export function attCols(R, A) {
+  const D = Object.keys(A || {}).sort(), key = n => String(n).toLowerCase();
+  return { ...R, cols: [...R.cols, ...D.map(d => ({ t: 'k', title: 'Davomat', d }))], rows: R.rows.map(r => ({ ...r, c: [...r.c, ...D.map(d => (A[d].some(n => key(n) === key(r.name)) ? -1 : null))] })) };
+}
 export function roomOfGr(g, J) {
   const cols = (J.dates || []).map(h => ({ t: h.task ? 'v' : h.lec ? 'm' : 'd', title: h.mnom || (h.lec ? 'Maʼruza' : 'Seminar'), d: h.d }));
   return { nom: g + '-guruh', fan: '', uni: 1, cols, rows: (J.rows || []).map(r => ({ name: r.name, c: r.cells.map(x => (x.s != null ? Math.round(x.s) : x.p ? -1 : null)), avg: r.avg == null ? null : Math.round(r.avg) })) };
@@ -144,8 +151,16 @@ export const PUBLIC_DARS = {
     const r = await me(S, b); if (r.err) return r;
     const c = String(b.c || ''), k = 'drsj_' + r.s.tg + '_' + c, old = b.force ? null : await S.get(k); if (old && now() - old.ts < 600e3) return { ok: 1, room: old.R };
     const x = await clsOf(S, r, c); if (!x) return { err: 'role' };
-    const R = x.cls ? roomOfCls(x.cls, await clsJournal(S, x.cls)) : roomOfGr(x.g, await grJournal(S, x.g, dayTK(now() - 90 * DAY), dayTK()));
+    const R = attCols(x.cls ? roomOfCls(x.cls, await clsJournal(S, x.cls)) : roomOfGr(x.g, await grJournal(S, x.g, dayTK(now() - 90 * DAY), dayTK())), await S.get('dratt_' + r.s.tg + '_' + c));
     R.id = c; await S.set(k, { ts: now(), R }); return { ok: 1, room: R };
+  },
+  // bugungi davomat: doskada talaba o'z ismini bosadi (tlf.js); qayta yozilsa — shu kun almashtiriladi
+  async 'web.dars.att'(S, b) {
+    const r = await me(S, b); if (r.err) return r;
+    const c = String(b.c || ''); if (!(await clsOf(S, r, c))) return { err: 'role' };
+    const k = 'dratt_' + r.s.tg + '_' + c, A = (await S.get(k)) || {}, d = dayTK(); A[d] = cleanAtt(b.names);
+    for (const old of Object.keys(A).sort().slice(0, -ATT_DAYS)) delete A[old];
+    await S.set(k, A); await S.del('drsj_' + r.s.tg + '_' + c); return { ok: 1, n: A[d].length, d };
   },
   // AI ssenariy yig'adi: limit va byudjet — web.ug.ai bilan bitta hisob (aiu_, aib_)
   async 'web.dars.ai'(S, b) {
