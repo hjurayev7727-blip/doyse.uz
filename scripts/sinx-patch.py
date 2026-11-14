@@ -52,6 +52,7 @@ for p in sorted((A / 'test').glob('*.mjs')):
     t = p.read_text(); t2 = t.replace("'../site/", "'../../web/site/").replace("'../dizayn/", "'../../web/dizayn/")
     if t2 != t: p.write_text(t2); c += 1
 assert c >= 5, f"test: {c} ta fayl o'zgardi, kamida 5 kutilgan"
+rep(A / 'test/devserver.mjs', "new URL('../site', import.meta.url)", "new URL('../../web/site', import.meta.url)")   # lokal sayt serveri
 rep(A / 'test/o3mini.unit.mjs', "['site/oyin3core.js', 'site/o3mini.js']", "['../web/site/oyin3core.js', '../web/site/o3mini.js']")
 rep(A / 'test/retain.test.mjs', "path.join(ROOT, 'site/diploma.html')", "path.join(ROOT, '../web/site/diploma.html')")
 
