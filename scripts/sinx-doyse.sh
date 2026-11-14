@@ -4,6 +4,9 @@
 # Deploy monorepoga ko'chguncha ishlatiladi; ko'chgandan keyin — kerak emas. Yurgizish: sh scripts/sinx-doyse.sh [ref]
 set -e
 cd "$(dirname "$0")/.."
+# 14.11: eski repo deployi yopildi, yangi ish shu repoda (apps/web, apps/api). Bu skript ularni eski repo nusxasi bilan
+# USTIDAN YOZADI — yangi o'zgarishlar yo'qoladi. Faqat eski repoda qolgan ishni olib kelish kerak bo'lsa va farqni ko'rib chiqib:
+[ "$SINX_MAJBURIY" = 1 ] || { echo "❌ Yopilgan: eski repo endi manba emas. Majburan (yangi o'zgarishlar ustidan yoziladi!): SINX_MAJBURIY=1 sh scripts/sinx-doyse.sh"; exit 1; }
 SRC="${DOYSE_SRC:-/Users/sultan/CLAUDE AI/AI STARTUPS/DOYSE/AKTIV/_doyse_prod19}"
 REF="${1:-main}"
 T=$(mktemp -d "${TMPDIR:-/tmp}/sinx.XXXXXX"); trap 'rm -rf "$T"' EXIT
