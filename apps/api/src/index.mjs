@@ -246,7 +246,8 @@ const app = {
         // 05.10 kech — rasmiy jurnallar bo'yicha tuzatish (bir marta)
         try { if (env.APP_URL === 'https://doyse.uz' && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'fix_v3'").first())) await fixV3(S, false); } catch (e) { console.error('fix_v3', e?.stack || e); await logErr(S, 'fix_v3', e); }
         // v32: bot menyusi — faqat «DOYSE» (buyruqlar o'chiriladi, tavsif yangilanadi) — bir marta
-        try { if (env.BOT_TOKEN && env.TG_SECRET && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'bot_v32'").first())) { const r = await ADMIN_TG['tg.setup'](S, {}); await S.set('bot_v32', { t: Date.now(), ok: r.ok || 0 }); } } catch (e) { console.error('bot_v32', e?.stack || e); }
+        // 16.11 (bot_v6): umumiy menyu tugmasi v32 da doyse.uz/talaba ga o'rnatilgan edi — qayta: miniUrl (mini.doyse.uz)
+        try { if (env.BOT_TOKEN && env.TG_SECRET && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'bot_v6'").first())) { const r = await ADMIN_TG['tg.setup'](S, {}); await S.set('bot_v6', { t: Date.now(), ok: r.ok || 0 }); } } catch (e) { console.error('bot_v6', e?.stack || e); }
         // v22 (09.10): admin/ustoz chatlaridagi «SHTAB» chap tugmasi → hammaga «DOYSE» (rolga qarab panel yoki talaba ilovasi) — bir marta
         try { if (env.BOT_TOKEN && !(await S.db.prepare("SELECT 1 FROM kv WHERE k = 'mb_v22'").first())) {
           const { results } = await S.db.prepare("SELECT tg FROM tg_user WHERE r IN ('t', 'w') AND blocked = 0").all();
