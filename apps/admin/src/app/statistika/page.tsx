@@ -64,12 +64,12 @@ const STC: Record<string, string> = { faol: "c-ok", sust: "c-warn", nofaol: "c-b
 async function Faollik({ g }: { g: string }) {
   return (
     <>
-      <ListCard title={`Faollik hisoboti · ${grName(g)}`} side="doyse" a="act.report" p={{ gr: g }} empty="Ma'lumot yo'q."
+      <ListCard title={`Faollik hisoboti · ${grName(g)}`} side="doyse" a="act.report" p={{ gr: g }} pick={(x) => rowsOf(x, "rows")} empty="Ma'lumot yo'q."
         cols={[{ k: "name", t: "Talaba", v: (r) => (r.tg ? <Link href={`/odam/${s(r.tg)}`}>{s(r.name)}</Link> : s(r.name)) }, { k: "team", t: "Jamoa" }, { k: "rate", t: "Davomat", num: true, v: (r) => `${s(r.att)}/${s(r.total)} (${s(r.rate)}%)` },
           { k: "semAvg", t: "Seminar o'rtacha", num: true }, { k: "acc", t: "Mashq aniqligi", num: true, v: (r) => (r.acc == null ? "—" : `${s(r.acc)}%`) }, { k: "status", t: "Holat", v: (r) => <span className={`chip ${STC[s(r.status)] ?? ""}`}>{s(r.status)}</span> }]} />
       <ListCard title={`Faol emaslar · ${grName(g)}`} side="doyse" a="act.inactive" p={{ gr: g }} empty="Hamma faol."
         cols={[{ k: "name", t: "Talaba", v: (r) => (r.tg ? <Link href={`/odam/${s(r.tg)}`}>{s(r.name)}</Link> : s(r.name)) }, { k: "team", t: "Jamoa" }, { k: "idle", t: "Kirmagan kun", num: true }, { k: "why", t: "Sabab", v: (r) => ((r.why as string[] | undefined) ?? []).join(", ") }]} />
-      <ListCard title={`Fan natijalari · ${grName(g)}`} side="doyse" a="dhn.report" p={{ gr: g }} limit={40} empty="Natija yo'q."
+      <ListCard title={`Fan natijalari · ${grName(g)}`} side="doyse" a="dhn.report" p={{ gr: g }} pick={(x) => rowsOf(x, "rows")} limit={40} empty="Natija yo'q."
         cols={[{ k: "name", t: "Talaba" }, { k: "n", t: "Javob", num: true }, { k: "acc", t: "Aniqlik %", num: true }, { k: "done", t: "O'zlashtirilgan mavzu", num: true }, { k: "level", t: "Daraja" }]} />
     </>
   );

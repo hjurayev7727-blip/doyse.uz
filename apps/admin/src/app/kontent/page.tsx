@@ -83,7 +83,7 @@ async function Savollar({ q, m, page }: { q?: string; m?: string; page?: string 
         <select name="m" defaultValue={m ?? ""} aria-label="Mavzu"><option value="">Hamma mavzu</option>{MAVZU.map(([k]) => <option key={k} value={k}>{k}</option>)}</select>
         <button type="submit" className="p">Qidirish</button>
       </form>
-      <ListCard title="Savollar banki (Jinoyat huquqi, m01–m15)" side="doyse" a="qz.list" p={{ q, t: m, page: Number(page) || 1, per: 30 }} empty="Savol topilmadi."
+      <ListCard title="Savollar banki (Jinoyat huquqi, m01–m15)" side="doyse" a="qz.list" pick={(x) => rowsOf(x, "items")} p={{ q, t: m, page: Number(page) || 1, per: 30 }} empty="Savol topilmadi."
         note="1-variant — to'g'ri javob. O'zgartirilgan savolni «Aslga qaytarish» bilan qaytarish mumkin."
         top={[{ side: "doyse", a: "qz.save", label: "Yangi savol", kind: "p", title: "Yangi savol", danger: XAVF.yoz, fields: qFields(null), after: { mavzu: "{t}", savol: "{q}", togri: "{o.0}" } }]}
         cols={[{ k: "t", t: "Mavzu" }, { k: "q", t: "Savol", v: (r) => s(r.q).slice(0, 140) }, { k: "st", t: "Holat", v: (r) => (r.st ? <span className="chip c-info">{r.st === "new" ? "yangi" : r.st === "edit" ? "tahrirlangan" : "yashirin"}</span> : "—") }]}
