@@ -8,12 +8,19 @@ export type Story = { emoji: string; label: string; title: string; body: string;
 const tg = () => (window as unknown as { Telegram?: { WebApp?: { openTelegramLink?: (u: string) => void } } }).Telegram?.WebApp;
 
 export function Stories({ items }: { items: Story[] }) {
-  const [open, setOpen] = useState<number | null>(null);
+  const [open, setOpenRaw] = useState<number | null>(null);
   const [seen, setSeen] = useState<number[]>([]);
+  const setOpen = (i: number | null) => {
+    setOpenRaw(i);
+    if (i != null) setSeen((s) => (s.includes(i) ? s : [...s, i]));
+  };
   useEffect(() => {
     if (open == null) return;
-    setSeen((s) => (s.includes(open) ? s : [...s, open]));
-    const t = window.setTimeout(() => setOpen((i) => (i != null && i + 1 < items.length ? i + 1 : null)), 5000);
+    const t = window.setTimeout(() => {
+      const n = open + 1 < items.length ? open + 1 : null;
+      setOpenRaw(n);
+      if (n != null) setSeen((s) => (s.includes(n) ? s : [...s, n]));
+    }, 5000);
     return () => window.clearTimeout(t);
   }, [open, items.length]);
   if (!items.length) return null;
@@ -50,16 +57,16 @@ export function Stories({ items }: { items: Story[] }) {
 export function Countdown({ to }: { to: string }) {
   const [now, setNow] = useState<number | null>(null);
   useEffect(() => {
-    setNow(Date.now());
     const t = window.setInterval(() => setNow(Date.now()), 1000);
     return () => window.clearInterval(t);
   }, []);
   const left = Math.max(0, Math.floor((Date.parse(to) - (now ?? Date.parse(to))) / 1000));
   const d = Math.floor(left / 86400), h = Math.floor((left % 86400) / 3600), m = Math.floor((left % 3600) / 60), s = left % 60;
   const cells = d > 0 ? [[d, "KUN"], [h, "SOAT"], [m, "DAQ"]] : [[h, "SOAT"], [m, "DAQ"], [s, "SON"]];
+  if (now != null && left === 0) return null; // musobaqa boshlangan
   return (
     <div className="cd3" aria-label="Boshlanishiga qolgan vaqt">
-      {cells.map(([v, l]) => <span key={l}><b className="gold">{String(v).padStart(2, "0")}</b><small>{l}</small></span>)}
+      {cells.map(([v, l]) => <span key={l}><b className="gold">{now == null ? "··" : String(v).padStart(2, "0")}</b><small>{l}</small></span>)}
     </div>
   );
 }

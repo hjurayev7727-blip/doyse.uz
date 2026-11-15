@@ -122,7 +122,11 @@ A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
     Guruhsiz: kurs afishasi (qolgan joylar), bepul sinov darsi, 3 qadam.
   - Profil: aylanadigan talaba guvohnomasi, 12 haftalik faollik, daraja o‘lchagichi, liga zinapoyasi, nishonlar javoni, do‘stlar (Duel),
     sozlamalar — rangli plitkalar.
-- Keyingi qadam: kod (`apps/aplus`) → sinov → Telegram’da egasi tasdig‘i → prod.
+- **Kod, 1-bosqich (16.11, main):** `apps/aplus` da v8 — 3 uslub (`html[data-s]`, `src/app/v8.css`), Bosh, Tayyorlov (xarita-yo‘l, slayder:
+  Bepul 10 / Premium 20, serverda ham), savol (ish varag‘i, nuqtali yo‘l, 50/50 va Modda jokerlari), natija (muhr, lenta), DOYSE tabi, Dars, Profil;
+  bepul kunlik limit 20. Bazasi yo‘q bloklar «tez kunda». **2-bosqich (baza kerak):** tanga va do‘kon, seriya muzlatish, do‘stlar/juft seriya/Duel,
+  davomat, dars yozuvlari, dars kodi, ustozga savol, sinov varianti natijasida sertifikat varag‘i; Premium kunlik 40 va VIP — narx DOYSE ichiga ulangach.
+- Keyingi qadam: sinov (aplus-sinov) → Telegram’da egasi tasdig‘i → prod.
 
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
 

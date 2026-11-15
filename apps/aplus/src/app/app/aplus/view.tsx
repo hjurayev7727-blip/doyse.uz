@@ -57,7 +57,7 @@ export function APlusView({ d }: { d: APlusData }) {
           <>
             <h4>{d.contest.title}</h4>
             <span className="sm" style={{ color: "#C9C1B0" }}>{d.contest.when} · hamma bir vaqtda boshlaydi</span>
-            {d.contest.startsAt && Date.parse(d.contest.startsAt) > Date.now() && <Countdown to={d.contest.startsAt} />}
+            {d.contest.startsAt && <Countdown to={d.contest.startsAt} />}
             <Link className="pbtn yl sm2" href={`/app/musobaqa/${d.contest.id}`}>Qatnashaman</Link>
           </>
         ) : (

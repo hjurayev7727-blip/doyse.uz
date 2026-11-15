@@ -12,6 +12,7 @@ import { LiteToggle } from "./lite-toggle";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { profileCode, projectRows, type Projects } from "@/lib/loyihalar";
 import { loadLeague } from "@/lib/league";
+import { serverNow } from "@/lib/dates";
 import { Loyihalar, ProfileId } from "./loyihalar";
 
 export const metadata: Metadata = { title: "Profil" };
@@ -27,7 +28,7 @@ const TG_STATUS: Record<string, { ok: boolean; text: string }> = {
 export default async function ProfilePage({ searchParams }: PageProps<"/app/profil">) {
   const { profile, supabase } = await requireUser();
   // Talaba rejimi — hamma uchun talaba profili (docs/ROLLAR.md #14); xodim ishlari — Ustoz/Admin rejimida
-  const since = new Date(Date.now() - 84 * 86_400_000).toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" });
+  const since = new Date(serverNow() - 84 * 86_400_000).toLocaleDateString("en-CA", { timeZone: "Asia/Tashkent" });
   const [{ data: premium }, { data: allBadges }, { data: mine }, { data: skills }, { data: until }, { data: mock }, { data: usage }, league] = await Promise.all([
     supabase.rpc("is_premium"),
     supabase.from("badges").select("code, title, description, icon").returns<{ code: string; title: string; description: string; icon: string }[]>(),

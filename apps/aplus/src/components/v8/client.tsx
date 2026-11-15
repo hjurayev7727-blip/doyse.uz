@@ -2,7 +2,7 @@
 // v8 mijoz qismlari: kun fakti (↻), yangiliklar banneri (4 s), uslub tanlash.
 import Link from "next/link";
 import type React from "react";
-import { useEffect, useState } from "react";
+import { useEffect, useState, useSyncExternalStore } from "react";
 
 export function FactBox({ facts }: { facts: string[] }) {
   const [i, setI] = useState(0);
@@ -37,13 +37,15 @@ export function NewsBanner({ slides }: { slides: NewsSlide[] }) {
 const STYLES = [["1", "O‘yinsimon", "qalin hoshiya, yirik tugmalar"], ["2", "Sokin premium", "hoshiyasiz, yumshoq soyalar"], ["3", "Avvalgiga yaqin", "gradiyentli kartalar"]] as const;
 
 /** Uslub: localStorage «uslub» + html[data-s] (head-scripts.ts STYLE_SCRIPT birinchi chizilishda o'qiydi) */
+const readStyle = () => document.documentElement.getAttribute("data-s") || "1";
+const onStyle = (cb: () => void) => { window.addEventListener("v8-uslub", cb); return () => window.removeEventListener("v8-uslub", cb); };
+
 export function StylePicker() {
-  const [s, setS] = useState("1");
-  useEffect(() => { setS(document.documentElement.dataset.s || "1"); }, []);
+  const s = useSyncExternalStore(onStyle, readStyle, () => "1");
   const pick = (v: string) => {
-    document.documentElement.dataset.s = v;
+    document.documentElement.setAttribute("data-s", v);
     try { localStorage.setItem("uslub", v); } catch {}
-    setS(v);
+    window.dispatchEvent(new Event("v8-uslub"));
   };
   return (
     <>
