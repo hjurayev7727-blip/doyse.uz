@@ -18,7 +18,8 @@
  --k-sh:rgba(0,0,0,.22);--k-sh2:rgba(0,0,0,.12);--k-wh35:rgba(255,255,255,.35);--k-wh20:rgba(255,255,255,.2)}
 
 /* ---- shriftlar (lokal: Baloo 2/Nunito yo‘q — eng yaqini Bricolage Grotesque + Golos Text; kirill sarlavhada Manrope) ---- */
-@font-face{font-family:'M6 Display';font-weight:600 800;font-display:swap;src:url(fonts/bricolage-latin.woff2?v=1) format('woff2');unicode-range:U+0000-00FF,U+0131,U+02BB-02BC,U+2000-206F,U+20AC,U+2122,U+2212}
+/* «Q» (U+0051) Bricolage da tagiga chizilgandek ko‘rinadi — u faqat zaxira shriftdan olinadi */
+@font-face{font-family:'M6 Display';font-weight:600 800;font-display:swap;src:url(fonts/bricolage-latin.woff2?v=1) format('woff2');unicode-range:U+0000-0050,U+0052-00FF,U+0131,U+02BB-02BC,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:'M6 Display';font-weight:600 800;font-display:swap;src:url(fonts/bricolage-latin-ext.woff2?v=1) format('woff2');unicode-range:U+0100-02BA,U+02BD-02FF,U+1E00-1E9F,U+A720-A7FF}
 @font-face{font-family:'M6 Display';font-weight:600 800;font-display:swap;src:url(fonts/manrope-cyrillic-800-normal.woff2) format('woff2');unicode-range:U+0400-04FF}
 @font-face{font-family:'M6 Text';font-weight:400 800;font-display:swap;src:url(fonts/golos-latin.woff2?v=1) format('woff2');unicode-range:U+0000-00FF,U+0131,U+02BB-02BC,U+2000-206F,U+20AC,U+2122,U+2212}
@@ -113,7 +114,8 @@ body.kob #m6{top:36px}
 .ser .eps i{flex:1;height:5px;border-radius:5px;background:var(--k-wh20)}
 .ser .eps i.on{background:var(--k-ser-on)}
 .ser .go3{align-self:flex-start;margin-top:4px;background:var(--k-white);color:var(--k-ink);font-family:var(--f-d);font-weight:800;font-size:15px;padding:8px 14px;border-radius:12px}
-.bnr{position:relative;border-radius:var(--rad);padding:13px 14px 22px;color:var(--k-white);display:flex!important;align-items:center;gap:12px;text-align:left!important;width:100%;min-height:96px;background:linear-gradient(120deg,var(--cc,var(--k-sky-d)),var(--k-ink) 140%)}
+.bnr{position:relative;border-radius:var(--rad);padding:13px 14px 22px;color:var(--k-white);display:flex!important;align-items:center;gap:12px;text-align:left!important;width:100%;min-height:96px;background:linear-gradient(120deg,color-mix(in srgb,var(--cc,var(--k-red-d)) 65%,var(--k-black)),var(--k-ink) 140%)}
+.on2{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--k-on2);margin-right:5px;animation:k-blink 1.4s infinite}@keyframes k-blink{50%{opacity:.35}}
 .bnr .e{font-size:42px;line-height:1;flex:none}
 .bnr b{font-family:var(--f-d);font-weight:800;font-size:18px;line-height:1.1;display:block}
 .bnr small{font-size:13px;font-weight:700;display:block;margin-top:2px}
@@ -171,7 +173,7 @@ body.kob #m6{top:36px}
 .ov{position:absolute;inset:0;z-index:20;background:var(--k-bg);display:flex;flex-direction:column}
 .ov .top{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;border-bottom:1px solid var(--k-line)}
 .ov .top b{font-family:var(--f-d);font-weight:800;font-size:19px;flex:1}
-.k-x{width:40px;height:40px;border-radius:12px;background:var(--k-chip)!important;display:grid!important;place-items:center;font-weight:800;font-size:16px;flex:none}
+.k-x{width:40px;height:40px;border-radius:12px;background:var(--k-chip)!important;display:grid!important;place-items:center;font-family:system-ui,sans-serif;font-weight:300;font-size:26px;line-height:1;flex:none}
 .dim{position:absolute;inset:0;z-index:30;background:var(--k-shade);display:flex;align-items:flex-end}
 .sh{width:100%;max-height:88%;overflow-y:auto;background:var(--k-bg);border-radius:26px 26px 0 0;padding:8px 14px calc(18px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:11px;animation:k-up .22s ease-out}
 .sh::before{content:"";align-self:center;width:42px;height:5px;border-radius:5px;background:var(--k-line);margin-bottom:2px}
@@ -206,7 +208,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .tyc .mix small{display:block;font-size:12px;font-weight:700;color:var(--k-mute);letter-spacing:2px}
 /* savol */
 .qz{padding:12px 14px calc(16px + env(safe-area-inset-bottom,0px));flex:1;overflow-y:auto;display:flex;flex-direction:column;gap:12px}
-.qt{font-size:16.5px;font-weight:800;line-height:1.45;overflow-wrap:anywhere}
+.qt{font-size:16.5px;font-weight:650;line-height:1.45;overflow-wrap:anywhere}
 .qd{display:flex;align-items:center;gap:3px;flex:1;min-width:0}
 .qd i{flex:1;max-width:14px;height:10px;border-radius:5px;background:var(--k-chip)}
 .qd i.ok{background:var(--k-grn)}.qd i.no{background:var(--k-red)}
@@ -333,8 +335,8 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .orb .pl span{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:25px;border:2.5px solid var(--k-ink);background:var(--k-card)}
 .orb .pl small{font-size:11px;font-weight:800;line-height:1.1;background:var(--k-bg);padding:1px 5px;border-radius:6px}
 @keyframes k-spin{to{transform:rotate(360deg)}}
-@keyframes k-spinr{from{transform:translate(-50%,-50%) rotate(0)}to{transform:translate(-50%,-50%) rotate(-360deg)}}
-.orb .pl{transform:translate(-50%,-50%)}
+@keyframes k-spinr{from{transform:translate(-50%,-50%) rotate(16deg)}to{transform:translate(-50%,-50%) rotate(-344deg)}}   /* prototipdagidek yorliqlar orbita bo‘ylab biroz egik */
+.orb .pl{transform:translate(-50%,-50%) rotate(16deg)}
 .rk{display:flex;align-items:center;gap:10px;padding:9px 4px;border-bottom:1px solid var(--k-line)}
 .rk u{text-decoration:none;font-family:var(--f-d);font-weight:800;width:30px;text-align:center}
 .rk .tx{flex:1;min-width:0}
@@ -367,7 +369,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .live b.t{font-family:var(--f-d);font-weight:800;font-size:21px;line-height:1.1}
 .live .btn{width:auto;background:var(--k-white)!important;color:var(--k-live)!important;border-bottom-color:var(--k-sh)!important}
 .av{width:62px;height:62px;border-radius:50%;background:var(--k-brand);border:2px solid var(--k-ink);display:grid;place-items:center;font-family:var(--f-d);font-weight:800;font-size:23px;flex:none}
-.av.fr{box-shadow:0 0 0 3px var(--k-bg),0 0 0 6px var(--k-gold2)}
+#m6.pr .av,.av.fr{box-shadow:0 0 0 3px var(--k-bg),0 0 0 7px var(--k-gold2),0 0 0 8.5px var(--k-gold3)}
 .stp3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .stp3 div{display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;font-size:12px;font-weight:800;line-height:1.2}
 .stp3 span{width:54px;height:54px;border-radius:18px;display:grid;place-items:center;font-size:26px;position:relative}
@@ -433,7 +435,7 @@ input.in{font:inherit;font-weight:700;width:100%;padding:11px 12px;border-radius
 .bx{display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center}
 .bx span{font-size:28px;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:var(--k-brand-l)}
 .bx small{font-size:10.5px;font-weight:800;line-height:1.15}
-.bx.off span{opacity:.3;background:var(--k-chip)}
+.bx.off span{filter:grayscale(1);opacity:.55;background:var(--k-chip)}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .bx.off small{color:var(--k-mute)}
 .fr2{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px solid var(--k-line)}
 .fr2:last-of-type{border-bottom:0}
