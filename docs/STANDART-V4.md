@@ -103,6 +103,25 @@ A+ Mini App prototipi alohida sessiyada (`docs/maket/aplus-prototip.html`).
   Yangiliklar va resurslar.
 - **Dars / Profil:** tarkib qoladi; tepadagi Talaba/Ustoz/Admin kaliti OLINADI — faqat admin Profilida «Ko‘rish rejimi».
 - **Ko‘rinish:** ikki tema — yorug‘ va tungi (Profil → Sozlamalar). Ligada anonim rejim bor.
+- **Kreativ qatlam (16.11, yana 16 poll; prototip v6 TASDIQLANGAN) — yuqoridagi bandlardan ustun:** A+ ustiga DOYSE Mini App
+  prototipining elementlari bittalab qo‘shildi (DOYSE faylining nusxasi emas).
+  - Uslub: DOYSE kabi 3 uslub (O‘yinsimon · Sokin premium · Avvalgiga yaqin); tungi tema olindi.
+  - Tarif: Bepul · Premium · VIP. Mavzuda bir martada: Bepul 10, Premium 20, VIP — «cheklovsiz» (son yozilmaydi, qavsda ham).
+    Narx: Premium 49 000 / 129 000 (3 oy); VIP narxi hali belgilanmagan.
+  - Sarlavhada 🪙 tanga; do‘kon: seriya muzlatgichi, oltin ramka (guvohnomaga), Doysecha qalpog‘i, bepulga sinov varianti (200 🪙).
+  - Bosh: kun vaqtiga qarab salom + «Kun fakti» (A+ bankidan), «Bugungi qadam» tosh yo‘l bilan (Doysecha yuradi, oxirida sandiq),
+    imtihongacha jonli kalendar, juft seriya va haftalik o‘rin plitkalari, 3 eshik, almashadigan yangiliklar banneri. Kunlik serial YO‘Q.
+  - Tayyorlov: progress halqasi; mavzular 5 modul bo‘yicha XARITA-YO‘L (3 yulduz, «hozir», Doysecha) — kartalar o‘rniga;
+    Aqlli mashq xatolar nuqtalari, Diagnostika o‘lchagichi, sinov variantlari, O‘yinlar — Duel va Blits afishalari.
+  - Mavzu oynasi: faqat savol soni slayderi (savol turi tanlanmaydi), jonli hisob — vaqt, tanga, Doysecha kayfiyati.
+  - Savol: nuqtali yo‘l, «Ish varag‘i», variantlar bir rangda, jokerlar 50/50 va «📖 Modda».
+  - Natija: mashqda «O‘TDI / YANA MASHQ» muhrli baholash varaqasi, sinovda sertifikat varag‘i; ikkalasida savollar lentasi, tanga, ulashish.
+  - DOYSE tabi: hikoyalar, musobaqa zali (jonli hisoblagich), reyting shohsupasi, ekotizim orbitasi.
+  - Dars: virtual sinf xonasi (doska, taymer, partalarda kursdoshlar; jonli darsda doska yonadi), uy vazifasi konvertlari («QABUL» muhri),
+    guruh poygasi, davomat pasporti (10 shtamp → nishon), dars yozuvlari kinotekasi, ustozga savol qutisi (anonim, 👍).
+    Guruhsiz: kurs afishasi (qolgan joylar), bepul sinov darsi, 3 qadam.
+  - Profil: aylanadigan talaba guvohnomasi, 12 haftalik faollik, daraja o‘lchagichi, liga zinapoyasi, nishonlar javoni, do‘stlar (Duel),
+    sozlamalar — rangli plitkalar.
 - Keyingi qadam: kod (`apps/aplus`) → sinov → Telegram’da egasi tasdig‘i → prod.
 
 Rad etilgan namunalar main’dan qaytarilgan (48f7be2, f69db78); A+ brendi (6963750) va avtomatik `?v=` (7347453) qolgan.
