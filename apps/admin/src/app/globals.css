@@ -4,7 +4,7 @@
   --side:rgba(255,255,255,.45); --side-fg:#111111; --side-dim:#4A4A48; --side-on:rgba(0,0,0,.06);
   --bg:#F6F5F2; --card:#FFFFFF; --line:rgba(0,0,0,.08); --fg:#111111; --dim:#3A3A38; --soft:#F6F6F4;
   --accent:#F5B400; --accent-ink:#111111; --link:#111111;
-  --ok:#17663A; --ok-bg:#E6F4EA; --warn:#7A4A00; --warn-bg:#FFF4D1; --bad:#B00017; --bad-bg:#FDECEC; --bad-fill:#E0001B; --info:#3A3A38; --info-bg:#F1F1EF;
+  --ok:#17663A; --ok-bg:#E6F4EA; --warn:#111111; --warn-bg:#FFE7A0; --bad:#B00017; --bad-bg:#FDECEC; --bad-fill:#E0001B; --info:#3A3A38; --info-bg:#F1F1EF;
   --doyse:#111111; --doyse-bg:#FFE7A0; --aplus:#B00017; --aplus-bg:#FDECEC; --pii:#8C1D40; --pii-bg:#FBE9EE;
   /* shisha (glass.css) va sayt tokenlari bilan bir xil nomlar */
   --c-bg:#F6F5F2; --c-surface:#FFFFFF; --c-surface-2:#F6F6F4; --c-text:#111111; --c-muted:#3A3A38; --c-brand:#F5B400; --c-red:#FF3B30;
@@ -177,6 +177,7 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
   .nav a[aria-current=page]{border-radius:999px}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.cols,.ba{grid-template-columns:minmax(0,1fr)}
   .kpi .v{font-size:21px}
+  .li{flex-wrap:wrap;row-gap:6px}.li code{word-break:break-all}   /* «Boshqa amallar» qatori telefonda sig'sin (gorizontal siljish yo'q) */
   .tbl table,.tbl tbody,.tbl tr,.tbl td{display:block}.tbl thead{display:none}.scroll{max-height:none}
   .tbl tr{padding:10px 0;border-top:1px solid var(--line)}.tbl tr:first-child{border-top:0}.tbl td{border:0;padding:3px 0}.tbl td.num{text-align:left}
 }

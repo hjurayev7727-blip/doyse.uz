@@ -1,7 +1,7 @@
 /* ---------- v18 (338–352): «jon» — fan kartalari (belgi + to'q rang), Doysecha gap pufagi, ixcham o'quv yo'li.
    Ma'lumot: STATS.fans, TP/tpProg (mavjud funksiyalar). ---------- */
 // to'q «qimmatbaho» ranglar — FANS dagi och ranglar oq matn bilan xira chiqardi (346)
-const FC18={jh:'#B4231B',dhn:'#0B6E4F',xoh:'#8A5A00',kh:'#8C1D40',fh:'#2B2B2B',mol:'#08795A',mul:'#4F7A12',mh:'#B5520B'};
+const FC18={jh:'#B88700',dhn:'#111111',xoh:'#B88700',kh:'#B00017',fh:'#2B2B2B',mol:'#111111',mul:'#3A3A38',mh:'#B00017'};   // 15.11: faqat palitra
 // fan belgilari: tarozi, ustunli bino, globus, kitob, o'ram, tangalar, uy, portfel
 const IC18={
  jh:'<path d="M12 3v18M7 21h10M4 7h16M7 7l-3 7a3 3 0 0 0 6 0zM17 7l-3 7a3 3 0 0 0 6 0z"/>',

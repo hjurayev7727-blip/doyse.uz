@@ -150,7 +150,7 @@ html.dk .ychip.rank{background:linear-gradient(140deg,#6E695F,#3B3833);color:#E8
 .yserial::before{content:"";position:absolute;right:-40px;top:-50px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,rgba(245,122,93,.45),transparent 65%)}
 .yserial>*{position:relative}.yserial .yt2{color:rgba(255,255,255,.7)}
 .yeps{display:flex;gap:4px;margin:10px 0 2px}.yeps i{flex:1;height:5px;border-radius:3px;background:rgba(255,255,255,.18)}.yeps i.on{background:linear-gradient(90deg,#FFB547,#F57A5D)}.yeps i.cur{background:#fff}
-.ysud{background:linear-gradient(135deg,#1E1206 0%,#3B2309 60%,#5A3610 100%);color:#FBEFD9;border-color:rgba(245,184,61,.35)}
+.ysud{background:linear-gradient(135deg,#111111 0%,#2A2A28 100%);color:#FFFFFF;border-color:rgba(245,184,61,.35)}
 .ysud .yt2{color:rgba(251,239,217,.7)}
 .ysud::after{content:"⚖️";position:absolute;right:-6px;bottom:-22px;font-size:110px;opacity:.12;transform:rotate(-12deg)}
 .ysud>*{position:relative;z-index:1}
