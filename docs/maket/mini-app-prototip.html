@@ -406,6 +406,27 @@ input.in:focus{outline:3px solid var(--brand);outline-offset:1px}
 .book.cur{outline:3px solid var(--ink);outline-offset:2px}
 .book.dk{color:#1B1A17}.book.dk .pg{background:rgba(0,0,0,.18)}.book.dk .pg i{background:#1B1A17}
 @media (prefers-reduced-motion:reduce){.on2{animation:none}}
+.qd{display:flex;align-items:center;gap:3px;flex:1;min-width:0}
+.qd i{flex:1;max-width:14px;height:10px;border-radius:5px;background:var(--chip)}
+.qd i.ok{background:var(--grn)}.qd i.no{background:var(--red)}
+.qd i.cur{background:var(--brand);height:14px;max-width:18px;box-shadow:0 0 0 2px var(--ink)}
+.qd span{font-size:14px;margin-left:2px}
+.paper{position:relative;background:#FFFDF4 repeating-linear-gradient(transparent 0 25px,#EDE6D3 25px 26px);border:1.5px solid #E2D7BC;border-radius:6px 16px 16px 6px;padding:12px 13px 14px 18px;box-shadow:0 6px 14px -8px rgba(60,40,0,.35);display:flex;flex-direction:column;gap:8px;color:#1B1A17}
+.paper::before{content:"";position:absolute;left:8px;top:10px;bottom:10px;border-left:2px solid rgba(240,72,60,.35)}
+.paper .ph2{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:800;color:#7A6A45}
+.stamp{margin-left:auto;transform:rotate(-6deg);border:2px solid #C22E24;color:#C22E24;border-radius:6px;padding:1px 7px;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.paper .qt{line-height:26px}
+.jk{display:flex;gap:6px;align-items:center}
+.jk button{flex:1;display:flex!important;align-items:center;justify-content:center;gap:5px;font-size:12.5px;font-weight:800;padding:8px 6px!important;border-radius:12px;background:var(--card)!important;border:1.5px dashed var(--ink)!important}
+.jk button.used{opacity:.4;text-decoration:line-through}
+.jk .cn{font-size:12px;font-weight:800;color:var(--mute);white-space:nowrap}
+.op.tl{border:0!important;border-bottom:5px solid color-mix(in srgb,var(--lc) 60%,#000)!important;background:color-mix(in srgb,var(--lc) 14%,var(--card))!important;padding:13px 12px!important;transition:transform .08s}
+.op.tl:active:not([disabled]){transform:translateY(3px);border-bottom-width:2px!important}
+.op.tl i{background:var(--lc)!important;color:#fff;width:30px;height:30px;border-radius:10px;font-size:15px}
+.op.tl.ok{background:var(--ok-l)!important;border-bottom-color:var(--grn)!important}.op.tl.ok i{background:var(--grn)!important}
+.op.tl.no{background:var(--no-l)!important;border-bottom-color:var(--red)!important}.op.tl.no i{background:var(--red)!important}
+.op.tl.gone{opacity:.25;filter:grayscale(1)}
+.op.tl.on{outline:2.5px solid var(--ink)}
 .mnb{font-size:13px;font-weight:800;color:var(--ink)}
 .cf{display:flex;gap:8px;align-items:center;background:var(--ink);color:#fff;padding:10px 12px;border-radius:14px;font-weight:700;font-size:13.5px}
 .cf>span{flex:1}
@@ -675,23 +696,29 @@ function bosqSheet(i){const st=["Blits","Brifing","Ekspertiza","Kartoteka","Verd
 
 /* ---------- test ---------- */
 let Z=null;
-function quiz(o){closeSheet();let pool=o.pool||ALLQ();const n=Math.min(o.n||10,pool.length);Z={qs:shuf(pool).slice(0,n),i:0,ok:0,o,ans:null,sel:[],combo:0,hp:(o.kind==="blits"||o.kind==="duel")?3:null,t0:Date.now()};
+function quiz(o){closeSheet();let pool=o.pool||ALLQ();const n=Math.min(o.n||10,pool.length);Z={qs:shuf(pool).slice(0,n),i:0,ok:0,o,ans:null,sel:[],combo:0,res:[],hide:null,hint:false,hp:(o.kind==="blits"||o.kind==="duel")?3:null,t0:Date.now()};
  if(!pro()&&o.free){S.freeLeft=Math.max(0,S.freeLeft-1)}qDraw()}
-function qDraw(){const q=Z.qs[Z.i],a=Z.ans,done=a!==null,L="ABCDE",dis=done?" disabled":"",sel=Z.sel;
- let h='<div class="top"><button type="button" class="x" data-a="qexit" aria-label="Chiqish">✕</button><div class="tx" style="flex:1"><div class="bar"><i style="width:'+((Z.i+(done?1:0))/Z.qs.length*100)+'%;background:var(--brand)"></i></div></div><span class="pill">'+(Z.i+1)+" / "+Z.qs.length+"</span>"+(Z.o.timer?'<span class="pill" id="tmr">⏱ 60</span>':"")+(Z.hp!=null?'<span class="pill" aria-label="Jon: '+Z.hp+'">'+"❤️".repeat(Z.hp)+"🤍".repeat(3-Z.hp)+"</span>":"")+(Z.combo>=2?'<span class="pill combo">🔥 '+Z.combo+"x</span>":"")+'</div><div class="qz" id="qz"><div class="row" style="gap:8px"><span class="pill">'+TY[q.typ]+'</span><span class="sm" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(Z.o.title)+"</span></div>";
- if(q.ttl)h+='<span class="sm" style="color:var(--ink)">'+esc(q.ttl)+"</span>";
- if(q.typ==="err"){let k=-1;h+='<div class="qt">'+esc(q.t).replace(/\[\[(.+?)\]\]/g,(m,x)=>{k++;let c="seg";if(done){if(k===q.c)c+=" no";}return '<button type="button" class="'+c+'" data-a="seg" data-k="'+k+'"'+dis+">"+x+"</button>"})+"</div>"+(done?"":'<span class="sm">Gapdagi noto‘g‘ri bo‘lakni bosing</span>')}
+const LC=["#E5484D","#3D9BE9","#2FB866","#FF8A1F","#8A63D2"];
+function qDraw(){const q=Z.qs[Z.i],a=Z.ans,done=a!==null,L="ABCDE",dis=done?" disabled":"",sel=Z.sel,show=done||Z.hint;
+ const dots=Z.qs.map((_,k)=>'<i class="'+(k===Z.i?"cur":Z.res[k]===true?"ok":Z.res[k]===false?"no":"")+'"></i>').join("");
+ let h='<div class="top"><button type="button" class="x" data-a="qexit" aria-label="Chiqish">✕</button><div class="qd" aria-label="'+(Z.i+1)+"-savol, jami "+Z.qs.length+'">'+dots+'<span aria-hidden="true">🏁</span></div>'+(Z.o.timer?'<span class="pill" id="tmr">⏱ 60</span>':"")+(Z.hp!=null?'<span class="pill" aria-label="Jon: '+Z.hp+'">'+"❤️".repeat(Z.hp)+"🤍".repeat(3-Z.hp)+"</span>":"")+(Z.combo>=2?'<span class="pill combo">🔥 '+Z.combo+"x</span>":"")+'</div><div class="qz" id="qz"><span class="sm" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">'+esc(Z.o.title)+" · "+(Z.i+1)+" / "+Z.qs.length+"</span>";
+ const no=(Z.o.topic!=null?TOP[Z.o.topic][0].slice(1):"00")+"-"+(Z.i+1);
+ h+='<div class="paper"><div class="ph2"><span>📁 Ish №'+no+'</span><span class="stamp">'+TY[q.typ]+"</span></div>";
+ if(q.ttl)h+='<span class="sm" style="color:#5A4C2A">'+esc(q.ttl)+"</span>";
+ if(q.typ==="err"){let k=-1;h+='<div class="qt">'+esc(q.t).replace(/\[\[(.+?)\]\]/g,(m,x)=>{k++;let c="seg";if(done&&k===q.c)c+=" no";return '<button type="button" class="'+c+'" data-a="seg" data-k="'+k+'"'+dis+">"+x+"</button>"})+"</div>"+(done?"":'<span class="sm">Gapdagi noto‘g‘ri bo‘lakni bosing</span>')}
  else h+='<div class="qt">'+esc(q.t)+"</div>";
- if(done)h+='<span class="mnb">📚 Manba: '+esc(manba(q.iz))+"</span>";
+ if(show)h+='<span class="mnb">📚 Manba: '+esc(manba(q.iz))+(Z.hint&&!done?" · joker":"")+"</span>";
  if(q.typ==="ev")h+='<span class="sm">Prototip: haqiqiy ilovada har dalil hujjati bosib o‘qiladi.</span>';
- if(["mc","tf","sort","ev"].includes(q.typ))q.o.forEach((x,k)=>{let c="";if(done){if(k===q.c)c=" ok";else if(k===a)c=" no"}const lb=q.typ==="ev"?"📄 Dalil "+String(x).replace(/^m(\d\d)e(\d)$/,"$1·$2"):x;h+='<button type="button" class="op'+c+'" data-a="ans" data-k="'+k+'"'+dis+"><i>"+L[k]+"</i><span>"+esc(lb)+"</span></button>"});
- if(q.typ==="multi"){q.o.forEach((x,k)=>{const on=sel.includes(k);let c="";if(done){if(q.c.includes(k))c=" ok";else if(on)c=" no"}else if(on)c=" on";h+='<button type="button" class="op'+c+'" data-a="mtog" data-k="'+k+'"'+dis+' aria-pressed="'+on+'"><i>'+(on||(done&&q.c.includes(k))?"✓":"")+"</i><span>"+esc(x)+"</span></button>"});if(!done)h+='<span class="err" id="mE" hidden>Kamida bitta javobni belgilang.</span><button type="button" class="btn yl" data-a="mchk">Tekshirish</button>'}
- if(q.typ==="num"){h+='<form id="numF" class="row" novalidate><label class="sr" for="numIn" style="position:absolute;left:-9999px">Javob</label><input class="in" id="numIn" inputmode="decimal" autocomplete="off" placeholder="Son yozing" value="'+(done?esc(a):"")+'"'+dis+'><span class="pill">'+esc(q.u||"")+"</span></form>";if(!done)h+='<span class="err" id="numE" hidden></span><button type="submit" form="numF" class="btn yl">Tekshirish</button>';else if(!isOk(q,a))h+='<span class="sm">To‘g‘ri javob: <b style="color:var(--ink)">'+esc(q.c)+" "+esc(q.u||"")+"</b></span>"}
- if(done){const good=isOk(q,a);const m=manba(q.iz),G=["Zo‘r! "+m+" — sizniki.","Aynan shunday! "+m+" esda qoldi.","To‘ppa-to‘g‘ri! Davom etamiz."],B=["Hechqisi, "+m+"ni yana bir o‘qib chiqing.","Yaqin edi! "+m+"ga e’tibor bering.","Bu savolni Aqlli mashqqa qo‘ydim — yana uchrashamiz."],end=Z.i+1>=Z.qs.length||Z.hp===0;h+='<div class="say">'+XDs(good?"togri":"hechqisi",52)+"<p>"+esc((good?G:B)[Z.i%3])+(Z.combo>=3&&good?" 🔥 "+Z.combo+" ta ketma-ket!":"")+(Z.hp===0?" Jonlar tugadi.":"")+'</p></div><div class="ex '+(good?"ok":"no")+'"><b>'+(good?"To'g'ri!":"Xato")+"</b><div>"+esc(q.iz)+'</div></div><button type="button" class="btn yl" data-a="next">'+(end?"Natijani ko'rish":"Keyingi →")+"</button>"}
+ h+="</div>";
+ if(!done){const can50=["mc","sort","ev"].includes(q.typ)&&q.o&&q.o.length>=3;h+='<div class="jk">'+(can50?'<button type="button" data-a="j50"'+(Z.hide?' class="used" disabled':"")+'>✂️ 50/50 · 10 🪙</button>':"")+'<button type="button" data-a="jmod"'+(Z.hint?' class="used" disabled':"")+'>📚 Modda · 15 🪙</button><span class="cn">🪙 '+S.coin+"</span></div>"}
+ if(["mc","tf","sort","ev"].includes(q.typ))q.o.forEach((x,k)=>{let c=" tl";if(done){if(k===q.c)c+=" ok";else if(k===a)c+=" no"}else if(Z.hide&&Z.hide.includes(k))c+=" gone";const lb=q.typ==="ev"?"📄 Dalil "+String(x).replace(/^m(\d\d)e(\d)$/,"$1·$2"):x;const off=done||(Z.hide&&Z.hide.includes(k));h+='<button type="button" class="op'+c+'" style="--lc:'+LC[k%5]+'" data-a="ans" data-k="'+k+'"'+(off?" disabled":"")+"><i>"+L[k]+"</i><span>"+esc(lb)+"</span></button>"});
+ if(q.typ==="multi"){q.o.forEach((x,k)=>{const on=sel.includes(k);let c=" tl";if(done){if(q.c.includes(k))c+=" ok";else if(on)c+=" no"}else if(on)c+=" on";h+='<button type="button" class="op'+c+'" style="--lc:'+LC[k%5]+'" data-a="mtog" data-k="'+k+'"'+dis+' aria-pressed="'+on+'"><i>'+(on||(done&&q.c.includes(k))?"✓":L[k])+"</i><span>"+esc(x)+"</span></button>"});if(!done)h+='<span class="err" id="mE" hidden>Kamida bitta javobni belgilang.</span><button type="button" class="btn yl" data-a="mchk">Tekshirish</button>'}
+ if(q.typ==="num"){h+='<form id="numF" class="row" novalidate><label for="numIn" style="position:absolute;left:-9999px">Javob</label><input class="in" id="numIn" inputmode="decimal" autocomplete="off" placeholder="Son yozing" value="'+(done?esc(a):"")+'"'+dis+'><span class="pill">'+esc(q.u||"")+"</span></form>";if(!done)h+='<span class="err" id="numE" hidden></span><button type="submit" form="numF" class="btn yl">Tekshirish</button>';else if(!isOk(q,a))h+='<span class="sm">To‘g‘ri javob: <b style="color:var(--ink)">'+esc(q.c)+" "+esc(q.u||"")+"</b></span>"}
+ if(done){const good=isOk(q,a),m=manba(q.iz),G=["Zo‘r! "+m+" — sizniki.","Aynan shunday! "+m+" esda qoldi.","To‘ppa-to‘g‘ri! Davom etamiz."],B=["Hechqisi, "+m+"ni yana bir o‘qib chiqing.","Yaqin edi! "+m+"ga e’tibor bering.","Bu savolni Aqlli mashqqa qo‘ydim — yana uchrashamiz."],end=Z.i+1>=Z.qs.length||Z.hp===0;h+='<div class="say">'+XDs(good?"togri":"hechqisi",52)+"<p>"+esc((good?G:B)[Z.i%3])+(Z.combo>=3&&good?" 🔥 "+Z.combo+" ta ketma-ket!":"")+(Z.hp===0?" Jonlar tugadi.":"")+'</p></div><div class="ex '+(good?"ok":"no")+'"><b>'+(good?"To'g'ri!":"Xato")+"</b><div>"+esc(q.iz)+'</div></div><button type="button" class="btn yl" data-a="next">'+(end?"Natijani ko'rish":"Keyingi →")+"</button>"}
  h+="</div>";over("",h,"quiz");const qv=$("#quiz");qv.firstElementChild.remove();
  if(done)$("#qz .ex").scrollIntoView({block:"nearest",behavior:"smooth"});
  if(Z.o.timer)tick()}
-function answer(a){if(!Z||Z.ans!==null)return;const q=Z.qs[Z.i],g=isOk(q,a);Z.ans=a;if(g){Z.ok++;Z.combo++;S.coin++}else{Z.combo=0;if(Z.hp!=null)Z.hp=Math.max(0,Z.hp-1);if(!S.mist.includes(q))S.mist.push(q)}if(Z.o.kind==="kun")S.dailyN=Math.min(10,S.dailyN+1);qDraw();fx(g)}
+function answer(a){if(!Z||Z.ans!==null)return;const q=Z.qs[Z.i],g=isOk(q,a);Z.ans=a;Z.res[Z.i]=g;if(g){Z.ok++;Z.combo++;S.coin++}else{Z.combo=0;if(Z.hp!=null)Z.hp=Math.max(0,Z.hp-1);if(!S.mist.includes(q))S.mist.push(q)}if(Z.o.kind==="kun")S.dailyN=Math.min(10,S.dailyN+1);qDraw();fx(g)}
 const RM=matchMedia("(prefers-reduced-motion: reduce)");
 function fx(g){if(RM.matches)return;const qv=$("#quiz");if(!qv)return;if(g){const c=document.createElement("div");c.className="cf2";const C=["#F5B400","#F0483C","#2FB866","#3D9BE9","#8A63D2","#FF8A1F"];for(let k=0;k<16;k++){const i=document.createElement("i");i.style.background=C[k%6];i.style.setProperty("--dx",(Math.random()*240-120)+"px");i.style.setProperty("--dy",(Math.random()*-160-20)+"px");i.style.setProperty("--r",(Math.random()*540-270)+"deg");c.append(i)}qv.append(c);setTimeout(()=>c.remove(),950);const o=qv.querySelector(".op.ok,.seg,.ex.ok");const f=document.createElement("span");f.className="fly";f.textContent="+1 🪙";const rq=qv.getBoundingClientRect(),ro=(o||qv).getBoundingClientRect();f.style.left=(ro.right-rq.left-70)+"px";f.style.top=(ro.top-rq.top)+"px";qv.append(f);setTimeout(()=>f.remove(),950)}else{const e=qv.querySelector(".op.no,.ex.no");e&&e.classList.add("shk")}}
 let tmrI;function tick(){clearInterval(tmrI);const end=Z.t0+60000;const f=()=>{const s=Math.max(0,Math.ceil((end-Date.now())/1000));const el=$("#tmr");if(el)el.textContent="⏱ "+s;if(s<=0){clearInterval(tmrI);if(Z)result()}};f();tmrI=setInterval(f,500)}
@@ -762,7 +789,9 @@ const A={
  mtog:e=>{const k=+e.dataset.k;Z.sel=Z.sel.includes(k)?Z.sel.filter(x=>x!==k):[...Z.sel,k];qDraw()},
  mchk:()=>{if(!Z.sel.length){$("#mE").hidden=false;return}answer(Z.sel.slice().sort())},
  ty:e=>{const k=e.dataset.k;if(k==="all")TS.clear();else TS.has(k)?TS.delete(k):TS.add(k);ph.querySelectorAll(".emo [data-a=ty]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.k==="all"?!TS.size:TS.has(b.dataset.k))));$("#tyT").textContent=tyTxt()},
- next:()=>{if(!Z)return;if(Z.hp===0){result();return}if(Z.i+1<Z.qs.length){Z.i++;Z.ans=null;Z.sel=[];qDraw()}else result()},
+ next:()=>{if(!Z)return;if(Z.hp===0){result();return}if(Z.i+1<Z.qs.length){Z.i++;Z.ans=null;Z.sel=[];Z.hide=null;Z.hint=false;qDraw()}else result()},
+ j50:()=>{if(!Z||Z.hide)return;if(S.coin<10){toast("Tanga yetmaydi — 10 🪙 kerak");return}const q=Z.qs[Z.i];S.coin-=10;Z.hide=shuf(q.o.map((_,k)=>k).filter(k=>k!==q.c)).slice(0,2);qDraw()},
+ jmod:()=>{if(!Z||Z.hint)return;if(S.coin<15){toast("Tanga yetmaydi — 15 🪙 kerak");return}S.coin-=15;Z.hint=true;qDraw()},
  again:()=>{closeOver("res");const o=Rlast||{kind:"kun",n:10,title:"Bugungi vazifa"};if(o.topic!=null){S.tab=1;render();topicSheet(o.topic)}else quiz(o)},
  home:()=>{closeOver();S.tab=0;render()},
  mpick:e=>mosPick(e),

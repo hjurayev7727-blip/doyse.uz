@@ -70,6 +70,9 @@ yangiliklar — bitta aylanuvchi banner (DOYSE tabidagi hikoyalar bilan bir manb
 Mashq tabi: tepada fan progress halqasi (N/15 mavzu, yulduzlar, «▶ Keyingi: XX-mavzu»); xarita-yo‘l; Aqlli mashq — xatolar soni va
 mavzular holati nuqtalari; Diagnostika — daraja o‘lchagichi (oxirgi natija, «Qayta tekshirish»); O‘yinlar — arena afishalari (Duel: VS,
 kutayotganlar soni; Blits: shaxsiy rekord); fan tugmasi — «Fanlar javoni» (rangli kitoblar, o‘qilgan qism lentasi, qidiruv).
+Savol ekrani: tepada nuqtali yo‘l (har savol — nuqta: yashil/qizil/joriy sariq, oxirida 🏁); savol — «ish varag‘i» (📁 Ish №, tur muhri,
+qog‘oz fon); variantlar — rangli plitkalar (A qizil, B ko‘k, C yashil, D to‘q sariq); jokerlar tangaga: «50/50» (10 🪙, 2 noto‘g‘ri
+variant yo‘qoladi) va «📚 Modda» (15 🪙, javobdan oldin manba ko‘rinadi), har savolda bir martadan.
 
 **Prototip qarorlari (16.11, 8 poll):** to‘liq bosiladigan HTML prototip (Figma emas) — hamma ekran va oqim; 3 uslub almashtirgich
 bilan (o‘yinsimon · sokin premium · avvalgiga yaqin), egasi tanlaydi; haqiqiy JH mavzulari va bankdagi haqiqiy savollar (namuna);
