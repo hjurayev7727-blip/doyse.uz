@@ -21,7 +21,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body>
         {admin ? (
           <div className="app">
-            <Nav items={items} who={admin.email} dev={admin.dev} />
+            <Nav items={items} who={admin.email} dev={admin.dev} sinov={process.env.ADMIN_MUHIT === "sinov"} />
             <main>{children}</main>
           </div>
         ) : (

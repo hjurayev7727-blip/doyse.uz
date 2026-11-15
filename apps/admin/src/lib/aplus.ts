@@ -16,7 +16,12 @@ async function binding(): Promise<{ fetch: typeof fetch } | null> {
   }
 }
 
+// Sinov paneli (admin-sinov): A+ ning sinov muhiti yo'q — prod A+ ga hech qanday so'rov ketmasin (o'qish ham, yozuv ham)
+export const aplusOff = () => process.env.ADMIN_APLUS_OFF === "1";
+export const APLUS_OFF_MSG = "A+ sinovda ulanmagan (sinov muhiti yo'q — prod A+ ga so'rov yuborilmaydi)";
+
 export async function aplus(amal: string, p: Record<string, unknown> = {}): Promise<Res> {
+  if (aplusOff()) return { err: APLUS_OFF_MSG };   // requireAdmin'dan oldin ham xavfsiz: hech narsa o'qilmaydi
   await requireAdmin();
   if (useMock()) return mock.aplusCall(amal, p);
   const init: RequestInit = {

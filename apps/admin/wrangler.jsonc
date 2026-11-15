@@ -1,17 +1,25 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  // admin.doyse.uz — hali deploy qilinmagan. Domen va Cloudflare Access ilovasi egasi tomonidan ulanadi (docs/README.md).
+  // Chiqarish: sh scripts/deploy-admin.sh sinov|prod (docs/ADMIN-SINOV.md). Qo'lda `wrangler deploy` qilinmaydi.
+  // Access qiymatlari (CF_ACCESS_TEAM_DOMAIN, CF_ACCESS_AUD_ADMIN, ADMIN_EMAILS) gitda yo'q — skript --var bilan beradi.
   "name": "doyse-admin",
   "main": ".open-next/worker.js",
   "compatibility_date": "2026-10-20",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  // workers.dev yopiq — faqat Access ortidagi domen orqali. Prod domeni (admin.doyse.uz) hozir Pages «dosye» da — egasi tasdig'i bilan panelda ulanadi.
+  "workers_dev": false,
   // DOYSE va A+ Worker'lariga to'g'ridan-to'g'ri (internet orqali emas): /api/admin/call (apps/api/src/admingw.mjs), /api/admin/* (apps/aplus/src/app/api/admin)
   "services": [{ "binding": "DOYSE", "service": "doyse-api" }, { "binding": "APLUS", "service": "aplus" }],
-  "vars": {
-    "CF_ACCESS_TEAM_DOMAIN": "",
-    "CF_ACCESS_AUD_ADMIN": "",
-    "ADMIN_EMAILS": "",
-    "SAYT_ADMINS": ""
+  "vars": { "ADMIN_MUHIT": "prod", "SAYT_ADMINS": "1912830573" },
+  "env": {
+    // Sinov: admin-sinov.doyse.uz → doyse-api-sinov (sinov bazasi). A+ ning sinov muhiti yo'q — APLUS bog'lanmaydi, ADMIN_APLUS_OFF.
+    "sinov": {
+      "name": "doyse-admin-sinov",
+      "workers_dev": false,
+      "routes": [{ "pattern": "admin-sinov.doyse.uz", "custom_domain": true }],
+      "services": [{ "binding": "DOYSE", "service": "doyse-api-sinov" }],
+      "vars": { "ADMIN_MUHIT": "sinov", "ADMIN_APLUS_OFF": "1", "SAYT_ADMINS": "1912830573" }
+    }
   }
 }

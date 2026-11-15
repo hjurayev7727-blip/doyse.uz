@@ -29,6 +29,8 @@ ADMIN_DEV=1 ADMIN_MOCK=1 SAYT_ADMINS=1912830573 npx next dev apps/admin -p 3030
 ```
 `ADMIN_DEV=1` — faqat `next dev` + localhost. `ADMIN_MOCK=1` — soxta ma'lumot. Lokal Worker bilan: `DOYSE_API_URL=http://127.0.0.1:8787` (Worker `DEV_ROLES=1`, `APP_URL` localhost).
 
+## Sinovga chiqarish — [docs/ADMIN-SINOV.md](../../../docs/ADMIN-SINOV.md) (`scripts/deploy-admin.sh sinov|prod`)
+
 ## Reliz kuni (egasi)
 1. doyse-api va aplus Worker'lariga vars: `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD_ADMIN` (Access «admin» ilovasining AUD tegi), `ADMIN_EMAILS="email=1912830573"` (+ aplus'ga `SAYT_ADMINS`). Bo'lmasa ikkalasi ham hammaga «auth» qaytaradi (yopiq).
 2. doyse-admin: `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD_ADMIN`, `ADMIN_EMAILS`, `SAYT_ADMINS` (`wrangler.jsonc`); `cd apps/admin && npx opennextjs-cloudflare build && npx wrangler deploy`.

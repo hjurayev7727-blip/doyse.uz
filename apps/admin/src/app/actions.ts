@@ -1,6 +1,6 @@
 "use server";
 // Mijoz komponentlari chaqiradigan server amallari. doyse()/aplus() ichida requireAdmin() va Access JWT uzatiladi.
-import { aplus } from "@/lib/aplus.ts";
+import { aplus, aplusOff } from "@/lib/aplus.ts";
 import { doyse, type J } from "@/lib/doyse.ts";
 import { coerceForm } from "@/lib/coerce.ts";
 import { amal, type Side } from "@/lib/sections.ts";
@@ -16,7 +16,7 @@ export async function runAmal(side: Side, a: string, form: Record<string, string
     if (side === "doyse") return await doyse(a, p, j);
     const r = await aplus(a, p);
     // A+ yozuv amali — umumiy jurnalga (DOYSE gateway: kim, qachon, nima, oldin/keyin). A+ o'zi ham admin_log ga yozadi.
-    if (x.w) await doyse("adm.jlog", { a, p, ok: r.err ? 0 : 1, err: r.err }, j).catch((e) => console.error("[jurnal]", e));
+    if (x.w && !aplusOff()) await doyse("adm.jlog", { a, p, ok: r.err ? 0 : 1, err: r.err }, j).catch((e) => console.error("[jurnal]", e));
     return r;
   } catch (e) {
     return { err: msg(e) };

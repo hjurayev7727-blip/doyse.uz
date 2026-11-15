@@ -23,4 +23,19 @@ t = re.sub(r'^MINI_URL = .*\n', '', t, flags=re.M)   # 15.11: sinov boti eskicha
 for k in ['PAYME_LIVE', 'HAMJAMIYAT_CHAT_ID', 'HUB_URL', 'HUB_ANON_KEY', 'APLUS_URL', 'APLUS_PAYME_URL', 'ILMIY_PAYME_URL']:
     sub(rf'^{k} = .*\n', '')
 assert 'doyse.uz' not in re.sub(r'#.*', '', t).replace('sinov.doyse.uz', '').replace('zone_name = "doyse.uz"', ''), 'sinov sozlamasida prod manzili qoldi'
+
+# 15.11 (admin-sinov): admin paneli kirishi — Cloudflare Access. Qiymatlar gitga kirmaydi: scripts/sinov.env (gitignore) dan.
+# admingw.mjs ular bo'lmasa hammaga «auth» qaytaradi (yopiq) — shuning uchun bu yerda yo'q bo'lsa to'xtaymiz.
+def senv(path):
+    d = {}
+    for ln in pathlib.Path(path).read_text().splitlines():
+        m = re.fullmatch(r'\s*(?:export\s+)?([A-Z0-9_]+)=(.*)', ln)
+        if m: d[m[1]] = m[2].strip().strip('"\'')
+    return d
+E = senv(pathlib.Path(__file__).with_name('sinov.env'))
+need = {'ACCESS_TEAM_DOMAIN': r'[a-z0-9-]+\.cloudflareaccess\.com', 'SINOV_ACCESS_AUD': r'[0-9a-f]{32,128}', 'SINOV_ADMIN_EMAILS': r'[^\s=,]+@[^\s=,]+=\d+(,[^\s=,]+@[^\s=,]+=\d+)*'}
+bad = [k for k, rx in need.items() if not re.fullmatch(rx, E.get(k, ''))]
+assert not bad, f"scripts/sinov.env: {', '.join(bad)} yo'q yoki noto'g'ri — docs/ADMIN-SINOV.md (b) bo'limi"
+sub(r'^EXTRA_ORIGIN = "https://sinov.doyse.uz"$', 'EXTRA_ORIGIN = "https://sinov.doyse.uz"\n'
+    f'CF_ACCESS_TEAM_DOMAIN = "{E["ACCESS_TEAM_DOMAIN"]}"\nCF_ACCESS_AUD_ADMIN = "{E["SINOV_ACCESS_AUD"]}"\nADMIN_EMAILS = "{E["SINOV_ADMIN_EMAILS"]}"')
 out.write_text('# AVTOMATIK: scripts/sinov-config.py — qo\'lda tahrir qilinmaydi\n' + t)
