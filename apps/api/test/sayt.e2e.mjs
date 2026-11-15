@@ -213,7 +213,7 @@ ok((await A({ a: 'ug.feat', tok: ak, id: ids.kross, on: 1 })).ok, 'Tavsiya');
 const cat = await A({ a: 'ug.cat', tok: ak }); ok(cat.list?.find(x => x.id === ids.kross)?.feat === 1 && cat.list.some(x => x.id === ids.quiz && x.rep), 'katalog + shikoyat ko‘rinadi');
 await A({ a: 'web.ug.save', token: ST, g: { id: ids.soz, type: 'soz', title: 'E2E soz', pub: 1, ...SAMPLE.soz } });
 ok((await A({ a: 'ug.no', tok: ak, id: ids.soz, why: 'Huquqiy xato' })).ok, 'rad etish');
-const mn = (await A({ a: 'web.ug.mine', token: ST })).list.find(x => x.id === ids.soz); ok(mn.st === 'no' && mn.why === 'Huquqiy xato', 'rad sababi studiyada', mn);
+const mn = (await A({ a: 'web.ug.mine', token: ST })).list.find(x => x.id === ids.soz); ok(mn?.st === 'no' && mn?.why === 'Huquqiy xato', 'rad sababi studiyada', mn);
 ok((await A({ a: 'ug.hide', tok: ak, id: ids.kross, why: 'Shikoyat' })).ok && !(await A({ a: 'ug.pub' })).list.some(x => x.id === ids.kross), 'katalogdan yashirish');
 const sts = await A({ a: 'sayt.stats', tok: ak }); ok(sts.ok && sts.games >= 12 && sts.byType.kross >= 1, 'sayt.stats', sts.err);
 const rq = await A({ a: 'tch.reqs', tok: ak }); ok(rq.ok, 'Creator arizalari', rq.err);
