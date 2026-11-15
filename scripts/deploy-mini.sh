@@ -10,7 +10,7 @@ cd "$(dirname "$0")/.."
 ROOT="$PWD"; M="${1:-}"; P="${MINI_PROJECT:-doyse-mini}"
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-mini.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
-ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
+ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 
 B=$(git symbolic-ref --short -q HEAD || true)

@@ -117,7 +117,10 @@ fi
 ask "A+ sinovini ($(printf '%s' "https://aplus-preview.$SUB")) bosib ko'rdingizmi va hammasi joyidami?"
 echo "Hozirgi prod versiyasi (qaytarish uchun):"; wrangler deployments list --name aplus 2>/dev/null | grep -E "Version|Created" | head -4 || true
 ask "A+ ni PRODga ($SITE) chiqaraymi?"
-wrangler deploy --env ""
+# admin paneli (docs/ADMIN-SINOV.md f): A+ ichki /api/admin/* route'i shu Access qiymatlarini tekshiradi; bo'lmasa yopiq
+. "$ROOT/scripts/access-prod.sh"
+if [ -n "$ACC" ]; then wrangler deploy --env "" --var "CF_ACCESS_TEAM_DOMAIN:$ACCESS_TEAM_DOMAIN" --var "CF_ACCESS_AUD_ADMIN:$PROD_ACCESS_AUD" --var "ADMIN_EMAILS:$PROD_ADMIN_EMAILS" --var "SAYT_ADMINS:1912830573"
+else echo "⚠️  scripts/sinov.env da PROD_ACCESS_AUD / PROD_ADMIN_EMAILS yo'q — A+ admin route'i yopiq chiqadi (sayt va bot ishlaydi)."; wrangler deploy --env ""; fi
 git tag -f aplus-prod HEAD
 echo "✅ A+ prod tayyor: $SITE ($(git rev-parse --short HEAD)). Muammo bo'lsa 15 daqiqa ichida: cd apps/aplus && npx wrangler rollback --name aplus"
 if git remote get-url origin > /dev/null 2>&1; then

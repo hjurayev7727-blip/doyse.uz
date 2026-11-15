@@ -10,7 +10,7 @@ ROOT="$PWD"; ADM="$ROOT/apps/admin"; M="${1:-}"
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-admin.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
 export WRANGLER_SEND_METRICS=false
-ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
+ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 
 B=$(git symbolic-ref --short -q HEAD || true)
@@ -60,6 +60,7 @@ fi
 
 ask "admin-sinov.doyse.uz ni docs/ADMIN-SINOV.md (d) ro'yxati bo'yicha tekshirdingizmi?"
 ask "Admin panelni PRODga (doyse-admin → prod DOYSE va A+) chiqaraymi? Domen admin.doyse.uz alohida, panelda ulanadi."
-dep
+# A+ prod monorepodan chiqmaguncha (aplus-prod tegi yo'q) proddagi A+ da /api/admin/* yo'q — panel A+ ni so'ramaydi, faqat DOYSE
+if git rev-parse -q --verify refs/tags/aplus-prod > /dev/null; then dep; else echo "ℹ️  A+ prod monorepodan chiqmagan — panel A+ siz chiqadi (ADMIN_APLUS_OFF=1)."; dep --var "ADMIN_APLUS_OFF:1"; fi
 git tag -f admin-prod HEAD
 echo "✅ Admin prod Worker yangilandi ($(git rev-parse --short HEAD)). admin.doyse.uz ga ulash — docs/ADMIN-SINOV.md (f)."

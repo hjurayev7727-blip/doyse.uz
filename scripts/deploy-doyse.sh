@@ -9,7 +9,7 @@ cd "$(dirname "$0")/.."
 ROOT="$PWD"; API="$ROOT/apps/api"; WEB="$ROOT/apps/web"; M="${1:-}"
 case "$M" in sinov|prod) ;; *) echo "foydalanish: sh scripts/deploy-doyse.sh sinov|prod"; exit 2 ;; esac
 export PATH="$HOME/.local/node/bin:$ROOT/node_modules/.bin:$PATH"
-ask() { printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
+ask() { [ -z "$HAMMASI" ] || return 0; printf '\n▶ %s [ha/yo'"'"'q]: ' "$1"; read -r a; [ "$(printf '%s' "$a" | tr -cd '[:alpha:]' | tr '[:upper:]' '[:lower:]')" = "ha" ] || { echo "To'xtatildi."; exit 1; }; }
 toza() { [ -z "$(git status --porcelain)" ] || { echo "❌ $1:"; git status --short; exit 1; }; }
 
 B=$(git symbolic-ref --short -q HEAD || true)
@@ -67,11 +67,14 @@ if [ -z "$ZAXIRASIZ" ]; then
   echo "zaxira: $Z"
 fi
 ask "Worker (server) va saytni PRODga (doyse.uz) chiqaraymi?"
-wrangler deploy
+# admin paneli (docs/ADMIN-SINOV.md f): Access qiymatlari gitda yo'q, har prod deployda --var bilan beriladi (bermasa keyingi deploy ularni o'chiradi)
+. "$ROOT/scripts/access-prod.sh"
+if [ -n "$ACC" ]; then wrangler deploy --var "CF_ACCESS_TEAM_DOMAIN:$ACCESS_TEAM_DOMAIN" --var "CF_ACCESS_AUD_ADMIN:$PROD_ACCESS_AUD" --var "ADMIN_EMAILS:$PROD_ADMIN_EMAILS"
+else echo "⚠️  scripts/sinov.env da PROD_ACCESS_AUD / PROD_ADMIN_EMAILS yo'q — admin gateway yopiq chiqadi (sayt va bot ishlaydi)."; wrangler deploy; fi
 wrangler pages deploy "$WEB/site" --project-name dosye --branch main --commit-dirty=true
 git tag -f prod HEAD
 echo "✅ Prod tayyor: https://doyse.uz ($(git rev-parse --short HEAD))"
-if git remote get-url origin > /dev/null 2>&1; then
+if [ -z "$HAMMASI" ] && git remote get-url origin > /dev/null 2>&1; then
   ask "GitHub (yopiq repo) ga push qilaymi?"
   git push origin main
 fi

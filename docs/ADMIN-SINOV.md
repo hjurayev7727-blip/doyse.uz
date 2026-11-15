@@ -87,10 +87,19 @@ Wrangler'ga stdin bo'sh beriladi, shuning uchun u hech qachon savol bermaydi. Sa
 
 ## (f) Keyin — prod (egasi tasdig'i bilan, alohida)
 
-1. Prod «admin» Access ilovasining AUD tegini oling. `sinov.env` ga `PROD_ACCESS_AUD`, `PROD_ADMIN_EMAILS` qatorlarini yozing.
-2. doyse-api (prod) va aplus Worker'lariga `CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD_ADMIN`, `ADMIN_EMAILS` qo'yilishi kerak (aplus'ga `SAYT_ADMINS` ham). Hozir ular yo'q, shuning uchun prod gateway yopiq. Prod `wrangler.toml` va A+ sozlamasi uchun alohida ish.
+1. Prod «admin» Access ilovasining AUD tegini oling (Zero Trust → Access → Applications → «admin» → Overview). `scripts/sinov.env` ga 2 qator yozing: `PROD_ACCESS_AUD=<AUD tegi>` va `PROD_ADMIN_EMAILS=<email>=1912830573`.
+2. Shu 2 qator bo'lsa, `deploy-doyse.sh prod` va `deploy-aplus.sh prod` Access qiymatlarini (`CF_ACCESS_TEAM_DOMAIN`, `CF_ACCESS_AUD_ADMIN`, `ADMIN_EMAILS`; A+ ga `SAYT_ADMINS` ham) har deployda `--var` bilan beradi (`scripts/access-prod.sh`). Qatorlar bo'lmasa prod baribir chiqadi, lekin admin gateway yopiq qoladi va skript ogohlantiradi.
 3. `sh scripts/deploy-admin.sh prod` — faqat `admin-sinov` tegidagi commit. Worker `doyse-admin` chiqadi, lekin manzilsiz: `workers_dev` o'chiq.
+   - A+ prod monorepodan chiqmaguncha (`aplus-prod` tegi yo'q) panel `ADMIN_APLUS_OFF=1` bilan chiqadi: faqat DOYSE, A+ bloklari so'ralmaydi. A+ prod monorepodan chiqqach (docs/APLUS-DEPLOY.md) admin prodni qayta chiqarish kifoya.
 4. `admin.doyse.uz` ni Pages `dosye` dan `doyse-admin` Worker'iga o'tkazish — Cloudflare panelida, egasi tasdig'i bilan. `admin.doyse.uz/api*` doyse-api route'ida qoladi; panel `/api` ishlatmaydi.
+
+## (g) Hammasi bittada
+
+```bash
+sh scripts/deploy-hammasi.sh
+```
+
+Sayt+server, Mini App va admin paneli: uchalasi sinovga → egasi bosib ko'radi → uchalasi prodga. Ikki savol, ichki skriptlar qayta so'ramaydi. Sinovi shu commitda turgan qism qayta chiqarilmaydi. `PROD_*` qatorlari bo'lmasa admin faqat sinovga chiqadi. A+ va GitHub push bu skriptga kirmaydi.
 
 ## Lokalda sinalgan / sinalmagan (15.11)
 
