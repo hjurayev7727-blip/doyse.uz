@@ -3,11 +3,13 @@
    Kirganga: menyuda coin, kuniga 1 marta «Kunlik mukofot» oynasi (server: web.kb.get / web.kb.olish — sayt sessiyasi bilan, fansiz ustoz/admin ham). ---------- */
 
 /* Muqova: /sayt/muqova/<id>.jpg butun ko'rinadi (qirqilmaydi); rasm yo'q bo'lsa <img> o'chadi va ostidagi fan rangi + ikonka qoladi */
-const cov12=(id,c,ic)=>`<span class="cv12" style="--c:${c}">${ic?`<i class="ci12">${ic}</i>`:''}<img src="/sayt/muqova/${id}.jpg" alt="" loading="lazy"></span>`;
+// Yo'q rasm o'rniga Pages index.html ni 30 kunga keshlab beradi (brauzer ham, Cloudflare ham) — yangi muqova qo'shilganda MQ12 ni oshir, aks holda eski javob qoladi
+const MQ12=2;
+const cov12=(id,c,ic)=>`<span class="cv12" style="--c:${c}">${ic?`<i class="ci12">${ic}</i>`:''}<img src="/sayt/muqova/${id}.jpg?v=${MQ12}" alt="" loading="lazy"></span>`;
 /* Banner: sahna rasmi (/sayt/muqova/b-<id>.jpg, 21:9) butun ko'rinadi; rasm yo'q bo'lsa — katta sarlavhali poster */
 // rasm topilmasa o'chiriladi — ostidagi fan rangi/poster qoladi (CSP inline onerror'ni bloklaydi, shuning uchun bitta listener)
 document.addEventListener('error',e=>{const t=e.target;if(t?.tagName==='IMG'&&(t.parentElement?.classList.contains('cv12')||t.classList.contains('ak2-im')))t.remove()},true);
-const post12=(id,c,w)=>`<span class="cv12 pp12" style="--c:${c}"><b class="pw12" aria-hidden="true">${w}</b><img src="/sayt/muqova/b-${id}.jpg" alt="" loading="lazy"></span>`;
+const post12=(id,c,w)=>`<span class="cv12 pp12" style="--c:${c}"><b class="pw12" aria-hidden="true">${w}</b><img src="/sayt/muqova/b-${id}.jpg?v=${MQ12}" alt="" loading="lazy"></span>`;
 
 /* ----- 1. Banner-karusel: 4 slayd, strelkalar, 7 s da o'zi suriladi (harakat kamaytirilganda — yo'q) ----- */
 const BN12=[['aplus','#/abituriyent','A+ · Milliy sertifikat','10 ta rasmiy variant, kunlik reja va reyting','#F5B400','Milliy<br>sertifikat'],
