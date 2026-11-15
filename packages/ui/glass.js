@@ -11,7 +11,7 @@
   const GLASS = 'lg-s lg-b lg-c lg-in lg-solid lg-kb lg-clear lg-stage'.split(' ');
   const seen = new WeakSet(), lensSize = new WeakMap(), memo = new WeakMap(), filters = new Map();
   const mq = (q) => matchMedia(q).matches;
-  let page = [10, 9, 8], defs = null, io = null, ro = null;
+  let page = [255, 255, 255], defs = null, io = null, ro = null;
 
   const pref = () => { try { return localStorage.getItem(KEY); } catch { return null; } };
   function autoLite() {
@@ -22,7 +22,10 @@
   const isLite = () => (pref() === '1' ? true : pref() === '0' ? false : autoLite());
   const chromium = () => !!window.chrome && !/iPhone|iPad|iPod/.test(UA) && !/Version\/[\d.]+ .*Safari/.test(UA);
 
-  const rgba = (s) => (s.match(/[\d.]+/g) || [0, 0, 0, 0]).map(Number).concat(1).slice(0, 4);
+  const rgba = (s) => {
+    const n = (s.match(/[\d.]+/g) || [0, 0, 0, 0]).map(Number).concat(1).slice(0, 4);
+    return s.startsWith('color(') ? [n[0] * 255, n[1] * 255, n[2] * 255, n[3]] : n;   // color-mix() natijasi: color(srgb 0.96 0.7 0 / 0.5)
+  };
   const lum = ([r, g, b]) => (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255;
   const chroma = (c) => Math.max(c[0], c[1], c[2]) - Math.min(c[0], c[1], c[2]);
   const near = (a, b) => Math.abs(a[0] - b[0]) + Math.abs(a[1] - b[1]) + Math.abs(a[2] - b[2]) < 18;
@@ -60,12 +63,12 @@
       svg.appendChild(defs); D.body.appendChild(svg);
     }
     const s = Math.min(w, h), bez = Math.min(36, Math.max(9, s * 0.36)), scale = Math.round(Math.min(72, Math.max(18, s * 0.62)));   // 15.11: Apple darajasida aniq egilish
-    const blur = s < 64 ? 1.2 : 3;
+    const blur = s < 64 ? 0.8 : 2;   // iOS 26: kam xiralik — orqadagi rang aniq egilib ko'rinadi
     defs.insertAdjacentHTML('beforeend', `<filter id="${id}" x="0" y="0" width="${w}" height="${h}" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feGaussianBlur in="SourceGraphic" stdDeviation="${blur}" result="b"/>
 <feImage href="${lensMap(w, h, r, bez)}" x="0" y="0" width="${w}" height="${h}" preserveAspectRatio="none" result="m"/>
 <feDisplacementMap in="b" in2="m" scale="${scale}" xChannelSelector="R" yChannelSelector="G" result="d"/>
-<feColorMatrix in="d" type="saturate" values="1.5"/></filter>`);
+<feColorMatrix in="d" type="saturate" values="1.8"/></filter>`);
     filters.set(id, 1);
     return id;
   }
@@ -212,7 +215,7 @@
       for (const n of roots) if (n.isConnected) scan(n);
     }, 120);
   }
-  const noLight = () => { if (H.dataset.theme === 'light') delete H.dataset.theme; };   // 15.11 (egasi): faqat qora tema — eski skriptlar qo'ysa ham
+  const noLight = () => { if (H.dataset.theme !== 'light') H.dataset.theme = 'light'; };   // 15.11 kech (egasi, v3): faqat yorug' tema — eski skriptlar o'zgartirsa ham
   function themeWatch(list) {
     noLight();
     if (list.some((m) => m.attributeName === 'data-theme' || m.attributeName === 'data-tema')) setTimeout(mode, 60);

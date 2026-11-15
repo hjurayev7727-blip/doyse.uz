@@ -1,16 +1,16 @@
-/* Admin v2 — «boshqaruv markazi» (15.11, 8-poll; egasi tanlagan «A · keng»: apps/admin/dizayn/namuna-v2). 15.11 kech: qora tema + shisha menyu. */
+/* Admin v2 — «boshqaruv markazi» (15.11, 8-poll; egasi tanlagan «A · keng»: apps/admin/dizayn/namuna-v2). 15.11 kech (v3): yorug' iOS 26 — suzuvchi shisha menyu. */
 :root{
-  /* 15.11 (egasi, 8-poll): FAQAT QORA tema + Liquid Glass (packages/ui/glass.css). Asosiy — papka sarig'i, qo'shimcha — oq/qora/qizil, ko'k yo'q. Matn AA. */
-  --side:rgba(20,18,15,.72); --side-fg:#E7E2D8; --side-dim:#BDB8AF; --side-on:rgba(255,255,255,.09);
-  --bg:#0A0908; --card:#1A1815; --line:rgba(255,255,255,.12); --fg:#F5F2EB; --dim:#D6D0C5; --soft:#24211C;
-  --accent:#F5B400; --accent-ink:#14120E; --link:#F5C451;
-  --ok:#4CC27A; --ok-bg:#16301F; --warn:#F5B400; --warn-bg:#3A3015; --bad:#FF6B5E; --bad-bg:#3A1714; --bad-fill:#D92D20; --info:#D6D0C5; --info-bg:#24211C;
-  --doyse:#F5B400; --doyse-bg:#3A3015; --aplus:#FF6B5E; --aplus-bg:#3A1714; --pii:#F28B9C; --pii-bg:#3A1A22;
+  /* 15.11 kech (egasi, v3 — Apple iOS 26): YORUG' tema + Liquid Glass (packages/ui/glass.css). Papka sarig'i, oq, qora, qizil — toza; ko'k yo'q. Matn AA. */
+  --side:rgba(255,255,255,.45); --side-fg:#111111; --side-dim:#4A4A48; --side-on:rgba(0,0,0,.06);
+  --bg:#FFFFFF; --card:#FFFFFF; --line:rgba(0,0,0,.08); --fg:#111111; --dim:#3A3A38; --soft:#F6F6F4;
+  --accent:#F5B400; --accent-ink:#111111; --link:#111111;
+  --ok:#17663A; --ok-bg:#E6F4EA; --warn:#7A4A00; --warn-bg:#FFF4D1; --bad:#B00017; --bad-bg:#FDECEC; --bad-fill:#E0001B; --info:#3A3A38; --info-bg:#F1F1EF;
+  --doyse:#111111; --doyse-bg:#FFE7A0; --aplus:#B00017; --aplus-bg:#FDECEC; --pii:#8C1D40; --pii-bg:#FBE9EE;
   /* shisha (glass.css) va sayt tokenlari bilan bir xil nomlar */
-  --c-bg:#0A0908; --c-surface:#1A1815; --c-surface-2:#24211C; --c-text:#F5F2EB; --c-muted:#D6D0C5; --c-brand:#F5B400; --c-red:#FF453A;
+  --c-bg:#FFFFFF; --c-surface:#FFFFFF; --c-surface-2:#F6F6F4; --c-text:#111111; --c-muted:#3A3A38; --c-brand:#F5B400; --c-red:#FF3B30;
   --r:14px; --pad:20px; --gap:16px; --row:14px;
   --f-body:"Golos Text",system-ui,-apple-system,"Segoe UI",sans-serif; --f-head:"Unbounded","Golos Text",system-ui,sans-serif;
-  color-scheme:dark;
+  color-scheme:light;
 }
 *{box-sizing:border-box}
 html,body{min-height:100%}
@@ -23,8 +23,8 @@ code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft
 
 /* qobiq */
 .app{display:grid;grid-template-columns:232px minmax(0,1fr);min-height:100vh}
-.side{position:sticky;top:0;height:100vh;overflow:auto;background:var(--side);color:var(--side-fg);padding:18px 12px;display:flex;flex-direction:column;gap:18px}
-.brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-family:var(--f-head);font-weight:700;font-size:15px;color:#fff;letter-spacing:.02em;text-decoration:none}
+.side{position:sticky;top:12px;margin:12px 0 12px 12px;border-radius:28px;height:calc(100vh - 24px);overflow:auto;background:var(--side);color:var(--side-fg);padding:18px 12px;display:flex;flex-direction:column;gap:18px}
+.brand{display:flex;align-items:center;gap:8px;padding:0 8px;font-family:var(--f-head);font-weight:700;font-size:15px;color:var(--fg);letter-spacing:.02em;text-decoration:none}
 .brand:hover{text-decoration:none}
 .brand i{font-style:normal;background:var(--accent);color:var(--accent-ink);font-size:10px;padding:2px 6px;border-radius:99px;letter-spacing:.06em}
 .dev{background:var(--bad-fill);color:#fff;border-radius:99px;padding:1px 7px;font-size:10px;font-weight:700;letter-spacing:.06em;font-family:var(--f-body)}
@@ -32,7 +32,7 @@ code{font:12px ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--soft
 .nav b{font-weight:500;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--side-dim);padding:10px 10px 4px}
 .nav a{display:flex;justify-content:space-between;align-items:center;gap:8px;color:inherit;padding:8px 10px;border-radius:8px;text-decoration:none}
 .nav a:hover{background:var(--side-on)}
-.nav a[aria-current=page]{background:var(--side-on);color:#fff;box-shadow:inset 3px 0 0 var(--accent)}
+.nav a[aria-current=page]{background:var(--accent);color:var(--accent-ink);box-shadow:none}
 .nav .n{font-size:11px;background:var(--accent);color:var(--accent-ink);border-radius:99px;padding:1px 7px;font-weight:600}
 .nav .old{color:var(--side-dim);font-size:13px}
 .who{margin-top:auto;padding:0 10px;font-size:12px;color:var(--side-dim);word-break:break-all}
@@ -153,7 +153,7 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 
 /* tasdiq oynasi */
 .dlg{border:0;border-radius:16px;padding:22px 24px;max-width:560px;max-height:calc(100vh - 32px);overflow:auto;width:calc(100vw - 32px);background:var(--card);color:var(--fg);box-shadow:0 20px 60px rgba(0,0,0,.25)}
-.dlg::backdrop{background:rgba(0,0,0,.6)}
+.dlg::backdrop{background:rgba(0,0,0,.25)}
 .dlg h3{margin:0 0 10px;font-family:var(--f-head);font-size:16px}
 .dlg p{margin:8px 0}
 .big{font-size:16px}
@@ -172,9 +172,9 @@ dt{color:var(--dim)}dd{margin:0;font-weight:500;text-align:right;overflow-wrap:a
 
 @media (max-width:860px){
   .app{grid-template-columns:minmax(0,1fr);grid-template-rows:auto 1fr}
-  .side{height:auto;z-index:5;flex-direction:row;align-items:center;gap:8px;padding:10px max(12px,env(safe-area-inset-right,0px)) 10px max(12px,env(safe-area-inset-left,0px));overflow-x:auto}
+  .side{height:auto;z-index:5;margin:10px 10px 0;border-radius:999px;scrollbar-width:none;top:10px;flex-direction:row;align-items:center;gap:8px;padding:8px 12px;overflow-x:auto}   /* suzuvchi kapsula */
   .nav{flex-direction:row}.nav b,.who,.nav .old{display:none}.nav a{white-space:nowrap}
-  .nav a[aria-current=page]{box-shadow:inset 0 -3px 0 var(--accent)}
+  .nav a[aria-current=page]{border-radius:999px}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.two,.cols,.ba{grid-template-columns:minmax(0,1fr)}
   .kpi .v{font-size:21px}
   .tbl table,.tbl tbody,.tbl tr,.tbl td{display:block}.tbl thead{display:none}.scroll{max-height:none}

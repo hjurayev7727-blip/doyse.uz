@@ -1,4 +1,5 @@
-// 15.11 (egasi): faqat qora tema — yorug' tema qo'yilmaydi (eski dy_theme e'tiborsiz). Fayl <head> da qoladi: quyidagi Telegram yo'naltirishi shu yerda.
+// 15.11 kech (egasi, v3): faqat YORUG' tema (iOS 26 shisha) — chizilishdan oldin qo'yiladi; eski dy_theme e'tiborsiz.
+document.documentElement.dataset.theme = 'light';
 
 // 12.11 (egasi): telefonda ham saytning o'zi — /talaba ga yo'naltirish yo'q.
 // Telegram ichida ochilsa: initData (SDK yoki URL hash tgWebAppData) → tg_init; ustoz.js uni web.login.init bilan sayt sessiyasiga aylantiradi.

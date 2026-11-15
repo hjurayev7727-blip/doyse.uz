@@ -19,7 +19,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opa
 [data-theme=light] .glass8::before,[data-theme=light] .cd::before,[data-theme=light] .drow::before{background:linear-gradient(140deg,rgba(255,255,255,.95),rgba(255,255,255,.2) 40%,rgba(156,114,32,.25))}
 /* asosiy tugma: qizil→sariq, nur yuguradi (269, 275) */
 .pill{background:linear-gradient(120deg,var(--red) 0%,var(--red2) 38%,var(--yel) 100%)!important;color:#1A0A04!important;box-shadow:0 10px 30px -10px rgba(229,72,77,.55),inset 0 1px 0 rgba(255,255,255,.35)!important;position:relative;overflow:hidden;isolation:isolate}
-.pill::after{content:"";position:absolute;inset:-2px;z-index:-1;background:linear-gradient(105deg,transparent 35%,color-mix(in srgb,var(--c-surface) 55%,transparent) 50%,transparent 65%);transform:translateX(-120%);transition:none}
+.pill::after{content:"";position:absolute;inset:-2px;z-index:-1;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);transition:none}
 .pill:hover::after,.pill:focus-visible::after{transform:translateX(120%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}
 .pill:active{transform:scale(.97)}
 .brand8 i{background:linear-gradient(135deg,var(--red),var(--yel))!important;color:#1A0A04!important}

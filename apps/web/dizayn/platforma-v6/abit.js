@@ -205,7 +205,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-ab]'
 document.addEventListener('submit', e => { const f = e.target.closest('[data-abjoin]'); if (!f) return; e.preventDefault(); const v = f.code.value.replace(/\D/g, ''); if (v.length >= 4 && typeof darsJoin === 'function') darsJoin(v); else toast('Kodni kiriting'); });
 
 // 8-poll: Abituriyent doim och temada (sahna va kartalar bilan bir butun); boshqa sahifaga o'tilganda sayt temasi qaytadi
-function light() { /* 15.11 (egasi): faqat qora tema — abituriyent ham qora */ }
+function light() { /* 15.11: sayt doim yorug' — alohida almashtirish kerak emas */ }
 addEventListener('hashchange', () => { if (location.hash.indexOf('#/abituriyent') && !document.querySelector('#o3play.on')) light(0); });
 
 V.abituriyent = a => {

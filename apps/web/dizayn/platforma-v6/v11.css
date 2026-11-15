@@ -8,18 +8,18 @@ html:not([data-theme=light]) body{box-shadow:inset 0 0 180px rgba(0,0,0,.85)}
 /* oltin chang (canvas) */
 #dust11{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.7}
 /* metall oltin tugma — bir rang, nur o'tadi */
-.pill{background:linear-gradient(180deg,var(--c-p3) 0%,#E3C27E 45%,#B88F48 100%)!important;color:#1A1307!important;
+.pill{background:linear-gradient(180deg,#F8E9C2 0%,#E3C27E 45%,#B88F48 100%)!important;color:#1A1307!important;
  box-shadow:0 1px 0 rgba(255,255,255,.6) inset,0 -2px 0 rgba(0,0,0,.18) inset,0 12px 34px -12px rgba(227,194,126,.55)!important}
-.pill::after{background:linear-gradient(105deg,transparent 30%,color-mix(in srgb,var(--c-surface) 75%,transparent) 50%,transparent 70%)!important;animation:sheen11 4.5s ease-in-out infinite}
+.pill::after{background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.75) 50%,transparent 70%)!important;animation:sheen11 4.5s ease-in-out infinite}
 @keyframes sheen11{0%,70%{transform:translateX(-130%)}100%{transform:translateX(130%)}}
-.brand8 i{background:linear-gradient(180deg,var(--c-p3),#E3C27E 50%,#B88F48)!important}
+.brand8 i{background:linear-gradient(180deg,#F8E9C2,#E3C27E 50%,#B88F48)!important}
 /* aksent matn — oltin metall, yaltiraydi */
-.acc8,#vw h1 em,#vw h2 em{background:linear-gradient(100deg,#B88F48 0%,var(--c-p3) 30%,#E3C27E 50%,var(--c-p3) 70%,#B88F48 100%)!important;background-size:250% 100%!important;
+.acc8,#vw h1 em,#vw h2 em{background:linear-gradient(100deg,#B88F48 0%,#F8E9C2 30%,#E3C27E 50%,#F8E9C2 70%,#B88F48 100%)!important;background-size:250% 100%!important;
  -webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;animation:shine11 6s linear infinite}
 @keyframes shine11{to{background-position:-250% 0}}
 .mk9,.lhx small,.sh8 small,.tag10,.no10{color:var(--au)!important;border-color:rgba(227,194,126,.35)!important}
 .pi8,.ic8{color:var(--au)!important;box-shadow:0 0 0 1px rgba(227,194,126,.25),0 0 22px -4px rgba(227,194,126,.4)!important}
-.glass8::before,.cd::before,.drow::before,.pl8 a::before,.pd8::before,.lh8::before{background:linear-gradient(140deg,color-mix(in srgb,var(--c-p3) 45%,transparent),rgba(246,227,180,.05) 30%,transparent 60%,rgba(227,194,126,.3))!important}
+.glass8::before,.cd::before,.drow::before,.pl8 a::before,.pd8::before,.lh8::before{background:linear-gradient(140deg,rgba(246,227,180,.45),rgba(246,227,180,.05) 30%,transparent 60%,rgba(227,194,126,.3))!important}
 .glass8::after,.cd::after,.drow::after,.pl8 a::after,.pd8::after,.lh8::after{background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(227,194,126,.14),transparent 60%)!important}
 /* sarlavha: so'zma-so'z paydo bo'lish */
 .w11{display:inline-block;opacity:0;filter:blur(12px);transform:translateY(.35em);animation:word11 .9s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*90ms + 120ms)}
@@ -29,7 +29,7 @@ html:not([data-theme=light]) body{box-shadow:inset 0 0 180px rgba(0,0,0,.85)}
 .case10{transform-style:preserve-3d;transform:perspective(1100px) rotateX(var(--tx,0deg)) rotateY(var(--ty,0deg)) rotate(1deg)!important;
  transition:transform .25s ease-out!important;animation:in11 1.1s .35s cubic-bezier(.2,.8,.2,1) both;
  box-shadow:0 0 0 1px rgba(227,194,126,.5),0 50px 90px -30px rgba(0,0,0,.95),0 0 80px -20px rgba(227,194,126,.25)!important}
-.case10::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(400px circle at var(--gx,50%) var(--gy,0%),color-mix(in srgb,var(--c-surface) 55%,transparent),transparent 45%);mix-blend-mode:soft-light}
+.case10::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(400px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.55),transparent 45%);mix-blend-mode:soft-light}
 @keyframes in11{from{opacity:0;transform:perspective(1100px) rotateX(18deg) translateY(60px) rotate(4deg)}to{opacity:1}}
 .no10{color:#8A6A2E!important}
 .op10 button{animation:op11 .5s cubic-bezier(.2,.8,.2,1) both}.op10 button:nth-child(1){animation-delay:.9s}.op10 button:nth-child(2){animation-delay:1s}.op10 button:nth-child(3){animation-delay:1.1s}.op10 button:nth-child(4){animation-delay:1.2s}
@@ -44,7 +44,7 @@ html:not([data-theme=light]) body{box-shadow:inset 0 0 180px rgba(0,0,0,.85)}
 /* stol: kartalar tushib qadaladi */
 .desk10{background:radial-gradient(120% 90% at 50% 0%,rgba(227,194,126,.07),transparent 60%),repeating-linear-gradient(90deg,rgba(227,194,126,.035) 0 1px,transparent 1px 48px),repeating-linear-gradient(0deg,rgba(227,194,126,.035) 0 1px,transparent 1px 48px),#0A0908!important;
  box-shadow:inset 0 0 0 1px rgba(227,194,126,.16),inset 0 40px 80px -40px rgba(0,0,0,.9)!important}
-.dc10::before{background:radial-gradient(circle at 35% 35%,var(--c-p3),#C9A15A 60%,#7A5A22)!important}
+.dc10::before{background:radial-gradient(circle at 35% 35%,#FFF3D1,#C9A15A 60%,#7A5A22)!important}
 .dc10 small em{color:#2F8F46!important}
 .desk10.in9 .dc10,.desk10 .dc10.drop11{animation:drop11 .8s cubic-bezier(.2,1.3,.4,1) both;animation-delay:calc(var(--i)*70ms)}
 @keyframes drop11{from{opacity:0;transform:translateY(-70px) rotate(calc(var(--r) * 3)) scale(1.1)}to{opacity:1;transform:rotate(var(--r))}}
@@ -57,7 +57,7 @@ html:not([data-theme=light]) body{box-shadow:inset 0 0 180px rgba(0,0,0,.85)}
 /* muqovalar oltin tusda (qizil-sariq aralashmasi yo'q); hover'da asl rang */
 .dc10 img,.drow img,.lh8 img{filter:grayscale(.55) sepia(.55) saturate(1.15) brightness(.92) contrast(1.05);transition:filter .5s}
 .dc10:hover img,.drow:hover img{filter:none}
-.case10{background:linear-gradient(180deg,var(--c-surface-2),var(--c-p3))!important}
+.case10{background:linear-gradient(180deg,#FBF4E2,#EEDFBE)!important}
 .hero10{position:relative}.hero10::before{content:"";position:absolute;right:4%;top:12%;width:46%;height:76%;border-radius:50%;z-index:-1;
  background:radial-gradient(closest-side,rgba(227,194,126,.22),transparent);filter:blur(30px);animation:pulse11 5s ease-in-out infinite}
 @keyframes pulse11{50%{opacity:.55;transform:scale(1.08)}}

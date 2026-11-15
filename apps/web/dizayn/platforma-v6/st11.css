@@ -43,13 +43,13 @@ html[data-theme=light] body .p10 .t9>span:first-child{background:#FDF0C4;color:#
 :root body .p10 .t9.bg11 b{margin-top:auto;font-size:26px;line-height:30px}
 :root body .p10 .t9.bg11 small{margin-top:6px;font-size:14px;line-height:20px;color:var(--c-muted)}
 :root body .p10 .t9.bg11 .ar11{position:absolute;top:36px;right:24px;display:flex}
-:root body .p10 .t9.bg11.ink{background:#121212;border-color:var(--c-line-2);color:#fff;box-shadow:none}
+:root body .p10 .t9.bg11.ink{background:#121212;border-color:#121212;color:#fff;box-shadow:none}
 :root body .p10 .t9.bg11.ink>span:first-child{background:#F5B400;color:#121212}
 :root body .p10 .t9.bg11.ink small{color:rgba(255,255,255,.72)}
 html:not([data-theme=light]) body .p10 .t9.bg11.ink{background:#1B1B1B;border-color:rgba(255,255,255,.1)}
-:root body .p10 .t9.bg11.cream{background:var(--c-p3);border-color:#FDF0C4;color:var(--c-text);box-shadow:none}
+:root body .p10 .t9.bg11.cream{background:#FDF0C4;border-color:#FDF0C4;color:#121212;box-shadow:none}
 :root body .p10 .t9.bg11.cream>span:first-child{background:#121212;color:#F5B400}
-:root body .p10 .t9.bg11.cream small{color:var(--c-muted)}
+:root body .p10 .t9.bg11.cream small{color:#5B5230}
 
 /* variantlar: raqamli katak */
 :root body .p10 .g9.nums11{grid-template-columns:repeat(5,1fr)}
@@ -58,8 +58,8 @@ html:not([data-theme=light]) body .p10 .t9.bg11.ink{background:#1B1B1B;border-co
 :root body .p10 .t9.nm11>span:first-child{display:none}
 :root body .p10 .t9.nm11 b{font-size:32px;line-height:36px}
 :root body .p10 .t9.nm11 small{font-size:13px;color:var(--c-muted)}
-:root body .p10 .t9.nm11:not(.pl9){background:var(--c-p3);border-color:#FDF0C4;color:var(--c-text)}
-:root body .p10 .t9.nm11:not(.pl9) small{color:var(--c-muted)}
+:root body .p10 .t9.nm11:not(.pl9){background:#FDF0C4;border-color:#FDF0C4;color:#121212}
+:root body .p10 .t9.nm11:not(.pl9) small{color:#5B5230}
 
 /* ----- fan va kurs kartalari; «Tez kunda» bitta qator ----- */
 :root body .p10 .fg8{grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
@@ -84,11 +84,11 @@ html:not([data-theme=light]) body .p10 .t9.bg11.ink{background:#1B1B1B;border-co
 :root body #vw.hm10 .sx3 h3{font-size:24px;line-height:30px}
 :root body #vw.hm10 .pt4 li a{border-radius:24px}
 :root body #vw.hm10 .pt4 li a b{font-size:26px;line-height:31px}
-:root body #vw.hm10 .pt4 li:first-child a{background:#121212;border-color:var(--c-line-2);color:#fff}
+:root body #vw.hm10 .pt4 li:first-child a{background:#121212;border-color:#121212;color:#fff}
 :root body #vw.hm10 .pt4 li:first-child a :is(b,i){color:#fff}
 :root body #vw.hm10 .pt4 li:first-child a small{color:rgba(255,255,255,.72)}
 :root body #vw.hm10 .pc3{border-radius:28px}
-:root body #vw.hm10 .pc3.hot{background:#121212;border-color:var(--c-line-2);color:#fff}
+:root body #vw.hm10 .pc3.hot{background:#121212;border-color:#121212;color:#fff}
 :root body #vw.hm10 .pc3.hot :is(b,strong,li){color:#fff}
 :root body #vw.hm10 .pc3.hot small{color:rgba(255,255,255,.7)}
 :root body #vw.hm10 .pc3.hot>b{color:#F5B400}
@@ -143,8 +143,8 @@ html:root body::after{background-image:none!important}
 /* Bosh: rol kartalari chiziqli ro'yxat emas — to'liq karta; birinchisi qora */
 :root body #vw.hm10 .pt3.pt4{gap:16px}
 :root body #vw.hm10 .pt4 li a{height:100%;box-sizing:border-box;padding:24px;border:1px solid var(--c-line-2);background:var(--c-surface);box-shadow:var(--sh11)}
-:root body #vw.hm10 .pt4 li:first-child a{background:#121212;border-color:var(--c-line-2);box-shadow:none}
-:root body #vw.hm10 .pt4 li a i{background:var(--c-p3);color:var(--c-text)}
+:root body #vw.hm10 .pt4 li:first-child a{background:#121212;border-color:#121212;box-shadow:none}
+:root body #vw.hm10 .pt4 li a i{background:#FDF0C4;color:#121212}
 :root body #vw.hm10 .pt4 li:first-child a i{background:#F5B400;color:#121212}
 :root body #vw.hm10 h2{font-family:var(--serif)!important;font-weight:600!important;letter-spacing:-.02em}
 @media(max-width:560px){:root body #vw.hm10 .pt3.pt4{grid-template-columns:1fr 1fr;gap:12px}:root body #vw.hm10 .pt4 li a{padding:16px;border-radius:20px}}

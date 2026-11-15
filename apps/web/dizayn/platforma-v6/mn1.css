@@ -29,7 +29,7 @@
 .mn1 .op1m:focus-visible{outline:2px solid var(--s3y);outline-offset:2px}
 .mn1 .op1m:disabled{cursor:default}
 .mn1 .op1m.ok{border-color:var(--c-ok);background:var(--c-ok-bg)}.mn1 .op1m.ok>span{background:var(--c-ok);color:#fff}
-.mn1 .op1m.no{border-color:var(--c-danger);background:var(--c-danger-bg)}.mn1 .op1m.no>span{background:var(--c-red-fill);color:#fff}
+.mn1 .op1m.no{border-color:var(--c-danger);background:var(--c-danger-bg)}.mn1 .op1m.no>span{background:var(--c-danger);color:#fff}
 .mn1 .op1m.dim{opacity:.5}
 .mn1 .op1m.sel{border-color:var(--s3y);background:var(--s3tint)}.mn1 .op1m.sel>span{background:var(--s3y);color:var(--s3ink)}
 .mn1 .fb1m{margin:16px 0 14px;padding:14px 16px;border-radius:14px;border-left:4px solid var(--c-ok);background:var(--c-ok-bg);animation:in1m .25s ease-out}

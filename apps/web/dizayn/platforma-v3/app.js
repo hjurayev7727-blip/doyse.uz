@@ -174,5 +174,5 @@ document.addEventListener('click',function(e){var t=e.target.closest('[data-go],
  if(d.ai!=null){var tq=($('aiq')||{}).value||'';wz.title=tq?tq.charAt(0).toUpperCase()+tq.slice(1):wz.title;var pool=D.filter(function(g){return g.fan==wz.fan&&g.type=='quiz'});var x=SNAP.games[(pool[0]||{}).id];if(x)wz.items=x.items.slice(0,4).map(function(q){return q.q});toast('Namuna: AI taklifi o‘rniga bankdan 4 savol tanlandi')}
  if(d.wtt)0;var tt2=$('wtt');if(tt2)wz.title=tt2.value;
  var y=scrollY;route();scrollTo(0,y)});
-/* 15.11: faqat qora tema */
+/* 15.11: tema v17.js da (faqat yorug') */
 rerender();

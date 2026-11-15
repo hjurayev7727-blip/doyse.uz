@@ -34,3 +34,8 @@ html.x.x:not(.th-tungi),html.x.x:not(.th-tungi) body{background:var(--c-bg)!impo
 html.lg-on #home .wave{display:none}
 /* 15.11: oq matnli qizil chiziq (aloqa yo'q) — to'q qizil to'ldirish, AA */
 #netbar{background:var(--c-red-fill)!important;color:var(--c-red-ink)!important}
+/* 15.11 kech (v3, yorug'): --ac endi sariq (asosiy rang) — oq/och fonda matn sifatida o'qilmaydi; urg'uli matn qora, sariq faqat fon */
+.ychip.ac{color:var(--c-text)}
+html.x.y33 #navIn .ytab.on{color:var(--c-text)!important}
+/* sariq kartadagi «+10» oq edi — kartaning qora matnini oladi */
+.yhero .yt2 b{color:inherit}

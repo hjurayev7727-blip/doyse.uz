@@ -67,7 +67,7 @@ window.xPrompt=(m,v,o)=>new Promise(r=>{o=o||{};if(SHD)SHD(null);sheet('<div cla
 function xPok(){const i=$('xPin');closeSh(i?i.value:null)}
 
 /* ---------- tema (Telegram / tizim) va oddiy rejim ---------- */
-function themeSet(){const W=window.Telegram&&Telegram.WebApp,dark=W&&W.colorScheme?W.colorScheme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme='dark';/* 15.11: faqat qora tema */
+function themeSet(){const W=window.Telegram&&Telegram.WebApp,dark=W&&W.colorScheme?W.colorScheme==='dark':matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme='light';/* 15.11: faqat yorug' tema */
  try{if(W&&W.setHeaderColor){const c=dark?'#061210':'#EDF3F1';W.setHeaderColor(c);W.setBackgroundColor(c);W.setBottomBarColor&&W.setBottomBarColor(c)}}catch(e){}}
 function liteSet(on){if(on!=null)sv('lite',on?1:0);const v=ld('lite',null);document.documentElement.classList.toggle('lite',v==null?((navigator.hardwareConcurrency||8)<=2||(navigator.deviceMemory||8)<=2):!!v)}
 matchMedia('(prefers-color-scheme: dark)').addEventListener&&matchMedia('(prefers-color-scheme: dark)').addEventListener('change',themeSet);

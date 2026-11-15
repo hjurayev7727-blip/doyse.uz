@@ -1,5 +1,5 @@
 /* 10.11 (20-poll): Bosh v2 — qora+sariq premium. Kun foni #FAF9F6, Tun #0B0B0D; shisha ko'p joyda; har matn rangi ikkala temada aniq. */
-:root{--q2y2:#FFC400;--q2y3:#FFD84D;--q2k2:#0B0B0D;--q2bg2:var(--c-surface-2);--q2tx2:var(--c-text);--q2mu2:rgba(11,11,13,.62);--q2gs2:rgba(255,255,255,.6);--q2gs3:rgba(255,255,255,.82);--q2gb2:rgba(255,255,255,.9);
+:root{--q2y2:#FFC400;--q2y3:#FFD84D;--q2k2:#0B0B0D;--q2bg2:#FAF9F6;--q2tx2:#0B0B0D;--q2mu2:rgba(11,11,13,.62);--q2gs2:rgba(255,255,255,.6);--q2gs3:rgba(255,255,255,.82);--q2gb2:rgba(255,255,255,.9);
  --q2sd2:0 18px 44px -26px rgba(60,40,0,.35),0 1px 2px rgba(11,11,13,.05);--q2hi2:inset 0 1px 0 rgba(255,255,255,.9);--q2top2:120px}
 html:not([data-theme=light]){--q2bg2:#0B0B0D;--q2tx2:#F5F5F0;--q2mu2:rgba(245,245,240,.64);--q2gs2:rgba(255,255,255,.06);--q2gs3:rgba(255,255,255,.1);--q2gb2:rgba(255,255,255,.12);
  --q2sd2:0 24px 50px -24px rgba(0,0,0,.9);--q2hi2:inset 0 1px 0 rgba(255,255,255,.08)}
@@ -29,17 +29,17 @@ html:not([data-theme=light]) .k2{color:var(--q2y2)}
 :root body .hb2 h1 em{font-style:normal;background:linear-gradient(100deg,#FFC400,#FFE27A 60%,#FFB000);-webkit-background-clip:text;background-clip:text;color:transparent}
 :root body .ld2{font-size:clamp(17px,1.5vw,20px);line-height:1.55;color:rgba(245,245,240,.72);max-width:32em}
 :root body .ct2{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-:root body .hb2 .b2.g{background:rgba(255,255,255,.08);border:1px solid var(--c-line-2);color:#F5F5F0}
+:root body .hb2 .b2.g{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);color:#F5F5F0}
 :root body .hb2 .b2.g:hover{background:rgba(255,255,255,.14)}
 :root body .pr2{display:flex;flex-wrap:wrap;gap:8px 18px;margin:28px 0 0;padding:0;list-style:none;font-size:14px;color:rgba(245,245,240,.7)}
 :root body .pr2 li{display:inline-flex;align-items:center;gap:7px}:root body .pr2 svg{color:var(--q2y2)}
 :root body .hq2{position:relative}
 :root body .dx2{position:absolute;right:-6px;top:-74px;display:flex;align-items:flex-end;gap:6px;z-index:2}
 :root body .ms2 svg,:root body .ms2 img{width:92px!important;height:auto!important;animation:bob2 4s ease-in-out infinite}
-:root body .dx2 .bb19{position:static!important;background:rgba(255,255,255,.1)!important;color:#F5F5F0!important;border:1px solid var(--c-line-2)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+:root body .dx2 .bb19{position:static!important;background:rgba(255,255,255,.1)!important;color:#F5F5F0!important;border:1px solid rgba(255,255,255,.16)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
 @keyframes bob2{50%{transform:translateY(-6px) rotate(-2deg)}}
 /* jonli savol kartasi (caseHtml) — qora shisha, o'qiladigan */
-:root body .hb2 .case10{margin:0!important;max-width:none!important;padding:22px!important;border-radius:24px!important;background:rgba(255,255,255,.07)!important;border:1px solid var(--c-line-2)!important;
+:root body .hb2 .case10{margin:0!important;max-width:none!important;padding:22px!important;border-radius:24px!important;background:rgba(255,255,255,.07)!important;border:1px solid rgba(255,255,255,.14)!important;
  -webkit-backdrop-filter:blur(24px) saturate(160%);backdrop-filter:blur(24px) saturate(160%);box-shadow:inset 0 1px 0 rgba(255,255,255,.1),0 40px 80px -30px rgba(0,0,0,.85)!important;color:#F5F5F0!important;transform:none!important}
 :root body .hb2 .case10::before,:root body .hb2 .case10::after,:root body .hb2 .clip10{display:none!important}
 :root body .hb2 .no10{font:600 12px ui-monospace,SFMono-Regular,monospace!important;letter-spacing:.08em;color:var(--q2y2)!important}
@@ -47,7 +47,7 @@ html:not([data-theme=light]) .k2{color:var(--q2y2)}
 :root body .hb2 .op10{display:grid!important;grid-template-columns:1fr 1fr;gap:8px}
 :root body .hb2 .op10 button{display:flex;align-items:center;gap:10px;min-height:50px;padding:8px 12px;border:0!important;border-radius:14px!important;background:rgba(255,255,255,.06)!important;color:#F5F5F0!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)!important;text-align:left;font:500 14.5px/1.3 var(--sans)!important;transition:background .2s,transform .2s}
 :root body .hb2 .op10 button:hover:not(:disabled){background:rgba(255,255,255,.12)!important;transform:translateY(-1px)}
-:root body .hb2 .op10 b{display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:8px;background:var(--q2y2)!important;color:var(--c-text)!important;font:700 13px var(--sans)}
+:root body .hb2 .op10 b{display:grid;place-items:center;flex:none;width:26px;height:26px;border-radius:8px;background:var(--q2y2)!important;color:#0B0B0D!important;font:700 13px var(--sans)}
 :root body .hb2 .op10 button.c{background:rgba(34,197,94,.18)!important;color:#BBF7D0!important}
 :root body .hb2 .op10 button.w{background:rgba(239,68,68,.18)!important;color:#FECACA!important}
 :root body .hb2 .op10 button.d{opacity:.55}
@@ -58,7 +58,7 @@ html:not([data-theme=light]) .k2{color:var(--q2y2)}
 :root body .hb2 .hn10{background:rgba(255,196,0,.12)!important;color:#FDF0C8!important;border:1px solid rgba(255,196,0,.22)!important}
 :root body .hb2 .hn10 *{color:inherit!important}
 :root body .hb2 .ac10{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-:root body .hb2 .ac10 a,:root body .hb2 .ac10 button{color:#F5F5F0!important;background:rgba(255,255,255,.08)!important;border:1px solid var(--c-line-2)!important}
+:root body .hb2 .ac10 a,:root body .hb2 .ac10 button{color:#F5F5F0!important;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.16)!important}
 /* menyu hero ustida (mehmon, tepada) — logotip matni oq */
 html.hb2on:not(.nav-sc) .wm18{color:#F5F5F0!important}
 
@@ -117,7 +117,7 @@ html.hb2on:not(.nav-sc) .wm18{color:#F5F5F0!important}
 :root body .fl2{display:flex;justify-content:space-between;gap:16px;max-width:1180px;margin:40px auto 0;padding-top:20px;border-top:1px solid var(--q2gb2);font-size:13px;color:var(--q2mu2)}
 /* menyu: kod tugmasi + oyna */
 :root body .kd2{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;margin-right:6px;border-radius:999px;border:1px solid var(--q2gb2);background:var(--q2gs2);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);color:var(--q2tx2);font:700 13.5px var(--sans);cursor:pointer}
-html.hb2on:not(.nav-sc) .kd2{color:#F5F5F0;border-color:var(--c-line-2);background:rgba(255,255,255,.08)}
+html.hb2on:not(.nav-sc) .kd2{color:#F5F5F0;border-color:rgba(255,255,255,.18);background:rgba(255,255,255,.08)}
 :root body .km2{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;background:rgba(11,11,13,.5);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:fd2 .2s ease-out}
 :root body .kb2{position:relative;width:min(420px,100%);padding:28px;border-radius:24px;background:var(--q2gs3)!important;color:var(--q2tx2);animation:pop2 .28s cubic-bezier(.2,0,0,1)}
 :root body .kb2 h3{font:800 22px var(--sans);color:var(--q2tx2)}:root body .kb2 p{margin:6px 0 16px;color:var(--q2mu2);font-size:14.5px}
@@ -144,5 +144,5 @@ html.hb2on:not(.nav-sc) .kd2{color:#F5F5F0;border-color:var(--c-line-2);backgrou
 @media(max-width:900px){:root body .dq2>a:last-child{grid-column:auto}}
 :root body .dc2 span{white-space:nowrap}
 @media(max-width:900px){:root body .dg2{flex-direction:column;align-items:flex-start}}
-html.hb2on:not(.nav-sc) header.tb{background:rgba(11,11,13,.45)!important;border-color:var(--c-line-2)!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
+html.hb2on:not(.nav-sc) header.tb{background:rgba(11,11,13,.45)!important;border-color:rgba(255,255,255,.08)!important;-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px)}
 @media(max-width:560px){:root body .hb2 .q10{padding-right:0}}

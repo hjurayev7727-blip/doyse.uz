@@ -1,17 +1,17 @@
 /* Yagona rang tizimi (15.11, egasi qarori): asosiy — papka sarig'i; qo'shimcha — oq, qora, qizil; ko'k yo'q (to'q ko'k → qora #1D1C19; scripts/ranglar.py). OXIRGI qatlam — eski qatlamlardagi o'zgaruvchilarni shu tokenlarga bog'laydi. */
-/* 1. TOKENLAR — bitta (qora) tema; pastdagi html[data-theme=light] qoidalari endi ishlamaydi: v17.js atributni olib tashlaydi. */
-/* 15.11 (egasi, 8-poll): FAQAT QORA tema — yorug' tema yo'q. Fon qora, ustida papka-sariq va qizil yorug'lik dog'lari (packages/ui/glass.css).
-   Qizil — xato/ogohlantirish, jonli holat, Premium/aksiya va IKKINCHI BREND rangi (sarlavha urg'ulari, ikonka, grafik). Matn kontrasti — shisha ustida ham AA (≥4,5:1).
-   [data-theme] ham shu qiymatlarni oladi: eski localStorage/HTML'dagi data-theme=light endi yorug' rang bermaydi. */
-:root,html[data-theme]{--c-bg:#0A0908;--c-surface:#1A1815;--c-surface-2:#24211C;--c-surface-3:#2E2A24;
- --c-text:#F5F2EB;--c-muted:#D6D0C5;--c-subtle:#CCC6BB;--c-line:rgba(255,255,255,.12);--c-line-2:rgba(255,255,255,.2);
- --c-brand:#F5B400;--c-brand-ink:#14120E;--c-brand-text:#F5B400;--c-primary:#F5B400;--c-primary-ink:#14120E;
- --c-red:#FF453A;--c-red-text:#FF6B5E;--c-red-fill:#D92D20;--c-red-ink:#FFFFFF;
- --c-ok:#4CC27A;--c-ok-bg:#16301F;--c-danger:#FF6B5E;--c-danger-bg:#3A1714;
- --c-p1:#2D2B27;--c-p2:#16301F;--c-p3:#3A3015;--c-p4:#2B2925;
- --c-glass:rgba(26,24,21,.6);--c-shadow:0 30px 60px -40px #000;
- --fan-jh:#FF6B5E;--fan-dhn:#34C38F;--fan-xoh:#D9B88A;--fan-kh:#F28B9C;--fan-fh:#D9D4CB;--fan-mol:#10B981;--fan-mul:#84CC16;--fan-mh:#F97316;
- color-scheme:dark}
+/* 1. TOKENLAR — bitta (yorug') tema; hamma joyda data-theme=light. */
+/* 15.11 kech (egasi, 4-poll, v3): YORUG' tema — Apple iOS 26: oq fon + deyarli shaffof shisha (packages/ui/glass.css). Ranglar TOZA:
+   papka sarig'i #F5B400 (fon/to'ldirish; matn sifatida xira-oltin emas — sariq ustida qora matn), oq, qora, qizil #FF3B30; ko'k yo'q. Matn AA.
+   [data-theme] ham shu qiymatlarni oladi: hamma joyda data-theme=light (v17.js, glass.js). */
+:root,html[data-theme]{--c-bg:#FFFFFF;--c-surface:#FFFFFF;--c-surface-2:#F6F6F4;--c-surface-3:#EDEDEA;
+ --c-text:#111111;--c-muted:#3A3A38;--c-subtle:#4A4A48;--c-line:rgba(0,0,0,.08);--c-line-2:rgba(0,0,0,.14);
+ --c-brand:#F5B400;--c-brand-ink:#111111;--c-brand-text:#111111;--c-primary:#F5B400;--c-primary-ink:#111111;
+ --c-red:#FF3B30;--c-red-text:#B00017;--c-red-fill:#E0001B;--c-red-ink:#FFFFFF;
+ --c-ok:#17663A;--c-ok-bg:#E6F4EA;--c-danger:#B00017;--c-danger-bg:#FDECEC;
+ --c-p1:#F4F4F2;--c-p2:#E6F4EA;--c-p3:#FFF4D1;--c-p4:#F1F1EF;
+ --c-glass:rgba(255,255,255,.5);--c-shadow:0 1px 2px rgba(0,0,0,.05),0 16px 40px -20px rgba(0,0,0,.18);
+ --fan-jh:#C8001A;--fan-dhn:#0B6E4F;--fan-xoh:#5A3A00;--fan-kh:#8C1D40;--fan-fh:#2B2B2B;--fan-mol:#08795A;--fan-mul:#4F7A12;--fan-mh:#B5520B;
+ color-scheme:light}
 
 /* 2. ESKI O'ZGARUVCHILAR → TOKEN. [data-theme] ham kerak: v12 shu selektor bilan tema tugmasining o'ziga qorong'i qiymat yozadi. */
 html:root,[data-theme]{
@@ -60,14 +60,14 @@ html:not([data-theme=light]) .h19 .rl19 .ghost{box-shadow:inset 0 0 0 1.5px rgba
 .op.ok kbd,.bdg.ok,.p12-gap.ok,.p12-box.open.ok,.apd-sc,.apd-opts em,.ak-new small,.ak-e.ok,.pr18.done .pt18 small{color:var(--c-ok)}
 .bdg.no,.p12-gap.no,.p12-box.open.no,.apd-warn,.apd-ol li b{color:var(--c-danger)}
 .h19 .case10.ok .st10{color:#17663A}
-.k19{color:#5E3A00}
-.rl19x em{color:#8A5A00}
+.k19{color:#111111}
+.rl19x em{color:#111111}
 /* !important — v17.css shu qoidalarni shunday yozgan */
 html[data-theme=light] .acc8,html[data-theme=light] #vw h2 em,html[data-theme=light] .cs16>h2 em,html[data-theme=light] .b16 h2 em{color:var(--c-brand-text)!important;-webkit-text-fill-color:var(--c-brand-text)!important}
 html[data-theme=light] .kick16,html[data-theme=light] .tag10,html[data-theme=light] .no10,html[data-theme=light] .mk9,html[data-theme=light] .h19 .no10{color:var(--c-brand-text)!important}
 html[data-theme=light] .bc16 small{color:var(--c-brand-text)}
 html[data-theme=light] .kick16::before{background:var(--c-brand)}
-html[data-theme=light] #vw .h16 h1 em{background:linear-gradient(100deg,#8A5A00,#A86F00 50%,#8A5A00)!important;-webkit-background-clip:text!important;background-clip:text!important}
+html[data-theme=light] #vw .h16 h1 em{background:linear-gradient(100deg,var(--c-red-text),var(--c-red-text))!important;-webkit-background-clip:text!important;background-clip:text!important}
 html[data-theme=light] .op10 button.c{color:#0D3B1E!important;border-color:var(--c-ok)!important}
 html[data-theme=light] .op10 button.w{border-color:var(--c-danger)!important}
 
@@ -89,10 +89,9 @@ html[data-theme=light] .pd em,html[data-theme=light] .pd .md3{color:var(--c-bran
 html:not([data-theme=light]) .un18,html:not([data-theme=light]) .pn18{color:color-mix(in srgb,var(--c) 45%,#fff)}
 .dh8 h1,.dh8 h2{background:none!important;-webkit-background-clip:border-box!important;background-clip:border-box!important;-webkit-text-fill-color:currentColor!important;color:var(--c-text)!important}   /* gradient-matn xira chiqardi */
 
-/* 8. QIZIL — IKKINCHI BREND RANGI (15.11 egasi, 8-poll): sarlavha urg'ulari, kichik yorliqlar, ikonka va grafikda sariq bilan teng. #FF6B5E qora fonda 6,6:1 */
+/* 8. QIZIL — IKKINCHI BREND RANGI: sarlavha urg'ulari, kichik yorliqlar, ikonka va grafikda sariq bilan teng. Matn #B00017 oqda 7,4:1 */
 #vw h2 em,.cs16>h2 em,.b16 h2 em,.acc8,.dh8 h2 em{color:var(--c-red-text)!important;-webkit-text-fill-color:var(--c-red-text)!important}
 .kick16,.tag10,.mk9,.eyebrow{color:var(--c-red-text)!important}
 .kick16::before{background:var(--c-red)!important}
 .bars i:nth-child(2n),.hbar i:nth-child(2n),.gmbar i:nth-child(2n){background:var(--c-red)}
-/* oq matnli qizil to'ldirish (ogohlantirish chizig'i, xato belgisi): #D92D20 da oq 4,8:1 */
-#netbar{background:var(--c-red-fill)!important;color:#fff!important}
+#netbar{background:var(--c-red-fill)!important;color:#fff!important}   /* #E0001B da oq 4,6:1 */

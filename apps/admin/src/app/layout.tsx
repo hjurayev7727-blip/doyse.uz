@@ -34,7 +34,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     ...BOLIMLAR.map((b) => ({ g: "Boshqa amallar", href: `/b/${b.s}`, t: b.t, old: true })),
   ];
   return (
-    <html lang="uz">
+    <html lang="uz" data-theme="light">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
