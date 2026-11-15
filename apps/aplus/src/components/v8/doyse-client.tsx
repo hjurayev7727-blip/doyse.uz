@@ -28,7 +28,7 @@ export function Stories({ items }: { items: Story[] }) {
         ))}
       </div>
       {s && open != null && (
-        <div className="P-story" role="dialog" aria-modal="true" aria-label={s.title} style={{ background: `radial-gradient(circle at 70% 20%, color-mix(in srgb, ${s.color} 60%, #fff), ${s.color} 60%)` }}>
+        <div className="P-story" data-lg="off" role="dialog" aria-modal="true" aria-label={s.title} style={{ background: `radial-gradient(circle at 70% 20%, color-mix(in srgb, ${s.color} 60%, #fff), ${s.color} 60%)` }}>
           <div className="bars" aria-hidden>{items.map((_, i) => <i key={i} className={i < open ? "dn" : i === open ? "cu" : ""}><b key={`${open}-${i}`} /></i>)}</div>
           <div className="top"><span aria-hidden>{s.emoji}</span><b>{s.label}</b><button type="button" onClick={() => setOpen(null)} aria-label="Yopish">✕</button></div>
           <div className="nav">

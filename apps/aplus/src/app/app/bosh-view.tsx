@@ -48,7 +48,7 @@ export type BoshData = {
 
 export function BoshView({ d }: { d: BoshData }) {
   return (
-    <div className="P" data-live>
+    <div className="P" data-lg="off" data-live>
       {d.top && <div className="A">{d.top}</div>}
       <div className={`greet${d.night ? " tun" : ""}`}>
         <div className="row">

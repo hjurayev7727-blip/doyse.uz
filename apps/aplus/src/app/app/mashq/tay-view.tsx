@@ -27,7 +27,7 @@ export type TayData = {
 export function TayView({ d }: { d: TayData }) {
   const open = d.variants.filter((v) => !v.locked).length;
   return (
-    <div className="P" data-live>
+    <div className="P" data-lg="off" data-live>
       {d.notice && <p className="notice err" role="alert">{d.notice}</p>}
       {!d.diagnosticDone && <div className="lk"><span aria-hidden>🔒</span><span><b>Takrorlash rejasi</b>Diagnostikadan keyin shu yerda bugungi 3 mavzu chiqadi</span></div>}
       <TayMap modules={d.modules} weak={d.diagnosticDone ? d.weak : []} limit={d.limit} planText={d.planText} today={d.today} target={d.target} />

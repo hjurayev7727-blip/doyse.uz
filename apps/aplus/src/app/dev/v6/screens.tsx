@@ -14,7 +14,8 @@ import { Loyihalar, ProfileId } from "@/app/app/profil/loyihalar";
 import { ProfilView, type ProfilData } from "@/app/app/profil/view";
 import { projectRows } from "@/lib/loyihalar";
 import { NewBadge } from "@/components/v6/new-badge";
-import { DayCard, RankCard, WeekStrip, type StepView } from "@/app/app/dars/v2/ui";
+import { DayCard, WeekStrip, type StepView } from "@/app/app/dars/v2/ui";
+import { Classroom, DarsSoon, Envelopes, Race } from "@/components/v8/dars";
 import { AnnList, type AnnRow } from "@/app/admin/elonlar/view";
 import { AnnForm } from "@/app/admin/elonlar/form";
 import { BoshSkeleton } from "@/components/v6/skeleton";
@@ -124,10 +125,15 @@ export const SCREENS: Record<string, Screen> = {
     render: () => (
       <div className="A sec-dars mx-auto max-w-lg space-y-3" data-live>
         <div className="grp"><span className="ge">M</span><h3>MAGIC guruhi<small>Imtihongacha 74 kun · 8-noyabr gacha to‘langan</small></h3></div>
+        <div className="P" data-lg="off"><Classroom group="MAGIC guruhi" board="Jinoyat tarkibi elementlari" sub="Bugungi dars · Juma, 10-oktabr" meId="me"
+          mates={["Madina R.", "Jasur T.", "Sevara A.", "Siz", "Bekzod N.", "Aziz K.", "Nodira S."].map((n, i) => ({ userId: n === "Siz" ? "me" : String(i), name: n }))} /></div>
         <DayCard eyebrow="Bugungi dars" when="Juma, 10-oktabr" topic="Jinoyat tarkibi elementlari" steps={darsSteps} />
         <WeekStrip title="Shu hafta" sub="6 – 10-oktabr" days={[{ label: "Du", state: "done" }, { label: "Se", state: "done" }, { label: "Ch", state: "late" }, { label: "Pa", state: "done" }, { label: "Ju", state: "today" }]} href="#" />
-        <RankCard title="Guruh reytingi · hafta" href="#" me="Siz: 4-o‘rin · 248 ball · 1-o‘ringa 38 ball"
-          rows={[["Madina R.", "286"], ["Jasur T.", "271"], ["Sevara A.", "265"], ["Siz", "248"], ["Bekzod N.", "240"]].map(([name, pts]) => ({ name, pts, me: name === "Siz" }))} />
+        <div className="P" data-lg="off">
+          <Race meId="me" rows={[["Madina R.", 286], ["Jasur T.", 271], ["Sevara A.", 265], ["Siz", 248], ["Bekzod N.", 240]].map(([name, total], i) => ({ userId: name === "Siz" ? "me" : String(i), name: name as string, total: total as number }))} />
+          <Envelopes items={[{ id: 1, title: "Kazus tahlili", sub: "MAGIC · 10 savol", deadline: "bugun 23:59", done: false }, { id: 2, title: "Juma sertifikat testi", sub: "MAGIC · 45 savol", deadline: null, done: true }]} />
+          <DarsSoon />
+        </div>
       </div>
     ),
   },

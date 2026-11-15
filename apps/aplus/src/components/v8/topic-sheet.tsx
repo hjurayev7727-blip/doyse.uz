@@ -15,8 +15,8 @@ export function TopicSheet({ t, limit, planText, children, onClose }: { t: Sheet
   const mood = n <= 10 ? "normal" : n <= 20 ? "joy" : n < 60 ? "wow" : "proud";
   const pos = (v: number) => `${Math.min(96, Math.max(4, ((v - 5) / Math.max(1, max - 5)) * 100))}%`;
   return (
-    <div className="P-shade" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }} role="presentation">
-      <div className="P" role="dialog" aria-modal="true" aria-label={t.title}>
+    <div className="P-shade" data-lg="off" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }} role="presentation">
+      <div className="P" data-lg="off" role="dialog" aria-modal="true" aria-label={t.title}>
         <div className="grab" />
         <span className="sm">{t.num} · {t.mod}</span>
         <h3 className="sh3">{t.title}</h3>

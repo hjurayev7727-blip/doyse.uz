@@ -191,7 +191,7 @@ html[data-s="2"] .P .gate{border-bottom-width:0;box-shadow:var(--p-sh)}
 .P .lane .rn{position:absolute;top:2px;transform:translateX(-50%);display:flex;align-items:center;gap:4px;white-space:nowrap}
 .P .lane .rn i{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:11px;font-weight:800;color:#fff;border:2px solid #fff}
 .P .lane .rn b{font-size:11px;color:#fff;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.4)}
-.P .lane.me .rn i{border-color:#FFE07A;box-shadow:0 0 0 3px rgba(255,224,122,.5)}
+.P .lane.my .rn i{border-color:#FFE07A;box-shadow:0 0 0 3px rgba(255,224,122,.5)}
 .P .poster2{border-radius:20px;overflow:hidden;color:#fff;background:radial-gradient(circle at 80% 0,#5B3FA8,#1B1435 70%);padding:16px 14px;display:flex;flex-direction:column;gap:6px;position:relative;border-bottom:5px solid #000}
 .P .poster2 .k{font-size:10.5px;font-weight:800;letter-spacing:.16em;color:#E8C46A}.P .poster2 h4{margin:0;font-family:var(--p-fd);font-size:30px;line-height:.95}
 .P .poster2 .big3{position:absolute;right:-10px;top:4px;font-size:84px;opacity:.9;transform:rotate(10deg)}

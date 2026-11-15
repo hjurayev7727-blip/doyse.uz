@@ -1,4 +1,4 @@
-import { CalendarCheck, Home as HomeIcon, Send } from "lucide-react";
+import { Send } from "lucide-react";
 import type { Metadata } from "next";
 import { requireUser } from "@/lib/auth";
 import { fmtWhen } from "@/lib/dates";
@@ -8,7 +8,6 @@ import { paymeActive } from "@/lib/payme";
 import { activeDiscount, darsPrices, premiumCredit } from "@/lib/discount";
 import { createSupabaseAdmin } from "@/lib/supabase/server";
 import { z } from "zod";
-import { startAssignment } from "../mashq/actions";
 import { askTeacher, joinCourseTelegram } from "./actions";
 import { GRACE_DAYS } from "@/lib/billing-const";
 import { DarsOffer } from "./offer";
@@ -16,12 +15,13 @@ import { BookOpen } from "lucide-react";
 import { dayLabel, daysToExam, lateNote, loadDars, weekRating } from "@/lib/dars";
 import { teacherGroups } from "@/lib/dars-roles";
 import Link from "next/link";
-import { DayCard, DebtCard, LinkRow, RankCard, WeekStrip } from "./v2/ui";
+import { DayCard, DebtCard, LinkRow, WeekStrip } from "./v2/ui";
 import { buildSteps, taskTitle } from "./v2/steps";
 import { RequestForm } from "./request-form";
 import { renewalForm } from "./renewal";
 import { serverNow } from "@/lib/dates";
 import { ConfettiOnce } from "@/components/mini-app/confetti";
+import { Classroom, CoursePoster, DarsSoon, Envelopes, Race } from "@/components/v8/dars";
 import { paymentCelebrationKey } from "@/lib/miniapp";
 
 export const metadata: Metadata = { title: "Dars" };
@@ -82,6 +82,11 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
           <span className="ge">{(group.groups?.name ?? "G").trim().charAt(0).toUpperCase()}</span>
           <h3>{group.groups?.name ?? "Guruh"}<small>Imtihongacha {daysToExam()} kun{group.paid_until && ` · ${new Date(group.paid_until).toLocaleDateString("uz-UZ", { timeZone: "Asia/Tashkent" })} gacha to‘langan`}</small></h3>
         </div>
+        <div className="P" data-lg="off">
+          <Classroom group={group.groups?.name ?? "Guruh"} board={topic ?? "Dars"}
+            sub={d.current ? `${d.current === d.today ? "Bugungi dars" : "Oxirgi dars"} · ${dayLabel(d.current)}` : d.next ? `Keyingi dars: ${dayLabel(d.next)}` : "Dars kunlari 06:00 da ochiladi"}
+            mates={rating.map((r) => ({ userId: r.userId, name: r.name }))} meId={userId} />
+        </div>
         {sp.guruh === "ok" && <p role="status" className="rounded-xl bg-ok-soft px-4 py-3 text-sm font-semibold text-ok">Guruhga qo‘shildingiz ✓ Bugungi dars va topshiriqlar shu yerda.</p>}
         {renew && left != null && (
           /* Kurs to'lovi — faqat to'lov yaqinlashganda (3 kun) yoki kechikkanda */
@@ -106,25 +111,13 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
         {d.next && d.current !== d.today && <p className="px-1 text-sm text-mute">Keyingi dars: <b className="text-ink">{dayLabel(d.next)}</b>, 06:00 da ochiladi.</p>}
         <DebtCard items={d.debts.filter((t) => t.day !== d.current).map((t) => ({ assignmentId: t.assignmentId, title: `${dayLabel(t.day)} · ${taskTitle(t)}`, sub: lateNote(t.dueAt) }))} />
         <WeekStrip title="Shu hafta" sub={`${dayLabel(d.week[0].day).split(", ")[1]} – ${dayLabel(d.week[4].day).split(", ")[1]}`} days={d.week} href="/app/dars/hafta" />
-        <RankCard
-          title="Guruh reytingi · hafta"
-          href="/app/dars/hafta"
-          me={myIdx >= 0 ? `Siz: ${myIdx + 1}-o‘rin · ${fmtPts(rating[myIdx].total)} ball${myIdx > 0 ? ` · 1-o‘ringa ${fmtPts(rating[0].total - rating[myIdx].total)} ball` : ""}` : undefined}
-          rows={rating.slice(0, 5).map((r) => ({ name: r.name, pts: fmtPts(r.total), me: r.userId === userId }))}
-        />
+        <div className="P" data-lg="off">
+          <Race rows={rating} meId={userId} />
+          {myIdx >= 0 && <p className="sm" style={{ margin: "0 2px" }}>Siz: {myIdx + 1}-o‘rin · {fmtPts(rating[myIdx].total)} ball{myIdx > 0 ? ` · 1-o‘ringa ${fmtPts(rating[0].total - rating[myIdx].total)} ball` : ""}</p>}
+          <Envelopes items={custom.map((a) => ({ id: a.id, title: a.title, sub: `${a.group_name} · ${a.question_count} savol`, deadline: a.due_at ? fmtWhen(a.due_at) : null, done: a.finished }))} />
+          <DarsSoon />
+        </div>
         {d.pastDays.length > 0 && <LinkRow href="/app/dars/kunlar" icon={<BookOpen size={19} strokeWidth={1.7} aria-hidden />} title="O‘tgan kunlar" sub="Materiallar va natijalar" />}
-        {custom.length > 0 && <p className="pt-1 text-xs font-bold tracking-wide text-mute uppercase">Ustoz topshiriqlari</p>}
-        {custom.map((a) => (
-          <form key={a.id} action={startAssignment} className="card flex items-center gap-3 py-3.5!">
-            <input type="hidden" name="id" value={a.id} />
-            <span className="chip-icon">{a.finished ? <CalendarCheck size={19} strokeWidth={1.7} aria-hidden /> : <HomeIcon size={19} strokeWidth={1.7} aria-hidden />}</span>
-            <span className="min-w-0 flex-1">
-              <b className="block truncate text-[14.5px]">{a.title}</b>
-              <small className="text-mute">{a.finished ? "Bajarildi ✓" : a.due_at ? `${fmtWhen(a.due_at)} gacha` : `${a.question_count} savol`}</small>
-            </span>
-            {!a.finished && <button className="text-sm font-bold text-gold-text">Boshlash</button>}
-          </form>
-        ))}
         {!preview && <form action={joinCourseTelegram}>
           <button className="card flex w-full items-center gap-3 py-3.5! text-left">
             <span className="chip-icon"><Send size={18} strokeWidth={1.8} aria-hidden /></span>
@@ -158,6 +151,8 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
   // To'lov ochiq: Payme (asosiy) yoki qo'lda karta sozlangan bo'lsa
   const open = groupsList.length > 0 && (payme || Boolean(card?.card?.trim()));
   return (
+    <>
+    <div className="mx-auto max-w-lg"><CoursePoster /></div>
     <DarsOffer
       status={last?.status === "pending" ? "pending" : !open ? "closed" : last?.status === "rejected" ? "rejected" : "open"}
       groupName={last?.groups?.name ?? null}
@@ -173,5 +168,6 @@ export default async function Dars({ searchParams }: PageProps<"/app/dars">) {
         payme,
       } : null}
     />
+    </>
   );
 }

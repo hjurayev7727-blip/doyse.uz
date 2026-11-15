@@ -47,7 +47,7 @@ export function APlusView({ d }: { d: APlusData }) {
   const meI = rows.findIndex((r) => r.isMe);
   const around = meI >= 0 ? rows.slice(Math.max(3, meI - 1), meI + 2) : [];
   return (
-    <div className="P" data-live>
+    <div className="P" data-lg="off" data-live>
       <Stories items={stories} />
       {d.track !== false && <SeenMarker ids={unread} />}
 

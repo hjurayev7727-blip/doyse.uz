@@ -26,7 +26,7 @@ export function NatijaView({ d, children }: { d: NatijaData; children?: ReactNod
   const msg = d.pct >= 80 ? "Zo‘r natija! Shu tempda A+ yaqin." : d.pct >= 50 ? "Yaxshi! Xatolarni Aqlli mashqqa qo‘shdim." : "Hechqisi yo‘q — xatolar ustida ishlaymiz.";
   return (
     <div className="mx-auto max-w-2xl">
-      <div className="P" data-live>
+      <div className="P" data-lg="off" data-live>
         <div className="verd">
           <span className="k">Baholash varaqasi · {d.title}</span>
           <span className={`stamp ${pass ? "ok" : "no"}`}>{pass ? "O‘TDI" : "YANA MASHQ"}</span>
