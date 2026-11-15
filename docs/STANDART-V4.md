@@ -33,7 +33,7 @@ talabi (rasmli sahna, mavzu kartasida muqova, o‘yinga sayt banneri) BEKOR; «t
   Savol turi: sukut bo‘yicha bankdagi 7 tur ARALASH (test, to‘g‘ri/noto‘g‘ri, xato bo‘lak, bir nechta to‘g‘ri, son, saralash, dalil);
   talaba xohlasa «Savol turi» qatoridan bir yoki bir nechta turni tanlaydi (egasi 16.11).
   Savol soni chegarasi (egasi 16.11): 👑 VIP — mavzudagi HAMMA savol (hozir har mavzuda 38 ta), sessiyalar soni cheksiz;
-  ⭐ Premium — 20 tagacha, cheksiz (VIP dan past bo‘lishi uchun men qo‘ygan namuna, egasi tasdiqlamagan); Bepul — 10 tagacha, kuniga 3 ta.
+  ⭐ Premium — 20 tagacha, cheksiz (egasi tasdiqladi 16.11); Bepul — 10 tagacha, kuniga 3 ta.
   Cheklov tarifga qarab: bepul — bepulga ruxsat berilgan songacha, Premium — Premiumga ruxsat berilgan songacha. Boshqa tugma yo‘q. **«Qaysi o‘yinlar?» zanjir yig‘gichi** (Avto/Klassik/Qiziqarli/Tezkor, har o‘yinga savol soni,
   «Yakka o‘ynash / Sinf bilan jonli») Mini App talaba qismidan OLINADI — egasi (16.11): «bepul foydalanuvchi ham Studiyamizdan
   foydalanib teryapti; sodda emas, bardak». U Studiya (sayt) ishi. Mashq sahifasidagi «O‘yinlar» bo‘limida faqat mavzuga bog‘lanmagan
